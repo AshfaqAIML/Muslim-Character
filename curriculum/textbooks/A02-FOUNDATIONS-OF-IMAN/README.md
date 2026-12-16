@@ -64,7 +64,9 @@ Include where relevant:
 | Chapter 4 answer key | Drafted |
 | Chapter 5 — Belief in the Prophets and Messengers | First editorial draft completed |
 | Chapter 5 answer key | Drafted |
-| Chapters 6–12 | Not yet drafted |
+| Chapter 6 — Why Did Humanity Need Prophethood? | First editorial draft completed |
+| Chapter 6 answer key | Drafted |
+| Chapters 7–12 | Not yet drafted |
 | Chapter-level source register | To be developed with each chapter |
 | Kanz-ul-Iman and Mushaf edition comparison | Pending |
 | Qualified scholarly review | Pending |
