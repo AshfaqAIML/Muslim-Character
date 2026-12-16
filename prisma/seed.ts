@@ -82,25 +82,70 @@ async function main() {
   });
 
   // ------------------------------------------------------------------
-  // Schools A–E (names from the project blueprint)
+  // Schools A–E (names from the project blueprint; focus lines and one-
+  // sentence introductions are structural glosses of those names — they
+  // describe the platform's own organisation, not educational content).
+  // Applied idempotently via `update`; once the CMS manages these fields,
+  // empty the update blocks so reseeding cannot clobber editorial changes.
   // ------------------------------------------------------------------
   const schoolData = [
-    { code: "A", slug: "foundations", title: "Foundations of Islam and Muslim Identity", order: 1 },
-    { code: "B", slug: "character-spirituality", title: "Character, Spirituality and Personal Development", order: 2 },
-    { code: "C", slug: "family-relationships", title: "Muslim Family and Relationships", order: 3 },
-    { code: "D", slug: "modern-world", title: "Islam and the Modern World", order: 4 },
-    { code: "E", slug: "civilisation-leadership", title: "Islamic Civilisation, Leadership and the Future", order: 5 },
+    {
+      code: "A",
+      slug: "foundations",
+      title: "Foundations of Islam and Muslim Identity",
+      focus: "Faith, worship and a confident Muslim identity.",
+      introduction:
+        "The first school of the programme: the essential beliefs and practices of Islam, and what it means to grow up securely rooted in them.",
+      order: 1,
+    },
+    {
+      code: "B",
+      slug: "character-spirituality",
+      title: "Character, Spirituality and Personal Development",
+      focus: "Akhlaq, spiritual growth and personal discipline.",
+      introduction:
+        "The school of the heart and habits: how knowledge shapes character, worship shapes the inner life, and discipline shapes daily conduct.",
+      order: 2,
+    },
+    {
+      code: "C",
+      slug: "family-relationships",
+      title: "Muslim Family and Relationships",
+      focus: "Family life, relationships and responsibilities.",
+      introduction:
+        "The school of life together: the rights and courtesies of family, marriage, neighbours and community in Islam.",
+      order: 3,
+    },
+    {
+      code: "D",
+      slug: "modern-world",
+      title: "Islam and the Modern World",
+      focus: "Living faithfully in contemporary society.",
+      introduction:
+        "The school of engaged life: how Muslims study, work, use technology and take part in society while keeping their faith intact.",
+      order: 4,
+    },
+    {
+      code: "E",
+      slug: "civilisation-leadership",
+      title: "Islamic Civilisation, Leadership and the Future",
+      focus: "Heritage, leadership and service to society.",
+      introduction:
+        "The final school: the Islamic civilisational heritage, the meaning of leadership and service, and the contribution Muslims bring to the future.",
+      order: 5,
+    },
   ];
   for (const s of schoolData) {
     await prisma.school.upsert({
       where: { slug: s.slug },
-      update: {},
+      update: { focus: s.focus, introduction: s.introduction },
       create: {
         programmeId: programme.id,
         code: s.code,
         slug: s.slug,
         title: s.title,
-        focus: s.title,
+        focus: s.focus,
+        introduction: s.introduction,
         order: s.order,
         status: "PUBLISHED",
       },
@@ -108,23 +153,80 @@ async function main() {
   }
 
   // ------------------------------------------------------------------
-  // Learning pathways (names and ages from the project blueprint)
+  // Learning pathways (names and ages from the project blueprint;
+  // descriptions and guardian notes are structural glosses of the age
+  // design — platform structure, not educational content).
   // ------------------------------------------------------------------
   const pathwayData = [
-    { slug: "young-explorers", code: "YE", title: "Young Explorers", ageMin: 7, ageMax: 10, order: 1 },
-    { slug: "growing-muslims", code: "GM", title: "Growing Muslims", ageMin: 11, ageMax: 13, order: 2 },
-    { slug: "muslim-teens", code: "MT", title: "Muslim Teens", ageMin: 14, ageMax: 17, order: 3 },
-    { slug: "young-adults", code: "YA", title: "Young Adult Muslims", ageMin: 18, ageMax: 24, order: 4 },
-    { slug: "adult-family", code: "AF", title: "Adult and Family Education", ageMin: null, ageMax: null, order: 5 },
+    {
+      slug: "young-explorers",
+      code: "YE",
+      title: "Young Explorers",
+      ageMin: 7,
+      ageMax: 10,
+      order: 1,
+      description:
+        "Gentle first steps into Islamic learning, designed for young children: short lessons, warm language and plenty of colour.",
+      guardianNote:
+        "Designed for guided learning with a parent or guardian nearby; young explorers are never left to wander the platform alone.",
+    },
+    {
+      slug: "growing-muslims",
+      code: "GM",
+      title: "Growing Muslims",
+      ageMin: 11,
+      ageMax: 13,
+      order: 2,
+      description:
+        "Structured learning that grows with curious young minds: longer lessons, real questions and steady progression.",
+      guardianNote:
+        "Guardians receive clear progress summaries, and there is no open child-to-child communication anywhere on the platform.",
+    },
+    {
+      slug: "muslim-teens",
+      code: "MT",
+      title: "Muslim Teens",
+      ageMin: 14,
+      ageMax: 17,
+      order: 3,
+      description:
+        "Deeper study and independent thinking for teens: the sources, the reasoning and the confidence to ask honest questions.",
+      guardianNote:
+        "Encourages independence while keeping guardians informed of progress.",
+    },
+    {
+      slug: "young-adults",
+      code: "YA",
+      title: "Young Adult Muslims",
+      ageMin: 18,
+      ageMax: 24,
+      order: 4,
+      description:
+        "Advanced study for young adults building their futures: rigorous texts, serious discussion and leadership foundations.",
+      guardianNote: null,
+    },
+    {
+      slug: "adult-family",
+      code: "AF",
+      title: "Adult and Family Education",
+      ageMin: null,
+      ageMax: null,
+      order: 5,
+      description:
+        "Open learning for adults and families studying together — the same verified content, paced for grown-up life.",
+      guardianNote: null,
+    },
   ];
   for (const p of pathwayData) {
     await prisma.learningPathway.upsert({
       where: { slug: p.slug },
-      update: {},
+      update: { description: p.description, guardianNote: p.guardianNote },
       create: {
         slug: p.slug,
         code: p.code,
         title: p.title,
+        description: p.description,
+        guardianNote: p.guardianNote,
         ageMin: p.ageMin,
         ageMax: p.ageMax,
         order: p.order,
@@ -143,13 +245,18 @@ async function main() {
 
   const course = await prisma.course.upsert({
     where: { code: "A01" },
-    update: { status: "PLANNED" },
+    update: {
+      status: "PLANNED",
+      summary:
+        "The programme's opening course: a gentle first introduction to knowing Allah, written in Urdu for Young Explorers with the Arabic sources and English support. Content is being prepared and reviewed.",
+    },
     create: {
       schoolId: schoolA.id,
       code: "A01",
       slug: "a01-knowing-allah",
       title: "Knowing Allah",
-      summary: `Demonstration course seeded from the project blueprint. ${BLUEPRINT_NOTE}`,
+      summary:
+        "The programme's opening course: a gentle first introduction to knowing Allah, written in Urdu for Young Explorers with the Arabic sources and English support. Content is being prepared and reviewed.",
       difficulty: "beginner",
       primaryLanguageId: "ur",
       targetAgeNote: "7–10",
@@ -171,12 +278,16 @@ async function main() {
 
   await prisma.book.upsert({
     where: { code: "YE-01" },
-    update: {},
+    update: {
+      summary:
+        "The programme's first Urdu book — My First Journey: Knowing Allah. Chapters are being written and reviewed through the scholarly workflow; the book opens in the library when complete.",
+    },
     create: {
       code: "YE-01",
       slug: "ye-01",
       title: "میرا پہلا سفر: اللہ تعالیٰ کی معرفت",
-      summary: `Initial demonstration book seeded from the project blueprint; content will be added progressively through the CMS. ${BLUEPRINT_NOTE}`,
+      summary:
+        "The programme's first Urdu book — My First Journey: Knowing Allah. Chapters are being written and reviewed through the scholarly workflow; the book opens in the library when complete.",
       courseId: course.id,
       pathwayId: youngExplorers.id,
       order: 1,

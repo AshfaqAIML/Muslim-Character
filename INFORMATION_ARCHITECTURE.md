@@ -1,6 +1,6 @@
 # INFORMATION_ARCHITECTURE — The Muslim Generation
 
-**Status:** Phase 4 of 15 complete
+**Status:** Phase 5 of 15 complete (public website)
 **Last updated:** 2026-12-16
 
 This document is the single source of truth for the platform's information architecture:
@@ -27,24 +27,24 @@ The architecture must serve, in order of priority:
 ## 2. Route tree
 
 ```
-/                                   Home                          (public)   Phase 5
-/about                              About the Programme          (public)   Phase 5
-├─ /about/mission                   Our Mission                  (public)   Phase 5
-└─ /about/philosophy               Educational Philosophy       (public)   Phase 5
-/schools                            Our Schools directory        (public)   Phase 6
-└─ /schools/[school]                School landing page          (public)   Phase 6
-/pathways                           Learning Pathways overview   (public)   Phase 6
-└─ /pathways/[pathway]              Pathway detail               (public)   Phase 6
-/courses                            Course Catalogue             (public)   Phase 6
+/                                   Home                          (public)   live
+/about                              About the Programme          (public)   live
+├─ /about/mission                   Our Mission                  (public)   live
+└─ /about/philosophy               Educational Philosophy       (public)   live
+/schools                            Our Schools directory        (public)   live
+└─ /schools/[school]                School landing page          (public)   live
+/pathways                           Learning Pathways overview   (public)   live
+└─ /pathways/[pathway]              Pathway detail               (public)   live
+/courses                            Course Catalogue (listing)   (public)   live
 └─ /courses/[course]                Course page (all sections)   (public)   Phase 6
 /library                            Digital Library index        (public)   Phase 7
 ├─ /library/[book]                  Book detail + TOC            (public)   Phase 7
 └─ /read/[book]/[chapter]           Immersive reader             (public)   Phase 7
 /resources                          Learning Resources           (public)   Phase 6
-/contact                            Contact                      (public)   Phase 5
-/faq                                Frequently Asked Questions   (public)   Phase 5
-/privacy                            Privacy (child privacy)      (public)   Phase 5
-/terms                              Terms of use                 (public)   Phase 5
+/contact                            Contact                      (public)   live
+/faq                                Frequently Asked Questions   (public)   live
+/privacy                            Privacy (child privacy)      (public)   live
+/terms                              Terms of use                 (public)   live
 /design-system                      Design system showcase       (public)   Phase 4
 /login                              Sign in                      (auth)     Phase 10
 /register                           Create account               (auth)     Phase 10

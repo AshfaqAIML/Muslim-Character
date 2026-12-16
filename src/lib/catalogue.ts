@@ -30,7 +30,14 @@ export const schoolInclude = {
   courses: {
     where: { ...notDeleted, status: { in: CATALOGUE_STATUSES } },
     orderBy: { order: "asc" as const },
-    include: { pathways: { include: { pathway: true } } },
+    include: {
+      pathways: { include: { pathway: true } },
+      books: {
+        where: { ...notDeleted, status: { in: CATALOGUE_STATUSES } },
+        orderBy: { order: "asc" as const },
+        include: { course: true },
+      },
+    },
   },
 } as const;
 
@@ -82,9 +89,21 @@ export const pathwayInclude = {
   courses: {
     include: {
       course: {
-        include: { school: true, pathways: { include: { pathway: true } } },
+        include: {
+          school: true,
+          pathways: { include: { pathway: true } },
+          books: {
+            where: { ...notDeleted, status: { in: CATALOGUE_STATUSES } },
+            orderBy: { order: "asc" as const },
+          },
+        },
       },
     },
+  },
+  books: {
+    where: { ...notDeleted, status: { in: CATALOGUE_STATUSES } },
+    orderBy: { order: "asc" as const },
+    include: { course: true },
   },
 } as const;
 

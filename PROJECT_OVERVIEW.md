@@ -1,6 +1,6 @@
 # PROJECT_OVERVIEW — The Muslim Generation
 
-**Status:** Phase 4 of 15 complete (brand identity and design system)
+**Status:** Phase 5 of 15 complete (public website and homepage)
 **Last updated:** 2026-12-16
 
 ---

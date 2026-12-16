@@ -1,146 +1,392 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import {
+  BookOpen,
+  ClipboardCheck,
+  GraduationCap,
+  MoonStar,
+  ShieldCheck,
+  Sparkles,
+  type LucideIcon,
+} from "lucide-react";
+
+import { BookCard } from "@/components/domain/book-card";
+import { CourseCard } from "@/components/domain/course-card";
+import { PathwayCard } from "@/components/domain/pathway-card";
+import {
+  PatternCorner,
+  PatternLattice,
+  StarMark,
+} from "@/components/domain/pattern";
+import { SchoolCard } from "@/components/domain/school-card";
+import { SectionHeading } from "@/components/site/section-heading";
+import { BookCover } from "@/components/domain/book-cover";
+import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/config/site";
+import {
+  experienceSectionContent,
+  featuredSectionContent,
+  finalCtaContent,
+  heroContent,
+  missionContent,
+  pathwaysSectionContent,
+  philosophySectionContent,
+  schoolsSectionContent,
+} from "@/config/home";
+import { listCourses, listPathways, listSchools } from "@/lib/catalogue";
+import { listBooks } from "@/lib/library";
 
 /**
- * Phase 1 placeholder homepage.
- *
- * This page exists only to confirm the foundation is running. The real
- * public website and homepage are designed and built in Phase 5.
+ * Live catalogue data (schools, pathways, courses, books): render at
+ * request time via a blocking route — never baked at build time.
  */
+export const instant = false;
 
-const foundationItems = [
-  {
-    label: "Framework",
-    value: "Next.js 16 (App Router) + React 19 + TypeScript",
-  },
-  { label: "Styling", value: "Tailwind CSS v4 (design system arrives in Phase 4)" },
-  {
-    label: "Database",
-    value: "Prisma 6 — 40-model schema, migrated and seeded (blueprint structure only)",
-  },
-  { label: "Package manager", value: "npm" },
-  {
-    label: "Documentation",
-    value: "Project overview, architecture, roadmap, design and content guides",
-  },
-];
+export const metadata: Metadata = {
+  title: { absolute: siteConfig.name },
+  description: siteConfig.description,
+};
 
-const roadmap = [
-  { phase: 1, title: "Repository inspection and technical planning", done: true },
-  { phase: 2, title: "Information architecture and sitemap", done: true },
-  { phase: 3, title: "Database design and application architecture", done: true },
-  { phase: 4, title: "Brand identity and design system", done: true },
-  { phase: 5, title: "Public website and homepage", done: false },
-  { phase: 6, title: "Schools, pathways and course catalogue", done: false },
-  { phase: 7, title: "Digital library and reading experience", done: false },
-  { phase: 8, title: "Content management system", done: false },
-  { phase: 9, title: "Scholarly review workflow", done: false },
-  { phase: 10, title: "Authentication and learning dashboards", done: false },
-  { phase: 11, title: "Progress and assessments", done: false },
-  { phase: 12, title: "Multilingual and accessibility", done: false },
-  { phase: 13, title: "Search and platform services", done: false },
-  { phase: 14, title: "UI/UX refinement and responsive audit", done: false },
-  { phase: 15, title: "Security, testing and deployment", done: false },
-];
+const experienceIcons: Record<string, LucideIcon> = {
+  read: BookOpen,
+  learn: GraduationCap,
+  practise: Sparkles,
+  assess: ClipboardCheck,
+  reflect: MoonStar,
+};
 
-export default function Home() {
+/** Human age label from a pathway's age range. */
+function ageLabel(min: number | null, max: number | null): string {
+  if (min !== null && max !== null) return `Ages ${min}–${max}`;
+  return "Adults & families";
+}
+
+/** Courses visible in a public pathway listing (planned entries included honestly). */
+const CATALOGUE_STATUSES = new Set(["PLANNED", "PUBLISHED"]);
+
+export default async function HomePage() {
+  const [schools, pathways, courses, books] = await Promise.all([
+    listSchools(),
+    listPathways(),
+    listCourses(),
+    listBooks(),
+  ]);
+
+  const featuredCourses = courses.slice(0, 3);
+  const featuredBooks = books.slice(0, 2);
+
   return (
-    <div className="flex flex-1 flex-col bg-white font-sans text-neutral-900">
-      <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col px-6 py-16 sm:py-24">
-        <header className="flex flex-col gap-4 border-b border-neutral-200 pb-10">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-800">
-            Database architecture complete
-          </p>
-          <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">
-            {siteConfig.name}
-          </h1>
-          <p className="max-w-2xl text-lg leading-relaxed text-neutral-600">
-            {siteConfig.tagline}
-          </p>
-        </header>
+    <>
+      {/* 1 — Hero */}
+      <section aria-labelledby="hero-heading">
+        <div className="mx-auto grid w-full max-w-(--container-wide) items-center gap-12 px-4 py-14 sm:px-6 md:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:py-24">
+          <div className="flex max-w-2xl animate-rise flex-col items-start gap-6">
+            <p className="flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.18em] text-primary text-balance">
+              <StarMark className="size-4 shrink-0 text-gold-500" />
+              {heroContent.eyebrow}
+            </p>
+            <h1
+              id="hero-heading"
+              className="text-display font-serif text-foreground"
+            >
+              {heroContent.headline}
+            </h1>
+            <p
+              lang="ur"
+              dir="rtl"
+              className="font-urdu text-[1.65rem] leading-[2.1] text-primary md:text-3xl md:leading-[2] dark:text-brand-200"
+            >
+              {heroContent.headlineUrdu}
+            </p>
+            <p className="max-w-xl text-lg leading-relaxed text-muted-foreground">
+              {heroContent.description}
+            </p>
+            <div className="flex flex-wrap items-center gap-3">
+              <Button asChild size="lg">
+                <Link href={heroContent.primaryCta.href}>
+                  {heroContent.primaryCta.label}
+                </Link>
+              </Button>
+              <Button asChild size="lg" variant="outline">
+                <Link href={heroContent.secondaryCta.href}>
+                  {heroContent.secondaryCta.label}
+                </Link>
+              </Button>
+            </div>
+            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+              {heroContent.statusNote}
+            </p>
+          </div>
 
-        <section className="grid gap-12 border-b border-neutral-200 py-12 lg:grid-cols-2">
-          <div>
-            <h2 className="text-sm font-semibold uppercase tracking-[0.15em] text-neutral-500">
-              Technical foundation
-            </h2>
-            <dl className="mt-6 flex flex-col gap-5">
-              {foundationItems.map((item) => (
-                <div key={item.label} className="flex flex-col gap-1">
-                  <dt className="text-sm font-medium text-neutral-500">{item.label}</dt>
-                  <dd className="text-base text-neutral-900">{item.value}</dd>
+          {/* Premium visual: the programme's first book on an emerald panel */}
+          <div className="relative mx-auto w-full max-w-md animate-fade-in lg:max-w-none">
+            <div className="relative overflow-hidden rounded-xl bg-brand-900 p-8 shadow-lg md:p-12">
+              <div className="absolute inset-0 text-brand-300/10" aria-hidden="true">
+                <PatternLattice />
+              </div>
+              <PatternCorner className="absolute start-5 top-5 size-8 text-gold-400/60" />
+              <PatternCorner className="absolute end-5 top-5 size-8 text-gold-400/60" flipX />
+              <PatternCorner className="absolute start-5 bottom-5 size-8 text-gold-400/60" flipY />
+              <PatternCorner className="absolute end-5 bottom-5 size-8 text-gold-400/60" flipX flipY />
+
+              <div className="relative flex flex-col items-center gap-8">
+                <BookCover
+                  title={siteConfig.demonstrationCourse.book.titleUr}
+                  code={siteConfig.demonstrationCourse.book.code}
+                  size="lg"
+                  className="shadow-xl"
+                />
+                <div className="flex flex-col items-center gap-3 text-center">
+                  <span className="rounded-sm border border-gold-400/40 px-2.5 py-1 text-xs font-medium text-gold-200">
+                    In preparation
+                  </span>
+                  <p className="max-w-xs text-sm leading-relaxed text-brand-200">
+                    {heroContent.panelCaption}
+                  </p>
                 </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 2 — Educational mission */}
+      <section aria-labelledby="mission-heading" className="border-y border-border">
+        <div className="mx-auto w-full max-w-(--container-wide) px-4 py-16 sm:px-6 md:py-24">
+          <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+            <SectionHeading
+              eyebrow={missionContent.eyebrow}
+              title={missionContent.title}
+            />
+            <div className="flex flex-col gap-5">
+              {missionContent.paragraphs.map((paragraph) => (
+                <p key={paragraph.slice(0, 24)} className="text-base leading-relaxed text-foreground/90">
+                  {paragraph}
+                </p>
               ))}
-            </dl>
+            </div>
           </div>
 
-          <div>
-            <h2 className="text-sm font-semibold uppercase tracking-[0.15em] text-neutral-500">
-              Implementation phases
-            </h2>
-            <ol className="mt-6 flex flex-col">
-              {roadmap.map((item) => (
-                <li
-                  key={item.phase}
-                  className="flex items-center gap-4 border-b border-neutral-100 py-3 last:border-none"
-                >
-                  <span
-                    className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-semibold ${
-                      item.done
-                        ? "bg-emerald-800 text-white"
-                        : "border border-neutral-300 text-neutral-400"
-                    }`}
-                    aria-hidden="true"
-                  >
-                    {item.phase}
+          <dl className="mt-14 grid gap-8 border-t border-border pt-10 sm:grid-cols-3">
+            {missionContent.facts.map((fact) => (
+              <div key={fact.label} className="flex flex-col gap-2">
+                <dt className="font-serif text-5xl font-semibold leading-none text-primary dark:text-brand-300">
+                  {fact.value}
+                </dt>
+                <dd className="flex flex-col gap-1">
+                  <span className="text-sm font-semibold text-foreground">{fact.label}</span>
+                  <span className="text-sm leading-relaxed text-muted-foreground">
+                    {fact.detail}
                   </span>
-                  <span
-                    className={
-                      item.done
-                        ? "text-base font-medium text-neutral-900"
-                        : "text-base text-neutral-500"
-                    }
-                  >
-                    {item.title}
-                  </span>
-                </li>
-              ))}
-            </ol>
-          </div>
-        </section>
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
 
-        <section className="py-12">
-          <h2 className="text-sm font-semibold uppercase tracking-[0.15em] text-neutral-500">
-            Initial demonstration course
-          </h2>
-          <div className="mt-6 rounded-xl border border-neutral-200 bg-neutral-50 p-6 sm:p-8">
-            <p className="text-xs font-semibold uppercase tracking-[0.15em] text-emerald-800">
-              {siteConfig.demonstrationCourse.code} — {siteConfig.demonstrationCourse.name}
-            </p>
-            <p className="mt-3 text-2xl font-medium" lang="ur" dir="rtl">
-              {siteConfig.demonstrationCourse.book.titleUr}
-            </p>
-            <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-              Book {siteConfig.demonstrationCourse.book.code} · Pathway:{" "}
-              {siteConfig.demonstrationCourse.pathway} (
-              {siteConfig.demonstrationCourse.targetAge} years) · Primary language:{" "}
-              {siteConfig.demonstrationCourse.primaryLanguage}, supporting:{" "}
-              {siteConfig.demonstrationCourse.supportingLanguage}
-            </p>
+      {/* 3 — Learning pathways */}
+      <section aria-labelledby="pathways-heading" className="bg-muted/50">
+        <div className="mx-auto w-full max-w-(--container-wide) px-4 py-16 sm:px-6 md:py-24">
+          <div className="flex flex-col gap-4">
+            <SectionHeading
+              eyebrow={pathwaysSectionContent.eyebrow}
+              title={pathwaysSectionContent.title}
+              description={pathwaysSectionContent.description}
+            />
           </div>
-          <p className="mt-6 max-w-2xl text-sm leading-relaxed text-neutral-500">
-            All educational content will be managed through the content management system.
-            Unfinished courses and books appear as editable planned entries — never invented.
-            This page will be replaced by the real homepage in Phase 5.
+          <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {pathways.map((pathway, index) => (
+              <li key={pathway.id} className="h-full">
+                <PathwayCard
+                  code={pathway.code}
+                  title={pathway.title}
+                  ageLabel={ageLabel(pathway.ageMin, pathway.ageMax)}
+                  description={pathway.description}
+                  courseCount={
+                    pathway.courses.filter((cp) => CATALOGUE_STATUSES.has(cp.course.status)).length
+                  }
+                  href={`/pathways/${pathway.slug}`}
+                  tone={Math.min(index + 1, 5) as 1 | 2 | 3 | 4 | 5}
+                />
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* 4 — Our schools */}
+      <section aria-labelledby="schools-heading">
+        <div className="mx-auto w-full max-w-(--container-wide) px-4 py-16 sm:px-6 md:py-24">
+          <SectionHeading
+            eyebrow={schoolsSectionContent.eyebrow}
+            title={schoolsSectionContent.title}
+            description={schoolsSectionContent.description}
+          />
+          <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {schools.map((school) => (
+              <li key={school.id} className="h-full">
+                <SchoolCard
+                  code={school.code}
+                  title={school.title}
+                  focus={school.focus}
+                  publishedCourses={
+                    school.courses.filter((course) => course.status === "PUBLISHED").length
+                  }
+                  plannedCourses={
+                    school.courses.filter((course) => course.status === "PLANNED").length
+                  }
+                  href={`/schools/${school.slug}`}
+                />
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* 5 — Featured learning */}
+      <section aria-labelledby="featured-heading" className="bg-muted/50">
+        <div className="mx-auto w-full max-w-(--container-wide) px-4 py-16 sm:px-6 md:py-24">
+          <SectionHeading
+            eyebrow={featuredSectionContent.eyebrow}
+            title={featuredSectionContent.title}
+            description={featuredSectionContent.description}
+          />
+          <div className="mt-10 grid gap-5 lg:grid-cols-2">
+            {featuredCourses.map((course) => (
+              <CourseCard
+                key={course.id}
+                code={course.code}
+                title={course.title}
+                description={course.summary ?? undefined}
+                schoolName={course.school.title}
+                pathwayNames={course.pathways.map((cp) => cp.pathway.title)}
+                status={course.status as "PLANNED" | "PUBLISHED"}
+                bookCount={course.books.length}
+                href={course.status === "PUBLISHED" ? `/courses/${course.slug}` : undefined}
+                className="bg-card"
+              />
+            ))}
+            {featuredBooks.map((book) => (
+              <BookCard
+                key={book.id}
+                code={book.code}
+                title={book.title}
+                summary={book.summary ?? undefined}
+                status={book.status as "PLANNED" | "PUBLISHED"}
+                courseName={book.course?.title ?? null}
+                pathwayName={book.pathway?.title ?? null}
+                className="bg-card"
+              />
+            ))}
+          </div>
+          <p className="mt-8 flex max-w-2xl items-start gap-2.5 text-sm leading-relaxed text-muted-foreground">
+            <ShieldCheck className="mt-0.5 size-4 shrink-0 text-gold-600 dark:text-gold-400" aria-hidden="true" />
+            {featuredSectionContent.honestyNote}
           </p>
-        </section>
-      </main>
+        </div>
+      </section>
 
-      <footer className="border-t border-neutral-200 py-8">
-        <p className="mx-auto max-w-5xl px-6 text-sm text-neutral-500">
-          {siteConfig.name} — Phase 4 of 15 · Foundation, architecture, data layer and
-          design system — see <a href="/design-system" className="font-medium text-emerald-800 underline underline-offset-4">the living style guide</a>
-        </p>
-      </footer>
-    </div>
+      {/* 6 — Learning experience */}
+      <section aria-labelledby="experience-heading">
+        <div className="mx-auto w-full max-w-(--container-wide) px-4 py-16 sm:px-6 md:py-24">
+          <SectionHeading
+            eyebrow={experienceSectionContent.eyebrow}
+            title={experienceSectionContent.title}
+            description={experienceSectionContent.description}
+          />
+          <ol className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-5 lg:gap-6">
+            {experienceSectionContent.steps.map((step, index) => {
+              const Icon = experienceIcons[step.key] ?? BookOpen;
+              return (
+                <li key={step.key} className="flex flex-col gap-3">
+                  <div className="flex items-center gap-3">
+                    <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-secondary text-primary dark:bg-brand-900/70 dark:text-brand-300">
+                      <Icon className="size-5" aria-hidden="true" />
+                    </span>
+                    <span className="font-mono text-xs font-medium tracking-wider text-muted-foreground">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                  </div>
+                  <h3 className="font-serif text-lg font-semibold text-foreground">{step.title}</h3>
+                  <p className="text-sm leading-relaxed text-muted-foreground">
+                    {step.description}
+                  </p>
+                </li>
+              );
+            })}
+          </ol>
+        </div>
+      </section>
+
+      {/* 7 — Educational philosophy */}
+      <section aria-labelledby="philosophy-heading" className="bg-muted/50">
+        <div className="mx-auto w-full max-w-(--container-wide) px-4 py-16 sm:px-6 md:py-24">
+          <SectionHeading
+            eyebrow={philosophySectionContent.eyebrow}
+            title={philosophySectionContent.title}
+            description={philosophySectionContent.description}
+          />
+          <ul className="mt-12 grid gap-x-8 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
+            {philosophySectionContent.values.map((value) => (
+              <li key={value.title} className="flex flex-col gap-3">
+                <StarMark className="size-5 text-gold-500" />
+                <h3 className="font-serif text-lg font-semibold text-foreground">
+                  {value.title}
+                </h3>
+                <p className="text-sm leading-relaxed text-muted-foreground">
+                  {value.description}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* 8 — Final call to action */}
+      <section aria-labelledby="cta-heading">
+        <div className="mx-auto w-full max-w-(--container-wide) px-4 py-16 sm:px-6 md:py-24">
+          <div className="relative overflow-hidden rounded-xl bg-brand-900 px-6 py-14 text-center shadow-lg md:px-12 md:py-20">
+            <div className="absolute inset-0 text-brand-300/10" aria-hidden="true">
+              <PatternLattice />
+            </div>
+            <PatternCorner className="absolute start-5 top-5 size-8 text-gold-400/60" />
+            <PatternCorner className="absolute end-5 top-5 size-8 text-gold-400/60" flipX />
+            <PatternCorner className="absolute start-5 bottom-5 size-8 text-gold-400/60" flipY />
+            <PatternCorner className="absolute end-5 bottom-5 size-8 text-gold-400/60" flipX flipY />
+
+            <div className="relative mx-auto flex max-w-2xl flex-col items-center gap-6">
+              <StarMark className="size-7 text-gold-400" />
+              <h2
+                id="cta-heading"
+                className="font-serif text-3xl font-semibold leading-tight tracking-tight text-brand-50 md:text-4xl"
+              >
+                {finalCtaContent.title}
+              </h2>
+              <p className="text-base leading-relaxed text-brand-200">
+                {finalCtaContent.description}
+              </p>
+              <div className="flex flex-wrap items-center justify-center gap-3">
+                <Button asChild size="lg" variant="gold">
+                  <Link href={finalCtaContent.primaryCta.href}>
+                    {finalCtaContent.primaryCta.label}
+                  </Link>
+                </Button>
+                <Button
+                  asChild
+                  size="lg"
+                  variant="outline"
+                  className="border-brand-200/40 text-brand-100 hover:bg-white/10 hover:text-white"
+                >
+                  <Link href={finalCtaContent.secondaryCta.href}>
+                    {finalCtaContent.secondaryCta.label}
+                  </Link>
+                </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
   );
 }

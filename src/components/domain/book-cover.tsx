@@ -68,7 +68,8 @@ export function BookCover({
             lang={titleLang}
             dir={isRtl ? "rtl" : "ltr"}
             className={cn(
-              "font-urdu text-primary-foreground [text-shadow:0_1px_2px_rgb(0_0_0/0.25)]",
+              // Fixed ivory on the printed emerald cover — never theme tokens
+              "font-urdu text-brand-50 [text-shadow:0_1px_2px_rgb(0_0_0/0.25)]",
               isRtl ? "" : "font-serif",
               s.title,
             )}

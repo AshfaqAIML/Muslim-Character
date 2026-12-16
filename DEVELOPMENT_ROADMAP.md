@@ -92,12 +92,18 @@ data model; everything after 8 assumes published content structures exist.
   - [x] Component gallery page in admin or storybook-style route for verification
 
 - **Phase 5 — Public website**
-  - [ ] Real homepage replaces the Phase 1 placeholder
-  - [ ] Header, footer, about, contact and legal pages
-  - [ ] Responsive and type-checked; smoke-tested against seeded data
+  - [x] Real homepage replaces the Phase 1 placeholder (all nine blueprint sections: hero, mission,
+        pathways, schools, featured learning, learning experience, philosophy, final CTA, footer)
+  - [x] Header, footer, about (+ mission, philosophy), schools directory and landing pages,
+        pathways overview and detail pages, course catalogue listing, contact, FAQ and legal pages
+  - [x] Loading, error and not-found states (incl. proxy slug gate for scanner junk and noindexed
+        branded 404 under PPR — documented limitation)
+  - [x] Responsive and type-checked; smoke-tested against seeded data
+        (`scripts/verify-phase5.ts`: 22 routes, 25 internal links; VLM visual audit light/dark/mobile)
 
 - **Phase 6 — Catalogue**
-  - [ ] Schools directory, pathway pages, course detail pages driven by the database
+  - [ ] Course detail pages (`/courses/[course]`) driven by the database
+  - [ ] Catalogue search/filtering (school, pathway, language, status) and learning resources page
   - [ ] "Planned" states for unpublished courses/books — never invented content
 
 - **Phase 7 — Library and reader**
@@ -147,6 +153,7 @@ data model; everything after 8 assumes published content structures exist.
 | 2 | 2026-12-16 | `tsc --noEmit` clean · `eslint src` clean · production build succeeds · routes `/`, `/dashboard`, `/admin` resolve · preview check `ready` |
 | 3 | 2026-12-16 | `prisma validate` clean · migration applied (40 tables) · seed idempotent · `scripts/verify-phase3.ts` 27/27 checks pass · `tsc`/`eslint`/build clean · preview check `ready` |
 | 4 | 2026-12-16 | Phase 4 — TypeScript strict pass; ESLint pass (0 problems); production build pass (/, /admin, /dashboard, /design-system prerendered); dev server 200; `scripts/verify-phase4.ts` all checks pass (token drift + WCAG AA contrast for light/dark semantics and fixed surfaces, incl. form-boundary 3:1); agent-browser visual audit of /design-system in light, dark and mobile (390px) — Urdu Nastaliq and Arabic Amiri rendering, patterns, cards verified; two audit defects found and fixed (PatternDivider SVG gradients not painting; dark-mode hero panel fixed-surface contrast) and re-verified to visual PASS. |
+| 5 | 2026-12-16 | Phase 5 — TypeScript strict pass; ESLint pass (0 problems); production build pass (19 routes; public tree request-time rendered via `instant = false`); dev server 200; `scripts/verify-phase5.ts` all 52 checks pass (22 routes resolve, bot-junk 404 via `src/proxy.ts`, branded noindexed not-found on param routes, seeded content + Urdu RTL markup present, per-page titles, 25 internal links resolve); behaviour confirmed on a clean `next start` production server; VLM visual audit (homepage light/dark/mobile, schools light+dark, pathway, about, FAQ, privacy, 404) — audit defects found and fixed (dev-facing seed copy leaking into public cards, BookCover dark-mode title using semantic token, hero Urdu size/brightness, footer dim text, eyebrow wrap) and re-verified to PASS. Known documented limitation: notFound() on dynamic-param routes under Cache Components/PPR cannot change the committed 200 status (see TECHNICAL_ARCHITECTURE.md §11). |
 
 ## Change log
 
@@ -156,3 +163,4 @@ data model; everything after 8 assumes published content structures exist.
 | 2026-12-16 | Phase 2 completed: complete information architecture designed and documented (route tree, URL rules, page content models, navigation model, route protection map, eight user journeys, visual sitemap); route-group skeletons `(public)`, `(app)`, `admin` created with stub pages. |
 | 2026-12-16 | Phase 3 completed: 40-model Prisma schema designed and migrated (catalogue, library, content blocks, references, RBAC, progress, assessments, workflow, audit); Zod validation layer with 20 block schemas and status transitions; service layer (db singleton, catalogue, library); labelled seed (blueprint structure only); DATABASE_DESIGN.md; 27-check smoke test passing. |
 | 2026-12-16 | Phase 4 completed: Tailwind v4 token system (emerald/ivory/gold, light+dark); webfonts (Source Serif 4, Geist, Noto Nastaliq Urdu, Amiri); 20 UI primitives on Radix + CVA (shadcn-CLI fallback executed); site + domain components (header, theme toggle, course card, typographic book cover, lesson list, reader controls, search, stat card, khatam patterns); no-flash theme controller; /design-system living style guide; scripts/verify-phase4.ts verifier; brand guidelines in DESIGN_GUIDELINES.md. |
+| 2026-12-16 | Phase 5 completed: full public website — nine-section homepage, about/mission/philosophy, schools directory + five landing pages, pathways overview + five detail pages, course catalogue listing, contact, FAQ, privacy and terms; site header/footer wired to DB navigation with skip link; structured content configs (home, about, faq, policies) keeping copy out of layouts; new domain components (school, pathway and book cards, section/page headers, policy renderer); loading/error/not-found states incl. root 404; `src/proxy.ts` slug syntax gate (404 for scanner junk) with noindexed branded not-found for plausible unknown slugs (PPR limitation documented); seed extended with structural school/pathway descriptions and user-facing demonstration copy; `scripts/verify-phase5.ts` route/content/link verifier. |

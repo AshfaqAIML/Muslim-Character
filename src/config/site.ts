@@ -48,6 +48,50 @@ export const siteConfig = {
     originalTexts: "ar",
     supplementary: "en",
   },
+
+  /**
+   * Contact channels.
+   *
+   * Deployment configuration: the email address is derived from the platform
+   * domain and must be confirmed per environment before launch.
+   */
+  contact: {
+    email: "info@themuslimgeneration.org",
+    responseNote:
+      "We read every message and reply as soon as we can, usually within a few days.",
+    /** Topics the contact channel accepts (shown on /contact and in the footer). */
+    topics: [
+      {
+        title: "General enquiries",
+        description:
+          "Questions about the programme, the schools, the pathways or working with us.",
+      },
+      {
+        title: "Feedback on the platform",
+        description:
+          "Reports of technical problems, translation issues or suggestions for improvement.",
+      },
+      {
+        title: "Religious content corrections",
+        description:
+          "Concerns about any Quran or Hadith quotation. Every report is routed to the scholarly review workflow before a change is published.",
+      },
+    ],
+  },
+
+  /** Primary navigation for the public website (order matters). */
+  navigation: {
+    primary: [
+      { label: "About", href: "/about" },
+      { label: "Schools", href: "/schools" },
+      { label: "Pathways", href: "/pathways" },
+      { label: "Courses", href: "/courses" },
+      { label: "FAQ", href: "/faq" },
+      { label: "Contact", href: "/contact" },
+    ] as ReadonlyArray<{ label: string; href: string }>,
+    /** Header call to action. */
+    cta: { label: "Start learning", href: "/courses" },
+  },
 } as const;
 
 export type SiteConfig = typeof siteConfig;

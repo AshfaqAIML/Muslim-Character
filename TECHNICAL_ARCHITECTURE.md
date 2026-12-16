@@ -208,10 +208,20 @@ compromise. Future shadcn additions can be ported manually the same way if neede
 
 ## 11. Known limitations (honest status)
 
-- No application features exist yet beyond the placeholder homepage — by design, Phase 1
-  is planning and foundation only.
-- `prisma/schema.prisma` has no models yet; the database file is empty.
+- **notFound() status under Cache Components/PPR (Phase 5):** on dynamic-param routes
+  (`/schools/[school]`, `/pathways/[pathway]`), Next 16 commits the streaming shell
+  (HTTP 200) before the page runs, so `notFound()` cannot change the status code
+  (`dynamicParams = false` was removed under Cache Components; framework fix in progress —
+  github.com/vercel/next.js/discussions/98310). Mitigations shipped in Phase 5:
+  `src/proxy.ts` answers invalid slug syntax with a real 404 before routing, and the
+  branded not-found boundary is `noindex`, so unknown URLs are never indexed. Revisit
+  when the framework API lands.
+- The public website is request-time rendered (`instant = false` on catalogue routes) —
+  correct for CMS-driven content, but without static-shell caching. Performance
+  optimisation (cached holes, `"use cache"`) is deliberately deferred to Phase 14.
 - The `shadcn` CLI does not work in the sandbox; component sources are vendored and
   future additions must be ported manually (see §7).
-- No tests exist yet; Vitest/Playwright arrive with Phase 15 (with earlier smoke tests from
-  Phase 5 onward as features land).
+- No unit/E2E test suites yet; Vitest/Playwright arrive with Phase 15 (phase smoke
+  tests exist: `scripts/verify-phase3.ts`, `verify-phase4.ts`, `verify-phase5.ts`).
+- The contact email in `src/config/site.ts` is deployment configuration derived from the
+  platform name — confirm the real address per environment before launch.
