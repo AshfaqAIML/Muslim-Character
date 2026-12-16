@@ -1,25 +1,962 @@
-// The Muslim Generation — Prisma schema
+// The Muslim Generation — Prisma schema (Phase 3)
 //
-// Phase 1 (foundation): only the datasource and generator are configured.
-// The full educational data model (programmes, schools, courses, pathways,
-// books, volumes, units, chapters, lessons, content blocks, users, roles,
-// progress, assessments, media, review workflow) is designed in Phase 3
-// ("Database design and application architecture") and must follow the
-// portability rules documented in TECHNICAL_ARCHITECTURE.md:
+// Portability rules (SQLite dev / PostgreSQL production — see
+// TECHNICAL_ARCHITECTURE.md §4):
+//   1. No native Prisma enums — status/type fields are Strings validated by
+//      Zod at the service layer (src/lib/validation).
+//   2. No scalar lists — repeating data is a relation table.
+//   3. No Json fields — structured payloads are stored as serialized JSON in
+//      String columns, parsed/validated by Zod helpers.
+//   4. Portable scalar types only (String, Int, Float, Boolean, DateTime).
 //
-//   - No native Prisma enums (unsupported on SQLite); use String fields
-//     with Zod-validated allowed values so the schema stays portable
-//     between the sandbox SQLite database and production PostgreSQL.
-//   - No scalar lists / arrays; use relation tables.
-//   - Avoid Json fields; store serialised JSON in String columns with
-//     application-layer (de)serialisation.
-//   - All timestamps as DateTime with defaults.
+// Publishing statuses (CONTENT_ARCHITECTURE.md §7):
+//   PLANNED → DRAFT → IN_PROGRESS → PENDING_REVIEW → APPROVED → PUBLISHED → ARCHIVED
+//
+// Soft deletion: `deletedAt DateTime?` on catalogue/content/user entities.
+// Service layer filters `deletedAt: null` on every query.
+
+generator client {
+  provider = "prisma-client-js"
+}
 
 datasource db {
   provider = "sqlite"
   url      = env("DATABASE_URL")
 }
 
-generator client {
-  provider = "prisma-client-js"
+// ---------------------------------------------------------------------------
+// Identity, roles and access
+// ---------------------------------------------------------------------------
+
+model User {
+  id              String    @id @default(cuid())
+  /// Primary email (nullable for child accounts that use a username)
+  email           String?   @unique
+  /// Username for child accounts created by guardians
+  username        String?   @unique
+  passwordHash    String
+  displayName     String?
+  isActive        Boolean   @default(true)
+  emailVerifiedAt DateTime?
+  lastLoginAt     DateTime?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+  deletedAt       DateTime?
+
+  profile            UserProfile?
+  roles              UserRole[]
+  guardianLinks      GuardianRelationship[] @relation("GuardianChildren")
+  childLinks         GuardianRelationship[] @relation("GuardedChildren")
+  enrollments        CourseEnrollment[]
+  lessonProgress     LessonProgress[]
+  readingProgress    ReadingProgress[]
+  bookmarks          Bookmark[]
+  quizAttempts       QuizAttempt[]
+  submissions        AssignmentSubmission[]
+  certificates       Certificate[]
+  notifications      Notification[]
+  createdAssessments Assessment[]           @relation("AssessmentCreator")
+  createdAssignments Assignment[]           @relation("AssignmentCreator")
+  uploadedMedia      MediaAsset[]           @relation("MediaUploader")
+  reviewsGiven       ContentReview[]
+  publications       PublicationVersion[]   @relation("VersionPublisher")
+  auditLogs          AuditLog[]
+  roleGrants         UserRole[]             @relation("RoleGranter")
+  verifiedQuran      QuranReference[]       @relation("VerifiedQuran")
+  verifiedHadith     HadithReference[]      @relation("VerifiedHadith")
+  gradedSubmissions  AssignmentSubmission[] @relation("SubmissionGrader")
+
+  @@index([isActive])
+  @@index([email])
+  @@index([username])
+}
+
+model UserProfile {
+  id                  String    @id @default(cuid())
+  userId              String    @unique
+  fullName            String?
+  avatarMediaId       String?
+  /// Preferred interface language (Language.code, e.g. "ur")
+  preferredLanguageId String?
+  locale              String?
+  timezone            String?
+  /// Only collected for minors with guardian consent (children's privacy)
+  dateOfBirth         DateTime?
+  bio                 String?
+  /// Serialized JSON of notification preferences (Zod-validated)
+  notificationPrefs   String?
+  createdAt           DateTime  @default(now())
+  updatedAt           DateTime  @updatedAt
+
+  user              User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  avatarMedia       MediaAsset? @relation("UserProfileAvatar", fields: [avatarMediaId], references: [id], onDelete: SetNull)
+  preferredLanguage Language?   @relation("UserProfileLanguage", fields: [preferredLanguageId], references: [id], onDelete: SetNull)
+
+  @@index([preferredLanguageId])
+}
+
+model Role {
+  id          String   @id @default(cuid())
+  /// Stable key: student | guardian | teacher | author | scholar | editor | admin
+  key         String   @unique
+  name        String
+  description String?
+  /// System roles cannot be deleted
+  isSystem    Boolean  @default(false)
+  order       Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  users       UserRole[]
+  permissions RolePermission[]
+
+  @@index([order])
+}
+
+model UserRole {
+  id          String   @id @default(cuid())
+  userId      String
+  roleId      String
+  grantedById String?
+  grantedAt   DateTime @default(now())
+
+  user      User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  role      Role  @relation(fields: [roleId], references: [id], onDelete: Cascade)
+  grantedBy User? @relation("RoleGranter", fields: [grantedById], references: [id], onDelete: SetNull)
+
+  @@unique([userId, roleId])
+  @@index([roleId])
+}
+
+model Permission {
+  id          String   @id @default(cuid())
+  /// Stable dotted key, e.g. "content.publish"
+  key         String   @unique
+  description String?
+  isSystem    Boolean  @default(false)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  roles RolePermission[]
+
+  @@index([key])
+}
+
+model RolePermission {
+  id           String @id @default(cuid())
+  roleId       String
+  permissionId String
+
+  role       Role       @relation(fields: [roleId], references: [id], onDelete: Cascade)
+  permission Permission @relation(fields: [permissionId], references: [id], onDelete: Cascade)
+
+  @@unique([roleId, permissionId])
+  @@index([permissionId])
+}
+
+model GuardianRelationship {
+  id             String    @id @default(cuid())
+  guardianId     String
+  childId        String
+  /// parent | guardian | other (Zod-validated)
+  relation       String
+  consentGivenAt DateTime?
+  consentVersion String?
+  revokedAt      DateTime?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  guardian User @relation("GuardianChildren", fields: [guardianId], references: [id], onDelete: Cascade)
+  child    User @relation("GuardedChildren", fields: [childId], references: [id], onDelete: Cascade)
+
+  @@unique([guardianId, childId])
+  @@index([childId])
+}
+
+// ---------------------------------------------------------------------------
+// Educational catalogue: Programme → School → Course ↔ Pathway
+// ---------------------------------------------------------------------------
+
+model Programme {
+  id          String    @id @default(cuid())
+  slug        String    @unique
+  title       String
+  description String?
+  order       Int       @default(0)
+  status      String    @default("DRAFT")
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  deletedAt   DateTime?
+
+  schools School[]
+
+  @@index([status])
+}
+
+model School {
+  id           String    @id @default(cuid())
+  programmeId  String
+  /// A–E
+  code         String    @unique
+  slug         String    @unique
+  title        String
+  focus        String?
+  introduction String?
+  /// Serialized JSON string array of learning objectives
+  objectives   String?
+  /// Serialized JSON string array of learning outcomes
+  outcomes     String?
+  /// How courses in this school progress (ordered note)
+  progression  String?
+  order        Int       @default(0)
+  status       String    @default("DRAFT")
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  deletedAt    DateTime?
+
+  programme Programme          @relation(fields: [programmeId], references: [id], onDelete: Restrict)
+  courses   Course[]
+  resources LearningResource[]
+
+  @@index([programmeId, status])
+  @@index([status])
+}
+
+model Course {
+  id                     String    @id @default(cuid())
+  schoolId               String
+  /// Course code, e.g. "A01" (unique, stable)
+  code                   String    @unique
+  slug                   String    @unique
+  title                  String
+  summary                String?
+  description            String?
+  /// Serialized JSON string array of objectives
+  objectives             String?
+  /// Serialized JSON string array of completion requirements
+  completionRequirements String?
+  /// beginner | intermediate | advanced (Zod-validated)
+  difficulty             String?
+  primaryLanguageId      String?
+  /// Free-text note when ages are unusual, e.g. "7–10"
+  targetAgeNote          String?
+  heroMediaId            String?
+  order                  Int       @default(0)
+  status                 String    @default("DRAFT")
+  publishedAt            DateTime?
+  createdAt              DateTime  @default(now())
+  updatedAt              DateTime  @updatedAt
+  deletedAt              DateTime?
+
+  school          School             @relation(fields: [schoolId], references: [id], onDelete: Restrict)
+  primaryLanguage Language?          @relation("CourseLanguage", fields: [primaryLanguageId], references: [id], onDelete: SetNull)
+  pathways        CoursePathway[]
+  books           Book[]
+  enrollments     CourseEnrollment[]
+  assessments     Assessment[]
+  assignments     Assignment[]
+  certificates    Certificate[]
+  resources       LearningResource[]
+
+  @@index([schoolId, status])
+  @@index([status])
+  @@index([primaryLanguageId])
+}
+
+model LearningPathway {
+  id           String    @id @default(cuid())
+  slug         String    @unique
+  /// Short code used in book codes, e.g. "YE" for Young Explorers
+  code         String    @unique
+  title        String
+  description  String?
+  /// Guidance shown to parents/guardians (youth pathways)
+  guardianNote String?
+  ageMin       Int?
+  ageMax       Int?
+  order        Int       @default(0)
+  status       String    @default("DRAFT")
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  deletedAt    DateTime?
+
+  courses CoursePathway[]
+  books   Book[]
+
+  @@index([status])
+  @@index([order])
+}
+
+model CoursePathway {
+  id        String   @id @default(cuid())
+  courseId  String
+  pathwayId String
+  createdAt DateTime @default(now())
+
+  course  Course          @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  pathway LearningPathway @relation(fields: [pathwayId], references: [id], onDelete: Cascade)
+
+  @@unique([courseId, pathwayId])
+  @@index([pathwayId])
+}
+
+// ---------------------------------------------------------------------------
+// Library: Book → Volume → Unit → Chapter → Lesson → ContentBlock
+// Volume and Unit are optional levels (see DATABASE_DESIGN.md §3).
+// ---------------------------------------------------------------------------
+
+model Book {
+  id           String    @id @default(cuid())
+  /// Book code, e.g. "YE-01" (unique, stable, used in URLs)
+  code         String    @unique
+  slug         String    @unique
+  title        String
+  summary      String?
+  description  String?
+  /// Optional: books can be standalone library items
+  courseId     String?
+  pathwayId    String?
+  coverMediaId String?
+  order        Int       @default(0)
+  status       String    @default("DRAFT")
+  publishedAt  DateTime?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  deletedAt    DateTime?
+
+  course          Course?           @relation(fields: [courseId], references: [id], onDelete: SetNull)
+  pathway         LearningPathway?  @relation(fields: [pathwayId], references: [id], onDelete: SetNull)
+  coverMedia      MediaAsset?       @relation("BookCover", fields: [coverMediaId], references: [id], onDelete: SetNull)
+  volumes         Volume[]
+  units           Unit[]
+  chapters        Chapter[]
+  readingProgress ReadingProgress[]
+
+  @@index([courseId, status])
+  @@index([pathwayId, status])
+  @@index([status])
+}
+
+model Volume {
+  id          String   @id @default(cuid())
+  bookId      String
+  title       String
+  description String?
+  order       Int      @default(0)
+  status      String   @default("DRAFT")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  book  Book   @relation(fields: [bookId], references: [id], onDelete: Cascade)
+  units Unit[]
+
+  @@index([bookId, order])
+}
+
+model Unit {
+  id          String   @id @default(cuid())
+  bookId      String
+  /// Optional: a unit may sit directly under the book (no volume)
+  volumeId    String?
+  title       String
+  description String?
+  order       Int      @default(0)
+  status      String   @default("DRAFT")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  book     Book      @relation(fields: [bookId], references: [id], onDelete: Cascade)
+  volume   Volume?   @relation(fields: [volumeId], references: [id], onDelete: Cascade)
+  chapters Chapter[]
+
+  @@index([bookId, order])
+  @@index([volumeId])
+}
+
+model Chapter {
+  id             String    @id @default(cuid())
+  bookId         String
+  /// Optional: a chapter may sit directly under the book (no unit)
+  unitId         String?
+  title          String
+  /// Unique within the book; used in reader URLs /read/[book]/[chapter]
+  slug           String
+  summary        String?
+  /// Estimated reading time in minutes
+  readingMinutes Int?
+  order          Int       @default(0)
+  status         String    @default("DRAFT")
+  publishedAt    DateTime?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+  deletedAt      DateTime?
+
+  book            Book               @relation(fields: [bookId], references: [id], onDelete: Cascade)
+  unit            Unit?              @relation(fields: [unitId], references: [id], onDelete: Cascade)
+  lessons         Lesson[]
+  blocks          ContentBlock[]
+  readingProgress ReadingProgress[]
+  resources       LearningResource[]
+  assessments     Assessment[]
+  assignments     Assignment[]
+
+  @@unique([bookId, slug])
+  @@index([bookId, order])
+  @@index([unitId, order])
+  @@index([status])
+}
+
+model Lesson {
+  id              String    @id @default(cuid())
+  chapterId       String
+  title           String
+  summary         String?
+  /// Estimated duration in minutes
+  durationMinutes Int?
+  order           Int       @default(0)
+  status          String    @default("DRAFT")
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+  deletedAt       DateTime?
+
+  chapter     Chapter            @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+  blocks      ContentBlock[]
+  progress    LessonProgress[]
+  resources   LearningResource[]
+  assessments Assessment[]
+  assignments Assignment[]
+
+  @@index([chapterId, order])
+  @@index([status])
+}
+
+/// Ordered typed content blocks — the heart of the content architecture.
+/// `data` holds a serialized JSON payload validated per `type` by the Zod
+/// schemas in src/lib/validation/blocks.ts (20 block types, see
+/// CONTENT_ARCHITECTURE.md §5). Blocks attach to a chapter directly
+/// (lessonId null) or to a lesson within that chapter.
+model ContentBlock {
+  id        String   @id @default(cuid())
+  chapterId String
+  lessonId  String?
+  /// Block type key — one of BLOCK_TYPES (Zod-validated)
+  type      String
+  order     Int      @default(0)
+  /// Serialized JSON payload, shape depends on `type`
+  data      String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  chapter Chapter @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+  lesson  Lesson? @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+
+  @@index([chapterId, order])
+  @@index([lessonId, order])
+  @@index([type])
+}
+
+// ---------------------------------------------------------------------------
+// Languages and translations
+// ---------------------------------------------------------------------------
+
+model Language {
+  id         String  @id
+  name       String
+  nameNative String
+  /// rtl | ltr (Zod-validated)
+  direction  String
+  isActive   Boolean @default(true)
+  order      Int     @default(0)
+
+  coursePrimary     Course[]      @relation("CourseLanguage")
+  profilePreference UserProfile[] @relation("UserProfileLanguage")
+  translations      Translation[]
+
+  @@index([isActive])
+}
+
+/// Entity-level localized fields (title, summary, description…).
+/// entityType: school | pathway | course | book | volume | unit | chapter |
+/// lesson | resource … (Zod-validated). entityId is the row id.
+model Translation {
+  id         String   @id @default(cuid())
+  languageId String
+  entityType String
+  entityId   String
+  /// Field key: title | summary | description | objectives …
+  field      String
+  value      String
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  language Language @relation(fields: [languageId], references: [id], onDelete: Restrict)
+
+  @@unique([languageId, entityType, entityId, field])
+  @@index([entityType, entityId])
+}
+
+// ---------------------------------------------------------------------------
+// Religious source references (reusable, verifiable quotations)
+// ---------------------------------------------------------------------------
+
+/// Canonical Quranic quotation reused by quran_quotation blocks.
+model QuranReference {
+  id                String    @id @default(cuid())
+  surahNumber       Int
+  surahName         String
+  ayahStart         Int
+  ayahEnd           Int
+  arabicText        String
+  /// Urdu translation (required before publication)
+  translationUr     String
+  /// Translation source must be named, e.g. "Kanz al-Iman" (never fabricated)
+  translationSource String?
+  translatorNote    String?
+  /// Human-readable citation, e.g. "Surah Al-Fātiḥah 1:1"
+  citation          String
+  verifiedById      String?
+  verifiedAt        DateTime?
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+  deletedAt         DateTime?
+
+  verifiedBy User? @relation("VerifiedQuran", fields: [verifiedById], references: [id], onDelete: SetNull)
+
+  @@unique([surahNumber, ayahStart, ayahEnd])
+  @@index([surahNumber])
+}
+
+/// Canonical Hadith quotation reused by hadith_quotation blocks.
+model HadithReference {
+  id            String    @id @default(cuid())
+  /// Collection name, e.g. "Sahih al-Bukhari" (never fabricated)
+  collection    String
+  bookName      String?
+  hadithNumber  String
+  narrator      String?
+  /// Grading, e.g. "Sahih" — with its source named
+  grading       String?
+  gradingSource String?
+  arabicText    String
+  translationUr String
+  /// Human-readable citation
+  citation      String
+  verifiedById  String?
+  verifiedAt    DateTime?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  deletedAt     DateTime?
+
+  verifiedBy User? @relation("VerifiedHadith", fields: [verifiedById], references: [id], onDelete: SetNull)
+
+  @@unique([collection, hadithNumber])
+  @@index([collection])
+}
+
+/// Generic bibliographic reference (books, articles, websites).
+model SourceReference {
+  id           String   @id @default(cuid())
+  citationText String
+  /// book | article | website | journal | other (Zod-validated)
+  sourceType   String
+  url          String?
+  publisher    String?
+  year         Int?
+  isbn         String?
+  notes        String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([sourceType])
+}
+
+// ---------------------------------------------------------------------------
+// Media and learning resources
+// ---------------------------------------------------------------------------
+
+model MediaAsset {
+  id              String    @id @default(cuid())
+  /// Object-storage key (S3-compatible abstraction)
+  storageKey      String
+  publicUrl       String?
+  /// image | audio | video | document (Zod-validated)
+  type            String
+  mimeType        String
+  sizeBytes       Int?
+  /// Alt text is mandatory for images (accessibility)
+  altText         String?
+  altTextEn       String?
+  caption         String?
+  width           Int?
+  height          Int?
+  durationSeconds Int?
+  uploadedById    String?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+  deletedAt       DateTime?
+
+  uploadedBy            User?                  @relation("MediaUploader", fields: [uploadedById], references: [id], onDelete: SetNull)
+  bookCovers            Book[]                 @relation("BookCover")
+  profileAvatars        UserProfile[]          @relation("UserProfileAvatar")
+  learningResources     LearningResource[]
+  assignmentSubmissions AssignmentSubmission[]
+
+  @@unique([storageKey])
+  @@index([type])
+}
+
+/// Supplementary learning resources (downloadables, links, worksheets).
+/// At least one anchor (school/course/chapter/lesson) is set — validated at
+/// the service layer.
+model LearningResource {
+  id             String    @id @default(cuid())
+  title          String
+  description    String?
+  /// pdf | worksheet | audio | video | link | template | other (Zod-validated)
+  type           String
+  schoolId       String?
+  courseId       String?
+  chapterId      String?
+  lessonId       String?
+  mediaAssetId   String?
+  externalUrl    String?
+  isDownloadable Boolean   @default(false)
+  order          Int       @default(0)
+  status         String    @default("DRAFT")
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+  deletedAt      DateTime?
+
+  school     School?     @relation(fields: [schoolId], references: [id], onDelete: Cascade)
+  course     Course?     @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  chapter    Chapter?    @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+  lesson     Lesson?     @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  mediaAsset MediaAsset? @relation(fields: [mediaAssetId], references: [id], onDelete: SetNull)
+
+  @@index([schoolId, status])
+  @@index([courseId, status])
+  @@index([type])
+}
+
+// ---------------------------------------------------------------------------
+// Learning: enrolment and progress
+// ---------------------------------------------------------------------------
+
+model CourseEnrollment {
+  id          String    @id @default(cuid())
+  userId      String
+  courseId    String
+  /// active | paused | completed (Zod-validated)
+  status      String    @default("active")
+  enrolledAt  DateTime  @default(now())
+  completedAt DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  course Course @relation(fields: [courseId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, courseId])
+  @@index([courseId, status])
+}
+
+model LessonProgress {
+  id          String    @id @default(cuid())
+  userId      String
+  lessonId    String
+  /// not_started | in_progress | completed (Zod-validated)
+  status      String    @default("not_started")
+  completedAt DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lesson Lesson @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, lessonId])
+  @@index([lessonId, status])
+}
+
+model ReadingProgress {
+  id           String   @id @default(cuid())
+  userId       String
+  chapterId    String
+  bookId       String
+  /// Serialized JSON position payload: { blockIndex, percent, scrollY }
+  positionData String?
+  lastReadAt   DateTime @default(now())
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  user    User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  chapter Chapter @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+  book    Book    @relation(fields: [bookId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, chapterId])
+  @@index([userId, lastReadAt])
+  @@index([bookId])
+}
+
+/// Polymorphic bookmark: entityType = book | chapter | lesson | resource,
+/// entityId = row id (validated at the service layer).
+model Bookmark {
+  id         String   @id @default(cuid())
+  userId     String
+  entityType String
+  entityId   String
+  label      String?
+  note       String?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, entityType, entityId])
+  @@index([entityType, entityId])
+}
+
+// ---------------------------------------------------------------------------
+// Assessments: quizzes and assignments
+// ---------------------------------------------------------------------------
+
+model Assessment {
+  id               String    @id @default(cuid())
+  courseId         String
+  /// Optional placement inside the course structure
+  chapterId        String?
+  lessonId         String?
+  /// quiz | exam (Zod-validated)
+  type             String    @default("quiz")
+  title            String
+  description      String?
+  instructions     String?
+  /// Percentage score required to pass
+  passingScore     Int?
+  maxAttempts      Int?
+  timeLimitMinutes Int?
+  shuffleQuestions Boolean   @default(false)
+  status           String    @default("DRAFT")
+  createdById      String?
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+  deletedAt        DateTime?
+
+  course    Course        @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  chapter   Chapter?      @relation(fields: [chapterId], references: [id], onDelete: SetNull)
+  lesson    Lesson?       @relation(fields: [lessonId], references: [id], onDelete: SetNull)
+  createdBy User?         @relation("AssessmentCreator", fields: [createdById], references: [id], onDelete: SetNull)
+  questions Question[]
+  attempts  QuizAttempt[]
+
+  @@index([courseId, status])
+  @@index([chapterId])
+  @@index([lessonId])
+}
+
+model Question {
+  id           String   @id @default(cuid())
+  assessmentId String
+  /// mcq | true_false | short_answer | long_answer | matching (Zod-validated)
+  type         String
+  prompt       String
+  promptEn     String?
+  points       Int      @default(1)
+  order        Int      @default(0)
+  explanation  String?
+  /// Serialized JSON for matching/ordering pair data
+  data         String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  assessment Assessment     @relation(fields: [assessmentId], references: [id], onDelete: Cascade)
+  options    AnswerOption[]
+
+  @@index([assessmentId, order])
+}
+
+model AnswerOption {
+  id         String   @id @default(cuid())
+  questionId String
+  text       String
+  isCorrect  Boolean  @default(false)
+  order      Int      @default(0)
+  feedback   String?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  question Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@index([questionId, order])
+}
+
+model QuizAttempt {
+  id           String    @id @default(cuid())
+  assessmentId String
+  userId       String
+  startedAt    DateTime  @default(now())
+  submittedAt  DateTime?
+  /// Percentage score
+  score        Float?
+  passed       Boolean?
+  /// Serialized JSON of the student's responses
+  answersData  String?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  assessment Assessment @relation(fields: [assessmentId], references: [id], onDelete: Cascade)
+  user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([assessmentId, userId])
+  @@index([userId, submittedAt])
+}
+
+model Assignment {
+  id           String    @id @default(cuid())
+  courseId     String?
+  chapterId    String?
+  lessonId     String?
+  title        String
+  instructions String
+  dueAt        DateTime?
+  points       Int?
+  allowLate    Boolean   @default(true)
+  status       String    @default("DRAFT")
+  createdById  String?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  deletedAt    DateTime?
+
+  course      Course?                @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  chapter     Chapter?               @relation(fields: [chapterId], references: [id], onDelete: SetNull)
+  lesson      Lesson?                @relation(fields: [lessonId], references: [id], onDelete: SetNull)
+  createdBy   User?                  @relation("AssignmentCreator", fields: [createdById], references: [id], onDelete: SetNull)
+  submissions AssignmentSubmission[]
+
+  @@index([courseId, status])
+}
+
+model AssignmentSubmission {
+  id           String    @id @default(cuid())
+  assignmentId String
+  userId       String
+  submittedAt  DateTime  @default(now())
+  textContent  String?
+  mediaAssetId String?
+  /// submitted | graded | returned (Zod-validated)
+  status       String    @default("submitted")
+  grade        Float?
+  feedback     String?
+  gradedById   String?
+  gradedAt     DateTime?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  assignment Assignment  @relation(fields: [assignmentId], references: [id], onDelete: Cascade)
+  user       User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  mediaAsset MediaAsset? @relation(fields: [mediaAssetId], references: [id], onDelete: SetNull)
+  gradedBy   User?       @relation("SubmissionGrader", fields: [gradedById], references: [id], onDelete: SetNull)
+
+  @@index([assignmentId, userId])
+  @@index([gradedById])
+}
+
+model Certificate {
+  id           String    @id @default(cuid())
+  userId       String
+  courseId     String
+  serialNumber String    @unique
+  title        String?
+  issuedAt     DateTime  @default(now())
+  score        Float?
+  /// Serialized JSON metadata (final scores, issue context)
+  metadata     String?
+  revokedAt    DateTime?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  course Course @relation(fields: [courseId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, courseId])
+  @@index([courseId])
+}
+
+// ---------------------------------------------------------------------------
+// Review workflow, versioning, notifications, audit
+// ---------------------------------------------------------------------------
+
+/// Scholarly review decisions on content entities (mainly chapters/lessons).
+/// entityType: chapter | lesson | course | book (Zod-validated).
+model ContentReview {
+  id                String   @id @default(cuid())
+  entityType        String
+  entityId          String
+  reviewerId        String
+  /// approved | changes_requested | informational (Zod-validated)
+  decision          String
+  notes             String?
+  citationsVerified Boolean  @default(false)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  reviewer User @relation(fields: [reviewerId], references: [id], onDelete: Cascade)
+
+  @@index([entityType, entityId])
+  @@index([reviewerId])
+}
+
+/// Immutable snapshots of published content for version history and
+/// reversible corrections. entityType/entityId as above.
+model PublicationVersion {
+  id            String   @id @default(cuid())
+  entityType    String
+  entityId      String
+  versionNumber Int
+  /// Serialized JSON snapshot of the entity and its blocks
+  snapshotData  String
+  changelog     String?
+  publishedById String?
+  publishedAt   DateTime @default(now())
+  createdAt     DateTime @default(now())
+
+  publishedBy User? @relation("VersionPublisher", fields: [publishedById], references: [id], onDelete: SetNull)
+
+  @@unique([entityType, entityId, versionNumber])
+  @@index([entityType, entityId])
+}
+
+model Notification {
+  id        String    @id @default(cuid())
+  userId    String
+  /// Dotted type key, e.g. "review.requested", "lesson.completed"
+  type      String
+  title     String?
+  body      String?
+  actionUrl String?
+  readAt    DateTime?
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, readAt])
+}
+
+/// Audit trail for administrative operations. Never exposed to non-admins.
+model AuditLog {
+  id         String   @id @default(cuid())
+  actorId    String?
+  /// Dotted action key, e.g. "course.publish", "user.role.grant"
+  action     String
+  entityType String?
+  entityId   String?
+  /// Serialized JSON with before/after context
+  metadata   String?
+  createdAt  DateTime @default(now())
+
+  actor User? @relation(fields: [actorId], references: [id], onDelete: SetNull)
+
+  @@index([entityType, entityId])
+  @@index([actorId])
+  @@index([createdAt])
 }

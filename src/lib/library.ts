@@ -1,0 +1,143 @@
+/**
+ * Library service — books, table of contents, chapters and blocks.
+ *
+ * Powers the digital library and reading experience (Phase 7). Blocks are
+ * returned with their parsed payloads (Zod-validated) via `chapterView`.
+ */
+import { prisma } from "./db";
+import type { Prisma } from "@prisma/client";
+import { parseBlockData } from "./validation/blocks";
+import type { ContentBlockPayload } from "./validation/blocks";
+import type { PublishingStatus } from "./validation/common";
+
+const notDeleted = { deletedAt: null } as const;
+
+const LIBRARY_STATUSES: PublishingStatus[] = ["PLANNED", "PUBLISHED"];
+
+// ---------------------------------------------------------------------------
+// Books
+// ---------------------------------------------------------------------------
+
+export const bookInclude = {
+  course: { include: { school: true } },
+  pathway: true,
+  coverMedia: true,
+  volumes: {
+    orderBy: { order: "asc" as const },
+    include: {
+      units: { orderBy: { order: "asc" as const } },
+    },
+  },
+  units: { orderBy: { order: "asc" as const } },
+  chapters: {
+    where: notDeleted,
+    orderBy: { order: "asc" as const },
+    include: { lessons: { where: notDeleted, orderBy: { order: "asc" as const } } },
+  },
+} as const;
+
+export type BookDetail = Prisma.BookGetPayload<{ include: typeof bookInclude }>;
+
+export async function listBooks(options?: {
+  pathwaySlug?: string;
+  courseSlug?: string;
+  includeUnpublished?: boolean;
+}): Promise<BookDetail[]> {
+  return prisma.book.findMany({
+    where: {
+      ...notDeleted,
+      status: options?.includeUnpublished ? undefined : { in: LIBRARY_STATUSES },
+      ...(options?.pathwaySlug
+        ? { pathway: { slug: options.pathwaySlug } }
+        : {}),
+      ...(options?.courseSlug
+        ? { course: { slug: options.courseSlug } }
+        : {}),
+    },
+    orderBy: { order: "asc" },
+    include: bookInclude,
+  });
+}
+
+export async function getBookBySlug(
+  slug: string,
+  options?: { includeUnpublished?: boolean },
+): Promise<BookDetail | null> {
+  return prisma.book.findFirst({
+    where: {
+      slug,
+      ...notDeleted,
+      ...(options?.includeUnpublished
+        ? {}
+        : { status: { in: LIBRARY_STATUSES } }),
+    },
+    include: bookInclude,
+  });
+}
+
+// (Rendering helpers for books are added in Phase 7 when the reading
+// interface is built; `BookDetail` already carries the full TOC.)
+
+// ---------------------------------------------------------------------------
+// Chapters and blocks
+// ---------------------------------------------------------------------------
+
+export const chapterInclude = {
+  book: { include: { course: { include: { school: true } }, pathway: true } },
+  unit: true,
+  lessons: { where: notDeleted, orderBy: { order: "asc" as const } },
+  blocks: { orderBy: { order: "asc" as const } },
+} as const;
+
+export type ChapterDetail = Prisma.ChapterGetPayload<{
+  include: typeof chapterInclude;
+}>;
+
+export async function getChapterBySlug(
+  bookSlug: string,
+  chapterSlug: string,
+  options?: { includeUnpublished?: boolean },
+): Promise<ChapterDetail | null> {
+  return prisma.chapter.findFirst({
+    where: {
+      slug: chapterSlug,
+      ...notDeleted,
+      book: { slug: bookSlug, ...notDeleted },
+      ...(options?.includeUnpublished
+        ? {}
+        : { status: { in: ["PUBLISHED"] as PublishingStatus[] } }),
+    },
+    include: chapterInclude,
+  });
+}
+
+export interface ParsedBlock {
+  id: string;
+  order: number;
+  lessonId: string | null;
+  type: ContentBlockPayload["type"];
+  data: ContentBlockPayload["data"];
+}
+
+export interface ChapterView extends Omit<ChapterDetail, "blocks"> {
+  blocks: ParsedBlock[];
+}
+
+/**
+ * Parse a chapter's block payloads into validated, typed objects.
+ * Invalid block payloads throw BlockValidationError — the reading interface
+ * must never render unvalidated content data.
+ */
+export function chapterView(chapter: ChapterDetail): ChapterView {
+  const { blocks, ...rest } = chapter;
+  return {
+    ...rest,
+    blocks: blocks.map((b) => ({
+      id: b.id,
+      order: b.order,
+      lessonId: b.lessonId,
+      type: b.type as ContentBlockPayload["type"],
+      data: parseBlockData(b.type, b.data),
+    })),
+  };
+}

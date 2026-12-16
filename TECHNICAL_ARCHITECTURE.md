@@ -1,6 +1,6 @@
 # TECHNICAL_ARCHITECTURE — The Muslim Generation
 
-**Status:** Phase 2 of 15 complete
+**Status:** Phase 3 of 15 complete
 **Last updated:** 2026-12-16
 
 ---
@@ -21,7 +21,7 @@ and each version decision is documented below.
 | ORM | Prisma | 6.19.3 | Blueprint recommendation. Version decision documented in §3. |
 | Database (production) | PostgreSQL | 15+ | Blueprint recommendation for structured relational educational content. |
 | Database (sandbox dev) | SQLite | — | No PostgreSQL server is available in the development sandbox; see §4 portability rules. |
-| Validation | Zod | — (Phase 3) | Chosen for request/field validation at service boundaries. |
+| Validation | Zod | 4.6.7 | Chosen for request/field validation at service boundaries; 20 block-type schemas and status/slug rules in `src/lib/validation`. |
 | Authentication | Auth library | — (Phase 10) | Decision (Auth.js v5 vs better-auth) deferred to Phase 10; requirements listed in §8. |
 | Rich content editor | Tiptap or Lexical | — (Phase 8) | Decision deferred to Phase 8 when the CMS authoring experience is built. |
 | File/media storage | S3-compatible object storage | — (Phase 8/13) | Local filesystem in sandbox; abstracted behind a storage service. |
@@ -82,15 +82,17 @@ to `src/lib` services or `src/components`.
   4. Standard portable types only (`String`, `Int`, `BigInt`, `Boolean`, `Float`,
      `DateTime`).
   5. Explicit `@id`/`@unique` naming and `onDelete` behaviour on every relation.
-- `prisma/schema.prisma` currently defines only the datasource and generator; the full
-  educational data model is designed in Phase 3 and must respect the rules above.
+- `prisma/schema.prisma` now contains the full 40-model data model (Phase 3), designed
+  and documented in `DATABASE_DESIGN.md`, following the rules above.
 
 ## 5. Folder structure
 
 ```
 /home/z/my-project/            # repository root (Next.js app)
 ├── prisma/
-│   └── schema.prisma          # data model (Phase 3 designs it fully)
+│   ├── schema.prisma          # data model — 40 models (DATABASE_DESIGN.md)
+│   ├── migrations/            # migration history (initial schema applied)
+│   └── seed.ts                # idempotent seed — blueprint structure only
 ├── db/                        # sandbox SQLite database (git-ignored)
 ├── public/                    # static assets
 ├── src/
@@ -113,11 +115,18 @@ to `src/lib` services or `src/components`.
 │   │   └── [module]/          # feature components per module
 │   ├── config/
 │   │   └── site.ts            # brand + educational structure constants
-│   ├── lib/                   # framework-agnostic services (db, auth, content, search…)
+│   ├── lib/                   # framework-agnostic services (the ONLY layer touching Prisma)
+│   │   ├── db.ts              # Prisma client singleton
+│   │   ├── catalogue.ts       # schools, pathways, courses queries
+│   │   ├── library.ts         # books, TOC, chapters, block parsing
+│   │   └── validation/        # Zod schemas (common, 20 block types)
 │   └── types/                 # shared TypeScript types
+├── scripts/
+│   └── verify-phase3.ts       # data-layer smoke test (27 checks)
 ├── PROJECT_OVERVIEW.md
 ├── TECHNICAL_ARCHITECTURE.md
 ├── INFORMATION_ARCHITECTURE.md
+├── DATABASE_DESIGN.md
 ├── DEVELOPMENT_ROADMAP.md
 ├── DESIGN_GUIDELINES.md
 ├── CONTENT_ARCHITECTURE.md

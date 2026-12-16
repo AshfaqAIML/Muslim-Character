@@ -13,7 +13,10 @@ const foundationItems = [
     value: "Next.js 16 (App Router) + React 19 + TypeScript",
   },
   { label: "Styling", value: "Tailwind CSS v4 (design system arrives in Phase 4)" },
-  { label: "Database", value: "Prisma ORM — SQLite (development) / PostgreSQL (production)" },
+  {
+    label: "Database",
+    value: "Prisma 6 — 40-model schema, migrated and seeded (blueprint structure only)",
+  },
   { label: "Package manager", value: "npm" },
   {
     label: "Documentation",
@@ -24,7 +27,7 @@ const foundationItems = [
 const roadmap = [
   { phase: 1, title: "Repository inspection and technical planning", done: true },
   { phase: 2, title: "Information architecture and sitemap", done: true },
-  { phase: 3, title: "Database design and application architecture", done: false },
+  { phase: 3, title: "Database design and application architecture", done: true },
   { phase: 4, title: "Brand identity and design system", done: false },
   { phase: 5, title: "Public website and homepage", done: false },
   { phase: 6, title: "Schools, pathways and course catalogue", done: false },
@@ -45,7 +48,7 @@ export default function Home() {
       <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col px-6 py-16 sm:py-24">
         <header className="flex flex-col gap-4 border-b border-neutral-200 pb-10">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-800">
-            Information architecture complete
+            Database architecture complete
           </p>
           <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">
             {siteConfig.name}
@@ -134,8 +137,8 @@ export default function Home() {
 
       <footer className="border-t border-neutral-200 py-8">
         <p className="mx-auto max-w-5xl px-6 text-sm text-neutral-500">
-          {siteConfig.name} — Phase 2 of 15 · Foundation, planning and information
-          architecture
+          {siteConfig.name} — Phase 3 of 15 · Foundation, information architecture and
+          data layer
         </p>
       </footer>
     </div>

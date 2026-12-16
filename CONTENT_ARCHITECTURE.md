@@ -1,7 +1,7 @@
 # CONTENT_ARCHITECTURE — The Muslim Generation
 
-**Status:** Phase 1 of 15 complete — this document defines the content model and policies
-that the Phase 3 database schema and Phase 8 CMS must implement.
+**Status:** Phase 3 of 15 complete — block set and lifecycle finalised in the
+Phase 3 data model (see `DATABASE_DESIGN.md`).
 **Last updated:** 2026-12-16
 
 ---
@@ -85,31 +85,39 @@ Rules:
 ## 5. Structured content blocks
 
 Chapters and lessons are stored as **ordered typed blocks**, never unstructured HTML.
-Planned block types (finalised in Phase 3; editor support in Phase 8):
+The final block set (finalised in Phase 3; Zod schemas in `src/lib/validation/blocks.ts`):
 
 | Block | Purpose | Key fields |
 | --- | --- | --- |
-| `heading` | Section heading | text (per language), level |
-| `paragraph` | Body text | text (per language), dir |
-| `quran_verse` | Quranic text | Arabic text, surah, ayah range, Urdu translation, translation source, ref |
-| `hadith` | Hadith text | Arabic text, Urdu translation, collection, book/number, narrator, grading |
-| `dua` | Supplication | Arabic text, transliteration (optional), Urdu translation, occasion, source |
-| `story` | Narrative / Seerah account | title, body, moral/lesson |
-| `list` | Ordered/unordered list | items (per language), ordered flag |
-| `table` | Tabular data | caption, headers, rows |
-| `callout` | Emphasised note ("Remember", "Think about it") | variant, title, body |
-| `activity` | Student activity | title, instructions, materials, expected outcome |
-| `image` | Illustration | asset reference, alt text (per language), caption |
-| `audio` | Recitation/recording | asset reference, transcript (optional) |
-| `video` | Embedded video | asset reference, caption, duration |
-| `reference` | Bibliographic note | citation text, source type |
-| `quiz_embed` | Assessment placeholder | assessment id |
+| `heading` | Section heading | text, level, anchorId |
+| `paragraph` | Body text | text, language, dir |
+| `arabic_text` | Arabic passage (not Quran/Hadith) | text, transliteration?, contextNote? |
+| `urdu_translation` | Urdu translation of a preceding Arabic block | text |
+| `english_translation` | English translation of a preceding Arabic block | text |
+| `quran_quotation` | Quranic text | quranReferenceId (QuranReference row), note? |
+| `hadith_quotation` | Hadith text | hadithReferenceId (HadithReference row), note? |
+| `reference_citation` | Bibliographic note | sourceReferenceId? or citationText |
+| `image` | Illustration | mediaAssetId, caption?, align? |
+| `video_embed` | Embedded video | mediaAssetId? or url, caption? |
+| `audio` | Recitation/recording | mediaAssetId, transcript?, caption? |
+| `table` | Tabular data | caption?, headers, rows, dir |
+| `vocabulary` | Term list | items[{term, termArabic?, meaning, example?}] |
+| `learning_objectives` | Objectives list | items[] |
+| `example` | Worked example | title?, text |
+| `activity` | Student activity | title, instructions, materials[], expectedOutcome? |
+| `reflection` | Reflection prompt | prompt, hint? |
+| `quiz` | Embedded assessment | assessmentId, intro? |
+| `downloadable_resource` | Download link | learningResourceId, note? |
+| `teacher_note` | Teacher/guardian guidance | text, visibleTo |
 
 Rules:
 
 - Blocks are versioned with their parent chapter; block order is explicit.
-- Religious text blocks (`quran_verse`, `hadith`, `dua`) require complete citation fields —
-  the CMS blocks publication when they are empty (Phase 9 enforcement).
+- Religious text blocks (`quran_quotation`, `hadith_quotation`) reference canonical
+  `QuranReference`/`HadithReference` rows that hold the Arabic text, Urdu translation
+  and complete citation — the CMS blocks publication when citation fields are empty
+  or the reference is unverified (Phase 9 enforcement).
+- Block payloads are validated by Zod on write and on read (`parseBlockData`).
 
 ## 6. Religious accuracy policy (non-negotiable)
 
@@ -117,9 +125,9 @@ Rules:
 2. Original sources are always visually and structurally distinguished from explanations
    and commentary.
 3. Quranic text is typeset with full adab: correct Arabic, clear translation, exact
-   reference (surah:ayah).
+   reference (surah:ayah) — stored canonically in `QuranReference` rows.
 4. Hadith citations include collection, book/number and — where established — grading, with
-   the grading source named.
+   the grading source named — stored canonically in `HadithReference` rows.
 5. The educational orientation is **Sunni Hanafi, South Asian Ahl-e-Sunnat**; content that
    presents scholarly differences must attribute positions fairly.
 6. **Human scholarly verification is required before publication** — the workflow (Phase 9)
@@ -130,23 +138,27 @@ Rules:
 ## 7. Content lifecycle
 
 ```
-planned → draft → in_review → approved → published
-                                  │           │
-                                  ▼           ▼
-                              changes_requested   archived
+PLANNED → DRAFT → IN_PROGRESS → PENDING_REVIEW → APPROVED → PUBLISHED → ARCHIVED
 ```
+
+Seven statuses (values stored as strings, Zod-validated; transition rules in
+`src/lib/validation/common.ts`). Reviewer decisions to request changes move the
+item back to DRAFT/IN_PROGRESS and are recorded as `ContentReview` rows:
 
 | Transition | Actor |
 | --- | --- |
 | planned → draft | author |
-| draft → in_review | author |
-| in_review → changes_requested | scholar/reviewer |
-| in_review → approved | scholar/reviewer |
+| draft → in_progress | author |
+| in_progress → pending_review | author |
+| pending_review → approved | scholar/reviewer |
+| pending_review → draft (changes requested) | scholar/reviewer |
 | approved → published | editor/admin |
 | published → archived | editor/admin |
+| archived → draft (restore) | editor/admin |
 
-Every transition writes an audit entry (actor, timestamp, note). Version history is kept
-for every published chapter so revisions are diffable and reversible.
+Every transition writes an audit entry (actor, timestamp, note). Every published
+version is snapshotted in `PublicationVersion` so revisions are diffable and
+reversible.
 
 ## 8. Roles in the content system
 

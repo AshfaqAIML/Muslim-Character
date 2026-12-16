@@ -1,6 +1,6 @@
 # PROJECT_OVERVIEW — The Muslim Generation
 
-**Status:** Phase 2 of 15 complete (information architecture and sitemap)
+**Status:** Phase 3 of 15 complete (database design and application architecture)
 **Last updated:** 2026-12-16
 
 ---
@@ -131,25 +131,27 @@ Full details and rationale: see `TECHNICAL_ARCHITECTURE.md`.
 | `PROJECT_OVERVIEW.md` | This file — vision, structure and status |
 | `TECHNICAL_ARCHITECTURE.md` | Stack decisions, modules, folder structure, data flow |
 | `INFORMATION_ARCHITECTURE.md` | Complete sitemap, page content models, navigation, user journeys |
+| `DATABASE_DESIGN.md` | Data model, block types, lifecycle, indexes, seed policy |
 | `DEVELOPMENT_ROADMAP.md` | The 15 implementation phases, dependencies, definition of done |
 | `DESIGN_GUIDELINES.md` | Design philosophy, typography, colour, RTL/LTR, accessibility |
 | `CONTENT_ARCHITECTURE.md` | Content hierarchy, block types, language policy, review workflow |
 
 ---
 
-## 7. Current status (end of Phase 2)
+## 7. Current status (end of Phase 3)
 
 Completed:
 
 - **Phase 1:** repository inspected (greenfield confirmed), stack initialised (Next.js 16 +
   TypeScript strict + Tailwind v4 + Prisma 6), foundation documents written, build verified.
-- **Phase 2:** complete information architecture designed — full route tree with URL
-  patterns, page content models for public/school/course/library/student/admin areas,
-  navigation model, route protection map and eight user journeys
-  (`INFORMATION_ARCHITECTURE.md`). Route-group skeletons created (`(public)`, `(app)`,
-  `admin`) with clearly labelled stubs; homepage moved into the public group.
+- **Phase 2:** complete information architecture designed and documented; route-group
+  skeletons created (`INFORMATION_ARCHITECTURE.md`).
+- **Phase 3:** full data model designed, migrated and seeded — 40 Prisma models covering
+  catalogue, library, structured content blocks (20 types), religious source references,
+  RBAC, progress, assessments, review workflow, versioning and audit; Zod validation layer;
+  service layer with typed queries; 27-check smoke test passing (`DATABASE_DESIGN.md`).
 
-Not yet started (by design): database schema (Phase 3), design system (Phase 4), public
-pages (Phase 5), catalogue (Phase 6), library/reader (Phase 7), CMS (Phase 8), review
-workflow (Phase 9), auth (Phase 10), assessments (Phase 11), multilingual polish (12),
-search (13), refinement (14), hardening/deployment (15). See `DEVELOPMENT_ROADMAP.md`.
+Not yet started (by design): design system (Phase 4), public pages (Phase 5), catalogue
+pages (Phase 6), library/reader (Phase 7), CMS (Phase 8), review workflow (Phase 9),
+auth (Phase 10), assessments (Phase 11), multilingual polish (12), search (13),
+refinement (14), hardening/deployment (15). See `DEVELOPMENT_ROADMAP.md`.

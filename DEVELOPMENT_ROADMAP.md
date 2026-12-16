@@ -1,6 +1,6 @@
 # DEVELOPMENT_ROADMAP — The Muslim Generation
 
-**Status:** Phase 2 of 15 complete
+**Status:** Phase 3 of 15 complete
 **Last updated:** 2026-12-16
 
 Development runs in 15 controlled phases, executed in order. Each phase builds on the
@@ -15,7 +15,7 @@ done is verified.
 | --- | --- | --- | --- |
 | 1 | Repository inspection and technical planning | **Complete** | Stack initialised; five foundation documents; verified build and preview |
 | 2 | Information architecture and complete sitemap | **Complete** | Route tree, URL design, page content models, navigation, user journeys, route skeletons |
-| 3 | Database design and application architecture | Not started | Prisma data model, migrations, service layer skeleton, Zod schemas |
+| 3 | Database design and application architecture | **Complete** | 40-model Prisma schema, migrations, seed, Zod validation, service layer |
 | 4 | Brand identity and premium design system | Not started | Colour palette, typography (Urdu/Arabic/Latin), shadcn/ui setup, primitives, patterns |
 | 5 | Homepage and complete public website | Not started | Homepage, about, contact, legal pages, header/footer, public layout |
 | 6 | Schools, pathways and course catalogue | Not started | Schools directory, pathway pages, course discovery, planned-entry states |
@@ -78,10 +78,12 @@ data model; everything after 8 assumes published content structures exist.
   - [x] `tsc`, `eslint` and production build pass; dev server serves on port 3000
 
 - **Phase 3 — Database**
-  - [ ] Full Prisma schema for all 14 modules' data needs with portability rules respected
-  - [ ] Migrations applied; seed script for schools, pathways and the A01/YE-01 demonstration entry
-  - [ ] `src/lib` service layer skeleton with typed functions
-  - [ ] Zod validation schemas for all service inputs
+  - [x] Full Prisma schema (40 models) for all 14 modules' data needs, portability rules respected
+  - [x] Initial migration applied; idempotent seed for programme, schools, pathways, A01/YE-01
+        demonstration entries, languages, roles and permissions (labelled, no fictional content)
+  - [x] `src/lib` service layer with typed queries (catalogue, library) and Prisma singleton
+  - [x] Zod validation schemas for statuses, transitions, slugs and all 20 block types
+  - [x] Schema documented in `DATABASE_DESIGN.md`; smoke test `scripts/verify-phase3.ts` (27 checks) passes
 
 - **Phase 4 — Design system**
   - [ ] Final palette, type scale and spacing tokens in `globals.css`
@@ -143,6 +145,7 @@ data model; everything after 8 assumes published content structures exist.
 | --- | --- | --- |
 | 1 | 2026-12-16 | `tsc --noEmit` clean · `eslint src` clean · production build succeeds · dev server on port 3000 · preview check `ready` |
 | 2 | 2026-12-16 | `tsc --noEmit` clean · `eslint src` clean · production build succeeds · routes `/`, `/dashboard`, `/admin` resolve · preview check `ready` |
+| 3 | 2026-12-16 | `prisma validate` clean · migration applied (40 tables) · seed idempotent · `scripts/verify-phase3.ts` 27/27 checks pass · `tsc`/`eslint`/build clean · preview check `ready` |
 
 ## Change log
 
@@ -150,3 +153,4 @@ data model; everything after 8 assumes published content structures exist.
 | --- | --- |
 | 2026-12-16 | Phase 1 completed: greenfield repository initialised with Next.js 16.5.2, React 19.3.1, TypeScript 5, Tailwind 4.3.3, Prisma 6.19.3; foundation documents created; placeholder homepage live. |
 | 2026-12-16 | Phase 2 completed: complete information architecture designed and documented (route tree, URL rules, page content models, navigation model, route protection map, eight user journeys, visual sitemap); route-group skeletons `(public)`, `(app)`, `admin` created with stub pages. |
+| 2026-12-16 | Phase 3 completed: 40-model Prisma schema designed and migrated (catalogue, library, content blocks, references, RBAC, progress, assessments, workflow, audit); Zod validation layer with 20 block schemas and status transitions; service layer (db singleton, catalogue, library); labelled seed (blueprint structure only); DATABASE_DESIGN.md; 27-check smoke test passing. |
