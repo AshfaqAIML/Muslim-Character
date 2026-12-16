@@ -30,5 +30,8 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 5. Routes never query Prisma directly — data access goes through `src/lib` services.
 6. Use logical CSS properties (`ms-*`, `me-*`, `text-start`, …) for RTL/LTR safety.
 7. Update `DEVELOPMENT_ROADMAP.md` (status + verification log) at the end of every phase.
+8. Build pages from the design-system primitives in `src/components` and semantic tokens
+   only — never hardcode colours or restyle components ad hoc; consult
+   `DESIGN_GUIDELINES.md` and `/design-system`.
 
 <!-- END:project-agent-rules -->

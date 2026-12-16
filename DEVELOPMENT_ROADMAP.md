@@ -1,6 +1,6 @@
 # DEVELOPMENT_ROADMAP — The Muslim Generation
 
-**Status:** Phase 3 of 15 complete
+**Status:** Phase 4 of 15 complete
 **Last updated:** 2026-12-16
 
 Development runs in 15 controlled phases, executed in order. Each phase builds on the
@@ -16,7 +16,7 @@ done is verified.
 | 1 | Repository inspection and technical planning | **Complete** | Stack initialised; five foundation documents; verified build and preview |
 | 2 | Information architecture and complete sitemap | **Complete** | Route tree, URL design, page content models, navigation, user journeys, route skeletons |
 | 3 | Database design and application architecture | **Complete** | 40-model Prisma schema, migrations, seed, Zod validation, service layer |
-| 4 | Brand identity and premium design system | Not started | Colour palette, typography (Urdu/Arabic/Latin), shadcn/ui setup, primitives, patterns |
+| 4 | Brand identity and premium design system | **Complete** | Colour palette, typography (Urdu/Arabic/Latin), shadcn/ui setup, primitives, patterns |
 | 5 | Homepage and complete public website | Not started | Homepage, about, contact, legal pages, header/footer, public layout |
 | 6 | Schools, pathways and course catalogue | Not started | Schools directory, pathway pages, course discovery, planned-entry states |
 | 7 | Digital library and reading experience | Not started | Library listing, book/volume/unit/chapter pages, immersive reader, RTL reading |
@@ -86,10 +86,10 @@ data model; everything after 8 assumes published content structures exist.
   - [x] Schema documented in `DATABASE_DESIGN.md`; smoke test `scripts/verify-phase3.ts` (27 checks) passes
 
 - **Phase 4 — Design system**
-  - [ ] Final palette, type scale and spacing tokens in `globals.css`
-  - [ ] Urdu (Nastaliq), Arabic and Latin webfonts loading with `next/font`
-  - [ ] shadcn/ui initialised (or vendored fallback) with base components
-  - [ ] Component gallery page in admin or storybook-style route for verification
+  - [x] Final palette, type scale and spacing tokens in `globals.css`
+  - [x] Urdu (Nastaliq), Arabic and Latin webfonts loading with `next/font`
+  - [x] shadcn/ui initialised (or vendored fallback) with base components
+  - [x] Component gallery page in admin or storybook-style route for verification
 
 - **Phase 5 — Public website**
   - [ ] Real homepage replaces the Phase 1 placeholder
@@ -146,6 +146,7 @@ data model; everything after 8 assumes published content structures exist.
 | 1 | 2026-12-16 | `tsc --noEmit` clean · `eslint src` clean · production build succeeds · dev server on port 3000 · preview check `ready` |
 | 2 | 2026-12-16 | `tsc --noEmit` clean · `eslint src` clean · production build succeeds · routes `/`, `/dashboard`, `/admin` resolve · preview check `ready` |
 | 3 | 2026-12-16 | `prisma validate` clean · migration applied (40 tables) · seed idempotent · `scripts/verify-phase3.ts` 27/27 checks pass · `tsc`/`eslint`/build clean · preview check `ready` |
+| 4 | 2026-12-16 | Phase 4 — TypeScript strict pass; ESLint pass (0 problems); production build pass (/, /admin, /dashboard, /design-system prerendered); dev server 200; `scripts/verify-phase4.ts` all checks pass (token drift + WCAG AA contrast for light/dark semantics and fixed surfaces, incl. form-boundary 3:1); agent-browser visual audit of /design-system in light, dark and mobile (390px) — Urdu Nastaliq and Arabic Amiri rendering, patterns, cards verified; two audit defects found and fixed (PatternDivider SVG gradients not painting; dark-mode hero panel fixed-surface contrast) and re-verified to visual PASS. |
 
 ## Change log
 
@@ -154,3 +155,4 @@ data model; everything after 8 assumes published content structures exist.
 | 2026-12-16 | Phase 1 completed: greenfield repository initialised with Next.js 16.5.2, React 19.3.1, TypeScript 5, Tailwind 4.3.3, Prisma 6.19.3; foundation documents created; placeholder homepage live. |
 | 2026-12-16 | Phase 2 completed: complete information architecture designed and documented (route tree, URL rules, page content models, navigation model, route protection map, eight user journeys, visual sitemap); route-group skeletons `(public)`, `(app)`, `admin` created with stub pages. |
 | 2026-12-16 | Phase 3 completed: 40-model Prisma schema designed and migrated (catalogue, library, content blocks, references, RBAC, progress, assessments, workflow, audit); Zod validation layer with 20 block schemas and status transitions; service layer (db singleton, catalogue, library); labelled seed (blueprint structure only); DATABASE_DESIGN.md; 27-check smoke test passing. |
+| 2026-12-16 | Phase 4 completed: Tailwind v4 token system (emerald/ivory/gold, light+dark); webfonts (Source Serif 4, Geist, Noto Nastaliq Urdu, Amiri); 20 UI primitives on Radix + CVA (shadcn-CLI fallback executed); site + domain components (header, theme toggle, course card, typographic book cover, lesson list, reader controls, search, stat card, khatam patterns); no-flash theme controller; /design-system living style guide; scripts/verify-phase4.ts verifier; brand guidelines in DESIGN_GUIDELINES.md. |

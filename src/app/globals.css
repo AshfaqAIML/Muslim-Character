@@ -1,26 +1,272 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* ==========================================================================
+   The Muslim Generation — Design Tokens (Phase 4)
+   ==========================================================================
+   A sophisticated contemporary Islamic editorial system: deep emerald, warm
+   ivory, muted brass gold and ink. Full brand documentation: DESIGN_GUIDELINES.md
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+   - Dark mode is class-based (`<html class="dark">`), set by the inline theme
+     script in the root layout (no flash of wrong theme).
+   - Every component consumes semantic tokens (bg-background, text-foreground,
+     bg-primary …). Raw brand/gold scales are exposed for tints and
+     illustration only — never for body text.
+   - Contrast for all token pairs is machine-verified by
+     scripts/verify-phase4.ts (WCAG 2.1 AA).
+   ========================================================================== */
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* ---- Brand: deep emerald (knowledge, growth, the manuscript tradition) -- */
+  --color-brand-50: #f3f7f4;
+  --color-brand-100: #e4ede7;
+  --color-brand-200: #c9dbd1;
+  --color-brand-300: #a1c1b1;
+  --color-brand-400: #75a18c;
+  --color-brand-500: #538471;
+  --color-brand-600: #3f6b59;
+  --color-brand-700: #335748;
+  --color-brand-800: #2b483c;
+  --color-brand-900: #1f3a30;
+  --color-brand-950: #12241d;
+
+  /* ---- Accent: muted brass gold (used sparingly — never body text) ------- */
+  --color-gold-100: #f7efdd;
+  --color-gold-200: #ecdcae;
+  --color-gold-300: #ddc488;
+  --color-gold-400: #caa757;
+  --color-gold-500: #b08a3e;
+  --color-gold-600: #94702f;
+  --color-gold-700: #6f5724;
+  --color-gold-800: #57441f;
+
+  /* ---- Typography -------------------------------------------------------- */
+  /* Urdu first: Nastaliq for Urdu; Amiri (naskh) for Arabic original texts;
+     Geist for Latin UI; Source Serif 4 for Latin display/editorial headings. */
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-source-serif), georgia, "Times New Roman", serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, sfmono-regular, monospace;
+  --font-urdu: var(--font-nastaliq), "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif;
+  --font-arabic: var(--font-amiri), "Amiri", "Noto Naskh Arabic", "Scheherazade New", serif;
+
+  /* Fluid display scale (Latin display uses font-serif; Urdu headings use
+     font-urdu at larger sizes and looser leading — see guidelines §3). */
+  --text-display: clamp(2.5rem, 1.6rem + 3.2vw, 4rem);
+  --text-display--line-height: 1.08;
+  --text-display--letter-spacing: -0.02em;
+  --text-display--font-weight: 600;
+  --text-display-sm: clamp(2rem, 1.5rem + 1.8vw, 2.75rem);
+  --text-display-sm--line-height: 1.14;
+  --text-display-sm--letter-spacing: -0.015em;
+  --text-display-sm--font-weight: 600;
+
+  /* ---- Radii: restrained, editorial -------------------------------------- */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+
+  /* ---- Shadows: soft, ink-tinted, never heavy ----------------------------- */
+  --shadow-xs: 0 1px 2px rgb(18 36 29 / 0.05);
+  --shadow-sm: 0 1px 3px rgb(18 36 29 / 0.07), 0 1px 2px -1px rgb(18 36 29 / 0.05);
+  --shadow-md: 0 4px 8px -2px rgb(18 36 29 / 0.08), 0 2px 4px -2px rgb(18 36 29 / 0.05);
+  --shadow-lg: 0 12px 24px -6px rgb(18 36 29 / 0.1), 0 4px 8px -4px rgb(18 36 29 / 0.06);
+
+  /* ---- Motion: quiet, purposeful ------------------------------------------ */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-soft: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ---- Layout ------------------------------------------------------------- */
+  --spacing-section: 5rem;
+  --spacing-section-lg: 7.5rem;
+  --container-content: 65rem;
+  --container-wide: 80rem;
+
+  /* ---- Animations ---------------------------------------------------------- */
+  --animate-fade-in: fade-in 0.4s var(--ease-out-expo) both;
+  --animate-rise: rise 0.5s var(--ease-out-expo) both;
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(0.75rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-geist-sans), system-ui, sans-serif;
+/* ==========================================================================
+   Semantic tokens — light (default): warm ivory paper, ink text, deep emerald
+   ========================================================================== */
+:root {
+  --background: #faf8f2;
+  --foreground: #1d2a23;
+
+  --card: #ffffff;
+  --card-foreground: #1d2a23;
+
+  --popover: #ffffff;
+  --popover-foreground: #1d2a23;
+
+  --primary: #205c46;
+  --primary-foreground: #f7f5ef;
+
+  --secondary: #e9efe7;
+  --secondary-foreground: #2a3b31;
+
+  --muted: #f0ede3;
+  --muted-foreground: #55614f;
+
+  --accent: #f5edd9;
+  --accent-foreground: #5c4718;
+
+  --destructive: #a32c22;
+  --destructive-foreground: #fdf8f4;
+
+  --success: #2e6b4f;
+  --success-foreground: #f2f8f3;
+
+  --warning: #8a6217;
+  --warning-foreground: #fdf9ee;
+
+  --border: #e5e0d2;
+  /* Form-control boundaries must reach WCAG 1.4.11 (3:1) — verified by scripts/verify-phase4.ts */
+  --input: #878c7a;
+  --ring: #3f6b59;
+
+  /* Reader surface — slightly warmer than card for long reading */
+  --reader-surface: #fffdf7;
+}
+
+/* ==========================================================================
+   Semantic tokens — dark: deep green-ink, warm off-white text
+   ========================================================================== */
+.dark {
+  --background: #0d1712;
+  --foreground: #e9ede8;
+
+  --card: #131f19;
+  --card-foreground: #e9ede8;
+
+  --popover: #131f19;
+  --popover-foreground: #e9ede8;
+
+  --primary: #57977a;
+  --primary-foreground: #08120d;
+
+  --secondary: #1b2b23;
+  --secondary-foreground: #c6d4cb;
+
+  --muted: #182521;
+  --muted-foreground: #a2b2a7;
+
+  --accent: #2b2312;
+  --accent-foreground: #e2cd96;
+
+  --destructive: #e06a5c;
+  --destructive-foreground: #1c0e0a;
+
+  --success: #6fb390;
+  --success-foreground: #0a1610;
+
+  --warning: #d3a949;
+  --warning-foreground: #1c1505;
+
+  --border: #24352c;
+  /* Form-control boundary — 3.4:1 on card (WCAG 1.4.11) */
+  --input: #5a7562;
+  --ring: #75a18c;
+
+  --reader-surface: #101b15;
+}
+
+/* Expose semantic tokens to Tailwind utilities (bg-background, text-primary …) */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-reader-surface: var(--reader-surface);
+}
+
+/* ==========================================================================
+   Base layer
+   ========================================================================== */
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--color-brand-200);
+    color: var(--color-brand-950);
+  }
+
+  .dark ::selection {
+    background-color: var(--color-brand-700);
+    color: var(--color-brand-50);
+  }
+
+  /* Always-visible focus (WCAG 2.4.7) */
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  /* Respect reduced motion globally */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
 }

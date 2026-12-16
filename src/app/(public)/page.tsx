@@ -28,7 +28,7 @@ const roadmap = [
   { phase: 1, title: "Repository inspection and technical planning", done: true },
   { phase: 2, title: "Information architecture and sitemap", done: true },
   { phase: 3, title: "Database design and application architecture", done: true },
-  { phase: 4, title: "Brand identity and design system", done: false },
+  { phase: 4, title: "Brand identity and design system", done: true },
   { phase: 5, title: "Public website and homepage", done: false },
   { phase: 6, title: "Schools, pathways and course catalogue", done: false },
   { phase: 7, title: "Digital library and reading experience", done: false },
@@ -137,8 +137,8 @@ export default function Home() {
 
       <footer className="border-t border-neutral-200 py-8">
         <p className="mx-auto max-w-5xl px-6 text-sm text-neutral-500">
-          {siteConfig.name} — Phase 3 of 15 · Foundation, information architecture and
-          data layer
+          {siteConfig.name} — Phase 4 of 15 · Foundation, architecture, data layer and
+          design system — see <a href="/design-system" className="font-medium text-emerald-800 underline underline-offset-4">the living style guide</a>
         </p>
       </footer>
     </div>

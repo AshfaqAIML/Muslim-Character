@@ -1,6 +1,6 @@
 # TECHNICAL_ARCHITECTURE — The Muslim Generation
 
-**Status:** Phase 3 of 15 complete
+**Status:** Phase 4 of 15 complete
 **Last updated:** 2026-12-16
 
 ---
@@ -17,7 +17,7 @@ and each version decision is documented below.
 | UI runtime | React | 19.3.1 | Required by Next.js 16. |
 | Language | TypeScript (strict) | ^5 | Blueprint requirement; strict mode enabled from day one. |
 | Styling | Tailwind CSS | 4.3.3 | Blueprint recommendation; v4 CSS-first configuration with `@theme`. |
-| UI components | shadcn/ui + Radix UI | — (Phase 4) | Blueprint recommendation. See §7 for the current blocker and fallback. |
+| UI components | shadcn/ui + Radix UI | vendored (Phase 4) | Blueprint recommendation. See §7 for the fallback executed in Phase 4. |
 | ORM | Prisma | 6.19.3 | Blueprint recommendation. Version decision documented in §3. |
 | Database (production) | PostgreSQL | 15+ | Blueprint recommendation for structured relational educational content. |
 | Database (sandbox dev) | SQLite | — | No PostgreSQL server is available in the development sandbox; see §4 portability rules. |
@@ -155,13 +155,29 @@ Rules:
 5. **Error handling** — services throw typed errors; routes map them to appropriate
    responses; user-facing messages are safe and localisable.
 
-## 7. shadcn/ui blocker and fallback (Phase 4)
+## 7. Component library and design system (Phase 4)
 
-The `shadcn` CLI currently hangs in the development sandbox (registry connectivity), so
-component installation is deferred to Phase 4, where the design system is built anyway.
-Fallback if the CLI still fails then: install `radix-ui` primitives plus `clsx` and
-`tailwind-merge` manually and vendor the required shadcn component sources into
-`src/components/ui` — same architecture, same API surface, no design compromise.
+### shadcn/ui CLI fallback — executed
+
+The `shadcn` CLI hangs in the development sandbox (registry connectivity), so the
+documented fallback was executed in Phase 4: dependencies were installed manually
+(`@radix-ui/react-*` primitives, `class-variance-authority`, `clsx`, `tailwind-merge`,
+`lucide-react`) and the 20 base components were vendored under `src/components/ui`
+following shadcn conventions — same architecture, same API surface, no design
+compromise. Future shadcn additions can be ported manually the same way if needed.
+
+### Design system
+
+- Design tokens live in `src/app/globals.css` — Tailwind v4 `@theme` plus semantic
+  custom properties (light and dark).
+- The token mirror in `src/config/design-tokens.ts` gives scripts access to the same
+  values and enables drift checking.
+- `scripts/verify-phase4.ts` verifies token drift and WCAG AA contrast; it runs in the
+  phase quality gates (§10).
+- Webfonts (Source Serif 4, Geist, Geist Mono, Noto Nastaliq Urdu, Amiri) load via
+  `next/font` in the root layout (`src/app/layout.tsx`).
+- `DESIGN_GUIDELINES.md` is the binding brand reference; `/design-system` is the living
+  style guide.
 
 ## 8. Authentication requirements (decided in Phase 10)
 
@@ -195,6 +211,7 @@ Fallback if the CLI still fails then: install `radix-ui` primitives plus `clsx` 
 - No application features exist yet beyond the placeholder homepage — by design, Phase 1
   is planning and foundation only.
 - `prisma/schema.prisma` has no models yet; the database file is empty.
-- shadcn/ui is not installed (see §7).
+- The `shadcn` CLI does not work in the sandbox; component sources are vendored and
+  future additions must be ported manually (see §7).
 - No tests exist yet; Vitest/Playwright arrive with Phase 15 (with earlier smoke tests from
   Phase 5 onward as features land).

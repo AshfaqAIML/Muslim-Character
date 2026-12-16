@@ -1,6 +1,6 @@
 # PROJECT_OVERVIEW — The Muslim Generation
 
-**Status:** Phase 3 of 15 complete (database design and application architecture)
+**Status:** Phase 4 of 15 complete (brand identity and design system)
 **Last updated:** 2026-12-16
 
 ---
@@ -138,7 +138,7 @@ Full details and rationale: see `TECHNICAL_ARCHITECTURE.md`.
 
 ---
 
-## 7. Current status (end of Phase 3)
+## 7. Current status (end of Phase 4)
 
 Completed:
 
@@ -150,8 +150,16 @@ Completed:
   catalogue, library, structured content blocks (20 types), religious source references,
   RBAC, progress, assessments, review workflow, versioning and audit; Zod validation layer;
   service layer with typed queries; 27-check smoke test passing (`DATABASE_DESIGN.md`).
+- **Phase 4:** premium brand identity and design system implemented and verified —
+  Tailwind v4 design tokens (deep emerald, warm ivory, muted gold; light and dark
+  semantics), Urdu/Arabic/Latin webfonts, 20 UI primitives on Radix + CVA, site and
+  domain components, original khatam geometric patterns, light/dark theming with
+  no-flash switching, and the `/design-system` living style guide; token drift and
+  WCAG AA contrast verified by `scripts/verify-phase4.ts` (`DESIGN_GUIDELINES.md`).
 
-Not yet started (by design): design system (Phase 4), public pages (Phase 5), catalogue
-pages (Phase 6), library/reader (Phase 7), CMS (Phase 8), review workflow (Phase 9),
-auth (Phase 10), assessments (Phase 11), multilingual polish (12), search (13),
-refinement (14), hardening/deployment (15). See `DEVELOPMENT_ROADMAP.md`.
+Next phase: Phase 5 — homepage and complete public website, built from the Phase 4
+design-system primitives. Not yet started (by design): public pages (Phase 5),
+catalogue pages (Phase 6), library/reader (Phase 7), CMS (Phase 8), review workflow
+(Phase 9), auth (Phase 10), assessments (Phase 11), multilingual polish (12),
+search (13), refinement (14), hardening/deployment (15). See
+`DEVELOPMENT_ROADMAP.md`.

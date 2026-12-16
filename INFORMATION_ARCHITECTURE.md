@@ -1,6 +1,6 @@
 # INFORMATION_ARCHITECTURE — The Muslim Generation
 
-**Status:** Phase 2 of 15 complete
+**Status:** Phase 4 of 15 complete
 **Last updated:** 2026-12-16
 
 This document is the single source of truth for the platform's information architecture:
@@ -45,6 +45,7 @@ The architecture must serve, in order of priority:
 /faq                                Frequently Asked Questions   (public)   Phase 5
 /privacy                            Privacy (child privacy)      (public)   Phase 5
 /terms                              Terms of use                 (public)   Phase 5
+/design-system                      Design system showcase       (public)   Phase 4
 /login                              Sign in                      (auth)     Phase 10
 /register                           Create account               (auth)     Phase 10
 /forgot-password                    Password reset request       (auth)     Phase 10
@@ -78,6 +79,8 @@ The architecture must serve, in order of priority:
 
 Route groups in `src/app`: `(public)`, `(auth)`, `(app)`, plus the `admin` directory.
 `sitemap.xml` is generated from published content in Phase 13+.
+`/design-system` is the living style guide — a permanent development reference,
+not an end-user destination.
 
 ## 3. URL design rules
 
