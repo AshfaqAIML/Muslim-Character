@@ -6,13 +6,13 @@
 **Academic level:** Foundation II–Intermediate  
 **Target age:** 11–18 years  
 **Updated:** 17 December 2026  
-**Status:** Chapters 1–6 drafted; remaining chapters and final scholarly checks outstanding.
+**Status:** Chapters 1–7 drafted; remaining chapters and final scholarly checks outstanding.
 
 ## Completed
 
 - The 12-chapter course sequence was transferred from the Master Curriculum Catalogue.
 - A chapter-end reference requirement was established for every A02 chapter.
-- Chapters 1–6 have been drafted in Urdu with answer keys and chapter-end references.
+- Chapters 1–7 have been drafted in Urdu with answer keys and chapter-end references.
 - Chapter 2 was aligned to A01 so it does not repeat the full Knowing Allah textbook.
 - Chapter 3 distinguishes Iblis from the angels in accordance with Qur'an 18:50.
 - Chapter 4 introduces the revealed books named in the Qur'an: Tawrat, Injil, Zabur and the scrolls of Ibrahim and Musa.
@@ -22,15 +22,18 @@
 - Chapter 6 explains why humanity needs revealed guidance while respecting the role and limits of human reason.
 - Chapter 6 covers worship, knowledge of the unseen, teaching and purification, moral guidance, justice, glad tidings and warning.
 - Chapter 6 avoids turning Qur'an 17:15 into simplistic rulings about particular individuals or communities.
-- Qur'anic Arabic in Chapters 1–6 is distinguished from editorial teaching explanations; those explanations are not labelled as Kanz-ul-Iman.
+- Chapter 7 explains Khatm-e-Nubuwwat through Qur'an 33:40, Sahih Muslim 2404a and Sahih al-Bukhari 3535.
+- Chapter 7 treats the descent of Isa عليه السلام as the return of a Prophet whose prophethood predates Muhammad ﷺ, not as a new prophethood; it references Sahih al-Bukhari 3448 and Sahih Muslim 155b.
+- Chapter 7 distinguishes Prophethood from the roles of scholars, saints, reformers and ordinary spiritual experiences, while avoiding polemical judgments about individuals.
+- Qur'anic Arabic in Chapters 1–7 is distinguished from editorial teaching explanations; those explanations are not labelled as Kanz-ul-Iman.
 - Selected Qur'anic and Hadith source locations have been identified and linked in the individual chapters.
 
 ## Remaining work
 
 | Workstream | Status | Remaining action |
 |---|---|---|
-| Chapters 1–6 editorial review | First drafts | Copy-edit, source audit and age-level testing |
-| Chapters 7–12 | Pending | Draft in catalogue sequence; each chapter must end with its own references |
+| Chapters 1–7 editorial review | First drafts | Copy-edit, source audit and age-level testing |
+| Chapters 8–12 | Pending | Draft in catalogue sequence; each chapter must end with its own references |
 | Qur'anic Arabic | Initial online comparison | Check against declared printed Mushaf |
 | Urdu translation | Pending | Compare with selected Kanz-ul-Iman edition; record translator and edition |
 | Hadith references | Selected locator checks | Record complete matn, narrator, variant, numbering edition, grading and grading authority |
@@ -50,5 +53,6 @@
 - Do not present disputed technical definitions or unverified narrations as unanimous or certain.
 - Do not dismiss reason as useless, and do not use reason alone to invent details of the unseen or override clear revelation.
 - Do not make categorical judgments about the ultimate fate of specific individuals or communities from a brief reading of a verse.
+- Present Khatm-e-Nubuwwat with clear Qur'anic and authentic Hadith evidence, without insults or self-appointed judgments about individuals.
 
 **A02 is in progress. This file is not a scholarly certificate or a declaration that the course is complete.**

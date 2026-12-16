@@ -66,7 +66,9 @@ Include where relevant:
 | Chapter 5 answer key | Drafted |
 | Chapter 6 — Why Did Humanity Need Prophethood? | First editorial draft completed |
 | Chapter 6 answer key | Drafted |
-| Chapters 7–12 | Not yet drafted |
+| Chapter 7 — The Finality of Prophethood | First editorial draft completed |
+| Chapter 7 answer key | Drafted |
+| Chapters 8–12 | Not yet drafted |
 | Chapter-level source register | To be developed with each chapter |
 | Kanz-ul-Iman and Mushaf edition comparison | Pending |
 | Qualified scholarly review | Pending |
