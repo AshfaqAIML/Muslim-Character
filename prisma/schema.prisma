@@ -1,0 +1,25 @@
+// The Muslim Generation — Prisma schema
+//
+// Phase 1 (foundation): only the datasource and generator are configured.
+// The full educational data model (programmes, schools, courses, pathways,
+// books, volumes, units, chapters, lessons, content blocks, users, roles,
+// progress, assessments, media, review workflow) is designed in Phase 3
+// ("Database design and application architecture") and must follow the
+// portability rules documented in TECHNICAL_ARCHITECTURE.md:
+//
+//   - No native Prisma enums (unsupported on SQLite); use String fields
+//     with Zod-validated allowed values so the schema stays portable
+//     between the sandbox SQLite database and production PostgreSQL.
+//   - No scalar lists / arrays; use relation tables.
+//   - Avoid Json fields; store serialised JSON in String columns with
+//     application-layer (de)serialisation.
+//   - All timestamps as DateTime with defaults.
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}

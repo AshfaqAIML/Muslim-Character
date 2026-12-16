@@ -1,0 +1,148 @@
+# DEVELOPMENT_ROADMAP — The Muslim Generation
+
+**Status:** Phase 1 of 15 complete
+**Last updated:** 2026-12-16
+
+Development runs in 15 controlled phases, executed in order. Each phase builds on the
+previous one; nothing is skipped and no phase is marked complete until its definition of
+done is verified.
+
+---
+
+## Phase overview
+
+| Phase | Title | Status | Primary deliverables |
+| --- | --- | --- | --- |
+| 1 | Repository inspection and technical planning | **Complete** | Stack initialised; five foundation documents; verified build and preview |
+| 2 | Information architecture and complete sitemap | Not started | Full route tree, URL design, navigation model, route skeletons |
+| 3 | Database design and application architecture | Not started | Prisma data model, migrations, service layer skeleton, Zod schemas |
+| 4 | Brand identity and premium design system | Not started | Colour palette, typography (Urdu/Arabic/Latin), shadcn/ui setup, primitives, patterns |
+| 5 | Homepage and complete public website | Not started | Homepage, about, contact, legal pages, header/footer, public layout |
+| 6 | Schools, pathways and course catalogue | Not started | Schools directory, pathway pages, course discovery, planned-entry states |
+| 7 | Digital library and reading experience | Not started | Library listing, book/volume/unit/chapter pages, immersive reader, RTL reading |
+| 8 | Content management system and book authoring | Not started | Admin dashboard, content CRUD, structured block editor, media management, drafts |
+| 9 | Scholarly review and content verification | Not started | Review workflow states, reviewer roles, source citation enforcement, audit trail |
+| 10 | Authentication, accounts and dashboards | Not started | Auth flows, roles, student/guardian/teacher dashboards, guardian linking |
+| 11 | Learning progress and assessments | Not started | Progress tracking, bookmarks, quizzes, assignments, grading |
+| 12 | Multilingual and accessibility | Not started | Full RTL/LTR polish, language switching, Arabic shaping, accessibility audit |
+| 13 | Search and platform services | Not started | Search across courses/books/lessons, saved lessons, notifications |
+| 14 | UI/UX refinement and responsive audit | Not started | Responsive audit (mobile/tablet/desktop), interaction polish, performance |
+| 15 | Security, QA, testing and deployment | Not started | Security hardening, Vitest/Playwright suites, production build, deployment config |
+
+## Dependencies at a glance
+
+```
+1 foundation
+└─ 2 sitemap
+   └─ 3 database + services
+      ├─ 4 design system ──► 5 public website ──► 6 catalogue ──► 7 library + reader
+      │                                            │                  │
+      │                                            ▼                  ▼
+      │                                        8 CMS + admin ◄─────────┘
+      │                                            │
+      │                                            ├─ 9 scholarly review
+      │                                            └─ 10 auth + dashboards
+      │                                                  │
+      │                                                  └─ 11 progress + assessments
+      │                                                        │
+      └──────────────────────────────────────────────► 12 multilingual + a11y
+                                                             │
+                                              13 search and services
+                                                             │
+                                              14 UI/UX refinement
+                                                             │
+                                              15 security, QA, deployment
+```
+
+Design (4) needs the database constants only; CMS (8) needs both the design system and the
+data model; everything after 8 assumes published content structures exist.
+
+---
+
+## Definition of done per phase
+
+- **Phase 1 — Foundation (this phase)**
+  - [x] Repository inspected; greenfield confirmed and documented
+  - [x] Framework, package manager and dependencies chosen and pinned
+  - [x] Prisma configured with documented portability rules
+  - [x] `PROJECT_OVERVIEW.md`, `TECHNICAL_ARCHITECTURE.md`, `DEVELOPMENT_ROADMAP.md`,
+        `DESIGN_GUIDELINES.md`, `CONTENT_ARCHITECTURE.md` written
+  - [x] `tsc`, `eslint` and production build pass; dev server serves on port 3000
+
+- **Phase 2 — Sitemap**
+  - [ ] Every public, authenticated and admin route documented with URL patterns
+  - [ ] Navigation model (header, footer, breadcrumbs) agreed
+  - [ ] Route group skeletons created (`(public)`, `(app)`, `admin`) with placeholders
+  - [ ] Sitemap section added to `TECHNICAL_ARCHITECTURE.md`
+
+- **Phase 3 — Database**
+  - [ ] Full Prisma schema for all 14 modules' data needs with portability rules respected
+  - [ ] Migrations applied; seed script for schools, pathways and the A01/YE-01 demonstration entry
+  - [ ] `src/lib` service layer skeleton with typed functions
+  - [ ] Zod validation schemas for all service inputs
+
+- **Phase 4 — Design system**
+  - [ ] Final palette, type scale and spacing tokens in `globals.css`
+  - [ ] Urdu (Nastaliq), Arabic and Latin webfonts loading with `next/font`
+  - [ ] shadcn/ui initialised (or vendored fallback) with base components
+  - [ ] Component gallery page in admin or storybook-style route for verification
+
+- **Phase 5 — Public website**
+  - [ ] Real homepage replaces the Phase 1 placeholder
+  - [ ] Header, footer, about, contact and legal pages
+  - [ ] Responsive and type-checked; smoke-tested against seeded data
+
+- **Phase 6 — Catalogue**
+  - [ ] Schools directory, pathway pages, course detail pages driven by the database
+  - [ ] "Planned" states for unpublished courses/books — never invented content
+
+- **Phase 7 — Library and reader**
+  - [ ] Library index, book pages, volume/unit/chapter navigation
+  - [ ] Immersive reading interface with RTL Urdu and Arabic rendering
+  - [ ] Reading progress position persisted (guest-safe if auth not yet present)
+
+- **Phase 8 — CMS**
+  - [ ] Admin dashboard with role-gated access
+  - [ ] CRUD for courses, books, volumes, units, chapters, lessons, content blocks
+  - [ ] Structured block editor (Tiptap or Lexical — decision documented)
+  - [ ] Media library with S3-compatible storage abstraction
+
+- **Phase 9 — Scholarly review**
+  - [ ] Draft → in review → approved → published workflow with audit trail
+  - [ ] Reviewer role and review UI; citation fields mandatory for religious text blocks
+
+- **Phase 10 — Accounts and dashboards**
+  - [ ] Registration, login, password reset; hashed credentials; secure sessions
+  - [ ] Roles enforced server-side; guardian linking for minors; child-privacy safeguards
+
+- **Phase 11 — Progress and assessments**
+  - [ ] Lesson completion, bookmarks, quiz runtime, assignment submission, grading
+
+- **Phase 12 — Multilingual and accessibility**
+  - [ ] Full RTL/LTR layout parity; Arabic shaping verified with real passages
+  - [ ] Language switcher behaviour defined; WCAG 2.1 AA audit
+
+- **Phase 13 — Search and services**
+  - [ ] Search across courses, books, lessons; saved items; notification primitives
+
+- **Phase 14 — Refinement**
+  - [ ] Responsive audit on real devices/breakpoints; performance budgets; motion polish
+
+- **Phase 15 — Hardening and deployment**
+  - [ ] Security review (authz, input validation, headers, rate limiting)
+  - [ ] Vitest unit suites and Playwright E2E suites green
+  - [ ] Production build, environment matrix and deployment runbook
+
+---
+
+## Verification log
+
+| Phase | Date | Checks |
+| --- | --- | --- |
+| 1 | 2026-12-16 | `tsc --noEmit` clean · `eslint src` clean · production build succeeds · dev server on port 3000 · preview check `ready` |
+
+## Change log
+
+| Date | Change |
+| --- | --- |
+| 2026-12-16 | Phase 1 completed: greenfield repository initialised with Next.js 16.5.2, React 19.3.1, TypeScript 5, Tailwind 4.3.3, Prisma 6.19.3; foundation documents created; placeholder homepage live. |

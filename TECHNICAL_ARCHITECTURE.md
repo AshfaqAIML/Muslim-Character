@@ -1,0 +1,184 @@
+# TECHNICAL_ARCHITECTURE — The Muslim Generation
+
+**Status:** Phase 1 of 15 complete
+**Last updated:** 2026-12-16
+
+---
+
+## 1. Stack decisions and rationale
+
+The repository was inspected first: it contained no framework, no dependencies and no
+application code (greenfield). Per the project blueprint, the recommended stack was adopted
+and each version decision is documented below.
+
+| Layer | Choice | Version (pinned) | Rationale |
+| --- | --- | --- | --- |
+| Framework | Next.js (App Router) | 16.5.2 | Blueprint recommendation; server components, route handlers, server actions and layouts map directly onto an LMS with public pages, reading interface, dashboards and admin. |
+| UI runtime | React | 19.3.1 | Required by Next.js 16. |
+| Language | TypeScript (strict) | ^5 | Blueprint requirement; strict mode enabled from day one. |
+| Styling | Tailwind CSS | 4.3.3 | Blueprint recommendation; v4 CSS-first configuration with `@theme`. |
+| UI components | shadcn/ui + Radix UI | — (Phase 4) | Blueprint recommendation. See §7 for the current blocker and fallback. |
+| ORM | Prisma | 6.19.3 | Blueprint recommendation. Version decision documented in §3. |
+| Database (production) | PostgreSQL | 15+ | Blueprint recommendation for structured relational educational content. |
+| Database (sandbox dev) | SQLite | — | No PostgreSQL server is available in the development sandbox; see §4 portability rules. |
+| Validation | Zod | — (Phase 3) | Chosen for request/field validation at service boundaries. |
+| Authentication | Auth library | — (Phase 10) | Decision (Auth.js v5 vs better-auth) deferred to Phase 10; requirements listed in §8. |
+| Rich content editor | Tiptap or Lexical | — (Phase 8) | Decision deferred to Phase 8 when the CMS authoring experience is built. |
+| File/media storage | S3-compatible object storage | — (Phase 8/13) | Local filesystem in sandbox; abstracted behind a storage service. |
+| Testing | Vitest + Playwright | — (Phase 15) | Blueprint recommendation; type-check/build/lint gates run every phase. |
+| Package manager | npm | 11.x | Available in the sandbox; lockfile committed. |
+| Runtime | Node.js | 24.x | Sandbox runtime; Next.js 16 supports it. |
+
+## 2. Module map
+
+Fourteen modules are planned. Each becomes a route group / service area; none are implemented
+yet — this map drives the folder structure and phase ordering.
+
+| # | Module | Route area (planned) | Phase | Depends on |
+| --- | --- | --- | --- | --- |
+| 1 | Public website | `src/app/(public)` | 5 | Design system (4) |
+| 2 | Educational catalogue (schools, pathways, courses) | `src/app/(public)/schools`, `/courses` | 6 | Database (3), public shell (5) |
+| 3 | Course management (admin) | `src/app/admin/courses` | 8 | CMS core (8), catalogue (6) |
+| 4 | Digital library | `src/app/(public)/library` | 7 | Catalogue (6) |
+| 5 | Reading interface | `src/app/(public)/read/[...]` | 7 | Library (7), design system (4) |
+| 6 | User authentication | `src/lib/auth` + route handlers | 10 | Database (3) |
+| 7 | Student dashboard | `src/app/(app)/dashboard` | 10 | Auth (10) |
+| 8 | Teacher and guardian features | `src/app/(app)/guardian` | 10–11 | Auth (10), progress (11) |
+| 9 | Administration dashboard | `src/app/admin` | 8 | Auth (10) — gated |
+| 10 | Content management system | `src/app/admin/content` | 8 | Database (3) |
+| 11 | Assessment system | `src/app/admin/assessments`, quiz runtime | 11 | CMS (8), progress (11) |
+| 12 | Progress tracking | `src/lib/progress` + dashboards | 11 | Auth (10) |
+| 13 | Search system | `src/lib/search`, `src/app/api/search` | 13 | Database (3), published content |
+| 14 | Media management | `src/app/admin/media` | 8/13 | CMS (8), storage service |
+
+**Dependency rule:** no module may import across another module's internals; shared code goes
+to `src/lib` services or `src/components`.
+
+## 3. Prisma version decision
+
+- Prisma 8 is currently published only as a **release candidate** and removes the classic
+  client-generation step (`prisma generate`), moving connection configuration into
+  `prisma.config.ts` with driver adapters.
+- Prisma 7 (stable) already requires the new config model and driver adapters.
+- **Decision:** pin the mature stable line **Prisma 6.19.3**, which keeps `env("DATABASE_URL")`
+  in `schema.prisma` and works identically against SQLite and PostgreSQL. This minimises
+  migration risk across the 15 development phases. Revisit an upgrade to Prisma 7/8 as a
+  deliberate maintenance task after Phase 15, not mid-project.
+
+## 4. Database strategy and portability rules
+
+- **Sandbox development:** `DATABASE_URL` points to a local SQLite file
+  (`file:/home/z/my-project/db/custom.db`). No PostgreSQL server or Docker is available in
+  the sandbox.
+- **Production:** PostgreSQL via the same `DATABASE_URL` connection string; schema and
+  migrations are managed with `prisma migrate`.
+- To keep the schema portable between both engines, the data model (Phase 3) must follow
+  these rules:
+  1. **No native Prisma enums** (unsupported on SQLite) — use `String` fields with
+     Zod-validated allowed values at the service layer.
+  2. **No scalar lists / arrays** — model repeating data as relation tables.
+  3. **No `Json` fields** — store serialised JSON in `String` columns with application-layer
+     (de)serialisation helpers in `src/lib`.
+  4. Standard portable types only (`String`, `Int`, `BigInt`, `Boolean`, `Float`,
+     `DateTime`).
+  5. Explicit `@id`/`@unique` naming and `onDelete` behaviour on every relation.
+- `prisma/schema.prisma` currently defines only the datasource and generator; the full
+  educational data model is designed in Phase 3 and must respect the rules above.
+
+## 5. Folder structure
+
+```
+/home/z/my-project/            # repository root (Next.js app)
+├── prisma/
+│   └── schema.prisma          # data model (Phase 3 designs it fully)
+├── db/                        # sandbox SQLite database (git-ignored)
+├── public/                    # static assets
+├── src/
+│   ├── app/                   # App Router routes
+│   │   ├── (public)/          # public website, catalogue, library, reading (Phases 5–7)
+│   │   ├── (app)/             # authenticated student/guardian area (Phase 10+)
+│   │   ├── admin/             # CMS and administration (Phase 8+)
+│   │   ├── api/               # route handlers
+│   │   ├── layout.tsx         # root layout (fonts, metadata, global providers)
+│   │   ├── page.tsx           # placeholder status page (replaced in Phase 5)
+│   │   └── globals.css        # Tailwind v4 theme tokens (extended in Phase 4)
+│   ├── components/
+│   │   ├── ui/                # shadcn/ui primitives (Phase 4)
+│   │   └── [module]/          # feature components per module
+│   ├── config/
+│   │   └── site.ts            # brand + educational structure constants
+│   ├── lib/                   # framework-agnostic services (db, auth, content, search…)
+│   └── types/                 # shared TypeScript types
+├── PROJECT_OVERVIEW.md
+├── TECHNICAL_ARCHITECTURE.md
+├── DEVELOPMENT_ROADMAP.md
+├── DESIGN_GUIDELINES.md
+├── CONTENT_ARCHITECTURE.md
+└── .env / .env.example        # environment (git-ignored / template)
+```
+
+## 6. Layering and data flow
+
+```
+Route layer          src/app/**            Server Components, layouts, server actions
+Service layer        src/lib/**            Business logic; the ONLY layer touching Prisma
+Data layer           prisma/schema.prisma  Single source of truth for data
+```
+
+Rules:
+
+1. **Routes never query Prisma directly** — always through `src/lib` service functions
+   (`src/lib/courses.ts`, `src/lib/library.ts`, …). This keeps data access testable and
+   swappable.
+2. **No hardcoded catalogue** — schools, courses, books and lessons always come from the
+   database or `src/config/site.ts` constants, never inline in page components.
+3. **Structured content blocks** — chapters are stored as ordered, typed content blocks
+   (see `CONTENT_ARCHITECTURE.md`), never as unstructured HTML blobs.
+4. **Validation at boundaries** — every server action and route handler validates input
+   with Zod schemas (from Phase 3 onward).
+5. **Error handling** — services throw typed errors; routes map them to appropriate
+   responses; user-facing messages are safe and localisable.
+
+## 7. shadcn/ui blocker and fallback (Phase 4)
+
+The `shadcn` CLI currently hangs in the development sandbox (registry connectivity), so
+component installation is deferred to Phase 4, where the design system is built anyway.
+Fallback if the CLI still fails then: install `radix-ui` primitives plus `clsx` and
+`tailwind-merge` manually and vendor the required shadcn component sources into
+`src/components/ui` — same architecture, same API surface, no design compromise.
+
+## 8. Authentication requirements (decided in Phase 10)
+
+- Email/password credentials with hashed passwords (bcrypt/argon2) and secure session
+  management; consider a maintained library (Auth.js v5 or better-auth) vs a
+  self-hosted credentials implementation — evaluate in Phase 10.
+- Roles: `student`, `guardian`, `teacher`, `author`, `scholar` (reviewer), `editor`,
+  `admin` — stored in the database, enforced server-side.
+- **Children's privacy:** Young Explorers (7–10) and other minors require
+  guardian-linked accounts; no public profiles, no child-to-child messaging, minimal data
+  collection. These requirements are contractual, not optional.
+- Server-side authorisation checks on every admin/teacher route and API.
+
+## 9. Environment and configuration
+
+- `.env` (git-ignored) holds `DATABASE_URL`; `.env.example` is committed as documentation.
+- Any future secrets (auth secrets, storage keys) follow the same pattern.
+- `next.config.ts` stays minimal; middleware is introduced only when authentication
+  requires route protection (Phase 10).
+
+## 10. Quality gates (every phase)
+
+1. `npx tsc --noEmit` — clean.
+2. `npx eslint src` — clean.
+3. `npm run build` — production build succeeds.
+4. Dev server serves on port 3000 and the preview check passes.
+5. Documentation updated (`DEVELOPMENT_ROADMAP.md` status column).
+
+## 11. Known limitations (honest status)
+
+- No application features exist yet beyond the placeholder homepage — by design, Phase 1
+  is planning and foundation only.
+- `prisma/schema.prisma` has no models yet; the database file is empty.
+- shadcn/ui is not installed (see §7).
+- No tests exist yet; Vitest/Playwright arrive with Phase 15 (with earlier smoke tests from
+  Phase 5 onward as features land).
