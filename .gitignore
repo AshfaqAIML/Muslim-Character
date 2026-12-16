@@ -33,7 +33,7 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-.pnpm-debug.log*
+*.pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
 .env*
@@ -57,3 +57,11 @@ dev-server.log
 
 # sandbox read-persistence artifacts
 tool-results/
+
+# --- Content project (publishing outputs; canonical sources stay versioned) ---
+publishing/build/
+publishing/tmp/
+*.tmp
+*.bak
+Thumbs.db
+~$*.docx

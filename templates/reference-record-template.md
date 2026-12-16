@@ -1,0 +1,21 @@
+# Reference Record — [REFERENCE ID]
+
+- **Reference ID:**
+- **Source type:** Qur'an / Hadith / Tafsir / Fiqh / Seerah / History / Scholarship / Research
+- **Author / narrator:**
+- **Work / collection:**
+- **Original-language title/text:**
+- **Surah / ayah or collection / book / chapter / hadith number:**
+- **Edition / publisher / year:**
+- **Volume / page / section:**
+- **Editor / translator:**
+- **Translation rights / permission:**
+- **Hadith grading and grading authority (if applicable):**
+- **School / scholarly tradition:**
+- **Context and limitations:**
+- **Claim this reference supports:**
+- **Course / chapter usage:**
+- **Verification state:** UNVERIFIED / NEEDS-SCHOLAR-REVIEW / VERIFIED / REJECTED / RECHECK-REQUIRED
+- **Checked by / qualifications:**
+- **Check date:**
+- **Notes / disagreements:**
