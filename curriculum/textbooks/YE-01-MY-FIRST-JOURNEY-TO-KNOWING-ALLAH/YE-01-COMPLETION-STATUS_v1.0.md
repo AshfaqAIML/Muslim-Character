@@ -3,8 +3,8 @@
 **Book:** میرا پہلا سفر: اللہ تعالیٰ کی معرفت  
 **Course:** A01 — Knowing Allah  
 **Pathway:** Young Explorers · Ages 7–10  
-**Updated:** 16 December 2026  
-**Status:** Source recovery and structural audit completed; final editorial and scholarly review outstanding.
+**Updated:** 17 December 2026  
+**Status:** Source recovery and structural audit completed; coordinated editorial rewrite and scholarly review outstanding.
 
 ## What has been completed in the repository
 
@@ -16,6 +16,8 @@
 - The Chapter 21 time-management preview was recorded as an outline only.
 - The chapter inventory and manuscript recovery audit were added.
 - A first Hadith reference-location audit was completed and edition-specific identifiers were corrected where the consulted record uses sub-references.
+- The original Word heading styles for source Chapters 1 and 2 were inspected directly, and their complete section outlines were recorded in Editorial Batch 01.
+- The four Hadith identifiers cited in Chapters 1 and 2 were cross-checked against their collection entries as a reference-location check.
 - A working 12-chapter child-edition map was prepared against the 10 A01 learning themes.
 - Source content outside A01 was mapped to relevant future courses in Character, Adab, Family and Personal Development.
 - New editorial drafts for proposed YE-01 Chapters 11 and 12 were added with separate answer keys.
@@ -26,10 +28,12 @@
 |---|---|---|
 | Source recovery | Complete | None for the supplied DOCX text |
 | Structural cleanup | Complete for identified duplicates and missing/preview records | Final check for table layout and page-boundary accuracy |
+| Source heading recovery | Chapters 1–2 mapped | Map and restore the remaining source chapters' Word heading hierarchy |
+| Markdown structural restoration | Not complete | Current chapter files remain page-extracted transcriptions; restore semantic headings, dialogue, lists, Arabic quotations and tables from the DOCX |
 | A01/YE-01 alignment | Working plan written | Project owner/academic approval of the 12-chapter child edition |
-| Chapters 1–10 editing | In progress / not final | Rewrite for consistent age level, remove repetition and align each to its chapter outcome |
+| Chapters 1–10 editing | In progress / not final | Coordinated rewrite for consistent age level, remove repetition and align each to its chapter outcome |
 | Chapters 11–12 | Drafted | Editorial review and source check |
-| Hadith reference locations | Initial check complete | Full narrator, Arabic matn, chain/variant, edition and grading register; qualified Hadith review |
+| Hadith reference locations | Initial checks complete for selected references | Complete narrator, Arabic matn, chain/variant, edition and grading register; qualified Hadith review |
 | Qur'anic text and translation | Not complete | Verify Arabic against the declared Mushaf; compare Urdu translation against Kanz-ul-Iman and label editorial explanations |
 | Aqeedah and Divine attributes | Not complete | Qualified review of Tawhid, Names, Attributes, hearing, seeing, knowledge and mercy |
 | Assessments | Partly present in source chapters | Standardise answer keys, learning-outcome coverage and final book assessment |
