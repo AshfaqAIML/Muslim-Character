@@ -1,6 +1,6 @@
 # DEVELOPMENT_ROADMAP — The Muslim Generation
 
-**Status:** Phase 1 of 15 complete
+**Status:** Phase 2 of 15 complete
 **Last updated:** 2026-12-16
 
 Development runs in 15 controlled phases, executed in order. Each phase builds on the
@@ -14,7 +14,7 @@ done is verified.
 | Phase | Title | Status | Primary deliverables |
 | --- | --- | --- | --- |
 | 1 | Repository inspection and technical planning | **Complete** | Stack initialised; five foundation documents; verified build and preview |
-| 2 | Information architecture and complete sitemap | Not started | Full route tree, URL design, navigation model, route skeletons |
+| 2 | Information architecture and complete sitemap | **Complete** | Route tree, URL design, page content models, navigation, user journeys, route skeletons |
 | 3 | Database design and application architecture | Not started | Prisma data model, migrations, service layer skeleton, Zod schemas |
 | 4 | Brand identity and premium design system | Not started | Colour palette, typography (Urdu/Arabic/Latin), shadcn/ui setup, primitives, patterns |
 | 5 | Homepage and complete public website | Not started | Homepage, about, contact, legal pages, header/footer, public layout |
@@ -70,10 +70,12 @@ data model; everything after 8 assumes published content structures exist.
   - [x] `tsc`, `eslint` and production build pass; dev server serves on port 3000
 
 - **Phase 2 — Sitemap**
-  - [ ] Every public, authenticated and admin route documented with URL patterns
-  - [ ] Navigation model (header, footer, breadcrumbs) agreed
-  - [ ] Route group skeletons created (`(public)`, `(app)`, `admin`) with placeholders
-  - [ ] Sitemap section added to `TECHNICAL_ARCHITECTURE.md`
+  - [x] Every public, authenticated and admin route documented with URL patterns
+  - [x] Navigation model (header, footer, breadcrumbs, mobile, contextual) defined
+  - [x] Route group skeletons created (`(public)`, `(app)`, `admin`) with placeholder stubs
+  - [x] Information architecture documented in `INFORMATION_ARCHITECTURE.md` (referenced
+        from `TECHNICAL_ARCHITECTURE.md`) including eight user journeys and a visual sitemap
+  - [x] `tsc`, `eslint` and production build pass; dev server serves on port 3000
 
 - **Phase 3 — Database**
   - [ ] Full Prisma schema for all 14 modules' data needs with portability rules respected
@@ -140,9 +142,11 @@ data model; everything after 8 assumes published content structures exist.
 | Phase | Date | Checks |
 | --- | --- | --- |
 | 1 | 2026-12-16 | `tsc --noEmit` clean · `eslint src` clean · production build succeeds · dev server on port 3000 · preview check `ready` |
+| 2 | 2026-12-16 | `tsc --noEmit` clean · `eslint src` clean · production build succeeds · routes `/`, `/dashboard`, `/admin` resolve · preview check `ready` |
 
 ## Change log
 
 | Date | Change |
 | --- | --- |
 | 2026-12-16 | Phase 1 completed: greenfield repository initialised with Next.js 16.5.2, React 19.3.1, TypeScript 5, Tailwind 4.3.3, Prisma 6.19.3; foundation documents created; placeholder homepage live. |
+| 2026-12-16 | Phase 2 completed: complete information architecture designed and documented (route tree, URL rules, page content models, navigation model, route protection map, eight user journeys, visual sitemap); route-group skeletons `(public)`, `(app)`, `admin` created with stub pages. |

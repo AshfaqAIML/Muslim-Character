@@ -21,7 +21,7 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 ## The Muslim Generation — project rules
 
 1. Read the five foundation documents before making changes:
-   `PROJECT_OVERVIEW.md`, `TECHNICAL_ARCHITECTURE.md`, `DEVELOPMENT_ROADMAP.md`,
+   `PROJECT_OVERVIEW.md`, `TECHNICAL_ARCHITECTURE.md`, `INFORMATION_ARCHITECTURE.md`, `DEVELOPMENT_ROADMAP.md`,
    `DESIGN_GUIDELINES.md`, `CONTENT_ARCHITECTURE.md`.
 2. Never hardcode the course catalogue; content is database-driven via the CMS.
 3. Never invent course titles, book names, lessons or religious content.

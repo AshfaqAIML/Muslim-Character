@@ -1,6 +1,6 @@
 # PROJECT_OVERVIEW — The Muslim Generation
 
-**Status:** Phase 1 of 15 complete (foundation and technical planning)
+**Status:** Phase 2 of 15 complete (information architecture and sitemap)
 **Last updated:** 2026-12-16
 
 ---
@@ -130,21 +130,26 @@ Full details and rationale: see `TECHNICAL_ARCHITECTURE.md`.
 | --- | --- |
 | `PROJECT_OVERVIEW.md` | This file — vision, structure and status |
 | `TECHNICAL_ARCHITECTURE.md` | Stack decisions, modules, folder structure, data flow |
+| `INFORMATION_ARCHITECTURE.md` | Complete sitemap, page content models, navigation, user journeys |
 | `DEVELOPMENT_ROADMAP.md` | The 15 implementation phases, dependencies, definition of done |
 | `DESIGN_GUIDELINES.md` | Design philosophy, typography, colour, RTL/LTR, accessibility |
 | `CONTENT_ARCHITECTURE.md` | Content hierarchy, block types, language policy, review workflow |
 
 ---
 
-## 7. Current status (end of Phase 1)
+## 7. Current status (end of Phase 2)
 
 Completed:
 
-- Repository inspected (greenfield confirmed) and project initialised at the repo root.
-- Next.js 16 + TypeScript + Tailwind CSS v4 + ESLint scaffolded; strict type-checking and lint pass.
-- Prisma 6 configured against the sandbox SQLite database with a documented PostgreSQL production path.
-- Foundational folder structure and central site configuration (`src/config/site.ts`) created.
-- Baseline app shell with placeholder status homepage (replaced in Phase 5).
-- All five foundation documents written.
+- **Phase 1:** repository inspected (greenfield confirmed), stack initialised (Next.js 16 +
+  TypeScript strict + Tailwind v4 + Prisma 6), foundation documents written, build verified.
+- **Phase 2:** complete information architecture designed — full route tree with URL
+  patterns, page content models for public/school/course/library/student/admin areas,
+  navigation model, route protection map and eight user journeys
+  (`INFORMATION_ARCHITECTURE.md`). Route-group skeletons created (`(public)`, `(app)`,
+  `admin`) with clearly labelled stubs; homepage moved into the public group.
 
-Not yet started (by design): sitemap, database schema, design system, public pages, CMS, authentication, assessments, search, deployment. See `DEVELOPMENT_ROADMAP.md`.
+Not yet started (by design): database schema (Phase 3), design system (Phase 4), public
+pages (Phase 5), catalogue (Phase 6), library/reader (Phase 7), CMS (Phase 8), review
+workflow (Phase 9), auth (Phase 10), assessments (Phase 11), multilingual polish (12),
+search (13), refinement (14), hardening/deployment (15). See `DEVELOPMENT_ROADMAP.md`.

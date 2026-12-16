@@ -1,6 +1,6 @@
 # TECHNICAL_ARCHITECTURE — The Muslim Generation
 
-**Status:** Phase 1 of 15 complete
+**Status:** Phase 2 of 15 complete
 **Last updated:** 2026-12-16
 
 ---
@@ -94,13 +94,19 @@ to `src/lib` services or `src/components`.
 ├── db/                        # sandbox SQLite database (git-ignored)
 ├── public/                    # static assets
 ├── src/
-│   ├── app/                   # App Router routes
+│   ├── app/                   # App Router routes (see INFORMATION_ARCHITECTURE.md)
 │   │   ├── (public)/          # public website, catalogue, library, reading (Phases 5–7)
-│   │   ├── (app)/             # authenticated student/guardian area (Phase 10+)
+│   │   │   ├── layout.tsx     # public shell (header/footer arrive in Phase 5)
+│   │   │   └── page.tsx       # placeholder status page (replaced in Phase 5)
+│   │   ├── (app)/             # authenticated student/guardian/teacher area (Phase 10+)
+│   │   │   ├── layout.tsx     # authenticated shell (Phase 10)
+│   │   │   └── dashboard/     # dashboard stub (Phase 10)
 │   │   ├── admin/             # CMS and administration (Phase 8+)
+│   │   │   ├── layout.tsx     # admin shell (Phase 8)
+│   │   │   └── page.tsx       # overview stub (Phase 8)
+│   │   ├── (auth)/            # login, register, password reset (Phase 10)
 │   │   ├── api/               # route handlers
 │   │   ├── layout.tsx         # root layout (fonts, metadata, global providers)
-│   │   ├── page.tsx           # placeholder status page (replaced in Phase 5)
 │   │   └── globals.css        # Tailwind v4 theme tokens (extended in Phase 4)
 │   ├── components/
 │   │   ├── ui/                # shadcn/ui primitives (Phase 4)
@@ -111,6 +117,7 @@ to `src/lib` services or `src/components`.
 │   └── types/                 # shared TypeScript types
 ├── PROJECT_OVERVIEW.md
 ├── TECHNICAL_ARCHITECTURE.md
+├── INFORMATION_ARCHITECTURE.md
 ├── DEVELOPMENT_ROADMAP.md
 ├── DESIGN_GUIDELINES.md
 ├── CONTENT_ARCHITECTURE.md

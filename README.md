@@ -9,6 +9,7 @@ a premium, Urdu-first Islamic educational platform (full-stack LMS).
 | --- | --- |
 | [PROJECT_OVERVIEW.md](./PROJECT_OVERVIEW.md) | Vision, educational structure, current status |
 | [TECHNICAL_ARCHITECTURE.md](./TECHNICAL_ARCHITECTURE.md) | Stack decisions, module map, folder structure, data flow |
+| [INFORMATION_ARCHITECTURE.md](./INFORMATION_ARCHITECTURE.md) | Complete sitemap, page models, navigation, user journeys |
 | [DEVELOPMENT_ROADMAP.md](./DEVELOPMENT_ROADMAP.md) | The 15 implementation phases and verification log |
 | [DESIGN_GUIDELINES.md](./DESIGN_GUIDELINES.md) | Design philosophy, typography, RTL/LTR, accessibility |
 | [CONTENT_ARCHITECTURE.md](./CONTENT_ARCHITECTURE.md) | Content hierarchy, block types, religious accuracy policy |
@@ -40,5 +41,5 @@ Environment: copy `.env.example` to `.env` and set `DATABASE_URL`.
 
 ## Status
 
-Phase 1 of 15 (foundation and technical planning) is complete.
+Phase 2 of 15 (information architecture and sitemap) is complete.
 See `DEVELOPMENT_ROADMAP.md` for what comes next.
