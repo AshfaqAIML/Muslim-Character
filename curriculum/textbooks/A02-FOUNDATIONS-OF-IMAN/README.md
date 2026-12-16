@@ -62,7 +62,9 @@ Include where relevant:
 | Chapter 3 answer key | Drafted |
 | Chapter 4 — Belief in the Revealed Books | First editorial draft completed |
 | Chapter 4 answer key | Drafted |
-| Chapters 5–12 | Not yet drafted |
+| Chapter 5 — Belief in the Prophets and Messengers | First editorial draft completed |
+| Chapter 5 answer key | Drafted |
+| Chapters 6–12 | Not yet drafted |
 | Chapter-level source register | To be developed with each chapter |
 | Kanz-ul-Iman and Mushaf edition comparison | Pending |
 | Qualified scholarly review | Pending |

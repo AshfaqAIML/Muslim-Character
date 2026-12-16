@@ -6,26 +6,28 @@
 **Academic level:** Foundation II–Intermediate  
 **Target age:** 11–18 years  
 **Updated:** 17 December 2026  
-**Status:** Chapters 1–4 drafted; remaining chapters and final scholarly checks outstanding.
+**Status:** Chapters 1–5 drafted; remaining chapters and final scholarly checks outstanding.
 
 ## Completed
 
 - The 12-chapter course sequence was transferred from the Master Curriculum Catalogue.
 - A chapter-end reference requirement was established for every A02 chapter.
-- Chapters 1–4 have been drafted in Urdu with answer keys and chapter-end references.
+- Chapters 1–5 have been drafted in Urdu with answer keys and chapter-end references.
 - Chapter 2 was aligned to A01 so it does not repeat the full Knowing Allah textbook.
 - Chapter 3 distinguishes Iblis from the angels in accordance with Qur'an 18:50.
 - Chapter 4 introduces the revealed books named in the Qur'an: Tawrat, Injil, Zabur and the scrolls of Ibrahim and Musa.
 - Chapter 4 distinguishes the original revelation given to Prophets from later textual/translation questions and avoids unsupported claims about every current edition.
-- Qur'anic Arabic in Chapters 1–4 is distinguished from editorial teaching explanations; those explanations are not labelled as Kanz-ul-Iman.
+- Chapter 5 explains the common call of the Prophets, belief in all Prophets, their humanity and the basic distinction between Prophethood and sainthood.
+- Chapter 5 avoids an unverified fixed number of Prophets and flags the detailed Nabi/Rasul and infallibility discussions for qualified review.
+- Qur'anic Arabic in Chapters 1–5 is distinguished from editorial teaching explanations; those explanations are not labelled as Kanz-ul-Iman.
 - Selected Qur'anic and Hadith source locations have been identified and linked in the individual chapters.
 
 ## Remaining work
 
 | Workstream | Status | Remaining action |
 |---|---|---|
-| Chapters 1–4 editorial review | First drafts | Copy-edit, source audit and age-level testing |
-| Chapters 5–12 | Pending | Draft in catalogue sequence; each chapter must end with its own references |
+| Chapters 1–5 editorial review | First drafts | Copy-edit, source audit and age-level testing |
+| Chapters 6–12 | Pending | Draft in catalogue sequence; each chapter must end with its own references |
 | Qur'anic Arabic | Initial online comparison | Check against declared printed Mushaf |
 | Urdu translation | Pending | Compare with selected Kanz-ul-Iman edition; record translator and edition |
 | Hadith references | Selected locator checks | Record complete matn, narrator, variant, numbering edition, grading and grading authority |
@@ -42,5 +44,6 @@
 - Do not claim scholarly endorsement without an actual qualified review.
 - Do not use the course to encourage hostility or careless takfir.
 - When discussing previous religious scriptures, distinguish the original revelation from later textual history and avoid unsupported blanket claims.
+- Do not present disputed technical definitions or unverified narrations as unanimous or certain.
 
 **A02 is in progress. This file is not a scholarly certificate or a declaration that the course is complete.**
