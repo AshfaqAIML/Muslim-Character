@@ -8,6 +8,14 @@
 
 Use the original master prompt and its charter response as the foundational source pair. Preserve both files unchanged when preparing later programme prompts.
 
+## Prompt 2 — Islamic Source and Scholarly Reference Framework
+
+- [Original Prompt 2](PROMPT-02-ISLAMIC-SOURCE-AND-SCHOLARLY-REFERENCE-FRAMEWORK.md) — the exact prompt supplied after approval of the Master Project Charter.
+- [Prompt 2 response, version 1.0](../docs/ISLAMIC_SOURCE_AND_SCHOLARLY_REFERENCE_FRAMEWORK_v1.0.md) — the complete generated scholarly source and reference framework, preserved from the uploaded original text file.
+- [Shorter prompt-library outline](02-source-and-scholarship-framework.md) — the pre-existing concise prompt; retained separately and not substituted for the original Prompt 2.
+
+The detailed original Prompt 2 and its full response are the canonical source pair for this phase. Do not silently replace, summarise or rewrite either file.
+
 ## Subsequent curriculum prompts
 
 Use these prompts in order. They are designed for a capable AI writing/research agent, but outputs must remain drafts until the required human reviews are complete.
