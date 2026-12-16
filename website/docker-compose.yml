@@ -1,0 +1,29 @@
+# Local development database — PostgreSQL 17 (matches the Prisma schema
+# provider; production on Vercel uses a hosted PostgreSQL such as Neon).
+#
+#   docker compose up -d     # start
+#   docker compose down      # stop (add -v to also delete the data)
+#
+# Connection string (already set in .env from .env.example):
+#   postgresql://tmg:tmg@localhost:5432/tmg?schema=public
+services:
+  db:
+    image: postgres:17-alpine
+    container_name: tmg-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: tmg
+      POSTGRES_PASSWORD: tmg
+      POSTGRES_DB: tmg
+    ports:
+      - "5432:5432"
+    volumes:
+      - tmg-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tmg -d tmg"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  tmg-pgdata:

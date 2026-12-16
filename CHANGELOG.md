@@ -2,6 +2,14 @@
 
 All notable project changes will be recorded here.
 
+## Unreleased — Database engine switched to PostgreSQL everywhere (Vercel deployment fix)
+- Trigger: the first Vercel import failed at `prisma migrate deploy` — the schema declared `provider = "sqlite"` while serverless rendering needs a reachable database and the Vercel `DATABASE_URL` is a PostgreSQL connection string.
+- `website/prisma/schema.prisma` provider changed to `postgresql`; the SQLite migration was retired and the history regenerated as a single PostgreSQL initial migration (`20261217000000_init`). No schema redesign was needed — the Phase 3 portability rules (no enums, no scalar lists, no Json fields) held exactly as designed.
+- Added `website/docker-compose.yml` (PostgreSQL 17) for local development; `.env.example` now carries a PostgreSQL URL; `website/README.md` rewritten around it (local dev + "Deploying to Vercel" with Neon / Vercel Storage `DATABASE_URL` instructions); decision record `docs/decisions/0002-postgresql-everywhere.md`.
+- Fixed a real engine difference the switch surfaced: PostgreSQL `LIKE` is case-sensitive where SQLite was not, so catalogue search (`src/lib/catalogue.ts`) now uses Prisma `mode: "insensitive"` — searching "fiqh" again finds "Hanafi Fiqh" (A08).
+- Verified against a real PostgreSQL 19 server in the development sandbox: full production pipeline `npm run build` (migrate deploy → seed → next build) succeeds; `verify-phase3.ts` 27/27; `verify-phase6.ts` all pass (50 routes, 36 course pages, 61 internal links); seed proven idempotent across repeated runs (36 courses / 145 pathway mappings / 5 schools / 5 pathways / 1 book).
+- Updated `TECHNICAL_ARCHITECTURE.md` (§1 stack table, §3, §4, §5 tree), `DATABASE_DESIGN.md` (§1), `AGENTS.md` (rule 4), `PROJECT_OVERVIEW.md` (stack table) and this changelog to state one engine everywhere.
+
 ## Unreleased — Repository restructure: web platform moved to `website/` (Vercel-ready)
 - Moved the complete, self-contained Next.js application (`src/`, `prisma/`, `public/`, `scripts/`, configs, README) into the `website/` folder; the repository root keeps the content archive and engineering documents. `git mv` preserves file history.
 - Deployment is now Vercel-ready: import the repository with **Root Directory `website`**; `npm install` generates the Prisma client (new `postinstall`) and `npm run build` applies migrations, seeds and builds in one step (documented in `website/README.md`).

@@ -116,7 +116,7 @@ The finished platform must support:
 | Language | TypeScript (strict) |
 | Styling | Tailwind CSS v4 |
 | UI components | shadcn/ui + Radix UI (added in Phase 4) |
-| Database | PostgreSQL (production) / SQLite (sandbox development) |
+| Database | PostgreSQL (all environments — local, sandbox, Vercel) |
 | ORM | Prisma 6 |
 | Testing | Vitest + Playwright (introduced from Phase 15, smoke checks earlier) |
 

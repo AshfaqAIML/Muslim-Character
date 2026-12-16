@@ -1,7 +1,10 @@
 // The Muslim Generation — Prisma schema (Phase 3)
 //
-// Portability rules (SQLite dev / PostgreSQL production — see
-// TECHNICAL_ARCHITECTURE.md §4):
+// Engine: PostgreSQL in every environment — local development, sandbox and
+// Vercel production (decision record docs/decisions/0002-postgres-everywhere.md;
+// see also TECHNICAL_ARCHITECTURE.md §4).
+//
+// Schema discipline (kept from the original portability rules):
 //   1. No native Prisma enums — status/type fields are Strings validated by
 //      Zod at the service layer (src/lib/validation).
 //   2. No scalar lists — repeating data is a relation table.
@@ -20,7 +23,7 @@ generator client {
 }
 
 datasource db {
-  provider = "sqlite"
+  provider = "postgresql"
   url      = env("DATABASE_URL")
 }
 

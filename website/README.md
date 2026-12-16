@@ -15,19 +15,23 @@ frameworks, prompt library, publishing templates) — see the root `README.md`.
 ## Tech stack
 
 Next.js 16 (App Router, Turbopack) · React 19 · TypeScript (strict) ·
-Tailwind CSS v4 · Prisma 6 · SQLite (development) / PostgreSQL (production)
+Tailwind CSS v4 · Prisma 6 · PostgreSQL (all environments — see
+`docs/decisions/0002-postgresql-everywhere.md` in the repository root)
 
 ## Requirements
 
 - Node.js 20 or later
 - npm
+- A PostgreSQL database — locally via Docker (`docker compose up -d`) or any
+  hosted instance (e.g. a free Neon project)
 
 ## Local development
 
 ```bash
-cp .env.example .env        # SQLite database — no external services needed
-npm install                 # also generates the Prisma client (postinstall)
-npx prisma migrate deploy   # create / update the local SQLite database
+cp .env.example .env        # PostgreSQL URL (matches docker-compose.yml)
+docker compose up -d         # start the local PostgreSQL 17 database
+npm install                  # also generates the Prisma client (postinstall)
+npx prisma migrate deploy   # create / update the database schema
 npx prisma db seed          # seed blueprint structure (idempotent)
 npm run dev                 # http://localhost:3000
 ```
@@ -52,28 +56,33 @@ npm run dev                 # http://localhost:3000
 1. Open <https://vercel.com/new> and import this repository from GitHub.
 2. Framework preset: **Next.js** (detected automatically).
 3. **Root Directory: `website`** — this is the important setting.
-4. Environment variables: add `DATABASE_URL` (see *Database* below).
+4. Environment variables: add `DATABASE_URL` pointing at a hosted PostgreSQL
+   database (see below).
 5. Leave Build Command and Install Command on their defaults:
    `npm install` runs `prisma generate` (postinstall) and
    `npm run build` applies migrations, seeds and builds in one step.
 
 ### Database on Vercel (read this before deploying)
 
-The Prisma schema is deliberately portable between SQLite (development) and
-PostgreSQL (production) — no enums, no scalar lists, no JSON fields — so no
-schema changes are needed to move engines.
+All public pages render at **request time** and read live database data, so
+Vercel needs a reachable PostgreSQL database — a SQLite file cannot work in
+serverless. The Prisma engine is PostgreSQL in every environment
+(`docs/decisions/0002-postgresql-everywhere.md`).
 
-All public pages currently render at **request time** (`instant = false`) and
-read live database data. A serverless function cannot serve a SQLite file at
-request time, so:
+Recommended: create a free project at <https://neon.tech> (or use any hosted
+PostgreSQL), then:
 
-- With a SQLite `DATABASE_URL` (e.g. `file:./vercel.db`) the **build
-  succeeds** — migrations, seed and static generation all run — but pages
-  **error at request time**.
-- To serve real traffic on Vercel, point `DATABASE_URL` at a hosted
-  PostgreSQL database (for example Vercel Postgres or Neon), then run
-  `npx prisma migrate deploy` once against it. This is the production path
-  the project has always planned (`DATABASE_DESIGN.md`, root repository).
+1. Copy the connection string. With Neon, prefer the **Direct connection**
+   URL (not the pooled `-pooler` host) — migrations run from the build
+   container and work most reliably over a direct connection.
+2. In the Vercel project, go to **Settings → Environment Variables** and add
+   `DATABASE_URL` with that string for Production, Preview and Development.
+3. Redeploy. The build runs `prisma migrate deploy` (creates the schema on
+   first deploy) and `prisma db seed` (idempotent upserts), then builds.
+
+If you used the Vercel **Storage** tab to create a Postgres database, set
+`DATABASE_URL` to the value of that store's `POSTGRES_URL_NON_POOLING`
+variable.
 
 ## Project documentation
 

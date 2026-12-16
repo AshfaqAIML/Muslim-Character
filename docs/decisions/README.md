@@ -10,3 +10,8 @@ Record major technical and product architecture decisions here. Suggested initia
 - `0007-urdu-arabic-search.md`
 
 Each ADR should state: status (proposed/accepted/superseded), context, constraints, options, decision and rationale, trade-offs, consequences, date and decision owner. Do not mark decisions accepted until repository and deployment constraints have been evaluated.
+
+Actual records:
+
+- `0001-content-first-architecture.md`
+- `0002-postgresql-everywhere.md`

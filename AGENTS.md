@@ -25,8 +25,10 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
    `DESIGN_GUIDELINES.md`, `CONTENT_ARCHITECTURE.md`.
 2. Never hardcode the course catalogue; content is database-driven via the CMS.
 3. Never invent course titles, book names, lessons or religious content.
-4. Prisma schema must stay portable between SQLite (dev) and PostgreSQL (production):
-   no native enums, no scalar lists, no Json fields (see TECHNICAL_ARCHITECTURE.md §4).
+4. The database engine is PostgreSQL in every environment
+   (`docs/decisions/0002-postgresql-everywhere.md`); keep the schema
+   discipline — no native enums, no scalar lists, no Json fields
+   (see TECHNICAL_ARCHITECTURE.md §4).
 5. Routes never query Prisma directly — data access goes through `src/lib` services.
 6. Use logical CSS properties (`ms-*`, `me-*`, `text-start`, …) for RTL/LTR safety.
 7. Update `DEVELOPMENT_ROADMAP.md` (status + verification log) at the end of every phase.

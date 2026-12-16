@@ -251,9 +251,11 @@ export async function listCourses(
       ...(search
         ? {
             OR: [
-              { code: { contains: search } },
-              { title: { contains: search } },
-              { summary: { contains: search } },
+              // PostgreSQL LIKE is case-sensitive by default (SQLite was not)
+              // — `mode: "insensitive"` keeps catalogue search forgiving.
+              { code: { contains: search, mode: "insensitive" } },
+              { title: { contains: search, mode: "insensitive" } },
+              { summary: { contains: search, mode: "insensitive" } },
             ],
           }
         : {}),

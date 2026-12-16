@@ -11,9 +11,11 @@ policy. The schema is the single source of truth; this document explains it.
 
 ## 1. Design principles
 
-1. **Portability** — SQLite (development) and PostgreSQL (production) run the
-   same schema. No native enums (String + Zod), no scalar lists (relation
-   tables), no `Json` fields (serialized JSON strings parsed by Zod helpers).
+1. **One engine, disciplined schema** — PostgreSQL runs in every
+   environment (`docs/decisions/0002-postgresql-everywhere.md`). The schema
+   keeps the original portability rules — no native enums (String + Zod),
+   no scalar lists (relation tables), no `Json` fields (serialized JSON
+   strings parsed by Zod helpers) — as schema discipline.
 2. **Normalization** — the entity list from the project blueprint was
    normalized: quotation texts live once in canonical reference tables and are
    reused by blocks; RBAC is a proper role/permission model; polymorphic

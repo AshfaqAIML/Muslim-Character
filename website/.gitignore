@@ -20,7 +20,7 @@
 # production
 /build
 
-# database (local SQLite; the path is resolved relative to prisma/schema.prisma)
+# database (leftover local SQLite files from before the PostgreSQL switch)
 *.db
 *.db-journal
 

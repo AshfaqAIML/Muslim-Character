@@ -19,8 +19,7 @@ and each version decision is documented below.
 | Styling | Tailwind CSS | 4.3.3 | Blueprint recommendation; v4 CSS-first configuration with `@theme`. |
 | UI components | shadcn/ui + Radix UI | vendored (Phase 4) | Blueprint recommendation. See §7 for the fallback executed in Phase 4. |
 | ORM | Prisma | 6.19.3 | Blueprint recommendation. Version decision documented in §3. |
-| Database (production) | PostgreSQL | 15+ | Blueprint recommendation for structured relational educational content. |
-| Database (sandbox dev) | SQLite | — | No PostgreSQL server is available in the development sandbox; see §4 portability rules. |
+| Database | PostgreSQL | 15+ | Single engine for local, sandbox and Vercel production (decision `docs/decisions/0002-postgresql-everywhere.md`). |
 | Validation | Zod | 4.6.7 | Chosen for request/field validation at service boundaries; 20 block-type schemas and status/slug rules in `src/lib/validation`. |
 | Authentication | Auth library | — (Phase 10) | Decision (Auth.js v5 vs better-auth) deferred to Phase 10; requirements listed in §8. |
 | Rich content editor | Tiptap or Lexical | — (Phase 8) | Decision deferred to Phase 8 when the CMS authoring experience is built. |
@@ -61,31 +60,34 @@ to `src/lib` services or `src/components`.
   `prisma.config.ts` with driver adapters.
 - Prisma 7 (stable) already requires the new config model and driver adapters.
 - **Decision:** pin the mature stable line **Prisma 6.19.3**, which keeps `env("DATABASE_URL")`
-  in `schema.prisma` and works identically against SQLite and PostgreSQL. This minimises
+  in `schema.prisma` and works against PostgreSQL in every environment. This minimises
   migration risk across the 15 development phases. Revisit an upgrade to Prisma 7/8 as a
   deliberate maintenance task after Phase 15, not mid-project.
 
-## 4. Database strategy and portability rules
+## 4. Database strategy and schema discipline
 
-- **Sandbox development:** `DATABASE_URL` points to a local SQLite file
-  (`file:./custom.db` in `website/.env`, resolved relative to
-  `website/prisma/schema.prisma`, so the database lives at
-  `website/prisma/custom.db` and is git-ignored). No PostgreSQL server or
-  Docker is available in the sandbox.
-- **Production:** PostgreSQL via the same `DATABASE_URL` connection string; schema and
-  migrations are managed with `prisma migrate`.
-- To keep the schema portable between both engines, the data model (Phase 3) must follow
-  these rules:
-  1. **No native Prisma enums** (unsupported on SQLite) — use `String` fields with
-     Zod-validated allowed values at the service layer.
+- **Every environment uses PostgreSQL** (`docs/decisions/0002-postgresql-everywhere.md`):
+  local development via `website/docker-compose.yml` (PostgreSQL 17), the
+  development sandbox via an embedded PostgreSQL binary, Vercel production via
+  a hosted PostgreSQL (e.g. Neon) — all through the same `DATABASE_URL`
+  connection string. Schema and migrations are managed with `prisma migrate`;
+  the migration history is a single PostgreSQL initial migration
+  (`20261217000000_init`).
+- The data model (Phase 3) was designed under portability rules so the engine
+  switch needed no schema redesign. The rules are kept as schema discipline:
+  1. **No native Prisma enums** — `String` fields with Zod-validated allowed
+     values at the service layer.
   2. **No scalar lists / arrays** — model repeating data as relation tables.
-  3. **No `Json` fields** — store serialised JSON in `String` columns with application-layer
-     (de)serialisation helpers in `src/lib`.
+  3. **No `Json` fields** — store serialised JSON in `String` columns with
+     application-layer (de)serialisation helpers in `src/lib`.
   4. Standard portable types only (`String`, `Int`, `BigInt`, `Boolean`, `Float`,
      `DateTime`).
   5. Explicit `@id`/`@unique` naming and `onDelete` behaviour on every relation.
-- `prisma/schema.prisma` now contains the full 40-model data model (Phase 3), designed
-  and documented in `DATABASE_DESIGN.md`, following the rules above.
+- One engine difference found during the switch and fixed in code: PostgreSQL
+  `LIKE` is case-sensitive where SQLite was not, so catalogue search uses
+  Prisma `mode: "insensitive"` (`src/lib/catalogue.ts`).
+- `prisma/schema.prisma` contains the full 40-model data model (Phase 3),
+  designed and documented in `DATABASE_DESIGN.md`, following the rules above.
 
 ## 5. Folder structure
 
@@ -94,10 +96,10 @@ to `src/lib` services or `src/components`.
 ├── website/                   # THE WEB PLATFORM — self-contained Next.js app
 │   ├── prisma/
 │   │   ├── schema.prisma      # data model — 40 models (DATABASE_DESIGN.md)
-│   │   ├── migrations/        # migration history (initial schema applied)
+│   │   ├── migrations/        # PostgreSQL migration history
 │   │   ├── seed.ts            # idempotent seed — blueprint structure only
-│   │   ├── seed-data/         # catalogue seed extracted from the preserved docs
-│   │   └── custom.db          # sandbox SQLite database (git-ignored)
+│   │   └── seed-data/         # catalogue seed extracted from the preserved docs
+│   ├── docker-compose.yml     # local development PostgreSQL 17
 │   ├── public/                # static assets
 │   ├── scripts/               # phase verifiers (verify-phase3…6.ts)
 │   ├── src/
