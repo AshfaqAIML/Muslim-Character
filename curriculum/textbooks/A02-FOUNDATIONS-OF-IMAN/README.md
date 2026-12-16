@@ -33,9 +33,9 @@ The course builds on A01. It should not repeat A01's full treatment of knowing A
 
 ## Chapter production rule: references at the end
 
-**Every new A02 chapter must end with a dedicated section titled “حوالہ جات اور مزید مطالعہ — References and Further Reading”.** This section must be part of the chapter itself, not left only for a final book bibliography.
+**Every A02 chapter must end with “حوالہ جات اور مزید مطالعہ — References and Further Reading”.** This must be a section in the chapter itself, not only in the final book bibliography.
 
-It should include the following where relevant:
+Include, where relevant:
 
 1. **قرآنی حوالہ جات:** Surah and ayah numbers; Arabic checked against the declared Mushaf; primary Urdu translation policy is Kanz-ul-Iman. Any child-friendly explanation must be labelled as an explanation, not as Kanz-ul-Iman.
 2. **احادیث:** Collection, Book/chapter, Hadith number and numbering system, Companion narrator, exact report variant, Arabic matn where checked, translator/edition, grading and grading authority. Never infer a grading from an online snippet.
@@ -43,16 +43,12 @@ It should include the following where relevant:
 4. **مزید مطالعہ:** Suitable classical or contemporary reading, with learner level and teacher-guidance note.
 5. **Verification note:** Mark each item as locator-checked, text-checked, or awaiting qualified scholarly review. A bibliographic locator check is not the same as approval of religious interpretation.
 
-Do not add a religious quotation merely to make a reference list look substantial. References must support the actual points taught in that chapter.
-
 ## Age adaptation
 
 The 11–18 age range covers different reading and reasoning abilities. Use a shared core text with two levels of engagement:
 
 - **Ages 11–13:** Short definitions, clear examples, guided comprehension and vocabulary support.
-- **Ages 14–18:** Add optional reflection boxes, evidence analysis, comparison of terms, and guided discussion of common questions.
-
-Questions should be welcomed and answered respectfully. Do not turn the older-learner extension into an unsupervised debate about complex theological disputes.
+- **Ages 14–18:** Optional reflection boxes, evidence analysis, comparison of terms, and guided discussion of common questions.
 
 ## Current progress
 
@@ -64,7 +60,9 @@ Questions should be welcomed and answered respectfully. Do not turn the older-le
 | Chapter 1 answer key | Drafted |
 | Chapter 2 — Belief in Allah | First editorial draft completed |
 | Chapter 2 answer key | Drafted |
-| Chapters 3–12 | Not yet drafted |
+| Chapter 3 — Belief in the Angels | First editorial draft completed |
+| Chapter 3 answer key | Drafted |
+| Chapters 4–12 | Not yet drafted |
 | Chapter-level source register | To be developed with each chapter |
 | Kanz-ul-Iman and Mushaf edition comparison | Pending |
 | Qualified scholarly review | Pending |
