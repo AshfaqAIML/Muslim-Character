@@ -51,7 +51,7 @@ By completing the book, a child should be able to:
 | Existing chapter | Subject                                                 | Audit decision                                                                                              |
 | ---------------- | ------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
 | 1                | اللہ تعالیٰ نے ہمیں پیدا فرمایا                         | Keep in A01                                                                                                 |
-| 2                | Exact title unavailable in the current chapter record   | Retrieve and assess before final placement                                                                  |
+| 2                | اللہ تعالیٰ ہمارے خالق ہیں — Allah Is Our Creator        | Retain provisionally in A01; distinguish its Creator-and-creation focus from Chapter 6's signs-of-creation topic and review overlap before final editing. |
 | 3                | اللہ تعالیٰ ایک ہیں                                     | Keep in A01                                                                                                 |
 | 4                | اللہ تعالیٰ ہمارے مالک اور پروردگار ہیں                 | Keep in A01                                                                                                 |
 | 5                | اللہ تعالیٰ کی خوبصورت صفات                             | Keep in A01                                                                                                 |
@@ -71,7 +71,7 @@ By completing the book, a child should be able to:
 | 19               | اللہ تعالیٰ ہمیں نیکی اور اچھے کاموں کی طرف بلاتے ہیں   | Move to character and worship practice                                                                      |
 | 20               | اللہ تعالیٰ نے ہمیں جسم اور صحت کی نعمت عطا فرمائی      | Move to health, cleanliness and personal development                                                        |
 
-**Important note:** Chapter 2's exact title and content must be recovered before its final classification. This audit does not assume what that chapter contains.
+**Updated recovery note:** Chapter 2 has now been located in the original DOCX. Its title is **اللہ تعالیٰ ہمارے خالق ہیں** (Allah Is Our Creator), printed pages 18–42. Its central focus belongs in A01, but it also discusses signs in creation and care for the natural world; this overlaps with the proposed Chapter 6. Keep Chapter 2 provisionally and distinguish the learning objectives of the two chapters during editorial revision. This recovery does not constitute scholarly approval.
 
 ## 3. Main problems identified
 

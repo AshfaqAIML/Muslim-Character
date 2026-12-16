@@ -59,8 +59,9 @@ Use these prompts in order. They are designed for a capable AI writing/research 
 ## YE-01 — Chapter manuscripts
 
 - [Master Textbook Generation Prompt](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/MASTER_TEXTBOOK_GENERATION_PROMPT_v1.0.md) — the full textbook authoring, research and one-chapter-per-response prompt.
-- [Chapter 1 — اللہ تعالیٰ کون ہیں؟](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/chapters/CHAPTER-01-ALLAH-TAALA-KON-HAIN.md) — extracted Urdu chapter from the supplied DOCX; ends before the explicit Chapter 2 heading.
+- [Chapter 1 — اللہ تعالیٰ کون ہیں؟](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/chapters/CHAPTER-01-ALLAH-TAALA-KON-HAIN.md) — extracted Urdu chapter from printed pages 1–17 of the supplied DOCX.
+- [Chapter 2 — اللہ تعالیٰ ہمارے خالق ہیں](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/chapters/CHAPTER-02-ALLAH-TAALA-HAMARE-KHALIQ-HAIN.md) — recovered from printed pages 18–42 of the original DOCX; preserved as supplied, not rewritten.
 - [YE-01 Curriculum Alignment Audit](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/CURRICULUM_ALIGNMENT_AUDIT_v1.0.md) — the supplied alignment audit and proposed 17-chapter sequence.
 - [Original DOCX source record](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/source/ORIGINAL_CHAPTERS_DOCX.md) — source-file metadata and extraction boundary.
 
-**Editorial status:** Chapter 1 is preserved from the supplied DOCX, not rewritten. The alignment audit identifies scope drift in the broader manuscript. Religious source references and the chapter's fit with the revised YE-01 syllabus require editorial and qualified scholarly review before publication.
+**Editorial status:** Chapters 1–2 are preserved from the supplied DOCX, not rewritten. Chapter 1's page-18 spillover has been removed. The alignment audit records a topic overlap between Chapter 2 and the proposed Chapter 6. Religious source references and curriculum alignment require editorial and qualified scholarly review before publication.
