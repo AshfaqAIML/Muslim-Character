@@ -1,5 +1,15 @@
 # Prompt Library
 
+## Foundational master prompt and original response
+
+- [Original Master Project Prompt](MASTER_PROJECT_PROMPT.md) — the full master prompt establishing the Islamic Knowledge, Tarbiyah, Character and Leadership Programme.
+- [Master Project Charter v1.0](../docs/MASTER_PROJECT_CHARTER_v1.0.md) — the complete generated response to that prompt, preserved as supplied.
+- [Shorter charter prompt](01-master-project-charter.md) — a separate, concise prompt retained from the existing prompt library; it is not a replacement for the original master prompt above.
+
+Use the original master prompt and its charter response as the foundational source pair. Preserve both files unchanged when preparing later programme prompts.
+
+## Subsequent curriculum prompts
+
 Use these prompts in order. They are designed for a capable AI writing/research agent, but outputs must remain drafts until the required human reviews are complete.
 
 1. `01-master-project-charter.md` — establish mission and standards.
