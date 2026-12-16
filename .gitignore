@@ -1,0 +1,8 @@
+# Generated publishing outputs (keep canonical sources in version control)
+publishing/build/
+publishing/tmp/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+~$*.docx
