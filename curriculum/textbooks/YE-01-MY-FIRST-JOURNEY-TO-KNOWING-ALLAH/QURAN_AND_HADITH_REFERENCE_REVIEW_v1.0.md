@@ -1,0 +1,84 @@
+# YE-01 — Qur'an and Hadith Reference Review
+
+**Version:** 1.0  
+**Book:** YE-01 — میرا پہلا سفر: اللہ تعالیٰ کی معرفت  
+**Pathway:** Young Explorers (ages 7–10)  
+**Status:** Initial reference-location audit; not a final scholarly verification.
+
+## Scope and method
+
+This register records the Qur'anic passages and Hadith references identified in the recovered source manuscript. Hadith numbering was cross-checked against the linked Sunnah.com records where available. A web lookup confirms the displayed text and citation location on that edition; it does **not** replace a qualified scholar's examination of the chain, variant wording, source edition and final suitability for a children's textbook.
+
+The governing scholarly framework requires, for each Hadith, the Arabic wording, complete translation, Companion narrator, collection, book and chapter, edition-specific number, volume/page where applicable, variant/chain, grading, name of the grading scholar and source of that grading. The current manuscript does not yet satisfy every field.
+
+## Hadith references identified and checked
+
+| Source chapter | Reference to print in the manuscript | Subject match | Online record |
+|---:|---|---|---|
+| 1 | Sahih Muslim 2754; Sahih al-Bukhari 5999 | Allah's mercy compared with a mother's mercy | [Muslim 2754](https://sunnah.com/muslim:2754) · [Bukhari 5999](https://sunnah.com/bukhari:5999) |
+| 2 | Sunan Abi Dawud 2549 | Kindness and responsibility towards an animal | [Abu Dawud 2549](https://sunnah.com/abudawud:2549) |
+| 2 | Sahih al-Bukhari 4569 | Reflection on Qur'an 3:190 and the Prophet's worship | [Bukhari 4569](https://sunnah.com/bukhari:4569) |
+| 3 | Sahih al-Bukhari 2856; Sahih Muslim 30a | Mu'adh narration concerning Allah's right and Tawhid | [Bukhari 2856](https://sunnah.com/bukhari:2856) · [Muslim 30a](https://sunnah.com/muslim:30a) |
+| 4 | Sahih al-Bukhari 5376; Sahih Muslim 2022a | Saying Bismillah and eating with the right hand/from what is near | [Bukhari 5376](https://sunnah.com/bukhari:5376) · [Muslim 2022a](https://sunnah.com/muslim:2022a) |
+| 9 | Sahih al-Bukhari 3470; Sahih Muslim 2766a–b | The man who killed one hundred people and then sought repentance | [Bukhari 3470](https://sunnah.com/bukhari:3470) · [Muslim 2766a](https://sunnah.com/muslim:2766a) · [Muslim 2766b](https://sunnah.com/muslim:2766b) |
+| 14 | Sahih al-Bukhari 6021 | Enjoining good is a charitable act | [Bukhari 6021](https://sunnah.com/bukhari:6021) |
+| 15 | Sahih al-Bukhari 6094; Sahih Muslim 2607c | Truthfulness leads to righteousness | [Bukhari 6094](https://sunnah.com/bukhari:6094) · [Muslim 2607c](https://sunnah.com/muslim:2607c) |
+| 15 | Sahih al-Bukhari 6018; Sahih Muslim 47a | Speak good or remain silent; related neighbour and guest manners | [Bukhari 6018](https://sunnah.com/bukhari:6018) · [Muslim 47a](https://sunnah.com/muslim:47a) |
+| 19 | Sahih Muslim 2626 | Do not belittle any good deed; meet others cheerfully | [Muslim 2626](https://sunnah.com/muslim:2626) |
+| 19 | Sahih al-Bukhari 1; Sahih Muslim 1907a | Actions are judged by intentions | [Bukhari 1](https://sunnah.com/bukhari:1) · [Muslim 1907a](https://sunnah.com/muslim:1907a) |
+| 20 | Sahih Muslim 223 | Purity/cleanliness as a major part of faith | [Muslim 223](https://sunnah.com/muslim:223) |
+| 20 | Sunan an-Nasa'i 5 | Siwak as purification for the mouth and pleasing to the Lord | [Nasa'i 5](https://sunnah.com/nasai:5) |
+
+## Numbering corrections applied
+
+The following identifiers were made more precise in the corresponding source transcription files:
+
+| Manuscript notation | Corrected identifier | Reason |
+|---|---|---|
+| Muslim 2022 | Muslim 2022a | The cited Umar ibn Abi Salama narration is listed as sub-reference 2022a on the consulted edition. |
+| Muslim 2607 | Muslim 2607c | The truthfulness narration is listed as 2607c on the consulted edition. |
+| Muslim 47 | Muslim 47a | The “speak good or remain silent” narration is listed as 47a on the consulted edition. |
+| Muslim 1907 | Muslim 1907a | The intention narration is listed as 1907a on the consulted edition. |
+| Bukhari/Muslim references omitted in the repentance story | Bukhari 3470; Muslim 2766a and 2766b | Added the exact record numbers for the story in Chapter 9. |
+
+The Chapter 3 citation is retained as Bukhari 2856 and Muslim 30a. Chapter 20's Nasa'i reference is expanded to identify Book 1 (The Book of Purification), Hadith 5; the consulted Sunnah.com page displays a Darussalam grade of Sahih.
+
+## Qur'anic references identified in the manuscript
+
+The source chapters use the following principal Qur'anic passages. These are a locator list, not a declaration that every Arabic quotation or Urdu meaning has been checked against the selected institutional Mushaf and translation.
+
+| Chapter | References identified |
+|---:|---|
+| 1 | Al-Fatihah 1:2; Ash-Shura 42:11; Al-Ikhlas 112:1–4; Az-Zumar 39:53 |
+| 2 | Al-A'raf 7:54; Al-Baqarah 2:22; Yunus 10:5; An-Nahl 16:78; Al-Hadid 57:3; Ali 'Imran 3:190 |
+| 3 | Al-Baqarah 2:163; Al-Anbiya 21:22, 52–67; Al-Ikhlas 112:1–4; Al-Fatihah 1:5 |
+| 4 | Al-Baqarah 2:284; Adh-Dhariyat 51:58; Hud 11:6; Ibrahim 14:7, 34 |
+| 5 | Al-A'raf 7:180; Ar-Rahman 55:1–2; Al-Ahzab 33:43; Al-Hashr 59:24; Al-Baqarah 2:282; Al-Hajj 22:61; Al-Isra 17:1; Al-Baqarah 2:173; Yusuf 12:64; Ash-Shura 42:11 |
+| 6 | Az-Zumar 39:62; Al-Anbiya 21:33; Ar-Rahman 55:10; Al-Furqan 25:48; Abasa 80:27–29; Al-An'am 6:38; At-Tin 95:4; Ash-Shura 42:11; Al-Baqarah 2:164; Ali 'Imran 3:190–191; Al-Ghashiyah 88:17–20 |
+| 7 | Ash-Shura 42:11; Al-Mulk 67:13–14; Al-Mujadilah 58:1; Taha 20:46; Al-Baqarah 2:186; Ghafir 40:60 |
+| 8 | Al-Baqarah 2:165; An-Nahl 16:18; Ali 'Imran 3:31; Al-Baqarah 2:222; Ali 'Imran 3:146; Al-Baqarah 2:195 |
+| 9 | At-Taghabun 64:16; Al-Hijr 15:49–50; Az-Zumar 39:53; Al-Baqarah 2:222; Ali 'Imran 3:133–136; Al-A'raf 7:56 |
+| 10 | Adh-Dhariyat 51:56–58; Al-Mulk 67:2; Al-An'am 6:162–163; Al-Asr 103:1–3; Al-Baqarah 2:21–22 |
+
+## Translation policy and required correction
+
+The project's source framework specifies **Kanz-ul-Iman** as the preferred institutional Urdu Qur'an translation for the proposed South Asian Ahl-e-Sunnat/Barelvi orientation. The children's source manuscript frequently labels its own simplified renderings as **آسان مطلب** or **آسان مفہوم**. These should be clearly labelled as child-friendly explanatory meanings, not presented as verbatim Kanz-ul-Iman translation unless compared word-for-word with the declared edition.
+
+Before final publication:
+
+1. Select and record the approved Mushaf edition and text version.
+2. Check every Arabic quotation character by character against that Mushaf.
+3. Add the Kanz-ul-Iman wording as the attributed Urdu translation where appropriate.
+4. Keep any child-friendly explanation separate and label it as an editorial explanation.
+5. Have a qualified scholar review the explanation, particularly the chapters on Divine attributes, hearing, seeing, knowledge, mercy and Tawhid.
+
+## Outstanding work
+
+- Full Hadith register with narrator, Arabic matn, book/chapter, edition, variant, grading and named grading authority.
+- Verification of all Qur'anic Arabic quotations against the approved Mushaf.
+- Word-for-word comparison of translations with Kanz-ul-Iman and review against Khaza'in-ul-Irfan where tafsir context is relevant.
+- Review of doctrinal phrasing for the Sunni Hanafi/Ahl-e-Sunnat orientation.
+- Age-appropriateness and duplication review of all chapters.
+- Qualified scholarly sign-off. No sign-off is claimed in this register.
+
+**Status:** Initial cross-reference review completed; the book remains an editorial and scholarly draft.
