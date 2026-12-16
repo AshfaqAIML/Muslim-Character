@@ -3,18 +3,22 @@
 ## Foundational master prompt and original response
 
 - [Original Master Project Prompt](MASTER_PROJECT_PROMPT.md) — the full master prompt establishing the Islamic Knowledge, Tarbiyah, Character and Leadership Programme.
-- [Master Project Charter v1.0](../docs/MASTER_PROJECT_CHARTER_v1.0.md) — the complete generated response to that prompt, preserved as supplied.
+- [Master Project Charter v1.0](../docs/MASTER_PROJECT_CHARTER_v1.0.md) — the complete generated response to that prompt, preserved from the original uploaded text file.
 - [Shorter charter prompt](01-master-project-charter.md) — a separate, concise prompt retained from the existing prompt library; it is not a replacement for the original master prompt above.
-
-Use the original master prompt and its charter response as the foundational source pair. Preserve both files unchanged when preparing later programme prompts.
 
 ## Prompt 2 — Islamic Source and Scholarly Reference Framework
 
 - [Original Prompt 2](PROMPT-02-ISLAMIC-SOURCE-AND-SCHOLARLY-REFERENCE-FRAMEWORK.md) — the exact prompt supplied after approval of the Master Project Charter.
-- [Prompt 2 response, version 1.0](../docs/ISLAMIC_SOURCE_AND_SCHOLARLY_REFERENCE_FRAMEWORK_v1.0.md) — the complete generated scholarly source and reference framework, preserved from the uploaded original text file.
-- [Shorter prompt-library outline](02-source-and-scholarship-framework.md) — the pre-existing concise prompt; retained separately and not substituted for the original Prompt 2.
+- [Prompt 2 response, version 1.0](../docs/ISLAMIC_SOURCE_AND_SCHOLARLY_REFERENCE_FRAMEWORK_v1.0.md) — the complete generated scholarly source and reference framework, preserved from the original uploaded text file.
+- [Shorter prompt-library outline](02-source-and-scholarship-framework.md) — retained separately from the full original Prompt 2.
 
-The detailed original Prompt 2 and its full response are the canonical source pair for this phase. Do not silently replace, summarise or rewrite either file.
+## Prompt 3 — Complete Curriculum and Book Catalogue
+
+- [Original Prompt 3](PROMPT-03-COMPLETE-CURRICULUM-AND-BOOK-CATALOGUE.md) — the exact complete-curriculum instruction supplied after the Master Project Charter and Scholarly Reference Framework.
+- [Prompt 3 response, version 1.0](../curriculum/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md) — the full generated 36-course, five-school curriculum catalogue and dependency-map response, preserved from the original uploaded text file.
+- [Shorter curriculum prompt](03-curriculum-architecture.md) — the pre-existing concise prompt, retained separately.
+
+**Important:** Preserve each original prompt and its generated response as a separate source pair. Do not silently replace, summarise or rewrite these originals. Any later corrections or approved curriculum changes must be recorded as new versions or separate decision records. The A01/A02 mapping difference between earlier project records and the Prompt 3 catalogue must remain visible until explicitly resolved by the curriculum owner.
 
 ## Subsequent curriculum prompts
 
