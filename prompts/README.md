@@ -54,3 +54,13 @@ Use these prompts in order. They are designed for a capable AI writing/research 
 - [Existing shorter textbook-generation prompt](05-textbook-generation.md) — retained separately and not overwritten.
 
 **Editorial check before chapter production:** The proposed YE-01 outline has 12 age-specific chapters, while the original A01 course outline in the Master Curriculum Catalogue v1.0 has 10 chapters. These are not identical outlines. The proposed child-focused sequence remains labelled provisional until the curriculum owner approves a mapping or revision against A01.
+
+
+## YE-01 — Chapter manuscripts
+
+- [Master Textbook Generation Prompt](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/MASTER_TEXTBOOK_GENERATION_PROMPT_v1.0.md) — the full textbook authoring, research and one-chapter-per-response prompt.
+- [Chapter 1 — اللہ تعالیٰ کون ہیں؟](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/chapters/CHAPTER-01-ALLAH-TAALA-KON-HAIN.md) — extracted Urdu chapter from the supplied DOCX; ends before the explicit Chapter 2 heading.
+- [YE-01 Curriculum Alignment Audit](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/CURRICULUM_ALIGNMENT_AUDIT_v1.0.md) — the supplied alignment audit and proposed 17-chapter sequence.
+- [Original DOCX source record](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/source/ORIGINAL_CHAPTERS_DOCX.md) — source-file metadata and extraction boundary.
+
+**Editorial status:** Chapter 1 is preserved from the supplied DOCX, not rewritten. The alignment audit identifies scope drift in the broader manuscript. Religious source references and the chapter's fit with the revised YE-01 syllabus require editorial and qualified scholarly review before publication.
