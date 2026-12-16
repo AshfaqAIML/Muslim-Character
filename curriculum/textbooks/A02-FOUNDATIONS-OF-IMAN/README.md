@@ -68,7 +68,9 @@ Include where relevant:
 | Chapter 6 answer key | Drafted |
 | Chapter 7 — The Finality of Prophethood | First editorial draft completed |
 | Chapter 7 answer key | Drafted |
-| Chapters 8–12 | Not yet drafted |
+| Chapter 8 — Belief in the Last Day | First editorial draft completed |
+| Chapter 8 answer key | Drafted |
+| Chapters 9–12 | Not yet drafted |
 | Chapter-level source register | To be developed with each chapter |
 | Kanz-ul-Iman and Mushaf edition comparison | Pending |
 | Qualified scholarly review | Pending |
@@ -76,10 +78,10 @@ Include where relevant:
 
 ## Governing project documents
 
-- `docs/MASTER_PROJECT_CHARTER_v1.0.md`
-- `docs/ISLAMIC_SOURCE_AND_SCHOLARLY_REFERENCE_FRAMEWORK_v1.0.md`
-- `docs/SOURCE_VERIFICATION_POLICY.md`
-- `curriculum/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md`
-- `curriculum/pathways/AGE_BASED_ISLAMIC_LEARNING_PATHWAYS_v1.0.md`
+- docs/MASTER_PROJECT_CHARTER_v1.0.md
+- docs/ISLAMIC_SOURCE_AND_SCHOLARLY_REFERENCE_FRAMEWORK_v1.0.md
+- docs/SOURCE_VERIFICATION_POLICY.md
+- curriculum/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md
+- curriculum/pathways/AGE_BASED_ISLAMIC_LEARNING_PATHWAYS_v1.0.md
 
 **This course specification records the current working scope. It is not a scholarly approval certificate.**
