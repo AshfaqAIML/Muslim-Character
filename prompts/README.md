@@ -44,3 +44,13 @@ Use these prompts in order. They are designed for a capable AI writing/research 
 - [Prompt 4 response, version 1.0](../curriculum/pathways/AGE_BASED_ISLAMIC_LEARNING_PATHWAYS_v1.0.md) — the complete original response, including the five pathways, recommended books, sequencing, learning outcomes, teaching methods, assessment, safeguarding and platform architecture.
 - [Prompt 4 image source register](../assets/prompt-04/IMAGE_SOURCES.md) — records the four image references embedded in the original response and their exact source URLs.
 - [Shorter age-pathways prompt](04-age-based-pathways.md) — retained separately from the detailed original Prompt 4 above.
+
+
+## Prompt 5 — Master Textbook Generation
+
+- [Original Master Textbook Generation Prompt](PROMPT-05-MASTER-TEXTBOOK-GENERATION.md) — the full 338-line textbook authoring, research, quality-control and one-chapter-per-response instruction.
+- [Textbook 01 book specification and proposed table of contents](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) — the supplied YE-01 book metadata and 12-chapter Urdu-first proposal for A01.
+- [Textbook 01 image register](../assets/textbook-01/IMAGE_SOURCES.md) — records the image extraction check for this source pair; no inline images were supplied.
+- [Existing shorter textbook-generation prompt](05-textbook-generation.md) — retained separately and not overwritten.
+
+**Editorial check before chapter production:** The proposed YE-01 outline has 12 age-specific chapters, while the original A01 course outline in the Master Curriculum Catalogue v1.0 has 10 chapters. These are not identical outlines. The proposed child-focused sequence remains labelled provisional until the curriculum owner approves a mapping or revision against A01.
