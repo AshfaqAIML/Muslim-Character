@@ -155,12 +155,71 @@ export type CourseDetail = Prisma.CourseGetPayload<{
   include: typeof courseInclude;
 }>;
 
+/**
+ * Deep include for the course page: adds the books' table of contents
+ * (volumes → units → chapters → lessons) and published learning resources.
+ */
+const courseOutlineBookInclude = {
+  where: { deletedAt: null, status: { in: CATALOGUE_STATUSES } },
+  orderBy: { order: "asc" as const },
+  include: {
+    pathway: true,
+    volumes: {
+      orderBy: { order: "asc" as const },
+      include: { units: { orderBy: { order: "asc" as const } } },
+    },
+    units: { orderBy: { order: "asc" as const } },
+    chapters: {
+      where: { deletedAt: null },
+      orderBy: { order: "asc" as const },
+      include: {
+        lessons: { where: { deletedAt: null }, orderBy: { order: "asc" as const } },
+      },
+    },
+  },
+};
+
+const courseDetailInclude = {
+  school: true,
+  primaryLanguage: true,
+  pathways: { include: { pathway: true } },
+  books: courseOutlineBookInclude,
+  resources: {
+    where: { deletedAt: null, status: "PUBLISHED" },
+    orderBy: { order: "asc" as const },
+  },
+  assessments: {
+    where: { ...notDeleted, status: "PUBLISHED" },
+    select: { id: true, type: true, title: true, passingScore: true },
+  },
+} as const;
+
+export type CoursePageData = Prisma.CourseGetPayload<{
+  include: typeof courseDetailInclude;
+}>;
+
+/** Public catalogue status filter values (course listing UI). */
+export const COURSE_STATUS_FILTERS = ["all", "published", "planned"] as const;
+export type CourseStatusFilter = (typeof COURSE_STATUS_FILTERS)[number];
+
 export interface CourseFilter {
   schoolSlug?: string;
   pathwaySlug?: string;
+  /** Language id (e.g. "ur") — filters on the course's primary language. */
+  languageId?: string;
+  /** Free-text search across code, title and summary. */
+  search?: string;
+  /** "all" (default) | "published" | "planned" */
+  status?: CourseStatusFilter;
   /** PLANNED entries are always included in listings (rendered as coming soon) */
   includePlanned?: boolean;
   includeUnpublished?: boolean;
+}
+
+/** Trim and clamp a raw search string for use as a catalogue query. */
+export function normaliseSearch(value: string | undefined): string | undefined {
+  const trimmed = value?.trim();
+  return trimmed && trimmed.length > 0 ? trimmed.slice(0, 100) : undefined;
 }
 
 export async function listCourses(
@@ -168,9 +227,15 @@ export async function listCourses(
 ): Promise<CourseDetail[]> {
   const statuses: PublishingStatus[] = filter.includeUnpublished
     ? [...PUBLISHING_STATUSES]
-    : filter.includePlanned === false
+    : filter.status === "published"
       ? ["PUBLISHED"]
-      : CATALOGUE_STATUSES;
+      : filter.status === "planned"
+        ? ["PLANNED"]
+        : filter.includePlanned === false
+          ? ["PUBLISHED"]
+          : CATALOGUE_STATUSES;
+
+  const search = normaliseSearch(filter.search);
 
   return prisma.course.findMany({
     where: {
@@ -182,8 +247,20 @@ export async function listCourses(
       ...(filter.pathwaySlug
         ? { pathways: { some: { pathway: { slug: filter.pathwaySlug } } } }
         : {}),
+      ...(filter.languageId ? { primaryLanguageId: filter.languageId } : {}),
+      ...(search
+        ? {
+            OR: [
+              { code: { contains: search } },
+              { title: { contains: search } },
+              { summary: { contains: search } },
+            ],
+          }
+        : {}),
     },
-    orderBy: { order: "asc" },
+    // School order first, then the course's position inside its school —
+    // `order` alone is per-school and would interleave the catalogue.
+    orderBy: [{ school: { order: "asc" } }, { order: "asc" }],
     include: courseInclude,
   });
 }
@@ -191,14 +268,14 @@ export async function listCourses(
 export async function getCourseBySlug(
   slug: string,
   options?: { includeUnpublished?: boolean },
-): Promise<CourseDetail | null> {
+): Promise<CoursePageData | null> {
   return prisma.course.findFirst({
     where: {
       slug,
       ...notDeleted,
       ...(options?.includeUnpublished ? {} : { status: { in: CATALOGUE_STATUSES } }),
     },
-    include: courseInclude,
+    include: courseDetailInclude,
   });
 }
 
@@ -210,4 +287,37 @@ export function courseView(course: CourseDetail) {
     completionRequirementsList: parseStringList(course.completionRequirements),
     pathwayList: course.pathways.map((cp) => cp.pathway),
   };
+}
+
+/** Parsed view of a course page payload (adds description paragraphs). */
+export function coursePageView(course: CoursePageData) {
+  return {
+    ...course,
+    objectivesList: parseStringList(course.objectives),
+    completionRequirementsList: parseStringList(course.completionRequirements),
+    pathwayList: course.pathways.map((cp) => cp.pathway),
+    descriptionParagraphs: (course.description ?? "")
+      .split(/\n\n+/)
+      .map((p) => p.trim())
+      .filter((p) => p.length > 0),
+  };
+}
+
+// ---------------------------------------------------------------------------
+// Languages (filter options)
+// ---------------------------------------------------------------------------
+
+export interface LanguageOption {
+  id: string;
+  name: string;
+  nameNative: string;
+  direction: string;
+}
+
+export async function listActiveLanguages(): Promise<LanguageOption[]> {
+  return prisma.language.findMany({
+    where: { isActive: true },
+    orderBy: { order: "asc" },
+    select: { id: true, name: true, nameNative: true, direction: true },
+  });
 }

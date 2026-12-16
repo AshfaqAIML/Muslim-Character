@@ -43,6 +43,11 @@ export const missionContent = {
       detail: "Ages 7–10 through to adults and families",
     },
     {
+      value: "36",
+      label: "Courses in the catalogue",
+      detail: "The approved curriculum — every entry shown honestly, planned first",
+    },
+    {
       value: "3",
       label: "Working languages",
       detail: "Urdu-first, Arabic for original texts, English support",

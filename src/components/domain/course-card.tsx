@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen } from "lucide-react";
 
+import { TextWithHonorific } from "@/components/domain/honorific-text";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -25,9 +26,11 @@ export interface CourseCardProps {
 /**
  * Course card for catalogues and featured sections.
  *
- * Publishing status is always visible. Planned courses are clearly labelled
- * and never linked — the platform shows planned entries as editable
- * placeholders instead of inventing content.
+ * Publishing status is always visible. Published courses link to the
+ * course page; planned courses may also link — their page honestly presents
+ * the approved course plan under an "in preparation" banner and never
+ * presents unwritten teaching material. When no `href` is passed (e.g.
+ * admin previews), planned entries fall back to a disabled state.
  */
 export function CourseCard({
   code,
@@ -43,6 +46,7 @@ export function CourseCard({
 }: CourseCardProps) {
   const isPublished = status === "PUBLISHED";
   const isPlanned = status === "PLANNED";
+  const linksToPage = Boolean(href) && (isPublished || isPlanned);
 
   return (
     <Card
@@ -72,20 +76,20 @@ export function CourseCard({
               {titleUr}
             </p>
           ) : null}
-          {isPublished && href ? (
+          {linksToPage && href ? (
             <h3 className="font-serif text-xl font-semibold leading-snug tracking-tight">
               <Link href={href} className="transition-colors hover:text-primary">
-                {title}
+                <TextWithHonorific text={title} />
               </Link>
             </h3>
           ) : (
             <h3 className="font-serif text-xl font-semibold leading-snug tracking-tight text-foreground">
-              {title}
+              <TextWithHonorific text={title} />
             </h3>
           )}
           {description ? (
             <p className="line-clamp-3 text-sm leading-relaxed text-muted-foreground">
-              {description}
+              <TextWithHonorific text={description} />
             </p>
           ) : (
             <p className="text-sm italic leading-relaxed text-muted-foreground">
@@ -123,6 +127,10 @@ export function CourseCard({
                 View course
                 <ArrowRight className="size-4 rtl:rotate-180" aria-hidden="true" />
               </Link>
+            </Button>
+          ) : isPlanned && href ? (
+            <Button asChild size="sm" variant="outline" className="-me-2">
+              <Link href={href}>View course</Link>
             </Button>
           ) : isPlanned ? (
             <Button size="sm" variant="outline" disabled>

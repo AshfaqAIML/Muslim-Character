@@ -21,6 +21,7 @@ const exploreLinks = [
   { label: "Our mission", href: "/about/mission" },
   { label: "Educational philosophy", href: "/about/philosophy" },
   { label: "Course catalogue", href: "/courses" },
+  { label: "Learning resources", href: "/resources" },
   { label: "FAQ", href: "/faq" },
   { label: "Contact", href: "/contact" },
 ] as const;

@@ -122,7 +122,7 @@ export default async function SchoolPage({ params }: SchoolPageProps) {
                     pathwayNames={course.pathways.map((cp) => cp.pathway.title)}
                     status={course.status as "PLANNED" | "PUBLISHED"}
                     bookCount={course.books.length}
-                    href={course.status === "PUBLISHED" ? `/courses/${course.slug}` : undefined}
+                    href={`/courses/${course.slug}`}
                   />
                 </li>
               ))}

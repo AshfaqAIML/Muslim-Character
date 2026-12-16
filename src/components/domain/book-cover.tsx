@@ -15,9 +15,30 @@ export interface BookCoverProps {
 }
 
 const sizes = {
-  sm: { wrap: "w-32", title: "text-lg leading-[2]", code: "text-[10px]", star: "size-3.5" },
-  md: { wrap: "w-44", title: "text-2xl leading-[2]", code: "text-xs", star: "size-4" },
-  lg: { wrap: "w-56", title: "text-3xl leading-[2]", code: "text-sm", star: "size-5" },
+  sm: {
+    wrap: "w-36",
+    title: "text-base leading-[1.9]",
+    code: "text-[10px]",
+    star: "size-3.5",
+    pad: "px-5 py-5",
+    gap: "gap-3",
+  },
+  md: {
+    wrap: "w-44",
+    title: "text-2xl leading-[2]",
+    code: "text-xs",
+    star: "size-4",
+    pad: "px-6 py-7",
+    gap: "gap-4",
+  },
+  lg: {
+    wrap: "w-56",
+    title: "text-3xl leading-[2]",
+    code: "text-sm",
+    star: "size-5",
+    pad: "px-6 py-7",
+    gap: "gap-4",
+  },
 } as const;
 
 /**
@@ -57,12 +78,14 @@ export function BookCover({
       <PatternCorner className="absolute start-4 bottom-4 size-5 text-gold-400/70" flipY />
       <PatternCorner className="absolute end-4 bottom-4 size-5 text-gold-400/70" flipX flipY />
 
-      <figcaption className="relative flex h-full flex-col items-center justify-between px-6 py-7">
+      <figcaption
+        className={cn("relative flex h-full flex-col items-center justify-between", s.pad)}
+      >
         <span className="font-sans text-[10px] font-semibold uppercase tracking-[0.25em] text-gold-300/90">
           The Muslim Generation
         </span>
 
-        <div className="flex flex-col items-center gap-4">
+        <div className={cn("flex flex-col items-center", s.gap)}>
           <StarMark className={cn("text-gold-400", s.star)} />
           <span
             lang={titleLang}

@@ -167,7 +167,7 @@ export default async function HomePage() {
             </div>
           </div>
 
-          <dl className="mt-14 grid gap-8 border-t border-border pt-10 sm:grid-cols-3">
+          <dl className="mt-14 grid gap-8 border-t border-border pt-10 sm:grid-cols-2 lg:grid-cols-4">
             {missionContent.facts.map((fact) => (
               <div key={fact.label} className="flex flex-col gap-2">
                 <dt className="font-serif text-5xl font-semibold leading-none text-primary dark:text-brand-300">
@@ -260,10 +260,9 @@ export default async function HomePage() {
                 title={course.title}
                 description={course.summary ?? undefined}
                 schoolName={course.school.title}
-                pathwayNames={course.pathways.map((cp) => cp.pathway.title)}
                 status={course.status as "PLANNED" | "PUBLISHED"}
                 bookCount={course.books.length}
-                href={course.status === "PUBLISHED" ? `/courses/${course.slug}` : undefined}
+                href={`/courses/${course.slug}`}
                 className="bg-card"
               />
             ))}

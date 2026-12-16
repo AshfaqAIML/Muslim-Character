@@ -106,7 +106,7 @@ export default async function PathwayPage({ params }: PathwayPageProps) {
                     schoolName={course.school.title}
                     status={course.status as "PLANNED" | "PUBLISHED"}
                     bookCount={course.books.length}
-                    href={course.status === "PUBLISHED" ? `/courses/${course.slug}` : undefined}
+                    href={`/courses/${course.slug}`}
                   />
                 </li>
               ))}

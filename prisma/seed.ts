@@ -1,5 +1,5 @@
 /**
- * Seed script — The Muslim Generation (Phase 3)
+ * Seed script — The Muslim Generation (Phases 3–6)
  *
  * Policy (Prompt 3): "Do not generate fictional educational content to fill
  * the database. Use only clearly labelled sample records for initial
@@ -7,18 +7,28 @@
  *
  * What this seeds:
  *   - Structural data from the project blueprint: the programme, five
- *     schools (A–E), five learning pathways, the demonstration course
- *     A01 — Knowing Allah and book YE-01 (title from the blueprint).
+ *     schools (A–E), five learning pathways.
+ *   - The full 36-course catalogue as PLANNED entries, extracted verbatim
+ *     from the preserved Master Curriculum Catalogue v1.0 (Prompt 3
+ *     response) with course-to-pathway mappings from Part XIII of the
+ *     preserved age-based pathways document (Prompt 4 response). See
+ *     prisma/seed-data/catalogue.ts and scripts/extract-catalogue-seed.py.
+ *   - The demonstration book YE-01 (title from the blueprint).
  *   - System data: languages (ur, ar, en), the seven roles and a starter
  *     permission set. This is platform structure, not educational content.
  *
  * What this deliberately does NOT seed: chapters, lessons, content blocks,
- * Quran/Hadith references, users, assessments — those are created through
- * the CMS and authentication flows in later phases.
+ * Quran/Hadith references, users, assessments, learning resources — those
+ * are created through the CMS and authentication flows in later phases.
  *
- * The script is idempotent (upsert by unique key).
+ * The script is idempotent (upsert by unique key). Status fields are only
+ * set on create, never on update, so reseeding can never revert a course
+ * that the CMS has since moved through the publishing lifecycle.
  */
 import { PrismaClient } from "@prisma/client";
+
+import { catalogueCourses } from "./seed-data/catalogue";
+import { serializeStringList } from "../src/lib/validation/common";
 
 const prisma = new PrismaClient();
 
@@ -236,44 +246,78 @@ async function main() {
   }
 
   // ------------------------------------------------------------------
-  // Demonstration course A01 and book YE-01 (from the project blueprint)
+  // The 36-course catalogue — PLANNED entries carrying the approved
+  // structure from the Master Curriculum Catalogue v1.0 (Prompt 3
+  // response) and the Prompt 4 course-to-pathway mapping. All courses are
+  // Urdu-primary (the catalogue states Urdu is the primary language of
+  // publication). No chapters, lessons or religious content is seeded.
   // ------------------------------------------------------------------
-  const schoolA = await prisma.school.findUniqueOrThrow({ where: { code: "A" } });
+  const schoolByCode = new Map(
+    (await prisma.school.findMany()).map((school) => [school.code, school]),
+  );
+  const pathwayBySlug = new Map(
+    (await prisma.learningPathway.findMany()).map((pathway) => [pathway.slug, pathway]),
+  );
+
+  for (const entry of catalogueCourses) {
+    const school = schoolByCode.get(entry.schoolCode);
+    if (!school) {
+      throw new Error(`Seed: school ${entry.schoolCode} not found for ${entry.code}`);
+    }
+    const course = await prisma.course.upsert({
+      where: { code: entry.code },
+      update: {
+        title: entry.title,
+        summary: entry.summary,
+        description: entry.description,
+        objectives: serializeStringList(entry.objectives),
+        difficulty: entry.difficulty,
+        targetAgeNote: entry.targetAgeNote,
+        primaryLanguageId: entry.primaryLanguageId,
+        order: entry.order,
+      },
+      create: {
+        schoolId: school.id,
+        code: entry.code,
+        slug: entry.slug,
+        title: entry.title,
+        summary: entry.summary,
+        description: entry.description,
+        objectives: serializeStringList(entry.objectives),
+        difficulty: entry.difficulty,
+        primaryLanguageId: entry.primaryLanguageId,
+        targetAgeNote: entry.targetAgeNote,
+        order: entry.order,
+        status: "PLANNED",
+      },
+    });
+
+    for (const pathwaySlug of entry.pathwaySlugs) {
+      const pathway = pathwayBySlug.get(pathwaySlug);
+      if (!pathway) {
+        throw new Error(`Seed: pathway ${pathwaySlug} not found for ${entry.code}`);
+      }
+      await prisma.coursePathway.upsert({
+        where: {
+          courseId_pathwayId: {
+            courseId: course.id,
+            pathwayId: pathway.id,
+          },
+        },
+        update: {},
+        create: { courseId: course.id, pathwayId: pathway.id },
+      });
+    }
+  }
+
+  // ------------------------------------------------------------------
+  // Demonstration book YE-01 (from the project blueprint)
+  // ------------------------------------------------------------------
+  const courseA01 = await prisma.course.findUniqueOrThrow({
+    where: { code: "A01" },
+  });
   const youngExplorers = await prisma.learningPathway.findUniqueOrThrow({
     where: { code: "YE" },
-  });
-
-  const course = await prisma.course.upsert({
-    where: { code: "A01" },
-    update: {
-      status: "PLANNED",
-      summary:
-        "The programme's opening course: a gentle first introduction to knowing Allah, written in Urdu for Young Explorers with the Arabic sources and English support. Content is being prepared and reviewed.",
-    },
-    create: {
-      schoolId: schoolA.id,
-      code: "A01",
-      slug: "a01-knowing-allah",
-      title: "Knowing Allah",
-      summary:
-        "The programme's opening course: a gentle first introduction to knowing Allah, written in Urdu for Young Explorers with the Arabic sources and English support. Content is being prepared and reviewed.",
-      difficulty: "beginner",
-      primaryLanguageId: "ur",
-      targetAgeNote: "7–10",
-      order: 1,
-      status: "PLANNED",
-    },
-  });
-
-  await prisma.coursePathway.upsert({
-    where: {
-      courseId_pathwayId: {
-        courseId: course.id,
-        pathwayId: youngExplorers.id,
-      },
-    },
-    update: {},
-    create: { courseId: course.id, pathwayId: youngExplorers.id },
   });
 
   await prisma.book.upsert({
@@ -288,7 +332,7 @@ async function main() {
       title: "میرا پہلا سفر: اللہ تعالیٰ کی معرفت",
       summary:
         "The programme's first Urdu book — My First Journey: Knowing Allah. Chapters are being written and reviewed through the scholarly workflow; the book opens in the library when complete.",
-      courseId: course.id,
+      courseId: courseA01.id,
       pathwayId: youngExplorers.id,
       order: 1,
       status: "PLANNED",
@@ -358,6 +402,7 @@ async function main() {
     schools: await prisma.school.count(),
     pathways: await prisma.learningPathway.count(),
     courses: await prisma.course.count(),
+    coursePathways: await prisma.coursePathway.count(),
     books: await prisma.book.count(),
     roles: await prisma.role.count(),
     permissions: await prisma.permission.count(),

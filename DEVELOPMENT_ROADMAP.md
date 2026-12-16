@@ -1,7 +1,7 @@
 # DEVELOPMENT_ROADMAP — The Muslim Generation
 
-**Status:** Phase 4 of 15 complete
-**Last updated:** 2026-12-16
+**Status:** Phase 6 of 15 complete
+**Last updated:** 2026-12-17
 
 Development runs in 15 controlled phases, executed in order. Each phase builds on the
 previous one; nothing is skipped and no phase is marked complete until its definition of
@@ -17,8 +17,8 @@ done is verified.
 | 2 | Information architecture and complete sitemap | **Complete** | Route tree, URL design, page content models, navigation, user journeys, route skeletons |
 | 3 | Database design and application architecture | **Complete** | 40-model Prisma schema, migrations, seed, Zod validation, service layer |
 | 4 | Brand identity and premium design system | **Complete** | Colour palette, typography (Urdu/Arabic/Latin), shadcn/ui setup, primitives, patterns |
-| 5 | Homepage and complete public website | Not started | Homepage, about, contact, legal pages, header/footer, public layout |
-| 6 | Schools, pathways and course catalogue | Not started | Schools directory, pathway pages, course discovery, planned-entry states |
+| 5 | Homepage and complete public website | **Complete** | Homepage (nine sections), about, contact, FAQ, legal pages, header/footer, public layout |
+| 6 | Schools, pathways and course catalogue | **Complete** | 36-course DB catalogue, course detail pages, catalogue search/filtering, learning resources page, planned states |
 | 7 | Digital library and reading experience | Not started | Library listing, book/volume/unit/chapter pages, immersive reader, RTL reading |
 | 8 | Content management system and book authoring | Not started | Admin dashboard, content CRUD, structured block editor, media management, drafts |
 | 9 | Scholarly review and content verification | Not started | Review workflow states, reviewer roles, source citation enforcement, audit trail |
@@ -102,9 +102,14 @@ data model; everything after 8 assumes published content structures exist.
         (`scripts/verify-phase5.ts`: 22 routes, 25 internal links; VLM visual audit light/dark/mobile)
 
 - **Phase 6 — Catalogue**
-  - [ ] Course detail pages (`/courses/[course]`) driven by the database
-  - [ ] Catalogue search/filtering (school, pathway, language, status) and learning resources page
-  - [ ] "Planned" states for unpublished courses/books — never invented content
+  - [x] Course detail pages (`/courses/[course]`) driven by the database — all 36 planned courses
+        render honest overview pages (plan, objectives, pathway mapping) under an "In preparation"
+        banner; published courses render the full section set including teaching outline and books
+  - [x] Catalogue search/filtering (school, pathway, language, status) and learning resources page
+        (`/resources`, type filter, honest empty state — no invented materials)
+  - [x] "Planned" states for unpublished courses/books — the 36-course catalogue is seeded from the
+        preserved Master Curriculum Catalogue v1.0 (Part VI central index titles) and the Prompt 4
+        Part XIII course-to-pathway mapping (145 mappings); never invented content
 
 - **Phase 7 — Library and reader**
   - [ ] Library index, book pages, volume/unit/chapter navigation
@@ -154,6 +159,7 @@ data model; everything after 8 assumes published content structures exist.
 | 3 | 2026-12-16 | `prisma validate` clean · migration applied (40 tables) · seed idempotent · `scripts/verify-phase3.ts` 27/27 checks pass · `tsc`/`eslint`/build clean · preview check `ready` |
 | 4 | 2026-12-16 | Phase 4 — TypeScript strict pass; ESLint pass (0 problems); production build pass (/, /admin, /dashboard, /design-system prerendered); dev server 200; `scripts/verify-phase4.ts` all checks pass (token drift + WCAG AA contrast for light/dark semantics and fixed surfaces, incl. form-boundary 3:1); agent-browser visual audit of /design-system in light, dark and mobile (390px) — Urdu Nastaliq and Arabic Amiri rendering, patterns, cards verified; two audit defects found and fixed (PatternDivider SVG gradients not painting; dark-mode hero panel fixed-surface contrast) and re-verified to visual PASS. |
 | 5 | 2026-12-16 | Phase 5 — TypeScript strict pass; ESLint pass (0 problems); production build pass (19 routes; public tree request-time rendered via `instant = false`); dev server 200; `scripts/verify-phase5.ts` all 52 checks pass (22 routes resolve, bot-junk 404 via `src/proxy.ts`, branded noindexed not-found on param routes, seeded content + Urdu RTL markup present, per-page titles, 25 internal links resolve); behaviour confirmed on a clean `next start` production server; VLM visual audit (homepage light/dark/mobile, schools light+dark, pathway, about, FAQ, privacy, 404) — audit defects found and fixed (dev-facing seed copy leaking into public cards, BookCover dark-mode title using semantic token, hero Urdu size/brightness, footer dim text, eyebrow wrap) and re-verified to PASS. Known documented limitation: notFound() on dynamic-param routes under Cache Components/PPR cannot change the committed 200 status (see TECHNICAL_ARCHITECTURE.md §11). |
+| 6 | 2026-12-17 | Phase 6 — TypeScript strict pass; ESLint pass (0 problems); production build pass (`/courses/[course]` and `/resources` added to the route tree); dev server 200; `scripts/verify-phase6.ts` all checks pass (36 seeded courses, 8/6/7/8/7 school split, 145 course-pathway mappings, 50 routes crawled incl. every filter combination and all 36 course pages, bot-junk 404 on `/courses/.env` via proxy gate, branded noindexed not-found for unknown slugs, honest planned states, Prophetic honorific rendered with the Arabic typeface, 61 internal links resolve); Phase 5 verifier re-run green (22 routes); VLM visual audit (catalogue light+dark, school-filtered view, A01/A07 course pages light, course page dark + mobile 390px, resources page) — audit defects found and fixed (E01/E02 duplicate short titles resolved by adopting the Part VI central-index canonical titles; ﷺ tofu in Latin text fixed with a font-arabic span; BookCover sm clipping long Nastaliq titles; pathway-chip noise removed from catalogue/homepage/pathway cards; resources filter dead-space; empty-state card widths; Next dev-tools button disabled) and re-verified to PASS. Seed policy hardened: status is set on create only, so reseeding can never revert CMS publishing decisions. |
 
 ## Change log
 
@@ -164,3 +170,4 @@ data model; everything after 8 assumes published content structures exist.
 | 2026-12-16 | Phase 3 completed: 40-model Prisma schema designed and migrated (catalogue, library, content blocks, references, RBAC, progress, assessments, workflow, audit); Zod validation layer with 20 block schemas and status transitions; service layer (db singleton, catalogue, library); labelled seed (blueprint structure only); DATABASE_DESIGN.md; 27-check smoke test passing. |
 | 2026-12-16 | Phase 4 completed: Tailwind v4 token system (emerald/ivory/gold, light+dark); webfonts (Source Serif 4, Geist, Noto Nastaliq Urdu, Amiri); 20 UI primitives on Radix + CVA (shadcn-CLI fallback executed); site + domain components (header, theme toggle, course card, typographic book cover, lesson list, reader controls, search, stat card, khatam patterns); no-flash theme controller; /design-system living style guide; scripts/verify-phase4.ts verifier; brand guidelines in DESIGN_GUIDELINES.md. |
 | 2026-12-16 | Phase 5 completed: full public website — nine-section homepage, about/mission/philosophy, schools directory + five landing pages, pathways overview + five detail pages, course catalogue listing, contact, FAQ, privacy and terms; site header/footer wired to DB navigation with skip link; structured content configs (home, about, faq, policies) keeping copy out of layouts; new domain components (school, pathway and book cards, section/page headers, policy renderer); loading/error/not-found states incl. root 404; `src/proxy.ts` slug syntax gate (404 for scanner junk) with noindexed branded not-found for plausible unknown slugs (PPR limitation documented); seed extended with structural school/pathway descriptions and user-facing demonstration copy; `scripts/verify-phase5.ts` route/content/link verifier. |
+| 2026-12-17 | Phase 6 completed: the full 36-course catalogue seeded as PLANNED entries from the preserved curriculum documents (titles from Part VI central course index of the Master Curriculum Catalogue v1.0; course-to-pathway mapping from Part XIII of the age-based pathways response; descriptions, objectives, target ages and academic levels verbatim; difficulty derived by the documented entry-level rule; Urdu-primary per the catalogue's publication-language policy) via `scripts/extract-catalogue-seed.py` → `prisma/seed-data/catalogue.ts`; course detail pages `/courses/[course]` with honest planned states, teaching-outline assembly (volumes → units → chapters → lessons) ready for CMS data, and pathway/school cross-links; catalogue search and filtering (school, pathway, language, status) as a no-JS GET form with server-side filtering and validated filter values; learning resources page `/resources` with type filter and honest empty state; `src/lib/resources.ts` service; Prophetic honorific (ﷺ) rendered in the Arabic typeface via `TextWithHonorific`; proxy slug gate extended to `/courses/:path*`; `scripts/verify-phase6.ts` verifier. Planned courses now link to their overview pages from all cards; the A01/A02 mapping discrepancy remains visible and unresolved for the curriculum owner. |

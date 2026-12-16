@@ -35,12 +35,12 @@ The architecture must serve, in order of priority:
 └─ /schools/[school]                School landing page          (public)   live
 /pathways                           Learning Pathways overview   (public)   live
 └─ /pathways/[pathway]              Pathway detail               (public)   live
-/courses                            Course Catalogue (listing)   (public)   live
-└─ /courses/[course]                Course page (all sections)   (public)   Phase 6
+/courses                            Course Catalogue (listing + search/filter) (public) live
+└─ /courses/[course]                Course page (all sections; planned courses render honest overview) (public) live
 /library                            Digital Library index        (public)   Phase 7
 ├─ /library/[book]                  Book detail + TOC            (public)   Phase 7
 └─ /read/[book]/[chapter]           Immersive reader             (public)   Phase 7
-/resources                          Learning Resources           (public)   Phase 6
+/resources                          Learning Resources           (public)   live
 /contact                            Contact                      (public)   live
 /faq                                Frequently Asked Questions   (public)   live
 /privacy                            Privacy (child privacy)      (public)   live
@@ -153,6 +153,10 @@ with "Planned" state — visible but clearly not yet available.
 | Assessments | Quiz/assignment summary, when enabled |
 | Completion requirements | CMS-defined (e.g. read all chapters, pass assessments) |
 | Actions | Start / Continue course; enrolment in Phase 10 |
+
+Phase 6 note: PLANNED courses also resolve here — the page presents the approved course
+plan (from the preserved curriculum catalogue) under an honest "In preparation" banner,
+never finished teaching material. The actions area stays disabled until publication.
 
 ### 4.8 Digital library `/library`
 Books grid with search and filters (pathway, school, language, status). Sort by newest,
