@@ -45,3 +45,10 @@ The files linked here are source transcriptions from the supplied DOCX. A recove
 The repository contains three different structures: the 10-topic A01 catalogue, a proposed 12-chapter YE-01 book specification, and a recommended 17-chapter audit revision. They are related but not identical. Do not silently treat them as one approved outline.
 
 Chapters 1–10 are the strongest A01 source bank. Chapters 11 and 13–20 cover knowledge/learning, family, akhlaq, speech, honesty, gratitude, patience, good deeds and health; map them to their proper courses rather than automatically retaining them in Knowing Allah.
+
+
+## Proposed edited child edition
+
+- [12-chapter alignment and transfer plan](../YE-01-12-CHAPTER-ALIGNMENT-AND-TRANSFER-PLAN_v1.0.md) — maps the A01 learning themes to the YE-01 child-book structure and assigns out-of-scope material to later courses.
+- [Proposed edited edition drafts](../edition-drafts/README.md) — new Chapters 11–12 and current review status.
+- [Qur'an and Hadith reference review](../QURAN_AND_HADITH_REFERENCE_REVIEW_v1.0.md) — checked reference locations and outstanding scholarly verification.

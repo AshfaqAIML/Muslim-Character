@@ -65,3 +65,12 @@ Use these prompts in order. They are designed for a capable AI writing/research 
 - [Original DOCX source record](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/source/ORIGINAL_CHAPTERS_DOCX.md) — source-file metadata and extraction boundary.
 
 **Editorial status:** Chapters 1–2 are preserved from the supplied DOCX, not rewritten. Chapter 1's page-18 spillover has been removed. The alignment audit records a topic overlap between Chapter 2 and the proposed Chapter 6. Religious source references and curriculum alignment require editorial and qualified scholarly review before publication.
+
+
+## YE-01 manuscript recovery and proposed child edition
+
+- [Recovered source chapter inventory](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/chapters/README.md)
+- [Manuscript recovery and editorial audit v1.1](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/MANUSCRIPT_RECOVERY_AND_EDITORIAL_AUDIT_v1.1.md)
+- [12-chapter alignment and transfer plan](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/YE-01-12-CHAPTER-ALIGNMENT-AND-TRANSFER-PLAN_v1.0.md)
+- [Qur'an and Hadith reference review](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/QURAN_AND_HADITH_REFERENCE_REVIEW_v1.0.md)
+- [Proposed edited child edition drafts](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/README.md)
