@@ -33,19 +33,17 @@ The course builds on A01. It should not repeat A01's full treatment of knowing A
 
 ## Chapter production rule: references at the end
 
-**Every A02 chapter must end with “حوالہ جات اور مزید مطالعہ — References and Further Reading”.** This must be a section in the chapter itself, not only in the final book bibliography.
+**Every A02 chapter must end with “حوالہ جات اور مزید مطالعہ — References and Further Reading”.** This is part of the chapter itself, not only the final bibliography.
 
-Include, where relevant:
+Include where relevant:
 
 1. **قرآنی حوالہ جات:** Surah and ayah numbers; Arabic checked against the declared Mushaf; primary Urdu translation policy is Kanz-ul-Iman. Any child-friendly explanation must be labelled as an explanation, not as Kanz-ul-Iman.
-2. **احادیث:** Collection, Book/chapter, Hadith number and numbering system, Companion narrator, exact report variant, Arabic matn where checked, translator/edition, grading and grading authority. Never infer a grading from an online snippet.
+2. **احادیث:** Collection, Book/chapter, Hadith number and numbering system, Companion narrator, exact report variant, Arabic matn where checked, translator/edition, grading and grading authority. Never infer grading from a search snippet.
 3. **کلاسیکی علمی مراجع:** Scholar, original work, relevant chapter/section and edition details where confirmed. Do not guess page or edition information.
 4. **مزید مطالعہ:** Suitable classical or contemporary reading, with learner level and teacher-guidance note.
 5. **Verification note:** Mark each item as locator-checked, text-checked, or awaiting qualified scholarly review. A bibliographic locator check is not the same as approval of religious interpretation.
 
 ## Age adaptation
-
-The 11–18 age range covers different reading and reasoning abilities. Use a shared core text with two levels of engagement:
 
 - **Ages 11–13:** Short definitions, clear examples, guided comprehension and vocabulary support.
 - **Ages 14–18:** Optional reflection boxes, evidence analysis, comparison of terms, and guided discussion of common questions.
@@ -62,7 +60,9 @@ The 11–18 age range covers different reading and reasoning abilities. Use a sh
 | Chapter 2 answer key | Drafted |
 | Chapter 3 — Belief in the Angels | First editorial draft completed |
 | Chapter 3 answer key | Drafted |
-| Chapters 4–12 | Not yet drafted |
+| Chapter 4 — Belief in the Revealed Books | First editorial draft completed |
+| Chapter 4 answer key | Drafted |
+| Chapters 5–12 | Not yet drafted |
 | Chapter-level source register | To be developed with each chapter |
 | Kanz-ul-Iman and Mushaf edition comparison | Pending |
 | Qualified scholarly review | Pending |
