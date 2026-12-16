@@ -172,14 +172,28 @@ Distraction-free reading, RTL/LTR correctness, source quotations and translation
 ### Admin template
 Role-aware sidebar, breadcrumbs, clear draft/review/published states, keyboard-accessible forms, audit context and safe destructive-action confirmation.
 
-## 9. Indexing and visibility
+## 9. Visual treatment and image placement
+
+Follow `docs/WEB_PLATFORM_VISUAL_ASSET_GUIDE.md` for the full asset inventory and page-by-page image mapping.
+
+- Homepage: use the existing `assets/images/hero-scholar-library-web.jpg` as the primary hero candidate, after confirming its public serving path.
+- Project overview infographic: internal mood-board only; do not display its small embedded text as authoritative live content.
+- Schools and pathways: plan distinct approved imagery for each school and learner stage.
+- Course catalogue and book details: use actual course artwork or the corresponding book cover.
+- Reader: render Arabic and Urdu as real accessible text, never as screenshots.
+- Student dashboard and CMS: build functional responsive interfaces, never static screenshots.
+- Do not use random, unlicensed or unrelated imagery to fill missing asset slots.
+
+The visual previews shown in the planning conversation are references, not image files committed to this repository. Do not claim that those exact files have been added until their original image files are supplied and committed.
+
+## 10. Indexing and visibility
 
 - Index only approved public institutional pages and published resources intended for public access.
 - Use noindex for learner, guardian, educator, admin, authentication and private review pages.
 - Never expose unpublished manuscripts, student records, guardian relationships or internal review discussions through sitemap, search, metadata or cached pages.
 - A planned course may appear publicly only when its catalogue record is explicitly marked for public discovery.
 
-## 10. Route acceptance criteria
+## 11. Route acceptance criteria
 
 - Public routes have clear page purpose and parent navigation.
 - Dynamic course, book and chapter routes resolve from database records.

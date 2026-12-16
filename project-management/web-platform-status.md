@@ -1,8 +1,8 @@
 # Web Platform Status
 
-**Overall status:** Discovery, foundation and information architecture documented  
+**Overall status:** Discovery, foundation, information architecture and visual asset mapping documented  
 **Website implementation status:** No website or LMS implementation verified  
-**Current phase:** Prompt 2 — Information architecture and user journeys  
+**Current phase:** Prompt 2 — Information architecture, user journeys and visual asset mapping  
 **Next phase:** Prompt 3 — Database design and application architecture
 
 ## Completed — Prompt 1
@@ -20,7 +20,14 @@
 - [x] Defined reusable page-template requirements.
 - [x] Documented visitor, learner, guardian, educator, editor, reviewer and administrator journeys.
 - [x] Recorded curriculum-code mismatch for explicit resolution.
+- [x] Mapped existing visual assets and planned image placement by page.
+- [x] Documented which chat visual references are not yet available as repository image files.
 - [x] Added Prompt 2 artifacts to the roadmap and changelog.
+
+## Existing visual assets
+- [x] `assets/images/hero-scholar-library-web.jpg` — project hero artwork, available in repository.
+- [x] `assets/images/project-overview-infographic-web.jpg` — internal mood-board only; embedded small text must not be treated as authoritative.
+- [ ] Exact image previews shown in the planning conversation — source files not available in repository; require original image uploads before exact reuse.
 
 ## Not completed
 - [ ] Confirm web application placement (dedicated web directory or separate repository).
