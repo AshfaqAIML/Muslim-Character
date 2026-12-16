@@ -2,6 +2,15 @@
 
 All notable project changes will be recorded here.
 
+## Unreleased — Repository restructure: web platform moved to `website/` (Vercel-ready)
+- Moved the complete, self-contained Next.js application (`src/`, `prisma/`, `public/`, `scripts/`, configs, README) into the `website/` folder; the repository root keeps the content archive and engineering documents. `git mv` preserves file history.
+- Deployment is now Vercel-ready: import the repository with **Root Directory `website`**; `npm install` generates the Prisma client (new `postinstall`) and `npm run build` applies migrations, seeds and builds in one step (documented in `website/README.md`).
+- Database location normalised: `DATABASE_URL="file:./custom.db"` (resolved relative to `prisma/schema.prisma`, so the SQLite file is `website/prisma/custom.db`); committed `.env.example` template; `db/` directory removed.
+- Split `.gitignore` (root: sandbox/credentials/content outputs; `website/`: app artifacts) and removed the accidentally tracked sandbox placeholder `download/README.md` from the repository.
+- Updated `README.md` (root + `website/`), `TECHNICAL_ARCHITECTURE.md` (§4 database, §5 folder structure) and `AGENTS.md` (rule 9: run commands from `website/`).
+- Verified after the move: TypeScript and production build pass from `website/`; idempotent seed keeps 36 courses / 5 schools / 5 pathways / 145 mappings / 1 book; a fresh-database build (Vercel simulation: migrate → seed → build) succeeds; production server smoke test returns 200 on `/`, `/courses`, `/courses/a01-knowing-allah`, `/resources` and 404 on scanner junk.
+- Documented honestly: public pages render at request time (`instant = false`), so serving live traffic on Vercel requires the planned PostgreSQL `DATABASE_URL` (schema is portable by design); SQLite supports the build but not serverless request-time rendering.
+
 ## Unreleased — Phase 6: catalogue, course pages and learning resources
 - Seeded the full 36-course catalogue as PLANNED entries, extracted verbatim from the preserved curriculum documents (Part VI central course index titles; Prompt 4 Part XIII course-to-pathway mapping; 145 mappings). No chapters, lessons or religious content were seeded.
 - Added database-driven course detail pages `/courses/[course]` with honest "In preparation" states, catalogue search and filtering (school, pathway, language, status) as a no-JS GET form, and the learning resources page `/resources` with a type filter and honest empty state.

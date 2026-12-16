@@ -17,11 +17,34 @@ prompt library and publishing templates.
 
 | Path | Contents |
 | --- | --- |
-| `src/`, `prisma/`, `public/` | **The web platform** — Next.js 16 application code, database schema and migrations |
-| `docs/`, `curriculum/`, `prompts/`, `templates/` | **Content project archive** — charter, curriculum and book catalogues, scholarly reference framework, production prompts, publishing templates |
+| [`website/`](./website) | **The web platform** — the complete, self-contained Next.js 16 application (source, Prisma schema, migrations, seed, public assets, phase verifiers). Deploy this folder on Vercel. |
+| `curriculum/`, `prompts/`, `docs/`, `templates/` | **Content project archive** — charter, curriculum and book catalogues, scholarly reference framework, production prompts, publishing templates |
 | `assets/` | Visual references and image attributions |
 | `project-management/` | Milestones, roadmap and status dashboards for the content programme |
 | Root `*.md` files | Platform engineering documentation (architecture, database, design, IA, roadmap) |
+
+## Web platform quick start
+
+```bash
+cd website
+cp .env.example .env
+npm install
+npx prisma migrate deploy
+npx prisma db seed
+npm run dev          # http://localhost:3000
+```
+
+Full commands, phase verifiers and the Vercel deployment guide:
+[`website/README.md`](./website/README.md).
+
+## Deploying to Vercel
+
+1. Import this repository at <https://vercel.com/new> (Framework preset:
+   **Next.js**).
+2. Set **Root Directory** to `website`.
+3. Add the `DATABASE_URL` environment variable — see the *Database on Vercel*
+   section in [`website/README.md`](./website/README.md) before serving
+   traffic.
 
 ## Platform documentation
 
@@ -40,38 +63,9 @@ Key content-project documents: [Master Project Charter](./docs/MASTER_PROJECT_CH
 [Source and scholarly reference framework](./docs/ISLAMIC_SOURCE_AND_SCHOLARLY_REFERENCE_FRAMEWORK_v1.0.md) ·
 [Textbook YE-01 specification](./curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md)
 
-## Tech stack
-
-Next.js 16 (App Router) · React 19 · TypeScript (strict) · Tailwind CSS v4 ·
-Prisma 6 · SQLite (development) / PostgreSQL (production)
-
-## Getting started
-
-```bash
-npm install
-npx prisma generate        # generate the Prisma client
-npx prisma db seed         # seed blueprint structure (idempotent)
-npm run dev                # start the dev server on http://localhost:3000
-```
-
-Environment: copy `.env.example` to `.env` and set `DATABASE_URL`.
-
-## Commands
-
-| Command | Purpose |
-| --- | --- |
-| `npm run dev` | Development server |
-| `npm run build` | Production build |
-| `npm run start` | Serve the production build |
-| `npm run lint` | ESLint |
-| `npx tsc --noEmit` | Type check |
-| `npx prisma db seed` | Seed blueprint structure (idempotent) |
-| `npx tsx scripts/verify-phase3.ts` | Data-layer smoke test (27 checks) |
-| `npx tsx scripts/verify-phase4.ts` | Design-system verifier (tokens + WCAG AA) |
-| `npx tsx scripts/verify-phase5.ts` | Public-website smoke test (52 checks) |
-
 ## Status
 
-Phase 5 of 15 (public website and homepage) is complete — the public site, all five
-schools and pathways, and the catalogue are live on the dev server.
+Phase 6 of 15 (schools, pathways and course catalogue) is complete — the public
+site, all five schools and pathways, the full 36-course catalogue with honest
+"planned" states, and learning resources are live on the dev server.
 See `DEVELOPMENT_ROADMAP.md` for what comes next.

@@ -33,5 +33,9 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 8. Build pages from the design-system primitives in `src/components` and semantic tokens
    only — never hardcode colours or restyle components ad hoc; consult
    `DESIGN_GUIDELINES.md` and `/design-system`.
+9. The web platform lives in `website/` — run all `npm`, `prisma` and
+   `npx tsx scripts/...` commands from that folder; the repository root holds the
+   content archive and the engineering documents. Deployment targets the
+   `website/` folder as the Vercel Root Directory.
 
 <!-- END:project-agent-rules -->

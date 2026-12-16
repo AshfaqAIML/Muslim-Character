@@ -68,8 +68,10 @@ to `src/lib` services or `src/components`.
 ## 4. Database strategy and portability rules
 
 - **Sandbox development:** `DATABASE_URL` points to a local SQLite file
-  (`file:/home/z/my-project/db/custom.db`). No PostgreSQL server or Docker is available in
-  the sandbox.
+  (`file:./custom.db` in `website/.env`, resolved relative to
+  `website/prisma/schema.prisma`, so the database lives at
+  `website/prisma/custom.db` and is git-ignored). No PostgreSQL server or
+  Docker is available in the sandbox.
 - **Production:** PostgreSQL via the same `DATABASE_URL` connection string; schema and
   migrations are managed with `prisma migrate`.
 - To keep the schema portable between both engines, the data model (Phase 3) must follow
@@ -88,50 +90,48 @@ to `src/lib` services or `src/components`.
 ## 5. Folder structure
 
 ```
-/home/z/my-project/            # repository root (Next.js app)
-├── prisma/
-│   ├── schema.prisma          # data model — 40 models (DATABASE_DESIGN.md)
-│   ├── migrations/            # migration history (initial schema applied)
-│   └── seed.ts                # idempotent seed — blueprint structure only
-├── db/                        # sandbox SQLite database (git-ignored)
-├── public/                    # static assets
-├── src/
-│   ├── app/                   # App Router routes (see INFORMATION_ARCHITECTURE.md)
-│   │   ├── (public)/          # public website, catalogue, library, reading (Phases 5–7)
-│   │   │   ├── layout.tsx     # public shell (header/footer arrive in Phase 5)
-│   │   │   └── page.tsx       # placeholder status page (replaced in Phase 5)
-│   │   ├── (app)/             # authenticated student/guardian/teacher area (Phase 10+)
-│   │   │   ├── layout.tsx     # authenticated shell (Phase 10)
-│   │   │   └── dashboard/     # dashboard stub (Phase 10)
-│   │   ├── admin/             # CMS and administration (Phase 8+)
-│   │   │   ├── layout.tsx     # admin shell (Phase 8)
-│   │   │   └── page.tsx       # overview stub (Phase 8)
-│   │   ├── (auth)/            # login, register, password reset (Phase 10)
-│   │   ├── api/               # route handlers
-│   │   ├── layout.tsx         # root layout (fonts, metadata, global providers)
-│   │   └── globals.css        # Tailwind v4 theme tokens (extended in Phase 4)
-│   ├── components/
-│   │   ├── ui/                # shadcn/ui primitives (Phase 4)
-│   │   └── [module]/          # feature components per module
-│   ├── config/
-│   │   └── site.ts            # brand + educational structure constants
-│   ├── lib/                   # framework-agnostic services (the ONLY layer touching Prisma)
-│   │   ├── db.ts              # Prisma client singleton
-│   │   ├── catalogue.ts       # schools, pathways, courses queries
-│   │   ├── library.ts         # books, TOC, chapters, block parsing
-│   │   └── validation/        # Zod schemas (common, 20 block types)
-│   └── types/                 # shared TypeScript types
-├── scripts/
-│   └── verify-phase3.ts       # data-layer smoke test (27 checks)
-├── PROJECT_OVERVIEW.md
-├── TECHNICAL_ARCHITECTURE.md
-├── INFORMATION_ARCHITECTURE.md
-├── DATABASE_DESIGN.md
-├── DEVELOPMENT_ROADMAP.md
-├── DESIGN_GUIDELINES.md
-├── CONTENT_ARCHITECTURE.md
-└── .env / .env.example        # environment (git-ignored / template)
+/home/z/my-project/            # repository root (content project archive)
+├── website/                   # THE WEB PLATFORM — self-contained Next.js app
+│   ├── prisma/
+│   │   ├── schema.prisma      # data model — 40 models (DATABASE_DESIGN.md)
+│   │   ├── migrations/        # migration history (initial schema applied)
+│   │   ├── seed.ts            # idempotent seed — blueprint structure only
+│   │   ├── seed-data/         # catalogue seed extracted from the preserved docs
+│   │   └── custom.db          # sandbox SQLite database (git-ignored)
+│   ├── public/                # static assets
+│   ├── scripts/               # phase verifiers (verify-phase3…6.ts)
+│   ├── src/
+│   │   ├── app/               # App Router routes (see INFORMATION_ARCHITECTURE.md)
+│   │   │   ├── (public)/      # public website, catalogue, library, reading (Phases 5–7)
+│   │   │   ├── (app)/         # authenticated student/guardian/teacher area (Phase 10+)
+│   │   │   ├── admin/         # CMS and administration (Phase 8+)
+│   │   │   ├── (auth)/        # login, register, password reset (Phase 10)
+│   │   │   ├── api/           # route handlers
+│   │   │   ├── layout.tsx     # root layout (fonts, metadata, global providers)
+│   │   │   └── globals.css    # Tailwind v4 theme tokens (extended in Phase 4)
+│   │   ├── components/
+│   │   │   ├── ui/            # shadcn/ui primitives (Phase 4)
+│   │   │   └── [module]/      # feature components per module
+│   │   ├── config/
+│   │   │   └── site.ts        # brand + educational structure constants
+│   │   ├── lib/               # framework-agnostic services (the ONLY layer touching Prisma)
+│   │   │   ├── db.ts          # Prisma client singleton
+│   │   │   ├── catalogue.ts   # schools, pathways, courses queries
+│   │   │   ├── library.ts     # books, TOC, chapters, block parsing
+│   │   │   └── validation/    # Zod schemas (common, 20 block types)
+│   │   └── types/             # shared TypeScript types
+│   ├── .env / .env.example    # environment (git-ignored / committed template)
+│   └── package.json           # build = prisma migrate deploy → seed → next build
+├── curriculum/, prompts/, docs/, templates/   # content project archive
+├── assets/                    # visual references and attributions
+├── project-management/        # content programme management
+└── PROJECT_OVERVIEW.md …      # platform engineering documentation
 ```
+
+The web platform is deployed from the `website/` folder (Vercel Root Directory —
+see `website/README.md`); all `npm`/`prisma` commands run from `website/`. The
+application build is self-sufficient: `npm run build` runs
+`prisma migrate deploy` and the idempotent seed before `next build`.
 
 ## 6. Layering and data flow
 
