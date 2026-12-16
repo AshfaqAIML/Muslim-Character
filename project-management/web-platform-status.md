@@ -1,48 +1,36 @@
 # Web Platform Status
 
-**Overall status:** Discovery, foundation, information architecture and visual asset mapping documented  
+**Overall status:** Discovery, information architecture and visual asset mapping documented  
 **Website implementation status:** No website or LMS implementation verified  
-**Current phase:** Prompt 2 — Information architecture, user journeys and visual asset mapping  
+**Current phase:** Prompt 2 — Information architecture, user journeys and visual references  
 **Next phase:** Prompt 3 — Database design and application architecture
 
-## Completed — Prompt 1
-- [x] Inspected target repository and default branch.
-- [x] Reviewed README, curriculum and governance documentation.
-- [x] Prepared web platform charter and requirements.
-- [x] Added initial logical architecture and phased roadmap.
-- [x] Added ADR index and project status record.
+## Completed
+- [x] Prompt 1 — project foundation and requirements.
+- [x] Prompt 2 — information architecture, sitemap and user journeys.
+- [x] Identified the two project visual artworks in the user's Library.
+- [x] Added stable repository reference paths for the homepage hero and project overview visual.
+- [x] Mapped visual placements across homepage, schools, pathways, courses, library, reader, learner dashboard and CMS.
 
-## Completed — Prompt 2
-- [x] Defined information architecture and principal content entities.
-- [x] Defined audience, role and access boundaries.
-- [x] Defined public, learner, optional guardian/educator and administration areas.
-- [x] Specified public sitemap, route conventions and navigation.
-- [x] Defined reusable page-template requirements.
-- [x] Documented visitor, learner, guardian, educator, editor, reviewer and administrator journeys.
-- [x] Recorded curriculum-code mismatch for explicit resolution.
-- [x] Mapped existing visual assets and planned image placement by page.
-- [x] Documented which chat visual references are not yet available as repository image files.
-- [x] Added Prompt 2 artifacts to the roadmap and changelog.
-
-## Existing visual assets
-- [x] `assets/images/hero-scholar-library-web.jpg` — project hero artwork, available in repository.
-- [x] `assets/images/project-overview-infographic-web.jpg` — internal mood-board only; embedded small text must not be treated as authoritative.
-- [ ] Exact image previews shown in the planning conversation — source files not available in repository; require original image uploads before exact reuse.
+## Confirmed visual assets
+- `assets/images/reference-previews/homepage-hero.jpg` — reuses the existing Sunlit Islamic Scholars' Library image blob.
+- `assets/images/reference-previews/project-overview.jpg` — reuses the existing Muslim-Character project overview image blob.
+- The original PNGs remain in the user's Library; the repository uses existing optimized JPG versions to avoid unnecessary binary duplication.
+- The overview infographic is a mood-board only. Its small text is not authoritative.
 
 ## Not completed
-- [ ] Confirm web application placement (dedicated web directory or separate repository).
-- [ ] Resolve course/book mapping discrepancy with curriculum owner.
-- [ ] Approve detailed technical architecture decisions.
-- [ ] Implement UI or application code.
-- [ ] Implement database, backend, authentication or CMS.
-- [ ] Complete testing, security review and deployment.
+- [ ] Resolve the A01/A02 course mapping discrepancy with the curriculum owner.
+- [ ] Confirm web application placement.
+- [ ] Approve detailed technical architecture.
+- [ ] Implement UI, database, backend, authentication or CMS.
+- [ ] Complete tests, security review and deployment.
 
-## Source-of-truth alignment
-- The repository's current five-school catalogue and learner pathway documentation remain authoritative.
-- Current catalogue mapping lists A01 as "Why Am I Here?" and A02 as "Knowing Allah". Earlier conversation used A01 for Knowing Allah and referenced YE-01 — میرا پہلا سفر: اللہ تعالیٰ کی معرفت. This must be reconciled explicitly; IDs must not be silently reassigned.
-- The project is content-first. The platform must deliver approved content and must not invent curriculum material.
-- Scholarly framework, source verification, safeguarding and production workflow remain authoritative.
-- A CMS status is not a religious approval; named human reviews remain required.
+## Source-of-truth rules
+- The repository's current curriculum catalogue and governance remain authoritative.
+- Do not silently reassign course IDs.
+- Do not mark planned content as published or complete.
+- Named human scholarly review remains required for religious content.
+- Guardian and educator features require approved privacy, consent and permissions.
 
 ## Next action
-Complete Prompt 3: data model, structured content schema, roles/permissions, source-reference relations, versioning and technical decision records. Do not scaffold or claim application features before this design is reviewed.
+Complete Prompt 3: data model, structured content schema, roles and permissions, source-reference relations, versioning and technical decision records.
