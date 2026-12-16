@@ -36,3 +36,11 @@ Use these prompts in order. They are designed for a capable AI writing/research 
 10. `10-publication-package.md` — prepare output files after approval.
 
 **Operating rule:** never request all books in one generation. Work by course ID, chapter and review gate. The agent must state uncertainty and ask for human review when source verification or scholarly judgement is required.
+
+
+## Prompt 4 — Age-Based Islamic Learning Pathways
+
+- [Original Prompt 4](PROMPT-04-AGE-BASED-ISLAMIC-LEARNING-PATHWAYS.md) — the exact five-pathway instruction supplied for the age-based Islamic learning design.
+- [Prompt 4 response, version 1.0](../curriculum/pathways/AGE_BASED_ISLAMIC_LEARNING_PATHWAYS_v1.0.md) — the complete original response, including the five pathways, recommended books, sequencing, learning outcomes, teaching methods, assessment, safeguarding and platform architecture.
+- [Prompt 4 image source register](../assets/prompt-04/IMAGE_SOURCES.md) — records the four image references embedded in the original response and their exact source URLs.
+- [Shorter age-pathways prompt](04-age-based-pathways.md) — retained separately from the detailed original Prompt 4 above.
