@@ -37,13 +37,23 @@ These are online locators only. The exact Arabic text, context, numbering, selec
 
 These are online locators only. Printed Mushaf, Kanz-ul-Iman and Hadith edition collation remains open.
 
+## Primary locators for Chapter 3
+
+1. **Qur'an 6:102** — identifies Allah as the Lord, states that there is no deity except Him, that He is the Creator of everything, and commands worship of Him. Online locator: [Qur'an 6:102](https://quran.com/6/102). It directly supports the chapter's short statement that Allah is Creator and Lord and worship belongs to Him.
+2. **Qur'an 112:1–4 (Surah al-Ikhlas)** — states Allah's oneness, that all depend upon Him, that He neither begets nor is begotten, and that none is comparable to Him. Online locator: [Surah al-Ikhlas](https://quran.com/al-ikhlas). It is the central concise source for the child's introductory understanding of Allah's uniqueness.
+3. **Qur'an 42:11** — includes the words “لَيْسَ كَمِثْلِهِ شَيْءٌ” (nothing is like Him). Online locator: [Qur'an 42:11](https://quran.com/42/11). It supports the caution against imagining Allah in the form of any created thing.
+
+**Editorial decision:** Chapter 3 uses Qur'anic evidence only; no Hadith is necessary for this introductory lesson. It briefly recalls the first article of Iman without repeating Chapter 1's full list or Chapter 2's Shahadah lesson. It cross-references YE-01 for the detailed study of creation, gratitude and Allah's Names/Attributes, and avoids advanced Kalam debate. Urdu explanations are explicitly labelled **آسان وضاحتی مفہوم** and are not Kanz-ul-Iman quotations.
+
+These are online locators only. Exact Arabic text, selected Mushaf, printed Kanz-ul-Iman edition and qualified theological review remain open.
+
 ## Planned source families by chapter
 
 | Chapter | Expected primary source families | Verification caution |
 |---:|---|---|
 | 01 | Qur'an 2:285; Sahih Muslim 8a; Sahih al-Bukhari 8 | Distinguish the Hadith's descriptions of Islam, Iman and Ihsan. |
 | 02 | Qur'an 3:18 and 48:29; Sahih Muslim 16c | Keep the first and second testimony distinct; label the child Urdu meaning as paraphrase; do not use Bukhari 25 without its wider legal/historical context. |
-| 03 | Qur'anic passages on Allah's oneness and mercy; cross-reference YE-01 | Do not repeat detailed Names/Attributes or use anthropomorphic language. |
+| 03 | Qur'an 6:102; Surah al-Ikhlas 112:1–4; Qur'an 42:11; cross-reference YE-01 | Keep the lesson introductory; do not repeat detailed Names/Attributes or use anthropomorphic language. Distinguish Qur'anic text from child-friendly paraphrase. |
 | 04 | Qur'anic passages about angels; authentic Hadith where needed | Say only what reliable sources establish; do not invent appearances or unseen details. |
 | 05 | Qur'an on revealed Books and the Qur'an; relevant Hadith | Avoid unsupported claims about the exact original wording or preservation of earlier scriptures. |
 | 06 | Qur'anic passages about Messengers; selected authenticated Hadith | Refer to YE-02 for stories; avoid retelling biographies. |
