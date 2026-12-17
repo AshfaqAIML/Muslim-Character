@@ -70,7 +70,9 @@ Include where relevant:
 | Chapter 7 answer key | Drafted |
 | Chapter 8 — Belief in the Last Day | First editorial draft completed |
 | Chapter 8 answer key | Drafted |
-| Chapters 9–12 | Not yet drafted |
+| Chapter 9 — Death, Barzakh, Resurrection and Accountability | First editorial draft completed |
+| Chapter 9 answer key | Drafted |
+| Chapters 10–12 | Not yet drafted |
 | Chapter-level source register | To be developed with each chapter |
 | Kanz-ul-Iman and Mushaf edition comparison | Pending |
 | Qualified scholarly review | Pending |

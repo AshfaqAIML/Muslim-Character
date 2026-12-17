@@ -6,13 +6,13 @@
 **Academic level:** Foundation II–Intermediate  
 **Target age:** 11–18 years  
 **Updated:** 17 December 2026  
-**Status:** Chapters 1–8 drafted; remaining chapters and final scholarly checks outstanding.
+**Status:** Chapters 1–9 drafted; remaining chapters and final scholarly checks outstanding.
 
 ## Completed
 
 - The 12-chapter course sequence was transferred from the Master Curriculum Catalogue.
 - A chapter-end reference requirement was established for every A02 chapter.
-- Chapters 1–8 have been drafted in Urdu with answer keys and chapter-end references.
+- Chapters 1–9 have been drafted in Urdu with answer keys and chapter-end references.
 - Chapter 2 was aligned to A01 so it does not repeat the full Knowing Allah textbook.
 - Chapter 3 distinguishes Iblis from the angels in accordance with Qur'an 18:50.
 - Chapter 4 introduces the revealed books named in the Qur'an: Tawrat, Injil, Zabur and the scrolls of Ibrahim and Musa.
@@ -29,15 +29,18 @@
 - Chapter 8 introduces resurrection, gathering, records of deeds, the Scale and justice without duplicating the detailed treatment of death, Barzakh and accountability reserved for Chapter 9.
 - Chapter 8 includes the rights of other people as part of accountability, using Sahih Muslim 2581.
 - Chapter 8 encourages balance between fear, hope, repentance and moral responsibility.
-- Qur'anic Arabic in Chapters 1–8 is distinguished from editorial teaching explanations; those explanations are not labelled as Kanz-ul-Iman.
+- Chapter 9 explains death and the limits of human knowledge concerning the soul, the meaning of Barzakh, the grave questioning and trial, resurrection, gathering and accountability.
+- Chapter 9 uses Qur'an 23:99–100 for Barzakh, Qur'an 39:42 for the taking of souls, Qur'an 39:68 and 22:7 for resurrection, Sahih al-Bukhari 1338 for questioning in the grave, and Sahih Muslim 2867 for the grave's trial and seeking refuge from its punishment.
+- Chapter 9 avoids sensationalism, invented unseen details and judgments about the fate of particular deceased persons.
+- Qur'anic Arabic in Chapters 1–9 is distinguished from editorial teaching explanations; those explanations are not labelled as Kanz-ul-Iman.
 - Selected Qur'anic and Hadith source locations have been identified and linked in the individual chapters.
 
 ## Remaining work
 
 | Workstream | Status | Remaining action |
 |---|---|---|
-| Chapters 1–8 editorial review | First drafts | Copy-edit, source audit and age-level testing |
-| Chapters 9–12 | Pending | Draft in catalogue sequence; each chapter must end with its own references |
+| Chapters 1–9 editorial review | First drafts | Copy-edit, source audit and age-level testing |
+| Chapters 10–12 | Pending | Draft in catalogue sequence; each chapter must end with its own references |
 | Qur'anic Arabic | Initial online comparison | Check against declared printed Mushaf |
 | Urdu translation | Pending | Compare with selected Kanz-ul-Iman edition; record translator and edition |
 | Hadith references | Selected locator checks | Record complete matn, narrator, variant, numbering edition, grading and grading authority |
@@ -59,6 +62,7 @@
 - Do not make categorical judgments about the ultimate fate of specific individuals or communities from a brief reading of a verse.
 - Present Khatm-e-Nubuwwat with clear Qur'anic and authentic Hadith evidence, without insults or self-appointed judgments about individuals.
 - Teach belief in the Last Day with both accountability and hope in Allah's mercy; avoid sensationalism and unsupported descriptions.
-- Keep the detailed stages of death, Barzakh and resurrection for Chapter 9 and the detailed teaching on Paradise and Hell for Chapter 10.
+- Teach death, Barzakh and the grave through established Qur'anic and Hadith evidence only; avoid sensational or invented descriptions of the unseen.
+- Keep the detailed description of Paradise and Hell for Chapter 10.
 
 **A02 is in progress. This file is not a scholarly certificate or a declaration that the course is complete.**
