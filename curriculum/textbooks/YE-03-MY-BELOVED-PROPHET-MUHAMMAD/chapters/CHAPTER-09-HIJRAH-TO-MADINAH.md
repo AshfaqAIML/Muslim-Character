@@ -227,7 +227,6 @@
 - [Sahih al-Bukhari 3905 — The migration to Madinah](https://sunnah.com/bukhari:3905)
 - [Sahih al-Bukhari 3653 — Abu Bakr and the cave](https://sunnah.com/bukhari:3653)
 - [Sahih al-Bukhari 428 — Arrival in Madinah and the mosque](https://sunnah.com/bukhari:428)
-- [Sahih al-Bukhari 3906 — Report of Suraqah during the Hijrah](https://sunnah.com/bukhari:3906)
 - [Ibn Hisham — Migration to Madinah](https://seerahofprophetmuhammad.com/chapters/hijrah-to-madinah/)
 
 **اہم نوٹ:** اس باب میں صحیح البخاری کی روایات کو بنیادی حدیثی مآخذ کے طور پر استعمال کیا گیا ہے؛ سیرت کی دیگر تفصیلات کو بلا حوالہ حدیثِ صحیح نہیں کہا گیا۔ عربی متن، حدیث نمبروں، منتخب مطبوعہ ایڈیشن اور اردو ترجمے کی آخری جانچ اور اہلِ علم کی نظرِ ثانی باقی ہے۔
