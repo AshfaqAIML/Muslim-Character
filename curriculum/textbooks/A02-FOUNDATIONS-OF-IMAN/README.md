@@ -94,6 +94,10 @@ Include where relevant:
 
 **Course status:** All twelve chapters, twelve chapter answer keys, the cumulative assessment and the structural audit are drafted. Online locator batches 01–03 cover all twelve chapters. Printed Mushaf and Kanz-ul-Iman comparison, printed Hadith-edition checks, qualified scholarly review, age-level review and publication approval remain pending.
 
+## Pending work
+
+See the central [PENDING-WORK.md](../../../PENDING-WORK.md) for A02's outstanding printed-source, translation-collation, Hadith review and publication tasks. The current workstream has moved to A01 / YE-01 while these A02 dependencies remain recorded.
+
 ## Governing project documents
 
 - docs/MASTER_PROJECT_CHARTER_v1.0.md
