@@ -8,7 +8,7 @@
 
 ## موجودہ حیثیت
 
-YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب کا working outline، ماخذی/نصابی جائزہ، باب اوّل تا دہم کے اداریاتی مسودے اور دس کی الگ جوابی کلیدیں تیار کی گئی ہیں۔
+YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب کا working outline، ماخذی/نصابی جائزہ، باب اوّل تا یازدہم کے اداریاتی مسودے اور گیارہ کی الگ جوابی کلیدیں تیار کی گئی ہیں۔
 
 یہ ابتدائی مسودات ہیں۔ کتاب کو مکمل، مطبوعہ مصادر سے تصدیق شدہ، علماء سے منظور شدہ یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -37,6 +37,8 @@ YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب 
 - [باب نہم کی جوابی کلید](./chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
 - [باب دہم](./chapters/CHAPTER-10-LIFE-IN-MADINAH-AND-ISLAMIC-SOCIETY.md)
 - [باب دہم کی جوابی کلید](./chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [باب یازدہم](./chapters/CHAPTER-11-SHAMAIL-MERCY-WORSHIP-AND-CHARACTER.md)
+- [باب یازدہم کی جوابی کلید](./chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
 
 ## تحریری اصول
 
