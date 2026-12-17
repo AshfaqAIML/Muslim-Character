@@ -15,7 +15,7 @@
 | Book specification and proposed contents | INITIAL DRAFT | BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md |
 | Scope and source plan | INITIAL REVIEW | reviews/YE-03-SCOPE-AND-SOURCE-REVIEW_v1.0.md |
 | Whole-book structural/editorial audit | INITIAL STRUCTURAL AUDIT COMPLETE | reviews/YE-03-WHOLE-BOOK-EDITORIAL-AUDIT_v1.0.md (core lesson components checked; no identical long paragraphs found; line-by-line Urdu proofread and semantic review remain open) |
-| Master Seerah/Hadith source register | WORKING LOCATOR INVENTORY — 77 LINKS | reviews/YE-03-MASTER-SOURCE-REGISTER_v1.0.md (all twelve chapters and 77 online locators consolidated; Chapter 2 Hadith locator corrected to Sahih Muslim 1162e; printed-source collation and qualified report assessment remain open) |
+| Master Seerah/Hadith source register | WORKING LOCATOR INVENTORY — 78 LINKS | reviews/YE-03-MASTER-SOURCE-REGISTER_v1.0.md (all twelve chapters and 78 online locators consolidated; Chapter 2 Hadith locator corrected to Sahih Muslim 1162e; printed-source collation and qualified report assessment remain open) |
 | Claim-level printed-source collation tracker | READY — EDITIONS NOT SELECTED | reviews/YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md (chapter-level claims/source groups, edition metadata, Arabic/Urdu comparison, context, variant, reviewer and decision fields prepared) |
 | Printed edition selection proposal | CANDIDATE SHORTLIST PREPARED — COPY EVIDENCE PENDING | reviews/YE-03-PRINTED-EDITION-SELECTION-PROPOSAL_v1.0.md (publisher/catalogue metadata for candidate editions; no physical copy has been identified or selected) |
 | Online Hadith locator audit | FIRST PASS COMPLETE — 33 DISTINCT LOCATORS | reviews/YE-03-ONLINE-HADITH-LOCATOR-AUDIT_v1.0.md (Hadith collection/page matches checked online; selected printed-edition collation and qualified review remain open) |
@@ -48,7 +48,7 @@
 | Chapter 12 answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md |
 | Qur'an printed-source collation | BLOCKED | Selected Mushaf edition not locked |
 | Kanz-ul-Iman translation collation | BLOCKED | Selected edition not identified |
-| Hadith and historical report register | IN PROGRESS — 77 LOCATORS COMPILED | reviews/YE-03-MASTER-SOURCE-REGISTER_v1.0.md; all chapters have direct locator lists. Individual narration/variant assessment, printed edition/page collation and scholarly review remain open |
+| Hadith and historical report register | IN PROGRESS — 78 LOCATORS COMPILED | reviews/YE-03-MASTER-SOURCE-REGISTER_v1.0.md; all chapters have direct locator lists. Individual narration/variant assessment, printed edition/page collation and scholarly review remain open |
 | Qualified Seerah/Hadith review | REVIEW REQUIRED | No review has yet been provided |
 | Child pedagogy and safeguarding review | OPEN | Required after a complete first draft |
 | Illustrations and asset register | COMPLETE — ALL 12 CHAPTERS | Original SVG teaching diagrams and chapter visual sections are present for all twelve chapters. External photo/map references, creators and licences are listed in assets/README.md. The latest image-aware reader sync passed CI with 21 image blocks. Final editorial art review remains open. |
