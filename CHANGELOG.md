@@ -1,3 +1,9 @@
+## Unreleased — A02 consolidated Qur'anic and Hadith reference register
+- Added a chapter-wise master index covering all 12 A02 chapters.
+- Indexed 105 Qur'anic and 30 Hadith reference entries as they appear across chapter reference lists; repeated references remain visible and are not misreported as unique sources.
+- Linked the consolidated register from the A02 README and updated the completion record.
+- Clarified that online locator/topic checks do not replace printed Mushaf, Kanz-ul-Iman or Hadith-edition collation, nor qualified scholarly review.
+
 ## Unreleased — A02 printed-source edition lock register
 - Added an edition-lock and printed-collation register specifying the exact metadata and evidence required for the Mushaf, Kanz-ul-Iman, printed Hadith editions and classical references.
 - Checked the current Library content search and PDF inventory. The source framework text is present, but no identifiable selected printed Mushaf or Kanz-ul-Iman edition PDF was found.
