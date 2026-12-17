@@ -104,16 +104,16 @@ This document records work that remains open. A task is not complete merely beca
 **Placement:** Year One · Term Three  
 **Subject focus:** Introductory Seerah and Shama'il  
 **Folder:** `curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/`  
-**Current position:** Initial book specification and twelve-chapter working outline drafted; Chapters 1–3 and their separate answer keys are first editorial drafts. Chapters 4–12 have not been drafted.
+**Current position:** Initial book specification and twelve-chapter working outline drafted; Chapters 1–4 and their separate answer keys are first editorial drafts. Chapters 5–12 have not been drafted.
 
-**Next content task:** Draft YE-03 Chapter 4 — حضرت خدیجہ رضی اللہ عنہا کے ساتھ زندگی — with its separate answer key.
+**Next content task:** Draft YE-03 Chapter 5 — غارِ حرا اور پہلی وحی — with its separate answer key.
 
 ### YE-03 pending work
 
 | ID | Pending task | Status | Completion evidence |
 |---|---|---|---|
 | YE03-01 | Resolve the parent-course crosswalk. The pathway identifies YE-03; Master Curriculum Catalogue places Seerah at A07, while the separate Book Catalogue lists it as A05. | REVIEW REQUIRED | Recorded curriculum-owner decision and reconciled catalogue documents. |
-| YE03-02 | Complete the twelve-chapter child-level Urdu manuscript, one chapter at a time, with a separate answer key for each chapter. | IN PROGRESS | Current index, all twelve manuscripts and twelve aligned answer keys. Chapters 1–3 are first editorial drafts; Chapters 4–12 remain to be drafted. |
+| YE03-02 | Complete the twelve-chapter child-level Urdu manuscript, one chapter at a time, with a separate answer key for each chapter. | IN PROGRESS | Current index, all twelve manuscripts and twelve aligned answer keys. Chapters 1–4 are first editorial drafts; Chapters 5–12 remain to be drafted. |
 | YE03-03 | Build a complete Seerah/Hadith source register. Evaluate each historical report individually; do not treat every chronicle entry as an authenticated Hadith. | OPEN | Register with original source, chain/report details where available, edition, page, variants, review note and named reviewer. |
 | YE03-04 | Lock the selected Qur'an, Kanz-ul-Iman, Sahih al-Bukhari, Sahih Muslim and Shama'il al-Tirmidhi editions. | BLOCKED | Edition metadata and copies/scans sufficient for exact collation. |
 | YE03-05 | Compare every Qur'anic Arabic quotation and Urdu translation against the selected printed editions. | BLOCKED | Verse-by-verse Mushaf and translation collation record. |
@@ -137,7 +137,7 @@ This document records work that remains open. A task is not complete merely beca
 
 ## Current execution focus
 
-**YE-03 is the active content-production workstream.** Its Young Explorers pathway title and Year One, Term Three placement are established. The parent-course crosswalk remains unresolved (A05/A07 discrepancy). A book specification, source plan, and first editorial drafts of Chapters 1–3 with separate answer keys are committed. Chapters 4–12, printed-source collation, qualified Seerah/Hadith review, child-level review and publication checks remain open.
+**YE-03 is the active content-production workstream.** Its Young Explorers pathway title and Year One, Term Three placement are established. The parent-course crosswalk remains unresolved (A05/A07 discrepancy). A book specification, source plan, and first editorial drafts of Chapters 1–4 with separate answer keys are committed. Chapters 5–12, printed-source collation, qualified Seerah/Hadith review, child-level review and publication checks remain open.
 
 **YE-01 remains open:** the first twelve-chapter draft set and answer keys exist, but whole-book copy-edit, source collation, educational review and qualified scholarly review remain pending.
 
@@ -148,6 +148,7 @@ This document records work that remains open. A task is not complete merely beca
 | Date | Update |
 |---|---|
 | 17 December 2026 | Website placeholder catalogue seeded from the approved planning documents: 35 core-textbook placeholders, 58 pathway editions and 505 planned chapter rows (approved outlines only; no invented content). Added catalogue reconciliation items CAT-01 to CAT-03. |
+| 17 December 2026 | YE-03 Chapter 4 — حضرت خدیجہ رضی اللہ عنہا کے ساتھ زندگی — and its separate answer key committed. Added locators for Ibn Hisham, Sahih al-Bukhari 3 and 3818, and Qur'an 30:21; printed-source collation and qualified review remain open. |
 | 17 December 2026 | YE-03 Chapter 3 — جوانی: سچائی، امانت اور حسنِ معاملہ — and its separate answer key committed. Added provisional locators for Sahih al-Bukhari 2262, 3 and 2079 and Qur'an 9:119; printed-edition collation and qualified review remain open. |
 | 17 December 2026 | YE-03 Chapter 2 — ولادتِ مبارک اور بچپن — and its separate answer key committed. Added provisional locators for Sirat Ibn Hisham, Sahih Muslim 1162b and Qur'an 93:6; exact printed-edition collation and qualified review remain open.
 | 17 December 2026 | YE-03 opened as the active Young Explorers content workstream. Confirmed its pathway title and Year One, Term Three placement; recorded the A05/A07 parent-course code discrepancy; committed the initial specification, source plan, Chapter 1 draft and separate answer key.
