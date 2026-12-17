@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">فرشتوں پر ایمان — بنیادی تعلیمی خاکہ</title>
+  <desc id="desc">الفاظ اور سادہ علامتوں پر مشتمل غیر تصویری خاکہ، جس میں فرشتوں کے بارے میں قرآنی اور حدیثی بنیادی معلومات درج ہیں۔ کوئی فرشتہ یا غیبی ہستی نہیں دکھائی گئی۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f7fb}.panel{fill:#fff;stroke:#d6deea;stroke-width:2}.accent{fill:#183b56}.title{font:700 42px sans-serif;fill:#fff}.sub{font:400 22px sans-serif;fill:#e8f1f8}.head{font:700 28px sans-serif;fill:#183b56}.body{font:400 24px sans-serif;fill:#263747}.small{font:400 18px sans-serif;fill:#536477}.num{font:700 26px sans-serif;fill:#fff}.circle{fill:#2f6d77}.foot{font:400 17px sans-serif;fill:#536477}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="900"/>
+  <rect class="accent" x="0" y="0" width="1200" height="170"/>
+  <text class="title" x="600" y="78" text-anchor="middle" direction="rtl">فرشتوں پر ایمان</text>
+  <text class="sub" x="600" y="125" text-anchor="middle" direction="rtl">ایمان کے چھ بنیادی عقائد میں دوسرا عقیدہ</text>
+
+  <rect class="panel" x="70" y="215" width="500" height="180" rx="22"/>
+  <circle class="circle" cx="125" cy="275" r="30"/><text class="num" x="125" y="284" text-anchor="middle">1</text>
+  <text class="head" x="520" y="278" text-anchor="end" direction="rtl">اللہ تعالیٰ کی مخلوق</text>
+  <text class="body" x="520" y="330" text-anchor="end" direction="rtl">فرشتے اللہ تعالیٰ کی مخلوق ہیں۔</text>
+  <text class="small" x="520" y="365" text-anchor="end">صحیح مسلم 2996</text>
+
+  <rect class="panel" x="630" y="215" width="500" height="180" rx="22"/>
+  <circle class="circle" cx="685" cy="275" r="30"/><text class="num" x="685" y="284" text-anchor="middle">2</text>
+  <text class="head" x="1080" y="278" text-anchor="end" direction="rtl">نور سے پیدا کیے گئے</text>
+  <text class="body" x="1080" y="330" text-anchor="end" direction="rtl">حدیث میں ان کی تخلیق نور سے بتائی گئی۔</text>
+  <text class="small" x="1080" y="365" text-anchor="end">صحیح مسلم 2996</text>
+
+  <rect class="panel" x="70" y="430" width="500" height="180" rx="22"/>
+  <circle class="circle" cx="125" cy="490" r="30"/><text class="num" x="125" y="499" text-anchor="middle">3</text>
+  <text class="head" x="520" y="493" text-anchor="end" direction="rtl">فرمانبرداری اور عبادت</text>
+  <text class="body" x="520" y="545" text-anchor="end" direction="rtl">اللہ تعالیٰ کے حکم کی تعمیل کرتے ہیں۔</text>
+  <text class="small" x="520" y="580" text-anchor="end">التحریم 66:6 · الانبیاء 21:19–20</text>
+
+  <rect class="panel" x="630" y="430" width="500" height="180" rx="22"/>
+  <circle class="circle" cx="685" cy="490" r="30"/><text class="num" x="685" y="499" text-anchor="middle">4</text>
+  <text class="head" x="1080" y="493" text-anchor="end" direction="rtl">حضرت جبرائیل علیہ السلام</text>
+  <text class="body" x="1080" y="545" text-anchor="end" direction="rtl">اللہ تعالیٰ کے حکم سے وحی پہنچاتے تھے۔</text>
+  <text class="small" x="1080" y="580" text-anchor="end">البقرۃ 2:97</text>
+
+  <rect class="panel" x="70" y="645" width="1060" height="145" rx="22"/>
+  <circle class="circle" cx="125" cy="705" r="30"/><text class="num" x="125" y="714" text-anchor="middle">5</text>
+  <text class="head" x="1080" y="705" text-anchor="end" direction="rtl">اعمال لکھنے والے نگہبان</text>
+  <text class="body" x="1080" y="750" text-anchor="end" direction="rtl">قرآن مجید میں ہمارے اعمال لکھنے والے نگہبانوں کا ذکر ہے۔</text>
+  <text class="small" x="1080" y="778" text-anchor="end">الانفطار 82:10–12</text>
+
+  <text class="foot" x="600" y="845" text-anchor="middle" direction="rtl">غیبی مخلوقات کی تصویریں یا غیر ثابت تفصیلات نہیں — صرف معتبر ماخذ سے ثابت باتیں</text>
+</svg>
