@@ -55,8 +55,8 @@ These are online locators only. Exact Arabic text, selected Mushaf, printed Kanz
 | 02 | Qur'an 3:18 and 48:29; Sahih Muslim 16c | Keep the first and second testimony distinct; label the child Urdu meaning as paraphrase; do not use Bukhari 25 without its wider legal/historical context. |
 | 03 | Qur'an 6:102; Surah al-Ikhlas 112:1–4; Qur'an 42:11; cross-reference YE-01 | Keep the lesson introductory; do not repeat detailed Names/Attributes or use anthropomorphic language. Distinguish Qur'anic text from child-friendly paraphrase. |
 | 04 | Qur'an 66:6; 21:19–20; 2:97–98; 82:10–12; Sahih Muslim 2996 | Distinguish what a verse explicitly states from later explanatory details. Do not infer Mika'il's specific duties from 2:98 alone. Avoid depictions and invented descriptions. |
-| 04 | Qur'anic passages about angels; authentic Hadith where needed | Say only what reliable sources establish; do not invent appearances or unseen details. |
-| 05 | Qur'an on revealed Books and the Qur'an; relevant Hadith | Avoid unsupported claims about the exact original wording or preservation of earlier scriptures. |
+
+| 05 | Qur'an 2:285; 3:3; 5:44, 5:46, 5:48; 17:55; 87:18–19; Sahih Muslim 8a | Distinguish the original revelations from present-day texts; do not speculate about the exact contents of earlier books; use 5:48 carefully for the Qur'an's role as criterion/guardian. |
 | 06 | Qur'anic passages about Messengers; selected authenticated Hadith | Refer to YE-02 for stories; avoid retelling biographies. |
 | 07 | Qur'an 33:40 and related reliable sources | Explain finality with clarity and respect; no polemics. |
 | 08 | Qur'an on resurrection and accountability; authentic Hadith | Use gentle language and balanced hope/accountability. |
@@ -77,6 +77,21 @@ These are online locators only. Exact Arabic text, selected Mushaf, printed Kanz
 **Editorial decision:** This chapter states only what the locators directly support. It does not supply physical descriptions of angels, invent their number, or treat popular stories as evidence. It names Jibril's role in conveying revelation from Qur'an 2:97. Mika'il is named from Qur'an 2:98 without attributing a specific task on the basis of that verse. The Urdu explanations are marked as child-friendly explanatory meanings, not Kanz-ul-Iman quotations. Printed-source comparison and qualified scholarly review remain open.
 
 These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Sahih Muslim editions, translation wording and relevant scholarly explanation must be checked before approval.
+
+## Primary locators for Chapter 5
+
+1. **Qur'an 2:285** — names belief in Allah, angels, Books and Messengers among the believers' articles of faith. Online locator: [Qur'an 2:285](https://quran.com/2/285).
+2. **Qur'an 3:3** — states that Allah revealed the Book to Muhammad ﷺ in truth, confirming what came before it, and revealed the Torah and Gospel. Online locator: [Qur'an 3:3](https://quran.com/3/3).
+3. **Qur'an 5:44** — states that Allah revealed the Torah containing guidance and light. Online locator: [Qur'an 5:44](https://quran.com/5/44).
+4. **Qur'an 17:55** — states that Allah gave Dawud the Zabur. Online locator: [Qur'an 17:55](https://quran.com/17/55).
+5. **Qur'an 5:46** — states that Allah gave Isa ibn Maryam the Injil, in which was guidance and light. Online locator: [Qur'an 5:46](https://quran.com/5/46).
+6. **Qur'an 5:48** — describes the Qur'an as confirming earlier Scripture and as a criterion/guardian over it. Online locator: [Qur'an 5:48](https://quran.com/5/48).
+7. **Qur'an 87:18–19** — refers to the earlier suhuf and names the suhuf of Ibrahim and Musa. Online locator: [Qur'an 87:18–19](https://quran.com/87/18-19).
+8. **Sahih Muslim 8a (Hadith of Jibril)** — includes belief in Allah's Books in the definition of Iman. Online locator: [Sahih Muslim 8a](https://sunnah.com/muslim:8a).
+
+**Editorial decision:** The lesson names Tawrat, Zabur, Injil and the Qur'an using the relevant Qur'anic locators, and mentions the suhuf of Ibrahim and Musa from Qur'an 87:18–19. It explains that Muslims believe in the original revelations from Allah and follow the Qur'an as the final revelation and criterion. It does not make unsupported claims that any present-day edition of another religion's scriptures is identical to the original revelation, and it does not attempt a comparative textual history. The Urdu explanations are labelled as child-friendly explanatory meanings, not Kanz-ul-Iman quotations. The finality link to the Prophet ﷺ is to be developed in Chapter 7. Printed-source collation and qualified scholarly review remain open.
+
+These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Sahih Muslim editions, translation wording and any detailed exegetical explanation must be checked before approval.
 
 ## Translation and editorial policy
 
