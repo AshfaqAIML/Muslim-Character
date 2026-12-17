@@ -2,7 +2,7 @@
 
 **Book:** *Discovering Islam: My First Islamic Beliefs*  
 **Pathway:** Young Explorers · Ages 7–10  
-**Status:** 4 / 12 first editorial drafts
+**Status:** 5 / 12 first editorial drafts
 
 | Chapter | Title | Manuscript | Answer key | Status |
 |---:|---|---|---|---|
@@ -10,7 +10,7 @@
 | 02 | کلمۂ شہادت: مسلمان ہونے کی گواہی | [Chapter 2](./CHAPTER-02-SHAHADAH-WITNESS-OF-ISLAM.md) | [Answer key](./answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial draft |
 | 03 | اللہ تعالیٰ پر ایمان | [Chapter 3](./CHAPTER-03-BELIEF-IN-ALLAH.md) | [Answer key](./answer-keys/CHAPTER-03-ANSWER-KEY.md) | First editorial draft |
 | 04 | فرشتوں پر ایمان | [Chapter 4](./CHAPTER-04-BELIEF-IN-ANGELS.md) | [Answer key](./answer-keys/CHAPTER-04-ANSWER-KEY.md) | First editorial draft |
-| 05 | آسمانی کتابوں پر ایمان | Planned | Planned | Not started |
+| 05 | آسمانی کتابوں پر ایمان | [Chapter 5](./CHAPTER-05-REVEALED-BOOKS.md) | [Answer key](./answer-keys/CHAPTER-05-ANSWER-KEY.md) | First editorial draft |
 | 06 | انبیاء اور رسولوں پر ایمان | Planned | Planned | Not started |
 | 07 | حضرت محمد ﷺ اللہ تعالیٰ کے آخری نبی ہیں | Planned | Planned | Not started |
 | 08 | آخرت اور قیامت پر ایمان | Planned | Planned | Not started |
