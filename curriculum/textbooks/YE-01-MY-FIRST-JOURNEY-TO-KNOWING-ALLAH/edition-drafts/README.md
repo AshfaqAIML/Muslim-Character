@@ -6,6 +6,10 @@
 **Primary language:** Urdu  
 **Status:** Editorial draft assembly; not final or scholar-approved.
 
+## Pending work
+
+See the repository-level [PENDING-WORK.md](../../../../PENDING-WORK.md), under **A01 — Knowing Allah**, for the complete task list and current work sequence.
+
 ## Edited chapter drafts
 
 | Chapter | Title | Draft | Answer key | Status |
