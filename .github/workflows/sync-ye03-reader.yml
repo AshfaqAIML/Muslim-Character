@@ -71,13 +71,15 @@ jobs:
         working-directory: website
         run: npm run lint
 
-      - name: Type-check
-        working-directory: website
-        run: npx tsc --noEmit
-
       - name: Build, migrate and seed the test database
         working-directory: website
         run: npm run build
+
+      # Next.js generates global route helper types (including LayoutProps)
+      # during the build; run tsc after those types exist.
+      - name: Type-check
+        working-directory: website
+        run: npx tsc --noEmit
 
       - name: Start the production reader
         working-directory: website
