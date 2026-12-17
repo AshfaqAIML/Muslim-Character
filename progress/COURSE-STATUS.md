@@ -27,7 +27,7 @@
 
 <text> </text>
 
-**Important:** The 31 drafted manuscripts represent first-draft work across three different books. They do not mean 31 chapters have passed scholarly review or that any of the three books is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
+**Important:** The 32 drafted manuscripts represent first-draft work across three different books. They do not mean 32 chapters have passed scholarly review or that any of the three books is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
 
 ---
 
@@ -256,9 +256,9 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 ## 7. Current production focus and next actions
 
-**Active content-production focus:** YE-03 — *My Beloved Prophet Muhammad ﷺ*, Chapter 7, after the current six-chapter first draft set. Its working parent-course mapping is A07, following the Master Curriculum Catalogue v1.0.
+**Active content-production focus:** YE-03 — *My Beloved Prophet Muhammad ﷺ*, Chapter 9, after the current eight-chapter first draft set. Its working parent-course mapping is A07, following the Master Curriculum Catalogue v1.0.
 
-1. Draft YE-03 Chapter 7 with its own separate answer key; then update the YE-03 chapter index, completion status and this dashboard.
+1. Re-run the YE-03 reader sync for Chapters 7–8; then draft Chapter 9 with its own separate answer key and update the chapter index, completion status and this dashboard.
 2. Draft YE-03 Chapters 8–12 sequentially, each with its own answer key and source notes.
 3. Keep YE-01's full proofread, alignment, source and educational-review tasks visible; do not count recovered source fragments as extra final-edition chapters.
 4. Keep A02's printed-edition collation and qualified Hanafi-Maturidi review open until documentary evidence is recorded.
