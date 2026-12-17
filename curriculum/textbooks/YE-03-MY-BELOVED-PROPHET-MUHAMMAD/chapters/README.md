@@ -13,4 +13,4 @@
 | نہم | ہجرتِ مدینہ | [باب نہم](./CHAPTER-09-HIJRAH-TO-MADINAH.md) | [جوابی کلید](./answer-keys/CHAPTER-09-ANSWER-KEY.md) | First editorial draft |
 | دہم | مدینہ میں زندگی اور اسلامی معاشرہ | [باب دہم](./CHAPTER-10-LIFE-IN-MADINAH-AND-ISLAMIC-SOCIETY.md) | [جوابی کلید](./answer-keys/CHAPTER-10-ANSWER-KEY.md) | First editorial draft |
 | یازدہم | شمائلِ نبوی ﷺ: رحمت، عبادت اور بہترین اخلاق | [باب یازدہم](./CHAPTER-11-SHAMAIL-MERCY-WORSHIP-AND-CHARACTER.md) | [جوابی کلید](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | First editorial draft |
-| دوازدہم | فتح مکہ، حجۃ الوداع اور آپ ﷺ کی میراث | — | — | Not started |
+| دوازدہم | فتح مکہ، حجۃ الوداع اور آپ ﷺ کی میراث | [باب دوازدہم](./CHAPTER-12-FATH-MAKKAH-FAREWELL-HAJJ-AND-LEGACY.md) | [جوابی کلید](./answer-keys/CHAPTER-12-ANSWER-KEY.md) | First editorial draft |
