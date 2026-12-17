@@ -104,16 +104,16 @@ This document records work that remains open. A task is not complete merely beca
 **Placement:** Year One · Term Three  
 **Subject focus:** Introductory Seerah and Shama'il  
 **Folder:** `curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/`  
-**Current position:** Initial book specification and twelve-chapter working outline drafted; Chapters 1–7 and their separate answer keys are first editorial drafts. Chapters 1–6 are in the digital library as clearly-labelled editorial drafts. Chapter 7 is committed but still requires reader sync; chapters 8–12 remain planned outline rows.
+**Current position:** Initial book specification and twelve-chapter working outline drafted; Chapters 1–8 and their separate answer keys are first editorial drafts. Chapters 1–6 are in the digital library as clearly-labelled editorial drafts. Chapters 7–8 are committed but still require reader sync; chapters 9–12 remain planned outline rows.
 
-**Next content task:** Draft YE-03 Chapter 8 — اسراء و معراج اور مدینہ کی طرف دعوت — with its separate answer key.
+**Next content task:** Draft YE-03 Chapter 9 — ہجرتِ مدینہ — with its separate answer key.
 
 ### YE-03 pending work
 
 | ID | Pending task | Status | Completion evidence |
 |---|---|---|---|
 | YE03-01 | Resolve the parent-course crosswalk. The pathway identifies YE-03; Master Curriculum Catalogue places Seerah at A07, while the separate Book Catalogue lists it as A05. | REVIEW REQUIRED | Recorded curriculum-owner decision and reconciled catalogue documents. |
-| YE03-02 | Complete the twelve-chapter child-level Urdu manuscript, one chapter at a time, with a separate answer key for each chapter. | IN PROGRESS | Current index, all twelve manuscripts and twelve aligned answer keys. Chapters 1–7 are first editorial drafts; Chapters 8–12 remain to be drafted. |
+| YE03-02 | Complete the twelve-chapter child-level Urdu manuscript, one chapter at a time, with a separate answer key for each chapter. | IN PROGRESS | Current index, all twelve manuscripts and twelve aligned answer keys. Chapters 1–8 are first editorial drafts; Chapters 9–12 remain to be drafted. |
 | YE03-03 | Build a complete Seerah/Hadith source register. Evaluate each historical report individually; do not treat every chronicle entry as an authenticated Hadith. | OPEN | Register with original source, chain/report details where available, edition, page, variants, review note and named reviewer. |
 | YE03-04 | Lock the selected Qur'an, Kanz-ul-Iman, Sahih al-Bukhari, Sahih Muslim and Shama'il al-Tirmidhi editions. | BLOCKED | Edition metadata and copies/scans sufficient for exact collation. |
 | YE03-05 | Compare every Qur'anic Arabic quotation and Urdu translation against the selected printed editions. | BLOCKED | Verse-by-verse Mushaf and translation collation record. |
@@ -133,11 +133,11 @@ This document records work that remains open. A task is not complete merely beca
 |---|---|---|---|
 | CAT-01 | **Reconcile the core-volume count.** `books/README.md` section 2 states "Core-volume total: 50", but the volume column of its own 36-course table sums to 57. The website intentionally states no total; it shows one course-level placeholder per course and the named volume plans without arithmetic. The curriculum owner should confirm which figure (or which per-course counts) are authoritative and correct the catalogue. | OPEN | The books catalogue states a volume total consistent with its own per-course table, and the website placeholder copy is re-synced. |
 | CAT-02 | **Formally retire or reconcile the legacy `curriculum/catalogue/book-catalogue.md`** (40-title proposal with conflicting IDs — e.g. Seerah as A05 — superseded by the 36-course Master Curriculum Catalogue). The website uses the documented working crosswalk (YE-03 → A07) until this is decided. | OPEN | Owner decision recorded in the books catalogue; the crosswalk note is updated accordingly. |
-| CAT-03 | **YE-03 manuscript sync into the reader.** Chapters 1–6 and their answer keys exist as first editorial drafts. | COMPLETE | YE-03 is IN_PROGRESS in the library: chapters 1–6 seeded as DRAFT content blocks (verbatim, honest editorial-draft banner) and chapters 7–12 as PLANNED outline rows from the approved TOC; `website/scripts/extract-ye03-book-seed.py` → `website/prisma/seed-data/ye03-book.ts`; verified by `verify-planned-catalogue.ts`, `verify-phase7.ts` and `verify-planned-live.py`. |
+| CAT-03 | **YE-03 manuscript sync into the reader.** Chapters 1–8 and their answer keys exist as first editorial drafts; Chapters 7–8 still need reader sync. | COMPLETE | YE-03 is IN_PROGRESS in the library: chapters 1–6 seeded as DRAFT content blocks (verbatim, honest editorial-draft banner) and chapters 7–12 as PLANNED outline rows from the approved TOC; `website/scripts/extract-ye03-book-seed.py` → `website/prisma/seed-data/ye03-book.ts`; verified by `verify-planned-catalogue.ts`, `verify-phase7.ts` and `verify-planned-live.py`. |
 
 ## Current execution focus
 
-**YE-03 is the active content-production workstream.** Its Young Explorers pathway title and Year One, Term Three placement are established. The parent-course crosswalk remains unresolved (A05/A07 discrepancy). A book specification, source plan, and first editorial drafts of Chapters 1–7 with separate answer keys are committed. Chapters 8–12, printed-source collation, qualified Seerah/Hadith review, child-level review and publication checks remain open.
+**YE-03 is the active content-production workstream.** Its Young Explorers pathway title and Year One, Term Three placement are established. The parent-course crosswalk remains unresolved (A05/A07 discrepancy). A book specification, source plan, and first editorial drafts of Chapters 1–8 with separate answer keys are committed. Chapters 9–12, printed-source collation, qualified Seerah/Hadith review, child-level review and publication checks remain open.
 
 **YE-01 remains open:** the first twelve-chapter draft set and answer keys exist, but whole-book copy-edit, source collation, educational review and qualified scholarly review remain pending.
 
@@ -149,6 +149,7 @@ This document records work that remains open. A task is not complete merely beca
 |---|---|
 | 17 December 2026 | CAT-03 complete: YE-03 entered the digital library as an IN_PROGRESS public draft — chapters 1–6 seeded verbatim as DRAFT content blocks with the honest editorial-draft banner, chapters 7–12 carried as PLANNED outline rows from the approved twelve-chapter TOC; the planned-books placeholder retired (92 planned placeholders remain; catalogue totals unchanged at 95 books / 529 chapters). |
 | 17 December 2026 | Website placeholder catalogue seeded from the approved planning documents: 35 core-textbook placeholders, 58 pathway editions and 505 planned chapter rows (approved outlines only; no invented content). Added catalogue reconciliation items CAT-01 to CAT-03. |
+| 17 December 2026 | YE-03 Chapter 8 — اسراء و معراج اور مدینہ کی طرف دعوت — and its separate answer key committed; digital-reader sync remains pending. |
 | 17 December 2026 | YE-03 Chapter 7 — مکہ میں آزمائشیں اور ہجرتِ حبشہ — and its separate answer key committed; digital-reader sync remains pending. |
 | 17 December 2026 | YE-03 Chapter 6 — دعوتِ اسلام کا آغاز — and its separate answer key committed. Added locators for Sahih al-Bukhari 4770, Qur'an 26:214, 15:94 and 16:125; early-believer order is carefully qualified and printed-source review remains open. |
 | 17 December 2026 | YE-03 Chapter 5 — غارِ حرا اور پہلی وحی — and its separate answer key committed. Added locators for Sahih al-Bukhari 3, Sahih Muslim revelation report 301, Qur'an 96:1–5 and 2:97; exact printed-source collation and qualified review remain open. |
