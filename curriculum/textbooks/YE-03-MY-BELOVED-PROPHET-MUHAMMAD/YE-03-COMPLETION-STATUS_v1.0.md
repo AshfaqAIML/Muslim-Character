@@ -44,7 +44,7 @@
 | Hadith and historical report register | OPEN | Individual narration register not yet populated |
 | Qualified Seerah/Hadith review | REVIEW REQUIRED | No review has yet been provided |
 | Child pedagogy and safeguarding review | OPEN | Required after a complete first draft |
-| Illustrations and asset register | NOT STARTED | No art assets commissioned or approved |
+| Illustrations and asset register | IN PROGRESS | Original SVG diagrams for Chapters 8–12 are stored in assets/; Commons photo/map references and creator/licence credits are listed in assets/README.md; final visual review remains open |
 | Whole-book Urdu copy-edit | NOT STARTED | Requires complete manuscript |
 | Final assessment and publication package | NOT STARTED | After chapter and review gates |
 
