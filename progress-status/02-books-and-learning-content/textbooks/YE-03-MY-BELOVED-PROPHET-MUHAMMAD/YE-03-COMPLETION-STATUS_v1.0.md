@@ -15,6 +15,7 @@
 | Book specification and proposed contents | INITIAL DRAFT | BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md |
 | Scope and source plan | INITIAL REVIEW | reviews/YE-03-SCOPE-AND-SOURCE-REVIEW_v1.0.md |
 | Master Seerah/Hadith source register | WORKING LOCATOR INVENTORY — 77 LINKS | reviews/YE-03-MASTER-SOURCE-REGISTER_v1.0.md (all twelve chapters and 77 online locators consolidated; Chapter 2 Hadith locator corrected to Sahih Muslim 1162e; printed-source collation and qualified report assessment remain open) |
+| Claim-level printed-source collation tracker | READY — EDITIONS NOT SELECTED | reviews/YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md (chapter-level claims/source groups, edition metadata, Arabic/Urdu comparison, context, variant, reviewer and decision fields prepared) |
 | Chapter 1 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-01-ARAB-AND-MAKKAH.md |
 | Chapter 1 answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md |
 | Chapter 2 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-02-BIRTH-AND-CHILDHOOD.md |
