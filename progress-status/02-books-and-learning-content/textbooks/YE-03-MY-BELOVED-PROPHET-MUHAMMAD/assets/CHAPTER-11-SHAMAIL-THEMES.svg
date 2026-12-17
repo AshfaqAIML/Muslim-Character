@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">شمائلِ نبوی ﷺ کے اخلاقی موضوعات</title><desc id="desc">Four symbolic panels for mercy, family care, generosity, worship and neighbourly conduct; no person or Prophet is depicted.</desc>
+<rect width="1200" height="620" rx="28" fill="#f7f4ec"/>
+<text x="600" y="64" text-anchor="middle" font-size="34" font-weight="700" fill="#26384a">اچھے اخلاق کے چند روشن پہلو</text>
+<g transform="translate(75 125)">
+<rect width="490" height="190" rx="22" fill="#fff" stroke="#e3d8c5" stroke-width="3"/>
+<path d="M116 60C82 20 28 75 65 113L116 157L167 113C205 75 151 20 116 60Z" fill="#c86e5a"/>
+<text x="350" y="85" text-anchor="middle" font-size="30" font-weight="700" fill="#26384a">رحمت اور شفقت</text>
+<text x="350" y="128" text-anchor="middle" font-size="19" fill="#68737d">بچوں اور کمزوروں کے ساتھ نرمی</text>
+</g>
+<g transform="translate(635 125)">
+<rect width="490" height="190" rx="22" fill="#fff" stroke="#e3d8c5" stroke-width="3"/>
+<path d="M70 125Q118 45 166 125M70 125H166M118 44V145" fill="none" stroke="#58816a" stroke-width="11" stroke-linecap="round"/>
+<circle cx="118" cy="40" r="20" fill="#d9b76c"/>
+<text x="340" y="85" text-anchor="middle" font-size="30" font-weight="700" fill="#26384a">گھر والوں کا خیال</text>
+<text x="340" y="128" text-anchor="middle" font-size="19" fill="#68737d">مدد، احترام اور تعاون</text>
+</g>
+<g transform="translate(75 355)">
+<rect width="490" height="190" rx="22" fill="#fff" stroke="#e3d8c5" stroke-width="3"/>
+<path d="M57 100H175M82 75L57 100L82 125M150 75L175 100L150 125" fill="none" stroke="#bd9146" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="350" y="85" text-anchor="middle" font-size="30" font-weight="700" fill="#26384a">سخاوت اور مدد</text>
+<text x="350" y="128" text-anchor="middle" font-size="19" fill="#68737d">اپنی استطاعت کے مطابق خیر</text>
+</g>
+<g transform="translate(635 355)">
+<rect width="490" height="190" rx="22" fill="#fff" stroke="#e3d8c5" stroke-width="3"/>
+<path d="M66 130V87L118 42L170 87V130M91 130V98H145V130" fill="none" stroke="#5e7890" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="85" text-anchor="middle" font-size="30" font-weight="700" fill="#26384a">عبادت اور شکر</text>
+<text x="340" y="128" text-anchor="middle" font-size="19" fill="#68737d">نماز، اخلاص اور اللہ کا شکر</text>
+</g>
+<text x="600" y="585" text-anchor="middle" font-size="18" fill="#68737d">علامتی تعلیمی خاکہ — رسول اللہ ﷺ یا کسی نبی کی تصویر شامل نہیں۔</text>
+</svg>

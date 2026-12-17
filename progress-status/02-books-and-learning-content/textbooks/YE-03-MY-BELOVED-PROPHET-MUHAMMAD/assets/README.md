@@ -1,0 +1,35 @@
+# YE-03 Visual Assets and Image Credits
+
+This folder contains original, repository-hosted SVG teaching diagrams created for the YE-03 Seerah textbook. Photo references in the chapter manuscripts are linked to their original Wikimedia Commons files; the photos are not mirrored into this repository. This keeps their original source and licence information traceable.
+
+## Original diagrams stored in this repository
+
+| File | Used with | Purpose |
+|---|---|---|
+| [CHAPTER-08-ISRA-LOCATIONS.svg](./CHAPTER-08-ISRA-LOCATIONS.svg) | Chapter 8 | Symbolic location guide for Masjid al-Haram and Al-Aqsa; not a route map. |
+| [CHAPTER-09-HIJRAH-ROUTE-SCHEMATIC.svg](./CHAPTER-09-HIJRAH-ROUTE-SCHEMATIC.svg) | Chapter 9 | Original, non-scale teaching diagram showing Makkah, Cave of Thawr, Quba and Madinah. |
+| [CHAPTER-10-MADINAH-MOSQUES-REFERENCE.svg](./CHAPTER-10-MADINAH-MOSQUES-REFERENCE.svg) | Chapter 10 | Symbolic architectural icons for two mosques; not reconstructions of the historical buildings. |
+| [CHAPTER-11-SHAMAIL-THEMES.svg](./CHAPTER-11-SHAMAIL-THEMES.svg) | Chapter 11 | Original theme graphic for mercy, family care, generosity and worship. No Prophet is depicted. |
+
+The four SVG diagrams above are original project assets and may be adapted within this project. They are educational symbols, not historical reconstructions.
+
+## External photographic and map references embedded in the chapter manuscripts
+
+| Asset | Author / source | Licence | Used in |
+|---|---|---|---|
+| [Map of the Hijrah route from Mecca to Medina.svg](https://commons.wikimedia.org/wiki/File:Map_of_the_Hijrah_route_from_Mecca_to_Medina.svg) | SPQR10; map metadata cites SRTM elevation data, public geographic datasets and traditional historical sources | CC0 1.0 | Chapter 9 |
+| [Jabl e Thawr.jpg](https://commons.wikimedia.org/wiki/File:Jabl_e_Thawr.jpg) | King Eliot | CC BY-SA 4.0 | Chapter 9 |
+| [Exterior of Masjid al-Nabawi in 2024.jpg](https://commons.wikimedia.org/wiki/File:Exterior_of_Masjid_al-Nabawi_in_2024.jpg) | Bjelica | CC0 1.0 | Chapters 10 and 11 |
+| [Quba Masjid.jpg](https://commons.wikimedia.org/wiki/File:Quba_Masjid.jpg) | MrSalmon2 | CC BY-SA 4.0 | Chapter 10 |
+| [Al-Kaaba in Mecca.jpg](https://commons.wikimedia.org/wiki/File:Al-Kaaba_in_Mecca.jpg) | Farazbinyusuf | CC0 1.0 | Chapter 8 |
+| [Al-Aqsa Mosque, Jerusalem.JPG](https://commons.wikimedia.org/wiki/File:Al-Aqsa_Mosque,_Jerusalem.JPG) | Matt0962 | CC BY-SA 3.0 | Chapter 8 |
+| [Al Masjid an Nabawi.jpg](https://commons.wikimedia.org/wiki/File:Al_Masjid_an_Nabawi.jpg) | Aymanzaid2 | CC BY-SA 4.0 | Chapter 11 |
+
+### Important historical and visual notes
+
+- Photographs of Masjid an-Nabawi and Masjid Quba show their present-day buildings and surroundings. They are not images of the original seventh-century structures.
+- The Hijrah route map is explicitly approximate/traditional. It must not be presented as a surveyed, turn-by-turn reconstruction of the exact historic journey.
+- The Cave of Thawr photograph shows the present-day mountain/cave site, not the Prophet ﷺ or his companions.
+- The Kaaba and Al-Aqsa photographs show present-day sacred sites, not a visual reconstruction of the Night Journey.
+- No image in this folder or the linked visual references depicts the Prophet Muhammad ﷺ or any other Prophet.
+- The actual external photos remain hosted by Wikimedia Commons. The chapter manuscripts link directly to those originals and provide this credit register so that attribution and licensing are not lost.

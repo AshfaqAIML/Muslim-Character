@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">اسراء کے دو مقدس مقامات</title><desc id="desc">A simple educational diagram naming Masjid al-Haram in Makkah and Al-Aqsa Mosque in Jerusalem, without depicting any Prophet.</desc>
+<rect width="1200" height="520" rx="28" fill="#f7f4ec"/>
+<text x="600" y="66" text-anchor="middle" font-size="34" font-weight="700" fill="#25354a">اسراء کے دو مقدس مقامات</text>
+<g transform="translate(130 126)">
+<rect x="0" y="0" width="390" height="285" rx="22" fill="#fff" stroke="#d8cfbd" stroke-width="3"/>
+<circle cx="195" cy="115" r="82" fill="#f1e6cf"/>
+<rect x="140" y="70" width="110" height="112" rx="7" fill="#252525"/>
+<rect x="151" y="82" width="88" height="18" fill="#d4ad55"/>
+<path d="M128 190H262" stroke="#8b806d" stroke-width="7" stroke-linecap="round"/>
+<text x="195" y="232" text-anchor="middle" font-size="28" font-weight="700" fill="#25354a">مسجدِ حرام</text>
+<text x="195" y="266" text-anchor="middle" font-size="22" fill="#5d6b78">مکہ مکرمہ</text>
+</g>
+<g transform="translate(680 126)">
+<rect x="0" y="0" width="390" height="285" rx="22" fill="#fff" stroke="#d8cfbd" stroke-width="3"/>
+<circle cx="195" cy="115" r="82" fill="#e8eee5"/>
+<path d="M95 168H295V190H95Z" fill="#c5b59b"/>
+<path d="M128 168V119H262V168" fill="#d8c6a8" stroke="#a69270" stroke-width="4"/>
+<path d="M153 119Q195 35 237 119Z" fill="#b5a17c" stroke="#8c7858" stroke-width="4"/>
+<path d="M195 38V24M186 24H204" stroke="#8c7858" stroke-width="4" stroke-linecap="round"/>
+<path d="M112 119V80M104 80H120" stroke="#a69270" stroke-width="7" stroke-linecap="round"/>
+<path d="M278 119V80M270 80H286" stroke="#a69270" stroke-width="7" stroke-linecap="round"/>
+<text x="195" y="232" text-anchor="middle" font-size="28" font-weight="700" fill="#25354a">مسجدِ اقصیٰ</text>
+<text x="195" y="266" text-anchor="middle" font-size="22" fill="#5d6b78">بیت المقدس</text>
+</g>
+<path d="M548 264H650" stroke="#b28b46" stroke-width="8" stroke-linecap="round"/>
+<path d="M632 246L654 264L632 282" fill="none" stroke="#b28b46" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="470" text-anchor="middle" font-size="18" fill="#66717b">تعلیمی خاکہ — یہ جغرافیائی راستے یا فاصلے کا نقشہ نہیں۔ کسی نبی کی تصویر شامل نہیں۔</text>
+</svg>

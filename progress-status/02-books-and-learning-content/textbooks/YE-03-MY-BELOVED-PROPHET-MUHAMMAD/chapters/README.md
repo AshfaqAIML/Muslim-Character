@@ -9,8 +9,8 @@
 | پنجم | غارِ حرا اور پہلی وحی | [باب پنجم](./CHAPTER-05-CAVE-HIRA-FIRST-REVELATION.md) | [جوابی کلید](./answer-keys/CHAPTER-05-ANSWER-KEY.md) | First editorial draft |
 | ششم | دعوتِ اسلام کا آغاز | [باب ششم](./CHAPTER-06-BEGINNING-OF-ISLAMIC-CALL.md) | [جوابی کلید](./answer-keys/CHAPTER-06-ANSWER-KEY.md) | First editorial draft |
 | ہفتم | مکہ میں آزمائشیں اور ہجرتِ حبشہ | [باب ہفتم](./CHAPTER-07-TRIALS-IN-MAKKAH-AND-MIGRATION-TO-ABYSSINIA.md) | [جوابی کلید](./answer-keys/CHAPTER-07-ANSWER-KEY.md) | First editorial draft |
-| ہشتم | اسراء و معراج اور مدینہ کی طرف دعوت | — | — | Not started |
-| نہم | ہجرتِ مدینہ | — | — | Not started |
-| دہم | مدینہ میں زندگی اور اسلامی معاشرہ | — | — | Not started |
-| یازدہم | شمائلِ نبوی ﷺ: رحمت، عبادت اور بہترین اخلاق | — | — | Not started |
+| ہشتم | اسراء و معراج اور مدینہ کی طرف دعوت | [باب ہشتم](./CHAPTER-08-ISRA-MIRAJ-AND-CALL-TO-MADINAH.md) | [جوابی کلید](./answer-keys/CHAPTER-08-ANSWER-KEY.md) | First editorial draft |
+| نہم | ہجرتِ مدینہ | [باب نہم](./CHAPTER-09-HIJRAH-TO-MADINAH.md) | [جوابی کلید](./answer-keys/CHAPTER-09-ANSWER-KEY.md) | First editorial draft |
+| دہم | مدینہ میں زندگی اور اسلامی معاشرہ | [باب دہم](./CHAPTER-10-LIFE-IN-MADINAH-AND-ISLAMIC-SOCIETY.md) | [جوابی کلید](./answer-keys/CHAPTER-10-ANSWER-KEY.md) | First editorial draft |
+| یازدہم | شمائلِ نبوی ﷺ: رحمت، عبادت اور بہترین اخلاق | [باب یازدہم](./CHAPTER-11-SHAMAIL-MERCY-WORSHIP-AND-CHARACTER.md) | [جوابی کلید](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | First editorial draft |
 | دوازدہم | فتح مکہ، حجۃ الوداع اور آپ ﷺ کی میراث | — | — | Not started |

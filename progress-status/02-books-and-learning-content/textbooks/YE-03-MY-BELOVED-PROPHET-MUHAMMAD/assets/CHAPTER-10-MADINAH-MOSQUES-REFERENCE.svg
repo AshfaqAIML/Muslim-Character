@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" role="img" aria-labelledby="title desc">
+<title id="title">مدینہ کی دو اہم مساجد</title><desc id="desc">Stylised architectural icons for Masjid an-Nabawi and Quba Mosque. These are not reconstructions of their original historical buildings.</desc>
+<rect width="1200" height="590" rx="28" fill="#f6f7f2"/>
+<text x="600" y="62" text-anchor="middle" font-size="34" font-weight="700" fill="#26384a">مدینہ کی دو اہم مساجد</text>
+<g transform="translate(105 125)">
+<rect width="440" height="330" rx="22" fill="#fff" stroke="#d6ddd4" stroke-width="3"/>
+<path d="M75 220H365V252H75Z" fill="#c6b895"/>
+<path d="M110 220V156H330V220" fill="#efe7d5" stroke="#a99978" stroke-width="4"/>
+<path d="M160 156Q220 45 280 156Z" fill="#66856e" stroke="#45634d" stroke-width="4"/>
+<path d="M220 48V27M210 27H230" stroke="#45634d" stroke-width="4" stroke-linecap="round"/>
+<path d="M95 220V80H125V220M315 220V80H345V220" fill="#e7dfcc" stroke="#9a8c70" stroke-width="4"/>
+<path d="M90 80Q110 48 130 80M310 80Q330 48 350 80" fill="#e7dfcc" stroke="#9a8c70" stroke-width="4"/>
+<path d="M185 220V177Q220 133 255 177V220" fill="#c0ad87"/>
+<text x="220" y="290" text-anchor="middle" font-size="27" font-weight="700" fill="#26384a">مسجدِ نبوی ﷺ</text>
+<text x="220" y="320" text-anchor="middle" font-size="17" fill="#697784">مدینہ منورہ</text>
+</g>
+<g transform="translate(655 125)">
+<rect width="440" height="330" rx="22" fill="#fff" stroke="#d6ddd4" stroke-width="3"/>
+<path d="M70 220H370V252H70Z" fill="#c6b895"/>
+<path d="M105 220V155H335V220" fill="#f0eee6" stroke="#9caa9a" stroke-width="4"/>
+<path d="M145 155Q180 85 215 155ZM225 155Q260 85 295 155Z" fill="#e7e9df" stroke="#9caa9a" stroke-width="4"/>
+<path d="M220 85V67M211 67H229" stroke="#829784" stroke-width="4" stroke-linecap="round"/>
+<path d="M88 220V65H115V220M325 220V65H352V220" fill="#e7e9df" stroke="#9caa9a" stroke-width="4"/>
+<path d="M82 65Q101 40 121 65M319 65Q339 40 358 65" fill="#e7e9df" stroke="#9caa9a" stroke-width="4"/>
+<path d="M190 220V185Q220 146 250 185V220" fill="#c4c9b9"/>
+<text x="220" y="290" text-anchor="middle" font-size="27" font-weight="700" fill="#26384a">مسجدِ قبا</text>
+<text x="220" y="320" text-anchor="middle" font-size="17" fill="#697784">مدینہ کے قریب</text>
+</g>
+<text x="600" y="520" text-anchor="middle" font-size="20" fill="#566575">یہ علامتی خاکے ہیں، مساجد کی اصل یا تاریخی عمارتوں کی درست نقل نہیں۔</text>
+</svg>
