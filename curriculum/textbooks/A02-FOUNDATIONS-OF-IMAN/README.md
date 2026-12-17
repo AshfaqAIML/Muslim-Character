@@ -88,6 +88,7 @@ Include where relevant:
 - [Source verification batch 01 — Chapters 1–4](./reviews/A02-SOURCE-VERIFICATION-BATCH-01_v1.0.md) — online Qur'an and Hadith locator checks, with two citation refinements; printed-source and scholarly checks remain pending.
 - [Source verification batch 02 — Chapters 5–8](./reviews/A02-SOURCE-VERIFICATION-BATCH-02_v1.0.md) — online verse and Hadith locator/topic checks; no clear locator correction was required.
 - [Source verification batch 03 — Chapters 9–12](./reviews/A02-SOURCE-VERIFICATION-BATCH-03_v1.0.md) — online Qur'an and Hadith locator/topic checks; selected modern academic bibliography metadata checked.
+- [Source edition lock and printed-collation register, version 1.0](./reviews/A02-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md) — lists the exact edition metadata and evidence required before printed Mushaf, Kanz-ul-Iman, Hadith and classical-book checks.
 
 **Course status:** All twelve chapters, twelve chapter answer keys, the cumulative assessment and the structural audit are drafted. Online locator batches 01–03 cover all twelve chapters. Printed Mushaf and Kanz-ul-Iman comparison, printed Hadith-edition checks, qualified scholarly review, age-level review and publication approval remain pending.
 
