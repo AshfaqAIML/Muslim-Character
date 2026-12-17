@@ -10,6 +10,7 @@ This folder contains original, repository-hosted SVG teaching diagrams created f
 | [CHAPTER-09-HIJRAH-ROUTE-SCHEMATIC.svg](./CHAPTER-09-HIJRAH-ROUTE-SCHEMATIC.svg) | Chapter 9 | Original, non-scale teaching diagram showing Makkah, Cave of Thawr, Quba and Madinah. |
 | [CHAPTER-10-MADINAH-MOSQUES-REFERENCE.svg](./CHAPTER-10-MADINAH-MOSQUES-REFERENCE.svg) | Chapter 10 | Symbolic architectural icons for two mosques; not reconstructions of the historical buildings. |
 | [CHAPTER-11-SHAMAIL-THEMES.svg](./CHAPTER-11-SHAMAIL-THEMES.svg) | Chapter 11 | Original theme graphic for mercy, family care, generosity and worship. No Prophet is depicted. |
+| [CHAPTER-12-FATH-HAJJ-AND-LEGACY.svg](./CHAPTER-12-FATH-HAJJ-AND-LEGACY.svg) | Chapter 12 | Symbolic icons for Fath Makkah, Hajj and legacy. No Prophet is depicted. |
 
 The four SVG diagrams above are original project assets and may be adapted within this project. They are educational symbols, not historical reconstructions.
 
@@ -24,6 +25,7 @@ The four SVG diagrams above are original project assets and may be adapted withi
 | [Al-Kaaba in Mecca.jpg](https://commons.wikimedia.org/wiki/File:Al-Kaaba_in_Mecca.jpg) | Farazbinyusuf | CC0 1.0 | Chapter 8 |
 | [Al-Aqsa Mosque, Jerusalem.JPG](https://commons.wikimedia.org/wiki/File:Al-Aqsa_Mosque,_Jerusalem.JPG) | Matt0962 | CC BY-SA 3.0 | Chapter 8 |
 | [Al Masjid an Nabawi.jpg](https://commons.wikimedia.org/wiki/File:Al_Masjid_an_Nabawi.jpg) | Aymanzaid2 | CC BY-SA 4.0 | Chapter 11 |
+| [Jabal-e-Rehmat (Mount of Mercy Mount Arafat).jpg](https://commons.wikimedia.org/wiki/File:Jabal-e-Rehmat_(Mount_of_Mercy_Mount_Arafat).jpg) | Fahad Faisal | CC BY-SA 4.0 | Chapter 12 |
 
 ### Important historical and visual notes
 
@@ -31,5 +33,6 @@ The four SVG diagrams above are original project assets and may be adapted withi
 - The Hijrah route map is explicitly approximate/traditional. It must not be presented as a surveyed, turn-by-turn reconstruction of the exact historic journey.
 - The Cave of Thawr photograph shows the present-day mountain/cave site, not the Prophet ﷺ or his companions.
 - The Kaaba and Al-Aqsa photographs show present-day sacred sites, not a visual reconstruction of the Night Journey.
+- The Jabal-e-Rehmat photograph shows the present-day hill in Arafat. Sahih Muslim 1218a mentions the sermon at Arafat; the photo does not establish the exact historical speaking point.
 - No image in this folder or the linked visual references depicts the Prophet Muhammad ﷺ or any other Prophet.
 - The actual external photos remain hosted by Wikimedia Commons. The chapter manuscripts link directly to those originals and provide this credit register so that attribution and licensing are not lost.
