@@ -57,7 +57,7 @@ These are online locators only. Exact Arabic text, selected Mushaf, printed Kanz
 | 04 | Qur'an 66:6; 21:19–20; 2:97–98; 82:10–12; Sahih Muslim 2996 | Distinguish what a verse explicitly states from later explanatory details. Do not infer Mika'il's specific duties from 2:98 alone. Avoid depictions and invented descriptions. |
 
 | 05 | Qur'an 2:285; 3:3; 5:44, 5:46, 5:48; 17:55; 87:18–19; Sahih Muslim 8a | Distinguish the original revelations from present-day texts; do not speculate about the exact contents of earlier books; use 5:48 carefully for the Qur'an's role as criterion/guardian. |
-| 06 | Qur'anic passages about Messengers; selected authenticated Hadith | Refer to YE-02 for stories; avoid retelling biographies. |
+| 06 | Qur'an 16:36; 21:25; 4:164; 2:136; 2:285; Sahih Muslim 8a | Keep this as a basic belief lesson, not a biography. Avoid a rigid technical definition of Nabi/Rasul; explain that all Prophets and Messengers are believed in and respected. Refer to YE-02 for stories. |
 | 07 | Qur'an 33:40 and related reliable sources | Explain finality with clarity and respect; no polemics. |
 | 08 | Qur'an on resurrection and accountability; authentic Hadith | Use gentle language and balanced hope/accountability. |
 | 09 | Qur'anic passages about Jannah, Jahannam, mercy and justice | Avoid frightening imagery or speculative details. |
@@ -93,6 +93,20 @@ These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-I
 **Editorial decision:** The lesson names Tawrat, Zabur, Injil and the Qur'an using the relevant Qur'anic locators, and mentions the suhuf of Ibrahim and Musa from Qur'an 87:18–19. It explains that Muslims believe in the original revelations from Allah and follow the Qur'an as the final revelation and criterion. It does not make unsupported claims that any present-day edition of another religion's scriptures is identical to the original revelation, and it does not attempt a comparative textual history. The Urdu explanations are labelled as child-friendly explanatory meanings, not Kanz-ul-Iman quotations. The finality link to the Prophet ﷺ is to be developed in Chapter 7. Printed-source collation and qualified scholarly review remain open.
 
 These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Sahih Muslim editions, translation wording and any detailed exegetical explanation must be checked before approval.
+
+## Primary locators for Chapter 6
+
+1. **Qur'an 16:36** — states that Allah sent a messenger to every nation with the call to worship Allah and avoid false deities. Online locator: [Qur'an 16:36](https://quran.com/16/36).
+2. **Qur'an 21:25** — states that every messenger sent before Muhammad ﷺ received the revelation that none is worthy of worship except Allah and that He alone should be worshipped. Online locator: [Qur'an 21:25](https://quran.com/21/25).
+3. **Qur'an 4:164** — says that some messengers' stories were told to the Prophet ﷺ and others were not. Online locator: [Qur'an 4:164](https://quran.com/4/164).
+4. **Qur'an 2:136** — instructs believers to affirm faith in what was revealed to the Prophets and not to make a distinction in belief between them. Online locator: [Qur'an 2:136](https://quran.com/2/136).
+5. **Qur'an 2:285** — includes belief in Allah's messengers among the articles of Iman. Online locator: [Qur'an 2:285](https://quran.com/2/285).
+6. **Qur'an 33:40** — identifies Muhammad ﷺ as Khatam al-Nabiyyin. Chapter 7 will develop this subject in detail. Online locator: [Qur'an 33:40](https://quran.com/33/40).
+7. **Sahih Muslim 8a (Hadith of Jibril)** — includes belief in Allah's messengers among the articles of Iman. Online locator: [Sahih Muslim 8a](https://sunnah.com/muslim:8a).
+
+**Editorial decision:** The chapter teaches why messengers were sent, the central call to worship Allah, respect for all Prophets, and the fact that the Qur'an mentions some messengers without narrating all their stories. It does not attempt to define the technical distinction between Nabi and Rasul as a settled child-level formula, and it does not state a total number of Prophets. No Prophet is depicted. YE-02 remains the home for extended Prophetic stories, and Chapter 7 will handle the finality of the Prophethood of Muhammad ﷺ. Urdu explanations are child-friendly paraphrases, not Kanz-ul-Iman quotations. Printed-source collation and qualified scholarly review remain open.
+
+These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Sahih Muslim editions, translation wording and detailed theological explanation must be checked before approval.
 
 ## Translation and editorial policy
 
