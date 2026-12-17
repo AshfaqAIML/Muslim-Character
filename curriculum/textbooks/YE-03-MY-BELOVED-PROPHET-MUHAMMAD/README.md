@@ -8,7 +8,7 @@
 
 ## موجودہ حیثیت
 
-YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب کا working outline، ماخذی/نصابی جائزہ، باب اوّل تا یازدہم کے اداریاتی مسودے اور گیارہ کی الگ جوابی کلیدیں تیار کی گئی ہیں۔
+YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب کا working outline، ماخذی/نصابی جائزہ، باب اوّل تا دوازدہم کے اداریاتی مسودے اور بارہ کی الگ جوابی کلیدیں تیار کی گئی ہیں۔
 
 یہ ابتدائی مسودات ہیں۔ کتاب کو مکمل، مطبوعہ مصادر سے تصدیق شدہ، علماء سے منظور شدہ یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -39,6 +39,10 @@ YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب 
 - [باب دہم کی جوابی کلید](./chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
 - [باب یازدہم](./chapters/CHAPTER-11-SHAMAIL-MERCY-WORSHIP-AND-CHARACTER.md)
 - [باب یازدہم کی جوابی کلید](./chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [باب دوازدہم](./chapters/CHAPTER-12-FATH-MAKKAH-FAREWELL-HAJJ-AND-LEGACY.md)
+- [باب دوازدہم کی جوابی کلید](./chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+
+- [Visual assets and image credits](./assets/README.md)
 
 ## تحریری اصول
 
