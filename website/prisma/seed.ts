@@ -14,12 +14,18 @@
  *     preserved age-based pathways document (Prompt 4 response). See
  *     prisma/seed-data/catalogue.ts and scripts/extract-catalogue-seed.py.
  *   - The demonstration book YE-01 (title from the blueprint).
+ *   - The A02-01 book: chapters 1–9 as DRAFT content blocks converted
+ *     verbatim from the preserved A02 editorial manuscripts, plus the
+ *     planned chapters 10–12 from the approved catalogue sequence. See
+ *     prisma/seed-data/a02-book.ts, scripts/extract-book-seed.py and the
+ *     public-draft reading decision (docs/decisions/0003).
  *   - System data: languages (ur, ar, en), the seven roles and a starter
  *     permission set. This is platform structure, not educational content.
  *
- * What this deliberately does NOT seed: chapters, lessons, content blocks,
- * Quran/Hadith references, users, assessments, learning resources — those
- * are created through the CMS and authentication flows in later phases.
+ * What this deliberately does NOT seed: lessons, Quran/Hadith reference
+ * rows, users, assessments, learning resources — those are created through
+ * the CMS and authentication flows in later phases. (Chapter content is
+ * seeded for A02-01 only, verbatim from the preserved manuscripts.)
  *
  * The script is idempotent (upsert by unique key). Status fields are only
  * set on create, never on update, so reseeding can never revert a course
@@ -28,6 +34,7 @@
 import { PrismaClient } from "@prisma/client";
 
 import { catalogueCourses } from "./seed-data/catalogue";
+import { a02Book } from "./seed-data/a02-book";
 import { serializeStringList } from "../src/lib/validation/common";
 
 const prisma = new PrismaClient();
@@ -340,6 +347,81 @@ async function main() {
   });
 
   // ------------------------------------------------------------------
+  // A02-01 — The Foundations of Iman (public editorial draft)
+  //
+  // Chapters 1–9 are the preserved editorial drafts (verbatim, converted to
+  // content blocks by scripts/extract-book-seed.py — see
+  // prisma/seed-data/a02-book.ts). Chapters 10–12 are PLANNED entries from
+  // the approved catalogue sequence. The book is IN_PROGRESS: the reader
+  // serves its DRAFT chapters with an honest editorial-draft banner
+  // (decision docs/decisions/0003-public-draft-reading.md).
+  //
+  // Chapters are CREATE-ONLY: an existing chapter row (by book+slug) is
+  // never touched, so CMS edits and review decisions in later phases can
+  // never be reverted by reseeding.
+  // ------------------------------------------------------------------
+  const courseA02 = await prisma.course.findUniqueOrThrow({
+    where: { code: "A02" },
+  });
+
+  const a02BookRow = await prisma.book.upsert({
+    where: { code: a02Book.code },
+    update: {
+      title: a02Book.title,
+      summary: a02Book.summary,
+      description: a02Book.description,
+    },
+    create: {
+      code: a02Book.code,
+      slug: a02Book.slug,
+      title: a02Book.title,
+      summary: a02Book.summary,
+      description: a02Book.description,
+      courseId: courseA02.id,
+      pathwayId: null,
+      order: 2,
+      status: "IN_PROGRESS",
+    },
+  });
+
+  let chaptersCreated = 0;
+  let blocksCreated = 0;
+  let chaptersExisting = 0;
+  for (const chapter of a02Book.chapters) {
+    const existing = await prisma.chapter.findFirst({
+      where: { bookId: a02BookRow.id, slug: chapter.slug },
+      select: { id: true },
+    });
+    if (existing) {
+      chaptersExisting += 1;
+      continue;
+    }
+    const created = await prisma.chapter.create({
+      data: {
+        bookId: a02BookRow.id,
+        title: chapter.title,
+        slug: chapter.slug,
+        summary: chapter.summary,
+        readingMinutes: chapter.readingMinutes,
+        order: chapter.order,
+        status: chapter.status,
+      },
+    });
+    chaptersCreated += 1;
+    if (chapter.blocks.length > 0) {
+      await prisma.contentBlock.createMany({
+        data: chapter.blocks.map((block, index) => ({
+          chapterId: created.id,
+          type: block.type,
+          order: index + 1,
+          data: JSON.stringify(block.data),
+        })),
+      });
+      blocksCreated += chapter.blocks.length;
+    }
+  }
+
+  // ------------------------------------------------------------------
   // System roles and starter permissions
   // ------------------------------------------------------------------
   const roleData = [
@@ -404,9 +486,14 @@ async function main() {
     courses: await prisma.course.count(),
     coursePathways: await prisma.coursePathway.count(),
     books: await prisma.book.count(),
+    chapters: await prisma.chapter.count(),
+    contentBlocks: await prisma.contentBlock.count(),
     roles: await prisma.role.count(),
     permissions: await prisma.permission.count(),
     rolePermissions: await prisma.rolePermission.count(),
+    seedChaptersCreated: chaptersCreated,
+    seedChaptersExisting: chaptersExisting,
+    seedBlocksCreated: blocksCreated,
   };
   console.log("Seed complete:", JSON.stringify(counts));
 }

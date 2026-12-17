@@ -2,7 +2,7 @@ import { NextResponse, type NextRequest } from "next/server";
 
 /**
  * Proxy (Next 16's middleware convention) — syntax gate for the catalogue's
- * dynamic slug routes.
+ * and library's dynamic slug routes.
  *
  * Under Cache Components / PPR, a dynamic route streams its static shell
  * (HTTP 200) before the page runs, so a notFound() inside the page can no
@@ -17,19 +17,37 @@ import { NextResponse, type NextRequest } from "next/server";
  * through to the page, which renders the branded not-found boundary for
  * unknown entries; that boundary is marked noindex so search engines never
  * index an invalid URL (see (public)/not-found.tsx).
+ *
+ * Phase 7: /library/[book] (depth 2) and /read/[book]/[chapter] (depth 3)
+ * join the gate — every slug segment of a matched route must be a plain
+ * kebab-case slug.
  */
 
 const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
+/** Route families whose trailing segments are all slug-position. */
+const GATED_ROUTES: Record<string, number> = {
+  // path prefix (no leading slash) → number of slug segments after it
+  schools: 1,
+  pathways: 1,
+  courses: 1,
+  library: 1,
+  read: 2,
+};
+
 export function proxy(request: NextRequest) {
   const segments = request.nextUrl.pathname.split("/").filter(Boolean);
+  const prefix = segments[0];
 
-  // Directory listings (/schools, /pathways) and deeper paths are the
-  // router's business — only gate the slug segment itself.
-  if (segments.length !== 2) return NextResponse.next();
+  // Directory listings (/schools, /library, …) and unknown prefixes are the
+  // router's business — only gate slug positions of known families.
+  const expected = prefix ? GATED_ROUTES[prefix] : undefined;
+  if (expected === undefined) return NextResponse.next();
 
-  const slug = segments[1];
-  if (!SLUG_PATTERN.test(slug)) {
+  if (segments.length !== expected + 1) return NextResponse.next();
+
+  const slugSegments = segments.slice(1);
+  if (slugSegments.some((slug) => !SLUG_PATTERN.test(slug))) {
     return new NextResponse(null, { status: 404 });
   }
 
@@ -37,5 +55,11 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/schools/:path*", "/pathways/:path*", "/courses/:path*"],
+  matcher: [
+    "/schools/:path*",
+    "/pathways/:path*",
+    "/courses/:path*",
+    "/library/:path*",
+    "/read/:path*",
+  ],
 };

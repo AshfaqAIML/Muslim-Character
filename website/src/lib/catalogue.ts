@@ -20,6 +20,13 @@ import { PUBLISHING_STATUSES } from "./validation/common";
 /** Statuses shown in public catalogue listings. */
 const CATALOGUE_STATUSES: PublishingStatus[] = ["PLANNED", "PUBLISHED"];
 
+/**
+ * Book visibility on catalogue pages: a book in progress (public editorial
+ * draft, Phase 7 decision docs/decisions/0003) is listed and linked like a
+ * planned or published book — with honest labelling on its library page.
+ */
+const BOOK_STATUSES: PublishingStatus[] = ["PLANNED", "IN_PROGRESS", "PUBLISHED"];
+
 const notDeleted = { deletedAt: null } as const;
 
 // ---------------------------------------------------------------------------
@@ -33,7 +40,7 @@ export const schoolInclude = {
     include: {
       pathways: { include: { pathway: true } },
       books: {
-        where: { ...notDeleted, status: { in: CATALOGUE_STATUSES } },
+        where: { ...notDeleted, status: { in: BOOK_STATUSES } },
         orderBy: { order: "asc" as const },
         include: { course: true },
       },
@@ -93,7 +100,7 @@ export const pathwayInclude = {
           school: true,
           pathways: { include: { pathway: true } },
           books: {
-            where: { ...notDeleted, status: { in: CATALOGUE_STATUSES } },
+            where: { ...notDeleted, status: { in: BOOK_STATUSES } },
             orderBy: { order: "asc" as const },
           },
         },
@@ -101,7 +108,7 @@ export const pathwayInclude = {
     },
   },
   books: {
-    where: { ...notDeleted, status: { in: CATALOGUE_STATUSES } },
+    where: { ...notDeleted, status: { in: BOOK_STATUSES } },
     orderBy: { order: "asc" as const },
     include: { course: true },
   },
@@ -142,7 +149,7 @@ export const courseInclude = {
   primaryLanguage: true,
   pathways: { include: { pathway: true } },
   books: {
-    where: { ...notDeleted, status: { in: CATALOGUE_STATUSES } },
+    where: { ...notDeleted, status: { in: BOOK_STATUSES } },
     orderBy: { order: "asc" },
   },
   assessments: {
@@ -160,7 +167,7 @@ export type CourseDetail = Prisma.CourseGetPayload<{
  * (volumes → units → chapters → lessons) and published learning resources.
  */
 const courseOutlineBookInclude = {
-  where: { deletedAt: null, status: { in: CATALOGUE_STATUSES } },
+  where: { deletedAt: null, status: { in: BOOK_STATUSES } },
   orderBy: { order: "asc" as const },
   include: {
     pathway: true,

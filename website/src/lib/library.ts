@@ -3,6 +3,11 @@
  *
  * Powers the digital library and reading experience (Phase 7). Blocks are
  * returned with their parsed payloads (Zod-validated) via `chapterView`.
+ *
+ * Public-draft reading (decision docs/decisions/0003-public-draft-reading.md):
+ * a book whose status is IN_PROGRESS shares its drafted chapters publicly,
+ * clearly labelled as editorial drafts pending scholarly review. Every
+ * other book serves only PUBLISHED chapters.
  */
 import { prisma } from "./db";
 import type { Prisma } from "@prisma/client";
@@ -12,7 +17,11 @@ import type { PublishingStatus } from "./validation/common";
 
 const notDeleted = { deletedAt: null } as const;
 
-const LIBRARY_STATUSES: PublishingStatus[] = ["PLANNED", "PUBLISHED"];
+const LIBRARY_STATUSES: PublishingStatus[] = [
+  "PLANNED",
+  "IN_PROGRESS",
+  "PUBLISHED",
+];
 
 // ---------------------------------------------------------------------------
 // Books
@@ -82,6 +91,20 @@ export async function getBookBySlug(
 // Chapters and blocks
 // ---------------------------------------------------------------------------
 
+/** A book in IN_PROGRESS state shares its drafted chapters publicly. */
+export function isPublicDraftBook(book: { status: string }): boolean {
+  return book.status === "IN_PROGRESS";
+}
+
+/** Chapter statuses a visitor may open in the reader for this book. */
+export function readableChapterStatuses(
+  book: { status: string },
+): PublishingStatus[] {
+  return isPublicDraftBook(book)
+    ? ["DRAFT", "PUBLISHED"]
+    : ["PUBLISHED"];
+}
+
 export const chapterInclude = {
   book: { include: { course: { include: { school: true } }, pathway: true } },
   unit: true,
@@ -98,14 +121,23 @@ export async function getChapterBySlug(
   chapterSlug: string,
   options?: { includeUnpublished?: boolean },
 ): Promise<ChapterDetail | null> {
+  // The book row is needed first: a public-draft book also serves DRAFT
+  // chapters (with the honest banner); other books serve PUBLISHED only.
+  const book = await prisma.book.findFirst({
+    where: { slug: bookSlug, ...notDeleted },
+    select: { status: true },
+  });
+  if (!book) return null;
+  const statuses = options?.includeUnpublished
+    ? undefined
+    : { in: readableChapterStatuses(book) };
+
   return prisma.chapter.findFirst({
     where: {
       slug: chapterSlug,
       ...notDeleted,
       book: { slug: bookSlug, ...notDeleted },
-      ...(options?.includeUnpublished
-        ? {}
-        : { status: { in: ["PUBLISHED"] as PublishingStatus[] } }),
+      ...(statuses ? { status: statuses } : {}),
     },
     include: chapterInclude,
   });

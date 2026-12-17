@@ -15,3 +15,4 @@ Actual records:
 
 - `0001-content-first-architecture.md`
 - `0002-postgresql-everywhere.md`
+- `0003-public-draft-reading.md`

@@ -37,9 +37,9 @@ The architecture must serve, in order of priority:
 └─ /pathways/[pathway]              Pathway detail               (public)   live
 /courses                            Course Catalogue (listing + search/filter) (public) live
 └─ /courses/[course]                Course page (all sections; planned courses render honest overview) (public) live
-/library                            Digital Library index        (public)   Phase 7
-├─ /library/[book]                  Book detail + TOC            (public)   Phase 7
-└─ /read/[book]/[chapter]           Immersive reader             (public)   Phase 7
+/library                            Digital Library index        (public)   live
+├─ /library/[book]                  Book detail + TOC            (public)   live
+└─ /read/[book]/[chapter]           Immersive reader             (public)   live
 /resources                          Learning Resources           (public)   live
 /contact                            Contact                      (public)   live
 /faq                                Frequently Asked Questions   (public)   live

@@ -16,7 +16,9 @@ export interface BookCardProps {
   courseName?: string | null;
   /** Pathway title (metadata line). */
   pathwayName?: string | null;
-  /** Library route — only passed for published books. */
+  /** Chapters currently in the book's table of contents. */
+  chapterCount?: number;
+  /** Library route — passed for published books and public drafts. */
   href?: string;
   className?: string;
 }
@@ -24,7 +26,8 @@ export interface BookCardProps {
 /**
  * Book card for featured sections, school and pathway pages: the
  * typographic cover beside the book's metadata. Planned books are clearly
- * labelled and never linked to a reader route.
+ * labelled and never linked to a reader route; books in progress link to
+ * their library page where draft chapters are read with honest labelling.
  */
 export function BookCard({
   code,
@@ -34,17 +37,20 @@ export function BookCard({
   status,
   courseName,
   pathwayName,
+  chapterCount,
   href,
   className,
 }: BookCardProps) {
   const isPublished = status === "PUBLISHED";
   const isPlanned = status === "PLANNED";
+  const isDraft = status === "IN_PROGRESS";
+  const linked = href && (isPublished || isDraft);
 
   const body = (
     <Card
       className={cn(
         "flex h-full flex-row items-center gap-6 p-6 transition-all duration-200",
-        (isPublished && href && "group hover:-translate-y-0.5 hover:shadow-md") ||
+        (linked && "group hover:-translate-y-0.5 hover:shadow-md") ||
           (isPlanned && "border-dashed"),
         className,
       )}
@@ -59,6 +65,8 @@ export function BookCard({
             <Badge variant="success">Published</Badge>
           ) : isPlanned ? (
             <Badge variant="warning">Planned</Badge>
+          ) : isDraft ? (
+            <Badge variant="gold">Draft chapters</Badge>
           ) : (
             <Badge variant="secondary">{status.toLowerCase().replace("_", " ")}</Badge>
           )}
@@ -79,18 +87,26 @@ export function BookCard({
           <p className="line-clamp-3 text-sm leading-relaxed text-muted-foreground">{summary}</p>
         ) : null}
 
-        {(courseName || pathwayName) && (
+        {(courseName || pathwayName || (chapterCount !== undefined && chapterCount > 0)) && (
           <p className="mt-auto flex flex-wrap items-center gap-1.5 pt-1 text-xs text-muted-foreground">
             {courseName ? <span>{courseName}</span> : null}
             {courseName && pathwayName ? <span aria-hidden="true">·</span> : null}
             {pathwayName ? <span>{pathwayName}</span> : null}
+            {chapterCount !== undefined && chapterCount > 0 ? (
+              <>
+                {(courseName || pathwayName) && <span aria-hidden="true">·</span>}
+                <span>
+                  {chapterCount} {chapterCount === 1 ? "chapter" : "chapters"}
+                </span>
+              </>
+            ) : null}
           </p>
         )}
       </CardContent>
     </Card>
   );
 
-  if (isPublished && href) {
+  if (linked) {
     return (
       <Link
         href={href}

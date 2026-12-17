@@ -28,7 +28,12 @@ policy. The schema is the single source of truth; this document explains it.
    `PublicationVersion` keeps immutable snapshots of published content;
    `ContentReview` records scholarly decisions.
 5. **Honest catalogue** — PLANNED entries are stored, visible in listings as
-   coming-soon, and never contain invented content.
+   coming-soon, and never contain invented content. From Phase 7 the A02-01
+   book additionally carries its drafted chapters as DRAFT content blocks
+   converted verbatim from the preserved manuscripts (create-only seeding —
+   see `prisma/seed.ts` and decision `docs/decisions/0003`); every draft
+   chapter is publicly readable only with its honest editorial-status
+   labelling.
 
 ## 2. Entity relationship overview
 

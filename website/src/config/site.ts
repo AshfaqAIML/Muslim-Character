@@ -86,6 +86,7 @@ export const siteConfig = {
       { label: "Schools", href: "/schools" },
       { label: "Pathways", href: "/pathways" },
       { label: "Courses", href: "/courses" },
+      { label: "Library", href: "/library" },
       { label: "FAQ", href: "/faq" },
       { label: "Contact", href: "/contact" },
     ] as ReadonlyArray<{ label: string; href: string }>,

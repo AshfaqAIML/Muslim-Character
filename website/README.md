@@ -7,10 +7,12 @@ This folder is the deployable web application. The repository root holds the
 project's content archive (charter, curriculum architecture, scholarly
 frameworks, prompt library, publishing templates) — see the root `README.md`.
 
-> **Status:** Phase 6 of 15 — public website, schools, pathways, the full
-> 36-course catalogue (honest "planned" states only; no invented content) and
-> learning resources. CMS, authentication and learner features arrive in
-> later phases (see `DEVELOPMENT_ROADMAP.md` in the repository root).
+> **Status:** Phase 7 of 15 — public website, schools, pathways, the full
+> 36-course catalogue and the digital library with its reading interface
+> (the A02 book's chapters 1–9 are shared as clearly-labelled editorial
+> drafts; nothing is presented as scholar-approved before it is). CMS,
+> authentication and learner features arrive in later phases (see
+> `DEVELOPMENT_ROADMAP.md` in the repository root).
 
 ## Tech stack
 
@@ -50,6 +52,7 @@ npm run dev                 # http://localhost:3000
 | `npx tsx scripts/verify-phase4.ts` | Design-system verifier (tokens + WCAG AA) |
 | `npx tsx scripts/verify-phase5.ts` | Public-website smoke test (52 checks) |
 | `npx tsx scripts/verify-phase6.ts` | Catalogue + course pages verifier (dev server on :3000) |
+| `npx tsx scripts/verify-phase7.ts` | Library + reader verifier (server on :3000) |
 
 ## Deploying to Vercel
 

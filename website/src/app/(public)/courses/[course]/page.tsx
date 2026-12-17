@@ -11,6 +11,7 @@ import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { coursePageView, getCourseBySlug } from "@/lib/catalogue";
+import { readableChapterStatuses } from "@/lib/library";
 import { slugSchema } from "@/lib/validation/common";
 import type { Chapter, Lesson, Unit } from "@prisma/client";
 
@@ -40,20 +41,35 @@ export async function generateMetadata({ params }: CoursePageProps): Promise<Met
 }
 
 /** Ordered chapter rows of a unit (planned chapters are shown, unlinked). */
-function ChapterList({ chapters }: { chapters: Array<Chapter & { lessons: Lesson[] }> }) {
+function ChapterList({
+  chapters,
+  bookSlug,
+  readable,
+}: {
+  chapters: Array<Chapter & { lessons: Lesson[] }>;
+  /** When set, chapters the visitor may open link into the reader. */
+  bookSlug?: string;
+  readable?: ReadonlySet<string>;
+}) {
   if (chapters.length === 0) return null;
   return (
     <ol className="ms-4 flex flex-col gap-2 border-s border-border ps-4">
-      {chapters.map((chapter, index) => (
-        <li key={chapter.id} className="flex flex-col gap-1">
-          <span className="text-sm leading-relaxed text-foreground/90">
+      {chapters.map((chapter, index) => {
+        const canRead =
+          Boolean(bookSlug) && readable?.has(chapter.status) && chapter.status !== "PLANNED";
+        const title = (
+          <>
             <span className="me-2 font-mono text-xs tabular-nums text-muted-foreground">
               {String(index + 1).padStart(2, "0")}
             </span>
             {chapter.title}
             {chapter.status !== "PUBLISHED" ? (
               <Badge variant="outline" className="ms-2 font-normal">
-                {chapter.status === "PLANNED" ? "Planned" : "In production"}
+                {chapter.status === "PLANNED"
+                  ? "Planned"
+                  : chapter.status === "DRAFT"
+                    ? "Editorial draft"
+                    : "In production"}
               </Badge>
             ) : null}
             {chapter.readingMinutes ? (
@@ -62,18 +78,32 @@ function ChapterList({ chapters }: { chapters: Array<Chapter & { lessons: Lesson
                 {chapter.readingMinutes} min
               </span>
             ) : null}
-          </span>
-          {chapter.lessons.length > 0 ? (
-            <ul className="ms-6 flex flex-col gap-1">
-              {chapter.lessons.map((lesson) => (
-                <li key={lesson.id} className="text-sm leading-relaxed text-muted-foreground">
-                  {lesson.title}
-                </li>
-              ))}
-            </ul>
-          ) : null}
-        </li>
-      ))}
+          </>
+        );
+        return (
+          <li key={chapter.id} className="flex flex-col gap-1">
+            {canRead && bookSlug ? (
+              <Link
+                href={`/read/${bookSlug}/${chapter.slug}`}
+                className="text-sm leading-relaxed text-foreground/90 underline-offset-4 transition-colors hover:text-primary hover:underline"
+              >
+                {title}
+              </Link>
+            ) : (
+              <span className="text-sm leading-relaxed text-foreground/90">{title}</span>
+            )}
+            {chapter.lessons.length > 0 ? (
+              <ul className="ms-6 flex flex-col gap-1">
+                {chapter.lessons.map((lesson) => (
+                  <li key={lesson.id} className="text-sm leading-relaxed text-muted-foreground">
+                    {lesson.title}
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+          </li>
+        );
+      })}
     </ol>
   );
 }
@@ -82,16 +112,20 @@ function ChapterList({ chapters }: { chapters: Array<Chapter & { lessons: Lesson
 function UnitBlock({
   unit,
   chaptersByUnitId,
+  bookSlug,
+  readable,
 }: {
   unit: Unit;
   chaptersByUnitId: Map<string, Array<Chapter & { lessons: Lesson[] }>>;
+  bookSlug?: string;
+  readable?: ReadonlySet<string>;
 }) {
   const chapters = chaptersByUnitId.get(unit.id) ?? [];
   return (
     <li className="flex flex-col gap-2">
       <span className="text-sm font-semibold text-foreground">{unit.title}</span>
       {chapters.length > 0 ? (
-        <ChapterList chapters={chapters} />
+        <ChapterList chapters={chapters} bookSlug={bookSlug} readable={readable} />
       ) : (
         <p className="ms-8 text-sm italic text-muted-foreground">Chapters to be announced.</p>
       )}
@@ -278,9 +312,15 @@ export default async function CoursePage({ params }: CoursePageProps) {
                     code={book.code}
                     title={book.title}
                     summary={book.summary ?? undefined}
-                    status={book.status as "PLANNED" | "PUBLISHED"}
+                    status={book.status as "PLANNED" | "IN_PROGRESS" | "PUBLISHED"}
                     courseName={null}
                     pathwayName={book.pathway?.title ?? null}
+                    chapterCount={book.chapters.length}
+                    href={
+                      book.status === "PUBLISHED" || book.status === "IN_PROGRESS"
+                        ? `/library/${book.slug}`
+                        : undefined
+                    }
                   />
                 </li>
               ))}
@@ -299,49 +339,62 @@ export default async function CoursePage({ params }: CoursePageProps) {
           {hasOutlineContent ? (
             <div className="mt-8 flex max-w-3xl flex-col gap-10">
               {outlines.map(
-                ({ book, chaptersByUnitId, directChapters, unitsByVolumeId, standaloneUnits }) => (
-                  <article key={book.id} aria-label={`Outline of ${book.code}`}>
-                    <p lang="ur" dir="rtl" className="font-urdu text-2xl leading-[2] text-foreground">
-                      {book.title}
-                    </p>
-                    <p className="mt-1 font-mono text-xs tracking-wider text-muted-foreground">
-                      {book.code}
-                    </p>
+                ({ book, chaptersByUnitId, directChapters, unitsByVolumeId, standaloneUnits }) => {
+                  const readable = new Set(readableChapterStatuses(book));
+                  return (
+                    <article key={book.id} aria-label={`Outline of ${book.code}`}>
+                      <p lang="ur" dir="rtl" className="font-urdu text-2xl leading-[2] text-foreground">
+                        {book.title}
+                      </p>
+                      <p className="mt-1 font-mono text-xs tracking-wider text-muted-foreground">
+                        {book.code}
+                      </p>
 
-                    <div className="mt-5 flex flex-col gap-6">
-                      {book.volumes.map((volume) => (
-                        <div key={volume.id} className="flex flex-col gap-3">
-                          <h3 className="font-serif text-base font-semibold text-foreground">
-                            {volume.title}
-                          </h3>
+                      <div className="mt-5 flex flex-col gap-6">
+                        {book.volumes.map((volume) => (
+                          <div key={volume.id} className="flex flex-col gap-3">
+                            <h3 className="font-serif text-base font-semibold text-foreground">
+                              {volume.title}
+                            </h3>
+                            <ul className="flex flex-col gap-4">
+                              {(unitsByVolumeId.get(volume.id) ?? []).map((unit) => (
+                                <UnitBlock
+                                  key={unit.id}
+                                  unit={unit}
+                                  chaptersByUnitId={chaptersByUnitId}
+                                  bookSlug={book.slug}
+                                  readable={readable}
+                                />
+                              ))}
+                            </ul>
+                          </div>
+                        ))}
+
+                        {standaloneUnits.length > 0 ? (
                           <ul className="flex flex-col gap-4">
-                            {(unitsByVolumeId.get(volume.id) ?? []).map((unit) => (
+                            {standaloneUnits.map((unit) => (
                               <UnitBlock
                                 key={unit.id}
                                 unit={unit}
                                 chaptersByUnitId={chaptersByUnitId}
+                                bookSlug={book.slug}
+                                readable={readable}
                               />
                             ))}
                           </ul>
-                        </div>
-                      ))}
+                        ) : null}
 
-                      {standaloneUnits.length > 0 ? (
-                        <ul className="flex flex-col gap-4">
-                          {standaloneUnits.map((unit) => (
-                            <UnitBlock
-                              key={unit.id}
-                              unit={unit}
-                              chaptersByUnitId={chaptersByUnitId}
-                            />
-                          ))}
-                        </ul>
-                      ) : null}
-
-                      {directChapters.length > 0 ? <ChapterList chapters={directChapters} /> : null}
-                    </div>
-                  </article>
-                ),
+                        {directChapters.length > 0 ? (
+                          <ChapterList
+                            chapters={directChapters}
+                            bookSlug={book.slug}
+                            readable={readable}
+                          />
+                        ) : null}
+                      </div>
+                    </article>
+                  );
+                },
               )}
             </div>
           ) : (
@@ -375,29 +428,47 @@ export default async function CoursePage({ params }: CoursePageProps) {
 
         {/* Actions */}
         <div className="mt-14 flex flex-col gap-4 border-t border-border pt-8 sm:flex-row sm:items-center">
-          {isPublished ? (
-            <Button size="lg" asChild={view.books.some((b) => b.status === "PUBLISHED")}>
-              {view.books.some((b) => b.status === "PUBLISHED") ? (
-                <Link href={`/library/${view.books.find((b) => b.status === "PUBLISHED")?.slug}`}>
-                  Start course
-                </Link>
-              ) : (
-                <>Start course</>
-              )}
-            </Button>
-          ) : (
-            <div className="flex flex-col gap-1.5">
-              <Button size="lg" variant="outline" disabled>
-                Coming soon
-              </Button>
-              <p className="text-xs text-muted-foreground">
-                Enrolment opens when the course publishes. Accounts arrive with a later phase.
-              </p>
-            </div>
-          )}
+          {(() => {
+            const readableBook = view.books.find(
+              (b) => b.status === "PUBLISHED" || b.status === "IN_PROGRESS",
+            );
+            if (isPublished && readableBook) {
+              return (
+                <Button size="lg" asChild>
+                  <Link href={`/library/${readableBook.slug}`}>Start course</Link>
+                </Button>
+              );
+            }
+            if (!isPublished && readableBook) {
+              return (
+                <div className="flex flex-col gap-1.5">
+                  <Button size="lg" asChild>
+                    <Link href={`/library/${readableBook.slug}`}>Read draft chapters</Link>
+                  </Button>
+                  <p className="text-xs text-muted-foreground">
+                    The book is being written in the open — read its honestly-labelled
+                    editorial drafts while review continues.
+                  </p>
+                </div>
+              );
+            }
+            return (
+              <div className="flex flex-col gap-1.5">
+                <Button size="lg" variant="outline" disabled>
+                  Coming soon
+                </Button>
+                <p className="text-xs text-muted-foreground">
+                  Enrolment opens when the course publishes. Accounts arrive with a later phase.
+                </p>
+              </div>
+            );
+          })()}
           <div className="flex flex-wrap gap-3 sm:ms-auto">
             <Button asChild variant="ghost">
               <Link href={`/schools/${view.school.slug}`}>View school</Link>
+            </Button>
+            <Button asChild variant="ghost">
+              <Link href="/library">Library</Link>
             </Button>
             <Button asChild variant="ghost">
               <Link href="/courses">All courses</Link>

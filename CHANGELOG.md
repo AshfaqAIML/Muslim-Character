@@ -48,6 +48,12 @@
 
 All notable project changes will be recorded here.
 
+## Unreleased — Phase 7: digital library and reading interface
+- `/library` index with honest per-book states (YE-01 planned, A02-01 draft chapters), `/library/[book]` book pages (typographic cover, editorial-status banner, contents with readable chapters linked and planned chapters unlinked, continue-reading chip) and the immersive reader `/read/[book]/[chapter]`: Nastaliq-first typography with adjustable size and leading, Arabic quotations in Amiri with ornamental brackets, a renderer for all 20 block types (media/quiz/reference-row types render honest "arrives with the CMS" placeholders), sticky toolbar with live progress, guest-safe localStorage persistence (position, bookmarks, preferences — `useSyncExternalStore`), and prev/next navigation within the readable sequence.
+- The A02 book enters as `A02-01` (IN_PROGRESS, public-draft rule — decision `docs/decisions/0003-public-draft-reading.md`): chapters 1–9 seeded as DRAFT blocks converted verbatim from the preserved manuscripts by `scripts/extract-book-seed.py` (1,219 blocks), chapters 10–12 as PLANNED from the approved sequence; chapters are create-only in the seed so review decisions can never be reverted by reseeding. Every draft chapter carries the honest bilingual "editorial draft — pending scholarly review" banner.
+- Catalogue book filters extended with `BOOK_STATUSES` (planned/in-progress/published); proxy slug gate extended to `/library` and `/read`; "Library" added to primary navigation; the A02 course page links readable chapters into the reader ("Read draft chapters").
+- Verified: `verify-phase7.ts` all pass (data, Zod block parse, routes, verbatim content, links), phase 3/5/6 verifiers re-run clean, ESLint 0 errors, browser audit of the reader (Nastaliq rendering, RTL flow, centering, controls, position restore) with line-heights tuned for Nastaliq after the audit.
+
 ## Unreleased — Database engine switched to PostgreSQL everywhere (Vercel deployment fix)
 - Trigger: the first Vercel import failed at `prisma migrate deploy` — the schema declared `provider = "sqlite"` while serverless rendering needs a reachable database and the Vercel `DATABASE_URL` is a PostgreSQL connection string.
 - `website/prisma/schema.prisma` provider changed to `postgresql`; the SQLite migration was retired and the history regenerated as a single PostgreSQL initial migration (`20261217000000_init`). No schema redesign was needed — the Phase 3 portability rules (no enums, no scalar lists, no Json fields) held exactly as designed.
