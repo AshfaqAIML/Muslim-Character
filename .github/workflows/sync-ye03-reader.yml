@@ -18,7 +18,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: ye03-reader-sync-main
+  group: ye03-reader-sync-main-v2
   cancel-in-progress: true
 
 jobs:
