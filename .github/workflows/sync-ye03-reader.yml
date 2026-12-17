@@ -113,4 +113,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: sync YE-03 chapters and image blocks to reader seed"
+
+          # Documentation/progress commits can land while the database-backed
+          # verification is running. Rebase the generated-seed commit onto the
+          # latest main before pushing, rather than failing a non-fast-forward.
+          git fetch origin main
+          git rebase origin/main
           git push origin HEAD:main
