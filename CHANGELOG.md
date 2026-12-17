@@ -2,6 +2,7 @@
 - Added a full Urdu-first editorial rewrite of Chapter 7, **اللہ تعالیٰ ہمیں دیکھتے اور ہماری دعائیں سنتے ہیں**, for the Young Explorers age band (7–10).
 - Preserved the core source themes: Allah's perfect hearing, seeing and knowledge of inner states; the reassurance to Musa and Harun عليهما السلام; du'a, its etiquette, patience and good conduct in private and public.
 - Added Qur'anic references for the heard complaint in Al-Mujadilah 58:1 and humble supplication in Al-A'raf 7:55, alongside the source verses.
+- Added Surah Ghafir 40:60 on calling upon Allah; the lesson and answer key distinguish Allah's promise to respond from any human guarantee about the exact timing or form of a particular request.
 - Added Jami' at-Tirmidhi 3477 on praise and salawat before supplication, and Sahih Muslim 2735c on avoiding impatience and abandoning du'a.
 - Retained the distinction that Allah's Attributes are unlike creation; advises children to combine du'a with lawful effort and appropriate help from trusted adults.
 - Added a separate Chapter 7 answer key and updated the YE-01 draft index, completion status and central PENDING-WORK tracker. Chapter 8 is now next in the rewrite sequence.
