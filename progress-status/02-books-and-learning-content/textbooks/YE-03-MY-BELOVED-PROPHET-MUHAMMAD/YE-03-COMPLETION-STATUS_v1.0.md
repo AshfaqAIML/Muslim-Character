@@ -18,6 +18,7 @@
 | Master Seerah/Hadith source register | WORKING LOCATOR INVENTORY — 77 LINKS | reviews/YE-03-MASTER-SOURCE-REGISTER_v1.0.md (all twelve chapters and 77 online locators consolidated; Chapter 2 Hadith locator corrected to Sahih Muslim 1162e; printed-source collation and qualified report assessment remain open) |
 | Claim-level printed-source collation tracker | READY — EDITIONS NOT SELECTED | reviews/YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md (chapter-level claims/source groups, edition metadata, Arabic/Urdu comparison, context, variant, reviewer and decision fields prepared) |
 | Printed edition selection proposal | CANDIDATE SHORTLIST PREPARED — COPY EVIDENCE PENDING | reviews/YE-03-PRINTED-EDITION-SELECTION-PROPOSAL_v1.0.md (publisher/catalogue metadata for candidate editions; no physical copy has been identified or selected) |
+| Online Hadith locator audit | FIRST PASS COMPLETE — 33 DISTINCT LOCATORS | reviews/YE-03-ONLINE-HADITH-LOCATOR-AUDIT_v1.0.md (Hadith collection/page matches checked online; selected printed-edition collation and qualified review remain open) |
 | Chapter 1 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-01-ARAB-AND-MAKKAH.md |
 | Chapter 1 answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md |
 | Chapter 2 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-02-BIRTH-AND-CHILDHOOD.md |
