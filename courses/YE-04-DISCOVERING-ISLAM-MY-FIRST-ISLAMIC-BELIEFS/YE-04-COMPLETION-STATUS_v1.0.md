@@ -6,7 +6,7 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** A02 — The Foundations of Iman  
 **Last updated:** 17 December 2026  
-**Overall status:** IN PROGRESS — 5/12 CHAPTER DRAFTS AND SEPARATE ANSWER KEYS CREATED
+**Overall status:** IN PROGRESS — 6/12 CHAPTER DRAFTS AND SEPARATE ANSWER KEYS CREATED
 
 ## Deliverable status
 
@@ -31,9 +31,12 @@
 | Chapter 5 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-05-REVEALED-BOOKS.md |
 | Chapter 5 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md |
 | Chapter 5 visual | CREATED — ORIGINAL SVG | assets/YE04-CH05-REVEALED-BOOKS.svg |
+| Chapter 6 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-06-BELIEF-IN-PROPHETS.md |
+| Chapter 6 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md |
+| Chapter 6 visual | CREATED — ORIGINAL SVG | assets/YE04-CH06-BELIEF-IN-PROPHETS.svg |
 | Visual asset register | CREATED | assets/README.md (original SVG visual credits and non-depictive policy) |
-| Chapters 6–12 | PLANNED | See proposed TOC |
-| Separate answer keys 6–12 | PLANNED | One teacher-facing key per chapter |
+| Chapters 7–12 | PLANNED | See proposed TOC |
+| Separate answer keys 7–12 | PLANNED | One teacher-facing key per chapter |
 | Printed-source selection | NOT STARTED | Exact Mushaf, Kanz-ul-Iman and Hadith editions not selected |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
 | Urdu line-edit and child-suitability review | NOT STARTED | Required after manuscript drafts |
@@ -42,11 +45,11 @@
 
 ## Content count
 
-**5 / 12** chapter manuscripts drafted; **5 / 12** separate answer keys present; **7** chapters remain planned. Five original non-depictive SVG visuals are present.
+**6 / 12** chapter manuscripts drafted; **6 / 12** separate answer keys present; **6** chapters remain planned. Six original non-depictive SVG visuals are present.
 
 ## Next production sequence
 
-1. Draft Chapter 6 — انبیاء اور رسولوں پر ایمان — and its separate answer key.
+1. Draft Chapter 7 — حضرت محمد ﷺ اللہ تعالیٰ کے آخری نبی ہیں — and its separate answer key.
 2. Continue chapters in the approved sequence, adding sources and original visuals where useful.
 3. After a meaningful group of chapters, perform a child-level Urdu consistency pass and build a claim-level source register.
 4. Do not mark the book publication-ready until printed-source collation and qualified review are complete.
