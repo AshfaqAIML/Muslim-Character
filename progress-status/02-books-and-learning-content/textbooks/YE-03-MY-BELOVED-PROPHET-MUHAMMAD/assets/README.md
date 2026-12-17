@@ -18,6 +18,7 @@ This folder contains original, repository-hosted SVG teaching diagrams created f
 | [CHAPTER-10-MADINAH-MOSQUES-REFERENCE.svg](./CHAPTER-10-MADINAH-MOSQUES-REFERENCE.svg) | Chapter 10 | Symbolic architectural icons for two mosques; not reconstructions of the historical buildings. |
 | [CHAPTER-11-SHAMAIL-THEMES.svg](./CHAPTER-11-SHAMAIL-THEMES.svg) | Chapter 11 | Original theme graphic for mercy, family care, generosity and worship. No Prophet is depicted. |
 | [CHAPTER-12-FATH-HAJJ-AND-LEGACY.svg](./CHAPTER-12-FATH-HAJJ-AND-LEGACY.svg) | Chapter 12 | Symbolic icons for Fath Makkah, Hajj and legacy. No Prophet is depicted. |
+| [YE-03-SOURCE-COLLATION-WORKFLOW.svg](./YE-03-SOURCE-COLLATION-WORKFLOW.svg) | Project workflow | Diagram showing the claim-to-source, exact edition, Arabic/Urdu comparison and qualified review stages. |
 
 The twelve chapter SVG diagrams listed above are original project assets and may be adapted within this project. They are educational symbols, not historical reconstructions.
 
