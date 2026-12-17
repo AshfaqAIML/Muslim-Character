@@ -445,6 +445,10 @@ The pass found no locator in this batch pointing to an unrelated narration. Impo
 
 A first online verse-location and claim-fit pass covers **24 unique Qur'anic locator groups** used across the twelve chapters. See [YE-03 Qur'anic Locator and Claim-Fit Audit](./YE-03-QURAN-LOCATOR-AUDIT_v1.0.md). It distinguishes direct verse statements from general principles and historical claims that require Hadith/Seerah support. The audit is online locator work only; Arabic text and Kanz-ul-Iman wording remain NOT COLLATED against the selected physical Mushaf/translation.
 
+## Early Seerah and historical-report locator audit
+
+The historical-report locator review for Chapters 1, 2, 4, 7, 8 and 9 is recorded in [YE-03 Early Seerah and Historical-Report Locator Audit](./YE-03-HISTORICAL-REPORT-LOCATOR-AUDIT_v1.0.md). It separates Ibn Hisham/Ibn Ishaq report sections and modern academic research, corrects the Chapter 7 first-emigration vs. Negus-embassy links, replaces the inaccessible Chapter 8 Aqabah link and replaces the weak Chapter 9 Hijrah locator with the direct Ibn Hisham section. These are online source-location checks only; individual report authentication, chain/source criticism and selected print collation remain open.
+
 ## Cross-book verification gates
 
 - [ ] Select and record the exact Qur'an/Mushaf edition.
