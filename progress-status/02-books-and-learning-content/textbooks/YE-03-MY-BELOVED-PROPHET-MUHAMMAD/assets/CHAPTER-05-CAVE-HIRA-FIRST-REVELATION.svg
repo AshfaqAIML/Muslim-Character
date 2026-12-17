@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+<title id="title">غارِ حرا اور پہلی وحی</title><desc id="desc">A symbolic mountain and cave illustration with a simple learning sequence for the first revelation. No Prophet, angel or human figure is depicted.</desc>
+<rect width="1200" height="660" rx="28" fill="#f1f5f6"/>
+<text x="600" y="62" text-anchor="middle" font-size="36" font-weight="700" fill="#26384a">غارِ حرا اور پہلی وحی</text>
+<path d="M80 520L320 220L440 380L650 130L900 430L1010 320L1160 520Z" fill="#c7c1b0" stroke="#918979" stroke-width="5" stroke-linejoin="round"/>
+<path d="M560 520Q580 410 650 360Q740 410 755 520Z" fill="#354149"/>
+<path d="M600 520Q615 442 650 420Q690 442 702 520Z" fill="#202b34"/>
+<path d="M642 360L650 328L658 360" fill="none" stroke="#d1b16e" stroke-width="6" stroke-linecap="round"/>
+<rect x="100" y="140" width="320" height="145" rx="20" fill="#fff" stroke="#d4dce0" stroke-width="3"/>
+<text x="260" y="190" text-anchor="middle" font-size="27" font-weight="700" fill="#26384a">غارِ حرا</text>
+<text x="260" y="235" text-anchor="middle" font-size="20" fill="#65747d">جبلِ نور کے مقام پر</text>
+<rect x="790" y="145" width="315" height="145" rx="20" fill="#fff" stroke="#d4dce0" stroke-width="3"/>
+<text x="947" y="195" text-anchor="middle" font-size="27" font-weight="700" fill="#26384a">پہلی وحی</text>
+<text x="947" y="240" text-anchor="middle" font-size="20" fill="#65747d">سورۃ العلق کی ابتدائی آیات</text>
+<path d="M420 215C490 240 520 280 580 330" fill="none" stroke="#ae8a4d" stroke-width="7" stroke-dasharray="12 10"/>
+<path d="M790 285C750 320 710 345 684 380" fill="none" stroke="#ae8a4d" stroke-width="7" stroke-dasharray="12 10"/>
+<text x="600" y="602" text-anchor="middle" font-size="18" fill="#6c7780">علامتی منظر — کسی نبی یا فرشتے کی تصویر یا جسمانی نمائندگی شامل نہیں۔</text>
+</svg>
