@@ -85,7 +85,14 @@ async function main() {
 
   const a02 = books.find((b) => b.code === "A02-01");
   const ye = books.find((b) => b.code === "YE-01");
+  const ye03 = books.find((b) => b.code === "YE-03");
   check("A02-01 exists", Boolean(a02));
+  check("YE-03 exists as an IN_PROGRESS public draft", ye03?.status === "IN_PROGRESS", `status ${ye03?.status}`);
+  check(
+    "YE-03 carries all 12 chapters as DRAFT",
+    ye03?.chapters.length === 12 && ye03.chapters.every((c) => c.status === "DRAFT"),
+    `${ye03?.chapters.filter((c) => c.status === "DRAFT").length ?? 0} drafted chapters`,
+  );
   check(
     "YE-01 exists (in-progress public draft)",
     ye?.status === "IN_PROGRESS",
@@ -166,6 +173,31 @@ async function main() {
   }
   check("all chapter blocks parse through Zod (chapterView)", parseFailures === 0);
 
+  // YE-03 must publish all twelve manuscripts and carry the image blocks
+  // extracted from the Markdown visual references.
+  const ye03ImageBlocks = ye03Book.chapters.flatMap((chapter) =>
+    chapter.blocks.filter((block) => block.type === "image"),
+  );
+  const ye03ImagePayloads = ye03ImageBlocks.map((block) => block.data as {
+    url?: unknown; alt?: unknown; caption?: unknown;
+  });
+  check(
+    "YE-03 contains the expected chapter image blocks",
+    ye03ImageBlocks.length >= 10,
+    `${ye03ImageBlocks.length} image blocks`,
+  );
+  check(
+    "YE-03 image blocks include secure URLs, alt text and captions",
+    ye03ImagePayloads.every((image) =>
+      typeof image.url === "string" &&
+      image.url.startsWith("https://") &&
+      typeof image.alt === "string" &&
+      image.alt.length > 0 &&
+      typeof image.caption === "string" &&
+      image.caption.length > 0,
+    ),
+  );
+
   // ------------------------------------------------------------------
   // 2. Route health
   // ------------------------------------------------------------------
@@ -173,6 +205,31 @@ async function main() {
   check("junk slug 404s at the proxy", junk.status === 404, `status ${junk.status}`);
   const upper = await get("/library/A02-01");
   check("uppercase slug 404s at the proxy", upper.status === 404, `status ${upper.status}`);
+
+  const ye03Chapter8 = ye03Book.chapters.find((chapter) => chapter.order === 8);
+  const ye03Chapter12 = ye03Book.chapters.find((chapter) => chapter.order === 12);
+  const ye03Page8 = await get(`/read/ye-03/${ye03Chapter8?.slug}`);
+  const ye03Page12 = await get(`/read/ye-03/${ye03Chapter12?.slug}`);
+  const firstYe03Image = ye03Chapter8?.blocks.find((block) => block.type === "image");
+  const firstYe03ImageData = firstYe03Image?.data as {
+    url?: string; alt?: string; caption?: string;
+  } | undefined;
+  check("YE-03 Chapter 8 opens in the public reader", ye03Page8.status === 200, `status ${ye03Page8.status}`);
+  check("YE-03 Chapter 12 opens in the public reader", ye03Page12.status === 200, `status ${ye03Page12.status}`);
+  check("YE-03 Chapter 8 carries the editorial-draft banner", ye03Page8.body.includes("Editorial draft"));
+  check(
+    "YE-03 image is rendered as an actual image element",
+    Boolean(firstYe03ImageData?.url && ye03Page8.body.includes(firstYe03ImageData.url)),
+  );
+  check(
+    "YE-03 image alt text and caption render",
+    Boolean(
+      firstYe03ImageData?.alt &&
+      firstYe03ImageData.caption &&
+      ye03Page8.body.includes(firstYe03ImageData.alt) &&
+      ye03Page8.body.includes(firstYe03ImageData.caption),
+    ),
+  );
 
   const unknownChapter = await get("/read/a02-01/an-unknown-chapter");
   check(
@@ -364,7 +421,7 @@ async function main() {
   // ------------------------------------------------------------------
   // 5. Metadata + 6. Link integrity
   // ------------------------------------------------------------------
-  const crawled = [page1, page5, page12, library, bookPage, yePage, yePage1, yePage11, yePage12, course, courseA01, home, unknownChapter, junk, upper];
+  const crawled = [page1, page5, page12, ye03Page8, ye03Page12, library, bookPage, yePage, yePage1, yePage11, yePage12, course, courseA01, home, unknownChapter, junk, upper];
   for (const page of crawled) {
     if (page.status >= 400) continue;
     collectLinks(page.body);
