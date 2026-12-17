@@ -16,9 +16,17 @@ See the repository-level [PENDING-WORK.md](../../../../PENDING-WORK.md), under *
 |---:|---|---|---|---|
 | 1 | اللہ تعالیٰ کون ہیں؟ | [Chapter 1](./CHAPTER-01-ALLAH-TAALA-KON-HAIN.md) | [Answer key](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial rewrite completed; review pending |
 | 2 | اللہ تعالیٰ ہمارے خالق ہیں | [Chapter 2](./CHAPTER-02-ALLAH-TAALA-HAMARE-KHALIQ-HAIN.md) | [Answer key](./answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial rewrite completed; review pending |
-| 3–10 | Existing A01 source chapters | Source transcriptions in [chapters](../chapters/README.md) | Pending | Full editorial rewrites pending |
+| 3 | اللہ تعالیٰ ایک ہیں | [Chapter 3](./CHAPTER-03-ALLAH-TAALA-EK-HAIN.md) | [Answer key](./answer-keys/CHAPTER-03-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
+| 4–10 | Existing A01 source chapters | Source transcriptions in [chapters](../chapters/README.md) | Pending | Full editorial rewrites pending |
 | 11 | ہم اللہ تعالیٰ کے اچھے بندے کیسے بنیں؟ | [New editorial draft](./CHAPTER-11-HOW-TO-BECOME-A-GOOD-SERVANT.md) | [Answer key](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | Drafted; review pending |
 | 12 | میرا عہد: اللہ تعالیٰ کے ساتھ میرا تعلق | [New editorial draft](./CHAPTER-12-MY-PROMISE-WITH-ALLAH.md) | [Answer key](./answer-keys/CHAPTER-12-ANSWER-KEY.md) | Drafted; review pending |
+
+## Editorial approach in Chapters 1–3
+
+- Chapter 3 develops Tawhid, exclusive worship of Allah, Surah al-Ikhlas, the Qur'anic account of Ibrahim عليه السلام and the Hadith teaching reported from Mu'adh ibn Jabal.
+- It distinguishes worship from ordinary human help, love and respect so children do not confuse everyday relationships with acts of worship.
+- It avoids inviting children to judge or label other people's faith.
+- Qur'anic Arabic is kept separate from child-friendly explanatory meanings; the latter are not presented as Kanz-ul-Iman.
 
 ## Editing principles used in Chapters 1–2
 
@@ -35,7 +43,8 @@ See the repository-level [PENDING-WORK.md](../../../../PENDING-WORK.md), under *
 - Source recovery and duplicate/missing-section audit: complete for the supplied DOCX.
 - Chapter 1–2 structural outline and source-reference locator audit: complete.
 - Chapter 1–2 first editorial rewrite and answer keys: drafted.
-- Chapters 3–10 full editorial rewrites: pending.
+- Chapter 3 first Urdu-first editorial rewrite and answer key: drafted; editorial, educational and scholarly review pending.
+- Chapters 4–10 full editorial rewrites: pending.
 - Source DOCX semantic heading/table restoration in the archive: pending.
 - Qur'an Arabic/translation comparison with approved Mushaf and Kanz-ul-Iman: pending.
 - Complete Hadith register and qualified Hadith review: pending.
