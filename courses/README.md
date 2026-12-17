@@ -18,7 +18,7 @@ The programme contains five schools and 36 permanent parent courses. The core pl
 | A04 | Qur'anic Sciences | 1 | Planned; no manuscript workspace found | Create course workspace after content commissioning |
 | A05 | Tafsir and Thematic Study | 3 | Planned; no manuscript workspace found | Plan three volumes |
 | A06 | Hadith and Sunnah | 2 | Planned; no manuscript workspace found | Plan two volumes |
-| A07 | Seerah and Shama'il | 3 | YE-03 child edition 2/12 chapters drafted; review pending | [YE-03](YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) |
+| A07 | Seerah and Shama'il | 3 | YE-03 child edition 12/12 first-draft chapters and answer keys; paused with review gates open | [YE-03](YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) |
 | A08 | Hanafi Fiqh | 3 | Planned; no manuscript workspace found | Plan three volumes |
 | B01 | Akhlaq | 1 | Planned; no manuscript workspace found | Planned |
 | B02 | Adab | 1 | Planned; no manuscript workspace found | Planned |
@@ -49,9 +49,20 @@ The programme contains five schools and 36 permanent parent courses. The core pl
 | E06 | Islamic Leadership and Governance | 1 | Planned; no manuscript workspace found | Planned |
 | E07 | Building the Muslim Future | 1 | Planned; no manuscript workspace found | Planned |
 
+## Young Explorers pathway editions — active workspaces
+
+These are age-specific books mapped to parent courses; they are not extra permanent parent-course IDs.
+
+| Book ID | Title | Placement | Current state |
+|---|---|---|---|
+| YE-01 | My First Journey to Knowing Allah | Year One · Term One | 12/12 chapter drafts; review pending |
+| YE-03 | My Beloved Prophet Muhammad ﷺ | Year One · Term Three | 12/12 chapter drafts and answer keys; PAUSED with handover saved |
+| YE-04 | Discovering Islam: My First Islamic Beliefs | Year One · Term Four | 1/12 chapter and answer key drafted; active production |
+| YE-02, YE-05–08 | Other Young Explorers titles | As listed in pathway plan | Planned / no workspace in this snapshot |
+
 ## Current production
 
-[Open the live course status dashboard](../progress-status/09-progress-tracking/course-status.md) for the chapter-by-chapter inventory of YE-01, A02 and YE-03, including separate answer-key links and the remaining review gates.
+[Open the live course status dashboard](../progress-status/09-progress-tracking/course-status.md) for the chapter-by-chapter inventory of YE-01, A02, YE-03 and YE-04, including separate answer-key links and the remaining review gates.
 
 ## Content-status definitions
 
@@ -72,4 +83,4 @@ A course can have all chapter drafts and still be incomplete as a textbook. Scho
 4. Use the separate answer key after completing a chapter's exercises.
 5. Check the live dashboard and course-specific completion status before describing a course as complete.
 
-**Current content-production workstream:** YE-03 — Chapter 3, *جوانی: سچائی، امانت اور حسنِ معاملہ*. Draft one complete chapter and a separate answer key at a time, then update the chapter index, course completion record and live dashboard.
+**Current content-production workstream:** YE-04 — *Discovering Islam: My First Islamic Beliefs*. Chapter 1 and its separate answer key are drafted. Continue with Chapter 2, then update the chapter index, completion record and live dashboard. YE-03 is paused with a saved handover.
