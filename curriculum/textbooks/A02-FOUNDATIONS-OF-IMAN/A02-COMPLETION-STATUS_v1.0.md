@@ -6,7 +6,7 @@
 **Academic level:** Foundation II–Intermediate  
 **Target age:** 11–18 years  
 **Updated:** 17 December 2026  
-**Status:** Chapters 1–12 drafted; whole-course review, final assessment and scholarly checks outstanding.
+**Status:** Twelve chapter drafts, twelve chapter answer keys, a cumulative assessment draft and a structural audit are complete. Whole-course source verification, qualified scholarly review and publication approval remain outstanding.
 
 ## Completed
 
@@ -38,7 +38,7 @@
 - Qur'anic Arabic in Chapters 1–9 is distinguished from editorial teaching explanations; those explanations are not labelled as Kanz-ul-Iman.
 - Selected Qur'anic and Hadith source locations have been identified and linked in the individual chapters.
 
-## Remaining work
+- A repository-level structural audit confirmed that all twelve chapter manuscripts and all twelve chapter answer keys are present. It also records the outstanding source, educational and scholarly review gates.\n- A cumulative 80-mark A02 assessment and a separate answer key have been drafted.\n\n## Remaining work
 
 | Workstream | Status | Remaining action |
 |---|---|---|
@@ -51,7 +51,7 @@
 | Hadith references | Selected locator checks | Record complete matn, narrator, variant, numbering edition, grading and grading authority |
 | Classical references | Titles identified | Select verified editions and relevant sections; do not guess page references |
 | Hanafi-Maturidi framing | Working orientation | Qualified scholarly review and advisory-board ratification |
-| Answer keys and final assessment | Partly drafted | Complete and standardise across all chapters |
+| Answer keys and final assessment | Twelve chapter keys and cumulative exam/key drafted | Check exam alignment, age suitability and marking consistency |
 | Final publication | Pending | Whole-course review, cumulative assessment, source audit, scholarly sign-off, bibliography and production package |
 
 ## Editorial safeguards
@@ -72,4 +72,4 @@
 - Keep Hanafi Fiqh, Maturidi Kalam and the South Asian Barelvi scholarly-historical tradition distinct in classification; do not imply all Hanafis are Maturidi or all Sunnis are Barelvi. Verify text attributions and avoid sectarian takfir.
 - Teach Qadar without fatalism or using destiny as an excuse for sin, oppression or negligence. Do not blame people for illness or hardship; technical discussions of human acts, kasb and divine will require qualified Hanafi-Maturidi review.
 
-**A02 is in progress. This file is not a scholarly certificate or a declaration that the course is complete.**
+**A02 has a complete first-draft chapter set and cumulative assessment draft. This file is not a scholarly certificate or a declaration that the course is publication-ready.**
