@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">انبیاء اور رسولوں پر ایمان — تعلیمی خاکہ</title>
+  <desc id="desc">غیر تصویری flow diagram جس میں دکھایا گیا ہے کہ اللہ تعالیٰ نے رسول بھیجے، رسولوں نے لوگوں کو توحید اور نیکی کی دعوت دی، اور لوگوں کو اللہ تعالیٰ کی عبادت اور اچھے عمل کی رہنمائی ملی۔ کوئی نبی یا رسول دکھایا نہیں گیا۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f7fb}.panel{fill:#fff;stroke:#d6deea;stroke-width:2}.header{fill:#183b56}.title{font:700 42px sans-serif;fill:#fff}.sub{font:400 22px sans-serif;fill:#e8f1f8}.head{font:700 30px sans-serif;fill:#183b56}.body{font:400 24px sans-serif;fill:#263747}.small{font:400 19px sans-serif;fill:#536477}.arrow{stroke:#2f6d77;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}.foot{font:400 18px sans-serif;fill:#536477}
+    </style>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M1,1 L10,6 L1,11" fill="none" stroke="#2f6d77" stroke-width="2"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="900"/>
+  <rect class="header" width="1200" height="160"/>
+  <text class="title" x="600" y="75" text-anchor="middle" direction="rtl">انبیاء اور رسولوں پر ایمان</text>
+  <text class="sub" x="600" y="120" text-anchor="middle" direction="rtl">اللہ تعالیٰ نے انسانوں کی رہنمائی کے لیے رسول بھیجے</text>
+
+  <rect class="panel" x="270" y="205" width="660" height="130" rx="24"/>
+  <text class="head" x="600" y="258" text-anchor="middle" direction="rtl">اللہ تعالیٰ کی طرف سے ہدایت</text>
+  <text class="small" x="600" y="300" text-anchor="middle" direction="rtl">وحی اور پیغام</text>
+
+  <path class="arrow" d="M600 340 L600 390" marker-end="url(#arr)"/>
+
+  <rect class="panel" x="270" y="400" width="660" height="135" rx="24"/>
+  <text class="head" x="600" y="455" text-anchor="middle" direction="rtl">انبیاء اور رسول علیہم السلام</text>
+  <text class="small" x="600" y="495" text-anchor="middle" direction="rtl">اللہ تعالیٰ کے چنے ہوئے بندے — پیغام پہنچانے والے</text>
+
+  <path class="arrow" d="M600 540 L600 590" marker-end="url(#arr)"/>
+
+  <rect class="panel" x="140" y="600" width="920" height="135" rx="24"/>
+  <text class="head" x="600" y="650" text-anchor="middle" direction="rtl">لوگوں کو دعوت اور رہنمائی</text>
+  <text class="body" x="600" y="700" text-anchor="middle" direction="rtl">اللہ تعالیٰ کی عبادت · سچائی · نیکی · انصاف · اچھے اخلاق</text>
+
+  <text class="foot" x="600" y="800" text-anchor="middle" direction="rtl">تمام انبیاء و رسل علیہم السلام پر ایمان اور ان کا احترام</text>
+  <text class="foot" x="600" y="840" text-anchor="middle" direction="rtl">یہ علامتی خاکہ ہے — کسی نبی یا رسول کی تصویر یا نمائندگی نہیں</text>
+</svg>
