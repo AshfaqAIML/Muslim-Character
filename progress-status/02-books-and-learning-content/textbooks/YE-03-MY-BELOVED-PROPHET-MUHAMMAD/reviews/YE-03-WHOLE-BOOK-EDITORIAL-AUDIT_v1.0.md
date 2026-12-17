@@ -54,7 +54,7 @@ This pass checked the twelve canonical Urdu chapter manuscripts for the presence
 
 Original repository-hosted SVG teaching diagrams exist for Chapters 8–12. Chapter-specific Wikimedia Commons photos/map references have creator/licence notes in assets/README.md. The reader image feature is implemented and the generated seed has passed CI verification with 14 image blocks and accessible alt text/captions.
 
-Chapters 1–7 now have chapter-specific original diagrams as well. The seven new SVGs use maps, timelines and symbolic concept cards rather than depicting any Prophet or angel. The image-aware reader sync must re-run to confirm these additional seven Markdown image blocks are generated and rendered. Never depict the Prophet ﷺ or another Prophet. Keep source, author and licence information for every external image.
+Chapters 1–7 now have chapter-specific original diagrams as well. The seven new SVGs use maps, timelines and symbolic concept cards rather than depicting any Prophet or angel. The image-aware reader sync has passed after the seven new diagrams were added; the generated reader seed contains 21 image blocks across all twelve chapters. Never depict the Prophet ﷺ or another Prophet. Keep source, author and licence information for every external image.
 
 The image renderer feature itself has a supporting system diagram at website/public/images/ye03-reader-image-pipeline.svg, and its implementation is documented in website/README.md.
 
