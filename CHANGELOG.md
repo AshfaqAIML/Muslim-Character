@@ -1,3 +1,8 @@
+## Unreleased — A02 cumulative assessment and whole-course audit
+- Added an 80-mark cumulative assessment covering all twelve A02 chapters, with separate answer key and marking guidance.
+- Added a whole-course structural/editorial audit. Repository verification confirms 12 chapter manuscripts and 12 chapter answer keys; the audit distinguishes this structural result from scholarly verification.
+- Updated the A02 README and completion status. Printed-source checks, qualified scholarly review, age-level review and publication approval remain pending.
+
 ## Unreleased — A02 Chapter 12: Sunni Aqeedah and the Hanafi-Maturidi Tradition
 - Added the Urdu-first final chapter with an introduction to Aqeedah, Sunni scholarly traditions, the difference between Fiqh and Kalam, the historical relationship between Hanafi jurisprudence and Maturidi theology, major scholars and works, and the South Asian Ahl-e-Sunnat/Barelvi context.
 - Added the Chapter 12 answer key and chapter-end references.
