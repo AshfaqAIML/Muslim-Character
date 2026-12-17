@@ -13,6 +13,12 @@ The locator inventory currently has 77 direct online links across all twelve cha
 
 ## Edition control — must be completed first
 
+**Candidate shortlist:** See [YE-03 Printed Edition Selection Proposal](./YE-03-PRINTED-EDITION-SELECTION-PROPOSAL_v1.0.md). It records publisher catalogue evidence for candidate Mushaf/Kanz-ul-Iman, Bukhari, Muslim, Tirmidhi and Ibn Hisham editions. The proposal is not evidence that any physical copy has been selected. Keep every row below as NOT SELECTED until cover, title page, publication page and sample cited page from the actual copy have been inspected.
+
+![YE-03 claim-to-source collation workflow](../assets/YE-03-SOURCE-COLLATION-WORKFLOW.svg)
+
+
+
 | Source family | Edition selected for this project | Publisher / editor | Year / impression | Volume format | Copy or scan available? | Status |
 |---|---|---|---|---|---|---|
 | Qur'an / Mushaf (Arabic text) | Not selected | — | — | — | No evidence recorded | BLOCKED |
