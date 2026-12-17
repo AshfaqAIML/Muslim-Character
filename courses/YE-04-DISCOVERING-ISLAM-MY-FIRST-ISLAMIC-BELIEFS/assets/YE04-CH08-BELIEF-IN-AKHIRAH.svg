@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">آخرت اور قیامت پر ایمان — تعلیمی خاکہ</title>
+  <desc id="desc">غیر تصویری خاکہ جس میں دنیا کی زندگی، موت، قیامت کے دن دوبارہ زندہ کیا جانا، اعمال کا حساب اور اللہ تعالیٰ کے انصاف کا ذکر ہے۔ کوئی قبر، موت یا آخرت کا غیبی منظر دکھایا نہیں گیا۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f7fb}.header{fill:#183b56}.panel{fill:#fff;stroke:#d6deea;stroke-width:2}.title{font:700 42px sans-serif;fill:#fff}.sub{font:400 22px sans-serif;fill:#e8f1f8}.head{font:700 28px sans-serif;fill:#183b56}.body{font:400 23px sans-serif;fill:#263747}.ref{font:400 18px sans-serif;fill:#536477}.disc{fill:#2f6d77}.number{font:700 23px sans-serif;fill:#fff}.arrow{stroke:#2f6d77;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}.foot{font:400 18px sans-serif;fill:#536477}
+    </style>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M1,1 L10,6 L1,11" fill="none" stroke="#2f6d77" stroke-width="2"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="900"/>
+  <rect class="header" width="1200" height="155"/>
+  <text class="title" x="600" y="75" text-anchor="middle" direction="rtl">آخرت اور قیامت پر ایمان</text>
+  <text class="sub" x="600" y="120" text-anchor="middle" direction="rtl">دنیا کی زندگی کے بعد آخرت کی زندگی</text>
+
+  <rect class="panel" x="180" y="190" width="840" height="110" rx="22"/>
+  <circle class="disc" cx="245" cy="245" r="28"/><text class="number" x="245" y="253" text-anchor="middle">1</text>
+  <text class="head" x="960" y="240" text-anchor="end" direction="rtl">دنیا کی زندگی</text>
+  <text class="ref" x="960" y="275" text-anchor="end" direction="rtl">نیکی اور اچھے اعمال کا موقع</text>
+
+  <path class="arrow" d="M600 305 L600 345" marker-end="url(#arr)"/>
+
+  <rect class="panel" x="180" y="355" width="840" height="110" rx="22"/>
+  <circle class="disc" cx="245" cy="410" r="28"/><text class="number" x="245" y="418" text-anchor="middle">2</text>
+  <text class="head" x="960" y="405" text-anchor="end" direction="rtl">موت</text>
+  <text class="ref" x="960" y="440" text-anchor="end" direction="rtl">آل عمران 3:185 — ہر جان کو موت آنی ہے</text>
+
+  <path class="arrow" d="M600 470 L600 510" marker-end="url(#arr)"/>
+
+  <rect class="panel" x="180" y="520" width="840" height="110" rx="22"/>
+  <circle class="disc" cx="245" cy="575" r="28"/><text class="number" x="245" y="583" text-anchor="middle">3</text>
+  <text class="head" x="960" y="570" text-anchor="end" direction="rtl">قیامت اور دوبارہ زندہ کیا جانا</text>
+  <text class="ref" x="960" y="605" text-anchor="end" direction="rtl">الحج 22:7</text>
+
+  <path class="arrow" d="M600 635 L600 675" marker-end="url(#arr)"/>
+
+  <rect class="panel" x="180" y="685" width="400" height="105" rx="22"/>
+  <circle class="disc" cx="235" cy="737" r="27"/><text class="number" x="235" y="745" text-anchor="middle">4</text>
+  <text class="head" x="535" y="730" text-anchor="end" direction="rtl">اعمال کا حساب</text>
+  <text class="ref" x="535" y="765" text-anchor="end" direction="rtl">الزلزال 99:6–8</text>
+
+  <rect class="panel" x="620" y="685" width="400" height="105" rx="22"/>
+  <circle class="disc" cx="675" cy="737" r="27"/><text class="number" x="675" y="745" text-anchor="middle">5</text>
+  <text class="head" x="975" y="730" text-anchor="end" direction="rtl">اللہ تعالیٰ کا انصاف</text>
+  <text class="ref" x="975" y="765" text-anchor="end" direction="rtl">الانبیاء 21:47</text>
+
+  <text class="foot" x="600" y="840" text-anchor="middle" direction="rtl">ہم نیکی، امید، ذمہ داری اور انصاف کے ساتھ زندگی گزارتے ہیں۔</text>
+</svg>
