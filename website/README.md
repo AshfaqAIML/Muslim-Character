@@ -58,7 +58,7 @@ YE-03 chapter Markdown can include credited image references. The extraction
 script converts each image into a validated `image` content block with an
 approved HTTPS URL, accessible alt text and a caption. The reader renders the
 image responsively; creator and licence details remain in the textbook's
-[visual asset register](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/assets/README.md).
+[visual asset register](../progress-status/02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/assets/README.md).
 
 ![YE-03 image-content pipeline](./public/images/ye03-reader-image-pipeline.svg)
 
