@@ -404,11 +404,14 @@ def parse_chapter(path: Path) -> dict:
             raw_url = image_match.group(2).strip()
             caption = strip_md(image_match.group(3)) if image_match.group(3) else ""
             next_idx = i + 1
-            if next_idx < len(lines):
-                italic_match = ITALIC_LINE_RE.match(lines[next_idx].strip())
+            caption_idx = next_idx
+            while caption_idx < len(lines) and not lines[caption_idx].strip():
+                caption_idx += 1
+            if caption_idx < len(lines):
+                italic_match = ITALIC_LINE_RE.match(lines[caption_idx].strip())
                 if italic_match:
                     caption = strip_md(italic_match.group(1))
-                    next_idx += 1
+                    next_idx = caption_idx + 1
             blocks.append(
                 {
                     "type": "image",
