@@ -9,7 +9,7 @@
 
 ## موجودہ حیثیت
 
-YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل اور باب دوم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔
+YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل تا باب چہارم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔
 
 یہ ابتدائی مسودہ ہے؛ کتاب کو مطبوعہ مصادر سے مکمل طور پر collate، علماء سے منظور یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -34,6 +34,9 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 - [Chapter 3 — اللہ تعالیٰ پر ایمان](./chapters/CHAPTER-03-BELIEF-IN-ALLAH.md)
 - [Chapter 3 answer key](./chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
 - [Chapter 3 visual — Belief in Allah](./assets/YE04-CH03-BELIEF-IN-ALLAH.svg)
+- [Chapter 4 — فرشتوں پر ایمان](./chapters/CHAPTER-04-BELIEF-IN-ANGELS.md)
+- [Chapter 4 answer key](./chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Chapter 4 visual — Belief in Angels](./assets/YE04-CH04-BELIEF-IN-ANGELS.svg)
 - [Visual assets and credits](./assets/README.md)
 
 ## Editorial rules
