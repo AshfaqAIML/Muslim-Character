@@ -23,6 +23,7 @@
 import { PrismaClient } from "@prisma/client";
 import { a02Book } from "../prisma/seed-data/a02-book";
 import { ye01Book } from "../prisma/seed-data/ye01-book";
+import { ye03Book } from "../prisma/seed-data/ye03-book";
 import { chapterView, listBooks } from "../src/lib/library";
 
 const prisma = new PrismaClient();
@@ -69,15 +70,16 @@ async function main() {
   // 1. Data
   // ------------------------------------------------------------------
   const books = await listBooks();
-  // The planned-catalogue task extended the library: 2 readable manuscripts
-  // (A02-01, YE-01) + 93 PLANNED placeholders from the approved planning
-  // documents (scripts/verify-planned-catalogue.ts covers those in depth).
+  // The planned-catalogue task and the YE-03 manuscript sync (CAT-03)
+  // extended the library: 3 readable manuscripts (A02-01, YE-01, YE-03)
+  // + 92 PLANNED placeholders from the approved planning documents
+  // (scripts/verify-planned-catalogue.ts covers those in depth).
   const readable = books.filter(
     (b) => b.status === "PUBLISHED" || b.status === "IN_PROGRESS",
   );
   check(
-    "library lists the two manuscripts plus the planned catalogue",
-    readable.length === 2 && books.length === 95,
+    "library lists the three manuscripts plus the planned catalogue",
+    readable.length === 3 && books.length === 95,
     `readable=${readable.length}, total=${books.length}`,
   );
 
@@ -104,10 +106,11 @@ async function main() {
   const planned = a02?.chapters.filter((c) => c.status === "PLANNED") ?? [];
   check("all 12 chapters drafted, none planned", drafted.length === 12 && planned.length === 0);
 
-  // Blocks match the seed data exactly (verbatim conversion) — both books
+  // Blocks match the seed data exactly (verbatim conversion) — all books
   const seedBooks = [
     { code: "A02-01", seed: a02Book },
     { code: "YE-01", seed: ye01Book },
+    { code: "YE-03", seed: ye03Book },
   ] as const;
   for (const { code, seed } of seedBooks) {
     const blockCount = await prisma.contentBlock.count({
@@ -151,7 +154,7 @@ async function main() {
   // included — listBooks returns chapters without block rows)
   let parseFailures = 0;
   const withBlocks = await prisma.chapter.findMany({
-    where: { book: { code: { in: ["A02-01", "YE-01"] } }, status: "DRAFT" },
+    where: { book: { code: { in: ["A02-01", "YE-01", "YE-03"] } }, status: "DRAFT" },
     include: { blocks: { orderBy: { order: "asc" } }, lessons: true },
   });
   for (const chapter of withBlocks) {

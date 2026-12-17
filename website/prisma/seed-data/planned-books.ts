@@ -8,15 +8,12 @@
  *   - curriculum/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md: per course
  *     the planned core-textbook title, the complete chapter list and the
  *     volume recommendation.
- *   - curriculum/textbooks/YE-03-.../BOOK_SPECIFICATION_AND_PROPOSED_TOC_
- *     v1.0.md: the approved twelve-chapter TOC (Urdu titles) for YE-03.
- *
+
  * Placeholder policy (books/README.md section 8 — "a planned title is not a
  * manuscript"): every entry below is a PLANNED catalogue row. Chapters exist
  * only where an approved outline exists — the catalogue's per-course chapter
- * lists and YE-03's TOC. No lessons, blocks or religious content are seeded.
- * Summaries and descriptions are structural status notes, not educational
- * content.
+ * lists. No lessons, blocks or religious content are seeded. Summaries and
+ * descriptions are structural status notes, not educational content.
  *
  * Code conventions (documented in books/README.md):
  *   - Single-volume core textbook: <COURSE>-01 (upgrades in place when a
@@ -25,10 +22,12 @@
  *     catalogue assigns no chapters to volumes; future real volumes take
  *     <COURSE>-01..NN so codes never collide).
  *   - Pathway editions:           <PATHWAY-ID>, matching the existing YE-01.
- *   - A02 and YE-01 are skipped: real manuscripts already exist.
+ *   - A02, YE-01 and YE-03 are skipped: real manuscripts already exist
+ *     (YE-03's drafted chapters and planned outline rows are seeded from
+ *     ye03-book.ts).
  *
- * Total: 93 planned books (35 core textbooks +
- * 58 pathway editions) carrying 505 planned
+ * Total: 92 planned books (35 core textbooks +
+ * 57 pathway editions) carrying 493 planned
  * chapter rows.
  */
 
@@ -3479,91 +3478,6 @@ export const plannedBooks: PlannedBookSeed[] = [
     "pathwayCode": "YE",
     "order": 100,
     "chapters": []
-  },
-  {
-    "code": "YE-03",
-    "slug": "ye-03",
-    "title": "میرے محبوب نبی حضرت محمد ﷺ",
-    "titleLang": "ur",
-    "summary": "My Beloved Prophet Muhammad ﷺ — the planned Young Explorers introductory Seerah book. The book specification and twelve-chapter outline exist, and chapters 1–3 are first editorial drafts in the manuscript workspace; they enter the reader after editorial checks. No scholarly review has taken place yet.",
-    "description": "YE-03 (میرے محبوب نبی حضرت محمد ﷺ) introduces Young Explorers (ages 7–10) to the blessed life of Prophet Muhammad ﷺ — his call, the major events of his life, his mercy, truthfulness, trustworthiness, worship, family conduct and beautiful character — placed in Year One, Term Three of the pathway. The specification and the twelve-chapter outline below are an approved editorial proposal, not a finished curriculum: chapters 1–3 exist as first editorial drafts with separate answer keys in the manuscript workspace, and chapters 4–12 are not started. Nothing in this book has been verified against printed editions or reviewed by qualified scholars. Course mapping follows the documented working crosswalk to A07 (Seerah and Shama'il).",
-    "courseCode": "A07",
-    "pathwayCode": "YE",
-    "order": 101,
-    "chapters": [
-      {
-        "order": 1,
-        "slug": "arab-and-makkah",
-        "title": "عرب کا تعارف اور مکہ مکرمہ",
-        "titleLang": "ur"
-      },
-      {
-        "order": 2,
-        "slug": "birth-and-childhood",
-        "title": "ولادتِ مبارک اور بچپن",
-        "titleLang": "ur"
-      },
-      {
-        "order": 3,
-        "slug": "youth-truthfulness-and-trust",
-        "title": "جوانی: سچائی، امانت اور حسنِ معاملہ",
-        "titleLang": "ur"
-      },
-      {
-        "order": 4,
-        "slug": "life-with-hazrat-khadijah",
-        "title": "حضرت خدیجہ رضی اللہ عنہا کے ساتھ زندگی",
-        "titleLang": "ur"
-      },
-      {
-        "order": 5,
-        "slug": "cave-hira-and-first-revelation",
-        "title": "غارِ حرا اور پہلی وحی",
-        "titleLang": "ur"
-      },
-      {
-        "order": 6,
-        "slug": "beginning-of-dawah",
-        "title": "دعوتِ اسلام کا آغاز",
-        "titleLang": "ur"
-      },
-      {
-        "order": 7,
-        "slug": "trials-in-makkah-and-hijrah-to-abyssinia",
-        "title": "مکہ میں آزمائشیں اور ہجرتِ حبشہ",
-        "titleLang": "ur"
-      },
-      {
-        "order": 8,
-        "slug": "isra-miraj-and-call-to-madinah",
-        "title": "اسراء و معراج اور مدینہ کی طرف دعوت",
-        "titleLang": "ur"
-      },
-      {
-        "order": 9,
-        "slug": "hijrah-to-madinah",
-        "title": "ہجرتِ مدینہ",
-        "titleLang": "ur"
-      },
-      {
-        "order": 10,
-        "slug": "life-in-madinah",
-        "title": "مدینہ میں زندگی اور اسلامی معاشرہ",
-        "titleLang": "ur"
-      },
-      {
-        "order": 11,
-        "slug": "shama-il-of-the-prophet",
-        "title": "شمائلِ نبوی ﷺ: رحمت، عبادت اور بہترین اخلاق",
-        "titleLang": "ur"
-      },
-      {
-        "order": 12,
-        "slug": "opening-of-makkah-and-legacy",
-        "title": "فتح مکہ، حجۃ الوداع اور آپ ﷺ کی میراث",
-        "titleLang": "ur"
-      }
-    ]
   },
   {
     "code": "YE-04",

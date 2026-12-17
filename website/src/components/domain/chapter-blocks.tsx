@@ -62,7 +62,7 @@ function BlockArabic({ block }: { block: ParsedBlock }) {
     <blockquote
       lang="ar"
       dir="rtl"
-      className="mx-auto max-w-[52ch] py-3 text-center font-arabic text-[1.35em] leading-[2.3] text-foreground"
+      className="mx-auto max-w-[52ch] whitespace-pre-line py-3 text-center font-arabic text-[1.35em] leading-[2.3] text-foreground"
     >
       ﴿&nbsp;{text}&nbsp;﴾
     </blockquote>

@@ -146,7 +146,7 @@ export default async function BookPage({ params }: BookPageProps) {
                 dir={bookTitleLang === "ur" ? "rtl" : "ltr"}
                 className={
                   bookTitleLang === "ur"
-                    ? "mt-4 font-urdu text-3xl leading-[2] text-foreground md:text-4xl md:leading-[2]"
+                    ? "mt-4 pb-3 font-urdu text-3xl leading-[2] text-foreground md:pb-4 md:text-4xl md:leading-[2]"
                     : "mt-4 font-serif text-3xl font-semibold leading-tight tracking-tight text-foreground md:text-4xl"
                 }
               >

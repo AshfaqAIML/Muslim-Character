@@ -1,24 +1,26 @@
 #!/usr/bin/env python3
 """
-Live verification — planned-catalogue placeholders on the production site.
+Live verification — planned-catalogue placeholders and the YE-03
+manuscript sync on the production site.
 
-Run after the deployment that ships the planned-catalogue seed:
+Run after the deployment that ships the YE-03 manuscript-sync seed:
   python3 website/scripts/verify-planned-live.py
 
 Checks (all against https://muslim-character.vercel.app):
-  1. Public regressions: home, library, the two readable manuscripts.
+  1. Public regressions: home, library, the three readable manuscripts.
   2. Library placeholder scope: "Reading now" / "In preparation" grouping,
-     the 95-book / 505-chapter catalogue stats, links to placeholder pages.
-  3. YE-03 placeholder page: Urdu title, in-preparation banner, 12 planned
-     chapters, A07 course link.
+     the 95-book / 529-chapter catalogue stats, links to placeholder pages.
+  3. YE-03 public draft: Urdu title, editorial-draft banner, 4 drafted
+     chapters readable, 8 planned outline rows, A07 course link.
   4. A05 course-level multi-volume placeholder: English title, volume plan,
      13 planned outline rows.
   5. Course pages assemble teaching outlines from placeholders (A07) and
      link their pathway editions.
   6. Pathway pages list their full planned book lists (Young Explorers).
   7. Honesty gates: a planned chapter never opens in the reader (the
-     branded not-found body inside the PPR 200 shell), and the editorial
-     drafts keep their honest banner.
+     branded not-found body inside the PPR 200 shell), the drafted
+     chapters keep their honest banner, and the planned outline rows stay
+     clearly planned.
 """
 
 import sys
@@ -73,8 +75,10 @@ def main():
         and "planned catalogue" in body,
     )
     check(
-        "library carries the full catalogue stats (95 books, 505 chapters)",
-        "95 books in the catalogue" in body and "505 chapters listed" in body,
+        "library carries the full catalogue stats (95 books, 529 chapters, 3 readable)",
+        "95 books in the catalogue" in body
+        and "529 chapters listed" in body
+        and "3 titles readable now" in body,
     )
     check(
         "library links placeholder pages (ye-03, a05, a01-01, af-14)",
@@ -85,26 +89,37 @@ def main():
         body.find('href="/library/ye-01"') < body.find('href="/library/a01-01"'),
     )
 
-    # ---- 3. YE-03 placeholder --------------------------------------------
+    # ---- 3. YE-03 public draft (CAT-03 manuscript sync) ------------------
     status, body = get("/library/ye-03")
     check("GET /library/ye-03 -> 200", status == 200, f"status={status}")
     check(
-        "YE-03 shows the Urdu title and in-preparation banner",
-        "میرے محبوب نبی حضرت محمد ﷺ" in body and "In preparation" in body,
+        "YE-03 shows the Urdu title with the draft-chapters badge",
+        "میرے محبوب نبی حضرت محمد ﷺ" in body and "Draft chapters" in body,
     )
     check(
-        "YE-03 lists its 12 planned chapters with Urdu titles",
-        body.count(">Planned<") >= 12
-        and "عرب کا تعارف اور مکہ مکرمہ" in body
-        and "فتح مکہ" in body,
+        "YE-03 shows the editorial-draft banner under scholarly review",
+        "under scholarly review" in body,
+    )
+    check(
+        "YE-03 links its 6 drafted chapters into the reader",
+        body.count(">Editorial draft<") >= 6
+        and 'href="/read/ye-03/arab-and-makkah"' in body
+        and 'href="/read/ye-03/youth-honesty-and-trust"' in body
+        and 'href="/read/ye-03/khadijah-marriage-and-support"' in body
+        and 'href="/read/ye-03/cave-hira-first-revelation"' in body
+        and 'href="/read/ye-03/beginning-of-islamic-call"' in body,
+    )
+    check(
+        "YE-03 keeps its 6 planned outline rows clearly planned",
+        body.count(">Planned<") >= 6 and "مکہ میں آزمائشیں اور ہجرتِ حبشہ" in body,
+    )
+    check(
+        "YE-03 offers the Start reading button",
+        "Start reading" in body,
     )
     check(
         "YE-03 links to parent course A07 (working crosswalk)",
         'href="/courses/a07-seerah-and-shamail"' in body,
-    )
-    check(
-        "YE-03 offers no Start reading button",
-        "Start reading" not in body,
     )
 
     # ---- 4. A05 course-level placeholder ---------------------------------
@@ -145,14 +160,32 @@ def main():
     )
 
     # ---- 7. Honesty gates ---------------------------------------------------
-    status, body = get("/read/ye-03/arab-and-makkah")
+    status, body = get("/read/ye-03/trials-in-makkah-and-hijrah-to-abyssinia")
     check(
         "a planned chapter never opens in the reader (branded not-found body)",
         status == 200 and "Page not found" in body,  # PPR 200 shell, documented
     )
+    status, body = get("/read/ye-03/cave-hira-first-revelation")
+    check(
+        "drafted YE-03 chapter 5 opens with the first-revelation verses",
+        status == 200
+        and "Editorial draft" in body
+        and "غارِ حرا اور پہلی وحی" in body
+        and "ٱقْرَأْ" in body,
+    )
+    status, body = get("/read/ye-03/arab-and-makkah")
+    check(
+        "drafted YE-03 chapter 1 opens with the honest editorial-draft banner",
+        status == 200 and "Editorial draft" in body and "عرب کا تعارف اور مکہ مکرمہ" in body,
+    )
+    status, body = get("/read/ye-03/khadijah-marriage-and-support")
+    check(
+        "drafted YE-03 chapter 4 opens and cites its sources",
+        status == 200 and "حوالہ: صحیح البخاری" in body and "sunnah.com" in body,
+    )
     status, body = get("/library/ye-03")
     check(
-        "planned placeholder pages are honest about scholarship",
+        "the YE-03 page is honest about scholarship",
         "qualified scholarly review" in body or "scholarly review" in body,
     )
 

@@ -18,25 +18,31 @@ const sizes = {
   sm: {
     wrap: "w-36",
     title: "text-base leading-[1.9]",
+    titleHonorific: "text-sm leading-[1.8]",
     code: "text-[10px]",
     star: "size-3.5",
     pad: "px-5 py-5",
+    padHonorific: "px-5 py-4",
     gap: "gap-3",
   },
   md: {
     wrap: "w-44",
     title: "text-2xl leading-[2]",
+    titleHonorific: "text-xl leading-[1.8]",
     code: "text-xs",
     star: "size-4",
     pad: "px-6 py-7",
+    padHonorific: "px-6 py-5",
     gap: "gap-4",
   },
   lg: {
     wrap: "w-56",
     title: "text-3xl leading-[2]",
+    titleHonorific: "text-2xl leading-[1.8]",
     code: "text-sm",
     star: "size-5",
     pad: "px-6 py-7",
+    padHonorific: "px-6 py-5",
     gap: "gap-4",
   },
 } as const;
@@ -58,6 +64,10 @@ export function BookCover({
 }: BookCoverProps) {
   const s = sizes[size];
   const isRtl = titleLang === "ur" || titleLang === "ar" || titleLang === "fa";
+  // Titles carrying the Prophetic honorific ligature (ﷺ, U+FDFA) step down
+  // one type size: its stacked descender paints well below the line box and
+  // a full-size three-line title collides with the code label at the foot.
+  const hasHonorific = title.includes("\uFDFA");
 
   return (
     <figure
@@ -79,7 +89,10 @@ export function BookCover({
       <PatternCorner className="absolute end-4 bottom-4 size-5 text-gold-400/70" flipX flipY />
 
       <figcaption
-        className={cn("relative flex h-full flex-col items-center justify-between", s.pad)}
+        className={cn(
+          "relative flex h-full flex-col items-center justify-between",
+          hasHonorific ? s.padHonorific : s.pad,
+        )}
       >
         <span className="font-sans text-[10px] font-semibold uppercase tracking-[0.25em] text-gold-300/90">
           The Muslim Generation
@@ -93,8 +106,11 @@ export function BookCover({
             className={cn(
               // Fixed ivory on the printed emerald cover — never theme tokens
               "font-urdu text-brand-50 [text-shadow:0_1px_2px_rgb(0_0_0/0.25)]",
-              isRtl ? "" : "font-serif",
-              s.title,
+              // Nastaliq honorific ligatures (ﷺ) paint below their line box;
+              // the padding keeps the deep descenders off the code label
+              isRtl && "pb-2",
+              !isRtl && "font-serif",
+              hasHonorific ? s.titleHonorific : s.title,
             )}
           >
             {title}

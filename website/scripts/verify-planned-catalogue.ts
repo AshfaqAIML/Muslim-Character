@@ -3,17 +3,20 @@
  * planned-books scope seeded from the approved planning documents.
  *
  * Verifies (database only; no server required):
- *   1. Structure: 36 courses (all PLANNED), 95 books (93 PLANNED
- *      placeholders + 2 IN_PROGRESS public drafts), 529 chapters
- *      (505 PLANNED placeholders + 24 DRAFT manuscript chapters).
+ *   1. Structure: 36 courses (all PLANNED), 95 books (92 PLANNED
+ *      placeholders + 3 IN_PROGRESS public drafts), 529 chapters
+ *      (499 PLANNED placeholder/outline rows + 30 DRAFT manuscript
+ *      chapters).
  *   2. Placeholder purity: no planned book carries content blocks,
  *      lessons or publishedAt; every planned chapter is PLANNED with no
  *      blocks and no reading time; planned books own no Volume rows.
  *   3. Fidelity to the seed data: per-book chapter counts, orders,
  *      titles and slugs match prisma/seed-data/planned-books.ts exactly.
  *   4. Linkage: every planned book with a courseCode/pathwayCode is
- *      linked to the right Course/LearningPathway rows; YE-03 links to
- *      A07 (documented working crosswalk) and the YE pathway.
+ *      linked to the right Course/LearningPathway rows; YE-03 (the
+ *      CAT-03 manuscript sync) is IN_PROGRESS, linked to A07 (documented
+ *      working crosswalk) and the YE pathway, with chapters 1–6 as
+ *      DRAFT manuscript rows and chapters 7–12 as PLANNED outline rows.
  *   5. Uniqueness: book codes, book slugs and (bookId, chapter order)
  *      pairs are unique; chapter slugs unique within each book.
  *   6. Freeze-rule safety: re-seeding does not alter statuses (asserted
@@ -27,6 +30,7 @@ import { PrismaClient } from "@prisma/client";
 import { plannedBooks } from "../prisma/seed-data/planned-books";
 import { a02Book } from "../prisma/seed-data/a02-book";
 import { ye01Book } from "../prisma/seed-data/ye01-book";
+import { ye03Book } from "../prisma/seed-data/ye03-book";
 
 const prisma = new PrismaClient();
 
@@ -55,9 +59,9 @@ async function main() {
 
   const bookCount = await prisma.book.count();
   check(
-    "95 books (2 manuscripts + 93 planned placeholders)",
-    bookCount === 2 + plannedBooks.length,
-    `count=${bookCount}, expected=${2 + plannedBooks.length}`,
+    "95 books (3 manuscripts + 92 planned placeholders)",
+    bookCount === 3 + plannedBooks.length,
+    `count=${bookCount}, expected=${3 + plannedBooks.length}`,
   );
 
   const books = await prisma.book.findMany({
@@ -72,14 +76,16 @@ async function main() {
   const plannedRows = books.filter((b) => b.status === "PLANNED");
   const draftRows = books.filter((b) => b.status === "IN_PROGRESS");
   check(
-    "exactly 93 PLANNED books",
-    plannedRows.length === plannedBooks.length && plannedRows.length === 93,
+    "exactly 92 PLANNED books",
+    plannedRows.length === plannedBooks.length && plannedRows.length === 92,
     `planned=${plannedRows.length}`,
   );
   check(
-    "the two manuscripts remain IN_PROGRESS public drafts",
-    draftRows.length === 2 &&
-      ["A02-01", "YE-01"].every((code) => byCode.get(code)?.status === "IN_PROGRESS"),
+    "the three manuscripts remain IN_PROGRESS public drafts",
+    draftRows.length === 3 &&
+      ["A02-01", "YE-01", "YE-03"].every(
+        (code) => byCode.get(code)?.status === "IN_PROGRESS",
+      ),
     draftRows.map((b) => b.code).join(", "),
   );
 
@@ -87,7 +93,8 @@ async function main() {
   const expectedChapters =
     plannedBooks.reduce((sum, b) => sum + b.chapters.length, 0) +
     a02Book.chapters.length +
-    ye01Book.chapters.length;
+    ye01Book.chapters.length +
+    ye03Book.chapters.length;
   check(
     `chapter total matches seed data (${expectedChapters})`,
     chapterCount === expectedChapters,
@@ -175,18 +182,64 @@ async function main() {
     mismatches.slice(0, 5).join("; ") || "all correct",
   );
 
+  // ---- 4b. YE-03 — the CAT-03 manuscript sync ----------------------------
   const ye03 = byCode.get("YE-03");
+  const ye03Drafted = ye03Book.chapters.filter((c) => c.status === "DRAFT");
+  const ye03Planned = ye03Book.chapters.filter((c) => c.status === "PLANNED");
   check(
-    "YE-03: 12 planned chapters with Urdu titles, linked to A07 and the YE pathway",
+    "YE-03: IN_PROGRESS public draft linked to A07 and the YE pathway",
     Boolean(
       ye03 &&
-        ye03.chapters.length === 12 &&
-        ye03.chapters.every((c) => c.status === "PLANNED") &&
+        ye03.status === "IN_PROGRESS" &&
         ye03.course?.code === "A07" &&
-        ye03.pathway?.code === "YE" &&
-        /[\u0600-\u06FF]/.test(ye03.chapters[0].title),
+        ye03.pathway?.code === "YE",
     ),
-    ye03 ? `${ye03.chapters.length} chapters, first="${ye03.chapters[0].title}"` : "missing",
+    ye03 ? `status=${ye03.status}, course=${ye03.course?.code}, pathway=${ye03.pathway?.code}` : "missing",
+  );
+  check(
+    `YE-03: ${ye03Drafted.length} drafted chapters carry blocks and reading time`,
+    Boolean(
+      ye03 &&
+        ye03.chapters.filter((c) => c.status === "DRAFT").length === ye03Drafted.length &&
+        ye03Drafted.every((seed) => {
+          const row = ye03.chapters.find((c) => c.order === seed.order);
+          return Boolean(
+            row &&
+              row.slug === seed.slug &&
+              row.title === seed.title &&
+              row.blocks.length === seed.blocks.length &&
+              row.readingMinutes !== null,
+          );
+        }),
+    ),
+    ye03
+      ? `drafted=${ye03.chapters.filter((c) => c.status === "DRAFT").length}, expected=${ye03Drafted.length}`
+      : "missing",
+  );
+  check(
+    `YE-03: ${ye03Planned.length} planned outline rows carry no blocks`, 
+    Boolean(
+      ye03 &&
+        ye03.chapters.filter((c) => c.status === "PLANNED").length === ye03Planned.length &&
+        ye03Planned.every((seed) => {
+          const row = ye03.chapters.find((c) => c.order === seed.order);
+          return Boolean(
+            row &&
+              row.slug === seed.slug &&
+              row.title === seed.title &&
+              row.blocks.length === 0 &&
+              row.readingMinutes === null &&
+              row.publishedAt === null,
+          );
+        }),
+    ),
+    ye03
+      ? `planned=${ye03.chapters.filter((c) => c.status === "PLANNED").length}, expected=${ye03Planned.length}`
+      : "missing",
+  );
+  check(
+    "YE-03 planned placeholder retired from the planned-books catalogue",
+    !plannedBooks.some((b) => b.code === "YE-03"),
   );
 
   // ---- 5. Uniqueness -----------------------------------------------------

@@ -23,12 +23,18 @@
  *     planned chapters 10–12 from the approved catalogue sequence. See
  *     prisma/seed-data/a02-book.ts, scripts/extract-book-seed.py and the
  *     public-draft reading decision (docs/decisions/0003).
+ *   - The YE-03 book (CAT-03 manuscript sync): chapters 1–6 as DRAFT
+ *     content blocks converted verbatim from the owner's first-pass
+ *     Urdu editorial rewrites, plus chapters 7–12 as PLANNED outline
+ *     rows from the approved twelve-chapter TOC. See prisma/seed-data/
+ *     ye03-book.ts, scripts/extract-ye03-book-seed.py and the public-draft
+ *     reading decision (docs/decisions/0003).
  *   - The planned-books catalogue: PLANNED placeholder rows for every
  *     title in the approved planning documents (books/README.md v1.0) —
- *     35 core-textbook placeholders and 58 pathway editions, with
+ *     35 core-textbook placeholders and 57 pathway editions, with
  *     chapter placeholders wherever an approved outline exists (the
- *     catalogue's per-course complete chapter lists and YE-03's approved
- *     TOC). No lessons, blocks or religious content. See prisma/
+ *     catalogue's per-course complete chapter lists). No lessons, blocks
+ *     or religious content. See prisma/
  *     seed-data/planned-books.ts and scripts/extract-planned-books-seed.py.
  *   - System data: languages (ur, ar, en), the seven roles, a starter
  *     permission set and the system administrator identity that carries
@@ -38,8 +44,8 @@
  * What this deliberately does NOT seed: lessons, Quran/Hadith reference
  * rows, real user accounts, assessments, learning resources — those are
  * created through the CMS and authentication flows in later phases.
- * (Chapter content is seeded for YE-01 and A02-01 only, verbatim from the
- * preserved manuscripts.)
+ * (Chapter content is seeded for YE-01, A02-01 and YE-03 only, verbatim
+ * from the preserved manuscripts.)
  *
  * The script is idempotent (upsert by unique key). Status fields are only
  * set on create, never on update, so reseeding can never revert a course
@@ -50,6 +56,7 @@ import { PrismaClient } from "@prisma/client";
 import { catalogueCourses } from "./seed-data/catalogue";
 import { a02Book } from "./seed-data/a02-book";
 import { ye01Book } from "./seed-data/ye01-book";
+import { ye03Book } from "./seed-data/ye03-book";
 import { plannedBooks } from "./seed-data/planned-books";
 import { serializeStringList } from "../src/lib/validation/common";
 
@@ -567,18 +574,155 @@ async function main() {
   }
 
   // ------------------------------------------------------------------
+  // YE-03 — My Beloved Prophet Muhammad ﷺ (public editorial draft, partial)
+  //
+  // The owner's first drafting pass covers Chapters 1–6 (editorial
+  // rewrites + separate answer keys; answer keys are teacher material
+  // and stay out of the reader). The drafted chapters enter as DRAFT
+  // content blocks converted verbatim by scripts/extract-ye03-book-seed.py
+  // — the same manuscript-sync rules as YE-01 and A02-01 (decision
+  // docs/decisions/0003-public-draft-reading.md):
+  //
+  //   - The seed SYNCS content (title, slug, summary, reading time,
+  //     blocks) to the preserved manuscripts, so the owner's corrections
+  //     reach the database.
+  //   - STATUS is never written on existing rows except two one-way
+  //     upgrades: the book PLANNED→IN_PROGRESS draft-reading upgrade and
+  //     the chapter PLANNED→DRAFT placeholder upgrade. A book or chapter
+  //     that has moved into review or publication is frozen entirely —
+  //     review decisions always survive reseeding.
+  //
+  // Chapters 7–12 are seeded as PLANNED outline rows from the approved
+  // twelve-chapter TOC (the former planned-books placeholder rows,
+  // matched and upgraded in place by order). When the owner drafts
+  // further chapters, regenerating the seed data promotes them the same
+  // way. Course mapping follows the documented working crosswalk to A07
+  // (Seerah and Shama'il); the pathway placement is Young Explorers.
+  // ------------------------------------------------------------------
+  const courseA07 = await prisma.course.findUniqueOrThrow({
+    where: { code: "A07" },
+  });
+
+  const ye03Existing = await prisma.book.findUnique({
+    where: { code: ye03Book.code },
+    select: { status: true },
+  });
+  const ye03BookRow = await prisma.book.upsert({
+    where: { code: ye03Book.code },
+    update: {
+      title: ye03Book.title,
+      summary: ye03Book.summary,
+      description: ye03Book.description,
+      // One-way draft-reading upgrade: fires only while the book is still
+      // PLANNED, so an editorial decision (review, publication, archive)
+      // always wins over the seed.
+      ...(ye03Existing?.status === "PLANNED" ? { status: "IN_PROGRESS" as const } : {}),
+    },
+    create: {
+      code: ye03Book.code,
+      slug: ye03Book.slug,
+      title: ye03Book.title,
+      summary: ye03Book.summary,
+      description: ye03Book.description,
+      courseId: courseA07.id,
+      pathwayId: youngExplorers.id,
+      order: 101,
+      status: "IN_PROGRESS",
+    },
+  });
+
+  let ye03ChaptersCreated = 0;
+  let ye03ChaptersSynced = 0;
+  let ye03ChaptersFrozen = 0;
+  let ye03BlocksCreated = 0;
+  let ye03PlannedRows = 0;
+  for (const chapter of ye03Book.chapters) {
+    // 1. Exact slug match.
+    let existing = await prisma.chapter.findFirst({
+      where: { bookId: ye03BookRow.id, slug: chapter.slug },
+      include: { blocks: true },
+    });
+    // 2. Placeholder match by order (the provisional TOC slug yields to
+    //    the manuscript's own when the placeholder upgrades).
+    if (!existing) {
+      existing = await prisma.chapter.findFirst({
+        where: { bookId: ye03BookRow.id, order: chapter.order },
+        include: { blocks: true },
+      });
+    }
+
+    // 3. Freeze rule: a chapter that has moved beyond DRAFT into review
+    //    or publication is never touched by the seed.
+    if (existing && !["PLANNED", "DRAFT"].includes(existing.status)) {
+      ye03ChaptersFrozen += 1;
+      continue;
+    }
+
+    // 4. Content sync to the manuscript (pre-CMS phase rule). Status is
+    //    never written on existing rows except the PLANNED→DRAFT
+    //    placeholder upgrade for a drafted chapter — never a downgrade.
+    const fields = {
+      title: chapter.title,
+      slug: chapter.slug,
+      summary: chapter.summary,
+      readingMinutes: chapter.readingMinutes,
+      order: chapter.order,
+    };
+
+    let chapterId: string;
+    if (!existing) {
+      const created = await prisma.chapter.create({
+        data: { bookId: ye03BookRow.id, ...fields, status: chapter.status },
+      });
+      chapterId = created.id;
+      if (chapter.status === "DRAFT") {
+        ye03ChaptersCreated += 1;
+      } else {
+        ye03PlannedRows += 1;
+      }
+    } else {
+      const upgraded = await prisma.chapter.update({
+        where: { id: existing.id },
+        data: {
+          ...fields,
+          ...(existing.status === "PLANNED" && chapter.status === "DRAFT"
+            ? { status: "DRAFT" as const }
+            : {}),
+        },
+      });
+      chapterId = upgraded.id;
+      ye03ChaptersSynced += 1;
+      if (chapter.blocks.length > 0) {
+        await prisma.contentBlock.deleteMany({ where: { chapterId } });
+      }
+    }
+
+    if (chapter.blocks.length > 0) {
+      await prisma.contentBlock.createMany({
+        data: chapter.blocks.map((block, index) => ({
+          chapterId,
+          type: block.type,
+          order: index + 1,
+          data: JSON.stringify(block.data),
+        })),
+      });
+      ye03BlocksCreated += chapter.blocks.length;
+    }
+  }
+
+  // ------------------------------------------------------------------
   // Planned-books catalogue — placeholders for every title in the
   // approved planning documents (books/README.md v1.0, the Books &
   // Manuscript Catalogue): 35 core-textbook placeholders (every parent
-  // course except A02, whose real book exists) and 58 pathway editions
-  // (every pathway title except YE-01, whose real book exists).
+  // course except A02, whose real book exists) and 57 pathway editions
+  // (every pathway title except YE-01 and YE-03, whose real books exist).
   //
   // Policy — "a planned title is not a manuscript" (books/README.md
   // section 8): every row below is a PLANNED catalogue entry. Chapters
   // are seeded ONLY where an approved outline exists: the Master
-  // Curriculum Catalogue's per-course complete chapter lists and YE-03's
-  // approved twelve-chapter TOC. No lessons, blocks or religious content
-  // are seeded; summaries and descriptions are structural status notes.
+  // Curriculum Catalogue's per-course complete chapter lists. No lessons,
+  // blocks or religious content are seeded; summaries and descriptions
+  // are structural status notes.
   // See prisma/seed-data/planned-books.ts and scripts/
   // extract-planned-books-seed.py for the documented code conventions
   // (single-volume <COURSE>-01, multi-volume course-level <COURSE>,
@@ -813,6 +957,11 @@ async function main() {
     seedChaptersSynced: chaptersSynced,
     seedChaptersFrozen: chaptersFrozen,
     seedBlocksCreated: blocksCreated,
+    ye03ChaptersCreated,
+    ye03ChaptersSynced,
+    ye03ChaptersFrozen,
+    ye03BlocksCreated,
+    ye03PlannedRows,
     plannedBooksCreated,
     plannedBooksSynced,
     plannedBooksFrozen,

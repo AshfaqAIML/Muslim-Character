@@ -104,7 +104,7 @@ This document records work that remains open. A task is not complete merely beca
 **Placement:** Year One · Term Three  
 **Subject focus:** Introductory Seerah and Shama'il  
 **Folder:** `curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/`  
-**Current position:** Initial book specification and twelve-chapter working outline drafted; Chapters 1–6 and their separate answer keys are first editorial drafts. Chapters 7–12 have not been drafted.
+**Current position:** Initial book specification and twelve-chapter working outline drafted; Chapters 1–6 and their separate answer keys are first editorial drafts. Chapters 1–6 are in the digital library as clearly-labelled editorial drafts (chapters 7–12 appear as planned outline rows). Chapters 7–12 have not been drafted.
 
 **Next content task:** Draft YE-03 Chapter 7 — مکہ میں آزمائشیں اور ہجرتِ حبشہ — with its separate answer key.
 
@@ -133,7 +133,7 @@ This document records work that remains open. A task is not complete merely beca
 |---|---|---|---|
 | CAT-01 | **Reconcile the core-volume count.** `books/README.md` section 2 states "Core-volume total: 50", but the volume column of its own 36-course table sums to 57. The website intentionally states no total; it shows one course-level placeholder per course and the named volume plans without arithmetic. The curriculum owner should confirm which figure (or which per-course counts) are authoritative and correct the catalogue. | OPEN | The books catalogue states a volume total consistent with its own per-course table, and the website placeholder copy is re-synced. |
 | CAT-02 | **Formally retire or reconcile the legacy `curriculum/catalogue/book-catalogue.md`** (40-title proposal with conflicting IDs — e.g. Seerah as A05 — superseded by the 36-course Master Curriculum Catalogue). The website uses the documented working crosswalk (YE-03 → A07) until this is decided. | OPEN | Owner decision recorded in the books catalogue; the crosswalk note is updated accordingly. |
-| CAT-03 | **YE-03 manuscript sync into the reader.** Chapters 1–6 and their answer keys exist as first editorial drafts; the website currently carries YE-03 as a planned placeholder with the approved twelve-chapter outline. Entering the drafted chapters into the digital library (verbatim block conversion, public-draft banner) is the next library step. | OPEN | YE-03 book IN_PROGRESS in the library with drafted chapters readable as labelled editorial drafts. |
+| CAT-03 | **YE-03 manuscript sync into the reader.** Chapters 1–6 and their answer keys exist as first editorial drafts. | COMPLETE | YE-03 is IN_PROGRESS in the library: chapters 1–6 seeded as DRAFT content blocks (verbatim, honest editorial-draft banner) and chapters 7–12 as PLANNED outline rows from the approved TOC; `website/scripts/extract-ye03-book-seed.py` → `website/prisma/seed-data/ye03-book.ts`; verified by `verify-planned-catalogue.ts`, `verify-phase7.ts` and `verify-planned-live.py`. |
 
 ## Current execution focus
 
@@ -147,6 +147,7 @@ This document records work that remains open. A task is not complete merely beca
 
 | Date | Update |
 |---|---|
+| 17 December 2026 | CAT-03 complete: YE-03 entered the digital library as an IN_PROGRESS public draft — chapters 1–6 seeded verbatim as DRAFT content blocks with the honest editorial-draft banner, chapters 7–12 carried as PLANNED outline rows from the approved twelve-chapter TOC; the planned-books placeholder retired (92 planned placeholders remain; catalogue totals unchanged at 95 books / 529 chapters). |
 | 17 December 2026 | Website placeholder catalogue seeded from the approved planning documents: 35 core-textbook placeholders, 58 pathway editions and 505 planned chapter rows (approved outlines only; no invented content). Added catalogue reconciliation items CAT-01 to CAT-03. |
 | 17 December 2026 | YE-03 Chapter 6 — دعوتِ اسلام کا آغاز — and its separate answer key committed. Added locators for Sahih al-Bukhari 4770, Qur'an 26:214, 15:94 and 16:125; early-believer order is carefully qualified and printed-source review remains open. |
 | 17 December 2026 | YE-03 Chapter 5 — غارِ حرا اور پہلی وحی — and its separate answer key committed. Added locators for Sahih al-Bukhari 3, Sahih Muslim revelation report 301, Qur'an 96:1–5 and 2:97; exact printed-source collation and qualified review remain open. |

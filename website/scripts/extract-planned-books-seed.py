@@ -13,18 +13,15 @@ Sources (never modified):
   - curriculum/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md:
     -> per course: the planned core-textbook title, the "Complete chapter
        list" and the "Volume recommendation" (named volumes).
-  - curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/
-    BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md:
-    -> the approved twelve-chapter TOC (Urdu titles) for YE-03.
 
 Placeholder policy (CONTENT_ARCHITECTURE.md section 3 and books/README.md
 section 8 — "a planned title is not a manuscript"):
   - Every generated book row is a PLANNED entry carrying approved catalogue
     structure only. No lessons, content blocks or religious text are seeded.
   - Chapter rows exist ONLY where an approved outline exists: the Master
-    Curriculum Catalogue's per-course complete chapter lists, and YE-03's
-    approved TOC. No other pathway book has an approved chapter outline,
-    so none receives invented chapters.
+    Curriculum Catalogue's per-course complete chapter lists. No pathway
+    book has an approved chapter outline, so none receives invented
+    chapters.
   - Book and chapter summaries/descriptions are structural status notes
     (platform organisation), not educational content.
 
@@ -39,13 +36,14 @@ Code conventions (documented in books/README.md sections 2, 6.2 and 9):
     commissioned.
   - Pathway editions:            <PATHWAY-ID> (e.g. YE-02), matching the
     existing YE-01 book.
-  - A02 and YE-01 are SKIPPED: their real manuscripts already exist in the
-    library as A02-01 and YE-01.
+  - A02, YE-01 and YE-03 are SKIPPED: their real manuscripts already
+    exist in the library as A02-01, YE-01 and YE-03 (see SKIP_CODES).
 
 Chapter slugs are provisional English kebab-case derived mechanically from
-the catalogue titles (YE-03: a fixed hand map matching the chapter file
-names). When a real manuscript arrives, the seed's placeholder-upgrade rule
-matches by order and the manuscript's own slug takes over.
+the catalogue titles. When a real manuscript arrives, the seed's
+placeholder-upgrade rule matches by order and the manuscript's own slug
+takes over (YE-03's former TOC slugs now live in
+extract-ye03-book-seed.py).
 
 Output: website/prisma/seed-data/planned-books.ts (committed; regenerate
 with  python3 scripts/extract-planned-books-seed.py )
@@ -61,13 +59,6 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent.parent
 CATALOGUE = REPO / "curriculum" / "catalogue" / "MASTER_CURRICULUM_CATALOGUE_v1.0.md"
 BOOKS_INDEX = REPO / "books" / "README.md"
-YE03_SPEC = (
-    REPO
-    / "curriculum"
-    / "textbooks"
-    / "YE-03-MY-BELOVED-PROPHET-MUHAMMAD"
-    / "BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md"
-)
 OUT_FILE = REPO / "website" / "prisma" / "seed-data" / "planned-books.ts"
 
 COURSE_HEADING_RE = re.compile(r"^## \*\*([A-E]\d{2}) — (.+?)\*\*$")
@@ -86,24 +77,6 @@ CORE_ROW_RE = re.compile(
 YE_ROW_RE = re.compile(r"^\|\s*(YE-\d{2})\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|$")
 PATHWAY_ROW_RE = re.compile(r"^\|\s*((?:YE|GM|MT|YA|AF)-\d{2})\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|$")
 COURSE_CODE_RE = re.compile(r"\b([A-E]\d{2})\b")
-
-# YE-03 spec TOC rows: | اوّل | عنوان | بنیادی توجہ |
-YE03_TOC_RE = re.compile(r"^\|\s*(\S+)\s*\|\s*(\S.*?)\s*\|\s*(\S.*?)\s*\|$")
-
-YE03_SLUGS = [
-    "arab-and-makkah",
-    "birth-and-childhood",
-    "youth-truthfulness-and-trust",
-    "life-with-hazrat-khadijah",
-    "cave-hira-and-first-revelation",
-    "beginning-of-dawah",
-    "trials-in-makkah-and-hijrah-to-abyssinia",
-    "isra-miraj-and-call-to-madinah",
-    "hijrah-to-madinah",
-    "life-in-madinah",
-    "shama-il-of-the-prophet",
-    "opening-of-makkah-and-legacy",
-]
 
 # Young Explorers term placement, from the sequence note in books/README.md
 # section 3 (Year One Term 1 YE-01; Term 2 YE-02; Term 3 YE-03; Term 4
@@ -126,7 +99,11 @@ PATHWAY_META = {
     "AF": ("Adult and Family Education", "adult-family", "adults and families"),
 }
 
-SKIP_CODES = {"A02-01", "YE-01"}  # real manuscripts already in the library
+# Real manuscripts already in the library. YE-03 joined on 17 December
+# 2026 (CAT-03 manuscript sync): its drafted chapters and planned outline
+# rows are seeded from prisma/seed-data/ye03-book.ts (see
+# scripts/extract-ye03-book-seed.py), so the placeholder retires here.
+SKIP_CODES = {"A02-01", "YE-01", "YE-03"}
 
 
 def slugify(text: str) -> str:
@@ -248,37 +225,6 @@ def parse_pathway_books() -> list[dict]:
     return books
 
 
-def parse_ye03_toc() -> list[dict]:
-    """The approved twelve-chapter TOC from the YE-03 specification."""
-    chapters: list[dict] = []
-    in_toc = False
-    for line in YE03_SPEC.read_text(encoding="utf-8").splitlines():
-        if line.startswith("## مجوزہ بارہ ابواب"):
-            in_toc = True
-            continue
-        if in_toc:
-            if line.startswith("## "):
-                break
-            row = YE03_TOC_RE.match(line)
-            if not row:
-                continue
-            ordinal, title, _focus = row.group(1), row.group(2), row.group(3)
-            if ordinal in ("باب", "---") or set(ordinal) <= {"-", " "}:
-                continue
-            chapters.append({"title": title})
-    if len(chapters) != 12:
-        sys.exit(f"YE-03 TOC parse error: expected 12 chapters, got {len(chapters)}")
-    return [
-        {
-            "order": i + 1,
-            "slug": YE03_SLUGS[i],
-            "title": chapter["title"],
-            "titleLang": "ur",
-        }
-        for i, chapter in enumerate(chapters)
-    ]
-
-
 def unique_slugs(chapters: list[dict]) -> list[dict]:
     seen: set[str] = set()
     for chapter in chapters:
@@ -366,6 +312,11 @@ def build_pathway_books(pathway_rows: list[dict]) -> list[dict]:
     for row in pathway_rows:
         code = row["code"]
         if code in SKIP_CODES:
+            if code == "YE-03":
+                # consume the retired placeholder's order slot (101) so
+                # every later pathway edition keeps its catalogue order;
+                # the real YE-03 book (ye03-book.ts) holds order 101.
+                order += 1
             continue
         prefix = code.split("-")[0]
         pathway_name, _pathway_slug, audience = PATHWAY_META[prefix]
@@ -373,62 +324,8 @@ def build_pathway_books(pathway_rows: list[dict]) -> list[dict]:
         source_codes = COURSE_CODE_RE.findall(mapping)
         first_course = source_codes[0] if source_codes else None
 
-        if code == "YE-03":
-            chapters = parse_ye03_toc()
-            # Count the manuscript chapters actually present in the owner's
-            # workspace, so the honest status note never goes stale as the
-            # owner drafts further chapters.
-            ye03_dir = YE03_SPEC.parent / "chapters"
-            drafted = sorted(
-                f.name
-                for f in ye03_dir.glob("CHAPTER-*.md")
-                if f.is_file()
-            )
-            drafted_count = len(drafted)
-            remaining = 12 - drafted_count
-            if drafted_count > 0:
-                drafted_note = (
-                    f"chapters 1–{drafted_count} exist as first editorial drafts "
-                    f"with separate answer keys in the manuscript workspace"
-                )
-                remaining_note = (
-                    f"chapters {drafted_count + 1}–12 are not started"
-                    if remaining > 0
-                    else "the full first drafting pass is complete"
-                )
-                summary_draft_note = (
-                    f"The book specification and twelve-chapter outline exist, and "
-                    f"chapters 1–{drafted_count} are first editorial drafts in the "
-                    f"manuscript workspace; they enter the reader after editorial "
-                    f"checks."
-                )
-            else:
-                drafted_note = "no chapter manuscript exists yet"
-                remaining_note = "chapters 1–12 are not started"
-                summary_draft_note = (
-                    "The book specification and twelve-chapter outline exist; "
-                    "no chapter manuscript has been drafted yet."
-                )
-            summary = (
-                f"My Beloved Prophet Muhammad ﷺ — the planned Young Explorers "
-                f"introductory Seerah book. {summary_draft_note} "
-                f"No scholarly review has taken place yet."
-            )
-            description = (
-                f"YE-03 (میرے محبوب نبی حضرت محمد ﷺ) introduces Young Explorers "
-                f"(ages 7–10) to the blessed life of Prophet Muhammad ﷺ — his call, "
-                f"the major events of his life, his mercy, truthfulness, "
-                f"trustworthiness, worship, family conduct and beautiful character — "
-                f"placed in Year One, Term Three of the pathway. The specification "
-                f"and the twelve-chapter outline below are an approved editorial "
-                f"proposal, not a finished curriculum: {drafted_note}, and "
-                f"{remaining_note}. Nothing in this book has been verified against "
-                f"printed editions or reviewed by qualified scholars. Course "
-                f"mapping follows the documented working crosswalk to A07 (Seerah "
-                f"and Shama'il)."
-            )
-        elif prefix == "YE":
-            chapters = []
+        chapters = []
+        if prefix == "YE":
             placement = YE_TERM_PLACEMENT.get(code, "sequence to be confirmed")
             summary = (
                 f"Planned {pathway_name} title from the age-based pathways "
@@ -443,7 +340,6 @@ def build_pathway_books(pathway_rows: list[dict]) -> list[dict]:
                 f"exists yet, so nothing here is readable teaching material."
             )
         else:
-            chapters = []
             summary = (
                 f"Planned {pathway_name} title from the age-based pathways "
                 f"catalogue, mapped to source parent course(s) {mapping}. "
@@ -496,15 +392,6 @@ def main() -> None:
     pathway = build_pathway_books(pathway_rows)
     entries = core + pathway
 
-    ye03 = next(e for e in entries if e["code"] == "YE-03")
-    ye03["title"] = "میرے محبوب نبی حضرت محمد ﷺ"
-    ye03["titleLang"] = "ur"
-    # Documented working crosswalk (books/README.md section 6.2): Seerah and
-    # Shama'il belongs to parent course A07 in the Master Curriculum
-    # Catalogue; the legacy A05 mapping is a preserved conflict awaiting the
-    # curriculum owner's decision.
-    ye03["courseCode"] = "A07"
-
     codes = [e["code"] for e in entries]
     if len(codes) != len(set(codes)):
         sys.exit("Duplicate book codes generated")
@@ -542,15 +429,12 @@ def main() -> None:
  *   - curriculum/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md: per course
  *     the planned core-textbook title, the complete chapter list and the
  *     volume recommendation.
- *   - curriculum/textbooks/YE-03-.../BOOK_SPECIFICATION_AND_PROPOSED_TOC_
- *     v1.0.md: the approved twelve-chapter TOC (Urdu titles) for YE-03.
- *
+
  * Placeholder policy (books/README.md section 8 — "a planned title is not a
  * manuscript"): every entry below is a PLANNED catalogue row. Chapters exist
  * only where an approved outline exists — the catalogue's per-course chapter
- * lists and YE-03's TOC. No lessons, blocks or religious content are seeded.
- * Summaries and descriptions are structural status notes, not educational
- * content.
+ * lists. No lessons, blocks or religious content are seeded. Summaries and
+ * descriptions are structural status notes, not educational content.
  *
  * Code conventions (documented in books/README.md):
  *   - Single-volume core textbook: <COURSE>-01 (upgrades in place when a
@@ -559,7 +443,9 @@ def main() -> None:
  *     catalogue assigns no chapters to volumes; future real volumes take
  *     <COURSE>-01..NN so codes never collide).
  *   - Pathway editions:           <PATHWAY-ID>, matching the existing YE-01.
- *   - A02 and YE-01 are skipped: real manuscripts already exist.
+ *   - A02, YE-01 and YE-03 are skipped: real manuscripts already exist
+ *     (YE-03's drafted chapters and planned outline rows are seeded from
+ *     ye03-book.ts).
  *
  * Total: {len(entries)} planned books ({len(core)} core textbooks +
  * {len(pathway)} pathway editions) carrying {total_chapters} planned
