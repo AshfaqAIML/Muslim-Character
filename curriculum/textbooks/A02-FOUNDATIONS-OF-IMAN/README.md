@@ -72,7 +72,7 @@ Include where relevant:
 | Chapter 8 answer key | Drafted |
 | Chapter 9 — Death, Barzakh, Resurrection and Accountability | First editorial draft completed |
 | Chapter 9 answer key | Drafted |
-| Chapters 10–12 | Not yet drafted |
+| Chapter 10 — Jannah and Jahannam | First editorial draft completed; answer key drafted | Copy-edit, source audit and qualified scholarly review pending |\n| Chapters 11–12 | Not yet drafted | Draft in catalogue sequence; each chapter must end with its own references |
 | Chapter-level source register | To be developed with each chapter |
 | Kanz-ul-Iman and Mushaf edition comparison | Pending |
 | Qualified scholarly review | Pending |
