@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">جزیرہ نمائے عرب اور مکہ مکرمہ</title><desc id="desc">A schematic, not-to-scale geography graphic showing the Arabian Peninsula, Makkah and Madinah, Red Sea, Arabian Gulf and Arabian Sea. No people or Prophets are depicted.</desc>
+<rect width="1200" height="760" rx="28" fill="#f4f7f4"/>
+<text x="600" y="62" text-anchor="middle" font-size="36" font-weight="700" fill="#25384a">جزیرہ نمائے عرب — ایک تعلیمی خاکہ</text>
+<text x="600" y="104" text-anchor="middle" font-size="19" fill="#677682">سمتوں اور مقامات کو سمجھانے کے لیے غیر پیمائشی نقشہ</text>
+<path d="M365 162L520 132L675 164L775 250L830 382L786 510L700 604L565 632L452 575L376 474L320 350Z" fill="#e4d7bd" stroke="#b7a481" stroke-width="6" stroke-linejoin="round"/>
+<path d="M280 160Q235 275 264 390Q280 490 365 592L395 550Q321 464 316 352Q301 249 345 177Z" fill="#cfe3ed" opacity=".9"/>
+<path d="M850 135Q935 210 930 320Q915 400 852 438L815 390Q866 320 854 245Q850 185 810 162Z" fill="#cfe3ed" opacity=".9"/>
+<path d="M410 620Q610 677 785 603L825 671Q645 735 435 690Z" fill="#cfe3ed" opacity=".9"/>
+<text x="250" y="365" transform="rotate(-90 250 365)" text-anchor="middle" font-size="24" fill="#547d94">بحیرۂ احمر</text>
+<text x="918" y="286" transform="rotate(90 918 286)" text-anchor="middle" font-size="22" fill="#547d94">خلیجِ عرب</text>
+<text x="635" y="698" text-anchor="middle" font-size="22" fill="#547d94">بحیرۂ عرب</text>
+<circle cx="438" cy="352" r="13" fill="#a44d3a" stroke="#fff" stroke-width="6"/>
+<text x="460" y="345" font-size="29" font-weight="700" fill="#26384a">مکہ مکرمہ</text>
+<circle cx="455" cy="262" r="12" fill="#39725e" stroke="#fff" stroke-width="6"/>
+<text x="477" y="254" font-size="27" font-weight="700" fill="#26384a">مدینہ منورہ</text>
+<path d="M445 336L453 276" stroke="#9a7844" stroke-width="5" stroke-dasharray="9 10"/>
+<text x="640" y="245" font-size="22" fill="#7d745f">جزیرہ نمائے عرب</text>
+<text x="600" y="735" text-anchor="middle" font-size="17" fill="#6d7880">خاکہ جغرافیائی پیمائش یا سرحدی نقشہ نہیں؛ مقامات کی نسبت سمجھانے کے لیے ہے۔</text>
+</svg>
