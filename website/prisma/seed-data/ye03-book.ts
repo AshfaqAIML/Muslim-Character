@@ -4354,15 +4354,8 @@ export const ye03Book: SeedBook = {
           "data": {
             "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Al-Kaaba_in_Mecca.jpg",
             "alt": "مکہ مکرمہ میں خانہ کعبہ اور مسجدِ حرام",
-            "caption": "مکہ مکرمہ میں خانہ کعبہ اور مسجدِ حرام",
+            "caption": "تصویر: موجودہ مسجدِ حرام اور خانہ کعبہ۔",
             "align": "center"
-          }
-        },
-        {
-          "type": "paragraph",
-          "data": {
-            "text": "تصویر: موجودہ مسجدِ حرام اور خانہ کعبہ۔",
-            "language": "ur"
           }
         },
         {
@@ -4370,15 +4363,8 @@ export const ye03Book: SeedBook = {
           "data": {
             "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Al-Aqsa_Mosque%2C_Jerusalem.JPG",
             "alt": "بیت المقدس میں مسجدِ اقصیٰ",
-            "caption": "بیت المقدس میں مسجدِ اقصیٰ",
+            "caption": "تصویر: موجودہ مسجدِ اقصیٰ کی عمارت۔ اس تصویر کو پورے حرم شریف کے احاطے یا مسجدِ قبلی کی الگ شناخت کے طور پر نہ سمجھیں۔",
             "align": "center"
-          }
-        },
-        {
-          "type": "paragraph",
-          "data": {
-            "text": "تصویر: موجودہ مسجدِ اقصیٰ کی عمارت۔ اس تصویر کو پورے حرم شریف کے احاطے یا مسجدِ قبلی کی الگ شناخت کے طور پر نہ سمجھیں۔",
-            "language": "ur"
           }
         },
         {
@@ -4386,15 +4372,8 @@ export const ye03Book: SeedBook = {
           "data": {
             "url": "https://raw.githubusercontent.com/AshfaqAIML/Muslim-Character/main/progress-status/02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/assets/CHAPTER-08-ISRA-LOCATIONS.svg",
             "alt": "اسراء کے دو مقامات کا تعلیمی خاکہ",
-            "caption": "اسراء کے دو مقامات کا تعلیمی خاکہ",
+            "caption": "یہ علامتی خاکہ ہے، سفر کے راستے یا فاصلے کا نقشہ نہیں۔ تصاویر آج کے مقامات دکھاتی ہیں؛ یہ واقعۂ اسراء کی منظرکشی نہیں۔",
             "align": "center"
-          }
-        },
-        {
-          "type": "paragraph",
-          "data": {
-            "text": "یہ علامتی خاکہ ہے، سفر کے راستے یا فاصلے کا نقشہ نہیں۔ تصاویر آج کے مقامات دکھاتی ہیں؛ یہ واقعۂ اسراء کی منظرکشی نہیں۔",
-            "language": "ur"
           }
         },
         {
@@ -5116,7 +5095,7 @@ export const ye03Book: SeedBook = {
       "slug": "hijrah-to-madinah",
       "title": "باب نہم — ہجرتِ مدینہ",
       "summary": "مکہ سے مدینہ کی طرف ہجرت، غارِ ثور، سفر کی تیاری، قبا اور مدینہ میں آمد",
-      "readingMinutes": 20,
+      "readingMinutes": 15,
       "status": "DRAFT",
       "blocks": [
         {
@@ -5151,15 +5130,8 @@ export const ye03Book: SeedBook = {
           "data": {
             "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Map_of_the_Hijrah_route_from_Mecca_to_Medina.svg",
             "alt": "مکہ سے مدینہ تک ہجرت کے راستے کا تاریخی نقشہ",
-            "caption": "مکہ سے مدینہ تک ہجرت کے راستے کا تاریخی نقشہ",
+            "caption": "نقشہ: Wikimedia Commons کا روایتی/تقریبی راستہ دکھانے والا خاکہ۔ اسے قطعی یا پیمائشی راستہ نہ سمجھیں۔",
             "align": "center"
-          }
-        },
-        {
-          "type": "paragraph",
-          "data": {
-            "text": "نقشہ: Wikimedia Commons کا روایتی/تقریبی راستہ دکھانے والا خاکہ۔ اسے قطعی یا پیمائشی راستہ نہ سمجھیں۔",
-            "language": "ur"
           }
         },
         {
@@ -5167,15 +5139,8 @@ export const ye03Book: SeedBook = {
           "data": {
             "url": "https://raw.githubusercontent.com/AshfaqAIML/Muslim-Character/main/progress-status/02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/assets/CHAPTER-09-HIJRAH-ROUTE-SCHEMATIC.svg",
             "alt": "ہجرت کے راستے کی سمتیں سمجھانے والا سادہ خاکہ",
-            "caption": "ہجرت کے راستے کی سمتیں سمجھانے والا سادہ خاکہ",
+            "caption": "یہ ہماری تیار کردہ غیر پیمائشی تعلیمی تصویر ہے؛ اصل سفر کے ہر موڑ کی تاریخی تعیین نہیں۔",
             "align": "center"
-          }
-        },
-        {
-          "type": "paragraph",
-          "data": {
-            "text": "یہ ہماری تیار کردہ غیر پیمائشی تعلیمی تصویر ہے؛ اصل سفر کے ہر موڑ کی تاریخی تعیین نہیں۔",
-            "language": "ur"
           }
         },
         {
@@ -5183,15 +5148,8 @@ export const ye03Book: SeedBook = {
           "data": {
             "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Jabl_e_Thawr.jpg",
             "alt": "جبلِ ثور اور غار کے مقام کی موجودہ تصویر",
-            "caption": "جبلِ ثور اور غار کے مقام کی موجودہ تصویر",
+            "caption": "تصویر: موجودہ جبلِ ثور اور غار کے مقام کا بیرونی منظر۔ اس میں رسول اللہ ﷺ یا کسی صحابی کی تصویر شامل نہیں۔",
             "align": "center"
-          }
-        },
-        {
-          "type": "paragraph",
-          "data": {
-            "text": "تصویر: موجودہ جبلِ ثور اور غار کے مقام کا بیرونی منظر۔ اس میں رسول اللہ ﷺ یا کسی صحابی کی تصویر شامل نہیں۔",
-            "language": "ur"
           }
         },
         {
@@ -6047,7 +6005,7 @@ export const ye03Book: SeedBook = {
       "slug": "life-in-madinah-and-islamic-society",
       "title": "باب دہم — مدینہ میں زندگی اور اسلامی معاشرہ",
       "summary": "مسجد، مواخات، معاہدات، عبادت، تعلیم اور اجتماعی ذمہ داری",
-      "readingMinutes": 20,
+      "readingMinutes": 15,
       "status": "DRAFT",
       "blocks": [
         {
@@ -6131,15 +6089,8 @@ export const ye03Book: SeedBook = {
           "data": {
             "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Exterior_of_Masjid_al-Nabawi_in_2024.jpg",
             "alt": "مسجدِ نبوی ﷺ کا موجودہ بیرونی منظر",
-            "caption": "مسجدِ نبوی ﷺ کا موجودہ بیرونی منظر",
+            "caption": "تصویر: موجودہ مسجدِ نبوی ﷺ۔ یہ آج کی عمارت ہے، ابتدائی اسلامی دور کی اصل عمارت کی تصویر نہیں۔",
             "align": "center"
-          }
-        },
-        {
-          "type": "paragraph",
-          "data": {
-            "text": "تصویر: موجودہ مسجدِ نبوی ﷺ۔ یہ آج کی عمارت ہے، ابتدائی اسلامی دور کی اصل عمارت کی تصویر نہیں۔",
-            "language": "ur"
           }
         },
         {
@@ -6147,15 +6098,8 @@ export const ye03Book: SeedBook = {
           "data": {
             "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Quba_Masjid.jpg",
             "alt": "مسجدِ قبا کا موجودہ بیرونی منظر",
-            "caption": "مسجدِ قبا کا موجودہ بیرونی منظر",
+            "caption": "تصویر: موجودہ مسجدِ قبا۔ یہ بعد کی تعمیر و توسیع کے بعد کا موجودہ منظر ہے، 622ء کی اصل عمارت کی تصویر نہیں۔",
             "align": "center"
-          }
-        },
-        {
-          "type": "paragraph",
-          "data": {
-            "text": "تصویر: موجودہ مسجدِ قبا۔ یہ بعد کی تعمیر و توسیع کے بعد کا موجودہ منظر ہے، 622ء کی اصل عمارت کی تصویر نہیں۔",
-            "language": "ur"
           }
         },
         {
@@ -6163,15 +6107,8 @@ export const ye03Book: SeedBook = {
           "data": {
             "url": "https://raw.githubusercontent.com/AshfaqAIML/Muslim-Character/main/progress-status/02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/assets/CHAPTER-10-MADINAH-MOSQUES-REFERENCE.svg",
             "alt": "مسجدِ نبوی ﷺ اور مسجدِ قبا کے علامتی خاکے",
-            "caption": "مسجدِ نبوی ﷺ اور مسجدِ قبا کے علامتی خاکے",
+            "caption": "یہ خاکہ دونوں مساجد کی شناخت کے لیے علامتی ہے، ان کی اصل تاریخی یا موجودہ معماری کی مکمل نقل نہیں۔",
             "align": "center"
-          }
-        },
-        {
-          "type": "paragraph",
-          "data": {
-            "text": "یہ خاکہ دونوں مساجد کی شناخت کے لیے علامتی ہے، ان کی اصل تاریخی یا موجودہ معماری کی مکمل نقل نہیں۔",
-            "language": "ur"
           }
         },
         {
@@ -7146,15 +7083,8 @@ export const ye03Book: SeedBook = {
           "data": {
             "url": "https://raw.githubusercontent.com/AshfaqAIML/Muslim-Character/main/progress-status/02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/assets/CHAPTER-11-SHAMAIL-THEMES.svg",
             "alt": "شمائلِ نبوی ﷺ کے اخلاقی موضوعات کا تعلیمی خاکہ",
-            "caption": "شمائلِ نبوی ﷺ کے اخلاقی موضوعات کا تعلیمی خاکہ",
+            "caption": "علامتی خاکہ: رحمت، گھر والوں کا خیال، سخاوت اور عبادت۔ اس میں رسول اللہ ﷺ یا کسی نبی کی تصویر شامل نہیں۔",
             "align": "center"
-          }
-        },
-        {
-          "type": "paragraph",
-          "data": {
-            "text": "علامتی خاکہ: رحمت، گھر والوں کا خیال، سخاوت اور عبادت۔ اس میں رسول اللہ ﷺ یا کسی نبی کی تصویر شامل نہیں۔",
-            "language": "ur"
           }
         },
         {
@@ -7162,15 +7092,8 @@ export const ye03Book: SeedBook = {
           "data": {
             "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Al_Masjid_an_Nabawi.jpg",
             "alt": "مسجدِ نبوی ﷺ کا موجودہ صحن اور عمارت",
-            "caption": "مسجدِ نبوی ﷺ کا موجودہ صحن اور عمارت",
+            "caption": "تصویر: مسجدِ نبوی ﷺ کا موجودہ منظر، صرف بصری مقام کی شناخت کے لیے۔ یہ رسول اللہ ﷺ کے زمانے کی عمارت کی تصویر یا آپ ﷺ کی جسمانی نمائندگی نہیں۔",
             "align": "center"
-          }
-        },
-        {
-          "type": "paragraph",
-          "data": {
-            "text": "تصویر: مسجدِ نبوی ﷺ کا موجودہ منظر، صرف بصری مقام کی شناخت کے لیے۔ یہ رسول اللہ ﷺ کے زمانے کی عمارت کی تصویر یا آپ ﷺ کی جسمانی نمائندگی نہیں۔",
-            "language": "ur"
           }
         },
         {
@@ -8467,15 +8390,8 @@ export const ye03Book: SeedBook = {
           "data": {
             "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Al-Kaaba_in_Mecca.jpg",
             "alt": "مکہ مکرمہ میں خانہ کعبہ اور مسجدِ حرام کا موجودہ منظر",
-            "caption": "مکہ مکرمہ میں خانہ کعبہ اور مسجدِ حرام کا موجودہ منظر",
+            "caption": "تصویر: موجودہ خانہ کعبہ اور مسجدِ حرام۔ یہ آج کے مقام کی تصویر ہے، فتح مکہ کے تاریخی دن کی منظرکشی نہیں۔",
             "align": "center"
-          }
-        },
-        {
-          "type": "paragraph",
-          "data": {
-            "text": "تصویر: موجودہ خانہ کعبہ اور مسجدِ حرام۔ یہ آج کے مقام کی تصویر ہے، فتح مکہ کے تاریخی دن کی منظرکشی نہیں۔",
-            "language": "ur"
           }
         },
         {
@@ -8483,15 +8399,8 @@ export const ye03Book: SeedBook = {
           "data": {
             "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Jabal-e-Rehmat_%28Mount_of_Mercy_Mount_Arafat%29.jpg",
             "alt": "عرفات میں جبلِ رحمہ کا موجودہ منظر",
-            "caption": "عرفات میں جبلِ رحمہ کا موجودہ منظر",
+            "caption": "تصویر: جبلِ عرفات (جبلِ رحمہ) کا موجودہ منظر۔ صحیح مسلم 1218a عرفات کے مقام پر خطبے کا ذکر کرتی ہے؛ یہ تصویر تاریخی خطبے کی عین جگہ یا اس زمانے کا منظر ثابت نہیں کرتی۔",
             "align": "center"
-          }
-        },
-        {
-          "type": "paragraph",
-          "data": {
-            "text": "تصویر: جبلِ عرفات (جبلِ رحمہ) کا موجودہ منظر۔ صحیح مسلم 1218a عرفات کے مقام پر خطبے کا ذکر کرتی ہے؛ یہ تصویر تاریخی خطبے کی عین جگہ یا اس زمانے کا منظر ثابت نہیں کرتی۔",
-            "language": "ur"
           }
         },
         {
@@ -8499,15 +8408,8 @@ export const ye03Book: SeedBook = {
           "data": {
             "url": "https://raw.githubusercontent.com/AshfaqAIML/Muslim-Character/main/progress-status/02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/assets/CHAPTER-12-FATH-HAJJ-AND-LEGACY.svg",
             "alt": "فتح مکہ، حجۃ الوداع اور رسول اللہ ﷺ کی میراث کے تعلیمی موضوعات",
-            "caption": "فتح مکہ، حجۃ الوداع اور رسول اللہ ﷺ کی میراث کے تعلیمی موضوعات",
+            "caption": "یہ ہماری تیار کردہ علامتی تصویر ہے؛ اس میں رسول اللہ ﷺ یا کسی نبی کی تصویر شامل نہیں۔",
             "align": "center"
-          }
-        },
-        {
-          "type": "paragraph",
-          "data": {
-            "text": "یہ ہماری تیار کردہ علامتی تصویر ہے؛ اس میں رسول اللہ ﷺ یا کسی نبی کی تصویر شامل نہیں۔",
-            "language": "ur"
           }
         },
         {
