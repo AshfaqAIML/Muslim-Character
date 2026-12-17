@@ -48,7 +48,7 @@ The answer keys for the other chapters were checked in the initial language pass
 
 ## Detailed Urdu proofread progress
 
-A separate sentence-level proofread has begun after the initial language pass and consistency review. **Chapter 1 is complete (1/12)**; its answer key was rechecked and no change was required. The detailed proofread is tracked chapter by chapter in [YE-03 Urdu Line-Edit Log](./YE-03-URDU-LINE-EDIT-LOG_v1.0.md). Chapters 2–12 remain open for this final language pass.
+A separate sentence-level proofread has begun after the initial language pass and consistency review. **Chapters 1–2 are complete (2/12)**; both answer keys were rechecked, and no additional answer-key change was required in the detailed pass. The detailed proofread is tracked chapter by chapter in [YE-03 Urdu Line-Edit Log](./YE-03-URDU-LINE-EDIT-LOG_v1.0.md). Chapters 2–12 remain open for this final language pass.
 
 ## Remaining checks — still open
 
