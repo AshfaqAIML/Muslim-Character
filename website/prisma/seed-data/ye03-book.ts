@@ -233,7 +233,7 @@ export const ye03Book: SeedBook = {
         {
           "type": "heading",
           "data": {
-            "text": "نئے الفاظ",
+            "text": "اہم الفاظ",
             "level": 2
           }
         },
@@ -803,7 +803,7 @@ export const ye03Book: SeedBook = {
         {
           "type": "heading",
           "data": {
-            "text": "نئے الفاظ",
+            "text": "اہم الفاظ",
             "level": 2
           }
         },
