@@ -39,6 +39,6 @@ The initial outline is not formal curriculum-board approval. Chapters 1–3 are 
 ## Next production sequence
 
 1. Resolve or formally record the A05/A07 parent-course crosswalk.
-2. Continue with Chapter 4 — حضرت خدیجہ رضی اللہ عنہا کے ساتھ زندگی.
-3. Continue sequentially through Chapters 4–12, maintaining the source and review register.
-5. Complete whole-book copy-edit, printed-source collation, educational and safeguarding review, and qualified scholarly review before publication.
+2. Draft Chapter 4 — حضرت خدیجہ رضی اللہ عنہا کے ساتھ زندگی — with its separate answer key.
+3. Draft Chapters 5–12 sequentially, each with its own answer key and source notes.
+4. Complete whole-book copy-edit, printed-source collation, educational and safeguarding review, and qualified scholarly review before publication.
