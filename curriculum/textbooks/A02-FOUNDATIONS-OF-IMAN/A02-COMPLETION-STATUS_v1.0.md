@@ -42,7 +42,7 @@
 - A repository-level structural audit confirmed that all twelve chapter manuscripts and all twelve chapter answer keys are present. It also records the outstanding source, educational and scholarly review gates.
 - A cumulative 80-mark A02 assessment and a separate answer key have been drafted.
 
-## Remaining work
+- A source edition lock and printed-collation register has been added. The current Library PDF inventory did not contain an identifiable selected Mushaf or Kanz-ul-Iman edition; exact source editions must be provided/identified before printed collation can be completed.\n\n## Remaining work
 
 | Workstream | Status | Remaining action |
 |---|---|---|
@@ -51,9 +51,9 @@
 | Chapter 11 — Qadar and Human Responsibility | First editorial draft completed | Copy-edit, source audit and qualified Hanafi-Maturidi scholarly review pending |
 | Chapter 12 — Introduction to Sunni Aqeedah and the Hanafi-Maturidi Tradition | First editorial draft completed | Copy-edit, source audit and qualified scholarly review pending |
 | Source verification batches | Batches 01–03 online locator/topic checks for Chapters 1–12; selected modern academic metadata checked | Move to printed-source comparison, full Hadith register and qualified scholar checks |
-| Urdu translation | Pending | Compare with selected Kanz-ul-Iman edition; record translator and edition |
-| Hadith references | Selected locator checks | Record complete matn, narrator, variant, numbering edition, grading and grading authority |
-| Classical references | Titles identified | Select verified editions and relevant sections; do not guess page references |
+| Urdu translation | Printed-source register prepared; chosen Kanz-ul-Iman edition not available in current Library PDF inventory | Identify exact publisher/printing/translator details, then compare every quotation word-for-word |
+| Hadith references | Online locator checks completed for all twelve chapters | Select printed Bukhari/Muslim editions and compare matn, narrator, variant, numbering, translation and grading details |
+| Classical references | Selected modern academic metadata checked; classical titles identified | Select and inspect exact editions, editors, publishers, volumes and relevant pages; do not guess page references |
 | Hanafi-Maturidi framing | Working orientation | Qualified scholarly review and advisory-board ratification |
 | Answer keys and final assessment | Twelve chapter keys and cumulative exam/key drafted | Check exam alignment, age suitability and marking consistency |
 | Final publication | Pending | Whole-course review, cumulative assessment, source audit, scholarly sign-off, bibliography and production package |
