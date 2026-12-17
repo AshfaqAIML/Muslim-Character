@@ -1,3 +1,12 @@
+## Unreleased — YE-01 Chapter 8 editorial rewrite
+- Added a full Urdu-first editorial rewrite of Chapter 8, **اللہ تعالیٰ سے محبت کیسے کریں؟**, for the Young Explorers age band (7–10).
+- Preserved the source themes of Allah's love, gratitude for His blessings, following the Prophet ﷺ, worship, the Qur'an, prayer, remembrance, good manners, repentance and practical daily conduct.
+- Clarified that love for parents, family and friends is good and their rights must be fulfilled; love for Allah is greatest, and worship belongs to Allah alone.
+- Added selected Qur'anic references from Al-Baqarah 2:165, Aal-e-Imran 3:31 and 3:146, Al-Baqarah 2:222 and 2:195, and An-Nahl 16:18. The 2:222 excerpt is marked with its wider verse context.
+- Added Sahih al-Bukhari 16 on the sweetness of faith and loving Allah and His Messenger ﷺ above all else.
+- Added a separate Chapter 8 answer key and updated the YE-01 draft index, completion status and central PENDING-WORK tracker. Chapter 9 is now next in the rewrite sequence.
+- Qur'anic Arabic/translation comparison with the selected printed Mushaf and Kanz-ul-Iman, Hadith-edition collation, qualified scholarly review and age-level review remain pending.
+
 ## Unreleased — YE-01 Chapter 7 editorial rewrite
 - Added a full Urdu-first editorial rewrite of Chapter 7, **اللہ تعالیٰ ہمیں دیکھتے اور ہماری دعائیں سنتے ہیں**, for the Young Explorers age band (7–10).
 - Preserved the core source themes: Allah's perfect hearing, seeing and knowledge of inner states; the reassurance to Musa and Harun عليهما السلام; du'a, its etiquette, patience and good conduct in private and public.
