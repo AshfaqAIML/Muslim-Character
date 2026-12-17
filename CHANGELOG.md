@@ -1,3 +1,9 @@
+## Unreleased — A02 source verification Batch 02 (Chapters 5–8)
+- Checked online Qur'anic verse locators and broad topic alignment for Chapters 5–8.
+- Located the cited Hadith reports for Prophethood, Khatm an-Nubuwwah, the descent of Isa عليه السلام, gathering and rights-based accountability.
+- No clear Hadith or Qur'anic locator correction was required in this batch.
+- Added the Batch 02 evidence record. Printed-source collation, translation checks and qualified scholarly approval remain pending.
+
 ## Unreleased — A02 source verification Batch 01 (Chapters 1–4)
 - Checked online Qur'anic verse locators and their broad topic alignment for Chapters 1–4.
 - Located the cited Hadith records on Sunnah.com and checked collection identifiers, basic subject and displayed narrator details.
