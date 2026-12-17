@@ -22,6 +22,7 @@
 | Chapter 2 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-02-SHAHADAH-WITNESS-OF-ISLAM.md |
 | Chapter 2 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md |
 | Chapter 2 visual | CREATED — ORIGINAL SVG | assets/YE04-CH02-SHAHADAH.svg |
+| Visual asset register | CREATED | assets/README.md (original SVG visual credits and non-depictive policy) |
 | Chapters 3–12 | PLANNED | See proposed TOC |
 | Separate answer keys 3–12 | PLANNED | One teacher-facing key per chapter |
 | Printed-source selection | NOT STARTED | Exact Mushaf, Kanz-ul-Iman and Hadith editions not selected |
