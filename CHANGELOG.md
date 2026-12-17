@@ -150,6 +150,7 @@ All notable project changes will be recorded here.
 - Every mutation writes an `AuditLog` row (actor, action, entity, before/after metadata); the trail is shown on the overview and feeds the Phase 9 review workflow.
 - Seed adds the `platform-admin` system identity (create-only, unusable password hash). New env vars documented in `website/.env.example`: `ADMIN_ACCESS_KEY`, `SESSION_SECRET`, `S3_*`, `STORAGE_LOCAL_DIR`.
 - Verified by `scripts/verify-phase8.ts` (data + service + route + security checks); phase 3/5/6/7 verifiers re-run clean; visual audit in light/dark/mobile with Urdu and Arabic rendering confirmed.
+- Live deployment verified by `website/scripts/verify-phase8-live.py` (46/46 checks): anonymous admin paths redirect with zero admin bytes, the access-key sign-in works through the deployed server action (signed HttpOnly/Secure/SameSite cookie), wrong and tampered credentials are refused, and the authenticated administration pages render against the production database.
 
 ## Unreleased — Deployment fix: split pooled and direct database connections
 - Trigger: two concurrent production builds failed with `FATAL: too many connections for role "prisma_migration"` — with `url` on the direct connection, every build's migration engine, seed and prerender phase (plus runtime serverless instances) competed for the direct role's small connection allowance.
