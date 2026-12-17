@@ -84,7 +84,7 @@ Include where relevant:
 
 - [Cumulative final assessment, version 1.0](./assessments/A02-FINAL-ASSESSMENT_v1.0.md) — 80-mark assessment covering all twelve chapters.
 - [Cumulative assessment answer key, version 1.0](./assessments/A02-FINAL-ASSESSMENT-ANSWER-KEY_v1.0.md) — suggested answers and marking guidance.
-- [Whole-course structural and editorial audit, version 1.0](./A02-WHOLE-COURSE-EDITORIAL-AUDIT_v1.0.md) — records repository completeness and the remaining publication blockers.
+- [Whole-course structural and editorial audit, version 1.0](./A02-WHOLE-COURSE-EDITORIAL-AUDIT_v1.0.md) — records repository completeness and the remaining publication blockers.\n- [Source verification batch 01 — Chapters 1–4](./reviews/A02-SOURCE-VERIFICATION-BATCH-01_v1.0.md) — online Qur'an and Hadith locator checks, with two citation refinements; printed-source and scholarly checks remain pending.
 
 **Course status:** All twelve chapters and chapter answer keys are drafted. The cumulative assessment and structural audit are drafted. Printed-source verification, qualified scholarly review, age-level review and publication approval remain pending.
 
