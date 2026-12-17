@@ -13,6 +13,7 @@
 | [YE04-CH03-BELIEF-IN-ALLAH.svg](./YE04-CH03-BELIEF-IN-ALLAH.svg) | 3 | Summarises four introductory beliefs: Allah is One, Creator and Lord, worship belongs to Allah alone, and nothing is like Him. | Original project-created SVG. |
 | [YE04-CH04-BELIEF-IN-ANGELS.svg](./YE04-CH04-BELIEF-IN-ANGELS.svg) | 4 | Summarises sourced introductory facts about angels without depicting angels or unseen beings. | Original project-created SVG. |
 | [YE04-CH05-REVEALED-BOOKS.svg](./YE04-CH05-REVEALED-BOOKS.svg) | 5 | Lists the revealed Books named in the lesson and the Prophets associated with them; also notes the suhuf. | Original project-created SVG. |
+| [YE04-CH06-BELIEF-IN-PROPHETS.svg](./YE04-CH06-BELIEF-IN-PROPHETS.svg) | 6 | Shows, without depicting Prophets, the basic path of divine guidance and the call to worship Allah and do good. | Original project-created SVG. |
 
 ## Visual quality notes
 
