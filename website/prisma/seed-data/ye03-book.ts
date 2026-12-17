@@ -4447,13 +4447,13 @@ export const ye03Book: SeedBook = {
         {
           "type": "reference_citation",
           "data": {
-            "citationText": "سیرۃ ابن ہشام، ابن اسحاق کی روایت، باب: ذکر الهجرة الأولى إلى أرض الحبشة: پہلی ہجرت، حبشہ کی طرف روانگی اور ابتدائی مہاجرین کے تذکروں کے لیے بنیادی سیرتی locator۔ دستیاب آن لائن edition index میں طٰہٰ عبد الرؤوف سعد کی ترتیب کے مطابق جلد 1، صفحہ 280 سے جلد 2، صفحہ 17 تک کا حصہ بتایا گیا ہے۔ یہ صفحہ جاتی locator صرف اسی edition کی شناخت کے ساتھ قابلِ استعمال ہے؛ منتخب مطبوعہ نسخہ ابھی لاک نہیں ہوا۔"
+            "citationText": "سیرۃ ابن ہشام، ابن اسحاق کی روایت، طٰہٰ عبد الرؤوف edition، باب: ذكر الهجرة الأولى إلى أرض الحبشة: پہلی ہجرتِ حبشہ اور ابتدائی مہاجرین کے لیے براہِ راست locator؛ جلد 1 صفحہ 280 سے جلد 2 صفحہ 17۔ یہ طٰہٰ عبد الرؤوف edition ہے، السقّا edition نہیں۔ منتخب مطبوعہ نسخہ ابھی لاک نہیں ہوا۔"
           }
         },
         {
           "type": "reference_citation",
           "data": {
-            "citationText": "سیرۃ ابن ہشام، باب: إرسال قريش إلى الحبشة في طلب المهاجرين إليها: قریش کے نمائندوں، نجاشی کے دربار اور حضرت جعفر رضی اللہ عنہ کی گفتگو کے لیے بنیادی سیرتی locator۔ دستیاب فہرست میں السقّا edition، جلد 1، صفحات 333–338 اور طٰہٰ عبد الرؤوف edition میں متعلقہ حصہ الگ جگہ درج ہے۔ اصل متن، سندی/روایتی حیثیت اور متبادل متون کا مقابلہ باقی ہے۔"
+            "citationText": "سیرۃ ابن ہشام، السقّا edition، باب: إرسال قريش إلى الحبشة في طلب المهاجرين إليها: قریش کے نمائندوں اور نجاشی کے دربار سے متعلق روایت؛ جلد 1 صفحات 333–338۔ یہ پہلے migration section سے الگ باب ہے۔ اصل متن، روایت کی حیثیت اور متبادل متون کا مقابلہ باقی ہے۔"
           }
         },
         {
@@ -4508,13 +4508,19 @@ export const ye03Book: SeedBook = {
         {
           "type": "reference_citation",
           "data": {
-            "citationText": "Ibn Hisham — The first emigration to Abyssinia and related passages: https://hadits.net/sirah/quraysh-envoys-to-negus"
+            "citationText": "Ibn Hisham, Ṭāhā ʿAbd al-Raʾūf edition — First emigration to Abyssinia, vol. 1 pp. 280–vol. 2 p. 17: https://hadits.net/sirah/books/ibn-hisham-taha/275"
           }
         },
         {
           "type": "reference_citation",
           "data": {
-            "citationText": "Ibn Hisham / Ibn Ishaq — Quraysh's embassy to the Negus: https://hadits.net/sirah/quraysh-envoys-to-negus"
+            "citationText": "Ibn Hisham, al-Saqqa edition — Quraysh's embassy to the Negus, vol. 1 pp. 333–338: https://hadits.net/sirah/books/ibn-hisham/356"
+          }
+        },
+        {
+          "type": "reference_citation",
+          "data": {
+            "citationText": "Ibn Ishaq, as transmitted by Yunus ibn Bukayr — Quraysh's delegation to Abyssinia, pp. 167–170: https://hadits.net/sirah/books/ibn-ishaq/159"
           }
         },
         {
@@ -5229,7 +5235,7 @@ export const ye03Book: SeedBook = {
         {
           "type": "reference_citation",
           "data": {
-            "citationText": "سیرت ابن ہشام، ابن اسحاق کی روایت، انصار کے اسلام لانے اور بیعتِ عقبہ کے ابواب: یثرب کے لوگوں کی ابتدائی ملاقاتوں، پہلی اور دوسری بیعت اور حضرت مصعب بن عمیر رضی اللہ عنہ کی دعوتی خدمت کے لیے سیرتی ماخذ۔ منتخب مطبوعہ ایڈیشن اور صفحات ابھی طے نہیں کیے گئے؛ روایت بہ روایت جانچ باقی ہے۔"
+            "citationText": "سیرۃ ابن ہشام، السقّا edition، جلد 1، صفحات 431–435، باب: العقبة الأولى ومصعب بن عمير: پہلی بیعتِ عقبہ، اس کے شرکاء کے ناموں اور حضرت مصعب بن عمیر رضی اللہ عنہ کو قرآن پڑھانے اور دین سکھانے کے لیے بھیجنے کا براہِ راست سیرتی locator۔ یہ ابن اسحاق کی روایت ہے جسے ابن ہشام نے نقل کیا ہے؛ اسے خودکار طور پر صحیح حدیث نہ سمجھا جائے۔ منتخب مطبوعہ edition سے صفحہ، متن اور variants کا مقابلہ باقی ہے۔"
           }
         },
         {
@@ -5302,7 +5308,7 @@ export const ye03Book: SeedBook = {
         {
           "type": "reference_citation",
           "data": {
-            "citationText": "Ibn Hisham — The first pledge at al-Aqabah and Mus'ab ibn Umayr: https://hadithunlocked.com/ibnhisham/33/3"
+            "citationText": "Ibn Hisham, al-Saqqa edition — First Aqabah pledge and Mus'ab ibn Umayr, vol. 1 pp. 431–435: https://hadits.net/sirah/books/ibn-hisham/454"
           }
         },
         {
@@ -6157,7 +6163,13 @@ export const ye03Book: SeedBook = {
         {
           "type": "reference_citation",
           "data": {
-            "citationText": "تاریخی نام اور راستہ: صحیح البخاری 3905 رہنما کا نام نہیں بتاتی؛ صرف ان کے قبیلے اور ماہر رہنما ہونے کا ذکر ہے۔ اسی لیے بچوں کے متن میں انہیں \"ماہر رہنما\" کہا گیا ہے۔ عام سیرت کی کتابوں میں نام کی مزید تفصیلات ملتی ہیں، مگر منتخب مطبوعہ edition سے ان کا مقابلہ باقی ہے۔"
+            "citationText": "سیرۃ ابن ہشام، السقّا edition، جلد 1، صفحات 480–504، باب: هجرة الرسول صلى الله عليه وسلم: رسول اللہ ﷺ کی ہجرت، حضرت ابو بکر رضی اللہ عنہ کی رفاقت اور سفر کے اہم مراحل کے لیے براہِ راست سیرتی locator۔ اس باب میں ابن اسحاق کی ایک روایت کی سند کے الفاظ \"حدثني من لا أتهم عن عروة عن عائشة\" بھی نقل ہوئے ہیں؛ اس روایت اور اس کے اجزاء کی سندی و تاریخی جانچ الگ باقی ہے۔"
+          }
+        },
+        {
+          "type": "reference_citation",
+          "data": {
+            "citationText": "تاریخی نام اور راستہ: صحیح البخاری 3905 رہنما کا نام نہیں بتاتی؛ صرف ان کے قبیلے اور ماہر رہنما ہونے کا ذکر ہے۔ اسی لیے بچوں کے متن میں انہیں \"ماہر رہنما\" کہا گیا ہے۔ ابن ہشام اور دیگر سیرت کی روایات میں اضافی تفصیلات مل سکتی ہیں، مگر نام کو بچوں کے متن میں شامل کرنے سے پہلے الگ source/variant review ضروری ہے۔"
           }
         },
         {
@@ -6218,7 +6230,7 @@ export const ye03Book: SeedBook = {
         {
           "type": "reference_citation",
           "data": {
-            "citationText": "Ibn Hisham — Migration to Madinah: https://seerahofprophetmuhammad.com/chapters/hijrah-to-madinah/"
+            "citationText": "Ibn Hisham, al-Saqqa edition — Hijrah of the Messenger ﷺ, vol. 1 pp. 480–504: https://hadits.net/sirah/books/ibn-hisham/503"
           }
         },
         {
