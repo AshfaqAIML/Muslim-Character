@@ -31,6 +31,7 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 - [Chapter 2 — کلمۂ شہادت: مسلمان ہونے کی گواہی](./chapters/CHAPTER-02-SHAHADAH-WITNESS-OF-ISLAM.md)
 - [Chapter 2 answer key](./chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
 - [Chapter 2 visual — Shahadah](./assets/YE04-CH02-SHAHADAH.svg)
+- [Visual assets and credits](./assets/README.md)
 
 ## Editorial rules
 
