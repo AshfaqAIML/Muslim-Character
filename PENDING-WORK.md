@@ -53,7 +53,7 @@ This document records work that remains open. A task is not complete merely beca
 **Parent course:** A01 — *Knowing Allah: The Creator, His Greatness and Our Purpose*  
 **Current age-specific book:** YE-01 — *میرا پہلا سفر: اللہ تعالیٰ کی معرفت*  
 **Pathway:** Young Explorers · Ages 7–10  
-**Next content-production priority:** Chapter 9 — اللہ تعالیٰ سے ڈرنا اور اس سے امید رکھنا.  
+**Next content-production priority:** Chapter 10 — اللہ تعالیٰ نے ہمیں ایک مقصد کے لیے پیدا کیا ہے.  
 **Folder:** `curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/`
 
 **Important structure note:** A01 is the parent course in the master curriculum catalogue. YE-01 is its Young Explorers book. The repository currently stores the A01 child-edition materials in the YE-01 folder; this is not a separate A01 textbook folder. The governing curriculum contains ten A01 learning themes, while the YE-01 book specification and current alignment plan use a proposed twelve-chapter child edition. The twelve-chapter plan is a working editorial structure, not formal curriculum-board or scholarly approval.
@@ -63,8 +63,8 @@ This document records work that remains open. A task is not complete merely beca
 | ID | Pending task | Status | Completion evidence |
 |---|---|---|---|
 | A01-01 | Confirm and formally lock the twelve-chapter YE-01 sequence against the ten A01 parent-course learning themes. Keep the existing 12-chapter alignment plan as the working map until the curriculum decision is recorded; do not revive the earlier 17-chapter suggestion as an approved structure. | REVIEW REQUIRED | Recorded curriculum-owner decision and updated alignment plan, specification and status record. |
-| A01-02 | Complete full Urdu-first editorial rewrites for YE-01 Chapters 9–10. Chapters 3, 4, 5, 6, 7 and 8 now have first rewrites and separate answer keys; the recovered source transcriptions for Chapters 9–10 remain source material, not finished child-facing chapters. | IN PROGRESS | Chapters 3, 4, 5, 6, 7 and 8 drafts and answer keys are committed. Remaining evidence: two complete drafts for Chapters 9–10, each aligned to the working chapter outcomes, age 7–10 and the established style of Chapters 1–8. |
-| A01-03 | Copy-edit and review the existing rewritten drafts for Chapters 1–8 and new drafts for Chapters 11–12. | REVIEW REQUIRED | Consistent language, terminology, structure, references, activities and corrected answer keys. |
+| A01-02 | Complete the full Urdu-first editorial rewrite for YE-01 Chapter 10. Chapters 3–9 now have first rewrites and separate answer keys; the recovered source transcription for Chapter 10 remains source material, not a finished child-facing chapter. | IN PROGRESS | Chapters 3–9 drafts and answer keys are committed. Remaining evidence: one complete Chapter 10 draft aligned to the working chapter outcomes, age 7–10 and the established style of Chapters 1–9. |
+| A01-03 | Copy-edit and review the existing rewritten drafts for Chapters 1–9 and new drafts for Chapters 11–12. | REVIEW REQUIRED | Consistent language, terminology, structure, references, activities and corrected answer keys. |
 | A01-04 | Restore the source DOCX's semantic structure in the archive: headings, subheadings, dialogue, lists, Arabic quotations, tables and page-boundary details. Chapters 1–2 received direct Word heading inspection; the remaining source chapters still need equivalent structural restoration. | OPEN | Source-structure restoration notes and checked Markdown transcriptions for the remaining chapters. |
 | A01-05 | Preserve and map out-of-scope recovered material from source Chapters 11 and 13–20 to the appropriate future courses. Reuse only relevant, non-repetitive Allah-related content in YE-01. | OPEN | Transfer register naming the destination course, retained excerpts and editorial rationale for each source chapter. |
 | A01-06 | Keep the source Chapter 12 gap explicit. Its title appears in a preview, but its body is absent; do not recreate it from guesswork. Decide through curriculum review whether any new Human Dignity material belongs in this or another course. | REVIEW REQUIRED | Recorded curriculum decision; if new material is commissioned, a separately authored draft with its own source and review record. |
@@ -84,9 +84,9 @@ This document records work that remains open. A task is not complete merely beca
 - Source Chapters 1–11 and 13–20 were recovered; source Chapter 7 had duplicated bodies and only the first complete copy is retained.
 - Source Chapter 12 has a preview/title but no recovered chapter body.
 - Source Chapter 21 is a preview/outline only.
-- Chapters 1–8 have first editorial rewrites; separate answer keys for Chapters 1–8 are in the working edition.
+- Chapters 1–9 have first editorial rewrites; separate answer keys for Chapters 1–9 are in the working edition.
 - Proposed YE-01 Chapters 11–12 have new editorial drafts and separate answer keys.
-- Chapters 1–8 now have first editorial rewrites; Chapters 9–10 still need full editorial rewrites.
+- Chapters 1–9 now have first editorial rewrites; Chapter 10 still needs a full editorial rewrite.
 - The Qur'an/Hadith reference review is an initial locator audit only. It does not replace printed-edition comparison, full Hadith review or qualified scholarly approval.
 
 **Detailed records:** [YE-01 book specification](./curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) · [12-chapter alignment and transfer plan](./curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/YE-01-12-CHAPTER-ALIGNMENT-AND-TRANSFER-PLAN_v1.0.md) · [Completion status](./curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/YE-01-COMPLETION-STATUS_v1.0.md) · [Manuscript recovery and editorial audit](./curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/MANUSCRIPT_RECOVERY_AND_EDITORIAL_AUDIT_v1.1.md) · [Qur'an and Hadith reference review](./curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/QURAN_AND_HADITH_REFERENCE_REVIEW_v1.0.md)
@@ -95,7 +95,7 @@ This document records work that remains open. A task is not complete merely beca
 
 ## Current execution focus
 
-**A01 / YE-01 is the active curriculum workstream.** The first editorial rewrites and answer keys for Chapters 3, 4 and 5 are committed. The next content-production priority is Chapter 6, followed by Chapters 7–10 in sequence. Review and source tasks remain tracked above and must not be silently treated as complete.
+**A01 / YE-01 is the active curriculum workstream.** Chapters 3–9 now have first editorial rewrites and separate answer keys. The next content-production priority is Chapter 10. Review and source tasks remain tracked above and must not be silently treated as complete.
 
 A02 remains open. Its printed-source work can resume when the selected editions or exact edition details are supplied.
 
@@ -106,4 +106,4 @@ A02 remains open. Its printed-source work can resume when the selected editions 
 | 17 December 2026 | Initialized this central pending-work tracker. A02 printed-edition and review dependencies recorded; A01/YE-01 workstream opened as the current focus. |
 | 17 December 2026 | YE-01 Chapter 3 first editorial rewrite and answer key committed. Chapters 4–10 remain in the rewrite queue; source collation and qualified review remain open. |
 | 17 December 2026 | YE-01 Chapter 4 first editorial rewrite and answer key committed. Chapters 5–10 remain in the rewrite queue; source collation and qualified review remain open. |
-| 17 December 2026 | YE-01 Chapter 5 first editorial rewrite and answer key committed. Chapters 6–10 remain in the rewrite queue; source collation and qualified review remain open. |
+| 17 December 2026 | YE-01 Chapter 5 first editorial rewrite and answer key committed. Chapters 6–10 remain in the rewrite queue; source collation and qualified review remain open. |\n| 17 December 2026 | YE-01 Chapter 6 first editorial rewrite and answer key committed. Chapters 7–10 remain in the rewrite queue; source collation and qualified review remain open. |\n| 17 December 2026 | YE-01 Chapter 7 first editorial rewrite and answer key committed. Chapters 8–10 remain in the rewrite queue; source collation and qualified review remain open. |\n| 17 December 2026 | YE-01 Chapter 8 first editorial rewrite and answer key committed. Chapters 9–10 remain in the rewrite queue; source collation and qualified review remain open. |\n| 17 December 2026 | YE-01 Chapter 9 first editorial rewrite and answer key committed. Chapter 10 remains in the rewrite queue; source collation, Hadith-edition checking and qualified review remain open. |
