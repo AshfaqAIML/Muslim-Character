@@ -20,6 +20,7 @@
 | Printed edition selection proposal | CANDIDATE SHORTLIST PREPARED — COPY EVIDENCE PENDING | reviews/YE-03-PRINTED-EDITION-SELECTION-PROPOSAL_v1.0.md (publisher/catalogue metadata for candidate editions; no physical copy has been identified or selected) |
 | Online Hadith locator audit | FIRST PASS COMPLETE — 33 DISTINCT LOCATORS | reviews/YE-03-ONLINE-HADITH-LOCATOR-AUDIT_v1.0.md (Hadith collection/page matches checked online; selected printed-edition collation and qualified review remain open) |
 | Qur'anic locator and claim-fit audit | FIRST PASS COMPLETE — 24 VERSE GROUPS | reviews/YE-03-QURAN-LOCATOR-AUDIT_v1.0.md (online verse locators and contextual claim limits checked; Arabic Mushaf and Kanz-ul-Iman printed collation remain open) |
+| Early Seerah / historical-report locator audit | FIRST PASS COMPLETE — SOURCE LINKS CORRECTED | reviews/YE-03-HISTORICAL-REPORT-LOCATOR-AUDIT_v1.0.md (source locations in Chapters 1, 2, 4, 7, 8 and 9 checked; Chapters 7–9 links corrected; report authentication, transmission variants and printed-source collation remain open) |
 | Chapter 1 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-01-ARAB-AND-MAKKAH.md |
 | Chapter 1 answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md |
 | Chapter 2 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-02-BIRTH-AND-CHILDHOOD.md |
