@@ -13,6 +13,16 @@ prompt library and publishing templates.
 > to be described as religiously verified or scholar-approved until the documented review
 > process has been completed by qualified people.
 
+## Course and manuscript progress
+
+Use these two indexes to see the planned curriculum and the actual progress of its textbooks:
+
+- [Course directory — all 36 parent courses](./curriculum/courses/README.md)
+- [Live course progress dashboard](./progress/COURSE-STATUS.md)
+- [Books & Manuscript Catalogue — 50 core volumes, five pathway series and 15 supplementary resources](./books/README.md)
+
+The dashboard lists drafted chapters and answer keys for active workspaces, and tracks source collation, scholarly review, educational review and publication separately. Planned course titles are not counted as completed manuscripts.
+
 ## Curriculum work tracker
 
 The central [PENDING-WORK.md](./PENDING-WORK.md) records outstanding tasks by course, including source editions, manuscript rewrites, scholarly review and publication gates. The current active content-production focus is YE-03 (Young Explorers). YE-01 and A02 remain in progress with their own review requirements.
