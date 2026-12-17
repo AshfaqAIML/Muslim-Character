@@ -6,7 +6,7 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** A02 — The Foundations of Iman  
 **Last updated:** 17 December 2026  
-**Overall status:** IN PROGRESS — 2/12 CHAPTER DRAFTS AND SEPARATE ANSWER KEYS CREATED
+**Overall status:** IN PROGRESS — 3/12 CHAPTER DRAFTS AND SEPARATE ANSWER KEYS CREATED
 
 ## Deliverable status
 
@@ -22,9 +22,12 @@
 | Chapter 2 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-02-SHAHADAH-WITNESS-OF-ISLAM.md |
 | Chapter 2 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md |
 | Chapter 2 visual | CREATED — ORIGINAL SVG | assets/YE04-CH02-SHAHADAH.svg |
+| Chapter 3 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-03-BELIEF-IN-ALLAH.md |
+| Chapter 3 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md |
+| Chapter 3 visual | CREATED — ORIGINAL SVG | assets/YE04-CH03-BELIEF-IN-ALLAH.svg |
 | Visual asset register | CREATED | assets/README.md (original SVG visual credits and non-depictive policy) |
-| Chapters 3–12 | PLANNED | See proposed TOC |
-| Separate answer keys 3–12 | PLANNED | One teacher-facing key per chapter |
+| Chapters 4–12 | PLANNED | See proposed TOC |
+| Separate answer keys 4–12 | PLANNED | One teacher-facing key per chapter |
 | Printed-source selection | NOT STARTED | Exact Mushaf, Kanz-ul-Iman and Hadith editions not selected |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
 | Urdu line-edit and child-suitability review | NOT STARTED | Required after manuscript drafts |
@@ -33,11 +36,11 @@
 
 ## Content count
 
-**2 / 12** chapter manuscripts drafted; **2 / 12** separate answer keys present; **10** chapters remain planned. Two original non-depictive SVG visuals are present.
+**3 / 12** chapter manuscripts drafted; **3 / 12** separate answer keys present; **9** chapters remain planned. Three original non-depictive SVG visuals are present.
 
 ## Next production sequence
 
-1. Draft Chapter 3 — اللہ تعالیٰ پر ایمان — and its separate answer key.
+1. Draft Chapter 4 — فرشتوں پر ایمان — and its separate answer key.
 2. Continue chapters in the approved sequence, adding sources and original visuals where useful.
 3. After a meaningful group of chapters, perform a child-level Urdu consistency pass and build a claim-level source register.
 4. Do not mark the book publication-ready until printed-source collation and qualified review are complete.
