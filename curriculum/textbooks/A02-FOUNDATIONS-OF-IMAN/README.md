@@ -73,7 +73,8 @@ Include where relevant:
 | Chapter 9 — Death, Barzakh, Resurrection and Accountability | First editorial draft completed |
 | Chapter 9 answer key | Drafted |
 | Chapter 10 — Jannah and Jahannam | First editorial draft completed; answer key drafted | Copy-edit, source audit and qualified scholarly review pending |
-| Chapter 11 — Qadar and Human Responsibility | First editorial draft completed; answer key drafted | Copy-edit, source audit and qualified Hanafi-Maturidi scholarly review pending |\n| Chapter 12 — Introduction to Sunni Aqeedah and the Hanafi-Maturidi Tradition | Not yet drafted | Draft in catalogue sequence; include terminology, scholarly history and review safeguards |
+| Chapter 11 — Qadar and Human Responsibility | First editorial draft completed; answer key drafted | Copy-edit, source audit and qualified Hanafi-Maturidi scholarly review pending |
+| Chapter 12 — Introduction to Sunni Aqeedah and the Hanafi-Maturidi Tradition | Not yet drafted | Draft in catalogue sequence; include terminology, scholarly history and review safeguards |
 | Chapter-level source register | To be developed with each chapter |
 | Kanz-ul-Iman and Mushaf edition comparison | Pending |
 | Qualified scholarly review | Pending |
