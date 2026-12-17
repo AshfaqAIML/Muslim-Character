@@ -47,7 +47,7 @@
 | Hadith and historical report register | IN PROGRESS — 77 LOCATORS COMPILED | reviews/YE-03-MASTER-SOURCE-REGISTER_v1.0.md; all chapters have direct locator lists. Individual narration/variant assessment, printed edition/page collation and scholarly review remain open |
 | Qualified Seerah/Hadith review | REVIEW REQUIRED | No review has yet been provided |
 | Child pedagogy and safeguarding review | OPEN | Required after a complete first draft |
-| Illustrations and asset register | IN PROGRESS — PARTIAL CHAPTER COVERAGE | Original SVG diagrams and chapter visual references are present for Chapters 8–12; Chapters 1–7 still need suitable, non-depictive educational visuals. Commons photo/map references and creator/licence credits are listed in assets/README.md. |
+| Illustrations and asset register | COMPLETE — FIRST VISUAL PASS | Original SVG teaching diagrams and chapter visual sections are now present for all 12 chapters; external photo/map references, creators and licences are listed in assets/README.md. Final visual QA and reader sync of the new Chapter 1–7 diagrams remain required. |
 | Whole-book Urdu copy-edit | NOT STARTED | Requires complete manuscript |
 | Final assessment and publication package | NOT STARTED | After chapter and review gates |
 
