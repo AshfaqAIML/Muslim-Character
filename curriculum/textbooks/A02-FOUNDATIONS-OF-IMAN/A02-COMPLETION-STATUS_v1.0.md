@@ -6,7 +6,7 @@
 **Academic level:** Foundation II–Intermediate  
 **Target age:** 11–18 years  
 **Updated:** 17 December 2026  
-**Status:** Chapters 1–9 drafted; remaining chapters and final scholarly checks outstanding.
+**Status:** Chapters 1–10 drafted; Chapters 11–12 and final scholarly checks outstanding.
 
 ## Completed
 
@@ -40,7 +40,7 @@
 | Workstream | Status | Remaining action |
 |---|---|---|
 | Chapters 1–9 editorial review | First drafts | Copy-edit, source audit and age-level testing |
-| Chapters 10–12 | Pending | Draft in catalogue sequence; each chapter must end with its own references |
+| Chapter 10 — Jannah and Jahannam | First editorial draft completed | Copy-edit, Qur'anic translation comparison and qualified scholarly review pending |\n| Chapters 11–12 | Pending | Draft in catalogue sequence; each chapter must end with its own references |
 | Qur'anic Arabic | Initial online comparison | Check against declared printed Mushaf |
 | Urdu translation | Pending | Compare with selected Kanz-ul-Iman edition; record translator and edition |
 | Hadith references | Selected locator checks | Record complete matn, narrator, variant, numbering edition, grading and grading authority |
