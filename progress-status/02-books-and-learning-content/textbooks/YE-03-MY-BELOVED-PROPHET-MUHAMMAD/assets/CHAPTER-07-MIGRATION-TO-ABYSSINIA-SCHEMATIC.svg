@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">مکہ سے حبشہ کی طرف ہجرت</title><desc id="desc">A schematic map showing Makkah on the Arabian side and Habasha across the Red Sea. It is not a precise reconstruction of any individual migrant's route.</desc>
+<rect width="1200" height="720" rx="28" fill="#f3f7f8"/>
+<text x="600" y="62" text-anchor="middle" font-size="36" font-weight="700" fill="#26384a">ہجرتِ حبشہ — ایک تعلیمی خاکہ</text>
+<text x="600" y="103" text-anchor="middle" font-size="19" fill="#687680">سمندر پار پناہ کی سمت کو سمجھانے کے لیے غیر پیمائشی نقشہ</text>
+<path d="M0 150H380Q430 230 400 340Q365 480 430 720H0Z" fill="#d8e5c7"/>
+<path d="M825 150H1200V720H790Q850 580 810 460Q770 320 825 150Z" fill="#e3dcc4"/>
+<path d="M400 145Q590 150 815 145L790 720Q620 665 430 720Q470 500 420 355Q390 240 400 145Z" fill="#cde2ed"/>
+<text x="600" y="340" text-anchor="middle" font-size="27" font-weight="700" fill="#527d96">بحیرۂ احمر</text>
+<text x="180" y="230" text-anchor="middle" font-size="30" font-weight="700" fill="#3d624c">افریقہ</text>
+<text x="1010" y="230" text-anchor="middle" font-size="30" font-weight="700" fill="#7b6b4c">جزیرہ نمائے عرب</text>
+<circle cx="930" cy="420" r="16" fill="#a34f3b" stroke="#fff" stroke-width="7"/>
+<text x="955" y="426" font-size="27" font-weight="700" fill="#26384a">مکہ مکرمہ</text>
+<circle cx="240" cy="420" r="16" fill="#3e765e" stroke="#fff" stroke-width="7"/>
+<text x="265" y="426" font-size="27" font-weight="700" fill="#26384a">حبشہ</text>
+<path d="M900 470C770 520 570 520 290 470" fill="none" stroke="#a47f42" stroke-width="10" stroke-dasharray="17 14" stroke-linecap="round"/>
+<path d="M320 449L287 470L322 490" fill="none" stroke="#a47f42" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="420" y="560" width="360" height="95" rx="18" fill="#fff" stroke="#d6dfe1" stroke-width="2"/>
+<text x="600" y="597" text-anchor="middle" font-size="21" font-weight="700" fill="#26384a">یاد رکھیں</text>
+<text x="600" y="630" text-anchor="middle" font-size="18" fill="#687680">راستہ علامتی ہے؛ ہر قافلے کا درست سفر نہیں۔</text>
+<text x="600" y="690" text-anchor="middle" font-size="17" fill="#6c7780">اس خاکے میں کسی نبی یا صحابی کی تصویر شامل نہیں۔</text>
+</svg>
