@@ -173,6 +173,10 @@ Counts represent appearances in chapter reference lists. A source cited in more 
 | Fatir 35:24 | Communities had warners | LOCATOR-CHECKED |
 | Al-Hadid 57:25 | Messengers, clear proofs, Scripture and the Balance; justice among people | LOCATOR-CHECKED |
 
+**Hadith references**
+
+No Hadith is cited as a primary proof in this chapter. Its central claims are supported through the listed Qur'anic passages; Batch 02 records that no Hadith was added without checking the full wording, narrator, collection, locator and grading.
+
 **Evidence batch:** [Batch 02](A02-SOURCE-VERIFICATION-BATCH-02_v1.0.md)
 
 ### Chapter 7 — The Finality of Prophethood
