@@ -45,6 +45,7 @@ YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب 
 - [Claim-Level Printed-Source Collation Tracker](./reviews/YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md)
 - [Printed Edition Selection Proposal — candidate shortlist](./reviews/YE-03-PRINTED-EDITION-SELECTION-PROPOSAL_v1.0.md)
 - [Online Hadith Locator Audit — first pass, 33 references](./reviews/YE-03-ONLINE-HADITH-LOCATOR-AUDIT_v1.0.md)
+- [Qur'anic Locator and Claim-Fit Audit — 24 verse groups](./reviews/YE-03-QURAN-LOCATOR-AUDIT_v1.0.md)
 - [Source Collation Workflow Diagram](./assets/YE-03-SOURCE-COLLATION-WORKFLOW.svg)
 - [Whole-Book Structural and Editorial Audit](./reviews/YE-03-WHOLE-BOOK-EDITORIAL-AUDIT_v1.0.md)
 
