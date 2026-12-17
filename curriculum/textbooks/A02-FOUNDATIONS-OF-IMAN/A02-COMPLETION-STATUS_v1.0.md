@@ -38,7 +38,10 @@
 - Qur'anic Arabic in Chapters 1–9 is distinguished from editorial teaching explanations; those explanations are not labelled as Kanz-ul-Iman.
 - Selected Qur'anic and Hadith source locations have been identified and linked in the individual chapters.
 
-- A repository-level structural audit confirmed that all twelve chapter manuscripts and all twelve chapter answer keys are present. It also records the outstanding source, educational and scholarly review gates.\n- A cumulative 80-mark A02 assessment and a separate answer key have been drafted.\n\n## Remaining work
+- A repository-level structural audit confirmed that all twelve chapter manuscripts and all twelve chapter answer keys are present. It also records the outstanding source, educational and scholarly review gates.
+- A cumulative 80-mark A02 assessment and a separate answer key have been drafted.
+
+## Remaining work
 
 | Workstream | Status | Remaining action |
 |---|---|---|
