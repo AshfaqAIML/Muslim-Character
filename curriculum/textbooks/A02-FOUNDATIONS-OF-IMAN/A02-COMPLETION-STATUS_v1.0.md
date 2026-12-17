@@ -6,13 +6,13 @@
 **Academic level:** Foundation II–Intermediate  
 **Target age:** 11–18 years  
 **Updated:** 17 December 2026  
-**Status:** Chapters 1–11 drafted; Chapter 12 and final scholarly checks outstanding.
+**Status:** Chapters 1–12 drafted; whole-course review, final assessment and scholarly checks outstanding.
 
 ## Completed
 
 - The 12-chapter course sequence was transferred from the Master Curriculum Catalogue.
 - A chapter-end reference requirement was established for every A02 chapter.
-- Chapters 1–11 have been drafted in Urdu with answer keys and chapter-end references.
+- Chapters 1–12 have been drafted in Urdu with answer keys and chapter-end references.
 - Chapter 2 was aligned to A01 so it does not repeat the full Knowing Allah textbook.
 - Chapter 3 distinguishes Iblis from the angels in accordance with Qur'an 18:50.
 - Chapter 4 introduces the revealed books named in the Qur'an: Tawrat, Injil, Zabur and the scrolls of Ibrahim and Musa.
@@ -33,7 +33,7 @@
 - Chapter 9 uses Qur'an 23:99–100 for Barzakh, Qur'an 39:42 for the taking of souls, Qur'an 39:68 and 22:7 for resurrection, Sahih al-Bukhari 1338 for questioning in the grave, and Sahih Muslim 2867 for the grave's trial and seeking refuge from its punishment.
 - Chapter 9 avoids sensationalism, invented unseen details and judgments about the fate of particular deceased persons.
 - Chapter 10 explains Jannah and Jahannam with references to Qur'anic passages and three Hadith reports; it balances warning with Allah's mercy, repentance, justice and practical responsibility, and avoids assigning the final fate of named individuals.
-- Chapter 11 introduces Qadar through the Hadith of Jibril, Qur'anic passages on divine knowledge and decree, and the distinction between human choice and accountability. It teaches effort, dua, taking lawful means and trust in Allah, while reserving technical Hanafi-Maturidi discussions of human acts and kasb for qualified review.
+- Chapter 11 introduces Qadar through the Hadith of Jibril, Qur'anic passages on divine knowledge and decree, and the distinction between human choice and accountability. It teaches effort, dua, taking lawful means and trust in Allah, while reserving technical Hanafi-Maturidi discussions of human acts and kasb for qualified review.\n- Chapter 12 explains the distinction between Aqeedah, Fiqh and Kalam; introduces Sunni scholarly traditions, the difference between Hanafi jurisprudence and Maturidi theology, major Hanafi-Maturidi scholars, and the historical South Asian Ahl-e-Sunnat/Barelvi context. It includes safeguards against misattribution, sectarian hostility and unsupported takfir.
 - Qur'anic Arabic in Chapters 1–9 is distinguished from editorial teaching explanations; those explanations are not labelled as Kanz-ul-Iman.
 - Selected Qur'anic and Hadith source locations have been identified and linked in the individual chapters.
 
@@ -44,14 +44,14 @@
 | Chapters 1–9 editorial review | First drafts | Copy-edit, source audit and age-level testing |
 | Chapter 10 — Jannah and Jahannam | First editorial draft completed | Copy-edit, Qur'anic translation comparison and qualified scholarly review pending |
 | Chapter 11 — Qadar and Human Responsibility | First editorial draft completed | Copy-edit, source audit and qualified Hanafi-Maturidi scholarly review pending |
-| Chapter 12 — Introduction to Sunni Aqeedah and the Hanafi-Maturidi Tradition | Pending | Draft in catalogue sequence; each chapter must end with its own references |
+| Chapter 12 — Introduction to Sunni Aqeedah and the Hanafi-Maturidi Tradition | First editorial draft completed | Copy-edit, source audit and qualified scholarly review pending |
 | Qur'anic Arabic | Initial online comparison | Check against declared printed Mushaf |
 | Urdu translation | Pending | Compare with selected Kanz-ul-Iman edition; record translator and edition |
 | Hadith references | Selected locator checks | Record complete matn, narrator, variant, numbering edition, grading and grading authority |
 | Classical references | Titles identified | Select verified editions and relevant sections; do not guess page references |
 | Hanafi-Maturidi framing | Working orientation | Qualified scholarly review and advisory-board ratification |
 | Answer keys and final assessment | Partly drafted | Complete and standardise across all chapters |
-| Final publication | Pending | Full manuscript review, bibliography, glossary and sign-off |
+| Final publication | Pending | Whole-course review, cumulative assessment, source audit, scholarly sign-off, bibliography and production package |
 
 ## Editorial safeguards
 
@@ -67,7 +67,7 @@
 - Present Khatm-e-Nubuwwat with clear Qur'anic and authentic Hadith evidence, without insults or self-appointed judgments about individuals.
 - Teach belief in the Last Day with both accountability and hope in Allah's mercy; avoid sensationalism and unsupported descriptions.
 - Teach death, Barzakh and the grave through established Qur'anic and Hadith evidence only; avoid sensational or invented descriptions of the unseen.
-- Keep the detailed description of Paradise and Hell for Chapter 10.
+- Keep the detailed description of Paradise and Hell for Chapter 10.\n- Keep Hanafi Fiqh, Maturidi Kalam and the South Asian Barelvi scholarly-historical tradition distinct in classification; do not imply all Hanafis are Maturidi or all Sunnis are Barelvi. Verify text attributions and avoid sectarian takfir.
 - Teach Qadar without fatalism or using destiny as an excuse for sin, oppression or negligence. Do not blame people for illness or hardship; technical discussions of human acts, kasb and divine will require qualified Hanafi-Maturidi review.
 
 **A02 is in progress. This file is not a scholarly certificate or a declaration that the course is complete.**
