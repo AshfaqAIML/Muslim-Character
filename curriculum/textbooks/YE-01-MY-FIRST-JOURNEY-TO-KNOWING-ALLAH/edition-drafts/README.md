@@ -20,11 +20,12 @@ See the repository-level [PENDING-WORK.md](../../../../PENDING-WORK.md), under *
 | 4 | اللہ تعالیٰ ہمارے مالک اور پروردگار ہیں | [Chapter 4](./CHAPTER-04-ALLAH-TAALA-HAMARE-MALIK-AUR-PARWARDIGAR-HAIN.md) | [Answer key](./answer-keys/CHAPTER-04-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
 | 5 | اللہ تعالیٰ کے خوبصورت نام اور صفات | [Chapter 5](./CHAPTER-05-ALLAH-TAALA-KI-KHUBSOORAT-SIFAAT.md) | [Answer key](./answer-keys/CHAPTER-05-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
 | 6 | اللہ تعالیٰ کی تخلیق میں نشانیاں | [Chapter 6](./CHAPTER-06-ALLAH-TAALA-KI-TASNEEQ-MEIN-NISHANIYAN.md) | [Answer key](./answer-keys/CHAPTER-06-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
-| 7–10 | Existing A01 source chapters | Source transcriptions in [chapters](../chapters/README.md) | Pending | Full editorial rewrites pending |
+| 7 | اللہ تعالیٰ ہمیں دیکھتے اور ہماری دعائیں سنتے ہیں | [Chapter 7](./CHAPTER-07-ALLAH-TAALA-HAMEIN-DEKHTE-AUR-DUA-SUNTE-HAIN.md) | [Answer key](./answer-keys/CHAPTER-07-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
+| 8–10 | Existing A01 source chapters | Source transcriptions in [chapters](../chapters/README.md) | Pending | Full editorial rewrites pending |
 | 11 | ہم اللہ تعالیٰ کے اچھے بندے کیسے بنیں؟ | [New editorial draft](./CHAPTER-11-HOW-TO-BECOME-A-GOOD-SERVANT.md) | [Answer key](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | Drafted; review pending |
 | 12 | میرا عہد: اللہ تعالیٰ کے ساتھ میرا تعلق | [New editorial draft](./CHAPTER-12-MY-PROMISE-WITH-ALLAH.md) | [Answer key](./answer-keys/CHAPTER-12-ANSWER-KEY.md) | Drafted; review pending |
 
-## Editorial approach in Chapters 1–6
+## Editorial approach in Chapters 1–7
 
 - Chapter 4 develops Allah's ownership, Rabb and Razzaq, provision, gratitude, tawakkul, food manners and sharing blessings.
 - It explains that provision reaches people through means and recognises the work of farmers, labourers, shopkeepers and caregivers.
@@ -43,6 +44,11 @@ See the repository-level [PENDING-WORK.md](../../../../PENDING-WORK.md), under *
 - It teaches care for animals and the environment, respect for people with disabilities, and avoids claiming that illness or disasters prove that Allah is displeased with a particular person or community.
 - It keeps scientific explanations distinct from Qur'anic guidance and avoids claiming that every scientific discovery is explicitly described in the Qur'an.
 - Qur'anic Arabic excerpts remain separate from child-friendly explanatory meanings; the latter are not presented as Kanz-ul-Iman.
+
+- Chapter 7 develops Allah's perfect hearing, seeing and knowledge of people's inner states; it includes the reassurance to Musa and Harun عليهما السلام, du'a, its etiquettes, patience and good conduct in private and public.
+- It adds Qur'anic references for a woman's complaint being heard (58:1), calling upon Allah (40:60), and humble supplication (7:55). It includes Tirmidhi 3477 on beginning supplication with praise and salawat, and Sahih Muslim 2735c on avoiding impatience and abandoning du'a.
+- It reminds children that Allah's Attributes are unlike created qualities, not to expect every du'a in their chosen timing/form, and to combine du'a with legitimate effort and appropriate help from trusted adults.
+- Qur'anic Arabic excerpts and separately labelled child-friendly meanings are retained; printed Mushaf, Kanz-ul-Iman and Hadith-edition collation and qualified review remain pending.
 
 ## Editorial approach in Chapters 1–3
 
@@ -70,7 +76,8 @@ See the repository-level [PENDING-WORK.md](../../../../PENDING-WORK.md), under *
 - Chapter 4 first Urdu-first editorial rewrite and answer key: drafted; editorial, educational and scholarly review pending.
 - Chapter 5 first Urdu-first editorial rewrite and answer key: drafted; editorial, educational and scholarly review pending.
 - Chapter 6 first Urdu-first editorial rewrite and answer key: drafted; editorial, educational and scholarly review pending.
-- Chapters 7–10 full editorial rewrites: pending.
+- Chapter 7 first Urdu-first editorial rewrite and answer key: drafted; editorial, educational and scholarly review pending.
+- Chapters 8–10 full editorial rewrites: pending.
 - Source DOCX semantic heading/table restoration in the archive: pending.
 - Qur'an Arabic/translation comparison with approved Mushaf and Kanz-ul-Iman: pending.
 - Complete Hadith register and qualified Hadith review: pending.
