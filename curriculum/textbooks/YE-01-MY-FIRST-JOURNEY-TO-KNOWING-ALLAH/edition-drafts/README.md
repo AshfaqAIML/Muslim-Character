@@ -18,16 +18,23 @@ See the repository-level [PENDING-WORK.md](../../../../PENDING-WORK.md), under *
 | 2 | اللہ تعالیٰ ہمارے خالق ہیں | [Chapter 2](./CHAPTER-02-ALLAH-TAALA-HAMARE-KHALIQ-HAIN.md) | [Answer key](./answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial rewrite completed; review pending |
 | 3 | اللہ تعالیٰ ایک ہیں | [Chapter 3](./CHAPTER-03-ALLAH-TAALA-EK-HAIN.md) | [Answer key](./answer-keys/CHAPTER-03-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
 | 4 | اللہ تعالیٰ ہمارے مالک اور پروردگار ہیں | [Chapter 4](./CHAPTER-04-ALLAH-TAALA-HAMARE-MALIK-AUR-PARWARDIGAR-HAIN.md) | [Answer key](./answer-keys/CHAPTER-04-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
-| 5–10 | Existing A01 source chapters | Source transcriptions in [chapters](../chapters/README.md) | Pending | Full editorial rewrites pending |
+| 5 | اللہ تعالیٰ کے خوبصورت نام اور صفات | [Chapter 5](./CHAPTER-05-ALLAH-TAALA-KI-KHUBSOORAT-SIFAAT.md) | [Answer key](./answer-keys/CHAPTER-05-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
+| 6–10 | Existing A01 source chapters | Source transcriptions in [chapters](../chapters/README.md) | Pending | Full editorial rewrites pending |
 | 11 | ہم اللہ تعالیٰ کے اچھے بندے کیسے بنیں؟ | [New editorial draft](./CHAPTER-11-HOW-TO-BECOME-A-GOOD-SERVANT.md) | [Answer key](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | Drafted; review pending |
 | 12 | میرا عہد: اللہ تعالیٰ کے ساتھ میرا تعلق | [New editorial draft](./CHAPTER-12-MY-PROMISE-WITH-ALLAH.md) | [Answer key](./answer-keys/CHAPTER-12-ANSWER-KEY.md) | Drafted; review pending |
 
-## Editorial approach in Chapters 1–4
+## Editorial approach in Chapters 1–5
 
 - Chapter 4 develops Allah's ownership, Rabb and Razzaq, provision, gratitude, tawakkul, food manners and sharing blessings.
 - It explains that provision reaches people through means and recognises the work of farmers, labourers, shopkeepers and caregivers.
 - It clarifies that gratitude does not mean concealing unmet needs or avoiding help when essential needs are not met.
 - The food-manners narration from Bukhari 5376 and Muslim 2022a is treated as one report recorded in two collections, not as two separate events.
+- Qur'anic Arabic is kept separate from child-friendly explanatory meanings; the latter are not presented as Kanz-ul-Iman.
+
+- Chapter 5 introduces nine selected Qur'anic Names: Ar-Rahman, Ar-Raheem, Al-Khaliq, Al-Aleem, As-Samee, Al-Baseer, Al-Ghafoor, Al-Hafeez and Al-Hakeem. The list is explicitly not presented as exhaustive.
+- It distinguishes Allah's Names and Attributes, and explains that His knowledge, hearing, seeing and mercy are perfect and unlike created qualities; it does not attempt to describe their modality.
+- The ninety-nine-names narration is referenced from Bukhari 2736 and Muslim 2677a, while making clear that these reports do not enumerate a full list in the cited wording.
+- Practical examples connect the Names with mercy, truthfulness, repentance, safe conduct and thoughtful decisions.
 - Qur'anic Arabic is kept separate from child-friendly explanatory meanings; the latter are not presented as Kanz-ul-Iman.
 
 ## Editorial approach in Chapters 1–3
@@ -54,8 +61,8 @@ See the repository-level [PENDING-WORK.md](../../../../PENDING-WORK.md), under *
 - Chapter 1–2 first editorial rewrite and answer keys: drafted.
 - Chapter 3 first Urdu-first editorial rewrite and answer key: drafted; editorial, educational and scholarly review pending.
 - Chapter 4 first Urdu-first editorial rewrite and answer key: drafted; editorial, educational and scholarly review pending.
-- Chapter 4 first Urdu-first editorial rewrite and answer key: drafted; editorial, educational and scholarly review pending.
-- Chapters 5–10 full editorial rewrites: pending.
+- Chapter 5 first Urdu-first editorial rewrite and answer key: drafted; editorial, educational and scholarly review pending.
+- Chapters 6–10 full editorial rewrites: pending.
 - Source DOCX semantic heading/table restoration in the archive: pending.
 - Qur'an Arabic/translation comparison with approved Mushaf and Kanz-ul-Iman: pending.
 - Complete Hadith register and qualified Hadith review: pending.
