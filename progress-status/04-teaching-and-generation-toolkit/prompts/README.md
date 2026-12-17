@@ -49,7 +49,7 @@ Use these prompts in order. They are designed for a capable AI writing/research 
 ## Prompt 5 — Master Textbook Generation
 
 - [Original Master Textbook Generation Prompt](PROMPT-05-MASTER-TEXTBOOK-GENERATION.md) — the full 338-line textbook authoring, research, quality-control and one-chapter-per-response instruction.
-- [Textbook 01 book specification and proposed table of contents](../../02-books-and-learning-content/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) — the supplied YE-01 book metadata and 12-chapter Urdu-first proposal for A01.
+- [Textbook 01 book specification and proposed table of contents](../../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) — the supplied YE-01 book metadata and 12-chapter Urdu-first proposal for A01.
 - [Textbook 01 image register](../../06-publishing-and-production/assets/textbook-01/IMAGE_SOURCES.md) — records the image extraction check for this source pair; no inline images were supplied.
 - [Existing shorter textbook-generation prompt](05-textbook-generation.md) — retained separately and not overwritten.
 
@@ -59,18 +59,18 @@ Use these prompts in order. They are designed for a capable AI writing/research 
 ## YE-01 — Chapter manuscripts
 
 - [Master Textbook Generation Prompt](PROMPT-05-MASTER-TEXTBOOK-GENERATION.md) — the full textbook authoring, research and one-chapter-per-response prompt.
-- [Chapter 1 — اللہ تعالیٰ کون ہیں؟](../../02-books-and-learning-content/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/chapters/CHAPTER-01-ALLAH-TAALA-KON-HAIN.md) — extracted Urdu chapter from printed pages 1–17 of the supplied DOCX.
-- [Chapter 2 — اللہ تعالیٰ ہمارے خالق ہیں](../../02-books-and-learning-content/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/chapters/CHAPTER-02-ALLAH-TAALA-HAMARE-KHALIQ-HAIN.md) — recovered from printed pages 18–42 of the original DOCX; preserved as supplied, not rewritten.
-- [YE-01 Curriculum Alignment Audit](../../02-books-and-learning-content/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/CURRICULUM_ALIGNMENT_AUDIT_v1.0.md) — the supplied alignment audit and proposed 17-chapter sequence.
-- [Original DOCX source record](../../02-books-and-learning-content/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/source/ORIGINAL_CHAPTERS_DOCX.md) — source-file metadata and extraction boundary.
+- [Chapter 1 — اللہ تعالیٰ کون ہیں؟](../../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/chapters/CHAPTER-01-ALLAH-TAALA-KON-HAIN.md) — extracted Urdu chapter from printed pages 1–17 of the supplied DOCX.
+- [Chapter 2 — اللہ تعالیٰ ہمارے خالق ہیں](../../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/chapters/CHAPTER-02-ALLAH-TAALA-HAMARE-KHALIQ-HAIN.md) — recovered from printed pages 18–42 of the original DOCX; preserved as supplied, not rewritten.
+- [YE-01 Curriculum Alignment Audit](../../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/CURRICULUM_ALIGNMENT_AUDIT_v1.0.md) — the supplied alignment audit and proposed 17-chapter sequence.
+- [Original DOCX source record](../../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/source/ORIGINAL_CHAPTERS_DOCX.md) — source-file metadata and extraction boundary.
 
 **Editorial status:** Chapters 1–2 are preserved from the supplied DOCX, not rewritten. Chapter 1's page-18 spillover has been removed. The alignment audit records a topic overlap between Chapter 2 and the proposed Chapter 6. Religious source references and curriculum alignment require editorial and qualified scholarly review before publication.
 
 
 ## YE-01 manuscript recovery and proposed child edition
 
-- [Recovered source chapter inventory](../../02-books-and-learning-content/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/chapters/README.md)
-- [Manuscript recovery and editorial audit v1.1](../../02-books-and-learning-content/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/MANUSCRIPT_RECOVERY_AND_EDITORIAL_AUDIT_v1.1.md)
-- [12-chapter alignment and transfer plan](../../02-books-and-learning-content/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/YE-01-12-CHAPTER-ALIGNMENT-AND-TRANSFER-PLAN_v1.0.md)
-- [Qur'an and Hadith reference review](../../02-books-and-learning-content/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/QURAN_AND_HADITH_REFERENCE_REVIEW_v1.0.md)
-- [Proposed edited child edition drafts](../../02-books-and-learning-content/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/README.md)
+- [Recovered source chapter inventory](../../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/chapters/README.md)
+- [Manuscript recovery and editorial audit v1.1](../../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/MANUSCRIPT_RECOVERY_AND_EDITORIAL_AUDIT_v1.1.md)
+- [12-chapter alignment and transfer plan](../../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/YE-01-12-CHAPTER-ALIGNMENT-AND-TRANSFER-PLAN_v1.0.md)
+- [Qur'an and Hadith reference review](../../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/QURAN_AND_HADITH_REFERENCE_REVIEW_v1.0.md)
+- [Proposed edited child edition drafts](../../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/README.md)

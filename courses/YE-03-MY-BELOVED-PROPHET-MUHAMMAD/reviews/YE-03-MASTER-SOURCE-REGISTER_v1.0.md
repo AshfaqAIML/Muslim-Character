@@ -3,7 +3,7 @@
 **Book:** *My Beloved Prophet Muhammad ﷺ — میرے محبوب نبی حضرت محمد ﷺ*  
 **Pathway:** Young Explorers · Ages 7–10  
 **Register version:** 1.0 · **Status:** Working locator inventory, not an authentication report  
-**Canonical manuscript folder:** `progress-status/02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/`
+**Canonical manuscript folder:** `courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/`
 
 ## Purpose and limits
 

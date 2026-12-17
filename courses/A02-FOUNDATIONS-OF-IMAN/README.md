@@ -96,7 +96,7 @@ Include where relevant:
 
 ## Pending work
 
-See the central [PENDING-WORK.md](../../../09-progress-tracking/PENDING-WORK.md) for A02's outstanding printed-source, translation-collation, Hadith review and publication tasks. The current workstream has moved to A01 / YE-01 while these A02 dependencies remain recorded.
+See the central [PENDING-WORK.md](../../progress-status/09-progress-tracking/PENDING-WORK.md) for A02's outstanding printed-source, translation-collation, Hadith review and publication tasks. The current workstream has moved to A01 / YE-01 while these A02 dependencies remain recorded.
 
 ## Governing project documents
 

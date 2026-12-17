@@ -244,19 +244,19 @@ The Master Curriculum Catalogue also specifies a separate supporting Arabic prog
 
 ## 5. Current manuscript shelf — actual repository status
 
-The following are the textbook workspaces currently present under `progress-status/02-books-and-learning-content/textbooks/`. Only these three book workstreams are active in the repository. This is a snapshot of the current content archive, not a statement that the remaining planned books are cancelled.
+The following are the textbook workspaces currently present under `courses/`. Only these three book workstreams are active in the repository. This is a snapshot of the current content archive, not a statement that the remaining planned books are cancelled.
 
 | Book ID | Book | Workspace | Current manuscript status |
 |---|---|---|---|
-| YE-01 | My First Journey to Knowing Allah | [YE-01 manuscript workspace](../textbooks) | Working child edition has 12 proposed chapters and separate answer-key drafts. Source recovery and first rewrites exist; whole-book line edit, final chapter alignment, source collation, education and scholarly reviews remain pending. |
-| A02 | The Foundations of Iman: What Muslims Believe | [A02 manuscript workspace](../textbooks) | 12 Urdu-first chapter drafts, 12 answer keys, cumulative assessment, source register and structural audit exist. Printed-source collation, qualified scholarly review, copy-edit and publication approval remain pending. |
-| YE-03 | My Beloved Prophet Muhammad ﷺ | [YE-03 manuscript workspace](../textbooks) | Specification and 12-chapter outline exist. All twelve chapters and separate answer keys are first editorial drafts. Chapter 12 remains to receive the full review and publication gates. |
+| YE-01 | My First Journey to Knowing Allah | [YE-01 manuscript workspace](../../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/README.md) | Working child edition has 12 proposed chapters and separate answer-key drafts. Source recovery and first rewrites exist; whole-book line edit, final chapter alignment, source collation, education and scholarly reviews remain pending. |
+| A02 | The Foundations of Iman: What Muslims Believe | [A02 manuscript workspace](../../../courses/A02-FOUNDATIONS-OF-IMAN/README.md) | 12 Urdu-first chapter drafts, 12 answer keys, cumulative assessment, source register and structural audit exist. Printed-source collation, qualified scholarly review, copy-edit and publication approval remain pending. |
+| YE-03 | My Beloved Prophet Muhammad ﷺ | [YE-03 manuscript workspace](../../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) | Specification and 12-chapter outline exist. All twelve chapters and separate answer keys are first editorial drafts. Chapter 12 remains to receive the full review and publication gates. |
 
 ### Manuscript navigation
 
-- **YE-01:** [Book specification](../textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) · [12-chapter alignment and transfer plan](../textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/YE-01-12-CHAPTER-ALIGNMENT-AND-TRANSFER-PLAN_v1.0.md) · [Completion status](../textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/YE-01-COMPLETION-STATUS_v1.0.md) · [Editorial review](../textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/reviews/WHOLE-BOOK-EDITORIAL-REVIEW_v1.0.md)
-- **A02:** [Course README](../textbooks/A02-FOUNDATIONS-OF-IMAN/README.md) · [Completion status](../textbooks/A02-FOUNDATIONS-OF-IMAN/A02-COMPLETION-STATUS_v1.0.md) · [Whole-course editorial audit](../textbooks/A02-FOUNDATIONS-OF-IMAN/A02-WHOLE-COURSE-EDITORIAL-AUDIT_v1.0.md) · [Consolidated reference register](../textbooks/A02-FOUNDATIONS-OF-IMAN/reviews/A02-CONSOLIDATED-REFERENCE-REGISTER_v1.0.md)
-- **YE-03:** [Course README](../textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) · [Book specification](../textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) · [Chapter index](../textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/README.md) · [Completion status](../textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/YE-03-COMPLETION-STATUS_v1.0.md)
+- **YE-01:** [Book specification](../../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) · [12-chapter alignment and transfer plan](../../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/YE-01-12-CHAPTER-ALIGNMENT-AND-TRANSFER-PLAN_v1.0.md) · [Completion status](../../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/YE-01-COMPLETION-STATUS_v1.0.md) · [Editorial review](../../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/reviews/WHOLE-BOOK-EDITORIAL-REVIEW_v1.0.md)
+- **A02:** [Course README](../../../courses/A02-FOUNDATIONS-OF-IMAN/README.md) · [Completion status](../../../courses/A02-FOUNDATIONS-OF-IMAN/A02-COMPLETION-STATUS_v1.0.md) · [Whole-course editorial audit](../../../courses/A02-FOUNDATIONS-OF-IMAN/A02-WHOLE-COURSE-EDITORIAL-AUDIT_v1.0.md) · [Consolidated reference register](../../../courses/A02-FOUNDATIONS-OF-IMAN/reviews/A02-CONSOLIDATED-REFERENCE-REGISTER_v1.0.md)
+- **YE-03:** [Course README](../../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) · [Book specification](../../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) · [Chapter index](../../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/README.md) · [Completion status](../../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/YE-03-COMPLETION-STATUS_v1.0.md)
 
 **Status caution:** A02's source locator checks do not equal printed-edition collation or scholarly approval. YE-01's editorial rewrite count does not resolve its outstanding content-transfer and source-edition decisions. YE-03's seven drafted chapters do not make the book complete.
 
@@ -348,7 +348,7 @@ For the adopted working educational orientation, religious material is to be wri
 
 For a live view of which courses have manuscripts, which chapters have been drafted, and which review or publication steps remain, use the repository's course index and progress dashboard:
 
-- **[Course directory — all 36 parent courses](../../01-curriculum-architecture/courses/README.md):** quick navigation by School A–E, with the current manuscript status and workspace link for each permanent course ID.
+- **[Course directory — all 36 parent courses](../../../courses/README.md):** quick navigation by School A–E, with the current manuscript status and workspace link for each permanent course ID.
 - **[Live course progress dashboard](../../09-progress-tracking/course-status.md):** detailed chapter-by-chapter status for every active manuscript, separate answer-key links, overall counts, review gates, and next production steps.
 
 The course directory is the quickest way to browse the course plan. The progress dashboard is the detailed source for completion status. Both distinguish planned titles from actual manuscript drafts and from reviewed or publication-ready content.
@@ -357,7 +357,7 @@ The course directory is the quickest way to browse the course plan. The progress
 
 ## 9. Repository organisation
 
-This `books/` directory is the central catalogue and future book landing area. Detailed draft manuscripts are organized in the sibling `textbooks/` directory under `progress-status/02-books-and-learning-content/` so their specifications, chapters, answer keys, source reviews and completion records stay together.
+This `books/` directory is the central catalogue and future book landing area. Active draft manuscripts are organized in the repository-root [`courses/`](../../../courses/README.md) directory so their specifications, chapters, answer keys, source reviews and completion records stay together.
 
 Recommended use:
 
@@ -365,4 +365,4 @@ Recommended use:
 - Use the stable parent-course ID for each core textbook and the pathway ID for each age-specific edition.
 - Keep multi-volume manuscripts within a clearly named course workspace, with separate volume-level contents and status records.
 - Keep answer keys, assessments, reference registers and review evidence attached to their manuscript workspace.
-- Do not copy drafts into this shelf as duplicate sources of truth. Link to the canonical manuscript workspace until a deliberate repository migration is approved.
+- Do not copy drafts into this catalogue as duplicate sources of truth. Link to the canonical manuscript workspace in the repository-root `courses/` directory.

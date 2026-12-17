@@ -81,4 +81,4 @@ A01 والدین کورس کے دس بنیادی موضوعات کو YE-01 کے 
 - [ماخذی بازیافت اور اداریاتی آڈٹ](./MANUSCRIPT_RECOVERY_AND_EDITORIAL_AUDIT_v1.1.md)
 - [قرآن و حدیث حوالہ جاتی جائزہ](./QURAN_AND_HADITH_REFERENCE_REVIEW_v1.0.md)
 - [مکمل ہونے کی موجودہ کیفیت](./YE-01-COMPLETION-STATUS_v1.0.md)
-- [مرکزی باقی کاموں کا ریکارڈ](../../../09-progress-tracking/PENDING-WORK.md)
+- [مرکزی باقی کاموں کا ریکارڈ](../../progress-status/09-progress-tracking/PENDING-WORK.md)
