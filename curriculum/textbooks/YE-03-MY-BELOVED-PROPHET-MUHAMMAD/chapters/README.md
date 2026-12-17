@@ -8,7 +8,7 @@
 | چہارم | حضرت خدیجہ رضی اللہ عنہا کے ساتھ زندگی | [باب چہارم](./CHAPTER-04-KHADIJAH-MARRIAGE-AND-SUPPORT.md) | [جوابی کلید](./answer-keys/CHAPTER-04-ANSWER-KEY.md) | First editorial draft |
 | پنجم | غارِ حرا اور پہلی وحی | [باب پنجم](./CHAPTER-05-CAVE-HIRA-FIRST-REVELATION.md) | [جوابی کلید](./answer-keys/CHAPTER-05-ANSWER-KEY.md) | First editorial draft |
 | ششم | دعوتِ اسلام کا آغاز | [باب ششم](./CHAPTER-06-BEGINNING-OF-ISLAMIC-CALL.md) | [جوابی کلید](./answer-keys/CHAPTER-06-ANSWER-KEY.md) | First editorial draft |
-| ہفتم | مکہ میں آزمائشیں اور ہجرتِ حبشہ | — | — | Not started |
+| ہفتم | مکہ میں آزمائشیں اور ہجرتِ حبشہ | [باب ہفتم](./CHAPTER-07-TRIALS-IN-MAKKAH-AND-MIGRATION-TO-ABYSSINIA.md) | [جوابی کلید](./answer-keys/CHAPTER-07-ANSWER-KEY.md) | First editorial draft |
 | ہشتم | اسراء و معراج اور مدینہ کی طرف دعوت | — | — | Not started |
 | نہم | ہجرتِ مدینہ | — | — | Not started |
 | دہم | مدینہ میں زندگی اور اسلامی معاشرہ | — | — | Not started |
