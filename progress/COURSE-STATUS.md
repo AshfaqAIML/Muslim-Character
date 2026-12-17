@@ -45,7 +45,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | A04 — Qur'anic Sciences | 1 | No manuscript workspace found | 0 / planned | Planned |
 | A05 — Tafsir and Thematic Study | 3 | No manuscript workspace found | 0 / planned | Planned |
 | A06 — Hadith and Sunnah | 2 | No manuscript workspace found | 0 / planned | Planned |
-| [A07 — Seerah and Shama'il](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) | 3 | YE-03 child edition | 8 / 12 | In progress; 4 chapters planned |
+| [A07 — Seerah and Shama'il](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) | 3 | YE-03 child edition | 9 / 12 | In progress; 3 chapters planned |
 | A08 — Hanafi Fiqh | 3 | No manuscript workspace found | 0 / planned | Planned |
 
 ### School B — Character, Spirituality and Personal Development
@@ -179,7 +179,6 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | 07 | مکہ میں آزمائشیں اور ہجرتِ حبشہ | [Chapter 7](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/CHAPTER-07-TRIALS-IN-MAKKAH-AND-MIGRATION-TO-ABYSSINIA.md) | [Key](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md) | First editorial draft |
 | 08 | اسراء و معراج اور مدینہ کی طرف دعوت | [Chapter 8](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/CHAPTER-08-ISRA-MIRAJ-AND-CALL-TO-MADINAH.md) | [Key](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md) | First editorial draft |
 | 09 | ہجرتِ مدینہ | [Chapter 9](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/CHAPTER-09-HIJRAH-TO-MADINAH.md) | [Key](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md) | First editorial draft |
-| 10 | مدینہ میں زندگی اور اسلامی معاشرہ | — | — | Planned / not drafted |
 | 10 | مدینہ میں زندگی اور اسلامی معاشرہ | — | — | Planned / not drafted |
 | 11 | شمائلِ نبوی ﷺ: رحمت، عبادت اور بہترین اخلاق | — | — | Planned / not drafted |
 | 12 | فتح مکہ، حجۃ الوداع اور آپ ﷺ کی میراث | — | — | Planned / not drafted |
