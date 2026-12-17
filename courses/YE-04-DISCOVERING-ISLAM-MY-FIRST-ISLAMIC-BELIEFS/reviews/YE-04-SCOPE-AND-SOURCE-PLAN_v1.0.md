@@ -61,7 +61,7 @@ These are online locators only. Exact Arabic text, selected Mushaf, printed Kanz
 | 07 | Qur'an 33:40; Sahih al-Bukhari 3455; Jami' al-Tirmidhi 2219; Sahih Muslim 2286b | State the finality clearly and respectfully. Use Bukhari/Tirmidhi for the explicit 'no prophet after me' wording; use Muslim 2286b only as a supporting parable. Avoid polemics and judgements about individuals. |
 | 08 | Qur'an 3:185; 22:7; 99:6–8; 21:47; Sahih Muslim 8a | Keep death and resurrection age-appropriate; avoid frightening depictions and unsourced details. Balance accountability with hope, and do not give dates for the Hour. |
 | 09 | Qur'an 3:131, 3:133; 39:53–54; 4:40; 7:42; Sahih al-Bukhari 5999 and 5673 | Balance hope in mercy with repentance and responsibility. Avoid frightening details and judgements about named individuals. Explain that Paradise is by Allah's grace and mercy, with deeds remaining important. |
-| 10 | Qur'an 54:49 and relevant passages; Hadith of Jibril | Explain Divine Decree alongside human responsibility; do not teach fatalism. |
+| 10 | Qur'an 54:49, 76:3 and 53:39; Sahih Muslim 8a and 2664 | Pair Allah's decree with human choice and responsibility, useful effort and reliance on Allah. Do not teach fatalism, blame children for outcomes, or excuse wrongdoing. |
 | 11 | Sahih al-Bukhari 8; Sahih Muslim 8a | Introductory map only; detailed practice belongs to YE-06. |
 | 12 | Qur'an 2:285; Sahih Muslim 8a; Sahih al-Bukhari 8 | Consolidate the distinction between five pillars and six articles. |
 
@@ -144,6 +144,18 @@ These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-I
 **Editorial decision:** The chapter introduces Jannah and Jahannam without graphic detail. It balances Allah's mercy and justice, pairs Qur'an 39:53 with 39:54, and includes the hadith teaching that Paradise is attained through Allah's favour and mercy. Good deeds remain essential signs of faith and obedience, but children are not taught to boast about deeds or calculate a guaranteed outcome. The chapter does not judge any named individual as destined for Paradise or Hell. Urdu explanations are child-friendly paraphrases, not Kanz-ul-Iman or printed Hadith translation quotations. Printed-source collation and qualified scholarly review remain open.
 
 These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Sahih al-Bukhari editions, numbering, context and translation wording must be checked before approval.
+
+## Primary locators for Chapter 10
+
+1. **Qur'an 54:49** — states that Allah created everything according to a measure/decree. Online locator: [Qur'an 54:49](https://quran.com/54/49). This is the principal Qur'anic locator for the lesson's introductory definition of Qadar.
+2. **Qur'an 76:3** — states that Allah guided the human being to the way, whether grateful or ungrateful. Online locator: [Qur'an 76:3](https://quran.com/76/3). It supports the child's introduction to guidance and human response; it is not used to make a detailed philosophical claim about free will.
+3. **Qur'an 53:39** — states that a human being has what he strives for. Online locator: [Qur'an 53:39](https://quran.com/53/39). It supports the importance of human effort and responsibility.
+4. **Sahih Muslim 8a — Hadith of Jibril** — in its definition of Iman, includes belief in Divine Decree, its good and its bad. Online locator: [Sahih Muslim 8a](https://sunnah.com/muslim:8a).
+5. **Sahih Muslim 2664** — instructs the believer to pursue what benefits, seek Allah's help and not give up; it also teaches how to respond to an unwelcome outcome without becoming trapped in regret. Online locator: [Sahih Muslim 2664](https://sunnah.com/muslim:2664).
+
+**Editorial decision:** This is a child-level introduction, not an advanced theological treatment of Qadar. The lesson states that Allah's knowledge is complete and that nothing occurs outside His knowledge and decree, while also teaching that people are responsible for choices within their capacity. Qur'an 76:3 is used only for the explicit theme of guidance and response; Qur'an 53:39 for effort. Sahih Muslim 2664 is used to support effort, asking Allah for help and avoiding helplessness. Its advice about not repeatedly lamenting “if only” is not presented as a ban on calmly learning from mistakes. The lesson does not promise that effort guarantees a desired result, attribute every hardship to a child's own fault, or allow wrongdoing to be excused as fate. A safeguarding note directs children to a trusted adult if they are harmed or unsafe. Advanced questions about the relation between divine will and human action are deliberately outside this age level. Urdu explanations are child-friendly paraphrases, not Kanz-ul-Iman or printed Hadith translation quotations. Printed-source collation and qualified scholarly review remain open.
+
+These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Sahih Muslim editions, numbering, context, translation wording and detailed theological phrasing must be checked before approval.
 
 ## Translation and editorial policy
 
