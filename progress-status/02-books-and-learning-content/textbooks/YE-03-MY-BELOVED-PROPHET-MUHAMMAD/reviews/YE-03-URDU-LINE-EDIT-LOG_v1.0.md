@@ -3,12 +3,12 @@
 **Book:** *My Beloved Prophet Muhammad ﷺ — میرے محبوب نبی حضرت محمد ﷺ*  
 **Pathway:** Young Explorers · Ages 7–10  
 **Version:** 1.0  
-**Status:** INITIAL LINE-EDIT PASS — CHAPTERS 1–2 ONLY  
+**Status:** INITIAL LANGUAGE-EDIT PASS COMPLETE — CHAPTERS 1–12; FINAL PROOFREAD OPEN  
 **Related:** [Whole-Book Structural and Editorial Audit](./YE-03-WHOLE-BOOK-EDITORIAL-AUDIT_v1.0.md) · [Claim-Level Collation Tracker](./YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md)
 
 ## Scope
 
-This log records the first language-edit pass on Chapters 1 and 2 and their relationship to the separate answer keys. Changes focus on natural Urdu, sentence clarity, child-friendly wording and consistency between the activity, timeline illustration and answer key.
+This log records the initial language-edit pass across all twelve chapters and checks the relationship of each edit to the separate answer key. Changes focus on natural Urdu, sentence clarity, child-friendly wording, accurate labels and consistency between activities, visuals and answer keys.
 
 This is **not** a complete sentence-by-sentence proofread of the whole book. It does not verify Qur'anic Arabic, Hadith wording, translation accuracy or historical reports against final printed editions. No source-sensitive date, age, count or disputed historical detail was changed in this pass.
 
@@ -131,6 +131,110 @@ This is **not** a complete sentence-by-sentence proofread of the whole book. It 
 
 **INITIAL LANGUAGE PASS COMPLETE.** The historical ordering note remains cautious. Bukhari 4770 supports the Safa call; Qur'anic principles of warning and wise invitation are kept distinct from the full historical narrative.
 
+## Chapter 7 — مکہ میں آزمائشیں اور ہجرتِ حبشہ
+
+**File:** `chapters/CHAPTER-07-TRIALS-IN-MAKKAH-AND-MIGRATION-TO-ABYSSINIA.md`
+
+### Changes made
+
+1. Replaced wording that could make ancient Abyssinia sound like a present-day country with “افریقہ کے مشرقی حصے کی ایک قدیم سلطنت”.
+2. Clarified that *Najashi* is a title for the ruler, rather than presenting it as a personal name.
+3. Simplified the glossary definition for Abyssinia.
+4. Preserved the distinction between the first migration to Abyssinia and the later Quraysh embassy to the Negus; no disputed count, date or dialogue was added.
+5. Checked the separate answer key; no wording change was required in this pass.
+
+### Editorial status
+
+**INITIAL LANGUAGE PASS COMPLETE.** The source and historical-variant cautions remain intact.
+
+## Chapter 8 — اسراء و معراج اور مدینہ کی طرف دعوت
+
+**File:** `chapters/CHAPTER-08-ISRA-MIRAJ-AND-CALL-TO-MADINAH.md`
+
+### Changes made
+
+1. Simplified the definition of Mi'raj.
+2. Reworded the explanation of the initial command of fifty prayers and the reduction to five for easier reading.
+3. Removed a potentially misleading strict transition that could make the Yathrib invitation sound as though it immediately followed Isra/Mi'raj.
+4. Clarified the location of Yathrib as north of Makkah.
+5. Retained the distinction between Qur'anic Isra in 17:1, Hadith-based Mi'raj details, and Seerah reports about the Aqabah pledges.
+6. Checked the separate answer key; no wording change was required.
+
+### Editorial status
+
+**INITIAL LANGUAGE PASS COMPLETE.** No disputed date or chronology was added.
+
+## Chapter 9 — ہجرتِ مدینہ
+
+**Files:**
+- `chapters/CHAPTER-09-HIJRAH-TO-MADINAH.md`
+- `chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md`
+
+### Changes made
+
+1. Simplified the transition from the Yathrib pledges to the migration of Muslims from Makkah.
+2. Shortened wording about the Prophet's ﷺ waiting for permission and Abu Bakr's travel preparations.
+3. Simplified the description of the guide and the route towards the coast without adding a turn-by-turn route.
+4. Corrected the honorific for the single person ʿAbd Allah ibn Abi Bakr from `رضی اللہ عنہما` to `رضی اللہ عنہ` in the chapter's duty list, table and source note.
+5. Corrected the same honorific in the separate answer key's duty table.
+6. Kept the guide unnamed because the cited Bukhari 3905 narration does not give his personal name.
+
+### Editorial status
+
+**INITIAL LANGUAGE PASS COMPLETE.** The distinction between Bukhari 3905's earlier Abu Bakr emigration-to-Abyssinia episode and the later Hijrah to Madinah remains explicit.
+
+## Chapter 10 — مدینہ میں زندگی اور اسلامی معاشرہ
+
+**File:** `chapters/CHAPTER-10-LIFE-IN-MADINAH-AND-ISLAMIC-SOCIETY.md`
+
+### Changes made
+
+1. Rephrased the definition of Muhajirun and Ansar into a clearer contrast.
+2. Simplified the description of the Muhajirun leaving their homes and needing help to settle in Madinah.
+3. Clarified that Banu Najjar offered the land for the mosque and hoped for reward from Allah rather than a worldly price.
+4. Simplified the paragraph about respect and good conduct in the mosque.
+5. Smoothed the Adhan paragraph.
+6. Preserved the caution that Qur'an 5:1 is a general command to fulfil agreements, not the verbatim text of a specific Madinah document.
+7. Checked the separate answer key; no wording change was required.
+
+### Editorial status
+
+**INITIAL LANGUAGE PASS COMPLETE.** No additional treaty clause or historical claim was introduced.
+
+## Chapter 11 — شمائلِ نبوی ﷺ: رحمت، عبادت اور بہترین اخلاق
+
+**Files:**
+- `chapters/CHAPTER-11-SHAMAIL-MERCY-WORSHIP-AND-CHARACTER.md`
+- `chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md`
+
+### Changes made
+
+1. Simplified the definition of Shama'il and replaced the more abstract “نمایاں اوصاف” with “نمایاں خوبیاں”.
+2. Clarified that this chapter studies the Prophet's ﷺ ethics and actions rather than describing physical appearance.
+3. Smoothed the Anas narration paragraph about ten years of service and the word “اُف”.
+4. Improved the introduction to the three instructions about the neighbour, guest and speech so they are clearly presented as parts of one Hadith.
+5. Updated the answer key definition to match the revised vocabulary.
+
+### Editorial status
+
+**INITIAL LANGUAGE PASS COMPLETE.** The exception in Sahih Muslim 2328a and the correct Bukhari 3554 generosity locator remain unchanged.
+
+## Chapter 12 — فتح مکہ، حجۃ الوداع اور آپ ﷺ کی میراث
+
+**File:** `chapters/CHAPTER-12-FATH-MAKKAH-FAREWELL-HAJJ-AND-LEGACY.md`
+
+### Changes made
+
+1. Simplified the wording about the Prophet's ﷺ passing and the Monday report.
+2. Clarified that the exact lunar date is not stated as certain because historical reports differ.
+3. Replaced the internal editorial sentence about source review and digital-reader sync with a child-facing closing message encouraging the reader to practise truthfulness, mercy, worship, justice and good character.
+4. Clarified the definition of the Prophet's ﷺ legacy as his teachings and the guidance from his life, not merely a building or object.
+5. Checked the separate answer key; no wording change was required.
+
+### Editorial status
+
+**INITIAL LANGUAGE PASS COMPLETE.** The distinction between Muslim 1218a's Arafat sermon and Bukhari 1739's separate Yawm al-Nahr address remains explicit; no popular wording has been newly attributed to Bukhari 4287–4288.
+
 ## Remaining line-edit sequence
 
 | Chapter | First language pass | Separate answer-key alignment | Status |
@@ -141,13 +245,13 @@ This is **not** a complete sentence-by-sentence proofread of the whole book. It 
 | 04 | Complete | Checked and aligned | INITIAL PASS COMPLETE |
 | 05 | Checked; no answer-key change required | Separate key reviewed | INITIAL PASS COMPLETE |
 | 06 | Complete | Reviewed; no change required | INITIAL PASS COMPLETE |
-| 07 | Not started | Pending | OPEN |
-| 08 | Not started | Pending | OPEN |
-| 09 | Not started | Pending | OPEN |
-| 10 | Not started | Pending | OPEN |
-| 11 | Not started | Pending | OPEN |
-| 12 | Not started | Pending | OPEN |
+| 07 | Complete | Checked; no change needed | INITIAL PASS COMPLETE |
+| 08 | Complete | Checked; no change needed | INITIAL PASS COMPLETE |
+| 09 | Complete | Honorific corrected and aligned | INITIAL PASS COMPLETE |
+| 10 | Complete | Checked; no change needed | INITIAL PASS COMPLETE |
+| 11 | Complete | Definition aligned | INITIAL PASS COMPLETE |
+| 12 | Complete | Checked; no change needed | INITIAL PASS COMPLETE |
 
-**Current progress:** 6 of 12 chapters have received an initial language-edit pass. The remaining six chapters still require the same review, followed by a whole-book consistency read.
+**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The separate answer key for every chapter was checked; relevant wording/sequence adjustments were made where needed. A full-book consistency read, sentence-by-sentence final proofread, assessment review, safeguarding review and source collation remain open.
 
 **Do not mark the book fully proofread, academically verified, or publication-ready on the basis of this initial pass.**
