@@ -106,6 +106,8 @@ This document records work that remains open. A task is not complete merely beca
 **Folder:** `curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/`  
 **Current position:** Initial book specification and twelve-chapter working outline drafted; Chapters 1–3 and their separate answer keys are first editorial drafts. Chapters 4–12 have not been drafted.
 
+**Next content task:** Draft YE-03 Chapter 4 — حضرت خدیجہ رضی اللہ عنہا کے ساتھ زندگی — with its separate answer key.
+
 ### YE-03 pending work
 
 | ID | Pending task | Status | Completion evidence |
