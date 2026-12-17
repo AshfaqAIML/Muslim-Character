@@ -57,7 +57,7 @@ The source chapters use the following principal Qur'anic passages. These are a l
 | 6 | Az-Zumar 39:62; Al-Anbiya 21:33; Ar-Rahman 55:10; Al-Furqan 25:48; Abasa 80:27–29; Al-An'am 6:38; At-Tin 95:4; Ash-Shura 42:11; Al-Baqarah 2:164; Ali 'Imran 3:190–191; Al-Ghashiyah 88:17–20 |
 | 7 | Ash-Shura 42:11; Al-Mulk 67:13–14; Al-Mujadilah 58:1; Taha 20:46; Al-Baqarah 2:186; Ghafir 40:60 |
 | 8 | Al-Baqarah 2:165; An-Nahl 16:18; Ali 'Imran 3:31; Al-Baqarah 2:222; Ali 'Imran 3:146; Al-Baqarah 2:195 |
-| 9 | At-Taghabun 64:16; Al-Hijr 15:49–50; Az-Zumar 39:53–54; Al-A'raf 7:56; At-Talaq 65:3 (added in the edited child draft for tawakkul) |
+| 9 | At-Taghabun 64:16; Al-Hijr 15:49–50; Az-Zumar 39:53–54; Al-Baqarah 2:222; Ali 'Imran 3:133–136; Al-A'raf 7:56; At-Talaq 65:3 (added in the edited child draft for tawakkul) |
 | 10 | Adh-Dhariyat 51:56–58; Al-Mulk 67:2; Al-An'am 6:162–163; Al-Asr 103:1–3; Al-Baqarah 2:21–22; Ar-Ra'd 13:28 (added in the edited child draft for dhikr) |
 
 
