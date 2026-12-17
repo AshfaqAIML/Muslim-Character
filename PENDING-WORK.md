@@ -1,0 +1,105 @@
+# Pending Work — The Muslim Generation
+
+**Last updated:** 17 December 2026  
+**Repository:** `AshfaqAIML/Muslim-Character`  
+**Purpose:** Central, living tracker of unfinished curriculum, manuscript, source-verification and publication work.
+
+This document records work that remains open. A task is not complete merely because a draft, plan, online locator check or checklist exists. Completion must be supported by the relevant manuscript, evidence record or qualified review.
+
+## How this tracker is used
+
+- Keep pending tasks here until the required work and evidence are present.
+- Link each task to its detailed course record where one exists.
+- Update the status and evidence before marking a task complete.
+- Do not describe an editorial draft as a final textbook, or as religiously verified or scholar-approved, without documented qualified review.
+- Current focus after initializing this tracker: **A01 — Knowing Allah (YE-01, Young Explorers edition)**. A02 remains open with its printed-source requirements recorded below.
+
+### Status key
+
+| Status | Meaning |
+|---|---|
+| OPEN | Work has not yet been completed. |
+| IN PROGRESS | Work has started but the deliverable or evidence is incomplete. |
+| BLOCKED | Work depends on a source, decision, file or external review not currently available. |
+| REVIEW REQUIRED | A draft exists and awaits the specified review. |
+| COMPLETE | The deliverable and required evidence are present and checked. |
+
+---
+
+## A02 — The Foundations of Iman
+
+**Book:** *The Foundations of Iman: What Muslims Believe*  
+**Folder:** `curriculum/textbooks/A02-FOUNDATIONS-OF-IMAN/`  
+**Current position:** Twelve chapter drafts, twelve answer keys, a cumulative assessment draft, an editorial audit, three online-source verification batches and a consolidated reference register exist. Printed-source collation, qualified scholarly review and publication approval are still outstanding.
+
+| ID | Pending task | Status | Completion evidence |
+|---|---|---|---|
+| A02-01 | **Upload the selected editions or provide their exact publisher, printing and edition details.** This includes the approved Arabic Mushaf, Kanz-ul-Iman Urdu translation, printed Sahih al-Bukhari and Sahih Muslim editions, and any classical works to be cited. | BLOCKED | Exact edition metadata and the relevant scans or accessible physical copies are recorded in the source-edition register. |
+| A02-02 | Lock the master Arabic Qur'an text and compare every quoted Arabic passage character by character with the selected Mushaf. | BLOCKED | Edition identifier, Surah/ayah mapping and completed collation record with discrepancies resolved. |
+| A02-03 | Compare every Urdu Qur'an quotation word for word with the selected Kanz-ul-Iman edition. Keep child-friendly explanations separately labelled and never attribute them to Kanz-ul-Iman unless they match the edition. | BLOCKED | Translation-collation records identify edition, page, exact wording, reviewer and any correction. |
+| A02-04 | Complete the printed Hadith register: Arabic matn, Companion narrator, collection, book/chapter, edition-specific number, volume/page, variants, chain details where required, grading and named grading authority. | BLOCKED | Fully populated Hadith register with source evidence and review notes. |
+| A02-05 | Compare the printed Hadith texts and Urdu translations against the selected editions; reconcile numbering and variants with the online locator reports. | BLOCKED | Edition-level comparison records and resolved discrepancies for every cited report. |
+| A02-06 | Verify the exact editions, editors, publishers, dates, volumes and relevant pages of classical Aqeedah and tafsir works. Do not invent page numbers or assume that a title's presence in a bibliography proves it was consulted. | OPEN | Edition-level bibliography with inspected pages and source notes. |
+| A02-07 | Obtain qualified Hanafi-Maturidi scholarly review of the doctrinal explanations, especially finality of Prophethood, Divine attributes, Qadar, Barzakh and the description of the Hereafter. | REVIEW REQUIRED | Named reviewer credentials, scope, date, comments and documented resolution of review points. |
+| A02-08 | Obtain age-level and educational review of all twelve chapters, answer keys and the cumulative 80-mark assessment. | REVIEW REQUIRED | Review report covering age suitability, clarity, assessment alignment and corrections. |
+| A02-09 | Complete final whole-course copy-edit, references, glossary, assessment and production checks. | OPEN | Approved final manuscript package and release checklist. |
+
+**Detailed records:** [A02 README](./curriculum/textbooks/A02-FOUNDATIONS-OF-IMAN/README.md) · [Completion status](./curriculum/textbooks/A02-FOUNDATIONS-OF-IMAN/A02-COMPLETION-STATUS_v1.0.md) · [Source edition lock and collation register](./curriculum/textbooks/A02-FOUNDATIONS-OF-IMAN/reviews/A02-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md) · [Consolidated reference register](./curriculum/textbooks/A02-FOUNDATIONS-OF-IMAN/reviews/A02-CONSOLIDATED-REFERENCE-REGISTER_v1.0.md)
+
+---
+
+## A01 — Knowing Allah
+
+**Parent course:** A01 — *Knowing Allah: The Creator, His Greatness and Our Purpose*  
+**Current age-specific book:** YE-01 — *میرا پہلا سفر: اللہ تعالیٰ کی معرفت*  
+**Pathway:** Young Explorers · Ages 7–10  
+**Folder:** `curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/`
+
+**Important structure note:** A01 is the parent course in the master curriculum catalogue. YE-01 is its Young Explorers book. The repository currently stores the A01 child-edition materials in the YE-01 folder; this is not a separate A01 textbook folder. The governing curriculum contains ten A01 learning themes, while the YE-01 book specification and current alignment plan use a proposed twelve-chapter child edition. The twelve-chapter plan is a working editorial structure, not formal curriculum-board or scholarly approval.
+
+### A01 / YE-01 pending work
+
+| ID | Pending task | Status | Completion evidence |
+|---|---|---|---|
+| A01-01 | Confirm and formally lock the twelve-chapter YE-01 sequence against the ten A01 parent-course learning themes. Keep the existing 12-chapter alignment plan as the working map until the curriculum decision is recorded; do not revive the earlier 17-chapter suggestion as an approved structure. | REVIEW REQUIRED | Recorded curriculum-owner decision and updated alignment plan, specification and status record. |
+| A01-02 | Complete full Urdu-first editorial rewrites for YE-01 Chapters 3–10. The recovered source transcriptions are source material, not finished child-facing chapters. | OPEN | Eight complete drafts aligned to the approved chapter outcomes, age 7–10 and the established style of Chapters 1–2. |
+| A01-03 | Copy-edit and review the existing rewritten drafts for Chapters 1–2 and new drafts for Chapters 11–12. | REVIEW REQUIRED | Consistent language, terminology, structure, references, activities and corrected answer keys. |
+| A01-04 | Restore the source DOCX's semantic structure in the archive: headings, subheadings, dialogue, lists, Arabic quotations, tables and page-boundary details. Chapters 1–2 received direct Word heading inspection; the remaining source chapters still need equivalent structural restoration. | OPEN | Source-structure restoration notes and checked Markdown transcriptions for the remaining chapters. |
+| A01-05 | Preserve and map out-of-scope recovered material from source Chapters 11 and 13–20 to the appropriate future courses. Reuse only relevant, non-repetitive Allah-related content in YE-01. | OPEN | Transfer register naming the destination course, retained excerpts and editorial rationale for each source chapter. |
+| A01-06 | Keep the source Chapter 12 gap explicit. Its title appears in a preview, but its body is absent; do not recreate it from guesswork. Decide through curriculum review whether any new Human Dignity material belongs in this or another course. | REVIEW REQUIRED | Recorded curriculum decision; if new material is commissioned, a separately authored draft with its own source and review record. |
+| A01-07 | Keep source Chapter 21 as an outline only unless a later curriculum decision assigns it to a suitable course. Do not count it as a recovered or completed chapter. | OPEN | Transfer/disposition decision; no fabricated source chapter. |
+| A01-08 | **Upload the selected editions or provide their exact publisher, printing and edition details.** Identify the approved Arabic Mushaf, exact Kanz-ul-Iman edition and printed editions used for every Hadith citation. | BLOCKED | Edition identifiers and scans or physical copies recorded in the source register. |
+| A01-09 | Check every Qur'anic Arabic quotation against the selected Mushaf and compare Urdu translation wording against Kanz-ul-Iman. Retain simple child-friendly explanations as separately labelled editorial explanations. | BLOCKED | Verse-by-verse and translation-by-translation collation records. |
+| A01-10 | Complete the Hadith register for YE-01, including Arabic wording, narrator, collection, book/chapter, edition-specific reference, variants, chain/grading source and qualified Hadith review. | IN PROGRESS | Complete register; current locator review is explicitly preliminary and not a scholarly grading certificate. |
+| A01-11 | Obtain qualified review of Tawhid and Divine-attribute language, including Allah's knowledge, hearing, seeing, mercy, uniqueness and the distinction between Creator and creation. | REVIEW REQUIRED | Written review record, reviewer credentials, comments and resolved corrections. |
+| A01-12 | Complete age-suitability, safeguarding, repetition and learning-progression review for children aged 7–10. Review any health or personal-safety material before transferring it to another child-facing course. | OPEN | Educational and safeguarding review record with changes resolved. |
+| A01-13 | Standardise chapter learning outcomes, activities, end-of-chapter exercises, answer keys, glossary, revision material and the final child-level assessment. | OPEN | All twelve chapters and assessment package mapped to the same learning-outcome framework. |
+| A01-14 | Add illustrations only where they materially support learning; ensure every asset is original, licensed or appropriately attributed, and does not depict Allah or Prophets. | OPEN | Illustration plan, asset/source register and completed visual review. |
+| A01-15 | Assemble the final Urdu-first child textbook and produce the agreed publication files only after editorial, source, educational and qualified scholarly gates are recorded. | OPEN | Final manuscript, publication files, version record and completed release checklist. |
+
+### Known A01 / YE-01 source facts to preserve
+
+- The supplied source DOCX was inventoried as a 336-page document.
+- Source Chapters 1–11 and 13–20 were recovered; source Chapter 7 had duplicated bodies and only the first complete copy is retained.
+- Source Chapter 12 has a preview/title but no recovered chapter body.
+- Source Chapter 21 is a preview/outline only.
+- Chapters 1–2 have first editorial rewrites and separate answer keys.
+- Proposed YE-01 Chapters 11–12 have new editorial drafts and separate answer keys.
+- Chapters 3–10 still need full editorial rewrites.
+- The Qur'an/Hadith reference review is an initial locator audit only. It does not replace printed-edition comparison, full Hadith review or qualified scholarly approval.
+
+**Detailed records:** [YE-01 book specification](./curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) · [12-chapter alignment and transfer plan](./curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/YE-01-12-CHAPTER-ALIGNMENT-AND-TRANSFER-PLAN_v1.0.md) · [Completion status](./curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/YE-01-COMPLETION-STATUS_v1.0.md) · [Manuscript recovery and editorial audit](./curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/MANUSCRIPT_RECOVERY_AND_EDITORIAL_AUDIT_v1.1.md) · [Qur'an and Hadith reference review](./curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/QURAN_AND_HADITH_REFERENCE_REVIEW_v1.0.md)
+
+---
+
+## Current execution focus
+
+**A01 / YE-01 is the active curriculum workstream.** The first content-production priority is the full editorial rewrite of Chapter 3, followed by Chapters 4–10 in sequence. Review and source tasks remain tracked above and must not be silently treated as complete.
+
+A02 remains open. Its printed-source work can resume when the selected editions or exact edition details are supplied.
+
+## Update log
+
+| Date | Update |
+|---|---|
+| 17 December 2026 | Initialized this central pending-work tracker. A02 printed-edition and review dependencies recorded; A01/YE-01 workstream opened as the current focus. |
