@@ -82,6 +82,7 @@ URL_RE = re.compile(r"^https?://\S+$")
 MD_LINK_RE = re.compile(r"^\[([^\]]+)\]\((https?://\S+)\)$")
 IMAGE_RE = re.compile(r'^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)$')
 ITALIC_LINE_RE = re.compile(r"^\*([^*].*?)\*$")
+TABLE_ROW_RE = re.compile(r"^\s*\|(.+)\|\s*$")
 TABLE_SEP_RE = re.compile(r"^\s*\|[\s:|-]+\|\s*$")
 
 # Objectives heading: „اس باب میں ہم کیا سیکھیں گے؟“ and its lead-in line.
