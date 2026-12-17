@@ -7,7 +7,7 @@
 | سوم | جوانی: سچائی، امانت اور حسنِ معاملہ | [باب سوم](./CHAPTER-03-YOUTH-HONESTY-AND-TRUST.md) | [جوابی کلید](./answer-keys/CHAPTER-03-ANSWER-KEY.md) | First editorial draft |
 | چہارم | حضرت خدیجہ رضی اللہ عنہا کے ساتھ زندگی | [باب چہارم](./CHAPTER-04-KHADIJAH-MARRIAGE-AND-SUPPORT.md) | [جوابی کلید](./answer-keys/CHAPTER-04-ANSWER-KEY.md) | First editorial draft |
 | پنجم | غارِ حرا اور پہلی وحی | [باب پنجم](./CHAPTER-05-CAVE-HIRA-FIRST-REVELATION.md) | [جوابی کلید](./answer-keys/CHAPTER-05-ANSWER-KEY.md) | First editorial draft |
-| ششم | دعوتِ اسلام کا آغاز | — | — | Not started |
+| ششم | دعوتِ اسلام کا آغاز | [باب ششم](./CHAPTER-06-BEGINNING-OF-ISLAMIC-CALL.md) | [جوابی کلید](./answer-keys/CHAPTER-06-ANSWER-KEY.md) | First editorial draft |
 | ہفتم | مکہ میں آزمائشیں اور ہجرتِ حبشہ | — | — | Not started |
 | ہشتم | اسراء و معراج اور مدینہ کی طرف دعوت | — | — | Not started |
 | نہم | ہجرتِ مدینہ | — | — | Not started |
