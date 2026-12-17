@@ -1,3 +1,11 @@
+## Unreleased — YE-01 Chapter 5 editorial rewrite
+- Added a full Urdu-first editorial rewrite of Chapter 5, **اللہ تعالیٰ کے خوبصورت نام اور صفات**, for the Young Explorers age band (7–10).
+- Preserved the source's nine selected Names: Ar-Rahman, Ar-Raheem, Al-Khaliq, Al-Aleem, As-Samee, Al-Baseer, Al-Ghafoor, Al-Hafeez and Al-Hakeem.
+- Clarified the distinction between Allah's Names and Attributes and that Allah's perfect Attributes are unlike created qualities; did not present the selected nine names as an exhaustive list.
+- Added a note about the 99-names narration: Bukhari 2736 and Muslim 2677a are cited, but the cited wording does not enumerate a full list.
+- Added a separate Chapter 5 answer key and updated the YE-01 draft index, completion status and central PENDING-WORK tracker. Chapter 6 is now next in the rewrite sequence.
+- Online Qur'anic locators and Hadith records were checked; printed Mushaf/translation collation, edition-level Hadith checking, qualified scholarly review and age-level review remain pending.
+
 ## Unreleased — YE-01 Chapter 4 editorial rewrite
 - Added a full Urdu-first editorial rewrite of Chapter 4, **اللہ تعالیٰ ہمارے مالک اور پروردگار ہیں**, for the Young Explorers age band (7–10).
 - Reorganised the source themes of Allah's ownership and care, Rabb and Razzaq, provision, gratitude, tawakkul, food manners and sharing blessings.
