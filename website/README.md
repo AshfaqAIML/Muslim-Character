@@ -52,6 +52,20 @@ npm run dev                 # http://localhost:3000
 | `npx tsx scripts/verify-phase6.ts` | Catalogue + course pages verifier (dev server on :3000) |
 | `npx tsx scripts/verify-phase7.ts` | Library + reader verifier (server on :3000) |
 
+## Chapter images in the digital reader
+
+YE-03 chapter Markdown can include credited image references. The extraction
+script converts each image into a validated `image` content block with an
+approved HTTPS URL, accessible alt text and a caption. The reader renders the
+image responsively; creator and licence details remain in the textbook's
+[visual asset register](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/assets/README.md).
+
+![YE-03 image-content pipeline](./public/images/ye03-reader-image-pipeline.svg)
+
+The automated YE-03 sync workflow regenerates the seed from the chapter
+manuscripts, then runs the database-backed library verification. Generated
+seed data must not be edited manually.
+
 ## Deploying to Vercel
 
 1. Open <https://vercel.com/new> and import this repository from GitHub.
