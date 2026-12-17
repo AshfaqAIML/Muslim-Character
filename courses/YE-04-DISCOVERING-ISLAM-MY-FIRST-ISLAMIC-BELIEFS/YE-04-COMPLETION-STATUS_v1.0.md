@@ -6,7 +6,7 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** A02 — The Foundations of Iman  
 **Last updated:** 17 December 2026  
-**Overall status:** IN PROGRESS — 3/12 CHAPTER DRAFTS AND SEPARATE ANSWER KEYS CREATED
+**Overall status:** IN PROGRESS — 4/12 CHAPTER DRAFTS AND SEPARATE ANSWER KEYS CREATED
 
 ## Deliverable status
 
@@ -25,6 +25,9 @@
 | Chapter 3 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-03-BELIEF-IN-ALLAH.md |
 | Chapter 3 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md |
 | Chapter 3 visual | CREATED — ORIGINAL SVG | assets/YE04-CH03-BELIEF-IN-ALLAH.svg |
+| Chapter 4 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-04-BELIEF-IN-ANGELS.md |
+| Chapter 4 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md |
+| Chapter 4 visual | CREATED — ORIGINAL SVG | assets/YE04-CH04-BELIEF-IN-ANGELS.svg |
 | Visual asset register | CREATED | assets/README.md (original SVG visual credits and non-depictive policy) |
 | Chapters 4–12 | PLANNED | See proposed TOC |
 | Separate answer keys 4–12 | PLANNED | One teacher-facing key per chapter |
@@ -36,11 +39,11 @@
 
 ## Content count
 
-**3 / 12** chapter manuscripts drafted; **3 / 12** separate answer keys present; **9** chapters remain planned. Three original non-depictive SVG visuals are present.
+**4 / 12** chapter manuscripts drafted; **4 / 12** separate answer keys present; **8** chapters remain planned. Four original non-depictive SVG visuals are present.
 
 ## Next production sequence
 
-1. Draft Chapter 4 — فرشتوں پر ایمان — and its separate answer key.
+1. Draft Chapter 5 — آسمانی کتابوں پر ایمان — and its separate answer key.
 2. Continue chapters in the approved sequence, adding sources and original visuals where useful.
 3. After a meaningful group of chapters, perform a child-level Urdu consistency pass and build a claim-level source register.
 4. Do not mark the book publication-ready until printed-source collation and qualified review are complete.
