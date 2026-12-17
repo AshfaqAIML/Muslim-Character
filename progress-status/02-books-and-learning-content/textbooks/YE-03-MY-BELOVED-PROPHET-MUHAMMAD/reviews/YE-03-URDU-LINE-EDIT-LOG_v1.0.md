@@ -256,12 +256,33 @@ The six comprehension questions, four true/false statements, glossary, activity 
 
 **Proofread status:** CHAPTER 1 — DETAILED LANGUAGE PASS COMPLETE. Printed-source collation and qualified review are separate tasks and remain open.
 
+## Chapter 2 — sentence-level proofread
+
+**Files:**
+- `chapters/CHAPTER-02-BIRTH-AND-CHILDHOOD.md`
+- `chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md`
+
+### Final-pass corrections
+
+1. Corrected the awkward sentence “حضرت آمنہ نے آپ ﷺ کی محبت سے پرورش کی” to “حضرت آمنہ نے آپ ﷺ کی پرورش محبت اور توجہ سے کی”.
+2. Clarified the section heading as “حضرت حلیمہ سعدیہ — آپ ﷺ کی رضاعی والدہ”.
+3. Improved the definition of a milk mother and the sentence explaining the special legal relationship created by breastfeeding.
+4. Changed the Surah ad-Duha introduction to avoid the repeated wording “اپنے ... کو اپنی”.
+5. Refined the child-friendly paraphrase of Qur'an 93:6 to use “پناہ اور سہارا”; it remains clearly labelled as a paraphrase and not Kanz-ul-Iman.
+6. Rechecked the activity sequence and the answer key. The order remains: birth, early care with Halimah, Aminah's passing, Abd al-Muttalib's guardianship and passing, then Abu Talib's guardianship.
+
+### Alignment check
+
+The comprehension answers, true/false table and timeline answer were reviewed. The separate answer key remains aligned; no change was required in this detailed pass.
+
+**Proofread status:** CHAPTER 2 — DETAILED LANGUAGE PASS COMPLETE. Printed-source collation and qualified review remain separate open tasks.
+
 ## Remaining line-edit sequence
 
 | Chapter | Initial language pass | Answer-key alignment | Detailed proofread |
 |---:|---|---|---|
 | 01 | Complete | Checked; no change needed | COMPLETE |
-| 02 | Complete | Updated timeline sequence | OPEN |
+| 02 | Complete | Updated timeline sequence; checked in final pass | COMPLETE |
 | 03 | Complete | Checked and aligned | OPEN |
 | 04 | Complete | Checked and aligned | OPEN |
 | 05 | Complete | Checked; no key edit needed | OPEN |
@@ -273,6 +294,6 @@ The six comprehension questions, four true/false statements, glossary, activity 
 | 11 | Complete | Definition aligned | OPEN |
 | 12 | Complete | Checked; no key edit needed | OPEN |
 
-**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The second-pass cross-chapter consistency review is recorded. The detailed sentence-level proofread is complete for Chapter 1 (1/12); Chapters 2–12 remain open for that final pass. All separate answer keys were checked, with targeted wording/sequence adjustments made where needed. Assessment review, age-suitability, safeguarding and printed-source collation remain open.
+**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The second-pass cross-chapter consistency review is recorded. The detailed sentence-level proofread is complete for Chapters 1–2 (2/12); Chapters 3–12 remain open for that final pass. All separate answer keys were checked, with targeted wording/sequence adjustments made where needed. Assessment review, age-suitability, safeguarding and printed-source collation remain open.
 
 **Do not mark the book fully proofread, academically verified, or publication-ready on the basis of this initial pass.**
