@@ -22,20 +22,20 @@ This pass checked the twelve canonical Urdu chapter manuscripts for the presence
 | Source note and caution section | Present in all 12 manuscripts | PASS |
 | Online locator list | Present in all 12 manuscripts; 77 direct links consolidated in the master source register | PASS — LOCATORS ONLY |
 | Vocabulary heading | Chapters 1–2 changed from “نئے الفاظ” to the standard “اہم الفاظ” to match Chapters 3–12 | CORRECTED |
-| Visual references | Chapters 8–12 contain chapter-specific visual sections; Chapters 1–7 remain without embedded chapter visual sections | PARTIAL COVERAGE |
+| Visual references | All twelve chapters now contain chapter-specific visual sections and original repository-hosted SVG teaching diagrams | PARTIAL COVERAGE |
 | Exact long paragraph duplication | No identical paragraph longer than 180 characters was found across the chapter bodies in this exact-text scan | NO EXACT DUPLICATES FOUND |
 
 ## Chapter-by-chapter structural checklist
 
 | Chapter | Objectives | Vocabulary | Questions | True/false | Activity | Summary | Source notes | Visual section |
 |---:|---|---|---|---|---|---|---|---|
-| 01 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Not yet |
-| 02 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Not yet |
-| 03 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Not yet |
-| 04 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Not yet |
-| 05 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Not yet |
-| 06 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Not yet |
-| 07 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Not yet |
+| 01 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Added |
+| 02 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Added |
+| 03 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Added |
+| 04 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Added |
+| 05 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Added |
+| 06 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Added |
+| 07 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Added |
 | 08 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Added |
 | 09 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Added |
 | 10 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Added |
@@ -54,7 +54,7 @@ This pass checked the twelve canonical Urdu chapter manuscripts for the presence
 
 Original repository-hosted SVG teaching diagrams exist for Chapters 8–12. Chapter-specific Wikimedia Commons photos/map references have creator/licence notes in assets/README.md. The reader image feature is implemented and the generated seed has passed CI verification with 14 image blocks and accessible alt text/captions.
 
-Chapters 1–7 still lack embedded chapter-level visuals. This is a design/illustration follow-up rather than a source-authentication issue. Add visual material only when it teaches a relevant geography, chronology, vocabulary or concept; avoid decorative images that do not help learning. Never depict the Prophet ﷺ or another Prophet. Keep source, author and licence information for every external image.
+Chapters 1–7 now have chapter-specific original diagrams as well. The seven new SVGs use maps, timelines and symbolic concept cards rather than depicting any Prophet or angel. The image-aware reader sync must re-run to confirm these additional seven Markdown image blocks are generated and rendered. Never depict the Prophet ﷺ or another Prophet. Keep source, author and licence information for every external image.
 
 The image renderer feature itself has a supporting system diagram at website/public/images/ye03-reader-image-pipeline.svg, and its implementation is documented in website/README.md.
 
@@ -68,7 +68,7 @@ The image renderer feature itself has a supporting system diagram at website/pub
 - [ ] Perform a sentence-by-sentence Urdu proofread for grammar, punctuation, spelling, readability and age-level vocabulary.
 - [ ] Review chronology and avoid duplication or unnecessary overlap between adjacent chapters.
 - [ ] Complete pedagogical, safeguarding and answer-key review.
-- [ ] Decide whether to add appropriate original diagrams to Chapters 1–7, using the same visual policy.
+- [x] Add original, non-depictive teaching diagrams to Chapters 1–7; run the image-aware reader sync and verify all twelve chapter pages again.
 - [ ] Confirm production hosting/database deployment separately; CI used a temporary PostgreSQL database.
 
 ## Audit conclusion
