@@ -59,7 +59,7 @@ These are online locators only. Exact Arabic text, selected Mushaf, printed Kanz
 | 05 | Qur'an 2:285; 3:3; 5:44, 5:46, 5:48; 17:55; 87:18–19; Sahih Muslim 8a | Distinguish the original revelations from present-day texts; do not speculate about the exact contents of earlier books; use 5:48 carefully for the Qur'an's role as criterion/guardian. |
 | 06 | Qur'an 16:36; 21:25; 4:164; 2:136; 2:285; Sahih Muslim 8a | Keep this as a basic belief lesson, not a biography. Avoid a rigid technical definition of Nabi/Rasul; explain that all Prophets and Messengers are believed in and respected. Refer to YE-02 for stories. |
 | 07 | Qur'an 33:40; Sahih al-Bukhari 3455; Jami' al-Tirmidhi 2219; Sahih Muslim 2286b | State the finality clearly and respectfully. Use Bukhari/Tirmidhi for the explicit 'no prophet after me' wording; use Muslim 2286b only as a supporting parable. Avoid polemics and judgements about individuals. |
-| 08 | Qur'an on resurrection and accountability; authentic Hadith | Use gentle language and balanced hope/accountability. |
+| 08 | Qur'an 3:185; 22:7; 99:6–8; 21:47; Sahih Muslim 8a | Keep death and resurrection age-appropriate; avoid frightening depictions and unsourced details. Balance accountability with hope, and do not give dates for the Hour. |
 | 09 | Qur'anic passages about Jannah, Jahannam, mercy and justice | Avoid frightening imagery or speculative details. |
 | 10 | Qur'an 54:49 and relevant passages; Hadith of Jibril | Explain Divine Decree alongside human responsibility; do not teach fatalism. |
 | 11 | Sahih al-Bukhari 8; Sahih Muslim 8a | Introductory map only; detailed practice belongs to YE-06. |
@@ -118,6 +118,18 @@ These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-I
 **Editorial decision:** The primary proof is Qur'an 33:40, supported by the explicit Hadith wording in Sahih al-Bukhari 3455 and Jami' al-Tirmidhi 2219. Sahih Muslim 2286b is optional supporting teaching. The child-level text states the finality without entering polemics, naming contemporary groups or individuals, or asking children to judge anyone's faith. It distinguishes scholars/teachers from Prophets. The Urdu explanations are child-friendly paraphrases, not Kanz-ul-Iman quotations. Printed-source collation and qualified scholarly review remain open.
 
 These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Hadith editions, numbering, context and translation wording must be checked before approval.
+
+## Primary locators for Chapter 8
+
+1. **Qur'an 3:185** — states that every soul will taste death and that full recompense is on the Day of Resurrection. Online locator: [Qur'an 3:185](https://quran.com/3/185).
+2. **Qur'an 22:7** — states that the Hour is coming and that Allah will resurrect those in the graves. Online locator: [Qur'an 22:7](https://quran.com/22/7).
+3. **Qur'an 99:6–8** — describes people being shown their deeds and that even an atom's weight of good or evil will be seen. Online locator: [Qur'an 99:6–8](https://quran.com/99/6-8).
+4. **Qur'an 21:47** — describes the just scales for the Day of Resurrection and that no soul will be wronged. Online locator: [Qur'an 21:47](https://quran.com/21/47).
+5. **Sahih Muslim 8a (Hadith of Jibril)** — includes belief in the Last Day among the articles of Iman. Online locator: [Sahih Muslim 8a](https://sunnah.com/muslim:8a).
+
+**Editorial decision:** Chapter 8 introduces death, resurrection, the Day of Judgement, deeds and divine justice without graphic descriptions, detailed speculation about the unseen, or predictions about the Hour. The lesson keeps the tone hopeful and responsible. Jannah and Jahannam are reserved for Chapter 9, so they are not discussed in detail here. Urdu explanations are child-friendly paraphrases, not Kanz-ul-Iman quotations. Printed-source collation and qualified scholarly review remain open.
+
+These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Sahih Muslim editions, translation wording and any detailed exegetical explanation must be checked before approval.
 
 ## Translation and editorial policy
 
