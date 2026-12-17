@@ -258,7 +258,7 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 **Active content-production focus:** YE-03 — *My Beloved Prophet Muhammad ﷺ*, Chapter 4, after the current three-chapter first draft set. Its working parent-course mapping is A07, following the Master Curriculum Catalogue v1.0.
 
 1. Draft YE-03 Chapter 4 with its own separate answer key; then update the YE-03 chapter index, completion status and this dashboard.
-2. Draft YE-03 Chapters 4–12 sequentially, each with its own answer key and source notes.
+2. Draft YE-03 Chapters 5–12 sequentially, each with its own answer key and source notes.
 3. Keep YE-01's full proofread, alignment, source and educational-review tasks visible; do not count recovered source fragments as extra final-edition chapters.
 4. Keep A02's printed-edition collation and qualified Hanafi-Maturidi review open until documentary evidence is recorded.
 5. Do not begin marking any book “published” until the required scholarly, educational, safeguarding, assessment and production gates have been passed.
