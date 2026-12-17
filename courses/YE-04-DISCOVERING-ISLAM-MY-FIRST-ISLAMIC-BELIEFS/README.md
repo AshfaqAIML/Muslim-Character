@@ -31,6 +31,9 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 - [Chapter 2 — کلمۂ شہادت: مسلمان ہونے کی گواہی](./chapters/CHAPTER-02-SHAHADAH-WITNESS-OF-ISLAM.md)
 - [Chapter 2 answer key](./chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
 - [Chapter 2 visual — Shahadah](./assets/YE04-CH02-SHAHADAH.svg)
+- [Chapter 3 — اللہ تعالیٰ پر ایمان](./chapters/CHAPTER-03-BELIEF-IN-ALLAH.md)
+- [Chapter 3 answer key](./chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Chapter 3 visual — Belief in Allah](./assets/YE04-CH03-BELIEF-IN-ALLAH.svg)
 - [Visual assets and credits](./assets/README.md)
 
 ## Editorial rules
@@ -47,4 +50,4 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 
 ## Next production sequence
 
-Continue Chapter 3 — اللہ تعالیٰ پر ایمان — with a complete Urdu manuscript and separate answer key. Update the chapter index and completion status after each chapter is committed.
+Continue Chapter 4 — فرشتوں پر ایمان — with a complete Urdu manuscript and separate answer key. Keep the chapter's scope limited to what reliable sources establish; do not invent descriptions of angels or unseen details.
