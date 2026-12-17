@@ -37,6 +37,9 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 - [Chapter 4 — فرشتوں پر ایمان](./chapters/CHAPTER-04-BELIEF-IN-ANGELS.md)
 - [Chapter 4 answer key](./chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
 - [Chapter 4 visual — Belief in Angels](./assets/YE04-CH04-BELIEF-IN-ANGELS.svg)
+- [Chapter 5 — آسمانی کتابوں پر ایمان](./chapters/CHAPTER-05-REVEALED-BOOKS.md)
+- [Chapter 5 answer key](./chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Chapter 5 visual — Revealed Books](./assets/YE04-CH05-REVEALED-BOOKS.svg)
 - [Visual assets and credits](./assets/README.md)
 
 ## Editorial rules
@@ -53,4 +56,4 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 
 ## Next production sequence
 
-Continue Chapter 4 — فرشتوں پر ایمان — with a complete Urdu manuscript and separate answer key. Keep the chapter's scope limited to what reliable sources establish; do not invent descriptions of angels or unseen details.
+Continue Chapter 6 — انبیاء اور رسولوں پر ایمان — with a complete Urdu manuscript and separate answer key. Refer to YE-02 for full Prophet stories and keep this chapter focused on the belief in Prophets and Messengers.
