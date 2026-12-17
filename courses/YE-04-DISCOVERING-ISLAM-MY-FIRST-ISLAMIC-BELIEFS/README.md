@@ -9,7 +9,7 @@
 
 ## موجودہ حیثیت
 
-YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے اور باب اوّل کا پہلا اداریاتی مسودہ، الگ جوابی کلید اور اصل SVG تعلیمی خاکہ شامل ہیں۔
+YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل اور باب دوم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔
 
 یہ ابتدائی مسودہ ہے؛ کتاب کو مطبوعہ مصادر سے مکمل طور پر collate، علماء سے منظور یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -28,6 +28,9 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 - [Chapter 1 — اسلام کیا ہے اور ایمان کیا ہے؟](./chapters/CHAPTER-01-WHAT-IS-ISLAM-AND-IMAN.md)
 - [Chapter 1 answer key](./chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
 - [Chapter 1 visual — Islam and Iman overview](./assets/YE04-CH01-ISLAM-AND-IMAN.svg)
+- [Chapter 2 — کلمۂ شہادت: مسلمان ہونے کی گواہی](./chapters/CHAPTER-02-SHAHADAH-WITNESS-OF-ISLAM.md)
+- [Chapter 2 answer key](./chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Chapter 2 visual — Shahadah](./assets/YE04-CH02-SHAHADAH.svg)
 
 ## Editorial rules
 
@@ -43,4 +46,4 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 
 ## Next production sequence
 
-Continue Chapter 2 — کلمۂ شہادت: مسلمان ہونے کی گواہی — with a complete Urdu manuscript and separate answer key. Update the chapter index and completion status after each chapter is committed.
+Continue Chapter 3 — اللہ تعالیٰ پر ایمان — with a complete Urdu manuscript and separate answer key. Update the chapter index and completion status after each chapter is committed.
