@@ -79,7 +79,8 @@ BULLET_RE = re.compile(r"^\s*[-*]\s+(.*)$")
 NUMBERED_RE = re.compile(r"^(\d+)[.)]\s+(.*)$")
 URL_RE = re.compile(r"^https?://\S+$")
 MD_LINK_RE = re.compile(r"^\[([^\]]+)\]\((https?://\S+)\)$")
-IMAGE_RE = re.compile(r'^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)
+IMAGE_RE = re.compile(r'^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)$')
+ITALIC_LINE_RE = re.compile(r"^\*([^*].*?)\*$")
 TABLE_SEP_RE = re.compile(r"^\s*\|[\s:|-]+\|\s*$")
 
 # Objectives heading: „اس باب میں ہم کیا سیکھیں گے؟“ and its lead-in line.
