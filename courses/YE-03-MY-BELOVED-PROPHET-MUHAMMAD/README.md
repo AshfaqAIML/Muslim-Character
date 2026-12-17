@@ -8,7 +8,7 @@
 
 ## موجودہ حیثیت
 
-YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب کا working outline، ماخذی/نصابی جائزہ، باب اوّل تا دوازدہم کے اداریاتی مسودے اور بارہ کی الگ جوابی کلیدیں تیار کی گئی ہیں۔
+**PAUSED — FIRST-DRAFT SET PRESERVED.** بارہ ابواب اور بارہ الگ جوابی کلیدیں تیار ہیں۔ ابتدائی Urdu line-edit اور cross-chapter consistency review درج ہیں؛ تفصیلی sentence-level proofread 4/12 مکمل ہے۔ 78 source locators، Qur'an/Hadith/Seerah online audits، بارہ ابواب کے SVG visuals اور reader CI verification محفوظ ہیں۔ اگلے کورس YE-04 پر کام شروع ہونے کے باعث YE-03 عارضی طور پر paused ہے؛ resume کرنے کے لیے [Handover and Pause Point](./reviews/YE-03-HANDOVER-AND-PAUSE-POINT-2026-12-17.md) دیکھیں۔
 
 یہ ابتدائی مسودات ہیں۔ کتاب کو مکمل، مطبوعہ مصادر سے تصدیق شدہ، علماء سے منظور شدہ یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -51,6 +51,7 @@ YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب 
 - [Whole-Book Structural and Editorial Audit](./reviews/YE-03-WHOLE-BOOK-EDITORIAL-AUDIT_v1.0.md)
 - [Cross-Chapter Consistency Review — 12 chapters](./reviews/YE-03-CROSS-CHAPTER-CONSISTENCY-REVIEW_v1.0.md)
 - [Urdu Line-Edit Log — initial pass, Chapters 1–12](./reviews/YE-03-URDU-LINE-EDIT-LOG_v1.0.md)
+- [YE-03 Handover and Pause Point — 17 December 2026](./reviews/YE-03-HANDOVER-AND-PAUSE-POINT-2026-12-17.md)
 
 - [Visual assets and image credits](./assets/README.md)
 
