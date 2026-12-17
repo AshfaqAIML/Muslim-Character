@@ -1,4 +1,10 @@
-## Unreleased — A02 Chapter 10: Jannah and Jahannam\n- Added the Urdu-first Chapter 10 manuscript with learning outcomes, age-aware explanations, reflection, practical applications, exercises, glossary and chapter-end references.\n- Added the Chapter 10 answer key.\n- Recorded online source locators for selected Qur'anic passages and three Hadith references; printed Mushaf/translation comparison and qualified scholarly review remain pending.\n- Updated A02 course README and completion status. Chapter 10 remains an editorial draft, not an approved or publication-ready religious text.\n\n# Changelog
+## Unreleased — A02 Chapter 10: Jannah and Jahannam
+- Added the Urdu-first Chapter 10 manuscript with learning outcomes, age-aware explanations, reflection, practical applications, exercises, glossary and chapter-end references.
+- Added the Chapter 10 answer key.
+- Recorded online source locators for selected Qur'anic passages and three Hadith references; printed Mushaf/translation comparison and qualified scholarly review remain pending.
+- Updated A02 course README and completion status. Chapter 10 remains an editorial draft, not an approved or publication-ready religious text.
+
+# Changelog
 
 All notable project changes will be recorded here.
 
