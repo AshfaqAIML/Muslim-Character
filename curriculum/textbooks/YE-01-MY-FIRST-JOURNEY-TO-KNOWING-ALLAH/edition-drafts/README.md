@@ -8,7 +8,7 @@
 
 ## Pending work
 
-See the repository-level [PENDING-WORK.md](../../../../PENDING-WORK.md), under **A01 — Knowing Allah**, for the complete task list and current work sequence.
+See the repository-level [PENDING-WORK.md](../../../../PENDING-WORK.md), under **A01 — Knowing Allah**, for the complete task list and current work sequence. The first whole-book consistency findings are recorded in the [YE-01 editorial review](../reviews/WHOLE-BOOK-EDITORIAL-REVIEW_v1.0.md).
 
 ## Edited chapter drafts
 
@@ -27,7 +27,7 @@ See the repository-level [PENDING-WORK.md](../../../../PENDING-WORK.md), under *
 | 11 | ہم اللہ تعالیٰ کے اچھے بندے کیسے بنیں؟ | [New editorial draft](./CHAPTER-11-HOW-TO-BECOME-A-GOOD-SERVANT.md) | [Answer key](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | Drafted; review pending |
 | 12 | میرا عہد: اللہ تعالیٰ کے ساتھ میرا تعلق | [New editorial draft](./CHAPTER-12-MY-PROMISE-WITH-ALLAH.md) | [Answer key](./answer-keys/CHAPTER-12-ANSWER-KEY.md) | Drafted; review pending |
 
-## Editorial approach in Chapters 1–10
+## Whole-book editorial review\n\n- First structural and consistency pass completed on 17 December 2026. All twelve proposed chapter drafts and separate answer keys are present. Chapter 9's tawakkul section and Chapter 10's dhikr section were added with matching exercises and answer-key entries. Chapters 11–12 metadata/headings were standardised in Urdu.\n- This pass is not a full Urdu proofread, printed-source collation, age-suitability sign-off or qualified scholarly approval. See [WHOLE-BOOK-EDITORIAL-REVIEW_v1.0.md](../reviews/WHOLE-BOOK-EDITORIAL-REVIEW_v1.0.md) for findings and outstanding gates.\n\n## Editorial approach in Chapters 1–10
 
 - Chapter 4 develops Allah's ownership, Rabb and Razzaq, provision, gratitude, tawakkul, food manners and sharing blessings.
 - It explains that provision reaches people through means and recognises the work of farmers, labourers, shopkeepers and caregivers.
