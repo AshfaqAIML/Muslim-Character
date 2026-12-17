@@ -23,8 +23,14 @@ generator client {
 }
 
 datasource db {
-  provider = "postgresql"
-  url      = env("DATABASE_URL")
+  provider  = "postgresql"
+  // Application traffic (and build-time prerendering) runs through the
+  // pooled connection; the migration engine uses the direct connection.
+  // Prisma Postgres on Vercel sets both variables through its integration —
+  // see README.md ("Database on Vercel"). Locally both point at the same
+  // PostgreSQL (docker-compose), so behaviour is unchanged.
+  url      = env("DATABASE_URL_POOLED")
+  directUrl = env("DATABASE_URL")
 }
 
 // ---------------------------------------------------------------------------

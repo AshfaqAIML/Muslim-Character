@@ -68,24 +68,26 @@ npm run dev                 # http://localhost:3000
 ### Database on Vercel (read this before deploying)
 
 All public pages render at **request time** and read live database data, so
-Vercel needs a reachable PostgreSQL database — a SQLite file cannot work in
-serverless. The Prisma engine is PostgreSQL in every environment
-(`docs/decisions/0002-postgresql-everywhere.md`).
+Vercel needs a reachable PostgreSQL database. The engine is PostgreSQL in
+every environment (`docs/decisions/0002-postgresql-everywhere.md`), and the
+connections are split by role (fixes the "too many connections for role
+prisma_migration" build failures seen with concurrent builds):
 
-Recommended: create a free project at <https://neon.tech> (or use any hosted
-PostgreSQL), then:
+- `DATABASE_URL_POOLED` — application traffic, seed and build-time
+  prerendering (pooled host, e.g. `pooled.db.prisma.io`)
+- `DATABASE_URL` — the migration engine only (direct host, `db.prisma.io`)
 
-1. Copy the connection string. With Neon, prefer the **Direct connection**
-   URL (not the pooled `-pooler` host) — migrations run from the build
-   container and work most reliably over a direct connection.
-2. In the Vercel project, go to **Settings → Environment Variables** and add
-   `DATABASE_URL` with that string for Production, Preview and Development.
-3. Redeploy. The build runs `prisma migrate deploy` (creates the schema on
-   first deploy) and `prisma db seed` (idempotent upserts), then builds.
+With the **Prisma Postgres** marketplace integration the Storage tab sets
+both variables automatically — no dashboard action is needed. With any other
+provider (e.g. Neon), set both environment variables yourself:
+`DATABASE_URL_POOLED` to the provider's pooled connection string and
+`DATABASE_URL` to its direct connection string.
 
-If you used the Vercel **Storage** tab to create a Postgres database, set
-`DATABASE_URL` to the value of that store's `POSTGRES_URL_NON_POOLING`
-variable.
+Each deploy runs `prisma migrate deploy` (creates the schema on the first
+deploy) and `prisma db seed` (idempotent upserts), then builds. Rapid
+successive pushes start concurrent builds; if one ever fails with a
+connection error, redeploy it — the next build succeeds once the role's
+connections are released.
 
 ## Project documentation
 

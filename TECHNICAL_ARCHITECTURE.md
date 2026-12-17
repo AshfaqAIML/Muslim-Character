@@ -86,6 +86,12 @@ to `src/lib` services or `src/components`.
 - One engine difference found during the switch and fixed in code: PostgreSQL
   `LIKE` is case-sensitive where SQLite was not, so catalogue search uses
   Prisma `mode: "insensitive"` (`src/lib/catalogue.ts`).
+- Connections are split by role (Phase 7 deployment fix): the schema's
+  `url` reads `DATABASE_URL_POOLED` (application traffic, seed and
+  prerendering) while `directUrl` reads `DATABASE_URL` (migration engine
+  only). Concurrent Vercel builds had exhausted the direct role's
+  connection limit ("too many connections for role prisma_migration");
+  after the split only `prisma migrate deploy` uses the direct connection.
 - `prisma/schema.prisma` contains the full 40-model data model (Phase 3),
   designed and documented in `DATABASE_DESIGN.md`, following the rules above.
 

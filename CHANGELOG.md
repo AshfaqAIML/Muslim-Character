@@ -48,6 +48,12 @@
 
 All notable project changes will be recorded here.
 
+## Unreleased — Deployment fix: split pooled and direct database connections
+- Trigger: two concurrent production builds failed with `FATAL: too many connections for role "prisma_migration"` — with `url` on the direct connection, every build's migration engine, seed and prerender phase (plus runtime serverless instances) competed for the direct role's small connection allowance.
+- `prisma/schema.prisma` now splits the roles the way Prisma recommends for serverless: `url = env("DATABASE_URL_POOLED")` for application traffic, seed and build-time prerendering; `directUrl = env("DATABASE_URL")` for the migration engine only.
+- With the Prisma Postgres integration on Vercel both variables are already set — no dashboard action. Any other provider sets the pooled string as `DATABASE_URL_POOLED` and the direct string as `DATABASE_URL`. Locally both point at the same docker-compose PostgreSQL (`.env.example` updated), so behaviour is unchanged.
+- `website/README.md` ("Database on Vercel") and `TECHNICAL_ARCHITECTURE.md` §4 updated; verified locally with a full `npm run build` (migrate → seed → next build) plus the Phase 7 verifier re-run.
+
 ## Unreleased — Phase 7: digital library and reading interface
 - `/library` index with honest per-book states (YE-01 planned, A02-01 draft chapters), `/library/[book]` book pages (typographic cover, editorial-status banner, contents with readable chapters linked and planned chapters unlinked, continue-reading chip) and the immersive reader `/read/[book]/[chapter]`: Nastaliq-first typography with adjustable size and leading, Arabic quotations in Amiri with ornamental brackets, a renderer for all 20 block types (media/quiz/reference-row types render honest "arrives with the CMS" placeholders), sticky toolbar with live progress, guest-safe localStorage persistence (position, bookmarks, preferences — `useSyncExternalStore`), and prev/next navigation within the readable sequence.
 - The A02 book enters as `A02-01` (IN_PROGRESS, public-draft rule — decision `docs/decisions/0003-public-draft-reading.md`): chapters 1–9 seeded as DRAFT blocks converted verbatim from the preserved manuscripts by `scripts/extract-book-seed.py` (1,219 blocks), chapters 10–12 as PLANNED from the approved sequence; chapters are create-only in the seed so review decisions can never be reverted by reseeding. Every draft chapter carries the honest bilingual "editorial draft — pending scholarly review" banner.
