@@ -22,11 +22,12 @@ See the repository-level [PENDING-WORK.md](../../../../PENDING-WORK.md), under *
 | 6 | اللہ تعالیٰ کی تخلیق میں نشانیاں | [Chapter 6](./CHAPTER-06-ALLAH-TAALA-KI-TASNEEQ-MEIN-NISHANIYAN.md) | [Answer key](./answer-keys/CHAPTER-06-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
 | 7 | اللہ تعالیٰ ہمیں دیکھتے اور ہماری دعائیں سنتے ہیں | [Chapter 7](./CHAPTER-07-ALLAH-TAALA-HAMEIN-DEKHTE-AUR-DUA-SUNTE-HAIN.md) | [Answer key](./answer-keys/CHAPTER-07-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
 | 8 | اللہ تعالیٰ سے محبت کیسے کریں؟ | [Chapter 8](./CHAPTER-08-ALLAH-TAALA-SE-MOHABBAT-KAISE-KAREN.md) | [Answer key](./answer-keys/CHAPTER-08-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
-| 9 | اللہ تعالیٰ سے ڈرنا اور اس سے امید رکھنا | [Chapter 9](./CHAPTER-09-ALLAH-TAALA-SE-DARNA-AUR-UMEED-RAKHNA.md) | [Answer key](./answer-keys/CHAPTER-09-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |\n| 10 | اللہ تعالیٰ نے ہمیں ایک مقصد کے لیے پیدا کیا ہے | Source transcription in [chapters](../chapters/README.md) | Pending | Full editorial rewrite pending |
+| 9 | اللہ تعالیٰ سے ڈرنا اور اس سے امید رکھنا | [Chapter 9](./CHAPTER-09-ALLAH-TAALA-SE-DARNA-AUR-UMEED-RAKHNA.md) | [Answer key](./answer-keys/CHAPTER-09-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
+| 10 | اللہ تعالیٰ نے ہمیں ایک مقصد کے لیے پیدا کیا ہے | [Chapter 10](./CHAPTER-10-ALLAH-TAALA-NE-HAMEIN-EK-MAQSOOD-KE-LIYE-PAIDA-KIYA.md) | [Answer key](./answer-keys/CHAPTER-10-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
 | 11 | ہم اللہ تعالیٰ کے اچھے بندے کیسے بنیں؟ | [New editorial draft](./CHAPTER-11-HOW-TO-BECOME-A-GOOD-SERVANT.md) | [Answer key](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | Drafted; review pending |
 | 12 | میرا عہد: اللہ تعالیٰ کے ساتھ میرا تعلق | [New editorial draft](./CHAPTER-12-MY-PROMISE-WITH-ALLAH.md) | [Answer key](./answer-keys/CHAPTER-12-ANSWER-KEY.md) | Drafted; review pending |
 
-## Editorial approach in Chapters 1–9
+## Editorial approach in Chapters 1–10
 
 - Chapter 4 develops Allah's ownership, Rabb and Razzaq, provision, gratitude, tawakkul, food manners and sharing blessings.
 - It explains that provision reaches people through means and recognises the work of farmers, labourers, shopkeepers and caregivers.
@@ -51,10 +52,15 @@ See the repository-level [PENDING-WORK.md](../../../../PENDING-WORK.md), under *
 - It reminds children that Allah's Attributes are unlike created qualities, not to expect every du'a in their chosen timing/form, and to combine du'a with legitimate effort and appropriate help from trusted adults.
 - Qur'anic Arabic excerpts and separately labelled child-friendly meanings are retained; printed Mushaf, Kanz-ul-Iman and Hadith-edition collation and qualified review remain pending.
 
-- Chapter 8 develops love for Allah through worship, gratitude, obedience and good conduct, with Surah Al-Baqarah 2:165 and Aal-e-Imran 3:31 as central references. It explains that loving parents, family and friends is good, while worship belongs to Allah alone.\n- Chapter 9 develops taqwa, reverence, hope in Allah's mercy, repentance and restoring people's rights. It uses selected passages from At-Taghabun 64:16, Al-Hijr 15:49–50, Al-A'raf 7:56 and Az-Zumar 39:53–54, and a child-sensitive summary of the repentance narration in Bukhari 3470 / Muslim 2766a–b.
+- Chapter 8 develops love for Allah through worship, gratitude, obedience and good conduct, with Surah Al-Baqarah 2:165 and Aal-e-Imran 3:31 as central references. It explains that loving parents, family and friends is good, while worship belongs to Allah alone.
+- Chapter 9 develops taqwa, reverence, hope in Allah's mercy, repentance and restoring people's rights. It uses selected passages from At-Taghabun 64:16, Al-Hijr 15:49–50, Al-A'raf 7:56 and Az-Zumar 39:53–54, and a child-sensitive summary of the repentance narration in Bukhari 3470 / Muslim 2766a–b.
 - It adds carefully contextualised Qur'anic examples of Allah loving those who repent, remain patient and do good (2:222, 3:146 and 2:195), and the reminder that His blessings cannot be fully counted (16:18).
 - Sahih al-Bukhari 16 is included for the sweetness of faith and loving Allah and His Messenger ﷺ above all else. The lesson also emphasises repentance after mistakes and seeking help when facing harm rather than confusing patience with silence.
 - Qur'anic Arabic excerpts and separately labelled child-friendly meanings are retained; printed Mushaf, Kanz-ul-Iman, Hadith-edition collation and qualified review remain pending.
+
+- Chapter 10 explains the purpose of human life through worship and servitude to Allah, while distinguishing prescribed acts of worship from everyday permissible deeds that may become rewarded through sound intention and conduct. It also covers Allah's independence, life's test, abilities, worthwhile work and balanced use of time.
+- It uses selected passages from Adh-Dhariyat 51:56–58, Al-Baqarah 2:21, Al-Mulk 67:2, Al-'Asr 103:1–3 and Al-An'am 6:162–163. Child-friendly explanations remain separate from any attributed Urdu translation.
+- The chapter protects against misunderstandings: good intention does not make an unlawful act permissible; ordinary acts do not automatically replace formal worship; play and rest are legitimate needs; no profession is demeaned; hardship or disability is not treated as proof of divine displeasure.
 
 ## Editorial approach in Chapters 1–3
 
@@ -84,7 +90,7 @@ See the repository-level [PENDING-WORK.md](../../../../PENDING-WORK.md), under *
 - Chapter 6 first Urdu-first editorial rewrite and answer key: drafted; editorial, educational and scholarly review pending.
 - Chapter 7 first Urdu-first editorial rewrite and answer key: drafted; editorial, educational and scholarly review pending.
 - Chapter 8 first Urdu-first editorial rewrite and answer key: drafted; editorial, educational and scholarly review pending.
-- Chapters 9–10 full editorial rewrites: pending.
+- Chapters 9–10 first Urdu-first editorial rewrites and separate answer keys: drafted; editorial, educational and scholarly review pending.
 - Source DOCX semantic heading/table restoration in the archive: pending.
 - Qur'an Arabic/translation comparison with approved Mushaf and Kanz-ul-Iman: pending.
 - Complete Hadith register and qualified Hadith review: pending.
