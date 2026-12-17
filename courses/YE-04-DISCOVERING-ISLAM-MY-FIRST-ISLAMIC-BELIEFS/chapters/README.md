@@ -2,7 +2,7 @@
 
 **Book:** *Discovering Islam: My First Islamic Beliefs*  
 **Pathway:** Young Explorers · Ages 7–10  
-**Status:** 8 / 12 first editorial drafts
+**Status:** 9 / 12 first editorial drafts
 
 | Chapter | Title | Manuscript | Answer key | Status |
 |---:|---|---|---|---|
@@ -14,7 +14,7 @@
 | 06 | انبیاء اور رسولوں پر ایمان | [Chapter 6](./CHAPTER-06-BELIEF-IN-PROPHETS.md) | [Answer key](./answer-keys/CHAPTER-06-ANSWER-KEY.md) | First editorial draft |
 | 07 | حضرت محمد ﷺ اللہ تعالیٰ کے آخری نبی ہیں | [Chapter 7](./CHAPTER-07-FINALITY-OF-PROPHETHOOD.md) | [Answer key](./answer-keys/CHAPTER-07-ANSWER-KEY.md) | First editorial draft |
 | 08 | آخرت اور قیامت پر ایمان | [Chapter 8](./CHAPTER-08-BELIEF-IN-AKHIRAH.md) | [Answer key](./answer-keys/CHAPTER-08-ANSWER-KEY.md) | First editorial draft |
-| 09 | جنت، جہنم اور اللہ تعالیٰ کا انصاف | Planned | Planned | Not started |
+| 09 | جنت، جہنم اور اللہ تعالیٰ کا انصاف | [Chapter 9](./CHAPTER-09-JANNAH-JAHANNAM-MERCY-JUSTICE.md) | [Answer key](./answer-keys/CHAPTER-09-ANSWER-KEY.md) | First editorial draft |
 | 10 | تقدیر پر ایمان اور ہماری کوشش | Planned | Planned | Not started |
 | 11 | اسلام کے پانچ ستون | Planned | Planned | Not started |
 | 12 | ایمان کے چھ بنیادی عقائد — دہرائی اور میرا تعلیمی منصوبہ | Planned | Planned | Not started |
