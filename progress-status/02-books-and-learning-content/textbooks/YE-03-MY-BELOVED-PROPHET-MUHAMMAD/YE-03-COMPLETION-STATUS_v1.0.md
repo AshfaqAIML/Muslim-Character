@@ -14,6 +14,7 @@
 | Parent-course mapping | REVIEW REQUIRED | A07 in Master Curriculum Catalogue; A05 in separate Book Catalogue |
 | Book specification and proposed contents | INITIAL DRAFT | BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md |
 | Scope and source plan | INITIAL REVIEW | reviews/YE-03-SCOPE-AND-SOURCE-REVIEW_v1.0.md |
+| Whole-book structural/editorial audit | INITIAL STRUCTURAL AUDIT COMPLETE | reviews/YE-03-WHOLE-BOOK-EDITORIAL-AUDIT_v1.0.md (core lesson components checked; no identical long paragraphs found; line-by-line Urdu proofread and semantic review remain open) |
 | Master Seerah/Hadith source register | WORKING LOCATOR INVENTORY — 77 LINKS | reviews/YE-03-MASTER-SOURCE-REGISTER_v1.0.md (all twelve chapters and 77 online locators consolidated; Chapter 2 Hadith locator corrected to Sahih Muslim 1162e; printed-source collation and qualified report assessment remain open) |
 | Claim-level printed-source collation tracker | READY — EDITIONS NOT SELECTED | reviews/YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md (chapter-level claims/source groups, edition metadata, Arabic/Urdu comparison, context, variant, reviewer and decision fields prepared) |
 | Chapter 1 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-01-ARAB-AND-MAKKAH.md |
@@ -46,7 +47,7 @@
 | Hadith and historical report register | IN PROGRESS — 77 LOCATORS COMPILED | reviews/YE-03-MASTER-SOURCE-REGISTER_v1.0.md; all chapters have direct locator lists. Individual narration/variant assessment, printed edition/page collation and scholarly review remain open |
 | Qualified Seerah/Hadith review | REVIEW REQUIRED | No review has yet been provided |
 | Child pedagogy and safeguarding review | OPEN | Required after a complete first draft |
-| Illustrations and asset register | IN PROGRESS | Original SVG diagrams for Chapters 8–12 are stored in assets/; Commons photo/map references and creator/licence credits are listed in assets/README.md; final visual review remains open |
+| Illustrations and asset register | IN PROGRESS — PARTIAL CHAPTER COVERAGE | Original SVG diagrams and chapter visual references are present for Chapters 8–12; Chapters 1–7 still need suitable, non-depictive educational visuals. Commons photo/map references and creator/licence credits are listed in assets/README.md. |
 | Whole-book Urdu copy-edit | NOT STARTED | Requires complete manuscript |
 | Final assessment and publication package | NOT STARTED | After chapter and review gates |
 
