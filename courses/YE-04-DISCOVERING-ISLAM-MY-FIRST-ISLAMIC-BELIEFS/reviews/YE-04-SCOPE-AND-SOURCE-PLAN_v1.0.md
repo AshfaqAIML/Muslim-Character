@@ -20,9 +20,10 @@ It should cover Islam/Iman/Ihsan, the Five Pillars of Islam and the Six Articles
 
 ## Primary locators for Chapter 1
 
-1. **Qur'an 2:285** — believers affirm belief in Allah, His angels, His Books and His Messengers, and the final return. Online locator: [Qur'an 2:285](https://quran.com/2:285). This verse is a source for part of the belief list; the complete six-item enumeration is taken from the Hadith of Jibril.
-2. **Sahih Muslim 8a** — the Hadith of Jibril describes Islam, Iman and Ihsan. The answer for Iman includes belief in Allah, angels, Books, Messengers, the Last Day and Divine Decree. Online locator: [Sahih Muslim 8a](https://sunnah.com/muslim:8a).
-3. **Sahih al-Bukhari 8** — Islam is built upon five: Shahadah, Salah, Zakah, fasting in Ramadan and Hajj for those able. Online locator: [Sahih al-Bukhari 8](https://sunnah.com/bukhari:8).
+1. **Qur'an 3:19** — states that the religion with Allah is Islam. Online locator: [Qur'an 3:19](https://quran.com/ali-imran/19). It supports the introductory statement that Islam is the deen; the child's Urdu sentence is an editorial explanation, not a quoted Kanz-ul-Iman translation.
+2. **Qur'an 2:285** — believers affirm belief in Allah, His angels, His Books and His Messengers, and the final return. Online locator: [Qur'an 2:285](https://quran.com/2:285). This verse is a source for part of the belief list; the complete six-item enumeration is taken from the Hadith of Jibril.
+3. **Sahih Muslim 8a** — the Hadith of Jibril describes Islam, Iman and Ihsan. The answer for Iman includes belief in Allah, angels, Books, Messengers, the Last Day and Divine Decree. Online locator: [Sahih Muslim 8a](https://sunnah.com/muslim:8a).
+4. **Sahih al-Bukhari 8** — Islam is built upon five: Shahadah, Salah, Zakah, fasting in Ramadan and Hajj for those able. Online locator: [Sahih al-Bukhari 8](https://sunnah.com/bukhari:8).
 
 These are online locators only. The exact Arabic text, context, numbering, selected Urdu translation and printed page must be collated after the project identifies the actual source editions.
 
