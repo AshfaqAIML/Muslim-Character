@@ -33,7 +33,8 @@
 - Chapter 9 uses Qur'an 23:99–100 for Barzakh, Qur'an 39:42 for the taking of souls, Qur'an 39:68 and 22:7 for resurrection, Sahih al-Bukhari 1338 for questioning in the grave, and Sahih Muslim 2867 for the grave's trial and seeking refuge from its punishment.
 - Chapter 9 avoids sensationalism, invented unseen details and judgments about the fate of particular deceased persons.
 - Chapter 10 explains Jannah and Jahannam with references to Qur'anic passages and three Hadith reports; it balances warning with Allah's mercy, repentance, justice and practical responsibility, and avoids assigning the final fate of named individuals.
-- Chapter 11 introduces Qadar through the Hadith of Jibril, Qur'anic passages on divine knowledge and decree, and the distinction between human choice and accountability. It teaches effort, dua, taking lawful means and trust in Allah, while reserving technical Hanafi-Maturidi discussions of human acts and kasb for qualified review.\n- Chapter 12 explains the distinction between Aqeedah, Fiqh and Kalam; introduces Sunni scholarly traditions, the difference between Hanafi jurisprudence and Maturidi theology, major Hanafi-Maturidi scholars, and the historical South Asian Ahl-e-Sunnat/Barelvi context. It includes safeguards against misattribution, sectarian hostility and unsupported takfir.
+- Chapter 11 introduces Qadar through the Hadith of Jibril, Qur'anic passages on divine knowledge and decree, and the distinction between human choice and accountability. It teaches effort, dua, taking lawful means and trust in Allah, while reserving technical Hanafi-Maturidi discussions of human acts and kasb for qualified review.
+- Chapter 12 explains the distinction between Aqeedah, Fiqh and Kalam; introduces Sunni scholarly traditions, the difference between Hanafi jurisprudence and Maturidi theology, major Hanafi-Maturidi scholars, and the historical South Asian Ahl-e-Sunnat/Barelvi context. It includes safeguards against misattribution, sectarian hostility and unsupported takfir.
 - Qur'anic Arabic in Chapters 1–9 is distinguished from editorial teaching explanations; those explanations are not labelled as Kanz-ul-Iman.
 - Selected Qur'anic and Hadith source locations have been identified and linked in the individual chapters.
 
@@ -67,7 +68,8 @@
 - Present Khatm-e-Nubuwwat with clear Qur'anic and authentic Hadith evidence, without insults or self-appointed judgments about individuals.
 - Teach belief in the Last Day with both accountability and hope in Allah's mercy; avoid sensationalism and unsupported descriptions.
 - Teach death, Barzakh and the grave through established Qur'anic and Hadith evidence only; avoid sensational or invented descriptions of the unseen.
-- Keep the detailed description of Paradise and Hell for Chapter 10.\n- Keep Hanafi Fiqh, Maturidi Kalam and the South Asian Barelvi scholarly-historical tradition distinct in classification; do not imply all Hanafis are Maturidi or all Sunnis are Barelvi. Verify text attributions and avoid sectarian takfir.
+- Keep the detailed description of Paradise and Hell for Chapter 10.
+- Keep Hanafi Fiqh, Maturidi Kalam and the South Asian Barelvi scholarly-historical tradition distinct in classification; do not imply all Hanafis are Maturidi or all Sunnis are Barelvi. Verify text attributions and avoid sectarian takfir.
 - Teach Qadar without fatalism or using destiny as an excuse for sin, oppression or negligence. Do not blame people for illness or hardship; technical discussions of human acts, kasb and divine will require qualified Hanafi-Maturidi review.
 
 **A02 is in progress. This file is not a scholarly certificate or a declaration that the course is complete.**
