@@ -1,3 +1,8 @@
+## Unreleased — A02 printed-source edition lock register
+- Added an edition-lock and printed-collation register specifying the exact metadata and evidence required for the Mushaf, Kanz-ul-Iman, printed Hadith editions and classical references.
+- Checked the current Library content search and PDF inventory. The source framework text is present, but no identifiable selected printed Mushaf or Kanz-ul-Iman edition PDF was found.
+- Recorded the printed-edition comparison as pending rather than implying online locator checks establish printed-text accuracy.
+
 ## Unreleased — A02 source verification Batch 03 (Chapters 9–12)
 - Checked online Qur'anic verse locators and broad subject alignment for Chapters 9–12.
 - Checked the primary Hadith locators for Barzakh and grave questioning, Paradise, Qadar and understanding religion.
