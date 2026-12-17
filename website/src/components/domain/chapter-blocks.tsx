@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { BookMarked, CheckCircle2, ClipboardList, Lightbulb } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
@@ -140,6 +141,47 @@ function BlockTable({ block }: { block: ParsedBlock }) {
         </TableBody>
       </Table>
     </div>
+  );
+}
+
+function BlockImage({ block }: { block: ParsedBlock }) {
+  if (block.type !== "image") return null;
+  const { url, alt, caption, align } = block.data as {
+    url?: string;
+    alt?: string;
+    caption?: string;
+    align?: "start" | "center" | "end";
+  };
+
+  // Uploaded CMS assets continue to use the media-library placeholder until
+  // their signed/public delivery URL is attached to the chapter view.
+  if (!url) return <BlockPlaceholder block={block} />;
+
+  const alignment =
+    align === "start" ? "me-auto" : align === "end" ? "ms-auto" : "mx-auto";
+
+  return (
+    <figure dir="rtl" className={cn("my-7 w-full max-w-3xl", alignment)}>
+      <div className="overflow-hidden rounded-xl border border-border bg-card/60 p-2 shadow-sm">
+        <Image
+          src={url}
+          alt={alt || "تعلیمی تصویر"}
+          width={1200}
+          height={800}
+          unoptimized
+          sizes="(max-width: 768px) 100vw, 720px"
+          className="mx-auto max-h-[34rem] w-full rounded-lg object-contain"
+        />
+      </div>
+      {caption ? (
+        <figcaption
+          lang="ur"
+          className="mt-2 text-center font-urdu text-sm leading-[2] text-muted-foreground"
+        >
+          {caption}
+        </figcaption>
+      ) : null}
+    </figure>
   );
 }
 
@@ -295,6 +337,7 @@ function BlockPlaceholder({ block }: { block: ParsedBlock }) {
 const HANDLED: ReadonlySet<ParsedBlock["type"]> = new Set([
   "heading",
   "paragraph",
+  "image",
   "arabic_text",
   "urdu_translation",
   "english_translation",
@@ -321,6 +364,8 @@ export function ChapterBlocks({ blocks }: { blocks: ParsedBlock[] }) {
             return <BlockHeading key={block.id} block={block} />;
           case "paragraph":
             return <BlockParagraph key={block.id} block={block} />;
+          case "image":
+            return <BlockImage key={block.id} block={block} />;
           case "arabic_text":
             return <BlockArabic key={block.id} block={block} />;
           case "urdu_translation":
