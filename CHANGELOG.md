@@ -1,3 +1,10 @@
+## Unreleased — central pending-work tracker
+- Created repository-level `PENDING-WORK.md` to track unfinished work across courses.
+- Recorded A02's selected printed-edition upload/identification dependency and remaining collation, review and publication tasks.
+- Opened the A01 / YE-01 workstream with the twelve-chapter mapping, Chapter 3–10 rewrites, source recovery, transfer, reference, age-suitability and review tasks.
+- Linked the tracker from the repository README and both course status/working documents.
+- Clarified that A01 is the parent course and YE-01 is its Young Explorers age-specific book.
+
 ## Unreleased — A02 consolidated Qur'anic and Hadith reference register
 - Added a chapter-wise master index covering all 12 A02 chapters.
 - Indexed 105 Qur'anic and 30 Hadith reference entries as they appear across chapter reference lists; repeated references remain visible and are not misreported as unique sources.
