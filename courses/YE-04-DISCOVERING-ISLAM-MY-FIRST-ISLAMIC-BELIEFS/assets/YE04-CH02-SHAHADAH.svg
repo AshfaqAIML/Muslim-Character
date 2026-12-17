@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">کلمۂ شہادت کی دو بنیادی گواہیاں</title>
+<desc id="desc">A non-depictive educational diagram showing the two parts of the Shahadah: Allah alone is worthy of worship, and Muhammad is Allah's servant and Messenger. No Prophets, angels or unseen beings are depicted.</desc>
+<rect width="1200" height="700" rx="28" fill="#f6f5ef"/>
+<text x="600" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#28384a">کلمۂ شہادت — دو بنیادی گواہیاں</text>
+<text x="600" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#687681">ایمان کی دو بنیادی باتیں جن کی ہم گواہی دیتے ہیں</text>
+<g font-family="Arial, sans-serif">
+<rect x="75" y="165" width="490" height="380" rx="26" fill="#fff" stroke="#cfd9d2" stroke-width="4"/>
+<rect x="635" y="165" width="490" height="380" rx="26" fill="#fff" stroke="#d9d2c3" stroke-width="4"/>
+<circle cx="320" cy="250" r="55" fill="#e3eee7"/>
+<path d="M320 211L328 239L356 247L328 255L320 283L312 255L284 247L312 239Z" fill="#63856d"/>
+<text x="320" y="355" text-anchor="middle" font-size="34" font-weight="700" fill="#26384a">پہلی گواہی</text>
+<text x="320" y="415" text-anchor="middle" font-size="42" font-weight="700" fill="#52745c">لَا إِلٰهَ إِلَّا اللّٰهُ</text>
+<text x="320" y="465" text-anchor="middle" font-size="22" fill="#53636c">اللہ تعالیٰ کے سوا کوئی عبادت</text>
+<text x="320" y="497" text-anchor="middle" font-size="22" fill="#53636c">کے لائق نہیں۔</text>
+<circle cx="880" cy="250" r="55" fill="#eee8dc"/>
+<path d="M880 207L891 234L920 245L891 256L880 284L869 256L840 245L869 234Z" fill="#a48754"/>
+<text x="880" y="355" text-anchor="middle" font-size="34" font-weight="700" fill="#26384a">دوسری گواہی</text>
+<text x="880" y="415" text-anchor="middle" font-size="39" font-weight="700" fill="#967746">مُحَمَّدٌ رَّسُولُ اللّٰهِ</text>
+<text x="880" y="465" text-anchor="middle" font-size="22" fill="#53636c">حضرت محمد ﷺ اللہ تعالیٰ</text>
+<text x="880" y="497" text-anchor="middle" font-size="22" fill="#53636c">کے بندے اور رسول ہیں۔</text>
+</g>
+<path d="M575 355H625" stroke="#9b895f" stroke-width="7" stroke-linecap="round"/>
+<circle cx="600" cy="355" r="15" fill="#9b895f"/>
+<rect x="220" y="590" width="760" height="62" rx="18" fill="#e8eee8" stroke="#cad7cb" stroke-width="2"/>
+<text x="600" y="630" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#3d5b45">الفاظ یاد کریں، ان کا مطلب سمجھیں اور اچھے عمل کی کوشش کریں۔</text>
+</svg>
