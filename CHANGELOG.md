@@ -1,3 +1,9 @@
+## Unreleased — A02 source verification Batch 03 (Chapters 9–12)
+- Checked online Qur'anic verse locators and broad subject alignment for Chapters 9–12.
+- Checked the primary Hadith locators for Barzakh and grave questioning, Paradise, Qadar and understanding religion.
+- Confirmed the named modern academic entries' metadata for the Maturidi, Ash'ari and Barelvī reference list; classical printed editions remain to be selected and checked.
+- Added the Batch 03 evidence record. Online locator checks are not printed-source collation or scholarly approval.
+
 ## Unreleased — A02 source verification Batch 02 (Chapters 5–8)
 - Checked online Qur'anic verse locators and broad topic alignment for Chapters 5–8.
 - Located the cited Hadith reports for Prophethood, Khatm an-Nubuwwah, the descent of Isa عليه السلام, gathering and rights-based accountability.
