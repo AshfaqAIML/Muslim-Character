@@ -27,7 +27,7 @@
 
 <text> </text>
 
-**Important:** The 26 drafted manuscripts represent first-draft work across three different books. They do not mean 26 chapters have passed scholarly review or that any of the three books is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
+**Important:** The 31 drafted manuscripts represent first-draft work across three different books. They do not mean 31 chapters have passed scholarly review or that any of the three books is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
 
 ---
 
