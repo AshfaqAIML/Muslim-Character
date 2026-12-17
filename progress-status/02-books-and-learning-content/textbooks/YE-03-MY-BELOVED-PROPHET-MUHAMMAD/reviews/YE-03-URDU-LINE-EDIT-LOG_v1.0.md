@@ -277,13 +277,33 @@ The comprehension answers, true/false table and timeline answer were reviewed. T
 
 **Proofread status:** CHAPTER 2 — DETAILED LANGUAGE PASS COMPLETE. Printed-source collation and qualified review remain separate open tasks.
 
+## Chapter 3 — sentence-level proofread
+
+**Files:**
+- `chapters/CHAPTER-03-YOUTH-HONESTY-AND-TRUST.md`
+- `chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md`
+
+### Final-pass corrections
+
+1. Rephrased the introduction to Aisha's narration about the first revelation so the reader understands that she narrates the event and the report then describes Khadijah's reassurance.
+2. Simplified the list of good actions Khadijah remembered, replacing the less natural “کمزور اور بے سہارا لوگوں کا بوجھ اٹھاتے” with a clearer expression about helping vulnerable people.
+3. Shortened the explanation of Bukhari 2079 while preserving its meaning: truthful disclosure about the quality/defect of a product brings blessing; concealment and lying remove that blessing.
+4. Reworded the teaching point on trade into direct child-friendly advice.
+5. Clarified the glossary definition of qirat as the named measure of payment in the narration, without attempting a modern conversion.
+
+### Alignment check
+
+The eight comprehension questions, six true/false statements and four practical scenarios were checked against the chapter. The separate answer key is still aligned; no change was required in this detailed pass.
+
+**Proofread status:** CHAPTER 3 — DETAILED LANGUAGE PASS COMPLETE. The source distinction remains: Bukhari 2262 is the shepherding report; Bukhari 2079 is a general teaching about truthful disclosure in sale and not a specific event from the Prophet's ﷺ youth.
+
 ## Remaining line-edit sequence
 
 | Chapter | Initial language pass | Answer-key alignment | Detailed proofread |
 |---:|---|---|---|
 | 01 | Complete | Checked; no change needed | COMPLETE |
 | 02 | Complete | Updated timeline sequence; checked in final pass | COMPLETE |
-| 03 | Complete | Checked and aligned | OPEN |
+| 03 | Complete | Checked and aligned; rechecked in final pass | COMPLETE |
 | 04 | Complete | Checked and aligned | OPEN |
 | 05 | Complete | Checked; no key edit needed | OPEN |
 | 06 | Complete | Checked; no key edit needed | OPEN |
@@ -294,6 +314,6 @@ The comprehension answers, true/false table and timeline answer were reviewed. T
 | 11 | Complete | Definition aligned | OPEN |
 | 12 | Complete | Checked; no key edit needed | OPEN |
 
-**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The second-pass cross-chapter consistency review is recorded. The detailed sentence-level proofread is complete for Chapters 1–2 (2/12); Chapters 3–12 remain open for that final pass. All separate answer keys were checked, with targeted wording/sequence adjustments made where needed. Assessment review, age-suitability, safeguarding and printed-source collation remain open.
+**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The second-pass cross-chapter consistency review is recorded. The detailed sentence-level proofread is complete for Chapters 1–3 (3/12); Chapters 4–12 remain open for that final pass. All separate answer keys were checked, with targeted wording/sequence adjustments made where needed. Assessment review, age-suitability, safeguarding and printed-source collation remain open.
 
 **Do not mark the book fully proofread, academically verified, or publication-ready on the basis of this initial pass.**
