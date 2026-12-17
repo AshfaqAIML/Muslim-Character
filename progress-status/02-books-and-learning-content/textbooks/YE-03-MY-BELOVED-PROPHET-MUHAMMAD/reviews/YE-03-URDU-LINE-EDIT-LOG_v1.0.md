@@ -235,23 +235,44 @@ This is **not** a complete sentence-by-sentence proofread of the whole book. It 
 
 **INITIAL LANGUAGE PASS COMPLETE.** The distinction between Muslim 1218a's Arafat sermon and Bukhari 1739's separate Yawm al-Nahr address remains explicit; no popular wording has been newly attributed to Bukhari 4287–4288.
 
+## Chapter 1 — sentence-level proofread
+
+**Files:**
+- `chapters/CHAPTER-01-ARAB-AND-MAKKAH.md`
+- `chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md`
+
+### Final-pass corrections
+
+1. Refined the glossary definition of a peninsula to describe land surrounded by water on three sides and connected to other land on one side.
+2. Added “مکہ مکرمہ” in parentheses after “بکہ” on the Qur'anic explanation so younger readers can connect the Qur'anic place-name to the city introduced in the lesson.
+3. Rephrased the sentence about Ibrahim and Ismail عليهما السلام and the history of the House to avoid the abstract phrase “بہت پرانی دینی تاریخ”.
+4. Simplified the paragraph on religious diversity and social injustice in pre-Islamic Arabia while avoiding a blanket judgement about all Arabs.
+5. Replaced the awkward phrase “پورے کسی قبیلے یا قوم” with a clearer reminder to judge actions fairly and not condemn an entire people.
+6. Strengthened the evidence caution: a well-known Seerah story should not be treated as true without checking its source.
+
+### Alignment check
+
+The six comprehension questions, four true/false statements, glossary, activity and answer key were re-read. The answer key remains aligned; no answer-key wording change was needed.
+
+**Proofread status:** CHAPTER 1 — DETAILED LANGUAGE PASS COMPLETE. Printed-source collation and qualified review are separate tasks and remain open.
+
 ## Remaining line-edit sequence
 
-| Chapter | First language pass | Separate answer-key alignment | Status |
+| Chapter | Initial language pass | Answer-key alignment | Detailed proofread |
 |---:|---|---|---|
-| 01 | Complete | Checked; no change needed | INITIAL PASS COMPLETE |
-| 02 | Complete | Updated timeline sequence | INITIAL PASS COMPLETE |
-| 03 | Complete | Checked and aligned | INITIAL PASS COMPLETE |
-| 04 | Complete | Checked and aligned | INITIAL PASS COMPLETE |
-| 05 | Checked; no answer-key change required | Separate key reviewed | INITIAL PASS COMPLETE |
-| 06 | Complete | Reviewed; no change required | INITIAL PASS COMPLETE |
-| 07 | Complete | Checked; no change needed | INITIAL PASS COMPLETE |
-| 08 | Complete | Checked; no change needed | INITIAL PASS COMPLETE |
-| 09 | Complete | Honorific corrected and aligned | INITIAL PASS COMPLETE |
-| 10 | Complete | Checked; no change needed | INITIAL PASS COMPLETE |
-| 11 | Complete | Definition aligned | INITIAL PASS COMPLETE |
-| 12 | Complete | Checked; no change needed | INITIAL PASS COMPLETE |
+| 01 | Complete | Checked; no change needed | COMPLETE |
+| 02 | Complete | Updated timeline sequence | OPEN |
+| 03 | Complete | Checked and aligned | OPEN |
+| 04 | Complete | Checked and aligned | OPEN |
+| 05 | Complete | Checked; no key edit needed | OPEN |
+| 06 | Complete | Checked; no key edit needed | OPEN |
+| 07 | Complete | Checked; no key edit needed | OPEN |
+| 08 | Complete | Checked; no key edit needed | OPEN |
+| 09 | Complete | Honorific corrected and aligned | OPEN |
+| 10 | Complete | Checked; no key edit needed | OPEN |
+| 11 | Complete | Definition aligned | OPEN |
+| 12 | Complete | Checked; no key edit needed | OPEN |
 
-**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The separate answer key for every chapter was checked; relevant wording/sequence adjustments were made where needed. A full-book consistency read, sentence-by-sentence final proofread, assessment review, safeguarding review and source collation remain open.
+**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The second-pass cross-chapter consistency review is recorded. The detailed sentence-level proofread is complete for Chapter 1 (1/12); Chapters 2–12 remain open for that final pass. All separate answer keys were checked, with targeted wording/sequence adjustments made where needed. Assessment review, age-suitability, safeguarding and printed-source collation remain open.
 
 **Do not mark the book fully proofread, academically verified, or publication-ready on the basis of this initial pass.**
