@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">اسلام کے پانچ ستون اور ایمان کے چھ بنیادی عقائد</title>
+<desc id="desc">A child-friendly Urdu learning diagram showing Islam's five pillars and Iman's six articles in separate panels, with Ihsan shown as sincerity and awareness that Allah sees us. No people or sacred beings are depicted.</desc>
+<rect width="1200" height="760" rx="28" fill="#f4f7f3"/>
+<text x="600" y="58" text-anchor="middle" font-size="36" font-weight="700" fill="#26384a" font-family="sans-serif">اسلام اور ایمان — بنیادی تعارف</text>
+<text x="600" y="100" text-anchor="middle" font-size="20" fill="#667781" font-family="sans-serif">حدیثِ جبرائیل کی روشنی میں ایک آسان تعلیمی خاکہ</text>
+<rect x="55" y="145" width="520" height="455" rx="26" fill="#fff" stroke="#cbd9cd" stroke-width="4"/>
+<rect x="625" y="145" width="520" height="455" rx="26" fill="#fff" stroke="#ccd7e5" stroke-width="4"/>
+<rect x="55" y="145" width="520" height="82" rx="25" fill="#e5eee5"/>
+<rect x="625" y="145" width="520" height="82" rx="25" fill="#e7edf5"/>
+<text x="315" y="198" text-anchor="middle" font-size="33" font-weight="700" fill="#315c42" font-family="sans-serif">اسلام کے پانچ ستون</text>
+<text x="885" y="198" text-anchor="middle" font-size="33" font-weight="700" fill="#3d5e83" font-family="sans-serif">ایمان کے چھ بنیادی عقائد</text>
+<g font-family="sans-serif" font-size="24" fill="#26384a">
+<g transform="translate(95 260)"><circle cx="28" cy="20" r="21" fill="#e2ece2"/><text x="28" y="29" text-anchor="middle" font-size="21" font-weight="700" fill="#315c42">1</text><text x="78" y="29">کلمۂ شہادت</text></g>
+<g transform="translate(95 325)"><circle cx="28" cy="20" r="21" fill="#e2ece2"/><text x="28" y="29" text-anchor="middle" font-size="21" font-weight="700" fill="#315c42">2</text><text x="78" y="29">نماز</text></g>
+<g transform="translate(95 390)"><circle cx="28" cy="20" r="21" fill="#e2ece2"/><text x="28" y="29" text-anchor="middle" font-size="21" font-weight="700" fill="#315c42">3</text><text x="78" y="29">زکوٰۃ</text></g>
+<g transform="translate(95 455)"><circle cx="28" cy="20" r="21" fill="#e2ece2"/><text x="28" y="29" text-anchor="middle" font-size="21" font-weight="700" fill="#315c42">4</text><text x="78" y="29">رمضان کے روزے</text></g>
+<g transform="translate(95 520)"><circle cx="28" cy="20" r="21" fill="#e2ece2"/><text x="28" y="29" text-anchor="middle" font-size="21" font-weight="700" fill="#315c42">5</text><text x="78" y="29">حج — استطاعت کے ساتھ</text></g>
+<g transform="translate(665 250)"><circle cx="28" cy="20" r="21" fill="#e7edf5"/><text x="28" y="29" text-anchor="middle" font-size="21" font-weight="700" fill="#3d5e83">1</text><text x="78" y="29">اللہ تعالیٰ</text></g>
+<g transform="translate(665 305)"><circle cx="28" cy="20" r="21" fill="#e7edf5"/><text x="28" y="29" text-anchor="middle" font-size="21" font-weight="700" fill="#3d5e83">2</text><text x="78" y="29">فرشتے</text></g>
+<g transform="translate(665 360)"><circle cx="28" cy="20" r="21" fill="#e7edf5"/><text x="28" y="29" text-anchor="middle" font-size="21" font-weight="700" fill="#3d5e83">3</text><text x="78" y="29">آسمانی کتابیں</text></g>
+<g transform="translate(665 415)"><circle cx="28" cy="20" r="21" fill="#e7edf5"/><text x="28" y="29" text-anchor="middle" font-size="21" font-weight="700" fill="#3d5e83">4</text><text x="78" y="29">انبیاء اور رسول</text></g>
+<g transform="translate(665 470)"><circle cx="28" cy="20" r="21" fill="#e7edf5"/><text x="28" y="29" text-anchor="middle" font-size="21" font-weight="700" fill="#3d5e83">5</text><text x="78" y="29">آخرت کا دن</text></g>
+<g transform="translate(665 525)"><circle cx="28" cy="20" r="21" fill="#e7edf5"/><text x="28" y="29" text-anchor="middle" font-size="21" font-weight="700" fill="#3d5e83">6</text><text x="78" y="29">تقدیر</text></g>
+</g>
+<rect x="180" y="635" width="840" height="85" rx="22" fill="#f0e9db" stroke="#e0d1b6" stroke-width="3"/>
+<text x="600" y="671" text-anchor="middle" font-size="28" font-weight="700" fill="#795d32" font-family="sans-serif">احسان</text>
+<text x="600" y="703" text-anchor="middle" font-size="20" fill="#695c49" font-family="sans-serif">عبادت میں اخلاص اور یاد رکھنا کہ اللہ تعالیٰ ہمیں دیکھ رہا ہے</text>
+</svg>
