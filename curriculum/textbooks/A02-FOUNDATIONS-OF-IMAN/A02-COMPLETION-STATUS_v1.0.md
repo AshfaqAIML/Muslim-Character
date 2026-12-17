@@ -6,7 +6,7 @@
 **Academic level:** Foundation II–Intermediate  
 **Target age:** 11–18 years  
 **Updated:** 17 December 2026  
-**Status:** Twelve chapter drafts, twelve chapter answer keys, a cumulative assessment draft and a structural audit are complete. Whole-course source verification, qualified scholarly review and publication approval remain outstanding.
+**Status:** Twelve chapter drafts, twelve chapter answer keys, a cumulative assessment draft and a structural audit are complete. Online Qur'anic and Hadith locator checks are complete for all twelve chapters; printed-source collation, qualified scholarly review and publication approval remain outstanding.
 
 ## Completed
 
@@ -14,6 +14,7 @@
 - A chapter-end reference requirement was established for every A02 chapter.
 - Chapters 1–12 have been drafted in Urdu with answer keys and chapter-end references.
 - Source verification Batches 01–03 completed online locator and subject-alignment checks for Qur'anic and Hadith references in all twelve chapters. Batch 01 refined the Muslim 35a and Bukhari 4857 locators; Batch 02 required no clear correction; Batch 03 checked Chapters 9–12 and the metadata of selected modern academic references. Printed editions, Kanz-ul-Iman comparison and qualified scholarly review remain pending.
+- A consolidated chapter-wise reference register was created from Batches 01–03, indexing 105 Qur'anic and 30 Hadith chapter-level entries while preserving cross-chapter repetitions. The register is an editorial index, not printed-edition verification or scholarly approval.
 - Chapter 2 was aligned to A01 so it does not repeat the full Knowing Allah textbook.
 - Chapter 3 distinguishes Iblis from the angels in accordance with Qur'an 18:50.
 - Chapter 4 introduces the revealed books named in the Qur'an: Tawrat, Injil, Zabur and the scrolls of Ibrahim and Musa.
@@ -52,7 +53,7 @@
 | Chapter 10 — Jannah and Jahannam | First editorial draft completed | Copy-edit, Qur'anic translation comparison and qualified scholarly review pending |
 | Chapter 11 — Qadar and Human Responsibility | First editorial draft completed | Copy-edit, source audit and qualified Hanafi-Maturidi scholarly review pending |
 | Chapter 12 — Introduction to Sunni Aqeedah and the Hanafi-Maturidi Tradition | First editorial draft completed | Copy-edit, source audit and qualified scholarly review pending |
-| Source verification batches | Batches 01–03 online locator/topic checks for Chapters 1–12; selected modern academic metadata checked | Move to printed-source comparison, full Hadith register and qualified scholar checks |
+| Source verification batches | Batches 01–03 online locator/topic checks for Chapters 1–12; selected modern academic metadata checked | Complete printed-source comparison and qualified scholar checks; use the consolidated register to track all chapter-level Qur'anic and Hadith references |
 | Urdu translation | Printed-source register prepared; chosen Kanz-ul-Iman edition not available in current Library PDF inventory | Identify exact publisher/printing/translator details, then compare every quotation word-for-word |
 | Hadith references | Online locator checks completed for all twelve chapters | Select printed Bukhari/Muslim editions and compare matn, narrator, variant, numbering, translation and grading details |
 | Classical references | Selected modern academic metadata checked; classical titles identified | Select and inspect exact editions, editors, publishers, volumes and relevant pages; do not guess page references |
