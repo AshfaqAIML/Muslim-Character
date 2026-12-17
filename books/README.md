@@ -344,6 +344,17 @@ For the adopted working educational orientation, religious material is to be wri
 
 ---
 
+## 10. Course-by-course progress
+
+For a live view of which courses have manuscripts, which chapters have been drafted, and which review or publication steps remain, use the repository's course index and progress dashboard:
+
+- **[Course directory — all 36 parent courses](../curriculum/courses/README.md):** quick navigation by School A–E, with the current manuscript status and workspace link for each permanent course ID.
+- **[Live course progress dashboard](../progress/COURSE-STATUS.md):** detailed chapter-by-chapter status for every active manuscript, separate answer-key links, overall counts, review gates, and next production steps.
+
+The course directory is the quickest way to browse the course plan. The progress dashboard is the detailed source for completion status. Both distinguish planned titles from actual manuscript drafts and from reviewed or publication-ready content.
+
+---
+
 ## 9. Repository organisation
 
 This `books/` directory is the central catalogue and future book landing area. Detailed draft manuscripts currently remain in `curriculum/textbooks/` so that their specifications, chapters, answer keys, source reviews and completion records stay together.
