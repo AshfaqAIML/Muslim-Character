@@ -23,12 +23,12 @@
  *     planned chapters 10–12 from the approved catalogue sequence. See
  *     prisma/seed-data/a02-book.ts, scripts/extract-book-seed.py and the
  *     public-draft reading decision (progress-status/00-project-foundation/decisions/0003-public-draft-reading.md).
- *   - The YE-03 book (CAT-03 manuscript sync): chapters 1–6 as DRAFT
- *     content blocks converted verbatim from the owner's first-pass
- *     Urdu editorial rewrites, plus chapters 7–12 as PLANNED outline
- *     rows from the approved twelve-chapter TOC. See prisma/seed-data/
- *     ye03-book.ts, scripts/extract-ye03-book-seed.py and the public-draft
- *     reading decision (progress-status/00-project-foundation/decisions/0003-public-draft-reading.md).
+ *   - The YE-03 book (CAT-03 manuscript sync): all twelve chapters as
+ *     DRAFT content blocks converted verbatim from the Urdu manuscripts.
+ *     Markdown images become validated image blocks with alt text and
+ *     captions; their source/licence credits are kept in the textbook asset
+ *     register. Separate answer keys remain teacher material. See
+ *     prisma/seed-data/ye03-book.ts and scripts/extract-ye03-book-seed.py.
  *   - The planned-books catalogue: PLANNED placeholder rows for every
  *     title in the approved planning documents (progress-status/02-books-and-learning-content/books/README.md v1.0) —
  *     35 core-textbook placeholders and 57 pathway editions, with
