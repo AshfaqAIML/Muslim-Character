@@ -1,3 +1,13 @@
+## Unreleased — YE-01 Chapter 10 editorial rewrite
+- Added a full Urdu-first editorial rewrite of Chapter 10, **اللہ تعالیٰ نے ہمیں ایک مقصد کے لیے پیدا کیا ہے**, for the Young Explorers age band (7–10).
+- Preserved the source themes of the purpose of life, worship, Allah's independence from creation, worldly life as a test, human abilities, useful and lawful work, time management, good conduct and balanced daily routines.
+- Clarified the distinction between prescribed acts of worship and everyday permissible deeds that may become rewarded through sound intention and correct conduct; a good intention does not make an unlawful act permissible, and ordinary deeds do not replace religious obligations.
+- Included selected Qur'anic passages from Adh-Dhariyat 51:56–58, Al-Baqarah 2:21, Al-Mulk 67:2, Al-'Asr 103:1–3 and Al-An'am 6:162–163. Child-friendly explanations are separately labelled and are not attributed to Kanz-ul-Iman.
+- Added an age-appropriate explanation that disability, illness, poverty or hardship is not proof of divine displeasure; it also respects all lawful professions and the need for play, rest and family time.
+- Added a separate Chapter 10 answer key, teacher/parent notes and learning checklists.
+- Updated the YE-01 draft index, completion status and central PENDING-WORK tracker. The first drafting pass for A01 core Chapters 3–10 is now complete; whole-book review and publication gates remain open.
+- Printed Mushaf and Kanz-ul-Iman collation, qualified Aqeedah review, age-level review and final editorial sign-off remain pending.
+
 ## Unreleased — YE-01 Chapter 9 editorial rewrite
 - Added a full Urdu-first editorial rewrite of Chapter 9, **اللہ تعالیٰ سے ڈرنا اور اس سے امید رکھنا**, for the Young Explorers age band (7–10).
 - Preserved and reorganised the source themes of taqwa, reverence, hope in Allah's mercy, repentance, restoring people's rights and kindness toward others.
