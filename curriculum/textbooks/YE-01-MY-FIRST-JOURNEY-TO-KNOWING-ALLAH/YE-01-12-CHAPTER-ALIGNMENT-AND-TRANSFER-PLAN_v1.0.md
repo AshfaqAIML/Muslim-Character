@@ -22,8 +22,8 @@ The repository has three different structures: the A01 master catalogue has 10 c
 | 6 | اللہ تعالیٰ کی تخلیق میں نشانیاں | Signs in Creation | Source Chapter 6; distinguish observation from scientific interpretation. |
 | 7 | اللہ تعالیٰ ہمیں جانتے ہیں اور ہماری دعائیں سنتے ہیں | Allah's Knowledge and Dua | Source Chapter 7; qualified Divine-attribute review. |
 | 8 | اللہ تعالیٰ سے محبت اور شکرگزاری | Mercy, Gratitude, Hope and Love | Source Chapter 8 plus selected, non-repetitive material from source Chapter 17. |
-| 9 | اللہ تعالیٰ پر بھروسا اور اس سے امید رکھنا | Trust and Responsibility | Source Chapter 9 plus selected hope/patience material from source Chapter 18. |
-| 10 | اللہ تعالیٰ کی عبادت اور یاد | Purpose and Awareness of Allah | Source Chapter 10 plus relevant worship/remembrance material already in the manuscript. |
+| 9 | اللہ تعالیٰ سے ڈرنا اور اس سے امید رکھنا | Trust and Responsibility | Source Chapter 9 plus selected hope/patience material from source Chapter 18; the edited child chapter also makes tawakkul explicit through responsible effort and reliance upon Allah. |
+| 10 | اللہ تعالیٰ نے ہمیں ایک مقصد کے لیے پیدا کیا ہے | Purpose and Awareness of Allah | Source Chapter 10; the edited child chapter covers worship, life's purpose and a short, contextualised section on remembrance (dhikr). |
 | 11 | ہم اللہ تعالیٰ کے اچھے بندے کیسے بنیں؟ | Living With Awareness of Allah | New editorial synthesis; use only brief practical examples from source Chapters 14–16 and 19. |
 | 12 | میرا عہد: اللہ تعالیٰ کے ساتھ میرا تعلق | Integrated Review | New editorial closing chapter; a personal intention, not an oath or vow. |
 
@@ -52,6 +52,7 @@ The proposed YE-01 12-chapter specification does not include Human Dignity as a 
 
 1. Edit source Chapters 1–10 against the 12 child-level chapter outcomes.
 2. Complete and review the new Chapters 11–12.
+3. Review Chapter 9's tawakkul section and Chapter 10's dhikr section in the whole-book educational and scholarly pass.
 3. Preserve Chapters 11 and 13–20 of the source manuscript in the transfer bank and assign each to a future course.
 4. Check all Qur'anic Arabic against the declared Mushaf.
 5. Compare Urdu translations with the project's Kanz-ul-Iman policy; label child-friendly explanations separately.
