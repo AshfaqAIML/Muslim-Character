@@ -15,7 +15,7 @@
 | Book specification and proposed contents | INITIAL DRAFT | BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md |
 | Scope and source plan | INITIAL REVIEW | reviews/YE-03-SCOPE-AND-SOURCE-REVIEW_v1.0.md |
 | Whole-book structural/editorial audit | INITIAL STRUCTURAL AUDIT COMPLETE | reviews/YE-03-WHOLE-BOOK-EDITORIAL-AUDIT_v1.0.md (core lesson components checked; no identical long paragraphs found; line-by-line Urdu proofread and semantic review remain open) |
-| Urdu line-edit log | INITIAL PASS COMPLETE — CHAPTERS 1–2 | reviews/YE-03-URDU-LINE-EDIT-LOG_v1.0.md (initial language edit on Chapters 1 and 2; separate answer-key alignment checked; ten chapters remain) |
+| Urdu line-edit log | INITIAL PASS COMPLETE — CHAPTERS 1–6 | reviews/YE-03-URDU-LINE-EDIT-LOG_v1.0.md (initial Urdu language pass on Chapters 1–6; Chapter 2, 3 and 4 answer-key wording/sequence aligned; six chapters remain) |
 | Master Seerah/Hadith source register | WORKING LOCATOR INVENTORY — 78 LINKS | reviews/YE-03-MASTER-SOURCE-REGISTER_v1.0.md (all twelve chapters and 78 online locators consolidated; Chapter 2 Hadith locator corrected to Sahih Muslim 1162e; printed-source collation and qualified report assessment remain open) |
 | Claim-level printed-source collation tracker | READY — EDITIONS NOT SELECTED | reviews/YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md (chapter-level claims/source groups, edition metadata, Arabic/Urdu comparison, context, variant, reviewer and decision fields prepared) |
 | Printed edition selection proposal | CANDIDATE SHORTLIST PREPARED — COPY EVIDENCE PENDING | reviews/YE-03-PRINTED-EDITION-SELECTION-PROPOSAL_v1.0.md (publisher/catalogue metadata for candidate editions; no physical copy has been identified or selected) |
