@@ -139,8 +139,19 @@
 ## ماخذی نوٹ اور تدوینی احتیاط
 
 - قرآن مجید: سورۃ الضحیٰ 93:6۔ عربی عبارت کا آن لائن متن دیکھا گیا؛ منتخب مطبوعہ مصحف سے آخری حرف بہ حرف مقابلہ ابھی باقی ہے۔
-- حدیث: صحیح مسلم، کتاب الصیام، حدیث 1162b؛ پیر کے دن ولادت ہونے کا بیان۔ آن لائن حوالہ صرف ابتدائی locator ہے؛ منتخب مطبوعہ ایڈیشن سے نمبر اور متن کا مقابلہ باقی ہے۔
+- حدیث: صحیح مسلم، کتاب الصیام، حدیث 1162e (Book 13, Hadith 256؛ سابق USC-MSA numbering: Book 6, Hadith 2606)؛ حضرت ابو قتادہ رضی اللہ عنہ کی روایت میں پیر کے روزے کے بارے میں سوال پر رسول اللہ ﷺ نے فرمایا کہ یہ وہ دن ہے جس میں آپ ﷺ پیدا ہوئے اور آپ ﷺ پر وحی نازل ہوئی۔ یہ براہِ راست Monday-birth locator ہے؛ منتخب مطبوعہ ایڈیشن سے متن، باب اور نمبر کا مقابلہ باقی ہے۔
 - تاریخی واقعات: سیرۃ ابن ہشام، جلد اوّل، خصوصاً صفحات 158، 160–169 اور 179 کے آن لائن صفحہ جاتی اشاریے۔ صفحہ نمبر مختلف مطبوعہ ایڈیشنز میں بدل سکتے ہیں؛ اصل منتخب نسخے سے تصدیق ضروری ہے۔
 - ولادت کی خاص تاریخ کے اختلاف کے سبب کسی ایک تاریخ کو قطعی نہیں لکھا گیا۔ انگریزی عیسوی سال بھی غیر ضروری طور پر متعین نہیں کیا گیا۔
 - مشہور عوامی قصوں یا غیر ثابت مکالموں کو اس باب میں شامل نہیں کیا گیا۔
 - یہ باب ابتدائی اداریاتی مسودہ ہے، مکمل تاریخی و حدیثی تحقیق یا علماء کی منظوری نہیں۔
+
+## آن لائن ابتدائی locators
+
+- [Qur'an 93:6 — The orphan and the care provided](https://quran.com/ad-duhaa/6)
+- [Sahih Muslim 1162e — The Monday fast and the day of birth (Book 13, Hadith 256)](https://sunnah.com/muslim:1162e)
+- [Ibn Hisham, al-Saqqa edition — The birth and nursing of the Messenger ﷺ, vol. 1, pp. 158–167](https://hadits.net/sirah/books/ibn-hisham/181-1)
+- [Ibn Hisham, al-Saqqa edition — The death of Aminah and the Prophet ﷺ with his grandfather, vol. 1, p. 168](https://hadits.net/ar/sirah/books/ibn-hisham/191)
+- [Ibn Hisham, al-Saqqa edition — The death of Abd al-Muttalib, vol. 1, pp. 169–179](https://hadits.net/ar/sirah/books/ibn-hisham/192)
+- [Ibn Hisham, al-Saqqa edition — Abu Talib’s guardianship, vol. 1, pp. 179–180](https://hadits.net/sirah/books/ibn-hisham/202)
+
+**اہم نوٹ:** یہ آن لائن صفحات ابن ہشام کے ت السقّا edition کی فہرست اور Maktabah Shamela میں دستیاب مطبوعہ متن سے مربوط ہیں؛ انہیں صارف کے منتخب physical print edition کی جگہ نہ سمجھا جائے۔ خاص ولادت کی قمری تاریخ اس باب میں قطعی نہیں بتائی گئی۔ صحیح مسلم 1162e پیر کے دن ولادت کے بیان کا locator ہے، نہ کہ ولادت کے مہینے کی کسی مخصوص تاریخ کا ثبوت۔
