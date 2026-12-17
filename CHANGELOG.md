@@ -1,3 +1,11 @@
+## Unreleased — YE-01 whole-book editorial consistency pass
+- Completed a first structural and editorial-consistency review across the proposed twelve-chapter YE-01 child edition and its twelve separate answer keys; findings are recorded in `WHOLE-BOOK-EDITORIAL-REVIEW_v1.0.md`.
+- Added a child-level tawakkul section to Chapter 9 using At-Talaq 65:3, and a remembrance (dhikr) section to Chapter 10 using Ar-Ra'd 13:28. Learning outcomes, vocabulary, questions and answer keys were updated together.
+- Standardised the Urdu metadata, ordinal chapter headings and answer-key headings for new Chapters 11–12; clarified privacy for the Chapter 11 reflection diary and retained the Chapter 12 note that its personal commitment is not an oath or vow.
+- Reconciled the book specification with the actual working twelve-chapter manuscript sequence and updated the alignment plan and Qur'an reference register.
+- Updated the YE-01 draft index, completion status and central pending-work tracker.
+- This is an initial consistency pass only. Full Urdu proofread, printed Mushaf and Kanz-ul-Iman collation, Hadith review, age-suitability/safeguarding review and qualified scholarly approval remain pending.
+
 ## Unreleased — YE-01 Chapter 10 editorial rewrite
 - Added a full Urdu-first editorial rewrite of Chapter 10, **اللہ تعالیٰ نے ہمیں ایک مقصد کے لیے پیدا کیا ہے**, for the Young Explorers age band (7–10).
 - Preserved the source themes of the purpose of life, worship, Allah's independence from creation, worldly life as a test, human abilities, useful and lawful work, time management, good conduct and balanced daily routines.
