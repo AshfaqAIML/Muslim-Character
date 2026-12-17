@@ -250,7 +250,7 @@ The following are the textbook workspaces currently present under `curriculum/te
 |---|---|---|---|
 | YE-01 | My First Journey to Knowing Allah | [YE-01 manuscript workspace](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/) | Working child edition has 12 proposed chapters and separate answer-key drafts. Source recovery and first rewrites exist; whole-book line edit, final chapter alignment, source collation, education and scholarly reviews remain pending. |
 | A02 | The Foundations of Iman: What Muslims Believe | [A02 manuscript workspace](../curriculum/textbooks/A02-FOUNDATIONS-OF-IMAN/) | 12 Urdu-first chapter drafts, 12 answer keys, cumulative assessment, source register and structural audit exist. Printed-source collation, qualified scholarly review, copy-edit and publication approval remain pending. |
-| YE-03 | My Beloved Prophet Muhammad ﷺ | [YE-03 manuscript workspace](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/) | Specification and 12-chapter outline exist. Chapters 1–5 and their separate answer keys are first editorial drafts. Chapters 6–12 remain to be drafted. |
+| YE-03 | My Beloved Prophet Muhammad ﷺ | [YE-03 manuscript workspace](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/) | Specification and 12-chapter outline exist. Chapters 1–6 and their separate answer keys are first editorial drafts. Chapters 7–12 remain to be drafted. |
 
 ### Manuscript navigation
 
@@ -258,7 +258,7 @@ The following are the textbook workspaces currently present under `curriculum/te
 - **A02:** [Course README](../curriculum/textbooks/A02-FOUNDATIONS-OF-IMAN/README.md) · [Completion status](../curriculum/textbooks/A02-FOUNDATIONS-OF-IMAN/A02-COMPLETION-STATUS_v1.0.md) · [Whole-course editorial audit](../curriculum/textbooks/A02-FOUNDATIONS-OF-IMAN/A02-WHOLE-COURSE-EDITORIAL-AUDIT_v1.0.md) · [Consolidated reference register](../curriculum/textbooks/A02-FOUNDATIONS-OF-IMAN/reviews/A02-CONSOLIDATED-REFERENCE-REGISTER_v1.0.md)
 - **YE-03:** [Course README](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) · [Book specification](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) · [Chapter index](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/README.md) · [Completion status](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/YE-03-COMPLETION-STATUS_v1.0.md)
 
-**Status caution:** A02's source locator checks do not equal printed-edition collation or scholarly approval. YE-01's editorial rewrite count does not resolve its outstanding content-transfer and source-edition decisions. YE-03's five drafted chapters do not make the book complete.
+**Status caution:** A02's source locator checks do not equal printed-edition collation or scholarly approval. YE-01's editorial rewrite count does not resolve its outstanding content-transfer and source-edition decisions. YE-03's six drafted chapters do not make the book complete.
 
 ---
 
