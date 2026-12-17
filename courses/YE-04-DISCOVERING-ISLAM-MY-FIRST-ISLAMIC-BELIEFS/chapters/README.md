@@ -2,12 +2,12 @@
 
 **Book:** *Discovering Islam: My First Islamic Beliefs*  
 **Pathway:** Young Explorers · Ages 7–10  
-**Status:** 1 / 12 first editorial drafts
+**Status:** 2 / 12 first editorial drafts
 
 | Chapter | Title | Manuscript | Answer key | Status |
 |---:|---|---|---|---|
 | 01 | اسلام کیا ہے اور ایمان کیا ہے؟ | [Chapter 1](./CHAPTER-01-WHAT-IS-ISLAM-AND-IMAN.md) | [Answer key](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial draft |
-| 02 | کلمۂ شہادت: مسلمان ہونے کی گواہی | Planned | Planned | Not started |
+| 02 | کلمۂ شہادت: مسلمان ہونے کی گواہی | [Chapter 2](./CHAPTER-02-SHAHADAH-WITNESS-OF-ISLAM.md) | [Answer key](./answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial draft |
 | 03 | اللہ تعالیٰ پر ایمان | Planned | Planned | Not started |
 | 04 | فرشتوں پر ایمان | Planned | Planned | Not started |
 | 05 | آسمانی کتابوں پر ایمان | Planned | Planned | Not started |
