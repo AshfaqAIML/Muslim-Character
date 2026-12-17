@@ -45,7 +45,10 @@ def check(label, ok, detail=""):
 
 def get(path):
     r = requests.get(BASE + path, timeout=60)
-    return r.status_code, r.text
+    # React splits text segments with comment markers; strip them so
+    # literal substring assertions work on the rendered prose.
+    text = r.text.replace("<!-- -->", "")
+    return r.status_code, text
 
 
 def main():
