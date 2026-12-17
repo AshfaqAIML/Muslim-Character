@@ -46,6 +46,10 @@ The separate answer keys remain separate teacher-facing files. This pass records
 
 The answer keys for the other chapters were checked in the initial language pass and did not require a wording change at that point. This does not replace a full answer-by-answer assessment review.
 
+## Detailed Urdu proofread progress
+
+A separate sentence-level proofread has begun after the initial language pass and consistency review. **Chapter 1 is complete (1/12)**; its answer key was rechecked and no change was required. The detailed proofread is tracked chapter by chapter in [YE-03 Urdu Line-Edit Log](./YE-03-URDU-LINE-EDIT-LOG_v1.0.md). Chapters 2–12 remain open for this final language pass.
+
 ## Remaining checks — still open
 
 - [ ] Read every Urdu sentence aloud and proofread spelling, punctuation, grammar and readability in a separate final pass.
