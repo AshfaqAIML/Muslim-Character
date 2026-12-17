@@ -60,7 +60,7 @@ These are online locators only. Exact Arabic text, selected Mushaf, printed Kanz
 | 06 | Qur'an 16:36; 21:25; 4:164; 2:136; 2:285; Sahih Muslim 8a | Keep this as a basic belief lesson, not a biography. Avoid a rigid technical definition of Nabi/Rasul; explain that all Prophets and Messengers are believed in and respected. Refer to YE-02 for stories. |
 | 07 | Qur'an 33:40; Sahih al-Bukhari 3455; Jami' al-Tirmidhi 2219; Sahih Muslim 2286b | State the finality clearly and respectfully. Use Bukhari/Tirmidhi for the explicit 'no prophet after me' wording; use Muslim 2286b only as a supporting parable. Avoid polemics and judgements about individuals. |
 | 08 | Qur'an 3:185; 22:7; 99:6–8; 21:47; Sahih Muslim 8a | Keep death and resurrection age-appropriate; avoid frightening depictions and unsourced details. Balance accountability with hope, and do not give dates for the Hour. |
-| 09 | Qur'anic passages about Jannah, Jahannam, mercy and justice | Avoid frightening imagery or speculative details. |
+| 09 | Qur'an 3:131, 3:133; 39:53–54; 4:40; 7:42; Sahih al-Bukhari 5999 and 5673 | Balance hope in mercy with repentance and responsibility. Avoid frightening details and judgements about named individuals. Explain that Paradise is by Allah's grace and mercy, with deeds remaining important. |
 | 10 | Qur'an 54:49 and relevant passages; Hadith of Jibril | Explain Divine Decree alongside human responsibility; do not teach fatalism. |
 | 11 | Sahih al-Bukhari 8; Sahih Muslim 8a | Introductory map only; detailed practice belongs to YE-06. |
 | 12 | Qur'an 2:285; Sahih Muslim 8a; Sahih al-Bukhari 8 | Consolidate the distinction between five pillars and six articles. |
@@ -130,6 +130,20 @@ These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-I
 **Editorial decision:** Chapter 8 introduces death, resurrection, the Day of Judgement, deeds and divine justice without graphic descriptions, detailed speculation about the unseen, or predictions about the Hour. The lesson keeps the tone hopeful and responsible. Jannah and Jahannam are reserved for Chapter 9, so they are not discussed in detail here. Urdu explanations are child-friendly paraphrases, not Kanz-ul-Iman quotations. Printed-source collation and qualified scholarly review remain open.
 
 These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Sahih Muslim editions, translation wording and any detailed exegetical explanation must be checked before approval.
+
+## Primary locators for Chapter 9
+
+1. **Qur'an 3:133** — calls believers to seek forgiveness and a Garden prepared for the righteous. Online locator: [Qur'an 3:133](https://quran.com/3/133).
+2. **Qur'an 3:131** — warns against the Fire. The child-level lesson uses this as a brief warning, not as a prompt for graphic descriptions. Online locator: [Qur'an 3:131](https://quran.com/3/131).
+3. **Qur'an 39:53–54** — says not to despair of Allah's mercy and then directs people to turn back to their Lord. Both verses are kept together to avoid presenting mercy as permission to persist in wrongdoing. Online locator: [Qur'an 39:53–54](https://quran.com/39/53-54).
+4. **Qur'an 4:40** — states that Allah does not wrong anyone even by an atom's weight and multiplies good deeds. Online locator: [Qur'an 4:40](https://quran.com/4/40).
+5. **Qur'an 7:42** — describes believers who do righteous deeds as companions of Paradise and says no soul is burdened beyond its capacity. Online locator: [Qur'an 7:42](https://quran.com/7/42).
+6. **Sahih al-Bukhari 5999** — compares Allah's mercy to a mother's mercy for her child. Online locator: [Sahih al-Bukhari 5999](https://sunnah.com/bukhari:5999).
+7. **Sahih al-Bukhari 5673** — states that entry into Paradise is by Allah's favour and mercy, while encouraging measured good deeds and repentance. Online locator: [Sahih al-Bukhari 5673](https://sunnah.com/bukhari:5673).
+
+**Editorial decision:** The chapter introduces Jannah and Jahannam without graphic detail. It balances Allah's mercy and justice, pairs Qur'an 39:53 with 39:54, and includes the hadith teaching that Paradise is attained through Allah's favour and mercy. Good deeds remain essential signs of faith and obedience, but children are not taught to boast about deeds or calculate a guaranteed outcome. The chapter does not judge any named individual as destined for Paradise or Hell. Urdu explanations are child-friendly paraphrases, not Kanz-ul-Iman or printed Hadith translation quotations. Printed-source collation and qualified scholarly review remain open.
+
+These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Sahih al-Bukhari editions, numbering, context and translation wording must be checked before approval.
 
 ## Translation and editorial policy
 
