@@ -1,3 +1,11 @@
+## Unreleased — YE-01 Chapter 3 editorial rewrite
+- Added a full Urdu-first editorial rewrite of Chapter 3, **اللہ تعالیٰ ایک ہیں**, for the Young Explorers age band (7–10).
+- Preserved and reorganised the core themes of Tawhid, exclusive worship, Surah al-Ikhlas, the invitation of Ibrahim عليه السلام and the report narrated by Mu'adh ibn Jabal.
+- Clarified the difference between worship and ordinary human help/respect; avoided inviting children to judge other people's faith.
+- Added a separate Chapter 3 answer key with suggested responses and teacher/parent guidance.
+- Updated the YE-01 draft index, completion status and central PENDING-WORK tracker; Chapter 4 is now next in the rewrite sequence.
+- Qur'anic/Hadith printed-edition collation, Kanz-ul-Iman comparison, qualified scholarly review and age-level review remain pending.
+
 ## Unreleased — central pending-work tracker
 - Created repository-level `PENDING-WORK.md` to track unfinished work across courses.
 - Recorded A02's selected printed-edition upload/identification dependency and remaining collation, review and publication tasks.
