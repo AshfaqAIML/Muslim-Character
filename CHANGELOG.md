@@ -1,3 +1,11 @@
+## Unreleased — YE-01 Chapter 4 editorial rewrite
+- Added a full Urdu-first editorial rewrite of Chapter 4, **اللہ تعالیٰ ہمارے مالک اور پروردگار ہیں**, for the Young Explorers age band (7–10).
+- Reorganised the source themes of Allah's ownership and care, Rabb and Razzaq, provision, gratitude, tawakkul, food manners and sharing blessings.
+- Clarified the role of lawful means and people's work in provision, and that gratitude does not mean hiding unmet essential needs or avoiding help.
+- Checked the online Qur'anic locators and confirmed the food-manners report under Bukhari 5376 and Muslim 2022a; these are two references for the same narration.
+- Added a separate Chapter 4 answer key and updated the YE-01 draft index, completion status and central PENDING-WORK tracker. Chapter 5 is now next in the rewrite sequence.
+- Printed-source collation, Kanz-ul-Iman comparison, qualified scholarly review and age-level review remain pending.
+
 ## Unreleased — YE-01 Chapter 3 editorial rewrite
 - Added a full Urdu-first editorial rewrite of Chapter 3, **اللہ تعالیٰ ایک ہیں**, for the Young Explorers age band (7–10).
 - Preserved and reorganised the core themes of Tawhid, exclusive worship, Surah al-Ikhlas, the invitation of Ibrahim عليه السلام and the report narrated by Mu'adh ibn Jabal.
