@@ -49,7 +49,8 @@ YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب 
 - [Early Seerah and Historical-Report Locator Audit](./reviews/YE-03-HISTORICAL-REPORT-LOCATOR-AUDIT_v1.0.md)
 - [Source Collation Workflow Diagram](./assets/YE-03-SOURCE-COLLATION-WORKFLOW.svg)
 - [Whole-Book Structural and Editorial Audit](./reviews/YE-03-WHOLE-BOOK-EDITORIAL-AUDIT_v1.0.md)
-- [Urdu Line-Edit Log — initial pass, Chapters 1–2](./reviews/YE-03-URDU-LINE-EDIT-LOG_v1.0.md)
+- [Cross-Chapter Consistency Review — 12 chapters](./reviews/YE-03-CROSS-CHAPTER-CONSISTENCY-REVIEW_v1.0.md)
+- [Urdu Line-Edit Log — initial pass, Chapters 1–12](./reviews/YE-03-URDU-LINE-EDIT-LOG_v1.0.md)
 
 - [Visual assets and image credits](./assets/README.md)
 
