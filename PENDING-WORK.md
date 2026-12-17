@@ -62,7 +62,7 @@ This document records work that remains open. A task is not complete merely beca
 | ID | Pending task | Status | Completion evidence |
 |---|---|---|---|
 | A01-01 | Confirm and formally lock the twelve-chapter YE-01 sequence against the ten A01 parent-course learning themes. Keep the existing 12-chapter alignment plan as the working map until the curriculum decision is recorded; do not revive the earlier 17-chapter suggestion as an approved structure. | REVIEW REQUIRED | Recorded curriculum-owner decision and updated alignment plan, specification and status record. |
-| A01-02 | Complete full Urdu-first editorial rewrites for YE-01 Chapters 5–10. Chapters 3 and 4 now have first rewrites and separate answer keys; the recovered source transcriptions for Chapters 5–10 remain source material, not finished child-facing chapters. | IN PROGRESS | Chapters 3 and 4 drafts and answer keys are committed. Remaining evidence: six complete drafts for Chapters 5–10, each aligned to the working chapter outcomes, age 7–10 and the established style of Chapters 1–4. |
+| A01-02 | Complete full Urdu-first editorial rewrites for YE-01 Chapters 6–10. Chapters 3, 4 and 5 now have first rewrites and separate answer keys; the recovered source transcriptions for Chapters 6–10 remain source material, not finished child-facing chapters. | IN PROGRESS | Chapters 3, 4 and 5 drafts and answer keys are committed. Remaining evidence: five complete drafts for Chapters 6–10, each aligned to the working chapter outcomes, age 7–10 and the established style of Chapters 1–5. |
 | A01-03 | Copy-edit and review the existing rewritten drafts for Chapters 1–3 and new drafts for Chapters 11–12. | REVIEW REQUIRED | Consistent language, terminology, structure, references, activities and corrected answer keys. |
 | A01-04 | Restore the source DOCX's semantic structure in the archive: headings, subheadings, dialogue, lists, Arabic quotations, tables and page-boundary details. Chapters 1–2 received direct Word heading inspection; the remaining source chapters still need equivalent structural restoration. | OPEN | Source-structure restoration notes and checked Markdown transcriptions for the remaining chapters. |
 | A01-05 | Preserve and map out-of-scope recovered material from source Chapters 11 and 13–20 to the appropriate future courses. Reuse only relevant, non-repetitive Allah-related content in YE-01. | OPEN | Transfer register naming the destination course, retained excerpts and editorial rationale for each source chapter. |
@@ -94,7 +94,7 @@ This document records work that remains open. A task is not complete merely beca
 
 ## Current execution focus
 
-**A01 / YE-01 is the active curriculum workstream.** The first editorial rewrites and answer keys for Chapters 3 and 4 are committed. The next content-production priority is Chapter 5, followed by Chapters 6–10 in sequence. Review and source tasks remain tracked above and must not be silently treated as complete.
+**A01 / YE-01 is the active curriculum workstream.** The first editorial rewrites and answer keys for Chapters 3, 4 and 5 are committed. The next content-production priority is Chapter 6, followed by Chapters 7–10 in sequence. Review and source tasks remain tracked above and must not be silently treated as complete.
 
 A02 remains open. Its printed-source work can resume when the selected editions or exact edition details are supplied.
 
@@ -105,3 +105,4 @@ A02 remains open. Its printed-source work can resume when the selected editions 
 | 17 December 2026 | Initialized this central pending-work tracker. A02 printed-edition and review dependencies recorded; A01/YE-01 workstream opened as the current focus. |
 | 17 December 2026 | YE-01 Chapter 3 first editorial rewrite and answer key committed. Chapters 4–10 remain in the rewrite queue; source collation and qualified review remain open. |
 | 17 December 2026 | YE-01 Chapter 4 first editorial rewrite and answer key committed. Chapters 5–10 remain in the rewrite queue; source collation and qualified review remain open. |
+| 17 December 2026 | YE-01 Chapter 5 first editorial rewrite and answer key committed. Chapters 6–10 remain in the rewrite queue; source collation and qualified review remain open. |
