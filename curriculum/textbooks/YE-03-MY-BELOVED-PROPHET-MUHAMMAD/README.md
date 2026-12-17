@@ -21,6 +21,8 @@ YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب 
 - [باب اوّل کی جوابی کلید](./chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
 - [باب دوم](./chapters/CHAPTER-02-BIRTH-AND-CHILDHOOD.md)
 - [باب دوم کی جوابی کلید](./chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [باب دوم](./chapters/CHAPTER-02-BIRTH-AND-CHILDHOOD.md)
+- [باب دوم کی جوابی کلید](./chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
 
 ## تحریری اصول
 
