@@ -187,6 +187,33 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 
 **Still open:** A07 crosswalk reconciliation with the older catalogue; selected source editions; full Seerah and Hadith report register; printed Qur'an and Kanz-ul-Iman collation; qualified Seerah/Hadith review; child-level and safeguarding review; illustrations/asset review; final copy-edit and assessment.
 
+
+### YE-04 — Discovering Islam: My First Islamic Beliefs
+
+**Parent-course proposed mapping:** A02 · **Pathway:** Young Explorers · **Age:** 7–10 · **Placement:** Year One, Term Four · **Primary language:** Urdu.
+
+- [Open YE-04 course README](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/README.md)
+- [Open YE-04 chapter index](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/README.md)
+- [Open YE-04 completion status](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/YE-04-COMPLETION-STATUS_v1.0.md)
+- [Open YE-04 scope and source plan](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/reviews/YE-04-SCOPE-AND-SOURCE-PLAN_v1.0.md)
+
+| Chapter | Urdu title | Manuscript | Separate answer key | Content status |
+|---:|---|---|---|---|
+| 01 | اسلام کیا ہے اور ایمان کیا ہے؟ | [Chapter 1](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-01-WHAT-IS-ISLAM-AND-IMAN.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial draft |
+| 02 | کلمۂ شہادت: مسلمان ہونے کی گواہی | [Chapter 2](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-02-SHAHADAH-WITNESS-OF-ISLAM.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial draft |
+| 03 | اللہ تعالیٰ پر ایمان | Planned | Planned | Not started |
+| 04 | فرشتوں پر ایمان | Planned | Planned | Not started |
+| 05 | آسمانی کتابوں پر ایمان | Planned | Planned | Not started |
+| 06 | انبیاء اور رسولوں پر ایمان | Planned | Planned | Not started |
+| 07 | حضرت محمد ﷺ اللہ تعالیٰ کے آخری نبی ہیں | Planned | Planned | Not started |
+| 08 | آخرت اور قیامت پر ایمان | Planned | Planned | Not started |
+| 09 | جنت، جہنم اور اللہ تعالیٰ کا انصاف | Planned | Planned | Not started |
+| 10 | تقدیر پر ایمان اور ہماری کوشش | Planned | Planned | Not started |
+| 11 | اسلام کے پانچ ستون | Planned | Planned | Not started |
+| 12 | ایمان کے چھ بنیادی عقائد — دہرائی اور میرا تعلیمی منصوبہ | Planned | Planned | Not started |
+
+**YE-04 content count:** 2 / 12 manuscripts drafted; 2 / 12 separate answer keys present; 10 chapters remain planned. Two original, non-depictive SVG visuals are present. Seven online source locators are recorded across Chapters 1–2; no selected printed editions or reader integration are recorded yet.
+
 ---
 
 ## 4. Quality and publication status — tracked separately
