@@ -20,7 +20,9 @@
 | Chapter 2 answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md |
 | Chapter 3 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-03-YOUTH-HONESTY-AND-TRUST.md |
 | Chapter 3 answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md |
-| Chapters 4–12 and separate answer keys | NOT STARTED | To be drafted one chapter at a time |
+| Chapter 4 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-04-KHADIJAH-MARRIAGE-AND-SUPPORT.md |
+| Chapter 4 answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md |
+| Chapters 5–12 and separate answer keys | NOT STARTED | To be drafted one chapter at a time |
 | Qur'an printed-source collation | BLOCKED | Selected Mushaf edition not locked |
 | Kanz-ul-Iman translation collation | BLOCKED | Selected edition not identified |
 | Hadith and historical report register | OPEN | Individual narration register not yet populated |
@@ -30,15 +32,15 @@
 | Whole-book Urdu copy-edit | NOT STARTED | Requires complete manuscript |
 | Final assessment and publication package | NOT STARTED | After chapter and review gates |
 
-**Content count:** 3 / 12 chapter manuscripts drafted; 3 / 12 separate answer keys present; 9 chapters not yet drafted.
+**Content count:** 4 / 12 chapter manuscripts drafted; 4 / 12 separate answer keys present; 8 chapters not yet drafted.
 
 ## Important qualification
 
-The initial outline is not formal curriculum-board approval. Chapters 1–3 are editorial drafts, not source-verified final lessons. A reference locator alone does not establish the authenticity of a historical report or the accuracy of a quotation.
+The initial outline is not formal curriculum-board approval. Chapters 1–4 are editorial drafts, not source-verified final lessons. A reference locator alone does not establish the authenticity of a historical report or the accuracy of a quotation.
 
 ## Next production sequence
 
 1. Resolve or formally record the A05/A07 parent-course crosswalk.
-2. Draft Chapter 4 — حضرت خدیجہ رضی اللہ عنہا کے ساتھ زندگی — with its separate answer key.
-3. Draft Chapters 5–12 sequentially, each with its own answer key and source notes.
+2. Draft Chapter 5 — غارِ حرا اور پہلی وحی — with its separate answer key.
+3. Draft Chapters 6–12 sequentially, each with its own answer key and source notes.
 4. Complete whole-book copy-edit, printed-source collation, educational and safeguarding review, and qualified scholarly review before publication.
