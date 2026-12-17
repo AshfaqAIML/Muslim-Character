@@ -407,7 +407,7 @@ The count below is the number of direct Markdown links in each chapter's own "On
 - **قرآن، سورۃ الإسراء 17:81:** حق کے آنے اور باطل کے مٹنے کا قرآنی بیان۔ صحیح البخاری 4287 میں رسول اللہ ﷺ کے اس آیت کو پڑھنے کا ذکر بھی ہے۔
 - **قرآن، سورۃ النصر 110:1–3:** اللہ تعالیٰ کی مدد، فتح، لوگوں کے گروہ در گروہ دین میں داخل ہونے اور حمد و استغفار کا بیان۔ کسی مخصوص تاریخی تاریخ کو اس سورت کے نزول کا قطعی وقت قرار نہیں دیا گیا۔
 - **صحیح مسلم 1218a، کتاب الحج:** حضرت جابر بن عبد اللہ رضی اللہ عنہ کی طویل روایت میں رسول اللہ ﷺ کے حج، دسویں سال میں حج کا اعلان، عرفات میں قیام، خطبہ اور حج کے اعمال کی تفصیل ہے۔
-- **صحیح البخاری 1739، کتاب الحج، حدیث 217:** حضرت ابن عباس رضی اللہ عنہما کی روایت میں یوم النحر (قربانی کے دن) لوگوں سے خطاب اور جان، مال اور عزت کی حرمت کا بیان ہے۔ یہ عرفات کے خطبے کی عین اسی مجلس/مقام کی روایت نہیں؛ عرفات کے خطبے کا بنیادی locator صحیح مسلم 1218a ہے۔
+- **صحیح البخاری 1739، کتاب الحج:** حضرت ابن عباس رضی اللہ عنہما کی روایت میں یوم النحر (قربانی کے دن) لوگوں سے خطاب اور جان، مال اور عزت کی حرمت کا بیان ہے۔ یہ عرفات کے خطبے کی عین اسی مجلس/مقام کی روایت نہیں؛ عرفات کے خطبے کا بنیادی locator صحیح مسلم 1218a ہے۔
 - **صحیح مسلم 1218a:** عرفات کے خطبے میں جان و مال کی حرمت، زمانۂ جاہلیت کے بعض غلط طریقوں کے خاتمے، سودی لین دین اور خواتین کے حقوق کے بارے میں نصیحت ہے۔ بچوں کے متن میں فقہی جزئیات یا روایت کے ایسے حصے شامل نہیں کیے گئے جنہیں عمر کے مطابق سمجھانے کے لیے مزید علمی تشریح درکار ہو۔
 - **قرآن، سورۃ المائدۃ 5:3؛ صحیح البخاری 45، کتاب الإيمان:** حضرت عمر رضی اللہ عنہ کی روایت کے مطابق یہ آیت جمعہ کے دن عرفات میں نازل ہوئی۔ آیت کے تمام فقہی سیاق کو اس مختصر Seerah باب میں شامل نہیں کیا گیا۔
 - **صحیح البخاری 1387، کتاب الجنائز:** حضرت عائشہ رضی اللہ عنہا کی روایت کے مطابق رسول اللہ ﷺ کا وصال پیر کے دن ہوا۔
@@ -438,6 +438,10 @@ The count below is the number of direct Markdown links in each chapter's own "On
 A first online content-match pass checked **33 distinct Hadith locators** across the chapter manuscripts. The detailed claim-to-locator map, scope cautions and corrections are recorded in [YE-03 Online Hadith Locator Audit — first pass](./YE-03-ONLINE-HADITH-LOCATOR-AUDIT_v1.0.md).
 
 The pass found no locator in this batch pointing to an unrelated narration. Important context controls were recorded for Bukhari 3905, 3893, 1739, Muslim 377, Muslim 2328a and the Chapter 11 generosity reference. This is an online locator check only; all items remain NOT COLLATED against the chosen physical editions, and scholarly review remains open.
+
+## Qur'anic locator audit
+
+A first online verse-location and claim-fit pass covers **24 unique Qur'anic locator groups** used across the twelve chapters. See [YE-03 Qur'anic Locator and Claim-Fit Audit](./YE-03-QURAN-LOCATOR-AUDIT_v1.0.md). It distinguishes direct verse statements from general principles and historical claims that require Hadith/Seerah support. The audit is online locator work only; Arabic text and Kanz-ul-Iman wording remain NOT COLLATED against the selected physical Mushaf/translation.
 
 ## Cross-book verification gates
 
