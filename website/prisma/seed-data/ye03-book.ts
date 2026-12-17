@@ -2375,7 +2375,7 @@ export const ye03Book: SeedBook = {
       "order": 5,
       "slug": "cave-hira-first-revelation",
       "title": "باب پنجم — غارِ حرا اور پہلی وحی",
-      "summary": "آغازِ وحی، حضرت جبرئیل علیہ السلام اور قرآن مجید کی پہلی نازل ہونے والی آیات",
+      "summary": "آغازِ وحی، حضرت جبرئیل علیہ السلام اور پہلی وحی کی ابتدائی آیات",
       "readingMinutes": 10,
       "status": "DRAFT",
       "blocks": [
@@ -8171,7 +8171,7 @@ export const ye03Book: SeedBook = {
             "items": [
               {
                 "term": "شمائل",
-                "meaning": "عادات، اخلاق اور نمایاں اوصاف"
+                "meaning": "عادات، اخلاق اور نمایاں خوبیاں"
               },
               {
                 "term": "رحمت",
