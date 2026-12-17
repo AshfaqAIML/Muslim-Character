@@ -42,7 +42,7 @@ The count below is the number of direct Markdown links in each chapter's own "On
 | 11 | Qur'an 68:4, 21:107 and 33:21; Sahih Muslim 746a and 2328a; Sahih al-Bukhari 5997, 676, 6038, 3554, 1130, 3445 and 6018; Jami' al-Tirmidhi 1942 | 13 | Check full Hadith context and edition numbering; keep Muslim 2328a's stated exception intact. |
 | 12 | Sahih al-Bukhari 4287–4288, 1739, 45, 1387 and 4449; Sahih Muslim 1218a; Qur'an 17:81, 110:1–3, 5:3 and 33:21 | 10 | Check the Farewell Hajj excerpts in full context; do not attribute popular wording to Bukhari 4287–4288. |
 
-**Total direct online links in chapter-level locator lists:** 77 (Chapters 1–2: 11; Chapters 3–12: 66). Direct online locators are now present in all twelve chapters. Several source notes still refer to volume/page details that must be matched to the selected physical editions.
+**Total direct online links in chapter-level locator lists:** 78 (Chapters 1–2: 11; Chapters 3–12: 67). Direct online locators are now present in all twelve chapters. Several source notes still refer to volume/page details that must be matched to the selected physical editions.
 
 ## Minimum fields required before a source can be marked verified
 
