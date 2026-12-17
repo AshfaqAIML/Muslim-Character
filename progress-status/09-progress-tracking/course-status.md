@@ -255,10 +255,10 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 ## 7. Current production focus and next actions
 
-**Active workstream focus:** YE-03 — *My Beloved Prophet Muhammad ﷺ*, full-book review, source collation and digital-reader synchronization after completion of the twelve-chapter first-draft set. Its working parent-course mapping is A07, following the Master Curriculum Catalogue v1.0.
+**Active workstream focus:** YE-03 — *My Beloved Prophet Muhammad ﷺ*, full-book source collation, Urdu copy-edit and qualified scholarly/educational review. All twelve chapters and answer keys are drafted; the 12-chapter reader seed and image-rendering checks passed CI. Its working parent-course mapping is A07, following the Master Curriculum Catalogue v1.0. Production hosting/database deployment remains to be confirmed.
 
-1. Re-run the YE-03 reader sync for Chapters 7–12 and verify all twelve chapters appear as labelled editorial drafts.
-2. Complete YE-03's source register, printed Qur'an and Hadith collation, qualified scholarly review, Urdu copy-edit, child-suitability and safeguarding review, and final assessment.
+1. Complete YE-03's source register, printed Qur'an and Hadith collation, qualified scholarly review, Urdu copy-edit, child-suitability and safeguarding review, and final assessment.
+2. Verify that the CI-verified YE-03 reader seed has been deployed to the production hosting environment; the CI workflow used a temporary PostgreSQL database.
 3. Keep YE-01's full proofread, alignment, source and educational-review tasks visible; do not count recovered source fragments as extra final-edition chapters.
 4. Keep A02's printed-edition collation and qualified Hanafi-Maturidi review open until documentary evidence is recorded.
 5. Do not begin marking any book “published” until the required scholarly, educational, safeguarding, assessment and production gates have been passed.
