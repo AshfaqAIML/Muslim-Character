@@ -86,8 +86,9 @@ These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-I
 4. **Qur'an 17:55** — states that Allah gave Dawud the Zabur. Online locator: [Qur'an 17:55](https://quran.com/17/55).
 5. **Qur'an 5:46** — states that Allah gave Isa ibn Maryam the Injil, in which was guidance and light. Online locator: [Qur'an 5:46](https://quran.com/5/46).
 6. **Qur'an 5:48** — describes the Qur'an as confirming earlier Scripture and as a criterion/guardian over it. Online locator: [Qur'an 5:48](https://quran.com/5/48).
-7. **Qur'an 87:18–19** — refers to the earlier suhuf and names the suhuf of Ibrahim and Musa. Online locator: [Qur'an 87:18–19](https://quran.com/87/18-19).
-8. **Sahih Muslim 8a (Hadith of Jibril)** — includes belief in Allah's Books in the definition of Iman. Online locator: [Sahih Muslim 8a](https://sunnah.com/muslim:8a).
+7. **Qur'an 33:40** — identifies Muhammad ﷺ as Khatam al-Nabiyyin. In the chapter's introductory framing, the Qur'an was revealed to the final Prophet and is the final revealed Book. Online locator: [Qur'an 33:40](https://quran.com/33/40).
+8. **Qur'an 87:18–19** — refers to the earlier suhuf and names the suhuf of Ibrahim and Musa. Online locator: [Qur'an 87:18–19](https://quran.com/87/18-19).
+9. **Sahih Muslim 8a (Hadith of Jibril)** — includes belief in Allah's Books in the definition of Iman. Online locator: [Sahih Muslim 8a](https://sunnah.com/muslim:8a).
 
 **Editorial decision:** The lesson names Tawrat, Zabur, Injil and the Qur'an using the relevant Qur'anic locators, and mentions the suhuf of Ibrahim and Musa from Qur'an 87:18–19. It explains that Muslims believe in the original revelations from Allah and follow the Qur'an as the final revelation and criterion. It does not make unsupported claims that any present-day edition of another religion's scriptures is identical to the original revelation, and it does not attempt a comparative textual history. The Urdu explanations are labelled as child-friendly explanatory meanings, not Kanz-ul-Iman quotations. The finality link to the Prophet ﷺ is to be developed in Chapter 7. Printed-source collation and qualified scholarly review remain open.
 
