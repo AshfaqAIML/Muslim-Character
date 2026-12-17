@@ -1,0 +1,46 @@
+# YE-04 — Discovering Islam: My First Islamic Beliefs
+
+**Urdu working title:** اسلام کی پہچان: میرے پہلے اسلامی عقائد  
+**Pathway:** Young Explorers · Ages 7–10  
+**Placement:** Year One · Term Four  
+**Pathway focus:** Basic Islamic beliefs  
+**Proposed parent-course alignment:** A02 — The Foundations of Iman (child-level pathway edition)  
+**Primary language:** Urdu
+
+## موجودہ حیثیت
+
+YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے اور باب اوّل کا پہلا اداریاتی مسودہ، الگ جوابی کلید اور اصل SVG تعلیمی خاکہ شامل ہیں۔
+
+یہ ابتدائی مسودہ ہے؛ کتاب کو مطبوعہ مصادر سے مکمل طور پر collate، علماء سے منظور یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
+
+## Course purpose
+
+اس کتاب کے ذریعے 7–10 سال کے بچے اسلام اور ایمان کے بنیادی تصورات کو آسان اردو میں سمجھیں گے۔ اس میں اسلام کے پانچ ستون، ایمان کے چھ بنیادی عقائد اور احسان کا ابتدائی تعارف شامل ہے۔
+
+یہ YE-01 کی جگہ نہیں لیتی، جو اللہ تعالیٰ کی معرفت، تخلیق اور شکر کے موضوعات کا تعارف ہے۔ یہ YE-02 اور YE-03 کی جگہ نہیں لیتی، جو انبیاء کے قصوں اور سیرتِ رسول ﷺ پر ہیں۔ ان کتابوں کے موضوعات کو جہاں ضروری ہو وہاں مختصر یاد دہانی یا حوالہ کے طور پر استعمال کیا جائے گا، نہ کہ دوبارہ تفصیل سے پڑھایا جائے گا۔
+
+## Course files
+
+- [Book specification and proposed contents](./BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md)
+- [Completion status](./YE-04-COMPLETION-STATUS_v1.0.md)
+- [Scope and source plan](./reviews/YE-04-SCOPE-AND-SOURCE-PLAN_v1.0.md)
+- [Chapter index](./chapters/README.md)
+- [Chapter 1 — اسلام کیا ہے اور ایمان کیا ہے؟](./chapters/CHAPTER-01-WHAT-IS-ISLAM-AND-IMAN.md)
+- [Chapter 1 answer key](./chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Chapter 1 visual — Islam and Iman overview](./assets/YE04-CH01-ISLAM-AND-IMAN.svg)
+
+## Editorial rules
+
+- Use simple, natural Urdu for ages 7–10; explain necessary Arabic terms.
+- Distinguish Qur'anic text, Hadith, scholarly explanation and child-friendly editorial paraphrase.
+- Do not present a child-friendly meaning as a quotation from Kanz-ul-Iman.
+- Keep Hadith references and wording tied to the actual report; do not invent dialogue, dates, grades or scholarly consensus.
+- Avoid advanced theological disputes and frightening descriptions. Teach hope, love, responsibility and good conduct with balance.
+- Do not depict the Prophet ﷺ, any other Prophet, angels or sacred unseen beings. Use symbols, text diagrams and non-depictive visuals.
+- Every chapter must have its own separate teacher-facing answer key.
+- Add a source note and online locators to every chapter, then collate against selected printed editions and obtain qualified review before approval.
+- Do not mark the book publication-ready until source, scholarly, Urdu, child-suitability, safeguarding and assessment gates are complete.
+
+## Next production sequence
+
+Continue Chapter 2 — کلمۂ شہادت: مسلمان ہونے کی گواہی — with a complete Urdu manuscript and separate answer key. Update the chapter index and completion status after each chapter is committed.
