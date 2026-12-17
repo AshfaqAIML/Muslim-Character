@@ -1,4 +1,4 @@
-## Unreleased — A02 Chapter 10: Jannah and Jahannam
+## Unreleased — A02 Chapter 11: Qadar and Human Responsibility\n- Added the Urdu-first Chapter 11 manuscript with learning outcomes, a foundational explanation of Qadar, human choice and accountability, effort, dua, lawful means, tawakkul, reflection activities, glossary and chapter-end references.\n- Added the Chapter 11 answer key.\n- Identified online source locators for Qur'anic passages and three Hadith reports; printed Mushaf/translation comparison and qualified Hanafi-Maturidi scholarly review remain pending.\n- Updated the A02 course README and completion status. Chapter 11 is an editorial draft, not an approved or publication-ready religious text.\n\n## Unreleased — A02 Chapter 10: Jannah and Jahannam
 - Added the Urdu-first Chapter 10 manuscript with learning outcomes, age-aware explanations, reflection, practical applications, exercises, glossary and chapter-end references.
 - Added the Chapter 10 answer key.
 - Recorded online source locators for selected Qur'anic passages and three Hadith references; printed Mushaf/translation comparison and qualified scholarly review remain pending.
