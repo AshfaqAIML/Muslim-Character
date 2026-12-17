@@ -79,6 +79,22 @@ export const ye03Book: SeedBook = {
         {
           "type": "heading",
           "data": {
+            "text": "بصری حوالہ — جزیرہ نمائے عرب اور مکہ مکرمہ",
+            "level": 2
+          }
+        },
+        {
+          "type": "image",
+          "data": {
+            "url": "https://raw.githubusercontent.com/AshfaqAIML/Muslim-Character/main/progress-status/02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/assets/CHAPTER-01-ARABIAN-PENINSULA-AND-MAKKAH.svg",
+            "alt": "جزیرہ نمائے عرب، مکہ اور مدینہ کا سادہ جغرافیائی خاکہ",
+            "caption": "غیر پیمائشی تعلیمی خاکہ؛ یہ سرحدی یا قطعی جغرافیائی نقشہ نہیں۔",
+            "align": "center"
+          }
+        },
+        {
+          "type": "heading",
+          "data": {
             "text": "ایک نئی علمی مسافت",
             "level": 2
           }
@@ -513,6 +529,22 @@ export const ye03Book: SeedBook = {
               "سورۃ الضحیٰ کی آیت 6 کا آسان مفہوم جان سکیں گے۔",
               "یتیم بچوں کے ساتھ نرمی، عزت اور بھلائی سے پیش آنے کی اہمیت سمجھ سکیں گے۔"
             ]
+          }
+        },
+        {
+          "type": "heading",
+          "data": {
+            "text": "بصری حوالہ — بچپن میں دیکھ بھال اور کفالت",
+            "level": 2
+          }
+        },
+        {
+          "type": "image",
+          "data": {
+            "url": "https://raw.githubusercontent.com/AshfaqAIML/Muslim-Character/main/progress-status/02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/assets/CHAPTER-02-CHILDHOOD-CARE-TIMELINE.svg",
+            "alt": "ولادت، رضاعت، والدہ، دادا اور چچا کی کفالت کی زمانی ترتیب",
+            "caption": "سادہ زمانی خاکہ؛ تاریخ اور عمر سے متعلق تفصیل باب کے ماخذی نوٹ میں درج ہے۔ کسی شخصیت کی تصویر شامل نہیں۔",
+            "align": "center"
           }
         },
         {
@@ -1103,6 +1135,22 @@ export const ye03Book: SeedBook = {
               "خرید و فروخت اور روزمرہ معاملات میں سچ بولنے اور بات صاف رکھنے کی اہمیت سمجھ سکیں گے۔",
               "اپنی زندگی میں وعدہ پورا کرنے، امانت واپس کرنے اور غلطی ماننے کی مشق کر سکیں گے۔"
             ]
+          }
+        },
+        {
+          "type": "heading",
+          "data": {
+            "text": "بصری حوالہ — سچائی، امانت اور انصاف",
+            "level": 2
+          }
+        },
+        {
+          "type": "image",
+          "data": {
+            "url": "https://raw.githubusercontent.com/AshfaqAIML/Muslim-Character/main/progress-status/02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/assets/CHAPTER-03-HONESTY-TRUST-AND-FAIR-DEALING.svg",
+            "alt": "سچائی، امانت اور منصفانہ لین دین کی علامتی تصویر",
+            "caption": "اخلاقی اصولوں کا علامتی خاکہ؛ کسی تاریخی واقعے کی منظرکشی نہیں۔",
+            "align": "center"
           }
         },
         {
@@ -1769,6 +1817,22 @@ export const ye03Book: SeedBook = {
         {
           "type": "heading",
           "data": {
+            "text": "بصری حوالہ — تعاون اور حوصلہ افزائی",
+            "level": 2
+          }
+        },
+        {
+          "type": "image",
+          "data": {
+            "url": "https://raw.githubusercontent.com/AshfaqAIML/Muslim-Character/main/progress-status/02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/assets/CHAPTER-04-KHADIJAH-SUPPORT-AND-COOPERATION.svg",
+            "alt": "اعتماد، مدد اور حوصلہ افزائی کے موضوعات",
+            "caption": "علامتی تعلیمی خاکہ؛ اس میں حضرت خدیجہ رضی اللہ عنہا یا کسی دوسری شخصیت کی تصویر شامل نہیں۔",
+            "align": "center"
+          }
+        },
+        {
+          "type": "heading",
+          "data": {
             "text": "حضرت خدیجہ رضی اللہ عنہا کا تعارف",
             "level": 2
           }
@@ -2332,6 +2396,22 @@ export const ye03Book: SeedBook = {
               "سورۃ العلق کی پہلی پانچ آیات پڑھیں گے اور ان کا آسان مفہوم سمجھیں گے۔",
               "علم، پڑھنے، قلم اور اللہ تعالیٰ کی عطا کردہ رہنمائی کی اہمیت جان سکیں گے۔"
             ]
+          }
+        },
+        {
+          "type": "heading",
+          "data": {
+            "text": "بصری حوالہ — غارِ حرا اور پہلی وحی",
+            "level": 2
+          }
+        },
+        {
+          "type": "image",
+          "data": {
+            "url": "https://raw.githubusercontent.com/AshfaqAIML/Muslim-Character/main/progress-status/02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/assets/CHAPTER-05-CAVE-HIRA-FIRST-REVELATION.svg",
+            "alt": "جبلِ نور اور غارِ حرا کا علامتی تعلیمی خاکہ",
+            "caption": "یہ علامتی جغرافیائی خاکہ ہے؛ رسول اللہ ﷺ، حضرت جبریل علیہ السلام یا کسی انسان کی تصویر یا منظرکشی نہیں۔",
+            "align": "center"
           }
         },
         {
@@ -2989,6 +3069,22 @@ export const ye03Book: SeedBook = {
               "قرآن مجید کی آیات سے دعوت دینے میں حکمت، اچھی نصیحت اور نرمی کی اہمیت سمجھیں گے۔",
               "روزمرہ زندگی میں اپنی اچھی بات دوسروں تک ادب اور محبت سے پہنچانے کی مشق کریں گے۔"
             ]
+          }
+        },
+        {
+          "type": "heading",
+          "data": {
+            "text": "بصری حوالہ — دعوتِ اسلام کے ابتدائی مراحل",
+            "level": 2
+          }
+        },
+        {
+          "type": "image",
+          "data": {
+            "url": "https://raw.githubusercontent.com/AshfaqAIML/Muslim-Character/main/progress-status/02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/assets/CHAPTER-06-BEGINNING-OF-ISLAMIC-CALL.svg",
+            "alt": "وحی، قریبی رشتہ داروں، کھلی دعوت اور صبر و حکمت کے مراحل",
+            "caption": "تعلیمی خاکہ؛ واقعات کی مکمل زمانی یا تاریخی ترتیب کا پیمائشی نقشہ نہیں۔",
+            "align": "center"
           }
         },
         {
@@ -3749,6 +3845,22 @@ export const ye03Book: SeedBook = {
               "حضرت جعفر بن ابی طالب رضی اللہ عنہ کے کردار کا بنیادی تعارف حاصل کریں گے۔",
               "صبر، توکل، انصاف اور ضرورت کے وقت محفوظ جگہ اختیار کرنے کی اہمیت سمجھیں گے۔"
             ]
+          }
+        },
+        {
+          "type": "heading",
+          "data": {
+            "text": "بصری حوالہ — مکہ سے حبشہ کی طرف ہجرت",
+            "level": 2
+          }
+        },
+        {
+          "type": "image",
+          "data": {
+            "url": "https://raw.githubusercontent.com/AshfaqAIML/Muslim-Character/main/progress-status/02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/assets/CHAPTER-07-MIGRATION-TO-ABYSSINIA-SCHEMATIC.svg",
+            "alt": "مکہ اور حبشہ کے درمیان بحیرۂ احمر پار کرنے کا غیر پیمائشی خاکہ",
+            "caption": "یہ سمتوں کا علامتی خاکہ ہے؛ ابتدائی مسلمانوں کے ہر قافلے کے درست راستے یا مقام کی قطعی reconstruction نہیں۔",
+            "align": "center"
           }
         },
         {
