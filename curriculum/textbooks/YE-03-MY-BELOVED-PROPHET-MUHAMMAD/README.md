@@ -8,7 +8,7 @@
 
 ## موجودہ حیثیت
 
-YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب کا working outline، ماخذی/نصابی جائزہ، باب اوّل تا ششم کے اداریاتی مسودے اور چھ کی الگ جوابی کلیدیں تیار کی گئی ہیں۔
+YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب کا working outline، ماخذی/نصابی جائزہ، باب اوّل تا ہفتم کے اداریاتی مسودے اور سات کی الگ جوابی کلیدیں تیار کی گئی ہیں۔
 
 یہ ابتدائی مسودات ہیں۔ کتاب کو مکمل، مطبوعہ مصادر سے تصدیق شدہ، علماء سے منظور شدہ یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -29,6 +29,8 @@ YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب 
 - [باب پنجم کی جوابی کلید](./chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
 - [باب ششم](./chapters/CHAPTER-06-BEGINNING-OF-ISLAMIC-CALL.md)
 - [باب ششم کی جوابی کلید](./chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [باب ہفتم](./chapters/CHAPTER-07-TRIALS-IN-MAKKAH-AND-MIGRATION-TO-ABYSSINIA.md)
+- [باب ہفتم کی جوابی کلید](./chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
 
 ## تحریری اصول
 
