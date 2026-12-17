@@ -29,8 +29,8 @@ The count below is the number of direct Markdown links in each chapter's own "On
 
 | Chapter | Source families named in draft notes | Direct online links | Immediate gap / review focus |
 |---:|---|---:|---|
-| 01 | Qur'an 3:96; Qur'an 2:125–129; general Seerah background | 0 | No separate online locator list; specify the earliest Seerah source for the historical background. |
-| 02 | Qur'an 93:6; Sahih Muslim 1162b; Ibn Hisham, vol. 1 page references | 0 | No separate online locator list; page numbers and edition need confirmation. |
+| 01 | Qur'an 3:96; Qur'an 2:125–129; Ibn Hisham vol. 1 pp. 1–4 and 123–130; Cambridge Companion to Muhammad ch. 1 | 5 | Printed Qur'an/translation collation; historical report assessment; exact Cambridge print page check. |
+| 02 | Qur'an 93:6; Sahih Muslim 1162e; Ibn Hisham vol. 1 pp. 158–180 | 6 | Hadith sub-number corrected from 1162b to direct standalone locator 1162e; printed numbering and Ibn Hisham pages still require selected-edition collation. |
 | 03 | Sahih al-Bukhari 2262, 3 and 2079; Qur'an 9:119 | 4 | Compare each Hadith's context and selected printed numbering. |
 | 04 | Ibn Hisham; Sahih al-Bukhari 3 and 3818; Qur'an 30:21 | 4 | Reconcile Seerah page references and the specific printed edition. |
 | 05 | Sahih al-Bukhari 3; Qur'an 96:1–5 and 2:97; supporting tafsir locator | 5 | Separate the first revealed verses from later tafsir and chronology claims. |
@@ -42,7 +42,7 @@ The count below is the number of direct Markdown links in each chapter's own "On
 | 11 | Qur'an 68:4, 21:107 and 33:21; Sahih Muslim 746a and 2328a; Sahih al-Bukhari 5997, 676, 6038, 6, 3554, 1130, 3445 and 6018; Jami' al-Tirmidhi 1942 | 13 | Check full Hadith context and edition numbering; keep Muslim 2328a's stated exception intact. |
 | 12 | Sahih al-Bukhari 4287–4288, 1739, 45, 1387 and 4449; Sahih Muslim 1218a; Qur'an 17:81, 110:1–3, 5:3 and 33:21 | 10 | Check the Farewell Hajj excerpts in full context; do not attribute popular wording to Bukhari 4287–4288. |
 
-**Total direct online links in chapter-level locator lists:** 66. Chapters 1–2 still need link-level bibliographic references. Several source notes also refer to print-only volume/page details that must be matched to the selected physical editions.
+**Total direct online links in chapter-level locator lists:** 77 (Chapters 1–2: 11; Chapters 3–12: 66). Direct online locators are now present in all twelve chapters. Several source notes still refer to volume/page details that must be matched to the selected physical editions.
 
 ## Minimum fields required before a source can be marked verified
 
@@ -59,42 +59,55 @@ The count below is the number of direct Markdown links in each chapter's own "On
 
 ## باب 01 — عرب کا تعارف اور مکہ مکرمہ
 
-**Chapter file:** `CHAPTER-01-ARAB-AND-MAKKAH.md`  
-**Extracted locator links:** 0  
-**Initial status:** Draft locators only — printed-source verification pending.
+**Chapter file:** `chapters/CHAPTER-01-ARAB-AND-MAKKAH.md`  
+**Direct online locator links:** 5  
+**Initial status:** Source locators added; printed-source collation and qualified review pending.
 
-## ماخذی نوٹ اور تدوینی احتیاط
+### Source notes
 
-- قرآنی حوالے: آل عمران 3:96؛ البقرہ 2:125–129۔
-- تاریخی پس منظر: سیرت کے ابتدائی مصادر سے مزید مقابلہ درکار ہے۔
-- قرآنی عربی متن اس ابتدائی مسودے میں نقل نہیں کیا گیا؛ اسے منتخب مطبوعہ مصحف سے جانچنے کے بعد شامل کیا جا سکتا ہے۔
-- یہاں دیا گیا قرآنی مفہوم بچوں کے لیے اداریاتی خلاصہ ہے، اسے کنز الایمان کا لفظی ترجمہ نہ سمجھا جائے۔
-- یہ باب ابتدائی اداریاتی مسودہ ہے، حتمی، مطبوعہ ماخذ سے مکمل تصدیق شدہ یا علمی طور پر منظور شدہ نہیں۔
+- **قرآن، سورۃ آل عمران 3:96:** بکہ میں واقع پہلے گھر، اس کی برکت اور ہدایت کا قرآنی بیان۔ اس آیت کو خانہ کعبہ کی اہمیت کے لیے استعمال کیا گیا ہے۔
+- **قرآن، سورۃ البقرۃ 2:125–129:** بیت اللہ کے لوگوں کے لیے مرکز اور امن ہونے، حضرت ابراہیم و حضرت اسماعیل علیہما السلام کے گھر کو پاک رکھنے اور بنیادیں بلند کرنے کا بیان۔ یہ آیات تاریخی سیرتی جزئیات کی بجائے قرآنی بنیاد فراہم کرتی ہیں۔
+- **سیرۃ ابن ہشام، ت السقّا edition، جلد اوّل، صفحات 1–4:** رسول اللہ ﷺ کے نسب کا ابتدائی بیان، جس میں حضرت عبدالمطلب اور حضرت ہاشم کا ذکر آتا ہے۔ ابن ہشام کی نسبی روایت کو خاص طور پر اس مقام سے آگے نہیں بڑھایا جائے جہاں نسب کے متعلق خود متن میں اختلاف یا توقف موجود ہے۔
+- **سیرۃ ابن ہشام، ت السقّا edition، جلد اوّل، صفحات 123–130:** قصی بن کلاب کے مکہ کے معاملات اور قریش کے اجتماع/انتظام سے متعلق تاریخی بیان۔ یہ ایک قدیم سیرتی روایت ہے؛ اس کی انفرادی تاریخی تفصیلات کو خودکار طور پر صحیح حدیث کا درجہ نہیں دیا گیا۔
+- **Walid A. Saleh, “The Arabian context of Muhammad’s life,” in *The Cambridge Companion to Muhammad*, pp. 21–38 (2010):** مکہ اور جزیرہ نمائے عرب کے جغرافیائی/تاریخی پس منظر کے لیے جدید علمی ثانوی مطالعہ۔ سرچ result میں chapter summary دستیاب تھی؛ مکمل متن اور مخصوص page citation کو پھر بھی کتابی نسخے سے دیکھنا ہوگا۔
+- باب میں جزیرہ نمائے عرب کے عمومی جغرافیے کا تعارف اس علمی مطالعے سے support ہوتا ہے؛ کسی مخصوص جغرافیائی حد یا رقبے کا دعویٰ شامل نہیں کیا گیا۔
 
-اس مسودے میں الگ آن لائن locator فہرست موجود نہیں۔ تمام source names/page references کو پہلے مطبوعہ ایڈیشن سے match کرنا ہوگا۔
+### Online initial locators
 
+- [Qur'an 3:96 — The first House established for humanity](https://quran.com/ali-imran/96)
+- [Qur'an 2:125–129 — The House, Ibrahim and Ismail عليهم السلام](https://quran.com/al-baqarah/125-129)
+- [Ibn Hisham, al-Saqqa edition — The Prophet's lineage, vol. 1, pp. 1–4](https://hadits.net/ar/sirah/books/ibn-hisham/24)
+- [Ibn Hisham, al-Saqqa edition — Qusay and the Quraysh in Makkah, vol. 1, pp. 123–130](https://hadits.net/ar/sirah/books/ibn-hisham/146)
+- [Cambridge Companion to Muhammad — The Arabian context of Muhammad’s life](https://www.cambridge.org/core/books/abs/cambridge-companion-to-muhammad/arabian-context-of-muhammads-life/35174752A6D505E9185F57D171D0B8F7)
 
----
+**Caution:** The Ibn Hisham page links point to the online “al-Saqqa” edition index associated with Maktabah Shamela. They are locators, not confirmation that this is the project’s selected physical edition. No chain-level authentication of every historical statement is implied.
 
 ## باب 02 — ولادتِ مبارک اور بچپن
 
-**Chapter file:** `CHAPTER-02-BIRTH-AND-CHILDHOOD.md`  
-**Extracted locator links:** 0  
-**Initial status:** Draft locators only — printed-source verification pending.
+**Chapter file:** `chapters/CHAPTER-02-BIRTH-AND-CHILDHOOD.md`  
+**Direct online locator links:** 6  
+**Initial status:** Direct links added and one Hadith sub-number corrected; printed-source collation and qualified review pending.
 
-## ماخذی نوٹ اور تدوینی احتیاط
+### Source notes
 
-- قرآن مجید: سورۃ الضحیٰ 93:6۔ عربی عبارت کا آن لائن متن دیکھا گیا؛ منتخب مطبوعہ مصحف سے آخری حرف بہ حرف مقابلہ ابھی باقی ہے۔
-- حدیث: صحیح مسلم، کتاب الصیام، حدیث 1162b؛ پیر کے دن ولادت ہونے کا بیان۔ آن لائن حوالہ صرف ابتدائی locator ہے؛ منتخب مطبوعہ ایڈیشن سے نمبر اور متن کا مقابلہ باقی ہے۔
-- تاریخی واقعات: سیرۃ ابن ہشام، جلد اوّل، خصوصاً صفحات 158، 160–169 اور 179 کے آن لائن صفحہ جاتی اشاریے۔ صفحہ نمبر مختلف مطبوعہ ایڈیشنز میں بدل سکتے ہیں؛ اصل منتخب نسخے سے تصدیق ضروری ہے۔
-- ولادت کی خاص تاریخ کے اختلاف کے سبب کسی ایک تاریخ کو قطعی نہیں لکھا گیا۔ انگریزی عیسوی سال بھی غیر ضروری طور پر متعین نہیں کیا گیا۔
-- مشہور عوامی قصوں یا غیر ثابت مکالموں کو اس باب میں شامل نہیں کیا گیا۔
-- یہ باب ابتدائی اداریاتی مسودہ ہے، مکمل تاریخی و حدیثی تحقیق یا علماء کی منظوری نہیں۔
+- **قرآن، سورۃ الضحیٰ 93:6:** رسول اللہ ﷺ کے یتیم ہونے اور اللہ تعالیٰ کی طرف سے پناہ/سہارا دیے جانے کا بیان۔ بچوں کے باب میں آیت کا آسان مفہوم استعمال ہوا ہے؛ یہ لفظی ترجمہ یا کنز الایمان کی عبارت نہیں۔
+- **صحیح مسلم 1162e، کتاب الصیام، Book 13, Hadith 256 (سابق USC-MSA numbering: Book 6, Hadith 2606):** حضرت ابو قتادہ رضی اللہ عنہ کی روایت میں پیر کے روزے کے بارے میں سوال پر رسول اللہ ﷺ کا جواب ہے کہ یہ وہ دن ہے جس میں آپ ﷺ پیدا ہوئے اور آپ ﷺ پر وحی نازل ہوئی۔ اس مخصوص سوال و جواب کے لیے 1162e براہِ راست locator ہے۔ Chapter 2 کے پرانے نوٹ میں 1162b تھا؛ اسے درست کرکے 1162e کیا گیا ہے۔
+- **سیرۃ ابن ہشام، ت السقّا edition، جلد اوّل، صفحات 158–167:** رسول اللہ ﷺ کی ولادت اور رضاعت سے متعلق ابن اسحاق کی روایتیں، جن میں ولادت کا زمانہ، قیس بن مخرمہ کی روایت اور حضرت حلیمہ سعدیہ کی رضاعت کا ذکر شامل ہے۔ مخصوص قمری تاریخ کی روایت کو قطعی تاریخ کے طور پر بچوں کے باب میں نہ لایا جائے۔
+- **سیرۃ ابن ہشام، ت السقّا edition، جلد اوّل، صفحہ 168:** حضرت آمنہ کی وفات اور رسول اللہ ﷺ کے دادا حضرت عبدالمطلب کی دیکھ بھال کا ذکر؛ متن میں آپ ﷺ کی عمر چھ سال بیان ہوئی ہے۔
+- **سیرۃ ابن ہشام، ت السقّا edition، جلد اوّل، صفحات 169–179:** حضرت عبدالمطلب کی وفات کا بیان؛ متن میں رسول اللہ ﷺ کی عمر آٹھ سال بیان ہوئی ہے۔
+- **سیرۃ ابن ہشام، ت السقّا edition، جلد اوّل، صفحات 179–180:** حضرت ابو طالب کی کفالت کا بیان۔
+- ابن ہشام کے مذکورہ صفحات ایک online indexed print-text کی طرف رہنمائی کرتے ہیں؛ انہیں final selected print edition کا بدل نہیں سمجھا جائے۔ مختلف طبعات میں صفحہ نمبر بدلتے ہیں اور ہر روایت کی تاریخی حیثیت الگ تحقیق مانگتی ہے۔
 
-اس مسودے میں الگ آن لائن locator فہرست موجود نہیں۔ تمام source names/page references کو پہلے مطبوعہ ایڈیشن سے match کرنا ہوگا۔
+### Online initial locators
 
+- [Qur'an 93:6 — The orphan and the care provided](https://quran.com/ad-duhaa/6)
+- [Sahih Muslim 1162e — The Monday fast and the day of birth (Book 13, Hadith 256)](https://sunnah.com/muslim:1162e)
+- [Ibn Hisham, al-Saqqa edition — The birth and nursing of the Messenger ﷺ, vol. 1, pp. 158–167](https://hadits.net/sirah/books/ibn-hisham/181-1)
+- [Ibn Hisham, al-Saqqa edition — The death of Aminah and the Prophet ﷺ with his grandfather, vol. 1, p. 168](https://hadits.net/ar/sirah/books/ibn-hisham/191)
+- [Ibn Hisham, al-Saqqa edition — The death of Abd al-Muttalib, vol. 1, pp. 169–179](https://hadits.net/ar/sirah/books/ibn-hisham/192)
+- [Ibn Hisham, al-Saqqa edition — Abu Talib’s guardianship, vol. 1, pp. 179–180](https://hadits.net/sirah/books/ibn-hisham/202)
 
----
+**Caution:** The exact printed edition used for the online page locator is not yet selected for this project. Confirm Arabic text, page numbers and the historical weight of each report against the intended physical edition before marking any entry verified.
 
 ## باب 03 — جوانی: سچائی، امانت اور حسنِ معاملہ
 
