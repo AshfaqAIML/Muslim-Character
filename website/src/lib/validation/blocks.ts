@@ -102,10 +102,21 @@ const referenceCitationData = z.object({
 );
 
 const imageData = z.object({
-  mediaAssetId: cuidSchema,
+  /** Existing CMS-uploaded media asset. */
+  mediaAssetId: cuidSchema.optional(),
+  /** Approved HTTPS source for a credited external or repository-hosted image. */
+  url: z.string().url().refine((value) => {
+    const parsed = new URL(value);
+    return parsed.protocol === "https:" &&
+      ["upload.wikimedia.org", "raw.githubusercontent.com"].includes(parsed.hostname);
+  }, "Image URLs must use an approved HTTPS image host").optional(),
+  /** Accessible description for screen readers and unavailable-image fallback. */
+  alt: z.string().min(1).max(500).default("تعلیمی تصویر"),
   caption: z.string().max(500).optional(),
   /** start | center | end alignment within the column */
   align: z.enum(["start", "center", "end"]).default("center"),
+}).refine((data) => Boolean(data.mediaAssetId ?? data.url), {
+  message: "Either mediaAssetId or an approved image URL is required",
 });
 
 const videoEmbedData = z.object({
