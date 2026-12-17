@@ -9,7 +9,7 @@
 
 ## موجودہ حیثیت
 
-YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل تا باب چہارم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔
+YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل تا باب ششم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔
 
 یہ ابتدائی مسودہ ہے؛ کتاب کو مطبوعہ مصادر سے مکمل طور پر collate، علماء سے منظور یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -40,6 +40,9 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 - [Chapter 5 — آسمانی کتابوں پر ایمان](./chapters/CHAPTER-05-REVEALED-BOOKS.md)
 - [Chapter 5 answer key](./chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
 - [Chapter 5 visual — Revealed Books](./assets/YE04-CH05-REVEALED-BOOKS.svg)
+- [Chapter 6 — انبیاء اور رسولوں پر ایمان](./chapters/CHAPTER-06-BELIEF-IN-PROPHETS.md)
+- [Chapter 6 answer key](./chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Chapter 6 visual — Belief in Prophets](./assets/YE04-CH06-BELIEF-IN-PROPHETS.svg)
 - [Visual assets and credits](./assets/README.md)
 
 ## Editorial rules
@@ -56,4 +59,4 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 
 ## Next production sequence
 
-Continue Chapter 6 — انبیاء اور رسولوں پر ایمان — with a complete Urdu manuscript and separate answer key. Refer to YE-02 for full Prophet stories and keep this chapter focused on the belief in Prophets and Messengers.
+Continue Chapter 7 — حضرت محمد ﷺ اللہ تعالیٰ کے آخری نبی ہیں — with a complete Urdu manuscript and separate answer key. Refer to YE-03 for Seerah and Shama'il, and focus this chapter on the finality of Prophethood.
