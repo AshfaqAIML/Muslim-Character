@@ -1,3 +1,12 @@
+## Unreleased — YE-01 Chapter 6 editorial rewrite
+- Added a full Urdu-first editorial rewrite of Chapter 6, **اللہ تعالیٰ کی تخلیق میں نشانیاں**, for the Young Explorers age band (7–10).
+- Preserved the source progression through the sky, earth, rain, plants, animals, human body, observation, science, gratitude and practical activities.
+- Corrected child-facing science details: the Moon reflects sunlight; day and night are explained through Earth's rotation; and collected rainwater is not automatically safe to drink.
+- Added respectful, age-appropriate guidance on animal welfare, environmental care, disability and avoiding claims that illness or disasters prove divine displeasure toward a person or community.
+- Kept scientific explanations distinct from Qur'anic guidance and added verified verse locators; Arabic text and Urdu translation still require comparison with the selected printed Mushaf and Kanz-ul-Iman edition.
+- Added a separate Chapter 6 answer key and updated the YE-01 draft index, completion status and central PENDING-WORK tracker. Chapter 7 is now next in the rewrite sequence.
+- Qualified scholarly, educational and safeguarding reviews remain pending.
+
 ## Unreleased — YE-01 Chapter 5 editorial rewrite
 - Added a full Urdu-first editorial rewrite of Chapter 5, **اللہ تعالیٰ کے خوبصورت نام اور صفات**, for the Young Explorers age band (7–10).
 - Preserved the source's nine selected Names: Ar-Rahman, Ar-Raheem, Al-Khaliq, Al-Aleem, As-Samee, Al-Baseer, Al-Ghafoor, Al-Hafeez and Al-Hakeem.
