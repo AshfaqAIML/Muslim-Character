@@ -60,11 +60,9 @@ The image renderer feature itself has a supporting system diagram at website/pub
 
 ## Urdu line-edit progress
 
-An initial Urdu language-edit pass has been completed on Chapters 1 and 2, with the answer-key timeline in Chapter 2 aligned to the revised chapter activity and visual. The changes and scope are documented in [YE-03 Urdu Line-Edit Log](./YE-03-URDU-LINE-EDIT-LOG_v1.0.md). This is only an initial pass on two chapters; the remaining ten chapters and full-book consistency review are still open.
+An initial Urdu language-edit pass has now been completed for **all twelve chapters**. The complete change log is [YE-03 Urdu Line-Edit Log](./YE-03-URDU-LINE-EDIT-LOG_v1.0.md). It records wording, clarity, terminology, chronology and answer-key alignment changes. The separate answer key for each chapter was checked; targeted alignment edits were made for Chapters 2, 3, 4, 9 and 11, while the other keys were checked without requiring wording changes in this pass.
 
-## Urdu line-edit progress
-
-An initial Urdu language-edit pass is now recorded for Chapters 1–6. Chapter 2's activity and answer-key timeline were aligned; Chapters 3 and 4 have matching chapter/answer-key wording edits. Chapters 5 and 6 received clarity/heading edits while the Qur'anic and Hadith source distinctions were retained. The full log is [YE-03 Urdu Line-Edit Log](./YE-03-URDU-LINE-EDIT-LOG_v1.0.md). This is an initial pass, not a final proofread; six chapters remain.
+This is an **initial language-edit pass**, not a final line-by-line proofread or a full semantic consistency review. A second whole-book read is still needed for repeated wording, transitions between adjacent chapters, terminology, punctuation, age suitability, assessment coverage and safeguarding. Qur'anic Arabic, Hadith wording, Urdu translations and historical assertions still require the selected printed editions and qualified review.
 
 ## Remaining editorial and scholarly gates
 
