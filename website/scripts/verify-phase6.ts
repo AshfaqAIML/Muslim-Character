@@ -224,17 +224,18 @@ async function main() {
       ),
   );
   check(
-    "A01 page shows the planned YE-01 book with Urdu RTL markup",
+    "A01 page shows the YE-01 book with Urdu RTL markup",
     a01.includes("میرا پہلا سفر") && a01.includes('lang="ur"') && a01.includes("YE-01"),
   );
   check(
-    "A01 page teaches outline honestly (no invented chapters)",
+    "A01 page teaches outline from the real drafted chapters",
     a01.includes("Teaching outline") &&
-      a01.includes("chapter-by-chapter outline appears here as the approved outline enters"),
+      a01.includes('href="/read/ye-01/allah-taala-kon-hain"') &&
+      a01.includes("Editorial draft"),
   );
   check(
-    "A01 page CTA is a disabled Coming soon with honest note",
-    a01.includes("Coming soon") && a01.includes("Enrolment opens when the course publishes"),
+    "A01 page CTA offers draft reading with the honest course banner",
+    a01.includes("Read draft chapters") && a01.includes("In preparation"),
   );
 
   const e07 = bodies.get("/courses/e07-building-the-muslim-future") ?? "";

@@ -20,7 +20,8 @@ export const heroContent = {
   statusNote:
     "The first courses are in preparation — the catalogue shows every entry honestly, including what is still to come.",
   /** Caption for the hero visual panel. */
-  panelCaption: "YE-01 — the programme's first Urdu book, now in preparation for Young Explorers (ages 7–10).",
+  panelCaption:
+    "YE-01 — the programme's first Urdu book for Young Explorers (ages 7–10). All twelve chapters are open as clearly-labelled editorial drafts while scholarly review continues.",
 } as const;
 
 export const missionContent = {

@@ -78,7 +78,7 @@ async function main() {
     "book carries the blueprint Urdu title",
     ye01?.title === "میرا پہلا سفر: اللہ تعالیٰ کی معرفت",
   );
-  check("book is a PLANNED entry", ye01?.status === "PLANNED");
+  check("book is an IN_PROGRESS public draft", ye01?.status === "IN_PROGRESS");
 
   // 7. Block validation
   check("isBlockType accepts heading", isBlockType("heading"));

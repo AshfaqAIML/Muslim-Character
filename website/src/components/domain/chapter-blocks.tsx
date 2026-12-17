@@ -47,7 +47,7 @@ function BlockParagraph({ block }: { block: ParsedBlock }) {
     <p
       lang="ur"
       dir="rtl"
-      className="font-urdu text-[1.05em] text-foreground/90"
+      className="whitespace-pre-line font-urdu text-[1.05em] text-foreground/90"
       style={{ lineHeight: "inherit" }}
     >
       {text}

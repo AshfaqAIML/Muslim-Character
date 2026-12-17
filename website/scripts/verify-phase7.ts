@@ -1,17 +1,18 @@
 /**
  * Phase 7 verification — digital library and reading interface.
  *
- * 1. Data: the library carries YE-01 (PLANNED, no chapters) and A02-01
- *    (IN_PROGRESS public draft: 9 DRAFT chapters with blocks + 3 PLANNED
- *    entries), and the database blocks match the seed data exactly.
+ * 1. Data: the library carries YE-01 and A02-01 (both IN_PROGRESS public
+ *    drafts with 12 DRAFT chapters each), and the database blocks match
+ *    the seed data exactly.
  * 2. Every stored block parses through the Zod schemas (chapterView).
- * 3. Route health: library index, both book pages, all 9 readable chapters,
- *    the A02 course page — plus 404 behaviour for junk slugs and the
- *    branded not-found body for a planned chapter (PPR streams a 200 shell).
- * 4. Content fidelity: the reader renders the chapter's own seed text
+ * 3. Route health: library index, both book pages, readable chapters of
+ *    both books, the A02/A01 course pages — plus 404 behaviour for junk
+ *    slugs and the branded not-found body for a planned chapter (PPR
+ *    streams a 200 shell).
+ * 4. Content fidelity: the reader renders each book's chapter text
  *    verbatim — title, objectives, paragraphs, Arabic quotes (with the
- *    ornament and lang="ar"), citations, vocabulary, activities — plus the
- *    honest editorial-draft banner and reading position affordances.
+ *    ornament and lang="ar"), citations, vocabulary, activities — plus
+ *    the honest editorial-draft banner and reading position affordances.
  * 5. Metadata: every crawled page has a non-empty <title>.
  * 6. Link integrity: every internal link found on the crawled pages
  *    resolves (status < 400).
@@ -21,6 +22,7 @@
 
 import { PrismaClient } from "@prisma/client";
 import { a02Book } from "../prisma/seed-data/a02-book";
+import { ye01Book } from "../prisma/seed-data/ye01-book";
 import { chapterView, listBooks } from "../src/lib/library";
 
 const prisma = new PrismaClient();
@@ -72,7 +74,16 @@ async function main() {
   const a02 = books.find((b) => b.code === "A02-01");
   const ye = books.find((b) => b.code === "YE-01");
   check("A02-01 exists", Boolean(a02));
-  check("YE-01 exists (planned, no chapters)", ye?.status === "PLANNED" && ye.chapters.length === 0);
+  check(
+    "YE-01 exists (in-progress public draft)",
+    ye?.status === "IN_PROGRESS",
+    `status ${ye?.status}`,
+  );
+  check(
+    "YE-01 carries 12 drafted chapters",
+    ye?.chapters.length === 12 && ye.chapters.every((c) => c.status === "DRAFT"),
+    `${ye?.chapters.length} chapters`,
+  );
   check(
     "A02-01 is an IN_PROGRESS public draft",
     a02?.status === "IN_PROGRESS",
@@ -83,46 +94,54 @@ async function main() {
   const planned = a02?.chapters.filter((c) => c.status === "PLANNED") ?? [];
   check("all 12 chapters drafted, none planned", drafted.length === 12 && planned.length === 0);
 
-  // Blocks match the seed data exactly (verbatim conversion)
-  const blockCount = await prisma.contentBlock.count({ where: { chapter: { book: { code: "A02-01" } } } });
-  const seedBlockCount = a02Book.chapters.reduce((n, c) => n + c.blocks.length, 0);
-  check(
-    "content block count matches seed data",
-    blockCount === seedBlockCount,
-    `db ${blockCount} vs seed ${seedBlockCount}`,
-  );
-
-  let mismatch = 0;
-  for (const seedChapter of a02Book.chapters) {
-    if (seedChapter.status !== "DRAFT") continue;
-    const dbChapter = await prisma.chapter.findFirst({
-      where: { book: { code: "A02-01" }, slug: seedChapter.slug },
-      include: { blocks: { orderBy: { order: "asc" } } },
+  // Blocks match the seed data exactly (verbatim conversion) — both books
+  const seedBooks = [
+    { code: "A02-01", seed: a02Book },
+    { code: "YE-01", seed: ye01Book },
+  ] as const;
+  for (const { code, seed } of seedBooks) {
+    const blockCount = await prisma.contentBlock.count({
+      where: { chapter: { book: { code } } },
     });
-    if (!dbChapter) { mismatch += 1; continue; }
-    if (dbChapter.title !== seedChapter.title) mismatch += 1;
-    if (dbChapter.blocks.length !== seedChapter.blocks.length) { mismatch += 1; continue; }
-    for (let i = 0; i < seedChapter.blocks.length; i++) {
-      const dbBlock = dbChapter.blocks[i];
-      const seedBlock = seedChapter.blocks[i];
-      if (dbBlock.type !== seedBlock.type) { mismatch += 1; break; }
-      if (JSON.parse(dbBlock.data) !== JSON.stringify(seedBlock.data).slice(1, -1) &&
-          JSON.parse(dbBlock.data) !== seedBlock.data) {
-        // compare parsed JSON payloads (key order may differ)
+    const seedBlockCount = seed.chapters.reduce((n, c) => n + c.blocks.length, 0);
+    check(
+      `${code} content block count matches seed data`,
+      blockCount === seedBlockCount,
+      `db ${blockCount} vs seed ${seedBlockCount}`,
+    );
+
+    let mismatch = 0;
+    for (const seedChapter of seed.chapters) {
+      if (seedChapter.status !== "DRAFT") continue;
+      const dbChapter = await prisma.chapter.findFirst({
+        where: { book: { code }, slug: seedChapter.slug },
+        include: { blocks: { orderBy: { order: "asc" } } },
+      });
+      if (!dbChapter) { mismatch += 1; continue; }
+      if (dbChapter.title !== seedChapter.title) mismatch += 1;
+      if (dbChapter.blocks.length !== seedChapter.blocks.length) { mismatch += 1; continue; }
+      for (let i = 0; i < seedChapter.blocks.length; i++) {
+        const dbBlock = dbChapter.blocks[i];
+        const seedBlock = seedChapter.blocks[i];
+        if (dbBlock.type !== seedBlock.type) { mismatch += 1; break; }
         if (JSON.stringify(JSON.parse(dbBlock.data)) !== JSON.stringify(seedBlock.data)) {
           mismatch += 1;
           break;
         }
       }
     }
+    check(
+      `${code} every stored chapter/block matches the seed verbatim`,
+      mismatch === 0,
+      `${mismatch} mismatches`,
+    );
   }
-  check("every stored chapter/block matches the seed verbatim", mismatch === 0, `${mismatch} mismatches`);
 
   // Every block parses through the Zod schemas (chapters need their blocks
   // included — listBooks returns chapters without block rows)
   let parseFailures = 0;
   const withBlocks = await prisma.chapter.findMany({
-    where: { book: { code: "A02-01" }, status: "DRAFT" },
+    where: { book: { code: { in: ["A02-01", "YE-01"] } }, status: "DRAFT" },
     include: { blocks: { orderBy: { order: "asc" } }, lessons: true },
   });
   for (const chapter of withBlocks) {
@@ -234,7 +253,7 @@ async function main() {
   const library = await get("/library");
   check("library index 200", library.status === 200);
   check("library lists A02-01 with draft badge", library.body.includes("A02-01") && library.body.includes("Draft chapters"));
-  check("library lists YE-01 as planned", library.body.includes("YE-01") && library.body.includes("Planned"));
+  check("library lists YE-01 with draft badge", library.body.includes("YE-01") && library.body.includes("Draft chapters"));
   check("library header nav link present", library.body.includes('href="/library"') && library.body.includes("Library"));
 
   const bookPage = await get("/library/a02-01");
@@ -250,17 +269,89 @@ async function main() {
   check("book page links course", bookPage.body.includes("/courses/a02-foundations-of-iman"));
 
   const yePage = await get("/library/ye-01");
-  check("YE-01 book page 200 with honest in-preparation state", yePage.status === 200 && yePage.body.includes("in preparation"));
+  check(
+    "YE-01 book page 200 with editorial-draft banner",
+    yePage.status === 200 && yePage.body.includes("under scholarly review"),
+  );
+  check(
+    "YE-01 TOC lists all twelve chapters linked",
+    ye01Book.chapters.every((c) => yePage.body.includes(`href="/read/ye-01/${c.slug}"`)),
+  );
+  check("YE-01 book page links course", yePage.body.includes("/courses/a01-knowing-allah"));
+
+  // YE-01 reader: chapter 1 verbatim through the public-draft rule
+  const yeSeed1 = ye01Book.chapters[0];
+  const yePage1 = await get(`/read/ye-01/${yeSeed1.slug}`);
+  check("YE-01 chapter 1 opens with 200", yePage1.status === 200, `status ${yePage1.status}`);
+  check("YE-01 chapter 1 title renders", yePage1.body.includes(yeSeed1.title));
+  check("YE-01 editorial-draft banner present", yePage1.body.includes("Editorial draft"));
+  check("YE-01 reading position label present", yePage1.body.includes("باب 1 از 12"));
+  const yePara = yeSeed1.blocks.find(
+    (b) => b.type === "paragraph" && (b.data as { text: string }).text.length > 80,
+  );
+  check(
+    "YE-01 body paragraph renders verbatim",
+    Boolean(yePara && yePage1.body.includes((yePara.data as { text: string }).text)),
+  );
+  const yeArabic = yeSeed1.blocks.find((b) => b.type === "arabic_text");
+  check(
+    "YE-01 Arabic quotation renders (ornament + lang=ar)",
+    Boolean(
+      yeArabic &&
+        yePage1.body.includes("﴿") &&
+        yePage1.body.includes((yeArabic.data as { text: string }).text.slice(0, 20)),
+    ),
+  );
+  const yeVocab = yeSeed1.blocks.find((b) => b.type === "vocabulary");
+  const yeVocabItem = (yeVocab?.data as { items: Array<{ term: string }> } | undefined)?.items[0];
+  check("YE-01 vocabulary table renders", Boolean(yeVocabItem && yePage1.body.includes(yeVocabItem.term)));
+  const yeAct = yeSeed1.blocks.find((b) => b.type === "activity");
+  check(
+    "YE-01 activity renders with title",
+    Boolean(yeAct && yePage1.body.includes((yeAct.data as { title: string }).title)),
+  );
+
+  // YE-01 chapter 11 (different manuscript structure: quiz headings,
+  // folded locator citations absent, numbered quiz paragraphs)
+  const yeSeed11 = ye01Book.chapters[10];
+  const yePage11 = await get(`/read/ye-01/${yeSeed11.slug}`);
+  check("YE-01 chapter 11 opens with 200", yePage11.status === 200, `status ${yePage11.status}`);
+  const yeQuiz = yeSeed11.blocks.find(
+    (b) => b.type === "paragraph" && (b.data as { text: string }).text.includes("\n"),
+  );
+  check(
+    "YE-01 chapter 11 multi-line quiz paragraph renders",
+    Boolean(yeQuiz && yePage11.body.includes((yeQuiz.data as { text: string }).text.split("\n")[0])),
+  );
+
+  // YE-01 last chapter: prev linked, no next
+  const yeSeed12 = ye01Book.chapters[11];
+  const yePrev12 = ye01Book.chapters[10].slug;
+  const yePage12 = await get(`/read/ye-01/${yeSeed12.slug}`);
+  check(
+    "YE-01 chapter 12 opens; prev linked",
+    yePage12.status === 200 && yePage12.body.includes(`href="/read/ye-01/${yePrev12}"`),
+  );
 
   // Course page now links into the reader
   const course = await get("/courses/a02-foundations-of-iman");
   check("A02 course page links readable chapters into the reader", course.body.includes(`/read/a02-01/${seed1.slug}`));
   check("A02 course page offers draft reading action", course.body.includes("Read draft chapters"));
+  const courseA01 = await get("/courses/a01-knowing-allah");
+  check(
+    "A01 course page links readable chapters into the reader",
+    courseA01.body.includes(`/read/ye-01/${yeSeed1.slug}`),
+  );
+  check("A01 course page offers draft reading action", courseA01.body.includes("Read draft chapters"));
+
+  // Homepage hero links the draft reader
+  const home = await get("/");
+  check("homepage hero links the YE-01 draft reader", home.body.includes('href="/library/ye-01"'));
 
   // ------------------------------------------------------------------
   // 5. Metadata + 6. Link integrity
   // ------------------------------------------------------------------
-  const crawled = [page1, page5, page12, library, bookPage, yePage, course, unknownChapter, junk, upper];
+  const crawled = [page1, page5, page12, library, bookPage, yePage, yePage1, yePage11, yePage12, course, courseA01, home, unknownChapter, junk, upper];
   for (const page of crawled) {
     if (page.status >= 400) continue;
     collectLinks(page.body);
@@ -280,7 +371,10 @@ async function main() {
 
   // Summary
   const total = await prisma.contentBlock.count();
-  console.log(`\nLibrary: 2 books · 12 drafted chapters · ${total} content blocks`);
+  const draftedCount = await prisma.chapter.count({
+    where: { book: { code: { in: ["A02-01", "YE-01"] } }, status: "DRAFT" },
+  });
+  console.log(`\nLibrary: 2 books · ${draftedCount} drafted chapters · ${total} content blocks`);
   if (failures === 0) {
     console.log("Phase 7 verification: all checks passed.");
   } else {

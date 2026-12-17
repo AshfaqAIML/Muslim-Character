@@ -15,6 +15,15 @@
 - Added the YE-03 index and completion-status record, and made YE-03 the current content-production focus in PENDING-WORK.md and the repository README.
 - All YE-03 material remains preliminary. The remaining eleven chapters, printed-source collation, qualified Seerah/Hadith review, age-level/safeguarding review and publication approval remain outstanding.
 
+## Unreleased — YE-01 enters the digital library
+
+- The programme's first Urdu book, **میرا پہلا سفر: اللہ تعالیٰ کی معرفت** (YE-01, the Young Explorers edition of A01 — Knowing Allah), is now readable in the digital library. The owner's first drafting pass for all twelve chapters is complete, so every chapter enters as a clearly-labelled editorial draft under the public-draft reading rule — each chapter page carries the honest bilingual banner: editorial draft, pending scholarly review.
+- All twelve chapters were converted verbatim from the committed editorial rewrites by a new extractor (`website/scripts/extract-ye01-book-seed.py` → `website/prisma/seed-data/ye01-book.ts`; 2,469 content blocks: learning objectives, Urdu paragraphs, Arabic quotations, reference citations with folded online locators, vocabulary tables for chapters 1–5, practical activities, tables and quiz items). Answer keys are teacher material and deliberately stay out of the reader.
+- The seed follows the same manuscript-sync rules as A02-01: content syncs to the preserved manuscripts, a one-way PLANNED→IN_PROGRESS upgrade opens the draft reader, and any book or chapter that enters review or publication is frozen against reseeding.
+- Quiz questions now render with their options on separate lines (paragraph blocks render with `whitespace-pre-line`); the different manuscript structure of chapters 11–12 (level-3 quiz headings, practical-activity pattern) is fully supported.
+- The A01 course page now shows its teaching outline from the real drafted chapters and offers "Read draft chapters" while keeping the honest "In preparation" course banner; the homepage hero badge became an "Editorial drafts — read now" link to the book.
+- Printed-source collation, educational and qualified scholarly review remain outstanding and are tracked in `PENDING-WORK.md` (A01-03, A01-08–A01-15); drafting completion does not mean publication readiness.
+
 ## Unreleased — YE-01 whole-book editorial consistency pass
 - Completed a first structural and editorial-consistency review across the proposed twelve-chapter YE-01 child edition and its twelve separate answer keys; findings are recorded in `WHOLE-BOOK-EDITORIAL-REVIEW_v1.0.md`.
 - Added a child-level tawakkul section to Chapter 9 using At-Talaq 65:3, and a remembrance (dhikr) section to Chapter 10 using Ar-Ra'd 13:28. Learning outcomes, vocabulary, questions and answer keys were updated together.

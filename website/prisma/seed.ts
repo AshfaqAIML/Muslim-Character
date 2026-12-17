@@ -13,7 +13,11 @@
  *     response) with course-to-pathway mappings from Part XIII of the
  *     preserved age-based pathways document (Prompt 4 response). See
  *     prisma/seed-data/catalogue.ts and scripts/extract-catalogue-seed.py.
- *   - The demonstration book YE-01 (title from the blueprint).
+ *   - The YE-01 book: all twelve chapters as DRAFT content blocks
+ *     converted verbatim from the owner's first-pass Urdu-first editorial
+ *     rewrites (prisma/seed-data/ye01-book.ts, scripts/
+ *     extract-ye01-book-seed.py) under the same public-draft reading rule
+ *     as A02-01 (docs/decisions/0003).
  *   - The A02-01 book: chapters 1–9 as DRAFT content blocks converted
  *     verbatim from the preserved A02 editorial manuscripts, plus the
  *     planned chapters 10–12 from the approved catalogue sequence. See
@@ -27,7 +31,7 @@
  * What this deliberately does NOT seed: lessons, Quran/Hadith reference
  * rows, real user accounts, assessments, learning resources — those are
  * created through the CMS and authentication flows in later phases.
- * (Chapter content is seeded for A02-01 only, verbatim from the
+ * (Chapter content is seeded for YE-01 and A02-01 only, verbatim from the
  * preserved manuscripts.)
  *
  * The script is idempotent (upsert by unique key). Status fields are only
@@ -38,6 +42,7 @@ import { PrismaClient } from "@prisma/client";
 
 import { catalogueCourses } from "./seed-data/catalogue";
 import { a02Book } from "./seed-data/a02-book";
+import { ye01Book } from "./seed-data/ye01-book";
 import { serializeStringList } from "../src/lib/validation/common";
 
 const prisma = new PrismaClient();
@@ -321,7 +326,23 @@ async function main() {
   }
 
   // ------------------------------------------------------------------
-  // Demonstration book YE-01 (from the project blueprint)
+  // YE-01 — My First Journey: Knowing Allah (public editorial draft)
+  //
+  // The owner's first drafting pass for all twelve Young Explorers
+  // chapters is complete (editorial rewrites + separate answer keys;
+  // answer keys are teacher material and stay out of the reader). All
+  // twelve chapters enter as DRAFT content blocks converted verbatim by
+  // scripts/extract-ye01-book-seed.py — the same manuscript-sync rules as
+  // A02-01 (decision docs/decisions/0003-public-draft-reading.md):
+  //
+  //   - The seed SYNCS content (title, slug, summary, reading time,
+  //     blocks) to the preserved manuscripts, so the owner's corrections
+  //     reach the database.
+  //   - STATUS is never written on existing rows except two one-way
+  //     upgrades: the book PLANNED→IN_PROGRESS draft-reading upgrade and
+  //     the chapter PLANNED→DRAFT placeholder upgrade. A book or chapter
+  //     that has moved into review or publication is frozen entirely —
+  //     review decisions always survive reseeding.
   // ------------------------------------------------------------------
   const courseA01 = await prisma.course.findUniqueOrThrow({
     where: { code: "A01" },
@@ -330,24 +351,95 @@ async function main() {
     where: { code: "YE" },
   });
 
-  await prisma.book.upsert({
-    where: { code: "YE-01" },
+  const yeExisting = await prisma.book.findUnique({
+    where: { code: ye01Book.code },
+    select: { status: true },
+  });
+  const yeBookRow = await prisma.book.upsert({
+    where: { code: ye01Book.code },
     update: {
-      summary:
-        "The programme's first Urdu book — My First Journey: Knowing Allah. Chapters are being written and reviewed through the scholarly workflow; the book opens in the library when complete.",
+      title: ye01Book.title,
+      summary: ye01Book.summary,
+      description: ye01Book.description,
+      // One-way draft-reading upgrade: fires only while the book is still
+      // PLANNED, so an editorial decision (review, publication, archive)
+      // always wins over the seed.
+      ...(yeExisting?.status === "PLANNED" ? { status: "IN_PROGRESS" as const } : {}),
     },
     create: {
-      code: "YE-01",
-      slug: "ye-01",
-      title: "میرا پہلا سفر: اللہ تعالیٰ کی معرفت",
-      summary:
-        "The programme's first Urdu book — My First Journey: Knowing Allah. Chapters are being written and reviewed through the scholarly workflow; the book opens in the library when complete.",
+      code: ye01Book.code,
+      slug: ye01Book.slug,
+      title: ye01Book.title,
+      summary: ye01Book.summary,
+      description: ye01Book.description,
       courseId: courseA01.id,
       pathwayId: youngExplorers.id,
       order: 1,
-      status: "PLANNED",
+      status: "IN_PROGRESS",
     },
   });
+
+  for (const chapter of ye01Book.chapters) {
+    // 1. Exact slug match.
+    let existing = await prisma.chapter.findFirst({
+      where: { bookId: yeBookRow.id, slug: chapter.slug },
+      include: { blocks: true },
+    });
+    // 2. Placeholder match by order (provisional slug yields to the
+    //    manuscript's own when the placeholder upgrades).
+    if (!existing) {
+      existing = await prisma.chapter.findFirst({
+        where: { bookId: yeBookRow.id, order: chapter.order, status: "PLANNED" },
+        include: { blocks: true },
+      });
+    }
+
+    // 3. Freeze rule: a chapter that has moved beyond DRAFT into review or
+    //    publication is never touched by the seed.
+    if (existing && !["PLANNED", "DRAFT"].includes(existing.status)) {
+      continue;
+    }
+
+    // 4. Content sync to the manuscript (pre-CMS phase rule).
+    const fields = {
+      title: chapter.title,
+      slug: chapter.slug,
+      summary: chapter.summary,
+      readingMinutes: chapter.readingMinutes,
+      order: chapter.order,
+    };
+
+    let chapterId: string;
+    if (!existing) {
+      const created = await prisma.chapter.create({
+        data: { bookId: yeBookRow.id, ...fields, status: "DRAFT" },
+      });
+      chapterId = created.id;
+    } else {
+      const upgraded = await prisma.chapter.update({
+        where: { id: existing.id },
+        data: {
+          ...fields,
+          ...(existing.status === "PLANNED" ? { status: "DRAFT" as const } : {}),
+        },
+      });
+      chapterId = upgraded.id;
+      if (existing.blocks.length > 0) {
+        await prisma.contentBlock.deleteMany({ where: { chapterId } });
+      }
+    }
+
+    if (chapter.blocks.length > 0) {
+      await prisma.contentBlock.createMany({
+        data: chapter.blocks.map((block, index) => ({
+          chapterId,
+          type: block.type,
+          order: index + 1,
+          data: JSON.stringify(block.data),
+        })),
+      });
+    }
+  }
 
   // ------------------------------------------------------------------
   // A02-01 — The Foundations of Iman (public editorial draft)

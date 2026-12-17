@@ -137,9 +137,12 @@ export default async function HomePage() {
                   className="shadow-xl"
                 />
                 <div className="flex flex-col items-center gap-3 text-center">
-                  <span className="rounded-sm border border-gold-400/40 px-2.5 py-1 text-xs font-medium text-gold-200">
-                    In preparation
-                  </span>
+                  <Link
+                    href="/library/ye-01"
+                    className="rounded-sm border border-gold-400/40 px-2.5 py-1 text-xs font-medium text-gold-200 transition-colors hover:border-gold-300/70 hover:text-gold-100"
+                  >
+                    Editorial drafts — read now
+                  </Link>
                   <p className="max-w-xs text-sm leading-relaxed text-brand-200">
                     {heroContent.panelCaption}
                   </p>
