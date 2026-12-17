@@ -242,7 +242,9 @@ def parse_chapter(path: Path) -> dict:
         items = []
         while idx < len(lines):
             line = lines[idx]
-            if line.startswith("#"):
+            if line.startswith("#") or IMAGE_RE.match(line.strip()):
+                # Stop before a visual section so the main parser can turn
+                # the image and its caption into a reader image block.
                 break
             m = BULLET_RE.match(line)
             if m:
