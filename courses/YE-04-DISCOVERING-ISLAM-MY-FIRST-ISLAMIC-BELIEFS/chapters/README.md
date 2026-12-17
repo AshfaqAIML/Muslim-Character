@@ -1,0 +1,24 @@
+# YE-04 — Chapter Index
+
+**Book:** *Discovering Islam: My First Islamic Beliefs*  
+**Pathway:** Young Explorers · Ages 7–10  
+**Status:** 1 / 12 first editorial drafts
+
+| Chapter | Title | Manuscript | Answer key | Status |
+|---:|---|---|---|---|
+| 01 | اسلام کیا ہے اور ایمان کیا ہے؟ | [Chapter 1](./CHAPTER-01-WHAT-IS-ISLAM-AND-IMAN.md) | [Answer key](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial draft |
+| 02 | کلمۂ شہادت: مسلمان ہونے کی گواہی | Planned | Planned | Not started |
+| 03 | اللہ تعالیٰ پر ایمان | Planned | Planned | Not started |
+| 04 | فرشتوں پر ایمان | Planned | Planned | Not started |
+| 05 | آسمانی کتابوں پر ایمان | Planned | Planned | Not started |
+| 06 | انبیاء اور رسولوں پر ایمان | Planned | Planned | Not started |
+| 07 | حضرت محمد ﷺ اللہ تعالیٰ کے آخری نبی ہیں | Planned | Planned | Not started |
+| 08 | آخرت اور قیامت پر ایمان | Planned | Planned | Not started |
+| 09 | جنت، جہنم اور اللہ تعالیٰ کا انصاف | Planned | Planned | Not started |
+| 10 | تقدیر پر ایمان اور ہماری کوشش | Planned | Planned | Not started |
+| 11 | اسلام کے پانچ ستون | Planned | Planned | Not started |
+| 12 | ایمان کے چھ بنیادی عقائد — دہرائی اور میرا تعلیمی منصوبہ | Planned | Planned | Not started |
+
+## Chapter production rule
+
+Every chapter is authored as a complete Urdu lesson, followed by a separate answer key. Include references and further reading at the end of the lesson. A draft is not source-verified until its exact claims have been checked against selected printed editions and reviewed.
