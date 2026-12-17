@@ -4,7 +4,7 @@
 **Course:** A01 — Knowing Allah  
 **Pathway:** Young Explorers · Ages 7–10  
 **Updated:** 17 December 2026  
-**Status:** Chapters 1–7 rewritten as first editorial drafts with separate answer keys; Chapters 8–10, source-format restoration, translation collation and qualified review remain outstanding.
+**Status:** Chapters 1–8 rewritten as first editorial drafts with separate answer keys; Chapters 9–10, source-format restoration, translation collation and qualified review remain outstanding.
 
 ## Central pending-work tracker
 
@@ -28,7 +28,8 @@ The active A01 / YE-01 tasks are maintained in the repository-level [PENDING-WOR
 - Chapter 5 has now been rewritten as an Urdu-first child-level editorial draft introducing nine selected Qur'anic Names and their lessons, with a separate answer key. It distinguishes Allah's perfect Attributes from created qualities and does not present the nine examples as an exhaustive list. Printed-source collation and qualified review remain pending.
 - Chapter 6 has now been rewritten as an Urdu-first child-level editorial draft on signs in creation, the sky, earth, rain, plants, animals, the human body, observation, science and gratitude. A separate answer key has been added. The draft includes child-safety and environmental-care guidance, while printed-source collation and qualified review remain pending.
 - Chapter 7 has now been rewritten as an Urdu-first child-level editorial draft on Allah's perfect hearing, seeing and knowledge, du'a, its manners and patience. It includes the Qur'anic reassurance to Musa and Harun عليهما السلام, an example of a woman's complaint being heard, and relevant supplication narrations, with a separate answer key. Printed-source collation and qualified review remain pending.
-- Separate answer keys were added for Chapters 1, 2, 3, 4, 5, 6 and 7.
+- Chapter 8 has now been rewritten as an Urdu-first child-level editorial draft on loving Allah through gratitude, worship, following the Prophet ﷺ and good conduct. It includes selected Qur'anic passages on love, repentance, patience and doing good, and Sahih al-Bukhari 16 on the sweetness of faith. A separate answer key has been added. Printed-source collation and qualified review remain pending.
+- Separate answer keys were added for Chapters 1, 2, 3, 4, 5, 6, 7 and 8.
 - The 12-chapter child-edition map remains a working editorial plan against the 10 A01 learning themes.
 - New editorial drafts for proposed YE-01 Chapters 11 and 12 remain in the repository with separate answer keys.
 
@@ -40,13 +41,14 @@ The active A01 / YE-01 tasks are maintained in the repository-level [PENDING-WOR
 | Structural cleanup | Complete for identified duplicates and missing/preview records | Final check for table layout and page-boundary accuracy |
 | Source heading recovery | Chapters 1–2 mapped | Map and restore the remaining source chapters' Word heading hierarchy |
 | Markdown structural restoration | Not complete | Current source archive files remain page-extracted transcriptions; restore semantic headings, dialogue, lists, Arabic quotations and tables from the DOCX |
-| Chapters 1–7 editorial rewrites | Drafted | Urdu copy-edit, compare all quoted translation text with Kanz-ul-Iman, and qualified Aqeedah/Hadith review |
+| Chapters 1–8 editorial rewrites | Drafted | Urdu copy-edit, compare all quoted translation text with Kanz-ul-Iman, and qualified Aqeedah/Hadith review |
 | Chapter 3 editing | Drafted | Urdu-first rewrite and answer key added; editorial, educational and scholarly review pending |
 | Chapter 4 editing | Drafted | Urdu-first rewrite and answer key added; editorial, educational and scholarly review pending |
 | Chapter 5 editing | Drafted | Nine selected Names introduced; answer key added; theological and educational review pending |
 | Chapter 6 editing | Drafted | Urdu-first creation/signs chapter and answer key added; editorial, educational and scholarly review pending |
 | Chapter 7 editing | Drafted | Urdu-first hearing/seeing, du'a and manners chapter with answer key; editorial, educational and scholarly review pending |
-| Chapters 8–10 editing | Pending | Coordinated rewrites aligned with the working 12-chapter child-edition sequence |
+| Chapter 8 editing | Drafted | Urdu-first love, gratitude, prophetic following, repentance and good conduct chapter with answer key; editorial, educational and scholarly review pending |
+| Chapters 9–10 editing | Pending | Coordinated rewrites aligned with the working 12-chapter child-edition sequence |
 | Chapters 11–12 | Drafted | Editorial review and source check |
 | Hadith references | Initial locator checks complete for selected references | Full narrator, Arabic matn, chain/variant, edition and grading register; qualified Hadith review |
 | Qur'anic text and translation | Not complete | Verify Arabic against the declared Mushaf; compare Urdu text with Kanz-ul-Iman and label editorial explanations |
