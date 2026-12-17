@@ -20,7 +20,7 @@ documented unresolved conflicts.
 Project planning, curriculum architecture, references, teaching resources,
 publishing guidance, and status records live in `progress-status/`. Active
 course manuscripts, chapters, answer keys, assessments, source records, reviews,
-and course assets live in [`courses/`](./courses/README.md). The original
+and course assets live in [`courses/`](./courses/README.md). The [YE-04 — Discovering Islam course progress](./courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/YE-04-COMPLETION-STATUS_v1.0.md) provides chapter-level status for that course. The original
 [repository migration report](./progress-status/09-progress-tracking/MIGRATION-REPORT.md)
 records the earlier documentation reorganisation; the
 [course relocation record](./progress-status/09-progress-tracking/COURSE-CONTENT-MIGRATION.md)
