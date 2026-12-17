@@ -255,7 +255,7 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 ## 7. Current production focus and next actions
 
-**Active workstream focus:** YE-03 — *My Beloved Prophet Muhammad ﷺ*, review of the new master Seerah/Hadith source register, printed-edition collation, Urdu copy-edit and qualified scholarly/educational review. All twelve chapters and answer keys are drafted; the 12-chapter reader seed and image-rendering checks passed CI. Its working parent-course mapping is A07, following the Master Curriculum Catalogue v1.0. Production hosting/database deployment remains to be confirmed.
+**Active workstream focus:** YE-03 — *My Beloved Prophet Muhammad ﷺ*, review of the new master Seerah/Hadith source register, printed-edition collation, Urdu copy-edit and qualified scholarly/educational review. All twelve chapters and answer keys are drafted; the latest reader seed commit `aed1295` passed CI with 1,305 matching database content blocks, 14 image blocks and all 151 internal links verified. Its working parent-course mapping is A07, following the Master Curriculum Catalogue v1.0. Production hosting/database deployment remains to be confirmed.
 
 1. Confirm exact printed editions and start the [YE-03 claim-level collation tracker](../02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/reviews/YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md); the master source register contains 77 direct locators across all twelve chapters. Then obtain qualified scholarly review, Urdu copy-edit, child-suitability and safeguarding review, and final assessment.
 2. Verify that the CI-verified YE-03 reader seed has been deployed to the production hosting environment; the CI workflow used a temporary PostgreSQL database.
