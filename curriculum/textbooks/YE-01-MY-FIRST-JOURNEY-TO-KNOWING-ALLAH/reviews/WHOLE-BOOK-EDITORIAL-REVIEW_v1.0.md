@@ -80,7 +80,7 @@ The book specification was rewritten so its table of contents matches the chapte
 | Chapter numbering | PASS WITH FIXES | Chapters 11–12 now use Urdu ordinal headings consistent with the rest of the manuscript. |
 | Learning outcomes and assessment | PASS WITH REVIEW | All chapters contain learning objectives or a chapter-level review structure; question/marking validity still needs educational review. |
 | Answer-key coverage | PASS WITH REVIEW | Every chapter has a separate key. The new Chapter 9 and 10 items were added to their keys in the same pass. |
-| Source and translation distinction | PASS WITH OUTSTANDING COLLLATION | Child-friendly explanatory meanings are labelled separately; comparison against the selected printed editions is still required. |
+| Source and translation distinction | PASS WITH OUTSTANDING COLLATION | Child-friendly explanatory meanings are labelled separately; comparison against the selected printed editions is still required. |
 | Alignment with current working plan | PASS WITH DOCUMENT UPDATE | The book specification, twelve-chapter plan and current manuscript titles have been reconciled. The structure is still provisional. |
 | Safeguarding | PASS WITH REVIEW | Helpful safeguards appear across several chapters; a dedicated age-suitability and safeguarding review remains required. |
 
