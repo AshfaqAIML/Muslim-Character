@@ -20,24 +20,30 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 ## The Muslim Generation — project rules
 
-1. Read the five foundation documents before making changes:
-   `PROJECT_OVERVIEW.md`, `TECHNICAL_ARCHITECTURE.md`, `INFORMATION_ARCHITECTURE.md`, `DATABASE_DESIGN.md`, `DEVELOPMENT_ROADMAP.md`,
-   `DESIGN_GUIDELINES.md`, `CONTENT_ARCHITECTURE.md`.
+1. Read the foundation documents before making changes:
+   `progress-status/00-project-foundation/platform/PROJECT_OVERVIEW.md`,
+   `TECHNICAL_ARCHITECTURE.md`, `INFORMATION_ARCHITECTURE.md`,
+   `DATABASE_DESIGN.md`, `DEVELOPMENT_ROADMAP.md`, `DESIGN_GUIDELINES.md`,
+   and `CONTENT_ARCHITECTURE.md` (all under
+   `progress-status/00-project-foundation/platform/`).
 2. Never hardcode the course catalogue; content is database-driven via the CMS.
 3. Never invent course titles, book names, lessons or religious content.
 4. The database engine is PostgreSQL in every environment
-   (`docs/decisions/0002-postgresql-everywhere.md`); keep the schema
+   (`progress-status/00-project-foundation/decisions/0002-postgresql-everywhere.md`); keep the schema
    discipline — no native enums, no scalar lists, no Json fields
    (see TECHNICAL_ARCHITECTURE.md §4).
 5. Routes never query Prisma directly — data access goes through `src/lib` services.
 6. Use logical CSS properties (`ms-*`, `me-*`, `text-start`, …) for RTL/LTR safety.
-7. Update `DEVELOPMENT_ROADMAP.md` (status + verification log) at the end of every phase.
+7. Update
+   `progress-status/00-project-foundation/platform/DEVELOPMENT_ROADMAP.md`
+   (status + verification log) at the end of every phase.
 8. Build pages from the design-system primitives in `src/components` and semantic tokens
    only — never hardcode colours or restyle components ad hoc; consult
    `DESIGN_GUIDELINES.md` and `/design-system`.
 9. The web platform lives in `website/` — run all `npm`, `prisma` and
-   `npx tsx scripts/...` commands from that folder; the repository root holds the
-   content archive and the engineering documents. Deployment targets the
+   `npx tsx scripts/...` commands from that folder; the repository root holds
+   repository-level files and `progress-status/` holds the content archive,
+   status system and engineering documents. Deployment targets the
    `website/` folder as the Vercel Root Directory.
 
 <!-- END:project-agent-rules -->

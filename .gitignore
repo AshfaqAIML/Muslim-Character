@@ -13,8 +13,8 @@ dev-server.log
 .env*
 
 # --- Content project (publishing outputs; canonical sources stay versioned) ---
-publishing/build/
-publishing/tmp/
+progress-status/06-publishing-and-production/publishing/build/
+progress-status/06-publishing-and-production/publishing/tmp/
 *.tmp
 *.bak
 Thumbs.db

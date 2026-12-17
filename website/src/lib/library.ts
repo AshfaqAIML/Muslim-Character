@@ -4,7 +4,7 @@
  * Powers the digital library and reading experience (Phase 7). Blocks are
  * returned with their parsed payloads (Zod-validated) via `chapterView`.
  *
- * Public-draft reading (decision docs/decisions/0003-public-draft-reading.md):
+ * Public-draft reading (decision progress-status/00-project-foundation/decisions/0003-public-draft-reading.md):
  * a book whose status is IN_PROGRESS shares its drafted chapters publicly,
  * clearly labelled as editorial drafts pending scholarly review. Every
  * other book serves only PUBLISHED chapters.

@@ -8,7 +8,7 @@
 import { z } from "zod";
 
 // ---------------------------------------------------------------------------
-// Publishing statuses (CONTENT_ARCHITECTURE.md §7)
+// Publishing statuses (progress-status/00-project-foundation/platform/CONTENT_ARCHITECTURE.md §7)
 // ---------------------------------------------------------------------------
 
 export const PUBLISHING_STATUSES = [
@@ -71,7 +71,7 @@ export const courseCodeSchema = z
   .regex(/^[A-Z]\d{2}$/, "Course code format: letter + two digits, e.g. A01");
 
 /**
- * Book codes follow the documented catalogue conventions (books/README.md):
+ * Book codes follow the documented catalogue conventions (progress-status/02-books-and-learning-content/books/README.md):
  * a pathway edition (YE-01), a course volume (A02-01), or a course-level
  * core-textbook placeholder for a planned multi-volume textbook (A05).
  */

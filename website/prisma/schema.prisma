@@ -1,8 +1,8 @@
 // The Muslim Generation — Prisma schema (Phase 3)
 //
 // Engine: PostgreSQL in every environment — local development, sandbox and
-// Vercel production (decision record docs/decisions/0002-postgres-everywhere.md;
-// see also TECHNICAL_ARCHITECTURE.md §4).
+// Vercel production (decision record progress-status/00-project-foundation/decisions/0002-postgresql-everywhere.md;
+// see also progress-status/00-project-foundation/platform/TECHNICAL_ARCHITECTURE.md §4).
 //
 // Schema discipline (kept from the original portability rules):
 //   1. No native Prisma enums — status/type fields are Strings validated by
@@ -12,7 +12,7 @@
 //      String columns, parsed/validated by Zod helpers.
 //   4. Portable scalar types only (String, Int, Float, Boolean, DateTime).
 //
-// Publishing statuses (CONTENT_ARCHITECTURE.md §7):
+// Publishing statuses (progress-status/00-project-foundation/platform/CONTENT_ARCHITECTURE.md §7):
 //   PLANNED → DRAFT → IN_PROGRESS → PENDING_REVIEW → APPROVED → PUBLISHED → ARCHIVED
 //
 // Soft deletion: `deletedAt DateTime?` on catalogue/content/user entities.
@@ -311,7 +311,7 @@ model CoursePathway {
 
 // ---------------------------------------------------------------------------
 // Library: Book → Volume → Unit → Chapter → Lesson → ContentBlock
-// Volume and Unit are optional levels (see DATABASE_DESIGN.md §3).
+// Volume and Unit are optional levels (see progress-status/00-project-foundation/platform/DATABASE_DESIGN.md §3).
 // ---------------------------------------------------------------------------
 
 model Book {
@@ -442,7 +442,7 @@ model Lesson {
 /// Ordered typed content blocks — the heart of the content architecture.
 /// `data` holds a serialized JSON payload validated per `type` by the Zod
 /// schemas in src/lib/validation/blocks.ts (20 block types, see
-/// CONTENT_ARCHITECTURE.md §5). Blocks attach to a chapter directly
+/// progress-status/00-project-foundation/platform/CONTENT_ARCHITECTURE.md §5). Blocks attach to a chapter directly
 /// (lessonId null) or to a lesson within that chapter.
 model ContentBlock {
   id        String   @id @default(cuid())

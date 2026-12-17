@@ -1,7 +1,7 @@
 "use client";
 
 /**
- * Schema-driven block form (Phase 8, decision docs/decisions/0004).
+ * Schema-driven block form (Phase 8, decision progress-status/00-project-foundation/decisions/0004-cms-block-editor.md).
  *
  * Renders the fields described by the BlockFormSpec registry; nested
  * structures (tables, vocabulary) get small dedicated editors. On submit

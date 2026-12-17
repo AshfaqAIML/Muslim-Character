@@ -1,0 +1,102 @@
+# Progress and Status Dashboard
+
+**Last reconciled:** 17 December 2026
+**Overall status:** The website roadmap records Phases 1–8 of 15 as complete. Curriculum and manuscript work remains in draft/review stages; no book publication or qualified scholarly approval is recorded.
+
+This dashboard is the current navigation and status index. A listed title, outline,
+online citation locator, or draft does not by itself mean that a course, book, or
+reference is complete, approved, verified, or published. Statuses below describe
+the evidence currently present in this repository.
+
+## Status definitions
+
+| Status | Meaning |
+|---|---|
+| **Planned** | An intended work item is recorded, but substantive work has not started. |
+| **Not started** | No work artifact or activity is recorded yet. |
+| **In progress** | Work is underway; required deliverables or review gates remain. |
+| **Draft completed** | A draft artifact or draft set exists; approval and publication are not implied. |
+| **Under scholarly review** | A qualified human scholarly review is actively documented. |
+| **Under educational review** | An educator's review is actively documented. |
+| **Under editorial review** | A language or editorial review is actively documented. |
+| **Approved** | The required human decision and evidence are recorded. |
+| **Published** | A versioned public release is recorded. |
+| **Archived** | Retained for history or audit, and not an active instruction. |
+
+No artifact is labelled as under review, approved, verified, or published unless
+the repository contains evidence for that state. Where work is merely awaiting
+review, it remains **In progress** or **Draft completed**.
+
+## Current status by workstream
+
+| Workstream | Status | Evidence and next gate |
+|---|---|---|
+| Project architecture | **In progress** | The web platform is actively developed; foundation and platform architecture documents are available in [project foundation](./00-project-foundation/). Review the [status reconciliation](./00-project-foundation/STATUS-RECONCILIATION.md) before treating older snapshots as current. |
+| Curriculum architecture | **Draft completed** | Five-school framework, catalogue, outcomes, dependencies, and pathways are documented in [curriculum architecture](./01-curriculum-architecture/). Formal curriculum approval is not recorded. |
+| Schools and subjects | **In progress** | The platform roadmap reports a 36-course planned catalogue across Schools A–E. Planned entries are not completed courses; course-ID/title mappings remain unresolved. |
+| Individual books and textbooks | **In progress** | See the book-by-book table below. None is published or recorded as approved. |
+| Family education series | **Planned** | Scope for 14 proposed volumes is documented in [family-series](./02-books-and-learning-content/family-series/); manuscript production and required reviews are not recorded. |
+| Scholarly references | **In progress** | Frameworks and book-specific locator checks exist. Printed-edition collation and qualified scholarly approval remain outstanding; see [research and references](./03-scholarly-research-and-references/). |
+| Templates and prompts | **Draft completed** | A resource set exists in the [teaching and generation toolkit](./04-teaching-and-generation-toolkit/). Completion of the files does not establish that each has been tested or approved. |
+| Assessments and quality assurance | **In progress** | A02 cumulative assessment and chapter answer keys are drafts; book-specific review gates remain. See [assessment and QA](./05-assessment-and-quality-assurance/). |
+| Publishing and translation | **Not started** | Procedures and translation guidance are collected in [publishing and production](./06-publishing-and-production/); no publication package or completed translation release is recorded. |
+
+## School and subject progress
+
+The five-school framework and the 36-course planned catalogue are not evidence
+that every subject manuscript has begun. The catalogue's course-ID conflicts
+are recorded in the [reconciliation note](./00-project-foundation/STATUS-RECONCILIATION.md).
+
+| School | Subject area | Status | Repository evidence |
+|---|---|---|---|
+| A | Foundations of Islam and Muslim Identity | **In progress** | A02 has a complete first-draft chapter set and assessment draft; YE-01 has child-edition drafts. A01/A02 course mapping remains unresolved. |
+| B | Character, Spirituality and Personal Development | **Planned** | Course titles and architecture are catalogued; no active manuscript workspace is recorded for this school. |
+| C | Muslim Family and Relationships | **Planned** | Proposed family-series scope exists; no book manuscript is recorded. |
+| D | Islam and the Modern World | **Planned** | Course titles are catalogued; no active manuscript workspace is recorded for this school. |
+| E | Islamic Civilisation, Leadership and the Future | **Planned** | Course titles are catalogued; no active manuscript workspace is recorded for this school. |
+
+See the [master curriculum catalogue](./01-curriculum-architecture/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md)
+and [course directory](./01-curriculum-architecture/courses/README.md) for course
+and subject-level plans. A catalogue entry remains **Planned** until substantive
+work and its required review gates are evidenced.
+
+## Books and active manuscript work
+
+| Book/course | Repository evidence | Current status | Remaining gates |
+|---|---|---|---|
+| A02 — Foundations of Iman | 12 chapter drafts, 12 answer keys, cumulative assessment draft, and three online locator-check batches. [Completion record](./02-books-and-learning-content/textbooks/A02-FOUNDATIONS-OF-IMAN/A02-COMPLETION-STATUS_v1.0.md) | **Draft completed** | Printed-source and translation collation, qualified scholarly and educational review, and publication approval. |
+| YE-01 — My First Journey to Knowing Allah | 12 child-edition editorial drafts and answer keys, plus source recovery and editorial audit records. [Completion record](./02-books-and-learning-content/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/YE-01-COMPLETION-STATUS_v1.0.md) | **Draft completed** | Final sequence acceptance, source/translation collation, copy-edit, age-level and qualified scholarly review. |
+| YE-03 — My Beloved Prophet Muhammad ﷺ | Twelve chapter drafts and twelve answer keys; Chapters 1–6 are synced to the digital reader as labelled drafts. [Completion record](./02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/YE-03-COMPLETION-STATUS_v1.0.md) | **In progress** | Resolve parent-course mapping, sync Chapters 7–12, draft completion work is complete, then complete source, educational, safeguarding, and qualified scholarly review. |
+
+The shared catalogue has 50 proposed core volumes and supplementary resources,
+but these planning entries are not manuscript-completion claims. The separate
+course-title and book-title catalogues have a documented A01/A02 mapping
+discrepancy; consult the [status reconciliation](./00-project-foundation/STATUS-RECONCILIATION.md).
+
+## Website implementation
+
+The latest detailed roadmap in the repository records **Phases 1–8 complete**
+and Phases 9–15 not started. This status concerns software implementation and
+does not imply scholarly review or publication of educational content. See the
+[platform development roadmap](./00-project-foundation/platform/DEVELOPMENT_ROADMAP.md).
+
+## Navigation
+
+| Directory | Contents |
+|---|---|
+| [00 — Project foundation](./00-project-foundation/) | Project charter, architecture, platform engineering documents, decisions, governance context, and reconciliation notes |
+| [01 — Curriculum architecture](./01-curriculum-architecture/) | Master curriculum, catalogues, outcomes, dependencies, course index, and pathways |
+| [02 — Books and learning content](./02-books-and-learning-content/) | Textbooks, manuscripts, family education, books index, and role-model resources |
+| [03 — Scholarly research and references](./03-scholarly-research-and-references/) | Source frameworks, verification policies, reference registers, and bibliographic resources |
+| [04 — Teaching and generation toolkit](./04-teaching-and-generation-toolkit/) | Prompts, reusable templates, editorial standards, and teaching resources |
+| [05 — Assessment and quality assurance](./05-assessment-and-quality-assurance/) | Assessment framework, question/answer materials, and QA resources |
+| [06 — Publishing and production](./06-publishing-and-production/) | Production procedures, assets and attribution, publication workspace, and translations |
+| [07 — Governance and safeguarding](./07-governance-and-safeguarding/) | Safeguarding and contributor/governance material |
+| [08 — Project management](./08-project-management/) | Roadmaps, milestones, risks, and project planning |
+| [09 — Progress tracking](./09-progress-tracking/) | This dashboard's supporting status records, pending work, and migration ledger |
+
+## Audit and migration record
+
+- [Status and authority reconciliation](./00-project-foundation/STATUS-RECONCILIATION.md) records conflicting source documents without silently selecting an unsupported curriculum interpretation.
+- [Migration report and file-by-file mapping](./09-progress-tracking/MIGRATION-REPORT.md) records counts, exact duplicate handling, preserved assets, and old-to-new paths.
+- Historical status snapshots are retained under `09-progress-tracking/historical/` and are not current status authorities.

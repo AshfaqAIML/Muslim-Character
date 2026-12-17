@@ -1,6 +1,6 @@
 /**
  * Interim administration access (Phase 8, decision
- * docs/decisions/0005-interim-admin-access.md).
+ * progress-status/00-project-foundation/decisions/0005-interim-admin-access.md).
  *
  * Until accounts arrive in Phase 10, the administration area is entered
  * with a single access key held in the ADMIN_ACCESS_KEY environment

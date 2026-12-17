@@ -6,7 +6,7 @@ export const metadata: Metadata = {
 
 /**
  * Phase 2 route stub: the student dashboard is designed in
- * INFORMATION_ARCHITECTURE.md §4.12 and implemented in Phase 10.
+ * progress-status/00-project-foundation/platform/INFORMATION_ARCHITECTURE.md §4.12 and implemented in Phase 10.
  */
 export default function DashboardPage() {
   return (
@@ -18,7 +18,7 @@ export default function DashboardPage() {
       <p className="max-w-md text-base leading-relaxed text-neutral-600">
         The authenticated student area — My Learning, courses, books, bookmarks,
         assessments and settings — is implemented in Phase 10 of the roadmap.
-        See INFORMATION_ARCHITECTURE.md for the complete design.
+        See progress-status/00-project-foundation/platform/INFORMATION_ARCHITECTURE.md for the complete design.
       </p>
     </main>
   );
