@@ -9,7 +9,7 @@
 
 ## موجودہ حیثیت
 
-YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل تا باب ہشتم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔
+YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل تا باب نہم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔
 
 یہ ابتدائی مسودہ ہے؛ کتاب کو مطبوعہ مصادر سے مکمل طور پر collate، علماء سے منظور یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -49,6 +49,9 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 - [Chapter 8 — آخرت اور قیامت پر ایمان](./chapters/CHAPTER-08-BELIEF-IN-AKHIRAH.md)
 - [Chapter 8 answer key](./chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
 - [Chapter 8 visual — Belief in Akhirah](./assets/YE04-CH08-BELIEF-IN-AKHIRAH.svg)
+- [Chapter 9 — جنت، جہنم اور اللہ تعالیٰ کا انصاف](./chapters/CHAPTER-09-JANNAH-JAHANNAM-MERCY-JUSTICE.md)
+- [Chapter 9 answer key](./chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Chapter 9 visual — Jannah, Jahannam, Mercy and Justice](./assets/YE04-CH09-JANNAH-JAHANNAM-MERCY-JUSTICE.svg)
 - [Visual assets and credits](./assets/README.md)
 
 ## Editorial rules
@@ -65,4 +68,4 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 
 ## Next production sequence
 
-Continue Chapter 9 — جنت، جہنم اور اللہ تعالیٰ کا انصاف — with a complete Urdu manuscript and separate answer key. Keep the lesson balanced, hopeful and age-appropriate; avoid frightening descriptions and speculative details.
+Continue Chapter 10 — تقدیر پر ایمان اور ہماری کوشش — with a complete Urdu manuscript and separate answer key. Explain Allah's knowledge and decree alongside human responsibility, choice and effort; do not teach fatalism or oversimplify difficult theological questions.
