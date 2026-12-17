@@ -16,6 +16,7 @@
 | [YE04-CH06-BELIEF-IN-PROPHETS.svg](./YE04-CH06-BELIEF-IN-PROPHETS.svg) | 6 | Shows, without depicting Prophets, the basic path of divine guidance and the call to worship Allah and do good. | Original project-created SVG. |
 | [YE04-CH07-FINALITY-OF-PROPHETHOOD.svg](./YE04-CH07-FINALITY-OF-PROPHETHOOD.svg) | 7 | Summarises the Qur'anic and Hadith foundations of the finality of Prophethood without depicting the Prophet ﷺ. | Original project-created SVG. |
 | [YE04-CH08-BELIEF-IN-AKHIRAH.svg](./YE04-CH08-BELIEF-IN-AKHIRAH.svg) | 8 | Shows the broad sequence of worldly life, death, resurrection, accountability and divine justice without depicting unseen scenes. | Original project-created SVG. |
+| [YE04-CH09-JANNAH-JAHANNAM-MERCY-JUSTICE.svg](./YE04-CH09-JANNAH-JAHANNAM-MERCY-JUSTICE.svg) | 9 | Summarises Paradise, the warning of Hell, Allah's mercy and justice using words and references only; no unseen scenes. | Original project-created SVG. |
 
 ## Visual quality notes
 
