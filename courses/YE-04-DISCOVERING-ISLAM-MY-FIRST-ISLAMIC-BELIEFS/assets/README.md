@@ -4,6 +4,8 @@
 **Age range:** 7–10  
 **Policy:** Use original, non-depictive teaching visuals. Do not depict Prophets, angels or unseen beings.
 
+| [YE04-CH04-BELIEF-IN-ANGELS.svg](./YE04-CH04-BELIEF-IN-ANGELS.svg) | 4 | Summarises sourced introductory facts about angels without depicting angels or unseen beings. | Original project-created SVG. |
+
 ## Original SVG visuals
 
 | Asset | Chapter | Learning purpose | Credit |
