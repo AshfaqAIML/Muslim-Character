@@ -172,8 +172,8 @@
 
 ## ماخذی نوٹ اور تدوینی احتیاط
 
-- **سیرۃ ابن ہشام، ابن اسحاق کی روایت، باب: ذکر الهجرة الأولى إلى أرض الحبشة:** پہلی ہجرت، حبشہ کی طرف روانگی اور ابتدائی مہاجرین کے تذکروں کے لیے بنیادی سیرتی locator۔ دستیاب آن لائن edition index میں طٰہٰ عبد الرؤوف سعد کی ترتیب کے مطابق جلد 1، صفحہ 280 سے جلد 2، صفحہ 17 تک کا حصہ بتایا گیا ہے۔ یہ صفحہ جاتی locator صرف اسی edition کی شناخت کے ساتھ قابلِ استعمال ہے؛ منتخب مطبوعہ نسخہ ابھی لاک نہیں ہوا۔
-- **سیرۃ ابن ہشام، باب: إرسال قريش إلى الحبشة في طلب المهاجرين إليها:** قریش کے نمائندوں، نجاشی کے دربار اور حضرت جعفر رضی اللہ عنہ کی گفتگو کے لیے بنیادی سیرتی locator۔ دستیاب فہرست میں السقّا edition، جلد 1، صفحات 333–338 اور طٰہٰ عبد الرؤوف edition میں متعلقہ حصہ الگ جگہ درج ہے۔ اصل متن، سندی/روایتی حیثیت اور متبادل متون کا مقابلہ باقی ہے۔
+- **سیرۃ ابن ہشام، ابن اسحاق کی روایت، طٰہٰ عبد الرؤوف edition، باب: ذكر الهجرة الأولى إلى أرض الحبشة:** پہلی ہجرتِ حبشہ اور ابتدائی مہاجرین کے لیے براہِ راست locator؛ جلد 1 صفحہ 280 سے جلد 2 صفحہ 17۔ یہ طٰہٰ عبد الرؤوف edition ہے، السقّا edition نہیں۔ منتخب مطبوعہ نسخہ ابھی لاک نہیں ہوا۔
+- **سیرۃ ابن ہشام، السقّا edition، باب: إرسال قريش إلى الحبشة في طلب المهاجرين إليها:** قریش کے نمائندوں اور نجاشی کے دربار سے متعلق روایت؛ جلد 1 صفحات 333–338۔ یہ پہلے migration section سے الگ باب ہے۔ اصل متن، روایت کی حیثیت اور متبادل متون کا مقابلہ باقی ہے۔
 - **ابن اسحاق، السیر والمغازی، روایت یونس بن بکیر، وفد قریش إلى الحبشة:** قریش کے وفد سے متعلق ایک اضافی تاریخی متن کا locator؛ صفحہ 167–170، مگر منتخب edition اور اصل عبارت کی براہِ راست collation باقی ہے۔
 - **قرآن، سورۃ النحل 16:41–42:** ظلم کے بعد ہجرت کرنے والوں، صبر اور اللہ تعالیٰ پر توکل کا عمومی قرآنی بیان۔ ان آیات کو حبشہ کی ہجرت کی مخصوص تاریخی رپورٹ کا واحد ثبوت نہیں بنایا گیا۔
 - **قرآن، سورۃ مریم 19:16–36:** حضرت مریم اور حضرت عیسیٰ علیہما السلام کے متعلق آیات؛ سیرت کی روایت میں حضرت جعفر رضی اللہ عنہ کی تلاوت کے موضوع سے متعلق قرآنی مقام۔ خود آیات تاریخی مجلس یا نجاشی کے ردِعمل کی خبر نہیں دیتیں۔
@@ -184,8 +184,9 @@
 
 ## آن لائن ابتدائی locators
 
-- [Ibn Hisham — The first emigration to Abyssinia and related passages](https://hadits.net/sirah/quraysh-envoys-to-negus)
-- [Ibn Hisham / Ibn Ishaq — Quraysh's embassy to the Negus](https://hadits.net/sirah/quraysh-envoys-to-negus)
+- [Ibn Hisham, Ṭāhā ʿAbd al-Raʾūf edition — First emigration to Abyssinia, vol. 1 pp. 280–vol. 2 p. 17](https://hadits.net/sirah/books/ibn-hisham-taha/275)
+- [Ibn Hisham, al-Saqqa edition — Quraysh's embassy to the Negus, vol. 1 pp. 333–338](https://hadits.net/sirah/books/ibn-hisham/356)
+- [Ibn Ishaq, as transmitted by Yunus ibn Bukayr — Quraysh's delegation to Abyssinia, pp. 167–170](https://hadits.net/sirah/books/ibn-ishaq/159)
 - [Qur'an 16:41–42 — Migration, patience and reliance upon Allah](https://quran.com/an-nahl/41-42)
 - [Qur'an 19:16–36 — Maryam and Isa عليهما السلام](https://quran.com/maryam/16-36)
 - [Görke and Schoeler — From the Persecutions in Mecca to the Hiǧra](https://www.cambridge.org/core/books/abs/earliest-writings-on-the-life-of-muhammad/from-the-persecutions-in-mecca-to-the-higra/014DF26B00FA61A0B0B9D32DFFD83B23)
