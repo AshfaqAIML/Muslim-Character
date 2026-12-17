@@ -123,4 +123,4 @@ Young Explorers کے عمر پر مبنی راستے میں YE-03 کا عنوا�
 - [YE-03 کا تعارف اور موجودہ کیفیت](./README.md)
 - [سیرت کے دائرۂ کار اور ماخذی منصوبے کا جائزہ](./reviews/YE-03-SCOPE-AND-SOURCE-REVIEW_v1.0.md)
 - [مکمل ہونے کی کیفیت](./YE-03-COMPLETION-STATUS_v1.0.md)
-- [مرکزی باقی کاموں کا ریکارڈ](../../../09-progress-tracking/PENDING-WORK.md)
+- [مرکزی باقی کاموں کا ریکارڈ](../../progress-status/09-progress-tracking/PENDING-WORK.md)

@@ -10,7 +10,7 @@ Phase 7 (library and reader) needs readable content. The only authored book
 in the project is the A02 course book — *ایمان کی بنیادیں: مسلمان کیا عقیدہ
 رکھتے ہیں؟* — whose chapters 1–9 exist as preserved editorial manuscripts in
 the repository
-(`progress-status/02-books-and-learning-content/textbooks/A02-FOUNDATIONS-OF-IMAN/chapters/`),
+(`courses/A02-FOUNDATIONS-OF-IMAN/chapters/`),
 pushed by the curriculum owner with chapter-end references and an explicit
 per-chapter status: *editorial draft; references recorded, but final
 publication and scholarly review outstanding.* (Chapters 10–12 were drafted

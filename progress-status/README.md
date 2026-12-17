@@ -56,7 +56,7 @@ are recorded in the [reconciliation note](./00-project-foundation/STATUS-RECONCI
 | E | Islamic Civilisation, Leadership and the Future | **Planned** | Course titles are catalogued; no active manuscript workspace is recorded for this school. |
 
 See the [master curriculum catalogue](./01-curriculum-architecture/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md)
-and [course directory](./01-curriculum-architecture/courses/README.md) for course
+and [course directory](../courses/README.md) for course
 and subject-level plans. A catalogue entry remains **Planned** until substantive
 work and its required review gates are evidenced.
 
@@ -64,9 +64,9 @@ work and its required review gates are evidenced.
 
 | Book/course | Repository evidence | Current status | Remaining gates |
 |---|---|---|---|
-| A02 — Foundations of Iman | 12 chapter drafts, 12 answer keys, cumulative assessment draft, and three online locator-check batches. [Completion record](./02-books-and-learning-content/textbooks/A02-FOUNDATIONS-OF-IMAN/A02-COMPLETION-STATUS_v1.0.md) | **Draft completed** | Printed-source and translation collation, qualified scholarly and educational review, and publication approval. |
-| YE-01 — My First Journey to Knowing Allah | 12 child-edition editorial drafts and answer keys, plus source recovery and editorial audit records. [Completion record](./02-books-and-learning-content/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/YE-01-COMPLETION-STATUS_v1.0.md) | **Draft completed** | Final sequence acceptance, source/translation collation, copy-edit, age-level and qualified scholarly review. |
-| YE-03 — My Beloved Prophet Muhammad ﷺ | Twelve chapter drafts and twelve answer keys; Chapters 1–6 are synced to the digital reader as labelled drafts. [Completion record](./02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/YE-03-COMPLETION-STATUS_v1.0.md) | **In progress** | Resolve parent-course mapping, sync Chapters 7–12, draft completion work is complete, then complete source, educational, safeguarding, and qualified scholarly review. |
+| A02 — Foundations of Iman | 12 chapter drafts, 12 answer keys, cumulative assessment draft, and three online locator-check batches. [Completion record](../courses/A02-FOUNDATIONS-OF-IMAN/A02-COMPLETION-STATUS_v1.0.md) | **Draft completed** | Printed-source and translation collation, qualified scholarly and educational review, and publication approval. |
+| YE-01 — My First Journey to Knowing Allah | 12 child-edition editorial drafts and answer keys, plus source recovery and editorial audit records. [Completion record](../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/YE-01-COMPLETION-STATUS_v1.0.md) | **Draft completed** | Final sequence acceptance, source/translation collation, copy-edit, age-level and qualified scholarly review. |
+| YE-03 — My Beloved Prophet Muhammad ﷺ | Twelve chapter drafts and twelve answer keys; Chapters 1–6 are synced to the digital reader as labelled drafts. [Completion record](../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/YE-03-COMPLETION-STATUS_v1.0.md) | **In progress** | Resolve parent-course mapping, sync Chapters 7–12, draft completion work is complete, then complete source, educational, safeguarding, and qualified scholarly review. |
 
 The shared catalogue has 50 proposed core volumes and supplementary resources,
 but these planning entries are not manuscript-completion claims. The separate
@@ -86,7 +86,8 @@ does not imply scholarly review or publication of educational content. See the
 |---|---|
 | [00 — Project foundation](./00-project-foundation/) | Project charter, architecture, platform engineering documents, decisions, governance context, and reconciliation notes |
 | [01 — Curriculum architecture](./01-curriculum-architecture/) | Master curriculum, catalogues, outcomes, dependencies, course index, and pathways |
-| [02 — Books and learning content](./02-books-and-learning-content/) | Textbooks, manuscripts, family education, books index, and role-model resources |
+| [Course manuscripts](../courses/README.md) | Active course workspaces, chapters, answer keys, assessments, source records, reviews, and assets |
+| [02 — Books and learning content](./02-books-and-learning-content/) | Book catalogue, family education, and role-model resources |
 | [03 — Scholarly research and references](./03-scholarly-research-and-references/) | Source frameworks, verification policies, reference registers, and bibliographic resources |
 | [04 — Teaching and generation toolkit](./04-teaching-and-generation-toolkit/) | Prompts, reusable templates, editorial standards, and teaching resources |
 | [05 — Assessment and quality assurance](./05-assessment-and-quality-assurance/) | Assessment framework, question/answer materials, and QA resources |
@@ -98,5 +99,6 @@ does not imply scholarly review or publication of educational content. See the
 ## Audit and migration record
 
 - [Status and authority reconciliation](./00-project-foundation/STATUS-RECONCILIATION.md) records conflicting source documents without silently selecting an unsupported curriculum interpretation.
-- [Migration report and file-by-file mapping](./09-progress-tracking/MIGRATION-REPORT.md) records counts, exact duplicate handling, preserved assets, and old-to-new paths.
+- [Migration report and file-by-file mapping](./09-progress-tracking/MIGRATION-REPORT.md) records the original documentation reorganisation; active manuscripts are now maintained in [`courses/`](../courses/README.md).
+- [Course-content relocation record](./09-progress-tracking/COURSE-CONTENT-MIGRATION.md) documents the move of all active course workspaces and its file-by-file map.
 - Historical status snapshots are retained under `09-progress-tracking/historical/` and are not current status authorities.

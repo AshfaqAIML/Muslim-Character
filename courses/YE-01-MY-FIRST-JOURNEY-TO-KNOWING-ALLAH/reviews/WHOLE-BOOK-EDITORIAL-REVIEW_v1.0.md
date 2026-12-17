@@ -113,6 +113,6 @@ The book specification was rewritten so its table of contents matches the chapte
 - [Qur'an and Hadith reference review](../QURAN_AND_HADITH_REFERENCE_REVIEW_v1.0.md)
 - [Working chapter drafts and answer keys](../edition-drafts/README.md)
 - [YE-01 completion status](../YE-01-COMPLETION-STATUS_v1.0.md)
-- [Central pending-work tracker](../../../../09-progress-tracking/PENDING-WORK.md)
+- [Central pending-work tracker](../../../progress-status/09-progress-tracking/PENDING-WORK.md)
 
 **Final status:** The first consistency pass is recorded and its listed editorial fixes are committed. This is not a final proofread, printed-source collation, scholarly approval or publication sign-off.

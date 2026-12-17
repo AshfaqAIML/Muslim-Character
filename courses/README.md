@@ -2,7 +2,7 @@
 
 This is the main learner-facing and editor-facing course directory. Use the permanent course IDs from the Master Curriculum Catalogue. Open a course workspace to see its chapters, answer keys, assessments, source registers and review status.
 
-**Course home:** [Books & Manuscript Catalogue](../../02-books-and-learning-content/books/README.md) · [Live Course Progress](../../09-progress-tracking/course-status.md)
+**Course home:** [Books & Manuscript Catalogue](../progress-status/02-books-and-learning-content/books/README.md) · [Live Course Progress](../progress-status/09-progress-tracking/course-status.md)
 
 ## Course structure
 
@@ -12,13 +12,13 @@ The programme contains five schools and 36 permanent parent courses. The core pl
 
 | ID | Course | Planned volumes | Current content status | Course workspace / next step |
 |---|---|---:|---|---|
-| A01 | Knowing Allah | 1 | 12/12 YE-01 child-edition chapters drafted; review pending | [YE-01](../../02-books-and-learning-content/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/README.md) |
-| A02 | Foundations of Iman | 1 | 12/12 chapters and answer keys drafted; review pending | [A02](../../02-books-and-learning-content/textbooks/A02-FOUNDATIONS-OF-IMAN/README.md) |
+| A01 | Knowing Allah | 1 | 12/12 YE-01 child-edition chapters drafted; review pending | [YE-01](YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/README.md) |
+| A02 | Foundations of Iman | 1 | 12/12 chapters and answer keys drafted; review pending | [A02](A02-FOUNDATIONS-OF-IMAN/README.md) |
 | A03 | Understanding Islam | 1 | Planned; no manuscript workspace found | Create course workspace after content commissioning |
 | A04 | Qur'anic Sciences | 1 | Planned; no manuscript workspace found | Create course workspace after content commissioning |
 | A05 | Tafsir and Thematic Study | 3 | Planned; no manuscript workspace found | Plan three volumes |
 | A06 | Hadith and Sunnah | 2 | Planned; no manuscript workspace found | Plan two volumes |
-| A07 | Seerah and Shama'il | 3 | YE-03 child edition 2/12 chapters drafted; review pending | [YE-03](../../02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) |
+| A07 | Seerah and Shama'il | 3 | YE-03 child edition 2/12 chapters drafted; review pending | [YE-03](YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) |
 | A08 | Hanafi Fiqh | 3 | Planned; no manuscript workspace found | Plan three volumes |
 | B01 | Akhlaq | 1 | Planned; no manuscript workspace found | Planned |
 | B02 | Adab | 1 | Planned; no manuscript workspace found | Planned |
@@ -51,7 +51,7 @@ The programme contains five schools and 36 permanent parent courses. The core pl
 
 ## Current production
 
-[Open the live course status dashboard](../../09-progress-tracking/course-status.md) for the chapter-by-chapter inventory of YE-01, A02 and YE-03, including separate answer-key links and the remaining review gates.
+[Open the live course status dashboard](../progress-status/09-progress-tracking/course-status.md) for the chapter-by-chapter inventory of YE-01, A02 and YE-03, including separate answer-key links and the remaining review gates.
 
 ## Content-status definitions
 
@@ -66,7 +66,7 @@ A course can have all chapter drafts and still be incomplete as a textbook. Scho
 
 ## How to work through the repository
 
-1. Open the [Books & Manuscript Catalogue](../../02-books-and-learning-content/books/README.md) to understand the complete course and age-pathway plan.
+1. Open the [Books & Manuscript Catalogue](../progress-status/02-books-and-learning-content/books/README.md) to understand the complete course and age-pathway plan.
 2. Open a course workspace from the table above.
 3. Use its chapter index or README to follow the numbered sequence.
 4. Use the separate answer key after completing a chapter's exercises.

@@ -8,7 +8,7 @@
 
 ## Central pending-work tracker
 
-The active A01 / YE-01 tasks are maintained in the repository-level [PENDING-WORK.md](../../../09-progress-tracking/PENDING-WORK.md). That tracker keeps the twelve-chapter child-edition plan, chapter rewrites, source restoration, reference collation and review gates together.
+The active A01 / YE-01 tasks are maintained in the repository-level [PENDING-WORK.md](../../progress-status/09-progress-tracking/PENDING-WORK.md). That tracker keeps the twelve-chapter child-edition plan, chapter rewrites, source restoration, reference collation and review gates together.
 
 ## What has been completed in the repository
 

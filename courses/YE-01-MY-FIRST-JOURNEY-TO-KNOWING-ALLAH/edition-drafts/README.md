@@ -8,7 +8,7 @@
 
 ## Pending work
 
-See the repository-level [PENDING-WORK.md](../../../../09-progress-tracking/PENDING-WORK.md), under **A01 — Knowing Allah**, for the complete task list and current work sequence. The first whole-book consistency findings are recorded in the [YE-01 editorial review](../reviews/WHOLE-BOOK-EDITORIAL-REVIEW_v1.0.md).
+See the repository-level [PENDING-WORK.md](../../../progress-status/09-progress-tracking/PENDING-WORK.md), under **A01 — Knowing Allah**, for the complete task list and current work sequence. The first whole-book consistency findings are recorded in the [YE-01 editorial review](../reviews/WHOLE-BOOK-EDITORIAL-REVIEW_v1.0.md).
 
 ## Edited chapter drafts
 

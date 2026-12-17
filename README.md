@@ -17,9 +17,14 @@ Use the **[Progress and Status Dashboard](./progress-status/README.md)** for the
 current project status, navigation, book-by-book progress, review gates, and
 documented unresolved conflicts.
 
-The `progress-status/` directory is the central home for the project's
-documentation and content resources. Its [migration report](./progress-status/09-progress-tracking/MIGRATION-REPORT.md)
-records the repository reorganisation and preservation checks.
+Project planning, curriculum architecture, references, teaching resources,
+publishing guidance, and status records live in `progress-status/`. Active
+course manuscripts, chapters, answer keys, assessments, source records, reviews,
+and course assets live in [`courses/`](./courses/README.md). The original
+[repository migration report](./progress-status/09-progress-tracking/MIGRATION-REPORT.md)
+records the earlier documentation reorganisation; the
+[course relocation record](./progress-status/09-progress-tracking/COURSE-CONTENT-MIGRATION.md)
+documents the current manuscript location.
 
 ## Web platform
 
@@ -42,6 +47,6 @@ verification, and deployment instructions.
 ## Repository-level files
 
 `CONTRIBUTING.md` describes contribution expectations, `CHANGELOG.md` records
-changes, and `LICENSE-STATUS.md` records licensing information. The project's
-curriculum, manuscripts, references, prompts, templates, publishing resources,
-and status records are linked from the central dashboard.
+changes, and `LICENSE-STATUS.md` records licensing information. Use the
+[course directory](./courses/README.md) for manuscripts and the central
+dashboard for project planning and status.

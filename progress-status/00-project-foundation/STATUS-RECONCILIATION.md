@@ -20,7 +20,7 @@ source documents remain available for the relevant workstream.
 
 ## Exact duplicate found
 
-`02-books-and-learning-content/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/MASTER_TEXTBOOK_GENERATION_PROMPT_v1.0.md`
+`courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/MASTER_TEXTBOOK_GENERATION_PROMPT_v1.0.md`
 was byte-identical to
 `04-teaching-and-generation-toolkit/prompts/PROMPT-05-MASTER-TEXTBOOK-GENERATION.md`.
 The shared toolkit prompt is retained as canonical; the course-folder duplicate
