@@ -80,6 +80,14 @@ Include where relevant:
 | Qualified scholarly review | Pending |
 | Final textbook | Not complete |
 
+## A02 — Final assessment and course audit
+
+- [Cumulative final assessment, version 1.0](./assessments/A02-FINAL-ASSESSMENT_v1.0.md) — 80-mark assessment covering all twelve chapters.
+- [Cumulative assessment answer key, version 1.0](./assessments/A02-FINAL-ASSESSMENT-ANSWER-KEY_v1.0.md) — suggested answers and marking guidance.
+- [Whole-course structural and editorial audit, version 1.0](./A02-WHOLE-COURSE-EDITORIAL-AUDIT_v1.0.md) — records repository completeness and the remaining publication blockers.
+
+**Course status:** All twelve chapters and chapter answer keys are drafted. The cumulative assessment and structural audit are drafted. Printed-source verification, qualified scholarly review, age-level review and publication approval remain pending.
+
 ## Governing project documents
 
 - docs/MASTER_PROJECT_CHARTER_v1.0.md
