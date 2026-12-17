@@ -13,6 +13,10 @@ prompt library and publishing templates.
 > to be described as religiously verified or scholar-approved until the documented review
 > process has been completed by qualified people.
 
+## Curriculum work tracker
+
+The central [PENDING-WORK.md](./PENDING-WORK.md) records outstanding tasks by course, including source editions, manuscript rewrites, scholarly review and publication gates. The current active content focus is A01 / YE-01.
+
 ## What is in this repository
 
 | Path | Contents |
