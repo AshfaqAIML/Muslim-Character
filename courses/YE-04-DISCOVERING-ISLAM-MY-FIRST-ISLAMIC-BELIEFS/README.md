@@ -9,7 +9,7 @@
 
 ## موجودہ حیثیت
 
-YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل تا باب ششم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔
+YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل تا باب ہفتم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔
 
 یہ ابتدائی مسودہ ہے؛ کتاب کو مطبوعہ مصادر سے مکمل طور پر collate، علماء سے منظور یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -43,6 +43,9 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 - [Chapter 6 — انبیاء اور رسولوں پر ایمان](./chapters/CHAPTER-06-BELIEF-IN-PROPHETS.md)
 - [Chapter 6 answer key](./chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
 - [Chapter 6 visual — Belief in Prophets](./assets/YE04-CH06-BELIEF-IN-PROPHETS.svg)
+- [Chapter 7 — حضرت محمد ﷺ اللہ تعالیٰ کے آخری نبی ہیں](./chapters/CHAPTER-07-FINALITY-OF-PROPHETHOOD.md)
+- [Chapter 7 answer key](./chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Chapter 7 visual — Finality of Prophethood](./assets/YE04-CH07-FINALITY-OF-PROPHETHOOD.svg)
 - [Visual assets and credits](./assets/README.md)
 
 ## Editorial rules
@@ -59,4 +62,4 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 
 ## Next production sequence
 
-Continue Chapter 7 — حضرت محمد ﷺ اللہ تعالیٰ کے آخری نبی ہیں — with a complete Urdu manuscript and separate answer key. Refer to YE-03 for Seerah and Shama'il, and focus this chapter on the finality of Prophethood.
+Continue Chapter 8 — آخرت اور قیامت پر ایمان — with a complete Urdu manuscript and separate answer key. Keep the lesson hopeful and age-appropriate, covering the Last Day, resurrection and accountability without frightening detail.
