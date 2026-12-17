@@ -57,7 +57,7 @@ These are age-specific books mapped to parent courses; they are not extra perman
 |---|---|---|---|
 | YE-01 | My First Journey to Knowing Allah | Year One · Term One | 12/12 chapter drafts; review pending |
 | YE-03 | My Beloved Prophet Muhammad ﷺ | Year One · Term Three | 12/12 chapter drafts and answer keys; PAUSED with handover saved |
-| YE-04 | Discovering Islam: My First Islamic Beliefs | Year One · Term Four | 1/12 chapter and answer key drafted; active production |
+| YE-04 | Discovering Islam: My First Islamic Beliefs | Year One · Term Four | 2/12 chapters and separate answer keys drafted; active production |
 | YE-02, YE-05–08 | Other Young Explorers titles | As listed in pathway plan | Planned / no workspace in this snapshot |
 
 ## Current production
@@ -83,4 +83,4 @@ A course can have all chapter drafts and still be incomplete as a textbook. Scho
 4. Use the separate answer key after completing a chapter's exercises.
 5. Check the live dashboard and course-specific completion status before describing a course as complete.
 
-**Current content-production workstream:** YE-04 — *Discovering Islam: My First Islamic Beliefs*. Chapter 1 and its separate answer key are drafted. Continue with Chapter 2, then update the chapter index, completion record and live dashboard. YE-03 is paused with a saved handover.
+**Current content-production workstream:** YE-04 — *Discovering Islam: My First Islamic Beliefs*. Chapters 1–2 and their separate answer keys are drafted. Continue with Chapter 3, then update the chapter index, completion record and live dashboard. YE-03 is paused with a saved handover.
