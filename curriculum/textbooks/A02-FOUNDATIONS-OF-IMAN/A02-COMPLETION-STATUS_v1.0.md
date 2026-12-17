@@ -12,7 +12,8 @@
 
 - The 12-chapter course sequence was transferred from the Master Curriculum Catalogue.
 - A chapter-end reference requirement was established for every A02 chapter.
-- Chapters 1–12 have been drafted in Urdu with answer keys and chapter-end references.\n- Source verification Batch 01 completed online locator and subject-alignment checks for Qur'anic and Hadith references in Chapters 1–4. The Muslim 35a and Bukhari 4857 locators were refined; printed editions, Kanz-ul-Iman comparison and qualified scholarly review remain pending.
+- Chapters 1–12 have been drafted in Urdu with answer keys and chapter-end references.
+- Source verification Batch 01 completed online locator and subject-alignment checks for Qur'anic and Hadith references in Chapters 1–4. The Muslim 35a and Bukhari 4857 locators were refined; printed editions, Kanz-ul-Iman comparison and qualified scholarly review remain pending.
 - Chapter 2 was aligned to A01 so it does not repeat the full Knowing Allah textbook.
 - Chapter 3 distinguishes Iblis from the angels in accordance with Qur'an 18:50.
 - Chapter 4 introduces the revealed books named in the Qur'an: Tawrat, Injil, Zabur and the scrolls of Ibrahim and Musa.
