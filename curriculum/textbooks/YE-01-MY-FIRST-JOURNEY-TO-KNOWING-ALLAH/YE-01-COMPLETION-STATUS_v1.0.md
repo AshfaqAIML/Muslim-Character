@@ -4,7 +4,7 @@
 **Course:** A01 — Knowing Allah  
 **Pathway:** Young Explorers · Ages 7–10  
 **Updated:** 17 December 2026  
-**Status:** Chapters 1–10 rewritten as first editorial drafts with separate answer keys. Chapters 11–12 also have separate new drafts and answer keys; whole-book review, source-format restoration, translation collation and qualified scholarly review remain outstanding.
+**Status:** Chapters 1–12 have first editorial drafts and separate answer keys. A first whole-book consistency pass has been recorded and selected issues corrected; full proofread, source-format restoration, translation collation, age-suitability review and qualified scholarly review remain outstanding.
 
 ## Central pending-work tracker
 
@@ -30,10 +30,12 @@ The active A01 / YE-01 tasks are maintained in the repository-level [PENDING-WOR
 - Chapter 7 has now been rewritten as an Urdu-first child-level editorial draft on Allah's perfect hearing, seeing and knowledge, du'a, its manners and patience. It includes the Qur'anic reassurance to Musa and Harun عليهما السلام, an example of a woman's complaint being heard, and relevant supplication narrations, with a separate answer key. Printed-source collation and qualified review remain pending.
 - Chapter 8 has now been rewritten as an Urdu-first child-level editorial draft on loving Allah through gratitude, worship, following the Prophet ﷺ and good conduct. It includes selected Qur'anic passages on love, repentance, patience and doing good, and Sahih al-Bukhari 16 on the sweetness of faith. A separate answer key has been added. Printed-source collation and qualified review remain pending.
 - Chapter 9 has now been rewritten as an Urdu-first child-level editorial draft on taqwa, reverence, hope in Allah's mercy, repentance and restoring people's rights. It includes selected Qur'anic passages on ability, mercy, hope and return to Allah, plus a carefully shortened summary of the repentance narration in Bukhari 3470 / Muslim 2766a–b. A separate answer key and child-safeguarding guidance have been added. Printed-source collation and qualified review remain pending.
-- Chapter 10 has now been rewritten as an Urdu-first child-level editorial draft on the purpose of life, worship, Allah's independence, life's test, abilities, good professions and balanced time use. It distinguishes prescribed worship from everyday good deeds, and includes guidance on sound intention, accessibility, play and rest, with selected Qur'anic passages from Adh-Dhariyat 51:56–58, Al-Baqarah 2:21, Al-Mulk 67:2, Al-'Asr 103:1–3 and Al-An'am 6:162–163. A separate answer key and teacher/parent guidance have been added. Printed-source collation and qualified review remain pending.
+- Chapter 10 has now been rewritten as an Urdu-first child-level editorial draft on the purpose of life, worship, Allah's independence, life's test, abilities, good professions and balanced time use. It distinguishes prescribed worship from everyday good deeds, and includes guidance on sound intention, accessibility, play and rest, with selected Qur'anic passages from Adh-Dhariyat 51:56–58, Al-Baqarah 2:21, Al-Mulk 67:2, Al-'Asr 103:1–3 and Al-An'am 6:162–163. A separate answer key and teacher/parent guidance have been added. The whole-book pass added a contextualised section on dhikr with Ar-Ra'd 13:28 and matching assessment/key entries. Printed-source collation and qualified review remain pending.
 - Separate answer keys were added for Chapters 1, 2, 3, 4, 5, 6, 7, 8, 9 and 10.
 - The 12-chapter child-edition map remains a working editorial plan against the 10 A01 learning themes.
 - New editorial drafts for proposed YE-01 Chapters 11 and 12 remain in the repository with separate answer keys.
+
+- A first whole-book consistency pass was recorded in [WHOLE-BOOK-EDITORIAL-REVIEW_v1.0.md](./reviews/WHOLE-BOOK-EDITORIAL-REVIEW_v1.0.md). It standardised Chapters 11–12 metadata/headings, added a child-level tawakkul section to Chapter 9 and a dhikr section to Chapter 10, and reconciled the book specification with the current working chapter sequence. The report lists the remaining copy-edit, source, educational and scholarly gates.
 
 ## What is not complete yet
 
@@ -52,9 +54,9 @@ The active A01 / YE-01 tasks are maintained in the repository-level [PENDING-WOR
 | Chapter 8 editing | Drafted | Urdu-first love, gratitude, prophetic following, repentance and good conduct chapter with answer key; editorial, educational and scholarly review pending |
 | Chapter 9 editing | Drafted | Urdu-first taqwa, reverence, hope, repentance and rights-restoration chapter with answer key; editorial, educational and scholarly review pending |
 | Chapter 10 editing | Drafted | Urdu-first purpose-of-life, worship, responsibility, abilities and time-use chapter with answer key; editorial, educational and scholarly review pending |
-| Chapters 11–12 | Drafted | Editorial review and source check |
+| Chapters 11–12 | Drafted | Editorial review and source check; first-pass Urdu metadata/headings normalised |
 | Hadith references | Initial locator checks complete for selected references | Full narrator, Arabic matn, chain/variant, edition and grading register; qualified Hadith review |
-| Qur'anic text and translation | Not complete | Verify Arabic against the declared Mushaf; compare Urdu text with Kanz-ul-Iman and label editorial explanations |
+| Qur'anic text and translation | Not complete | Verify Arabic against the declared Mushaf; compare Urdu text with Kanz-ul-Iman and label editorial explanations. Chapter 9 At-Talaq 65:3 and Chapter 10 Ar-Ra'd 13:28 were added in the editorial pass but still require printed-edition collation. |
 | Aqeedah and Divine attributes | Not complete | Qualified review of Tawhid, Names, Attributes, hearing, seeing, knowledge and mercy |
 | Assessments | Partly standardised | Standardise answer keys, learning-outcome coverage and final book assessment |
 | Images/illustrations | No inline images in source DOCX | Add visuals only where educationally useful and properly sourced |
