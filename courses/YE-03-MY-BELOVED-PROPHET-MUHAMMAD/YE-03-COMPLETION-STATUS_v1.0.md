@@ -4,7 +4,7 @@
 **Pathway:** Young Explorers · Ages 7–10
 **Placement:** Year One · Term Three
 **Last updated:** 17 December 2026
-**Overall status:** IN PROGRESS — all twelve manuscript chapters and separate answer keys are committed as first editorial drafts; the generated digital-reader seed contains all twelve as DRAFT and passed automated CI verification. Production hosting/database deployment has not yet been confirmed.
+**Overall status:** PAUSED — FIRST-DRAFT SET PRESERVED. All twelve manuscript chapters and separate answer keys are committed as first editorial drafts; the latest generated digital-reader seed has all twelve as DRAFT and passed CI run #50068492513. Detailed proofreading is 4/12; printed-source collation, qualified review, safeguarding, assessment and production deployment remain open. See reviews/YE-03-HANDOVER-AND-PAUSE-POINT-2026-12-17.md for the exact pause point and resume sequence.
 
 ## Deliverable status
 
