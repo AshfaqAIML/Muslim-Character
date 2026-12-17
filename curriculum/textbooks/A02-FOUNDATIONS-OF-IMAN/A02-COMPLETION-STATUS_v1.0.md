@@ -42,7 +42,9 @@
 - A repository-level structural audit confirmed that all twelve chapter manuscripts and all twelve chapter answer keys are present. It also records the outstanding source, educational and scholarly review gates.
 - A cumulative 80-mark A02 assessment and a separate answer key have been drafted.
 
-- A source edition lock and printed-collation register has been added. The current Library PDF inventory did not contain an identifiable selected Mushaf or Kanz-ul-Iman edition; exact source editions must be provided/identified before printed collation can be completed.\n\n## Remaining work
+- A source edition lock and printed-collation register has been added. The current Library PDF inventory did not contain an identifiable selected Mushaf or Kanz-ul-Iman edition; exact source editions must be provided/identified before printed collation can be completed.
+
+## Remaining work
 
 | Workstream | Status | Remaining action |
 |---|---|---|
