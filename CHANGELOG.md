@@ -1,3 +1,9 @@
+## Unreleased — A02 source verification Batch 01 (Chapters 1–4)
+- Checked online Qur'anic verse locators and their broad topic alignment for Chapters 1–4.
+- Located the cited Hadith records on Sunnah.com and checked collection identifiers, basic subject and displayed narrator details.
+- Corrected the Chapter 1 faith-branches link to Sahih Muslim 35a and refined the Chapter 3 six-hundred-wings reference to Sahih al-Bukhari 4857 (Book 65, Hadith 378).
+- Added the Batch 01 evidence record. These checks do not establish printed-edition accuracy, Kanz-ul-Iman wording, doctrinal approval or qualified scholarly review.
+
 ## Unreleased — A02 cumulative assessment and whole-course audit
 - Added an 80-mark cumulative assessment covering all twelve A02 chapters, with separate answer key and marking guidance.
 - Added a whole-course structural/editorial audit. Repository verification confirms 12 chapter manuscripts and 12 chapter answer keys; the audit distinguishes this structural result from scholarly verification.
