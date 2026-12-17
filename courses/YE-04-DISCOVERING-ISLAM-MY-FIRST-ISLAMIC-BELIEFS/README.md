@@ -9,7 +9,7 @@
 
 ## موجودہ حیثیت
 
-YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل تا باب نہم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔
+YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل تا باب دہم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔
 
 یہ ابتدائی مسودہ ہے؛ کتاب کو مطبوعہ مصادر سے مکمل طور پر collate، علماء سے منظور یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -52,6 +52,9 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 - [Chapter 9 — جنت، جہنم اور اللہ تعالیٰ کا انصاف](./chapters/CHAPTER-09-JANNAH-JAHANNAM-MERCY-JUSTICE.md)
 - [Chapter 9 answer key](./chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
 - [Chapter 9 visual — Jannah, Jahannam, Mercy and Justice](./assets/YE04-CH09-JANNAH-JAHANNAM-MERCY-JUSTICE.svg)
+- [Chapter 10 — تقدیر پر ایمان اور ہماری کوشش](./chapters/CHAPTER-10-QADAR-AND-EFFORT.md)
+- [Chapter 10 answer key](./chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Chapter 10 visual — Qadar and Effort](./assets/YE04-CH10-QADAR-AND-EFFORT.svg)
 - [Visual assets and credits](./assets/README.md)
 
 ## Editorial rules
@@ -68,4 +71,4 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 
 ## Next production sequence
 
-Continue Chapter 10 — تقدیر پر ایمان اور ہماری کوشش — with a complete Urdu manuscript and separate answer key. Explain Allah's knowledge and decree alongside human responsibility, choice and effort; do not teach fatalism or oversimplify difficult theological questions.
+Continue Chapter 11 — اسلام کے پانچ ستون — with a complete Urdu manuscript, separate answer key and original teaching visual. Explain Allah's knowledge and decree alongside human responsibility, choice and effort; do not teach fatalism or oversimplify difficult theological questions.
