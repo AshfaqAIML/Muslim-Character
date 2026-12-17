@@ -1,0 +1,20 @@
+# YE-04 — Visual Assets and Credits
+
+**Book:** *Discovering Islam: My First Islamic Beliefs*  
+**Age range:** 7–10  
+**Policy:** Use original, non-depictive teaching visuals. Do not depict Prophets, angels or unseen beings.
+
+## Original SVG visuals
+
+| Asset | Chapter | Learning purpose | Credit |
+|---|---:|---|---|
+| [YE04-CH01-ISLAM-AND-IMAN.svg](./YE04-CH01-ISLAM-AND-IMAN.svg) | 1 | Separates the Five Pillars of Islam from the Six Articles of Iman. | Original project-created SVG. |
+| [YE04-CH02-SHAHADAH.svg](./YE04-CH02-SHAHADAH.svg) | 2 | Shows the two basic testimonies of the Shahadah in separate text panels. | Original project-created SVG. |
+
+## Visual quality notes
+
+- These diagrams use text, shapes and symbols only.
+- No Prophet, angel or sacred unseen being is depicted.
+- Arabic wording in the diagrams must be checked along with the manuscript against the selected printed sources before final publication.
+- The SVGs are learning aids; they are not substitutes for the Arabic source text or a published translation.
+- Add attribution and licence information for any future external image. Prefer original diagrams where a photograph would add no educational value.
