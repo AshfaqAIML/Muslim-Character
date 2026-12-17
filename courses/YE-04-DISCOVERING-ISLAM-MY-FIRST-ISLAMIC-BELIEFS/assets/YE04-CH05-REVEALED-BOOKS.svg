@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">آسمانی کتابوں پر ایمان — تعلیمی خاکہ</title>
+  <desc id="desc">چار معروف آسمانی کتابوں کے نام، ان سے متعلق انبیاء کے نام اور حوالہ جات پر مشتمل غیر تصویری تعلیمی خاکہ۔ اس میں کوئی نبی یا مقدس ہستی نہیں دکھائی گئی۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f7fb}.panel{fill:#fff;stroke:#d6deea;stroke-width:2}.header{fill:#183b56}.title{font:700 42px sans-serif;fill:#fff}.sub{font:400 22px sans-serif;fill:#e8f1f8}.book{font:700 34px sans-serif;fill:#183b56}.person{font:400 25px sans-serif;fill:#263747}.ref{font:400 19px sans-serif;fill:#536477}.num{font:700 24px sans-serif;fill:#fff}.disc{fill:#2f6d77}.footer{font:400 19px sans-serif;fill:#536477}.center{font:700 29px sans-serif;fill:#183b56}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="920"/>
+  <rect class="header" width="1200" height="160"/>
+  <text class="title" x="600" y="78" text-anchor="middle" direction="rtl">آسمانی کتابوں پر ایمان</text>
+  <text class="sub" x="600" y="123" text-anchor="middle" direction="rtl">اللہ تعالیٰ نے اپنے رسولوں کی رہنمائی کے لیے کتابیں نازل فرمائیں</text>
+
+  <rect class="panel" x="65" y="205" width="500" height="205" rx="24"/>
+  <circle class="disc" cx="125" cy="265" r="30"/><text class="num" x="125" y="274" text-anchor="middle">1</text>
+  <text class="book" x="520" y="275" text-anchor="end" direction="rtl">تورات</text>
+  <text class="person" x="520" y="330" text-anchor="end" direction="rtl">حضرت موسیٰ علیہ السلام</text>
+  <text class="ref" x="520" y="375" text-anchor="end" direction="rtl">سورۃ المائدہ 5:44</text>
+
+  <rect class="panel" x="635" y="205" width="500" height="205" rx="24"/>
+  <circle class="disc" cx="695" cy="265" r="30"/><text class="num" x="695" y="274" text-anchor="middle">2</text>
+  <text class="book" x="1090" y="275" text-anchor="end" direction="rtl">زبور</text>
+  <text class="person" x="1090" y="330" text-anchor="end" direction="rtl">حضرت داؤد علیہ السلام</text>
+  <text class="ref" x="1090" y="375" text-anchor="end" direction="rtl">سورۃ الاسراء 17:55</text>
+
+  <rect class="panel" x="65" y="445" width="500" height="205" rx="24"/>
+  <circle class="disc" cx="125" cy="505" r="30"/><text class="num" x="125" y="514" text-anchor="middle">3</text>
+  <text class="book" x="520" y="515" text-anchor="end" direction="rtl">انجیل</text>
+  <text class="person" x="520" y="570" text-anchor="end" direction="rtl">حضرت عیسیٰ علیہ السلام</text>
+  <text class="ref" x="520" y="615" text-anchor="end" direction="rtl">سورۃ المائدہ 5:46</text>
+
+  <rect class="panel" x="635" y="445" width="500" height="205" rx="24"/>
+  <circle class="disc" cx="695" cy="505" r="30"/><text class="num" x="695" y="514" text-anchor="middle">4</text>
+  <text class="book" x="1090" y="515" text-anchor="end" direction="rtl">قرآن مجید</text>
+  <text class="person" x="1090" y="570" text-anchor="end" direction="rtl">حضرت محمد مصطفیٰ ﷺ</text>
+  <text class="ref" x="1090" y="615" text-anchor="end" direction="rtl">سورۃ المائدہ 5:48</text>
+
+  <rect class="panel" x="65" y="690" width="1070" height="125" rx="24"/>
+  <text class="center" x="600" y="740" text-anchor="middle" direction="rtl">صحیفے — حضرت ابراہیم اور حضرت موسیٰ علیہما السلام</text>
+  <text class="ref" x="600" y="780" text-anchor="middle" direction="rtl">سورۃ الاعلیٰ 87:18–19</text>
+
+  <text class="footer" x="600" y="865" text-anchor="middle" direction="rtl">ہم اصل آسمانی کتابوں پر ایمان رکھتے ہیں اور قرآن مجید کی ہدایت کی پیروی کرتے ہیں۔</text>
+</svg>
