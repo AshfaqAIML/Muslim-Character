@@ -27,12 +27,22 @@ It should cover Islam/Iman/Ihsan, the Five Pillars of Islam and the Six Articles
 
 These are online locators only. The exact Arabic text, context, numbering, selected Urdu translation and printed page must be collated after the project identifies the actual source editions.
 
+## Primary locators for Chapter 2
+
+1. **Qur'an 3:18** — Allah's testimony, together with the angels and people of knowledge, that there is no deity except Him. Online locator: [Qur'an 3:18](https://quran.com/ali-imran/18). It supports the first testimony's Tawhid meaning; it is not a verbatim formula for the complete Shahadah.
+2. **Qur'an 48:29** — begins with the statement “Muhammad is the Messenger of Allah.” Online locator: [Qur'an 48:29](https://quran.com/al-fath/29). It supports the second testimony that Muhammad ﷺ is Allah's Messenger; the verse's full context includes the description of the believers.
+3. **Sahih Muslim 16c, Book of Faith, Hadith 21** — explicitly includes the testimony that none is worthy of worship except Allah and that Muhammad is His servant and Messenger among the five pillars of Islam. Online locator: [Sahih Muslim 16c](https://sunnah.com/muslim:16c). This is the direct Hadith locator used for the two components of the Shahadah.
+
+**Editorial decision:** The Chapter 2 lesson uses the standard recited form of the Shahadah and gives a child-friendly Urdu meaning. The Urdu meaning is not a quoted Kanz-ul-Iman translation. Bukhari 25 is not used as the introductory teaching excerpt because its wording and legal/historical context require a wider explanation that is not needed for this age-level lesson.
+
+These are online locators only. Printed Mushaf, Kanz-ul-Iman and Hadith edition collation remains open.
+
 ## Planned source families by chapter
 
 | Chapter | Expected primary source families | Verification caution |
 |---:|---|---|
 | 01 | Qur'an 2:285; Sahih Muslim 8a; Sahih al-Bukhari 8 | Distinguish the Hadith's descriptions of Islam, Iman and Ihsan. |
-| 02 | Qur'anic testimony to Tawhid and Prophethood; Hadith about Shahadah | Keep the wording and meaning of the testimony precise; no paraphrase should be mislabelled as a formal translation. |
+| 02 | Qur'an 3:18 and 48:29; Sahih Muslim 16c | Keep the first and second testimony distinct; label the child Urdu meaning as paraphrase; do not use Bukhari 25 without its wider legal/historical context. |
 | 03 | Qur'anic passages on Allah's oneness and mercy; cross-reference YE-01 | Do not repeat detailed Names/Attributes or use anthropomorphic language. |
 | 04 | Qur'anic passages about angels; authentic Hadith where needed | Say only what reliable sources establish; do not invent appearances or unseen details. |
 | 05 | Qur'an on revealed Books and the Qur'an; relevant Hadith | Avoid unsupported claims about the exact original wording or preservation of earlier scriptures. |
