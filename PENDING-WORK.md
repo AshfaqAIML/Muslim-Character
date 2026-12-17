@@ -119,7 +119,7 @@ This document records work that remains open. A task is not complete merely beca
 | YE03-05 | Compare every Qur'anic Arabic quotation and Urdu translation against the selected printed editions. | BLOCKED | Verse-by-verse Mushaf and translation collation record. |
 | YE03-06 | Obtain qualified Seerah and Hadith review of the historical chronology, narrations, Shamā'il material and theological language. | REVIEW REQUIRED | Named reviewer credentials, scope, comments and resolved corrections. |
 | YE03-07 | Complete age-suitability, Urdu copy-edit, assessment alignment and child-safeguarding review. | OPEN | Educational/editorial review covering all chapters and answer keys. |
-| YE03-08 | Prepare and review illustrations, map assets and an attribution register. No image may depict the Prophet ﷺ or another Prophet. | NOT STARTED | Approved asset plan, rights/attribution evidence and visual review. |
+| YE03-08 | Prepare and review illustrations, map assets and an attribution register. No image may depict the Prophet ﷺ or another Prophet. | IN PROGRESS | Original SVG diagrams for Chapters 8–12 are stored in assets/; Commons photo/map links and creator/licence credits are recorded in assets/README.md; final visual quality review remains open. |
 | YE03-09 | Assemble final manuscript, glossary, timeline, cumulative assessment and publication files after the required review gates. | NOT STARTED | Approved final package and release checklist. |
 
 **Detailed records:** [YE-03 README](./curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) · [Book specification](./curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) · [Scope and source review](./curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/reviews/YE-03-SCOPE-AND-SOURCE-REVIEW_v1.0.md) · [Completion status](./curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/YE-03-COMPLETION-STATUS_v1.0.md)
@@ -137,7 +137,7 @@ This document records work that remains open. A task is not complete merely beca
 
 ## Current execution focus
 
-**YE-03 is the active content-production workstream.** Its Young Explorers pathway title and Year One, Term Three placement are established. The parent-course crosswalk remains unresolved (A05/A07 discrepancy). A book specification, source plan, and first editorial drafts of all twelve chapters with separate answer keys are committed. Source collation, reviewer and publication checks remain open. printed-source collation, qualified Seerah/Hadith review, child-level review and publication checks remain open.
+**YE-03 is the active content-production workstream.** Its Young Explorers pathway title and Year One, Term Three placement are established. The parent-course crosswalk remains unresolved (A05/A07 discrepancy). A book specification, source plan, and first editorial drafts of all twelve chapters with separate answer keys are committed. Digital-reader sync, printed-source collation, qualified Seerah/Hadith review, Urdu copy-edit, child-level review and publication checks remain open.
 
 **YE-01 remains open:** the first twelve-chapter draft set and answer keys exist, but whole-book copy-edit, source collation, educational review and qualified scholarly review remain pending.
 
