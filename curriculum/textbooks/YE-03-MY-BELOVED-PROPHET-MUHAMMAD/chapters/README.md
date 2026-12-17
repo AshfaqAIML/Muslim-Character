@@ -10,7 +10,7 @@
 | ششم | دعوتِ اسلام کا آغاز | [باب ششم](./CHAPTER-06-BEGINNING-OF-ISLAMIC-CALL.md) | [جوابی کلید](./answer-keys/CHAPTER-06-ANSWER-KEY.md) | First editorial draft |
 | ہفتم | مکہ میں آزمائشیں اور ہجرتِ حبشہ | [باب ہفتم](./CHAPTER-07-TRIALS-IN-MAKKAH-AND-MIGRATION-TO-ABYSSINIA.md) | [جوابی کلید](./answer-keys/CHAPTER-07-ANSWER-KEY.md) | First editorial draft |
 | ہشتم | اسراء و معراج اور مدینہ کی طرف دعوت | [باب ہشتم](./CHAPTER-08-ISRA-MIRAJ-AND-CALL-TO-MADINAH.md) | [جوابی کلید](./answer-keys/CHAPTER-08-ANSWER-KEY.md) | First editorial draft |
-| نہم | ہجرتِ مدینہ | — | — | Not started |
+| نہم | ہجرتِ مدینہ | [باب نہم](./CHAPTER-09-HIJRAH-TO-MADINAH.md) | [جوابی کلید](./answer-keys/CHAPTER-09-ANSWER-KEY.md) | First editorial draft |
 | دہم | مدینہ میں زندگی اور اسلامی معاشرہ | — | — | Not started |
 | یازدہم | شمائلِ نبوی ﷺ: رحمت، عبادت اور بہترین اخلاق | — | — | Not started |
 | دوازدہم | فتح مکہ، حجۃ الوداع اور آپ ﷺ کی میراث | — | — | Not started |
