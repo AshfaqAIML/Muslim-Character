@@ -1,3 +1,13 @@
+## Unreleased — YE-01 Chapter 9 editorial rewrite
+- Added a full Urdu-first editorial rewrite of Chapter 9, **اللہ تعالیٰ سے ڈرنا اور اس سے امید رکھنا**, for the Young Explorers age band (7–10).
+- Preserved and reorganised the source themes of taqwa, reverence, hope in Allah's mercy, repentance, restoring people's rights and kindness toward others.
+- Clarified that fear of Allah means reverence and avoiding disobedience, not constant terror; hope in mercy is not permission to continue wrongdoing.
+- Added selected Qur'anic passages from At-Taghabun 64:16, Al-Hijr 15:49–50, Al-A'raf 7:56 and Az-Zumar 39:53–54. Child-friendly explanations are clearly labelled and are not attributed to Kanz-ul-Iman.
+- Added a child-sensitive summary of the repentance narration in Sahih al-Bukhari 3470 and Sahih Muslim 2766a/b, explaining that these are variant references to the same account rather than separate stories.
+- Added a separate answer key, teacher/parent notes and safeguarding guidance, including the distinction between accidental damage and deliberate wrongdoing and the need to seek trusted adult help in unsafe situations.
+- Updated the YE-01 draft index, completion status and central PENDING-WORK tracker. Chapter 10 is now next in the rewrite sequence.
+- Printed Mushaf and Kanz-ul-Iman collation, Hadith-edition and chain review, qualified scholarly review and age-level review remain pending.
+
 ## Unreleased — YE-01 Chapter 8 editorial rewrite
 - Added a full Urdu-first editorial rewrite of Chapter 8, **اللہ تعالیٰ سے محبت کیسے کریں؟**, for the Young Explorers age band (7–10).
 - Preserved the source themes of Allah's love, gratitude for His blessings, following the Prophet ﷺ, worship, the Qur'an, prayer, remembrance, good manners, repentance and practical daily conduct.
