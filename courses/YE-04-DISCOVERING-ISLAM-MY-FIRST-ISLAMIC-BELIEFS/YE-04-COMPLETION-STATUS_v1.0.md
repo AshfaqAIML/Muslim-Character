@@ -6,7 +6,7 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** A02 — The Foundations of Iman  
 **Last updated:** 17 December 2026  
-**Overall status:** IN PROGRESS — 7/12 CHAPTER DRAFTS AND SEPARATE ANSWER KEYS CREATED
+**Overall status:** IN PROGRESS — 8/12 CHAPTER DRAFTS AND SEPARATE ANSWER KEYS CREATED
 
 ## Deliverable status
 
@@ -37,9 +37,12 @@
 | Chapter 7 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-07-FINALITY-OF-PROPHETHOOD.md |
 | Chapter 7 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md |
 | Chapter 7 visual | CREATED — ORIGINAL SVG | assets/YE04-CH07-FINALITY-OF-PROPHETHOOD.svg |
+| Chapter 8 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-08-BELIEF-IN-AKHIRAH.md |
+| Chapter 8 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md |
+| Chapter 8 visual | CREATED — ORIGINAL SVG | assets/YE04-CH08-BELIEF-IN-AKHIRAH.svg |
 | Visual asset register | CREATED | assets/README.md (original SVG visual credits and non-depictive policy) |
-| Chapters 8–12 | PLANNED | See proposed TOC |
-| Separate answer keys 8–12 | PLANNED | One teacher-facing key per chapter |
+| Chapters 9–12 | PLANNED | See proposed TOC |
+| Separate answer keys 9–12 | PLANNED | One teacher-facing key per chapter |
 | Printed-source selection | NOT STARTED | Exact Mushaf, Kanz-ul-Iman and Hadith editions not selected |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
 | Urdu line-edit and child-suitability review | NOT STARTED | Required after manuscript drafts |
@@ -48,11 +51,11 @@
 
 ## Content count
 
-**7 / 12** chapter manuscripts drafted; **7 / 12** separate answer keys present; **5** chapters remain planned. Seven original non-depictive SVG visuals are present.
+**8 / 12** chapter manuscripts drafted; **8 / 12** separate answer keys present; **4** chapters remain planned. Eight original non-depictive SVG visuals are present.
 
 ## Next production sequence
 
-1. Draft Chapter 8 — آخرت اور قیامت پر ایمان — and its separate answer key.
+1. Draft Chapter 9 — جنت، جہنم اور اللہ تعالیٰ کا انصاف — and its separate answer key.
 2. Continue chapters in the approved sequence, adding sources and original visuals where useful.
 3. After a meaningful group of chapters, perform a child-level Urdu consistency pass and build a claim-level source register.
 4. Do not mark the book publication-ready until printed-source collation and qualified review are complete.
