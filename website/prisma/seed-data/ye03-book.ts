@@ -55,7 +55,7 @@ export const ye03Book: SeedBook = {
       "slug": "arab-and-makkah",
       "title": "باب اوّل — عرب کا تعارف اور مکہ مکرمہ",
       "summary": "عرب کا تعارف اور مکہ مکرمہ",
-      "readingMinutes": 5,
+      "readingMinutes": 10,
       "status": "DRAFT",
       "blocks": [
         {
@@ -391,19 +391,31 @@ export const ye03Book: SeedBook = {
         {
           "type": "reference_citation",
           "data": {
-            "citationText": "قرآنی حوالے: آل عمران 3:96؛ البقرہ 2:125–129۔"
+            "citationText": "قرآنی حوالے: آل عمران 3:96؛ البقرہ 2:125–129۔ ان آیات کا موضوع بیت اللہ، اس کی برکت، حضرت ابراہیم اور حضرت اسماعیل علیہما السلام کے ساتھ اس کی نسبت، اور اس کی بنیادیں بلند کرنا ہے۔ منتخب مطبوعہ مصحف اور کنز الایمان کے ترجمے سے حرف بہ حرف مقابلہ ابھی باقی ہے۔"
           }
         },
         {
           "type": "reference_citation",
           "data": {
-            "citationText": "تاریخی پس منظر: سیرت کے ابتدائی مصادر سے مزید مقابلہ درکار ہے۔"
+            "citationText": "سیرۃ ابن ہشام، ت السقّا edition، جلد اوّل، صفحات 1–4: رسول اللہ ﷺ کے نسب کا ابتدائی بیان؛ online edition index میں حضرت عبدالمطلب، حضرت ہاشم اور قریش کے نسب کا locator۔ یہ سیرت کی تاریخی/نسبی روایت ہے، حدیث کی سند کا متبادل نہیں۔"
           }
         },
         {
           "type": "reference_citation",
           "data": {
-            "citationText": "قرآنی عربی متن اس ابتدائی مسودے میں نقل نہیں کیا گیا؛ اسے منتخب مطبوعہ مصحف سے جانچنے کے بعد شامل کیا جا سکتا ہے۔"
+            "citationText": "سیرۃ ابن ہشام، ت السقّا edition، جلد اوّل، صفحات 123–130: قصی بن کلاب کے مکہ کے معاملات اور قریش کے اجتماع سے متعلق تاریخی بیان۔ یہ مکہ میں قریش کے تاریخی پس منظر کے لیے locator ہے؛ اسے ہر قریش رسم یا پورے قبل از اسلام معاشرے کی مکمل تصویر نہ سمجھا جائے۔"
+          }
+        },
+        {
+          "type": "reference_citation",
+          "data": {
+            "citationText": "جغرافیائی پس منظر: Cambridge Companion to Muhammad میں ولید صالح کا باب “The Arabian context of Muhammad’s life” مکہ اور جزیرہ نمائے عرب کے جغرافیائی پس منظر کے لیے ثانوی علمی مطالعہ ہے۔ باب کا خلاصہ دستیاب ہے؛ مکمل کتابی متن/صفحہ کاپی اور review کے لیے الگ درکار ہے۔"
+          }
+        },
+        {
+          "type": "reference_citation",
+          "data": {
+            "citationText": "قرآنی متن اس ابتدائی مسودے میں نقل نہیں کیا گیا؛ اگر آئندہ عربی آیت شامل کی جائے تو اسے منتخب مطبوعہ مصحف سے پہلے حرف بہ حرف جانچا جائے۔"
           }
         },
         {
@@ -415,7 +427,63 @@ export const ye03Book: SeedBook = {
         {
           "type": "reference_citation",
           "data": {
+            "citationText": "ابن ہشام کے صفحات کے آن لائن locators hadits.net کی “ت السقّا” edition listing اور اس کے Maktabah Shamela printed-text index کے مطابق ہیں؛ یہ صارف کے منتخب مطبوعہ نسخے کی شناخت نہیں۔ اصل جسمانی مطبوعہ edition طے ہونے پر صفحات دوبارہ ملائے جائیں۔"
+          }
+        },
+        {
+          "type": "reference_citation",
+          "data": {
+            "citationText": "جزیرہ نمائے عرب کی عمومی جغرافیائی وضاحت کا ماخذ الگ ہے؛ کسی تاریخی/سیرتی روایت سے جغرافیائی حدود اخذ نہیں کی گئیں۔"
+          }
+        },
+        {
+          "type": "reference_citation",
+          "data": {
             "citationText": "یہ باب ابتدائی اداریاتی مسودہ ہے، حتمی، مطبوعہ ماخذ سے مکمل تصدیق شدہ یا علمی طور پر منظور شدہ نہیں۔"
+          }
+        },
+        {
+          "type": "heading",
+          "data": {
+            "text": "آن لائن ابتدائی locators",
+            "level": 2
+          }
+        },
+        {
+          "type": "reference_citation",
+          "data": {
+            "citationText": "Qur'an 3:96 — The first House established for humanity: https://quran.com/ali-imran/96"
+          }
+        },
+        {
+          "type": "reference_citation",
+          "data": {
+            "citationText": "Qur'an 2:125–129 — The House, Ibrahim and Ismail عليهم السلام: https://quran.com/al-baqarah/125-129"
+          }
+        },
+        {
+          "type": "reference_citation",
+          "data": {
+            "citationText": "Ibn Hisham, al-Saqqa edition — The Prophet's lineage, vol. 1, pp. 1–4: https://hadits.net/ar/sirah/books/ibn-hisham/24"
+          }
+        },
+        {
+          "type": "reference_citation",
+          "data": {
+            "citationText": "Ibn Hisham, al-Saqqa edition — Qusay and the Quraysh in Makkah, vol. 1, pp. 123–130: https://hadits.net/ar/sirah/books/ibn-hisham/146"
+          }
+        },
+        {
+          "type": "reference_citation",
+          "data": {
+            "citationText": "Cambridge Companion to Muhammad — The Arabian context of Muhammad’s life: https://www.cambridge.org/core/books/abs/cambridge-companion-to-muhammad/arabian-context-of-muhammads-life/35174752A6D505E9185F57D171D0B8F7"
+          }
+        },
+        {
+          "type": "paragraph",
+          "data": {
+            "text": "اہم نوٹ: آیات 3:96 اور 2:125–129 اس باب میں بیت اللہ اور مکہ کے مقدس گھر کے قرآنی پس منظر کے لیے ہیں؛ مکہ کے ہر تاریخی دعوے کے لیے الگ سیرتی یا جغرافیائی حوالہ درکار ہے۔ سیرۃ ابن ہشام کی مذکورہ روایات locator ہیں، ان کی ہر جزئیات کی حدیثی تصحیح کا دعویٰ نہیں۔",
+            "language": "ur"
           }
         }
       ]
@@ -931,7 +999,7 @@ export const ye03Book: SeedBook = {
         {
           "type": "reference_citation",
           "data": {
-            "citationText": "حدیث: صحیح مسلم، کتاب الصیام، حدیث 1162b؛ پیر کے دن ولادت ہونے کا بیان۔ آن لائن حوالہ صرف ابتدائی locator ہے؛ منتخب مطبوعہ ایڈیشن سے نمبر اور متن کا مقابلہ باقی ہے۔"
+            "citationText": "حدیث: صحیح مسلم، کتاب الصیام، حدیث 1162e (Book 13, Hadith 256؛ سابق USC-MSA numbering: Book 6, Hadith 2606)؛ حضرت ابو قتادہ رضی اللہ عنہ کی روایت میں پیر کے روزے کے بارے میں سوال پر رسول اللہ ﷺ نے فرمایا کہ یہ وہ دن ہے جس میں آپ ﷺ پیدا ہوئے اور آپ ﷺ پر وحی نازل ہوئی۔ یہ براہِ راست Monday-birth locator ہے؛ منتخب مطبوعہ ایڈیشن سے متن، باب اور نمبر کا مقابلہ باقی ہے۔"
           }
         },
         {
@@ -956,6 +1024,56 @@ export const ye03Book: SeedBook = {
           "type": "reference_citation",
           "data": {
             "citationText": "یہ باب ابتدائی اداریاتی مسودہ ہے، مکمل تاریخی و حدیثی تحقیق یا علماء کی منظوری نہیں۔"
+          }
+        },
+        {
+          "type": "heading",
+          "data": {
+            "text": "آن لائن ابتدائی locators",
+            "level": 2
+          }
+        },
+        {
+          "type": "reference_citation",
+          "data": {
+            "citationText": "Qur'an 93:6 — The orphan and the care provided: https://quran.com/ad-duhaa/6"
+          }
+        },
+        {
+          "type": "reference_citation",
+          "data": {
+            "citationText": "Sahih Muslim 1162e — The Monday fast and the day of birth (Book 13, Hadith 256): https://sunnah.com/muslim:1162e"
+          }
+        },
+        {
+          "type": "reference_citation",
+          "data": {
+            "citationText": "Ibn Hisham, al-Saqqa edition — The birth and nursing of the Messenger ﷺ, vol. 1, pp. 158–167: https://hadits.net/sirah/books/ibn-hisham/181-1"
+          }
+        },
+        {
+          "type": "reference_citation",
+          "data": {
+            "citationText": "Ibn Hisham, al-Saqqa edition — The death of Aminah and the Prophet ﷺ with his grandfather, vol. 1, p. 168: https://hadits.net/ar/sirah/books/ibn-hisham/191"
+          }
+        },
+        {
+          "type": "reference_citation",
+          "data": {
+            "citationText": "Ibn Hisham, al-Saqqa edition — The death of Abd al-Muttalib, vol. 1, pp. 169–179: https://hadits.net/ar/sirah/books/ibn-hisham/192"
+          }
+        },
+        {
+          "type": "reference_citation",
+          "data": {
+            "citationText": "Ibn Hisham, al-Saqqa edition — Abu Talib’s guardianship, vol. 1, pp. 179–180: https://hadits.net/sirah/books/ibn-hisham/202"
+          }
+        },
+        {
+          "type": "paragraph",
+          "data": {
+            "text": "اہم نوٹ: یہ آن لائن صفحات ابن ہشام کے ت السقّا edition کی فہرست اور Maktabah Shamela میں دستیاب مطبوعہ متن سے مربوط ہیں؛ انہیں صارف کے منتخب physical print edition کی جگہ نہ سمجھا جائے۔ خاص ولادت کی قمری تاریخ اس باب میں قطعی نہیں بتائی گئی۔ صحیح مسلم 1162e پیر کے دن ولادت کے بیان کا locator ہے، نہ کہ ولادت کے مہینے کی کسی مخصوص تاریخ کا ثبوت۔",
+            "language": "ur"
           }
         }
       ]
@@ -7392,7 +7510,7 @@ export const ye03Book: SeedBook = {
         {
           "type": "reference_citation",
           "data": {
-            "citationText": "حوالہ: صحیح البخاری، کتاب بدء الوحی، حدیث 6؛ صحیح البخاری، کتاب المناقب، حدیث 3554۔"
+            "citationText": "حوالہ: صحیح البخاری، کتاب المناقب، حدیث 3554۔"
           }
         },
         {
@@ -8217,7 +8335,7 @@ export const ye03Book: SeedBook = {
         {
           "type": "reference_citation",
           "data": {
-            "citationText": "صحیح البخاری 6 اور 3554: حضرت ابن عباس رضی اللہ عنہما کی روایت میں رسول اللہ ﷺ کی سخاوت اور رمضان میں قرآن کے دور کے وقت سخاوت میں مزید اضافہ۔"
+            "citationText": "صحیح البخاری 3554، کتاب المناقب، باب صفة النبي ﷺ: حضرت ابن عباس رضی اللہ عنہما کی روایت میں رسول اللہ ﷺ کی سخاوت اور رمضان میں حضرت جبریل علیہ السلام کے ساتھ قرآن کے دور کے وقت سخاوت میں مزید اضافہ۔"
           }
         },
         {
