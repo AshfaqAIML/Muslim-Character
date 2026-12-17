@@ -6,13 +6,20 @@ This folder contains original, repository-hosted SVG teaching diagrams created f
 
 | File | Used with | Purpose |
 |---|---|---|
+| [CHAPTER-01-ARABIAN-PENINSULA-AND-MAKKAH.svg](./CHAPTER-01-ARABIAN-PENINSULA-AND-MAKKAH.svg) | Chapter 1 | Non-scale teaching map showing the Arabian Peninsula, Makkah, Madinah and nearby seas. |
+| [CHAPTER-02-CHILDHOOD-CARE-TIMELINE.svg](./CHAPTER-02-CHILDHOOD-CARE-TIMELINE.svg) | Chapter 2 | Text-only timeline of childhood care and guardianship; no people are depicted. |
+| [CHAPTER-03-HONESTY-TRUST-AND-FAIR-DEALING.svg](./CHAPTER-03-HONESTY-TRUST-AND-FAIR-DEALING.svg) | Chapter 3 | Symbolic cards for truth, trust and fair dealing. |
+| [CHAPTER-04-KHADIJAH-SUPPORT-AND-COOPERATION.svg](./CHAPTER-04-KHADIJAH-SUPPORT-AND-COOPERATION.svg) | Chapter 4 | Symbolic themes of trust, support and encouragement; no person is represented. |
+| [CHAPTER-05-CAVE-HIRA-FIRST-REVELATION.svg](./CHAPTER-05-CAVE-HIRA-FIRST-REVELATION.svg) | Chapter 5 | Symbolic mountain/cave and first-revelation learning guide; no Prophet or angel is depicted. |
+| [CHAPTER-06-BEGINNING-OF-ISLAMIC-CALL.svg](./CHAPTER-06-BEGINNING-OF-ISLAMIC-CALL.svg) | Chapter 6 | Concept diagram for revelation, family invitation, public call and patience. |
+| [CHAPTER-07-MIGRATION-TO-ABYSSINIA-SCHEMATIC.svg](./CHAPTER-07-MIGRATION-TO-ABYSSINIA-SCHEMATIC.svg) | Chapter 7 | Non-scale teaching map of Makkah, the Red Sea and Habasha; not a precise route reconstruction. |
 | [CHAPTER-08-ISRA-LOCATIONS.svg](./CHAPTER-08-ISRA-LOCATIONS.svg) | Chapter 8 | Symbolic location guide for Masjid al-Haram and Al-Aqsa; not a route map. |
 | [CHAPTER-09-HIJRAH-ROUTE-SCHEMATIC.svg](./CHAPTER-09-HIJRAH-ROUTE-SCHEMATIC.svg) | Chapter 9 | Original, non-scale teaching diagram showing Makkah, Cave of Thawr, Quba and Madinah. |
 | [CHAPTER-10-MADINAH-MOSQUES-REFERENCE.svg](./CHAPTER-10-MADINAH-MOSQUES-REFERENCE.svg) | Chapter 10 | Symbolic architectural icons for two mosques; not reconstructions of the historical buildings. |
 | [CHAPTER-11-SHAMAIL-THEMES.svg](./CHAPTER-11-SHAMAIL-THEMES.svg) | Chapter 11 | Original theme graphic for mercy, family care, generosity and worship. No Prophet is depicted. |
 | [CHAPTER-12-FATH-HAJJ-AND-LEGACY.svg](./CHAPTER-12-FATH-HAJJ-AND-LEGACY.svg) | Chapter 12 | Symbolic icons for Fath Makkah, Hajj and legacy. No Prophet is depicted. |
 
-The four SVG diagrams above are original project assets and may be adapted within this project. They are educational symbols, not historical reconstructions.
+The twelve chapter SVG diagrams listed above are original project assets and may be adapted within this project. They are educational symbols, not historical reconstructions.
 
 ## External photographic and map references embedded in the chapter manuscripts
 
