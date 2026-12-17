@@ -1,3 +1,11 @@
+## Unreleased — YE-03 Chapter 2: Birth and Childhood
+- Added the Urdu-first Chapter 2, **ولادتِ مبارک اور بچپن**, and its separate answer key.
+- Covered the Year of the Elephant as a Seerah chronology reference, the Monday birth report in Sahih Muslim 1162b, the early care by Halimah al-Sa'diyyah, the deaths of Aminah and Abd al-Muttalib, and the guardianship of Abu Talib. Exact birth-date claims were deliberately avoided because the reports differ.
+- Added Qur'an 93:6 with a separately labelled child-friendly meaning; it is not attributed to Kanz-ul-Iman.
+- Kept source distinctions clear: a Seerah chronicle locator is not automatically an authenticated Hadith, and online numbering/page references require comparison with selected printed editions.
+- Updated the YE-03 chapter index, completion status, source-review record, book README and central pending-work log.
+- Chapter 2 remains a first editorial draft. Printed-source collation, full Hadith/history register, qualified Seerah/Hadith review, age-level review and whole-book copy-edit remain outstanding.
+
 ## Unreleased — YE-03 opening specification and Chapter 1
 - Identified YE-03 from the Young Explorers pathway: *My Beloved Prophet Muhammad ﷺ*, ages 7–10, Year One Term Three, Introductory Seerah and Shama'il.
 - Added the Urdu-first book specification, twelve-chapter working contents, learner outcomes, child-safeguarding rules and visual adab requirements.

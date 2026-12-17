@@ -135,6 +135,7 @@ This document records work that remains open. A task is not complete merely beca
 
 | Date | Update |
 |---|---|
+| 17 December 2026 | YE-03 Chapter 2 — ولادتِ مبارک اور بچپن — and its separate answer key committed. Added provisional locators for Sirat Ibn Hisham, Sahih Muslim 1162b and Qur'an 93:6; exact printed-edition collation and qualified review remain open.
 | 17 December 2026 | YE-03 opened as the active Young Explorers content workstream. Confirmed its pathway title and Year One, Term Three placement; recorded the A05/A07 parent-course code discrepancy; committed the initial specification, source plan, Chapter 1 draft and separate answer key.
 | 17 December 2026 | Initialized this central pending-work tracker. A02 printed-edition and review dependencies recorded; A01/YE-01 workstream opened as the current focus. |
 | 17 December 2026 | YE-01 Chapter 3 first editorial rewrite and answer key committed. Chapters 4–10 remain in the rewrite queue; source collation and qualified review remain open. |

@@ -4,7 +4,7 @@
 **Pathway:** Young Explorers · Ages 7–10  
 **Placement:** Year One · Term Three  
 **Last updated:** 17 December 2026  
-**Overall status:** IN PROGRESS — initial specification and first chapter draft
+**Overall status:** IN PROGRESS — initial specification and first two chapter drafts
 
 ## Deliverable status
 
@@ -16,8 +16,9 @@
 | Scope and source plan | INITIAL REVIEW | reviews/YE-03-SCOPE-AND-SOURCE-REVIEW_v1.0.md |
 | Chapter 1 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-01-ARAB-AND-MAKKAH.md |
 | Chapter 1 answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md |
-| Chapters 2–12 | NOT STARTED | To be drafted one chapter at a time |
-| Separate answer keys for Chapters 2–12 | NOT STARTED | To be prepared with their chapters |
+| Chapter 2 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-02-BIRTH-AND-CHILDHOOD.md |
+| Chapter 2 answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md |
+| Chapters 3–12 and separate answer keys | NOT STARTED | To be drafted one chapter at a time |
 | Qur'an printed-source collation | BLOCKED | Selected Mushaf edition not locked |
 | Kanz-ul-Iman translation collation | BLOCKED | Selected edition not identified |
 | Hadith and historical report register | OPEN | Individual narration register not yet populated |
@@ -29,12 +30,12 @@
 
 ## Important qualification
 
-The initial outline is not formal curriculum-board approval. The first chapter is an editorial draft, not a source-verified final lesson. A reference locator alone does not establish the authenticity of a historical report or the accuracy of a quotation.
+The initial outline is not formal curriculum-board approval. Chapters 1–2 are editorial drafts, not a source-verified final lesson. A reference locator alone does not establish the authenticity of a historical report or the accuracy of a quotation.
 
 ## Next production sequence
 
 1. Resolve or formally record the A05/A07 parent-course crosswalk.
-2. Continue with Chapter 2 — ولادتِ مبارک اور بچپن.
+2. Continue with Chapter 3 — جوانی: سچائی، امانت اور حسنِ معاملہ.
 3. Prepare its separate answer key.
 4. Continue sequentially through Chapter 12, maintaining the source and review register.
 5. Complete whole-book copy-edit, printed-source collation, educational and safeguarding review, and qualified scholarly review before publication.

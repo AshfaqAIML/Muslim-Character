@@ -3,7 +3,7 @@
 | باب | عنوان | Manuscript | Answer key | Status |
 |---|---|---|---|---|
 | اوّل | عرب کا تعارف اور مکہ مکرمہ | [باب اوّل](./CHAPTER-01-ARAB-AND-MAKKAH.md) | [جوابی کلید](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial draft |
-| دوم | ولادتِ مبارک اور بچپن | — | — | Not started |
+| دوم | ولادتِ مبارک اور بچپن | [باب دوم](./CHAPTER-02-BIRTH-AND-CHILDHOOD.md) | [جوابی کلید](./answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial draft |
 | سوم | جوانی: سچائی، امانت اور حسنِ معاملہ | — | — | Not started |
 | چہارم | حضرت خدیجہ رضی اللہ عنہا کے ساتھ زندگی | — | — | Not started |
 | پنجم | غارِ حرا اور پہلی وحی | — | — | Not started |
