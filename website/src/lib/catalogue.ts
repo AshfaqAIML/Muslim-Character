@@ -9,7 +9,7 @@
  *  - By default only PUBLISHED rows are returned; `includeUnpublished`
  *    exists for admin/preview use behind role checks.
  *  - PLANNED entries are never hidden from catalogue listings — they render
- *    as honest "coming soon" entries (CONTENT_ARCHITECTURE.md §3).
+ *    as honest "coming soon" entries (progress-status/00-project-foundation/platform/CONTENT_ARCHITECTURE.md §3).
  */
 import { prisma } from "./db";
 import type { Prisma } from "@prisma/client";
@@ -22,7 +22,7 @@ const CATALOGUE_STATUSES: PublishingStatus[] = ["PLANNED", "PUBLISHED"];
 
 /**
  * Book visibility on catalogue pages: a book in progress (public editorial
- * draft, Phase 7 decision docs/decisions/0003) is listed and linked like a
+ * draft, Phase 7 decision progress-status/00-project-foundation/decisions/0003-public-draft-reading.md) is listed and linked like a
  * planned or published book — with honest labelling on its library page.
  */
 const BOOK_STATUSES: PublishingStatus[] = ["PLANNED", "IN_PROGRESS", "PUBLISHED"];

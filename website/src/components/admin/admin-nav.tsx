@@ -2,7 +2,7 @@
 
 /**
  * Administration shell navigation — sidebar on desktop, collapsible
- * top-nav on mobile. Sections follow INFORMATION_ARCHITECTURE.md §4.13;
+ * top-nav on mobile. Sections follow progress-status/00-project-foundation/platform/INFORMATION_ARCHITECTURE.md §4.13;
  * routes scheduled for later phases are shown as labelled stubs.
  */
 import Link from "next/link";

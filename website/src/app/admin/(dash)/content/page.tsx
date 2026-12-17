@@ -16,7 +16,7 @@ export const metadata: Metadata = { title: "Content editor" };
 export const instant = false;
 
 /**
- * The structured block editor (decision docs/decisions/0004): pick a
+ * The structured block editor (decision progress-status/00-project-foundation/decisions/0004-cms-block-editor.md): pick a
  * chapter (or lesson within one), then compose its content from the 20
  * typed blocks. Previews render through the same production renderer the
  * public reader uses.

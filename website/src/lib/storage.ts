@@ -1,6 +1,6 @@
 /**
  * Object-storage abstraction for the media library (Phase 8, decision
- * docs/decisions/0006-media-storage-abstraction.md).
+ * progress-status/00-project-foundation/decisions/0006-media-storage-abstraction.md).
  *
  * Two adapters implement one interface:
  * - "local" — writes to a directory on the local filesystem. For local

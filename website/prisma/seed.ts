@@ -17,20 +17,20 @@
  *     converted verbatim from the owner's first-pass Urdu-first editorial
  *     rewrites (prisma/seed-data/ye01-book.ts, scripts/
  *     extract-ye01-book-seed.py) under the same public-draft reading rule
- *     as A02-01 (docs/decisions/0003).
+ *     as A02-01 (progress-status/00-project-foundation/decisions/0003-public-draft-reading.md).
  *   - The A02-01 book: chapters 1–9 as DRAFT content blocks converted
  *     verbatim from the preserved A02 editorial manuscripts, plus the
  *     planned chapters 10–12 from the approved catalogue sequence. See
  *     prisma/seed-data/a02-book.ts, scripts/extract-book-seed.py and the
- *     public-draft reading decision (docs/decisions/0003).
+ *     public-draft reading decision (progress-status/00-project-foundation/decisions/0003-public-draft-reading.md).
  *   - The YE-03 book (CAT-03 manuscript sync): chapters 1–6 as DRAFT
  *     content blocks converted verbatim from the owner's first-pass
  *     Urdu editorial rewrites, plus chapters 7–12 as PLANNED outline
  *     rows from the approved twelve-chapter TOC. See prisma/seed-data/
  *     ye03-book.ts, scripts/extract-ye03-book-seed.py and the public-draft
- *     reading decision (docs/decisions/0003).
+ *     reading decision (progress-status/00-project-foundation/decisions/0003-public-draft-reading.md).
  *   - The planned-books catalogue: PLANNED placeholder rows for every
- *     title in the approved planning documents (books/README.md v1.0) —
+ *     title in the approved planning documents (progress-status/02-books-and-learning-content/books/README.md v1.0) —
  *     35 core-textbook placeholders and 57 pathway editions, with
  *     chapter placeholders wherever an approved outline exists (the
  *     catalogue's per-course complete chapter lists). No lessons, blocks
@@ -348,7 +348,7 @@ async function main() {
   // answer keys are teacher material and stay out of the reader). All
   // twelve chapters enter as DRAFT content blocks converted verbatim by
   // scripts/extract-ye01-book-seed.py — the same manuscript-sync rules as
-  // A02-01 (decision docs/decisions/0003-public-draft-reading.md):
+  // A02-01 (decision progress-status/00-project-foundation/decisions/0003-public-draft-reading.md):
   //
   //   - The seed SYNCS content (title, slug, summary, reading time,
   //     blocks) to the preserved manuscripts, so the owner's corrections
@@ -463,7 +463,7 @@ async function main() {
   // converted to content blocks by scripts/extract-book-seed.py — see
   // prisma/seed-data/a02-book.ts). The book is IN_PROGRESS: the reader
   // serves its DRAFT chapters with an honest editorial-draft banner
-  // (decision docs/decisions/0003-public-draft-reading.md).
+  // (decision progress-status/00-project-foundation/decisions/0003-public-draft-reading.md).
   //
   // While the CMS does not exist (pre-Phase 8), the preserved manuscript
   // is canonical: the seed SYNCS content (title, slug, summary, reading
@@ -581,7 +581,7 @@ async function main() {
   // and stay out of the reader). The drafted chapters enter as DRAFT
   // content blocks converted verbatim by scripts/extract-ye03-book-seed.py
   // — the same manuscript-sync rules as YE-01 and A02-01 (decision
-  // docs/decisions/0003-public-draft-reading.md):
+  // progress-status/00-project-foundation/decisions/0003-public-draft-reading.md):
   //
   //   - The seed SYNCS content (title, slug, summary, reading time,
   //     blocks) to the preserved manuscripts, so the owner's corrections
@@ -712,12 +712,12 @@ async function main() {
 
   // ------------------------------------------------------------------
   // Planned-books catalogue — placeholders for every title in the
-  // approved planning documents (books/README.md v1.0, the Books &
+  // approved planning documents (progress-status/02-books-and-learning-content/books/README.md v1.0, the Books &
   // Manuscript Catalogue): 35 core-textbook placeholders (every parent
   // course except A02, whose real book exists) and 57 pathway editions
   // (every pathway title except YE-01 and YE-03, whose real books exist).
   //
-  // Policy — "a planned title is not a manuscript" (books/README.md
+  // Policy — "a planned title is not a manuscript" (progress-status/02-books-and-learning-content/books/README.md
   // section 8): every row below is a PLANNED catalogue entry. Chapters
   // are seeded ONLY where an approved outline exists: the Master
   // Curriculum Catalogue's per-course complete chapter lists. No lessons,

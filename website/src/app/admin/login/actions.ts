@@ -2,7 +2,7 @@
 
 /**
  * Administration sign-in (Phase 8, decision
- * docs/decisions/0005-interim-admin-access.md).
+ * progress-status/00-project-foundation/decisions/0005-interim-admin-access.md).
  *
  * One access key (ADMIN_ACCESS_KEY) opens the administration area. The
  * key check is constant-time; every attempt is audited; successful

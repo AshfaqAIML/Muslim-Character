@@ -1,6 +1,6 @@
 /**
  * Block editor form specifications (Phase 8, decision
- * docs/decisions/0004-cms-block-editor.md).
+ * progress-status/00-project-foundation/decisions/0004-cms-block-editor.md).
  *
  * The editor is purpose-built and schema-driven: each block type gets a
  * guided form generated from this registry, while validation stays with

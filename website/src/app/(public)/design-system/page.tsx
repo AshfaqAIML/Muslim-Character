@@ -642,7 +642,7 @@ export default function DesignSystemPage() {
             Back to the project status page
           </Link>
           <p className="text-xs leading-relaxed text-muted-foreground">
-            Brand guidelines: <span className="font-medium">DESIGN_GUIDELINES.md</span> ·
+            Brand guidelines: <span className="font-medium">progress-status/00-project-foundation/platform/DESIGN_GUIDELINES.md</span> ·
             Token contrast is verified by <span className="font-mono">scripts/verify-phase4.ts</span> ·
             Public website (Phase 5) is built exclusively from these primitives.
           </p>

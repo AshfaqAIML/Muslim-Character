@@ -3,22 +3,20 @@
 The complete, self-contained Next.js application of the Muslim Character project:
 a premium, Urdu-first Islamic educational platform (full-stack LMS).
 
-This folder is the deployable web application. The repository root holds the
-project's content archive (charter, curriculum architecture, scholarly
-frameworks, prompt library, publishing templates) — see the root `README.md`.
+This folder is the deployable web application. The repository's project
+documentation and content archive are organized under `progress-status/`; see
+the repository's root `README.md` and `progress-status/README.md`.
 
-> **Status:** Phase 7 of 15 — public website, schools, pathways, the full
-> 36-course catalogue and the digital library with its reading interface
-> (the A02 book's chapters 1–9 are shared as clearly-labelled editorial
-> drafts; nothing is presented as scholar-approved before it is). CMS,
-> authentication and learner features arrive in later phases (see
-> `DEVELOPMENT_ROADMAP.md` in the repository root).
+> **Status:** Phases 1–8 of 15 are recorded as complete in the
+> [maintained development roadmap](../progress-status/00-project-foundation/platform/DEVELOPMENT_ROADMAP.md).
+> Manuscripts remain labelled drafts unless their own review records show
+> otherwise; no content is presented as scholar-approved without human review.
 
 ## Tech stack
 
 Next.js 16 (App Router, Turbopack) · React 19 · TypeScript (strict) ·
 Tailwind CSS v4 · Prisma 6 · PostgreSQL (all environments — see
-`docs/decisions/0002-postgresql-everywhere.md` in the repository root)
+`../progress-status/00-project-foundation/decisions/0002-postgresql-everywhere.md`)
 
 ## Requirements
 
@@ -69,7 +67,8 @@ npm run dev                 # http://localhost:3000
 
 All public pages render at **request time** and read live database data, so
 Vercel needs a reachable PostgreSQL database. The engine is PostgreSQL in
-every environment (`docs/decisions/0002-postgresql-everywhere.md`), and the
+every environment
+(`../progress-status/00-project-foundation/decisions/0002-postgresql-everywhere.md`), and the
 connections are split by role (fixes the "too many connections for role
 prisma_migration" build failures seen with concurrent builds):
 
