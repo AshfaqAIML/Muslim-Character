@@ -81,7 +81,7 @@ async function main() {
   check("A02-01 carries 12 chapters", a02?.chapters.length === 12, `got ${a02?.chapters.length}`);
   const drafted = a02?.chapters.filter((c) => c.status === "DRAFT") ?? [];
   const planned = a02?.chapters.filter((c) => c.status === "PLANNED") ?? [];
-  check("9 drafted + 3 planned chapters", drafted.length === 9 && planned.length === 3);
+  check("all 12 chapters drafted, none planned", drafted.length === 12 && planned.length === 0);
 
   // Blocks match the seed data exactly (verbatim conversion)
   const blockCount = await prisma.contentBlock.count({ where: { chapter: { book: { code: "A02-01" } } } });
@@ -142,11 +142,11 @@ async function main() {
   const upper = await get("/library/A02-01");
   check("uppercase slug 404s at the proxy", upper.status === 404, `status ${upper.status}`);
 
-  const plannedChapter = await get("/read/a02-01/jannah-and-jahannam");
+  const unknownChapter = await get("/read/a02-01/an-unknown-chapter");
   check(
-    "planned chapter renders the branded not-found (PPR 200 shell)",
-    plannedChapter.body.includes("Page not found") && plannedChapter.body.includes("noindex"),
-    `status ${plannedChapter.status}`,
+    "unknown chapter renders the branded not-found (PPR 200 shell)",
+    unknownChapter.body.includes("Page not found") && unknownChapter.body.includes("noindex"),
+    `status ${unknownChapter.status}`,
   );
 
   // ------------------------------------------------------------------
@@ -195,7 +195,7 @@ async function main() {
   );
 
   check("honest editorial-draft banner present", page1.body.includes("Editorial draft"));
-  check("reading position label present", page1.body.includes("باب 1 از 9"));
+  check("reading position label present", page1.body.includes("باب 1 از 12"));
   check("draft status note in Urdu present", page1.body.includes("حتمی اشاعتی اور علمی جائزہ باقی ہے"));
   check("reading controls toolbar present", page1.body.includes("Reading controls"));
   check("reading progress marker present", page1.body.includes("Reading progress"));
@@ -209,15 +209,16 @@ async function main() {
   );
   check("first chapter has no prev target", !page1.body.includes("پچھلا باب"));
 
-  // Last chapter: prev linked, no next link into a planned chapter
-  const seed9 = a02Book.chapters[8];
-  const prev9 = a02Book.chapters[7].slug;
-  const planned10 = a02Book.chapters[9].slug;
-  const page9 = await get(`/read/a02-01/${seed9.slug}`);
+  // Last chapter (12): prev linked, no next
+  const seed12 = a02Book.chapters[11];
+  const prev12 = a02Book.chapters[10].slug;
+  const page12 = await get(`/read/a02-01/${seed12.slug}`);
   check(
-    "last chapter: prev linked, planned next never linked",
-    page9.body.includes(href(prev9)) && !page9.body.includes(href(planned10)),
+    "chapter 12 opens; prev linked; no next link",
+    page12.status === 200 && page12.body.includes(href(prev12)) && !page12.body.includes("اگلا باب"),
   );
+  check("chapter 12 renders its Urdu title", page12.body.includes(seed12.title));
+  check("chapter 12 draft banner present", page12.body.includes("Editorial draft"));
 
   // A middle chapter links both neighbours
   const page5 = await get(`/read/a02-01/${a02Book.chapters[4].slug}`);
@@ -240,7 +241,12 @@ async function main() {
   check("book page 200", bookPage.status === 200);
   check("book page shows Urdu title", bookPage.body.includes(a02Book.title));
   check("book page shows editorial-draft banner", bookPage.body.includes("under scholarly review"));
-  check("book page TOC lists planned chapters unlinked", bookPage.body.includes("Jannah and Jahannam") && bookPage.body.includes("Planned"));
+  check(
+    "book page TOC lists all 12 chapters linked",
+    bookPage.body.includes('href="/read/a02-01/jannah-and-jahannam"') &&
+      bookPage.body.includes('href="/read/a02-01/qadar-and-human-responsibility"') &&
+      bookPage.body.includes('href="/read/a02-01/sunni-aqeedah-hanafi-maturidi-tradition"'),
+  );
   check("book page links course", bookPage.body.includes("/courses/a02-foundations-of-iman"));
 
   const yePage = await get("/library/ye-01");
@@ -254,7 +260,7 @@ async function main() {
   // ------------------------------------------------------------------
   // 5. Metadata + 6. Link integrity
   // ------------------------------------------------------------------
-  const crawled = [page1, page5, page9, library, bookPage, yePage, course, plannedChapter, junk, upper];
+  const crawled = [page1, page5, page12, library, bookPage, yePage, course, unknownChapter, junk, upper];
   for (const page of crawled) {
     if (page.status >= 400) continue;
     collectLinks(page.body);
@@ -274,7 +280,7 @@ async function main() {
 
   // Summary
   const total = await prisma.contentBlock.count();
-  console.log(`\nLibrary: 2 books · 12 chapters (9 draft) · ${total} content blocks`);
+  console.log(`\nLibrary: 2 books · 12 drafted chapters · ${total} content blocks`);
   if (failures === 0) {
     console.log("Phase 7 verification: all checks passed.");
   } else {

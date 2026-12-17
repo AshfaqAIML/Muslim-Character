@@ -105,7 +105,7 @@ def parse_chapter(path: Path) -> dict:
 
     while i < len(lines) and not lines[i].startswith("##"):
         m = BOLD_LABEL_RE.match(lines[i])
-        if m and m.group(1).strip() == "بنیادی موضوع":
+        if m and m.group(1).strip() in ("بنیادی موضوع", "موضوع"):
             summary = strip_md(m.group(2)) or None
         i += 1
 
@@ -204,6 +204,12 @@ def parse_chapter(path: Path) -> dict:
 
     while i < len(lines):
         line = lines[i]
+        # blockquote note lines (e.g. > **ترجمے کا نوٹ:** …) lose their marker
+        if line.startswith("> "):
+            lines[i] = line = line[2:]
+        elif line.strip() == ">":
+            i += 1
+            continue
 
         # ---- headings ---------------------------------------------------
         hm = HEADING_RE.match(line)
@@ -398,29 +404,10 @@ def parse_chapter(path: Path) -> dict:
     }
 
 
-PLANNED_CHAPTERS = [
-    {
-        "order": 10,
-        "slug": "jannah-and-jahannam",
-        "title": "Jannah and Jahannam",
-    },
-    {
-        "order": 11,
-        "slug": "divine-decree-and-human-responsibility",
-        "title": "Divine Decree and Human Responsibility",
-    },
-    {
-        "order": 12,
-        "slug": "introduction-to-sunni-aqeedah-and-hanafi-maturidi-tradition",
-        "title": "Introduction to Sunni Aqeedah and the Hanafi-Maturidi Tradition",
-    },
-]
-
-
 def main() -> None:
     chapter_files = sorted(CHAPTERS_DIR.glob("CHAPTER-*.md"))
-    if len(chapter_files) != 9:
-        raise SystemExit(f"expected 9 chapter files, found {len(chapter_files)}")
+    if len(chapter_files) != 12:
+        raise SystemExit(f"expected 12 chapter files, found {len(chapter_files)}")
 
     chapters = []
     for idx, path in enumerate(chapter_files, start=1):
@@ -437,19 +424,6 @@ def main() -> None:
                 "readingMinutes": parsed["readingMinutes"],
                 "status": "DRAFT",
                 "blocks": parsed["blocks"],
-            }
-        )
-
-    for planned in PLANNED_CHAPTERS:
-        chapters.append(
-            {
-                "order": planned["order"],
-                "slug": planned["slug"],
-                "title": planned["title"],
-                "summary": None,
-                "readingMinutes": None,
-                "status": "PLANNED",
-                "blocks": [],
             }
         )
 
@@ -477,7 +451,7 @@ def main() -> None:
     }
 
     # ---- report -----------------------------------------------------------
-    print(f"chapters: {len(chapters)} (9 drafted + 3 planned)")
+    print(f"chapters: {len(chapters)} (all drafted)")
     for ch in chapters:
         if ch["status"] != "DRAFT":
             print(f"  {ch['order']:>2}. [PLANNED] {ch['title']}")

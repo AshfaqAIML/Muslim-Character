@@ -11,9 +11,10 @@ in the project is the A02 course book — *ایمان کی بنیادیں: مس�
 رکھتے ہیں؟* — whose chapters 1–9 exist as preserved editorial manuscripts in
 the repository (`curriculum/textbooks/A02-FOUNDATIONS-OF-IMAN/chapters/`),
 pushed by the curriculum owner with chapter-end references and an explicit
-per-chapter status: *first editorial draft; references recorded, but final
-publication and scholarly review outstanding.* Chapters 10–12 are not
-drafted; they exist only as the approved 12-chapter catalogue sequence.
+per-chapter status: *editorial draft; references recorded, but final
+publication and scholarly review outstanding.* (Chapters 10–12 were drafted
+by the owner later the same day, while Phase 7 was being built; the seed
+absorbed them through the placeholder-upgrade rule below.)
 
 Serving nothing until Phase 9 (scholarly review) would leave the reading
 platform undemonstrable despite real, owner-authored content. Serving the
@@ -41,9 +42,14 @@ irresponsible.
    "آسان وضاحتی مفہوم", "not a Kanz-ul-Iman translation") are preserved
    verbatim. Planned chapters 10–12 are seeded from the approved catalogue
    sequence with no content.
-4. **Chapters are create-only in the seed.** An existing chapter row is never
-   touched by reseeding, so CMS edits (Phase 8) and review decisions
-   (Phase 9) can never be reverted by a redeploy.
+4. **Phase-appropriate seeding.** While the CMS does not exist (pre-Phase 8)
+   the preserved manuscript is canonical: the seed synchronises content
+   (title, slug, summary, reading time, blocks) to the manuscript so the
+   owner's source corrections reach the database. Status is never written
+   on existing rows except the PLANNED→DRAFT placeholder upgrade, and a
+   chapter that has entered review or publication is frozen entirely.
+   When the CMS ships, the sync rule is removed and content belongs to the
+   CMS; review decisions always survive reseeding.
 5. **Guest-safe progress.** Reading position, bookmarks and typography
    preferences persist in localStorage (observed through
    `useSyncExternalStore`); no accounts are required and nothing is tracked

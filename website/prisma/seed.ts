@@ -349,16 +349,20 @@ async function main() {
   // ------------------------------------------------------------------
   // A02-01 — The Foundations of Iman (public editorial draft)
   //
-  // Chapters 1–9 are the preserved editorial drafts (verbatim, converted to
-  // content blocks by scripts/extract-book-seed.py — see
-  // prisma/seed-data/a02-book.ts). Chapters 10–12 are PLANNED entries from
-  // the approved catalogue sequence. The book is IN_PROGRESS: the reader
+  // All twelve chapters are the preserved editorial drafts (verbatim,
+  // converted to content blocks by scripts/extract-book-seed.py — see
+  // prisma/seed-data/a02-book.ts). The book is IN_PROGRESS: the reader
   // serves its DRAFT chapters with an honest editorial-draft banner
   // (decision docs/decisions/0003-public-draft-reading.md).
   //
-  // Chapters are CREATE-ONLY: an existing chapter row (by book+slug) is
-  // never touched, so CMS edits and review decisions in later phases can
-  // never be reverted by reseeding.
+  // While the CMS does not exist (pre-Phase 8), the preserved manuscript
+  // is canonical: the seed SYNCS content (title, slug, summary, reading
+  // time, blocks) to the manuscript, so corrections the owner makes to
+  // the source reach the database. STATUS is never written on existing
+  // rows except the PLANNED→DRAFT placeholder upgrade, and a chapter that
+  // has moved into review or publication is frozen entirely — review
+  // decisions always survive reseeding. When the CMS ships, this sync
+  // rule is removed and content belongs to the CMS.
   // ------------------------------------------------------------------
   const courseA02 = await prisma.course.findUniqueOrThrow({
     where: { code: "A02" },
@@ -386,32 +390,70 @@ async function main() {
 
   let chaptersCreated = 0;
   let blocksCreated = 0;
-  let chaptersExisting = 0;
+  let chaptersSynced = 0;
+  let chaptersFrozen = 0;
   for (const chapter of a02Book.chapters) {
-    const existing = await prisma.chapter.findFirst({
+    // 1. Exact slug match.
+    let existing = await prisma.chapter.findFirst({
       where: { bookId: a02BookRow.id, slug: chapter.slug },
-      select: { id: true },
+      include: { blocks: true },
     });
-    if (existing) {
-      chaptersExisting += 1;
+    // 2. Placeholder match by order (provisional slug yields to the
+    //    manuscript's own when the placeholder upgrades).
+    if (!existing) {
+      existing = await prisma.chapter.findFirst({
+        where: { bookId: a02BookRow.id, order: chapter.order, status: "PLANNED" },
+        include: { blocks: true },
+      });
+    }
+
+    // 3. Freeze rule: a chapter that has moved beyond DRAFT into review or
+    //    publication is never touched by the seed — its content and status
+    //    belong to the editorial workflow, not the manuscript sync.
+    if (existing && !["PLANNED", "DRAFT"].includes(existing.status)) {
+      chaptersFrozen += 1;
       continue;
     }
-    const created = await prisma.chapter.create({
-      data: {
-        bookId: a02BookRow.id,
-        title: chapter.title,
-        slug: chapter.slug,
-        summary: chapter.summary,
-        readingMinutes: chapter.readingMinutes,
-        order: chapter.order,
-        status: chapter.status,
-      },
-    });
-    chaptersCreated += 1;
+
+    // 4. Content sync (pre-CMS phase rule — decision 0003): while the CMS
+    //    does not exist, the preserved manuscript is canonical, so the seed
+    //    synchronises title/slug/summary/reading time and the blocks to the
+    //    manuscript. STATUS is never written on existing rows except the
+    //    PLANNED→DRAFT placeholder upgrade — review decisions always win.
+    const fields = {
+      title: chapter.title,
+      slug: chapter.slug,
+      summary: chapter.summary,
+      readingMinutes: chapter.readingMinutes,
+      order: chapter.order,
+    };
+
+    let chapterId: string;
+    if (!existing) {
+      const created = await prisma.chapter.create({
+        data: { bookId: a02BookRow.id, ...fields, status: "DRAFT" },
+      });
+      chapterId = created.id;
+      chaptersCreated += 1;
+    } else {
+      const upgraded = await prisma.chapter.update({
+        where: { id: existing.id },
+        data: {
+          ...fields,
+          ...(existing.status === "PLANNED" ? { status: "DRAFT" } : {}),
+        },
+      });
+      chapterId = upgraded.id;
+      chaptersSynced += 1;
+      if (existing.blocks.length > 0) {
+        await prisma.contentBlock.deleteMany({ where: { chapterId } });
+      }
+    }
+
     if (chapter.blocks.length > 0) {
       await prisma.contentBlock.createMany({
         data: chapter.blocks.map((block, index) => ({
-          chapterId: created.id,
+          chapterId,
           type: block.type,
           order: index + 1,
           data: JSON.stringify(block.data),
@@ -492,7 +534,8 @@ async function main() {
     permissions: await prisma.permission.count(),
     rolePermissions: await prisma.rolePermission.count(),
     seedChaptersCreated: chaptersCreated,
-    seedChaptersExisting: chaptersExisting,
+    seedChaptersSynced: chaptersSynced,
+    seedChaptersFrozen: chaptersFrozen,
     seedBlocksCreated: blocksCreated,
   };
   console.log("Seed complete:", JSON.stringify(counts));
