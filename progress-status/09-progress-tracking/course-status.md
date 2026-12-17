@@ -201,7 +201,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 |---:|---|---|---|---|
 | 01 | اسلام کیا ہے اور ایمان کیا ہے؟ | [Chapter 1](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-01-WHAT-IS-ISLAM-AND-IMAN.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial draft |
 | 02 | کلمۂ شہادت: مسلمان ہونے کی گواہی | [Chapter 2](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-02-SHAHADAH-WITNESS-OF-ISLAM.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial draft |
-| 03 | اللہ تعالیٰ پر ایمان | Planned | Planned | Not started |
+| 03 | اللہ تعالیٰ پر ایمان | [Chapter 3](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-03-BELIEF-IN-ALLAH.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) | First editorial draft |
 | 04 | فرشتوں پر ایمان | Planned | Planned | Not started |
 | 05 | آسمانی کتابوں پر ایمان | Planned | Planned | Not started |
 | 06 | انبیاء اور رسولوں پر ایمان | Planned | Planned | Not started |
@@ -212,7 +212,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | 11 | اسلام کے پانچ ستون | Planned | Planned | Not started |
 | 12 | ایمان کے چھ بنیادی عقائد — دہرائی اور میرا تعلیمی منصوبہ | Planned | Planned | Not started |
 
-**YE-04 content count:** 2 / 12 manuscripts drafted; 2 / 12 separate answer keys present; 10 chapters remain planned. Two original, non-depictive SVG visuals are present. Seven online source locators are recorded across Chapters 1–2; no selected printed editions or reader integration are recorded yet.
+**YE-04 content count:** 3 / 12 manuscripts drafted; 3 / 12 separate answer keys present; 9 chapters remain planned. Three original, non-depictive SVG visuals are present. Ten online source locators are recorded across Chapters 1–3; no selected printed editions or reader integration are recorded yet.
 
 ---
 
@@ -282,9 +282,9 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 ## 7. Current production focus and next actions
 
-**Active workstream focus:** YE-04 — *Discovering Islam: My First Islamic Beliefs*, Young Explorers · Ages 7–10 · Year One, Term Four. Chapter 1 and Chapter 2 are now drafted with separate answer keys; both have original non-depictive SVG teaching visuals. YE-04 stands at **2/12 chapters and 2/12 answer keys**. Its proposed parent-course alignment is A02 and still requires formal curriculum-owner confirmation. YE-03 is explicitly **PAUSED** at the saved [handover and pause point](../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/reviews/YE-03-HANDOVER-AND-PAUSE-POINT-2026-12-17.md); its source reviews, final proofread and production deployment tasks remain open but are not the current workstream.
+**Active workstream focus:** YE-04 — *Discovering Islam: My First Islamic Beliefs*, Young Explorers · Ages 7–10 · Year One, Term Four. Chapters 1–3 are now drafted with separate answer keys; all three have original non-depictive SVG teaching visuals. YE-04 stands at **3/12 chapters and 3/12 answer keys**. Its proposed parent-course alignment is A02 and still requires formal curriculum-owner confirmation. YE-03 is explicitly **PAUSED** at the saved [handover and pause point](../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/reviews/YE-03-HANDOVER-AND-PAUSE-POINT-2026-12-17.md); its source reviews, final proofread and production deployment tasks remain open but are not the current workstream.
 
-1. Continue YE-04 with Chapter 3 — اللہ تعالیٰ پر ایمان — and its separate teacher-facing answer key.
+1. Continue YE-04 with Chapter 4 — فرشتوں پر ایمان — and its separate teacher-facing answer key.
 2. Follow the approved twelve-chapter sequence in [YE-04's specification](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md); keep the child-level scope distinct from the adult A02 course and avoid repeating YE-01, YE-02 or YE-03.
 3. Add chapter-specific source notes and online locators as each chapter is written; build the claim-level register, then collate against selected printed Mushaf, Kanz-ul-Iman and Hadith editions.
 4. Continue creating original, non-depictive educational visuals and update the YE-04 asset register; reader integration is not yet part of this course's completed work.
