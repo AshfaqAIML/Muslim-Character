@@ -58,7 +58,7 @@ These are online locators only. Exact Arabic text, selected Mushaf, printed Kanz
 
 | 05 | Qur'an 2:285; 3:3; 5:44, 5:46, 5:48; 17:55; 87:18–19; Sahih Muslim 8a | Distinguish the original revelations from present-day texts; do not speculate about the exact contents of earlier books; use 5:48 carefully for the Qur'an's role as criterion/guardian. |
 | 06 | Qur'an 16:36; 21:25; 4:164; 2:136; 2:285; Sahih Muslim 8a | Keep this as a basic belief lesson, not a biography. Avoid a rigid technical definition of Nabi/Rasul; explain that all Prophets and Messengers are believed in and respected. Refer to YE-02 for stories. |
-| 07 | Qur'an 33:40 and related reliable sources | Explain finality with clarity and respect; no polemics. |
+| 07 | Qur'an 33:40; Sahih al-Bukhari 3455; Jami' al-Tirmidhi 2219; Sahih Muslim 2286b | State the finality clearly and respectfully. Use Bukhari/Tirmidhi for the explicit 'no prophet after me' wording; use Muslim 2286b only as a supporting parable. Avoid polemics and judgements about individuals. |
 | 08 | Qur'an on resurrection and accountability; authentic Hadith | Use gentle language and balanced hope/accountability. |
 | 09 | Qur'anic passages about Jannah, Jahannam, mercy and justice | Avoid frightening imagery or speculative details. |
 | 10 | Qur'an 54:49 and relevant passages; Hadith of Jibril | Explain Divine Decree alongside human responsibility; do not teach fatalism. |
@@ -107,6 +107,17 @@ These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-I
 **Editorial decision:** The chapter teaches why messengers were sent, the central call to worship Allah, respect for all Prophets, and the fact that the Qur'an mentions some messengers without narrating all their stories. It does not attempt to define the technical distinction between Nabi and Rasul as a settled child-level formula, and it does not state a total number of Prophets. No Prophet is depicted. YE-02 remains the home for extended Prophetic stories, and Chapter 7 will handle the finality of the Prophethood of Muhammad ﷺ. Urdu explanations are child-friendly paraphrases, not Kanz-ul-Iman quotations. Printed-source collation and qualified scholarly review remain open.
 
 These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Sahih Muslim editions, translation wording and detailed theological explanation must be checked before approval.
+
+## Primary locators for Chapter 7
+
+1. **Qur'an 33:40** — describes Muhammad ﷺ as the Messenger of Allah and Khatam al-Nabiyyin. Online locator: [Qur'an 33:40](https://quran.com/al-ahzab/40). This is the central Qur'anic foundation for the chapter.
+2. **Sahih al-Bukhari 3455** — reports the Prophet's statement “وَإِنَّهُ لَا نَبِيَّ بَعْدِي” (“there is no prophet after me”). Online locator: [Sahih al-Bukhari 3455](https://sunnah.com/bukhari:3455).
+3. **Jami' al-Tirmidhi 2219** — includes “وَأَنَا خَاتَمُ النَّبِيِّينَ لَا نَبِيَّ بَعْدِي”; the report includes al-Tirmidhi's grading “Hasan Sahih”. Online locator: [Jami' al-Tirmidhi 2219](https://sunnah.com/tirmidhi:2219).
+4. **Sahih Muslim 2286b** — gives the parable of the building completed by the final brick; used as supplementary explanation, not as the sole proof. Online locator: [Sahih Muslim 2286b](https://sunnah.com/muslim/43/23).
+
+**Editorial decision:** The primary proof is Qur'an 33:40, supported by the explicit Hadith wording in Sahih al-Bukhari 3455 and Jami' al-Tirmidhi 2219. Sahih Muslim 2286b is optional supporting teaching. The child-level text states the finality without entering polemics, naming contemporary groups or individuals, or asking children to judge anyone's faith. It distinguishes scholars/teachers from Prophets. The Urdu explanations are child-friendly paraphrases, not Kanz-ul-Iman quotations. Printed-source collation and qualified scholarly review remain open.
+
+These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Hadith editions, numbering, context and translation wording must be checked before approval.
 
 ## Translation and editorial policy
 
