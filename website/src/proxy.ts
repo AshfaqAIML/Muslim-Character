@@ -1,26 +1,29 @@
 import { NextResponse, type NextRequest } from "next/server";
 
 /**
- * Proxy (Next 16's middleware convention) — syntax gate for the catalogue's
- * and library's dynamic slug routes.
+ * Proxy (Next 16's middleware convention).
  *
- * Under Cache Components / PPR, a dynamic route streams its static shell
- * (HTTP 200) before the page runs, so a notFound() inside the page can no
- * longer change the status code. The complete fix (existence checks that 404
- * before routing) is being worked on by the Next.js team — see
- * github.com/vercel/next.js/discussions/98310.
+ * Two gates run before routing:
  *
- * Until then this proxy implements the cheap half of the recommended
- * pattern: obviously invalid slug syntax (scanner junk such as `.env`,
- * `.php` probes, uppercase paths) is answered with a bare 404 before it
- * ever reaches the route — no database, no render. Plausible slugs fall
- * through to the page, which renders the branded not-found boundary for
- * unknown entries; that boundary is marked noindex so search engines never
- * index an invalid URL (see (public)/not-found.tsx).
+ * 1. Slug syntax gate for the public dynamic routes (Phase 5–7).
+ *    Under Cache Components / PPR a dynamic route streams its static shell
+ *    (HTTP 200) before the page runs, so a notFound() inside the page can no
+ *    longer change the status code (github.com/vercel/next.js/discussions/98310).
+ *    Obviously invalid slug syntax (scanner junk such as `.env`, `.php`
+ *    probes, uppercase paths) is answered with a bare 404 before it ever
+ *    reaches the route — no database, no render. Plausible slugs fall
+ *    through to the page, which renders the branded noindexed not-found
+ *    boundary for unknown entries.
  *
- * Phase 7: /library/[book] (depth 2) and /read/[book]/[chapter] (depth 3)
- * join the gate — every slug segment of a matched route must be a plain
- * kebab-case slug.
+ * 2. Administration session gate (Phase 8). The same PPR behaviour would
+ *    stream the admin shell (HTTP 200) before the layout's session check
+ *    resolves, so the session cookie is verified HERE, before routing:
+ *    requests without a valid signed session are redirected to
+ *    /admin/login with no bytes of admin content served. The signature
+ *    check (HMAC-SHA256 over "userId.expiry" with SESSION_SECRET) mirrors
+ *    src/lib/auth.ts; the database-backed role check still runs in the
+ *    (dash) layout and in every server action — the proxy is the outer
+ *    fence, never the only one.
  */
 
 const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -35,12 +38,67 @@ const GATED_ROUTES: Record<string, number> = {
   read: 2,
 };
 
-export function proxy(request: NextRequest) {
+const ADMIN_COOKIE = "tmg_admin_session";
+
+/** Verify an admin session cookie value: `userId.expiry.hmac`. */
+async function isValidAdminSession(token: string | undefined): Promise<boolean> {
+  if (!token || !process.env.SESSION_SECRET) return false;
+  const parts = token.split(".");
+  if (parts.length !== 3) return false;
+  const [userId, expires, signature] = parts;
+  const expiry = Number(expires);
+  if (!Number.isFinite(expiry) || Date.now() > expiry) return false;
+
+  const encoder = new TextEncoder();
+  const key = await crypto.subtle.importKey(
+    "raw",
+    encoder.encode(process.env.SESSION_SECRET),
+    { name: "HMAC", hash: "SHA-256" },
+    false,
+    ["sign"],
+  );
+  const mac = await crypto.subtle.sign(
+    "HMAC",
+    key,
+    encoder.encode(`${userId}.${expires}`),
+  );
+  const expected = Array.from(new Uint8Array(mac))
+    .map((byte) => byte.toString(16).padStart(2, "0"))
+    .join("");
+
+  // Constant-time-ish comparison (compare digests, not secrets).
+  if (expected.length !== signature.length) return false;
+  let mismatch = 0;
+  for (let i = 0; i < expected.length; i += 1) {
+    mismatch |= expected.charCodeAt(i) ^ signature.charCodeAt(i);
+  }
+  return mismatch === 0;
+}
+
+export async function proxy(request: NextRequest) {
   const segments = request.nextUrl.pathname.split("/").filter(Boolean);
   const prefix = segments[0];
 
-  // Directory listings (/schools, /library, …) and unknown prefixes are the
-  // router's business — only gate slug positions of known families.
+  // ------------------------------------------------------------------
+  // Administration gate (every /admin/** except the sign-in page)
+  // ------------------------------------------------------------------
+  if (prefix === "admin") {
+    const isLoginPage = segments[1] === "login";
+    if (!isLoginPage) {
+      const valid = await isValidAdminSession(request.cookies.get(ADMIN_COOKIE)?.value);
+      if (!valid) {
+        const url = request.nextUrl.clone();
+        url.pathname = "/admin/login";
+        url.search = "";
+        return NextResponse.redirect(url);
+      }
+    }
+    return NextResponse.next();
+  }
+
+  // ------------------------------------------------------------------
+  // Slug syntax gate for public dynamic routes
+  // ------------------------------------------------------------------
   const expected = prefix ? GATED_ROUTES[prefix] : undefined;
   if (expected === undefined) return NextResponse.next();
 
@@ -61,5 +119,6 @@ export const config = {
     "/courses/:path*",
     "/library/:path*",
     "/read/:path*",
+    "/admin/:path*",
   ],
 };

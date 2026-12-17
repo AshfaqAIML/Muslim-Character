@@ -19,13 +19,16 @@
  *     planned chapters 10–12 from the approved catalogue sequence. See
  *     prisma/seed-data/a02-book.ts, scripts/extract-book-seed.py and the
  *     public-draft reading decision (docs/decisions/0003).
- *   - System data: languages (ur, ar, en), the seven roles and a starter
- *     permission set. This is platform structure, not educational content.
+ *   - System data: languages (ur, ar, en), the seven roles, a starter
+ *     permission set and the system administrator identity that carries
+ *     the admin role for the interim access-key sign-in (decision 0005).
+ *     This is platform structure, not educational content.
  *
  * What this deliberately does NOT seed: lessons, Quran/Hadith reference
- * rows, users, assessments, learning resources — those are created through
- * the CMS and authentication flows in later phases. (Chapter content is
- * seeded for A02-01 only, verbatim from the preserved manuscripts.)
+ * rows, real user accounts, assessments, learning resources — those are
+ * created through the CMS and authentication flows in later phases.
+ * (Chapter content is seeded for A02-01 only, verbatim from the
+ * preserved manuscripts.)
  *
  * The script is idempotent (upsert by unique key). Status fields are only
  * set on create, never on update, so reseeding can never revert a course
@@ -517,6 +520,37 @@ async function main() {
         create: { roleId: role.id, permissionId: permission.id },
       });
     }
+  }
+
+  // ------------------------------------------------------------------
+  // System administrator (Phase 8 interim access, decision 0005)
+  //
+  // One system identity carries the admin role so the access-key sign-in
+  // binds to a real user with real role permissions, and every CMS
+  // change is auditable. The password hash is deliberately unusable —
+  // credential sign-in arrives in Phase 10; until then the only way in
+  // is the ADMIN_ACCESS_KEY. The grant is create-only, like all seeds.
+  // ------------------------------------------------------------------
+  const adminRole = await prisma.role.findUniqueOrThrow({ where: { key: "admin" } });
+  const systemAdmin = await prisma.user.upsert({
+    where: { username: "platform-admin" },
+    update: {},
+    create: {
+      username: "platform-admin",
+      email: null,
+      // Never matches any credential — access is key-based until Phase 10.
+      passwordHash: "!access-key-only",
+      displayName: "Platform Administrator",
+      isActive: true,
+    },
+  });
+  const existingGrant = await prisma.userRole.findFirst({
+    where: { userId: systemAdmin.id, roleId: adminRole.id },
+  });
+  if (!existingGrant) {
+    await prisma.userRole.create({
+      data: { userId: systemAdmin.id, roleId: adminRole.id },
+    });
   }
 
   // Summary

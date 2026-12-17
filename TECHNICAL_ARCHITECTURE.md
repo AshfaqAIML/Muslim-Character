@@ -92,6 +92,16 @@ to `src/lib` services or `src/components`.
   only). Concurrent Vercel builds had exhausted the direct role's
   connection limit ("too many connections for role prisma_migration");
   after the split only `prisma migrate deploy` uses the direct connection.
+- The CMS service layer (Phase 8) lives in `src/lib/cms/*` — every
+  mutation checks permissions (`requirePermissionAs`), validates input
+  with Zod, writes the change and records an `AuditLog` row. Publishing
+  follows the shared status-transition matrix and writes an immutable
+  `PublicationVersion` snapshot (decisions 0004–0006).
+- Administration access is enforced at three layers (decision 0005):
+  the proxy verifies the signed session cookie before routing (PPR
+  shells can never leak to anonymous visitors), the `(dash)` layout
+  re-checks the session server-side, and every server action re-checks
+  permissions. Sign-in is access-key based until Phase 10.
 - `prisma/schema.prisma` contains the full 40-model data model (Phase 3),
   designed and documented in `DATABASE_DESIGN.md`, following the rules above.
 

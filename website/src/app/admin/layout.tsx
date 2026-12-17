@@ -1,10 +1,19 @@
+import type { Metadata } from "next";
+
 /**
- * Administration layout.
- *
- * Phase 2 skeleton: pass-through. The admin shell — sidebar navigation and
- * server-side role protection — arrives with Phase 8 (content management
- * system) and is hardened in Phases 9 and 15.
+ * Root administration layout — applies to every /admin/** route including
+ * the sign-in page. It only sets metadata (the area is never indexed);
+ * the authenticated shell lives in the (dash) route group so that
+ * /admin/login renders without it.
  */
-export default function AdminLayout({ children }: { children: React.ReactNode }) {
+export const metadata: Metadata = {
+  title: {
+    default: "Administration",
+    template: "%s — Administration",
+  },
+  robots: { index: false, follow: false },
+};
+
+export default function AdminRootLayout({ children }: { children: React.ReactNode }) {
   return children;
 }
