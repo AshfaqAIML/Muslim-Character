@@ -43,6 +43,8 @@ YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب 
 - [باب دوازدہم کی جوابی کلید](./chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
 - [Master Seerah and Hadith Source Register — working inventory](./reviews/YE-03-MASTER-SOURCE-REGISTER_v1.0.md)
 - [Claim-Level Printed-Source Collation Tracker](./reviews/YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md)
+- [Printed Edition Selection Proposal — candidate shortlist](./reviews/YE-03-PRINTED-EDITION-SELECTION-PROPOSAL_v1.0.md)
+- [Source Collation Workflow Diagram](./assets/YE-03-SOURCE-COLLATION-WORKFLOW.svg)
 - [Whole-Book Structural and Editorial Audit](./reviews/YE-03-WHOLE-BOOK-EDITORIAL-AUDIT_v1.0.md)
 
 - [Visual assets and image credits](./assets/README.md)
