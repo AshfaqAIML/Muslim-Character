@@ -12,7 +12,7 @@
 
 - The 12-chapter course sequence was transferred from the Master Curriculum Catalogue.
 - A chapter-end reference requirement was established for every A02 chapter.
-- Chapters 1–12 have been drafted in Urdu with answer keys and chapter-end references.
+- Chapters 1–12 have been drafted in Urdu with answer keys and chapter-end references.\n- Source verification Batch 01 completed online locator and subject-alignment checks for Qur'anic and Hadith references in Chapters 1–4. The Muslim 35a and Bukhari 4857 locators were refined; printed editions, Kanz-ul-Iman comparison and qualified scholarly review remain pending.
 - Chapter 2 was aligned to A01 so it does not repeat the full Knowing Allah textbook.
 - Chapter 3 distinguishes Iblis from the angels in accordance with Qur'an 18:50.
 - Chapter 4 introduces the revealed books named in the Qur'an: Tawrat, Injil, Zabur and the scrolls of Ibrahim and Musa.
@@ -49,7 +49,7 @@
 | Chapter 10 — Jannah and Jahannam | First editorial draft completed | Copy-edit, Qur'anic translation comparison and qualified scholarly review pending |
 | Chapter 11 — Qadar and Human Responsibility | First editorial draft completed | Copy-edit, source audit and qualified Hanafi-Maturidi scholarly review pending |
 | Chapter 12 — Introduction to Sunni Aqeedah and the Hanafi-Maturidi Tradition | First editorial draft completed | Copy-edit, source audit and qualified scholarly review pending |
-| Qur'anic Arabic | Initial online comparison | Check against declared printed Mushaf |
+| Source verification batches | Batch 01 online locator/topic check for Chapters 1–4 | Continue batches 02–03 for Chapters 5–12, then compare Arabic with declared printed Mushaf |
 | Urdu translation | Pending | Compare with selected Kanz-ul-Iman edition; record translator and edition |
 | Hadith references | Selected locator checks | Record complete matn, narrator, variant, numbering edition, grading and grading authority |
 | Classical references | Titles identified | Select verified editions and relevant sections; do not guess page references |
