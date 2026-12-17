@@ -250,7 +250,7 @@ The following are the textbook workspaces currently present under `curriculum/te
 |---|---|---|---|
 | YE-01 | My First Journey to Knowing Allah | [YE-01 manuscript workspace](../curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/) | Working child edition has 12 proposed chapters and separate answer-key drafts. Source recovery and first rewrites exist; whole-book line edit, final chapter alignment, source collation, education and scholarly reviews remain pending. |
 | A02 | The Foundations of Iman: What Muslims Believe | [A02 manuscript workspace](../curriculum/textbooks/A02-FOUNDATIONS-OF-IMAN/) | 12 Urdu-first chapter drafts, 12 answer keys, cumulative assessment, source register and structural audit exist. Printed-source collation, qualified scholarly review, copy-edit and publication approval remain pending. |
-| YE-03 | My Beloved Prophet Muhammad ﷺ | [YE-03 manuscript workspace](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/) | Specification and 12-chapter outline exist. Chapters 1–4 and their separate answer keys are first editorial drafts. Chapters 5–12 remain to be drafted. |
+| YE-03 | My Beloved Prophet Muhammad ﷺ | [YE-03 manuscript workspace](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/) | Specification and 12-chapter outline exist. Chapters 1–5 and their separate answer keys are first editorial drafts. Chapters 6–12 remain to be drafted. |
 
 ### Manuscript navigation
 
