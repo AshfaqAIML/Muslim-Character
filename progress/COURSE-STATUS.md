@@ -265,6 +265,12 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 ---
 
+## 9. Summary files and central navigation
+
+- [Course directory — all 36 parent courses](../curriculum/courses/README.md).
+- [Books & Manuscript Catalogue](../books/README.md) — all planned core volumes, age-specific books and supplementary resources.
+- [Central Pending Work](../PENDING-WORK.md) — detailed tasks, blockers and dependencies.
+
 ## 8. Repository navigation and update policy
 
 - [Books & Manuscript Catalogue](../books/README.md) — planned books, parent courses, volume structure and pathway editions.
