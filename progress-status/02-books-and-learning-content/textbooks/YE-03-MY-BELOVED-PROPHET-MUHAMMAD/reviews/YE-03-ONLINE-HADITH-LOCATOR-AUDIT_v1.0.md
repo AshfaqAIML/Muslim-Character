@@ -1,0 +1,69 @@
+# YE-03 — Online Hadith Locator Audit
+
+**Book:** *My Beloved Prophet Muhammad ﷺ — میرے محبوب نبی حضرت محمد ﷺ*  
+**Version:** 1.0 · **Date:** 17 December 2026  
+**Status:** FIRST ONLINE CONTENT-MATCH PASS — PRINTED-EDITION AND SCHOLARLY REVIEW OPEN  
+**Related:** [Master source register](./YE-03-MASTER-SOURCE-REGISTER_v1.0.md) · [Claim-level collation tracker](./YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md) · [Printed edition proposal](./YE-03-PRINTED-EDITION-SELECTION-PROPOSAL_v1.0.md)
+
+## Scope and limitation
+
+This pass checked 33 distinct Hadith locators used in the twelve chapter drafts against current online collection text pages. The objective was to see whether the cited collection number points to a narration that actually supports the nearby claim, and to catch obvious context or attribution problems.
+
+**This is not printed-edition collation, a complete isnad study, independent Hadith grading, or scholarly approval.** Website numbering can differ from printed editions. A successful online match must remain **ONLINE CONTENT MATCH — PRINT COLLATION PENDING** until the exact chosen printed copy, Arabic text, full context, page and qualified review are recorded.
+
+## Locator results by chapter
+
+| Chapter | Locator | Online text match | Claim fit / caution |
+|---:|---|---|---|
+| 02 | Sahih Muslim 1162e | MATCH | Abu Qatadah's report explicitly says Monday is the day the Prophet ﷺ was born and revelation was sent to him. This supports Monday, not a specific lunar birth date. The Chapter 2 reference was corrected from 1162b to 1162e. [Source](https://sunnah.com/muslim:1162e) |
+| 03 | Sahih al-Bukhari 2262 | MATCH | Abu Hurairah's report says the Prophet ﷺ shepherded the sheep of Makkah's people for qirats. Supports the shepherding claim only. [Source](https://sunnah.com/bukhari:2262) |
+| 03, 04, 05 | Sahih al-Bukhari 3 | MATCH | Aisha's long first-revelation report includes seclusion in Hira, the first revelation, Khadijah's reassurance and her description of the Prophet's good qualities, and Waraqah. It should not be cited as a separate report for every biographical detail. [Source](https://sunnah.com/bukhari:3) |
+| 03 | Sahih al-Bukhari 2079 | MATCH | The buyer/seller report directly supports truthful disclosure of a transaction's qualities and defects. It is a later Prophetic teaching, not a report of a specific trade in the Prophet's youth. [Source](https://sunnah.com/bukhari:2079) |
+| 04 | Sahih al-Bukhari 3818 | MATCH — LIMITED SCOPE | Aisha's report supports Khadijah's virtue, the Prophet's continued remembrance of her, gifts to her friends and their children. It is not a full report of the marriage contract, date, dowry or commercial journey; the manuscript correctly relies on Seerah for marriage narrative. [Source](https://sunnah.com/bukhari:3818) |
+| 06 | Sahih al-Bukhari 4770 | MATCH | Ibn Abbas's report directly mentions the revelation of “warn your near relatives”, the Prophet's call from Safa, Quraysh gathering and Abu Lahab's response. [Source](https://sunnah.com/bukhari:4770) |
+| 08 | Sahih Muslim 162a | MATCH | Anas's report describes the Night Journey, Buraq, Bayt al-Maqdis, ascent and the reduction of the obligatory prayers to five. It is a Hadith source for Mi'raj detail; Qur'an 17:1 remains the Qur'anic source for Isra. [Source](https://sunnah.com/muslim:162a) |
+| 08 | Sahih al-Bukhari 3887 | MATCH | The narration is in the Mi'raj chapter and describes the Night Journey. [Source](https://sunnah.com/bukhari:3887) |
+| 08 | Sahih al-Bukhari 3893 | MATCH — LIMITED SCOPE | Ubadah ibn al-Samit identifies himself as one of the Naqibs who gave the Aqabah pledge and lists its moral commitments. Do not use this single narration to claim it contains all details, participants or terms of every Aqabah pledge. [Source](https://sunnah.com/bukhari:3893) |
+| 08 | Sahih al-Bukhari 3925 | MATCH | Al-Bara' reports that Mus'ab ibn Umayr and Ibn Umm Maktum came to Madinah and taught Qur'an. This is a direct locator for early Qur'an teaching in Madinah, not for every detail of the Aqabah pledges. [Source](https://sunnah.com/bukhari:3925) |
+| 09 | Sahih al-Bukhari 3905 | MATCH — READ FULL CONTEXT | Aisha's long narration includes Abu Bakr's earlier attempted emigration towards Abyssinia, then the later permission and preparation for the Prophet's ﷺ Hijrah to Madinah, the cave, support network and arrival. The chapter's caution distinguishing these two migrations is necessary and correct. [Source](https://sunnah.com/bukhari:3905) |
+| 09 | Sahih al-Bukhari 3653 | MATCH | Abu Bakr's report explicitly describes the cave and the reassurance about two people with Allah as the third. [Source](https://sunnah.com/bukhari:3653) |
+| 09, 10 | Sahih al-Bukhari 428 | MATCH | Anas's report describes the arrival among Banu Amr ibn Awf, fourteen nights, the arrival with Banu al-Najjar, dismounting at Abu Ayyub's courtyard and construction of the mosque. It supports both the Madinah-arrival and mosque-foundation summaries. [Source](https://sunnah.com/bukhari:428) |
+| 10 | Sahih al-Bukhari 3780 | MATCH | The report directly supports the brotherhood between Abdur-Rahman ibn Awf and Sa'd ibn al-Rabi and their interaction. The child text may omit the marriage-related detail, but should not imply that it is in this report if omitted. [Source](https://sunnah.com/bukhari:3780) |
+| 10 | Sahih Muslim 377 | MATCH — LIMITED SCOPE | The report covers the early discussion of how to call people to prayer and Bilal being instructed to call them. It does **not** contain the full dream of Abdullah ibn Zayd; the chapter note correctly says the dream is not attributed to this Hadith. [Source](https://sunnah.com/muslim:377) |
+| 10 | Sahih al-Bukhari 399 | MATCH | Bara' ibn Azib reports the change of Qiblah and says the earlier direction was followed for sixteen or seventeen months. The child text omits the duration, which avoids presenting two variant numbers as one certain figure. [Source](https://sunnah.com/bukhari:399) |
+| 11 | Sahih Muslim 746a | MATCH | Aisha's answer to Sa'd ibn Hisham is the report that the Prophet's character was the Qur'an. It occurs within a longer narration about worship and night prayer; the chapter note correctly cautions against treating it as a standalone exhaustive list of Shama'il. [Source](https://sunnah.com/muslim:746a) |
+| 11 | Sahih al-Bukhari 5997 | MATCH | The narration about kissing Hasan ibn Ali and the principle of mercy to children supports the child-mercy section. [Source](https://sunnah.com/bukhari:5997) |
+| 11 | Sahih al-Bukhari 676 | MATCH | Aisha says the Prophet ﷺ served his family at home and went out for prayer when its time came. [Source](https://sunnah.com/bukhari:676) |
+| 11 | Sahih al-Bukhari 6038 | MATCH | Anas reports serving the Prophet ﷺ for ten years without hearing a harsh “uff” or being blamed in the way described. [Source](https://sunnah.com/bukhari:6038) |
+| 11 | Sahih Muslim 2328a | MATCH — PRESERVE EXCEPTION | Aisha's narration says the Prophet ﷺ did not strike a woman or servant with his hand, except in the context of fighting in Allah's cause. The chapter note appropriately preserves the exception and does not turn this narration into a complete legal discussion. [Source](https://sunnah.com/muslim:2328a) |
+| 11 | Sahih al-Bukhari 3554 | MATCH | Ibn Abbas's report directly supports the Prophet's generosity and its increase in Ramadan while Gabriel reviewed the Qur'an with him. An earlier unrelated Bukhari 6 reference was removed from the chapter, answer key and master register. [Source](https://sunnah.com/bukhari:3554) |
+| 11 | Sahih al-Bukhari 1130 | MATCH | The report about night prayer and the words “should I not be a grateful servant?” supports the worship/gratitude lesson. [Source](https://sunnah.com/bukhari:1130) |
+| 11 | Sahih al-Bukhari 3445 | MATCH | Umar's report supports the instruction not to exaggerate in praising the Prophet ﷺ and to affirm his servanthood and messengership. [Source](https://sunnah.com/bukhari:3445) |
+| 11 | Sahih al-Bukhari 6018 | MATCH | The report supports the duties of not harming a neighbour, honouring a guest and speaking good or remaining silent. [Source](https://sunnah.com/bukhari:6018) |
+| 11 | Jami' al-Tirmidhi 1942 | MATCH | Aisha's report concerns Jibril's repeated advice about neighbours. The online page records Abu 'Isa al-Tirmidhi's grading as Hasan Sahih. [Source](https://sunnah.com/tirmidhi:1942) |
+| 12 | Sahih al-Bukhari 4287–4288 | MATCH | Bukhari 4287 describes the Prophet ﷺ entering Makkah on the day of the conquest and the idols around the Ka'bah; 4288 describes the removal of the idols and images before entering the Ka'bah. The manuscript intentionally avoids attributing the popular phrase “اذهبوا فأنتم الطلقاء” to these narrations. [Source](https://sunnah.com/bukhari:4287) |
+| 12 | Sahih Muslim 1218a | MATCH — FULL CONTEXT REQUIRED | Jabir's long Hajj narration includes the Farewell Hajj and the sermon at Arafat, along with rights, women, usury and other matters. The child text uses selected points only; keep the full surrounding context and consult a qualified reviewer. [Source](https://sunnah.com/muslim:1218) |
+| 12 | Sahih al-Bukhari 1739 | MATCH — DISTINCT OCCASION | Ibn Abbas's report describes an address on Yawm al-Nahr (the Day of Sacrifice) and the sanctity of blood, property and honour. It should not be presented as the same address or location as the Arafat sermon in Muslim 1218a. This distinction has now been added to Chapter 12 and its answer key. [Source](https://sunnah.com/bukhari:1739) |
+| 12 | Sahih al-Bukhari 45 | MATCH | Umar's report says Qur'an 5:3 was revealed on Friday while the Prophet ﷺ stood at Arafat. [Source](https://sunnah.com/bukhari:45) |
+| 12 | Sahih al-Bukhari 1387 | MATCH | Aisha tells Abu Bakr that the Prophet ﷺ died on Monday. This is the explicit weekday locator. [Source](https://sunnah.com/bukhari:1387) |
+| 12 | Sahih al-Bukhari 4449 | MATCH — DISTINCT DETAIL | Aisha's report describes the Prophet's ﷺ final illness, the siwak and the final moments. It supports the respectful brief account of his passing, but the weekday comes from Bukhari 1387, not from this narration. [Source](https://sunnah.com/bukhari:4449) |
+
+## Specific corrections and context controls
+
+1. **Chapter 2:** Sahih Muslim 1162e is the direct Monday-birth locator; it says that Monday is the day the Prophet ﷺ was born and revelation was sent down. It does not establish a specific lunar birth date.
+2. **Chapter 11:** The generosity and Ramadan Qur'an-review report is Sahih al-Bukhari 3554. Bukhari 6 was unrelated and has been removed from the chapter and answer key.
+3. **Chapter 12:** Bukhari 1739 is a separate report about the Day of Sacrifice. Muslim 1218a is the long Hajj narration that includes the Arafat sermon. The manuscript now distinguishes the two occasions.
+4. **Chapter 9:** Bukhari 3905 includes both Abu Bakr's earlier attempted departure towards Abyssinia and the later Hijrah to Madinah. The chapter's source note already warns readers not to conflate these episodes.
+5. **Chapter 10:** Muslim 377 covers the early call to prayer; it does not support a detailed account of the dream of Abdullah ibn Zayd. The chapter note correctly keeps those claims separate.
+6. **Chapter 11:** Muslim 2328a contains an explicit exception in its wording. Preserve the complete qualification if the narration is quoted or paraphrased.
+7. **Chapter 12:** Bukhari 1387 is the weekday source (Monday); Bukhari 4449 is a separate narration about the final illness and passing.
+
+## Result
+
+- **33 distinct Hadith locators:** online content/claim matches found in this first pass.
+- **No Hadith locator in this batch was found to point to an unrelated narration.**
+- **Contextual refinements:** Bukhari 1739 has been separated from the Arafat sermon; chapter notes already contain other important scope cautions described above.
+- **Printed edition status:** NOT COLLATED. All 33 online matches still require checking against the actual selected printed copies, including volume/page, exact Arabic wording, translation identity, full context and numbering differences.
+- **Scholarly status:** NOT APPROVED. A qualified Seerah/Hadith reviewer must evaluate report relevance, interpretation, variants and any grading not already established by the compiler.
+
+**Do not use this document to advertise the book as fully source-verified or publication-ready.**
