@@ -62,7 +62,7 @@ These are online locators only. Exact Arabic text, selected Mushaf, printed Kanz
 | 08 | Qur'an 3:185; 22:7; 99:6–8; 21:47; Sahih Muslim 8a | Keep death and resurrection age-appropriate; avoid frightening depictions and unsourced details. Balance accountability with hope, and do not give dates for the Hour. |
 | 09 | Qur'an 3:131, 3:133; 39:53–54; 4:40; 7:42; Sahih al-Bukhari 5999 and 5673 | Balance hope in mercy with repentance and responsibility. Avoid frightening details and judgements about named individuals. Explain that Paradise is by Allah's grace and mercy, with deeds remaining important. |
 | 10 | Qur'an 54:49, 76:3 and 53:39; Sahih Muslim 8a and 2664 | Pair Allah's decree with human choice and responsibility, useful effort and reliance on Allah. Do not teach fatalism, blame children for outcomes, or excuse wrongdoing. |
-| 11 | Sahih al-Bukhari 8; Sahih Muslim 8a | Introductory map only; detailed practice belongs to YE-06. |
+| 11 | Sahih al-Bukhari 8; Sahih Muslim 8a; Qur'an 2:43, 2:183–185, 3:97 and 9:60 | Introduce all five pillars; explain Zakah and Hajj conditions carefully; distinguish the five pillars from six articles of Iman. Detailed practice belongs to YE-06. |
 | 12 | Qur'an 2:285; Sahih Muslim 8a; Sahih al-Bukhari 8 | Consolidate the distinction between five pillars and six articles. |
 
 ## Primary locators for Chapter 4
@@ -156,6 +156,19 @@ These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-I
 **Editorial decision:** This is a child-level introduction, not an advanced theological treatment of Qadar. The lesson states that Allah's knowledge is complete and that nothing occurs outside His knowledge and decree, while also teaching that people are responsible for choices within their capacity. Qur'an 76:3 is used only for the explicit theme of guidance and response; Qur'an 53:39 for effort. Sahih Muslim 2664 is used to support effort, asking Allah for help and avoiding helplessness. Its advice about not repeatedly lamenting “if only” is not presented as a ban on calmly learning from mistakes. The lesson does not promise that effort guarantees a desired result, attribute every hardship to a child's own fault, or allow wrongdoing to be excused as fate. A safeguarding note directs children to a trusted adult if they are harmed or unsafe. Advanced questions about the relation between divine will and human action are deliberately outside this age level. Urdu explanations are child-friendly paraphrases, not Kanz-ul-Iman or printed Hadith translation quotations. Printed-source collation and qualified scholarly review remain open.
 
 These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Sahih Muslim editions, numbering, context, translation wording and detailed theological phrasing must be checked before approval.
+
+## Primary locators for Chapter 11
+
+1. **Sahih al-Bukhari 8** — states that Islam is built upon five: Shahadah, Salah, Zakah, Hajj and fasting in Ramadan. Online locator: [Sahih al-Bukhari 8](https://sunnah.com/bukhari:8).
+2. **Sahih Muslim 8a — Hadith of Jibril** — describes Islam through testimony, prayer, Zakah, fasting in Ramadan and Hajj for the person able to undertake the journey. The same narration then describes the six articles of Iman, helping distinguish the two lists. Online locator: [Sahih Muslim 8a](https://sunnah.com/muslim:8a).
+3. **Qur'an 2:43** — commands the establishment of prayer and payment of Zakah. Online locator: [Qur'an 2:43](https://quran.com/2/43).
+4. **Qur'an 2:183–185** — describes fasting as prescribed and includes guidance about illness and travel. Online locator: [Qur'an 2:183–185](https://quran.com/2/183-185).
+5. **Qur'an 3:97** — describes Hajj to the House as a duty for those able to make the journey. Online locator: [Qur'an 3:97](https://quran.com/3/97).
+6. **Qur'an 9:60** — lists categories of people eligible to receive Zakah. Online locator: [Qur'an 9:60](https://quran.com/9/60).
+
+**Editorial decision:** This chapter is an introductory overview, not a detailed Fiqh manual. Shahadah is recalled from Chapter 2; Salah and Taharah practice remains in YE-06. Zakah is described as obligatory only when its legal conditions apply; the chapter does not give nisab calculations or rates. Hajj is explicitly linked with ability, following Qur'an 3:97 and Muslim 8a. Ramadan fasting is introduced with Qur'an 2:183–185, which also mentions concessions for illness and travel; child-level practice must remain age- and health-sensitive. The five pillars are distinguished from the six articles of Iman. The familiar learning order in the chapter places fasting before Hajj, while Sahih al-Bukhari 8 lists Hajj before fasting and Sahih Muslim 8a lists fasting before Hajj. Both narrations include all five; the lesson does not present its teaching order as a verbatim sequence from one Hadith. Urdu explanations are child-friendly paraphrases, not Kanz-ul-Iman or printed Hadith translation quotations. Printed-source collation and qualified scholarly review remain open.
+
+These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Hadith editions, numbering, context, translation wording and all Fiqh-related phrasing must be checked before approval.
 
 ## Translation and editorial policy
 
