@@ -297,6 +297,25 @@ The eight comprehension questions, six true/false statements and four practical 
 
 **Proofread status:** CHAPTER 3 — DETAILED LANGUAGE PASS COMPLETE. The source distinction remains: Bukhari 2262 is the shepherding report; Bukhari 2079 is a general teaching about truthful disclosure in sale and not a specific event from the Prophet's ﷺ youth.
 
+## Chapter 4 — sentence-level proofread
+
+**Files:**
+- `chapters/CHAPTER-04-KHADIJAH-MARRIAGE-AND-SUPPORT.md`
+- `chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md`
+
+### Final-pass corrections
+
+1. Removed repetition in the list of Khadijah's description of the Prophet's ﷺ good actions by changing the last phrase to “حق کے کام میں ساتھ دیتے تھے”.
+2. Added the honorific ﷺ consistently in the sentence about Khadijah reminding the Prophet ﷺ of his good character.
+3. Clarified the Waraqah ibn Nawfal sentence so the reader understands that Khadijah took the Prophet ﷺ to him to hear the account and give his view.
+4. Rephrased the activity instruction to protect children's privacy: a child may write “ایک مددگار شخص” instead of naming someone if they do not wish to do so.
+
+### Alignment check
+
+The eight comprehension questions, six true/false statements and gratitude/cooperation activity were checked. The separate answer key remains aligned; no change was required in this detailed pass.
+
+**Proofread status:** CHAPTER 4 — DETAILED LANGUAGE PASS COMPLETE. The distinction between Ibn Hisham's marriage narrative and Bukhari 3 / 3818 claims remains intact.
+
 ## Remaining line-edit sequence
 
 | Chapter | Initial language pass | Answer-key alignment | Detailed proofread |
@@ -304,7 +323,7 @@ The eight comprehension questions, six true/false statements and four practical 
 | 01 | Complete | Checked; no change needed | COMPLETE |
 | 02 | Complete | Updated timeline sequence; checked in final pass | COMPLETE |
 | 03 | Complete | Checked and aligned; rechecked in final pass | COMPLETE |
-| 04 | Complete | Checked and aligned | OPEN |
+| 04 | Complete | Checked and aligned; rechecked in final pass | COMPLETE |
 | 05 | Complete | Checked; no key edit needed | OPEN |
 | 06 | Complete | Checked; no key edit needed | OPEN |
 | 07 | Complete | Checked; no key edit needed | OPEN |
@@ -314,6 +333,6 @@ The eight comprehension questions, six true/false statements and four practical 
 | 11 | Complete | Definition aligned | OPEN |
 | 12 | Complete | Checked; no key edit needed | OPEN |
 
-**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The second-pass cross-chapter consistency review is recorded. The detailed sentence-level proofread is complete for Chapters 1–3 (3/12); Chapters 4–12 remain open for that final pass. All separate answer keys were checked, with targeted wording/sequence adjustments made where needed. Assessment review, age-suitability, safeguarding and printed-source collation remain open.
+**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The second-pass cross-chapter consistency review is recorded. The detailed sentence-level proofread is complete for Chapters 1–4 (4/12); Chapters 5–12 remain open for that final pass. All separate answer keys were checked, with targeted wording/sequence adjustments made where needed. Assessment review, age-suitability, safeguarding and printed-source collation remain open.
 
 **Do not mark the book fully proofread, academically verified, or publication-ready on the basis of this initial pass.**
