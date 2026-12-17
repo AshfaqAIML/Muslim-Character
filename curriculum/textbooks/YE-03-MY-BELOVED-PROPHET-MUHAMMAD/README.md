@@ -8,7 +8,7 @@
 
 ## موجودہ حیثیت
 
-YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب کا working outline، ماخذی/نصابی جائزہ، باب اوّل تا چہارم کے اداریاتی مسودے اور چاروں کی الگ جوابی کلیدیں تیار کی گئی ہیں۔
+YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب کا working outline، ماخذی/نصابی جائزہ، باب اوّل تا پنجم کے اداریاتی مسودے اور پانچوں کی الگ جوابی کلیدیں تیار کی گئی ہیں۔
 
 یہ ابتدائی مسودات ہیں۔ کتاب کو مکمل، مطبوعہ مصادر سے تصدیق شدہ، علماء سے منظور شدہ یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -25,6 +25,8 @@ YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب 
 - [باب سوم کی جوابی کلید](./chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
 - [باب چہارم](./chapters/CHAPTER-04-KHADIJAH-MARRIAGE-AND-SUPPORT.md)
 - [باب چہارم کی جوابی کلید](./chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [باب پنجم](./chapters/CHAPTER-05-CAVE-HIRA-FIRST-REVELATION.md)
+- [باب پنجم کی جوابی کلید](./chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
 
 ## تحریری اصول
 
