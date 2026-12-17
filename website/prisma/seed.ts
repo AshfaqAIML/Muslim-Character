@@ -23,6 +23,13 @@
  *     planned chapters 10–12 from the approved catalogue sequence. See
  *     prisma/seed-data/a02-book.ts, scripts/extract-book-seed.py and the
  *     public-draft reading decision (docs/decisions/0003).
+ *   - The planned-books catalogue: PLANNED placeholder rows for every
+ *     title in the approved planning documents (books/README.md v1.0) —
+ *     35 core-textbook placeholders and 58 pathway editions, with
+ *     chapter placeholders wherever an approved outline exists (the
+ *     catalogue's per-course complete chapter lists and YE-03's approved
+ *     TOC). No lessons, blocks or religious content. See prisma/
+ *     seed-data/planned-books.ts and scripts/extract-planned-books-seed.py.
  *   - System data: languages (ur, ar, en), the seven roles, a starter
  *     permission set and the system administrator identity that carries
  *     the admin role for the interim access-key sign-in (decision 0005).
@@ -43,6 +50,7 @@ import { PrismaClient } from "@prisma/client";
 import { catalogueCourses } from "./seed-data/catalogue";
 import { a02Book } from "./seed-data/a02-book";
 import { ye01Book } from "./seed-data/ye01-book";
+import { plannedBooks } from "./seed-data/planned-books";
 import { serializeStringList } from "../src/lib/validation/common";
 
 const prisma = new PrismaClient();
@@ -559,6 +567,148 @@ async function main() {
   }
 
   // ------------------------------------------------------------------
+  // Planned-books catalogue — placeholders for every title in the
+  // approved planning documents (books/README.md v1.0, the Books &
+  // Manuscript Catalogue): 35 core-textbook placeholders (every parent
+  // course except A02, whose real book exists) and 58 pathway editions
+  // (every pathway title except YE-01, whose real book exists).
+  //
+  // Policy — "a planned title is not a manuscript" (books/README.md
+  // section 8): every row below is a PLANNED catalogue entry. Chapters
+  // are seeded ONLY where an approved outline exists: the Master
+  // Curriculum Catalogue's per-course complete chapter lists and YE-03's
+  // approved twelve-chapter TOC. No lessons, blocks or religious content
+  // are seeded; summaries and descriptions are structural status notes.
+  // See prisma/seed-data/planned-books.ts and scripts/
+  // extract-planned-books-seed.py for the documented code conventions
+  // (single-volume <COURSE>-01, multi-volume course-level <COURSE>,
+  // pathway <PATHWAY-ID>).
+  //
+  // Freeze rules, mirroring the manuscript syncs above:
+  //   - While a book is still PLANNED, the seed syncs its title, summary
+  //     and description to the catalogue (the planning documents are
+  //     canonical until the CMS owns the row).
+  //   - A book that has left PLANNED (draft reading, review, publication)
+  //     is skipped entirely — its fields, chapters and status belong to
+  //     the editorial workflow.
+  //   - Chapter rows are create-only. A placeholder whose provisional
+  //     slug differs from the catalogue's current slug adopts the
+  //     catalogue's slug and title while still PLANNED, so placeholder
+  //     corrections reach the database. Real manuscript chapters match by
+  //     order through the PLANNED→DRAFT upgrade in the sync sections and
+  //     are never touched here.
+  // ------------------------------------------------------------------
+  const courseByCode = new Map(
+    (await prisma.course.findMany({ select: { id: true, code: true } })).map(
+      (course) => [course.code, course],
+    ),
+  );
+  const pathwayByCode = new Map(
+    (await prisma.learningPathway.findMany({ select: { id: true, code: true } })).map(
+      (pathway) => [pathway.code, pathway],
+    ),
+  );
+
+  let plannedBooksCreated = 0;
+  let plannedBooksFrozen = 0;
+  let plannedBooksSynced = 0;
+  let plannedChaptersCreated = 0;
+  let plannedChaptersAdopted = 0;
+  for (const entry of plannedBooks) {
+    const course = entry.courseCode ? courseByCode.get(entry.courseCode) : null;
+    if (entry.courseCode && !course) {
+      throw new Error(`Seed: course ${entry.courseCode} not found for ${entry.code}`);
+    }
+    const pathway = entry.pathwayCode ? pathwayByCode.get(entry.pathwayCode) : null;
+    if (entry.pathwayCode && !pathway) {
+      throw new Error(`Seed: pathway ${entry.pathwayCode} not found for ${entry.code}`);
+    }
+
+    const existingBook = await prisma.book.findUnique({
+      where: { code: entry.code },
+      select: { id: true, status: true },
+    });
+
+    let bookId: string;
+    if (!existingBook) {
+      const created = await prisma.book.create({
+        data: {
+          code: entry.code,
+          slug: entry.slug,
+          title: entry.title,
+          summary: entry.summary,
+          description: entry.description,
+          courseId: course?.id ?? null,
+          pathwayId: pathway?.id ?? null,
+          order: entry.order,
+          status: "PLANNED",
+        },
+      });
+      bookId = created.id;
+      plannedBooksCreated += 1;
+    } else {
+      bookId = existingBook.id;
+      // Freeze: a book beyond PLANNED belongs to the editorial workflow.
+      if (existingBook.status !== "PLANNED") {
+        plannedBooksFrozen += 1;
+        continue;
+      }
+      await prisma.book.update({
+        where: { id: bookId },
+        data: {
+          title: entry.title,
+          summary: entry.summary,
+          description: entry.description,
+          ...(course ? { courseId: course.id } : {}),
+          ...(pathway ? { pathwayId: pathway.id } : {}),
+          order: entry.order,
+        },
+      });
+      plannedBooksSynced += 1;
+    }
+
+    for (const chapter of entry.chapters) {
+      // 1. Exact slug match — the placeholder already follows the catalogue.
+      const bySlug = await prisma.chapter.findFirst({
+        where: { bookId, slug: chapter.slug },
+        select: { id: true },
+      });
+      if (bySlug) continue;
+
+      // 2. Order match — a provisional placeholder adopts the catalogue's
+      //    current slug and title (placeholder correction). A chapter that
+      //    has entered the editorial workflow is left untouched, and no
+      //    duplicate order row is ever created.
+      const byOrder = await prisma.chapter.findFirst({
+        where: { bookId, order: chapter.order },
+        select: { id: true, status: true },
+      });
+      if (byOrder) {
+        if (byOrder.status === "PLANNED") {
+          await prisma.chapter.update({
+            where: { id: byOrder.id },
+            data: { slug: chapter.slug, title: chapter.title },
+          });
+          plannedChaptersAdopted += 1;
+        }
+        continue;
+      }
+
+      // 3. New placeholder row.
+      await prisma.chapter.create({
+        data: {
+          bookId,
+          slug: chapter.slug,
+          title: chapter.title,
+          order: chapter.order,
+          status: "PLANNED",
+        },
+      });
+      plannedChaptersCreated += 1;
+    }
+  }
+
+  // ------------------------------------------------------------------
   // System roles and starter permissions
   // ------------------------------------------------------------------
   const roleData = [
@@ -663,6 +813,11 @@ async function main() {
     seedChaptersSynced: chaptersSynced,
     seedChaptersFrozen: chaptersFrozen,
     seedBlocksCreated: blocksCreated,
+    plannedBooksCreated,
+    plannedBooksSynced,
+    plannedBooksFrozen,
+    plannedChaptersCreated,
+    plannedChaptersAdopted,
   };
   console.log("Seed complete:", JSON.stringify(counts));
 }

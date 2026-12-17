@@ -18,16 +18,20 @@ export interface BookCardProps {
   pathwayName?: string | null;
   /** Chapters currently in the book's table of contents. */
   chapterCount?: number;
-  /** Library route — passed for published books and public drafts. */
+  /** Library route — passed for published books, public drafts and planned
+   * catalogue entries (their library page shows the honest "in preparation"
+   * view). */
   href?: string;
   className?: string;
 }
 
 /**
- * Book card for featured sections, school and pathway pages: the
+ * Book card for featured sections, school, course and pathway pages: the
  * typographic cover beside the book's metadata. Planned books are clearly
- * labelled and never linked to a reader route; books in progress link to
- * their library page where draft chapters are read with honest labelling.
+ * labelled and link only to their library page — the honest "in
+ * preparation" view with the approved outline — never to a reader route;
+ * books in progress link to their library page where draft chapters are
+ * read with honest labelling.
  */
 export function BookCard({
   code,
@@ -44,20 +48,19 @@ export function BookCard({
   const isPublished = status === "PUBLISHED";
   const isPlanned = status === "PLANNED";
   const isDraft = status === "IN_PROGRESS";
-  const linked = href && (isPublished || isDraft);
 
   const body = (
     <Card
       className={cn(
         "flex h-full flex-row items-center gap-6 p-6 transition-all duration-200",
-        (linked && "group hover:-translate-y-0.5 hover:shadow-md") ||
+        (href && !isPlanned && "group hover:-translate-y-0.5 hover:shadow-md") ||
           (isPlanned && "border-dashed"),
         className,
       )}
     >
       <BookCover title={title} titleLang={titleLang} code={code} size="sm" />
-      <CardContent className="flex flex-1 flex-col gap-2.5 p-0">
-        <div className="flex items-start justify-between gap-3">
+      <CardContent className="flex min-w-0 flex-1 flex-col gap-2.5 p-0">
+        <div className="flex flex-wrap items-start justify-between gap-3">
           <Badge variant="outline" className="font-mono tracking-wider">
             {code}
           </Badge>
@@ -76,7 +79,7 @@ export function BookCard({
           lang={titleLang}
           dir={titleLang === "ur" || titleLang === "ar" ? "rtl" : "ltr"}
           className={cn(
-            "font-urdu text-2xl leading-[2] text-foreground",
+            "break-words font-urdu text-2xl leading-[2] text-foreground",
             titleLang !== "ur" && titleLang !== "ar" && "font-serif",
           )}
         >
@@ -106,7 +109,7 @@ export function BookCard({
     </Card>
   );
 
-  if (linked) {
+  if (href) {
     return (
       <Link
         href={href}

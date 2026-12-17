@@ -125,6 +125,16 @@ This document records work that remains open. A task is not complete merely beca
 **Detailed records:** [YE-03 README](./curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) · [Book specification](./curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) · [Scope and source review](./curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/reviews/YE-03-SCOPE-AND-SOURCE-REVIEW_v1.0.md) · [Completion status](./curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/YE-03-COMPLETION-STATUS_v1.0.md)
 
 
+## Catalogue and platform reconciliation
+
+**Scope:** website placeholder catalogue seeded from `books/README.md` v1.0 and the Master Curriculum Catalogue v1.0 (17 December 2026).
+
+| ID | Pending task | Status | Completion evidence |
+|---|---|---|---|
+| CAT-01 | **Reconcile the core-volume count.** `books/README.md` section 2 states "Core-volume total: 50", but the volume column of its own 36-course table sums to 57. The website intentionally states no total; it shows one course-level placeholder per course and the named volume plans without arithmetic. The curriculum owner should confirm which figure (or which per-course counts) are authoritative and correct the catalogue. | OPEN | The books catalogue states a volume total consistent with its own per-course table, and the website placeholder copy is re-synced. |
+| CAT-02 | **Formally retire or reconcile the legacy `curriculum/catalogue/book-catalogue.md`** (40-title proposal with conflicting IDs — e.g. Seerah as A05 — superseded by the 36-course Master Curriculum Catalogue). The website uses the documented working crosswalk (YE-03 → A07) until this is decided. | OPEN | Owner decision recorded in the books catalogue; the crosswalk note is updated accordingly. |
+| CAT-03 | **YE-03 manuscript sync into the reader.** Chapters 1–3 and their answer keys exist as first editorial drafts; the website currently carries YE-03 as a planned placeholder with the approved twelve-chapter outline. Entering the drafted chapters into the digital library (verbatim block conversion, public-draft banner) is the next library step. | OPEN | YE-03 book IN_PROGRESS in the library with drafted chapters readable as labelled editorial drafts. |
+
 ## Current execution focus
 
 **YE-03 is the active content-production workstream.** Its Young Explorers pathway title and Year One, Term Three placement are established. The parent-course crosswalk remains unresolved (A05/A07 discrepancy). A book specification, source plan, and first editorial drafts of Chapters 1–3 with separate answer keys are committed. Chapters 4–12, printed-source collation, qualified Seerah/Hadith review, child-level review and publication checks remain open.
@@ -137,8 +147,8 @@ This document records work that remains open. A task is not complete merely beca
 
 | Date | Update |
 |---|---|
+| 17 December 2026 | Website placeholder catalogue seeded from the approved planning documents: 35 core-textbook placeholders, 58 pathway editions and 505 planned chapter rows (approved outlines only; no invented content). Added catalogue reconciliation items CAT-01 to CAT-03. |
 | 17 December 2026 | YE-03 Chapter 3 — جوانی: سچائی، امانت اور حسنِ معاملہ — and its separate answer key committed. Added provisional locators for Sahih al-Bukhari 2262, 3 and 2079 and Qur'an 9:119; printed-edition collation and qualified review remain open. |
-| 17 December 2026 | YE-03 Chapter 2 — ولادتِ مبارک اور بچپن — and its separate answer key committed. Added provisional locators for Sirat Ibn Hisham, Sahih Muslim 1162b and Qur'an 93:6; exact printed-edition collation and qualified review remain open.
 | 17 December 2026 | YE-03 Chapter 2 — ولادتِ مبارک اور بچپن — and its separate answer key committed. Added provisional locators for Sirat Ibn Hisham, Sahih Muslim 1162b and Qur'an 93:6; exact printed-edition collation and qualified review remain open.
 | 17 December 2026 | YE-03 opened as the active Young Explorers content workstream. Confirmed its pathway title and Year One, Term Three placement; recorded the A05/A07 parent-course code discrepancy; committed the initial specification, source plan, Chapter 1 draft and separate answer key.
 | 17 December 2026 | Initialized this central pending-work tracker. A02 printed-edition and review dependencies recorded; A01/YE-01 workstream opened as the current focus. |

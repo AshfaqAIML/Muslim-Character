@@ -34,7 +34,7 @@ import {
   schoolsSectionContent,
 } from "@/config/home";
 import { listCourses, listPathways, listSchools } from "@/lib/catalogue";
-import { listBooks } from "@/lib/library";
+import { listBooks, titleLangFor } from "@/lib/library";
 
 /**
  * Live catalogue data (schools, pathways, courses, books): render at
@@ -73,7 +73,12 @@ export default async function HomePage() {
   ]);
 
   const featuredCourses = courses.slice(0, 3);
-  const featuredBooks = books.slice(0, 2);
+  // Feature readable titles first — planned catalogue entries must never
+  // displace the books a visitor can actually open today.
+  const readableBooks = books.filter(
+    (b) => b.status === "PUBLISHED" || b.status === "IN_PROGRESS",
+  );
+  const featuredBooks = (readableBooks.length > 0 ? readableBooks : books).slice(0, 2);
 
   return (
     <>
@@ -274,10 +279,13 @@ export default async function HomePage() {
                 key={book.id}
                 code={book.code}
                 title={book.title}
+                titleLang={titleLangFor(book.title)}
                 summary={book.summary ?? undefined}
-                status={book.status as "PLANNED" | "PUBLISHED"}
-                courseName={book.course?.title ?? null}
+                status={book.status as "PLANNED" | "IN_PROGRESS" | "PUBLISHED"}
+                courseName={book.course ? `${book.course.code} · ${book.course.title}` : null}
                 pathwayName={book.pathway?.title ?? null}
+                chapterCount={book.chapters.length}
+                href={`/library/${book.slug}`}
                 className="bg-card"
               />
             ))}

@@ -70,9 +70,17 @@ export const courseCodeSchema = z
   .string()
   .regex(/^[A-Z]\d{2}$/, "Course code format: letter + two digits, e.g. A01");
 
+/**
+ * Book codes follow the documented catalogue conventions (books/README.md):
+ * a pathway edition (YE-01), a course volume (A02-01), or a course-level
+ * core-textbook placeholder for a planned multi-volume textbook (A05).
+ */
 export const bookCodeSchema = z
   .string()
-  .regex(/^[A-Z]{2}-\d{2}$/, "Book code format: two letters - two digits, e.g. YE-01");
+  .regex(
+    /^[A-Z]\d{2}(?:-\d{2})?$|^[A-Z]{2}-\d{2}$/,
+    "Book code format: pathway ID (YE-01), course volume (A02-01) or course-level core textbook (A05)",
+  );
 
 // ---------------------------------------------------------------------------
 // Catalogue value sets

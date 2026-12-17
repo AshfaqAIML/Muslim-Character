@@ -42,7 +42,10 @@ export const schoolInclude = {
       books: {
         where: { ...notDeleted, status: { in: BOOK_STATUSES } },
         orderBy: { order: "asc" as const },
-        include: { course: true },
+        include: {
+          course: true,
+          chapters: { where: notDeleted, orderBy: { order: "asc" as const } },
+        },
       },
     },
   },
@@ -110,7 +113,10 @@ export const pathwayInclude = {
   books: {
     where: { ...notDeleted, status: { in: BOOK_STATUSES } },
     orderBy: { order: "asc" as const },
-    include: { course: true },
+    include: {
+      course: true,
+      chapters: { where: notDeleted, orderBy: { order: "asc" as const } },
+    },
   },
 } as const;
 

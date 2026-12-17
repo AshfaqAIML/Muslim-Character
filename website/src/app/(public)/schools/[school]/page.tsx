@@ -7,6 +7,7 @@ import { PageHeader } from "@/components/site/page-header";
 import { SectionHeading } from "@/components/site/section-heading";
 import { Badge } from "@/components/ui/badge";
 import { getSchoolBySlug, schoolView } from "@/lib/catalogue";
+import { titleLangFor } from "@/lib/library";
 import { slugSchema } from "@/lib/validation/common";
 
 interface SchoolPageProps {
@@ -150,9 +151,12 @@ export default async function SchoolPage({ params }: SchoolPageProps) {
                   <BookCard
                     code={book.code}
                     title={book.title}
+                    titleLang={titleLangFor(book.title)}
                     summary={book.summary ?? undefined}
-                    status={book.status as "PLANNED" | "PUBLISHED"}
-                    courseName={book.course?.title ?? null}
+                    status={book.status as "PLANNED" | "IN_PROGRESS" | "PUBLISHED"}
+                    courseName={book.course ? `${book.course.code} · ${book.course.title}` : null}
+                    chapterCount={book.chapters.length}
+                    href={`/library/${book.slug}`}
                   />
                 </li>
               ))}

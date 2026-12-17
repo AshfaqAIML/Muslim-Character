@@ -11,7 +11,7 @@ import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { coursePageView, getCourseBySlug } from "@/lib/catalogue";
-import { readableChapterStatuses } from "@/lib/library";
+import { readableChapterStatuses, titleLangFor } from "@/lib/library";
 import { slugSchema } from "@/lib/validation/common";
 import type { Chapter, Lesson, Unit } from "@prisma/client";
 
@@ -311,16 +311,13 @@ export default async function CoursePage({ params }: CoursePageProps) {
                   <BookCard
                     code={book.code}
                     title={book.title}
+                    titleLang={titleLangFor(book.title)}
                     summary={book.summary ?? undefined}
                     status={book.status as "PLANNED" | "IN_PROGRESS" | "PUBLISHED"}
                     courseName={null}
                     pathwayName={book.pathway?.title ?? null}
                     chapterCount={book.chapters.length}
-                    href={
-                      book.status === "PUBLISHED" || book.status === "IN_PROGRESS"
-                        ? `/library/${book.slug}`
-                        : undefined
-                    }
+                    href={`/library/${book.slug}`}
                   />
                 </li>
               ))}
@@ -343,9 +340,22 @@ export default async function CoursePage({ params }: CoursePageProps) {
                   const readable = new Set(readableChapterStatuses(book));
                   return (
                     <article key={book.id} aria-label={`Outline of ${book.code}`}>
-                      <p lang="ur" dir="rtl" className="font-urdu text-2xl leading-[2] text-foreground">
-                        {book.title}
-                      </p>
+                      {(() => {
+                        const lang = titleLangFor(book.title);
+                        return (
+                          <p
+                            lang={lang}
+                            dir={lang === "ur" ? "rtl" : "ltr"}
+                            className={
+                              lang === "ur"
+                                ? "font-urdu text-2xl leading-[2] text-foreground"
+                                : "font-serif text-2xl font-semibold tracking-tight text-foreground"
+                            }
+                          >
+                            {book.title}
+                          </p>
+                        );
+                      })()}
                       <p className="mt-1 font-mono text-xs tracking-wider text-muted-foreground">
                         {book.code}
                       </p>

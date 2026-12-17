@@ -56,8 +56,8 @@ export function CourseCard({
         className,
       )}
     >
-      <CardContent className="flex flex-1 flex-col gap-4 p-6">
-        <div className="flex items-start justify-between gap-3">
+      <CardContent className="flex min-w-0 flex-1 flex-col gap-4 p-6">
+        <div className="flex flex-wrap items-start justify-between gap-3">
           <Badge variant="outline" className="font-mono tracking-wider">
             {code}
           </Badge>

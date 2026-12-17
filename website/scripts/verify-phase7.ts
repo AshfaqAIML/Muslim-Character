@@ -69,7 +69,17 @@ async function main() {
   // 1. Data
   // ------------------------------------------------------------------
   const books = await listBooks();
-  check("library lists two books", books.length === 2, `got ${books.length}`);
+  // The planned-catalogue task extended the library: 2 readable manuscripts
+  // (A02-01, YE-01) + 93 PLANNED placeholders from the approved planning
+  // documents (scripts/verify-planned-catalogue.ts covers those in depth).
+  const readable = books.filter(
+    (b) => b.status === "PUBLISHED" || b.status === "IN_PROGRESS",
+  );
+  check(
+    "library lists the two manuscripts plus the planned catalogue",
+    readable.length === 2 && books.length === 95,
+    `readable=${readable.length}, total=${books.length}`,
+  );
 
   const a02 = books.find((b) => b.code === "A02-01");
   const ye = books.find((b) => b.code === "YE-01");

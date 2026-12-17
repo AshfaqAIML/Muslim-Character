@@ -1,10 +1,15 @@
-## Unreleased — YE-03 Chapter 2: Birth and Childhood
-- Added the Urdu-first Chapter 2, **ولادتِ مبارک اور بچپن**, and its separate answer key.
-- Covered the Year of the Elephant as a Seerah chronology reference, the Monday birth report in Sahih Muslim 1162b, the early care by Halimah al-Sa'diyyah, the deaths of Aminah and Abd al-Muttalib, and the guardianship of Abu Talib. Exact birth-date claims were deliberately avoided because the reports differ.
-- Added Qur'an 93:6 with a separately labelled child-friendly meaning; it is not attributed to Kanz-ul-Iman.
-- Kept source distinctions clear: a Seerah chronicle locator is not automatically an authenticated Hadith, and online numbering/page references require comparison with selected printed editions.
-- Updated the YE-03 chapter index, completion status, source-review record, book README and central pending-work log.
-- Chapter 2 remains a first editorial draft. Printed-source collation, full Hadith/history register, qualified Seerah/Hadith review, age-level review and whole-book copy-edit remain outstanding.
+## Unreleased — Planned-catalogue placeholders across the website
+
+- The website now carries the programme's full approved planning scope as honest PLANNED entries, seeded from the owner-audited `books/README.md` v1.0 (Books & Manuscript Catalogue), the Master Curriculum Catalogue v1.0 and the YE-03 book specification.
+- **35 core-textbook placeholders** — every parent course except A02 (its real book already exists). Single-volume courses use `<COURSE>-01` codes (e.g. `A01-01`), the exact code a future manuscript sync upgrades in place; multi-volume courses (A05, A06, A07, A08, C03, C06, D02–D04, E01–E05) use course-level codes (e.g. `A05`) with the named volume plan stated honestly, because the catalogue assigns no chapters to volumes and none was invented.
+- **58 pathway-edition placeholders** — every title from the age-based pathways catalogue except YE-01 (already in the library): YE-02–08, GM-01–09, MT-01–13, YA-01–15, AF-01–14, each linked to its pathway and, where the pathways document states one, its source parent course.
+- **505 planned chapter rows** only where an approved outline exists: the Master Curriculum Catalogue's per-course complete chapter lists (verbatim English outline titles) and YE-03's approved twelve-chapter TOC with its Urdu titles. YE-03 links to parent course A07 under the documented working crosswalk and says honestly that chapters 1–3 exist as first editorial drafts in the manuscript workspace while nothing is readable yet. No other pathway book has an approved chapter outline, so none received invented chapters.
+- No lessons, content blocks or religious text are seeded — "a planned title is not a manuscript". Book summaries and descriptions are structural status notes.
+- Library experience: `/library` now separates "Reading now" (the readable editorial-draft manuscripts) from "In preparation — the planned catalogue" (93 clearly-labelled dashed cards); planned books link to honest book pages with an "In preparation" banner, the approved chapter outline and per-chapter "Planned" badges; course pages show their teaching outlines; pathway pages list their complete book lists; the homepage continues to feature readable titles first.
+- Script-aware title rendering: Urdu titles keep Nastaliq/RTL while planned English outline titles render serif/LTR (`titleLangFor`).
+- `bookCodeSchema` widened to the documented real book-code conventions (pathway `YE-01`, course volume `A02-01`, course-level core textbook `A05`).
+- Responsive fixes found during the audit: BookCard and CourseCard content columns now use `min-w-0` with wrapping badge rows — `whitespace-nowrap` badges beside the fixed-width cover previously inflated grid tracks, causing a pre-existing 20px homepage overflow at 390px that this change removes.
+- Verified by `website/scripts/verify-planned-catalogue.ts` (14/14), an idempotent re-seed (second run creates nothing), the phase 3/5/6/7 verifiers, tsc/eslint, a production build, and a browser audit at 390px/1440px across 14 routes including the reader's honest not-found for planned chapters and the admin books view. Documentation: deduplicated the accidentally repeated YE-03 Chapter 2 entry; this entry; roadmap change log; pending-work catalogue-reconciliation note.
 
 ## Unreleased — YE-03 Chapter 2: Birth and Childhood
 - Added the Urdu-first Chapter 2, **ولادتِ مبارک اور بچپن**, and its separate answer key.

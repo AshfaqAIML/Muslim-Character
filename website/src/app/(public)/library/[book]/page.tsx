@@ -12,6 +12,7 @@ import {
   getBookBySlug,
   isPublicDraftBook,
   readableChapterStatuses,
+  titleLangFor,
 } from "@/lib/library";
 import { slugSchema } from "@/lib/validation/common";
 import type { Chapter } from "@prisma/client";
@@ -45,6 +46,8 @@ function ChapterRow({
   readable: boolean;
 }) {
   const isDraft = chapter.status === "DRAFT";
+  const titleLang = titleLangFor(chapter.title);
+  const isUrdu = titleLang === "ur";
 
   const inner = (
     <>
@@ -53,9 +56,13 @@ function ChapterRow({
           {chapter.order}
         </span>
         <span
-          lang="ur"
-          dir="rtl"
-          className="min-w-0 flex-1 truncate font-urdu text-lg leading-[2] text-foreground"
+          lang={titleLang}
+          dir={isUrdu ? "rtl" : "ltr"}
+          className={
+            isUrdu
+              ? "min-w-0 flex-1 truncate font-urdu text-lg leading-[2] text-foreground"
+              : "min-w-0 flex-1 truncate font-serif text-base leading-relaxed text-foreground"
+          }
         >
           {chapter.title}
         </span>
@@ -102,6 +109,8 @@ export default async function BookPage({ params }: BookPageProps) {
   if (!book) notFound();
 
   const publicDraft = isPublicDraftBook(book);
+  const isPlanned = book.status === "PLANNED";
+  const bookTitleLang = titleLangFor(book.title);
   const readable = new Set<string>(readableChapterStatuses(book));
   const draftedCount = book.chapters.filter((c) => readable.has(c.status)).length;
   const totalMinutes = book.chapters.reduce((sum, c) => sum + (c.readingMinutes ?? 0), 0);
@@ -113,7 +122,7 @@ export default async function BookPage({ params }: BookPageProps) {
         <div className="mx-auto w-full max-w-(--container-content) px-4 py-12 sm:px-6 md:py-16">
           <div className="flex flex-col gap-8 md:flex-row md:items-start md:gap-12">
             <div className="mx-auto shrink-0 md:mx-0">
-              <BookCover title={book.title} code={book.code} size="md" />
+              <BookCover title={book.title} titleLang={bookTitleLang} code={book.code} size="md" />
             </div>
             <div className="min-w-0 flex-1">
               <div className="flex flex-wrap items-center gap-2">
@@ -133,9 +142,13 @@ export default async function BookPage({ params }: BookPageProps) {
               </div>
 
               <h1
-                lang="ur"
-                dir="rtl"
-                className="mt-4 font-urdu text-3xl leading-[2] text-foreground md:text-4xl md:leading-[2]"
+                lang={bookTitleLang}
+                dir={bookTitleLang === "ur" ? "rtl" : "ltr"}
+                className={
+                  bookTitleLang === "ur"
+                    ? "mt-4 font-urdu text-3xl leading-[2] text-foreground md:text-4xl md:leading-[2]"
+                    : "mt-4 font-serif text-3xl font-semibold leading-tight tracking-tight text-foreground md:text-4xl"
+                }
               >
                 {book.title}
               </h1>
@@ -185,7 +198,7 @@ export default async function BookPage({ params }: BookPageProps) {
       </header>
 
       <div className="mx-auto w-full max-w-(--container-content) px-4 py-12 sm:px-6 md:py-16">
-        {/* Honest status banner for public drafts */}
+        {/* Honest status banners: public drafts and planned entries */}
         {publicDraft ? (
           <aside
             aria-label="Editorial status"
@@ -205,6 +218,23 @@ export default async function BookPage({ params }: BookPageProps) {
             <p lang="ur" dir="rtl" className="mt-2 max-w-3xl font-urdu text-sm leading-loose text-foreground/80">
               یہ کتاب ابھی زیرِ تحریر ہے۔ درج ذیل ابواب پہلے اداریاتی مسودے ہیں: حوالہ جات درج ہیں،
               مگر حتمی علمی جائزہ اور تصدیق باقی ہے۔
+            </p>
+          </aside>
+        ) : isPlanned ? (
+          <aside
+            aria-label="Catalogue status"
+            className="mb-12 rounded-lg border border-border bg-card/50 p-5"
+          >
+            <p className="flex items-center gap-2 text-sm font-semibold text-foreground">
+              <Clock className="size-4 text-muted-foreground" aria-hidden="true" />
+              In preparation — a planned catalogue entry
+            </p>
+            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-foreground/80">
+              This title is a planned entry from the approved curriculum catalogue. What you
+              see on this page is the approved plan — the intended structure and chapter
+              outline — not finished teaching material. No manuscript chapter is readable
+              here yet; writing, verification and qualified scholarly review come first,
+              and titles may be refined along the way.
             </p>
           </aside>
         ) : null}
@@ -239,6 +269,12 @@ export default async function BookPage({ params }: BookPageProps) {
                 review continues, published when approved.
               </p>
             )}
+            {book.chapters.length > 0 && isPlanned ? (
+              <p className="mt-4 max-w-xl text-xs leading-relaxed text-muted-foreground">
+                The chapter list is the approved catalogue outline. Chapters become
+                readable as their manuscripts are written and reviewed.
+              </p>
+            ) : null}
           </section>
 
           {/* Sidebar */}

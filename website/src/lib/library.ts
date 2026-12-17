@@ -27,6 +27,19 @@ const LIBRARY_STATUSES: PublishingStatus[] = [
 // Books
 // ---------------------------------------------------------------------------
 
+/**
+ * Script-aware language hint for titles. Books are Urdu-first, but planned
+ * catalogue entries carry the English outline titles from the planning
+ * documents until an Urdu manuscript exists. Detection is by script: any
+ * Arabic-script character marks the title as Urdu (RTL, Nastaliq).
+ */
+const ARABIC_SCRIPT_RE =
+  /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
+
+export function titleLangFor(text: string): "ur" | "en" {
+  return ARABIC_SCRIPT_RE.test(text) ? "ur" : "en";
+}
+
 export const bookInclude = {
   course: { include: { school: true } },
   pathway: true,
