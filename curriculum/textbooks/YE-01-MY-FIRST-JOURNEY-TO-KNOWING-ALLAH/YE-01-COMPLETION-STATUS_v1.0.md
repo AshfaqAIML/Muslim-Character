@@ -6,6 +6,10 @@
 **Updated:** 17 December 2026  
 **Status:** Chapters 1–2 rewritten as editorial drafts; remaining chapters, source-format restoration and scholarly review outstanding.
 
+## Central pending-work tracker
+
+The active A01 / YE-01 tasks are maintained in the repository-level [PENDING-WORK.md](../../../PENDING-WORK.md). That tracker keeps the twelve-chapter child-edition plan, chapter rewrites, source restoration, reference collation and review gates together.
+
 ## What has been completed in the repository
 
 - The full 336-page source DOCX was inventoried.
