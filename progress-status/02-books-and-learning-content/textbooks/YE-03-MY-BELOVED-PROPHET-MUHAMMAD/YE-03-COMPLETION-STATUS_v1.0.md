@@ -14,6 +14,7 @@
 | Parent-course mapping | REVIEW REQUIRED | A07 in Master Curriculum Catalogue; A05 in separate Book Catalogue |
 | Book specification and proposed contents | INITIAL DRAFT | BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md |
 | Scope and source plan | INITIAL REVIEW | reviews/YE-03-SCOPE-AND-SOURCE-REVIEW_v1.0.md |
+| Master Seerah/Hadith source register | WORKING LOCATOR INVENTORY | reviews/YE-03-MASTER-SOURCE-REGISTER_v1.0.md (twelve chapter notes consolidated; printed-source collation and qualified report assessment remain open) |
 | Chapter 1 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-01-ARAB-AND-MAKKAH.md |
 | Chapter 1 answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md |
 | Chapter 2 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-02-BIRTH-AND-CHILDHOOD.md |
@@ -41,7 +42,7 @@
 | Chapter 12 answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md |
 | Qur'an printed-source collation | BLOCKED | Selected Mushaf edition not locked |
 | Kanz-ul-Iman translation collation | BLOCKED | Selected edition not identified |
-| Hadith and historical report register | OPEN | Individual narration register not yet populated |
+| Hadith and historical report register | IN PROGRESS — LOCATOR INVENTORY | reviews/YE-03-MASTER-SOURCE-REGISTER_v1.0.md; source notes consolidated, but individual narration/variant assessment, printed edition/page collation and scholarly review remain open |
 | Qualified Seerah/Hadith review | REVIEW REQUIRED | No review has yet been provided |
 | Child pedagogy and safeguarding review | OPEN | Required after a complete first draft |
 | Illustrations and asset register | IN PROGRESS | Original SVG diagrams for Chapters 8–12 are stored in assets/; Commons photo/map references and creator/licence credits are listed in assets/README.md; final visual review remains open |
