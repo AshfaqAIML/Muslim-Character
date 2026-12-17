@@ -20,9 +20,9 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Active manuscript workspaces found | 3 | YE-01, A02 and YE-03 |
-| Chapter manuscripts in active edited editions | 30 | 12 YE-01 + 12 A02 + 6 YE-03 |
-| Separate chapter answer keys | 30 | Matching the 30 active-edition chapters |
-| Chapters not yet drafted in these three editions | 6 | YE-03 Chapters 7–12 |
+| Chapter manuscripts in active edited editions | 31 | 12 YE-01 + 12 A02 + 7 YE-03 |
+| Separate chapter answer keys | 31 | Matching the 31 active-edition chapters |
+| Chapters not yet drafted in these three editions | 5 | YE-03 Chapters 8–12 |
 | Books ready for publication | 0 | All three active workstreams still have open quality gates |
 
 <text> </text>
@@ -45,7 +45,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | A04 — Qur'anic Sciences | 1 | No manuscript workspace found | 0 / planned | Planned |
 | A05 — Tafsir and Thematic Study | 3 | No manuscript workspace found | 0 / planned | Planned |
 | A06 — Hadith and Sunnah | 2 | No manuscript workspace found | 0 / planned | Planned |
-| [A07 — Seerah and Shama'il](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) | 3 | YE-03 child edition | 6 / 12 | In progress; 6 chapters planned |
+| [A07 — Seerah and Shama'il](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) | 3 | YE-03 child edition | 7 / 12 | In progress; 5 chapters planned |
 | A08 — Hanafi Fiqh | 3 | No manuscript workspace found | 0 / planned | Planned |
 
 ### School B — Character, Spirituality and Personal Development
@@ -176,14 +176,14 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | 04 | حضرت خدیجہ رضی اللہ عنہا کے ساتھ زندگی | [Chapter 4](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/CHAPTER-04-KHADIJAH-MARRIAGE-AND-SUPPORT.md) | [Key](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md) | First editorial draft |
 | 05 | غارِ حرا اور پہلی وحی | [Chapter 5](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/CHAPTER-05-CAVE-HIRA-FIRST-REVELATION.md) | [Key](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md) | First editorial draft |
 | 06 | دعوتِ اسلام کا آغاز | [Chapter 6](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/CHAPTER-06-BEGINNING-OF-ISLAMIC-CALL.md) | [Key](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md) | First editorial draft |
-| 07 | مکہ میں آزمائشیں اور ہجرتِ حبشہ | — | — | Planned / not drafted |
+| 07 | مکہ میں آزمائشیں اور ہجرتِ حبشہ | [Chapter 7](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/CHAPTER-07-TRIALS-IN-MAKKAH-AND-MIGRATION-TO-ABYSSINIA.md) | [Key](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md) | First editorial draft |
 | 08 | اسراء و معراج اور مدینہ کی طرف دعوت | — | — | Planned / not drafted |
 | 09 | ہجرتِ مدینہ | — | — | Planned / not drafted |
 | 10 | مدینہ میں زندگی اور اسلامی معاشرہ | — | — | Planned / not drafted |
 | 11 | شمائلِ نبوی ﷺ: رحمت، عبادت اور بہترین اخلاق | — | — | Planned / not drafted |
 | 12 | فتح مکہ، حجۃ الوداع اور آپ ﷺ کی میراث | — | — | Planned / not drafted |
 
-**YE-03 content count:** 6 / 12 chapter manuscripts drafted; 6 / 12 separate answer keys present; 6 chapters not yet drafted.
+**YE-03 content count:** 7 / 12 chapter manuscripts drafted; 7 / 12 separate answer keys present; 5 chapters not yet drafted.
 
 **Still open:** A07 crosswalk reconciliation with the older catalogue; selected source editions; full Seerah and Hadith report register; printed Qur'an and Kanz-ul-Iman collation; qualified Seerah/Hadith review; child-level and safeguarding review; illustrations/asset review; final copy-edit and assessment.
 
