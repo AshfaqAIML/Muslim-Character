@@ -22,7 +22,7 @@ This pass checked the twelve canonical Urdu chapter manuscripts for the presence
 | Source note and caution section | Present in all 12 manuscripts | PASS |
 | Online locator list | Present in all 12 manuscripts; 77 direct links consolidated in the master source register | PASS — LOCATORS ONLY |
 | Vocabulary heading | Chapters 1–2 changed from “نئے الفاظ” to the standard “اہم الفاظ” to match Chapters 3–12 | CORRECTED |
-| Visual references | All twelve chapters now contain chapter-specific visual sections and original repository-hosted SVG teaching diagrams | PARTIAL COVERAGE |
+| Visual references | All twelve chapters contain chapter-specific visual sections and original repository-hosted SVG teaching diagrams; latest reader seed has 21 validated image blocks | COMPLETE — CI VERIFIED |
 | Exact long paragraph duplication | No identical paragraph longer than 180 characters was found across the chapter bodies in this exact-text scan | NO EXACT DUPLICATES FOUND |
 
 ## Chapter-by-chapter structural checklist
@@ -52,9 +52,9 @@ This pass checked the twelve canonical Urdu chapter manuscripts for the presence
 
 ## Visual coverage and asset policy
 
-Original repository-hosted SVG teaching diagrams exist for Chapters 8–12. Chapter-specific Wikimedia Commons photos/map references have creator/licence notes in assets/README.md. The reader image feature is implemented and the generated seed has passed CI verification with 14 image blocks and accessible alt text/captions.
+Original repository-hosted SVG teaching diagrams and chapter-specific visual sections now cover all twelve chapters. The seven new diagrams for Chapters 1–7 use maps, timelines and symbolic concept cards rather than depicting any Prophet or angel. The asset register lists all twelve original diagrams and credits the external Wikimedia Commons photographs/maps.
 
-Chapters 1–7 now have chapter-specific original diagrams as well. The seven new SVGs use maps, timelines and symbolic concept cards rather than depicting any Prophet or angel. The image-aware reader sync has passed after the seven new diagrams were added; the generated reader seed contains 21 image blocks across all twelve chapters. Never depict the Prophet ﷺ or another Prophet. Keep source, author and licence information for every external image.
+The latest generated reader seed contains 21 validated image blocks across all twelve chapters. Automated run [#50032958345](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/50032958345) passed extraction, lint, build, type-check, database seed, chapter route/image rendering and all 151 internal-link checks. The CI database was temporary; production deployment remains separate. Never depict the Prophet ﷺ or another Prophet. Keep source, author and licence information for every external image.
 
 The image renderer feature itself has a supporting system diagram at website/public/images/ye03-reader-image-pipeline.svg, and its implementation is documented in website/README.md.
 
