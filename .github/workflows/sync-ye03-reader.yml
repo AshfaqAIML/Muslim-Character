@@ -5,7 +5,8 @@ on:
   push:
     branches: [main]
     paths:
-      - "curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/CHAPTER-*.md"
+      - "progress-status/02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/CHAPTER-*.md"
+      - "progress-status/02-books-and-learning-content/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/assets/**"
       - "website/scripts/extract-ye03-book-seed.py"
       - "website/src/components/domain/chapter-blocks.tsx"
       - "website/src/lib/validation/blocks.ts"
