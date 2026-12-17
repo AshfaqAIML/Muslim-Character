@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">ختمِ نبوت — بنیادی عقیدہ</title>
+  <desc id="desc">غیر تصویری تعلیمی خاکہ جس میں قرآن مجید کی آیت، خاتم النبیین کی اصطلاح، حدیث میں میرے بعد کوئی نبی نہیں اور قرآن و سنت کی پیروی دکھائی گئی ہے۔ کوئی نبی یا مقدس شخصیت دکھائی نہیں گئی۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f7fb}.header{fill:#183b56}.panel{fill:#fff;stroke:#d6deea;stroke-width:2}.title{font:700 43px sans-serif;fill:#fff}.sub{font:400 22px sans-serif;fill:#e8f1f8}.head{font:700 30px sans-serif;fill:#183b56}.body{font:400 25px sans-serif;fill:#263747}.ref{font:400 19px sans-serif;fill:#536477}.badge{fill:#2f6d77}.number{font:700 25px sans-serif;fill:#fff}.arrow{stroke:#2f6d77;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}.foot{font:400 18px sans-serif;fill:#536477}
+    </style>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M1,1 L10,6 L1,11" fill="none" stroke="#2f6d77" stroke-width="2"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="900"/>
+  <rect class="header" width="1200" height="155"/>
+  <text class="title" x="600" y="75" text-anchor="middle" direction="rtl">ختمِ نبوت</text>
+  <text class="sub" x="600" y="120" text-anchor="middle" direction="rtl">حضرت محمد مصطفیٰ ﷺ اللہ تعالیٰ کے آخری نبی ہیں</text>
+
+  <rect class="panel" x="160" y="205" width="880" height="135" rx="22"/>
+  <circle class="badge" cx="225" cy="270" r="30"/><text class="number" x="225" y="279" text-anchor="middle">1</text>
+  <text class="head" x="980" y="260" text-anchor="end" direction="rtl">قرآن مجید — سورۃ الاحزاب 33:40</text>
+  <text class="body" x="980" y="305" text-anchor="end" direction="rtl">وَخَاتَمَ النَّبِيِّينَ — خاتم النبیین</text>
+
+  <path class="arrow" d="M600 345 L600 395" marker-end="url(#arr)"/>
+
+  <rect class="panel" x="160" y="405" width="880" height="135" rx="22"/>
+  <circle class="badge" cx="225" cy="470" r="30"/><text class="number" x="225" y="479" text-anchor="middle">2</text>
+  <text class="head" x="980" y="460" text-anchor="end" direction="rtl">رسول اللہ ﷺ کا فرمان</text>
+  <text class="body" x="980" y="505" text-anchor="end" direction="rtl">وَلَا نَبِيَّ بَعْدِي — میرے بعد کوئی نبی نہیں</text>
+
+  <path class="arrow" d="M600 545 L600 595" marker-end="url(#arr)"/>
+
+  <rect class="panel" x="160" y="605" width="880" height="135" rx="22"/>
+  <circle class="badge" cx="225" cy="670" r="30"/><text class="number" x="225" y="679" text-anchor="middle">3</text>
+  <text class="head" x="980" y="660" text-anchor="end" direction="rtl">ہماری رہنمائی</text>
+  <text class="body" x="980" y="705" text-anchor="end" direction="rtl">قرآن مجید پڑھیں، سنت سیکھیں اور عمل کریں</text>
+
+  <text class="foot" x="600" y="805" text-anchor="middle" direction="rtl">قرآنی آیت: 33:40 · صحیح البخاری: 3455 · جامع الترمذی: 2219</text>
+  <text class="foot" x="600" y="845" text-anchor="middle" direction="rtl">صرف الفاظ اور اشکال — کسی نبی یا مقدس ہستی کی تصویر نہیں</text>
+</svg>
