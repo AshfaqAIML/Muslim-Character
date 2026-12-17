@@ -54,6 +54,7 @@ These are online locators only. Exact Arabic text, selected Mushaf, printed Kanz
 | 01 | Qur'an 2:285; Sahih Muslim 8a; Sahih al-Bukhari 8 | Distinguish the Hadith's descriptions of Islam, Iman and Ihsan. |
 | 02 | Qur'an 3:18 and 48:29; Sahih Muslim 16c | Keep the first and second testimony distinct; label the child Urdu meaning as paraphrase; do not use Bukhari 25 without its wider legal/historical context. |
 | 03 | Qur'an 6:102; Surah al-Ikhlas 112:1–4; Qur'an 42:11; cross-reference YE-01 | Keep the lesson introductory; do not repeat detailed Names/Attributes or use anthropomorphic language. Distinguish Qur'anic text from child-friendly paraphrase. |
+| 04 | Qur'an 66:6; 21:19–20; 2:97–98; 82:10–12; Sahih Muslim 2996 | Distinguish what a verse explicitly states from later explanatory details. Do not infer Mika'il's specific duties from 2:98 alone. Avoid depictions and invented descriptions. |
 | 04 | Qur'anic passages about angels; authentic Hadith where needed | Say only what reliable sources establish; do not invent appearances or unseen details. |
 | 05 | Qur'an on revealed Books and the Qur'an; relevant Hadith | Avoid unsupported claims about the exact original wording or preservation of earlier scriptures. |
 | 06 | Qur'anic passages about Messengers; selected authenticated Hadith | Refer to YE-02 for stories; avoid retelling biographies. |
@@ -63,6 +64,19 @@ These are online locators only. Exact Arabic text, selected Mushaf, printed Kanz
 | 10 | Qur'an 54:49 and relevant passages; Hadith of Jibril | Explain Divine Decree alongside human responsibility; do not teach fatalism. |
 | 11 | Sahih al-Bukhari 8; Sahih Muslim 8a | Introductory map only; detailed practice belongs to YE-06. |
 | 12 | Qur'an 2:285; Sahih Muslim 8a; Sahih al-Bukhari 8 | Consolidate the distinction between five pillars and six articles. |
+
+## Primary locators for Chapter 4
+
+1. **Qur'an 66:6** — states that angels do not disobey Allah in what He commands them and do what they are commanded. Online locator: [Qur'an 66:6](https://quran.com/66/6).
+2. **Qur'an 21:19–20** — describes those near Allah as worshipping Him and glorifying Him day and night. Online locator: [Qur'an 21:19–20](https://quran.com/21/19-20).
+3. **Qur'an 2:97** — identifies Jibril as the one who brought the Qur'an down upon the Prophet's heart by Allah's permission. Online locator: [Qur'an 2:97](https://quran.com/2/97).
+4. **Qur'an 2:98** — mentions Jibril and Mika'il by name. The verse is used only to establish the names; it is not used alone to specify Mika'il's task. Online locator: [Qur'an 2:98](https://quran.com/2/98).
+5. **Qur'an 82:10–12** — mentions appointed keepers, noble recorders and their knowledge of human actions. Online locator: [Qur'an 82:10-12](https://quran.com/82/10-12).
+6. **Sahih Muslim 2996** — reports from 'A'ishah that angels were created from light. Online locator: [Sahih Muslim 2996](https://sunnah.com/muslim:2996).
+
+**Editorial decision:** This chapter states only what the locators directly support. It does not supply physical descriptions of angels, invent their number, or treat popular stories as evidence. It names Jibril's role in conveying revelation from Qur'an 2:97. Mika'il is named from Qur'an 2:98 without attributing a specific task on the basis of that verse. The Urdu explanations are marked as child-friendly explanatory meanings, not Kanz-ul-Iman quotations. Printed-source comparison and qualified scholarly review remain open.
+
+These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Sahih Muslim editions, translation wording and relevant scholarly explanation must be checked before approval.
 
 ## Translation and editorial policy
 
