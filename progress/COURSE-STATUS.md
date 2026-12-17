@@ -20,9 +20,9 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Active manuscript workspaces found | 3 | YE-01, A02 and YE-03 |
-| Chapter manuscripts in active edited editions | 27 | 12 YE-01 + 12 A02 + 3 YE-03 |
-| Separate chapter answer keys | 27 | Matching the 27 active-edition chapters |
-| Chapters not yet drafted in these three editions | 9 | YE-03 Chapters 4–12 |
+| Chapter manuscripts in active edited editions | 28 | 12 YE-01 + 12 A02 + 4 YE-03 |
+| Separate chapter answer keys | 28 | Matching the 28 active-edition chapters |
+| Chapters not yet drafted in these three editions | 8 | YE-03 Chapters 5–12 |
 | Books ready for publication | 0 | All three active workstreams still have open quality gates |
 
 <text> </text>
@@ -45,7 +45,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | A04 — Qur'anic Sciences | 1 | No manuscript workspace found | 0 / planned | Planned |
 | A05 — Tafsir and Thematic Study | 3 | No manuscript workspace found | 0 / planned | Planned |
 | A06 — Hadith and Sunnah | 2 | No manuscript workspace found | 0 / planned | Planned |
-| [A07 — Seerah and Shama'il](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) | 3 | YE-03 child edition | 3 / 12 | In progress; 9 chapters planned |
+| [A07 — Seerah and Shama'il](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) | 3 | YE-03 child edition | 4 / 12 | In progress; 8 chapters planned |
 | A08 — Hanafi Fiqh | 3 | No manuscript workspace found | 0 / planned | Planned |
 
 ### School B — Character, Spirituality and Personal Development
@@ -173,7 +173,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | 01 | عرب کا تعارف اور مکہ مکرمہ | [Chapter 1](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/CHAPTER-01-ARAB-AND-MAKKAH.md) | [Key](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial draft |
 | 02 | ولادتِ مبارک اور بچپن | [Chapter 2](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/CHAPTER-02-BIRTH-AND-CHILDHOOD.md) | [Key](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial draft |
 | 03 | جوانی: سچائی، امانت اور حسنِ معاملہ | [Chapter 3](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/CHAPTER-03-YOUTH-HONESTY-AND-TRUST.md) | [Key](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) | First editorial draft |
-| 04 | حضرت خدیجہ رضی اللہ عنہا کے ساتھ زندگی | — | — | Planned / not drafted |
+| 04 | حضرت خدیجہ رضی اللہ عنہا کے ساتھ زندگی | [Chapter 4](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/CHAPTER-04-KHADIJAH-MARRIAGE-AND-SUPPORT.md) | [Key](../curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md) | First editorial draft |
 | 05 | غارِ حرا اور پہلی وحی | — | — | Planned / not drafted |
 | 06 | دعوتِ اسلام کا آغاز | — | — | Planned / not drafted |
 | 07 | مکہ میں آزمائشیں اور ہجرتِ حبشہ | — | — | Planned / not drafted |
@@ -183,7 +183,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | 11 | شمائلِ نبوی ﷺ: رحمت، عبادت اور بہترین اخلاق | — | — | Planned / not drafted |
 | 12 | فتح مکہ، حجۃ الوداع اور آپ ﷺ کی میراث | — | — | Planned / not drafted |
 
-**YE-03 content count:** 3 / 12 chapter manuscripts drafted; 3 / 12 separate answer keys present; 9 chapters not yet drafted.
+**YE-03 content count:** 4 / 12 chapter manuscripts drafted; 4 / 12 separate answer keys present; 8 chapters not yet drafted.
 
 **Still open:** A07 crosswalk reconciliation with the older catalogue; selected source editions; full Seerah and Hadith report register; printed Qur'an and Kanz-ul-Iman collation; qualified Seerah/Hadith review; child-level and safeguarding review; illustrations/asset review; final copy-edit and assessment.
 
@@ -196,7 +196,7 @@ Do not treat a drafted chapter as a reviewed chapter or a reviewed chapter as a 
 | Gate | YE-01 | A02 | YE-03 |
 |---|---|---|---|
 | Planned course / chapter structure | Working 12-chapter map; alignment review remains | 12 chapters based on A02 master course | 12-chapter working outline |
-| Chapter manuscripts and separate answer keys | 12 / 12 | 12 / 12 | 3 / 12 |
+| Chapter manuscripts and separate answer keys | 12 / 12 | 12 / 12 | 4 / 12 |
 | Whole-book copy-edit | First consistency pass; full proofread pending | Whole-course audit; final copy-edit pending | Not started; wait for full draft |
 | Qur'an Arabic collation | Pending selected Mushaf | Pending selected Mushaf | Pending selected Mushaf |
 | Kanz-ul-Iman Urdu translation collation | Pending exact edition | Pending exact edition | Pending exact edition |
@@ -230,7 +230,7 @@ The age pathways each have their own book IDs. These pathway-specific books are 
 
 | Pathway | Audience | Planned books | Active manuscript work found | Current visible status |
 |---|---|---:|---|---|
-| Young Explorers (YE) | 7–10 | 8 | YE-01 and YE-03 | YE-01 12/12 draft chapters; YE-03 3/12 |
+| Young Explorers (YE) | 7–10 | 8 | YE-01 and YE-03 | YE-01 12/12 draft chapters; YE-03 4/12 |
 | Growing Muslims (GM) | 11–13 | 9 | None found | Planned |
 | Muslim Teens (MT) | 14–17 | 13 | None found | Planned |
 | Young Adult Muslims (YA) | 18–24 | 15 | None found | Planned |
@@ -255,10 +255,10 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 ## 7. Current production focus and next actions
 
-**Active content-production focus:** YE-03 — *My Beloved Prophet Muhammad ﷺ*, Chapter 4, after the current three-chapter first draft set. Its working parent-course mapping is A07, following the Master Curriculum Catalogue v1.0.
+**Active content-production focus:** YE-03 — *My Beloved Prophet Muhammad ﷺ*, Chapter 5, after the current four-chapter first draft set. Its working parent-course mapping is A07, following the Master Curriculum Catalogue v1.0.
 
-1. Draft YE-03 Chapter 4 with its own separate answer key; then update the YE-03 chapter index, completion status and this dashboard.
-2. Draft YE-03 Chapters 5–12 sequentially, each with its own answer key and source notes.
+1. Draft YE-03 Chapter 5 with its own separate answer key; then update the YE-03 chapter index, completion status and this dashboard.
+2. Draft YE-03 Chapters 6–12 sequentially, each with its own answer key and source notes.
 3. Keep YE-01's full proofread, alignment, source and educational-review tasks visible; do not count recovered source fragments as extra final-edition chapters.
 4. Keep A02's printed-edition collation and qualified Hanafi-Maturidi review open until documentary evidence is recorded.
 5. Do not begin marking any book “published” until the required scholarly, educational, safeguarding, assessment and production gates have been passed.
