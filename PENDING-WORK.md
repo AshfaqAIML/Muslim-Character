@@ -12,7 +12,7 @@ This document records work that remains open. A task is not complete merely beca
 - Link each task to its detailed course record where one exists.
 - Update the status and evidence before marking a task complete.
 - Do not describe an editorial draft as a final textbook, or as religiously verified or scholar-approved, without documented qualified review.
-- Current focus after initializing this tracker: **A01 — Knowing Allah (YE-01, Young Explorers edition)**. A02 remains open with its printed-source requirements recorded below.
+- Current content-production focus: **YE-03 — My Beloved Prophet Muhammad ﷺ (Young Explorers, ages 7–10)**. YE-01 and A02 remain open with their separate editorial, source and review requirements recorded below.
 
 ### Status key
 
@@ -53,7 +53,7 @@ This document records work that remains open. A task is not complete merely beca
 **Parent course:** A01 — *Knowing Allah: The Creator, His Greatness and Our Purpose*  
 **Current age-specific book:** YE-01 — *میرا پہلا سفر: اللہ تعالیٰ کی معرفت*  
 **Pathway:** Young Explorers · Ages 7–10  
-**Next content-production priority:** Chapter 10 — اللہ تعالیٰ نے ہمیں ایک مقصد کے لیے پیدا کیا ہے.  
+**Next priority:** Complete the whole-book Urdu line-by-line copy-edit and the outstanding source, educational and scholarly reviews.  
 **Folder:** `curriculum/textbooks/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/`
 
 **Important structure note:** A01 is the parent course in the master curriculum catalogue. YE-01 is its Young Explorers book. The repository currently stores the A01 child-edition materials in the YE-01 folder; this is not a separate A01 textbook folder. The governing curriculum contains ten A01 learning themes, while the YE-01 book specification and current alignment plan use a proposed twelve-chapter child edition. The twelve-chapter plan is a working editorial structure, not formal curriculum-board or scholarly approval.
@@ -94,17 +94,48 @@ This document records work that remains open. A task is not complete merely beca
 
 ---
 
+
+---
+
+## YE-03 — My Beloved Prophet Muhammad ﷺ
+
+**Book:** *My Beloved Prophet Muhammad ﷺ — میرے محبوب نبی حضرت محمد ﷺ*  
+**Pathway:** Young Explorers · Ages 7–10  
+**Placement:** Year One · Term Three  
+**Subject focus:** Introductory Seerah and Shama'il  
+**Folder:** `curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/`  
+**Current position:** Initial book specification and twelve-chapter working outline drafted; Chapter 1 and its separate answer key are first editorial drafts. Chapters 2–12 have not been drafted.
+
+### YE-03 pending work
+
+| ID | Pending task | Status | Completion evidence |
+|---|---|---|---|
+| YE03-01 | Resolve the parent-course crosswalk. The pathway identifies YE-03; Master Curriculum Catalogue places Seerah at A07, while the separate Book Catalogue lists it as A05. | REVIEW REQUIRED | Recorded curriculum-owner decision and reconciled catalogue documents. |
+| YE03-02 | Complete the twelve-chapter child-level Urdu manuscript, one chapter at a time, with a separate answer key for each chapter. | IN PROGRESS | Current index, all twelve manuscripts and twelve aligned answer keys. Chapter 1 is the first draft only. |
+| YE03-03 | Build a complete Seerah/Hadith source register. Evaluate each historical report individually; do not treat every chronicle entry as an authenticated Hadith. | OPEN | Register with original source, chain/report details where available, edition, page, variants, review note and named reviewer. |
+| YE03-04 | Lock the selected Qur'an, Kanz-ul-Iman, Sahih al-Bukhari, Sahih Muslim and Shama'il al-Tirmidhi editions. | BLOCKED | Edition metadata and copies/scans sufficient for exact collation. |
+| YE03-05 | Compare every Qur'anic Arabic quotation and Urdu translation against the selected printed editions. | BLOCKED | Verse-by-verse Mushaf and translation collation record. |
+| YE03-06 | Obtain qualified Seerah and Hadith review of the historical chronology, narrations, Shamā'il material and theological language. | REVIEW REQUIRED | Named reviewer credentials, scope, comments and resolved corrections. |
+| YE03-07 | Complete age-suitability, Urdu copy-edit, assessment alignment and child-safeguarding review. | OPEN | Educational/editorial review covering all chapters and answer keys. |
+| YE03-08 | Prepare and review illustrations, map assets and an attribution register. No image may depict the Prophet ﷺ or another Prophet. | NOT STARTED | Approved asset plan, rights/attribution evidence and visual review. |
+| YE03-09 | Assemble final manuscript, glossary, timeline, cumulative assessment and publication files after the required review gates. | NOT STARTED | Approved final package and release checklist. |
+
+**Detailed records:** [YE-03 README](./curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) · [Book specification](./curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) · [Scope and source review](./curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/reviews/YE-03-SCOPE-AND-SOURCE-REVIEW_v1.0.md) · [Completion status](./curriculum/textbooks/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/YE-03-COMPLETION-STATUS_v1.0.md)
+
+
 ## Current execution focus
 
-**A01 / YE-01 is the active curriculum workstream.** Chapters 3–10 now have first editorial rewrites and separate answer keys; proposed Chapters 11–12 also have new drafts and separate keys. The next priority is whole-book copy-editing, consistency checks and the outstanding source, educational and qualified scholarly reviews. Drafting completion does not mean publication readiness.
+**YE-03 is the active content-production workstream.** Its Young Explorers pathway title and Year One, Term Three placement are established. The parent-course crosswalk remains unresolved (A05/A07 discrepancy). A book specification, source plan, Chapter 1 first draft and separate answer key are committed. Chapters 2–12, source collation, qualified Seerah/Hadith review, child-level review and publication checks remain open.
 
-A02 remains open. Its printed-source work can resume when the selected editions or exact edition details are supplied.
+**YE-01 remains open:** the first twelve-chapter draft set and answer keys exist, but whole-book copy-edit, source collation, educational review and qualified scholarly review remain pending.
+
+**A02 remains open:** the first-draft course set and assessment exist; printed-source collation, qualified scholarly review, copy-edit and publication approval remain pending.
 
 ## Update log
 
 | Date | Update |
 |---|---|
-| 17 December 2026 | Initialized this central pending-work tracker. A02 printed-edition and review dependencies recorded; A01/YE-01 workstream opened as the current focus. |
+| 17 December 2026 | YE-03 opened as the active Young Explorers content workstream. Confirmed its pathway title and Year One, Term Three placement; recorded the A05/A07 parent-course code discrepancy; committed the initial specification, source plan, Chapter 1 draft and separate answer key.\n| 17 December 2026 | Initialized this central pending-work tracker. A02 printed-edition and review dependencies recorded; A01/YE-01 workstream opened as the current focus. |
 | 17 December 2026 | YE-01 Chapter 3 first editorial rewrite and answer key committed. Chapters 4–10 remain in the rewrite queue; source collation and qualified review remain open. |
 | 17 December 2026 | YE-01 Chapter 4 first editorial rewrite and answer key committed. Chapters 5–10 remain in the rewrite queue; source collation and qualified review remain open. |
 | 17 December 2026 | YE-01 Chapter 5 first editorial rewrite and answer key committed. Chapters 6–10 remain in the rewrite queue; source collation and qualified review remain open. |

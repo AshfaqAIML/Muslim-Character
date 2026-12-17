@@ -1,0 +1,40 @@
+# YE-03 — Completion Status
+
+**Book:** My Beloved Prophet Muhammad ﷺ · میرے محبوب نبی حضرت محمد ﷺ  
+**Pathway:** Young Explorers · Ages 7–10  
+**Placement:** Year One · Term Three  
+**Last updated:** 17 December 2026  
+**Overall status:** IN PROGRESS — initial specification and first chapter draft
+
+## Deliverable status
+
+| Deliverable | Status | Evidence |
+|---|---|---|
+| Pathway title and learner age identified | COMPLETE | AGE_BASED_ISLAMIC_LEARNING_PATHWAYS_v1.0.md |
+| Parent-course mapping | REVIEW REQUIRED | A07 in Master Curriculum Catalogue; A05 in separate Book Catalogue |
+| Book specification and proposed contents | INITIAL DRAFT | BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md |
+| Scope and source plan | INITIAL REVIEW | reviews/YE-03-SCOPE-AND-SOURCE-REVIEW_v1.0.md |
+| Chapter 1 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-01-ARAB-AND-MAKKAH.md |
+| Chapter 1 answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md |
+| Chapters 2–12 | NOT STARTED | To be drafted one chapter at a time |
+| Separate answer keys for Chapters 2–12 | NOT STARTED | To be prepared with their chapters |
+| Qur'an printed-source collation | BLOCKED | Selected Mushaf edition not locked |
+| Kanz-ul-Iman translation collation | BLOCKED | Selected edition not identified |
+| Hadith and historical report register | OPEN | Individual narration register not yet populated |
+| Qualified Seerah/Hadith review | REVIEW REQUIRED | No review has yet been provided |
+| Child pedagogy and safeguarding review | OPEN | Required after a complete first draft |
+| Illustrations and asset register | NOT STARTED | No art assets commissioned or approved |
+| Whole-book Urdu copy-edit | NOT STARTED | Requires complete manuscript |
+| Final assessment and publication package | NOT STARTED | After chapter and review gates |
+
+## Important qualification
+
+The initial outline is not formal curriculum-board approval. The first chapter is an editorial draft, not a source-verified final lesson. A reference locator alone does not establish the authenticity of a historical report or the accuracy of a quotation.
+
+## Next production sequence
+
+1. Resolve or formally record the A05/A07 parent-course crosswalk.
+2. Continue with Chapter 2 — ولادتِ مبارک اور بچپن.
+3. Prepare its separate answer key.
+4. Continue sequentially through Chapter 12, maintaining the source and review register.
+5. Complete whole-book copy-edit, printed-source collation, educational and safeguarding review, and qualified scholarly review before publication.

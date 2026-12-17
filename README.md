@@ -15,7 +15,7 @@ prompt library and publishing templates.
 
 ## Curriculum work tracker
 
-The central [PENDING-WORK.md](./PENDING-WORK.md) records outstanding tasks by course, including source editions, manuscript rewrites, scholarly review and publication gates. The current active content focus is A01 / YE-01.
+The central [PENDING-WORK.md](./PENDING-WORK.md) records outstanding tasks by course, including source editions, manuscript rewrites, scholarly review and publication gates. The current active content-production focus is YE-03 (Young Explorers). YE-01 and A02 remain in progress with their own review requirements.
 
 ## What is in this repository
 

@@ -1,3 +1,12 @@
+## Unreleased — YE-03 opening specification and Chapter 1
+- Identified YE-03 from the Young Explorers pathway: *My Beloved Prophet Muhammad ﷺ*, ages 7–10, Year One Term Three, Introductory Seerah and Shama'il.
+- Added the Urdu-first book specification, twelve-chapter working contents, learner outcomes, child-safeguarding rules and visual adab requirements.
+- Recorded the unresolved parent-course code discrepancy: A07 in the Master Curriculum Catalogue versus A05 in the separate Book Catalogue. Neither code is silently treated as final.
+- Added an initial Seerah/Hadith source plan that distinguishes Qur'an, Hadith and historical reports. No unsupported Hadith numbers, gradings or page references were invented.
+- Added Chapter 1, **عرب کا تعارف اور مکہ مکرمہ**, and its separate answer key. The chapter uses Qur'anic locators but defers exact Arabic text and translation collation until printed editions are identified.
+- Added the YE-03 index and completion-status record, and made YE-03 the current content-production focus in PENDING-WORK.md and the repository README.
+- All YE-03 material remains preliminary. The remaining eleven chapters, printed-source collation, qualified Seerah/Hadith review, age-level/safeguarding review and publication approval remain outstanding.
+
 ## Unreleased — YE-01 whole-book editorial consistency pass
 - Completed a first structural and editorial-consistency review across the proposed twelve-chapter YE-01 child edition and its twelve separate answer keys; findings are recorded in `WHOLE-BOOK-EDITORIAL-REVIEW_v1.0.md`.
 - Added a child-level tawakkul section to Chapter 9 using At-Talaq 65:3, and a remembrance (dhikr) section to Chapter 10 using Ar-Ra'd 13:28. Learning outcomes, vocabulary, questions and answer keys were updated together.
