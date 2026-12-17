@@ -41,6 +41,7 @@ YE-03 کے لیے ابتدائی کتابی specification، بارہ ابواب 
 - [باب یازدہم کی جوابی کلید](./chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
 - [باب دوازدہم](./chapters/CHAPTER-12-FATH-MAKKAH-FAREWELL-HAJJ-AND-LEGACY.md)
 - [باب دوازدہم کی جوابی کلید](./chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Master Seerah and Hadith Source Register — working inventory](./reviews/YE-03-MASTER-SOURCE-REGISTER_v1.0.md)
 
 - [Visual assets and image credits](./assets/README.md)
 
