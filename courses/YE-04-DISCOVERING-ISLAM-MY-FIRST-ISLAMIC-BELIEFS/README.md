@@ -9,7 +9,7 @@
 
 ## موجودہ حیثیت
 
-YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل تا باب ہفتم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔
+YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل تا باب ہشتم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔
 
 یہ ابتدائی مسودہ ہے؛ کتاب کو مطبوعہ مصادر سے مکمل طور پر collate، علماء سے منظور یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -46,6 +46,9 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 - [Chapter 7 — حضرت محمد ﷺ اللہ تعالیٰ کے آخری نبی ہیں](./chapters/CHAPTER-07-FINALITY-OF-PROPHETHOOD.md)
 - [Chapter 7 answer key](./chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
 - [Chapter 7 visual — Finality of Prophethood](./assets/YE04-CH07-FINALITY-OF-PROPHETHOOD.svg)
+- [Chapter 8 — آخرت اور قیامت پر ایمان](./chapters/CHAPTER-08-BELIEF-IN-AKHIRAH.md)
+- [Chapter 8 answer key](./chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Chapter 8 visual — Belief in Akhirah](./assets/YE04-CH08-BELIEF-IN-AKHIRAH.svg)
 - [Visual assets and credits](./assets/README.md)
 
 ## Editorial rules
@@ -62,4 +65,4 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 
 ## Next production sequence
 
-Continue Chapter 8 — آخرت اور قیامت پر ایمان — with a complete Urdu manuscript and separate answer key. Keep the lesson hopeful and age-appropriate, covering the Last Day, resurrection and accountability without frightening detail.
+Continue Chapter 9 — جنت، جہنم اور اللہ تعالیٰ کا انصاف — with a complete Urdu manuscript and separate answer key. Keep the lesson balanced, hopeful and age-appropriate; avoid frightening descriptions and speculative details.
