@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">سچائی، امانت اور حسنِ معاملہ</title><desc id="desc">Three symbolic educational panels for truthfulness, keeping trust and fair dealing. No people are represented.</desc>
+<rect width="1200" height="620" rx="28" fill="#f5f7f2"/>
+<text x="600" y="64" text-anchor="middle" font-size="36" font-weight="700" fill="#26384a">سچائی، امانت اور حسنِ معاملہ</text>
+<g transform="translate(70 135)" font-family="serif">
+<rect width="320" height="350" rx="22" fill="#fff" stroke="#d6ded7" stroke-width="3"/>
+<circle cx="160" cy="115" r="75" fill="#e9eee6"/>
+<path d="M160 55V161M112 83H208M126 83L102 134H150ZM194 83L170 134H218Z" fill="none" stroke="#51775e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="160" y="235" text-anchor="middle" font-size="30" font-weight="700" fill="#26384a">سچائی</text>
+<text x="160" y="280" text-anchor="middle" font-size="20" fill="#65747d">ہمیشہ سچ بولنا</text>
+</g>
+<g transform="translate(440 135)" font-family="serif">
+<rect width="320" height="350" rx="22" fill="#fff" stroke="#d6ded7" stroke-width="3"/>
+<circle cx="160" cy="115" r="75" fill="#e8eef3"/>
+<path d="M110 105L160 65L210 105V159H110Z" fill="none" stroke="#5e7e99" stroke-width="8" stroke-linejoin="round"/>
+<path d="M139 112H181M139 130H181" stroke="#5e7e99" stroke-width="6" stroke-linecap="round"/>
+<text x="160" y="235" text-anchor="middle" font-size="30" font-weight="700" fill="#26384a">امانت</text>
+<text x="160" y="280" text-anchor="middle" font-size="20" fill="#65747d">دوسروں کی چیز محفوظ رکھنا</text>
+</g>
+<g transform="translate(810 135)" font-family="serif">
+<rect width="320" height="350" rx="22" fill="#fff" stroke="#d6ded7" stroke-width="3"/>
+<circle cx="160" cy="115" r="75" fill="#f2eadb"/>
+<path d="M111 88H209M160 88V151M125 151H195M130 88L110 143H150ZM190 88L170 143H210Z" fill="none" stroke="#a17e45" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="160" y="235" text-anchor="middle" font-size="30" font-weight="700" fill="#26384a">انصاف</text>
+<text x="160" y="280" text-anchor="middle" font-size="20" fill="#65747d">لین دین میں دیانت داری</text>
+</g>
+<text x="600" y="550" text-anchor="middle" font-size="18" fill="#6c7780">علامتی تعلیمی خاکہ — تاریخی شخصیت کی تصویر یا منظرکشی نہیں۔</text>
+</svg>
