@@ -4,7 +4,7 @@
 **Course:** A01 — Knowing Allah  
 **Pathway:** Young Explorers · Ages 7–10  
 **Updated:** 17 December 2026  
-**Status:** Chapters 1–3 rewritten as first editorial drafts with separate answer keys; Chapters 4–10, source-format restoration, translation collation and qualified review remain outstanding.
+**Status:** Chapters 1–4 rewritten as first editorial drafts with separate answer keys; Chapters 5–10, source-format restoration, translation collation and qualified review remain outstanding.
 
 ## Central pending-work tracker
 
@@ -24,7 +24,8 @@ The active A01 / YE-01 tasks are maintained in the repository-level [PENDING-WOR
 - Editorial Batch 01 documented source structure and reference locations for Chapters 1–2.
 - Chapters 1 and 2 have now been rewritten as age-appropriate, Urdu-first editorial drafts, with clearer progression and reduced overlap.
 - Chapter 3 has now been rewritten as an Urdu-first child-level editorial draft on Tawhid, with a separate answer key. The draft distinguishes worship from ordinary human help and respect; its Qur'anic and Hadith quotations still require printed-edition collation and qualified review.
-- Separate answer keys were added for Chapters 1, 2 and 3.
+- Chapter 4 has now been rewritten as an Urdu-first child-level editorial draft on Allah's ownership, care, provision, gratitude and trust, with a separate answer key. It identifies the food-manners report as the same narration cited in Bukhari 5376 and Muslim 2022a. Printed-source collation and qualified review remain pending.
+- Separate answer keys were added for Chapters 1, 2, 3 and 4.
 - The 12-chapter child-edition map remains a working editorial plan against the 10 A01 learning themes.
 - New editorial drafts for proposed YE-01 Chapters 11 and 12 remain in the repository with separate answer keys.
 
@@ -36,9 +37,10 @@ The active A01 / YE-01 tasks are maintained in the repository-level [PENDING-WOR
 | Structural cleanup | Complete for identified duplicates and missing/preview records | Final check for table layout and page-boundary accuracy |
 | Source heading recovery | Chapters 1–2 mapped | Map and restore the remaining source chapters' Word heading hierarchy |
 | Markdown structural restoration | Not complete | Current source archive files remain page-extracted transcriptions; restore semantic headings, dialogue, lists, Arabic quotations and tables from the DOCX |
-| Chapters 1–3 editorial rewrites | Drafted | Urdu copy-edit, compare all quoted translation text with Kanz-ul-Iman, and qualified Aqeedah/Hadith review |
+| Chapters 1–4 editorial rewrites | Drafted | Urdu copy-edit, compare all quoted translation text with Kanz-ul-Iman, and qualified Aqeedah/Hadith review |
 | Chapter 3 editing | Drafted | Urdu-first rewrite and answer key added; editorial, educational and scholarly review pending |
-| Chapters 4–10 editing | Pending | Coordinated rewrites aligned with the working 12-chapter child-edition sequence |
+| Chapter 4 editing | Drafted | Urdu-first rewrite and answer key added; editorial, educational and scholarly review pending |
+| Chapters 5–10 editing | Pending | Coordinated rewrites aligned with the working 12-chapter child-edition sequence |
 | Chapters 11–12 | Drafted | Editorial review and source check |
 | Hadith references | Initial locator checks complete for selected references | Full narrator, Arabic matn, chain/variant, edition and grading register; qualified Hadith review |
 | Qur'anic text and translation | Not complete | Verify Arabic against the declared Mushaf; compare Urdu text with Kanz-ul-Iman and label editorial explanations |
