@@ -62,6 +62,10 @@ The image renderer feature itself has a supporting system diagram at website/pub
 
 An initial Urdu language-edit pass has been completed on Chapters 1 and 2, with the answer-key timeline in Chapter 2 aligned to the revised chapter activity and visual. The changes and scope are documented in [YE-03 Urdu Line-Edit Log](./YE-03-URDU-LINE-EDIT-LOG_v1.0.md). This is only an initial pass on two chapters; the remaining ten chapters and full-book consistency review are still open.
 
+## Urdu line-edit progress
+
+An initial Urdu language-edit pass is now recorded for Chapters 1–6. Chapter 2's activity and answer-key timeline were aligned; Chapters 3 and 4 have matching chapter/answer-key wording edits. Chapters 5 and 6 received clarity/heading edits while the Qur'anic and Hadith source distinctions were retained. The full log is [YE-03 Urdu Line-Edit Log](./YE-03-URDU-LINE-EDIT-LOG_v1.0.md). This is an initial pass, not a final proofread; six chapters remain.
+
 ## Remaining editorial and scholarly gates
 
 - [ ] Select exact printed editions of the Qur'an/Mushaf, Kanz-ul-Iman, Sahih al-Bukhari, Sahih Muslim, Jami' al-Tirmidhi and the Seerah works.
@@ -69,7 +73,7 @@ An initial Urdu language-edit pass has been completed on Chapters 1 and 2, with 
 - [ ] Use the claim-level collation tracker to check each Qur'anic Arabic passage, translation, Hadith excerpt and historical report against the chosen physical edition.
 - [ ] Check each Hadith in full context; preserve collection/book/chapter and numbering variations; have its relevance and grading assessed by a qualified reviewer.
 - [ ] For early Seerah reports, record source variants and transmission history; do not turn a historical report into a Sahih Hadith merely because it appears in a Seerah work.
-- [ ] Complete a sentence-by-sentence Urdu proofread for all twelve chapters and answer keys for grammar, punctuation, spelling, readability and age-level vocabulary; the initial pass on Chapters 1–2 is not a full-book proofread.
+- [ ] Complete a sentence-by-sentence Urdu proofread for all twelve chapters and answer keys for grammar, punctuation, spelling, readability and age-level vocabulary; the initial pass on Chapters 1–6 is not a full-book proofread.
 - [ ] Review chronology and avoid duplication or unnecessary overlap between adjacent chapters.
 - [ ] Complete pedagogical, safeguarding and answer-key review.
 - [x] Add original, non-depictive teaching diagrams to Chapters 1–7; run the image-aware reader sync and verify all twelve chapter pages again.
