@@ -1138,3 +1138,8 @@ Chapter 09 — *The Pledges of Aqabah and Hijrah* — first Urdu editorial manus
 ### Chapter 12 — Hudaybiyyah and the Growth of Islam
 
 **Status:** First Urdu editorial draft, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals created. The chapter follows the canonical outline and distinguishes Qur'anic framing, Hadith reports, early Seerah narratives, Tafsir and modern academic interpretation. Treaty terms are a qualified summary rather than a verbatim original text; the return-condition discussion flags Qur'an 60:10. Exact printed-source collation and qualified review remain outstanding.
+
+
+### Chapter 13 — The Opening of Makkah
+
+**Status:** First Urdu editorial draft, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals created. Canonical outline topics preserved: treaty breach and march, entry and general amnesty, Ka'bah's cleansing, Bilal's adhan, and lessons of mercy and humility. “Bloodless” is qualified; famous amnesty wording and Bilal's adhan are flagged for isnad/source verification and are not presented as Sahihayn reports without evidence. Printed-source collation and qualified review remain outstanding.
