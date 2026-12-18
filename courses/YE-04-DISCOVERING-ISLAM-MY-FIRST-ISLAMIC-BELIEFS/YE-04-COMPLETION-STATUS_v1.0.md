@@ -62,7 +62,8 @@
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
 | Urdu line-edit and child-suitability review | NOT STARTED | Required after manuscript drafts |
 | Assessment and safeguarding review | NOT STARTED | Required before final release |
-| Digital reader seed | NOT STARTED | Add only after the manuscript/reader integration requirements are defined and verified |
+| Digital reader integration | COMPLETE — CAT-04; all 12 chapters seeded as clearly labelled DRAFTs | `../../website/prisma/seed-data/ye04-book.ts`; `../../website/scripts/extract-ye04-book-seed.py`; reader routes `/library/ye-04` and `/read/ye-04/<chapter-slug>`. Eleven manuscript chapters embed SVG image blocks; Chapter 12's SVG remains registered as a course asset but is not embedded in its manuscript. |
+| Dedicated YE-04 reader-sync CI workflow | RESTORED — RUN #50227712577 IN PROGRESS | [Workflow file](../../.github/workflows/sync-ye04-reader.yml) · [GitHub Actions run #50227712577](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/50227712577). Seed regeneration passed; dependency setup and remaining checks are still running. Do not mark CI verification complete until the run succeeds. |
 
 ## Content count
 
@@ -74,6 +75,6 @@
 2. Build the claim-to-source register and collate every Qur'anic and Hadith quotation against those printed editions.
 3. Obtain qualified scholarly review of the full course, including Aqeedah wording, Fiqh boundaries, references and teacher answer keys.
 4. Complete the Urdu line edit, age-suitability and safeguarding review.
-5. Pilot the Chapter 12 revision assessment and personal learning plan; then complete digital reader integration and release QA.
+5. Pilot the Chapter 12 revision assessment and personal learning plan; after any approved manuscript corrections, re-run the already integrated digital reader sync, content-fidelity, route and release QA checks.
 
 See [Initial Editorial Consistency Review](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md) for detailed findings and open actions. Do not mark the book publication-ready until all review gates are documented as complete.
