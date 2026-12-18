@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860" role="img" aria-labelledby="title desc">
+  <title id="title">From early notes and sahifah to hadith collections</title>
+  <desc id="desc">A non-depictive flow diagram: Prophetic teaching and practice are received through listening, observation and memorisation, and through individual writing and dictation. Personal sheets and teaching circles are compared through transmission chains and cross-references, then materials are gathered and organized into musannaf and musnad forms, followed by later selective collections and scholarly analysis. The graphic states that written status alone does not establish authenticity.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#475569"/></marker>
+    <style>
+      .title{font:700 32px sans-serif;fill:#0f172a}
+      .sub{font:400 18px sans-serif;fill:#475569}
+      .head{font:700 21px sans-serif;fill:#0f172a}
+      .body{font:400 17px sans-serif;fill:#334155}
+      .rtl{font:600 20px sans-serif;fill:#0f172a}
+      .arrow{stroke:#475569;stroke-width:4;fill:none;marker-end:url(#arrow)}
+      .small{font:700 15px sans-serif;fill:#92400e}
+    </style>
+  </defs>
+  <rect width="1400" height="860" fill="#f8fafc"/>
+  <text x="700" y="56" text-anchor="middle" class="title">ابتدائی نوشتوں سے حدیثی مجموعوں تک</text>
+  <text x="700" y="88" text-anchor="middle" class="sub">متعدد ذرائع سے بتدریج تشکیل — ایک سیدھی، واحد سند یا یکساں کتابی راستہ نہیں</text>
+
+  <rect x="470" y="125" width="460" height="88" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <text x="700" y="160" text-anchor="middle" class="head">Prophetic teaching and practice</text>
+  <text x="700" y="192" text-anchor="middle" class="rtl" direction="rtl">نبوی تعلیم، عمل اور رہنمائی</text>
+
+  <path d="M700 213 L700 255 L350 255 L350 290" class="arrow"/>
+  <path d="M700 255 L1050 255 L1050 290" class="arrow"/>
+
+  <rect x="80" y="300" width="540" height="125" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+  <text x="350" y="338" text-anchor="middle" class="head">Oral and practical transmission</text>
+  <text x="350" y="371" text-anchor="middle" class="rtl" direction="rtl">سماعت، مشاہدہ، حفظ، عمل اور تعلیم</text>
+  <text x="350" y="402" text-anchor="middle" class="body">جلسات، سوال و جواب، شاگردوں کو روایت</text>
+
+  <rect x="780" y="300" width="540" height="125" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+  <text x="1050" y="338" text-anchor="middle" class="head">Written preservation</text>
+  <text x="1050" y="371" text-anchor="middle" class="rtl" direction="rtl">ذاتی نوشتے، صحیفے، خطوط اور املاء</text>
+  <text x="1050" y="402" text-anchor="middle" class="body">مخصوص موضوعات، اساتذہ اور شاگردوں کے نوٹس</text>
+
+  <path d="M350 425 L350 470 L700 470 L700 510" class="arrow"/>
+  <path d="M1050 425 L1050 470 L700 470" class="arrow"/>
+
+  <rect x="395" y="520" width="610" height="112" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+  <text x="700" y="557" text-anchor="middle" class="head">Collect, compare and verify</text>
+  <text x="700" y="590" text-anchor="middle" class="rtl" direction="rtl">اسناد، الفاظ، راویوں اور مختلف طرق کا تقابل</text>
+  <text x="700" y="617" text-anchor="middle" class="small">تحریر ہونا بذاتِ خود صحت کی ضمانت نہیں</text>
+
+  <path d="M700 632 L700 670 L350 670 L350 700" class="arrow"/>
+  <path d="M700 670 L1050 670 L1050 700" class="arrow"/>
+
+  <rect x="70" y="710" width="560" height="100" rx="18" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+  <text x="350" y="749" text-anchor="middle" class="head">Musannaf — مصنف</text>
+  <text x="350" y="781" text-anchor="middle" class="body">موضوعات یا فقہی ابواب کے تحت ترتیب</text>
+
+  <rect x="770" y="710" width="560" height="100" rx="18" fill="#fce7f3" stroke="#db2777" stroke-width="3"/>
+  <text x="1050" y="749" text-anchor="middle" class="head">Musnad — مسند</text>
+  <text x="1050" y="781" text-anchor="middle" class="body">صحابی راوی کے اعتبار سے ترتیب</text>
+
+  <text x="700" y="844" text-anchor="middle" class="sub">بعد کی صحیح، سنن اور دیگر مجموعات نے اپنے مؤلفین کے انتخاب، اسناد اور ترتیب کے اصول استعمال کیے۔</text>
+</svg>
