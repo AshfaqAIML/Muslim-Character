@@ -310,13 +310,13 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 ## 7. Current production focus and next actions
 
-**Active workstream focus:** YE-04 — *Discovering Islam: My First Islamic Beliefs*, Young Explorers · Ages 7–10 · Year One, Term Four. Chapters 1–3 are now drafted with separate answer keys; all three have original non-depictive SVG teaching visuals. YE-04 stands at **3/12 chapters and 3/12 answer keys**. Its proposed parent-course alignment is A02 and still requires formal curriculum-owner confirmation. YE-03 is explicitly **PAUSED** at the saved [handover and pause point](../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/reviews/YE-03-HANDOVER-AND-PAUSE-POINT-2026-12-17.md); its source reviews, final proofread and production deployment tasks remain open but are not the current workstream.
+**Active workstream focus:** YE-05 — *The Good Muslim: Manners and Beautiful Character*, Young Explorers · Ages 7–10 · Year One, Term Four. Chapters 1–4 are now drafted with separate teacher answer keys and original non-depictive SVG teaching visuals. YE-05 stands at **4/12 chapters, 4/12 answer keys and 4 original visuals**. Its proposed parent-course alignment is B01 — Akhlaq and B02 — Adab (child-level pathway edition) and still requires formal curriculum-owner confirmation. YE-04 has all twelve first-draft chapters, answer keys and visuals and has moved to source collation and editorial/scholarly review gates. YE-03 is explicitly **PAUSED** at the saved [handover and pause point](../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/reviews/YE-03-HANDOVER-AND-PAUSE-POINT-2026-12-17.md); its outstanding review and deployment tasks are not the current workstream.
 
-1. Continue YE-04 with Chapter 4 — فرشتوں پر ایمان — and its separate teacher-facing answer key.
-2. Follow the approved twelve-chapter sequence in [YE-04's specification](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md); keep the child-level scope distinct from the adult A02 course and avoid repeating YE-01, YE-02 or YE-03.
+1. Continue YE-05 with Chapter 5 — استاد، علم اور اسکول کے آداب — and its separate teacher-facing answer key.
+2. Follow the proposed twelve-chapter sequence in [YE-05's specification](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md); keep the child-level edition distinct from the full B01/B02 parent courses.
 3. Add chapter-specific source notes and online locators as each chapter is written; build the claim-level register, then collate against selected printed Mushaf, Kanz-ul-Iman and Hadith editions.
-4. Continue creating original, non-depictive educational visuals and update the YE-04 asset register; reader integration is not yet part of this course's completed work.
-5. Complete Urdu line-edit, age-suitability, safeguarding, learning-outcome alignment and cumulative assessment after the manuscript set is sufficiently assembled.
+4. Continue creating original, non-depictive educational visuals and update the YE-05 asset register; reader integration is not yet part of this course's completed work.
+5. Complete Urdu line-edit, age-suitability, safeguarding, learning-outcome alignment and assessment review; obtain qualified scholarly review before approval.
 6. Keep YE-03's saved handover intact; resume it only when explicitly requested.
 7. Do not mark any book “published” until source, scholarly, educational, safeguarding, assessment and production gates are satisfied.
 
