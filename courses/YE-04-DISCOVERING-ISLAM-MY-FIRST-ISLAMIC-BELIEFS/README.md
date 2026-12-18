@@ -24,6 +24,7 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 - [Book specification and proposed contents](./BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md)
 - [Completion status](./YE-04-COMPLETION-STATUS_v1.0.md)
 - [Scope and source plan](./reviews/YE-04-SCOPE-AND-SOURCE-PLAN_v1.0.md)
+- [Source edition lock and printed-collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md)
 - [Initial editorial consistency review](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md)
 - [Chapter index](./chapters/README.md)
 - [Chapter 1 — اسلام کیا ہے اور ایمان کیا ہے؟](./chapters/CHAPTER-01-WHAT-IS-ISLAM-AND-IMAN.md)
