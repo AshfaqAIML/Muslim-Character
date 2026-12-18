@@ -9,7 +9,7 @@
 
 ## موجودہ حیثیت
 
-YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل تا باب یازدہم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔
+YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل تا باب دوازدہم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔
 
 یہ ابتدائی مسودہ ہے؛ کتاب کو مطبوعہ مصادر سے مکمل طور پر collate، علماء سے منظور یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -58,6 +58,9 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 - [Chapter 11 — اسلام کے پانچ ستون](./chapters/CHAPTER-11-FIVE-PILLARS-OF-ISLAM.md)
 - [Chapter 11 answer key](./chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
 - [Chapter 11 visual — Five Pillars of Islam](./assets/YE04-CH11-FIVE-PILLARS-OF-ISLAM.svg)
+- [Chapter 12 — ایمان کے چھ بنیادی عقائد — دہرائی اور میرا تعلیمی منصوبہ](./chapters/CHAPTER-12-IMAN-REVISION-LEARNING-PLAN.md)
+- [Chapter 12 answer key](./chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Chapter 12 visual — Iman Revision and Five Pillars](./assets/YE04-CH12-IMAN-REVISION-AND-FIVE-PILLARS.svg)
 - [Visual assets and credits](./assets/README.md)
 
 ## Editorial rules
@@ -74,4 +77,4 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 
 ## Next production sequence
 
-Continue Chapter 12 — ایمان کے چھ بنیادی عقائد — دہرائی اور میرا تعلیمی منصوبہ — with a complete Urdu consolidation lesson, separate answer key and original teaching visual. Explain Allah's knowledge and decree alongside human responsibility, choice and effort; do not teach fatalism or oversimplify difficult theological questions.
+All twelve chapter manuscripts, separate answer keys and original SVG teaching visuals have now been drafted. The next stage is a full editorial and scholarly review, printed-source collation, age-suitability proofreading, assessment pilot and reader integration. The draft set is not yet approved for publication.
