@@ -46,6 +46,9 @@ A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ا�
 - [Chapter 2 — اسلام کا مفہوم اور بنیادی ڈھانچہ](./chapters/CHAPTER-02-THE-MEANING-OF-ISLAM.md)
 - [Chapter 2 teacher answer key](./chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
 - [Chapter 2 visual — Structure of Islam](./assets/A03-CH02-STRUCTURE-OF-ISLAM.svg)
+- [Chapter 3 — ایمان: عقیدہ اور باطنی یقین](./chapters/CHAPTER-03-THE-MEANING-OF-IMAN.md)
+- [Chapter 3 teacher answer key](./chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Chapter 3 visual — Meaning of Iman](./assets/A03-CH03-MEANING-OF-IMAN.svg)
 - [Visual asset register](./assets/README.md)
 
 ## Teaching and age adaptation
@@ -79,5 +82,5 @@ A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ا�
 
 Continue the twelve chapters in the [chapter index](./chapters/README.md) in the same order as the Master Curriculum Catalogue. Each chapter requires a full Urdu manuscript, a separate teacher-facing answer key, chapter-end references and an original non-depictive visual where it improves learning.
 
-**Next chapter:** Chapter 3 — ایمان: عقیدہ اور باطنی یقین.
+**Next chapter:** Chapter 4 — احسان: عبادت، اخلاص اور اللہ کی نگرانی کا شعور.
 
