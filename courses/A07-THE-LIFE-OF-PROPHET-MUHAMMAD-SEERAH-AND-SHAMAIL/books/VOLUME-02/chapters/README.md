@@ -1,7 +1,7 @@
 # A07 — Volume II Chapter Index
 
 **Volume theme:** Madinah, Leadership and the Prophetic Mission  
-**Status:** Chapters 10–11 have first Urdu editorial drafts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapters 12–14 remain outline-only. D-03 volume allocation decision remains open.
+**Status:** Chapters 10–11 have first Urdu editorial drafts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapters 12–14 have first Urdu editorial drafts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. D-03 volume allocation decision remains open.
 
 | Chapter | Official title | Manuscript | Answer key | Source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
@@ -9,7 +9,7 @@
 | 11 | The Battles and Major Challenges | [Chapter 11](CHAPTER-11-BATTLES-AND-MAJOR-CHALLENGES.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | [Timeline](visuals/CHAPTER-11-BATTLES-TIMELINE.svg) · [Ethical principles](visuals/CHAPTER-11-RULES-OF-ENGAGEMENT-CARD.svg) | First editorial draft |
 | 12 | Hudaybiyyah and the Growth of Islam | [Chapter 12](CHAPTER-12-HUDAYBIYYAH-AND-GROWTH-OF-ISLAM.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | [Timeline](visuals/CHAPTER-12-HUDAYBIYYAH-TIMELINE.svg) · [Treaty themes](visuals/CHAPTER-12-TREATY-TERMS-ANALYSIS.svg) | First editorial draft |
 | 13 | The Opening of Makkah | [Chapter 13](CHAPTER-13-OPENING-OF-MAKKAH.md) | [Answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-13-SOURCE-REGISTER.md) | [March timeline](visuals/CHAPTER-13-MARCH-TO-MAKKAH-TIMELINE.svg) · [Day of mercy](visuals/CHAPTER-13-DAY-OF-MERCY-PRINCIPLES.svg) | First editorial draft |
-| 14 | The Final Years and Farewell Pilgrimage | Planned | Planned | Planned | Planned | Outline only |
+| 14 | The Final Years and Farewell Pilgrimage | [Chapter 14](CHAPTER-14-FINAL-YEARS-AND-FAREWELL-PILGRIMAGE.md) | [Answer key](answer-keys/CHAPTER-14-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-14-SOURCE-REGISTER.md) | [Timeline](visuals/CHAPTER-14-FINAL-YEARS-TIMELINE.svg) · [Pilgrimage framework](visuals/CHAPTER-14-FAREWELL-PILGRIMAGE-LEARNING-FRAMEWORK.svg) | First Urdu editorial draft |nal Years and Farewell Pilgrimage | Planned | Planned | Planned | Planned | Outline only |
 
 ## Chapter 10 review status
 
