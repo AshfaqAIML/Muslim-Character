@@ -250,8 +250,8 @@ async function main() {
     e07.includes("Develop a service-oriented outlook") && e07.includes("Designed for: 16–30"),
   );
   check(
-    "E07 page explains no books attached yet",
-    e07.includes("No books are attached to this course yet"),
+    "E07 page links its planned core-textbook placeholder",
+    e07.includes('href="/library/e07-01"'),
   );
 
   const b03 = bodies.get("/courses/b03-tazkiyah") ?? "";

@@ -491,10 +491,11 @@ async function main() {
 
   // Summary
   const total = await prisma.contentBlock.count();
+  const manuscriptCodes = ["A02-01", "YE-01", "YE-03", "YE-04"];
   const draftedCount = await prisma.chapter.count({
-    where: { book: { code: { in: ["A02-01", "YE-01"] } }, status: "DRAFT" },
+    where: { book: { code: { in: manuscriptCodes } }, status: "DRAFT" },
   });
-  console.log(`\nLibrary: 2 books · ${draftedCount} drafted chapters · ${total} content blocks`);
+  console.log(`\nLibrary: ${manuscriptCodes.length} manuscripts · ${draftedCount} drafted chapters · ${total} content blocks`);
   if (failures === 0) {
     console.log("Phase 7 verification: all checks passed.");
   } else {

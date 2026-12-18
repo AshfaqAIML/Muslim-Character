@@ -21,3 +21,4 @@ Thumbs.db
 .DS_Store
 ~$*.docx
 __pycache__/
+pgtest/

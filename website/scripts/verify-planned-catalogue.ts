@@ -31,6 +31,7 @@ import { plannedBooks } from "../prisma/seed-data/planned-books";
 import { a02Book } from "../prisma/seed-data/a02-book";
 import { ye01Book } from "../prisma/seed-data/ye01-book";
 import { ye03Book } from "../prisma/seed-data/ye03-book";
+import { ye04Book } from "../prisma/seed-data/ye04-book";
 
 const prisma = new PrismaClient();
 
@@ -77,13 +78,13 @@ async function main() {
   const draftRows = books.filter((b) => b.status === "IN_PROGRESS");
   check(
     "exactly 91 PLANNED books",
-    plannedRows.length === plannedBooks.length && plannedRows.length === 92,
+    plannedRows.length === plannedBooks.length && plannedRows.length === 91,
     `planned=${plannedRows.length}`,
   );
   check(
-    "the three manuscripts remain IN_PROGRESS public drafts",
-    draftRows.length === 3 &&
-      ["A02-01", "YE-01", "YE-03"].every(
+    "the four manuscripts remain IN_PROGRESS public drafts",
+    draftRows.length === 4 &&
+      ["A02-01", "YE-01", "YE-03", "YE-04"].every(
         (code) => byCode.get(code)?.status === "IN_PROGRESS",
       ),
     draftRows.map((b) => b.code).join(", "),
@@ -94,7 +95,8 @@ async function main() {
     plannedBooks.reduce((sum, b) => sum + b.chapters.length, 0) +
     a02Book.chapters.length +
     ye01Book.chapters.length +
-    ye03Book.chapters.length;
+    ye03Book.chapters.length +
+    ye04Book.chapters.length;
   check(
     `chapter total matches seed data (${expectedChapters})`,
     chapterCount === expectedChapters,
