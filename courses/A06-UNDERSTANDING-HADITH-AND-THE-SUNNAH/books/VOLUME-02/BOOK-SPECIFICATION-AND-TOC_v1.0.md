@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: First-draft production started.** Chapter 07 has a first Urdu editorial manuscript, separate teacher answer key, chapter-specific source register and two original SVG diagrams. Chapters 08–14 remain outline-only. Volume II is not reviewed or publication-approved; exact printed editions, specialist Hadith review, Urdu proofreading and educational review remain pending.
 
 ## Book Identity
 
@@ -44,6 +44,15 @@ Differentiate Hadith from Sunnah and Athar; recognise basic Hadith terminology; 
 8. [Applying the Sunnah Responsibly.](chapter-outlines/CHAPTER-14-OUTLINE.md)
 
 Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 and must not be renumbered or retitled without a curriculum-owner decision.
+
+## Current production status
+
+- Chapter 07 — The Science of Hadith Narrators: first editorial draft, separate answer key, source register and two original visuals committed.
+- Chapters 08–14: outline-only.
+- Volume II draft progress: 1 / 8 chapters.
+- Next chapter: Chapter 08 — Sahih, Hasan and Da'if.
+
+See [Volume II chapter index](chapters/README.md) and [Volume II visual asset register](assets/README.md).
 
 ## Source and Reference Requirements
 
