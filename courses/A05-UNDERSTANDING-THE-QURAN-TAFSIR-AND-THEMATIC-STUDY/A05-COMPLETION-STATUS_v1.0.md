@@ -133,7 +133,7 @@ The Master Curriculum Catalogue specifies 13 chapters across three planned volum
 | Qur'anic online locators | CHAPTERS 01–09 LOCATORS RECORDED | Navigation aids only; no printed collation claimed |
 | Printed Mushaf collation | BLOCKED — EDITION NOT SELECTED | Exact edition, publisher, printing, title/imprint page and verse-page checks |
 | Kanz-ul-Iman translation collation | NOT STARTED | Exact edition and word-for-word checks if formal translation quotations are introduced |
-| Hadith source verification | CHAPTERS 02–06 ONLINE LOCATORS RECORDED; CHAPTERS 07–08 DO NOT CITE A SPECIFIC HADITH IN THEIR CURRENT DRAFTS | Printed edition, wording, numbering, chains and variants still require collation |
+| Hadith source verification | CHAPTERS 02–06 ONLINE LOCATORS RECORDED; CHAPTERS 07–09 DO NOT CITE A SPECIFIC HADITH IN THEIR CURRENT DRAFTS | Printed edition, wording, numbering, chains and variants still require collation |
 | Classical Tafsir edition control | ONLINE LOCATORS FOR CHAPTERS 02–09; PRINT CONTROL NOT STARTED | Exact title, author, editor, publisher, printing, volume and page records |
 | Specialist Tafsir review | NOT STARTED | Named qualified reviewer, scope, date, findings and correction log |
 | Hanafi / Sunni scholarly framing review | NOT STARTED | Qualified review of terminology and attribution |
@@ -173,4 +173,7 @@ A05 Chapter 06 provides a Tafsir-centred study of Qur'an 31:12–19. Its complem
 - [Volume I chapter index](./books/VOLUME-01/chapters/README.md)
 - [Volume I chapter outlines](./books/VOLUME-01/chapter-outlines/)
 - [Volume I visual assets](./books/VOLUME-01/assets/README.md)
+- [Volume II specification](./books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) · [chapter index](./books/VOLUME-02/chapters/README.md) · [visual assets](./books/VOLUME-02/assets/README.md)
+- [Volume III specification](./books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) · [chapter index](./books/VOLUME-03/chapters/README.md) · [visual assets](./books/VOLUME-03/assets/README.md)
+- [Chapter 09 source register](./books/VOLUME-03/reviews/CHAPTER-09-SOURCE-REGISTER_v1.0.md)
 - [Chapter 01 source register](./books/VOLUME-01/reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md)
