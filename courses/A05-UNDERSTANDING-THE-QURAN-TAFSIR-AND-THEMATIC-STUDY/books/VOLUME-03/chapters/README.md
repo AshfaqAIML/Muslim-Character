@@ -3,7 +3,7 @@
 **Volume:** III — Thematic Tafsir and contemporary application  
 **Course:** A05 — Understanding the Qur'an: Tafsir and Thematic Study  
 **Planned chapters:** 5 (course chapters 09–13)  
-**Current content stage:** 4 / 5 first-draft manuscripts and separate teacher answer keys
+**Current content stage:** 5 / 5 first-draft manuscripts and separate teacher answer keys
 
 | Chapter | Title | Manuscript | Separate teacher answer key | Status |
 |---:|---|---|---|---|
@@ -11,7 +11,7 @@
 | 10 | Justice, Mercy and Human Dignity | [Chapter 10 manuscript](./CHAPTER-10-JUSTICE-MERCY-AND-HUMAN-DIGNITY.md) | [Answer key](./answer-keys/CHAPTER-10-ANSWER-KEY.md) | First editorial draft; online locators recorded; printed collation and specialist review pending |
 | 11 | Knowledge, Reflection and Reason | [Chapter 11 manuscript](./CHAPTER-11-KNOWLEDGE-REFLECTION-AND-REASON.md) | [Answer key](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | First editorial draft; online locators recorded; printed collation and specialist review pending |
 | 12 | Accountability, Hope and the Hereafter | [Chapter 12 manuscript](./CHAPTER-12-ACCOUNTABILITY-HOPE-AND-THE-HEREAFTER.md) | [Answer key](./answer-keys/CHAPTER-12-ANSWER-KEY.md) | First editorial draft; online locators recorded; printed collation and specialist review pending |
-| 13 | Building a Qur'an-Centred Life | [Chapter 13 outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | Not started | Planned |
+| 13 | Building a Qur'an-Centred Life | [Chapter 13 manuscript](./CHAPTER-13-BUILDING-A-QURAN-CENTRED-LIFE.md) | [Answer key](./answer-keys/CHAPTER-13-ANSWER-KEY.md) | First editorial draft; online locators recorded; printed collation and specialist review pending |
 
 ## Chapter 09 supporting records
 
@@ -45,3 +45,11 @@
 Preserve the course chapter titles and numbering from the Master Curriculum Catalogue. Every chapter requires its own Urdu-first manuscript, separate teacher-facing answer key, chapter-level source register and non-depictive visuals where specified in its outline. A first draft is not source-verified, scholar-approved or publication-ready.
 
 Do not reproduce Qur'anic Arabic or a published Urdu translation until the exact selected Mushaf / translation edition and relevant pages have been checked and logged. Do not invent Hadith wording, grades, report numbers, publisher details or page references.
+
+## Chapter 13 supporting records
+
+- [Chapter 13 outline](../chapter-outlines/CHAPTER-13-OUTLINE.md)
+- [Chapter 13 source register](../reviews/CHAPTER-13-SOURCE-REGISTER_v1.0.md)
+- [Qur'an-centred programme planner](../assets/A05-V03-CH13-QURAN-CENTRED-PROGRAMME-PLANNER.svg)
+- [A05 course synthesis poster](../assets/A05-V03-CH13-COURSE-SYNTHESIS-POSTER.svg)
+
