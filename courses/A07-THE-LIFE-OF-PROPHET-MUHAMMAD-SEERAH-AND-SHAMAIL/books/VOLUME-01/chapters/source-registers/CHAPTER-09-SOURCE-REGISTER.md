@@ -36,6 +36,10 @@
 - Qur'an 8:30 and 9:40: selected Mushaf controls; online verse locators are not a substitute for edition collation.
 - Seerah overview: https://prophetemohammad.com/en/message-and-hijra/hijra/ — useful secondary synthesis with Ibn Hisham locators; not a primary source.
 
+- Encyclopaedia Iranica, “Calendars ii. In the Islamic Period”: https://www.iranicaonline.org/articles/calendars/calendars-ii-in-the-islamic-period/ — discusses the commonly reported adoption under Umar in AH 16–18 and documentary evidence that may indicate earlier use.
+- E. Garosi, “The ‘Year According to the Arabs’: The Rise of the ‘Hijra’-Era in the Context of the Administrative Structures in the Early Islamic Empire” (2023): https://doi.org/10.1080/09596410.2023.2282844 — modern study of the calendar's administrative and chronological development.
+- Al-Tabari, *The History*, “The Institution of the Islamic Calendar”: https://www.adviceforparadise.com/media/books/Tabari_Volume_06.pdf — translated historical reports on dating and Umar's consultation; inspect the chosen printed Arabic edition before final citation.
+
 ## Historical and scholarly cautions
 
 - Distinguish the six-person early meeting reported in some accounts from the First Pledge and Second Pledge. Some authors number the meetings differently; explain the convention used.
