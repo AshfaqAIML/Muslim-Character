@@ -1,11 +1,14 @@
 # A06 Volume II — Visual Asset Register
 
-**Status:** Two original teaching diagrams are registered for Chapter 07. Editorial, scholarly, accessibility and final print review remain pending.
+**Status:** Four original teaching diagrams are registered across Chapters 07–08, with two for each chapter. Editorial, scholarly, accessibility and final print review remain pending.
 
 | Asset | Chapter | Type | Purpose | Credit / rights |
 |---|---:|---|---|---|
 | [Narrator assessment dimensions](./A06-V02-CH07-NARRATOR-REVIEW-DIMENSIONS.svg) | 07 | Original SVG | Separates ʿadālah (uprightness) from ḍabṭ (precision) and warns against reducing narrator assessment to a numerical score. | Original project-created diagram; no external image or copied text. |
 | [Rijāl entry anatomy](./A06-V02-CH07-RIJAL-ENTRY-ANATOMY.svg) | 07 | Original SVG | Shows common fields in a biographical dictionary entry, from identity and chronology to critic statements and exact locators. | Original project-created generic template; not a quotation or biography of a real narrator. |
+
+| [Ṣaḥīḥ conditions checklist](./A06-V02-CH08-SAHIH-CONDITIONS-CHECKLIST.svg) | 08 | Original SVG | Lists the five common conditions of ṣaḥīḥ and warns that the graphic is not an automatic grading test. | Original project-created educational diagram; no external image or copied text. |
+| [Hadith grades map](./A06-V02-CH08-GRADE-SPECTRUM.svg) | 08 | Original SVG | Distinguishes ṣaḥīḥ and ḥasan subdivisions, the broad weak category and mawḍūʿ as fabricated attribution; warns that corroboration is not arithmetic. | Original project-created educational diagram; no external image or copied text. |
 
 ## Visual policy
 
