@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="830" viewBox="0 0 1200 830" role="img" aria-labelledby="title desc">
+<title id="title">Two dimensions in narrator assessment: adalah and dabt</title>
+<desc id="desc">An educational diagram showing moral uprightness and honesty (adalah) and precision in retention and transmission (dabt) as distinct but related dimensions. It is explicitly not a numerical rating ladder or an automated grading formula.</desc>
+<rect width="1200" height="830" fill="#fbfaf7"/>
+<text x="600" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#1c2b39">TWO DIMENSIONS OF NARRATOR ASSESSMENT</text>
+<text x="600" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#596a78">Separate questions · Evidence and context required</text>
+<rect x="90" y="155" width="480" height="420" rx="24" fill="#edf3e9" stroke="#698858" stroke-width="3"/>
+<rect x="630" y="155" width="480" height="420" rx="24" fill="#eaf1f8" stroke="#577c9b" stroke-width="3"/>
+<text x="330" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#415f32">ʿADĀLAH</text>
+<text x="330" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#415f32">عدالت</text>
+<text x="330" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#263b20">Ethical uprightness</text>
+<text x="330" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#40513a">and honesty in transmission</text>
+<rect x="145" y="390" width="370" height="120" rx="16" fill="#ffffff" stroke="#afc19f" stroke-width="2"/>
+<text x="330" y="433" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#2c4025">Was the narrator trustworthy</text>
+<text x="330" y="465" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#2c4025">in conveying what was reported?</text>
+<text x="870" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#294f6d">ḌABṬ</text>
+<text x="870" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#294f6d">ضبط</text>
+<text x="870" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#243e52">Precision and retention</text>
+<text x="870" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#40596c">in preserving and transmitting</text>
+<rect x="685" y="390" width="370" height="120" rx="16" fill="#ffffff" stroke="#a5bbcd" stroke-width="2"/>
+<text x="870" y="433" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#2b465a">Could the narrator preserve and</text>
+<text x="870" y="465" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#2b465a">transmit the report accurately?</text>
+<path d="M570 360 H625" stroke="#788b99" stroke-width="4" fill="none"/>
+<path d="M615 350 L625 360 L615 370" stroke="#788b99" stroke-width="4" fill="none"/>
+<rect x="140" y="630" width="920" height="130" rx="22" fill="#fff3df" stroke="#b88e4b" stroke-width="2"/>
+<text x="600" y="678" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#6a4c20">BOTH DIMENSIONS REQUIRE EVIDENCE AND CONTEXT</text>
+<text x="600" y="716" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#6a4c20">Teachers · students · dates · reports · written sources · critic's wording</text>
+<text x="600" y="742" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#6a4c20">This diagram is not a numerical score or an automatic narrator-grading rule.</text>
+</svg>
