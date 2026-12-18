@@ -1,11 +1,14 @@
 # A05 Volume III — Visual Asset Register
 
-**Status:** Two original teaching diagrams are registered for Chapter 09. Editorial, scholarly and accessibility review remain pending.
+**Status:** Four original teaching diagrams are registered for Chapters 09–10 (two per chapter). Editorial, scholarly and accessibility review remain pending.
 
 | Asset | Chapter | Type | Purpose | Credit / rights |
 |---|---:|---|---|---|
 | [Prophetic study pattern](./A05-V03-CH09-PROPHETIC-STUDY-PATTERN.svg) | 09 | Original SVG | Four-part study grid: message, varied responses, trial / outcome and lesson; explicitly not a universal sequence or deterministic formula. | Original project-created SVG; no Prophets or historical scenes depicted. |
 | [Prophets named in the Qur'an — study map](./A05-V03-CH09-PROPHETS-NAMED-IN-QURAN-MAP.svg) | 09 | Original SVG | Groups selected Qur'anic names for learning; not chronological, geographic or genealogical. Notes Dhul-Kifl's interpretive identification discussion. | Original project-created SVG; names only, no portraits or copied external imagery. |
+
+| [Justice texts reference card](./A05-V03-CH10-JUSTICE-TEXTS-REFERENCE-CARD.svg) | 10 | Original SVG | Six-part Urdu teaching card: justice against self-interest, justice despite hostility, human dignity, no mockery, protection of life/property, and justice with ihsan. | Original project-created SVG; no depictions of people or unseen beings. |
+| [Justice and mercy teaching diagram](./A05-V03-CH10-JUSTICE-MERCY-BALANCE-DIAGRAM.svg) | 10 | Original SVG | A classroom flow: identify facts and rights, establish justice and avoid excess, then consider restoration/accountability and mercy/reform where appropriate. | Original project-created SVG; conceptual diagram only, not a legal ruling. |
 
 ## Visual policy
 
