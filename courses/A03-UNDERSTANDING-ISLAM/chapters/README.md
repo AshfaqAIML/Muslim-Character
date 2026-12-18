@@ -4,13 +4,13 @@
 **Book:** *Living Islam: The Foundations, Structure and Practice of the Muslim Faith*  
 **Urdu working title:** اسلام کی سمجھ: شریعت، فقہ، ایمان اور احسان  
 **Academic level:** Foundation II–Intermediate · Ages 11–19  
-**Status:** 2 / 12 first editorial drafts
+**Status:** 3 / 12 first editorial drafts
 
 | Chapter | Urdu title | Manuscript | Separate answer key | Status |
 |---:|---|---|---|---|
 | 01 | مسلمان ہونے کا مطلب کیا ہے؟ | [Chapter 1](./CHAPTER-01-WHAT-DOES-IT-MEAN-TO-BE-A-MUSLIM.md) | [Key](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial draft |
 | 02 | اسلام کا مفہوم اور بنیادی ڈھانچہ | [Chapter 2](./CHAPTER-02-THE-MEANING-OF-ISLAM.md) | [Key](./answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial draft |
-| 03 | ایمان: عقیدہ اور باطنی یقین | Planned | Planned | Not started |
+| 03 | ایمان: عقیدہ اور باطنی یقین | [Chapter 3](./CHAPTER-03-THE-MEANING-OF-IMAN.md) | [Key](./answer-keys/CHAPTER-03-ANSWER-KEY.md) | First editorial draft |
 | 04 | احسان: عبادت، اخلاص اور اللہ کی نگرانی کا شعور | Planned | Planned | Not started |
 | 05 | اسلام کے پانچ ارکان | Planned | Planned | Not started |
 | 06 | شریعت: انسانی زندگی کے لیے الٰہی رہنمائی | Planned | Planned | Not started |
