@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1120" viewBox="0 0 1200 1120" role="img" aria-labelledby="title desc">
+  <title id="title">آخرت کے بنیادی الفاظ — بصری لغت</title>
+  <desc id="desc">اردو تعلیمی بصری لغت میں آٹھ اصطلاحات کی مختصر وضاحت: آخرت، قیامت، بعث، حشر، حساب، میزان، اعمال نامہ اور برزخ۔ یہ تدریسی تعریفیں ہیں، غیب کی کیفیتوں کی تصویری نمائندگی نہیں۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#e8eef5"/></linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#16354b"/><stop offset="1" stop-color="#315b65"/></linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#17324d" flood-opacity=".12"/></filter>
+  </defs>
+  <rect width="1200" height="1120" rx="30" fill="url(#bg)"/>
+  <rect x="30" y="28" width="1140" height="145" rx="24" fill="url(#head)"/>
+  <text x="600" y="90" fill="#ffffff" font-size="43" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl">آخرت کے بنیادی الفاظ</text>
+  <text x="600" y="137" fill="#dce9ed" font-size="22" font-family="Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl">باب دوازدہم — جواب دہی، امید اور آخرت</text>
+  <g filter="url(#shadow)">
+    <rect x="55" y="210" width="520" height="180" rx="20" fill="#ffffff"/>
+    <rect x="625" y="210" width="520" height="180" rx="20" fill="#ffffff"/>
+    <rect x="55" y="420" width="520" height="180" rx="20" fill="#ffffff"/>
+    <rect x="625" y="420" width="520" height="180" rx="20" fill="#ffffff"/>
+    <rect x="55" y="630" width="520" height="180" rx="20" fill="#ffffff"/>
+    <rect x="625" y="630" width="520" height="180" rx="20" fill="#ffffff"/>
+    <rect x="55" y="840" width="520" height="180" rx="20" fill="#ffffff"/>
+    <rect x="625" y="840" width="520" height="180" rx="20" fill="#ffffff"/>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl">
+    <text x="315" y="265" font-size="34" fill="#17324d">آخرت</text>
+    <text x="315" y="318" font-size="21" fill="#475569">دنیا کے بعد کی زندگی اور اللہ کی طرف واپسی</text>
+    <text x="885" y="265" font-size="34" fill="#17324d">قیامت</text>
+    <text x="885" y="318" font-size="21" fill="#475569">دوبارہ اٹھائے جانے اور فیصلے کا دن</text>
+
+    <text x="315" y="475" font-size="34" fill="#17324d">بعث</text>
+    <text x="315" y="528" font-size="21" fill="#475569">موت کے بعد دوبارہ اٹھایا جانا</text>
+    <text x="885" y="475" font-size="34" fill="#17324d">حشر</text>
+    <text x="885" y="528" font-size="21" fill="#475569">قیامت کے دن مخلوق کا جمع ہونا</text>
+
+    <text x="315" y="685" font-size="34" fill="#17324d">حساب</text>
+    <text x="315" y="738" font-size="21" fill="#475569">اعمال اور ذمہ داریوں کا جائزہ و فیصلہ</text>
+    <text x="885" y="685" font-size="34" fill="#17324d">میزان</text>
+    <text x="885" y="738" font-size="21" fill="#475569">اعمال کے وزن سے متعلق قرآنی بیان</text>
+
+    <text x="315" y="895" font-size="34" fill="#17324d">اعمال نامہ</text>
+    <text x="315" y="948" font-size="21" fill="#475569">انسان کے اعمال کا ریکارڈ</text>
+    <text x="885" y="895" font-size="34" fill="#17324d">برزخ</text>
+    <text x="885" y="948" font-size="21" fill="#475569">موت اور قیامت کے درمیان کی حالت</text>
+  </g>
+  <rect x="70" y="1040" width="1060" height="52" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+  <text x="600" y="1074" fill="#9a3412" font-size="18" font-family="Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl">تعلیمی تعریفیں — غیب کی کیفیتوں کی کوئی تصویری نمائندگی مراد نہیں</text>
+</svg>
