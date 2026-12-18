@@ -8,6 +8,8 @@ This is the main learner-facing and editor-facing course directory. Use the perm
 
 The programme contains five schools and 36 permanent parent courses. The core plan contains 50 textbook volumes. Five age-based pathways add 59 pathway-specific book titles; 15 supplementary resources are tracked separately.
 
+**Architecture workspaces (18 December 2026):** every parent course now has an architecture workspace containing its course architecture, volume specifications and chapter outlines — planning documents only, with no manuscripts. See the [master architecture index](../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md) and the [architecture tracker](../progress-status/09-progress-tracking/ARCHITECTURE-TRACKER.md). A course listed below as "architecture workspace ready, no manuscript" has these planning documents but no drafted teaching content.
+
 ## Courses and current manuscript status
 
 | ID | Course | Planned volumes | Current content status | Course workspace / next step |
