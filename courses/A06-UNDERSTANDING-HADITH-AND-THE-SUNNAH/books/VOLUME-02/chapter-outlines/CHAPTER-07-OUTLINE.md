@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 7
 - **Target Learner:** 14–25; adult edition
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** First editorial draft committed — online locators reviewed; print collation and specialist review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: First editorial draft committed.** A first Urdu manuscript, separate teacher answer key, chapter source register and two original SVG diagrams are present. Online source locators have been reviewed; selected printed-edition collation, specialist Hadith review, Urdu/Arabic proofreading and educational review remain pending. No qualified scholarly approval is implied.
 
 ## Chapter Purpose
 
@@ -74,7 +74,7 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 ## Visual Resources
 
-- Narrator grade ladder
+- Narrator assessment dimensions diagram (ʿadālah and ḍabṭ; not a numerical grade ladder)
 - Dictionary entry anatomy card
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
