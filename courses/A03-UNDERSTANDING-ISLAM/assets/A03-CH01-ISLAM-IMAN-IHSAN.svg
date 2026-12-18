@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">اسلام، ایمان اور احسان</title>
+  <desc id="desc">حدیثِ جبریل میں بیان کردہ تین مربوط جہتیں: اسلام کے بنیادی اعمال، ایمان کے بنیادی عقائد، اور احسان کے ذریعے عبادت میں اخلاص و شعور۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7fafc"/>
+      <stop offset="1" stop-color="#e9f0f5"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#20364a" flood-opacity=".13"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="820" rx="34" fill="url(#bg)"/>
+  <text x="600" y="84" text-anchor="middle" font-size="52" font-weight="700" fill="#18364e" direction="rtl" unicode-bidi="plaintext">اسلام، ایمان اور احسان</text>
+  <text x="600" y="133" text-anchor="middle" font-size="24" fill="#536b7d" direction="rtl" unicode-bidi="plaintext">حدیثِ جبریل میں دین کی تین مربوط جہتوں کا تعارف</text>
+
+  <g filter="url(#shadow)">
+    <rect x="65" y="210" width="325" height="420" rx="28" fill="#ffffff"/>
+    <rect x="438" y="210" width="325" height="420" rx="28" fill="#ffffff"/>
+    <rect x="810" y="210" width="325" height="420" rx="28" fill="#ffffff"/>
+  </g>
+
+  <!-- Islam: connected pillars -->
+  <g transform="translate(228 334)">
+    <path d="M-95 75 H95 M-82 55 V-8 M-28 55 V-8 M28 55 V-8 M82 55 V-8" stroke="#2e7198" stroke-width="14" stroke-linecap="round"/>
+    <path d="M-98 -12 H98 L0 -80 Z" fill="#e4f1fa" stroke="#2e7198" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M-105 83 H105" stroke="#2e7198" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <text x="228" y="474" text-anchor="middle" font-size="42" font-weight="700" fill="#285f80" direction="rtl" unicode-bidi="plaintext">اسلام</text>
+  <text x="228" y="520" text-anchor="middle" font-size="23" fill="#40596b" direction="rtl" unicode-bidi="plaintext">شہادت اور بنیادی ارکان</text>
+  <text x="228" y="560" text-anchor="middle" font-size="21" fill="#607587" direction="rtl" unicode-bidi="plaintext">دینی اعمال اور ذمہ داریاں</text>
+
+  <!-- Iman: heart / light abstract -->
+  <g transform="translate(600 334)">
+    <path d="M0 86 C-20 66 -106 2 -106 -45 C-106 -110 -20 -119 0 -62 C20 -119 106 -110 106 -45 C106 2 20 66 0 86 Z" fill="#f9ebd6" stroke="#aa7434" stroke-width="7"/>
+    <circle cx="0" cy="-23" r="33" fill="#ffffff" stroke="#aa7434" stroke-width="6"/>
+    <path d="M0 -5 V-40 M-17 -23 H17" stroke="#aa7434" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <text x="600" y="474" text-anchor="middle" font-size="42" font-weight="700" fill="#825d2b" direction="rtl" unicode-bidi="plaintext">ایمان</text>
+  <text x="600" y="520" text-anchor="middle" font-size="23" fill="#40596b" direction="rtl" unicode-bidi="plaintext">بنیادی عقائد اور تصدیق</text>
+  <text x="600" y="560" text-anchor="middle" font-size="21" fill="#607587" direction="rtl" unicode-bidi="plaintext">وحی سے معلوم حقیقتوں پر یقین</text>
+
+  <!-- Ihsan: focus rings / star -->
+  <g transform="translate(972 334)">
+    <circle cx="0" cy="0" r="90" fill="#e5f2e9" stroke="#4c8860" stroke-width="7"/>
+    <circle cx="0" cy="0" r="61" fill="none" stroke="#4c8860" stroke-width="6" stroke-dasharray="9 9"/>
+    <path d="M0 -42 L13 -12 L45 -10 L20 10 L28 42 L0 25 L-28 42 L-20 10 L-45 -10 L-13 -12 Z" fill="#ffffff" stroke="#4c8860" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+  <text x="972" y="474" text-anchor="middle" font-size="42" font-weight="700" fill="#3d744f" direction="rtl" unicode-bidi="plaintext">احسان</text>
+  <text x="972" y="520" text-anchor="middle" font-size="23" fill="#40596b" direction="rtl" unicode-bidi="plaintext">اخلاص اور حضورِ قلب</text>
+  <text x="972" y="560" text-anchor="middle" font-size="21" fill="#607587" direction="rtl" unicode-bidi="plaintext">اللہ تعالیٰ کے دیکھنے کا شعور</text>
+
+  <path d="M390 420 H438 M763 420 H810" stroke="#8ba1b2" stroke-width="8" stroke-linecap="round"/>
+  <path d="M420 405 L438 420 L420 435 M792 405 L810 420 L792 435" fill="none" stroke="#8ba1b2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="90" y="690" width="1020" height="75" rx="22" fill="#18364e"/>
+  <text x="600" y="737" text-anchor="middle" font-size="30" font-weight="700" fill="#ffffff" direction="rtl" unicode-bidi="plaintext">ایک دین — عقیدہ، عبادت، اخلاص اور ذمہ داری</text>
+</svg>
