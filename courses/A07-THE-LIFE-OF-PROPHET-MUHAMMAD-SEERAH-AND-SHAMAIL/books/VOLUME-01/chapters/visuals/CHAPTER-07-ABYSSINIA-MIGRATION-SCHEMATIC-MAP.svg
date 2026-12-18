@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">حبشہ کی طرف ہجرت — خطے کا سادہ خاکہ</title><desc id="desc">مکہ، بحیرہ احمر اور قدیم اکسوم/حبشہ کے خطے کی غیر پیمائشی تعلیمی اسکیم۔ یہ مخصوص سفر کا درست بحری راستہ یا جدید سرحدی نقشہ نہیں۔</desc>
+<rect width="1200" height="760" fill="#f8fafc"/>
+<text x="600" y="58" text-anchor="middle" font-family="Noto Naskh Arabic,serif" font-size="34" fill="#203247">حبشہ کی طرف ہجرت</text>
+<text x="600" y="96" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#5b6875">قدیم جغرافیائی خطے کا غیر پیمائشی خاکہ — درست بحری راستہ نہیں</text>
+<path d="M0 140 H1200 V760 H0Z" fill="#dceef4"/>
+<path d="M0 140 H515 L540 210 L520 280 L550 350 L525 430 L555 520 L530 610 L555 760 H0Z" fill="#eadfc9" stroke="#b9a98d" stroke-width="3"/>
+<path d="M760 140 L830 190 L850 260 L820 330 L850 400 L815 470 L850 540 L825 610 L870 680 L850 760 H1200 V140Z" fill="#eadfc9" stroke="#b9a98d" stroke-width="3"/>
+<path d="M565 160 C650 250 620 330 700 410 C755 480 680 570 760 660" fill="none" stroke="#6ca9c0" stroke-width="5" stroke-dasharray="12 10"/>
+<g font-family="Noto Naskh Arabic,serif" text-anchor="middle">
+<text x="300" y="225" font-size="28" fill="#493c2c">جزیرۂ عرب</text>
+<text x="930" y="225" font-size="28" fill="#493c2c">افریقہ کا شمال مشرقی خطہ</text>
+<text x="650" y="350" font-size="26" fill="#27627b">بحیرۂ احمر</text>
+<circle cx="420" cy="320" r="10" fill="#8b4c39"/><text x="420" y="290" font-size="24" fill="#493c2c">مکہ</text>
+<circle cx="900" cy="505" r="10" fill="#58734b"/><text x="900" y="470" font-size="24" fill="#493c2c">قدیم اکسوم / حبشہ</text>
+<path d="M440 330 Q600 300 770 430" fill="none" stroke="#8a6b9a" stroke-width="4" stroke-dasharray="10 9"/>
+<text x="610" y="285" font-size="18" fill="#5c4a68">سمندر پار ہجرت کا عمومی تصور</text>
+</g>
+<rect x="120" y="635" width="960" height="75" rx="14" fill="#fff" stroke="#9aa8b4" stroke-width="2"/>
+<text x="600" y="665" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#43515e">نوٹ: قدیم حبشہ کی حدود جدید قومی سرحدوں سے مطابقت نہیں رکھتیں۔</text>
+<text x="600" y="690" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#667582">مقامات اور خطے صرف تعلیمی تعارف کے لیے ہیں؛ پیمانہ، بندرگاہیں اور اصل راستہ متعین نہیں۔</text>
+</svg>
