@@ -2,7 +2,7 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A07
 
-This is the A07 course architecture and manuscript workspace. Chapters 01–03 now have first editorial drafts, separate answer keys, initial source registers and two original SVG visuals each. These are working drafts, not scholar-approved or publication-ready material.
+This is the A07 course architecture and manuscript workspace. Chapters 01–04 now have first editorial drafts, separate answer keys, initial source registers and two original SVG visuals each. These are working drafts, not scholar-approved or publication-ready material.
 
 ## Documents
 
@@ -11,7 +11,7 @@ This is the A07 course architecture and manuscript workspace. Chapters 01–03 n
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
 
-- [Volume I — Before Revelation to Hijrah](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) · [Chapter index and Chapter 01 package](books/VOLUME-01/chapters/README.md) (Chapters 01–03 first drafts; 6 remaining outlines)
+- [Volume I — Before Revelation to Hijrah](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) · [Chapter index and Chapter 01 package](books/VOLUME-01/chapters/README.md) (Chapters 01–04 first drafts; 5 remaining outlines)
 - [Volume II — Madinah, Leadership and the Prophetic Mission](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (5 chapter outlines)
 - [Volume III — Shama'il, Character and Prophetic Guidance](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (2 chapter outlines)
 
@@ -20,12 +20,12 @@ This is the A07 course architecture and manuscript workspace. Chapters 01–03 n
 - Core textbook: *Muhammad ﷺ: The Messenger, His Life, His Character and His Mission*
 - Planned volumes: 3 · Planned chapters: 16
 - Target age: 10–25 · Prerequisites: Basic Islamic foundations
-- Status: **In progress — Chapters 01–03 first editorial drafts; review gates open**
+- Status: **In progress — Chapters 01–04 first editorial drafts; review gates open**
 
 ## How to proceed
 
 1. Read `course_outline_document.md` first; it consolidates all sixteen outlines and course-level instructions.
-2. D-03 (volume allocation) and D-04 (Parts grouping) remain open; Chapters 01–02's provisional placement does not approve either proposal. Preserve D-05/CAT-02 until formally reconciled.
+2. D-03 (volume allocation) and D-04 (Parts grouping) remain open; Chapters 01–04's provisional placement does not approve either proposal. Preserve D-05/CAT-02 until formally reconciled.
 3. For each chapter, create its source register before drafting, then follow the canonical outline, Urdu-first language policy, separate answer-key requirement and non-depictive visual requirements.
 4. Submit for qualified Seerah/Hadith, educational, safeguarding and editorial review — no self-approval.
 
