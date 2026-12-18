@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+<title id="title">سورۃ العصر کے چار باہم مربوط ستون</title>
+<desc id="desc">چار ستون ایمان، عمل صالح، حق کی باہمی تلقین اور صبر کی باہمی تلقین کو بنیاد، ذاتی عمل اور اجتماعی ذمہ داری کے ساتھ دکھاتے ہیں۔ یہ تعلیمی خلاصہ ہے، قرآن کے متن کا بدل نہیں۔</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f5ec"/><stop offset="1" stop-color="#e8efe9"/></linearGradient>
+  <linearGradient id="pillar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34685b"/><stop offset="1" stop-color="#244a43"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#173b34" flood-opacity=".16"/></filter>
+</defs>
+<rect width="1400" height="900" rx="28" fill="url(#bg)"/>
+<text x="700" y="86" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="42" font-weight="700" fill="#183d35" direction="rtl">سورۃ العصر: کامیابی کے چار ستون</text>
+<text x="700" y="132" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="22" fill="#53675f" direction="rtl">تین آیات کا تعلیمی خلاصہ — مکمل تفسیر یا ترجمہ نہیں</text>
+<rect x="120" y="192" width="1160" height="102" rx="20" fill="#203f38" filter="url(#shadow)"/>
+<text x="700" y="232" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="26" fill="#f6f4eb" direction="rtl">مرکزی سوال: گزرنے والے وقت میں انسان خسارے سے کیسے نکلے؟</text>
+<text x="700" y="270" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="20" fill="#d3e4d9" direction="rtl">ایمان اور عمل کے ساتھ حق اور صبر میں باہمی تعاون</text>
+<g filter="url(#shadow)">
+  <rect x="105" y="370" width="265" height="300" rx="22" fill="url(#pillar)"/>
+  <rect x="397" y="370" width="265" height="300" rx="22" fill="url(#pillar)"/>
+  <rect x="689" y="370" width="265" height="300" rx="22" fill="url(#pillar)"/>
+  <rect x="981" y="370" width="314" height="300" rx="22" fill="url(#pillar)"/>
+</g>
+<g font-family="Noto Sans Arabic, Arial, sans-serif" text-anchor="middle" direction="rtl">
+  <text x="237" y="438" font-size="34" font-weight="700" fill="#fff">ایمان</text>
+  <text x="237" y="486" font-size="20" fill="#e3eee7">یقین اور مقصد</text>
+  <text x="237" y="528" font-size="19" fill="#e3eee7">اللہ تعالیٰ کے سامنے</text>
+  <text x="237" y="558" font-size="19" fill="#e3eee7">جواب دہی کا شعور</text>
+  <text x="529" y="438" font-size="34" font-weight="700" fill="#fff">عملِ صالح</text>
+  <text x="529" y="486" font-size="20" fill="#e3eee7">یقین کا عملی اظہار</text>
+  <text x="529" y="528" font-size="19" fill="#e3eee7">عبادت، اخلاق اور</text>
+  <text x="529" y="558" font-size="19" fill="#e3eee7">حقوق کی ادائیگی</text>
+  <text x="821" y="438" font-size="30" font-weight="700" fill="#fff">تواصی بالحق</text>
+  <text x="821" y="486" font-size="20" fill="#e3eee7">حق کی باہمی تلقین</text>
+  <text x="821" y="528" font-size="19" fill="#e3eee7">سچائی، خیر خواہی</text>
+  <text x="821" y="558" font-size="19" fill="#e3eee7">اور اصلاح قبول کرنا</text>
+  <text x="1138" y="438" font-size="30" font-weight="700" fill="#fff">تواصی بالصبر</text>
+  <text x="1138" y="486" font-size="20" fill="#e3eee7">ثابت قدمی کی باہمی نصیحت</text>
+  <text x="1138" y="528" font-size="19" fill="#e3eee7">مشکل میں درست راستہ</text>
+  <text x="1138" y="558" font-size="19" fill="#e3eee7">اور جائز اسباب</text>
+</g>
+<rect x="105" y="694" width="1190" height="92" rx="18" fill="#d9e5dc" stroke="#aac0b1" stroke-width="2"/>
+<text x="700" y="735" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="25" font-weight="700" fill="#203f38" direction="rtl">چاروں عناصر ایک دوسرے کی تکمیل کرتے ہیں</text>
+<text x="700" y="769" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="19" fill="#405e52" direction="rtl">ذاتی اصلاح + اجتماعی ذمہ داری + استقامت</text>
+<text x="700" y="845" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="16" fill="#61736a" direction="rtl">اصل رہنمائی کے لیے قرآن کریم کی آیات 103:1–3 اور مستند تفاسیر کی طرف رجوع کریں۔</text>
+</svg>
