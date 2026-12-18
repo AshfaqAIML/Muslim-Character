@@ -10,7 +10,7 @@
 **Primary discipline:** Tafsir and Tadabbur  
 **Primary language:** Urdu; Arabic for revealed texts; English supplementary  
 **Last updated:** 18 December 2026  
-**Overall status:** IN PROGRESS — FIRST EDITORIAL DRAFTS OF VOLUME I, CHAPTERS 01–04, VOLUME II, CHAPTERS 05–08 AND VOLUME III, CHAPTER 09 CREATED
+**Overall status:** IN PROGRESS — FIRST EDITORIAL DRAFTS OF VOLUME I, CHAPTERS 01–04, VOLUME II, CHAPTERS 05–08 AND VOLUME III, CHAPTERS 09–10 CREATED
 
 ## Course structure
 
@@ -20,8 +20,8 @@ The Master Curriculum Catalogue specifies 13 chapters across three planned volum
 |---|---|---:|---:|---:|---|
 | I | Foundational Surahs and Qur'anic worldview | 4 | 4 / 4 | 4 / 4 | Chapters 01–04 first editorial drafts; review gates remain open |
 | II | Prophets, communities, ethics and society | 4 | 4 / 4 | 4 / 4 | Chapters 05–08 first editorial drafts; review gates remain open |
-| III | Thematic Tafsir and contemporary application | 5 | 1 / 5 | 1 / 5 | Chapter 09 first editorial draft; Chapters 10–13 outline-only |
-| **Total** | | **13** | **9 / 13** | **9 / 13** | **In progress** |
+| III | Thematic Tafsir and contemporary application | 5 | 2 / 5 | 2 / 5 | Chapters 09–10 first editorial drafts; Chapters 11–13 outline-only |
+| **Total** | | **13** | **10 / 13** | **10 / 13** | **In progress** |
 
 ## Chapter 01 deliverables
 
@@ -126,20 +126,31 @@ The Master Curriculum Catalogue specifies 13 chapters across three planned volum
 | Prophetic study pattern | CREATED — ORIGINAL SVG | [Study pattern diagram](./books/VOLUME-03/assets/A05-V03-CH09-PROPHETIC-STUDY-PATTERN.svg) |
 | Prophets named in Qur'an study map | CREATED — ORIGINAL SVG | [Name study map](./books/VOLUME-03/assets/A05-V03-CH09-PROPHETS-NAMED-IN-QURAN-MAP.svg) |
 
+## Chapter 10 deliverables
+
+| Deliverable | Status | Evidence |
+|---|---|---|
+| Existing chapter outline | PRESENT / UPDATED TO DRAFT STATUS | [Chapter 10 outline](./books/VOLUME-03/chapter-outlines/CHAPTER-10-OUTLINE.md) |
+| Urdu-first manuscript | FIRST EDITORIAL DRAFT | [Justice, Mercy and Human Dignity](./books/VOLUME-03/chapters/CHAPTER-10-JUSTICE-MERCY-AND-HUMAN-DIGNITY.md) |
+| Separate teacher answer key | FIRST DRAFT | [Chapter 10 answer key](./books/VOLUME-03/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md) |
+| Chapter-specific source register | CREATED — ONLINE LOCATORS ONLY; PRINTED COLLATION PENDING | [Chapter 10 source register](./books/VOLUME-03/reviews/CHAPTER-10-SOURCE-REGISTER_v1.0.md) |
+| Justice texts reference card | CREATED — ORIGINAL SVG | [Justice reference card](./books/VOLUME-03/assets/A05-V03-CH10-JUSTICE-TEXTS-REFERENCE-CARD.svg) |
+| Justice and mercy teaching diagram | CREATED — ORIGINAL SVG | [Justice-mercy diagram](./books/VOLUME-03/assets/A05-V03-CH10-JUSTICE-MERCY-BALANCE-DIAGRAM.svg) |
+
 ## Review and source status
 
 | Gate | Status | Remaining evidence |
 |---|---|---|
-| Qur'anic online locators | CHAPTERS 01–09 LOCATORS RECORDED | Navigation aids only; no printed collation claimed |
+| Qur'anic online locators | CHAPTERS 01–10 LOCATORS RECORDED | Navigation aids only; no printed collation claimed |
 | Printed Mushaf collation | BLOCKED — EDITION NOT SELECTED | Exact edition, publisher, printing, title/imprint page and verse-page checks |
 | Kanz-ul-Iman translation collation | NOT STARTED | Exact edition and word-for-word checks if formal translation quotations are introduced |
-| Hadith source verification | CHAPTERS 02–06 ONLINE LOCATORS RECORDED; CHAPTERS 07–09 DO NOT CITE A SPECIFIC HADITH IN THEIR CURRENT DRAFTS | Printed edition, wording, numbering, chains and variants still require collation |
-| Classical Tafsir edition control | ONLINE LOCATORS FOR CHAPTERS 02–09; PRINT CONTROL NOT STARTED | Exact title, author, editor, publisher, printing, volume and page records |
+| Hadith source verification | CHAPTERS 02–06 ONLINE LOCATORS RECORDED; CHAPTERS 07–10 DO NOT CITE A SPECIFIC HADITH IN THEIR CURRENT DRAFTS | Printed edition, wording, numbering, chains and variants still require collation |
+| Classical Tafsir edition control | ONLINE LOCATORS FOR CHAPTERS 02–10; PRINT CONTROL NOT STARTED | Exact title, author, editor, publisher, printing, volume and page records |
 | Specialist Tafsir review | NOT STARTED | Named qualified reviewer, scope, date, findings and correction log |
 | Hanafi / Sunni scholarly framing review | NOT STARTED | Qualified review of terminology and attribution |
 | Urdu proofreading | NOT STARTED | Full language edit |
 | Educational review | NOT STARTED | Intermediate–advanced learner review and assignment pilot |
-| Visual review | 18 ORIGINAL SVGs CREATED; ACCESSIBILITY / SCHOLARLY REVIEW PENDING | Alt text, Urdu rendering and content review |
+| Visual review | 20 ORIGINAL SVGs CREATED; ACCESSIBILITY / SCHOLARLY REVIEW PENDING | Alt text, Urdu rendering and content review |
 | Digital reader integration | NOT STARTED | A05-specific seed, reader routes and QA have not been developed |
 | Publication approval | NOT APPROVED | All nine project publication gates must be satisfied |
 
