@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="t d">
+<title id="t">فقہ کا ابتدائی نقشہ</title><desc id="d">فقہ کے دو تعلیمی دائرے عبادات اور معاملات، اور عبادات کے بنیادی موضوعات</desc>
+<rect width="1200" height="760" rx="28" fill="#f6f3ec"/>
+<text x="600" y="72" text-anchor="middle" font-size="38" font-family="sans-serif" fill="#25334a" font-weight="700">فقہ کا ابتدائی نقشہ</text>
+<rect x="420" y="110" width="360" height="90" rx="20" fill="#243b53"/><text x="600" y="166" text-anchor="middle" font-size="32" font-family="sans-serif" fill="#fff">فقہ</text>
+<path d="M600 200 V250 M300 250 H900 M300 250 V300 M900 250 V300" stroke="#64748b" stroke-width="5" fill="none"/>
+<rect x="90" y="300" width="420" height="100" rx="18" fill="#1f6b5c"/><text x="300" y="362" text-anchor="middle" font-size="32" font-family="sans-serif" fill="#fff">عبادات</text>
+<rect x="690" y="300" width="420" height="100" rx="18" fill="#9a5b24"/><text x="900" y="362" text-anchor="middle" font-size="32" font-family="sans-serif" fill="#fff">معاملات</text>
+<path d="M300 400 V450 M140 450 H460 M140 450 V490 M300 450 V490 M460 450 V490" stroke="#64748b" stroke-width="4" fill="none"/>
+<g font-family="sans-serif" font-size="27" fill="#174b42" text-anchor="middle">
+<rect x="45" y="500" width="190" height="92" rx="16" fill="#dcebe5" stroke="#1f6b5c" stroke-width="2"/><text x="140" y="557">طہارت</text>
+<rect x="270" y="500" width="190" height="92" rx="16" fill="#dcebe5" stroke="#1f6b5c" stroke-width="2"/><text x="365" y="557">نماز</text>
+<rect x="495" y="500" width="190" height="92" rx="16" fill="#dcebe5" stroke="#1f6b5c" stroke-width="2"/><text x="590" y="557">روزہ</text>
+<rect x="720" y="500" width="190" height="92" rx="16" fill="#dcebe5" stroke="#1f6b5c" stroke-width="2"/><text x="815" y="557">زکوٰۃ</text>
+<rect x="945" y="500" width="190" height="92" rx="16" fill="#dcebe5" stroke="#1f6b5c" stroke-width="2"/><text x="1040" y="557">حج</text></g>
+<text x="900" y="470" text-anchor="middle" font-size="23" font-family="sans-serif" fill="#69451f">مالی لین دین • حقوق • ذمہ داریاں</text>
+<text x="600" y="680" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#475569">یہ تعلیمی خاکہ ہے؛ فقہ کے مکمل علمی ابواب اس سے وسیع ہیں۔</text></svg>
