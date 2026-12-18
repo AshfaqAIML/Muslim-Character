@@ -29,7 +29,7 @@ The wider project framework proposes Sunni Islam, Hanafi jurisprudence and tradi
 | Chapter | Core topic | Initial source families | Verification caution |
 |---:|---|---|---|
 | 01 | What does it mean to be a Muslim? | Qur'an 3:19; 2:208; Sahih Muslim 8a (Hadith of Jibril); Sahih al-Bukhari 8 | Preserve the context of the verses; Hadith Muslim 8a is a long report and only relevant portions may be excerpted. Distinguish locator check from printed collation. |
-| 02 | Meaning and structure of Islam | Qur'an 3:19; 5:3; 2:208; Sahih al-Bukhari 8; Sahih Muslim 8a | Do not simply repeat Chapter 1; build conceptual detail. |
+| 02 | Meaning and structure of Islam | Qur'an 2:131–132; 2:208; 3:19–20; 4:80; 5:3; Sahih al-Bukhari 8; Sahih Muslim 16a | Distinguish the meaning of submission, the Shahadah, the five pillars and wider ethical duties. Do not reduce Islam to the five pillars or repeat Chapter 1. |
 | 03 | Meaning of Iman | Qur'an 2:177; 2:285; 4:136; Sahih Muslim 8a | Cross-reference A02; do not restate all six belief chapters. |
 | 04 | Meaning of Ihsan | Qur'an 16:90; 29:69; Sahih Muslim 8a; selected verified sources on sincerity and excellence | Avoid claims that Ihsan is only a feeling or only an outward act. |
 | 05 | Five pillars | Qur'an 2:43; 2:183; 3:97; 9:60; Sahih al-Bukhari 8 and Sahih Muslim 16 | Detailed rulings belong in A08; distinguish obligation from circumstances and capacity. |
@@ -49,6 +49,22 @@ The wider project framework proposes Sunni Islam, Hanafi jurisprudence and tradi
 4. **Sahih al-Bukhari 8** — describes Islam as built upon five foundations: testimony, prayer, Zakat, Hajj and fasting Ramadan. Online locator: [Sahih al-Bukhari 8](https://sunnah.com/bukhari:8).
 
 **Editorial decision:** Chapter 1 introduces Islam, Iman and Ihsan as three dimensions explained in the Hadith of Jibril. It does not claim that the terms have only one meaning in every context or that the three are unrelated compartments. The lesson gives an overview and directs learners to later chapters for details. It references A01 and A02 rather than repeating their full subject matter. The Urdu text labels its own explanations as **آسان وضاحتی مفہوم** and does not quote Kanz-ul-Iman or a published Hadith translation as if it were verbatim. Online locator checks are preliminary; selected printed editions, full context, Urdu translation wording and qualified scholarly review remain open.
+
+## Chapter 2 — online locator check (18 December 2026)
+
+These references were checked online for locator and basic claim fit while preparing the Chapter 2 first editorial draft. This is not printed-edition collation, a complete Tafsir review or scholarly approval.
+
+| Claim / use | Source locator | Initial check | Remaining work |
+|---|---|---|---|
+| Submission to Allah in the account of Ibrahim عليه السلام | Qur'an 2:131–132 — https://quran.com/2/131 | Arabic locator and published English rendering viewed; adjacent verse 2:132 also checked in the passage. | Compare Arabic with approved Mushaf and selected Kanz-ul-Iman printing; qualified Tafsir review. |
+| Wholehearted entry into Islam | Qur'an 2:208 — https://quran.com/2/208 | Arabic verse and English rendering viewed; context and an abridged Tafsir panel noted. | Review complete context and interpretive range with qualified scholar; compare selected printed translation. |
+| Religion with Allah and its context | Qur'an 3:19–20 — https://quran.com/3/19 | Verse 3:19 Arabic and translation locator checked; 3:20 consulted through reading context. | Verify complete passage, selected Urdu translation and Tafsir context. |
+| Following the Messenger ﷺ | Qur'an 4:80 — https://quran.com/4/80 | Arabic locator and translation checked. | Compare Mushaf and approved Urdu translation; qualified review of explanatory sentence. |
+| Completion of religion and choice of Islam | Qur'an 5:3 — https://quran.com/5/3 | Full Arabic verse and translation/context checked; the verse includes food rulings and an exception for compulsion. | Preserve full verse context; verify translation and Tafsir before publication. |
+| Five foundations of Islam | Sahih al-Bukhari 8 — https://sunnah.com/bukhari:8 | Arabic matn, English rendering and in-book locator checked (Book 2, Hadith 1; common web reference Sahih al-Bukhari 8). | Collate against selected printed edition and record numbering/translation. |
+| Five pillars / supports | Sahih Muslim 16a — https://sunnah.com/muslim:16 | Arabic matn, English rendering and locator checked (Book 1, Hadith 19; common web reference Sahih Muslim 16a). | Collate against selected printed edition and record numbering/translation. |
+
+**Wording control:** Urdu meanings in the Chapter 2 draft are editorial explanations, not verbatim quotations from Kanz-ul-Iman or a named Hadith translator. The diagram is an instructional map, not a complete theological or legal taxonomy.
 
 ## Translation and reference policy
 
