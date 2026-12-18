@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900" role="img" aria-labelledby="title desc">
+  <title id="title">Early Hadith preservation timeline 610 to 750 CE</title>
+  <desc id="desc">A non-depictive timeline showing Prophetic-period oral and written preservation, the Abu Shah writing report around the Conquest of Mecca, post-632 Companion transmission, early personal sheets, Umar ibn Abd al-Aziz's reported collection initiative around 717 to 720 CE, and gradual growth of organized collections. Dates and confidence labels are approximate and require source notes.</desc>
+  <defs>
+    <style>
+      .title{font:700 34px sans-serif;fill:#0f172a}
+      .sub{font:400 18px sans-serif;fill:#475569}
+      .year{font:700 20px sans-serif;fill:#1d4ed8}
+      .head{font:700 20px sans-serif;fill:#0f172a}
+      .body{font:400 17px sans-serif;fill:#334155}
+      .tag{font:700 15px sans-serif;fill:#92400e}
+    </style>
+  </defs>
+  <rect width="1500" height="900" fill="#f8fafc"/>
+  <text x="750" y="58" text-anchor="middle" class="title">حدیث کی ابتدائی حفاظت — 610ء تا 750ء</text>
+  <text x="750" y="91" text-anchor="middle" class="sub">حفظ، کتابت، صحیفے اور منظم جمع — تدریجی تاریخی خاکہ، نہ کہ مکمل فہرست</text>
+
+  <line x1="120" y1="440" x2="1380" y2="440" stroke="#475569" stroke-width="8" stroke-linecap="round"/>
+
+  <g>
+    <circle cx="165" cy="440" r="18" fill="#2563eb"/>
+    <line x1="165" y1="420" x2="165" y2="245" stroke="#2563eb" stroke-width="3"/>
+    <rect x="65" y="140" width="270" height="105" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="200" y="174" text-anchor="middle" class="year">610ء–632ء</text>
+    <text x="200" y="205" text-anchor="middle" class="head">عہدِ نبوی ﷺ</text>
+    <text x="200" y="230" text-anchor="middle" class="body">حفظ، سماعت، تعلیم اور کتابت</text>
+    <text x="200" y="276" text-anchor="middle" class="tag">متعدد حدیثی شواہد</text>
+  </g>
+
+  <g>
+    <circle cx="400" cy="440" r="18" fill="#0f766e"/>
+    <line x1="400" y1="460" x2="400" y2="620" stroke="#0f766e" stroke-width="3"/>
+    <rect x="270" y="620" width="270" height="120" rx="18" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+    <text x="405" y="655" text-anchor="middle" class="year">تقریباً 630ء</text>
+    <text x="405" y="686" text-anchor="middle" class="head">ابو شاہ کا واقعہ</text>
+    <text x="405" y="713" text-anchor="middle" class="body">خطبہ لکھنے کی درخواست</text>
+    <text x="405" y="764" text-anchor="middle" class="tag">بخاری 112</text>
+  </g>
+
+  <g>
+    <circle cx="640" cy="440" r="18" fill="#7c3aed"/>
+    <line x1="640" y1="420" x2="640" y2="245" stroke="#7c3aed" stroke-width="3"/>
+    <rect x="510" y="140" width="275" height="105" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+    <text x="648" y="174" text-anchor="middle" class="year">632ء کے بعد</text>
+    <text x="648" y="205" text-anchor="middle" class="head">صحابہ کا دور</text>
+    <text x="648" y="230" text-anchor="middle" class="body">حفظ، تعلیم، نوشتے اور روایت</text>
+    <text x="648" y="276" text-anchor="middle" class="tag">متعدد مصادر؛ کوئی ایک طریقہ نہیں</text>
+  </g>
+
+  <g>
+    <circle cx="885" cy="440" r="18" fill="#d97706"/>
+    <line x1="885" y1="460" x2="885" y2="620" stroke="#d97706" stroke-width="3"/>
+    <rect x="750" y="620" width="285" height="120" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="892" y="655" text-anchor="middle" class="year">پہلی صدی ہجری</text>
+    <text x="892" y="686" text-anchor="middle" class="head">صحیفے اور علمی حلقے</text>
+    <text x="892" y="713" text-anchor="middle" class="body">تابعین، تحریری نوٹس، املاء</text>
+    <text x="892" y="764" text-anchor="middle" class="tag">تاریخی و مخطوطاتی مطالعہ</text>
+  </g>
+
+  <g>
+    <circle cx="1130" cy="440" r="18" fill="#16a34a"/>
+    <line x1="1130" y1="420" x2="1130" y2="245" stroke="#16a34a" stroke-width="3"/>
+    <rect x="995" y="140" width="280" height="105" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <text x="1135" y="174" text-anchor="middle" class="year">717ء–720ء</text>
+    <text x="1135" y="205" text-anchor="middle" class="head">عمر بن عبدالعزیز</text>
+    <text x="1135" y="230" text-anchor="middle" class="body">جمع و کتابت کی کوششیں منقول</text>
+    <text x="1135" y="276" text-anchor="middle" class="tag">تاریخی خبر؛ مزید جانچ لازم</text>
+  </g>
+
+  <g>
+    <circle cx="1350" cy="440" r="18" fill="#64748b"/>
+    <line x1="1350" y1="460" x2="1350" y2="620" stroke="#64748b" stroke-width="3"/>
+    <rect x="1215" y="620" width="250" height="120" rx="18" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+    <text x="1340" y="655" text-anchor="middle" class="year">750ء کے آس پاس</text>
+    <text x="1340" y="686" text-anchor="middle" class="head">تدوین جاری</text>
+    <text x="1340" y="713" text-anchor="middle" class="body">مصنف/مسند کی ترتیب کی ترقی</text>
+    <text x="1340" y="764" text-anchor="middle" class="tag">بڑی کتب بعد کے مرحلے میں</text>
+  </g>
+
+  <rect x="100" y="810" width="1300" height="56" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+  <text x="750" y="845" text-anchor="middle" class="body">نوٹ: عیسوی/ہجری مطابقت تخمینی ہے؛ ہر تاریخ اور واقعے کو اصل ماخذ، اعتماد کی سطح اور reviewer note کے ساتھ پڑھایا جائے۔</text>
+</svg>
