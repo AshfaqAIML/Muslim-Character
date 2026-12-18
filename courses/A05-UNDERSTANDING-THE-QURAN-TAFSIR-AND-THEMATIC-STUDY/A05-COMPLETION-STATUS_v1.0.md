@@ -10,7 +10,7 @@
 **Primary discipline:** Tafsir and Tadabbur  
 **Primary language:** Urdu; Arabic for revealed texts; English supplementary  
 **Last updated:** 18 December 2026  
-**Overall status:** IN PROGRESS — FIRST EDITORIAL DRAFTS OF VOLUME I, CHAPTERS 01–04 AND VOLUME II, CHAPTERS 05–06 CREATED
+**Overall status:** IN PROGRESS — FIRST EDITORIAL DRAFTS OF VOLUME I, CHAPTERS 01–04 AND VOLUME II, CHAPTERS 05–07 CREATED
 
 ## Course structure
 
@@ -19,9 +19,9 @@ The Master Curriculum Catalogue specifies 13 chapters across three planned volum
 | Volume | Theme | Planned chapters | Draft manuscripts | Separate answer keys | Current stage |
 |---|---|---:|---:|---:|---|
 | I | Foundational Surahs and Qur'anic worldview | 4 | 4 / 4 | 4 / 4 | Chapters 01–04 first editorial drafts; review gates remain open |
-| II | Prophets, communities, ethics and society | 4 | 2 / 4 | 2 / 4 | Chapters 05–06 first editorial drafts; Chapters 07–08 outline-only |
+| II | Prophets, communities, ethics and society | 4 | 3 / 4 | 3 / 4 | Chapters 05–07 first editorial drafts; Chapter 08 outline-only |
 | III | Thematic Tafsir and contemporary application | 5 | 0 / 5 | 0 / 5 | Outline-only |
-| **Total** | | **13** | **6 / 13** | **6 / 13** | **In progress** |
+| **Total** | | **13** | **7 / 13** | **7 / 13** | **In progress** |
 
 ## Chapter 01 deliverables
 
@@ -93,11 +93,22 @@ The Master Curriculum Catalogue specifies 13 chapters across three planned volum
 | Luqman's counsel ladder | CREATED — ORIGINAL SVG | [Counsel ladder](./books/VOLUME-02/assets/A05-V02-CH06-LUQMAN-COUNSEL-LADDER.svg) |
 | Parent-child conversation guide | CREATED — ORIGINAL SVG | [Conversation guide](./books/VOLUME-02/assets/A05-V02-CH06-PARENT-CHILD-CONVERSATION-GUIDE.svg) |
 
+## Chapter 07 deliverables
+
+| Deliverable | Status | Evidence |
+|---|---|---|
+| Existing chapter outline | PRESENT / UPDATED TO DRAFT STATUS | [Chapter 07 outline](./books/VOLUME-02/chapter-outlines/CHAPTER-07-OUTLINE.md) |
+| Urdu-first manuscript | FIRST EDITORIAL DRAFT | [Surah al-Isra: Moral and Social Responsibilities](./books/VOLUME-02/chapters/CHAPTER-07-SURAH-AL-ISRA-MORAL-AND-SOCIAL-RESPONSIBILITIES.md) |
+| Separate teacher answer key | FIRST DRAFT | [Chapter 07 answer key](./books/VOLUME-02/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md) |
+| Chapter-specific source register | CREATED — ONLINE LOCATORS AND EDITORIAL CAUTIONS | [Chapter 07 source register](./books/VOLUME-02/reviews/CHAPTER-07-SOURCE-REGISTER_v1.0.md) |
+| Al-Isra ethical charges | CREATED — ORIGINAL SVG | [Ten teaching groups](./books/VOLUME-02/assets/A05-V02-CH07-AL-ISRA-ETHICAL-CHARGES.svg) |
+| Isra context schematic | CREATED — ORIGINAL SVG | [Non-depictive context schematic](./books/VOLUME-02/assets/A05-V02-CH07-ISRA-CONTEXT-SCHEMATIC.svg) |
+
 ## Review and source status
 
 | Gate | Status | Remaining evidence |
 |---|---|---|
-| Qur'anic online locators | CHAPTERS 01–06 LOCATORS RECORDED | Navigation aids only; no printed collation claimed |
+| Qur'anic online locators | CHAPTERS 01–07 LOCATORS RECORDED | Navigation aids only; no printed collation claimed |
 | Printed Mushaf collation | BLOCKED — EDITION NOT SELECTED | Exact edition, publisher, printing, title/imprint page and verse-page checks |
 | Kanz-ul-Iman translation collation | NOT STARTED | Exact edition and word-for-word checks if formal translation quotations are introduced |
 | Hadith source verification | CHAPTERS 02–06 ONLINE LOCATORS RECORDED; PRINTED COLLATION AND HADITH REVIEW REMAIN PENDING | Printed edition, wording, numbering, chains and variants still require collation |
@@ -106,7 +117,7 @@ The Master Curriculum Catalogue specifies 13 chapters across three planned volum
 | Hanafi / Sunni scholarly framing review | NOT STARTED | Qualified review of terminology and attribution |
 | Urdu proofreading | NOT STARTED | Full language edit |
 | Educational review | NOT STARTED | Intermediate–advanced learner review and assignment pilot |
-| Visual review | 12 ORIGINAL SVGs CREATED; ACCESSIBILITY / SCHOLARLY REVIEW PENDING | Alt text, Urdu rendering and content review |
+| Visual review | 14 ORIGINAL SVGs CREATED; ACCESSIBILITY / SCHOLARLY REVIEW PENDING | Alt text, Urdu rendering and content review |
 | Digital reader integration | NOT STARTED | A05-specific seed, reader routes and QA have not been developed |
 | Publication approval | NOT APPROVED | All nine project publication gates must be satisfied |
 
@@ -118,7 +129,7 @@ A05 Chapter 06 provides a Tafsir-centred study of Qur'an 31:12–19. Its complem
 ## Important editorial and scholarly cautions
 
 - The source register records online locators only; printed-source collation is not complete.
-- Chapters 01–06 deliberately avoid uncollated verbatim Qur'anic Arabic and published Urdu translation quotations.
+- Chapters 01–07 deliberately avoid uncollated verbatim Qur'anic Arabic and published Urdu translation quotations.
 - Classical Tafsir descriptions are introductory study summaries, not exhaustive methodological classifications.
 - A source being named in a bibliography does not prove that a particular edition or page was consulted.
 - Do not describe this draft as verified, scholar-approved, final or publication-ready.
@@ -126,8 +137,8 @@ A05 Chapter 06 provides a Tafsir-centred study of Qur'an 31:12–19. Its complem
 
 ## Next production sequence
 
-1. Continue Volume II with Chapter 07 — **Surah al-Isra: Moral and Social Responsibilities** — using its preserved outline.
-2. Proceed through the remaining Volume II and Volume III chapters in catalogue order.
+1. Continue Volume II with Chapter 08 — **Surah al-Rahman: Mercy, Gratitude and Creation** — using its preserved outline.
+2. Proceed through the remaining Volume III chapters in catalogue order.
 3. Select exact printed Qur'an, Hadith and Tafsir editions and collate every quoted source.
 4. Obtain specialist Tafsir, Aqidah, Hadith, Urdu and educational reviews before any publication claim.
 5. Consider reader integration only after the manuscript/reader requirements, seed and verification process are defined.
