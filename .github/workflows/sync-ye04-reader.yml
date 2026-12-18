@@ -16,6 +16,7 @@ on:
       - "website/scripts/verify-phase7.ts"
       - "website/scripts/verify-planned-catalogue.ts"
       - "website/scripts/verify-ye04-seed-local.ts"
+      - "website/scripts/check-catalogue-totals.ts"
       - ".github/workflows/sync-ye04-reader.yml"
 
 permissions:
