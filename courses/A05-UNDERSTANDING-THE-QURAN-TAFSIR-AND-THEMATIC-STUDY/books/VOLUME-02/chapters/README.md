@@ -8,9 +8,9 @@
 | Chapter | Title | Manuscript | Separate teacher answer key | Status |
 |---:|---|---|---|---|
 | 05 | Surah al-Hujurat: Society, Manners and Brotherhood | [Chapter 05](./CHAPTER-05-SURAH-AL-HUJURAT-SOCIETY-MANNERS-AND-BROTHERHOOD.md) | [Answer key](./answer-keys/CHAPTER-05-ANSWER-KEY.md) | First editorial draft; printed-source collation and specialist review pending |
-| 06 | Surah Luqman: Wisdom and Family Education | Outline only | Not started | Planned |
-| 07 | Surah al-Isra: Moral and Social Responsibilities | Outline only | Not started | Planned |
-| 08 | Surah al-Rahman: Mercy, Gratitude and Creation | Outline only | Not started | Planned |
+| 06 | Surah Luqman: Wisdom and Family Education | [Chapter 06 outline](../chapter-outlines/CHAPTER-06-OUTLINE.md) | Not started | Next in sequence |
+| 07 | Surah al-Isra: Moral and Social Responsibilities | [Chapter 07 outline](../chapter-outlines/CHAPTER-07-OUTLINE.md) | Not started | Planned |
+| 08 | Surah al-Rahman: Mercy, Gratitude and Creation | [Chapter 08 outline](../chapter-outlines/CHAPTER-08-OUTLINE.md) | Not started | Planned |
 
 ## Chapter 05 supporting records
 
