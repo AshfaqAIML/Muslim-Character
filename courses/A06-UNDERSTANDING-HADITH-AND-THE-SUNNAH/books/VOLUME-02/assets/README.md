@@ -1,6 +1,6 @@
 # A06 Volume II — Visual Asset Register
 
-**Status:** Six original teaching diagrams are registered across Chapters 07–09, with two for each chapter. Editorial, scholarly, accessibility and final print review remain pending.
+**Status:** Eight original teaching diagrams are registered across Chapters 07–10, with two for each chapter. Editorial, scholarly, accessibility and final print review remain pending.
 
 | Asset | Chapter | Type | Purpose | Credit / rights |
 |---|---:|---|---|---|
@@ -21,3 +21,6 @@
 | [Fabrication warning signs](./A06-V02-CH09-FABRICATION-WARNING-SIGNS.svg) | 09 | Original SVG | Separates chain and text indicators from an actual verdict; explicitly warns that one sign is never enough. | Original project-created teaching visual; no copied text or external image. |
 | [Historical case-study comparison](./A06-V02-CH09-CASE-STUDY-COMPARISON.svg) | 09 | Original SVG | Compares two bounded historical examples and records the source, scholarly account and limits of generalisation. | Original project-created educational visual; no copied images. |
 
+
+| [Six collections profile chart](./A06-V02-CH10-SIX-COLLECTIONS-PROFILE.svg) | 10 | Original SVG | Summarises compilers, broad arrangement and research value of the six collections; warns against global grading. | Original project-created educational visual; no copied images. |
+| [Compiler chronology](./A06-V02-CH10-COMPILER-TIMELINE.svg) | 10 | Original SVG | Shows commonly cited compiler death years in Hijri order and clearly distinguishes them from exact book-completion or canonisation dates. | Original project-created timeline; dates require print-biography collation. |
