@@ -7,7 +7,7 @@
 **Academic level:** Foundation II–Advanced · **Target age:** 10–25  
 **Prerequisites:** Basic Islamic foundations  
 **Primary language:** Urdu; Arabic for Qur'anic and Hadith texts; English supplementary  
-**Status:** Consolidated planning reference; Chapters 01–08 first editorial drafts created by 18 December 2026 under explicit curriculum-owner instructions. None is scholar-approved.
+**Status:** Consolidated planning reference; Chapters 01–09 first editorial drafts created by 18 December 2026 under explicit curriculum-owner instructions. None is scholar-approved.
 
 > **Authority and status note:** This document consolidates the current course architecture, three volume specifications, sixteen chapter outlines and the project-wide Islamic Source and Scholarly Reference Framework. It is a navigation and commissioning reference, not a new approval of the proposed volume allocation or Parts grouping. Decisions D-03 and D-04 remain pending curriculum-owner approval. Do not treat this Chapter 01 instruction as approval of D-03 or D-04. The remaining chapter commissions should follow the recorded decision gate unless the owner gives further direction.
 
@@ -1123,3 +1123,8 @@ Use the Master Curriculum Catalogue's recommended assessment weightings; do not 
 ### Chapter 08 — The Isra and Mi'raj
 
 **Status:** First Urdu editorial draft, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals created. The manuscript separates the Qur'anic basis for Isra (17:1), Hadith reports on Mi'raj, and Seerah reports concerning the Meccan response and Abu Bakr al-Siddiq. Exact printed-edition collation and qualified review remain outstanding. No disputed chronology or interpretive question is presented as settled consensus.
+
+
+## Chapter 09 drafting status — 18 December 2026
+
+Chapter 09 — *The Pledges of Aqabah and Hijrah* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals have been committed. This completes first-draft coverage of all nine chapters currently assigned to the proposed Volume I. This does not resolve D-03 or approve the proposed 9/5/2 volume allocation; D-04 also remains pending. Source collation and scholarly, language, educational and publication review remain outstanding.
