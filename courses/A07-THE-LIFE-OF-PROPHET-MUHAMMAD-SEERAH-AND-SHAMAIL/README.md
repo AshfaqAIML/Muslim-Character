@@ -6,7 +6,7 @@ This is the A07 course architecture and manuscript workspace. Chapters 01–02 n
 
 ## Documents
 
-- [Consolidated course outline document](course_outline_document.md) — full navigation and drafting reference for the architecture, all three volumes, sixteen chapter outlines, sources, review flags, assessment, language and visual requirements. D-03/D-04 remain pending owner approval. Chapter 01 was started under the owner's explicit instruction; this does not ratify the proposed 9/5/2 volume allocation or three-Part grouping.
+- [Consolidated course outline document](course_outline_document.md) — full navigation and drafting reference for the architecture, all three volumes, sixteen chapter outlines, sources, review flags, assessment, language and visual requirements. D-03/D-04 remain pending owner approval. Chapters 01–02 were started under the owner's explicit instructions; these do not ratify the proposed 9/5/2 volume allocation or three-Part grouping.
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
@@ -25,7 +25,7 @@ This is the A07 course architecture and manuscript workspace. Chapters 01–02 n
 ## How to proceed
 
 1. Read `course_outline_document.md` first; it consolidates all sixteen outlines and course-level instructions.
-2. D-03 (volume allocation) and D-04 (Parts grouping) remain open; Chapter 01's provisional placement does not approve either proposal. Preserve D-05/CAT-02 until formally reconciled.
+2. D-03 (volume allocation) and D-04 (Parts grouping) remain open; Chapters 01–02's provisional placement does not approve either proposal. Preserve D-05/CAT-02 until formally reconciled.
 3. For each chapter, create its source register before drafting, then follow the canonical outline, Urdu-first language policy, separate answer-key requirement and non-depictive visual requirements.
 4. Submit for qualified Seerah/Hadith, educational, safeguarding and editorial review — no self-approval.
 
