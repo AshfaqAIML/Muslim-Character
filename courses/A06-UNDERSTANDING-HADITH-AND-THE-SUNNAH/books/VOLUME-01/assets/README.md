@@ -1,6 +1,6 @@
 # A06 Volume I — Visual Asset Register
 
-**Status:** Four original teaching diagrams are registered across Chapters 01–02, with two diagrams embedded in each manuscript. Editorial, scholarly, accessibility and final print review remain pending.
+**Status:** Six original teaching diagrams are registered across Chapters 01–03, with two diagrams embedded in each manuscript. Editorial, scholarly, accessibility and final print review remain pending.
 
 | Asset | Chapter | Type | Purpose | Credit / rights |
 |---|---:|---|---|---|
@@ -8,6 +8,8 @@
 | [Qur'anic authority flow](./A06-V01-CH01-QURANIC-AUTHORITY-FLOW.svg) | 01 | Original SVG | Shows a learning sequence from Qur'anic instruction to Prophetic explanation, Hadith source-checking, scholarly understanding and responsible practice. | Original project-created diagram; verse references only; no full Qur'anic text or published translation reproduced. |
 | [Qur'an–Sunnah relationship](./A06-V01-CH02-QURAN-SUNNAH-RELATIONSHIP.svg) | 02 | Original SVG | Shows Qur'an, Prophetic teaching/practice, Hadith reports and scholarly understanding, with confirmation, explanation and additional guidance. | Original project-created diagram; no external image or copied text. |
 | [Apparent-conflict research flowchart](./A06-V01-CH02-APPARENT-CONFLICT-FLOW.svg) | 02 | Original SVG | Presents a cautious sequence for examining an apparently conflicting report, including source verification, context, reconciliation and specialist review. | Original project-created diagram; no external image or copied text. |
+| [Five Companion transmitters study gallery](./A06-V01-CH03-COMPANION-TRANSMITTERS-GALLERY.svg) | 03 | Original SVG | Text-based, non-figurative gallery of five representative Companion transmitters and their different modes of contributing to Hadith transmission. | Original project-created text graphic; no portraits or external image/text used. |
+| [Transmission generations chart](./A06-V01-CH03-TRANSMISSION-GENERATIONS-CHART.svg) | 03 | Original SVG | Shows the broad transmission sequence from the Prophet ﷺ to Companions, Successors, Successors of the Successors and later compilers, with safeguards and methods. | Original project-created diagram; no external image or copied text. |
 
 ## Visual policy
 
