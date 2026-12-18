@@ -73,6 +73,18 @@ These are initial online locators. Exact Arabic, selected Mushaf, Kanz-ul-Iman a
 
 These are online locators only. Exact Arabic, Hadith numbering, context, selected printed editions, translation wording and theological/editorial phrasing must be checked before approval.
 
+## Primary locators for Chapter 3
+
+1. **Qur'an 9:119** — commands believers to be mindful of Allah and to be with the truthful. Online locator: [Qur'an 9:119](https://quran.com/9/119).
+2. **Qur'an 17:34** — includes the command to fulfil commitments and states that the commitment will be accounted for. The chapter quotes only the commitment clause; the full verse also discusses protection of an orphan's property. Online locator: [Qur'an 17:34](https://quran.com/17/34).
+3. **Qur'an 23:8** — describes believers who guard their trusts and covenants. Online locator: [Qur'an 23:8](https://quran.com/23/8).
+4. **Sahih al-Bukhari 6094** — reports that truthfulness leads to righteousness and righteousness leads to Paradise. Online locator: [Sahih al-Bukhari 6094](https://sunnah.com/bukhari:6094).
+5. **Sahih al-Bukhari 2682** — reports three blameworthy traits: lying when speaking, betraying a trust, and breaking a promise. Online locator: [Sahih al-Bukhari 2682](https://sunnah.com/bukhari:2682).
+
+**Editorial decision:** The chapter teaches truthfulness, promises and trustworthiness as connected but distinguishable habits. It uses short, child-friendly everyday examples. The 17:34 quotation is limited to the covenant clause and its full context must be retained in teacher review. Hadith 2682 is presented as a warning for self-correction, not as permission to label a child a hypocrite or judge a child's faith. An involuntary obstacle to keeping a promise is distinguished from knowingly making a false promise; the child is taught to tell the truth, apologise and seek a reasonable new arrangement. An explicit safeguarding note says that a harmful or unsafe secret must be shared with a trusted safe adult. The Urdu explanations are child-friendly paraphrases, not published translation quotations. Printed-source collation and qualified scholarly review remain open.
+
+These are initial online locators. Exact Arabic, Hadith numbering, context, selected printed editions, translation wording and theological/editorial phrasing must be checked before approval.
+
 ## Translation and editorial policy
 
 - Qur'anic Arabic, selected published Urdu translation and child-friendly explanation must remain visibly distinct.
