@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Tafsir source relationship</title>
+<desc id="desc">An educational diagram showing the Qur'an, Prophetic Sunnah, reports from Companions and early generations, and the scholarly tools used to understand the texts. The layers are a teaching map, not a mechanical replacement for source criticism.</desc>
+<rect width="1200" height="900" fill="#f7f5ef"/>
+<rect x="42" y="36" width="1116" height="828" rx="28" fill="#fff" stroke="#d8d2c6" stroke-width="3"/>
+<text x="600" y="92" text-anchor="middle" font-family="Noto Naskh Arabic, Amiri, serif" font-size="38" fill="#243447">تفسیر کے مآخذ اور علمی ذرائع</text>
+<text x="600" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#5b6570">A teaching map for responsible Qur'anic interpretation</text>
+
+<rect x="325" y="175" width="550" height="105" rx="18" fill="#e6efe9" stroke="#587c68" stroke-width="3"/>
+<text x="600" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#214a38">1 · The Qur'an</text>
+<text x="600" y="253" text-anchor="middle" font-family="Noto Naskh Arabic, Amiri, serif" font-size="23" fill="#214a38">قرآن کی آیات سے دوسری آیات کی وضاحت</text>
+
+<path d="M600 280 V315" stroke="#718096" stroke-width="4" fill="none"/>
+<path d="M590 304 L600 316 L610 304" stroke="#718096" stroke-width="4" fill="none"/>
+
+<rect x="325" y="325" width="550" height="105" rx="18" fill="#e8edf5" stroke="#637b9b" stroke-width="3"/>
+<text x="600" y="369" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#29415f">2 · Prophetic Sunnah</text>
+<text x="600" y="403" text-anchor="middle" font-family="Noto Naskh Arabic, Amiri, serif" font-size="23" fill="#29415f">رسول اللہ ﷺ کی تعلیم، بیان اور عملی رہنمائی</text>
+
+<path d="M600 430 V465" stroke="#718096" stroke-width="4" fill="none"/>
+<path d="M590 454 L600 466 L610 454" stroke="#718096" stroke-width="4" fill="none"/>
+
+<rect x="235" y="475" width="730" height="125" rx="18" fill="#f7efe0" stroke="#ad8950" stroke-width="3"/>
+<text x="600" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#715323">3 · Early transmitted understanding</text>
+<text x="600" y="556" text-anchor="middle" font-family="Noto Naskh Arabic, Amiri, serif" font-size="23" fill="#715323">صحابہ، تابعین اور ابتدائی اہلِ علم کی منقول توضیحات</text>
+<text x="600" y="582" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#715323">Check attribution, chain, context and differences between reports</text>
+
+<path d="M600 600 V635" stroke="#718096" stroke-width="4" fill="none"/>
+<path d="M590 624 L600 636 L610 624" stroke="#718096" stroke-width="4" fill="none"/>
+
+<rect x="105" y="645" width="990" height="150" rx="18" fill="#f0edf6" stroke="#8573a6" stroke-width="3"/>
+<text x="600" y="687" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#4e4168">4 · Scholarly tools and disciplined reasoning</text>
+<text x="600" y="727" text-anchor="middle" font-family="Noto Naskh Arabic, Amiri, serif" font-size="22" fill="#4e4168">عربی زبان · نحو و صرف · بلاغت · قراءات · سیاق · شانِ نزول</text>
+<text x="600" y="763" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#4e4168">Hadith criticism · usul · thematic connections · recognised scholarly methods</text>
+
+<text x="600" y="831" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#6b7280">Use the layers with evidence and scholarly method; a diagram cannot replace source verification.</text>
+</svg>
