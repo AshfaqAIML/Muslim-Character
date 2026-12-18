@@ -7,7 +7,7 @@
 **Academic level:** Foundation II–Advanced · **Target age:** 10–25  
 **Prerequisites:** Basic Islamic foundations  
 **Primary language:** Urdu; Arabic for Qur'anic and Hadith texts; English supplementary  
-**Status:** Consolidated planning reference; Chapters 01–15 first editorial drafts created by 18 December 2026 under explicit curriculum-owner instructions. None is scholar-approved.
+**Status:** Consolidated planning reference; Chapters 01–16 first editorial drafts created by 18 December 2026 under explicit curriculum-owner instructions. None is scholar-approved.
 
 > **Authority and status note:** This document consolidates the current course architecture, three volume specifications, sixteen chapter outlines and the project-wide Islamic Source and Scholarly Reference Framework. It is a navigation and commissioning reference, not a new approval of the proposed volume allocation or Parts grouping. Decisions D-03 and D-04 remain pending curriculum-owner approval. Do not treat this Chapter 01 instruction as approval of D-03 or D-04. The remaining chapter commissions should follow the recorded decision gate unless the owner gives further direction.
 
@@ -1153,3 +1153,24 @@ Chapter 09 — *The Pledges of Aqabah and Hijrah* — first Urdu editorial manus
 ### Chapter 15 — The Final Sermon and Prophetic Legacy
 
 **Draft status:** First Urdu editorial manuscript committed on 18 December 2026, with separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. The canonical outline's three topics are preserved: the sermon's charter, the final covenant and the legacy carried. The manuscript distinguishes the Sahih Muslim Hajj narration from the balagh wording in Muwatta Imam Malik and other variants; it does not reproduce a popular composite sermon as one verbatim authenticated transcript. Printed-source collation and qualified Hadith/Hanafi fiqh review remain pending.
+
+
+### Chapter 16 — The Shama'il: His Character, Worship and Mercy
+
+**Volume:** 3 · **Purpose:** Study the Shama'il: the Prophet's ﷺ character, worship and mercy as a mirror for life.
+
+**Learning objectives**
+- Describe his ﷺ appearance, daily habits and worship from Tirmidhi's Shama'il.
+- Present his ﷺ mercy to family, children, the weak and animals.
+- Commit to imitating selected traits.
+
+**Topics and subtopics**
+- **Topic 01 — His ﷺ person and habits:** descriptions preserved in the Shama'il; modest eating, sleeping and dress; industry and household help.
+- **Topic 02 — His ﷺ worship:** night prayer, supplications and constant remembrance.
+- **Topic 03 — His ﷺ mercy:** children; servants and poor; animals and critics; Qur'anic gentleness (3:159).
+
+**Key questions:** What do the Shama'il collections preserve? Name three prophetic habits you can adopt this month.
+
+**Practical application:** Choose three Shama'il traits; practise and journal them for a month.
+
+**Source caution:** Verify every report individually; no quotation, grade or page number without checking the selected edition. No depictions of the Prophet ﷺ. The original outline remains the chapter-level authority.
