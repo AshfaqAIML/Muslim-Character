@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+  <title id="title">احسان: عبادت میں شعور اور زندگی میں عمدگی</title>
+  <desc id="desc">تعلیمی خاکہ حدیثِ جبریل میں احسان کی وضاحت کو مرکز میں رکھتا ہے، اس کے گرد اخلاص، توجہ، اللہ تعالیٰ کی نگرانی کا شعور اور عمل میں عمدگی کو دکھاتا ہے، جبکہ نیچے عدل، عبادت، اخلاق اور ذمہ داری کے عملی اثرات ہیں۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf7ef"/>
+      <stop offset="1" stop-color="#e9efe7"/>
+    </linearGradient>
+    <linearGradient id="header" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#285044"/>
+      <stop offset="1" stop-color="#49705c"/>
+    </linearGradient>
+    <style>
+      .urdu{font-family:"Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#25483c}
+      .title{font-size:38px;font-weight:700;fill:#fff}
+      .subtitle{font-size:20px;fill:#edf5ee}
+      .head{font-size:27px;font-weight:700}
+      .body{font-size:21px}
+      .small{font-size:18px;fill:#52695a}
+      .card{fill:#fff;stroke:#b8cbbb;stroke-width:2}
+      .line{stroke:#72907b;stroke-width:3;stroke-linecap:round;fill:none}
+    </style>
+  </defs>
+  <rect width="1200" height="790" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="120" rx="28" fill="url(#header)"/>
+  <text x="600" y="60" text-anchor="middle" class="urdu title">احسان: عبادت اور زندگی میں عمدگی</text>
+  <text x="600" y="94" text-anchor="middle" class="urdu subtitle">اخلاص • شعور • توجہ • بھلائی</text>
+
+  <rect x="215" y="150" width="770" height="132" rx="22" fill="#fff" stroke="#75927c" stroke-width="3"/>
+  <text x="600" y="193" text-anchor="middle" class="urdu head">حدیثِ جبریل میں احسان</text>
+  <text x="600" y="232" text-anchor="middle" class="urdu body">اللہ تعالیٰ کی عبادت اس شعور کے ساتھ کہ وہ تمہیں دیکھ رہا ہے</text>
+  <text x="600" y="261" text-anchor="middle" class="urdu small">صحیح مسلم 8a — اللہ تعالیٰ کو مخلوق جیسا تصور نہیں کیا جاتا</text>
+
+  <path d="M600 282 V320" class="line"/>
+  <path d="M590 310 L600 322 L610 310" class="line"/>
+
+  <g>
+    <rect x="75" y="340" width="240" height="118" rx="18" class="card"/>
+    <text x="195" y="384" text-anchor="middle" class="urdu head">اخلاص</text>
+    <text x="195" y="421" text-anchor="middle" class="urdu small">اللہ کی رضا کے لیے</text>
+
+    <rect x="345" y="340" width="240" height="118" rx="18" class="card"/>
+    <text x="465" y="384" text-anchor="middle" class="urdu head">توجہ</text>
+    <text x="465" y="421" text-anchor="middle" class="urdu small">عبادت میں دل جمعی</text>
+
+    <rect x="615" y="340" width="240" height="118" rx="18" class="card"/>
+    <text x="735" y="384" text-anchor="middle" class="urdu head">نگرانی کا شعور</text>
+    <text x="735" y="421" text-anchor="middle" class="urdu small">اللہ ہر حال سے باخبر</text>
+
+    <rect x="885" y="340" width="240" height="118" rx="18" class="card"/>
+    <text x="1005" y="384" text-anchor="middle" class="urdu head">عمدگی</text>
+    <text x="1005" y="421" text-anchor="middle" class="urdu small">درست اور اچھا عمل</text>
+  </g>
+
+  <path d="M600 458 V503" class="line"/>
+  <path d="M590 493 L600 505 L610 493" class="line"/>
+
+  <rect x="75" y="520" width="1050" height="180" rx="22" fill="#e1ebe2" stroke="#b4c8b6" stroke-width="2"/>
+  <text x="600" y="563" text-anchor="middle" class="urdu head">روزمرہ زندگی میں احسان کے اثرات</text>
+
+  <g>
+    <rect x="112" y="589" width="220" height="76" rx="14" fill="#fff"/>
+    <text x="222" y="620" text-anchor="middle" class="urdu body">عبادت</text>
+    <text x="222" y="646" text-anchor="middle" class="urdu small">اخلاص و ادب</text>
+
+    <rect x="370" y="589" width="220" height="76" rx="14" fill="#fff"/>
+    <text x="480" y="620" text-anchor="middle" class="urdu body">عدل</text>
+    <text x="480" y="646" text-anchor="middle" class="urdu small">حق اور انصاف</text>
+
+    <rect x="628" y="589" width="220" height="76" rx="14" fill="#fff"/>
+    <text x="738" y="620" text-anchor="middle" class="urdu body">اخلاق</text>
+    <text x="738" y="646" text-anchor="middle" class="urdu small">نرمی و بھلائی</text>
+
+    <rect x="886" y="589" width="200" height="76" rx="14" fill="#fff"/>
+    <text x="986" y="620" text-anchor="middle" class="urdu body">ذمہ داری</text>
+    <text x="986" y="646" text-anchor="middle" class="urdu small">امانت و دیانت</text>
+  </g>
+  <text x="600" y="745" text-anchor="middle" class="urdu small">نیت درست ہو، عمل بھی درست ہو — احسان عدل اور حقوق کا متبادل نہیں۔</text>
+</svg>
