@@ -54,6 +54,9 @@
 | Chapter 12 visual | CREATED — ORIGINAL SVG | assets/YE04-CH12-IMAN-REVISION-AND-FIVE-PILLARS.svg |
 | Visual asset register | CREATED | assets/README.md (original SVG visual credits and non-depictive policy) |
 | Full 12-chapter first-draft set | COMPLETE | All manuscripts, answer keys and original SVGs created; editorial review pending |
+| Initial cross-chapter editorial consistency audit | PHASE 1 COMPLETE — FOLLOW-UP OPEN | reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md |
+| First citation corrections from audit | COMMITTED | Chapters 6 and 11, their source plan and relevant teacher keys updated |
+| Teacher-key review checklists | PRESENT IN ALL 12 KEYS | Chapters 1–3 checklists added during the initial audit |
 
 | Printed-source selection | NOT STARTED | Exact Mushaf, Kanz-ul-Iman and Hadith editions not selected |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
@@ -67,8 +70,10 @@
 
 ## Next production sequence
 
-1. Perform a complete cross-chapter Urdu consistency, age-suitability and terminology review.
-2. Build and verify a claim-to-source register for all twelve chapters; collate every Qur'anic and Hadith quotation against selected printed editions.
+1. Select and record exact Mushaf, Kanz-ul-Iman and Hadith editions, including publisher, print and edition details.
+2. Build the claim-to-source register and collate every Qur'anic and Hadith quotation against those printed editions.
 3. Obtain qualified scholarly review of the full course, including Aqeedah wording, Fiqh boundaries, references and teacher answer keys.
-4. Pilot the revision assessment and learning plan with suitable learners and teachers; revise based on recorded feedback.
-5. Complete proofreading, safeguarding and reader-integration checks. Do not mark the book publication-ready until all review gates are documented as complete.
+4. Complete the Urdu line edit, age-suitability and safeguarding review.
+5. Pilot the Chapter 12 revision assessment and personal learning plan; then complete digital reader integration and release QA.
+
+See [Initial Editorial Consistency Review](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md) for detailed findings and open actions. Do not mark the book publication-ready until all review gates are documented as complete.
