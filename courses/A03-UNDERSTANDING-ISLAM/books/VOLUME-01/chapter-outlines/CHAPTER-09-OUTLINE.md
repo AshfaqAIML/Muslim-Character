@@ -11,7 +11,7 @@
 - **Target Learner:** 11–19
 - **Chapter Status:** Planned — Outline Only
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: First editorial draft created.** The Urdu manuscript, separate teacher answer key and original SVG visual are committed. The source plan records preliminary online checks only. Nothing has been approved by qualified scholars; printed-source collation, Urdu proofreading, educational review and scholarly approval remain pending.
 
 ## Chapter Purpose
 
@@ -89,11 +89,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full Urdu manuscript: FIRST EDITORIAL DRAFT — [Chapter 9](../../chapters/CHAPTER-09-INTRODUCTION-TO-HANAFI-SCHOOL.md)
+- Separate teacher answer key: FIRST DRAFT — [Answer key](../../chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- Original visual: CREATED — [Hanafi School development SVG](../../assets/A03-CH09-HANAFI-SCHOOL-HISTORICAL-DEVELOPMENT.svg)
+- Online locator checks: RECORDED — preliminary historical, bibliographic and methodology references in the scope/source plan
+- Printed-source collation: Not started
 - Scholarly review: Not started
 - Educational review: Not started
-- Editorial review: Not started
+- Urdu editorial review: Not started
 - Publication: Not started
 
 ## Editorial Notes
