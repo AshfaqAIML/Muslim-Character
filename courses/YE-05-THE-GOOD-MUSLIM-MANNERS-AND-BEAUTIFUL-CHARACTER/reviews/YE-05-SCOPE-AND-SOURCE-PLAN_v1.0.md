@@ -37,7 +37,7 @@ For teaching purposes, this book often uses **Akhlaq** for qualities of characte
 | Chapter | Expected source families | Verification caution |
 |---:|---|---|
 | 01 | Qur'an 68:4; Qur'an 16:90; Sahih al-Bukhari 6035; Sahih Muslim 2553a | Use the Hadith wording with correct reference and context; label Urdu as explanatory meaning, not a published translation. |
-| 02 | Qur'an 33:21; 68:4; selected Sahih reports on the Prophet's kindness and character | Do not retell YE-03 or invent scenes/dialogue; no depiction of the Prophet ﷺ. |
+| 02 | Qur'an 33:21 and 68:4; Sahih al-Bukhari 6038, 6039 and 3560; Sahih Muslim 2593 | Use brief verified examples of gentleness, family service and restraint; do not retell YE-03, invent scenes/dialogue or depict the Prophet ﷺ. |
 | 03 | Qur'an 9:119; 17:34; selected Sahih reports on truthfulness and trust | Verify report wording and context; do not teach children to disclose private information to unsafe people. |
 | 04 | Qur'an 17:23–24; 31:14–15; selected reports on kindness to parents and family | Teach kindness without demanding compliance with harmful or unlawful instructions; avoid taking up YE-07's full family-rights scope. |
 | 05 | Qur'an 20:114; 58:11; selected reports on seeking knowledge and respect for teachers | Avoid inventing a Hadith about a teacher's absolute authority; respect is mutual and safeguarding applies. |
@@ -59,6 +59,19 @@ For teaching purposes, this book often uses **Akhlaq** for qualities of characte
 **Editorial decision:** The first chapter introduces Akhlaq and Adab as related concepts. It uses a practical child-level distinction—character qualities and the manners through which they appear—without claiming that the terms have no overlap in classical usage. Qur'an 68:4 and 16:90 provide the Qur'anic foundation; Bukhari 6035 and Muslim 2553a provide Hadith examples. The Arabic excerpts and Urdu explanatory meanings are kept distinct. The chapter does not judge a child's inner sincerity and includes a clear boundary that respect does not require a child to obey unsafe instructions or remain silent about harm. Printed-source collation and qualified scholarly review remain open.
 
 These are initial online locators. Exact Arabic, selected Mushaf, Kanz-ul-Iman and Hadith edition text, numbering, context, translation wording and all further chapter claims must be checked before approval.
+
+## Primary locators for Chapter 2
+
+1. **Qur'an 68:4** — Allah describes the Prophet ﷺ as having magnificent character. Online locator: [Qur'an 68:4](https://quran.com/68/4).
+2. **Qur'an 33:21** — presents the Messenger of Allah ﷺ as an excellent example for believers. Online locator: [Qur'an 33:21](https://quran.com/33/21).
+3. **Sahih al-Bukhari 6038** — Anas ibn Malik reports that he served the Prophet ﷺ for ten years and was not rebuked with the word “uff” or repeatedly blamed in the manner described in the narration. Online locator: [Sahih al-Bukhari 6038](https://sunnah.com/bukhari:6038).
+4. **Sahih al-Bukhari 6039** — A'ishah describes the Prophet ﷺ helping with the work of his family at home. Online locator: [Sahih al-Bukhari 6039](https://sunnah.com/bukhari:6039).
+5. **Sahih Muslim 2593** — teaches the virtue of gentleness and that Allah loves gentleness. Online locator: [Sahih Muslim 2593](https://sunnah.com/muslim:2593).
+6. **Sahih al-Bukhari 3560** — A'ishah reports that the Prophet ﷺ chose the easier of two permissible matters when no sin was involved and did not seek personal revenge. Online locator: [Sahih al-Bukhari 3560](https://sunnah.com/bukhari:3560).
+
+**Editorial decision:** The chapter uses Qur'an 68:4 and 33:21 to introduce the Prophet ﷺ as the model of excellent character. The Hadith examples are limited to gentle treatment of Anas (Bukhari 6038), helping family members at home (Bukhari 6039), the virtue of gentleness (Muslim 2593), and choosing a permissible easier course without personal revenge (Bukhari 3560). These are short character lessons, not a retelling of Seerah; readers are directed to YE-03 for the wider biography. The chapter does not depict the Prophet ﷺ. It makes clear that gentleness does not require accepting wrongdoing, keeping harm secret or abandoning personal safety. Arabic extracts and Urdu explanations are labelled separately; Urdu explanations are child-friendly paraphrases, not Kanz-ul-Iman or published Hadith translation quotations. Online locators are not printed-edition collation; qualified scholarly review remains open.
+
+These are online locators only. Exact Arabic, Hadith numbering, context, selected printed editions, translation wording and theological/editorial phrasing must be checked before approval.
 
 ## Translation and editorial policy
 
