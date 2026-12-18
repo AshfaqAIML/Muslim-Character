@@ -1,0 +1,26 @@
+# A05 Volume I — Chapter Index
+
+**Volume:** I — Foundational Surahs and Qur'anic worldview  
+**Course:** A05 — Understanding the Qur'an: Tafsir and Thematic Study  
+**Planned chapters:** 4  
+**Current content stage:** 1 / 4 first-draft manuscripts and teacher answer keys
+
+| Chapter | Title | Manuscript | Separate teacher answer key | Status |
+|---:|---|---|---|---|
+| 01 | How to Approach the Tafsir of the Qur'an | [Chapter 01](./CHAPTER-01-HOW-TO-APPROACH-TAFSIR.md) | [Answer key](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial draft; source and scholarly review pending |
+| 02 | Surah al-Fatihah: The Foundation of Guidance | Outline only | Not started | Planned |
+| 03 | Surah al-Ikhlas: The Oneness of Allah | Outline only | Not started | Planned |
+| 04 | Surah al-Asr: Time, Faith and Human Success | Outline only | Not started | Planned |
+
+## Chapter 01 supporting records
+
+- [Chapter 01 source register](../reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md)
+- [Volume I visual asset register](../assets/README.md)
+- [Chapter 01 Tafsir-source diagram](../assets/A05-V01-CH01-TAFSIR-SOURCE-RELATIONSHIP.svg)
+- [Chapter 01 classical-Tafsir reference map](../assets/A05-V01-CH01-CLASSICAL-TAFSIR-MAP.svg)
+
+## Drafting and review rule
+
+Preserve the course chapter titles and numbering from the Master Curriculum Catalogue. Every chapter requires its own Urdu-first manuscript, separate teacher-facing answer key, chapter-level source register, and non-depictive visuals where specified in its outline. A first draft is not source-verified, scholar-approved or publication-ready.
+
+Do not reproduce Qur'anic Arabic or a published Urdu translation until the exact selected Mushaf / translation edition and relevant pages have been checked and logged. Do not invent Hadith wording, grades, report numbers, publisher details or page references.
