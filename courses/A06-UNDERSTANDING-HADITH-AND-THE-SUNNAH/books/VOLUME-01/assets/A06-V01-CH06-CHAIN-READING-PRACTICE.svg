@@ -22,10 +22,10 @@
 <text x="400" y="292" font-size="16">المصنّف</text>
 <text x="1000" y="264" font-size="21" font-weight="700">2 · al-Ḥumaydī ʿAbdullāh b. al-Zubayr</text>
 <text x="1000" y="292" font-size="16">الحميدي عبد الله بن الزبير</text>
-<text x="400" y="384" font-size="21" font-weight="700">3 · Sufyān b. ʿUyaynah</text>
-<text x="400" y="412" font-size="16">سفيان</text>
-<text x="1000" y="384" font-size="21" font-weight="700">4 · Yaḥyā b. Saʿīd al-Anṣārī</text>
-<text x="1000" y="412" font-size="16">يحيى بن سعيد الأنصاري</text>
+<text x="400" y="384" font-size="21" font-weight="700">4 · Yaḥyā b. Saʿīd al-Anṣārī</text>
+<text x="400" y="412" font-size="16">يحيى بن سعيد الأنصاري</text>
+<text x="1000" y="384" font-size="21" font-weight="700">3 · Sufyān b. ʿUyaynah</text>
+<text x="1000" y="412" font-size="16">سفيان بن عيينة</text>
 <text x="400" y="504" font-size="21" font-weight="700">5 · Muḥammad b. Ibrāhīm al-Taymī</text>
 <text x="400" y="532" font-size="16">محمد بن إبراهيم التيمي</text>
 <text x="1000" y="504" font-size="21" font-weight="700">6 · ʿAlqamah b. Waqqāṣ al-Laythī</text>
@@ -36,8 +36,8 @@
 </g>
 <path d="M670 272 H720 M712 264 L720 272 L712 280" fill="none" stroke="#456e8d" stroke-width="3"/>
 <path d="M1000 314 V340 M992 332 L1000 340 L1008 332" fill="none" stroke="#456e8d" stroke-width="3"/>
-<path d="M670 392 H720 M712 384 L720 392 L712 400" fill="none" stroke="#456e8d" stroke-width="3"/>
-<path d="M1000 434 V460 M992 452 L1000 460 L1008 452" fill="none" stroke="#456e8d" stroke-width="3"/>
+<path d="M730 392 H680 M688 384 L680 392 L688 400" fill="none" stroke="#456e8d" stroke-width="3"/>
+<path d="M400 434 V460 M392 452 L400 460 L408 452" fill="none" stroke="#456e8d" stroke-width="3"/>
 <path d="M670 512 H720 M712 504 L720 512 L712 520" fill="none" stroke="#456e8d" stroke-width="3"/>
 <path d="M1000 554 C1000 575 970 580 950 600" fill="none" stroke="#456e8d" stroke-width="3"/>
 <rect x="80" y="730" width="590" height="205" rx="20" fill="#edf3e9" stroke="#6c8759" stroke-width="3"/>
