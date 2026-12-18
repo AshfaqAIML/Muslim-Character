@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">اسراء کا غیر تصویری تعلیمی سیاقی خاکہ</title>
+  <desc id="desc">دو الگ شناختی خانوں میں مکہ مکرمہ کی مسجد حرام اور بیت المقدس کی مسجد اقصیٰ دکھائی گئی ہیں۔ درمیان میں ایک مفہومی رابطہ ہے، جغرافیائی راستہ نہیں۔ خاکہ قرآنی آیت 17:1 کے واضح بیان سے آگے غیبی تفصیلات یا پیمانے پر راستہ نہیں دکھاتا۔</desc>
+  <rect x="0" y="0" width="1200" height="760" rx="30" fill="#f7f4ec"/>
+  <text x="600" y="72" text-anchor="middle" direction="rtl" font-size="38" font-family="sans-serif" fill="#203040">واقعۂ اسراء — قرآنی سیاق</text>
+  <text x="600" y="116" text-anchor="middle" direction="rtl" font-size="23" font-family="sans-serif" fill="#596875">سورۃ الإسراء، آیت 17:1</text>
+
+  <rect x="72" y="180" width="420" height="250" rx="26" fill="#e8edf0" stroke="#71899a" stroke-width="3"/>
+  <text x="282" y="235" text-anchor="middle" direction="rtl" font-size="33" font-family="sans-serif" fill="#1e3a4b">مکّہ مکرمہ</text>
+  <text x="282" y="290" text-anchor="middle" direction="rtl" font-size="29" font-family="sans-serif" fill="#29495c">مسجدِ حرام</text>
+  <text x="282" y="344" text-anchor="middle" direction="rtl" font-size="21" font-family="sans-serif" fill="#435b69">آیت میں مذکور آغاز</text>
+  <text x="282" y="390" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#435b69">Makkah</text>
+
+  <rect x="708" y="180" width="420" height="250" rx="26" fill="#e9eee3" stroke="#8d9f81" stroke-width="3"/>
+  <text x="918" y="235" text-anchor="middle" direction="rtl" font-size="33" font-family="sans-serif" fill="#2d452d">بیت المقدس</text>
+  <text x="918" y="290" text-anchor="middle" direction="rtl" font-size="29" font-family="sans-serif" fill="#38543a">مسجدِ اقصیٰ</text>
+  <text x="918" y="344" text-anchor="middle" direction="rtl" font-size="21" font-family="sans-serif" fill="#4a6047">آیت میں مذکور منزل</text>
+  <text x="918" y="390" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#4a6047">Jerusalem</text>
+
+  <path d="M520 305 L680 305" stroke="#526d7d" stroke-width="5" stroke-dasharray="10 12" fill="none"/>
+  <path d="M660 286 L682 305 L660 324" stroke="#526d7d" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="600" y="265" text-anchor="middle" direction="rtl" font-size="22" font-family="sans-serif" fill="#465d6d">رات کا سفر</text>
+
+  <rect x="120" y="486" width="960" height="116" rx="22" fill="#203b53"/>
+  <text x="600" y="533" text-anchor="middle" direction="rtl" font-size="27" font-family="sans-serif" fill="#ffffff">آیت میں بیان کردہ مقصد</text>
+  <text x="600" y="574" text-anchor="middle" direction="rtl" font-size="24" font-family="sans-serif" fill="#e5edf2">اللہ تعالیٰ کی نشانیوں میں سے دکھانا</text>
+
+  <text x="600" y="655" text-anchor="middle" direction="rtl" font-size="19" font-family="sans-serif" fill="#4e5962">یہ مفہومی خاکہ ہے، نہ کہ جغرافیائی نقشہ یا غیبی واقعے کی تصویر۔</text>
+  <text x="600" y="690" text-anchor="middle" direction="rtl" font-size="19" font-family="sans-serif" fill="#4e5962">خط صرف آیت میں مذکور دونوں مقامات کا تعلیمی تعلق دکھاتا ہے؛ فاصلہ، راستہ اور وقت متعین نہیں کرتا۔</text>
+</svg>
