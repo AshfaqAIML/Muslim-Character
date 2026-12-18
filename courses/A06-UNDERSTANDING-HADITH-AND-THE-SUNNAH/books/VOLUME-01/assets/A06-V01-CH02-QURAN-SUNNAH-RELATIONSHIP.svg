@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Qur'an and Sunnah relationship diagram</title>
+  <desc id="desc">A non-depictive teaching diagram showing Qur'anic guidance connected with Prophetic teaching and practice, transmitted Hadith reports, scholarly evaluation, and responsible understanding. It highlights confirmation, explanation and additional Prophetic guidance.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#334155"/></marker>
+    <style>
+      .heading{font:700 30px sans-serif;fill:#0f172a}
+      .sub{font:400 17px sans-serif;fill:#475569}
+      .boxhead{font:700 23px sans-serif;fill:#0f172a}
+      .body{font:400 18px sans-serif;fill:#334155}
+      .urdu{font:600 22px sans-serif;fill:#0f172a}
+      .tag{font:700 17px sans-serif;fill:#1e3a8a}
+      .line{stroke:#334155;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="760" fill="#f8fafc"/>
+  <text x="600" y="54" text-anchor="middle" class="heading">قرآن اور سنت کا باہمی تعلق</text>
+  <text x="600" y="86" text-anchor="middle" class="sub">تعلیمی خاکہ — مصادر کو الگ الگ شناخت کرتے ہوئے ان کا ربط سمجھیں</text>
+
+  <rect x="390" y="120" width="420" height="118" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <text x="600" y="162" text-anchor="middle" class="boxhead">QUR'AN — القرآن الكريم</text>
+  <text x="600" y="194" text-anchor="middle" class="body">بنیادی الٰہی کتاب اور ہدایت</text>
+  <text x="600" y="220" text-anchor="middle" class="sub">آیات، سیاق اور تفسیر کے ساتھ مطالعہ</text>
+
+  <path d="M600 238 L600 292" class="line"/>
+  <rect x="330" y="300" width="540" height="122" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+  <text x="600" y="342" text-anchor="middle" class="boxhead">PROPHETIC TEACHING &amp; PRACTICE</text>
+  <text x="600" y="376" text-anchor="middle" class="urdu" direction="rtl">تعلیم، عمل، وضاحت اور نبوی رہنمائی</text>
+  <text x="600" y="402" text-anchor="middle" class="sub">رسول اللہ ﷺ کی ثابت شدہ سنت</text>
+
+  <path d="M600 422 L600 470" class="line"/>
+  <rect x="350" y="478" width="500" height="98" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+  <text x="600" y="516" text-anchor="middle" class="boxhead">HADITH REPORTS — روایاتِ حدیث</text>
+  <text x="600" y="548" text-anchor="middle" class="body">سند، متن، روایت اور نقل کے اختلافات کی تحقیق</text>
+
+  <path d="M600 576 L600 620" class="line"/>
+  <rect x="330" y="628" width="540" height="90" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+  <text x="600" y="665" text-anchor="middle" class="boxhead">SCHOLARLY UNDERSTANDING</text>
+  <text x="600" y="696" text-anchor="middle" class="body">تفسیر، حدیث، اصولِ فقہ اور ذمہ دارانہ عمل</text>
+
+  <rect x="48" y="292" width="236" height="128" rx="16" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="166" y="330" text-anchor="middle" class="tag">01 — CONFIRM</text>
+  <text x="166" y="364" text-anchor="middle" class="urdu" direction="rtl">تائید و تاکید</text>
+  <text x="166" y="392" text-anchor="middle" class="sub">حکم کی تقویت</text>
+  <path d="M284 358 L324 358" class="line"/>
+
+  <rect x="916" y="292" width="236" height="128" rx="16" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="1034" y="330" text-anchor="middle" class="tag">02 — EXPLAIN</text>
+  <text x="1034" y="364" text-anchor="middle" class="urdu" direction="rtl">بیان و تفصیل</text>
+  <text x="1034" y="392" text-anchor="middle" class="sub">عملی صورت کی وضاحت</text>
+  <path d="M916 358 L876 358" class="line"/>
+
+  <rect x="916" y="478" width="236" height="98" rx="16" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="1034" y="512" text-anchor="middle" class="tag">03 — GUIDANCE</text>
+  <text x="1034" y="544" text-anchor="middle" class="urdu" direction="rtl">اضافی نبوی رہنمائی</text>
+  <path d="M916 528 L856 528" class="line"/>
+
+  <text x="600" y="744" text-anchor="middle" class="sub">نوٹ: یہ تعلیمی خاکہ ہے؛ یہ کسی روایت کی صحت یا کسی فقہی حکم کا خودکار فیصلہ نہیں کرتا۔</text>
+</svg>
