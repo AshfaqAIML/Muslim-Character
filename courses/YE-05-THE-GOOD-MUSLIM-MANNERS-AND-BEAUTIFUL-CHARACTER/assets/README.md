@@ -12,6 +12,7 @@
 | [YE05-CH02-PROPHET-EXCELLENT-CHARACTER.svg](./YE05-CH02-PROPHET-EXCELLENT-CHARACTER.svg) | 2 | Summarises lessons from verified sources about gentleness, helping family, patience and kind conduct; does not depict the Prophet ﷺ. | Original project-created SVG. |
 | [YE05-CH03-TRUTHFULNESS-PROMISES-TRUST.svg](./YE05-CH03-TRUTHFULNESS-PROMISES-TRUST.svg) | 3 | Shows three linked habits: speak truthfully, make and keep sensible promises, and protect entrusted items and responsibilities. | Original project-created SVG. |
 | [YE05-CH04-RESPECT-PARENTS-ELDERS-FAMILY.svg](./YE05-CH04-RESPECT-PARENTS-ELDERS-FAMILY.svg) | 4 | Summarises respectful speech, helpful cooperation, permission and care for others' belongings, and seeking safe help. | Original project-created SVG. |
+| [YE05-CH05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.svg](./YE05-CH05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.svg) | 5 | Shows attentive learning, asking questions politely, cooperating with classmates, and caring for school resources. | Original project-created SVG. |
 
 ## Visual quality notes
 
