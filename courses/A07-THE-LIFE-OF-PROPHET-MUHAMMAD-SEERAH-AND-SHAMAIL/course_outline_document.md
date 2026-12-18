@@ -1096,13 +1096,13 @@ Use the Master Curriculum Catalogue's recommended assessment weightings; do not 
 - Three volume specifications: present.
 - Sixteen chapter outlines: present.
 - Consolidated course outline document: this file.
-- A07 parent-course chapter manuscripts: **2/16 first editorial drafts** (Chapters 01–02).
-- Separate A07 answer keys: **2/16 first drafts** (Chapters 01–02).
-- A07 chapter source registers: **2 initial registers** (Chapters 01–02; printed collation incomplete).
-- A07 chapter visuals: **4 original SVGs** (two each for Chapters 01–02).
+- A07 parent-course chapter manuscripts: **10/16 first editorial drafts** (Chapters 01–02).
+- Separate A07 answer keys: **10/16 first drafts** (Chapters 01–02).
+- A07 chapter source registers: **10 initial registers** (Chapters 01–02; printed collation incomplete).
+- A07 chapter visuals: **20 original SVGs** (two each for Chapters 01–02).
 - Existing YE-03 child edition: 12/12 first-draft manuscripts and keys; paused with its own handover and review gates; not counted as A07 parent-course drafting.
 
-**Chapter 01–02 drafting instructions and next gate:** the owner explicitly instructed the drafting of Chapters 01 and 02. Their volume placement remains provisional. These instructions do not approve D-03 (9/5/2 allocation) or D-04 (three-Part grouping), and D-05/CAT-02 remain open. Before commissioning Chapter 03, record the owner decisions or obtain a further explicit instruction. Both chapters require printed-source collation, qualified scholarly review, educational/safeguarding review and editorial revision.
+**Drafting status through Chapter 10:** Chapters 01–10 have first Urdu editorial drafts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapter 10 is the first current draft in the proposed Volume II sequence. This progress does not approve D-03 (9/5/2 allocation) or D-04 (three-Part grouping); D-05/CAT-02 remain open. Chapters 11–16 remain to be drafted. All drafted chapters require printed-source collation, qualified scholarly review, educational/safeguarding review and editorial revision.
 
 ## Canonical repository references
 
@@ -1128,3 +1128,8 @@ Use the Master Curriculum Catalogue's recommended assessment weightings; do not 
 ## Chapter 09 drafting status — 18 December 2026
 
 Chapter 09 — *The Pledges of Aqabah and Hijrah* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals have been committed. This completes first-draft coverage of all nine chapters currently assigned to the proposed Volume I. This does not resolve D-03 or approve the proposed 9/5/2 volume allocation; D-04 also remains pending. Source collation and scholarly, language, educational and publication review remain outstanding.
+
+
+### Chapter 10 — Establishing the Muslim Community in Madinah
+
+**Status:** First Urdu editorial draft, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals created. The chapter covers the mosque, Adhan, market ethics, Muhajirun–Ansar brotherhood and the Sahifah of Madinah. It treats the Sahifah as a transmitted historical text and records scholarly debate over unity, dating, stages and group identities. Exact printed-source collation and qualified review remain outstanding.
