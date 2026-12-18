@@ -11,7 +11,7 @@ import { ye04Book } from "../prisma/seed-data/ye04-book";
 
 const plannedChapters = plannedBooks.reduce((n, b) => n + b.chapters.length, 0);
 const real = [ye01Book, a02Book, ye03Book, ye04Book];
-const realChapters = real.reduce((n: number, b: any) => n + b.chapters.length, 0);
+const realChapters = real.reduce((n, b) => n + b.chapters.length, 0);
 
 console.log("planned books:", plannedBooks.length);
 console.log("planned chapters:", plannedChapters);
