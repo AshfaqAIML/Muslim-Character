@@ -244,7 +244,7 @@ The Master Curriculum Catalogue also specifies a separate supporting Arabic prog
 
 ## 5. Current manuscript shelf — actual repository status
 
-The following are the manuscript workspaces currently present under `courses/`. Eight workspaces have first-draft content: A03, A05, A06, YE-01, A02, YE-03, YE-04 and YE-05. A03 is paused by owner direction at 10/12; A05 has completed its 13/13 first-draft pass and is in source-collation and review; A06 has begun with 1/14 chapters; YE-03 is paused with a saved handover; YE-04 has a complete twelve-chapter first-draft set awaiting review; YE-05 has five first-draft chapters. This is a snapshot of the current content archive, not a statement that the remaining planned books are cancelled.
+The following are the manuscript workspaces currently present under `courses/`. Eight workspaces have first-draft content: A03, A05, A06, YE-01, A02, YE-03, YE-04 and YE-05. A03 is paused by owner direction at 10/12; A05 has completed its 13/13 first-draft pass and is in source-collation and review; A06 has begun with 2/14 chapters; YE-03 is paused with a saved handover; YE-04 has a complete twelve-chapter first-draft set awaiting review; YE-05 has five first-draft chapters. This is a snapshot of the current content archive, not a statement that the remaining planned books are cancelled.
 
 | Book ID | Book | Workspace | Current manuscript status |
 |---|---|---|---|
