@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">غسل اور تیمم: سوالات کا تعلیمی خاکہ</title><desc id="desc">غسل یا تیمم کے بارے میں فیصلہ کرنے سے پہلے واقعہ، پانی، عذر اور اہل علم سے تصدیق کے سوالات کا غیر فتویٰ تعلیمی خاکہ۔</desc>
+<rect width="1200" height="900" fill="#f7f5ef"/>
+<text x="600" y="72" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="38" fill="#183b36">غسل اور تیمم: سوالات کا تعلیمی خاکہ</text>
+<text x="600" y="115" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#53645f">یہ چارٹ فتویٰ نہیں؛ اصل حکم مستند حنفی ماخذ سے معلوم کریں</text>
+<rect x="390" y="160" width="420" height="100" rx="22" fill="#e2ece6" stroke="#426b5c" stroke-width="3"/>
+<text x="600" y="202" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#183b36">کیا غسل درکار ہونے کا</text><text x="600" y="235" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#183b36">کوئی معتبر سبب موجود ہے؟</text>
+<path d="M600 260 V320 M600 320 H300 V365 M600 320 H900 V365" fill="none" stroke="#71857d" stroke-width="4"/>
+<rect x="100" y="365" width="400" height="120" rx="18" fill="#fff" stroke="#9a7950" stroke-width="3"/>
+<text x="300" y="410" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#473722">ہاں / تحقیق درکار</text><text x="300" y="450" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#473722">سبب اور غسل کے فرائض دیکھیں</text>
+<rect x="700" y="365" width="400" height="120" rx="18" fill="#fff" stroke="#9a7950" stroke-width="3"/>
+<text x="900" y="410" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#473722">نہیں / واضح نہیں</text><text x="900" y="450" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#473722">اندازہ نہ لگائیں؛ حقیقت معلوم کریں</text>
+<path d="M300 485 V555 M900 485 V555" stroke="#71857d" stroke-width="4"/>
+<rect x="100" y="555" width="400" height="105" rx="18" fill="#e8edf4" stroke="#58718c" stroke-width="3"/>
+<text x="300" y="598" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#263c53">کیا پانی استعمال کرنا</text><text x="300" y="632" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#263c53">ممکن اور بے ضرر ہے؟</text>
+<rect x="700" y="555" width="400" height="105" rx="18" fill="#f3e8df" stroke="#a36c45" stroke-width="3"/>
+<text x="900" y="598" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#56351f">کیا پانی کی عدم دستیابی</text><text x="900" y="632" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#56351f">یا معتبر عذر ثابت ہے؟</text>
+<path d="M300 660 V710 M900 660 V710" stroke="#71857d" stroke-width="4"/>
+<rect x="100" y="710" width="400" height="105" rx="18" fill="#e2ece6" stroke="#426b5c" stroke-width="3"/>
+<text x="300" y="752" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#183b36">غسل کے احکام سیکھیں</text><text x="300" y="785" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#183b36">پانی اور تمام فرائض کی تحقیق</text>
+<rect x="700" y="710" width="400" height="105" rx="18" fill="#e8edf4" stroke="#58718c" stroke-width="3"/>
+<text x="900" y="752" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#263c53">تیمم کی شرائط پوچھیں</text><text x="900" y="785" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#263c53">طریقہ اور عذر کے خاتمے کی تحقیق</text>
+<text x="600" y="865" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#53645f">ہر حقیقی صورت میں مکمل حقائق کے ساتھ مستند حنفی عالم سے رجوع کریں</text>
+</svg>
