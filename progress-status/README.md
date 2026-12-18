@@ -50,7 +50,7 @@ are recorded in the [reconciliation note](./00-project-foundation/STATUS-RECONCI
 | School | Subject area | Status | Repository evidence |
 |---|---|---|---|
 | A | Foundations of Islam and Muslim Identity | **In progress** | A02 has a complete first-draft chapter set and assessment draft; YE-01 has child-edition drafts. A01/A02 course mapping remains unresolved. |
-| B | Character, Spirituality and Personal Development | **Planned** | Course titles and architecture are catalogued; no active manuscript workspace is recorded for this school. |
+| B | Character, Spirituality and Personal Development | **Planned** | B01/B02 parent-course manuscripts remain planned; the age-specific YE-05 pathway edition has started with one first-draft chapter. |
 | C | Muslim Family and Relationships | **Planned** | Proposed family-series scope exists; no book manuscript is recorded. |
 | D | Islam and the Modern World | **Planned** | Course titles are catalogued; no active manuscript workspace is recorded for this school. |
 | E | Islamic Civilisation, Leadership and the Future | **Planned** | Course titles are catalogued; no active manuscript workspace is recorded for this school. |
@@ -67,6 +67,8 @@ work and its required review gates are evidenced.
 | A02 — Foundations of Iman | 12 chapter drafts, 12 answer keys, cumulative assessment draft, and three online locator-check batches. [Completion record](../courses/A02-FOUNDATIONS-OF-IMAN/A02-COMPLETION-STATUS_v1.0.md) | **Draft completed** | Printed-source and translation collation, qualified scholarly and educational review, and publication approval. |
 | YE-01 — My First Journey to Knowing Allah | 12 child-edition editorial drafts and answer keys, plus source recovery and editorial audit records. [Completion record](../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/YE-01-COMPLETION-STATUS_v1.0.md) | **Draft completed** | Final sequence acceptance, source/translation collation, copy-edit, age-level and qualified scholarly review. |
 | YE-03 — My Beloved Prophet Muhammad ﷺ | Twelve chapter drafts and twelve answer keys; Chapters 1–6 are synced to the digital reader as labelled drafts. [Completion record](../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/YE-03-COMPLETION-STATUS_v1.0.md) | **In progress** | Resolve parent-course mapping, sync Chapters 7–12, draft completion work is complete, then complete source, educational, safeguarding, and qualified scholarly review. |
+| YE-04 — Discovering Islam: My First Islamic Beliefs | 12 / 12 chapter drafts, 12 answer keys and 12 original SVG visuals. [Completion record](../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/YE-04-COMPLETION-STATUS_v1.0.md) | **Draft completed** | Printed-source collation, qualified scholarly review, Urdu proofreading, child-suitability, safeguarding, assessment and reader integration. |
+| YE-05 — The Good Muslim: Manners and Beautiful Character | Dedicated pathway workspace; Chapter 1 manuscript, answer key and original SVG plus a 12-chapter plan. [Completion record](../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/YE-05-COMPLETION-STATUS_v1.0.md) | **In progress** | Draft Chapters 2–12 and their answer keys; verify sources; complete scholarly, educational, safeguarding and publication reviews. |
 
 The shared catalogue has 50 proposed core volumes and supplementary resources,
 but these planning entries are not manuscript-completion claims. The separate
