@@ -43,6 +43,9 @@ A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ا�
 - [Chapter 1 — مسلمان ہونے کا مطلب کیا ہے؟](./chapters/CHAPTER-01-WHAT-DOES-IT-MEAN-TO-BE-A-MUSLIM.md)
 - [Chapter 1 teacher answer key](./chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
 - [Chapter 1 visual — Islam, Iman and Ihsan](./assets/A03-CH01-ISLAM-IMAN-IHSAN.svg)
+- [Chapter 2 — اسلام کا مفہوم اور بنیادی ڈھانچہ](./chapters/CHAPTER-02-THE-MEANING-OF-ISLAM.md)
+- [Chapter 2 teacher answer key](./chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Chapter 2 visual — Structure of Islam](./assets/A03-CH02-STRUCTURE-OF-ISLAM.svg)
 - [Visual asset register](./assets/README.md)
 
 ## Teaching and age adaptation
@@ -76,5 +79,5 @@ A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ا�
 
 Continue the twelve chapters in the [chapter index](./chapters/README.md) in the same order as the Master Curriculum Catalogue. Each chapter requires a full Urdu manuscript, a separate teacher-facing answer key, chapter-end references and an original non-depictive visual where it improves learning.
 
-**Next chapter:** Chapter 2 — اسلام کا مفہوم اور بنیادی ڈھانچہ.
+**Next chapter:** Chapter 3 — ایمان: عقیدہ اور باطنی یقین.
 
