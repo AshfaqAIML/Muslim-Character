@@ -257,6 +257,6 @@ This document records work that remains open. A task is not complete merely beca
 | 17 December 2026 | YE-01 Chapter 10 first editorial rewrite and answer key committed. The first drafting pass for A01 core Chapters 3–10 is complete; whole-book copy-edit, source collation, educational and qualified scholarly review remain open. |
 
 
-| Date | Update |
-|---|---|
-| 18 December 2026 | A03 Chapter 2 — اسلام کا مفہوم اور بنیادی ڈھانچہ — manuscript, separate answer key, original SVG and online Qur'an/Hadith locator notes committed. Draft count: 2/12. Next chapter: ایمان: عقیدہ اور باطنی یقین. Printed-source collation, qualified scholarly review and Urdu/age-level review remain pending. |
+## Latest A03 update — 18 December 2026
+
+Chapter 2 — اسلام کا مفہوم اور بنیادی ڈھانچہ — manuscript, separate answer key, original SVG and online Qur'an/Hadith locator notes committed. Draft count: 2/12. Next chapter: ایمان: عقیدہ اور باطنی یقین. Printed-source collation, qualified scholarly review and Urdu/age-level review remain pending.
