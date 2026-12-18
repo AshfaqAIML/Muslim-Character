@@ -3,12 +3,12 @@
 **Book:** *The Good Muslim: Manners and Beautiful Character*  
 **Urdu working title:** اچھا مسلمان: اخلاق اور بہترین آداب  
 **Pathway:** Young Explorers · Ages 7–10  
-**Status:** 1 / 12 first editorial drafts
+**Status:** 2 / 12 first editorial drafts
 
 | Chapter | Title | Manuscript | Answer key | Status |
 |---:|---|---|---|---|
 | 01 | اخلاق اور آداب کیا ہیں؟ | [Chapter 1](./CHAPTER-01-AKHLAQ-AND-ADAB.md) | [Answer key](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial draft |
-| 02 | رسول اللہ ﷺ کا بہترین کردار | Planned | Planned | Not started |
+| 02 | رسول اللہ ﷺ کا بہترین کردار | [Chapter 2](./CHAPTER-02-PROPHET-EXCELLENT-CHARACTER.md) | [Answer key](./answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial draft |
 | 03 | سچائی، وعدہ اور امانت | Planned | Planned | Not started |
 | 04 | والدین، بزرگوں اور گھر والوں کا احترام | Planned | Planned | Not started |
 | 05 | استاد، علم اور اسکول کے آداب | Planned | Planned | Not started |
