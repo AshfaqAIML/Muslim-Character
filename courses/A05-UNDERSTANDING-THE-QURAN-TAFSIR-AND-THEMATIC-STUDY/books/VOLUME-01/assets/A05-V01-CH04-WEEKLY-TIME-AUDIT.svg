@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">سورۃ العصر کی روشنی میں ہفتہ وار وقت کا جائزہ</title>
+<desc id="desc">سات دنوں کے لیے عبادت، تعلیم و کام، خاندان و خدمت، آرام و صحت اور غور و اصلاح کے خانے فراہم کرتا ہے۔ نیچے چار سوالات اور ہفتے کے اختتام پر تین عملی فیصلے درج ہیں۔</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f6ee"/><stop offset="1" stop-color="#e9f0eb"/></linearGradient></defs>
+<rect width="1600" height="1100" rx="28" fill="url(#bg)"/>
+<text x="800" y="78" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="42" font-weight="700" fill="#1d4339" direction="rtl">ہفتہ وار وقت اور ذمہ داری کا جائزہ</text>
+<text x="800" y="123" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#536a60" direction="rtl">سورۃ العصر سے رہنمائی لینے والی تعلیمی سرگرمی — کوئی شرعی پیمانہ نہیں</text>
+<rect x="74" y="170" width="1452" height="500" rx="18" fill="#fff" stroke="#b6c7bd" stroke-width="2"/>
+<rect x="74" y="170" width="1452" height="64" rx="18" fill="#244c41"/>
+<g font-family="Noto Sans Arabic, Arial, sans-serif" text-anchor="middle" direction="rtl" fill="#fff" font-size="21" font-weight="700">
+ <text x="1450" y="211">دن</text><text x="1250" y="211">عبادت</text><text x="1030" y="211">تعلیم / کام</text><text x="810" y="211">خاندان / خدمت</text><text x="590" y="211">آرام / صحت</text><text x="340" y="211">غور / نوٹ</text>
+</g>
+<g stroke="#c8d4cc" stroke-width="2" fill="none">
+ <path d="M240 170V670 M460 170V670 M710 170V670 M930 170V670 M1160 170V670"/>
+ <path d="M74 296H1526 M74 362H1526 M74 428H1526 M74 494H1526 M74 560H1526 M74 626H1526"/>
+</g>
+<g font-family="Noto Sans Arabic, Arial, sans-serif" text-anchor="middle" fill="#294a40" font-size="22" direction="rtl">
+ <text x="1450" y="277">پیر</text><text x="1450" y="343">منگل</text><text x="1450" y="409">بدھ</text><text x="1450" y="475">جمعرات</text><text x="1450" y="541">جمعہ</text><text x="1450" y="607">ہفتہ</text><text x="1450" y="660">اتوار</text>
+ <text x="350" y="274" font-size="16" fill="#8a9b91">مختصر نوٹ</text><text x="350" y="340" font-size="16" fill="#8a9b91">مختصر نوٹ</text><text x="350" y="406" font-size="16" fill="#8a9b91">مختصر نوٹ</text><text x="350" y="472" font-size="16" fill="#8a9b91">مختصر نوٹ</text><text x="350" y="538" font-size="16" fill="#8a9b91">مختصر نوٹ</text><text x="350" y="604" font-size="16" fill="#8a9b91">مختصر نوٹ</text><text x="350" y="656" font-size="16" fill="#8a9b91">مختصر نوٹ</text>
+</g>
+<rect x="74" y="705" width="1452" height="140" rx="18" fill="#dce8df" stroke="#b7c9bd" stroke-width="2"/>
+<text x="1450" y="750" text-anchor="end" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="25" font-weight="700" fill="#22483e" direction="rtl">چار محاسبہ سوالات</text>
+<g font-family="Noto Sans Arabic, Arial, sans-serif" font-size="20" fill="#34584b" direction="rtl">
+ <text x="1430" y="795" text-anchor="end">1 — ایمان: کیا میرے فیصلے جواب دہی کے احساس سے جڑے ہیں؟</text>
+ <text x="820" y="795" text-anchor="end">2 — عمل: کیا میں اپنے فرائض اور حقوق دیانت سے ادا کرتا ہوں؟</text>
+ <text x="1430" y="830" text-anchor="end">3 — حق: کیا میں حق قبول اور خیر خواہی سے یاد دہانی کر سکتا ہوں؟</text>
+ <text x="820" y="830" text-anchor="end">4 — صبر: کس ذمہ داری میں تسلسل اور جائز مدد چاہیے؟</text>
+</g>
+<rect x="74" y="875" width="1452" height="145" rx="18" fill="#244c41"/>
+<text x="1450" y="920" text-anchor="end" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="25" font-weight="700" fill="#fff" direction="rtl">ہفتے کے اختتام پر تین فیصلے</text>
+<g font-family="Noto Sans Arabic, Arial, sans-serif" font-size="22" fill="#eef4ef" direction="rtl">
+ <text x="1430" y="966" text-anchor="end">1 — ایک اچھی عادت جسے برقرار رکھنا ہے۔</text>
+ <text x="940" y="966" text-anchor="end">2 — ایک غیر مفید مصروفیت جسے بہتر بنانا ہے۔</text>
+ <text x="430" y="966" text-anchor="end">3 — ایک نیک عمل جس کے لیے وقت مقرر کرنا ہے۔</text>
+</g>
+<text x="800" y="1065" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="17" fill="#60736a" direction="rtl">آرام، نیند، صحت، خاندان اور حالات کی ذمہ داریوں کو بھی جائزے میں شامل کریں۔ وقت کو ہر لمحہ کام سے بھرنا مقصد نہیں۔</text>
+</svg>
