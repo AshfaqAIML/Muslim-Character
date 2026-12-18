@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">ایک تہائی قرآن والی حدیث کی تعلیمی وضاحت</title>
+  <desc id="desc">حدیث میں سورۃ الاخلاص کی فضیلت، توحید کے مرکزی مضمون کی توضیح، اور اس بات کی تنبیہ کہ اس سے باقی قرآن کے مطالعے کی ضرورت ختم نہیں ہوتی۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f3e9"/><stop offset="1" stop-color="#edf1f3"/></linearGradient>
+    <style>
+      .h{font-family:serif;font-size:43px;font-weight:700;fill:#173d36}
+      .sub{font-family:serif;font-size:23px;fill:#576862}
+      .ttl{font-family:serif;font-size:29px;font-weight:700;fill:#173d36}
+      .body{font-family:serif;font-size:23px;fill:#293c37}
+      .note{font-family:serif;font-size:21px;font-weight:700;fill:#80592c}
+      .ref{font-family:serif;font-size:19px;fill:#52645e}
+    </style>
+  </defs>
+  <rect width="1400" height="900" rx="34" fill="url(#bg)"/>
+  <text x="700" y="78" class="h" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">سورۃ الاخلاص — ایک تہائی قرآن کی فضیلت</text>
+  <text x="700" y="122" class="sub" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">حدیث کے بیان اور اہلِ علم کی توضیح میں فرق</text>
+  <rect x="100" y="175" width="1200" height="185" rx="28" fill="#173d36"/>
+  <text x="700" y="233" text-anchor="middle" font-family="serif" font-size="30" font-weight="700" fill="#fff" direction="rtl" unicode-bidi="plaintext">حدیث کا بیان</text>
+  <text x="700" y="287" text-anchor="middle" font-family="serif" font-size="26" fill="#fff" direction="rtl" unicode-bidi="plaintext">صحیح البخاری 5013، 5015 اور صحیح مسلم 811a–b میں</text>
+  <text x="700" y="328" text-anchor="middle" font-family="serif" font-size="25" fill="#fff" direction="rtl" unicode-bidi="plaintext">سورۃ الاخلاص کو ایک تہائی قرآن کے برابر قرار دیا گیا ہے۔</text>
+  <path d="M700 365 L700 420" stroke="#536f68" stroke-width="5"/>
+  <path d="M690 408 L700 426 L710 408" stroke="#536f68" stroke-width="5" fill="none"/>
+  <rect x="100" y="440" width="565" height="220" rx="26" fill="#fff" stroke="#9db6c7" stroke-width="3"/>
+  <text x="382" y="493" class="ttl" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">اہلِ علم کی توضیح</text>
+  <text x="382" y="548" class="body" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">یہ سورت توحید کے مضمون کو</text>
+  <text x="382" y="588" class="body" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نہایت جامع انداز میں بیان کرتی ہے۔</text>
+  <text x="382" y="628" class="ref" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">یہ حدیث کی شرح ہے، حدیث کا لفظی متن نہیں۔</text>
+  <rect x="735" y="440" width="565" height="220" rx="26" fill="#fff" stroke="#c7b392" stroke-width="3"/>
+  <text x="1017" y="493" class="ttl" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">باقی قرآن کی اہمیت</text>
+  <text x="1017" y="548" class="body" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">احکام، قصص، اخلاق اور آخرت کی</text>
+  <text x="1017" y="588" class="body" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ہدایت بھی اپنی جگہ ضروری ہے۔</text>
+  <text x="1017" y="628" class="ref" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">تلاوت، فہم اور عمل کا تعلق جاری رہتا ہے۔</text>
+  <rect x="150" y="710" width="1100" height="120" rx="26" fill="#f3e3ca" stroke="#d3b88b" stroke-width="2"/>
+  <text x="700" y="760" class="note" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">اہم احتیاط</text>
+  <text x="700" y="800" class="body" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">اس فضیلت کا مطلب یہ نہیں کہ سورۃ الاخلاص پورے قرآن کے مطالعے کا بدل ہے۔</text>
+  <text x="700" y="875" class="ref" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">توضیحی خاکہ — ریاضیاتی یا فقہی فتویٰ نہیں</text>
+</svg>
