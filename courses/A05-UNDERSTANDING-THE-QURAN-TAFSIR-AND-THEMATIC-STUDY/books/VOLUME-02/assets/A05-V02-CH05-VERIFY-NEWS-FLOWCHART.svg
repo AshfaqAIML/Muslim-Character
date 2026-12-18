@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1250" viewBox="0 0 1500 1250" role="img" aria-labelledby="title desc">
+<title id="title">خبر کی تصدیق کا فلوچارٹ</title>
+<desc id="desc">غیر مصدقہ خبر ملنے پر دعویٰ واضح کریں، ماخذ کی جانچ کریں، آزاد تصدیق کریں، ممکنہ نقصان دیکھیں، پھر اسے مصدقہ، مزید تحقیق درکار یا غلط و گمراہ کن قرار دینے کے مطابق ذمہ دارانہ قدم اٹھائیں۔</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f6ef"/><stop offset="1" stop-color="#e7efe9"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#1a3d34" flood-opacity=".14"/></filter>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#496d5e"/></marker>
+</defs>
+<rect width="1500" height="1250" rx="28" fill="url(#bg)"/>
+<text x="750" y="70" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="42" font-weight="700" fill="#1e463b" direction="rtl">خبر آگے بھیجنے سے پہلے: تحقیق کا طریقہ</text>
+<text x="750" y="112" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="21" fill="#566e63" direction="rtl">سورۃ الحجرات 49:6 سے ماخوذ تعلیمی عمل — مکمل صحافتی یا قانونی تفتیش نہیں</text>
+<g filter="url(#shadow)">
+ <rect x="375" y="155" width="750" height="90" rx="18" fill="#244c42"/>
+ <rect x="375" y="300" width="750" height="90" rx="18" fill="#326858"/>
+ <rect x="375" y="445" width="750" height="90" rx="18" fill="#326858"/>
+ <rect x="375" y="590" width="750" height="90" rx="18" fill="#326858"/>
+ <rect x="375" y="735" width="750" height="90" rx="18" fill="#244c42"/>
+</g>
+<g font-family="Noto Sans Arabic, Arial, sans-serif" text-anchor="middle" direction="rtl">
+ <text x="750" y="210" font-size="30" font-weight="700" fill="#fff">1 — دعویٰ واضح کریں</text>
+ <text x="750" y="355" font-size="30" font-weight="700" fill="#fff">2 — اصل ماخذ پہچانیں</text>
+ <text x="750" y="500" font-size="30" font-weight="700" fill="#fff">3 — آزاد ذرائع سے تصدیق کریں</text>
+ <text x="750" y="645" font-size="30" font-weight="700" fill="#fff">4 — ممکنہ نقصان اور سیاق دیکھیں</text>
+ <text x="750" y="790" font-size="30" font-weight="700" fill="#fff">5 — ذمہ دارانہ فیصلہ کریں</text>
+</g>
+<g stroke="#496d5e" stroke-width="5" fill="none" marker-end="url(#arrow)">
+ <path d="M750 245V294"/><path d="M750 390V439"/><path d="M750 535V584"/><path d="M750 680V729"/>
+</g>
+<g filter="url(#shadow)">
+ <rect x="70" y="910" width="420" height="150" rx="18" fill="#d8e9dc" stroke="#a7c0ae" stroke-width="2"/>
+ <rect x="540" y="910" width="420" height="150" rx="18" fill="#f4e9c8" stroke="#d8c78f" stroke-width="2"/>
+ <rect x="1010" y="910" width="420" height="150" rx="18" fill="#f0d9d3" stroke="#d7b4a9" stroke-width="2"/>
+</g>
+<g font-family="Noto Sans Arabic, Arial, sans-serif" text-anchor="middle" direction="rtl">
+ <text x="280" y="960" font-size="28" font-weight="700" fill="#285442">مصدقہ</text>
+ <text x="280" y="1005" font-size="20" fill="#3c6250">معتبر شواہد مل گئے؛</text><text x="280" y="1035" font-size="20" fill="#3c6250">درست سیاق کے ساتھ بیان کریں۔</text>
+ <text x="750" y="960" font-size="28" font-weight="700" fill="#725a24">مزید تحقیق درکار</text>
+ <text x="750" y="1005" font-size="20" fill="#76663f">شواہد ناکافی یا متضاد؛</text><text x="750" y="1035" font-size="20" fill="#76663f">آگے نہ پھیلائیں۔</text>
+ <text x="1220" y="960" font-size="28" font-weight="700" fill="#7a3b2f">غلط یا گمراہ کن</text>
+ <text x="1220" y="1005" font-size="20" fill="#805249">شواہد دعوے کی تردید کریں؛</text><text x="1220" y="1035" font-size="20" fill="#805249">اصلاح اور تصحیح کریں۔</text>
+</g>
+<rect x="70" y="1090" width="1360" height="90" rx="18" fill="#244c42"/>
+<text x="750" y="1130" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#fff" direction="rtl">اگر جان، سلامتی یا کسی کے حق کو فوری خطرہ ہو تو ذمہ دار ادارے / اہلِ اختیار کو اطلاع دیں۔</text>
+<text x="750" y="1163" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="19" fill="#dceae2" direction="rtl">شیئر کی تعداد، جذباتی سرخی یا اسکرین شاٹ بذاتِ خود ثبوت نہیں۔</text>
+</svg>
