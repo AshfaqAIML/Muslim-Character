@@ -1,0 +1,27 @@
+# A05 Volume III — Chapter Index
+
+**Volume:** III — Thematic Tafsir and contemporary application  
+**Course:** A05 — Understanding the Qur'an: Tafsir and Thematic Study  
+**Planned chapters:** 5 (course chapters 09–13)  
+**Current content stage:** 1 / 5 first-draft manuscripts and separate teacher answer keys
+
+| Chapter | Title | Manuscript | Separate teacher answer key | Status |
+|---:|---|---|---|---|
+| 09 | Qur'anic Guidance on Prophets and Human History | [Chapter 09 manuscript](./CHAPTER-09-QURANIC-GUIDANCE-ON-PROPHETS-AND-HUMAN-HISTORY.md) | [Answer key](./answer-keys/CHAPTER-09-ANSWER-KEY.md) | First editorial draft; source collation and specialist review pending |
+| 10 | Justice, Mercy and Human Dignity | [Chapter 10 outline](../chapter-outlines/CHAPTER-10-OUTLINE.md) | Not started | Planned |
+| 11 | Knowledge, Reflection and Reason | [Chapter 11 outline](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Not started | Planned |
+| 12 | Accountability, Hope and the Hereafter | [Chapter 12 outline](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Not started | Planned |
+| 13 | Building a Qur'an-Centred Life | [Chapter 13 outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | Not started | Planned |
+
+## Chapter 09 supporting records
+
+- [Chapter 09 source register](../reviews/CHAPTER-09-SOURCE-REGISTER_v1.0.md)
+- [Prophetic study pattern diagram](../assets/A05-V03-CH09-PROPHETIC-STUDY-PATTERN.svg)
+- [Prophets named in the Qur'an — study map](../assets/A05-V03-CH09-PROPHETS-NAMED-IN-QURAN-MAP.svg)
+- [Volume III visual asset register](../assets/README.md)
+
+## Drafting and review rule
+
+Preserve the course chapter titles and numbering from the Master Curriculum Catalogue. Every chapter requires its own Urdu-first manuscript, separate teacher-facing answer key, chapter-level source register and non-depictive visuals where specified in its outline. A first draft is not source-verified, scholar-approved or publication-ready.
+
+Do not reproduce Qur'anic Arabic or a published Urdu translation until the exact selected Mushaf / translation edition and relevant pages have been checked and logged. Do not invent Hadith wording, grades, report numbers, publisher details or page references.
