@@ -8,6 +8,7 @@
 | Asset | Chapter | Learning purpose | Credit |
 |---|---:|---|---|
 | [A03-CH01-ISLAM-IMAN-IHSAN.svg](./A03-CH01-ISLAM-IMAN-IHSAN.svg) | 1 | Maps the three dimensions introduced in the Hadith of Jibril: Islam, Iman and Ihsan. | Original project-created SVG. |
+| [A03-CH02-STRUCTURE-OF-ISLAM.svg](./A03-CH02-STRUCTURE-OF-ISLAM.svg) | 2 | Shows the Shahadah as the foundation, the five pillars as supports, and ethical and social responsibilities as connected parts of Muslim life. | Original project-created SVG. |
 
 ## Visual quality notes
 
