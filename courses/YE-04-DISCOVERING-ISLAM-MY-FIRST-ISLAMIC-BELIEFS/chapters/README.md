@@ -2,7 +2,7 @@
 
 **Book:** *Discovering Islam: My First Islamic Beliefs*  
 **Pathway:** Young Explorers · Ages 7–10  
-**Status:** 11 / 12 first editorial drafts
+**Status:** 12 / 12 first editorial drafts
 
 | Chapter | Title | Manuscript | Answer key | Status |
 |---:|---|---|---|---|
@@ -17,7 +17,7 @@
 | 09 | جنت، جہنم اور اللہ تعالیٰ کا انصاف | [Chapter 9](./CHAPTER-09-JANNAH-JAHANNAM-MERCY-JUSTICE.md) | [Answer key](./answer-keys/CHAPTER-09-ANSWER-KEY.md) | First editorial draft |
 | 10 | تقدیر پر ایمان اور ہماری کوشش | [Chapter 10](./CHAPTER-10-QADAR-AND-EFFORT.md) | [Answer key](./answer-keys/CHAPTER-10-ANSWER-KEY.md) | First editorial draft |
 | 11 | اسلام کے پانچ ستون | [Chapter 11](./CHAPTER-11-FIVE-PILLARS-OF-ISLAM.md) | [Answer key](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | First editorial draft |
-| 12 | ایمان کے چھ بنیادی عقائد — دہرائی اور میرا تعلیمی منصوبہ | Planned | Planned | Not started |
+| 12 | ایمان کے چھ بنیادی عقائد — دہرائی اور میرا تعلیمی منصوبہ | [Chapter 12](./CHAPTER-12-IMAN-REVISION-LEARNING-PLAN.md) | [Answer key](./answer-keys/CHAPTER-12-ANSWER-KEY.md) | First editorial draft |
 
 ## Chapter production rule
 
