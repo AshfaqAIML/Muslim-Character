@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">طہارت کے سوال کی جانچ</title><desc id="desc">کسی روزمرہ طہارت کے سوال کو واقعہ، ثبوت، فقہی سیاق اور اہل علم سے تصدیق کے مراحل میں ترتیب دینے کا چار مرحلوں کا خاکہ۔</desc>
+<rect width="1200" height="720" fill="#fbfaf7"/>
+<text x="600" y="75" text-anchor="middle" font-size="40" fill="#263b35" font-family="sans-serif">طہارت کے سوال کی جانچ</text>
+<text x="600" y="118" text-anchor="middle" font-size="21" fill="#63736d" font-family="sans-serif">معلوم حقیقت اور محض اندیشے میں فرق رکھیں</text>
+<g font-family="sans-serif">
+<rect x="130" y="175" width="940" height="95" rx="18" fill="#e4f1ea" stroke="#4c8065" stroke-width="3"/>
+<circle cx="190" cy="222" r="30" fill="#4c8065"/><text x="190" y="232" text-anchor="middle" font-size="28" fill="#fff">1</text>
+<text x="250" y="215" font-size="27" fill="#244b37">واقعہ کیا ہوا؟</text><text x="250" y="248" font-size="19" fill="#456653">کون سی چیز، کہاں، کب اور کس حالت میں تھی؟</text>
+<path d="M600 270 V305" stroke="#7b8982" stroke-width="4"/><path d="M590 294 L600 308 L610 294" stroke="#7b8982" stroke-width="4" fill="none"/>
+<rect x="130" y="315" width="940" height="95" rx="18" fill="#e6eef8" stroke="#54769d" stroke-width="3"/>
+<circle cx="190" cy="362" r="30" fill="#54769d"/><text x="190" y="372" text-anchor="middle" font-size="28" fill="#fff">2</text>
+<text x="250" y="355" font-size="27" fill="#233f60">ثبوت کیا ہے؟</text><text x="250" y="388" font-size="19" fill="#45617e">یقینی علم، واضح علامت، یا صرف امکان اور خیال؟</text>
+<path d="M600 410 V445" stroke="#7b8982" stroke-width="4"/><path d="M590 434 L600 448 L610 434" stroke="#7b8982" stroke-width="4" fill="none"/>
+<rect x="130" y="455" width="940" height="95" rx="18" fill="#fff0d9" stroke="#b4863c" stroke-width="3"/>
+<circle cx="190" cy="502" r="30" fill="#b4863c"/><text x="190" y="512" text-anchor="middle" font-size="28" fill="#fff">3</text>
+<text x="250" y="495" font-size="27" fill="#684a1e">فقہی سیاق کیا ہے؟</text><text x="250" y="528" font-size="19" fill="#806333">متعلقہ اصطلاح، شے کی نوعیت اور سوال کی مکمل تفصیل</text>
+<path d="M600 550 V585" stroke="#7b8982" stroke-width="4"/><path d="M590 574 L600 588 L610 574" stroke="#7b8982" stroke-width="4" fill="none"/>
+<rect x="130" y="595" width="940" height="95" rx="18" fill="#eeeafa" stroke="#7566a9" stroke-width="3"/>
+<circle cx="190" cy="642" r="30" fill="#7566a9"/><text x="190" y="652" text-anchor="middle" font-size="28" fill="#fff">4</text>
+<text x="250" y="635" font-size="27" fill="#44386e">کس سے تصدیق لینی ہے؟</text><text x="250" y="668" font-size="19" fill="#62558a">مستند حنفی متن، استاد یا اہلِ تخصص — خود فتویٰ نہ دیں</text>
+</g>
+</svg>
