@@ -20,9 +20,9 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 5 | YE-01, A02, YE-03, YE-04 and YE-05; YE-03 is paused |
-| Chapter manuscripts across these editions | 51 | 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 3 YE-05 |
-| Separate chapter answer keys | 51 | Matching the 51 current chapter manuscripts |
-| Chapters not yet drafted in these five editions | 9 | YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 3 / 12 |
+| Chapter manuscripts across these editions | 52 | 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 4 YE-05 |
+| Separate chapter answer keys | 52 | Matching the 52 current chapter manuscripts |
+| Chapters not yet drafted in these five editions | 8 | YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 4 / 12 |
 | Books ready for publication | 0 | All five workstreams have open quality or publication gates |
 
 <text> </text>
@@ -230,7 +230,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | 01 | اخلاق اور آداب کیا ہیں؟ | [Chapter 1](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/CHAPTER-01-AKHLAQ-AND-ADAB.md) | [Key](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial draft |
 | 02 | رسول اللہ ﷺ کا بہترین کردار | [Chapter 2](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/CHAPTER-02-PROPHET-EXCELLENT-CHARACTER.md) | [Key](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial draft |
 | 03 | سچائی، وعدہ اور امانت | [Chapter 3](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/CHAPTER-03-TRUTHFULNESS-PROMISES-TRUST.md) | [Key](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) | First editorial draft |
-| 04 | والدین، بزرگوں اور گھر والوں کا احترام | Planned | Planned | Not started |
+| 04 | والدین، بزرگوں اور گھر والوں کا احترام | [Chapter 4](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/CHAPTER-04-RESPECT-PARENTS-ELDERS-FAMILY.md) | [Key](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md) | First editorial draft |
 | 05 | استاد، علم اور اسکول کے آداب | Planned | Planned | Not started |
 | 06 | گفتگو، سلام اور زبان کی حفاظت | Planned | Planned | Not started |
 | 07 | دوست، پڑوسی، مہمان اور ملاقات کے آداب | Planned | Planned | Not started |
@@ -240,7 +240,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | 11 | غصہ، معافی اور غلطی کی اصلاح | Planned | Planned | Not started |
 | 12 | روزمرہ آداب، آن لائن اخلاق اور میرا عملی منصوبہ | Planned | Planned | Not started |
 
-**YE-05 content count:** 3 / 12 chapter manuscripts drafted; 3 / 12 separate answer keys present; 3 original non-depictive SVG visuals present. Nine chapters remain planned. The proposed B01/B02 mapping is a pathway crosswalk, not approval or completion of the full parent courses.
+**YE-05 content count:** 4 / 12 chapter manuscripts drafted; 4 / 12 separate answer keys present; 4 original non-depictive SVG visuals present. Eight chapters remain planned. The proposed B01/B02 mapping is a pathway crosswalk, not approval or completion of the full parent courses.
 
 ---
 
