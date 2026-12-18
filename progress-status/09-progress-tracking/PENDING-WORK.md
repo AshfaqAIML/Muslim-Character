@@ -1,6 +1,6 @@
 # Pending Work — The Muslim Generation
 
-**Last updated:** 17 December 2026
+**Last updated:** 18 December 2026
 **Repository:** `AshfaqAIML/Muslim-Character`
 **Purpose:** Central, living tracker of unfinished curriculum, manuscript, source-verification and publication work.
 
@@ -12,7 +12,7 @@ This document records work that remains open. A task is not complete merely beca
 - Link each task to its detailed course record where one exists.
 - Update the status and evidence before marking a task complete.
 - Do not describe an editorial draft as a final textbook, or as religiously verified or scholar-approved, without documented qualified review.
-- Current content-production focus: **YE-03 — My Beloved Prophet Muhammad ﷺ (Young Explorers, ages 7–10)**. YE-01 and A02 remain open with their separate editorial, source and review requirements recorded below.
+- Current content-production focus: **YE-05 — The Good Muslim: Manners and Beautiful Character (Young Explorers, ages 7–10)**. YE-04 has all twelve first-draft chapters, answer keys and visuals; its remaining work is source collation and editorial/scholarly review. YE-03 remains paused with its handover saved.
 
 ### Status key
 
@@ -133,22 +133,42 @@ This document records work that remains open. A task is not complete merely beca
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** A02 — The Foundations of Iman (child-level pathway edition)  
 **Folder:** `../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/`  
-**Current position:** Dedicated course workspace created. A 12-chapter scope/TOC, source plan, Chapter 1 Urdu first draft, separate Chapter 1 answer key and original SVG diagram are committed. Chapter 1 uses online source locators Qur'an 3:19 and 2:285, Sahih Muslim 8a and Sahih al-Bukhari 8. The five-pillars/six-articles distinction is explicit. No printed edition is selected and no scholar review is recorded.
-
-**Next work task:** Draft Chapter 2 — کلمۂ شہادت: مسلمان ہونے کی گواہی — as a complete Urdu lesson with its own answer key, then update the chapter index and completion status. Continue one chapter and one separate answer key at a time.
+**Current position:** All 12 Urdu first-draft chapters, all 12 separate answer keys and all 12 original non-depictive SVG visuals are committed. The chapter index and completion tracker record the complete first-draft set. Source, scholarly, educational, safeguarding and reader-integration gates remain open.
 
 ### YE-04 pending work
 
 | ID | Pending task | Status | Completion evidence |
 |---|---|---|---|
-| YE04-01 | Establish the child-level scope, sequence, learning outcomes and source boundaries. | COMPLETE — INITIAL SPECIFICATION | [Book specification](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) and [scope/source plan](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/reviews/YE-04-SCOPE-AND-SOURCE-PLAN_v1.0.md). Proposed mapping to A02 requires formal curriculum alignment; adult A02 content must not be copied verbatim. |
-| YE04-02 | Draft the twelve Urdu chapters and a separate teacher-facing answer key for each. | IN PROGRESS — 3/12 | [Chapter index](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/README.md); Chapters 1–3 and their separate answer keys are committed. Nine chapters remain; next is Chapter 4 — فرشتوں پر ایمان. |
-| YE04-03 | Build a claim-level Qur'an/Hadith source register and collate against selected printed editions. | IN PROGRESS — 10 ONLINE LOCATORS; PRINT COLLATION NOT STARTED | Chapter 1 has Qur'an 3:19, 2:285, Muslim 8a and Bukhari 8; Chapter 2 has Qur'an 3:18, 48:29 and Muslim 16c; Chapter 3 has Qur'an 6:102, 112:1–4 and 42:11. These are online locators only. No printed Mushaf, Kanz-ul-Iman or Hadith editions have been selected for YE-04. |
-| YE04-04 | Complete Urdu proofread, age-suitability, assessment alignment and safeguarding review. | NOT STARTED | Begin after the chapter drafts are assembled; keep scholar review separate. |
-| YE04-05 | Add original diagrams/visuals and any reader integration needed for the new book. | IN PROGRESS — CHAPTERS 1–3 VISUALS CREATED | Original non-depictive SVGs are present for Chapters 1–3: `YE04-CH01-ISLAM-AND-IMAN.svg`, `YE04-CH02-SHAHADAH.svg` and `YE04-CH03-BELIEF-IN-ALLAH.svg`; credits are recorded in `assets/README.md`. Reader integration remains unplanned. |
-| YE04-06 | Assemble cumulative assessment and final package after review gates. | NOT STARTED | Assessment and publication package after the twelve chapters and review process. |
+| YE04-01 | Establish the child-level scope, sequence, learning outcomes and source boundaries. | COMPLETE — INITIAL SPECIFICATION | [Book specification](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) and [scope/source plan](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/reviews/YE-04-SCOPE-AND-SOURCE-PLAN_v1.0.md). Proposed A02 mapping remains subject to formal curriculum alignment. |
+| YE04-02 | Draft twelve Urdu chapters and one separate teacher-facing answer key for each. | COMPLETE — 12/12 | [Chapter index](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/README.md); all twelve manuscripts and keys are committed. This is first-draft completion, not approval. |
+| YE04-03 | Build and verify a claim-level Qur'an/Hadith source register and collate against selected printed editions. | IN PROGRESS — ONLINE LOCATORS RECORDED; PRINT COLLATION NOT STARTED | [Scope/source plan](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/reviews/YE-04-SCOPE-AND-SOURCE-PLAN_v1.0.md); exact printed Mushaf, Kanz-ul-Iman and Hadith editions remain unselected. |
+| YE04-04 | Complete Urdu proofreading, age-suitability, assessment alignment and safeguarding review. | NOT STARTED | Review all twelve chapters and answer keys after source collation; keep scholarly review separate. |
+| YE04-05 | Register original diagrams and define reader integration. | IN PROGRESS — 12 ORIGINAL SVG VISUALS CREATED | [Asset register](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/assets/README.md); all twelve chapters have original non-depictive SVG visuals. Reader integration remains open. |
+| YE04-06 | Assemble final package after review gates. | NOT STARTED | Complete after scholarly, editorial, educational, assessment and safeguarding gates are documented. |
 
 **Detailed records:** [YE-04 README](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/README.md) · [Book specification](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) · [Chapter index](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/README.md) · [Completion status](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/YE-04-COMPLETION-STATUS_v1.0.md)
+
+## YE-05 — The Good Muslim: Manners and Beautiful Character
+
+**Book:** *The Good Muslim: Manners and Beautiful Character — اچھا مسلمان: اخلاق اور بہترین آداب*  
+**Pathway:** Young Explorers · Ages 7–10  
+**Placement:** Year One · Term Four  
+**Proposed parent-course alignment:** B01 — Akhlaq and B02 — Adab (child-level pathway edition)  
+**Folder:** `../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/`  
+**Current position:** Dedicated workspace, initial 12-chapter specification, chapter index, scope/source plan, Chapter 1 Urdu first draft, separate Chapter 1 answer key and one original non-depictive SVG visual are committed. One of twelve chapter manuscripts and one of twelve separate answer keys are present.
+
+### YE-05 pending work
+
+| ID | Pending task | Status | Completion evidence |
+|---|---|---|---|
+| YE05-01 | Establish child-level scope, learning outcomes, chapter sequence and B01/B02 crosswalk. | COMPLETE — INITIAL SPECIFICATION | [Book specification](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) and [scope/source plan](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/reviews/YE-05-SCOPE-AND-SOURCE-PLAN_v1.0.md). Full adult B01/B02 textbooks remain separate planned work. |
+| YE05-02 | Draft twelve Urdu chapters and separate teacher-facing answer keys. | IN PROGRESS — 1/12 | [Chapter index](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/README.md); Chapter 1 and its answer key are committed; eleven chapters remain. |
+| YE05-03 | Build a claim-level Qur'an/Hadith register and collate selected printed editions. | IN PROGRESS — ONLINE LOCATORS ONLY; PRINT COLLATION NOT STARTED | Chapter 1 locators: Qur'an 68:4 and 16:90; Sahih al-Bukhari 6035 and Sahih Muslim 2553a. See [scope/source plan](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/reviews/YE-05-SCOPE-AND-SOURCE-PLAN_v1.0.md). |
+| YE05-04 | Complete Urdu proofreading, age-suitability, scholarly, assessment and safeguarding review. | NOT STARTED | Begin after a meaningful group of chapters is drafted; maintain child-safety and no-shaming safeguards throughout. |
+| YE05-05 | Create original teaching visuals and define reader integration. | IN PROGRESS — CHAPTER 1 VISUAL CREATED | [Visual asset register](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/assets/README.md); one original non-depictive SVG is committed. |
+| YE05-06 | Prepare final revision assessment, personal character portfolio and release package. | NOT STARTED | Plan after all twelve chapters and review gates are complete. |
+
+**Detailed records:** [YE-05 README](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/README.md) · [Book specification](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) · [Chapter index](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/README.md) · [Completion status](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/YE-05-COMPLETION-STATUS_v1.0.md)
 
 ## Catalogue and platform reconciliation
 
@@ -162,13 +182,14 @@ This document records work that remains open. A task is not complete merely beca
 
 ## Current execution focus
 
-**YE-04 — Discovering Islam: My First Islamic Beliefs** is now the active Young Explorers content-production workstream (Year One · Term Four · Ages 7–10). Create a dedicated child-level manuscript rather than copying the adult A02 edition. YE-03 is explicitly paused with its handover saved; YE-01 and A02 remain open but are not the current production focus.
+**YE-05 — The Good Muslim: Manners and Beautiful Character** is now the active Young Explorers content-production workstream (Year One · Term Four · Ages 7–10). It is a child-level edition drawing on B01 Akhlaq and B02 Adab; it does not replace the full parent-course textbooks. YE-04 has completed its twelve first-draft chapters, answer keys and visuals and has moved to review gates. YE-03 remains paused with its handover saved.
 
 
 ## Update log
 
 | Date | Update |
 |---|---|
+| 18 December 2026 | YE-05 workspace opened: initial 12-chapter specification, scope/source plan, Chapter 1 manuscript, separate answer key and original SVG committed; B01/B02 child-edition mapping recorded, full parent courses remain separate. YE-04 first-draft set recorded as 12/12 chapters, answer keys and visuals; next focus is YE-05 Chapter 2. |
 | 17 December 2026 | YE-04 production resumed as the active Young Explorers course: Chapter 2 Shahadah manuscript, separate answer key and original SVG committed; content is now 2/12, 2/12 answer keys and 2 original visuals. YE-03 unresolved review tasks are paused with the handover preserved. |
 | 17 December 2026 | YE-03 paused and preserved: handover snapshot committed; 12 chapters/12 answer keys, 4/12 detailed proofreads, 78 locators, 21 images; CI #50068492513 passed (1,321 blocks / 151 links). Production focus moves to YE-04, the next Young Explorers title. |
 | 17 December 2026 | CAT-03 complete: YE-03 entered the digital library as an IN_PROGRESS public draft — chapters 1–6 seeded verbatim as DRAFT content blocks with the honest editorial-draft banner, chapters 7–12 carried as PLANNED outline rows from the approved twelve-chapter TOC; the planned-books placeholder retired (92 planned placeholders remain; catalogue totals unchanged at 95 books / 529 chapters). |
