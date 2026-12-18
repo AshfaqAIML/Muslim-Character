@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1780" viewBox="0 0 1200 1780" role="img" aria-labelledby="title desc">
+<title id="title">قرآن میں نام کے ساتھ مذکور انبیاء — مطالعہ نقشہ</title>
+<desc id="desc">قرآن میں نام کے ساتھ مذکور معروف انبیاء کے ناموں کو چار تعلیمی گروہوں میں دکھایا گیا ہے۔ یہ نقشہ نہ جغرافیائی ہے، نہ نسب نامہ اور نہ زمانی ترتیب۔ بعض انبیاء کے واقعات قرآن میں بیان نہیں ہوئے۔ ذوالکفل کی متعین شناخت پر تفسیری گفتگو موجود ہے۔</desc>
+<rect width="1200" height="1780" rx="34" fill="#f7f4ec"/>
+<text x="600" y="76" text-anchor="middle" direction="rtl" font-family="sans-serif" font-size="40" fill="#243342">قرآن میں نام کے ساتھ مذکور انبیاء</text>
+<text x="600" y="122" text-anchor="middle" direction="rtl" font-family="sans-serif" font-size="23" fill="#5b6873">منتخب مطالعہ مقامات · غیر زمانی اور غیر جغرافیائی نقشہ</text>
+<rect x="100" y="162" width="1000" height="84" rx="20" fill="#274a5b"/>
+<text x="600" y="214" text-anchor="middle" direction="rtl" font-family="sans-serif" font-size="27" fill="#ffffff">ایک بنیادی پیغام: اللہ تعالیٰ کی بندگی اور حق کی دعوت</text>
+<g font-family="sans-serif">
+<rect x="90" y="294" width="1020" height="230" rx="22" fill="#e6eef0" stroke="#9ab1bb" stroke-width="2"/>
+<text x="1050" y="345" text-anchor="end" direction="rtl" font-size="29" fill="#254452">ابتدائی انبیاء اور قدیم اقوام</text>
+<text x="150" y="345" font-size="18" fill="#536d76">گروہ ۱</text>
+<g fill="#31596c">
+<rect x="135" y="382" width="280" height="54" rx="14"/><rect x="460" y="382" width="280" height="54" rx="14"/><rect x="785" y="382" width="280" height="54" rx="14"/>
+<rect x="295" y="454" width="280" height="54" rx="14"/><rect x="625" y="454" width="280" height="54" rx="14"/>
+</g>
+<g fill="#ffffff" font-size="23" text-anchor="middle">
+<text x="275" y="418">آدم</text><text x="600" y="418">ادریس</text><text x="925" y="418">نوح</text><text x="435" y="490">ہود</text><text x="765" y="490">صالح</text>
+</g>
+
+<rect x="90" y="552" width="1020" height="286" rx="22" fill="#eef0e5" stroke="#abb69a" stroke-width="2"/>
+<text x="1050" y="603" text-anchor="end" direction="rtl" font-size="29" fill="#35452d">حضرت ابراہیم علیہ السلام کا خاندان اور متعلقہ انبیاء</text>
+<text x="150" y="603" font-size="18" fill="#5b6b4d">گروہ ۲</text>
+<g fill="#58694b">
+<rect x="135" y="643" width="280" height="54" rx="14"/><rect x="460" y="643" width="280" height="54" rx="14"/><rect x="785" y="643" width="280" height="54" rx="14"/>
+<rect x="135" y="715" width="280" height="54" rx="14"/><rect x="460" y="715" width="280" height="54" rx="14"/><rect x="785" y="715" width="280" height="54" rx="14"/>
+</g>
+<g fill="#ffffff" font-size="23" text-anchor="middle">
+<text x="275" y="679">ابراہیم</text><text x="600" y="679">لوط</text><text x="925" y="679">اسماعیل</text>
+<text x="275" y="751">اسحاق</text><text x="600" y="751">یعقوب</text><text x="925" y="751">یوسف</text>
+</g>
+
+<rect x="90" y="866" width="1020" height="430" rx="22" fill="#f1eadd" stroke="#c9b899" stroke-width="2"/>
+<text x="1050" y="917" text-anchor="end" direction="rtl" font-size="29" fill="#59462d">دوسری اقوام اور بنی اسرائیل کے انبیاء</text>
+<text x="150" y="917" font-size="18" fill="#7a6548">گروہ ۳</text>
+<g fill="#8a6841">
+<rect x="135" y="956" width="280" height="54" rx="14"/><rect x="460" y="956" width="280" height="54" rx="14"/><rect x="785" y="956" width="280" height="54" rx="14"/>
+<rect x="135" y="1028" width="280" height="54" rx="14"/><rect x="460" y="1028" width="280" height="54" rx="14"/><rect x="785" y="1028" width="280" height="54" rx="14"/>
+<rect x="135" y="1100" width="280" height="54" rx="14"/><rect x="460" y="1100" width="280" height="54" rx="14"/><rect x="785" y="1100" width="280" height="54" rx="14"/>
+</g>
+<g fill="#ffffff" font-size="23" text-anchor="middle">
+<text x="275" y="992">ایوب</text><text x="600" y="992">شعیب</text><text x="925" y="992">موسیٰ</text>
+<text x="275" y="1064">ہارون</text><text x="600" y="1064">ذوالکفل*</text><text x="925" y="1064">داؤد</text>
+<text x="275" y="1136">سلیمان</text><text x="600" y="1136">الیاس</text><text x="925" y="1136">الیسع</text>
+<text x="600" y="1220" fill="#6e5337">یونس — 37:139–148</text>
+</g>
+<rect x="90" y="1324" width="1020" height="178" rx="22" fill="#e7edf3" stroke="#a5b7c8" stroke-width="2"/>
+<text x="1050" y="1375" text-anchor="end" direction="rtl" font-size="29" fill="#2e4359">بعد کے انبیاء اور آخری رسول</text>
+<text x="150" y="1375" font-size="18" fill="#536d80">گروہ ۴</text>
+<g fill="#3b5c7a">
+<rect x="135" y="1416" width="280" height="54" rx="14"/><rect x="460" y="1416" width="280" height="54" rx="14"/><rect x="785" y="1416" width="280" height="54" rx="14"/><rect x="460" y="1480" width="280" height="0" rx="0"/>
+</g>
+<g fill="#ffffff" font-size="23" text-anchor="middle">
+<text x="275" y="1452">زکریا</text><text x="600" y="1452">یحییٰ</text><text x="925" y="1452">عیسیٰ</text>
+</g>
+<rect x="360" y="1520" width="480" height="58" rx="14" fill="#274a5b"/>
+<text x="600" y="1558" text-anchor="middle" direction="rtl" font-size="23" fill="#ffffff">محمد رسول اللہ ﷺ</text>
+</g>
+<rect x="90" y="1610" width="1020" height="108" rx="20" fill="#274a5b"/>
+<text x="600" y="1650" text-anchor="middle" direction="rtl" font-family="sans-serif" font-size="20" fill="#ffffff">یہ گروہ تعلیمی ترتیب ہیں؛ نہ تاریخ وار سلسلہ، نہ جغرافیہ اور نہ نسب نامہ۔</text>
+<text x="600" y="1688" text-anchor="middle" direction="rtl" font-family="sans-serif" font-size="18" fill="#e0edf0">* ذوالکفل کی متعین شناخت پر تفسیری گفتگو موجود ہے۔ مزید رسولوں کے واقعات قرآن میں نام کے ساتھ بیان نہیں ہوئے۔</text>
+<text x="600" y="1754" text-anchor="middle" direction="rtl" font-family="sans-serif" font-size="16" fill="#66737a">قرآنی ناموں اور منتخب مقامات کی رہنما فہرست؛ ہر حوالہ کی تفصیل نص اور تفسیر سے دیکھی جائے۔</text>
+</svg>
