@@ -8,7 +8,7 @@
 | 10 | Establishing the Muslim Community in Madinah | [Chapter 10](CHAPTER-10-ESTABLISHING-MUSLIM-COMMUNITY-MADINAH.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Community structure](visuals/CHAPTER-10-MADINAH-COMMUNITY-STRUCTURE.svg) · [Sahifah themes](visuals/CHAPTER-10-SAHIFAH-THEMES.svg) | First editorial draft |
 | 11 | The Battles and Major Challenges | [Chapter 11](CHAPTER-11-BATTLES-AND-MAJOR-CHALLENGES.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | [Timeline](visuals/CHAPTER-11-BATTLES-TIMELINE.svg) · [Ethical principles](visuals/CHAPTER-11-RULES-OF-ENGAGEMENT-CARD.svg) | First editorial draft |
 | 12 | Hudaybiyyah and the Growth of Islam | [Chapter 12](CHAPTER-12-HUDAYBIYYAH-AND-GROWTH-OF-ISLAM.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | [Timeline](visuals/CHAPTER-12-HUDAYBIYYAH-TIMELINE.svg) · [Treaty themes](visuals/CHAPTER-12-TREATY-TERMS-ANALYSIS.svg) | First editorial draft |
-| 13 | The Opening of Makkah | Planned | Planned | Planned | Planned | Outline only |
+| 13 | The Opening of Makkah | [Chapter 13](CHAPTER-13-OPENING-OF-MAKKAH.md) | [Answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-13-SOURCE-REGISTER.md) | [March timeline](visuals/CHAPTER-13-MARCH-TO-MAKKAH-TIMELINE.svg) · [Day of mercy](visuals/CHAPTER-13-DAY-OF-MERCY-PRINCIPLES.svg) | First editorial draft |
 | 14 | The Final Years and Farewell Pilgrimage | Planned | Planned | Planned | Planned | Outline only |
 
 ## Chapter 10 review status
@@ -37,4 +37,14 @@
 - Source register: preliminary Qur'an, Hadith, early Seerah, Tafsir and modern academic locators; printed-source collation incomplete.
 - Visuals: two original non-depictive SVGs — a chronology and a treaty-themes analysis. The treaty diagram is explicitly a thematic paraphrase, not the original treaty text.
 - Historical caution: treaty clauses are summaries of transmitted reports; exact wording, variants and scope require comparison across selected printed sources. Qur'an 60:10 is an important qualification when discussing return conditions.
+- Publication: not approved.
+
+
+## Chapter 13 review status
+
+- Manuscript: first Urdu editorial draft; not scholar-approved.
+- Answer key: first teacher-facing draft; educational review pending.
+- Source register: preliminary Qur'an, Hadith, early Seerah and academic locators; printed-source collation incomplete.
+- Visuals: two original non-depictive SVGs — march-to-Makkah chronology and day-of-mercy principles.
+- Historical caution: the “bloodless” description is qualified; some accounts mention a limited clash. The amnesty phrase and Bilal's adhan report are not labelled as Sahihayn reports without specific verification.
 - Publication: not approved.
