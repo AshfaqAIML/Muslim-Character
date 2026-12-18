@@ -429,3 +429,8 @@ Chapter 08 — *The Isra and Mi'raj* — first Urdu editorial manuscript, separa
 ## A07 — Chapter 09 update — 18 December 2026
 
 Chapter 09 — *The Pledges of Aqabah and Hijrah* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed and fetched back from `main`. A07 parent-course first drafts: **9/16 (56.25%)**; 18 original SVG visuals. The proposed Volume I sequence (Chapters 01–09) now has first drafts; this does not approve D-03 or D-04. Chapter 10 in proposed Volume II is the next chapter by the current course outline. Printed-source collation, qualified Seerah/Hadith/Aqidah review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain outstanding.
+
+
+## A07 — Chapter 10 update — 18 December 2026
+
+Chapter 10 — *Establishing the Muslim Community in Madinah* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed and fetched back from `main`. A07 parent-course first drafts: **10/16 (62.5%)**; 20 original SVG visuals. Chapters 01–10 each have a manuscript, key, initial register and two visuals. The manuscript distinguishes the Sahifah's transmitted text from modern scholarship and flags debate over its unity, chronology and group identities. Printed-source collation, qualified Seerah/Hadith review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open. D-03/D-04 remain unresolved. Next: Chapter 11 — The Battles and Major Challenges.
