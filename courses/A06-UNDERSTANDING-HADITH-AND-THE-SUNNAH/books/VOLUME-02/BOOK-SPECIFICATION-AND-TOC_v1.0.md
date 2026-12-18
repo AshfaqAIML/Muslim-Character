@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: First-draft production started.** Chapter 07 has a first Urdu editorial manuscript, separate teacher answer key, chapter-specific source register and two original SVG diagrams. Chapters 08–14 remain outline-only. Volume II is not reviewed or publication-approved; exact printed editions, specialist Hadith review, Urdu proofreading and educational review remain pending.
+**Status: First-draft production started.** Chapters 07–08 have first Urdu editorial manuscripts, separate teacher answer keys, chapter-specific source registers and two original SVG diagrams each. Chapters 09–14 remain outline-only. Volume II is not reviewed or publication-approved; exact printed editions, specialist Hadith review, Urdu proofreading and educational review remain pending.
 
 ## Book Identity
 
@@ -49,7 +49,7 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 
 - Chapter 07 — The Science of Hadith Narrators: first editorial draft, separate answer key, source register and two original visuals committed.
 - Chapters 08–14: outline-only.
-- Volume II draft progress: 1 / 8 chapters.
+- Volume II draft progress: 2 / 8 chapters.
 - Next chapter: Chapter 08 — Sahih, Hasan and Da'if.
 
 See [Volume II chapter index](chapters/README.md) and [Volume II visual asset register](assets/README.md).
