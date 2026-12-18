@@ -44,3 +44,8 @@ Chapter 06 — *Persecution and Patience in Makkah* — first Urdu editorial man
 ## Chapter 07 update — 18 December 2026
 
 Chapter 07 — *Migration to Abyssinia* — first Urdu editorial manuscript, separate teacher answer key, initial source register and two original non-depictive SVG visuals committed to `main`. The speech attributed to Ja'far ibn Abi Talib is presented as a paraphrase of the early Seerah account, not a verbatim authenticated transcript. Migrant counts, chronology and court dialogue are treated cautiously. Printed-source collation, qualified Seerah/Hadith review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open. A07 parent-course progress: 7/16 first drafts; D-03 and D-04 remain unresolved.
+
+
+## Chapter 08 update — 18 December 2026
+
+Chapter 08 — *The Isra and Mi'raj* — first Urdu editorial manuscript, separate teacher answer key, preliminary chapter-specific source register and two original non-depictive SVG diagrams committed to `main`. The manuscript distinguishes Qur'an 17:1 as the Qur'anic anchor for Isra, Hadith reports for Mi'raj details and early Seerah reports for the Meccan response and Abu Bakr al-Siddiq narrative. It treats Qur'an 53:1–18 as tafsir-sensitive, avoids fixing a disputed date, and does not present devotional expressions as Prophetic hadith without verification. A07 parent-course first drafts: 8/16 (50%); sixteen original SVGs. Printed Mushaf/Kanz-ul-Iman/Hadith/Seerah edition collation, qualified Seerah/Hadith/Aqidah review, Urdu/Arabic proofreading, educational and safeguarding review remain outstanding. D-03 and D-04 remain open; no scholarly or publication approval is implied.
