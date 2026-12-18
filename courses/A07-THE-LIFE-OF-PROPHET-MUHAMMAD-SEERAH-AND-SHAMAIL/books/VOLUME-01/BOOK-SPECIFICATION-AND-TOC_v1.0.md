@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: First editorial drafts created — Chapters 01–08.** Volume allocation remains provisional under D-03; these chapters' working placement is not approval of the proposed 9-chapter Volume I allocation. No content has been reviewed or approved by qualified scholars.
+**Status: First editorial drafts created — Chapters 01–09.** Volume allocation remains provisional under D-03; these chapters' working placement is not approval of the proposed 9-chapter Volume I allocation. No content has been reviewed or approved by qualified scholars.
 
 ## Book Identity
 
@@ -78,3 +78,8 @@ This course plans 3 core volumes. The complete volume architecture is documented
 ## Volume Boundary Proposal
 
 The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+
+
+## Chapter 09 drafting update — 18 December 2026
+
+Chapter 09 now has a first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. All nine chapters in this proposed Volume I have first drafts. The proposed allocation remains provisional pending D-03; this update does not imply curriculum-owner approval or scholarly approval.
