@@ -48,9 +48,10 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 ## Current production status
 
 - Chapter 07 — The Science of Hadith Narrators: first editorial draft, separate answer key, source register and two original visuals committed.
-- Chapters 08–14: outline-only.
+- Chapter 08 — Sahih, Hasan and Da'if: first editorial draft, separate answer key, source register and two original visuals committed.
+- Chapters 09–14: outline-only.
 - Volume II draft progress: 2 / 8 chapters.
-- Next chapter: Chapter 08 — Sahih, Hasan and Da'if.
+- Next chapter: Chapter 09 — Fabricated Narrations and Their Detection.
 
 See [Volume II chapter index](chapters/README.md) and [Volume II visual asset register](assets/README.md).
 
