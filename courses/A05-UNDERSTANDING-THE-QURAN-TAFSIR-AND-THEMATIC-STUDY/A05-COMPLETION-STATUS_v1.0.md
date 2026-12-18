@@ -10,7 +10,7 @@
 **Primary discipline:** Tafsir and Tadabbur  
 **Primary language:** Urdu; Arabic for revealed texts; English supplementary  
 **Last updated:** 18 December 2026  
-**Overall status:** IN PROGRESS — FIRST EDITORIAL DRAFTS OF VOLUME I, CHAPTERS 01–04 AND VOLUME II, CHAPTERS 05–07 CREATED
+**Overall status:** IN PROGRESS — FIRST EDITORIAL DRAFTS OF VOLUME I, CHAPTERS 01–04 AND VOLUME II, CHAPTERS 05–08 CREATED
 
 ## Course structure
 
@@ -19,9 +19,9 @@ The Master Curriculum Catalogue specifies 13 chapters across three planned volum
 | Volume | Theme | Planned chapters | Draft manuscripts | Separate answer keys | Current stage |
 |---|---|---:|---:|---:|---|
 | I | Foundational Surahs and Qur'anic worldview | 4 | 4 / 4 | 4 / 4 | Chapters 01–04 first editorial drafts; review gates remain open |
-| II | Prophets, communities, ethics and society | 4 | 3 / 4 | 3 / 4 | Chapters 05–07 first editorial drafts; Chapter 08 outline-only |
+| II | Prophets, communities, ethics and society | 4 | 4 / 4 | 4 / 4 | Chapters 05–08 first editorial drafts; review gates remain open |
 | III | Thematic Tafsir and contemporary application | 5 | 0 / 5 | 0 / 5 | Outline-only |
-| **Total** | | **13** | **7 / 13** | **7 / 13** | **In progress** |
+| **Total** | | **13** | **8 / 13** | **8 / 13** | **In progress** |
 
 ## Chapter 01 deliverables
 
@@ -104,20 +104,31 @@ The Master Curriculum Catalogue specifies 13 chapters across three planned volum
 | Al-Isra ethical charges | CREATED — ORIGINAL SVG | [Ten teaching groups](./books/VOLUME-02/assets/A05-V02-CH07-AL-ISRA-ETHICAL-CHARGES.svg) |
 | Isra context schematic | CREATED — ORIGINAL SVG | [Non-depictive context schematic](./books/VOLUME-02/assets/A05-V02-CH07-ISRA-CONTEXT-SCHEMATIC.svg) |
 
+## Chapter 08 deliverables
+
+| Deliverable | Status | Evidence |
+|---|---|---|
+| Existing chapter outline | PRESENT / UPDATED TO DRAFT STATUS | [Chapter 08 outline](./books/VOLUME-02/chapter-outlines/CHAPTER-08-OUTLINE.md) |
+| Urdu-first manuscript | FIRST EDITORIAL DRAFT | [Surah al-Rahman: Mercy, Gratitude and Creation](./books/VOLUME-02/chapters/CHAPTER-08-SURAH-AR-RAHMAN-MERCY-GRATITUDE-AND-CREATION.md) |
+| Separate teacher answer key | FIRST DRAFT | [Chapter 08 answer key](./books/VOLUME-02/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md) |
+| Chapter-specific source register | CREATED — ONLINE LOCATORS AND EDITORIAL CAUTIONS | [Chapter 08 source register](./books/VOLUME-02/reviews/CHAPTER-08-SOURCE-REGISTER_v1.0.md) |
+| Blessing catalogue poster | CREATED — ORIGINAL SVG | [Blessings catalogue](./books/VOLUME-02/assets/A05-V02-CH08-BLESSINGS-CATALOGUE.svg) |
+| Surah structure diagram | CREATED — ORIGINAL SVG | [Surah structure](./books/VOLUME-02/assets/A05-V02-CH08-SURAH-STRUCTURE.svg) |
+
 ## Review and source status
 
 | Gate | Status | Remaining evidence |
 |---|---|---|
-| Qur'anic online locators | CHAPTERS 01–07 LOCATORS RECORDED | Navigation aids only; no printed collation claimed |
+| Qur'anic online locators | CHAPTERS 01–08 LOCATORS RECORDED | Navigation aids only; no printed collation claimed |
 | Printed Mushaf collation | BLOCKED — EDITION NOT SELECTED | Exact edition, publisher, printing, title/imprint page and verse-page checks |
 | Kanz-ul-Iman translation collation | NOT STARTED | Exact edition and word-for-word checks if formal translation quotations are introduced |
-| Hadith source verification | CHAPTERS 02–06 ONLINE LOCATORS RECORDED; PRINTED COLLATION AND HADITH REVIEW REMAIN PENDING | Printed edition, wording, numbering, chains and variants still require collation |
-| Classical Tafsir edition control | ONLINE LOCATORS FOR CHAPTERS 02–06; PRINT CONTROL NOT STARTED | Exact title, author, editor, publisher, printing, volume and page records |
+| Hadith source verification | CHAPTERS 02–06 ONLINE LOCATORS RECORDED; CHAPTERS 07–08 DO NOT CITE A SPECIFIC HADITH IN THEIR CURRENT DRAFTS | Printed edition, wording, numbering, chains and variants still require collation |
+| Classical Tafsir edition control | ONLINE LOCATORS FOR CHAPTERS 02–08; PRINT CONTROL NOT STARTED | Exact title, author, editor, publisher, printing, volume and page records |
 | Specialist Tafsir review | NOT STARTED | Named qualified reviewer, scope, date, findings and correction log |
 | Hanafi / Sunni scholarly framing review | NOT STARTED | Qualified review of terminology and attribution |
 | Urdu proofreading | NOT STARTED | Full language edit |
 | Educational review | NOT STARTED | Intermediate–advanced learner review and assignment pilot |
-| Visual review | 14 ORIGINAL SVGs CREATED; ACCESSIBILITY / SCHOLARLY REVIEW PENDING | Alt text, Urdu rendering and content review |
+| Visual review | 16 ORIGINAL SVGs CREATED; ACCESSIBILITY / SCHOLARLY REVIEW PENDING | Alt text, Urdu rendering and content review |
 | Digital reader integration | NOT STARTED | A05-specific seed, reader routes and QA have not been developed |
 | Publication approval | NOT APPROVED | All nine project publication gates must be satisfied |
 
@@ -129,7 +140,7 @@ A05 Chapter 06 provides a Tafsir-centred study of Qur'an 31:12–19. Its complem
 ## Important editorial and scholarly cautions
 
 - The source register records online locators only; printed-source collation is not complete.
-- Chapters 01–07 deliberately avoid uncollated verbatim Qur'anic Arabic and published Urdu translation quotations.
+- Chapters 01–08 deliberately avoid uncollated verbatim Qur'anic Arabic and published Urdu translation quotations.
 - Classical Tafsir descriptions are introductory study summaries, not exhaustive methodological classifications.
 - A source being named in a bibliography does not prove that a particular edition or page was consulted.
 - Do not describe this draft as verified, scholar-approved, final or publication-ready.
@@ -137,7 +148,7 @@ A05 Chapter 06 provides a Tafsir-centred study of Qur'an 31:12–19. Its complem
 
 ## Next production sequence
 
-1. Continue Volume II with Chapter 08 — **Surah al-Rahman: Mercy, Gratitude and Creation** — using its preserved outline.
+1. Continue Volume III with Chapter 09 — **Qur'anic Guidance on Prophets and Human History** — using its preserved outline.
 2. Proceed through the remaining Volume III chapters in catalogue order.
 3. Select exact printed Qur'an, Hadith and Tafsir editions and collate every quoted source.
 4. Obtain specialist Tafsir, Aqidah, Hadith, Urdu and educational reviews before any publication claim.
