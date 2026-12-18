@@ -83,4 +83,4 @@ A course can have all chapter drafts and still be incomplete as a textbook. Scho
 4. Use the separate answer key after completing a chapter's exercises.
 5. Check the live dashboard and course-specific completion status before describing a course as complete.
 
-**Current content-production workstream:** YE-05 — *The Good Muslim: Manners and Beautiful Character*. Chapters 1–4, each with a separate teacher answer key and original SVG, are committed; continue with Chapter 5. YE-04 has all 12 first-draft chapters, keys and visuals; its next stage is source collation and editorial/scholarly review. YE-03 remains paused with its handover saved.
+**Current content-production workstream:** YE-05 — *The Good Muslim: Manners and Beautiful Character*. Chapters 1–5, each with a separate teacher answer key and original SVG, are committed; continue with Chapter 6. YE-04 has all 12 first-draft chapters, keys and visuals; its next stage is source collation and editorial/scholarly review. YE-03 remains paused with its handover saved.
