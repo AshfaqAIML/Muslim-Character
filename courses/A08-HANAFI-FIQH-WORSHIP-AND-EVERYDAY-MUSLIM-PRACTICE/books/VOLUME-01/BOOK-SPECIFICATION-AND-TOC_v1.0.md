@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status:** Chapters 01–03 have first Urdu editorial drafts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapters 04–08 remain outline-only. No chapter has been reviewed or approved by qualified scholars; religious quotations and legal explanations remain subject to source collation and specialist review.
+**Status:** Chapters 01–04 have first Urdu editorial drafts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapters 05–08 remain outline-only. No chapter has been reviewed or approved by qualified scholars; religious quotations and legal explanations remain subject to source collation and specialist review.
 
 ## Book Identity
 
