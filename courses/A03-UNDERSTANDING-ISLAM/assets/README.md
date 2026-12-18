@@ -11,6 +11,7 @@
 | [A03-CH02-STRUCTURE-OF-ISLAM.svg](./A03-CH02-STRUCTURE-OF-ISLAM.svg) | 2 | Shows the Shahadah as the foundation, the five pillars as supports, and ethical and social responsibilities as connected parts of Muslim life. | Original project-created SVG. |
 | [A03-CH03-MEANING-OF-IMAN.svg](./A03-CH03-MEANING-OF-IMAN.svg) | 3 | Summarises the six subjects of Iman in Hadith Jibril and connects belief with worship, character, rights and responsibility. | Original project-created SVG. |
 | [A03-CH04-MEANING-OF-IHSAN.svg](./A03-CH04-MEANING-OF-IHSAN.svg) | 4 | Presents Ihsan through awareness of Allah, sincerity, attention and excellence, with effects in worship, justice, character and responsibility. | Original project-created SVG. |
+| [A03-CH05-FIVE-PILLARS-OF-ISLAM.svg](./A03-CH05-FIVE-PILLARS-OF-ISLAM.svg) | 5 | Shows Shahadah, Salah, Zakat, Sawm and Hajj as the five foundational pillars, with a reminder that other dimensions of Islam remain important. | Original project-created SVG. |
 
 ## Visual quality notes
 
