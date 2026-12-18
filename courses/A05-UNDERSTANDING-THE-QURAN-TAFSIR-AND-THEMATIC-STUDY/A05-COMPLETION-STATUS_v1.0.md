@@ -10,7 +10,7 @@
 **Primary discipline:** Tafsir and Tadabbur  
 **Primary language:** Urdu; Arabic for revealed texts; English supplementary  
 **Last updated:** 18 December 2026  
-**Overall status:** IN PROGRESS — FIRST EDITORIAL DRAFTS OF VOLUME I, CHAPTERS 01–04, VOLUME II, CHAPTERS 05–08 AND VOLUME III, CHAPTERS 09–11 CREATED
+**Overall status:** IN PROGRESS — FIRST EDITORIAL DRAFTS OF VOLUME I, CHAPTERS 01–04, VOLUME II, CHAPTERS 05–08 AND VOLUME III, CHAPTERS 09–12 CREATED
 
 ## Course structure
 
@@ -20,8 +20,8 @@ The Master Curriculum Catalogue specifies 13 chapters across three planned volum
 |---|---|---:|---:|---:|---|
 | I | Foundational Surahs and Qur'anic worldview | 4 | 4 / 4 | 4 / 4 | Chapters 01–04 first editorial drafts; review gates remain open |
 | II | Prophets, communities, ethics and society | 4 | 4 / 4 | 4 / 4 | Chapters 05–08 first editorial drafts; review gates remain open |
-| III | Thematic Tafsir and contemporary application | 5 | 3 / 5 | 3 / 5 | Chapters 09–11 first editorial drafts; Chapters 12–13 outline-only |
-| **Total** | | **13** | **11 / 13** | **11 / 13** | **In progress** |
+| III | Thematic Tafsir and contemporary application | 5 | 4 / 5 | 4 / 5 | Chapters 09–12 first editorial drafts; Chapter 13 outline-only |
+| **Total** | | **13** | **12 / 13** | **12 / 13** | **In progress** |
 
 ## Chapter 01 deliverables
 
@@ -148,20 +148,31 @@ The Master Curriculum Catalogue specifies 13 chapters across three planned volum
 | Reflection verses card set | CREATED — ORIGINAL SVG | [Five reflection verses card set](./books/VOLUME-03/assets/A05-V03-CH11-REFLECTION-VERSES-CARD-SET.svg) |
 | Qur'anic questioning method diagram | CREATED — ORIGINAL SVG | [Questioning method diagram](./books/VOLUME-03/assets/A05-V03-CH11-QURANIC-QUESTIONING-METHOD.svg) |
 
+## Chapter 12 deliverables
+
+| Deliverable | Status | Evidence |
+|---|---|---|
+| Outline | UPDATED TO DRAFT STATUS | [Chapter 12 outline](./books/VOLUME-03/chapter-outlines/CHAPTER-12-OUTLINE.md) |
+| Manuscript | FIRST EDITORIAL DRAFT | [Accountability, Hope and the Hereafter](./books/VOLUME-03/chapters/CHAPTER-12-ACCOUNTABILITY-HOPE-AND-THE-HEREAFTER.md) |
+| Separate teacher answer key | FIRST DRAFT | [Chapter 12 answer key](./books/VOLUME-03/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md) |
+| Source register | ONLINE LOCATORS ONLY; PRINTED COLLATION PENDING | [Chapter 12 source register](./books/VOLUME-03/reviews/CHAPTER-12-SOURCE-REGISTER_v1.0.md) |
+| Hereafter terms glossary | ORIGINAL SVG | [Hereafter glossary](./books/VOLUME-03/assets/A05-V03-CH12-HEREAFTER-TERMS-GLOSSARY.svg) |
+| Fear and hope diagram | ORIGINAL SVG | [Fear and hope diagram](./books/VOLUME-03/assets/A05-V03-CH12-FEAR-HOPE-BALANCE.svg) |
+
 ## Review and source status
 
 | Gate | Status | Remaining evidence |
 |---|---|---|
-| Qur'anic online locators | CHAPTERS 01–11 LOCATORS RECORDED | Navigation aids only; no printed collation claimed |
+| Qur'anic online locators | CHAPTERS 01–12 LOCATORS RECORDED | Navigation aids only; no printed collation claimed |
 | Printed Mushaf collation | BLOCKED — EDITION NOT SELECTED | Exact edition, publisher, printing, title/imprint page and verse-page checks |
 | Kanz-ul-Iman translation collation | NOT STARTED | Exact edition and word-for-word checks if formal translation quotations are introduced |
-| Hadith source verification | CHAPTERS 02–06 ONLINE LOCATORS RECORDED; CHAPTERS 07–11 DO NOT CITE A SPECIFIC HADITH IN THEIR CURRENT DRAFTS | Printed edition, wording, numbering, chains and variants still require collation |
-| Classical Tafsir edition control | ONLINE LOCATORS FOR CHAPTERS 02–11; PRINT CONTROL NOT STARTED | Exact title, author, editor, publisher, printing, volume and page records |
+| Hadith source verification | CHAPTERS 02–06 ONLINE LOCATORS RECORDED; CHAPTERS 07–12 DO NOT CITE A SPECIFIC HADITH IN THEIR CURRENT DRAFTS | Printed edition, wording, numbering, chains and variants still require collation |
+| Classical Tafsir edition control | ONLINE LOCATORS FOR CHAPTERS 02–12; PRINT CONTROL NOT STARTED | Exact title, author, editor, publisher, printing, volume and page records |
 | Specialist Tafsir review | NOT STARTED | Named qualified reviewer, scope, date, findings and correction log |
 | Hanafi / Sunni scholarly framing review | NOT STARTED | Qualified review of terminology and attribution |
 | Urdu proofreading | NOT STARTED | Full language edit |
 | Educational review | NOT STARTED | Intermediate–advanced learner review and assignment pilot |
-| Visual review | 22 ORIGINAL SVGs CREATED; ACCESSIBILITY / SCHOLARLY REVIEW PENDING | Alt text, Urdu rendering and content review |
+| Visual review | 24 ORIGINAL SVGs CREATED; ACCESSIBILITY / SCHOLARLY REVIEW PENDING | Alt text, Urdu rendering and content review |
 | Digital reader integration | NOT STARTED | A05-specific seed, reader routes and QA have not been developed |
 | Publication approval | NOT APPROVED | All nine project publication gates must be satisfied |
 
@@ -181,7 +192,7 @@ A05 Chapter 06 provides a Tafsir-centred study of Qur'an 31:12–19. Its complem
 
 ## Next production sequence
 
-1. Continue Volume III with Chapter 12 — **Accountability, Hope and the Hereafter** — using its preserved outline.
+1. Continue Volume III with Chapter 13 — **Building a Qur'an-Centred Life** — using its preserved outline.
 2. Proceed through the remaining Volume III chapters in catalogue order.
 3. Select exact printed Qur'an, Hadith and Tafsir editions and collate every quoted source.
 4. Obtain specialist Tafsir, Aqidah, Hadith, Urdu and educational reviews before any publication claim.
