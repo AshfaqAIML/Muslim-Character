@@ -22,7 +22,7 @@
 | Manuscript workspaces with chapter drafts | 9 | A03, A05, A06, A07, YE-01, A02, YE-03, YE-04 and YE-05; A03 and YE-03 are paused |
 | Chapter manuscripts across these workspaces | 93 | 10 A03 + 13 A05 + 14 A06 + 3 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
 | Separate chapter answer keys | 93 | Matching the 93 current chapter manuscripts |
-| Chapters not yet drafted in these nine workspaces | 6 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 7 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
+| Chapters not yet drafted in these nine workspaces | 6 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 9 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
 | Books ready for publication | 0 | All eight manuscript workspaces have open quality or publication gates |
 
 <text> </text>
@@ -45,7 +45,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | A04 — Qur'anic Sciences | 1 | No manuscript workspace found | 0 / planned | Planned |
 | [A05 — Tafsir and Thematic Study](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/README.md) | 3 | Volume I Chapters 01–04, Volume II Chapters 05–08 and Volume III Chapters 09–13 drafts, separate answer keys, source registers and twenty-six original SVGs | 13 / 13 | First-draft set complete; source and specialist review required |
 | [A06 — Hadith and Sunnah](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/README.md) | 2 | Volume I Chapters 01–06 and Volume II Chapters 07–14 manuscripts, separate keys, source registers and twenty-eight original SVGs | 14 / 14 | First-draft set complete; print collation and specialist review pending |
-| [A07 — The Life of Prophet Muhammad ﷺ: Seerah and Shama'il](../../courses/A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/README.md) | 3 | Parent course: 16 outlines; Chapters 01–07 manuscripts, separate keys, initial source registers and fourteen SVG visuals. YE-03 remains a separate child edition (12/12 first drafts, paused). | 7 / 16 parent-course chapters | Chapters 01–07 first editorial drafts; D-03/D-04 remain open; printed-source and specialist review required |
+| [A07 — The Life of Prophet Muhammad ﷺ: Seerah and Shama'il](../../courses/A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/README.md) | 3 | Parent course: 16 outlines; Chapters 01–09 manuscripts, separate keys, initial source registers and eighteen SVG visuals. YE-03 remains a separate child edition (12/12 first drafts, paused). | 9 / 16 parent-course chapters | Chapters 01–09 first editorial drafts; D-03/D-04 remain open; printed-source and specialist review required |
 | A08 — Hanafi Fiqh | 3 | No manuscript workspace found | 0 / planned | Planned |
 
 ### School B — Character, Spirituality and Personal Development
@@ -424,3 +424,8 @@ A07 update — 18 December 2026: Chapter 07 — Migration to Abyssinia — manus
 ## A07 — Chapter 08 update — 18 December 2026
 
 Chapter 08 — *The Isra and Mi'raj* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG diagrams committed and verified on `main`. A07 parent-course first drafts: **8/16 (50%)**; 16 original SVG visuals. Chapter 09 — *The Pledges of Aqabah and Hijrah* — is the next drafting task. Printed-source collation, qualified scholarly review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain outstanding. D-03/D-04 remain unresolved.
+
+
+## A07 — Chapter 09 update — 18 December 2026
+
+Chapter 09 — *The Pledges of Aqabah and Hijrah* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed and fetched back from `main`. A07 parent-course first drafts: **9/16 (56.25%)**; 18 original SVG visuals. The proposed Volume I sequence (Chapters 01–09) now has first drafts; this does not approve D-03 or D-04. Chapter 10 in proposed Volume II is the next chapter by the current course outline. Printed-source collation, qualified Seerah/Hadith/Aqidah review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain outstanding.
