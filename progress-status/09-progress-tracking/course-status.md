@@ -20,7 +20,7 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 5 | YE-01, A02, YE-03, YE-04 and YE-05; YE-03 is paused |
-| Chapter manuscripts across these editions | 49 | 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 2 YE-05 |
+| Chapter manuscripts across these editions | 50 | 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 2 YE-05 |
 | Separate chapter answer keys | 50 | Matching the 50 current chapter manuscripts |
 | Chapters not yet drafted in these five editions | 10 | YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 2 / 12 |
 | Books ready for publication | 0 | All five workstreams have open quality or publication gates |
