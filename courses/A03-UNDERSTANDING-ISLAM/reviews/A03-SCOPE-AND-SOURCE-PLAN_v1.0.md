@@ -110,6 +110,21 @@ These sources were checked online for Arabic text, locator and basic claim fit w
 
 **Editorial decisions:** The chapter notes the list-order variation between Bukhari 8 and Muslim 16a without treating it as a different set of pillars. Five pillars are foundational, not an exhaustive list of all Islamic obligations and ethical duties. Zakat, fasting concessions and Hajj ability are not adjudicated for individual cases in this introduction. All Urdu renderings are editorial explanations, not verbatim quotes from a named Urdu translation.
 
+## Chapter 6 — online locator check (18 December 2026)
+
+These locators were checked online for the Chapter 6 first editorial draft. The checks establish an initial verse/source match only; they are not printed-source collation, a formal scholarly review or approval of the chapter's definitions.
+
+| Claim / use | Source locator | Initial check | Remaining work |
+|---|---|---|---|
+| The Prophet ﷺ is placed upon a Shariah/course and commanded to follow it | Qur'an 45:18 — https://quran.com/45/18 | Arabic verse, translation and immediate context checked. | Compare Arabic and Urdu rendering against approved Mushaf and exact Kanz-ul-Iman printing; qualified Tafsir review. |
+| A shared religious foundation was prescribed to earlier Prophets and the Prophet ﷺ | Qur'an 42:13 — https://quran.com/42/13 | Arabic text and following clause about establishing religion and avoiding division viewed. | Check full passage and interpretive scope in selected printed Tafsir; avoid implying all detailed laws were identical. |
+| Shar'ah and Minhaj terminology in Qur'anic context | Qur'an 5:48 — https://quran.com/5/48 | Arabic verse, translation and available classical commentary references viewed. | Compare multiple recognised Tafasir and selected Urdu translation; ensure contextual nuance is preserved. |
+| Justice, Ihsan and giving to relatives | Qur'an 16:90 — https://quran.com/16/90 | Locator and verse topic checked as an ethical-guidance example. | Verify full Arabic, translation and Tafsir from approved editions. |
+| Lexical/tafsir explanation of شريعة | Al-Tabari, Tafsir 5:48 — https://tafsir.app/tabari/5/48 | Online rendering of Tabari's discussion of شرعة/شريعة viewed. | Confirm original Arabic in a specified printed edition, volume/page and translator if used; none are claimed in this draft. |
+| Maqasid al-Shariah source family | Al-Ghazali, al-Mustasfa; al-Shatibi, al-Muwafaqat | Classical works identified as source families for the introductory framework. | Exact edition, book/section and page references must be established from consulted copies; verify the five necessities and avoid oversimplification. |
+
+**Editorial decisions:** The lesson treats Shariah as a term whose breadth can vary by scholarly context. It avoids equating Shariah with either penal law alone or with ethics alone. The five necessities (religion, life, intellect, lineage/family and property) are introduced as a well-known classical educational framework, not as an exhaustive or uncontested formula. The distinction between Shariah and Fiqh is explicitly preliminary and deferred for deeper treatment to Chapter 7. No individual fatwa or authority to enforce law is implied.
+
 ## Translation and reference policy
 
 - Qur'anic Arabic must be checked against the approved Mushaf; the exact selected edition must be recorded.
