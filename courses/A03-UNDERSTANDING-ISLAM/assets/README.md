@@ -15,6 +15,7 @@
 | [A03-CH06-SHARIAH-GUIDANCE.svg](./A03-CH06-SHARIAH-GUIDANCE.svg) | 6 | Maps the introductory fields of Shariah and distinguishes its broad divine guidance from Fiqh as scholarly understanding of practical rulings. | Original project-created SVG. |
 | [A03-CH07-FIQH-UNDERSTANDING-RULINGS.svg](./A03-CH07-FIQH-UNDERSTANDING-RULINGS.svg) | 7 | Maps the relationship between Shariah, foundational sources, qualified scholarly understanding, Fiqh and responsible learner practice. | Original project-created SVG. |
 | [A03-CH08-FOUR-SUNNI-MADHHABS.svg](./A03-CH08-FOUR-SUNNI-MADHHABS.svg) | 8 | Shows the four well-known Sunni legal schools as distinct scholarly traditions sharing foundational religious sources, with a reminder to respect legitimate differences. | Original project-created SVG. |
+| [A03-CH09-HANAFI-SCHOOL-HISTORICAL-DEVELOPMENT.svg](./A03-CH09-HANAFI-SCHOOL-HISTORICAL-DEVELOPMENT.svg) | 9 | Shows the gradual development of the Hanafi scholarly tradition from early Kufa learning through Abu Hanifa's circle, his major students and later juristic literature. | Original project-created SVG. |
 
 ## Visual quality notes
 
