@@ -1,0 +1,25 @@
+# YE-05 — Chapter Index
+
+**Book:** *The Good Muslim: Manners and Beautiful Character*  
+**Urdu working title:** اچھا مسلمان: اخلاق اور بہترین آداب  
+**Pathway:** Young Explorers · Ages 7–10  
+**Status:** 1 / 12 first editorial drafts
+
+| Chapter | Title | Manuscript | Answer key | Status |
+|---:|---|---|---|---|
+| 01 | اخلاق اور آداب کیا ہیں؟ | [Chapter 1](./CHAPTER-01-AKHLAQ-AND-ADAB.md) | [Answer key](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial draft |
+| 02 | رسول اللہ ﷺ کا بہترین کردار | Planned | Planned | Not started |
+| 03 | سچائی، وعدہ اور امانت | Planned | Planned | Not started |
+| 04 | والدین، بزرگوں اور گھر والوں کا احترام | Planned | Planned | Not started |
+| 05 | استاد، علم اور اسکول کے آداب | Planned | Planned | Not started |
+| 06 | گفتگو، سلام اور زبان کی حفاظت | Planned | Planned | Not started |
+| 07 | دوست، پڑوسی، مہمان اور ملاقات کے آداب | Planned | Planned | Not started |
+| 08 | رحم، مہربانی اور مخلوق کا خیال | Planned | Planned | Not started |
+| 09 | انصاف، برابری اور دوسروں کے حقوق | Planned | Planned | Not started |
+| 10 | صبر، شکر اور عاجزی | Planned | Planned | Not started |
+| 11 | غصہ، معافی اور غلطی کی اصلاح | Planned | Planned | Not started |
+| 12 | روزمرہ آداب، آن لائن اخلاق اور میرا عملی منصوبہ | Planned | Planned | Not started |
+
+## Chapter production rule
+
+Each chapter must be a complete Urdu lesson with a separate teacher-facing answer key and references/source note. Add an original non-depictive visual when it improves comprehension. A chapter remains a first draft until its sources, language, age suitability and teaching treatment have been reviewed.
