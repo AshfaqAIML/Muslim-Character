@@ -1,6 +1,6 @@
 # A05 Volume III — Visual Asset Register
 
-**Status:** Six original teaching diagrams are registered for Chapters 09–11 (two per chapter). Editorial, scholarly and accessibility review remain pending.
+**Status:** Eight original teaching diagrams are registered for Chapters 09–12 (two per chapter). Editorial, scholarly and accessibility review remain pending.
 
 | Asset | Chapter | Type | Purpose | Credit / rights |
 |---|---:|---|---|---|
@@ -10,6 +10,9 @@
 | [Justice and mercy teaching diagram](./A05-V03-CH10-JUSTICE-MERCY-BALANCE-DIAGRAM.svg) | 10 | Original SVG | A classroom flow: identify facts and rights, establish justice and avoid excess, then consider restoration/accountability and mercy/reform where appropriate. | Original project-created SVG; conceptual diagram only, not a legal ruling. |
 | [Reflection verses card set](./A05-V03-CH11-REFLECTION-VERSES-CARD-SET.svg) | 11 | Original SVG | Five Urdu study cards linking reflection prompts to Qur'anic passages: 4:82, 47:24, 30:8, 88:17–20 and 7:184. | Original project-created SVG; references only, no depictions of people or unseen beings. |
 | [Qur'anic questioning method diagram](./A05-V03-CH11-QURANIC-QUESTIONING-METHOD.svg) | 11 | Original SVG | Six-step introductory study method: identify passage, inspect wording/context, consult Tafsir, separate evidence and personal reflection, recognise limits, and form a responsible lesson. | Original project-created SVG; teaching aid, not a formal usul al-tafsir standard. |
+
+| [Hereafter terms glossary](./A05-V03-CH12-HEREAFTER-TERMS-GLOSSARY.svg) | 12 | Original SVG | Urdu visual glossary of eight terms: Akhirah, Qiyamah, Ba'th, Hashr, Hisab, Mizan, record of deeds and Barzakh. This is terminology only, not a depiction of unseen realities. | Original project-created SVG; no depictions of Allah, Prophets, angels or unseen beings. |
+| [Fear and hope balance diagram](./A05-V03-CH12-FEAR-HOPE-BALANCE.svg) | 12 | Original SVG | Shows fear as a restraint from sin and injustice, hope as a motivation for repentance and good deeds, and both leading to responsibility and reform. Not a depiction of the actual Mizan. | Original project-created SVG; conceptual classroom aid only. |
 
 ## Visual policy
 
