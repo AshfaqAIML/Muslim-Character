@@ -85,6 +85,16 @@ These are online locators only. Exact Arabic, Hadith numbering, context, selecte
 
 These are initial online locators. Exact Arabic, Hadith numbering, context, selected printed editions, translation wording and theological/editorial phrasing must be checked before approval.
 
+## Primary locators for Chapter 4
+
+1. **Qur'an 17:23–24** — commands good treatment of parents, respectful speech, humility and a prayer for mercy for them. Online locator: [Qur'an 17:23–24](https://quran.com/17/23-24).
+2. **Qur'an 31:14–15** — teaches gratitude to Allah and parents, and places a limit on obedience when parents command association of partners with Allah while retaining courteous worldly companionship. The chapter must preserve this specific context. Online locator: [Qur'an 31:14–15](https://quran.com/31/14-15).
+3. **Sahih al-Bukhari 5971** — Abu Hurayrah reports that the Prophet ﷺ named the mother three times in response to who most deserves good companionship, then named the father. Online locator: [Sahih al-Bukhari 5971](https://sunnah.com/bukhari:5971).
+
+**Editorial decision:** The chapter translates the evidence into practical child-level manners at home: respectful speech, age-appropriate help, listening, asking permission before using another person's belongings, and resolving sibling disagreements without insults or force. It does not claim that every elder is always correct or that a child must comply with unsafe instructions. Qur'an 31:15 is described within its specific context of a demand for shirk, not generalised as a ruling for every family dispute. A clear safeguarding section states that children may say no, move to safety and tell a trusted safe adult if frightened, harmed, pressured or subjected to inappropriate touching; no harmful secret should be kept. The child-facing Urdu is explanatory meaning, not a published Kanz-ul-Iman or Hadith translation quotation. Printed-source collation and qualified scholarly review remain open.
+
+These are initial online locators. Exact Arabic, verse boundaries, Hadith numbering, context, selected printed editions, translation wording and theological/editorial phrasing must be checked before approval.
+
 ## Translation and editorial policy
 
 - Qur'anic Arabic, selected published Urdu translation and child-friendly explanation must remain visibly distinct.
