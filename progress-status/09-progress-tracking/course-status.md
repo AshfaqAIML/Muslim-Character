@@ -339,6 +339,6 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 **Update rule:** Whenever a chapter is drafted, add its manuscript and answer-key links, update its content count, and leave review/publication gates unchanged unless evidence shows that a review or release actually happened. Whenever a review is completed, record the reviewer, scope, date, findings and corrections in the course's own review file before updating its status here. When a course workspace is created, add it to the parent-course table and link its lesson/chapter index. Keep the summary totals consistent with the detailed tables.
 
 
-| Date | Update |
-|---|---|
-| 18 December 2026 | A03 Chapter 2 — اسلام کا مفہوم اور بنیادی ڈھانچہ — Urdu first draft, separate teacher answer key, original SVG and chapter-level online locator checks committed. A03 is now 2/12 manuscripts and keys, with 2 original visuals; next is Chapter 3 — ایمان: عقیدہ اور باطنی یقین. Overall six-edition totals are 55 manuscripts, 55 answer keys and 17 undrafted chapters. Print collation and scholarly/editorial review remain open. |
+## Latest update — 18 December 2026
+
+A03 Chapter 2 — اسلام کا مفہوم اور بنیادی ڈھانچہ — Urdu first draft, separate teacher answer key, original SVG and chapter-level online locator checks committed. A03 is now 2/12 manuscripts and keys, with 2 original visuals; next is Chapter 3 — ایمان: عقیدہ اور باطنی یقین. Overall six-edition totals are 55 manuscripts, 55 answer keys and 17 undrafted chapters. Print collation and scholarly/editorial review remain open.
