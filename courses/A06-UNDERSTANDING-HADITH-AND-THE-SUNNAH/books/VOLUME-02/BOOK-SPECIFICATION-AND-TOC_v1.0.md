@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: First-draft production underway.** Chapters 07–13 have first Urdu editorial manuscripts, separate teacher answer keys, chapter-specific source registers and two original SVG diagrams each. Chapter 14 remains outline-only. Volume II is not reviewed or publication-approved; exact printed editions, specialist Hadith review, Urdu/Arabic proofreading and educational review remain pending.
+**Status: First-draft set complete.** Chapters 07–14 have first Urdu editorial manuscripts, separate teacher answer keys, chapter-specific source registers and two original SVG diagrams each (8/8). Volume II is not source-collated, specialist-reviewed or publication-approved; exact printed editions, Hadith/Hanafi/Tafsir review, Urdu/Arabic proofreading and educational review remain pending.
 
 ## Book Identity
 
@@ -54,9 +54,9 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 - Chapter 11 — Understanding Hadith Commentaries: first Urdu editorial draft, separate teacher key, source register and two original SVGs committed.
 - Chapter 12 — Hadith and Hanafi Jurisprudential Reasoning: first Urdu editorial draft, separate teacher key, source register and two original SVGs committed.
 - Chapter 13 — How to Research and Cite a Hadith: first Urdu editorial draft, separate teacher key, source register and two original SVGs committed.
-- Chapter 14: outline-only.
-- Volume II draft progress: 7 / 8 chapters.
-- Next chapter: Chapter 14 — Applying the Sunnah Responsibly.
+- Chapter 14 — Applying the Sunnah Responsibly: first Urdu editorial draft, separate teacher answer key, chapter-specific source register and two original SVG visuals committed and embedded.
+- Volume II first-draft progress: 8 / 8 chapters; initial first-draft pass complete.
+- Next stage: printed-source collation and qualified specialist/editorial review; no further A06 core chapter is planned in this two-volume sequence.
 
 See [Volume II chapter index](chapters/README.md) and [Volume II visual asset register](assets/README.md).
 

@@ -1,6 +1,6 @@
 # A06 Volume II — Visual Asset Register
 
-**Status:** Fourteen original teaching diagrams are registered across Chapters 07–13, with two for each chapter. Editorial, scholarly, accessibility and final print review remain pending.
+**Status:** Sixteen original teaching diagrams are registered across Chapters 07–14, with two for each chapter. Editorial, scholarly, accessibility and final print review remain pending.
 
 | Asset | Chapter | Type | Purpose | Credit / rights |
 |---|---:|---|---|---|
@@ -33,3 +33,6 @@
 
 | [Hadith takhrij research workflow](./A06-V02-CH13-TAKHRIJ-RESEARCH-WORKFLOW.svg) | 13 | Original SVG | Eight-step workflow from preserving the quote and source search through matn/isnad comparison, attributed grading, context and citation verification. | Original project-created educational visual; no copied images. |
 | [Hadith citation template](./A06-V02-CH13-HADITH-CITATION-TEMPLATE.svg) | 13 | Original SVG | Compares required metadata for printed and digital citations and separates the grade record from the source citation. | Original project-created educational visual; no copied images. |
+
+| [One-month Sunnah practice tracker](./A06-V02-CH14-SUNNAH-PRACTICE-TRACKER.svg) | 14 | Original SVG | Shows a gradual four-week plan for choosing, sourcing, practising and reviewing three daily Sunnah practices with teacher guidance. | Original project-created educational diagram; no copied images or text. |
+| [From source to responsible practice](./A06-V02-CH14-COURSE-SYNTHESIS.svg) | 14 | Original SVG | Synthesises A06: source location, contextual understanding, qualified legal assessment, responsible practice and gentle teaching. | Original project-created educational diagram; no copied images or text. |

@@ -2,7 +2,7 @@
 ## Applying the Sunnah Responsibly
 
 **Version:** 1.0  
-**Status:** Initial online locator review completed; exact printed-edition collation, qualified Hadith/Hanafi fiqh review, Qur'an/translation collation and Urdu/Arabic proofreading pending.  
+**Status:** Initial online locator review completed (seven Hadith locators); exact printed-edition collation, qualified Hadith/Hanafi fiqh review, Qur'an/translation collation and Urdu/Arabic proofreading pending.  
 **Manuscript:** ../chapters/CHAPTER-14-APPLYING-THE-SUNNAH-RESPONSIBLY.md  
 **Answer key:** ../chapters/answer-keys/CHAPTER-14-ANSWER-KEY.md
 
@@ -40,7 +40,7 @@ The approved outline supplies course-level anchors 4:59; 4:80; 16:44; 33:21; 53:
 
 ## 3. Hadith locators inspected online
 
-All numbers below are current Sunnah.com digital locators at the time of inspection. They are not universal identifiers and are not printed volume/page references.
+Seven digital locators are recorded below. All numbers below are current Sunnah.com digital locators at the time of inspection. They are not universal identifiers and are not printed volume/page references.
 
 ### H1 — Eating etiquette
 
@@ -112,6 +112,17 @@ All numbers below are current Sunnah.com digital locators at the time of inspect
 - **Used for:** Treating one's family well and making the Prophetic example visible at home.
 - **Review status:** Online wording, route note and compiler comment inspected; Arabic edition and printed Urdu translation collation pending.
 
+### H7 — Friday ghusl and the wording of legal status
+
+- **Collection:** Sahih Muslim.
+- **Narrator:** Abu Sa'id al-Khudri.
+- **Digital reference:** Muslim 846a.
+- **Book / chapter shown:** Book 7, The Book of Friday Prayer; Chapter 5, “Ghusl on Friday is obligatory for every adult.”
+- **In-book reference:** Book 7, Hadith 7.
+- **URL:** https://sunnah.com/muslim:846a
+- **Used for:** The chapter's methodological example that a report's wording (including the term “wajib”) must be read with other evidence and qualified Hanafi legal interpretation; the digital text alone is not the final juristic classification.
+- **Review status:** Online locator inspected; exact Arabic matn, chapter wording, numbering and approved Urdu translation require collation against the selected printed Sahih Muslim edition.
+
 ## 4. Hanafi fiqh and interpretive references
 
 ### F1 — Sunnah mu'akkadah and ghayr mu'akkadah
@@ -153,7 +164,7 @@ All numbers below are current Sunnah.com digital locators at the time of inspect
 4. Lock the exact Arabic printed edition of Jami' al-Tirmidhi; collate Tirmidhi 3447 and 3895, including the compiler's notes and the stated mursal/route detail.
 5. Select the approved Urdu translations for each Hadith collection and record translator, publisher, edition, year and relevant pages.
 6. Inspect the classical Hanafi references governing the relevant terminology and Friday ghusl; record the actual title, volume, page, edition and inspected-copy evidence.
-7. Obtain a qualified Hadith specialist's review of all six Hadith entries, wording, route comments, legal limits and attributions.
+7. Obtain a qualified Hadith specialist's review of all seven Hadith entries, wording, route comments, legal limits and attributions.
 8. Obtain a qualified Hanafi fiqh/Usul review of the classifications, Friday-ghusl example, and terms farḍ, wājib, sunnah mu'akkadah, ghayr mu'akkadah, mandūb and mubāḥ.
 9. Obtain a Tafsir review of the Qur'anic anchors, particularly the context and scope of al-Hashr 59:7 and al-Najm 53:3–4.
 10. Complete Arabic/Urdu proofreading, accessibility review of both SVGs and educational review of the monthly plan.

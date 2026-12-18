@@ -2,7 +2,7 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A06
 
-This workspace contains the authoritative course architecture, volume specifications, chapter outlines and consolidated chapter-generation blueprint. First-draft production is complete for Volume I and has begun for Volume II. Drafting status is tracked separately from source collation, scholarly approval and publication.
+This workspace contains the authoritative course architecture, volume specifications, chapter outlines and consolidated chapter-generation blueprint. The first-draft set is complete across both volumes (14/14 chapters). Drafting status is tracked separately from source collation, scholarly approval and publication.
 
 ## Documents
 
@@ -28,6 +28,7 @@ This workspace contains the authoritative course architecture, volume specificat
 - [Chapter 11 Source Register](books/VOLUME-02/reviews/CHAPTER-11-SOURCE-REGISTER_v1.0.md)
 - [Chapter 12 Source Register](books/VOLUME-02/reviews/CHAPTER-12-SOURCE-REGISTER_v1.0.md)
 - [Chapter 13 Source Register](books/VOLUME-02/reviews/CHAPTER-13-SOURCE-REGISTER_v1.0.md)
+- [Chapter 14 Source Register](books/VOLUME-02/reviews/CHAPTER-14-SOURCE-REGISTER_v1.0.md)
 
 ## Quick facts
 
@@ -35,16 +36,16 @@ This workspace contains the authoritative course architecture, volume specificat
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 14–25; adult edition · Prerequisites: A02 and A03
 - Primary manuscript language: Urdu; Arabic for original religious texts with Urdu translation; English supplementary
-- Current A06 draft progress: 13 / 14 chapters; 13 / 14 separate answer keys; 26 original SVG visuals
-- Status: **First editorial draft started — source collation and review pending**
+- Current A06 draft progress: 14 / 14 chapters; 14 / 14 separate answer keys; 28 original SVG visuals
+- Status: **First editorial draft set complete — source collation and review pending**
 
 ## Current production status
 
 **Volume I:** Chapters 01–06 have first Urdu editorial manuscripts, separate teacher answer keys, source registers and two original SVG visuals each. The Volume I first-draft pass is complete.
 
-**Volume II:** Chapters 07–13 now have first Urdu editorial manuscripts, separate teacher answer keys, chapter source registers and two original SVG diagrams each. Chapter 14 remains outline-only.
+**Volume II:** Chapters 07–14 now have first Urdu editorial manuscripts, separate teacher answer keys, chapter source registers and two original SVG diagrams each. The Volume II first-draft pass is complete (8/8).
 
-Next chapter in sequence: **Volume II, Chapter 14 — Applying the Sunnah Responsibly.**
+A06 has no further core chapter in the approved two-volume sequence. The next phase is printed-source selection and collation, qualified Hadith/Hanafi/Tafsir review, Arabic/Urdu proofreading, educational review and publication-gate preparation.
 
 ## How to write a chapter here
 

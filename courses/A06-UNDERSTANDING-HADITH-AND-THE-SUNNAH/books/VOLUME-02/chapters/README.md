@@ -3,7 +3,7 @@
 **Volume:** II — Hadith Methodology, Authentication and Research  
 **Course:** A06 — Understanding Hadith and the Sunnah  
 **Planned chapters in this volume:** 8  
-**Current content stage:** 7 / 8 first-draft manuscripts and separate teacher answer keys
+**Current content stage:** 8 / 8 first-draft manuscripts and separate teacher answer keys
 
 | Chapter | Title | Manuscript | Separate teacher answer key | Source register | Status |
 |---:|---|---|---|---|---|
@@ -14,7 +14,7 @@
 | 11 | Understanding Hadith Commentaries | [Chapter 11](./CHAPTER-11-UNDERSTANDING-HADITH-COMMENTARIES.md) | [Answer key](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-11-SOURCE-REGISTER_v1.0.md) | First Urdu editorial draft; commentary bibliographic locators reviewed; print collation and specialist review pending |
 | 12 | Hadith and Hanafi Jurisprudential Reasoning | [Chapter 12](./CHAPTER-12-HADITH-AND-HANAFI-JURISPRUDENTIAL-REASONING.md) | [Answer key](./answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-12-SOURCE-REGISTER_v1.0.md) | First Urdu editorial draft; Hanafi Usul and Hadith locators reviewed; print collation and specialist review pending |
 | 13 | How to Research and Cite a Hadith | [Chapter 13](./CHAPTER-13-HOW-TO-RESEARCH-AND-CITE-A-HADITH.md) | [Answer key](./answer-keys/CHAPTER-13-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-13-SOURCE-REGISTER_v1.0.md) | First Urdu editorial draft; online takhrij/citation locators reviewed; print collation and Hadith specialist review pending |
-| 14 | Applying the Sunnah Responsibly | Planned | Planned | Planned | Outline only |
+| 14 | Applying the Sunnah Responsibly | [Chapter 14](./CHAPTER-14-APPLYING-THE-SUNNAH-RESPONSIBLY.md) | [Answer key](./answer-keys/CHAPTER-14-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-14-SOURCE-REGISTER_v1.0.md) | First Urdu editorial draft; seven online Hadith locators and initial Hanafi fiqh references reviewed; printed collation and specialist review pending |
 
 ## Chapter 07 supporting records
 
@@ -68,3 +68,9 @@ A first draft is not source-verified, scholar-approved or publication-ready. Do 
 - [Chapter 13 source register](../reviews/CHAPTER-13-SOURCE-REGISTER_v1.0.md)
 - [Takhrij research workflow](../assets/A06-V02-CH13-TAKHRIJ-RESEARCH-WORKFLOW.svg)
 - [Hadith citation template](../assets/A06-V02-CH13-HADITH-CITATION-TEMPLATE.svg)
+
+## Chapter 14 supporting records
+
+- [Chapter 14 source register](../reviews/CHAPTER-14-SOURCE-REGISTER_v1.0.md)
+- [One-month Sunnah practice tracker](../assets/A06-V02-CH14-SUNNAH-PRACTICE-TRACKER.svg)
+- [From source to responsible practice — course synthesis](../assets/A06-V02-CH14-COURSE-SYNTHESIS.svg)
