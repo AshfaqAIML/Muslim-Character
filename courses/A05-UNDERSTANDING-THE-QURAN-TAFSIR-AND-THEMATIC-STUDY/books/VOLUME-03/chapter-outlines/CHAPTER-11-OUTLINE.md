@@ -9,9 +9,9 @@
 - **Volume:** III
 - **Chapter Number:** 11
 - **Target Learner:** 14–25; adult edition
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** First editorial draft — manuscript, answer key, source register and visuals created
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: First Urdu editorial draft created.** A separate teacher answer key, chapter-specific online Qur'an and Tafsir source register, and two original SVG teaching visuals are committed. Printed-source collation and qualified scholarly review remain pending; this chapter is not publication-ready.
 
 ## Chapter Purpose
 
@@ -89,8 +89,10 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: First Urdu editorial draft committed
+- Separate teacher answer key: First draft committed
+- Chapter source register: Online Qur'an and Tafsir locators recorded; printed collation pending
+- Visual resources: Two original SVGs committed and embedded
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
