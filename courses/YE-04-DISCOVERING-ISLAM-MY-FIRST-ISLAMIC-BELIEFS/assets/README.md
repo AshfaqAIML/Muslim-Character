@@ -19,6 +19,7 @@
 | [YE04-CH09-JANNAH-JAHANNAM-MERCY-JUSTICE.svg](./YE04-CH09-JANNAH-JAHANNAM-MERCY-JUSTICE.svg) | 9 | Summarises Paradise, the warning of Hell, Allah's mercy and justice using words and references only; no unseen scenes. | Original project-created SVG. |
 | [YE04-CH10-QADAR-AND-EFFORT.svg](./YE04-CH10-QADAR-AND-EFFORT.svg) | 10 | Shows the learning sequence of planning, dua, effort, trust in Allah and responding to outcomes with patience or gratitude. | Original project-created SVG. |
 | [YE04-CH11-FIVE-PILLARS-OF-ISLAM.svg](./YE04-CH11-FIVE-PILLARS-OF-ISLAM.svg) | 11 | Presents Shahadah, Salah, Zakah, Ramadan fasting and Hajj as five foundational pillars using non-depictive text and shapes. | Original project-created SVG. |
+| [YE04-CH12-IMAN-REVISION-AND-FIVE-PILLARS.svg](./YE04-CH12-IMAN-REVISION-AND-FIVE-PILLARS.svg) | 12 | Compares the six articles of Iman with the five pillars of Islam as two distinct learning lists. | Original project-created SVG. |
 
 ## Visual quality notes
 
