@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: In progress — Chapter 05 has a first Urdu editorial draft, separate teacher key, source register and two original SVGs. Chapters 06–08 remain outline-only. No chapter has been approved by qualified scholars; printed-source collation and review gates remain open.
 
 ## Book Identity
 
@@ -40,6 +40,12 @@ Identify contextual and thematic connections; locate verses accurately; distingu
 4. [Surah al-Rahman: Mercy, Gratitude and Creation.](chapter-outlines/CHAPTER-08-OUTLINE.md)
 
 Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 and must not be renumbered or retitled without a curriculum-owner decision.
+
+## Draft status and navigation
+
+- [Volume II chapter index](chapters/README.md)
+- Chapter 05: first editorial draft, separate answer key and source register committed; [visual asset register](assets/README.md).
+- Chapters 06–08: outline-only.
 
 ## Source and Reference Requirements
 
