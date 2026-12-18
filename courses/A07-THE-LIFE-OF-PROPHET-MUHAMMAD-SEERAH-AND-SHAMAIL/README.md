@@ -2,7 +2,7 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A07
 
-This is the A07 course architecture and manuscript workspace. Chapters 01–06 now have first editorial drafts, separate answer keys, initial source registers and two original SVG visuals each. These are working drafts, not scholar-approved or publication-ready material.
+This is the A07 course architecture and manuscript workspace. Chapters 01–07 now have first editorial drafts, separate answer keys, initial source registers and two original SVG visuals each. These are working drafts, not scholar-approved or publication-ready material.
 
 ## Documents
 
@@ -11,7 +11,7 @@ This is the A07 course architecture and manuscript workspace. Chapters 01–06 n
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
 
-- [Volume I — Before Revelation to Hijrah](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) · [Chapter index and Chapter 01 package](books/VOLUME-01/chapters/README.md) (Chapters 01–06 first drafts; 3 remaining outlines)
+- [Volume I — Before Revelation to Hijrah](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) · [Chapter index and Chapter 01 package](books/VOLUME-01/chapters/README.md) (Chapters 01–07 first drafts; 2 remaining outlines)
 - [Volume II — Madinah, Leadership and the Prophetic Mission](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (5 chapter outlines)
 - [Volume III — Shama'il, Character and Prophetic Guidance](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (2 chapter outlines)
 
@@ -20,7 +20,7 @@ This is the A07 course architecture and manuscript workspace. Chapters 01–06 n
 - Core textbook: *Muhammad ﷺ: The Messenger, His Life, His Character and His Mission*
 - Planned volumes: 3 · Planned chapters: 16
 - Target age: 10–25 · Prerequisites: Basic Islamic foundations
-- Status: **In progress — Chapters 01–06 first editorial drafts; review gates open**
+- Status: **In progress — Chapters 01–07 first editorial drafts; review gates open**
 
 ## How to proceed
 
@@ -39,3 +39,8 @@ This is the A07 course architecture and manuscript workspace. Chapters 01–06 n
 ## Chapter 06 update — 18 December 2026
 
 Chapter 06 — *Persecution and Patience in Makkah* — first Urdu editorial manuscript, separate teacher answer key, initial chapter source register and two original non-depictive SVG diagrams committed to `main`. The draft distinguishes Qur'anic principles, the Bukhari report concerning Abu Bakr freeing Bilal, early Seerah accounts about Bilal and the family of Yasir, and the reported boycott of Banu Hashim and Banu al-Muttalib. Approximate chronology and variant historical details are qualified. Printed-source collation, specialist Seerah/Hadith review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open. A07 parent-course progress: 6/16 first drafts; D-03 and D-04 remain unresolved.
+
+
+## Chapter 07 update — 18 December 2026
+
+Chapter 07 — *Migration to Abyssinia* — first Urdu editorial manuscript, separate teacher answer key, initial source register and two original non-depictive SVG visuals committed to `main`. The speech attributed to Ja'far ibn Abi Talib is presented as a paraphrase of the early Seerah account, not a verbatim authenticated transcript. Migrant counts, chronology and court dialogue are treated cautiously. Printed-source collation, qualified Seerah/Hadith review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open. A07 parent-course progress: 7/16 first drafts; D-03 and D-04 remain unresolved.
