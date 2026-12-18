@@ -28,10 +28,10 @@ Learners should distinguish musnad from musannaf organisation, identify the prin
 
 - **Ṣaḥīḥ al-Bukhārī:** Muḥammad b. Ismāʿīl al-Bukhārī (d. 256 AH / 870 CE).
 - **Ṣaḥīḥ Muslim:** Muslim b. al-Ḥajjāj (d. 261 AH / 875 CE).
-- **Sunan Abī Dāwūd:** Abū Dāwūd Sulaymān b. al-Ashʿath (d. 275 AH / 888 CE).
+- **Sunan Abī Dāwūd:** Abū Dāwūd Sulaymān b. al-Ashʿath (d. 275 AH / c. 888–889 CE).
 - **Jāmiʿ al-Tirmidhī / Sunan al-Tirmidhī:** Muḥammad b. ʿĪsā al-Tirmidhī (d. 279 AH / 892 CE).
 - **Sunan al-Nasāʾī:** Aḥmad b. Shuʿayb al-Nasāʾī (d. 303 AH / 915 CE).
-- **Sunan Ibn Mājah:** Muḥammad b. Yazīd Ibn Mājah (d. 273 AH / 887 CE).
+- **Sunan Ibn Mājah:** Muḥammad b. Yazīd Ibn Mājah (d. 273 AH / c. 886–887 CE).
 
 The dates are approximate CE equivalents of Hijri death years. They are not dates of book completion or first publication. Do not mark a student wrong for a minor CE conversion discrepancy where the Hijri date is correct and the learner explicitly labels the Gregorian date approximate.
 
