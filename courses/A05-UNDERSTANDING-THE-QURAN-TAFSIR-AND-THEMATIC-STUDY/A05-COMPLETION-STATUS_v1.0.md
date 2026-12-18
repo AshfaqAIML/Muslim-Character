@@ -170,7 +170,7 @@ A05 Chapter 06 provides a Tafsir-centred study of Qur'an 31:12–19. Its complem
 
 ## Next production sequence
 
-1. Continue Volume III with Chapter 10 — **Justice, Mercy and Human Dignity** — using its preserved outline.
+1. Continue Volume III with Chapter 11 — **Knowledge, Reflection and Reason** — using its preserved outline.
 2. Proceed through the remaining Volume III chapters in catalogue order.
 3. Select exact printed Qur'an, Hadith and Tafsir editions and collate every quoted source.
 4. Obtain specialist Tafsir, Aqidah, Hadith, Urdu and educational reviews before any publication claim.
