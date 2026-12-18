@@ -72,10 +72,13 @@ CAUTION_LABEL = "ماخذی احتیاط"
 # Front-matter metadata labels — book-level data, skipped in the reader.
 # YE-04 uses English labels; the YE-03 Urdu set is kept for safety.
 FRONT_LABELS = {
+    # English labels (chapters 1-4 dialect)
     "Book", "Pathway", "Chapter status", "Primary language",
+    # Urdu labels (later chapters' dialect)
     "کتاب", "کتابی شناخت", "کورس", "کتابی سلسلہ", "تعلیمی مرحلہ",
     "عمر", "زبان", "نوعیت", "حیثیت", "باب", "اداریاتی حیثیت",
     "ادارتی حیثیت", "بنیادی موضوع", "موضوع",
+    "انگریزی عنوان", "راستہ",
 }
 
 TOTAL_CHAPTERS = 12
