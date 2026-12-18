@@ -3,12 +3,12 @@
 **Volume:** II — Hadith Methodology, Authentication and Research  
 **Course:** A06 — Understanding Hadith and the Sunnah  
 **Planned chapters in this volume:** 8  
-**Current content stage:** 1 / 8 first-draft manuscripts and separate teacher answer keys
+**Current content stage:** 2 / 8 first-draft manuscripts and separate teacher answer keys
 
 | Chapter | Title | Manuscript | Separate teacher answer key | Source register | Status |
 |---:|---|---|---|---|---|
 | 07 | The Science of Hadith Narrators | [Chapter 07](./CHAPTER-07-THE-SCIENCE-OF-HADITH-NARRATORS.md) | [Answer key](./answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-07-SOURCE-REGISTER_v1.0.md) | First Urdu editorial draft; online locators reviewed; print collation and specialist review pending |
-| 08 | Sahih, Hasan and Da'if | Planned | Planned | Planned | Outline only |
+| 08 | Sahih, Hasan and Da'if | [Chapter 08](./CHAPTER-08-SAHIH-HASAN-AND-DAIF.md) | [Answer key](./answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-08-SOURCE-REGISTER_v1.0.md) | First Urdu editorial draft; online source locators reviewed; print collation and Hadith/fiqh review pending |
 | 09 | Fabricated Narrations and Their Detection | Planned | Planned | Planned | Outline only |
 | 10 | The Six Major Sunni Collections | Planned | Planned | Planned | Outline only |
 | 11 | Understanding Hadith Commentaries | Planned | Planned | Planned | Outline only |
@@ -21,6 +21,12 @@
 - [Chapter 07 source register](../reviews/CHAPTER-07-SOURCE-REGISTER_v1.0.md)
 - [Narrator assessment dimensions](../assets/A06-V02-CH07-NARRATOR-REVIEW-DIMENSIONS.svg)
 - [Rijāl entry anatomy card](../assets/A06-V02-CH07-RIJAL-ENTRY-ANATOMY.svg)
+
+## Chapter 08 supporting records
+
+- [Chapter 08 source register](../reviews/CHAPTER-08-SOURCE-REGISTER_v1.0.md)
+- [Ṣaḥīḥ conditions checklist](../assets/A06-V02-CH08-SAHIH-CONDITIONS-CHECKLIST.svg)
+- [Hadith grades map](../assets/A06-V02-CH08-GRADE-SPECTRUM.svg)
 
 ## Drafting and review rule
 
