@@ -117,7 +117,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | I / 02 | Surah al-Fatihah: The Foundation of Guidance | [Chapter 02](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/books/VOLUME-01/chapters/CHAPTER-02-SURAH-AL-FATIHAH-FOUNDATION-OF-GUIDANCE.md) | [Key](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial draft |
 | I / 03 | Surah al-Ikhlas: The Oneness of Allah | [Chapter 03](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/books/VOLUME-01/chapters/CHAPTER-03-SURAH-AL-IKHLAS-ONENESS-OF-ALLAH.md) | [Key](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) | First editorial draft |
 | I / 04 | Surah al-Asr: Time, Faith and Human Success | [Chapter 04](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/books/VOLUME-01/chapters/CHAPTER-04-SURAH-AL-ASR-TIME-FAITH-AND-HUMAN-SUCCESS.md) | [Key](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md) | First editorial draft |
-| I / 04 | Surah al-Asr: Time, Faith and Human Success | Outline only | Not started | Planned |
+
 | II / 05–08 | Prophets, communities, ethics and society | Outline-only chapters | Not started | Planned |
 | III / 09–13 | Thematic Tafsir and contemporary application | Outline-only chapters | Not started | Planned |
 
