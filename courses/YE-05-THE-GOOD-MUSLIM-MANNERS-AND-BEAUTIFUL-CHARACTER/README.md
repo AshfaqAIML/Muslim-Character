@@ -5,13 +5,13 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** B01 — Akhlaq and B02 — Adab (child-level pathway edition)  
 **Primary language:** Urdu  
-**Current stage:** Initial course workspace and Chapter 1 first drafts created
+**Current stage:** 2 / 12 chapter first drafts created
 
 ## موجودہ حیثیت
 
 YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کتاب کا مقصد بچوں کو اچھے اخلاق، روزمرہ آداب، احترام، سچائی، امانت داری، انصاف، رحم اور ذمہ دارانہ رویے کی بنیادی تعلیم دینا ہے۔
 
-باب اوّل کا پہلا اداریاتی مسودہ، الگ استاد کی جوابی کلید اور اصل غیر تصویری SVG خاکہ شامل ہیں۔ بارہ ابواب کا ابتدائی نصاب بھی درج ہے۔ باقی گیارہ ابواب ابھی تیار ہونا ہیں۔
+باب اوّل اور باب دوم کے اداریاتی مسودے، الگ استاد کی جوابی کلیدیں اور اصل غیر تصویری SVG خاکے شامل ہیں۔ بارہ ابواب کا ابتدائی نصاب بھی درج ہے۔ باقی دس ابواب ابھی تیار ہونا ہیں۔
 
 یہ کتاب ابتدائی مسودہ ہے؛ اسے اہلِ علم یا ماہرینِ تعلیم سے منظور شدہ یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -28,6 +28,9 @@ YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کت�
 - [Chapter 1 — اخلاق اور آداب کیا ہیں؟](./chapters/CHAPTER-01-AKHLAQ-AND-ADAB.md)
 - [Chapter 1 answer key](./chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
 - [Chapter 1 visual — Akhlaq and Adab](./assets/YE05-CH01-AKHLAQ-AND-ADAB.svg)
+- [Chapter 2 — رسول اللہ ﷺ کا بہترین کردار](./chapters/CHAPTER-02-PROPHET-EXCELLENT-CHARACTER.md)
+- [Chapter 2 answer key](./chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Chapter 2 visual — Excellent Character](./assets/YE05-CH02-PROPHET-EXCELLENT-CHARACTER.svg)
 - [Visual assets and credits](./assets/README.md)
 
 ## Editorial rules
@@ -45,4 +48,4 @@ YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کت�
 
 ## Next production sequence
 
-Continue Chapter 2 — رسول اللہ ﷺ کا بہترین کردار — with its complete Urdu lesson, separate answer key and original non-depictive visual. Continue through the chapter index one chapter at a time.
+Continue Chapter 3 — سچائی، وعدہ اور امانت — with its complete Urdu lesson, separate answer key and original non-depictive visual. Continue through the chapter index one chapter at a time.
