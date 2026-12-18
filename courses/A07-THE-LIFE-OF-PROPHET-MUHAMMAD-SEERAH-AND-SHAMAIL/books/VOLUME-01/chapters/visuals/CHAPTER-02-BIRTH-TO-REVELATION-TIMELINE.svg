@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-labelledby="title desc">
+<title id="title">Birth to the approach of the first revelation: educational timeline</title>
+<desc id="desc">A non-depictive timeline showing the traditional sequence of early life events. Ages and exact dates are approximate or disputed where indicated.</desc>
+<rect width="1400" height="520" fill="#f7f4ec"/>
+<text x="700" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#233247">ولادت سے بعثت کی تیاری تک — تعلیمی ٹائم لائن</text>
+<text x="700" y="88" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#536273">Non-depictive historical sequence · approximate ages and dates are not exact chronology</text>
+<line x1="110" y1="250" x2="1290" y2="250" stroke="#8b7653" stroke-width="6" stroke-linecap="round"/>
+<g fill="#e6d7b9" stroke="#8b7653" stroke-width="4">
+<circle cx="150" cy="250" r="17"/><circle cx="335" cy="250" r="17"/><circle cx="520" cy="250" r="17"/><circle cx="705" cy="250" r="17"/><circle cx="890" cy="250" r="17"/><circle cx="1075" cy="250" r="17"/><circle cx="1260" cy="250" r="17"/>
+</g>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#233247">
+<text x="150" y="155" font-size="21" font-weight="700">ولادت</text><text x="150" y="184" font-size="16">عام الفیل کی روایت</text><text x="150" y="211" font-size="14" fill="#536273">پیر: صحیح مسلم 1162</text>
+<text x="335" y="305" font-size="21" font-weight="700">رضاعت</text><text x="335" y="335" font-size="16">حضرت حلیمہؓ</text><text x="335" y="363" font-size="14" fill="#536273">قدیم سیرت کی روایت</text>
+<text x="520" y="155" font-size="21" font-weight="700">ابواء</text><text x="520" y="184" font-size="16">والدہ کی وفات</text><text x="520" y="211" font-size="14" fill="#536273">مشہور عمر: تقریباً 6 سال</text>
+<text x="705" y="305" font-size="21" font-weight="700">دادا کی سرپرستی</text><text x="705" y="335" font-size="16">عبد المطلب</text><text x="705" y="363" font-size="14" fill="#536273">عمر اور ترتیب: سیرت کی روایت</text>
+<text x="890" y="155" font-size="21" font-weight="700">چچا کی سرپرستی</text><text x="890" y="184" font-size="16">ابو طالب</text><text x="890" y="211" font-size="14" fill="#536273">مشہور ترتیب: تقریباً 8 سال</text>
+<text x="1075" y="305" font-size="21" font-weight="700">جوانی</text><text x="1075" y="335" font-size="16">محنت، تجارت، معاہدہ</text><text x="1075" y="363" font-size="14" fill="#536273">مختلف سیرت روایات</text>
+<text x="1260" y="155" font-size="21" font-weight="700">غارِ حرا</text><text x="1260" y="184" font-size="16">خلوت کا مرحلہ</text><text x="1260" y="211" font-size="14" fill="#536273">تفصیل اگلے متعلقہ باب میں</text>
+</g>
+<rect x="260" y="425" width="880" height="48" rx="12" fill="#fff" stroke="#c8b994" stroke-width="2"/>
+<text x="700" y="455" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#536273">یہ خاکہ واقعات کی عمومی ترتیب دکھاتا ہے؛ تاریخوں اور عمروں کی قطعی تعیین نہیں کرتا۔</text>
+</svg>
