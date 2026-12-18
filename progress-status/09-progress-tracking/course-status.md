@@ -212,7 +212,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | 11 | اسلام کے پانچ ستون | [Chapter 11](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-11-FIVE-PILLARS-OF-ISLAM.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md) | First editorial draft |
 | 12 | ایمان کے چھ بنیادی عقائد — دہرائی اور میرا تعلیمی منصوبہ | [Chapter 12](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-12-IMAN-REVISION-LEARNING-PLAN.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md) | First editorial draft |
 
-**YE-04 content count:** 12 / 12 chapter manuscripts drafted; 12 / 12 separate answer keys present; 12 original non-depictive SVG visuals present. Initial drafting is complete. Printed-source collation, qualified scholarly review, Urdu proofreading, child-suitability, safeguarding, assessment and reader-integration gates remain open.
+**YE-04 content count:** 12 / 12 chapter manuscripts drafted; 12 / 12 separate answer keys present; 12 original non-depictive SVG visuals present (eleven embedded in the chapter manuscripts). Reader integration is complete (CAT-04): all twelve chapters are seeded in the digital library as IN_PROGRESS public editorial drafts. Printed-source collation, qualified scholarly review, Urdu proofreading, child-suitability, safeguarding and assessment gates remain open.
 
 ---
 
@@ -241,6 +241,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | 12 | روزمرہ آداب، آن لائن اخلاق اور میرا عملی منصوبہ | Planned | Planned | Not started |
 
 **YE-05 content count:** 5 / 12 chapter manuscripts drafted; 5 / 12 separate answer keys present; 5 original non-depictive SVG visuals present. Seven chapters remain planned. The proposed B01/B02 mapping is a pathway crosswalk, not approval or completion of the full parent courses.
+
 
 ---
 
