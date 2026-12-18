@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Chapter 15 first Urdu editorial draft created; Chapter 16 outline only.** Chapter 15 has a separate teacher answer key, preliminary source register and two original non-depictive SVGs. Nothing has been reviewed or approved by qualified scholars; printed-source collation and review remain pending.
 
 ## Book Identity
 
@@ -71,3 +71,8 @@ This course plans 3 core volumes. The complete volume architecture is documented
 ## Volume Boundary Proposal
 
 The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+
+
+## Chapter 15 production update — 18 December 2026
+
+Chapter 15 — *The Final Sermon and Prophetic Legacy* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVGs committed to `main`. The draft distinguishes the long Hajj report in Sahih Muslim from the balagh wording in Muwatta Imam Malik and other variants. The popular consolidated sermon is not presented as one verbatim authenticated transcript. Printed-source collation, report-by-report takhrij, qualified Hadith and Hanafi fiqh review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open. A07 parent-course drafting progress: 15/16 (93.75%); 30 original SVG visuals.
