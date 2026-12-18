@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Architecture and outline document; first-draft production has begun.** Chapter 01 now has a separate first editorial manuscript, teacher answer key, chapter source register and two original SVG visuals. The volume is not complete, and none of the draft materials has been reviewed or approved by qualified scholars.
 
 ## Book Identity
 
@@ -40,6 +40,8 @@ Differentiate Hadith from Sunnah and Athar; recognise basic Hadith terminology; 
 4. [The Early Preservation of Hadith.](chapter-outlines/CHAPTER-04-OUTLINE.md)
 5. [The Development of Hadith Collections.](chapter-outlines/CHAPTER-05-OUTLINE.md)
 6. [The Sanad and Matn.](chapter-outlines/CHAPTER-06-OUTLINE.md)
+
+**Draft manuscript status:** Chapter 01 first editorial draft committed — see [Volume I Chapter Index](chapters/README.md). Chapters 02–06 remain outline-only.
 
 Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 and must not be renumbered or retitled without a curriculum-owner decision.
 
