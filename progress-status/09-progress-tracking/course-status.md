@@ -4,7 +4,7 @@
 **Course catalogue:** [Books & Manuscript Catalogue](../02-books-and-learning-content/books/README.md)
 **Governing curriculum:** [Master Curriculum Catalogue v1.0](../01-curriculum-architecture/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md)
 **Pathways:** [Age-Based Islamic Learning Pathways v1.0](../01-curriculum-architecture/pathways/AGE_BASED_ISLAMIC_LEARNING_PATHWAYS_v1.0.md)
-**Last audited:** 17 December 2026
+**Last audited:** 18 December 2026
 **Scope:** 36 parent courses, 50 planned core textbook volumes, five age-based pathways, 59 pathway-specific titles, and 15 supplementary resources.
 
 > **Purpose:** This is the live, repository-level progress dashboard. It shows which course workspaces exist, how much instructional content has been drafted, and which quality or publication gates remain open. It must be updated whenever course content is added, revised, reviewed or published.
@@ -19,15 +19,15 @@
 | Planned core textbook volumes | 50 | Planned programme scope |
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
-| Active manuscript workspaces found | 3 | YE-01, A02 and YE-03 |
-| Chapter manuscripts in active edited editions | 36 | 12 YE-01 + 12 A02 + 12 YE-03 |
-| Separate chapter answer keys | 36 | Matching the 36 active-edition chapters |
-| Chapters not yet drafted in these three editions | 0 | All chapters in the three active editions have first drafts |
-| Books ready for publication | 0 | All three active workstreams still have open quality gates |
+| Manuscript workspaces with chapter drafts | 5 | YE-01, A02, YE-03, YE-04 and YE-05; YE-03 is paused |
+| Chapter manuscripts across these editions | 49 | 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 1 YE-05 |
+| Separate chapter answer keys | 49 | Matching the 49 current chapter manuscripts |
+| Chapters not yet drafted in these five editions | 11 | YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has started with 1 / 12 |
+| Books ready for publication | 0 | All five workstreams have open quality or publication gates |
 
 <text> </text>
 
-**Important:** The 36 drafted manuscripts represent first-draft work across three different books. They do not mean 36 chapters have passed scholarly review or that any of the three books is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
+**Important:** The 49 drafted manuscripts represent first-draft work across five different editions. They do not mean the chapters have passed scholarly review or that any book is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
 
 ---
 
@@ -202,17 +202,45 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | 01 | اسلام کیا ہے اور ایمان کیا ہے؟ | [Chapter 1](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-01-WHAT-IS-ISLAM-AND-IMAN.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial draft |
 | 02 | کلمۂ شہادت: مسلمان ہونے کی گواہی | [Chapter 2](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-02-SHAHADAH-WITNESS-OF-ISLAM.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial draft |
 | 03 | اللہ تعالیٰ پر ایمان | [Chapter 3](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-03-BELIEF-IN-ALLAH.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) | First editorial draft |
-| 04 | فرشتوں پر ایمان | Planned | Planned | Not started |
-| 05 | آسمانی کتابوں پر ایمان | Planned | Planned | Not started |
-| 06 | انبیاء اور رسولوں پر ایمان | Planned | Planned | Not started |
-| 07 | حضرت محمد ﷺ اللہ تعالیٰ کے آخری نبی ہیں | Planned | Planned | Not started |
-| 08 | آخرت اور قیامت پر ایمان | Planned | Planned | Not started |
-| 09 | جنت، جہنم اور اللہ تعالیٰ کا انصاف | Planned | Planned | Not started |
-| 10 | تقدیر پر ایمان اور ہماری کوشش | Planned | Planned | Not started |
-| 11 | اسلام کے پانچ ستون | Planned | Planned | Not started |
-| 12 | ایمان کے چھ بنیادی عقائد — دہرائی اور میرا تعلیمی منصوبہ | Planned | Planned | Not started |
+| 04 | فرشتوں پر ایمان | [Chapter 4](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-04-BELIEF-IN-ANGELS.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md) | First editorial draft |
+| 05 | آسمانی کتابوں پر ایمان | [Chapter 5](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-05-REVEALED-BOOKS.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md) | First editorial draft |
+| 06 | انبیاء اور رسولوں پر ایمان | [Chapter 6](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-06-BELIEF-IN-PROPHETS.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md) | First editorial draft |
+| 07 | حضرت محمد ﷺ اللہ تعالیٰ کے آخری نبی ہیں | [Chapter 7](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-07-FINALITY-OF-PROPHETHOOD.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md) | First editorial draft |
+| 08 | آخرت اور قیامت پر ایمان | [Chapter 8](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-08-BELIEF-IN-AKHIRAH.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md) | First editorial draft |
+| 09 | جنت، جہنم اور اللہ تعالیٰ کا انصاف | [Chapter 9](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-09-JANNAH-JAHANNAM-MERCY-JUSTICE.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md) | First editorial draft |
+| 10 | تقدیر پر ایمان اور ہماری کوشش | [Chapter 10](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-10-QADAR-AND-EFFORT.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md) | First editorial draft |
+| 11 | اسلام کے پانچ ستون | [Chapter 11](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-11-FIVE-PILLARS-OF-ISLAM.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md) | First editorial draft |
+| 12 | ایمان کے چھ بنیادی عقائد — دہرائی اور میرا تعلیمی منصوبہ | [Chapter 12](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-12-IMAN-REVISION-LEARNING-PLAN.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md) | First editorial draft |
 
-**YE-04 content count:** 3 / 12 manuscripts drafted; 3 / 12 separate answer keys present; 9 chapters remain planned. Three original, non-depictive SVG visuals are present. Ten online source locators are recorded across Chapters 1–3; no selected printed editions or reader integration are recorded yet.
+**YE-04 content count:** 12 / 12 chapter manuscripts drafted; 12 / 12 separate answer keys present; 12 original non-depictive SVG visuals present. Initial drafting is complete. Printed-source collation, qualified scholarly review, Urdu proofreading, child-suitability, safeguarding, assessment and reader-integration gates remain open.
+
+---
+
+### YE-05 — The Good Muslim: Manners and Beautiful Character
+
+**Proposed parent-course mapping:** B01 — Akhlaq and B02 — Adab (child-level pathway edition) · **Pathway:** Young Explorers · **Age:** 7–10 · **Placement:** Year One, Term Four · **Primary language:** Urdu.
+
+- [Open YE-05 course README](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/README.md)
+- [Open YE-05 chapter index](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/README.md)
+- [Open YE-05 completion status](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/YE-05-COMPLETION-STATUS_v1.0.md)
+- [Open YE-05 scope and source plan](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/reviews/YE-05-SCOPE-AND-SOURCE-PLAN_v1.0.md)
+
+| Chapter | Urdu title | Manuscript | Separate answer key | Content status |
+|---:|---|---|---|---|
+| 01 | اخلاق اور آداب کیا ہیں؟ | [Chapter 1](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/CHAPTER-01-AKHLAQ-AND-ADAB.md) | [Key](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial draft |
+| 02 | رسول اللہ ﷺ کا بہترین کردار | Planned | Planned | Not started |
+| 03 | سچائی، وعدہ اور امانت | Planned | Planned | Not started |
+| 04 | والدین، بزرگوں اور گھر والوں کا احترام | Planned | Planned | Not started |
+| 05 | استاد، علم اور اسکول کے آداب | Planned | Planned | Not started |
+| 06 | گفتگو، سلام اور زبان کی حفاظت | Planned | Planned | Not started |
+| 07 | دوست، پڑوسی، مہمان اور ملاقات کے آداب | Planned | Planned | Not started |
+| 08 | رحم، مہربانی اور مخلوق کا خیال | Planned | Planned | Not started |
+| 09 | انصاف، برابری اور دوسروں کے حقوق | Planned | Planned | Not started |
+| 10 | صبر، شکر اور عاجزی | Planned | Planned | Not started |
+| 11 | غصہ، معافی اور غلطی کی اصلاح | Planned | Planned | Not started |
+| 12 | روزمرہ آداب، آن لائن اخلاق اور میرا عملی منصوبہ | Planned | Planned | Not started |
+
+**YE-05 content count:** 1 / 12 chapter manuscripts drafted; 1 / 12 separate answer keys present; 1 original non-depictive SVG visual present. Eleven chapters remain planned. The proposed B01/B02 mapping is a pathway crosswalk, not approval or completion of the full parent courses.
 
 ---
 
