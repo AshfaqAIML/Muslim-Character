@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="t d">
+<title id="t">وضو کے مراحل — تعلیمی پوسٹر</title><desc id="d">وضو کے عام تعلیمی مراحل کی غیر تصویری ترتیب، چار فرض اعمال کو الگ نمایاں کیا گیا ہے۔</desc>
+<rect width="1200" height="850" fill="#f7fafc"/>
+<text x="600" y="62" text-anchor="middle" font-family="sans-serif" font-size="40" fill="#17324d">وضو کے مراحل</text>
+<text x="600" y="102" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#526579">فقہِ حنفی کا ابتدائی تعلیمی خاکہ — استاد سے عملی طریقہ سیکھیں</text>
+<g font-family="sans-serif" text-anchor="middle">
+<rect x="80" y="145" width="490" height="125" rx="18" fill="#e5f1fb" stroke="#4c82ae" stroke-width="3"/>
+<text x="325" y="190" font-size="27" fill="#17324d">ابتدائی مسنون اعمال</text><text x="325" y="230" font-size="20" fill="#345b7c">نیت، تسمیہ، ہاتھ، مسواک، کلی، ناک</text>
+<rect x="630" y="145" width="490" height="125" rx="18" fill="#e6f4e9" stroke="#42845a" stroke-width="3"/>
+<text x="875" y="190" font-size="27" fill="#214c31">فرض 1 — چہرہ</text><text x="875" y="230" font-size="20" fill="#356345">پورا چہرہ ایک مرتبہ دھونا</text>
+<rect x="80" y="315" width="490" height="125" rx="18" fill="#e6f4e9" stroke="#42845a" stroke-width="3"/>
+<text x="325" y="360" font-size="27" fill="#214c31">فرض 2 — ہاتھ</text><text x="325" y="400" font-size="20" fill="#356345">دونوں ہاتھ کہنیوں سمیت دھونا</text>
+<rect x="630" y="315" width="490" height="125" rx="18" fill="#e6f4e9" stroke="#42845a" stroke-width="3"/>
+<text x="875" y="360" font-size="27" fill="#214c31">فرض 3 — سر کا مسح</text><text x="875" y="400" font-size="20" fill="#356345">کم از کم چوتھائی سر کا مسح</text>
+<rect x="80" y="485" width="490" height="125" rx="18" fill="#e6f4e9" stroke="#42845a" stroke-width="3"/>
+<text x="325" y="530" font-size="27" fill="#214c31">فرض 4 — پاؤں</text><text x="325" y="570" font-size="20" fill="#356345">دونوں پاؤں ٹخنوں سمیت دھونا</text>
+<rect x="630" y="485" width="490" height="125" rx="18" fill="#fff1dc" stroke="#b68132" stroke-width="3"/>
+<text x="875" y="530" font-size="27" fill="#684818">اختتامی آداب</text><text x="875" y="570" font-size="20" fill="#806239">اعتدال، دعا کا مستند متن، پانی کی بچت</text>
+<rect x="150" y="665" width="900" height="115" rx="18" fill="#17324d"/>
+<text x="600" y="710" font-size="26" fill="#ffffff">یاد رکھیں</text><text x="600" y="748" font-size="21" fill="#e4eef6">فرض اعمال اور سنت طریقے کی درجہ بندی الگ الگ سیکھیں</text>
+</g>
+</svg>
