@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">Responsible workflow for reading a Hadith commentary</title>
+  <desc id="desc">A seven-step study process: identify the source, read the Arabic matn, map the chain, compare translation, consult a named commentary, attribute and compare claims, then write a limited learner summary and refer specialist questions to a qualified scholar.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f5ef}.ink{fill:#18212f}.muted{fill:#526072}.card{fill:#fff;stroke:#c9d2dd;stroke-width:2}.blue{fill:#eaf1fb;stroke:#7896bf;stroke-width:2}.green{fill:#edf5ef;stroke:#7ea18b;stroke-width:2}.amber{fill:#fbf0e5;stroke:#b58e68;stroke-width:2}.h{font:700 24px Arial,sans-serif;fill:#18212f}.t{font:400 18px Arial,sans-serif;fill:#273446}.s{font:400 16px Arial,sans-serif;fill:#526072}.title{font:700 34px Arial,sans-serif;fill:#18212f}.sub{font:400 19px Arial,sans-serif;fill:#526072}.num{font:700 22px Arial,sans-serif;fill:#fff}.circle{fill:#18212f}.line{stroke:#718095;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="900"/>
+  <text class="title" x="70" y="78">A careful reading workflow</text>
+  <text class="sub" x="70" y="116">Move from the source outward; keep every explanation attached to its author.</text>
+
+  <rect class="blue" x="70" y="165" width="560" height="145" rx="20"/>
+  <circle class="circle" cx="112" cy="207" r="25"/><text class="num" x="112" y="215" text-anchor="middle">1</text>
+  <text class="h" x="155" y="210">Identify the source</text>
+  <text class="t" x="155" y="251">Collection · book · chapter · number · edition</text>
+  <text class="s" x="155" y="282">Do not treat a website number as print pagination.</text>
+
+  <rect class="blue" x="770" y="165" width="560" height="145" rx="20"/>
+  <circle class="circle" cx="812" cy="207" r="25"/><text class="num" x="812" y="215" text-anchor="middle">2</text>
+  <text class="h" x="855" y="210">Read the Arabic matn</text>
+  <text class="t" x="855" y="251">Mark the wording before reading interpretation.</text>
+  <text class="s" x="855" y="282">If routes differ, record each wording separately.</text>
+
+  <path class="line" d="M350 310 V360 H700 V385"/>
+  <path class="line" d="M1050 310 V360 H700"/>
+  <rect class="card" x="420" y="385" width="560" height="120" rx="18"/>
+  <circle class="circle" cx="465" cy="430" r="25"/><text class="num" x="465" y="438" text-anchor="middle">3</text>
+  <text class="h" x="510" y="430">Map the isnad</text>
+  <text class="t" x="510" y="470">Record named transmitters and chain notes accurately.</text>
+
+  <path class="line" d="M700 505 V540"/>
+  <rect class="green" x="70" y="540" width="560" height="145" rx="20"/>
+  <circle class="circle" cx="112" cy="582" r="25"/><text class="num" x="112" y="590" text-anchor="middle">4</text>
+  <text class="h" x="155" y="585">Compare the translation</text>
+  <text class="t" x="155" y="625">Name the translator; compare against Arabic.</text>
+  <text class="s" x="155" y="656">A translation is meaning, not a new matn.</text>
+
+  <rect class="green" x="770" y="540" width="560" height="145" rx="20"/>
+  <circle class="circle" cx="812" cy="582" r="25"/><text class="num" x="812" y="590" text-anchor="middle">5</text>
+  <text class="h" x="855" y="585">Consult a named commentary</text>
+  <text class="t" x="855" y="625">Identify which question the commentator answers.</text>
+  <text class="s" x="855" y="656">Separate commentary from heading and footnote.</text>
+
+  <path class="line" d="M350 685 V725 H700"/>
+  <path class="line" d="M1050 685 V725 H700"/>
+  <rect class="amber" x="70" y="725" width="560" height="130" rx="18"/>
+  <circle class="circle" cx="112" cy="765" r="25"/><text class="num" x="112" y="773" text-anchor="middle">6</text>
+  <text class="h" x="155" y="768">Attribute and compare</text>
+  <text class="t" x="155" y="808">Name the author; preserve disagreement and context.</text>
+
+  <rect class="amber" x="770" y="725" width="560" height="130" rx="18"/>
+  <circle class="circle" cx="812" cy="765" r="25"/><text class="num" x="812" y="773" text-anchor="middle">7</text>
+  <text class="h" x="855" y="768">Write a limited summary</text>
+  <text class="t" x="855" y="808">Mark what remains uncertain; ask a qualified scholar.</text>
+</svg>

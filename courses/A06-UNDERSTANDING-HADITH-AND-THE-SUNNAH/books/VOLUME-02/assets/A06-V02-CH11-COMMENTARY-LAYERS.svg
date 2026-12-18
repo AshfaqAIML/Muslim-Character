@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">Hadith commentary: the layers of a study page</title>
+  <desc id="desc">An educational diagram separating the Hadith source text and chain from translation, compiler heading, commentary, marginal note, editorial note and learner's own notes. It shows attribution and source as the central safeguard.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f5ef}.ink{fill:#18212f}.muted{fill:#4b596b}.card{fill:#fff;stroke:#c9d2dd;stroke-width:2}.source{fill:#eaf1fb;stroke:#7896bf;stroke-width:2}.comment{fill:#edf5ef;stroke:#7ea18b;stroke-width:2}.editor{fill:#fbf0e5;stroke:#b58e68;stroke-width:2}.note{fill:#f1eef8;stroke:#9283ba;stroke-width:2}.head{font:700 34px Arial,sans-serif;fill:#18212f}.sub{font:400 19px Arial,sans-serif;fill:#526072}.h{font:700 23px Arial,sans-serif;fill:#18212f}.t{font:400 18px Arial,sans-serif;fill:#273446}.small{font:400 16px Arial,sans-serif;fill:#526072}.line{stroke:#607184;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.pill{fill:#18212f}.pilltxt{font:700 16px Arial,sans-serif;fill:#fff}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="900"/>
+  <text class="head" x="70" y="78">A Hadith study page has distinct scholarly layers</text>
+  <text class="sub" x="70" y="116">Do not merge the Prophet's ﷺ report, the compiler's arrangement and later explanations.</text>
+
+  <rect class="source" x="70" y="165" width="590" height="170" rx="20"/>
+  <text class="h" x="102" y="207">1 · اصل روایت / Primary report</text>
+  <text class="t" x="102" y="245">• متن (Matn): the reported wording</text>
+  <text class="t" x="102" y="278">• سند (Isnād): the chain of transmitters</text>
+  <text class="small" x="102" y="311">Record collection, book, chapter and edition-specific locator.</text>
+
+  <rect class="source" x="740" y="165" width="590" height="170" rx="20"/>
+  <text class="h" x="772" y="207">2 · مرتب کی ترتیب / Compiler's layer</text>
+  <text class="t" x="772" y="245">• Book and chapter heading (tarjamah)</text>
+  <text class="t" x="772" y="278">• Placement, repetition and arrangement</text>
+  <text class="small" x="772" y="311">A heading is not automatically part of the Hadith text.</text>
+
+  <path class="line" d="M365 335 V390 H700 V430"/>
+  <path class="line" d="M1035 335 V390 H700"/>
+  <rect class="comment" x="70" y="430" width="390" height="190" rx="20"/>
+  <text class="h" x="100" y="472">3 · ترجمہ / Translation</text>
+  <text class="t" x="100" y="513">Meaning in another language</text>
+  <text class="t" x="100" y="547">Translator's choices and phrasing</text>
+  <text class="small" x="100" y="585">Name the translator; keep Arabic accessible.</text>
+
+  <rect class="comment" x="505" y="430" width="390" height="190" rx="20"/>
+  <text class="h" x="535" y="472">4 · شرح / Commentary</text>
+  <text class="t" x="535" y="513">Language, grammar, routes, narrators</text>
+  <text class="t" x="535" y="547">Context and scholarly discussion</text>
+  <text class="small" x="535" y="585">Attribute each opinion to its commentator.</text>
+
+  <rect class="comment" x="940" y="430" width="390" height="190" rx="20"/>
+  <text class="h" x="970" y="472">5 · حاشیہ / Marginal note</text>
+  <text class="t" x="970" y="513">Supplement, clarification or reference</text>
+  <text class="t" x="970" y="547">May be by a later scholar</text>
+  <text class="small" x="970" y="585">Check who wrote the note.</text>
+
+  <path class="line" d="M265 620 V674 H700"/>
+  <path class="line" d="M700 620 V674"/>
+  <path class="line" d="M1135 620 V674 H700"/>
+  <rect class="editor" x="70" y="700" width="590" height="120" rx="18"/>
+  <text class="h" x="100" y="744">6 · محقق / Editor's note</text>
+  <text class="t" x="100" y="782">Manuscripts, editions, punctuation and source details</text>
+  <rect class="note" x="740" y="700" width="590" height="120" rx="18"/>
+  <text class="h" x="770" y="744">7 · طالب علم / Learner's own note</text>
+  <text class="t" x="770" y="782">A personal summary or question — not a primary source</text>
+
+  <rect class="pill" x="430" y="845" width="540" height="38" rx="19"/>
+  <text class="pilltxt" x="700" y="870" text-anchor="middle">CORE RULE: always preserve source and authorship</text>
+</svg>
