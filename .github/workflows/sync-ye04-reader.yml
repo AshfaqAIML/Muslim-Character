@@ -8,6 +8,8 @@ on:
       - "courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-*.md"
       - "courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/assets/**"
       - "website/scripts/extract-ye04-book-seed.py"
+      - "website/scripts/extract-planned-books-seed.py"
+      - "website/prisma/seed-data/planned-books.ts"
       - "website/src/components/domain/chapter-blocks.tsx"
       - "website/src/lib/validation/blocks.ts"
       - "website/prisma/seed.ts"
@@ -53,9 +55,11 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Regenerate YE-04 reader seed from the manuscripts
+      - name: Regenerate YE-04 reader seed and the planned-books catalogue
         working-directory: website
-        run: python3 scripts/extract-ye04-book-seed.py
+        run: |
+          python3 scripts/extract-ye04-book-seed.py
+          python3 scripts/extract-planned-books-seed.py
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -109,14 +113,14 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git add website/prisma/seed-data/ye04-book.ts
+          git add website/prisma/seed-data/ye04-book.ts website/prisma/seed-data/planned-books.ts
           if git diff --cached --quiet; then
-            echo "Generated YE-04 seed is already current."
+            echo "Generated seeds are already current."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: sync YE-04 chapters and image blocks to reader seed"
+          git commit -m "chore: sync YE-04 chapters and regenerate the planned-books catalogue"
 
           # Documentation/progress commits can land while the database-backed
           # verification is running. Rebase the generated-seed commit onto the
