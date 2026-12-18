@@ -42,6 +42,12 @@ Online locator: article abstract and reference list.
 Used for: a recent focused comparison of al-Muwaṭṭaʾ, the recension of Yaḥyā al-Laythī, Muṣannaf ʿAbd al-Razzāq and Muṣannaf Ibn Abī Shaybah; reminder that early uses of the term hadith and the relationship between report, Sunnah and ʿamal require nuance.  
 Review note: Consult the complete article and check its argument against classical sources; do not turn a single modern study into an uncontested consensus.
 
+**S4 — Presidency of Religious Affairs, Republic of Türkiye, Scientific Committee, Islam Through Hadiths 1: An Interpretation of the Hadiths Through Hadiths, vol. 1 (Istanbul, first edition 2020), ISBN 978-625-7137-94-2.**  
+PDF URL: https://yayin.diyanet.gov.tr/File/Download?id=3925&path=3925_1.pdf  
+Online locator: printed pages 84–91, especially pp. 84–90 for biographies and discussions of al-Bukhārī, Muslim, al-Tirmidhī, Abū Dāwūd, al-Nasāʾī and Ibn Mājah; publication data appears in the front matter.  
+Used for: compiler biographies and travels as presented by this institutional reference; the chapter features of Ṣaḥīḥ al-Bukhārī, Ṣaḥīḥ Muslim and the four Sunan; the later and historically variable inclusion of Ibn Mājah in the Six Books.  
+Review note: A secondary institutional publication, not a primary source. Its specific reports and historical claims must be checked against the cited classical biographies and collection introductions before final publication. Do not reproduce its hadith-count statistics as fixed totals because counts vary by edition and counting method.
+
 ## Core fact-check notes
 
 - The common distinction is arrangement: musnad around Companion transmitters; musannaf around subject matter or legal chapters.
