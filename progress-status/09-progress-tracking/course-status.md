@@ -19,15 +19,15 @@
 | Planned core textbook volumes | 50 | Planned programme scope |
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
-| Manuscript workspaces with chapter drafts | 5 | YE-01, A02, YE-03, YE-04 and YE-05; YE-03 is paused |
-| Chapter manuscripts across these editions | 53 | 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
-| Separate chapter answer keys | 53 | Matching the 53 current chapter manuscripts |
-| Chapters not yet drafted in these five editions | 7 | YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
+| Manuscript workspaces with chapter drafts | 6 | A03, YE-01, A02, YE-03, YE-04 and YE-05; YE-03 is paused |
+| Chapter manuscripts across these editions | 54 | 1 A03 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
+| Separate chapter answer keys | 54 | Matching the 54 current chapter manuscripts |
+| Chapters not yet drafted in these six editions | 18 | A03 has 1 / 12; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
 | Books ready for publication | 0 | All five workstreams have open quality or publication gates |
 
 <text> </text>
 
-**Important:** The 51 drafted manuscripts represent first-draft work across five different editions. They do not mean the chapters have passed scholarly review or that any book is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
+**Important:** The 54 drafted manuscripts represent first-draft work across six different editions. They do not mean the chapters have passed scholarly review or that any book is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
 
 ---
 
@@ -41,7 +41,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 |---|---:|---|---:|---|
 | [A01 — Knowing Allah](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/README.md) | 1 | YE-01 child edition | 12 / 12 | First drafts; review required |
 | [A02 — Foundations of Iman](../../courses/A02-FOUNDATIONS-OF-IMAN/README.md) | 1 | Dedicated A02 workspace | 12 / 12 | First drafts; review required |
-| A03 — Understanding Islam | 1 | No manuscript workspace found | 0 / planned | Planned |
+| [A03 — Understanding Islam](../../courses/A03-UNDERSTANDING-ISLAM/README.md) | 1 | Dedicated A03 workspace; Chapter 1 manuscript, key and original visual | 1 / 12 | First draft; review required |
 | A04 — Qur'anic Sciences | 1 | No manuscript workspace found | 0 / planned | Planned |
 | A05 — Tafsir and Thematic Study | 3 | No manuscript workspace found | 0 / planned | Planned |
 | A06 — Hadith and Sunnah | 2 | No manuscript workspace found | 0 / planned | Planned |
@@ -310,15 +310,15 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 ## 7. Current production focus and next actions
 
-**Active workstream focus:** YE-05 — *The Good Muslim: Manners and Beautiful Character*, Young Explorers · Ages 7–10 · Year One, Term Four. Chapters 1–5 are now drafted with separate teacher answer keys and original non-depictive SVG teaching visuals. YE-05 stands at **5/12 chapters, 5/12 answer keys and 5 original visuals**. Its proposed parent-course alignment is B01 — Akhlaq and B02 — Adab (child-level pathway edition) and still requires formal curriculum-owner confirmation. YE-04 has all twelve first-draft chapters, answer keys and visuals and has moved to source collation and editorial/scholarly review gates. YE-03 is explicitly **PAUSED** at the saved [handover and pause point](../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/reviews/YE-03-HANDOVER-AND-PAUSE-POINT-2026-12-17.md); its outstanding review and deployment tasks are not the current workstream.
+**Active workstream focus:** A03 — *Understanding Islam: Shariah, Fiqh, Iman and Ihsan*, School A · Foundation II–Intermediate · Ages 11–19. A03 follows the Master Curriculum Catalogue's one-volume, twelve-chapter sequence and has A01 and A02 as prerequisites or equivalent knowledge. The workspace, course specification, chapter index, Chapter 1 Urdu first draft, separate teacher answer key and original SVG are committed. A03 stands at **1/12 chapters, 1/12 answer keys and 1 original visual**. Its proposed Sunni/Hanafi and South Asian Ahl-e-Sunnat/Barelvi scholarly framing remains subject to advisory-board ratification. YE-05 remains at 5/12 first-draft chapters, keys and visuals; its next chapter is Chapter 6. YE-04 has all twelve first-draft chapters, keys and visuals and has moved to review gates. YE-03 remains **PAUSED** at the saved [handover and pause point](../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/reviews/YE-03-HANDOVER-AND-PAUSE-POINT-2026-12-17.md).
 
-1. Continue YE-05 with Chapter 6 — گفتگو، سلام اور زبان کی حفاظت — and its separate teacher-facing answer key.
-2. Follow the proposed twelve-chapter sequence in [YE-05's specification](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md); keep the child-level edition distinct from the full B01/B02 parent courses.
-3. Add chapter-specific source notes and online locators as each chapter is written; build the claim-level register, then collate against selected printed Mushaf, Kanz-ul-Iman and Hadith editions.
-4. Continue creating original, non-depictive educational visuals and update the YE-05 asset register; reader integration is not yet part of this course's completed work.
-5. Complete Urdu line-edit, age-suitability, safeguarding, learning-outcome alignment and assessment review; obtain qualified scholarly review before approval.
-6. Keep YE-03's saved handover intact; resume it only when explicitly requested.
-7. Do not mark any book “published” until source, scholarly, educational, safeguarding, assessment and production gates are satisfied.
+1. Continue A03 with Chapter 2 — اسلام کا مفہوم اور بنیادی ڈھانچہ — and its separate teacher-facing answer key.
+2. Follow the exact twelve-chapter sequence in [A03's specification](../../courses/A03-UNDERSTANDING-ISLAM/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md); preserve the boundaries with A01, A02, A05, A06 and A08.
+3. Add chapter-specific Qur'an, Hadith and classical-source locators as each lesson is drafted; collate all quotations against selected printed editions.
+4. Keep Urdu explanations distinct from published Kanz-ul-Iman and Hadith translations; record exact edition metadata before printed-source approval.
+5. Obtain qualified Sunni/Hanafi scholarly review, including review of the project's proposed South Asian Ahl-e-Sunnat/Barelvi orientation, before approval.
+6. Complete age-adaptation, Urdu proofread, assessment alignment and final production review.
+7. Preserve YE-03's saved handover; resume it only when explicitly requested.
 
 ---
 
