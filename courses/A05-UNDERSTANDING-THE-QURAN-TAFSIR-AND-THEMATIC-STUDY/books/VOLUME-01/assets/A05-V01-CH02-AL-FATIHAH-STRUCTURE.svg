@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img" aria-labelledby="title desc">
+  <title id="title">سورۃ الفاتحہ کا مجموعی نظم</title>
+  <desc id="desc">ایک تعلیمی خاکہ جو سورۃ الفاتحہ کے مضامین کو حمد و ثنا، عہد بندگی، اور دعا برائے ہدایت کے تین حصوں میں دکھاتا ہے۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f3e8"/><stop offset="1" stop-color="#e9f0ed"/></linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#536f68"/></marker>
+    <style>
+      .h{font-family:serif;font-size:42px;font-weight:700;fill:#173d36}
+      .sub{font-family:serif;font-size:23px;fill:#526660}
+      .cardTitle{font-family:serif;font-size:30px;font-weight:700;fill:#173d36}
+      .body{font-family:serif;font-size:24px;fill:#263a36}
+      .small{font-family:serif;font-size:19px;fill:#53645f}
+      .num{font-family:serif;font-size:22px;font-weight:700;fill:#fff}
+    </style>
+  </defs>
+  <rect width="1400" height="820" rx="34" fill="url(#bg)"/>
+  <text x="700" y="82" text-anchor="middle" class="h" direction="rtl" unicode-bidi="plaintext">سورۃ الفاتحہ کا مجموعی نظم</text>
+  <text x="700" y="126" text-anchor="middle" class="sub" direction="rtl" unicode-bidi="plaintext">حمد سے عہدِ بندگی، اور عہد سے دعا برائے ہدایت تک</text>
+  <rect x="85" y="205" width="355" height="360" rx="26" fill="#fff" stroke="#b3c8bd" stroke-width="3"/>
+  <circle cx="262" cy="255" r="28" fill="#536f68"/><text x="262" y="263" text-anchor="middle" class="num">1</text>
+  <text x="262" y="326" text-anchor="middle" class="cardTitle" direction="rtl" unicode-bidi="plaintext">حمد و معرفت</text>
+  <text x="262" y="372" text-anchor="middle" class="body" direction="rtl" unicode-bidi="plaintext">آیات 1–4</text>
+  <text x="262" y="429" text-anchor="middle" class="body" direction="rtl" unicode-bidi="plaintext">اللہ تعالیٰ کی معرفت</text>
+  <text x="262" y="469" text-anchor="middle" class="body" direction="rtl" unicode-bidi="plaintext">حمد، ربوبیت اور رحمت</text>
+  <text x="262" y="509" text-anchor="middle" class="body" direction="rtl" unicode-bidi="plaintext">روزِ جزا اور جواب دہی</text>
+  <line x1="450" y1="385" x2="515" y2="385" stroke="#536f68" stroke-width="5" marker-end="url(#arrow)"/>
+  <rect x="525" y="205" width="350" height="360" rx="26" fill="#fff" stroke="#c7b89a" stroke-width="3"/>
+  <circle cx="700" cy="255" r="28" fill="#9c7b4e"/><text x="700" y="263" text-anchor="middle" class="num">2</text>
+  <text x="700" y="326" text-anchor="middle" class="cardTitle" direction="rtl" unicode-bidi="plaintext">عہدِ بندگی</text>
+  <text x="700" y="372" text-anchor="middle" class="body" direction="rtl" unicode-bidi="plaintext">آیت 5</text>
+  <text x="700" y="429" text-anchor="middle" class="body" direction="rtl" unicode-bidi="plaintext">صرف اللہ تعالیٰ کی عبادت</text>
+  <text x="700" y="469" text-anchor="middle" class="body" direction="rtl" unicode-bidi="plaintext">اسی سے حقیقی مدد طلب کرنا</text>
+  <text x="700" y="509" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">جائز اسباب اختیار کرنے کے ساتھ توکل</text>
+  <line x1="880" y1="385" x2="940" y2="385" stroke="#536f68" stroke-width="5" marker-end="url(#arrow)"/>
+  <rect x="950" y="205" width="365" height="360" rx="26" fill="#fff" stroke="#9db6cb" stroke-width="3"/>
+  <circle cx="1132" cy="255" r="28" fill="#52748d"/><text x="1132" y="263" text-anchor="middle" class="num">3</text>
+  <text x="1132" y="326" text-anchor="middle" class="cardTitle" direction="rtl" unicode-bidi="plaintext">دعا برائے ہدایت</text>
+  <text x="1132" y="372" text-anchor="middle" class="body" direction="rtl" unicode-bidi="plaintext">آیات 6–7</text>
+  <text x="1132" y="429" text-anchor="middle" class="body" direction="rtl" unicode-bidi="plaintext">سیدھے راستے کی طلب</text>
+  <text x="1132" y="469" text-anchor="middle" class="body" direction="rtl" unicode-bidi="plaintext">انعام یافتہ لوگوں کی پیروی</text>
+  <text x="1132" y="509" text-anchor="middle" class="body" direction="rtl" unicode-bidi="plaintext">گمراہی سے حفاظت کی دعا</text>
+  <rect x="180" y="635" width="1040" height="100" rx="22" fill="#173d36"/>
+  <text x="700" y="680" text-anchor="middle" font-family="serif" font-size="28" font-weight="700" fill="#fff" direction="rtl" unicode-bidi="plaintext">مرکزی پیغام</text>
+  <text x="700" y="717" text-anchor="middle" font-family="serif" font-size="24" fill="#fff" direction="rtl" unicode-bidi="plaintext">معرفتِ الٰہی → بندگی و توکل → مسلسل ہدایت کی دعا</text>
+  <text x="700" y="785" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">تعلیمی خاکہ — مکمل قرآنی متن یا ترجمہ نہیں</text>
+</svg>
