@@ -1,6 +1,6 @@
 # A05 Volume III — Visual Asset Register
 
-**Status:** Eight original teaching diagrams are registered for Chapters 09–12 (two per chapter). Editorial, scholarly and accessibility review remain pending.
+**Status:** Ten original teaching diagrams are registered for Chapters 09–13 (two per chapter). Editorial, scholarly and accessibility review remain pending.
 
 | Asset | Chapter | Type | Purpose | Credit / rights |
 |---|---:|---|---|---|
@@ -13,6 +13,10 @@
 
 | [Hereafter terms glossary](./A05-V03-CH12-HEREAFTER-TERMS-GLOSSARY.svg) | 12 | Original SVG | Urdu visual glossary of eight terms: Akhirah, Qiyamah, Ba'th, Hashr, Hisab, Mizan, record of deeds and Barzakh. This is terminology only, not a depiction of unseen realities. | Original project-created SVG; no depictions of Allah, Prophets, angels or unseen beings. |
 | [Fear and hope balance diagram](./A05-V03-CH12-FEAR-HOPE-BALANCE.svg) | 12 | Original SVG | Shows fear as a restraint from sin and injustice, hope as a motivation for repentance and good deeds, and both leading to responsibility and reform. Not a depiction of the actual Mizan. | Original project-created SVG; conceptual classroom aid only. |
+
+
+| [Qur'an-centred programme planner](./A05-V03-CH13-QURAN-CENTRED-PROGRAMME-PLANNER.svg) | 13 | Original SVG | Editable planning sheet for daily recitation / review, weekly thematic study, monthly tadabbur and six stages of a personal 90-day programme. Explicitly labels durations as adjustable personal-planning examples, not prescribed religious counts. | Original project-created SVG; no depictions of people, Prophets or unseen beings. |
+| [A05 course synthesis poster](./A05-V03-CH13-COURSE-SYNTHESIS-POSTER.svg) | 13 | Original SVG | Summarises six connected learning practices: recitation, understanding / Tafsir, tadabbur, memorisation / review, action and responsible teaching; includes the four themes of Surah al-'Asr. Conceptual teaching aid, not a substitute for Tafsir. | Original project-created SVG; no depictions of people, Prophets or unseen beings. |
 
 ## Visual policy
 
