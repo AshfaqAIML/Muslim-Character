@@ -58,12 +58,12 @@
 | First citation corrections from audit | COMMITTED | Chapters 6 and 11, their source plan and relevant teacher keys updated |
 | Teacher-key review checklists | PRESENT IN ALL 12 KEYS | Chapters 1–3 checklists added during the initial audit |
 
-| Printed-source selection | NOT STARTED | Exact Mushaf, Kanz-ul-Iman and Hadith editions not selected |
+| Printed-source selection | BLOCKED — exact editions not yet selected | [Source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md); actual publisher, printing and edition details plus inspectable source pages are still required |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
 | Urdu line-edit and child-suitability review | NOT STARTED | Required after manuscript drafts |
 | Assessment and safeguarding review | NOT STARTED | Required before final release |
 | Digital reader integration | COMPLETE — CAT-04; all 12 chapters seeded as clearly labelled DRAFTs | `../../website/prisma/seed-data/ye04-book.ts`; `../../website/scripts/extract-ye04-book-seed.py`; reader routes `/library/ye-04` and `/read/ye-04/<chapter-slug>`. Eleven manuscript chapters embed SVG image blocks; Chapter 12's SVG remains registered as a course asset but is not embedded in its manuscript. |
-| Dedicated YE-04 reader-sync CI workflow | RESTORED — RUN #50227712577 IN PROGRESS | [Workflow file](../../.github/workflows/sync-ye04-reader.yml) · [GitHub Actions run #50227712577](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/50227712577). Seed regeneration passed; dependency setup and remaining checks are still running. Do not mark CI verification complete until the run succeeds. |
+| Dedicated YE-04 reader-sync CI workflow | RESTORED — RE-RUN #50227899695 IN PROGRESS | [Workflow file](../../.github/workflows/sync-ye04-reader.yml) · [Latest GitHub Actions run #50227899695](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/50227899695). The first run stopped at a repository-wide lint error in `check-catalogue-totals.ts`; the unnecessary explicit `any` was removed in commit `1db52ce`, and the corrected workflow was triggered again. Seed regeneration passed in both runs; full CI verification remains pending. |
 
 ## Content count
 
@@ -71,7 +71,7 @@
 
 ## Next production sequence
 
-1. Select and record exact Mushaf, Kanz-ul-Iman and Hadith editions, including publisher, print and edition details.
+1. Use the [source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md) to record the exact Mushaf, Kanz-ul-Iman and Hadith editions, including publisher, printer, printing, edition, volumes and inspectable pages.
 2. Build the claim-to-source register and collate every Qur'anic and Hadith quotation against those printed editions.
 3. Obtain qualified scholarly review of the full course, including Aqeedah wording, Fiqh boundaries, references and teacher answer keys.
 4. Complete the Urdu line edit, age-suitability and safeguarding review.
