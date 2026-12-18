@@ -237,7 +237,7 @@ This document records work that remains open. A task is not complete merely beca
 
 ## Current execution focus
 
-**A05 — Understanding the Qur'an: Tafsir and Thematic Study** is now the active School A parent-course content workstream (Intermediate–Advanced · Ages 14–25). Its three-volume, thirteen-chapter architecture is preserved. Volume I Chapters 01–04 and Volume II Chapters 05–06 have Urdu first editorial drafts, separate teacher answer keys, chapter-specific source registers and twelve original SVG visuals committed. Next: Volume II Chapter 08 — Surah al-Rahman: Mercy, Gratitude and Creation. A03 is paused at 10/12 by owner direction; resume from Chapter 11. YE-05 remains at 5/12 first drafts; YE-04 has completed its twelve first-draft chapters, answer keys and visuals and is at review gates; YE-03 remains paused with its handover saved.
+**A05 — Understanding the Qur'an: Tafsir and Thematic Study** is now the active School A parent-course content workstream (Intermediate–Advanced · Ages 14–25). Its three-volume, thirteen-chapter architecture is preserved. Volume I Chapters 01–04 and Volume II Chapters 05–07 have Urdu first editorial drafts, separate teacher answer keys, chapter-specific source registers and fourteen original SVG visuals committed. Next: Volume II Chapter 08 — Surah al-Rahman: Mercy, Gratitude and Creation. A03 is paused at 10/12 by owner direction; resume from Chapter 11. YE-05 remains at 5/12 first drafts; YE-04 has completed its twelve first-draft chapters, answer keys and visuals and is at review gates; YE-03 remains paused with its handover saved.
 
 
 ## Update log
