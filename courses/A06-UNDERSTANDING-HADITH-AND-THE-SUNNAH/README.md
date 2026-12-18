@@ -18,6 +18,7 @@ This workspace contains the authoritative course architecture, volume specificat
 - [Chapter 03 Source Register](books/VOLUME-01/reviews/CHAPTER-03-SOURCE-REGISTER_v1.0.md)
 - [Chapter 04 Source Register](books/VOLUME-01/reviews/CHAPTER-04-SOURCE-REGISTER_v1.0.md)
 - [Chapter 05 Source Register](books/VOLUME-01/reviews/CHAPTER-05-SOURCE-REGISTER_v1.0.md)
+- [Chapter 06 Source Register](books/VOLUME-01/reviews/CHAPTER-06-SOURCE-REGISTER_v1.0.md)
 
 ## Quick facts
 
@@ -25,14 +26,14 @@ This workspace contains the authoritative course architecture, volume specificat
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 14–25; adult edition · Prerequisites: A02 and A03
 - Primary manuscript language: Urdu; Arabic for original religious texts with Urdu translation; English supplementary
-- Current A06 draft progress: 5 / 14 chapters; 5 / 14 separate answer keys; 10 original SVG visuals
+- Current A06 draft progress: 6 / 14 chapters; 6 / 14 separate answer keys; 12 original SVG visuals
 - Status: **First editorial draft started — source collation and review pending**
 
 ## Current Volume I production
 
-**Chapters 01–05** now have first Urdu editorial manuscripts, separate teacher answer keys, chapter-specific source registers and two original SVG visuals each, embedded in their manuscripts.
+**Chapters 01–06** now have first Urdu editorial manuscripts, separate teacher answer keys, chapter-specific source registers and two original SVG visuals each, embedded in their manuscripts. The Volume I first-draft pass is complete.
 
-Next chapter in sequence: **Chapter 06 — The Sanad and Matn.**
+Next chapter in sequence: **Volume II, Chapter 07 — The Science of Hadith Narrators.**
 
 ## How to write a chapter here
 
