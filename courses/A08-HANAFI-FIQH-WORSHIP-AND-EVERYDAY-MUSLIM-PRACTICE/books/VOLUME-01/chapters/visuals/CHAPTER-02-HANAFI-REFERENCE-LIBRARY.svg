@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="t d">
+<title id="t">حنفی فقہی مراجع کا تعارفی نقشہ</title><desc id="d">A08 کے چھ منتخب حنفی مراجع اور ان کے عمومی تعلیمی استعمال کا خلاصہ</desc>
+<rect width="1200" height="760" rx="28" fill="#f6f3ec"/>
+<text x="600" y="68" text-anchor="middle" font-family="sans-serif" font-size="38" font-weight="700" fill="#26364b">حنفی فقہی مراجع — تعارفی نقشہ</text>
+<g font-family="sans-serif" text-anchor="middle">
+<rect x="70" y="125" width="320" height="145" rx="18" fill="#dcebe5" stroke="#2f6b58" stroke-width="3"/>
+<text x="230" y="180" font-size="29" fill="#174b42">مختصر القدوری</text><text x="230" y="225" font-size="20" fill="#365b50">بنیادی مختصر فقہی متن</text>
+<rect x="440" y="125" width="320" height="145" rx="18" fill="#e6eaf3" stroke="#536b91" stroke-width="3"/>
+<text x="600" y="180" font-size="29" fill="#263c5d">نور الإيضاح</text><text x="600" y="225" font-size="20" fill="#435774">طہارت اور نماز</text>
+<rect x="810" y="125" width="320" height="145" rx="18" fill="#f1e4d3" stroke="#98652e" stroke-width="3"/>
+<text x="970" y="180" font-size="29" fill="#68451e">مراقي الفلاح</text><text x="970" y="225" font-size="20" fill="#785a38">شرح اور توضیح</text>
+<rect x="70" y="330" width="320" height="145" rx="18" fill="#e6eaf3" stroke="#536b91" stroke-width="3"/>
+<text x="230" y="385" font-size="29" fill="#263c5d">الهداية</text><text x="230" y="430" font-size="20" fill="#435774">وسیع فقہی مطالعہ</text>
+<rect x="440" y="330" width="320" height="145" rx="18" fill="#f1e4d3" stroke="#98652e" stroke-width="3"/>
+<text x="600" y="385" font-size="29" fill="#68451e">بدائع الصنائع</text><text x="600" y="430" font-size="20" fill="#785a38">فقہی تفصیل و استدلال</text>
+<rect x="810" y="330" width="320" height="145" rx="18" fill="#dcebe5" stroke="#2f6b58" stroke-width="3"/>
+<text x="970" y="385" font-size="29" fill="#174b42">رد المحتار</text><text x="970" y="430" font-size="20" fill="#365b50">متاخر فقہی توضیحات</text>
+</g>
+<rect x="170" y="555" width="860" height="105" rx="18" fill="#26364b"/>
+<text x="600" y="600" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#fff">کتاب کا نام کافی نہیں</text>
+<text x="600" y="635" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#e6edf5">محقق • ناشر • ایڈیشن • جلد • صفحہ • سیاق کی تصدیق کریں</text>
+</svg>
