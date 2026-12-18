@@ -7,7 +7,7 @@
 **Target age:** 11–19 years  
 **Prerequisites:** A01 and A02, or equivalent knowledge  
 **Updated:** 18 December 2026  
-**Overall status:** IN PROGRESS — COURSE WORKSPACE AND CHAPTERS 1–9 FIRST DRAFT CREATED
+**Overall status:** IN PROGRESS — COURSE WORKSPACE AND CHAPTERS 1–10 FIRST DRAFT CREATED
 
 ## Deliverable status
 
@@ -44,11 +44,14 @@
 | Chapter 9 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-09-INTRODUCTION-TO-HANAFI-SCHOOL.md |
 | Chapter 9 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md |
 | Chapter 9 original visual | CREATED — ORIGINAL SVG | assets/A03-CH09-HANAFI-SCHOOL-HISTORICAL-DEVELOPMENT.svg |
+| Chapter 10 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-10-IJMA-QIYAS-ISLAMIC-LEGAL-REASONING.md |
+| Chapter 10 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md |
+| Chapter 10 original visual | CREATED — ORIGINAL SVG | assets/A03-CH10-IJMA-QIYAS-LEGAL-REASONING.svg |
 | Visual asset register | CREATED | assets/README.md |
-| Chapters 10–12 | PLANNED | See chapter index and book specification |
-| Separate answer keys 10–12 | PLANNED | One teacher-facing key per chapter |
-| Further original visuals | PLANNED | Chapters 1–9 visuals created; add where visuals improve comprehension |
-| Chapter-level source register | IN PROGRESS | Chapters 1–9 online locators recorded in scope/source plan |
+| Chapters 11–12 | PLANNED | See chapter index and book specification |
+| Separate answer keys 11–12 | PLANNED | One teacher-facing key per chapter |
+| Further original visuals | PLANNED | Chapters 1–10 visuals created; add where visuals improve comprehension |
+| Chapter-level source register | IN PROGRESS | Chapters 1–10 online locators recorded in scope/source plan |
 | Printed-source selection and collation | NOT STARTED | Exact Mushaf, Kanz-ul-Iman, Hadith and classical editions must be selected |
 | Qualified scholarly review | NOT STARTED | Requires named qualified reviewers and recorded decisions |
 | Urdu copy-edit and age-level review | NOT STARTED | Required for all chapters |
@@ -57,11 +60,11 @@
 
 ## Content count
 
-**9 / 12** chapter manuscripts drafted; **9 / 12** separate answer keys present; **9** original non-depictive SVG visuals created. Three chapters remain planned.
+**10 / 12** chapter manuscripts drafted; **10 / 12** separate answer keys present; **10** original non-depictive SVG visuals created. Two chapters remain planned.
 
 ## Next production sequence
 
-1. Draft Chapter 10 — اجماع، قیاس اور اسلامی فقہی استدلال — with a complete Urdu lesson, separate answer key and original visual where helpful.
+1. Draft Chapter 11 — عبادت، اخلاق اور معاشرتی ذمہ داری — with a complete Urdu lesson, separate answer key and original visual where helpful.
 2. Continue the approved twelve-chapter sequence; add chapter-end references to every manuscript.
 3. Complete claim-level online locator checks, then compare every quotation against selected printed editions.
 4. Obtain qualified Sunni/Hanafi scholarly review, Urdu proofreading, age-level and educational review.
