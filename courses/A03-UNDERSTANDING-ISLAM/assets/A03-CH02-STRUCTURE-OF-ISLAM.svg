@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">اسلام کا بنیادی ڈھانچہ</title>
+  <desc id="desc">ایک تعلیمی خاکہ جس میں توحید اور رسالت کو بنیاد، پانچ ارکان کو مرکزی ستون، اور اخلاق، حقوق، علم اور اصلاح کو روزمرہ زندگی کے مربوط پہلو دکھایا گیا ہے۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f6ef"/>
+      <stop offset="1" stop-color="#e9f0ec"/>
+    </linearGradient>
+    <linearGradient id="header" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#163d37"/>
+      <stop offset="1" stop-color="#285d50"/>
+    </linearGradient>
+    <style>
+      .urdu{font-family:"Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#183b35}
+      .title{font-size:38px;font-weight:700}
+      .sub{font-size:20px;fill:#eaf4ef}
+      .head{font-size:25px;font-weight:700}
+      .body{font-size:20px}
+      .small{font-size:17px;fill:#52645d}
+      .num{font-family:Arial,sans-serif;font-size:19px;font-weight:700;fill:#fff}
+    </style>
+  </defs>
+  <rect width="1200" height="760" rx="26" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="118" rx="26" fill="url(#header)"/>
+  <path d="M0 92 Q300 145 600 100 T1200 96 V118 H0Z" fill="#285d50" opacity=".45"/>
+  <text x="600" y="58" text-anchor="middle" class="urdu title" fill="#fff">اسلام کا بنیادی ڈھانچہ</text>
+  <text x="600" y="91" text-anchor="middle" class="urdu sub">بندگی، عبادت، کردار اور ذمہ داری — ایک مربوط زندگی</text>
+
+  <rect x="100" y="150" width="1000" height="112" rx="18" fill="#fff" stroke="#c8d6cf" stroke-width="2"/>
+  <text x="600" y="193" text-anchor="middle" class="urdu head">بنیادی اقرار</text>
+  <text x="600" y="229" text-anchor="middle" class="urdu body">اللہ تعالیٰ کی وحدانیت  •  رسول اللہ ﷺ کی رسالت</text>
+
+  <path d="M600 262 V300" stroke="#6f8b7e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M590 291 L600 303 L610 291" fill="none" stroke="#6f8b7e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="600" y="337" text-anchor="middle" class="urdu head">اسلام کے پانچ بنیادی ارکان</text>
+  <text x="600" y="368" text-anchor="middle" class="urdu small">صحیح البخاری 8 — بنیادی تعارف؛ تفصیلی احکام الگ ابواب میں</text>
+
+  <g>
+    <rect x="72" y="396" width="198" height="114" rx="16" fill="#fff" stroke="#7fa394" stroke-width="2"/>
+    <circle cx="100" cy="423" r="18" fill="#285d50"/><text x="100" y="430" text-anchor="middle" class="num">1</text>
+    <text x="171" y="444" text-anchor="middle" class="urdu head">شہادت</text>
+    <text x="171" y="477" text-anchor="middle" class="urdu small">اقرار و گواہی</text>
+
+    <rect x="294" y="396" width="198" height="114" rx="16" fill="#fff" stroke="#7fa394" stroke-width="2"/>
+    <circle cx="322" cy="423" r="18" fill="#285d50"/><text x="322" y="430" text-anchor="middle" class="num">2</text>
+    <text x="393" y="444" text-anchor="middle" class="urdu head">نماز</text>
+    <text x="393" y="477" text-anchor="middle" class="urdu small">اقامتِ صلوٰۃ</text>
+
+    <rect x="516" y="396" width="198" height="114" rx="16" fill="#fff" stroke="#7fa394" stroke-width="2"/>
+    <circle cx="544" cy="423" r="18" fill="#285d50"/><text x="544" y="430" text-anchor="middle" class="num">3</text>
+    <text x="615" y="444" text-anchor="middle" class="urdu head">زکوٰۃ</text>
+    <text x="615" y="477" text-anchor="middle" class="urdu small">مالی حق</text>
+
+    <rect x="738" y="396" width="198" height="114" rx="16" fill="#fff" stroke="#7fa394" stroke-width="2"/>
+    <circle cx="766" cy="423" r="18" fill="#285d50"/><text x="766" y="430" text-anchor="middle" class="num">4</text>
+    <text x="837" y="444" text-anchor="middle" class="urdu head">روزہ</text>
+    <text x="837" y="477" text-anchor="middle" class="urdu small">رمضان کے روزے</text>
+
+    <rect x="960" y="396" width="168" height="114" rx="16" fill="#fff" stroke="#7fa394" stroke-width="2"/>
+    <circle cx="988" cy="423" r="18" fill="#285d50"/><text x="988" y="430" text-anchor="middle" class="num">5</text>
+    <text x="1050" y="444" text-anchor="middle" class="urdu head">حج</text>
+    <text x="1050" y="477" text-anchor="middle" class="urdu small">استطاعت کے ساتھ</text>
+  </g>
+
+  <path d="M600 510 V548" stroke="#6f8b7e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M590 539 L600 551 L610 539" fill="none" stroke="#6f8b7e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="72" y="560" width="1056" height="126" rx="18" fill="#e3ece6" stroke="#b5c9bd" stroke-width="2"/>
+  <text x="600" y="597" text-anchor="middle" class="urdu head">روزمرہ زندگی کے مربوط پہلو</text>
+  <g class="urdu body" text-anchor="middle">
+    <rect x="100" y="615" width="220" height="48" rx="12" fill="#fff"/>
+    <text x="210" y="646">اخلاق و کردار</text>
+    <rect x="340" y="615" width="220" height="48" rx="12" fill="#fff"/>
+    <text x="450" y="646">حقوق و ذمہ داریاں</text>
+    <rect x="580" y="615" width="220" height="48" rx="12" fill="#fff"/>
+    <text x="690" y="646">علم و رہنمائی</text>
+    <rect x="820" y="615" width="220" height="48" rx="12" fill="#fff"/>
+    <text x="930" y="646">اخلاص و اصلاح</text>
+  </g>
+  <text x="600" y="724" text-anchor="middle" class="urdu small">یہ تعلیمی خاکہ ہے، فقہی احکام کی مکمل درجہ بندی نہیں۔ ارکان کی شرائط و تفصیل معتبر علمی رہنمائی سے سیکھی جائے۔</text>
+</svg>
