@@ -3,7 +3,7 @@
 **Volume:** II — Hadith Methodology, Authentication and Research  
 **Course:** A06 — Understanding Hadith and the Sunnah  
 **Planned chapters in this volume:** 8  
-**Current content stage:** 4 / 8 first-draft manuscripts and separate teacher answer keys
+**Current content stage:** 5 / 8 first-draft manuscripts and separate teacher answer keys
 
 | Chapter | Title | Manuscript | Separate teacher answer key | Source register | Status |
 |---:|---|---|---|---|---|
@@ -11,7 +11,7 @@
 | 08 | Sahih, Hasan and Da'if | [Chapter 08](./CHAPTER-08-SAHIH-HASAN-AND-DAIF.md) | [Answer key](./answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-08-SOURCE-REGISTER_v1.0.md) | First Urdu editorial draft; online source locators reviewed; print collation and Hadith/fiqh review pending |
 | 09 | Fabricated Narrations and Their Detection | [Chapter 09](./CHAPTER-09-FABRICATED-NARRATIONS-AND-DETECTION.md) | [Answer key](./answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-09-SOURCE-REGISTER_v1.0.md) | First Urdu editorial draft; source locators reviewed; print collation and specialist review pending |
 | 10 | The Six Major Sunni Collections | [Chapter 10](./CHAPTER-10-SIX-MAJOR-SUNNI-COLLECTIONS.md) | [Answer key](./answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-10-SOURCE-REGISTER_v1.0.md) | First Urdu editorial draft; online collection locators reviewed; print collation and specialist review pending |
-| 11 | Understanding Hadith Commentaries | Planned | Planned | Planned | Outline only |
+| 11 | Understanding Hadith Commentaries | [Chapter 11](./CHAPTER-11-UNDERSTANDING-HADITH-COMMENTARIES.md) | [Answer key](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-11-SOURCE-REGISTER_v1.0.md) | First Urdu editorial draft; commentary bibliographic locators reviewed; print collation and specialist review pending |
 | 12 | Hadith and Hanafi Jurisprudential Reasoning | Planned | Planned | Planned | Outline only |
 | 13 | How to Research and Cite a Hadith | Planned | Planned | Planned | Outline only |
 | 14 | Applying the Sunnah Responsibly | Planned | Planned | Planned | Outline only |
@@ -47,3 +47,10 @@ A first draft is not source-verified, scholar-approved or publication-ready. Do 
 - [Six collections profile chart](../assets/A06-V02-CH10-SIX-COLLECTIONS-PROFILE.svg)
 - [Compiler chronology](../assets/A06-V02-CH10-COMPILER-TIMELINE.svg)
 
+
+
+## Chapter 11 supporting records
+
+- [Chapter 11 source register](../reviews/CHAPTER-11-SOURCE-REGISTER_v1.0.md)
+- [Commentary layers diagram](../assets/A06-V02-CH11-COMMENTARY-LAYERS.svg)
+- [Responsible commentary-reading workflow](../assets/A06-V02-CH11-READING-WORKFLOW.svg)

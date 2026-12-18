@@ -24,3 +24,6 @@
 
 | [Six collections profile chart](./A06-V02-CH10-SIX-COLLECTIONS-PROFILE.svg) | 10 | Original SVG | Summarises compilers, broad arrangement and research value of the six collections; warns against global grading. | Original project-created educational visual; no copied images. |
 | [Compiler chronology](./A06-V02-CH10-COMPILER-TIMELINE.svg) | 10 | Original SVG | Shows commonly cited compiler death years in Hijri order and clearly distinguishes them from exact book-completion or canonisation dates. | Original project-created timeline; dates require print-biography collation. |
+
+| [Commentary layers: text, attribution and explanation](./A06-V02-CH11-COMMENTARY-LAYERS.svg) | 11 | Original SVG | Separates the report's matn/isnad, compiler heading, translation, commentary, hashiya, editorial note and learner note; underscores attribution. | Original project-created educational visual; no copied images. |
+| [Responsible commentary-reading workflow](./A06-V02-CH11-READING-WORKFLOW.svg) | 11 | Original SVG | Seven steps from source identification and matn through sanad, translation, commentary, attribution and limited learner summary/referral. | Original project-created educational visual; no copied images. |
