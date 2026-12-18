@@ -2,17 +2,23 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A05
 
-This is the A05 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the A05 course workspace. The first Urdu-first editorial draft for **Volume I,
+Chapter 01 — How to Approach the Tafsir of the Qur'an** has now been committed with a
+separate teacher answer key, chapter source register and two original non-depictive SVG
+diagrams. The remaining twelve chapters are still outline-only. The first draft has not
+been collated against selected printed editions, reviewed by a qualified Tafsir scholar,
+or approved for publication.
 
 ## Documents
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
+- [A05 completion status](A05-COMPLETION-STATUS_v1.0.md) — chapter counts and review gates
 - Volume specifications and chapter outlines:
 
-- [Volume I — Foundational Surahs and Qur'anic worldview](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (4 chapter outlines)
+- [Volume I — Foundational Surahs and Qur'anic worldview](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (4 chapters; Chapter 01 first draft, 3 outlines)  
+  - [Volume I chapter index](books/VOLUME-01/chapters/README.md)  
+  - [Chapter 01 manuscript](books/VOLUME-01/chapters/CHAPTER-01-HOW-TO-APPROACH-TAFSIR.md) · [separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)  
+  - [Chapter 01 source register](books/VOLUME-01/reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md) · [visual asset register](books/VOLUME-01/assets/README.md)
 - [Volume II — Prophets, communities, ethics and society](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (4 chapter outlines)
 - [Volume III — Thematic Tafsir and contemporary application](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (5 chapter outlines)
 
@@ -21,7 +27,7 @@ teaching material.
 - Core textbook: *Understanding the Qur'an: A Guided Journey Through Its Teachings and Message*
 - Planned volumes: 3 · Planned chapters: 13
 - Target age: 14–25; adult edition · Prerequisites: A04 recommended
-- Status: **Planned — architecture and outlines only**
+- Current manuscript status: **In progress — 1 / 13 first-draft chapters and separate answer keys**
 
 ## How to write a chapter here
 
