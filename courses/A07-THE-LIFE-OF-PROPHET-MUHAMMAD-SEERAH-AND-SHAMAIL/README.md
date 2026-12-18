@@ -64,3 +64,8 @@ Chapter 10 — *Establishing the Muslim Community in Madinah* — first Urdu edi
 ## Chapter 12 update — 18 December 2026
 
 Chapter 12 — *Hudaybiyyah and the Growth of Islam* — first Urdu editorial manuscript, separate teacher answer key, preliminary chapter source register and two original non-depictive SVG visuals committed to `main`. The manuscript follows the canonical outline: Umrah journey, Bay'at al-Ridwan, ʿUthman's embassy and the rumour, treaty terms and apparent concessions, Surah al-Fath, and the truce's consequences. Treaty provisions are labelled as a thematic summary, not a verbatim original document; Qur'an 60:10 is flagged as a necessary qualification. A07 parent-course first drafts: **12/16 (75%)**; 24 original SVG visuals. Printed-source collation, qualified Seerah/Hadith/Tafsir review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open. D-03/D-04 remain unresolved. Next: Chapter 13 — The Opening of Makkah.
+
+
+### A07 — Chapter 13 update — 18 December 2026
+
+Chapter 13 — *The Opening of Makkah* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVGs committed. The canonical three-topic outline is preserved. Historical caution is explicit for the “bloodless” label, famous amnesty wording and Bilal's adhan report. A07 parent-course first drafts: **13/16 (81.25%)**; 26 original SVGs. Printed-source collation, qualified specialist review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain pending. D-03/D-04 remain unresolved. Next: Chapter 14 — The Final Years and Farewell Pilgrimage.
