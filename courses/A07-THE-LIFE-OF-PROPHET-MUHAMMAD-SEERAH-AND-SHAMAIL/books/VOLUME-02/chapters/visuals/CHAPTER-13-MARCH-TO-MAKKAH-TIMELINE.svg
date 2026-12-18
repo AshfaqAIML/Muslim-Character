@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">فتح مکہ کا تاریخی پس منظر اور زمانی خاکہ</title><desc id="desc">غیر تصویری تعلیمی چارٹ: صلح حدیبیہ، قبائلی اتحاد، بنو بکر اور خزاعہ کا تنازع، معاہدے کی خلاف ورزی کی روایات، رمضان آٹھ ہجری میں مکہ کی طرف سفر، داخلہ اور عام معافی۔</desc>
+<rect width="1200" height="760" fill="#fbfaf6"/><text x="600" y="60" text-anchor="middle" font-family="Noto Sans Arabic,sans-serif" font-size="34" fill="#243447">فتحِ مکہ — تاریخی ربط</text>
+<text x="600" y="102" text-anchor="middle" font-family="Noto Sans Arabic,sans-serif" font-size="18" fill="#586575">چھ ہجری کے معاہدے سے آٹھ ہجری کے واقعات تک</text>
+<g font-family="Noto Sans Arabic,sans-serif" text-anchor="middle">
+<rect x="390" y="145" width="420" height="92" rx="16" fill="#e7eff0" stroke="#73939a" stroke-width="2"/><text x="600" y="183" font-size="25" fill="#243447">صلحِ حدیبیہ</text><text x="600" y="215" font-size="17" fill="#425b63">6 ہجری — قبائلی اتحاد کی گنجائش</text>
+<path d="M600 237 V280" stroke="#738397" stroke-width="5" fill="none"/><path d="M590 270 L600 283 L610 270" stroke="#738397" stroke-width="5" fill="none"/>
+<rect x="390" y="290" width="420" height="92" rx="16" fill="#f0eadf" stroke="#b39c74" stroke-width="2"/><text x="600" y="328" font-size="24" fill="#493e2f">قبائلی اتحاد</text><text x="600" y="360" font-size="17" fill="#665944">خزاعہ — مسلمان · بنو بکر — قریش</text>
+<path d="M600 382 V425" stroke="#738397" stroke-width="5" fill="none"/><path d="M590 415 L600 428 L610 415" stroke="#738397" stroke-width="5" fill="none"/>
+<rect x="390" y="435" width="420" height="92" rx="16" fill="#eee8ef" stroke="#9a849e" stroke-width="2"/><text x="600" y="473" font-size="24" fill="#44384a">تنازع اور خلاف ورزی کی روایات</text><text x="600" y="505" font-size="17" fill="#5e5064">بنو بکر کا حملہ؛ قریش کے بعض افراد کی مدد</text>
+<path d="M600 527 V570" stroke="#738397" stroke-width="5" fill="none"/><path d="M590 560 L600 573 L610 560" stroke="#738397" stroke-width="5" fill="none"/>
+<rect x="390" y="580" width="420" height="110" rx="16" fill="#e7eff0" stroke="#73939a" stroke-width="2"/><text x="600" y="620" font-size="25" fill="#243447">رمضان 8 ہجری</text><text x="600" y="654" font-size="18" fill="#425b63">مکہ کی طرف سفر، داخلہ اور عام معافی</text>
+</g>
+<text x="600" y="725" text-anchor="middle" font-family="Noto Sans Arabic,sans-serif" font-size="16" fill="#586575">خاکہ روایتی ترتیب کا خلاصہ ہے؛ تاریخوں اور جزئیات کے لیے ماخذی تقابل لازم ہے</text>
+</svg>
