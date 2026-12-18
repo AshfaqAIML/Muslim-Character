@@ -36,7 +36,12 @@ or approved for publication.
 - [Volume III — Thematic Tafsir and contemporary application](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 09–12 first drafts; Chapter 13 outline-only)
   - [Volume III chapter index](books/VOLUME-03/chapters/README.md)
   - [Chapter 09 manuscript](books/VOLUME-03/chapters/CHAPTER-09-QURANIC-GUIDANCE-ON-PROPHETS-AND-HUMAN-HISTORY.md) · [separate answer key](books/VOLUME-03/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
-  - [Chapter 09 source register](books/VOLUME-03/reviews/CHAPTER-09-SOURCE-REGISTER_v1.0.md) · [visual asset register](books/VOLUME-03/assets/README.md)
+  - [Chapter 09 source register](books/VOLUME-03/reviews/CHAPTER-09-SOURCE-REGISTER_v1.0.md)
+  - [Chapter 10 manuscript](books/VOLUME-03/chapters/CHAPTER-10-JUSTICE-MERCY-AND-HUMAN-DIGNITY.md) · [separate answer key](books/VOLUME-03/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md) · [source register](books/VOLUME-03/reviews/CHAPTER-10-SOURCE-REGISTER_v1.0.md)
+  - [Chapter 11 manuscript](books/VOLUME-03/chapters/CHAPTER-11-KNOWLEDGE-REFLECTION-AND-REASON.md) · [separate answer key](books/VOLUME-03/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md) · [source register](books/VOLUME-03/reviews/CHAPTER-11-SOURCE-REGISTER_v1.0.md)
+  - [Chapter 12 manuscript](books/VOLUME-03/chapters/CHAPTER-12-ACCOUNTABILITY-HOPE-AND-THE-HEREAFTER.md) · [separate answer key](books/VOLUME-03/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md) · [source register](books/VOLUME-03/reviews/CHAPTER-12-SOURCE-REGISTER_v1.0.md)
+  - [Chapter 12 Hereafter terms glossary](books/VOLUME-03/assets/A05-V03-CH12-HEREAFTER-TERMS-GLOSSARY.svg) · [fear and hope balance diagram](books/VOLUME-03/assets/A05-V03-CH12-FEAR-HOPE-BALANCE.svg)
+  - [Volume III visual asset register](books/VOLUME-03/assets/README.md)
 
 ## Quick facts
 
