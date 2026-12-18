@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: In progress — Chapters 09–12 have first Urdu editorial drafts, separate teacher keys, source registers and eight original SVGs in total. Chapter 13 remains outline-only. No chapter has been approved by qualified scholars; printed-source collation and review gates remain open.**
+**Status: In progress — Chapters 09–13 have first Urdu editorial drafts, separate teacher keys, source registers and ten original SVGs in total. All five Volume III chapter drafts are now present. No chapter has been approved by qualified scholars; printed-source collation and review gates remain open.**
 
 ## Book Identity
 
@@ -49,7 +49,7 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 - Chapter 10: first editorial draft, separate answer key, source register and two original SVGs.
 - Chapter 11: first editorial draft, separate answer key, source register and two original SVGs.
 - Chapter 12: first editorial draft, separate answer key, source register and two original SVGs.
-- Chapter 13: outline-only.
+- Chapter 13: first editorial draft, separate answer key, source register and two original SVGs.
 
 ## Source and Reference Requirements
 
