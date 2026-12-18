@@ -18,7 +18,7 @@ The programme contains five schools and 36 permanent parent courses. The core pl
 | A02 | Foundations of Iman | 1 | 12/12 chapters and answer keys drafted; review pending | [A02](A02-FOUNDATIONS-OF-IMAN/README.md) |
 | A03 | Understanding Islam | 1 | Chapters 1–10 Urdu first drafts, separate answer keys and original SVGs committed; 10/12. Next: Chapter 11. | [A03](A03-UNDERSTANDING-ISLAM/README.md) |
 | A04 | Qur'anic Sciences | 1 | Planned; architecture workspace ready, no manuscript | [A04](A04-THE-QURAN-REVELATION-RECITATION-AND-SCIENCES/README.md) |
-| A05 | Tafsir and Thematic Study | 3 | Volume I Chapters 01–04 and Volume II Chapters 05–08 first editorial drafts, separate answer keys, source registers and 16 original SVGs committed; 8/13. | [A05](A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/README.md) |
+| A05 | Tafsir and Thematic Study | 3 | Volume I Chapters 01–04, Volume II Chapters 05–08 and Volume III Chapter 09 first editorial drafts, separate answer keys, source registers and 18 original SVGs committed; 9/13. | [A05](A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/README.md) |
 | A06 | Hadith and Sunnah | 2 | Planned; architecture workspace ready, no manuscript | [A06](A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/README.md) |
 | A07 | Seerah and Shama'il | 3 | YE-03 child edition 12/12 first-draft chapters and answer keys; paused with review gates open | [YE-03](YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) |
 | A08 | Hanafi Fiqh | 3 | Planned; architecture workspace ready, no manuscript | [A08](A08-HANAFI-FIQH-WORSHIP-AND-EVERYDAY-MUSLIM-PRACTICE/README.md) |
