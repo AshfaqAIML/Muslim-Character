@@ -29,18 +29,18 @@ existing chapter files. No chapter is added, removed or retitled by this archite
 
 ## Proposed Table of Contents (existing manuscripts)
 
-1. [What Is Iman?](chapters/CHAPTER-01-WHATISIMAN.md)
-2. [Belief in Allah.](chapters/CHAPTER-02-BELIEFINALLAH..md)
-3. [Belief in the Angels.](chapters/CHAPTER-03-BELIEFINTHEANGELS..md)
-4. [Belief in the Revealed Books.](chapters/CHAPTER-04-BELIEFINTHEREVEALED.md)
-5. [Belief in the Prophets and Messengers.](chapters/CHAPTER-05-BELIEFINTHEPROPHETS.md)
-6. [Why Did Humanity Need Prophethood?](chapters/CHAPTER-06-WHYDIDHUMANITYNEED.md)
-7. [The Finality of Prophethood.](chapters/CHAPTER-07-THEFINALITYOFPROPHETHOOD..md)
-8. [Belief in the Last Day.](chapters/CHAPTER-08-BELIEFINTHELAST.md)
-9. [Death, Barzakh, Resurrection and Accountability.](chapters/CHAPTER-09-DEATHBARZAKHRESURRECTIONAND.md)
-10. [Jannah and Jahannam.](chapters/CHAPTER-10-JANNAHANDJAHANNAM..md)
-11. [Divine Decree and Human Responsibility.](chapters/CHAPTER-11-DIVINEDECREEANDHUMAN.md)
-12. [Introduction to Sunni Aqeedah and the Hanafi-Maturidi Tradition.](chapters/CHAPTER-12-INTRODUCTIONTOSUNNIAQEEDAH.md)
+1. What Is Iman? — existing manuscript in `chapters/` (see the workspace README for exact file links)
+2. Belief in Allah. — existing manuscript in `chapters/` (see the workspace README for exact file links)
+3. Belief in the Angels. — existing manuscript in `chapters/` (see the workspace README for exact file links)
+4. Belief in the Revealed Books. — existing manuscript in `chapters/` (see the workspace README for exact file links)
+5. Belief in the Prophets and Messengers. — existing manuscript in `chapters/` (see the workspace README for exact file links)
+6. Why Did Humanity Need Prophethood? — existing manuscript in `chapters/` (see the workspace README for exact file links)
+7. The Finality of Prophethood. — existing manuscript in `chapters/` (see the workspace README for exact file links)
+8. Belief in the Last Day. — existing manuscript in `chapters/` (see the workspace README for exact file links)
+9. Death, Barzakh, Resurrection and Accountability. — existing manuscript in `chapters/` (see the workspace README for exact file links)
+10. Jannah and Jahannam. — existing manuscript in `chapters/` (see the workspace README for exact file links)
+11. Divine Decree and Human Responsibility. — existing manuscript in `chapters/` (see the workspace README for exact file links)
+12. Introduction to Sunni Aqeedah and the Hanafi-Maturidi Tradition. — existing manuscript in `chapters/` (see the workspace README for exact file links)
 
 File names follow the existing workspace; consult the workspace README for exact links.
 

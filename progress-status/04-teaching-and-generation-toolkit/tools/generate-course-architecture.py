@@ -437,7 +437,7 @@ never declare religious content approved.
 def render_a02_architecture() -> str:
     c = COURSE["A02"]
     toc = "\n".join(
-        f"{ch['order']}. [{ch['title']}](chapters/CHAPTER-{ch['order']:02d}-{''.join(w.upper() for w in ch['title'].replace('?', '').replace(',', '').split()[:4])}.md)"
+        f"{ch['order']}. {ch['title']} — existing manuscript in `chapters/` (see the workspace README for exact file links)"
         for ch in c["chapters"]
     )
     return f"""# A02 Course Architecture — v1.0 (reconciliation)
