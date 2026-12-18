@@ -95,6 +95,17 @@ These are initial online locators. Exact Arabic, Hadith numbering, context, sele
 
 These are initial online locators. Exact Arabic, verse boundaries, Hadith numbering, context, selected printed editions, translation wording and theological/editorial phrasing must be checked before approval.
 
+## Primary locators for Chapter 5
+
+1. **Qur'an 20:114** — includes the supplication, “رَبِّ زِدْنِي عِلْمًا” (My Lord, increase me in knowledge). The chapter quotes only the closing supplication; the verse's full context concerns the Prophet ﷺ being instructed not to hasten the recitation of revelation before it was completed. Online locator: [Qur'an 20:114](https://quran.com/20/114).
+2. **Qur'an 58:11** — instructs believers to make room in gatherings and mentions Allah raising those who believe and those given knowledge. The classroom seating example is an age-level application of the gathering etiquette; not every classroom rule should be represented as the literal wording of the verse. Online locator: [Qur'an 58:11](https://quran.com/58/11).
+3. **Sahih Muslim 2699a** — in a longer narration, the Prophet ﷺ says that whoever follows a path seeking knowledge, Allah makes a path to Paradise easy for them. The chapter quotes only this portion. Online locator: [Sahih Muslim 2699a](https://sunnah.com/muslim:2699a).
+4. **Sahih al-Bukhari 73** — praises a person given wisdom who acts according to it and teaches it to others. Online locator: [Sahih al-Bukhari 73](https://sunnah.com/bukhari:73).
+
+**Editorial decision:** The chapter connects learning to worship and good conduct, then translates classroom practices into age-level examples: attentive listening, polite questions, waiting for one's turn, caring for books and shared property, helping classmates without doing their work for them, and avoiding mockery or cheating. Classroom routines are explicitly framed as educational applications, not direct Hadith wording or unlimited religious authority for teachers. Qur'an 20:114 is quoted only at the supplication; the surrounding context must be preserved in teacher review. Qur'an 58:11 refers to etiquette in gatherings and the rank of believers and people of knowledge; the school seating example is a limited application. Sahih Muslim 2699a is a long narration, and only the knowledge-seeking clause is used. Bukhari 73 concerns acting upon wisdom and teaching it; it is not presented as a blanket endorsement of every teacher or instruction. A safeguarding section states that children may ask questions, disclose concerns and seek safe help; a teacher's role does not authorise harm, humiliation, inappropriate touching or dangerous demands. Child-friendly Urdu explanations are not published translation quotations. Printed-source collation and qualified scholarly review remain open.
+
+These are initial online locators. Exact Arabic, verse boundaries, Hadith numbering, context, selected printed editions, translation wording and theological/editorial phrasing must be checked before approval.
+
 ## Translation and editorial policy
 
 - Qur'anic Arabic, selected published Urdu translation and child-friendly explanation must remain visibly distinct.
