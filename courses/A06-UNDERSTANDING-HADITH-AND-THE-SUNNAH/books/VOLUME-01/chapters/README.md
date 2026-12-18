@@ -3,12 +3,12 @@
 **Volume:** I — Introduction to Hadith and Sunnah  
 **Course:** A06 — Understanding Hadith and the Sunnah  
 **Planned chapters in this volume:** 6  
-**Current content stage:** 1 / 6 first-draft manuscript and separate teacher answer key
+**Current content stage:** 2 / 6 first-draft manuscripts and separate teacher answer keys
 
 | Chapter | Title | Manuscript | Separate teacher answer key | Source register | Status |
 |---:|---|---|---|---|---|
 | 01 | Why the Sunnah Matters | [Chapter 01](./CHAPTER-01-WHY-THE-SUNNAH-MATTERS.md) | [Answer key](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md) | First editorial draft; online locators checked; printed collation and specialist review pending |
-| 02 | Hadith and Its Relationship With the Qur'an | Planned | Planned | Planned | Outline only |
+| 02 | Hadith and Its Relationship With the Qur'an | [Chapter 02](./CHAPTER-02-HADITH-AND-ITS-RELATIONSHIP-WITH-THE-QURAN.md) | [Answer key](./answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-02-SOURCE-REGISTER_v1.0.md) | First editorial draft; online locators checked; printed collation and specialist review pending |
 | 03 | The Prophet's Companions as Transmitters | Planned | Planned | Planned | Outline only |
 | 04 | The Early Preservation of Hadith | Planned | Planned | Planned | Outline only |
 | 05 | The Development of Hadith Collections | Planned | Planned | Planned | Outline only |
@@ -20,6 +20,12 @@
 - [Volume I visual asset register](../assets/README.md)
 - [Sunnah and Hadith terms diagram](../assets/A06-V01-CH01-SUNNAH-HADITH-TERMS.svg)
 - [Qur'anic authority flow diagram](../assets/A06-V01-CH01-QURANIC-AUTHORITY-FLOW.svg)
+
+## Chapter 02 supporting records
+
+- [Chapter 02 source register](../reviews/CHAPTER-02-SOURCE-REGISTER_v1.0.md)
+- [Qur'an–Sunnah relationship diagram](../assets/A06-V01-CH02-QURAN-SUNNAH-RELATIONSHIP.svg)
+- [Apparent-conflict research flowchart](../assets/A06-V01-CH02-APPARENT-CONFLICT-FLOW.svg)
 
 ## Drafting and review rule
 
