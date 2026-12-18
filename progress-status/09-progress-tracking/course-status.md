@@ -411,3 +411,8 @@ Chapter 02 — *The Birth and Early Life of Muhammad ﷺ* — first Urdu editori
 ## A07 — Chapter 03 update — 18 December 2026
 
 Chapter 03 — *Marriage to Khadijah رضي الله عنها* — first Urdu editorial manuscript, separate teacher answer key, initial source register and two original non-depictive SVG visuals committed to `main`. Source handling distinguishes Sahih al-Bukhari's first-revelation report and Bukhari/Muslim reports of the Prophet's ﷺ remembrance of Khadijah from early Seerah narratives about the commercial relationship, proposal, marriage and children. Her age at marriage and several chronology details are explicitly treated as disputed or requiring source collation. A07 parent-course progress: 3/16 first drafts; specialist review and publication approval remain outstanding.
+
+
+## A07 — Chapter 06 update — 18 December 2026
+
+Chapter 06 — *Persecution and Patience in Makkah* — first Urdu editorial manuscript, separate teacher answer key, initial source register and two original non-depictive SVG diagrams committed to main. A07 parent-course first drafts: 6/16 (37.5%); twelve original SVG visuals across Chapters 01–06. The manuscript distinguishes Qur'anic guidance, the Bukhari report concerning Abu Bakr freeing Bilal, and early Seerah narratives about the family of Yasir and the boycott. Exact printed-source collation, qualified scholarly review, Urdu/Arabic proofreading, educational and safeguarding review remain outstanding. No chapter has scholarly approval or publication approval.
