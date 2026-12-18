@@ -2,7 +2,7 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A05
 
-This is the A05 course workspace. The first Urdu-first editorial drafts for **Volume I, Chapters 01–04, Volume II, Chapters 05–08, and Volume III, Chapter 09** have been committed, each with a separate teacher answer key and chapter-specific source register. Twenty original non-depictive SVG diagrams are registered across the ten drafted chapters. The remaining three chapters are still outline-only. None of the
+This is the A05 course workspace. The first Urdu-first editorial drafts for **Volume I, Chapters 01–04, Volume II, Chapters 05–08, and Volume III, Chapter 09** have been committed, each with a separate teacher answer key and chapter-specific source register. Twenty-two original non-depictive SVG diagrams are registered across the eleven drafted chapters. The remaining three chapters are still outline-only. None of the
 drafts has been collated against selected printed editions, reviewed by qualified specialists,
 or approved for publication.
 
@@ -33,7 +33,7 @@ or approved for publication.
   - [Chapter 06 manuscript](books/VOLUME-02/chapters/CHAPTER-06-SURAH-LUQMAN-WISDOM-AND-FAMILY-EDUCATION.md) · [separate answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
   - [Chapter 06 source register](books/VOLUME-02/reviews/CHAPTER-06-SOURCE-REGISTER_v1.0.md) · [Luqman's counsel ladder](books/VOLUME-02/assets/A05-V02-CH06-LUQMAN-COUNSEL-LADDER.svg) · [parent-child guide](books/VOLUME-02/assets/A05-V02-CH06-PARENT-CHILD-CONVERSATION-GUIDE.svg)
   - [Volume II visual asset register](books/VOLUME-02/assets/README.md)
-- [Volume III — Thematic Tafsir and contemporary application](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 09–10 first drafts; Chapters 11–13 outline-only)
+- [Volume III — Thematic Tafsir and contemporary application](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 09–11 first drafts; Chapters 12–13 outline-only)
   - [Volume III chapter index](books/VOLUME-03/chapters/README.md)
   - [Chapter 09 manuscript](books/VOLUME-03/chapters/CHAPTER-09-QURANIC-GUIDANCE-ON-PROPHETS-AND-HUMAN-HISTORY.md) · [separate answer key](books/VOLUME-03/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
   - [Chapter 09 source register](books/VOLUME-03/reviews/CHAPTER-09-SOURCE-REGISTER_v1.0.md) · [visual asset register](books/VOLUME-03/assets/README.md)
@@ -43,7 +43,7 @@ or approved for publication.
 - Core textbook: *Understanding the Qur'an: A Guided Journey Through Its Teachings and Message*
 - Planned volumes: 3 · Planned chapters: 13
 - Target age: 14–25; adult edition · Prerequisites: A04 recommended
-- Current manuscript status: **In progress — 10 / 13 first-draft chapters and separate answer keys**
+- Current manuscript status: **In progress — 11 / 13 first-draft chapters and separate answer keys**
 
 ## How to write a chapter here
 
