@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: First-draft development in progress.** Chapters 10–12 have first Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapters 13–14 remain outline-only. No chapter has been reviewed or approved by qualified scholars; religious quotations and historical claims require printed-source collation and specialist review.
+**Status: First-draft development in progress.** Chapters 10–13 have first Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapter 14 remains outline-only. No chapter has been reviewed or approved by qualified scholars; religious quotations and historical claims require printed-source collation and specialist review.
 
 ## Book Identity
 
@@ -74,3 +74,8 @@ This course plans 3 core volumes. The complete volume architecture is documented
 ## Volume Boundary Proposal
 
 The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+
+
+## Chapter 13 update — 18 December 2026
+
+Chapter 13 — *The Opening of Makkah* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVGs committed to `main`. The chapter follows the canonical outline: treaty breach, march and entry, general amnesty, Ka'bah's cleansing, Bilal's adhan and lessons of humility and pardon. The “bloodless” framing is qualified; popular amnesty wording and the adhan report are not falsely attributed to Sahihayn. A07 parent-course first drafts: **13/16 (81.25%)**; 26 original SVG visuals. Printed-source collation, qualified Seerah/Hadith/Tafsir review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open. D-03/D-04 remain unresolved. Next: Chapter 14 — The Final Years and Farewell Pilgrimage.
