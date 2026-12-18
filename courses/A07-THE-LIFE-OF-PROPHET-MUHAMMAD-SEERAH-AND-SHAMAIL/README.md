@@ -69,3 +69,8 @@ Chapter 12 — *Hudaybiyyah and the Growth of Islam* — first Urdu editorial ma
 ### A07 — Chapter 13 update — 18 December 2026
 
 Chapter 13 — *The Opening of Makkah* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVGs committed. The canonical three-topic outline is preserved. Historical caution is explicit for the “bloodless” label, famous amnesty wording and Bilal's adhan report. A07 parent-course first drafts: **13/16 (81.25%)**; 26 original SVGs. Printed-source collation, qualified specialist review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain pending. D-03/D-04 remain unresolved. Next: Chapter 14 — The Final Years and Farewell Pilgrimage.
+
+
+## Chapter 14 — The Final Years and Farewell Pilgrimage
+
+**Status:** First Urdu editorial draft committed; not scholar-approved. Includes a separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. Coverage follows the canonical outline: Tabuk, delegations and Farewell Pilgrimage. The source register explicitly distinguishes individual Hadith reports from composite sermon texts. A07 parent-course drafting progress: **14/16 (87.5%)**. Review and publication gates remain open; D-03/D-04 are not approved.
