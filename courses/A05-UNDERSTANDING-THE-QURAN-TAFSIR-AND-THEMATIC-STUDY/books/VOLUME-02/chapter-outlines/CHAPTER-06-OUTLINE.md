@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 6
 - **Target Learner:** 14–25; adult edition
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** First Editorial Draft — manuscript, answer key, source register and two original SVGs committed
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: First editorial draft created.** The Urdu-first manuscript, separate teacher answer key, chapter source register and two original non-depictive SVGs are committed. Printed-source collation, specialist Tafsir / Hadith / Fiqh review, Urdu proofreading, educational review and publication approval remain outstanding. No scholarly approval is implied.
 
 ## Chapter Purpose
 
@@ -91,12 +91,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: FIRST EDITORIAL DRAFT COMMITTED
+- Source collation: ONLINE LOCATORS RECORDED; PRINTED EDITION COLLATION PENDING
+- Scholarly review: NOT STARTED
+- Educational review: NOT STARTED
+- Editorial review: NOT STARTED
+- Publication: NOT APPROVED
 
 ## Editorial Notes
 
@@ -104,3 +104,11 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+## Committed draft records
+
+- [Urdu-first manuscript](../chapters/CHAPTER-06-SURAH-LUQMAN-WISDOM-AND-FAMILY-EDUCATION.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Chapter source register](../reviews/CHAPTER-06-SOURCE-REGISTER_v1.0.md)
+- [Luqman's counsel ladder](../assets/A05-V02-CH06-LUQMAN-COUNSEL-LADDER.svg)
+- [Parent-child conversation guide](../assets/A05-V02-CH06-PARENT-CHILD-CONVERSATION-GUIDE.svg)
