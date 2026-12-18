@@ -2,7 +2,7 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A07
 
-This is the A07 course architecture and manuscript workspace. Chapters 01–02 now have first editorial drafts, separate answer keys, initial source registers and two original SVG visuals each. These are working drafts, not scholar-approved or publication-ready material.
+This is the A07 course architecture and manuscript workspace. Chapters 01–03 now have first editorial drafts, separate answer keys, initial source registers and two original SVG visuals each. These are working drafts, not scholar-approved or publication-ready material.
 
 ## Documents
 
@@ -11,7 +11,7 @@ This is the A07 course architecture and manuscript workspace. Chapters 01–02 n
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
 
-- [Volume I — Before Revelation to Hijrah](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) · [Chapter index and Chapter 01 package](books/VOLUME-01/chapters/README.md) (Chapters 01–02 first drafts; 7 remaining outlines)
+- [Volume I — Before Revelation to Hijrah](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) · [Chapter index and Chapter 01 package](books/VOLUME-01/chapters/README.md) (Chapters 01–03 first drafts; 6 remaining outlines)
 - [Volume II — Madinah, Leadership and the Prophetic Mission](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (5 chapter outlines)
 - [Volume III — Shama'il, Character and Prophetic Guidance](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (2 chapter outlines)
 
@@ -20,7 +20,7 @@ This is the A07 course architecture and manuscript workspace. Chapters 01–02 n
 - Core textbook: *Muhammad ﷺ: The Messenger, His Life, His Character and His Mission*
 - Planned volumes: 3 · Planned chapters: 16
 - Target age: 10–25 · Prerequisites: Basic Islamic foundations
-- Status: **In progress — Chapters 01–02 first editorial drafts; review gates open**
+- Status: **In progress — Chapters 01–03 first editorial drafts; review gates open**
 
 ## How to proceed
 
