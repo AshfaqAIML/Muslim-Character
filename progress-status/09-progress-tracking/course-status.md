@@ -419,3 +419,8 @@ Chapter 06 — *Persecution and Patience in Makkah* — first Urdu editorial man
 
 
 A07 update — 18 December 2026: Chapter 07 — Migration to Abyssinia — manuscript, answer key, source register and two non-depictive SVGs committed and verified on main. A07 parent-course progress is 7/16 (43.75%). The separate YE-03 child edition remains excluded from this count. Review and publication gates remain open.
+
+
+## A07 — Chapter 08 update — 18 December 2026
+
+Chapter 08 — *The Isra and Mi'raj* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG diagrams committed and verified on `main`. A07 parent-course first drafts: **8/16 (50%)**; 16 original SVG visuals. Chapter 09 — *The Pledges of Aqabah and Hijrah* — is the next drafting task. Printed-source collation, qualified scholarly review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain outstanding. D-03/D-04 remain unresolved.
