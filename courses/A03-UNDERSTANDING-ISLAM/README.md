@@ -50,6 +50,12 @@ A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ا�
 - [Chapter 4 — احسان: عبادت، اخلاص اور اللہ کی نگرانی کا شعور](./chapters/CHAPTER-04-THE-MEANING-OF-IHSAN.md)
 - [Chapter 4 teacher answer key](./chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
 - [Chapter 4 visual — Meaning of Ihsan](./assets/A03-CH04-MEANING-OF-IHSAN.svg)
+- [Chapter 5 — اسلام کے پانچ ارکان](./chapters/CHAPTER-05-THE-FIVE-PILLARS-OF-ISLAM.md)
+- [Chapter 5 teacher answer key](./chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Chapter 5 visual — Five Pillars of Islam](./assets/A03-CH05-FIVE-PILLARS-OF-ISLAM.svg)
+- [Chapter 6 — شریعت: انسانی زندگی کے لیے الٰہی رہنمائی](./chapters/CHAPTER-06-SHARIAH-DIVINE-GUIDANCE.md)
+- [Chapter 6 teacher answer key](./chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Chapter 6 visual — Shariah and its fields](./assets/A03-CH06-SHARIAH-GUIDANCE.svg)
 - [Visual asset register](./assets/README.md)
 
 ## Teaching and age adaptation
@@ -83,7 +89,7 @@ A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ا�
 
 Continue the twelve chapters in the [chapter index](./chapters/README.md) in the same order as the Master Curriculum Catalogue. Each chapter requires a full Urdu manuscript, a separate teacher-facing answer key, chapter-end references and an original non-depictive visual where it improves learning.
 
-**Next chapter:** Chapter 5 — اسلام کے پانچ ارکان.
+**Next chapter:** Chapter 7 — فقہ: اسلامی احکام کو سمجھنا اور ان کا اطلاق.
 
 
 ## Architecture documents (planning)

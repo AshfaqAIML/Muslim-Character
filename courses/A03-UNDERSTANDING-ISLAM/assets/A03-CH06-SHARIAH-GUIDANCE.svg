@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">شریعت: انسانی زندگی کے لیے الٰہی رہنمائی</title>
+<desc id="desc">مرکزی رہنمائی کے دائرے سے چھ شعبے نکلتے ہیں: عقیدہ، عبادت، اخلاق، معاملات، خاندان و معاشرت، اور عدل و حقوق۔ نچلے حصے میں شریعت اور فقہ کے ابتدائی فرق اور پانچ معروف مقاصد کی یاد دہانی ہے۔</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f5ed"/><stop offset="1" stop-color="#e8efec"/></linearGradient>
+ <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#193f39"/><stop offset="1" stop-color="#32675b"/></linearGradient>
+ <style>
+ .u{font-family:"Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#1e4239}
+ .h{font-size:38px;font-weight:700;fill:#fff}
+ .sub{font-size:20px;fill:#eaf5ef}
+ .t{font-size:25px;font-weight:700}
+ .b{font-size:18px}
+ .s{font-size:16px;fill:#536b61}
+ .panel{fill:#fff;stroke:#a9c2b5;stroke-width:2}
+ </style>
+</defs>
+<rect width="1200" height="820" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="116" rx="28" fill="url(#head)"/>
+<text x="600" y="58" text-anchor="middle" class="u h">شریعت: انسانی زندگی کے لیے الٰہی رہنمائی</text>
+<text x="600" y="91" text-anchor="middle" class="u sub">اللہ تعالیٰ کی ہدایت • بندگی • اخلاق • حقوق</text>
+<rect x="405" y="140" width="390" height="90" rx="18" fill="#244e43"/>
+<text x="600" y="178" text-anchor="middle" class="u t" style="fill:#fff">الٰہی ہدایت</text>
+<text x="600" y="208" text-anchor="middle" class="u b" style="fill:#f0f6f1">قرآن و سنت کی رہنمائی</text>
+<g stroke="#8eaa9d" stroke-width="4" fill="none" stroke-linecap="round">
+ <path d="M600 230 V260 H205 V292"/>
+ <path d="M600 260 H795 V292"/>
+ <path d="M600 260 H995 V292"/>
+ <path d="M600 260 H405 V492"/>
+ <path d="M600 260 V492"/>
+ <path d="M600 260 H995 V492"/>
+</g>
+<g>
+ <rect x="75" y="292" width="260" height="150" rx="18" class="panel"/>
+ <text x="205" y="340" text-anchor="middle" class="u t">عقیدہ و ایمان</text>
+ <text x="205" y="379" text-anchor="middle" class="u b">اللہ تعالیٰ پر ایمان</text>
+ <text x="205" y="410" text-anchor="middle" class="u s">دینی بنیاد</text>
+
+ <rect x="470" y="292" width="260" height="150" rx="18" class="panel"/>
+ <text x="600" y="340" text-anchor="middle" class="u t">عبادات</text>
+ <text x="600" y="379" text-anchor="middle" class="u b">نماز، روزہ، زکوٰۃ، حج</text>
+ <text x="600" y="410" text-anchor="middle" class="u s">بندگی اور اطاعت</text>
+
+ <rect x="865" y="292" width="260" height="150" rx="18" class="panel"/>
+ <text x="995" y="340" text-anchor="middle" class="u t">اخلاق و کردار</text>
+ <text x="995" y="379" text-anchor="middle" class="u b">سچائی، امانت، عدل</text>
+ <text x="995" y="410" text-anchor="middle" class="u s">حسنِ سلوک</text>
+
+ <rect x="75" y="492" width="260" height="150" rx="18" class="panel"/>
+ <text x="205" y="540" text-anchor="middle" class="u t">معاملات</text>
+ <text x="205" y="579" text-anchor="middle" class="u b">خرید و فروخت، قرض</text>
+ <text x="205" y="610" text-anchor="middle" class="u s">دیانت اور مالی حقوق</text>
+
+ <rect x="470" y="492" width="260" height="150" rx="18" class="panel"/>
+ <text x="600" y="540" text-anchor="middle" class="u t">خاندان و معاشرت</text>
+ <text x="600" y="579" text-anchor="middle" class="u b">والدین، رشتہ دار، پڑوسی</text>
+ <text x="600" y="610" text-anchor="middle" class="u s">حقوق و ذمہ داریاں</text>
+
+ <rect x="865" y="492" width="260" height="150" rx="18" class="panel"/>
+ <text x="995" y="540" text-anchor="middle" class="u t">عدل و حقوق</text>
+ <text x="995" y="579" text-anchor="middle" class="u b">انصاف اور امانت</text>
+ <text x="995" y="610" text-anchor="middle" class="u s">ظلم سے بچاؤ</text>
+</g>
+<rect x="70" y="674" width="1060" height="100" rx="18" fill="#244e43"/>
+<text x="600" y="711" text-anchor="middle" class="u t" style="fill:#fff">شریعت اور فقہ: تعلق ہے، مگر دونوں ایک اصطلاح نہیں</text>
+<text x="600" y="746" text-anchor="middle" class="u b" style="fill:#f0f6f1">شریعت: الٰہی ہدایت  •  فقہ: عملی احکام کا علمی فہم و استنباط</text>
+</svg>

@@ -4,7 +4,7 @@
 **Book:** *Living Islam: The Foundations, Structure and Practice of the Muslim Faith*  
 **Urdu working title:** اسلام کی سمجھ: شریعت، فقہ، ایمان اور احسان  
 **Academic level:** Foundation II–Intermediate · Ages 11–19  
-**Status:** 4 / 12 first editorial drafts
+**Status:** 6 / 12 first editorial drafts
 
 | Chapter | Urdu title | Manuscript | Separate answer key | Status |
 |---:|---|---|---|---|
@@ -12,8 +12,8 @@
 | 02 | اسلام کا مفہوم اور بنیادی ڈھانچہ | [Chapter 2](./CHAPTER-02-THE-MEANING-OF-ISLAM.md) | [Key](./answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial draft |
 | 03 | ایمان: عقیدہ اور باطنی یقین | [Chapter 3](./CHAPTER-03-THE-MEANING-OF-IMAN.md) | [Key](./answer-keys/CHAPTER-03-ANSWER-KEY.md) | First editorial draft |
 | 04 | احسان: عبادت، اخلاص اور اللہ کی نگرانی کا شعور | [Chapter 4](./CHAPTER-04-THE-MEANING-OF-IHSAN.md) | [Key](./answer-keys/CHAPTER-04-ANSWER-KEY.md) | First editorial draft |
-| 05 | اسلام کے پانچ ارکان | Planned | Planned | Not started |
-| 06 | شریعت: انسانی زندگی کے لیے الٰہی رہنمائی | Planned | Planned | Not started |
+| 05 | اسلام کے پانچ ارکان | [Chapter 5](./CHAPTER-05-THE-FIVE-PILLARS-OF-ISLAM.md) | [Key](./answer-keys/CHAPTER-05-ANSWER-KEY.md) | First editorial draft |
+| 06 | شریعت: انسانی زندگی کے لیے الٰہی رہنمائی | [Chapter 6](./CHAPTER-06-SHARIAH-DIVINE-GUIDANCE.md) | [Key](./answer-keys/CHAPTER-06-ANSWER-KEY.md) | First editorial draft |
 | 07 | فقہ: اسلامی احکام کو سمجھنا اور ان کا اطلاق | Planned | Planned | Not started |
 | 08 | اہلِ سنت مسلمان فقہی مذاہب کی پیروی کیوں کرتے ہیں؟ | Planned | Planned | Not started |
 | 09 | فقہ حنفی کا تعارف | Planned | Planned | Not started |
