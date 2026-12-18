@@ -1,12 +1,12 @@
 # A07 — Volume I Chapter Index
 
 **Volume theme:** Before Revelation to Hijrah  
-**Status:** Chapter 01 first editorial draft created; remaining chapters are outline-only. The proposed volume allocation remains subject to D-03.
+**Status:** Chapters 01–02 have first editorial drafts, separate answer keys, initial source registers and two original SVG visuals each. Chapters 03–09 remain outline-only. The proposed volume allocation remains subject to D-03.
 
 | Chapter | Official title | Manuscript | Answer key | Source register | Visuals |
 |---:|---|---|---|---|---|
 | 01 | Arabia Before the Prophetic Mission | [Chapter 01](CHAPTER-01-ARABIA-BEFORE-THE-PROPHETIC-MISSION.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Regional orientation map](../visuals/CHAPTER-01-ARABIA-REGIONAL-ORIENTATION.svg) · [Tribal society and trade diagram](../visuals/CHAPTER-01-TRIBAL-SOCIETY-AND-TRADE-DIAGRAM.svg) |
-| 02 | The Birth and Early Life of Muhammad ﷺ | Outline only | — | — | — |
+| 02 | The Birth and Early Life of Muhammad ﷺ | [Chapter 02](CHAPTER-02-BIRTH-AND-EARLY-LIFE-OF-MUHAMMAD.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Timeline](visuals/CHAPTER-02-BIRTH-TO-REVELATION-TIMELINE.svg) · [Hijaz schematic](visuals/CHAPTER-02-MAKKAH-AND-HIJAZ-SCHEMATIC-MAP.svg) |
 | 03 | Marriage to Khadijah رضي الله عنها | Outline only | — | — | — |
 | 04 | The First Revelation | Outline only | — | — | — |
 | 05 | The Early Muslim Community | Outline only | — | — | — |
@@ -14,6 +14,14 @@
 | 07 | Migration to Abyssinia | Outline only | — | — | — |
 | 08 | The Isra and Mi'raj | Outline only | — | — | — |
 | 09 | The Pledges of Aqabah and Hijrah | Outline only | — | — | — |
+
+## Review status for Chapter 02
+
+- Manuscript: first Urdu editorial draft; not scholar-approved.
+- Source register: initial research register; printed-source collation incomplete.
+- Answer key: first draft; educational review pending.
+- Visuals: two original non-depictive SVGs; timeline ages are approximate and map is schematic.
+- Publication: not approved.
 
 ## Review status for Chapter 01
 
