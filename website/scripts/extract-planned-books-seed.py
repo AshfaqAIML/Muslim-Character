@@ -312,10 +312,11 @@ def build_pathway_books(pathway_rows: list[dict]) -> list[dict]:
     for row in pathway_rows:
         code = row["code"]
         if code in SKIP_CODES:
-            if code == "YE-03":
-                # consume the retired placeholder's order slot (101) so
-                # every later pathway edition keeps its catalogue order;
-                # the real YE-03 book (ye03-book.ts) holds order 101.
+            if code in ("YE-03", "YE-04"):
+                # consume the retired placeholder's order slot so every
+                # later pathway edition keeps its catalogue order; the
+                # real books (ye03-book.ts / ye04-book.ts) hold orders
+                # 101 and 102 respectively.
                 order += 1
             continue
         prefix = code.split("-")[0]

@@ -3488,7 +3488,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "The Good Muslim: Manners and Beautiful Character is a proposed Young Explorers (ages 7–10) textbook listed in the age-based pathways catalogue for Year One, Term Four, with the stated focus “Akhlaq and Adab”. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": null,
     "pathwayCode": "YE",
-    "order": 102,
+    "order": 103,
     "chapters": []
   },
   {
@@ -3500,7 +3500,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "My First Salah and Worship Workbook is a proposed Young Explorers (ages 7–10) textbook listed in the age-based pathways catalogue for Year Two, Term One, with the stated focus “Prayer and worship”. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": null,
     "pathwayCode": "YE",
-    "order": 103,
+    "order": 104,
     "chapters": []
   },
   {
@@ -3512,7 +3512,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "My Family, My Responsibilities is a proposed Young Explorers (ages 7–10) textbook listed in the age-based pathways catalogue for Year Two, Term Two, with the stated focus “Family relationships”. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": null,
     "pathwayCode": "YE",
-    "order": 104,
+    "order": 105,
     "chapters": []
   },
   {
@@ -3524,7 +3524,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Little Deeds, Big Rewards is a proposed Young Explorers (ages 7–10) textbook listed in the age-based pathways catalogue for Year Two, Term Three, with the stated focus “Good deeds and community responsibility”. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": null,
     "pathwayCode": "YE",
-    "order": 105,
+    "order": 106,
     "chapters": []
   },
   {
@@ -3536,7 +3536,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Understanding My Muslim Identity is a proposed Growing Muslims (ages 11–13) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) B05. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "B05",
     "pathwayCode": "GM",
-    "order": 106,
+    "order": 107,
     "chapters": []
   },
   {
@@ -3548,7 +3548,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "The Foundations of Muslim Belief is a proposed Growing Muslims (ages 11–13) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) A02. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "A02",
     "pathwayCode": "GM",
-    "order": 107,
+    "order": 108,
     "chapters": []
   },
   {
@@ -3560,7 +3560,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Introduction to the Qur'an is a proposed Growing Muslims (ages 11–13) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) A04. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "A04",
     "pathwayCode": "GM",
-    "order": 108,
+    "order": 109,
     "chapters": []
   },
   {
@@ -3572,7 +3572,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Learning From the Sunnah is a proposed Growing Muslims (ages 11–13) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) A06 (introductory edition). This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "A06",
     "pathwayCode": "GM",
-    "order": 109,
+    "order": 110,
     "chapters": []
   },
   {
@@ -3584,7 +3584,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Salah, Taharah and Everyday Fiqh is a proposed Growing Muslims (ages 11–13) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) A08. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "A08",
     "pathwayCode": "GM",
-    "order": 110,
+    "order": 111,
     "chapters": []
   },
   {
@@ -3596,7 +3596,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "The Companions of the Prophet ﷺ is a proposed Growing Muslims (ages 11–13) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) E01 (age-specific edition). This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "E01",
     "pathwayCode": "GM",
-    "order": 111,
+    "order": 112,
     "chapters": []
   },
   {
@@ -3608,7 +3608,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Truthfulness, Friendship and Responsibility is a proposed Growing Muslims (ages 11–13) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) B01, B02. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "B01",
     "pathwayCode": "GM",
-    "order": 112,
+    "order": 113,
     "chapters": []
   },
   {
@@ -3620,7 +3620,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Growing Up: Body, Privacy and Responsibility is a proposed Growing Muslims (ages 11–13) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) C05. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "C05",
     "pathwayCode": "GM",
-    "order": 113,
+    "order": 114,
     "chapters": []
   },
   {
@@ -3632,7 +3632,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "My Digital Life and Islamic Manners is a proposed Growing Muslims (ages 11–13) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) D05 (introductory edition). This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "D05",
     "pathwayCode": "GM",
-    "order": 114,
+    "order": 115,
     "chapters": []
   },
   {
@@ -3644,7 +3644,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Understanding Faith and Aqeedah is a proposed Muslim Teens (ages 14–17) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) A01, A02. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "A01",
     "pathwayCode": "MT",
-    "order": 115,
+    "order": 116,
     "chapters": []
   },
   {
@@ -3656,7 +3656,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Understanding the Qur'an and Its Guidance is a proposed Muslim Teens (ages 14–17) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) A04, A05. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "A04",
     "pathwayCode": "MT",
-    "order": 116,
+    "order": 117,
     "chapters": []
   },
   {
@@ -3668,7 +3668,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "The Sunnah and the Prophetic Example is a proposed Muslim Teens (ages 14–17) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) A06, A07. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "A06",
     "pathwayCode": "MT",
-    "order": 117,
+    "order": 118,
     "chapters": []
   },
   {
@@ -3680,7 +3680,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Islamic Worship and Hanafi Fiqh is a proposed Muslim Teens (ages 14–17) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) A08. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "A08",
     "pathwayCode": "MT",
-    "order": 118,
+    "order": 119,
     "chapters": []
   },
   {
@@ -3692,7 +3692,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "The Muslim Personality: Akhlaq and Tazkiyah is a proposed Muslim Teens (ages 14–17) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) B01, B03. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "B01",
     "pathwayCode": "MT",
-    "order": 119,
+    "order": 120,
     "chapters": []
   },
   {
@@ -3704,7 +3704,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Identity, Purpose and the Challenges of Youth is a proposed Muslim Teens (ages 14–17) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) B05. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "B05",
     "pathwayCode": "MT",
-    "order": 120,
+    "order": 121,
     "chapters": []
   },
   {
@@ -3716,7 +3716,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Emotional Maturity and Relationships is a proposed Muslim Teens (ages 14–17) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) B06. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "B06",
     "pathwayCode": "MT",
-    "order": 121,
+    "order": 122,
     "chapters": []
   },
   {
@@ -3728,7 +3728,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Islam, Science and Modern Knowledge is a proposed Muslim Teens (ages 14–17) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) D01, D02. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "D01",
     "pathwayCode": "MT",
-    "order": 122,
+    "order": 123,
     "chapters": []
   },
   {
@@ -3740,7 +3740,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Questions of Faith and Contemporary Ideas is a proposed Muslim Teens (ages 14–17) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) D03, D04. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "D03",
     "pathwayCode": "MT",
-    "order": 123,
+    "order": 124,
     "chapters": []
   },
   {
@@ -3752,7 +3752,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Social Media, Gaming and Artificial Intelligence is a proposed Muslim Teens (ages 14–17) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) D05. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "D05",
     "pathwayCode": "MT",
-    "order": 124,
+    "order": 125,
     "chapters": []
   },
   {
@@ -3764,7 +3764,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Islamic History and Civilisation is a proposed Muslim Teens (ages 14–17) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) E01, E04. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "E01",
     "pathwayCode": "MT",
-    "order": 125,
+    "order": 126,
     "chapters": []
   },
   {
@@ -3776,7 +3776,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Friendship, Modesty and Responsible Relationships is a proposed Muslim Teens (ages 14–17) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) B02, C05. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "B02",
     "pathwayCode": "MT",
-    "order": 126,
+    "order": 127,
     "chapters": []
   },
   {
@@ -3788,7 +3788,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Muslim Women and Men: Rights and Responsibilities is a proposed Muslim Teens (ages 14–17) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) C06, C07. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "C06",
     "pathwayCode": "MT",
-    "order": 127,
+    "order": 128,
     "chapters": []
   },
   {
@@ -3800,7 +3800,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Advanced Aqeedah and Sunni Theology is a proposed Young Adult Muslims (ages 18–24) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) A01, A02. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "A01",
     "pathwayCode": "YA",
-    "order": 128,
+    "order": 129,
     "chapters": []
   },
   {
@@ -3812,7 +3812,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Qur'anic Sciences and Thematic Tafsir is a proposed Young Adult Muslims (ages 18–24) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) A04, A05. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "A04",
     "pathwayCode": "YA",
-    "order": 129,
+    "order": 130,
     "chapters": []
   },
   {
@@ -3824,7 +3824,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Hadith Studies and Sunnah Methodology is a proposed Young Adult Muslims (ages 18–24) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) A06. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "A06",
     "pathwayCode": "YA",
-    "order": 130,
+    "order": 131,
     "chapters": []
   },
   {
@@ -3836,7 +3836,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Hanafi Fiqh and Legal Reasoning is a proposed Young Adult Muslims (ages 18–24) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) A08. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "A08",
     "pathwayCode": "YA",
-    "order": 131,
+    "order": 132,
     "chapters": []
   },
   {
@@ -3848,7 +3848,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Seerah, Shama'il and Prophetic Leadership is a proposed Young Adult Muslims (ages 18–24) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) A07. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "A07",
     "pathwayCode": "YA",
-    "order": 132,
+    "order": 133,
     "chapters": []
   },
   {
@@ -3860,7 +3860,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Tazkiyah and Spiritual Development is a proposed Young Adult Muslims (ages 18–24) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) B03, B04. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "B03",
     "pathwayCode": "YA",
-    "order": 133,
+    "order": 134,
     "chapters": []
   },
   {
@@ -3872,7 +3872,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Islamic Philosophy and Critical Thinking is a proposed Young Adult Muslims (ages 18–24) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) D03. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "D03",
     "pathwayCode": "YA",
-    "order": 134,
+    "order": 135,
     "chapters": []
   },
   {
@@ -3884,7 +3884,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Islam, Science and Modern Civilisation is a proposed Young Adult Muslims (ages 18–24) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) D01, D02, E04. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "D01",
     "pathwayCode": "YA",
-    "order": 135,
+    "order": 136,
     "chapters": []
   },
   {
@@ -3896,7 +3896,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Contemporary Questions and Intellectual Challenges is a proposed Young Adult Muslims (ages 18–24) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) D04, D05, D06. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "D04",
     "pathwayCode": "YA",
-    "order": 136,
+    "order": 137,
     "chapters": []
   },
   {
@@ -3908,7 +3908,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Muslim Marriage and Family Education is a proposed Young Adult Muslims (ages 18–24) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) C01, C02. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "C01",
     "pathwayCode": "YA",
-    "order": 137,
+    "order": 138,
     "chapters": []
   },
   {
@@ -3920,7 +3920,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Parenting and Family Tarbiyah is a proposed Young Adult Muslims (ages 18–24) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) C03, C04, C05. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "C03",
     "pathwayCode": "YA",
-    "order": 138,
+    "order": 139,
     "chapters": []
   },
   {
@@ -3932,7 +3932,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Muslim Women's and Men's Responsibilities is a proposed Young Adult Muslims (ages 18–24) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) C06, C07. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "C06",
     "pathwayCode": "YA",
-    "order": 139,
+    "order": 140,
     "chapters": []
   },
   {
@@ -3944,7 +3944,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Halal Livelihood and Professional Ethics is a proposed Young Adult Muslims (ages 18–24) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) D07. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "D07",
     "pathwayCode": "YA",
-    "order": 140,
+    "order": 141,
     "chapters": []
   },
   {
@@ -3956,7 +3956,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Islamic History and Scholarly Heritage is a proposed Young Adult Muslims (ages 18–24) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) E01–E05. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "E01",
     "pathwayCode": "YA",
-    "order": 141,
+    "order": 142,
     "chapters": []
   },
   {
@@ -3968,7 +3968,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Islamic Leadership and Community Development is a proposed Young Adult Muslims (ages 18–24) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) E06, E07. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "E06",
     "pathwayCode": "YA",
-    "order": 142,
+    "order": 143,
     "chapters": []
   },
   {
@@ -3980,7 +3980,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Reconnecting With Allah and Islamic Foundations is a proposed Adult and Family Education (adults and families) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) A01–A03. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "A01",
     "pathwayCode": "AF",
-    "order": 143,
+    "order": 144,
     "chapters": []
   },
   {
@@ -3992,7 +3992,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Qur'an and Sunnah in Everyday Life is a proposed Adult and Family Education (adults and families) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) A04–A06. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "A04",
     "pathwayCode": "AF",
-    "order": 144,
+    "order": 145,
     "chapters": []
   },
   {
@@ -4004,7 +4004,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "The Prophetic Home and Family Character is a proposed Adult and Family Education (adults and families) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) A07, B01, B02. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "A07",
     "pathwayCode": "AF",
-    "order": 145,
+    "order": 146,
     "chapters": []
   },
   {
@@ -4016,7 +4016,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Tazkiyah and Spiritual Growth for Adults is a proposed Adult and Family Education (adults and families) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) B03, B04. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "B03",
     "pathwayCode": "AF",
-    "order": 146,
+    "order": 147,
     "chapters": []
   },
   {
@@ -4028,7 +4028,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Preparing for a Healthy Muslim Marriage is a proposed Adult and Family Education (adults and families) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) C01. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "C01",
     "pathwayCode": "AF",
-    "order": 147,
+    "order": 148,
     "chapters": []
   },
   {
@@ -4040,7 +4040,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Marriage, Mutual Rights and Responsibilities is a proposed Adult and Family Education (adults and families) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) C02. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "C02",
     "pathwayCode": "AF",
-    "order": 148,
+    "order": 149,
     "chapters": []
   },
   {
@@ -4052,7 +4052,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Raising the Muslim Generation is a proposed Adult and Family Education (adults and families) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) C03. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "C03",
     "pathwayCode": "AF",
-    "order": 149,
+    "order": 150,
     "chapters": []
   },
   {
@@ -4064,7 +4064,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Motherhood and Fatherhood is a proposed Adult and Family Education (adults and families) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) C04. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "C04",
     "pathwayCode": "AF",
-    "order": 150,
+    "order": 151,
     "chapters": []
   },
   {
@@ -4076,7 +4076,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Understanding Children and Adolescents is a proposed Adult and Family Education (adults and families) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) C05. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "C05",
     "pathwayCode": "AF",
-    "order": 151,
+    "order": 152,
     "chapters": []
   },
   {
@@ -4088,7 +4088,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Women's Islamic Education is a proposed Adult and Family Education (adults and families) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) C06. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "C06",
     "pathwayCode": "AF",
-    "order": 152,
+    "order": 153,
     "chapters": []
   },
   {
@@ -4100,7 +4100,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Men's Responsibilities and Family Leadership is a proposed Adult and Family Education (adults and families) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) C07. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "C07",
     "pathwayCode": "AF",
-    "order": 153,
+    "order": 154,
     "chapters": []
   },
   {
@@ -4112,7 +4112,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Family Fiqh and Everyday Questions is a proposed Adult and Family Education (adults and families) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) A08, C01, C02. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "A08",
     "pathwayCode": "AF",
-    "order": 154,
+    "order": 155,
     "chapters": []
   },
   {
@@ -4124,7 +4124,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Digital Parenting and Modern Family Challenges is a proposed Adult and Family Education (adults and families) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) D05, B06. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "D05",
     "pathwayCode": "AF",
-    "order": 155,
+    "order": 156,
     "chapters": []
   },
   {
@@ -4136,7 +4136,7 @@ export const plannedBooks: PlannedBookSeed[] = [
     "description": "Community Education and Mentorship is a proposed Adult and Family Education (adults and families) textbook listed in the age-based pathways catalogue, mapped to source parent course(s) E06, E07. This library entry is a catalogue placeholder: no specification, manuscript or chapter outline exists yet, so nothing here is readable teaching material.",
     "courseCode": "E06",
     "pathwayCode": "AF",
-    "order": 156,
+    "order": 157,
     "chapters": []
   }
 ];
