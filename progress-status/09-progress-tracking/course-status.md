@@ -20,9 +20,9 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 9 | A03, A05, A06, A07, YE-01, A02, YE-03, YE-04 and YE-05; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 92 | 10 A03 + 13 A05 + 14 A06 + 2 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
-| Separate chapter answer keys | 92 | Matching the 92 current chapter manuscripts |
-| Chapters not yet drafted in these nine workspaces | 7 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 2 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
+| Chapter manuscripts across these workspaces | 93 | 10 A03 + 13 A05 + 14 A06 + 3 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
+| Separate chapter answer keys | 93 | Matching the 93 current chapter manuscripts |
+| Chapters not yet drafted in these nine workspaces | 6 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 3 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
 | Books ready for publication | 0 | All eight manuscript workspaces have open quality or publication gates |
 
 <text> </text>
@@ -45,7 +45,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | A04 — Qur'anic Sciences | 1 | No manuscript workspace found | 0 / planned | Planned |
 | [A05 — Tafsir and Thematic Study](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/README.md) | 3 | Volume I Chapters 01–04, Volume II Chapters 05–08 and Volume III Chapters 09–13 drafts, separate answer keys, source registers and twenty-six original SVGs | 13 / 13 | First-draft set complete; source and specialist review required |
 | [A06 — Hadith and Sunnah](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/README.md) | 2 | Volume I Chapters 01–06 and Volume II Chapters 07–14 manuscripts, separate keys, source registers and twenty-eight original SVGs | 14 / 14 | First-draft set complete; print collation and specialist review pending |
-| [A07 — The Life of Prophet Muhammad ﷺ: Seerah and Shama'il](../../courses/A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/README.md) | 3 | Parent course: 16 outlines; Chapters 01–02 manuscripts, separate keys, initial source registers and four SVG visuals. YE-03 remains a separate child edition (12/12 first drafts, paused). | 2 / 16 parent-course chapters | Chapters 01–02 first editorial drafts; D-03/D-04 remain open; printed-source and specialist review required |
+| [A07 — The Life of Prophet Muhammad ﷺ: Seerah and Shama'il](../../courses/A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/README.md) | 3 | Parent course: 16 outlines; Chapters 01–03 manuscripts, separate keys, initial source registers and six SVG visuals. YE-03 remains a separate child edition (12/12 first drafts, paused). | 3 / 16 parent-course chapters | Chapters 01–03 first editorial drafts; D-03/D-04 remain open; printed-source and specialist review required |
 | A08 — Hanafi Fiqh | 3 | No manuscript workspace found | 0 / planned | Planned |
 
 ### School B — Character, Spirituality and Personal Development
@@ -395,7 +395,7 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 A06 Volume II Chapter 14 — Applying the Sunnah Responsibly — first Urdu editorial manuscript, separate teacher answer key, chapter-specific source register and two original SVG visuals committed. A06 now stands at 14/14 manuscripts, 14/14 answer keys and 28 original visuals. Volume I's six-chapter and Volume II's eight-chapter first-draft passes are complete. Seven Hadith online locators and initial Hanafi fiqh references were reviewed; exact printed-edition collation, Qur'an/translation collation, qualified Hadith/Hanafi/Tafsir review, Urdu/Arabic proofreading and educational review remain open. No further A06 core chapter is planned.
 
-A05 Chapter 13 — Building a Qur'an-Centred Life — Urdu first editorial draft, separate teacher answer key, chapter-specific Qur'an / Tafsir / Hadith source register and two original SVG visuals committed. A05 now has 13/13 manuscripts, 13/13 separate answer keys and 26 original visuals across Chapters 01–13; the first-draft pass is complete and the next phase is printed-source collation and review. Across the nine active manuscript workspaces there are 92 manuscripts, 92 separate answer keys and 7 chapters not yet drafted. Printed-source collation, qualified scholarly review and editorial / age-level review remain open.
+A05 Chapter 13 — Building a Qur'an-Centred Life — Urdu first editorial draft, separate teacher answer key, chapter-specific Qur'an / Tafsir / Hadith source register and two original SVG visuals committed. A05 now has 13/13 manuscripts, 13/13 separate answer keys and 26 original visuals across Chapters 01–13; the first-draft pass is complete and the next phase is printed-source collation and review. Across the nine active manuscript workspaces there are 93 manuscripts, 93 separate answer keys and 6 chapters not yet drafted. Printed-source collation, qualified scholarly review and editorial / age-level review remain open.
 
 
 ## A07 — Chapter 01 update — 18 December 2026
@@ -406,3 +406,8 @@ A07 Chapter 01 — *Arabia Before the Prophetic Mission* — first Urdu editoria
 ## A07 — Chapter 02 update — 18 December 2026
 
 Chapter 02 — *The Birth and Early Life of Muhammad ﷺ* — first Urdu editorial manuscript, separate teacher answer key, initial source register and two original non-depictive SVG visuals committed to `main`. Source handling distinguishes Sahih Muslim 1162 (Monday birth report) and Sahih al-Bukhari 2262 (shepherding) from early Seerah reports. The exact lunar birth date and Common Era year are treated as disputed, not settled. Historical accounts concerning nursing, guardianship, Ḥilf al-Fuḍūl and Black Stone arbitration are explicitly labelled as Seerah reports pending printed-source collation. A07 parent-course progress: 2/16 first drafts; YE-03 remains a separate 12/12 paused child edition. D-03/D-04 and D-05/CAT-02 remain open. Scholarly, educational, safeguarding and editorial reviews are outstanding.
+
+
+## A07 — Chapter 03 update — 18 December 2026
+
+Chapter 03 — *Marriage to Khadijah رضي الله عنها* — first Urdu editorial manuscript, separate teacher answer key, initial source register and two original non-depictive SVG visuals committed to `main`. Source handling distinguishes Sahih al-Bukhari's first-revelation report and Bukhari/Muslim reports of the Prophet's ﷺ remembrance of Khadijah from early Seerah narratives about the commercial relationship, proposal, marriage and children. Her age at marriage and several chronology details are explicitly treated as disputed or requiring source collation. A07 parent-course progress: 3/16 first drafts; specialist review and publication approval remain outstanding.
