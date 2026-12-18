@@ -12,7 +12,7 @@ This document records work that remains open. A task is not complete merely beca
 - Link each task to its detailed course record where one exists.
 - Update the status and evidence before marking a task complete.
 - Do not describe an editorial draft as a final textbook, or as religiously verified or scholar-approved, without documented qualified review.
-- Current content-production focus: **YE-05 — The Good Muslim: Manners and Beautiful Character (Young Explorers, ages 7–10)**. YE-04 has all twelve first-draft chapters, answer keys and visuals; its remaining work is source collation and editorial/scholarly review. YE-03 remains paused with its handover saved.
+- Current content-production focus: **A03 — Understanding Islam: Shariah, Fiqh, Iman and Ihsan (School A, ages 11–19)**. YE-05 remains at 5/12 first-draft chapters, answer keys and visuals; YE-04 has all twelve first-draft chapters, answer keys and visuals and is at review gates. YE-03 remains paused with its handover saved.
 
 ### Status key
 
@@ -45,6 +45,31 @@ This document records work that remains open. A task is not complete merely beca
 | A02-09 | Complete final whole-course copy-edit, references, glossary, assessment and production checks. | OPEN | Approved final manuscript package and release checklist. |
 
 **Detailed records:** [A02 README](../../courses/A02-FOUNDATIONS-OF-IMAN/README.md) · [Completion status](../../courses/A02-FOUNDATIONS-OF-IMAN/A02-COMPLETION-STATUS_v1.0.md) · [Source edition lock and collation register](../../courses/A02-FOUNDATIONS-OF-IMAN/reviews/A02-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md) · [Consolidated reference register](../../courses/A02-FOUNDATIONS-OF-IMAN/reviews/A02-CONSOLIDATED-REFERENCE-REGISTER_v1.0.md)
+
+---
+
+## A03 — Understanding Islam: Shariah, Fiqh, Iman and Ihsan
+
+**Book:** *Living Islam: The Foundations, Structure and Practice of the Muslim Faith*  
+**School:** A — Foundations of Islam and Muslim Identity  
+**Academic level:** Foundation II–Intermediate · **Target age:** 11–19  
+**Prerequisites:** A01 and A02, or equivalent knowledge  
+**Folder:** `../../courses/A03-UNDERSTANDING-ISLAM/`  
+**Current position:** A03 workspace and one-volume, twelve-chapter specification created from the Master Curriculum Catalogue. Chapter 1 Urdu first draft, separate teacher answer key and one original SVG are committed. One of twelve chapter manuscripts and one of twelve answer keys are present. The working Sunni/Hanafi and South Asian Ahl-e-Sunnat/Barelvi scholarly framing is not yet formally ratified.
+
+| ID | Pending task | Status | Completion evidence |
+|---|---|---|---|
+| A03-01 | Establish the A03 workspace, scope, learning outcomes and exact twelve-chapter sequence from the Master Curriculum Catalogue. | COMPLETE — INITIAL SPECIFICATION | [A03 README](../../courses/A03-UNDERSTANDING-ISLAM/README.md), [book specification](../../courses/A03-UNDERSTANDING-ISLAM/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) and [chapter index](../../courses/A03-UNDERSTANDING-ISLAM/chapters/README.md). This is a working specification, not scholarly approval. |
+| A03-02 | Draft all twelve Urdu chapters with separate teacher-facing answer keys and chapter-end references. | IN PROGRESS — 1/12 | [Chapter index](../../courses/A03-UNDERSTANDING-ISLAM/chapters/README.md); Chapter 1 and its answer key are committed; eleven chapters remain. |
+| A03-03 | Create a chapter-level Qur'an, Hadith and classical-source register and check online locators. | IN PROGRESS — CHAPTER 1 LOCATORS RECORDED | [Scope and source plan](../../courses/A03-UNDERSTANDING-ISLAM/reviews/A03-SCOPE-AND-SOURCE-PLAN_v1.0.md). Online locator checks are preliminary and do not replace printed-source verification. |
+| A03-04 | Select exact Mushaf, Kanz-ul-Iman, Hadith and classical Fiqh/Usul editions; collate all quoted texts and translations. | NOT STARTED — EDITION DETAILS REQUIRED | Record publisher, printing, edition, translator, numbering system and inspected pages before claiming printed-source collation. |
+| A03-05 | Obtain qualified review of the Sunni/Hanafi orientation, Shariah/Fiqh terminology, Madhhab methodology and legal-reasoning chapters. | REVIEW REQUIRED | Named reviewers, credentials, scope, date, comments and resolution log; advisory-board ratification of the proposed institutional framing. |
+| A03-06 | Complete Urdu copy-edit, age adaptation for ages 11–13 and 14–19, and educational review. | NOT STARTED | Whole-course review report and documented corrections. |
+| A03-07 | Create original non-depictive educational visuals and maintain the asset register. | IN PROGRESS — CHAPTER 1 VISUAL CREATED | [A03 asset register](../../courses/A03-UNDERSTANDING-ISLAM/assets/README.md); one original SVG is committed. |
+| A03-08 | Develop the written examination, terminology assessment and Hanafi-school research presentation after the chapter set is stable. | NOT STARTED | Assessment blueprint, marking guide, answer key and reviewed tasks. |
+| A03-09 | Assemble the final manuscript and release package after all required gates. | NOT STARTED | Final bibliography, complete reviewed text, source register, scholarly and educational sign-off, version record and release checklist. |
+
+**Detailed records:** [A03 README](../../courses/A03-UNDERSTANDING-ISLAM/README.md) · [Book specification](../../courses/A03-UNDERSTANDING-ISLAM/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) · [Completion status](../../courses/A03-UNDERSTANDING-ISLAM/A03-COMPLETION-STATUS_v1.0.md) · [Scope and source plan](../../courses/A03-UNDERSTANDING-ISLAM/reviews/A03-SCOPE-AND-SOURCE-PLAN_v1.0.md)
 
 ---
 
@@ -182,13 +207,14 @@ This document records work that remains open. A task is not complete merely beca
 
 ## Current execution focus
 
-**YE-05 — The Good Muslim: Manners and Beautiful Character** is now the active Young Explorers content-production workstream (Year One · Term Four · Ages 7–10). It is a child-level edition drawing on B01 Akhlaq and B02 Adab; it does not replace the full parent-course textbooks. YE-04 has completed its twelve first-draft chapters, answer keys and visuals and has moved to review gates. YE-03 remains paused with its handover saved.
+**A03 — Understanding Islam: Shariah, Fiqh, Iman and Ihsan** is now the active School A parent-course content workstream (Foundation II–Intermediate · Ages 11–19). It follows the Master Curriculum Catalogue's twelve-chapter sequence. Chapter 1, its separate answer key and original SVG are committed. YE-05 remains a separate active pathway course at 5/12 first drafts; YE-04 has completed its twelve first-draft chapters, keys and visuals and has moved to review gates. YE-03 remains paused with its handover saved.
 
 
 ## Update log
 
 | Date | Update |
 |---|---|
+| 18 December 2026 | A03 — Understanding Islam workspace opened from the Master Curriculum Catalogue. Created the one-volume, twelve-chapter specification, Urdu Chapter 1 first draft, separate teacher answer key, original SVG, chapter index, scope/source plan and course status records. A03 is now the active School A parent-course workstream; Chapter 2 — اسلام کا مفہوم اور بنیادی ڈھانچہ — is next. |
 | 18 December 2026 | YE-05 Chapter 5 — استاد، علم اور اسکول کے آداب — and its separate teacher answer key and original SVG committed. YE-05 now has 5/12 chapter manuscripts, 5/12 answer keys and 5 original visuals; next is Chapter 6 — گفتگو، سلام اور زبان کی حفاظت. Online source locators recorded; printed-source collation and scholarly/editorial review remain open. |
 | 18 December 2026 | YE-05 Chapter 4 — والدین، بزرگوں اور گھر والوں کا احترام — and its separate teacher answer key and original SVG committed. YE-05 now has 4/12 chapter manuscripts, 4/12 answer keys and 4 original visuals; next is Chapter 5 — استاد، علم اور اسکول کے آداب. Online source locators recorded; printed-source collation and scholarly/editorial review remain open. |
 | 18 December 2026 | YE-05 Chapter 3 — سچائی، وعدہ اور امانت — and its separate teacher answer key and original SVG committed. YE-05 now has 3/12 chapter manuscripts, 3/12 answer keys and 3 original visuals; next is Chapter 4 — والدین، بزرگوں اور گھر والوں کا احترام. Online source locators recorded; print collation and scholarly/editorial review remain open. |
