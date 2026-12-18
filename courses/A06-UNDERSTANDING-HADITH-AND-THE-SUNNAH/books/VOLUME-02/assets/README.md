@@ -1,6 +1,6 @@
 # A06 Volume II — Visual Asset Register
 
-**Status:** Eight original teaching diagrams are registered across Chapters 07–10, with two for each chapter. Editorial, scholarly, accessibility and final print review remain pending.
+**Status:** Twelve original teaching diagrams are registered across Chapters 07–12, with two for each chapter. Editorial, scholarly, accessibility and final print review remain pending.
 
 | Asset | Chapter | Type | Purpose | Credit / rights |
 |---|---:|---|---|---|
@@ -27,3 +27,6 @@
 
 | [Commentary layers: text, attribution and explanation](./A06-V02-CH11-COMMENTARY-LAYERS.svg) | 11 | Original SVG | Separates the report's matn/isnad, compiler heading, translation, commentary, hashiya, editorial note and learner note; underscores attribution. | Original project-created educational visual; no copied images. |
 | [Responsible commentary-reading workflow](./A06-V02-CH11-READING-WORKFLOW.svg) | 11 | Original SVG | Seven steps from source identification and matn through sanad, translation, commentary, attribution and limited learner summary/referral. | Original project-created educational visual; no copied images. |
+
+| [Hadith scholar and jurist: distinct but connected tasks](./A06-V02-CH12-MUHADDITH-FAQIH-ROLES.svg) | 12 | Original SVG | Venn-style diagram distinguishing Hadith transmission/authentication from legal interpretation while showing their shared foundations and overlap. | Original project-created educational visual; no copied images. |
+| [Hanafi Usul reading sequence](./A06-V02-CH12-HANAFI-USUL-RULES.svg) | 12 | Original SVG | Six-step study scaffold from report identification and thubut/dalalah through wording, evidence comparison, reconciliation/tarjih and limits; explicitly not an automatic fatwa. | Original project-created educational visual; no copied images. |

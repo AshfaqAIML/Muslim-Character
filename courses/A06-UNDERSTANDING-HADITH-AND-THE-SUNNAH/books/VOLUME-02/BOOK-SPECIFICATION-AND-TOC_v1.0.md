@@ -52,9 +52,10 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 - Chapter 09 — Fabricated Narrations and Their Detection: first Urdu editorial draft, separate teacher key, source register and two original SVGs committed.
 - Chapter 10 — The Six Major Sunni Collections: first Urdu editorial draft, separate teacher key, source register and two original SVGs committed.
 - Chapter 11 — Understanding Hadith Commentaries: first Urdu editorial draft, separate teacher key, source register and two original SVGs committed.
-- Chapters 12–14: outline-only.
-- Volume II draft progress: 5 / 8 chapters.
-- Next chapter: Chapter 12 — Hadith and Hanafi Jurisprudential Reasoning.
+- Chapter 12 — Hadith and Hanafi Jurisprudential Reasoning: first Urdu editorial draft, separate teacher key, source register and two original SVGs committed.
+- Chapters 13–14: outline-only.
+- Volume II draft progress: 6 / 8 chapters.
+- Next chapter: Chapter 13 — How to Research and Cite a Hadith.
 
 See [Volume II chapter index](chapters/README.md) and [Volume II visual asset register](assets/README.md).
 

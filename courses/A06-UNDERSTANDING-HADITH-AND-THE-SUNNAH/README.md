@@ -26,6 +26,7 @@ This workspace contains the authoritative course architecture, volume specificat
 - [Chapter 09 Source Register](books/VOLUME-02/reviews/CHAPTER-09-SOURCE-REGISTER_v1.0.md)
 - [Chapter 10 Source Register](books/VOLUME-02/reviews/CHAPTER-10-SOURCE-REGISTER_v1.0.md)
 - [Chapter 11 Source Register](books/VOLUME-02/reviews/CHAPTER-11-SOURCE-REGISTER_v1.0.md)
+- [Chapter 12 Source Register](books/VOLUME-02/reviews/CHAPTER-12-SOURCE-REGISTER_v1.0.md)
 
 ## Quick facts
 
@@ -33,16 +34,16 @@ This workspace contains the authoritative course architecture, volume specificat
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 14–25; adult edition · Prerequisites: A02 and A03
 - Primary manuscript language: Urdu; Arabic for original religious texts with Urdu translation; English supplementary
-- Current A06 draft progress: 11 / 14 chapters; 11 / 14 separate answer keys; 22 original SVG visuals
+- Current A06 draft progress: 12 / 14 chapters; 12 / 14 separate answer keys; 24 original SVG visuals
 - Status: **First editorial draft started — source collation and review pending**
 
 ## Current production status
 
 **Volume I:** Chapters 01–06 have first Urdu editorial manuscripts, separate teacher answer keys, source registers and two original SVG visuals each. The Volume I first-draft pass is complete.
 
-**Volume II:** Chapters 07–11 now have first Urdu editorial manuscripts, separate teacher answer keys, chapter source registers and two original SVG diagrams each. Chapters 12–14 remain outline-only.
+**Volume II:** Chapters 07–12 now have first Urdu editorial manuscripts, separate teacher answer keys, chapter source registers and two original SVG diagrams each. Chapters 13–14 remain outline-only.
 
-Next chapter in sequence: **Volume II, Chapter 12 — Hadith and Hanafi Jurisprudential Reasoning.**
+Next chapter in sequence: **Volume II, Chapter 13 — How to Research and Cite a Hadith.**
 
 ## How to write a chapter here
 

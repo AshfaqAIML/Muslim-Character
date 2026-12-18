@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 14–25; adult edition
 - **Prerequisites:** A02 and A03
 - **Primary discipline:** Hadith studies and Sunnah
-- **Course status:** In progress — Volume I Chapters 01–06 first editorial drafts complete; Volume II Chapters 07–11 first drafts committed; 11/14 overall; print collation and review pending
+- **Course status:** In progress — Volume I Chapters 01–06 first editorial drafts complete; Volume II Chapters 07–12 first drafts committed; 12/14 overall; print collation and review pending
 
 ## Course Description
 
