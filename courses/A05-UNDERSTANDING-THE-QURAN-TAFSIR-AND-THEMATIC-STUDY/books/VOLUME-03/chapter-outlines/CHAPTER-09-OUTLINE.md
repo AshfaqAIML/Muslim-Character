@@ -9,9 +9,9 @@
 - **Volume:** III
 - **Chapter Number:** 9
 - **Target Learner:** 14–25; adult edition
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** First Urdu editorial draft committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: First Urdu editorial draft committed.** The manuscript, separate teacher answer key, chapter-specific source register and two original SVG visuals are now present. This outline remains the preserved scope specification; no material has been approved by qualified scholars. Printed-source collation, specialist Tafsir / historical-method review, Urdu proofreading and educational review remain pending.
 
 ## Chapter Purpose
 
@@ -74,8 +74,8 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 ## Visual Resources
 
-- Prophetic cycle diagram
-- Prophets referenced in the Qur'an map
+- [Prophetic study pattern diagram](../assets/A05-V03-CH09-PROPHETIC-STUDY-PATTERN.svg)
+- [Prophets named in the Qur'an — study map](../assets/A05-V03-CH09-PROPHETS-NAMED-IN-QURAN-MAP.svg)
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
@@ -89,8 +89,10 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: First Urdu editorial draft committed
+- Teacher answer key: Separate draft committed
+- Source register: Initial online locators and editorial cautions recorded; printed-source collation pending
+- Visual resources: Two original SVGs committed and embedded in manuscript
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
