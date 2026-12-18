@@ -6,7 +6,7 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** B01 — Akhlaq; B02 — Adab  
 **Last updated:** 18 December 2026  
-**Overall status:** IN PROGRESS — INITIAL WORKSPACE AND CHAPTER 1 FIRST DRAFT CREATED
+**Overall status:** IN PROGRESS — IN PROGRESS — CHAPTERS 1–2 FIRST DRAFTS CREATED
 
 ## Deliverable status
 
@@ -18,10 +18,16 @@
 | Chapter index | CREATED | chapters/README.md |
 | Chapter 1 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-01-AKHLAQ-AND-ADAB.md |
 | Chapter 1 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md |
+| Chapter 2 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-02-PROPHET-EXCELLENT-CHARACTER.md |
+| Chapter 2 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md |
 | Chapter 1 visual | CREATED — ORIGINAL SVG | assets/YE05-CH01-AKHLAQ-AND-ADAB.svg |
+| Chapter 2 visual | CREATED — ORIGINAL SVG | assets/YE05-CH02-PROPHET-EXCELLENT-CHARACTER.svg |
+| Chapter 2 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-02-PROPHET-EXCELLENT-CHARACTER.md |
+| Chapter 2 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md |
+| Chapter 2 visual | CREATED — ORIGINAL SVG | assets/YE05-CH02-PROPHET-EXCELLENT-CHARACTER.svg |
 | Visual asset register | CREATED | assets/README.md |
-| Chapters 2–12 | PLANNED | See proposed TOC |
-| Separate answer keys 2–12 | PLANNED | One teacher-facing key per chapter |
+| Chapters 3–12 | PLANNED | See proposed TOC |
+| Separate answer keys 3–12 | PLANNED | One teacher-facing key per chapter |
 | Remaining original visuals | PLANNED | Add where visuals improve understanding |
 | Printed-source selection | NOT STARTED | Exact Mushaf, Kanz-ul-Iman and Hadith editions not selected |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
@@ -31,11 +37,11 @@
 
 ## Content count
 
-**1 / 12** chapter manuscripts drafted; **1 / 12** separate answer keys present; **1** original non-depictive SVG visual created. Eleven chapters remain planned.
+**2 / 12** chapter manuscripts drafted; **2 / 12** separate answer keys present; **2** original non-depictive SVG visuals created. Ten chapters remain planned.
 
 ## Next production sequence
 
-1. Draft Chapter 2 — رسول اللہ ﷺ کا بہترین کردار — with a complete Urdu lesson, separate answer key and original non-depictive visual.
+1. Draft Chapter 3 — سچائی، وعدہ اور امانت — with a complete Urdu lesson, separate answer key and original non-depictive visual.
 2. Continue the 12-chapter sequence while recording exact online source locators and unresolved source checks.
 3. Complete a child-level Urdu consistency pass, then collate every Qur'anic and Hadith quotation against selected printed editions.
 4. Obtain qualified scholarly review, age-suitability and safeguarding review, and assessment review.
