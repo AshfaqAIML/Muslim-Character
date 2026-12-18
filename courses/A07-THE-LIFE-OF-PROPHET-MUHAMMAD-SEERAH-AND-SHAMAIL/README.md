@@ -9,6 +9,8 @@ teaching material.
 
 ## Documents
 
+- [Consolidated course outline document](course_outline_document.md) — full navigation and drafting reference for the architecture, all three volumes, sixteen chapter outlines, sources, review flags, assessment, language and visual requirements. D-03/D-04 remain pending owner approval.
+
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
 
@@ -23,7 +25,13 @@ teaching material.
 - Target age: 10–25 · Prerequisites: Basic Islamic foundations
 - Status: **Planned — architecture and outlines only**
 
-## How to write a chapter here
+## How to proceed
+
+1. Read `course_outline_document.md` first; it consolidates all sixteen outlines and course-level instructions.
+2. Resolve and record curriculum-owner decisions D-03 (volume allocation) and D-04 (Parts grouping). Preserve the D-05 YE-03 crosswalk and legacy Books Catalogue discrepancy until formally reconciled.
+3. Re-audit the consolidated outline against the recorded decisions before any A07 parent-course chapter is commissioned.
+4. For each commissioned chapter, create its source register before drafting, then follow the approved outline, Urdu-first language policy, separate answer-key requirement and non-depictive visual requirements.
+5. Submit for qualified Seerah/Hadith, educational, safeguarding and editorial review — no self-approval.
 
 1. Read the course architecture for boundaries and the overlap register.
 2. Open the chapter's outline file for purpose, objectives, topics and sources.

@@ -4,6 +4,8 @@ Tracks the **architecture stage** separately from manuscript gates, per the mast
 prompt's rule: never merge architecture and manuscript progress into one misleading
 percentage. Last updated: 18 December 2026.
 
+**A07 consolidated outline reference:** `courses/A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/course_outline_document.md` — all sixteen chapter outlines and course-level requirements consolidated; this does not change the architecture tracker status (manuscript remains not started).
+
 Legend: ✅ complete · 🔶 partial · — not applicable
 
 ## Parent courses

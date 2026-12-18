@@ -12,7 +12,7 @@ This document records work that remains open. A task is not complete merely beca
 - Link each task to its detailed course record where one exists.
 - Update the status and evidence before marking a task complete.
 - Do not describe an editorial draft as a final textbook, or as religiously verified or scholar-approved, without documented qualified review.
-- Current content-production status: **A06 — Understanding Hadith and the Sunnah (School A; Intermediate–Advanced; ages 14–25)** has completed its initial first-draft pass: 14/14 Urdu-first manuscripts, 14/14 separate answer keys, chapter-specific source registers and 28 original SVG visuals. Volume I is 6/6 and Volume II is 8/8. The next A06 phase is exact printed-edition selection and collation, qualified Hadith/Hanafi/Tafsir review, Urdu/Arabic proofreading, educational/assessment review and publication gates; no further core chapter is planned. A05's 13/13 first-draft pass is complete and is in printed-source collation and review. A03 is paused at 10/12 by owner direction; resume from Chapter 11. YE-05 remains at 5/12 first-draft chapters, answer keys and visuals; YE-04 has all twelve first-draft chapters, answer keys and visuals and is at review gates. YE-03 remains paused with its handover saved.
+- Current content-production status: **A06 — Understanding Hadith and the Sunnah** has completed its initial first-draft pass: 14/14 manuscripts, 14/14 separate answer keys and 28 original SVGs. Its next phase is printed-edition collation and qualified Hadith/Hanafi/Tafsir, language and educational review. **A07 — The Life of Prophet Muhammad ﷺ: Seerah and Shama'il** is now the next parent-course planning workstream: all 16 chapter outlines, three volume specifications and the consolidated course outline document are available; A07 parent-course drafting remains 0/16 until owner decisions D-03 and D-04 are recorded. The separate YE-03 child edition remains paused at 12/12 first drafts and must not be counted as A07 parent-course drafting. A05's 13/13 first-draft pass is complete and in printed-source collation/review. A03 is paused at 10/12 by owner direction; resume from Chapter 11. YE-05 remains at 5/12; YE-04 has completed 12/12 first-draft chapters, keys and visuals and is at review gates.
 
 ### Status key
 
@@ -23,6 +23,24 @@ This document records work that remains open. A task is not complete merely beca
 | BLOCKED | Work depends on a source, decision, file or external review not currently available. |
 | REVIEW REQUIRED | A draft exists and awaits the specified review. |
 | COMPLETE | The deliverable and required evidence are present and checked. |
+
+---
+
+## A07 — The Life of Prophet Muhammad ﷺ: Seerah and Shama'il
+
+**Folder:** `../../courses/A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/`  
+**Current position:** Course architecture, three volume specifications and all sixteen chapter outlines are present. The consolidated [course outline document](../../courses/A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/course_outline_document.md) has been created and checked against the current architecture and outline set. A07 parent-course manuscripts remain 0/16; no A07 answer keys, chapter source registers or chapter visuals have been created. The existing YE-03 child edition (12/12 first-draft chapters and keys) is a separate, paused pathway product and is not counted as A07 parent-course drafting.
+
+| ID | Pending task | Status | Completion evidence |
+|---|---|---|---|
+| A07-01 | Resolve curriculum-owner decision D-03 approving or revising the proposed 9/5/2 chapter-to-volume allocation. | BLOCKED — OWNER DECISION REQUIRED | Recorded decision in the master architecture and all three volume specifications. |
+| A07-02 | Resolve curriculum-owner decision D-04 approving or revising the proposed three Parts grouping. | BLOCKED — OWNER DECISION REQUIRED | Recorded decision and reconciled course architecture. |
+| A07-03 | Preserve and resolve D-05 (YE-03 → A07 working crosswalk) and CAT-02 (legacy Books Catalogue's conflicting Seerah ID A05). Do not silently renumber either catalogue. | REVIEW REQUIRED — DISCREPANCY OPEN | Formal owner decision and synchronized catalogue/crosswalk notes. |
+| A07-04 | Audit the consolidated course outline against the recorded D-03/D-04 decisions and resolve chapter-boundary/sequence flags, including Chapter 11's Hunayn/Ta'if cross-reference and source-critical treatment of the Farewell Sermon in Chapter 15. | OPEN — BEFORE CHAPTER COMMISSIONING | Signed editorial audit, corrected outline/document where authorised, and updated version record. |
+| A07-05 | After the above gate, commission the first A07 parent-course chapter package: Urdu-first manuscript, separate teacher answer key, chapter source register and two original non-depictive SVG visuals, following the approved outline. | NOT STARTED — DO NOT DRAFT BEFORE OWNER DECISIONS | Complete chapter package, source register and verified repository links. |
+| A07-06 | Complete qualified Seerah/Hadith review, educational and safeguarding review, Urdu/Arabic proofreading, editorial review and publication gates as chapters are produced. | NOT STARTED | Named reviewers, scope, findings, correction log and gate evidence. |
+
+**Important distinction:** The consolidated outline is a planning document, not a chapter manuscript, and it does not approve the proposed volume structure. No A07 parent-course content is scholar-approved or publication-ready.
 
 ---
 
