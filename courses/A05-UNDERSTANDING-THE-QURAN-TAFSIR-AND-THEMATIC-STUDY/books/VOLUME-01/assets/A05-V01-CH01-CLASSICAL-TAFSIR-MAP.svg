@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+<title id="title">Classical Tafsir reference map</title>
+<desc id="desc">A study comparison of major tafsir works: al-Tabari, al-Qurtubi, Ibn Kathir, al-Jalalayn, al-Nasafi, Khazain al-Irfan and Ma'ariful Qur'an. Descriptions are introductory study orientations, not exhaustive classifications.</desc>
+<rect width="1400" height="1000" fill="#f7f5ef"/>
+<rect x="34" y="28" width="1332" height="944" rx="28" fill="#fff" stroke="#d8d2c6" stroke-width="3"/>
+<text x="700" y="90" text-anchor="middle" font-family="Noto Naskh Arabic, Amiri, serif" font-size="39" fill="#243447">منتخب تفاسیر کا تعارفی نقشہ</text>
+<text x="700" y="129" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#5b6570">A comparative study guide — not a ranking or an exhaustive catalogue</text>
+
+<g font-family="Arial, sans-serif">
+<rect x="70" y="170" width="600" height="175" rx="18" fill="#e7efe9" stroke="#658271" stroke-width="3"/>
+<text x="105" y="215" font-size="28" font-weight="700" fill="#274c39">Jami' al-Bayan · al-Tabari</text>
+<text x="105" y="255" font-size="21" fill="#304638">Early, extensive commentary drawing on transmitted reports</text>
+<text x="105" y="289" font-size="21" fill="#304638">and linguistic / interpretive discussion.</text>
+<text x="105" y="322" font-size="18" fill="#52675a">Study note: individual reports still require source criticism.</text>
+
+<rect x="730" y="170" width="600" height="175" rx="18" fill="#e8edf5" stroke="#6d83a2" stroke-width="3"/>
+<text x="765" y="215" font-size="28" font-weight="700" fill="#29415f">Al-Jami' li Ahkam al-Qur'an · al-Qurtubi</text>
+<text x="765" y="255" font-size="21" fill="#30445f">Wide-ranging commentary with sustained attention to</text>
+<text x="765" y="289" font-size="21" fill="#30445f">legal questions, language, reports and related issues.</text>
+<text x="765" y="322" font-size="18" fill="#52647c">Study note: not limited to legal rulings alone.</text>
+
+<rect x="70" y="380" width="600" height="175" rx="18" fill="#f7efe0" stroke="#ad8950" stroke-width="3"/>
+<text x="105" y="425" font-size="28" font-weight="700" fill="#715323">Tafsir Ibn Kathir</text>
+<text x="105" y="465" font-size="21" fill="#5c492c">Frequently uses Qur'anic cross-reference, Prophetic</text>
+<text x="105" y="499" font-size="21" fill="#5c492c">reports and explanations from early generations.</text>
+<text x="105" y="532" font-size="18" fill="#806b4b">Study note: check the status and context of cited reports.</text>
+
+<rect x="730" y="380" width="600" height="175" rx="18" fill="#f0edf6" stroke="#8573a6" stroke-width="3"/>
+<text x="765" y="425" font-size="28" font-weight="700" fill="#4e4168">Tafsir al-Jalalayn</text>
+<text x="765" y="465" font-size="21" fill="#4e4168">A concise commentary associated with Jalal al-Din</text>
+<text x="765" y="499" font-size="21" fill="#4e4168">al-Mahalli and Jalal al-Din al-Suyuti.</text>
+<text x="765" y="532" font-size="18" fill="#6b5b85">Study note: brevity often assumes prior learning.</text>
+
+<rect x="70" y="590" width="600" height="175" rx="18" fill="#e9f1f2" stroke="#6a9298" stroke-width="3"/>
+<text x="105" y="635" font-size="28" font-weight="700" fill="#28545b">Madarik al-Tanzil · al-Nasafi</text>
+<text x="105" y="675" font-size="21" fill="#28545b">A classical Hanafi-Maturidi commentary, engaging</text>
+<text x="105" y="709" font-size="21" fill="#28545b">with language, theology and legal interpretation.</text>
+<text x="105" y="742" font-size="18" fill="#4a7176">Study note: read with its own methodological context.</text>
+
+<rect x="730" y="590" width="600" height="175" rx="18" fill="#f5e9ed" stroke="#a77b8b" stroke-width="3"/>
+<text x="765" y="635" font-size="28" font-weight="700" fill="#673b4b">Khazain al-Irfan · Naeemuddin Muradabadi</text>
+<text x="765" y="675" font-size="21" fill="#673b4b">An important Urdu tafsir in the South Asian Ahl-e-Sunnat</text>
+<text x="765" y="709" font-size="21" fill="#673b4b">scholarly heritage relevant to this project's study frame.</text>
+<text x="765" y="742" font-size="18" fill="#835969">Study note: confirm translator and edition for every quotation.</text>
+
+<rect x="250" y="800" width="900" height="115" rx="18" fill="#eef0e5" stroke="#8d9568" stroke-width="3"/>
+<text x="700" y="845" text-anchor="middle" font-size="28" font-weight="700" fill="#4d5734">Ma'ariful Qur'an · Muhammad Shafi</text>
+<text x="700" y="883" text-anchor="middle" font-size="21" fill="#4d5734">A substantial Urdu commentary from a Hanafi scholarly setting.</text>
+</g>
+<text x="700" y="948" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#6b7280">Descriptions are introductory; consult complete works, exact editions and qualified teachers.</text>
+</svg>
