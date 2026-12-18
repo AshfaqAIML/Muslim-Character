@@ -3,14 +3,14 @@
 **Volume:** III — Thematic Tafsir and contemporary application  
 **Course:** A05 — Understanding the Qur'an: Tafsir and Thematic Study  
 **Planned chapters:** 5 (course chapters 09–13)  
-**Current content stage:** 3 / 5 first-draft manuscripts and separate teacher answer keys
+**Current content stage:** 4 / 5 first-draft manuscripts and separate teacher answer keys
 
 | Chapter | Title | Manuscript | Separate teacher answer key | Status |
 |---:|---|---|---|---|
 | 09 | Qur'anic Guidance on Prophets and Human History | [Chapter 09 manuscript](./CHAPTER-09-QURANIC-GUIDANCE-ON-PROPHETS-AND-HUMAN-HISTORY.md) | [Answer key](./answer-keys/CHAPTER-09-ANSWER-KEY.md) | First editorial draft; source collation and specialist review pending |
 | 10 | Justice, Mercy and Human Dignity | [Chapter 10 manuscript](./CHAPTER-10-JUSTICE-MERCY-AND-HUMAN-DIGNITY.md) | [Answer key](./answer-keys/CHAPTER-10-ANSWER-KEY.md) | First editorial draft; online locators recorded; printed collation and specialist review pending |
 | 11 | Knowledge, Reflection and Reason | [Chapter 11 manuscript](./CHAPTER-11-KNOWLEDGE-REFLECTION-AND-REASON.md) | [Answer key](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | First editorial draft; online locators recorded; printed collation and specialist review pending |
-| 12 | Accountability, Hope and the Hereafter | [Chapter 12 outline](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Not started | Planned |
+| 12 | Accountability, Hope and the Hereafter | [Chapter 12 manuscript](./CHAPTER-12-ACCOUNTABILITY-HOPE-AND-THE-HEREAFTER.md) | [Answer key](./answer-keys/CHAPTER-12-ANSWER-KEY.md) | First editorial draft; online locators recorded; printed collation and specialist review pending |
 | 13 | Building a Qur'an-Centred Life | [Chapter 13 outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | Not started | Planned |
 
 ## Chapter 09 supporting records
@@ -33,6 +33,12 @@
 - [Chapter 11 source register](../reviews/CHAPTER-11-SOURCE-REGISTER_v1.0.md)
 - [Reflection verses card set](../assets/A05-V03-CH11-REFLECTION-VERSES-CARD-SET.svg)
 - [Qur'anic questioning method diagram](../assets/A05-V03-CH11-QURANIC-QUESTIONING-METHOD.svg)
+
+## Chapter 12 supporting records
+
+- [Chapter 12 source register](../reviews/CHAPTER-12-SOURCE-REGISTER_v1.0.md)
+- [Hereafter terms glossary](../assets/A05-V03-CH12-HEREAFTER-TERMS-GLOSSARY.svg)
+- [Fear and hope balance diagram](../assets/A05-V03-CH12-FEAR-HOPE-BALANCE.svg)
 
 ## Drafting and review rule
 
