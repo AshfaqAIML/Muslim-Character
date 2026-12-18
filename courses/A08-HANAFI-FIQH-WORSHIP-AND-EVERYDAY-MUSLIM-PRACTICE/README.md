@@ -12,7 +12,8 @@ teaching material.
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
 
-- [Volume I — Taharah and Salah](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (8 chapter outlines)
+- [Volume I — Taharah and Salah](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (8 chapter outlines; Chapter 01 first Urdu editorial draft, separate answer key, source register and two SVG visuals created — review pending)
+- [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 - [Volume II — Fasting, Zakat and Hajj](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (3 chapter outlines)
 - [Volume III — Everyday Fiqh and applied questions](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (4 chapter outlines)
 
