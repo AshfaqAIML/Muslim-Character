@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="830" viewBox="0 0 1400 830" role="img" aria-labelledby="title desc">
+  <title id="title">Transmission generations chart</title>
+  <desc id="desc">A non-depictive flow diagram showing knowledge transmitted from the Prophet to Companions, then to Successors, then to the Successors of Successors, and onward to hadith compilers and scholars. Side notes show listening, observation, memorisation, writing, teaching, comparison and verification. Arrows represent broad transmission generations, not one single chain.</desc>
+  <defs>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#475569"/></marker>
+    <style>
+      .title{font:700 32px sans-serif;fill:#0f172a}
+      .sub{font:400 18px sans-serif;fill:#475569}
+      .head{font:700 22px sans-serif;fill:#0f172a}
+      .ur{font:600 22px sans-serif;fill:#0f172a}
+      .body{font:400 17px sans-serif;fill:#334155}
+      .side{font:600 17px sans-serif;fill:#1e3a8a}
+      .arrow{stroke:#475569;stroke-width:4;fill:none;marker-end:url(#arr)}
+    </style>
+  </defs>
+  <rect width="1400" height="830" fill="#f8fafc"/>
+  <text x="700" y="58" text-anchor="middle" class="title">سنت کی روایت — علمی نسلوں کا عمومی تسلسل</text>
+  <text x="700" y="91" text-anchor="middle" class="sub">یہ عمومی نقشہ ہے؛ ہر حدیث کی اپنی مستقل سند اور راویوں کا سلسلہ ہوتا ہے</text>
+
+  <rect x="470" y="125" width="460" height="92" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <text x="700" y="160" text-anchor="middle" class="head">Prophetic teaching and practice</text>
+  <text x="700" y="193" text-anchor="middle" class="ur" direction="rtl">رسول اللہ ﷺ کی تعلیم و سنت</text>
+
+  <path d="M700 217 L700 268" class="arrow"/>
+  <rect x="430" y="276" width="540" height="100" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+  <text x="700" y="312" text-anchor="middle" class="head">Companions — الصحابة</text>
+  <text x="700" y="347" text-anchor="middle" class="body">Witness · listen · remember · write · teach</text>
+
+  <path d="M700 376 L700 425" class="arrow"/>
+  <rect x="430" y="433" width="540" height="100" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+  <text x="700" y="469" text-anchor="middle" class="head">Successors — التابعون</text>
+  <text x="700" y="504" text-anchor="middle" class="body">Learn directly from Companions · preserve and teach</text>
+
+  <path d="M700 533 L700 582" class="arrow"/>
+  <rect x="430" y="590" width="540" height="100" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+  <text x="700" y="626" text-anchor="middle" class="head">Successors of the Successors — أتباع التابعين</text>
+  <text x="700" y="661" text-anchor="middle" class="body">Receive, compare, teach and transmit reports</text>
+
+  <path d="M700 690 L700 727" class="arrow"/>
+  <rect x="430" y="734" width="540" height="70" rx="16" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+  <text x="700" y="762" text-anchor="middle" class="head">Hadith compilers and later scholars</text>
+  <text x="700" y="788" text-anchor="middle" class="body">Collect, arrange, compare and assess reports</text>
+
+  <rect x="48" y="285" width="300" height="248" rx="18" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="198" y="324" text-anchor="middle" class="side">Ways knowledge moved</text>
+  <text x="198" y="366" text-anchor="middle" class="body">• Listening and observation</text>
+  <text x="198" y="401" text-anchor="middle" class="body">• Memorisation and repetition</text>
+  <text x="198" y="436" text-anchor="middle" class="body">• Writing and personal notes</text>
+  <text x="198" y="471" text-anchor="middle" class="body">• Teaching, travel and questions</text>
+  <text x="198" y="506" text-anchor="middle" class="body">• Comparison of reports</text>
+  <path d="M348 405 L420 405" class="arrow"/>
+
+  <rect x="1052" y="285" width="300" height="248" rx="18" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="1202" y="324" text-anchor="middle" class="side">Important safeguards</text>
+  <text x="1202" y="366" text-anchor="middle" class="body">• Every report has its own sanad</text>
+  <text x="1202" y="401" text-anchor="middle" class="body">• Words may vary by route</text>
+  <text x="1202" y="436" text-anchor="middle" class="body">• Names and narrators are checked</text>
+  <text x="1202" y="471" text-anchor="middle" class="body">• Text and context are compared</text>
+  <text x="1202" y="506" text-anchor="middle" class="body">• Not one single chain for all</text>
+  <path d="M1052 405 L980 405" class="arrow"/>
+
+  <text x="700" y="822" text-anchor="middle" class="sub">The arrows show broad generations, not a substitute for an individual hadith's documented chain.</text>
+</svg>
