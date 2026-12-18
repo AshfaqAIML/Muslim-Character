@@ -33,7 +33,7 @@ This document records work that remains open. A task is not complete merely beca
 
 | ID | Pending task | Status | Completion evidence |
 |---|---|---|---|
-| A08-01 | Continue the chapter packages in the exact approved sequence, continuing with Chapter 06 — Salah: Purpose, Conditions and Obligations. Each package requires Urdu-first manuscript, separate teacher key, source register and two original non-depictive SVGs. | IN PROGRESS — 5/15 | Chapters 01–04 packages and Volume I index committed; Chapters 06–15 remain outline-only. |
+| A08-01 | Continue the chapter packages in the exact approved sequence, continuing with Chapter 06 — Salah: Purpose, Conditions and Obligations. Each package requires Urdu-first manuscript, separate teacher key, source register and two original non-depictive SVGs. | IN PROGRESS — 5/15 | Chapters 01–05 packages and Volume I index committed; Chapters 06–15 remain outline-only. |
 | A08-02 | Select and record exact printed editions of the Arabic Mushaf, Kanz-ul-Iman, Hadith collections and Hanafi fiqh/usul texts used in the course. | BLOCKED — EDITION DETAILS REQUIRED | Publisher, editor/muhaqqiq, printing, edition, year, volumes and page-level inspection record. |
 | A08-03 | Verify Qur'anic text and translations; register Hadith reports with collection, book/chapter, edition-specific numbering, Arabic matn, narrator, grading authority and page locator. | OPEN — PER CHAPTER | Completed source register and printed-edition collation evidence. |
 | A08-04 | Obtain qualified Hanafi mufti/faqih review of every legal explanation, terminology, relied-upon positions, recognised differences and practical examples. | REVIEW REQUIRED | Named reviewer credentials, scope, written findings, corrections and approval record. |
