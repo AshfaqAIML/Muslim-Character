@@ -20,14 +20,14 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 7 | A03, A05, YE-01, A02, YE-03, YE-04 and YE-05; A03 and YE-03 are paused |
-| Chapter manuscripts across these editions | 69 | 10 A03 + 6 A05 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
-| Separate chapter answer keys | 69 | Matching the 69 current chapter manuscripts |
-| Chapters not yet drafted in these seven editions | 16 | A03 has 10 / 12; A05 has 6 / 13; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
+| Chapter manuscripts across these editions | 70 | 10 A03 + 7 A05 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
+| Separate chapter answer keys | 70 | Matching the 70 current chapter manuscripts |
+| Chapters not yet drafted in these seven editions | 15 | A03 has 10 / 12; A05 has 7 / 13; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
 | Books ready for publication | 0 | All seven manuscript workspaces have open quality or publication gates |
 
 <text> </text>
 
-**Important:** The 69 drafted manuscripts represent first-draft work across seven different editions. They do not mean the chapters have passed scholarly review or that any book is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
+**Important:** The 70 drafted manuscripts represent first-draft work across seven different editions. They do not mean the chapters have passed scholarly review or that any book is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
 
 ---
 
@@ -43,7 +43,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | [A02 — Foundations of Iman](../../courses/A02-FOUNDATIONS-OF-IMAN/README.md) | 1 | Dedicated A02 workspace | 12 / 12 | First drafts; review required |
 | [A03 — Understanding Islam](../../courses/A03-UNDERSTANDING-ISLAM/README.md) | 1 | Dedicated A03 workspace; Chapters 1–10 manuscripts, separate keys and original SVGs | 10 / 12 | Paused by owner; resume at Chapter 11; review required |
 | A04 — Qur'anic Sciences | 1 | No manuscript workspace found | 0 / planned | Planned |
-| [A05 — Tafsir and Thematic Study](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/README.md) | 3 | Volume I Chapters 01–04 and Volume II Chapters 05–06 drafts, separate answer keys, source registers and twelve original SVGs | 6 / 13 | First drafts; source and specialist review required |
+| [A05 — Tafsir and Thematic Study](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/README.md) | 3 | Volume I Chapters 01–04 and Volume II Chapters 05–07 drafts, separate answer keys, source registers and fourteen original SVGs | 7 / 13 | First drafts; source and specialist review required |
 | A06 — Hadith and Sunnah | 2 | No manuscript workspace found | 0 / planned | Planned |
 | [A07 — Seerah and Shama'il](../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) | 3 | YE-03 child edition | 12 / 12 | In progress; 0 chapters planned |
 | A08 — Hanafi Fiqh | 3 | No manuscript workspace found | 0 / planned | Planned |
@@ -120,10 +120,11 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 
 | II / 05 | Surah al-Hujurat: Society, Manners and Brotherhood | [Chapter 05](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/books/VOLUME-02/chapters/CHAPTER-05-SURAH-AL-HUJURAT-SOCIETY-MANNERS-AND-BROTHERHOOD.md) | [Key](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/books/VOLUME-02/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md) | First editorial draft |
 | II / 06 | Surah Luqman: Wisdom and Family Education | [Chapter 06](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/books/VOLUME-02/chapters/CHAPTER-06-SURAH-LUQMAN-WISDOM-AND-FAMILY-EDUCATION.md) | [Key](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/books/VOLUME-02/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md) | First editorial draft |
-| II / 07–08 | Remaining Volume II chapters | Outline-only chapters | Not started | Planned |
+| II / 07 | Surah al-Isra: Moral and Social Responsibilities | [Chapter 07](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/books/VOLUME-02/chapters/CHAPTER-07-SURAH-AL-ISRA-MORAL-AND-SOCIAL-RESPONSIBILITIES.md) | [Key](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/books/VOLUME-02/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md) | First editorial draft |
+| II / 08 | Surah al-Rahman: Mercy, Gratitude and Creation | Outline-only | Not started | Planned |
 | III / 09–13 | Thematic Tafsir and contemporary application | Outline-only chapters | Not started | Planned |
 
-**A05 content count:** 6 / 13 chapter manuscripts and 6 / 13 separate answer keys present; twelve original SVG teaching diagrams are registered for Chapters 01–06. Chapter source registers contain online Qur'an, Hadith and Tafsir locators only; printed-source collation, exact edition selection, specialist Tafsir / Aqidah / Hadith review and educational review remain open. A05 is the active School A workstream. The existing volume allocation remains a proposal pending curriculum-owner ratification.
+**A05 content count:** 7 / 13 chapter manuscripts and 7 / 13 separate answer keys present; fourteen original SVG teaching diagrams are registered for Chapters 01–07. Chapter source registers contain online Qur'an, Hadith and Tafsir locators only; printed-source collation, exact edition selection, specialist Tafsir / Aqidah / Hadith review and educational review remain open. A05 is the active School A workstream. The existing volume allocation remains a proposal pending curriculum-owner ratification.
 
 ---
 
@@ -336,9 +337,9 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 ## 7. Current production focus and next actions
 
-**Active workstream focus:** A05 — *Understanding the Qur'an: Tafsir and Thematic Study*, School A · Intermediate–Advanced · Ages 14–25. Its three-volume, thirteen-chapter architecture and outlines are preserved. Volume I Chapters 01–04 and Volume II Chapters 05–06 now have first Urdu editorial drafts, separate teacher answer keys, chapter-specific source registers and twelve original non-depictive SVG diagrams. A05 stands at **6/13 manuscripts and 6/13 separate answer keys**. Printed-source collation, exact edition selection, specialist Tafsir review, Urdu proofreading and educational review remain open. The proposed volume allocation is not yet formally ratified. A03 is paused by owner direction at **10/12**; resume with Chapter 11 — عبادت، اخلاق اور معاشرتی ذمہ داری. YE-05 remains at 5/12; YE-04 has 12/12 first drafts and keys and is at review gates; YE-03 remains paused at its saved handover.
+**Active workstream focus:** A05 — *Understanding the Qur'an: Tafsir and Thematic Study*, School A · Intermediate–Advanced · Ages 14–25. Its three-volume, thirteen-chapter architecture and outlines are preserved. Volume I Chapters 01–04 and Volume II Chapters 05–07 now have first Urdu editorial drafts, separate teacher answer keys, chapter-specific source registers and fourteen original non-depictive SVG diagrams. A05 stands at **7/13 manuscripts and 7/13 separate answer keys**. Printed-source collation, exact edition selection, specialist Tafsir review, Urdu proofreading and educational review remain open. The proposed volume allocation is not yet formally ratified. A03 is paused by owner direction at **10/12**; resume with Chapter 11 — عبادت، اخلاق اور معاشرتی ذمہ داری. YE-05 remains at 5/12; YE-04 has 12/12 first drafts and keys and is at review gates; YE-03 remains paused at its saved handover.
 
-1. Continue A05 with Volume II, Chapter 07 — Surah al-Isra: Moral and Social Responsibilities — using its preserved outline, separate source register and required visual resources.
+1. Continue A05 with Volume II, Chapter 08 — Surah al-Rahman: Mercy, Gratitude and Creation — using its preserved outline, separate source register and required visual resources.
 2. Preserve all thirteen A05 chapter titles and their current numbering. Treat the three-volume boundary allocation and Parts 1–3 as proposals until a curriculum-owner decision is recorded.
 3. Keep every chapter's Qur'an, Hadith and Tafsir locators in a dedicated source register; online links do not replace printed-edition collation.
 4. Record exact Mushaf, Kanz-ul-Iman and Tafsir edition details before quoting a published text or claiming source verification.
@@ -358,4 +359,4 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 ## Latest update — 18 December 2026
 
-A03 Chapter 10 — اجماع، قیاس اور اسلامی فقہی استدلال — Urdu first draft, separate teacher answer key, original SVG and chapter-level Qur'anic, Usul and legal-theory locator checks committed. A03 is now 10/12 manuscripts and keys, with 10 original visuals; next is Chapter 11 — عبادت، اخلاق اور معاشرتی ذمہ داری. Overall six-edition totals are 63 manuscripts, 63 answer keys and 9 undrafted chapters. Printed-source collation, scholarly review and editorial/age-level review remain open.
+A05 Chapter 07 — Surah al-Isra: Moral and Social Responsibilities — Urdu first editorial draft, separate teacher answer key, two original SVG visuals and chapter-specific online Qur'an/Tafsir source register committed. A05 is now 7/13 manuscripts and keys with 14 original visuals; next is Chapter 08 — Surah al-Rahman: Mercy, Gratitude and Creation. Across the seven active editions there are 70 manuscripts, 70 separate answer keys and 15 chapters not yet drafted. Printed-source collation, qualified scholarly review and editorial/age-level review remain open.
