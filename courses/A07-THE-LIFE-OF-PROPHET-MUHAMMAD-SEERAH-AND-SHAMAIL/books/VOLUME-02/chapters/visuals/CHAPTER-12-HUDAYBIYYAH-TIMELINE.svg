@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">حدیبیہ کے واقعات کی زمانی ترتیب</title><desc id="desc">غیر تصویری تعلیمی ٹائم لائن: عمرہ کی نیت سے سفر، حدیبیہ میں قیام، بیعت رضوان، معاہدہ، مدینہ واپسی، اگلے سال عمرہ، اور بعد کے معاہداتی واقعات۔</desc>
+<rect width="1200" height="720" fill="#fbfaf6"/><text x="600" y="62" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="34" fill="#243447">صلحِ حدیبیہ — زمانی خاکہ</text>
+<text x="600" y="105" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="19" fill="#586575">چھ ہجری سے اگلے سال اور بعد کے معاہداتی واقعات تک</text>
+<line x1="150" y1="350" x2="1050" y2="350" stroke="#738397" stroke-width="8" stroke-linecap="round"/>
+<g fill="#315b68" stroke="#fbfaf6" stroke-width="5"><circle cx="180" cy="350" r="18"/><circle cx="390" cy="350" r="18"/><circle cx="600" cy="350" r="18"/><circle cx="810" cy="350" r="18"/><circle cx="1020" cy="350" r="18"/></g>
+<g font-family="Noto Sans Arabic, sans-serif" fill="#243447" text-anchor="middle">
+<text x="180" y="225" font-size="24">عمرہ کی نیت</text><text x="180" y="260" font-size="17">مکہ کی جانب سفر</text>
+<text x="390" y="430" font-size="24">حدیبیہ میں قیام</text><text x="390" y="465" font-size="17">مذاکرات کا آغاز</text>
+<text x="600" y="225" font-size="24">بیعتِ رضوان</text><text x="600" y="260" font-size="17">سورۃ الفتح 48:18</text>
+<text x="810" y="430" font-size="24">معاہدہ اور واپسی</text><text x="810" y="465" font-size="17">صلح کی شرائط</text>
+<text x="1020" y="225" font-size="24">اگلے سال عمرہ</text><text x="1020" y="260" font-size="17">عمرۃ القضاء</text>
+</g>
+<rect x="120" y="545" width="960" height="95" rx="18" fill="#e9eef0" stroke="#9eafb7"/>
+<text x="600" y="585" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#243447">بعد کے معاہداتی واقعات اور بنو بکر / خزاعہ کا تنازع</text>
+<text x="600" y="618" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="16" fill="#586575">فتحِ مکہ کی تفصیل اگلے باب میں — یہ خاکہ غیر پیمائشی اور تعلیمی ہے</text>
+</svg>
