@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">مکہ میں مخالفت کی صورتیں اور تاریخی ردعمل</title><desc id="desc">غیر تصویری تعلیمی خاکہ: مخالفت کی اقسام، مختلف سماجی حالات، اور اہل ایمان کے اخلاقی ردعمل۔</desc>
+<rect width="1200" height="760" fill="#fbfaf7"/>
+<text x="600" y="62" text-anchor="middle" font-family="Noto Naskh Arabic,serif" font-size="34" fill="#243447">مکہ میں مخالفت کی صورتیں</text>
+<text x="600" y="103" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#5b6570">تعلیمی خاکہ — واقعات کی قطعی زمانی ترتیب نہیں</text>
+<g font-family="Noto Naskh Arabic,serif" text-anchor="middle">
+<rect x="70" y="160" width="320" height="150" rx="18" fill="#e9eef4" stroke="#52677d" stroke-width="2"/>
+<text x="230" y="207" font-size="27" fill="#243447">زبانی مخالفت</text><text x="230" y="250" font-size="20" fill="#34495e">تمسخر، الزام، تحقیر</text>
+<rect x="440" y="160" width="320" height="150" rx="18" fill="#f4eadc" stroke="#96754d" stroke-width="2"/>
+<text x="600" y="207" font-size="27" fill="#4c3b29">سماجی دباؤ</text><text x="600" y="250" font-size="20" fill="#5f4b36">تنہائی، خاندانی دباؤ</text>
+<rect x="810" y="160" width="320" height="150" rx="18" fill="#f2e5e5" stroke="#9a6262" stroke-width="2"/>
+<text x="970" y="207" font-size="27" fill="#5a3030">معاشی دباؤ</text><text x="970" y="250" font-size="20" fill="#714747">تجارت اور تعلقات میں رکاوٹ</text>
+<path d="M230 310 V370 H600 M600 310 V370 M970 310 V370 H600 V420" fill="none" stroke="#778899" stroke-width="3"/>
+<rect x="270" y="420" width="660" height="115" rx="18" fill="#e7eee8" stroke="#58745d" stroke-width="2"/>
+<text x="600" y="465" font-size="28" fill="#294d32">اثر ہر شخص پر یکساں نہ تھا</text><text x="600" y="505" font-size="20" fill="#3e5d45">قبائلی تحفظ، سماجی حیثیت اور مالی حالت اہم عوامل تھے</text>
+<path d="M600 535 V585" stroke="#778899" stroke-width="3"/>
+<rect x="110" y="585" width="980" height="115" rx="18" fill="#e8eaf4" stroke="#626b91" stroke-width="2"/>
+<text x="600" y="630" font-size="27" fill="#333b64">اخلاقی جواب</text><text x="600" y="670" font-size="20" fill="#454d75">ثابت قدمی • عبادت • مظلوم کی مدد • انصاف • ماخذ کی تحقیق</text>
+</g></svg>
