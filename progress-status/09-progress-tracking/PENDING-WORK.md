@@ -29,7 +29,7 @@ This document records work that remains open. A task is not complete merely beca
 ## A07 — The Life of Prophet Muhammad ﷺ: Seerah and Shama'il
 
 **Folder:** `../../courses/A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/`  
-**Current position:** Course architecture, three volume specifications and all sixteen chapter outlines are present. Chapters 01–06 now have first Urdu editorial manuscripts, separate answer keys, initial source registers and two original SVG visuals each. The consolidated [course outline document](../../courses/A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/course_outline_document.md) records the provisional placement and owner instruction. A07 parent-course first drafts: 6/16. The existing YE-03 child edition (12/12 first-draft chapters and keys) remains a separate, paused pathway product and is not counted as A07 parent-course drafting.
+**Current position:** Course architecture, three volume specifications and all sixteen chapter outlines are present. Chapters 01–07 now have first Urdu editorial manuscripts, separate answer keys, initial source registers and two original SVG visuals each. The consolidated [course outline document](../../courses/A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/course_outline_document.md) records the provisional placement and owner instruction. A07 parent-course first drafts: 7/16. The existing YE-03 child edition (12/12 first-draft chapters and keys) remains a separate, paused pathway product and is not counted as A07 parent-course drafting.
 
 | ID | Pending task | Status | Completion evidence |
 |---|---|---|---|
@@ -37,7 +37,7 @@ This document records work that remains open. A task is not complete merely beca
 | A07-02 | Resolve curriculum-owner decision D-04 approving or revising the proposed three Parts grouping. | BLOCKED — OWNER DECISION REQUIRED | Recorded decision and reconciled course architecture. |
 | A07-03 | Preserve and resolve D-05 (YE-03 → A07 working crosswalk) and CAT-02 (legacy Books Catalogue's conflicting Seerah ID A05). Do not silently renumber either catalogue. | REVIEW REQUIRED — DISCREPANCY OPEN | Formal owner decision and synchronized catalogue/crosswalk notes. |
 | A07-04 | Audit the consolidated course outline against the recorded D-03/D-04 decisions and resolve chapter-boundary/sequence flags, including Chapter 11's Hunayn/Ta'if cross-reference and source-critical treatment of the Farewell Sermon in Chapter 15. | OPEN — BEFORE CHAPTER COMMISSIONING | Signed editorial audit, corrected outline/document where authorised, and updated version record. |
-| A07-05 | Continue A07 parent-course chapter packages, continue with Chapter 07 after Chapters 01–06: Urdu-first manuscript, separate teacher answer key, chapter source register and original non-depictive SVG visuals. | IN PROGRESS — CHAPTERS 01–05 FIRST DRAFTS CREATED | Six manuscripts, separate keys, initial source registers and twelve SVGs committed; printed-source collation and review remain open. |
+| A07-05 | Continue A07 parent-course chapter packages, continue with Chapter 08 after Chapters 01–07: Urdu-first manuscript, separate teacher answer key, chapter source register and original non-depictive SVG visuals. | IN PROGRESS — CHAPTERS 01–07 FIRST DRAFTS CREATED | Seven manuscripts, separate keys, initial source registers and fourteen SVGs committed; printed-source collation and review remain open. |
 | A07-06 | Complete qualified Seerah/Hadith review, educational and safeguarding review, Urdu/Arabic proofreading, editorial review and publication gates as chapters are produced. | NOT STARTED | Named reviewers, scope, findings, correction log and gate evidence. |
 
 **Important distinction:** Chapters 01–02 were started under the owner's explicit instructions. This does not approve D-03's 9/5/2 volume allocation or D-04's three-Part grouping; their Volume I placement remains provisional. No A07 parent-course content is scholar-approved or publication-ready.
@@ -377,3 +377,8 @@ Created the first Urdu editorial draft for *Marriage to Khadijah رضي الله
 ### A07 Chapter 06 update — 18 December 2026
 
 Chapter 06 — Persecution and Patience in Makkah — first Urdu editorial manuscript, separate teacher answer key, initial source register and two original non-depictive SVGs committed to main. A07 parent-course drafting is now 6/16 (37.5%). Printed-source collation, qualified Seerah/Hadith review, educational/safeguarding review, Urdu/Arabic proofreading and publication approval remain open. Next chapter: Chapter 07 — Migration to Abyssinia.
+
+
+### A07 Chapter 07 update — 18 December 2026
+
+Chapter 07 — Migration to Abyssinia — first Urdu editorial manuscript, separate teacher answer key, initial source register and two original non-depictive SVG visuals committed to main. A07 parent-course drafting is now 7/16 (43.75%). The Ja'far address is a paraphrase, not a claimed verbatim transcript; migrant counts and narrative variants are qualified. Printed-source collation, qualified Seerah/Hadith review, educational/safeguarding review, Urdu/Arabic proofreading and publication approval remain open. Next chapter: Chapter 08 — The Isra and Mi'raj.
