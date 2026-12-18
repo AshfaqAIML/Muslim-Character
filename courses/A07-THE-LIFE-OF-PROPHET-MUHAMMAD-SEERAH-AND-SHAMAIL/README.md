@@ -13,14 +13,14 @@ This is the A07 course architecture and manuscript workspace. Chapters 01–15 n
 
 - [Volume I — Before Revelation to Hijrah](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) · [Chapter index and Chapter 01 package](books/VOLUME-01/chapters/README.md) (Chapters 01–09 first drafts)
 - [Volume II — Madinah, Leadership and the Prophetic Mission](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 10–14 first drafts)
-- [Volume III — Shama'il, Character and Prophetic Guidance](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapter 15 first draft; Chapter 16 outline only)
+- [Volume III — Shama'il, Character and Prophetic Guidance](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 15–16 first drafts)
 
 ## Quick facts
 
 - Core textbook: *Muhammad ﷺ: The Messenger, His Life, His Character and His Mission*
 - Planned volumes: 3 · Planned chapters: 16
 - Target age: 10–25 · Prerequisites: Basic Islamic foundations
-- Status: **In progress — Chapters 01–15 first editorial drafts; review gates open**
+- Status: **In progress — Chapters 01–16 first editorial drafts; review gates open**
 
 ## How to proceed
 
@@ -79,3 +79,8 @@ Chapter 13 — *The Opening of Makkah* — first Urdu editorial manuscript, sepa
 ## Chapter 15 update — 18 December 2026
 
 Chapter 15 — *The Final Sermon and Prophetic Legacy* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed to `main`. The draft treats sermon material as distinct report strands, not one assumed verbatim transcript; it flags the Muwatta balagh wording and the need for report-by-report takhrij. Printed-source collation, qualified Hadith/Hanafi fiqh review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open. A07 parent-course progress: **15/16 (93.75%)**; 30 original SVG visuals. Chapter 16 remains the final undrafted parent-course chapter. D-03 and D-04 remain unresolved.
+
+
+## Chapter 16 update — 18 December 2026
+
+Chapter 16 — *The Shama'il: His Character, Worship and Mercy* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed to `main`. The chapter follows the canonical three-topic outline: person and habits, worship, and mercy. Initial source locators include Muslim 746, 2318a and 2593; Bukhari 1130, 3562, 6024 and 6039; and selected reports in *al-Shama'il al-Muhammadiyyah*. All require printed-edition collation and report-level verification. A07 parent-course first drafts: **16/16 (100%)**; 32 original SVG visuals. This is completion of first-draft production only, not scholarly approval or publication readiness. Qualified Seerah/Hadith/Aqidah review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open. D-03 and D-04 remain unresolved.
