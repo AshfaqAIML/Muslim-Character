@@ -55,23 +55,24 @@ This document records work that remains open. A task is not complete merely beca
 **Academic level:** Foundation II–Intermediate · **Target age:** 11–19  
 **Prerequisites:** A01 and A02, or equivalent knowledge  
 **Folder:** `../../courses/A03-UNDERSTANDING-ISLAM/`  
-**Current position:** A03 workspace and one-volume, twelve-chapter specification created from the Master Curriculum Catalogue. Chapter 1 Urdu first draft, separate teacher answer key and one original SVG are committed. One of twelve chapter manuscripts and one of twelve answer keys are present. The working Sunni/Hanafi and South Asian Ahl-e-Sunnat/Barelvi scholarly framing is not yet formally ratified.
+**Current position:** A03 workspace and one-volume, twelve-chapter specification created from the Master Curriculum Catalogue. Chapters 1–2 Urdu first drafts, separate teacher answer keys and two original SVGs are committed. Two of twelve chapter manuscripts and two of twelve answer keys are present. Chapter 2 online source locators are recorded; printed-source collation and scholarly review remain open. The working Sunni/Hanafi and South Asian Ahl-e-Sunnat/Barelvi scholarly framing is not yet formally ratified.
 
 | ID | Pending task | Status | Completion evidence |
 |---|---|---|---|
 | A03-01 | Establish the A03 workspace, scope, learning outcomes and exact twelve-chapter sequence from the Master Curriculum Catalogue. | COMPLETE — INITIAL SPECIFICATION | [A03 README](../../courses/A03-UNDERSTANDING-ISLAM/README.md), [book specification](../../courses/A03-UNDERSTANDING-ISLAM/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) and [chapter index](../../courses/A03-UNDERSTANDING-ISLAM/chapters/README.md). This is a working specification, not scholarly approval. |
-| A03-02 | Draft all twelve Urdu chapters with separate teacher-facing answer keys and chapter-end references. | IN PROGRESS — 1/12 | [Chapter index](../../courses/A03-UNDERSTANDING-ISLAM/chapters/README.md); Chapter 1 and its answer key are committed; eleven chapters remain. |
-| A03-03 | Create a chapter-level Qur'an, Hadith and classical-source register and check online locators. | IN PROGRESS — CHAPTER 1 LOCATORS RECORDED | [Scope and source plan](../../courses/A03-UNDERSTANDING-ISLAM/reviews/A03-SCOPE-AND-SOURCE-PLAN_v1.0.md). Online locator checks are preliminary and do not replace printed-source verification. |
+| A03-02 | Draft all twelve Urdu chapters with separate teacher-facing answer keys and chapter-end references. | IN PROGRESS — 2/12 | [Chapter index](../../courses/A03-UNDERSTANDING-ISLAM/chapters/README.md); Chapters 1–2 and their answer keys are committed; ten chapters remain. |
+| A03-03 | Create a chapter-level Qur'an, Hadith and classical-source register and check online locators. | IN PROGRESS — CHAPTERS 1–2 LOCATORS RECORDED | [Scope and source plan](../../courses/A03-UNDERSTANDING-ISLAM/reviews/A03-SCOPE-AND-SOURCE-PLAN_v1.0.md). Chapter 2 Qur'an and Hadith locators are checked online; all checks are preliminary and do not replace printed-source verification. |
 | A03-04 | Select exact Mushaf, Kanz-ul-Iman, Hadith and classical Fiqh/Usul editions; collate all quoted texts and translations. | NOT STARTED — EDITION DETAILS REQUIRED | Record publisher, printing, edition, translator, numbering system and inspected pages before claiming printed-source collation. |
 | A03-05 | Obtain qualified review of the Sunni/Hanafi orientation, Shariah/Fiqh terminology, Madhhab methodology and legal-reasoning chapters. | REVIEW REQUIRED | Named reviewers, credentials, scope, date, comments and resolution log; advisory-board ratification of the proposed institutional framing. |
 | A03-06 | Complete Urdu copy-edit, age adaptation for ages 11–13 and 14–19, and educational review. | NOT STARTED | Whole-course review report and documented corrections. |
-| A03-07 | Create original non-depictive educational visuals and maintain the asset register. | IN PROGRESS — CHAPTER 1 VISUAL CREATED | [A03 asset register](../../courses/A03-UNDERSTANDING-ISLAM/assets/README.md); one original SVG is committed. |
+| A03-07 | Create original non-depictive educational visuals and maintain the asset register. | IN PROGRESS — CHAPTERS 1–2 VISUALS CREATED | [A03 asset register](../../courses/A03-UNDERSTANDING-ISLAM/assets/README.md); two original SVGs are committed. |
 | A03-08 | Develop the written examination, terminology assessment and Hanafi-school research presentation after the chapter set is stable. | NOT STARTED | Assessment blueprint, marking guide, answer key and reviewed tasks. |
 | A03-09 | Assemble the final manuscript and release package after all required gates. | NOT STARTED | Final bibliography, complete reviewed text, source register, scholarly and educational sign-off, version record and release checklist. |
 
 **Detailed records:** [A03 README](../../courses/A03-UNDERSTANDING-ISLAM/README.md) · [Book specification](../../courses/A03-UNDERSTANDING-ISLAM/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) · [Completion status](../../courses/A03-UNDERSTANDING-ISLAM/A03-COMPLETION-STATUS_v1.0.md) · [Scope and source plan](../../courses/A03-UNDERSTANDING-ISLAM/reviews/A03-SCOPE-AND-SOURCE-PLAN_v1.0.md)
 
 ---
+
 
 ## A01 — Knowing Allah
 
@@ -254,3 +255,8 @@ This document records work that remains open. A task is not complete merely beca
 | 17 December 2026 | YE-01 Chapter 8 first editorial rewrite and answer key committed. Chapters 9–10 remain in the rewrite queue; source collation and qualified review remain open. |
 | 17 December 2026 | YE-01 Chapter 9 first editorial rewrite and answer key committed. Chapter 10 remains in the rewrite queue; source collation, Hadith-edition checking and qualified review remain open. |
 | 17 December 2026 | YE-01 Chapter 10 first editorial rewrite and answer key committed. The first drafting pass for A01 core Chapters 3–10 is complete; whole-book copy-edit, source collation, educational and qualified scholarly review remain open. |
+
+
+| Date | Update |
+|---|---|
+| 18 December 2026 | A03 Chapter 2 — اسلام کا مفہوم اور بنیادی ڈھانچہ — manuscript, separate answer key, original SVG and online Qur'an/Hadith locator notes committed. Draft count: 2/12. Next chapter: ایمان: عقیدہ اور باطنی یقین. Printed-source collation, qualified scholarly review and Urdu/age-level review remain pending. |
