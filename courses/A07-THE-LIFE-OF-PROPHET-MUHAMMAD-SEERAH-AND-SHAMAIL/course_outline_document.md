@@ -1096,10 +1096,10 @@ Use the Master Curriculum Catalogue's recommended assessment weightings; do not 
 - Three volume specifications: present.
 - Sixteen chapter outlines: present.
 - Consolidated course outline document: this file.
-- A07 parent-course chapter manuscripts: **10/16 first editorial drafts** (Chapters 01–02).
-- Separate A07 answer keys: **10/16 first drafts** (Chapters 01–02).
-- A07 chapter source registers: **10 initial registers** (Chapters 01–02; printed collation incomplete).
-- A07 chapter visuals: **20 original SVGs** (two each for Chapters 01–02).
+- A07 parent-course chapter manuscripts: **11/16 first editorial drafts** (Chapters 01–11).
+- Separate A07 answer keys: **11/16 first drafts** (Chapters 01–11).
+- A07 chapter source registers: **11 initial registers** (Chapters 01–11; printed collation incomplete).
+- A07 chapter visuals: **22 original SVGs** (two each for Chapters 01–11).
 - Existing YE-03 child edition: 12/12 first-draft manuscripts and keys; paused with its own handover and review gates; not counted as A07 parent-course drafting.
 
 **Drafting status through Chapter 10:** Chapters 01–10 have first Urdu editorial drafts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapter 10 is the first current draft in the proposed Volume II sequence. This progress does not approve D-03 (9/5/2 allocation) or D-04 (three-Part grouping); D-05/CAT-02 remain open. Chapters 11–16 remain to be drafted. All drafted chapters require printed-source collation, qualified scholarly review, educational/safeguarding review and editorial revision.
@@ -1133,3 +1133,4 @@ Chapter 09 — *The Pledges of Aqabah and Hijrah* — first Urdu editorial manus
 ### Chapter 10 — Establishing the Muslim Community in Madinah
 
 **Status:** First Urdu editorial draft, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals created. The chapter covers the mosque, Adhan, market ethics, Muhajirun–Ansar brotherhood and the Sahifah of Madinah. It treats the Sahifah as a transmitted historical text and records scholarly debate over unity, dating, stages and group identities. Exact printed-source collation and qualified review remain outstanding.
+\n\n### Chapter 11 — The Battles and Major Challenges\n\n**Status:** First Urdu editorial draft, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals created. The chapter covers Badr, Uhud, Khandaq, Hunayn and Ta'if in chronological context, with Hudaybiyyah reserved for Chapter 12. It distinguishes Qur'anic framing, Hadith reports, early Maghazi narratives and modern academic interpretation. Printed-source collation, qualified Seerah/Hadith/fiqh review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain outstanding.\n
