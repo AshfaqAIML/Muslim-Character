@@ -1,6 +1,6 @@
 # A06 Volume I — Visual Asset Register
 
-**Status:** Ten original teaching diagrams are registered across Chapters 01–05, with two diagrams embedded in each manuscript. Editorial, scholarly, accessibility and final print review remain pending.
+**Status:** Twelve original teaching diagrams are registered across Chapters 01–06, with two diagrams embedded in each manuscript. Editorial, scholarly, accessibility and final print review remain pending.
 
 | Asset | Chapter | Type | Purpose | Credit / rights |
 |---|---:|---|---|---|
@@ -15,6 +15,9 @@
 
 | [Musnad–musannaf comparison](./A06-V01-CH05-MUSNAD-MUSANNAF-COMPARISON.svg) | 05 | Original SVG | Contrasts Companion-narrator arrangement with subject/legal-chapter arrangement; warns that structure does not determine authenticity. | Original project-created diagram; no external image or copied text. |
 | [Six Books reference chart](./A06-V01-CH05-SIX-BOOKS-REFERENCE-CHART.svg) | 05 | Original SVG | Shows the two Sahihs, four Sunan, compilers/death dates, and al-Muwaṭṭaʾ as an important earlier work outside the common six-book list. | Original project-created chart; no external image or copied text. |
+
+| [Sanad–matn anatomy](./A06-V01-CH06-ISNAD-MATN-ANATOMY.svg) | 06 | Original SVG | Separates the chain of transmitters from the reported wording/content, and gives a high-level view of the separate research questions for each. | Original project-created diagram; no external image or copied text. |
+| [Chain-reading practice sheet](./A06-V01-CH06-CHAIN-READING-PRACTICE.svg) | 06 | Original SVG | Uses the digital locator Ṣaḥīḥ al-Bukhārī 1 to illustrate narrator order and transmission expressions; print comparison remains pending. | Original project-created text graphic based on an identified online primary-text locator; edition check pending. |
 
 ## Visual policy
 
