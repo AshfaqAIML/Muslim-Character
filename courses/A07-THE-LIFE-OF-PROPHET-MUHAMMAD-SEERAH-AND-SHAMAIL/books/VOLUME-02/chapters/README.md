@@ -1,12 +1,12 @@
 # A07 — Volume II Chapter Index
 
 **Volume theme:** Madinah, Leadership and the Prophetic Mission  
-**Status:** Chapter 10 has a first Urdu editorial draft, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapters 11–14 remain outline-only. D-03 volume allocation decision remains open.
+**Status:** Chapters 10–11 have first Urdu editorial drafts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapters 12–14 remain outline-only. D-03 volume allocation decision remains open.
 
 | Chapter | Official title | Manuscript | Answer key | Source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
 | 10 | Establishing the Muslim Community in Madinah | [Chapter 10](CHAPTER-10-ESTABLISHING-MUSLIM-COMMUNITY-MADINAH.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Community structure](visuals/CHAPTER-10-MADINAH-COMMUNITY-STRUCTURE.svg) · [Sahifah themes](visuals/CHAPTER-10-SAHIFAH-THEMES.svg) | First editorial draft |
-| 11 | The Battles and Major Challenges | Planned | Planned | Planned | Planned | Outline only |
+| 11 | The Battles and Major Challenges | [Chapter 11](CHAPTER-11-BATTLES-AND-MAJOR-CHALLENGES.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | [Timeline](visuals/CHAPTER-11-BATTLES-TIMELINE.svg) · [Ethical principles](visuals/CHAPTER-11-RULES-OF-ENGAGEMENT-CARD.svg) | First editorial draft |
 | 12 | Hudaybiyyah and the Growth of Islam | Planned | Planned | Planned | Planned | Outline only |
 | 13 | The Opening of Makkah | Planned | Planned | Planned | Planned | Outline only |
 | 14 | The Final Years and Farewell Pilgrimage | Planned | Planned | Planned | Planned | Outline only |
@@ -28,3 +28,4 @@
 - Printed Mushaf, Kanz-ul-Iman, Hadith and Seerah edition collation, qualified scholarly review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open.
 
 **Important:** This index follows the canonical outline title. The Volume II allocation remains a proposal under D-03; creating Chapter 10 does not approve the 9/5/2 volume allocation or D-04 Parts grouping. The separate YE-03 child edition is not part of A07 parent-course progress.
+\n\n## Chapter 11 review status\n\n- Manuscript: first Urdu editorial draft; not scholar-approved.\n- Answer key: first teacher-facing draft; educational review pending.\n- Source register: preliminary Qur\'an, Hadith, early Maghazi and modern academic locators; printed-source collation incomplete.\n- Visuals: two original non-depictive SVGs; a timeline and an ethical-principles card.\n- Historical caution: Hunayn and Ta\'if occurred after the Opening of Makkah; Hudaybiyyah is treated in Chapter 12.\n- Publication: not approved.\n\n## Chapter 11 source and interpretation cautions\n\n- Distinguish Qur\'anic framing from the extended narratives in early Seerah/Maghazi sources.\n- Avoid presenting every early expedition as having an identical purpose or character.\n- Avoid unverified troop/casualty figures, speeches, tactical detail and exact siege durations.\n- The legal implications of rules concerning non-combatants, covenants, prisoners, envoys, quarter and the dead require qualified Hadith/fiqh review.\n- Printed Mushaf/Kanz-ul-Iman/Hadith/Seerah collation, specialist review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open.\n
