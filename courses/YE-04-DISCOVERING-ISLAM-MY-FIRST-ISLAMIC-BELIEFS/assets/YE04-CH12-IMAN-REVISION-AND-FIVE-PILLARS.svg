@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
+  <title id="title">ایمان کے چھ بنیادی عقائد اور اسلام کے پانچ ستون</title>
+  <desc id="desc">دو الگ تعلیمی فہرستیں دکھاتا ہے: ایمان کے چھ بنیادی عقائد اور اسلام کے پانچ ستون۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f4ed}.ink{fill:#26372e;font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic","Arial",sans-serif}
+      .head{font-size:42px;font-weight:700}.sub{font-size:25px;font-weight:700}
+      .item{fill:#fff;stroke:#aebcae;stroke-width:2}.item2{fill:#fff;stroke:#c6b994;stroke-width:2}
+      .num{font-size:20px;font-weight:700}.label{font-size:24px;font-weight:700}.desc{font-size:17px}
+      .band1{fill:#e7efe8;stroke:#577360;stroke-width:2}.band2{fill:#f2ead9;stroke:#947944;stroke-width:2}
+      .note{font-size:22px;font-weight:600}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="980" rx="28"/>
+  <text class="ink head" x="700" y="70" text-anchor="middle" direction="rtl">دہرائی: ایمان کے چھ عقائد اور اسلام کے پانچ ستون</text>
+  <text class="ink desc" x="700" y="110" text-anchor="middle" direction="rtl">حدیثِ جبرائیل — صحیح مسلم 8a · اسلام اور ایمان کی الگ الگ فہرستیں</text>
+
+  <rect class="band1" x="65" y="150" width="1270" height="70" rx="16"/>
+  <text class="ink sub" x="700" y="197" text-anchor="middle" direction="rtl">ایمان کے چھ بنیادی عقائد — دل سے ماننے کی بنیادی باتیں</text>
+
+  <g>
+    <rect class="item" x="75" y="250" width="390" height="125" rx="18"/>
+    <text class="ink num" x="270" y="282" text-anchor="middle">1</text>
+    <text class="ink label" x="270" y="325" text-anchor="middle" direction="rtl">اللہ تعالیٰ</text>
+    <text class="ink desc" x="270" y="353" text-anchor="middle" direction="rtl">ایک، خالق اور رب</text>
+  </g>
+  <g>
+    <rect class="item" x="505" y="250" width="390" height="125" rx="18"/>
+    <text class="ink num" x="700" y="282" text-anchor="middle">2</text>
+    <text class="ink label" x="700" y="325" text-anchor="middle" direction="rtl">فرشتے</text>
+    <text class="ink desc" x="700" y="353" text-anchor="middle" direction="rtl">اللہ تعالیٰ کی مخلوق</text>
+  </g>
+  <g>
+    <rect class="item" x="935" y="250" width="390" height="125" rx="18"/>
+    <text class="ink num" x="1130" y="282" text-anchor="middle">3</text>
+    <text class="ink label" x="1130" y="325" text-anchor="middle" direction="rtl">آسمانی کتابیں</text>
+    <text class="ink desc" x="1130" y="353" text-anchor="middle" direction="rtl">اللہ تعالیٰ کی نازل کردہ کتابیں</text>
+  </g>
+  <g>
+    <rect class="item" x="75" y="400" width="390" height="125" rx="18"/>
+    <text class="ink num" x="270" y="432" text-anchor="middle">4</text>
+    <text class="ink label" x="270" y="475" text-anchor="middle" direction="rtl">انبیاء اور رسول</text>
+    <text class="ink desc" x="270" y="503" text-anchor="middle" direction="rtl">اللہ تعالیٰ کے بھیجے ہوئے رہنما</text>
+  </g>
+  <g>
+    <rect class="item" x="505" y="400" width="390" height="125" rx="18"/>
+    <text class="ink num" x="700" y="432" text-anchor="middle">5</text>
+    <text class="ink label" x="700" y="475" text-anchor="middle" direction="rtl">آخرت کا دن</text>
+    <text class="ink desc" x="700" y="503" text-anchor="middle" direction="rtl">دوبارہ اٹھایا جانا اور حساب</text>
+  </g>
+  <g>
+    <rect class="item" x="935" y="400" width="390" height="125" rx="18"/>
+    <text class="ink num" x="1130" y="432" text-anchor="middle">6</text>
+    <text class="ink label" x="1130" y="475" text-anchor="middle" direction="rtl">تقدیر</text>
+    <text class="ink desc" x="1130" y="503" text-anchor="middle" direction="rtl">اللہ تعالیٰ کا کامل علم اور فیصلہ</text>
+  </g>
+
+  <rect class="band2" x="65" y="565" width="1270" height="70" rx="16"/>
+  <text class="ink sub" x="700" y="612" text-anchor="middle" direction="rtl">اسلام کے پانچ ستون — بنیادی عبادات اور عملی ذمہ داریاں</text>
+
+  <g>
+    <rect class="item2" x="65" y="665" width="235" height="125" rx="18"/>
+    <text class="ink num" x="182" y="697" text-anchor="middle">1</text>
+    <text class="ink label" x="182" y="742" text-anchor="middle" direction="rtl">شہادت</text>
+    <text class="ink desc" x="182" y="770" text-anchor="middle" direction="rtl">ایمان کی گواہی</text>
+  </g>
+  <g>
+    <rect class="item2" x="332" y="665" width="235" height="125" rx="18"/>
+    <text class="ink num" x="449" y="697" text-anchor="middle">2</text>
+    <text class="ink label" x="449" y="742" text-anchor="middle" direction="rtl">نماز</text>
+    <text class="ink desc" x="449" y="770" text-anchor="middle" direction="rtl">پانچ وقت کی عبادت</text>
+  </g>
+  <g>
+    <rect class="item2" x="599" y="665" width="235" height="125" rx="18"/>
+    <text class="ink num" x="716" y="697" text-anchor="middle">3</text>
+    <text class="ink label" x="716" y="742" text-anchor="middle" direction="rtl">زکوٰۃ</text>
+    <text class="ink desc" x="716" y="770" text-anchor="middle" direction="rtl">شرائط کے ساتھ مالی عبادت</text>
+  </g>
+  <g>
+    <rect class="item2" x="866" y="665" width="235" height="125" rx="18"/>
+    <text class="ink num" x="983" y="697" text-anchor="middle">4</text>
+    <text class="ink label" x="983" y="742" text-anchor="middle" direction="rtl">رمضان کے روزے</text>
+    <text class="ink desc" x="983" y="770" text-anchor="middle" direction="rtl">رمضان میں صوم</text>
+  </g>
+  <g>
+    <rect class="item2" x="1133" y="665" width="202" height="125" rx="18"/>
+    <text class="ink num" x="1234" y="697" text-anchor="middle">5</text>
+    <text class="ink label" x="1234" y="742" text-anchor="middle" direction="rtl">حج</text>
+    <text class="ink desc" x="1234" y="770" text-anchor="middle" direction="rtl">استطاعت رکھنے والوں کے لیے</text>
+  </g>
+
+  <rect class="item" x="115" y="830" width="1170" height="92" rx="18"/>
+  <text class="ink note" x="700" y="870" text-anchor="middle" direction="rtl">یاد رکھیں: چھ عقائد الگ ہیں، پانچ ستون الگ ہیں۔</text>
+  <text class="ink desc" x="700" y="900" text-anchor="middle" direction="rtl">اسلام، ایمان اور احسان کو حدیثِ جبرائیل کی روشنی میں سمجھیں۔</text>
+  <text class="ink desc" x="700" y="958" text-anchor="middle" direction="rtl">اصل تعلیمی خاکہ — الفاظ اور اشکال پر مشتمل؛ کوئی غیبی منظر یا شخصیت نہیں۔</text>
+</svg>
