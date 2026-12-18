@@ -2,7 +2,7 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A05
 
-This is the A05 course workspace. The first Urdu-first editorial drafts for **Volume I, Chapters 01–04, Volume II, Chapters 05–08, and Volume III, Chapter 09** have been committed, each with a separate teacher answer key and chapter-specific source register. Twenty-two original non-depictive SVG diagrams are registered across the eleven drafted chapters. The remaining three chapters are still outline-only. None of the
+This is the A05 course workspace. The first Urdu-first editorial drafts for **Volume I, Chapters 01–04, Volume II, Chapters 05–08, and Volume III, Chapters 09–11** have been committed, each with a separate teacher answer key and chapter-specific source register. Twenty-two original non-depictive SVG diagrams are registered across the eleven drafted chapters. The remaining two chapters are still outline-only. None of the
 drafts has been collated against selected printed editions, reviewed by qualified specialists,
 or approved for publication.
 
