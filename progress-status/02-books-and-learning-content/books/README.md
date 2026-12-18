@@ -244,13 +244,15 @@ The Master Curriculum Catalogue also specifies a separate supporting Arabic prog
 
 ## 5. Current manuscript shelf — actual repository status
 
-The following are the textbook workspaces currently present under `courses/`. Four book workspaces are present: YE-01, A02, YE-03 and YE-04. YE-03 is paused with a saved handover; YE-04 is the active Young Explorers production workstream. This is a snapshot of the current content archive, not a statement that the remaining planned books are cancelled.
+The following are the textbook workspaces currently present under `courses/`. Five dedicated workspaces are present: YE-01, A02, YE-03, YE-04 and YE-05. YE-03 is paused with a saved handover; YE-04 has a complete twelve-chapter first-draft set awaiting review; YE-05 is the active Young Explorers production workstream with Chapter 1 drafted. This is a snapshot of the current content archive, not a statement that the remaining planned books are cancelled.
 
 | Book ID | Book | Workspace | Current manuscript status |
 |---|---|---|---|
 | YE-01 | My First Journey to Knowing Allah | [YE-01 manuscript workspace](../../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/README.md) | Working child edition has 12 proposed chapters and separate answer-key drafts. Source recovery and first rewrites exist; whole-book line edit, final chapter alignment, source collation, education and scholarly reviews remain pending. |
 | A02 | The Foundations of Iman: What Muslims Believe | [A02 manuscript workspace](../../../courses/A02-FOUNDATIONS-OF-IMAN/README.md) | 12 Urdu-first chapter drafts, 12 answer keys, cumulative assessment, source register and structural audit exist. Printed-source collation, qualified scholarly review, copy-edit and publication approval remain pending. |
 | YE-03 | My Beloved Prophet Muhammad ﷺ | [YE-03 manuscript workspace](../../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) | 12/12 first editorial chapters and answer keys; paused with a detailed handover saved. Initial Urdu edit 12/12; detailed proofread 4/12; source collation and qualified review remain open. |
+| YE-04 | Discovering Islam: My First Islamic Beliefs | [YE-04 manuscript workspace](../../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/README.md) | 12/12 chapter manuscripts, 12 answer keys and 12 original SVG visuals; first-draft set complete, review gates remain open. |
+| YE-05 | The Good Muslim: Manners and Beautiful Character | [YE-05 manuscript workspace](../../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/README.md) | Chapter 1 / 12, separate answer key and original SVG; 12-chapter plan established, active production. |
 
 ### Manuscript navigation
 
@@ -258,8 +260,9 @@ The following are the textbook workspaces currently present under `courses/`. Fo
 - **A02:** [Course README](../../../courses/A02-FOUNDATIONS-OF-IMAN/README.md) · [Completion status](../../../courses/A02-FOUNDATIONS-OF-IMAN/A02-COMPLETION-STATUS_v1.0.md) · [Whole-course editorial audit](../../../courses/A02-FOUNDATIONS-OF-IMAN/A02-WHOLE-COURSE-EDITORIAL-AUDIT_v1.0.md) · [Consolidated reference register](../../../courses/A02-FOUNDATIONS-OF-IMAN/reviews/A02-CONSOLIDATED-REFERENCE-REGISTER_v1.0.md)
 - **YE-03:** [Course README](../../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) · [Book specification](../../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) · [Chapter index](../../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/README.md) · [Completion status](../../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/YE-03-COMPLETION-STATUS_v1.0.md)
 - **YE-04:** [Course README](../../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/README.md) · [Book specification](../../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) · [Chapter index](../../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/README.md) · [Completion status](../../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/YE-04-COMPLETION-STATUS_v1.0.md)
+- **YE-05:** [Course README](../../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/README.md) · [Book specification](../../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md) · [Chapter index](../../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/README.md) · [Completion status](../../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/YE-05-COMPLETION-STATUS_v1.0.md)
 
-**Status caution:** A02's source locator checks do not equal printed-edition collation or scholarly approval. YE-01's editorial rewrite count does not resolve its outstanding content-transfer and source-edition decisions. YE-03 has twelve first-draft chapters but remains paused with its review gates open. YE-04 has one of twelve planned child-level chapters drafted and is the current production workstream.
+**Status caution:** A02's source locator checks do not equal printed-edition collation or scholarly approval. YE-01's editorial rewrite count does not resolve its outstanding content-transfer and source-edition decisions. YE-03 has twelve first-draft chapters but remains paused with its review gates open. YE-04 has all twelve first-draft child-level chapters, answer keys and visuals; YE-05 has Chapter 1 drafted and is the current production workstream.
 
 ---
 
