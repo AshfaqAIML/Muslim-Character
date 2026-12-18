@@ -1,7 +1,7 @@
 # A07 — Volume I Chapter Index
 
 **Volume theme:** Before Revelation to Hijrah  
-**Status:** Chapters 01–05 have first editorial drafts, separate answer keys, initial source registers and two original SVG visuals each. Chapters 06–09 remain outline-only. The proposed volume allocation remains subject to D-03.
+**Status:** Chapters 01–06 have first editorial drafts, separate answer keys, initial source registers and two original SVG visuals each. Chapters 07–09 remain outline-only. The proposed volume allocation remains subject to D-03.
 
 | Chapter | Official title | Manuscript | Answer key | Source register | Visuals |
 |---:|---|---|---|---|---|
@@ -10,7 +10,7 @@
 | 03 | Marriage to Khadijah رضي الله عنها | [Chapter 03](CHAPTER-03-MARRIAGE-TO-KHADIJAH.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Character profile](visuals/CHAPTER-03-KHADIJAH-CHARACTER-PROFILE.svg) · [Household context](visuals/CHAPTER-03-MAKKAH-HOUSEHOLD-CONTEXT.svg) |
 | 04 | The First Revelation | [Chapter 04](CHAPTER-04-THE-FIRST-REVELATION.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Narrative sequence](visuals/CHAPTER-04-FIRST-REVELATION-SEQUENCE.svg) · [Early believers gallery](visuals/CHAPTER-04-EARLY-BELIEVERS-GALLERY.svg) |
 | 05 | The Early Muslim Community | [Chapter 05](CHAPTER-05-THE-EARLY-MUSLIM-COMMUNITY.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Dar al-Arqam learning diagram](visuals/CHAPTER-05-DAR-AL-ARQAM-LEARNING-DIAGRAM.svg) · [Community composition](visuals/CHAPTER-05-EARLY-COMMUNITY-COMPOSITION.svg) |
-| 06 | Persecution and Patience in Makkah | Outline only | — | — | — |
+| 06 | Persecution and Patience in Makkah | [Chapter 06](CHAPTER-06-PERSECUTION-AND-PATIENCE-IN-MAKKAH.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Opposition diagram](visuals/CHAPTER-06-PERSECUTION-AND-RESPONSES-DIAGRAM.svg) · [Patience and support](visuals/CHAPTER-06-PATIENCE-AND-MUTUAL-SUPPORT.svg) |
 | 07 | Migration to Abyssinia | Outline only | — | — | — |
 | 08 | The Isra and Mi'raj | Outline only | — | — | — |
 | 09 | The Pledges of Aqabah and Hijrah | Outline only | — | — | — |
@@ -58,4 +58,13 @@
 - Source register: initial research register; printed-source collation incomplete.
 - Answer key: first draft; educational review pending.
 - Visuals: two original non-depictive SVGs; no people, Prophetic depiction or unseen beings are shown.
+- Publication: not approved.
+
+
+## Review status for Chapter 06
+
+- Manuscript: first Urdu editorial draft; not scholar-approved.
+- Source register: initial research register; printed Qur'an, translation, Hadith and Seerah edition collation incomplete.
+- Answer key: first teacher-facing draft; educational review pending.
+- Visuals: two original non-depictive SVG diagrams; no people or unseen beings depicted.
 - Publication: not approved.
