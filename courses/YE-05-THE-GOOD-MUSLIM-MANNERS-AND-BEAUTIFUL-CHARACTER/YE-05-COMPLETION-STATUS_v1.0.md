@@ -6,7 +6,7 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** B01 — Akhlaq; B02 — Adab  
 **Last updated:** 18 December 2026  
-**Overall status:** IN PROGRESS — IN PROGRESS — CHAPTERS 1–2 FIRST DRAFTS CREATED
+**Overall status:** IN PROGRESS — CHAPTERS 1–2 FIRST DRAFTS CREATED
 
 ## Deliverable status
 
