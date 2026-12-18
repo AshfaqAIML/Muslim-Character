@@ -1,0 +1,28 @@
+# A06 Volume I — Chapter Index
+
+**Volume:** I — Introduction to Hadith and Sunnah  
+**Course:** A06 — Understanding Hadith and the Sunnah  
+**Planned chapters in this volume:** 6  
+**Current content stage:** 1 / 6 first-draft manuscript and separate teacher answer key
+
+| Chapter | Title | Manuscript | Separate teacher answer key | Source register | Status |
+|---:|---|---|---|---|---|
+| 01 | Why the Sunnah Matters | [Chapter 01](./CHAPTER-01-WHY-THE-SUNNAH-MATTERS.md) | [Answer key](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md) | First editorial draft; online locators checked; printed collation and specialist review pending |
+| 02 | Hadith and Its Relationship With the Qur'an | Planned | Planned | Planned | Outline only |
+| 03 | The Prophet's Companions as Transmitters | Planned | Planned | Planned | Outline only |
+| 04 | The Early Preservation of Hadith | Planned | Planned | Planned | Outline only |
+| 05 | The Development of Hadith Collections | Planned | Planned | Planned | Outline only |
+| 06 | The Sanad and Matn | Planned | Planned | Planned | Outline only |
+
+## Chapter 01 supporting records
+
+- [Chapter 01 source register](../reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md)
+- [Volume I visual asset register](../assets/README.md)
+- [Sunnah and Hadith terms diagram](../assets/A06-V01-CH01-SUNNAH-HADITH-TERMS.svg)
+- [Qur'anic authority flow diagram](../assets/A06-V01-CH01-QURANIC-AUTHORITY-FLOW.svg)
+
+## Drafting and review rule
+
+Preserve the course chapter titles and numbering from the Master Curriculum Catalogue and the A06 course outline document. Each chapter requires an Urdu-first manuscript, separate teacher answer key, chapter-level source register, and the non-depictive visuals specified in its outline.
+
+A first draft is not source-verified, scholar-approved or publication-ready. Do not reproduce Qur'anic Arabic or a published Urdu translation until the exact selected Mushaf / translation edition and relevant pages have been checked and logged. Do not invent Hadith wording, grading, report numbers, publisher details or page references.
