@@ -1,0 +1,82 @@
+# A05 — Completion Status
+
+**Official course title:** Understanding the Qur'an: Tafsir and Thematic Study  
+**Core textbook:** *Understanding the Qur'an: A Guided Journey Through Its Teachings and Message*  
+**School:** A — Foundations of Islam and Muslim Identity  
+**Permanent course ID:** A05  
+**Academic level:** Intermediate–Advanced  
+**Target age:** 14–25; adult edition  
+**Prerequisites:** A04 recommended  
+**Primary discipline:** Tafsir and Tadabbur  
+**Primary language:** Urdu; Arabic for revealed texts; English supplementary  
+**Last updated:** 18 December 2026  
+**Overall status:** IN PROGRESS — FIRST EDITORIAL DRAFT OF VOLUME I, CHAPTER 01 CREATED
+
+## Course structure
+
+The Master Curriculum Catalogue specifies 13 chapters across three planned volumes. The current volume allocation is documented as an editorial proposal and remains subject to curriculum-owner ratification.
+
+| Volume | Theme | Planned chapters | Draft manuscripts | Separate answer keys | Current stage |
+|---|---|---:|---:|---:|---|
+| I | Foundational Surahs and Qur'anic worldview | 4 | 1 / 4 | 1 / 4 | Chapter 01 first draft; Chapters 02–04 outline only |
+| II | Prophets, communities, ethics and society | 4 | 0 / 4 | 0 / 4 | Outline-only |
+| III | Thematic Tafsir and contemporary application | 5 | 0 / 5 | 0 / 5 | Outline-only |
+| **Total** | | **13** | **1 / 13** | **1 / 13** | **In progress** |
+
+## Chapter 01 deliverables
+
+| Deliverable | Status | Evidence |
+|---|---|---|
+| Existing chapter outline | PRESENT | [Chapter 01 outline](./books/VOLUME-01/chapter-outlines/CHAPTER-01-OUTLINE.md) |
+| Urdu-first manuscript | FIRST EDITORIAL DRAFT | [How to Approach the Tafsir of the Qur'an](./books/VOLUME-01/chapters/CHAPTER-01-HOW-TO-APPROACH-TAFSIR.md) |
+| Separate teacher answer key | FIRST DRAFT | [Chapter 01 answer key](./books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) |
+| Chapter-specific source register | CREATED — INITIAL LOCATORS ONLY | [Chapter 01 source register](./books/VOLUME-01/reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md) |
+| Tafsir source relationship diagram | CREATED — ORIGINAL SVG | [Source relationship](./books/VOLUME-01/assets/A05-V01-CH01-TAFSIR-SOURCE-RELATIONSHIP.svg) |
+| Classical Tafsir reference map | CREATED — ORIGINAL SVG | [Classical Tafsir map](./books/VOLUME-01/assets/A05-V01-CH01-CLASSICAL-TAFSIR-MAP.svg) |
+| Visual asset register | CREATED | [Volume I assets](./books/VOLUME-01/assets/README.md) |
+| Chapter index | CREATED | [Volume I chapter index](./books/VOLUME-01/chapters/README.md) |
+
+## Review and source status
+
+| Gate | Status | Remaining evidence |
+|---|---|---|
+| Qur'anic online locators | INITIAL LOCATORS RECORDED | These are navigation aids only |
+| Printed Mushaf collation | BLOCKED — EDITION NOT SELECTED | Exact edition, publisher, printing, title/imprint page and verse-page checks |
+| Kanz-ul-Iman translation collation | NOT STARTED | Exact edition and word-for-word checks if formal translation quotations are introduced |
+| Hadith source verification | NO VERBATIM HADITH USED IN CHAPTER 01 | Any later Hadith addition requires a full report record |
+| Classical Tafsir edition control | NOT STARTED | Exact title, author, editor, publisher, printing, volume and page records |
+| Specialist Tafsir review | NOT STARTED | Named qualified reviewer, scope, date, findings and correction log |
+| Hanafi / Sunni scholarly framing review | NOT STARTED | Qualified review of terminology and attribution |
+| Urdu proofreading | NOT STARTED | Full language edit |
+| Educational review | NOT STARTED | Intermediate–advanced learner review and assignment pilot |
+| Visual review | CREATED; ACCESSIBILITY / SCHOLARLY REVIEW PENDING | Alt text, Urdu rendering and content review |
+| Digital reader integration | NOT STARTED | A05-specific seed, reader routes and QA have not been developed |
+| Publication approval | NOT APPROVED | All nine project publication gates must be satisfied |
+
+## Important editorial and scholarly cautions
+
+- The source register records online locators only; printed-source collation is not complete.
+- Chapter 01 deliberately avoids uncollated verbatim Qur'anic Arabic and published Urdu translation quotations.
+- Classical Tafsir descriptions are introductory study summaries, not exhaustive methodological classifications.
+- A source being named in a bibliography does not prove that a particular edition or page was consulted.
+- Do not describe this draft as verified, scholar-approved, final or publication-ready.
+- The course's proposed volume boundaries and parts remain proposals pending documented curriculum-owner approval.
+
+## Next production sequence
+
+1. Complete Chapter 02 — **Surah al-Fatihah: The Foundation of Guidance** — from its existing outline, with a separate answer key, source register and specified non-depictive visual resources.
+2. Continue with Chapters 03 and 04 of Volume I.
+3. Proceed to Volumes II and III in the preserved course sequence.
+4. Select exact printed Qur'an and Tafsir editions and collate every quoted source.
+5. Obtain specialist Tafsir, Urdu, educational and safeguarding reviews before any publication claim.
+6. Consider reader integration only after the manuscript/reader requirements, seed and verification process are defined.
+
+## Navigation
+
+- [Course README](./README.md)
+- [Course architecture](./COURSE-ARCHITECTURE_v1.0.md)
+- [Volume I specification and table of contents](./books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md)
+- [Volume I chapter index](./books/VOLUME-01/chapters/README.md)
+- [Volume I chapter outlines](./books/VOLUME-01/chapter-outlines/)
+- [Volume I visual assets](./books/VOLUME-01/assets/README.md)
+- [Chapter 01 source register](./books/VOLUME-01/reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md)
