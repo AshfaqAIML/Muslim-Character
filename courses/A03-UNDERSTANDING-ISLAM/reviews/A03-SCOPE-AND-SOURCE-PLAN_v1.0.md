@@ -66,6 +66,19 @@ These references were checked online for locator and basic claim fit while prepa
 
 **Wording control:** Urdu meanings in the Chapter 2 draft are editorial explanations, not verbatim quotations from Kanz-ul-Iman or a named Hadith translator. The diagram is an instructional map, not a complete theological or legal taxonomy.
 
+## Chapter 3 — online locator check (18 December 2026)
+
+These sources were checked online for Arabic text, locator and basic claim fit while preparing the Chapter 3 first editorial draft. This is a preliminary online check, not printed-source collation, full Tafsir review or scholarly approval.
+
+| Claim / use | Source locator | Initial check | Remaining work |
+|---|---|---|---|
+| Faith linked with righteous action and social duties | Qur'an 2:177 — https://quran.com/2/177 | Arabic verse, translation and nearby Tafsir/context panel viewed; the verse links belief with giving, prayer, Zakat, fulfilling promises and patience. | Compare Arabic with approved Mushaf and selected Kanz-ul-Iman printing; qualified Tafsir and educational review. |
+| The Messenger and believers affirm faith | Qur'an 2:285–286 — https://quran.com/2/285 | Full Arabic of 2:285 and its English rendering checked; nearby 2:286 context consulted. | Printed Mushaf/translation collation and qualified review of the selected explanatory wording. |
+| Call to maintain belief in Allah, Messenger and revelation | Qur'an 4:136 — https://quran.com/4/136 | Full Arabic locator, translation and surrounding passage through 4:141 viewed. | Compare exact printed text/translation and review full context. |
+| Six foundations of Iman in Hadith Jibril | Sahih Muslim 8a — https://sunnah.com/muslim:8a | Arabic matn and translation inspected at the passage where the question “inform me about Iman” is answered; it lists belief in Allah, angels, Books, Messengers, Last Day and Divine Decree (good and bad). The same long report includes the Islam and Ihsan questions and concludes Jibril came to teach the religion. Sunnah.com identifies it as Sahih Muslim 8a, in-book reference Book 1, Hadith 1. | Collate the complete relevant passage against the selected printed edition and its numbering/translation. Confirm exact Urdu rendering with the chosen translator or keep it labelled as an editorial paraphrase. |
+
+**Wording control:** The Chapter 3 Urdu meanings are editorial explanations. The chapter uses selected Arabic phrases and labels them as selected wording; do not present the explanatory Urdu as a verbatim published translation. The six-part visual is a learning summary, not an exhaustive theology chart. A02 remains the full course for detailed Aqeedah.
+
 ## Translation and reference policy
 
 - Qur'anic Arabic must be checked against the approved Mushaf; the exact selected edition must be recorded.
