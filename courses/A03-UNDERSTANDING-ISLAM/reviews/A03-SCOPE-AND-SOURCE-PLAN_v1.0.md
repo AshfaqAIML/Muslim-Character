@@ -79,6 +79,21 @@ These sources were checked online for Arabic text, locator and basic claim fit w
 
 **Wording control:** The Chapter 3 Urdu meanings are editorial explanations. The chapter uses selected Arabic phrases and labels them as selected wording; do not present the explanatory Urdu as a verbatim published translation. The six-part visual is a learning summary, not an exhaustive theology chart. A02 remains the full course for detailed Aqeedah.
 
+## Chapter 4 — online locator check (18 December 2026)
+
+These sources were checked online for Arabic text, locator and basic claim fit while preparing the Chapter 4 first editorial draft. This is a preliminary online check, not printed-source collation, a complete Tafsir review or scholarly approval.
+
+| Claim / use | Source locator | Initial check | Remaining work |
+|---|---|---|---|
+| Hadith Jibril: Ihsan as worship with awareness that Allah sees the worshipper | Sahih Muslim 8a — https://sunnah.com/muslim:8a | Relevant Arabic wording and full hadith context viewed; the report distinguishes the questions on Islam, Iman and Ihsan and identifies Jibril as the teacher of religion. | Collate the relevant passage and variant against the selected printed edition; record translator and numbering. |
+| Ihsan alongside justice and social duties | Qur'an 16:90 — https://quran.com/16/90 | Arabic verse and translations viewed; verse names justice and Ihsan, gives to relatives and prohibits indecency, wrong and aggression. | Compare with approved Mushaf and exact Kanz-ul-Iman edition; review Tafsir/context. |
+| Striving and guidance for the Muhsinin | Qur'an 29:69 — https://quran.com/29/69 | Arabic and translation locator viewed; neighbouring verses through 29:69 consulted. | Preserve passage context and compare printed translation/Tafsir. |
+| Sincere worship | Qur'an 98:5 — https://quran.com/98/5 | Full Arabic locator and translations viewed; verse mentions worship of Allah with sincere devotion, prayer and Zakat. | Compare approved Mushaf and Urdu translation; review complete context. |
+| Actions and intentions | Sahih al-Bukhari 1 — https://sunnah.com/bukhari:1 | Arabic matn, translation and locator viewed; report states that actions are judged by intentions. | Collate with selected printed edition and translation; use only to support the role of intention, not as a complete definition of Ihsan. |
+| Ihsan in a specific practical context | Sahih Muslim 1955a — https://sunnah.com/muslim:1955 | Arabic matn, translation and chapter locator viewed; its specific context is humane and careful conduct in slaughtering. | Preserve its particular context; avoid extending it into an invented general ruling. Consider age-appropriate treatment in final edition. |
+
+**Wording control:** The Chapter 4 Urdu renderings are editorial explanations, not verbatim quotations from a named translation. Hadith Muslim 8a is the defining source for the worship-consciousness wording. The Bukhari intentions report is contextual support only. Muslim 1955a must remain within its specific context. The visual is a learning summary and not a complete theological taxonomy.
+
 ## Translation and reference policy
 
 - Qur'anic Arabic must be checked against the approved Mushaf; the exact selected edition must be recorded.
