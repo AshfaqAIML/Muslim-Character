@@ -3,7 +3,7 @@
 **Volume:** I — Introduction to Hadith and Sunnah  
 **Course:** A06 — Understanding Hadith and the Sunnah  
 **Planned chapters in this volume:** 6  
-**Current content stage:** 4 / 6 first-draft manuscripts and separate teacher answer keys
+**Current content stage:** 5 / 6 first-draft manuscripts and separate teacher answer keys
 
 | Chapter | Title | Manuscript | Separate teacher answer key | Source register | Status |
 |---:|---|---|---|---|---|
@@ -11,7 +11,7 @@
 | 02 | Hadith and Its Relationship With the Qur'an | [Chapter 02](./CHAPTER-02-HADITH-AND-ITS-RELATIONSHIP-WITH-THE-QURAN.md) | [Answer key](./answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-02-SOURCE-REGISTER_v1.0.md) | First editorial draft; online locators checked; printed collation and specialist review pending |
 | 03 | The Prophet's Companions as Transmitters | [Chapter 03](./CHAPTER-03-THE-PROPHETS-COMPANIONS-AS-TRANSMITTERS.md) | [Answer key](./answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-03-SOURCE-REGISTER_v1.0.md) | First editorial draft; online locators checked; printed collation and specialist review pending |
 | 04 | The Early Preservation of Hadith | [Chapter 04](./CHAPTER-04-THE-EARLY-PRESERVATION-OF-HADITH.md) | [Answer key](./answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-04-SOURCE-REGISTER_v1.0.md) | First editorial draft; online locators checked; printed collation and historical/specialist review pending |
-| 05 | The Development of Hadith Collections | Planned | Planned | Planned | Outline only |
+| 05 | The Development of Hadith Collections | [Chapter 05](./CHAPTER-05-THE-DEVELOPMENT-OF-HADITH-COLLECTIONS.md) | [Answer key](./answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-05-SOURCE-REGISTER_v1.0.md) | First editorial draft; online source review recorded; printed collation and specialist review pending |
 | 06 | The Sanad and Matn | Planned | Planned | Planned | Outline only |
 
 ## Chapter 01 supporting records
@@ -38,6 +38,12 @@
 - [Chapter 04 source register](../reviews/CHAPTER-04-SOURCE-REGISTER_v1.0.md)
 - [Early Hadith preservation timeline](../assets/A06-V01-CH04-PRESERVATION-TIMELINE.svg)
 - [Sahifah-to-collection flow diagram](../assets/A06-V01-CH04-SAHIFAH-TO-COLLECTION-FLOW.svg)
+
+## Chapter 05 supporting records
+
+- [Chapter 05 source register](../reviews/CHAPTER-05-SOURCE-REGISTER_v1.0.md)
+- [Musnad–musannaf comparison](../assets/A06-V01-CH05-MUSNAD-MUSANNAF-COMPARISON.svg)
+- [Six Books reference chart](../assets/A06-V01-CH05-SIX-BOOKS-REFERENCE-CHART.svg)
 
 ## Drafting and review rule
 
