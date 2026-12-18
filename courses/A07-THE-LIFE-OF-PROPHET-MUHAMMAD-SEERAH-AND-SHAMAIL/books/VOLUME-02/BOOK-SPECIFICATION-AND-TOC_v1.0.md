@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: First-draft development in progress.** Chapters 10–11 have first Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapters 12–14 remain outline-only. No chapter has been reviewed or approved by qualified scholars; religious quotations and historical claims require printed-source collation and specialist review.
+**Status: First-draft development in progress.** Chapters 10–12 have first Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapters 13–14 remain outline-only. No chapter has been reviewed or approved by qualified scholars; religious quotations and historical claims require printed-source collation and specialist review.
 
 ## Book Identity
 
