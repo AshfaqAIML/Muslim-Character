@@ -1,14 +1,14 @@
 # A07 — Volume I Chapter Index
 
 **Volume theme:** Before Revelation to Hijrah  
-**Status:** Chapters 01–03 have first editorial drafts, separate answer keys, initial source registers and two original SVG visuals each. Chapters 04–09 remain outline-only. The proposed volume allocation remains subject to D-03.
+**Status:** Chapters 01–04 have first editorial drafts, separate answer keys, initial source registers and two original SVG visuals each. Chapters 05–09 remain outline-only. The proposed volume allocation remains subject to D-03.
 
 | Chapter | Official title | Manuscript | Answer key | Source register | Visuals |
 |---:|---|---|---|---|---|
 | 01 | Arabia Before the Prophetic Mission | [Chapter 01](CHAPTER-01-ARABIA-BEFORE-THE-PROPHETIC-MISSION.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Regional orientation map](../visuals/CHAPTER-01-ARABIA-REGIONAL-ORIENTATION.svg) · [Tribal society and trade diagram](../visuals/CHAPTER-01-TRIBAL-SOCIETY-AND-TRADE-DIAGRAM.svg) |
 | 02 | The Birth and Early Life of Muhammad ﷺ | [Chapter 02](CHAPTER-02-BIRTH-AND-EARLY-LIFE-OF-MUHAMMAD.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Timeline](visuals/CHAPTER-02-BIRTH-TO-REVELATION-TIMELINE.svg) · [Hijaz schematic](visuals/CHAPTER-02-MAKKAH-AND-HIJAZ-SCHEMATIC-MAP.svg) |
 | 03 | Marriage to Khadijah رضي الله عنها | [Chapter 03](CHAPTER-03-MARRIAGE-TO-KHADIJAH.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Character profile](visuals/CHAPTER-03-KHADIJAH-CHARACTER-PROFILE.svg) · [Household context](visuals/CHAPTER-03-MAKKAH-HOUSEHOLD-CONTEXT.svg) |
-| 04 | The First Revelation | Outline only | — | — | — |
+| 04 | The First Revelation | [Chapter 04](CHAPTER-04-THE-FIRST-REVELATION.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Narrative sequence](visuals/CHAPTER-04-FIRST-REVELATION-SEQUENCE.svg) · [Early believers gallery](visuals/CHAPTER-04-EARLY-BELIEVERS-GALLERY.svg) |
 | 05 | The Early Muslim Community | Outline only | — | — | — |
 | 06 | Persecution and Patience in Makkah | Outline only | — | — | — |
 | 07 | Migration to Abyssinia | Outline only | — | — | — |
@@ -40,4 +40,13 @@
 - Source register: initial research register; printed-source collation incomplete.
 - Answer key: first draft; educational review pending.
 - Visuals: two original non-depictive SVGs.
+- Publication: not approved.
+
+
+## Review status for Chapter 04
+
+- Manuscript: first Urdu editorial draft; not scholar-approved.
+- Source register: initial research register; printed-source collation incomplete.
+- Answer key: first draft; educational review pending.
+- Visuals: two original non-depictive SVGs; no Prophetic, angelic or unseen figures are depicted.
 - Publication: not approved.
