@@ -2,7 +2,7 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A06
 
-This workspace contains the authoritative course architecture, volume specifications, chapter outlines and consolidated chapter-generation blueprint. First-draft production has now begun for Volume I. Drafting status is tracked separately from source collation, scholarly approval and publication.
+This workspace contains the authoritative course architecture, volume specifications, chapter outlines and consolidated chapter-generation blueprint. First-draft production is complete for Volume I and has begun for Volume II. Drafting status is tracked separately from source collation, scholarly approval and publication.
 
 ## Documents
 
