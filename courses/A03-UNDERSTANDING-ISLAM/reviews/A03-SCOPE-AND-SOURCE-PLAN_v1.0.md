@@ -1,0 +1,71 @@
+# A03 — Scope and Source Plan
+
+**Course:** A03 — Understanding Islam: Shariah, Fiqh, Iman and Ihsan  
+**Book:** *Living Islam: The Foundations, Structure and Practice of the Muslim Faith*  
+**Urdu working title:** اسلام کی سمجھ: شریعت، فقہ، ایمان اور احسان  
+**Status:** INITIAL ONLINE LOCATOR AND EDITORIAL PLAN — NOT SCHOLAR-APPROVED
+
+## Governing scope
+
+The twelve-chapter sequence and course objectives are transferred from the Master Curriculum Catalogue v1.0. This is a single-volume Foundation II–Intermediate course for ages 11–19. A01 and A02 are prerequisites or equivalent prior knowledge.
+
+The course is an introductory map of Islam's dimensions and jurisprudential understanding. It is not an advanced Aqeedah, Tafsir, Hadith authentication, Usul al-Fiqh or practical Fatwa manual.
+
+## Course boundaries
+
+- Refer back to A01 for detailed Tawhid and knowing Allah.
+- Refer back to A02 for the six articles of Iman and detailed Sunni Aqeedah.
+- Refer forward to A08 for practical and detailed Hanafi Fiqh.
+- Do not reproduce specialist content assigned to A05 (Tafsir) or A06 (Hadith and Sunnah).
+- Explain recognised Sunni scholarship fairly; do not disparage other schools or make unsupported claims of consensus.
+- Refer personal case-specific religious questions to qualified scholars.
+
+## Working scholarly orientation
+
+The wider project framework proposes Sunni Islam, Hanafi jurisprudence and traditional South Asian Ahl-e-Sunnat/Barelvi scholarly heritage where relevant, while documenting established scholarship outside this orientation fairly. Formal advisory-board ratification remains pending. This plan does not certify any position as approved by an institutional scholarly board.
+
+## Planned chapter source families
+
+| Chapter | Core topic | Initial source families | Verification caution |
+|---:|---|---|---|
+| 01 | What does it mean to be a Muslim? | Qur'an 3:19; 2:208; Sahih Muslim 8a (Hadith of Jibril); Sahih al-Bukhari 8 | Preserve the context of the verses; Hadith Muslim 8a is a long report and only relevant portions may be excerpted. Distinguish locator check from printed collation. |
+| 02 | Meaning and structure of Islam | Qur'an 3:19; 5:3; 2:208; Sahih al-Bukhari 8; Sahih Muslim 8a | Do not simply repeat Chapter 1; build conceptual detail. |
+| 03 | Meaning of Iman | Qur'an 2:177; 2:285; 4:136; Sahih Muslim 8a | Cross-reference A02; do not restate all six belief chapters. |
+| 04 | Meaning of Ihsan | Qur'an 16:90; 29:69; Sahih Muslim 8a; selected verified sources on sincerity and excellence | Avoid claims that Ihsan is only a feeling or only an outward act. |
+| 05 | Five pillars | Qur'an 2:43; 2:183; 3:97; 9:60; Sahih al-Bukhari 8 and Sahih Muslim 16 | Detailed rulings belong in A08; distinguish obligation from circumstances and capacity. |
+| 06 | Shariah | Qur'an 5:48; 45:18; 42:13; selected classical sources after edition selection | Explain divine guidance without collapsing Shariah into every individual juristic opinion. |
+| 07 | Fiqh | Qur'an 9:122; verified Hadith on religious understanding; selected Hanafi and Usul sources | Explain qualified human understanding; do not create legal rulings from isolated translations. |
+| 08 | Madhhabs | Historical and methodological sources for the four Sunni schools; selected classical works | Avoid inaccurate founding myths, sectarian polemic or the claim that every difference is identical in status. |
+| 09 | Hanafi school | Reliable biographical and legal-methodological sources on Abu Hanifa and major students | Check exact editions and avoid anecdotal stories without reliable source evidence. |
+| 10 | Ijma, Qiyas and reasoning | Qur'an 4:59; 59:2 (with context); classical Usul al-Fiqh works | Do not teach an oversimplified definition as exhaustive or claim consensus without proof. |
+| 11 | Worship, ethics and social responsibility | Qur'an 2:177; 16:90; 49:13; verified reports on worship and good conduct | Show the relationship between ritual and ethical duties without making a single act a measure of someone's faith. |
+| 12 | Complete way of life | Qur'an 2:208; 6:162; 16:90; course-wide verified sources | Integrate previously taught content; avoid introducing unsupported rulings in the summary. |
+
+## Primary locators for Chapter 1
+
+1. **Qur'an 3:19** — states that the religion with Allah is Islam. Online locator: [Qur'an 3:19](https://quran.com/3/19).
+2. **Qur'an 2:208** — calls on believers to enter into Islam wholeheartedly and not to follow the steps of Satan. The lesson uses this as a reminder of wholehearted religious commitment; its wider context should be checked in Tafsir. Online locator: [Qur'an 2:208](https://quran.com/2/208).
+3. **Sahih Muslim 8a — Hadith of Jibril** — explains Islam, Iman and Ihsan through distinct questions and answers, and concludes that Jibril came to teach people their religion. The chapter summarises the report rather than reproducing it in full. Online locator: [Sahih Muslim 8a](https://sunnah.com/muslim:8a).
+4. **Sahih al-Bukhari 8** — describes Islam as built upon five foundations: testimony, prayer, Zakat, Hajj and fasting Ramadan. Online locator: [Sahih al-Bukhari 8](https://sunnah.com/bukhari:8).
+
+**Editorial decision:** Chapter 1 introduces Islam, Iman and Ihsan as three dimensions explained in the Hadith of Jibril. It does not claim that the terms have only one meaning in every context or that the three are unrelated compartments. The lesson gives an overview and directs learners to later chapters for details. It references A01 and A02 rather than repeating their full subject matter. The Urdu text labels its own explanations as **آسان وضاحتی مفہوم** and does not quote Kanz-ul-Iman or a published Hadith translation as if it were verbatim. Online locator checks are preliminary; selected printed editions, full context, Urdu translation wording and qualified scholarly review remain open.
+
+## Translation and reference policy
+
+- Qur'anic Arabic must be checked against the approved Mushaf; the exact selected edition must be recorded.
+- The project's proposed primary Urdu translation is Kanz-ul-Iman. Its exact publisher, printing and edition must be identified before verbatim quotations are introduced.
+- Editorial Urdu explanations must be labelled as explanations, not as Kanz-ul-Iman.
+- Hadith entries must record collection, book/chapter, reference number and numbering scheme, Companion narrator where verified, report variant, Arabic matn, translator/edition and grading authority where relevant.
+- Do not infer Hadith grading from a search snippet or from the mere presence of a report in a collection.
+- Classical Fiqh and Usul al-Fiqh sources must be recorded with exact edition information and relevant chapter/section; do not invent page references.
+
+## Review gates
+
+- [ ] Confirm the course's prerequisite mapping to A01 and A02.
+- [ ] Obtain scholarly-advisory ratification of the working Sunni/Hanafi and South Asian Ahl-e-Sunnat/Barelvi framing.
+- [ ] Select the approved Mushaf and exact Kanz-ul-Iman edition.
+- [ ] Select printed Sahih al-Bukhari and Sahih Muslim editions and record numbering systems.
+- [ ] Identify exact editions of any classical Fiqh and Usul works actually consulted.
+- [ ] Build a claim-level source register for all twelve chapters.
+- [ ] Obtain qualified review of doctrinal and jurisprudential terminology.
+- [ ] Complete Urdu copy-edit, age adaptation and educational review.
