@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img" aria-labelledby="title desc">
+<title id="title">Musnad and Musannaf: two ways to organise Hadith literature</title>
+<desc id="desc">A side-by-side educational comparison. Musnad organises reports by Companion transmitter; Musannaf organises reports by subject or legal chapter. Both arrangements may contain reports requiring individual source and authenticity evaluation.</desc>
+<rect width="1200" height="880" fill="#fbfaf7"/>
+<text x="600" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#182333">MUSNAD AND MUṢANNAF</text>
+<text x="600" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#526171">Two organising principles in Hadith literature</text>
+<rect x="70" y="145" width="500" height="560" rx="22" fill="#eaf1f7" stroke="#476b8a" stroke-width="3"/>
+<rect x="630" y="145" width="500" height="560" rx="22" fill="#eef3e9" stroke="#637d50" stroke-width="3"/>
+<text x="320" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#244d70">MUSNAD</text>
+<text x="320" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#355b7b">Arrangement by Companion transmitter</text>
+<rect x="125" y="285" width="390" height="76" rx="12" fill="#ffffff" stroke="#8aa7bf" stroke-width="2"/>
+<text x="320" y="316" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#223547">Companion A</text>
+<text x="320" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#526171">Reports attributed through this Companion</text>
+<path d="M320 362 V390 M320 390 H215 V414 M320 390 H425 V414" fill="none" stroke="#476b8a" stroke-width="3"/>
+<rect x="125" y="414" width="180" height="86" rx="10" fill="#ffffff" stroke="#8aa7bf" stroke-width="2"/>
+<rect x="335" y="414" width="180" height="86" rx="10" fill="#ffffff" stroke="#8aa7bf" stroke-width="2"/>
+<text x="215" y="447" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#223547">Worship</text>
+<text x="215" y="474" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#526171">Report set</text>
+<text x="425" y="447" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#223547">Transactions</text>
+<text x="425" y="474" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#526171">Report set</text>
+<rect x="125" y="535" width="390" height="92" rx="12" fill="#d9e6f0"/>
+<text x="320" y="572" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#244d70">Find by narrator</text>
+<text x="320" y="601" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#355b7b">Example: Musnad Aḥmad</text>
+<text x="880" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#486338">MUṢANNAF</text>
+<text x="880" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#526c42">Arrangement by subject / legal chapter</text>
+<rect x="685" y="285" width="390" height="76" rx="12" fill="#ffffff" stroke="#a4b791" stroke-width="2"/>
+<text x="880" y="316" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#293b25">Topic or chapter</text>
+<text x="880" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#526171">Example: purity, prayer, sales</text>
+<path d="M880 362 V390 M880 390 H775 V414 M880 390 H985 V414" fill="none" stroke="#637d50" stroke-width="3"/>
+<rect x="685" y="414" width="180" height="86" rx="10" fill="#ffffff" stroke="#a4b791" stroke-width="2"/>
+<rect x="895" y="414" width="180" height="86" rx="10" fill="#ffffff" stroke="#a4b791" stroke-width="2"/>
+<text x="775" y="447" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#293b25">Prophetic reports</text>
+<text x="775" y="474" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#526171">Marfūʿ material</text>
+<text x="985" y="447" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#293b25">Early authorities</text>
+<text x="985" y="474" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#526171">Companion / Successor reports</text>
+<rect x="685" y="535" width="390" height="92" rx="12" fill="#dfe8d6"/>
+<text x="880" y="572" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#486338">Find by topic</text>
+<text x="880" y="601" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#526c42">Examples: the two Muṣannafs</text>
+<rect x="110" y="745" width="980" height="84" rx="15" fill="#fff3df" stroke="#b58b47" stroke-width="2"/>
+<text x="600" y="778" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#62491f">IMPORTANT: arrangement does not determine authenticity</text>
+<text x="600" y="807" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#62491f">Identify the report type, source, chain, wording and scholarly grading separately.</text>
+</svg>
