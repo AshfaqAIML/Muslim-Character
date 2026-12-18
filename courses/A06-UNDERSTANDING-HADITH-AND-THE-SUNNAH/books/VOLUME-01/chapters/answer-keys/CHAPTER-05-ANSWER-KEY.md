@@ -35,7 +35,18 @@ Learners should distinguish musnad from musannaf organisation, identify the prin
 
 The dates are approximate CE equivalents of Hijri death years. They are not dates of book completion or first publication. Do not mark a student wrong for a minor CE conversion discrepancy where the Hijri date is correct and the learner explicitly labels the Gregorian date approximate.
 
-The six-book grouping became established in later scholarly usage; the six compilers did not produce a joint six-book project. Al-Muwaṭṭaʾ remains a major earlier work, but it is not in the common six-book list used in this chapter.
+The six-book grouping became established in later scholarly usage; the six compilers did not produce a joint six-book project. The common current list includes Ibn Mājah, but some earlier scholars preferred al-Dārimī's Sunan or Mālik's al-Muwaṭṭaʾ instead. Al-Muwaṭṭaʾ remains a major earlier work, not an unimportant alternative.
+
+## Distinctive features: teacher reference
+
+| Work | High-level feature to recognise | Caution |
+|---|---|---|
+| Ṣaḥīḥ al-Bukhārī | Legal and thematic chapter headings; a report may recur under different headings. | Do not reduce his criteria to a one-sentence slogan without a specialist source. |
+| Ṣaḥīḥ Muslim | Related routes and wording variants are commonly gathered close together. | Do not claim every organisational difference is absolute or exclusive. |
+| Sunan Abī Dāwūd | A concise legal-oriented selection; some notes clarify narrators, wording or context. | Do not presume all entries are ṣaḥīḥ. |
+| Jāmiʿ al-Tirmidhī | Often states a report's grade and notes other routes and juristic opinions. | His terminology and grades still need careful interpretation. |
+| Sunan al-Nasāʾī | Legal chapters, comparison of variants and a shorter selected recension known as al-Mujtabā. | Do not turn a compiler's stated selection aim into an independent grade for every report. |
+| Sunan Ibn Mājah | Legal-topic arrangement and additional reports; its place as the sixth book developed over time. | Some earlier lists used al-Dārimī or al-Muwaṭṭaʾ instead. |
 
 ## Review question answer guide
 
