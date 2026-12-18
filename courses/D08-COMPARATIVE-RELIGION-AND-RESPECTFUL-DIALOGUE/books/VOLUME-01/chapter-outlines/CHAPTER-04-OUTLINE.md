@@ -1,0 +1,104 @@
+# Chapter 04 — Judaism: History and Foundational Traditions.
+
+## Chapter Information
+
+- **Course ID:** D08
+- **Course Title:** Comparative Religion and Respectful Dialogue
+- **School:** School D — Islam and the Modern World
+- **Book Title:** Understanding Religious Diversity: Islam, Other Faiths and Responsible Dialogue
+- **Volume:** I
+- **Chapter Number:** 4
+- **Target Learner:** 16–25
+- **Chapter Status:** Planned — Outline Only
+
+**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+
+## Chapter Purpose
+
+Study Judaism: history and foundational traditions.
+
+## Learning Objectives
+
+By the end of this chapter, learners should be able to:
+
+- Present Judaism's history honestly.
+- Present its beliefs, scriptures and practices.
+- Note the Qur'an's engagement with Jews and Judaism.
+
+## Topics and Subtopics
+
+### Topic 01 — History honestly
+
+1. From the Israelite tradition to Rabbinic Judaism
+2. The diaspora and the modern denominations
+3. Antisemitism's evil condemned clearly
+
+### Topic 02 — Beliefs, scriptures, practices
+
+1. God, Torah and Israel's covenant
+2. Tanakh, Mishnah and Talmud
+3. Shabbat, kashrut and the synagogue
+
+### Topic 03 — The Qur'an's engagement
+
+1. Bani Isra'il's stories as lessons
+2. Ahl al-Kitab's designation
+3. Shared prophets, differing transmissions
+
+## Key Questions
+
+- What are Judaism's main denominations?
+- How does the Qur'an speak of Bani Isra'il?
+
+## Practical Application
+
+Prepare the Judaism reference sheet with a Jewish-authored source.
+
+## Qur'anic References
+
+Course-level anchor passages from the Master Curriculum Catalogue: 2:256; 3:64; 5:8; 16:125; 29:46; 49:13; 60:8.
+
+Chapter-specific passages must be selected, verified against a chosen mushaf and translation, and registered in the approved reference record during manuscript development. No Qur'anic text may be quoted in the manuscript without this verification.
+
+## Hadith References
+
+Course-level source areas from the Master Curriculum Catalogue: Sahih al-Bukhari and Muslim, Kitab al-Adab and relevant narrations on justice, covenants, neighbours and relations with non-Muslims; individual reports require contextual review.
+
+Chapter-specific reports must carry collection, book/chapter, number, wording and grading, entered through the approved Prompt 2 register before manuscript approval. Weak or fabricated reports must not be used.
+
+## Classical and Academic Sources
+
+Course-level scholars and reading from the Master Curriculum Catalogue: al-Tabari, al-Qurtubi, al-Ghazali, Ibn Hazm, Shah Waliullah and qualified contemporary scholars of comparative religion.; *The Qur'an and Its Biblical Subtext* by Gabriel Said Reynolds, appropriate introductions to the major religious traditions, and recognised academic comparative religion references. Academic comparative studies must be distinguished from Islamic devotional sources..
+
+The manuscript writer must verify editions and page numbers against printed sources before citation. Internet quotations alone do not qualify.
+
+## Visual Resources
+
+- Judaism reference sheet
+- Timeline poster
+
+All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
+
+## Assessment Plan
+
+- **Knowledge questions:** based on the chapter's key terms and facts.
+- **Understanding questions:** based on the Key Questions above.
+- **Application questions:** based on the Practical Application above.
+- **Reflection activity:** personal response connecting the chapter to the learner's life.
+- **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
+
+## Future Chapter Development
+
+- Full manuscript: Not started
+- Source collation: Not started
+- Scholarly review: Not started
+- Educational review: Not started
+- Editorial review: Not started
+- Publication: Not started
+
+## Editorial Notes
+
+- Educational, editorial and safeguarding review required; specialist scholarly review recommended for the subject matter.
+- This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
+- Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
+- Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).

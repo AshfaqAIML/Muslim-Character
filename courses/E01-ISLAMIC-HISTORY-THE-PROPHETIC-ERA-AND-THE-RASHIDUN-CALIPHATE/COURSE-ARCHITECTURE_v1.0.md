@@ -1,0 +1,90 @@
+# E01 Course Architecture — v1.0
+
+**Status: planning architecture.** This document organises the E01 course for manuscript
+commissioning. It creates no content, changes no permanent ID, and implies no scholarly
+approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+
+## Course Identity
+
+- **Permanent course ID:** E01
+- **Official course title:** Islamic History: The Prophetic Era and the Rashidun Caliphate
+- **School:** School E — Islamic Civilisation, Leadership and the Future
+- **Planned core textbook:** *The Making of the Muslim Ummah: From Revelation to the Rashidun Era* (2 planned volumes)
+- **Academic level:** Foundation II–Advanced
+- **Target age:** 11–25
+- **Prerequisites:** A07
+- **Primary discipline:** Early Islamic history
+- **Course status:** Planned — no manuscript
+
+## Course Description
+
+Studies the formation of the first Muslim community, the Prophetic mission, the establishment of Madinah, and the early period of the Muslim Caliphate.
+
+## Educational Objectives
+
+Develop accurate historical understanding; explain the contributions of early Muslims; introduce source criticism; understand institutional and social development.
+
+## Learning Outcomes
+
+Describe major events; identify leading personalities; explain the development of early Muslim institutions; compare historical accounts responsibly.
+
+## Course Structure — Parts and Units
+
+| Part | Title | Purpose | Chapters |
+|---|---|---|---|
+| 1 | The Prophetic Community | Arabia, the mission, the Madinan constitution and the Prophet's ﷺ legacy. | 1–7 |
+| 2 | The Rashidun Caliphate and Early Institutions | The four caliphs, early governance, Ahl al-Bayt, Sahabah and historical method. | 8–14 |
+
+The parts grouping is a **new editorial proposal** (decision D-04 in the inspection report) awaiting curriculum-owner approval.
+
+## Volume Architecture
+
+| # | Volume | Theme | Chapters | Course chapters | Specification |
+|---|---|---|---|---|---|
+| 1 | I | The Prophetic Community | 7 | chapters 1–7 | [Specification](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
+| 2 | II | The Rashidun Caliphate and Early Institutions | 7 | chapters 8–14 | [Specification](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
+
+Volume themes are quoted from the Books & Manuscript Catalogue §2; the chapter-to-volume
+allocation is a new editorial proposal (decision D-03).
+
+## Source and Reference Requirements
+
+- **Qur'anic anchors:** 3:103–105; 3:144; 8:46; 9:40; 48:18–29; 49:9–10.
+- **Hadith source areas:** Sahih al-Bukhari and Muslim, Kitab Fada'il Ashab al-Nabi, Maghazi and relevant reports concerning the Rightly Guided Caliphs; early historical reports must be evaluated individually.
+- **Relevant scholars:** Ibn Ishaq, Ibn Hisham, Ibn Sa'd, al-Tabari, al-Dhahabi, Ibn Hajar and Ibn Kathir.
+- **Supplementary reading:** *Sirat Rasul Allah*, *Al-Tabaqat al-Kubra*, *Tarikh al-Tabari*, *Siyar A'lam al-Nubala* and *Al-Isabah*.
+
+These are course-level anchors. Every chapter must register its own verified sources
+(Prompt 2 framework) before review. **No religious quotation may be invented, and no
+weak or fabricated narration may be used.**
+
+## Assessment Design
+
+- **Practical assignments:** Develop a verified early Islamic chronology., Prepare a biographical study of one Companion., Analyse an early Muslim administrative institution., Compare two documented historical accounts of an event..
+- **Final assessment:** History examination, timeline portfolio, biography research and source-comparison essay.
+- **Recommended weightings:** per the Master Curriculum Catalogue Part XII.
+
+## Pathway Editions Mapped to This Course
+
+- **GM-06** — The Companions of the Prophet ﷺ (Growing Muslims (11–13))
+- **MT-11** — Islamic History and Civilisation (Muslim Teens (14–17))
+- **YA-14** — Islamic History and Scholarly Heritage (Young Adult Muslims (18–24))
+
+Existing manuscript editions:
+
+None documented.
+
+## Cross-Course Relationships
+
+| This course | Other course | Shared topic | Difference in purpose | Recommended treatment |
+|---|---|---|---|---|
+| A07 | E01 | The Prophet ﷺ and early community | A07 is Prophetic biography and character; E01 is the community and caliphate history | A07 owns the Makkan/Madinan life; E01 starts from the community perspective and links to A07 |
+
+Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md](../../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md)
+
+## Review Requirements Before Any Manuscript
+
+Historical disputes and Islamic history (specialist scholarly review required)
+
+Publication gates: Books & Manuscript Catalogue §8 (nine gates). A coding agent may
+never declare religious content approved.

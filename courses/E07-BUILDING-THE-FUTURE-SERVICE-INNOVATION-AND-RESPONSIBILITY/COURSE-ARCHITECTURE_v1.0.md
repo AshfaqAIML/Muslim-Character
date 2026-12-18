@@ -1,0 +1,89 @@
+# E07 Course Architecture — v1.0
+
+**Status: planning architecture.** This document organises the E07 course for manuscript
+commissioning. It creates no content, changes no permanent ID, and implies no scholarly
+approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+
+## Course Identity
+
+- **Permanent course ID:** E07
+- **Official course title:** Building the Future: Service, Innovation and Responsibility
+- **School:** School E — Islamic Civilisation, Leadership and the Future
+- **Planned core textbook:** *Building the Muslim Future: Service, Innovation, Knowledge and Human Development* (1 planned volume)
+- **Academic level:** Advanced
+- **Target age:** 16–30
+- **Prerequisites:** School A foundations, B01, D01, D02 and E06
+- **Primary discipline:** Leadership, social development and applied ethics
+- **Course status:** Planned — no manuscript
+
+## Course Description
+
+Prepares learners to contribute to society through responsible innovation, research, entrepreneurship, education, community service and cooperation.
+
+## Educational Objectives
+
+Develop a service-oriented outlook; encourage research and innovation; translate Islamic ethical principles into practical projects; develop responsible leadership.
+
+## Learning Outcomes
+
+Identify community needs; design ethical projects; conduct basic social research; communicate results; evaluate impact responsibly.
+
+## Course Structure — Parts and Units
+
+| Part | Title | Purpose | Chapters |
+|---|---|---|---|
+| 1 | Vision and Foundations for the Future | Why the future matters in Islam; change, ethics and purpose. | 1–4 |
+| 2 | Tools for Building | Knowledge, innovation, technology, creativity and institutions. | 5–9 |
+| 3 | The Muslim as a Builder of the Future | Service, environment, economy, education and the next generation's responsibility. | 10–16 |
+
+The parts grouping is a **new editorial proposal** (decision D-04 in the inspection report) awaiting curriculum-owner approval.
+
+## Volume Architecture
+
+| # | Volume | Theme | Chapters | Course chapters | Specification |
+|---|---|---|---|---|---|
+| 1 | I | Complete single-volume core textbook | 16 | chapters 1–16 | [Specification](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
+
+Volume themes are quoted from the Books & Manuscript Catalogue §2; the chapter-to-volume
+allocation is a new editorial proposal (decision D-03).
+
+## Source and Reference Requirements
+
+- **Qur'anic anchors:** 2:261; 5:2; 9:71; 28:77; 49:13; 99:7–8; 107:1–7.
+- **Hadith source areas:** Sahih al-Bukhari and Muslim, chapters on charity, responsibility, kindness, public welfare and removal of harm; verified narrations on beneficial actions.
+- **Relevant scholars:** Abu Yusuf, al-Ghazali, Shah Waliullah, Ibn Khaldun, Imam al-Nawawi and contemporary Muslim scholars and practitioners in education, economics and development.
+- **Supplementary reading:** *Hujjat Allah al-Baligha*, *The Muqaddimah*, selected research on Islamic social institutions, contemporary development studies and ethical entrepreneurship.
+
+These are course-level anchors. Every chapter must register its own verified sources
+(Prompt 2 framework) before review. **No religious quotation may be invented, and no
+weak or fabricated narration may be used.**
+
+## Assessment Design
+
+- **Practical assignments:** Conduct a community needs assessment., Design a small social development project., Prepare a research-based proposal., Develop an educational or technological solution to an identified problem., Submit an impact and accountability report..
+- **Final assessment:** Capstone project, research presentation, practical implementation report and ethical impact evaluation.
+- **Recommended weightings:** per the Master Curriculum Catalogue Part XII.
+
+## Pathway Editions Mapped to This Course
+
+- **YA-15** — Islamic Leadership and Community Development (Young Adult Muslims (18–24))
+- **AF-14** — Community Education and Mentorship (Adult and Family Education (25+))
+
+Existing manuscript editions:
+
+None documented.
+
+## Cross-Course Relationships
+
+| This course | Other course | Shared topic | Difference in purpose | Recommended treatment |
+|---|---|---|---|---|
+| E06 | E07 | Leadership and the future | E06 treats governance and justice; E07 builds future service | E06 owns institutions; E07 owns forward-looking application |
+
+Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md](../../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md)
+
+## Review Requirements Before Any Manuscript
+
+Educational, editorial and safeguarding review required; specialist scholarly review recommended for the subject matter.
+
+Publication gates: Books & Manuscript Catalogue §8 (nine gates). A coding agent may
+never declare religious content approved.

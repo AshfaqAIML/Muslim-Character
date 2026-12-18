@@ -1,0 +1,90 @@
+# C06 Course Architecture — v1.0
+
+**Status: planning architecture.** This document organises the C06 course for manuscript
+commissioning. It creates no content, changes no permanent ID, and implies no scholarly
+approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+
+## Course Identity
+
+- **Permanent course ID:** C06
+- **Official course title:** Muslim Women: Knowledge, Faith, Scholarship and Society
+- **School:** School C — The Muslim Family and Relationships
+- **Planned core textbook:** *The Muslim Woman: Faith, Knowledge, Dignity, Rights and Contribution* (2 planned volumes)
+- **Academic level:** Intermediate–Specialist
+- **Target age:** 13+
+- **Prerequisites:** A02, B01 and B05
+- **Primary discipline:** Women's Islamic education and scholarship
+- **Course status:** Planned — no manuscript
+
+## Course Description
+
+Provides a comprehensive education in Muslim women's relationship with Islamic knowledge, worship, family life, scholarship, professional development, social participation and rights.
+
+## Educational Objectives
+
+Present women's religious education as a central component of Muslim intellectual history; explain relevant rights and responsibilities; address misconceptions and cultural distortions.
+
+## Learning Outcomes
+
+Identify major women scholars and Hadith transmitters; explain core Islamic rights and responsibilities; understand the importance of education and scholarship; evaluate historical claims using reliable sources.
+
+## Course Structure — Parts and Units
+
+| Part | Title | Purpose | Chapters |
+|---|---|---|---|
+| 1 | Women's Foundations, Rights and Religious Education | Establish the Qur'anic worldview, spiritual equality, educational rights and worship. | 1–8 |
+| 2 | Women Scholars, Intellectual Heritage and Contemporary Contribution | Family responsibilities, work, community, modesty, leadership and today's questions. | 9–14 |
+
+The parts grouping is a **new editorial proposal** (decision D-04 in the inspection report) awaiting curriculum-owner approval.
+
+## Volume Architecture
+
+| # | Volume | Theme | Chapters | Course chapters | Specification |
+|---|---|---|---|---|---|
+| 1 | I | Women's Foundations, Rights and Religious Education | 8 | chapters 1–8 | [Specification](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
+| 2 | II | Women Scholars, Intellectual Heritage and Contemporary Contribution | 6 | chapters 9–14 | [Specification](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
+
+Volume themes are quoted from the Books & Manuscript Catalogue §2; the chapter-to-volume
+allocation is a new editorial proposal (decision D-03).
+
+## Source and Reference Requirements
+
+- **Qur'anic anchors:** 4:7; 4:32; 9:71; 16:97; 33:35; 58:11; 96:1–5.
+- **Hadith source areas:** Sahih al-Bukhari and Muslim, Kitab al-Ilm, Kitab al-Hayd, Kitab al-Nikah and narrations concerning Aisha and other women Companions; Sunan collections for verified women transmitters and jurisprudential questions.
+- **Relevant scholars:** Aisha, Umm Salama, Fatima al-Zahra, Amra bint Abd al-Rahman, Karima al-Marwaziyya, Shuhda al-Katiba, Zaynab bint al-Kamal, Fatima al-Samarqandiyya and Aisha al-Ba'uniyya.
+- **Supplementary reading:** *Women and the Transmission of Religious Knowledge in Islam* by Asma Sayeed; *Al-Muhaddithat* by Muhammad Akram Nadwi; classical biographies including *Al-Isabah* and *Al-Daw al-Lami*.
+
+These are course-level anchors. Every chapter must register its own verified sources
+(Prompt 2 framework) before review. **No religious quotation may be invented, and no
+weak or fabricated narration may be used.**
+
+## Assessment Design
+
+- **Practical assignments:** Prepare a research biography of a woman Hadith scholar., Develop a personal Islamic learning plan., Analyse women's educational rights using primary sources., Design a community education initiative..
+- **Final assessment:** Research portfolio, source-based examination, historical biography and presentation.
+- **Recommended weightings:** per the Master Curriculum Catalogue Part XII.
+
+## Pathway Editions Mapped to This Course
+
+- **MT-13** — Muslim Women and Men: Rights and Responsibilities (Muslim Teens (14–17))
+- **YA-12** — Muslim Women's and Men's Responsibilities (Young Adult Muslims (18–24))
+- **AF-10** — Women's Islamic Education (Adult and Family Education (25+))
+
+Existing manuscript editions:
+
+None documented.
+
+## Cross-Course Relationships
+
+| This course | Other course | Shared topic | Difference in purpose | Recommended treatment |
+|---|---|---|---|---|
+| — | — | No registered overlaps | — | — |
+
+Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md](../../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md)
+
+## Review Requirements Before Any Manuscript
+
+Educational, editorial and safeguarding review required; specialist scholarly review recommended for the subject matter.
+
+Publication gates: Books & Manuscript Catalogue §8 (nine gates). A coding agent may
+never declare religious content approved.

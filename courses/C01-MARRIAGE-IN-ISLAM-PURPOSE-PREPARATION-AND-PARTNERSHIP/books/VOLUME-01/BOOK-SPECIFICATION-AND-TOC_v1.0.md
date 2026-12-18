@@ -1,0 +1,83 @@
+# Marriage in Islam: Choosing, Preparing and Building a Faithful Partnership — Complete single-volume core textbook
+
+**Book specification and proposed table of contents — v1.0**
+
+**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+
+## Book Identity
+
+- **Permanent course ID:** C01
+- **Course:** Marriage in Islam: Purpose, Preparation and Partnership
+- **School:** School C — The Muslim Family and Relationships
+- **Volume:** I of 1 — Complete single-volume core textbook
+- **Planned chapters:** 12 (chapters 1–12 of the course outline)
+- **Primary language:** Urdu (Arabic for revealed texts; English supplementary)
+
+## Purpose and Scope
+
+This volume implements the C01 course within School C — The Muslim Family and Relationships. The course's purpose from the Master Curriculum Catalogue:
+
+> Introduces marriage as a serious religious, ethical, social and personal responsibility. It covers preparation, compatibility, consent, rights, expectations and the foundations of a healthy household.
+
+The volume's teaching boundaries are set by the course architecture's parts and the chapter outlines; nothing beyond those boundaries may be added without a documented curriculum decision.
+
+## Learner Profile
+
+- **Academic level:** Intermediate–Adult
+- **Target age:** 16+
+- **Prerequisites:** A02, A03, B01
+- **Primary discipline:** Family Fiqh and Islamic ethics
+
+## Learning Outcomes
+
+Explain the purpose and conditions of marriage; identify essential rights and responsibilities; understand consent, Mahr and family compatibility; identify warning signs of abuse and irresponsible conduct.
+
+## Proposed Table of Contents
+
+1. [Marriage as an Islamic Institution.](chapter-outlines/CHAPTER-01-OUTLINE.md)
+2. [Love, Mercy and Tranquillity.](chapter-outlines/CHAPTER-02-OUTLINE.md)
+3. [Readiness for Marriage.](chapter-outlines/CHAPTER-03-OUTLINE.md)
+4. [Choosing a Spouse and Compatibility.](chapter-outlines/CHAPTER-04-OUTLINE.md)
+5. [Consent and the Marriage Contract.](chapter-outlines/CHAPTER-05-OUTLINE.md)
+6. [Mahr and Financial Responsibilities.](chapter-outlines/CHAPTER-06-OUTLINE.md)
+7. [Expectations and Communication.](chapter-outlines/CHAPTER-07-OUTLINE.md)
+8. [Family Involvement and Cultural Practices.](chapter-outlines/CHAPTER-08-OUTLINE.md)
+9. [Premarital Conversations.](chapter-outlines/CHAPTER-09-OUTLINE.md)
+10. [Understanding Legal and Religious Responsibilities.](chapter-outlines/CHAPTER-10-OUTLINE.md)
+11. [Preparing for Married Life.](chapter-outlines/CHAPTER-11-OUTLINE.md)
+12. [Recognising and Preventing Abuse.](chapter-outlines/CHAPTER-12-OUTLINE.md)
+
+Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 and must not be renumbered or retitled without a curriculum-owner decision.
+
+## Source and Reference Requirements
+
+- **Qur'anic anchors (course level):** 2:187; 4:1; 4:19; 24:32; 30:21.
+- **Hadith source areas (course level):** Sahih al-Bukhari and Muslim, Kitab al-Nikah; Sunan Abi Dawud, Kitab al-Nikah; Jami al-Tirmidhi, marriage-related chapters.
+- **Relevant scholars:** Abu Hanifa, al-Kasani, al-Marghinani, Ibn Abidin, Imam al-Nawawi and Imam Ahmad Raza Khan.
+- **Supplementary reading:** *Bada'i al-Sana'i*, *Al-Hidaya*, *Radd al-Muhtar* and recognised contemporary Islamic family research.
+
+Every chapter manuscript must verify its own sources through the approved register (Prompt 2) before editorial review.
+
+## Assessment Structure
+
+- **Final assessment (course level):** Family Fiqh examination, case studies, marriage preparation portfolio and supervised legal-concept assessment.
+- **Practical assignments (course level):** Prepare a marriage readiness framework., Analyse hypothetical marriage-contract scenarios., Develop a mutual expectations agreement., Research the distinction between cultural practices and established legal requirements..
+- **Chapter-level assessments:** defined per outline following the catalogue's recommended weightings.
+
+## Illustration and Visual-Resource Requirements
+
+Non-depictive educational visuals per chapter (see each outline's Visual Resources). Illustrations must be original or licensed, attributed, and accessibility-checked.
+
+## Editorial and Scholarly Review Requirements
+
+Marriage and family law (specialist scholarly review required)
+
+Publication gates follow the Books & Manuscript Catalogue section 8 (nine gates) without exception.
+
+## Relationship With Other Volumes
+
+This is the only planned core volume of the course.
+
+## Volume Boundary Proposal
+
+The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.

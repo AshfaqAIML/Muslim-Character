@@ -1,5 +1,3 @@
-# A03 — Understanding Islam: Shariah, Fiqh, Iman and Ihsan
-
 **School:** A — Foundations of Islam and Muslim Identity  
 **Course ID:** A03  
 **Book title:** *Living Islam: The Foundations, Structure and Practice of the Muslim Faith*  
@@ -84,3 +82,11 @@ Continue the twelve chapters in the [chapter index](./chapters/README.md) in the
 
 **Next chapter:** Chapter 4 — احسان: عبادت، اخلاص اور اللہ کی نگرانی کا شعور.
 
+
+## Architecture documents (planning)
+
+This workspace also carries the A03 course-and-book architecture (planning documents only):
+
+- [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, parts, volumes, sources, pathways, overlaps
+- [Volume I specification and proposed TOC](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md)
+- [Chapter outlines](books/VOLUME-01/chapter-outlines/) — one blueprint per planned chapter (1–12), following the master template

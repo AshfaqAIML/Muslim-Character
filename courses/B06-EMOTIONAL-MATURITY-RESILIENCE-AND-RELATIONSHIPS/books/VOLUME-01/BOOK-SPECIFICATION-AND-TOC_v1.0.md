@@ -1,0 +1,83 @@
+# The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships — Complete single-volume core textbook
+
+**Book specification and proposed table of contents — v1.0**
+
+**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+
+## Book Identity
+
+- **Permanent course ID:** B06
+- **Course:** Emotional Maturity, Resilience and Relationships
+- **School:** School B — Character, Spirituality and Personal Development
+- **Volume:** I of 1 — Complete single-volume core textbook
+- **Planned chapters:** 12 (chapters 1–12 of the course outline)
+- **Primary language:** Urdu (Arabic for revealed texts; English supplementary)
+
+## Purpose and Scope
+
+This volume implements the B06 course within School B — Character, Spirituality and Personal Development. The course's purpose from the Master Curriculum Catalogue:
+
+> Studies emotional awareness, anger, grief, fear, hope, empathy, communication, resilience and healthy relationships using Islamic ethical foundations alongside appropriately qualified contemporary psychology and educational research.
+
+The volume's teaching boundaries are set by the course architecture's parts and the chapter outlines; nothing beyond those boundaries may be added without a documented curriculum decision.
+
+## Learner Profile
+
+- **Academic level:** Foundation II–Advanced
+- **Target age:** 11–25
+- **Prerequisites:** B01 and B05
+- **Primary discipline:** Islamic ethics and personal wellbeing
+
+## Learning Outcomes
+
+Identify emotions without shame; explain Islamic ethical guidance on emotional conduct; demonstrate constructive communication; distinguish ordinary emotional difficulties from situations requiring professional help.
+
+## Proposed Table of Contents
+
+1. [Understanding Human Emotions.](chapter-outlines/CHAPTER-01-OUTLINE.md)
+2. [The Heart, Mind and Human Conduct.](chapter-outlines/CHAPTER-02-OUTLINE.md)
+3. [Anger and Self-Control.](chapter-outlines/CHAPTER-03-OUTLINE.md)
+4. [Fear, Hope and Worry.](chapter-outlines/CHAPTER-04-OUTLINE.md)
+5. [Grief, Loss and Patience.](chapter-outlines/CHAPTER-05-OUTLINE.md)
+6. [Self-Respect and Healthy Boundaries.](chapter-outlines/CHAPTER-06-OUTLINE.md)
+7. [Empathy and Understanding Others.](chapter-outlines/CHAPTER-07-OUTLINE.md)
+8. [Communication and Conflict Resolution.](chapter-outlines/CHAPTER-08-OUTLINE.md)
+9. [Forgiveness Without Accepting Abuse.](chapter-outlines/CHAPTER-09-OUTLINE.md)
+10. [Resilience and Seeking Support.](chapter-outlines/CHAPTER-10-OUTLINE.md)
+11. [Mental Health Literacy and Professional Help.](chapter-outlines/CHAPTER-11-OUTLINE.md)
+12. [Building Supportive Muslim Communities.](chapter-outlines/CHAPTER-12-OUTLINE.md)
+
+Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 and must not be renumbered or retitled without a curriculum-owner decision.
+
+## Source and Reference Requirements
+
+- **Qur'anic anchors (course level):** 2:286; 3:139; 12:87; 39:53; 41:34; 94:5–6.
+- **Hadith source areas (course level):** Sahih al-Bukhari and Muslim, chapters on patience, mercy, anger and social conduct; Riyad al-Salihin, chapters on patience, forgiveness and compassion.
+- **Relevant scholars:** Imam al-Ghazali, Imam al-Nawawi, Ibn Miskawayh, Shah Waliullah and contemporary qualified Muslim psychological and educational researchers.
+- **Supplementary reading:** Selected chapters from *Ihya Ulum al-Din*, *Riyad al-Salihin*, and independently reviewed materials on emotional development, trauma-informed education and psychological wellbeing.
+
+Every chapter manuscript must verify its own sources through the approved register (Prompt 2) before editorial review.
+
+## Assessment Structure
+
+- **Final assessment (course level):** Scenario-based examination, reflective assignment and communication skills demonstration.
+- **Practical assignments (course level):** Develop an emotion-awareness journal., Role-play constructive disagreement., Prepare a healthy-boundaries case study., Map trusted adults and professional support services..
+- **Chapter-level assessments:** defined per outline following the catalogue's recommended weightings.
+
+## Illustration and Visual-Resource Requirements
+
+Non-depictive educational visuals per chapter (see each outline's Visual Resources). Illustrations must be original or licensed, attributed, and accessibility-checked.
+
+## Editorial and Scholarly Review Requirements
+
+Educational, editorial and safeguarding review required; specialist scholarly review recommended.
+
+Publication gates follow the Books & Manuscript Catalogue section 8 (nine gates) without exception.
+
+## Relationship With Other Volumes
+
+This is the only planned core volume of the course.
+
+## Volume Boundary Proposal
+
+The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.

@@ -1,0 +1,83 @@
+# Growing Up Muslim: Childhood, Adolescence and the Journey to Responsibility — Complete single-volume core textbook
+
+**Book specification and proposed table of contents — v1.0**
+
+**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+
+## Book Identity
+
+- **Permanent course ID:** C05
+- **Course:** Children, Adolescents and Family Tarbiyah
+- **School:** School C — The Muslim Family and Relationships
+- **Volume:** I of 1 — Complete single-volume core textbook
+- **Planned chapters:** 12 (chapters 1–12 of the course outline)
+- **Primary language:** Urdu (Arabic for revealed texts; English supplementary)
+
+## Purpose and Scope
+
+This volume implements the C05 course within School C — The Muslim Family and Relationships. The course's purpose from the Master Curriculum Catalogue:
+
+> Examines children's and adolescents' changing educational, spiritual, emotional and social needs, including puberty, identity, peer pressure, privacy and digital safety.
+
+The volume's teaching boundaries are set by the course architecture's parts and the chapter outlines; nothing beyond those boundaries may be added without a documented curriculum decision.
+
+## Learner Profile
+
+- **Academic level:** Intermediate–Adult
+- **Target age:** 13–25 for learner edition; parent edition 18+
+- **Prerequisites:** B05 and B06
+- **Primary discipline:** Youth Tarbiyah and developmental education
+
+## Learning Outcomes
+
+Explain major developmental transitions; identify relevant Islamic obligations; understand privacy and safeguarding; design age-appropriate learning approaches.
+
+## Proposed Table of Contents
+
+1. [Understanding Childhood and Adolescence.](chapter-outlines/CHAPTER-01-OUTLINE.md)
+2. [The Stages of Human Development.](chapter-outlines/CHAPTER-02-OUTLINE.md)
+3. [Teaching Responsibility Gradually.](chapter-outlines/CHAPTER-03-OUTLINE.md)
+4. [Puberty and Religious Accountability.](chapter-outlines/CHAPTER-04-OUTLINE.md)
+5. [Personal Hygiene and Taharah.](chapter-outlines/CHAPTER-05-OUTLINE.md)
+6. [Modesty, Privacy and Boundaries.](chapter-outlines/CHAPTER-06-OUTLINE.md)
+7. [Friendships and Peer Pressure.](chapter-outlines/CHAPTER-07-OUTLINE.md)
+8. [Identity and Self-Respect.](chapter-outlines/CHAPTER-08-OUTLINE.md)
+9. [Digital Media and Online Risks.](chapter-outlines/CHAPTER-09-OUTLINE.md)
+10. [Emotional Changes and Family Communication.](chapter-outlines/CHAPTER-10-OUTLINE.md)
+11. [Preparing Young People for Adulthood.](chapter-outlines/CHAPTER-11-OUTLINE.md)
+12. [Safeguarding and Responding to Abuse.](chapter-outlines/CHAPTER-12-OUTLINE.md)
+
+Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 and must not be renumbered or retitled without a curriculum-owner decision.
+
+## Source and Reference Requirements
+
+- **Qur'anic anchors (course level):** 17:23–24; 24:30–31; 24:58–59; 31:13–19; 66:6; 8:27.
+- **Hadith source areas (course level):** Sahih al-Bukhari and Muslim, chapters on children, family, modesty and responsibility; Sunan Abi Dawud, Kitab al-Taharah and relevant family chapters.
+- **Relevant scholars:** Imam al-Ghazali, Ibn Qayyim, Imam al-Nawawi, Shah Waliullah and contemporary child-development specialists.
+- **Supplementary reading:** *Al-Adab al-Mufrad*, *Riyad al-Salihin*, *Tuhfat al-Mawdud* and appropriate contemporary child-development and safeguarding resources.
+
+Every chapter manuscript must verify its own sources through the approved register (Prompt 2) before editorial review.
+
+## Assessment Structure
+
+- **Final assessment (course level):** Developmental learning portfolio, safeguarding case examination and educational plan.
+- **Practical assignments (course level):** Construct a puberty and responsibility education guide., Develop a family digital safety agreement., Prepare an adolescent communication plan., Analyse age-specific safeguarding scenarios..
+- **Chapter-level assessments:** defined per outline following the catalogue's recommended weightings.
+
+## Illustration and Visual-Resource Requirements
+
+Non-depictive educational visuals per chapter (see each outline's Visual Resources). Illustrations must be original or licensed, attributed, and accessibility-checked.
+
+## Editorial and Scholarly Review Requirements
+
+Educational, editorial and safeguarding review required; specialist scholarly review recommended.
+
+Publication gates follow the Books & Manuscript Catalogue section 8 (nine gates) without exception.
+
+## Relationship With Other Volumes
+
+This is the only planned core volume of the course.
+
+## Volume Boundary Proposal
+
+The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.

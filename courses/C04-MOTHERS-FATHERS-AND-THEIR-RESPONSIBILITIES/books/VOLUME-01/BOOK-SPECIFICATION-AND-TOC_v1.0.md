@@ -1,0 +1,83 @@
+# Muslim Motherhood and Fatherhood: Compassion, Responsibility and Family Leadership — Complete single-volume core textbook
+
+**Book specification and proposed table of contents — v1.0**
+
+**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+
+## Book Identity
+
+- **Permanent course ID:** C04
+- **Course:** Mothers, Fathers and Their Responsibilities
+- **School:** School C — The Muslim Family and Relationships
+- **Volume:** I of 1 — Complete single-volume core textbook
+- **Planned chapters:** 12 (chapters 1–12 of the course outline)
+- **Primary language:** Urdu (Arabic for revealed texts; English supplementary)
+
+## Purpose and Scope
+
+This volume implements the C04 course within School C — The Muslim Family and Relationships. The course's purpose from the Master Curriculum Catalogue:
+
+> Studies the distinctive and shared responsibilities of motherhood and fatherhood. It rejects reducing mothers to domestic functions or fathers to financial providers alone.
+
+The volume's teaching boundaries are set by the course architecture's parts and the chapter outlines; nothing beyond those boundaries may be added without a documented curriculum decision.
+
+## Learner Profile
+
+- **Academic level:** Advanced–Adult
+- **Target age:** 18+
+- **Prerequisites:** C03 recommended
+- **Primary discipline:** Family Tarbiyah and Islamic ethics
+
+## Learning Outcomes
+
+Explain the ethical foundations of motherhood and fatherhood; distinguish shared responsibilities from specific legal obligations; create practical parenting partnerships.
+
+## Proposed Table of Contents
+
+1. [Parenthood and Amanah.](chapter-outlines/CHAPTER-01-OUTLINE.md)
+2. [The Status and Responsibilities of Mothers.](chapter-outlines/CHAPTER-02-OUTLINE.md)
+3. [The Status and Responsibilities of Fathers.](chapter-outlines/CHAPTER-03-OUTLINE.md)
+4. [Maternal Care and Child Development.](chapter-outlines/CHAPTER-04-OUTLINE.md)
+5. [Fatherhood, Presence and Emotional Support.](chapter-outlines/CHAPTER-05-OUTLINE.md)
+6. [Financial Provision and Household Responsibility.](chapter-outlines/CHAPTER-06-OUTLINE.md)
+7. [Shared Educational Responsibility.](chapter-outlines/CHAPTER-07-OUTLINE.md)
+8. [Family Decision-Making.](chapter-outlines/CHAPTER-08-OUTLINE.md)
+9. [Supporting Children Through Difficulties.](chapter-outlines/CHAPTER-09-OUTLINE.md)
+10. [Parenting During Family Separation.](chapter-outlines/CHAPTER-10-OUTLINE.md)
+11. [Care for Elderly Parents.](chapter-outlines/CHAPTER-11-OUTLINE.md)
+12. [Building a Compassionate Family Culture.](chapter-outlines/CHAPTER-12-OUTLINE.md)
+
+Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 and must not be renumbered or retitled without a curriculum-owner decision.
+
+## Source and Reference Requirements
+
+- **Qur'anic anchors (course level):** 2:233; 17:23–24; 31:14; 46:15; 25:74; 4:36.
+- **Hadith source areas (course level):** Sahih al-Bukhari and Sahih Muslim, Kitab al-Adab and narrations about motherhood, family responsibility and care; Sunan Abi Dawud, sections on family relations.
+- **Relevant scholars:** Imam al-Nawawi, Imam al-Ghazali, Ibn Hajar, selected Hanafi jurists and qualified contemporary family scholars.
+- **Supplementary reading:** Selected sections of *Ihya Ulum al-Din*, *Riyad al-Salihin*, *Tuhfat al-Mawdud* and reviewed literature on fatherhood and maternal health.
+
+Every chapter manuscript must verify its own sources through the approved register (Prompt 2) before editorial review.
+
+## Assessment Structure
+
+- **Final assessment (course level):** Parenting partnership portfolio, case study and oral examination.
+- **Practical assignments (course level):** Prepare a cooperative parenting responsibility map., Create a family care plan., Develop a father-child educational engagement programme., Design a support plan for a household experiencing difficulty..
+- **Chapter-level assessments:** defined per outline following the catalogue's recommended weightings.
+
+## Illustration and Visual-Resource Requirements
+
+Non-depictive educational visuals per chapter (see each outline's Visual Resources). Illustrations must be original or licensed, attributed, and accessibility-checked.
+
+## Editorial and Scholarly Review Requirements
+
+Educational, editorial and safeguarding review required; specialist scholarly review recommended.
+
+Publication gates follow the Books & Manuscript Catalogue section 8 (nine gates) without exception.
+
+## Relationship With Other Volumes
+
+This is the only planned core volume of the course.
+
+## Volume Boundary Proposal
+
+The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.

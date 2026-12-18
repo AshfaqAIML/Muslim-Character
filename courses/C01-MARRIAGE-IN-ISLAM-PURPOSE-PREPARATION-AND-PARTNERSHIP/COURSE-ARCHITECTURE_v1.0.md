@@ -1,0 +1,90 @@
+# C01 Course Architecture — v1.0
+
+**Status: planning architecture.** This document organises the C01 course for manuscript
+commissioning. It creates no content, changes no permanent ID, and implies no scholarly
+approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+
+## Course Identity
+
+- **Permanent course ID:** C01
+- **Official course title:** Marriage in Islam: Purpose, Preparation and Partnership
+- **School:** School C — The Muslim Family and Relationships
+- **Planned core textbook:** *Marriage in Islam: Choosing, Preparing and Building a Faithful Partnership* (1 planned volume)
+- **Academic level:** Intermediate–Adult
+- **Target age:** 16+
+- **Prerequisites:** A02, A03, B01
+- **Primary discipline:** Family Fiqh and Islamic ethics
+- **Course status:** Planned — no manuscript
+
+## Course Description
+
+Introduces marriage as a serious religious, ethical, social and personal responsibility. It covers preparation, compatibility, consent, rights, expectations and the foundations of a healthy household.
+
+## Educational Objectives
+
+Explain the Islamic purpose of marriage; develop realistic expectations; introduce the relevant Fiqh; promote mutual dignity and informed decisions.
+
+## Learning Outcomes
+
+Explain the purpose and conditions of marriage; identify essential rights and responsibilities; understand consent, Mahr and family compatibility; identify warning signs of abuse and irresponsible conduct.
+
+## Course Structure — Parts and Units
+
+| Part | Title | Purpose | Chapters |
+|---|---|---|---|
+| 1 | The Meaning and Purpose of Marriage | Establish marriage's purpose, foundations and spouse selection in Islam. | 1–4 |
+| 2 | Preparing for Marriage | Guide pre-marriage education, the contract, mahr and realistic preparation. | 5–8 |
+| 3 | Building the Partnership | Set communication, conflict resolution and the first years of marriage. | 9–12 |
+
+The parts grouping is a **new editorial proposal** (decision D-04 in the inspection report) awaiting curriculum-owner approval.
+
+## Volume Architecture
+
+| # | Volume | Theme | Chapters | Course chapters | Specification |
+|---|---|---|---|---|---|
+| 1 | I | Complete single-volume core textbook | 12 | chapters 1–12 | [Specification](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
+
+Volume themes are quoted from the Books & Manuscript Catalogue §2; the chapter-to-volume
+allocation is a new editorial proposal (decision D-03).
+
+## Source and Reference Requirements
+
+- **Qur'anic anchors:** 2:187; 4:1; 4:19; 24:32; 30:21.
+- **Hadith source areas:** Sahih al-Bukhari and Muslim, Kitab al-Nikah; Sunan Abi Dawud, Kitab al-Nikah; Jami al-Tirmidhi, marriage-related chapters.
+- **Relevant scholars:** Abu Hanifa, al-Kasani, al-Marghinani, Ibn Abidin, Imam al-Nawawi and Imam Ahmad Raza Khan.
+- **Supplementary reading:** *Bada'i al-Sana'i*, *Al-Hidaya*, *Radd al-Muhtar* and recognised contemporary Islamic family research.
+
+These are course-level anchors. Every chapter must register its own verified sources
+(Prompt 2 framework) before review. **No religious quotation may be invented, and no
+weak or fabricated narration may be used.**
+
+## Assessment Design
+
+- **Practical assignments:** Prepare a marriage readiness framework., Analyse hypothetical marriage-contract scenarios., Develop a mutual expectations agreement., Research the distinction between cultural practices and established legal requirements..
+- **Final assessment:** Family Fiqh examination, case studies, marriage preparation portfolio and supervised legal-concept assessment.
+- **Recommended weightings:** per the Master Curriculum Catalogue Part XII.
+
+## Pathway Editions Mapped to This Course
+
+- **YA-10** — Muslim Marriage and Family Education (Young Adult Muslims (18–24))
+- **AF-05** — Preparing for a Healthy Muslim Marriage (Adult and Family Education (25+))
+- **AF-12** — Family Fiqh and Everyday Questions (Adult and Family Education (25+))
+
+Existing manuscript editions:
+
+None documented.
+
+## Cross-Course Relationships
+
+| This course | Other course | Shared topic | Difference in purpose | Recommended treatment |
+|---|---|---|---|---|
+| C01 | C02 | Marriage | C01 prepares for marriage; C02 builds married life | C01 owns selection, contract and preparation; C02 owns the ongoing partnership |
+
+Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md](../../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md)
+
+## Review Requirements Before Any Manuscript
+
+Marriage and family law (specialist scholarly review required)
+
+Publication gates: Books & Manuscript Catalogue §8 (nine gates). A coding agent may
+never declare religious content approved.

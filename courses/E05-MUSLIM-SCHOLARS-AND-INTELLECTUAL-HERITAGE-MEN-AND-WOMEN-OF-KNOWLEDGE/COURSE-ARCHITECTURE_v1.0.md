@@ -1,0 +1,90 @@
+# E05 Course Architecture — v1.0
+
+**Status: planning architecture.** This document organises the E05 course for manuscript
+commissioning. It creates no content, changes no permanent ID, and implies no scholarly
+approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+
+## Course Identity
+
+- **Permanent course ID:** E05
+- **Official course title:** Muslim Scholars and Intellectual Heritage: Men and Women of Knowledge
+- **School:** School E — Islamic Civilisation, Leadership and the Future
+- **Planned core textbook:** *The Builders of Muslim Knowledge: Scholars, Educators, Thinkers and Spiritual Authorities* (3 planned volumes)
+- **Academic level:** Intermediate–Specialist
+- **Target age:** 13–25
+- **Prerequisites:** A06, E01 and E02
+- **Primary discipline:** Islamic intellectual history and biographies
+- **Course status:** Planned — no manuscript
+
+## Course Description
+
+Provides a systematic study of the development of Islamic scholarly traditions through biographies, intellectual contributions, books, educational networks, methodology and scholarly reception.
+
+## Educational Objectives
+
+Develop respect for scholarship; understand the diversity of Islamic intellectual traditions; introduce primary-source biographical research; examine the development of educational institutions and scholarly authority.
+
+## Learning Outcomes
+
+Identify prominent scholars and their disciplines; explain the development of scholarly traditions; investigate a scholar's works and influence; distinguish well-established biographies from uncertain historical claims.
+
+## Course Structure — Parts and Units
+
+| Part | Title | Purpose | Chapters |
+|---|---|---|---|
+| 1 | Classical Sunni Scholars and Schools | Transmission, the four Imams, Hanafi scholarship, Tafsir, Hadith, theology, law, philosophy and Sufism. | 1–10 |
+| 2 | Women Scholars and Islamic Educational Heritage | Women companions, hadith scholars and jurist-educators. | 11–13 |
+| 3 | South Asian Scholars, Spiritual Traditions and Modern Scholarship | Shah Waliullah, Imam Rabbani, Imam Ahmad Raza Khan, institutions and contemporary responsibility. | 14–19 |
+
+The parts grouping is a **new editorial proposal** (decision D-04 in the inspection report) awaiting curriculum-owner approval.
+
+## Volume Architecture
+
+| # | Volume | Theme | Chapters | Course chapters | Specification |
+|---|---|---|---|---|---|
+| 1 | I | Classical Sunni Scholars and Schools | 10 | chapters 1–10 | [Specification](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
+| 2 | II | Women Scholars and Islamic Educational Heritage | 3 | chapters 11–13 | [Specification](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
+| 3 | III | South Asian Scholars, Spiritual Traditions and Modern Scholarship | 6 | chapters 14–19 | [Specification](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
+
+Volume themes are quoted from the Books & Manuscript Catalogue §2; the chapter-to-volume
+allocation is a new editorial proposal (decision D-03).
+
+## Source and Reference Requirements
+
+- **Qur'anic anchors:** 9:122; 16:43; 35:28; 39:9; 58:11; 96:1–5.
+- **Hadith source areas:** Sahih al-Bukhari and Muslim, Kitab al-Ilm and Fada'il-related chapters; relevant verified narrations concerning the transmission of knowledge and the responsibilities of scholars.
+- **Relevant scholars:** Abu Hanifa, Abu Yusuf, Muhammad al-Shaybani, Malik, al-Shafi'i, Ahmad ibn Hanbal, al-Ghazali, al-Nawawi, Ibn Hajar, al-Dhahabi, al-Maturidi, al-Ash'ari, Shah Waliullah, Ahmad Sirhindi and Ahmad Raza Khan.
+- **Supplementary reading:** *Siyar A'lam al-Nubala*, *Al-Isabah*, *Al-Daw al-Lami*, *Al-Jawahir al-Mudiyya*, *Al-Muhaddithat* and Asma Sayeed's *Women and the Transmission of Religious Knowledge in Islam*.
+
+These are course-level anchors. Every chapter must register its own verified sources
+(Prompt 2 framework) before review. **No religious quotation may be invented, and no
+weak or fabricated narration may be used.**
+
+## Assessment Design
+
+- **Practical assignments:** Prepare a documented scholar biography., Trace the intellectual lineage of a scholarly discipline., Analyse a classical scholar's contribution., Create a women's Islamic scholarship research presentation., Identify the scholarly reception and limitations of an attributed work..
+- **Final assessment:** Biographical research paper, source verification exercise, scholarly tradition map and oral presentation.
+- **Recommended weightings:** per the Master Curriculum Catalogue Part XII.
+
+## Pathway Editions Mapped to This Course
+
+- **YA-14** — Islamic History and Scholarly Heritage (Young Adult Muslims (18–24))
+
+Existing manuscript editions:
+
+None documented.
+
+## Cross-Course Relationships
+
+| This course | Other course | Shared topic | Difference in purpose | Recommended treatment |
+|---|---|---|---|---|
+| E03 | E05 | South Asian scholarship | E03 narrates the history; E05 profiles the scholars | E05 vol. III owns the biographies; E03 owns the social history; mutual links |
+
+Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md](../../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md)
+
+## Review Requirements Before Any Manuscript
+
+Educational, editorial and safeguarding review required; specialist scholarly review recommended for the subject matter.
+
+Publication gates: Books & Manuscript Catalogue §8 (nine gates). A coding agent may
+never declare religious content approved.

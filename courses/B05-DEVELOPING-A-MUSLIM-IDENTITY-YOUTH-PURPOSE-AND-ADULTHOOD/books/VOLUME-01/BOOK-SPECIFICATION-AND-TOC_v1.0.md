@@ -1,0 +1,83 @@
+# Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence — Complete single-volume core textbook
+
+**Book specification and proposed table of contents — v1.0**
+
+**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+
+## Book Identity
+
+- **Permanent course ID:** B05
+- **Course:** Developing a Muslim Identity: Youth, Purpose and Adulthood
+- **School:** School B — Character, Spirituality and Personal Development
+- **Volume:** I of 1 — Complete single-volume core textbook
+- **Planned chapters:** 12 (chapters 1–12 of the course outline)
+- **Primary language:** Urdu (Arabic for revealed texts; English supplementary)
+
+## Purpose and Scope
+
+This volume implements the B05 course within School B — Character, Spirituality and Personal Development. The course's purpose from the Master Curriculum Catalogue:
+
+> Supports Muslim learners in understanding identity, purpose, personal values, peer relationships, educational aspirations, independence and responsibility.
+
+The volume's teaching boundaries are set by the course architecture's parts and the chapter outlines; nothing beyond those boundaries may be added without a documented curriculum decision.
+
+## Learner Profile
+
+- **Academic level:** Foundation II–Advanced
+- **Target age:** 11–25
+- **Prerequisites:** A02 and B01
+- **Primary discipline:** Youth Tarbiyah and personal development
+
+## Learning Outcomes
+
+Explain the relationship between faith and identity; identify pressures affecting young Muslims; formulate responsible goals; demonstrate ethical decision-making.
+
+## Proposed Table of Contents
+
+1. [Who Am I as a Muslim?](chapter-outlines/CHAPTER-01-OUTLINE.md)
+2. [Human Purpose and Personal Responsibility.](chapter-outlines/CHAPTER-02-OUTLINE.md)
+3. [Belonging to the Ummah.](chapter-outlines/CHAPTER-03-OUTLINE.md)
+4. [Confidence Without Arrogance.](chapter-outlines/CHAPTER-04-OUTLINE.md)
+5. [Friendship and Peer Pressure.](chapter-outlines/CHAPTER-05-OUTLINE.md)
+6. [Making Difficult Decisions.](chapter-outlines/CHAPTER-06-OUTLINE.md)
+7. [Education and Career Aspirations.](chapter-outlines/CHAPTER-07-OUTLINE.md)
+8. [Personal Discipline and Time Management.](chapter-outlines/CHAPTER-08-OUTLINE.md)
+9. [Failure, Patience and Growth.](chapter-outlines/CHAPTER-09-OUTLINE.md)
+10. [Independence and Accountability.](chapter-outlines/CHAPTER-10-OUTLINE.md)
+11. [Digital Identity and Social Pressure.](chapter-outlines/CHAPTER-11-OUTLINE.md)
+12. [Preparing for Responsible Adulthood.](chapter-outlines/CHAPTER-12-OUTLINE.md)
+
+Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 and must not be renumbered or retitled without a curriculum-owner decision.
+
+## Source and Reference Requirements
+
+- **Qur'anic anchors (course level):** 17:36; 23:1–11; 25:63–76; 31:13–19; 49:13; 103:1–3.
+- **Hadith source areas (course level):** Sahih al-Bukhari, Kitab al-Riqaq and Kitab al-Adab; Sahih Muslim, Kitab al-Zuhd; selected Hadith concerning youth, responsibility and the wise use of time.
+- **Relevant scholars:** Imam al-Ghazali, Imam al-Nawawi, Shah Waliullah, Ibn Qayyim and contemporary qualified Muslim educators.
+- **Supplementary reading:** *Bidayat al-Hidaya*, *Riyad al-Salihin*, *Ihya Ulum al-Din* and suitable contemporary research on adolescent development.
+
+Every chapter manuscript must verify its own sources through the approved register (Prompt 2) before editorial review.
+
+## Assessment Structure
+
+- **Final assessment (course level):** Personal development portfolio, case analysis, oral presentation and written examination.
+- **Practical assignments (course level):** Construct a personal values framework., Prepare a five-year educational and ethical development plan., Analyse a peer-pressure case study., Conduct an interview with a responsible community professional..
+- **Chapter-level assessments:** defined per outline following the catalogue's recommended weightings.
+
+## Illustration and Visual-Resource Requirements
+
+Non-depictive educational visuals per chapter (see each outline's Visual Resources). Illustrations must be original or licensed, attributed, and accessibility-checked.
+
+## Editorial and Scholarly Review Requirements
+
+Educational, editorial and safeguarding review required; specialist scholarly review recommended.
+
+Publication gates follow the Books & Manuscript Catalogue section 8 (nine gates) without exception.
+
+## Relationship With Other Volumes
+
+This is the only planned core volume of the course.
+
+## Volume Boundary Proposal
+
+The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.

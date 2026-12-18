@@ -1,0 +1,89 @@
+# B06 Course Architecture — v1.0
+
+**Status: planning architecture.** This document organises the B06 course for manuscript
+commissioning. It creates no content, changes no permanent ID, and implies no scholarly
+approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+
+## Course Identity
+
+- **Permanent course ID:** B06
+- **Official course title:** Emotional Maturity, Resilience and Relationships
+- **School:** School B — Character, Spirituality and Personal Development
+- **Planned core textbook:** *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships* (1 planned volume)
+- **Academic level:** Foundation II–Advanced
+- **Target age:** 11–25
+- **Prerequisites:** B01 and B05
+- **Primary discipline:** Islamic ethics and personal wellbeing
+- **Course status:** Planned — no manuscript
+
+## Course Description
+
+Studies emotional awareness, anger, grief, fear, hope, empathy, communication, resilience and healthy relationships using Islamic ethical foundations alongside appropriately qualified contemporary psychology and educational research.
+
+## Educational Objectives
+
+Encourage emotional literacy; establish compassionate communication; teach healthy conflict resolution; help learners recognise when professional support is needed.
+
+## Learning Outcomes
+
+Identify emotions without shame; explain Islamic ethical guidance on emotional conduct; demonstrate constructive communication; distinguish ordinary emotional difficulties from situations requiring professional help.
+
+## Course Structure — Parts and Units
+
+| Part | Title | Purpose | Chapters |
+|---|---|---|---|
+| 1 | Understanding the Self | Introduce emotional intelligence and the Islamic view of the self. | 1–3 |
+| 2 | Emotions in Balance | Manage anger, anxiety, sadness and stress with prophetic and practical tools. | 4–7 |
+| 3 | Resilience and Healthy Relationships | Build patience, forgiveness, communication and support networks. | 8–12 |
+
+The parts grouping is a **new editorial proposal** (decision D-04 in the inspection report) awaiting curriculum-owner approval.
+
+## Volume Architecture
+
+| # | Volume | Theme | Chapters | Course chapters | Specification |
+|---|---|---|---|---|---|
+| 1 | I | Complete single-volume core textbook | 12 | chapters 1–12 | [Specification](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
+
+Volume themes are quoted from the Books & Manuscript Catalogue §2; the chapter-to-volume
+allocation is a new editorial proposal (decision D-03).
+
+## Source and Reference Requirements
+
+- **Qur'anic anchors:** 2:286; 3:139; 12:87; 39:53; 41:34; 94:5–6.
+- **Hadith source areas:** Sahih al-Bukhari and Muslim, chapters on patience, mercy, anger and social conduct; Riyad al-Salihin, chapters on patience, forgiveness and compassion.
+- **Relevant scholars:** Imam al-Ghazali, Imam al-Nawawi, Ibn Miskawayh, Shah Waliullah and contemporary qualified Muslim psychological and educational researchers.
+- **Supplementary reading:** Selected chapters from *Ihya Ulum al-Din*, *Riyad al-Salihin*, and independently reviewed materials on emotional development, trauma-informed education and psychological wellbeing.
+
+These are course-level anchors. Every chapter must register its own verified sources
+(Prompt 2 framework) before review. **No religious quotation may be invented, and no
+weak or fabricated narration may be used.**
+
+## Assessment Design
+
+- **Practical assignments:** Develop an emotion-awareness journal., Role-play constructive disagreement., Prepare a healthy-boundaries case study., Map trusted adults and professional support services..
+- **Final assessment:** Scenario-based examination, reflective assignment and communication skills demonstration.
+- **Recommended weightings:** per the Master Curriculum Catalogue Part XII.
+
+## Pathway Editions Mapped to This Course
+
+- **MT-07** — Emotional Maturity and Relationships (Muslim Teens (14–17))
+- **AF-13** — Digital Parenting and Modern Family Challenges (Adult and Family Education (25+))
+
+Existing manuscript editions:
+
+None documented.
+
+## Cross-Course Relationships
+
+| This course | Other course | Shared topic | Difference in purpose | Recommended treatment |
+|---|---|---|---|---|
+| — | — | No registered overlaps | — | — |
+
+Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md](../../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md)
+
+## Review Requirements Before Any Manuscript
+
+Educational, editorial and safeguarding review required; specialist scholarly review recommended for the subject matter.
+
+Publication gates: Books & Manuscript Catalogue §8 (nine gates). A coding agent may
+never declare religious content approved.

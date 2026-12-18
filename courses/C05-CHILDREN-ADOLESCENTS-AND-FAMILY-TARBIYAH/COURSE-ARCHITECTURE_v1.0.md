@@ -1,0 +1,91 @@
+# C05 Course Architecture — v1.0
+
+**Status: planning architecture.** This document organises the C05 course for manuscript
+commissioning. It creates no content, changes no permanent ID, and implies no scholarly
+approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+
+## Course Identity
+
+- **Permanent course ID:** C05
+- **Official course title:** Children, Adolescents and Family Tarbiyah
+- **School:** School C — The Muslim Family and Relationships
+- **Planned core textbook:** *Growing Up Muslim: Childhood, Adolescence and the Journey to Responsibility* (1 planned volume)
+- **Academic level:** Intermediate–Adult
+- **Target age:** 13–25 for learner edition; parent edition 18+
+- **Prerequisites:** B05 and B06
+- **Primary discipline:** Youth Tarbiyah and developmental education
+- **Course status:** Planned — no manuscript
+
+## Course Description
+
+Examines children's and adolescents' changing educational, spiritual, emotional and social needs, including puberty, identity, peer pressure, privacy and digital safety.
+
+## Educational Objectives
+
+Prepare parents and educators for developmental changes; help adolescents understand responsibility; teach age-appropriate religious and ethical guidance.
+
+## Learning Outcomes
+
+Explain major developmental transitions; identify relevant Islamic obligations; understand privacy and safeguarding; design age-appropriate learning approaches.
+
+## Course Structure — Parts and Units
+
+| Part | Title | Purpose | Chapters |
+|---|---|---|---|
+| 1 | Foundations of Tarbiyah | Understand the child, the parental duty and today's environment. | 1–3 |
+| 2 | The Journey Through Childhood | Faith, worship, character, play, screens and school in the early and middle years. | 4–8 |
+| 3 | Adolescence and Beyond | Puberty, identity, communication and the handover to responsible adulthood. | 9–12 |
+
+The parts grouping is a **new editorial proposal** (decision D-04 in the inspection report) awaiting curriculum-owner approval.
+
+## Volume Architecture
+
+| # | Volume | Theme | Chapters | Course chapters | Specification |
+|---|---|---|---|---|---|
+| 1 | I | Complete single-volume core textbook | 12 | chapters 1–12 | [Specification](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
+
+Volume themes are quoted from the Books & Manuscript Catalogue §2; the chapter-to-volume
+allocation is a new editorial proposal (decision D-03).
+
+## Source and Reference Requirements
+
+- **Qur'anic anchors:** 17:23–24; 24:30–31; 24:58–59; 31:13–19; 66:6; 8:27.
+- **Hadith source areas:** Sahih al-Bukhari and Muslim, chapters on children, family, modesty and responsibility; Sunan Abi Dawud, Kitab al-Taharah and relevant family chapters.
+- **Relevant scholars:** Imam al-Ghazali, Ibn Qayyim, Imam al-Nawawi, Shah Waliullah and contemporary child-development specialists.
+- **Supplementary reading:** *Al-Adab al-Mufrad*, *Riyad al-Salihin*, *Tuhfat al-Mawdud* and appropriate contemporary child-development and safeguarding resources.
+
+These are course-level anchors. Every chapter must register its own verified sources
+(Prompt 2 framework) before review. **No religious quotation may be invented, and no
+weak or fabricated narration may be used.**
+
+## Assessment Design
+
+- **Practical assignments:** Construct a puberty and responsibility education guide., Develop a family digital safety agreement., Prepare an adolescent communication plan., Analyse age-specific safeguarding scenarios..
+- **Final assessment:** Developmental learning portfolio, safeguarding case examination and educational plan.
+- **Recommended weightings:** per the Master Curriculum Catalogue Part XII.
+
+## Pathway Editions Mapped to This Course
+
+- **GM-08** — Growing Up: Body, Privacy and Responsibility (Growing Muslims (11–13))
+- **MT-12** — Friendship, Modesty and Responsible Relationships (Muslim Teens (14–17))
+- **YA-11** — Parenting and Family Tarbiyah (Young Adult Muslims (18–24))
+- **AF-09** — Understanding Children and Adolescents (Adult and Family Education (25+))
+
+Existing manuscript editions:
+
+None documented.
+
+## Cross-Course Relationships
+
+| This course | Other course | Shared topic | Difference in purpose | Recommended treatment |
+|---|---|---|---|---|
+| B01 | C05 | Teaching character to children | B01 educates the learner's own character; C05 trains parents to tarbiyah | C05 owns the parenting application; B01 links to it |
+
+Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md](../../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md)
+
+## Review Requirements Before Any Manuscript
+
+Educational, editorial and safeguarding review required; specialist scholarly review recommended for the subject matter.
+
+Publication gates: Books & Manuscript Catalogue §8 (nine gates). A coding agent may
+never declare religious content approved.
