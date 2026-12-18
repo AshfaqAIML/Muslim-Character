@@ -74,8 +74,8 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 ## Visual Resources
 
-- Narrator assessment dimensions diagram (ʿadālah and ḍabṭ; not a numerical grade ladder)
-- Dictionary entry anatomy card
+- Narrator assessment dimensions diagram (ʿadālah and ḍabṭ; not a numerical grade ladder): [A06-V02-CH07-NARRATOR-REVIEW-DIMENSIONS.svg](../assets/A06-V02-CH07-NARRATOR-REVIEW-DIMENSIONS.svg)
+- Dictionary entry anatomy card: [A06-V02-CH07-RIJAL-ENTRY-ANATOMY.svg](../assets/A06-V02-CH07-RIJAL-ENTRY-ANATOMY.svg)
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
