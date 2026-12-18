@@ -22,9 +22,6 @@
 | Chapter 2 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md |
 | Chapter 1 visual | CREATED — ORIGINAL SVG | assets/YE05-CH01-AKHLAQ-AND-ADAB.svg |
 | Chapter 2 visual | CREATED — ORIGINAL SVG | assets/YE05-CH02-PROPHET-EXCELLENT-CHARACTER.svg |
-| Chapter 2 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-02-PROPHET-EXCELLENT-CHARACTER.md |
-| Chapter 2 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md |
-| Chapter 2 visual | CREATED — ORIGINAL SVG | assets/YE05-CH02-PROPHET-EXCELLENT-CHARACTER.svg |
 | Visual asset register | CREATED | assets/README.md |
 | Chapters 3–12 | PLANNED | See proposed TOC |
 | Separate answer keys 3–12 | PLANNED | One teacher-facing key per chapter |
