@@ -23,11 +23,11 @@
 | Chapter manuscripts across these editions | 64 | 10 A03 + 1 A05 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
 | Separate chapter answer keys | 64 | Matching the 64 current chapter manuscripts |
 | Chapters not yet drafted in these seven editions | 21 | A03 has 10 / 12; A05 has 1 / 13; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
-| Books ready for publication | 0 | All five workstreams have open quality or publication gates |
+| Books ready for publication | 0 | All seven manuscript workspaces have open quality or publication gates |
 
 <text> </text>
 
-**Important:** The 59 drafted manuscripts represent first-draft work across six different editions. They do not mean the chapters have passed scholarly review or that any book is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
+**Important:** The 64 drafted manuscripts represent first-draft work across seven different editions. They do not mean the chapters have passed scholarly review or that any book is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
 
 ---
 
