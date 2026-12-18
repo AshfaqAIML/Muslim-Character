@@ -20,9 +20,9 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 8 | A03, A05, A06, YE-01, A02, YE-03, YE-04 and YE-05; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 82 | 10 A03 + 13 A05 + 6 A06 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
-| Separate chapter answer keys | 82 | Matching the 82 current chapter manuscripts |
-| Chapters not yet drafted in these eight workspaces | 17 | A03 has 10 / 12; A05 has 13 / 13; A06 has 6 / 14; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
+| Chapter manuscripts across these workspaces | 83 | 10 A03 + 13 A05 + 7 A06 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
+| Separate chapter answer keys | 83 | Matching the 83 current chapter manuscripts |
+| Chapters not yet drafted in these eight workspaces | 16 | A03 has 10 / 12; A05 has 13 / 13; A06 has 7 / 14; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
 | Books ready for publication | 0 | All eight manuscript workspaces have open quality or publication gates |
 
 <text> </text>
@@ -151,7 +151,9 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 
 | I / 06 | The Sanad and Matn | [Chapter 06](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/chapters/CHAPTER-06-THE-SANAD-AND-MATN.md) | [Key](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Register](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/reviews/CHAPTER-06-SOURCE-REGISTER_v1.0.md) | First editorial draft; Bukhari 1 digital locator checked; print collation and specialist review pending |
 
-**A06 content count:** 6 / 14 chapter manuscripts; 6 / 14 separate teacher answer keys; 12 original non-depictive SVG visuals. Volume I (6/6) first-draft pass complete; printed-source collation, Hadith specialist review, Arabic/Urdu proofreading and educational review remain open. Next: Volume II Chapter 07 — The Science of Hadith Narrators.
+| II / 07 | The Science of Hadith Narrators | [Chapter 07](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-02/chapters/CHAPTER-07-THE-SCIENCE-OF-HADITH-NARRATORS.md) | [Key](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-02/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Register](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-02/reviews/CHAPTER-07-SOURCE-REGISTER_v1.0.md) | First editorial draft; online locator review recorded; print collation and specialist review pending |
+
+**A06 content count:** 7 / 14 chapter manuscripts; 7 / 14 separate teacher answer keys; 14 original non-depictive SVG visuals. Volume I (6/6) first-draft pass complete; Volume II is now 1/8. Printed-source collation, Hadith specialist review, Arabic/Urdu proofreading and educational review remain open. Next: Volume II Chapter 08 — Sahih, Hasan and Da'if.
 
 ### YE-01 — My First Journey to Knowing Allah
 
@@ -362,7 +364,7 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 ## 7. Current production focus and next actions
 
-**Active workstream focus:** A06 — *Understanding Hadith and the Sunnah*, School A · Intermediate–Advanced · Ages 14–25. Volume I Chapters 01–06 now have first Urdu editorial manuscripts, separate teacher answer keys, chapter-specific source registers and twelve original SVG visuals. A06 stands at 6/14 manuscripts and 6/14 answer keys; the Volume I first-draft pass is complete. Next: Volume II Chapter 07 — The Science of Hadith Narrators. The current A06 phase is initial drafting; exact printed-source selection/collation, specialist Hadith / Tafsir / Hanafi review, Urdu proofreading, educational review and publication approval remain open. A05's 13/13 first-draft pass is complete and its next phase is printed-source collation and review. A03 is paused by owner direction at **10/12**; resume with Chapter 11 — عبادت، اخلاق اور معاشرتی ذمہ داری. YE-05 remains at 5/12; YE-04 has 12/12 first drafts and keys and is at review gates; YE-03 remains paused at its saved handover.
+**Active workstream focus:** A06 — *Understanding Hadith and the Sunnah*, School A · Intermediate–Advanced · Ages 14–25. Volume I Chapters 01–06 first-draft pass is complete. Volume II Chapter 07 — The Science of Hadith Narrators — has a first Urdu editorial manuscript, separate teacher answer key, source register and two original SVG visuals. A06 stands at 7/14 manuscripts and 7/14 answer keys, with fourteen original SVGs across both volumes. Next: Volume II Chapter 08 — Sahih, Hasan and Da'if. The current A06 phase is initial drafting; exact printed-source selection/collation, specialist Hadith / Tafsir / Hanafi review, Urdu proofreading, educational review and publication approval remain open. A05's 13/13 first-draft pass is complete and its next phase is printed-source collation and review. A03 is paused by owner direction at **10/12**; resume with Chapter 11 — عبادت، اخلاق اور معاشرتی ذمہ داری. YE-05 remains at 5/12; YE-04 has 12/12 first drafts and keys and is at review gates; YE-03 remains paused at its saved handover.
 
 1. Keep all thirteen A05 chapter titles and numbering unchanged. Treat the three-volume boundary allocation and Parts 1–3 as proposals until a curriculum-owner decision is recorded.
 2. Select and record exact Mushaf, Kanz-ul-Iman, Hadith and Tafsir printed editions; compare each referenced passage with the inspected edition. Online locators do not replace printed-edition collation.
@@ -383,6 +385,6 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 ## Latest update — 18 December 2026
 
-A06 Volume I Chapter 06 — The Sanad and Matn — first Urdu editorial manuscript, separate teacher answer key, chapter-specific source register and two original SVG teaching diagrams committed and embedded. A06 now stands at 6/14 manuscripts, 6/14 answer keys and 12 original visuals; Volume I (6/6) has completed its first-draft pass. The digital locator for Ṣaḥīḥ al-Bukhārī 1 was checked for chain-reading practice. Exact printed-edition collation, qualified Hadith review, Urdu/Arabic proofreading and educational review remain open. Next: Volume II Chapter 07 — The Science of Hadith Narrators.
+A06 Volume II Chapter 07 — The Science of Hadith Narrators — first Urdu editorial manuscript, separate teacher answer key, chapter-specific source register and two original SVG visuals committed. A06 now stands at 7/14 manuscripts, 7/14 answer keys and 14 original visuals. Volume I's six-chapter first-draft pass remains complete; Volume II is 1/8. Online locators and reference records were reviewed; exact printed-edition collation, qualified Hadith review, Urdu/Arabic proofreading and educational review remain open. Next: Volume II Chapter 08 — Sahih, Hasan and Da'if.
 
-A05 Chapter 13 — Building a Qur'an-Centred Life — Urdu first editorial draft, separate teacher answer key, chapter-specific Qur'an / Tafsir / Hadith source register and two original SVG visuals committed. A05 now has 13/13 manuscripts, 13/13 separate answer keys and 26 original visuals across Chapters 01–13; the first-draft pass is complete and the next phase is printed-source collation and review. Across the eight active manuscript workspaces there are 82 manuscripts, 82 separate answer keys and 17 chapters not yet drafted. Printed-source collation, qualified scholarly review and editorial / age-level review remain open.
+A05 Chapter 13 — Building a Qur'an-Centred Life — Urdu first editorial draft, separate teacher answer key, chapter-specific Qur'an / Tafsir / Hadith source register and two original SVG visuals committed. A05 now has 13/13 manuscripts, 13/13 separate answer keys and 26 original visuals across Chapters 01–13; the first-draft pass is complete and the next phase is printed-source collation and review. Across the eight active manuscript workspaces there are 83 manuscripts, 83 separate answer keys and 16 chapters not yet drafted. Printed-source collation, qualified scholarly review and editorial / age-level review remain open.
