@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+<title id="title">قرآن مرکز معمول — ذاتی پروگرام پلانر</title>
+<desc id="desc">ایک قابلِ ترمیم تعلیمی پلانر جس میں روزانہ تلاوت اور مراجَعہ، ہفتہ وار موضوعاتی مطالعہ، ماہانہ تدبر، اور نوّے روزہ منصوبے کے چھ مراحل درج کرنے کی جگہ ہے۔ یہ شرعی طور پر مقررہ اوقات یا تعداد نہیں بلکہ ذاتی منصوبہ بندی کا سانچہ ہے۔</desc>
+<rect width="1200" height="920" rx="26" fill="#f7f4ed"/>
+<rect x="28" y="28" width="1144" height="864" rx="22" fill="#fff" stroke="#b8aa8c" stroke-width="2"/>
+<text x="600" y="92" text-anchor="middle" font-size="38" font-family="serif" font-weight="700" fill="#263d34" direction="rtl">میرا قرآن مرکز معمول</text>
+<text x="600" y="132" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#59665e">ذاتی مطالعہ اور عمل کے لیے قابلِ ترمیم پلانر</text>
+<rect x="62" y="164" width="1076" height="44" rx="10" fill="#e9eee8"/>
+<text x="600" y="193" text-anchor="middle" font-size="18" font-family="serif" fill="#263d34" direction="rtl">یاد دہانی: درج اوقات اور مقداریں ذاتی منصوبہ بندی کی مثالیں ہیں، مقرر شرعی تعداد نہیں۔</text>
+<g font-family="serif" direction="rtl">
+<rect x="62" y="232" width="338" height="270" rx="18" fill="#f2f6f1" stroke="#839b89" stroke-width="2"/>
+<text x="231" y="274" text-anchor="middle" font-size="29" font-weight="700" fill="#263d34">روزانہ</text>
+<text x="370" y="322" text-anchor="end" font-size="20" fill="#283b32">تلاوت کا وقت:</text>
+<line x1="105" y1="332" x2="358" y2="332" stroke="#9aa99d" stroke-width="2"/>
+<text x="370" y="380" text-anchor="end" font-size="20" fill="#283b32">منتخب مقدار:</text>
+<line x1="105" y1="390" x2="358" y2="390" stroke="#9aa99d" stroke-width="2"/>
+<text x="370" y="438" text-anchor="end" font-size="20" fill="#283b32">مراجَعہ / اصلاح:</text>
+<line x1="105" y1="448" x2="358" y2="448" stroke="#9aa99d" stroke-width="2"/>
+<text x="231" y="482" text-anchor="middle" font-size="15" fill="#59665e">استاد سے درکار مدد نوٹ کریں</text>
+<rect x="431" y="232" width="338" height="270" rx="18" fill="#f4f2f8" stroke="#9484a8" stroke-width="2"/>
+<text x="600" y="274" text-anchor="middle" font-size="29" font-weight="700" fill="#3d3152">ہفتہ وار</text>
+<text x="738" y="322" text-anchor="end" font-size="20" fill="#3d3152">منتخب سورت / آیات:</text>
+<line x1="474" y1="332" x2="726" y2="332" stroke="#a59ab4" stroke-width="2"/>
+<text x="738" y="380" text-anchor="end" font-size="20" fill="#3d3152">تفسیر کا ماخذ:</text>
+<line x1="474" y1="390" x2="726" y2="390" stroke="#a59ab4" stroke-width="2"/>
+<text x="738" y="438" text-anchor="end" font-size="20" fill="#3d3152">ایک عملی سبق:</text>
+<line x1="474" y1="448" x2="726" y2="448" stroke="#a59ab4" stroke-width="2"/>
+<text x="600" y="482" text-anchor="middle" font-size="15" fill="#655c71">سیاق، تفسیر اور ذاتی غوروفکر الگ رکھیں</text>
+<rect x="800" y="232" width="338" height="270" rx="18" fill="#fbf4e8" stroke="#c7a36c" stroke-width="2"/>
+<text x="969" y="274" text-anchor="middle" font-size="29" font-weight="700" fill="#5b4325">ماہانہ</text>
+<text x="1106" y="322" text-anchor="end" font-size="20" fill="#5b4325">تدبر کا موضوع:</text>
+<line x1="843" y1="332" x2="1094" y2="332" stroke="#c5aa80" stroke-width="2"/>
+<text x="1106" y="380" text-anchor="end" font-size="20" fill="#5b4325">سوال / رہنمائی:</text>
+<line x1="843" y1="390" x2="1094" y2="390" stroke="#c5aa80" stroke-width="2"/>
+<text x="1106" y="438" text-anchor="end" font-size="20" fill="#5b4325">اگلا قدم:</text>
+<line x1="843" y1="448" x2="1094" y2="448" stroke="#c5aa80" stroke-width="2"/>
+<text x="969" y="482" text-anchor="middle" font-size="15" fill="#746044">اہم سوالات استاد سے دریافت کریں</text>
+</g>
+<text x="600" y="555" text-anchor="middle" font-size="27" font-family="serif" font-weight="700" fill="#263d34" direction="rtl">نوّے روزہ پیش رفت</text>
+<g font-family="serif" direction="rtl" font-size="18" text-anchor="middle">
+<rect x="62" y="586" width="164" height="94" rx="14" fill="#e9eee8" stroke="#839b89"/>
+<text x="144" y="622" fill="#263d34">دن 1–14</text><text x="144" y="653" font-size="16" fill="#59665e">ابتدائی جائزہ</text>
+<rect x="244" y="586" width="164" height="94" rx="14" fill="#e9eee8" stroke="#839b89"/>
+<text x="326" y="622" fill="#263d34">دن 15–30</text><text x="326" y="653" font-size="16" fill="#59665e">تلاوت میں تسلسل</text>
+<rect x="426" y="586" width="164" height="94" rx="14" fill="#f4f2f8" stroke="#9484a8"/>
+<text x="508" y="622" fill="#3d3152">دن 31–45</text><text x="508" y="653" font-size="16" fill="#655c71">موضوعاتی مطالعہ</text>
+<rect x="608" y="586" width="164" height="94" rx="14" fill="#f4f2f8" stroke="#9484a8"/>
+<text x="690" y="622" fill="#3d3152">دن 46–60</text><text x="690" y="653" font-size="16" fill="#655c71">حفظ / مراجَعہ</text>
+<rect x="790" y="586" width="164" height="94" rx="14" fill="#fbf4e8" stroke="#c7a36c"/>
+<text x="872" y="622" fill="#5b4325">دن 61–75</text><text x="872" y="653" font-size="16" fill="#746044">عمل اور حلقہ</text>
+<rect x="972" y="586" width="166" height="94" rx="14" fill="#fbf4e8" stroke="#c7a36c"/>
+<text x="1055" y="622" fill="#5b4325">دن 76–90</text><text x="1055" y="653" font-size="16" fill="#746044">جائزہ اور اگلا قدم</text>
+</g>
+<rect x="62" y="710" width="1076" height="130" rx="18" fill="#263d34"/>
+<text x="600" y="752" text-anchor="middle" font-size="25" font-family="serif" font-weight="700" fill="#fff" direction="rtl">ہفتہ وار خود احتسابی</text>
+<g font-family="serif" font-size="18" fill="#fff" direction="rtl">
+<text x="1090" y="790" text-anchor="end">کیا میرا معمول حقیقت پسندانہ رہا؟</text>
+<text x="730" y="790" text-anchor="end">کون سی اصلاح یا مدد درکار ہے؟</text>
+<text x="370" y="790" text-anchor="end">میں نے کون سا عمل بہتر کیا؟</text>
+</g>
+<text x="600" y="868" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#59665e">A05 · باب 13 — یہ تعلیمی سانچہ حالات کے مطابق تبدیل کیا جا سکتا ہے۔</text>
+</svg>
