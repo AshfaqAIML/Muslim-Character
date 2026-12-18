@@ -7,7 +7,7 @@
 **Academic level:** Foundation II–Advanced · **Target age:** 10–25  
 **Prerequisites:** Basic Islamic foundations  
 **Primary language:** Urdu; Arabic for Qur'anic and Hadith texts; English supplementary  
-**Status:** Consolidated planning reference; Chapters 01–09 first editorial drafts created by 18 December 2026 under explicit curriculum-owner instructions. None is scholar-approved.
+**Status:** Consolidated planning reference; Chapters 01–15 first editorial drafts created by 18 December 2026 under explicit curriculum-owner instructions. None is scholar-approved.
 
 > **Authority and status note:** This document consolidates the current course architecture, three volume specifications, sixteen chapter outlines and the project-wide Islamic Source and Scholarly Reference Framework. It is a navigation and commissioning reference, not a new approval of the proposed volume allocation or Parts grouping. Decisions D-03 and D-04 remain pending curriculum-owner approval. Do not treat this Chapter 01 instruction as approval of D-03 or D-04. The remaining chapter commissions should follow the recorded decision gate unless the owner gives further direction.
 
@@ -1148,3 +1148,8 @@ Chapter 09 — *The Pledges of Aqabah and Hijrah* — first Urdu editorial manus
 ### Chapter 14 — The Final Years and Farewell Pilgrimage
 
 **Draft status:** First Urdu editorial draft created on 18 December 2026, with separate teacher answer key, preliminary source register and two non-depictive SVG visuals. Scope preserved from the canonical outline: Tabuk, year of delegations and Farewell Pilgrimage. Sermon material is treated as multiple report strands rather than a single assumed verbatim transcript. Printed-source collation and qualified review remain pending.
+
+
+### Chapter 15 — The Final Sermon and Prophetic Legacy
+
+**Draft status:** First Urdu editorial manuscript committed on 18 December 2026, with separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. The canonical outline's three topics are preserved: the sermon's charter, the final covenant and the legacy carried. The manuscript distinguishes the Sahih Muslim Hajj narration from the balagh wording in Muwatta Imam Malik and other variants; it does not reproduce a popular composite sermon as one verbatim authenticated transcript. Printed-source collation and qualified Hadith/Hanafi fiqh review remain pending.
