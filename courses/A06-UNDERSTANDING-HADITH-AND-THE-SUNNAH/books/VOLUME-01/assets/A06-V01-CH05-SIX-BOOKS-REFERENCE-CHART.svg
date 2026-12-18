@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1120" viewBox="0 0 1200 1120" role="img" aria-labelledby="title desc">
+<title id="title">The Six Books in common Sunni Hadith study</title>
+<desc id="desc">A reference chart of the two Sahih collections and four Sunan, listing their compilers and approximate death dates. A separate footer notes al-Muwatta of Malik as an important earlier work outside this common six-book list.</desc>
+<rect width="1200" height="1120" fill="#fbfaf7"/>
+<text x="600" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#182333">THE SIX BOOKS · AL-KUTUB AL-SITTAH</text>
+<text x="600" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#526171">A common Sunni reference grouping — not a joint project by the six compilers</text>
+<rect x="65" y="140" width="1070" height="330" rx="22" fill="#eaf1f7" stroke="#476b8a" stroke-width="3"/>
+<text x="105" y="188" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#244d70">THE TWO ṢAḤĪḤS</text>
+<rect x="105" y="220" width="465" height="190" rx="16" fill="#ffffff" stroke="#8aa7bf" stroke-width="2"/>
+<text x="337" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#223547">Ṣaḥīḥ al-Bukhārī</text>
+<text x="337" y="316" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#526171">Muḥammad b. Ismāʿīl al-Bukhārī</text>
+<text x="337" y="358" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#244d70">d. 256 AH / c. 870 CE</text>
+<rect x="630" y="220" width="465" height="190" rx="16" fill="#ffffff" stroke="#8aa7bf" stroke-width="2"/>
+<text x="862" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#223547">Ṣaḥīḥ Muslim</text>
+<text x="862" y="316" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#526171">Muslim b. al-Ḥajjāj</text>
+<text x="862" y="358" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#244d70">d. 261 AH / c. 875 CE</text>
+<rect x="65" y="500" width="1070" height="405" rx="22" fill="#eef3e9" stroke="#637d50" stroke-width="3"/>
+<text x="105" y="548" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#486338">THE FOUR SUNAN</text>
+<rect x="100" y="580" width="480" height="120" rx="14" fill="#ffffff" stroke="#a4b791" stroke-width="2"/>
+<text x="340" y="620" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#293b25">Sunan Abī Dāwūd</text>
+<text x="340" y="654" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#526171">Abū Dāwūd Sulaymān b. al-Ashʿath</text>
+<text x="340" y="681" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#486338">d. 275 AH / c. 888 CE</text>
+<rect x="620" y="580" width="480" height="120" rx="14" fill="#ffffff" stroke="#a4b791" stroke-width="2"/>
+<text x="860" y="620" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#293b25">Jāmiʿ al-Tirmidhī</text>
+<text x="860" y="654" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#526171">Muḥammad b. ʿĪsā al-Tirmidhī</text>
+<text x="860" y="681" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#486338">d. 279 AH / c. 892 CE</text>
+<rect x="100" y="735" width="480" height="120" rx="14" fill="#ffffff" stroke="#a4b791" stroke-width="2"/>
+<text x="340" y="775" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#293b25">Sunan al-Nasāʾī</text>
+<text x="340" y="809" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#526171">Aḥmad b. Shuʿayb al-Nasāʾī</text>
+<text x="340" y="836" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#486338">d. 303 AH / c. 915 CE</text>
+<rect x="620" y="735" width="480" height="120" rx="14" fill="#ffffff" stroke="#a4b791" stroke-width="2"/>
+<text x="860" y="775" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#293b25">Sunan Ibn Mājah</text>
+<text x="860" y="809" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#526171">Muḥammad b. Yazīd Ibn Mājah</text>
+<text x="860" y="836" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#486338">d. 273 AH / c. 887 CE</text>
+<rect x="90" y="940" width="1020" height="130" rx="18" fill="#fff3df" stroke="#b58b47" stroke-width="2"/>
+<text x="600" y="978" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#62491f">AN IMPORTANT EARLIER WORK OUTSIDE THIS COMMON SIX</text>
+<text x="600" y="1018" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#62491f">Al-Muwaṭṭaʾ · Mālik b. Anas · d. 179 AH / c. 795 CE</text>
+<text x="600" y="1048" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#62491f">Death dates are approximate CE conversions; they are not dates of book completion or publication.</text>
+</svg>
