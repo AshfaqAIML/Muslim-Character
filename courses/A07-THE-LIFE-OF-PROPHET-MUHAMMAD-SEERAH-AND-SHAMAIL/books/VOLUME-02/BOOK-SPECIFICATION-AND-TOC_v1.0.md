@@ -79,3 +79,8 @@ The chapter-to-volume allocation above is a **new editorial proposal** (decision
 ## Chapter 13 update — 18 December 2026
 
 Chapter 13 — *The Opening of Makkah* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVGs committed to `main`. The chapter follows the canonical outline: treaty breach, march and entry, general amnesty, Ka'bah's cleansing, Bilal's adhan and lessons of humility and pardon. The “bloodless” framing is qualified; popular amnesty wording and the adhan report are not falsely attributed to Sahihayn. A07 parent-course first drafts: **13/16 (81.25%)**; 26 original SVG visuals. Printed-source collation, qualified Seerah/Hadith/Tafsir review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open. D-03/D-04 remain unresolved. Next: Chapter 14 — The Final Years and Farewell Pilgrimage.
+
+
+## Chapter 14 update — 18 December 2026
+
+Chapter 14 — *The Final Years and Farewell Pilgrimage* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVGs committed to `main`. The manuscript follows the canonical outline: Tabuk, the year of delegations and the Farewell Pilgrimage. It distinguishes Hadith reports from later composite sermon texts and flags the need to verify the exact occasion of Qur'an 5:3. A07 parent-course first drafts: **14/16 (87.5%)**; 28 original SVG visuals. Printed-source collation, qualified Seerah/Hadith/Tafsir review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open. D-03/D-04 remain unresolved.
