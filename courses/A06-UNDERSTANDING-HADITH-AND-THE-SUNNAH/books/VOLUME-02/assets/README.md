@@ -1,6 +1,6 @@
 # A06 Volume II — Visual Asset Register
 
-**Status:** Twelve original teaching diagrams are registered across Chapters 07–12, with two for each chapter. Editorial, scholarly, accessibility and final print review remain pending.
+**Status:** Fourteen original teaching diagrams are registered across Chapters 07–13, with two for each chapter. Editorial, scholarly, accessibility and final print review remain pending.
 
 | Asset | Chapter | Type | Purpose | Credit / rights |
 |---|---:|---|---|---|
@@ -30,3 +30,6 @@
 
 | [Hadith scholar and jurist: distinct but connected tasks](./A06-V02-CH12-MUHADDITH-FAQIH-ROLES.svg) | 12 | Original SVG | Venn-style diagram distinguishing Hadith transmission/authentication from legal interpretation while showing their shared foundations and overlap. | Original project-created educational visual; no copied images. |
 | [Hanafi Usul reading sequence](./A06-V02-CH12-HANAFI-USUL-RULES.svg) | 12 | Original SVG | Six-step study scaffold from report identification and thubut/dalalah through wording, evidence comparison, reconciliation/tarjih and limits; explicitly not an automatic fatwa. | Original project-created educational visual; no copied images. |
+
+| [Hadith takhrij research workflow](./A06-V02-CH13-TAKHRIJ-RESEARCH-WORKFLOW.svg) | 13 | Original SVG | Eight-step workflow from preserving the quote and source search through matn/isnad comparison, attributed grading, context and citation verification. | Original project-created educational visual; no copied images. |
+| [Hadith citation template](./A06-V02-CH13-HADITH-CITATION-TEMPLATE.svg) | 13 | Original SVG | Compares required metadata for printed and digital citations and separates the grade record from the source citation. | Original project-created educational visual; no copied images. |
