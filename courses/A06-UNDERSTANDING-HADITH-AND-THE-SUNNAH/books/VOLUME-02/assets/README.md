@@ -1,6 +1,6 @@
 # A06 Volume II — Visual Asset Register
 
-**Status:** Four original teaching diagrams are registered across Chapters 07–08, with two for each chapter. Editorial, scholarly, accessibility and final print review remain pending.
+**Status:** Six original teaching diagrams are registered across Chapters 07–09, with two for each chapter. Editorial, scholarly, accessibility and final print review remain pending.
 
 | Asset | Chapter | Type | Purpose | Credit / rights |
 |---|---:|---|---|---|
@@ -17,3 +17,7 @@
 - Arabic and Urdu labels must be checked by a language editor; right-to-left rendering and font support must be tested in final print and reader environments.
 - Add accessible alt text and captions in the manuscript.
 - Check contrast, legibility and scaling before publication.
+
+| [Fabrication warning signs](./A06-V02-CH09-FABRICATION-WARNING-SIGNS.svg) | 09 | Original SVG | Separates chain and text indicators from an actual verdict; explicitly warns that one sign is never enough. | Original project-created teaching visual; no copied text or external image. |
+| [Historical case-study comparison](./A06-V02-CH09-CASE-STUDY-COMPARISON.svg) | 09 | Original SVG | Compares two bounded historical examples and records the source, scholarly account and limits of generalisation. | Original project-created educational visual; no copied images. |
+

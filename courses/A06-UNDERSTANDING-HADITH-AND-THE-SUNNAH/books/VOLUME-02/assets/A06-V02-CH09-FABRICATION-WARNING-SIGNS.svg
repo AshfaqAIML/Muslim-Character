@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">موضوع روایت کی تحقیق کے ابتدائی اشارے</title>
+  <desc id="desc">An Urdu and English educational visual listing chain and text indicators that prompt research, not an automatic verdict of fabrication.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101c31"/>
+      <stop offset="1" stop-color="#192d45"/>
+    </linearGradient>
+    <style>
+      .urdu{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;fill:#f4f0e8}
+      .en{font-family:Arial,sans-serif;fill:#d4dfec}
+      .heading{font-size:33px;font-weight:700}
+      .sub{font-size:19px}
+      .cardtitle{font-family:Arial,sans-serif;font-size:23px;font-weight:700;fill:#f5c76a}
+      .body{font-family:"Noto Naskh Arabic",serif;font-size:23px;fill:#f4f0e8}
+      .small{font-family:"Noto Naskh Arabic",serif;font-size:19px;fill:#d4dfec}
+      .number{font-family:Arial,sans-serif;font-size:22px;font-weight:700;fill:#101c31}
+    </style>
+  </defs>
+  <rect width="1200" height="820" rx="28" fill="url(#bg)"/>
+  <rect x="28" y="28" width="1144" height="764" rx="22" fill="none" stroke="#58728c" stroke-width="2"/>
+  <text x="600" y="88" text-anchor="middle" class="urdu heading">تحقیق کے ابتدائی اشارے</text>
+  <text x="600" y="126" text-anchor="middle" class="en sub">RESEARCH PROMPTS — NOT A VERDICT</text>
+  <rect x="70" y="157" width="1060" height="78" rx="16" fill="#263d58" stroke="#f5c76a" stroke-width="2"/>
+  <text x="600" y="191" text-anchor="middle" class="urdu" font-size="25" font-weight="700">یہ نشانیاں مزید تحقیق کا سبب ہیں؛ خودکار فیصلہ نہیں</text>
+  <text x="600" y="218" text-anchor="middle" class="en" font-size="16">A single indicator never authorises a learner to declare a narration fabricated.</text>
+  <rect x="70" y="266" width="510" height="420" rx="18" fill="#20364f" stroke="#52718d" stroke-width="2"/>
+  <rect x="620" y="266" width="510" height="420" rx="18" fill="#20364f" stroke="#52718d" stroke-width="2"/>
+  <text x="325" y="311" text-anchor="middle" class="cardtitle">01 · ISNĀD / سند</text>
+  <text x="875" y="311" text-anchor="middle" class="cardtitle">02 · MATN / متن</text>
+  <g>
+    <circle cx="118" cy="365" r="18" fill="#f5c76a"/><text x="118" y="373" text-anchor="middle" class="number">1</text>
+    <text x="155" y="372" class="body">جعل کا واضح اعتراف</text>
+    <text x="155" y="400" class="small">Confession — with context checked</text>
+    <circle cx="118" cy="455" r="18" fill="#f5c76a"/><text x="118" y="463" text-anchor="middle" class="number">2</text>
+    <text x="155" y="462" class="body">ملاقات یا سماع کا ناممکن ہونا</text>
+    <text x="155" y="490" class="small">Impossible meeting / hearing chronology</text>
+    <circle cx="118" cy="545" r="18" fill="#f5c76a"/><text x="118" y="553" text-anchor="middle" class="number">3</text>
+    <text x="155" y="552" class="body">ناقدین کی صریح جرح</text>
+    <text x="155" y="580" class="small">A named critic's documented assessment</text>
+    <circle cx="118" cy="635" r="18" fill="#f5c76a"/><text x="118" y="643" text-anchor="middle" class="number">4</text>
+    <text x="155" y="642" class="body">مصنوعی یا چوری شدہ سند</text>
+    <text x="155" y="670" class="small">Constructed / stolen chain; compare routes</text>
+  </g>
+  <g>
+    <circle cx="668" cy="365" r="18" fill="#f5c76a"/><text x="668" y="373" text-anchor="middle" class="number">1</text>
+    <text x="705" y="372" class="body">حد سے بڑھے ہوئے وعدے</text>
+    <text x="705" y="400" class="small">Wildly disproportionate promises or threats</text>
+    <circle cx="668" cy="455" r="18" fill="#f5c76a"/><text x="668" y="463" text-anchor="middle" class="number">2</text>
+    <text x="705" y="462" class="body">قطعی تاریخی ناممکنیت</text>
+    <text x="705" y="490" class="small">Firm historical impossibility, not surprise</text>
+    <circle cx="668" cy="545" r="18" fill="#f5c76a"/><text x="668" y="553" text-anchor="middle" class="number">3</text>
+    <text x="705" y="552" class="body">واضح مضبوط نص سے تعارض</text>
+    <text x="705" y="580" class="small">After expert reconciliation of all evidence</text>
+    <circle cx="668" cy="635" r="18" fill="#f5c76a"/><text x="668" y="643" text-anchor="middle" class="number">4</text>
+    <text x="705" y="642" class="body">اسلوب یا معنی میں شدید خلل</text>
+    <text x="705" y="670" class="small">A prompt for trained scholarly comparison</text>
+  </g>
+  <rect x="70" y="711" width="1060" height="58" rx="14" fill="#6e352f"/>
+  <text x="600" y="747" text-anchor="middle" class="urdu" font-size="24" font-weight="700">حتمی حکم: سند، متن، تمام طرق اور اہلِ تخصص کی تحقیق سے</text>
+</svg>

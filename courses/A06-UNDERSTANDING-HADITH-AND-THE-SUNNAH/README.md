@@ -23,6 +23,7 @@ This workspace contains the authoritative course architecture, volume specificat
 - [Chapter 06 Source Register](books/VOLUME-01/reviews/CHAPTER-06-SOURCE-REGISTER_v1.0.md)
 - [Chapter 07 Source Register](books/VOLUME-02/reviews/CHAPTER-07-SOURCE-REGISTER_v1.0.md)
 - [Chapter 08 Source Register](books/VOLUME-02/reviews/CHAPTER-08-SOURCE-REGISTER_v1.0.md)
+- [Chapter 09 Source Register](books/VOLUME-02/reviews/CHAPTER-09-SOURCE-REGISTER_v1.0.md)
 
 ## Quick facts
 
@@ -30,16 +31,16 @@ This workspace contains the authoritative course architecture, volume specificat
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 14–25; adult edition · Prerequisites: A02 and A03
 - Primary manuscript language: Urdu; Arabic for original religious texts with Urdu translation; English supplementary
-- Current A06 draft progress: 8 / 14 chapters; 8 / 14 separate answer keys; 16 original SVG visuals
+- Current A06 draft progress: 9 / 14 chapters; 9 / 14 separate answer keys; 18 original SVG visuals
 - Status: **First editorial draft started — source collation and review pending**
 
 ## Current production status
 
 **Volume I:** Chapters 01–06 have first Urdu editorial manuscripts, separate teacher answer keys, source registers and two original SVG visuals each. The Volume I first-draft pass is complete.
 
-**Volume II:** Chapters 07–08 now have first Urdu editorial manuscripts, separate teacher answer keys, chapter source registers and two original SVG diagrams each. Chapters 09–14 remain outline-only.
+**Volume II:** Chapters 07–09 now have first Urdu editorial manuscripts, separate teacher answer keys, chapter source registers and two original SVG diagrams each. Chapters 10–14 remain outline-only.
 
-Next chapter in sequence: **Volume II, Chapter 09 — Fabricated Narrations and Their Detection.**
+Next chapter in sequence: **Volume II, Chapter 10 — The Six Major Sunni Collections.**
 
 ## How to write a chapter here
 

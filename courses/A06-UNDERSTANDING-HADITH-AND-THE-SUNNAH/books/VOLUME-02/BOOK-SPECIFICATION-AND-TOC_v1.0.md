@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: First-draft production started.** Chapters 07–08 have first Urdu editorial manuscripts, separate teacher answer keys, chapter-specific source registers and two original SVG diagrams each. Chapters 09–14 remain outline-only. Volume II is not reviewed or publication-approved; exact printed editions, specialist Hadith review, Urdu proofreading and educational review remain pending.
+**Status: First-draft production started.** Chapters 07–09 have first Urdu editorial manuscripts, separate teacher answer keys, chapter-specific source registers and two original SVG diagrams each. Chapters 10–14 remain outline-only. Volume II is not reviewed or publication-approved; exact printed editions, specialist Hadith review, Urdu proofreading and educational review remain pending.
 
 ## Book Identity
 
@@ -49,9 +49,10 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 
 - Chapter 07 — The Science of Hadith Narrators: first editorial draft, separate answer key, source register and two original visuals committed.
 - Chapter 08 — Sahih, Hasan and Da'if: first editorial draft, separate answer key, source register and two original visuals committed.
-- Chapters 09–14: outline-only.
-- Volume II draft progress: 2 / 8 chapters.
-- Next chapter: Chapter 09 — Fabricated Narrations and Their Detection.
+- Chapter 09 — Fabricated Narrations and Their Detection: first Urdu editorial draft, separate teacher key, source register and two original SVGs committed.
+- Chapters 10–14: outline-only.
+- Volume II draft progress: 3 / 8 chapters.
+- Next chapter: Chapter 10 — The Six Major Sunni Collections.
 
 See [Volume II chapter index](chapters/README.md) and [Volume II visual asset register](assets/README.md).
 

@@ -3,13 +3,13 @@
 **Volume:** II — Hadith Methodology, Authentication and Research  
 **Course:** A06 — Understanding Hadith and the Sunnah  
 **Planned chapters in this volume:** 8  
-**Current content stage:** 2 / 8 first-draft manuscripts and separate teacher answer keys
+**Current content stage:** 3 / 8 first-draft manuscripts and separate teacher answer keys
 
 | Chapter | Title | Manuscript | Separate teacher answer key | Source register | Status |
 |---:|---|---|---|---|---|
 | 07 | The Science of Hadith Narrators | [Chapter 07](./CHAPTER-07-THE-SCIENCE-OF-HADITH-NARRATORS.md) | [Answer key](./answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-07-SOURCE-REGISTER_v1.0.md) | First Urdu editorial draft; online locators reviewed; print collation and specialist review pending |
 | 08 | Sahih, Hasan and Da'if | [Chapter 08](./CHAPTER-08-SAHIH-HASAN-AND-DAIF.md) | [Answer key](./answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-08-SOURCE-REGISTER_v1.0.md) | First Urdu editorial draft; online source locators reviewed; print collation and Hadith/fiqh review pending |
-| 09 | Fabricated Narrations and Their Detection | Planned | Planned | Planned | Outline only |
+| 09 | Fabricated Narrations and Their Detection | [Chapter 09](./CHAPTER-09-FABRICATED-NARRATIONS-AND-DETECTION.md) | [Answer key](./answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-09-SOURCE-REGISTER_v1.0.md) | First Urdu editorial draft; source locators reviewed; print collation and specialist review pending |
 | 10 | The Six Major Sunni Collections | Planned | Planned | Planned | Outline only |
 | 11 | Understanding Hadith Commentaries | Planned | Planned | Planned | Outline only |
 | 12 | Hadith and Hanafi Jurisprudential Reasoning | Planned | Planned | Planned | Outline only |
@@ -33,3 +33,10 @@
 Preserve the course chapter titles and numbering from the Master Curriculum Catalogue and A06 course outline. Each chapter requires an Urdu-first manuscript, separate teacher answer key, chapter-specific source register and the two original visuals specified in the outline.
 
 A first draft is not source-verified, scholar-approved or publication-ready. Do not invent a narrator's grade, critic's statement, printed edition, page or biographical fact. Attribute every narrator evaluation to its critic and exact source; where critics differ, preserve the disagreement and leave specialist reconciliation to qualified review.
+
+## Chapter 09 supporting records
+
+- [Chapter 09 source register](../reviews/CHAPTER-09-SOURCE-REGISTER_v1.0.md)
+- [Fabrication warning signs — indicators, not a verdict](../assets/A06-V02-CH09-FABRICATION-WARNING-SIGNS.svg)
+- [Two historical case studies — comparison sheet](../assets/A06-V02-CH09-CASE-STUDY-COMPARISON.svg)
+
