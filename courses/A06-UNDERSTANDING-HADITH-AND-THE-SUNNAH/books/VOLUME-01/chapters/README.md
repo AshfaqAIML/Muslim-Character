@@ -3,13 +3,13 @@
 **Volume:** I — Introduction to Hadith and Sunnah  
 **Course:** A06 — Understanding Hadith and the Sunnah  
 **Planned chapters in this volume:** 6  
-**Current content stage:** 2 / 6 first-draft manuscripts and separate teacher answer keys
+**Current content stage:** 3 / 6 first-draft manuscripts and separate teacher answer keys
 
 | Chapter | Title | Manuscript | Separate teacher answer key | Source register | Status |
 |---:|---|---|---|---|---|
 | 01 | Why the Sunnah Matters | [Chapter 01](./CHAPTER-01-WHY-THE-SUNNAH-MATTERS.md) | [Answer key](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md) | First editorial draft; online locators checked; printed collation and specialist review pending |
 | 02 | Hadith and Its Relationship With the Qur'an | [Chapter 02](./CHAPTER-02-HADITH-AND-ITS-RELATIONSHIP-WITH-THE-QURAN.md) | [Answer key](./answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-02-SOURCE-REGISTER_v1.0.md) | First editorial draft; online locators checked; printed collation and specialist review pending |
-| 03 | The Prophet's Companions as Transmitters | Planned | Planned | Planned | Outline only |
+| 03 | The Prophet's Companions as Transmitters | [Chapter 03](./CHAPTER-03-THE-PROPHETS-COMPANIONS-AS-TRANSMITTERS.md) | [Answer key](./answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-03-SOURCE-REGISTER_v1.0.md) | First editorial draft; online locators checked; printed collation and specialist review pending |
 | 04 | The Early Preservation of Hadith | Planned | Planned | Planned | Outline only |
 | 05 | The Development of Hadith Collections | Planned | Planned | Planned | Outline only |
 | 06 | The Sanad and Matn | Planned | Planned | Planned | Outline only |
@@ -26,6 +26,12 @@
 - [Chapter 02 source register](../reviews/CHAPTER-02-SOURCE-REGISTER_v1.0.md)
 - [Qur'an–Sunnah relationship diagram](../assets/A06-V01-CH02-QURAN-SUNNAH-RELATIONSHIP.svg)
 - [Apparent-conflict research flowchart](../assets/A06-V01-CH02-APPARENT-CONFLICT-FLOW.svg)
+
+## Chapter 03 supporting records
+
+- [Chapter 03 source register](../reviews/CHAPTER-03-SOURCE-REGISTER_v1.0.md)
+- [Five Companion transmitters study gallery](../assets/A06-V01-CH03-COMPANION-TRANSMITTERS-GALLERY.svg)
+- [Transmission generations chart](../assets/A06-V01-CH03-TRANSMISSION-GENERATIONS-CHART.svg)
 
 ## Drafting and review rule
 
