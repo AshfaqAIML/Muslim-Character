@@ -1,0 +1,80 @@
+# A03 — Understanding Islam: Shariah, Fiqh, Iman and Ihsan
+
+**School:** A — Foundations of Islam and Muslim Identity  
+**Course ID:** A03  
+**Book title:** *Living Islam: The Foundations, Structure and Practice of the Muslim Faith*  
+**Urdu working title:** اسلام کی سمجھ: شریعت، فقہ، ایمان اور احسان  
+**Academic level:** Foundation II–Intermediate  
+**Target age:** 11–19 years  
+**Prerequisites:** A01 — Knowing Allah and A02 — Foundations of Iman, or equivalent knowledge  
+**Primary language:** Urdu, with Arabic source text and necessary English/Arabic academic terms  
+**Planned volumes:** 1  
+**Working scholarly orientation:** Sunni; Hanafi jurisprudential framework, with the project's traditional South Asian Ahl-e-Sunnat/Barelvi scholarly heritage documented where relevant. Formal advisory-board ratification remains pending.
+
+## موجودہ حیثیت
+
+A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ابواب کے منظور شدہ catalogue sequence کے مطابق ابتدائی تعلیمی ڈھانچا تیار کیا گیا ہے۔ پہلے باب **مسلمان ہونے کا مطلب کیا ہے؟** کا اردو اداریاتی مسودہ، الگ استاد کی جوابی کلید اور اصل غیر تصویری SVG خاکہ شامل ہیں۔
+
+یہ پہلا اداریاتی مسودہ ہے، حتمی نصابی یا علمی منظوری نہیں۔ قرآن و حدیث کے آن لائن مقامات ابتدائی طور پر درج ہیں؛ منتخب مطبوعہ مصادر سے مقابلہ، اہلِ علم کی نظرِ ثانی، اردو تدوین اور تعلیمی جائزہ باقی ہیں۔
+
+## Course purpose
+
+اس کورس کا مقصد طلبہ کو اسلام کے بنیادی ڈھانچے اور اس کے علمی و عملی پہلوؤں سے منظم تعارف کرانا ہے۔ طلبہ اسلام، ایمان اور احسان کے باہمی تعلق کو سمجھیں گے، شریعت اور فقہ میں فرق پہچانیں گے، فقہی مذاہب کی علمی بنیاد کا ابتدائی تعارف حاصل کریں گے، اور یہ جانیں گے کہ دینی عقائد، عبادت، اخلاق اور معاشرتی ذمہ داری ایک مسلمان کی زندگی میں کس طرح مربوط ہیں۔
+
+## Learning outcomes
+
+کورس مکمل کرنے کے بعد طالب علم:
+
+- اسلام، ایمان اور احسان کی بنیادی تعریفیں حدیثِ جبریل کی روشنی میں بیان کر سکے گا۔
+- اسلام کے پانچ ارکان کی بنیادی ساخت اور مقصد سمجھ سکے گا۔
+- شریعت اور فقہ کے درمیان بنیادی فرق واضح کر سکے گا۔
+- وحی، قرآن و سنت، اجماع اور قیاس کے تعارف کو مناسب سطح پر سمجھ سکے گا۔
+- اہلِ سنت کے چار معروف فقہی مذاہب کا تعارف اور معتبر فقہی رہنمائی کی ضرورت سمجھ سکے گا۔
+- فقہ حنفی کی ابتدائی تاریخی و علمی شناخت بیان کر سکے گا۔
+- ثابت دینی تعلیمات اور معتبر فقہی اختلاف کے درمیان فرق پہچان سکے گا۔
+- عبادت، اخلاق، حقوق اور معاشرتی ذمہ داری کے باہمی تعلق کی مثالیں دے سکے گا۔
+
+## Course files
+
+- [Book specification and proposed contents](./BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md)
+- [Completion status](./A03-COMPLETION-STATUS_v1.0.md)
+- [Scope and source plan](./reviews/A03-SCOPE-AND-SOURCE-PLAN_v1.0.md)
+- [Chapter index](./chapters/README.md)
+- [Chapter 1 — مسلمان ہونے کا مطلب کیا ہے؟](./chapters/CHAPTER-01-WHAT-DOES-IT-MEAN-TO-BE-A-MUSLIM.md)
+- [Chapter 1 teacher answer key](./chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Chapter 1 visual — Islam, Iman and Ihsan](./assets/A03-CH01-ISLAM-IMAN-IHSAN.svg)
+- [Visual asset register](./assets/README.md)
+
+## Teaching and age adaptation
+
+- **Ages 11–13:** Short definitions, guided reading, familiar examples, vocabulary support and structured comprehension questions.
+- **Ages 14–19:** Additional terminology, source comparison, introductory reasoning and carefully guided research tasks.
+- A teacher may adapt examples and assessment depth, but must not change the religious source or present a disputed interpretation as unanimous.
+- Arabic source text, published translation and editorial explanation must be visibly distinguished.
+- Every chapter must end with **حوالہ جات اور مزید مطالعہ — References and Further Reading**.
+
+## Scope boundaries and course relationships
+
+- **A01 — Knowing Allah:** A03 may recall Tawhid and the knowledge of Allah, but must not reproduce A01's full treatment of Allah's Names, Attributes, creation, mercy and human purpose.
+- **A02 — Foundations of Iman:** A03 introduces Iman as one dimension of religion and refers back to A02 for detailed Aqeedah. It must not repeat the full six-articles course.
+- **A08 — Hanafi Fiqh:** A03 introduces Shariah, Fiqh, Madhhabs and legal reasoning. It must not become a detailed practical Hanafi ruling manual or issue individual fatwas.
+- **A05 — Tafsir and Thematic Study / A06 — Hadith and Sunnah:** A03 uses foundational textual evidence but does not replace specialist Qur'anic or Hadith sciences.
+- Where a question requires specialist Fiqh or a personal religious ruling, refer the learner to a qualified scholar or recognised Hanafi authority rather than improvising a ruling.
+
+## Editorial and scholarly safeguards
+
+- The working orientation is Sunni and Hanafi; the project records its proposed South Asian Ahl-e-Sunnat/Barelvi heritage where relevant. Formal scholarly-advisory ratification remains pending.
+- Explain the recognised Sunni Madhhabs with fairness. Do not teach hostility, mockery or careless takfir.
+- Distinguish a clear foundational teaching from a matter where qualified scholars have documented disagreement.
+- Do not invent Hadith wordings, gradings, scholarly quotations, consensus claims, edition details or page references.
+- Do not attribute an editorial Urdu explanation to Kanz-ul-Iman or to a published Hadith translation.
+- Never present an online locator check as printed-source collation or scholarly approval.
+- Avoid simplistic explanations of Shariah, Fiqh, Ijma, Qiyas, Qadar or Madhhab methodology.
+- Do not use the course to judge the faith or spiritual worth of individual people.
+
+## Current production sequence
+
+Continue the twelve chapters in the [chapter index](./chapters/README.md) in the same order as the Master Curriculum Catalogue. Each chapter requires a full Urdu manuscript, a separate teacher-facing answer key, chapter-end references and an original non-depictive visual where it improves learning.
+
+**Next chapter:** Chapter 2 — اسلام کا مفہوم اور بنیادی ڈھانچہ.
+
