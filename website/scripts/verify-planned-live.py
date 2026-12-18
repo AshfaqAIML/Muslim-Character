@@ -1,23 +1,28 @@
 #!/usr/bin/env python3
 """
-Live verification — planned-catalogue placeholders and the YE-03
-manuscript sync on the production site.
+Live verification — planned-catalogue placeholders and the YE-03 / YE-04
+manuscript syncs on the production site.
 
-Run after the deployment that ships the YE-03 manuscript-sync seed:
+Run after the deployment that ships the YE-04 manuscript-sync seed:
   python3 website/scripts/verify-planned-live.py
 
 Checks (all against https://muslim-character.vercel.app):
-  1. Public regressions: home, library, the three readable manuscripts.
+  1. Public regressions: home, library, the four readable manuscripts.
   2. Library placeholder scope: "Reading now" / "In preparation" grouping,
-     the 95-book / 541-chapter catalogue stats, links to placeholder pages.
-  3. YE-03 public draft: Urdu title, editorial-draft banner, 4 drafted
-     chapters readable, 8 planned outline rows, A07 course link.
-  4. A05 course-level multi-volume placeholder: English title, volume plan,
+     the 95-book / 541-chapter catalogue stats with 4 readable titles,
+     links to placeholder pages.
+  3. YE-03 public draft: Urdu title, editorial-draft banner, 6 drafted
+     chapters readable, 6 planned outline rows, A07 course link.
+  4. YE-04 public draft: book page with the "Draft chapters" badge and the
+     honest scholarly-review banner, all twelve drafted chapters linked
+     into the reader, chapter 1 opens with its Urdu title and the
+     editorial-draft banner, and the A02 course crosswalk link.
+  5. A05 course-level multi-volume placeholder: English title, volume plan,
      13 planned outline rows.
-  5. Course pages assemble teaching outlines from placeholders (A07) and
+  6. Course pages assemble teaching outlines from placeholders (A07) and
      link their pathway editions.
-  6. Pathway pages list their full planned book lists (Young Explorers).
-  7. Honesty gates: a planned chapter never opens in the reader (the
+  7. Pathway pages list their full planned book lists (Young Explorers).
+  8. Honesty gates: a planned chapter never opens in the reader (the
      branded not-found body inside the PPR 200 shell), the drafted
      chapters keep their honest banner, and the planned outline rows stay
      clearly planned.
@@ -67,6 +72,11 @@ def main():
         "A02-01 remains a readable editorial draft",
         status == 200 and "Editorial draft" in body,
     )
+    status, body = get("/library/ye-04")
+    check(
+        "YE-04 is a readable editorial draft",
+        status == 200 and "Editorial draft" in body and "اسلام کی پہچان" in body,
+    )
 
     # ---- 2. Library placeholder scope ------------------------------------
     status, body = get("/library")
@@ -81,11 +91,14 @@ def main():
         "library carries the full catalogue stats (95 books, 541 chapters, 4 readable)",
         "95 books in the catalogue" in body
         and "541 chapters listed" in body
-        and "3 titles readable now" in body,
+        and "4 titles readable now" in body,
     )
     check(
-        "library links placeholder pages (ye-03, a05, a01-01, af-14)",
-        all(f'href="/library/{slug}"' in body for slug in ["ye-03", "a05", "a01-01", "af-14"]),
+        "library links placeholder pages (ye-03, ye-04, a05, a01-01, af-14)",
+        all(
+            f'href="/library/{slug}"' in body
+            for slug in ["ye-03", "ye-04", "a05", "a01-01", "af-14"]
+        ),
     )
     check(
         "library keeps the readable manuscripts first",
@@ -125,7 +138,60 @@ def main():
         'href="/courses/a07-seerah-and-shamail"' in body,
     )
 
-    # ---- 4. A05 course-level placeholder ---------------------------------
+    # ---- 4. YE-04 public draft (CAT-04 manuscript sync) ------------------
+    status, body = get("/library/ye-04")
+    check("GET /library/ye-04 -> 200", status == 200, f"status={status}")
+    ye04_book_body = body
+    check(
+        "YE-04 shows the title with the draft-chapters badge",
+        "Discovering Islam: My First Islamic Beliefs" in body
+        and "Draft chapters" in body,
+    )
+    check(
+        "YE-04 shows the editorial-draft banner under scholarly review",
+        "under scholarly review" in body,
+    )
+    ye04_slugs = [
+        "what-is-islam-and-iman",
+        "shahadah-witness-of-islam",
+        "belief-in-allah",
+        "belief-in-angels",
+        "revealed-books",
+        "belief-in-prophets",
+        "finality-of-prophethood",
+        "belief-in-akhirah",
+        "jannah-jahannam-mercy-justice",
+        "qadar-and-effort",
+        "five-pillars-of-islam",
+        "iman-revision-learning-plan",
+    ]
+    check(
+        "YE-04 links all twelve drafted chapters into the reader",
+        body.count(">Editorial draft<") >= 12
+        and all(f'href="/read/ye-04/{s}"' in body for s in ye04_slugs),
+    )
+    check(
+        "YE-04 offers the Start reading button",
+        "Start reading" in body,
+    )
+    check(
+        "YE-04 links to parent course A02 (working crosswalk)",
+        'href="/courses/a02-foundations-of-iman"' in body,
+    )
+    status, body = get("/read/ye-04/what-is-islam-and-iman")
+    check(
+        "YE-04 chapter 1 opens with the honest editorial-draft banner",
+        status == 200
+        and "Editorial draft" in body
+        and "اسلام کیا ہے اور ایمان کیا ہے؟" in body,
+    )
+    check(
+        "YE-04 book page is honest about scholarship",
+        "qualified scholarly review" in ye04_book_body
+        or "scholarly review" in ye04_book_body,
+    )
+
+    # ---- 5. A05 course-level placeholder ---------------------------------
     status, body = get("/library/a05")
     check("GET /library/a05 -> 200", status == 200, f"status={status}")
     check(
@@ -142,7 +208,7 @@ def main():
         body.count(">Planned<") >= 13,
     )
 
-    # ---- 5. Course page outline -------------------------------------------
+    # ---- 6. Course page outline -------------------------------------------
     status, body = get("/courses/a07-seerah-and-shamail")
     check("GET /courses/a07-seerah-and-shamail -> 200", status == 200, f"status={status}")
     check(
@@ -154,7 +220,7 @@ def main():
         all(f'href="/library/{slug}"' in body for slug in ["a07", "ye-03", "ya-05", "af-03"]),
     )
 
-    # ---- 6. Pathway listing ------------------------------------------------
+    # ---- 7. Pathway listing ------------------------------------------------
     status, body = get("/pathways/young-explorers")
     check(
         "Young Explorers pathway lists all 8 titles",
@@ -162,7 +228,7 @@ def main():
         and all(f'href="/library/ye-0{n}"' in body for n in range(1, 9)),
     )
 
-    # ---- 7. Honesty gates ---------------------------------------------------
+    # ---- 8. Honesty gates ---------------------------------------------------
     status, body = get("/read/ye-03/trials-in-makkah-and-hijrah-to-abyssinia")
     check(
         "a planned chapter never opens in the reader (branded not-found body)",
