@@ -94,6 +94,22 @@ These sources were checked online for Arabic text, locator and basic claim fit w
 
 **Wording control:** The Chapter 4 Urdu renderings are editorial explanations, not verbatim quotations from a named translation. Hadith Muslim 8a is the defining source for the worship-consciousness wording. The Bukhari intentions report is contextual support only. Muslim 1955a must remain within its specific context. The visual is a learning summary and not a complete theological taxonomy.
 
+## Chapter 5 — online locator check (18 December 2026)
+
+These sources were checked online for Arabic text, locator and basic claim fit while preparing the Chapter 5 first editorial draft. This is a preliminary online check, not printed-source collation or scholarly approval.
+
+| Claim / use | Source locator | Initial check | Remaining work |
+|---|---|---|---|
+| Establishing prayer and giving Zakat | Qur'an 2:43 — https://quran.com/2/43 | Arabic text, translation and surrounding passage (2:40–43) viewed; verse explicitly joins prayer and Zakat. | Compare with approved Mushaf and selected Kanz-ul-Iman printing; qualified Tafsir review. |
+| Fasting prescribed for believers and its purpose | Qur'an 2:183 — https://quran.com/2/183 | Arabic text and translation checked; verse concludes with the purpose of attaining Taqwa. Adjacent 2:184–185 also consulted for illness/travel concessions. | Collate full passage with selected printed Mushaf/translation; check detailed Fiqh wording with qualified Hanafi scholar. |
+| Hajj and the condition of ability | Qur'an 3:97 — https://quran.com/3/97 | Full Arabic verse and translation checked; passage explicitly relates Hajj obligation to ability. | Compare with approved Mushaf and chosen translation; qualified Tafsir and Hanafi review of the term استطاعة. |
+| Zakat recipients / authorised categories | Qur'an 9:60 — https://quran.com/9/60 | Full Arabic text, translation and context checked; verse identifies categories for Zakat expenditure. | Verify translation and exact application against selected Hanafi Fiqh sources; do not simplify individual eligibility cases. |
+| Prayer's moral effect | Qur'an 29:45 — https://quran.com/29/45 | Full Arabic verse, translation and adjoining passage viewed; verse connects establishing prayer with avoidance of indecency and wrongdoing. | Compare printed translation and review explanatory wording; do not use verse to judge an individual worshipper. |
+| Five pillars of Islam | Sahih al-Bukhari 8 — https://sunnah.com/bukhari:8 | Full displayed Arabic matn and translation checked; the listed sequence places Hajj before Ramadan fasting. In-book locator: Book 2, Hadith 1. | Collate against selected printed Bukhari edition and numbering; record translator. |
+| Five pillars and list-order variant | Sahih Muslim 16a — https://sunnah.com/muslim:16a | Full displayed Arabic matn and translation checked; Ramadan fasting is listed before Hajj, with a narrator's clarification about that order. In-book locator: Book 1, Hadith 19. | Collate against selected printed Muslim edition and numbering; record translator. |
+
+**Editorial decisions:** The chapter notes the list-order variation between Bukhari 8 and Muslim 16a without treating it as a different set of pillars. Five pillars are foundational, not an exhaustive list of all Islamic obligations and ethical duties. Zakat, fasting concessions and Hajj ability are not adjudicated for individual cases in this introduction. All Urdu renderings are editorial explanations, not verbatim quotes from a named Urdu translation.
+
 ## Translation and reference policy
 
 - Qur'anic Arabic must be checked against the approved Mushaf; the exact selected edition must be recorded.
