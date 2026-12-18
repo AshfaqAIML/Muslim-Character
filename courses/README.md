@@ -57,12 +57,12 @@ These are age-specific books mapped to parent courses; they are not extra perman
 |---|---|---|---|
 | YE-01 | My First Journey to Knowing Allah | Year One · Term One | 12/12 chapter drafts; review pending |
 | YE-03 | My Beloved Prophet Muhammad ﷺ | Year One · Term Three | 12/12 chapter drafts and answer keys; PAUSED with handover saved |
-| YE-04 | Discovering Islam: My First Islamic Beliefs | Year One · Term Four | 2/12 chapters and separate answer keys drafted; active production |
-| YE-02, YE-05–08 | Other Young Explorers titles | As listed in pathway plan | Planned / no workspace in this snapshot |
+| YE-04 | Discovering Islam: My First Islamic Beliefs | Year One · Term Four | 12/12 first-draft chapters, answer keys and original SVGs; review pending |
+| YE-05 | The Good Muslim: Manners and Beautiful Character | Year One · Term Four | 1/12 first-draft chapters, answer keys and one original SVG; active production |\n| YE-02, YE-06–08 | Other Young Explorers titles | As listed in pathway plan | Planned / no workspace in this snapshot |
 
 ## Current production
 
-[Open the live course status dashboard](../progress-status/09-progress-tracking/course-status.md) for the chapter-by-chapter inventory of YE-01, A02, YE-03 and YE-04, including separate answer-key links and the remaining review gates.
+[Open the live course status dashboard](../progress-status/09-progress-tracking/course-status.md) for the chapter-by-chapter inventory of YE-01, A02, YE-03, YE-04 and YE-05, including separate answer-key links and the remaining review gates.
 
 ## Content-status definitions
 
@@ -83,4 +83,4 @@ A course can have all chapter drafts and still be incomplete as a textbook. Scho
 4. Use the separate answer key after completing a chapter's exercises.
 5. Check the live dashboard and course-specific completion status before describing a course as complete.
 
-**Current content-production workstream:** YE-04 — *Discovering Islam: My First Islamic Beliefs*. Chapters 1–2 and their separate answer keys are drafted. Continue with Chapter 3, then update the chapter index, completion record and live dashboard. YE-03 is paused with a saved handover.
+**Current content-production workstream:** YE-05 — *The Good Muslim: Manners and Beautiful Character*. Chapter 1, its separate teacher answer key and original SVG are committed; continue with Chapter 2. YE-04 has all 12 first-draft chapters, keys and visuals; its next stage is source collation and editorial/scholarly review. YE-03 remains paused with its handover saved.
