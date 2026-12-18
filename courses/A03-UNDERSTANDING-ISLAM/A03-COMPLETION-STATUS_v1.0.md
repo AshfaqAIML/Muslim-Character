@@ -7,7 +7,7 @@
 **Target age:** 11–19 years  
 **Prerequisites:** A01 and A02, or equivalent knowledge  
 **Updated:** 18 December 2026  
-**Overall status:** IN PROGRESS — COURSE WORKSPACE AND CHAPTERS 1–6 FIRST DRAFT CREATED
+**Overall status:** IN PROGRESS — COURSE WORKSPACE AND CHAPTERS 1–7 FIRST DRAFT CREATED
 
 ## Deliverable status
 
@@ -35,11 +35,14 @@
 | Chapter 6 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-06-SHARIAH-DIVINE-GUIDANCE.md |
 | Chapter 6 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md |
 | Chapter 6 original visual | CREATED — ORIGINAL SVG | assets/A03-CH06-SHARIAH-GUIDANCE.svg |
+| Chapter 7 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-07-FIQH-UNDERSTANDING-ISLAMIC-RULINGS.md |
+| Chapter 7 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md |
+| Chapter 7 original visual | CREATED — ORIGINAL SVG | assets/A03-CH07-FIQH-UNDERSTANDING-RULINGS.svg |
 | Visual asset register | CREATED | assets/README.md |
-| Chapters 7–12 | PLANNED | See chapter index and book specification |
-| Separate answer keys 7–12 | PLANNED | One teacher-facing key per chapter |
-| Further original visuals | PLANNED | Chapters 1–6 visuals created; add where visuals improve comprehension |
-| Chapter-level source register | IN PROGRESS | Chapters 1–6 online locators recorded in scope/source plan |
+| Chapters 8–12 | PLANNED | See chapter index and book specification |
+| Separate answer keys 8–12 | PLANNED | One teacher-facing key per chapter |
+| Further original visuals | PLANNED | Chapters 1–7 visuals created; add where visuals improve comprehension |
+| Chapter-level source register | IN PROGRESS | Chapters 1–7 online locators recorded in scope/source plan |
 | Printed-source selection and collation | NOT STARTED | Exact Mushaf, Kanz-ul-Iman, Hadith and classical editions must be selected |
 | Qualified scholarly review | NOT STARTED | Requires named qualified reviewers and recorded decisions |
 | Urdu copy-edit and age-level review | NOT STARTED | Required for all chapters |
@@ -48,11 +51,11 @@
 
 ## Content count
 
-**6 / 12** chapter manuscripts drafted; **6 / 12** separate answer keys present; **6** original non-depictive SVG visuals created. Six chapters remain planned.
+**7 / 12** chapter manuscripts drafted; **7 / 12** separate answer keys present; **7** original non-depictive SVG visuals created. Five chapters remain planned.
 
 ## Next production sequence
 
-1. Draft Chapter 7 — فقہ: اسلامی احکام کو سمجھنا اور ان کا اطلاق — with a complete Urdu lesson, separate answer key and original visual where helpful.
+1. Draft Chapter 8 — اہلِ سنت مسلمان فقہی مذاہب کی پیروی کیوں کرتے ہیں؟ — with a complete Urdu lesson, separate answer key and original visual where helpful.
 2. Continue the approved twelve-chapter sequence; add chapter-end references to every manuscript.
 3. Complete claim-level online locator checks, then compare every quotation against selected printed editions.
 4. Obtain qualified Sunni/Hanafi scholarly review, Urdu proofreading, age-level and educational review.
