@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">سورۃ الاخلاص کے چار بنیادی مضامین</title>
+  <desc id="desc">چار غیر تصویری تعلیمی حصے: الاحد، الصمد، اولاد و والدین کی نفی، اور ہر ہمسر و مماثل کی نفی۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f3e9"/><stop offset="1" stop-color="#e8efec"/></linearGradient>
+    <style>
+      .h{font-family:serif;font-size:44px;font-weight:700;fill:#173d36}
+      .sub{font-family:serif;font-size:23px;fill:#576862}
+      .ttl{font-family:serif;font-size:32px;font-weight:700;fill:#173d36}
+      .body{font-family:serif;font-size:23px;fill:#293c37}
+      .ref{font-family:serif;font-size:21px;font-weight:700;fill:#fff}
+      .foot{font-family:serif;font-size:20px;fill:#5c6a65}
+    </style>
+  </defs>
+  <rect width="1400" height="900" rx="34" fill="url(#bg)"/>
+  <text x="700" y="82" class="h" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">سورۃ الاخلاص — توحید کے چار بنیادی مضامین</text>
+  <text x="700" y="125" class="sub" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">اثباتِ کمال سے نفیِ مماثلت تک</text>
+  <g>
+    <rect x="75" y="190" width="590" height="245" rx="28" fill="#fff" stroke="#94b6a7" stroke-width="3"/>
+    <rect x="75" y="190" width="590" height="62" rx="24" fill="#496f60"/>
+    <text x="370" y="232" class="ref" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">آیت 112:1</text>
+    <text x="370" y="307" class="ttl" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">الاحد — اللہ تعالیٰ یکتا ہے</text>
+    <text x="370" y="355" class="body" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ذات و صفات میں بے شریک اور بے مثل</text>
+    <text x="370" y="395" class="body" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">توحید کا مثبت اعلان</text>
+  </g>
+  <g>
+    <rect x="735" y="190" width="590" height="245" rx="28" fill="#fff" stroke="#bca477" stroke-width="3"/>
+    <rect x="735" y="190" width="590" height="62" rx="24" fill="#927346"/>
+    <text x="1030" y="232" class="ref" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">آیت 112:2</text>
+    <text x="1030" y="307" class="ttl" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">الصمد — کامل بے نیازی</text>
+    <text x="1030" y="355" class="body" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">مخلوق اپنی حاجات میں اسی کی محتاج</text>
+    <text x="1030" y="395" class="body" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">وہ خود کسی کا محتاج نہیں</text>
+  </g>
+  <g>
+    <rect x="75" y="480" width="590" height="245" rx="28" fill="#fff" stroke="#9db5c7" stroke-width="3"/>
+    <rect x="75" y="480" width="590" height="62" rx="24" fill="#51758e"/>
+    <text x="370" y="522" class="ref" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">آیت 112:3</text>
+    <text x="370" y="597" class="ttl" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نہ اولاد، نہ والدین</text>
+    <text x="370" y="645" class="body" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">پیدائش، نسل اور محتاجی کے تصورات کی نفی</text>
+    <text x="370" y="685" class="body" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">خالق مخلوق جیسا نہیں</text>
+  </g>
+  <g>
+    <rect x="735" y="480" width="590" height="245" rx="28" fill="#fff" stroke="#c49b9b" stroke-width="3"/>
+    <rect x="735" y="480" width="590" height="62" rx="24" fill="#895c5c"/>
+    <text x="1030" y="522" class="ref" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">آیت 112:4</text>
+    <text x="1030" y="597" class="ttl" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">کوئی ہمسر یا مثل نہیں</text>
+    <text x="1030" y="645" class="body" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">کسی مخلوق کو اس کے برابر نہیں مانا جا سکتا</text>
+    <text x="1030" y="685" class="body" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">تنزیہ اور بے مثالی</text>
+  </g>
+  <rect x="160" y="775" width="1080" height="74" rx="22" fill="#173d36"/>
+  <text x="700" y="822" text-anchor="middle" font-family="serif" font-size="25" fill="#fff" direction="rtl" unicode-bidi="plaintext">مرکزی نتیجہ: اللہ تعالیٰ یکتا، بے نیاز، بے اولاد اور بے مثل ہے</text>
+  <text x="700" y="880" text-anchor="middle" class="foot" direction="rtl" unicode-bidi="plaintext">تعلیمی خاکہ — مکمل قرآنی متن یا ترجمہ نہیں</text>
+</svg>
