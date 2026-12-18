@@ -1143,3 +1143,8 @@ Chapter 09 — *The Pledges of Aqabah and Hijrah* — first Urdu editorial manus
 ### Chapter 13 — The Opening of Makkah
 
 **Status:** First Urdu editorial draft, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals created. Canonical outline topics preserved: treaty breach and march, entry and general amnesty, Ka'bah's cleansing, Bilal's adhan, and lessons of mercy and humility. “Bloodless” is qualified; famous amnesty wording and Bilal's adhan are flagged for isnad/source verification and are not presented as Sahihayn reports without evidence. Printed-source collation and qualified review remain outstanding.
+
+
+### Chapter 14 — The Final Years and Farewell Pilgrimage
+
+**Draft status:** First Urdu editorial draft created on 18 December 2026, with separate teacher answer key, preliminary source register and two non-depictive SVG visuals. Scope preserved from the canonical outline: Tabuk, year of delegations and Farewell Pilgrimage. Sermon material is treated as multiple report strands rather than a single assumed verbatim transcript. Printed-source collation and qualified review remain pending.
