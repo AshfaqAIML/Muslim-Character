@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">اخلاق اور آداب کا تعلق</title>
+  <desc id="desc">اچھے کردار کی صفات روزمرہ کے آداب اور عمل میں ظاہر ہوتی ہیں، جیسے سچائی، نرمی، انصاف، سلام، سننا اور امانت داری۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f4ed}.ink{fill:#26372e;font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic","Arial",sans-serif}
+      .head{font-size:40px;font-weight:700}.sub{font-size:23px}
+      .box1{fill:#e7efe8;stroke:#56725d;stroke-width:3}.box2{fill:#f3ead7;stroke:#a08449;stroke-width:3}
+      .box3{fill:#fff;stroke:#aeb8aa;stroke-width:3}.label{font-size:30px;font-weight:700}.text{font-size:21px}
+      .arrow{stroke:#577360;stroke-width:5;fill:none;stroke-linecap:round}
+    </style>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#577360"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="28"/>
+  <text class="ink head" x="600" y="78" text-anchor="middle" direction="rtl">اخلاق اور آداب کا تعلق</text>
+  <text class="ink sub" x="600" y="123" text-anchor="middle" direction="rtl">اچھا کردار روزمرہ کے اچھے برتاؤ میں ظاہر ہوتا ہے</text>
+
+  <rect class="box1" x="100" y="190" width="1000" height="180" rx="24"/>
+  <text class="ink label" x="600" y="245" text-anchor="middle" direction="rtl">اخلاق — کردار کی صفات</text>
+  <text class="ink text" x="600" y="300" text-anchor="middle" direction="rtl">سچائی · امانت داری · نرمی · رحم · انصاف · صبر · عاجزی</text>
+  <text class="ink text" x="600" y="340" text-anchor="middle" direction="rtl">ہم کس طرح کے انسان بننے کی کوشش کرتے ہیں؟</text>
+
+  <path class="arrow" d="M600 380 V435" marker-end="url(#arr)"/>
+
+  <rect class="box2" x="100" y="455" width="1000" height="180" rx="24"/>
+  <text class="ink label" x="600" y="510" text-anchor="middle" direction="rtl">آداب — روزمرہ کے اچھے طریقے</text>
+  <text class="ink text" x="600" y="565" text-anchor="middle" direction="rtl">سلام کرنا · بات غور سے سننا · اجازت لینا · وعدہ پورا کرنا</text>
+  <text class="ink text" x="600" y="605" text-anchor="middle" direction="rtl">ہم اپنے اچھے کردار کو عمل میں کیسے ظاہر کرتے ہیں؟</text>
+
+  <text class="ink sub" x="600" y="700" text-anchor="middle" direction="rtl">دونوں ایک دوسرے سے جڑے ہیں؛ یہ فرق صرف سمجھنے کی آسانی کے لیے ہے۔</text>
+</svg>
