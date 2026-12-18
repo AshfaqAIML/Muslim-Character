@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="930" viewBox="0 0 1200 930" role="img" aria-labelledby="title desc">
+  <title id="title">اجماع اور قیاس: فقہی استدلال کے دو اہم مباحث</title>
+  <desc id="desc">تعلیمی خاکہ جس میں قرآن و سنت کو بنیادی رہنمائی، اجماع کو اہلِ اجتہاد علماء کے ثابت شدہ اتفاق، اور قیاس کو اصل، حکم، علت اور فرع پر مشتمل اصولی استدلال کے طور پر دکھایا گیا ہے۔</desc>
+  <defs>
+    <linearGradient id="header" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#173b56"/>
+      <stop offset="1" stop-color="#2f6875"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#718996"/>
+    </marker>
+    <style>
+      .rtl{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic","Arial",sans-serif;direction:rtl;unicode-bidi:plaintext}
+      .h{font-size:35px;font-weight:700;fill:#fff}
+      .hs{font-size:19px;fill:#dce9ee}
+      .title{font-size:27px;font-weight:700;fill:#183b56}
+      .body{font-size:19px;fill:#355063}
+      .small{font-size:16px;fill:#536c79}
+      .card{fill:#fff;stroke:#c4d3db;stroke-width:2}
+      .line{stroke:#718996;stroke-width:4;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="930" rx="28" fill="#f3f7f9"/>
+  <rect x="28" y="24" width="1144" height="116" rx="22" fill="url(#header)"/>
+  <text x="600" y="75" text-anchor="middle" class="rtl h">اجماع اور قیاس</text>
+  <text x="600" y="111" text-anchor="middle" class="rtl hs">اصولِ فقہ میں منظم استدلال · دلیل · اتفاق · علت</text>
+
+  <rect x="140" y="164" width="920" height="100" rx="18" fill="#e8f1f6" stroke="#bfd0d8" stroke-width="2"/>
+  <text x="600" y="204" text-anchor="middle" class="rtl title">بنیادی رہنمائی</text>
+  <text x="600" y="240" text-anchor="middle" class="rtl body">قرآنِ کریم  ·  سنتِ رسول ﷺ</text>
+
+  <path d="M600 264 V302" class="line"/>
+  <rect x="105" y="313" width="470" height="150" rx="18" class="card"/>
+  <rect x="625" y="313" width="470" height="150" rx="18" class="card"/>
+  <text x="340" y="354" text-anchor="middle" class="rtl title">اجماع</text>
+  <text x="340" y="395" text-anchor="middle" class="rtl body">اہلِ اجتہاد علماء کا</text>
+  <text x="340" y="430" text-anchor="middle" class="rtl body">شرعی مسئلے پر ثابت شدہ اتفاق</text>
+  <text x="860" y="354" text-anchor="middle" class="rtl title">قیاس</text>
+  <text x="860" y="395" text-anchor="middle" class="rtl body">نئے مسئلے کو اصل سے</text>
+  <text x="860" y="430" text-anchor="middle" class="rtl body">معتبر علت کی بنیاد پر جوڑنا</text>
+
+  <path d="M860 463 V500" class="line"/>
+  <rect x="625" y="510" width="470" height="250" rx="20" fill="#eef3e9" stroke="#c7d5bd" stroke-width="2"/>
+  <text x="860" y="550" text-anchor="middle" class="rtl title">قیاس کے چار اجزاء</text>
+  <rect x="660" y="573" width="180" height="68" rx="12" fill="#fff" stroke="#cad6c0"/>
+  <rect x="880" y="573" width="180" height="68" rx="12" fill="#fff" stroke="#cad6c0"/>
+  <rect x="660" y="660" width="180" height="68" rx="12" fill="#fff" stroke="#cad6c0"/>
+  <rect x="880" y="660" width="180" height="68" rx="12" fill="#fff" stroke="#cad6c0"/>
+  <text x="750" y="616" text-anchor="middle" class="rtl title" style="font-size:23px">اصل</text>
+  <text x="970" y="616" text-anchor="middle" class="rtl title" style="font-size:23px">فرع</text>
+  <text x="750" y="703" text-anchor="middle" class="rtl title" style="font-size:23px">حکمِ اصل</text>
+  <text x="970" y="703" text-anchor="middle" class="rtl title" style="font-size:23px">علت</text>
+
+  <path d="M340 463 V500" class="line"/>
+  <rect x="105" y="510" width="470" height="250" rx="20" fill="#f4f0e8" stroke="#d8cdbb" stroke-width="2"/>
+  <text x="340" y="550" text-anchor="middle" class="rtl title">اجماع کی دو معروف صورتیں</text>
+  <rect x="145" y="578" width="390" height="68" rx="12" fill="#fff" stroke="#d8cdbb"/>
+  <rect x="145" y="664" width="390" height="68" rx="12" fill="#fff" stroke="#d8cdbb"/>
+  <text x="340" y="620" text-anchor="middle" class="rtl body">صریح اجماع — واضح اظہارِ اتفاق</text>
+  <text x="340" y="706" text-anchor="middle" class="rtl body">اجماعِ سکوتی — خاموشی سے متعلق بحث</text>
+
+  <rect x="110" y="790" width="980" height="92" rx="18" fill="#183b56"/>
+  <text x="600" y="830" text-anchor="middle" class="rtl" style="font-size:24px;font-weight:700;fill:#fff">اہم احتیاط</text>
+  <text x="600" y="860" text-anchor="middle" class="rtl" style="font-size:18px;fill:#e0eaf0">اکثریت خود بخود اجماع نہیں؛ قیاس ذاتی اندازہ نہیں اور واضح نص کے خلاف نہیں۔</text>
+  <text x="600" y="911" text-anchor="middle" class="rtl small">یہ تعلیمی خاکہ ہے، مکمل اصولِ فقہ یا کسی مسئلے کے فتویٰ کی نمائندگی نہیں کرتا۔</text>
+</svg>
