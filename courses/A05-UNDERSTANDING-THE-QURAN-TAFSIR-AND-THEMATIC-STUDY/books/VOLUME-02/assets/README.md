@@ -1,6 +1,6 @@
 # A05 Volume II — Visual Asset Register
 
-**Status:** Six original teaching diagrams are registered for Chapters 05–07. Editorial, scholarly and accessibility review remain pending.
+**Status:** Eight original teaching diagrams are registered for Chapters 05–08. Editorial, scholarly and accessibility review remain pending.
 
 | Asset | Chapter | Type | Purpose | Credit / rights |
 |---|---:|---|---|---|
@@ -11,6 +11,9 @@
 
 | [Al-Isra ethical charges](./A05-V02-CH07-AL-ISRA-ETHICAL-CHARGES.svg) | 07 | Original SVG | Organises the moral responsibilities in Qur'an 17:22–39 into ten clearly labelled teaching groups; the grouping is an editorial learning aid, not a canonical numbered list. | Original project-created diagram; no Qur'anic text or external image copied. |
 | [Isra context schematic](./A05-V02-CH07-ISRA-CONTEXT-SCHEMATIC.svg) | 07 | Original SVG | Identifies the two locations named in Qur'an 17:1 and its stated purpose without depicting the Prophet ﷺ, the unseen or an invented geographic route. | Original project-created diagram; conceptual only, not to scale. |
+
+| [Blessings catalogue poster](./A05-V02-CH08-BLESSINGS-CATALOGUE.svg) | 08 | Original SVG | Organises Surah al-Rahman's blessings into revelation / human faculties, cosmic order, earth / food, seas / travel, and guidance / afterlife. | Original project-created diagram; no Qur'anic text or external illustration copied. |
+| [Surah structure diagram](./A05-V02-CH08-SURAH-STRUCTURE.svg) | 08 | Original SVG | Maps the main verse ranges of Surah 55, the recurring refrain and the two pairs of Gardens. | Original project-created diagram; thematic structure map, not a substitute for Tafsir. |
 
 ## Visual policy
 
