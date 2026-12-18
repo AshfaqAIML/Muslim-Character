@@ -44,7 +44,7 @@ By the end of this chapter, learners should be able to:
 
 1. Choosing companions who aid these four
 2. A weekly time audit against the four pillars
-3. Shah Waliullah and Imam Shafi'i's famous appreciation, quoted with attribution care
+3. Scholarly appreciations: Imam al-Shafi'i's transmitted remark with attribution care; Shah Wali Allah's specific attribution remains unquoted until an exact primary source is verified
 
 ## Key Questions
 
