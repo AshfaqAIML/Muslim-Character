@@ -3,7 +3,7 @@
 **Book:** *The Good Muslim: Manners and Beautiful Character*  
 **Urdu working title:** اچھا مسلمان: اخلاق اور بہترین آداب  
 **Pathway:** Young Explorers · Ages 7–10  
-**Status:** 4 / 12 first editorial drafts
+**Status:** 5 / 12 first editorial drafts
 
 | Chapter | Title | Manuscript | Answer key | Status |
 |---:|---|---|---|---|
@@ -11,7 +11,7 @@
 | 02 | رسول اللہ ﷺ کا بہترین کردار | [Chapter 2](./CHAPTER-02-PROPHET-EXCELLENT-CHARACTER.md) | [Answer key](./answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial draft |
 | 03 | سچائی، وعدہ اور امانت | [Chapter 3](./CHAPTER-03-TRUTHFULNESS-PROMISES-TRUST.md) | [Answer key](./answer-keys/CHAPTER-03-ANSWER-KEY.md) | First editorial draft |
 | 04 | والدین، بزرگوں اور گھر والوں کا احترام | [Chapter 4](./CHAPTER-04-RESPECT-PARENTS-ELDERS-FAMILY.md) | [Answer key](./answer-keys/CHAPTER-04-ANSWER-KEY.md) | First editorial draft |
-| 05 | استاد، علم اور اسکول کے آداب | Planned | Planned | Not started |
+| 05 | استاد، علم اور اسکول کے آداب | [Chapter 5](./CHAPTER-05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.md) | [Answer key](./answer-keys/CHAPTER-05-ANSWER-KEY.md) | First editorial draft |
 | 06 | گفتگو، سلام اور زبان کی حفاظت | Planned | Planned | Not started |
 | 07 | دوست، پڑوسی، مہمان اور ملاقات کے آداب | Planned | Planned | Not started |
 | 08 | رحم، مہربانی اور مخلوق کا خیال | Planned | Planned | Not started |
