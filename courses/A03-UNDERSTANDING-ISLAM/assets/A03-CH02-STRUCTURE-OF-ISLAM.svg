@@ -12,7 +12,7 @@
     </linearGradient>
     <style>
       .urdu{font-family:"Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#183b35}
-      .title{font-size:38px;font-weight:700}
+      .title{font-size:38px;font-weight:700;fill:#fff}
       .sub{font-size:20px;fill:#eaf4ef}
       .head{font-size:25px;font-weight:700}
       .body{font-size:20px}
