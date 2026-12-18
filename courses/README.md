@@ -14,7 +14,7 @@ The programme contains five schools and 36 permanent parent courses. The core pl
 |---|---|---:|---|---|
 | A01 | Knowing Allah | 1 | 12/12 YE-01 child-edition chapters drafted; review pending | [YE-01](YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/README.md) |
 | A02 | Foundations of Iman | 1 | 12/12 chapters and answer keys drafted; review pending | [A02](A02-FOUNDATIONS-OF-IMAN/README.md) |
-| A03 | Understanding Islam | 1 | Planned; no manuscript workspace found | Create course workspace after content commissioning |
+| A03 | Understanding Islam | 1 | Chapter 1 Urdu first draft, separate answer key and original SVG committed; 1/12 | [A03](A03-UNDERSTANDING-ISLAM/README.md) |
 | A04 | Qur'anic Sciences | 1 | Planned; no manuscript workspace found | Create course workspace after content commissioning |
 | A05 | Tafsir and Thematic Study | 3 | Planned; no manuscript workspace found | Plan three volumes |
 | A06 | Hadith and Sunnah | 2 | Planned; no manuscript workspace found | Plan two volumes |
@@ -83,4 +83,4 @@ A course can have all chapter drafts and still be incomplete as a textbook. Scho
 4. Use the separate answer key after completing a chapter's exercises.
 5. Check the live dashboard and course-specific completion status before describing a course as complete.
 
-**Current content-production workstream:** YE-05 — *The Good Muslim: Manners and Beautiful Character*. Chapters 1–5, each with a separate teacher answer key and original SVG, are committed; continue with Chapter 6. YE-04 has all 12 first-draft chapters, keys and visuals; its next stage is source collation and editorial/scholarly review. YE-03 remains paused with its handover saved.
+**Current content-production workstream:** A03 — *Understanding Islam: Shariah, Fiqh, Iman and Ihsan*. The A03 workspace is established; Chapter 1, its separate teacher answer key and original SVG are committed; continue with Chapter 2. YE-05 remains at 5/12 first-draft chapters, keys and visuals. YE-04 has all 12 first-draft chapters, keys and visuals; its next stage is source collation and editorial/scholarly review. YE-03 remains paused with its handover saved.
