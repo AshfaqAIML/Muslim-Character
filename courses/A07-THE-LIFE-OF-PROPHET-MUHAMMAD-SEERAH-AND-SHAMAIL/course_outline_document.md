@@ -7,7 +7,7 @@
 **Academic level:** Foundation II–Advanced · **Target age:** 10–25  
 **Prerequisites:** Basic Islamic foundations  
 **Primary language:** Urdu; Arabic for Qur'anic and Hadith texts; English supplementary  
-**Status:** Consolidated planning reference; Chapter 01 first editorial draft created on 18 December 2026 under explicit curriculum-owner instruction. It is not scholar-approved.
+**Status:** Consolidated planning reference; Chapters 01–02 first editorial drafts created on 18 December 2026 under explicit curriculum-owner instructions. Neither is scholar-approved.
 
 > **Authority and status note:** This document consolidates the current course architecture, three volume specifications, sixteen chapter outlines and the project-wide Islamic Source and Scholarly Reference Framework. It is a navigation and commissioning reference, not a new approval of the proposed volume allocation or Parts grouping. Decisions D-03 and D-04 remain pending curriculum-owner approval. Do not treat this Chapter 01 instruction as approval of D-03 or D-04. The remaining chapter commissions should follow the recorded decision gate unless the owner gives further direction.
 
@@ -1096,13 +1096,13 @@ Use the Master Curriculum Catalogue's recommended assessment weightings; do not 
 - Three volume specifications: present.
 - Sixteen chapter outlines: present.
 - Consolidated course outline document: this file.
-- A07 parent-course chapter manuscripts: **1/16 first editorial drafts** (Chapter 01 only).
-- Separate A07 answer keys: **1/16 first drafts** (Chapter 01 only).
-- A07 chapter source registers: **1 initial register** (Chapter 01; printed collation incomplete).
-- A07 chapter visuals: **2 original SVGs** for Chapter 01.
+- A07 parent-course chapter manuscripts: **2/16 first editorial drafts** (Chapters 01–02).
+- Separate A07 answer keys: **2/16 first drafts** (Chapters 01–02).
+- A07 chapter source registers: **2 initial registers** (Chapters 01–02; printed collation incomplete).
+- A07 chapter visuals: **4 original SVGs** (two each for Chapters 01–02).
 - Existing YE-03 child edition: 12/12 first-draft manuscripts and keys; paused with its own handover and review gates; not counted as A07 parent-course drafting.
 
-**Chapter 01 exception and next gate:** the owner explicitly instructed “Start ch 1”; Chapter 01 was therefore drafted with its volume placement kept provisional. This instruction does not approve D-03 (9/5/2 allocation) or D-04 (three-Part grouping), and D-05/CAT-02 remain open. Before commissioning Chapter 02, record the owner decisions or obtain a further explicit instruction. Chapter 01 still requires printed-source collation, qualified scholarly review, educational/safeguarding review and editorial revision.
+**Chapter 01–02 drafting instructions and next gate:** the owner explicitly instructed the drafting of Chapters 01 and 02. Their volume placement remains provisional. These instructions do not approve D-03 (9/5/2 allocation) or D-04 (three-Part grouping), and D-05/CAT-02 remain open. Before commissioning Chapter 03, record the owner decisions or obtain a further explicit instruction. Both chapters require printed-source collation, qualified scholarly review, educational/safeguarding review and editorial revision.
 
 ## Canonical repository references
 
