@@ -11,7 +11,7 @@ This is the A07 course architecture and manuscript workspace. Chapter 01 now has
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
 
-- [Volume I — Before Revelation to Hijrah](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (9 chapter outlines)
+- [Volume I — Before Revelation to Hijrah](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) · [Chapter index and Chapter 01 package](books/VOLUME-01/chapters/README.md) (Chapter 01 first draft; 8 remaining outlines)
 - [Volume II — Madinah, Leadership and the Prophetic Mission](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (5 chapter outlines)
 - [Volume III — Shama'il, Character and Prophetic Guidance](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (2 chapter outlines)
 
