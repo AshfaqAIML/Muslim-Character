@@ -11,7 +11,7 @@
 
 ## موجودہ حیثیت
 
-A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ابواب کے منظور شدہ catalogue sequence کے مطابق ابتدائی تعلیمی ڈھانچا تیار کیا گیا ہے۔ ابواب 1–8 کے اردو اداریاتی مسودے، الگ استاد کی جوابی کلیدیں اور اصل غیر تصویری SVG خاکے شامل ہیں۔
+A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ابواب کے منظور شدہ catalogue sequence کے مطابق ابتدائی تعلیمی ڈھانچا تیار کیا گیا ہے۔ ابواب 1–9 کے اردو اداریاتی مسودے، الگ استاد کی جوابی کلیدیں اور اصل غیر تصویری SVG خاکے شامل ہیں۔
 
 یہ پہلا اداریاتی مسودہ ہے، حتمی نصابی یا علمی منظوری نہیں۔ قرآن و حدیث کے آن لائن مقامات ابتدائی طور پر درج ہیں؛ منتخب مطبوعہ مصادر سے مقابلہ، اہلِ علم کی نظرِ ثانی، اردو تدوین اور تعلیمی جائزہ باقی ہیں۔
 
@@ -62,6 +62,9 @@ A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ا�
 - [Chapter 8 — اہلِ سنت مسلمان فقہی مذاہب کی پیروی کیوں کرتے ہیں؟](./chapters/CHAPTER-08-WHY-SUNNI-MUSLIMS-FOLLOW-MADHHABS.md)
 - [Chapter 8 teacher answer key](./chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
 - [Chapter 8 visual — Four Sunni Madhhabs](./assets/A03-CH08-FOUR-SUNNI-MADHHABS.svg)
+- [Chapter 9 — فقہ حنفی کا تعارف](./chapters/CHAPTER-09-INTRODUCTION-TO-HANAFI-SCHOOL.md)
+- [Chapter 9 teacher answer key](./chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Chapter 9 visual — Hanafi school historical development](./assets/A03-CH09-HANAFI-SCHOOL-HISTORICAL-DEVELOPMENT.svg)
 - [Visual asset register](./assets/README.md)
 
 ## Teaching and age adaptation
@@ -95,7 +98,7 @@ A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ا�
 
 Continue the twelve chapters in the [chapter index](./chapters/README.md) in the same order as the Master Curriculum Catalogue. Each chapter requires a full Urdu manuscript, a separate teacher-facing answer key, chapter-end references and an original non-depictive visual where it improves learning.
 
-**Next chapter:** Chapter 9 — فقہ حنفی کا تعارف۔
+**Next chapter:** Chapter 10 — اجماع، قیاس اور اسلامی فقہی استدلال۔
 
 
 ## Architecture documents (planning)
