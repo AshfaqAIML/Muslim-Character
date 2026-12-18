@@ -291,7 +291,10 @@ PARTS: dict[str, list[tuple[int, str, str, list[int]]]] = {
 # ---------------------------------------------------------------------------
 PATHWAY_EDITIONS: list[tuple[str, str, str, str, str]] = [
     ("YE-02", "The Beautiful Stories of the Prophets", "Young Explorers (7–10)", "Prophetic stories and lessons", "Year One · Term Two"),
-    ("YE-05", "The Good Muslim: Manners and Beautiful Character", "Young Explorers (7–10)", "Akhlaq and Adab", "Year One · Term Four"),
+    # YE-05 is EXCLUDED: the owner opened its manuscript workspace
+    # (courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/)
+    # on 18 December 2026 with a specification and first-draft chapters.
+    # Its edition documents live in that workspace, like YE-01/03/04.
     ("YE-06", "My First Salah and Worship Workbook", "Young Explorers (7–10)", "Prayer and worship", "Year Two · Term One"),
     ("YE-07", "My Family, My Responsibilities", "Young Explorers (7–10)", "Family relationships", "Year Two · Term Two"),
     ("YE-08", "Little Deeds, Big Rewards", "Young Explorers (7–10)", "Good deeds and community responsibility", "Year Two · Term Three"),
@@ -392,9 +395,11 @@ COURSE_DIRS: dict[str, str] = {
 EDITION_LINKS: dict[str, list[tuple[str, str]]] = {
     "A01": [("YE-01", "My First Journey to Knowing Allah (child edition, 12/12 editorial drafts)")],
     "A02": [
-        ("YE-04", "Discovering Islam: My First Islamic Beliefs (child-level pathway edition, 12/12 first drafts)"),
+        ("YE-04", "Discovering Islam: My First Islamic Beliefs (child-level pathway edition, 12/12 first drafts; library editorial draft)"),
     ],
     "A07": [("YE-03", "My Beloved Prophet Muhammad ﷺ (child edition, 12/12 first drafts, paused)")],
+    "B01": [("YE-05", "The Good Muslim: Manners and Beautiful Character (child-level pathway edition, active production — see the workspace)")],
+    "B02": [("YE-05", "The Good Muslim: Manners and Beautiful Character (child-level pathway edition, active production — see the workspace)")],
 }
 
 # Cross-course overlap register (Stage F). Courses, shared topic, difference in

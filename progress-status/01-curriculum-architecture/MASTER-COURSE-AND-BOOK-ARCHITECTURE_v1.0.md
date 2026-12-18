@@ -20,9 +20,9 @@ recorded in the inspection report (decisions D-01…D-06).
 | Schools | 5 |
 | Permanent parent courses | 36 |
 | Chapters in the catalogue's course outlines | 505 |
-| Chapter blueprints (outlines) created | 493 + A02's 12 reconciled manuscript chapters |
+| Chapter blueprints (outlines) created | 481 + A02's 12 reconciled manuscript chapters |
 | Planned core volumes (per-course table; total disputed CAT-01) | 57 per-course sum · 50 stated in catalogue |
-| Pathway editions (59 listed; 3 with manuscripts, 56 specs created) | 59 |
+| Pathway editions (59 listed; 4 with workspaces, 55 planned-edition specs created) | 59 |
 | Supplementary resources (Part XI) | 15 |
 
 ### School A — Foundations of Islam and Muslim Identity
@@ -31,7 +31,7 @@ recorded in the inspection report (decisions D-01…D-06).
 |---|---|---:|---:|---|---|---|---|
 | A01 | Knowing Allah: The Creator, His Greatness and Our Purpose | 1 | 10 | 10 outline files | None — planned · YE-01 child edition 12/12 drafts | [courses/A01-KNOWING-ALLAH](../../courses/A01-KNOWING-ALLAH/COURSE-ARCHITECTURE_v1.0.md) | [Vol I](../../courses/A01-KNOWING-ALLAH/books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
 | A02 | The Foundations of Iman: What Muslims Believe | 1 | 12 | — (manuscript chapters exist; see workspace) | 12/12 first drafts (workspace exists) | [courses/A02-FOUNDATIONS-OF-IMAN](../../courses/A02-FOUNDATIONS-OF-IMAN/COURSE-ARCHITECTURE_v1.0.md) (reconciliation) | [Vol I](../../courses/A02-FOUNDATIONS-OF-IMAN/books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
-| A03 | Understanding Islam: Shariah, Fiqh, Iman and Ihsan | 1 | 12 | 12 outline files | None — planned | [courses/A03-UNDERSTANDING-ISLAM](../../courses/A03-UNDERSTANDING-ISLAM/COURSE-ARCHITECTURE_v1.0.md) | [Vol I](../../courses/A03-UNDERSTANDING-ISLAM/books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
+| A03 | Understanding Islam: Shariah, Fiqh, Iman and Ihsan | 1 | 12 | — (manuscript chapters exist; see workspace) | 3/12 first drafts (workspace exists) | [courses/A03-UNDERSTANDING-ISLAM](../../courses/A03-UNDERSTANDING-ISLAM/COURSE-ARCHITECTURE_v1.0.md) (reconciliation) | [Vol I](../../courses/A03-UNDERSTANDING-ISLAM/books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
 | A04 | The Qur'an: Revelation, Recitation and Sciences | 1 | 13 | 13 outline files | None — planned | [courses/A04-THE-QURAN-REVELATION-RECITATION-AND-SCIENCES](../../courses/A04-THE-QURAN-REVELATION-RECITATION-AND-SCIENCES/COURSE-ARCHITECTURE_v1.0.md) | [Vol I](../../courses/A04-THE-QURAN-REVELATION-RECITATION-AND-SCIENCES/books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
 | A05 | Understanding the Qur'an: Tafsir and Thematic Study | 3 | 13 | 13 outline files | None — planned | [courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/COURSE-ARCHITECTURE_v1.0.md) | [Vol I](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md), [Vol II](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md), [Vol III](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
 | A06 | Understanding Hadith and the Sunnah | 2 | 14 | 14 outline files | None — planned | [courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/COURSE-ARCHITECTURE_v1.0.md) | [Vol I](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md), [Vol II](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
@@ -90,6 +90,7 @@ Planned-edition specifications (honest "no manuscript yet" documents):
 - **YE-01 — My First Journey to Knowing Allah** (A01 child edition) — 12/12 editorial drafts; workspace `courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/`
 - **YE-03 — My Beloved Prophet Muhammad ﷺ** (A07 child edition) — 12/12 first drafts, paused; workspace `courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/`
 - **YE-04 — Discovering Islam: My First Islamic Beliefs** (A02 child-level pathway edition) — 12/12 first drafts; workspace `courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/`
+- **YE-05 — The Good Muslim: Manners and Beautiful Character** (B01/B02 child-level pathway edition) — active production workspace `courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/` (its own specification and completion records live there)
 
 ## Cross-Course Topic-Overlap Register
 

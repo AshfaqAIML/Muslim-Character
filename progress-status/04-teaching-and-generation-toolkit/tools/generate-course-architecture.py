@@ -594,9 +594,13 @@ def render_master_index() -> str:
         dirn = arch.COURSE_DIRS[cid]
         n_ch = len(c["chapters"])
         total_chapters += n_ch
-        if cid == "A02":
-            manuscript = "12/12 first drafts (workspace exists)"
-            outlines = "— (manuscript chapters exist; see workspace)"
+        if cid in ("A02", "A03"):
+            if cid == "A02":
+                manuscript = "12/12 first drafts (workspace exists)"
+                outlines = "— (manuscript chapters exist; see workspace)"
+            else:
+                manuscript = "3/12 first drafts (workspace exists)"
+                outlines = "— (manuscript chapters exist; see workspace)"
             arch_doc = f"[courses/{dirn}](../../courses/{dirn}/COURSE-ARCHITECTURE_v1.0.md) (reconciliation)"
         else:
             manuscript = "None — planned"
@@ -648,7 +652,7 @@ recorded in the inspection report (decisions D-01…D-06).
 | Chapters in the catalogue's course outlines | {total_chapters} |
 | Chapter blueprints (outlines) created | {total_outlines} + A02's 12 reconciled manuscript chapters |
 | Planned core volumes (per-course table; total disputed CAT-01) | 57 per-course sum · 50 stated in catalogue |
-| Pathway editions (59 listed; 3 with manuscripts, 56 specs created) | 59 |
+| Pathway editions (59 listed; 4 with workspaces, 55 planned-edition specs created) | 59 |
 | Supplementary resources (Part XI) | 15 |
 
 {chr(10).join(school_sections)}
@@ -661,6 +665,7 @@ Planned-edition specifications (honest "no manuscript yet" documents):
 - **YE-01 — My First Journey to Knowing Allah** (A01 child edition) — 12/12 editorial drafts; workspace `courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/`
 - **YE-03 — My Beloved Prophet Muhammad ﷺ** (A07 child edition) — 12/12 first drafts, paused; workspace `courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/`
 - **YE-04 — Discovering Islam: My First Islamic Beliefs** (A02 child-level pathway edition) — 12/12 first drafts; workspace `courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/`
+- **YE-05 — The Good Muslim: Manners and Beautiful Character** (B01/B02 child-level pathway edition) — active production workspace `courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/` (its own specification and completion records live there)
 
 ## Cross-Course Topic-Overlap Register
 
@@ -700,6 +705,8 @@ def render_tracker() -> str:
         vols = arch.VOLUMES.get(cid) or [("I", "", [])]
         if cid == "A02":
             rows.append(f"| {cid} | ✅ (reconciliation) | ✅ (existing) | ✅ (existing manuscripts) | — | 12/12 first drafts | OPEN | OPEN | OPEN | OPEN |")
+        elif cid == "A03":
+            rows.append(f"| {cid} | ✅ (reconciliation) | ✅ (generated + owner workspace) | ✅ (generated; chapters 1–3 have manuscripts) | — | 3/12 first drafts | OPEN | OPEN | OPEN | OPEN |")
         else:
             rows.append(f"| {cid} | ✅ | ✅ ({len(vols)}) | ✅ ({len(c['chapters'])}) | — | None | OPEN | OPEN | OPEN | OPEN |")
     pe = "\n".join(
@@ -746,11 +753,15 @@ See the master index's decisions list (D-01…D-06).
 def main() -> None:
     created = 0
     # Course workspaces (35 planned courses; A02 handled separately)
+    # A02 reconciles against its existing manuscript; A03's workspace was
+    # opened by the owner on 18 December 2026 (chapters 1-3 drafted) and is
+    # owner-managed — the generator must not overwrite its README.
+    MANUSCRIPT_COURSES = {"A02", "A03"}
     for c in CATALOGUE:
         cid = c["id"]
         dirn = arch.COURSE_DIRS[cid]
         base = REPO / "courses" / dirn
-        if cid != "A02":
+        if cid not in MANUSCRIPT_COURSES:
             (base / "README.md").parent.mkdir(parents=True, exist_ok=True)
             (base / "README.md").write_text(render_course_readme(cid), encoding="utf-8")
             created += 1

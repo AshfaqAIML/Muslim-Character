@@ -1,28 +1,17 @@
-# YE-05 Edition Specification — v1.0
+# YE-05 Edition Specification — workspace reference
 
-**Status: Planned — no manuscript and no chapter outline exists.**
+**Status: manuscript workspace exists (active production).**
 
-## Edition Identity
+Unlike the planned-edition specifications in this directory, YE-05 has an owner-managed
+manuscript workspace:
 
-- **Edition ID:** YE-05
-- **Proposed textbook:** The Good Muslim: Manners and Beautiful Character
-- **Pathway:** Young Explorers (7–10)
-- **Placement:** Year One · Term Four
-- **Source parent course(s):** Akhlaq and Adab
+- **Workspace:** `courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/`
+- **Edition:** The Good Muslim: Manners and Beautiful Character — Young Explorers (7–10), Year One, Term Four
+- **Source parent courses (crosswalk):** B01 — Akhlaq and B02 — Adab (child-level pathway edition)
 
-## What Exists
-
-Only this catalogue entry. The age-based pathways document supplies the title, focus and
-placement above. **No specification, manuscript, chapter list or answer key exists yet.**
-The library carries this title as a placeholder with no readable chapters.
-
-## Commissioning Requirements
-
-1. A qualified specification defining audience, outcomes and scope, derived from the
-   parent course's architecture (Akhlaq and Adab).
-2. An original chapter outline appropriate to the pathway age band — pathway editions are
-   new books, not shortened adult manuscripts (pathway editorial rule).
-3. The full publication gates of the Books & Manuscript Catalogue §8.
-
-This specification deliberately claims nothing further. When a real specification is
-commissioned, this file must be replaced by the manuscript workspace's documents.
+Its specification, chapter index, completion status, scope/source plan and the drafted
+chapters with answer keys and SVG visuals live in that workspace. This file exists so the
+pathway-editions directory does not carry a false "no manuscript exists" claim; the
+workspace is the source of truth for this edition. Reader integration has not been
+performed yet; when the twelve-chapter set or an agreed subset is ready, it follows the
+YE-01/YE-03/YE-04 sync pattern.

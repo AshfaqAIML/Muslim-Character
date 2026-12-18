@@ -1,89 +1,56 @@
-# A03 Course Architecture — v1.0
+# A03 Course Architecture — v1.0 (reconciliation)
 
-**Status: planning architecture.** This document organises the A03 course for manuscript
-commissioning. It creates no content, changes no permanent ID, and implies no scholarly
-approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+**Status: manuscript workspace exists.** A03's workspace was opened on 18 December 2026 and holds three drafted chapter manuscripts (of the planned twelve) with separate answer keys, original SVG visuals, a chapter index, a scope/source plan and completion records — plus the planning documents below. This architecture document reconciles that workspace with the Master Curriculum Catalogue instead of duplicating it.
 
 ## Course Identity
 
 - **Permanent course ID:** A03
 - **Official course title:** Understanding Islam: Shariah, Fiqh, Iman and Ihsan
 - **School:** School A — Foundations of Islam and Muslim Identity
-- **Planned core textbook:** *Living Islam: The Foundations, Structure and Practice of the Muslim Faith* (1 planned volume)
-- **Academic level:** Foundation II–Intermediate
-- **Target age:** 11–19
-- **Prerequisites:** A01 and A02, or equivalent knowledge
+- **Core textbook:** *Living Islam: The Foundations, Structure and Practice of the Muslim Faith* — single planned volume
+- **Academic level:** Foundation II–Intermediate · **Target age:** 11–19 · **Prerequisites:** A01 and A02, or equivalent knowledge
 - **Primary discipline:** Islamic studies and introductory Fiqh
-- **Course status:** Planned — no manuscript
 
-## Course Description
+## Existing Manuscript Workspace
 
-Explains the comprehensive structure of Islam, including Islam, Iman, Ihsan, worship, Shariah, Fiqh, Madhhabs and the relationship between religious beliefs and everyday practice.
+- Chapters 1–3 of 12: first Urdu editorial drafts with separate answer keys and original non-depictive SVG visuals
+- Chapter index, scope and source plan, completion status records (see the workspace README)
+- Honest status: **first drafts; printed-source collation, qualified scholarly review, copy-edit and publication approval remain pending** (central pending-work tracker)
 
-## Educational Objectives
+## Reconciliation With the Catalogue
 
-Explain the major dimensions of religion; establish the distinction between Shariah and Fiqh; introduce jurisprudential methodology; explain the institutional basis of following a recognised Madhhab.
+The Master Curriculum Catalogue's twelve-chapter list for A03 maps one-to-one onto the workspace's chapter sequence. Chapters 1–3 are drafted; chapters 4–12 remain planned and follow the chapter outlines in `books/VOLUME-01/chapter-outlines/`. No chapter is added, removed or retitled by this architecture.
 
-## Learning Outcomes
+## Proposed Table of Contents
 
-Explain Islam, Iman and Ihsan; identify the five pillars; distinguish Shariah from Fiqh; recognise the difference between an established teaching and a jurisprudential disagreement.
+| # | Chapter (catalogue title) | Status |
+|---:|---|---|
+| 1 | What Does It Mean to Be a Muslim? | First editorial draft |
+| 2 | The Meaning of Islam. | First editorial draft |
+| 3 | The Meaning of Iman. | First editorial draft |
+| 4 | The Meaning of Ihsan. | Planned — outline only |
+| 5 | The Five Pillars of Islam. | Planned — outline only |
+| 6 | Shariah: Divine Guidance for Human Life. | Planned — outline only |
+| 7 | Fiqh: Understanding and Applying Islamic Law. | Planned — outline only |
+| 8 | Why Do Sunni Muslims Follow Madhhabs? | Planned — outline only |
+| 9 | Introduction to the Hanafi School. | Planned — outline only |
+| 10 | Ijma, Qiyas and Islamic Legal Reasoning. | Planned — outline only |
+| 11 | Worship, Ethics and Social Responsibility. | Planned — outline only |
+| 12 | Living Islam as a Complete Way of Life. | Planned — outline only |
 
-## Course Structure — Parts and Units
+## Pathway Editions
 
-| Part | Title | Purpose | Chapters |
-|---|---|---|---|
-| 1 | The Three Dimensions of Religion | Introduce Islam, Iman and Ihsan as one complete way of life. | 1–5 |
-| 2 | Shariah and Fiqh | Explain divine guidance, human understanding and the madhhab system. | 6–10 |
-| 3 | Living the Religion | Show how worship, ethics and social responsibility unite in daily Muslim life. | 11–12 |
-
-The parts grouping is a **new editorial proposal** (decision D-04 in the inspection report) awaiting curriculum-owner approval.
-
-## Volume Architecture
-
-| # | Volume | Theme | Chapters | Course chapters | Specification |
-|---|---|---|---|---|---|
-| 1 | I | Complete single-volume core textbook | 12 | chapters 1–12 | [Specification](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
-
-Volume themes are quoted from the Books & Manuscript Catalogue §2; the chapter-to-volume
-allocation is a new editorial proposal (decision D-03).
-
-## Source and Reference Requirements
-
-- **Qur'anic anchors:** 2:177; 2:208; 3:19; 5:3; 16:90; 49:13; 98:5.
-- **Hadith source areas:** Sahih Muslim, Kitab al-Iman and Hadith of Jibril; Sahih al-Bukhari, Kitab al-Iman and Kitab al-Ilm; Al-Muwatta, sections on worship and conduct.
-- **Relevant scholars:** Imam Abu Hanifa, Abu Yusuf, Muhammad al-Shaybani, Imam al-Shafi'i, Imam Malik, Imam Ahmad, Shah Waliullah Dehlawi, Imam al-Nawawi.
-- **Supplementary reading:** *Al-Muwatta*, *Al-Risala* by Imam al-Shafi'i for comparative legal methodology, *Al-Insaf fi Bayan Sabab al-Ikhtilaf* by Shah Waliullah, and introductory Hanafi jurisprudence.
-
-These are course-level anchors. Every chapter must register its own verified sources
-(Prompt 2 framework) before review. **No religious quotation may be invented, and no
-weak or fabricated narration may be used.**
-
-## Assessment Design
-
-- **Practical assignments:** Create a diagram connecting Islam, Iman and Ihsan., Classify examples of beliefs, acts of worship and ethical obligations., Research the historical development of the four Sunni Madhhabs., Write an explanation of why scholarly disagreement is not necessarily a rejection of Islam..
-- **Final assessment:** Written examination, Islamic terminology assessment and a research presentation on the Hanafi school.
-- **Recommended weightings:** per the Master Curriculum Catalogue Part XII.
-
-## Pathway Editions Mapped to This Course
-
-- **AF-01** — Reconnecting With Allah and Islamic Foundations (Adult and Family Education (25+))
-
-Existing manuscript editions:
-
-None documented.
+None mapped to A03 in the pathways document.
 
 ## Cross-Course Relationships
 
 | This course | Other course | Shared topic | Difference in purpose | Recommended treatment |
 |---|---|---|---|---|
-| A03 | A08 | Five pillars and worship | A03 explains the conceptual map of Islam; A08 teaches Hanafi legal practice | A03 keeps the overview chapter; A08 owns all rulings; A03 links forward to A08 |
-| A03 | B04 | Worship and its meaning | A03 maps the dimensions of religion; B04 deepens khushu' and devotion | B04 owns the spiritual interior of worship; A03 summarises with cross-reference |
+| A03 | A01 | Tawheed and belief | A01 develops love and knowledge of Allah; A03 maps the whole religion | A01 owns the devotional treatment; A03 summarises with cross-reference |
+| A03 | A02 | Islam/Iman/Ihsan | A02 deepens the articles of Iman; A03 maps the whole religion | A03 summarises the articles and links forward to A02 |
+| A03 | A08 | Five pillars and worship | A03 explains the conceptual map of Islam; A08 teaches Hanafi legal practice | A03 keeps the overview chapter; A08 owns all rulings |
+| A03 | B04 | Worship and its meaning | A03 maps the dimensions of religion; B04 deepens khushu' and devotion | B04 owns the spiritual interior of worship |
 
-Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md](../../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md)
+## Review Requirements
 
-## Review Requirements Before Any Manuscript
-
-Educational, editorial and safeguarding review required; specialist scholarly review recommended for the subject matter.
-
-Publication gates: Books & Manuscript Catalogue §8 (nine gates). A coding agent may
-never declare religious content approved.
+Introductory Fiqh and Madhhab content — Hanafi specialist scholarly review is required before publication. The existing review gates in the central pending-work tracker remain authoritative.

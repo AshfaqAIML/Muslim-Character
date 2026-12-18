@@ -72,7 +72,7 @@ weak or fabricated narration may be used.**
 
 Existing manuscript editions:
 
-None documented.
+- **YE-05** — The Good Muslim: Manners and Beautiful Character (child-level pathway edition, active production — see the workspace) (see the pathway catalogue; the edition's own specification lives in its manuscript workspace or the pathway-editions directory).
 
 ## Cross-Course Relationships
 

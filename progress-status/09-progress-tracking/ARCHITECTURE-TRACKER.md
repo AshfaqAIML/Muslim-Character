@@ -12,7 +12,7 @@ Legend: ✅ complete · 🔶 partial · — not applicable
 |---|---|---|---|---|---|---|---|---|
 | A01 | ✅ | ✅ (1) | ✅ (10) | — | None | OPEN | OPEN | OPEN | OPEN |
 | A02 | ✅ (reconciliation) | ✅ (existing) | ✅ (existing manuscripts) | — | 12/12 first drafts | OPEN | OPEN | OPEN | OPEN |
-| A03 | ✅ | ✅ (1) | ✅ (12) | — | None | OPEN | OPEN | OPEN | OPEN |
+| A03 | ✅ (reconciliation) | ✅ (generated + owner workspace) | ✅ (generated; chapters 1–3 have manuscripts) | — | 3/12 first drafts | OPEN | OPEN | OPEN | OPEN |
 | A04 | ✅ | ✅ (1) | ✅ (13) | — | None | OPEN | OPEN | OPEN | OPEN |
 | A05 | ✅ | ✅ (3) | ✅ (13) | — | None | OPEN | OPEN | OPEN | OPEN |
 | A06 | ✅ | ✅ (2) | ✅ (14) | — | None | OPEN | OPEN | OPEN | OPEN |
@@ -57,7 +57,6 @@ content.
 | Edition | Specification | Chapter outline | Manuscript | Publication |
 |---|---|---|---|---|
 | YE-02 | ✅ (honest placeholder spec) | — | None | — | OPEN |
-| YE-05 | ✅ (honest placeholder spec) | — | None | — | OPEN |
 | YE-06 | ✅ (honest placeholder spec) | — | None | — | OPEN |
 | YE-07 | ✅ (honest placeholder spec) | — | None | — | OPEN |
 | YE-08 | ✅ (honest placeholder spec) | — | None | — | OPEN |
