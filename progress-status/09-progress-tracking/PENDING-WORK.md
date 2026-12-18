@@ -12,7 +12,7 @@ This document records work that remains open. A task is not complete merely beca
 - Link each task to its detailed course record where one exists.
 - Update the status and evidence before marking a task complete.
 - Do not describe an editorial draft as a final textbook, or as religiously verified or scholar-approved, without documented qualified review.
-- Current content-production focus: **A05 — Understanding the Qur'an: Tafsir and Thematic Study (School A; Intermediate–Advanced; ages 14–25)**. Volume I Chapters 01–03 have first Urdu editorial drafts, separate answer keys and chapter-specific source registers committed; six original diagrams are registered and the course stands at 3/13 draft chapters. A03 is paused at 10/12 by owner direction; resume from Chapter 11. YE-05 remains at 5/12 first-draft chapters, answer keys and visuals; YE-04 has all twelve first-draft chapters, answer keys and visuals and is at review gates. YE-03 remains paused with its handover saved.
+- Current content-production focus: **A05 — Understanding the Qur'an: Tafsir and Thematic Study (School A; Intermediate–Advanced; ages 14–25)**. Volume I Chapters 01–04 have first Urdu editorial drafts, separate answer keys and chapter-specific source registers committed; eight original diagrams are registered and the course stands at 4/13 draft chapters. A03 is paused at 10/12 by owner direction; resume from Chapter 11. YE-05 remains at 5/12 first-draft chapters, answer keys and visuals; YE-04 has all twelve first-draft chapters, answer keys and visuals and is at review gates. YE-03 remains paused with its handover saved.
 
 ### Status key
 
@@ -237,7 +237,7 @@ This document records work that remains open. A task is not complete merely beca
 
 ## Current execution focus
 
-**A05 — Understanding the Qur'an: Tafsir and Thematic Study** is now the active School A parent-course content workstream (Intermediate–Advanced · Ages 14–25). Its three-volume, thirteen-chapter architecture is preserved. Volume I Chapters 01–03 have Urdu first editorial drafts, separate teacher answer keys, chapter-specific source registers and six original SVG visuals committed. Next: Volume I Chapter 04 — Surah al-Asr: Time, Faith and Human Success. A03 is paused at 10/12 by owner direction; resume from Chapter 11. YE-05 remains at 5/12 first drafts; YE-04 has completed its twelve first-draft chapters, answer keys and visuals and is at review gates; YE-03 remains paused with its handover saved.
+**A05 — Understanding the Qur'an: Tafsir and Thematic Study** is now the active School A parent-course content workstream (Intermediate–Advanced · Ages 14–25). Its three-volume, thirteen-chapter architecture is preserved. Volume I Chapters 01–04 have Urdu first editorial drafts, separate teacher answer keys, chapter-specific source registers and eight original SVG visuals committed. Next: Volume II Chapter 05 — Surah al-Hujurat: Society, Manners and Brotherhood. A03 is paused at 10/12 by owner direction; resume from Chapter 11. YE-05 remains at 5/12 first drafts; YE-04 has completed its twelve first-draft chapters, answer keys and visuals and is at review gates; YE-03 remains paused with its handover saved.
 
 
 ## Update log
