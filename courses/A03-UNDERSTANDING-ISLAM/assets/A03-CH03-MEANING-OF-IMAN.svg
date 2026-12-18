@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">ایمان کے بنیادی مضامین اور اس کے عملی اثرات</title>
+  <desc id="desc">مرکز میں ایمان کا بنیادی تصور، اس کے گرد حدیثِ جبریل میں بیان کردہ چھ مضامین، اور نیچے عبادت، اخلاق، حقوق اور ذمہ داریوں پر ایمان کے عملی اثرات دکھائے گئے ہیں۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5f7f4"/>
+      <stop offset="1" stop-color="#e9eef3"/>
+    </linearGradient>
+    <linearGradient id="main" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#243f62"/>
+      <stop offset="1" stop-color="#39648a"/>
+    </linearGradient>
+    <style>
+      .urdu{font-family:"Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#24374d}
+      .title{font-size:38px;font-weight:700;fill:#fff}
+      .subtitle{font-size:20px;fill:#edf4fa}
+      .head{font-size:26px;font-weight:700}
+      .body{font-size:20px}
+      .small{font-size:17px;fill:#54677b}
+      .num{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#fff}
+      .card{fill:#fff;stroke:#b9c9d7;stroke-width:2}
+      .line{stroke:#7891a7;stroke-width:3;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect width="1200" height="780" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="118" rx="28" fill="url(#main)"/>
+  <text x="600" y="58" text-anchor="middle" class="urdu title">ایمان: یقین اور تصدیق</text>
+  <text x="600" y="91" text-anchor="middle" class="urdu subtitle">حدیثِ جبریل میں بیان کردہ چھ بنیادی مضامین</text>
+
+  <rect x="430" y="150" width="340" height="104" rx="22" fill="#fff" stroke="#7891a7" stroke-width="3"/>
+  <text x="600" y="194" text-anchor="middle" class="urdu head">ایمان</text>
+  <text x="600" y="228" text-anchor="middle" class="urdu body">دل کا یقین اور تصدیق</text>
+
+  <g class="line" fill="none">
+    <path d="M600 254 L600 292"/>
+    <path d="M600 292 L210 340"/>
+    <path d="M600 292 L405 340"/>
+    <path d="M600 292 L795 340"/>
+    <path d="M600 292 L990 340"/>
+    <path d="M600 292 L305 495"/>
+    <path d="M600 292 L895 495"/>
+  </g>
+
+  <g>
+    <rect x="88" y="340" width="244" height="106" rx="17" class="card"/>
+    <circle cx="116" cy="368" r="17" fill="#39648a"/><text x="116" y="374" text-anchor="middle" class="num">1</text>
+    <text x="210" y="390" text-anchor="middle" class="urdu head">اللہ تعالیٰ</text>
+    <text x="210" y="420" text-anchor="middle" class="urdu small">توحید و بندگی</text>
+
+    <rect x="360" y="340" width="244" height="106" rx="17" class="card"/>
+    <circle cx="388" cy="368" r="17" fill="#39648a"/><text x="388" y="374" text-anchor="middle" class="num">2</text>
+    <text x="482" y="390" text-anchor="middle" class="urdu head">فرشتے</text>
+    <text x="482" y="420" text-anchor="middle" class="urdu small">اللہ کی مخلوق</text>
+
+    <rect x="632" y="340" width="244" height="106" rx="17" class="card"/>
+    <circle cx="660" cy="368" r="17" fill="#39648a"/><text x="660" y="374" text-anchor="middle" class="num">3</text>
+    <text x="754" y="390" text-anchor="middle" class="urdu head">آسمانی کتابیں</text>
+    <text x="754" y="420" text-anchor="middle" class="urdu small">الٰہی ہدایت</text>
+
+    <rect x="904" y="340" width="208" height="106" rx="17" class="card"/>
+    <circle cx="932" cy="368" r="17" fill="#39648a"/><text x="932" y="374" text-anchor="middle" class="num">4</text>
+    <text x="1010" y="390" text-anchor="middle" class="urdu head">رسول</text>
+    <text x="1010" y="420" text-anchor="middle" class="urdu small">پیغامِ الٰہی</text>
+
+    <rect x="188" y="495" width="244" height="100" rx="17" class="card"/>
+    <circle cx="216" cy="523" r="17" fill="#39648a"/><text x="216" y="529" text-anchor="middle" class="num">5</text>
+    <text x="310" y="548" text-anchor="middle" class="urdu head">آخرت</text>
+    <text x="310" y="575" text-anchor="middle" class="urdu small">جواب دہی</text>
+
+    <rect x="768" y="495" width="244" height="100" rx="17" class="card"/>
+    <circle cx="796" cy="523" r="17" fill="#39648a"/><text x="796" y="529" text-anchor="middle" class="num">6</text>
+    <text x="890" y="548" text-anchor="middle" class="urdu head">تقدیر</text>
+    <text x="890" y="575" text-anchor="middle" class="urdu small">علم و مشیتِ الٰہی</text>
+  </g>
+
+  <path d="M600 604 V635" class="line" fill="none"/>
+  <rect x="70" y="640" width="1060" height="100" rx="20" fill="#dfe9f0" stroke="#a9bfce" stroke-width="2"/>
+  <text x="600" y="675" text-anchor="middle" class="urdu head">ایمان کے عملی اثرات</text>
+  <g class="urdu body" text-anchor="middle">
+    <text x="220" y="714">عبادت و اطاعت</text>
+    <text x="470" y="714">اخلاق و امانت</text>
+    <text x="720" y="714">حقوق و انصاف</text>
+    <text x="970" y="714">صبر و ذمہ داری</text>
+  </g>
+  <text x="600" y="767" text-anchor="middle" class="urdu small">یہ تعلیمی خلاصہ ہے؛ چھ مضامین کی تفصیل A02 میں پڑھیں۔ کسی کے باطن کا فیصلہ نہ کریں۔</text>
+</svg>
