@@ -20,14 +20,14 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 9 | A03, A05, A06, A07, YE-01, A02, YE-03, YE-04 and YE-05; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 93 | 10 A03 + 13 A05 + 14 A06 + 3 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
-| Separate chapter answer keys | 93 | Matching the 93 current chapter manuscripts |
-| Chapters not yet drafted in these nine workspaces | 6 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 9 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
+| Chapter manuscripts across these workspaces | 105 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
+| Separate chapter answer keys | 105 | Matching the 93 current chapter manuscripts |
+| Chapters not yet drafted in these nine workspaces | 10 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
 | Books ready for publication | 0 | All eight manuscript workspaces have open quality or publication gates |
 
 <text> </text>
 
-**Important:** The 90 drafted manuscripts represent first-draft work across eight course/edition workspaces.
+**Important:** The 105 drafted manuscripts represent first-draft work across nine course/edition workspaces.
 
 ---
 
@@ -45,7 +45,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | A04 — Qur'anic Sciences | 1 | No manuscript workspace found | 0 / planned | Planned |
 | [A05 — Tafsir and Thematic Study](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/README.md) | 3 | Volume I Chapters 01–04, Volume II Chapters 05–08 and Volume III Chapters 09–13 drafts, separate answer keys, source registers and twenty-six original SVGs | 13 / 13 | First-draft set complete; source and specialist review required |
 | [A06 — Hadith and Sunnah](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/README.md) | 2 | Volume I Chapters 01–06 and Volume II Chapters 07–14 manuscripts, separate keys, source registers and twenty-eight original SVGs | 14 / 14 | First-draft set complete; print collation and specialist review pending |
-| [A07 — The Life of Prophet Muhammad ﷺ: Seerah and Shama'il](../../courses/A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/README.md) | 3 | Parent course: 16 outlines; Chapters 01–14 manuscripts, separate keys, initial source registers and twenty-eight SVG visuals. YE-03 remains a separate child edition (12/12 first drafts, paused). | 14 / 16 parent-course chapters | Chapters 01–14 first editorial drafts; D-03/D-04 remain open; printed-source and specialist review required |
+| [A07 — The Life of Prophet Muhammad ﷺ: Seerah and Shama'il](../../courses/A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/README.md) | 3 | Parent course: 16 outlines; Chapters 01–15 manuscripts, separate keys, initial source registers and thirty SVG visuals. YE-03 remains a separate child edition (12/12 first drafts, paused). | 15 / 16 parent-course chapters | Chapters 01–15 first editorial drafts; D-03/D-04 remain open; printed-source and specialist review required |
 | A08 — Hanafi Fiqh | 3 | No manuscript workspace found | 0 / planned | Planned |
 
 ### School B — Character, Spirituality and Personal Development
