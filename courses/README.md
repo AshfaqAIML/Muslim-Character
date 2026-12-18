@@ -60,7 +60,7 @@ These are age-specific books mapped to parent courses; they are not extra perman
 | YE-01 | My First Journey to Knowing Allah | Year One · Term One | 12/12 chapter drafts; review pending |
 | YE-03 | My Beloved Prophet Muhammad ﷺ | Year One · Term Three | 12/12 chapter drafts and answer keys; PAUSED with handover saved |
 | YE-04 | Discovering Islam: My First Islamic Beliefs | Year One · Term Four | 12/12 first-draft chapters, answer keys and original SVGs; review pending |
-| YE-05 | The Good Muslim: Manners and Beautiful Character | Year One · Term Four | 2/12 first-draft chapters, answer keys and two original SVGs; active production |\n| YE-02, YE-06–08 | Other Young Explorers titles | As listed in pathway plan | Planned / no workspace in this snapshot |
+| YE-05 | The Good Muslim: Manners and Beautiful Character | Year One · Term Four | 5/12 first-draft chapters, 5/12 answer keys and five original SVGs; active production |\n| YE-02, YE-06–08 | Other Young Explorers titles | As listed in pathway plan | Planned / no workspace in this snapshot |
 
 ## Current production
 
