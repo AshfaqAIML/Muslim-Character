@@ -20,14 +20,14 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 6 | A03, YE-01, A02, YE-03, YE-04 and YE-05; YE-03 is paused |
-| Chapter manuscripts across these editions | 56 | 3 A03 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
-| Separate chapter answer keys | 56 | Matching the 56 current chapter manuscripts |
-| Chapters not yet drafted in these six editions | 16 | A03 has 3 / 12; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
+| Chapter manuscripts across these editions | 57 | 4 A03 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
+| Separate chapter answer keys | 57 | Matching the 57 current chapter manuscripts |
+| Chapters not yet drafted in these six editions | 15 | A03 has 4 / 12; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
 | Books ready for publication | 0 | All five workstreams have open quality or publication gates |
 
 <text> </text>
 
-**Important:** The 56 drafted manuscripts represent first-draft work across six different editions. They do not mean the chapters have passed scholarly review or that any book is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
+**Important:** The 57 drafted manuscripts represent first-draft work across six different editions. They do not mean the chapters have passed scholarly review or that any book is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
 
 ---
 
@@ -41,7 +41,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 |---|---:|---|---:|---|
 | [A01 — Knowing Allah](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/README.md) | 1 | YE-01 child edition | 12 / 12 | First drafts; review required |
 | [A02 — Foundations of Iman](../../courses/A02-FOUNDATIONS-OF-IMAN/README.md) | 1 | Dedicated A02 workspace | 12 / 12 | First drafts; review required |
-| [A03 — Understanding Islam](../../courses/A03-UNDERSTANDING-ISLAM/README.md) | 1 | Dedicated A03 workspace; Chapters 1–3 manuscripts, separate keys and original SVGs | 3 / 12 | First drafts; review required |
+| [A03 — Understanding Islam](../../courses/A03-UNDERSTANDING-ISLAM/README.md) | 1 | Dedicated A03 workspace; Chapters 1–4 manuscripts, separate keys and original SVGs | 4 / 12 | First drafts; review required |
 | A04 — Qur'anic Sciences | 1 | No manuscript workspace found | 0 / planned | Planned |
 | A05 — Tafsir and Thematic Study | 3 | No manuscript workspace found | 0 / planned | Planned |
 | A06 — Hadith and Sunnah | 2 | No manuscript workspace found | 0 / planned | Planned |
@@ -341,4 +341,4 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 ## Latest update — 18 December 2026
 
-A03 Chapter 3 — ایمان: عقیدہ اور باطنی یقین — Urdu first draft, separate teacher answer key, original SVG and chapter-level Qur'an/Hadith locator checks committed. A03 is now 3/12 manuscripts and keys, with 3 original visuals; next is Chapter 4 — احسان: عبادت، اخلاص اور اللہ کی نگرانی کا شعور. Overall six-edition totals are 56 manuscripts, 56 answer keys and 16 undrafted chapters. Printed-source collation, scholarly review and editorial/age-level review remain open.
+A03 Chapter 4 — احسان: عبادت، اخلاص اور اللہ کی نگرانی کا شعور — Urdu first draft, separate teacher answer key, original SVG and chapter-level Qur'an/Hadith locator checks committed. A03 is now 4/12 manuscripts and keys, with 4 original visuals; next is Chapter 5 — اسلام کے پانچ ارکان. Overall six-edition totals are 57 manuscripts, 57 answer keys and 15 undrafted chapters. Printed-source collation, scholarly review and editorial/age-level review remain open.
