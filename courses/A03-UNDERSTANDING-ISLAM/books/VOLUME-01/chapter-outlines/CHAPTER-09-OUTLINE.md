@@ -9,7 +9,7 @@
 - **Volume:** I
 - **Chapter Number:** 9
 - **Target Learner:** 11–19
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** First editorial draft — manuscript, answer key and visual committed
 
 **Status: First editorial draft created.** The Urdu manuscript, separate teacher answer key and original SVG visual are committed. The source plan records preliminary online checks only. Nothing has been approved by qualified scholars; printed-source collation, Urdu proofreading, educational review and scholarly approval remain pending.
 
