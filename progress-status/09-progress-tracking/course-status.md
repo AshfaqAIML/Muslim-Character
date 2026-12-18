@@ -27,7 +27,7 @@
 
 <text> </text>
 
-**Important:** The 50 drafted manuscripts represent first-draft work across five different editions. They do not mean the chapters have passed scholarly review or that any book is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
+**Important:** The 51 drafted manuscripts represent first-draft work across five different editions. They do not mean the chapters have passed scholarly review or that any book is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
 
 ---
 
