@@ -237,7 +237,7 @@ This document records work that remains open. A task is not complete merely beca
 
 ## Current execution focus
 
-**A05 — Understanding the Qur'an: Tafsir and Thematic Study** is now the active School A parent-course content workstream (Intermediate–Advanced · Ages 14–25). Its three-volume, thirteen-chapter architecture is preserved. Volume I Chapters 01–04, Volume II Chapters 05–08 and Volume III Chapters 09–12 have Urdu first editorial drafts, separate teacher answer keys, chapter-specific source registers and twenty-four original SVG visuals committed. Next: Volume III Chapter 13 — Building a Qur'an-Centred Life. A03 is paused at 10/12 by owner direction; resume from Chapter 11. YE-05 remains at 5/12 first drafts; YE-04 has completed its twelve first-draft chapters, answer keys and visuals and is at review gates; YE-03 remains paused with its handover saved.
+**A05 — Understanding the Qur'an: Tafsir and Thematic Study** remains the active School A parent-course workstream (Intermediate–Advanced · Ages 14–25). Its thirteen-chapter first-draft pass is now complete: Volume I Chapters 01–04, Volume II Chapters 05–08 and Volume III Chapters 09–13 have Urdu first editorial drafts, separate teacher answer keys, chapter-specific source registers and twenty-six original SVG visuals committed. Next: exact printed-source selection and collation, specialist review, Urdu proofreading and educational review. A03 is paused at 10/12 by owner direction; resume from Chapter 11. YE-05 remains at 5/12 first drafts; YE-04 has completed its twelve first-draft chapters, answer keys and visuals and is at review gates; YE-03 remains paused with its handover saved.
 
 
 ## Update log
@@ -300,4 +300,4 @@ Chapter 6 — شریعت: انسانی زندگی کے لیے الٰہی رہن�
 
 ## Latest A05 update — 18 December 2026
 
-Volume III, Chapter 12 — Accountability, Hope and the Hereafter — manuscript, separate teacher answer key, chapter-specific Qur'an and Tafsir source register, and two original SVG visuals committed and embedded. A05 now stands at 12/13 manuscripts and 12/13 separate answer keys, with 24 original SVGs across Chapters 01–12. The next chapter is Volume III, Chapter 13 — Building a Qur'an-Centred Life. Printed-source collation, qualified Tafsir / Aqidah / fiqh review, Urdu proofreading, educational review and publication gates remain open.
+Volume III, Chapter 13 — Building a Qur'an-Centred Life — manuscript, separate teacher answer key, chapter-specific Qur'an / Tafsir / Hadith source register, and two original SVG visuals committed and embedded in the manuscript. A05 now stands at 13/13 manuscripts and 13/13 separate answer keys, with 26 original SVGs across Chapters 01–13. The first-draft pass is complete; the next phase is printed-source collation, qualified Tafsir / Aqidah / Hadith / fiqh review, Urdu proofreading, educational review and publication gates.
