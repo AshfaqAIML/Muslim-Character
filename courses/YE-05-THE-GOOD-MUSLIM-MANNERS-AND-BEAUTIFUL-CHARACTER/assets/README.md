@@ -1,0 +1,21 @@
+# YE-05 — Visual Assets and Credits
+
+**Book:** *The Good Muslim: Manners and Beautiful Character*  
+**Age range:** 7–10  
+**Policy:** Use original, child-safe and non-depictive teaching visuals. Do not depict Prophets or unseen beings.
+
+## Original SVG visuals
+
+| Asset | Chapter | Learning purpose | Credit |
+|---|---:|---|---|
+| [YE05-CH01-AKHLAQ-AND-ADAB.svg](./YE05-CH01-AKHLAQ-AND-ADAB.svg) | 1 | Shows how good character qualities are expressed through everyday manners and actions. | Original project-created SVG. |
+
+## Visual quality notes
+
+- Use simple text, shapes, everyday objects and neutral symbols.
+- Do not depict the Prophet ﷺ, any other Prophet, angels or sacred unseen beings.
+- Avoid stereotypes, shaming imagery or images that label children as good or bad.
+- Add alt text and a short caption to every visual.
+- Record attribution and licence details for any future external image.
+- Arabic text and all source-linked visual claims require comparison against selected printed sources before final publication.
+- SVGs are teaching aids, not substitutes for source texts or published translations.
