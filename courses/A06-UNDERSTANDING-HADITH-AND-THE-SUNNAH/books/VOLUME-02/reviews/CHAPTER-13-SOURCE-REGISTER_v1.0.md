@@ -81,7 +81,7 @@ These locators are platform references, not universal print volume/page citation
 ### S8 — Ṣaḥīḥ Muslim 1907a, Sunnah.com
 
 - **URL:** https://sunnah.com/muslim:1907a
-- **Locator:** Kitāb al-Imārah, Bāb Qawlihi ﷺ “Innamā al-aʿmālu bi-l-niyyah”; current digital number 1907a, Book 33, Hadith 45.
+- **Locator:** Kitāb al-Imārah, Bāb Qawlihi ﷺ “Innamā al-aʿmālu bi-l-niyyah”; current digital number 1907a, within Book 33, Chapter 45. The chapter number is not a Hadith number; print/legacy numbering must be collated against the selected edition.
 - **Narrator:** ʿUmar ibn al-Khaṭṭāb رضي الله عنه.
 - **Arabic opening:** “Innamā al-aʿmālu bi-l-niyyah.”
 - **Used for:** Showing the related intention report in another canonical collection, with a distinct chain, wording and chapter placement.
