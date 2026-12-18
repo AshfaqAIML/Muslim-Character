@@ -1,0 +1,35 @@
+# A03 — Chapter Index
+
+**Course:** A03 — Understanding Islam: Shariah, Fiqh, Iman and Ihsan  
+**Book:** *Living Islam: The Foundations, Structure and Practice of the Muslim Faith*  
+**Urdu working title:** اسلام کی سمجھ: شریعت، فقہ، ایمان اور احسان  
+**Academic level:** Foundation II–Intermediate · Ages 11–19  
+**Status:** 1 / 12 first editorial drafts
+
+| Chapter | Urdu title | Manuscript | Separate answer key | Status |
+|---:|---|---|---|---|
+| 01 | مسلمان ہونے کا مطلب کیا ہے؟ | [Chapter 1](./CHAPTER-01-WHAT-DOES-IT-MEAN-TO-BE-A-MUSLIM.md) | [Key](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial draft |
+| 02 | اسلام کا مفہوم اور بنیادی ڈھانچہ | Planned | Planned | Not started |
+| 03 | ایمان: عقیدہ اور باطنی یقین | Planned | Planned | Not started |
+| 04 | احسان: عبادت، اخلاص اور اللہ کی نگرانی کا شعور | Planned | Planned | Not started |
+| 05 | اسلام کے پانچ ارکان | Planned | Planned | Not started |
+| 06 | شریعت: انسانی زندگی کے لیے الٰہی رہنمائی | Planned | Planned | Not started |
+| 07 | فقہ: اسلامی احکام کو سمجھنا اور ان کا اطلاق | Planned | Planned | Not started |
+| 08 | اہلِ سنت مسلمان فقہی مذاہب کی پیروی کیوں کرتے ہیں؟ | Planned | Planned | Not started |
+| 09 | فقہ حنفی کا تعارف | Planned | Planned | Not started |
+| 10 | اجماع، قیاس اور اسلامی فقہی استدلال | Planned | Planned | Not started |
+| 11 | عبادت، اخلاق اور معاشرتی ذمہ داری | Planned | Planned | Not started |
+| 12 | اسلام کو ایک مکمل طرزِ زندگی کے طور پر اپنانا | Planned | Planned | Not started |
+
+## Chapter production requirements
+
+Each chapter must contain:
+
+- Full Urdu teaching text appropriate to the Foundation II–Intermediate level.
+- Clear separation between Qur'anic Arabic, Hadith wording, published translation and editorial explanation.
+- Chapter learning outcomes, explanations, examples, key terms, exercises and age-adjusted tasks.
+- A separate teacher-facing answer key.
+- **حوالہ جات اور مزید مطالعہ — References and Further Reading** at the end of the chapter.
+- An original non-depictive visual when it materially improves understanding.
+
+A chapter remains a first draft until its sources, language, educational suitability and religious explanations have been reviewed.
