@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820">
+<rect width="1200" height="820" fill="#f7f3e9"/>
+<text x="600" y="58" text-anchor="middle" font-family="Noto Sans,Arial,sans-serif" font-size="30" font-weight="700" fill="#243447">Arabian Peninsula — Regional Orientation (Schematic)</text>
+<text x="600" y="92" text-anchor="middle" font-family="Noto Sans,Arial,sans-serif" font-size="16" fill="#52616b">Educational locator map only; not a survey map or a reconstruction of exact ancient routes</text>
+<path d="M360 165 L520 135 L690 165 L810 235 L870 350 L830 480 L720 610 L565 670 L430 590 L350 465 L300 320 Z" fill="#e8d7b5" stroke="#8b7653" stroke-width="4"/>
+<path d="M300 320 L180 320 L180 600 L350 600" fill="none" stroke="#4d93b4" stroke-width="18" opacity=".55"/>
+<path d="M810 235 L1010 260 L1060 480 L830 480" fill="none" stroke="#4d93b4" stroke-width="18" opacity=".55"/>
+<text x="155" y="285" font-family="Arial" font-size="22" fill="#28617a">Red Sea</text>
+<text x="970" y="225" font-family="Arial" font-size="22" fill="#28617a">Persian Gulf</text>
+<text x="620" y="740" text-anchor="middle" font-family="Arial" font-size="22" fill="#28617a">Arabian Sea</text>
+<text x="590" y="245" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#6c5638">Northern Arabia</text>
+<text x="595" y="420" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#6c5638">Najd</text>
+<text x="455" y="480" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#6c5638">Hijaz</text>
+<text x="540" y="590" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#6c5638">Yemen</text>
+<text x="770" y="530" text-anchor="middle" font-family="Arial" font-size="20" fill="#6c5638">Oman</text>
+<circle cx="465" cy="410" r="10" fill="#9c3d32"/><text x="485" y="405" font-family="Arial" font-size="20" font-weight="700" fill="#243447">Makkah</text>
+<circle cx="435" cy="330" r="9" fill="#9c3d32"/><text x="455" y="325" font-family="Arial" font-size="19" fill="#243447">Yathrib / Madinah</text>
+<circle cx="400" cy="375" r="8" fill="#9c3d32"/><text x="330" y="365" font-family="Arial" font-size="19" fill="#243447">Ta'if</text>
+<text x="610" y="165" font-family="Arial" font-size="18" fill="#52616b">Towards Syria</text>
+<text x="810" y="325" font-family="Arial" font-size="18" fill="#52616b">Towards Iraq</text>
+<path d="M455 390 Q520 280 630 185" stroke="#b06b2c" stroke-width="4" stroke-dasharray="12 10" fill="none"/>
+<path d="M470 420 Q510 520 560 590" stroke="#b06b2c" stroke-width="4" stroke-dasharray="12 10" fill="none"/>
+<text x="830" y="650" font-family="Arial" font-size="17" fill="#6c5638">Dashed lines: broad illustrative directions only</text>
+<text x="830" y="678" font-family="Arial" font-size="17" fill="#6c5638">Exact routes and stops varied and require source study.</text>
+<text x="600" y="790" text-anchor="middle" font-family="Arial" font-size="16" fill="#52616b">A07 · Volume I · Chapter 01 | Original schematic visual</text>
+</svg>
