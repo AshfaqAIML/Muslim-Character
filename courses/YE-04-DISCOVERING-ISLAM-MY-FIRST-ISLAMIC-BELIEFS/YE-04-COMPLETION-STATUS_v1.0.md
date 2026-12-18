@@ -5,8 +5,8 @@
 **Pathway:** Young Explorers · Ages 7–10  
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** A02 — The Foundations of Iman  
-**Last updated:** 17 December 2026  
-**Overall status:** IN PROGRESS — 11/12 CHAPTER DRAFTS AND SEPARATE ANSWER KEYS CREATED
+**Last updated:** 18 December 2026  
+**Overall status:** IN PROGRESS — ALL 12 CHAPTER FIRST DRAFTS, ANSWER KEYS AND VISUALS CREATED
 
 ## Deliverable status
 
@@ -49,9 +49,12 @@
 | Chapter 11 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-11-FIVE-PILLARS-OF-ISLAM.md |
 | Chapter 11 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md |
 | Chapter 11 visual | CREATED — ORIGINAL SVG | assets/YE04-CH11-FIVE-PILLARS-OF-ISLAM.svg |
+| Chapter 12 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-12-IMAN-REVISION-LEARNING-PLAN.md |
+| Chapter 12 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md |
+| Chapter 12 visual | CREATED — ORIGINAL SVG | assets/YE04-CH12-IMAN-REVISION-AND-FIVE-PILLARS.svg |
 | Visual asset register | CREATED | assets/README.md (original SVG visual credits and non-depictive policy) |
-| Chapter 12 | PLANNED | See proposed TOC |
-| Separate answer key 12 | PLANNED | One teacher-facing key per chapter |
+| Full 12-chapter first-draft set | COMPLETE | All manuscripts, answer keys and original SVGs created; editorial review pending |
+
 | Printed-source selection | NOT STARTED | Exact Mushaf, Kanz-ul-Iman and Hadith editions not selected |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
 | Urdu line-edit and child-suitability review | NOT STARTED | Required after manuscript drafts |
@@ -60,11 +63,12 @@
 
 ## Content count
 
-**11 / 12** chapter manuscripts drafted; **11 / 12** separate answer keys present; **1** chapter remains planned. Eleven original non-depictive SVG visuals are present.
+**12 / 12** chapter manuscripts drafted; **12 / 12** separate answer keys present; **12** original non-depictive SVG visuals are present. Initial chapter drafting is complete; review and publication gates remain open.
 
 ## Next production sequence
 
-1. Draft Chapter 12 — ایمان کے چھ بنیادی عقائد — دہرائی اور میرا تعلیمی منصوبہ — with its separate answer key and a concluding learning plan.
-2. After the chapter drafts are complete, perform a child-level Urdu consistency pass and build a claim-level source register.
-3. Review the five-pillars and six-articles material together to check that the two lists remain distinct and consistent.
-4. Do not mark the book publication-ready until printed-source collation and qualified review are complete.
+1. Perform a complete cross-chapter Urdu consistency, age-suitability and terminology review.
+2. Build and verify a claim-to-source register for all twelve chapters; collate every Qur'anic and Hadith quotation against selected printed editions.
+3. Obtain qualified scholarly review of the full course, including Aqeedah wording, Fiqh boundaries, references and teacher answer keys.
+4. Pilot the revision assessment and learning plan with suitable learners and teachers; revise based on recorded feedback.
+5. Complete proofreading, safeguarding and reader-integration checks. Do not mark the book publication-ready until all review gates are documented as complete.
