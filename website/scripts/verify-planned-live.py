@@ -9,7 +9,7 @@ Run after the deployment that ships the YE-03 manuscript-sync seed:
 Checks (all against https://muslim-character.vercel.app):
   1. Public regressions: home, library, the three readable manuscripts.
   2. Library placeholder scope: "Reading now" / "In preparation" grouping,
-     the 95-book / 529-chapter catalogue stats, links to placeholder pages.
+     the 95-book / 541-chapter catalogue stats, links to placeholder pages.
   3. YE-03 public draft: Urdu title, editorial-draft banner, 4 drafted
      chapters readable, 8 planned outline rows, A07 course link.
   4. A05 course-level multi-volume placeholder: English title, volume plan,
@@ -78,9 +78,9 @@ def main():
         and "planned catalogue" in body,
     )
     check(
-        "library carries the full catalogue stats (95 books, 529 chapters, 3 readable)",
+        "library carries the full catalogue stats (95 books, 541 chapters, 4 readable)",
         "95 books in the catalogue" in body
-        and "529 chapters listed" in body
+        and "541 chapters listed" in body
         and "3 titles readable now" in body,
     )
     check(

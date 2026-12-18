@@ -36,8 +36,8 @@ Code conventions (documented in progress-status/02-books-and-learning-content/bo
     commissioned.
   - Pathway editions:            <PATHWAY-ID> (e.g. YE-02), matching the
     existing YE-01 book.
-  - A02, YE-01 and YE-03 are SKIPPED: their real manuscripts already
-    exist in the library as A02-01, YE-01 and YE-03 (see SKIP_CODES).
+  - A02, YE-01, YE-03 and YE-04 are SKIPPED: their real manuscripts
+    already exist in the library as A02-01, YE-01, YE-03 and YE-04 (see SKIP_CODES).
 
 Chapter slugs are provisional English kebab-case derived mechanically from
 the catalogue titles. When a real manuscript arrives, the seed's
@@ -57,8 +57,8 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent.parent
-CATALOGUE = REPO / "curriculum" / "catalogue" / "MASTER_CURRICULUM_CATALOGUE_v1.0.md"
-BOOKS_INDEX = REPO / "books" / "README.md"
+CATALOGUE = REPO / "progress-status" / "01-curriculum-architecture" / "catalogue" / "MASTER_CURRICULUM_CATALOGUE_v1.0.md"
+BOOKS_INDEX = REPO / "progress-status" / "02-books-and-learning-content" / "books" / "README.md"
 OUT_FILE = REPO / "website" / "prisma" / "seed-data" / "planned-books.ts"
 
 COURSE_HEADING_RE = re.compile(r"^## \*\*([A-E]\d{2}) — (.+?)\*\*$")
@@ -103,7 +103,7 @@ PATHWAY_META = {
 # 2026 (CAT-03 manuscript sync): its drafted chapters and planned outline
 # rows are seeded from prisma/seed-data/ye03-book.ts (see
 # scripts/extract-ye03-book-seed.py), so the placeholder retires here.
-SKIP_CODES = {"A02-01", "YE-01", "YE-03"}
+SKIP_CODES = {"A02-01", "YE-01", "YE-03", "YE-04"}
 
 
 def slugify(text: str) -> str:

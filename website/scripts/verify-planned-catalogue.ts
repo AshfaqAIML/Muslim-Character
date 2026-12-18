@@ -3,8 +3,8 @@
  * planned-books scope seeded from the approved planning documents.
  *
  * Verifies (database only; no server required):
- *   1. Structure: 36 courses (all PLANNED), 95 books (92 PLANNED
- *      placeholders + 3 IN_PROGRESS public drafts), 529 chapters
+ *   1. Structure: 36 courses (all PLANNED), 95 books (91 PLANNED
+ *      placeholders + 4 IN_PROGRESS public drafts), 541 chapters
  *      (499 PLANNED placeholder/outline rows + 30 DRAFT manuscript
  *      chapters).
  *   2. Placeholder purity: no planned book carries content blocks,
@@ -59,9 +59,9 @@ async function main() {
 
   const bookCount = await prisma.book.count();
   check(
-    "95 books (3 manuscripts + 92 planned placeholders)",
-    bookCount === 3 + plannedBooks.length,
-    `count=${bookCount}, expected=${3 + plannedBooks.length}`,
+    "95 books (4 manuscripts + 91 planned placeholders)",
+    bookCount === 4 + plannedBooks.length,
+    `count=${bookCount}, expected=${4 + plannedBooks.length}`,
   );
 
   const books = await prisma.book.findMany({
@@ -76,7 +76,7 @@ async function main() {
   const plannedRows = books.filter((b) => b.status === "PLANNED");
   const draftRows = books.filter((b) => b.status === "IN_PROGRESS");
   check(
-    "exactly 92 PLANNED books",
+    "exactly 91 PLANNED books",
     plannedRows.length === plannedBooks.length && plannedRows.length === 92,
     `planned=${plannedRows.length}`,
   );

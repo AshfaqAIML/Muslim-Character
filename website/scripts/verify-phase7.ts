@@ -24,6 +24,7 @@ import { PrismaClient } from "@prisma/client";
 import { a02Book } from "../prisma/seed-data/a02-book";
 import { ye01Book } from "../prisma/seed-data/ye01-book";
 import { ye03Book } from "../prisma/seed-data/ye03-book";
+import { ye04Book } from "../prisma/seed-data/ye04-book";
 import { chapterView, listBooks } from "../src/lib/library";
 
 const prisma = new PrismaClient();
@@ -70,16 +71,17 @@ async function main() {
   // 1. Data
   // ------------------------------------------------------------------
   const books = await listBooks();
-  // The planned-catalogue task and the YE-03 manuscript sync (CAT-03)
-  // extended the library: 3 readable manuscripts (A02-01, YE-01, YE-03)
-  // + 92 PLANNED placeholders from the approved planning documents
-  // (scripts/verify-planned-catalogue.ts covers those in depth).
+  // The planned-catalogue task and the YE-03/YE-04 manuscript syncs
+  // (CAT-03, CAT-04) extended the library: 4 readable manuscripts
+  // (A02-01, YE-01, YE-03, YE-04) + 91 PLANNED placeholders from the
+  // approved planning documents (scripts/verify-planned-catalogue.ts
+  // covers those in depth).
   const readable = books.filter(
     (b) => b.status === "PUBLISHED" || b.status === "IN_PROGRESS",
   );
   check(
-    "library lists the three manuscripts plus the planned catalogue",
-    readable.length === 3 && books.length === 95,
+    "library lists the four manuscripts plus the planned catalogue",
+    readable.length === 4 && books.length === 95,
     `readable=${readable.length}, total=${books.length}`,
   );
 
@@ -92,6 +94,13 @@ async function main() {
     "YE-03 carries all 12 chapters as DRAFT",
     ye03?.chapters.length === 12 && ye03.chapters.every((c) => c.status === "DRAFT"),
     `${ye03?.chapters.filter((c) => c.status === "DRAFT").length ?? 0} drafted chapters`,
+  );
+  const ye04 = books.find((b) => b.code === "YE-04");
+  check("YE-04 exists as an IN_PROGRESS public draft", ye04?.status === "IN_PROGRESS", `status ${ye04?.status}`);
+  check(
+    "YE-04 carries all 12 chapters as DRAFT",
+    ye04?.chapters.length === 12 && ye04.chapters.every((c) => c.status === "DRAFT"),
+    `${ye04?.chapters.filter((c) => c.status === "DRAFT").length ?? 0} drafted chapters`,
   );
   check(
     "YE-01 exists (in-progress public draft)",
@@ -118,6 +127,7 @@ async function main() {
     { code: "A02-01", seed: a02Book },
     { code: "YE-01", seed: ye01Book },
     { code: "YE-03", seed: ye03Book },
+    { code: "YE-04", seed: ye04Book },
   ] as const;
   for (const { code, seed } of seedBooks) {
     const blockCount = await prisma.contentBlock.count({
@@ -161,7 +171,7 @@ async function main() {
   // included — listBooks returns chapters without block rows)
   let parseFailures = 0;
   const withBlocks = await prisma.chapter.findMany({
-    where: { book: { code: { in: ["A02-01", "YE-01", "YE-03"] } }, status: "DRAFT" },
+    where: { book: { code: { in: ["A02-01", "YE-01", "YE-03", "YE-04"] } }, status: "DRAFT" },
     include: { blocks: { orderBy: { order: "asc" } }, lessons: true },
   });
   for (const chapter of withBlocks) {
@@ -198,6 +208,32 @@ async function main() {
     ),
   );
 
+  // YE-04 likewise: eleven chapters embed their original SVG teaching
+  // visuals (chapter 12's manuscript carries no inline image reference —
+  // its visual lives in the assets register).
+  const ye04ImageBlocks = ye04Book.chapters.flatMap((chapter) =>
+    chapter.blocks.filter((block) => block.type === "image"),
+  );
+  check(
+    "YE-04 contains the expected chapter image blocks",
+    ye04ImageBlocks.length === 11,
+    `${ye04ImageBlocks.length} image blocks`,
+  );
+  check(
+    "YE-04 image blocks include secure URLs, alt text and captions",
+    ye04ImageBlocks.every((block) => {
+      const image = block.data as { url?: unknown; alt?: unknown; caption?: unknown };
+      return (
+        typeof image.url === "string" &&
+        image.url.startsWith("https://") &&
+        typeof image.alt === "string" &&
+        image.alt.length > 0 &&
+        typeof image.caption === "string" &&
+        image.caption.length > 0
+      );
+    }),
+  );
+
   // ------------------------------------------------------------------
   // 2. Route health
   // ------------------------------------------------------------------
@@ -229,6 +265,20 @@ async function main() {
       ye03Page8.body.includes(firstYe03ImageData.alt) &&
       ye03Page8.body.includes(firstYe03ImageData.caption),
     ),
+  );
+
+  const ye04Chapter1 = ye04Book.chapters.find((chapter) => chapter.order === 1);
+  const ye04Page1 = await get(`/read/ye-04/${ye04Chapter1?.slug}`);
+  const firstYe04Image = ye04Chapter1?.blocks.find((block) => block.type === "image");
+  const firstYe04ImageData = firstYe04Image?.data as {
+    url?: string; alt?: string; caption?: string;
+  } | undefined;
+  check("YE-04 Chapter 1 opens in the public reader", ye04Page1.status === 200, `status ${ye04Page1.status}`);
+  check("YE-04 Chapter 1 carries the editorial-draft banner", ye04Page1.body.includes("Editorial draft"));
+  check("YE-04 Chapter 1 title renders", Boolean(ye04Chapter1?.title && ye04Page1.body.includes(ye04Chapter1.title)));
+  check(
+    "YE-04 image is rendered as an actual image element",
+    Boolean(firstYe04ImageData?.url && ye04Page1.body.includes(firstYe04ImageData.url)),
   );
 
   const unknownChapter = await get("/read/a02-01/an-unknown-chapter");

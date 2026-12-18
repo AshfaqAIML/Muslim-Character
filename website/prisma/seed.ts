@@ -57,6 +57,7 @@ import { catalogueCourses } from "./seed-data/catalogue";
 import { a02Book } from "./seed-data/a02-book";
 import { ye01Book } from "./seed-data/ye01-book";
 import { ye03Book } from "./seed-data/ye03-book";
+import { ye04Book } from "./seed-data/ye04-book";
 import { plannedBooks } from "./seed-data/planned-books";
 import { serializeStringList } from "../src/lib/validation/common";
 
@@ -711,6 +712,128 @@ async function main() {
   }
 
   // ------------------------------------------------------------------
+  // YE-04 — Discovering Islam: My First Islamic Beliefs (public editorial
+  // draft; CAT-04). The owner completed all twelve first-pass chapter
+  // manuscripts with separate answer keys and original SVG teaching
+  // visuals (courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/),
+  // so the former bare planned-books placeholder — whose copy claimed
+  // that no specification, manuscript or chapter outline exists yet — is
+  // retired and all twelve chapters are seeded as DRAFT from the
+  // manuscript (scripts/extract-ye04-book-seed.py). The reader serves
+  // them with the honest editorial-draft banner (decision
+  // progress-status/00-project-foundation/decisions/0003-public-draft-reading.md):
+  // first-pass Urdu drafts, answer keys kept as teacher material,
+  // printed-source collation and qualified scholarly review outstanding.
+  //
+  // Course mapping: A02 (The Foundations of Iman) child-level pathway
+  // edition per the documented working crosswalk; Young Explorers, Year
+  // One, Term Four. The same freeze rules as YE-03 apply: status is never
+  // written on existing rows except the PLANNED→DRAFT upgrade, and a
+  // chapter in review or publication is frozen.
+  // ------------------------------------------------------------------
+  const courseA02ForYe04 = await prisma.course.findUniqueOrThrow({
+    where: { code: "A02" },
+  });
+
+  const ye04Existing = await prisma.book.findUnique({
+    where: { code: ye04Book.code },
+    select: { status: true },
+  });
+  const ye04BookRow = await prisma.book.upsert({
+    where: { code: ye04Book.code },
+    update: {
+      title: ye04Book.title,
+      summary: ye04Book.summary,
+      description: ye04Book.description,
+      // One-way draft-reading upgrade: fires only while the book is still
+      // PLANNED, so an editorial decision always wins over the seed.
+      ...(ye04Existing?.status === "PLANNED" ? { status: "IN_PROGRESS" as const } : {}),
+    },
+    create: {
+      code: ye04Book.code,
+      slug: ye04Book.slug,
+      title: ye04Book.title,
+      summary: ye04Book.summary,
+      description: ye04Book.description,
+      courseId: courseA02ForYe04.id,
+      pathwayId: youngExplorers.id,
+      order: 102,
+      status: "IN_PROGRESS",
+    },
+  });
+
+  let ye04ChaptersCreated = 0;
+  let ye04ChaptersSynced = 0;
+  let ye04ChaptersFrozen = 0;
+  let ye04BlocksCreated = 0;
+  for (const chapter of ye04Book.chapters) {
+    // 1. Exact slug match.
+    let existing = await prisma.chapter.findFirst({
+      where: { bookId: ye04BookRow.id, slug: chapter.slug },
+      include: { blocks: true },
+    });
+    // 2. Placeholder match by order (a provisional slug yields to the
+    //    manuscript's own when a placeholder upgrades).
+    if (!existing) {
+      existing = await prisma.chapter.findFirst({
+        where: { bookId: ye04BookRow.id, order: chapter.order },
+        include: { blocks: true },
+      });
+    }
+
+    // 3. Freeze rule: a chapter that has moved beyond DRAFT into review
+    //    or publication is never touched by the seed.
+    if (existing && !["PLANNED", "DRAFT"].includes(existing.status)) {
+      ye04ChaptersFrozen += 1;
+      continue;
+    }
+
+    // 4. Content sync to the manuscript (pre-CMS phase rule). Status is
+    //    never written on existing rows except the PLANNED→DRAFT upgrade.
+    const fields = {
+      title: chapter.title,
+      slug: chapter.slug,
+      summary: chapter.summary,
+      readingMinutes: chapter.readingMinutes,
+      order: chapter.order,
+    };
+
+    let chapterId: string;
+    if (!existing) {
+      const created = await prisma.chapter.create({
+        data: { bookId: ye04BookRow.id, ...fields, status: "DRAFT" },
+      });
+      chapterId = created.id;
+      ye04ChaptersCreated += 1;
+    } else {
+      const upgraded = await prisma.chapter.update({
+        where: { id: existing.id },
+        data: {
+          ...fields,
+          ...(existing.status === "PLANNED" ? { status: "DRAFT" as const } : {}),
+        },
+      });
+      chapterId = upgraded.id;
+      ye04ChaptersSynced += 1;
+      if (existing.blocks.length > 0) {
+        await prisma.contentBlock.deleteMany({ where: { chapterId } });
+      }
+    }
+
+    if (chapter.blocks.length > 0) {
+      await prisma.contentBlock.createMany({
+        data: chapter.blocks.map((block, index) => ({
+          chapterId,
+          type: block.type,
+          order: index + 1,
+          data: JSON.stringify(block.data),
+        })),
+      });
+      ye04BlocksCreated += chapter.blocks.length;
+    }
+  }
+
+  // ------------------------------------------------------------------
   // Planned-books catalogue — placeholders for every title in the
   // approved planning documents (progress-status/02-books-and-learning-content/books/README.md v1.0, the Books &
   // Manuscript Catalogue): 35 core-textbook placeholders (every parent
@@ -962,6 +1085,10 @@ async function main() {
     ye03ChaptersFrozen,
     ye03BlocksCreated,
     ye03PlannedRows,
+    ye04ChaptersCreated,
+    ye04ChaptersSynced,
+    ye04ChaptersFrozen,
+    ye04BlocksCreated,
     plannedBooksCreated,
     plannedBooksSynced,
     plannedBooksFrozen,
