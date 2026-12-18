@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Architecture and outline document; first-draft production has begun.** Chapter 01 now has a separate first editorial manuscript, teacher answer key, chapter source register and two original SVG visuals. The volume is not complete, and none of the draft materials has been reviewed or approved by qualified scholars.
+**Status: Architecture and outline document; first-draft production is underway.** Chapters 01–02 now have separate first editorial manuscripts, teacher answer keys, chapter source registers and two original SVG visuals each. The volume is not complete, and none of the draft materials has been reviewed or approved by qualified scholars.
 
 ## Book Identity
 
