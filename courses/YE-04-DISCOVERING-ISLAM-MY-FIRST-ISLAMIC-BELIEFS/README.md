@@ -9,7 +9,7 @@
 
 ## موجودہ حیثیت
 
-YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل تا باب دوازدہم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔
+YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل تا باب دوازدہم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔ پہلے cross-chapter editorial consistency audit کی رپورٹ بھی شامل ہے؛ اس میں چند اصلاحات درج ہیں اور مطبوعہ ماخذ و علمی نظرِ ثانی کے مراحل ابھی باقی ہیں۔
 
 یہ ابتدائی مسودہ ہے؛ کتاب کو مطبوعہ مصادر سے مکمل طور پر collate، علماء سے منظور یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -24,6 +24,7 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 - [Book specification and proposed contents](./BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md)
 - [Completion status](./YE-04-COMPLETION-STATUS_v1.0.md)
 - [Scope and source plan](./reviews/YE-04-SCOPE-AND-SOURCE-PLAN_v1.0.md)
+- [Initial editorial consistency review](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md)
 - [Chapter index](./chapters/README.md)
 - [Chapter 1 — اسلام کیا ہے اور ایمان کیا ہے؟](./chapters/CHAPTER-01-WHAT-IS-ISLAM-AND-IMAN.md)
 - [Chapter 1 answer key](./chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
@@ -77,4 +78,4 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 
 ## Next production sequence
 
-All twelve chapter manuscripts, separate answer keys and original SVG teaching visuals have now been drafted. The next stage is a full editorial and scholarly review, printed-source collation, age-suitability proofreading, assessment pilot and reader integration. The draft set is not yet approved for publication.
+All twelve chapter manuscripts, separate answer keys and original SVG teaching visuals have now been drafted. The initial cross-chapter editorial audit is recorded in [the review report](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md). The next stage is printed-source selection and collation, qualified scholarly review, Urdu proofreading, child-suitability review, assessment pilot and reader integration. The draft set is not yet approved for publication.
