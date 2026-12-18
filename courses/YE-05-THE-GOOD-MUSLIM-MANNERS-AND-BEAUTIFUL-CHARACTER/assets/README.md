@@ -9,6 +9,7 @@
 | Asset | Chapter | Learning purpose | Credit |
 |---|---:|---|---|
 | [YE05-CH01-AKHLAQ-AND-ADAB.svg](./YE05-CH01-AKHLAQ-AND-ADAB.svg) | 1 | Shows how good character qualities are expressed through everyday manners and actions. | Original project-created SVG. |
+| [YE05-CH02-PROPHET-EXCELLENT-CHARACTER.svg](./YE05-CH02-PROPHET-EXCELLENT-CHARACTER.svg) | 2 | Summarises lessons from verified sources about gentleness, helping family, patience and kind conduct; does not depict the Prophet ﷺ. | Original project-created SVG. |
 
 ## Visual quality notes
 
