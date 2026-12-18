@@ -63,7 +63,7 @@ These are online locators only. Exact Arabic text, selected Mushaf, printed Kanz
 | 09 | Qur'an 3:131, 3:133; 39:53–54; 4:40; 7:42; Sahih al-Bukhari 5999 and 5673 | Balance hope in mercy with repentance and responsibility. Avoid frightening details and judgements about named individuals. Explain that Paradise is by Allah's grace and mercy, with deeds remaining important. |
 | 10 | Qur'an 54:49, 76:3 and 53:39; Sahih Muslim 8a and 2664 | Pair Allah's decree with human choice and responsibility, useful effort and reliance on Allah. Do not teach fatalism, blame children for outcomes, or excuse wrongdoing. |
 | 11 | Sahih al-Bukhari 8; Sahih Muslim 8a; Qur'an 2:43, 2:183–185, 3:97 and 9:60 | Introduce all five pillars; explain Zakah and Hajj conditions carefully; distinguish the five pillars from six articles of Iman. Detailed practice belongs to YE-06. |
-| 12 | Qur'an 2:285; Sahih Muslim 8a; Sahih al-Bukhari 8 | Consolidate the distinction between five pillars and six articles. |
+| 12 | Qur'an 2:285 and 4:136; Sahih Muslim 8a; Sahih al-Bukhari 8; cross-references to Chapters 2–11 | Consolidate six articles, five pillars, and Islam/Iman/Ihsan; use Hadith Jibril for the complete six-article list and do not present Qur'an 2:285 alone as listing all six. |
 
 ## Primary locators for Chapter 4
 
@@ -169,6 +169,18 @@ These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-I
 **Editorial decision:** This chapter is an introductory overview, not a detailed Fiqh manual. Shahadah is recalled from Chapter 2; Salah and Taharah practice remains in YE-06. Zakah is described as obligatory only when its legal conditions apply; the chapter does not give nisab calculations or rates. Hajj is explicitly linked with ability, following Qur'an 3:97 and Muslim 8a. Ramadan fasting is introduced with Qur'an 2:183–185, which also mentions concessions for illness and travel; child-level practice must remain age- and health-sensitive. The five pillars are distinguished from the six articles of Iman. The familiar learning order in the chapter places fasting before Hajj, while Sahih al-Bukhari 8 lists Hajj before fasting and Sahih Muslim 8a lists fasting before Hajj. Both narrations include all five; the lesson does not present its teaching order as a verbatim sequence from one Hadith. Urdu explanations are child-friendly paraphrases, not Kanz-ul-Iman or printed Hadith translation quotations. Printed-source collation and qualified scholarly review remain open.
 
 These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Hadith editions, numbering, context, translation wording and all Fiqh-related phrasing must be checked before approval.
+
+## Primary locators for Chapter 12
+
+1. **Sahih Muslim 8a — Hadith of Jibril** — the central source for this concluding review. It separately describes Islam, Iman and Ihsan, and lists belief in Allah, angels, Books, Messengers, the Last Day and Divine Decree as the six elements of Iman. Online locator: [Sahih Muslim 8a](https://sunnah.com/muslim:8a).
+2. **Sahih al-Bukhari 8** — the source for the Five Pillars of Islam. Online locator: [Sahih al-Bukhari 8](https://sunnah.com/bukhari:8).
+3. **Qur'an 2:285** — states that the Messenger and believers affirm belief in Allah, His angels, His Books and His messengers, and includes the final return. The verse supports part of the revision, but is not presented as the complete six-item list. Online locator: [Qur'an 2:285](https://quran.com/2/285).
+4. **Qur'an 4:136** — calls believers to affirm belief in Allah, His Messenger, the revealed Books, angels, messengers and the Last Day. Online locator: [Qur'an 4:136](https://quran.com/4/136).
+5. **Internal course references — Chapters 2–11** — these chapters provide the introductory lessons for the six articles and Five Pillars. Chapter 1 also introduces Islam, Iman and Ihsan.
+
+**Editorial decision:** The complete list of six articles is taken from the Hadith of Jibril in Sahih Muslim 8a. Qur'an 2:285 and 4:136 are supporting reminders, not substitutes for the full Hadith list. The Five Pillars are sourced separately from Sahih al-Bukhari 8 and reviewed in Chapter 11. The chapter deliberately distinguishes Islam, Iman and Ihsan: Ihsan is presented as a separate concept in the Hadith of Jibril, not as a seventh article of Iman. The assessment tests age-appropriate recall and understanding only; marks must never be interpreted as a measure of a child's faith, sincerity or standing before Allah. All Urdu explanations are child-friendly paraphrases, not Kanz-ul-Iman or printed Hadith translation quotations. Printed-source collation, qualified scholarly review, Urdu proofreading, assessment piloting and child-suitability checks remain open.
+
+These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Hadith editions, numbering, context, translation wording and consistency with the earlier chapters must be checked before approval.
 
 ## Translation and editorial policy
 
