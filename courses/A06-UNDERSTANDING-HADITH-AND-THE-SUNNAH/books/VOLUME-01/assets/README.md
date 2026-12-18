@@ -1,6 +1,6 @@
 # A06 Volume I — Visual Asset Register
 
-**Status:** Eight original teaching diagrams are registered across Chapters 01–04, with two diagrams embedded in each manuscript. Editorial, scholarly, accessibility and final print review remain pending.
+**Status:** Ten original teaching diagrams are registered across Chapters 01–05, with two diagrams embedded in each manuscript. Editorial, scholarly, accessibility and final print review remain pending.
 
 | Asset | Chapter | Type | Purpose | Credit / rights |
 |---|---:|---|---|---|
@@ -12,6 +12,9 @@
 | [Transmission generations chart](./A06-V01-CH03-TRANSMISSION-GENERATIONS-CHART.svg) | 03 | Original SVG | Shows the broad transmission sequence from the Prophet ﷺ to Companions, Successors, Successors of the Successors and later compilers, with safeguards and methods. | Original project-created diagram; no external image or copied text. |
 | [Early Hadith preservation timeline](./A06-V01-CH04-PRESERVATION-TIMELINE.svg) | 04 | Original SVG | A source-labelled, confidence-qualified timeline from the Prophetic period to the middle of the eighth century, with historical caveats. | Original project-created diagram; no external image or copied text. |
 | [Sahifah-to-collection flow](./A06-V01-CH04-SAHIFAH-TO-COLLECTION-FLOW.svg) | 04 | Original SVG | Shows oral and written preservation, collection and verification, then the broad organization of musannaf and musnad works. | Original project-created diagram; no external image or copied text. |
+
+| [Musnad–musannaf comparison](./A06-V01-CH05-MUSNAD-MUSANNAF-COMPARISON.svg) | 05 | Original SVG | Contrasts Companion-narrator arrangement with subject/legal-chapter arrangement; warns that structure does not determine authenticity. | Original project-created diagram; no external image or copied text. |
+| [Six Books reference chart](./A06-V01-CH05-SIX-BOOKS-REFERENCE-CHART.svg) | 05 | Original SVG | Shows the two Sahihs, four Sunan, compilers/death dates, and al-Muwaṭṭaʾ as an important earlier work outside the common six-book list. | Original project-created chart; no external image or copied text. |
 
 ## Visual policy
 
