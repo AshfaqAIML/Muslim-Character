@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">قرآن فہمی سے قرآنی زندگی تک — A05 کورس کا خلاصہ</title>
+<desc id="desc">چھ حصوں پر مشتمل تعلیمی پوسٹر: تلاوت، فہم و تفسیر، تدبر، حفظ و مراجَعہ، عمل، اور ذمہ دارانہ تعلیم۔ نیچے سورۃ العصر کے چار مضامین ایمان، نیک عمل، حق اور صبر درج ہیں۔ یہ تعلیمی نقشہ ہے، تفسیر کا متبادل نہیں۔</desc>
+<rect width="1200" height="900" rx="28" fill="#f5f2ea"/>
+<rect x="28" y="28" width="1144" height="844" rx="22" fill="#fff" stroke="#b6aa91" stroke-width="2"/>
+<text x="600" y="92" text-anchor="middle" font-size="42" font-family="serif" font-weight="700" fill="#263d34" direction="rtl">قرآن فہمی سے قرآنی زندگی تک</text>
+<text x="600" y="132" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#657168">A05 — تفسیر، موضوعاتی مطالعہ اور عملی رہنمائی کا خلاصہ</text>
+<rect x="74" y="165" width="1052" height="54" rx="12" fill="#e9eee8"/>
+<text x="600" y="201" text-anchor="middle" font-size="20" font-family="serif" fill="#263d34" direction="rtl">قرآن سے تعلق: سیکھنا، سمجھنا، اپنی اصلاح کرنا، اور خیرخواہی سے آگے پہنچانا</text>
+<g font-family="serif" direction="rtl">
+<rect x="92" y="270" width="300" height="160" rx="20" fill="#eaf1eb" stroke="#78927f" stroke-width="2"/>
+<text x="242" y="320" text-anchor="middle" font-size="31" font-weight="700" fill="#294637">تلاوت</text>
+<text x="242" y="365" text-anchor="middle" font-size="20" fill="#42584a">درست ادائیگی</text>
+<text x="242" y="398" text-anchor="middle" font-size="18" fill="#596b5d">ترتیل اور توجہ</text>
+<rect x="450" y="270" width="300" height="160" rx="20" fill="#f0edf6" stroke="#9586ab" stroke-width="2"/>
+<text x="600" y="320" text-anchor="middle" font-size="31" font-weight="700" fill="#44365c">فہم و تفسیر</text>
+<text x="600" y="365" text-anchor="middle" font-size="20" fill="#594d6d">سیاق اور معتبر ماخذ</text>
+<text x="600" y="398" text-anchor="middle" font-size="18" fill="#6e647c">ترجمہ اور تفسیر میں فرق</text>
+<rect x="808" y="270" width="300" height="160" rx="20" fill="#fbf1e4" stroke="#c39a63" stroke-width="2"/>
+<text x="958" y="320" text-anchor="middle" font-size="31" font-weight="700" fill="#624724">تدبر</text>
+<text x="958" y="365" text-anchor="middle" font-size="20" fill="#795a32">غوروفکر اور سوال</text>
+<text x="958" y="398" text-anchor="middle" font-size="18" fill="#866c4e">ذاتی فکر الگ درج کریں</text>
+<rect x="92" y="490" width="300" height="160" rx="20" fill="#fbf1e4" stroke="#c39a63" stroke-width="2"/>
+<text x="242" y="540" text-anchor="middle" font-size="31" font-weight="700" fill="#624724">حفظ و مراجَعہ</text>
+<text x="242" y="585" text-anchor="middle" font-size="20" fill="#795a32">موزوں حصہ اور دہرائی</text>
+<text x="242" y="618" text-anchor="middle" font-size="18" fill="#866c4e">استاد سے اصلاح</text>
+<rect x="450" y="490" width="300" height="160" rx="20" fill="#eaf1eb" stroke="#78927f" stroke-width="2"/>
+<text x="600" y="540" text-anchor="middle" font-size="31" font-weight="700" fill="#294637">عمل</text>
+<text x="600" y="585" text-anchor="middle" font-size="20" fill="#42584a">عبادت، اخلاق، معاملات</text>
+<text x="600" y="618" text-anchor="middle" font-size="18" fill="#596b5d">ایک واضح عملی قدم</text>
+<rect x="808" y="490" width="300" height="160" rx="20" fill="#f0edf6" stroke="#9586ab" stroke-width="2"/>
+<text x="958" y="540" text-anchor="middle" font-size="31" font-weight="700" fill="#44365c">ذمہ دارانہ تعلیم</text>
+<text x="958" y="585" text-anchor="middle" font-size="20" fill="#594d6d">ماخذ کے ساتھ خیرخواہی</text>
+<text x="958" y="618" text-anchor="middle" font-size="18" fill="#6e647c">علمی حد پہچانیں</text>
+</g>
+<g stroke="#778c7f" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M392 350 H450"/><path d="M750 350 H808"/>
+<path d="M958 430 V460 H242 V490"/>
+<path d="M392 570 H450"/><path d="M750 570 H808"/>
+</g>
+<g fill="#778c7f">
+<path d="M441 342 l9 8 -9 8"/><path d="M799 342 l9 8 -9 8"/>
+<path d="M234 481 l8 9 8 -9"/><path d="M441 562 l9 8 -9 8"/><path d="M799 562 l9 8 -9 8"/>
+</g>
+<rect x="74" y="705" width="1052" height="105" rx="18" fill="#263d34"/>
+<text x="600" y="746" text-anchor="middle" font-size="26" font-family="serif" font-weight="700" fill="#fff" direction="rtl">سورۃ العصر — کامیابی کے چار باہم جڑے مضامین</text>
+<g font-family="serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle" direction="rtl">
+<text x="990" y="786">ایمان</text><text x="735" y="786">نیک عمل</text><text x="470" y="786">حق کی نصیحت</text><text x="205" y="786">صبر کی نصیحت</text>
+</g>
+<text x="600" y="844" text-anchor="middle" font-size="16" font-family="serif" fill="#59665e" direction="rtl">یہ تصوراتی تدریسی نقشہ ہے؛ آیات کے معانی اور عملی احکام کے لیے سیاق، معتبر تفسیر اور اہلِ علم سے رجوع کریں۔</text>
+</svg>
