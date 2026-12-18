@@ -2,7 +2,7 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A07
 
-This is the A07 course architecture and manuscript workspace. Chapters 01–07 now have first editorial drafts, separate answer keys, initial source registers and two original SVG visuals each. These are working drafts, not scholar-approved or publication-ready material.
+This is the A07 course architecture and manuscript workspace. Chapters 01–10 now have first editorial drafts, separate answer keys, initial source registers and two original SVG visuals each. These are working drafts, not scholar-approved or publication-ready material.
 
 ## Documents
 
@@ -11,8 +11,8 @@ This is the A07 course architecture and manuscript workspace. Chapters 01–07 n
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
 
-- [Volume I — Before Revelation to Hijrah](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) · [Chapter index and Chapter 01 package](books/VOLUME-01/chapters/README.md) (Chapters 01–07 first drafts; 2 remaining outlines)
-- [Volume II — Madinah, Leadership and the Prophetic Mission](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (5 chapter outlines)
+- [Volume I — Before Revelation to Hijrah](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) · [Chapter index and Chapter 01 package](books/VOLUME-01/chapters/README.md) (Chapters 01–09 first drafts)
+- [Volume II — Madinah, Leadership and the Prophetic Mission](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapter 10 first draft; Chapters 11–14 outline-only)
 - [Volume III — Shama'il, Character and Prophetic Guidance](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (2 chapter outlines)
 
 ## Quick facts
@@ -20,7 +20,7 @@ This is the A07 course architecture and manuscript workspace. Chapters 01–07 n
 - Core textbook: *Muhammad ﷺ: The Messenger, His Life, His Character and His Mission*
 - Planned volumes: 3 · Planned chapters: 16
 - Target age: 10–25 · Prerequisites: Basic Islamic foundations
-- Status: **In progress — Chapters 01–07 first editorial drafts; review gates open**
+- Status: **In progress — Chapters 01–10 first editorial drafts; review gates open**
 
 ## How to proceed
 
@@ -54,3 +54,8 @@ Chapter 08 — *The Isra and Mi'raj* — first Urdu editorial manuscript, separa
 ## Chapter 09 update — 18 December 2026
 
 Chapter 09 — *The Pledges of Aqabah and Hijrah* — first Urdu editorial manuscript, separate teacher answer key, preliminary chapter source register and two original non-depictive SVG visuals committed to `main`. The chapter distinguishes the first and second pledges, treats delegation counts and chronology as source-dependent, separates Qur'an 8:30 and 9:40 from Seerah details, and marks the route schematic as non-scale. A07 parent-course progress: 9/16 (56.25%); 18 original SVG visuals. Volume I's nine outlined chapters now have first drafts, but D-03/D-04 remain unresolved and the volume allocation is provisional. Printed-source collation, qualified Seerah/Hadith review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open.
+
+
+## Chapter 10 update — 18 December 2026
+
+Chapter 10 — *Establishing the Muslim Community in Madinah* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed to `main`. The manuscript covers the mosque, Adhan, market ethics, Muhajirun–Ansar brotherhood and the Sahifah of Madinah. It distinguishes Qur'anic and Hadith evidence from early Seerah material and modern scholarship, and notes scholarly debate about the Sahifah's unity, dating and group identities. A07 parent-course progress: **10/16 (62.5%)**; 20 original SVG visuals. Printed-source collation, qualified Seerah/Hadith review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open. D-03/D-04 remain unresolved.
