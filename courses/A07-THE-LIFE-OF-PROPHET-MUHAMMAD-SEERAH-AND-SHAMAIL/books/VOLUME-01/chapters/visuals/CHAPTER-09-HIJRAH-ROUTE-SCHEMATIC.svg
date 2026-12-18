@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">ہجرت کا غیر پیمائشی تعلیمی خاکہ</title><desc id="desc">مکہ، غار ثور، قبا اور مدینہ کی ترتیب دکھانے والا غیر پیمائشی خاکہ؛ یہ درست جغرافیائی یا GPS نقشہ نہیں۔</desc>
+<rect width="1200" height="700" fill="#f7f6f1"/><text x="600" y="58" text-anchor="middle" font-size="34" font-family="sans-serif" fill="#24364b">ہجرتِ مدینہ — تعلیمی خاکہ</text>
+<text x="600" y="95" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#666">غیر پیمائشی ترتیب؛ جدید نقشہ یا تاریخی راستے کی قطعی پیمائش نہیں</text>
+<path d="M230 470 C360 410 410 330 520 300 S760 230 900 180" fill="none" stroke="#6f8192" stroke-width="7" stroke-dasharray="14 12"/>
+<circle cx="230" cy="470" r="20" fill="#b67c42"/><text x="230" y="520" text-anchor="middle" font-size="28" font-family="sans-serif" fill="#54391f">مکہ</text><text x="230" y="552" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#54391f">روانگی</text>
+<circle cx="520" cy="300" r="20" fill="#557a68"/><text x="520" y="255" text-anchor="middle" font-size="28" font-family="sans-serif" fill="#294a3b">غارِ ثور</text><text x="520" y="335" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#294a3b">قیام کا مرحلہ</text>
+<circle cx="900" cy="180" r="20" fill="#557a68"/><text x="900" y="135" text-anchor="middle" font-size="28" font-family="sans-serif" fill="#294a3b">قبا</text><text x="900" y="215" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#294a3b">آمد اور مسجد</text>
+<circle cx="1030" cy="420" r="20" fill="#426b91"/><text x="1030" y="465" text-anchor="middle" font-size="28" font-family="sans-serif" fill="#27435d">مدینہ</text><text x="1030" y="497" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#27435d">نئے معاشرے کا مرحلہ</text>
+<path d="M910 205 C960 260 1000 320 1020 390" fill="none" stroke="#6f8192" stroke-width="5" stroke-dasharray="10 10"/>
+<rect x="120" y="590" width="960" height="60" rx="12" fill="#fff" stroke="#bbb" stroke-width="2"/><text x="600" y="628" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#444">راستے کی باریک تفصیلات اور مقامات کی نسبت منتخب تاریخی و جغرافیائی مصادر سے جانچیں۔</text>
+</svg>
