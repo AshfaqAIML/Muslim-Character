@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: First editorial drafts started — Chapters 01–02.** Volume allocation remains provisional under D-03; these chapters' working placement is not approval of the proposed 9-chapter Volume I allocation. No content has been reviewed or approved by qualified scholars.
+**Status: First editorial drafts created — Chapters 01–07.** Volume allocation remains provisional under D-03; these chapters' working placement is not approval of the proposed 9-chapter Volume I allocation. No content has been reviewed or approved by qualified scholars.
 
 ## Book Identity
 
