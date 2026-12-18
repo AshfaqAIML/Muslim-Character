@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 5
 - **Target Learner:** 14–25; adult edition
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** First editorial draft committed — online source review recorded; printed collation and specialist review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: First editorial draft committed.** The manuscript, separate teacher answer key, chapter source register and two original SVG visuals are present in the Volume I workspace. Online source locators have been reviewed; exact printed-edition collation, language proofreading, and qualified scholarly/educational review remain pending. Nothing on this page has been approved by qualified scholars.
 
 ## Chapter Purpose
 
@@ -74,8 +74,8 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 ## Visual Resources
 
-- Six books reference table
-- Musnad-musannaf comparison diagram
+- Six books reference chart: [A06-V01-CH05-SIX-BOOKS-REFERENCE-CHART.svg](../assets/A06-V01-CH05-SIX-BOOKS-REFERENCE-CHART.svg)
+- Musnad-musannaf comparison diagram: [A06-V01-CH05-MUSNAD-MUSANNAF-COMPARISON.svg](../assets/A06-V01-CH05-MUSNAD-MUSANNAF-COMPARISON.svg)
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
