@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 14–25; adult edition
 - **Prerequisites:** A04 recommended
 - **Primary discipline:** Tafsir and Tadabbur
-- **Course status:** In progress — Volume I, Chapters 01–04, Volume II, Chapters 05–08 and Volume III, Chapters 09–12 have first editorial drafts, separate teacher keys and chapter source registers committed; twenty-four original SVGs are registered across the twelve drafted chapters; remaining Chapter 13 is outline-only
+- **Course status:** First-draft set complete — all thirteen chapters across Volumes I–III have first Urdu editorial drafts, separate teacher keys and chapter source registers committed; twenty-six original SVGs are registered across the thirteen drafted chapters. Printed-source collation, specialist review, Urdu proofreading, educational review and publication gates remain open.
 
 ## Course Description
 
