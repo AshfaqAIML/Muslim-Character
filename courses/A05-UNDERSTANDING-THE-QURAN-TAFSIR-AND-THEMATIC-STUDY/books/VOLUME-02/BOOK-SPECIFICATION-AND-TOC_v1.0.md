@@ -44,14 +44,6 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 ## Draft status and navigation
 
 - [Volume II chapter index](chapters/README.md)
-- Chapter 05: first editorial draft, separate answer key and source register committed; [visual asset register](assets/README.md).
-- Chapter 06: first editorial draft, separate answer key, source register and original visuals.
-- Chapter 07: first editorial draft, separate answer key, source register and two original SVGs.
-- Chapter 08: first editorial draft, separate answer key, source register and two original SVGs.
-
-## Draft status and navigation
-
-- [Volume II chapter index](chapters/README.md)
 - Chapter 05: first editorial draft, separate answer key, source register and original visuals.
 - Chapter 06: first editorial draft, separate answer key, source register and original visuals.
 - Chapter 07: first editorial draft, separate answer key, source register and two original SVGs.
