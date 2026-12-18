@@ -1,0 +1,48 @@
+# YE-05 — The Good Muslim: Manners and Beautiful Character
+
+**Urdu working title:** اچھا مسلمان: اخلاق اور بہترین آداب  
+**Pathway:** Young Explorers · Ages 7–10  
+**Placement:** Year One · Term Four  
+**Proposed parent-course alignment:** B01 — Akhlaq and B02 — Adab (child-level pathway edition)  
+**Primary language:** Urdu  
+**Current stage:** Initial course workspace and Chapter 1 first drafts created
+
+## موجودہ حیثیت
+
+YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کتاب کا مقصد بچوں کو اچھے اخلاق، روزمرہ آداب، احترام، سچائی، امانت داری، انصاف، رحم اور ذمہ دارانہ رویے کی بنیادی تعلیم دینا ہے۔
+
+باب اوّل کا پہلا اداریاتی مسودہ، الگ استاد کی جوابی کلید اور اصل غیر تصویری SVG خاکہ شامل ہیں۔ بارہ ابواب کا ابتدائی نصاب بھی درج ہے۔ باقی گیارہ ابواب ابھی تیار ہونا ہیں۔
+
+یہ کتاب ابتدائی مسودہ ہے؛ اسے اہلِ علم یا ماہرینِ تعلیم سے منظور شدہ یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
+
+## Course purpose
+
+7–10 سال کے بچوں کو یہ سمجھانا کہ اچھا مسلمان صرف عبادت کے نام یاد نہیں کرتا بلکہ اپنے رویے، گفتگو، وعدوں، تعلقات اور روزمرہ عادات میں بھی سچائی، رحم، انصاف اور احترام کی کوشش کرتا ہے۔
+
+## Course files
+
+- [Book specification and proposed contents](./BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md)
+- [Completion status](./YE-05-COMPLETION-STATUS_v1.0.md)
+- [Scope and source plan](./reviews/YE-05-SCOPE-AND-SOURCE-PLAN_v1.0.md)
+- [Chapter index](./chapters/README.md)
+- [Chapter 1 — اخلاق اور آداب کیا ہیں؟](./chapters/CHAPTER-01-AKHLAQ-AND-ADAB.md)
+- [Chapter 1 answer key](./chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Chapter 1 visual — Akhlaq and Adab](./assets/YE05-CH01-AKHLAQ-AND-ADAB.svg)
+- [Visual assets and credits](./assets/README.md)
+
+## Editorial rules
+
+- Use simple, natural Urdu for ages 7–10; explain Arabic terms with familiar examples.
+- Present Akhlaq and Adab as closely related ideas. For teaching purposes, this book often uses Akhlaq for qualities of character and Adab for manners in particular situations; this is a helpful learning distinction, not a rigid claim that the terms never overlap.
+- Keep the Prophet ﷺ as the ethical model through verified Qur'anic and Hadith references. Do not depict the Prophet ﷺ or other Prophets.
+- Distinguish Qur'anic Arabic, Hadith wording, published translation and child-friendly explanatory meaning.
+- Never present a child-friendly paraphrase as a word-for-word Kanz-ul-Iman quotation.
+- Do not shame children, demand public confessions, or score a child's piety. Activities should build understanding and practical habits.
+- Respect does not mean obeying an unsafe instruction, accepting abuse, or keeping harmful secrets. Children should be encouraged to tell a trusted and safe adult when worried or harmed.
+- Avoid duplicating YE-03 Seerah, YE-04 Aqeedah, YE-06 detailed worship practice, YE-07 family education and YE-08 community service.
+- Every chapter must have a separate teacher-facing answer key and a source note.
+- Do not mark the book publication-ready until source collation, qualified scholarly review, Urdu proofreading, child-suitability, safeguarding and assessment checks are complete.
+
+## Next production sequence
+
+Continue Chapter 2 — رسول اللہ ﷺ کا بہترین کردار — with its complete Urdu lesson, separate answer key and original non-depictive visual. Continue through the chapter index one chapter at a time.
