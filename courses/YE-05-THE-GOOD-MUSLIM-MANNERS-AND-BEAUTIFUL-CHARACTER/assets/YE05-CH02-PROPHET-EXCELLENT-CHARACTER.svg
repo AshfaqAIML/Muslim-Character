@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">رسول اللہ ﷺ کے بہترین کردار سے ہماری سیکھ</title>
+  <desc id="desc">الفاظ اور شکلوں کے ذریعے رسول اللہ ﷺ کے کردار سے سیکھے گئے چار سبق دکھائے گئے ہیں: نرمی، گھر والوں کی مدد، صبر اور اچھا برتاؤ۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f4ed}.ink{fill:#26372e;font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic","Arial",sans-serif}
+      .head{font-size:39px;font-weight:700}.sub{font-size:23px}
+      .card{fill:#fff;stroke:#718877;stroke-width:3}.cap{fill:#e7efe8;stroke:#718877;stroke-width:2}
+      .label{font-size:29px;font-weight:700}.desc{font-size:21px}.foot{font-size:20px;font-weight:600}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="820" rx="28"/>
+  <text class="ink head" x="600" y="75" text-anchor="middle" direction="rtl">رسول اللہ ﷺ کے بہترین کردار سے ہماری سیکھ</text>
+  <text class="ink sub" x="600" y="120" text-anchor="middle" direction="rtl">قرآن مجید اور صحیح احادیث کی روشنی میں</text>
+
+  <rect class="cap" x="110" y="160" width="980" height="84" rx="18"/>
+  <text class="ink label" x="600" y="213" text-anchor="middle" direction="rtl">بہترین نمونہ — سورۃ الاحزاب 33:21</text>
+
+  <g>
+    <rect class="card" x="85" y="290" width="480" height="175" rx="22"/>
+    <text class="ink label" x="325" y="350" text-anchor="middle" direction="rtl">نرمی</text>
+    <text class="ink desc" x="325" y="402" text-anchor="middle" direction="rtl">دوسروں سے مہربانی سے بات کرنا</text>
+    <text class="ink desc" x="325" y="435" text-anchor="middle" direction="rtl">صحیح البخاری 6038 · صحیح مسلم 2593</text>
+  </g>
+  <g>
+    <rect class="card" x="635" y="290" width="480" height="175" rx="22"/>
+    <text class="ink label" x="875" y="350" text-anchor="middle" direction="rtl">گھر والوں کی مدد</text>
+    <text class="ink desc" x="875" y="402" text-anchor="middle" direction="rtl">اپنی عمر کے مطابق گھر میں ساتھ دینا</text>
+    <text class="ink desc" x="875" y="435" text-anchor="middle" direction="rtl">صحیح البخاری 6039</text>
+  </g>
+  <g>
+    <rect class="card" x="85" y="495" width="480" height="175" rx="22"/>
+    <text class="ink label" x="325" y="555" text-anchor="middle" direction="rtl">صبر اور سمجھ داری</text>
+    <text class="ink desc" x="325" y="607" text-anchor="middle" direction="rtl">غصے میں جلد بازی سے بچنے کی کوشش</text>
+    <text class="ink desc" x="325" y="640" text-anchor="middle" direction="rtl">صحیح البخاری 3560</text>
+  </g>
+  <g>
+    <rect class="card" x="635" y="495" width="480" height="175" rx="22"/>
+    <text class="ink label" x="875" y="555" text-anchor="middle" direction="rtl">اچھا برتاؤ</text>
+    <text class="ink desc" x="875" y="607" text-anchor="middle" direction="rtl">سچائی، انصاف اور دوسروں کا خیال</text>
+    <text class="ink desc" x="875" y="640" text-anchor="middle" direction="rtl">سورۃ القلم 68:4 · النحل 16:90</text>
+  </g>
+
+  <rect class="cap" x="110" y="710" width="980" height="65" rx="18"/>
+  <text class="ink foot" x="600" y="751" text-anchor="middle" direction="rtl">یاد رکھیں: محبتِ رسول ﷺ کا ایک طریقہ آپ ﷺ کی اچھی تعلیمات پر عمل کی کوشش ہے۔</text>
+  <text class="ink desc" x="600" y="802" text-anchor="middle" direction="rtl">اصل تعلیمی خاکہ — الفاظ اور سادہ اشکال؛ کسی نبی کی تصویر نہیں۔</text>
+</svg>
