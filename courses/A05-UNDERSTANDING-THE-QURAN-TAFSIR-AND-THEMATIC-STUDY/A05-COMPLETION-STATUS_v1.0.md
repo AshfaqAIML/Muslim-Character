@@ -166,7 +166,7 @@ The Master Curriculum Catalogue specifies 13 chapters across three planned volum
 | Qur'anic online locators | CHAPTERS 01–12 LOCATORS RECORDED | Navigation aids only; no printed collation claimed |
 | Printed Mushaf collation | BLOCKED — EDITION NOT SELECTED | Exact edition, publisher, printing, title/imprint page and verse-page checks |
 | Kanz-ul-Iman translation collation | NOT STARTED | Exact edition and word-for-word checks if formal translation quotations are introduced |
-| Hadith source verification | CHAPTERS 02–06 ONLINE LOCATORS RECORDED; CHAPTERS 07–12 DO NOT CITE A SPECIFIC HADITH IN THEIR CURRENT DRAFTS | Printed edition, wording, numbering, chains and variants still require collation |
+| Hadith source verification | CHAPTERS 02–06 ONLINE LOCATORS RECORDED; CHAPTERS 07–11 DO NOT CITE A SPECIFIC HADITH IN THEIR CURRENT DRAFTS; CHAPTER 12 CITES THE MEANING OF SAHIH AL-BUKHARI 3194 AND SAHIH MUSLIM 2751a (ONLINE LOCATORS; PRINTED COLLATION PENDING) | Printed edition, wording, numbering, chains and variants still require collation |
 | Classical Tafsir edition control | ONLINE LOCATORS FOR CHAPTERS 02–12; PRINT CONTROL NOT STARTED | Exact title, author, editor, publisher, printing, volume and page records |
 | Specialist Tafsir review | NOT STARTED | Named qualified reviewer, scope, date, findings and correction log |
 | Hanafi / Sunni scholarly framing review | NOT STARTED | Qualified review of terminology and attribution |
