@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: In progress — Chapters 05–06 have first Urdu editorial drafts, separate teacher keys, source registers and two original SVGs each. Chapters 07–08 remain outline-only. No chapter has been approved by qualified scholars; printed-source collation and review gates remain open.**
+**Status: In progress — Chapters 05–07 have first Urdu editorial drafts, separate teacher keys and source registers; each has two original SVGs. Chapter 08 remains outline-only. No chapter has been approved by qualified scholars; printed-source collation and review gates remain open.**
 
 ## Book Identity
 
@@ -52,11 +52,12 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 - [Volume II chapter index](chapters/README.md)
 - Chapter 05: first editorial draft, separate answer key, source register and original visuals.
 - Chapter 06: first editorial draft, separate answer key, source register and original visuals.
-- Chapters 07–08: outline-only.
+- Chapter 07: first editorial draft, separate answer key, source register and two original SVGs.
+- Chapter 08: outline-only.
 
 ## Source and Reference Requirements
 
-- **Qur'anic anchors (course level):** 1:1–7; 17:23–39; 31:12–19; 49:10–13; 55:1–78; 103:1–3; 112:1–4.
+- **Qur'anic anchors (course level):** 1:1–7; 17:1; 17:22–39; 31:12–19; 49:10–13; 55:1–78; 103:1–3; 112:1–4.
 - **Hadith source areas (course level):** Sahih al-Bukhari and Sahih Muslim, Fada'il al-Qur'an and Tafsir-related narrations; selected Hadith supporting the interpretation of the above themes.
 - **Relevant scholars:** al-Tabari, Ibn Kathir, al-Qurtubi, al-Nasafi, al-Baydawi, al-Suyuti, Naeemuddin Muradabadi, Muhammad Shafi.
 - **Supplementary reading:** *Jami al-Bayan*, *Tafsir Ibn Kathir*, *Khazain al-Irfan*, *Ma'ariful Qur'an* and *Tafsir al-Nasafi*.
