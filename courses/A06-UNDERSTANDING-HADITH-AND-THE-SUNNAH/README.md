@@ -2,30 +2,50 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A06
 
-This is the A06 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This workspace contains the authoritative course architecture, volume specifications, chapter outlines and consolidated chapter-generation blueprint. First-draft production has now begun for Volume I. Drafting status is tracked separately from source collation, scholarly approval and publication.
 
 ## Documents
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
+- [Course outline document](course_outline_document.md) — consolidated primary blueprint for all fourteen chapter manuscripts; consult before drafting any chapter
 - Volume specifications and chapter outlines:
-
-- [Volume I — Introduction to Hadith and Sunnah](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (6 chapter outlines)
-- [Volume II — Hadith methodology, authentication and research](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (8 chapter outlines)
+  - [Volume I — Introduction to Hadith and Sunnah](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (6 chapter outlines)
+  - [Volume II — Hadith methodology, authentication and research](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (8 chapter outlines)
+- [Volume I Chapter Index](books/VOLUME-01/chapters/README.md)
+- [Volume I Visual Asset Register](books/VOLUME-01/assets/README.md)
+- [Chapter 01 Source Register](books/VOLUME-01/reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md)
 
 ## Quick facts
 
 - Core textbook: *The Sunnah of the Prophet ﷺ: Hadith, Transmission, Understanding and Application*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 14–25; adult edition · Prerequisites: A02 and A03
-- Status: **Planned — architecture and outlines only**
+- Primary manuscript language: Urdu; Arabic for original religious texts with Urdu translation; English supplementary
+- Current A06 draft progress: 1 / 14 chapters; 1 / 14 separate answer keys; 2 original SVG visuals
+- Status: **First editorial draft started — source collation and review pending**
+
+## Current Volume I production
+
+**Chapter 01 — Why the Sunnah Matters** has a first Urdu editorial manuscript, separate teacher answer key, chapter-specific Qur'an/Hadith source register and two original SVG visuals embedded in the manuscript.
+
+Next chapter in sequence: **Chapter 02 — Hadith and Its Relationship With the Qur'an.**
 
 ## How to write a chapter here
 
-1. Read the course architecture for boundaries and the overlap register.
-2. Open the chapter's outline file for purpose, objectives, topics and sources.
-3. Verify every religious source through the approved register before writing.
-4. Follow the textbook template and editorial style guide.
-5. Submit for educational, editorial and scholarly review — no self-approval.
+1. Read course_outline_document.md first.
+2. Open the chapter's original outline file for its exact purpose, objectives, topics, questions and sources.
+3. Verify every Qur'anic and Hadith source through the chapter-specific register before using it as final evidence.
+4. Follow the Urdu-first language policy and keep original Arabic, Urdu translation, commentary and legal inference distinct.
+5. Create a separate teacher answer key and the two original visuals specified by the blueprint; embed the visuals in the manuscript.
+6. Record open edition, source and scholarly questions honestly.
+7. Submit for qualified Hadith / relevant subject, Urdu/Arabic, educational and safeguarding review — no AI or drafting workflow self-approves religious content.
+
+## Status definitions
+
+- **Drafted:** A meaningful instructional manuscript exists; review may remain open.
+- **Online locator checked:** A digital source has been located and inspected; printed-edition comparison is incomplete.
+- **Print-collated:** The exact selected printed edition and relevant text/page have been checked and recorded.
+- **Reviewed / Approved:** A named qualified reviewer completed the specified scope, with findings and version recorded.
+- **Published:** The approved final artifact is present in the designated release location.
+
+Never use “verified”, “approved” or “published” as a synonym for “drafted”.
