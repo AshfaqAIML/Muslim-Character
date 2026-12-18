@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">طہارت میں آسانی اور ذمہ داری</title><desc id="desc">پانی، عذر، صحت، رازداری اور مستند رہنمائی سے متعلق پانچ اصولوں کا تعلیمی کارڈ۔</desc>
+<rect width="1200" height="850" fill="#f5f7f4"/>
+<text x="600" y="78" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="40" fill="#173c36">طہارت میں آسانی اور ذمہ داری</text>
+<text x="600" y="125" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#5b6c66">عذر کو سمجھیں، حکم کی تصدیق کریں، غیر ضروری مشقت سے بچیں</text>
+<g font-family="sans-serif">
+<rect x="90" y="190" width="1020" height="100" rx="20" fill="#e3eee8" stroke="#638675" stroke-width="2"/>
+<circle cx="170" cy="240" r="32" fill="#638675"/><text x="170" y="250" text-anchor="middle" font-size="27" fill="#fff">1</text>
+<text x="240" y="232" font-size="28" fill="#1c4038">حقیقت معلوم کریں</text><text x="240" y="266" font-size="20" fill="#425a52">پانی، وقت، سفر اور عذر کی اصل صورت واضح کریں۔</text>
+<rect x="90" y="320" width="1020" height="100" rx="20" fill="#e8edf4" stroke="#7189a3" stroke-width="2"/>
+<circle cx="170" cy="370" r="32" fill="#7189a3"/><text x="170" y="380" text-anchor="middle" font-size="27" fill="#fff">2</text>
+<text x="240" y="362" font-size="28" fill="#263c53">صحت کا لحاظ رکھیں</text><text x="240" y="396" font-size="20" fill="#4b6075">علاج یا طبی ہدایت کے خلاف نقصان دہ قدم نہ اٹھائیں۔</text>
+<rect x="90" y="450" width="1020" height="100" rx="20" fill="#f4eadf" stroke="#b28a60" stroke-width="2"/>
+<circle cx="170" cy="500" r="32" fill="#b28a60"/><text x="170" y="510" text-anchor="middle" font-size="27" fill="#fff">3</text>
+<text x="240" y="492" font-size="28" fill="#553d27">شرائط کی تصدیق کریں</text><text x="240" y="526" font-size="20" fill="#6b543c">تیمم یا غسل کا حکم محض سہولت یا اندازے سے نہ لگائیں۔</text>
+<rect x="90" y="580" width="1020" height="100" rx="20" fill="#eee8f2" stroke="#9078a2" stroke-width="2"/>
+<circle cx="170" cy="630" r="32" fill="#9078a2"/><text x="170" y="640" text-anchor="middle" font-size="27" fill="#fff">4</text>
+<text x="240" y="622" font-size="28" fill="#493958">حیا اور رازداری قائم رکھیں</text><text x="240" y="656" font-size="20" fill="#62536d">حساس سوال نجی اور باوقار انداز میں پوچھیں۔</text>
+<rect x="90" y="710" width="1020" height="100" rx="20" fill="#e5ebee" stroke="#6c858e" stroke-width="2"/>
+<circle cx="170" cy="760" r="32" fill="#6c858e"/><text x="170" y="770" text-anchor="middle" font-size="27" fill="#fff">5</text>
+<text x="240" y="752" font-size="28" fill="#263e46">اہلِ علم سے رجوع کریں</text><text x="240" y="786" font-size="20" fill="#4d6268">مکمل واقعہ بتا کر مستند حنفی رہنمائی حاصل کریں۔</text>
+</g>
+</svg>
