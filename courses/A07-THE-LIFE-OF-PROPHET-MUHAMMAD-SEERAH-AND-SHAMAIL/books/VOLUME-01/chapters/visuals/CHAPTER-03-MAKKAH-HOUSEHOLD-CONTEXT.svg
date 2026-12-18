@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Makkah household and social context schematic</title>
+<desc id="desc">A symbolic, non-depictive schematic of a household, commercial activity and community setting in Makkah. It is not a reconstruction of the Prophet's home.</desc>
+<rect width="1200" height="760" fill="#f6f3e9"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#25364a">مکہ کا گھرانہ اور معاشرتی پس منظر</text>
+<text x="600" y="91" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#586777">Symbolic educational schematic · not a reconstruction of a historical house</text>
+<rect x="385" y="145" width="430" height="190" rx="16" fill="#e9dfca" stroke="#9d865d" stroke-width="4"/>
+<path d="M385 205 L600 115 L815 205" fill="#d8c49d" stroke="#9d865d" stroke-width="4"/>
+<rect x="550" y="245" width="100" height="90" fill="#fff" stroke="#9d865d" stroke-width="3"/>
+<text x="600" y="184" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25364a">گھرانہ</text>
+<text x="600" y="225" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#586777">محبت · اعتماد · مشورہ</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="70" y="390" width="300" height="155" rx="18" fill="#fff" stroke="#9d865d" stroke-width="3"/>
+<text x="220" y="435" font-size="25" font-weight="700" fill="#25364a">تجارت</text><text x="220" y="472" font-size="17" fill="#586777">قافلے اور کاروباری روابط</text><text x="220" y="505" font-size="15" fill="#80663e">Historical context</text>
+<rect x="450" y="390" width="300" height="155" rx="18" fill="#fff" stroke="#9d865d" stroke-width="3"/>
+<text x="600" y="435" font-size="25" font-weight="700" fill="#25364a">خاندان</text><text x="600" y="472" font-size="17" fill="#586777">ذمہ داری اور باہمی حقوق</text><text x="600" y="505" font-size="15" fill="#80663e">Ethical learning</text>
+<rect x="830" y="390" width="300" height="155" rx="18" fill="#fff" stroke="#9d865d" stroke-width="3"/>
+<text x="980" y="435" font-size="25" font-weight="700" fill="#25364a">معاشرہ</text><text x="980" y="472" font-size="17" fill="#586777">قریش اور مکہ کا ماحول</text><text x="980" y="505" font-size="15" fill="#80663e">Historical context</text>
+</g>
+<g stroke="#b49b70" stroke-width="4" fill="none"><path d="M450 335 L220 390"/><path d="M600 335 V390"/><path d="M750 335 L980 390"/></g>
+<rect x="115" y="615" width="970" height="85" rx="14" fill="#fff" stroke="#c8b994" stroke-width="2"/>
+<text x="600" y="649" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#586777">یہ خاکہ عمومی معاشرتی تعلقات سمجھانے کے لیے ہے۔</text>
+<text x="600" y="678" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#586777">اسے رسول اللہ ﷺ یا حضرت خدیجہ رضی اللہ عنہا کے گھر کی تاریخی تصویر یا تعمیراتی نقشہ نہ سمجھا جائے۔</text>
+</svg>
