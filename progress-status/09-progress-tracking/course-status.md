@@ -19,15 +19,15 @@
 | Planned core textbook volumes | 50 | Planned programme scope |
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
-| Manuscript workspaces with chapter drafts | 7 | A03, A05, YE-01, A02, YE-03, YE-04 and YE-05; A03 and YE-03 are paused |
-| Chapter manuscripts across these editions | 76 | 10 A03 + 13 A05 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
-| Separate chapter answer keys | 76 | Matching the 76 current chapter manuscripts |
-| Chapters not yet drafted in these seven editions | 9 | A03 has 10 / 12; A05 has 13 / 13; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
-| Books ready for publication | 0 | All seven manuscript workspaces have open quality or publication gates |
+| Manuscript workspaces with chapter drafts | 8 | A03, A05, A06, YE-01, A02, YE-03, YE-04 and YE-05; A03 and YE-03 are paused |
+| Chapter manuscripts across these workspaces | 77 | 10 A03 + 13 A05 + 1 A06 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
+| Separate chapter answer keys | 77 | Matching the 77 current chapter manuscripts |
+| Chapters not yet drafted in these eight workspaces | 22 | A03 has 10 / 12; A05 has 13 / 13; A06 has 1 / 14; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
+| Books ready for publication | 0 | All eight manuscript workspaces have open quality or publication gates |
 
 <text> </text>
 
-**Important:** The 76 drafted manuscripts represent first-draft work across seven different editions. They do not mean the chapters have passed scholarly review or that any book is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
+**Important:** The 77 drafted manuscripts represent first-draft work across eight course/edition workspaces. They do not mean the chapters have passed scholarly review or that any book is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
 
 ---
 
@@ -44,7 +44,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | [A03 — Understanding Islam](../../courses/A03-UNDERSTANDING-ISLAM/README.md) | 1 | Dedicated A03 workspace; Chapters 1–10 manuscripts, separate keys and original SVGs | 10 / 12 | Paused by owner; resume at Chapter 11; review required |
 | A04 — Qur'anic Sciences | 1 | No manuscript workspace found | 0 / planned | Planned |
 | [A05 — Tafsir and Thematic Study](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/README.md) | 3 | Volume I Chapters 01–04, Volume II Chapters 05–08 and Volume III Chapters 09–13 drafts, separate answer keys, source registers and twenty-six original SVGs | 13 / 13 | First-draft set complete; source and specialist review required |
-| A06 — Hadith and Sunnah | 2 | No manuscript workspace found | 0 / planned | Planned |
+| [A06 — Hadith and Sunnah](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/README.md) | 2 | Course outline document; Volume I Chapter 01 manuscript, separate answer key, source register and two original SVGs | 1 / 14 | First editorial draft; source collation and specialist review pending |
 | [A07 — Seerah and Shama'il](../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) | 3 | YE-03 child edition | 12 / 12 | In progress; 0 chapters planned |
 | A08 — Hanafi Fiqh | 3 | No manuscript workspace found | 0 / planned | Planned |
 
@@ -131,6 +131,20 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 **A05 content count:** 13 / 13 chapter manuscripts and 13 / 13 separate answer keys present; twenty-six original SVG teaching diagrams are registered for Chapters 01–13. Chapter source registers contain online Qur'an, Hadith and Tafsir locators only; printed-source collation, exact edition selection, specialist Tafsir / Aqidah / Hadith review and educational review remain open. The first-draft production pass is complete; A05 moves to source collation and review. The existing volume allocation remains a proposal pending curriculum-owner ratification.
 
 ---
+
+### A06 — Understanding Hadith and the Sunnah
+
+**School:** A · **Audience:** 14–25; adult edition · **Volumes:** 2 · **Planned chapters:** 14 · **Language:** Urdu-first.
+
+- [Open A06 course README](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/README.md)
+- [Open A06 course outline document](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/course_outline_document.md)
+- [Open Volume I chapter index](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/chapters/README.md)
+
+| Volume / Chapter | Title | Manuscript | Separate answer key | Source register | Content status |
+|---|---|---|---|---|---|
+| I / 01 | Why the Sunnah Matters | [Chapter 01](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/chapters/CHAPTER-01-WHY-THE-SUNNAH-MATTERS.md) | [Key](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Register](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md) | First editorial draft; online locators checked; printed collation and specialist review pending |
+
+**A06 content count:** 1 / 14 chapter manuscripts; 1 / 14 separate teacher answer keys; 2 original non-depictive SVG visuals. Printed-source collation, Hadith/Tafsir/Hanafi review, Urdu proofreading and educational review remain open. Next chapter: Volume I Chapter 02 — Hadith and Its Relationship With the Qur'an.
 
 ### YE-01 — My First Journey to Knowing Allah
 
@@ -341,7 +355,7 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 ## 7. Current production focus and next actions
 
-**Active workstream focus:** A05 — *Understanding the Qur'an: Tafsir and Thematic Study*, School A · Intermediate–Advanced · Ages 14–25. Its thirteen chapter first-draft set is now complete across the three planned volumes: 13/13 manuscripts, 13/13 separate answer keys, thirteen chapter source registers and twenty-six original non-depictive SVGs. The next A05 phase is printed-source collation, exact edition selection, specialist Tafsir / Aqidah / Hadith review, Urdu proofreading, educational review and assessment validation. The proposed volume allocation is not yet formally ratified. A03 is paused by owner direction at **10/12**; resume with Chapter 11 — عبادت، اخلاق اور معاشرتی ذمہ داری. YE-05 remains at 5/12; YE-04 has 12/12 first drafts and keys and is at review gates; YE-03 remains paused at its saved handover.
+**Active workstream focus:** A06 — *Understanding Hadith and the Sunnah*, School A · Intermediate–Advanced · Ages 14–25. Volume I Chapter 01 — Why the Sunnah Matters — now has a first Urdu editorial manuscript, separate teacher answer key, chapter-specific source register and two original embedded SVG visuals. A06 stands at 1/14 manuscripts and 1/14 answer keys. The current A06 phase is initial drafting; exact printed-source selection/collation, specialist Hadith / Tafsir / Hanafi review, Urdu proofreading, educational review and publication approval remain open. A05's 13/13 first-draft pass is complete and its next phase is printed-source collation and review. A03 is paused by owner direction at **10/12**; resume with Chapter 11 — عبادت، اخلاق اور معاشرتی ذمہ داری. YE-05 remains at 5/12; YE-04 has 12/12 first drafts and keys and is at review gates; YE-03 remains paused at its saved handover.
 
 1. Keep all thirteen A05 chapter titles and numbering unchanged. Treat the three-volume boundary allocation and Parts 1–3 as proposals until a curriculum-owner decision is recorded.
 2. Select and record exact Mushaf, Kanz-ul-Iman, Hadith and Tafsir printed editions; compare each referenced passage with the inspected edition. Online locators do not replace printed-edition collation.
@@ -361,5 +375,7 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 
 ## Latest update — 18 December 2026
+
+A06 Volume I Chapter 01 — Why the Sunnah Matters — first Urdu editorial manuscript, separate teacher answer key, chapter-specific Qur'an/Hadith source register and two original SVG visuals committed and embedded in the manuscript. A06 now stands at 1/14 manuscripts, 1/14 answer keys and 2 original visuals. Online source locators checked; exact printed editions, page collation, specialist Hadith/Tafsir/Hanafi review, Urdu proofreading and educational review remain open. Next: Volume I Chapter 02 — Hadith and Its Relationship With the Qur'an.
 
 A05 Chapter 13 — Building a Qur'an-Centred Life — Urdu first editorial draft, separate teacher answer key, chapter-specific Qur'an / Tafsir / Hadith source register and two original SVG visuals committed. A05 now has 13/13 manuscripts, 13/13 separate answer keys and 26 original visuals across Chapters 01–13; the first-draft pass is complete and the next phase is printed-source collation and review. Across the seven active editions there are 76 manuscripts, 76 separate answer keys and 9 chapters not yet drafted. Printed-source collation, qualified scholarly review and editorial / age-level review remain open.
