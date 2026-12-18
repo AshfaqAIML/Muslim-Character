@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 6
 - **Target Learner:** 14–25; adult edition
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** First editorial draft committed — online locators reviewed; printed collation and specialist review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: First editorial draft committed.** A first Urdu manuscript, separate teacher answer key, chapter source register and two original SVG teaching visuals are present. Online locators have been reviewed; printed-edition collation, specialist Hadith review, Urdu/Arabic proofreading and educational review remain pending. No qualified scholarly approval is implied.
 
 ## Chapter Purpose
 
@@ -22,7 +22,7 @@ Teach the anatomy of a hadith: isnad and matn, and how chains carry the religion
 By the end of this chapter, learners should be able to:
 
 - Identify the isnad and matn of any hadith.
-- Explain why Muslims alone chain their reports.
+- Explain the scholarly role and distinctive development of isnad without claiming that chains of transmission exist only in Muslim traditions.
 - Read a hadith with its chain aloud with correct names.
 
 ## Topics and Subtopics
@@ -80,8 +80,8 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 ## Visual Resources
 
-- Isnad-matn anatomy diagram
-- Chain-reading practice sheet
+- Isnad-matn anatomy diagram: [A06-V01-CH06-ISNAD-MATN-ANATOMY.svg](../assets/A06-V01-CH06-ISNAD-MATN-ANATOMY.svg)
+- Chain-reading practice sheet: [A06-V01-CH06-CHAIN-READING-PRACTICE.svg](../assets/A06-V01-CH06-CHAIN-READING-PRACTICE.svg)
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
