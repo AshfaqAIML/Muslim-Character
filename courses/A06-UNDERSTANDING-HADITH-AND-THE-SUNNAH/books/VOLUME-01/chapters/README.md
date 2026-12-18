@@ -3,7 +3,7 @@
 **Volume:** I — Introduction to Hadith and Sunnah  
 **Course:** A06 — Understanding Hadith and the Sunnah  
 **Planned chapters in this volume:** 6  
-**Current content stage:** 5 / 6 first-draft manuscripts and separate teacher answer keys
+**Current content stage:** 6 / 6 first-draft manuscripts and separate teacher answer keys
 
 | Chapter | Title | Manuscript | Separate teacher answer key | Source register | Status |
 |---:|---|---|---|---|---|
@@ -12,7 +12,7 @@
 | 03 | The Prophet's Companions as Transmitters | [Chapter 03](./CHAPTER-03-THE-PROPHETS-COMPANIONS-AS-TRANSMITTERS.md) | [Answer key](./answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-03-SOURCE-REGISTER_v1.0.md) | First editorial draft; online locators checked; printed collation and specialist review pending |
 | 04 | The Early Preservation of Hadith | [Chapter 04](./CHAPTER-04-THE-EARLY-PRESERVATION-OF-HADITH.md) | [Answer key](./answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-04-SOURCE-REGISTER_v1.0.md) | First editorial draft; online locators checked; printed collation and historical/specialist review pending |
 | 05 | The Development of Hadith Collections | [Chapter 05](./CHAPTER-05-THE-DEVELOPMENT-OF-HADITH-COLLECTIONS.md) | [Answer key](./answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-05-SOURCE-REGISTER_v1.0.md) | First editorial draft; online source review recorded; printed collation and specialist review pending |
-| 06 | The Sanad and Matn | Planned | Planned | Planned | Outline only |
+| 06 | The Sanad and Matn | [Chapter 06](./CHAPTER-06-THE-SANAD-AND-MATN.md) | [Answer key](./answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](../reviews/CHAPTER-06-SOURCE-REGISTER_v1.0.md) | First editorial draft; digital Bukhari 1 locator reviewed; printed collation and specialist review pending |
 
 ## Chapter 01 supporting records
 
@@ -44,6 +44,12 @@
 - [Chapter 05 source register](../reviews/CHAPTER-05-SOURCE-REGISTER_v1.0.md)
 - [Musnad–musannaf comparison](../assets/A06-V01-CH05-MUSNAD-MUSANNAF-COMPARISON.svg)
 - [Six Books reference chart](../assets/A06-V01-CH05-SIX-BOOKS-REFERENCE-CHART.svg)
+
+## Chapter 06 supporting records
+
+- [Chapter 06 source register](../reviews/CHAPTER-06-SOURCE-REGISTER_v1.0.md)
+- [Sanad–matn anatomy diagram](../assets/A06-V01-CH06-ISNAD-MATN-ANATOMY.svg)
+- [Chain-reading practice sheet](../assets/A06-V01-CH06-CHAIN-READING-PRACTICE.svg)
 
 ## Drafting and review rule
 
