@@ -6,7 +6,7 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** B01 — Akhlaq; B02 — Adab  
 **Last updated:** 18 December 2026  
-**Overall status:** IN PROGRESS — CHAPTERS 1–4 FIRST DRAFTS CREATED
+**Overall status:** IN PROGRESS — CHAPTERS 1–5 FIRST DRAFTS CREATED
 
 ## Deliverable status
 
@@ -24,13 +24,16 @@
 | Chapter 3 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md |
 | Chapter 4 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-04-RESPECT-PARENTS-ELDERS-FAMILY.md |
 | Chapter 4 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md |
+| Chapter 5 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.md |
+| Chapter 5 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md |
 | Chapter 1 visual | CREATED — ORIGINAL SVG | assets/YE05-CH01-AKHLAQ-AND-ADAB.svg |
 | Chapter 2 visual | CREATED — ORIGINAL SVG | assets/YE05-CH02-PROPHET-EXCELLENT-CHARACTER.svg |
 | Chapter 3 visual | CREATED — ORIGINAL SVG | assets/YE05-CH03-TRUTHFULNESS-PROMISES-TRUST.svg |
 | Chapter 4 visual | CREATED — ORIGINAL SVG | assets/YE05-CH04-RESPECT-PARENTS-ELDERS-FAMILY.svg |
+| Chapter 5 visual | CREATED — ORIGINAL SVG | assets/YE05-CH05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.svg |
 | Visual asset register | CREATED | assets/README.md |
-| Chapters 5–12 | PLANNED | See proposed TOC |
-| Separate answer keys 5–12 | PLANNED | One teacher-facing key per chapter |
+| Chapters 6–12 | PLANNED | See proposed TOC |
+| Separate answer keys 6–12 | PLANNED | One teacher-facing key per chapter |
 | Remaining original visuals | PLANNED | Add where visuals improve understanding |
 | Printed-source selection | NOT STARTED | Exact Mushaf, Kanz-ul-Iman and Hadith editions not selected |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
@@ -40,11 +43,11 @@
 
 ## Content count
 
-**4 / 12** chapter manuscripts drafted; **4 / 12** separate answer keys present; **4** original non-depictive SVG visuals created. Eight chapters remain planned.
+**5 / 12** chapter manuscripts drafted; **5 / 12** separate answer keys present; **5** original non-depictive SVG visuals created. Seven chapters remain planned.
 
 ## Next production sequence
 
-1. Draft Chapter 5 — استاد، علم اور اسکول کے آداب — with a complete Urdu lesson, separate answer key and original non-depictive visual.
+1. Draft Chapter 6 — گفتگو، سلام اور زبان کی حفاظت — with a complete Urdu lesson, separate answer key and original non-depictive visual.
 2. Continue the 12-chapter sequence while recording exact online source locators and unresolved source checks.
 3. Complete a child-level Urdu consistency pass, then collate every Qur'anic and Hadith quotation against selected printed editions.
 4. Obtain qualified scholarly review, age-suitability and safeguarding review, and assessment review.
