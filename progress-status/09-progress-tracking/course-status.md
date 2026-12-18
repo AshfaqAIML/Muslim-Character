@@ -20,14 +20,14 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 8 | A03, A05, A06, YE-01, A02, YE-03, YE-04 and YE-05; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 79 | 10 A03 + 13 A05 + 3 A06 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
-| Separate chapter answer keys | 79 | Matching the 79 current chapter manuscripts |
-| Chapters not yet drafted in these eight workspaces | 20 | A03 has 10 / 12; A05 has 13 / 13; A06 has 3 / 14; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
+| Chapter manuscripts across these workspaces | 80 | 10 A03 + 13 A05 + 4 A06 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
+| Separate chapter answer keys | 80 | Matching the 80 current chapter manuscripts |
+| Chapters not yet drafted in these eight workspaces | 19 | A03 has 10 / 12; A05 has 13 / 13; A06 has 4 / 14; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
 | Books ready for publication | 0 | All eight manuscript workspaces have open quality or publication gates |
 
 <text> </text>
 
-**Important:** The 79 drafted manuscripts represent first-draft work across eight course/edition workspaces. They do not mean the chapters have passed scholarly review or that any book is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
+**Important:** The 80 drafted manuscripts represent first-draft work across eight course/edition workspaces. They do not mean the chapters have passed scholarly review or that any book is publication-ready. The larger 36-course curriculum remains a proposed programme, not 36 completed textbooks.
 
 ---
 
@@ -44,7 +44,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | [A03 — Understanding Islam](../../courses/A03-UNDERSTANDING-ISLAM/README.md) | 1 | Dedicated A03 workspace; Chapters 1–10 manuscripts, separate keys and original SVGs | 10 / 12 | Paused by owner; resume at Chapter 11; review required |
 | A04 — Qur'anic Sciences | 1 | No manuscript workspace found | 0 / planned | Planned |
 | [A05 — Tafsir and Thematic Study](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/README.md) | 3 | Volume I Chapters 01–04, Volume II Chapters 05–08 and Volume III Chapters 09–13 drafts, separate answer keys, source registers and twenty-six original SVGs | 13 / 13 | First-draft set complete; source and specialist review required |
-| [A06 — Hadith and Sunnah](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/README.md) | 2 | Course outline document; Volume I Chapters 01–03 manuscripts, separate answer keys, source registers and six original SVGs | 3 / 14 | First editorial drafts; source collation and specialist review pending |
+| [A06 — Hadith and Sunnah](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/README.md) | 2 | Course outline document; Volume I Chapters 01–04 manuscripts, separate answer keys, source registers and eight original SVGs | 4 / 14 | First editorial drafts; source collation and specialist review pending |
 | [A07 — Seerah and Shama'il](../../courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/README.md) | 3 | YE-03 child edition | 12 / 12 | In progress; 0 chapters planned |
 | A08 — Hanafi Fiqh | 3 | No manuscript workspace found | 0 / planned | Planned |
 
@@ -145,8 +145,9 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | I / 01 | Why the Sunnah Matters | [Chapter 01](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/chapters/CHAPTER-01-WHY-THE-SUNNAH-MATTERS.md) | [Key](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Register](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md) | First editorial draft; online locators checked; printed collation and specialist review pending |
 | I / 02 | Hadith and Its Relationship With the Qur'an | [Chapter 02](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/chapters/CHAPTER-02-HADITH-AND-ITS-RELATIONSHIP-WITH-THE-QURAN.md) | [Key](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Register](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/reviews/CHAPTER-02-SOURCE-REGISTER_v1.0.md) | First editorial draft; online locators checked; printed collation and specialist review pending |
 | I / 03 | The Prophet's Companions as Transmitters | [Chapter 03](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/chapters/CHAPTER-03-THE-PROPHETS-COMPANIONS-AS-TRANSMITTERS.md) | [Key](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Register](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/reviews/CHAPTER-03-SOURCE-REGISTER_v1.0.md) | First editorial draft; online locators checked; printed collation and specialist review pending |
+| I / 04 | The Early Preservation of Hadith | [Chapter 04](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/chapters/CHAPTER-04-THE-EARLY-PRESERVATION-OF-HADITH.md) | [Key](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Register](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/books/VOLUME-01/reviews/CHAPTER-04-SOURCE-REGISTER_v1.0.md) | First editorial draft; online locators checked; printed collation and historical/specialist review pending |
 
-**A06 content count:** 3 / 14 chapter manuscripts; 3 / 14 separate teacher answer keys; 6 original non-depictive SVG visuals. Printed-source collation, Hadith/Tafsir/Hanafi and historical review, Urdu proofreading and educational review remain open. Next chapter: Volume I Chapter 04 — The Early Preservation of Hadith.
+**A06 content count:** 4 / 14 chapter manuscripts; 4 / 14 separate teacher answer keys; 8 original non-depictive SVG visuals. Printed-source collation, Hadith and historical review, Arabic/Urdu proofreading and educational review remain open. Next chapter: Volume I Chapter 05 — The Development of Hadith Collections.
 
 ### YE-01 — My First Journey to Knowing Allah
 
