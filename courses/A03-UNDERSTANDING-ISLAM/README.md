@@ -11,7 +11,7 @@
 
 ## موجودہ حیثیت
 
-A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ابواب کے منظور شدہ catalogue sequence کے مطابق ابتدائی تعلیمی ڈھانچا تیار کیا گیا ہے۔ پہلے باب **مسلمان ہونے کا مطلب کیا ہے؟** کا اردو اداریاتی مسودہ، الگ استاد کی جوابی کلید اور اصل غیر تصویری SVG خاکہ شامل ہیں۔
+A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ابواب کے منظور شدہ catalogue sequence کے مطابق ابتدائی تعلیمی ڈھانچا تیار کیا گیا ہے۔ ابواب 1–7 کے اردو اداریاتی مسودے، الگ استاد کی جوابی کلیدیں اور اصل غیر تصویری SVG خاکے شامل ہیں۔
 
 یہ پہلا اداریاتی مسودہ ہے، حتمی نصابی یا علمی منظوری نہیں۔ قرآن و حدیث کے آن لائن مقامات ابتدائی طور پر درج ہیں؛ منتخب مطبوعہ مصادر سے مقابلہ، اہلِ علم کی نظرِ ثانی، اردو تدوین اور تعلیمی جائزہ باقی ہیں۔
 
@@ -56,6 +56,9 @@ A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ا�
 - [Chapter 6 — شریعت: انسانی زندگی کے لیے الٰہی رہنمائی](./chapters/CHAPTER-06-SHARIAH-DIVINE-GUIDANCE.md)
 - [Chapter 6 teacher answer key](./chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
 - [Chapter 6 visual — Shariah and its fields](./assets/A03-CH06-SHARIAH-GUIDANCE.svg)
+- [Chapter 7 — فقہ: اسلامی احکام کو سمجھنا اور ان کا اطلاق](./chapters/CHAPTER-07-FIQH-UNDERSTANDING-ISLAMIC-RULINGS.md)
+- [Chapter 7 teacher answer key](./chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Chapter 7 visual — Fiqh and understanding rulings](./assets/A03-CH07-FIQH-UNDERSTANDING-RULINGS.svg)
 - [Visual asset register](./assets/README.md)
 
 ## Teaching and age adaptation
@@ -89,7 +92,7 @@ A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ا�
 
 Continue the twelve chapters in the [chapter index](./chapters/README.md) in the same order as the Master Curriculum Catalogue. Each chapter requires a full Urdu manuscript, a separate teacher-facing answer key, chapter-end references and an original non-depictive visual where it improves learning.
 
-**Next chapter:** Chapter 7 — فقہ: اسلامی احکام کو سمجھنا اور ان کا اطلاق.
+**Next chapter:** Chapter 8 — اہلِ سنت مسلمان فقہی مذاہب کی پیروی کیوں کرتے ہیں؟
 
 
 ## Architecture documents (planning)

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">فقہ: شرعی رہنمائی کو سمجھنے کا علمی راستہ</title>
+  <desc id="desc">تعلیمی خاکہ جس میں شریعت کی الٰہی رہنمائی، قرآن و سنت اور دیگر اصولی مباحث، اہل علم کا منظم فہم، عملی فقہی رہنمائی اور عام طالب علم کا اہل علم سے رجوع دکھایا گیا ہے۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7fafc"/>
+      <stop offset="1" stop-color="#edf3f7"/>
+    </linearGradient>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#183b56"/>
+      <stop offset="1" stop-color="#285b70"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#607d8b"/>
+    </marker>
+    <style>
+      .rtl{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic","Arial",sans-serif;direction:rtl;unicode-bidi:plaintext}
+      .heading{font-size:34px;font-weight:700;fill:#fff}
+      .sub{font-size:19px;fill:#dbe8ef}
+      .boxhead{font-size:25px;font-weight:700;fill:#19384d}
+      .body{font-size:19px;fill:#314b5c}
+      .small{font-size:16px;fill:#536b78}
+      .line{stroke:#607d8b;stroke-width:4;fill:none;marker-end:url(#arrow)}
+      .card{stroke:#c6d5dd;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1200" height="820" rx="28" fill="url(#bg)"/>
+  <rect x="28" y="26" width="1144" height="126" rx="22" fill="url(#navy)"/>
+  <text x="600" y="79" text-anchor="middle" class="rtl heading">فقہ: شرعی رہنمائی کو سمجھنے کا علمی راستہ</text>
+  <text x="600" y="117" text-anchor="middle" class="rtl sub">وحی کی بنیاد · اہلِ علم کا منظم فہم · ذمہ دارانہ عمل</text>
+
+  <rect x="380" y="184" width="440" height="90" rx="18" fill="#fff" class="card"/>
+  <text x="600" y="222" text-anchor="middle" class="rtl boxhead">شریعت</text>
+  <text x="600" y="251" text-anchor="middle" class="rtl body">اللہ تعالیٰ کی عطا کردہ دینی ہدایت</text>
+
+  <path d="M600 274 V315" class="line"/>
+  <rect x="90" y="326" width="1020" height="142" rx="20" fill="#fff" class="card"/>
+  <text x="600" y="365" text-anchor="middle" class="rtl boxhead">بنیادی دلائل اور فقہی اصول</text>
+  <rect x="125" y="388" width="210" height="58" rx="13" fill="#e8f1f6" stroke="#b8cbd6"/>
+  <rect x="365" y="388" width="210" height="58" rx="13" fill="#e8f1f6" stroke="#b8cbd6"/>
+  <rect x="625" y="388" width="210" height="58" rx="13" fill="#f0eee7" stroke="#d4ccb8"/>
+  <rect x="865" y="388" width="210" height="58" rx="13" fill="#f0eee7" stroke="#d4ccb8"/>
+  <text x="230" y="426" text-anchor="middle" class="rtl boxhead">قرآنِ کریم</text>
+  <text x="470" y="426" text-anchor="middle" class="rtl boxhead">سنتِ رسول ﷺ</text>
+  <text x="730" y="426" text-anchor="middle" class="rtl boxhead">اجماع</text>
+  <text x="970" y="426" text-anchor="middle" class="rtl boxhead">قیاس</text>
+
+  <path d="M600 468 V510" class="line"/>
+  <rect x="250" y="520" width="700" height="112" rx="19" fill="#e4f0ed" stroke="#b2cec5" stroke-width="2"/>
+  <text x="600" y="563" text-anchor="middle" class="rtl boxhead">اہلِ علم کا منظم علمی فہم</text>
+  <text x="600" y="599" text-anchor="middle" class="rtl body">زبان · سیاق · دلائل کا تقابل · اصولِ استنباط · مسئلے کے حقائق</text>
+
+  <path d="M600 632 V672" class="line"/>
+  <rect x="90" y="680" width="490" height="92" rx="18" fill="#183b56"/>
+  <text x="335" y="720" text-anchor="middle" class="rtl heading" style="font-size:27px">فقہ</text>
+  <text x="335" y="750" text-anchor="middle" class="rtl sub">عملی شرعی احکام کا علمی فہم</text>
+  <rect x="620" y="680" width="490" height="92" rx="18" fill="#fff" stroke="#b9cbd4" stroke-width="2"/>
+  <text x="865" y="720" text-anchor="middle" class="rtl boxhead">طالب علم اور عام مسلمان</text>
+  <text x="865" y="750" text-anchor="middle" class="rtl body">سیکھے · اپنی حد پہچانے · اہلِ علم سے رجوع کرے</text>
+  <path d="M580 726 H618" stroke="#607d8b" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <text x="600" y="800" text-anchor="middle" class="rtl small">یہ تعلیمی خاکہ ہے؛ ہر مسئلے کے استنباط کی مکمل تفصیل یا کسی مخصوص فتویٰ کی نمائندگی نہیں کرتا۔</text>
+</svg>
