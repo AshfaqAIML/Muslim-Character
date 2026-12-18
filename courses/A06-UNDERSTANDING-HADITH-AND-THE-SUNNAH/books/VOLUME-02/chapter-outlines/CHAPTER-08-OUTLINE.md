@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 8
 - **Target Learner:** 14–25; adult edition
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** First editorial draft committed — online source locators reviewed; print collation and specialist review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: First editorial draft committed.** A first Urdu manuscript, separate teacher answer key, chapter source register and two original SVG teaching visuals are present. Online source locators have been reviewed; exact printed-edition collation, specialist Hadith/fiqh review, Urdu/Arabic proofreading and educational review remain pending. No qualified scholarly approval is implied.
 
 ## Chapter Purpose
 
@@ -23,7 +23,7 @@ By the end of this chapter, learners should be able to:
 
 - State the conditions of sahih and hasan.
 - Explain da'if and its degrees.
-- Apply grading rules to sample hadiths.
+- Match prepared Hadith examples to supplied, source-attributed scholarly explanations; do not independently certify reports.
 
 ## Topics and Subtopics
 
@@ -74,8 +74,8 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 ## Visual Resources
 
-- Grading conditions checklist
-- Grade spectrum diagram
+- Grading conditions checklist: [A06-V02-CH08-SAHIH-CONDITIONS-CHECKLIST.svg](../assets/A06-V02-CH08-SAHIH-CONDITIONS-CHECKLIST.svg)
+- Grade map distinguishing accepted grades, variable weakness and fabricated attribution: [A06-V02-CH08-GRADE-SPECTRUM.svg](../assets/A06-V02-CH08-GRADE-SPECTRUM.svg)
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
