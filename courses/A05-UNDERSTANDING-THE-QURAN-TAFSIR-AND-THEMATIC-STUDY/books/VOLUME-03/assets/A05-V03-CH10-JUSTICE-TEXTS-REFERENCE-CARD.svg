@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="930" viewBox="0 0 1200 930" role="img" aria-labelledby="title desc">
+  <title id="title">انصاف کے قرآنی اصول — حوالہ کارڈ</title>
+  <desc id="desc">اردو زبان میں چھ اصولوں کا تعلیمی کارڈ: اپنے خلاف بھی عدل، دشمنی کے باوجود عدل، انسانی تکریم، تضحیک سے اجتناب، جان و مال کا تحفظ، اور عدل کے ساتھ احسان۔ ہر اصول کے ساتھ قرآنی حوالہ درج ہے۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#e8eef5"/></linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#12334a"/><stop offset="1" stop-color="#245d64"/></linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#102a43" flood-opacity=".12"/></filter>
+  </defs>
+  <rect width="1200" height="930" rx="30" fill="url(#bg)"/>
+  <rect x="28" y="28" width="1144" height="165" rx="24" fill="url(#head)"/>
+  <text x="600" y="94" fill="#fff" font-size="42" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl">انصاف کے قرآنی اصول</text>
+  <text x="600" y="145" fill="#dce9ed" font-size="22" font-family="Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl">باب دہم — انصاف، رحمت اور انسانی وقار</text>
+  <g filter="url(#shadow)">
+    <rect x="45" y="225" width="535" height="185" rx="20" fill="#ffffff"/>
+    <rect x="620" y="225" width="535" height="185" rx="20" fill="#ffffff"/>
+    <rect x="45" y="435" width="535" height="185" rx="20" fill="#ffffff"/>
+    <rect x="620" y="435" width="535" height="185" rx="20" fill="#ffffff"/>
+    <rect x="45" y="645" width="535" height="185" rx="20" fill="#ffffff"/>
+    <rect x="620" y="645" width="535" height="185" rx="20" fill="#ffffff"/>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl">
+    <circle cx="92" cy="270" r="24" fill="#d8eee9"/><text x="92" y="279" font-size="24" fill="#145b52" direction="ltr">١</text>
+    <text x="315" y="285" font-size="30" fill="#17324d">اپنے خلاف بھی انصاف</text>
+    <text x="315" y="338" font-size="21" fill="#475569">رشتہ اور ذاتی فائدہ حق کو نہ بدلیں</text>
+    <text x="315" y="380" font-size="20" fill="#16645b" direction="ltr">النساء 4:135</text>
+
+    <circle cx="667" cy="270" r="24" fill="#d8eee9"/><text x="667" y="279" font-size="24" fill="#145b52" direction="ltr">٢</text>
+    <text x="890" y="285" font-size="30" fill="#17324d">دشمنی کے باوجود عدل</text>
+    <text x="890" y="338" font-size="21" fill="#475569">نفرت ناانصافی کا جواز نہیں</text>
+    <text x="890" y="380" font-size="20" fill="#16645b" direction="ltr">المائدہ 5:8</text>
+
+    <circle cx="92" cy="480" r="24" fill="#e6e5f7"/><text x="92" y="489" font-size="24" fill="#514b86" direction="ltr">٣</text>
+    <text x="315" y="495" font-size="30" fill="#17324d">انسانی تکریم</text>
+    <text x="315" y="548" font-size="21" fill="#475569">بنی آدم کی عزت کا احترام</text>
+    <text x="315" y="590" font-size="20" fill="#514b86" direction="ltr">بنی اسرائیل 17:70</text>
+
+    <circle cx="667" cy="480" r="24" fill="#e6e5f7"/><text x="667" y="489" font-size="24" fill="#514b86" direction="ltr">٤</text>
+    <text x="890" y="495" font-size="30" fill="#17324d">تضحیک سے اجتناب</text>
+    <text x="890" y="548" font-size="21" fill="#475569">مذاق، عیب جوئی اور برے القاب سے بچیں</text>
+    <text x="890" y="590" font-size="20" fill="#514b86" direction="ltr">الحجرات 49:11</text>
+
+    <circle cx="92" cy="690" r="24" fill="#f7e8d8"/><text x="92" y="699" font-size="24" fill="#8a5725" direction="ltr">٥</text>
+    <text x="315" y="705" font-size="30" fill="#17324d">جان اور مال کا تحفظ</text>
+    <text x="315" y="758" font-size="21" fill="#475569">ناحق قتل اور ناجائز مال خوری سے بچیں</text>
+    <text x="315" y="800" font-size="20" fill="#8a5725" direction="ltr">17:33 · 4:29</text>
+
+    <circle cx="667" cy="690" r="24" fill="#f7e8d8"/><text x="667" y="699" font-size="24" fill="#8a5725" direction="ltr">٦</text>
+    <text x="890" y="705" font-size="30" fill="#17324d">عدل کے ساتھ احسان</text>
+    <text x="890" y="758" font-size="21" fill="#475569">حق ادا کریں؛ اصلاح اور نرمی کا راستہ رکھیں</text>
+    <text x="890" y="800" font-size="20" fill="#8a5725" direction="ltr">النحل 16:90 · الشوریٰ 42:40</text>
+  </g>
+  <text x="600" y="885" fill="#64748b" font-size="17" font-family="Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl">تعلیمی حوالہ کارڈ — آیات کے مفہوم کی تفصیل کے لیے اصل متن اور معتبر تفسیر کی طرف رجوع کریں</text>
+</svg>
