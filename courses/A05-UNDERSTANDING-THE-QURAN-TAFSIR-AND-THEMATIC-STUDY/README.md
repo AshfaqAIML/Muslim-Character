@@ -2,10 +2,7 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A05
 
-This is the A05 course workspace. The first Urdu-first editorial drafts for **Volume I,
-Chapters 01–04** have been committed, each with a separate teacher answer key and
-chapter-specific source register. Eight original non-depictive SVG diagrams are registered
-for the four chapters. The remaining nine chapters are still outline-only. None of the
+This is the A05 course workspace. The first Urdu-first editorial drafts for **Volume I, Chapters 01–04, and Volume II, Chapter 05** have been committed, each with a separate teacher answer key and chapter-specific source register. Ten original non-depictive SVG diagrams are registered across the five chapters. The remaining eight chapters are still outline-only. None of the
 drafts has been collated against selected printed editions, reviewed by qualified specialists,
 or approved for publication.
 
@@ -25,7 +22,10 @@ or approved for publication.
   - [Chapter 03 source register](books/VOLUME-01/reviews/CHAPTER-03-SOURCE-REGISTER_v1.0.md)
   - [Chapter 04 manuscript](books/VOLUME-01/chapters/CHAPTER-04-SURAH-AL-ASR-TIME-FAITH-AND-HUMAN-SUCCESS.md) · [separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
   - [Chapter 04 source register](books/VOLUME-01/reviews/CHAPTER-04-SOURCE-REGISTER_v1.0.md) · [visual asset register](books/VOLUME-01/assets/README.md)
-- [Volume II — Prophets, communities, ethics and society](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (4 chapter outlines)
+- [Volume II — Prophets, communities, ethics and society](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapter 05 first draft; Chapters 06–08 outline-only)
+  - [Volume II chapter index](books/VOLUME-02/chapters/README.md)
+  - [Chapter 05 manuscript](books/VOLUME-02/chapters/CHAPTER-05-SURAH-AL-HUJURAT-SOCIETY-MANNERS-AND-BROTHERHOOD.md) · [separate answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+  - [Chapter 05 source register](books/VOLUME-02/reviews/CHAPTER-05-SOURCE-REGISTER_v1.0.md) · [Volume II visual asset register](books/VOLUME-02/assets/README.md)
 - [Volume III — Thematic Tafsir and contemporary application](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (5 chapter outlines)
 
 ## Quick facts
@@ -33,7 +33,7 @@ or approved for publication.
 - Core textbook: *Understanding the Qur'an: A Guided Journey Through Its Teachings and Message*
 - Planned volumes: 3 · Planned chapters: 13
 - Target age: 14–25; adult edition · Prerequisites: A04 recommended
-- Current manuscript status: **In progress — 4 / 13 first-draft chapters and separate answer keys**
+- Current manuscript status: **In progress — 5 / 13 first-draft chapters and separate answer keys**
 
 ## How to write a chapter here
 
