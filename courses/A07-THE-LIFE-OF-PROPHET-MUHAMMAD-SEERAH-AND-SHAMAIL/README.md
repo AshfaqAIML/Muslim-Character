@@ -2,7 +2,7 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A07
 
-This is the A07 course architecture and manuscript workspace. Chapters 01–04 now have first editorial drafts, separate answer keys, initial source registers and two original SVG visuals each. These are working drafts, not scholar-approved or publication-ready material.
+This is the A07 course architecture and manuscript workspace. Chapters 01–05 now have first editorial drafts, separate answer keys, initial source registers and two original SVG visuals each. These are working drafts, not scholar-approved or publication-ready material.
 
 ## Documents
 
