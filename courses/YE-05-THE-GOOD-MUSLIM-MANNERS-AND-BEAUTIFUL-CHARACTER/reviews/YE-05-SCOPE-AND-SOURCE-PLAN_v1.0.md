@@ -1,0 +1,81 @@
+# YE-05 — Scope and Source Plan
+
+**Book:** *The Good Muslim: Manners and Beautiful Character*  
+**Urdu working title:** اچھا مسلمان: اخلاق اور بہترین آداب  
+**Pathway:** Young Explorers · Ages 7–10  
+**Proposed parent-course alignment:** B01 — Akhlaq; B02 — Adab  
+**Status:** INITIAL SCOPE AND ONLINE LOCATOR PLAN — NOT SCHOLAR-APPROVED
+
+## Scope boundaries
+
+YE-05 is the child-level book for Akhlaq and Adab in the Young Explorers pathway. It introduces character virtues and everyday manners through situations children can recognise.
+
+The book should:
+
+- Encourage truthful, kind, fair, patient and respectful conduct.
+- Use the Prophet ﷺ as the model of excellent character through authentic, appropriately contextualised sources.
+- Teach manners at home, school, with friends, neighbours, guests and in public spaces.
+- Include compassionate care for animals and the environment.
+- Introduce safe and responsible online communication.
+- Distinguish correct religious evidence from editorial examples and classroom activities.
+
+The book should not:
+
+- Replace the full B01 textbook on Akhlaq or the full B02 textbook on Adab.
+- Repeat YE-03's Seerah narratives; it may refer to the Prophet's character and link to YE-03.
+- Repeat YE-04's Aqeedah lessons or YE-06's detailed worship and Taharah instruction.
+- Replace YE-07 family education or YE-08 community service.
+- Introduce advanced Tazkiyah concepts intended for older learners (B03 is planned for ages 14+).
+- Use character education to silence children, demand personal disclosures, or excuse abuse.
+
+## Working distinction between Akhlaq and Adab
+
+For teaching purposes, this book often uses **Akhlaq** for qualities of character and **Adab** for respectful conduct in particular situations. The terms are closely related and overlap; this is a helpful age-level structure, not a rigid scholarly boundary. Chapters will connect inner values with visible choices, while avoiding the claim that one can reliably judge a person's heart from a single action.
+
+## Planned source families
+
+| Chapter | Expected source families | Verification caution |
+|---:|---|---|
+| 01 | Qur'an 68:4; Qur'an 16:90; Sahih al-Bukhari 6035; Sahih Muslim 2553a | Use the Hadith wording with correct reference and context; label Urdu as explanatory meaning, not a published translation. |
+| 02 | Qur'an 33:21; 68:4; selected Sahih reports on the Prophet's kindness and character | Do not retell YE-03 or invent scenes/dialogue; no depiction of the Prophet ﷺ. |
+| 03 | Qur'an 9:119; 17:34; selected Sahih reports on truthfulness and trust | Verify report wording and context; do not teach children to disclose private information to unsafe people. |
+| 04 | Qur'an 17:23–24; 31:14–15; selected reports on kindness to parents and family | Teach kindness without demanding compliance with harmful or unlawful instructions; avoid taking up YE-07's full family-rights scope. |
+| 05 | Qur'an 20:114; 58:11; selected reports on seeking knowledge and respect for teachers | Avoid inventing a Hadith about a teacher's absolute authority; respect is mutual and safeguarding applies. |
+| 06 | Qur'an 49:11–12; 31:19; selected reports on good speech, greetings and restraint | Explain mockery and backbiting simply; do not invite children to name or expose peers. |
+| 07 | Qur'an 4:36; 24:27–28; selected reports on neighbours, guests and visiting | Verify each report; respect household privacy and consent. |
+| 08 | Qur'an 21:107; selected authentic reports on mercy and kindness to animals | Do not anthropomorphise animals or add unsourced stories; emphasise gentle, safe care. |
+| 09 | Qur'an 16:90; 49:13; selected reports on justice and not harming others | Avoid implying fairness means treating unequal situations identically; use age-appropriate examples. |
+| 10 | Qur'an 2:153; 14:7; 31:18; selected reports on patience, gratitude and humility | Avoid telling children to hide distress; gratitude and patience can coexist with asking for help. |
+| 11 | Qur'an 3:134; 41:34; selected reports on anger and forgiveness | Teach safe calming, apology and repair; forgiveness must not be used to force a child to remain in danger. |
+| 12 | Qur'an 17:36; 24:27–28; 49:6; selected reliable reports on responsibility and manners | Digital examples must be age-appropriate; avoid collecting children's private online account details. |
+
+## Primary locators for Chapter 1
+
+1. **Qur'an 68:4** — Allah describes the Prophet ﷺ as possessing magnificent character. Online locator: [Qur'an 68:4](https://quran.com/68/4). This is the chapter's principal Qur'anic reference for Prophetic character.
+2. **Qur'an 16:90** — commands justice, good conduct and giving to relatives, and forbids wrongdoing and aggression. Online locator: [Qur'an 16:90](https://quran.com/16/90). It supports the introductory link between good character and fair, kind conduct.
+3. **Sahih al-Bukhari 6035** — reports the Prophet's saying that the best among people are those best in character. Online locator: [Sahih al-Bukhari 6035](https://sunnah.com/bukhari:6035).
+4. **Sahih Muslim 2553a** — in a question about virtue and vice, the Prophet ﷺ describes virtue as good character. Online locator: [Sahih Muslim 2553a](https://sunnah.com/muslim:2553a).
+
+**Editorial decision:** The first chapter introduces Akhlaq and Adab as related concepts. It uses a practical child-level distinction—character qualities and the manners through which they appear—without claiming that the terms have no overlap in classical usage. Qur'an 68:4 and 16:90 provide the Qur'anic foundation; Bukhari 6035 and Muslim 2553a provide Hadith examples. The Arabic excerpts and Urdu explanatory meanings are kept distinct. The chapter does not judge a child's inner sincerity and includes a clear boundary that respect does not require a child to obey unsafe instructions or remain silent about harm. Printed-source collation and qualified scholarly review remain open.
+
+These are initial online locators. Exact Arabic, selected Mushaf, Kanz-ul-Iman and Hadith edition text, numbering, context, translation wording and all further chapter claims must be checked before approval.
+
+## Translation and editorial policy
+
+- Qur'anic Arabic, selected published Urdu translation and child-friendly explanation must remain visibly distinct.
+- Once the project identifies the exact Kanz-ul-Iman edition, formal Qur'anic translation quotations should be collated against it.
+- Do not invent Hadith wording, grading or source numbers. Treat online Hadith numbering as a locator, not a printed-edition reference.
+- Where the classical term is complex, use a modest explanation and record it for scholarly review.
+- Do not present a pedagogical distinction between Akhlaq and Adab as an absolute technical definition.
+
+## Review gates
+
+- [ ] Confirm the YE-05 child-level mapping to B01 and B02 with the curriculum owner.
+- [ ] Select and record the exact Mushaf and Kanz-ul-Iman editions.
+- [ ] Select and record the exact Hadith editions.
+- [ ] Build a claim-to-source register for every chapter.
+- [ ] Obtain qualified scholarly review of religious wording and Hadith use.
+- [ ] Complete Urdu copy-edit and age-suitability review.
+- [ ] Complete child safeguarding, activity and assessment review.
+- [ ] Check each answer key against the final chapter manuscript.
+- [ ] Define and verify digital reader integration.
