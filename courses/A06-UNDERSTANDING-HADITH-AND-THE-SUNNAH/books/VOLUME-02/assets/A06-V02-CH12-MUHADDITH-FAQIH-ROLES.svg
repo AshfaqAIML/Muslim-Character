@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="850" viewBox="0 0 1400 850" role="img" aria-labelledby="title desc">
+  <title id="title">Hadith scholar and jurist: distinct but connected tasks</title>
+  <desc id="desc">A Venn-style diagram. The Hadith scholar studies transmission, narrators, chains, variants and authentication. The jurist studies legal indication, context, scope and application. The overlap contains Arabic, the Qur'an and Sunnah, source knowledge, context and evidence comparison.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f5ef}.ink{fill:#172333}.muted{fill:#526174}.blue{fill:#e8f0fb;stroke:#7897c2;stroke-width:3}.green{fill:#eaf4ed;stroke:#7ba48b;stroke-width:3}.overlap{fill:#f4edf8;stroke:#9b82b5;stroke-width:2}.head{font:700 34px Arial,sans-serif;fill:#172333}.sub{font:400 19px Arial,sans-serif;fill:#526174}.h{font:700 25px Arial,sans-serif;fill:#172333}.t{font:400 19px Arial,sans-serif;fill:#253449}.small{font:400 16px Arial,sans-serif;fill:#526174}.pill{fill:#172333}.pillt{font:700 17px Arial,sans-serif;fill:#fff}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="850"/>
+  <text class="head" x="70" y="75">Two scholarly questions — one connected tradition</text>
+  <text class="sub" x="70" y="112">Hadith authentication and juristic interpretation work together; they are not rival camps.</text>
+
+  <circle class="blue" cx="485" cy="405" r="270" opacity="0.96"/>
+  <circle class="green" cx="915" cy="405" r="270" opacity="0.96"/>
+  <ellipse class="overlap" cx="700" cy="405" rx="128" ry="217"/>
+
+  <text class="h" x="370" y="220" text-anchor="middle">محدث</text>
+  <text class="h" x="370" y="253" text-anchor="middle">Hadith scholar</text>
+  <text class="t" x="300" y="315">• Transmission routes</text>
+  <text class="t" x="300" y="352">• Narrators and chains</text>
+  <text class="t" x="300" y="389">• Wording variants</text>
+  <text class="t" x="300" y="426">• Hidden defects</text>
+  <text class="t" x="300" y="463">• Report evaluation</text>
+
+  <text class="h" x="1030" y="220" text-anchor="middle">فقيہ</text>
+  <text class="h" x="1030" y="253" text-anchor="middle">Jurist</text>
+  <text class="t" x="965" y="315">• Legal indication</text>
+  <text class="t" x="965" y="352">• General / specific scope</text>
+  <text class="t" x="965" y="389">• Context and application</text>
+  <text class="t" x="965" y="426">• Reconciliation / tarjih</text>
+  <text class="t" x="965" y="463">• Derived rulings</text>
+
+  <text class="h" x="700" y="322" text-anchor="middle">مشترک بنیاد</text>
+  <text class="small" x="700" y="363" text-anchor="middle">Qur'an & Sunnah</text>
+  <text class="small" x="700" y="395" text-anchor="middle">Arabic and context</text>
+  <text class="small" x="700" y="427" text-anchor="middle">Source literacy</text>
+  <text class="small" x="700" y="459" text-anchor="middle">Evidence comparison</text>
+
+  <rect class="pill" x="300" y="725" width="800" height="58" rx="25"/>
+  <text class="pillt" x="700" y="762" text-anchor="middle">ONE SCHOLAR MAY MASTER BOTH SETS OF SKILLS</text>
+</svg>

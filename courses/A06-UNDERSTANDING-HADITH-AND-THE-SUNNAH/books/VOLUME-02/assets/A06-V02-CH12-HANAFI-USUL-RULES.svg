@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">A careful Hanafi usul reading sequence</title>
+  <desc id="desc">A six-step educational card: identify the source and transmission, distinguish thubut from dalalah, understand wording and context, compare with other evidence, reconcile or prefer by recognised usul, and record attribution and limits. It warns that this is a study aid, not a complete fatwa method.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f5ef}.ink{fill:#172333}.muted{fill:#536174}.card{fill:#fff;stroke:#c8d2df;stroke-width:2}.blue{fill:#e9f1fb;stroke:#7c9ac1;stroke-width:2}.green{fill:#eaf4ed;stroke:#7da48d;stroke-width:2}.amber{fill:#fcf1e5;stroke:#b78f66;stroke-width:2}.h{font:700 23px Arial,sans-serif;fill:#172333}.t{font:400 18px Arial,sans-serif;fill:#263549}.s{font:400 16px Arial,sans-serif;fill:#536174}.title{font:700 34px Arial,sans-serif;fill:#172333}.sub{font:400 19px Arial,sans-serif;fill:#536174}.num{font:700 20px Arial,sans-serif;fill:#fff}.circle{fill:#172333}.line{stroke:#7a8797;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.warn{fill:#172333}.warnt{font:700 17px Arial,sans-serif;fill:#fff}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="900"/>
+  <text class="title" x="70" y="76">A careful study sequence in Hanafi Usul</text>
+  <text class="sub" x="70" y="113">This is a learning scaffold — not a complete rulebook or a substitute for a qualified jurist.</text>
+
+  <rect class="blue" x="70" y="165" width="580" height="150" rx="20"/>
+  <circle class="circle" cx="115" cy="208" r="25"/><text class="num" x="115" y="216" text-anchor="middle">1</text>
+  <text class="h" x="160" y="213">Identify the report</text>
+  <text class="t" x="160" y="254">Collection · chain · route · wording · source status</text>
+  <text class="s" x="160" y="284">Do not begin with a screenshot or a quote without a source.</text>
+
+  <rect class="blue" x="750" y="165" width="580" height="150" rx="20"/>
+  <circle class="circle" cx="795" cy="208" r="25"/><text class="num" x="795" y="216" text-anchor="middle">2</text>
+  <text class="h" x="840" y="213">Separate ثبوت and دلالت</text>
+  <text class="t" x="840" y="254">Is the report established? What does its wording indicate?</text>
+  <text class="s" x="840" y="284">A sound report and its legal implication are distinct questions.</text>
+
+  <path class="line" d="M360 315 V355 H700 V385"/>
+  <path class="line" d="M1040 315 V355 H700"/>
+  <rect class="card" x="410" y="385" width="580" height="120" rx="18"/>
+  <circle class="circle" cx="458" cy="430" r="25"/><text class="num" x="458" y="438" text-anchor="middle">3</text>
+  <text class="h" x="505" y="430">Read wording and context</text>
+  <text class="t" x="505" y="470">Arabic usage · general/specific · absolute/qualified · occasion</text>
+
+  <path class="line" d="M700 505 V540"/>
+  <rect class="green" x="70" y="540" width="580" height="150" rx="20"/>
+  <circle class="circle" cx="115" cy="583" r="25"/><text class="num" x="115" y="591" text-anchor="middle">4</text>
+  <text class="h" x="160" y="588">Compare related evidence</text>
+  <text class="t" x="160" y="628">Qur'an · other Sunnah · ijma · established principles</text>
+  <text class="s" x="160" y="659">Qiyas and recognised custom have their own conditions.</text>
+
+  <rect class="green" x="750" y="540" width="580" height="150" rx="20"/>
+  <circle class="circle" cx="795" cy="583" r="25"/><text class="num" x="795" y="591" text-anchor="middle">5</text>
+  <text class="h" x="840" y="588">Reconcile, then consider tarjih</text>
+  <text class="t" x="840" y="628">Preserve both texts if valid reconciliation is possible.</text>
+  <text class="s" x="840" y="659">Preference requires a recognised rule, not personal taste.</text>
+
+  <path class="line" d="M360 690 V726 H700"/>
+  <path class="line" d="M1040 690 V726 H700"/>
+  <rect class="amber" x="290" y="726" width="820" height="100" rx="18"/>
+  <circle class="circle" cx="340" cy="775" r="25"/><text class="num" x="340" y="783" text-anchor="middle">6</text>
+  <text class="h" x="390" y="770">Record the juristic conclusion and its limits</text>
+  <text class="t" x="390" y="805">Name the school/source, note disagreement and refer specialist questions.</text>
+
+  <rect class="warn" x="415" y="852" width="570" height="35" rx="17"/>
+  <text class="warnt" x="700" y="876" text-anchor="middle">NEVER TURN THIS CARD INTO AN AUTOMATIC FATWA</text>
+</svg>
