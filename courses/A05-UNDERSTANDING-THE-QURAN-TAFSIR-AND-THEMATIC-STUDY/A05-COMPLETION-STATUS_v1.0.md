@@ -10,7 +10,7 @@
 **Primary discipline:** Tafsir and Tadabbur  
 **Primary language:** Urdu; Arabic for revealed texts; English supplementary  
 **Last updated:** 18 December 2026  
-**Overall status:** IN PROGRESS — FIRST EDITORIAL DRAFTS OF VOLUME I, CHAPTERS 01–02 CREATED
+**Overall status:** IN PROGRESS — FIRST EDITORIAL DRAFTS OF VOLUME I, CHAPTERS 01–03 CREATED
 
 ## Course structure
 
@@ -18,10 +18,10 @@ The Master Curriculum Catalogue specifies 13 chapters across three planned volum
 
 | Volume | Theme | Planned chapters | Draft manuscripts | Separate answer keys | Current stage |
 |---|---|---:|---:|---:|---|
-| I | Foundational Surahs and Qur'anic worldview | 4 | 2 / 4 | 2 / 4 | Chapters 01–02 first drafts; Chapters 03–04 outline only |
+| I | Foundational Surahs and Qur'anic worldview | 4 | 3 / 4 | 3 / 4 | Chapters 01–03 first drafts; Chapter 04 outline only |
 | II | Prophets, communities, ethics and society | 4 | 0 / 4 | 0 / 4 | Outline-only |
 | III | Thematic Tafsir and contemporary application | 5 | 0 / 5 | 0 / 5 | Outline-only |
-| **Total** | | **13** | **2 / 13** | **2 / 13** | **In progress** |
+| **Total** | | **13** | **3 / 13** | **3 / 13** | **In progress** |
 
 ## Chapter 01 deliverables
 
@@ -47,27 +47,38 @@ The Master Curriculum Catalogue specifies 13 chapters across three planned volum
 | Al-Fatihah structure diagram | CREATED — ORIGINAL SVG | [Structure diagram](./books/VOLUME-01/assets/A05-V01-CH02-AL-FATIHAH-STRUCTURE.svg) |
 | Seven-ayah meaning card | CREATED — ORIGINAL SVG | [Meaning card](./books/VOLUME-01/assets/A05-V01-CH02-AYAH-MEANING-CARD.svg) |
 
+## Chapter 03 deliverables
+
+| Deliverable | Status | Evidence |
+|---|---|---|
+| Existing chapter outline | PRESENT | [Chapter 03 outline](./books/VOLUME-01/chapter-outlines/CHAPTER-03-OUTLINE.md) |
+| Urdu-first manuscript | FIRST EDITORIAL DRAFT | [Surah al-Ikhlas: The Oneness of Allah](./books/VOLUME-01/chapters/CHAPTER-03-SURAH-AL-IKHLAS-ONENESS-OF-ALLAH.md) |
+| Separate teacher answer key | FIRST DRAFT | [Chapter 03 answer key](./books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) |
+| Chapter-specific source register | CREATED — ONLINE LOCATORS ONLY | [Chapter 03 source register](./books/VOLUME-01/reviews/CHAPTER-03-SOURCE-REGISTER_v1.0.md) |
+| Tawheed concept diagram | CREATED — ORIGINAL SVG | [Concept diagram](./books/VOLUME-01/assets/A05-V01-CH03-TAWHEED-CONCEPT-DIAGRAM.svg) |
+| One-third Qur'an hadith explainer | CREATED — ORIGINAL SVG | [Hadith explainer](./books/VOLUME-01/assets/A05-V01-CH03-ONE-THIRD-HADITH-EXPLAINER.svg) |
+
 ## Review and source status
 
 | Gate | Status | Remaining evidence |
 |---|---|---|
-| Qur'anic online locators | CHAPTERS 01–02 LOCATORS RECORDED | Navigation aids only; no printed collation claimed |
+| Qur'anic online locators | CHAPTERS 01–03 LOCATORS RECORDED | Navigation aids only; no printed collation claimed |
 | Printed Mushaf collation | BLOCKED — EDITION NOT SELECTED | Exact edition, publisher, printing, title/imprint page and verse-page checks |
 | Kanz-ul-Iman translation collation | NOT STARTED | Exact edition and word-for-word checks if formal translation quotations are introduced |
-| Hadith source verification | CHAPTER 02 ONLINE LOCATORS RECORDED; NO VERBATIM HADITH TEXT IN MANUSCRIPT | Printed edition, wording, numbering and variants still require collation |
-| Classical Tafsir edition control | ONLINE LOCATORS FOR CHAPTER 02; PRINT CONTROL NOT STARTED | Exact title, author, editor, publisher, printing, volume and page records |
+| Hadith source verification | CHAPTERS 02–03 ONLINE LOCATORS RECORDED; NO VERBATIM HADITH MATN QUOTED IN CHAPTER 03 | Printed edition, wording, numbering, chains and variants still require collation |
+| Classical Tafsir edition control | ONLINE LOCATORS FOR CHAPTERS 02–03; PRINT CONTROL NOT STARTED | Exact title, author, editor, publisher, printing, volume and page records |
 | Specialist Tafsir review | NOT STARTED | Named qualified reviewer, scope, date, findings and correction log |
 | Hanafi / Sunni scholarly framing review | NOT STARTED | Qualified review of terminology and attribution |
 | Urdu proofreading | NOT STARTED | Full language edit |
 | Educational review | NOT STARTED | Intermediate–advanced learner review and assignment pilot |
-| Visual review | 4 ORIGINAL SVGs CREATED; ACCESSIBILITY / SCHOLARLY REVIEW PENDING | Alt text, Urdu rendering and content review |
+| Visual review | 6 ORIGINAL SVGs CREATED; ACCESSIBILITY / SCHOLARLY REVIEW PENDING | Alt text, Urdu rendering and content review |
 | Digital reader integration | NOT STARTED | A05-specific seed, reader routes and QA have not been developed |
 | Publication approval | NOT APPROVED | All nine project publication gates must be satisfied |
 
 ## Important editorial and scholarly cautions
 
 - The source register records online locators only; printed-source collation is not complete.
-- Chapters 01–02 deliberately avoid uncollated verbatim Qur'anic Arabic and published Urdu translation quotations.
+- Chapters 01–03 deliberately avoid uncollated verbatim Qur'anic Arabic and published Urdu translation quotations.
 - Classical Tafsir descriptions are introductory study summaries, not exhaustive methodological classifications.
 - A source being named in a bibliography does not prove that a particular edition or page was consulted.
 - Do not describe this draft as verified, scholar-approved, final or publication-ready.
@@ -75,12 +86,11 @@ The Master Curriculum Catalogue specifies 13 chapters across three planned volum
 
 ## Next production sequence
 
-1. Continue with Chapter 03 — **Surah al-Ikhlas: The Oneness of Allah** — from its preserved outline, with a separate answer key, chapter source register and specified non-depictive visual resources.
-2. Continue with Chapters 03 and 04 of Volume I.
-3. Proceed to Volumes II and III in the preserved course sequence.
-4. Select exact printed Qur'an and Tafsir editions and collate every quoted source.
-5. Obtain specialist Tafsir, Urdu, educational and safeguarding reviews before any publication claim.
-6. Consider reader integration only after the manuscript/reader requirements, seed and verification process are defined.
+1. Continue with Chapter 04 — **Surah al-Asr: Time, Faith and Human Success** — from its preserved outline, with a separate answer key, chapter source register and specified non-depictive visual resources.
+2. Proceed to Volumes II and III in the preserved course sequence.
+3. Select exact printed Qur'an, Hadith and Tafsir editions and collate every quoted source.
+4. Obtain specialist Tafsir, Aqidah, Hadith, Urdu and educational reviews before any publication claim.
+5. Consider reader integration only after the manuscript/reader requirements, seed and verification process are defined.
 
 ## Navigation
 
