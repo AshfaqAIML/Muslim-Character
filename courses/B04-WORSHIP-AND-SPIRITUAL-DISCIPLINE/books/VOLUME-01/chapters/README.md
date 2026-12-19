@@ -2,7 +2,7 @@
 
 **Book:** *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*  
 **Course:** B04 — Worship and Spiritual Discipline  
-**Status:** Chapters 01–07 have initial editorial packages. Five chapter packages remain to be drafted. Source collation and all review gates remain open.
+**Status:** Chapters 01–08 have initial editorial packages. Four chapter packages remain to be drafted. Source collation and all review gates remain open.
 
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
@@ -13,7 +13,7 @@
 | 05 | Dua: Supplication and Dependence on Allah. | [Manuscript](CHAPTER-05-DUA-SUPPLICATION-AND-DEPENDENCE-ON-ALLAH.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Dua manners card](visuals/CHAPTER-05-DUA-MANNERS-CARD.svg) · [Dua notebook guide](visuals/CHAPTER-05-DUA-NOTEBOOK-GUIDE.svg) | Initial Urdu editorial draft; source and review gates open |
 | 06 | Dhikr and Remembrance. | [Manuscript](CHAPTER-06-DHIKR-AND-REMEMBRANCE.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Day stations wheel](visuals/CHAPTER-06-DAY-STATIONS-WHEEL.svg) · [Station wordings card](visuals/CHAPTER-06-STATION-WORDINGS-CARD.svg) | Initial Urdu editorial draft; source and review gates open |
 | 07 | Qur'an Recitation and Reflection. | [Manuscript](CHAPTER-07-QURAN-RECITATION-AND-REFLECTION.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Reflective recitation guide](visuals/CHAPTER-07-REFLECTIVE-RECITATION-GUIDE.svg) · [Qur'an devotion planner](visuals/CHAPTER-07-QURAN-DEVOTION-PLANNER.svg) | Initial Urdu editorial draft; source and review gates open |
-| 08 | Night Worship and Personal Devotion. | — | — | — | — | Planned — outline only |
+| 08 | Night Worship and Personal Devotion. | [Manuscript](CHAPTER-08-NIGHT-WORSHIP-AND-PERSONAL-DEVOTION.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Night prayer guide](visuals/CHAPTER-08-NIGHT-PRAYER-GUIDE.svg) · [Sleep-worship schedule](visuals/CHAPTER-08-SLEEP-WORSHIP-SCHEDULE.svg) | Initial Urdu editorial draft; source and review gates open |
 | 09 | Gratitude and Consistency. | — | — | — | — | Planned — outline only |
 | 10 | Worship During Difficult Times. | — | — | — | — | Planned — outline only |
 | 11 | Balancing Worship, Family and Work. | — | — | — | — | Planned — outline only |
@@ -45,3 +45,6 @@ Chapter 06's manuscript, teacher answer key, preliminary source register and two
 
 
 Chapter 07's manuscript, teacher answer key, preliminary source register and two original SVGs are initial editorial materials only. Qur'anic and Hadith locators remain UNVERIFIED pending exact printed-edition collation and qualified review. Qur'an 17:78 is treated in its Fajr Salah context. The five-ayah, three-week reflection activity is an optional educational exercise, not a prescribed religious quantity; learner notes remain private.
+
+
+Chapter 08's manuscript, teacher answer key, preliminary source register and two original SVGs are initial editorial materials only. All Qur'anic, Hadith and fiqh leads remain UNVERIFIED pending exact printed-edition collation and qualified review. The last-third narration requires specialist Sunni Aqidah review; Hanafi Witr remains distinct from voluntary night prayer. The two-week practice is optional and must not compromise sleep, health, Fajr or other rights.
