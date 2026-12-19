@@ -1,3 +1,11 @@
+### B03 — Chapter 11 initial editorial package drafted — 19 December 2026
+
+Committed the initial Urdu-first editorial package for **Chapter 11 — Muhasabah and Self-Examination**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Muhasabah Notebook Guide; Review Question Card). B03 first-draft progress: **11/14 (78.6%)**.
+
+The package follows the exact Chapter 11 outline: the ethical idea of self-accounting; the counsel attributed to Umar ibn al-Khattab and early Muslim practices treated as authentication targets rather than verified quotations; a four-question nightly review (deeds, motives, missed good and amends); optional one-line daily notes; weekly pattern review; one small weekly correction; responding to setbacks without despair; and seeking suitable counsel. It distinguishes constructive muhasabah from shame, obsessive self-checking, public confession and surveillance. Reflection is voluntary and private, and distress that affects daily life should not be framed as weak faith. Qur'anic and Hadith materials remain source locators; no unverified Companion wording, chain, Hadith number, grading, Arabic quotation, translation, printed edition, page number or scholar quotation is asserted. Source collation and qualified Sunni-Hanafi/Barelvi Tazkiyah, Hadith, tafsir, fiqh, historical, educational, Urdu/Arabic, accessibility and safeguarding reviews remain pending. D-03 and D-04 remain unresolved owner decisions. This is an initial editorial draft, not scholarly approval or publication.
+
+**Next:** B03 Chapter 12 — *The Relationship Between Shariah and Tasawwuf*.
+
 ### B03 — Chapter 10 initial editorial package drafted — 19 December 2026
 
 Committed the initial Urdu-first editorial package for **Chapter 10 — Dhikr and Remembrance of Allah**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Dhikr Day-Wheel; Verified Remembrance Booklet Template). B03 first-draft progress: **10/14 (71.4%)**.
