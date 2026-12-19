@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">نماز سے پہلے اور نماز کے اندر</title><desc id="desc">نماز کی شرائط اور نماز کے اندر کے فرائض، واجبات اور سنن کے فرق کا تعلیمی چیک لسٹ کارڈ۔</desc>
+<rect width="1200" height="900" fill="#f7f6f1"/>
+<text x="600" y="75" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="42" fill="#173b35">نماز: شرائط اور اندرونی اعمال</text>
+<rect x="90" y="145" width="480" height="590" rx="24" fill="#e7eee9" stroke="#638675" stroke-width="3"/>
+<text x="330" y="205" text-anchor="middle" font-family="sans-serif" font-size="31" fill="#1e4439">نماز سے پہلے</text>
+<g font-family="sans-serif" font-size="24" fill="#24483e">
+<rect x="135" y="250" width="34" height="34" rx="6" fill="#fff" stroke="#638675" stroke-width="2"/><text x="195" y="277">طہارت</text>
+<rect x="135" y="325" width="34" height="34" rx="6" fill="#fff" stroke="#638675" stroke-width="2"/><text x="195" y="352">بدن، لباس، جگہ کی پاکی</text>
+<rect x="135" y="400" width="34" height="34" rx="6" fill="#fff" stroke="#638675" stroke-width="2"/><text x="195" y="427">سترِ عورت</text>
+<rect x="135" y="475" width="34" height="34" rx="6" fill="#fff" stroke="#638675" stroke-width="2"/><text x="195" y="502">استقبالِ قبلہ</text>
+<rect x="135" y="550" width="34" height="34" rx="6" fill="#fff" stroke="#638675" stroke-width="2"/><text x="195" y="577">وقت کا داخل ہونا</text>
+<rect x="135" y="625" width="34" height="34" rx="6" fill="#fff" stroke="#638675" stroke-width="2"/><text x="195" y="652">نیت</text>
+</g>
+<rect x="630" y="145" width="480" height="590" rx="24" fill="#e9edf4" stroke="#7189a3" stroke-width="3"/>
+<text x="870" y="205" text-anchor="middle" font-family="sans-serif" font-size="31" fill="#293f55">نماز کے اندر</text>
+<g font-family="sans-serif" font-size="24" fill="#2b4359">
+<rect x="675" y="250" width="34" height="34" rx="6" fill="#fff" stroke="#7189a3" stroke-width="2"/><text x="735" y="277">فرائض</text>
+<rect x="675" y="350" width="34" height="34" rx="6" fill="#fff" stroke="#7189a3" stroke-width="2"/><text x="735" y="377">واجبات</text>
+<rect x="675" y="450" width="34" height="34" rx="6" fill="#fff" stroke="#7189a3" stroke-width="2"/><text x="735" y="477">سنن</text>
+<rect x="675" y="550" width="34" height="34" rx="6" fill="#fff" stroke="#7189a3" stroke-width="2"/><text x="735" y="577">بھول چوک اور سجدۂ سہو</text>
+</g>
+<rect x="180" y="780" width="840" height="70" rx="18" fill="#fff" stroke="#9b825e" stroke-width="2"/>
+<text x="600" y="823" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#59452f">یہ یاد دہانی ہے، نماز کی صحت کا خودکار فیصلہ نہیں۔ مکمل درجہ بندی مستند حنفی متن سے دیکھیں۔</text>
+</svg>
