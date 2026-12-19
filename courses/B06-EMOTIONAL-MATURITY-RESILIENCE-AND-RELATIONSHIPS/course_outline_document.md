@@ -253,8 +253,19 @@ These are the catalogue's suggested weightings, subject to educational review an
 | Psychological evidence base | Independently reviewed research must be assembled for claims throughout B06 | Assign qualified Muslim psychological/educational review; distinguish preliminary leads from accepted material. |
 | Regional professional and crisis-support directory | Not selected in the workspace | Confirm intended publishing jurisdiction and validate current services before Chapter 11 or emergency signposting is published. |
 
-**Current production state:** Architecture and chapter outlines exist. At the point of commissioning, no B06 manuscript was recorded. Source collation, qualified scholarly and psychological review, educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions.
+**Current production state:** Chapter 01 of 12 has an initial five-file editorial package (manuscript, separate teacher key, preliminary source register and two SVG visuals). Chapters 02–12 remain outline-only. Source collation, qualified scholarly and psychological review, educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. All source leads remain UNVERIFIED. D-03 and D-04 remain owner decisions.
 
 ---
 
 **End of B06 Consolidated Course Outline Document — Version 1.0 (19 December 2026).**
+
+
+## B06 — Chapter 01 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 01 — Understanding Human Emotions** to `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Emotion Triangle Diagram; Body Signals Map). B06 first-draft progress is **1/12 chapter packages**: one manuscript, one separate teacher key, one preliminary source register and two visuals.
+
+The chapter follows the approved three-topic outline: emotions in the Islamic frame; the distinction between emotion, thought and action; and the beginning of emotional self-awareness through body-signal observation, precise vocabulary and a one-week trigger log. The log is private, optional and may use fictional or low-stakes examples. Body signals are not diagnostic; the emotion-thought-action triangle is a limited teaching aid, not a complete psychological model. No learner is asked to disclose trauma or private emotional history.
+
+Qur'anic locators, Hadith source areas, classical works and contemporary psychological research leads remain **UNVERIFIED** pending exact source checks and qualified human review. The chapter does not treat sadness, fear, grief or anger as proof of weak faith and does not replace professional care. Qualified scholarly, psychological/educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain curriculum-owner decisions.
+
+**Next: B06 Chapter 02 — The Heart, Mind and Human Conduct.** The Chapter 02 package must be prepared from its individual outline and B06's consolidated course documents; do not extend Chapter 01's scope to cover it.
