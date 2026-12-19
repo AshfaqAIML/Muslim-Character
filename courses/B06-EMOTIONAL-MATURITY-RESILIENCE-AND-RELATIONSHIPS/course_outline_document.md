@@ -253,7 +253,17 @@ These are the catalogue's suggested weightings, subject to educational review an
 | Psychological evidence base | Independently reviewed research must be assembled for claims throughout B06 | Assign qualified Muslim psychological/educational review; distinguish preliminary leads from accepted material. |
 | Regional professional and crisis-support directory | Not selected in the workspace | Confirm intended publishing jurisdiction and validate current services before Chapter 11 or emergency signposting is published. |
 
-**Current production state:** Chapters 01–04 of 12 have initial five-file editorial packages (manuscripts, separate teacher keys, preliminary source registers and eight SVG visuals). Chapters 05–12 remain outline-only. Source collation, qualified scholarly and psychological review, educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. All source leads remain UNVERIFIED. D-03 and D-04 remain owner decisions.
+**Current production state:** Chapters 01–05 of 12 have initial five-file editorial packages (manuscripts, separate teacher keys, preliminary source registers and ten SVG visuals). Chapters 06–12 remain outline-only. Source collation, qualified scholarly and psychological review, educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. All source leads remain UNVERIFIED. D-03 and D-04 remain owner decisions.
+
+## Chapter 05 — Initial editorial package record
+
+Committed **Chapter 05 — Grief, Loss and Patience** to `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Mourning Path Map; Support Presence Guide). Updated the B06 README, architecture, Volume I book specification, Chapter 05 outline, chapter index, consolidated chapters outline, consolidated course outline and central progress dashboards. B06 now stands at **5/12 initial chapter packages**, comprising five manuscripts, five separate teacher keys, five preliminary source registers and ten original SVG visuals.
+
+The package follows the approved outline: grief's permission (the Prophet's ﷺ tears at Ibrahim's death; the heart's sorrow with patient speech; the meaning of `Inna lillahi wa inna ilayhi raji'un`); the mourning path (varied grief experiences, respect and rights of the deceased, du'a and sadaqah); and support for bereaved people (presence, appropriate words, practical help in the first weeks and remembering anniversaries). It explicitly avoids presenting the “five stages” as a universal or required sequence. It does not shame tears, diagnose grief, or impose a fixed recovery deadline. Funeral fiqh, inheritance and disputed devotional customs are referred to qualified local scholars and legal professionals rather than reduced to a generic checklist.
+
+Qur'anic leads: Al-Baqarah 2:155–157 and Yusuf 12:84–87. Hadith leads: Sahih al-Bukhari 1303; Sahih Muslim 926a–b, 1630 and 1631. These are research leads, not verified publication citations: exact printed edition, numbering, full Arabic wording, chosen Urdu translation, tafsir/sharh and intended use still require collation and qualified review. The chapter's practical task permits a fictional scenario; learners need not disclose personal bereavement. The chapter does not equate grief with weak iman or claim that prayer replaces professional support.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat and Tafsir/Hadith, psychological/bereavement, educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain curriculum-owner decisions. This is not scholarly, clinical or publication approval.
 
 ## Chapter 03 — Initial editorial package record
 
@@ -295,4 +305,4 @@ The manuscript follows the three topics in the individual outline: the heart–m
 
 All religious and academic source leads remain **UNVERIFIED**. Qualified Hadith/Aqidah and relevant Sunni scholarly review, psychological/educational review, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. The pause practice is educational, not a prescribed ritual or clinical treatment. D-03 and D-04 remain owner decisions.
 
-**Next: B06 Chapter 05 — Grief, Loss and Patience.** Re-open its individual outline, this consolidated course plan and the source/safeguarding policies before drafting.
+**Next: B06 Chapter 06 — Self-Respect and Healthy Boundaries.** Re-open its individual outline, this consolidated course plan and the source/safeguarding policies before drafting.
