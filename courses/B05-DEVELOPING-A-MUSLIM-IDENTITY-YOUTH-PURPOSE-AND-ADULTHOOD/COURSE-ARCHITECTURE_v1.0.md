@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** A02 and B01
 - **Primary discipline:** Youth Tarbiyah and personal development
-- **Course status:** Initial editorial production underway — Chapters 01–08 of 12 have initial editorial packages; source collation and reviews pending
+- **Course status:** Initial editorial production underway — Chapters 01–09 of 12 have initial editorial packages; source collation and reviews pending
 
 ## Course Description
 
@@ -107,3 +107,8 @@ Chapters 01–06 now have initial Urdu-first manuscripts, separate teacher answe
 ## Production status update — 19 December 2026
 
 Chapters 01–08 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and sixteen original non-depictive SVG visuals in total. B05 progress is **8/12 chapter packages**. Chapter 08 preserves its approved scope: time as a trust, prayer-aware weekly planning, focus/rest balance and habit architecture without streak legalism. All Qur'anic, Hadith and classical entries remain UNVERIFIED pending selected printed-source collation and qualified review. Educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. **Next: Chapter 09 — Failure, Patience and Growth.**
+
+
+## Production status update — 19 December 2026
+
+Chapters 01–09 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and eighteen original non-depictive SVG visuals in total. B05 progress is **9/12 chapter packages**. Chapter 09 covers the failure frame, resilience responses and growth extracted, with a private optional case-study journal. All Qur'anic, Hadith, classical and educational source leads remain UNVERIFIED pending selected printed-source collation and qualified review. Educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. **Next: Chapter 10 — Independence and Accountability.**
