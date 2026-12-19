@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+  <title id="title">Resilience Cycle — رکاوٹ سے اگلے قدم تک</title>
+  <desc id="desc">A five-stage Urdu-first educational cycle: pause and ensure safety, patience and prayer, review facts fairly, adjust the plan and seek advice, then act with effort and trust in Allah. A side note reminds learners that asking for help is not weakness and that hardship does not prove personal failure.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#334155"/></marker>
+    <style>
+      .heading{font:700 34px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#102a43}
+      .sub{font:500 19px "Noto Sans",sans-serif;fill:#486581}
+      .step{font:700 24px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#102a43}
+      .small{font:500 18px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#243b53}
+      .note{font:600 22px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#243b53}
+    </style>
+  </defs>
+  <rect width="1200" height="850" fill="#f8fafc"/>
+  <rect x="34" y="28" width="1132" height="794" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="600" y="82" text-anchor="middle" class="heading">مشکل کے بعد واپسی کا راستہ</text>
+  <text x="600" y="116" text-anchor="middle" class="sub">Resilience cycle • صبر، جائزہ، مدد اور مناسب عمل</text>
+  <g fill="none" stroke="#334155" stroke-width="4" marker-end="url(#arrow)">
+    <path d="M600 235 C790 205 890 250 932 330"/>
+    <path d="M960 415 C960 520 840 585 750 615"/>
+    <path d="M570 650 C420 690 290 620 250 530"/>
+    <path d="M220 425 C175 330 270 240 390 225"/>
+    <path d="M480 215 C520 200 555 200 585 210"/>
+  </g>
+  <g>
+    <rect x="390" y="150" width="420" height="118" rx="22" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <text x="600" y="194" text-anchor="middle" class="step">۱ — ٹھہریں اور حفاظت دیکھیں</text>
+    <text x="600" y="230" text-anchor="middle" class="small">فوری خطرہ ہو تو پہلے محفوظ مدد</text>
+  </g>
+  <g>
+    <rect x="790" y="300" width="330" height="130" rx="22" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+    <text x="955" y="348" text-anchor="middle" class="step">۲ — صبر اور دعا</text>
+    <text x="955" y="385" text-anchor="middle" class="small">جذبات تسلیم کریں، مدد مانگیں</text>
+  </g>
+  <g>
+    <rect x="650" y="570" width="390" height="130" rx="22" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+    <text x="845" y="618" text-anchor="middle" class="step">۳ — حقیقت پسندانہ جائزہ</text>
+    <text x="845" y="655" text-anchor="middle" class="small">اختیار، ذمہ داری اور بیرونی عوامل</text>
+  </g>
+  <g>
+    <rect x="160" y="570" width="390" height="130" rx="22" fill="#ede9fe" stroke="#6d28d9" stroke-width="3"/>
+    <text x="355" y="618" text-anchor="middle" class="step">۴ — منصوبہ بدلیں</text>
+    <text x="355" y="655" text-anchor="middle" class="small">مشورہ لیں، اگلا قدم چھوٹا کریں</text>
+  </g>
+  <g>
+    <rect x="80" y="300" width="330" height="130" rx="22" fill="#ffe4e6" stroke="#be123c" stroke-width="3"/>
+    <text x="245" y="348" text-anchor="middle" class="step">۵ — کوشش اور توکل</text>
+    <text x="245" y="385" text-anchor="middle" class="small">جائز اسباب اختیار کر کے عمل کریں</text>
+  </g>
+  <rect x="280" y="740" width="640" height="54" rx="16" fill="#e2e8f0"/>
+  <text x="600" y="775" text-anchor="middle" class="note">مدد مانگنا کمزوری نہیں؛ مشکل انسان کی قدر کا فیصلہ نہیں۔</text>
+</svg>
