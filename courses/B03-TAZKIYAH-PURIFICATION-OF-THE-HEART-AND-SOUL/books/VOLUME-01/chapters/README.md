@@ -22,4 +22,4 @@
 - Update this index and central trackers after each committed package.
 - An initial draft is not scholarly approval or publication clearance.
 
-**Current first-draft progress: 6/14 (42.9%).** Next catalogue chapter: **Chapter 07 — Greed, Attachment and Excess.**
+**Current first-draft progress: 7/14 (50%).** Next catalogue chapter: **Chapter 08 — Patience, Gratitude and Contentment.**
