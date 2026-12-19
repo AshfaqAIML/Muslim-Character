@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980" role="img" aria-labelledby="title desc">
+  <title id="title">امت کا باہمی تعلق — Ummah Body Diagram</title>
+  <desc id="desc">An abstract, non-human network diagram explaining mutual mercy, compassion and support among Muslim communities. Different circles represent people and local communities connected through shared faith and mutual care. The diagram is a teaching metaphor, not a claim that people must share identical culture or opinions.</desc>
+  <rect width="1200" height="980" fill="#F7F8FA"/>
+  <rect x="55" y="35" width="1090" height="125" rx="22" fill="#172B4D"/>
+  <text x="600" y="84" text-anchor="middle" fill="#FFFFFF" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="40" font-weight="700">امت کا باہمی تعلق</text>
+  <text x="600" y="128" text-anchor="middle" fill="#DCE6F2" font-family="Arial, sans-serif" font-size="21">Ummah solidarity — mercy, compassion and mutual support</text>
+
+  <rect x="70" y="205" width="1060" height="610" rx="26" fill="#FFFFFF" stroke="#CBD4DF" stroke-width="2"/>
+  <text x="600" y="250" text-anchor="middle" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" font-weight="700">مختلف افراد اور کمیونٹیز — مشترک دینی تعلق</text>
+  <text x="600" y="282" text-anchor="middle" fill="#40536A" font-family="Arial, sans-serif" font-size="18">Different people and communities, connected by shared faith</text>
+
+  <g fill="none" stroke="#8AA4BF" stroke-width="5" stroke-linecap="round">
+    <path d="M600 540 L300 400"/>
+    <path d="M600 540 L600 360"/>
+    <path d="M600 540 L900 400"/>
+    <path d="M600 540 L320 680"/>
+    <path d="M600 540 L600 730"/>
+    <path d="M600 540 L880 680"/>
+    <path d="M300 400 L600 360 L900 400"/>
+    <path d="M320 680 L600 730 L880 680"/>
+  </g>
+
+  <circle cx="600" cy="540" r="135" fill="#172B4D" stroke="#172B4D" stroke-width="4"/>
+  <text x="600" y="520" text-anchor="middle" fill="#FFFFFF" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="37" font-weight="700">ایمان</text>
+  <text x="600" y="566" text-anchor="middle" fill="#FFFFFF" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" font-weight="700">اخوتِ ایمانی</text>
+  <text x="600" y="600" text-anchor="middle" fill="#DCE6F2" font-family="Arial, sans-serif" font-size="18">Shared faith and responsibility</text>
+
+  <g>
+    <circle cx="300" cy="400" r="82" fill="#E7EEF7" stroke="#52749A" stroke-width="3"/>
+    <text x="300" y="390" text-anchor="middle" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" font-weight="700">رحمت</text>
+    <text x="300" y="424" text-anchor="middle" fill="#40536A" font-family="Arial, sans-serif" font-size="17">Mercy</text>
+
+    <circle cx="600" cy="360" r="82" fill="#EAF3F0" stroke="#4D806D" stroke-width="3"/>
+    <text x="600" y="350" text-anchor="middle" fill="#174B3C" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" font-weight="700">ہمدردی</text>
+    <text x="600" y="384" text-anchor="middle" fill="#31594D" font-family="Arial, sans-serif" font-size="17">Compassion</text>
+
+    <circle cx="900" cy="400" r="82" fill="#F6F0E5" stroke="#A17A3F" stroke-width="3"/>
+    <text x="900" y="390" text-anchor="middle" fill="#5A421F" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" font-weight="700">تعاون</text>
+    <text x="900" y="424" text-anchor="middle" fill="#6A5532" font-family="Arial, sans-serif" font-size="17">Cooperation</text>
+
+    <circle cx="320" cy="680" r="82" fill="#F6F0E5" stroke="#A17A3F" stroke-width="3"/>
+    <text x="320" y="670" text-anchor="middle" fill="#5A421F" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" font-weight="700">انصاف</text>
+    <text x="320" y="704" text-anchor="middle" fill="#6A5532" font-family="Arial, sans-serif" font-size="17">Justice</text>
+
+    <circle cx="600" cy="730" r="82" fill="#E7EEF7" stroke="#52749A" stroke-width="3"/>
+    <text x="600" y="720" text-anchor="middle" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" font-weight="700">اصلاح</text>
+    <text x="600" y="754" text-anchor="middle" fill="#40536A" font-family="Arial, sans-serif" font-size="17">Reconciliation</text>
+
+    <circle cx="880" cy="680" r="82" fill="#EAF3F0" stroke="#4D806D" stroke-width="3"/>
+    <text x="880" y="670" text-anchor="middle" fill="#174B3C" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" font-weight="700">خدمت</text>
+    <text x="880" y="704" text-anchor="middle" fill="#31594D" font-family="Arial, sans-serif" font-size="17">Service</text>
+  </g>
+
+  <text x="600" y="860" text-anchor="middle" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="26" font-weight="700">اختلافِ زبان یا ثقافت، باہمی خیرخواہی کی نفی نہیں کرتا۔</text>
+  <text x="600" y="895" text-anchor="middle" fill="#40536A" font-family="Arial, sans-serif" font-size="18">Differences in language and culture do not cancel mutual care.</text>
+
+  <rect x="90" y="920" width="1020" height="42" rx="12" fill="#E8EEF5"/>
+  <text x="600" y="948" text-anchor="middle" fill="#35465A" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="17">یہ ایک تعلیمی استعارہ ہے؛ اتحاد کا مطلب اندھی طرف داری یا یکسانیت نہیں۔</text>
+</svg>
