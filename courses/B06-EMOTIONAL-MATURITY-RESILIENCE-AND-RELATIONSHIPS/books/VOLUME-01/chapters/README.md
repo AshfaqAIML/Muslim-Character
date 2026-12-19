@@ -7,7 +7,7 @@
 | Chapter | Official title | Outline | Manuscript | Teacher answer key | Preliminary source register | Visual resources | Status |
 |---:|---|---|---|---|---|---|---|
 | 01 | Understanding Human Emotions | [Outline](../chapter-outlines/CHAPTER-01-OUTLINE.md) | [Manuscript](CHAPTER-01-UNDERSTANDING-HUMAN-EMOTIONS.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Emotion triangle](visuals/CHAPTER-01-EMOTION-TRIANGLE-DIAGRAM.svg) · [Body signals map](visuals/CHAPTER-01-BODY-SIGNALS-MAP.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 02 | The Heart, Mind and Human Conduct | [Outline](../chapter-outlines/CHAPTER-02-OUTLINE.md) | — | — | — | — | Planned — outline only |
+| 02 | The Heart, Mind and Human Conduct | [Outline](../chapter-outlines/CHAPTER-02-OUTLINE.md) | [Manuscript](CHAPTER-02-HEART-MIND-AND-HUMAN-CONDUCT.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Heart-mind-body diagram](visuals/CHAPTER-02-HEART-MIND-BODY-DIAGRAM.svg) · [Pause practice card](visuals/CHAPTER-02-PAUSE-PRACTICE-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 03 | Anger and Self-Control | [Outline](../chapter-outlines/CHAPTER-03-OUTLINE.md) | — | — | — | — | Planned — outline only |
 | 04 | Fear, Hope and Worry | [Outline](../chapter-outlines/CHAPTER-04-OUTLINE.md) | — | — | — | — | Planned — outline only |
 | 05 | Grief, Loss and Patience | [Outline](../chapter-outlines/CHAPTER-05-OUTLINE.md) | — | — | — | — | Planned — outline only |
@@ -24,3 +24,9 @@
 The five-file initial editorial package comprises the Urdu-first manuscript, separate teacher answer key, preliminary source register, Emotion Triangle Diagram SVG and Body Signals Map SVG. The chapter introduces emotion awareness, the distinction between feeling/thought/action and a private one-week naming exercise. The trigger log is not collected or graded; fictional or low-stakes examples are acceptable. Body cues are not diagnostic, and the emotion triangle is not a complete psychological theory. All Qur'anic, Hadith, classical and contemporary research leads remain UNVERIFIED pending source collation and qualified review. Scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility and safeguarding review remain open. This is not scholarly or clinical approval and is not publication clearance.
 
 **B06 progress:** 1/12 initial chapter packages; 2/24 planned SVG visuals. **Next: Chapter 02 — The Heart, Mind and Human Conduct.**
+
+## Chapter 02 package and review note
+
+The five-file initial editorial package comprises the Urdu-first manuscript, separate teacher answer key, preliminary source register, Heart-Mind-Body Diagram SVG and Pause Practice Card SVG. The chapter presents qalb, reason and body as a limited teaching aid, not an anatomical explanation or a universal scholarly schema. It discusses resentment, anxiety, gratitude, the pause practice and a Sunnah supplication for directing hearts towards obedience. The supplication is given by meaning only; the Sahih Muslim locator has an online numbering variation (2654/2655) to reconcile from the selected print edition. Hadith and academic leads remain UNVERIFIED pending source collation and qualified review. The pause activity is educational, not a prescribed ritual or therapeutic protocol; safety action and urgent help take priority in danger.
+
+**B06 progress:** 2/12 initial chapter packages; 4/24 planned SVG visuals. **Next: Chapter 03 — Anger and Self-Control.**
