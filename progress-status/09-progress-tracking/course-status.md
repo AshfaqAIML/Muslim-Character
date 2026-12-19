@@ -20,14 +20,14 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 12 | A03, A05, A06, A07, YE-01, A02, YE-03, YE-04, YE-05, B01, B02 and B04; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 136 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 4 B04 |
-| Separate chapter answer keys | 124 | Includes separate teacher keys for B04 Chapters 01–04; older workspace snapshots may have historical count differences |
-| Chapters not yet drafted in these twelve workspaces | 18 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 14 / 14; B02 has 13 / 13; B04 has 4 / 12 |
+| Chapter manuscripts across these workspaces | 137 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 5 B04 |
+| Separate chapter answer keys | 125 | Includes separate teacher keys for B04 Chapters 01–05; older workspace snapshots may have historical count differences |
+| Chapters not yet drafted in these twelve workspaces | 17 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 14 / 14; B02 has 13 / 13; B04 has 5 / 12 |
 | Books ready for publication | 0 | All draft-bearing workspaces still have open source, scholarly, educational, editorial or publication gates |
 
 <text> </text>
 
-**Important:** The 136 drafted manuscripts represent first-draft work across twelve course/edition workspaces; draft counts do not imply source verification, scholarly approval or publication readiness.
+**Important:** The 137 drafted manuscripts represent first-draft work across twelve course/edition workspaces; draft counts do not imply source verification, scholarly approval or publication readiness.
 
 ---
 
@@ -76,7 +76,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | [B01 — Akhlaq](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/README.md) | 1 | Volume I Chapters 01–14 manuscripts, separate teacher keys, preliminary source registers and twenty-eight original SVG visuals; consolidated course outline document maintained | 14 / 14 | First-draft set complete; source collation and all review gates pending |
 | [B02 — Adab](../../courses/B02-ADAB-MANNERS-ETIQUETTE-AND-ISLAMIC-SOCIAL-CONDUCT/README.md) | 1 | Consolidated course outline; Volume I Chapters 01–13 manuscripts, separate answer keys, preliminary source registers and twenty-six original SVG visuals | 13 / 13 | First Urdu editorial drafts; source collation and review gates pending |
 | [B03 — Tazkiyah](../../courses/B03-TAZKIYAH-PURIFICATION-OF-THE-HEART-AND-SOUL/README.md) | 1 | Consolidated course outline; Chapters 01–14 Urdu manuscripts, separate teacher keys, preliminary source registers and twenty-eight original SVG visuals | 14 / 14 | First-draft pass complete; source collation and all review gates pending |
-| [B04 — Worship and Spiritual Discipline](../../courses/B04-WORSHIP-AND-SPIRITUAL-DISCIPLINE/README.md) | 1 | Course architecture, volume specification, 12 outlines and consolidated plan; Chapters 01–04 manuscripts, separate teacher keys, preliminary source registers and eight SVGs | 4 / 12 | Initial Urdu editorial packages drafted; source collation and all review gates pending; Chapter 05 next |
+| [B04 — Worship and Spiritual Discipline](../../courses/B04-WORSHIP-AND-SPIRITUAL-DISCIPLINE/README.md) | 1 | Course architecture, volume specification, 12 outlines and consolidated plan; Chapters 01–05 manuscripts, separate teacher keys, preliminary source registers and ten SVGs | 5 / 12 | Initial Urdu editorial packages drafted; source collation and all review gates pending; Chapter 06 next |
 | B05 — Muslim Identity and Personal Development | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B06 — Emotional Maturity and Resilience | 1 | No manuscript workspace found | 0 / planned | Planned |
 
@@ -393,7 +393,7 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 ## 7. Current production focus and next actions
 
-**Active workstream focus:** B04 — *Worship and Spiritual Discipline*, School B · Foundation II–Advanced · Ages 11–25. The consolidated course outline, course architecture, single-volume specification and all twelve chapter outlines are present. Chapters 01–04 now have initial Urdu manuscripts, separate teacher answer keys, preliminary source registers and eight original non-depictive SVG visuals; B04 stands at **4/12 chapter packages**. Next: Chapter 05 — *Dua: Supplication and Dependence on Allah.* The Qur'anic locators in Chapter 01 remain UNVERIFIED until collated against the project-selected printed Mushaf, named Urdu translation and tafsir edition. No scholarly, educational, Urdu, accessibility or safeguarding approval is recorded. D-03 (volume allocation) and D-04 (parts grouping) remain owner decisions.
+**Active workstream focus:** B04 — *Worship and Spiritual Discipline*, School B · Foundation II–Advanced · Ages 11–25. The consolidated course outline, course architecture, single-volume specification and all twelve chapter outlines are present. Chapters 01–05 now have initial Urdu manuscripts, separate teacher answer keys, preliminary source registers and ten original non-depictive SVG visuals; B04 stands at **5/12 chapter packages**. Next: Chapter 06 — *Dhikr and Remembrance.* The Qur'anic locators in Chapter 01 remain UNVERIFIED until collated against the project-selected printed Mushaf, named Urdu translation and tafsir edition. No scholarly, educational, Urdu, accessibility or safeguarding approval is recorded. D-03 (volume allocation) and D-04 (parts grouping) remain owner decisions.
 
 1. Preserve the B04 chapter titles, numbering, purposes and boundaries exactly as recorded in the Master Curriculum Catalogue and each chapter outline; do not create extra chapters or silently decide D-03/D-04.
 2. Select and record the exact printed Mushaf, Urdu translation and relevant Tafsir editions for B04; if Hadith is added to a chapter, record the exact collection edition, numbering and grading authority. Online locators remain discovery aids, not printed-source verification.
@@ -544,3 +544,7 @@ Chapter 05 — *Riyah and the Pursuit of Recognition* — initial Urdu-first edi
 ## B03 — Chapter 06 update — 19 December 2026
 
 Chapter 06 — *Pride, Envy and Arrogance* — initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed to `main`. B03 first-draft progress: **6/14 (42.9%)**. The manuscript preserves the approved scope: kibr's two dimensions, the Qur'anic Iblis narrative, tests of knowledge and wealth, hasad, ghibtah, ghirah and the separate topic of evil eye, plus humility, prayer for the envied person and gratitude. It does not diagnose others, stereotype social groups, attribute misfortune to named people, or normalise coercion under the name of honour/ghirah. The two-week reflection is optional and private. Qur'anic and Hadith locators remain unverified; no unverified quotation, translation, number, narrator, grading, edition or page is asserted. D-03/D-04 remain unresolved. Printed-source collation, qualified Tafsir/Hadith/Aqidah/Tazkiyah/Hanafi review, Urdu/Arabic proofreading, educational/accessibility and safeguarding review remain outstanding. Next: **Chapter 07 — Greed, Attachment and Excess.**
+
+## B04 Chapter 05 update — 19 December 2026
+
+Chapter 05 — *Dua: Supplication and Dependence on Allah.* — initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Du'a Manners Card and Du'a Notebook Guide) committed to main. B04 progress: **5/12**; five manuscripts, five teacher keys, five preliminary source registers and ten SVG visuals. The manuscript covers the chapter outline's three themes: du'a's status, manners and the question of apparently unanswered supplication. It distinguishes the separate Tirmidhi reports indexed as 3372 and 3371, limits the Fadalah report to its prayer context, handles the report about the father's supplication without coercive framing, and leaves the three-outcome report explicitly unverified. The notebook is private and optional; it is not collected or scored. No Arabic text or word-for-word translation is reproduced. Qur'anic, Hadith and classical-work leads remain UNVERIFIED pending printed-edition collation and specialist review. Educational, editorial, Urdu, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions. Next: Chapter 06 — *Dhikr and Remembrance.*
