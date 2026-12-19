@@ -20,9 +20,9 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 11 | A03, A05, A06, A07, YE-01, A02, YE-03, YE-04, YE-05, B01 and B02; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 122 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 3 B02 |
+| Chapter manuscripts across these workspaces | 123 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 4 B02 |
 | Separate chapter answer keys | 112 | Matching the 109 current chapter manuscripts |
-| Chapters not yet drafted in these eleven workspaces | 20 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 14 / 14; B02 has 3 / 13 |
+| Chapters not yet drafted in these eleven workspaces | 19 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 14 / 14; B02 has 4 / 13 |
 | Books ready for publication | 0 | All eight manuscript workspaces have open quality or publication gates |
 
 <text> </text>
@@ -74,7 +74,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | Course | Planned volumes | Workspace / current content | Draft progress | Current stage |
 |---|---:|---|---:|---|
 | [B01 — Akhlaq](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/README.md) | 1 | Volume I Chapters 01–14 manuscripts, separate teacher keys, preliminary source registers and twenty-eight original SVG visuals; consolidated course outline document maintained | 14 / 14 | First-draft set complete; source collation and all review gates pending |
-| [B02 — Adab](../../courses/B02-ADAB-MANNERS-ETIQUETTE-AND-ISLAMIC-SOCIAL-CONDUCT/README.md) | 1 | Consolidated course outline document; Volume I Chapters 01–03 manuscripts, separate answer keys, preliminary source registers and six original SVG visuals | 3 / 13 | First Urdu editorial drafts; source collation and review gates pending |
+| [B02 — Adab](../../courses/B02-ADAB-MANNERS-ETIQUETTE-AND-ISLAMIC-SOCIAL-CONDUCT/README.md) | 1 | Consolidated course outline; Volume I Chapters 01–04 manuscripts, separate answer keys, preliminary source registers and eight original SVG visuals | 4 / 13 | First Urdu editorial drafts; source collation and review gates pending |
 | B03 — Tazkiyah | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B04 — Worship and Spiritual Discipline | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B05 — Muslim Identity and Personal Development | 1 | No manuscript workspace found | 0 / planned | Planned |
