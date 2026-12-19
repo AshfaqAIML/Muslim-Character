@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">اخلاق کی تشکیل: باطن سے عمل تک</title>
+<desc id="desc">ایک غیرتصویری تعلیمی خاکہ جس میں باطنی رجحان، سوچ اور نیت، انتخاب، بار بار عمل، عادت اور کردار کے باہمی تعلق کو دکھایا گیا ہے۔</desc>
+<rect width="1200" height="720" fill="#f7f4ec"/>
+<text x="600" y="72" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="38" fill="#243b35">اخلاق کی تشکیل: باطن سے عمل تک</text>
+<text x="600" y="115" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#53635d">سمجھ، انتخاب اور مسلسل مشق کے باہمی تعلق کا تعلیمی خاکہ</text>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle">
+<rect x="70" y="190" width="280" height="110" rx="18" fill="#dce8df" stroke="#527765" stroke-width="2"/>
+<text x="210" y="235" font-size="28" fill="#243b35">باطنی رجحان</text><text x="210" y="270" font-size="17" fill="#42574c">سوچ، احساس، میلان</text>
+<rect x="460" y="190" width="280" height="110" rx="18" fill="#e9e2d1" stroke="#9a8051" stroke-width="2"/>
+<text x="600" y="235" font-size="28" fill="#3f3525">انتخاب</text><text x="600" y="270" font-size="17" fill="#62533a">ارادہ اور فیصلہ</text>
+<rect x="850" y="190" width="280" height="110" rx="18" fill="#dce5ed" stroke="#607b91" stroke-width="2"/>
+<text x="990" y="235" font-size="28" fill="#263d50">عمل</text><text x="990" y="270" font-size="17" fill="#4c6172">ظاہر ہونے والا رویّہ</text>
+<path d="M350 245 H450 M740 245 H840" stroke="#344f45" stroke-width="4" fill="none"/><path d="M435 233 L450 245 L435 257 M825 233 L840 245 L825 257" stroke="#344f45" stroke-width="4" fill="none"/>
+<rect x="300" y="400" width="260" height="105" rx="18" fill="#f0dfd7" stroke="#9b6b57" stroke-width="2"/>
+<text x="430" y="444" font-size="27" fill="#563b31">تکرار</text><text x="430" y="477" font-size="17" fill="#705348">بار بار مشق</text>
+<rect x="640" y="400" width="260" height="105" rx="18" fill="#e4e0ef" stroke="#786b9b" stroke-width="2"/>
+<text x="770" y="444" font-size="27" fill="#3e3658">عادت</text><text x="770" y="477" font-size="17" fill="#5e5578">مستحکم ہوتا رجحان</text>
+<path d="M990 300 V350 H430 V390 M560 452 H630" stroke="#344f45" stroke-width="3" fill="none"/><path d="M418 375 L430 390 L442 375 M615 440 L630 452 L615 464" stroke="#344f45" stroke-width="3" fill="none"/>
+<rect x="420" y="570" width="360" height="90" rx="18" fill="#24483b"/>
+<text x="600" y="610" font-size="30" fill="#fff">کردار</text><text x="600" y="640" font-size="17" fill="#e6eee9">نسبتاً پختہ اخلاقی صفات</text>
+<path d="M770 505 V550 H600 V560" stroke="#344f45" stroke-width="3" fill="none"/><path d="M588 545 L600 560 L612 545" stroke="#344f45" stroke-width="3" fill="none"/>
+</g>
+<text x="600" y="695" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#5d675f">یہ خاکہ وضاحتی ہے؛ انسانی شخصیت اس سے زیادہ پیچیدہ ہے۔</text>
+</svg>
