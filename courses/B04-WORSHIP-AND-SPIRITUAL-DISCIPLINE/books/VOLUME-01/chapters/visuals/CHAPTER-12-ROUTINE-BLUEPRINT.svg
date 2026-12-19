@@ -1,44 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
-  <title id="title">A sustainable worship routine blueprint</title>
-  <desc id="desc">An accessible planning diagram showing daily foundations, weekly rhythms, monthly reviews and yearly renewal. It separates essential responsibilities from optional practices and highlights flexibility, privacy and adaptation.</desc>
-  <rect width="1200" height="900" fill="#F7F8FA"/>
-  <rect x="50" y="42" width="1100" height="110" rx="22" fill="#172B4D"/>
-  <text x="90" y="91" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="38" font-weight="700">SUSTAINABLE WORSHIP ROUTINE</text>
-  <text x="90" y="126" fill="#DCE6F2" font-family="Arial, sans-serif" font-size="20">A flexible personal plan — not a new religious obligation</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">عبادت کا پائیدار معمول — Routine Blueprint</title>
+  <desc id="desc">A bilingual Urdu and English planning diagram. It separates daily foundations from manageable optional worship, shows weekly and monthly rhythms, and presents Ramadan and life changes as opportunities for flexible review. It states that the plan is not a new religious obligation.</desc>
+  <rect width="1200" height="920" fill="#F7F8FA"/>
+  <rect x="50" y="35" width="1100" height="130" rx="22" fill="#172B4D"/>
+  <text x="600" y="85" text-anchor="middle" fill="#FFFFFF" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="39" font-weight="700">عبادت کا پائیدار معمول</text>
+  <text x="600" y="130" text-anchor="middle" fill="#DCE6F2" font-family="Arial, sans-serif" font-size="21">A flexible personal plan — not a new religious obligation</text>
 
-  <rect x="55" y="190" width="1090" height="205" rx="20" fill="#FFFFFF" stroke="#C6D0DC" stroke-width="2"/>
-  <text x="85" y="235" fill="#172B4D" font-family="Arial, sans-serif" font-size="28" font-weight="700">DAILY ANCHORS</text>
-  <rect x="85" y="260" width="320" height="100" rx="14" fill="#E7EEF7" stroke="#52749A" stroke-width="2"/>
-  <text x="110" y="298" fill="#172B4D" font-family="Arial, sans-serif" font-size="21" font-weight="700">FOUNDATION</text>
-  <text x="110" y="330" fill="#172B4D" font-family="Arial, sans-serif" font-size="18">Obligations · rights · rest</text>
-  <rect x="440" y="260" width="320" height="100" rx="14" fill="#EAF3F0" stroke="#4D806D" stroke-width="2"/>
-  <text x="465" y="298" fill="#174B3C" font-family="Arial, sans-serif" font-size="21" font-weight="700">OPTIONAL PRACTICE</text>
-  <text x="465" y="330" fill="#174B3C" font-family="Arial, sans-serif" font-size="18">Dhikr · Qur'an · du'a</text>
-  <rect x="795" y="260" width="320" height="100" rx="14" fill="#F6F0E5" stroke="#A17A3F" stroke-width="2"/>
-  <text x="820" y="298" fill="#5A421F" font-family="Arial, sans-serif" font-size="21" font-weight="700">PRIVATE REVIEW</text>
-  <text x="820" y="330" fill="#5A421F" font-family="Arial, sans-serif" font-size="18">One gentle question</text>
+  <rect x="55" y="195" width="1090" height="220" rx="20" fill="#FFFFFF" stroke="#C6D0DC" stroke-width="2"/>
+  <text x="90" y="238" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700">روزانہ کی بنیادیں</text>
+  <text x="90" y="267" fill="#40536A" font-family="Arial, sans-serif" font-size="17">DAILY ANCHORS</text>
 
-  <rect x="55" y="425" width="520" height="185" rx="20" fill="#FFFFFF" stroke="#C6D0DC" stroke-width="2"/>
-  <text x="85" y="470" fill="#172B4D" font-family="Arial, sans-serif" font-size="27" font-weight="700">WEEKLY RHYTHM</text>
-  <text x="90" y="515" fill="#25364A" font-family="Arial, sans-serif" font-size="21">• Jumu'ah — learn the rulings through A08</text>
-  <text x="90" y="552" fill="#25364A" font-family="Arial, sans-serif" font-size="21">• Optional family or learning circle</text>
-  <text x="90" y="589" fill="#25364A" font-family="Arial, sans-serif" font-size="21">• Space for simplicity and rest</text>
+  <rect x="85" y="290" width="320" height="95" rx="14" fill="#E7EEF7" stroke="#52749A" stroke-width="2"/>
+  <text x="245" y="326" text-anchor="middle" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" font-weight="700">بنیادی ذمہ داریاں</text>
+  <text x="245" y="359" text-anchor="middle" fill="#172B4D" font-family="Arial, sans-serif" font-size="18">Obligations · rights · rest</text>
 
-  <rect x="625" y="425" width="520" height="185" rx="20" fill="#FFFFFF" stroke="#C6D0DC" stroke-width="2"/>
-  <text x="655" y="470" fill="#172B4D" font-family="Arial, sans-serif" font-size="27" font-weight="700">MONTHLY REVIEW</text>
-  <text x="660" y="515" fill="#25364A" font-family="Arial, sans-serif" font-size="21">• Two private check-ins</text>
-  <text x="660" y="552" fill="#25364A" font-family="Arial, sans-serif" font-size="21">• Keep what is realistic</text>
-  <text x="660" y="589" fill="#25364A" font-family="Arial, sans-serif" font-size="21">• Adjust one small thing</text>
+  <rect x="440" y="290" width="320" height="95" rx="14" fill="#EAF3F0" stroke="#4D806D" stroke-width="2"/>
+  <text x="600" y="326" text-anchor="middle" fill="#174B3C" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" font-weight="700">اختیاری عبادت</text>
+  <text x="600" y="359" text-anchor="middle" fill="#174B3C" font-family="Arial, sans-serif" font-size="18">Dhikr · Qur'an · du'a</text>
 
-  <rect x="55" y="640" width="1090" height="155" rx="20" fill="#FFFFFF" stroke="#C6D0DC" stroke-width="2"/>
-  <text x="85" y="685" fill="#172B4D" font-family="Arial, sans-serif" font-size="27" font-weight="700">YEARLY RENEWAL</text>
-  <rect x="85" y="710" width="300" height="55" rx="12" fill="#E7EEF7"/>
-  <text x="110" y="746" fill="#172B4D" font-family="Arial, sans-serif" font-size="20" font-weight="700">Ramadan — adapt with care</text>
-  <rect x="420" y="710" width="300" height="55" rx="12" fill="#EAF3F0"/>
-  <text x="445" y="746" fill="#174B3C" font-family="Arial, sans-serif" font-size="20" font-weight="700">Life changes — revise</text>
-  <rect x="755" y="710" width="360" height="55" rx="12" fill="#F6F0E5"/>
-  <text x="780" y="746" fill="#5A421F" font-family="Arial, sans-serif" font-size="20" font-weight="700">No invented dates or duties</text>
+  <rect x="795" y="290" width="320" height="95" rx="14" fill="#F6F0E5" stroke="#A17A3F" stroke-width="2"/>
+  <text x="955" y="326" text-anchor="middle" fill="#5A421F" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" font-weight="700">نجی جائزہ</text>
+  <text x="955" y="359" text-anchor="middle" fill="#5A421F" font-family="Arial, sans-serif" font-size="18">One gentle question</text>
 
-  <text x="600" y="850" text-anchor="middle" fill="#35465A" font-family="Arial, sans-serif" font-size="18">Protect obligations and rights · Keep voluntary acts manageable · Respect privacy · Adapt when life changes</text>
+  <rect x="55" y="445" width="520" height="195" rx="20" fill="#FFFFFF" stroke="#C6D0DC" stroke-width="2"/>
+  <text x="90" y="490" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" font-weight="700">ہفتہ وار ترتیب</text>
+  <text x="90" y="520" fill="#40536A" font-family="Arial, sans-serif" font-size="17">WEEKLY RHYTHM</text>
+  <text x="95" y="562" fill="#25364A" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22">• جمعہ — فقہی رہنمائی A08 سے</text>
+  <text x="95" y="599" fill="#25364A" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22">• اختیاری خاندانی یا تعلیمی حلقہ</text>
+  <text x="95" y="626" fill="#25364A" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="19">• سادگی اور آرام کے لیے وقت</text>
+
+  <rect x="625" y="445" width="520" height="195" rx="20" fill="#FFFFFF" stroke="#C6D0DC" stroke-width="2"/>
+  <text x="660" y="490" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" font-weight="700">ماہانہ جائزہ</text>
+  <text x="660" y="520" fill="#40536A" font-family="Arial, sans-serif" font-size="17">MONTHLY REVIEW</text>
+  <text x="665" y="562" fill="#25364A" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22">• دو نجی جائزے</text>
+  <text x="665" y="599" fill="#25364A" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22">• حقیقت پسندانہ کام برقرار رکھیں</text>
+  <text x="665" y="626" fill="#25364A" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="19">• ایک چھوٹی تبدیلی منتخب کریں</text>
+
+  <rect x="55" y="670" width="1090" height="175" rx="20" fill="#FFFFFF" stroke="#C6D0DC" stroke-width="2"/>
+  <text x="90" y="715" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" font-weight="700">سالانہ تجدید</text>
+  <text x="90" y="744" fill="#40536A" font-family="Arial, sans-serif" font-size="17">YEARLY RENEWAL</text>
+  <rect x="85" y="765" width="300" height="55" rx="12" fill="#E7EEF7"/>
+  <text x="235" y="800" text-anchor="middle" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22" font-weight="700">رمضان — مناسب تبدیلی</text>
+  <rect x="420" y="765" width="300" height="55" rx="12" fill="#EAF3F0"/>
+  <text x="570" y="800" text-anchor="middle" fill="#174B3C" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22" font-weight="700">زندگی کے نئے مراحل</text>
+  <rect x="755" y="765" width="360" height="55" rx="12" fill="#F6F0E5"/>
+  <text x="935" y="800" text-anchor="middle" fill="#5A421F" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22" font-weight="700">نئی دینی پابندی نہ بنائیں</text>
+
+  <text x="600" y="885" text-anchor="middle" fill="#35465A" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="19">فرض اور حقوق محفوظ رکھیں · اختیاری اعمال آسان رکھیں · رازداری کا احترام کریں · حالات کے مطابق معمول بدلیں</text>
 </svg>
