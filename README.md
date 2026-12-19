@@ -74,7 +74,7 @@ repository brings three endeavours together:
 | Digital library | 95 books · 541 chapters — `48` readable drafted + `493` planned outline rows |
 | Readable manuscripts | 4 labelled editorial drafts — YE-01, A02-01, YE-03, YE-04 |
 | Seeded content blocks | 6,388 (Urdu, Arabic, English, verses, hadith, references, images) |
-| Manuscript drafting | 189 of 207 planned chapters drafted across 16 active workspaces |
+| Manuscript drafting | 190 of 207 planned chapters drafted across 16 active workspaces |
 | Database | PostgreSQL · 40-model Prisma schema · Zod-validated service layer |
 
 ---
@@ -95,7 +95,7 @@ flowchart LR
 | School | Focus | Courses | Manuscript status |
 | --- | --- | :---: | --- |
 | **A** | Foundations of Islam and Muslim Identity | 8 | In progress — complete first-draft sets in A02, A05, A06, A07 and A08; A03 paused at 10/12; A04 planned |
-| **B** | Character, Spirituality and Personal Development | 6 | In progress — B01, B02, B03, B04 and B05 initial first-draft sets complete; B06 at 3/12; YE-05 pathway edition at 5/12 |
+| **B** | Character, Spirituality and Personal Development | 6 | In progress — B01, B02, B03, B04 and B05 initial first-draft sets complete; B06 at 4/12; YE-05 pathway edition at 5/12 |
 | **C** | Muslim Family and Relationships | 7 | Planned |
 | **D** | Islam and the Modern World | 8 | Planned |
 | **E** | Islamic Civilisation, Leadership and the Future | 7 | Planned |
@@ -277,7 +277,7 @@ pie showData
     "Planned outline rows" : 493
 ```
 
-### Manuscript workstreams — 189 of 207 first-draft chapters `█████████ 91%`
+### Manuscript workstreams — 190 of 207 first-draft chapters `█████████▏ 92%`
 
 | Book | Course | First drafts | Progress | In the reader |
 | --- | --- | :---: | --- | --- |
