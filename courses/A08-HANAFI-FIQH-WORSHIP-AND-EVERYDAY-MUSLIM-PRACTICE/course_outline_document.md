@@ -360,3 +360,50 @@ Urdu-first manuscript; separate answer key; issue-specific comparative source re
 ### Review gates
 Specialist Hanafi review plus competent review of every non-Hanafi school represented; hadith and printed-source collation; Arabic/Urdu proofreading; neutrality, educational, safeguarding and accessibility review. Drafting is not approval.
 
+
+## Chapter 15 — exact outline-derived brief
+
+**Official title:** Finding Reliable Answers to Practical Fiqh Questions.  
+**Volume:** III — Everyday Fiqh and applied questions.  
+**Purpose:** Close the course by teaching a safe, reliable process for resolving everyday fiqh questions.
+
+### Learning objectives
+- Follow a question-resolution workflow with reliable sources.
+- Identify trustworthy scholars and resources.
+- Commit to the practice map built across the course.
+
+### Required topics
+**Topic 01 — The question workflow:** define the question precisely; check the school's standard texts and trusted teachers; apply the answer with its conditions.  
+**Topic 02 — Trusted sources and scholars:** local scholars and recognised institutions; published Hanafi works and translations; avoid fatwa-shopping and internet confusion.  
+**Topic 03 — The practice map completed:** review purity, prayer, fasting, zakat, Hajj, halal living; create a personal fiqh notebook; complete the family practice handbook.
+
+**Key questions:** How should a Muslim resolve a new fiqh question? Which resources are trustworthy and why?  
+**Practical application:** Compile a family practice handbook covering the course's five pillars of practice.
+
+### Content boundaries and risk controls
+- This chapter teaches source literacy and responsible question-routing, not independent fatwa production.
+- Distinguish general educational information from a case-specific fatwa; do not tell learners to derive rulings from isolated quotations.
+- Do not name or endorse local scholars, institutions, websites or current contacts without a separate verification and permission record.
+- Do not use popularity, follower count, confident delivery or a polished website as proof of scholarly competence.
+- Identify the edition, publisher, editor, printing and page of any book reference; translations and page numbers vary.
+- Explain that AI-generated answers can fabricate quotations and references; they may help organise a question but cannot replace a qualified scholar or original sources.
+- Protect private family, medical, financial and identity information; do not place confidential details in public tools or group chats.
+- Avoid fatwa-shopping and combining fragments from different answers to obtain a desired result.
+- Keep the family handbook general, dated, reviewed and clear about when to consult a qualified scholar.
+- Do not insert unverified Qur'an/Hadith quotations, local contact details or specific rulings.
+
+### Source and evidence plan
+**Qur'an:** candidate ethical anchors 17:36, 16:43, 21:7, 4:59 and 49:6. Verify context and translation; do not treat them as a substitute for trained legal reasoning.
+
+**Hadith:** investigate relevant verified reports on knowledge, asking, responsible transmission and false attribution. Use Bukhari, Muslim and Muwatta only when an exact report is identified, collated and registered.
+
+**Hanafi texts:** *Mukhtasar al-Quduri*, *Nur al-Idah* with *Maraqi al-Falah*, *Al-Hidaya*, *Bada'i al-Sana'i* and *Radd al-Muhtar*. Explain their level and purpose; do not imply every text is suitable for every beginner or question.
+
+**Digital resources:** evaluate identity, qualifications, institutional accountability, references, date, full question context, correction process and privacy practices. AI and social-media content are not final religious authority.
+
+### Required package
+Urdu-first manuscript; separate teacher answer key; source-literacy register; two accessible non-depictive SVGs (question workflow and course synthesis map); updates to Volume III specification/index, A08 README, course dashboard and pending tracker.
+
+### Review gates
+Qualified Hanafi review; Qur'an/Hadith and printed-edition collation for any quoted material; Arabic/Urdu proofreading; educational and age-level review; safeguarding/privacy and accessibility review. Drafting is not approval.
+
