@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 5
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial editorial package drafted — source collation and review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial editorial package drafted.** The manuscript, separate teacher answer key, preliminary source register and two original SVG visuals are now present. All source entries remain UNVERIFIED pending selected printed-edition collation and qualified human review. Nothing on this page or in the package is scholarly approved or publication-ready.
 
 ## Chapter Purpose
 
@@ -89,12 +89,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first draft committed
+- Separate teacher answer key: Initial draft committed
+- Preliminary source register: Created; all entries UNVERIFIED
+- Visual resources: Two original SVGs committed
+- Printed-source collation: Pending
+- Scholarly review: Pending
+- Educational, Urdu, accessibility and safeguarding review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
@@ -102,3 +104,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Package links
+
+- [Chapter manuscript](../chapters/CHAPTER-05-DUA-SUPPLICATION-AND-DEPENDENCE-ON-ALLAH.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Du'a manners card](../chapters/visuals/CHAPTER-05-DUA-MANNERS-CARD.svg)
+- [Du'a notebook guide](../chapters/visuals/CHAPTER-05-DUA-NOTEBOOK-GUIDE.svg)
+
+The manuscript interprets the outline's notebook task as optional, private reflection. It does not promise outcomes or infer the reason for an unanswered request. The three-outcome report remains UNVERIFIED, and reports concerning a parent's supplication are contextualised without coercive use. Detailed Hanafi rulings remain within A08.
