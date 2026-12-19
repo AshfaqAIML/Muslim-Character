@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Failure-to-Growth Journal — ناکامی سے سیکھنے کا نجی جائزہ</title>
+  <desc id="desc">An accessible Urdu-first worksheet with six private reflection fields: what happened, facts, factors within control, factors outside control, lesson or repair, and one realistic next step. It states that the worksheet is optional and need not be submitted or shared.</desc>
+  <defs>
+    <style>
+      .heading{font:700 34px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#102a43}
+      .sub{font:500 19px "Noto Sans",sans-serif;fill:#486581}
+      .label{font:700 23px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#102a43}
+      .hint{font:500 17px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#526579}
+      .foot{font:600 20px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#243b53}
+    </style>
+  </defs>
+  <rect width="1200" height="900" fill="#f8fafc"/>
+  <rect x="32" y="28" width="1136" height="844" rx="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="600" y="82" text-anchor="middle" class="heading">ناکامی سے سیکھنے کا نجی جائزہ</text>
+  <text x="600" y="116" text-anchor="middle" class="sub">Failure-to-growth journal • Optional private worksheet</text>
+  <g>
+    <rect x="76" y="155" width="500" height="170" rx="18" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="540" y="195" text-anchor="end" class="label">۱ — کیا ہوا؟</text>
+    <text x="540" y="228" text-anchor="end" class="hint">واقعے کو مختصر اور غیر جانب دار انداز میں لکھیں۔</text>
+    <path d="M110 265 H540 M110 292 H540" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 6"/>
+  </g>
+  <g>
+    <rect x="624" y="155" width="500" height="170" rx="18" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+    <text x="1088" y="195" text-anchor="end" class="label">۲ — معلوم حقائق کیا ہیں؟</text>
+    <text x="1088" y="228" text-anchor="end" class="hint">اندازے اور حقیقت میں فرق رکھیں۔</text>
+    <path d="M658 265 H1088 M658 292 H1088" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 6"/>
+  </g>
+  <g>
+    <rect x="76" y="350" width="500" height="170" rx="18" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+    <text x="540" y="390" text-anchor="end" class="label">۳ — میرے اختیار میں کیا تھا؟</text>
+    <text x="540" y="423" text-anchor="end" class="hint">اپنی ذمہ داری کو منصفانہ طور پر پہچانیں۔</text>
+    <path d="M110 460 H540 M110 487 H540" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 6"/>
+  </g>
+  <g>
+    <rect x="624" y="350" width="500" height="170" rx="18" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+    <text x="1088" y="390" text-anchor="end" class="label">۴ — میرے اختیار سے باہر کیا تھا؟</text>
+    <text x="1088" y="423" text-anchor="end" class="hint">دوسروں کے عمل اور غیر متوقع عوامل بھی دیکھیں۔</text>
+    <path d="M658 460 H1088 M658 487 H1088" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 6"/>
+  </g>
+  <g>
+    <rect x="76" y="545" width="500" height="170" rx="18" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+    <text x="540" y="585" text-anchor="end" class="label">۵ — میں نے کیا سیکھا یا درست کرنا ہے؟</text>
+    <text x="540" y="618" text-anchor="end" class="hint">ضروری ہو تو معذرت، تلافی یا نئی مہارت۔</text>
+    <path d="M110 655 H540 M110 682 H540" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 6"/>
+  </g>
+  <g>
+    <rect x="624" y="545" width="500" height="170" rx="18" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+    <text x="1088" y="585" text-anchor="end" class="label">۶ — میرا اگلا چھوٹا قدم کیا ہے؟</text>
+    <text x="1088" y="618" text-anchor="end" class="hint">مدد، وقت اور وسائل کے مطابق قابلِ عمل قدم۔</text>
+    <path d="M658 655 H1088 M658 682 H1088" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 6"/>
+  </g>
+  <rect x="130" y="760" width="940" height="70" rx="18" fill="#e2e8f0"/>
+  <text x="600" y="790" text-anchor="middle" class="foot">یہ سرگرمی اختیاری اور نجی ہے؛ اسے جمع کرانا یا ذاتی تجربہ ظاہر کرنا ضروری نہیں۔</text>
+  <text x="600" y="817" text-anchor="middle" class="hint">Do not use this worksheet for trauma disclosure, diagnosis or spiritual scoring.</text>
+</svg>
