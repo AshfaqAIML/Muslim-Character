@@ -380,3 +380,12 @@ Chapter 08 — *Communication and Conflict Resolution* — now has an Urdu-first
 Qur'anic research leads: 3:159, 41:34–36 and 49:11–12. Hadith leads: speak-good-or-remain-silent and safety from one's tongue and hand, to be traced from anthology locators to primary collections. All source entries remain **UNVERIFIED** pending printed-source collation, approved Urdu translation, tafsir/sharh and qualified human review. Scholarly, educational/psychological, Urdu/Arabic, editorial, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions. No scholarly, clinical or publication approval is implied.
 
 **Next B06 task:** Chapter 09 — *Forgiveness Without Accepting Abuse*.
+
+
+### B06 — Chapter 09 initial editorial package committed — 19 December 2026
+
+Chapter 09 — *Forgiveness Without Accepting Abuse* — now has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals (Forgiveness and Safety Matrix; Private Reflection Page). B06 first-draft progress is **9/12 packages and 18/24 planned visuals**. The manuscript follows the approved three-topic outline: the virtue of pardon; distinctions between forgiveness, optional reconciliation, trust and non-negotiable safety; and a voluntary process of naming harm and feelings, deciding at one's own pace, making du'a and seeking support. Qur'an 3:134 is a research lead requiring full-context tafsir review; the conquest of Makkah is a Seerah research lead, and no popular dialogue is quoted as verbatim. The chapter does not require forgiveness, renewed contact, withdrawal of a complaint or reconciliation. Personal reflection is optional/private and may use a fictional or low-risk example.
+
+All Qur'anic, Hadith, Seerah, classical and contemporary source leads remain **UNVERIFIED** pending printed-source collation and qualified review. Scholarly, psychological/educational, Urdu/Arabic, editorial, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions. No scholarly, clinical or publication approval is implied.
+
+**Next B06 task:** Chapter 10 — *Resilience and Seeking Support*.
