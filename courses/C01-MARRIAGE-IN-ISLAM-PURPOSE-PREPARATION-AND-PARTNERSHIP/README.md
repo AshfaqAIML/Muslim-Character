@@ -17,7 +17,7 @@ This is the C01 course architecture and manuscript workspace. Chapters 01–02 h
 - Core textbook: *Marriage in Islam: Choosing, Preparing and Building a Faithful Partnership*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 16+ · Prerequisites: A02, A03, B01
-- Status: **Chapters 01–02 initial packages drafted; 10 chapters planned; all review gates open**
+- Status: **Chapters 01–03 initial packages drafted; 9 chapters planned; all review gates open**
 
 ## How to write a chapter here
 
@@ -42,3 +42,15 @@ Chapter 01 — *Marriage as an Islamic Institution* — now has an initial five-
 - [Vision statement template (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-01-VISION-STATEMENT-TEMPLATE.svg)
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 \n\n## Chapter 02 production update — 20 December 2026\n\nChapter 02 — *Love, Mercy and Tranquillity* — now has an initial five-file editorial package: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Three Gifts Diagram; Climate Check Card). It follows the approved outline: sakanah, mawaddah and rahmah; daily practices at the door and table; and a climate check, early repair and the home as children's first classroom. The welcome-home ritual can be completed using a fictional future household and requires no personal disclosure. The manuscript distinguishes ordinary disagreement from coercion, threats and violence; mercy is not presented as tolerating abuse. All source entries remain UNVERIFIED. Specialist review and publication gates remain open; D-03 and D-04 remain curriculum-owner decisions.\n\n## Chapter 02 — Love, Mercy and Tranquillity\n\n- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-02-LOVE-MERCY-AND-TRANQUILLITY.md)\n- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)\n- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)\n- [Three gifts diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-02-THREE-GIFTS-DIAGRAM.svg)\n- [Climate check card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-02-CLIMATE-CHECK-CARD.svg)\n
+
+## Chapter 03 production update — 20 December 2026
+
+Chapter 03 — *Readiness for Marriage* — has an initial five-file editorial package: detailed Urdu-first manuscript, separate teacher answer key, preliminary source register, Readiness Inventory SVG and Preparation Planner SVG. The chapter follows its approved three-topic outline: readiness dimensions (emotional maturity and anger control, financial basics and responsibility, Islamic knowledge, humility and service); private self-assessment with trusted mentor input and growth without shame; and a flexible preparation plan covering communication, cooking, budgeting, conflict, marriage fiqh, parenting basics, patience and service. The inventory is private and non-diagnostic; the one-year plan is an adaptable educational example, not a marriage deadline or universal prerequisite. Learners aged 16+ are not presumed to be seeking marriage. No personal disclosure is required. No direct Qur'anic verse or Hadith is quoted as authenticated. All source leads remain UNVERIFIED. Specialist Hanafi/Ahl-e-Sunnat, Hadith (if selected), legal/safeguarding, educational/psychological, financial-literacy, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions; no publication approval is implied.
+
+### Chapter 03 files
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-03-READINESS-FOR-MARRIAGE.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Readiness Inventory (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-03-READINESS-INVENTORY.svg)
+- [Preparation Planner (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-03-PREPARATION-PLANNER.svg)
