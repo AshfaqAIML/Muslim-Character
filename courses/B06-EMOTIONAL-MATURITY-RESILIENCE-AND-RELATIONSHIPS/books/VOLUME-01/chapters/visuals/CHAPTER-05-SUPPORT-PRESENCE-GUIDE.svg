@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">غم زدہ شخص کے ساتھ موجودگی کی رہنما فہرست</title>
+<desc id="desc">مدد کرنے والے کے لیے چار قدم: اجازت لے کر موجود رہنا، سننا، واضح عملی مدد پیش کرنا، اور بعد میں بھی رابطہ رکھنا۔ ساتھ ہی نقصان دہ جملوں سے بچنے کی یاد دہانی۔</desc>
+<defs><style>
+.bg{fill:#f7f5f0}.card{fill:#fff;stroke:#40576d;stroke-width:3}.good{fill:#e8f1eb;stroke:#416a51;stroke-width:3}.avoid{fill:#f7ece8;stroke:#8b5145;stroke-width:3}.head{font:700 34px sans-serif;fill:#17283c}.txt{font:27px sans-serif;fill:#23364a}.small{font:22px sans-serif;fill:#3f5266}
+</style></defs>
+<rect class="bg" width="1200" height="760" rx="24"/>
+<text class="head" x="600" y="65" text-anchor="middle" direction="rtl">غم زدہ شخص کے ساتھ کیسے رہیں؟</text>
+<rect class="good" x="70" y="120" width="500" height="125" rx="20"/>
+<text class="txt" x="320" y="170" text-anchor="middle" direction="rtl">۱۔ اجازت لے کر موجود رہیں</text>
+<text class="small" x="320" y="210" text-anchor="middle" direction="rtl">کیا میں آپ کے ساتھ بیٹھوں؟</text>
+<rect class="good" x="630" y="120" width="500" height="125" rx="20"/>
+<text class="txt" x="880" y="170" text-anchor="middle" direction="rtl">۲۔ توجہ سے سنیں</text>
+<text class="small" x="880" y="210" text-anchor="middle" direction="rtl">بات یا خاموشی، دونوں کا احترام</text>
+<rect class="good" x="70" y="280" width="500" height="125" rx="20"/>
+<text class="txt" x="320" y="330" text-anchor="middle" direction="rtl">۳۔ واضح مدد پیش کریں</text>
+<text class="small" x="320" y="370" text-anchor="middle" direction="rtl">کھانا، سواری، خریداری، بچوں کی مدد</text>
+<rect class="good" x="630" y="280" width="500" height="125" rx="20"/>
+<text class="txt" x="880" y="330" text-anchor="middle" direction="rtl">۴۔ بعد میں بھی رابطہ رکھیں</text>
+<text class="small" x="880" y="370" text-anchor="middle" direction="rtl">یاد کے دنوں میں بھی حال پوچھیں</text>
+<rect class="avoid" x="70" y="455" width="1060" height="180" rx="20"/>
+<text class="txt" x="600" y="505" text-anchor="middle" direction="rtl">ان جملوں سے بچیں</text>
+<text class="small" x="600" y="550" text-anchor="middle" direction="rtl">“اب رونا بند کرو”  •  “مضبوط بنو”  •  “یہ تمہارے گناہ کی سزا ہے”</text>
+<text class="small" x="600" y="590" text-anchor="middle" direction="rtl">درد کو چھوٹا نہ دکھائیں، الزام نہ دیں، جلد ٹھیک ہونے کا دباؤ نہ ڈالیں۔</text>
+<text class="small" x="600" y="685" text-anchor="middle" direction="rtl">شدید تکلیف یا حفاظت کا خطرہ ہو تو قابلِ اعتماد بالغ اور مناسب پیشہ ورانہ مدد شامل کریں۔</text>
+</svg>
