@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">B03 course synthesis map</title><desc id="desc">A course synthesis map linking understanding tazkiyah and the heart, intention and repentance, reforming harmful traits, developing virtues, remembrance and self-review, Shariah boundaries and responsible teachers, and then a sustainable lifelong programme. The map concludes that a course ending is the beginning of continued learning, not spiritual completion.</desc>
+<rect width="1200" height="900" rx="28" fill="#f7f5ef"/>
+<text x="600" y="64" text-anchor="middle" font-family="sans-serif" font-size="38" font-weight="700" fill="#243447">B03 — COURSE SYNTHESIS MAP</text>
+<text x="600" y="107" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#526273">From foundational understanding to lifelong practice</text>
+<g font-family="sans-serif">
+<rect x="330" y="145" width="540" height="95" rx="20" fill="#243e59"/>
+<text x="600" y="185" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">FOUNDATIONS</text>
+<text x="600" y="216" text-anchor="middle" font-size="19" fill="#e6edf4">Ch. 01–02 · Tazkiyah and the heart</text>
+<path d="M600 240 V275" stroke="#64748b" stroke-width="4"/>
+<rect x="330" y="275" width="540" height="95" rx="20" fill="#e5edf3" stroke="#8ba7bb" stroke-width="2"/>
+<text x="600" y="315" text-anchor="middle" font-size="24" font-weight="700" fill="#274b63">INTENTION &amp; RETURN</text>
+<text x="600" y="345" text-anchor="middle" font-size="19" fill="#304a5e">Ch. 03–04 · Niyyah, sincerity and tawbah</text>
+<path d="M600 370 V405" stroke="#64748b" stroke-width="4"/>
+<rect x="330" y="405" width="540" height="95" rx="20" fill="#f3e8d4" stroke="#c6a76c" stroke-width="2"/>
+<text x="600" y="445" text-anchor="middle" font-size="24" font-weight="700" fill="#6a4e1e">REFORM &amp; VIRTUES</text>
+<text x="600" y="475" text-anchor="middle" font-size="19" fill="#76551e">Ch. 05–09 · Heart diseases, character and tawakkul</text>
+<path d="M600 500 V535" stroke="#64748b" stroke-width="4"/>
+<rect x="330" y="535" width="540" height="95" rx="20" fill="#e7eee5" stroke="#86a58c" stroke-width="2"/>
+<text x="600" y="575" text-anchor="middle" font-size="24" font-weight="700" fill="#31543c">PRACTICE &amp; GUIDANCE</text>
+<text x="600" y="605" text-anchor="middle" font-size="19" fill="#31543c">Ch. 10–13 · Dhikr, muhasabah, boundaries and teachers</text>
+<path d="M600 630 V665" stroke="#64748b" stroke-width="4"/>
+<rect x="245" y="665" width="710" height="105" rx="22" fill="#e9e7f3" stroke="#aaa4ce" stroke-width="3"/>
+<text x="600" y="707" text-anchor="middle" font-size="27" font-weight="700" fill="#45406c">LIFELONG TAZKIYAH</text>
+<text x="600" y="740" text-anchor="middle" font-size="20" fill="#45406c">Ch. 14 · A sustainable, reviewed and adaptable programme</text>
+<rect x="100" y="800" width="1000" height="55" rx="16" fill="#fff" stroke="#c8cfd3" stroke-width="2"/>
+<text x="600" y="836" text-anchor="middle" font-size="20" font-weight="700" fill="#243447">Course completed ≠ purification completed. Continue learning with balance and hope.</text>
+</g></svg>
