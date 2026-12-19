@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 4
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial editorial package committed — review gates open
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial five-file editorial package committed.** The manuscript, separate teacher answer key, preliminary source register and two original SVGs are present. All sources remain UNVERIFIED; scholarly, educational, psychological, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. No approval or publication clearance is implied.
 
 ## Chapter Purpose
 
@@ -89,12 +89,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial Urdu-first manuscript committed — review required
+- Source collation: Research leads registered; all remain UNVERIFIED
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
 - Publication: Not started
+
+## Initial Package and Review Notes
+
+The initial package contains the Urdu-first manuscript, separate teacher answer key, preliminary source register, Fear Sorting Table SVG and Control Circle Worksheet SVG. The “two wings” image for hope and fear is a teaching metaphor, not a Hadith. The manuscript distinguishes genuine protective fear from worry based on unverified catastrophic predictions; it does not treat normal fear or anxiety as a faith deficit. Du'a and hope are not presented as substitutes for professional care. Tele-MANAS 14416 is included as a service lead and must be revalidated before publication. Every source remains UNVERIFIED pending printed-source collation and qualified specialist review.
 
 ## Editorial Notes
 
