@@ -56,7 +56,7 @@
 | Prerequisites | B01 and B05 |
 | Primary discipline | Islamic ethics and personal wellbeing |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Planned — no manuscript |
+| Current production state | Chapter 01 of 12 has an initial five-file editorial package; source collation and human review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -150,7 +150,7 @@ This section consolidates all 12 planned chapters in their official order. Chapt
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Understanding the Self (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first editorial package committed; source collation and human review pending.
 
 **Educational purpose**
 
@@ -218,11 +218,14 @@ Why it belongs here: the chapter carries its part's purpose — introduce emotio
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals committed: [Emotion triangle diagram](../chapters/visuals/CHAPTER-01-EMOTION-TRIANGLE-DIAGRAM.svg) and [Body signals map](../chapters/visuals/CHAPTER-01-BODY-SIGNALS-MAP.svg).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: Urdu-first manuscript — committed; separate teacher key — committed; preliminary source register — committed with all leads UNVERIFIED; two SVG visuals — committed. Printed-source collation, qualified scholarly review, psychological/educational review, editorial and Urdu/Arabic review, accessibility, safeguarding and publication — not started.
 
 ---
+
+
+**Chapter 01 production note — 19 December 2026:** The five-file initial editorial package is committed: Urdu-first manuscript, separate teacher answer key, preliminary source register, Emotion Triangle Diagram SVG and Body Signals Map SVG. The trigger log is private and may use fictional or low-stakes examples; no learner's personal log is collected or graded. Body signals are not diagnostic and the emotion-thought-action triangle is a limited teaching aid. Qur'anic, Hadith, classical and psychological leads remain UNVERIFIED. All specialist scholarly, psychological/educational, Urdu/Arabic, editorial, accessibility and safeguarding review gates remain open. B06 first-draft progress: **1/12 packages; 2/24 visuals**. **Next: Chapter 02 — The Heart, Mind and Human Conduct.**
 
 ### Chapter 02 — The Heart, Mind and Human Conduct
 
