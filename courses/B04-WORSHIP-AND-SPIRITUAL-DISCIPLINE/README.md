@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B04
 
-This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapter 01 has an initial editorial package; Chapters 02–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
+This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–02 have initial editorial packages; Chapters 03–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - Core textbook: *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A03 and A08
-- Status: **Initial editorial package drafted — 1/12 chapters; source and review gates open**
+- Status: **Initial editorial packages drafted — 2/12 chapters; source and review gates open**
 
 ## Chapter production status
 
@@ -26,6 +26,10 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - [Chapter 01 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
 - [Chapter 01 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
 - Chapter 01 visuals: worship tree diagram and private practice audit sheet.
+- [Chapter 02 manuscript](books/VOLUME-01/chapters/CHAPTER-02-DIFFERENCE-BETWEEN-RITUAL-AND-SPIRITUAL-MEANING.md)
+- [Chapter 02 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Chapter 02 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- Chapter 02 visuals: form-meaning bridge and prayer meanings card.
 
 ## How to write a chapter here
 
