@@ -73,7 +73,7 @@ repository brings three endeavours together:
 | Digital library | 95 books · 541 chapters — `48` readable drafted + `493` planned outline rows |
 | Readable manuscripts | 4 labelled editorial drafts — YE-01, A02-01, YE-03, YE-04 |
 | Seeded content blocks | 6,388 (Urdu, Arabic, English, verses, hadith, references, images) |
-| Manuscript drafting | 169 of 183 planned chapters drafted across 14 active workspaces |
+| Manuscript drafting | 170 of 183 planned chapters drafted across 14 active workspaces |
 | Database | PostgreSQL · 40-model Prisma schema · Zod-validated service layer |
 
 ---
@@ -276,7 +276,7 @@ pie showData
     "Planned outline rows" : 493
 ```
 
-### Manuscript workstreams — 169 of 183 first-draft chapters `█████████▎ 92%`
+### Manuscript workstreams — 170 of 183 first-draft chapters `█████████▎ 93%`
 
 | Book | Course | First drafts | Progress | In the reader |
 | --- | --- | :---: | --- | --- |
@@ -291,7 +291,7 @@ pie showData
 | Beautiful Character: Building the Muslim Personality Through Akhlaq | B01 | 14 / 14 | `██████████ 100%` | Planned placeholder |
 | The Art of Adab: How a Muslim Lives, Learns and Interacts | B02 | 13 / 13 | `██████████ 100%` | Planned placeholder |
 | Purifying the Heart: Tazkiyah, Self-Discipline and Spiritual Growth | B03 | 14 / 14 | `██████████ 100%` | Planned placeholder |
-| Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah | B04 | 7 / 12 | `█████▊░░░░ 58%` | Planned placeholder |
+| Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah | B04 | 8 / 12 | `██████▋░░░ 67%` | Planned placeholder |
 | Understanding Islam | A03 | 10 / 12 | `████████▍░ 83%` | Planned placeholder |
 | The Good Muslim: Manners and Beautiful Character | B01/B02 · YE edition | 5 / 12 | `████▏░░░░░ 42%` | Planned placeholder |
 
