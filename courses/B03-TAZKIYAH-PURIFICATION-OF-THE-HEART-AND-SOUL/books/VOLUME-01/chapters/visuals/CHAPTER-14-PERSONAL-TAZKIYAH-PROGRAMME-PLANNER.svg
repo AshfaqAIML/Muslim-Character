@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Personal tazkiyah programme planner</title><desc id="desc">A flexible planner showing daily, weekly, monthly and 90-day review cycles. Daily includes responsibilities, verified remembrance and brief optional reflection. Weekly includes study, simplicity review and counsel. Monthly includes pattern review and one correction. The 90-day cycle evaluates and adapts the plan. It emphasizes that these are flexible planning prompts, not new religious obligations.</desc>
+<rect width="1200" height="900" rx="28" fill="#f7f5ef"/>
+<text x="600" y="66" text-anchor="middle" font-family="sans-serif" font-size="38" font-weight="700" fill="#243447">MY PERSONAL TAZKIYAH PROGRAMME</text>
+<text x="600" y="110" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#526273">A flexible rhythm — adapt it to your responsibilities and capacity</text>
+<g font-family="sans-serif">
+<rect x="80" y="150" width="490" height="240" rx="22" fill="#e5edf3" stroke="#8ba7bb" stroke-width="3"/>
+<text x="125" y="202" font-size="30" font-weight="700" fill="#274b63">DAILY</text>
+<text x="125" y="248" font-size="20" fill="#304a5e">• Fulfil responsibilities and duties</text>
+<text x="125" y="286" font-size="20" fill="#304a5e">• Use only verified remembrance</text>
+<text x="125" y="324" font-size="20" fill="#304a5e">• Brief, optional reflection</text>
+<text x="125" y="362" font-size="18" fill="#526273">Keep private notes private</text>
+<rect x="630" y="150" width="490" height="240" rx="22" fill="#e7eee5" stroke="#86a58c" stroke-width="3"/>
+<text x="675" y="202" font-size="30" font-weight="700" fill="#31543c">WEEKLY</text>
+<text x="675" y="248" font-size="20" fill="#31543c">• Reliable study or learning circle</text>
+<text x="675" y="286" font-size="20" fill="#31543c">• Review one simplicity choice</text>
+<text x="675" y="324" font-size="20" fill="#31543c">• Seek suitable counsel if needed</text>
+<text x="675" y="362" font-size="18" fill="#526273">No monitoring or public proof</text>
+<rect x="80" y="425" width="490" height="240" rx="22" fill="#f3e8d4" stroke="#c6a76c" stroke-width="3"/>
+<text x="125" y="477" font-size="30" font-weight="700" fill="#6a4e1e">MONTHLY</text>
+<text x="125" y="523" font-size="20" fill="#76551e">• Review patterns and questions</text>
+<text x="125" y="561" font-size="20" fill="#76551e">• Choose one realistic correction</text>
+<text x="125" y="599" font-size="20" fill="#76551e">• Plan study and consultation</text>
+<text x="125" y="637" font-size="18" fill="#76551e">Adapt for health and responsibilities</text>
+<rect x="630" y="425" width="490" height="240" rx="22" fill="#e9e7f3" stroke="#aaa4ce" stroke-width="3"/>
+<text x="675" y="477" font-size="30" font-weight="700" fill="#45406c">EVERY 90 DAYS</text>
+<text x="675" y="523" font-size="20" fill="#45406c">• What was genuinely helpful?</text>
+<text x="675" y="561" font-size="20" fill="#45406c">• What was unrealistic or difficult?</text>
+<text x="675" y="599" font-size="20" fill="#45406c">• What one step comes next?</text>
+<text x="675" y="637" font-size="18" fill="#45406c">Adjust — do not grade spiritual worth</text>
+<rect x="100" y="710" width="1000" height="112" rx="20" fill="#ffffff" stroke="#c8cfd3" stroke-width="2"/>
+<text x="600" y="754" text-anchor="middle" font-size="24" font-weight="700" fill="#243447">FOUNDATION: DUTIES · RIGHTS · SOUND KNOWLEDGE · BALANCE</text>
+<text x="600" y="791" text-anchor="middle" font-size="18" fill="#526273">Planning suggestions only — no new fixed devotional counts or obligations.</text>
+<text x="600" y="865" text-anchor="middle" font-size="18" fill="#526273">Personal, voluntary and adaptable across life stages.</text>
+</g></svg>
