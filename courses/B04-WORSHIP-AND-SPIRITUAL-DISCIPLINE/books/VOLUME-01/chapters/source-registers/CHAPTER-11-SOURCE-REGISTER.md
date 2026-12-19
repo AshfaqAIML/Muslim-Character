@@ -211,3 +211,17 @@
 - [ ] All source entries retain honest evidence states until human verification.
 
 **Overall source state: UNVERIFIED.**
+
+
+### B04-CH11-HAD-007 — Actions and reward according to intention
+
+- **Source type:** Primary religious source — Hadith.
+- **Collection:** Sahih al-Bukhari.
+- **Reference:** Hadith 1; Kitab Bad' al-Wahy, chapter on the beginning of revelation.
+- **Narrator:** Umar ibn al-Khattab رضي الله عنه.
+- **Claim supported:** The reward of actions is connected to intentions; the report's own example concerns emigration and its intended purpose.
+- **Context limitation:** The manuscript applies the general principle of intention to lawful responsibilities, while explicitly stating that intention does not turn an unlawful act into a permissible one or excuse neglect of rights. Do not quote the narration as a blanket ruling that every ordinary activity automatically becomes worship.
+- **Arabic wording / Urdu translation:** Not reproduced; selected printed edition and translation required.
+- **Online locator:** https://sunnah.com/bukhari:1
+- **Verification state:** UNVERIFIED.
+- **Review required:** Hadith specialist and qualified Hanafi/Ahl-e-Sunnat scholar.
