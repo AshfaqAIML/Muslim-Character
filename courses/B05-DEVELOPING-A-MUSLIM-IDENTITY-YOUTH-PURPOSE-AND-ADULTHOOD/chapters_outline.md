@@ -56,7 +56,7 @@
 | Prerequisites | A02 and B01 |
 | Primary discipline | Youth Tarbiyah and personal development |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Planned — no manuscript |
+| Current production state | Initial editorial production underway — Chapter 01 of 12 has an initial package; source collation and reviews pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -1308,8 +1308,11 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The contemporary research base for the youth-development chapters is not yet collected or verified. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Planned — no manuscript. Architecture and outlines are planning only; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
+Current production state of this course: Initial editorial production underway — Chapter 01 of 12 has an initial package (one manuscript, one separate teacher key, one preliminary source register and two original SVG visuals). Chapters 02–12 remain outline-only. Printed-source collation, qualified scholarly review, educational review, editorial and Urdu/Arabic review, accessibility, safeguarding and publication gates remain open. Architecture and outlines are planning documents; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
 
 ---
 
 **End of B05 Consolidated Chapters Outline — Version 1.0 (19 December 2026).**
+
+
+**Chapter 01 production note — 19 December 2026:** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals (Identity Layers Diagram; Identity Statement Template) are committed. The manuscript treats faith as the guiding centre of Muslim identity while respecting lawful family, language, culture and nationality; it does not rank learners by appearance or background. The identity statement and mentor-sharing are voluntary and private. All Qur'anic, Hadith and academic entries remain UNVERIFIED pending source and human review. B05 progress is 1/12 initial editorial packages.
