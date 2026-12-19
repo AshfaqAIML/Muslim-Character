@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+<title id="title">صورت اور معنی کا پُل</title>
+<desc id="desc">A non-depictive Urdu educational diagram showing outward form and inward meaning as two sides joined by learning and preparation, leading to integrated worship. It contains no depiction of Allah, Prophets or the unseen.</desc>
+<rect width="1400" height="900" fill="#f7f5ef"/>
+<text x="700" y="78" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="42" font-weight="700" fill="#18324b">عبادت: صورت اور معنی کا پُل</text>
+<text x="700" y="124" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="23" fill="#526477">دونوں پہلو ایک دوسرے کے معاون ہیں، ایک دوسرے کا بدل نہیں</text>
+<rect x="92" y="205" width="470" height="330" rx="28" fill="#e8f0fa" stroke="#6e8fb7" stroke-width="4"/>
+<text x="327" y="265" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="34" font-weight="700" fill="#18324b">ظاہری صورت</text>
+<text x="327" y="322" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="24" fill="#23384d">مقررہ طریقہ</text>
+<text x="327" y="365" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="24" fill="#23384d">اعمال اور ترتیب</text>
+<text x="327" y="408" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="24" fill="#23384d">ادب اور نظم</text>
+<text x="327" y="465" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="19" fill="#526477">شرعی تفصیل: مستند علم اور A08</text>
+<rect x="838" y="205" width="470" height="330" rx="28" fill="#edf4eb" stroke="#78a17e" stroke-width="4"/>
+<text x="1073" y="265" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="34" font-weight="700" fill="#183f34">باطنی معنی</text>
+<text x="1073" y="322" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="24" fill="#25483c">نیت اور مقصد</text>
+<text x="1073" y="365" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="24" fill="#25483c">توجہ اور عاجزی</text>
+<text x="1073" y="408" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="24" fill="#25483c">یاد اور شعور</text>
+<text x="1073" y="465" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="19" fill="#526477">انسان کے باطن کا فیصلہ انسان نہیں کرتا</text>
+<path d="M562 365 C635 365 645 365 700 365 C755 365 765 365 838 365" fill="none" stroke="#b78b52" stroke-width="22" stroke-linecap="round"/>
+<path d="M562 365 L590 338 L590 392 Z M838 365 L810 338 L810 392 Z" fill="#b78b52"/>
+<rect x="520" y="520" width="360" height="92" rx="22" fill="#fff" stroke="#b78b52" stroke-width="3"/>
+<text x="700" y="558" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="28" font-weight="700" fill="#6d4b25">علم اور تیاری</text>
+<text x="700" y="590" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="18" fill="#526477">معنی کو عمل سے جوڑنے کا ذریعہ</text>
+<path d="M700 458 L700 520" stroke="#b78b52" stroke-width="6" stroke-linecap="round"/>
+<rect x="370" y="690" width="660" height="115" rx="28" fill="#18324b"/>
+<text x="700" y="742" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="36" font-weight="700" fill="#ffffff">متوازن عبادت</text>
+<text x="700" y="780" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="21" fill="#e8eef5">صحیح طریقہ + بامقصد توجہ</text>
+<path d="M327 535 L327 635 L480 690 M1073 535 L1073 635 L920 690 M700 612 L700 690" fill="none" stroke="#718096" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="700" y="855" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="17" fill="#526477">تعلیمی خاکہ — فقہی فتویٰ یا قبولیت کی پیمائش نہیں</text>
+</svg>
