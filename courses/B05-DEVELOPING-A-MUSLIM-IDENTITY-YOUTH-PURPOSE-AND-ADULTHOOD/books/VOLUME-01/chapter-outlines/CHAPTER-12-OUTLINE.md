@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 12
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package committed — source collation and human review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial editorial package committed to main.** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals are present. No source is represented as verified; no scholarly, educational, editorial, accessibility or safeguarding approval is claimed. This package is not publication-ready.
 
 ## Chapter Purpose
 
@@ -89,11 +89,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
+- Urdu-first manuscript: Committed — [Chapter 12 manuscript](../chapters/CHAPTER-12-PREPARING-FOR-RESPONSIBLE-ADULTHOOD.md)
+- Separate teacher answer key: Committed — [Answer key](../chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- Preliminary source register: Committed — [Source register](../chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md); all leads remain UNVERIFIED
+- Visual 1: Committed — [Readiness rubric SVG](../chapters/visuals/CHAPTER-12-READINESS-RUBRIC.svg)
+- Visual 2: Committed — [Covenant template SVG](../chapters/visuals/CHAPTER-12-COVENANT-TEMPLATE.svg)
+- Printed-source collation: Not started
+- Qualified scholarly review: Not started
 - Educational review: Not started
-- Editorial review: Not started
+- Editorial and Urdu/Arabic review: Not started
+- Accessibility and safeguarding review: Not started
 - Publication: Not started
 
 ## Editorial Notes
@@ -102,3 +107,7 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+## Initial package note
+
+The initial five-file package is committed on `main`. The covenant activity is private and adaptable; a mentor witness is conditional on consent and safe circumstances, not an assessment requirement. The closing du'a is not supplied as a prescribed transmitted formula: the manuscript allows a learner's personal supplication in their own language until a specific sourced text, if desired, is selected and reviewed.
