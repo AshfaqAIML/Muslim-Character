@@ -27,7 +27,7 @@
 
 <text> </text>
 
-**Important:** The 111 drafted manuscripts represent first-draft work across ten course/edition workspaces.
+**Important:** The 125 drafted manuscripts represent first-draft work across eleven course/edition workspaces; draft counts do not imply scholarly approval or publication readiness.
 
 ---
 
