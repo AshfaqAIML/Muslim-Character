@@ -2,7 +2,7 @@
 
 **Book:** *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*  
 **Course:** B04 — Worship and Spiritual Discipline  
-**Status:** Chapters 01–04 have initial editorial packages. Eight chapter packages remain to be drafted. Source collation and all review gates remain open.
+**Status:** Chapters 01–05 have initial editorial packages. Seven chapter packages remain to be drafted. Source collation and all review gates remain open.
 
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
@@ -10,7 +10,7 @@
 | 02 | The Difference Between Ritual and Spiritual Meaning. | [Manuscript](CHAPTER-02-DIFFERENCE-BETWEEN-RITUAL-AND-SPIRITUAL-MEANING.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Form-meaning bridge](visuals/CHAPTER-02-FORM-MEANING-BRIDGE.svg) · [Prayer meanings card](visuals/CHAPTER-02-PRAYER-MEANINGS-CARD.svg) | Initial Urdu editorial draft; source and review gates open |
 | 03 | Developing Khushu in Salah. | [Manuscript](CHAPTER-03-DEVELOPING-KHUSHU-IN-SALAH.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Khushu training ladder](visuals/CHAPTER-03-KHUSHU-TRAINING-LADDER.svg) · [Prayer presence journal](visuals/CHAPTER-03-PRAYER-PRESENCE-JOURNAL.svg) | Initial Urdu editorial draft; source and review gates open |
 | 04 | The Spiritual Meaning of Fasting. | [Manuscript](CHAPTER-04-SPIRITUAL-MEANING-OF-FASTING.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Fasting training pyramid](visuals/CHAPTER-04-FASTING-TRAINING-PYRAMID.svg) · [Voluntary fasts calendar](visuals/CHAPTER-04-VOLUNTARY-FASTS-CALENDAR.svg) | Initial Urdu editorial draft; source and review gates open |
-| 05 | Dua: Supplication and Dependence on Allah. | — | — | — | — | Planned — outline only |
+| 05 | Dua: Supplication and Dependence on Allah. | [Manuscript](CHAPTER-05-DUA-SUPPLICATION-AND-DEPENDENCE-ON-ALLAH.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Dua manners card](visuals/CHAPTER-05-DUA-MANNERS-CARD.svg) · [Dua notebook guide](visuals/CHAPTER-05-DUA-NOTEBOOK-GUIDE.svg) | Initial Urdu editorial draft; source and review gates open |
 | 06 | Dhikr and Remembrance. | — | — | — | — | Planned — outline only |
 | 07 | Qur'an Recitation and Reflection. | — | — | — | — | Planned — outline only |
 | 08 | Night Worship and Personal Devotion. | — | — | — | — | Planned — outline only |
@@ -21,7 +21,7 @@
 
 ## Status and review note
 
-Chapters 01–04 are initial editorial packages, not evidence of source verification, scholarly approval, educational approval, safeguarding approval or publication clearance. Chapter 01's Qur'anic locators, Chapter 02's Qur'anic/Hadith research leads, Chapter 03's three Qur'anic leads and Chapter 04's Qur'anic/Hadith leads remain UNVERIFIED pending exact printed Mushaf, translation and tafsir collation. The teacher answer key and visuals are also initial drafts and require the review gates recorded in the source register and course outline document.
+Chapters 01–05 are initial editorial packages, not evidence of source verification, scholarly approval, educational approval, safeguarding approval or publication clearance. Chapter 01's Qur'anic locators, Chapter 02's Qur'anic/Hadith research leads, Chapter 03's three Qur'anic leads and Chapter 04's Qur'anic/Hadith leads remain UNVERIFIED pending exact printed Mushaf, translation and tafsir collation. The teacher answer key and visuals are also initial drafts and require the review gates recorded in the source register and course outline document.
 
 ## Folder structure
 
@@ -36,3 +36,6 @@ Chapter 02's online Qur'anic and Hadith locators are research aids only. Exact p
 Chapter 03's two-week reflection journal is optional and private; it is not a spiritual scorecard or compulsory reporting tool. Its Qur'anic locators are research aids only. Exact printed-edition collation and qualified specialist review remain outstanding.
 
 Chapter 04's voluntary fasting calendar is an educational planning aid only. It does not prescribe a schedule or create an obligation. The activity must not pressure minors or learners with health concerns. Its source locators remain UNVERIFIED pending exact printed editions and qualified review.
+
+
+Chapter 05's source leads for Qur'an 40:60 and 2:186, the Tirmidhi/Muslim/Abu Dawud reports and the reported three-outcome explanation remain UNVERIFIED pending printed-edition collation and appropriate scholarly review. The dua notebook guide is optional and private; it is not to be collected, graded or treated as a measure of acceptance or spiritual worth.
