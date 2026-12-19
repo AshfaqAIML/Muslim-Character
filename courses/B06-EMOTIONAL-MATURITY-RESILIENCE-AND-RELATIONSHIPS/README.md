@@ -17,7 +17,7 @@ The B06 workspace develops emotional literacy, compassionate communication, heal
 - Core textbook: *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: B01 and B05
-- Status: **Chapter 01 of 12 has an initial editorial package; source collation and all human review gates remain open.**
+- Status: **Chapters 01–02 of 12 have initial editorial packages; source collation and all human review gates remain open.**
 
 ## Chapter 01 — Understanding Human Emotions
 
@@ -27,7 +27,21 @@ The B06 workspace develops emotional literacy, compassionate communication, heal
 - [Emotion triangle diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-01-EMOTION-TRIANGLE-DIAGRAM.svg)
 - [Body signals map (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-01-BODY-SIGNALS-MAP.svg)
 
-The chapter distinguishes emotion, thought and action; introduces non-shaming emotional vocabulary; and starts a private one-week trigger log. It does not use emotions or bodily signals as diagnoses, and the log is not collected or graded. Religious and psychological source leads remain UNVERIFIED. Scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility and safeguarding review remains outstanding.
+This opening chapter distinguishes emotion, thought and action; introduces non-shaming emotional vocabulary; and starts a private one-week trigger log. The log is not collected or graded. Body signals are not diagnoses.
+
+## Chapter 02 — The Heart, Mind and Human Conduct
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-02-HEART-MIND-AND-HUMAN-CONDUCT.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Heart-mind-body diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-02-HEART-MIND-BODY-DIAGRAM.svg)
+- [Pause practice card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-02-PAUSE-PRACTICE-CARD.svg)
+
+This chapter presents heart, reason and body as a limited introductory teaching model, not a clinical or universal theological schema. It follows the context of the “piece of flesh” narration, explains how resentment, anxiety and gratitude may influence conduct, and teaches a five-step pause practice. The Sunnah supplication is paraphrased by meaning only; the source register records numbering variation pending print-edition reconciliation.
+
+## B06 first-draft status
+
+B06 has **2/12 initial chapter packages**: two Urdu-first manuscripts, two separate teacher keys, two preliminary source registers and four original SVG visuals. All religious and contemporary research leads remain UNVERIFIED. Scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility and safeguarding review remains outstanding. D-03 and D-04 remain owner decisions.
 
 ## How to continue
 
@@ -36,3 +50,5 @@ The chapter distinguishes emotion, thought and action; introduces non-shaming em
 3. Keep all source leads unverified until checked; do not invent quotations or clinical claims.
 4. Produce a separate teacher key, preliminary source register and two accessible original SVGs for each chapter.
 5. Update course and central progress records, then read back every committed file.
+
+**Next: Chapter 03 — Anger and Self-Control.**
