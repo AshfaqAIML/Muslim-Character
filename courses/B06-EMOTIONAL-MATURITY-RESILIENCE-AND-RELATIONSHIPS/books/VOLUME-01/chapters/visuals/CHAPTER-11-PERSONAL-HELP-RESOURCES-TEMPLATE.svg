@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Personal Help Resources Template</title>
+<desc id="desc">A private Urdu worksheet template with spaces for early warning signs, a trusted adult, a qualified health professional, verified local emergency resources, and a backup contact. It warns users not to record sensitive information if the card cannot be stored safely.</desc>
+<rect width="1200" height="900" fill="#fffdf7"/>
+<text x="600" y="75" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="42" font-weight="700" fill="#1f2937">میرا ذاتی مدد کارڈ</text>
+<text x="600" y="120" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="22" fill="#475569">اسے نجی اور محفوظ رکھیں؛ ذاتی معلومات لکھنا لازم نہیں</text>
+<g font-family="Noto Sans, sans-serif">
+<rect x="75" y="165" width="500" height="185" rx="18" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+<text x="325" y="215" text-anchor="middle" font-size="29" font-weight="700" fill="#1e40af">میری ابتدائی علامات</text>
+<text x="325" y="255" text-anchor="middle" font-size="20" fill="#1e3a8a">کون سی تبدیلی بتاتی ہے کہ مدد درکار ہے؟</text>
+<line x1="120" y1="295" x2="530" y2="295" stroke="#64748b" stroke-width="2"/>
+<rect x="625" y="165" width="500" height="185" rx="18" fill="#f0fdf4" stroke="#16a34a" stroke-width="3"/>
+<text x="875" y="215" text-anchor="middle" font-size="29" font-weight="700" fill="#166534">قابلِ اعتماد بالغ</text>
+<text x="875" y="255" text-anchor="middle" font-size="20" fill="#14532d">کس محفوظ شخص سے بات کرسکتا ہوں؟</text>
+<line x1="670" y1="295" x2="1080" y2="295" stroke="#64748b" stroke-width="2"/>
+<rect x="75" y="390" width="500" height="185" rx="18" fill="#fff7ed" stroke="#ea580c" stroke-width="3"/>
+<text x="325" y="440" text-anchor="middle" font-size="29" font-weight="700" fill="#9a3412">اہل صحت کا ماہر</text>
+<text x="325" y="480" text-anchor="middle" font-size="20" fill="#7c2d12">ڈاکٹر یا متعلقہ ذہنی صحت سروس</text>
+<line x1="120" y1="520" x2="530" y2="520" stroke="#64748b" stroke-width="2"/>
+<rect x="625" y="390" width="500" height="185" rx="18" fill="#fdf2f8" stroke="#db2777" stroke-width="3"/>
+<text x="875" y="440" text-anchor="middle" font-size="29" font-weight="700" fill="#9d174d">مقامی ہنگامی مدد</text>
+<text x="875" y="480" text-anchor="middle" font-size="20" fill="#831843">سرکاری نمبر، ہسپتال اور دستیابی کی تصدیق</text>
+<line x1="670" y1="520" x2="1080" y2="520" stroke="#64748b" stroke-width="2"/>
+<rect x="75" y="615" width="1050" height="135" rx="18" fill="#f1f5f9" stroke="#475569" stroke-width="3"/>
+<text x="600" y="665" text-anchor="middle" font-size="29" font-weight="700" fill="#1e293b">متبادل مددگار یا ادارے کا حفاظتی ذمہ دار</text>
+<text x="600" y="710" text-anchor="middle" font-size="20" fill="#334155">اگر پہلا رابطہ دستیاب نہ ہو تو اگلا محفوظ راستہ کیا ہے؟</text>
+</g>
+<text x="600" y="800" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="20" fill="#991b1b">فوری خطرے میں کارڈ مکمل نہ کریں؛ فوراً مناسب ہنگامی مدد حاصل کریں۔</text>
+<text x="600" y="840" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="18" fill="#475569">رابطہ نمبر اور خدمات صرف موجودہ سرکاری ذرائع سے تصدیق کے بعد درج کریں۔</text>
+</svg>
