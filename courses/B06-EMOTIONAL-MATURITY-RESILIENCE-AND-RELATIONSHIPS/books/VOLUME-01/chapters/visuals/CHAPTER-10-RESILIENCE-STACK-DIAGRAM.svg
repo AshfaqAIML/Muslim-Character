@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Resilience Stack Diagram</title>
+<desc id="desc">An accessible four-layer educational diagram in Urdu showing faith, meaning, skills and people as mutually supporting parts of resilience, with a note that it is a teaching aid rather than a clinical or religious formula.</desc>
+<rect width="1200" height="900" fill="#f6f7fb"/>
+<text x="600" y="85" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="42" font-weight="700" fill="#172554">ثابت قدمی کے چار باہم مددگار پہلو</text>
+<text x="600" y="135" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="24" fill="#334155">مشکل وقت میں اگلا مناسب قدم تلاش کرنے کا تعلیمی خاکہ</text>
+<g font-family="Noto Sans, sans-serif" text-anchor="middle">
+<rect x="180" y="205" width="840" height="125" rx="22" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="600" y="255" font-size="34" font-weight="700" fill="#1e3a8a">ایمان</text><text x="600" y="295" font-size="22" fill="#1e3a8a">دعا، امید، توکل اور اخلاقی سمت</text>
+<rect x="180" y="350" width="840" height="125" rx="22" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="600" y="400" font-size="34" font-weight="700" fill="#14532d">معنی</text><text x="600" y="440" font-size="22" fill="#14532d">اقدار، مقصد اور قابلِ قدر ذمہ داریاں</text>
+<rect x="180" y="495" width="840" height="125" rx="22" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="600" y="545" font-size="34" font-weight="700" fill="#78350f">مہارتیں</text><text x="600" y="585" font-size="22" fill="#78350f">مسئلہ حل کرنا، وقفہ، منصوبہ بندی اور مناسب تدبیر</text>
+<rect x="180" y="640" width="840" height="125" rx="22" fill="#fce7f3" stroke="#be185d" stroke-width="3"/>
+<text x="600" y="690" font-size="34" font-weight="700" fill="#831843">لوگ</text><text x="600" y="730" font-size="22" fill="#831843">قابلِ اعتماد افراد، ماہرین اور حفاظتی خدمات</text>
+</g>
+<text x="600" y="825" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="20" fill="#334155">یہ چار حصے ایک دوسرے کی مدد کرسکتے ہیں؛ یہ تشخیصی پیمانہ یا حدیثی ترتیب نہیں۔</text>
+</svg>
