@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 11
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package committed — review gates pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial editorial package committed on 19 December 2026.** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals are present. All source entries remain UNVERIFIED; no scholarly, educational, editorial, accessibility, safeguarding or publication approval is implied.
 
 ## Chapter Purpose
 
@@ -89,12 +89,13 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first manuscript committed
+- Source collation: Preliminary register committed; all entries UNVERIFIED; selected printed-source collation pending
+- Scholarly review: Pending — qualified review required
+- Educational review: Pending
+- Editorial review: Pending, including Urdu/Arabic proofreading
+- Accessibility and safeguarding review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
@@ -102,3 +103,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Initial editorial package — 19 December 2026
+
+- [Urdu-first manuscript](../chapters/CHAPTER-11-DIGITAL-IDENTITY-AND-SOCIAL-PRESSURE.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Digital identity audit sheet](../chapters/visuals/CHAPTER-11-DIGITAL-IDENTITY-AUDIT-SHEET.svg)
+- [Comparison antidote card](../chapters/visuals/CHAPTER-11-COMPARISON-ANTIDOTE-CARD.svg)
+
+The package preserves the approved three-topic scope. Its profile audit is optional and private and can use a fictional profile; no account handle, password, screenshot or private message is required. It distinguishes legitimate privacy-protecting pseudonyms from anonymity used to harm or deceive, and avoids treating likes or followers as measures of human worth. Detailed adab remains with B02; technical privacy/security and platform mechanics remain with D05. All sources remain UNVERIFIED pending printed-source collation and qualified review.
