@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">سات روزہ خدمت اور خودداری کا جائزہ</title>
+<desc id="desc">سات دن کے لیے خالی خانے جن میں طالب علم خدمت، سیکھنے، اصلاح قبول کرنے اور باوقار حد قائم کرنے کی مثال درج کر سکتا ہے۔ ذاتی انکشاف اختیاری ہے۔</desc>
+<rect width="1200" height="760" rx="28" fill="#fbfaf6"/>
+<text x="600" y="68" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="40" fill="#203b36">سات روزہ خدمت اور خودداری کا جائزہ</text>
+<text x="600" y="112" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#53635d">چھوٹی نیکی، باہمی احترام اور باوقار حدود</text>
+<g font-family="sans-serif" fill="#203b36" font-size="22">
+<rect x="70" y="155" width="1060" height="500" rx="18" fill="#ffffff" stroke="#9bb2a5" stroke-width="3"/>
+<path d="M70 220 H1130 M70 282 H1130 M70 344 H1130 M70 406 H1130 M70 468 H1130 M70 530 H1130 M70 592 H1130" stroke="#c6d4cc" stroke-width="2"/>
+<path d="M220 155 V655 M690 155 V655" stroke="#9bb2a5" stroke-width="3"/>
+<text x="145" y="195" text-anchor="middle">دن</text><text x="455" y="195" text-anchor="middle">خدمت / سیکھنے کا عمل</text><text x="910" y="195" text-anchor="middle">احترام یا حد کی مثال</text>
+<text x="145" y="260" text-anchor="middle">1</text><text x="145" y="322" text-anchor="middle">2</text><text x="145" y="384" text-anchor="middle">3</text><text x="145" y="446" text-anchor="middle">4</text><text x="145" y="508" text-anchor="middle">5</text><text x="145" y="570" text-anchor="middle">6</text><text x="145" y="632" text-anchor="middle">7</text>
+</g>
+<rect x="100" y="680" width="1000" height="52" rx="12" fill="#e5efe9"/>
+<text x="600" y="714" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="23" fill="#203b36">ذاتی تجربہ لکھنا اختیاری ہے؛ فرضی مثال بھی قابلِ قبول ہے۔</text>
+</svg>
