@@ -2,7 +2,7 @@
 
 **Book:** *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*  
 **Course:** B06 — Emotional Maturity, Resilience and Relationships  
-**Status:** Chapters 01–05 have initial editorial packages. Chapters 06–12 remain planned. Source collation and all qualified human review gates remain open.
+**Status:** Chapters 01–06 have initial editorial packages. Chapters 07–12 remain planned. Source collation and all qualified human review gates remain open.
 
 | Chapter | Official title | Outline | Manuscript | Teacher answer key | Preliminary source register | Visual resources | Status |
 |---:|---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@
 | 03 | Anger and Self-Control | [Outline](../chapter-outlines/CHAPTER-03-OUTLINE.md) | [Manuscript](CHAPTER-03-ANGER-AND-SELF-CONTROL.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Anger protocol poster](visuals/CHAPTER-03-ANGER-PROTOCOL-POSTER.svg) · [Repair checklist](visuals/CHAPTER-03-REPAIR-CHECKLIST.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 04 | Fear, Hope and Worry | [Outline](../chapter-outlines/CHAPTER-04-OUTLINE.md) | [Manuscript](CHAPTER-04-FEAR-HOPE-AND-WORRY.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Fear sorting table](visuals/CHAPTER-04-FEAR-SORTING-TABLE.svg) · [Control circle worksheet](visuals/CHAPTER-04-CONTROL-CIRCLE-WORKSHEET.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 05 | Grief, Loss and Patience | [Outline](../chapter-outlines/CHAPTER-05-OUTLINE.md) | [Manuscript](CHAPTER-05-GRIEF-LOSS-AND-PATIENCE.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Mourning path map](visuals/CHAPTER-05-MOURNING-PATH-MAP.svg) · [Support presence guide](visuals/CHAPTER-05-SUPPORT-PRESENCE-GUIDE.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 06 | Self-Respect and Healthy Boundaries | [Outline](../chapter-outlines/CHAPTER-06-OUTLINE.md) | — | — | — | — | Planned — outline only |
+| 06 | Self-Respect and Healthy Boundaries | [Outline](../chapter-outlines/CHAPTER-06-OUTLINE.md) | [Manuscript](CHAPTER-06-SELF-RESPECT-AND-HEALTHY-BOUNDARIES.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Boundary ladder](visuals/CHAPTER-06-BOUNDARY-LADDER-DIAGRAM.svg) · [Boundary scripts](visuals/CHAPTER-06-BOUNDARY-SCRIPTS-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 07 | Empathy and Understanding Others | [Outline](../chapter-outlines/CHAPTER-07-OUTLINE.md) | — | — | — | — | Planned — outline only |
 | 08 | Communication and Conflict Resolution | [Outline](../chapter-outlines/CHAPTER-08-OUTLINE.md) | — | — | — | — | Planned — outline only |
 | 09 | Forgiveness Without Accepting Abuse | [Outline](../chapter-outlines/CHAPTER-09-OUTLINE.md) | — | — | — | — | Planned — outline only |
@@ -50,3 +50,18 @@ The five-file initial package comprises the Urdu-first manuscript, separate teac
 ## Chapter 05 package and review note
 
 The five-file initial package comprises the Urdu-first manuscript, separate teacher answer key, preliminary source register, Mourning Path Map SVG and Support Presence Guide SVG. It follows the approved topics: grief's permission; the mourning path, respect for the deceased and du'a/sadaqah; and consent-based support for bereaved people. It avoids a fixed grief-stage sequence and recovery deadline. The practical task can use a fictional case and does not require personal disclosure. All sources remain UNVERIFIED pending printed-source collation and qualified review.
+
+
+
+## Chapter 06 — Self-Respect and Healthy Boundaries
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-06-SELF-RESPECT-AND-HEALTHY-BOUNDARIES.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Boundary ladder diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-06-BOUNDARY-LADDER-DIAGRAM.svg)
+- [Boundary scripts card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-06-BOUNDARY-SCRIPTS-CARD.svg)
+
+This initial package distinguishes dignity from arrogance, teaches mutual boundaries around time, body, possessions, privacy and values, and presents a four-step escalation ladder for low-risk situations. It explicitly says that abuse, threats, coercion, exploitation or a power imbalance require safety and trusted support; learners are not required to confront the person. All source leads remain UNVERIFIED pending printed-source collation and qualified review.
+
+
+**B06 progress:** 6/12 initial chapter packages; 12/24 planned SVG visuals. Chapter 06 is an initial editorial draft only. All source entries remain UNVERIFIED and all qualified review gates remain open. **Next: Chapter 07 — Empathy and Understanding Others.**
