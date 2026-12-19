@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B04
 
-This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–06 have initial editorial packages; Chapters 07–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
+This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–07 have initial editorial packages; Chapters 08–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - Core textbook: *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A03 and A08
-- Status: **Initial editorial packages drafted — 6/12 chapters; source and review gates open**
+- Status: **Initial editorial packages drafted — 7/12 chapters; source and review gates open**
 
 ## Chapter production status
 
@@ -63,3 +63,14 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - [Station Wordings Card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-06-STATION-WORDINGS-CARD.svg)
 
 Chapter 06 is an initial Urdu-first editorial package only. All references and daily wording remain UNVERIFIED pending the selected printed editions and qualified human review. No scholarly approval or publication clearance is claimed.
+
+
+## Chapter 07 package
+
+- [Chapter 07 manuscript — Qur'an Recitation and Reflection](books/VOLUME-01/chapters/CHAPTER-07-QURAN-RECITATION-AND-REFLECTION.md)
+- [Chapter 07 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Chapter 07 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Reflective Recitation Guide (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-07-REFLECTIVE-RECITATION-GUIDE.svg)
+- [Qur'an Devotion Planner (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-07-QURAN-DEVOTION-PLANNER.svg)
+
+Chapter 07 is an initial Urdu-first editorial package only. All source leads remain UNVERIFIED pending the selected printed editions and qualified human review. The five-ayah / three-week activity is optional and educational, not a prescribed religious quantity. No scholarly approval or publication clearance is claimed.
