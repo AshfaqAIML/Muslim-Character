@@ -184,7 +184,7 @@ The manuscript follows the approved three-topic outline: Ummah identity and its 
 
 The community-service task remains age-appropriate, safe and voluntary. Minors require appropriate supervision and permissions; service recipients' dignity, consent and privacy are protected. Qur'anic leads 3:110, 3:103, 49:10 and 49:13, and Hadith leads Muslim 2585 and 2586a remain **UNVERIFIED** pending selected printed Mushaf, Kanz-ul-Iman, Hadith-edition and tafsir collation. No Arabic quotation or word-for-word Urdu translation is included. Qualified Tafsir/Hadith/Sunni Hanafi-Ahl-e-Sunnat, educational, Urdu/Arabic, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions.
 
-**Next: B05 Chapter 05 — Friendship and Peer Pressure.** Re-open its exact outline, consolidated B05 plan, source framework and cross-course boundaries before drafting.
+**Next: B05 Chapter 06 — Making Difficult Decisions.** Re-open its exact outline, consolidated B05 plan, source framework and cross-course boundaries before drafting.
 
 
 ## B05 — Chapter 04 initial editorial package committed — 19 December 2026
@@ -198,3 +198,16 @@ Research leads include Qur'an 31:18, 17:37, 49:13 and 53:32; Sahih al-Bukhari 61
 Qualified Tafsir/Hadith/Sunni Hanafi-Ahl-e-Sunnat, Urdu/Arabic, educational/developmental, editorial, accessibility and safeguarding review remains open. D-03 and D-04 remain owner decisions. The book is not scholarly approved or publication-ready.
 
 **Next: B05 Chapter 05 — Friendship and Peer Pressure.** Re-open its exact outline, consolidated B05 plan, source framework, assessment and safeguarding guidance before drafting.
+
+
+## B05 — Chapter 05 initial editorial package committed — 19 December 2026
+
+Committed **B05 Chapter 05 — Friendship and Peer Pressure** to main: initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Friendship Audit Sheet; Refusal Scripts Card). B05 first-draft progress is now **5/12 chapter packages**: five manuscripts, five separate teacher keys, five preliminary source registers and ten SVG visuals. The B05 chapter index, README, Volume I specification, Chapter 05 outline, consolidated chapter outline, course architecture and consolidated course plan have been updated.
+
+The manuscript follows the approved topics: influence of the good companion and the close friend; clear, calm and brief refusal, an exit plan and alternative supportive company; and friendship maintained through loyalty without complicity, gentle advice and the distinction between solitude and loneliness. It does not require a learner to identify friends or disclose personal pressure. The reflection is private and optional, and safety guidance recommends trusted adult support for minors where needed.
+
+Research leads include Qur'an 18:28, 9:119, 25:27–29 and 43:67; Sahih al-Bukhari 2101; Sunan Abi Dawud 4833; Jami' al-Tirmidhi 2378; and provisional classical/developmental reading leads. The perfume-seller/blacksmith comparison and the close-friend report are not conflated. Imam al-Tirmidhi's hasan gharīb note and later grading notes are recorded separately. Every entry remains **UNVERIFIED** pending print-edition collation, translation and tafsir checks, grading review and qualified scholarly review. No Arabic text or word-for-word translation is included.
+
+Qualified Tafsir/Hadith/Sunni Hanafi-Ahl-e-Sunnat, Urdu/Arabic, educational/developmental, editorial, accessibility and safeguarding review remains open. D-03 and D-04 remain owner decisions. No publication clearance is claimed.
+
+**Next: B05 Chapter 06 — Making Difficult Decisions.** Re-open its exact outline, consolidated B05 plan, source framework, assessment and safeguarding guidance before drafting.
