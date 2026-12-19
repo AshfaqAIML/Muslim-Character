@@ -174,3 +174,14 @@ The manuscript follows the approved three-topic outline: Qur'anic purpose, amana
 Chapter 02 source leads: Qur'an 51:56, 2:30, 33:72, 67:2 and 2:286; Sahih al-Bukhari 893 (online locator). Every source-register entry remains **UNVERIFIED** pending selected printed Mushaf, Kanz-ul-Iman, Hadith-edition and tafsir collation. No Arabic quotation or word-for-word Urdu translation is included. Qualified Tafsir/Hadith/Sunni Hanafi-Ahl-e-Sunnat, educational, Urdu/Arabic, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions.
 
 **Next: B05 Chapter 03 — Belonging to the Ummah.** Re-open its exact outline, consolidated B05 plan, source framework and cross-course boundaries before drafting.
+
+
+## B05 — Chapter 03 initial editorial package committed — 19 December 2026
+
+Committed **B05 Chapter 03 — Belonging to the Ummah** to `main`: initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Ummah Body Diagram; Service Placement Worksheet). B05 first-draft progress is now **3/12 chapter packages**: three manuscripts, three separate teacher keys, three preliminary source registers and six SVG visuals. The course README, volume index, Volume I specification, Chapter 03 outline, consolidated chapter plan and course outline document have been updated.
+
+The manuscript follows the approved three-topic outline: Ummah identity and its rights/duties; local mosque/community, national and global relationships; and finding a suitable service role through ability and need. It treats Qur'an 3:110 with the stated conditions (belief in Allah, encouraging good and restraining wrong), reads Qur'an 49:10 with the justice/reconciliation context of 49:9, and keeps Sahih Muslim 2585 (supporting-structure comparison) distinct from Sahih Muslim 2586a (one-body comparison). Unity is not used to justify blind loyalty, coercion or injustice.
+
+The community-service task remains age-appropriate, safe and voluntary. Minors require appropriate supervision and permissions; service recipients' dignity, consent and privacy are protected. Qur'anic leads 3:110, 3:103, 49:10 and 49:13, and Hadith leads Muslim 2585 and 2586a remain **UNVERIFIED** pending selected printed Mushaf, Kanz-ul-Iman, Hadith-edition and tafsir collation. No Arabic quotation or word-for-word Urdu translation is included. Qualified Tafsir/Hadith/Sunni Hanafi-Ahl-e-Sunnat, educational, Urdu/Arabic, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions.
+
+**Next: B05 Chapter 04 — Confidence Without Arrogance.** Re-open its exact outline, consolidated B05 plan, source framework and cross-course boundaries before drafting.
