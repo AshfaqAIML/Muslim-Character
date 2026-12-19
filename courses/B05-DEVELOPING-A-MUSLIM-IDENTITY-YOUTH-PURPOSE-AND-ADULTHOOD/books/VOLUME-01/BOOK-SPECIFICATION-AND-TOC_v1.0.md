@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial editorial production underway.** Chapters 01–05 have initial Urdu-first manuscript packages, separate teacher answer keys, preliminary source registers and ten SVG visuals. Chapters 06–12 remain outline-only. Source collation and all scholarly, educational, editorial, accessibility and safeguarding gates remain open; nothing is scholarly approved or publication-ready.
+**Status: Initial editorial production underway.** Chapters 01–06 have initial Urdu-first manuscript packages, separate teacher answer keys, preliminary source registers and twelve SVG visuals. Chapters 07–12 remain outline-only. Source collation and all scholarly, educational, editorial, accessibility and safeguarding gates remain open; nothing is scholarly approved or publication-ready.
 
 ## Book Identity
 
@@ -91,3 +91,8 @@ Chapter 04 — Confidence Without Arrogance — has an initial Urdu-first manusc
 ## Production status update — 19 December 2026
 
 Chapter 05 — Friendship and Peer Pressure — has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two SVG visuals. Volume I first-draft coverage is 5/12 chapter packages and 10/24 visuals. All source, scholarly, educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. This is not scholarly approval or publication clearance.
+
+
+## Production status update — 19 December 2026
+
+Chapter 06 — Making Difficult Decisions — has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two SVG visuals. Volume I first-draft coverage is 6/12 chapter packages and 12/24 visuals. All source, scholarly, educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. This is not scholarly approval or publication clearance.
