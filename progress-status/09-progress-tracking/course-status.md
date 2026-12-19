@@ -20,14 +20,14 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 10 | A03, A05, A06, A07, YE-01, A02, YE-03, YE-04, YE-05 and B01; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 110 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 8 B01 |
-| Separate chapter answer keys | 110 | Matching the 109 current chapter manuscripts |
-| Chapters not yet drafted in these ten workspaces | 18 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 9 / 14 |
+| Chapter manuscripts across these workspaces | 111 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 8 B01 |
+| Separate chapter answer keys | 111 | Matching the 109 current chapter manuscripts |
+| Chapters not yet drafted in these ten workspaces | 17 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 10 / 14 |
 | Books ready for publication | 0 | All eight manuscript workspaces have open quality or publication gates |
 
 <text> </text>
 
-**Important:** The 109 drafted manuscripts represent first-draft work across ten course/edition workspaces.
+**Important:** The 111 drafted manuscripts represent first-draft work across ten course/edition workspaces.
 
 ---
 
@@ -499,3 +499,8 @@ Chapter 08 — *Justice and Fairness* — first Urdu editorial manuscript, separ
 ## B01 — Chapter 09 update — 19 December 2026
 
 Chapter 09 — *Forgiveness and Controlling Anger* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed to `main`. B01 first-draft progress: **9/14**. The manuscript distinguishes anger as a feeling from harmful action, and forgiveness from reconciliation and restored trust. It explicitly preserves the right to seek protection, report harm and retain legitimate claims; forgiveness must not be forced or used to return a learner to unsafe contact. Qur'anic references (3:134, 42:40 and 41:34) are research locators, not verbatim quotations. No unverified Hadith text, number, grading or classical attribution is asserted. Exact printed-edition collation, qualified scholarly review, Urdu/Arabic proofreading, educational and safeguarding review remain open. Next: Chapter 10 — Generosity and Helping Others.
+
+
+### B01 — Chapter 10 update — 19 December 2026
+
+Chapter 10 — *Generosity and Helping Others* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed to `main`. B01 first-draft progress: **10/14**; 10 manuscripts, 10 separate answer keys and 20 SVG visuals. The manuscript treats generosity as money, time, knowledge, skill and service; it balances trust in Allah with financial responsibility, privacy, consent and safeguarding. Qur'anic passages are research locators, not verbatim quotations; no unverified Hadith wording, number, grading or historical claim is asserted. Exact printed-edition collation, qualified scholarly review, Urdu/Arabic proofreading, educational and safeguarding review remain open. Next: Chapter 11 — Avoiding Pride, Jealousy and Backbiting.
