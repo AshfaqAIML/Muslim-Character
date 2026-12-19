@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C01
 
-This is the C01 course architecture and manuscript workspace. Chapters 01–02 have initial Urdu-first editorial packages; all scholarly, educational, legal/safeguarding, editorial and publication review gates remain open. Drafting does not imply approval.
+This is the C01 course architecture and manuscript workspace. Chapters 01–04 have initial Urdu-first editorial packages; all scholarly, educational, legal/safeguarding, editorial and publication review gates remain open. Drafting does not imply approval.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the C01 course architecture and manuscript workspace. Chapters 01–02 h
 - Core textbook: *Marriage in Islam: Choosing, Preparing and Building a Faithful Partnership*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 16+ · Prerequisites: A02, A03, B01
-- Status: **Chapters 01–03 initial packages drafted; 9 chapters planned; all review gates open**
+- Status: **Chapters 01–04 initial packages drafted; 8 chapters planned; all review gates open**
 
 ## How to write a chapter here
 
@@ -54,3 +54,16 @@ Chapter 03 — *Readiness for Marriage* — has an initial five-file editorial p
 - [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
 - [Readiness Inventory (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-03-READINESS-INVENTORY.svg)
 - [Preparation Planner (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-03-PREPARATION-PLANNER.svg)
+
+
+## Chapter 04 production update — 20 December 2026
+
+Chapter 04 — *Choosing a Spouse and Compatibility* — now has an initial five-file package: Urdu-first manuscript, separate teacher answer key, preliminary source register, Criteria Ladder Diagram SVG and Question Bank for Meetings SVG. It follows the approved topics: selection criteria (religion and character, attraction within bounds, family/background without racism); compatibility (values, goals, practical circumstances and temperament); and the searching process (appropriate family involvement and supervised meetings, respectful questions and red flags, istikhara and consultation). The well-known report mentioning four reasons for marriage is a research lead only; no direct quotation or grading is presented as verified. The manuscript rejects coercion, discrimination, intrusive investigation and unsafe confrontation. The criteria-list activity can use a fictional example and is private and optional. All source entries remain UNVERIFIED; specialist review and publication gates remain open; D-03 and D-04 remain curriculum-owner decisions.
+
+### Chapter 04 files
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-04-CHOOSING-A-SPOUSE-AND-COMPATIBILITY.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Criteria Ladder Diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-04-CRITERIA-LADDER-DIAGRAM.svg)
+- [Question Bank for Meetings (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-04-QUESTION-BANK-FOR-MEETINGS.svg)
