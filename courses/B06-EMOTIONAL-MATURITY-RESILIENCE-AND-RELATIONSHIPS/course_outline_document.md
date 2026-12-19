@@ -253,7 +253,15 @@ These are the catalogue's suggested weightings, subject to educational review an
 | Psychological evidence base | Independently reviewed research must be assembled for claims throughout B06 | Assign qualified Muslim psychological/educational review; distinguish preliminary leads from accepted material. |
 | Regional professional and crisis-support directory | Not selected in the workspace | Confirm intended publishing jurisdiction and validate current services before Chapter 11 or emergency signposting is published. |
 
-**Current production state:** Chapters 01–02 of 12 have initial five-file editorial packages (manuscripts, separate teacher keys, preliminary source registers and four SVG visuals). Chapters 03–12 remain outline-only. Source collation, qualified scholarly and psychological review, educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. All source leads remain UNVERIFIED. D-03 and D-04 remain owner decisions.
+**Current production state:** Chapters 01–03 of 12 have initial five-file editorial packages (manuscripts, separate teacher keys, preliminary source registers and four SVG visuals). Chapters 04–12 remain outline-only. Source collation, qualified scholarly and psychological review, educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. All source leads remain UNVERIFIED. D-03 and D-04 remain owner decisions.
+
+## Chapter 03 — Initial editorial package record
+
+The initial five-file package for *Anger and Self-Control* is now committed: Urdu-first manuscript, separate teacher answer key, preliminary source register, Anger Protocol Poster SVG and Repair Checklist SVG. It follows the approved three-topic outline: the body's physical signs and triggers; distinct Prophetic reports and their limits; and apology, amends and prevention. It distinguishes legitimate attention to injustice from ego-driven retaliation. The “protocol” is a pedagogical map, not a claim that all elements appear in one narration. The wudu narration in Sunan Abi Dawud 4784 is recorded with its grading disagreement and is not taught as an established or obligatory Prophetic instruction. The manuscript avoids requiring private disclosure and gives safety priority where there is risk of harm.
+
+Research leads include Qur'an 3:134 and 41:34; Sahih al-Bukhari 6114, 6116, 3282 and 6018; Sahih Muslim 2609a, 2610a and 47a; and Sunan Abi Dawud 4781, 4782 and 4784. The preliminary source register records exact online locators, the intended use and verification action; every entry remains **UNVERIFIED** pending print-edition/source checks, translation review and qualified assessment. The 4782 grading/chain discussion and the 4784 wudu report require specialist Hadith review. Contemporary health/psychology sources are leads only and do not make the chapter diagnostic or therapeutic.
+
+B06 now has **3/12** initial first-draft packages and **6/24** planned SVG visuals. Source collation, qualified Sunni Hanafi/Ahl-e-Sunnat and Hadith review, psychological/educational review, Urdu/Arabic editorial review, accessibility and safeguarding review remain open. D-03 and D-04 remain curriculum-owner decisions. This is not scholarly, clinical or publication approval.
 
 ---
 
@@ -273,10 +281,10 @@ Qur'anic locators, Hadith source areas, classical works and contemporary psychol
 
 ## B06 — Chapter 02 initial editorial package committed — 19 December 2026
 
-Committed **Chapter 02 — The Heart, Mind and Human Conduct** to `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Heart-Mind-Body Diagram; Pause Practice Card). B06 first-draft progress is now **2/12 chapter packages**: two manuscripts, two separate teacher keys, two preliminary source registers and four original SVG visuals.
+Committed **Chapter 02 — The Heart, Mind and Human Conduct** to `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Heart-Mind-Body Diagram; Pause Practice Card). B06 first-draft progress is now **3/12 chapter packages**: two manuscripts, two separate teacher keys, two preliminary source registers and six original SVG visuals.
 
 The manuscript follows the three topics in the individual outline: the heart–mind–body relationship; how resentment, anxiety and gratitude may influence conduct; and alignment through checking one's intention, pausing and choosing a suitable response. The heart–mind–body diagram is expressly a limited teaching model, not a medical explanation or a single consensus model across Islamic scholarship. The “piece of flesh” narration is discussed in its surrounding context on lawful, unlawful and doubtful matters. The Sunnah supplication for directing hearts towards obedience is paraphrased by meaning only; the source register records the online Sahih Muslim numbering variation (2654/2655) for reconciliation against the selected printed edition.
 
 All religious and academic source leads remain **UNVERIFIED**. Qualified Hadith/Aqidah and relevant Sunni scholarly review, psychological/educational review, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. The pause practice is educational, not a prescribed ritual or clinical treatment. D-03 and D-04 remain owner decisions.
 
-**Next: B06 Chapter 03 — Anger and Self-Control.** Re-open its individual outline, this consolidated course plan and the source/safeguarding policies before drafting.
+**Next: B06 Chapter 04 — Fear, Hope and Worry.** Re-open its individual outline, this consolidated course plan and the source/safeguarding policies before drafting.
