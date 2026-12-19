@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planning specification; Chapters 01–12 initial editorial drafts committed.** The remaining two chapters are planned and undrafted. No content has been reviewed or approved by qualified scholars; religious quotations may appear only after source verification during manuscript development.
+**Status: Planning specification; Chapters 01–13 initial editorial drafts committed.** The remaining chapter is planned and undrafted. No content has been reviewed or approved by qualified scholars; religious quotations may appear only after source verification during manuscript development.
 
 ## Book Identity
 
