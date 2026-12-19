@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B01
 
-This is the B01 course workspace. Chapter 01 now has an initial Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapters 02–14 remain at outline stage. The first draft is not scholar-approved or publication-ready.
+This is the B01 course workspace. Chapters 01–02 now have initial Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapters 03–14 remain at outline stage. The first draft is not scholar-approved or publication-ready.
 
 ## Documents
 
@@ -17,12 +17,13 @@ This is the B01 course workspace. Chapter 01 now has an initial Urdu editorial m
 - Core textbook: *Beautiful Character: Building the Muslim Personality Through Akhlaq*
 - Planned volumes: 1 · Planned chapters: 14
 - Target age: 7–25 · Prerequisites: None; A03 recommended
-- Status: **Chapter 01 first editorial draft; 1/14 chapters drafted**
+- Status: **Chapters 01–02 first editorial drafts; 2/14 chapters drafted**
 
 ## Chapter progress
 
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 - [Chapter 01 manuscript](books/VOLUME-01/chapters/CHAPTER-01-WHAT-IS-AKHLAQ.md)
+- [Chapter 02 manuscript](books/VOLUME-01/chapters/CHAPTER-02-QURANIC-FOUNDATION-OF-GOOD-CHARACTER.md) · [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) · [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Visual 1](books/VOLUME-01/chapters/visuals/CHAPTER-02-QURANIC-GUIDANCE-TO-CHARACTER.svg) · [Visual 2](books/VOLUME-01/chapters/visuals/CHAPTER-02-QURANIC-VIRTUES-OVERVIEW.svg)
 - [Chapter 01 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
 - [Chapter 01 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
 
