@@ -253,7 +253,7 @@ These are the catalogue's suggested weightings, subject to educational review an
 | Psychological evidence base | Independently reviewed research must be assembled for claims throughout B06 | Assign qualified Muslim psychological/educational review; distinguish preliminary leads from accepted material. |
 | Regional professional and crisis-support directory | Not selected in the workspace | Confirm intended publishing jurisdiction and validate current services before Chapter 11 or emergency signposting is published. |
 
-**Current production state:** Chapters 01–03 of 12 have initial five-file editorial packages (manuscripts, separate teacher keys, preliminary source registers and four SVG visuals). Chapters 04–12 remain outline-only. Source collation, qualified scholarly and psychological review, educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. All source leads remain UNVERIFIED. D-03 and D-04 remain owner decisions.
+**Current production state:** Chapters 01–03 of 12 have initial five-file editorial packages (manuscripts, separate teacher keys, preliminary source registers and six SVG visuals). Chapters 04–12 remain outline-only. Source collation, qualified scholarly and psychological review, educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. All source leads remain UNVERIFIED. D-03 and D-04 remain owner decisions.
 
 ## Chapter 03 — Initial editorial package record
 
