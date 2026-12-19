@@ -815,6 +815,9 @@ Why it belongs here: the chapter carries its part's purpose — take on worship,
 
 ---
 
+
+**Current production state:** Initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two SVG visuals committed. All source leads remain UNVERIFIED pending selected printed-source collation and qualified review. The weekly planner is adaptable and prayer-aware; the habit tracker is optional and not a spiritual scorecard.
+
 ### Chapter 09 — Failure, Patience and Growth
 
 **Chapter identity**
@@ -1317,7 +1320,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The contemporary research base for the youth-development chapters is not yet collected or verified. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Initial editorial production underway — Chapters 01–07 of 12 have initial packages (seven manuscripts, seven separate teacher keys, seven preliminary source registers and fourteen original SVG visuals). Chapters 08–12 remain outline-only. Printed-source collation, qualified scholarly review, educational/career-guidance review, editorial and Urdu/Arabic review, accessibility, safeguarding and publication gates remain open. Architecture and outlines are planning documents; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
+Current production state of this course: Initial editorial production underway — Chapters 01–08 of 12 have initial packages (eight manuscripts, eight separate teacher keys, eight preliminary source registers and sixteen original SVG visuals). Chapters 09–12 remain outline-only. Printed-source collation, qualified scholarly review, educational/career-guidance review, editorial and Urdu/Arabic review, accessibility, safeguarding and publication gates remain open. Architecture and outlines are planning documents; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
 
 ---
 
@@ -1334,3 +1337,6 @@ Current production state of this course: Initial editorial production underway �
 
 
 **Chapter 07 production note — 19 December 2026:** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Career Compass Diagram; Ten-Year Plan Template) are committed. The text follows the approved three-topic scope, maintains the B02 student-adab and D07 halal-livelihood boundaries, and distinguishes religious source wording from pedagogical application. It does not claim every secular subject is a religious obligation, does not use an unsourced “perfect your work” hadith wording, and keeps the Qur'an 28:26 narrative within its context. The ten-year plan is flexible and age-adapted. All Qur'anic, Hadith, classical and educational leads remain UNVERIFIED pending printed-source collation and qualified human review. B05 progress is 7/12 initial editorial packages; 14/24 planned visuals.
+
+
+**Chapter 08 production note — 19 December 2026:** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Weekly Time-Block Planner; Optional Habit Tracker) are committed. The manuscript follows the approved three-topic scope: time as a trust (health, free time, Surah al-'Asr and accountability); practical systems (weekly planning, prayer rhythms, focus, rest and recreation); and habit architecture (one small habit, supportive environment and tracking without legalism). The schedule is flexible and prayer-aware; no local prayer timetable, devotional count, streak obligation or spiritual score is created. The habit tracker is optional and private. Qur'anic, Hadith and classical source leads remain **UNVERIFIED** pending selected printed-edition collation and qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir/Hadith, educational, Urdu/Arabic, accessibility and safeguarding review. B05 progress is **8/12** initial packages; **16/24** planned visuals. **Next: Chapter 09 — Failure, Patience and Growth.**
