@@ -485,7 +485,7 @@ Why it belongs here: the chapter carries its part's purpose — face peer pressu
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Youth and Its Challenges (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first editorial package committed; source and review gates remain open.
 
 **Educational purpose**
 
@@ -553,11 +553,14 @@ Why it belongs here: the chapter carries its part's purpose — face peer pressu
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (two committed for this chapter; ten committed across B05 so far).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial Urdu-first manuscript — committed; separate teacher answer key — committed; preliminary source register — committed with all entries UNVERIFIED; two original SVG visuals — committed; printed-source collation — pending; scholarly, educational, editorial, Urdu/Arabic, accessibility and safeguarding review — pending; publication — not approved.
 
 ---
+
+
+**Implementation note — 19 December 2026.** The initial manuscript, separate teacher answer key, preliminary source register and two SVG visuals have been committed. The friendship audit and three-refusal-lines task are optional and private; no learner must disclose real personal pressure or identify friends. The Bukhari 2101 musk-seller/blacksmith report is distinct from the close-friend report located in Abu Dawud 4833 and Tirmidhi 2378. Grading and source-edition differences remain explicitly open for qualified Hadith review. All source entries remain UNVERIFIED.
 
 ### Chapter 06 — Making Difficult Decisions
 
