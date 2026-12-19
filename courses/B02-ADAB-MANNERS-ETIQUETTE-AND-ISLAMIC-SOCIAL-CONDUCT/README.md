@@ -26,4 +26,5 @@ This is the B02 manuscript workspace. The consolidated course outline document a
 2. Open the chapter's outline file for purpose, objectives, topics and sources.
 3. Verify every religious source through the approved register before writing.
 4. Follow the textbook template and editorial style guide.
-5. Create a separate teacher key, source register and two non-depictive SVG visuals; update trackers and verify every commit.\n6. Submit for educational, editorial and scholarly review — no self-approval.
+5. Create a separate teacher key, source register and two non-depictive SVG visuals; update trackers and verify every commit.
+6. Submit for educational, editorial and scholarly review — no self-approval.
