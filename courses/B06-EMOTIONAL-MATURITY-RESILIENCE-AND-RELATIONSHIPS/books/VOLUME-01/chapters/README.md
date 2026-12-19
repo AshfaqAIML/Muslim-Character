@@ -2,7 +2,7 @@
 
 **Book:** *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*  
 **Course:** B06 — Emotional Maturity, Resilience and Relationships  
-**Status:** Chapters 01–04 have initial editorial packages. Chapters 05–12 remain planned. Source collation and all qualified human review gates remain open.
+**Status:** Chapters 01–05 have initial editorial packages. Chapters 06–12 remain planned. Source collation and all qualified human review gates remain open.
 
 | Chapter | Official title | Outline | Manuscript | Teacher answer key | Preliminary source register | Visual resources | Status |
 |---:|---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@
 | 02 | The Heart, Mind and Human Conduct | [Outline](../chapter-outlines/CHAPTER-02-OUTLINE.md) | [Manuscript](CHAPTER-02-HEART-MIND-AND-HUMAN-CONDUCT.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Heart-mind-body diagram](visuals/CHAPTER-02-HEART-MIND-BODY-DIAGRAM.svg) · [Pause practice card](visuals/CHAPTER-02-PAUSE-PRACTICE-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 03 | Anger and Self-Control | [Outline](../chapter-outlines/CHAPTER-03-OUTLINE.md) | [Manuscript](CHAPTER-03-ANGER-AND-SELF-CONTROL.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Anger protocol poster](visuals/CHAPTER-03-ANGER-PROTOCOL-POSTER.svg) · [Repair checklist](visuals/CHAPTER-03-REPAIR-CHECKLIST.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 04 | Fear, Hope and Worry | [Outline](../chapter-outlines/CHAPTER-04-OUTLINE.md) | [Manuscript](CHAPTER-04-FEAR-HOPE-AND-WORRY.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Fear sorting table](visuals/CHAPTER-04-FEAR-SORTING-TABLE.svg) · [Control circle worksheet](visuals/CHAPTER-04-CONTROL-CIRCLE-WORKSHEET.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 05 | Grief, Loss and Patience | [Outline](../chapter-outlines/CHAPTER-05-OUTLINE.md) | — | — | — | — | Planned — outline only |
+| 05 | Grief, Loss and Patience | [Outline](../chapter-outlines/CHAPTER-05-OUTLINE.md) | [Manuscript](CHAPTER-05-GRIEF-LOSS-AND-PATIENCE.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Mourning path map](visuals/CHAPTER-05-MOURNING-PATH-MAP.svg) · [Support presence guide](visuals/CHAPTER-05-SUPPORT-PRESENCE-GUIDE.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 06 | Self-Respect and Healthy Boundaries | [Outline](../chapter-outlines/CHAPTER-06-OUTLINE.md) | — | — | — | — | Planned — outline only |
 | 07 | Empathy and Understanding Others | [Outline](../chapter-outlines/CHAPTER-07-OUTLINE.md) | — | — | — | — | Planned — outline only |
 | 08 | Communication and Conflict Resolution | [Outline](../chapter-outlines/CHAPTER-08-OUTLINE.md) | — | — | — | — | Planned — outline only |
@@ -41,4 +41,8 @@ The five-file initial editorial package comprises the Urdu-first manuscript, sep
 
 The five-file initial editorial package comprises the Urdu-first manuscript, separate teacher answer key, preliminary source register, Fear Sorting Table SVG and Control Circle Worksheet SVG. The manuscript follows the approved three topics: protective and unhelpful fear; hope balanced with accountability and effort; and worry reviewed through evidence, control, du'a and professional help-seeking. It preserves the distinction between natural safety fear and surrendering ethical judgment to human intimidation. The “two wings” image is a teaching metaphor, not a Hadith. The control-circle activity is educational, not a clinical tool. India's Tele-MANAS 14416 is a service lead that must be rechecked at publication. All source leads remain UNVERIFIED pending print-edition checks and qualified human review.
 
-**B06 progress:** 4/12 initial chapter packages; 8/24 planned SVG visuals. **Next: Chapter 05 — Grief, Loss and Patience.**
+**B06 progress:** 5/12 initial chapter packages; 10/24 planned SVG visuals. **Next: Chapter 06 — Self-Respect and Healthy Boundaries.**
+
+## Chapter 05 package and review note
+
+The five-file initial package comprises the Urdu-first manuscript, separate teacher answer key, preliminary source register, Mourning Path Map SVG and Support Presence Guide SVG. It follows the approved topics: grief's permission; the mourning path, respect for the deceased and du'a/sadaqah; and consent-based support for bereaved people. It avoids a fixed grief-stage sequence and recovery deadline. The practical task can use a fictional case and does not require personal disclosure. All sources remain UNVERIFIED pending printed-source collation and qualified review.
