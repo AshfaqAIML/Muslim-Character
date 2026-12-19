@@ -253,7 +253,7 @@ These are the catalogue's suggested weightings, subject to educational review an
 | Psychological evidence base | Independently reviewed research must be assembled for claims throughout B06 | Assign qualified Muslim psychological/educational review; distinguish preliminary leads from accepted material. |
 | Regional professional and crisis-support directory | Not selected in the workspace | Confirm intended publishing jurisdiction and validate current services before Chapter 11 or emergency signposting is published. |
 
-**Current production state:** Chapters 01–03 of 12 have initial five-file editorial packages (manuscripts, separate teacher keys, preliminary source registers and six SVG visuals). Chapters 04–12 remain outline-only. Source collation, qualified scholarly and psychological review, educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. All source leads remain UNVERIFIED. D-03 and D-04 remain owner decisions.
+**Current production state:** Chapters 01–04 of 12 have initial five-file editorial packages (manuscripts, separate teacher keys, preliminary source registers and eight SVG visuals). Chapters 05–12 remain outline-only. Source collation, qualified scholarly and psychological review, educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. All source leads remain UNVERIFIED. D-03 and D-04 remain owner decisions.
 
 ## Chapter 03 — Initial editorial package record
 
@@ -262,6 +262,14 @@ The initial five-file package for *Anger and Self-Control* is now committed: Urd
 Research leads include Qur'an 3:134 and 41:34; Sahih al-Bukhari 6114, 6116, 3282 and 6018; Sahih Muslim 2609a, 2610a and 47a; and Sunan Abi Dawud 4781, 4782 and 4784. The preliminary source register records exact online locators, the intended use and verification action; every entry remains **UNVERIFIED** pending print-edition/source checks, translation review and qualified assessment. The 4782 grading/chain discussion and the 4784 wudu report require specialist Hadith review. Contemporary health/psychology sources are leads only and do not make the chapter diagnostic or therapeutic.
 
 B06 now has **3/12** initial first-draft packages and **6/24** planned SVG visuals. Source collation, qualified Sunni Hanafi/Ahl-e-Sunnat and Hadith review, psychological/educational review, Urdu/Arabic editorial review, accessibility and safeguarding review remain open. D-03 and D-04 remain curriculum-owner decisions. This is not scholarly, clinical or publication approval.
+
+## Chapter 04 — Initial editorial package record
+
+The initial five-file package for *Fear, Hope and Worry* is now committed: Urdu-first manuscript, separate teacher answer key, preliminary source register, Fear Sorting Table SVG and Control Circle Worksheet SVG. It follows the approved three topics: protective fear and fear based on imagined catastrophes; hope balanced with accountability and sustainable effort; and worry addressed through naming, evidence-checking, the control circle, du'a and professional help. It distinguishes ordinary fear of real danger from surrendering ethical judgment to intimidation. The “two wings” image is a teaching metaphor, not a Hadith. The control-circle worksheet is educational, not a clinical instrument.
+
+Research leads include Qur'an 7:56, 21:90, 3:175, 3:139, 12:87, 39:53–54, 94:5–6 and 2:286; Sahih al-Bukhari 6000, 6346, 6369, 6464 and 7405; Sahih Muslim 2752a; and Government of India Tele-MANAS guidance. Each source remains **UNVERIFIED** pending printed Mushaf/Hadith edition collation, Urdu translation and tafsir checks, qualified scholarly review and educational/psychological assessment. Tele-MANAS short code 14416 is recorded as a service lead and must be confirmed again before publication. The manuscript does not diagnose or treat anxiety and does not equate help-seeking with weak faith.
+
+B06 now has **4/12** initial first-draft packages and **8/24** planned SVG visuals. Source collation, qualified Sunni Hanafi/Ahl-e-Sunnat and Tafsir/Hadith review, psychological/educational review, Urdu/Arabic editorial review, accessibility and safeguarding review remain open. D-03 and D-04 remain curriculum-owner decisions. This is not scholarly, clinical or publication approval.
 
 ---
 
@@ -287,4 +295,4 @@ The manuscript follows the three topics in the individual outline: the heart–m
 
 All religious and academic source leads remain **UNVERIFIED**. Qualified Hadith/Aqidah and relevant Sunni scholarly review, psychological/educational review, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. The pause practice is educational, not a prescribed ritual or clinical treatment. D-03 and D-04 remain owner decisions.
 
-**Next: B06 Chapter 04 — Fear, Hope and Worry.** Re-open its individual outline, this consolidated course plan and the source/safeguarding policies before drafting.
+**Next: B06 Chapter 05 — Grief, Loss and Patience.** Re-open its individual outline, this consolidated course plan and the source/safeguarding policies before drafting.
