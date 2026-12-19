@@ -95,7 +95,7 @@ flowchart LR
 | School | Focus | Courses | Manuscript status |
 | --- | --- | :---: | --- |
 | **A** | Foundations of Islam and Muslim Identity | 8 | In progress — complete first-draft sets in A02, A05, A06, A07 and A08; A03 paused at 10/12; A04 planned |
-| **B** | Character, Spirituality and Personal Development | 6 | In progress — parent-course first-draft sets complete in B01, B02 and B03; B04 at 11/12; YE-05 pathway edition |
+| **B** | Character, Spirituality and Personal Development | 6 | In progress — B01, B02, B03 and B04 initial first-draft sets complete (B04 12/12); B05 at 7/12; YE-05 pathway edition at 5/12 |
 | **C** | Muslim Family and Relationships | 7 | Planned |
 | **D** | Islam and the Modern World | 8 | Planned |
 | **E** | Islamic Civilisation, Leadership and the Future | 7 | Planned |
@@ -277,7 +277,7 @@ pie showData
     "Planned outline rows" : 493
 ```
 
-### Manuscript workstreams — 173 of 183 first-draft chapters `█████████▌ 95%`
+### Manuscript workstreams — 181 of 195 first-draft chapters `█████████▎ 93%`
 
 | Book | Course | First drafts | Progress | In the reader |
 | --- | --- | :---: | --- | --- |
@@ -292,7 +292,8 @@ pie showData
 | Beautiful Character: Building the Muslim Personality Through Akhlaq | B01 | 14 / 14 | `██████████ 100%` | Planned placeholder |
 | The Art of Adab: How a Muslim Lives, Learns and Interacts | B02 | 13 / 13 | `██████████ 100%` | Planned placeholder |
 | Purifying the Heart: Tazkiyah, Self-Discipline and Spiritual Growth | B03 | 14 / 14 | `██████████ 100%` | Planned placeholder |
-| Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah | B04 | 11 / 12 | `█████████▎ 92%` | Planned placeholder |
+| Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah | B04 | 12 / 12 | `██████████ 100%` | Planned placeholder |
+| Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence | B05 | 7 / 12 | `█████▊░░░░ 58%` | Planned placeholder |
 | Understanding Islam | A03 | 10 / 12 | `████████▍░ 83%` | Planned placeholder |
 | The Good Muslim: Manners and Beautiful Character | B01/B02 · YE edition | 5 / 12 | `████▏░░░░░ 42%` | Planned placeholder |
 
