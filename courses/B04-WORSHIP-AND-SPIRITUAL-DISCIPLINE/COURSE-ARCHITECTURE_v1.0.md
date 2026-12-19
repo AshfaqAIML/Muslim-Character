@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** A03 and A08
 - **Primary discipline:** Ibadah and spiritual development
-- **Course status:** Planned — no manuscript
+- **Course status:** Initial editorial production begun — Chapter 01 of 12 drafted; source collation and reviews pending
 
 ## Course Description
 
