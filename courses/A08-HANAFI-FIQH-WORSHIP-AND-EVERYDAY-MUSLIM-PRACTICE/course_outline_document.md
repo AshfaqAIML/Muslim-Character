@@ -208,3 +208,58 @@ Specialist Hanafi fiqh review; Qur'an/Hadith collation; current-price source rev
 
 ### Review gates
 Specialist Hanafi fiqh review; Qur'an/Hadith collation; Arabic and Urdu proofreading; educational/age-level review; accessibility/safeguarding review; final editorial review. Drafting does not constitute approval.
+
+
+## Chapter 12 — exact outline-derived brief
+
+**Official title:** Halal and Haram in Everyday Life.  
+**Volume:** III — Everyday Fiqh and applied questions.  
+**Purpose:** Teach halal and haram in everyday life: food, drink, earnings and the heart's training.
+
+### Learning objectives
+- Present food and drink rulings with their evidences.
+- Explain the purity of earnings and basic lawful-transaction responsibilities.
+- Develop careful conscience, balanced caution and reliable question-seeking habits.
+
+### Required topics
+**Topic 01 — Food and drink:** permitted default and forbidden categories; animal slaughter and Hanafi details; additives/imported goods, certification, inquiry and doubt.  
+**Topic 02 — Earnings:** halal earning as worship; prohibited sales/income types; employee and business-owner checklists.  
+**Topic 03 — The trained heart:** moving from avoidance to love of purity; doubtful matters and taqwa; household audit of kitchen, income and subscriptions.
+
+**Key questions:** What is forbidden in food, and on what evidence? How does one keep earnings lawful?  
+**Practical application:** Complete a household halal audit with one realistic improvement commitment.
+
+### Content boundaries and risk controls
+- Preserve the outline's purpose, learning objectives and three-topic structure; do not expand into a full commercial-law manual.
+- Explain the legal maxim of permissibility only with appropriate scope and Hanafi verification; do not claim every modern product is automatically halal.
+- Distinguish Qur'anic/Hadith evidence, Hanafi legal interpretation, contemporary certification and personal caution.
+- Animal slaughter, hunting, seafood, intoxicants, najasah, transformation, machine slaughter, stunning, imported meat, additives, gelatin, enzymes, flavourings and cross-contamination require issue-specific source verification; do not issue blanket rulings.
+- Certification is evidence to assess, not a substitute for knowing its scope, standard, traceability and recognised scholarly basis. Do not endorse or condemn a named certifier without evidence.
+- Distinguish unlawful transaction structures from merely unfamiliar modern business models. Riba, gharar, fraud, deception, coercion, gambling, prohibited goods/services, breach of trust and wage/contract violations require precise Hanafi definitions and specialist review.
+- Do not publish a definitive list of all forbidden jobs, investments, subscriptions, online platforms or income streams without source-backed analysis.
+- Avoid judging individuals' faith or income from incomplete facts; explain how to seek a confidential scholarly answer.
+- Do not encourage obsessive checking, waswasa, waste or accusations. Balance caution with reliable knowledge and ordinary ease.
+- No fabricated Arabic, Qur'anic quotation, Hadith wording, numbering, grading, page locator or edition claim.
+- Do not issue fatwas; flag disputed, technical and personal cases for a qualified Hanafi scholar.
+- Preserve cross-course relationship to D06 environmental ethics without duplicating its subject matter.
+- Visuals: household halal audit checklist and a careful decision/spectrum diagram. No depictions of Allah, Prophets, angels or unseen beings.
+
+### Source and evidence plan
+
+**Qur'an:** Candidate chapter anchors to verify include al-Baqarah 2:168, 2:172–173, 2:275, 2:278–279; al-Ma'idah 5:3, 5:90–91; al-A'raf 7:31; al-Nahl 16:114–116; al-Mutaffifin 83:1–3. Select only passages that directly support a topic; collate Arabic and approved Urdu translation against selected printed editions.
+
+**Hadith:** Investigate relevant reports in Sahih al-Bukhari and Sahih Muslim on lawful/forbidden matters, doubtful matters, truthful trade, fraud, honest labour and lawful food. Verify exact wording, narrator, collection/book/chapter, selected edition numbering, volume/page, variants and grading authority. Do not quote the well-known doubtful-matters report until source-level verification is recorded.
+
+**Hanafi fiqh:** Research relevant chapters/issues in *Mukhtasar al-Quduri*, *Al-Hidaya*, *Bada'i al-Sana'i*, *Radd al-Muhtar*, *Nur al-Idah* with *Maraqi al-Falah*, and relevant verified fatawa where modern applications require them. Record the actual printed edition, volume, chapter, page and reviewer.
+
+**Modern applications:** For certification, food manufacturing, employment, online subscriptions and business models, use current primary documentation to establish facts, then obtain Hanafi legal analysis. A manufacturer's ingredient statement or certification logo alone is not a complete legal ruling.
+
+### Required Chapter 12 package
+1. Urdu-first, DOCX-ready manuscript with objectives, terms, structured lessons, balanced examples, household audit, reflection and assessments.
+2. Separate teacher answer key and marking guidance.
+3. Chapter-specific source register distinguishing primary texts, classical Hanafi fiqh and contemporary factual documentation.
+4. Two original, accessible, non-depictive SVG visuals: household halal audit checklist and doubtful-zone / inquiry decision spectrum.
+5. Update Volume III specification/index, A08 README, central dashboard and pending tracker only after commits and read-back verification.
+
+### Review gates
+Specialist Hanafi fiqh review; Qur'an/Hadith collation; modern food/finance fact-check; Arabic and Urdu proofreading; educational/age-level review; accessibility/safeguarding review; final editorial review. Drafting is not approval.
