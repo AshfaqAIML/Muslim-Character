@@ -371,3 +371,12 @@ Research leads include Qur'an 3:159, 42:38 and 17:36; The Jabir istikhara teachi
 Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir/Hadith/fiqh, Urdu/Arabic, educational/developmental, editorial, accessibility and safeguarding review remains open. D-03 and D-04 remain owner decisions. No publication clearance is claimed.
 
 **Next: B05 Chapter 07 — Education and Career Aspirations.** Re-open its exact outline, consolidated B05 plan, source framework, assessment and safeguarding guidance before drafting.
+
+
+### B06 — Chapter 08 initial editorial package committed — 19 December 2026
+
+Chapter 08 — *Communication and Conflict Resolution* — now has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals (Conflict Rules Poster; Resolution Process Steps). B06 first-draft progress is **8/12 packages and 16/24 planned visuals**. The package follows the controlling three-topic outline: truth with kindness, clean speech and listening, then safe conflict dialogue and a small restorative agreement. I-statements, time-outs and written agreements are modern educational frameworks, not Prophetic formulas. The chapter preserves the B02 detailed-adab cross-reference and the no-triangulation safety exception for trusted adults and trained mediators. It does not assume equal blame or require direct contact, forgiveness or reconciliation in unsafe situations. Practical work may use a fictional or low-stakes case and requires no personal disclosure.
+
+Qur'anic research leads: 3:159, 41:34–36 and 49:11–12. Hadith leads: speak-good-or-remain-silent and safety from one's tongue and hand, to be traced from anthology locators to primary collections. All source entries remain **UNVERIFIED** pending printed-source collation, approved Urdu translation, tafsir/sharh and qualified human review. Scholarly, educational/psychological, Urdu/Arabic, editorial, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions. No scholarly, clinical or publication approval is implied.
+
+**Next B06 task:** Chapter 09 — *Forgiveness Without Accepting Abuse*.
