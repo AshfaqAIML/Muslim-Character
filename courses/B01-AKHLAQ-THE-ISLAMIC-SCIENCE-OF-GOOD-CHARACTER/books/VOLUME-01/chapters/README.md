@@ -1,15 +1,15 @@
 # B01 — Volume I Chapter Index
 
 **Book:** Beautiful Character: Building the Muslim Personality Through Akhlaq  
-**Status:** Chapters 01–04 have first editorial draft packages; Chapters 05–14 remain planned outlines.
+**Status:** Chapters 01–05 have first editorial draft packages; Chapters 06–14 remain planned outlines.
 
 | Chapter | Title | Manuscript | Teacher key | Source register | Status |
 |---|---|---|---|---|---|
 | 01 | What Is Akhlaq? | [Manuscript](CHAPTER-01-WHAT-IS-AKHLAQ.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | First Urdu editorial draft; source and reviews pending |
 | 02 | The Qur'anic Foundation of Good Character | [Manuscript](CHAPTER-02-QURANIC-FOUNDATION-OF-GOOD-CHARACTER.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | First Urdu editorial draft; source and reviews pending |
 | 03 | The Character of Prophet Muhammad ﷺ | [Manuscript](CHAPTER-03-CHARACTER-OF-PROPHET-MUHAMMAD.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | First Urdu editorial draft; Seerah/Hadith source verification and reviews pending |
-| 04 | Truthfulness and Trustworthiness | — | — | — | Outline only |
-| 05 | Patience and Gratitude | — | — | — | Outline only |
+| 04 | Truthfulness and Trustworthiness | [Manuscript](CHAPTER-04-TRUTHFULNESS-AND-TRUSTWORTHINESS.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | First Urdu editorial draft; source and reviews pending |
+| 05 | Patience and Gratitude | [Manuscript](CHAPTER-05-PATIENCE-AND-GRATITUDE.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | First Urdu editorial draft; source and reviews pending |
 | 06 | Humility and Self-Respect | — | — | — | Outline only |
 | 07 | Mercy, Kindness and Compassion | — | — | — | Outline only |
 | 08 | Justice and Fairness | — | — | — | Outline only |
@@ -19,6 +19,16 @@
 | 12 | Character in Public and Private | — | — | — | Outline only |
 | 13 | Ethical Decision-Making | — | — | — | Outline only |
 | 14 | Building Good Character Through Daily Practice | — | — | — | Outline only |
+
+## Chapter 05 visuals
+
+- [Sabr and shukr balance](visuals/CHAPTER-05-SABR-SHUKR-BALANCE.svg)
+- [Seven-day reflection worksheet](visuals/CHAPTER-05-SEVEN-DAY-REFLECTION.svg)
+
+## Chapter 04 visuals
+
+- [Integrity pillars](visuals/CHAPTER-04-INTEGRITY-PILLARS.svg)
+- [Trust audit worksheet](visuals/CHAPTER-04-TRUST-AUDIT-WORKSHEET.svg)
 
 ## Chapter 03 visuals
 
