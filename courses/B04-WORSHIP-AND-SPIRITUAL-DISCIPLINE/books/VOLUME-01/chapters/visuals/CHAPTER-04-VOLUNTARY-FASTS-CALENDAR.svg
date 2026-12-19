@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1180" viewBox="0 0 1500 1180" role="img" aria-labelledby="title desc">
 <title id="title">نفلی روزوں کے بارے میں مطالعہ اور منصوبہ بندی کا کیلنڈر</title>
-<desc id="desc">A blank Urdu four-week planner for recording study or an optional voluntary fast only after suitability and qualified guidance are confirmed. Monday and Thursday, and lunar days 13, 14 and 15, appear as research examples only. The visual states that voluntary fasting is not compulsory and no learner should be pressured.</desc>
+<desc id="desc">A blank Urdu four-week, seven-day planner for recording study or an optional voluntary fast only after suitability and qualified guidance are confirmed. Monday and Thursday, and lunar days 13, 14 and 15, appear as research examples only. Voluntary fasting is not compulsory and no learner should be pressured.</desc>
 <rect width="1500" height="1180" fill="#fbfaf6"/>
 <text x="750" y="70" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="43" font-weight="700" fill="#17324d">نفلی روزوں کا مطالعہ اور منصوبہ بندی کیلنڈر</text>
 <text x="750" y="118" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="23" fill="#526477">صرف معلوماتی خاکہ — لازم شیڈول یا روزہ رکھنے کی ہدایت نہیں</text>
@@ -9,18 +9,33 @@
 <line x1="700" y1="218" x2="1340" y2="218" stroke="#9aaabc" stroke-width="2"/>
 <rect x="80" y="275" width="1340" height="660" rx="18" fill="#fff" stroke="#c3ccd5" stroke-width="2"/>
 <rect x="80" y="275" width="1340" height="70" rx="16" fill="#17324d"/>
-<g font-family="Noto Naskh Arabic, serif" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">
-<text x="230" y="320">ہفتہ</text><text x="420" y="320">جمعہ</text><text x="610" y="320">جمعرات</text><text x="800" y="320">بدھ</text><text x="990" y="320">منگل</text><text x="1180" y="320">پیر</text><text x="1380" y="320">نوٹ</text>
+<g font-family="Noto Naskh Arabic, serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">
+<text x="1334" y="320">ہفتہ</text>
+<text x="1161" y="320">جمعہ</text>
+<text x="988" y="320">جمعرات</text>
+<text x="815" y="320">بدھ</text>
+<text x="642" y="320">منگل</text>
+<text x="469" y="320">پیر</text>
+<text x="296" y="320">اتوار</text>
+<text x="145" y="320" font-size="18">ہفتہ</text>
 </g>
 <g stroke="#d5dce3" stroke-width="2">
-<line x1="340" y1="345" x2="340" y2="935"/><line x1="530" y1="345" x2="530" y2="935"/><line x1="720" y1="345" x2="720" y2="935"/><line x1="910" y1="345" x2="910" y2="935"/><line x1="1100" y1="345" x2="1100" y2="935"/><line x1="1290" y1="345" x2="1290" y2="935"/>
-<line x1="80" y1="492" x2="1420" y2="492"/><line x1="80" y1="639" x2="1420" y2="639"/><line x1="80" y1="786" x2="1420" y2="786"/>
+<line x1="210" y1="345" x2="210" y2="935"/>
+<line x1="383" y1="345" x2="383" y2="935"/>
+<line x1="556" y1="345" x2="556" y2="935"/>
+<line x1="729" y1="345" x2="729" y2="935"/>
+<line x1="902" y1="345" x2="902" y2="935"/>
+<line x1="1075" y1="345" x2="1075" y2="935"/>
+<line x1="1248" y1="345" x2="1248" y2="935"/>
+<line x1="80" y1="492" x2="1420" y2="492"/>
+<line x1="80" y1="639" x2="1420" y2="639"/>
+<line x1="80" y1="786" x2="1420" y2="786"/>
 </g>
-<g font-family="Noto Naskh Arabic, serif" font-size="23" fill="#526477">
-<text x="1350" y="430" text-anchor="end">ہفتہ ۱</text><text x="1350" y="577" text-anchor="end">ہفتہ ۲</text><text x="1350" y="724" text-anchor="end">ہفتہ ۳</text><text x="1350" y="871" text-anchor="end">ہفتہ ۴</text>
-</g>
-<g font-family="Noto Naskh Arabic, serif" fill="#6b7e8e" font-size="17" text-anchor="middle">
-<text x="230" y="400"> </text><text x="420" y="400"> </text><text x="610" y="400"> </text><text x="800" y="400"> </text><text x="990" y="400"> </text><text x="1180" y="400"> </text>
+<g font-family="Noto Naskh Arabic, serif" font-size="22" font-weight="700" fill="#526477" text-anchor="middle">
+<text x="145" y="430">۱</text>
+<text x="145" y="577">۲</text>
+<text x="145" y="724">۳</text>
+<text x="145" y="871">۴</text>
 </g>
 <rect x="80" y="960" width="1340" height="150" rx="18" fill="#f8efe3" stroke="#c29a6a" stroke-width="2"/>
 <text x="1350" y="1004" text-anchor="end" font-family="Noto Naskh Arabic, serif" font-size="25" font-weight="700" fill="#604627">تحقیق کے لیے مثالیں</text>
