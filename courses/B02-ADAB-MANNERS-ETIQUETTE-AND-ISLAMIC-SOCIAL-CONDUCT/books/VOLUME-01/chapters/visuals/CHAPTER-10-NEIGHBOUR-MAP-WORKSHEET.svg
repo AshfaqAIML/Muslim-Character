@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">غیر شناختی پڑوس کا نقشہ</title><desc id="desc">ایک فرضی محلے کا نقشہ جس میں گھر، مسجد، پارک اور مشترکہ راستہ دکھایا گیا ہے۔ کسی شخص کا نام یا گھر نمبر درج کرنے کی جگہ نہیں۔</desc>
+<rect width="1200" height="820" fill="#f7f5ef"/>
+<rect x="38" y="34" width="1124" height="752" rx="28" fill="#fff" stroke="#243b53" stroke-width="4"/>
+<text x="600" y="92" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="38" font-weight="700" fill="#18324b">میرا محفوظ اور باادب محلہ</text>
+<text x="600" y="132" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#526575">صرف عمومی مقامات دکھائیں — نام، گھر نمبر یا نجی معلومات نہیں</text>
+<rect x="90" y="190" width="1020" height="510" rx="20" fill="#edf4e8" stroke="#93a98b" stroke-width="3"/>
+<path d="M90 430 H1110 M470 190 V700 M820 190 V700" stroke="#fff" stroke-width="54"/>
+<path d="M90 430 H1110 M470 190 V700 M820 190 V700" stroke="#b9c8cf" stroke-width="3" stroke-dasharray="12 12"/>
+<g font-family="Noto Sans Arabic, sans-serif" text-anchor="middle">
+<rect x="140" y="240" width="250" height="135" rx="18" fill="#d9e9f5" stroke="#527b9b" stroke-width="3"/>
+<text x="265" y="300" font-size="31" fill="#18324b">گھر</text><text x="265" y="338" font-size="18" fill="#526575">اپنی جگہ</text>
+<rect x="535" y="240" width="220" height="135" rx="18" fill="#f4e7c9" stroke="#b58b42" stroke-width="3"/>
+<text x="645" y="300" font-size="31" fill="#634b1f">مسجد</text><text x="645" y="338" font-size="18" fill="#806c48">سکون اور راستہ</text>
+<rect x="875" y="240" width="190" height="135" rx="18" fill="#d7ead7" stroke="#65966a" stroke-width="3"/>
+<text x="970" y="300" font-size="31" fill="#285c35">پارک</text><text x="970" y="338" font-size="18" fill="#47704c">مشترکہ جگہ</text>
+<rect x="145" y="505" width="280" height="135" rx="18" fill="#e7e1f2" stroke="#8874ad" stroke-width="3"/>
+<text x="285" y="565" font-size="29" fill="#51416e">مشترکہ راستہ</text><text x="285" y="603" font-size="18" fill="#66577f">راستہ کھلا رکھیں</text>
+<rect x="535" y="505" width="500" height="135" rx="18" fill="#f8e2df" stroke="#bd817a" stroke-width="3"/>
+<text x="785" y="560" font-size="29" fill="#7c3c35">میری ہفتہ وار نیکی</text><text x="785" y="602" font-size="20" fill="#8c5751">سلام • صفائی • کم شور • مدد کی پیشکش</text>
+</g>
+<text x="600" y="748" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="19" fill="#526575">یاد رکھیں: کسی کی نگرانی نہ کریں، ذاتی معلومات جمع نہ کریں، مدد سے پہلے اجازت لیں۔</text>
+</svg>
