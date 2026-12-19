@@ -10,6 +10,7 @@
 | 02 — The Heart in Islamic Teaching | [Manuscript](CHAPTER-02-THE-HEART-IN-ISLAMIC-TEACHING.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Heart states](visuals/CHAPTER-02-HEART-STATES-DIAGRAM.svg) · [Private journal](visuals/CHAPTER-02-PRIVATE-HEART-JOURNAL.svg) |
 | 03 — Niyyah and Sincerity | [Manuscript](CHAPTER-03-NIYYAH-AND-SINCERITY.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Intention lens](visuals/CHAPTER-03-INTENTION-LENS-DIAGRAM.svg) · [Motive audit](visuals/CHAPTER-03-MOTIVE-AUDIT-SHEET.svg) |
 | 04 — Tawbah and Returning to Allah | [Manuscript](CHAPTER-04-TAWBAH-AND-RETURNING-TO-ALLAH.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Tawbah steps](visuals/CHAPTER-04-TAWBAH-STEPS-CARD.svg) · [Return door](visuals/CHAPTER-04-RETURN-DOOR-ILLUSTRATION.svg) |
+| 05 — Riyah and the Pursuit of Recognition | [Manuscript](CHAPTER-05-RIYAH-AND-THE-PURSUIT-OF-RECOGNITION.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Reflection checklist](visuals/CHAPTER-05-RIYAH-REFLECTION-CHECKLIST.svg) · [Anonymity challenge](visuals/CHAPTER-05-ANONYMITY-CHALLENGE-CARD.svg) |
 
 ## Production rules
 
@@ -20,4 +21,4 @@
 - Update this index and central trackers after each committed package.
 - An initial draft is not scholarly approval or publication clearance.
 
-**Current first-draft progress: 4/14.** Next catalogue chapter: **Chapter 05 — Riyah and the Pursuit of Recognition.**
+**Current first-draft progress: 5/14 (35.7%).** Next catalogue chapter: **Chapter 06 — Pride, Envy and Arrogance.**
