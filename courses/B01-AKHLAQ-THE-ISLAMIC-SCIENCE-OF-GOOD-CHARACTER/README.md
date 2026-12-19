@@ -41,4 +41,3 @@ This is the B01 course workspace. Chapters 01–09 now have initial Urdu editori
 4. Follow the textbook template and editorial style guide.
 5. Submit for educational, editorial and scholarly review — no self-approval.
 
-- [Chapter 09 manuscript](books/VOLUME-01/chapters/CHAPTER-09-FORGIVENESS-AND-CONTROLLING-ANGER.md) · [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md) · [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md) · [Anger pause plan](books/VOLUME-01/chapters/visuals/CHAPTER-09-ANGER-PAUSE-PLAN.svg) · [Forgiveness, reconciliation and trust](books/VOLUME-01/chapters/visuals/CHAPTER-09-FORGIVENESS-RECONCILIATION-TRUST.svg)
