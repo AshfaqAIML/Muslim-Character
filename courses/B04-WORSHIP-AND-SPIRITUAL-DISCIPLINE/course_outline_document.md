@@ -16,7 +16,7 @@ This document consolidates the authoritative B04 course identity, learner profil
 
 It is the working reference to consult before drafting any B04 chapter. The individual chapter-outline files remain the controlling source for each chapter's exact title, purpose, learning objectives, topics, key questions, practical task, visual resources, and assessment plan. This consolidation does not replace or silently revise those files.
 
-**Current manuscript progress: 3 / 12.** B04 has a course architecture, a volume specification and twelve chapter outlines. Chapters 01–03 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and two original SVG visuals each. Chapters 04–12 remain undrafted; source collation and all human review gates remain open.
+**Current manuscript progress: 4 / 12.** B04 has a course architecture, a volume specification and twelve chapter outlines. Chapters 01–04 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and two original SVG visuals each. Chapters 05–12 remain undrafted; source collation and all human review gates remain open.
 
 ## Authority and document hierarchy
 
@@ -576,14 +576,14 @@ Before each chapter:
 - Book specification: present.
 - Chapter outlines: 12 / 12 present.
 - Consolidated course outline document: created by this planning pass.
-- Chapter manuscripts: 3 / 12 (Chapters 01–03 initial Urdu editorial drafts).
-- Separate chapter answer keys: 3 / 12 (Chapters 01–03).
-- Chapter-specific preliminary source registers: 3 / 12 (Chapters 01–03; all records UNVERIFIED).
-- Chapter SVG visuals: 6 / 24 (two each for Chapters 01–03).
+- Chapter manuscripts: 4 / 12 (Chapters 01–04 initial Urdu editorial drafts).
+- Separate chapter answer keys: 4 / 12 (Chapters 01–04).
+- Chapter-specific preliminary source registers: 4 / 12 (Chapters 01–04; all records UNVERIFIED).
+- Chapter SVG visuals: 8 / 24 (two each for Chapters 01–04).
 - Scholarly, educational, editorial and safeguarding approvals: not recorded.
 - Publication status: not published.
 
-**Next sequential chapter:** Chapter 04 — *The Spiritual Meaning of Fasting.* Chapters 01–03 have initial editorial packages; all source locators remain subject to printed-source collation and qualified review. Follow the source-verification and review controls above and never present a research lead as an established religious claim.
+**Next sequential chapter:** Chapter 05 — *Dua: Supplication and Dependence on Allah.* Chapters 01–04 have initial editorial packages; all source locators remain subject to printed-source collation and qualified review. Follow the source-verification and review controls above and never present a research lead as an established religious claim.
 
 ---
 
