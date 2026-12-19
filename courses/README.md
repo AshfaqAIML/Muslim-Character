@@ -1,4 +1,4 @@
-| B03 | Tazkiyah: Purification of the Heart and Soul | 1 | Chapters 01–02 Urdu first-draft packages (manuscripts, separate teacher keys, preliminary source registers and four original SVGs); 2/14. Review pending. | [B03](B03-TAZKIYAH-PURIFICATION-OF-THE-HEART-AND-SOUL/README.md) |# Course Directory — The Muslim Generation
+| B03 | Tazkiyah: Purification of the Heart and Soul | 1 | Chapters 01–03 Urdu first-draft packages (manuscripts, separate teacher keys, preliminary source registers and six original SVGs); 3/14. Review pending. | [B03](B03-TAZKIYAH-PURIFICATION-OF-THE-HEART-AND-SOUL/README.md) |# Course Directory — The Muslim Generation
 
 This is the main learner-facing and editor-facing course directory. Use the permanent course IDs from the Master Curriculum Catalogue. Open a course workspace to see its chapters, answer keys, assessments, source registers and review status.
 
