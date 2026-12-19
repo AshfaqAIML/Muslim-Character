@@ -22,7 +22,7 @@
 | Manuscript workspaces with chapter drafts | 15 | A03, A05, A06, A07, A08, YE-01, A02, YE-03, YE-04, YE-05, B01, B02, B03, B04 and B05; A03 and YE-03 are paused |
 | Chapter manuscripts across these workspaces | 175 | 10 A03 + 13 A05 + 14 A06 + 16 A07 + 15 A08 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 14 B03 + 12 B04 + 1 B05 |
 | Separate chapter answer keys | 175 | One separate teacher key per drafted chapter, including the B04 Chapters 01–12 keys and the B05 Chapter 01 key; B04's first-draft set is complete and B05 is active |
-| Chapters not yet drafted in these fifteen workspaces | 20 | A03 has 10 / 12; YE-05 has 5 / 12; B05 has 1 / 12; B04 has 12 / 12; the other eleven workspaces hold complete first-draft sets |
+| Chapters not yet drafted in these fifteen workspaces | 20 | A03 has 10 / 12; YE-05 has 5 / 12; B05 has 1 / 12; B04 has 12 / 12; the other twelve workspaces hold complete first-draft sets |
 | Books ready for publication | 0 | All draft-bearing workspaces still have open source, scholarly, educational, editorial or publication gates |
 
 **Important:** The 175 drafted manuscripts represent first-draft work across fifteen course/edition workspaces; draft counts do not imply source verification, scholarly approval or publication readiness.
