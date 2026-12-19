@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** B01 and B05
 - **Primary discipline:** Islamic ethics and personal wellbeing
-- **Course status:** Planned — no manuscript
+- **Course status:** Initial editorial production underway — Chapter 01 of 12 has an initial package; source collation and all human review gates remain open
 
 ## Course Description
 
@@ -87,3 +87,7 @@ Educational, editorial and safeguarding review required; specialist scholarly re
 
 Publication gates: Books & Manuscript Catalogue §8 (nine gates). A coding agent may
 never declare religious content approved.
+
+## Production status update — 19 December 2026
+
+Chapter 01 — *Understanding Human Emotions* — now has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Emotion Triangle Diagram; Body Signals Map). B06 first-draft progress is **1/12 chapter packages**. The chapter distinguishes emotion, thought and action; introduces precise, non-shaming emotion vocabulary; and starts a private, low-stakes trigger log. It does not diagnose learners, treat body signals as diagnostic evidence, or require disclosure of personal experiences. Qur'anic, Hadith, classical and psychological leads remain UNVERIFIED pending source and expert review. Educational, psychological, scholarly, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions. **Next: Chapter 02 — The Heart, Mind and Human Conduct.**
