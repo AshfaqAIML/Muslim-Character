@@ -455,3 +455,22 @@ Chapter 13 — *The Opening of Makkah* — first Urdu editorial manuscript, sepa
 
 
 **Chapter 15 update:** The first Urdu editorial manuscript, separate answer key, preliminary source register and two original non-depictive SVGs have been committed and verified. The source register flags report-by-report verification of the Farewell Sermon material, including the Muwatta balagh route and variants. Chapter 16 is the final undrafted A07 parent-course chapter. All scholarly, source, language, educational and publication gates remain open.
+
+
+## B01 — Akhlaq: The Islamic Science of Good Character
+
+**Workspace:** `courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/`  
+**Current position:** Chapter 01 — *What Is Akhlaq?* — has an initial Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. The consolidated `course_outline_document.md` and Volume I chapter index have been created. First-draft progress: **1/14**.
+
+| ID | Pending task | Status | Completion evidence |
+|---|---|---|---|
+| B01-01 | Complete first-draft packages for Chapters 02–14, one chapter at a time, following the authoritative outlines. | OPEN — 1/14 | Each chapter requires manuscript, separate teacher key, preliminary source register and two original non-depictive SVG visuals. |
+| B01-02 | Select and record exact printed editions for the Qur'an, Kanz-ul-Iman, Hadith collections and classical Akhlaq works used. | BLOCKED — EDITION DETAILS REQUIRED | Publisher, editor/muhaqqiq, printing, edition, year, volumes and page-level inspection record. |
+| B01-03 | Verify every Qur'anic passage, translation and tafsir context used in the manuscript. | OPEN | Selected Mushaf and translation edition; checked Arabic, translation and context record. |
+| B01-04 | Select and verify any Hadith reports before adding quotations or numbers. | OPEN | Collection, book/chapter, edition-specific number, Arabic matn, narrator, grading authority, commentary and reviewer. |
+| B01-05 | Obtain qualified scholarly review of religious definitions, interpretations and attributed scholarly positions. | REVIEW REQUIRED | Named reviewer credentials, written findings, corrections and approval record. |
+| B01-06 | Complete Urdu/Arabic proofreading, age-level educational review, accessibility and safeguarding review. | OPEN | Review reports and correction log. |
+| B01-07 | Ratify or revise the proposed Parts grouping and volume allocation (D-03/D-04 where applicable). | OWNER DECISION REQUIRED | Recorded curriculum-owner decisions and reconciled architecture. |
+
+**Chapter 01 package:** [Manuscript](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/books/VOLUME-01/chapters/CHAPTER-01-WHAT-IS-AKHLAQ.md) · [Teacher answer key](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) · [Source register](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md) · [Character formation visual](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/books/VOLUME-01/chapters/visuals/CHAPTER-01-CHARACTER-FORMATION-DIAGRAM.svg) · [Temperament/habit/character visual](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/books/VOLUME-01/chapters/visuals/CHAPTER-01-TEMPERAMENT-HABIT-CHARACTER-COMPARISON.svg).
+
