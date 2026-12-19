@@ -265,6 +265,14 @@ Qur'anic leads: Al-Baqarah 2:155–157 and Yusuf 12:84–87. Hadith leads: Sahih
 
 Qualified Sunni Hanafi/Ahl-e-Sunnat and Tafsir/Hadith, psychological/bereavement, educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain curriculum-owner decisions. This is not scholarly, clinical or publication approval.
 
+## Chapter 05 — Initial editorial package record
+
+The initial five-file package for *Grief, Loss and Patience* is committed: Urdu-first manuscript, separate teacher answer key, preliminary source register, Mourning Path Map SVG and Support Presence Guide SVG. It follows the outline's three topics: permission to grieve; the mourning path, respect for the deceased and du'a/sadaqah; and practical support for bereaved people. The manuscript uses the Prophetic example at Ibrahim's death and Ya'qub's grief with context; it does not equate tears with weak faith, impose a fixed mourning period or treat stage models as universal. The practical task permits a fictional case and requires no personal disclosure. Funeral fiqh and inheritance questions are referred to qualified local guidance.
+
+Qur'anic leads: Al-Baqarah 2:155–157 and Yusuf 12:84–87. Hadith leads: Sahih al-Bukhari 1303; Sahih Muslim 926a–b, 1630 and 1631. Every source remains **UNVERIFIED** pending exact printed-edition collation, selected Urdu translation, tafsir/sharh and qualified specialist review. Bereavement/psychological, educational, Urdu/Arabic, editorial, accessibility and safeguarding gates remain open. No scholarly, clinical or publication approval is implied.
+
+B06 progress is now **5/12 initial packages and 10/24 visuals**. **Next: Chapter 06 — Self-Respect and Healthy Boundaries.**
+
 ## Chapter 03 — Initial editorial package record
 
 The initial five-file package for *Anger and Self-Control* is now committed: Urdu-first manuscript, separate teacher answer key, preliminary source register, Anger Protocol Poster SVG and Repair Checklist SVG. It follows the approved three-topic outline: the body's physical signs and triggers; distinct Prophetic reports and their limits; and apology, amends and prevention. It distinguishes legitimate attention to injustice from ego-driven retaliation. The “protocol” is a pedagogical map, not a claim that all elements appear in one narration. The wudu narration in Sunan Abi Dawud 4784 is recorded with its grading disagreement and is not taught as an established or obligatory Prophetic instruction. The manuscript avoids requiring private disclosure and gives safety priority where there is risk of harm.
