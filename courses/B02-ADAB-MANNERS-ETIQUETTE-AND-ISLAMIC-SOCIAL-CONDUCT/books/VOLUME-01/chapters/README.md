@@ -1,13 +1,13 @@
 # B02 — Volume I Chapter Index
 ## The Art of Adab: How a Muslim Lives, Learns and Interacts
 
-**Status:** Chapters 01–02 have initial Urdu editorial packages. Chapters 03–13 remain at approved-outline stage. Printed-source collation and all review gates remain open.
+**Status:** Chapters 01–03 have initial Urdu editorial packages. Chapters 04–13 remain at approved-outline stage. Printed-source collation and all review gates remain open.
 
 | Chapter | Catalogue title | Manuscript | Teacher answer key | Source register | Status |
 |---|---|---|---|---|---|
 | 01 | Understanding Adab | [Manuscript](CHAPTER-01-UNDERSTANDING-ADAB.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | First Urdu editorial draft |
 | 02 | Manners With Allah and His Messenger ﷺ | [Manuscript](CHAPTER-02-MANNERS-WITH-ALLAH-AND-HIS-MESSENGER.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | First Urdu editorial draft |
-| 03 | Respect for the Qur'an | — | — | — | Outline only |
+| 03 | Respect for the Qur'an | [Manuscript](CHAPTER-03-RESPECT-FOR-THE-QURAN.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | First Urdu editorial draft |
 | 04 | Manners With Parents and Elders | — | — | — | Outline only |
 | 05 | Respect for Teachers and Seeking Knowledge | — | — | — | Outline only |
 | 06 | Manners Between Friends and Classmates | — | — | — | Outline only |
@@ -28,6 +28,11 @@
 
 - [Adab-with-Allah learning ladder](visuals/CHAPTER-02-ADAB-WITH-ALLAH-LADDER.svg)
 - [Salawat practice card](visuals/CHAPTER-02-SALAWAT-PRACTICE-CARD.svg)
+
+## Chapter 03 visuals
+
+- [Qur'an adab checklist](visuals/CHAPTER-03-QURAN-ADAB-CHECKLIST.svg)
+- [Home Mushaf place card](visuals/CHAPTER-03-HOME-MUSHAF-PLACE-CARD.svg)
 
 ## Governing planning documents
 
