@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">روزے کے مسئلے کو سمجھنے کا تحقیقی خاکہ</title>
+<desc id="desc">چار مرحلوں پر مشتمل غیر حتمی تعلیمی خاکہ: واقعہ معلوم کریں، روزے کی قسم پہچانیں، متعلقہ فقہی سوال الگ کریں، پھر معتبر حنفی عالم سے تصدیق کریں۔</desc>
+<rect width="1200" height="900" fill="#f7f5ef"/>
+<text x="600" y="80" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="38" fill="#17324d">روزے کے مسئلے کو سمجھنے کا طریقہ</text>
+<text x="600" y="125" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="22" fill="#526477">تعلیمی خاکہ — فتویٰ یا حتمی فیصلہ نہیں</text>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle">
+<rect x="180" y="190" width="840" height="115" rx="22" fill="#e4edf3" stroke="#45657a" stroke-width="3"/>
+<text x="600" y="238" font-size="28" fill="#17324d">مرحلہ ۱ — واقعے کی مکمل تفصیل معلوم کریں</text>
+<text x="600" y="275" font-size="20" fill="#334e62">کیا ہوا؟ کب ہوا؟ بھول، غلطی، مجبوری یا ارادہ؟</text>
+<path d="M600 307 V355" stroke="#45657a" stroke-width="4" fill="none"/><path d="M588 344 L600 360 L612 344" fill="none" stroke="#45657a" stroke-width="4"/>
+<rect x="180" y="370" width="840" height="115" rx="22" fill="#e8efe4" stroke="#58764f" stroke-width="3"/>
+<text x="600" y="418" font-size="28" fill="#25442c">مرحلہ ۲ — روزے کی قسم واضح کریں</text>
+<text x="600" y="455" font-size="20" fill="#405a45">رمضان، قضا، نذر یا نفلی روزہ؟</text>
+<path d="M600 487 V535" stroke="#45657a" stroke-width="4" fill="none"/><path d="M588 524 L600 540 L612 524" fill="none" stroke="#45657a" stroke-width="4"/>
+<rect x="180" y="550" width="840" height="115" rx="22" fill="#f4ead7" stroke="#98713a" stroke-width="3"/>
+<text x="600" y="598" font-size="28" fill="#5b421e">مرحلہ ۳ — فقہی سوالات الگ الگ رکھیں</text>
+<text x="600" y="635" font-size="20" fill="#70572f">صحتِ روزہ؟ قضا؟ کفارہ؟ فدیہ؟</text>
+<path d="M600 667 V715" stroke="#45657a" stroke-width="4" fill="none"/><path d="M588 704 L600 720 L612 704" fill="none" stroke="#45657a" stroke-width="4"/>
+<rect x="180" y="730" width="840" height="115" rx="22" fill="#eee6f2" stroke="#735b83" stroke-width="3"/>
+<text x="600" y="778" font-size="28" fill="#493655">مرحلہ ۴ — معتبر حنفی عالم سے تصدیق</text>
+<text x="600" y="815" font-size="20" fill="#5f4e6b">ذاتی صورت میں خود سے فتویٰ نہ لگائیں</text>
+</g></svg>
