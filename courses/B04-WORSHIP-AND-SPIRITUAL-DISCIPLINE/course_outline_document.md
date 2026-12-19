@@ -16,7 +16,7 @@ This document consolidates the authoritative B04 course identity, learner profil
 
 It is the working reference to consult before drafting any B04 chapter. The individual chapter-outline files remain the controlling source for each chapter's exact title, purpose, learning objectives, topics, key questions, practical task, visual resources, and assessment plan. This consolidation does not replace or silently revise those files.
 
-**Current manuscript progress: 5 / 12.** B04 has a course architecture, a volume specification and twelve chapter outlines. Chapters 01–05 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and two original SVG visuals each. Chapters 06–12 remain undrafted; source collation and all human review gates remain open.
+**Current manuscript progress: 6 / 12.** B04 has a course architecture, a volume specification and twelve chapter outlines. Chapters 01–06 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and two original SVG visuals each. Chapters 07–12 remain undrafted; source collation and all human review gates remain open.
 
 ## Authority and document hierarchy
 
