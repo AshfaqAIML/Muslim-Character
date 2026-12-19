@@ -316,7 +316,7 @@ Why it belongs here: the chapter carries its part's purpose — anchor identity 
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Identity Foundations (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first editorial package committed on 19 December 2026; source collation and review gates pending.
 
 **Educational purpose**
 
@@ -384,9 +384,9 @@ Why it belongs here: the chapter carries its part's purpose — anchor identity 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 6 committed for this course so far).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — Initial Urdu-first draft committed; separate teacher answer key — committed; preliminary source register — created with all entries UNVERIFIED; two original SVG visuals — committed; printed-source collation — pending; scholarly, educational, editorial, Urdu/Arabic, accessibility and safeguarding review — pending; publication — not approved.
 
 ---
 
@@ -1308,7 +1308,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The contemporary research base for the youth-development chapters is not yet collected or verified. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Initial editorial production underway — Chapters 01–02 of 12 have initial packages (two manuscripts, two separate teacher keys, two preliminary source registers and four original SVG visuals). Chapters 03–12 remain outline-only. Printed-source collation, qualified scholarly review, educational review, editorial and Urdu/Arabic review, accessibility, safeguarding and publication gates remain open. Architecture and outlines are planning documents; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
+Current production state of this course: Initial editorial production underway — Chapters 01–03 of 12 have initial packages (three manuscripts, three separate teacher keys, three preliminary source registers and six original SVG visuals). Chapters 04–12 remain outline-only. Printed-source collation, qualified scholarly review, educational review, editorial and Urdu/Arabic review, accessibility, safeguarding and publication gates remain open. Architecture and outlines are planning documents; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
 
 ---
 
@@ -1319,3 +1319,6 @@ Current production state of this course: Initial editorial production underway �
 
 
 **Chapter 02 production note — 19 December 2026:** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals (Purpose-to-Mission Ladder; Goals Worksheet) are committed. The text distinguishes Qur'an 51:56's direct wording about worship from wider teaching about knowing Allah; it flags the tafsir needed for amanah and khalifah, and explains personal responsibility without victim-blaming. The mission and goals exercise is flexible and private. All Qur'anic and Hadith entries remain UNVERIFIED pending selected printed-source collation and qualified review. B05 progress is 2/12 initial editorial packages.
+
+
+**Chapter 03 production note — 19 December 2026:** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals (Ummah Body Diagram; Service Placement Worksheet) are committed. The chapter distinguishes Qur'an 3:110's stated conditions for the best community; reads brotherhood and reconciliation with justice; and keeps Sahih Muslim 2585 separate from 2586a. Unity is not framed as blind loyalty or suppression of legitimate difference. Community service is age-appropriate, safe and voluntary, with safeguards for minors and service recipients. All Qur'anic and Hadith entries remain UNVERIFIED pending selected printed-source collation and qualified review. B05 progress is 3/12 initial editorial packages.
