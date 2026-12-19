@@ -1,0 +1,79 @@
+# C01 — Course Outline Document
+## Marriage in Islam: Purpose, Preparation and Partnership
+
+**Book:** *Marriage in Islam: Choosing, Preparing and Building a Faithful Partnership*  
+**School:** C — The Muslim Family and Relationships  
+**Course ID:** C01 · **Target:** 16+ · **Language:** Urdu-first  
+**Status:** Consolidated production guide; not a manuscript, fatwa, scholarly approval or publication release.
+
+## Authority and source order
+
+This is a navigation and production summary. Controlling documents:
+- [Course architecture](COURSE-ARCHITECTURE_v1.0.md)
+- [Consolidated chapter outline](chapters_outline.md) — full chapter-by-chapter purposes, objectives, topics, questions, activities and visual resources
+- [Volume I specification](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md)
+- [Individual Chapter 01 outline](books/VOLUME-01/chapter-outlines/CHAPTER-01-OUTLINE.md)
+- [Master Curriculum Catalogue](../../progress-status/01-curriculum-architecture/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md)
+- [Islamic source framework](../../progress-status/03-scholarly-research-and-references/ISLAMIC_SOURCE_AND_SCHOLARLY_REFERENCE_FRAMEWORK_v1.0.md)
+- [Source verification policy](../../progress-status/03-scholarly-research-and-references/SOURCE_VERIFICATION_POLICY.md)
+- [Editorial style guide](../../progress-status/04-teaching-and-generation-toolkit/EDITORIAL_STYLE_GUIDE.md)
+- [Assessment framework](../../progress-status/05-assessment-and-quality-assurance/ASSESSMENT_FRAMEWORK.md)
+- [Safeguarding policy](../../progress-status/07-governance-and-safeguarding/SAFEGUARDING.md)
+- [Pending work](../../progress-status/09-progress-tracking/PENDING-WORK.md) and [course status](../../progress-status/09-progress-tracking/course-status.md)
+
+If this summary conflicts with a controlling source, the controlling source prevails. Before each chapter, read its exact outline and relevant source, teaching, assessment and safeguarding controls.
+
+## Course purpose and outcomes
+
+C01 introduces marriage as a serious religious, ethical, social and personal responsibility. It covers preparation, compatibility, consent, rights, expectations and the foundations of a healthy household. Learners should explain marriage's purpose and conditions; identify essential rights and responsibilities; understand consent, mahr and compatibility; and identify warning signs of abuse and irresponsible conduct.
+
+## Fixed chapter sequence
+
+Titles and numbering are fixed by the Master Curriculum Catalogue. Do not retitle, renumber, add or remove chapters without a documented curriculum-owner decision.
+
+| Chapter | Official title | Initial package |
+|---:|---|---|
+| 01 | Marriage as an Islamic Institution | **Committed** — manuscript, teacher key, source register, two SVGs |
+| 02 | Love, Mercy and Tranquillity | Planned |
+| 03 | Readiness for Marriage | Planned |
+| 04 | Choosing a Spouse and Compatibility | Planned |
+| 05 | Consent and the Marriage Contract | Planned |
+| 06 | Mahr and Financial Responsibilities | Planned |
+| 07 | Expectations and Communication | Planned |
+| 08 | Family Involvement and Cultural Practices | Planned |
+| 09 | Premarital Conversations | Planned |
+| 10 | Understanding Legal and Religious Responsibilities | Planned |
+| 11 | Preparing for Married Life | Planned |
+| 12 | Recognising and Preventing Abuse | Planned |
+
+Full chapter details remain in `chapters_outline.md` and the individual outline files.
+
+## Proposed grouping and unresolved decisions
+
+The proposed three-part grouping (Chapters 1–4, 5–8 and 9–12) is decision D-04 and remains subject to curriculum-owner approval. The one-volume allocation is decision D-03 and also remains open. Neither is represented as approved.
+
+## Source and religious-content controls
+
+- Qur'anic leads: 2:187; 4:1; 4:19; 24:32; 30:21; Chapter 01 also studies 4:21 for the covenant theme.
+- Hadith source areas: Sahih al-Bukhari and Sahih Muslim, Kitab al-Nikah; Sunan Abi Dawud; Jami al-Tirmidhi. Assess each report individually.
+- Classical Hanafi leads: al-Kasani, al-Marghinani and Ibn Abidin; *Bada'i al-Sana'i*, *Al-Hidaya* and *Radd al-Muhtar*. Relevant works of Imam Ahmad Raza Khan require exact identification and collation.
+- Qur'anic quotations must be checked against the selected printed Mushaf and declared Urdu translation, with context and tafsir.
+- Hadith must be traced to primary collections with exact wording, locator, variants and qualified grading.
+- Classical fiqh claims require selected printed editions and specialist Hanafi review. Do not issue legal rulings or conflate fiqh doctrine with current statutory law.
+- Every preliminary source lead remains **UNVERIFIED** until evidence and qualified review are recorded.
+
+## Editorial and teaching requirements
+
+Urdu is primary. Arabic is used only for verified revealed text, with selected Urdu translation beneath; English is supplementary and explained at first use. Teach for learners aged 16+ accurately and respectfully. Never grade sincerity, piety, marital status or private life. Use fictional examples where useful; do not require disclosure of relationships, marriage plans, finances or family circumstances. Distinguish Islamic ethics, Hanafi fiqh, civil law and professional safeguarding responsibilities.
+
+## Standard chapter package
+
+Each initial package comprises: (1) detailed Urdu-first manuscript; (2) separate teacher answer key; (3) chapter-specific preliminary source register; (4) two original accessible non-depictive SVG visuals specified by the outline. Update the chapter index, exact chapter outline, course README, consolidated outline and relevant progress records. Read back every created or updated file. A commit is not evidence of scholarly approval.
+
+## Safety and safeguarding
+
+Marriage-related teaching must never normalise coercion, forced marriage, abuse, exploitation, intimidation or victim-blaming. Consent, safety and dignity remain explicit. Do not encourage unsafe confrontation or forced mediation. If a disclosure raises a safety concern, follow the approved safeguarding process; teachers must not conduct amateur investigations or replace qualified legal, clinical or safeguarding professionals.
+
+## Current production state
+
+C01 Chapter 01 has an initial five-file editorial package. Chapters 02–12 remain planned. Source collation, specialist Hanafi and Ahl-e-Sunnat scholarly review, Hadith authentication, legal and safeguarding review, educational/psychological review, Urdu/Arabic proofreading, editorial and accessibility checks remain open. No chapter is approved for publication.
