@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** A02 and B01
 - **Primary discipline:** Youth Tarbiyah and personal development
-- **Course status:** Initial editorial production underway — Chapters 01–04 of 12 have initial editorial packages; source collation and reviews pending
+- **Course status:** Initial editorial production underway — Chapters 01–05 of 12 have initial editorial packages; source collation and reviews pending
 
 ## Course Description
 
@@ -92,3 +92,8 @@ never declare religious content approved.
 ## Production status update — 19 December 2026
 
 Chapters 01–04 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and eight original SVG visuals in total. B05 progress is 4/12 chapter packages. All source leads remain UNVERIFIED and source collation, qualified scholarly review, educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. Next: Chapter 05 — Friendship and Peer Pressure.
+
+
+## Production status update — 19 December 2026
+
+Chapters 01–05 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and ten original SVG visuals in total. B05 progress is 5/12 chapter packages. All source leads remain UNVERIFIED and source collation, qualified scholarly review, educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. Next: Chapter 06 — Making Difficult Decisions.
