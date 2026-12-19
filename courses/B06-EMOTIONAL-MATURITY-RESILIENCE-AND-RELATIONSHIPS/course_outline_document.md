@@ -314,3 +314,14 @@ The manuscript follows the three topics in the individual outline: the heart–m
 All religious and academic source leads remain **UNVERIFIED**. Qualified Hadith/Aqidah and relevant Sunni scholarly review, psychological/educational review, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. The pause practice is educational, not a prescribed ritual or clinical treatment. D-03 and D-04 remain owner decisions.
 
 **Next: B06 Chapter 06 — Self-Respect and Healthy Boundaries.** Re-open its individual outline, this consolidated course plan and the source/safeguarding policies before drafting.
+
+
+## Production update — Chapter 06
+
+**Initial editorial package committed — 19 December 2026:** Chapter 06 — *Self-Respect and Healthy Boundaries* — now has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals (Boundary Ladder Diagram; Boundary Scripts Card). B06 first-draft progress is **6/12 chapter packages and 12/24 planned SVG visuals**. The package follows the approved three-topic outline: human dignity and self-respect versus pride; mutual boundaries around time, body, possessions, privacy and values; and a low-risk response ladder of state, restate, distance and involve. The ladder is a modern teaching framework, not a Prophetic sequence or universal legal procedure. In abuse, threats, coercion, exploitation or a power imbalance, learners are not instructed to confront the person; safety and trusted support take priority. The practical task may use a fictional or low-risk scenario and does not require personal disclosure.
+
+Qur'anic research lead: Al-Isra 17:70. Hadith research leads: Sahih al-Bukhari 10 and 6018; Sahih Muslim 2564a and 2998a,b; Nawawi 40 Hadith 32 (trace to primary sources). Digital discovery locators are recorded in the chapter source register, but every source remains **UNVERIFIED** pending selected printed-edition collation, approved Urdu translation, tafsir/sharh and qualified human review. The current digital service locators are discovery aids only and must be rechecked before publication. B01 (self-respect versus pride) and B06 Chapter 09 (forgiveness without accepting abuse) are cross-referenced without duplicating their full scopes.
+
+The B06 chapter index and course README now link the complete package. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review where religious interpretation is involved, educational/psychological and safeguarding review, Urdu/Arabic proofing, editorial and accessibility checks remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied.
+
+**Next B06 task:** Chapter 07 — *Empathy and Understanding Others*.
