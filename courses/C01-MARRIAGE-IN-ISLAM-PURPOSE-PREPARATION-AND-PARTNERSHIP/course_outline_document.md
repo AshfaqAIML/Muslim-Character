@@ -34,8 +34,8 @@ Titles and numbering are fixed by the Master Curriculum Catalogue. Do not retitl
 | Chapter | Official title | Initial package |
 |---:|---|---|
 | 01 | Marriage as an Islamic Institution | **Committed** — manuscript, teacher key, source register, two SVGs |
-| 02 | Love, Mercy and Tranquillity | Planned |
-| 03 | Readiness for Marriage | Planned |
+| 02 | Love, Mercy and Tranquillity | **Committed** — manuscript, teacher key, source register, two SVGs |
+| 03 | Readiness for Marriage | **Committed** — manuscript, teacher key, source register, two SVGs |
 | 04 | Choosing a Spouse and Compatibility | Planned |
 | 05 | Consent and the Marriage Contract | Planned |
 | 06 | Mahr and Financial Responsibilities | Planned |
@@ -76,5 +76,9 @@ Marriage-related teaching must never normalise coercion, forced marriage, abuse,
 
 ## Current production state
 
-C01 Chapter 01 has an initial five-file editorial package. Chapters 02–12 remain planned. Source collation, specialist Hanafi and Ahl-e-Sunnat scholarly review, Hadith authentication, legal and safeguarding review, educational/psychological review, Urdu/Arabic proofreading, editorial and accessibility checks remain open. No chapter is approved for publication.
+C01 Chapters 01–03 have initial five-file editorial packages. Chapters 04–12 remain planned. Source collation, specialist Hanafi and Ahl-e-Sunnat scholarly review, Hadith authentication, legal and safeguarding review, educational/psychological review, Urdu/Arabic proofreading, editorial and accessibility checks remain open. No chapter is approved for publication.
 \n\n## Chapter 02 production record — 20 December 2026\n\nThe initial editorial package for Chapter 02 — *Love, Mercy and Tranquillity* — is committed: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. The package follows the approved chapter outline and includes safeguarding distinctions between ordinary disagreement and coercion, threats or violence. The practical welcome-home activity may use a fictional scenario; no personal disclosure is required. All religious source entries remain UNVERIFIED. Specialist Hanafi family-fiqh, Sunni Ahl-e-Sunnat, Hadith (where selected), legal/safeguarding, educational/psychological, Urdu/Arabic, editorial and accessibility reviews remain pending. D-03 and D-04 remain curriculum-owner decisions; no publication approval is implied.\n
+
+## Chapter 03 production record — 20 December 2026
+
+Chapter 03 — *Readiness for Marriage* — has an initial five-file editorial package: detailed Urdu-first manuscript, separate teacher answer key, preliminary source register, Readiness Inventory SVG and Preparation Planner SVG. The chapter follows its approved three-topic outline: readiness dimensions (emotional maturity and anger control, financial basics and responsibility, Islamic knowledge, humility and service); private self-assessment with trusted mentor input and growth without shame; and a flexible preparation plan covering communication, cooking, budgeting, conflict, marriage fiqh, parenting basics, patience and service. The inventory is private and non-diagnostic; the one-year plan is an adaptable educational example, not a marriage deadline or universal prerequisite. Learners aged 16+ are not presumed to be seeking marriage. No personal disclosure is required. No direct Qur'anic verse or Hadith is quoted as authenticated. All source leads remain UNVERIFIED. Specialist Hanafi/Ahl-e-Sunnat, Hadith (if selected), legal/safeguarding, educational/psychological, financial-literacy, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions; no publication approval is implied.
