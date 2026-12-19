@@ -17,7 +17,7 @@ The B06 workspace develops emotional literacy, compassionate communication, heal
 - Core textbook: *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: B01 and B05
-- Status: **Chapters 01–07 of 12 have initial editorial packages; source collation and all human review gates remain open.**
+- Status: **Chapters 01–08 of 12 have initial editorial packages; source collation and all human review gates remain open.**
 
 ## Chapter 01 — Understanding Human Emotions
 
@@ -122,3 +122,18 @@ The chapter teaches Prophetic attentiveness, perspective-taking and empathy with
 ## B06 first-draft status
 
 B06 has **7/12 initial chapter packages**: seven Urdu-first manuscripts, seven separate teacher keys, seven preliminary source registers and fourteen original SVG visuals. Chapters 08–12 remain planned. **Next: Chapter 08 — Communication and Conflict Resolution.**
+
+
+## Chapter 08 — Communication and Conflict Resolution
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-08-COMMUNICATION-AND-CONFLICT-RESOLUTION.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Conflict rules poster (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-08-CONFLICT-RULES-POSTER.svg)
+- [Resolution process steps (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-08-RESOLUTION-PROCESS-STEPS.svg)
+
+The chapter covers truthful and kind communication, avoiding mockery and contempt, active listening, I-statements, safe time-outs and a small restorative agreement. The communication tools are modern educational frameworks, not Prophetic formulas. Safety, trusted support and safeguarding take priority over direct confrontation or forced mediation. All source leads remain UNVERIFIED and all qualified review gates remain open.
+
+## B06 first-draft status
+
+B06 has **8/12 initial chapter packages**: eight Urdu-first manuscripts, eight separate teacher keys, eight preliminary source registers and sixteen original SVG visuals. Chapters 09–12 remain planned. **Next: Chapter 09 — Forgiveness Without Accepting Abuse.**
