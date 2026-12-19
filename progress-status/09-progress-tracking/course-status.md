@@ -20,14 +20,14 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 10 | A03, A05, A06, A07, YE-01, A02, YE-03, YE-04, YE-05 and B01; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 106 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 2 B01 |
-| Separate chapter answer keys | 106 | Matching the 106 current chapter manuscripts |
-| Chapters not yet drafted in these ten workspaces | 22 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 2 / 14 |
+| Chapter manuscripts across these workspaces | 107 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 3 B01 |
+| Separate chapter answer keys | 107 | Matching the 107 current chapter manuscripts |
+| Chapters not yet drafted in these ten workspaces | 21 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 3 / 14 |
 | Books ready for publication | 0 | All eight manuscript workspaces have open quality or publication gates |
 
 <text> </text>
 
-**Important:** The 106 drafted manuscripts represent first-draft work across ten course/edition workspaces.
+**Important:** The 107 drafted manuscripts represent first-draft work across ten course/edition workspaces.
 
 ---
 
@@ -73,7 +73,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 
 | Course | Planned volumes | Workspace / current content | Draft progress | Current stage |
 |---|---:|---|---:|---|
-| [B01 — Akhlaq](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/README.md) | 1 | Volume I Chapters 01–02 manuscripts, separate teacher keys, preliminary source registers and four original SVG visuals; consolidated course outline document created | 2 / 14 | First Urdu editorial drafts; source collation and all review gates pending |
+| [B01 — Akhlaq](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/README.md) | 1 | Volume I Chapters 01–03 manuscripts, separate teacher keys, preliminary source registers and six original SVG visuals; consolidated course outline document created | 3 / 14 | First Urdu editorial drafts; source collation and all review gates pending |
 | B02 — Adab | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B03 — Tazkiyah | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B04 — Worship and Spiritual Discipline | 1 | No manuscript workspace found | 0 / planned | Planned |
@@ -471,6 +471,10 @@ Chapter 12 — *Hudaybiyyah and the Growth of Islam* — first Urdu editorial ma
 
 Chapter 13 — *The Opening of Makkah* — first Urdu editorial manuscript, separate answer key, preliminary source register and two original non-depictive SVG visuals committed and verified on `main`. A07 parent-course first drafts: **13/16 (81.25%)**; 26 original SVG visuals. The manuscript follows the canonical outline and qualifies the “bloodless” description; the famous amnesty wording and Bilal's adhan report are flagged for source-chain review rather than falsely labelled Sahihayn. Printed-source collation, qualified Seerah/Hadith/Tafsir review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open. D-03/D-04 remain unresolved. Next: Chapter 14 — The Final Years and Farewell Pilgrimage.
 
+
+## B01 — Chapter 03 update — 19 December 2026
+
+Chapter 03 — *The Character of Prophet Muhammad ﷺ* — first Urdu editorial manuscript, separate teacher answer key, preliminary Seerah/Hadith source register and two original non-depictive SVG visuals committed and read-back verified on `main`. B01 first-draft progress: **3/14**. The manuscript does not reproduce unverified Hadith wording, numbers, historical dialogue or anecdotes. The report attributed to Sayyidah Aisha رضي الله عنها, the al-Amin epithet, mercy with family/children/servants and forgiveness at the Conquest of Makkah remain report-level research topics, not authenticated claims. Qur'an 68:4 is referenced without reproducing Arabic or a translation pending printed collation. Five-report student activity is gated on source verification. Printed-source collation, exact Hadith takhrij, Seerah assessment, qualified scholar review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open. No scholarly approval is claimed.
 
 ## B01 — Chapter 01 update
 
