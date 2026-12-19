@@ -2,7 +2,7 @@
 
 **Book:** *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*  
 **Course:** B04 — Worship and Spiritual Discipline  
-**Status:** Chapters 01–05 have initial editorial packages. Seven chapter packages remain to be drafted. Source collation and all review gates remain open.
+**Status:** Chapters 01–06 have initial editorial packages. Six chapter packages remain to be drafted. Source collation and all review gates remain open.
 
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
@@ -11,7 +11,7 @@
 | 03 | Developing Khushu in Salah. | [Manuscript](CHAPTER-03-DEVELOPING-KHUSHU-IN-SALAH.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Khushu training ladder](visuals/CHAPTER-03-KHUSHU-TRAINING-LADDER.svg) · [Prayer presence journal](visuals/CHAPTER-03-PRAYER-PRESENCE-JOURNAL.svg) | Initial Urdu editorial draft; source and review gates open |
 | 04 | The Spiritual Meaning of Fasting. | [Manuscript](CHAPTER-04-SPIRITUAL-MEANING-OF-FASTING.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Fasting training pyramid](visuals/CHAPTER-04-FASTING-TRAINING-PYRAMID.svg) · [Voluntary fasts calendar](visuals/CHAPTER-04-VOLUNTARY-FASTS-CALENDAR.svg) | Initial Urdu editorial draft; source and review gates open |
 | 05 | Dua: Supplication and Dependence on Allah. | [Manuscript](CHAPTER-05-DUA-SUPPLICATION-AND-DEPENDENCE-ON-ALLAH.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Dua manners card](visuals/CHAPTER-05-DUA-MANNERS-CARD.svg) · [Dua notebook guide](visuals/CHAPTER-05-DUA-NOTEBOOK-GUIDE.svg) | Initial Urdu editorial draft; source and review gates open |
-| 06 | Dhikr and Remembrance. | — | — | — | — | Planned — outline only |
+| 06 | Dhikr and Remembrance. | [Manuscript](CHAPTER-06-DHIKR-AND-REMEMBRANCE.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Day stations wheel](visuals/CHAPTER-06-DAY-STATIONS-WHEEL.svg) · [Station wordings card](visuals/CHAPTER-06-STATION-WORDINGS-CARD.svg) | Initial Urdu editorial draft; source and review gates open |
 | 07 | Qur'an Recitation and Reflection. | — | — | — | — | Planned — outline only |
 | 08 | Night Worship and Personal Devotion. | — | — | — | — | Planned — outline only |
 | 09 | Gratitude and Consistency. | — | — | — | — | Planned — outline only |
@@ -39,3 +39,6 @@ Chapter 04's voluntary fasting calendar is an educational planning aid only. It 
 
 
 Chapter 05's source leads for Qur'an 40:60 and 2:186, the Tirmidhi/Muslim/Abu Dawud reports and the reported three-outcome explanation remain UNVERIFIED pending printed-edition collation and appropriate scholarly review. The dua notebook guide is optional and private; it is not to be collected, graded or treated as a measure of acceptance or spiritual worth.
+
+
+Chapter 06's manuscript, teacher answer key, preliminary source register and two original SVGs are initial editorial materials only. Qur'anic/Hadith locators and selected adhkar remain UNVERIFIED pending exact printed-edition collation and qualified review. The day-stations activity is flexible and non-coercive; no breath-linked formula, facial appearance test or unverified clothing formula is prescribed.
