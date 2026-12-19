@@ -21,13 +21,13 @@
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 10 | A03, A05, A06, A07, YE-01, A02, YE-03, YE-04, YE-05 and B01; A03 and YE-03 are paused |
 | Chapter manuscripts across these workspaces | 106 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 2 B01 |
-| Separate chapter answer keys | 106 | Matching the 93 current chapter manuscripts |
+| Separate chapter answer keys | 106 | Matching the 106 current chapter manuscripts |
 | Chapters not yet drafted in these ten workspaces | 22 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 2 / 14 |
 | Books ready for publication | 0 | All eight manuscript workspaces have open quality or publication gates |
 
 <text> </text>
 
-**Important:** The 105 drafted manuscripts represent first-draft work across nine course/edition workspaces.
+**Important:** The 106 drafted manuscripts represent first-draft work across ten course/edition workspaces.
 
 ---
 
