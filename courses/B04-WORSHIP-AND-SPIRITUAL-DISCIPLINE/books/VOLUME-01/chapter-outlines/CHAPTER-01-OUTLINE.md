@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 1
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu editorial manuscript package drafted — source collation and reviews pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial editorial draft exists.** The Chapter 01 manuscript, teacher key, preliminary source register and two original SVGs have been committed. Source verification, qualified scholarly review, educational review, Urdu/Arabic proofreading, safeguarding review and publication approval remain open. Nothing on this page is represented as scholarly approved or publication-ready.
 
 ## Chapter Purpose
 
@@ -89,8 +89,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial Urdu editorial draft committed; not approved
+- Source collation: Preliminary register created; printed-source collation not started
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
