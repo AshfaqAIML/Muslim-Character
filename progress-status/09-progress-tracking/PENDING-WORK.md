@@ -1,3 +1,15 @@
+### B06 — Chapter 04 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 04 — Fear, Hope and Worry** to `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Fear Sorting Table; Control Circle Worksheet). Updated the B06 course README, architecture, Volume I specification, Chapter 04 outline, chapter index, consolidated chapters outline and consolidated course outline document. B06 first-draft progress is now **4/12 chapter packages**: four manuscripts, four separate teacher keys, four preliminary source registers and eight original SVG visuals.
+
+The chapter follows the exact outline: sorting protective fear and imagined catastrophic fear; balancing hope with accountability and sustainable effort; and treating worry through naming the concern, checking evidence, distinguishing the control/influence/outside-control circles, supplication and professional support. It distinguishes natural fear of genuine danger from giving created people ultimate moral authority over one's decisions. The “two wings” comparison is explicitly a teaching metaphor, not a Hadith. The control-circle activity is educational, not a clinical test. Tele-MANAS is listed as a current Indian help-seeking lead with short code 14416; its details must be verified again at publication.
+
+Qur'anic research leads include 7:56, 21:90, 3:175, 3:139, 12:87, 39:53–54, 94:5–6 and 2:286. Hadith leads include Bukhari 6000, 6346, 6369, 6464 and 7405, and Muslim 2752a. Every source remains **UNVERIFIED** pending exact printed-edition collation, approved Urdu translation, tafsir/sharh and qualified specialist review. No unverified direct Arabic quotation has been inserted. Worry and anxiety are not treated as weak faith or a diagnosis; persistent, worsening or life-impairing worry is a reason to consider appropriate professional help.
+
+The practical task allows fictional or low-stakes fears; learners do not have to disclose private experiences. It must not be used to shame a learner, force an explanation, or discourage legitimate safety precautions and professional care. Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir/Hadith, psychological/educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. No scholarly, clinical or publication approval is implied.
+
+**Next B06 task:** Chapter 05 — *Grief, Loss and Patience*. Repository-wide first-draft count: **190/207** across 16 tracked workspaces; **17 chapters remain** in those tracked workspaces. Draft counts do not imply verification, approval or publication readiness.
+
 ### B06 — Chapter 03 initial editorial package committed — 19 December 2026
 
 Committed **Chapter 03 — Anger and Self-Control** to `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Anger Protocol Poster; Repair Checklist). Updated the B06 course README, course architecture, Volume I specification, Chapter 03 outline, chapter index, consolidated chapters outline and consolidated course outline document. B06 first-draft progress is now **3/12 chapter packages**: three manuscripts, three separate teacher keys, three preliminary source registers and six original SVG visuals.
@@ -8,7 +20,7 @@ Research leads include Qur'an 3:134 and 41:34; Bukhari 6114, 6116, 3282 and 6018
 
 The practical application permits a fictional or low-stakes scenario; no personal disclosure is required. Apology does not create an entitlement to instant forgiveness or reconciliation. Where violence, threats or abuse are involved, safety and suitable adult/professional help take priority. Qualified Sunni Hanafi/Ahl-e-Sunnat, Hadith, Urdu/Arabic, psychological/educational, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. No scholarly, clinical or publication approval is implied.
 
-**Next B06 task:** Chapter 04 — *Fear, Hope and Worry*. Repository-wide first-draft count: **189/207** across 16 tracked workspaces; **18 chapters remain** in those tracked workspaces. Draft counts do not imply verification, approval or publication readiness.
+**Completed next B06 task:** Chapter 04 — *Fear, Hope and Worry* (initial five-file editorial package now committed). The next chapter is Chapter 05 — *Grief, Loss and Patience*. Repository-wide first-draft count: **189/207** across 16 tracked workspaces; **18 chapters remain** in those tracked workspaces. Draft counts do not imply verification, approval or publication readiness.
 
 ### B06 — Chapter 02 initial editorial package committed — 19 December 2026
 
