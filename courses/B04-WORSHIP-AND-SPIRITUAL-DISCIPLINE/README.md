@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B04
 
-This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–09 have initial editorial packages; Chapters 10–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
+This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–10 have initial editorial packages; Chapters 11–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - Core textbook: *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A03 and A08
-- Status: **Initial editorial packages drafted — 9/12 chapters; source and review gates open**
+- Status: **Initial editorial packages drafted — 10/12 chapters; source and review gates open**
 
 ## Chapter production status
 
@@ -43,7 +43,7 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - [Chapter 05 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
 - Chapter 05 visuals: du'a manners card and private notebook guide.
 
-**Next chapter:** Chapter 10 — *Worship During Difficult Times.*
+**Next chapter:** Chapter 11 — *Balancing Worship, Family and Work.*
 
 ## How to write a chapter here
 
@@ -96,3 +96,14 @@ Chapter 08 is an initial Urdu-first editorial package only. All Qur'anic, Hadith
 - [Gratitude Increase Journal (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-09-GRATITUDE-INCREASE-JOURNAL.svg)
 
 Chapter 09 is an initial Urdu-first editorial package only. Qur'anic, Hadith and classical leads remain UNVERIFIED pending selected printed-edition collation and qualified review. The outline's “three blessings” phrase and “pecking bird” simile remain source queries; they are not repeated as authenticated evidence. The one-month practice is optional, private and adaptable, and it neither creates a new obligation nor grades spiritual worth.
+
+
+## Chapter 10 package
+
+- [Chapter 10 manuscript — Worship During Difficult Times](books/VOLUME-01/chapters/CHAPTER-10-WORSHIP-DURING-DIFFICULT-TIMES.md)
+- [Chapter 10 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Chapter 10 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Distress Prayers Card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-10-DISTRESS-PRAYERS-CARD.svg)
+- [Trial Journal Template (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-10-TRIAL-JOURNAL-TEMPLATE.svg)
+
+Chapter 10 is an initial Urdu-first editorial package only. All Qur'anic, Hadith and classical leads remain UNVERIFIED pending selected printed-edition collation and qualified review. Salat al-Hajah's specific report has differing chain evaluations and contemporary Hanafi application; detailed rulings are referred to A08 and the assigned jurist. Salat al-Tawbah is treated separately and linked to B03 for broader repentance teaching. The chapter preserves medical, safeguarding, practical and community support and does not equate illness, disability, grief or menstruation with weak faith. Arabic memorisation text is pending verification. The private trial journal is optional and must not be collected or graded.
