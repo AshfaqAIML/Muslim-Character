@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Friendship rights and healthy boundaries</title><desc id="desc">An Urdu-first educational card showing respect, fairness, privacy, kind advice, boundaries and safety.</desc>
+<rect width="1200" height="900" rx="36" fill="#f5f2e9"/>
+<rect x="42" y="42" width="1116" height="816" rx="28" fill="#fffdf8" stroke="#34495e" stroke-width="4"/>
+<text x="600" y="115" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="46" fill="#243746">دوستی کے حقوق اور صحت مند حدود</text>
+<text x="600" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#586b78">FRIENDSHIP • RESPECT • TRUST • SAFETY</text>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle">
+<rect x="95" y="220" width="480" height="150" rx="22" fill="#e6f0ed" stroke="#47796c" stroke-width="3"/>
+<text x="335" y="275" font-size="34" fill="#214d43">احترام</text><text x="335" y="322" font-size="24" fill="#315d53">بات سنیں، عزت سے پیش آئیں</text>
+<rect x="625" y="220" width="480" height="150" rx="22" fill="#e9edf7" stroke="#526b9b" stroke-width="3"/>
+<text x="865" y="275" font-size="34" fill="#2b426d">انصاف اور اشتراک</text><text x="865" y="322" font-size="24" fill="#3c527a">باری دیں، چیز کی اجازت لیں</text>
+<rect x="95" y="410" width="480" height="150" rx="22" fill="#f7eadc" stroke="#a56d36" stroke-width="3"/>
+<text x="335" y="465" font-size="34" fill="#78491f">رازداری</text><text x="335" y="512" font-size="24" fill="#875a30">نجی بات بلا اجازت نہ پھیلائیں</text>
+<rect x="625" y="410" width="480" height="150" rx="22" fill="#f0e9f5" stroke="#806099" stroke-width="3"/>
+<text x="865" y="465" font-size="34" fill="#573c70">نرم نصیحت</text><text x="865" y="512" font-size="24" fill="#684d80">نجی، درست اور خیرخواہانہ بات</text>
+<rect x="95" y="600" width="480" height="150" rx="22" fill="#f6eeee" stroke="#a35b5b" stroke-width="3"/>
+<text x="335" y="655" font-size="34" fill="#793d3d">اپنی حدود</text><text x="335" y="702" font-size="24" fill="#884c4c">غلط دباؤ پر مؤدبانہ انکار</text>
+<rect x="625" y="600" width="480" height="150" rx="22" fill="#e8f1f5" stroke="#47788c" stroke-width="3"/>
+<text x="865" y="655" font-size="34" fill="#285568">حفاظت</text><text x="865" y="702" font-size="24" fill="#386779">خطرہ ہو تو محفوظ بڑے کو بتائیں</text>
+</g>
+<text x="600" y="810" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="25" fill="#34495e">دوستی میں محبت کے ساتھ عزت، رضامندی اور سلامتی بھی ضروری ہیں۔</text>
+</svg>
