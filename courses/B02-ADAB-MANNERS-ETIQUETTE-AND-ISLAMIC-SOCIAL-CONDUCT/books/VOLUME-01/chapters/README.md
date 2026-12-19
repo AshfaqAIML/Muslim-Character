@@ -1,7 +1,7 @@
 # B02 — Volume I Chapter Index
 ## The Art of Adab: How a Muslim Lives, Learns and Interacts
 
-**Status:** Chapters 01–04 have initial Urdu editorial packages. Chapters 05–13 remain at approved-outline stage. Printed-source collation and all review gates remain open.
+**Status:** Chapters 01–05 have initial Urdu editorial packages. Chapters 06–13 remain at approved-outline stage. Printed-source collation and all review gates remain open.
 
 | Chapter | Catalogue title | Manuscript | Teacher answer key | Source register | Status |
 |---|---|---|---|---|---|
@@ -9,7 +9,7 @@
 | 02 | Manners With Allah and His Messenger ﷺ | [Manuscript](CHAPTER-02-MANNERS-WITH-ALLAH-AND-HIS-MESSENGER.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | First Urdu editorial draft |
 | 03 | Respect for the Qur'an | [Manuscript](CHAPTER-03-RESPECT-FOR-THE-QURAN.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | First Urdu editorial draft |
 | 04 | Manners With Parents and Elders | [Manuscript](CHAPTER-04-MANNERS-WITH-PARENTS-AND-ELDERS.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | First Urdu editorial draft |
-| 05 | Respect for Teachers and Seeking Knowledge | — | — | — | Outline only |
+| 05 | Respect for Teachers and Seeking Knowledge | [Manuscript](CHAPTER-05-RESPECT-FOR-TEACHERS-AND-SEEKING-KNOWLEDGE.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | First Urdu editorial draft |
 | 06 | Manners Between Friends and Classmates | — | — | — | Outline only |
 | 07 | Speaking, Listening and Communication | — | — | — | Outline only |
 | 08 | Eating, Drinking and Cleanliness | — | — | — | Outline only |
@@ -38,6 +38,11 @@
 
 - [Parent-service checklist](visuals/CHAPTER-04-PARENT-SERVICE-CHECKLIST.svg)
 - [Gratitude letter guide](visuals/CHAPTER-04-GRATITUDE-LETTER-GUIDE.svg)
+
+## Chapter 05 visuals
+
+- [Student adab card](visuals/CHAPTER-05-STUDENT-ADAB-CARD.svg)
+- [Teacher interview sheet](visuals/CHAPTER-05-TEACHER-INTERVIEW-SHEET.svg)
 
 ## Governing planning documents
 
