@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B05
 
-This is the B05 course workspace. The consolidated course outline is present. **Chapters 01–07 have initial editorial packages; Chapters 08–12 remain undrafted.** Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
+This is the B05 course workspace. The consolidated course outline is present. **Chapters 01–08 have initial editorial packages; Chapters 09–12 remain undrafted.** Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B05 course workspace. The consolidated course outline is present. **
 - Core textbook: *Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A02 and B01
-- Status: **Initial editorial production underway — 7/12 chapter packages; source and review gates open**
+- Status: **Initial editorial production underway — 8/12 chapter packages; source and review gates open**
 
 ## Chapter 01 — Who Am I as a Muslim?
 
@@ -89,3 +89,14 @@ Chapters 01–07 are initial editorial drafts only. All religious source entries
 5. Prepare a separate teacher key and two original, non-depictive SVG visuals.
 6. Update the index and progress records, then read back all changed files.
 7. Submit to qualified scholarly, educational, language, accessibility and safeguarding review. No agent self-approves.
+
+
+## Chapter 08 — Personal Discipline and Time Management
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-08-PERSONAL-DISCIPLINE-AND-TIME-MANAGEMENT.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Weekly time-block planner (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-08-TIME-BLOCK-PLANNER.svg)
+- [Optional habit tracker (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-08-HABIT-TRACKER.svg)
+
+Chapter 08 follows the approved three-topic outline. Its weekly planner is adaptable and prayer-aware; its habit tracker is optional and not a devotional scorecard. All Qur'anic, Hadith and classical leads remain UNVERIFIED pending selected printed-edition collation and qualified review. No scholarly approval or publication clearance is claimed.
