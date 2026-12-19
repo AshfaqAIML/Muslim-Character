@@ -33,7 +33,7 @@ This document records work that remains open. A task is not complete merely beca
 
 | ID | Pending task | Status | Completion evidence |
 |---|---|---|---|
-| A08-01 | Continue chapter packages in sequence. Chapters 09–13 now have first-draft packages. Next: Chapter 14 — Recognised Jurisprudential Differences — in Volume III. | IN PROGRESS — 13/15 | Chapter 13 manuscript, separate teacher key, source register and two SVGs committed; course outline, Volume III index/specification and course status updated. |
+| A08-01 | Continue chapter packages in sequence. Chapters 09–14 now have first-draft packages. Next: Chapter 15 — Finding Reliable Answers to Practical Fiqh Questions — in Volume III. | IN PROGRESS — 14/15 | Chapter 14 manuscript, separate teacher key, comparative source register and two SVGs committed; course outline, Volume III index/specification and course status updated. |
 | A08-02 | Select and record exact printed editions of the Arabic Mushaf, Kanz-ul-Iman, Hadith collections and Hanafi fiqh/usul texts used in the course. | BLOCKED — EDITION DETAILS REQUIRED | Publisher, editor/muhaqqiq, printing, edition, year, volumes and page-level inspection record. |
 | A08-03 | Verify Qur'anic text and translations; register Hadith reports with collection, book/chapter, edition-specific numbering, Arabic matn, narrator, grading authority and page locator. | OPEN — PER CHAPTER | Completed source register and printed-edition collation evidence. |
 | A08-04 | Obtain qualified Hanafi mufti/faqih review of every legal explanation, terminology, relied-upon positions, recognised differences and practical examples. | REVIEW REQUIRED | Named reviewer credentials, scope, written findings, corrections and approval record. |
