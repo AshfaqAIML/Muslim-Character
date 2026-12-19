@@ -35,6 +35,8 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - [Chapter 03 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
 - Chapter 03 visuals: khushu training ladder and private prayer presence journal.
 
+**Next chapter:** Chapter 04 — *The Spiritual Meaning of Fasting.*
+
 ## How to write a chapter here
 
 1. Read the course architecture for boundaries and the overlap register.
