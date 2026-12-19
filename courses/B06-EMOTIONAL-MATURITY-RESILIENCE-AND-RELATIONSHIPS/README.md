@@ -17,7 +17,7 @@ The B06 workspace develops emotional literacy, compassionate communication, heal
 - Core textbook: *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: B01 and B05
-- Status: **Chapters 01–02 of 12 have initial editorial packages; source collation and all human review gates remain open.**
+- Status: **Chapters 01–03 of 12 have initial editorial packages; source collation and all human review gates remain open.**
 
 ## Chapter 01 — Understanding Human Emotions
 
@@ -39,9 +39,20 @@ This opening chapter distinguishes emotion, thought and action; introduces non-s
 
 This chapter presents heart, reason and body as a limited introductory teaching model, not a clinical or universal theological schema. It follows the context of the “piece of flesh” narration, explains how resentment, anxiety and gratitude may influence conduct, and teaches a five-step pause practice. The Sunnah supplication is paraphrased by meaning only; the source register records numbering variation pending print-edition reconciliation.
 
+
+## Chapter 03 — Anger and Self-Control
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-03-ANGER-AND-SELF-CONTROL.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Anger protocol poster (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-03-ANGER-PROTOCOL-POSTER.svg)
+- [Repair checklist (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-03-REPAIR-CHECKLIST.svg)
+
+This chapter explains anger's possible physical signs and common triggers, distinguishes protection of rights from ego-driven retaliation, and teaches a qualified map of distinct Prophetic reports. It does not present the reports as one fixed sequence. The wudu report in Sunan Abi Dawud 4784 is recorded with its grading disagreement and is not taught as an established or obligatory Prophetic instruction. The chapter closes with apology, concrete amends and prevention. All sources remain UNVERIFIED; scholarly, educational, Urdu/Arabic, accessibility and safeguarding reviews remain open.
+
 ## B06 first-draft status
 
-B06 has **2/12 initial chapter packages**: two Urdu-first manuscripts, two separate teacher keys, two preliminary source registers and four original SVG visuals. All religious and contemporary research leads remain UNVERIFIED. Scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility and safeguarding review remains outstanding. D-03 and D-04 remain owner decisions.
+B06 has **3/12 initial chapter packages**: three Urdu-first manuscripts, three separate teacher keys, three preliminary source registers and six original SVG visuals. All religious and contemporary research leads remain UNVERIFIED. Scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility and safeguarding review remains outstanding. D-03 and D-04 remain owner decisions.
 
 ## How to continue
 
@@ -51,4 +62,4 @@ B06 has **2/12 initial chapter packages**: two Urdu-first manuscripts, two separ
 4. Produce a separate teacher key, preliminary source register and two accessible original SVGs for each chapter.
 5. Update course and central progress records, then read back every committed file.
 
-**Next: Chapter 03 — Anger and Self-Control.**
+**Next: Chapter 04 — Fear, Hope and Worry.**
