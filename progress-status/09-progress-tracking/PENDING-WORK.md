@@ -1,3 +1,13 @@
+### B05 — Chapter 09 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 09 — Failure, Patience and Growth** to the main branch: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Resilience Cycle Diagram; Failure Journal Template). B05 first-draft progress is now **9/12 chapter packages**: nine manuscripts, nine separate teacher keys, nine preliminary source registers and eighteen original SVG visuals.
+
+The chapter follows the approved three-topic outline. It distinguishes a setback from a person's worth, patience from passivity, personal responsibility from victim-blaming, and tawakkul from abandoning practical means. Prophetic narratives are treated as examples of trials, grief, supplication and hope rather than moral failure. The Ka'b ibn Malik account is kept within its specific historical context and is not made a model for classroom ostracism. The failure journal is optional and private; learners may use a fictional case.
+
+Preliminary source leads: Qur'an 2:155–157, 3:159, 12:83–87, 21:83–84, 37:139–148 and 94:5–6; Bukhari 5640, 5641–5642 and 4418; Muslim 2999 and 2769a–c; and selected classical/educational literature. The Bukhari 5640 placement is distinguished from 5641–5642. The Ka'b narrative is recorded separately at Bukhari 4418 and Muslim 2769a–c. All entries remain **UNVERIFIED** pending selected print-edition collation, translation and tafsir checks, numbering reconciliation and qualified review. No scholarly review gate is complete.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat Aqidah, Tafsir and Hadith review, educational, editorial, Urdu/Arabic, accessibility and safeguarding review remain open. The chapter does not replace medical, mental-health, legal or emergency support. D-03/D-04 remain owner decisions. **Next B05 task:** Chapter 10 — *Independence and Accountability*.
+
 ### B05 — Chapter 08 initial editorial package committed — 19 December 2026
 
 Committed **Chapter 08 — Personal Discipline and Time Management** to `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Weekly Time-Block Planner; Optional Habit Tracker). B05 first-draft progress is now **8/12 chapter packages**: eight manuscripts, eight separate teacher keys, eight preliminary source registers and sixteen original SVG visuals.
