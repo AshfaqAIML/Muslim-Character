@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="930" viewBox="0 0 1200 930" role="img" aria-labelledby="title desc">
+  <title id="title">Digital Identity Audit Sheet — ڈیجیٹل شناخت کا نجی جائزہ</title>
+  <desc id="desc">An Urdu-first privacy-conscious worksheet for reviewing a sample or personal public-facing profile. It asks about accuracy, language and dignity, other people's privacy, purpose and alignment with personal values, followed by one optional next step. It says not to share account handles, passwords, screenshots or private messages; a fictional profile is acceptable.</desc>
+  <defs>
+    <style>
+      .heading{font:700 34px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#102a43}
+      .sub{font:500 19px "Noto Sans",sans-serif;fill:#486581}
+      .label{font:700 24px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#102a43}
+      .hint{font:500 17px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#526579}
+      .foot{font:700 19px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#243b53}
+    </style>
+  </defs>
+  <rect width="1200" height="930" fill="#f8fafc"/>
+  <rect x="32" y="28" width="1136" height="875" rx="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="600" y="82" text-anchor="middle" class="heading">ڈیجیٹل شناخت کا نجی جائزہ</text>
+  <text x="600" y="116" text-anchor="middle" class="sub">Digital identity audit sheet • Private reflection • Optional</text>
+
+  <g>
+    <rect x="76" y="155" width="500" height="142" rx="18" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="540" y="197" text-anchor="end" class="label">۱ — کیا تعارف درست ہے؟</text>
+    <text x="540" y="230" text-anchor="end" class="hint">کیا نام، کام اور دعوے حقیقت کے مطابق ہیں؟</text>
+    <path d="M110 263 H540" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 6"/>
+  </g>
+  <g>
+    <rect x="624" y="155" width="500" height="142" rx="18" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+    <text x="1088" y="197" text-anchor="end" class="label">۲ — زبان اور وقار</text>
+    <text x="1088" y="230" text-anchor="end" class="hint">کیا الفاظ احترام اور سچائی برقرار رکھتے ہیں؟</text>
+    <path d="M658 263 H1088" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 6"/>
+  </g>
+  <g>
+    <rect x="76" y="320" width="500" height="142" rx="18" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+    <text x="540" y="362" text-anchor="end" class="label">۳ — دوسروں کی رازداری</text>
+    <text x="540" y="395" text-anchor="end" class="hint">کیا تصویر، پیغام یا معلومات کی اجازت موجود ہے؟</text>
+    <path d="M110 428 H540" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 6"/>
+  </g>
+  <g>
+    <rect x="624" y="320" width="500" height="142" rx="18" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+    <text x="1088" y="362" text-anchor="end" class="label">۴ — مقصد کیا ہے؟</text>
+    <text x="1088" y="395" text-anchor="end" class="hint">علم، رابطہ، تخلیق، خدمت یا کوئی اور سبب؟</text>
+    <path d="M658 428 H1088" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 6"/>
+  </g>
+  <g>
+    <rect x="76" y="485" width="1048" height="142" rx="18" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+    <text x="1088" y="527" text-anchor="end" class="label">۵ — کیا یہ میری بنیادی اقدار سے ہم آہنگ ہے؟</text>
+    <text x="1088" y="560" text-anchor="end" class="hint">باب 01 کی ذاتی شناختی تحریر کو نجی رہنما بنائیں۔</text>
+    <path d="M110 593 H1088" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 6"/>
+  </g>
+  <g>
+    <rect x="76" y="650" width="1048" height="102" rx="18" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+    <text x="1088" y="691" text-anchor="end" class="label">میرا ایک اگلا قدم</text>
+    <text x="1088" y="724" text-anchor="end" class="hint">ایک محفوظ اور حقیقت پسندانہ تبدیلی، یا وجہ سمیت کوئی تبدیلی نہ کرنا۔</text>
+  </g>
+  <rect x="100" y="780" width="1000" height="90" rx="16" fill="#e2e8f0"/>
+  <text x="600" y="814" text-anchor="middle" class="foot">اکاؤنٹ، username، password یا screenshot کسی کے ساتھ شیئر کرنا ضروری نہیں۔</text>
+  <text x="600" y="844" text-anchor="middle" class="hint">فرضی پروفائل بھی استعمال کر سکتے ہیں؛ یہ تکنیکی security audit نہیں۔</text>
+</svg>
