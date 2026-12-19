@@ -56,7 +56,7 @@
 | Prerequisites | B01 and B05 |
 | Primary discipline | Islamic ethics and personal wellbeing |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Chapters 01–02 of 12 have initial five-file editorial packages; source collation and human review pending |
+| Current production state | Chapters 01–03 of 12 have initial five-file editorial packages; source collation and human review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -311,7 +311,7 @@ Why it belongs here: the chapter carries its part's purpose — introduce emotio
 ---
 
 
-**Chapter 02 production note — 19 December 2026:** The five-file initial editorial package is committed: Urdu-first manuscript, separate teacher answer key, preliminary source register, Heart-Mind-Body Diagram SVG and Pause Practice Card SVG. The heart–mind–body model is explicitly a limited teaching aid, not a medical explanation or universal scholarly schema. The “piece of flesh” report is discussed in the context of lawful, unlawful and doubtful matters. The Sunnah supplication is paraphrased by meaning; the Sahih Muslim online numbering variation 2654/2655 is flagged for print-edition reconciliation. No learner is asked to expose private thoughts or personal conflicts. All religious and academic leads remain UNVERIFIED; qualified scholarly, psychology/educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. B06 first-draft progress: **2/12 packages; 4/24 SVG visuals**. **Next: Chapter 03 — Anger and Self-Control.**
+**Chapter 02 production note — 19 December 2026:** The five-file initial editorial package is committed: Urdu-first manuscript, separate teacher answer key, preliminary source register, Heart-Mind-Body Diagram SVG and Pause Practice Card SVG. The heart–mind–body model is explicitly a limited teaching aid, not a medical explanation or universal scholarly schema. The “piece of flesh” report is discussed in the context of lawful, unlawful and doubtful matters. The Sunnah supplication is paraphrased by meaning; the Sahih Muslim online numbering variation 2654/2655 is flagged for print-edition reconciliation. No learner is asked to expose private thoughts or personal conflicts. All religious and academic leads remain UNVERIFIED; qualified scholarly, psychology/educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. B06 first-draft progress: **3/12 packages; 6/24 SVG visuals**. **Next: Chapter 04 — Fear, Hope and Worry.**
 
 ### Chapter 03 — Anger and Self-Control
 
@@ -322,7 +322,7 @@ Why it belongs here: the chapter carries its part's purpose — introduce emotio
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Understanding the Self (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file editorial package committed; source and human review gates remain open.
 
 **Educational purpose**
 
@@ -396,7 +396,8 @@ Why it belongs here: the chapter carries its part's purpose — introduce emotio
 
 ---
 
-### Chapter 04 — Fear, Hope and Worry
+
+**Production update — 19 December 2026:** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVGs (Anger Protocol Poster; Repair Checklist) are committed. All listed religious and academic source leads remain UNVERIFIED. The manuscript distinguishes separate Prophetic reports from an editorial teaching map; it does not present the disputed/weak wudu report as an established instruction. Scholarly, educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open.### Chapter 04 — Fear, Hope and Worry
 
 **Chapter identity**
 
