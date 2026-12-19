@@ -1,4 +1,4 @@
-| B03 — Tazkiyah: Purification of the Heart and Soul | Chapters 01–10 Urdu manuscripts, separate teacher answer keys, preliminary source registers and twenty original SVG visuals; 10/14. [Course workspace](../courses/B03-TAZKIYAH-PURIFICATION-OF-THE-HEART-AND-SOUL/README.md) | **Initial editorial packages drafted — 7/14 (50%)** | Printed-source collation, exact translation/tafsir editions, specialist Tazkiyah/Tasawwuf review, Urdu proofreading, educational and safeguarding review; D-03/D-04 remain owner decisions. |
+| B03 — Tazkiyah: Purification of the Heart and Soul | Chapters 01–11 Urdu manuscripts, separate teacher answer keys, preliminary source registers and twenty-two original SVG visuals; 11/14. [Course workspace](../courses/B03-TAZKIYAH-PURIFICATION-OF-THE-HEART-AND-SOUL/README.md) | **Initial editorial packages drafted — 11/14 (78.6%)** | Printed-source collation, exact translation/tafsir editions, specialist Tazkiyah/Tasawwuf review, Urdu proofreading, educational and safeguarding review; D-03/D-04 remain owner decisions. |
 
 **Last reconciled:** 19 December 2026
 **Overall status:** The website roadmap records Phases 1–8 of 15 as complete. Curriculum and manuscript work remains in draft/review stages; no book publication or qualified scholarly approval is recorded.
@@ -50,7 +50,7 @@ are recorded in the [reconciliation note](./00-project-foundation/STATUS-RECONCI
 | School | Subject area | Status | Repository evidence |
 |---|---|---|---|
 | A | Foundations of Islam and Muslim Identity | **In progress** | A02 has a complete first-draft chapter set and assessment draft; YE-01 has child-edition drafts; A03 has Chapters 1–10 in first-draft form, each with a separate key and an original visual. A01/A02 mapping remains unresolved. |
-| B | Character, Spirituality and Personal Development | **In progress** | B01 parent-course first-draft set 14/14; B02 parent-course first-draft packages 13/13; B03 Chapters 01–07 initial packages drafted (7/14); source collation and review pending; YE-05 remains a separate child-level pathway edition. All remain subject to source collation and review. |
+| B | Character, Spirituality and Personal Development | **In progress** | B01 parent-course first-draft set 14/14; B02 parent-course first-draft packages 13/13; B03 Chapters 01–11 initial packages drafted (11/14); source collation and review pending; YE-05 remains a separate child-level pathway edition. All remain subject to source collation and review. |
 | C | Muslim Family and Relationships | **Planned** | Proposed family-series scope exists; no book manuscript is recorded. |
 | D | Islam and the Modern World | **Planned** | Course titles are catalogued; no active manuscript workspace is recorded for this school. |
 | E | Islamic Civilisation, Leadership and the Future | **Planned** | Course titles are catalogued; no active manuscript workspace is recorded for this school. |
