@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Distress Prayers and Support — B04 Chapter 10</title>
+  <desc id="desc">An Urdu learning reference card with three checked source locations for the prayers of Yunus and Ayyub and the Prophet's supplication at distress, plus guidance to seek practical and professional support. No unverified devotional wording is reproduced.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5f8fb"/><stop offset="1" stop-color="#edf3f0"/>
+    </linearGradient>
+    <style>
+      .h1{font:700 42px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#183b36}
+      .sub{font:22px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#526a63}
+      .ttl{font:700 27px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#1e4b41}
+      .tx{font:21px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#2e403b}
+      .sm{font:18px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#5c6b66}
+      .ref{font:700 20px sans-serif;fill:#315d50}
+    </style>
+  </defs>
+  <rect width="1200" height="900" rx="34" fill="url(#bg)"/>
+  <rect x="42" y="38" width="1116" height="824" rx="28" fill="#fff" stroke="#d1e0d9" stroke-width="2"/>
+  <text x="600" y="105" class="h1" text-anchor="middle" direction="rtl">مشکل کے وقت دعا اور مدد</text>
+  <text x="600" y="146" class="sub" text-anchor="middle" direction="rtl">مصدقہ حوالہ یاد رکھیں؛ غیرمصدقہ الفاظ یا مقررہ تعداد نہ بنائیں</text>
+
+  <rect x="100" y="184" width="1000" height="142" rx="20" fill="#f5f8f6" stroke="#c9d9d1" stroke-width="2"/>
+  <text x="1035" y="225" class="ttl" text-anchor="end" direction="rtl">حضرت یونس علیہ السلام</text>
+  <text x="1035" y="264" class="tx" text-anchor="end" direction="rtl">توحید، اللہ تعالیٰ کی پاکی اور اپنی محتاجی کا اعتراف</text>
+  <text x="150" y="298" class="ref">Qur'an 21:87–88</text>
+
+  <rect x="100" y="352" width="1000" height="142" rx="20" fill="#f5f8f6" stroke="#c9d9d1" stroke-width="2"/>
+  <text x="1035" y="393" class="ttl" text-anchor="end" direction="rtl">حضرت ایوب علیہ السلام</text>
+  <text x="1035" y="432" class="tx" text-anchor="end" direction="rtl">تکلیف کا اعتراف اور اللہ تعالیٰ کی رحمت سے امید</text>
+  <text x="150" y="466" class="ref">Qur'an 21:83–84</text>
+
+  <rect x="100" y="520" width="1000" height="142" rx="20" fill="#f5f8f6" stroke="#c9d9d1" stroke-width="2"/>
+  <text x="1035" y="561" class="ttl" text-anchor="end" direction="rtl">رسول اللہ ﷺ کی دعا</text>
+  <text x="1035" y="600" class="tx" text-anchor="end" direction="rtl">پریشانی کے وقت اللہ تعالیٰ کی وحدانیت اور ربوبیت کو یاد کرنا</text>
+  <text x="150" y="634" class="ref">Sahih al-Bukhari 6346</text>
+
+  <rect x="100" y="690" width="1000" height="124" rx="18" fill="#183b36"/>
+  <text x="600" y="732" text-anchor="middle" style="font:700 25px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#fff" direction="rtl">دعا کے ساتھ علاج، حفاظت اور قابلِ اعتماد مدد بھی حاصل کریں</text>
+  <text x="600" y="770" text-anchor="middle" style="font:19px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#e1eee8" direction="rtl">عربی متن اور ترجمہ صرف منتخب مطبوعہ مصادر سے تصدیق کے بعد شامل کریں۔</text>
+  <text x="600" y="796" text-anchor="middle" style="font:16px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#e1eee8" direction="rtl">یہ کارڈ طبی، نفسیاتی، قانونی یا ہنگامی مدد کا متبادل نہیں۔</text>
+</svg>
