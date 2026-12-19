@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B04
 
-This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–10 have initial editorial packages; Chapters 11–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
+This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–11 have initial editorial packages; Chapter 12 remains undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - Core textbook: *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A03 and A08
-- Status: **Initial editorial packages drafted — 10/12 chapters; source and review gates open**
+- Status: **Initial editorial packages drafted — 11/12 chapters; source and review gates open**
 
 ## Chapter production status
 
@@ -43,7 +43,7 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - [Chapter 05 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
 - Chapter 05 visuals: du'a manners card and private notebook guide.
 
-**Next chapter:** Chapter 11 — *Balancing Worship, Family and Work.*
+**Next chapter:** Chapter 12 — *Building a Sustainable Worship Routine.*
 
 ## How to write a chapter here
 
@@ -107,3 +107,14 @@ Chapter 09 is an initial Urdu-first editorial package only. Qur'anic, Hadith and
 - [Trial Journal Template (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-10-TRIAL-JOURNAL-TEMPLATE.svg)
 
 Chapter 10 is an initial Urdu-first editorial package only. All Qur'anic, Hadith and classical leads remain UNVERIFIED pending selected printed-edition collation and qualified review. Salat al-Hajah's specific report has differing chain evaluations and contemporary Hanafi application; detailed rulings are referred to A08 and the assigned jurist. Salat al-Tawbah is treated separately and linked to B03 for broader repentance teaching. The chapter preserves medical, safeguarding, practical and community support and does not equate illness, disability, grief or menstruation with weak faith. Arabic memorisation text is pending verification. The private trial journal is optional and must not be collected or graded.
+
+
+## Chapter 11 package
+
+- [Chapter 11 manuscript — Balancing Worship, Family and Work](books/VOLUME-01/chapters/CHAPTER-11-BALANCING-WORSHIP-FAMILY-AND-WORK.md)
+- [Chapter 11 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Chapter 11 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Integrated Life Wheel (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-11-INTEGRATED-LIFE-WHEEL.svg)
+- [Weekly Schedule Template (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-11-WEEKLY-SCHEDULE-TEMPLATE.svg)
+
+Chapter 11 is an initial Urdu-first editorial package only. All Qur'anic and Hadith leads remain UNVERIFIED pending selected printed-edition collation and qualified review. The distinct reports about devotional balance are not merged. The chapter does not equate strength with physical ability or productivity, or assume all learners are employed or married. Good intention does not make unlawful conduct permissible. The weekly schedule is flexible, not a new religious obligation, and must not be used to rank learners or collect private family details.
