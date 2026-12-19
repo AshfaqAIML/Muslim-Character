@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 11
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu editorial package committed — 19 December 2026; review gates open
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu editorial package committed — 19 December 2026.** The manuscript, separate teacher answer key, preliminary source register and two original SVGs are present. Nothing in the package has been approved by qualified scholars or cleared for publication; all source records remain UNVERIFIED.
 
 ## Chapter Purpose
 
@@ -89,12 +89,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu editorial draft committed; review pending
+- Source collation: Preliminary locator research recorded; printed-edition collation pending
+- Scholarly review: Pending, including Hadith, Tafsir and Hanafi/family-ethics review
+- Educational review: Pending
+- Editorial review: Pending
+- Publication: Not approved; review gates remain open
 
 ## Editorial Notes
 
@@ -102,3 +102,10 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Chapter 11 editorial and source-control note — 19 December 2026
+
+The manuscript preserves the official purpose, learning objectives, three topic groups, key questions, weekly schedule task and two visual resources. The reports are kept distinct: Bukhari 5063 (the three men who proposed extreme worship), Bukhari 1968 (Salman and Abu al-Darda), and Bukhari 5199 (a separate admonition to Abdullah ibn Amr). Bukhari 55, Bukhari 2072 and Muslim 2664 are used for family expenditure, earning through one's labour and beneficial effort respectively. All remain UNVERIFIED pending selected printed-edition collation.
+
+The manuscript does not equate strength with physical ability, income or productivity; it does not assume a fixed family or employment arrangement; and it does not say that good intention makes unlawful action permissible. Detailed family jurisprudence remains outside B04's scope. The weekly schedule is adaptable and creates no new religious obligation.
