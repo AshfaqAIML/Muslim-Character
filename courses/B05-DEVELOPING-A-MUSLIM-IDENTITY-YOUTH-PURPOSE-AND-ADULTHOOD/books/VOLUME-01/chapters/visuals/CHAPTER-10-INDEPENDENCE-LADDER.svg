@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img" aria-labelledby="title desc">
+  <title id="title">Independence Ladder — خود مختاری کے تدریجی مراحل</title>
+  <desc id="desc">An Urdu-first three-stage educational ladder showing supported choices, shared decisions with advice, and increasing personal responsibility. Side notes explain that progress varies by ability and circumstance, asking for advice is not weakness, and independence does not mean isolation or unsafe obedience.</desc>
+  <defs>
+    <style>
+      .heading{font:700 34px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#102a43}
+      .sub{font:500 19px "Noto Sans",sans-serif;fill:#486581}
+      .stage{font:700 25px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#102a43}
+      .txt{font:500 19px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#334e68}
+      .note{font:600 20px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#243b53}
+    </style>
+  </defs>
+  <rect width="1200" height="880" fill="#f8fafc"/>
+  <rect x="32" y="28" width="1136" height="824" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="600" y="82" text-anchor="middle" class="heading">خود مختاری کے تدریجی مراحل</text>
+  <text x="600" y="116" text-anchor="middle" class="sub">Independence ladder • اختیار، مشورہ اور ذمہ داری</text>
+  <path d="M125 695 H790" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M125 695 V240 H790" fill="none" stroke="#cbd5e1" stroke-width="5"/>
+  <g>
+    <rect x="145" y="540" width="600" height="130" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <text x="700" y="585" text-anchor="end" class="stage">مرحلہ ۱ — مدد کے ساتھ انتخاب</text>
+    <text x="700" y="620" text-anchor="end" class="txt">چھوٹے محفوظ کام؛ سوال پوچھنا؛ اپنی تیاری کرنا</text>
+    <text x="700" y="648" text-anchor="end" class="txt">عمومی مثال: اسکول کا سامان اور مطالعے کا وقت</text>
+  </g>
+  <g>
+    <rect x="145" y="385" width="600" height="130" rx="18" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+    <text x="700" y="430" text-anchor="end" class="stage">مرحلہ ۲ — مشورے سے مشترکہ فیصلہ</text>
+    <text x="700" y="465" text-anchor="end" class="txt">معلومات جمع کرنا؛ وجہ سمجھانا؛ رائے سننا</text>
+    <text x="700" y="493" text-anchor="end" class="txt">عمومی مثال: کورس یا محفوظ سفر کی منصوبہ بندی</text>
+  </g>
+  <g>
+    <rect x="145" y="230" width="600" height="130" rx="18" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+    <text x="700" y="275" text-anchor="end" class="stage">مرحلہ ۳ — بڑھتی ذاتی ذمہ داری</text>
+    <text x="700" y="310" text-anchor="end" class="txt">وعدے، بجٹ، وقت اور فیصلے سنبھالنا</text>
+    <text x="700" y="338" text-anchor="end" class="txt">عمومی مثال: مطالعہ، کام اور مشترکہ گھریلو کام</text>
+  </g>
+  <g>
+    <rect x="820" y="225" width="300" height="445" rx="20" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+    <text x="970" y="275" text-anchor="middle" class="stage">یاد رکھیں</text>
+    <text x="1085" y="330" text-anchor="end" class="txt">• رفتار ہر فرد کی مختلف ہو سکتی ہے۔</text>
+    <text x="1085" y="395" text-anchor="end" class="txt">• مشورہ لینا کمزوری نہیں۔</text>
+    <text x="1085" y="460" text-anchor="end" class="txt">• خود مختاری کا مطلب تنہائی نہیں۔</text>
+    <text x="1085" y="525" text-anchor="end" class="txt">• حفاظت اور عزت ضروری ہیں۔</text>
+    <text x="1085" y="590" text-anchor="end" class="txt">• مدد اور رہنمائی جاری رہ سکتی ہے۔</text>
+  </g>
+  <rect x="140" y="735" width="960" height="64" rx="16" fill="#e2e8f0"/>
+  <text x="620" y="775" text-anchor="middle" class="note">یہ درجہ بندی نہیں؛ صلاحیت اور حالات کے مطابق سیکھنے کا سفر ہے۔</text>
+</svg>
