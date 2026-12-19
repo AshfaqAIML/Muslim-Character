@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1400" viewBox="0 0 1200 1400" role="img" aria-labelledby="title desc">
+  <title id="title">احساس، خیال اور عمل — جذباتی آگاہی کا مثلث</title>
+  <desc id="desc">اردو تعلیمی خاکہ جس میں تین باہم مربوط خانے دکھائے گئے ہیں: خیال یا سوچ، جذبہ یا احساس، اور عمل یا ردِعمل۔ ایک ابتدائی صورتِ حال ان تینوں پر اثر ڈال سکتی ہے۔ خاکہ واضح کرتا ہے کہ یہ تدریسی مدد ہے، لازمی ترتیب، تشخیص یا مکمل نفسیاتی نظریہ نہیں۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f4f7fb}.navy{fill:#173e63}.ink{fill:#20364c}.muted{fill:#50647b}.card{fill:#fff;stroke:#b7c7d8;stroke-width:3}
+      .soft{fill:#e8f0f7}.line{stroke:#557a9d;stroke-width:7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .head{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",sans-serif;font-size:44px;font-weight:700;fill:#fff}
+      .sub{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",sans-serif;font-size:23px;fill:#e8f0f7}
+      .label{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",sans-serif;font-size:35px;font-weight:700;fill:#173e63}
+      .body{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",sans-serif;font-size:23px;fill:#20364c}
+      .small{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",sans-serif;font-size:19px;fill:#50647b}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="1400"/>
+  <rect class="navy" width="1200" height="190"/>
+  <text class="head" x="1125" y="83" text-anchor="end" direction="rtl">احساس، خیال اور عمل</text>
+  <text class="sub" x="1125" y="136" text-anchor="end" direction="rtl">جذبات کو سمجھنے کا ایک سادہ تدریسی خاکہ</text>
+
+  <rect class="soft" x="350" y="230" width="500" height="125" rx="25"/>
+  <text class="label" x="600" y="280" text-anchor="middle" direction="rtl">صورتِ حال / واقعہ</text>
+  <text class="small" x="600" y="322" text-anchor="middle" direction="rtl">کیا پیش آیا؟ میں نے کیا دیکھا یا سنا؟</text>
+
+  <path class="line" d="M600 355 L600 405"/>
+  <path class="line" d="M600 405 L310 565 L890 565 Z"/>
+  <path class="line" d="M600 405 L310 565"/>
+  <path class="line" d="M600 405 L890 565"/>
+  <path class="line" d="M310 565 L600 405 L890 565"/>
+
+  <rect class="card" x="390" y="390" width="420" height="190" rx="28"/>
+  <text class="label" x="600" y="450" text-anchor="middle" direction="rtl">خیال / سوچ</text>
+  <text class="body" x="600" y="495" text-anchor="middle" direction="rtl">میں نے اس بات کا کیا مطلب سمجھا؟</text>
+  <text class="small" x="600" y="540" text-anchor="middle" direction="rtl">مثال: شاید وہ مجھ سے ناراض ہے۔</text>
+
+  <rect class="card" x="70" y="665" width="470" height="205" rx="28"/>
+  <text class="label" x="305" y="725" text-anchor="middle" direction="rtl">جذبہ / احساس</text>
+  <text class="body" x="305" y="775" text-anchor="middle" direction="rtl">میں کیا محسوس کر رہا ہوں؟</text>
+  <text class="small" x="305" y="822" text-anchor="middle" direction="rtl">مثال: اداسی، خوف یا جھنجھلاہٹ۔</text>
+
+  <rect class="card" x="660" y="665" width="470" height="205" rx="28"/>
+  <text class="label" x="895" y="725" text-anchor="middle" direction="rtl">عمل / ردِعمل</text>
+  <text class="body" x="895" y="775" text-anchor="middle" direction="rtl">میں نے کیا کیا یا کیا کرنے والا ہوں؟</text>
+  <text class="small" x="895" y="822" text-anchor="middle" direction="rtl">مثال: وضاحت مانگنا یا سخت پیغام لکھنا۔</text>
+
+  <path class="line" d="M540 765 L650 765"/>
+  <path class="line" d="M660 745 L640 765 L660 785"/>
+  <path class="line" d="M640 745 L660 765 L640 785"/>
+
+  <rect class="soft" x="90" y="930" width="1020" height="250" rx="28"/>
+  <text class="label" x="1060" y="985" text-anchor="end" direction="rtl">اپنے آپ سے تین سوال</text>
+  <text class="body" x="1060" y="1045" text-anchor="end" direction="rtl">1۔ میں نے حقیقت میں کیا دیکھا یا سنا؟</text>
+  <text class="body" x="1060" y="1095" text-anchor="end" direction="rtl">2۔ میں کیا محسوس کر رہا ہوں اور کون سا خیال آیا؟</text>
+  <text class="body" x="1060" y="1145" text-anchor="end" direction="rtl">3۔ میرا اگلا محفوظ اور مناسب عمل کیا ہو سکتا ہے؟</text>
+
+  <text class="small" x="600" y="1245" text-anchor="middle" direction="rtl">خیال، جذبہ اور عمل ایک دوسرے پر اثر ڈال سکتے ہیں؛ یہ لازمی سیدھی ترتیب نہیں۔</text>
+  <text class="small" x="600" y="1290" text-anchor="middle" direction="rtl">یہ خاکہ تدریسی مدد ہے، تشخیص یا مکمل نفسیاتی نظریہ نہیں۔</text>
+  <text class="small" x="600" y="1340" text-anchor="middle" direction="rtl">احساس کو پہچانیں؛ حقیقت جانچیں؛ اپنے عمل کا ذمہ دارانہ انتخاب کریں۔</text>
+</svg>
