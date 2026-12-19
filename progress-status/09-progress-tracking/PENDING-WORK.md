@@ -1,6 +1,6 @@
 # Pending Work — The Muslim Generation
 
-**Last updated:** 18 December 2026
+**Last updated:** 19 December 2026
 **Repository:** `AshfaqAIML/Muslim-Character`
 **Purpose:** Central, living tracker of unfinished curriculum, manuscript, source-verification and publication work.
 
@@ -61,6 +61,8 @@ This document records work that remains open. A task is not complete merely beca
 **Chapter 03 package:** [Manuscript](../../courses/A08-HANAFI-FIQH-WORSHIP-AND-EVERYDAY-MUSLIM-PRACTICE/books/VOLUME-01/chapters/CHAPTER-03-TAHARAH-PURIFICATION-AND-CLEANLINESS.md) · [Answer key](../../courses/A08-HANAFI-FIQH-WORSHIP-AND-EVERYDAY-MUSLIM-PRACTICE/books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) · [Source register](../../courses/A08-HANAFI-FIQH-WORSHIP-AND-EVERYDAY-MUSLIM-PRACTICE/books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md) · [Volume I chapter index](../../courses/A08-HANAFI-FIQH-WORSHIP-AND-EVERYDAY-MUSLIM-PRACTICE/books/VOLUME-01/chapters/README.md).
 
 **Chapter 02 package:** [Manuscript](../../courses/A08-HANAFI-FIQH-WORSHIP-AND-EVERYDAY-MUSLIM-PRACTICE/books/VOLUME-01/chapters/CHAPTER-02-HANAFI-SCHOOL-AND-METHODOLOGY.md) · [Answer key](../../courses/A08-HANAFI-FIQH-WORSHIP-AND-EVERYDAY-MUSLIM-PRACTICE/books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) · [Source register](../../courses/A08-HANAFI-FIQH-WORSHIP-AND-EVERYDAY-MUSLIM-PRACTICE/books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Volume I chapter index](../../courses/A08-HANAFI-FIQH-WORSHIP-AND-EVERYDAY-MUSLIM-PRACTICE/books/VOLUME-01/chapters/README.md).
+
+**Chapter 02 package:** [Manuscript](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/books/VOLUME-01/chapters/CHAPTER-02-QURANIC-FOUNDATION-OF-GOOD-CHARACTER.md) · [Teacher answer key](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) · [Preliminary source register](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Qur'anic guidance visual](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/books/VOLUME-01/chapters/visuals/CHAPTER-02-QURANIC-GUIDANCE-TO-CHARACTER.svg) · [Virtues overview visual](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/books/VOLUME-01/chapters/visuals/CHAPTER-02-QURANIC-VIRTUES-OVERVIEW.svg).
 
 **Chapter 01 package:** [Manuscript](../../courses/A08-HANAFI-FIQH-WORSHIP-AND-EVERYDAY-MUSLIM-PRACTICE/books/VOLUME-01/chapters/CHAPTER-01-PURPOSE-AND-STRUCTURE-OF-FIQH.md) · [Answer key](../../courses/A08-HANAFI-FIQH-WORSHIP-AND-EVERYDAY-MUSLIM-PRACTICE/books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) · [Source register](../../courses/A08-HANAFI-FIQH-WORSHIP-AND-EVERYDAY-MUSLIM-PRACTICE/books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md) · [Volume I chapter index](../../courses/A08-HANAFI-FIQH-WORSHIP-AND-EVERYDAY-MUSLIM-PRACTICE/books/VOLUME-01/chapters/README.md).
 
@@ -460,11 +462,11 @@ Chapter 13 — *The Opening of Makkah* — first Urdu editorial manuscript, sepa
 ## B01 — Akhlaq: The Islamic Science of Good Character
 
 **Workspace:** `courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/`  
-**Current position:** Chapter 01 — *What Is Akhlaq?* — has an initial Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. The consolidated `course_outline_document.md` and Volume I chapter index have been created. First-draft progress: **1/14**.
+**Current position:** Chapters 01–02 have initial Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. The consolidated `course_outline_document.md` and Volume I chapter index are maintained. First-draft progress: **2/14**. Neither chapter is scholar-approved or publication-ready.
 
 | ID | Pending task | Status | Completion evidence |
 |---|---|---|---|
-| B01-01 | Complete first-draft packages for Chapters 02–14, one chapter at a time, following the authoritative outlines. | OPEN — 1/14 | Each chapter requires manuscript, separate teacher key, preliminary source register and two original non-depictive SVG visuals. |
+| B01-01 | Complete first-draft packages for Chapters 03–14, one chapter at a time, following the authoritative outlines. | IN PROGRESS — 2/14 | Chapter 02 manuscript, separate teacher key, preliminary source register and two original non-depictive SVG visuals committed and read-back verification pending. |
 | B01-02 | Select and record exact printed editions for the Qur'an, Kanz-ul-Iman, Hadith collections and classical Akhlaq works used. | BLOCKED — EDITION DETAILS REQUIRED | Publisher, editor/muhaqqiq, printing, edition, year, volumes and page-level inspection record. |
 | B01-03 | Verify every Qur'anic passage, translation and tafsir context used in the manuscript. | OPEN | Selected Mushaf and translation edition; checked Arabic, translation and context record. |
 | B01-04 | Select and verify any Hadith reports before adding quotations or numbers. | OPEN | Collection, book/chapter, edition-specific number, Arabic matn, narrator, grading authority, commentary and reviewer. |
