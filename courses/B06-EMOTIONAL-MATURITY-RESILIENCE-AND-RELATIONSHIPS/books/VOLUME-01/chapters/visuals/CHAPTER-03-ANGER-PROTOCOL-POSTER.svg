@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">غصے کے وقت محفوظ اور باوقار ردِعمل کا تعلیمی نقشہ</title>
+  <desc id="desc">اردو میں ایک غیر تمثیلی تعلیمی پوسٹر۔ اس میں غصے کو پہچاننے، نقصان روکنے، الگ الگ نبوی روایات کے مفہوم کو یاد کرنے، محفوظ وقفہ لینے، حقائق جانچنے اور اصلاح کرنے کے مراحل دکھائے گئے ہیں۔ وضاحت ہے کہ یہ ایک تدریسی نقشہ ہے، ایک ہی حدیث کا مقررہ نسخہ نہیں۔</desc>
+  <rect width="1200" height="900" rx="28" fill="#f7f4ec"/>
+  <rect x="34" y="34" width="1132" height="832" rx="24" fill="#fffdf8" stroke="#243746" stroke-width="3"/>
+  <text x="600" y="100" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="42" font-weight="700" fill="#183042">غصے کے وقت بہتر ردِعمل</text>
+  <text x="600" y="145" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="24" fill="#425563">پہچانیں • نقصان روکیں • حق اور انصاف کے ساتھ عمل کریں</text>
+  <rect x="110" y="190" width="980" height="108" rx="18" fill="#e7eef0" stroke="#42616d" stroke-width="2"/>
+  <circle cx="170" cy="244" r="29" fill="#42616d"/>
+  <text x="170" y="254" text-anchor="middle" font-size="28" font-family="Arial" fill="#ffffff">1</text>
+  <text x="600" y="232" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#183042">پہچانیں</text>
+  <text x="600" y="272" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="23" fill="#304b59">جسم، خیال اور آواز کے اشارے دیکھیں؛ انہیں تشخیص نہ بنائیں۔</text>
+  <path d="M600 300 L600 333" stroke="#526b74" stroke-width="5" stroke-linecap="round"/>
+  <path d="M588 322 L600 338 L612 322" fill="none" stroke="#526b74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="110" y="344" width="980" height="112" rx="18" fill="#f8e9d8" stroke="#a96b31" stroke-width="2"/>
+  <circle cx="170" cy="400" r="29" fill="#a96b31"/>
+  <text x="170" y="410" text-anchor="middle" font-size="28" font-family="Arial" fill="#ffffff">2</text>
+  <text x="600" y="389" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#603c1d">نقصان روکیں</text>
+  <text x="600" y="428" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="23" fill="#684a2e">گالی، دھمکی، تحقیر اور جسمانی ضرر سے رکیں۔ خطرہ ہو تو حفاظت پہلے۔</text>
+  <path d="M600 458 L600 490" stroke="#526b74" stroke-width="5" stroke-linecap="round"/>
+  <path d="M588 479 L600 495 L612 479" fill="none" stroke="#526b74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="110" y="501" width="980" height="135" rx="18" fill="#e8efe4" stroke="#55744c" stroke-width="2"/>
+  <circle cx="170" cy="568" r="29" fill="#55744c"/>
+  <text x="170" y="578" text-anchor="middle" font-size="28" font-family="Arial" fill="#ffffff">3</text>
+  <text x="600" y="548" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#30472a">نبوی رہنمائی یاد کریں</text>
+  <text x="600" y="588" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="22" fill="#40583a">اللہ کی پناہ • اچھی بات یا خاموشی • متعلقہ روایت میں حالت بدلنا</text>
+  <text x="600" y="616" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="17" fill="#5e6b57">یہ الگ الگ روایات ہیں؛ ایک ہی حدیث کا مقررہ مرحلہ وار نسخہ نہیں۔</text>
+  <path d="M600 638 L600 670" stroke="#526b74" stroke-width="5" stroke-linecap="round"/>
+  <path d="M588 659 L600 675 L612 659" fill="none" stroke="#526b74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="110" y="681" width="470" height="105" rx="18" fill="#e8eaf4" stroke="#59658b" stroke-width="2"/>
+  <text x="345" y="720" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="28" font-weight="700" fill="#303b67">محفوظ وقفہ</text>
+  <text x="345" y="757" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="20" fill="#454f74">ضرورت ہو تو الگ ہوں؛ پھر مسئلے پر لوٹیں۔</text>
+  <rect x="620" y="681" width="470" height="105" rx="18" fill="#f3e9e8" stroke="#98625a" stroke-width="2"/>
+  <text x="855" y="720" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="28" font-weight="700" fill="#613b36">حقائق اور اصلاح</text>
+  <text x="855" y="757" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="20" fill="#714d47">بات واضح کریں؛ غلطی ہو تو معافی اور تلافی کریں۔</text>
+  <text x="600" y="826" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="19" font-weight="700" fill="#324a55">وُضو والی روایت کی درجہ بندی میں اختلاف ہے؛ اسے لازمی نبوی حکم نہ کہیں۔</text>
+</svg>
