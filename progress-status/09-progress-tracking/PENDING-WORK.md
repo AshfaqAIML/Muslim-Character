@@ -1,3 +1,18 @@
+### B05 — Chapter 07 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 07 — Education and Career Aspirations** to `main` as an initial Urdu-first editorial package:
+- Urdu-first chapter manuscript.
+- Separate teacher answer key.
+- Preliminary chapter-specific source register.
+- Two original non-depictive SVG visuals: Career Compass Diagram and Ten-Year Plan Template.
+- Updated Chapter 07 outline, Volume I chapter index, B05 README, course architecture, book specification, consolidated course outline, consolidated chapter outlines and central progress dashboard.
+
+B05 progress is now **7/12 chapter packages**: seven manuscripts, seven separate teacher keys, seven preliminary source registers and fourteen original SVG visuals. The package follows the outline's three topics: learning as worship (knowledge-seeking, student adab linked to B02 and study excellence); career with vision (community needs, gifts/interests/service and halal-livelihood boundaries linked to D07); and excellence as a standard (trustworthy competence, ethical example and a long apprenticeship). It includes an age-adapted and flexible ten-year education/career plan. It does not prescribe a single career, treat every academic subject as having the same religious status, or imply that good intention makes a prohibited activity lawful.
+
+Source caution: Qur'anic leads 17:36, 28:26, 23:1–11, 49:13 and 103:1–3; Hadith leads Muslim 2699a, Bukhari 1, Muslim 1907a and Muslim 1955a; and classical/educational leads remain **UNVERIFIED**. Muslim 2699a is presented with its wider context; Qur'an 28:26 is not treated as a universal hiring rule; Muslim 1955a's immediate slaughter/killing context is not misrepresented as an employment quotation. No Arabic text or word-for-word translation is quoted. The common unsourced “Allah loves when one of you does a job, he perfects it” wording is not used. Selected printed-source collation, qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir/Hadith, D07 fiqh, B02 adab, educational/career-guidance, Urdu/Arabic, accessibility and safeguarding review remain outstanding. No source or human-review gate is marked complete. D-03 and D-04 remain owner decisions.
+
+**Next B05 task:** Chapter 08 — *Personal Discipline and Time Management.* Consult its exact individual outline and the consolidated B05 course plan before drafting; preserve the one-chapter package process.
+
 ### B04 — Chapter 05 initial editorial package committed — 19 December 2026
 
 Committed **Chapter 05 — Dua: Supplication and Dependence on Allah.** as an initial Urdu-first editorial package:
