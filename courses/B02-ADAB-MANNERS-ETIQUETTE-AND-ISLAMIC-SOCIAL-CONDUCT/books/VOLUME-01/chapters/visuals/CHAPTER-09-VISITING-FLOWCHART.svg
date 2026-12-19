@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Visiting Flowchart</title><desc id="desc">A respectful visit sequence: contact first, ask permission, wait for an answer, visit briefly if welcomed, and leave respectfully.</desc>
+<rect width="1200" height="900" rx="34" fill="#f5f2e9"/><rect x="28" y="28" width="1144" height="844" rx="26" fill="none" stroke="#315c50" stroke-width="4"/>
+<text x="600" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#24483f">ملاقات کے آداب</text>
+<text x="600" y="133" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#52645c">A RESPECTFUL VISIT • STEP BY STEP</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="360" y="175" width="480" height="92" rx="20" fill="#dce9dd" stroke="#6e9878" stroke-width="3"/><text x="600" y="215" font-size="27" font-weight="700" fill="#24483f">پہلے رابطہ کریں</text><text x="600" y="246" font-size="19" fill="#52645c">Contact the person first</text>
+<path d="M600 267v42" stroke="#71877a" stroke-width="5"/><path d="M587 296l13 15 13-15" fill="none" stroke="#71877a" stroke-width="5"/>
+<rect x="360" y="315" width="480" height="92" rx="20" fill="#e6edf2" stroke="#8296b1" stroke-width="3"/><text x="600" y="355" font-size="27" font-weight="700" fill="#334d6b">اجازت مانگیں</text><text x="600" y="386" font-size="19" fill="#526984">Ask before entering</text>
+<path d="M600 407v42" stroke="#71877a" stroke-width="5"/><path d="M587 436l13 15 13-15" fill="none" stroke="#71877a" stroke-width="5"/>
+<rect x="360" y="455" width="480" height="92" rx="20" fill="#f3e9d3" stroke="#c4a56d" stroke-width="3"/><text x="600" y="495" font-size="27" font-weight="700" fill="#654b27">جواب کا انتظار کریں</text><text x="600" y="526" font-size="19" fill="#725b36">Wait; do not look inside</text>
+<path d="M600 547v42" stroke="#71877a" stroke-width="5"/><path d="M587 576l13 15 13-15" fill="none" stroke="#71877a" stroke-width="5"/>
+<rect x="360" y="595" width="480" height="92" rx="20" fill="#e9e2ee" stroke="#9a86aa" stroke-width="3"/><text x="600" y="635" font-size="27" font-weight="700" fill="#554267">خوش آمدید ہو تو مختصر ملاقات</text><text x="600" y="666" font-size="19" fill="#665777">Visit briefly if welcomed</text>
+<path d="M600 687v42" stroke="#71877a" stroke-width="5"/><path d="M587 716l13 15 13-15" fill="none" stroke="#71877a" stroke-width="5"/>
+<rect x="360" y="735" width="480" height="82" rx="20" fill="#dce9dd" stroke="#6e9878" stroke-width="3"/><text x="600" y="771" font-size="27" font-weight="700" fill="#24483f">شکریہ کہہ کر رخصت ہوں</text><text x="600" y="799" font-size="19" fill="#52645c">Thank the host and leave respectfully</text>
+</g>
+<rect x="70" y="360" width="235" height="200" rx="18" fill="#fff" stroke="#c4a56d" stroke-width="3"/><text x="187" y="405" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#654b27">اجازت نہ ملے؟</text><text x="187" y="445" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#514126">انکار قبول کریں</text><text x="187" y="480" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#514126">اور واپس جائیں</text><text x="187" y="525" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#725b36">Accept “not now”</text>
+<path d="M360 500H305" stroke="#c4a56d" stroke-width="4" stroke-dasharray="9 7"/>
+<text x="600" y="850" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#52645c">رضامندی، رازداری اور وقت کا احترام ہر مرحلے میں ضروری ہے۔</text>
+</svg>
