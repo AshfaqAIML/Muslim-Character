@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1080" viewBox="0 0 1500 1080" role="img" aria-labelledby="title desc">
+  <title id="title">چھوٹی عادت کا جائزہ — عادت سازی کا اختیاری کارڈ</title>
+  <desc id="desc">An Urdu-first optional habit worksheet. It asks the learner to choose one small habit, identify a helpful cue, reduce friction, choose a realistic action and review it gently. The weekly grid may be left blank; missed days are not failures and this is not a religious scorecard.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f6f1}.panel{fill:#fff;stroke:#cbd5ce;stroke-width:2}
+      .accent{fill:#edf3ee;stroke:#a9beb1;stroke-width:2}
+      .ink{fill:#243b34}.muted{fill:#5b7169}.line{stroke:#d6dfd9;stroke-width:2}
+      .head{font:700 42px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif}
+      .sub{font:28px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif}
+      .body{font:22px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif}
+      .small{font:19px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif}
+      .latin{font:16px Arial,sans-serif;fill:#63756d}
+    </style>
+  </defs>
+  <rect class="bg" width="1500" height="1080"/>
+  <text x="750" y="68" text-anchor="middle" class="head ink" direction="rtl">ایک چھوٹی عادت — ایک وقت میں</text>
+  <text x="750" y="112" text-anchor="middle" class="sub muted" direction="rtl">اختیاری ذاتی رہنمائی؛ کوئی دینی تعداد یا روحانی score نہیں</text>
+  <rect x="75" y="150" width="1350" height="135" rx="18" class="panel"/>
+  <text x="1350" y="198" text-anchor="end" class="sub ink" direction="rtl">میری منتخب چھوٹی عادت</text>
+  <path d="M150 250 H1350" class="line"/>
+  <g>
+    <rect x="75" y="315" width="650" height="200" rx="18" class="panel"/>
+    <rect x="775" y="315" width="650" height="200" rx="18" class="panel"/>
+    <text x="680" y="360" text-anchor="end" class="sub ink" direction="rtl">یاد دہانی / اشارہ</text>
+    <text x="1380" y="360" text-anchor="end" class="sub ink" direction="rtl">عمل کو آسان کیسے بناؤں؟</text>
+    <text x="680" y="410" text-anchor="end" class="small muted" direction="rtl">کون سا موجودہ معمول مجھے یہ عمل یاد دلا سکتا ہے؟</text>
+    <text x="1380" y="410" text-anchor="end" class="small muted" direction="rtl">کون سی چیز پہلے سے تیار رکھ سکتا ہوں؟</text>
+    <path d="M120 470 H680 M820 470 H1380" class="line"/>
+    <path d="M120 500 H680 M820 500 H1380" class="line"/>
+  </g>
+  <rect x="75" y="545" width="1350" height="150" rx="18" class="accent"/>
+  <text x="1350" y="590" text-anchor="end" class="sub ink" direction="rtl">میرا قابلِ عمل قدم</text>
+  <text x="1350" y="635" text-anchor="end" class="small muted" direction="rtl">اسے اتنا چھوٹا رکھیں کہ عام دن میں ممکن ہو؛ بیماری یا مصروفیت میں اسے بدلنا جائز ہے۔</text>
+  <path d="M150 670 H1350" class="line"/>
+  <rect x="75" y="730" width="1350" height="190" rx="18" class="panel"/>
+  <text x="1350" y="775" text-anchor="end" class="sub ink" direction="rtl">اختیاری ہفتہ وار نشان دہی</text>
+  <text x="1350" y="812" text-anchor="end" class="small muted" direction="rtl">صرف اسی وقت نشان لگائیں جب یہ آپ کے لیے مفید ہو۔ خالی خانہ ناکامی نہیں۔</text>
+  <g class="line" fill="none">
+    <rect x="170" y="840" width="1160" height="60" rx="6"/>
+    <path d="M336 840 V900 M502 840 V900 M668 840 V900 M834 840 V900 M1000 840 V900 M1166 840 V900"/>
+  </g>
+  <g class="small muted" text-anchor="middle" direction="rtl">
+    <text x="253" y="878">پیر</text><text x="419" y="878">منگل</text><text x="585" y="878">بدھ</text>
+    <text x="751" y="878">جمعرات</text><text x="917" y="878">جمعہ</text><text x="1083" y="878">ہفتہ</text><text x="1249" y="878">اتوار</text>
+  </g>
+  <rect x="75" y="950" width="1350" height="80" rx="18" class="accent"/>
+  <text x="750" y="986" text-anchor="middle" class="small ink" direction="rtl">ہفتے کے آخر میں پوچھیں: کیا مددگار رہا؟ کیا مشکل تھا؟ اگلے ہفتے کیا آسان کروں؟</text>
+  <text x="750" y="1015" text-anchor="middle" class="latin">A reminder, not a score · Rest and flexibility are part of a healthy routine.</text>
+</svg>
