@@ -22,7 +22,7 @@
 | Manuscript workspaces with chapter drafts | 10 | A03, A05, A06, A07, YE-01, A02, YE-03, YE-04, YE-05 and B01; A03 and YE-03 are paused |
 | Chapter manuscripts across these workspaces | 109 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 8 B01 |
 | Separate chapter answer keys | 109 | Matching the 109 current chapter manuscripts |
-| Chapters not yet drafted in these ten workspaces | 19 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 8 / 14 |
+| Chapters not yet drafted in these ten workspaces | 19 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 9 / 14 |
 | Books ready for publication | 0 | All eight manuscript workspaces have open quality or publication gates |
 
 <text> </text>
@@ -494,3 +494,8 @@ Chapter 07 — *Mercy, Kindness and Compassion* — first Urdu editorial manuscr
 ## B01 — Chapter 08 update — 19 December 2026
 
 Chapter 08 — *Justice and Fairness* — first Urdu editorial manuscript, separate teacher answer key, preliminary Qur'anic/Hadith/classical source register and two original non-depictive SVG visuals committed to `main`. B01 first-draft progress: **8/14**. The manuscript follows the approved outline: justice as a personal duty, fairness to one's own children and students, impartial grading and decisions, and justice even when costly or involving an opponent. Qur'anic references (4:135, 5:8, 16:90 and 57:25 as a possible extension) are research locators, not verbatim quotations. No unverified Hadith text, number, grading or classical attribution is asserted. Exact printed-edition collation, qualified scholarly review, Urdu/Arabic proofreading, educational and safeguarding review remain open. Next: Chapter 09 — Forgiveness and Controlling Anger.
+
+
+## B01 — Chapter 09 update — 19 December 2026
+
+Chapter 09 — *Forgiveness and Controlling Anger* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed to `main`. B01 first-draft progress: **9/14**. The manuscript distinguishes anger as a feeling from harmful action, and forgiveness from reconciliation and restored trust. It explicitly preserves the right to seek protection, report harm and retain legitimate claims; forgiveness must not be forced or used to return a learner to unsafe contact. Qur'anic references (3:134, 42:40 and 41:34) are research locators, not verbatim quotations. No unverified Hadith text, number, grading or classical attribution is asserted. Exact printed-edition collation, qualified scholarly review, Urdu/Arabic proofreading, educational and safeguarding review remain open. Next: Chapter 10 — Generosity and Helping Others.
