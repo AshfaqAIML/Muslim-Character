@@ -295,5 +295,6 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Added a separate teacher answer key and a preliminary chapter source register.
 - Added two original, accessible, non-depictive SVG visuals: the introductory states-of-the-nafs diagram and the Tazkiyah learning journey.
 - Updated the B03 workspace README, course directory, course-status tracker, progress dashboard and `PENDING-WORK.md`.
+- Reconciled the Chapter 01 outline, Volume I specification and B03 course architecture so none incorrectly states that no manuscript exists.
 - Qur'anic passages remain research locators; no Arabic text, translation, Hadith wording, Hadith number, grading, scholar quotation or unverified printed-page reference is asserted. Printed-source collation and all qualified review gates remain open.
 - B03 first-draft progress: **1/14**. This is not scholarly approval or publication readiness.
