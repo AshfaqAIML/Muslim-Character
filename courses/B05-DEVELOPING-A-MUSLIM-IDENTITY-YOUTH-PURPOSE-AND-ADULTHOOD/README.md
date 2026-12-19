@@ -2,29 +2,39 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B05
 
-This is the B05 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the B05 course workspace. The consolidated course outline is now present. **Chapter 01 has an initial editorial package; Chapters 02–12 remain undrafted.** Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
-- [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
-- Volume specifications and chapter outlines:
-
-- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (12 chapter outlines)
+- [Consolidated course outline document](course_outline_document.md) — course identity, all 12 chapter briefs, boundaries, source requirements, assessment and safeguarding
+- [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways and overlaps
+- [Volume I specification](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) — single-volume textbook specification and TOC
+- [Consolidated chapter outlines](chapters_outline.md) — detailed 12-chapter planning reference
+- [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 
 ## Quick facts
 
 - Core textbook: *Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A02 and B01
-- Status: **Planned — architecture and outlines only**
+- Status: **Initial editorial production underway — 1/12 chapter packages; source and review gates open**
+
+## Chapter 01 — Who Am I as a Muslim?
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-01-WHO-AM-I-AS-A-MUSLIM.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Identity layers diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-01-IDENTITY-LAYERS-DIAGRAM.svg)
+- [Identity statement template (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-01-IDENTITY-STATEMENT-TEMPLATE.svg)
+
+The Chapter 01 package is an initial editorial draft only. All source entries remain UNVERIFIED. The manuscript treats identity questions without stigma, respects lawful cultural and national identities, and makes mentor-sharing of a personal statement voluntary. No scholarly approval or publication clearance is claimed.
 
 ## How to write a chapter here
 
-1. Read the course architecture for boundaries and the overlap register.
-2. Open the chapter's outline file for purpose, objectives, topics and sources.
-3. Verify every religious source through the approved register before writing.
-4. Follow the textbook template and editorial style guide.
-5. Submit for educational, editorial and scholarly review — no self-approval.
+1. Re-open the consolidated course outline and the exact chapter outline.
+2. Check the course architecture, source framework and cross-course boundaries.
+3. Record each religious and academic source in the preliminary chapter register.
+4. Follow the Urdu-first chapter template and editorial style guide.
+5. Prepare a separate teacher key and two original, non-depictive SVG visuals.
+6. Update the index and progress records, then read back all changed files.
+7. Submit to qualified scholarly, educational, language, accessibility and safeguarding review. No agent self-approves.
