@@ -481,7 +481,7 @@ Chapter 13 — *The Opening of Makkah* — first Urdu editorial manuscript, sepa
 
 | ID | Pending task | Status | Completion evidence |
 |---|---|---|---|
-| B01-01 | Complete first-draft packages for Chapters 01–14, following the authoritative outlines. | COMPLETE — 14/14 FIRST DRAFTS | All fourteen chapters have manuscript, separate teacher key, preliminary source register and two original non-depictive SVG visuals each; Chapter 14 package committed and read-back verification pending. This is not scholarly approval or publication readiness. |
+| B01-01 | Complete first-draft packages for Chapters 01–14, following the authoritative outlines. | COMPLETE — 14/14 FIRST DRAFTS | All fourteen chapters have manuscript, separate teacher key, preliminary source register and two original non-depictive SVG visuals each; Chapter 14 package committed; all five chapter files and four tracking/index files fetched back and checked successfully. This is not scholarly approval or publication readiness. |
 | B01-02 | Select and record exact printed editions for the Qur'an, Kanz-ul-Iman, Hadith collections and classical Akhlaq works used. | BLOCKED — EDITION DETAILS REQUIRED | Publisher, editor/muhaqqiq, printing, edition, year, volumes and page-level inspection record. |
 | B01-03 | Verify every Qur'anic passage, translation and tafsir context used in the manuscript. | OPEN | Selected Mushaf and translation edition; checked Arabic, translation and context record. |
 | B01-04 | Select and verify any Hadith reports before adding quotations or numbers. | OPEN | Collection, book/chapter, edition-specific number, Arabic matn, narrator, grading authority, commentary and reviewer. |
