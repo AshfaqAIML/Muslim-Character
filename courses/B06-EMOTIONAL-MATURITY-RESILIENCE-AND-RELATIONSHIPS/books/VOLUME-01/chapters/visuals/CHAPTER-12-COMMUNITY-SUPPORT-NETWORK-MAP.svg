@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">مدد کے تین دائرے — Three circles of support</title>
+<desc id="desc">Three concentric circles show safe people, mentors and peers, and people or groups one may support. A note explains that the map is private and flexible.</desc>
+<rect width="1200" height="760" fill="#f7f5ef"/>
+<text x="600" y="62" text-anchor="middle" font-size="34" font-weight="700" fill="#17324d">مدد کے تین دائرے</text>
+<text x="600" y="100" text-anchor="middle" font-size="20" fill="#425466">Three circles of support · ایک قابلِ عمل اور نجی نقشہ</text>
+<circle cx="600" cy="390" r="260" fill="#e5eef4" stroke="#315b78" stroke-width="4"/>
+<circle cx="600" cy="390" r="185" fill="#d8e9df" stroke="#39735a" stroke-width="4"/>
+<circle cx="600" cy="390" r="105" fill="#f7e6c7" stroke="#9a6a25" stroke-width="4"/>
+<text x="600" y="365" text-anchor="middle" font-size="26" font-weight="700" fill="#553b17">قریبی دائرہ</text>
+<text x="600" y="402" text-anchor="middle" font-size="19" fill="#553b17">محفوظ لوگ</text>
+<text x="600" y="433" text-anchor="middle" font-size="15" fill="#553b17">Safe people</text>
+<text x="600" y="245" text-anchor="middle" font-size="24" font-weight="700" fill="#24543e">ترقی کا دائرہ</text>
+<text x="600" y="276" text-anchor="middle" font-size="18" fill="#24543e">اساتذہ · رہنما · ساتھی</text>
+<text x="600" y="170" text-anchor="middle" font-size="23" font-weight="700" fill="#24465f">خدمت کا دائرہ</text>
+<text x="600" y="201" text-anchor="middle" font-size="18" fill="#24465f">جن کی مدد ہم اپنی استطاعت سے کریں</text>
+<rect x="115" y="665" width="970" height="62" rx="16" fill="#17324d"/>
+<text x="600" y="703" text-anchor="middle" font-size="20" fill="#ffffff">نقشہ نجی اور لچک دار ہے؛ نام ظاہر کرنا ضروری نہیں۔ ضرورت پر مستند پیشہ ورانہ مدد بھی شامل ہو سکتی ہے۔</text>
+</svg>
