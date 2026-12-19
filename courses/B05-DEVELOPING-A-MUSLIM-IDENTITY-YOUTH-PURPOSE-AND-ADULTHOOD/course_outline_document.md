@@ -401,20 +401,20 @@ A package is an initial editorial draft only after its files exist and have been
 
 ## Initial B05 production state
 
-Current production state after Chapter 10 package creation:
+Current production state after Chapter 11 package creation:
 
 - Course architecture: present.
 - Volume specification: present.
 - Individual chapter outlines: 12 / 12 present.
 - Consolidated course outline document: present and maintained.
-- Chapter manuscripts: 10 / 12.
-- Separate teacher answer keys: 10 / 12.
-- Preliminary chapter source registers: 10 / 12; all entries UNVERIFIED.
-- Original SVG visuals: 20 / 24.
-- Chapter 01–10 outlines, course README and chapter index: updated.
+- Chapter manuscripts: 11 / 12.
+- Separate teacher answer keys: 11 / 12.
+- Preliminary chapter source registers: 11 / 12; all entries UNVERIFIED.
+- Original SVG visuals: 22 / 24.
+- Chapter 01–11 outlines, course README and chapter index: updated.
 - Source collation and all human review gates: pending.
 
-The initial B05 production sequence has now reached Chapter 10. **Next authorised production task:** B05 — Chapter 11, *Digital Identity and Social Pressure.*
+The initial B05 production sequence has now reached Chapter 11. **Next authorised production task:** B05 — Chapter 12, *Preparing for Responsible Adulthood.*
 
 
 ## Chapter 02 implementation update — 19 December 2026
@@ -511,3 +511,18 @@ Research leads include Qur'an 4:58, 6:164, 17:34, 17:36, 31:14–15, 2:286 and 1
 Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir and Hadith review, educational/family-development, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance.
 
 **Next: B05 Chapter 11 — Digital Identity and Social Pressure.**
+
+
+
+
+## B05 — Chapter 11 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 11 — Digital Identity and Social Pressure** to the main branch: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Digital Identity Audit Sheet; Comparison Antidote Card). B05 first-draft progress is now **11/12 chapter packages**: eleven manuscripts, eleven separate teacher keys, eleven preliminary source registers and twenty-two original SVG visuals.
+
+The package follows the three approved topics: the online self and digital footprint; curated online lives, comparison, gratitude and the limits of popularity metrics; and a dignified digital identity expressed through truthful, purposeful posts and flexible digital resets. The profile audit is optional and private, accepts fictional profiles and never asks for passwords, usernames, screenshots or private messages. The chapter distinguishes privacy-protecting pseudonyms from using anonymity to harm or deceive. It preserves B02's ownership of detailed adab and D05's ownership of technical privacy/security, platform mechanics, misinformation processes and digital wellbeing.
+
+Research leads include Qur'an 17:36, 24:15–16, 33:70, 49:6 and 49:11–12; Sahih al-Bukhari 6018; Sahih Muslim 2589; the APA 2023 adolescent social-media health advisory; and UNICEF online privacy guidance. Online locator pages were opened for the Qur'anic passages and Hadith reports, and APA/UNICEF material was reviewed for preliminary educational context. All source-register entries nevertheless remain **UNVERIFIED** pending selected printed-source collation, Urdu translation/tafsir checks, Hadith-numbering reconciliation and qualified review. Contemporary research is not treated as religious proof, and its findings are not generalised to all young people.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat Tafsir and Hadith review, educational/developmental and digital-safety review, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance.
+
+**Next: B05 Chapter 12 — Preparing for Responsible Adulthood.**
