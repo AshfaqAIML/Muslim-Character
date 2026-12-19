@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">سیرت کے مطالعے کا ماخذی طریقہ</title>
+<desc id="desc">A non-depictive research flowchart for studying Prophetic character: identify a claim, locate its source, inspect wording and context, assess transmission, obtain scholarly review, and apply a limited lesson.</desc>
+<rect width="1200" height="760" fill="#fbfaf6"/>
+<text x="600" y="70" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="38" fill="#183b35">سیرت کے مطالعے کا ماخذی طریقہ</text>
+<text x="600" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#58645e">A careful method for learning from verified sources — no human or Prophetic depiction</text>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle">
+<rect x="70" y="175" width="300" height="135" rx="20" fill="#e8f0ea" stroke="#527b63" stroke-width="3"/>
+<text x="220" y="230" font-size="29" fill="#183b35">دعویٰ پہچانیے</text><text x="220" y="270" font-size="19" fill="#365347">کیا بات ثابت کرنی ہے؟</text>
+<rect x="450" y="175" width="300" height="135" rx="20" fill="#edf0f4" stroke="#63768b" stroke-width="3"/>
+<text x="600" y="230" font-size="29" fill="#26384d">اصل ماخذ تلاش کریں</text><text x="600" y="270" font-size="19" fill="#40556a">حدیث یا تاریخی کتاب؟</text>
+<rect x="830" y="175" width="300" height="135" rx="20" fill="#f4eee2" stroke="#a17b3f" stroke-width="3"/>
+<text x="980" y="230" font-size="29" fill="#60451e">متن اور سیاق دیکھیں</text><text x="980" y="270" font-size="19" fill="#705a37">الفاظ، طرق اور پس منظر</text>
+<rect x="260" y="420" width="300" height="135" rx="20" fill="#f2e9ee" stroke="#96617b" stroke-width="3"/>
+<text x="410" y="475" font-size="29" fill="#61364d">تحقیق و درجہ</text><text x="410" y="515" font-size="19" fill="#754c60">اہلِ فن کی رائے</text>
+<rect x="640" y="420" width="300" height="135" rx="20" fill="#e7eff1" stroke="#527b87" stroke-width="3"/>
+<text x="790" y="475" font-size="29" fill="#244953">علمی نظرثانی</text><text x="790" y="515" font-size="19" fill="#3f626a">حدود اور مفہوم کی جانچ</text>
+</g>
+<g stroke="#6c7770" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M370 242 H440 l-12 -10 m12 10 l-12 10"/><path d="M750 242 H820 l-12 -10 m12 10 l-12 10"/>
+<path d="M980 320 V365 H410 V410 l-12 -10 m12 10 l12 -10"/>
+<path d="M560 487 H630 l-12 -10 m12 10 l-12 10"/>
+</g>
+<rect x="275" y="625" width="650" height="75" rx="18" fill="#fff" stroke="#879188" stroke-width="2"/>
+<text x="600" y="672" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="25" fill="#183b35">پھر محدود، درست اور ذمہ دارانہ سبق اخذ کریں</text>
+<path d="M790 560 V615" stroke="#6c7770" stroke-width="4" fill="none"/>
+<text x="600" y="735" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#58645e">A famous story is not authenticated by popularity; historical sources and Hadith are assessed distinctly.</text>
+</svg>
