@@ -2,7 +2,7 @@
 
 **Book:** *Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence*  
 **Course:** B05 — Developing a Muslim Identity: Youth, Purpose and Adulthood  
-**Status:** Chapters 01–10 have initial editorial packages. Chapters 11–12 remain planned. Source collation and all human review gates remain open.
+**Status:** Chapters 01–11 have initial editorial packages. Chapter 12 remains planned. Source collation and all human review gates remain open.
 
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
@@ -16,7 +16,7 @@
 | 08 | Personal Discipline and Time Management. | [Manuscript](CHAPTER-08-PERSONAL-DISCIPLINE-AND-TIME-MANAGEMENT.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Weekly time-block planner](visuals/CHAPTER-08-TIME-BLOCK-PLANNER.svg) · [Optional habit tracker](visuals/CHAPTER-08-HABIT-TRACKER.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 09 | Failure, Patience and Growth. | [Manuscript](CHAPTER-09-FAILURE-PATIENCE-AND-GROWTH.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Resilience cycle](visuals/CHAPTER-09-RESILIENCE-CYCLE-DIAGRAM.svg) · [Failure journal](visuals/CHAPTER-09-FAILURE-JOURNAL-TEMPLATE.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 10 | Independence and Accountability. | [Manuscript](CHAPTER-10-INDEPENDENCE-AND-ACCOUNTABILITY.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Independence ladder](visuals/CHAPTER-10-INDEPENDENCE-LADDER.svg) · [Personal ledger](visuals/CHAPTER-10-PERSONAL-LEDGER-TEMPLATE.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 11 | Digital Identity and Social Pressure. | — | — | — | — | Planned — outline only |
+| 11 | Digital Identity and Social Pressure. | [Manuscript](CHAPTER-11-DIGITAL-IDENTITY-AND-SOCIAL-PRESSURE.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | [Identity audit](visuals/CHAPTER-11-DIGITAL-IDENTITY-AUDIT-SHEET.svg) · [Comparison antidote](visuals/CHAPTER-11-COMPARISON-ANTIDOTE-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 12 | Preparing for Responsible Adulthood. | — | — | — | — | Planned — outline only |
 
 ## Chapter 01 package and review note
@@ -69,7 +69,7 @@ Online research locators include Qur'an 103:1–3; Bukhari 6412 (health and free
 
 Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir/Hadith, educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance.
 
-**Next: B05 Chapter 11 — Digital Identity and Social Pressure.**
+**Next: B05 Chapter 12 — Preparing for Responsible Adulthood.**
 
 
 
@@ -84,7 +84,7 @@ Research leads include Qur'an 2:155–157, 3:159, 12:83–87, 21:83–84, 37:139
 
 Qualified Sunni Hanafi/Ahl-e-Sunnat Aqidah, Tafsir and Hadith review, educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. The chapter does not replace medical, mental-health, legal or emergency support. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance.
 
-**Next: B05 Chapter 11 — Digital Identity and Social Pressure.**
+**Next: B05 Chapter 12 — Preparing for Responsible Adulthood.**
 
 
 ## B05 — Chapter 10 initial editorial package committed — 19 December 2026
@@ -97,4 +97,19 @@ Research leads include Qur'an 4:58, 6:164, 17:34, 17:36, 31:14–15, 2:286 and 1
 
 Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir and Hadith review, educational/family-development, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance.
 
-**Next: B05 Chapter 11 — Digital Identity and Social Pressure.**
+**Next: B05 Chapter 12 — Preparing for Responsible Adulthood.**
+
+
+
+
+## B05 — Chapter 11 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 11 — Digital Identity and Social Pressure** to the main branch: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Digital Identity Audit Sheet; Comparison Antidote Card). B05 first-draft progress is now **11/12 chapter packages**: eleven manuscripts, eleven separate teacher keys, eleven preliminary source registers and twenty-two original SVG visuals.
+
+The package follows the three approved topics: the online self and digital footprint; curated online lives, comparison, gratitude and the limits of popularity metrics; and a dignified digital identity expressed through truthful, purposeful posts and flexible digital resets. The profile audit is optional and private, accepts fictional profiles and never asks for passwords, usernames, screenshots or private messages. The chapter distinguishes privacy-protecting pseudonyms from using anonymity to harm or deceive. It preserves B02's ownership of detailed adab and D05's ownership of technical privacy/security, platform mechanics, misinformation processes and digital wellbeing.
+
+Research leads include Qur'an 17:36, 24:15–16, 33:70, 49:6 and 49:11–12; Sahih al-Bukhari 6018; Sahih Muslim 2589; the APA 2023 adolescent social-media health advisory; and UNICEF online privacy guidance. Online locator pages were opened for the Qur'anic passages and Hadith reports, and APA/UNICEF material was reviewed for preliminary educational context. All source-register entries nevertheless remain **UNVERIFIED** pending selected printed-source collation, Urdu translation/tafsir checks, Hadith-numbering reconciliation and qualified review. Contemporary research is not treated as religious proof, and its findings are not generalised to all young people.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat Tafsir and Hadith review, educational/developmental and digital-safety review, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance.
+
+**Next: B05 Chapter 12 — Preparing for Responsible Adulthood.**
