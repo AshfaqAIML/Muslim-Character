@@ -2,7 +2,7 @@
 
 **Book:** *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*  
 **Course:** B04 — Worship and Spiritual Discipline  
-**Status:** Chapters 01–08 have initial editorial packages. Four chapter packages remain to be drafted. Source collation and all review gates remain open.
+**Status:** Chapters 01–12 have initial editorial packages. The first-draft package set is complete; source collation and all scholarly, educational, editorial, accessibility and safeguarding review gates remain open.
 
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
@@ -17,11 +17,11 @@
 | 09 | Gratitude and Consistency. | [Manuscript](CHAPTER-09-GRATITUDE-AND-CONSISTENCY.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Consistency system card](visuals/CHAPTER-09-CONSISTENCY-SYSTEM-CARD.svg) · [Gratitude reflection journal](visuals/CHAPTER-09-GRATITUDE-INCREASE-JOURNAL.svg) | Initial Urdu editorial draft; source and review gates open |
 | 10 | Worship During Difficult Times. | [Manuscript](CHAPTER-10-WORSHIP-DURING-DIFFICULT-TIMES.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Distress prayers card](visuals/CHAPTER-10-DISTRESS-PRAYERS-CARD.svg) · [Trial journal template](visuals/CHAPTER-10-TRIAL-JOURNAL-TEMPLATE.svg) | Initial Urdu editorial draft; source and review gates open |
 | 11 | Balancing Worship, Family and Work. | [Manuscript](CHAPTER-11-BALANCING-WORSHIP-FAMILY-AND-WORK.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | [Integrated life wheel](visuals/CHAPTER-11-INTEGRATED-LIFE-WHEEL.svg) · [Weekly schedule template](visuals/CHAPTER-11-WEEKLY-SCHEDULE-TEMPLATE.svg) | Initial Urdu editorial draft; source and review gates open |
-| 12 | Building a Sustainable Worship Routine. | — | — | — | — | Planned — outline only |
+| 12 | Building a Sustainable Worship Routine. | [Manuscript](CHAPTER-12-BUILDING-A-SUSTAINABLE-WORSHIP-ROUTINE.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | [Routine blueprint](visuals/CHAPTER-12-ROUTINE-BLUEPRINT.svg) · [Course synthesis poster](visuals/CHAPTER-12-COURSE-SYNTHESIS-POSTER.svg) | Initial Urdu editorial package; all source and review gates open |
 
 ## Status and review note
 
-Chapters 01–05 are initial editorial packages, not evidence of source verification, scholarly approval, educational approval, safeguarding approval or publication clearance. Chapter 01's Qur'anic locators, Chapter 02's Qur'anic/Hadith research leads, Chapter 03's three Qur'anic leads and Chapter 04's Qur'anic/Hadith leads remain UNVERIFIED pending exact printed Mushaf, translation and tafsir collation. The teacher answer key and visuals are also initial drafts and require the review gates recorded in the source register and course outline document.
+Chapters 01–12 are initial editorial packages, not evidence of source verification, scholarly approval, educational approval, safeguarding approval or publication clearance. Every chapter's source register must be checked against the selected printed Mushaf, Kanz-ul-Iman edition, Hadith editions and relevant scholarly works before final use. The teacher answer key and visuals are also initial drafts and require the review gates recorded in the source register and course outline document.
 
 ## Folder structure
 
@@ -57,3 +57,8 @@ Chapter 10's manuscript, separate teacher answer key, preliminary source registe
 
 
 Chapter 11's manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals are initial editorial materials only. All Qur'anic and Hadith leads remain UNVERIFIED pending selected printed-edition collation and qualified review. The chapter keeps distinct the three-men report (Bukhari 5063), the Salman–Abu al-Darda report (Bukhari 1968), and the separate admonition to Abdullah ibn Amr (Bukhari 5199). The “strong believer” report is not reduced to physical strength or productivity. Family, work and service examples use reciprocal and adaptable framing; no family structure, employment status or income level is assumed. Good intention does not make unlawful conduct permissible. The weekly schedule is a flexible learning aid, not a new religious obligation or a piety scorecard.
+
+
+Chapter 12's manuscript, separate teacher key, preliminary source register and two original SVG visuals are committed. Its Qur'anic and Hadith research leads remain UNVERIFIED. The proposed closing supplication is identified through an online locator only; its Arabic wording and Urdu translation must not enter a final edition until the selected printed source and qualified Hadith/Urdu-Arabic reviewers have checked it. The thirty-day practice and two reviews are private and optional; they are not a spiritual scorecard or a new religious obligation.
+
+**B04 first-draft package count:** 12/12 manuscripts, 12/12 separate teacher answer keys, 12/12 preliminary source registers and 24/24 original SVG visuals. Source collation, scholarly, educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open.
