@@ -314,3 +314,49 @@ Specialist Hanafi fiqh review; Qur'an/Hadith collation; modern food/finance fact
 ### Review gates
 Specialist Hanafi review; printed Qur'an/Hadith collation; Arabic and Urdu proofreading; educational and age-level review; safeguarding and privacy review; accessibility and editorial review. Drafting is not approval.
 
+
+## Chapter 14 — exact outline-derived brief
+
+**Official title:** Recognised Jurisprudential Differences.  
+**Volume:** III — Everyday Fiqh and applied questions.  
+**Purpose:** Present recognised juristic differences with adab: how the four schools differ and how to hold difference.
+
+### Learning objectives
+- Explain why the schools differ on practical matters.
+- Give fair examples of differing rulings with each school's reasoning.
+- Practise the adab of difference in family and community.
+
+### Required topics
+**Topic 01 — Why the schools differ:** evidences and interpretive tools; difference of derivation rather than separate religion; verified accounts of mutual respect among imams.  
+**Topic 02 — Fair examples:** raising hands in prayer; basmalah aloud or silent; travel-prayer shortening details; present each school's evidence neutrally and explain the Hanafi position.  
+**Topic 03 — Adab:** following one school without mocking another; family harmony across school lines; asking a scholar rather than arguing.
+
+**Key questions:** Why do the four schools differ on details? How should family members of different schools pray together?  
+**Practical application:** Prepare a fair comparison of one differing ruling across two schools.
+
+### Content boundaries and risk controls
+- Do not imply that a school rejects the Qur'an or Hadith; explain differences in transmission, interpretation, reconciliation and legal inference.
+- Do not present all reported opinions as equally relied-upon; identify the scope and status of each position.
+- Use only recognised, school-authentic sources for comparative claims. Do not rely on polemical summaries or social-media comparison charts.
+- For raising hands, specify the exact prayer movements under discussion; do not reduce the issue to “with hadith” versus “without hadith”.
+- For basmalah, distinguish its status, placement and audible/quiet recitation; avoid conflating separate legal questions.
+- For travel qasr, distinguish qasr from combining prayers; distance, stay duration and other conditions require exact school-by-school verification.
+- Do not insert popular anecdotes or verbatim quotations attributed to the imams without source and transmission verification.
+- Do not issue personal rulings about prayer validity or a traveller's case; refer complex cases to qualified scholars.
+- Keep a fair, respectful tone and avoid insulting labels, takfir or claims about intentions.
+
+### Source and evidence plan
+**Qur'an:** Candidate thematic anchors: 4:59, 16:43, 21:7, 49:10 and 17:36. Verify context and translation; do not use them as a shortcut to settle technical fiqh disputes.
+
+**Hadith:** Investigate prayer reports on raising hands, basmalah and travel/qasr. For each report record exact Arabic, narrator, collection, book/chapter, edition-specific number, volume/page, variant, grading authority and how each school uses it. A report's presence in a collection does not by itself settle the legal inference.
+
+**Hanafi sources:** *Al-Mabsut*, *Bada'i al-Sana'i*, *Al-Hidaya*, *Mukhtasar al-Quduri*, *Radd al-Muhtar* and *I'la al-Sunan* where directly relevant. Record exact edition and page.
+
+**Comparative sources:** investigate Maliki *Al-Mudawwanah*, Shafi'i *Al-Majmu'* and Hanbali *Al-Mughni*, with appropriate school manuals/commentaries. These are research leads; verify each school's exact relied-upon position in its own tradition.
+
+### Required package
+Urdu-first manuscript; separate answer key; issue-specific comparative source register; two accessible non-depictive SVGs (difference examples table and adab card); updates to Volume III specification/index, A08 README, course dashboard and pending tracker.
+
+### Review gates
+Specialist Hanafi review plus competent review of every non-Hanafi school represented; hadith and printed-source collation; Arabic/Urdu proofreading; neutrality, educational, safeguarding and accessibility review. Drafting is not approval.
+
