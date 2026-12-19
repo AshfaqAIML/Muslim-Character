@@ -73,7 +73,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 
 | Course | Planned volumes | Workspace / current content | Draft progress | Current stage |
 |---|---:|---|---:|---|
-| [B01 — Akhlaq](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/README.md) | 1 | Volume I Chapters 01–05 manuscripts, separate teacher keys, preliminary source registers and ten original SVG visuals; consolidated course outline document created | 5 / 14 | First Urdu editorial drafts; source collation and all review gates pending |
+| [B01 — Akhlaq](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/README.md) | 1 | Volume I Chapters 01–07 manuscripts, separate teacher keys, preliminary source registers and fourteen original SVG visuals; consolidated course outline document created | 7 / 14 | First Urdu editorial drafts; source collation and all review gates pending |
 | B02 — Adab | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B03 — Tazkiyah | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B04 — Worship and Spiritual Discipline | 1 | No manuscript workspace found | 0 / planned | Planned |
@@ -484,3 +484,8 @@ B01 — *Akhlaq: The Islamic Science of Good Character* — consolidated course 
 ## B01 — Chapter 06 update — 19 December 2026
 
 Chapter 06 — *Humility and Self-Respect* — first Urdu editorial manuscript, separate teacher answer key, preliminary Qur'anic/Hadith/classical source register and two original non-depictive SVG visuals committed. B01 first-draft progress: **6/14**. The manuscript distinguishes humility from humiliation, self-respect from arrogance, and confidence from self-contempt; it does not treat abuse or exploitation as something to silently endure. Qur'anic passages are research locators, not verbatim quotations; no unverified Hadith text, number, grading or classical attribution is asserted. Exact printed-edition collation, qualified scholarly review, Urdu/Arabic proofreading, educational and safeguarding review remain open. Next: Chapter 07 — Mercy, Kindness and Compassion.
+
+
+## B01 — Chapter 07 update — 19 December 2026
+
+Chapter 07 — *Mercy, Kindness and Compassion* — first Urdu editorial manuscript, separate teacher answer key, preliminary Qur'anic/Hadith/classical source register and two original non-depictive SVG visuals committed and read-back verified on `main`. B01 first-draft progress: **7/14**. The manuscript covers mercy to children, vulnerable people, family, animals and the environment, while preserving consent, dignity, privacy, safety and boundaries. The hadith topics in the outline (divine mercy report, child-kissing report, camel and thirsty dog reports) are flagged for individual source verification; no unverified wording, number or grading is asserted. Qur'anic references are research locators rather than verbatim quotations. Exact printed-edition collation, qualified scholarly review, Urdu/Arabic proofreading, educational and safeguarding review remain open. Next: Chapter 08 — Justice and Fairness.
