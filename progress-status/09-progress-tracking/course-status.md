@@ -20,9 +20,9 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 11 | A03, A05, A06, A07, YE-01, A02, YE-03, YE-04, YE-05, B01 and B02; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 130 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 11 B02 |
+| Chapter manuscripts across these workspaces | 130 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 12 B02 |
 | Separate chapter answer keys | 118 | One separate answer key is now recorded for each B02 first-draft chapter; other workspace snapshots may have historical count differences |
-| Chapters not yet drafted in these eleven workspaces | 12 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 14 / 14; B02 has 11 / 13 |
+| Chapters not yet drafted in these eleven workspaces | 12 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 14 / 14; B02 has 12 / 13 |
 | Books ready for publication | 0 | All eight manuscript workspaces have open quality or publication gates |
 
 <text> </text>
