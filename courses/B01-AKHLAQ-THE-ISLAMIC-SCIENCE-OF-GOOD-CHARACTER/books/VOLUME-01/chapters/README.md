@@ -1,7 +1,7 @@
 # B01 — Volume I Chapter Index
 
 **Book:** Beautiful Character: Building the Muslim Personality Through Akhlaq  
-**Status:** Chapters 01–09 have first editorial draft packages; Chapters 10–14 remain planned outlines.
+**Status:** Chapters 01–10 have first editorial draft packages; Chapters 11–14 remain planned outlines.
 
 | Chapter | Title | Manuscript | Teacher key | Source register | Status |
 |---|---|---|---|---|---|
@@ -14,11 +14,16 @@
 | 07 | Mercy, Kindness and Compassion | [Manuscript](CHAPTER-07-MERCY-KINDNESS-AND-COMPASSION.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | First Urdu editorial draft; source and reviews pending |
 | 08 | Justice and Fairness | [Manuscript](CHAPTER-08-JUSTICE-AND-FAIRNESS.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | First Urdu editorial draft; source and reviews pending |
 | 09 | Forgiveness and Controlling Anger | [Manuscript](CHAPTER-09-FORGIVENESS-AND-CONTROLLING-ANGER.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | First Urdu editorial draft; source and reviews pending |
-| 10 | Generosity and Helping Others | — | — | — | Outline only |
+| 10 | Generosity and Helping Others | [Manuscript](CHAPTER-10-GENEROSITY-AND-HELPING-OTHERS.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | First Urdu editorial draft; source and reviews pending |
 | 11 | Avoiding Pride, Jealousy and Backbiting | — | — | — | Outline only |
 | 12 | Character in Public and Private | — | — | — | Outline only |
 | 13 | Ethical Decision-Making | — | — | — | Outline only |
 | 14 | Building Good Character Through Daily Practice | — | — | — | Outline only |
+
+## Chapter 10 visuals
+
+- [Generosity forms wheel](visuals/CHAPTER-10-GENEROSITY-FORMS-WHEEL.svg)
+- [Monthly giving plan](visuals/CHAPTER-10-MONTHLY-GIVING-PLAN.svg)
 
 ## Chapter 09 visuals
 
@@ -67,5 +72,5 @@
 
 ## Review status
 
-Chapters 01–09 are initial editorial drafts. For Chapter 03, the Qur'anic passage, Hadith reports and Seerah topics remain research candidates; no individual Hadith or historical report is presented as authenticated. Printed-edition collation, exact report-level takhrij, tafsir/Seerah context checks, qualified scholarly review, Urdu/Arabic proofreading, educational review and safeguarding review remain outstanding. No scholarly approval is implied.
+Chapters 01–10 are initial editorial drafts. For Chapter 03, the Qur'anic passage, Hadith reports and Seerah topics remain research candidates; no individual Hadith or historical report is presented as authenticated. Printed-edition collation, exact report-level takhrij, tafsir/Seerah context checks, qualified scholarly review, Urdu/Arabic proofreading, educational review and safeguarding review remain outstanding. No scholarly approval is implied.
 
