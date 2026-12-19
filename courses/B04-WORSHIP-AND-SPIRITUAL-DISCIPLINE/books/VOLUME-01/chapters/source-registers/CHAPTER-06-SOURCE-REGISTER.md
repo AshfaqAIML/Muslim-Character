@@ -76,3 +76,44 @@ These links are discovery aids only. They do not change any entry's UNVERIFIED s
 | Publication and permissions | Pending | Rights and release checks; no publication clearance currently recorded. |
 
 **Do not change a source status to VERIFIED without documented checking by an appropriate human reviewer.**
+
+## Preliminary online locator spot-check — 19 December 2026
+
+**Scope and limitation:** This is a preliminary comparison of the manuscript's research locators with accessible online text records. It is not collation against the project's selected printed editions, does not establish the preferred Urdu translation, and is not a scholarly grading or interpretation review. **All source-register entries above remain UNVERIFIED.** No entry has been promoted to VERIFIED.
+
+### Qur'anic locator spot-check
+
+| Ref ID | Online text record checked | Preliminary observation | Project status |
+|---|---|---|---|
+| B04-C06-Q01 | Qur'an 13:28 — https://quran.com/ar-rad/28 | The online Arabic and verse context match the chapter's subject: believing hearts and remembrance of Allah. The chapter's cautious explanation does not claim that worldly hardship disappears. | UNVERIFIED — compare the selected Mushaf, Kanz-ul-Iman (if adopted for this course), Khaza'in al-'Irfan and approved tafsir edition. |
+| B04-C06-Q02 | Qur'an 33:41–42 — https://quran.com/en/al-ahzab/41-42 | The passage addresses frequent remembrance and glorification morning and evening, matching the chapter's summary. | UNVERIFIED — compare Arabic, verse boundaries, adopted Urdu translation and tafsir in the selected editions. |
+| B04-C06-Q03 | Qur'an 2:152 — https://quran.com/al-baqarah/152 | The verse joins remembrance of Allah with gratitude, matching the limited point made in the manuscript. | UNVERIFIED — check full context and the selected Urdu translation/tafsir. |
+| B04-C06-Q04 | Qur'an 43:13–14 — https://quran.com/az-zukhruf/13-14 | The travel phrase reproduced in the chapter and visual is part of the passage; verse 14 continues with the return-to-Allah wording. | UNVERIFIED — check the exact orthography against the selected Mushaf and collate the hadith quotation separately. |
+
+### Hadith locator spot-check
+
+| Ref ID | Online locator details observed | Preliminary observation | Project status |
+|---|---|---|---|
+| B04-C06-H01 | Sahih al-Bukhari 6407; Book 80, Hadith 102; narrator Abu Musa — https://sunnah.com/bukhari:6407 | The online Arabic wording corresponds to the living/dead comparison about the one who remembers his Lord and the one who does not. | UNVERIFIED — selected printed Bukhari edition, text, translation and commentary still required. |
+| B04-C06-H02 | Sahih al-Bukhari 7405; Book 97, Hadith 34; narrator Abu Hurayrah — https://sunnah.com/bukhari:7405 | The online text contains the hadith-qudsi wording about Allah's remembrance of the servant who remembers Him. The manuscript correctly treats it separately from H01. | UNVERIFIED — selected printed edition and qualified Sunni Aqidah/Hadith explanation still required. |
+| B04-C06-H03 | Sahih al-Bukhari 6324; Book 80, Hadith 21; narrator Hudhayfah — https://sunnah.com/bukhari:6324 | One report contains both the bedtime wording **بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا** and the waking wording **الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا، وَإِلَيْهِ النُّشُورُ**. Thus the single locator used for both stations is consistent with this online record. | UNVERIFIED — collate both wordings, diacritics, translation and selected printed numbering. |
+| B04-C06-H04 | Riyad as-Salihin 83; Introduction, Hadith 83; narrator Anas — https://sunnah.com/riyadussalihin:83 | The online entry gives the leaving-home wording and attributes its routes to Abu Dawud, al-Tirmidhi and al-Nasa'i; it reports al-Tirmidhi's grading as Hasan. The exact primary-collection book/chapter/number must still be established from the selected editions. | UNVERIFIED — primary-route collation and grading review required. |
+| B04-C06-H05 | Sahih Muslim 1342; Book 15, Hadith 479; narrator Ibn 'Umar — https://sunnah.com/muslim/15/479. Hisn al-Muslim 207 lists the wording and gives the older locator Muslim 2/978 — https://sunnah.com/hisn/208 | The online Sahih Muslim text includes the travel supplication beginning with the quoted Qur'anic phrase. The number 1342 should not be treated as edition-independent; retain collection, book/chapter, narrator and distinctive wording in the final reference. | UNVERIFIED — selected printed Muslim edition and numbering scheme must be declared. |
+| B04-C06-H06 | Sahih Muslim 1345a; Book 15, Hadith 484; narrator Anas ibn Malik — https://sunnah.com/muslim:1345a. Riyad as-Salihin 987; Book 7, Hadith 32 — https://sunnah.com/riyadussalihin:987 | This is a separate Anas-route report containing **آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ**. Add Sahih Muslim 1345a as a specific online locator for the Anas report; do not conflate it with the Ibn 'Umar travel report indexed above as Muslim 1342. | UNVERIFIED — compare the selected Muslim and Riyad editions and their numbering systems. |
+
+### Editorial and reference-control notes
+
+1. The online records support the *provisional locator-to-topic matching* above only. They do not replace the selected printed editions or qualified reviewers.
+2. The Bukhari 6324 wording is a single report covering both sleep and waking. The Urdu rendering of **أَمُوتُ وَأَحْيَا** should receive Arabic/Urdu review so that the literal wording and its sleep/waking meaning are both communicated clearly.
+3. The travel passage and return wording appear in more than one report/route. H05 is the Ibn 'Umar travel supplication record; H06 is the distinct Anas return report. Keep their narrators and source references separate.
+4. No fixed count, timing, reward claim, breath-linked formula, clothing formula, or legal ruling has been verified by this spot-check.
+5. The three classical works listed above remain research leads only. No exact edition, publisher, year, volume, page or section has been established by this pass.
+
+### Still required before any source status changes
+
+- Record the exact publisher, editor/translator, edition, printing and year of the project's selected Mushaf, Urdu translation, tafsir, Sahih al-Bukhari, Sahih Muslim, Sunan and al-Adhkar / classical works.
+- Collate every quoted Arabic phrase and Urdu translation word-for-word against those editions.
+- For Hadith, record the selected edition's book/chapter/number, narrator, chain where required, grading authority and relevant commentary.
+- Obtain the assigned specialist reviews and enter reviewer identity, date and evidence in the project's approved reference records.
+
+**Status rule:** Do not change any entry to VERIFIED on the strength of this online spot-check. A qualified human reviewer must complete and document the selected-edition check under `SOURCE_VERIFICATION_POLICY.md`.
