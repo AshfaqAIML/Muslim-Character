@@ -236,3 +236,15 @@
 - [ ] All human review gates recorded honestly.
 
 **Overall source state: UNVERIFIED.**
+
+
+### B04-CH10-HAN-003 — Contemporary Hanafi teaching reference for Salat al-Tawbah
+
+- **Source type:** Contemporary Hanafi scholarly/educational answer.
+- **Respondent:** Shaykh Faraz Rabbani (SeekersGuidance answer).
+- **Reference:** “Prayer of Repentance: Salat al-Tawba,” dated 18 January 2011.
+- **Potential use:** The answer treats the prayer of repentance as recommended and cites the Abu Dawud/Tirmidhi report; it references Ibn Qudama, *al-Mughni* 1/348 and Ibn Abidin, *Radd al-Muhtar* 2/28 via Shaykh Isma'il al-Nabulsi.
+- **Limitation:** This is a contemporary educational answer, not a substitute for direct verification of the classical printed sources or formal project approval.
+- **Online locator:** https://seekersguidance.org/answers/repentance/prayer-of-repentance-salat-al-tawba/
+- **Verification state:** UNVERIFIED.
+- **Review required:** Qualified Hanafi/Ahl-e-Sunnat jurist; exact printed-source collation.
