@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+  <title id="title">Career Compass — تعلیم اور پیشہ منتخب کرنے کا رہنما</title>
+  <desc id="desc">A non-depictive learning diagram showing five factors to consider in career planning: ethical and lawful boundaries, abilities, interests, values, and community needs with practical circumstances. They guide a flexible responsible direction, not a guaranteed single career.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fb}.panel{fill:#fff;stroke:#26364a;stroke-width:3}.soft{fill:#edf2f8;stroke:#53677f;stroke-width:2}
+      .head{font:700 34px sans-serif;fill:#17283e}.sub{font:400 20px sans-serif;fill:#42546a}
+      .label{font:700 25px sans-serif;fill:#17283e}.body{font:400 18px sans-serif;fill:#33465c}
+      .center{fill:#173b5e;stroke:#0d263f;stroke-width:3}.centerText{font:700 25px sans-serif;fill:#fff}
+      .line{stroke:#53677f;stroke-width:4;fill:none;stroke-linecap:round}.note{font:400 17px sans-serif;fill:#4c5d70}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="860" rx="28"/>
+  <text class="head" x="600" y="58" text-anchor="middle" direction="rtl">پیشہ ورانہ سمت کا رہنما</text>
+  <text class="sub" x="600" y="94" text-anchor="middle">Career Compass · ایک سوچنے کا طریقہ، حتمی فیصلہ نہیں</text>
+
+  <rect class="panel" x="385" y="135" width="430" height="112" rx="20"/>
+  <text class="label" x="600" y="178" text-anchor="middle" direction="rtl">جائز حدود اور دیانت</text>
+  <text class="body" x="600" y="211" text-anchor="middle" direction="rtl">کام کی نوعیت، حقوق، امانت اور شرعی رہنمائی</text>
+
+  <rect class="soft" x="75" y="310" width="300" height="142" rx="18"/>
+  <text class="label" x="225" y="350" text-anchor="middle" direction="rtl">صلاحیت اور ہنر</text>
+  <text class="body" x="225" y="385" text-anchor="middle" direction="rtl">میں کیا جانتا ہوں؟</text>
+  <text class="body" x="225" y="414" text-anchor="middle" direction="rtl">کیا سیکھ سکتا ہوں؟</text>
+
+  <rect class="soft" x="825" y="310" width="300" height="142" rx="18"/>
+  <text class="label" x="975" y="350" text-anchor="middle" direction="rtl">دلچسپی اور تجسس</text>
+  <text class="body" x="975" y="385" text-anchor="middle" direction="rtl">مجھے کس کام میں رغبت ہے؟</text>
+  <text class="body" x="975" y="414" text-anchor="middle" direction="rtl">کس مسئلے پر سیکھنا چاہتا ہوں؟</text>
+
+  <rect class="soft" x="75" y="525" width="300" height="142" rx="18"/>
+  <text class="label" x="225" y="565" text-anchor="middle" direction="rtl">اقدار اور ذمہ داریاں</text>
+  <text class="body" x="225" y="600" text-anchor="middle" direction="rtl">میرے اصول اور ترجیحات کیا ہیں؟</text>
+  <text class="body" x="225" y="629" text-anchor="middle" direction="rtl">کن حقوق کا خیال رکھنا ہے؟</text>
+
+  <rect class="soft" x="825" y="525" width="300" height="142" rx="18"/>
+  <text class="label" x="975" y="565" text-anchor="middle" direction="rtl">معاشرتی ضرورت</text>
+  <text class="body" x="975" y="600" text-anchor="middle" direction="rtl">لوگوں کو کس خدمت کی ضرورت ہے؟</text>
+  <text class="body" x="975" y="629" text-anchor="middle" direction="rtl">حقیقی مواقع کہاں ہیں؟</text>
+
+  <path class="line" d="M600 247 L600 280 L225 280 L225 310"/>
+  <path class="line" d="M600 247 L600 280 L975 280 L975 310"/>
+  <path class="line" d="M225 452 L225 490 L510 490 L510 540"/>
+  <path class="line" d="M975 452 L975 490 L690 490 L690 540"/>
+
+  <rect class="center" x="410" y="535" width="380" height="150" rx="24"/>
+  <text class="centerText" x="600" y="580" text-anchor="middle" direction="rtl">ذمہ دارانہ اور بامقصد سمت</text>
+  <text class="centerText" x="600" y="617" text-anchor="middle">Flexible direction</text>
+  <text x="600" y="652" text-anchor="middle" style="font:400 17px sans-serif;fill:#e5eef7" direction="rtl">مشورہ، تحقیق اور حالات کا جائزہ</text>
+
+  <rect x="150" y="735" width="900" height="78" rx="18" fill="#e8edf3" stroke="#53677f" stroke-width="2"/>
+  <text class="note" x="600" y="766" text-anchor="middle" direction="rtl">یاد رکھیں: کوئی ایک پیشہ ہر شخص کے لیے لازم یا بہترین نہیں۔</text>
+  <text class="note" x="600" y="793" text-anchor="middle" direction="rtl">صحت، وسائل، خاندان، تربیت اور بدلتے حالات بھی منصوبے کا حصہ ہیں۔</text>
+</svg>
