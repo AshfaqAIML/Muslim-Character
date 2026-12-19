@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1120" viewBox="0 0 1400 1120" role="img" aria-labelledby="title desc">
+  <title id="title">A Balanced Night Prayer Guide — B04 Chapter 08</title>
+  <desc id="desc">A non-depictive flow chart for planning voluntary night prayer. It places obligatory prayer, sleep, health and responsibilities first; then offers an optional, modest two-rak'ah voluntary prayer, keeps Hanafi Witr distinct, and advises adapting or stopping the plan if it causes harm.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f5ef}.card{fill:#fff;stroke:#c5d1cc;stroke-width:2}.soft{fill:#e2eee7;stroke:#78958a;stroke-width:2}.warn{fill:#fff7e8;stroke:#c89b58;stroke-width:2}.ink{fill:#233b36}.muted{fill:#536963}.title{font:700 40px 'Noto Sans Arabic','Noto Sans',sans-serif}.sub{font:23px 'Noto Sans Arabic','Noto Sans',sans-serif}.head{font:700 27px 'Noto Sans Arabic','Noto Sans',sans-serif}.body{font:21px 'Noto Sans Arabic','Noto Sans',sans-serif}.num{font:700 28px 'Noto Sans',sans-serif;fill:#315c4f}.line{stroke:#78958a;stroke-width:4;fill:none;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="1120"/>
+  <text x="700" y="75" text-anchor="middle" class="title ink" direction="rtl">رات کی عبادت — ایک متوازن رہنما</text>
+  <text x="700" y="120" text-anchor="middle" class="sub muted" direction="rtl">نفل عبادت کے ساتھ فرض، صحت، نیند اور حقوق کا خیال</text>
+
+  <rect x="160" y="165" width="1080" height="135" rx="22" class="soft"/>
+  <text x="700" y="215" text-anchor="middle" class="head ink" direction="rtl">پہلے بنیادی حقوق محفوظ کریں</text>
+  <text x="700" y="260" text-anchor="middle" class="body muted" direction="rtl">فرض نماز · مناسب نیند · صحت · تعلیم / کام · اہلِ خانہ کے حقوق</text>
+
+  <path class="line" d="M700 300 V345"/>
+  <rect x="160" y="345" width="1080" height="130" rx="22" class="card"/>
+  <circle cx="250" cy="410" r="32" class="soft"/><text x="250" y="420" text-anchor="middle" class="num">1</text>
+  <text x="1125" y="395" text-anchor="end" class="head ink" direction="rtl">اپنے حالات کا جائزہ</text>
+  <text x="1125" y="435" text-anchor="end" class="body muted" direction="rtl">کیا آج مناسب نیند اور فجر کا وقت محفوظ ہے؟</text>
+
+  <path class="line" d="M700 475 V520"/>
+  <rect x="160" y="520" width="1080" height="130" rx="22" class="card"/>
+  <circle cx="250" cy="585" r="32" class="soft"/><text x="250" y="595" text-anchor="middle" class="num">2</text>
+  <text x="1125" y="570" text-anchor="end" class="head ink" direction="rtl">اختیاری طور پر دو رکعت نفل</text>
+  <text x="1125" y="610" text-anchor="end" class="body muted" direction="rtl">قابلِ عمل رات منتخب کریں؛ یہ کوئی لازمی ہدف نہیں۔</text>
+
+  <path class="line" d="M700 650 V695"/>
+  <rect x="160" y="695" width="1080" height="130" rx="22" class="card"/>
+  <circle cx="250" cy="760" r="32" class="soft"/><text x="250" y="770" text-anchor="middle" class="num">3</text>
+  <text x="1125" y="745" text-anchor="end" class="head ink" direction="rtl">حنفی وتر کو الگ رکھیں</text>
+  <text x="1125" y="785" text-anchor="end" class="body muted" direction="rtl">وتر حنفی فقہ میں واجب اور تین رکعت ہے؛ تفصیل A08 میں۔</text>
+
+  <path class="line" d="M700 825 V870"/>
+  <rect x="160" y="870" width="1080" height="130" rx="22" class="warn"/>
+  <circle cx="250" cy="935" r="32" fill="#fff" stroke="#c89b58" stroke-width="2"/><text x="250" y="945" text-anchor="middle" class="num">4</text>
+  <text x="1125" y="920" text-anchor="end" class="head ink" direction="rtl">ضرر یا تھکن ہو تو معمول بدلیں</text>
+  <text x="1125" y="960" text-anchor="end" class="body muted" direction="rtl">نیند، صحت یا فرض ذمہ داری متاثر ہو تو رک جائیں یا آرام کریں۔</text>
+
+  <text x="700" y="1065" text-anchor="middle" class="sub muted" direction="rtl">نجی تجربہ اختیاری ہے؛ کسی کو جگانے یا ریکارڈ جمع کرانے پر مجبور نہ کریں۔</text>
+</svg>
