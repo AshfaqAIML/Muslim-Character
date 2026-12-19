@@ -20,9 +20,9 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 10 | A03, A05, A06, A07, YE-01, A02, YE-03, YE-04, YE-05 and B01; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 109 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 5 B01 |
+| Chapter manuscripts across these workspaces | 109 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 8 B01 |
 | Separate chapter answer keys | 109 | Matching the 109 current chapter manuscripts |
-| Chapters not yet drafted in these ten workspaces | 19 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 5 / 14 |
+| Chapters not yet drafted in these ten workspaces | 19 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 8 / 14 |
 | Books ready for publication | 0 | All eight manuscript workspaces have open quality or publication gates |
 
 <text> </text>
@@ -489,3 +489,8 @@ Chapter 06 — *Humility and Self-Respect* — first Urdu editorial manuscript, 
 ## B01 — Chapter 07 update — 19 December 2026
 
 Chapter 07 — *Mercy, Kindness and Compassion* — first Urdu editorial manuscript, separate teacher answer key, preliminary Qur'anic/Hadith/classical source register and two original non-depictive SVG visuals committed and read-back verified on `main`. B01 first-draft progress: **7/14**. The manuscript covers mercy to children, vulnerable people, family, animals and the environment, while preserving consent, dignity, privacy, safety and boundaries. The hadith topics in the outline (divine mercy report, child-kissing report, camel and thirsty dog reports) are flagged for individual source verification; no unverified wording, number or grading is asserted. Qur'anic references are research locators rather than verbatim quotations. Exact printed-edition collation, qualified scholarly review, Urdu/Arabic proofreading, educational and safeguarding review remain open. Next: Chapter 08 — Justice and Fairness.
+
+
+## B01 — Chapter 08 update — 19 December 2026
+
+Chapter 08 — *Justice and Fairness* — first Urdu editorial manuscript, separate teacher answer key, preliminary Qur'anic/Hadith/classical source register and two original non-depictive SVG visuals committed to `main`. B01 first-draft progress: **8/14**. The manuscript follows the approved outline: justice as a personal duty, fairness to one's own children and students, impartial grading and decisions, and justice even when costly or involving an opponent. Qur'anic references (4:135, 5:8, 16:90 and 57:25 as a possible extension) are research locators, not verbatim quotations. No unverified Hadith text, number, grading or classical attribution is asserted. Exact printed-edition collation, qualified scholarly review, Urdu/Arabic proofreading, educational and safeguarding review remain open. Next: Chapter 09 — Forgiveness and Controlling Anger.
