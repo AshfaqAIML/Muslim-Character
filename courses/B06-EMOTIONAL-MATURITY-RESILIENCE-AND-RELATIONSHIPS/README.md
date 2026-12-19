@@ -172,3 +172,18 @@ This chapter presents faith, meaning, skills and people as a modern four-part te
 - [Personal help resources template (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-11-PERSONAL-HELP-RESOURCES-TEMPLATE.svg)
 
 The chapter distinguishes ordinary emotional experiences from persistent, severe or impairing concerns that may warrant professional assessment, and immediate danger requiring urgent local help. It does not diagnose, prescribe, or treat spiritual support as a replacement for care. The personal help card is optional and private; local resource details require current official verification.
+
+
+## Chapter 12 — Building Supportive Muslim Communities
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-12-BUILDING-SUPPORTIVE-MUSLIM-COMMUNITIES.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Community support network map (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-12-COMMUNITY-SUPPORT-NETWORK-MAP.svg)
+- [Inclusive community action plan (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-12-INCLUSIVE-COMMUNITY-ACTION-PLAN.svg)
+
+The chapter maps the mosque, study circle and family as distinct community settings; introduces safe, growth and service circles; and asks learners to calendar one feasible community-builder action. Personal maps remain private. Support is consent-based and bounded; teachers and peers do not replace qualified professional or safeguarding services. All sources remain UNVERIFIED and review gates remain open.
+
+## B06 first-draft status
+
+B06 has **12/12 initial chapter packages**: twelve Urdu-first manuscripts, twelve separate teacher keys, twelve preliminary source registers and twenty-four original SVG visuals. This is completion of the initial editorial package sequence only. Source collation, qualified scholarly and educational/psychological review, Urdu/Arabic proofreading, editorial, accessibility and safeguarding review remain outstanding. D-03 and D-04 remain owner decisions; no publication clearance is claimed.
