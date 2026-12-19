@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B04
 
-This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–08 have initial editorial packages; Chapters 09–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
+This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–09 have initial editorial packages; Chapters 10–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - Core textbook: *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A03 and A08
-- Status: **Initial editorial packages drafted — 8/12 chapters; source and review gates open**
+- Status: **Initial editorial packages drafted — 9/12 chapters; source and review gates open**
 
 ## Chapter production status
 
@@ -43,7 +43,7 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - [Chapter 05 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
 - Chapter 05 visuals: du'a manners card and private notebook guide.
 
-**Next chapter:** Chapter 06 — *Dhikr and Remembrance.*
+**Next chapter:** Chapter 10 — *Worship During Difficult Times.*
 
 ## How to write a chapter here
 
@@ -85,3 +85,14 @@ Chapter 07 is an initial Urdu-first editorial package only. All source leads rem
 - [Sleep-Worship Schedule (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-08-SLEEP-WORSHIP-SCHEDULE.svg)
 
 Chapter 08 is an initial Urdu-first editorial package only. All Qur'anic, Hadith and fiqh source leads remain UNVERIFIED pending selected printed editions and qualified review. The last-third narration requires specialist Sunni Aqidah review; Hanafi Witr details are referred to A08. The two-week voluntary practice must not compromise sleep, health, Fajr or other rights. No scholarly approval or publication clearance is claimed.
+
+
+## Chapter 09 package
+
+- [Chapter 09 manuscript — Gratitude and Consistency](books/VOLUME-01/chapters/CHAPTER-09-GRATITUDE-AND-CONSISTENCY.md)
+- [Chapter 09 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Chapter 09 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Consistency System Card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-09-CONSISTENCY-SYSTEM-CARD.svg)
+- [Gratitude Increase Journal (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-09-GRATITUDE-INCREASE-JOURNAL.svg)
+
+Chapter 09 is an initial Urdu-first editorial package only. Qur'anic, Hadith and classical leads remain UNVERIFIED pending selected printed-edition collation and qualified review. The outline's “three blessings” phrase and “pecking bird” simile remain source queries; they are not repeated as authenticated evidence. The one-month practice is optional, private and adaptable, and it neither creates a new obligation nor grades spiritual worth.
