@@ -407,14 +407,14 @@ Current production state after Chapter 01 package creation:
 - Volume specification: present.
 - Individual chapter outlines: 12 / 12 present.
 - Consolidated course outline document: present and maintained.
-- Chapter manuscripts: 2 / 12.
-- Separate teacher answer keys: 2 / 12.
-- Preliminary chapter source registers: 2 / 12; all entries UNVERIFIED.
-- Original SVG visuals: 4 / 24.
-- Chapter 01–02 outlines, course README and chapter index: updated.
+- Chapter manuscripts: 3 / 12.
+- Separate teacher answer keys: 3 / 12.
+- Preliminary chapter source registers: 3 / 12; all entries UNVERIFIED.
+- Original SVG visuals: 6 / 24.
+- Chapter 01–03 outlines, course README and chapter index: updated.
 - Source collation and all human review gates: pending.
 
-**Next authorised production task:** B05 — Chapter 03, *Belonging to the Ummah.* Re-open its exact outline, source framework and cross-course boundaries before drafting.
+**Next authorised production task:** B05 — Chapter 04, *Confidence Without Arrogance.* Re-open its exact outline, source framework and cross-course boundaries before drafting.
 
 
 ## Chapter 02 implementation update — 19 December 2026
@@ -424,3 +424,12 @@ Chapter 02 — *Human Purpose and Personal Responsibility* — now has its initi
 The manuscript follows the approved three-topic outline: worship, amanah and the test of deeds; translating purpose into a personal mission, gifts and near-/long-term goals; and responsible action within the limits of human agency and divine decree. It distinguishes the direct wording of Qur'an 51:56 (worship) from the broader pedagogical theme of knowing Allah; it does not present “knowing” as a literal phrase in the verse. The treatment of amanah (33:72), khalifah (2:30), the test of deeds (67:2), and capacity/accountability (2:286) remains explicitly subject to tafsir and scholarly review. The responsibility section avoids blaming people for abuse, illness, disability, injustice or circumstances outside their control. The personal mission and goals task is flexible, private and not a new religious obligation.
 
 Chapter 02 source leads: Qur'an 51:56, 2:30, 33:72, 67:2 and 2:286; Sahih al-Bukhari 893 (online locator). Every entry remains UNVERIFIED pending selected print-edition collation and qualified Tafsir/Hadith review. No Arabic quotation or word-for-word Urdu translation has been inserted. Qualified Sunni Hanafi/Ahl-e-Sunnat, educational, Urdu/Arabic, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions.
+
+
+## Chapter 03 implementation update — 19 December 2026
+
+Chapter 03 — *Belonging to the Ummah* — now has its initial Urdu-first manuscript, separate teacher answer key, preliminary source register, Ummah Body Diagram SVG and Service Placement Worksheet SVG committed to `main`. B05's initial editorial package count is **3/12**: three manuscripts, three separate teacher answer keys, three preliminary source registers and six visuals.
+
+The manuscript follows the approved three-topic outline: Ummah identity and its rights/duties; local mosque/community, national and global relationships; and finding a suitable service role through ability and need. It treats Qur'an 3:110 with its stated conditions (belief in Allah, encouraging good and restraining wrong) and reads Qur'an 49:10 in the justice/reconciliation context of 49:9. Sahih Muslim 2585 (the supporting-structure analogy) is kept distinct from 2586a (the one-body analogy). The text does not use Ummah unity to justify blind loyalty, coercion or injustice.
+
+The community-service task is age-appropriate, safe and voluntary. It includes alternatives where a learner cannot safely participate, and protects the privacy and dignity of service recipients. Qur'anic leads (3:110, 3:103, 49:10, 49:13) and Hadith leads (Muslim 2585 and 2586a) remain UNVERIFIED pending selected printed Mushaf, Kanz-ul-Iman, Hadith-edition and tafsir collation. No Arabic quotation or word-for-word Urdu translation has been inserted. Qualified scholarly, educational, Urdu/Arabic, accessibility and safeguarding review remains open. D-03/D-04 remain owner decisions.
