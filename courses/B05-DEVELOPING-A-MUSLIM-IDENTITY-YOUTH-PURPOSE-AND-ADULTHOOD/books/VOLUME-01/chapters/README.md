@@ -2,7 +2,7 @@
 
 **Book:** *Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence*  
 **Course:** B05 — Developing a Muslim Identity: Youth, Purpose and Adulthood  
-**Status:** Chapters 01–04 have initial editorial packages. Chapters 05–12 remain planned. Source collation and all human review gates remain open.
+**Status:** Chapters 01–05 have initial editorial packages. Chapters 06–12 remain planned. Source collation and all human review gates remain open.
 
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
@@ -10,7 +10,7 @@
 | 02 | Human Purpose and Personal Responsibility. | [Manuscript](CHAPTER-02-HUMAN-PURPOSE-AND-PERSONAL-RESPONSIBILITY.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Purpose-to-mission ladder](visuals/CHAPTER-02-PURPOSE-TO-MISSION-LADDER.svg) · [Goals worksheet](visuals/CHAPTER-02-GOALS-WORKSHEET.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 03 | Belonging to the Ummah. | [Manuscript](CHAPTER-03-BELONGING-TO-THE-UMMAH.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Ummah body diagram](visuals/CHAPTER-03-UMMAH-BODY-DIAGRAM.svg) · [Service placement worksheet](visuals/CHAPTER-03-SERVICE-PLACEMENT-WORKSHEET.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 04 | Confidence Without Arrogance. | [Manuscript](CHAPTER-04-CONFIDENCE-WITHOUT-ARROGANCE.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Confidence foundations diagram](visuals/CHAPTER-04-CONFIDENCE-FOUNDATIONS-DIAGRAM.svg) · [Praise-criticism response card](visuals/CHAPTER-04-PRAISE-CRITICISM-RESPONSE-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 05 | Friendship and Peer Pressure. | — | — | — | — | Planned — outline only |
+| 05 | Friendship and Peer Pressure. | [Manuscript](CHAPTER-05-FRIENDSHIP-AND-PEER-PRESSURE.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Friendship audit sheet](visuals/CHAPTER-05-FRIENDSHIP-AUDIT-SHEET.svg) · [Refusal scripts card](visuals/CHAPTER-05-REFUSAL-SCRIPTS-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 06 | Making Difficult Decisions. | — | — | — | — | Planned — outline only |
 | 07 | Education and Career Aspirations. | — | — | — | — | Planned — outline only |
 | 08 | Personal Discipline and Time Management. | — | — | — | — | Planned — outline only |
@@ -35,6 +35,11 @@ Chapter 03's five files are initial editorial resources. The manuscript treats Q
 ## Chapter 04 package and review note
 
 Chapter 04's five files are initial editorial resources. Qur'anic and Hadith leads remain UNVERIFIED pending selected printed-source collation and qualified Tafsir/Hadith review. The working interpretation of the outline's “equal-scale hadith's counsel” is explicitly provisional: Bukhari 6162 and Muslim 2564c are research leads only. The one-week praise-and-criticism activity is optional, private and non-diagnostic. Humility is not a reason to accept humiliation, harassment or unsafe conduct.
+
+
+## Chapter 05 package and review note
+
+Chapter 05's five files are initial editorial resources. Qur'anic, Hadith, classical and academic leads remain UNVERIFIED pending selected printed-source collation and qualified review. The two close-companion reports remain distinct in the register: Bukhari 2101 (musk seller/blacksmith comparison) and Abu Dawud 4833 / Tirmidhi 2378 (close-friend influence). The friendship audit and three-refusal-lines activity are private, optional and non-diagnostic; no friend names or private messages should be collected. Refusal and exit guidance prioritises safety and trusted adult support for minors.
 
 ## Folder structure
 
