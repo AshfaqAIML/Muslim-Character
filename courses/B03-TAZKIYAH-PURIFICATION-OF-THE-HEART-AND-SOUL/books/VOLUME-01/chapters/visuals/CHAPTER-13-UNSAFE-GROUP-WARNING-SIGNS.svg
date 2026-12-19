@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Warning signs in unsafe spiritual groups</title><desc id="desc">A safeguarding card showing patterns that merit concern: unquestioning obedience, isolation from safe support, threats or forced secrecy, coercive financial demands, boundary violations and claims of immunity from accountability. It recommends speaking to a safe trusted adult and appropriate safeguarding services rather than confronting an unsafe leader alone.</desc>
+<rect width="1200" height="900" rx="28" fill="#f7f5ef"/>
+<text x="600" y="68" text-anchor="middle" font-family="sans-serif" font-size="37" font-weight="700" fill="#243447">WARNING SIGNS: WHEN TO SEEK HELP</text>
+<text x="600" y="111" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#526273">A pattern of coercion matters — one rumour is not proof</text>
+<g font-family="sans-serif">
+<rect x="100" y="145" width="1000" height="560" rx="22" fill="#ffffff" stroke="#c8cfd3" stroke-width="2"/>
+<g fill="#8b3028" font-size="26" font-weight="700">
+<text x="150" y="220">!</text><text x="150" y="294">!</text><text x="150" y="368">!</text><text x="150" y="442">!</text><text x="150" y="516">!</text><text x="150" y="590">!</text><text x="150" y="664">!</text>
+</g>
+<g fill="#243447" font-size="21">
+<text x="210" y="220">Demands for unquestioning obedience or immunity from questions</text>
+<text x="210" y="294">Pressure to cut off safe family, friends or independent advice</text>
+<text x="210" y="368">Threats, forced secrecy or punishment for raising concerns</text>
+<text x="210" y="442">Financial demands backed by fear, shame or spiritual threats</text>
+<text x="210" y="516">Inappropriate contact, sexual demands or other boundary violations</text>
+<text x="210" y="590">Claims that dreams or status cancel duties and people's rights</text>
+<text x="210" y="664">No safe complaint route or retaliation against those who speak up</text>
+</g>
+<rect x="100" y="735" width="1000" height="105" rx="20" fill="#f7e5e2" stroke="#c7847b" stroke-width="2"/>
+<text x="600" y="776" text-anchor="middle" font-size="23" font-weight="700" fill="#8b3028">DO NOT CONFRONT A POTENTIALLY UNSAFE PERSON ALONE.</text>
+<text x="600" y="811" text-anchor="middle" font-size="19" fill="#69342f">Speak to a trusted safe adult or safeguarding contact; seek urgent help if in danger.</text>
+<text x="600" y="875" text-anchor="middle" font-size="18" fill="#526273">Support and evidence-based assessment are more useful than labels or rumours.</text>
+</g></svg>
