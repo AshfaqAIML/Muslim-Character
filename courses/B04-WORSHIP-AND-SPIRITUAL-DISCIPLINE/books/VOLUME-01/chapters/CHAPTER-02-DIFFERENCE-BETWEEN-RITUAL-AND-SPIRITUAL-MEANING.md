@@ -1,11 +1,11 @@
-# Chapter 02 — The Difference Between Ritual and Spiritual Meaning.
+# The Difference Between Ritual and Spiritual Meaning.
 
 **Course:** B04 — Worship and Spiritual Discipline  
 **Book:** *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*  
 **School:** School B — Character, Spirituality and Personal Development  
 **Learner range:** 11–25 (developmental adaptation required)  
 **Draft status:** Initial Urdu-first editorial manuscript — not source-verified, not scholar-approved, and not publication-ready  
-**Sequence:** Chapter 02 of 12
+**Chapter number:** 02 of 12
 
 ---
 
