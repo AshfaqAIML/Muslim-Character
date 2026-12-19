@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** A02 and B01
 - **Primary discipline:** Youth Tarbiyah and personal development
-- **Course status:** Initial editorial production underway — Chapters 01–10 of 12 have initial editorial packages; source collation and reviews pending
+- **Course status:** Initial editorial production underway — Chapters 01–11 of 12 have initial editorial packages; source collation and reviews pending
 
 ## Course Description
 
@@ -117,3 +117,8 @@ Chapters 01–09 now have initial Urdu-first manuscripts, separate teacher answe
 ## Production status update — 19 December 2026
 
 Chapters 01–10 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and twenty original non-depictive SVG visuals in total. B05 progress is **10/12 chapter packages**. Chapter 10 addresses staged independence, a private accountability ledger and gradually assumed adult responsibilities. It avoids rigid age or gender assumptions and preserves the course boundaries with A08, B04, D07 and the School C family courses. All source leads remain UNVERIFIED pending printed-source collation and qualified review. Educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. **Next: Chapter 11 — Digital Identity and Social Pressure.**
+
+
+## Production status update — 19 December 2026
+
+Chapters 01–11 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and twenty-two original non-depictive SVG visuals in total. B05 progress is **11/12 chapter packages**. Chapter 11 addresses digital identity, comparison, gratitude and values-aligned online presence. Its audit is private and optional and does not require an account disclosure. Detailed adab remains with B02 and technical digital ethics remains with D05. All religious and educational leads remain UNVERIFIED pending source collation and qualified review. Educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. **Next: Chapter 12 — Preparing for Responsible Adulthood.**
