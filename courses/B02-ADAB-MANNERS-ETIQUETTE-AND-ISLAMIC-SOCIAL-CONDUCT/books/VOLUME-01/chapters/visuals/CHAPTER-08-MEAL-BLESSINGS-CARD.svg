@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Meal Gratitude and Cleanliness Card</title><desc id="desc">A reminder to appreciate food, reduce waste, share considerately and leave the eating area clean.</desc>
+<rect width="1200" height="800" rx="36" fill="#f2f5ef"/><path d="M0 0H1200V170H0Z" fill="#315c50"/>
+<text x="600" y="83" text-anchor="middle" font-family="Arial,sans-serif" font-size="43" font-weight="700" fill="#fff">نعمت کی قدر، صفائی کے ساتھ</text>
+<text x="600" y="126" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#e2eee5">GRATITUDE • CARE • CLEANLINESS</text>
+<g font-family="Arial,sans-serif">
+<g transform="translate(105 225)"><circle cx="80" cy="70" r="62" fill="#dce9dd" stroke="#6e9878" stroke-width="4"/><path d="M50 70l20 22 43-48" fill="none" stroke="#315c50" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><text x="80" y="175" text-anchor="middle" font-size="28" font-weight="700" fill="#24483f">شکرگزاری</text><text x="80" y="216" text-anchor="middle" font-size="20" fill="#52645c">Appreciate</text></g>
+<g transform="translate(365 225)"><circle cx="80" cy="70" r="62" fill="#f2e8d4" stroke="#c4a56d" stroke-width="4"/><path d="M48 92h64M60 72h40M70 52h20" stroke="#765a2c" stroke-width="8" stroke-linecap="round"/><text x="80" y="175" text-anchor="middle" font-size="28" font-weight="700" fill="#654b27">ضیاع کم کریں</text><text x="80" y="216" text-anchor="middle" font-size="20" fill="#725b36">Reduce waste</text></g>
+<g transform="translate(625 225)"><circle cx="80" cy="70" r="62" fill="#e5eaf1" stroke="#8296b1" stroke-width="4"/><path d="M45 76q35-45 70 0q-35 45-70 0Z" fill="none" stroke="#405d7a" stroke-width="7"/><circle cx="80" cy="76" r="10" fill="#405d7a"/><text x="80" y="175" text-anchor="middle" font-size="28" font-weight="700" fill="#334d6b">دوسروں کا لحاظ</text><text x="80" y="216" text-anchor="middle" font-size="20" fill="#526984">Consider others</text></g>
+<g transform="translate(885 225)"><circle cx="80" cy="70" r="62" fill="#e9e2ee" stroke="#9a86aa" stroke-width="4"/><path d="M52 55h56l-6 54H58Z M64 45h32" fill="none" stroke="#69527b" stroke-width="7" stroke-linejoin="round"/><text x="80" y="175" text-anchor="middle" font-size="28" font-weight="700" fill="#554267">صفائی</text><text x="80" y="216" text-anchor="middle" font-size="20" fill="#665777">Clean up</text></g>
+</g>
+<rect x="105" y="555" width="990" height="135" rx="22" fill="#fff" stroke="#9aaf9e" stroke-width="3"/>
+<text x="600" y="610" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#24483f">ہر شخص کی صحت، ضرورت اور عزت کا احترام کریں۔</text>
+<text x="600" y="652" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#52645c">Do not force anyone to eat, finish a plate or disclose private health information.</text>
+</svg>
