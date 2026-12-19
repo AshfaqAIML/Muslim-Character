@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B04
 
-This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–04 have initial editorial packages; Chapters 05–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
+This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–05 have initial editorial packages; Chapters 06–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - Core textbook: *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A03 and A08
-- Status: **Initial editorial packages drafted — 4/12 chapters; source and review gates open**
+- Status: **Initial editorial packages drafted — 5/12 chapters; source and review gates open**
 
 ## Chapter production status
 
@@ -38,8 +38,12 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - [Chapter 04 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
 - [Chapter 04 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
 - Chapter 04 visuals: fasting training pyramid and voluntary fasts calendar.
+- [Chapter 05 manuscript](books/VOLUME-01/chapters/CHAPTER-05-DUA-SUPPLICATION-AND-DEPENDENCE-ON-ALLAH.md)
+- [Chapter 05 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Chapter 05 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- Chapter 05 visuals: du'a manners card and private notebook guide.
 
-**Next chapter:** Chapter 05 — *Dua: Supplication and Dependence on Allah.*
+**Next chapter:** Chapter 06 — *Dhikr and Remembrance.*
 
 ## How to write a chapter here
 
