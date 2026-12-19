@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1100" viewBox="0 0 1400 1100" role="img" aria-labelledby="title desc">
+  <title id="title">استخارہ — خیر طلب کرنے کی رہنمائی</title>
+  <desc id="desc">اردو guide card جس میں استخارہ کا بنیادی مفہوم، دعا کا خلاصہ، تحقیق اور مشورے کی اہمیت، خواب لازمی نہ ہونے اور استخارہ سے حرام کو حلال نہ سمجھنے کی یاد دہانی ہے۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fb}.panel{fill:#fff;stroke:#cbd5e1;stroke-width:2}
+      .blue{fill:#e8f1fb;stroke:#4c78a8;stroke-width:3}.green{fill:#eaf5ef;stroke:#4e8b68;stroke-width:3}
+      .amber{fill:#fff4df;stroke:#bd8b35;stroke-width:3}.red{fill:#fcecec;stroke:#b85a5a;stroke-width:3}
+      .head{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:40px;font-weight:700;fill:#172536}
+      .sub{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:29px;fill:#203146}
+      .body{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:23px;fill:#263548}
+      .small{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:20px;fill:#394b60}
+      .latin{font-family:Arial,sans-serif;font-size:18px;fill:#425466}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="1100"/>
+  <text x="700" y="68" text-anchor="middle" class="head">استخارہ — خیر طلب کرنے کی دعا</text>
+  <text x="700" y="110" text-anchor="middle" class="latin">Istikhara is a prayer for seeking what is good</text>
+
+  <rect x="90" y="150" width="1220" height="160" rx="22" class="blue"/>
+  <text x="700" y="205" text-anchor="middle" class="sub">استخارہ کا مقصد</text>
+  <text x="700" y="255" text-anchor="middle" class="body">اللہ سے اپنے دین، زندگی اور انجام کے لیے خیر طلب کرنا</text>
+  <text x="700" y="288" text-anchor="middle" class="small">نہ مستقبل کی خبر، نہ فیصلہ کرنے سے فرار</text>
+
+  <rect x="90" y="340" width="1220" height="320" rx="22" class="green"/>
+  <text x="700" y="395" text-anchor="middle" class="sub">دعا کے بنیادی مطالبات — مفہوم</text>
+  <text x="700" y="455" text-anchor="middle" class="body">اگر یہ معاملہ میرے لیے بہتر ہے تو اسے مقدر فرما</text>
+  <text x="700" y="510" text-anchor="middle" class="body">اسے آسان اور بابرکت بنا</text>
+  <text x="700" y="565" text-anchor="middle" class="body">اگر یہ نقصان دہ ہے تو مجھے اس سے دور فرما</text>
+  <text x="700" y="620" text-anchor="middle" class="body">جہاں خیر ہو وہ عطا فرما اور مجھے اس پر راضی کر</text>
+
+  <rect x="90" y="690" width="585" height="220" rx="22" class="blue"/>
+  <text x="382" y="740" text-anchor="middle" class="sub">کیا ساتھ جاری رکھنا ہے؟</text>
+  <text x="382" y="795" text-anchor="middle" class="body">تحقیق اور حقائق کی جانچ</text>
+  <text x="382" y="840" text-anchor="middle" class="body">اہلِ مشورہ سے رائے</text>
+  <text x="382" y="885" text-anchor="middle" class="body">ذمہ دارانہ فیصلہ اور توکل</text>
+
+  <rect x="725" y="690" width="585" height="220" rx="22" class="amber"/>
+  <text x="1017" y="740" text-anchor="middle" class="sub">کیا لازمی نہیں؟</text>
+  <text x="1017" y="795" text-anchor="middle" class="body">خواب، رنگ یا خاص اشارہ</text>
+  <text x="1017" y="840" text-anchor="middle" class="body">مشورے اور تحقیق کو چھوڑ دینا</text>
+  <text x="1017" y="885" text-anchor="middle" class="body">ہر مشکل سے فوراً بچ جانا</text>
+
+  <rect x="90" y="940" width="1220" height="115" rx="22" class="red"/>
+  <text x="700" y="985" text-anchor="middle" class="sub">یاد رکھیں</text>
+  <text x="700" y="1030" text-anchor="middle" class="body">استخارہ واضح حرام کو حلال نہیں کرتا؛ حکم میں شک ہو تو مستند عالم سے پوچھیں۔</text>
+  <text x="700" y="1085" text-anchor="middle" class="latin">Summary only — exact dua text and fiqh details require qualified verification.</text>
+</svg>
