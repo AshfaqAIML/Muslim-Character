@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B04
 
-This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **no chapter manuscript exists yet**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
+This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapter 01 has an initial editorial package; Chapters 02–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,15 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - Core textbook: *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A03 and A08
-- Status: **Planning document consolidated — 0/12 chapter manuscripts drafted**
+- Status: **Initial editorial package drafted — 1/12 chapters; source and review gates open**
+
+## Chapter production status
+
+- [Volume I chapter index](books/VOLUME-01/chapters/README.md)
+- [Chapter 01 manuscript](books/VOLUME-01/chapters/CHAPTER-01-WORSHIP-AS-A-RELATIONSHIP-WITH-ALLAH.md)
+- [Chapter 01 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Chapter 01 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- Chapter 01 visuals: worship tree diagram and private practice audit sheet.
 
 ## How to write a chapter here
 
