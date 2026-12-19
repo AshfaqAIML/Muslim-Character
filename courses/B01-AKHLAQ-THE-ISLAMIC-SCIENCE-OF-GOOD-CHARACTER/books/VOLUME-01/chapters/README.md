@@ -1,7 +1,7 @@
 # B01 — Volume I Chapter Index
 
 **Book:** Beautiful Character: Building the Muslim Personality Through Akhlaq  
-**Status:** Chapters 01–08 have first editorial draft packages; Chapters 09–14 remain planned outlines.
+**Status:** Chapters 01–09 have first editorial draft packages; Chapters 10–14 remain planned outlines.
 
 | Chapter | Title | Manuscript | Teacher key | Source register | Status |
 |---|---|---|---|---|---|
@@ -13,12 +13,17 @@
 | 06 | Humility and Self-Respect | [Manuscript](CHAPTER-06-HUMILITY-AND-SELF-RESPECT.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | First Urdu editorial draft; source and reviews pending |
 | 07 | Mercy, Kindness and Compassion | [Manuscript](CHAPTER-07-MERCY-KINDNESS-AND-COMPASSION.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | First Urdu editorial draft; source and reviews pending |
 | 08 | Justice and Fairness | [Manuscript](CHAPTER-08-JUSTICE-AND-FAIRNESS.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | First Urdu editorial draft; source and reviews pending |
-| 09 | Forgiveness and Controlling Anger | — | — | — | Outline only |
+| 09 | Forgiveness and Controlling Anger | [Manuscript](CHAPTER-09-FORGIVENESS-AND-CONTROLLING-ANGER.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | First Urdu editorial draft; source and reviews pending |
 | 10 | Generosity and Helping Others | — | — | — | Outline only |
 | 11 | Avoiding Pride, Jealousy and Backbiting | — | — | — | Outline only |
 | 12 | Character in Public and Private | — | — | — | Outline only |
 | 13 | Ethical Decision-Making | — | — | — | Outline only |
 | 14 | Building Good Character Through Daily Practice | — | — | — | Outline only |
+
+## Chapter 09 visuals
+
+- [Anger pause plan](visuals/CHAPTER-09-ANGER-PAUSE-PLAN.svg)
+- [Forgiveness, reconciliation and trust](visuals/CHAPTER-09-FORGIVENESS-RECONCILIATION-TRUST.svg)
 
 ## Chapter 08 visuals
 
@@ -62,6 +67,6 @@
 
 ## Review status
 
-Chapters 01–08 are initial editorial drafts. For Chapter 03, the Qur'anic passage, Hadith reports and Seerah topics remain research candidates; no individual Hadith or historical report is presented as authenticated. Printed-edition collation, exact report-level takhrij, tafsir/Seerah context checks, qualified scholarly review, Urdu/Arabic proofreading, educational review and safeguarding review remain outstanding. No scholarly approval is implied.
+Chapters 01–09 are initial editorial drafts. For Chapter 03, the Qur'anic passage, Hadith reports and Seerah topics remain research candidates; no individual Hadith or historical report is presented as authenticated. Printed-edition collation, exact report-level takhrij, tafsir/Seerah context checks, qualified scholarly review, Urdu/Arabic proofreading, educational review and safeguarding review remain outstanding. No scholarly approval is implied.
 
 - [Chapter 09 manuscript](books/VOLUME-01/chapters/CHAPTER-09-FORGIVENESS-AND-CONTROLLING-ANGER.md) · [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md) · [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md) · [Anger pause plan](books/VOLUME-01/chapters/visuals/CHAPTER-09-ANGER-PAUSE-PLAN.svg) · [Forgiveness, reconciliation and trust](books/VOLUME-01/chapters/visuals/CHAPTER-09-FORGIVENESS-RECONCILIATION-TRUST.svg)
