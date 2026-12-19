@@ -1,4 +1,4 @@
-# Chapter 02 — Teacher Answer Key
+# Teacher Answer Key — The Difference Between Ritual and Spiritual Meaning
 
 **Course:** B04 — Worship and Spiritual Discipline  
 **Chapter:** The Difference Between Ritual and Spiritual Meaning.  
