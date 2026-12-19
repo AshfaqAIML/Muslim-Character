@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B04
 
-This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–05 have initial editorial packages; Chapters 06–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
+This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–06 have initial editorial packages; Chapters 07–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - Core textbook: *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A03 and A08
-- Status: **Initial editorial packages drafted — 5/12 chapters; source and review gates open**
+- Status: **Initial editorial packages drafted — 6/12 chapters; source and review gates open**
 
 ## Chapter production status
 
@@ -52,3 +52,14 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 3. Verify every religious source through the approved register before writing.
 4. Follow the textbook template and editorial style guide.
 5. Submit for educational, editorial and scholarly review — no self-approval.
+
+
+## Chapter 06 package
+
+- [Chapter 06 manuscript — Dhikr and Remembrance](books/VOLUME-01/chapters/CHAPTER-06-DHIKR-AND-REMEMBRANCE.md)
+- [Chapter 06 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Chapter 06 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Day Stations Wheel (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-06-DAY-STATIONS-WHEEL.svg)
+- [Station Wordings Card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-06-STATION-WORDINGS-CARD.svg)
+
+Chapter 06 is an initial Urdu-first editorial package only. All references and daily wording remain UNVERIFIED pending the selected printed editions and qualified human review. No scholarly approval or publication clearance is claimed.
