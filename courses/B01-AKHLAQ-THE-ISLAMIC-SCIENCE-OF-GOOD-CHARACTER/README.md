@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B01
 
-This is the B01 course workspace. Chapters 01–11 now have initial Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapters 12–14 remain at outline stage. The first draft is not scholar-approved or publication-ready.
+This is the B01 course workspace. Chapters 01–12 now have initial Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapters 13–14 remain at outline stage. The first draft is not scholar-approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B01 course workspace. Chapters 01–11 now have initial Urdu editori
 - Core textbook: *Beautiful Character: Building the Muslim Personality Through Akhlaq*
 - Planned volumes: 1 · Planned chapters: 14
 - Target age: 7–25 · Prerequisites: None; A03 recommended
-- Status: **Chapters 01–11 first editorial drafts; 11/14 chapters drafted**
+- Status: **Chapters 01–12 first editorial drafts; 12/14 chapters drafted**
 
 ## Chapter progress
 
@@ -32,6 +32,7 @@ This is the B01 course workspace. Chapters 01–11 now have initial Urdu editori
 - [Chapter 08 manuscript](books/VOLUME-01/chapters/CHAPTER-08-JUSTICE-AND-FAIRNESS.md) · [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md) · [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md) · [Justice decision process](books/VOLUME-01/chapters/visuals/CHAPTER-08-JUSTICE-DECISION-PROCESS.svg) · [Fairness scenarios](books/VOLUME-01/chapters/visuals/CHAPTER-08-FAIRNESS-SCENARIOS.svg)
 - [Chapter 11 manuscript](books/VOLUME-01/chapters/CHAPTER-11-AVOIDING-PRIDE-JEALOUSY-AND-BACKBITING.md) · [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md) · [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md) · [Heart discipline checklist](books/VOLUME-01/chapters/visuals/CHAPTER-11-HEART-DISCIPLINE-CHECKLIST.svg) · [Seven-day tongue-care tracker](books/VOLUME-01/chapters/visuals/CHAPTER-11-SEVEN-DAY-TONGUE-CARE-TRACKER.svg)
 - [Chapter 10 manuscript](books/VOLUME-01/chapters/CHAPTER-10-GENEROSITY-AND-HELPING-OTHERS.md) · [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md) · [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md) · [Generosity forms wheel](books/VOLUME-01/chapters/visuals/CHAPTER-10-GENEROSITY-FORMS-WHEEL.svg) · [Monthly giving plan](books/VOLUME-01/chapters/visuals/CHAPTER-10-MONTHLY-GIVING-PLAN.svg)
+- [Chapter 12 manuscript](books/VOLUME-01/chapters/CHAPTER-12-CHARACTER-IN-PUBLIC-AND-PRIVATE.md) · [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md) · [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md) · [Public/private integrity mirror](books/VOLUME-01/chapters/visuals/CHAPTER-12-PUBLIC-PRIVATE-INTEGRITY-MIRROR.svg) · [Four-week quiet good deed challenge](books/VOLUME-01/chapters/visuals/CHAPTER-12-FOUR-WEEK-QUIET-GOOD-DEED-CHALLENGE.svg)
 - [Chapter 01 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
 - [Chapter 01 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
 
