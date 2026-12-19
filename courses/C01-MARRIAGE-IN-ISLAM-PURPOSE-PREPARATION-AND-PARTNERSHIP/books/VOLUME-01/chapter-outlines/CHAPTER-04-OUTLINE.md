@@ -9,7 +9,7 @@
 - **Volume:** I
 - **Chapter Number:** 4
 - **Target Learner:** 16+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package committed; scholarly, educational, editorial and publication review pending
 
 **Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
@@ -102,3 +102,15 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Initial production record — 20 December 2026
+
+The five-file initial editorial package is committed:
+- [Urdu-first manuscript](../chapters/CHAPTER-04-CHOOSING-A-SPOUSE-AND-COMPATIBILITY.md)
+- [Teacher answer key](../chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Criteria Ladder Diagram](../chapters/visuals/CHAPTER-04-CRITERIA-LADDER-DIAGRAM.svg)
+- [Question Bank for Meetings](../chapters/visuals/CHAPTER-04-QUESTION-BANK-FOR-MEETINGS.svg)
+
+All source entries remain UNVERIFIED. The report about four reasons for marriage is a research lead, not an authenticated quotation in this draft. Qualified Hadith and Hanafi/Ahl-e-Sunnat scholarly review, legal/safeguarding, educational/psychological, Urdu/Arabic, editorial and accessibility review remain open. D-03 and D-04 remain curriculum-owner decisions. This record does not imply scholarly or publication approval.
