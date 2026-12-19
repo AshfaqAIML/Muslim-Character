@@ -479,3 +479,8 @@ Chapter 03 — *The Character of Prophet Muhammad ﷺ* — first Urdu editorial 
 ## B01 — Chapter 01 update
 
 B01 — *Akhlaq: The Islamic Science of Good Character* — consolidated course outline document created after inspecting the project foundation, curriculum architecture, all fourteen B01 chapter outlines, source framework, editorial guide, assessment framework, production workflow and safeguarding policy. Chapter 01 — *What Is Akhlaq?* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed to main. B01 first-draft progress: **1/14**. Qur'anic text/translation collation, specific Hadith selection and takhrij, exact printed-edition/page verification, qualified scholarly review, Urdu/Arabic proofreading, educational and safeguarding review remain open. No scholarly approval or publication readiness is claimed.
+
+
+## B01 — Chapter 06 update — 19 December 2026
+
+Chapter 06 — *Humility and Self-Respect* — first Urdu editorial manuscript, separate teacher answer key, preliminary Qur'anic/Hadith/classical source register and two original non-depictive SVG visuals committed. B01 first-draft progress: **6/14**. The manuscript distinguishes humility from humiliation, self-respect from arrogance, and confidence from self-contempt; it does not treat abuse or exploitation as something to silently endure. Qur'anic passages are research locators, not verbatim quotations; no unverified Hadith text, number, grading or classical attribution is asserted. Exact printed-edition collation, qualified scholarly review, Urdu/Arabic proofreading, educational and safeguarding review remain open. Next: Chapter 07 — Mercy, Kindness and Compassion.
