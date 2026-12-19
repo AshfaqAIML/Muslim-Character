@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 1
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package committed — source collation and human review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial editorial package committed to main.** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals are present. All religious and psychological source leads remain UNVERIFIED; no scholarly, educational, clinical or publication approval is claimed.
 
 ## Chapter Purpose
 
@@ -89,11 +89,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Urdu-first manuscript: Committed — [Chapter 01 manuscript](../chapters/CHAPTER-01-UNDERSTANDING-HUMAN-EMOTIONS.md)
+- Separate teacher answer key: Committed — [Answer key](../chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- Preliminary source register: Committed — [Source register](../chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md); all leads remain UNVERIFIED
+- Visual 1: Committed — [Emotion triangle diagram](../chapters/visuals/CHAPTER-01-EMOTION-TRIANGLE-DIAGRAM.svg)
+- Visual 2: Committed — [Body signals map](../chapters/visuals/CHAPTER-01-BODY-SIGNALS-MAP.svg)
+- Printed-source and research collation: Not started
+- Qualified scholarly review: Not started
+- Psychological/educational review: Not started
+- Editorial and Urdu/Arabic review: Not started
+- Accessibility and safeguarding review: Not started
 - Publication: Not started
 
 ## Editorial Notes
