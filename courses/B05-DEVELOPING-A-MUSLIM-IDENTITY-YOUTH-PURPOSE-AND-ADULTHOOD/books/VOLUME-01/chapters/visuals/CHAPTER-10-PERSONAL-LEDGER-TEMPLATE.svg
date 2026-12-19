@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Personal Ledger Template — ذاتی ذمہ داریوں کا نجی رجسٹر</title>
+  <desc id="desc">An Urdu-first private personal ledger worksheet with columns for a responsibility, current situation, next practical step and suitable support. Categories include study or work, agreed household tasks, a trust or promise, a question requiring knowledge, and health or rest. A footer states the ledger is private, optional and not a devotional scorecard.</desc>
+  <defs>
+    <style>
+      .heading{font:700 34px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#102a43}
+      .sub{font:500 19px "Noto Sans",sans-serif;fill:#486581}
+      .th{font:700 21px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#102a43}
+      .td{font:600 18px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#334e68}
+      .hint{font:500 16px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#526579}
+      .foot{font:700 19px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#243b53}
+    </style>
+  </defs>
+  <rect width="1200" height="900" fill="#f8fafc"/>
+  <rect x="30" y="28" width="1140" height="844" rx="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="600" y="82" text-anchor="middle" class="heading">ذاتی ذمہ داریوں کا رجسٹر</text>
+  <text x="600" y="116" text-anchor="middle" class="sub">Personal ledger • Monthly self-review • نجی منصوبہ بندی</text>
+  <rect x="70" y="150" width="1060" height="72" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+  <text x="1085" y="192" text-anchor="end" class="th">مہینہ / جائزے کی مدت: ______________________</text>
+  <g>
+    <rect x="70" y="255" width="1060" height="455" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+    <rect x="70" y="255" width="1060" height="70" rx="14" fill="#e2e8f0"/>
+    <path d="M365 255 V710 M615 255 V710 M875 255 V710 M70 325 H1130 M70 402 H1130 M70 479 H1130 M70 556 H1130 M70 633 H1130" stroke="#94a3b8" stroke-width="2"/>
+    <text x="1098" y="297" text-anchor="end" class="th">ذمہ داری / مقصد</text>
+    <text x="850" y="297" text-anchor="middle" class="th">موجودہ حالت</text>
+    <text x="490" y="297" text-anchor="middle" class="th">اگلا مناسب قدم</text>
+    <text x="215" y="297" text-anchor="middle" class="th">مدد / مشورہ</text>
+    <text x="1098" y="372" text-anchor="end" class="td">مطالعہ / کام</text>
+    <text x="1098" y="449" text-anchor="end" class="td">گھر کا طے شدہ کام</text>
+    <text x="1098" y="526" text-anchor="end" class="td">امانت / وعدہ</text>
+    <text x="1098" y="603" text-anchor="end" class="td">علمی سوال</text>
+    <text x="1098" y="680" text-anchor="end" class="td">صحت / آرام</text>
+    <g stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 6">
+      <path d="M390 370 H590 M390 447 H590 M390 524 H590 M390 601 H590 M390 678 H590"/>
+      <path d="M640 370 H850 M640 447 H850 M640 524 H850 M640 601 H850 M640 678 H850"/>
+      <path d="M900 370 H1110 M900 447 H1110 M900 524 H1110 M900 601 H1110 M900 678 H1110"/>
+    </g>
+  </g>
+  <rect x="100" y="745" width="1000" height="90" rx="16" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+  <text x="600" y="780" text-anchor="middle" class="foot">یہ رجسٹر نجی اور اختیاری ہے؛ استاد کو جمع کرانا ضروری نہیں۔</text>
+  <text x="600" y="813" text-anchor="middle" class="hint">یہ عبادت یا اخلاص کا اسکور کارڈ نہیں۔ دوسروں کے راز یا حساس تفصیلات درج نہ کریں۔</text>
+</svg>
