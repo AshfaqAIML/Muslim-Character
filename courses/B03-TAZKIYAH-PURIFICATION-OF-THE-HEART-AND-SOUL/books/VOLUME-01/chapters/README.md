@@ -14,6 +14,7 @@
 | 06 — Pride, Envy and Arrogance | [Manuscript](CHAPTER-06-PRIDE-ENVY-AND-ARROGANCE.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Disease/remedy matrix](visuals/CHAPTER-06-DISEASE-AND-REMEDY-MATRIX.svg) · [Humility card](visuals/CHAPTER-06-HUMILITY-KNOWLEDGE-CARD.svg) |
 | 07 — Greed, Attachment and Excess | [Manuscript](CHAPTER-07-GREED-ATTACHMENT-AND-EXCESS.md) | [Key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Attachment thermometer](visuals/CHAPTER-07-ATTACHMENT-THERMOMETER.svg) · [Simplicity practices](visuals/CHAPTER-07-SIMPLICITY-PRACTICES-CARD.svg) |
 | 08 — Patience, Gratitude and Contentment | [Manuscript](CHAPTER-08-PATIENCE-GRATITUDE-AND-CONTENTMENT.md) | [Key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Three virtues stabilisers](visuals/CHAPTER-08-THREE-VIRTUES-STABILISERS.svg) · [Remembrance routine card](visuals/CHAPTER-08-REMEMBRANCE-ROUTINE-CARD.svg) |
+| 09 — Tawakkul and Responsible Effort | [Manuscript](CHAPTER-09-TAWAKKUL-AND-RESPONSIBLE-EFFORT.md) | [Key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Tawakkul-action compass](visuals/CHAPTER-09-TAWAKKUL-ACTION-COMPASS.svg) · [Worry-to-trust worksheet](visuals/CHAPTER-09-WORRY-TO-TRUST-WORKSHEET.svg) |
 
 ## Production rules
 
