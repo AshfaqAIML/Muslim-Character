@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial editorial production underway.** Chapters 01–03 have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and six original SVG visuals. Chapters 04–12 remain outline-only. Source collation and all scholarly, psychological/educational, editorial, accessibility and safeguarding gates remain open; nothing is approved or publication-ready.
+**Status: Initial editorial production underway.** Chapters 01–04 have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and eight original SVG visuals. Chapters 05–12 remain outline-only. Source collation and all scholarly, psychological/educational, editorial, accessibility and safeguarding gates remain open; nothing is approved or publication-ready.
 
 ## Book Identity
 
@@ -61,6 +61,10 @@ Every chapter manuscript must verify its own sources through the approved regist
 ### Chapter 03 — Anger and Self-Control
 
 Chapter 03 now has its Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Anger Protocol Poster; Repair Checklist). B06 first-draft coverage is now **3/12 chapter packages and 6/24 visuals**. The chapter follows the approved sequence on anger's physical signs and triggers, distinct Prophetic reports and their limits, and repair through apology, amends and prevention. The wudu narration in Sunan Abi Dawud 4784 is disclosed as disputed/weak in the online grading record and is not presented as an established or obligatory instruction. All source leads remain UNVERIFIED; qualified scholarly, educational, psychological, Urdu/Arabic, editorial, accessibility and safeguarding review remains open.
+
+### Chapter 04 — Fear, Hope and Worry
+
+Chapter 04 now has its Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Fear Sorting Table; Control Circle Worksheet). B06 first-draft coverage is now **4/12 chapter packages and 8/24 visuals**. The chapter distinguishes protective fear from non-evidence-based catastrophic worry while preserving safety around genuine danger; teaches hope with accountability and sustainable effort; and uses a non-clinical worry/evidence/control-circle activity. The “two wings” image is marked as a teaching metaphor, not a Hadith. It normalises professional help for persistent or impairing worry and records Tele-MANAS 14416 as a current service lead requiring recheck at publication. All sources remain UNVERIFIED; all qualified human review gates remain open.
 
 ## Assessment Structure
 
