@@ -16,7 +16,7 @@ This document consolidates the authoritative B04 course identity, learner profil
 
 It is the working reference to consult before drafting any B04 chapter. The individual chapter-outline files remain the controlling source for each chapter's exact title, purpose, learning objectives, topics, key questions, practical task, visual resources, and assessment plan. This consolidation does not replace or silently revise those files.
 
-**Current manuscript progress: 9 / 12.** B04 has a course architecture, a volume specification and twelve chapter outlines. Chapters 01–09 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and two original SVG visuals each. Chapters 10–12 remain undrafted; source collation and all human review gates remain open.
+**Current manuscript progress: 10 / 12.** B04 has a course architecture, a volume specification and twelve chapter outlines. Chapters 01–09 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and two original SVG visuals each. Chapters 10–12 remain undrafted; source collation and all human review gates remain open.
 
 ## Authority and document hierarchy
 
@@ -576,14 +576,14 @@ Before each chapter:
 - Book specification: present.
 - Chapter outlines: 12 / 12 present.
 - Consolidated course outline document: present and maintained.
-- Chapter manuscripts: 9 / 12 (Chapters 01–09 initial Urdu editorial drafts).
-- Separate chapter answer keys: 9 / 12 (Chapters 01–09).
-- Chapter-specific preliminary source registers: 9 / 12 (Chapters 01–09; all records UNVERIFIED).
-- Chapter SVG visuals: 18 / 24 (two each for Chapters 01–09).
+- Chapter manuscripts: 10 / 12 (Chapters 01–10 initial Urdu editorial drafts).
+- Separate chapter answer keys: 10 / 12 (Chapters 01–10).
+- Chapter-specific preliminary source registers: 10 / 12 (Chapters 01–10; all records UNVERIFIED).
+- Chapter SVG visuals: 20 / 24 (two each for Chapters 01–10).
 - Scholarly, educational, editorial, Urdu/Arabic, accessibility and safeguarding approvals: not recorded.
 - Publication status: not approved; no chapter is represented as publication-ready.
 
-**Next sequential chapter:** Chapter 10 — *Worship During Difficult Times.* Chapters 01–09 have initial editorial packages only. Follow the source-verification and review controls above; online research locators do not constitute printed-source verification or scholarly approval.
+**Next sequential chapter:** Chapter 11 — *Balancing Worship, Family and Work.* Chapters 01–10 have initial editorial packages only. Follow the source-verification and review controls above; online research locators do not constitute printed-source verification or scholarly approval.
 ---
 
 ## Source documents consolidated
@@ -632,3 +632,12 @@ Chapter 08 — **Night Worship and Personal Devotion** — has an initial Urdu-f
 Chapter 09 — **Gratitude and Consistency** — has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Consistency System Card; Gratitude Increase Journal). It follows the approved three-topic scope. The manuscript discusses Qur'an 14:7 with contextual caution, connects remembrance and gratitude through 2:152, and distinguishes the separate two-case reports on beneficial aspiration. It does not assert the outline's “three blessings the Prophet ﷺ envied” wording as fact. The “pecking bird” comparison is not used because no exact source for this topic was identified. The one-month activity is an optional private plan for a voluntary practice; it is not a prescribed quantity, a new obligation or a measure of spiritual worth.
 
 **Source state:** all Qur'anic, Hadith and classical leads remain UNVERIFIED pending the selected printed Mushaf, Kanz-ul-Iman translation, Hadith editions and relevant classical works. Qualified Qur'an/Tafsir, Hadith, Hanafi, Urdu/Arabic, educational, accessibility and safeguarding review remains open. The curriculum owner and a Hadith specialist must resolve the two outline source queries. D-03 and D-04 remain owner decisions. **Next: Chapter 10 — Worship During Difficult Times.**
+
+
+### Chapter 10 production update — 19 December 2026
+
+Chapter 10 — **Worship During Difficult Times** — has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Distress Prayers Card; Trial Journal Template). It follows the approved three-topic outline and includes the Qur'anic prayers of Yunus and Ayyub, the Prophetic supplication at distress, brief discussion of Salat al-Hajah and Salat al-Tawbah, dhikr under pain, and community support.
+
+**Source and legal caution:** Qur'anic and Hadith references remain UNVERIFIED pending the selected printed Mushaf, Kanz-ul-Iman translation and Hadith editions. The chapter distinguishes Tirmidhi 479 (Salat al-Hajah), whose specific procedure has disputed chain evaluation and contemporary Hanafi application, from Tirmidhi 406 / Abu Dawud 1521 (Salat al-Tawbah). Detailed rulings are referred to A08 and a qualified Hanafi/Ahl-e-Sunnat jurist; broader tazkiyah treatment of repentance is referred to B03. No fixed Salat al-Hajah procedure is represented as unanimously established.
+
+The manuscript does not frame illness, disability, grief, menstruation or hardship as weak faith; does not claim to know the hidden reason for a person's trial; and does not replace treatment, safeguarding, legal or emergency support with worship. The private trial journal remains optional. Arabic memorisation material will be inserted only after collation against selected printed sources and approved translation. Qualified Hadith, Tafsir, Hanafi, Urdu/Arabic, educational, accessibility and safeguarding review remains open. **Next: Chapter 11 — Balancing Worship, Family and Work.**
