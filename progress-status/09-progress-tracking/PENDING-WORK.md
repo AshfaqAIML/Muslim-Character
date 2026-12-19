@@ -389,3 +389,10 @@ Chapter 09 — *Forgiveness Without Accepting Abuse* — now has an Urdu-first m
 All Qur'anic, Hadith, Seerah, classical and contemporary source leads remain **UNVERIFIED** pending printed-source collation and qualified review. Scholarly, psychological/educational, Urdu/Arabic, editorial, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions. No scholarly, clinical or publication approval is implied.
 
 **Next B06 task:** Chapter 10 — *Resilience and Seeking Support*.
+
+
+## B06 — Chapter 10 initial editorial package — 19 December 2026
+
+Chapter 10 — *Resilience and Seeking Support* — now has its five-file initial package: Urdu-first manuscript, separate teacher answer key, preliminary source register, Resilience Stack Diagram SVG and Helper Map Worksheet SVG. B06 first-draft progress is **10/12 initial packages and 20/24 planned SVG visuals**. The manuscript follows the approved three-topic outline: the four-layer teaching aid (faith, meaning, skills, people); a personal plan with daily maintenance and early-warning signs; and help-seeking with a helper map and barriers addressed. The four-layer stack is a modern educational framework, not a clinical instrument or Prophetic formula. Early-warning signs are not diagnoses; persistent, severe or impairing concerns warrant qualified assessment. The plan is optional and private, and fictional examples are acceptable. Immediate danger, abuse or safeguarding concerns require safety and appropriate urgent support; a worksheet must never delay help. Qur'anic, Hadith, classical and contemporary research leads remain UNVERIFIED pending printed-source collation and qualified review. D-03 and D-04 remain curriculum-owner decisions. Scholarly, psychological/educational, Urdu/Arabic, editorial, accessibility and safeguarding gates remain open. No scholarly, clinical or publication approval is implied.
+
+**Next: Chapter 11 — Mental Health Literacy and Professional Help.**
