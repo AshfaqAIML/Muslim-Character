@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B05
 
-This is the B05 course workspace. The consolidated course outline is present. **Chapters 01–11 have initial editorial packages; Chapter 12 remains undrafted.** Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
+This is the B05 course workspace. The consolidated course outline is present. **Chapters 01–12 have initial editorial packages.** Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B05 course workspace. The consolidated course outline is present. **
 - Core textbook: *Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A02 and B01
-- Status: **Initial editorial production underway — 11/12 chapter packages; source and review gates open**
+- Status: **Initial editorial packages complete — 12/12 chapters and 24/24 SVG visuals; source and review gates open**
 
 ## Chapter 01 — Who Am I as a Muslim?
 
@@ -133,3 +133,13 @@ The chapter follows the approved outline and presents independence as a staged, 
 - [Comparison antidote card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-11-COMPARISON-ANTIDOTE-CARD.svg)
 
 The chapter follows the approved three-topic outline: online identity and digital footprint; curated lives, social comparison and gratitude; and a values-aligned digital identity with optional periodic resets. The profile audit is private and may use a fictional profile. It does not require sharing accounts or personal data. Detailed adab is cross-referenced to B02 and technical digital ethics to D05. All sources remain UNVERIFIED; qualified scholarly, educational, editorial, language, accessibility, safeguarding and publication review remains outstanding. B05 progress: **11/12 initial packages**.
+
+## Chapter 12 — Preparing for Responsible Adulthood
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-12-PREPARING-FOR-RESPONSIBLE-ADULTHOOD.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Readiness rubric (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-12-READINESS-RUBRIC.svg)
+- [Covenant template (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-12-COVENANT-TEMPLATE.svg)
+
+The chapter closes B05 with a flexible five-year readiness plan across faith, knowledge, character, skills and service; a balanced account of self-governance, family/community contribution and lifelong learning; and a private, revisable adulthood covenant. The mentor witness is conditional on consent and safety. The closing du'a is not represented as a prescribed Prophetic formula; any fixed text requires a verified source and review. All religious and scholarly source leads remain UNVERIFIED pending printed-edition collation. B05 first-draft progress is **12/12 initial chapter packages and 24/24 SVG visuals**. Scholarly, educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. D-03 and D-04 remain curriculum-owner decisions.
