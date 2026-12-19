@@ -1,7 +1,7 @@
 # B01 — Volume I Chapter Index
 
 **Book:** Beautiful Character: Building the Muslim Personality Through Akhlaq  
-**Status:** Chapters 01–05 have first editorial draft packages; Chapters 06–14 remain planned outlines.
+**Status:** Chapters 01–06 have first editorial draft packages; Chapters 07–14 remain planned outlines.
 
 | Chapter | Title | Manuscript | Teacher key | Source register | Status |
 |---|---|---|---|---|---|
@@ -10,7 +10,7 @@
 | 03 | The Character of Prophet Muhammad ﷺ | [Manuscript](CHAPTER-03-CHARACTER-OF-PROPHET-MUHAMMAD.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | First Urdu editorial draft; Seerah/Hadith source verification and reviews pending |
 | 04 | Truthfulness and Trustworthiness | [Manuscript](CHAPTER-04-TRUTHFULNESS-AND-TRUSTWORTHINESS.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | First Urdu editorial draft; source and reviews pending |
 | 05 | Patience and Gratitude | [Manuscript](CHAPTER-05-PATIENCE-AND-GRATITUDE.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | First Urdu editorial draft; source and reviews pending |
-| 06 | Humility and Self-Respect | — | — | — | Outline only |
+| 06 | Humility and Self-Respect | [Manuscript](CHAPTER-06-HUMILITY-AND-SELF-RESPECT.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | First Urdu editorial draft; source and reviews pending |
 | 07 | Mercy, Kindness and Compassion | — | — | — | Outline only |
 | 08 | Justice and Fairness | — | — | — | Outline only |
 | 09 | Forgiveness and Controlling Anger | — | — | — | Outline only |
@@ -19,6 +19,11 @@
 | 12 | Character in Public and Private | — | — | — | Outline only |
 | 13 | Ethical Decision-Making | — | — | — | Outline only |
 | 14 | Building Good Character Through Daily Practice | — | — | — | Outline only |
+
+## Chapter 06 visuals
+
+- [Humility-confidence balance](visuals/CHAPTER-06-HUMILITY-CONFIDENCE-BALANCE.svg)
+- [Seven-day service and dignity log](visuals/CHAPTER-06-SEVEN-DAY-SERVICE-AND-DIGNITY-LOG.svg)
 
 ## Chapter 05 visuals
 
@@ -47,4 +52,4 @@
 
 ## Review status
 
-Chapters 01–03 are initial editorial drafts. For Chapter 03, the Qur'anic passage, Hadith reports and Seerah topics remain research candidates; no individual Hadith or historical report is presented as authenticated. Printed-edition collation, exact report-level takhrij, tafsir/Seerah context checks, qualified scholarly review, Urdu/Arabic proofreading, educational review and safeguarding review remain outstanding. No scholarly approval is implied.
+Chapters 01–06 are initial editorial drafts. For Chapter 03, the Qur'anic passage, Hadith reports and Seerah topics remain research candidates; no individual Hadith or historical report is presented as authenticated. Printed-edition collation, exact report-level takhrij, tafsir/Seerah context checks, qualified scholarly review, Urdu/Arabic proofreading, educational review and safeguarding review remain outstanding. No scholarly approval is implied.
