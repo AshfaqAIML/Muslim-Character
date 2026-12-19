@@ -20,14 +20,14 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 11 | A03, A05, A06, A07, YE-01, A02, YE-03, YE-04, YE-05, B01 and B02; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 127 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 8 B02 |
-| Separate chapter answer keys | 115 | One separate answer key is now recorded for each B02 first-draft chapter; other workspace snapshots may have historical count differences |
-| Chapters not yet drafted in these eleven workspaces | 15 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 14 / 14; B02 has 8 / 13 |
+| Chapter manuscripts across these workspaces | 128 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 8 B02 |
+| Separate chapter answer keys | 116 | One separate answer key is now recorded for each B02 first-draft chapter; other workspace snapshots may have historical count differences |
+| Chapters not yet drafted in these eleven workspaces | 14 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 14 / 14; B02 has 9 / 13 |
 | Books ready for publication | 0 | All eight manuscript workspaces have open quality or publication gates |
 
 <text> </text>
 
-**Important:** The 126 drafted manuscripts represent first-draft work across eleven course/edition workspaces; draft counts do not imply scholarly approval or publication readiness.
+**Important:** The 128 drafted manuscripts represent first-draft work across eleven course/edition workspaces; draft counts do not imply scholarly approval or publication readiness.
 
 ---
 
