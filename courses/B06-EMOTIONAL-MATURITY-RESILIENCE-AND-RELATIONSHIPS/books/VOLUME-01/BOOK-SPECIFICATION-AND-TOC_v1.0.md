@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial editorial production underway.** Chapter 01 has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals. Chapters 02–12 remain outline-only. Source collation and all scholarly, psychological/educational, editorial, accessibility and safeguarding gates remain open; nothing is approved or publication-ready.
+**Status: Initial editorial production underway.** Chapters 01–02 have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and four original SVG visuals. Chapters 03–12 remain outline-only. Source collation and all scholarly, psychological/educational, editorial, accessibility and safeguarding gates remain open; nothing is approved or publication-ready.
 
 ## Book Identity
 
@@ -85,3 +85,8 @@ The chapter-to-volume allocation above is a **new editorial proposal** (decision
 ### Chapter 01 — Understanding Human Emotions
 
 Chapter 01 now has its Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Emotion Triangle Diagram; Body Signals Map). B06 first-draft coverage is **1/12 chapter packages and 2/24 visuals**. The chapter introduces emotions in the Islamic frame, distinguishes feeling/thought/action, teaches precise emotional vocabulary and begins private, low-stakes self-awareness practice. The trigger log is not collected or graded; body signals are not treated as a diagnosis. All Qur'anic, Hadith, classical and contemporary research leads remain UNVERIFIED. Qualified scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility and safeguarding review remain open. D-03 and D-04 remain curriculum-owner decisions. This is not scholarly approval or publication clearance.
+
+
+### Chapter 02 — The Heart, Mind and Human Conduct
+
+Chapter 02 now has its Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Heart-Mind-Body Diagram; Pause Practice Card). B06 first-draft coverage is **2/12 chapter packages and 4/24 visuals**. The manuscript presents qalb, reason and body as a limited educational model, not an anatomical claim or a single consensus account across Islamic scholarship. The heart narration is retained in its lawful/unlawful/doubtful context. The Sunnah supplication is paraphrased by meaning only; the register records 2654/2655 online numbering variation pending the selected print edition. All sources remain UNVERIFIED; specialist scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions.
