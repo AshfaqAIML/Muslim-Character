@@ -1,0 +1,14 @@
+# جلد سوم — ابواب کی فہرست
+
+**کتاب:** اسلامی قانون کے مطابق زندگی: فقہِ حنفی کا عملی تعارف  
+**کورس:** A08 — فقہِ حنفی: عبادات اور روزمرہ مسلمان زندگی  
+**جلد:** سوم — روزمرہ فقہ اور عملی سوالات
+
+| باب | عنوان | مسودہ | جوابی کلید | ماخذی رجسٹر | بصری مواد | حیثیت |
+|---|---|---|---|---|---|---|
+| 12 | روزمرہ زندگی میں حلال و حرام | [باب 12](CHAPTER-12-HALAL-AND-HARAM-IN-EVERYDAY-LIFE.md) | [جوابی کلید](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [ماخذی رجسٹر](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | [گھر کا آڈٹ](visuals/CHAPTER-12-HOUSEHOLD-HALAL-AUDIT.svg) · [تحقیق کا خاکہ](visuals/CHAPTER-12-DOUBTFUL-MATTER-INQUIRY-SPECTRUM.svg) | ابتدائی اردو مسودہ؛ نظرثانی باقی |
+| 13 | Personal Cleanliness and Islamic Adab | [خاکہ](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | — | صرف خاکہ |
+| 14 | Recognised Jurisprudential Differences | [خاکہ](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | — | صرف خاکہ |
+| 15 | Finding Reliable Answers to Practical Fiqh Questions | [خاکہ](../chapter-outlines/CHAPTER-15-OUTLINE.md) | — | — | — | صرف خاکہ |
+
+**حیثیت:** باب 12 کا ابتدائی اردو ادارتی مسودہ، علیحدہ استاد کی جوابی کلید، ابتدائی ماخذی رجسٹر اور دو اصل غیر تمثیلی SVG بصری وسائل موجود ہیں۔ مطبوعہ مصادر سے مقابلہ، ماہرِ فقہِ حنفی کی منظوری، معاصر غذائی و مالی حقائق کی تصدیق، عربی و اردو پروف ریڈنگ، تعلیمی و حفاظتی جائزہ اور اشاعتی منظوری باقی ہیں۔ ابواب 13–15 ابھی خاکوں کی سطح پر ہیں۔
