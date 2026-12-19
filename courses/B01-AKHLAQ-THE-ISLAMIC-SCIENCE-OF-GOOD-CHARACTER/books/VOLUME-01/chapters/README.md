@@ -1,7 +1,7 @@
 # B01 — Volume I Chapter Index
 
 **Book:** Beautiful Character: Building the Muslim Personality Through Akhlaq  
-**Status:** Chapters 01–03 have first editorial draft packages; Chapters 04–14 remain planned outlines.
+**Status:** Chapters 01–04 have first editorial draft packages; Chapters 05–14 remain planned outlines.
 
 | Chapter | Title | Manuscript | Teacher key | Source register | Status |
 |---|---|---|---|---|---|
