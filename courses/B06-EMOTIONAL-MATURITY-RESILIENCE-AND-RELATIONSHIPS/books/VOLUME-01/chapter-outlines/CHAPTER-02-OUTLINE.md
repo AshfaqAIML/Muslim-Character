@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 2
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package committed — source collation and human review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial editorial package committed to main.** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals are present. All religious and academic source leads remain UNVERIFIED; no scholarly, psychological/clinical or publication approval is claimed.
 
 ## Chapter Purpose
 
@@ -89,11 +89,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Urdu-first manuscript: Committed — [Chapter 02 manuscript](../chapters/CHAPTER-02-HEART-MIND-AND-HUMAN-CONDUCT.md)
+- Separate teacher answer key: Committed — [Answer key](../chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- Preliminary source register: Committed — [Source register](../chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md); all leads remain UNVERIFIED
+- Visual 1: Committed — [Heart-mind-body diagram](../chapters/visuals/CHAPTER-02-HEART-MIND-BODY-DIAGRAM.svg)
+- Visual 2: Committed — [Pause practice card](../chapters/visuals/CHAPTER-02-PAUSE-PRACTICE-CARD.svg)
+- Printed-source collation: Not started
+- Qualified Hadith/Aqidah review: Not started
+- Psychological/educational review: Not started
+- Editorial and Urdu/Arabic review: Not started
+- Accessibility and safeguarding review: Not started
 - Publication: Not started
 
 ## Editorial Notes
