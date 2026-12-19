@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** B01 and B05
 - **Primary discipline:** Islamic ethics and personal wellbeing
-- **Course status:** Initial editorial production underway — Chapters 01–04 of 12 have initial packages; source collation and all human review gates remain open
+- **Course status:** Initial editorial production underway — Chapters 01–05 of 12 have initial packages; source collation and all human review gates remain open
 
 ## Course Description
 
@@ -91,6 +91,10 @@ Educational, editorial and safeguarding review required; specialist scholarly re
 
 Publication gates: Books & Manuscript Catalogue §8 (nine gates). A coding agent may
 never declare religious content approved.
+
+## Production status update — 19 December 2026
+
+Chapter 05 — *Grief, Loss and Patience* — now has its initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Mourning Path Map; Support Presence Guide). B06 first-draft progress is **5/12 packages and 10/24 visuals**. The package follows the approved three topics: permission to grieve; the mourning path, varied experiences, respect for the deceased, du'a and sadaqah; and consent-based practical support for bereaved people. It does not treat grief as a failure of patience, impose a fixed recovery period, or present a stage model as universal. Funeral fiqh, inheritance and disputed devotional customs are referred to qualified local guidance. All sources remain UNVERIFIED and every scholarly, bereavement/psychological, educational, Urdu/Arabic, editorial, accessibility and safeguarding gate remains open. D-03 and D-04 remain owner decisions. **Next: Chapter 06 — Self-Respect and Healthy Boundaries.**
 
 ## Production status update — 19 December 2026
 
