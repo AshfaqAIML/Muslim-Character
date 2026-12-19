@@ -647,7 +647,7 @@ Why it belongs here: the chapter carries its part's purpose — face peer pressu
 ---
 
 
-**Implementation note — 19 December 2026.** The initial manuscript, separate teacher answer key, preliminary source register and two SVG visuals have been committed. The decision worksheet is optional and private. The manuscript differentiates the istikhara report's Bukhari 6382 / 1166 locators as numbering references pending print collation; it does not require dreams or make istikhara a substitute for research, consultation or qualified fiqh guidance. All source entries remain UNVERIFIED.
+**Implementation note — 19 December 2026.** The initial manuscript, separate teacher answer key, preliminary source register and two SVG visuals have been committed. The decision worksheet is optional and private. The manuscript records Bukhari 6382 (Kitab al-Da'awat) and 1166 (Kitab al-Tahajjud) as two placements/routes of Jabir's core istikhara teaching, with chain and wording differences requiring print collation; it does not require dreams or make istikhara a substitute for research, consultation or qualified fiqh guidance. All source entries remain UNVERIFIED.
 
 ### Chapter 07 — Education and Career Aspirations
 
