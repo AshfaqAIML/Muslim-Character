@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B05
 
-This is the B05 course workspace. The consolidated course outline is present. **Chapters 01–06 have initial editorial packages; Chapters 07–12 remain undrafted.** Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
+This is the B05 course workspace. The consolidated course outline is present. **Chapters 01–07 have initial editorial packages; Chapters 08–12 remain undrafted.** Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B05 course workspace. The consolidated course outline is present. **
 - Core textbook: *Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A02 and B01
-- Status: **Initial editorial production underway — 6/12 chapter packages; source and review gates open**
+- Status: **Initial editorial production underway — 7/12 chapter packages; source and review gates open**
 
 ## Chapter 01 — Who Am I as a Muslim?
 
@@ -70,7 +70,15 @@ This is the B05 course workspace. The consolidated course outline is present. **
 - [Decision framework flowchart (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-06-DECISION-FRAMEWORK-FLOWCHART.svg)
 - [Istikhara guide card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-06-ISTIKHARA-GUIDE-CARD.svg)
 
-Chapters 01–06 are initial editorial drafts only. All religious source entries remain UNVERIFIED; printed-source collation and all scholarly, educational, editorial, Urdu/Arabic, accessibility and safeguarding reviews remain open. The Chapter 03 service task is age-appropriate, safe and voluntary. Chapter 04's one-week reflection is optional, private and non-diagnostic; it is not a measure of faith or mental health. All Chapter 04 source leads remain UNVERIFIED. Chapter 05's friendship exercises are private and optional; no friends' names or private conversations are to be collected. All Chapter 05 source leads remain UNVERIFIED. Chapter 06's decision worksheet is optional and private; do not collect personal decisions or require students to disclose istikhara, dreams or prayers. Its istikhara guidance does not present dreams as necessary and does not replace research, consultation or qualified fiqh advice. All Chapter 06 source leads remain UNVERIFIED. No scholarly approval or publication clearance is claimed.
+## Chapter 07 — Education and Career Aspirations.
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-07-EDUCATION-AND-CAREER-ASPIRATIONS.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Career compass diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-07-CAREER-COMPASS-DIAGRAM.svg)
+- [Ten-year plan template (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-07-TEN-YEAR-PLAN-TEMPLATE.svg)
+
+Chapters 01–07 are initial editorial drafts only. All religious source entries remain UNVERIFIED; printed-source collation and all scholarly, educational, editorial, Urdu/Arabic, accessibility and safeguarding reviews remain open. The Chapter 03 service task is age-appropriate, safe and voluntary. Chapter 04's one-week reflection is optional, private and non-diagnostic; it is not a measure of faith or mental health. All Chapter 04 source leads remain UNVERIFIED. Chapter 05's friendship exercises are private and optional; no friends' names or private conversations are to be collected. All Chapter 05 source leads remain UNVERIFIED. Chapter 06's decision worksheet is optional and private; do not collect personal decisions or require students to disclose istikhara, dreams or prayers. Its istikhara guidance does not present dreams as necessary and does not replace research, consultation or qualified fiqh advice. All Chapter 06 source leads remain UNVERIFIED. Chapter 07's religious and academic leads are also UNVERIFIED; its ten-year plan must remain flexible and age-appropriate, not a fixed career requirement. No scholarly approval or publication clearance is claimed.
 
 ## How to write a chapter here
 
