@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040" role="img" aria-labelledby="title desc">
+  <title id="title">خدمت میں اپنا مقام — Service Placement Worksheet</title>
+  <desc id="desc">A bilingual Urdu worksheet to identify a suitable community-service activity by connecting a real need, personal ability, available time, safe supervision and consent. It includes a monthly review and explains that participation is voluntary, private and age-appropriate.</desc>
+  <rect width="1200" height="1040" fill="#F7F8FA"/>
+  <rect x="55" y="35" width="1090" height="120" rx="22" fill="#172B4D"/>
+  <text x="600" y="83" text-anchor="middle" fill="#FFFFFF" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="40" font-weight="700">خدمت میں اپنا مقام</text>
+  <text x="600" y="124" text-anchor="middle" fill="#DCE6F2" font-family="Arial, sans-serif" font-size="21">Community Service Placement Worksheet</text>
+
+  <rect x="65" y="185" width="1070" height="125" rx="18" fill="#E7EEF7" stroke="#52749A" stroke-width="2"/>
+  <text x="1085" y="227" text-anchor="end" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" font-weight="700">1 — حقیقی ضرورت</text>
+  <text x="1085" y="261" text-anchor="end" fill="#40536A" font-family="Arial, sans-serif" font-size="18">What need has been identified? Have the people concerned been asked?</text>
+  <line x1="105" y1="286" x2="1095" y2="286" stroke="#9AAEC3" stroke-width="2"/>
+
+  <rect x="65" y="330" width="1070" height="125" rx="18" fill="#EAF3F0" stroke="#4D806D" stroke-width="2"/>
+  <text x="1085" y="372" text-anchor="end" fill="#174B3C" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" font-weight="700">2 — میری صلاحیت اور دلچسپی</text>
+  <text x="1085" y="406" text-anchor="end" fill="#31594D" font-family="Arial, sans-serif" font-size="18">What skill, interest or suitable contribution can I offer?</text>
+  <line x1="105" y1="431" x2="1095" y2="431" stroke="#8BB5A5" stroke-width="2"/>
+
+  <rect x="65" y="475" width="1070" height="125" rx="18" fill="#F6F0E5" stroke="#A17A3F" stroke-width="2"/>
+  <text x="1085" y="517" text-anchor="end" fill="#5A421F" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" font-weight="700">3 — وقت اور استطاعت</text>
+  <text x="1085" y="551" text-anchor="end" fill="#6A5532" font-family="Arial, sans-serif" font-size="18">Can I do this without harming study, health or other responsibilities?</text>
+  <line x1="105" y1="576" x2="1095" y2="576" stroke="#C2A36F" stroke-width="2"/>
+
+  <rect x="65" y="620" width="1070" height="125" rx="18" fill="#FFFFFF" stroke="#52749A" stroke-width="2"/>
+  <text x="1085" y="662" text-anchor="end" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" font-weight="700">4 — حفاظت، اجازت اور نگرانی</text>
+  <text x="1085" y="696" text-anchor="end" fill="#40536A" font-family="Arial, sans-serif" font-size="18">Is the role safe, age-appropriate, supervised and approved where needed?</text>
+  <line x1="105" y1="721" x2="1095" y2="721" stroke="#CBD4DF" stroke-width="2"/>
+
+  <rect x="65" y="765" width="1070" height="125" rx="18" fill="#FFFFFF" stroke="#4D806D" stroke-width="2"/>
+  <text x="1085" y="807" text-anchor="end" fill="#174B3C" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" font-weight="700">5 — عزت، رازداری اور رضامندی</text>
+  <text x="1085" y="841" text-anchor="end" fill="#31594D" font-family="Arial, sans-serif" font-size="18">Will the people receiving help retain dignity, privacy and choice?</text>
+  <line x1="105" y1="866" x2="1095" y2="866" stroke="#8BB5A5" stroke-width="2"/>
+
+  <rect x="65" y="910" width="1070" height="92" rx="18" fill="#172B4D"/>
+  <text x="600" y="945" text-anchor="middle" fill="#FFFFFF" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" font-weight="700">ماہانہ جائزہ: کیا خدمت مفید، محفوظ اور حقیقت پسندانہ رہی؟</text>
+  <text x="600" y="976" text-anchor="middle" fill="#DCE6F2" font-family="Arial, sans-serif" font-size="17">Monthly review — useful, safe and realistic?</text>
+
+  <text x="600" y="1025" text-anchor="middle" fill="#35465A" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="17">رضاکارانہ اور نجی مشق؛ غیرمحفوظ کام یا مالی لین دین کے لیے مناسب بالغ نگرانی ضروری ہے۔</text>
+</svg>
