@@ -2,13 +2,11 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B04
 
-This is the B04 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **no chapter manuscript exists yet**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
+- [Consolidated course outline document](course_outline_document.md) — governing B04 brief, all 12 chapter plans, source risks, boundaries, assessment, safeguarding and production controls
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
 
@@ -19,7 +17,7 @@ teaching material.
 - Core textbook: *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A03 and A08
-- Status: **Planned — architecture and outlines only**
+- Status: **Planning document consolidated — 0/12 chapter manuscripts drafted**
 
 ## How to write a chapter here
 
