@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">واپسی اور اصلاح کا راستہ</title>
+<desc id="desc">A symbolic, abstract open doorway and path representing a learner's return to better choices. It depicts no deity, prophet, angel or unseen being.</desc>
+<defs><style>
+.bg{fill:#f7f5ef}.head{font:700 38px sans-serif;fill:#172b3a}.body{font:23px sans-serif;fill:#354b5b}.small{font:19px sans-serif;fill:#536575}.line{stroke:#38566a;stroke-width:12;fill:none;stroke-linecap:round;stroke-linejoin:round}.soft{fill:#e9eef2;stroke:#526777;stroke-width:3}
+</style></defs>
+<rect class="bg" width="1200" height="760" rx="24"/>
+<text x="600" y="78" text-anchor="middle" class="head">واپسی اور اصلاح کا راستہ</text>
+<text x="600" y="122" text-anchor="middle" class="small">ایک علامتی تعلیمی خاکہ — کوئی مذہبی یا غیبی ہستی دکھائی نہیں گئی</text>
+<path d="M390 565 V250 Q390 195 450 195 H750 Q810 195 810 250 V565" class="line"/>
+<path d="M485 565 V290 Q485 260 520 260 H680 Q715 260 715 290 V565" fill="#e9eef2" stroke="#526777" stroke-width="8"/>
+<path d="M600 565 C600 620 600 640 600 675" class="line" stroke-width="7"/>
+<path d="M570 645 L600 680 L630 645" class="line" stroke-width="7"/>
+<rect class="soft" x="80" y="285" width="240" height="100" rx="18"/>
+<text x="200" y="330" text-anchor="middle" class="body">غلطی کو</text><text x="200" y="360" text-anchor="middle" class="body">تسلیم کرنا</text>
+<rect class="soft" x="880" y="285" width="240" height="100" rx="18"/>
+<text x="1000" y="330" text-anchor="middle" class="body">اصلاح اور</text><text x="1000" y="360" text-anchor="middle" class="body">حقوق کی ادائیگی</text>
+<path d="M325 335 H365 M352 322 L365 335 L352 348" class="line" stroke-width="5"/>
+<path d="M835 335 H875 M862 322 L875 335 L862 348" class="line" stroke-width="5"/>
+<text x="600" y="720" text-anchor="middle" class="small">رحمت کی امید، ذمہ داری اور مسلسل بہتر کوشش</text>
+</svg>
