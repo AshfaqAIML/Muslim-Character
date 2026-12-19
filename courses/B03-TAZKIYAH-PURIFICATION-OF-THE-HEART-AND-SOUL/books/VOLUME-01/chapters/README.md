@@ -16,6 +16,7 @@
 | 08 — Patience, Gratitude and Contentment | [Manuscript](CHAPTER-08-PATIENCE-GRATITUDE-AND-CONTENTMENT.md) | [Key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Three virtues stabilisers](visuals/CHAPTER-08-THREE-VIRTUES-STABILISERS.svg) · [Remembrance routine card](visuals/CHAPTER-08-REMEMBRANCE-ROUTINE-CARD.svg) |
 | 09 — Tawakkul and Responsible Effort | [Manuscript](CHAPTER-09-TAWAKKUL-AND-RESPONSIBLE-EFFORT.md) | [Key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Tawakkul-action compass](visuals/CHAPTER-09-TAWAKKUL-ACTION-COMPASS.svg) · [Worry-to-trust worksheet](visuals/CHAPTER-09-WORRY-TO-TRUST-WORKSHEET.svg) |
 | 10 — Dhikr and Remembrance of Allah | [Manuscript](CHAPTER-10-DHIKR-AND-REMEMBRANCE-OF-ALLAH.md) | [Key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Dhikr day-wheel](visuals/CHAPTER-10-DHIKR-DAY-WHEEL.svg) · [Verified remembrance booklet template](visuals/CHAPTER-10-VERIFIED-REMEMBRANCE-BOOKLET-TEMPLATE.svg) |
+| 11 — Muhasabah and Self-Examination | [Manuscript](CHAPTER-11-MUHASABAH-AND-SELF-EXAMINATION.md) | [Key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | [Muhasabah notebook guide](visuals/CHAPTER-11-MUHASABAH-NOTEBOOK-GUIDE.svg) · [Review question card](visuals/CHAPTER-11-REVIEW-QUESTION-CARD.svg) |
 
 ## Production rules
 
