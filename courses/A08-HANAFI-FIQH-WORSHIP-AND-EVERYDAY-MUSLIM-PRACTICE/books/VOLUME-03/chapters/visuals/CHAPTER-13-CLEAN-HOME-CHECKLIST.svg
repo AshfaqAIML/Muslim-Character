@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">صاف گھر کی مشترکہ فہرست</title><desc id="desc">گھر کی صفائی کے لیے غیر تمثیلی چیک لسٹ: باورچی خانہ، پانی اور بیت الخلا، کچرا، مشترکہ جگہیں اور ذمہ داری کی منصفانہ تقسیم۔</desc>
+<rect width="1200" height="850" fill="#f5f7f4"/><rect x="45" y="45" width="1110" height="760" rx="26" fill="#fff" stroke="#29443a" stroke-width="4"/>
+<text x="600" y="120" text-anchor="middle" font-family="sans-serif" font-size="42" font-weight="700" fill="#203a33">صاف گھر — مشترکہ ذمہ داری</text>
+<text x="600" y="165" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#52645d">ہر فرد اپنی عمر اور استطاعت کے مطابق حصہ لے</text>
+<g font-family="sans-serif" fill="#203a33" font-size="28">
+<g><rect x="105" y="225" width="990" height="105" rx="16" fill="#e8f1eb"/><rect x="145" y="257" width="36" height="36" rx="5" fill="none" stroke="#426b58" stroke-width="3"/><text x="220" y="285">باورچی خانہ اور کھانے کی جگہ صاف رکھیں</text></g>
+<g><rect x="105" y="355" width="990" height="105" rx="16" fill="#f2efe5"/><rect x="145" y="387" width="36" height="36" rx="5" fill="none" stroke="#9b865b" stroke-width="3"/><text x="220" y="415">صاف پانی اور بیت الخلا کی نگہداشت کریں</text></g>
+<g><rect x="105" y="485" width="990" height="105" rx="16" fill="#e9edf4"/><rect x="145" y="517" width="36" height="36" rx="5" fill="none" stroke="#7486a3" stroke-width="3"/><text x="220" y="545">کچرا مناسب جگہ پر ڈالیں اور تلف کریں</text></g>
+<g><rect x="105" y="615" width="990" height="105" rx="16" fill="#f4e9e7"/><rect x="145" y="647" width="36" height="36" rx="5" fill="none" stroke="#ad8279" stroke-width="3"/><text x="220" y="675">راستے اور مشترکہ جگہیں صاف چھوڑیں</text></g>
+</g><text x="600" y="765" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#52645d">صفائی کے نام پر کسی کی تذلیل یا غیر منصفانہ بوجھ نہ ڈالیں۔</text></svg>
