@@ -1,0 +1,260 @@
+# B06 — Consolidated Course Outline Document
+
+## Emotional Maturity, Resilience and Relationships
+
+**Permanent course ID:** B06  
+**School:** School B — Character, Spirituality and Personal Development  
+**Core textbook:** *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*  
+**Volume plan:** One proposed core volume; 12 catalogue chapters  
+**Academic level:** Foundation II–Advanced  
+**Target learners:** Ages 11–25  
+**Prerequisites:** B01 and B05  
+**Primary explanatory language:** Readable standard Urdu; Arabic for verified revealed texts; limited simple English  
+**Primary discipline:** Islamic ethics and personal wellbeing  
+**Document status:** Consolidated planning and commissioning reference. It is not a manuscript, diagnosis, therapy guide, fatwa, scholarly approval, or publication authorization.  
+**Prepared:** 19 December 2026
+
+---
+
+## Why this document exists
+
+This document consolidates B06's course architecture, book specification, twelve official chapter briefs, source expectations, assessment framework, editorial guidance, safeguards and cross-course boundaries. It is the course-level commissioning brief to consult before drafting a B06 chapter.
+
+The B03 documents supplied by the curriculum owner were consulted as **structural and process references**. B03's consolidated chapter outline illustrates chapter-scope consolidation and subject-boundary documentation; B03's course outline document illustrates a comprehensive course commissioning brief, source controls and safeguarding requirements. B03's Tazkiyah content is not transplanted into B06. B06's own Master Curriculum Catalogue entry, architecture, book specification, consolidated chapter outline and individual chapter outlines remain the controlling content sources.
+
+If a discrepancy appears, the Master Curriculum Catalogue v1.0 and the exact individual B06 chapter outline control. Do not silently retitle, renumber, add, remove or reorder a chapter.
+
+## Governing documents and source hierarchy
+
+| Document | Repository path | Use |
+|---|---|---|
+| Master Curriculum Catalogue v1.0 | progress-status/01-curriculum-architecture/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md | Permanent course identity, chapter titles, objectives, outcomes, sources and assessment model |
+| B06 Course Architecture v1.0 | COURSE-ARCHITECTURE_v1.0.md | Course identity, prerequisites, proposed parts, source expectations and boundaries |
+| B06 Volume I specification | books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md | Book identity, audience, twelve-chapter TOC, assessment and visuals |
+| B06 Consolidated Chapters Outline | chapters_outline.md | Chapter sequence, teaching scope, source framework, overlaps and safeguards |
+| B06 individual outlines | books/VOLUME-01/chapter-outlines/CHAPTER-01-OUTLINE.md through CHAPTER-12-OUTLINE.md | Controlling chapter-level scope and named visuals |
+| Programme architecture | progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md | Dependencies, subject ownership and overlaps |
+| Islamic Source and Scholarly Reference Framework | progress-status/03-scholarly-research-and-references/ISLAMIC_SOURCE_AND_SCHOLARLY_REFERENCE_FRAMEWORK_v1.0.md | Qur'an/Hadith hierarchy and scholarly reference records |
+| Source Verification Policy | progress-status/03-scholarly-research-and-references/SOURCE_VERIFICATION_POLICY.md | Verification states and citation controls |
+| Scholarly Framework | progress-status/03-scholarly-research-and-references/SCHOLARLY_FRAMEWORK.md | Subject-appropriate human review |
+| Editorial Style Guide | progress-status/04-teaching-and-generation-toolkit/EDITORIAL_STYLE_GUIDE.md | Urdu-first language, tone, terminology, quotations and accessibility |
+| Chapter template | progress-status/04-teaching-and-generation-toolkit/templates/chapter-template.md | Standard manuscript structure |
+| Assessment Framework | progress-status/05-assessment-and-quality-assurance/ASSESSMENT_FRAMEWORK.md | Recall, comprehension, source literacy, application and reflection |
+| Safeguarding Policy | progress-status/07-governance-and-safeguarding/SAFEGUARDING.md | Privacy, non-coercion, abuse prevention and safe reporting |
+| Production workflow | progress-status/06-publishing-and-production/PRODUCTION_WORKFLOW.md | Review sequence and publication gates |
+| Pending-work tracker | progress-status/09-progress-tracking/PENDING-WORK.md | Open dependencies and production state |
+
+## Course identity, purpose and outcomes
+
+B06 studies emotional awareness, anger, grief, fear, hope, empathy, communication, resilience and healthy relationships. It brings Islamic ethical foundations into dialogue with appropriately qualified contemporary psychology and educational research.
+
+### Educational objectives
+
+- Encourage emotional literacy.
+- Establish compassionate communication.
+- Teach healthy conflict resolution.
+- Help learners recognise when professional support is needed.
+
+### Learning outcomes
+
+Learners should be able to:
+1. Identify emotions without shame.
+2. Explain Islamic ethical guidance on emotional conduct.
+3. Demonstrate constructive communication.
+4. Distinguish ordinary emotional difficulties from situations requiring professional help.
+
+Assessment measures knowledge, reasoning, source literacy and practical understanding. It must never grade sincerity, piety, spiritual worth or a learner's relationship with Allah.
+
+## Learner profile and accessibility
+
+The target range 11–25 covers different developmental stages. Teaching examples, expectations and activities must be adapted rather than assuming one uniform level of independence or life experience. Do not assume a particular family structure, income, health status, ability, gender role, education route or living arrangement. Provide alternatives to written reflection, additional time where needed, and accessible visuals that do not rely on colour alone.
+
+## Textbook and proposed volume architecture
+
+B06 has one planned core textbook, *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*, with twelve catalogue chapters. The one-volume allocation is a proposal (D-03) awaiting curriculum-owner approval. The proposed three-part grouping is also an editorial proposal (D-04), not an approved curriculum decision.
+
+| Proposed part | Working theme | Chapters |
+|---|---|---|
+| Part 1 | Understanding the Self | 01–03 |
+| Part 2 | Emotions in Balance | 04–07 |
+| Part 3 | Resilience and Healthy Relationships | 08–12 |
+
+The official chapter titles and numbers are fixed by the Master Curriculum Catalogue and must not be changed without a documented curriculum-owner decision.
+
+## Complete chapter sequence and commissioning summaries
+
+The individual chapter outline is the controlling document for every chapter. This table is a navigation and boundary summary, not a replacement for those outlines.
+
+| Chapter | Official title | Teaching focus | Visual resources |
+|---:|---|---|---|
+| 01 | Understanding Human Emotions | Islamic frame for emotions; emotion, thought and action; emotional self-awareness | Emotion triangle diagram; Body signals map |
+| 02 | The Heart, Mind and Human Conduct | Inner unity; inner states and conduct; pause and alignment | Heart-mind-body diagram; Pause practice card |
+| 03 | Anger and Self-Control | Anger and triggers; Prophetic protocol; repair after anger | Anger protocol poster; Repair checklist |
+| 04 | Fear, Hope and Worry | Protective fear; balanced hope; worry and suitable help | Fear sorting table; Control circle worksheet |
+| 05 | Grief, Loss and Patience | Permission to grieve; mourning; supporting bereaved people | Mourning path map; Support presence guide |
+| 06 | Self-Respect and Healthy Boundaries | Human dignity; boundary skills; responding to violations | Boundary ladder diagram; Boundary scripts card |
+| 07 | Empathy and Understanding Others | Prophetic attentiveness; perspective-taking; empathy without endorsing wrong | Empathy three-lens card; Perspective worksheet |
+| 08 | Communication and Conflict Resolution | Truth with kindness; conduct in conflict; fair resolution | Conflict rules poster; Resolution process steps |
+| 09 | Forgiveness Without Accepting Abuse | Forgiveness; reconciliation versus safety; a careful process | Forgiveness-safety matrix; Process journal page |
+| 10 | Resilience and Seeking Support | Faith, meaning, skills and people; personal plan; help-seeking | Resilience stack diagram; Helper map worksheet |
+| 11 | Mental Health Literacy and Professional Help | Islamic framing; when self-help is insufficient; complementary professional and spiritual support | Mental health literacy card; Help resources template |
+| 12 | Building Supportive Muslim Communities | Community ecosystem; support circles; practical community-building | Circles of community map; Builder commitment card |
+
+### Chapter 01 — Understanding Human Emotions
+
+**Purpose:** Introduce emotions in Islam: understood, accepted and guided.
+
+**Learning objectives:** Present the Islamic view of emotions as signals; distinguish emotion, thought and action; begin emotional self-awareness practice.
+
+**Topic 01 — Emotions in the Islamic frame**
+- The Qur'an's emotional honesty: prophets' feelings recorded.
+- Emotion as Allah's design, not shame.
+- Guided emotion versus controlled behaviour.
+
+**Topic 02 — Emotion, thought, action**
+- The triangle distinguished.
+- Feeling angry versus acting unjustly.
+- Naming feelings precisely: the vocabulary.
+
+**Topic 03 — Self-awareness begun**
+- The body's signals map: where emotions live.
+- The trigger log.
+- The naming practice: “I notice I feel...”
+
+**Key questions:** Are emotions themselves sinful? How do feeling, thought and action differ?
+
+**Practical application:** Keep a trigger log for one week naming each emotion precisely.
+
+**Visual resources:** Emotion triangle diagram; Body signals map.
+
+**Chapter boundary:** Chapter 01 introduces emotional awareness and non-shaming emotion vocabulary. It does not diagnose a learner, prescribe therapy, or provide the detailed spiritual analysis of the heart, nafs and spiritual diseases owned by B03.
+
+## Cross-course boundaries and subject ownership
+
+B06's own course architecture currently records no course-specific overlap row. The guidance below applies the programme's subject-ownership and no-duplication rules; it does not change another course's official scope.
+
+| Related course | Subject ownership | B06 treatment |
+|---|---|---|
+| B01 — Akhlaq | Foundational character virtues and ethical conduct | B06 applies emotional awareness to conduct; Chapter 03 cross-references B01 for the broader character framework. |
+| B02 — Adab | Manners, etiquette and detailed social conduct | B06 explains emotional awareness, communication and conflict; detailed adab is summarised and cross-referenced to B02. |
+| B03 — Tazkiyah | Tazkiyah, Tasawwuf, inner accountability, sincerity, spiritual diseases and virtues, spiritual guidance | B06 owns emotional literacy: identifying and understanding feelings, thoughts, bodily cues and behaviour. It does not label emotions or mental-health conditions as spiritual diseases, diagnose the heart or nafs, or reproduce B03's full Tazkiyah analysis. Where anger, worry, patience or grief overlap, B06 treats emotional experience and safe conduct; B03 retains its detailed spiritual-purification treatment. |
+| B05 — Muslim identity and personal development | Youth identity, purpose, aspirations, independence and responsibility | B06 may refer to meaning and purpose in resilience, but does not repeat B05's identity and life-planning curriculum. |
+| School C — Family and relationships | Detailed family roles, marriage, parenting and family-specific responsibilities | B06 teaches general emotional skills, empathy, boundaries and communication. Family-law, marriage and parenting rulings belong in their primary courses. |
+| Qualified health and mental-health services | Diagnosis, assessment and treatment | B06 teaches literacy and help-seeking only. It never diagnoses, prescribes, treats or replaces qualified professional care or emergency support. |
+
+### Non-duplication rules
+
+1. Reuse shared, approved source records rather than creating contradictory parallel citations.
+2. Keep detailed subject matter with its primary course; provide a concise explanation and cross-reference.
+3. Do not collapse spiritual categories, ordinary emotions and clinical diagnoses into one vocabulary.
+4. Do not treat a feeling as proof of a person's belief, sincerity, character or health status.
+5. Keep recognised scholarly disagreement visible; do not claim consensus without evidence.
+
+## Source and scholarly framework
+
+### Course-level Qur'anic anchors
+
+The architecture identifies these passages as course-level research anchors: 2:286; 3:139; 12:87; 39:53; 41:34; 94:5–6. Each chapter must select only the passages that support its specific claims and examine their full context and tafsir. These locators are not pre-approved quotations.
+
+For Chapter 01, Yusuf 12:84–87 is a candidate contextual passage for the account of Ya'qub's grief and continued hope. It remains a research locator until checked against the selected printed Mushaf, adopted Urdu translation and tafsir. Chapter 01 must not extract 3:139 to imply that grief or sadness is forbidden, nor use 2:286 to dismiss distress or assert that a learner should cope without help.
+
+### Hadith source areas
+
+Course-level source areas are Sahih al-Bukhari and Sahih Muslim, chapters on patience, mercy, anger and social conduct; and Riyad al-Salihin, chapters on patience, forgiveness and compassion. An anthology or online locator is not a substitute for tracing an individual report to its original source and recording the edition-specific number, wording, narrator and grading authority.
+
+### Classical and contemporary reading leads
+
+Classical leads named by the course architecture include Imam al-Ghazali, Imam al-Nawawi, Ibn Miskawayh and Shah Waliullah. Supplementary leads include selected chapters from *Ihya Ulum al-Din* and *Riyad al-Salihin*, and independently reviewed work on emotional development, trauma-informed education and psychological wellbeing.
+
+Contemporary psychological claims require review by appropriately qualified Muslim psychological or educational professionals. Research findings must not be presented as religious proof or as universal rules for every learner.
+
+### Preliminary contemporary research leads for Chapter 01
+
+These are discovery leads, not approved citations or clinical guidance:
+
+- Dunning, D. L., Wright, G., Bennett, M. P., Knight, R., Nook, E. C., & Dalgleish, T. (2025). “What Role Does Emotional Granularity Play in Adolescent Depression and Anxiety? A Scoping Review.” *Journal of Adolescence*, 97(8), 2033–2047. DOI: 10.1002/jad.70028. This review reports a promising but limited evidence base and important age and clinical-sample gaps. It must not be converted into an individual screening rule.
+- Givon, E., Meiran, N., & Goldenberg, A. (2026). “The process of affect labeling.” *Trends in Cognitive Sciences*, 30(5), 422–433. DOI: 10.1016/j.tics.2025.09.017. This review examines putting feelings into words and notes that the labeling process and mechanisms remain under investigation.
+- Nook, E. C. (2021). “Emotion Differentiation and Youth Mental Health: Current Understanding and Open Questions.” *Frontiers in Psychology*, 12, 700298. DOI: 10.3389/fpsyg.2021.700298. Treat this as a review of evidence and open questions, not proof that vocabulary exercises treat mental-health conditions.
+- Haag, A.-C., Bagrodia, R., & Bonanno, G. A. (2024). “Emotion Regulation Flexibility in Adolescents: A Systematic Review from Conceptualization to Methodology.” *Clinical Child and Family Psychology Review*, 27, 697–713. DOI: 10.1007/s10567-024-00483-6. Definitions and methods vary across a limited youth evidence base; do not prescribe one emotion-regulation strategy for every situation.
+
+Every research lead remains UNVERIFIED until the publication, full text, population, method, limitations and relevance to the specific teaching claim are assessed by a suitable reviewer.
+
+## Religious and factual accuracy controls
+
+- Do not invent Qur'anic text, Hadith wording, narrator, number, grading, edition, page, scholarly quotation or historical detail.
+- Do not present course-level locators as chapter-specific verified evidence.
+- Use the project's evidence statuses: **UNVERIFIED**, **NEEDS-SCHOLAR-REVIEW**, **VERIFIED**, **REJECTED**, **RECHECK-REQUIRED**.
+- Distinguish revealed text, translation, paraphrase, tafsir, scholarly interpretation, juristic inference, psychological research and editorial explanation.
+- Every Qur'an quotation requires exact Arabic checked against the selected Mushaf, a named Urdu translation and tafsir context.
+- Every Hadith quotation requires collection, book/chapter, edition-specific number, narrator, verified wording, translation, grading authority and commentary.
+- A psychological model may be used as a limited teaching aid only when its scope and limitations are explained. The emotion-thought-action triangle is not a diagnostic instrument or a complete causal theory.
+- A bodily signal does not uniquely identify one emotion or condition. Avoid rigid body maps that imply universal one-to-one correspondences.
+- No emotion-vocabulary exercise, log or self-reflection is therapy or diagnosis.
+
+## Safeguarding and emotional-safety requirements
+
+- Never shame, threaten, coerce or publicly expose a learner.
+- Never require disclosure of trauma, family conflict, private religious practice, health history, relationships or personal emotional experiences in class.
+- Journals and emotion logs remain private; teachers must not demand to inspect or collect them.
+- Learners may use a fictional or low-stakes example; they may pause or stop an exercise if it becomes distressing.
+- Do not ask a learner to identify or diagnose another person's emotions, trauma or mental-health condition.
+- Distinguish ordinary emotional experiences from persistent, severe or unsafe situations requiring trusted adult, qualified professional, safeguarding or emergency support.
+- Never frame depression, anxiety disorders, trauma responses, grief, disability or illness as evidence of weak faith or spiritual failure.
+- Do not normalise abuse or instruct a child to keep unsafe secrets. Do not require confrontation with an alleged abuser.
+- Spiritual practices may complement appropriate care but never replace medical, psychological, legal or emergency support.
+- Use age-appropriate examples across 11–25 and adapt to ability, language, culture, resources and life circumstances.
+- All visuals must be original or properly licensed, non-depictive of Allah, Prophets, angels or the unseen, and accessible.
+
+## Teaching and assessment framework
+
+Each chapter follows this sequence: introduce the question; define terms; explain the concept; present verified evidence and context; distinguish scholarship and research; apply the concept with a safe example; correct misunderstandings; summarise; assess.
+
+Each chapter should include 3–5 review questions, an application task, an optional reflection prompt, a source-context activity where appropriate, and a separate teacher key with model answers, acceptable alternatives and marking guidance. Assessment measures knowledge, comprehension, source literacy, reasoning and practical understanding — never sincerity, piety, health status or a learner's private life.
+
+### Course-level assessment components from the catalogue
+
+- **Practical assignments:** emotion-awareness journal; role-play constructive disagreement; healthy-boundaries case study; map trusted adults and professional support services.
+- **Final assessment:** scenario-based examination, reflective assignment and communication-skills demonstration.
+
+### Recommended weightings from Master Curriculum Catalogue Part XII
+
+| Component | Suggested weighting |
+|---|---:|
+| Understanding and written examination | 25% |
+| Source and reference exercises | 20% |
+| Practical assignments | 20% |
+| Reflection and learning portfolio | 15% |
+| Research, presentation or project | 20% |
+
+These are the catalogue's suggested weightings, subject to educational review and age adaptation. They are not a measure of spiritual worth.
+
+## Production checklist for every B06 chapter
+
+1. Read this course outline document, the exact individual outline, chapters_outline.md, course architecture, book specification, source framework and pending-work records.
+2. Confirm the official chapter title, number, objectives, topics, key questions, practical application and named visuals against the controlling outline and catalogue.
+3. Identify religious and psychological claims requiring evidence; create a preliminary source register with honest UNVERIFIED labels.
+4. Confirm selected print editions before inserting religious quotations; do not infer publisher, printing, year, translation, numbering or page.
+5. Draft the Urdu-first manuscript; do not quote unverified revealed text, Hadith or scholar.
+6. Prepare a separate teacher answer key with model answers, accepted alternatives, rubric, age adaptations and safeguarding notes.
+7. Produce two original non-depictive SVG visuals matching the exact visual-resource names in the outline, with accessible titles and descriptions.
+8. Run source, Urdu/Arabic, scholarly, psychological/educational, editorial, accessibility and safeguarding review as appropriate.
+9. Update chapter outline status, chapter index, B06 README, course directory, central dashboard and PENDING-WORK.md.
+10. Commit to main, read back all deliverables and verify the branch head. A draft must never be described as scholarly approved or publication-ready.
+
+## Open decisions and unresolved dependencies
+
+| Item | Current state | Required action |
+|---|---|---|
+| D-03 — chapter-to-volume allocation | Open; one-volume allocation is an editorial proposal | Curriculum owner to approve, revise or reject. |
+| D-04 — parts grouping | Open; three-part grouping is an editorial proposal | Curriculum owner to approve, revise or reject. |
+| Scholarly orientation and reviewer assignment | Subject specialist review is recommended; named reviewers and advisory confirmation are not recorded here | Confirm appropriate qualified reviewers and the project's adopted orientation. |
+| Printed Mushaf and Urdu translation | Exact printed editions not locked in the workspace | Record edition metadata before any quotation. |
+| Hadith printed editions | Numbering editions not locked in the workspace | Record exact collection edition, numbering and grading source. |
+| Psychological evidence base | Independently reviewed research must be assembled for claims throughout B06 | Assign qualified Muslim psychological/educational review; distinguish preliminary leads from accepted material. |
+| Regional professional and crisis-support directory | Not selected in the workspace | Confirm intended publishing jurisdiction and validate current services before Chapter 11 or emergency signposting is published. |
+
+**Current production state:** Architecture and chapter outlines exist. At the point of commissioning, no B06 manuscript was recorded. Source collation, qualified scholarly and psychological review, educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions.
+
+---
+
+**End of B06 Consolidated Course Outline Document — Version 1.0 (19 December 2026).**
