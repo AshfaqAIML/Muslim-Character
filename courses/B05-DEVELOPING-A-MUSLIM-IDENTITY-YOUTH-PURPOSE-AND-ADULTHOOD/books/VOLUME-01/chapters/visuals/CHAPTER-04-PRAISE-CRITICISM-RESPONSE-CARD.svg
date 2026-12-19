@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+  <title id="title">تعریف اور تنقید — متوازن ردِعمل کارڈ</title>
+  <desc id="desc">اردو کارڈ میں تعریف کے وقت شکر اور حقیقت پسندی، تنقید کے وقت توقف، وضاحت، ثبوت اور انصاف سے جانچ، اور توہین یا خطرے کی صورت میں محفوظ حد اور مدد لینے کے مراحل ہیں۔ آخر میں ایک اختیاری نجی جائزے کی یاد دہانی ہے۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fb}.panel{fill:#fff;stroke:#cbd5e1;stroke-width:2}.green{fill:#eaf5ef;stroke:#4e8b68;stroke-width:3}
+      .blue{fill:#e8f1fb;stroke:#4c78a8;stroke-width:3}.amber{fill:#fff4df;stroke:#bd8b35;stroke-width:3}
+      .ink{fill:#172536}.muted{fill:#435468}.head{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:38px;font-weight:700;fill:#172536}
+      .sub{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:29px;fill:#1e2e40}
+      .body{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:24px;fill:#263548}
+      .small{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:20px;fill:#394b60}
+      .latin{font-family:Arial,sans-serif;font-size:18px;fill:#425466}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="1000"/>
+  <text x="700" y="65" text-anchor="middle" class="head">تعریف اور تنقید کا متوازن جواب</text>
+  <text x="700" y="108" text-anchor="middle" class="latin">A practical response card</text>
+
+  <rect x="70" y="150" width="600" height="475" rx="24" class="green"/>
+  <text x="370" y="205" text-anchor="middle" class="sub">جب تعریف ملے</text>
+  <text x="370" y="270" text-anchor="middle" class="body">١ — بات کو توجہ سے سنیں</text>
+  <text x="370" y="335" text-anchor="middle" class="body">٢ — شائستگی سے شکریہ کہیں</text>
+  <text x="370" y="400" text-anchor="middle" class="body">٣ — اللہ کے فضل کو یاد رکھیں</text>
+  <text x="370" y="465" text-anchor="middle" class="body">٤ — محنت اور مدد کی قدر کریں</text>
+  <text x="370" y="530" text-anchor="middle" class="body">٥ — تعریف کو ذمہ داری بنائیں</text>
+  <text x="370" y="585" text-anchor="middle" class="small">مبالغہ نہ کریں، ہر تعریف رد بھی نہ کریں</text>
+
+  <rect x="730" y="150" width="600" height="475" rx="24" class="blue"/>
+  <text x="1030" y="205" text-anchor="middle" class="sub">جب تنقید ملے</text>
+  <text x="1030" y="270" text-anchor="middle" class="body">١ — فوراً ردِعمل دینے سے رکیں</text>
+  <text x="1030" y="335" text-anchor="middle" class="body">٢ — بات واضح کرنے کو کہیں</text>
+  <text x="1030" y="400" text-anchor="middle" class="body">٣ — ثبوت، سیاق اور انصاف جانچیں</text>
+  <text x="1030" y="465" text-anchor="middle" class="body">٤ — درست بات سے سبق لیں</text>
+  <text x="1030" y="530" text-anchor="middle" class="body">٥ — غلط بات کو اپنی شناخت نہ بنائیں</text>
+  <text x="1030" y="585" text-anchor="middle" class="small">ہر تنقید درست نہیں، ہر تنقید غلط بھی نہیں</text>
+
+  <rect x="90" y="675" width="1220" height="155" rx="22" class="amber"/>
+  <text x="700" y="722" text-anchor="middle" class="sub">توہین، دھمکی یا ہراسانی ہو تو</text>
+  <text x="700" y="770" text-anchor="middle" class="body">محفوظ حد قائم کریں • ضرورت پر گفتگو سے نکلیں • قابلِ اعتماد مدد لیں</text>
+  <text x="700" y="805" text-anchor="middle" class="small">عاجزی کا مطلب ظلم خاموشی سے برداشت کرنا نہیں</text>
+
+  <rect x="90" y="865" width="1220" height="90" rx="18" class="panel"/>
+  <text x="700" y="906" text-anchor="middle" class="body">ایک ہفتے کا جائزہ: اختیاری، نجی، غیر تشخیصی</text>
+  <text x="700" y="940" text-anchor="middle" class="small">ذاتی نوٹ جمع کرانا ضروری نہیں؛ فرضی مثال بھی قابلِ قبول ہے۔</text>
+</svg>
