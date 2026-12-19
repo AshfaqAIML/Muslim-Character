@@ -98,6 +98,10 @@ Chapter 05 — *Grief, Loss and Patience* — now has its initial Urdu-first man
 
 ## Production status update — 19 December 2026
 
+Chapter 05 — *Grief, Loss and Patience* — now has its initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Mourning Path Map; Support Presence Guide). B06 first-draft progress is **5/12 packages and 10/24 visuals**. The package follows the approved three topics: permission to grieve; the mourning path, varied experiences, respect for the deceased, du'a and sadaqah; and consent-based practical support for bereaved people. It does not treat grief as a failure of patience, impose a fixed recovery period, or present a stage model as universal. Funeral fiqh, inheritance and disputed devotional customs are referred to qualified local guidance. All sources remain UNVERIFIED and every scholarly, bereavement/psychological, educational, Urdu/Arabic, editorial, accessibility and safeguarding gate remains open. D-03 and D-04 remain owner decisions. **Next: Chapter 06 — Self-Respect and Healthy Boundaries.**
+
+## Production status update — 19 December 2026
+
 Chapter 01 — *Understanding Human Emotions* — now has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Emotion Triangle Diagram; Body Signals Map). B06 first-draft progress is **1/12 chapter packages**. The chapter distinguishes emotion, thought and action; introduces precise, non-shaming emotion vocabulary; and starts a private, low-stakes trigger log. It does not diagnose learners, treat body signals as diagnostic evidence, or require disclosure of personal experiences. Qur'anic, Hadith, classical and psychological leads remain UNVERIFIED pending source and expert review. Educational, psychological, scholarly, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions. **Next: Chapter 02 — The Heart, Mind and Human Conduct.**
 
 
