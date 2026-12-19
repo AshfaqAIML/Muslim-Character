@@ -46,3 +46,7 @@ The five-file initial editorial package comprises the Urdu-first manuscript, sep
 ## Chapter 05 package and review note
 
 The five-file initial package comprises the Urdu-first manuscript, separate teacher answer key, preliminary source register, Mourning Path Map SVG and Support Presence Guide SVG. It follows the approved topics: grief's permission; the mourning path, respect for the deceased and du'a/sadaqah; and consent-based support for bereaved people. It avoids a fixed grief-stage sequence and recovery deadline. The practical task can use a fictional case and does not require personal disclosure. All sources remain UNVERIFIED pending printed-source collation and qualified review.
+
+## Chapter 05 package and review note
+
+The five-file initial package comprises the Urdu-first manuscript, separate teacher answer key, preliminary source register, Mourning Path Map SVG and Support Presence Guide SVG. It follows the approved topics: grief's permission; the mourning path, respect for the deceased and du'a/sadaqah; and consent-based support for bereaved people. It avoids a fixed grief-stage sequence and recovery deadline. The practical task can use a fictional case and does not require personal disclosure. All sources remain UNVERIFIED pending printed-source collation and qualified review.
