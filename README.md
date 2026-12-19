@@ -74,7 +74,7 @@ repository brings three endeavours together:
 | Digital library | 95 books · 541 chapters — `48` readable drafted + `493` planned outline rows |
 | Readable manuscripts | 4 labelled editorial drafts — YE-01, A02-01, YE-03, YE-04 |
 | Seeded content blocks | 6,388 (Urdu, Arabic, English, verses, hadith, references, images) |
-| Manuscript drafting | 173 of 183 planned chapters drafted across 14 active workspaces |
+| Manuscript drafting | 181 of 195 planned chapters drafted across 15 active workspaces |
 | Database | PostgreSQL · 40-model Prisma schema · Zod-validated service layer |
 
 ---
