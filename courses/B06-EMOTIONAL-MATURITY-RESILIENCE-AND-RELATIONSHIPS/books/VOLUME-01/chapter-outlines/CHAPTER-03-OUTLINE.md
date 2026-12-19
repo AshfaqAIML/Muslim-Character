@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 3
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial editorial package committed — review gates open
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial five-file editorial package committed.** The manuscript, separate teacher key, preliminary source register and two original SVGs are present. All source leads remain UNVERIFIED; scholarly, educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews are not complete. No approval or publication clearance is implied.
 
 ## Chapter Purpose
 
@@ -89,12 +89,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial Urdu-first manuscript committed — review required
+- Source collation: Research leads registered; all remain UNVERIFIED
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
 - Publication: Not started
+
+## Initial Package and Review Notes
+
+The initial package contains the Urdu-first manuscript, separate teacher answer key, preliminary source register, Anger Protocol Poster SVG and Repair Checklist SVG. The phrase “prophetic anger protocol” is an editorial teaching label for distinct reports, not a single fixed hadith sequence. The wudu narration (Sunan Abi Dawud 4784) is not presented as an established Prophetic instruction because its grading is disputed and the online locator records a Da'if assessment by al-Albani. Print-edition collation and qualified review remain mandatory.
 
 ## Editorial Notes
 
