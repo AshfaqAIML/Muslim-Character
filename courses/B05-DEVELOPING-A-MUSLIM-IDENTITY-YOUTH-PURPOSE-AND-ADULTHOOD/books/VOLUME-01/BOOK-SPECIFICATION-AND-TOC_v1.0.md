@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial editorial production underway.** Chapters 01–10 have initial Urdu-first manuscript packages, separate teacher answer keys, preliminary source registers and twenty SVG visuals. Chapters 11–12 remain outline-only. Source collation and all scholarly, educational, editorial, accessibility and safeguarding gates remain open; nothing is scholarly approved or publication-ready.
+**Status: Initial editorial production underway.** Chapters 01–11 have initial Urdu-first manuscript packages, separate teacher answer keys, preliminary source registers and twenty-two SVG visuals. Chapter 12 remains outline-only. Source collation and all scholarly, educational, editorial, accessibility and safeguarding gates remain open; nothing is scholarly approved or publication-ready.
 
 ## Book Identity
 
@@ -116,3 +116,8 @@ Chapter 09 now has its initial Urdu-first manuscript, separate teacher answer ke
 ### Chapter 10 — Independence and Accountability
 
 Chapter 10 now has its initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. B05 Volume I first-draft coverage is **10/12 chapter packages and 20/24 visuals**. The chapter presents independence as a staged skill shaped by ability and circumstance, and covers private self-accountability, proportionate repair, basic budgeting, reciprocal family responsibility and safe community participation. The ledger and monthly review are optional and private; detailed Islamic finance remains with D07 and detailed worship rulings/practice remain with A08/B04. All source leads remain UNVERIFIED pending selected printed-source collation and qualified review. Educational, scholarly, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. This is not scholarly approval or publication clearance.
+
+
+### Chapter 11 — Digital Identity and Social Pressure
+
+Chapter 11 now has its initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. B05 Volume I first-draft coverage is **11/12 chapter packages and 22/24 visuals**. The chapter focuses on online identity, digital traces, social comparison, gratitude and values-aligned posting. The profile audit is private and may use a fictional profile; no account disclosure is required. It keeps detailed adab with B02 and technical digital ethics with D05. All source leads remain UNVERIFIED pending selected printed-source collation, qualified Tafsir/Hadith review and educational review. Editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. This is not scholarly approval or publication clearance.
