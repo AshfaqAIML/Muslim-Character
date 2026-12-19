@@ -1,3 +1,11 @@
+### B03 — Chapter 10 initial editorial package drafted — 19 December 2026
+
+Committed the initial Urdu-first editorial package for **Chapter 10 — Dhikr and Remembrance of Allah**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Dhikr Day-Wheel; Verified Remembrance Booklet Template). B03 first-draft progress: **10/14 (71.4%)**.
+
+The package follows the exact Chapter 10 outline: forms and rank of remembrance; reported virtues and comparisons; morning/evening and post-prayer remembrances; counting aids and their adab; remembrance during ordinary activities; and beneficial company. It deliberately does not invent Arabic adhkar, translations, prescribed counts, timings, promised rewards or Hadith attributions. The outline's “heart's polish” comparison and the report about Allah's remembrance of the servant are flagged for exact source and commentary verification. Collective dhikr, counting methods and related etiquette require qualified Hanafi fiqh review. The proposed one-month learning plan is conditional on an approved, source-verified list and is not a new compulsory devotional regimen. Source collation and qualified Sunni-Hanafi/Barelvi Tazkiyah, Hadith, tafsir, fiqh, educational, Urdu/Arabic, accessibility and safeguarding reviews remain pending. D-03 and D-04 remain unresolved owner decisions. This is an initial editorial draft, not scholarly approval or publication.
+
+**Next:** B03 Chapter 11 — *Muhasabah and Self-Examination*.
+
 ### B03 — Chapter 09 initial editorial package drafted — 19 December 2026
 
 Committed the initial Urdu-first editorial package for **Chapter 09 — Tawakkul and Responsible Effort**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Tawakkul-Action Compass; Worry-to-Trust Worksheet). B03 first-draft progress: **9/14 (64.3%)**.
