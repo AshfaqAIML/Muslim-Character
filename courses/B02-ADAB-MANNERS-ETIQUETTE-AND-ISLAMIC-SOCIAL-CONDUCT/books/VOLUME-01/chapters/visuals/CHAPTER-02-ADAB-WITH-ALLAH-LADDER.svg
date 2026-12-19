@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Adab with Allah: a learning ladder</title>
+<desc id="desc">A five-step non-depictive educational ladder: recognise Allah's greatness, worship with attention, make sincere dua, remember with respect, and show gratitude through responsible action. No divine representation.</desc>
+<rect width="1200" height="900" fill="#f7f5ef"/>
+<text x="600" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#20344a">ADAB WITH ALLAH</text>
+<text x="600" y="122" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#536477">A learning ladder for everyday worship and conduct</text>
+<g font-family="Arial,sans-serif">
+<rect x="150" y="680" width="900" height="125" rx="22" fill="#dce8e2" stroke="#577a69" stroke-width="3"/>
+<text x="600" y="730" text-anchor="middle" font-size="28" font-weight="700" fill="#203c32">1 · RECOGNISE</text><text x="600" y="770" text-anchor="middle" font-size="21" fill="#203c32">Remember the Creator's greatness and your dependence upon Him.</text>
+<rect x="230" y="535" width="820" height="120" rx="22" fill="#e5e8f0" stroke="#647492" stroke-width="3"/>
+<text x="640" y="583" text-anchor="middle" font-size="27" font-weight="700" fill="#293b5b">2 · WORSHIP</text><text x="640" y="622" text-anchor="middle" font-size="21" fill="#293b5b">Give worship attention, respect and sincerity.</text>
+<rect x="310" y="395" width="740" height="115" rx="22" fill="#f1e7d6" stroke="#a07b48" stroke-width="3"/>
+<text x="680" y="442" text-anchor="middle" font-size="27" font-weight="700" fill="#634821">3 · MAKE DU'A</text><text x="680" y="480" text-anchor="middle" font-size="21" fill="#634821">Ask with humility, hope and a lawful purpose.</text>
+<rect x="390" y="260" width="660" height="110" rx="22" fill="#e9e0ed" stroke="#80638d" stroke-width="3"/>
+<text x="720" y="305" text-anchor="middle" font-size="27" font-weight="700" fill="#4e365b">4 · REMEMBER</text><text x="720" y="343" text-anchor="middle" font-size="21" fill="#4e365b">Use Allah's names and remembrance respectfully.</text>
+<rect x="470" y="130" width="580" height="105" rx="22" fill="#dce8ed" stroke="#5a8292" stroke-width="3"/>
+<text x="760" y="173" text-anchor="middle" font-size="27" font-weight="700" fill="#284b5a">5 · GIVE THANKS</text><text x="760" y="210" text-anchor="middle" font-size="20" fill="#284b5a">Recognise blessings and use them responsibly.</text>
+</g>
+<path d="M105 790 L105 160 L130 160" stroke="#8b9b9a" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="600" y="858" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#536477">Learning aid only · no depiction or symbolic representation of Allah · seek qualified guidance for detailed rulings</text>
+</svg>
