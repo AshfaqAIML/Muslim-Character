@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: First-draft production underway.** Chapter 12 has a first Urdu manuscript, separate teacher key, preliminary source register and two original non-depictive SVG visuals. Chapters 13–15 remain outlines. All content awaits printed-source collation and specialist review. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
@@ -73,3 +73,14 @@ This course plans 3 core volumes. The complete volume architecture is documented
 ## Volume Boundary Proposal
 
 The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+
+
+## Chapter 12 production status
+
+- [Chapter 12 manuscript](chapters/CHAPTER-12-HALAL-AND-HARAM-IN-EVERYDAY-LIFE.md)
+- [Teacher answer key](chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Source register](chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Household halal audit](chapters/visuals/CHAPTER-12-HOUSEHOLD-HALAL-AUDIT.svg)
+- [Doubtful-matter inquiry spectrum](chapters/visuals/CHAPTER-12-DOUBTFUL-MATTER-INQUIRY-SPECTRUM.svg)
+
+**Status:** First editorial draft only; no scholar approval is claimed.
