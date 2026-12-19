@@ -468,7 +468,7 @@ Chapter 13 — *The Opening of Makkah* — first Urdu editorial manuscript, sepa
 ## B01 — Akhlaq: The Islamic Science of Good Character
 
 **Workspace:** `courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/`  
-**Current position:** Chapters 01–03 have initial Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. The consolidated `course_outline_document.md` and Volume I chapter index are maintained. First-draft progress: **3/14**. Neither chapter is scholar-approved or publication-ready.
+**Current position:** Chapters 01–03 have initial Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. The consolidated `course_outline_document.md` and Volume I chapter index are maintained. First-draft progress: **3/14**. None of these drafts is scholar-approved or publication-ready.
 
 | ID | Pending task | Status | Completion evidence |
 |---|---|---|---|
