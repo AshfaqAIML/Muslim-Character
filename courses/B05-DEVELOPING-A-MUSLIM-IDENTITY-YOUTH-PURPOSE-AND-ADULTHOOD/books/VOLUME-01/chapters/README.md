@@ -2,7 +2,7 @@
 
 **Book:** *Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence*  
 **Course:** B05 — Developing a Muslim Identity: Youth, Purpose and Adulthood  
-**Status:** Chapters 01–09 have initial editorial packages. Chapters 10–12 remain planned. Source collation and all human review gates remain open.
+**Status:** Chapters 01–10 have initial editorial packages. Chapters 11–12 remain planned. Source collation and all human review gates remain open.
 
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
@@ -15,7 +15,7 @@
 | 07 | Education and Career Aspirations. | [Manuscript](CHAPTER-07-EDUCATION-AND-CAREER-ASPIRATIONS.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Career compass diagram](visuals/CHAPTER-07-CAREER-COMPASS-DIAGRAM.svg) · [Ten-year plan template](visuals/CHAPTER-07-TEN-YEAR-PLAN-TEMPLATE.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 08 | Personal Discipline and Time Management. | [Manuscript](CHAPTER-08-PERSONAL-DISCIPLINE-AND-TIME-MANAGEMENT.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Weekly time-block planner](visuals/CHAPTER-08-TIME-BLOCK-PLANNER.svg) · [Optional habit tracker](visuals/CHAPTER-08-HABIT-TRACKER.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 09 | Failure, Patience and Growth. | [Manuscript](CHAPTER-09-FAILURE-PATIENCE-AND-GROWTH.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Resilience cycle](visuals/CHAPTER-09-RESILIENCE-CYCLE-DIAGRAM.svg) · [Failure journal](visuals/CHAPTER-09-FAILURE-JOURNAL-TEMPLATE.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 10 | Independence and Accountability. | — | — | — | — | Planned — outline only |
+| 10 | Independence and Accountability. | [Manuscript](CHAPTER-10-INDEPENDENCE-AND-ACCOUNTABILITY.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Independence ladder](visuals/CHAPTER-10-INDEPENDENCE-LADDER.svg) · [Personal ledger](visuals/CHAPTER-10-PERSONAL-LEDGER-TEMPLATE.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 11 | Digital Identity and Social Pressure. | — | — | — | — | Planned — outline only |
 | 12 | Preparing for Responsible Adulthood. | — | — | — | — | Planned — outline only |
 
@@ -69,7 +69,7 @@ Online research locators include Qur'an 103:1–3; Bukhari 6412 (health and free
 
 Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir/Hadith, educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance.
 
-**Next: B05 Chapter 10 — Independence and Accountability.**
+**Next: B05 Chapter 11 — Digital Identity and Social Pressure.**
 
 
 
@@ -84,4 +84,17 @@ Research leads include Qur'an 2:155–157, 3:159, 12:83–87, 21:83–84, 37:139
 
 Qualified Sunni Hanafi/Ahl-e-Sunnat Aqidah, Tafsir and Hadith review, educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. The chapter does not replace medical, mental-health, legal or emergency support. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance.
 
-**Next: B05 Chapter 10 — Independence and Accountability.**
+**Next: B05 Chapter 11 — Digital Identity and Social Pressure.**
+
+
+## B05 — Chapter 10 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 10 — Independence and Accountability** to the main branch: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Independence Ladder; Personal Ledger Template). B05 first-draft progress is now **10/12 chapter packages**: ten manuscripts, ten separate teacher keys, ten preliminary source registers and twenty original SVG visuals.
+
+The chapter follows the three approved topics: staged independence; self-accountability through a personal ledger and flexible monthly review; and progressively assumed financial, family and community responsibilities. It respects differing abilities, resources and family circumstances; avoids rigid age or gender assumptions; and distinguishes respect for parents from accepting abuse or unsafe instructions. The ledger is optional and private, not a devotional scorecard. Financial teaching is limited to basic budgeting and record-keeping, with detailed Islamic finance referred to D07; detailed worship rulings and practice remain with A08 and B04.
+
+Research leads include Qur'an 4:58, 6:164, 17:34, 17:36, 31:14–15, 2:286 and 103:1–3; Sahih al-Bukhari 7138; Sahih Muslim 1829a; and selected classical and adolescent-development literature. Online locator pages for Bukhari 7138 and Muslim 1829a were checked, but every source entry remains **UNVERIFIED** pending selected printed-edition collation, translation and tafsir checks, numbering reconciliation and qualified review. The two Hadith placements remain distinct; their historical household examples require contextual scholarly review and must not be converted into rigid modern gender roles.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir and Hadith review, educational/family-development, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance.
+
+**Next: B05 Chapter 11 — Digital Identity and Social Pressure.**
