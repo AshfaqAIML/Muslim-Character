@@ -2,10 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C01
 
-This is the C01 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the C01 course architecture and manuscript workspace. Chapters 01–02 have initial Urdu-first editorial packages; all scholarly, educational, legal/safeguarding, editorial and publication review gates remain open. Drafting does not imply approval.
 
 ## Documents
 
@@ -20,7 +17,7 @@ teaching material.
 - Core textbook: *Marriage in Islam: Choosing, Preparing and Building a Faithful Partnership*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 16+ · Prerequisites: A02, A03, B01
-- Status: **Chapter 01 initial package drafted; 11 chapters planned; all review gates open**
+- Status: **Chapters 01–02 initial packages drafted; 10 chapters planned; all review gates open**
 
 ## How to write a chapter here
 
@@ -44,3 +41,4 @@ Chapter 01 — *Marriage as an Islamic Institution* — now has an initial five-
 - [Marriage purpose poster (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-01-MARRIAGE-PURPOSE-POSTER.svg)
 - [Vision statement template (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-01-VISION-STATEMENT-TEMPLATE.svg)
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
+\n\n## Chapter 02 production update — 20 December 2026\n\nChapter 02 — *Love, Mercy and Tranquillity* — now has an initial five-file editorial package: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Three Gifts Diagram; Climate Check Card). It follows the approved outline: sakanah, mawaddah and rahmah; daily practices at the door and table; and a climate check, early repair and the home as children's first classroom. The welcome-home ritual can be completed using a fictional future household and requires no personal disclosure. The manuscript distinguishes ordinary disagreement from coercion, threats and violence; mercy is not presented as tolerating abuse. All source entries remain UNVERIFIED. Specialist review and publication gates remain open; D-03 and D-04 remain curriculum-owner decisions.\n\n## Chapter 02 — Love, Mercy and Tranquillity\n\n- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-02-LOVE-MERCY-AND-TRANQUILLITY.md)\n- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)\n- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)\n- [Three gifts diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-02-THREE-GIFTS-DIAGRAM.svg)\n- [Climate check card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-02-CLIMATE-CHECK-CARD.svg)\n
