@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">قرآنی اخلاقی خوبیوں کا تعارفی نقشہ</title>
+<desc id="desc">A non-depictive chart linking eight ethical virtues with simple everyday examples.</desc>
+<rect width="1200" height="780" fill="#fbfaf6"/>
+<text x="600" y="65" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="38" fill="#183b35">قرآنی اخلاقی خوبیوں کا تعارفی نقشہ</text>
+<text x="600" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#58645e">Conceptual teaching aid — each passage must be read in its verified context</text>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle">
+<rect x="70" y="160" width="245" height="125" rx="18" fill="#e8f0ea" stroke="#527b63" stroke-width="3"/>
+<text x="192" y="210" font-size="30" fill="#183b35">صدق</text><text x="192" y="250" font-size="19" fill="#365347">سچائی</text>
+<rect x="350" y="160" width="245" height="125" rx="18" fill="#edf0f4" stroke="#63768b" stroke-width="3"/>
+<text x="472" y="210" font-size="30" fill="#26384d">امانت</text><text x="472" y="250" font-size="19" fill="#40556a">ذمہ داری کی حفاظت</text>
+<rect x="630" y="160" width="245" height="125" rx="18" fill="#f4eee2" stroke="#a17b3f" stroke-width="3"/>
+<text x="752" y="210" font-size="30" fill="#60451e">صبر</text><text x="752" y="250" font-size="19" fill="#705a37">ثابت قدمی</text>
+<rect x="910" y="160" width="220" height="125" rx="18" fill="#f2e9ee" stroke="#96617b" stroke-width="3"/>
+<text x="1020" y="210" font-size="30" fill="#61364d">عفو</text><text x="1020" y="250" font-size="19" fill="#754c60">مناسب معافی</text>
+<rect x="70" y="340" width="245" height="125" rx="18" fill="#e7eff1" stroke="#527b87" stroke-width="3"/>
+<text x="192" y="390" font-size="30" fill="#244953">تواضع</text><text x="192" y="430" font-size="19" fill="#3f626a">تکبر سے بچنا</text>
+<rect x="350" y="340" width="245" height="125" rx="18" fill="#f1eee7" stroke="#887b62" stroke-width="3"/>
+<text x="472" y="390" font-size="30" fill="#514632">رحمت</text><text x="472" y="430" font-size="19" fill="#665b47">شفقت و خیرخواہی</text>
+<rect x="630" y="340" width="245" height="125" rx="18" fill="#e9edf5" stroke="#6577a0" stroke-width="3"/>
+<text x="752" y="390" font-size="30" fill="#303f65">عدل</text><text x="752" y="430" font-size="19" fill="#4a5c80">حق کے مطابق فیصلہ</text>
+<rect x="910" y="340" width="220" height="125" rx="18" fill="#eaf1e9" stroke="#718d6a" stroke-width="3"/>
+<text x="1020" y="390" font-size="30" fill="#365333">احسان</text><text x="1020" y="430" font-size="19" fill="#4e6a4a">بہترین طریقۂ عمل</text>
+</g>
+<rect x="110" y="535" width="980" height="150" rx="20" fill="#fff" stroke="#879188" stroke-width="2"/>
+<text x="600" y="585" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="27" fill="#183b35">روزمرہ مثالیں</text>
+<text x="600" y="625" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="20" fill="#40534a">سچ بولنا • امانت واپس کرنا • مشکل میں ثابت قدم رہنا • محفوظ حدود کے ساتھ معاف کرنا</text>
+<text x="600" y="658" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="20" fill="#40534a">دوسروں کو حقیر نہ سمجھنا • مدد کرنا • غیرجانبدار رہنا • کام دیانت سے کرنا</text>
+<text x="600" y="735" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#58645e">A teaching overview, not a complete tafsir or a ranking of a person's faith.</text>
+</svg>
