@@ -16,7 +16,7 @@ This document consolidates the authoritative B04 course identity, learner profil
 
 It is the working reference to consult before drafting any B04 chapter. The individual chapter-outline files remain the controlling source for each chapter's exact title, purpose, learning objectives, topics, key questions, practical task, visual resources, and assessment plan. This consolidation does not replace or silently revise those files.
 
-**Current manuscript progress: 6 / 12.** B04 has a course architecture, a volume specification and twelve chapter outlines. Chapters 01–06 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and two original SVG visuals each. Chapters 07–12 remain undrafted; source collation and all human review gates remain open.
+**Current manuscript progress: 7 / 12.** B04 has a course architecture, a volume specification and twelve chapter outlines. Chapters 01–07 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and two original SVG visuals each. Chapters 08–12 remain undrafted; source collation and all human review gates remain open.
 
 ## Authority and document hierarchy
 
@@ -576,9 +576,9 @@ Before each chapter:
 - Book specification: present.
 - Chapter outlines: 12 / 12 present.
 - Consolidated course outline document: created by this planning pass.
-- Chapter manuscripts: 4 / 12 (Chapters 01–04 initial Urdu editorial drafts).
-- Separate chapter answer keys: 4 / 12 (Chapters 01–04).
-- Chapter-specific preliminary source registers: 4 / 12 (Chapters 01–04; all records UNVERIFIED).
+- Chapter manuscripts: 7 / 12 (Chapters 01–07 initial Urdu editorial drafts).
+- Separate chapter answer keys: 7 / 12 (Chapters 01–07).
+- Chapter-specific preliminary source registers: 7 / 12 (Chapters 01–07; all records UNVERIFIED).
 - Chapter SVG visuals: 8 / 24 (two each for Chapters 01–04).
 - Scholarly, educational, editorial and safeguarding approvals: not recorded.
 - Publication status: not published.
@@ -616,3 +616,8 @@ Before each chapter:
 Chapter 05, **Dua: Supplication and Dependence on Allah.**, now has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVGs: Du'a Manners Card and Du'a Notebook Guide. The manuscript preserves the outline's three themes: the status of du'a, its manners, and how to approach an apparently unanswered supplication. The practical notebook is optional and private. It must never be collected or scored. The discussion distinguishes the digital locator for Tirmidhi 3372 from the separate weak route indexed as 3371, limits the Fadalah report to its prayer context, and records the parent/traveller report and three-outcome report without overclaiming. Detailed Hanafi questions are referred to A08.
 
 **Source status:** Qur'anic, Hadith and classical-work leads remain UNVERIFIED pending exact printed-edition collation and qualified human review. Digital sources are research locators only. No Arabic Qur'anic or Hadith text or word-for-word Urdu translation is reproduced. Scholarly, educational, editorial, Urdu, accessibility and safeguarding gates remain open. D-03 and D-04 remain curriculum-owner decisions.
+
+
+### Chapter 07 production update — 19 December 2026
+
+Chapter 07 — **Qur'an Recitation and Reflection** — has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals (Reflective Recitation Guide; Qur'an Devotion Planner). The manuscript follows the outline: recitation as devotion, a reflective method and daily Qur'an engagement. It distinguishes tilawah, translation, tafsir and tadabbur, and treats Qur'an 17:78 in the context of Fajr Salah. Sahih Muslim 798a is used to encourage learners who struggle with recitation. The five-ayah / three-week exercise is educational and optional, not a prescribed religious quantity. Source collation and scholarly, tajwid, educational, editorial, Urdu/Arabic, accessibility and safeguarding review remain pending; no approval is claimed.
