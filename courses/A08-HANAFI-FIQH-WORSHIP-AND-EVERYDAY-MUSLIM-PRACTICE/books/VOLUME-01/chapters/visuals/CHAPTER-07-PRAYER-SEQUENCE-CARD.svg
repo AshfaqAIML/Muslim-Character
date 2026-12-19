@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="t d">
+<title id="t">نماز کی عمومی ترتیب</title><desc id="d">نماز کے عمومی مراحل کا غیر انسانی تعلیمی ترتیب نامہ۔</desc>
+<rect width="1200" height="900" fill="#f6f5ef"/>
+<text x="600" y="70" text-anchor="middle" font-family="Noto Naskh Arabic,serif" font-size="42" fill="#173b35">نماز کی عمومی ترتیب</text>
+<text x="600" y="112" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#53665e">تعلیمی خاکہ — رکعات اور تفصیلات نماز کے مطابق بدلتی ہیں</text>
+<g font-family="sans-serif" text-anchor="middle">
+<g fill="#e4eee8" stroke="#648777" stroke-width="3">
+<rect x="385" y="155" width="430" height="68" rx="16"/><rect x="385" y="255" width="430" height="68" rx="16"/>
+<rect x="385" y="355" width="430" height="68" rx="16"/><rect x="385" y="455" width="430" height="68" rx="16"/>
+<rect x="385" y="555" width="430" height="68" rx="16"/><rect x="385" y="655" width="430" height="68" rx="16"/>
+</g>
+<g fill="#1f493b" font-size="27">
+<text x="600" y="199">نیت اور تکبیرِ تحریمہ</text>
+<text x="600" y="299">قیام اور قراءت</text>
+<text x="600" y="399">رکوع اور قومہ</text>
+<text x="600" y="499">سجدہ، جلسہ، دوسرا سجدہ</text>
+<text x="600" y="599">قعدہ، تشہد اور درود</text>
+<text x="600" y="699">سلام</text>
+</g>
+<g stroke="#7d9287" stroke-width="4" fill="none"><path d="M600 223v32m-9 -9 9 9 9 -9M600 323v32m-9 -9 9 9 9 -9M600 423v32m-9 -9 9 9 9 -9M600 523v32m-9 -9 9 9 9 -9M600 623v32m-9 -9 9 9 9 -9"/></g>
+</g>
+<rect x="170" y="770" width="860" height="66" rx="16" fill="#fff" stroke="#9a825f" stroke-width="2"/>
+<text x="600" y="811" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#58452f">اذکار اور قراءت منتخب مستند حنفی متن سے تصدیق کے بعد شامل ہوں گے۔</text>
+</svg>
