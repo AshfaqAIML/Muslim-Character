@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B03
 
-This is the B03 manuscript workspace. The mandatory consolidated `course_outline_document.md` was created before drafting. Chapters 01–04 now have initial Urdu editorial packages, each with a separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. **First-draft progress: 4/14.** No chapter has been approved by qualified scholars or passed publication gates.
+This is the B03 manuscript workspace. The mandatory consolidated `course_outline_document.md` was created before drafting. Chapters 01–05 now have initial Urdu editorial packages, each with a separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. **First-draft progress: 5/14 (35.7%).** No chapter has been approved by qualified scholars or passed publication gates.
 
 ## Documents
 
@@ -46,13 +46,21 @@ This is the B03 manuscript workspace. The mandatory consolidated `course_outline
 - [Tawbah steps card](books/VOLUME-01/chapters/visuals/CHAPTER-04-TAWBAH-STEPS-CARD.svg)
 - [Return-door illustration](books/VOLUME-01/chapters/visuals/CHAPTER-04-RETURN-DOOR-ILLUSTRATION.svg)
 
+## Chapter 05 — Riyah and the Pursuit of Recognition
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-05-RIYAH-AND-THE-PURSUIT-OF-RECOGNITION.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Riyah reflection checklist](books/VOLUME-01/chapters/visuals/CHAPTER-05-RIYAH-REFLECTION-CHECKLIST.svg)
+- [Anonymity challenge card](books/VOLUME-01/chapters/visuals/CHAPTER-05-ANONYMITY-CHALLENGE-CARD.svg)
+
 ## Quick facts
 
 - Core textbook: *Purifying the Heart: Tazkiyah, Self-Discipline and Spiritual Growth*
 - Planned volumes: 1 · Planned chapters: 14
 - Target age: 14+ · Prerequisites: A01, A02 and B01
-- Current first-draft progress: **4/14**
-- Status: **Chapters 01–04 editorial packages drafted; source collation and all review gates pending**
+- Current first-draft progress: **5/14**
+- Status: **Chapters 01–05 editorial packages drafted; source collation and all review gates pending**
 
 ## How to write subsequent chapters
 
