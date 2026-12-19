@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+<title id="title">دعا کے آداب — مطالعے کا کارڈ</title>
+<desc id="desc">An Urdu learning card presenting six broad considerations for dua: praise Allah, send blessings upon the Prophet, express a permissible need, maintain trust with effort, consider lawful provision, and remain patient. It notes that this is an educational guide, not a legal ruling or guaranteed formula.</desc>
+<rect width="1600" height="1200" fill="#f6f4ee"/>
+<rect x="55" y="48" width="1490" height="1104" rx="28" fill="#ffffff" stroke="#d4d9df" stroke-width="3"/>
+<rect x="55" y="48" width="1490" height="175" rx="28" fill="#17324d"/>
+<text x="800" y="125" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="54" font-weight="700" fill="#ffffff">دعا کے آداب</text>
+<text x="800" y="185" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="25" fill="#dce8f2">اللہ تعالیٰ کی طرف رجوع، ادب اور ذمہ داری</text>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="end">
+<rect x="845" y="270" width="615" height="205" rx="22" fill="#edf4f7" stroke="#9cb9c8" stroke-width="2"/>
+<circle cx="1385" cy="325" r="28" fill="#17324d"/><text x="1385" y="336" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">۱</text>
+<text x="1335" y="340" font-size="34" font-weight="700" fill="#17324d">اللہ تعالیٰ کی حمد</text>
+<text x="1335" y="400" font-size="25" fill="#34495e">اس کی نعمتوں اور رحمت کو یاد کریں۔</text>
+<text x="1335" y="440" font-size="22" fill="#526477">حمد کا مطلب عاجزی اور شکر کو تازہ کرنا ہے۔</text>
+<rect x="140" y="270" width="615" height="205" rx="22" fill="#f8f1e7" stroke="#cbb28f" stroke-width="2"/>
+<circle cx="680" cy="325" r="28" fill="#73542f"/><text x="680" y="336" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">۲</text>
+<text x="630" y="340" font-size="34" font-weight="700" fill="#604627">درود و سلام</text>
+<text x="630" y="400" font-size="25" fill="#4d4235">نبی کریم ﷺ پر درود بھیجیں۔</text>
+<text x="630" y="440" font-size="22" fill="#655947">متعلقہ روایت کے الفاظ و سیاق کی تحقیق کریں۔</text>
+<rect x="845" y="505" width="615" height="205" rx="22" fill="#eef3eb" stroke="#aab99c" stroke-width="2"/>
+<circle cx="1385" cy="560" r="28" fill="#496044"/><text x="1385" y="571" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">۳</text>
+<text x="1335" y="575" font-size="34" font-weight="700" fill="#344d30">جائز حاجت بیان کریں</text>
+<text x="1335" y="635" font-size="25" fill="#40513d">اپنی ضرورت صاف اور ادب سے پیش کریں۔</text>
+<text x="1335" y="675" font-size="22" fill="#586a52">گناہ یا ظلم کی درخواست نہ کریں۔</text>
+<rect x="140" y="505" width="615" height="205" rx="22" fill="#f1eef7" stroke="#b5a9cc" stroke-width="2"/>
+<circle cx="680" cy="560" r="28" fill="#5a4b79"/><text x="680" y="571" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">۴</text>
+<text x="630" y="575" font-size="34" font-weight="700" fill="#493c65">توکل اور کوشش</text>
+<text x="630" y="635" font-size="25" fill="#4e465e">دعا کے ساتھ جائز تدبیر بھی اختیار کریں۔</text>
+<text x="630" y="675" font-size="22" fill="#655d74">مدد، علاج اور مشورہ ضرورت کے مطابق لیں۔</text>
+<rect x="845" y="740" width="615" height="205" rx="22" fill="#f8eeee" stroke="#d2aaaa" stroke-width="2"/>
+<circle cx="1385" cy="795" r="28" fill="#7b4545"/><text x="1385" y="806" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">۵</text>
+<text x="1335" y="810" font-size="34" font-weight="700" fill="#6b3939">حلال اور پاکیزہ زندگی</text>
+<text x="1335" y="870" font-size="25" fill="#584040">اپنی کمائی اور معاملات کا جائزہ لیں۔</text>
+<text x="1335" y="910" font-size="22" fill="#715858">دوسروں کی نیت یا دعا پر حکم نہ لگائیں۔</text>
+<rect x="140" y="740" width="615" height="205" rx="22" fill="#edf2f4" stroke="#aebdc5" stroke-width="2"/>
+<circle cx="680" cy="795" r="28" fill="#3e5966"/><text x="680" y="806" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">۶</text>
+<text x="630" y="810" font-size="34" font-weight="700" fill="#324b58">صبر اور امید</text>
+<text x="630" y="870" font-size="25" fill="#40545e">نتیجے میں جلد بازی سے بچیں۔</text>
+<text x="630" y="910" font-size="22" fill="#5b6d75">مطلوبہ نتیجہ فوراً نہ ملنا فیصلہ کرنے کی دلیل نہیں۔</text>
+</g>
+<rect x="140" y="985" width="1320" height="112" rx="18" fill="#fbf4e7" stroke="#d7c39e" stroke-width="2"/>
+<text x="800" y="1032" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="27" font-weight="700" fill="#6b512a">یاد رکھیں</text>
+<text x="800" y="1072" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="23" fill="#5c4b32">یہ تعلیمی رہنما ہے، کوئی فقہی فتویٰ، لازمی ترتیب یا نتیجے کی ضمانت نہیں۔</text>
+</svg>
