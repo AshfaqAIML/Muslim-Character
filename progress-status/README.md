@@ -1,6 +1,6 @@
 # Progress and Status Dashboard
 
-**Last reconciled:** 18 December 2026
+**Last reconciled:** 19 December 2026
 **Overall status:** The website roadmap records Phases 1–8 of 15 as complete. Curriculum and manuscript work remains in draft/review stages; no book publication or qualified scholarly approval is recorded.
 
 This dashboard is the current navigation and status index. A listed title, outline,
