@@ -16,7 +16,7 @@ This document consolidates the authoritative B04 course identity, learner profil
 
 It is the working reference to consult before drafting any B04 chapter. The individual chapter-outline files remain the controlling source for each chapter's exact title, purpose, learning objectives, topics, key questions, practical task, visual resources, and assessment plan. This consolidation does not replace or silently revise those files.
 
-**Current manuscript progress: 0 / 12.** B04 has a course architecture, a volume specification, and twelve chapter outlines. No chapter manuscript, answer key, chapter source register, or chapter visual has yet been produced.
+**Current manuscript progress: 1 / 12.** B04 has a course architecture, a volume specification and twelve chapter outlines. Chapter 01 now has an initial Urdu manuscript, separate teacher answer key, preliminary source register and two original SVG visuals. Chapters 02–12 remain undrafted; source collation and all human review gates remain open.
 
 ## Authority and document hierarchy
 
@@ -576,14 +576,14 @@ Before each chapter:
 - Book specification: present.
 - Chapter outlines: 12 / 12 present.
 - Consolidated course outline document: created by this planning pass.
-- Chapter manuscripts: 0 / 12.
-- Separate chapter answer keys: 0 / 12.
-- Chapter-specific source registers: 0 / 12.
-- Chapter SVG visuals: 0 / 24.
+- Chapter manuscripts: 1 / 12 (Chapter 01 initial Urdu editorial draft).
+- Separate chapter answer keys: 1 / 12 (Chapter 01).
+- Chapter-specific preliminary source registers: 1 / 12 (Chapter 01; all records UNVERIFIED).
+- Chapter SVG visuals: 2 / 24 (Chapter 01).
 - Scholarly, educational, editorial and safeguarding approvals: not recorded.
 - Publication status: not published.
 
-**Next sequential chapter after this planning document:** Chapter 01 — *Worship as a Relationship With Allah.* Begin its package only by following the source-verification and review controls above. The first chapter must not introduce any unverified quotation or present a research lead as an established religious claim.
+**Next sequential chapter:** Chapter 02 — *The Difference Between Ritual and Spiritual Meaning.* Chapter 01 has an initial editorial package; all source locators remain subject to printed-source collation and qualified review. Follow the source-verification and review controls above and never present a research lead as an established religious claim.
 
 ---
 
