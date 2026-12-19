@@ -3,7 +3,7 @@
 **Course:** Hanafi Fiqh: Worship and Everyday Muslim Practice  
 **Permanent ID:** A08  
 **Core textbook:** *Living by Islamic Law: A Practical Introduction to Hanafi Fiqh*  
-**Current planning focus:** Chapter 09 — Fasting and Ramadan  
+**Current planning focus:** Chapter 10 — Zakat and Financial Responsibility  
 **Status:** Consolidated planning record; not scholarly approval.
 
 ## Authority and hierarchy
@@ -100,4 +100,64 @@ Required: specialist Hanafi fiqh review; Qur'an/Hadith source collation; Arabic 
 
 ## Progress snapshot
 
-Chapters 01–08: first Urdu editorial drafts, separate answer keys, preliminary source registers and two non-depictive SVG visuals each. Chapter 09 is the next first-draft task. Exact printed editions and all specialist review gates remain open.
+Chapters 01–08: first Urdu editorial drafts, separate answer keys, preliminary source registers and two non-depictive SVG visuals each. Chapter 09 has a first-draft package; Chapter 10 is the current first-draft task. Exact printed editions and all specialist review gates remain open.
+
+
+## Chapter 10 — exact outline-derived brief
+
+**Official title:** Zakat and Financial Responsibility.  
+**Volume:** II — Fasting, Zakat and Hajj.  
+**Purpose:** Teach zakat: its place, the nisab, recipients and the purification of wealth.
+
+### Learning objectives
+- Explain zakat as worship of wealth and social right.
+- Calculate zakat on money, trade goods, gold/silver and livestock, simply.
+- Identify the eight categories and common mistakes.
+
+### Required topics
+**Topic 01 — Zakat as worship and right**
+1. The third pillar's dual character.
+2. The nisab and hawl explained.
+3. Wealth's purification and growth.
+
+**Topic 02 — Calculations**
+1. Money, savings and trade goods worked examples.
+2. Gold and silver thresholds.
+3. Agriculture and livestock noted briefly.
+
+**Topic 03 — Distribution**
+1. The eight categories from Surah at-Tawbah.
+2. The family and local-priority questions in the school.
+3. Errors: delays, wrong recipients, counting debts.
+
+**Key questions:** What is nisab and how is it computed? Who may receive zakat?  
+**Practical application:** Complete a guided zakat calculation worksheet for a supplied case.
+
+### Content boundaries and risk controls
+- Do not provide a current rupee nisab threshold without a dated, reliable price source and clear metal/purity basis.
+- Do not assume every owned asset is zakatable; distinguish personal-use assets, trade goods, cash, receivables and other asset classes.
+- Do not apply one blanket debt-deduction rule; classify debt, due date and the relied-upon Hanafi rule.
+- Explain nisab and hawl as concepts, but leave detailed edge cases for verified Hanafi sources and specialist review.
+- Distinguish zakat from voluntary sadaqah; do not imply every charitable project is an eligible zakat recipient.
+- Present the eight categories from Qur'an 9:60 as a verified textual anchor only after printed Mushaf/translation collation; modern application and category definitions require Hanafi review.
+- Do not state a universal ruling for relatives, institutions, building projects, fi sabil Allah, agricultural produce, livestock or jewellery without source-backed specialist review.
+- Keep the 2.5% arithmetic exercise explicitly hypothetical; it is not a personal zakat ruling.
+- Do not invent current market prices, nisab values, hadith wording, page numbers, edition data or legal conclusions.
+
+### Source and evidence plan
+
+**Qur'an:** Surah al-Tawbah 9:60 is the chapter's principal anchor for the eight categories; 2:43 and 2:267 are secondary thematic anchors. Verify exact Arabic, verse numbering and Urdu translation against selected printed editions.
+
+**Hadith:** Investigate relevant chapters of Sahih al-Bukhari and Sahih Muslim on zakat, nisab and eligible wealth; consult other collections only where a report is needed and its authenticity/fiqh use can be established. Record Arabic matn, narrator, collection, book/chapter, edition-specific number, volume/page, grading and Hanafi application.
+
+**Hanafi fiqh:** Prioritise *Mukhtasar al-Quduri*, *Nur al-Idah* with *Maraqi al-Falah*, *Al-Hidaya*, *Bada'i al-Sana'i*, *Radd al-Muhtar* and relevant verified fatwas. Record actual printed editions, volume, chapter and page; compare relied-upon positions and material internal differences.
+
+### Required Chapter 10 package
+1. Urdu-first, DOCX-ready Markdown manuscript, with definitions, cautious examples, recap and assessment.
+2. Separate teacher answer key and marking guidance.
+3. Chapter-specific source register with open research questions.
+4. Two original, accessible and non-depictive SVGs: zakat calculation worksheet and eight-category chart.
+5. Update Volume II specification/index, A08 README, central dashboard and pending tracker after commit and read-back verification.
+
+### Review gates
+Specialist Hanafi fiqh review; Qur'an/Hadith collation; current-price source review where used; Urdu proofreading; educational/age-level review; safeguarding/accessibility review; final editorial review. Drafting does not constitute approval.
