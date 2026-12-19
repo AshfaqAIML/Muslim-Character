@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1120" viewBox="0 0 1400 1120" role="img" aria-labelledby="title desc">
+<title id="title">نماز کے مراحل اور ان کے عمومی معنی</title>
+<desc id="desc">An accessible Urdu learning card listing common prayer stages and brief conceptual reminders. It does not reproduce Arabic liturgical wording, translations, or detailed Hanafi legal rulings.</desc>
+<rect width="1400" height="1120" fill="#fbfaf6"/>
+<text x="700" y="72" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="42" font-weight="700" fill="#17324d">نماز کے مراحل: معنی کی یاد دہانی</text>
+<text x="700" y="117" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="22" fill="#526477">یہ مختصر تعلیمی اشارے ہیں، لفظ بہ لفظ ترجمہ یا فقہی رہنمائی نہیں</text>
+<g font-family="Noto Naskh Arabic, serif">
+<rect x="90" y="160" width="1220" height="112" rx="20" fill="#e8f0fa" stroke="#7795b9" stroke-width="2"/>
+<text x="1230" y="205" text-anchor="end" font-size="29" font-weight="700" fill="#17324d">قیام اور تکبیر</text>
+<text x="1230" y="245" text-anchor="end" font-size="22" fill="#30465d">اللہ تعالیٰ کی بڑائی اور اس کے حضور عبادت کے لیے کھڑے ہونے کی یاد</text>
+<rect x="90" y="295" width="1220" height="112" rx="20" fill="#edf4eb" stroke="#86a58b" stroke-width="2"/>
+<text x="1230" y="340" text-anchor="end" font-size="29" font-weight="700" fill="#21483b">قراءت</text>
+<text x="1230" y="380" text-anchor="end" font-size="22" fill="#345247">اللہ تعالیٰ کے کلام کی تلاوت اور اس سے رہنمائی لینے کی کوشش</text>
+<rect x="90" y="430" width="1220" height="112" rx="20" fill="#f8efe3" stroke="#c29a6a" stroke-width="2"/>
+<text x="1230" y="475" text-anchor="end" font-size="29" font-weight="700" fill="#604627">رکوع</text>
+<text x="1230" y="515" text-anchor="end" font-size="22" fill="#6d5438">عظمتِ الٰہی کے سامنے جھکنے اور اپنی محتاجی یاد رکھنے کا عمل</text>
+<rect x="90" y="565" width="1220" height="112" rx="20" fill="#e9eff5" stroke="#8a9eb0" stroke-width="2"/>
+<text x="1230" y="610" text-anchor="end" font-size="29" font-weight="700" fill="#263e54">قومہ</text>
+<text x="1230" y="650" text-anchor="end" font-size="22" fill="#40566a">سکون اور ترتیب کے ساتھ اگلے مقررہ مرحلے کی طرف آنا</text>
+<rect x="90" y="700" width="1220" height="112" rx="20" fill="#edf4eb" stroke="#86a58b" stroke-width="2"/>
+<text x="1230" y="745" text-anchor="end" font-size="29" font-weight="700" fill="#21483b">سجدہ</text>
+<text x="1230" y="785" text-anchor="end" font-size="22" fill="#345247">بندگی، عاجزی اور اللہ تعالیٰ کے سامنے اپنی کمزوری کی یاد</text>
+<rect x="90" y="835" width="1220" height="112" rx="20" fill="#f1ecf7" stroke="#a08db8" stroke-width="2"/>
+<text x="1230" y="880" text-anchor="end" font-size="29" font-weight="700" fill="#44365d">قعدہ اور سلام</text>
+<text x="1230" y="920" text-anchor="end" font-size="22" fill="#594b70">مقررہ اذکار و دعائیہ مضامین اور نماز کے اختتام کی یاد</text>
+</g>
+<rect x="90" y="985" width="1220" height="92" rx="18" fill="#fff" stroke="#cad3df" stroke-width="2"/>
+<text x="700" y="1022" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="19" fill="#34495e">الفاظ اور تفصیلات کے لیے منتخب مستند مطبوعہ کتاب اور اہلِ علم سے رجوع کریں۔</text>
+<text x="700" y="1054" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="18" fill="#526477">کسی خاص کیفیت، خشوع یا قبولیت کی ضمانت نہیں۔ قانونی/فقہی تفصیل کے لیے A08۔</text>
+</svg>
