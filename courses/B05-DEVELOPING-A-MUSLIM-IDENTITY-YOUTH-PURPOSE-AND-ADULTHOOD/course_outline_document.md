@@ -401,20 +401,20 @@ A package is an initial editorial draft only after its files exist and have been
 
 ## Initial B05 production state
 
-Current production state after Chapter 09 package creation:
+Current production state after Chapter 10 package creation:
 
 - Course architecture: present.
 - Volume specification: present.
 - Individual chapter outlines: 12 / 12 present.
 - Consolidated course outline document: present and maintained.
-- Chapter manuscripts: 9 / 12.
-- Separate teacher answer keys: 9 / 12.
-- Preliminary chapter source registers: 9 / 12; all entries UNVERIFIED.
-- Original SVG visuals: 18 / 24.
-- Chapter 01–09 outlines, course README and chapter index: updated.
+- Chapter manuscripts: 10 / 12.
+- Separate teacher answer keys: 10 / 12.
+- Preliminary chapter source registers: 10 / 12; all entries UNVERIFIED.
+- Original SVG visuals: 20 / 24.
+- Chapter 01–10 outlines, course README and chapter index: updated.
 - Source collation and all human review gates: pending.
 
-The initial B05 production sequence has now reached Chapter 09. **Next authorised production task:** B05 — Chapter 10, *Independence and Accountability.*
+The initial B05 production sequence has now reached Chapter 10. **Next authorised production task:** B05 — Chapter 11, *Digital Identity and Social Pressure.*
 
 
 ## Chapter 02 implementation update — 19 December 2026
@@ -496,3 +496,18 @@ Research leads include Qur'an 2:155–157, 3:159, 12:83–87, 21:83–84, 37:139
 Qualified Sunni Hanafi/Ahl-e-Sunnat Aqidah, Tafsir and Hadith review, educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. The chapter does not replace medical, mental-health, legal or emergency support. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance.
 
 **Next: B05 Chapter 10 — Independence and Accountability.**
+
+
+
+
+## B05 — Chapter 10 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 10 — Independence and Accountability** to the main branch: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Independence Ladder; Personal Ledger Template). B05 first-draft progress is now **10/12 chapter packages**: ten manuscripts, ten separate teacher keys, ten preliminary source registers and twenty original SVG visuals.
+
+The chapter follows the three approved topics: staged independence; self-accountability through a personal ledger and flexible monthly review; and progressively assumed financial, family and community responsibilities. It respects differing abilities, resources and family circumstances; avoids rigid age or gender assumptions; and distinguishes respect for parents from accepting abuse or unsafe instructions. The ledger is optional and private, not a devotional scorecard. Financial teaching is limited to basic budgeting and record-keeping, with detailed Islamic finance referred to D07; detailed worship rulings and practice remain with A08 and B04.
+
+Research leads include Qur'an 4:58, 6:164, 17:34, 17:36, 31:14–15, 2:286 and 103:1–3; Sahih al-Bukhari 7138; Sahih Muslim 1829a; and selected classical and adolescent-development literature. Online locator pages for Bukhari 7138 and Muslim 1829a were checked, but every source entry remains **UNVERIFIED** pending selected printed-edition collation, translation and tafsir checks, numbering reconciliation and qualified review. The two Hadith placements remain distinct; their historical household examples require contextual scholarly review and must not be converted into rigid modern gender roles.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir and Hadith review, educational/family-development, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance.
+
+**Next: B05 Chapter 11 — Digital Identity and Social Pressure.**
