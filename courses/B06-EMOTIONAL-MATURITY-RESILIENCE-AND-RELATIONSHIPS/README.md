@@ -17,7 +17,7 @@ The B06 workspace develops emotional literacy, compassionate communication, heal
 - Core textbook: *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: B01 and B05
-- Status: **Chapters 01–09 of 12 have initial editorial packages; source collation and all human review gates remain open.**
+- Status: **Chapters 01–10 of 12 have initial editorial packages; source collation and all human review gates remain open.**
 
 ## Chapter 01 — Understanding Human Emotions
 
@@ -151,3 +151,13 @@ The chapter distinguishes forgiveness, optional reconciliation, trust, repair, r
 ## B06 first-draft status
 
 B06 has **9/12 initial chapter packages**: nine Urdu-first manuscripts, nine separate teacher keys, nine preliminary source registers and eighteen original SVG visuals. Chapters 10–12 remain planned. **Next: Chapter 10 — Resilience and Seeking Support.**
+
+## Chapter 10 — Resilience and Seeking Support
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-10-RESILIENCE-AND-SEEKING-SUPPORT.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Resilience stack diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-10-RESILIENCE-STACK-DIAGRAM.svg)
+- [Helper map worksheet (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-10-HELPER-MAP-WORKSHEET.svg)
+
+This chapter presents faith, meaning, skills and people as a modern four-part teaching aid; develops an optional private resilience plan; and normalises appropriate help-seeking. Early-warning signs are not diagnoses, and immediate safety or professional support takes priority when needed.
