@@ -13,6 +13,7 @@
 | 05 — Riyah and the Pursuit of Recognition | [Manuscript](CHAPTER-05-RIYAH-AND-THE-PURSUIT-OF-RECOGNITION.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Reflection checklist](visuals/CHAPTER-05-RIYAH-REFLECTION-CHECKLIST.svg) · [Anonymity challenge](visuals/CHAPTER-05-ANONYMITY-CHALLENGE-CARD.svg) |
 | 06 — Pride, Envy and Arrogance | [Manuscript](CHAPTER-06-PRIDE-ENVY-AND-ARROGANCE.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Disease/remedy matrix](visuals/CHAPTER-06-DISEASE-AND-REMEDY-MATRIX.svg) · [Humility card](visuals/CHAPTER-06-HUMILITY-KNOWLEDGE-CARD.svg) |
 | 07 — Greed, Attachment and Excess | [Manuscript](CHAPTER-07-GREED-ATTACHMENT-AND-EXCESS.md) | [Key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Attachment thermometer](visuals/CHAPTER-07-ATTACHMENT-THERMOMETER.svg) · [Simplicity practices](visuals/CHAPTER-07-SIMPLICITY-PRACTICES-CARD.svg) |
+| 08 — Patience, Gratitude and Contentment | [Manuscript](CHAPTER-08-PATIENCE-GRATITUDE-AND-CONTENTMENT.md) | [Key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Three virtues stabilisers](visuals/CHAPTER-08-THREE-VIRTUES-STABILISERS.svg) · [Remembrance routine card](visuals/CHAPTER-08-REMEMBRANCE-ROUTINE-CARD.svg) |
 
 ## Production rules
 
