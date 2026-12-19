@@ -1353,3 +1353,41 @@ Source leads include Qur'an 59:9; Sahih al-Bukhari 6129; and Sunan Abi Dawud 496
 The B06 chapter index, course README, consolidated chapter outline, course outline document, architecture, book specification, pending-work record and central progress dashboard have been updated. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, educational/psychological review, Urdu/Arabic proofreading, editorial, accessibility and safeguarding checks remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied.
 
 **Next B06 task:** Chapter 08 — *Communication and Conflict Resolution*.
+
+
+### Chapter 08 — Communication and Conflict Resolution
+
+**Chapter identity:** Official chapter 08; title retained exactly from the Master Curriculum Catalogue and individual outline. Target learners 11–25. Proposed Part 3 and Volume I allocations remain D-04/D-03 proposals, not approved decisions.
+
+**Educational purpose:** Teach communication and conflict resolution skills.
+
+**Learning objectives:** Present the Islamic communication standard; train clean speech and listening in conflict; resolve conflicts with a restorative process.
+
+**Detailed content structure (controlling individual outline):**
+
+*Topic 01 — The communication standard*
+- Truth with kindness as the base (cross-reference B02 for detailed adab)
+- No name-calling, mockery or contempt
+- The face-to-face rule: no triangulation, with a safety exception for trusted adults, safeguarding personnel and trained mediators where direct contact is unsafe or power is unequal
+
+*Topic 02 — In conflict*
+- The soft answer's turning away wrath
+- I-statements replacing you-attacks
+- Time-out called with a return time, where safe and mutually workable
+
+*Topic 03 — Resolution process*
+- Each side heard fully; needs named
+- Repentance and repair where wrong
+- Agreement written small and specific
+
+**Key questions:** What is the I-statement formula? What are conflict's clean rules?
+
+**Practical application:** Use the resolution process on one real low-stakes conflict. A fictional case is an acceptable alternative; no personal disclosure is required.
+
+**Visual resources:** Conflict rules poster; Resolution process steps.
+
+**Evidence leads:** Qur'an 3:159, 41:34–36, 49:11–12 and, where justified, 17:53/2:83. Hadith leads include the reports “speak good or remain silent” and “people are safe from one's tongue and hand,” traced from Riyad as-Salihin locators to Bukhari/Muslim. These are research leads only. No Qur'anic or Hadith text may be quoted until verified against selected printed sources, approved Urdu translation and tafsir/sharh. Contemporary evidence on active listening, I-statements, de-escalation and restorative practice requires qualified educational/psychological review.
+
+**Teaching and safeguarding controls:** Distinguish ordinary disagreement from bullying, coercion, harassment, threats, abuse and power imbalance. Do not assume equal blame. Do not require direct face-to-face contact, mediation, forgiveness or reconciliation where safety is uncertain. A purposeful time-out should include a return time only where safe; in danger, leave and seek trusted help. The I-statement, time-out and mini-agreement are modern educational tools, not religious formulas.
+
+**Production state — initial package committed:** Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVGs. All source leads remain UNVERIFIED. Scholarly, educational/psychological, Urdu/Arabic, editorial, accessibility and safeguarding review remain open. D-03 and D-04 remain curriculum-owner decisions. **Next: Chapter 09 — Forgiveness Without Accepting Abuse.**
