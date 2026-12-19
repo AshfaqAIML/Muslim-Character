@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980" role="img" aria-labelledby="title desc">
+  <title id="title">Ten-Year Education and Career Plan — دس سالہ تعلیمی و پیشہ ورانہ منصوبہ</title>
+  <desc id="desc">An accessible blank planning worksheet with four time horizons: the next year, two to three years, four to five years, and six to ten years. Each section prompts for learning, skills, support and a review point. A note explains that the plan is flexible and not a guarantee.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f8f9fc}.head{font:700 34px sans-serif;fill:#17283e}.sub{font:400 20px sans-serif;fill:#42546a}
+      .card{fill:#fff;stroke:#34495e;stroke-width:2.5}.bar{fill:#e9eff6;stroke:#53677f;stroke-width:2}
+      .period{font:700 24px sans-serif;fill:#173b5e}.label{font:700 17px sans-serif;fill:#33465c}
+      .line{stroke:#9aa9b8;stroke-width:1.8}.note{font:400 18px sans-serif;fill:#33465c}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="980" rx="28"/>
+  <text class="head" x="600" y="55" text-anchor="middle" direction="rtl">دس سالہ تعلیمی و پیشہ ورانہ منصوبہ</text>
+  <text class="sub" x="600" y="91" text-anchor="middle">Ten-Year Plan · سمت واضح کریں، مستقبل کی ضمانت نہ سمجھیں</text>
+
+  <rect class="bar" x="70" y="120" width="1060" height="72" rx="14"/>
+  <text class="label" x="110" y="150" direction="rtl">میری موجودہ تعلیمی / تربیتی حالت:</text>
+  <line class="line" x1="420" y1="157" x2="1080" y2="157"/>
+
+  <rect class="card" x="70" y="220" width="510" height="280" rx="18"/>
+  <rect class="bar" x="70" y="220" width="510" height="56" rx="18"/>
+  <text class="period" x="325" y="256" text-anchor="middle" direction="rtl">اگلا سال · Next 1 year</text>
+  <text class="label" x="105" y="312" direction="rtl">کون سا بنیادی علم یا ہنر سیکھنا ہے؟</text>
+  <line class="line" x1="105" y1="344" x2="545" y2="344"/>
+  <line class="line" x1="105" y1="374" x2="545" y2="374"/>
+  <text class="label" x="105" y="414" direction="rtl">اگلا قابلِ عمل قدم:</text>
+  <line class="line" x1="105" y1="446" x2="545" y2="446"/>
+  <text class="label" x="105" y="480" direction="rtl">مدد / رہنمائی:</text>
+
+  <rect class="card" x="620" y="220" width="510" height="280" rx="18"/>
+  <rect class="bar" x="620" y="220" width="510" height="56" rx="18"/>
+  <text class="period" x="875" y="256" text-anchor="middle" direction="rtl">دو تا تین سال · 2–3 years</text>
+  <text class="label" x="655" y="312" direction="rtl">کون سا راستہ یا مضمون دریافت کرنا ہے؟</text>
+  <line class="line" x1="655" y1="344" x2="1095" y2="344"/>
+  <line class="line" x1="655" y1="374" x2="1095" y2="374"/>
+  <text class="label" x="655" y="414" direction="rtl">داخلہ / تربیت کے تقاضے:</text>
+  <line class="line" x1="655" y1="446" x2="1095" y2="446"/>
+  <text class="label" x="655" y="480" direction="rtl">جائزہ کب ہوگا؟</text>
+
+  <rect class="card" x="70" y="530" width="510" height="280" rx="18"/>
+  <rect class="bar" x="70" y="530" width="510" height="56" rx="18"/>
+  <text class="period" x="325" y="566" text-anchor="middle" direction="rtl">چار تا پانچ سال · 4–5 years</text>
+  <text class="label" x="105" y="622" direction="rtl">کون سی qualification یا عملی مہارت؟</text>
+  <line class="line" x1="105" y1="654" x2="545" y2="654"/>
+  <line class="line" x1="105" y1="684" x2="545" y2="684"/>
+  <text class="label" x="105" y="724" direction="rtl">تجربہ / portfolio / apprenticeship:</text>
+  <line class="line" x1="105" y1="756" x2="545" y2="756"/>
+  <text class="label" x="105" y="790" direction="rtl">متبادل راستہ:</text>
+
+  <rect class="card" x="620" y="530" width="510" height="280" rx="18"/>
+  <rect class="bar" x="620" y="530" width="510" height="56" rx="18"/>
+  <text class="period" x="875" y="566" text-anchor="middle" direction="rtl">چھ تا دس سال · 6–10 years</text>
+  <text class="label" x="655" y="622" direction="rtl">کس سمت میں مہارت یا ذمہ داری بڑھانی ہے؟</text>
+  <line class="line" x1="655" y1="654" x2="1095" y2="654"/>
+  <line class="line" x1="655" y1="684" x2="1095" y2="684"/>
+  <text class="label" x="655" y="724" direction="rtl">لوگوں یا معاشرے کے لیے مفید خدمت:</text>
+  <line class="line" x1="655" y1="756" x2="1095" y2="756"/>
+  <text class="label" x="655" y="790" direction="rtl">دوبارہ جائزے کی تاریخ:</text>
+
+  <rect class="bar" x="70" y="842" width="1060" height="94" rx="16"/>
+  <text class="note" x="600" y="877" text-anchor="middle" direction="rtl">یہ منصوبہ لچک دار ہے: حالات، صحت، ذمہ داریاں اور دلچسپیاں بدلیں تو اسے تبدیل کریں۔</text>
+  <text class="note" x="600" y="908" text-anchor="middle" direction="rtl">کم عمر طالب علم پیشہ حتمی کرنے کے بجائے دریافت، بنیادی علم اور اگلے قدم پر توجہ دیں۔</text>
+</svg>
