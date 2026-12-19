@@ -2,7 +2,7 @@
 
 **Book:** *Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence*  
 **Course:** B05 — Developing a Muslim Identity: Youth, Purpose and Adulthood  
-**Status:** Chapters 01–05 have initial editorial packages. Chapters 06–12 remain planned. Source collation and all human review gates remain open.
+**Status:** Chapters 01–06 have initial editorial packages. Chapters 07–12 remain planned. Source collation and all human review gates remain open.
 
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
@@ -11,7 +11,7 @@
 | 03 | Belonging to the Ummah. | [Manuscript](CHAPTER-03-BELONGING-TO-THE-UMMAH.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Ummah body diagram](visuals/CHAPTER-03-UMMAH-BODY-DIAGRAM.svg) · [Service placement worksheet](visuals/CHAPTER-03-SERVICE-PLACEMENT-WORKSHEET.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 04 | Confidence Without Arrogance. | [Manuscript](CHAPTER-04-CONFIDENCE-WITHOUT-ARROGANCE.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Confidence foundations diagram](visuals/CHAPTER-04-CONFIDENCE-FOUNDATIONS-DIAGRAM.svg) · [Praise-criticism response card](visuals/CHAPTER-04-PRAISE-CRITICISM-RESPONSE-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 05 | Friendship and Peer Pressure. | [Manuscript](CHAPTER-05-FRIENDSHIP-AND-PEER-PRESSURE.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Friendship audit sheet](visuals/CHAPTER-05-FRIENDSHIP-AUDIT-SHEET.svg) · [Refusal scripts card](visuals/CHAPTER-05-REFUSAL-SCRIPTS-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 06 | Making Difficult Decisions. | — | — | — | — | Planned — outline only |
+| 06 | Making Difficult Decisions. | [Manuscript](CHAPTER-06-MAKING-DIFFICULT-DECISIONS.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Decision framework flowchart](visuals/CHAPTER-06-DECISION-FRAMEWORK-FLOWCHART.svg) · [Istikhara guide card](visuals/CHAPTER-06-ISTIKHARA-GUIDE-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 07 | Education and Career Aspirations. | — | — | — | — | Planned — outline only |
 | 08 | Personal Discipline and Time Management. | — | — | — | — | Planned — outline only |
 | 09 | Failure, Patience and Growth. | — | — | — | — | Planned — outline only |
@@ -40,6 +40,11 @@ Chapter 04's five files are initial editorial resources. Qur'anic and Hadith lea
 ## Chapter 05 package and review note
 
 Chapter 05's five files are initial editorial resources. Qur'anic, Hadith, classical and academic leads remain UNVERIFIED pending selected printed-source collation and qualified review. The two close-companion reports remain distinct in the register: Bukhari 2101 (musk seller/blacksmith comparison) and Abu Dawud 4833 / Tirmidhi 2378 (close-friend influence). The friendship audit and three-refusal-lines activity are private, optional and non-diagnostic; no friend names or private messages should be collected. Refusal and exit guidance prioritises safety and trusted adult support for minors.
+
+
+## Chapter 06 package and review note
+
+Chapter 06's five files are initial editorial resources. Qur'anic, Hadith and Hanafi-fiqh source leads remain UNVERIFIED pending selected printed-source collation and qualified review. The Bukhari 6382 / 1166 references are recorded as alternate numbering locators for the istikhara report, not as separate narrations, pending print-edition reconciliation. The decision worksheet is optional and private; personal relationship, financial, medical, family or legal decisions must not be demanded. Istikhara is not presented as a dream requirement, an investigation substitute or a way to make a prohibited option permissible.
 
 ## Folder structure
 
