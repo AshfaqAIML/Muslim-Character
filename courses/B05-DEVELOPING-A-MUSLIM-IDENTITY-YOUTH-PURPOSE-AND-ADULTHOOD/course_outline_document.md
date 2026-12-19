@@ -414,7 +414,7 @@ Current production state after Chapter 06 package creation:
 - Chapter 01–06 outlines, course README and chapter index: updated.
 - Source collation and all human review gates: pending.
 
-**Next authorised production task:** B05 — Chapter 07, *Education and Career Aspirations.* Re-open its exact outline, source framework and cross-course boundaries before drafting.
+The initial B05 production sequence has now reached Chapter 08. **Next authorised production task:** B05 — Chapter 09, *Failure, Patience and Growth.* Re-open its exact outline, source framework, assessment and safeguarding guidance before drafting.
 
 
 ## Chapter 02 implementation update — 19 December 2026
@@ -476,7 +476,7 @@ The package follows the approved three-topic outline: learning as worship (knowl
 
 Research leads include Qur'an 17:36, 28:26, 23:1–11, 49:13 and 103:1–3; Sahih Muslim 2699a, Sahih al-Bukhari 1, Sahih Muslim 1907a and Sahih Muslim 1955a; and preliminary classical/educational reading leads. The knowledge-seeking report is presented with its wider context; the Musa narrative in 28:26 is not treated as an exhaustive hiring rule; and Muslim 1955a's direct context of slaughter/killing is not converted into a direct employment quotation. The common unsourced “Allah loves when one of you does a job, he perfects it” wording is not used. No Arabic text or word-for-word translation has been inserted. Every source entry remains **UNVERIFIED**.
 
-Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir/Hadith, D07 Islamic-economics/fiqh, B02 adab, educational/career-guidance, Urdu/Arabic, editorial, accessibility and safeguarding review remains open. The career-plan exercise is flexible, age-adapted and suitable for private or hypothetical completion. D-03 and D-04 remain owner decisions. **Next: Chapter 08 — Personal Discipline and Time Management.**
+Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir/Hadith, D07 Islamic-economics/fiqh, B02 adab, educational/career-guidance, Urdu/Arabic, editorial, accessibility and safeguarding review remains open. The career-plan exercise is flexible, age-adapted and suitable for private or hypothetical completion. D-03 and D-04 remain owner decisions. **Next: Chapter 09 — Failure, Patience and Growth.**
 
 
 ## Chapter 08 implementation record — 19 December 2026
