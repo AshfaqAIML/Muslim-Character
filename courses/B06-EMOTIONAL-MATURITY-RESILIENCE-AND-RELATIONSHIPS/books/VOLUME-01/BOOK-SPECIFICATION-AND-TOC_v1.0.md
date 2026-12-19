@@ -70,6 +70,10 @@ Chapter 04 now has its Urdu-first manuscript, separate teacher answer key, preli
 
 Chapter 05 now has an Urdu-first manuscript, separate teacher key, preliminary source register and two accessible original SVG visuals (Mourning Path Map; Support Presence Guide). B06 first-draft coverage is **5/12 packages and 10/24 visuals**. The chapter teaches permission to grieve, the Prophetic example at Ibrahim's death, patience without emotional suppression, varied mourning experiences, respect for the deceased, du'a and sadaqah, and practical support for bereaved people. It avoids a universal grief-stage sequence and fixed recovery deadlines. All source leads remain UNVERIFIED; qualified scholarly, bereavement/psychological, educational, editorial, Urdu/Arabic, accessibility and safeguarding review remains open.
 
+### Chapter 05 — Grief, Loss and Patience
+
+Chapter 05 now has an Urdu-first manuscript, separate teacher key, preliminary source register and two accessible original SVG visuals (Mourning Path Map; Support Presence Guide). B06 first-draft coverage is **5/12 packages and 10/24 visuals**. The chapter teaches permission to grieve, the Prophetic example at Ibrahim's death, patience without emotional suppression, varied mourning experiences, respect for the deceased, du'a and sadaqah, and practical support for bereaved people. It avoids a universal grief-stage sequence and fixed recovery deadlines. All source leads remain UNVERIFIED; qualified scholarly, bereavement/psychological, educational, editorial, Urdu/Arabic, accessibility and safeguarding review remains open.
+
 ## Assessment Structure
 
 - **Final assessment (course level):** Scenario-based examination, reflective assignment and communication skills demonstration.
