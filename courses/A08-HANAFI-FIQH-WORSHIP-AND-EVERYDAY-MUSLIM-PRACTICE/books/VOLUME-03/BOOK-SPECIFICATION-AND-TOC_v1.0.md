@@ -95,3 +95,14 @@ The chapter-to-volume allocation above is a **new editorial proposal** (decision
 - [Doubtful-matter inquiry spectrum](chapters/visuals/CHAPTER-12-DOUBTFUL-MATTER-INQUIRY-SPECTRUM.svg)
 
 **Status:** First editorial draft only; no scholar approval is claimed.
+
+## Chapter 14 production status
+
+- [Chapter 14 manuscript](chapters/CHAPTER-14-RECOGNISED-JURISPRUDENTIAL-DIFFERENCES.md)
+- [Teacher answer key](chapters/answer-keys/CHAPTER-14-ANSWER-KEY.md)
+- [Source register](chapters/source-registers/CHAPTER-14-SOURCE-REGISTER.md)
+- [Difference examples table](chapters/visuals/CHAPTER-14-DIFFERENCE-EXAMPLES-TABLE.svg)
+- [Adab of difference card](chapters/visuals/CHAPTER-14-ADAB-OF-DIFFERENCE-CARD.svg)
+
+**Status:** First editorial draft only; no scholar approval is claimed.
+
