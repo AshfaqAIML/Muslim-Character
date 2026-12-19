@@ -56,7 +56,7 @@
 | Prerequisites | B01 and B05 |
 | Primary discipline | Islamic ethics and personal wellbeing |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Chapter 01 of 12 has an initial five-file editorial package; source collation and human review pending |
+| Current production state | Chapters 01–02 of 12 have initial five-file editorial packages; source collation and human review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -236,7 +236,7 @@ Why it belongs here: the chapter carries its part's purpose — introduce emotio
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Understanding the Self (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first editorial package committed; source collation and human review pending.
 
 **Educational purpose**
 
@@ -304,11 +304,14 @@ Why it belongs here: the chapter carries its part's purpose — introduce emotio
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals committed: [Heart-mind-body diagram](../chapters/visuals/CHAPTER-02-HEART-MIND-BODY-DIAGRAM.svg) and [Pause practice card](../chapters/visuals/CHAPTER-02-PAUSE-PRACTICE-CARD.svg).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: Urdu-first manuscript — committed; separate teacher key — committed; preliminary source register — committed with all leads UNVERIFIED; two SVG visuals — committed. Printed-source collation, qualified Hadith/Aqidah, psychological/educational, editorial and Urdu/Arabic, accessibility, safeguarding and publication review — not started.
 
 ---
+
+
+**Chapter 02 production note — 19 December 2026:** The five-file initial editorial package is committed: Urdu-first manuscript, separate teacher answer key, preliminary source register, Heart-Mind-Body Diagram SVG and Pause Practice Card SVG. The heart–mind–body model is explicitly a limited teaching aid, not a medical explanation or universal scholarly schema. The “piece of flesh” report is discussed in the context of lawful, unlawful and doubtful matters. The Sunnah supplication is paraphrased by meaning; the Sahih Muslim online numbering variation 2654/2655 is flagged for print-edition reconciliation. No learner is asked to expose private thoughts or personal conflicts. All religious and academic leads remain UNVERIFIED; qualified scholarly, psychology/educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. B06 first-draft progress: **2/12 packages; 4/24 SVG visuals**. **Next: Chapter 03 — Anger and Self-Control.**
 
 ### Chapter 03 — Anger and Self-Control
 
@@ -1314,7 +1317,7 @@ The following remain open. None of them is settled by the existence of this plan
 | The independently reviewed psychological literature base for the course is not yet assembled. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 | Professional signposting resources (region-appropriate helplines and services) are not yet selected. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Chapter 01 of 12 has an initial five-file editorial package; Chapters 02–12 remain outline-only. Source collation and all qualified scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. All source leads are UNVERIFIED. No scholarly, clinical or publication approval is implied by the existence of the draft package.
+Current production state of this course: Chapters 01–02 of 12 have initial five-file editorial packages; Chapters 03–12 remain outline-only. Source collation and all qualified scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. All source leads are UNVERIFIED. No scholarly, clinical or publication approval is implied by the draft packages.
 
 ---
 
