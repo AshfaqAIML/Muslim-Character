@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 3
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu editorial package drafted — source collation and review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial editorial package drafted — review pending.** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two SVG visuals are committed. All source records remain UNVERIFIED. No qualified scholarly, educational, editorial, accessibility or safeguarding approval is recorded.
 
 ## Chapter Purpose
 
@@ -90,12 +90,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu editorial draft committed — review pending
+- Source collation: Digital locator checks only; printed-source collation not started; all source records UNVERIFIED
+- Scholarly review: Not started — qualified Tafsir/Hanafi review required where relevant
+- Educational review: Not started — review required
+- Editorial review: Not started — Urdu proofreading required
+- Publication: Not started — all publication gates remain open
 
 ## Editorial Notes
 
@@ -103,3 +103,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Production update — 19 December 2026
+
+The initial editorial package is now present: Urdu-first manuscript, separate teacher answer key, preliminary source register and two non-depictive SVG visuals (Khushu Training Ladder and Prayer Presence Journal). Qur'anic locator checks are preliminary only; exact printed Mushaf, approved translation and tafsir collation, relevant specialist review, Urdu proofreading, educational, accessibility and safeguarding checks remain outstanding. The journal is optional and private, with no spiritual scoring or compulsory disclosure. This is not scholarly approval or publication clearance.
