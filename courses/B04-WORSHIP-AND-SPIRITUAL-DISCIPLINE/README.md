@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B04
 
-This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–03 have initial editorial packages; Chapters 04–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
+This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–04 have initial editorial packages; Chapters 05–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - Core textbook: *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A03 and A08
-- Status: **Initial editorial packages drafted — 3/12 chapters; source and review gates open**
+- Status: **Initial editorial packages drafted — 4/12 chapters; source and review gates open**
 
 ## Chapter production status
 
@@ -34,8 +34,12 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - [Chapter 03 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
 - [Chapter 03 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
 - Chapter 03 visuals: khushu training ladder and private prayer presence journal.
+- [Chapter 04 manuscript](books/VOLUME-01/chapters/CHAPTER-04-SPIRITUAL-MEANING-OF-FASTING.md)
+- [Chapter 04 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Chapter 04 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- Chapter 04 visuals: fasting training pyramid and voluntary fasts calendar.
 
-**Next chapter:** Chapter 04 — *The Spiritual Meaning of Fasting.*
+**Next chapter:** Chapter 05 — *Dua: Supplication and Dependence on Allah.*
 
 ## How to write a chapter here
 
