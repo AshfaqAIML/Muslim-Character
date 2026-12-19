@@ -128,3 +128,8 @@ Source leads include Qur'an 59:9; Sahih al-Bukhari 6129; and Sunan Abi Dawud 496
 The B06 chapter index, course README, consolidated chapter outline, course outline document, architecture, book specification, pending-work record and central progress dashboard have been updated. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, educational/psychological review, Urdu/Arabic proofreading, editorial, accessibility and safeguarding checks remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied.
 
 **Next B06 task:** Chapter 08 — *Communication and Conflict Resolution*.
+
+
+## Production update — Chapter 09
+
+Chapter 09 — *Forgiveness Without Accepting Abuse* — now has its initial five-file editorial package: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Forgiveness and Safety Matrix; Private Reflection Page). B06 progress is **9/12 initial packages and 18/24 planned visuals**. The manuscript preserves the approved outline and distinguishes forgiveness, optional reconciliation, trust, repair, rights and safety. It does not require forgiveness, renewed contact, withdrawal of complaints or reconciliation. Qur'an 3:134 and the conquest of Makkah remain source leads requiring full-context and historical source verification; no unverified dialogue is quoted as verbatim. Private reflection is optional and may use a fictional or low-risk case. All sources remain UNVERIFIED and all qualified review gates remain open. D-03 and D-04 remain owner decisions. **Next: Chapter 10 — Resilience and Seeking Support.**
