@@ -25,7 +25,7 @@
 | Chapters not yet drafted in these fifteen workspaces | 14 | A03 has 10 / 12; YE-05 has 5 / 12; B05 has 7 / 12; B04 has 12 / 12; the other twelve workspaces hold complete first-draft sets |
 | Books ready for publication | 0 | All draft-bearing workspaces still have open source, scholarly, educational, editorial or publication gates |
 
-**Important:** The 180 drafted manuscripts represent first-draft work across fifteen course/edition workspaces; draft counts do not imply source verification, scholarly approval or publication readiness.
+**Important:** The 181 drafted manuscripts represent first-draft work across fifteen course/edition workspaces; draft counts do not imply source verification, scholarly approval or publication readiness.
 
 ---
 
@@ -75,7 +75,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | [B02 — Adab](../../courses/B02-ADAB-MANNERS-ETIQUETTE-AND-ISLAMIC-SOCIAL-CONDUCT/README.md) | 1 | Consolidated course outline; Volume I Chapters 01–13 manuscripts, separate answer keys, preliminary source registers and twenty-six original SVG visuals | 13 / 13 | First Urdu editorial drafts; source collation and review gates pending |
 | [B03 — Tazkiyah](../../courses/B03-TAZKIYAH-PURIFICATION-OF-THE-HEART-AND-SOUL/README.md) | 1 | Consolidated course outline; Chapters 01–14 Urdu manuscripts, separate teacher keys, preliminary source registers and twenty-eight original SVG visuals | 14 / 14 | First-draft pass complete; source collation and all review gates pending |
 | [B04 — Worship and Spiritual Discipline](../../courses/B04-WORSHIP-AND-SPIRITUAL-DISCIPLINE/README.md) | 1 | Course architecture, volume specification, 12 outlines and consolidated plan; Chapters 01–12 manuscripts, separate teacher keys, preliminary source registers and twenty-four SVGs | 12 / 12 | Initial Urdu editorial package set complete; source collation and all review gates pending |
-| [B05 — Developing a Muslim Identity](../../courses/B05-DEVELOPING-A-MUSLIM-IDENTITY-YOUTH-PURPOSE-AND-ADULTHOOD/README.md) | 1 | Consolidated course outline, architecture, 12 outlines and Volume I specification; Chapters 01–06 manuscripts, separate teacher keys, preliminary source registers and twelve SVG visuals | 6 / 12 | Initial Urdu editorial packages drafted; source collation and all review gates pending |
+| [B05 — Developing a Muslim Identity](../../courses/B05-DEVELOPING-A-MUSLIM-IDENTITY-YOUTH-PURPOSE-AND-ADULTHOOD/README.md) | 1 | Consolidated course outline, architecture, 12 outlines and Volume I specification; Chapters 01–07 manuscripts, separate teacher keys, preliminary source registers and fourteen SVG visuals | 7 / 12 | Initial Urdu editorial packages drafted; source collation and all review gates pending |
 | B06 — Emotional Maturity and Resilience | 1 | No manuscript workspace found | 0 / planned | Planned |
 
 ### School C — The Muslim Family and Relationships
