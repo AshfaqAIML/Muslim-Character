@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">ہفتہ وار خیرخواہی کا معمول</title><desc id="desc">سات دن کا ٹریکر جس میں طالب علم اپنے محفوظ اور رضامندانہ پڑوسیانہ آداب پر نشان لگا سکتا ہے، کسی دوسرے شخص کی شناخت درج کیے بغیر۔</desc>
+<rect width="1200" height="820" fill="#f6f7f8"/>
+<rect x="38" y="34" width="1124" height="752" rx="28" fill="#fff" stroke="#243b53" stroke-width="4"/>
+<text x="600" y="94" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="39" font-weight="700" fill="#18324b">ہفتہ وار خیرخواہی کا معمول</text>
+<text x="600" y="136" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#526575">اپنے عمل کا جائزہ لیں — کسی پڑوسی کا نام یا ذاتی معلومات نہیں</text>
+<g font-family="Noto Sans Arabic, sans-serif" text-anchor="middle" font-size="25" fill="#18324b">
+{''.join([])}
+</g>
+<g font-family="Noto Sans Arabic, sans-serif" text-anchor="middle">
+<rect x="100" y="185" width="1000" height="64" rx="12" fill="#e9eff4"/>
+<text x="600" y="226" font-size="25" font-weight="700" fill="#18324b">دن</text><text x="880" y="226" font-size="25" font-weight="700" fill="#18324b">میرا محفوظ عمل</text><text x="270" y="226" font-size="25" font-weight="700" fill="#18324b">مکمل</text>
+</g>
+<g stroke="#c5d0d8" stroke-width="2" fill="none">
+<rect x="100" y="249" width="1000" height="420" rx="10"/>
+<path d="M430 249 V669 M720 249 V669 M100 309 H1100 M100 369 H1100 M100 429 H1100 M100 489 H1100 M100 549 H1100 M100 609 H1100"/>
+</g>
+<g font-family="Noto Sans Arabic, sans-serif" text-anchor="middle" fill="#29465e" font-size="23">
+<text x="265" y="288">پیر</text><text x="265" y="348">منگل</text><text x="265" y="408">بدھ</text><text x="265" y="468">جمعرات</text><text x="265" y="528">جمعہ</text><text x="265" y="588">ہفتہ</text><text x="265" y="648">اتوار</text>
+</g>
+<g fill="#f7fafc" stroke="#7891a3" stroke-width="3">
+<rect x="225" y="319" width="32" height="32" rx="5"/><rect x="225" y="379" width="32" height="32" rx="5"/><rect x="225" y="439" width="32" height="32" rx="5"/><rect x="225" y="499" width="32" height="32" rx="5"/><rect x="225" y="559" width="32" height="32" rx="5"/><rect x="225" y="619" width="32" height="32" rx="5"/>
+<rect x="225" y="259" width="32" height="32" rx="5"/>
+</g>
+<text x="600" y="715" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="20" fill="#526575">مثال: شور کم رکھا • راستہ کھلا رکھا • سلام کیا • اجازت سے مدد کی پیشکش</text>
+<text x="600" y="753" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="18" fill="#8a4b42">انکار کا احترام کریں۔ خطرے میں خود مداخلت نہ کریں؛ ذمہ دار بالغ سے مدد لیں۔</text>
+</svg>
