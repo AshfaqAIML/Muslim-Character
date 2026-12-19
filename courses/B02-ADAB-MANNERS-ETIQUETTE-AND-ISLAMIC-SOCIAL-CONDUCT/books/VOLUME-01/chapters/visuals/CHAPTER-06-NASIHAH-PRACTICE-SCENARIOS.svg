@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Nasihah practice scenarios</title><desc id="desc">A four-step Urdu guide to giving kind private advice and accepting correction.</desc>
+<rect width="1200" height="900" rx="36" fill="#f3f5f2"/>
+<rect x="42" y="42" width="1116" height="816" rx="28" fill="#ffffff" stroke="#34495e" stroke-width="4"/>
+<text x="600" y="112" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="46" fill="#243746">نصیحت کی مشق: نرمی اور خیرخواہی</text>
+<text x="600" y="157" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#586b78">A SIMPLE GUIDE TO KIND, PRIVATE COUNSEL</text>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle">
+<rect x="100" y="220" width="1000" height="112" rx="20" fill="#e8f0ed" stroke="#47796c" stroke-width="3"/>
+<circle cx="170" cy="276" r="32" fill="#47796c"/><text x="170" y="287" font-family="Arial" font-size="30" fill="#fff">1</text>
+<text x="630" y="270" font-size="32" fill="#214d43">سوچیں: کیا بات درست اور ضروری ہے؟</text><text x="630" y="309" font-size="21" fill="#315d53">پہلے اپنی معلومات اور نیت کا جائزہ لیں۔</text>
+<path d="M600 337 L600 370" stroke="#526b78" stroke-width="5"/><path d="M585 358 L600 375 L615 358" fill="none" stroke="#526b78" stroke-width="5"/>
+<rect x="100" y="385" width="1000" height="112" rx="20" fill="#e9edf7" stroke="#526b9b" stroke-width="3"/>
+<circle cx="170" cy="441" r="32" fill="#526b9b"/><text x="170" y="452" font-family="Arial" font-size="30" fill="#fff">2</text>
+<text x="630" y="435" font-size="32" fill="#2b426d">مناسب وقت اور نجی جگہ چنیں</text><text x="630" y="474" font-size="21" fill="#3c527a">دوسرے کو سب کے سامنے شرمندہ نہ کریں۔</text>
+<path d="M600 502 L600 535" stroke="#526b78" stroke-width="5"/><path d="M585 523 L600 540 L615 523" fill="none" stroke="#526b78" stroke-width="5"/>
+<rect x="100" y="550" width="1000" height="112" rx="20" fill="#f7eadc" stroke="#a56d36" stroke-width="3"/>
+<circle cx="170" cy="606" r="32" fill="#a56d36"/><text x="170" y="617" font-family="Arial" font-size="30" fill="#fff">3</text>
+<text x="630" y="600" font-size="32" fill="#78491f">نرم اور واضح الفاظ استعمال کریں</text><text x="630" y="639" font-size="21" fill="#875a30">شخصیت نہیں، مخصوص عمل پر بات کریں۔</text>
+<path d="M600 667 L600 700" stroke="#526b78" stroke-width="5"/><path d="M585 688 L600 705 L615 688" fill="none" stroke="#526b78" stroke-width="5"/>
+<rect x="100" y="715" width="1000" height="92" rx="20" fill="#f0e9f5" stroke="#806099" stroke-width="3"/>
+<circle cx="170" cy="761" r="32" fill="#806099"/><text x="170" y="772" font-family="Arial" font-size="30" fill="#fff">4</text>
+<text x="650" y="752" font-size="30" fill="#573c70">سنیں، جواب کا احترام کریں، دباؤ نہ ڈالیں</text><text x="650" y="788" font-size="20" fill="#684d80">نصیحت قبول کرنا بھی سیکھنے کا حصہ ہے۔</text>
+</g>
+<text x="600" y="838" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="21" fill="#793d3d">خطرہ یا بدسلوکی ہو تو راز داری کا وعدہ نہ کریں؛ محفوظ بالغ سے مدد لیں۔</text>
+</svg>
