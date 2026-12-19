@@ -46,8 +46,8 @@ repository brings three endeavours together:
 
 - **A curriculum architecture** — five schools and five learner pathways spanning 36
   parent courses, specified down to 493 curated chapter outlines, 57 book
-  specifications and 35 consolidated chapter-outline planning documents (A01–A04,
-  B03–E07 and the Young Explorers editions YE-01–YE-05).
+  specifications and 41 consolidated chapter-outline planning documents (A01–E07
+  and the Young Explorers editions YE-01–YE-05).
 - **A manuscript production line** — 41 course workspaces producing Urdu-first chapter
   manuscripts, separate teacher answer keys, original non-depictive SVG visuals and
   chapter-specific source registers, under a responsible Sunni Hanafi and South Asian
@@ -70,7 +70,7 @@ repository brings three endeavours together:
 | --- | --- |
 | Platform build | Phases 1–8 of 15 complete — `█████▍░░░░ 53%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses |
-| Architecture blueprints | 493 chapter outlines · 57 book specifications · 56 pathway-edition specs · 35 consolidated chapter-outline documents (A01–A04, B03–E07 and YE-01–YE-05) |
+| Architecture blueprints | 493 chapter outlines · 57 book specifications · 56 pathway-edition specs · 41 consolidated chapter-outline documents (A01–E07 and YE-01–YE-05) |
 | Digital library | 95 books · 541 chapters — `48` readable drafted + `493` planned outline rows |
 | Readable manuscripts | 4 labelled editorial drafts — YE-01, A02-01, YE-03, YE-04 |
 | Seeded content blocks | 6,388 (Urdu, Arabic, English, verses, hadith, references, images) |
@@ -323,7 +323,7 @@ muslim-character/
 │  ├─ scripts/                       # Seed extractors · phase verifiers · live verifiers
 │  └─ docker-compose.yml             # Local PostgreSQL 17
 ├─ courses/                          # 41 course workspaces (36 parent courses + 5 YE editions)
-│  └─ <COURSE>/                      # Manuscripts · answer keys · SVG assets · source registers · reviews · consolidated chapters_outline.md (A01–A04, B03–E07 and YE-01–YE-05)
+│  └─ <COURSE>/                      # Manuscripts · answer keys · SVG assets · source registers · reviews · consolidated chapters_outline.md (A01–E07 and YE-01–YE-05)
 ├─ progress-status/                  # Project operations and records
 │  ├─ 00-project-foundation/         # Charter · architecture · platform engineering · decisions
 │  ├─ 01-curriculum-architecture/    # Master catalogue · pathways · course-and-book architecture
@@ -387,7 +387,7 @@ build applies migrations, seeds and builds in one step. Details:
 | [Pending work](./progress-status/09-progress-tracking/PENDING-WORK.md) | Open items, blockers and reconciliation ledger |
 | [Architecture tracker](./progress-status/09-progress-tracking/ARCHITECTURE-TRACKER.md) | Course-and-book architecture build status |
 | [Course directory](./courses/README.md) | Active manuscript workspaces and per-course status |
-| Consolidated chapter outlines | 35 `chapters_outline.md` planning documents, one per course A01–A04, B03–E07 and YE-01–YE-05, at each course root under [`courses/`](./courses/README.md) |
+| Consolidated chapter outlines | 41 `chapters_outline.md` planning documents, one per course A01–E07 and YE-01–YE-05, at each course root under [`courses/`](./courses/README.md) |
 | [Changelog](./CHANGELOG.md) | Dated record of every delivery |
 | [Contributing](./CONTRIBUTING.md) | Contribution standards and checklist |
 | [Licence status](./LICENSE-STATUS.md) | Rights and reuse position |
