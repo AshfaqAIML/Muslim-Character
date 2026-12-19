@@ -54,7 +54,12 @@
 - [Speech filter diagram](visuals/CHAPTER-07-SPEECH-FILTER-DIAGRAM.svg)
 - [Listening posture card](visuals/CHAPTER-07-LISTENING-POSTURE-CARD.svg)
 
-## Chapter 08 visuals\n\n- [Table adab placemat](visuals/CHAPTER-08-TABLE-ADAB-PLACEMAT.svg)\n- [Meal gratitude and cleanliness card](visuals/CHAPTER-08-MEAL-BLESSINGS-CARD.svg)\n\n## Governing planning documents
+## Chapter 08 visuals
+
+- [Table adab placemat](visuals/CHAPTER-08-TABLE-ADAB-PLACEMAT.svg)
+- [Meal gratitude and cleanliness card](visuals/CHAPTER-08-MEAL-BLESSINGS-CARD.svg)
+
+## Governing planning documents
 
 - [Consolidated course outline document](../../../course_outline_document.md)
 - [Course architecture](../../../COURSE-ARCHITECTURE_v1.0.md)
