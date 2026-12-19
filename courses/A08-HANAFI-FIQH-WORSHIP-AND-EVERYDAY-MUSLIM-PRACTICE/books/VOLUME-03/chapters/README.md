@@ -7,7 +7,7 @@
 | باب | عنوان | مسودہ | جوابی کلید | ماخذی رجسٹر | بصری مواد | حیثیت |
 |---|---|---|---|---|---|---|
 | 12 | روزمرہ زندگی میں حلال و حرام | [باب 12](CHAPTER-12-HALAL-AND-HARAM-IN-EVERYDAY-LIFE.md) | [جوابی کلید](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [ماخذی رجسٹر](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | [گھر کا آڈٹ](visuals/CHAPTER-12-HOUSEHOLD-HALAL-AUDIT.svg) · [تحقیق کا خاکہ](visuals/CHAPTER-12-DOUBTFUL-MATTER-INQUIRY-SPECTRUM.svg) | ابتدائی اردو مسودہ؛ نظرثانی باقی |
-| 13 | Personal Cleanliness and Islamic Adab | [خاکہ](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | — | صرف خاکہ |
+| 13 | ذاتی صفائی اور اسلامی آداب | [باب 13](CHAPTER-13-PERSONAL-CLEANLINESS-AND-ISLAMIC-ADAB.md) | [جوابی کلید](answer-keys/CHAPTER-13-ANSWER-KEY.md) | [ماخذی رجسٹر](source-registers/CHAPTER-13-SOURCE-REGISTER.md) | [صفائی کارڈ](visuals/CHAPTER-13-PROPHETIC-HYGIENE-CARD.svg) · [گھر کی فہرست](visuals/CHAPTER-13-CLEAN-HOME-CHECKLIST.svg) | ابتدائی اردو مسودہ؛ نظرثانی باقی | [خاکہ](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | — | صرف خاکہ |
 | 14 | Recognised Jurisprudential Differences | [خاکہ](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | — | صرف خاکہ |
 | 15 | Finding Reliable Answers to Practical Fiqh Questions | [خاکہ](../chapter-outlines/CHAPTER-15-OUTLINE.md) | — | — | — | صرف خاکہ |
 
