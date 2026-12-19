@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** B01 and B05
 - **Primary discipline:** Islamic ethics and personal wellbeing
-- **Course status:** Initial editorial production underway — Chapters 01–07 of 12 have initial packages; source collation and all human review gates remain open
+- **Course status:** Initial editorial production underway — Chapters 01–10 of 12 have initial packages; source collation and all human review gates remain open
 
 ## Course Description
 
@@ -141,3 +141,9 @@ The B06 chapter index, course README, consolidated chapter outline, course outli
 ## Production update — Chapter 09
 
 Chapter 09 — *Forgiveness Without Accepting Abuse* — has an initial five-file package: Urdu-first manuscript, separate teacher answer key, preliminary source register, Forgiveness and Safety Matrix SVG and Private Reflection Page SVG. B06 now has **9/12 initial chapter packages and 18/24 planned SVG visuals**. The manuscript distinguishes forgiveness, optional reconciliation, trust, repair, rights and safety; it does not require forgiveness, renewed access, withdrawal of complaints or reconciliation. Qur'an 3:134 requires full-context tafsir review; the conquest of Makkah is a Seerah research lead and no popular dialogue is quoted as verbatim. Personal reflection is optional/private and may use a fictional or low-risk example. All source leads remain UNVERIFIED. Qualified scholarly, psychological/educational, Urdu/Arabic, editorial, accessibility and safeguarding review remains open. D-03 and D-04 remain curriculum-owner decisions. **Next: Chapter 10 — Resilience and Seeking Support.**
+
+## B06 — Chapter 10 initial editorial package — 19 December 2026
+
+Chapter 10 — *Resilience and Seeking Support* — now has its five-file initial package: Urdu-first manuscript, separate teacher answer key, preliminary source register, Resilience Stack Diagram SVG and Helper Map Worksheet SVG. B06 first-draft progress is **10/12 initial packages and 20/24 planned SVG visuals**. The manuscript follows the approved three-topic outline: the four-layer teaching aid (faith, meaning, skills, people); a personal plan with daily maintenance and early-warning signs; and help-seeking with a helper map and barriers addressed. The four-layer stack is a modern educational framework, not a clinical instrument or Prophetic formula. Early-warning signs are not diagnoses; persistent, severe or impairing concerns warrant qualified assessment. The plan is optional and private, and fictional examples are acceptable. Immediate danger, abuse or safeguarding concerns require safety and appropriate urgent support; a worksheet must never delay help. Qur'anic, Hadith, classical and contemporary research leads remain UNVERIFIED pending printed-source collation and qualified review. D-03 and D-04 remain curriculum-owner decisions. Scholarly, psychological/educational, Urdu/Arabic, editorial, accessibility and safeguarding gates remain open. No scholarly, clinical or publication approval is implied.
+
+**Next: Chapter 11 — Mental Health Literacy and Professional Help.**
