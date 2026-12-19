@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">زکوٰۃ کے آٹھ مصارف</title>
+<desc id="desc">سورۃ التوبہ آیت 60 کے آٹھ معروف مصارف کے ناموں پر مشتمل تعلیمی چارٹ۔ جدید اطلاق اور ہر مصرف کی فقہی تعریف ماہر کی تصدیق کے تابع ہے۔</desc>
+<rect width="1200" height="900" fill="#fbfaf6"/>
+<text x="600" y="72" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="42" fill="#17324d">زکوٰۃ کے آٹھ مصارف</text>
+<text x="600" y="115" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="22" fill="#526477">قرآنی حوالہ: سورۃ التوبہ، آیت ۶۰ — تعلیمی اصطلاحی فہرست</text>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle">
+<rect x="80" y="165" width="480" height="125" rx="20" fill="#e4edf3" stroke="#45657a" stroke-width="3"/><text x="320" y="220" font-size="32" fill="#17324d">۱ — فقراء</text><text x="320" y="258" font-size="18" fill="#526477">ضرورت مند افراد</text>
+<rect x="640" y="165" width="480" height="125" rx="20" fill="#e8efe4" stroke="#58764f" stroke-width="3"/><text x="880" y="220" font-size="32" fill="#25442c">۲ — مساکین</text><text x="880" y="258" font-size="18" fill="#526477">کم وسائل رکھنے والے</text>
+<rect x="80" y="320" width="480" height="125" rx="20" fill="#f4ead7" stroke="#98713a" stroke-width="3"/><text x="320" y="375" font-size="32" fill="#5b421e">۳ — عاملین</text><text x="320" y="413" font-size="18" fill="#70572f">مقرر کردہ انتظامی کارکن</text>
+<rect x="640" y="320" width="480" height="125" rx="20" fill="#eee6f2" stroke="#735b83" stroke-width="3"/><text x="880" y="375" font-size="32" fill="#493655">۴ — مؤلفۃ القلوب</text><text x="880" y="413" font-size="18" fill="#5f4e6b">فقہی تفصیل و اطلاق تحقیق طلب</text>
+<rect x="80" y="475" width="480" height="125" rx="20" fill="#e9ecef" stroke="#65717a" stroke-width="3"/><text x="320" y="530" font-size="32" fill="#263746">۵ — رقاب</text><text x="320" y="568" font-size="18" fill="#526477">آزادی سے متعلق مصرف</text>
+<rect x="640" y="475" width="480" height="125" rx="20" fill="#f5e7e4" stroke="#98635b" stroke-width="3"/><text x="880" y="530" font-size="32" fill="#603a35">۶ — غارمین</text><text x="880" y="568" font-size="18" fill="#70514b">مقروض افراد</text>
+<rect x="80" y="630" width="480" height="125" rx="20" fill="#e7edf4" stroke="#566d8b" stroke-width="3"/><text x="320" y="685" font-size="32" fill="#273d5b">۷ — فی سبیل اللہ</text><text x="320" y="723" font-size="18" fill="#526477">تعریف و اطلاق ماہر سے معلوم کریں</text>
+<rect x="640" y="630" width="480" height="125" rx="20" fill="#e9efe8" stroke="#668166" stroke-width="3"/><text x="880" y="685" font-size="32" fill="#2c4931">۸ — ابن السبیل</text><text x="880" y="723" font-size="18" fill="#526477">مسافر / راہ گیر</text>
+</g>
+<text x="600" y="815" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="20" fill="#7a3f37">صرف فہرست کی بنیاد پر کسی ادارے یا منصوبے کو مستحق قرار نہ دیں۔</text>
+</svg>
