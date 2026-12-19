@@ -74,7 +74,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | Course | Planned volumes | Workspace / current content | Draft progress | Current stage |
 |---|---:|---|---:|---|
 | [B01 — Akhlaq](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/README.md) | 1 | Volume I Chapters 01–13 manuscripts, separate teacher keys, preliminary source registers and twenty-six original SVG visuals; consolidated course outline document maintained | 13 / 14 | First Urdu editorial drafts; source collation and all review gates pending |
-| B02 — Adab | 1 | No manuscript workspace found | 0 / planned | Planned |
+| [B02 — Adab](../../courses/B02-ADAB-MANNERS-ETIQUETTE-AND-ISLAMIC-SOCIAL-CONDUCT/README.md) | 1 | Consolidated course outline document; Volume I Chapter 01 manuscript, separate answer key, preliminary source register and two original SVG visuals | 1 / 13 | First Urdu editorial draft; source collation and review gates pending |
 | B03 — Tazkiyah | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B04 — Worship and Spiritual Discipline | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B05 — Muslim Identity and Personal Development | 1 | No manuscript workspace found | 0 / planned | Planned |
