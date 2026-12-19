@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 5
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file editorial package committed — review gates open
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial five-file editorial package committed.** Manuscript, separate teacher key, preliminary source register and two original SVG visuals are present. All sources remain UNVERIFIED; qualified scholarly, bereavement/psychological, educational, Urdu/Arabic, editorial, accessibility and safeguarding review remains open. No approval or publication clearance is implied.
 
 ## Chapter Purpose
 
@@ -89,12 +89,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial Urdu-first manuscript committed — review required
+- Source collation: Research leads registered; all remain UNVERIFIED
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
 - Publication: Not started
+
+## Initial Package and Review Notes
+
+The initial package contains the Urdu-first manuscript, separate teacher answer key, preliminary source register, Mourning Path Map SVG and Support Presence Guide SVG. The manuscript does not present grief as weak faith or a failure of patience; does not impose a fixed mourning period; and does not treat stage models as universal. The practical task may use a fictional scenario and never requires personal disclosure. Funeral fiqh, inheritance and disputed devotional customs require qualified local guidance. All source leads remain UNVERIFIED pending printed-edition checks and qualified human review.
 
 ## Editorial Notes
 
