@@ -16,7 +16,7 @@ This document consolidates the authoritative B04 course identity, learner profil
 
 It is the working reference to consult before drafting any B04 chapter. The individual chapter-outline files remain the controlling source for each chapter's exact title, purpose, learning objectives, topics, key questions, practical task, visual resources, and assessment plan. This consolidation does not replace or silently revise those files.
 
-**Current manuscript progress: 4 / 12.** B04 has a course architecture, a volume specification and twelve chapter outlines. Chapters 01–04 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and two original SVG visuals each. Chapters 05–12 remain undrafted; source collation and all human review gates remain open.
+**Current manuscript progress: 5 / 12.** B04 has a course architecture, a volume specification and twelve chapter outlines. Chapters 01–05 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and two original SVG visuals each. Chapters 06–12 remain undrafted; source collation and all human review gates remain open.
 
 ## Authority and document hierarchy
 
@@ -609,3 +609,10 @@ Before each chapter:
 - `progress-status/07-governance-and-safeguarding/SAFEGUARDING.md`
 
 **End of B04 Course Outline Document — Version 1.0.**
+
+
+## Chapter 05 production record — 19 December 2026
+
+Chapter 05, **Dua: Supplication and Dependence on Allah.**, now has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVGs: Du'a Manners Card and Du'a Notebook Guide. The manuscript preserves the outline's three themes: the status of du'a, its manners, and how to approach an apparently unanswered supplication. The practical notebook is optional and private. It must never be collected or scored. The discussion distinguishes the digital locator for Tirmidhi 3372 from the separate weak route indexed as 3371, limits the Fadalah report to its prayer context, and records the parent/traveller report and three-outcome report without overclaiming. Detailed Hanafi questions are referred to A08.
+
+**Source status:** Qur'anic, Hadith and classical-work leads remain UNVERIFIED pending exact printed-edition collation and qualified human review. Digital sources are research locators only. No Arabic Qur'anic or Hadith text or word-for-word Urdu translation is reproduced. Scholarly, educational, editorial, Urdu, accessibility and safeguarding gates remain open. D-03 and D-04 remain curriculum-owner decisions.
