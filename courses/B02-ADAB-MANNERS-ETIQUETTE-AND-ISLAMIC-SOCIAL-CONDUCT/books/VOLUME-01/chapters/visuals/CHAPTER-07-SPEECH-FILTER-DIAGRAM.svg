@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Speech filter: pause before speaking</title><desc id="desc">An Urdu-first three-question decision flow for truthful, useful and respectful speech, with a safety exception for reporting harm.</desc>
+<rect width="1200" height="900" rx="36" fill="#f4f2ea"/><rect x="42" y="42" width="1116" height="816" rx="28" fill="#fffdf8" stroke="#34495e" stroke-width="4"/>
+<text x="600" y="112" text-anchor="middle" font-family="Noto Naskh Arabic,serif" font-size="46" fill="#243746">بولنے سے پہلے تین سوال</text>
+<text x="600" y="155" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#586b78">PAUSE • CHECK • SPEAK WITH CARE</text>
+<g font-family="Noto Naskh Arabic,serif" text-anchor="middle">
+<rect x="180" y="205" width="840" height="132" rx="22" fill="#e7eff7" stroke="#54789b" stroke-width="3"/>
+<text x="600" y="258" font-size="35" fill="#294c70">کیا یہ بات درست ہے؟</text><text x="600" y="302" font-size="23" fill="#3d5e7d">کیا مجھے معلوم ہے یا صرف سنی سنائی ہے؟</text>
+<path d="M600 342 V380" stroke="#526b78" stroke-width="5"/><path d="M584 365 L600 383 L616 365" fill="none" stroke="#526b78" stroke-width="5"/>
+<rect x="180" y="392" width="840" height="132" rx="22" fill="#e8f1eb" stroke="#56816a" stroke-width="3"/>
+<text x="600" y="445" font-size="35" fill="#28583c">کیا یہ مناسب اور مفید ہے؟</text><text x="600" y="489" font-size="23" fill="#3f6a50">کیا اس سے وضاحت، مدد یا خیر ہوگی؟</text>
+<path d="M600 529 V567" stroke="#526b78" stroke-width="5"/><path d="M584 552 L600 570 L616 552" fill="none" stroke="#526b78" stroke-width="5"/>
+<rect x="180" y="579" width="840" height="132" rx="22" fill="#f6ecdf" stroke="#a87943" stroke-width="3"/>
+<text x="600" y="632" font-size="35" fill="#75491e">کیا میں احترام سے کہہ سکتا/سکتی ہوں؟</text><text x="600" y="676" font-size="23" fill="#8b6034">الفاظ، وقت اور مخاطب کا خیال رکھیں۔</text>
+<rect x="100" y="748" width="470" height="72" rx="18" fill="#e4f0e9" stroke="#56816a" stroke-width="3"/>
+<text x="335" y="793" font-size="27" fill="#28583c">ہاں: مناسب بات کہیں</text>
+<rect x="630" y="748" width="470" height="72" rx="18" fill="#f3e7e7" stroke="#a35b5b" stroke-width="3"/>
+<text x="865" y="793" font-size="27" fill="#793d3d">نہیں: رک جائیں یا بہتر طریقہ چنیں</text>
+</g>
+<text x="600" y="846" text-anchor="middle" font-family="Noto Naskh Arabic,serif" font-size="20" fill="#793d3d">خطرہ یا بدسلوکی ہو تو خاموش نہ رہیں؛ محفوظ ذمہ دار بالغ سے مدد لیں۔</text>
+</svg>
