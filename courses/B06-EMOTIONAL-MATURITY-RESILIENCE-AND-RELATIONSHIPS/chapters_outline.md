@@ -563,6 +563,8 @@ Why it belongs here: the chapter carries its part's purpose — manage anger, an
 
 **Initial package update — 19 December 2026:** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVGs (Mourning Path Map; Support Presence Guide) are committed. The manuscript treats grief as a human experience compatible with patience, uses the Prophetic example of Ibrahim's death and the Qur'anic account of Ya'qub's sorrow with context, avoids a universal grief-stage sequence or fixed deadline, and provides consent-based support guidance. The practical task may use a fictional situation; personal disclosure is not required. Funeral fiqh and inheritance require qualified local advice. All source leads remain UNVERIFIED pending printed-edition collation and qualified specialist review.
 
+**Initial package update — 19 December 2026:** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVGs (Mourning Path Map; Support Presence Guide) are committed. The manuscript treats grief as a human experience compatible with patience, uses the Prophetic example of Ibrahim's death and the Qur'anic account of Ya'qub's sorrow with context, avoids a universal grief-stage sequence or fixed deadline, and provides consent-based support guidance. The practical task may use a fictional situation; personal disclosure is not required. Funeral fiqh and inheritance require qualified local advice. All source leads remain UNVERIFIED pending printed-edition collation and qualified specialist review.
+
 ---
 
 ### Chapter 06 — Self-Respect and Healthy Boundaries
