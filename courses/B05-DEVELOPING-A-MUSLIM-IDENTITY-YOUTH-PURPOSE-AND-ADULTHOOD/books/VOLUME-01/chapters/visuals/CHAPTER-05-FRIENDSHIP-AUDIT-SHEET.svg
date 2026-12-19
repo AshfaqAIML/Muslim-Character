@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+  <title id="title">دوستی کا جائزہ — Friendship Audit Sheet</title>
+  <desc id="desc">اردو تعلیمی ورک شیٹ جس میں طالب علم نجی طور پر دوستی کے احترام، سچائی، حدود، خیر خواہی، باہمی تعاون اور ذمہ داری کے پہلوؤں پر غور کرتا ہے۔ یہ کسی دوست کی درجہ بندی یا نام جمع کرنے کا فارم نہیں۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fb}.panel{fill:#fff;stroke:#cbd5e1;stroke-width:2}.green{fill:#eaf5ef;stroke:#4e8b68;stroke-width:3}
+      .blue{fill:#e8f1fb;stroke:#4c78a8;stroke-width:3}.amber{fill:#fff4df;stroke:#bd8b35;stroke-width:3}
+      .head{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:38px;font-weight:700;fill:#172536}
+      .sub{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:27px;fill:#1e2e40}
+      .body{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:22px;fill:#263548}
+      .small{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:19px;fill:#394b60}
+      .latin{font-family:Arial,sans-serif;font-size:18px;fill:#425466}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="1000"/>
+  <text x="700" y="64" text-anchor="middle" class="head">دوستی کا جائزہ</text>
+  <text x="700" y="105" text-anchor="middle" class="latin">Friendship Audit Sheet — Private Reflection</text>
+
+  <rect x="80" y="140" width="1240" height="120" rx="20" class="panel"/>
+  <text x="700" y="188" text-anchor="middle" class="sub">دوستی میں کن باتوں کو دیکھیں؟</text>
+  <text x="700" y="230" text-anchor="middle" class="small">یہ اپنے رویّے اور تعلق پر غور ہے؛ دوستوں کی فہرست یا لوگوں کی درجہ بندی نہیں۔</text>
+
+  <rect x="90" y="290" width="590" height="275" rx="22" class="green"/>
+  <text x="385" y="340" text-anchor="middle" class="sub">حوصلہ دینے والی صحبت</text>
+  <text x="385" y="390" text-anchor="middle" class="body">سچائی اور امانت</text>
+  <text x="385" y="435" text-anchor="middle" class="body">احترام اور خیر خواہی</text>
+  <text x="385" y="480" text-anchor="middle" class="body">حدود اور انکار کا احترام</text>
+  <text x="385" y="525" text-anchor="middle" class="body">باہمی مدد اور ذمہ داری</text>
+
+  <rect x="720" y="290" width="590" height="275" rx="22" class="amber"/>
+  <text x="1015" y="340" text-anchor="middle" class="sub">رک کر غور کرنے کے اشارے</text>
+  <text x="1015" y="390" text-anchor="middle" class="body">جھوٹ، دھوکا یا وعدہ خلافی</text>
+  <text x="1015" y="435" text-anchor="middle" class="body">تضحیک، دھمکی یا دباؤ</text>
+  <text x="1015" y="480" text-anchor="middle" class="body">نجی بات یا حدود کی خلاف ورزی</text>
+  <text x="1015" y="525" text-anchor="middle" class="body">بار بار نقصان دہ کام پر اصرار</text>
+
+  <rect x="90" y="600" width="1220" height="250" rx="22" class="blue"/>
+  <text x="700" y="650" text-anchor="middle" class="sub">اپنے آپ سے پوچھیں</text>
+  <text x="700" y="705" text-anchor="middle" class="body">کیا ہم ایک دوسرے کی عزت کرتے ہیں؟</text>
+  <text x="700" y="750" text-anchor="middle" class="body">کیا میں محفوظ طریقے سے “نہیں” کہہ سکتا/سکتی ہوں؟</text>
+  <text x="700" y="795" text-anchor="middle" class="body">کیا غلطی ہو تو بات چیت اور اصلاح ممکن ہے؟</text>
+
+  <rect x="90" y="880" width="1220" height="75" rx="18" class="panel"/>
+  <text x="700" y="925" text-anchor="middle" class="small">مقصد اصلاح ہے، فیصلہ نہیں۔ نام نہ لکھیں؛ یہ ورک شیٹ نجی اور اختیاری ہے۔</text>
+</svg>
