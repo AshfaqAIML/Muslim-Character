@@ -17,7 +17,7 @@ The B06 workspace develops emotional literacy, compassionate communication, heal
 - Core textbook: *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: B01 and B05
-- Status: **Chapters 01–03 of 12 have initial editorial packages; source collation and all human review gates remain open.**
+- Status: **Chapters 01–04 of 12 have initial editorial packages; source collation and all human review gates remain open.**
 
 ## Chapter 01 — Understanding Human Emotions
 
@@ -50,9 +50,20 @@ This chapter presents heart, reason and body as a limited introductory teaching 
 
 This chapter explains anger's possible physical signs and common triggers, distinguishes protection of rights from ego-driven retaliation, and teaches a qualified map of distinct Prophetic reports. It does not present the reports as one fixed sequence. The wudu report in Sunan Abi Dawud 4784 is recorded with its grading disagreement and is not taught as an established or obligatory Prophetic instruction. The chapter closes with apology, concrete amends and prevention. All sources remain UNVERIFIED; scholarly, educational, Urdu/Arabic, accessibility and safeguarding reviews remain open.
 
+
+## Chapter 04 — Fear, Hope and Worry
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-04-FEAR-HOPE-AND-WORRY.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Fear sorting table (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-04-FEAR-SORTING-TABLE.svg)
+- [Control circle worksheet (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-04-CONTROL-CIRCLE-WORKSHEET.svg)
+
+This chapter distinguishes protective fear from fear that has moved beyond available evidence, while preserving respect for genuine danger and practical safety. It develops hope and fear together as an Islamic ethical balance; the “two wings” image is clearly identified as a teaching metaphor, not a Hadith. It connects hope with repentance, prayer and sustainable effort, and introduces a non-clinical worry/evidence/control-circle activity. Persistent or impairing worry is normalised as a reason to seek appropriate professional help; India's Tele-MANAS short code 14416 is included as a research lead and must be rechecked before publication. All source leads remain UNVERIFIED, and every qualified human review gate remains open.
+
 ## B06 first-draft status
 
-B06 has **3/12 initial chapter packages**: three Urdu-first manuscripts, three separate teacher keys, three preliminary source registers and six original SVG visuals. All religious and contemporary research leads remain UNVERIFIED. Scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility and safeguarding review remains outstanding. D-03 and D-04 remain owner decisions.
+B06 has **4/12 initial chapter packages**: four Urdu-first manuscripts, four separate teacher keys, four preliminary source registers and eight original SVG visuals. All religious and contemporary research leads remain UNVERIFIED. Scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility and safeguarding review remains outstanding. D-03 and D-04 remain owner decisions.
 
 ## How to continue
 
@@ -62,4 +73,4 @@ B06 has **3/12 initial chapter packages**: three Urdu-first manuscripts, three s
 4. Produce a separate teacher key, preliminary source register and two accessible original SVGs for each chapter.
 5. Update course and central progress records, then read back every committed file.
 
-**Next: Chapter 04 — Fear, Hope and Worry.**
+**Next: Chapter 05 — Grief, Loss and Patience.**
