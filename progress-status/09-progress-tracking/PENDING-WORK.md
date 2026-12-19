@@ -1,3 +1,9 @@
+### B05 — Chapter 12 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 12 — Preparing for Responsible Adulthood** to `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Readiness Rubric; Covenant Template). B05 first-draft progress is now **12/12 chapter packages**: twelve manuscripts, twelve separate teacher keys, twelve preliminary source registers and twenty-four original SVG visuals.
+
+The chapter closes the B05 sequence with a flexible five-domain readiness plan, adaptable five-year milestones, safe mentors and companions, self-governance, family/community contribution, lifelong learning and a private revisable covenant. A mentor witness is conditional on consent and safety. The manuscript does not invent a graduation supplication or attribute an unverified formula to the Prophet ﷺ; learners may make personal supplication in their own language. All source leads remain **UNVERIFIED** pending selected printed-source collation and qualified review. Scholarly, educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. D-03 and D-04 remain owner decisions. **Next B05 milestone:** printed-source collation and multidisciplinary review across the completed first-draft set, not additional chapter drafting.
+
 ### B05 — Chapter 11 initial editorial package committed — 19 December 2026
 
 Committed **Chapter 11 — Digital Identity and Social Pressure** to the main branch: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Digital Identity Audit Sheet; Comparison Antidote Card). B05 first-draft progress is now **11/12 chapter packages**: eleven manuscripts, eleven separate teacher keys, eleven preliminary source registers and twenty-two original SVG visuals.
@@ -6,7 +12,7 @@ The package follows the three approved topics: the online self and digital footp
 
 Research leads include Qur'an 17:36, 24:15–16, 33:70, 49:6, 49:11–12 and 96:14; Sahih al-Bukhari 6018; Sahih Muslim 2589; the APA 2023 adolescent social-media health advisory; and UNICEF online privacy guidance. Online locator pages were opened for the Qur'anic passages and Hadith reports, and APA/UNICEF material was reviewed for preliminary educational context. All source-register entries nevertheless remain **UNVERIFIED** pending selected printed-source collation, Urdu translation/tafsir checks, Hadith-numbering reconciliation and qualified review. Contemporary research is not treated as religious proof, and its findings are not generalised to all young people.
 
-Qualified Sunni Hanafi/Ahl-e-Sunnat Tafsir and Hadith review, educational/developmental and digital-safety review, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance. **Next B05 task:** Chapter 12 — *Preparing for Responsible Adulthood*.
+Qualified Sunni Hanafi/Ahl-e-Sunnat Tafsir and Hadith review, educational/developmental and digital-safety review, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance. **Completed next task:** Chapter 12 — *Preparing for Responsible Adulthood* (the package is recorded above).
 
 ### B05 — Chapter 10 initial editorial package committed — 19 December 2026
 
