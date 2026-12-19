@@ -401,20 +401,20 @@ A package is an initial editorial draft only after its files exist and have been
 
 ## Initial B05 production state
 
-Current production state after Chapter 04 package creation:
+Current production state after Chapter 05 package creation:
 
 - Course architecture: present.
 - Volume specification: present.
 - Individual chapter outlines: 12 / 12 present.
 - Consolidated course outline document: present and maintained.
-- Chapter manuscripts: 4 / 12.
-- Separate teacher answer keys: 4 / 12.
-- Preliminary chapter source registers: 4 / 12; all entries UNVERIFIED.
-- Original SVG visuals: 8 / 24.
-- Chapter 01–04 outlines, course README and chapter index: updated.
+- Chapter manuscripts: 5 / 12.
+- Separate teacher answer keys: 5 / 12.
+- Preliminary chapter source registers: 5 / 12; all entries UNVERIFIED.
+- Original SVG visuals: 10 / 24.
+- Chapter 01–05 outlines, course README and chapter index: updated.
 - Source collation and all human review gates: pending.
 
-**Next authorised production task:** B05 — Chapter 05, *Friendship and Peer Pressure.* Re-open its exact outline, source framework and cross-course boundaries before drafting.
+**Next authorised production task:** B05 — Chapter 06, *Making Difficult Decisions.* Re-open its exact outline, source framework and cross-course boundaries before drafting.
 
 
 ## Chapter 02 implementation update — 19 December 2026
@@ -444,3 +444,14 @@ The package follows the approved three-topic outline: distinguishing secure conf
 The working source leads are Qur'an 31:18, 17:37, 49:13 and 53:32; Sahih al-Bukhari 6162; Sahih Muslim 2588 and 2564c; and provisional classical/academic reading leads. All entries remain **UNVERIFIED** pending selected printed-source collation, translation and tafsir checks, Hadith numbering reconciliation and qualified review. The outline's “equal-scale hadith's counsel” remains a provisional editorial interpretation requiring curriculum-owner and Hadith-specialist confirmation. No Arabic text or word-for-word translation has been inserted. The one-week praise-and-criticism reflection is private, optional and non-diagnostic.
 
 Qualified Tafsir/Hadith/Sunni Hanafi-Ahl-e-Sunnat, Urdu/Arabic, educational/developmental, editorial, accessibility and safeguarding review remains open. D-03 and D-04 remain owner decisions. **Next: Chapter 05 — Friendship and Peer Pressure.**
+
+
+## Chapter 05 implementation update — 19 December 2026
+
+Chapter 05 — *Friendship and Peer Pressure* — now has its initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed to main. B05's initial editorial package count is **5/12**: five manuscripts, five separate teacher answer keys, five preliminary source registers and ten visuals.
+
+The package follows the approved three-topic outline: the influence of close companions; clear, calm and brief refusal scripts with safe exit planning and positive alternative company; and friendship maintained with loyalty, gentle advice and boundaries. It distinguishes voluntary solitude from unwanted loneliness without diagnosing learners. The friendship audit and three refusal-line rehearsal are optional and private. Names, messages and private relationship details must not be collected. Minors are directed to trusted adult support where safety concerns arise.
+
+Research leads include Qur'an 18:28, 9:119, 25:27–29 and 43:67; Sahih al-Bukhari 2101; Sunan Abi Dawud 4833; Jami' al-Tirmidhi 2378; and provisional classical/developmental reading leads. The two Hadith topics are kept distinct. Abu Isa al-Tirmidhi's grading note and later grader notes are separately recorded; all entries remain **UNVERIFIED** pending selected printed-source collation and qualified review. No Arabic quotation or word-for-word translation has been inserted.
+
+Qualified Tafsir/Hadith/Sunni Hanafi-Ahl-e-Sunnat, Urdu/Arabic, educational/developmental, editorial, accessibility and safeguarding review remains open. D-03 and D-04 remain owner decisions. **Next: Chapter 06 — Making Difficult Decisions.**
