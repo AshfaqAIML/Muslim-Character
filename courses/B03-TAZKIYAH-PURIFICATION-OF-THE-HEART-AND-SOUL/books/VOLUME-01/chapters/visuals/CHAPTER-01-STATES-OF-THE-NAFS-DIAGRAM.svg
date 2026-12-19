@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">قرآنی تعبیراتِ نفس — تعارفی خاکہ</title>
+  <desc id="desc">A non-linear educational diagram showing three Qur'anic expressions associated with the nafs. The three panels are not a ranking, diagnosis, or fixed sequence.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f5ef}.panel{fill:#fff;stroke:#34495e;stroke-width:2}.heading{font:700 34px sans-serif;fill:#172b3a}.sub{font:600 25px sans-serif;fill:#243b53}.body{font:22px sans-serif;fill:#263746}.small{font:18px sans-serif;fill:#465766}.line{stroke:#607d8b;stroke-width:3;stroke-dasharray:9 9;fill:none}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="24"/>
+  <text x="600" y="72" text-anchor="middle" class="heading">نفس کی قرآنی تعبیرات</text>
+  <text x="600" y="112" text-anchor="middle" class="small">تعارفی مطالعہ — مکمل درجہ بندی یا روحانی تشخیص نہیں</text>
+  <path class="line" d="M600 150 V190 M600 190 H220 V230 M600 190 V230 M600 190 H980 V230"/>
+  <rect class="panel" x="55" y="230" width="330" height="330" rx="20"/>
+  <text x="220" y="290" text-anchor="middle" class="sub">نفسِ امّارہ</text>
+  <text x="220" y="335" text-anchor="middle" class="body">برائی کی طرف مائل ہونے</text>
+  <text x="220" y="368" text-anchor="middle" class="body">کے پہلو کا مطالعہ</text>
+  <text x="220" y="435" text-anchor="middle" class="small">تحقیقی مقام</text>
+  <text x="220" y="470" text-anchor="middle" class="body">یوسف 12:53</text>
+  <text x="220" y="520" text-anchor="middle" class="small">سیاق اور تفسیر ضروری</text>
+  <rect class="panel" x="435" y="230" width="330" height="330" rx="20"/>
+  <text x="600" y="290" text-anchor="middle" class="sub">نفسِ لوّامہ</text>
+  <text x="600" y="335" text-anchor="middle" class="body">ملامت کرنے والے نفس</text>
+  <text x="600" y="368" text-anchor="middle" class="body">کی تعبیر</text>
+  <text x="600" y="435" text-anchor="middle" class="small">تحقیقی مقام</text>
+  <text x="600" y="470" text-anchor="middle" class="body">القیامہ 75:2</text>
+  <text x="600" y="520" text-anchor="middle" class="small">سیاق اور تفسیر ضروری</text>
+  <rect class="panel" x="815" y="230" width="330" height="330" rx="20"/>
+  <text x="980" y="290" text-anchor="middle" class="sub">نفسِ مطمئنہ</text>
+  <text x="980" y="335" text-anchor="middle" class="body">اطمینان یافتہ نفس</text>
+  <text x="980" y="368" text-anchor="middle" class="body">کی تعبیر</text>
+  <text x="980" y="435" text-anchor="middle" class="small">تحقیقی مقام</text>
+  <text x="980" y="470" text-anchor="middle" class="body">الفجر 89:27–30</text>
+  <text x="980" y="520" text-anchor="middle" class="small">سیاق اور تفسیر ضروری</text>
+  <rect x="105" y="600" width="990" height="105" rx="16" fill="#e9eef2" stroke="#526777" stroke-width="2"/>
+  <text x="600" y="642" text-anchor="middle" class="body">اہم احتیاط: یہ تین اصطلاحات ہر انسان کے لیے لازمی مرحلہ وار سیڑھی نہیں۔</text>
+  <text x="600" y="677" text-anchor="middle" class="small">کسی شخص کو ان میں سے کسی ایک کا قطعی لیبل نہ دیں؛ آیات کی تفسیر اہلِ علم سے پڑھیں۔</text>
+</svg>
