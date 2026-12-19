@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Day Stations for Dhikr — B04 Chapter 06</title>
+  <desc id="desc">An accessible, non-depictive learning diagram showing six everyday stations: waking, dressing, leaving home, travelling, returning from a journey, and sleeping. All stations connect to the central idea of remembering Allah.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f5ef}.panel{fill:#fff;stroke:#c9d2ce;stroke-width:2}.ink{fill:#233b36}.muted{fill:#536963}.accent{fill:#dfece5;stroke:#78958a;stroke-width:2}.line{stroke:#78958a;stroke-width:4;fill:none;stroke-linecap:round}.title{font:700 40px 'Noto Sans Arabic','Noto Sans',sans-serif}.sub{font:24px 'Noto Sans Arabic','Noto Sans',sans-serif}.cardhead{font:700 28px 'Noto Sans Arabic','Noto Sans',sans-serif}.body{font:22px 'Noto Sans Arabic','Noto Sans',sans-serif}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="1000"/>
+  <text x="700" y="80" text-anchor="middle" class="title ink" direction="rtl">دن کے معمولات اور ذکرِ الٰہی</text>
+  <text x="700" y="125" text-anchor="middle" class="sub muted" direction="rtl">روزمرہ زندگی کے چھ مواقع — ایک نرم یاد دہانی</text>
+  <path class="line" d="M700 250 L700 330 M700 670 L700 730 M375 500 L500 500 M900 500 L1025 500 M510 320 L580 385 M890 320 L820 385 M510 680 L580 615 M890 680 L820 615"/>
+  <circle cx="700" cy="500" r="150" class="accent"/>
+  <text x="700" y="475" text-anchor="middle" class="cardhead ink" direction="rtl">ذکرِ الٰہی</text>
+  <text x="700" y="520" text-anchor="middle" class="body muted" direction="rtl">زبان، دل اور عمل سے</text>
+  <text x="700" y="560" text-anchor="middle" class="body muted" direction="rtl">اللہ تعالیٰ کو یاد رکھنا</text>
+
+  <rect x="500" y="165" width="400" height="125" rx="22" class="panel"/>
+  <text x="700" y="215" text-anchor="middle" class="cardhead ink" direction="rtl">بیدار ہونا</text>
+  <text x="700" y="255" text-anchor="middle" class="body muted" direction="rtl">زندگی کی نعمت پر حمد</text>
+
+  <rect x="75" y="310" width="390" height="125" rx="22" class="panel"/>
+  <text x="270" y="360" text-anchor="middle" class="cardhead ink" direction="rtl">لباس پہننا</text>
+  <text x="270" y="400" text-anchor="middle" class="body muted" direction="rtl">نعمتِ لباس پر شکر</text>
+
+  <rect x="935" y="310" width="390" height="125" rx="22" class="panel"/>
+  <text x="1130" y="360" text-anchor="middle" class="cardhead ink" direction="rtl">گھر سے نکلنا</text>
+  <text x="1130" y="400" text-anchor="middle" class="body muted" direction="rtl">توکل اور ذمہ داری</text>
+
+  <rect x="75" y="565" width="390" height="125" rx="22" class="panel"/>
+  <text x="270" y="615" text-anchor="middle" class="cardhead ink" direction="rtl">سفر کے دوران</text>
+  <text x="270" y="655" text-anchor="middle" class="body muted" direction="rtl">اللہ کی قدرت اور حفاظت یاد کرنا</text>
+
+  <rect x="935" y="565" width="390" height="125" rx="22" class="panel"/>
+  <text x="1130" y="615" text-anchor="middle" class="cardhead ink" direction="rtl">سفر سے واپسی</text>
+  <text x="1130" y="655" text-anchor="middle" class="body muted" direction="rtl">حمد، توبہ اور رجوع</text>
+
+  <rect x="500" y="735" width="400" height="125" rx="22" class="panel"/>
+  <text x="700" y="785" text-anchor="middle" class="cardhead ink" direction="rtl">سونے سے پہلے</text>
+  <text x="700" y="825" text-anchor="middle" class="body muted" direction="rtl">دن کا اختتام یادِ الٰہی کے ساتھ</text>
+
+  <text x="700" y="930" text-anchor="middle" class="sub muted" direction="rtl">پانچ مواقع منتخب کریں؛ اپنے معمول اور حالات کے مطابق آسانی رکھیں۔</text>
+</svg>
