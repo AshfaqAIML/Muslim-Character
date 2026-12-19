@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 14+
 - **Prerequisites:** A01, A02 and B01
 - **Primary discipline:** Tazkiyah and Tasawwuf
-- **Course status:** In progress — Chapters 01–13 initial editorial drafts committed (13/14); source collation and all review gates pending
+- **Course status:** In progress — Chapters 01–14 initial editorial drafts committed (14/14); source collation and all review gates pending
 
 ## Course Description
 
