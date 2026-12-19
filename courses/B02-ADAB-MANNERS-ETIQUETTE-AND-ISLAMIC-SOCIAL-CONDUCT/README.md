@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B02
 
-This is the B02 manuscript workspace. The consolidated course outline document and initial Urdu editorial packages for Chapters 01–03 are committed. All three chapters remain drafts; no content has been approved by qualified scholars or passed the publication gates.
+This is the B02 manuscript workspace. The consolidated course outline document and initial Urdu editorial packages for Chapters 01–04 are committed. All four chapters remain drafts; no content has been approved by qualified scholars or passed the publication gates.
 
 ## Documents
 
@@ -18,7 +18,7 @@ This is the B02 manuscript workspace. The consolidated course outline document a
 - Core textbook: *The Art of Adab: How a Muslim Lives, Learns and Interacts*
 - Planned volumes: 1 · Planned chapters: 13
 - Target age: 7–18 · Prerequisites: None
-- Status: **In progress — Chapters 01–03 first editorial packages committed; 3/13 started**
+- Status: **In progress — Chapters 01–04 first editorial packages committed; 4/13 started**
 
 ## How to write a chapter here
 
