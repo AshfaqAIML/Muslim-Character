@@ -1,3 +1,15 @@
+
+
+### B06 — Chapter 06 initial editorial package committed — 19 December 2026
+
+Chapter 06 — *Self-Respect and Healthy Boundaries* — now has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Boundary Ladder Diagram; Boundary Scripts Card). B06 first-draft progress is **6/12 packages and 12/24 visuals**. The package follows the approved three-topic outline: human dignity and self-respect versus pride; mutual boundaries around time, body, possessions, privacy and values; and a low-risk response ladder of state, restate, distance and involve. The ladder is a modern teaching framework, not a Prophetic sequence or universal legal procedure. In abuse, threats, coercion, exploitation or a power imbalance, learners are not instructed to confront the person; safety and trusted support take priority. The practical task may use a fictional or low-risk scenario and does not require personal disclosure.
+
+Qur'anic research lead: Al-Isra 17:70. Hadith research leads: Sahih al-Bukhari 10 and 6018; Sahih Muslim 2564a and 2998a,b; Nawawi 40 Hadith 32 (trace to primary sources). Digital discovery locators are recorded in the chapter source register, but every source remains **UNVERIFIED** pending selected printed-edition collation, approved Urdu translation, tafsir/sharh and qualified human review. B01 (self-respect versus pride) and B06 Chapter 09 (forgiveness without accepting abuse) are cross-referenced without duplicating their full scopes.
+
+The B06 chapter index and course README link the complete package. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review where religious interpretation is involved, educational/psychological and safeguarding review, Urdu/Arabic proofing, editorial and accessibility checks remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied.
+
+**Next B06 task:** Chapter 07 — *Empathy and Understanding Others*.
+
 # Course Progress — The Muslim Generation
 
 **Repository:** [AshfaqAIML/Muslim-Character](https://github.com/AshfaqAIML/Muslim-Character)
@@ -22,7 +34,7 @@
 | Manuscript workspaces with chapter drafts | 16 | A03, A05, A06, A07, A08, YE-01, A02, YE-03, YE-04, YE-05, B01, B02, B03, B04, B05 and B06; A03 and YE-03 are paused |
 | Chapter manuscripts across these workspaces | 192 | 10 A03 + 13 A05 + 14 A06 + 16 A07 + 15 A08 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 14 B03 + 12 B04 + 12 B05 + 5 B06 |
 | Separate chapter answer keys | 192 | One separate teacher key per drafted chapter; B04 and B05 first-draft sets are complete, and B06 Chapters 01–05 each have a separate key |
-| Chapters not yet drafted in these sixteen workspaces | 16 | A03 has 10 / 12; YE-05 has 5 / 12; B06 has 5 / 12; B05 and B04 have 12 / 12 each; the other tracked workspaces retain their recorded draft states |
+| Chapters not yet drafted in these sixteen workspaces | 15 | A03 has 10 / 12; YE-05 has 5 / 12; B06 has 6 / 12; B05 and B04 have 12 / 12 each; the other tracked workspaces retain their recorded draft states |
 | Books ready for publication | 0 | All draft-bearing workspaces still have open source, scholarly, educational, editorial or publication gates |
 
 **Important:** The 191 drafted manuscripts represent first-draft work across sixteen course/edition workspaces; draft counts do not imply source verification, scholarly approval or publication readiness.
