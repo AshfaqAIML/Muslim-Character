@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Private Trial Reflection Journal — B04 Chapter 10</title>
+  <desc id="desc">A voluntary private Urdu reflection sheet focused on current needs, safe practical steps, sources of trusted support and devotional reflection, without asking the learner to disclose trauma or identify the hidden reason for a hardship.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdf8"/><stop offset="1" stop-color="#f3f6f1"/>
+    </linearGradient>
+    <style>
+      .h1{font:700 40px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#25463b}
+      .sub{font:21px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#63766c}
+      .th{font:700 24px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#25463b}
+      .sm{font:18px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#60736a}
+    </style>
+  </defs>
+  <rect width="1200" height="900" rx="32" fill="#e9f0e9"/>
+  <rect x="48" y="38" width="1104" height="824" rx="26" fill="url(#paper)" stroke="#d3dfd2" stroke-width="2"/>
+  <text x="600" y="105" text-anchor="middle" class="h1" direction="rtl">آزمائش کے وقت نجی جائزہ</text>
+  <text x="600" y="145" text-anchor="middle" class="sub" direction="rtl">اختیاری نوٹ — ذاتی حالات بتانا یا جمع کرانا ضروری نہیں</text>
+
+  <rect x="100" y="180" width="1000" height="112" rx="17" fill="#fff" stroke="#cfdccf" stroke-width="2"/>
+  <text x="1040" y="219" text-anchor="end" class="th" direction="rtl">اس وقت مجھے کس مدد یا تحفظ کی ضرورت ہے؟</text>
+  <text x="1040" y="260" text-anchor="end" class="sm" direction="rtl">صرف اتنا لکھیں جتنا آپ محفوظ اور مناسب سمجھتے ہیں۔</text>
+  <line x1="160" y1="276" x2="1040" y2="276" stroke="#c4d0c2" stroke-width="2"/>
+
+  <rect x="100" y="316" width="1000" height="112" rx="17" fill="#fff" stroke="#cfdccf" stroke-width="2"/>
+  <text x="1040" y="355" text-anchor="end" class="th" direction="rtl">کون سی بات میرے اختیار میں ہے؟</text>
+  <text x="1040" y="396" text-anchor="end" class="sm" direction="rtl">ایک چھوٹا، محفوظ اور حقیقت پسندانہ قدم چنیں۔</text>
+  <line x1="160" y1="412" x2="1040" y2="412" stroke="#c4d0c2" stroke-width="2"/>
+
+  <rect x="100" y="452" width="1000" height="112" rx="17" fill="#fff" stroke="#cfdccf" stroke-width="2"/>
+  <text x="1040" y="491" text-anchor="end" class="th" direction="rtl">میں کن قابلِ اعتماد لوگوں سے رابطہ کر سکتا/سکتی ہوں؟</text>
+  <text x="1040" y="532" text-anchor="end" class="sm" direction="rtl">ضرورت کے مطابق خاندان، استاد، ڈاکٹر یا متعلقہ ماہر۔</text>
+  <line x1="160" y1="548" x2="1040" y2="548" stroke="#c4d0c2" stroke-width="2"/>
+
+  <rect x="100" y="588" width="1000" height="112" rx="17" fill="#fff" stroke="#cfdccf" stroke-width="2"/>
+  <text x="1040" y="627" text-anchor="end" class="th" direction="rtl">میں اللہ تعالیٰ سے کیا دعا یا مدد طلب کرنا چاہتا/چاہتی ہوں؟</text>
+  <text x="1040" y="668" text-anchor="end" class="sm" direction="rtl">اپنے الفاظ میں لکھنا بھی ممکن ہے؛ کوئی مقررہ تعداد لازم نہیں۔</text>
+  <line x1="160" y1="684" x2="1040" y2="684" stroke="#c4d0c2" stroke-width="2"/>
+
+  <rect x="100" y="724" width="1000" height="90" rx="17" fill="#183b36"/>
+  <text x="600" y="759" text-anchor="middle" style="font:700 22px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#fff" direction="rtl">کسی آزمائش کی پوشیدہ وجہ کا دعویٰ کرنا ضروری نہیں۔</text>
+  <text x="600" y="790" text-anchor="middle" style="font:17px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#e1eee8" direction="rtl">خطرے کی صورت میں فوراً محفوظ بالغ یا متعلقہ مدد سے رابطہ کریں۔</text>
+</svg>
