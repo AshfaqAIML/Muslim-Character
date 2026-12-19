@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial editorial production underway.** Chapters 01–08 have initial Urdu-first manuscript packages, separate teacher answer keys, preliminary source registers and sixteen SVG visuals. Chapters 09–12 remain outline-only. Source collation and all scholarly, educational, editorial, accessibility and safeguarding gates remain open; nothing is scholarly approved or publication-ready.
+**Status: Initial editorial production underway.** Chapters 01–09 have initial Urdu-first manuscript packages, separate teacher answer keys, preliminary source registers and eighteen SVG visuals. Chapters 10–12 remain outline-only. Source collation and all scholarly, educational, editorial, accessibility and safeguarding gates remain open; nothing is scholarly approved or publication-ready.
 
 ## Book Identity
 
@@ -106,3 +106,8 @@ Chapter 07 — Education and Career Aspirations — has an initial Urdu-first ma
 ### Chapter 08 — Personal Discipline and Time Management
 
 Chapter 08 now has its initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. B05 Volume I first-draft coverage is **8/12 chapter packages and 16/24 visuals**. The chapter teaches time as a trust, a realistic weekly system around prayer anchors, focus/rest balance and flexible habit formation. The planner is adaptable; the tracker is optional and not a religious scorecard. All religious source leads remain UNVERIFIED pending printed-edition collation and qualified scholarly review. Educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. This is not scholarly approval or publication clearance.
+
+
+### Chapter 09 — Failure, Patience and Growth
+
+Chapter 09 now has its initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. B05 Volume I first-draft coverage is **9/12 chapter packages and 18/24 visuals**. The package covers the Islamic frame for hardship, resilience responses and lessons extracted from setbacks. It avoids victim-blaming, claims that suffering proves divine punishment, and any implication of moral failure by Prophets. The failure-to-growth case study is optional and private. All source leads remain UNVERIFIED pending selected printed-source collation and qualified review. Educational, scholarly, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. This is not scholarly approval or publication clearance.
