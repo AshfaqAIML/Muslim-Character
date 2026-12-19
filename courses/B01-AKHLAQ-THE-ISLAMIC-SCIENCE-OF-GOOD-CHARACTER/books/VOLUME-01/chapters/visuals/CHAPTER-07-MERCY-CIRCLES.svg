@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">رحمت کے دائرے</title>
+<desc id="desc">مرکز میں رحمت اور اس کے گرد خاندان، ضرورت مند افراد، جانور اور ماحول کے لیے ذمہ دارانہ مہربانی کے چار دائرے۔</desc>
+<rect width="1200" height="760" rx="28" fill="#f8f7f1"/>
+<text x="600" y="72" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="42" fill="#203b36">رحمت کے دائرے</text>
+<text x="600" y="115" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#52645c">نرمی، احترام اور ذمہ دارانہ عمل</text>
+<circle cx="600" cy="390" r="220" fill="#e5efe9" stroke="#7eaa95" stroke-width="4"/>
+<circle cx="600" cy="390" r="155" fill="#c8dfd2" stroke="#4c8069" stroke-width="4"/>
+<circle cx="600" cy="390" r="88" fill="#315c50" stroke="#203b36" stroke-width="4"/>
+<text x="600" y="400" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="38" fill="#ffffff">رحمت</text>
+<g font-family="Noto Naskh Arabic, serif" fill="#203b36" text-anchor="middle">
+<text x="600" y="205" font-size="29">خاندان اور قریبی افراد</text>
+<text x="600" y="286" font-size="26">ضرورت مند اور مسافر</text>
+<text x="600" y="515" font-size="27">جانور اور ماحول</text>
+</g>
+<g font-family="sans-serif" fill="#3c5148" font-size="19" text-anchor="middle">
+<text x="600" y="570">رضامندی • رازداری • انصاف • حفاظت</text>
+<text x="600" y="625">نیکی کا عمل حالات اور ضرورت کے مطابق ہو</text>
+</g>
+<rect x="250" y="665" width="700" height="58" rx="14" fill="#203b36"/>
+<text x="600" y="703" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="25" fill="#ffffff">شفقت کے ساتھ حدود کا احترام</text>
+</svg>
