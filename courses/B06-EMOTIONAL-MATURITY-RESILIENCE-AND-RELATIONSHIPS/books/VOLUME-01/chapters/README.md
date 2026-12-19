@@ -2,7 +2,7 @@
 
 **Book:** *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*  
 **Course:** B06 — Emotional Maturity, Resilience and Relationships  
-**Status:** Chapters 01–09 have initial editorial packages. Chapters 10–12 remain planned. Source collation and all qualified human review gates remain open.
+**Status:** Chapters 01–10 have initial editorial packages. Chapters 11–12 remain planned. Source collation and all qualified human review gates remain open.
 
 | Chapter | Official title | Outline | Manuscript | Teacher answer key | Preliminary source register | Visual resources | Status |
 |---:|---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@
 | 07 | Empathy and Understanding Others | [Outline](../chapter-outlines/CHAPTER-07-OUTLINE.md) | [Manuscript](CHAPTER-07-EMPATHY-AND-UNDERSTANDING-OTHERS.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Three-lens card](visuals/CHAPTER-07-EMPATHY-THREE-LENS-CARD.svg) · [Perspective worksheet](visuals/CHAPTER-07-PERSPECTIVE-WORKSHEET.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 08 | Communication and Conflict Resolution | [Outline](../chapter-outlines/CHAPTER-08-OUTLINE.md) | [Manuscript](CHAPTER-08-COMMUNICATION-AND-CONFLICT-RESOLUTION.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Conflict rules poster](visuals/CHAPTER-08-CONFLICT-RULES-POSTER.svg) · [Resolution process](visuals/CHAPTER-08-RESOLUTION-PROCESS-STEPS.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 09 | Forgiveness Without Accepting Abuse | [Outline](../chapter-outlines/CHAPTER-09-OUTLINE.md) | [Manuscript](CHAPTER-09-FORGIVENESS-WITHOUT-ACCEPTING-ABUSE.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Forgiveness-safety matrix](visuals/CHAPTER-09-FORGIVENESS-SAFETY-MATRIX.svg) · [Process journal](visuals/CHAPTER-09-PROCESS-JOURNAL-PAGE.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 10 | Resilience and Seeking Support | [Outline](../chapter-outlines/CHAPTER-10-OUTLINE.md) | — | — | — | — | Planned — outline only |
+| 10 | Resilience and Seeking Support | [Outline](../chapter-outlines/CHAPTER-10-OUTLINE.md) | [Manuscript](CHAPTER-10-RESILIENCE-AND-SEEKING-SUPPORT.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Resilience stack](visuals/CHAPTER-10-RESILIENCE-STACK-DIAGRAM.svg) · [Helper map](visuals/CHAPTER-10-HELPER-MAP-WORKSHEET.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 11 | Mental Health Literacy and Professional Help | [Outline](../chapter-outlines/CHAPTER-11-OUTLINE.md) | — | — | — | — | Planned — outline only |
 | 12 | Building Supportive Muslim Communities | [Outline](../chapter-outlines/CHAPTER-12-OUTLINE.md) | — | — | — | — | Planned — outline only |
 
@@ -92,4 +92,10 @@ The initial five-file package comprises the Urdu-first manuscript, separate teac
 
 All Qur'anic, Hadith, Seerah, classical and contemporary sources remain UNVERIFIED. Qur'an 3:134 must be checked in its full passage and selected tafsir; conquest narratives require source comparison and must not be converted into an unverified verbatim quotation. Specialist scholarly, psychological/educational, Urdu/Arabic, editorial, accessibility and safeguarding review remain open. D-03 and D-04 remain owner decisions.
 
-**B06 progress:** 9/12 initial chapter packages; 18/24 planned SVG visuals. Chapters 10–12 remain planned. **Next: Chapter 10 — Resilience and Seeking Support.**
+**B06 progress:** 10/12 initial chapter packages; 20/24 planned SVG visuals. Chapters 11–12 remain planned. **Next: Chapter 10 — Resilience and Seeking Support.**
+
+## B06 — Chapter 10 initial editorial package — 19 December 2026
+
+Chapter 10 — *Resilience and Seeking Support* — now has its five-file initial package: Urdu-first manuscript, separate teacher answer key, preliminary source register, Resilience Stack Diagram SVG and Helper Map Worksheet SVG. B06 first-draft progress is **10/12 initial packages and 20/24 planned SVG visuals**. The manuscript follows the approved three-topic outline: the four-layer teaching aid (faith, meaning, skills, people); a personal plan with daily maintenance and early-warning signs; and help-seeking with a helper map and barriers addressed. The four-layer stack is a modern educational framework, not a clinical instrument or Prophetic formula. Early-warning signs are not diagnoses; persistent, severe or impairing concerns warrant qualified assessment. The plan is optional and private, and fictional examples are acceptable. Immediate danger, abuse or safeguarding concerns require safety and appropriate urgent support; a worksheet must never delay help. Qur'anic, Hadith, classical and contemporary research leads remain UNVERIFIED pending printed-source collation and qualified review. D-03 and D-04 remain curriculum-owner decisions. Scholarly, psychological/educational, Urdu/Arabic, editorial, accessibility and safeguarding gates remain open. No scholarly, clinical or publication approval is implied.
+
+**Next: Chapter 11 — Mental Health Literacy and Professional Help.**
