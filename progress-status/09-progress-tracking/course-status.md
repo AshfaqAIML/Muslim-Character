@@ -73,7 +73,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 
 | Course | Planned volumes | Workspace / current content | Draft progress | Current stage |
 |---|---:|---|---:|---|
-| B01 — Akhlaq | 1 | No manuscript workspace found | 0 / planned | Planned |
+| [B01 — Akhlaq](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/README.md) | 1 | Volume I Chapter 01 manuscript, separate answer key, preliminary source register and two original SVG visuals; consolidated course outline document created | 1 / 14 | First Urdu editorial draft; source collation and all review gates pending |
 | B02 — Adab | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B03 — Tazkiyah | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B04 — Worship and Spiritual Discipline | 1 | No manuscript workspace found | 0 / planned | Planned |
@@ -470,3 +470,8 @@ Chapter 12 — *Hudaybiyyah and the Growth of Islam* — first Urdu editorial ma
 ## A07 — Chapter 13 update — 18 December 2026
 
 Chapter 13 — *The Opening of Makkah* — first Urdu editorial manuscript, separate answer key, preliminary source register and two original non-depictive SVG visuals committed and verified on `main`. A07 parent-course first drafts: **13/16 (81.25%)**; 26 original SVG visuals. The manuscript follows the canonical outline and qualifies the “bloodless” description; the famous amnesty wording and Bilal's adhan report are flagged for source-chain review rather than falsely labelled Sahihayn. Printed-source collation, qualified Seerah/Hadith/Tafsir review, Urdu/Arabic proofreading, educational/safeguarding review and publication approval remain open. D-03/D-04 remain unresolved. Next: Chapter 14 — The Final Years and Farewell Pilgrimage.
+
+
+## B01 — Chapter 01 update
+
+B01 — *Akhlaq: The Islamic Science of Good Character* — consolidated course outline document created after inspecting the project foundation, curriculum architecture, all fourteen B01 chapter outlines, source framework, editorial guide, assessment framework, production workflow and safeguarding policy. Chapter 01 — *What Is Akhlaq?* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed to main. B01 first-draft progress: **1/14**. Qur'anic text/translation collation, specific Hadith selection and takhrij, exact printed-edition/page verification, qualified scholarly review, Urdu/Arabic proofreading, educational and safeguarding review remain open. No scholarly approval or publication readiness is claimed.
