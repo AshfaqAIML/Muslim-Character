@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+  <title id="title">جسمانی اشاروں کا نقشہ — مشاہدہ، تشخیص نہیں</title>
+  <desc id="desc">اردو تعلیمی بصری نقشہ جس میں چہرہ اور جبڑا، سانس اور سینہ، پیٹ، کندھے اور ہاتھ، اور توانائی و حرکت سے متعلق ممکنہ جسمانی احساسات کی مثالیں دی گئی ہیں۔ یہ واضح کرتا ہے کہ جسمانی اشارے افراد میں مختلف ہوتے ہیں اور کسی ایک جذبے یا بیماری کی تشخیص نہیں کرتے۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f4f7fb}.navy{fill:#173e63}.card{fill:#fff;stroke:#b7c7d8;stroke-width:3}.soft{fill:#e8f0f7}
+      .head{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",sans-serif;font-size:42px;font-weight:700;fill:#fff}
+      .sub{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",sans-serif;font-size:22px;fill:#e8f0f7}
+      .label{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",sans-serif;font-size:29px;font-weight:700;fill:#173e63}
+      .body{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",sans-serif;font-size:22px;fill:#20364c}
+      .small{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",sans-serif;font-size:19px;fill:#50647b}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="1500"/>
+  <rect class="navy" width="1200" height="190"/>
+  <text class="head" x="1125" y="82" text-anchor="end" direction="rtl">جسمانی اشاروں کا نقشہ</text>
+  <text class="sub" x="1125" y="135" text-anchor="end" direction="rtl">مشاہدہ کریں؛ ایک علامت سے جذبہ یا بیماری اخذ نہ کریں</text>
+
+  <rect class="card" x="90" y="240" width="1020" height="180" rx="26"/>
+  <text class="label" x="1060" y="295" text-anchor="end" direction="rtl">چہرہ اور جبڑا</text>
+  <text class="body" x="1060" y="350" text-anchor="end" direction="rtl">چہرے پر گرمی، جبڑے میں کھنچاؤ، بھنوؤں کا سکڑنا۔</text>
+  <text class="small" x="1060" y="390" text-anchor="end" direction="rtl">یہ کئی وجوہات سے ہو سکتا ہے؛ خود سے فیصلہ نہ کریں۔</text>
+
+  <rect class="card" x="90" y="455" width="1020" height="180" rx="26"/>
+  <text class="label" x="1060" y="510" text-anchor="end" direction="rtl">سانس اور سینہ</text>
+  <text class="body" x="1060" y="565" text-anchor="end" direction="rtl">سانس کی رفتار بدلنا، سینے میں تناؤ یا دل کی دھڑکن محسوس ہونا۔</text>
+  <text class="small" x="1060" y="605" text-anchor="end" direction="rtl">ورزش، بیماری اور دوسری جسمانی وجوہات بھی ممکن ہیں۔</text>
+
+  <rect class="card" x="90" y="670" width="1020" height="180" rx="26"/>
+  <text class="label" x="1060" y="725" text-anchor="end" direction="rtl">پیٹ</text>
+  <text class="body" x="1060" y="780" text-anchor="end" direction="rtl">پیٹ میں گرہ، بھوک میں تبدیلی یا بے آرامی محسوس ہونا۔</text>
+  <text class="small" x="1060" y="820" text-anchor="end" direction="rtl">یہ احساس کسی ایک مخصوص جذبے کا ثبوت نہیں۔</text>
+
+  <rect class="card" x="90" y="885" width="1020" height="180" rx="26"/>
+  <text class="label" x="1060" y="940" text-anchor="end" direction="rtl">کندھے اور ہاتھ</text>
+  <text class="body" x="1060" y="995" text-anchor="end" direction="rtl">کندھوں میں تناؤ، ہاتھوں میں بے چینی یا حرکت کی خواہش۔</text>
+  <text class="small" x="1060" y="1035" text-anchor="end" direction="rtl">ہر شخص کے اشارے مختلف ہو سکتے ہیں۔</text>
+
+  <rect class="card" x="90" y="1100" width="1020" height="180" rx="26"/>
+  <text class="label" x="1060" y="1155" text-anchor="end" direction="rtl">توانائی اور حرکت</text>
+  <text class="body" x="1060" y="1210" text-anchor="end" direction="rtl">سستی، بے قراری، تیز چلنے یا خاموش بیٹھنے کی خواہش۔</text>
+  <text class="small" x="1060" y="1250" text-anchor="end" direction="rtl">نیند، تھکن، غذا اور ماحول بھی اثر انداز ہو سکتے ہیں۔</text>
+
+  <rect class="soft" x="90" y="1320" width="1020" height="125" rx="24"/>
+  <text class="label" x="1060" y="1365" text-anchor="end" direction="rtl">یاد رکھیں</text>
+  <text class="small" x="1060" y="1410" text-anchor="end" direction="rtl">جسمانی اشارے مشاہدے کے لیے ہیں، تشخیص کے لیے نہیں۔ شدید یا مسلسل علامت ہو تو ماہر سے بات کریں۔</text>
+</svg>
