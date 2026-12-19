@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">مزاج، کیفیت، عادت اور کردار میں فرق</title>
+<desc id="desc">چار خانوں پر مشتمل تقابلی چارٹ: مزاج، وقتی کیفیت، عادت اور کردار، ہر ایک کی سادہ تعریف اور مثال کے ساتھ۔</desc>
+<rect width="1200" height="720" fill="#f7f4ec"/>
+<text x="600" y="78" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="38" fill="#243b35">مزاج، کیفیت، عادت اور کردار</text>
+<text x="600" y="120" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#53635d">چار متعلق مگر مختلف تصورات</text>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle">
+<rect x="70" y="190" width="490" height="190" rx="20" fill="#dce8df" stroke="#527765" stroke-width="2"/>
+<text x="315" y="245" font-size="34" fill="#243b35">مزاج</text><text x="315" y="292" font-size="22" fill="#344b40">طبیعت کا نسبتاً فطری انداز</text><text x="315" y="335" font-size="19" fill="#53635d">مثال: کم گو یا ملنسار ہونا</text>
+<rect x="640" y="190" width="490" height="190" rx="20" fill="#e9e2d1" stroke="#9a8051" stroke-width="2"/>
+<text x="885" y="245" font-size="34" fill="#3f3525">وقتی کیفیت</text><text x="885" y="292" font-size="22" fill="#55482f">کسی خاص وقت کا احساس</text><text x="885" y="335" font-size="19" fill="#62533a">مثال: تھکن، خوشی یا غصہ</text>
+<rect x="70" y="420" width="490" height="190" rx="20" fill="#dce5ed" stroke="#607b91" stroke-width="2"/>
+<text x="315" y="475" font-size="34" fill="#263d50">عادت</text><text x="315" y="522" font-size="22" fill="#3d5365">بار بار دہرایا جانے والا عمل</text><text x="315" y="565" font-size="19" fill="#4c6172">مثال: روزانہ وقت پر کام کرنا</text>
+<rect x="640" y="420" width="490" height="190" rx="20" fill="#e4e0ef" stroke="#786b9b" stroke-width="2"/>
+<text x="885" y="475" font-size="34" fill="#3e3658">کردار</text><text x="885" y="522" font-size="22" fill="#51466c">نسبتاً پختہ اخلاقی رجحانات</text><text x="885" y="565" font-size="19" fill="#5e5578">مثال: عام حالات میں دیانت داری</text>
+</g>
+<text x="600" y="670" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="19" fill="#344b40">ایک واقعے یا کیفیت سے کسی انسان کی پوری شخصیت کا فیصلہ نہ کریں۔</text>
+</svg>
