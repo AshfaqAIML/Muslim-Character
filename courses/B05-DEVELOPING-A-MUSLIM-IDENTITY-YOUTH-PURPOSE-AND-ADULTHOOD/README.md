@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B05
 
-This is the B05 course workspace. The consolidated course outline is present. **Chapters 01–03 have initial editorial packages; Chapters 04–12 remain undrafted.** Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
+This is the B05 course workspace. The consolidated course outline is present. **Chapters 01–04 have initial editorial packages; Chapters 05–12 remain undrafted.** Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B05 course workspace. The consolidated course outline is present. **
 - Core textbook: *Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A02 and B01
-- Status: **Initial editorial production underway — 3/12 chapter packages; source and review gates open**
+- Status: **Initial editorial production underway — 4/12 chapter packages; source and review gates open**
 
 ## Chapter 01 — Who Am I as a Muslim?
 
@@ -43,7 +43,16 @@ This is the B05 course workspace. The consolidated course outline is present. **
 - [Ummah body diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-03-UMMAH-BODY-DIAGRAM.svg)
 - [Service placement worksheet (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-03-SERVICE-PLACEMENT-WORKSHEET.svg)
 
-Chapters 01–03 are initial editorial drafts only. All religious source entries remain UNVERIFIED; printed-source collation and all scholarly, educational, editorial, Urdu/Arabic, accessibility and safeguarding reviews remain open. The Chapter 03 service task is age-appropriate, safe and voluntary. No scholarly approval or publication clearance is claimed.
+
+## Chapter 04 — Confidence Without Arrogance
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-04-CONFIDENCE-WITHOUT-ARROGANCE.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Confidence foundations diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-04-CONFIDENCE-FOUNDATIONS-DIAGRAM.svg)
+- [Praise-criticism response card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-04-PRAISE-CRITICISM-RESPONSE-CARD.svg)
+
+Chapters 01–04 are initial editorial drafts only. All religious source entries remain UNVERIFIED; printed-source collation and all scholarly, educational, editorial, Urdu/Arabic, accessibility and safeguarding reviews remain open. The Chapter 03 service task is age-appropriate, safe and voluntary. Chapter 04's one-week reflection is optional, private and non-diagnostic; it is not a measure of faith or mental health. All Chapter 04 source leads remain UNVERIFIED. No scholarly approval or publication clearance is claimed.
 
 ## How to write a chapter here
 
