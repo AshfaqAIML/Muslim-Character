@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial editorial production underway.** Chapters 01–06 have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and twelve original SVG visuals. Chapters 07–12 remain outline-only. Source collation and all scholarly, psychological/educational, editorial, accessibility and safeguarding gates remain open; nothing is approved or publication-ready.
+**Status: Initial editorial production underway.** Chapters 01–07 have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and fourteen original SVG visuals. Chapters 08–12 remain outline-only. Source collation and all scholarly, psychological/educational, editorial, accessibility and safeguarding gates remain open; nothing is approved or publication-ready.
 
 ## Book Identity
 
@@ -117,3 +117,14 @@ Qur'anic research lead: Al-Isra 17:70. Hadith research leads: Sahih al-Bukhari 1
 The B06 chapter index and course README now link the complete package. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review where religious interpretation is involved, educational/psychological and safeguarding review, Urdu/Arabic proofing, editorial and accessibility checks remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied.
 
 **Next B06 task:** Chapter 07 — *Empathy and Understanding Others*.
+
+
+### B06 — Chapter 07 initial editorial package committed — 19 December 2026
+
+Chapter 07 — *Empathy and Understanding Others* — now has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Empathy Three-Lens Card; Perspective Worksheet). B06 first-draft progress is **7/12 chapter packages and 14/24 planned SVG visuals**. The package follows the approved three-topic outline: Prophetic attentiveness (including the Abu Umayr report as a source lead), the Ansar's preference of others in Qur'an 59:9, and empathy toward difficult people without approving wrongdoing. The three-step “know, feel, act” model and three-lens exercise are modern teaching frameworks, not Prophetic formulas. The Qur'anic verse is treated in its historical context and not as a demand for self-neglect. Empathy does not require agreement, forgiveness, reconciliation, continued access or tolerating abuse. The applied exercise can use a fictional or low-risk scenario and does not require personal disclosure.
+
+Source leads include Qur'an 59:9; Sahih al-Bukhari 6129; and Sunan Abi Dawud 4969 (related Abu Umayr report). Digital locators are discovery aids only. Every source remains **UNVERIFIED** pending selected printed-edition collation, approved Urdu translation, tafsir/sharh, Hadith grading/context and qualified human review. The source register explicitly flags the need to verify whether the child's sadness is stated in the report variant or commentary before presenting that detail as explicit wording.
+
+The B06 chapter index, course README, consolidated chapter outline, course outline document, architecture, book specification, pending-work record and central progress dashboard have been updated. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, educational/psychological review, Urdu/Arabic proofreading, editorial, accessibility and safeguarding checks remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied.
+
+**Next B06 task:** Chapter 08 — *Communication and Conflict Resolution*.
