@@ -25,7 +25,7 @@
 4. Sahih Muslim 2588 is a research lead for humility and honour. The manuscript does not imply humility requires silence before injustice or accepting abuse.
 5. Sahih Muslim 2564c is a research lead against judging people by outward appearance/wealth. The chapter notes that the numbering and variants require collation and does not treat appearance as an exhaustive proxy for inner worth.
 6. Criticism-assessment steps (specificity, evidence, relevance, fairness, safety and next action) are presented as an educational framework, not as direct Hadith wording or a legal ruling.
-7. The outline's phrase “equal-scale hadith's counsel” is interpreted conservatively through the praise-related warning in Bukhari 6162 and the inward/deeds emphasis of Muslim 2564c. This is an editorial working interpretation, not an approved resolution of the outline phrase; curriculum owner and qualified Hadith reviewer should confirm or amend it.
+7. The outline's phrase “equal-scale hadith's counsel” is interpreted conservatively through the praise-related warning in Bukhari 6162 and the inward/deeds emphasis of Muslim 2564c. This is a provisional editorial working interpretation, not an approved resolution of the outline phrase; curriculum owner and qualified Hadith reviewer should confirm or amend it.
 8. No exact page, publisher, edition or translator is invented. Classical sources remain leads only and are not quoted in the manuscript.
 
 ## Online research leads consulted
