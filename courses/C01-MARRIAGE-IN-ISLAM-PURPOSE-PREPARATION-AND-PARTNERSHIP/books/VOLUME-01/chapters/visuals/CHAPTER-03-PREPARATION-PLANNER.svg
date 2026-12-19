@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" role="img" aria-labelledby="title desc">
+<title id="title">ایک سالہ تیاری کا منصوبہ</title>
+<desc id="desc">چار مرحلوں کا لچک دار تعلیمی منصوبہ: بنیاد، مشق، ذمہ داری، جائزہ اور اگلا قدم۔ یہ شادی کی آخری تاریخ یا لازمی مدت نہیں۔</desc>
+<rect width="1200" height="1000" fill="#f8f6f0"/>
+<text x="600" y="78" text-anchor="middle" font-size="42" font-family="Noto Naskh Arabic, serif" fill="#203a36">تیاری کا لچک دار منصوبہ</text>
+<text x="600" y="125" text-anchor="middle" font-size="22" font-family="Arial" fill="#53635d">ایک سال کی تعلیمی مثال — ضرورت کے مطابق مدت بدل سکتی ہے</text>
+<path d="M600 205 V810" stroke="#8a9b90" stroke-width="8" stroke-linecap="round"/>
+<g font-family="Noto Naskh Arabic, serif">
+<circle cx="600" cy="245" r="18" fill="#42665b"/>
+<rect x="100" y="175" width="420" height="145" rx="20" fill="#dce9e1" stroke="#42665b" stroke-width="3"/>
+<text x="310" y="225" text-anchor="middle" font-size="30" fill="#203a36">پہلے تین ماہ</text>
+<text x="310" y="270" text-anchor="middle" font-size="22" fill="#203a36">بنیاد بنانا</text>
+<text x="310" y="300" text-anchor="middle" font-size="18" fill="#203a36">خود جائزہ • بجٹ • بنیادی علم</text>
+<circle cx="600" cy="425" r="18" fill="#9a7135"/>
+<rect x="680" y="355" width="420" height="145" rx="20" fill="#f3e6cc" stroke="#9a7135" stroke-width="3"/>
+<text x="890" y="405" text-anchor="middle" font-size="30" fill="#553e20">چار سے چھ ماہ</text>
+<text x="890" y="450" text-anchor="middle" font-size="22" fill="#553e20">مشق اور بہتری</text>
+<text x="890" y="480" text-anchor="middle" font-size="18" fill="#553e20">گفتگو • مہارت • دینی مطالعہ</text>
+<circle cx="600" cy="605" r="18" fill="#765b83"/>
+<rect x="100" y="535" width="420" height="145" rx="20" fill="#e9dfef" stroke="#765b83" stroke-width="3"/>
+<text x="310" y="585" text-anchor="middle" font-size="30" fill="#44304d">سات سے نو ماہ</text>
+<text x="310" y="630" text-anchor="middle" font-size="22" fill="#44304d">ذمہ داری اور تعلقات</text>
+<text x="310" y="660" text-anchor="middle" font-size="18" fill="#44304d">وعدے • حدود • تعاون</text>
+<circle cx="600" cy="785" r="18" fill="#4b668a"/>
+<rect x="680" y="715" width="420" height="145" rx="20" fill="#dce5f1" stroke="#4b668a" stroke-width="3"/>
+<text x="890" y="765" text-anchor="middle" font-size="30" fill="#263c59">دس سے بارہ ماہ</text>
+<text x="890" y="810" text-anchor="middle" font-size="22" fill="#263c59">جائزہ اور اگلا قدم</text>
+<text x="890" y="840" text-anchor="middle" font-size="18" fill="#263c59">ترقی دیکھیں • ترجیحات طے کریں</text>
+</g>
+<rect x="100" y="900" width="1000" height="65" rx="16" fill="#203a36"/>
+<text x="600" y="942" text-anchor="middle" font-size="22" font-family="Noto Naskh Arabic, serif" fill="#ffffff">یہ منصوبہ شادی کی آخری تاریخ یا لازمی شرط نہیں</text>
+</svg>
