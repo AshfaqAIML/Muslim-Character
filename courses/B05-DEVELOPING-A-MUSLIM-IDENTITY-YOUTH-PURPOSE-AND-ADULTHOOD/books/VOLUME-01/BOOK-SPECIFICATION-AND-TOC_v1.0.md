@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial editorial production underway.** Chapters 01–02 have initial Urdu-first manuscript packages, separate teacher answer keys, preliminary source registers and four SVG visuals. Chapters 03–12 remain outline-only. Source collation and all scholarly, educational, editorial, accessibility and safeguarding gates remain open; nothing is scholarly approved or publication-ready.
+**Status: Initial editorial production underway.** Chapters 01–03 have initial Urdu-first manuscript packages, separate teacher answer keys, preliminary source registers and six SVG visuals. Chapters 04–12 remain outline-only. Source collation and all scholarly, educational, editorial, accessibility and safeguarding gates remain open; nothing is scholarly approved or publication-ready.
 
 ## Book Identity
 
