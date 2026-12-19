@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">تزکیہ کا تعلیمی سفر</title>
+  <desc id="desc">An educational cycle connecting intention, reliable knowledge, practice, self-review, seeking guidance, and steady continuation. It is a learning aid, not a prescribed devotional sequence.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f5f0}.node{fill:#fff;stroke:#38566b;stroke-width:2.5}.title{font:700 36px sans-serif;fill:#172b3a}.label{font:700 25px sans-serif;fill:#20394d}.body{font:21px sans-serif;fill:#34495e}.note{font:18px sans-serif;fill:#465766}.arrow{stroke:#607d8b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+    <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#607d8b"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="24"/>
+  <text x="600" y="72" text-anchor="middle" class="title">تزکیہ کا تعلیمی سفر</text>
+  <text x="600" y="112" text-anchor="middle" class="note">علم، عمل، اخلاص اور مناسب رہنمائی کے ساتھ مسلسل اصلاح</text>
+  <rect class="node" x="430" y="155" width="340" height="100" rx="18"/>
+  <text x="600" y="195" text-anchor="middle" class="label">نیت اور مقصد</text>
+  <text x="600" y="228" text-anchor="middle" class="body">اللہ تعالیٰ کی رضا کو پیشِ نظر رکھنا</text>
+  <path class="arrow" marker-end="url(#arrowhead)" d="M600 255 V300"/>
+  <rect class="node" x="430" y="305" width="340" height="100" rx="18"/>
+  <text x="600" y="345" text-anchor="middle" class="label">مستند علم</text>
+  <text x="600" y="378" text-anchor="middle" class="body">قرآن، سنت اور معتبر اہلِ علم</text>
+  <path class="arrow" marker-end="url(#arrowhead)" d="M600 405 V450"/>
+  <rect class="node" x="430" y="455" width="340" height="100" rx="18"/>
+  <text x="600" y="495" text-anchor="middle" class="label">عمل اور مشق</text>
+  <text x="600" y="528" text-anchor="middle" class="body">چھوٹے، درست اور پائیدار قدم</text>
+  <path class="arrow" marker-end="url(#arrowhead)" d="M430 505 H275 V590"/>
+  <rect class="node" x="55" y="590" width="310" height="105" rx="18"/>
+  <text x="210" y="630" text-anchor="middle" class="label">محاسبہ</text>
+  <text x="210" y="663" text-anchor="middle" class="body">اپنے عمل کا دیانت دار جائزہ</text>
+  <path class="arrow" marker-end="url(#arrowhead)" d="M365 642 H445"/>
+  <rect class="node" x="450" y="590" width="310" height="105" rx="18"/>
+  <text x="605" y="630" text-anchor="middle" class="label">مناسب رہنمائی</text>
+  <text x="605" y="663" text-anchor="middle" class="body">سوال، مشورہ اور اصلاح</text>
+  <path class="arrow" marker-end="url(#arrowhead)" d="M760 642 H840"/>
+  <rect class="node" x="845" y="590" width="310" height="105" rx="18"/>
+  <text x="1000" y="630" text-anchor="middle" class="label">مستقل مزاجی</text>
+  <text x="1000" y="663" text-anchor="middle" class="body">لغزش کے بعد دوبارہ کوشش</text>
+  <text x="600" y="735" text-anchor="middle" class="note">یہ تدریسی خاکہ ہے، مقررہ وظیفہ، شرعی ترتیب یا روحانی درجہ بندی نہیں۔</text>
+</svg>
