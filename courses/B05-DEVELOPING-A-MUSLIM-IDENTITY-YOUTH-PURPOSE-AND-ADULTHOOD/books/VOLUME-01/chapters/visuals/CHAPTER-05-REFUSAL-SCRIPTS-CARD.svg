@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+  <title id="title">دباؤ کا جواب — Refusal Scripts Card</title>
+  <desc id="desc">اردو کارڈ میں ساتھیوں کے دباؤ کے جواب کے لیے صاف، پُرسکون، مختصر انکار، متبادل قدم اور محفوظ اخراج کے طریقے ہیں۔ خطرے کی صورت میں قابلِ اعتماد بالغ مدد لینے کی تاکید ہے۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fb}.panel{fill:#fff;stroke:#cbd5e1;stroke-width:2}.green{fill:#eaf5ef;stroke:#4e8b68;stroke-width:3}
+      .blue{fill:#e8f1fb;stroke:#4c78a8;stroke-width:3}.amber{fill:#fff4df;stroke:#bd8b35;stroke-width:3}
+      .head{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:38px;font-weight:700;fill:#172536}
+      .sub{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:28px;fill:#1e2e40}
+      .body{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:23px;fill:#263548}
+      .small{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:20px;fill:#394b60}
+      .latin{font-family:Arial,sans-serif;font-size:18px;fill:#425466}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="1000"/>
+  <text x="700" y="65" text-anchor="middle" class="head">دباؤ کا جواب — انکار کی مشق</text>
+  <text x="700" y="108" text-anchor="middle" class="latin">Clear • Calm • Brief</text>
+
+  <rect x="90" y="150" width="1220" height="165" rx="22" class="green"/>
+  <text x="700" y="200" text-anchor="middle" class="sub">صاف — بات واضح ہو</text>
+  <text x="700" y="255" text-anchor="middle" class="body">“نہیں، میں اس میں شامل نہیں ہوں گا/گی۔”</text>
+  <text x="700" y="290" text-anchor="middle" class="small">اپنی حد کو صاف الفاظ میں بیان کریں۔</text>
+
+  <rect x="90" y="345" width="1220" height="165" rx="22" class="blue"/>
+  <text x="700" y="395" text-anchor="middle" class="sub">پُرسکون — اشتعال میں نہ آئیں</text>
+  <text x="700" y="450" text-anchor="middle" class="body">“یہ میرے اصول کے خلاف ہے؛ میں یہ نہیں کروں گا/گی۔”</text>
+  <text x="700" y="485" text-anchor="middle" class="small">چیخنے یا ذاتی حملے کے بغیر، مگر ضرورت پر مدد بلند آواز سے مانگیں۔</text>
+
+  <rect x="90" y="540" width="1220" height="165" rx="22" class="green"/>
+  <text x="700" y="590" text-anchor="middle" class="sub">مختصر — بحث میں نہ الجھیں</text>
+  <text x="700" y="645" text-anchor="middle" class="body">“نہیں، شکریہ۔ میں جا رہا/رہی ہوں۔”</text>
+  <text x="700" y="680" text-anchor="middle" class="small">ضرورت ہو تو اپنی بات دہرا کر محفوظ راستہ اختیار کریں۔</text>
+
+  <rect x="90" y="735" width="1220" height="145" rx="22" class="amber"/>
+  <text x="700" y="780" text-anchor="middle" class="sub">اگلا قدم اور محفوظ اخراج</text>
+  <text x="700" y="825" text-anchor="middle" class="body">متبادل پیش کریں • محفوظ جگہ جائیں • قابلِ اعتماد بالغ سے مدد لیں</text>
+  <text x="700" y="858" text-anchor="middle" class="small">دھمکی یا خطرے کی صورت میں اکیلے مقابلہ نہ کریں۔</text>
+
+  <rect x="90" y="905" width="1220" height="65" rx="16" class="panel"/>
+  <text x="700" y="946" text-anchor="middle" class="small">تین انکار کی لائنیں تیار کریں — حقیقی یا فرضی مثال، نجی اور اختیاری۔</text>
+</svg>
