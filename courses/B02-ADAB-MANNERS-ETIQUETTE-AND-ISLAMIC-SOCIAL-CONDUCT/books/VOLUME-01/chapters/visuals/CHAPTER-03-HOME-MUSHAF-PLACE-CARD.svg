@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Home Mushaf place arrangement card</title>
+<desc id="desc">A non-depictive planning card for selecting a clean, dry, safe, accessible shelf or cabinet for the Mushaf and planning a family listening routine. No sacred text or religious ruling is depicted.</desc>
+<rect width="1200" height="900" fill="#f4f7f4"/>
+<rect x="55" y="45" width="1090" height="810" rx="28" fill="#fff" stroke="#587b6b" stroke-width="4"/>
+<text x="600" y="105" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#254738">A RESPECTFUL PLACE AT HOME</text>
+<text x="600" y="148" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#60756b">Plan a clean, safe and accessible place for the Mushaf</text>
+<g transform="translate(150 200)" stroke="#476b5b" stroke-width="5" fill="none">
+<path d="M0 0 H900 M0 170 H900 M0 340 H900 M0 510 H900 M0 0 V510 M900 0 V510"/>
+<rect x="90" y="35" width="145" height="105" rx="8" fill="#dce9e1"/><path d="M162 35 V140" stroke-width="3"/>
+<rect x="275" y="35" width="145" height="105" rx="8" fill="#e6eaf1"/><path d="M347 35 V140" stroke-width="3"/>
+<rect x="460" y="35" width="145" height="105" rx="8" fill="#f0e7d8"/><path d="M532 35 V140" stroke-width="3"/>
+<rect x="645" y="35" width="145" height="105" rx="8" fill="#e8e1ee"/><path d="M717 35 V140" stroke-width="3"/>
+<path d="M0 170 H900 M0 340 H900" stroke-width="4"/>
+<rect x="110" y="205" width="135" height="105" rx="8" fill="#e3edf0"/><path d="M177 205 V310" stroke-width="3"/>
+<rect x="300" y="205" width="135" height="105" rx="8" fill="#e3eee8"/><path d="M367 205 V310" stroke-width="3"/>
+<rect x="490" y="205" width="135" height="105" rx="8" fill="#f2e9dc"/><path d="M557 205 V310" stroke-width="3"/>
+<rect x="680" y="205" width="135" height="105" rx="8" fill="#e8edf3"/><path d="M747 205 V310" stroke-width="3"/>
+</g>
+<g font-family="Arial,sans-serif" fill="#29483b">
+<text x="600" y="760" text-anchor="middle" font-size="21" font-weight="700">Check before choosing the place</text>
+<text x="135" y="800" font-size="18">□ Clean and dry</text>
+<text x="390" y="800" font-size="18">□ Safe from damage</text>
+<text x="680" y="800" font-size="18">□ Easy to access</text>
+<text x="135" y="830" font-size="18">□ Suitable for children and household needs</text>
+<text x="680" y="830" font-size="18">□ Quiet listening time planned</text>
+</g>
+<text x="600" y="875" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#65756d">Illustrative shelf layout only · no fixed height, direction, furniture or decoration is prescribed</text>
+</svg>
