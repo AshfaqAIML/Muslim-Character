@@ -401,20 +401,20 @@ A package is an initial editorial draft only after its files exist and have been
 
 ## Initial B05 production state
 
-Current production state after Chapter 01 package creation:
+Current production state after Chapter 04 package creation:
 
 - Course architecture: present.
 - Volume specification: present.
 - Individual chapter outlines: 12 / 12 present.
 - Consolidated course outline document: present and maintained.
-- Chapter manuscripts: 3 / 12.
-- Separate teacher answer keys: 3 / 12.
-- Preliminary chapter source registers: 3 / 12; all entries UNVERIFIED.
-- Original SVG visuals: 6 / 24.
-- Chapter 01–03 outlines, course README and chapter index: updated.
+- Chapter manuscripts: 4 / 12.
+- Separate teacher answer keys: 4 / 12.
+- Preliminary chapter source registers: 4 / 12; all entries UNVERIFIED.
+- Original SVG visuals: 8 / 24.
+- Chapter 01–04 outlines, course README and chapter index: updated.
 - Source collation and all human review gates: pending.
 
-**Next authorised production task:** B05 — Chapter 04, *Confidence Without Arrogance.* Re-open its exact outline, source framework and cross-course boundaries before drafting.
+**Next authorised production task:** B05 — Chapter 05, *Friendship and Peer Pressure.* Re-open its exact outline, source framework and cross-course boundaries before drafting.
 
 
 ## Chapter 02 implementation update — 19 December 2026
@@ -433,3 +433,14 @@ Chapter 03 — *Belonging to the Ummah* — now has its initial Urdu-first manus
 The manuscript follows the approved three-topic outline: Ummah identity and its rights/duties; local mosque/community, national and global relationships; and finding a suitable service role through ability and need. It treats Qur'an 3:110 with its stated conditions (belief in Allah, encouraging good and restraining wrong) and reads Qur'an 49:10 in the justice/reconciliation context of 49:9. Sahih Muslim 2585 (the supporting-structure analogy) is kept distinct from 2586a (the one-body analogy). The text does not use Ummah unity to justify blind loyalty, coercion or injustice.
 
 The community-service task is age-appropriate, safe and voluntary. It includes alternatives where a learner cannot safely participate, and protects the privacy and dignity of service recipients. Qur'anic leads (3:110, 3:103, 49:10, 49:13) and Hadith leads (Muslim 2585 and 2586a) remain UNVERIFIED pending selected printed Mushaf, Kanz-ul-Iman, Hadith-edition and tafsir collation. No Arabic quotation or word-for-word Urdu translation has been inserted. Qualified scholarly, educational, Urdu/Arabic, accessibility and safeguarding review remains open. D-03/D-04 remain owner decisions.
+
+
+## Chapter 04 implementation update — 19 December 2026
+
+Chapter 04 — *Confidence Without Arrogance* — now has its initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed to main. B05's initial editorial package count is **4/12**: four manuscripts, four separate teacher answer keys, four preliminary source registers and eight visuals.
+
+The package follows the approved three-topic outline: distinguishing secure confidence, arrogance and insecurity; grounding confidence in hope for Allah's pleasure, entrusted abilities and Prophetic composure; and responding to praise and criticism with gratitude, evidence and fairness. It avoids treating public confidence as a measure of Iman or diagnosing learners from quietness, fear or hesitation. It includes age-relevant school, work and online examples and safe boundaries where criticism becomes humiliation, harassment or threat.
+
+The working source leads are Qur'an 31:18, 17:37, 49:13 and 53:32; Sahih al-Bukhari 6162; Sahih Muslim 2588 and 2564c; and provisional classical/academic reading leads. All entries remain **UNVERIFIED** pending selected printed-source collation, translation and tafsir checks, Hadith numbering reconciliation and qualified review. The outline's “equal-scale hadith's counsel” remains a provisional editorial interpretation requiring curriculum-owner and Hadith-specialist confirmation. No Arabic text or word-for-word translation has been inserted. The one-week praise-and-criticism reflection is private, optional and non-diagnostic.
+
+Qualified Tafsir/Hadith/Sunni Hanafi-Ahl-e-Sunnat, Urdu/Arabic, educational/developmental, editorial, accessibility and safeguarding review remains open. D-03 and D-04 remain owner decisions. **Next: Chapter 05 — Friendship and Peer Pressure.**
