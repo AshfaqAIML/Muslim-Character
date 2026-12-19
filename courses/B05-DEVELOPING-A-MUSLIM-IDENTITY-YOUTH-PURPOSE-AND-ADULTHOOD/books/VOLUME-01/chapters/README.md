@@ -2,13 +2,13 @@
 
 **Book:** *Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence*  
 **Course:** B05 — Developing a Muslim Identity: Youth, Purpose and Adulthood  
-**Status:** Chapters 01–02 have initial editorial packages. Chapters 03–12 remain planned. Source collation and all human review gates remain open.
+**Status:** Chapters 01–03 have initial editorial packages. Chapters 04–12 remain planned. Source collation and all human review gates remain open.
 
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
 | 01 | Who Am I as a Muslim? | [Manuscript](CHAPTER-01-WHO-AM-I-AS-A-MUSLIM.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Identity layers diagram](visuals/CHAPTER-01-IDENTITY-LAYERS-DIAGRAM.svg) · [Identity statement template](visuals/CHAPTER-01-IDENTITY-STATEMENT-TEMPLATE.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 02 | Human Purpose and Personal Responsibility. | [Manuscript](CHAPTER-02-HUMAN-PURPOSE-AND-PERSONAL-RESPONSIBILITY.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Purpose-to-mission ladder](visuals/CHAPTER-02-PURPOSE-TO-MISSION-LADDER.svg) · [Goals worksheet](visuals/CHAPTER-02-GOALS-WORKSHEET.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 03 | Belonging to the Ummah. | — | — | — | — | Planned — outline only |
+| 03 | Belonging to the Ummah. | [Manuscript](CHAPTER-03-BELONGING-TO-THE-UMMAH.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Ummah body diagram](visuals/CHAPTER-03-UMMAH-BODY-DIAGRAM.svg) · [Service placement worksheet](visuals/CHAPTER-03-SERVICE-PLACEMENT-WORKSHEET.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 04 | Confidence Without Arrogance. | — | — | — | — | Planned — outline only |
 | 05 | Friendship and Peer Pressure. | — | — | — | — | Planned — outline only |
 | 06 | Making Difficult Decisions. | — | — | — | — | Planned — outline only |
@@ -26,6 +26,10 @@ Chapter 01's five files are initial editorial resources. Qur'anic, Hadith and ac
 ## Chapter 02 package and review note
 
 Chapter 02's five files are initial editorial resources. Qur'anic and Hadith source leads remain UNVERIFIED pending selected printed-source collation and qualified review. The manuscript distinguishes the direct wording of Qur'an 51:56 (worship) from the broader theme of knowing Allah; it flags interpretive care for khalifah and amanah, and it avoids using qadar or personal responsibility to blame people for injustice, illness, disability or circumstances outside their control. The mission and goals exercise is flexible and private; it creates no new religious duty and is not a measure of personal worth.
+
+## Chapter 03 package and review note
+
+Chapter 03's five files are initial editorial resources. The manuscript treats Qur'an 3:110 with the belief, encouraging good and restraining wrong conditions stated in the verse; it distinguishes the two Sahih Muslim reports (2585 and 2586a) and does not use unity to excuse injustice or blind loyalty. All source entries remain UNVERIFIED pending selected printed Mushaf, Kanz-ul-Iman, Hadith-edition and tafsir collation. Community service is age-appropriate, safe and voluntary; minors require appropriate supervision and permissions, and beneficiaries' dignity and privacy must be protected.
 
 ## Folder structure
 
