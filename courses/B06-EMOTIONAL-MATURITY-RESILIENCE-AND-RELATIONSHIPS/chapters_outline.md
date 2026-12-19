@@ -311,7 +311,7 @@ Why it belongs here: the chapter carries its part's purpose — introduce emotio
 ---
 
 
-**Chapter 02 production note — 19 December 2026:** The five-file initial editorial package is committed: Urdu-first manuscript, separate teacher answer key, preliminary source register, Heart-Mind-Body Diagram SVG and Pause Practice Card SVG. The heart–mind–body model is explicitly a limited teaching aid, not a medical explanation or universal scholarly schema. The “piece of flesh” report is discussed in the context of lawful, unlawful and doubtful matters. The Sunnah supplication is paraphrased by meaning; the Sahih Muslim online numbering variation 2654/2655 is flagged for print-edition reconciliation. No learner is asked to expose private thoughts or personal conflicts. All religious and academic leads remain UNVERIFIED; qualified scholarly, psychology/educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. B06 first-draft progress: **4/12 packages; 8/24 SVG visuals**. **Next: Chapter 04 — Fear, Hope and Worry.**
+**Chapter 02 production note — 19 December 2026:** The five-file initial editorial package is committed: Urdu-first manuscript, separate teacher answer key, preliminary source register, Heart-Mind-Body Diagram SVG and Pause Practice Card SVG. The heart–mind–body model is explicitly a limited teaching aid, not a medical explanation or universal scholarly schema. The “piece of flesh” report is discussed in the context of lawful, unlawful and doubtful matters. The Sunnah supplication is paraphrased by meaning; the Sahih Muslim online numbering variation 2654/2655 is flagged for print-edition reconciliation. No learner is asked to expose private thoughts or personal conflicts. All religious and academic leads remain UNVERIFIED; qualified scholarly, psychology/educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. B06 first-draft progress: **5/12 packages; 10/24 SVG visuals**. **Next: Chapter 04 — Fear, Hope and Worry.**
 
 ### Chapter 03 — Anger and Self-Control
 
@@ -489,7 +489,7 @@ Why it belongs here: the chapter carries its part's purpose — manage anger, an
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Emotions in Balance (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file editorial package committed; all source and human review gates remain open.
 
 **Educational purpose**
 
@@ -560,6 +560,8 @@ Why it belongs here: the chapter carries its part's purpose — manage anger, an
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: none recorded in this course's architecture.
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+
+**Initial package update — 19 December 2026:** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVGs (Mourning Path Map; Support Presence Guide) are committed. The manuscript treats grief as a human experience compatible with patience, uses the Prophetic example of Ibrahim's death and the Qur'anic account of Ya'qub's sorrow with context, avoids a universal grief-stage sequence or fixed deadline, and provides consent-based support guidance. The practical task may use a fictional situation; personal disclosure is not required. Funeral fiqh and inheritance require qualified local advice. All source leads remain UNVERIFIED pending printed-edition collation and qualified specialist review.
 
 ---
 
