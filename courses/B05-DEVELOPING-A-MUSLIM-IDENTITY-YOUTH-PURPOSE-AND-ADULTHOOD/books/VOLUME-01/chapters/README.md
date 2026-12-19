@@ -2,7 +2,7 @@
 
 **Book:** *Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence*  
 **Course:** B05 — Developing a Muslim Identity: Youth, Purpose and Adulthood  
-**Status:** Chapters 01–11 have initial editorial packages. Chapter 12 remains planned. Source collation and all human review gates remain open.
+**Status:** Chapters 01–12 have initial editorial packages. Source collation and all human review gates remain open.
 
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
@@ -17,7 +17,7 @@
 | 09 | Failure, Patience and Growth. | [Manuscript](CHAPTER-09-FAILURE-PATIENCE-AND-GROWTH.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Resilience cycle](visuals/CHAPTER-09-RESILIENCE-CYCLE-DIAGRAM.svg) · [Failure journal](visuals/CHAPTER-09-FAILURE-JOURNAL-TEMPLATE.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 10 | Independence and Accountability. | [Manuscript](CHAPTER-10-INDEPENDENCE-AND-ACCOUNTABILITY.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Independence ladder](visuals/CHAPTER-10-INDEPENDENCE-LADDER.svg) · [Personal ledger](visuals/CHAPTER-10-PERSONAL-LEDGER-TEMPLATE.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 11 | Digital Identity and Social Pressure. | [Manuscript](CHAPTER-11-DIGITAL-IDENTITY-AND-SOCIAL-PRESSURE.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | [Identity audit](visuals/CHAPTER-11-DIGITAL-IDENTITY-AUDIT-SHEET.svg) · [Comparison antidote](visuals/CHAPTER-11-COMPARISON-ANTIDOTE-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 12 | Preparing for Responsible Adulthood. | — | — | — | — | Planned — outline only |
+| 12 | Preparing for Responsible Adulthood. | [Manuscript](CHAPTER-12-PREPARING-FOR-RESPONSIBLE-ADULTHOOD.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | [Readiness rubric](visuals/CHAPTER-12-READINESS-RUBRIC.svg) · [Covenant template](visuals/CHAPTER-12-COVENANT-TEMPLATE.svg) | Initial Urdu-first editorial package; all source and review gates open |
 
 ## Chapter 01 package and review note
 
@@ -113,3 +113,7 @@ Research leads include Qur'an 17:36, 24:15–16, 33:70, 49:6, 49:11–12 and 96:
 Qualified Sunni Hanafi/Ahl-e-Sunnat Tafsir and Hadith review, educational/developmental and digital-safety review, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance.
 
 **Next: B05 Chapter 12 — Preparing for Responsible Adulthood.**
+
+## Chapter 12 package and review note
+
+Chapter 12's initial editorial package comprises the Urdu-first manuscript, separate teacher answer key, preliminary source register, Readiness Rubric SVG and Covenant Template SVG. The five readiness domains are faith, knowledge, character, skills and service; the five-year plan is flexible and age-adapted. Mentor witnessing is only used where consent and safe circumstances permit. No learner's faith or sincerity is graded. Qur'anic locators, Hadith source areas, classical reading leads and any proposed closing supplication remain UNVERIFIED pending exact printed-source collation and qualified review. Educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. B05 now has **12/12 initial packages and 24/24 SVG visuals**; this is not scholarly approval or publication clearance.
