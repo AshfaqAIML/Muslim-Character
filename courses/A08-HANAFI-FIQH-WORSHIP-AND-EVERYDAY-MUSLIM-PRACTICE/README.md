@@ -50,3 +50,14 @@ This is the A08 course architecture workspace. **First-draft production is under
 
 **Status:** First Urdu editorial draft only; comparative source collation and qualified review by specialists in the schools represented remain open.
 
+
+## Chapter 15 production status — final chapter
+
+- [Chapter 15 manuscript](books/VOLUME-03/chapters/CHAPTER-15-FINDING-RELIABLE-ANSWERS-TO-PRACTICAL-FIQH-QUESTIONS.md)
+- [Teacher answer key](books/VOLUME-03/chapters/answer-keys/CHAPTER-15-ANSWER-KEY.md)
+- [Source register](books/VOLUME-03/chapters/source-registers/CHAPTER-15-SOURCE-REGISTER.md)
+- [Question workflow](books/VOLUME-03/chapters/visuals/CHAPTER-15-FIQH-QUESTION-WORKFLOW.svg)
+- [Course practice synthesis map](books/VOLUME-03/chapters/visuals/CHAPTER-15-COURSE-PRACTICE-SYNTHESIS-MAP.svg)
+
+**Status:** First Urdu editorial draft only; source collation, scholarly, educational, privacy/safeguarding and editorial review remain open. A08's initial 15-chapter drafting pass is complete; the course is not yet approved for publication.
+
