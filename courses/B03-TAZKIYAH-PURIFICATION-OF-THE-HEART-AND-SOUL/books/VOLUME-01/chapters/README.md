@@ -19,6 +19,7 @@
 | 11 — Muhasabah and Self-Examination | [Manuscript](CHAPTER-11-MUHASABAH-AND-SELF-EXAMINATION.md) | [Key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | [Muhasabah notebook guide](visuals/CHAPTER-11-MUHASABAH-NOTEBOOK-GUIDE.svg) · [Review question card](visuals/CHAPTER-11-REVIEW-QUESTION-CARD.svg) |
 | 12 — The Relationship Between Shariah and Tasawwuf | [Manuscript](CHAPTER-12-SHARIAH-AND-TASAWWUF-RELATIONSHIP.md) | [Key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | [Shariah–Tasawwuf unity](visuals/CHAPTER-12-SHARIAH-TASAWWUF-UNITY-DIAGRAM.svg) · [Guidance boundary checklist](visuals/CHAPTER-12-SPIRITUAL-GUIDANCE-BOUNDARY-CHECKLIST.svg) |
 | 13 — Spiritual Teachers and Scholarly Supervision | [Manuscript](CHAPTER-13-SPIRITUAL-TEACHERS-AND-SCHOLARLY-SUPERVISION.md) | [Key](answer-keys/CHAPTER-13-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-13-SOURCE-REGISTER.md) | [Guide evaluation checklist](visuals/CHAPTER-13-GUIDE-EVALUATION-CHECKLIST.svg) · [Unsafe group warning signs](visuals/CHAPTER-13-UNSAFE-GROUP-WARNING-SIGNS.svg) |
+| 14 — Building a Lifelong Programme of Tazkiyah | [Manuscript](CHAPTER-14-BUILDING-A-LIFELONG-PROGRAMME-OF-TAZKIYAH.md) | [Key](answer-keys/CHAPTER-14-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-14-SOURCE-REGISTER.md) | [Personal programme planner](visuals/CHAPTER-14-PERSONAL-TAZKIYAH-PROGRAMME-PLANNER.svg) · [Course synthesis map](visuals/CHAPTER-14-B03-COURSE-SYNTHESIS-MAP.svg) |
 
 ## Production rules
 
@@ -29,4 +30,4 @@
 - Update this index and central trackers after each committed package.
 - An initial draft is not scholarly approval or publication clearance.
 
-**Current first-draft progress: 7/14 (50%).** Next catalogue chapter: **Chapter 08 — Patience, Gratitude and Contentment.**
+**Current first-draft progress: 14/14 (100%).** The first-draft production pass is complete. Next phase: source collation and multidisciplinary review; no additional chapter is planned in the current 14-chapter outline.
