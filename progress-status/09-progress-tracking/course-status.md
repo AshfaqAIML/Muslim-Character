@@ -20,12 +20,12 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 16 | A03, A05, A06, A07, A08, YE-01, A02, YE-03, YE-04, YE-05, B01, B02, B03, B04, B05 and B06; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 188 | 10 A03 + 13 A05 + 14 A06 + 16 A07 + 15 A08 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 14 B03 + 12 B04 + 12 B05 + 2 B06 |
-| Separate chapter answer keys | 188 | One separate teacher key per drafted chapter; B04 and B05 first-draft sets are complete, and B06 Chapters 01–02 each have a separate key |
-| Chapters not yet drafted in these sixteen workspaces | 19 | A03 has 10 / 12; YE-05 has 5 / 12; B06 has 2 / 12; B05 and B04 have 12 / 12 each; the other tracked workspaces retain their recorded draft states |
+| Chapter manuscripts across these workspaces | 189 | 10 A03 + 13 A05 + 14 A06 + 16 A07 + 15 A08 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 14 B03 + 12 B04 + 12 B05 + 3 B06 |
+| Separate chapter answer keys | 189 | One separate teacher key per drafted chapter; B04 and B05 first-draft sets are complete, and B06 Chapters 01–03 each have a separate key |
+| Chapters not yet drafted in these sixteen workspaces | 18 | A03 has 10 / 12; YE-05 has 5 / 12; B06 has 3 / 12; B05 and B04 have 12 / 12 each; the other tracked workspaces retain their recorded draft states |
 | Books ready for publication | 0 | All draft-bearing workspaces still have open source, scholarly, educational, editorial or publication gates |
 
-**Important:** The 187 drafted manuscripts represent first-draft work across sixteen course/edition workspaces; draft counts do not imply source verification, scholarly approval or publication readiness.
+**Important:** The 189 drafted manuscripts represent first-draft work across sixteen course/edition workspaces; draft counts do not imply source verification, scholarly approval or publication readiness.
 
 ---
 
