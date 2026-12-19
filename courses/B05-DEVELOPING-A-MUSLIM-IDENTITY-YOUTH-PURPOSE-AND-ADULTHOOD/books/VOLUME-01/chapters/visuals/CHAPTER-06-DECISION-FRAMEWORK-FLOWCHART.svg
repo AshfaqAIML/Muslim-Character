@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1200" viewBox="0 0 1400 1200" role="img" aria-labelledby="title desc">
+  <title id="title">فیصلہ سازی کا مرحلہ وار خاکہ</title>
+  <desc id="desc">اردو flowchart: سوال واضح کرنا، شرعی و اخلاقی حد جانچنا، اقدار و ذمہ داریوں پر غور، نتائج اور متاثرہ افراد کا جائزہ، مشورہ اور استخارہ، پھر فیصلہ، توکل اور بعد کا جائزہ۔ شک یا خطرے کی صورت میں متعلقہ اہلِ علم یا ماہر سے مدد لینے کی شاخ بھی دکھائی گئی ہے۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fb}.panel{fill:#fff;stroke:#cbd5e1;stroke-width:2}
+      .blue{fill:#e8f1fb;stroke:#4c78a8;stroke-width:3}.green{fill:#eaf5ef;stroke:#4e8b68;stroke-width:3}
+      .amber{fill:#fff4df;stroke:#bd8b35;stroke-width:3}.red{fill:#fcecec;stroke:#b85a5a;stroke-width:3}
+      .line{stroke:#526579;stroke-width:4;fill:none}.head{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:38px;font-weight:700;fill:#172536}
+      .sub{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:27px;fill:#203146}
+      .body{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:23px;fill:#263548}
+      .small{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:20px;fill:#394b60}
+      .latin{font-family:Arial,sans-serif;font-size:18px;fill:#425466}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="1200"/>
+  <text x="700" y="62" text-anchor="middle" class="head">مشکل فیصلے — مرحلہ وار خاکہ</text>
+  <text x="700" y="105" text-anchor="middle" class="latin">Values • Evidence • Consultation • Istikhara • Tawakkul</text>
+
+  <rect x="350" y="145" width="700" height="90" rx="20" class="blue"/>
+  <text x="700" y="200" text-anchor="middle" class="sub">سوال واضح کریں: اصل فیصلہ کیا ہے؟</text>
+  <path class="line" d="M700 235 V275"/>
+
+  <path d="M700 275 L930 370 L700 465 L470 370 Z" class="amber"/>
+  <text x="700" y="360" text-anchor="middle" class="sub">کیا واضح ممانعت</text>
+  <text x="700" y="398" text-anchor="middle" class="sub">یا حفاظتی خطرہ ہے؟</text>
+
+  <path class="line" d="M470 370 H260 V475"/>
+  <text x="340" y="345" text-anchor="middle" class="small">ہاں / شک</text>
+  <rect x="70" y="475" width="380" height="145" rx="20" class="red"/>
+  <text x="260" y="525" text-anchor="middle" class="sub">رکیں اور رہنمائی لیں</text>
+  <text x="260" y="570" text-anchor="middle" class="body">مستند عالم / متعلقہ ماہر</text>
+  <text x="260" y="602" text-anchor="middle" class="small">خطرے میں محفوظ مدد پہلے</text>
+
+  <path class="line" d="M930 370 H1140 V475"/>
+  <text x="1060" y="345" text-anchor="middle" class="small">نہیں</text>
+  <rect x="950" y="475" width="380" height="145" rx="20" class="green"/>
+  <text x="1140" y="525" text-anchor="middle" class="sub">اگلے مرحلے پر جائیں</text>
+  <text x="1140" y="570" text-anchor="middle" class="body">جائز امکانات پر غور</text>
+  <text x="1140" y="602" text-anchor="middle" class="small">حدود برقرار رکھیں</text>
+
+  <path class="line" d="M1140 620 V665 H700 V700"/>
+  <rect x="350" y="700" width="700" height="90" rx="20" class="blue"/>
+  <text x="700" y="755" text-anchor="middle" class="sub">اقدار، ترجیحات اور ذمہ داریاں واضح کریں</text>
+  <path class="line" d="M700 790 V835"/>
+  <rect x="350" y="835" width="700" height="90" rx="20" class="blue"/>
+  <text x="700" y="890" text-anchor="middle" class="sub">حقائق، نتائج اور متاثر ہونے والے افراد دیکھیں</text>
+  <path class="line" d="M700 925 V970"/>
+  <rect x="350" y="970" width="700" height="90" rx="20" class="green"/>
+  <text x="700" y="1025" text-anchor="middle" class="sub">اہلِ مشورہ سے بات کریں، پھر استخارہ کریں</text>
+  <path class="line" d="M700 1060 V1095"/>
+  <rect x="350" y="1095" width="700" height="75" rx="18" class="amber"/>
+  <text x="700" y="1143" text-anchor="middle" class="sub">فیصلہ • توکل • ذمہ دارانہ عمل • بعد کا جائزہ</text>
+  <text x="700" y="1190" text-anchor="middle" class="latin">Educational guide only — not a fatwa or a mandatory ritual sequence.</text>
+</svg>
