@@ -2,7 +2,7 @@
 
 **Book:** *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*  
 **Course:** B06 — Emotional Maturity, Resilience and Relationships  
-**Status:** Chapters 01–08 have initial editorial packages. Chapters 09–12 remain planned. Source collation and all qualified human review gates remain open.
+**Status:** Chapters 01–09 have initial editorial packages. Chapters 10–12 remain planned. Source collation and all qualified human review gates remain open.
 
 | Chapter | Official title | Outline | Manuscript | Teacher answer key | Preliminary source register | Visual resources | Status |
 |---:|---|---|---|---|---|---|---|
@@ -14,7 +14,7 @@
 | 06 | Self-Respect and Healthy Boundaries | [Outline](../chapter-outlines/CHAPTER-06-OUTLINE.md) | [Manuscript](CHAPTER-06-SELF-RESPECT-AND-HEALTHY-BOUNDARIES.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Boundary ladder](visuals/CHAPTER-06-BOUNDARY-LADDER-DIAGRAM.svg) · [Boundary scripts](visuals/CHAPTER-06-BOUNDARY-SCRIPTS-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 07 | Empathy and Understanding Others | [Outline](../chapter-outlines/CHAPTER-07-OUTLINE.md) | [Manuscript](CHAPTER-07-EMPATHY-AND-UNDERSTANDING-OTHERS.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Three-lens card](visuals/CHAPTER-07-EMPATHY-THREE-LENS-CARD.svg) · [Perspective worksheet](visuals/CHAPTER-07-PERSPECTIVE-WORKSHEET.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 08 | Communication and Conflict Resolution | [Outline](../chapter-outlines/CHAPTER-08-OUTLINE.md) | [Manuscript](CHAPTER-08-COMMUNICATION-AND-CONFLICT-RESOLUTION.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Conflict rules poster](visuals/CHAPTER-08-CONFLICT-RULES-POSTER.svg) · [Resolution process](visuals/CHAPTER-08-RESOLUTION-PROCESS-STEPS.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 09 | Forgiveness Without Accepting Abuse | [Outline](../chapter-outlines/CHAPTER-09-OUTLINE.md) | — | — | — | — | Planned — outline only |
+| 09 | Forgiveness Without Accepting Abuse | [Outline](../chapter-outlines/CHAPTER-09-OUTLINE.md) | [Manuscript](CHAPTER-09-FORGIVENESS-WITHOUT-ACCEPTING-ABUSE.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Forgiveness-safety matrix](visuals/CHAPTER-09-FORGIVENESS-SAFETY-MATRIX.svg) · [Process journal](visuals/CHAPTER-09-PROCESS-JOURNAL-PAGE.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 10 | Resilience and Seeking Support | [Outline](../chapter-outlines/CHAPTER-10-OUTLINE.md) | — | — | — | — | Planned — outline only |
 | 11 | Mental Health Literacy and Professional Help | [Outline](../chapter-outlines/CHAPTER-11-OUTLINE.md) | — | — | — | — | Planned — outline only |
 | 12 | Building Supportive Muslim Communities | [Outline](../chapter-outlines/CHAPTER-12-OUTLINE.md) | — | — | — | — | Planned — outline only |
@@ -85,3 +85,11 @@ The initial five-file package comprises the Urdu-first manuscript, separate teac
 Qur'anic leads include Aal Imran 3:159, Fussilat 41:34–36 and Al-Hujurat 49:11–12. Hadith leads include the speak-good-or-remain-silent report and the report on safety from one's tongue and hand; anthology locators must be traced to primary collections. All sources remain UNVERIFIED pending printed-source collation and qualified review. Scholarly, educational/psychological, Urdu/Arabic, editorial, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions.
 
 **B06 progress:** 8/12 initial chapter packages; 16/24 planned SVG visuals. Chapters 09–12 remain planned. **Next: Chapter 09 — Forgiveness Without Accepting Abuse.**
+
+## Chapter 09 package and review note
+
+The initial five-file package comprises the Urdu-first manuscript, separate teacher answer key, preliminary source register, Forgiveness and Safety Matrix SVG and Private Reflection Page SVG. It follows the approved three-topic outline: the virtue of pardon (including Qur'an 3:134 and the conquest of Makkah as a Seerah research lead); the distinctions between forgiveness, optional reconciliation, trust and non-negotiable safety; and a voluntary process of naming harm and feelings, deciding at one's own pace, making du'a and seeking support. No famous Seerah dialogue is quoted as verbatim. The manuscript explicitly rejects forced forgiveness, reconciliation, renewed access, withdrawal of complaints or abandonment of rights. The personal exercise is optional, private and may use a fictional/low-risk example.
+
+All Qur'anic, Hadith, Seerah, classical and contemporary sources remain UNVERIFIED. Qur'an 3:134 must be checked in its full passage and selected tafsir; conquest narratives require source comparison and must not be converted into an unverified verbatim quotation. Specialist scholarly, psychological/educational, Urdu/Arabic, editorial, accessibility and safeguarding review remain open. D-03 and D-04 remain owner decisions.
+
+**B06 progress:** 9/12 initial chapter packages; 18/24 planned SVG visuals. Chapters 10–12 remain planned. **Next: Chapter 10 — Resilience and Seeking Support.**
