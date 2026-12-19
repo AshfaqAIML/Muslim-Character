@@ -2,14 +2,14 @@
 
 **Book:** *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*  
 **Course:** B06 — Emotional Maturity, Resilience and Relationships  
-**Status:** Chapters 01–03 have initial editorial packages. Chapters 04–12 remain planned. Source collation and all qualified human review gates remain open.
+**Status:** Chapters 01–04 have initial editorial packages. Chapters 05–12 remain planned. Source collation and all qualified human review gates remain open.
 
 | Chapter | Official title | Outline | Manuscript | Teacher answer key | Preliminary source register | Visual resources | Status |
 |---:|---|---|---|---|---|---|---|
 | 01 | Understanding Human Emotions | [Outline](../chapter-outlines/CHAPTER-01-OUTLINE.md) | [Manuscript](CHAPTER-01-UNDERSTANDING-HUMAN-EMOTIONS.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Emotion triangle](visuals/CHAPTER-01-EMOTION-TRIANGLE-DIAGRAM.svg) · [Body signals map](visuals/CHAPTER-01-BODY-SIGNALS-MAP.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 02 | The Heart, Mind and Human Conduct | [Outline](../chapter-outlines/CHAPTER-02-OUTLINE.md) | [Manuscript](CHAPTER-02-HEART-MIND-AND-HUMAN-CONDUCT.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Heart-mind-body diagram](visuals/CHAPTER-02-HEART-MIND-BODY-DIAGRAM.svg) · [Pause practice card](visuals/CHAPTER-02-PAUSE-PRACTICE-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 03 | Anger and Self-Control | [Outline](../chapter-outlines/CHAPTER-03-OUTLINE.md) | [Manuscript](CHAPTER-03-ANGER-AND-SELF-CONTROL.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Anger protocol poster](visuals/CHAPTER-03-ANGER-PROTOCOL-POSTER.svg) · [Repair checklist](visuals/CHAPTER-03-REPAIR-CHECKLIST.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 04 | Fear, Hope and Worry | [Outline](../chapter-outlines/CHAPTER-04-OUTLINE.md) | — | — | — | — | Planned — outline only |
+| 04 | Fear, Hope and Worry | [Outline](../chapter-outlines/CHAPTER-04-OUTLINE.md) | [Manuscript](CHAPTER-04-FEAR-HOPE-AND-WORRY.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Fear sorting table](visuals/CHAPTER-04-FEAR-SORTING-TABLE.svg) · [Control circle worksheet](visuals/CHAPTER-04-CONTROL-CIRCLE-WORKSHEET.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 05 | Grief, Loss and Patience | [Outline](../chapter-outlines/CHAPTER-05-OUTLINE.md) | — | — | — | — | Planned — outline only |
 | 06 | Self-Respect and Healthy Boundaries | [Outline](../chapter-outlines/CHAPTER-06-OUTLINE.md) | — | — | — | — | Planned — outline only |
 | 07 | Empathy and Understanding Others | [Outline](../chapter-outlines/CHAPTER-07-OUTLINE.md) | — | — | — | — | Planned — outline only |
@@ -36,3 +36,9 @@ The five-file initial editorial package comprises the Urdu-first manuscript, sep
 The five-file initial editorial package comprises the Urdu-first manuscript, separate teacher answer key, preliminary source register, Anger Protocol Poster SVG and Repair Checklist SVG. Anger is presented as a human emotional experience, not proof of sin or weak faith. The “Prophetic anger protocol” is a teaching map based on multiple distinct reports, not one fixed narrated sequence. The wudu narration in Sunan Abi Dawud 4784 is flagged for grading disagreement and is not presented as an established Prophetic requirement. Repair covers responsibility, apology without excuses, appropriate amends and prevention. All Qur'anic, Hadith, classical and contemporary research leads remain UNVERIFIED pending print/source checks and qualified human review.
 
 **B06 progress:** 3/12 initial chapter packages; 6/24 planned SVG visuals. **Next: Chapter 04 — Fear, Hope and Worry.**
+
+## Chapter 04 package and review note
+
+The five-file initial editorial package comprises the Urdu-first manuscript, separate teacher answer key, preliminary source register, Fear Sorting Table SVG and Control Circle Worksheet SVG. The manuscript follows the approved three topics: protective and unhelpful fear; hope balanced with accountability and effort; and worry reviewed through evidence, control, du'a and professional help-seeking. It preserves the distinction between natural safety fear and surrendering ethical judgment to human intimidation. The “two wings” image is a teaching metaphor, not a Hadith. The control-circle activity is educational, not a clinical tool. India's Tele-MANAS 14416 is a service lead that must be rechecked at publication. All source leads remain UNVERIFIED pending print-edition checks and qualified human review.
+
+**B06 progress:** 4/12 initial chapter packages; 8/24 planned SVG visuals. **Next: Chapter 05 — Grief, Loss and Patience.**
