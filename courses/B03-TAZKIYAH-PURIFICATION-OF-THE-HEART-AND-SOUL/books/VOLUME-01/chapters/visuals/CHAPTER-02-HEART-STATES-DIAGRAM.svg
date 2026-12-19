@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">دل سے متعلق قرآنی تعبیرات — تعارفی خاکہ</title>
+<desc id="desc">Three separate panels introduce Qur'anic expressions of the sound heart, the sick heart in its context, and hardened hearts. The diagram is not a diagnosis or ranking of people.</desc>
+<defs><style>
+.bg{fill:#f7f5ef}.panel{fill:#fff;stroke:#34495e;stroke-width:2}.head{font:700 34px sans-serif;fill:#172b3a}.sub{font:700 27px sans-serif;fill:#20394d}.body{font:22px sans-serif;fill:#304454}.small{font:18px sans-serif;fill:#536575}
+</style></defs>
+<rect class="bg" width="1200" height="760" rx="24"/>
+<text x="600" y="70" text-anchor="middle" class="head">دل سے متعلق قرآنی تعبیرات</text>
+<text x="600" y="110" text-anchor="middle" class="small">تعارفی مطالعہ — سیاق، تفسیر اور علمی احتیاط ضروری</text>
+<rect class="panel" x="55" y="175" width="345" height="390" rx="20"/>
+<text x="227" y="235" text-anchor="middle" class="sub">قلبِ سلیم</text>
+<text x="227" y="290" text-anchor="middle" class="body">سلامتی والے دل کی</text>
+<text x="227" y="324" text-anchor="middle" class="body">قرآنی تعبیر</text>
+<text x="227" y="405" text-anchor="middle" class="small">تحقیقی مقام</text>
+<text x="227" y="442" text-anchor="middle" class="body">الشعراء 26:88–89</text>
+<text x="227" y="505" text-anchor="middle" class="small">معتبر تفسیر سے وضاحت</text>
+<rect class="panel" x="427" y="175" width="345" height="390" rx="20"/>
+<text x="599" y="235" text-anchor="middle" class="sub">مرضِ قلب</text>
+<text x="599" y="290" text-anchor="middle" class="body">دل کی بیماری کی</text>
+<text x="599" y="324" text-anchor="middle" class="body">قرآنی تعبیر</text>
+<text x="599" y="405" text-anchor="middle" class="small">تحقیقی مقام</text>
+<text x="599" y="442" text-anchor="middle" class="body">البقرہ 2:10</text>
+<text x="599" y="505" text-anchor="middle" class="small">سیاق کے ساتھ مطالعہ</text>
+<rect class="panel" x="799" y="175" width="345" height="390" rx="20"/>
+<text x="971" y="235" text-anchor="middle" class="sub">قساوتِ قلب</text>
+<text x="971" y="290" text-anchor="middle" class="body">دل کی سختی کی</text>
+<text x="971" y="324" text-anchor="middle" class="body">قرآنی تعبیر</text>
+<text x="971" y="405" text-anchor="middle" class="small">تحقیقی مقامات</text>
+<text x="971" y="442" text-anchor="middle" class="body">البقرہ 2:74؛ الحدید 57:16</text>
+<text x="971" y="505" text-anchor="middle" class="small">سیاق کے ساتھ مطالعہ</text>
+<rect x="90" y="610" width="1020" height="95" rx="18" fill="#e9eef2" stroke="#526777" stroke-width="2"/>
+<text x="600" y="650" text-anchor="middle" class="body">یہ اصطلاحات لوگوں کی تشخیص یا درجہ بندی کے لیے نہیں۔</text>
+<text x="600" y="682" text-anchor="middle" class="small">غم، ذہنی دباؤ یا طبی بیماری کو قرآنی اصطلاح کا ثبوت نہ سمجھیں۔</text>
+</svg>
