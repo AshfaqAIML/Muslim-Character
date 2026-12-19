@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">Respectful boundary scripts card</title>
+<desc id="desc">Urdu examples of concise respectful boundary statements for time, personal belongings, privacy, hurtful jokes and declining an unsafe request. A footer reminds learners that alternatives are optional and safety support takes priority when a situation is dangerous.</desc>
+<rect width="1200" height="820" rx="24" fill="#f7f5f0"/>
+<text x="600" y="68" text-anchor="middle" font-family="sans-serif" font-size="38" font-weight="700" fill="#17283c">BOUNDARY SCRIPTS</text>
+<text x="600" y="111" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#40566a">نرمی، وضاحت اور احترام کے ساتھ اپنی بات کہیں</text>
+<g font-family="sans-serif">
+<rect x="80" y="150" width="1040" height="105" rx="18" fill="#e5edf3" stroke="#47647c" stroke-width="2"/>
+<text x="1060" y="190" text-anchor="end" font-size="25" font-weight="700" fill="#31556c" direction="rtl">وقت کی حد</text>
+<text x="1060" y="226" text-anchor="end" font-size="24" fill="#17283c" direction="rtl">“میں ابھی دستیاب نہیں؛ ہم شام کو بات کرسکتے ہیں؟”</text>
+<rect x="80" y="275" width="1040" height="105" rx="18" fill="#dcebe2" stroke="#416a51" stroke-width="2"/>
+<text x="1060" y="315" text-anchor="end" font-size="25" font-weight="700" fill="#416a51" direction="rtl">ذاتی اشیاء</text>
+<text x="1060" y="351" text-anchor="end" font-size="24" fill="#17283c" direction="rtl">“براہِ کرم میری چیز لینے سے پہلے اجازت لیں۔”</text>
+<rect x="80" y="400" width="1040" height="105" rx="18" fill="#f3e8d4" stroke="#9b783c" stroke-width="2"/>
+<text x="1060" y="440" text-anchor="end" font-size="25" font-weight="700" fill="#8b682c" direction="rtl">نجی معلومات</text>
+<text x="1060" y="476" text-anchor="end" font-size="24" fill="#17283c" direction="rtl">“میں اپنا پاس ورڈ یا نجی پیغام شیئر نہیں کرتا/کرتی۔”</text>
+<rect x="80" y="525" width="1040" height="105" rx="18" fill="#e9e7f3" stroke="#615b8b" stroke-width="2"/>
+<text x="1060" y="565" text-anchor="end" font-size="25" font-weight="700" fill="#615b8b" direction="rtl">تکلیف دہ مذاق</text>
+<text x="1060" y="601" text-anchor="end" font-size="24" fill="#17283c" direction="rtl">“مجھے یہ بات اچھی نہیں لگتی؛ براہِ کرم روک دیں۔”</text>
+<rect x="80" y="650" width="1040" height="105" rx="18" fill="#fff" stroke="#8b5145" stroke-width="2"/>
+<text x="1060" y="690" text-anchor="end" font-size="25" font-weight="700" fill="#8b5145" direction="rtl">غیر محفوظ درخواست</text>
+<text x="1060" y="726" text-anchor="end" font-size="24" fill="#17283c" direction="rtl">“میں اس میں شامل نہیں ہوں گا/گی؛ میں محفوظ مدد لوں گا/گی۔”</text>
+<text x="600" y="790" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#8b3e37">متبادل دینا لازم نہیں۔ خطرے میں پہلے حفاظت اور قابلِ اعتماد مدد۔</text>
+</g>
+</svg>
