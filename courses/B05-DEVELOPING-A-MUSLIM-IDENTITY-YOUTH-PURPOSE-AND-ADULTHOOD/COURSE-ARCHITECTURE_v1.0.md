@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** A02 and B01
 - **Primary discipline:** Youth Tarbiyah and personal development
-- **Course status:** Planned — no manuscript
+- **Course status:** Initial editorial production underway — Chapter 01 of 12 has an initial editorial package; source collation and reviews pending
 
 ## Course Description
 
