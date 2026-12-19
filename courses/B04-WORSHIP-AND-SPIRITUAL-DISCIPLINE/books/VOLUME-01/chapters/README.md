@@ -2,12 +2,12 @@
 
 **Book:** *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*  
 **Course:** B04 — Worship and Spiritual Discipline  
-**Status:** Chapter 01 has an initial editorial package. Eleven chapter packages remain to be drafted.
+**Status:** Chapters 01–02 have initial editorial packages. Ten chapter packages remain to be drafted. Source collation and all review gates remain open.
 
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
 | 01 | Worship as a Relationship With Allah. | [Manuscript](CHAPTER-01-WORSHIP-AS-A-RELATIONSHIP-WITH-ALLAH.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Worship tree](visuals/CHAPTER-01-WORSHIP-TREE-DIAGRAM.svg) · [Practice audit](visuals/CHAPTER-01-PRACTICE-AUDIT-SHEET.svg) | Initial Urdu editorial draft; all source and review gates open |
-| 02 | The Difference Between Ritual and Spiritual Meaning. | — | — | — | — | Planned — outline only |
+| 02 | The Difference Between Ritual and Spiritual Meaning. | [Manuscript](CHAPTER-02-DIFFERENCE-BETWEEN-RITUAL-AND-SPIRITUAL-MEANING.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Form-meaning bridge](visuals/CHAPTER-02-FORM-MEANING-BRIDGE.svg) · [Prayer meanings card](visuals/CHAPTER-02-PRAYER-MEANINGS-CARD.svg) | Initial Urdu editorial draft; source and review gates open |
 | 03 | Developing Khushu in Salah. | — | — | — | — | Planned — outline only |
 | 04 | The Spiritual Meaning of Fasting. | — | — | — | — | Planned — outline only |
 | 05 | Dua: Supplication and Dependence on Allah. | — | — | — | — | Planned — outline only |
@@ -21,7 +21,7 @@
 
 ## Status and review note
 
-A listed manuscript is an initial draft, not evidence of source verification, scholarly approval, educational approval, safeguarding approval or publication clearance. Chapter 01's three Qur'anic locators remain UNVERIFIED pending exact printed Mushaf, translation and tafsir collation. The teacher answer key and visuals are also initial drafts and require the review gates recorded in the source register and course outline document.
+Chapters 01 and 02 are initial editorial packages, not evidence of source verification, scholarly approval, educational approval, safeguarding approval or publication clearance. Chapter 01's three Qur'anic locators and Chapter 02's Qur'anic/Hadith research leads remain UNVERIFIED pending exact printed Mushaf, translation and tafsir collation. The teacher answer key and visuals are also initial drafts and require the review gates recorded in the source register and course outline document.
 
 ## Folder structure
 
@@ -29,3 +29,6 @@ A listed manuscript is an initial draft, not evidence of source verification, sc
 - `answer-keys/` — separate teacher answer keys.
 - `source-registers/` — chapter-specific source and verification records.
 - `visuals/` — original non-depictive SVG diagrams and learning aids.
+
+
+Chapter 02's online Qur'anic and Hadith locators are research aids only. Exact printed-edition collation and relevant specialist review have not been completed.
