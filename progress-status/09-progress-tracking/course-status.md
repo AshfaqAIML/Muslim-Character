@@ -393,13 +393,13 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 ## 7. Current production focus and next actions
 
-**Active workstream focus:** A06 — *Understanding Hadith and the Sunnah*, School A · Intermediate–Advanced · Ages 14–25. Volume I Chapters 01–06 first-draft pass is complete. Volume II Chapters 07–13 have first Urdu editorial manuscripts, separate teacher answer keys, source registers and fourteen original SVG diagrams. A06 stands at 13/14 manuscripts and 13/14 answer keys, with twenty-six original SVGs across both volumes. Next: Volume II Chapter 14 — Applying the Sunnah Responsibly. The current A06 phase is initial drafting; exact printed-source selection/collation, specialist Hadith / Tafsir / Hanafi review, Urdu/Arabic proofreading, educational review and publication approval remain open. A05's 13/13 first-draft pass is complete and its next phase is printed-source collation and review. A03 is paused by owner direction at **10/12**; resume with Chapter 11 — عبادت، اخلاق اور معاشرتی ذمہ داری. YE-05 remains at 5/12; YE-04 has 12/12 first drafts and keys and is at review gates; YE-03 remains paused at its saved handover.
+**Active workstream focus:** B04 — *Worship and Spiritual Discipline*, School B · Foundation II–Advanced · Ages 11–25. The consolidated course outline, course architecture, single-volume specification and all twelve chapter outlines are present. Chapter 01 — *Worship as a Relationship With Allah.* — now has an initial Urdu manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals; B04 stands at **1/12 chapter packages**. Next: Chapter 02 — *The Difference Between Ritual and Spiritual Meaning.* The Qur'anic locators in Chapter 01 remain UNVERIFIED until collated against the project-selected printed Mushaf, named Urdu translation and tafsir edition. No scholarly, educational, Urdu, accessibility or safeguarding approval is recorded. D-03 (volume allocation) and D-04 (parts grouping) remain owner decisions.
 
-1. Keep all thirteen A05 chapter titles and numbering unchanged. Treat the three-volume boundary allocation and Parts 1–3 as proposals until a curriculum-owner decision is recorded.
-2. Select and record exact Mushaf, Kanz-ul-Iman, Hadith and Tafsir printed editions; compare each referenced passage with the inspected edition. Online locators do not replace printed-edition collation.
-3. Obtain qualified Tafsir-specialist review of source hierarchy, classical-method summaries and any scholarly differences; no coding or drafting process may self-approve religious content.
-4. Complete Urdu proofreading, educational review, assessment pilot, accessibility review and final publication gates before preparing the release package.
-5. Preserve A03's owner-directed pause at 10/12; its resume point remains Chapter 11 — عبادت، اخلاق اور معاشرتی ذمہ داری.
+1. Preserve the B04 chapter titles, numbering, purposes and boundaries exactly as recorded in the Master Curriculum Catalogue and each chapter outline; do not create extra chapters or silently decide D-03/D-04.
+2. Select and record the exact printed Mushaf, Urdu translation and relevant Tafsir editions for B04; if Hadith is added to a chapter, record the exact collection edition, numbering and grading authority. Online locators remain discovery aids, not printed-source verification.
+3. Obtain qualified Tafsir, Hadith, Aqidah and Hanafi review only where each specialist's competence applies; no author or coding process may self-approve religious content.
+4. Complete Urdu proofreading, educational review, assessment checks, accessibility and safeguarding review before any publication gate can be marked complete.
+5. Preserve A03's owner-directed pause at 10/12, YE-03's saved pause, and the current draft/review distinctions for A05, A06, YE-04 and YE-05.
 
 ## 8. Repository navigation and update policy
 
@@ -412,7 +412,11 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 **Update rule:** Whenever a chapter is drafted, add its manuscript and answer-key links, update its content count, and leave review/publication gates unchanged unless evidence shows that a review or release actually happened. Whenever a review is completed, record the reviewer, scope, date, findings and corrections in the course's own review file before updating its status here. When a course workspace is created, add it to the parent-course table and link its lesson/chapter index. Keep the summary totals consistent with the detailed tables.
 
 
-## Latest update — 18 December 2026
+## Latest update — 19 December 2026
+
+B04 Chapter 01 — *Worship as a Relationship With Allah.* — initial Urdu editorial package committed: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. The volume index and Chapter 01 outline status were updated. B04 is now 1/12 initial chapter packages; exact source collation and all qualified human review gates remain open. Next production task: B04 Chapter 02 — *The Difference Between Ritual and Spiritual Meaning.*
+
+## Previous update — 18 December 2026
 
 A06 Volume II Chapter 14 — Applying the Sunnah Responsibly — first Urdu editorial manuscript, separate teacher answer key, chapter-specific source register and two original SVG visuals committed. A06 now stands at 14/14 manuscripts, 14/14 answer keys and 28 original visuals. Volume I's six-chapter and Volume II's eight-chapter first-draft passes are complete. Seven Hadith online locators and initial Hanafi fiqh references were reviewed; exact printed-edition collation, Qur'an/translation collation, qualified Hadith/Hanafi/Tafsir review, Urdu/Arabic proofreading and educational review remain open. No further A06 core chapter is planned.
 
