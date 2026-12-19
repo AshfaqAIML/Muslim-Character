@@ -39,3 +39,14 @@ This is the A08 course architecture workspace. **First-draft production is under
 3. Verify every religious source through the approved register before writing.
 4. Follow the textbook template and editorial style guide.
 5. Submit for educational, editorial and scholarly review — no self-approval.
+
+## Chapter 14 production status
+
+- [Chapter 14 manuscript](books/VOLUME-03/chapters/CHAPTER-14-RECOGNISED-JURISPRUDENTIAL-DIFFERENCES.md)
+- [Teacher answer key](books/VOLUME-03/chapters/answer-keys/CHAPTER-14-ANSWER-KEY.md)
+- [Source register](books/VOLUME-03/chapters/source-registers/CHAPTER-14-SOURCE-REGISTER.md)
+- [Difference examples table](books/VOLUME-03/chapters/visuals/CHAPTER-14-DIFFERENCE-EXAMPLES-TABLE.svg)
+- [Adab of difference card](books/VOLUME-03/chapters/visuals/CHAPTER-14-ADAB-OF-DIFFERENCE-CARD.svg)
+
+**Status:** First Urdu editorial draft only; comparative source collation and qualified review by specialists in the schools represented remain open.
+
