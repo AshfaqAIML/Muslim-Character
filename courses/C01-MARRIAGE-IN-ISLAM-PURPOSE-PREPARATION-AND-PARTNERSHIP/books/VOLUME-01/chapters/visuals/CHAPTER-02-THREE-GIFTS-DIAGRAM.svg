@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">تین نعمتیں: سکون، مودّت اور رحمت</title>
+<desc id="desc">ایک غیر تصویری تعلیمی خاکہ جس میں تین باہم مربوط حصے سکون، مودّت اور رحمت کو روزمرہ ازدواجی رویّوں سے جوڑتے ہیں۔</desc>
+<rect width="1200" height="800" fill="#f7f4ed"/>
+<text x="600" y="85" text-anchor="middle" font-size="42" font-family="Noto Naskh Arabic, serif" fill="#203a36">ازدواجی زندگی کی تین بنیادی نعمتیں</text>
+<text x="600" y="132" text-anchor="middle" font-size="23" font-family="Arial" fill="#53635d">سورۂ روم 30:21 — حوالہ تحقیقی تصدیق کے تابع</text>
+<g stroke="#42665b" stroke-width="4" fill="none"><path d="M600 235 L350 520"/><path d="M600 235 L850 520"/><path d="M350 520 L850 520"/></g>
+<g>
+<rect x="425" y="180" width="350" height="150" rx="24" fill="#dce9e1" stroke="#42665b" stroke-width="3"/>
+<text x="600" y="235" text-anchor="middle" font-size="38" font-family="Noto Naskh Arabic, serif" fill="#203a36">سکون</text>
+<text x="600" y="280" text-anchor="middle" font-size="22" font-family="Arial" fill="#203a36">اطمینان • احترام • تحفظ</text>
+<rect x="120" y="450" width="440" height="190" rx="24" fill="#f3e6cc" stroke="#9a7135" stroke-width="3"/>
+<text x="340" y="515" text-anchor="middle" font-size="38" font-family="Noto Naskh Arabic, serif" fill="#553e20">مودّت</text>
+<text x="340" y="560" text-anchor="middle" font-size="22" font-family="Arial" fill="#553e20">محبت • توجہ • خیرخواہی</text>
+<text x="340" y="600" text-anchor="middle" font-size="19" font-family="Arial" fill="#553e20">روزمرہ قدر دانی اور تعاون</text>
+<rect x="640" y="450" width="440" height="190" rx="24" fill="#e9dfef" stroke="#765b83" stroke-width="3"/>
+<text x="860" y="515" text-anchor="middle" font-size="38" font-family="Noto Naskh Arabic, serif" fill="#44304d">رحمت</text>
+<text x="860" y="560" text-anchor="middle" font-size="22" font-family="Arial" fill="#44304d">شفقت • صبر • مدد</text>
+<text x="860" y="600" text-anchor="middle" font-size="19" font-family="Arial" fill="#44304d">کمزوری میں عزت اور سہارا</text>
+</g>
+<rect x="180" y="685" width="840" height="65" rx="16" fill="#203a36"/>
+<text x="600" y="727" text-anchor="middle" font-size="22" font-family="Noto Naskh Arabic, serif" fill="#ffffff">رحمت ظلم برداشت کرنے یا تحفظ چھوڑنے کا نام نہیں</text>
+</svg>
