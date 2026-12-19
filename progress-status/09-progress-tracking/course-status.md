@@ -20,12 +20,12 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 15 | A03, A05, A06, A07, A08, YE-01, A02, YE-03, YE-04, YE-05, B01, B02, B03, B04 and B05; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 178 | 10 A03 + 13 A05 + 14 A06 + 16 A07 + 15 A08 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 14 B03 + 12 B04 + 4 B05 |
-| Separate chapter answer keys | 178 | One separate teacher key per drafted chapter, including the B04 Chapters 01–12 keys and the B05 Chapters 01–04 keys; B04's first-draft set is complete and B05 is active |
-| Chapters not yet drafted in these fifteen workspaces | 17 | A03 has 10 / 12; YE-05 has 5 / 12; B05 has 4 / 12; B04 has 12 / 12; the other twelve workspaces hold complete first-draft sets |
+| Chapter manuscripts across these workspaces | 179 | 10 A03 + 13 A05 + 14 A06 + 16 A07 + 15 A08 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 14 B03 + 12 B04 + 5 B05 |
+| Separate chapter answer keys | 179 | One separate teacher key per drafted chapter, including the B04 Chapters 01–12 keys and the B05 Chapters 01–05 keys; B04's first-draft set is complete and B05 is active |
+| Chapters not yet drafted in these fifteen workspaces | 16 | A03 has 10 / 12; YE-05 has 5 / 12; B05 has 5 / 12; B04 has 12 / 12; the other twelve workspaces hold complete first-draft sets |
 | Books ready for publication | 0 | All draft-bearing workspaces still have open source, scholarly, educational, editorial or publication gates |
 
-**Important:** The 178 drafted manuscripts represent first-draft work across fifteen course/edition workspaces; draft counts do not imply source verification, scholarly approval or publication readiness.
+**Important:** The 179 drafted manuscripts represent first-draft work across fifteen course/edition workspaces; draft counts do not imply source verification, scholarly approval or publication readiness.
 
 ---
 
@@ -75,7 +75,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | [B02 — Adab](../../courses/B02-ADAB-MANNERS-ETIQUETTE-AND-ISLAMIC-SOCIAL-CONDUCT/README.md) | 1 | Consolidated course outline; Volume I Chapters 01–13 manuscripts, separate answer keys, preliminary source registers and twenty-six original SVG visuals | 13 / 13 | First Urdu editorial drafts; source collation and review gates pending |
 | [B03 — Tazkiyah](../../courses/B03-TAZKIYAH-PURIFICATION-OF-THE-HEART-AND-SOUL/README.md) | 1 | Consolidated course outline; Chapters 01–14 Urdu manuscripts, separate teacher keys, preliminary source registers and twenty-eight original SVG visuals | 14 / 14 | First-draft pass complete; source collation and all review gates pending |
 | [B04 — Worship and Spiritual Discipline](../../courses/B04-WORSHIP-AND-SPIRITUAL-DISCIPLINE/README.md) | 1 | Course architecture, volume specification, 12 outlines and consolidated plan; Chapters 01–12 manuscripts, separate teacher keys, preliminary source registers and twenty-four SVGs | 12 / 12 | Initial Urdu editorial package set complete; source collation and all review gates pending |
-| [B05 — Developing a Muslim Identity](../../courses/B05-DEVELOPING-A-MUSLIM-IDENTITY-YOUTH-PURPOSE-AND-ADULTHOOD/README.md) | 1 | Consolidated course outline, architecture, 12 outlines and Volume I specification; Chapters 01–04 manuscripts, separate teacher keys, preliminary source registers and eight SVG visuals | 4 / 12 | Initial Urdu editorial packages drafted; source collation and all review gates pending |
+| [B05 — Developing a Muslim Identity](../../courses/B05-DEVELOPING-A-MUSLIM-IDENTITY-YOUTH-PURPOSE-AND-ADULTHOOD/README.md) | 1 | Consolidated course outline, architecture, 12 outlines and Volume I specification; Chapters 01–05 manuscripts, separate teacher keys, preliminary source registers and ten SVG visuals | 5 / 12 | Initial Urdu editorial packages drafted; source collation and all review gates pending |
 | B06 — Emotional Maturity and Resilience | 1 | No manuscript workspace found | 0 / planned | Planned |
 
 ### School C — The Muslim Family and Relationships
@@ -613,3 +613,12 @@ Chapter 04 — *Confidence Without Arrogance* — initial Urdu-first manuscript,
 The chapter distinguishes balanced confidence, arrogance and insecurity; presents faith, hope for Allah's pleasure, entrusted abilities and humility as foundations; and gives a fair process for receiving praise and evaluating criticism. It does not diagnose learners or treat public confidence as a measure of faith. The one-week reflection is private, optional and non-diagnostic. Its safe response guidance does not normalise humiliation or harassment.
 
 The Qur'anic, Hadith, classical and educational source leads remain **UNVERIFIED** pending selected print-edition collation and qualified review. In particular, the working interpretation of the outline's “equal-scale hadith's counsel” must be confirmed by the curriculum owner and a qualified Hadith reviewer. Educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. Next: **B05 Chapter 05 — Friendship and Peer Pressure.**
+
+
+## B05 Chapter 05 update — 19 December 2026
+
+Chapter 05 — *Friendship and Peer Pressure* — initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed to main. B05 first-draft progress: **5/12**; five manuscripts, five separate teacher keys, five preliminary source registers and ten SVG visuals. Overall repository totals: **179** manuscripts, **179** separate chapter answer keys and **16** chapters remaining in the fifteen tracked draft workspaces; **0** books are publication-ready.
+
+The chapter covers close-companion influence, refusal scripts, safe exit planning, alternative supportive communities, loyalty without complicity, gentle advice and solitude versus loneliness. Its practical exercises are private and optional. It does not require disclosure of friendships or real-life pressure points, label social groups, or encourage unsafe confrontation.
+
+Qur'anic, Hadith, classical and developmental source leads remain **UNVERIFIED** pending selected print-edition collation and qualified review. The Bukhari 2101 companion comparison is recorded separately from the close-friend report in Abu Dawud 4833 / Tirmidhi 2378. The different grading notes remain distinct. Educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. Next: **B05 Chapter 06 — Making Difficult Decisions.**
