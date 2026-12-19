@@ -1,7 +1,7 @@
 # B02 — Volume I Chapter Index
 ## The Art of Adab: How a Muslim Lives, Learns and Interacts
 
-**Status:** Chapters 01–12 have initial Urdu editorial packages. Chapter 13 remains at approved-outline stage. Printed-source collation and all review gates remain open.
+**Status:** Chapters 01–13 have initial Urdu editorial packages. All 13 catalogue chapters now have first-draft packages; printed-source collation and all review gates remain open. Printed-source collation and all review gates remain open.
 
 | Chapter | Catalogue title | Manuscript | Teacher answer key | Source register | Status |
 |---|---|---|---|---|---|
@@ -17,7 +17,7 @@
 | 10 | Neighbourhood and Community Manners | [Manuscript](CHAPTER-10-NEIGHBOURHOOD-AND-COMMUNITY-MANNERS.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | First Urdu editorial draft |
 | 11 | Public Behaviour and Shared Spaces | [Manuscript](CHAPTER-11-PUBLIC-BEHAVIOUR-AND-SHARED-SPACES.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | First Urdu editorial draft |
 | 12 | Online Etiquette and Digital Communication | [Manuscript](CHAPTER-12-ONLINE-ETIQUETTE-AND-DIGITAL-COMMUNICATION.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | First Urdu editorial draft |
-| 13 | Respecting Differences and Human Dignity | — | — | — | Outline only |
+| 13 | Respecting Differences and Human Dignity | [Manuscript](CHAPTER-13-RESPECTING-DIFFERENCES-AND-HUMAN-DIGNITY.md) | [Answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-13-SOURCE-REGISTER.md) | First Urdu editorial draft |
 
 ## Chapter 01 visuals
 
@@ -73,6 +73,11 @@
 
 - [Public adab checklist](visuals/CHAPTER-11-PUBLIC-ADAB-CHECKLIST.svg)
 - [Shared-space audit sheet](visuals/CHAPTER-11-SHARED-SPACE-AUDIT-SHEET.svg)
+
+## Chapter 13 visuals
+
+- [Human Dignity Charter](visuals/CHAPTER-13-DIGNITY-CHARTER.svg)
+- [Respectful disagreement role-play cards](visuals/CHAPTER-13-DISAGREEMENT-ROLE-PLAY-CARDS.svg)
 
 ## Chapter 12 visuals
 
