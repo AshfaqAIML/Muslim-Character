@@ -17,7 +17,7 @@ The B06 workspace develops emotional literacy, compassionate communication, heal
 - Core textbook: *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: B01 and B05
-- Status: **Chapters 01–05 of 12 have initial editorial packages; source collation and all human review gates remain open.**
+- Status: **Chapters 01–07 of 12 have initial editorial packages; source collation and all human review gates remain open.**
 
 ## Chapter 01 — Understanding Human Emotions
 
@@ -107,3 +107,18 @@ B06 has **6/12 initial chapter packages**: six Urdu-first manuscripts, six separ
 
 This initial package distinguishes dignity from arrogance, teaches mutual boundaries around time, body, possessions, privacy and values, and presents a four-step escalation ladder for low-risk situations. It explicitly says that abuse, threats, coercion, exploitation or a power imbalance require safety and trusted support; learners are not required to confront the person. All source leads remain UNVERIFIED pending printed-source collation and qualified review.
 
+
+
+## Chapter 07 — Empathy and Understanding Others
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-07-EMPATHY-AND-UNDERSTANDING-OTHERS.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Empathy three-lens card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-07-EMPATHY-THREE-LENS-CARD.svg)
+- [Perspective worksheet (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-07-PERSPECTIVE-WORKSHEET.svg)
+
+The chapter teaches Prophetic attentiveness, perspective-taking and empathy without approving harmful conduct. The “know, feel, act” sequence and three-lens exercise are explicitly labelled modern teaching frameworks. Qur'an 59:9 is treated in its historical context. The Abu Umayr narration is a research lead, not an approved quotation. All sources remain UNVERIFIED and human review gates remain open.
+
+## B06 first-draft status
+
+B06 has **7/12 initial chapter packages**: seven Urdu-first manuscripts, seven separate teacher keys, seven preliminary source registers and fourteen original SVG visuals. Chapters 08–12 remain planned. **Next: Chapter 08 — Communication and Conflict Resolution.**
