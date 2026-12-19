@@ -2,7 +2,7 @@
 
 **Book:** *Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence*  
 **Course:** B05 — Developing a Muslim Identity: Youth, Purpose and Adulthood  
-**Status:** Chapters 01–06 have initial editorial packages. Chapters 07–12 remain planned. Source collation and all human review gates remain open.
+**Status:** Chapters 01–07 have initial editorial packages. Chapters 08–12 remain planned. Source collation and all human review gates remain open.
 
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
@@ -12,7 +12,7 @@
 | 04 | Confidence Without Arrogance. | [Manuscript](CHAPTER-04-CONFIDENCE-WITHOUT-ARROGANCE.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Confidence foundations diagram](visuals/CHAPTER-04-CONFIDENCE-FOUNDATIONS-DIAGRAM.svg) · [Praise-criticism response card](visuals/CHAPTER-04-PRAISE-CRITICISM-RESPONSE-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 05 | Friendship and Peer Pressure. | [Manuscript](CHAPTER-05-FRIENDSHIP-AND-PEER-PRESSURE.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Friendship audit sheet](visuals/CHAPTER-05-FRIENDSHIP-AUDIT-SHEET.svg) · [Refusal scripts card](visuals/CHAPTER-05-REFUSAL-SCRIPTS-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 06 | Making Difficult Decisions. | [Manuscript](CHAPTER-06-MAKING-DIFFICULT-DECISIONS.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Decision framework flowchart](visuals/CHAPTER-06-DECISION-FRAMEWORK-FLOWCHART.svg) · [Istikhara guide card](visuals/CHAPTER-06-ISTIKHARA-GUIDE-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 07 | Education and Career Aspirations. | — | — | — | — | Planned — outline only |
+| 07 | Education and Career Aspirations. | [Manuscript](CHAPTER-07-EDUCATION-AND-CAREER-ASPIRATIONS.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Career compass diagram](visuals/CHAPTER-07-CAREER-COMPASS-DIAGRAM.svg) · [Ten-year plan template](visuals/CHAPTER-07-TEN-YEAR-PLAN-TEMPLATE.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 08 | Personal Discipline and Time Management. | — | — | — | — | Planned — outline only |
 | 09 | Failure, Patience and Growth. | — | — | — | — | Planned — outline only |
 | 10 | Independence and Accountability. | — | — | — | — | Planned — outline only |
@@ -52,3 +52,8 @@ Chapter 06's five files are initial editorial resources. Qur'anic, Hadith and Ha
 - `answer-keys/` — separate teacher answer keys.
 - `source-registers/` — chapter-specific source and verification records.
 - `visuals/` — original non-depictive diagrams and learning aids.
+
+
+## Chapter 07 package and review note
+
+Chapter 07's five files are initial editorial resources. Qur'anic, Hadith and classical/academic research leads remain UNVERIFIED pending selected printed-source collation, qualified Tafsir/Hadith review and educational/career-guidance review. The manuscript distinguishes the knowledge-seeking report's context from claims about every secular subject, does not treat intention as permission for prohibited work, and does not use the Qur'an 28:26 narrative as a complete hiring law. The commonly circulated “Allah loves when one of you does a job, he perfects it” wording is not used. The ten-year plan is flexible and age-adapted; private reflection is voluntary, and no learner's finances, family background, disability or personal career uncertainty should be collected or ranked.
