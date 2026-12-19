@@ -11,7 +11,7 @@
 - **Target Learner:** 11–25
 - **Chapter Status:** Initial Urdu-first editorial package committed on 19 December 2026 — source collation and review gates pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial editorial package committed — not scholarly reviewed or approved.** The manuscript, separate teacher answer key, preliminary source register and two SVG visuals now exist. All source records remain UNVERIFIED; selected printed-edition collation and qualified human review are pending. This production update does not imply scholarly approval or publication clearance.
 
 ## Chapter Purpose
 
