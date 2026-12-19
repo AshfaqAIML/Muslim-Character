@@ -3,111 +3,101 @@
 **Course:** Hanafi Fiqh: Worship and Everyday Muslim Practice  
 **Permanent ID:** A08  
 **Core textbook:** *Living by Islamic Law: A Practical Introduction to Hanafi Fiqh*  
-**Prepared for:** Chapter 08 — Jumu'ah, Eid and Other Prayers  
-**Status:** Planning consolidation for drafting; not scholarly approval.
+**Current planning focus:** Chapter 09 — Fasting and Ramadan  
+**Status:** Consolidated planning record; not scholarly approval.
 
-## Authority and document hierarchy
+## Authority and hierarchy
 
-This planning record consolidates, but does not supersede:
+This record consolidates and does not supersede:
 1. [A08 Course Architecture v1.0](COURSE-ARCHITECTURE_v1.0.md).
-2. [Volume I Book Specification and TOC v1.0](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md).
-3. [Chapter 08 Outline](books/VOLUME-01/chapter-outlines/CHAPTER-08-OUTLINE.md).
-4. [Volume I chapter index](books/VOLUME-01/chapters/README.md).
-5. The central Master Course and Book Architecture and Books & Manuscript Catalogue, where the A08 architecture points to them.
+2. [Volume II Book Specification and TOC v1.0](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md).
+3. [Chapter 09 Outline](books/VOLUME-02/chapter-outlines/CHAPTER-09-OUTLINE.md).
+4. The Master Curriculum Catalogue, Books & Manuscript Catalogue, Master Course and Book Architecture, Islamic Source and Scholarly Reference Framework, and project editorial/template standards where applicable.
+5. Chapter-specific source register and reviewer decisions.
 
-If a conflict appears, preserve the permanent course ID, official title, chapter number/title, scope and learning objectives from the approved catalogue/architecture; document unresolved editorial proposals rather than silently deciding them.
+Preserve permanent ID, official title, chapter number, scope and objectives. D-03 volume allocation and D-04 Parts grouping remain proposals until curriculum-owner approval.
 
-## Course identity and audience
+## Course identity
 
 - School A — Foundations of Islam and Muslim Identity.
-- Foundation II–Advanced; target age 11–25, with adult edition.
+- Foundation II–Advanced; ages 11–25 and adult edition.
 - Prerequisites: A02 and A03.
-- Primary language: Urdu; Arabic for revealed texts; English supplementary.
 - Specialist discipline: Hanafi fiqh.
-- Course purpose: practical knowledge of purification, prayer, fasting, zakat, Hajj and everyday religious obligations according to the approved Hanafi framework.
-- Core outcomes: explain basic purity requirements; perform and understand prayer; identify basic fasting and zakat rules; recognise when qualified scholarly guidance is required.
+- Primary language: Urdu; Arabic for verified revealed texts with Urdu translation directly beneath; English supplementary only.
+- Course outcomes: explain basic purity requirements; understand prayer; identify basic fasting and zakat rules; recognise when qualified scholarly guidance is required.
 
-## Course and volume structure
+## Chapter 09 — exact outline-derived brief
 
-| Part | Theme | Chapters |
-|---|---|---|
-| 1 | Taharah and Salah | 1–8 |
-| 2 | Fasting, Zakat and Hajj | 9–11 |
-| 3 | Everyday Fiqh and applied questions | 12–15 |
+**Official title:** Fasting and Ramadan.  
+**Volume:** II — Fasting, Zakat and Hajj.  
+**Purpose:** Teach fasting: Ramadan's rulings, intentions, exemptions and the spiritual school of the month.
 
-The Parts grouping is editorial proposal D-04 and awaits curriculum-owner approval. The three-volume chapter allocation is editorial proposal D-03 and awaits curriculum-owner approval. Volume I is titled *Taharah and Salah* and contains Chapters 01–08.
+### Learning objectives
+- State fasting's conditions, intention timing and nullifiers.
+- Present exemptions and making up missed fasts.
+- Present Ramadan recitation, charity and Laylat al-Qadr.
 
-## Chapter 08 — exact scope from authoritative outline
+### Required topics
+**Topic 01 — The fast's law**
+1. Who must fast; proof of the month.
+2. Intention in the Hanafi school and its timing.
+3. Nullifiers and consequences, including qada/kaffarah distinctions.
 
-**Official title:** Jumu'ah, Eid and Other Prayers.
+**Topic 02 — Exemptions and repairs**
+1. Illness, travel and weakness: categories.
+2. Making up fasts and expiation.
+3. Elderly person's fidyah option.
 
-**Purpose:** Teach Jumu'ah, the two Eids and the other recognised prayers.
+**Topic 03 — The month as a school**
+1. Qur'an recitation and study.
+2. Generosity and the fasting person's supplication.
+3. Seeking Laylat al-Qadr and retreat in the last ten nights.
 
-**Learning objectives:**
-- State Jumu'ah's conditions, essentials and etiquette.
-- Present the Eid prayers and their method.
-- Introduce tarawih, janazah, witr and the weather/duha prayers.
+**Key questions:** What invalidates a fast and what requires expiation? Who is excused from fasting?  
+**Practical application:** Prepare a Ramadan plan for fasting, recitation, charity and night prayer.
 
-**Topic 01 — Friday prayer**
-1. Its conditions in the Hanafi school.
-2. The khutbah and its etiquette.
-3. The four emphasised acts before it.
-4. Permissible absences.
+## Content boundaries and risk controls
 
-**Topic 02 — The Eids**
-1. Eid al-Fitr and Eid al-Adha: times and method.
-2. The takbirs of the days.
-3. The sermon's place; the sunnahs of the day.
+- Distinguish the obligation of fasting from conditions of personal obligation, validity and performance; do not collapse them into one checklist.
+- Do not present moon-sighting, calendar calculations or local announcements as universally interchangeable. Explain that local authority and recognised sighting procedure matter; avoid issuing a date.
+- Do not state exact intention windows, nullifier lists, qada/kaffarah outcomes, illness/travel thresholds, pregnancy/nursing rulings, chronic illness rules or fidyah amounts as final without edition-level Hanafi source verification and specialist review.
+- Clearly distinguish accidental eating/drinking, forgetfulness, coercion, mistake and deliberate acts; do not generalise consequences.
+- Treat health-related cases as educational examples only. Do not advise learners to endanger themselves or to stop prescribed treatment; medical assessment and qualified religious guidance may both be needed.
+- Avoid giving a universal kaffarah formula or monetary fidyah amount. Values and application require current local guidance and qualified review.
+- Laylat al-Qadr's exact date is not fixed in the manuscript; explain seeking it across the last ten nights without asserting a guaranteed date.
+- I'tikaf details, especially conditions and validity, should remain introductory and flagged for specialist verification.
+- No fabricated hadith, guessed Arabic text, unverified verse quotation, edition/page, hadith number or grading.
+- Do not issue fatwas. Present contested or personal cases as questions for a qualified Hanafi scholar.
+- Chapter 09 must not absorb Chapter 10's detailed zakat calculations or Chapter 11's Hajj/Umrah rites.
 
-**Topic 03 — Other prayers**
-1. Tarawih in Ramadan and witr.
-2. Janazah: the community's farewell — method and du'a.
-3. Duha, istikhara and the rain prayer, briefly.
+## Source and evidence plan
 
-**Key questions:** What makes Jumu'ah valid in the Hanafi school? How is the janazah prayer performed?
+### Qur'an
+The chapter-specific anchor is Qur'an 2:183–187, subject to collation against the selected Mushaf and approved Urdu translation. Select any additional passage only where it directly supports the stated topic. Do not quote Arabic or translation until exact text, verse numbering and translation are compared with the chosen printed editions.
 
-**Practical application:** Prepare a year-of-prayer calendar with all the course's prayers placed on it.
+### Hadith
+Investigate relevant chapters of Sahih al-Bukhari and Sahih Muslim on fasting, Ramadan, intention, forgetfulness, night prayer, Laylat al-Qadr, generosity and i'tikaf. Record collection, book/chapter, exact Arabic, narrator, selected edition's numbering and page, translation, variant wording and grading authority. Do not treat a web locator as printed-source collation.
 
-**Visual resources required by outline:** Jumu'ah essentials card; year-of-prayer wall chart. Both must be non-depictive of Allah, Prophets, angels and the unseen, original or properly licensed, and accessibility-checked.
+### Hanafi fiqh
+Prioritise relevant chapters in *Nur al-Idah* with *Maraqi al-Falah*, *Mukhtasar al-Quduri*, *Al-Hidaya*, *Bada'i al-Sana'i* and *Radd al-Muhtar*. Record the actual edition, publisher, editor, volume, book/chapter and page after inspection. Compare the relied-upon Hanafi position and material internal differences rather than blending them.
 
-## Chapter 08 content boundaries and editorial decisions
+### Secondary explanation
+Use reputable contemporary educational material only to clarify learner-facing language. It cannot replace Qur'an, Hadith or classical Hanafi legal proof. Keep source-derived rulings separate from explanatory paraphrase.
 
-- Maintain Urdu-first teaching. Include Arabic revealed text, khutbah wording, takbirs or janazah supplications only after exact collation against the selected printed source and approved Arabic text. Provide Urdu translation directly beneath Arabic when included.
-- Do not invent exact Jumu'ah validity conditions, khutbah components, pre-Jumu'ah acts, exemptions, Eid takbir counts/timing, prayer movements, witr qunut wording, janazah takbirs/du'a or the legal status of any prayer.
-- Present disputed, context-sensitive or detailed rulings as questions for specialist review, not final answers.
-- Distinguish a general explanation from the relied-upon Hanafi position and from recognised internal differences. Do not issue fatwas.
-- Avoid implying that the sermon is placed in a particular position or that a prayer is valid/invalid without a verified source and reviewer sign-off.
-- The chapter should not repeat Chapter 07's general daily prayer sequence; cross-reference it when needed.
-- Keep Duha, istikhara and rain prayer brief as explicitly required by the outline.
-- Janazah discussion should be respectful and avoid depictions of deceased persons, bodies, graves or unseen beings in visuals.
-- No fabricated hadith, unverified Arabic, guessed edition, page, hadith number or grading.
+## Required manuscript package
 
-## Course-level source anchors (not chapter-specific proof)
+1. Urdu-first, DOCX-ready Markdown manuscript with learning outcomes, key terms, structured lessons, examples, recap and assessments.
+2. Separate teacher answer key with marking guidance and explicit review flags.
+3. Chapter-specific source register separating primary texts, classical Hanafi fiqh and secondary explanations; list open verification questions.
+4. Two original, non-depictive, accessible SVG visuals:
+   - Fasting rules decision tree (high-level, review-gated).
+   - Ramadan plan template.
+5. Update Volume II specification/index, A08 README, central course dashboard and pending-work tracker only after commit and read-back verification.
 
-The architecture lists Qur'anic anchors 2:43; 2:183; 2:267; 4:103; 5:6; 9:60; 22:27–29. These are not automatically all relevant to Chapter 08. Select chapter-specific passages only after reviewing the actual context and a chosen Mushaf/translation.
+## Review gates
 
-Course-level hadith source areas: Sahih al-Bukhari and Sahih Muslim, including Kitab al-Salah and other relevant books; Al-Muwatta, relevant chapters of prayer and fasting. Chapter-specific reports require collection, book/chapter, exact wording, narrator, edition-specific numbering, grading authority and locator. No web-only quotation may substitute for printed-source collation.
+Required: specialist Hanafi fiqh review; Qur'an/Hadith source collation; Arabic and Urdu proofreading; educational/age-level review; safeguarding and accessibility review; editorial review. Drafting is not review, and review is not publication approval.
 
-Course-level Hanafi references: *Mukhtasar al-Quduri*, *Nur al-Idah*, *Maraqi al-Falah*, *Al-Hidaya*, *Bada'i al-Sana'i* and *Radd al-Muhtar*. Relevant scholars listed in architecture include Abu Hanifa, Abu Yusuf, Muhammad al-Shaybani, al-Quduri, al-Marghinani, al-Kasani, Ibn Abidin and Imam Ahmad Raza Khan. Verify exact editions and relevant chapters/pages.
+## Progress snapshot
 
-## Required source and review record
-
-The Chapter 08 source register must map each legal statement to a source and status. It must clearly separate:
-- Primary religious texts and classical Hanafi fiqh works.
-- Explanatory commentaries and contemporary educational references.
-- Unverified research questions and missing printed-edition details.
-
-Required reviews: specialist Hanafi fiqh; Arabic/Urdu proofreading; age-level educational review; safeguarding/accessibility review; editorial review. No coding or drafting process may self-approve religious content.
-
-## Assessment and production requirements
-
-- Knowledge, understanding, application and reflection questions.
-- Teacher answer key separate from manuscript.
-- Two original, non-depictive SVG visuals: Jumu'ah essentials card and year-of-prayer wall chart.
-- Practical calendar activity: annual placement of Jumu'ah, Eids and other prayers, with variable dates clearly distinguished from fixed dates and local calendar assumptions flagged.
-- Source register and open research questions.
-- Update chapter index, course README, volume specification, central course-status dashboard and pending-work tracker only after the chapter package is committed and verified.
-
-## Current course status at preparation
-
-Chapters 01–07 have first Urdu editorial drafts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. They remain drafts pending printed-source collation and specialist review. Chapter 08 was outline-only at the time this planning record was prepared. Exact printed editions remain an open course-wide dependency.
+Chapters 01–08: first Urdu editorial drafts, separate answer keys, preliminary source registers and two non-depictive SVG visuals each. Chapter 09 is the next first-draft task. Exact printed editions and all specialist review gates remain open.
