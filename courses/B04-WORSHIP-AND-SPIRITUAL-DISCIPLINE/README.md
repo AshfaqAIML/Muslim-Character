@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B04
 
-This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–07 have initial editorial packages; Chapters 08–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
+This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–08 have initial editorial packages; Chapters 09–12 remain undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - Core textbook: *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A03 and A08
-- Status: **Initial editorial packages drafted — 7/12 chapters; source and review gates open**
+- Status: **Initial editorial packages drafted — 8/12 chapters; source and review gates open**
 
 ## Chapter production status
 
@@ -74,3 +74,14 @@ Chapter 06 is an initial Urdu-first editorial package only. All references and d
 - [Qur'an Devotion Planner (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-07-QURAN-DEVOTION-PLANNER.svg)
 
 Chapter 07 is an initial Urdu-first editorial package only. All source leads remain UNVERIFIED pending the selected printed editions and qualified human review. The five-ayah / three-week activity is optional and educational, not a prescribed religious quantity. No scholarly approval or publication clearance is claimed.
+
+
+## Chapter 08 package
+
+- [Chapter 08 manuscript — Night Worship and Personal Devotion](books/VOLUME-01/chapters/CHAPTER-08-NIGHT-WORSHIP-AND-PERSONAL-DEVOTION.md)
+- [Chapter 08 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Chapter 08 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Night Prayer Guide (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-08-NIGHT-PRAYER-GUIDE.svg)
+- [Sleep-Worship Schedule (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-08-SLEEP-WORSHIP-SCHEDULE.svg)
+
+Chapter 08 is an initial Urdu-first editorial package only. All Qur'anic, Hadith and fiqh source leads remain UNVERIFIED pending selected printed editions and qualified review. The last-third narration requires specialist Sunni Aqidah review; Hanafi Witr details are referred to A08. The two-week voluntary practice must not compromise sleep, health, Fajr or other rights. No scholarly approval or publication clearance is claimed.
