@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1020" viewBox="0 0 1200 1020" role="img" aria-labelledby="title desc">
+  <title id="title">میرے تین اہداف — Personal Goals Worksheet</title>
+  <desc id="desc">A bilingual Urdu-English worksheet with space for a one-sentence personal mission and three optional goals: knowledge or skill, character or responsibility, and service or benefit. Each goal has a field for the first small step and a review date. The note says plans are flexible, private and not obligatory.</desc>
+  <rect width="1200" height="1020" fill="#F7F8FA"/>
+  <rect x="55" y="35" width="1090" height="120" rx="22" fill="#172B4D"/>
+  <text x="600" y="82" text-anchor="middle" fill="#FFFFFF" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="40" font-weight="700">میرے تین اہداف</text>
+  <text x="600" y="123" text-anchor="middle" fill="#DCE6F2" font-family="Arial, sans-serif" font-size="21">My Personal Goals Worksheet</text>
+
+  <rect x="65" y="185" width="1070" height="150" rx="18" fill="#E7EEF7" stroke="#52749A" stroke-width="2"/>
+  <text x="1085" y="225" text-anchor="end" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="30" font-weight="700">میرا ذاتی مشن</text>
+  <text x="1085" y="257" text-anchor="end" fill="#40536A" font-family="Arial, sans-serif" font-size="18">My one-sentence mission — what values guide my direction?</text>
+  <line x1="110" y1="300" x2="1090" y2="300" stroke="#9AAEC3" stroke-width="2"/>
+
+  <rect x="65" y="365" width="1070" height="155" rx="18" fill="#FFFFFF" stroke="#52749A" stroke-width="2"/>
+  <circle cx="1090" cy="405" r="24" fill="#52749A"/>
+  <text x="1090" y="414" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="700">1</text>
+  <text x="1045" y="415" text-anchor="end" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" font-weight="700">علم یا مہارت</text>
+  <text x="1045" y="449" text-anchor="end" fill="#40536A" font-family="Arial, sans-serif" font-size="18">Knowledge or skill — What would I like to learn?</text>
+  <text x="1080" y="486" text-anchor="end" fill="#40536A" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="18">میرا ہدف:  _______________________   پہلا قدم:  _______________________</text>
+
+  <rect x="65" y="545" width="1070" height="155" rx="18" fill="#FFFFFF" stroke="#4D806D" stroke-width="2"/>
+  <circle cx="1090" cy="585" r="24" fill="#4D806D"/>
+  <text x="1090" y="594" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="700">2</text>
+  <text x="1045" y="595" text-anchor="end" fill="#174B3C" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" font-weight="700">کردار یا ذمہ داری</text>
+  <text x="1045" y="629" text-anchor="end" fill="#40536A" font-family="Arial, sans-serif" font-size="18">Character or responsibility — What can I do more reliably?</text>
+  <text x="1080" y="666" text-anchor="end" fill="#40536A" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="18">میرا ہدف:  _______________________   پہلا قدم:  _______________________</text>
+
+  <rect x="65" y="725" width="1070" height="155" rx="18" fill="#FFFFFF" stroke="#A17A3F" stroke-width="2"/>
+  <circle cx="1090" cy="765" r="24" fill="#A17A3F"/>
+  <text x="1090" y="774" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="700">3</text>
+  <text x="1045" y="775" text-anchor="end" fill="#5A421F" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" font-weight="700">خدمت یا فائدہ</text>
+  <text x="1045" y="809" text-anchor="end" fill="#6A5532" font-family="Arial, sans-serif" font-size="18">Service or benefit — How may I contribute within my ability?</text>
+  <text x="1080" y="846" text-anchor="end" fill="#6A5532" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="18">میرا ہدف:  _______________________   پہلا قدم:  _______________________</text>
+
+  <rect x="65" y="905" width="1070" height="75" rx="16" fill="#E8EEF5" stroke="#9AAEC3" stroke-width="2"/>
+  <text x="600" y="938" text-anchor="middle" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22" font-weight="700">منصوبہ حالات کے مطابق بدل سکتا ہے؛ ایک ہدف سے آغاز بھی کافی ہے۔</text>
+  <text x="600" y="965" text-anchor="middle" fill="#35465A" font-family="Arial, sans-serif" font-size="17">Flexible · Private · Not a religious requirement or a measure of personal worth</text>
+</svg>
