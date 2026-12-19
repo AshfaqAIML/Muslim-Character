@@ -18,6 +18,7 @@
 | 10 — Dhikr and Remembrance of Allah | [Manuscript](CHAPTER-10-DHIKR-AND-REMEMBRANCE-OF-ALLAH.md) | [Key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Dhikr day-wheel](visuals/CHAPTER-10-DHIKR-DAY-WHEEL.svg) · [Verified remembrance booklet template](visuals/CHAPTER-10-VERIFIED-REMEMBRANCE-BOOKLET-TEMPLATE.svg) |
 | 11 — Muhasabah and Self-Examination | [Manuscript](CHAPTER-11-MUHASABAH-AND-SELF-EXAMINATION.md) | [Key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | [Muhasabah notebook guide](visuals/CHAPTER-11-MUHASABAH-NOTEBOOK-GUIDE.svg) · [Review question card](visuals/CHAPTER-11-REVIEW-QUESTION-CARD.svg) |
 | 12 — The Relationship Between Shariah and Tasawwuf | [Manuscript](CHAPTER-12-SHARIAH-AND-TASAWWUF-RELATIONSHIP.md) | [Key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | [Shariah–Tasawwuf unity](visuals/CHAPTER-12-SHARIAH-TASAWWUF-UNITY-DIAGRAM.svg) · [Guidance boundary checklist](visuals/CHAPTER-12-SPIRITUAL-GUIDANCE-BOUNDARY-CHECKLIST.svg) |
+| 13 — Spiritual Teachers and Scholarly Supervision | [Manuscript](CHAPTER-13-SPIRITUAL-TEACHERS-AND-SCHOLARLY-SUPERVISION.md) | [Key](answer-keys/CHAPTER-13-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-13-SOURCE-REGISTER.md) | [Guide evaluation checklist](visuals/CHAPTER-13-GUIDE-EVALUATION-CHECKLIST.svg) · [Unsafe group warning signs](visuals/CHAPTER-13-UNSAFE-GROUP-WARNING-SIGNS.svg) |
 
 ## Production rules
 
