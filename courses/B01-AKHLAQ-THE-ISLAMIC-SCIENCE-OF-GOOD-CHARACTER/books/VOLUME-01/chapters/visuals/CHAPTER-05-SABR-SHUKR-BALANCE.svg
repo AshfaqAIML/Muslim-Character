@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">صبر اور شکر کا توازن</title><desc id="desc">تعلیمی خاکہ: مشکل حالات میں صبر کے ساتھ کوشش اور مدد، اور نعمت کے وقت شکر کے ساتھ درست استعمال اور احسان شناسی۔</desc>
+<rect width="1200" height="760" fill="#f7f5f0"/>
+<text x="600" y="78" text-anchor="middle" font-size="42" font-family="Noto Nastaliq Urdu, serif" fill="#203047">صبر اور شکر کا توازن</text>
+<text x="600" y="125" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#526174">Patience and gratitude in everyday life</text>
+<rect x="90" y="185" width="475" height="390" rx="24" fill="#e8eef5" stroke="#41617e" stroke-width="4"/>
+<rect x="635" y="185" width="475" height="390" rx="24" fill="#e9efe4" stroke="#58734c" stroke-width="4"/>
+<text x="327" y="265" text-anchor="middle" font-size="54" font-family="Noto Nastaliq Urdu, serif" fill="#244968">صبر</text>
+<text x="327" y="310" text-anchor="middle" font-size="24" font-family="sans-serif" fill="#244968">Patience</text>
+<g font-family="Noto Nastaliq Urdu, serif" font-size="27" fill="#203047" text-anchor="middle">
+<text x="327" y="385">ثابت قدمی اور کوشش</text><text x="327" y="435">مشورہ اور مدد</text><text x="327" y="485">تحفظ اور درست تدبیر</text>
+</g>
+<text x="872" y="265" text-anchor="middle" font-size="54" font-family="Noto Nastaliq Urdu, serif" fill="#3c5934">شکر</text>
+<text x="872" y="310" text-anchor="middle" font-size="24" font-family="sans-serif" fill="#3c5934">Gratitude</text>
+<g font-family="Noto Nastaliq Urdu, serif" font-size="27" fill="#203047" text-anchor="middle">
+<text x="872" y="385">نعمت کی پہچان</text><text x="872" y="435">حمد اور احسان شناسی</text><text x="872" y="485">درست اور مفید استعمال</text>
+</g>
+<path d="M327 575 V625 H872 V575" fill="none" stroke="#927044" stroke-width="7" stroke-linecap="round"/>
+<rect x="250" y="640" width="700" height="75" rx="18" fill="#203047"/>
+<text x="600" y="687" text-anchor="middle" font-size="30" font-family="Noto Nastaliq Urdu, serif" fill="#ffffff">توازن، ذمہ داری اور امید</text>
+</svg>
