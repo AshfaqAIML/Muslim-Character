@@ -31,7 +31,7 @@ B05 progress is now **7/12 chapter packages**: seven manuscripts, seven separate
 
 Source caution: Qur'anic leads 17:36, 28:26, 23:1–11, 49:13 and 103:1–3; Hadith leads Muslim 2699a, Bukhari 1, Muslim 1907a and Muslim 1955a; and classical/educational leads remain **UNVERIFIED**. Muslim 2699a is presented with its wider context; Qur'an 28:26 is not treated as a universal hiring rule; Muslim 1955a's immediate slaughter/killing context is not misrepresented as an employment quotation. No Arabic text or word-for-word translation is quoted. The common unsourced “Allah loves when one of you does a job, he perfects it” wording is not used. Selected printed-source collation, qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir/Hadith, D07 fiqh, B02 adab, educational/career-guidance, Urdu/Arabic, accessibility and safeguarding review remain outstanding. No source or human-review gate is marked complete. D-03 and D-04 remain owner decisions.
 
-**Next B05 task:** Chapter 08 — *Personal Discipline and Time Management.* Consult its exact individual outline and the consolidated B05 course plan before drafting; preserve the one-chapter package process.
+**Next B05 task:** Chapter 09 — *Failure, Patience and Growth.* Consult its exact individual outline, consolidated B05 plan, source framework, assessment and safeguarding guidance before drafting.
 
 ### B04 — Chapter 05 initial editorial package committed — 19 December 2026
 
