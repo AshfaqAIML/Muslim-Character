@@ -64,7 +64,17 @@
 - [Visiting flowchart](visuals/CHAPTER-09-VISITING-FLOWCHART.svg)
 - [Hospitality checklist](visuals/CHAPTER-09-HOSPITALITY-CHECKLIST.svg)
 
-## Chapter 10 visuals\n\n- [Neighbour map worksheet](visuals/CHAPTER-10-NEIGHBOUR-MAP-WORKSHEET.svg)\n- [Weekly kindness tracker](visuals/CHAPTER-10-KINDNESS-TRACKER.svg)\n\n## Governing planning documents
+## Chapter 10 visuals
+
+- [Neighbour map worksheet](visuals/CHAPTER-10-NEIGHBOUR-MAP-WORKSHEET.svg)
+- [Weekly kindness tracker](visuals/CHAPTER-10-KINDNESS-TRACKER.svg)
+
+## Chapter 11 visuals
+
+- [Public adab checklist](visuals/CHAPTER-11-PUBLIC-ADAB-CHECKLIST.svg)
+- [Shared-space audit sheet](visuals/CHAPTER-11-SHARED-SPACE-AUDIT-SHEET.svg)
+
+## Governing planning documents
 
 - [Consolidated course outline document](../../../course_outline_document.md)
 - [Course architecture](../../../COURSE-ARCHITECTURE_v1.0.md)
