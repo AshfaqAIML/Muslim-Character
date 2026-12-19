@@ -2,7 +2,7 @@
 
 **Book:** *Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence*  
 **Course:** B05 — Developing a Muslim Identity: Youth, Purpose and Adulthood  
-**Status:** Chapters 01–07 have initial editorial packages. Chapters 08–12 remain planned. Source collation and all human review gates remain open.
+**Status:** Chapters 01–08 have initial editorial packages. Chapters 09–12 remain planned. Source collation and all human review gates remain open.
 
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
@@ -13,7 +13,7 @@
 | 05 | Friendship and Peer Pressure. | [Manuscript](CHAPTER-05-FRIENDSHIP-AND-PEER-PRESSURE.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Friendship audit sheet](visuals/CHAPTER-05-FRIENDSHIP-AUDIT-SHEET.svg) · [Refusal scripts card](visuals/CHAPTER-05-REFUSAL-SCRIPTS-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 06 | Making Difficult Decisions. | [Manuscript](CHAPTER-06-MAKING-DIFFICULT-DECISIONS.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Decision framework flowchart](visuals/CHAPTER-06-DECISION-FRAMEWORK-FLOWCHART.svg) · [Istikhara guide card](visuals/CHAPTER-06-ISTIKHARA-GUIDE-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 07 | Education and Career Aspirations. | [Manuscript](CHAPTER-07-EDUCATION-AND-CAREER-ASPIRATIONS.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Career compass diagram](visuals/CHAPTER-07-CAREER-COMPASS-DIAGRAM.svg) · [Ten-year plan template](visuals/CHAPTER-07-TEN-YEAR-PLAN-TEMPLATE.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 08 | Personal Discipline and Time Management. | — | — | — | — | Planned — outline only |
+| 08 | Personal Discipline and Time Management. | [Manuscript](CHAPTER-08-PERSONAL-DISCIPLINE-AND-TIME-MANAGEMENT.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Weekly time-block planner](visuals/CHAPTER-08-TIME-BLOCK-PLANNER.svg) · [Optional habit tracker](visuals/CHAPTER-08-HABIT-TRACKER.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 09 | Failure, Patience and Growth. | — | — | — | — | Planned — outline only |
 | 10 | Independence and Accountability. | — | — | — | — | Planned — outline only |
 | 11 | Digital Identity and Social Pressure. | — | — | — | — | Planned — outline only |
@@ -57,3 +57,17 @@ Chapter 06's five files are initial editorial resources. Qur'anic, Hadith and Ha
 ## Chapter 07 package and review note
 
 Chapter 07's five files are initial editorial resources. Qur'anic, Hadith and classical/academic research leads remain UNVERIFIED pending selected printed-source collation, qualified Tafsir/Hadith review and educational/career-guidance review. The manuscript distinguishes the knowledge-seeking report's context from claims about every secular subject, does not treat intention as permission for prohibited work, and does not use the Qur'an 28:26 narrative as a complete hiring law. The commonly circulated “Allah loves when one of you does a job, he perfects it” wording is not used. The ten-year plan is flexible and age-adapted; private reflection is voluntary, and no learner's finances, family background, disability or personal career uncertainty should be collected or ranked.
+
+
+## B05 — Chapter 08 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 08 — Personal Discipline and Time Management** to `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Weekly Time-Block Planner; Optional Habit Tracker). B05 first-draft progress is now **8/12 chapter packages**: eight manuscripts, eight separate teacher keys, eight preliminary source registers and sixteen original SVG visuals.
+
+The chapter follows the approved three-topic outline: time as a trust (health, free time, Surah al-'Asr and accountability); practical systems (weekly planning, prayer rhythms, focused work, rest and recreation); and habit architecture (one keystone habit at a time, supportive environment and tracking without legalism). The weekly schedule is prayer-aware but does not turn Salah into a productivity technique or prescribe local prayer times. Rest, sleep, health, family duties, study/work and recreation remain legitimate planning considerations. The habit worksheet is optional and private; missed days are not failures, and no devotional streak, fixed dhikr count or spiritual score is created.
+
+Online research locators include Qur'an 103:1–3; Bukhari 6412 (health and free time); Bukhari 6464 and Muslim 782a (moderation/consistency); Bukhari 5199 (a specific report about bodily, eye and spousal rights); and Tirmidhi 2417 (accountability for life, knowledge, wealth and body). These entries remain **UNVERIFIED** pending the project's selected printed Mushaf, Kanz-ul-Iman, Khazain-ul-Irfan and Hadith editions, numbering reconciliation, Urdu translation/tafsir checks and qualified review. Classical and contemporary educational research leads remain UNVERIFIED; no unsupported habit-formation statistic, fixed devotional count or productivity guarantee is asserted.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir/Hadith, educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance.
+
+**Next: B05 Chapter 09 — Failure, Patience and Growth.**
+
