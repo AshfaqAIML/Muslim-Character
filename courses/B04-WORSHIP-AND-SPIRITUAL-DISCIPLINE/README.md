@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B04
 
-This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–11 have initial editorial packages; Chapter 12 remains undrafted**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
+This is the B04 course architecture and planning workspace. The consolidated course outline document is now present; **Chapters 01–12 now have initial editorial packages**. Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - Core textbook: *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A03 and A08
-- Status: **Initial editorial packages drafted — 11/12 chapters; source and review gates open**
+- Status: **Initial editorial packages drafted — 12/12 chapters; source and review gates open**
 
 ## Chapter production status
 
@@ -43,7 +43,7 @@ This is the B04 course architecture and planning workspace. The consolidated cou
 - [Chapter 05 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
 - Chapter 05 visuals: du'a manners card and private notebook guide.
 
-**Next chapter:** Chapter 12 — *Building a Sustainable Worship Routine.*
+**B04 first-draft milestone:** All 12 chapter packages have initial editorial materials. Next phase: printed-source collation and qualified scholarly, educational, editorial, Urdu/Arabic, accessibility and safeguarding review.
 
 ## How to write a chapter here
 
@@ -118,3 +118,14 @@ Chapter 10 is an initial Urdu-first editorial package only. All Qur'anic, Hadith
 - [Weekly Schedule Template (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-11-WEEKLY-SCHEDULE-TEMPLATE.svg)
 
 Chapter 11 is an initial Urdu-first editorial package only. All Qur'anic and Hadith leads remain UNVERIFIED pending selected printed-edition collation and qualified review. The distinct reports about devotional balance are not merged. The chapter does not equate strength with physical ability or productivity, or assume all learners are employed or married. Good intention does not make unlawful conduct permissible. The weekly schedule is flexible, not a new religious obligation, and must not be used to rank learners or collect private family details.
+
+
+## Chapter 12 package
+
+- [Chapter 12 manuscript — Building a Sustainable Worship Routine](books/VOLUME-01/chapters/CHAPTER-12-BUILDING-A-SUSTAINABLE-WORSHIP-ROUTINE.md)
+- [Chapter 12 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Chapter 12 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Routine Blueprint (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-12-ROUTINE-BLUEPRINT.svg)
+- [Course Synthesis Poster (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-12-COURSE-SYNTHESIS-POSTER.svg)
+
+Chapter 12 completes the initial editorial package set: twelve Urdu-first manuscripts, twelve separate teacher answer keys, twelve preliminary source registers and twenty-four original non-depictive SVG visuals. All Chapter 12 source entries remain UNVERIFIED pending selected printed-edition collation. The thirty-day routine and two reviews are flexible, private and non-graded; no new religious obligation is created. Qualified Sunni Hanafi/Ahl-e-Sunnat, Hadith, Tafsir, Urdu/Arabic, educational, accessibility and safeguarding review remains open. No scholarly approval or publication clearance is claimed.
