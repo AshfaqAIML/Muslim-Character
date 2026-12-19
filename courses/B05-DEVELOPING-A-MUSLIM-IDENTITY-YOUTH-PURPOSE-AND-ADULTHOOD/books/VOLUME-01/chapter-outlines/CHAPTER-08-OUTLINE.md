@@ -9,7 +9,7 @@
 - **Volume:** I
 - **Chapter Number:** 8
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package drafted — source and review gates open
 
 **Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
@@ -86,6 +86,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Application questions:** based on the Practical Application above.
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
+
+## Implementation status — 19 December 2026
+
+The initial Chapter 08 package is committed:
+- Urdu-first manuscript: `../chapters/CHAPTER-08-PERSONAL-DISCIPLINE-AND-TIME-MANAGEMENT.md`
+- Separate teacher answer key: `../chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md`
+- Preliminary source register: `../chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md`
+- Two original non-depictive SVG visuals: `../chapters/visuals/CHAPTER-08-TIME-BLOCK-PLANNER.svg` and `CHAPTER-08-HABIT-TRACKER.svg`.
+
+Every source entry remains UNVERIFIED. Selected printed-source collation, qualified scholarly, educational, editorial, Urdu/Arabic, accessibility and safeguarding reviews remain open. The schedule is flexible; the habit tracker is optional, private and not a spiritual score.
 
 ## Future Chapter Development
 
