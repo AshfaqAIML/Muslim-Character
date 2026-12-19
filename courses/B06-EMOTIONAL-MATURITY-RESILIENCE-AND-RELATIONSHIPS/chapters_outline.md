@@ -1314,7 +1314,7 @@ The following remain open. None of them is settled by the existence of this plan
 | The independently reviewed psychological literature base for the course is not yet assembled. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 | Professional signposting resources (region-appropriate helplines and services) are not yet selected. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Planned — no manuscript. Architecture and outlines are planning only; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
+Current production state of this course: Chapter 01 of 12 has an initial five-file editorial package; Chapters 02–12 remain outline-only. Source collation and all qualified scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. All source leads are UNVERIFIED. No scholarly, clinical or publication approval is implied by the existence of the draft package.
 
 ---
 
