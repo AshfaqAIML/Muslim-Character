@@ -1,3 +1,13 @@
+### B06 — Chapter 02 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 02 — The Heart, Mind and Human Conduct** to `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Heart-Mind-Body Diagram; Pause Practice Card). Updated the B06 course README, architecture, Volume I specification, Chapter 02 outline, chapter index, consolidated chapters outline and consolidated course outline document. B06 first-draft progress is now **2/12 chapter packages**: two manuscripts, two separate teacher keys, two preliminary source registers and four original SVG visuals.
+
+The chapter follows the outline's three topics: the heart–mind–body relationship; how resentment may affect speech, anxiety may affect decisions and gratitude may soften behaviour; and alignment through checking intention, pausing and choosing a response. The heart–mind–body model is a limited educational aid, not an anatomical claim or a universal theological/psychological schema. The “piece of flesh” narration is handled in the context of lawful, unlawful and doubtful matters. The Sunnah supplication for directing hearts towards obedience is paraphrased by meaning only; the source register records a 2654/2655 online numbering variation for reconciliation against the selected printed edition. The pause practice is a classroom learning aid, not a prescribed ritual or clinical treatment. Safety and urgent help take priority over pausing in dangerous circumstances.
+
+Hadith, Qur'anic, classical and academic source leads remain **UNVERIFIED** pending printed-source collation, translation/context checks and qualified human review. Qualified Sunni scholarly, Hadith/Aqidah, psychological/educational, Urdu/Arabic, editorial, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions. No scholarly, clinical or publication approval is implied.
+
+**Next B06 task:** Chapter 03 — *Anger and Self-Control*. Re-open the exact Chapter 03 outline, B06 consolidated planning documents and applicable source/safeguarding policies before drafting. Repository-wide first-draft count: **188/207** across 16 tracked workspaces; **19 chapters remain** in those tracked workspaces. Draft counts do not imply verification, approval or publication readiness.
+
 ### B06 — Chapter 01 initial editorial package committed — 19 December 2026
 
 Committed **Chapter 01 — Understanding Human Emotions** to `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Emotion Triangle Diagram; Body Signals Map). Created the B06 `course_outline_document.md` and Volume I chapter index, then updated the B06 README, architecture, book specification and Chapter 01 outline. B06 first-draft progress is now **1/12 chapter packages**: one manuscript, one separate teacher key, one preliminary source register and two original SVG visuals.
@@ -6,7 +16,7 @@ The chapter follows the approved three-topic structure: emotions in the Islamic 
 
 Qur'anic locators, Hadith source areas, classical references and contemporary psychology research leads remain **UNVERIFIED** pending exact source collation and qualified review. The initial research leads include Dunning et al. (2025), Givon et al. (2026), Nook (2021) and Haag et al. (2024), but no clinical or universal claim is approved. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, psychology/educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. The B06/B03 boundary is explicit: B06 owns emotional literacy and safe conduct; B03 retains detailed Tazkiyah, inner-accountability and spiritual-disease treatment.
 
-**Next B06 task:** Chapter 02 — *The Heart, Mind and Human Conduct*. Re-open its exact individual outline and the B06 consolidated course documents before drafting. Repository-wide first-draft count: **187/207** across 16 tracked workspaces; this does not imply source verification, approval or publication readiness.
+**Completed next B06 task:** Chapter 02 — *The Heart, Mind and Human Conduct* (initial package committed in the entry above). Repository-wide first-draft count at this entry: **187/207** across 16 tracked workspaces; this does not imply source verification, approval or publication readiness.
 
 ### B05 — Chapter 12 initial editorial package committed — 19 December 2026
 
