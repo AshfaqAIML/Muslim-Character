@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">تواضع، اعتماد اور خودداری کا توازن</title>
+<desc id="desc">ایک تعلیمی ترازو جس کے تین متوازن ستون حق قبول کرنا، اپنی صلاحیت پہچاننا اور عزت و حدود کی حفاظت ہیں۔ تکبر اور خود تحقیری سے بچنے کی یاد دہانی۔</desc>
+<rect width="1200" height="720" rx="28" fill="#f7f5ef"/>
+<text x="600" y="78" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="42" fill="#203b36">تواضع، اعتماد اور خودداری</text>
+<text x="600" y="125" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#53635d">ایک متوازن اخلاقی رویّہ</text>
+<path d="M600 190 L600 520 M330 265 L870 265 M330 265 L250 430 M330 265 L410 430 M870 265 L790 430 M870 265 L950 430" stroke="#315c50" stroke-width="12" fill="none" stroke-linecap="round"/>
+<path d="M490 540 L710 540 L600 420 Z" fill="#d9b66f" stroke="#315c50" stroke-width="8"/>
+<rect x="175" y="430" width="470" height="125" rx="18" fill="#e5efe9" stroke="#315c50" stroke-width="3"/>
+<rect x="555" y="430" width="470" height="125" rx="18" fill="#e5efe9" stroke="#315c50" stroke-width="3"/>
+<text x="410" y="478" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="30" fill="#203b36">تواضع</text>
+<text x="410" y="520" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#334a42">حق قبول کرنا، دوسروں کا احترام</text>
+<text x="790" y="478" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="30" fill="#203b36">خودداری</text>
+<text x="790" y="520" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#334a42">عزت، جائز حقوق اور حدود</text>
+<rect x="325" y="585" width="550" height="75" rx="16" fill="#203b36"/>
+<text x="600" y="633" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="30" fill="#ffffff">اعتماد: صلاحیت کو ذمہ داری سے استعمال کرنا</text>
+<text x="600" y="690" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#53635d">نہ تکبر، نہ خود تحقیری — وقار کے ساتھ انکساری</text>
+</svg>
