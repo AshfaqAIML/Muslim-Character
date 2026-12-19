@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** A02 and B01
 - **Primary discipline:** Youth Tarbiyah and personal development
-- **Course status:** Initial editorial production underway — Chapters 01–09 of 12 have initial editorial packages; source collation and reviews pending
+- **Course status:** Initial editorial production underway — Chapters 01–10 of 12 have initial editorial packages; source collation and reviews pending
 
 ## Course Description
 
@@ -112,3 +112,8 @@ Chapters 01–08 now have initial Urdu-first manuscripts, separate teacher answe
 ## Production status update — 19 December 2026
 
 Chapters 01–09 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and eighteen original non-depictive SVG visuals in total. B05 progress is **9/12 chapter packages**. Chapter 09 covers the failure frame, resilience responses and growth extracted, with a private optional case-study journal. All Qur'anic, Hadith, classical and educational source leads remain UNVERIFIED pending selected printed-source collation and qualified review. Educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. **Next: Chapter 10 — Independence and Accountability.**
+
+
+## Production status update — 19 December 2026
+
+Chapters 01–10 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and twenty original non-depictive SVG visuals in total. B05 progress is **10/12 chapter packages**. Chapter 10 addresses staged independence, a private accountability ledger and gradually assumed adult responsibilities. It avoids rigid age or gender assumptions and preserves the course boundaries with A08, B04, D07 and the School C family courses. All source leads remain UNVERIFIED pending printed-source collation and qualified review. Educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. **Next: Chapter 11 — Digital Identity and Social Pressure.**
