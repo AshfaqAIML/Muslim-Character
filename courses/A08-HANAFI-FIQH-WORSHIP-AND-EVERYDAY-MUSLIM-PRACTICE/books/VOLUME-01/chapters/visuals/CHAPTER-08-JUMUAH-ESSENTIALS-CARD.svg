@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">جمعہ کے بنیادی تعلیمی نکات</title><desc id="desc">جمعہ کے دن تیاری، مسجد کے آداب، خطبہ سننے اور نماز کے متعلق غیر انسانی معلوماتی کارڈ۔ فقہی شرائط کا حتمی چارٹ نہیں۔</desc>
+<rect width="1200" height="900" fill="#f7f5ef"/>
+<text x="600" y="75" text-anchor="middle" font-family="Noto Naskh Arabic,serif" font-size="44" fill="#183d35">جمعہ کے بنیادی آداب</text>
+<text x="600" y="120" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#596b64">تعلیمی کارڈ — شرائط اور فقہی تفصیلات اصل حنفی متن سے پڑھیں</text>
+<g font-family="sans-serif" text-anchor="middle">
+<g fill="#e7eee8" stroke="#668777" stroke-width="3">
+<rect x="115" y="190" width="440" height="150" rx="22"/><rect x="645" y="190" width="440" height="150" rx="22"/>
+<rect x="115" y="390" width="440" height="150" rx="22"/><rect x="645" y="390" width="440" height="150" rx="22"/>
+</g>
+<g fill="#1d493b">
+<text x="335" y="245" font-size="30">وقت کی پابندی</text><text x="335" y="290" font-size="20">معتبر مقامی وقت معلوم کریں</text>
+<text x="865" y="245" font-size="30">صف اور مسجد کا ادب</text><text x="865" y="290" font-size="20">دوسروں کے حقوق کا خیال رکھیں</text>
+<text x="335" y="445" font-size="30">خطبہ توجہ سے سنیں</text><text x="335" y="490" font-size="20">خاموشی اور وقار اختیار کریں</text>
+<text x="865" y="445" font-size="30">نماز باجماعت</text><text x="865" y="490" font-size="20">امام اور جماعت کے نظم کی پیروی</text>
+</g></g>
+<rect x="150" y="610" width="900" height="125" rx="18" fill="#fff" stroke="#9a825f" stroke-width="2"/>
+<text x="600" y="660" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#58452f">جمعہ کی صحت کی شرائط، خطبے کے ارکان اور اعذار</text>
+<text x="600" y="702" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#58452f">مستند حنفی مصادر اور اہلِ علم سے تصدیق طلب ہیں۔</text>
+<text x="600" y="815" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#65766e">یہ کارڈ آداب کی یاددہانی ہے، فتویٰ یا مکمل فقہی چارٹ نہیں۔</text>
+</svg>
