@@ -74,7 +74,7 @@ repository brings three endeavours together:
 | Digital library | 95 books · 541 chapters — `48` readable drafted + `493` planned outline rows |
 | Readable manuscripts | 4 labelled editorial drafts — YE-01, A02-01, YE-03, YE-04 |
 | Seeded content blocks | 6,388 (Urdu, Arabic, English, verses, hadith, references, images) |
-| Manuscript drafting | 182 of 195 planned chapters drafted across 15 active workspaces |
+| Manuscript drafting | 183 of 195 planned chapters drafted across 15 active workspaces |
 | Database | PostgreSQL · 40-model Prisma schema · Zod-validated service layer |
 
 ---
@@ -95,7 +95,7 @@ flowchart LR
 | School | Focus | Courses | Manuscript status |
 | --- | --- | :---: | --- |
 | **A** | Foundations of Islam and Muslim Identity | 8 | In progress — complete first-draft sets in A02, A05, A06, A07 and A08; A03 paused at 10/12; A04 planned |
-| **B** | Character, Spirituality and Personal Development | 6 | In progress — B01, B02, B03 and B04 initial first-draft sets complete (B04 12/12); B05 at 8/12; YE-05 pathway edition at 5/12 |
+| **B** | Character, Spirituality and Personal Development | 6 | In progress — B01, B02, B03 and B04 initial first-draft sets complete (B04 12/12); B05 at 9/12; YE-05 pathway edition at 5/12 |
 | **C** | Muslim Family and Relationships | 7 | Planned |
 | **D** | Islam and the Modern World | 8 | Planned |
 | **E** | Islamic Civilisation, Leadership and the Future | 7 | Planned |
@@ -277,7 +277,7 @@ pie showData
     "Planned outline rows" : 493
 ```
 
-### Manuscript workstreams — 182 of 195 first-draft chapters `█████████▎ 93%`
+### Manuscript workstreams — 183 of 195 first-draft chapters `█████████▍ 94%`
 
 | Book | Course | First drafts | Progress | In the reader |
 | --- | --- | :---: | --- | --- |
@@ -293,7 +293,7 @@ pie showData
 | The Art of Adab: How a Muslim Lives, Learns and Interacts | B02 | 13 / 13 | `██████████ 100%` | Planned placeholder |
 | Purifying the Heart: Tazkiyah, Self-Discipline and Spiritual Growth | B03 | 14 / 14 | `██████████ 100%` | Planned placeholder |
 | Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah | B04 | 12 / 12 | `██████████ 100%` | Planned placeholder |
-| Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence | B05 | 8 / 12 | `██████▋░░░ 67%` | Planned placeholder |
+| Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence | B05 | 9 / 12 | `███████▌░░ 75%` | Planned placeholder |
 | Understanding Islam | A03 | 10 / 12 | `████████▍░ 83%` | Planned placeholder |
 | The Good Muslim: Manners and Beautiful Character | B01/B02 · YE edition | 5 / 12 | `████▏░░░░░ 42%` | Planned placeholder |
 
