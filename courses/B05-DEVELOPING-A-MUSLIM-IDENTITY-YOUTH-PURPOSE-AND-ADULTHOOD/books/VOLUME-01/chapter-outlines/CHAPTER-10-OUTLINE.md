@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 10
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package committed — review gates pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial editorial package committed on 19 December 2026.** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals are present. All source entries remain UNVERIFIED; no scholarly, educational, editorial, accessibility, safeguarding or publication approval is implied.
 
 ## Chapter Purpose
 
@@ -89,12 +89,13 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first manuscript committed
+- Source collation: Preliminary register committed; all entries UNVERIFIED; selected printed-source collation pending
+- Scholarly review: Pending — qualified review required
+- Educational review: Pending
+- Editorial review: Pending, including Urdu/Arabic proofreading
+- Accessibility and safeguarding review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
@@ -102,3 +103,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Initial editorial package — 19 December 2026
+
+- [Urdu-first manuscript](../chapters/CHAPTER-10-INDEPENDENCE-AND-ACCOUNTABILITY.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Independence ladder](../chapters/visuals/CHAPTER-10-INDEPENDENCE-LADDER.svg)
+- [Personal ledger template](../chapters/visuals/CHAPTER-10-PERSONAL-LEDGER-TEMPLATE.svg)
+
+The package preserves the approved three-topic scope. Staged independence is presented as flexible and dependent on capacity and circumstances, not as a fixed legal-age rule. The personal ledger and monthly review are optional and private; worship is not scored. Family-responsibility examples are reciprocal and non-stereotyping. Basic financial education is kept within scope and detailed Islamic finance is referred to D07. All sources remain UNVERIFIED pending printed-source collation and qualified review.
