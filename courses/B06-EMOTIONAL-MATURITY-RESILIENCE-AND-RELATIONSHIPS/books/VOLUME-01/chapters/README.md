@@ -2,13 +2,13 @@
 
 **Book:** *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*  
 **Course:** B06 — Emotional Maturity, Resilience and Relationships  
-**Status:** Chapter 01 has an initial editorial package. Chapters 02–12 remain planned. Source collation and all qualified human review gates remain open.
+**Status:** Chapters 01–03 have initial editorial packages. Chapters 04–12 remain planned. Source collation and all qualified human review gates remain open.
 
 | Chapter | Official title | Outline | Manuscript | Teacher answer key | Preliminary source register | Visual resources | Status |
 |---:|---|---|---|---|---|---|---|
 | 01 | Understanding Human Emotions | [Outline](../chapter-outlines/CHAPTER-01-OUTLINE.md) | [Manuscript](CHAPTER-01-UNDERSTANDING-HUMAN-EMOTIONS.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Emotion triangle](visuals/CHAPTER-01-EMOTION-TRIANGLE-DIAGRAM.svg) · [Body signals map](visuals/CHAPTER-01-BODY-SIGNALS-MAP.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 02 | The Heart, Mind and Human Conduct | [Outline](../chapter-outlines/CHAPTER-02-OUTLINE.md) | [Manuscript](CHAPTER-02-HEART-MIND-AND-HUMAN-CONDUCT.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Heart-mind-body diagram](visuals/CHAPTER-02-HEART-MIND-BODY-DIAGRAM.svg) · [Pause practice card](visuals/CHAPTER-02-PAUSE-PRACTICE-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 03 | Anger and Self-Control | [Outline](../chapter-outlines/CHAPTER-03-OUTLINE.md) | — | — | — | — | Planned — outline only |
+| 03 | Anger and Self-Control | [Outline](../chapter-outlines/CHAPTER-03-OUTLINE.md) | [Manuscript](CHAPTER-03-ANGER-AND-SELF-CONTROL.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Anger protocol poster](visuals/CHAPTER-03-ANGER-PROTOCOL-POSTER.svg) · [Repair checklist](visuals/CHAPTER-03-REPAIR-CHECKLIST.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 04 | Fear, Hope and Worry | [Outline](../chapter-outlines/CHAPTER-04-OUTLINE.md) | — | — | — | — | Planned — outline only |
 | 05 | Grief, Loss and Patience | [Outline](../chapter-outlines/CHAPTER-05-OUTLINE.md) | — | — | — | — | Planned — outline only |
 | 06 | Self-Respect and Healthy Boundaries | [Outline](../chapter-outlines/CHAPTER-06-OUTLINE.md) | — | — | — | — | Planned — outline only |
@@ -29,4 +29,10 @@ The five-file initial editorial package comprises the Urdu-first manuscript, sep
 
 The five-file initial editorial package comprises the Urdu-first manuscript, separate teacher answer key, preliminary source register, Heart-Mind-Body Diagram SVG and Pause Practice Card SVG. The chapter presents qalb, reason and body as a limited teaching aid, not an anatomical explanation or a universal scholarly schema. It discusses resentment, anxiety, gratitude, the pause practice and a Sunnah supplication for directing hearts towards obedience. The supplication is given by meaning only; the Sahih Muslim locator has an online numbering variation (2654/2655) to reconcile from the selected print edition. Hadith and academic leads remain UNVERIFIED pending source collation and qualified review. The pause activity is educational, not a prescribed ritual or therapeutic protocol; safety action and urgent help take priority in danger.
 
-**B06 progress:** 2/12 initial chapter packages; 4/24 planned SVG visuals. **Next: Chapter 03 — Anger and Self-Control.**
+
+
+## Chapter 03 package and review note
+
+The five-file initial editorial package comprises the Urdu-first manuscript, separate teacher answer key, preliminary source register, Anger Protocol Poster SVG and Repair Checklist SVG. Anger is presented as a human emotional experience, not proof of sin or weak faith. The “Prophetic anger protocol” is a teaching map based on multiple distinct reports, not one fixed narrated sequence. The wudu narration in Sunan Abi Dawud 4784 is flagged for grading disagreement and is not presented as an established Prophetic requirement. Repair covers responsibility, apology without excuses, appropriate amends and prevention. All Qur'anic, Hadith, classical and contemporary research leads remain UNVERIFIED pending print/source checks and qualified human review.
+
+**B06 progress:** 3/12 initial chapter packages; 6/24 planned SVG visuals. **Next: Chapter 04 — Fear, Hope and Worry.**
