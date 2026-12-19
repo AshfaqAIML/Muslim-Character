@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">غم کے سفر کا غیر خطی نقشہ</title>
+<desc id="desc">ایک قابلِ رسائی تعلیمی خاکہ جس میں غم کے مختلف ممکنہ تجربات کو ایک مقررہ ترتیب کے بجائے باہم جڑے راستوں کے طور پر دکھایا گیا ہے۔ ہر شخص کا تجربہ مختلف ہو سکتا ہے اور مدد لینا درست ہے۔</desc>
+<defs><style>
+.bg{fill:#f7f5f0}.card{fill:#fff;stroke:#45566a;stroke-width:3}.line{stroke:#65758b;stroke-width:4;fill:none;stroke-linecap:round}.head{font:700 34px sans-serif;fill:#17283c}.txt{font:26px sans-serif;fill:#23364a}.small{font:21px sans-serif;fill:#3f5266}.center{fill:#e9f0f6;stroke:#2f536f;stroke-width:4}
+</style></defs>
+<rect class="bg" width="1200" height="760" rx="24"/>
+<text class="head" x="600" y="65" text-anchor="middle" direction="rtl">غم کا سفر: ایک ہی راستہ سب کے لیے نہیں</text>
+<text class="small" x="600" y="105" text-anchor="middle" direction="rtl">مختلف تجربات آ سکتے ہیں؛ کوئی لازمی ترتیب یا آخری تاریخ نہیں</text>
+<path class="line" d="M600 370 C430 245 300 245 210 210 M600 370 C760 245 900 245 990 210 M600 370 C420 490 310 540 210 570 M600 370 C780 500 900 540 990 570 M600 370 L600 650"/>
+<rect class="center" x="410" y="300" width="380" height="140" rx="24"/>
+<text class="head" x="600" y="355" text-anchor="middle" direction="rtl">غم اور یاد</text>
+<text class="small" x="600" y="397" text-anchor="middle" direction="rtl">محبت، جدائی، تبدیلی</text>
+<rect class="card" x="65" y="145" width="290" height="130" rx="18"/>
+<text class="txt" x="210" y="200" text-anchor="middle" direction="rtl">بےیقینی یا صدمہ</text>
+<text class="small" x="210" y="240" text-anchor="middle" direction="rtl">کبھی خاموشی بھی</text>
+<rect class="card" x="845" y="145" width="290" height="130" rx="18"/>
+<text class="txt" x="990" y="200" text-anchor="middle" direction="rtl">آنسو اور اداسی</text>
+<text class="small" x="990" y="240" text-anchor="middle" direction="rtl">یاد کا اظہار</text>
+<rect class="card" x="65" y="505" width="290" height="130" rx="18"/>
+<text class="txt" x="210" y="560" text-anchor="middle" direction="rtl">غصہ یا سوالات</text>
+<text class="small" x="210" y="600" text-anchor="middle" direction="rtl">احساسات بدل سکتے ہیں</text>
+<rect class="card" x="845" y="505" width="290" height="130" rx="18"/>
+<text class="txt" x="990" y="560" text-anchor="middle" direction="rtl">معمولات کی طرف واپسی</text>
+<text class="small" x="990" y="600" text-anchor="middle" direction="rtl">یاد باقی رہ سکتی ہے</text>
+<rect class="card" x="410" y="620" width="380" height="105" rx="18"/>
+<text class="txt" x="600" y="665" text-anchor="middle" direction="rtl">مدد اور سہارا</text>
+<text class="small" x="600" y="700" text-anchor="middle" direction="rtl">خاندان، دوست، ماہر</text>
+<text class="small" x="600" y="745" text-anchor="middle" direction="rtl">غم کو ناپنے، شرمندہ کرنے یا جلد ختم کرانے کے لیے نہیں</text>
+</svg>
