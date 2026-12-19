@@ -1,3 +1,18 @@
+### B04 — Chapter 02 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 02 — The Difference Between Ritual and Spiritual Meaning.** as an initial Urdu-first editorial package:
+- Chapter manuscript.
+- Separate teacher answer key.
+- Preliminary source register.
+- Two original non-depictive SVGs: Form-Meaning Bridge and Prayer Meanings Card.
+- Updated Chapter 02 outline status, Volume I chapter index, B04 README, book specification, course architecture, consolidated course outline and progress dashboards.
+
+B04 progress is now **2/12 chapter packages**: two manuscripts, two separate teacher keys, two preliminary source registers and four original SVG visuals. The chapter teaches the unity of outward form and inward meaning, corrects form-only and feeling-only misunderstandings, and introduces measured preparation and a source-controlled approach to the Prophetic example. No Arabic Qur'anic or Hadith wording is quoted.
+
+Source status: three Qur'anic research leads and one Hadith report lead are recorded as **UNVERIFIED** pending exact printed Mushaf, Urdu translation, tafsir and Hadith edition collation. Online locators are discovery aids only. Qualified Hadith/Tafsir/Hanafi review as relevant, Urdu proofreading, educational, accessibility and safeguarding review remain outstanding. This package is not scholarly approved or publication-ready. D-03 and D-04 remain owner decisions.
+
+**Next B04 task:** Chapter 03 — *Developing Khushu in Salah.* Consult its exact outline and the consolidated B04 course plan before drafting; preserve the same manuscript, teacher key, preliminary source-register and two-SVG production process.
+
 ### B04 — Chapter 01 initial editorial package committed — 19 December 2026
 
 Committed **Chapter 01 — Worship as a Relationship With Allah.** as an initial Urdu-first editorial package:
