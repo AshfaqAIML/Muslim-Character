@@ -1,7 +1,7 @@
 # B02 — Volume I Chapter Index
 ## The Art of Adab: How a Muslim Lives, Learns and Interacts
 
-**Status:** Chapters 01–06 have initial Urdu editorial packages. Chapters 07–13 remain at approved-outline stage. Printed-source collation and all review gates remain open.
+**Status:** Chapters 01–07 have initial Urdu editorial packages. Chapters 08–13 remain at approved-outline stage. Printed-source collation and all review gates remain open.
 
 | Chapter | Catalogue title | Manuscript | Teacher answer key | Source register | Status |
 |---|---|---|---|---|---|
@@ -11,7 +11,7 @@
 | 04 | Manners With Parents and Elders | [Manuscript](CHAPTER-04-MANNERS-WITH-PARENTS-AND-ELDERS.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | First Urdu editorial draft |
 | 05 | Respect for Teachers and Seeking Knowledge | [Manuscript](CHAPTER-05-RESPECT-FOR-TEACHERS-AND-SEEKING-KNOWLEDGE.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | First Urdu editorial draft |
 | 06 | Manners Between Friends and Classmates | [Manuscript](CHAPTER-06-MANNERS-BETWEEN-FRIENDS-AND-CLASSMATES.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | First Urdu editorial draft |
-| 07 | Speaking, Listening and Communication | — | — | — | Outline only |
+| 07 | Speaking, Listening and Communication | [Manuscript](CHAPTER-07-SPEAKING-LISTENING-AND-COMMUNICATION.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | First Urdu editorial draft |
 | 08 | Eating, Drinking and Cleanliness | — | — | — | Outline only |
 | 09 | Visiting, Greeting and Hospitality | — | — | — | Outline only |
 | 10 | Neighbourhood and Community Manners | — | — | — | Outline only |
@@ -48,6 +48,11 @@
 
 - [Friendship rights card](visuals/CHAPTER-06-FRIENDSHIP-RIGHTS-CARD.svg)
 - [Nasihah practice scenarios](visuals/CHAPTER-06-NASIHAH-PRACTICE-SCENARIOS.svg)
+
+## Chapter 07 visuals
+
+- [Speech filter diagram](visuals/CHAPTER-07-SPEECH-FILTER-DIAGRAM.svg)
+- [Listening posture card](visuals/CHAPTER-07-LISTENING-POSTURE-CARD.svg)
 
 ## Governing planning documents
 
