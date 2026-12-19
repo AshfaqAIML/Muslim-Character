@@ -11,7 +11,7 @@ This is the A08 course architecture workspace. **First-draft production is under
 
 - [Volume I — Taharah and Salah](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (8 planned chapters; Chapters 01–08 first Urdu editorial drafts with separate keys, source registers and two SVGs each — review pending)
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
-- [Volume II — Fasting, Zakat and Hajj](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapter 09 first Urdu draft package complete; Chapters 10–11 outline-only)
+- [Volume II — Fasting, Zakat and Hajj](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 09–10 first Urdu draft packages complete; Chapter 11 outline-only)
 - [Volume III — Everyday Fiqh and applied questions](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (4 chapter outlines)
 
 ## Quick facts
