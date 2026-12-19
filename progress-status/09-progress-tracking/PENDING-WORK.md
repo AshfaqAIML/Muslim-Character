@@ -1,10 +1,25 @@
-### B04 — Consolidated course outline completed — 19 December 2026
+### B04 — Chapter 01 initial editorial package committed — 19 December 2026
 
-Created `courses/B04-WORSHIP-AND-SPIRITUAL-DISCIPLINE/course_outline_document.md`. The document consolidates the B04 architecture, one-volume proposal, all 12 exact chapter titles and chapter outlines, source requirements, course boundaries, assessment plan, visual-resource plan, safeguarding rules and chapter-production checklist. The workspace remains at **0/12 chapter manuscripts**; this planning milestone does not count as chapter drafting, source verification, scholarly approval or publication.
+Committed **Chapter 01 — Worship as a Relationship With Allah.** as an initial Urdu-first editorial package:
+- Chapter manuscript.
+- Separate teacher answer key.
+- Preliminary source register.
+- Two original non-depictive SVGs: Worship Tree Diagram and Practice Audit Sheet.
+- Volume I chapter index and chapter-outline status update.
+
+B04 progress is now **1/12 chapter packages**. The manuscript teaches worship as servitude, remembrance, obedience and responsible conduct; distinguishes outward form from inward attentiveness; treats habit as a support for consistency rather than an enemy; and reads Surah Al-Ma'un in its wider context. It does not equate every moment of distraction in prayer with the warning in the passage, and it does not judge any learner's inner state.
+
+Source status remains deliberately limited: the three Qur'anic locators (Adh-Dhariyat 51:56, Al-Baqarah 2:152 and Al-Ma'un 107:1–7) are recorded as **UNVERIFIED** pending collation against the project-selected printed Mushaf, Urdu translation and tafsir edition. No Qur'anic text or translation is quoted in the manuscript. No Hadith is quoted. Classical works are listed only as research leads. Qualified Tafsir, editorial, educational, Urdu, accessibility and safeguarding review remain outstanding. This package is not source-verified, scholarly approved or publication-ready. D-03 and D-04 remain owner decisions.
+
+**Next B04 task:** Chapter 02 — *The Difference Between Ritual and Spiritual Meaning.* Before drafting, consult its exact outline and the consolidated B04 course plan. Follow the same manuscript, teacher key, preliminary source-register and two-SVG package process.
+
+### B04 — Consolidated course outline completed — prerequisite milestone — 19 December 2026
+
+Created `courses/B04-WORSHIP-AND-SPIRITUAL-DISCIPLINE/course_outline_document.md`. The document consolidates the B04 architecture, one-volume proposal, all 12 exact chapter titles and chapter outlines, source requirements, course boundaries, assessment plan, visual-resource plan, safeguarding rules and chapter-production checklist. At the time of that planning milestone, the workspace had 0/12 chapter manuscripts. Chapter 01 has since been drafted in an initial editorial package; this earlier milestone does not count as source verification, scholarly approval or publication.
 
 Important issues have been explicitly recorded for source and specialist review, including the Qur'anic reference associated with *sahun*, the report about fasting and its reward, the proposed explanations of unanswered du'a, daily adhkar wording, Qur'an recitation reports, night-time descent narration, Hanafi Witr and optional prayers, the regular-deeds report and the proposed "pecking bird" comparison, and the report about three people seeking extreme worship. No unverified wording, grading, translation, edition or page has been supplied. D-03 (volume allocation) and D-04 (parts grouping) remain owner decisions.
 
-**Next B04 task:** Chapter 01 — *Worship as a Relationship With Allah.* Follow the consolidated plan and exact chapter outline; create the manuscript, separate teacher key, preliminary source register and two original non-depictive SVGs only with honest source statuses and the required review flags.
+**Planning outcome:** The consolidated plan became the controlling brief for Chapter 01 and remains the governing course-level reference. Chapter 01 is now complete as an initial editorial package; the next chapter is Chapter 02 as recorded above.
 
 ### B03 — Chapter 14 initial editorial package drafted — 19 December 2026
 
