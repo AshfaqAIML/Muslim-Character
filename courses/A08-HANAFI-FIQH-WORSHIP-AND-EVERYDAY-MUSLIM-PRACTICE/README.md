@@ -21,6 +21,17 @@ This is the A08 course architecture workspace. **First-draft production is under
 - Target age: 11–25; adult edition · Prerequisites: A02 and A03
 - Status: **First-draft production underway; review pending**
 
+## Chapter 13 production status
+
+- [Chapter 13 manuscript](books/VOLUME-03/chapters/CHAPTER-13-PERSONAL-CLEANLINESS-AND-ISLAMIC-ADAB.md)
+- [Teacher answer key](books/VOLUME-03/chapters/answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- [Source register](books/VOLUME-03/chapters/source-registers/CHAPTER-13-SOURCE-REGISTER.md)
+- [Prophetic hygiene card](books/VOLUME-03/chapters/visuals/CHAPTER-13-PROPHETIC-HYGIENE-CARD.svg)
+- [Clean-home checklist](books/VOLUME-03/chapters/visuals/CHAPTER-13-CLEAN-HOME-CHECKLIST.svg)
+
+**Status:** First Urdu editorial draft only; printed-source collation and scholarly, educational, language and safeguarding reviews remain open.
+
+
 ## How to write a chapter here
 
 1. Read the course architecture for boundaries and the overlap register.
