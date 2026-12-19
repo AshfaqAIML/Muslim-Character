@@ -58,6 +58,10 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 
 Every chapter manuscript must verify its own sources through the approved register (Prompt 2) before editorial review.
 
+### Chapter 03 — Anger and Self-Control
+
+Chapter 03 now has its Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Anger Protocol Poster; Repair Checklist). B06 first-draft coverage is now **3/12 chapter packages and 6/24 visuals**. The chapter follows the approved sequence on anger's physical signs and triggers, distinct Prophetic reports and their limits, and repair through apology, amends and prevention. The wudu narration in Sunan Abi Dawud 4784 is disclosed as disputed/weak in the online grading record and is not presented as an established or obligatory instruction. All source leads remain UNVERIFIED; qualified scholarly, educational, psychological, Urdu/Arabic, editorial, accessibility and safeguarding review remains open.
+
 ## Assessment Structure
 
 - **Final assessment (course level):** Scenario-based examination, reflective assignment and communication skills demonstration.
@@ -89,4 +93,4 @@ Chapter 01 now has its Urdu-first manuscript, separate teacher answer key, preli
 
 ### Chapter 02 — The Heart, Mind and Human Conduct
 
-Chapter 02 now has its Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Heart-Mind-Body Diagram; Pause Practice Card). B06 first-draft coverage is **3/12 chapter packages and 6/24 visuals**. The manuscript presents qalb, reason and body as a limited educational model, not an anatomical claim or a single consensus account across Islamic scholarship. The heart narration is retained in its lawful/unlawful/doubtful context. The Sunnah supplication is paraphrased by meaning only; the register records 2654/2655 online numbering variation pending the selected print edition. All sources remain UNVERIFIED; specialist scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions.
+Chapter 02 now has its Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Heart-Mind-Body Diagram; Pause Practice Card). At the time of the Chapter 02 update, B06 first-draft coverage was **2/12 chapter packages and 4/24 visuals**. The manuscript presents qalb, reason and body as a limited educational model, not an anatomical claim or a single consensus account across Islamic scholarship. The heart narration is retained in its lawful/unlawful/doubtful context. The Sunnah supplication is paraphrased by meaning only; the register records 2654/2655 online numbering variation pending the selected print edition. All sources remain UNVERIFIED; specialist scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions.
