@@ -75,6 +75,17 @@ This course plans 3 core volumes. The complete volume architecture is documented
 The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
 
 
+## Chapter 13 production status
+
+- [Chapter 13 manuscript](chapters/CHAPTER-13-PERSONAL-CLEANLINESS-AND-ISLAMIC-ADAB.md)
+- [Teacher answer key](chapters/answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- [Source register](chapters/source-registers/CHAPTER-13-SOURCE-REGISTER.md)
+- [Prophetic hygiene card](chapters/visuals/CHAPTER-13-PROPHETIC-HYGIENE-CARD.svg)
+- [Clean-home checklist](chapters/visuals/CHAPTER-13-CLEAN-HOME-CHECKLIST.svg)
+
+**Status:** First editorial draft only; no scholar approval is claimed.
+
+
 ## Chapter 12 production status
 
 - [Chapter 12 manuscript](chapters/CHAPTER-12-HALAL-AND-HARAM-IN-EVERYDAY-LIFE.md)
