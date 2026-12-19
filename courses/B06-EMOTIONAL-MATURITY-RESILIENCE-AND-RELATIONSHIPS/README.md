@@ -83,7 +83,7 @@ This chapter treats grief and tears as human experiences compatible with patienc
 
 ## B06 first-draft status
 
-B06 has **5/12 initial chapter packages**: five Urdu-first manuscripts, five separate teacher keys, five preliminary source registers and ten original SVG visuals. All religious and contemporary research leads remain UNVERIFIED. Scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility and safeguarding review remains outstanding. D-03 and D-04 remain owner decisions.
+B06 has **6/12 initial chapter packages**: six Urdu-first manuscripts, six separate teacher keys, six preliminary source registers and twelve original SVG visuals. All religious and contemporary research leads remain UNVERIFIED. Scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility and safeguarding review remains outstanding. D-03 and D-04 remain owner decisions.
 
 ## How to continue
 
@@ -93,4 +93,17 @@ B06 has **5/12 initial chapter packages**: five Urdu-first manuscripts, five sep
 4. Produce a separate teacher key, preliminary source register and two accessible original SVGs for each chapter.
 5. Update course and central progress records, then read back every committed file.
 
-**Next: Chapter 06 — Self-Respect and Healthy Boundaries.**
+**Next: Chapter 07 — Empathy and Understanding Others.**
+
+
+
+## Chapter 06 — Self-Respect and Healthy Boundaries
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-06-SELF-RESPECT-AND-HEALTHY-BOUNDARIES.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Boundary ladder diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-06-BOUNDARY-LADDER-DIAGRAM.svg)
+- [Boundary scripts card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-06-BOUNDARY-SCRIPTS-CARD.svg)
+
+This initial package distinguishes dignity from arrogance, teaches mutual boundaries around time, body, possessions, privacy and values, and presents a four-step escalation ladder for low-risk situations. It explicitly says that abuse, threats, coercion, exploitation or a power imbalance require safety and trusted support; learners are not required to confront the person. All source leads remain UNVERIFIED pending printed-source collation and qualified review.
+
