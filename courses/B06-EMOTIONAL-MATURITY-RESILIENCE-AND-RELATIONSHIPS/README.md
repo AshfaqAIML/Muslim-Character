@@ -17,7 +17,7 @@ The B06 workspace develops emotional literacy, compassionate communication, heal
 - Core textbook: *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: B01 and B05
-- Status: **Chapters 01–08 of 12 have initial editorial packages; source collation and all human review gates remain open.**
+- Status: **Chapters 01–09 of 12 have initial editorial packages; source collation and all human review gates remain open.**
 
 ## Chapter 01 — Understanding Human Emotions
 
@@ -137,3 +137,17 @@ The chapter covers truthful and kind communication, avoiding mockery and contemp
 ## B06 first-draft status
 
 B06 has **8/12 initial chapter packages**: eight Urdu-first manuscripts, eight separate teacher keys, eight preliminary source registers and sixteen original SVG visuals. Chapters 09–12 remain planned. **Next: Chapter 09 — Forgiveness Without Accepting Abuse.**
+
+## Chapter 09 — Forgiveness Without Accepting Abuse
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-09-FORGIVENESS-WITHOUT-ACCEPTING-ABUSE.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Forgiveness and Safety Matrix (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-09-FORGIVENESS-SAFETY-MATRIX.svg)
+- [Private Reflection Page (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-09-PROCESS-JOURNAL-PAGE.svg)
+
+The chapter distinguishes forgiveness, optional reconciliation, trust, repair, rights and safety. It treats Qur'an 3:134 as a source lead requiring full-context tafsir review and the conquest of Makkah as a Seerah research topic without unverified verbatim dialogue. Forgiveness is not forced; neither renewed access nor withdrawal of a complaint is required. The reflection exercise is optional and private, with fictional or low-risk examples accepted. All source leads remain UNVERIFIED and all qualified review gates remain open.
+
+## B06 first-draft status
+
+B06 has **9/12 initial chapter packages**: nine Urdu-first manuscripts, nine separate teacher keys, nine preliminary source registers and eighteen original SVG visuals. Chapters 10–12 remain planned. **Next: Chapter 10 — Resilience and Seeking Support.**
