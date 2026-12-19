@@ -45,8 +45,8 @@ next generation deserves **beautiful, verifiable, Urdu-first Islamic education**
 repository brings three endeavours together:
 
 - **A curriculum architecture** — five schools and five learner pathways spanning 36
-  parent courses, specified down to 493 curated chapter outlines and 57 book
-  specifications.
+  parent courses, specified down to 493 curated chapter outlines, 57 book
+  specifications and 26 consolidated chapter-outline planning documents (B03–E07).
 - **A manuscript production line** — 40 course workspaces producing Urdu-first chapter
   manuscripts, separate teacher answer keys, original non-depictive SVG visuals and
   chapter-specific source registers, under a responsible Sunni Hanafi and South Asian
@@ -69,11 +69,11 @@ repository brings three endeavours together:
 | --- | --- |
 | Platform build | Phases 1–8 of 15 complete — `█████▍░░░░ 53%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses |
-| Architecture blueprints | 493 chapter outlines · 57 book specifications · 56 pathway-edition specs |
+| Architecture blueprints | 493 chapter outlines · 57 book specifications · 56 pathway-edition specs · 26 consolidated chapter-outline documents (B03–E07) |
 | Digital library | 95 books · 541 chapters — `48` readable drafted + `493` planned outline rows |
 | Readable manuscripts | 4 labelled editorial drafts — YE-01, A02-01, YE-03, YE-04 |
 | Seeded content blocks | 6,388 (Urdu, Arabic, English, verses, hadith, references, images) |
-| Manuscript drafting | 83 of 99 planned chapters drafted across 8 active workspaces |
+| Manuscript drafting | 169 of 183 planned chapters drafted across 14 active workspaces |
 | Database | PostgreSQL · 40-model Prisma schema · Zod-validated service layer |
 
 ---
@@ -93,8 +93,8 @@ flowchart LR
 
 | School | Focus | Courses | Manuscript status |
 | --- | --- | :---: | --- |
-| **A** | Foundations of Islam and Muslim Identity | 8 | In progress — workspaces under A01, A02, A03, A05, A06 and A07 |
-| **B** | Character, Spirituality and Personal Development | 6 | In progress — YE-05 pathway edition; parent courses planned |
+| **A** | Foundations of Islam and Muslim Identity | 8 | In progress — complete first-draft sets in A02, A05, A06, A07 and A08; A03 paused at 10/12; A04 planned |
+| **B** | Character, Spirituality and Personal Development | 6 | In progress — parent-course first-draft sets complete in B01, B02 and B03; B04 at 7/12; YE-05 pathway edition |
 | **C** | Muslim Family and Relationships | 7 | Planned |
 | **D** | Islam and the Modern World | 8 | Planned |
 | **E** | Islamic Civilisation, Leadership and the Future | 7 | Planned |
@@ -276,7 +276,7 @@ pie showData
     "Planned outline rows" : 493
 ```
 
-### Manuscript workstreams — 83 of 99 first-draft chapters `████████▍░ 84%`
+### Manuscript workstreams — 169 of 183 first-draft chapters `█████████▎ 92%`
 
 | Book | Course | First drafts | Progress | In the reader |
 | --- | --- | :---: | --- | --- |
@@ -285,7 +285,13 @@ pie showData
 | میرے محبوب نبی ﷺ — My Beloved Prophet Muhammad ﷺ | A07 · YE edition | 12 / 12 | `██████████ 100%` | Readable draft |
 | Discovering Islam: My First Islamic Beliefs | A02 · YE edition | 12 / 12 | `██████████ 100%` | Readable draft |
 | Understanding the Qur'an: Tafsir and Thematic Study | A05 | 13 / 13 | `██████████ 100%` | Planned placeholder |
-| Understanding Hadith and the Sunnah | A06 | 7 / 14 | `█████░░░░░ 50%` | Planned placeholder |
+| Understanding Hadith and the Sunnah | A06 | 14 / 14 | `██████████ 100%` | Planned placeholder |
+| Muhammad ﷺ: The Messenger, His Life, His Character and His Mission | A07 | 16 / 16 | `██████████ 100%` | Planned placeholder |
+| Living by Islamic Law: A Practical Introduction to Hanafi Fiqh | A08 | 15 / 15 | `██████████ 100%` | Planned placeholder |
+| Beautiful Character: Building the Muslim Personality Through Akhlaq | B01 | 14 / 14 | `██████████ 100%` | Planned placeholder |
+| The Art of Adab: How a Muslim Lives, Learns and Interacts | B02 | 13 / 13 | `██████████ 100%` | Planned placeholder |
+| Purifying the Heart: Tazkiyah, Self-Discipline and Spiritual Growth | B03 | 14 / 14 | `██████████ 100%` | Planned placeholder |
+| Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah | B04 | 7 / 12 | `█████▊░░░░ 58%` | Planned placeholder |
 | Understanding Islam | A03 | 10 / 12 | `████████▍░ 83%` | Planned placeholder |
 | The Good Muslim: Manners and Beautiful Character | B01/B02 · YE edition | 5 / 12 | `████▏░░░░░ 42%` | Planned placeholder |
 
@@ -315,7 +321,7 @@ muslim-character/
 │  ├─ scripts/                       # Seed extractors · phase verifiers · live verifiers
 │  └─ docker-compose.yml             # Local PostgreSQL 17
 ├─ courses/                          # 40 course workspaces (36 parent courses + 4 YE editions)
-│  └─ <COURSE>/                      # Manuscripts · answer keys · SVG assets · source registers · reviews
+│  └─ <COURSE>/                      # Manuscripts · answer keys · SVG assets · source registers · reviews · consolidated chapters_outline.md (B03–E07)
 ├─ progress-status/                  # Project operations and records
 │  ├─ 00-project-foundation/         # Charter · architecture · platform engineering · decisions
 │  ├─ 01-curriculum-architecture/    # Master catalogue · pathways · course-and-book architecture
@@ -378,7 +384,8 @@ build applies migrations, seeds and builds in one step. Details:
 | [Database design](./progress-status/00-project-foundation/platform/DATABASE_DESIGN.md) | Data model and storage decisions |
 | [Pending work](./progress-status/09-progress-tracking/PENDING-WORK.md) | Open items, blockers and reconciliation ledger |
 | [Architecture tracker](./progress-status/09-progress-tracking/ARCHITECTURE-TRACKER.md) | Course-and-book architecture build status |
-| [Course directory](./courses/README.md) | Active manuscript workspaces |
+| [Course directory](./courses/README.md) | Active manuscript workspaces and per-course status |
+| Consolidated chapter outlines | 26 `chapters_outline.md` planning documents, one per course B03–E07, at each course root under [`courses/`](./courses/README.md) |
 | [Changelog](./CHANGELOG.md) | Dated record of every delivery |
 | [Contributing](./CONTRIBUTING.md) | Contribution standards and checklist |
 | [Licence status](./LICENSE-STATUS.md) | Rights and reuse position |
