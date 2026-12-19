@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B03
 
-This is the B03 manuscript workspace. The mandatory consolidated `course_outline_document.md` was created before drafting. Chapters 01–06 now have initial Urdu editorial packages, each with a separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. **First-draft progress: 6/14 (42.9%).** No chapter has been approved by qualified scholars or passed publication gates.
+This is the B03 manuscript workspace. The mandatory consolidated `course_outline_document.md` was created before drafting. Chapters 01–07 now have initial Urdu editorial packages, each with a separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. **First-draft progress: 7/14 (50%).** No chapter has been approved by qualified scholars or passed publication gates.
 
 ## Documents
 
@@ -67,7 +67,7 @@ This is the B03 manuscript workspace. The mandatory consolidated `course_outline
 - Core textbook: *Purifying the Heart: Tazkiyah, Self-Discipline and Spiritual Growth*
 - Planned volumes: 1 · Planned chapters: 14
 - Target age: 14+ · Prerequisites: A01, A02 and B01
-- Current first-draft progress: **6/14**
+- Current first-draft progress: **7/14**
 - Status: **Chapters 01–06 editorial packages drafted; source collation and all review gates pending**
 
 ## How to write subsequent chapters
