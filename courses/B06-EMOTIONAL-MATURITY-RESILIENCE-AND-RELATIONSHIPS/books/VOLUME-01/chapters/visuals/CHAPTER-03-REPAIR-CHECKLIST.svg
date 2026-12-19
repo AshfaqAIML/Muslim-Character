@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">غصے کے بعد اصلاح کی پانچ مرحلوں والی فہرست</title>
+  <desc id="desc">اردو میں ایک غیر تمثیلی چیک لسٹ جو نقصان روکنے، اپنی غلطی کو واضح طور پر تسلیم کرنے، عذر کے بغیر معافی مانگنے، مناسب تلافی کرنے اور آئندہ کی روک تھام کا منصوبہ بنانے کے مراحل دکھاتی ہے۔ آخر میں حفاظت اور دوسرے شخص پر فوری معافی کا دباؤ نہ ڈالنے کی یاد دہانی ہے۔</desc>
+  <rect width="1200" height="900" rx="28" fill="#f4f6f3"/>
+  <rect x="34" y="34" width="1132" height="832" rx="24" fill="#ffffff" stroke="#2e4c43" stroke-width="3"/>
+  <text x="600" y="100" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="42" font-weight="700" fill="#1f4035">غصے کے بعد اصلاح</text>
+  <text x="600" y="145" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="23" fill="#51665d">غلطی تسلیم کریں • نقصان کم کریں • آئندہ بہتر قدم طے کریں</text>
+  <g font-family="Noto Naskh Arabic, Arial, sans-serif">
+    <rect x="105" y="190" width="990" height="105" rx="16" fill="#e8eff0" stroke="#517078" stroke-width="2"/>
+    <circle cx="170" cy="243" r="31" fill="#517078"/>
+    <text x="170" y="254" text-anchor="middle" font-family="Arial" font-size="30" fill="#fff">1</text>
+    <text x="625" y="231" text-anchor="middle" font-size="31" font-weight="700" fill="#243f48">نقصان روکیں</text>
+    <text x="625" y="270" text-anchor="middle" font-size="22" fill="#3d5660">مزید سخت الفاظ یا عمل روکیں؛ خطرہ ہو تو مدد اور حفاظت پہلے۔</text>
+    <rect x="105" y="318" width="990" height="105" rx="16" fill="#f5ecdf" stroke="#9b7541" stroke-width="2"/>
+    <circle cx="170" cy="370" r="31" fill="#9b7541"/>
+    <text x="170" y="381" text-anchor="middle" font-family="Arial" font-size="30" fill="#fff">2</text>
+    <text x="625" y="358" text-anchor="middle" font-size="31" font-weight="700" fill="#624822">غلطی واضح کریں</text>
+    <text x="625" y="397" text-anchor="middle" font-size="22" fill="#705a36">میں نے کیا کہا یا کیا؟ اس سے کیا نقصان ہوا؟</text>
+    <rect x="105" y="446" width="990" height="105" rx="16" fill="#edf0e6" stroke="#6c7d4e" stroke-width="2"/>
+    <circle cx="170" cy="498" r="31" fill="#6c7d4e"/>
+    <text x="170" y="509" text-anchor="middle" font-family="Arial" font-size="30" fill="#fff">3</text>
+    <text x="625" y="486" text-anchor="middle" font-size="31" font-weight="700" fill="#46552f">بلا عذر معافی مانگیں</text>
+    <text x="625" y="525" text-anchor="middle" font-size="22" fill="#56633f">ذمہ داری قبول کریں؛ “لیکن تم نے بھی…” سے بچیں۔</text>
+    <rect x="105" y="574" width="990" height="105" rx="16" fill="#e9eaf4" stroke="#696d96" stroke-width="2"/>
+    <circle cx="170" cy="626" r="31" fill="#696d96"/>
+    <text x="170" y="637" text-anchor="middle" font-family="Arial" font-size="30" fill="#fff">4</text>
+    <text x="625" y="614" text-anchor="middle" font-size="31" font-weight="700" fill="#40466b">مناسب تلافی کریں</text>
+    <text x="625" y="653" text-anchor="middle" font-size="22" fill="#505780">جو حق یا نقصان متاثر ہوا، اسے درست کرنے کی کوشش کریں۔</text>
+    <rect x="105" y="702" width="990" height="105" rx="16" fill="#f1e8e6" stroke="#98675d" stroke-width="2"/>
+    <circle cx="170" cy="754" r="31" fill="#98675d"/>
+    <text x="170" y="765" text-anchor="middle" font-family="Arial" font-size="30" fill="#fff">5</text>
+    <text x="625" y="742" text-anchor="middle" font-size="31" font-weight="700" fill="#633e36">روک تھام کا قدم طے کریں</text>
+    <text x="625" y="781" text-anchor="middle" font-size="22" fill="#714e47">محرک پہچانیں؛ اگلی بار کے لیے ایک عملی تبدیلی لکھیں۔</text>
+  </g>
+  <text x="600" y="840" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="18" font-weight="700" fill="#344d42">معافی قبول کرنے پر دباؤ نہ ڈالیں؛ معافی اور محفوظ تعلق میں فرق ہے۔</text>
+</svg>
