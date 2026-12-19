@@ -36,7 +36,7 @@ Titles and numbering are fixed by the Master Curriculum Catalogue. Do not retitl
 | 01 | Marriage as an Islamic Institution | **Committed** — manuscript, teacher key, source register, two SVGs |
 | 02 | Love, Mercy and Tranquillity | **Committed** — manuscript, teacher key, source register, two SVGs |
 | 03 | Readiness for Marriage | **Committed** — manuscript, teacher key, source register, two SVGs |
-| 04 | Choosing a Spouse and Compatibility | Planned |
+| 04 | Choosing a Spouse and Compatibility | **Committed** — manuscript, teacher key, source register, two SVGs |
 | 05 | Consent and the Marriage Contract | Planned |
 | 06 | Mahr and Financial Responsibilities | Planned |
 | 07 | Expectations and Communication | Planned |
@@ -82,3 +82,8 @@ C01 Chapters 01–03 have initial five-file editorial packages. Chapters 04–12
 ## Chapter 03 production record — 20 December 2026
 
 Chapter 03 — *Readiness for Marriage* — has an initial five-file editorial package: detailed Urdu-first manuscript, separate teacher answer key, preliminary source register, Readiness Inventory SVG and Preparation Planner SVG. The chapter follows its approved three-topic outline: readiness dimensions (emotional maturity and anger control, financial basics and responsibility, Islamic knowledge, humility and service); private self-assessment with trusted mentor input and growth without shame; and a flexible preparation plan covering communication, cooking, budgeting, conflict, marriage fiqh, parenting basics, patience and service. The inventory is private and non-diagnostic; the one-year plan is an adaptable educational example, not a marriage deadline or universal prerequisite. Learners aged 16+ are not presumed to be seeking marriage. No personal disclosure is required. No direct Qur'anic verse or Hadith is quoted as authenticated. All source leads remain UNVERIFIED. Specialist Hanafi/Ahl-e-Sunnat, Hadith (if selected), legal/safeguarding, educational/psychological, financial-literacy, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions; no publication approval is implied.
+
+
+## Chapter 04 production update — 20 December 2026
+
+Chapter 04 — *Choosing a Spouse and Compatibility* — has an initial five-file package. It follows the exact outline: selection criteria; compatibility assessment; and the searching process. The manuscript gives religion and character priority without claiming to judge anyone's inner faith, acknowledges attraction within boundaries, rejects racial/caste/class prejudice, and covers values, life goals, practical matters and temperament. It includes respectful questions, safety red flags, consultation and istikhara. The well-known report about four reasons for marriage is recorded as a research lead only; exact wording, numbering, context and commentary require printed-source collation and qualified Hadith review. The activity is optional/private and may use a fictional example. All sources remain UNVERIFIED; specialist and publication gates remain open.
