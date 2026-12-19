@@ -263,3 +263,54 @@ Specialist Hanafi fiqh review; Qur'an/Hadith collation; Arabic and Urdu proofrea
 
 ### Review gates
 Specialist Hanafi fiqh review; Qur'an/Hadith collation; modern food/finance fact-check; Arabic and Urdu proofreading; educational/age-level review; accessibility/safeguarding review; final editorial review. Drafting is not approval.
+
+## Chapter 13 — exact outline-derived brief
+
+**Official title:** Personal Cleanliness and Islamic Adab.  
+**Volume:** III — Everyday Fiqh and applied questions.  
+**Purpose:** Present personal cleanliness and Islamic adab of the body, home and environment.
+
+### Learning objectives
+- Connect ritual purity with everyday cleanliness.
+- Present prophetic grooming and hygiene practices.
+- Extend cleanliness to homes, streets and shared environments.
+
+### Required topics
+**Topic 01 — Ritual and everyday purity joined:** cleanliness as part of religious life; miswak and bathing reports; toilet adab and water use.  
+**Topic 02 — Grooming and dress:** hair, nails, fragrance and Friday bath; basic covering and dignity; distinguish lawful adornment from prohibited forms without overgeneralising.  
+**Topic 03 — Beyond the body:** clean home; streets, mosques and shared spaces; connection to course D06 environment ethics.
+
+**Key questions:** How is everyday cleanliness part of religion? Which prophetic hygiene practices can learners adopt?  
+**Practical application:** Adopt three suitable hygiene practices for one month and keep a private journal.
+
+### Content boundaries and risk controls
+- Keep ritual taharah distinct from ordinary hygiene; cross-reference Chapters 03–05 rather than duplicating their legal detail.
+- Do not classify every grooming habit as fard/wajib or state a legal grade without source-backed Hanafi verification.
+- Verify variant wordings of fitrah reports; do not silently combine lists or invent the tenth act.
+- Treat siwak as a research topic: distinguish the prophetic purpose of oral cleanliness from the historical tool and modern dental-health guidance.
+- Do not give unverified timing limits for nails or body hair.
+- Friday bathing, fragrance, dress, satr and adornment require precise Hanafi source review; avoid sweeping claims and age-inappropriate detail.
+- Keep toilet etiquette respectful and privacy-protecting; do not include graphic descriptions or shame learners.
+- Cross-reference D06 environmental ethics and avoid duplicating its scientific/policy curriculum.
+- Do not quote Arabic Qur'an or Hadith until exact text, translation, numbering and selected printed editions are collated.
+- No fatwas; personal or complex purity cases go to a qualified Hanafi scholar.
+
+### Source and evidence plan
+**Qur'an:** Candidate anchors include 2:222, 5:6, 74:4, 7:31 and 55:7–9. Use only relevant passages and verify exact Arabic/context/translation against selected Mushaf and Kanz-ul-Iman editions.
+
+**Hadith:** Investigate Sahih Muslim, Kitab al-Taharah, fitrah reports; Bukhari/Muslim reports on siwak; Friday bath and gathering etiquette reports; and toilet-adab reports. Record exact Arabic, narrator, collection, book/chapter, selected edition's number, volume/page, variant, grading authority and Hanafi application. Online locators are discovery aids only.
+
+**Hanafi fiqh:** Prioritise *Nur al-Idah* with *Maraqi al-Falah*, *Mukhtasar al-Quduri*, *Al-Hidaya*, *Bada'i al-Sana'i* and *Radd al-Muhtar*. Inspect exact editions and pages; resolve the classification of grooming practices, istinja, Friday bath, dress and adornment.
+
+**Contemporary evidence:** Use public-health sources for oral hygiene, hand hygiene, sanitation, safe water and waste management as factual health guidance, not as legal proof.
+
+### Required Chapter 13 package
+1. Urdu-first DOCX-ready manuscript with learning outcomes, definitions, lessons, recap and assessments.
+2. Separate teacher answer key and marking guidance.
+3. Chapter-specific source register with open research questions.
+4. Two original accessible, non-depictive SVGs: Prophetic hygiene reminder card and clean-home checklist.
+5. Update Volume III specification/index, A08 README, central dashboard and pending tracker after commit and read-back verification.
+
+### Review gates
+Specialist Hanafi review; printed Qur'an/Hadith collation; Arabic and Urdu proofreading; educational and age-level review; safeguarding and privacy review; accessibility and editorial review. Drafting is not approval.
+
