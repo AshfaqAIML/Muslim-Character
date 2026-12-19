@@ -399,7 +399,7 @@ Why it belongs here: the chapter carries its part's purpose — anchor identity 
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Youth and Its Challenges (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first editorial package committed; source and review gates remain open.
 
 **Educational purpose**
 
@@ -469,10 +469,13 @@ Why it belongs here: the chapter carries its part's purpose — face peer pressu
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial Urdu-first manuscript — committed; separate teacher answer key — committed; preliminary source register — committed with all entries UNVERIFIED; two original SVG visuals — committed; printed-source collation — pending; scholarly, educational, editorial, Urdu/Arabic, accessibility and safeguarding review — pending; publication — not approved.
 
 ---
 
+
+**Implementation note — 19 December 2026.** The initial manuscript, separate teacher answer key, preliminary source register and two SVG visuals have been committed. The one-week praise-and-criticism activity is optional, private and non-diagnostic. The proposed application of the outline's “equal-scale hadith's counsel” remains an editorial working interpretation and must be confirmed by the curriculum owner and a qualified Hadith reviewer. All source entries remain UNVERIFIED.
+ 
 ### Chapter 05 — Friendship and Peer Pressure
 
 **Chapter identity**
