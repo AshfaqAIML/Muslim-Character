@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B03
 
-This is the B03 manuscript workspace. The mandatory consolidated `course_outline_document.md` was created before drafting. Chapters 01 and 02 now have initial Urdu editorial packages, each with a separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. **First-draft progress: 2/14.** No chapter has been approved by qualified scholars or passed publication gates.
+This is the B03 manuscript workspace. The mandatory consolidated `course_outline_document.md` was created before drafting. Chapters 01–03 now have initial Urdu editorial packages, each with a separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. **First-draft progress: 3/14.** No chapter has been approved by qualified scholars or passed publication gates.
 
 ## Documents
 
@@ -11,6 +11,7 @@ This is the B03 manuscript workspace. The mandatory consolidated `course_outline
 - [Volume I specification and TOC](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) — proposed single-volume core textbook
 - [Chapter 01 outline](books/VOLUME-01/chapter-outlines/CHAPTER-01-OUTLINE.md)
 - [Chapter 02 outline](books/VOLUME-01/chapter-outlines/CHAPTER-02-OUTLINE.md)
+- [Chapter 03 outline](books/VOLUME-01/chapter-outlines/CHAPTER-03-OUTLINE.md)
 
 ## Chapter 01 — What Is Tazkiyah?
 
@@ -28,13 +29,21 @@ This is the B03 manuscript workspace. The mandatory consolidated `course_outline
 - [Heart states diagram](books/VOLUME-01/chapters/visuals/CHAPTER-02-HEART-STATES-DIAGRAM.svg)
 - [Private heart journal template](books/VOLUME-01/chapters/visuals/CHAPTER-02-PRIVATE-HEART-JOURNAL.svg)
 
+## Chapter 03 — Niyyah and Sincerity
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-03-NIYYAH-AND-SINCERITY.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Intention lens diagram](books/VOLUME-01/chapters/visuals/CHAPTER-03-INTENTION-LENS-DIAGRAM.svg)
+- [Motive audit sheet](books/VOLUME-01/chapters/visuals/CHAPTER-03-MOTIVE-AUDIT-SHEET.svg)
+
 ## Quick facts
 
 - Core textbook: *Purifying the Heart: Tazkiyah, Self-Discipline and Spiritual Growth*
 - Planned volumes: 1 · Planned chapters: 14
 - Target age: 14+ · Prerequisites: A01, A02 and B01
-- Current first-draft progress: **2/14**
-- Status: **Chapters 01–02 editorial packages drafted; source collation and all review gates pending**
+- Current first-draft progress: **3/14**
+- Status: **Chapters 01–03 editorial packages drafted; source collation and all review gates pending**
 
 ## How to write subsequent chapters
 
