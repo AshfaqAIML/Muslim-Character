@@ -1320,7 +1320,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The contemporary research base for the youth-development chapters is not yet collected or verified. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Initial editorial production underway — Chapters 01–08 of 12 have initial packages (eight manuscripts, eight separate teacher keys, eight preliminary source registers and sixteen original SVG visuals). Chapters 09–12 remain outline-only. Printed-source collation, qualified scholarly review, educational/career-guidance review, editorial and Urdu/Arabic review, accessibility, safeguarding and publication gates remain open. Architecture and outlines are planning documents; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
+Current production state of this course: Initial editorial production underway — Chapters 01–08 of 12 have initial packages (eight manuscripts, eight separate teacher keys, eight preliminary source registers and sixteen original SVG visuals). Chapters 09–12 remain outline-only. Printed-source collation, qualified scholarly review, educational review, editorial and Urdu/Arabic review, accessibility, safeguarding and publication gates remain open. Architecture and outlines are planning documents; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
 
 ---
 
