@@ -100,6 +100,10 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 The initial package contains the Urdu-first manuscript, separate teacher answer key, preliminary source register, Mourning Path Map SVG and Support Presence Guide SVG. The manuscript does not present grief as weak faith or a failure of patience; does not impose a fixed mourning period; and does not treat stage models as universal. The practical task may use a fictional scenario and never requires personal disclosure. Funeral fiqh, inheritance and disputed devotional customs require qualified local guidance. All source leads remain UNVERIFIED pending printed-edition checks and qualified human review.
 
+## Initial Package and Review Notes
+
+The initial package contains the Urdu-first manuscript, separate teacher answer key, preliminary source register, Mourning Path Map SVG and Support Presence Guide SVG. It does not present grief as weak faith or a failure of patience, impose a fixed mourning period, or treat stage models as universal. The practical task may use a fictional scenario and never requires personal disclosure. Funeral fiqh, inheritance and disputed devotional customs require qualified local guidance. All source leads remain UNVERIFIED pending printed-edition checks and qualified human review.
+
 ## Editorial Notes
 
 - Educational, editorial and safeguarding review required; specialist scholarly review recommended for the subject matter.
