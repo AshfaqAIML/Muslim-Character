@@ -184,4 +184,17 @@ The manuscript follows the approved three-topic outline: Ummah identity and its 
 
 The community-service task remains age-appropriate, safe and voluntary. Minors require appropriate supervision and permissions; service recipients' dignity, consent and privacy are protected. Qur'anic leads 3:110, 3:103, 49:10 and 49:13, and Hadith leads Muslim 2585 and 2586a remain **UNVERIFIED** pending selected printed Mushaf, Kanz-ul-Iman, Hadith-edition and tafsir collation. No Arabic quotation or word-for-word Urdu translation is included. Qualified Tafsir/Hadith/Sunni Hanafi-Ahl-e-Sunnat, educational, Urdu/Arabic, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions.
 
-**Next: B05 Chapter 04 — Confidence Without Arrogance.** Re-open its exact outline, consolidated B05 plan, source framework and cross-course boundaries before drafting.
+**Next: B05 Chapter 05 — Friendship and Peer Pressure.** Re-open its exact outline, consolidated B05 plan, source framework and cross-course boundaries before drafting.
+
+
+## B05 — Chapter 04 initial editorial package committed — 19 December 2026
+
+Committed **B05 Chapter 04 — Confidence Without Arrogance** to main: initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Confidence Foundations Diagram; Praise-Criticism Response Card). B05 first-draft progress is now **4/12 chapter packages**: four manuscripts, four separate teacher keys, four preliminary source registers and eight SVG visuals. The B05 chapter index, README, Volume I specification, Chapter 04 outline, consolidated chapter outline, course architecture and consolidated course plan have been updated.
+
+The manuscript follows the approved three-topic outline: distinguishing secure confidence, arrogance and insecurity; grounding confidence in hope for Allah's pleasure, entrusted gifts and Prophetic composure; and handling praise and criticism with gratitude, evidence and fairness. It does not treat public confidence as a measure of Iman, infer a diagnosis from quietness or hesitation, or turn humility into acceptance of abuse. The weekly reflection is optional, private and non-diagnostic; fictional scenarios are accepted.
+
+Research leads include Qur'an 31:18, 17:37, 49:13 and 53:32; Sahih al-Bukhari 6162; Sahih Muslim 2588 and 2564c; and provisional classical/educational reading leads. All register entries remain **UNVERIFIED**. Online locators have not been treated as printed-source verification. The interpretation of the outline's “equal-scale hadith's counsel” is explicitly provisional and requires curriculum-owner plus qualified Hadith review. No Arabic text or word-for-word translation is included.
+
+Qualified Tafsir/Hadith/Sunni Hanafi-Ahl-e-Sunnat, Urdu/Arabic, educational/developmental, editorial, accessibility and safeguarding review remains open. D-03 and D-04 remain owner decisions. The book is not scholarly approved or publication-ready.
+
+**Next: B05 Chapter 05 — Friendship and Peer Pressure.** Re-open its exact outline, consolidated B05 plan, source framework, assessment and safeguarding guidance before drafting.
