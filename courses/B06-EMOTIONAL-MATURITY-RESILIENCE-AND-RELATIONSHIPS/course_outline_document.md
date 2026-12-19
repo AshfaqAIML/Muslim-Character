@@ -338,3 +338,14 @@ Source leads include Qur'an 59:9; Sahih al-Bukhari 6129; and Sunan Abi Dawud 496
 The B06 chapter index, course README, consolidated chapter outline, course outline document, architecture, book specification, pending-work record and central progress dashboard have been updated. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, educational/psychological review, Urdu/Arabic proofreading, editorial, accessibility and safeguarding checks remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied.
 
 **Next B06 task:** Chapter 08 — *Communication and Conflict Resolution*.
+
+
+## Chapter 08 — Communication and Conflict Resolution: production update
+
+Chapter 08 now has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Conflict Rules Poster; Resolution Process Steps). The manuscript follows the controlling individual outline: truthful and kind communication, clean speech and listening, I-statements and time-outs, then hearing perspectives, naming needs, repentance/repair where wrong and a small specific agreement. It preserves the B02 cross-reference for detailed adab and interprets “no triangulation” with an explicit safety exception for trusted adults, safeguarding staff and trained mediators.
+
+The I-statement formula, time-out process and written mini-agreement are modern educational tools, not Qur'anic or Prophetic formulas. The chapter does not assume equal blame or require direct contact, mediation, forgiveness or reconciliation where coercion, abuse, harassment, threats or power imbalance are present. Practical work may use a fictional or low-stakes example and does not require personal disclosure.
+
+Research leads include Qur'an 3:159, 41:34–36 and 49:11–12; Hadith reports on speaking good or remaining silent and safety from one's tongue and hand; and contemporary research on active listening, I-statements, de-escalation and restorative practice. Every lead remains **UNVERIFIED** pending selected printed-source collation, approved Urdu translation, tafsir/sharh and qualified review. Educational/psychological, Urdu/Arabic, editorial, accessibility and safeguarding review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied.
+
+**B06 first-draft progress:** 8/12 initial chapter packages and 16/24 planned SVG visuals. **Next B06 task:** Chapter 09 — *Forgiveness Without Accepting Abuse*.
