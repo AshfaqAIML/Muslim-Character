@@ -16,7 +16,7 @@ This document consolidates the authoritative B04 course identity, learner profil
 
 It is the working reference to consult before drafting any B04 chapter. The individual chapter-outline files remain the controlling source for each chapter's exact title, purpose, learning objectives, topics, key questions, practical task, visual resources, and assessment plan. This consolidation does not replace or silently revise those files.
 
-**Current manuscript progress: 11 / 12.** B04 has a course architecture, a volume specification and twelve chapter outlines. Chapters 01–09 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and two original SVG visuals each. Chapters 10–12 remain undrafted; source collation and all human review gates remain open.
+**Current manuscript progress: 12 / 12.** B04 has a course architecture, a volume specification and twelve chapter outlines. Chapters 01–12 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and two original SVG visuals each. The first-draft package set is complete; printed-source collation and all human review gates remain open.
 
 ## Authority and document hierarchy
 
@@ -576,14 +576,14 @@ Before each chapter:
 - Book specification: present.
 - Chapter outlines: 12 / 12 present.
 - Consolidated course outline document: present and maintained.
-- Chapter manuscripts: 11 / 12 (Chapters 01–11 initial Urdu editorial drafts).
-- Separate chapter answer keys: 11 / 12 (Chapters 01–11).
-- Chapter-specific preliminary source registers: 11 / 12 (Chapters 01–11; all records UNVERIFIED).
-- Chapter SVG visuals: 22 / 24 (two each for Chapters 01–11).
+- Chapter manuscripts: 12 / 12 (Chapters 01–12 initial Urdu editorial drafts).
+- Separate chapter answer keys: 12 / 12 (Chapters 01–12).
+- Chapter-specific preliminary source registers: 12 / 12 (Chapters 01–12; all records UNVERIFIED).
+- Chapter SVG visuals: 24 / 24 (two each for Chapters 01–12).
 - Scholarly, educational, editorial, Urdu/Arabic, accessibility and safeguarding approvals: not recorded.
 - Publication status: not approved; no chapter is represented as publication-ready.
 
-**Next sequential chapter:** Chapter 12 — *Building a Sustainable Worship Routine.* Chapters 01–11 have initial editorial packages only. Follow the source-verification and review controls above; online research locators do not constitute printed-source verification or scholarly approval.
+**B04 first-draft milestone:** Chapters 01–12 now have initial editorial packages: 12 manuscripts, 12 teacher answer keys, 12 preliminary source registers and 24 SVG visuals. The sequential drafting pass is complete. The next phase is printed-source collation, selection of the final course supplication from a verified edition, qualified scholarly review, and separate educational, editorial, Urdu/Arabic, accessibility and safeguarding review. Online research locators do not constitute printed-source verification or scholarly approval.
 ---
 
 ## Source documents consolidated
@@ -650,3 +650,10 @@ Chapter 11 — **Balancing Worship, Family and Work** — has an initial Urdu-fi
 **Source and teaching cautions:** Hadith leads include Bukhari 5063, 1968, 5199, 55 and 2072, and Muslim 2664. The three-men report, the Salman–Abu al-Darda narration and the Abdullah ibn Amr admonition are kept distinct. The strong-believer report is not reduced to physical strength, income or productivity; its context and the statement that good is in both believers must be preserved. Qur'anic leads include 4:36, 17:23, 62:9–10 and 28:77; each must be read in context. All source records remain UNVERIFIED pending selected printed Mushaf, Kanz-ul-Iman and Hadith-edition collation.
 
 The manuscript uses reciprocal and adaptable family/work framing, does not assume a learner's family structure, employment status or physical ability, and states that intention does not make unlawful conduct permissible. The weekly schedule is a flexible learning aid, not a new religious duty or a scorecard. Detailed fiqh and family rights remain outside B04's scope; A08 and the relevant family-course materials are cross-references. Qualified Hadith, Tafsir, Hanafi/family-ethics, Urdu/Arabic, educational, accessibility and safeguarding reviews remain open. **Next: Chapter 12 — Building a Sustainable Worship Routine.**
+
+
+## Chapter 12 implementation update — 19 December 2026
+
+Chapter 12 — *Building a Sustainable Worship Routine* — now has its initial Urdu-first manuscript, separate teacher answer key, preliminary source register, Routine Blueprint SVG and Course Synthesis Poster SVG committed to `main`. B04's first-draft package set is **12/12**: twelve manuscripts, twelve separate answer keys, twelve preliminary source registers and twenty-four visuals.
+
+The manuscript follows the official three-topic outline: daily/weekly/yearly routine assembly; monthly review and adaptations for exams, travel, illness and parenthood; and worship as a lifelong relationship with Allah. It preserves the required B05/B06 forward links. The thirty-day trial and its two reviews remain private, voluntary, flexible and non-graded. The proposed closing supplication is a source lead only; no Arabic text or word-for-word Urdu translation is inserted pending printed-edition collation and qualified Hadith/Urdu-Arabic review. All Chapter 12 source leads remain UNVERIFIED. D-03 and D-04 remain owner decisions. No scholarly approval or publication readiness is claimed.
