@@ -150,7 +150,7 @@ This section consolidates all 12 planned chapters in their official order. Chapt
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Identity Foundations (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first editorial package committed on 19 December 2026; source collation and review gates pending.
 
 **Educational purpose**
 
@@ -218,9 +218,9 @@ Why it belongs here: the chapter carries its part's purpose — anchor identity 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 2 committed for this course so far).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — Initial Urdu-first draft committed; separate teacher answer key — committed; preliminary source register — created with all entries UNVERIFIED; two original SVG visuals — committed; printed-source collation — pending; scholarly, educational, editorial, Urdu/Arabic, accessibility and safeguarding review — pending; publication — not approved.
 
 ---
 
