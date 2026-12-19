@@ -311,7 +311,7 @@ Why it belongs here: the chapter carries its part's purpose — introduce emotio
 ---
 
 
-**Chapter 02 production note — 19 December 2026:** The five-file initial editorial package is committed: Urdu-first manuscript, separate teacher answer key, preliminary source register, Heart-Mind-Body Diagram SVG and Pause Practice Card SVG. The heart–mind–body model is explicitly a limited teaching aid, not a medical explanation or universal scholarly schema. The “piece of flesh” report is discussed in the context of lawful, unlawful and doubtful matters. The Sunnah supplication is paraphrased by meaning; the Sahih Muslim online numbering variation 2654/2655 is flagged for print-edition reconciliation. No learner is asked to expose private thoughts or personal conflicts. All religious and academic leads remain UNVERIFIED; qualified scholarly, psychology/educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. B06 first-draft progress: **3/12 packages; 6/24 SVG visuals**. **Next: Chapter 04 — Fear, Hope and Worry.**
+**Chapter 02 production note — 19 December 2026:** The five-file initial editorial package is committed: Urdu-first manuscript, separate teacher answer key, preliminary source register, Heart-Mind-Body Diagram SVG and Pause Practice Card SVG. The heart–mind–body model is explicitly a limited teaching aid, not a medical explanation or universal scholarly schema. The “piece of flesh” report is discussed in the context of lawful, unlawful and doubtful matters. The Sunnah supplication is paraphrased by meaning; the Sahih Muslim online numbering variation 2654/2655 is flagged for print-edition reconciliation. No learner is asked to expose private thoughts or personal conflicts. All religious and academic leads remain UNVERIFIED; qualified scholarly, psychology/educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. B06 first-draft progress: **4/12 packages; 8/24 SVG visuals**. **Next: Chapter 04 — Fear, Hope and Worry.**
 
 ### Chapter 03 — Anger and Self-Control
 
@@ -406,7 +406,7 @@ Why it belongs here: the chapter carries its part's purpose — introduce emotio
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Emotions in Balance (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file editorial package committed; source and human review gates remain open.
 
 **Educational purpose**
 
@@ -1323,3 +1323,5 @@ Current production state of this course: Chapters 01–02 of 12 have initial fiv
 ---
 
 **End of B06 Consolidated Chapters Outline — Version 1.0 (19 December 2026).**
+
+**Production update — 19 December 2026:** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVGs (Fear Sorting Table; Control Circle Worksheet) are committed. The chapter distinguishes protective fear from catastrophic worry not supported by current evidence, while preserving appropriate fear of genuine danger. Qur'anic hope/fear balance and mercy reports are handled with context. The “two wings” expression is a teaching metaphor, not Hadith. The worry activity is not a clinical test; persistent or impairing worry can merit professional help. India's Tele-MANAS 14416 contact information remains a publication-time recheck item. All listed sources remain UNVERIFIED; qualified Tafsir/Hadith, Sunni Hanafi/Ahl-e-Sunnat, psychological/educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open.
