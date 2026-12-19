@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">ہفتہ وار امانت و صدق جائزہ</title><desc id="desc">سات دن کے لیے خالی تعلیمی ورک شیٹ، جس میں ذمہ داری، امانت اور اصلاح کے لیے جگہ ہے۔ نجی تفصیلات لکھنا ضروری نہیں۔</desc>
+<rect width="1200" height="850" fill="#fbfaf7"/>
+<text x="600" y="75" text-anchor="middle" font-size="40" font-family="Noto Nastaliq Urdu, serif" fill="#203047">ہفتہ وار امانت و صدق جائزہ</text>
+<text x="600" y="120" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#526174">Seven-day integrity reflection worksheet</text>
+<rect x="70" y="160" width="1060" height="600" rx="18" fill="#ffffff" stroke="#9aa7b3" stroke-width="3"/>
+<rect x="70" y="160" width="1060" height="75" rx="18" fill="#e7edf2"/>
+<g font-family="Noto Nastaliq Urdu, serif" font-size="25" fill="#203047" text-anchor="middle">
+<text x="160" y="210">دن</text><text x="405" y="210">ذمہ داری / وعدہ</text><text x="690" y="210">امانت / اعتماد</text><text x="975" y="210">اصلاح کا قدم</text>
+</g>
+<g stroke="#b7c0c8" stroke-width="2">
+<path d="M250 160 V760 M550 160 V760 M830 160 V760"/>
+<path d="M70 235 H1130 M70 310 H1130 M70 385 H1130 M70 460 H1130 M70 535 H1130 M70 610 H1130 M70 685 H1130"/>
+</g>
+<g font-family="sans-serif" font-size="24" fill="#40536a" text-anchor="middle">
+<text x="160" y="282">1</text><text x="160" y="357">2</text><text x="160" y="432">3</text><text x="160" y="507">4</text><text x="160" y="582">5</text><text x="160" y="657">6</text><text x="160" y="732">7</text>
+</g>
+<text x="600" y="810" text-anchor="middle" font-size="19" font-family="Noto Nastaliq Urdu, serif" fill="#526174">کسی کا نام یا نجی معلومات درج نہ کریں؛ یہ سرگرمی خود احتسابی کے لیے ہے۔</text>
+</svg>
