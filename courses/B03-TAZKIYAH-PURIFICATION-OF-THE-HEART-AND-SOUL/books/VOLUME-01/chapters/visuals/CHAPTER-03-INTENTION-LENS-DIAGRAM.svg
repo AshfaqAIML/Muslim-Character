@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">نیت کا جائزہ — عمل، مقصد اور ذمہ داری</title>
+<desc id="desc">An educational diagram showing that an action should be considered through its permissibility, intention and method, and its effects on people's rights. Good intention alone does not make a harmful or impermissible act acceptable.</desc>
+<defs><style>
+.bg{fill:#f7f5ef}.card{fill:#fff;stroke:#38566a;stroke-width:2}.head{font:700 36px sans-serif;fill:#172b3a}.sub{font:700 26px sans-serif;fill:#20394d}.body{font:22px sans-serif;fill:#354b5b}.small{font:18px sans-serif;fill:#536575}.arrow{stroke:#526777;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style></defs>
+<rect class="bg" width="1200" height="760" rx="24"/>
+<text x="600" y="75" text-anchor="middle" class="head">نیت کا جائزہ</text>
+<text x="600" y="118" text-anchor="middle" class="small">عمل کے مقصد کو سمجھیں، مگر عمل کی ذمہ داری بھی برقرار رکھیں</text>
+<rect class="card" x="65" y="205" width="310" height="225" rx="20"/>
+<text x="220" y="265" text-anchor="middle" class="sub">عمل کی حیثیت</text>
+<text x="220" y="320" text-anchor="middle" class="body">کیا کام جائز</text>
+<text x="220" y="355" text-anchor="middle" class="body">اور درست ہے؟</text>
+<path class="arrow" d="M385 315 H420 M407 302 L420 315 L407 328"/>
+<rect class="card" x="445" y="205" width="310" height="225" rx="20"/>
+<text x="600" y="265" text-anchor="middle" class="sub">نیت اور مقصد</text>
+<text x="600" y="320" text-anchor="middle" class="body">میں یہ کام</text>
+<text x="600" y="355" text-anchor="middle" class="body">کیوں کر رہا ہوں؟</text>
+<path class="arrow" d="M765 315 H800 M787 302 L800 315 L787 328"/>
+<rect class="card" x="825" y="205" width="310" height="225" rx="20"/>
+<text x="980" y="265" text-anchor="middle" class="sub">طریقہ اور حقوق</text>
+<text x="980" y="320" text-anchor="middle" class="body">کیا کسی کا حق</text>
+<text x="980" y="355" text-anchor="middle" class="body">متاثر تو نہیں؟</text>
+<rect x="120" y="500" width="960" height="145" rx="20" fill="#e9eef2" stroke="#526777" stroke-width="2"/>
+<text x="600" y="550" text-anchor="middle" class="sub">یاد رکھنے کی بات</text>
+<text x="600" y="595" text-anchor="middle" class="body">اچھی نیت اہم ہے، مگر وہ ناجائز یا نقصان دہ عمل کو درست نہیں بناتی۔</text>
+<text x="600" y="625" text-anchor="middle" class="small">قبولیت اور اجر کا فیصلہ اللہ تعالیٰ کے اختیار میں ہے۔</text>
+</svg>
