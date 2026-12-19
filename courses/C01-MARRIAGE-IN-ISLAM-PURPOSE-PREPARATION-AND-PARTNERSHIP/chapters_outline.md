@@ -392,6 +392,8 @@ Why it belongs here: the chapter carries its part's purpose — establish marria
 
 ---
 
+**Production update — 20 December 2026:** Chapter 03 — *Readiness for Marriage* — has an initial five-file editorial package: detailed Urdu-first manuscript, separate teacher answer key, preliminary source register, Readiness Inventory SVG and Preparation Planner SVG. The chapter follows its approved three-topic outline: readiness dimensions (emotional maturity and anger control, financial basics and responsibility, Islamic knowledge, humility and service); private self-assessment with trusted mentor input and growth without shame; and a flexible preparation plan covering communication, cooking, budgeting, conflict, marriage fiqh, parenting basics, patience and service. The inventory is private and non-diagnostic; the one-year plan is an adaptable educational example, not a marriage deadline or universal prerequisite. Learners aged 16+ are not presumed to be seeking marriage. No personal disclosure is required. No direct Qur'anic verse or Hadith is quoted as authenticated. All source leads remain UNVERIFIED. Specialist Hanafi/Ahl-e-Sunnat, Hadith (if selected), legal/safeguarding, educational/psychological, financial-literacy, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions; no publication approval is implied.
+
 ### Chapter 04 — Choosing a Spouse and Compatibility
 
 **Chapter identity**
