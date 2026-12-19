@@ -30,6 +30,7 @@ No entry below may be changed to VERIFIED on the strength of an online locator c
 | Q11-04 | Qur'an 49:6 | Verification of reports before acting in a way that harms others | Preserve the verse's revealed context and distinguish its direct wording from contemporary media-literacy application. | UNVERIFIED |
 | Q11-05 | Qur'an 49:11–12 | Mockery, defamation, offensive nicknames, suspicion, spying and backbiting | Read together and within the wider Surah. Application to comments, memes and online sharing is a pedagogical extension; detailed Adab belongs to B02. | UNVERIFIED |
 | Q11-06 | Qur'an 49:13 | Human diversity and the absence of a basis for judging worth by group identity | The manuscript does not use this verse to claim that every cultural difference is identical or to assess an individual's inner state. Qualified Tafsir review required. | UNVERIFIED |
+| Q11-07 | Qur'an 96:14 | The belief that Allah sees and knows what a person does, including when a person uses a pseudonym | The verse is within a passage concerning a specific obstruction of prayer and its warning. Preserve that context; its use here is a broader reminder of divine knowledge, not a permission for human spying, exposure or surveillance. Qualified Tafsir review required. | UNVERIFIED |
 
 **Required Qur'an record before approval:** selected Mushaf, publisher/printing/year and controlled text; exact surah/ayah; verified Arabic; selected translator and edition; relevant tafsir and edition; context note; claim-to-text mapping; qualified reviewer and status decision.
 
@@ -69,6 +70,7 @@ No Hadith grading is asserted here. No unverified Arabic text or verbatim transl
 | Manuscript claim or teaching point | Required source lead(s) | Review question |
 |---|---|---|
 | Responsibility for what one follows, hears, sees and judges | Q11-01 | Is the digital application clearly labelled as a contemporary educational application, not direct verse wording? |
+| Divine knowledge beyond the public name or pseudonym | Q11-07 | Is the original verse context preserved, and is it kept entirely separate from any claim that people may spy on or expose one another? |
 | Avoiding careless spread of claims | Q11-02; Q11-04; H11-01 | Are the contexts of the ifk episode and report verification preserved? |
 | Upright and truthful speech | Q11-03; H11-01 | Does the teaching distinguish the direct text from an online etiquette example? |
 | Avoiding mockery, defamation, suspicion, spying and backbiting | Q11-05; H11-02 | Is the detailed adab treatment referred to B02 and are online examples appropriately limited? |
@@ -87,6 +89,7 @@ The following online sources were opened to identify preliminary locations and b
 - Quran.com, Al-Ahzab 33:70: https://quran.com/en/al-ahzab/70
 - Quran.com, Al-Hujurat 49:6: https://quran.com/al-hujurat/6
 - Quran.com, Al-Hujurat 49:11–12: https://quran.com/al-hujurat/11 and https://quran.com/al-hujurat/12
+- Quran.com, Al-'Alaq 96:14: https://quran.com/al-alaq/14
 - Sunnah.com, Sahih al-Bukhari 6018: https://sunnah.com/bukhari/78/49
 - Sunnah.com, Sahih Muslim 2589: https://sunnah.com/muslim/45/91
 - APA adolescent social-media health advisory: https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use
