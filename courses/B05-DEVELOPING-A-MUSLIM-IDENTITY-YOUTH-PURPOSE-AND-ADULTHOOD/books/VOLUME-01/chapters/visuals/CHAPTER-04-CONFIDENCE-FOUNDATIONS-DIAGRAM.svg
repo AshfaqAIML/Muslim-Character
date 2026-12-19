@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
+  <title id="title">اعتماد کی بنیادیں — Confidence Without Arrogance</title>
+  <desc id="desc">اردو تعلیمی خاکہ: متوازن اعتماد، تکبر اور عدمِ اعتماد کے فرق کے بعد ایمان اور نیت، صلاحیت اور امانت، تواضع اور سیکھنے کی تین بنیادیں دکھائی گئی ہیں۔ نچلے حصے میں تعریف اور تنقید کے لیے متوازن ردِعمل درج ہے۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fb}.ink{fill:#182230}.muted{fill:#526071}.panel{fill:#fff;stroke:#cbd5e1;stroke-width:2}
+      .blue{fill:#e8f1fb;stroke:#4c78a8;stroke-width:3}.green{fill:#eaf5ef;stroke:#4e8b68;stroke-width:3}
+      .amber{fill:#fff4df;stroke:#bd8b35;stroke-width:3}.line{stroke:#66788a;stroke-width:4;fill:none}
+      .head{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:37px;font-weight:700;fill:#172536}
+      .sub{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:26px;fill:#344457}
+      .body{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:23px;fill:#243244}
+      .small{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:20px;fill:#344457}
+      .latin{font-family:Arial,sans-serif;font-size:18px;fill:#425466}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="980"/>
+  <text x="700" y="65" text-anchor="middle" class="head">اعتماد کی بنیادیں</text>
+  <text x="700" y="105" text-anchor="middle" class="latin">Confidence Without Arrogance</text>
+
+  <rect x="80" y="145" width="1240" height="155" rx="22" class="panel"/>
+  <text x="700" y="190" text-anchor="middle" class="sub">تین حالتوں کو پہچانیے</text>
+  <rect x="110" y="215" width="365" height="62" rx="14" class="green"/>
+  <text x="292" y="255" text-anchor="middle" class="body">متوازن اعتماد</text>
+  <rect x="518" y="215" width="365" height="62" rx="14" class="amber"/>
+  <text x="700" y="255" text-anchor="middle" class="body">تکبر</text>
+  <rect x="925" y="215" width="365" height="62" rx="14" class="blue"/>
+  <text x="1107" y="255" text-anchor="middle" class="body">عدمِ اعتماد</text>
+
+  <path class="line" d="M700 300 V350 M292 350 H1107 M292 350 V385 M700 350 V385 M1107 350 V385"/>
+  <rect x="75" y="385" width="390" height="250" rx="22" class="blue"/>
+  <text x="270" y="435" text-anchor="middle" class="sub">ایمان اور نیت</text>
+  <text x="270" y="485" text-anchor="middle" class="body">اللہ کی رضا کی امید</text>
+  <text x="270" y="530" text-anchor="middle" class="body">لوگوں کی وقتی منظوری</text>
+  <text x="270" y="570" text-anchor="middle" class="body">سے بلند بنیاد</text>
+  <text x="270" y="610" text-anchor="middle" class="small">اپنی پاکیزگی کا قطعی دعویٰ نہیں</text>
+
+  <rect x="505" y="385" width="390" height="250" rx="22" class="green"/>
+  <text x="700" y="435" text-anchor="middle" class="sub">صلاحیت اور امانت</text>
+  <text x="700" y="485" text-anchor="middle" class="body">خوبی پہچانیے</text>
+  <text x="700" y="530" text-anchor="middle" class="body">اسے سیکھ کر بہتر بنائیے</text>
+  <text x="700" y="570" text-anchor="middle" class="body">ذمہ داری سے استعمال کیجیے</text>
+  <text x="700" y="610" text-anchor="middle" class="small">فخر نہیں، ذمہ داری</text>
+
+  <rect x="935" y="385" width="390" height="250" rx="22" class="amber"/>
+  <text x="1130" y="435" text-anchor="middle" class="sub">تواضع اور سیکھنا</text>
+  <text x="1130" y="485" text-anchor="middle" class="body">دوسروں کی عزت</text>
+  <text x="1130" y="530" text-anchor="middle" class="body">غلطی ماننا اور اصلاح</text>
+  <text x="1130" y="570" text-anchor="middle" class="body">مدد اور مشورہ قبول کرنا</text>
+  <text x="1130" y="610" text-anchor="middle" class="small">عاجزی کمزوری نہیں</text>
+
+  <path class="line" d="M270 635 V685 H1130 V635 M700 635 V685"/>
+  <rect x="80" y="710" width="1240" height="215" rx="22" class="panel"/>
+  <text x="700" y="758" text-anchor="middle" class="sub">تعریف اور تنقید کا متوازن جواب</text>
+  <rect x="130" y="790" width="520" height="105" rx="16" class="green"/>
+  <text x="390" y="830" text-anchor="middle" class="body">تعریف</text>
+  <text x="390" y="872" text-anchor="middle" class="small">سنیں • شکریہ • شکر • حقیقت پسندی</text>
+  <rect x="750" y="790" width="520" height="105" rx="16" class="blue"/>
+  <text x="1010" y="830" text-anchor="middle" class="body">تنقید</text>
+  <text x="1010" y="872" text-anchor="middle" class="small">رکیں • ثبوت جانچیں • درست حصہ اپنائیں • حد قائم کریں</text>
+  <text x="700" y="958" text-anchor="middle" class="latin">Colour is supplementary; all information is labelled in text.</text>
+</svg>
