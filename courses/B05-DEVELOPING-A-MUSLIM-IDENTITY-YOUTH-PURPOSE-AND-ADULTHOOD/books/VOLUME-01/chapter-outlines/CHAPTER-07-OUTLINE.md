@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 7
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package drafted — source collation and review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-first editorial package committed to main on 19 December 2026.** The manuscript, separate teacher answer key, preliminary source register and two original SVG learning aids are present. All religious source leads remain UNVERIFIED; no scholarly approval or publication clearance is claimed.
 
 ## Chapter Purpose
 
@@ -89,12 +89,13 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first draft committed; language and editorial review pending
+- Preliminary source register: Created; all entries UNVERIFIED
+- Printed-source collation: Pending
+- Scholarly review: Pending
+- Educational/career-guidance review: Pending
+- Urdu, accessibility and safeguarding review: Pending
+- Publication: Not approved / not ready
 
 ## Editorial Notes
 
