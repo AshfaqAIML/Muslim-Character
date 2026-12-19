@@ -1,3 +1,18 @@
+### B04 — Chapter 04 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 04 — The Spiritual Meaning of Fasting.** as an initial Urdu-first editorial package:
+- Chapter manuscript.
+- Separate teacher answer key.
+- Preliminary source register.
+- Two original non-depictive SVGs: Fasting Training Pyramid and Voluntary Fasts Calendar.
+- Updated Chapter 04 outline status, Volume I chapter index, B04 README, book specification, course architecture, consolidated course outline and progress dashboards.
+
+B04 progress is now **4/12 chapter packages**: four manuscripts, four separate teacher keys, four preliminary source registers and eight original SVG visuals. The manuscript explains the Qur'anic aim of taqwa, the training of body/heart/society, patience, gratitude, social empathy, and the ethical protection of speech, gaze and temper. It preserves the fasting passage's wider context and refers legal questions to A08.
+
+Source status: five Qur'anic leads and six Hadith leads are recorded as **UNVERIFIED** pending collation against selected printed Mushaf, Urdu translation, tafsir and Hadith editions. No Arabic Qur'anic or Hadith text or word-for-word translation is quoted. Online locators are discovery aids only. Qualified Tafsir/Hadith/Hanafi review, Urdu proofreading, educational, accessibility and safeguarding review remain outstanding. The practical voluntary fast is conditional and non-coercive; minors and learners with health concerns must not be pressured to fast. This package is not scholarly approved or publication-ready. D-03 and D-04 remain owner decisions.
+
+**Next B04 task:** Chapter 05 — *Dua: Supplication and Dependence on Allah.* Consult its exact outline and consolidated B04 plan before drafting; preserve the one-chapter package process.
+
 ### B04 — Chapter 03 initial editorial package committed — 19 December 2026
 
 Committed **Chapter 03 — Developing Khushu in Salah.** as an initial Urdu-first editorial package:
