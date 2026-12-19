@@ -116,7 +116,7 @@
 - **Narrator:** Abdullah ibn Umar رضي الله عنهما.
 - **Claim supported:** A distinct wording gives two examples involving a person who is given the Qur'an and acts with it, and a person who is given wealth and spends it righteously.
 - **Variant limitation:** This is not identical in wording or example to Bukhari 73 / Muslim 816. Keep the two reports distinct. Both mention two examples, not three.
-- **Online locators:** https://sunnah.com/bukhari/66/49 and https://sunnah.com/muslim/6/268
+- **Online locators:** https://sunnah.com/bukhari:5025 and https://sunnah.com/muslim:815
 - **Arabic wording / Urdu translation:** Not reproduced.
 - **Verification state:** UNVERIFIED.
 - **Review required:** Hadith specialist and scholar for terminology and interpretation.
