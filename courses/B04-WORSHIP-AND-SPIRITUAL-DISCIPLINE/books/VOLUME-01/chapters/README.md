@@ -1,0 +1,31 @@
+# B04 — Volume I Chapter Index
+
+**Book:** *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*  
+**Course:** B04 — Worship and Spiritual Discipline  
+**Status:** Chapter 01 has an initial editorial package. Eleven chapter packages remain to be drafted.
+
+| Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | Status |
+|---:|---|---|---|---|---|---|
+| 01 | Worship as a Relationship With Allah. | [Manuscript](CHAPTER-01-WORSHIP-AS-A-RELATIONSHIP-WITH-ALLAH.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Worship tree](visuals/CHAPTER-01-WORSHIP-TREE-DIAGRAM.svg) · [Practice audit](visuals/CHAPTER-01-PRACTICE-AUDIT-SHEET.svg) | Initial Urdu editorial draft; all source and review gates open |
+| 02 | The Difference Between Ritual and Spiritual Meaning. | — | — | — | — | Planned — outline only |
+| 03 | Developing Khushu in Salah. | — | — | — | — | Planned — outline only |
+| 04 | The Spiritual Meaning of Fasting. | — | — | — | — | Planned — outline only |
+| 05 | Dua: Supplication and Dependence on Allah. | — | — | — | — | Planned — outline only |
+| 06 | Dhikr and Remembrance. | — | — | — | — | Planned — outline only |
+| 07 | Qur'an Recitation and Reflection. | — | — | — | — | Planned — outline only |
+| 08 | Night Worship and Personal Devotion. | — | — | — | — | Planned — outline only |
+| 09 | Gratitude and Consistency. | — | — | — | — | Planned — outline only |
+| 10 | Worship During Difficult Times. | — | — | — | — | Planned — outline only |
+| 11 | Balancing Worship, Family and Work. | — | — | — | — | Planned — outline only |
+| 12 | Building a Sustainable Worship Routine. | — | — | — | — | Planned — outline only |
+
+## Status and review note
+
+A listed manuscript is an initial draft, not evidence of source verification, scholarly approval, educational approval, safeguarding approval or publication clearance. Chapter 01's three Qur'anic locators remain UNVERIFIED pending exact printed Mushaf, translation and tafsir collation. The teacher answer key and visuals are also initial drafts and require the review gates recorded in the source register and course outline document.
+
+## Folder structure
+
+- `../chapter-outlines/` — authoritative chapter plans.
+- `answer-keys/` — separate teacher answer keys.
+- `source-registers/` — chapter-specific source and verification records.
+- `visuals/` — original non-depictive SVG diagrams and learning aids.
