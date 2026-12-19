@@ -56,7 +56,7 @@
 | Prerequisites | A02 and B01 |
 | Primary discipline | Youth Tarbiyah and personal development |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Initial editorial production underway — Chapter 01 of 12 has an initial package; source collation and reviews pending |
+| Current production state | Initial editorial packages committed for Chapters 01–12 of 12; source collation and human review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -1076,7 +1076,7 @@ Why it belongs here: the chapter carries its part's purpose — take on worship,
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — Growing Into Responsible Adulthood (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first editorial package committed; source collation and human review pending.
 
 **Educational purpose**
 
@@ -1348,3 +1348,5 @@ Current production state of this course: Initial editorial production underway �
 
 
 **Chapter 11 production note — 19 December 2026:** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Digital Identity Audit Sheet; Comparison Antidote Card) are committed. The chapter follows the approved three-topic sequence: online self and digital footprint; comparison, curated lives and gratitude; and a dignified identity expressed through truthful, purposeful posts and optional digital resets. The profile audit is private, optional and can use a fictional profile; no account details, passwords, screenshots or private messages are required. A pseudonym may protect privacy or safety, while anonymity does not excuse harmful conduct. Detailed adab remains with B02; platform mechanics, privacy/security and digital wellbeing remain with D05. All Qur'anic, Hadith, classical and contemporary educational leads remain UNVERIFIED pending printed-source collation and qualified human review. B05 progress is **11/12** initial packages; **22/24** planned visuals. **Next: Chapter 12 — Preparing for Responsible Adulthood.**
+
+**Chapter 12 production note — 19 December 2026:** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Readiness Rubric; Covenant Template) are committed. The chapter follows the approved topics: a five-domain readiness plan; flexible five-year milestones; identification of safe mentors and companions; self-governance, family/community contribution and lifelong learning; and a private revisable covenant with the road ahead to School C. It also points toward B04 — Worship and Spiritual Discipline. The mentor witness is conditional on consent and safeguarding, not a graded requirement. The closing du'a is not supplied as a prescribed or Prophetic formula without a verified source. All Qur'anic, Hadith, classical and developmental source leads remain UNVERIFIED pending printed-source collation and qualified review. B05 progress is **12/12** initial packages; **24/24** planned visuals. D-03 and D-04 remain owner decisions. **Next phase:** source collation and multidisciplinary review, not another chapter in this twelve-chapter outline.
