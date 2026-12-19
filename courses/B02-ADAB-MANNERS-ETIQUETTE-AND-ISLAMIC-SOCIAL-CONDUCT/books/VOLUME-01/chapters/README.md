@@ -1,7 +1,7 @@
 # B02 — Volume I Chapter Index
 ## The Art of Adab: How a Muslim Lives, Learns and Interacts
 
-**Status:** Chapters 01–09 have initial Urdu editorial packages. Chapters 10–13 remain at approved-outline stage. Printed-source collation and all review gates remain open.
+**Status:** Chapters 01–10 have initial Urdu editorial packages. Chapters 11–13 remain at approved-outline stage. Printed-source collation and all review gates remain open.
 
 | Chapter | Catalogue title | Manuscript | Teacher answer key | Source register | Status |
 |---|---|---|---|---|---|
@@ -14,7 +14,7 @@
 | 07 | Speaking, Listening and Communication | [Manuscript](CHAPTER-07-SPEAKING-LISTENING-AND-COMMUNICATION.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | First Urdu editorial draft |
 | 08 | Eating, Drinking and Cleanliness | [Manuscript](CHAPTER-08-EATING-DRINKING-AND-CLEANLINESS.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | First Urdu editorial draft |
 | 09 | Visiting, Greeting and Hospitality | [Manuscript](CHAPTER-09-VISITING-GREETING-AND-HOSPITALITY.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | First Urdu editorial draft |
-| 10 | Neighbourhood and Community Manners | — | — | — | Outline only |
+| 10 | Neighbourhood and Community Manners | [Manuscript](CHAPTER-10-NEIGHBOURHOOD-AND-COMMUNITY-MANNERS.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | First Urdu editorial draft |
 | 11 | Public Behaviour and Shared Spaces | — | — | — | Outline only |
 | 12 | Online Etiquette and Digital Communication | — | — | — | Outline only |
 | 13 | Respecting Differences and Human Dignity | — | — | — | Outline only |
@@ -64,7 +64,7 @@
 - [Visiting flowchart](visuals/CHAPTER-09-VISITING-FLOWCHART.svg)
 - [Hospitality checklist](visuals/CHAPTER-09-HOSPITALITY-CHECKLIST.svg)
 
-## Governing planning documents
+## Chapter 10 visuals\n\n- [Neighbour map worksheet](visuals/CHAPTER-10-NEIGHBOUR-MAP-WORKSHEET.svg)\n- [Weekly kindness tracker](visuals/CHAPTER-10-KINDNESS-TRACKER.svg)\n\n## Governing planning documents
 
 - [Consolidated course outline document](../../../course_outline_document.md)
 - [Course architecture](../../../COURSE-ARCHITECTURE_v1.0.md)
