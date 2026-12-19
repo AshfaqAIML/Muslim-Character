@@ -44,7 +44,7 @@ Chapter 05's five files are initial editorial resources. Qur'anic, Hadith, class
 
 ## Chapter 06 package and review note
 
-Chapter 06's five files are initial editorial resources. Qur'anic, Hadith and Hanafi-fiqh source leads remain UNVERIFIED pending selected printed-source collation and qualified review. The Bukhari 6382 / 1166 references are recorded as alternate numbering locators for the istikhara report, not as separate narrations, pending print-edition reconciliation. The decision worksheet is optional and private; personal relationship, financial, medical, family or legal decisions must not be demanded. Istikhara is not presented as a dream requirement, an investigation substitute or a way to make a prohibited option permissible.
+Chapter 06's five files are initial editorial resources. Qur'anic, Hadith and Hanafi-fiqh source leads remain UNVERIFIED pending selected printed-source collation and qualified review. Bukhari 6382 (Kitab al-Da'awat) and 1166 (Kitab al-Tahajjud) are recorded as two separate placements/routes of Jabir's core istikhara teaching, with different chain entry points and wording variants; they are not merely alternate numbers. Print-edition reconciliation remains pending. The decision worksheet is optional and private; personal relationship, financial, medical, family or legal decisions must not be demanded. Istikhara is not presented as a dream requirement, an investigation substitute or a way to make a prohibited option permissible.
 
 ## Folder structure
 
