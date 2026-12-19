@@ -12,7 +12,8 @@
 | 03 | طہارت: پاکی اور صفائی | [باب 03](CHAPTER-03-TAHARAH-PURIFICATION-AND-CLEANLINESS.md) | [جوابی کلید](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [ماخذی رجسٹر](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [پانی کا تحقیقی نقشہ](visuals/CHAPTER-03-WATER-CATEGORIES-RESEARCH-MAP.svg) · [سوال کی جانچ](visuals/CHAPTER-03-PURITY-QUESTION-CHECKLIST.svg) |
 | 04 | وضو اور اس کے احکام | [باب 04](CHAPTER-04-WUDU-AND-ITS-RULES.md) | [جوابی کلید](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [ماخذی رجسٹر](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [وضو کے مراحل](visuals/CHAPTER-04-WUDU-STEPS-POSTER.svg) · [نواقض کی فہرست](visuals/CHAPTER-04-WUDU-NULLIFIERS-CHECKLIST.svg) |
 | 05 | غسل اور دیگر ضروریاتِ طہارت | [باب 05](CHAPTER-05-GHUSL-AND-OTHER-PURIFICATION-REQUIREMENTS.md) | [جوابی کلید](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [ماخذی رجسٹر](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [غسل و تیمم خاکہ](visuals/CHAPTER-05-GHUSL-TAYAMMUM-DECISION-FLOW.svg) · [آسانی کارڈ](visuals/CHAPTER-05-FACILITATION-PRINCIPLES-CARD.svg) |
-\n| 06 | نماز: مقصد، شرائط اور فرائض | [باب 06](CHAPTER-06-SALAH-PURPOSE-CONDITIONS-AND-OBLIGATIONS.md) | [جوابی کلید](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [ماخذی رجسٹر](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [نماز کا ڈھانچہ](visuals/CHAPTER-06-PRAYER-ANATOMY-DIAGRAM.svg) · [شرائط و واجبات چیک لسٹ](visuals/CHAPTER-06-CONDITIONS-OBLIGATIONS-CHECKLIST.svg) |
+
+| 06 | نماز: مقصد، شرائط اور فرائض | [باب 06](CHAPTER-06-SALAH-PURPOSE-CONDITIONS-AND-OBLIGATIONS.md) | [جوابی کلید](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [ماخذی رجسٹر](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [نماز کا ڈھانچہ](visuals/CHAPTER-06-PRAYER-ANATOMY-DIAGRAM.svg) · [شرائط و واجبات چیک لسٹ](visuals/CHAPTER-06-CONDITIONS-OBLIGATIONS-CHECKLIST.svg) |
 | 07 | روزانہ نماز اور جماعت | ابھی شروع نہیں | — | — | — |
 | 08 | جمعہ، عیدین اور دیگر نمازیں | ابھی شروع نہیں | — | — | — |
 
