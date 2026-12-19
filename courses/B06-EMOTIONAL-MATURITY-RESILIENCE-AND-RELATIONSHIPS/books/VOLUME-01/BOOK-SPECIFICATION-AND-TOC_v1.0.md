@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial editorial production underway.** Chapters 01–05 have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and ten original SVG visuals. Chapters 06–12 remain outline-only. Source collation and all scholarly, psychological/educational, editorial, accessibility and safeguarding gates remain open; nothing is approved or publication-ready.
+**Status: Initial editorial production underway.** Chapters 01–06 have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and twelve original SVG visuals. Chapters 07–12 remain outline-only. Source collation and all scholarly, psychological/educational, editorial, accessibility and safeguarding gates remain open; nothing is approved or publication-ready.
 
 ## Book Identity
 
@@ -106,3 +106,14 @@ Chapter 01 now has its Urdu-first manuscript, separate teacher answer key, preli
 ### Chapter 02 — The Heart, Mind and Human Conduct
 
 Chapter 02 now has its Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Heart-Mind-Body Diagram; Pause Practice Card). At the time of the Chapter 02 update, B06 first-draft coverage was **2/12 chapter packages and 4/24 visuals**. The manuscript presents qalb, reason and body as a limited educational model, not an anatomical claim or a single consensus account across Islamic scholarship. The heart narration is retained in its lawful/unlawful/doubtful context. The Sunnah supplication is paraphrased by meaning only; the register records 2654/2655 online numbering variation pending the selected print edition. All sources remain UNVERIFIED; specialist scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions.
+
+
+### Chapter 06 — Self-Respect and Healthy Boundaries
+
+**Initial editorial package committed — 19 December 2026:** Chapter 06 — *Self-Respect and Healthy Boundaries* — now has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals (Boundary Ladder Diagram; Boundary Scripts Card). B06 first-draft progress is **6/12 chapter packages and 12/24 planned SVG visuals**. The package follows the approved three-topic outline: human dignity and self-respect versus pride; mutual boundaries around time, body, possessions, privacy and values; and a low-risk response ladder of state, restate, distance and involve. The ladder is a modern teaching framework, not a Prophetic sequence or universal legal procedure. In abuse, threats, coercion, exploitation or a power imbalance, learners are not instructed to confront the person; safety and trusted support take priority. The practical task may use a fictional or low-risk scenario and does not require personal disclosure.
+
+Qur'anic research lead: Al-Isra 17:70. Hadith research leads: Sahih al-Bukhari 10 and 6018; Sahih Muslim 2564a and 2998a,b; Nawawi 40 Hadith 32 (trace to primary sources). Digital discovery locators are recorded in the chapter source register, but every source remains **UNVERIFIED** pending selected printed-edition collation, approved Urdu translation, tafsir/sharh and qualified human review. The current digital service locators are discovery aids only and must be rechecked before publication. B01 (self-respect versus pride) and B06 Chapter 09 (forgiveness without accepting abuse) are cross-referenced without duplicating their full scopes.
+
+The B06 chapter index and course README now link the complete package. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review where religious interpretation is involved, educational/psychological and safeguarding review, Urdu/Arabic proofing, editorial and accessibility checks remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied.
+
+**Next B06 task:** Chapter 07 — *Empathy and Understanding Others*.
