@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">نکاح کے مقاصد اور ذمہ داریاں — Marriage purpose poster</title>
+<desc id="desc">An educational poster presents three Qur'anic concepts—tranquillity, affection and mercy—alongside covenant, responsibility and community support. It uses abstract shapes and contains no depictions of sacred figures.</desc>
+<rect width="1200" height="760" fill="#f7f5ef"/>
+<text x="600" y="62" text-anchor="middle" font-size="36" font-weight="700" fill="#17324d">نکاح: مقصد، عہد اور ذمہ داری</text>
+<text x="600" y="104" text-anchor="middle" font-size="20" fill="#536575">Marriage as an Islamic Institution · C01 / Chapter 01</text>
+<g>
+<rect x="75" y="160" width="320" height="240" rx="24" fill="#e6eef5" stroke="#315b78" stroke-width="3"/>
+<text x="235" y="220" text-anchor="middle" font-size="31" font-weight="700" fill="#24465f">سکون</text>
+<text x="235" y="260" text-anchor="middle" font-size="21" fill="#24465f">اطمینان اور تحفظ</text>
+<text x="235" y="305" text-anchor="middle" font-size="17" fill="#425466">Tranquillity</text>
+<text x="235" y="350" text-anchor="middle" font-size="16" fill="#425466">عزت · امن · بات سننا</text>
+<rect x="440" y="160" width="320" height="240" rx="24" fill="#e5f0e8" stroke="#39735a" stroke-width="3"/>
+<text x="600" y="220" text-anchor="middle" font-size="31" font-weight="700" fill="#24543e">مودّت</text>
+<text x="600" y="260" text-anchor="middle" font-size="21" fill="#24543e">محبت اور خیر خواہی</text>
+<text x="600" y="305" text-anchor="middle" font-size="17" fill="#425466">Affection</text>
+<text x="600" y="350" text-anchor="middle" font-size="16" fill="#425466">توجہ · تعاون · گفتگو</text>
+<rect x="805" y="160" width="320" height="240" rx="24" fill="#f7e9d1" stroke="#9a6a25" stroke-width="3"/>
+<text x="965" y="220" text-anchor="middle" font-size="31" font-weight="700" fill="#6d4b19">رحمت</text>
+<text x="965" y="260" text-anchor="middle" font-size="21" fill="#6d4b19">نرمی اور شفقت</text>
+<text x="965" y="305" text-anchor="middle" font-size="17" fill="#425466">Mercy</text>
+<text x="965" y="350" text-anchor="middle" font-size="16" fill="#425466">انصاف · نرمی · مدد</text>
+</g>
+<path d="M235 420 V455 H965 V420 M600 455 V480" fill="none" stroke="#6c7e8d" stroke-width="4"/>
+<rect x="170" y="490" width="860" height="100" rx="20" fill="#17324d"/>
+<text x="600" y="530" text-anchor="middle" font-size="25" font-weight="700" fill="#ffffff">عقد بھی، مضبوط اخلاقی عہد بھی</text>
+<text x="600" y="565" text-anchor="middle" font-size="18" fill="#e7edf2">حقوق · ذمہ داریاں · رضامندی · باہمی احترام</text>
+<text x="600" y="645" text-anchor="middle" font-size="18" fill="#425466">قرآنی مطالعے کا رہنما: سورۂ روم 30:21 — مکمل متن و تفسیر کی جانچ لازم</text>
+<text x="600" y="690" text-anchor="middle" font-size="16" fill="#536575">یہ تعلیمی خاکہ ہے، فقہی فتویٰ یا ہر شادی کے نتیجے کی ضمانت نہیں۔</text>
+</svg>
