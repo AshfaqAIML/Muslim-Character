@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Private Reflection Page — نجی غور و فکر</title>
+<desc id="desc">A private, optional two-step reflection worksheet. Step one names a low-stakes or fictional hurt and feeling. Step two identifies a safe next step such as time, distance or trusted support. It explicitly says no personal disclosure is required.</desc>
+<rect width="1200" height="900" rx="30" fill="#f8fafc"/>
+<text x="600" y="68" text-anchor="middle" font-family="sans-serif" font-size="42" font-weight="700" fill="#172554">Private Reflection</text>
+<text x="600" y="116" text-anchor="middle" font-family="sans-serif" font-size="31" fill="#334155">نجی غور و فکر — صرف محفوظ ہو تو</text>
+<rect x="85" y="155" width="1030" height="100" rx="20" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/>
+<text x="600" y="198" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#7f1d1d">You may use a fictional example or skip this activity.</text>
+<text x="600" y="230" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#991b1b">فرضی مثال استعمال کریں یا سرگرمی چھوڑ دیں۔ ذاتی واقعہ بتانا لازم نہیں۔</text>
+<g font-family="sans-serif">
+<rect x="100" y="300" width="1000" height="230" rx="24" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<circle cx="165" cy="365" r="36" fill="#1d4ed8"/><text x="165" y="377" text-anchor="middle" font-size="31" font-weight="700" fill="#fff">1</text>
+<text x="230" y="365" font-size="31" font-weight="700" fill="#1e3a8a">Name the event and feeling</text>
+<text x="230" y="415" font-size="27" fill="#1d4ed8">واقعہ اور احساس کو نام دیں</text>
+<text x="150" y="475" font-size="23" fill="#334155">What do I know? What am I feeling? Do not guess another person's motives.</text>
+<path d="M150 500 H1040" stroke="#93c5fd" stroke-width="3"/>
+<rect x="100" y="565" width="1000" height="230" rx="24" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<circle cx="165" cy="630" r="36" fill="#15803d"/><text x="165" y="642" text-anchor="middle" font-size="31" font-weight="700" fill="#fff">2</text>
+<text x="230" y="630" font-size="31" font-weight="700" fill="#14532d">Choose a safe next step</text>
+<text x="230" y="680" font-size="27" fill="#166534">اگلا محفوظ قدم منتخب کریں</text>
+<text x="150" y="740" font-size="23" fill="#334155">Time · Distance · Trusted support · More reflection</text>
+<path d="M150 765 H1040" stroke="#86efac" stroke-width="3"/>
+</g>
+<text x="600" y="850" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#475569">Private notes are not collected, graded or shared.</text>
+</svg>
