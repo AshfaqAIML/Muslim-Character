@@ -1,0 +1,33 @@
+# B02 — Volume I Chapter Index
+## The Art of Adab: How a Muslim Lives, Learns and Interacts
+
+**Status:** Chapter 01 has an initial Urdu editorial package. Chapters 02–13 remain at approved-outline stage. Printed-source collation and all review gates remain open.
+
+| Chapter | Catalogue title | Manuscript | Teacher answer key | Source register | Status |
+|---|---|---|---|---|---|
+| 01 | Understanding Adab | [Manuscript](CHAPTER-01-UNDERSTANDING-ADAB.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | First Urdu editorial draft |
+| 02 | Manners With Allah and His Messenger ﷺ | — | — | — | Outline only |
+| 03 | Respect for the Qur'an | — | — | — | Outline only |
+| 04 | Manners With Parents and Elders | — | — | — | Outline only |
+| 05 | Respect for Teachers and Seeking Knowledge | — | — | — | Outline only |
+| 06 | Manners Between Friends and Classmates | — | — | — | Outline only |
+| 07 | Speaking, Listening and Communication | — | — | — | Outline only |
+| 08 | Eating, Drinking and Cleanliness | — | — | — | Outline only |
+| 09 | Visiting, Greeting and Hospitality | — | — | — | Outline only |
+| 10 | Neighbourhood and Community Manners | — | — | — | Outline only |
+| 11 | Public Behaviour and Shared Spaces | — | — | — | Outline only |
+| 12 | Online Etiquette and Digital Communication | — | — | — | Outline only |
+| 13 | Respecting Differences and Human Dignity | — | — | — | Outline only |
+
+## Chapter 01 visuals
+
+- [Adab map poster](visuals/CHAPTER-01-ADAB-MAP-POSTER.svg)
+- [Personal Adab Charter template](visuals/CHAPTER-01-PERSONAL-ADAB-CHARTER.svg)
+
+## Governing planning documents
+
+- [Consolidated course outline document](../../../course_outline_document.md)
+- [Course architecture](../../../COURSE-ARCHITECTURE_v1.0.md)
+- [Volume I specification and TOC](../BOOK-SPECIFICATION-AND-TOC_v1.0.md)
+
+**Editorial note:** The proposed volume allocation (D-03) and Parts grouping (D-04) remain subject to curriculum-owner approval. No manuscript in this index is scholar-approved or publication-ready.
