@@ -583,7 +583,7 @@ Before each chapter:
 - Scholarly, educational, editorial and safeguarding approvals: not recorded.
 - Publication status: not published.
 
-**Next sequential chapter:** Chapter 05 — *Dua: Supplication and Dependence on Allah.* Chapters 01–04 have initial editorial packages; all source locators remain subject to printed-source collation and qualified review. Follow the source-verification and review controls above and never present a research lead as an established religious claim.
+**Next sequential chapter:** Chapter 06 — *Dhikr and Remembrance.* Chapters 01–05 have initial editorial packages; all source locators remain subject to printed-source collation and qualified review. Follow the source-verification and review controls above and never present a research lead as an established religious claim.
 
 ---
 
