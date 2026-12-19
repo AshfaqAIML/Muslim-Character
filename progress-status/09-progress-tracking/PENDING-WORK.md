@@ -1,3 +1,11 @@
+### B04 — Consolidated course outline completed — 19 December 2026
+
+Created `courses/B04-WORSHIP-AND-SPIRITUAL-DISCIPLINE/course_outline_document.md`. The document consolidates the B04 architecture, one-volume proposal, all 12 exact chapter titles and chapter outlines, source requirements, course boundaries, assessment plan, visual-resource plan, safeguarding rules and chapter-production checklist. The workspace remains at **0/12 chapter manuscripts**; this planning milestone does not count as chapter drafting, source verification, scholarly approval or publication.
+
+Important issues have been explicitly recorded for source and specialist review, including the Qur'anic reference associated with *sahun*, the report about fasting and its reward, the proposed explanations of unanswered du'a, daily adhkar wording, Qur'an recitation reports, night-time descent narration, Hanafi Witr and optional prayers, the regular-deeds report and the proposed "pecking bird" comparison, and the report about three people seeking extreme worship. No unverified wording, grading, translation, edition or page has been supplied. D-03 (volume allocation) and D-04 (parts grouping) remain owner decisions.
+
+**Next B04 task:** Chapter 01 — *Worship as a Relationship With Allah.* Follow the consolidated plan and exact chapter outline; create the manuscript, separate teacher key, preliminary source register and two original non-depictive SVGs only with honest source statuses and the required review flags.
+
 ### B03 — Chapter 14 initial editorial package drafted — 19 December 2026
 
 Committed the final Urdu-first editorial package for **Chapter 14 — Building a Lifelong Programme of Tazkiyah**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Personal Tazkiyah Programme Planner; B03 Course Synthesis Map). B03 first-draft progress: **14/14 (100%)**. This completes the first-draft production pass for all fourteen planned chapters in the current outline.
