@@ -115,3 +115,16 @@ The chapter follows the approved three-topic structure: gratitude's promise, sma
 The practical plan applies only to an optional personal routine; it creates no new obligation and must not reduce or replace obligatory worship. It protects health, sleep, education, work, family responsibilities and privacy. Personal reflection is optional and must not be collected, graded or turned into a devotional streak score. All Qur'anic, Hadith and classical leads remain **UNVERIFIED** pending exact printed-edition collation. Qualified Qur'an/Tafsir, Hadith, Sunni Hanafi/Barelvi scholarly, Urdu/Arabic, educational, accessibility and safeguarding reviews remain open. The two outline source queries require resolution by the curriculum owner and a Hadith specialist.
 
 **Next: B04 Chapter 10 — Worship During Difficult Times.**
+
+
+### B04 — Chapter 10 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 10 — Worship During Difficult Times** to `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Distress Prayers Card; Trial Journal Template). B04 first-draft progress is now **10/12 chapter packages**: ten manuscripts, ten separate teacher answer keys, ten preliminary source registers and twenty SVG visuals.
+
+The chapter follows the approved three-topic scope: worship during difficulty; emergency devotions; and preparation, reflection and support through a trial. Qur'anic locators include al-Baqarah 2:153 and 2:155–157, and al-Anbiya 21:83–84 and 21:87–88. Hadith research leads include Bukhari 6346 (Prophetic supplication at distress), Tirmidhi 3505 (supplication of Dhun-Nun), Tirmidhi 479 (Salat al-Hajah), Tirmidhi 406 / Abu Dawud 1521 (Salat al-Tawbah), Bukhari 2442 and Muslim 2699a (community support). All references remain **UNVERIFIED** pending printed-edition collation.
+
+The manuscript records the disagreement around the specific Salat al-Hajah report: al-Tirmidhi records a Hasan Gharib comment while noting a weakness in the chain; the displayed modern grading and contemporary Hanafi fatwa responses differ. It therefore does not teach a disputed fixed procedure as unanimously established and refers detailed rulings to A08 and the assigned qualified Hanafi/Ahl-e-Sunnat jurist. Salat al-Tawbah is treated separately; its prayer report does not replace sincere repentance, and B03 remains the cross-reference for broader tawbah teaching.
+
+The chapter explicitly states that illness, disability, grief, menstruation, financial difficulty or mental distress must not be treated as proof of weak faith. It does not promise immediate healing or a guaranteed worldly outcome from a particular supplication. It preserves access to treatment, safeguarding, trusted support and emergency help. The trial journal is private and optional. Arabic memorisation material will be inserted only after the selected Mushaf, translation and Hadith editions have been checked. Qualified Tafsir, Hadith, Hanafi/Ahl-e-Sunnat, Urdu/Arabic, educational, accessibility and safeguarding review remains open.
+
+**Next: B04 Chapter 11 — Balancing Worship, Family and Work.**
