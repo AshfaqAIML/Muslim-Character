@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** A02 and B01
 - **Primary discipline:** Youth Tarbiyah and personal development
-- **Course status:** Initial editorial production underway — Chapters 01–06 of 12 have initial editorial packages; source collation and reviews pending
+- **Course status:** Initial editorial production underway — Chapters 01–07 of 12 have initial editorial packages; source collation and reviews pending
 
 ## Course Description
 
@@ -102,3 +102,8 @@ Chapters 01–05 now have initial Urdu-first manuscripts, separate teacher answe
 ## Production status update — 19 December 2026
 
 Chapters 01–06 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and twelve original SVG visuals in total. B05 progress is 6/12 chapter packages. All source leads remain UNVERIFIED and source collation, qualified scholarly review, educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. Next: Chapter 07 — Education and Career Aspirations.
+
+
+## Production status update — 19 December 2026
+
+Chapters 01–07 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and fourteen original SVG visuals in total. B05 progress is **7/12 chapter packages**. Chapter 07 follows its approved scope: learning and student adab; career direction guided by abilities, interests, values, community needs and lawful-livelihood boundaries; and trustworthy competence through long-term learning. Its ten-year plan is flexible, age-adapted and non-coercive. All source leads remain UNVERIFIED; printed-source collation, qualified scholarly review, educational/career-guidance review, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. **Next: Chapter 08 — Personal Discipline and Time Management.**
