@@ -210,4 +210,17 @@ Research leads include Qur'an 18:28, 9:119, 25:27–29 and 43:67; Sahih al-Bukha
 
 Qualified Tafsir/Hadith/Sunni Hanafi-Ahl-e-Sunnat, Urdu/Arabic, educational/developmental, editorial, accessibility and safeguarding review remains open. D-03 and D-04 remain owner decisions. No publication clearance is claimed.
 
-**Next: B05 Chapter 06 — Making Difficult Decisions.** Re-open its exact outline, consolidated B05 plan, source framework, assessment and safeguarding guidance before drafting.
+**Next: B05 Chapter 07 — Education and Career Aspirations.** Re-open its exact outline, consolidated B05 plan, source framework, assessment and safeguarding guidance before drafting.
+
+
+## B05 — Chapter 06 initial editorial package committed — 19 December 2026
+
+Committed **B05 Chapter 06 — Making Difficult Decisions** to main: initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Decision Framework Flowchart; Istikhara Guide Card). B05 first-draft progress is now **6/12 chapter packages**: six manuscripts, six separate teacher keys, six preliminary source registers and twelve SVG visuals. The B05 chapter index, README, Volume I specification, Chapter 06 outline, consolidated chapter outline, course architecture and consolidated course plan have been updated.
+
+The manuscript follows the approved three-topic outline: a decision framework that considers lawful/ethical boundaries, values, consequences and stakeholders before consultation and istikhara; applied career, relationship-boundary and honesty dilemmas; and an explanation of istikhara's purpose, dua meaning and responsible action after it. It does not replace detailed Hanafi fiqh (A08), require private disclosures or present dreams as mandatory signs. It explains that research, consultation and ordinary responsibility continue after istikhara.
+
+Research leads include Qur'an 3:159, 42:38 and 17:36; Sahih al-Bukhari 6382 / alternate 1166 numbering locator for the Jabir istikhara report; and provisional Hanafi fatwa/classical reading leads. The Bukhari numbers are not counted as separate narrations pending selected print-edition reconciliation. All entries remain **UNVERIFIED**. No Arabic dua text or word-for-word translation is included; the dua's meaning is paraphrased as a provisional teaching summary.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir/Hadith/fiqh, Urdu/Arabic, educational/developmental, editorial, accessibility and safeguarding review remains open. D-03 and D-04 remain owner decisions. No publication clearance is claimed.
+
+**Next: B05 Chapter 07 — Education and Career Aspirations.** Re-open its exact outline, consolidated B05 plan, source framework, assessment and safeguarding guidance before drafting.
