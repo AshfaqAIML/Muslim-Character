@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** B01 and B05
 - **Primary discipline:** Islamic ethics and personal wellbeing
-- **Course status:** Initial editorial production underway — Chapters 01–03 of 12 have initial packages; source collation and all human review gates remain open
+- **Course status:** Initial editorial production underway — Chapters 01–04 of 12 have initial packages; source collation and all human review gates remain open
 
 ## Course Description
 
@@ -96,6 +96,10 @@ never declare religious content approved.
 
 Chapter 01 — *Understanding Human Emotions* — now has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Emotion Triangle Diagram; Body Signals Map). B06 first-draft progress is **1/12 chapter packages**. The chapter distinguishes emotion, thought and action; introduces precise, non-shaming emotion vocabulary; and starts a private, low-stakes trigger log. It does not diagnose learners, treat body signals as diagnostic evidence, or require disclosure of personal experiences. Qur'anic, Hadith, classical and psychological leads remain UNVERIFIED pending source and expert review. Educational, psychological, scholarly, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions. **Next: Chapter 02 — The Heart, Mind and Human Conduct.**
 
+
+## Production status update — 19 December 2026
+
+Chapter 04 — *Fear, Hope and Worry* — now has its initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Fear Sorting Table; Control Circle Worksheet). B06 first-draft progress is **4/12 chapter packages and 8/24 visuals**. The chapter follows the three approved topics: protective and unhelpful fear; hope balanced with accountability and sustainable effort; and naming worry, checking evidence, identifying the control circle, du'a and appropriate professional support. It explicitly distinguishes natural fear of genuine danger from the ethical question of letting human intimidation override truth. The “two wings” metaphor is not attributed to a Hadith. Persistent worry is not treated as weak faith or a diagnosis; professional care remains appropriate when needed. The Tele-MANAS 14416 reference is a publication-time verification item. All religious and academic sources remain UNVERIFIED, and scholarly, psychological/educational, Urdu/Arabic, editorial, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions. **Next: Chapter 05 — Grief, Loss and Patience.**
 
 ## Production status update — 19 December 2026
 
