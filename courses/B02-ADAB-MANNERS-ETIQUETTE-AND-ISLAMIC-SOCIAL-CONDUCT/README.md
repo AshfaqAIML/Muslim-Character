@@ -18,7 +18,7 @@ This is the B02 manuscript workspace. The consolidated course outline document a
 - Core textbook: *The Art of Adab: How a Muslim Lives, Learns and Interacts*
 - Planned volumes: 1 · Planned chapters: 13
 - Target age: 7–18 · Prerequisites: None
-- Status: **In progress — Chapters 01–10 first editorial packages committed; 12/13 started**
+- Status: **In progress — Chapters 01–12 first editorial packages committed; 12/13 complete**
 
 ## How to write a chapter here
 
