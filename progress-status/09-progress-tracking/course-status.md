@@ -19,15 +19,13 @@
 | Planned core textbook volumes | 50 | Planned programme scope |
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
-| Manuscript workspaces with chapter drafts | 12 | A03, A05, A06, A07, YE-01, A02, YE-03, YE-04, YE-05, B01, B02 and B04; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 143 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 11 B04 |
-| Separate chapter answer keys | 131 | Includes separate teacher keys for B04 Chapters 01–11; older workspace snapshots may have historical count differences |
-| Chapters not yet drafted in these twelve workspaces | 11 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 14 / 14; B02 has 13 / 13; B04 has 11 / 12 |
+| Manuscript workspaces with chapter drafts | 14 | A03, A05, A06, A07, A08, YE-01, A02, YE-03, YE-04, YE-05, B01, B02, B03 and B04; A03 and YE-03 are paused |
+| Chapter manuscripts across these workspaces | 173 | 10 A03 + 13 A05 + 14 A06 + 16 A07 + 15 A08 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 14 B03 + 11 B04 |
+| Separate chapter answer keys | 173 | One separate teacher key per drafted chapter, verified against the workspaces on 19 December 2026 (includes the B04 Chapters 01–11 keys); B04 is in active drafting, so these counts move with each chapter delivery |
+| Chapters not yet drafted in these fourteen workspaces | 10 | A03 has 10 / 12; YE-05 has 5 / 12; B04 has 11 / 12; the other eleven workspaces hold complete first-draft sets |
 | Books ready for publication | 0 | All draft-bearing workspaces still have open source, scholarly, educational, editorial or publication gates |
 
-<text> </text>
-
-**Important:** The 137 drafted manuscripts represent first-draft work across twelve course/edition workspaces; draft counts do not imply source verification, scholarly approval or publication readiness.
+**Important:** The 173 drafted manuscripts represent first-draft work across fourteen course/edition workspaces; draft counts do not imply source verification, scholarly approval or publication readiness.
 
 ---
 
