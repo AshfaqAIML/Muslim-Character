@@ -101,3 +101,8 @@ Chapter 06 — Making Difficult Decisions — has an initial Urdu-first manuscri
 ## Production status update — 19 December 2026
 
 Chapter 07 — Education and Career Aspirations — has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. Volume I first-draft coverage is **7/12 chapter packages and 14/24 visuals**. The ten-year education/career plan is flexible and adapted to learners aged 11–25; no learner must disclose private finances, family circumstances or uncertainty. All Qur'anic, Hadith and classical/academic source leads remain UNVERIFIED pending selected printed-source collation and qualified review. Educational/career-guidance, scholarly, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. D-03 and D-04 remain owner decisions. This is not scholarly approval or publication clearance.
+
+
+### Chapter 08 — Personal Discipline and Time Management
+
+Chapter 08 now has its initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. B05 Volume I first-draft coverage is **8/12 chapter packages and 16/24 visuals**. The chapter teaches time as a trust, a realistic weekly system around prayer anchors, focus/rest balance and flexible habit formation. The planner is adaptable; the tracker is optional and not a religious scorecard. All religious source leads remain UNVERIFIED pending printed-edition collation and qualified scholarly review. Educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. This is not scholarly approval or publication clearance.
