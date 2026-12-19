@@ -993,7 +993,7 @@ Why it belongs here: the chapter carries its part's purpose — take on worship,
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — Growing Into Responsible Adulthood (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first editorial package committed on 19 December 2026; source collation and review gates remain open.
 
 **Educational purpose**
 
@@ -1061,9 +1061,9 @@ Why it belongs here: the chapter carries its part's purpose — take on worship,
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals committed: Digital Identity Audit Sheet and Comparison Antidote Card. Both have accessible SVG title/description metadata and Urdu-first labels.
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial Urdu-first manuscript — committed; separate teacher answer key — committed; preliminary source register — committed with all entries UNVERIFIED; two original SVG visuals — committed; printed-source collation — pending; scholarly, educational, editorial, Urdu/Arabic, accessibility and safeguarding review — pending; publication — not approved.
 
 ---
 
@@ -1320,7 +1320,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The contemporary research base for the youth-development chapters is not yet collected or verified. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Initial editorial production underway — Chapters 01–10 of 12 have initial packages (ten manuscripts, ten separate teacher keys, ten preliminary source registers and twenty original SVG visuals). Chapters 11–12 remain outline-only. Printed-source collation, qualified scholarly review, educational review, editorial and Urdu/Arabic review, accessibility, safeguarding and publication gates remain open. Architecture and outlines are planning documents; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
+Current production state of this course: Initial editorial production underway — Chapters 01–11 of 12 have initial packages (eleven manuscripts, eleven separate teacher keys, eleven preliminary source registers and twenty-two original SVG visuals). Chapter 12 remains outline-only. Printed-source collation, qualified scholarly review, educational review, editorial and Urdu/Arabic review, accessibility, safeguarding and publication gates remain open. Architecture and outlines are planning documents; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
 
 ---
 
@@ -1345,3 +1345,6 @@ Current production state of this course: Initial editorial production underway �
 
 
 **Chapter 10 production note — 19 December 2026:** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Independence Ladder; Personal Ledger Template) are committed. The chapter follows the three approved topics: staged independence; self-accountability with a private ledger and monthly review; and gradually assumed financial, family and community responsibilities. It presents independence as a flexible skill shaped by ability and circumstances, not as a fixed age threshold. Respect for parents is distinguished from accepting abuse or unsafe instructions. The ledger is optional and is not a devotional scorecard. Basic budgeting is kept within scope, with detailed Islamic finance referred to D07; detailed worship rulings/practice remain with A08/B04. All Qur'anic, Hadith, classical and contemporary educational leads remain UNVERIFIED pending printed-source collation and qualified human review. B05 progress is **10/12** initial packages; **20/24** planned visuals. **Next: Chapter 11 — Digital Identity and Social Pressure.**
+
+
+**Chapter 11 production note — 19 December 2026:** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Digital Identity Audit Sheet; Comparison Antidote Card) are committed. The chapter follows the approved three-topic sequence: online self and digital footprint; comparison, curated lives and gratitude; and a dignified identity expressed through truthful, purposeful posts and optional digital resets. The profile audit is private, optional and can use a fictional profile; no account details, passwords, screenshots or private messages are required. A pseudonym may protect privacy or safety, while anonymity does not excuse harmful conduct. Detailed adab remains with B02; platform mechanics, privacy/security and digital wellbeing remain with D05. All Qur'anic, Hadith, classical and contemporary educational leads remain UNVERIFIED pending printed-source collation and qualified human review. B05 progress is **11/12** initial packages; **22/24** planned visuals. **Next: Chapter 12 — Preparing for Responsible Adulthood.**
