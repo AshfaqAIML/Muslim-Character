@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">کمیونٹی ساز عمل کا منصوبہ</title>
+<desc id="desc">Four connected steps: welcome, check in with consent, include, and connect to appropriate help. A final panel asks the learner to choose one feasible action and calendar a date.</desc>
+<rect width="1200" height="760" fill="#fbf7f0"/>
+<text x="600" y="62" text-anchor="middle" font-size="34" font-weight="700" fill="#243b32">کمیونٹی ساز عمل کا منصوبہ</text>
+<text x="600" y="102" text-anchor="middle" font-size="20" fill="#53675c">ایک چھوٹا، باوقار اور محفوظ قدم</text>
+<g stroke="#789184" stroke-width="5" fill="none"><path d="M260 270 H940"/><path d="M940 270 V440 H260"/></g>
+<g>
+<rect x="85" y="170" width="250" height="190" rx="22" fill="#e3efe7" stroke="#39735a" stroke-width="3"/>
+<text x="210" y="225" text-anchor="middle" font-size="27" font-weight="700" fill="#24543e">استقبال</text><text x="210" y="270" text-anchor="middle" font-size="18" fill="#243b32">سلام، تعارف، جگہ</text><text x="210" y="305" text-anchor="middle" font-size="16" fill="#243b32">Welcome</text>
+<rect x="365" y="170" width="250" height="190" rx="22" fill="#e9edf5" stroke="#486b9a" stroke-width="3"/>
+<text x="490" y="225" text-anchor="middle" font-size="27" font-weight="700" fill="#29466d">خیریت</text><text x="490" y="270" text-anchor="middle" font-size="18" fill="#243b32">رضامندی سے پوچھیں</text><text x="490" y="305" text-anchor="middle" font-size="16" fill="#243b32">Check in</text>
+<rect x="645" y="170" width="250" height="190" rx="22" fill="#f7e9cc" stroke="#9a6a25" stroke-width="3"/>
+<text x="770" y="225" text-anchor="middle" font-size="27" font-weight="700" fill="#6d4b19">شمولیت</text><text x="770" y="270" text-anchor="middle" font-size="18" fill="#243b32">عزت اور رسائی</text><text x="770" y="305" text-anchor="middle" font-size="16" fill="#243b32">Include</text>
+<rect x="925" y="170" width="190" height="190" rx="22" fill="#f1e4e9" stroke="#98536a" stroke-width="3"/>
+<text x="1020" y="225" text-anchor="middle" font-size="25" font-weight="700" fill="#71384c">رہنمائی</text><text x="1020" y="270" text-anchor="middle" font-size="17" fill="#243b32">مناسب مدد</text><text x="1020" y="305" text-anchor="middle" font-size="15" fill="#243b32">Connect</text>
+</g>
+<rect x="130" y="475" width="940" height="190" rx="24" fill="#243b32"/>
+<text x="600" y="525" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">اس ماہ میرا ایک عمل</text>
+<text x="600" y="570" text-anchor="middle" font-size="20" fill="#ffffff">کیا؟  ____________________    کب؟  ____________________</text>
+<text x="600" y="615" text-anchor="middle" font-size="17" fill="#e4eee8">اپنی استطاعت، رضامندی، رازداری اور محفوظ حدود کا خیال رکھیں۔</text>
+<text x="600" y="710" text-anchor="middle" font-size="16" fill="#53675c">خطرے یا استحصال میں خود تفتیش نہ کریں؛ مناسب حفاظتی مدد حاصل کریں۔</text>
+</svg>
