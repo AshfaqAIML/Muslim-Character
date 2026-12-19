@@ -26,6 +26,11 @@ This document records work that remains open. A task is not complete merely beca
 
 ---
 
+
+### B01 — Chapter 14 completed — 19 December 2026
+
+Committed the first Urdu editorial package for **Building Good Character Through Daily Practice**: manuscript, separate teacher answer key, preliminary source register, twelve-month character plan SVG and quarterly character review SVG. Updated the course README, Volume I chapter index and central course-status dashboard. B01 first-draft progress is now **14/14**: 14 manuscripts, 14 answer keys and 28 SVG visuals. The chapter synthesises the course into a practical plan while protecting consent, privacy, safeguarding and the distinction between practical self-review and spiritual worth. No unverified Qur'anic/Hadith quotation, dua wording, number, grading, attribution or page reference is asserted. Printed-edition collation and qualified scholarly, Urdu/Arabic, educational, accessibility and safeguarding review remain pending. **B01 first-draft cycle complete; review and source-verification phase remains open.**
+
 ## A08 — Hanafi Fiqh: Worship and Everyday Muslim Practice
 
 **Folder:** `../../courses/A08-HANAFI-FIQH-WORSHIP-AND-EVERYDAY-MUSLIM-PRACTICE/`  
@@ -472,11 +477,11 @@ Chapter 13 — *The Opening of Makkah* — first Urdu editorial manuscript, sepa
 ## B01 — Akhlaq: The Islamic Science of Good Character
 
 **Workspace:** `courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/`  
-**Current position:** Chapters 01–13 have initial Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. The consolidated `course_outline_document.md` and Volume I chapter index are maintained. First-draft progress: **13/14**. None of these drafts is scholar-approved or publication-ready.
+**Current position:** Chapters 01–14 have initial Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. The consolidated `course_outline_document.md` and Volume I chapter index are maintained. First-draft progress: **14/14**. None of these drafts is scholar-approved or publication-ready.
 
 | ID | Pending task | Status | Completion evidence |
 |---|---|---|---|
-| B01-01 | Complete first-draft packages for Chapters 06–14, one chapter at a time, following the authoritative outlines. | IN PROGRESS — 13/14 | Chapters 01–13 have manuscript, separate teacher key, preliminary source register and two original non-depictive SVG visuals each; Chapter 14 remains. |
+| B01-01 | Complete first-draft packages for Chapters 01–14, following the authoritative outlines. | COMPLETE — 14/14 FIRST DRAFTS | All fourteen chapters have manuscript, separate teacher key, preliminary source register and two original non-depictive SVG visuals each; Chapter 14 package committed and read-back verification pending. This is not scholarly approval or publication readiness. |
 | B01-02 | Select and record exact printed editions for the Qur'an, Kanz-ul-Iman, Hadith collections and classical Akhlaq works used. | BLOCKED — EDITION DETAILS REQUIRED | Publisher, editor/muhaqqiq, printing, edition, year, volumes and page-level inspection record. |
 | B01-03 | Verify every Qur'anic passage, translation and tafsir context used in the manuscript. | OPEN | Selected Mushaf and translation edition; checked Arabic, translation and context record. |
 | B01-04 | Select and verify any Hadith reports before adding quotations or numbers. | OPEN | Collection, book/chapter, edition-specific number, Arabic matn, narrator, grading authority, commentary and reviewer. |
