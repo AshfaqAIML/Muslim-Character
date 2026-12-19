@@ -81,3 +81,8 @@ This is the only planned core volume of the course.
 ## Volume Boundary Proposal
 
 The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+
+
+## Chapter 01 production update — 20 December 2026
+
+Chapter 01 — *Marriage as an Islamic Institution* — now has an initial five-file editorial package: Urdu-first manuscript, separate teacher answer key, preliminary source register, Marriage Purpose Poster SVG and Vision Statement Template SVG. Its three approved topics are preserved: the Qur'anic vision; covenant and community; and today's anxieties. Qur'anic references are research leads rather than unverified quotations. The commonly circulated “half the deen” phrase is flagged for report-specific authentication, not presented as an established Hadith. No detailed marriage ruling is issued. Consent, privacy, safeguarding and specialist Hanafi/legal review are explicit. The personal vision exercise is optional and private. All sources remain UNVERIFIED; D-03 and D-04 remain open.
