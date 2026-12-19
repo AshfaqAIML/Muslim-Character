@@ -2,7 +2,7 @@
 
 **Book:** *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*  
 **Course:** B06 — Emotional Maturity, Resilience and Relationships  
-**Status:** Chapters 01–06 have initial editorial packages. Chapters 07–12 remain planned. Source collation and all qualified human review gates remain open.
+**Status:** Chapters 01–07 have initial editorial packages. Chapters 08–12 remain planned. Source collation and all qualified human review gates remain open.
 
 | Chapter | Official title | Outline | Manuscript | Teacher answer key | Preliminary source register | Visual resources | Status |
 |---:|---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@
 | 04 | Fear, Hope and Worry | [Outline](../chapter-outlines/CHAPTER-04-OUTLINE.md) | [Manuscript](CHAPTER-04-FEAR-HOPE-AND-WORRY.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Fear sorting table](visuals/CHAPTER-04-FEAR-SORTING-TABLE.svg) · [Control circle worksheet](visuals/CHAPTER-04-CONTROL-CIRCLE-WORKSHEET.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 05 | Grief, Loss and Patience | [Outline](../chapter-outlines/CHAPTER-05-OUTLINE.md) | [Manuscript](CHAPTER-05-GRIEF-LOSS-AND-PATIENCE.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Mourning path map](visuals/CHAPTER-05-MOURNING-PATH-MAP.svg) · [Support presence guide](visuals/CHAPTER-05-SUPPORT-PRESENCE-GUIDE.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 06 | Self-Respect and Healthy Boundaries | [Outline](../chapter-outlines/CHAPTER-06-OUTLINE.md) | [Manuscript](CHAPTER-06-SELF-RESPECT-AND-HEALTHY-BOUNDARIES.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Boundary ladder](visuals/CHAPTER-06-BOUNDARY-LADDER-DIAGRAM.svg) · [Boundary scripts](visuals/CHAPTER-06-BOUNDARY-SCRIPTS-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 07 | Empathy and Understanding Others | [Outline](../chapter-outlines/CHAPTER-07-OUTLINE.md) | — | — | — | — | Planned — outline only |
+| 07 | Empathy and Understanding Others | [Outline](../chapter-outlines/CHAPTER-07-OUTLINE.md) | [Manuscript](CHAPTER-07-EMPATHY-AND-UNDERSTANDING-OTHERS.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Three-lens card](visuals/CHAPTER-07-EMPATHY-THREE-LENS-CARD.svg) · [Perspective worksheet](visuals/CHAPTER-07-PERSPECTIVE-WORKSHEET.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 08 | Communication and Conflict Resolution | [Outline](../chapter-outlines/CHAPTER-08-OUTLINE.md) | — | — | — | — | Planned — outline only |
 | 09 | Forgiveness Without Accepting Abuse | [Outline](../chapter-outlines/CHAPTER-09-OUTLINE.md) | — | — | — | — | Planned — outline only |
 | 10 | Resilience and Seeking Support | [Outline](../chapter-outlines/CHAPTER-10-OUTLINE.md) | — | — | — | — | Planned — outline only |
@@ -65,3 +65,14 @@ This initial package distinguishes dignity from arrogance, teaches mutual bounda
 
 
 **B06 progress:** 6/12 initial chapter packages; 12/24 planned SVG visuals. Chapter 06 is an initial editorial draft only. All source entries remain UNVERIFIED and all qualified review gates remain open. **Next: Chapter 07 — Empathy and Understanding Others.**
+
+
+### B06 — Chapter 07 initial editorial package committed — 19 December 2026
+
+Chapter 07 — *Empathy and Understanding Others* — now has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Empathy Three-Lens Card; Perspective Worksheet). B06 first-draft progress is **7/12 chapter packages and 14/24 planned SVG visuals**. The package follows the approved three-topic outline: Prophetic attentiveness (including the Abu Umayr report as a source lead), the Ansar's preference of others in Qur'an 59:9, and empathy toward difficult people without approving wrongdoing. The three-step “know, feel, act” model and three-lens exercise are modern teaching frameworks, not Prophetic formulas. The Qur'anic verse is treated in its historical context and not as a demand for self-neglect. Empathy does not require agreement, forgiveness, reconciliation, continued access or tolerating abuse. The applied exercise can use a fictional or low-risk scenario and does not require personal disclosure.
+
+Source leads include Qur'an 59:9; Sahih al-Bukhari 6129; and Sunan Abi Dawud 4969 (related Abu Umayr report). Digital locators are discovery aids only. Every source remains **UNVERIFIED** pending selected printed-edition collation, approved Urdu translation, tafsir/sharh, Hadith grading/context and qualified human review. The source register explicitly flags the need to verify whether the child's sadness is stated in the report variant or commentary before presenting that detail as explicit wording.
+
+The B06 chapter index, course README, consolidated chapter outline, course outline document, architecture, book specification, pending-work record and central progress dashboard have been updated. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, educational/psychological review, Urdu/Arabic proofreading, editorial, accessibility and safeguarding checks remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied.
+
+**Next B06 task:** Chapter 08 — *Communication and Conflict Resolution*.
