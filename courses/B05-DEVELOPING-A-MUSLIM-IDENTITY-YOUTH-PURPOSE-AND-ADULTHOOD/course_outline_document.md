@@ -401,20 +401,20 @@ A package is an initial editorial draft only after its files exist and have been
 
 ## Initial B05 production state
 
-Current production state after Chapter 06 package creation:
+Current production state after Chapter 09 package creation:
 
 - Course architecture: present.
 - Volume specification: present.
 - Individual chapter outlines: 12 / 12 present.
 - Consolidated course outline document: present and maintained.
-- Chapter manuscripts: 6 / 12.
-- Separate teacher answer keys: 6 / 12.
-- Preliminary chapter source registers: 6 / 12; all entries UNVERIFIED.
-- Original SVG visuals: 12 / 24.
-- Chapter 01–06 outlines, course README and chapter index: updated.
+- Chapter manuscripts: 9 / 12.
+- Separate teacher answer keys: 9 / 12.
+- Preliminary chapter source registers: 9 / 12; all entries UNVERIFIED.
+- Original SVG visuals: 18 / 24.
+- Chapter 01–09 outlines, course README and chapter index: updated.
 - Source collation and all human review gates: pending.
 
-The initial B05 production sequence has now reached Chapter 08. **Next authorised production task:** B05 — Chapter 09, *Failure, Patience and Growth.* Re-open its exact outline, source framework, assessment and safeguarding guidance before drafting.
+The initial B05 production sequence has now reached Chapter 09. **Next authorised production task:** B05 — Chapter 10, *Independence and Accountability.*
 
 
 ## Chapter 02 implementation update — 19 December 2026
@@ -482,3 +482,17 @@ Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir/Hadith, D07 Islamic-economics/fiqh, 
 ## Chapter 08 implementation record — 19 December 2026
 
 Chapter 08 — *Personal Discipline and Time Management* — now has its initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Weekly Time-Block Planner; Optional Habit Tracker). The manuscript follows the approved scope: time as a trust, health and free time, Surah al-'Asr, practical weekly systems anchored by local prayer times, focus/rest balance, and habit architecture without streak legalism. It does not present productivity as constant busyness, create devotional counts or score sincerity. All Qur'anic, Hadith and classical entries remain **UNVERIFIED** pending selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir/Hadith, educational, editorial, Urdu/Arabic, accessibility and safeguarding review. B05 package count: **8/12**; sixteen SVG visuals. D-03/D-04 remain owner decisions. **Next: Chapter 09 — Failure, Patience and Growth.**
+
+
+
+## B05 — Chapter 09 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 09 — Failure, Patience and Growth** to the main branch: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Resilience Cycle Diagram; Failure Journal Template). B05 first-draft progress is now **9/12 chapter packages**: nine manuscripts, nine separate teacher keys, nine preliminary source registers and eighteen original SVG visuals.
+
+The manuscript follows the approved three-topic outline: the Islamic frame for hardship and loss; immediate resilience responses, fair review and an adjusted plan with tawakkul; and lessons, skills and supportive ways to encourage someone after a setback. It avoids treating failure as a person's worth, blaming a victim, or describing illness and adversity as proof of divine punishment. In discussing Prophetic narratives, it uses the wording **trials, grief, supplication, patience and return to Allah** rather than implying moral failure by Prophets. The Ka'b ibn Malik account is treated as a specific historical event, not as permission for classroom ostracism or public humiliation. The failure journal is optional and private; fictional examples are acceptable.
+
+Research leads include Qur'an 2:155–157, 3:159, 12:83–87, 21:83–84, 37:139–148 and 94:5–6; Bukhari 5640, 5641–5642 and 4418; and Muslim 2999 and 2769a–c. The Bukhari 5640 placement is kept distinct from 5641–5642; the Ka'b narrative's Bukhari and Muslim routes remain separate. All entries remain **UNVERIFIED** pending selected printed-source collation, Urdu translation/tafsir checks, numbering reconciliation and qualified review. Contemporary resilience research is listed as an educational lead, not a religious proof.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat Aqidah, Tafsir and Hadith review, educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. The chapter does not replace medical, mental-health, legal or emergency support. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance.
+
+**Next: B05 Chapter 10 — Independence and Accountability.**
