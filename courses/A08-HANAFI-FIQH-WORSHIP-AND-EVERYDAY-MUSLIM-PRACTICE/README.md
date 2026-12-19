@@ -2,16 +2,16 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A08
 
-This is the A08 course architecture workspace. **First-draft production is underway.** Volume I Chapters 01–08 now have first Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. These are drafts only; no chapter has been approved by qualified scholars.
+This is the A08 course architecture workspace. **First-draft production is underway.** Volume I Chapters 01–08 and Volume II Chapters 09–11 now have first Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. These are drafts only; no chapter has been approved by qualified scholars.
 
 ## Documents
 
-- [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps\n- [Consolidated course outline document](course_outline_document.md) — planning record and Chapter 08 scope
+- [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps\n- [Consolidated course outline document](course_outline_document.md) — planning record and chapter-by-chapter scope through Chapter 11
 - Volume specifications and chapter outlines:
 
 - [Volume I — Taharah and Salah](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (8 planned chapters; Chapters 01–08 first Urdu editorial drafts with separate keys, source registers and two SVGs each — review pending)
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
-- [Volume II — Fasting, Zakat and Hajj](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 09–10 first Urdu draft packages complete; Chapter 11 outline-only)
+- [Volume II — Fasting, Zakat and Hajj](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 09–11 first Urdu draft packages complete; specialist review pending)
 - [Volume III — Everyday Fiqh and applied questions](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (4 chapter outlines)
 
 ## Quick facts
