@@ -407,11 +407,20 @@ Current production state after Chapter 01 package creation:
 - Volume specification: present.
 - Individual chapter outlines: 12 / 12 present.
 - Consolidated course outline document: present and maintained.
-- Chapter manuscripts: 1 / 12.
-- Separate teacher answer keys: 1 / 12.
-- Preliminary chapter source registers: 1 / 12; all entries UNVERIFIED.
-- Original SVG visuals: 2 / 24.
-- Chapter 01 outline, course README and chapter index: updated.
+- Chapter manuscripts: 2 / 12.
+- Separate teacher answer keys: 2 / 12.
+- Preliminary chapter source registers: 2 / 12; all entries UNVERIFIED.
+- Original SVG visuals: 4 / 24.
+- Chapter 01–02 outlines, course README and chapter index: updated.
 - Source collation and all human review gates: pending.
 
-**Next authorised production task:** B05 — Chapter 02, *Human Purpose and Personal Responsibility.* Re-open its exact outline, source framework and cross-course boundaries before drafting.
+**Next authorised production task:** B05 — Chapter 03, *Belonging to the Ummah.* Re-open its exact outline, source framework and cross-course boundaries before drafting.
+
+
+## Chapter 02 implementation update — 19 December 2026
+
+Chapter 02 — *Human Purpose and Personal Responsibility* — now has its initial Urdu-first manuscript, separate teacher answer key, preliminary source register, Purpose-to-Mission Ladder SVG and Goals Worksheet SVG committed to `main`. B05's initial editorial package count is **2/12**: two manuscripts, two separate teacher answer keys, two preliminary source registers and four visuals.
+
+The manuscript follows the approved three-topic outline: worship, amanah and the test of deeds; translating purpose into a personal mission, gifts and near-/long-term goals; and responsible action within the limits of human agency and divine decree. It distinguishes the direct wording of Qur'an 51:56 (worship) from the broader pedagogical theme of knowing Allah; it does not present “knowing” as a literal phrase in the verse. The treatment of amanah (33:72), khalifah (2:30), the test of deeds (67:2), and capacity/accountability (2:286) remains explicitly subject to tafsir and scholarly review. The responsibility section avoids blaming people for abuse, illness, disability, injustice or circumstances outside their control. The personal mission and goals task is flexible, private and not a new religious obligation.
+
+Chapter 02 source leads: Qur'an 51:56, 2:30, 33:72, 67:2 and 2:286; Sahih al-Bukhari 893 (online locator). Every entry remains UNVERIFIED pending selected print-edition collation and qualified Tafsir/Hadith review. No Arabic quotation or word-for-word Urdu translation has been inserted. Qualified Sunni Hanafi/Ahl-e-Sunnat, educational, Urdu/Arabic, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions.
