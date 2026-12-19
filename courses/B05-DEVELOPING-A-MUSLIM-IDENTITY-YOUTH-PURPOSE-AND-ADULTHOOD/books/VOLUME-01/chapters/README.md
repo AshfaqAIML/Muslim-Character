@@ -2,7 +2,7 @@
 
 **Book:** *Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence*  
 **Course:** B05 — Developing a Muslim Identity: Youth, Purpose and Adulthood  
-**Status:** Chapters 01–08 have initial editorial packages. Chapters 09–12 remain planned. Source collation and all human review gates remain open.
+**Status:** Chapters 01–09 have initial editorial packages. Chapters 10–12 remain planned. Source collation and all human review gates remain open.
 
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
@@ -14,7 +14,7 @@
 | 06 | Making Difficult Decisions. | [Manuscript](CHAPTER-06-MAKING-DIFFICULT-DECISIONS.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Decision framework flowchart](visuals/CHAPTER-06-DECISION-FRAMEWORK-FLOWCHART.svg) · [Istikhara guide card](visuals/CHAPTER-06-ISTIKHARA-GUIDE-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 07 | Education and Career Aspirations. | [Manuscript](CHAPTER-07-EDUCATION-AND-CAREER-ASPIRATIONS.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Career compass diagram](visuals/CHAPTER-07-CAREER-COMPASS-DIAGRAM.svg) · [Ten-year plan template](visuals/CHAPTER-07-TEN-YEAR-PLAN-TEMPLATE.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 08 | Personal Discipline and Time Management. | [Manuscript](CHAPTER-08-PERSONAL-DISCIPLINE-AND-TIME-MANAGEMENT.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Weekly time-block planner](visuals/CHAPTER-08-TIME-BLOCK-PLANNER.svg) · [Optional habit tracker](visuals/CHAPTER-08-HABIT-TRACKER.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 09 | Failure, Patience and Growth. | — | — | — | — | Planned — outline only |
+| 09 | Failure, Patience and Growth. | [Manuscript](CHAPTER-09-FAILURE-PATIENCE-AND-GROWTH.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Resilience cycle](visuals/CHAPTER-09-RESILIENCE-CYCLE-DIAGRAM.svg) · [Failure journal](visuals/CHAPTER-09-FAILURE-JOURNAL-TEMPLATE.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 10 | Independence and Accountability. | — | — | — | — | Planned — outline only |
 | 11 | Digital Identity and Social Pressure. | — | — | — | — | Planned — outline only |
 | 12 | Preparing for Responsible Adulthood. | — | — | — | — | Planned — outline only |
@@ -69,5 +69,19 @@ Online research locators include Qur'an 103:1–3; Bukhari 6412 (health and free
 
 Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir/Hadith, educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance.
 
-**Next: B05 Chapter 09 — Failure, Patience and Growth.**
+**Next: B05 Chapter 10 — Independence and Accountability.**
 
+
+
+
+## B05 — Chapter 09 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 09 — Failure, Patience and Growth** to the main branch: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Resilience Cycle Diagram; Failure Journal Template). B05 first-draft progress is now **9/12 chapter packages**: nine manuscripts, nine separate teacher keys, nine preliminary source registers and eighteen original SVG visuals.
+
+The manuscript follows the approved three-topic outline: the Islamic frame for hardship and loss; immediate resilience responses, fair review and an adjusted plan with tawakkul; and lessons, skills and supportive ways to encourage someone after a setback. It avoids treating failure as a person's worth, blaming a victim, or describing illness and adversity as proof of divine punishment. In discussing Prophetic narratives, it uses the wording **trials, grief, supplication, patience and return to Allah** rather than implying moral failure by Prophets. The Ka'b ibn Malik account is treated as a specific historical event, not as permission for classroom ostracism or public humiliation. The failure journal is optional and private; fictional examples are acceptable.
+
+Research leads include Qur'an 2:155–157, 3:159, 12:83–87, 21:83–84, 37:139–148 and 94:5–6; Bukhari 5640, 5641–5642 and 4418; and Muslim 2999 and 2769a–c. The Bukhari 5640 placement is kept distinct from 5641–5642; the Ka'b narrative's Bukhari and Muslim routes remain separate. All entries remain **UNVERIFIED** pending selected printed-source collation, Urdu translation/tafsir checks, numbering reconciliation and qualified review. Contemporary resilience research is listed as an educational lead, not a religious proof.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat Aqidah, Tafsir and Hadith review, educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. The chapter does not replace medical, mental-health, legal or emergency support. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance.
+
+**Next: B05 Chapter 10 — Independence and Accountability.**
