@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 9
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu editorial package committed — 19 December 2026; review gates open
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu editorial package committed — 19 December 2026.** The manuscript, separate teacher answer key, preliminary source register and two original SVGs are present. Nothing in the package has been approved by qualified scholars or cleared for publication; all source records remain UNVERIFIED.
 
 ## Chapter Purpose
 
@@ -89,12 +89,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu editorial draft committed; review pending
+- Source collation: Preliminary locator research recorded; printed-edition collation pending
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
+- Publication: Not approved; review gates remain open
 
 ## Editorial Notes
 
@@ -102,3 +102,13 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Chapter 09 editorial and source-control note — 19 December 2026
+
+The manuscript preserves the chapter purpose, three learning objectives, topic boundaries, key questions, one-month practical task and two visual resources. Two outline phrases require owner/specialist resolution before final approval:
+
+1. **“The three blessings the Prophet ﷺ envied.”** The identified Sahih reports on beneficial aspiration describe two cases, with distinct wordings and examples. They do not verify the outline phrase as written, and they are not framed in the manuscript as the Prophet ﷺ personally experiencing blameworthy envy. Curriculum owner and Hadith specialist must identify the intended source or approve revised wording.
+2. **“The pecking bird simile.”** No exact primary reference has been identified for use as a comparison for small, continuous deeds. The manuscript does not use it as a proof. Supply exact Arabic text and source for review, or approve its removal/reframing.
+
+The chapter's one-month plan is limited to an optional personal practice. It does not create a new obligation, and private records must not be collected or graded. These notes do not change the official chapter title or intended scope.
