@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">عبادت کا درخت — بندگی، نیت اور کردار</title>
+<desc id="desc">ایک تعلیمی درختی خاکہ۔ جڑوں میں درست نیت، علم، جائز عمل اور درست طریقہ ہیں۔ تنے پر بندگی اور اطاعت لکھی ہے۔ شاخیں نماز، ذکر و شکر، علم و جائز محنت اور حقوق و خدمت کی طرف جاتی ہیں۔ ثمرات میں سچائی، امانت، رحم اور انصاف شامل ہیں۔</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f5ed"/><stop offset="1" stop-color="#edf4ef"/></linearGradient>
+  <linearGradient id="trunk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#93623e"/><stop offset="1" stop-color="#6f472f"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#193b35" flood-opacity=".12"/></filter>
+</defs>
+<rect width="1200" height="900" rx="34" fill="url(#bg)"/>
+<text x="600" y="78" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="42" font-weight="700" fill="#173f39" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif">عبادت کا درخت</text>
+<text x="600" y="122" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="23" fill="#48665d" font-family="Noto Naskh Arabic, serif">بندگی کی بنیاد، زندگی کی شاخیں، کردار کے ثمرات</text>
+
+<!-- Canopy -->
+<g filter="url(#shadow)">
+  <ellipse cx="600" cy="260" rx="330" ry="138" fill="#d7e9d9"/>
+  <ellipse cx="390" cy="290" rx="155" ry="90" fill="#c4dfcd"/>
+  <ellipse cx="810" cy="290" rx="155" ry="90" fill="#c4dfcd"/>
+  <ellipse cx="600" cy="205" rx="170" ry="75" fill="#c4dfcd"/>
+</g>
+
+<!-- Branches -->
+<g stroke="#805737" stroke-width="18" stroke-linecap="round" fill="none">
+ <path d="M600 510 C520 420 440 380 350 345"/>
+ <path d="M600 510 C680 420 760 380 850 345"/>
+ <path d="M600 465 C560 385 555 330 555 290"/>
+ <path d="M600 465 C670 390 760 325 850 285"/>
+</g>
+
+<!-- Branch labels -->
+<g filter="url(#shadow)" font-family="Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+ <rect x="92" y="315" width="305" height="95" rx="22" fill="#fffdf8" stroke="#b8d1bf" stroke-width="2"/>
+ <text x="244" y="356" fill="#214b42" font-size="27" font-weight="700">نماز اور دیگر عبادات</text>
+ <text x="244" y="388" fill="#557066" font-size="19">فرض اور مسنون اعمال</text>
+
+ <rect x="800" y="315" width="305" height="95" rx="22" fill="#fffdf8" stroke="#b8d1bf" stroke-width="2"/>
+ <text x="952" y="356" fill="#214b42" font-size="27" font-weight="700">ذکر اور شکر</text>
+ <text x="952" y="388" fill="#557066" font-size="19">یاد، دعا اور اعترافِ نعمت</text>
+
+ <rect x="355" y="155" width="490" height="92" rx="22" fill="#fffdf8" stroke="#b8d1bf" stroke-width="2"/>
+ <text x="600" y="196" fill="#214b42" font-size="27" font-weight="700">علم اور جائز محنت</text>
+ <text x="600" y="228" fill="#557066" font-size="19">درست نیت، درست ذریعہ اور ذمہ داری</text>
+
+ <rect x="800" y="425" width="305" height="82" rx="22" fill="#fffdf8" stroke="#b8d1bf" stroke-width="2"/>
+ <text x="952" y="460" fill="#214b42" font-size="25" font-weight="700">حقوق اور خدمت</text>
+ <text x="952" y="488" fill="#557066" font-size="18">احترام اور خیر خواہی</text>
+</g>
+
+<!-- Trunk -->
+<path d="M545 485 C552 570 530 630 510 680 L690 680 C670 625 648 570 655 485 Z" fill="url(#trunk)" stroke="#6f472f" stroke-width="3"/>
+<rect x="435" y="500" width="330" height="86" rx="22" fill="#fffaf0" stroke="#b78b5e" stroke-width="2" filter="url(#shadow)"/>
+<text x="600" y="553" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="32" font-weight="700" fill="#583820" font-family="Noto Naskh Arabic, serif">بندگی اور اطاعت</text>
+
+<!-- Fruit nodes -->
+<g filter="url(#shadow)" font-family="Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+ <rect x="95" y="600" width="200" height="74" rx="25" fill="#f7e7b9" stroke="#d6b86e" stroke-width="2"/>
+ <text x="195" y="647" fill="#60491d" font-size="28" font-weight="700">سچائی</text>
+ <rect x="320" y="600" width="200" height="74" rx="25" fill="#f7e7b9" stroke="#d6b86e" stroke-width="2"/>
+ <text x="420" y="647" fill="#60491d" font-size="28" font-weight="700">امانت</text>
+ <rect x="680" y="600" width="200" height="74" rx="25" fill="#f7e7b9" stroke="#d6b86e" stroke-width="2"/>
+ <text x="780" y="647" fill="#60491d" font-size="28" font-weight="700">رحم</text>
+ <rect x="905" y="600" width="200" height="74" rx="25" fill="#f7e7b9" stroke="#d6b86e" stroke-width="2"/>
+ <text x="1005" y="647" fill="#60491d" font-size="28" font-weight="700">انصاف</text>
+</g>
+
+<!-- Roots and caution -->
+<g filter="url(#shadow)" font-family="Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+ <rect x="120" y="720" width="960" height="90" rx="24" fill="#e0e9e7" stroke="#a9c0bb" stroke-width="2"/>
+ <text x="600" y="758" fill="#234c45" font-size="26" font-weight="700">جڑیں: درست نیت • علم • جائز عمل • درست طریقہ</text>
+ <text x="600" y="790" fill="#47645d" font-size="18">اچھی نیت ناجائز عمل کو جائز نہیں بناتی؛ ہر عمل کی اپنی شرعی اور اخلاقی حدود ہیں۔</text>
+</g>
+<text x="600" y="860" text-anchor="middle" font-size="16" fill="#63776f" font-family="Arial, sans-serif">B04 · Chapter 01 · Original educational diagram</text>
+</svg>
