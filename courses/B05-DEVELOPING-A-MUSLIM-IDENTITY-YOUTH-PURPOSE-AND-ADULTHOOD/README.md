@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B05
 
-This is the B05 course workspace. The consolidated course outline is present. **Chapters 01–09 have initial editorial packages; Chapters 10–12 remain undrafted.** Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
+This is the B05 course workspace. The consolidated course outline is present. **Chapters 01–10 have initial editorial packages; Chapters 11–12 remain undrafted.** Nothing in this workspace is represented as source-verified, scholarly approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B05 course workspace. The consolidated course outline is present. **
 - Core textbook: *Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: A02 and B01
-- Status: **Initial editorial production underway — 9/12 chapter packages; source and review gates open**
+- Status: **Initial editorial production underway — 10/12 chapter packages; source and review gates open**
 
 ## Chapter 01 — Who Am I as a Muslim?
 
@@ -111,3 +111,14 @@ Chapter 08 follows the approved three-topic outline. Its weekly planner is adapt
 - [Failure journal template (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-09-FAILURE-JOURNAL-TEMPLATE.svg)
 
 The chapter follows the approved three-topic outline and treats setbacks without turning them into judgments of human worth or claims of divine punishment. It preserves theological caution in Prophetic narratives, distinguishes the Ka'b ibn Malik account from any classroom discipline template, and keeps personal journaling optional and private. All sources remain UNVERIFIED; no scholarly approval or publication clearance is claimed. B05 progress: **9/12 initial packages**.
+
+
+## Chapter 10 — Independence and Accountability
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-10-INDEPENDENCE-AND-ACCOUNTABILITY.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Independence ladder (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-10-INDEPENDENCE-LADDER.svg)
+- [Personal ledger template (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-10-PERSONAL-LEDGER-TEMPLATE.svg)
+
+The chapter follows the approved outline and presents independence as a staged, context-sensitive skill. It covers a private personal ledger, a flexible monthly self-review, basic financial literacy, shared family responsibilities and safe community contribution. The ledger is optional and not a devotional scorecard; detailed Islamic finance remains with D07, while detailed worship rulings and practice remain with A08/B04. All sources remain UNVERIFIED, and scholarly, educational, editorial, language, accessibility, safeguarding and publication gates remain open. B05 progress: **10/12 initial packages**.
