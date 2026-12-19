@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial editorial production underway.** Chapters 01–04 have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and eight original SVG visuals. Chapters 05–12 remain outline-only. Source collation and all scholarly, psychological/educational, editorial, accessibility and safeguarding gates remain open; nothing is approved or publication-ready.
+**Status: Initial editorial production underway.** Chapters 01–05 have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and ten original SVG visuals. Chapters 06–12 remain outline-only. Source collation and all scholarly, psychological/educational, editorial, accessibility and safeguarding gates remain open; nothing is approved or publication-ready.
 
 ## Book Identity
 
@@ -65,6 +65,10 @@ Chapter 03 now has its Urdu-first manuscript, separate teacher answer key, preli
 ### Chapter 04 — Fear, Hope and Worry
 
 Chapter 04 now has its Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Fear Sorting Table; Control Circle Worksheet). B06 first-draft coverage is now **4/12 chapter packages and 8/24 visuals**. The chapter distinguishes protective fear from non-evidence-based catastrophic worry while preserving safety around genuine danger; teaches hope with accountability and sustainable effort; and uses a non-clinical worry/evidence/control-circle activity. The “two wings” image is marked as a teaching metaphor, not a Hadith. It normalises professional help for persistent or impairing worry and records Tele-MANAS 14416 as a current service lead requiring recheck at publication. All sources remain UNVERIFIED; all qualified human review gates remain open.
+
+### Chapter 05 — Grief, Loss and Patience
+
+Chapter 05 now has an Urdu-first manuscript, separate teacher key, preliminary source register and two accessible original SVG visuals (Mourning Path Map; Support Presence Guide). B06 first-draft coverage is **5/12 packages and 10/24 visuals**. The chapter teaches permission to grieve, the Prophetic example at Ibrahim's death, patience without emotional suppression, varied mourning experiences, respect for the deceased, du'a and sadaqah, and practical support for bereaved people. It avoids a universal grief-stage sequence and fixed recovery deadlines. All source leads remain UNVERIFIED; qualified scholarly, bereavement/psychological, educational, editorial, Urdu/Arabic, accessibility and safeguarding review remains open.
 
 ## Assessment Structure
 
