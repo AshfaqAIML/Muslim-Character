@@ -60,7 +60,7 @@
 | Prerequisites | A03 and A08 |
 | Primary discipline | Ibadah and spiritual development |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Initial editorial production underway — Chapters 01–11 of 12 have initial editorial packages; source collation and reviews pending |
+| Current production state | Initial editorial first-draft set complete — Chapters 01–12 of 12 have initial packages; source collation and all reviews pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -222,7 +222,7 @@ Why it belongs here: the chapter carries its part's purpose — deepen the purpo
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 22 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 24 committed for this course).
 - Cross-references to preserve: A03 (Worship and its meaning); B03 (Spiritual growth).
 - Current production state: manuscript — Initial Urdu editorial draft committed; not approved; source collation — Preliminary register created; printed-source collation not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
@@ -889,7 +889,7 @@ Why it belongs here: the chapter carries its part's purpose — extend devotion 
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 22 committed for this course so far).
 - Cross-references to preserve: A03 (Worship and its meaning); B03 (Spiritual growth).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — Initial Urdu-first draft committed; separate teacher answer key — committed; preliminary source register — created with all entries UNVERIFIED; two original SVG visuals — committed; printed-source collation — pending; scholarly, educational, editorial, Urdu/Arabic, accessibility and safeguarding review — pending; publication — not approved.
 
 ---
 
@@ -1078,7 +1078,7 @@ Why it belongs here: the chapter carries its part's purpose — grasp worship's 
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — A Living Relationship With Allah (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first editorial package committed on 19 December 2026; source collation and human review gates pending.
 
 **Educational purpose**
 
@@ -1332,8 +1332,11 @@ The following remain open. None of them is settled by the existence of this plan
 | Hadith printed editions and numbering systems are not yet selected. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 | The scholarly orientation and assigned reviewers await formal owner confirmation (D-06). | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Initial editorial production underway — Chapters 01–11 of 12 have initial editorial packages; source collation and reviews pending. Architecture and outlines are planning only; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
+Current production state of this course: Initial editorial first-draft set complete — Chapters 01–12 of 12 have initial chapter packages (12 manuscripts, 12 separate teacher keys, 12 preliminary source registers and 24 original SVG visuals). Printed-source collation, qualified scholarly review, educational review, editorial and Urdu/Arabic review, accessibility, safeguarding and publication gates remain open. Architecture and outlines remain planning documents; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
 
 ---
 
 **End of B04 Consolidated Chapters Outline — Version 1.0 (19 December 2026).**
+
+
+**Chapter 12 production note — 19 December 2026:** The initial Urdu-first manuscript, separate teacher key, preliminary source register and two original SVGs (Routine Blueprint and Course Synthesis Poster) are committed. The closing supplication is a provisional source lead only; print collation and qualified Hadith/Urdu-Arabic review are required before the Arabic wording or final translation is inserted. All source entries remain UNVERIFIED. The thirty-day trial and two reviews are optional, private and non-graded. B04 is now 12/12 first-draft packages; the next phase is source collation and review, not another chapter draft.
