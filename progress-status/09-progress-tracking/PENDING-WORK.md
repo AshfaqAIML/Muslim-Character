@@ -1,3 +1,11 @@
+### B03 — Chapter 09 initial editorial package drafted — 19 December 2026
+
+Committed the initial Urdu-first editorial package for **Chapter 09 — Tawakkul and Responsible Effort**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Tawakkul-Action Compass; Worry-to-Trust Worksheet). B03 first-draft progress: **9/14 (64.3%)**.
+
+The package follows the exact Chapter 09 outline: tawakkul as reliance upon Allah alongside lawful effort; the bird narration as a research lead; the Prophet's ﷺ example of action and trust; the popular “tie your camel” wording as an attribution requiring verification; the outline's unclear reference to “three who asked about the bird's trust” flagged for identification rather than invented; and a practical means-plus-trust plan for a manageable worry. It distinguishes trust from passivity and professional help from lack of faith. No unverified Hadith wording, narrator, number, grading, Qur'anic Arabic text, translation, specific supplication, printed edition, page number or scholar quotation is asserted. Source collation and qualified Sunni-Hanafi/Barelvi Tazkiyah, Hadith, tafsir, fiqh, educational, Urdu/Arabic, accessibility and safeguarding reviews remain pending. D-03 and D-04 remain unresolved owner decisions. This is an initial editorial draft, not scholarly approval or publication.
+
+**Next:** B03 Chapter 10 — *Dhikr and Remembrance of Allah*.
+
 ### B03 — Chapter 08 initial editorial package drafted — 19 December 2026
 
 Committed the initial Urdu-first editorial package for **Chapter 08 — Patience, Gratitude and Contentment**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Three Virtues Stabilisers; Remembrance Routine Card). B03 first-draft progress: **8/14 (57.1%)**.
