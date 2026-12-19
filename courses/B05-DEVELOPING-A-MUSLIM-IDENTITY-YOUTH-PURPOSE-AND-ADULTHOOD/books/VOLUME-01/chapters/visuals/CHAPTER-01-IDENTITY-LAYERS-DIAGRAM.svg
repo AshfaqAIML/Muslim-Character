@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">شناخت کے مختلف پہلو — Identity Layers Diagram</title>
+  <desc id="desc">A bilingual Urdu-English diagram. Faith and Muslim identity are shown as a central guiding reference, surrounded by family background, language, culture, nationality and citizenship, abilities, interests and responsibilities. The diagram explains that other lawful identity layers are respected and are not erased by faith.</desc>
+  <rect width="1200" height="900" fill="#F7F8FA"/>
+  <rect x="55" y="40" width="1090" height="110" rx="22" fill="#172B4D"/>
+  <text x="600" y="88" text-anchor="middle" fill="#FFFFFF" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="38" font-weight="700">شناخت کے مختلف پہلو</text>
+  <text x="600" y="124" text-anchor="middle" fill="#DCE6F2" font-family="Arial, sans-serif" font-size="20">Identity has layers — faith guides; lawful human ties are respected</text>
+
+  <circle cx="600" cy="500" r="240" fill="#E8EEF5" stroke="#9AAEC3" stroke-width="3"/>
+  <circle cx="600" cy="500" r="175" fill="#DCEBE5" stroke="#568675" stroke-width="3"/>
+  <circle cx="600" cy="500" r="108" fill="#172B4D" stroke="#172B4D" stroke-width="3"/>
+  <text x="600" y="475" text-anchor="middle" fill="#FFFFFF" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="30" font-weight="700">ایمان</text>
+  <text x="600" y="516" text-anchor="middle" fill="#FFFFFF" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" font-weight="700">اسلامی شناخت</text>
+  <text x="600" y="548" text-anchor="middle" fill="#DCE6F2" font-family="Arial, sans-serif" font-size="16">Faith as a guiding centre</text>
+
+  <rect x="75" y="230" width="270" height="95" rx="16" fill="#FFFFFF" stroke="#52749A" stroke-width="2"/>
+  <text x="210" y="270" text-anchor="middle" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" font-weight="700">خاندانی پس منظر</text>
+  <text x="210" y="302" text-anchor="middle" fill="#40536A" font-family="Arial, sans-serif" font-size="17">Family background</text>
+
+  <rect x="855" y="230" width="270" height="95" rx="16" fill="#FFFFFF" stroke="#52749A" stroke-width="2"/>
+  <text x="990" y="270" text-anchor="middle" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" font-weight="700">زبان</text>
+  <text x="990" y="302" text-anchor="middle" fill="#40536A" font-family="Arial, sans-serif" font-size="17">Language</text>
+
+  <rect x="65" y="460" width="280" height="95" rx="16" fill="#FFFFFF" stroke="#4D806D" stroke-width="2"/>
+  <text x="205" y="500" text-anchor="middle" fill="#174B3C" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" font-weight="700">ثقافت اور روایت</text>
+  <text x="205" y="532" text-anchor="middle" fill="#40536A" font-family="Arial, sans-serif" font-size="17">Culture and heritage</text>
+
+  <rect x="855" y="460" width="280" height="95" rx="16" fill="#FFFFFF" stroke="#4D806D" stroke-width="2"/>
+  <text x="995" y="500" text-anchor="middle" fill="#174B3C" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" font-weight="700">قومیت اور شہریت</text>
+  <text x="995" y="532" text-anchor="middle" fill="#40536A" font-family="Arial, sans-serif" font-size="17">Nationality and citizenship</text>
+
+  <rect x="75" y="690" width="270" height="95" rx="16" fill="#FFFFFF" stroke="#A17A3F" stroke-width="2"/>
+  <text x="210" y="730" text-anchor="middle" fill="#5A421F" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" font-weight="700">صلاحیتیں اور دلچسپیاں</text>
+  <text x="210" y="762" text-anchor="middle" fill="#5A421F" font-family="Arial, sans-serif" font-size="17">Abilities and interests</text>
+
+  <rect x="855" y="690" width="270" height="95" rx="16" fill="#FFFFFF" stroke="#A17A3F" stroke-width="2"/>
+  <text x="990" y="730" text-anchor="middle" fill="#5A421F" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" font-weight="700">ذمہ داریاں اور کردار</text>
+  <text x="990" y="762" text-anchor="middle" fill="#5A421F" font-family="Arial, sans-serif" font-size="17">Roles and responsibilities</text>
+
+  <path d="M345 278 C410 300 430 340 465 375" fill="none" stroke="#52749A" stroke-width="3"/>
+  <path d="M855 278 C790 300 770 340 735 375" fill="none" stroke="#52749A" stroke-width="3"/>
+  <path d="M345 507 C405 507 420 507 425 507" fill="none" stroke="#4D806D" stroke-width="3"/>
+  <path d="M855 507 C795 507 780 507 775 507" fill="none" stroke="#4D806D" stroke-width="3"/>
+  <path d="M345 735 C410 710 440 665 475 625" fill="none" stroke="#A17A3F" stroke-width="3"/>
+  <path d="M855 735 C790 710 760 665 725 625" fill="none" stroke="#A17A3F" stroke-width="3"/>
+
+  <text x="600" y="845" text-anchor="middle" fill="#35465A" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="21">ایمان رہنمائی کرتا ہے؛ جائز خاندانی، ثقافتی اور شہری تعلقات کی نفی نہیں کرتا۔</text>
+</svg>
