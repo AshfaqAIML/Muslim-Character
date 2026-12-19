@@ -1,4 +1,4 @@
-# B04 — Chapter 09: Gratitude and Consistency
+# B04 — Chapter 09: Gratitude and Consistency.
 ## Teacher Answer Key and Assessment Guide
 
 **Status:** Initial teacher resource — pending scholarly, educational, Urdu and safeguarding review.  
@@ -6,14 +6,14 @@
 
 ## Assessment blueprint
 
-| Assessment area | Suggested share | What is assessed |
-|---|---:|---|
-| Knowledge and key terms | 25% | Meaning of shukr, دوام, غبطہ and voluntary routine |
-| Understanding and explanation | 30% | Qur'anic context, regularity and moderation |
-| Source literacy | 20% | Identify what a reference says and what it does not establish |
-| Application and planning | 25% | Design a realistic, non-coercive optional routine |
+| Assessment strand | What is assessed |
+|---|---|
+| Knowledge and key terms | Meaning of shukr, دوام, غبطہ and voluntary routine |
+| Understanding and explanation | Qur'anic context, regularity and moderation |
+| Source literacy | Identify what a reference says and what it does not establish |
+| Application and planning | Design a realistic, non-coercive optional routine |
 
-These percentages are a teaching suggestion for this draft, not a project-approved weighting. Apply the Master Curriculum Catalogue's final approved weighting if one is specified for this course level.
+No numerical weighting is assigned in this draft. Apply the Master Curriculum Catalogue's approved distribution for this course level when it is confirmed; do not invent chapter-level percentages.
 
 ## Suggested answers
 
