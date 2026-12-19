@@ -1,3 +1,11 @@
+### B03 — Chapter 07 initial editorial package drafted — 19 December 2026
+
+Committed the initial Urdu-first editorial package for **Chapter 07 — Greed, Attachment and Excess**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Attachment Thermometer; Simplicity Practices Card). B03 first-draft progress: **7/14 (50%)**.
+
+The package follows the exact Chapter 07 outline: attachment to possessions and titles; fear of loss; accumulation and Surah al-Takathur as a research locator; zuhd as freedom of the heart rather than poverty-posing or neglect; Prophetic simplicity only as a source-research topic; contentment and the sufficiency report as an unverified Hadith lead; optional restraint from wants; and giving a loved object only where ownership, ability and rights permit. The manuscript distinguishes needs from optional wants and explicitly excludes deprivation of food, water, medicine, sleep, education, safety or dependants' rights. The one-day exercise is educational, voluntary and not a religious fast or new devotional practice. No Arabic Qur'anic text, translation, Hadith wording, narrator, number, grading, printed edition, page number or scholar quotation is asserted. Source collation and qualified Sunni-Hanafi/Barelvi Tazkiyah, educational, Urdu/Arabic, accessibility and safeguarding reviews remain pending. D-03 and D-04 remain unresolved owner decisions. This is an initial editorial draft, not scholarly approval or publication.
+
+**Next:** B03 Chapter 08 — *Patience, Gratitude and Contentment*.
+
 ### B03 — Chapter 04 initial editorial package drafted — 19 December 2026
 
 After consulting the mandatory `course_outline_document.md`, B03 architecture, Volume I specification, Chapter 04 outline, Prompt 2 source framework, source-verification policy, Urdu editorial guide, chapter/reference templates, assessment framework and safeguarding policy, committed the first Urdu editorial package for **Chapter 04 — Tawbah and Returning to Allah**. Deliverables: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Tawbah Steps Card; Return-Door Illustration). B03 first-draft progress: **4/14**.
