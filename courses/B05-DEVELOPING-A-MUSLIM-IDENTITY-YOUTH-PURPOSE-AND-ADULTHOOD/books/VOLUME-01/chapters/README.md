@@ -2,14 +2,14 @@
 
 **Book:** *Growing as a Muslim: Identity, Purpose, Responsibility and Personal Excellence*  
 **Course:** B05 — Developing a Muslim Identity: Youth, Purpose and Adulthood  
-**Status:** Chapters 01–03 have initial editorial packages. Chapters 04–12 remain planned. Source collation and all human review gates remain open.
+**Status:** Chapters 01–04 have initial editorial packages. Chapters 05–12 remain planned. Source collation and all human review gates remain open.
 
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
 | 01 | Who Am I as a Muslim? | [Manuscript](CHAPTER-01-WHO-AM-I-AS-A-MUSLIM.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Identity layers diagram](visuals/CHAPTER-01-IDENTITY-LAYERS-DIAGRAM.svg) · [Identity statement template](visuals/CHAPTER-01-IDENTITY-STATEMENT-TEMPLATE.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 02 | Human Purpose and Personal Responsibility. | [Manuscript](CHAPTER-02-HUMAN-PURPOSE-AND-PERSONAL-RESPONSIBILITY.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Purpose-to-mission ladder](visuals/CHAPTER-02-PURPOSE-TO-MISSION-LADDER.svg) · [Goals worksheet](visuals/CHAPTER-02-GOALS-WORKSHEET.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 03 | Belonging to the Ummah. | [Manuscript](CHAPTER-03-BELONGING-TO-THE-UMMAH.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Ummah body diagram](visuals/CHAPTER-03-UMMAH-BODY-DIAGRAM.svg) · [Service placement worksheet](visuals/CHAPTER-03-SERVICE-PLACEMENT-WORKSHEET.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 04 | Confidence Without Arrogance. | — | — | — | — | Planned — outline only |
+| 04 | Confidence Without Arrogance. | [Manuscript](CHAPTER-04-CONFIDENCE-WITHOUT-ARROGANCE.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Confidence foundations diagram](visuals/CHAPTER-04-CONFIDENCE-FOUNDATIONS-DIAGRAM.svg) · [Praise-criticism response card](visuals/CHAPTER-04-PRAISE-CRITICISM-RESPONSE-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 05 | Friendship and Peer Pressure. | — | — | — | — | Planned — outline only |
 | 06 | Making Difficult Decisions. | — | — | — | — | Planned — outline only |
 | 07 | Education and Career Aspirations. | — | — | — | — | Planned — outline only |
@@ -30,6 +30,11 @@ Chapter 02's five files are initial editorial resources. Qur'anic and Hadith sou
 ## Chapter 03 package and review note
 
 Chapter 03's five files are initial editorial resources. The manuscript treats Qur'an 3:110 with the belief, encouraging good and restraining wrong conditions stated in the verse; it distinguishes the two Sahih Muslim reports (2585 and 2586a) and does not use unity to excuse injustice or blind loyalty. All source entries remain UNVERIFIED pending selected printed Mushaf, Kanz-ul-Iman, Hadith-edition and tafsir collation. Community service is age-appropriate, safe and voluntary; minors require appropriate supervision and permissions, and beneficiaries' dignity and privacy must be protected.
+
+
+## Chapter 04 package and review note
+
+Chapter 04's five files are initial editorial resources. Qur'anic and Hadith leads remain UNVERIFIED pending selected printed-source collation and qualified Tafsir/Hadith review. The working interpretation of the outline's “equal-scale hadith's counsel” is explicitly provisional: Bukhari 6162 and Muslim 2564c are research leads only. The one-week praise-and-criticism activity is optional, private and non-diagnostic. Humility is not a reason to accept humiliation, harassment or unsafe conduct.
 
 ## Folder structure
 
