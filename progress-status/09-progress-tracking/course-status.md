@@ -20,12 +20,12 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 15 | A03, A05, A06, A07, A08, YE-01, A02, YE-03, YE-04, YE-05, B01, B02, B03, B04 and B05; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 175 | 10 A03 + 13 A05 + 14 A06 + 16 A07 + 15 A08 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 14 B03 + 12 B04 + 1 B05 |
-| Separate chapter answer keys | 175 | One separate teacher key per drafted chapter, including the B04 Chapters 01–12 keys and the B05 Chapter 01 key; B04's first-draft set is complete and B05 is active |
-| Chapters not yet drafted in these fifteen workspaces | 20 | A03 has 10 / 12; YE-05 has 5 / 12; B05 has 1 / 12; B04 has 12 / 12; the other twelve workspaces hold complete first-draft sets |
+| Chapter manuscripts across these workspaces | 176 | 10 A03 + 13 A05 + 14 A06 + 16 A07 + 15 A08 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 14 B03 + 12 B04 + 2 B05 |
+| Separate chapter answer keys | 176 | One separate teacher key per drafted chapter, including the B04 Chapters 01–12 keys and the B05 Chapters 01–02 keys; B04's first-draft set is complete and B05 is active |
+| Chapters not yet drafted in these fifteen workspaces | 19 | A03 has 10 / 12; YE-05 has 5 / 12; B05 has 2 / 12; B04 has 12 / 12; the other twelve workspaces hold complete first-draft sets |
 | Books ready for publication | 0 | All draft-bearing workspaces still have open source, scholarly, educational, editorial or publication gates |
 
-**Important:** The 175 drafted manuscripts represent first-draft work across fifteen course/edition workspaces; draft counts do not imply source verification, scholarly approval or publication readiness.
+**Important:** The 176 drafted manuscripts represent first-draft work across fifteen course/edition workspaces; draft counts do not imply source verification, scholarly approval or publication readiness.
 
 ---
 
@@ -391,7 +391,7 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 
 ## 7. Current production focus and next actions
 
-**Active workstream focus:** B05 — *Developing a Muslim Identity: Youth, Purpose and Adulthood*, School B · Foundation II–Advanced · Ages 11–25. The consolidated course outline, course architecture, single-volume specification and all twelve chapter outlines are present. Chapter 01 has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals; B05 stands at **1/12 first-draft chapter packages**. Next: Chapter 02 — *Human Purpose and Personal Responsibility.* Qur'anic, Hadith and academic source leads remain subject to selected printed-edition collation and qualified review; no scholarly, educational, Urdu, accessibility or safeguarding approval is recorded. D-03 (volume allocation) and D-04 (parts grouping) remain owner decisions. B04's twelve-chapter initial editorial package set is complete; its source collation and review gates remain open.
+**Active workstream focus:** B05 — *Developing a Muslim Identity: Youth, Purpose and Adulthood*, School B · Foundation II–Advanced · Ages 11–25. The consolidated course outline, course architecture, single-volume specification and all twelve chapter outlines are present. Chapters 01–02 have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and four original non-depictive SVG visuals; B05 stands at **2/12 first-draft chapter packages**. Next: Chapter 03 — *Belonging to the Ummah.* Qur'anic, Hadith and academic source leads remain subject to selected printed-edition collation and qualified review; no scholarly, educational, Urdu, accessibility or safeguarding approval is recorded. D-03 (volume allocation) and D-04 (parts grouping) remain owner decisions. B04's twelve-chapter initial editorial package set is complete; its source collation and review gates remain open.
 
 1. Preserve the B04 chapter titles, numbering, purposes and boundaries exactly as recorded in the Master Curriculum Catalogue and each chapter outline; do not create extra chapters or silently decide D-03/D-04.
 2. Select and record the exact printed Mushaf, Urdu translation and relevant Tafsir editions for B04; if Hadith is added to a chapter, record the exact collection edition, numbering and grading authority. Online locators remain discovery aids, not printed-source verification.
@@ -588,3 +588,10 @@ Chapter 12 — *Building a Sustainable Worship Routine* — initial Urdu-first m
 B05 — *Developing a Muslim Identity: Youth, Purpose and Adulthood* — consolidated course outline document created after inspecting its architecture, book specification, all twelve chapter outlines, curriculum catalogue, source framework, editorial guide, assessment policy and safeguarding rules. Chapter 01 — *Who Am I as a Muslim?* — initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed and read-back verified on `main`. B05 first-draft progress is **1/12**: one manuscript, one separate teacher key, one preliminary source register and two visuals.
 
 The chapter treats faith as the guiding centre of Muslim identity without erasing lawful family, culture, language, nationality or civic responsibility. Identity questions are not labelled an epidemic or evidence of weak faith. The identity statement and mentor-sharing are voluntary and private. All Qur'anic, Hadith and academic source entries remain UNVERIFIED pending printed-source collation and qualified review. D-03/D-04 remain owner decisions. Educational, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. **Next: B05 Chapter 02 — Human Purpose and Personal Responsibility.**
+
+
+## B05 Chapter 02 completed — 19 December 2026
+
+Chapter 02 — *Human Purpose and Personal Responsibility* — initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed and read-back verified on `main`. B05 first-draft progress is **2/12**: two manuscripts, two separate teacher keys, two preliminary source registers and four SVG visuals.
+
+The chapter follows its approved outline and carefully separates the direct wording of Qur'an 51:56 (worship) from the broader theme of knowing Allah. It treats Qur'an 2:30, 33:72, 67:2 and 2:286 as source leads requiring tafsir review, and Sahih al-Bukhari 893 as a provisional Hadith locator requiring print collation. All Chapter 02 entries remain UNVERIFIED. The responsibility discussion does not blame people for abuse, illness, disability, injustice or circumstances beyond their control; goals and accountability exercises are flexible and private. Qualified scholarly, educational, editorial, Urdu/Arabic, accessibility and safeguarding gates remain open. D-03/D-04 remain owner decisions. **Next: B05 Chapter 03 — Belonging to the Ummah.**
