@@ -9,7 +9,7 @@
 - **Volume:** I
 - **Chapter Number:** 12
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package committed on 19 December 2026 — source collation and review gates pending
 
 **Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
@@ -89,12 +89,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first editorial manuscript committed.
+- Teacher answer key: Separate initial teacher resource committed.
+- Preliminary source register: Created; every source entry remains UNVERIFIED.
+- Visual resources: Routine blueprint and course synthesis poster SVGs committed.
+- Source collation: Pending selected printed Mushaf, Kanz-ul-Iman and Hadith-edition confirmation and comparison.
+- Scholarly review: Pending qualified Sunni Hanafi/Ahl-e-Sunnat, Hadith and Tafsir review.
+- Educational review: Pending.
+- Editorial and Urdu/Arabic review: Pending.
+- Accessibility and safeguarding review: Pending.
+- Publication: Not approved; all review gates remain open.
 
 ## Editorial Notes
 
