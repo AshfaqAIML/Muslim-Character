@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Helper Map Worksheet</title>
+<desc id="desc">A worksheet with four clearly labelled spaces for different kinds of support: trusted listener, learning or practical helper, qualified professional, and safety or urgent help. It reminds learners not to write private details if the sheet may be unsafe to keep.</desc>
+<rect width="1200" height="900" fill="#fffdf7"/>
+<text x="600" y="78" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="42" font-weight="700" fill="#1f2937">میرا مددگار نقشہ</text>
+<text x="600" y="125" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="23" fill="#475569">ہر ضرورت کے لیے مناسب اور محفوظ مددگار پہچانیں</text>
+<g font-family="Noto Sans, sans-serif">
+<rect x="75" y="180" width="500" height="250" rx="20" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+<text x="325" y="235" text-anchor="middle" font-size="30" font-weight="700" fill="#1e40af">قابلِ اعتماد سننے والا</text>
+<text x="325" y="278" text-anchor="middle" font-size="21" fill="#1e3a8a">کس سے بات یا جذباتی سہارا مل سکتا ہے؟</text>
+<line x1="120" y1="330" x2="530" y2="330" stroke="#64748b" stroke-width="2"/><line x1="120" y1="375" x2="530" y2="375" stroke="#64748b" stroke-width="2"/>
+<rect x="625" y="180" width="500" height="250" rx="20" fill="#f0fdf4" stroke="#16a34a" stroke-width="3"/>
+<text x="875" y="235" text-anchor="middle" font-size="30" font-weight="700" fill="#166534">تعلیم یا عملی مدد</text>
+<text x="875" y="278" text-anchor="middle" font-size="21" fill="#14532d">کون کام، پڑھائی یا منصوبہ بندی میں مدد دے؟</text>
+<line x1="670" y1="330" x2="1080" y2="330" stroke="#64748b" stroke-width="2"/><line x1="670" y1="375" x2="1080" y2="375" stroke="#64748b" stroke-width="2"/>
+<rect x="75" y="470" width="500" height="250" rx="20" fill="#fff7ed" stroke="#ea580c" stroke-width="3"/>
+<text x="325" y="525" text-anchor="middle" font-size="30" font-weight="700" fill="#9a3412">اہل پیشہ ور</text>
+<text x="325" y="568" text-anchor="middle" font-size="21" fill="#7c2d12">صحت، قانونی یا متعلقہ ماہر کون ہے؟</text>
+<line x1="120" y1="620" x2="530" y2="620" stroke="#64748b" stroke-width="2"/><line x1="120" y1="665" x2="530" y2="665" stroke="#64748b" stroke-width="2"/>
+<rect x="625" y="470" width="500" height="250" rx="20" fill="#fdf2f8" stroke="#db2777" stroke-width="3"/>
+<text x="875" y="525" text-anchor="middle" font-size="30" font-weight="700" fill="#9d174d">حفاظت یا فوری مدد</text>
+<text x="875" y="568" text-anchor="middle" font-size="21" fill="#831843">خطرے میں محفوظ بالغ یا ادارہ کون سا ہے؟</text>
+<line x1="670" y1="620" x2="1080" y2="620" stroke="#64748b" stroke-width="2"/><line x1="670" y1="665" x2="1080" y2="665" stroke="#64748b" stroke-width="2"/>
+</g>
+<text x="600" y="785" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="21" fill="#334155">نام لکھنا لازم نہیں؛ صرف وہی معلومات درج کریں جنہیں محفوظ رکھ سکتے ہوں۔</text>
+<text x="600" y="825" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="20" fill="#991b1b">خطرے میں پہلے حفاظت اور فوری مناسب مدد حاصل کریں۔</text>
+</svg>
