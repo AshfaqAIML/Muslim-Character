@@ -141,3 +141,12 @@ The three Hadith reports about balanced devotion are kept distinct; they are not
 Qualified Hadith, Tafsir, Hanafi/Ahl-e-Sunnat, family-ethics, Urdu/Arabic, educational, accessibility and safeguarding reviews remain open. Detailed fiqh of family rights remains outside B04 and must be referred to qualified sources and the appropriate family curriculum. The schedule must not be used to collect private family details, rank learners or grade piety.
 
 **Next: B04 Chapter 12 — Building a Sustainable Worship Routine.**
+
+
+## B04 — Chapter 12 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 12 — Building a Sustainable Worship Routine** to `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Routine Blueprint; Course Synthesis Poster). B04 first-draft progress is now **12/12 chapter packages**: twelve manuscripts, twelve separate teacher answer keys, twelve preliminary source registers and twenty-four SVG visuals. This completes the B04 sequential first-draft manuscript pass; it does not complete source verification, scholarly approval or publication review.
+
+The chapter follows the approved outline: daily anchors and weekly/yearly rhythms; monthly self-review and adaptation for examinations, travel, illness and parenthood; and worship as a lifelong relationship with Allah. The thirty-day trial and two reviews are private, flexible, optional and non-graded. The manuscript distinguishes required worship from voluntary practices and does not create a new religious obligation or a devotional scorecard. It refers detailed Jumu'ah, fasting, travel, illness and prayer rulings to A08 and qualified Hanafi scholarship.
+
+Qur'anic research leads: al-Baqarah 2:152 and 2:183–185; ar-Ra'd 13:28; al-Jumu'ah 62:9–10. Hadith research leads: Bukhari 6464; Muslim 782a; Abu Dawud 1522 / Riyad al-Salihin 1422 as a provisional closing supplication. Every source-register entry remains **UNVERIFIED** pending selected printed Mushaf, Kanz-ul-Iman and Hadith-edition collation. No Arabic quotation or word-for-word Urdu translation is inserted for the proposed closing dua. Qualified Tafsir/Hadith/Hanafi-Ahl-e-Sunnat, Urdu/Arabic, educational, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. **Next milestone: source collation and qualified review across the completed B04 first-draft set.**
