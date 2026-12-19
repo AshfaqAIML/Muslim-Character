@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Gratitude Reflection Journal — B04 Chapter 09</title>
+  <desc id="desc">A private, optional Urdu reflection sheet that helps a learner notice a blessing, consider a responsible way to use it, and choose one practical next step. It does not measure piety or require submission.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdf7"/>
+      <stop offset="1" stop-color="#f4f7ef"/>
+    </linearGradient>
+    <style>
+      .h1{font:700 43px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#25463b}
+      .sub{font:22px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#62776d}
+      .th{font:700 26px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#25463b}
+      .tx{font:22px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#344a40}
+      .sm{font:18px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#60736a}
+    </style>
+  </defs>
+  <rect width="1200" height="900" rx="32" fill="#e9f0e9"/>
+  <rect x="48" y="40" width="1104" height="820" rx="26" fill="url(#paper)" stroke="#d3dfd2" stroke-width="2"/>
+  <text x="600" y="112" text-anchor="middle" class="h1" direction="rtl">شکر اور نعمت کا نجی جائزہ</text>
+  <text x="600" y="155" text-anchor="middle" class="sub" direction="rtl">یہ اختیاری نوٹ ہے — جمع کرانا یا نمبر لینا ضروری نہیں</text>
+
+  <rect x="105" y="195" width="990" height="90" rx="18" fill="#f1f5ed" stroke="#d1decf" stroke-width="2"/>
+  <text x="600" y="232" text-anchor="middle" class="th" direction="rtl">آج میں کس نعمت کو زیادہ واضح طور پر پہچان رہا/رہی ہوں؟</text>
+  <line x1="160" y1="260" x2="1040" y2="260" stroke="#aabca9" stroke-width="2" stroke-dasharray="7 7"/>
+
+  <rect x="105" y="315" width="990" height="130" rx="18" fill="#fff" stroke="#d1decf" stroke-width="2"/>
+  <text x="1040" y="355" text-anchor="end" class="th" direction="rtl">نعمت کی پہچان</text>
+  <text x="1040" y="395" text-anchor="end" class="sm" direction="rtl">مثلاً علم، وقت، صحت، مدد، تعلق یا کوئی چھوٹی سہولت</text>
+  <line x1="160" y1="420" x2="1040" y2="420" stroke="#c4d0c2" stroke-width="2"/>
+
+  <rect x="105" y="475" width="990" height="130" rx="18" fill="#fff" stroke="#d1decf" stroke-width="2"/>
+  <text x="1040" y="515" text-anchor="end" class="th" direction="rtl">اس نعمت کا درست استعمال کیسے ہو سکتا ہے؟</text>
+  <text x="1040" y="555" text-anchor="end" class="sm" direction="rtl">اپنی استطاعت، ذمہ داریوں اور دوسروں کے حقوق کو سامنے رکھیں</text>
+  <line x1="160" y1="580" x2="1040" y2="580" stroke="#c4d0c2" stroke-width="2"/>
+
+  <rect x="105" y="635" width="990" height="130" rx="18" fill="#fff" stroke="#d1decf" stroke-width="2"/>
+  <text x="1040" y="675" text-anchor="end" class="th" direction="rtl">میرا اگلا چھوٹا اور قابلِ عمل قدم</text>
+  <text x="1040" y="715" text-anchor="end" class="sm" direction="rtl">ایک ایسا قدم چنیں جو حقیقت پسندانہ ہو؛ اسے نئی شرعی پابندی نہ سمجھیں</text>
+  <line x1="160" y1="740" x2="1040" y2="740" stroke="#c4d0c2" stroke-width="2"/>
+
+  <text x="600" y="808" text-anchor="middle" class="sm" direction="rtl">غم یا مشکل محسوس ہونا ناشکری کا ثبوت نہیں؛ ذاتی کیفیت شیئر کرنا لازم نہیں۔</text>
+</svg>
