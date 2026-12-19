@@ -1,12 +1,12 @@
 # B01 — Volume I Chapter Index
 
 **Book:** Beautiful Character: Building the Muslim Personality Through Akhlaq  
-**Status:** Chapter 01 first editorial draft package exists; Chapters 02–14 remain planned outlines.
+**Status:** Chapters 01–02 have first editorial draft packages; Chapters 03–14 remain planned outlines.
 
 | Chapter | Title | Manuscript | Teacher key | Source register | Status |
 |---|---|---|---|---|---|
 | 01 | What Is Akhlaq? | [Manuscript](CHAPTER-01-WHAT-IS-AKHLAQ.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | First Urdu editorial draft; source and reviews pending |
-| 02 | The Qur'anic Foundation of Good Character | — | — | — | Outline only |
+| 02 | The Qur'anic Foundation of Good Character | [Manuscript](CHAPTER-02-QURANIC-FOUNDATION-OF-GOOD-CHARACTER.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | First Urdu editorial draft; source and reviews pending |
 | 03 | The Character of Prophet Muhammad ﷺ | — | — | — | Outline only |
 | 04 | Truthfulness and Trustworthiness | — | — | — | Outline only |
 | 05 | Patience and Gratitude | — | — | — | Outline only |
@@ -20,6 +20,11 @@
 | 13 | Ethical Decision-Making | — | — | — | Outline only |
 | 14 | Building Good Character Through Daily Practice | — | — | — | Outline only |
 
+## Chapter 02 visuals
+
+- [Qur'anic guidance to character](visuals/CHAPTER-02-QURANIC-GUIDANCE-TO-CHARACTER.svg)
+- [Qur'anic virtues overview](visuals/CHAPTER-02-QURANIC-VIRTUES-OVERVIEW.svg)
+
 ## Chapter 01 visuals
 
 - [Character formation diagram](visuals/CHAPTER-01-CHARACTER-FORMATION-DIAGRAM.svg)
@@ -27,4 +32,4 @@
 
 ## Review status
 
-The chapter is an initial editorial draft. Qur'anic passage selection, printed-edition collation, Hadith selection/takhrij, classical-source page checks, qualified scholarly review, Urdu/Arabic proofreading, educational review and safeguarding review remain outstanding. No scholarly approval is implied.
+Chapters 01 and 02 are initial editorial drafts. For Chapter 02, Qur'anic passage selection is preliminary; printed-edition collation, tafsir context checks, any required Hadith selection/takhrij, classical-source page checks, qualified scholarly review, Urdu/Arabic proofreading, educational review and safeguarding review remain outstanding. No scholarly approval is implied.
