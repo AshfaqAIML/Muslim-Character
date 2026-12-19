@@ -63,3 +63,5 @@
 ## Review status
 
 Chapters 01–08 are initial editorial drafts. For Chapter 03, the Qur'anic passage, Hadith reports and Seerah topics remain research candidates; no individual Hadith or historical report is presented as authenticated. Printed-edition collation, exact report-level takhrij, tafsir/Seerah context checks, qualified scholarly review, Urdu/Arabic proofreading, educational review and safeguarding review remain outstanding. No scholarly approval is implied.
+
+- [Chapter 09 manuscript](books/VOLUME-01/chapters/CHAPTER-09-FORGIVENESS-AND-CONTROLLING-ANGER.md) · [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md) · [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md) · [Anger pause plan](books/VOLUME-01/chapters/visuals/CHAPTER-09-ANGER-PAUSE-PLAN.svg) · [Forgiveness, reconciliation and trust](books/VOLUME-01/chapters/visuals/CHAPTER-09-FORGIVENESS-RECONCILIATION-TRUST.svg)
