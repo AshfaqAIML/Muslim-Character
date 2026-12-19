@@ -20,14 +20,14 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 11 | A03, A05, A06, A07, YE-01, A02, YE-03, YE-04, YE-05, B01 and B02; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 125 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 6 B02 |
-| Separate chapter answer keys | 113 | One separate answer key is now recorded for each B02 first-draft chapter; other workspace snapshots may have historical count differences |
-| Chapters not yet drafted in these eleven workspaces | 17 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 14 / 14; B02 has 6 / 13 |
+| Chapter manuscripts across these workspaces | 126 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 7 B02 |
+| Separate chapter answer keys | 114 | One separate answer key is now recorded for each B02 first-draft chapter; other workspace snapshots may have historical count differences |
+| Chapters not yet drafted in these eleven workspaces | 16 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 14 / 14; B02 has 7 / 13 |
 | Books ready for publication | 0 | All eight manuscript workspaces have open quality or publication gates |
 
 <text> </text>
 
-**Important:** The 125 drafted manuscripts represent first-draft work across eleven course/edition workspaces; draft counts do not imply scholarly approval or publication readiness.
+**Important:** The 126 drafted manuscripts represent first-draft work across eleven course/edition workspaces; draft counts do not imply scholarly approval or publication readiness.
 
 ---
 
@@ -74,7 +74,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | Course | Planned volumes | Workspace / current content | Draft progress | Current stage |
 |---|---:|---|---:|---|
 | [B01 — Akhlaq](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/README.md) | 1 | Volume I Chapters 01–14 manuscripts, separate teacher keys, preliminary source registers and twenty-eight original SVG visuals; consolidated course outline document maintained | 14 / 14 | First-draft set complete; source collation and all review gates pending |
-| [B02 — Adab](../../courses/B02-ADAB-MANNERS-ETIQUETTE-AND-ISLAMIC-SOCIAL-CONDUCT/README.md) | 1 | Consolidated course outline; Volume I Chapters 01–06 manuscripts, separate answer keys, preliminary source registers and twelve original SVG visuals | 6 / 13 | First Urdu editorial drafts; source collation and review gates pending |
+| [B02 — Adab](../../courses/B02-ADAB-MANNERS-ETIQUETTE-AND-ISLAMIC-SOCIAL-CONDUCT/README.md) | 1 | Consolidated course outline; Volume I Chapters 01–07 manuscripts, separate answer keys, preliminary source registers and fourteen original SVG visuals | 7 / 13 | First Urdu editorial drafts; source collation and review gates pending |
 | B03 — Tazkiyah | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B04 — Worship and Spiritual Discipline | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B05 — Muslim Identity and Personal Development | 1 | No manuscript workspace found | 0 / planned | Planned |
@@ -514,3 +514,8 @@ Chapter 11 — *Avoiding Pride, Jealousy and Backbiting* — first Urdu editoria
 ### B01 — Chapter 14 completed — 19 December 2026
 
 Chapter 14 — *Building Good Character Through Daily Practice* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed to `main`. Updated the B01 course README, Volume I chapter index and pending-work tracker. B01 first-draft progress: **14/14**; 14 manuscripts, 14 separate answer keys and 28 SVG visuals. The manuscript follows the approved outline: a twelve-month character plan, morning intention and evening review, consensual monthly companion check-in, weekly study of a Prophetic trait, quarterly practical self-assessment, repentance and renewed effort after setbacks, and lifelong development. The self-review is not a measure of piety or spiritual worth. No unverified Qur'anic/Hadith quotation, dua wording, number, grading, attribution or page reference is asserted. Printed-edition collation, qualified scholarly review, Urdu/Arabic proofreading, educational, accessibility and safeguarding review remain open. B01 first-draft cycle is complete; this is not scholarly approval or publication readiness.
+
+
+### B02 — Chapter 07 update — 19 December 2026
+
+Chapter 07 — *Speaking, Listening and Communication* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed and fetched back from `main`. B02 first-draft progress: **7/13**; fourteen original SVG visuals across Chapters 01–07. The manuscript follows the three approved outline topics: speech rules, speaking well and listening as adab. Qur'anic passages and Hadith themes are research locators only; no unverified Arabic text, translation, report wording, number or grading is quoted. The listening guidance avoids treating eye contact as a universal requirement and preserves safe reporting where silence would conceal harm. Printed-edition collation, qualified scholarly review, Urdu/Arabic proofreading, educational/accessibility and safeguarding review remain open. Next: Chapter 08 — Eating, Drinking and Cleanliness.
