@@ -2,12 +2,11 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B03
 
-This is the B03 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the B03 course planning workspace. The consolidated `course_outline_document.md` has now been created after reviewing the architecture, volume specification, all fourteen chapter outlines, project charter, scholarly/source framework, editorial guide, templates, assessment framework and safeguarding policy. **No chapter manuscript exists yet.** This document is a planning reference, not approved teaching material.
 
 ## Documents
+
+- [Consolidated course outline document](course_outline_document.md) — mandatory planning reference covering all fourteen chapters, source controls, scope boundaries, safeguarding and review gates
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
@@ -19,7 +18,7 @@ teaching material.
 - Core textbook: *Purifying the Heart: Tazkiyah, Self-Discipline and Spiritual Growth*
 - Planned volumes: 1 · Planned chapters: 14
 - Target age: 14+ · Prerequisites: A01, A02 and B01
-- Status: **Planned — architecture and outlines only**
+- Status: **Planning complete — consolidated outline document created; chapter drafting not yet started (0/14)**
 
 ## How to write a chapter here
 
