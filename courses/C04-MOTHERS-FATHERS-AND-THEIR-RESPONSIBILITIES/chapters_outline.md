@@ -20,7 +20,7 @@
 | Document version | 1.0 |
 | Preparation date | 19 December 2026 |
 | Document status | Consolidated planning document. It is not a manuscript, not scholarly approval, and not a publication release. |
-| Repository branch / source state | `main` @ `320ef87` (repository state inspected for this document) |
+| Repository branch / source state | `main` @ `294a8a6` (repository state inspected for this document) |
 
 **Exact source documents consulted for this consolidation**
 
