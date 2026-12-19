@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="t d">
+<title id="t">جماعت میں دیر سے شامل ہونے والا</title><desc id="d">امام، پہلے سے موجود مقتدیوں اور بعد میں آنے والے مسبوق کے تعلق کا غیر انسانی خاکہ، کسی رکعت کا فتویٰ نہیں۔</desc>
+<rect width="1200" height="900" fill="#f7f6f1"/>
+<text x="600" y="75" text-anchor="middle" font-family="Noto Naskh Arabic,serif" font-size="42" fill="#173b35">جماعت میں دیر سے شامل ہونے والا</text>
+<text x="600" y="118" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#596b64">اصطلاح: مسبوق — عملی احکام نماز کی نوعیت کے مطابق مستند متن سے سیکھیں</text>
+<rect x="410" y="180" width="380" height="100" rx="20" fill="#e5eee8" stroke="#648777" stroke-width="3"/>
+<text x="600" y="222" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#1e493b">امام</text>
+<text x="600" y="255" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#53665e">نماز کی قیادت</text>
+<g fill="#e8edf4" stroke="#7189a3" stroke-width="3">
+<rect x="170" y="360" width="260" height="105" rx="18"/><rect x="470" y="360" width="260" height="105" rx="18"/><rect x="770" y="360" width="260" height="105" rx="18"/>
+</g>
+<g font-family="sans-serif" text-anchor="middle" fill="#2b4359">
+<text x="300" y="405" font-size="25">مقتدی</text><text x="300" y="438" font-size="18">پہلے سے جماعت میں</text>
+<text x="600" y="405" font-size="25">مقتدی</text><text x="600" y="438" font-size="18">امام کی پیروی</text>
+<text x="900" y="405" font-size="25">مسبوق</text><text x="900" y="438" font-size="18">بعد میں شامل ہوا</text>
+</g>
+<path d="M600 280v55m-10 -10 10 10 10 -10" stroke="#7d9287" stroke-width="4" fill="none"/>
+<path d="M300 465v75h600v-75" stroke="#7d9287" stroke-width="3" fill="none" stroke-dasharray="8 8"/>
+<rect x="250" y="585" width="700" height="120" rx="20" fill="#fff" stroke="#9b825e" stroke-width="2"/>
+<text x="600" y="630" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#58452f">امام کے سلام کے بعد باقی رکعات</text>
+<text x="600" y="670" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#665744">ترتیب، قراءت اور قعدے کی تفصیل حنفی متن سے سیکھیں</text>
+<text x="600" y="790" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#596b64">یہ خاکہ صرف اصطلاح اور کردار دکھاتا ہے؛ رکعات کا حساب یا فتویٰ نہیں۔</text>
+</svg>
