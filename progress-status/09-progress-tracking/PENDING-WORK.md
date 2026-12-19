@@ -1,3 +1,13 @@
+### B05 — Chapter 11 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 11 — Digital Identity and Social Pressure** to the main branch: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Digital Identity Audit Sheet; Comparison Antidote Card). B05 first-draft progress is now **11/12 chapter packages**: eleven manuscripts, eleven separate teacher keys, eleven preliminary source registers and twenty-two original SVG visuals.
+
+The package follows the three approved topics: the online self and digital footprint; curated online lives, comparison, gratitude and the limits of popularity metrics; and a dignified digital identity expressed through truthful, purposeful posts and flexible digital resets. The profile audit is optional and private, accepts fictional profiles and never asks for passwords, usernames, screenshots or private messages. The chapter distinguishes privacy-protecting pseudonyms from using anonymity to harm or deceive. It preserves B02's ownership of detailed adab and D05's ownership of technical privacy/security, platform mechanics, posting conduct, misinformation processes and digital wellbeing.
+
+Research leads include Qur'an 17:36, 24:15–16, 33:70, 49:6 and 49:11–12; Sahih al-Bukhari 6018; Sahih Muslim 2589; the APA 2023 adolescent social-media health advisory; and UNICEF online privacy guidance. Online locator pages were opened for the Qur'anic passages and Hadith reports, and APA/UNICEF material was reviewed for preliminary educational context. All source-register entries nevertheless remain **UNVERIFIED** pending selected printed-source collation, Urdu translation/tafsir checks, Hadith-numbering reconciliation and qualified review. Contemporary research is not treated as religious proof, and its findings are not generalised to all young people.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat Tafsir and Hadith review, educational/developmental and digital-safety review, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance. **Next B05 task:** Chapter 12 — *Preparing for Responsible Adulthood*.
+
 ### B05 — Chapter 10 initial editorial package committed — 19 December 2026
 
 Committed **Chapter 10 — Independence and Accountability** to the main branch: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Independence Ladder; Personal Ledger Template). B05 first-draft progress is now **10/12 chapter packages**: ten manuscripts, ten separate teacher keys, ten preliminary source registers and twenty original SVG visuals.
@@ -6,7 +16,7 @@ The chapter follows the three approved topics: staged independence; self-account
 
 Research leads include Qur'an 4:58, 6:164, 17:34, 17:36, 31:14–15, 2:286 and 103:1–3; Sahih al-Bukhari 7138; Sahih Muslim 1829a; and selected classical and adolescent-development literature. Online locator pages for Bukhari 7138 and Muslim 1829a were checked, but every source entry remains **UNVERIFIED** pending selected printed-edition collation, translation and tafsir checks, numbering reconciliation and qualified review. The two Hadith placements remain distinct; their historical household examples require contextual scholarly review and must not be converted into rigid modern gender roles.
 
-Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir and Hadith review, educational/family-development, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance. **Next B05 task:** Chapter 11 — *Digital Identity and Social Pressure*.
+Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir and Hadith review, educational/family-development, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance. **Next B05 task at the time of this Chapter 10 entry:** Chapter 11 — *Digital Identity and Social Pressure* (completed in the entry above; next is Chapter 12).
 
 ### B05 — Chapter 09 initial editorial package committed — 19 December 2026
 
