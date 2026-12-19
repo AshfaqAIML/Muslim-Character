@@ -1,3 +1,11 @@
+### B04 — Chapter 06 preliminary online source-locator audit recorded — 19 December 2026
+
+Added a dated, clearly limited online locator spot-check to the existing [Chapter 06 preliminary source register](../../courses/B04-WORSHIP-AND-SPIRITUAL-DISCIPLINE/books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md). The cross-check records the Qur'anic research locators (13:28, 33:41–42, 2:152 and 43:13–14) and the online Hadith locator matches. It clarifies that Bukhari 6324 contains both the waking and bedtime wording; Bukhari 6407 and 7405 are distinct reports; the leaving-home formula is indexed in Riyad as-Salihin 83; the travel supplication is indexed at Sahih Muslim 1342 via Ibn 'Umar; and the Anas return report has the specific online locator Sahih Muslim 1345a alongside Riyad as-Salihin 987. These routes are kept separate.
+
+**Evidence boundary:** this was an online-text locator comparison only. It is not selected printed-edition collation, does not establish the adopted Urdu translation, and does not complete Hadith grading, tafsir or specialist review. **All Chapter 06 source entries remain UNVERIFIED.** No source, scholarly, educational, editorial, accessibility or safeguarding gate has been marked complete.
+
+**Next B04 source-collation dependency:** Upload the selected Mushaf, approved Urdu translation/tafsir, Sahih al-Bukhari, Sahih Muslim, the relevant Sunan editions, Riyad as-Salihin and selected classical works; or provide exact publisher, editor/translator, edition, printing and year details. Then compare every quoted Arabic phrase and Urdu meaning word-for-word, record the edition-specific book/chapter/number and page/section, and submit the appropriate claims for qualified Sunni Hanafi/Ahl-e-Sunnat Tafsir, Hadith and Aqidah review. The manuscript, teacher key and two visuals already exist; B04's initial first-draft set is 12/12, so no further Chapter 06 drafting is required before this evidence step.
+
 ### B05 — Chapter 07 initial editorial package committed — 19 December 2026
 
 Committed **Chapter 07 — Education and Career Aspirations** to `main` as an initial Urdu-first editorial package:
