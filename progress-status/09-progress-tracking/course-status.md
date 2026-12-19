@@ -4,7 +4,7 @@
 **Course catalogue:** [Books & Manuscript Catalogue](../02-books-and-learning-content/books/README.md)
 **Governing curriculum:** [Master Curriculum Catalogue v1.0](../01-curriculum-architecture/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md)
 **Pathways:** [Age-Based Islamic Learning Pathways v1.0](../01-curriculum-architecture/pathways/AGE_BASED_ISLAMIC_LEARNING_PATHWAYS_v1.0.md)
-**Last audited:** 18 December 2026
+**Last audited:** 19 December 2026
 **Scope:** 36 parent courses, 50 planned core textbook volumes, five age-based pathways, 59 pathway-specific titles, and 15 supplementary resources.
 
 > **Purpose:** This is the live, repository-level progress dashboard. It shows which course workspaces exist, how much instructional content has been drafted, and which quality or publication gates remain open. It must be updated whenever course content is added, revised, reviewed or published.
@@ -19,10 +19,10 @@
 | Planned core textbook volumes | 50 | Planned programme scope |
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
-| Manuscript workspaces with chapter drafts | 9 | A03, A05, A06, A07, YE-01, A02, YE-03, YE-04 and YE-05; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 105 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 |
-| Separate chapter answer keys | 105 | Matching the 93 current chapter manuscripts |
-| Chapters not yet drafted in these nine workspaces | 10 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12 |
+| Manuscript workspaces with chapter drafts | 10 | A03, A05, A06, A07, YE-01, A02, YE-03, YE-04, YE-05 and B01; A03 and YE-03 are paused |
+| Chapter manuscripts across these workspaces | 106 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 2 B01 |
+| Separate chapter answer keys | 106 | Matching the 93 current chapter manuscripts |
+| Chapters not yet drafted in these ten workspaces | 22 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 2 / 14 |
 | Books ready for publication | 0 | All eight manuscript workspaces have open quality or publication gates |
 
 <text> </text>
@@ -73,7 +73,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 
 | Course | Planned volumes | Workspace / current content | Draft progress | Current stage |
 |---|---:|---|---:|---|
-| [B01 — Akhlaq](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/README.md) | 1 | Volume I Chapter 01 manuscript, separate answer key, preliminary source register and two original SVG visuals; consolidated course outline document created | 1 / 14 | First Urdu editorial draft; source collation and all review gates pending |
+| [B01 — Akhlaq](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/README.md) | 1 | Volume I Chapters 01–02 manuscripts, separate teacher keys, preliminary source registers and four original SVG visuals; consolidated course outline document created | 2 / 14 | First Urdu editorial drafts; source collation and all review gates pending |
 | B02 — Adab | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B03 — Tazkiyah | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B04 — Worship and Spiritual Discipline | 1 | No manuscript workspace found | 0 / planned | Planned |
