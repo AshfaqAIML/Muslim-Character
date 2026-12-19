@@ -2,7 +2,7 @@
 
 **Book:** *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*  
 **Course:** B06 — Emotional Maturity, Resilience and Relationships  
-**Status:** Chapters 01–07 have initial editorial packages. Chapters 08–12 remain planned. Source collation and all qualified human review gates remain open.
+**Status:** Chapters 01–08 have initial editorial packages. Chapters 09–12 remain planned. Source collation and all qualified human review gates remain open.
 
 | Chapter | Official title | Outline | Manuscript | Teacher answer key | Preliminary source register | Visual resources | Status |
 |---:|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@
 | 05 | Grief, Loss and Patience | [Outline](../chapter-outlines/CHAPTER-05-OUTLINE.md) | [Manuscript](CHAPTER-05-GRIEF-LOSS-AND-PATIENCE.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Mourning path map](visuals/CHAPTER-05-MOURNING-PATH-MAP.svg) · [Support presence guide](visuals/CHAPTER-05-SUPPORT-PRESENCE-GUIDE.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 06 | Self-Respect and Healthy Boundaries | [Outline](../chapter-outlines/CHAPTER-06-OUTLINE.md) | [Manuscript](CHAPTER-06-SELF-RESPECT-AND-HEALTHY-BOUNDARIES.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Boundary ladder](visuals/CHAPTER-06-BOUNDARY-LADDER-DIAGRAM.svg) · [Boundary scripts](visuals/CHAPTER-06-BOUNDARY-SCRIPTS-CARD.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 07 | Empathy and Understanding Others | [Outline](../chapter-outlines/CHAPTER-07-OUTLINE.md) | [Manuscript](CHAPTER-07-EMPATHY-AND-UNDERSTANDING-OTHERS.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Three-lens card](visuals/CHAPTER-07-EMPATHY-THREE-LENS-CARD.svg) · [Perspective worksheet](visuals/CHAPTER-07-PERSPECTIVE-WORKSHEET.svg) | Initial Urdu-first editorial package; all source and review gates open |
-| 08 | Communication and Conflict Resolution | [Outline](../chapter-outlines/CHAPTER-08-OUTLINE.md) | — | — | — | — | Planned — outline only |
+| 08 | Communication and Conflict Resolution | [Outline](../chapter-outlines/CHAPTER-08-OUTLINE.md) | [Manuscript](CHAPTER-08-COMMUNICATION-AND-CONFLICT-RESOLUTION.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Conflict rules poster](visuals/CHAPTER-08-CONFLICT-RULES-POSTER.svg) · [Resolution process](visuals/CHAPTER-08-RESOLUTION-PROCESS-STEPS.svg) | Initial Urdu-first editorial package; all source and review gates open |
 | 09 | Forgiveness Without Accepting Abuse | [Outline](../chapter-outlines/CHAPTER-09-OUTLINE.md) | — | — | — | — | Planned — outline only |
 | 10 | Resilience and Seeking Support | [Outline](../chapter-outlines/CHAPTER-10-OUTLINE.md) | — | — | — | — | Planned — outline only |
 | 11 | Mental Health Literacy and Professional Help | [Outline](../chapter-outlines/CHAPTER-11-OUTLINE.md) | — | — | — | — | Planned — outline only |
@@ -76,3 +76,12 @@ Source leads include Qur'an 59:9; Sahih al-Bukhari 6129; and Sunan Abi Dawud 496
 The B06 chapter index, course README, consolidated chapter outline, course outline document, architecture, book specification, pending-work record and central progress dashboard have been updated. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, educational/psychological review, Urdu/Arabic proofreading, editorial, accessibility and safeguarding checks remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied.
 
 **Next B06 task:** Chapter 08 — *Communication and Conflict Resolution*.
+
+
+## Chapter 08 package and review note
+
+The initial five-file package comprises the Urdu-first manuscript, separate teacher answer key, preliminary source register, Conflict Rules Poster SVG and Resolution Process Steps SVG. It follows the approved three-topic outline: truthful and kind communication; clean speech, listening, I-statements and a safe pause; and a restorative process with responsibility, repair and a small agreement. The I-statement, time-out and written agreement are modern educational tools, not Qur'anic or Prophetic formulas. Direct discussion or mediation is not required where safety, coercion, harassment or power imbalance is at issue. Practical work may use a fictional or low-stakes case and requires no personal disclosure.
+
+Qur'anic leads include Aal Imran 3:159, Fussilat 41:34–36 and Al-Hujurat 49:11–12. Hadith leads include the speak-good-or-remain-silent report and the report on safety from one's tongue and hand; anthology locators must be traced to primary collections. All sources remain UNVERIFIED pending printed-source collation and qualified review. Scholarly, educational/psychological, Urdu/Arabic, editorial, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions.
+
+**B06 progress:** 8/12 initial chapter packages; 16/24 planned SVG visuals. Chapters 09–12 remain planned. **Next: Chapter 09 — Forgiveness Without Accepting Abuse.**
