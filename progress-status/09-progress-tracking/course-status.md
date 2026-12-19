@@ -74,8 +74,8 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | Course | Planned volumes | Workspace / current content | Draft progress | Current stage |
 |---|---:|---|---:|---|
 | [B01 — Akhlaq](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/README.md) | 1 | Volume I Chapters 01–14 manuscripts, separate teacher keys, preliminary source registers and twenty-eight original SVG visuals; consolidated course outline document maintained | 14 / 14 | First-draft set complete; source collation and all review gates pending |
-| [B02 — Adab](../../courses/B02-ADAB-MANNERS-ETIQUETTE-AND-ISLAMIC-SOCIAL-CONDUCT/README.md) | 1 | Consolidated course outline; Volume I Chapters 01–11 manuscripts, separate answer keys, preliminary source registers and twenty-two original SVG visuals | 11 / 13 | First Urdu editorial drafts; source collation and review gates pending |
-| B03 — Tazkiyah | 1 | No manuscript workspace found | 0 / planned | Planned |
+| [B02 — Adab](../../courses/B02-ADAB-MANNERS-ETIQUETTE-AND-ISLAMIC-SOCIAL-CONDUCT/README.md) | 1 | Consolidated course outline; Volume I Chapters 01–13 manuscripts, separate answer keys, preliminary source registers and twenty-six original SVG visuals | 13 / 13 | First Urdu editorial drafts; source collation and review gates pending |
+| [B03 — Tazkiyah](../../courses/B03-TAZKIYAH-PURIFICATION-OF-THE-HEART-AND-SOUL/README.md) | 1 | Course architecture, Volume I specification, 14 chapter outlines and consolidated course outline document; no chapter manuscripts yet | 0 / 14 | Planning complete; first chapter draft not started |
 | B04 — Worship and Spiritual Discipline | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B05 — Muslim Identity and Personal Development | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B06 — Emotional Maturity and Resilience | 1 | No manuscript workspace found | 0 / planned | Planned |
