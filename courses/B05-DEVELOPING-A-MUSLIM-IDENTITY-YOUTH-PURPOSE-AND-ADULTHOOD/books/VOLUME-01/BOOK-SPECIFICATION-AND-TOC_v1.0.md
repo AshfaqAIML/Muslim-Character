@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial editorial production underway.** Chapters 01–11 have initial Urdu-first manuscript packages, separate teacher answer keys, preliminary source registers and twenty-two SVG visuals. Chapter 12 remains outline-only. Source collation and all scholarly, educational, editorial, accessibility and safeguarding gates remain open; nothing is scholarly approved or publication-ready.
+**Status: Initial editorial packages committed for all 12 chapters.** Chapters 01–12 have Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and twenty-four SVG visuals. Source collation and all scholarly, educational, editorial, accessibility and safeguarding gates remain open; nothing is scholarly approved or publication-ready.
 
 ## Book Identity
 
@@ -121,3 +121,7 @@ Chapter 10 now has its initial Urdu-first manuscript, separate teacher answer ke
 ### Chapter 11 — Digital Identity and Social Pressure
 
 Chapter 11 now has its initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. B05 Volume I first-draft coverage is **11/12 chapter packages and 22/24 visuals**. The chapter focuses on online identity, digital traces, social comparison, gratitude and values-aligned posting. The profile audit is private and may use a fictional profile; no account disclosure is required. It keeps detailed adab with B02 and technical digital ethics with D05. All source leads remain UNVERIFIED pending selected printed-source collation, qualified Tafsir/Hadith review and educational review. Editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. This is not scholarly approval or publication clearance.
+
+### Chapter 12 — Preparing for Responsible Adulthood
+
+Chapter 12 now has its Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Readiness Rubric; Covenant Template). B05 Volume I first-draft coverage is **12/12 chapter packages and 24/24 visuals**. The closing chapter integrates the five readiness domains, adaptable five-year milestones, safe mentors and companions, self-governance, family/community contribution, lifelong learning and a private revisable covenant. It preserves the School C family-and-relationships forward path and the B04 Worship and Spiritual Discipline pathway link. The mentor signature is not mandatory, and no faith or sincerity score is assigned. Any fixed graduation du'a remains unselected; the manuscript does not invent or attribute a formula. All Qur'anic and Hadith locators and other source leads remain UNVERIFIED pending printed-source collation and qualified review. D-03/D-04 and all human review gates remain open. This is not scholarly approval or publication clearance.
