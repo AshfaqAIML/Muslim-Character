@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1050" viewBox="0 0 1400 1050" role="img" aria-labelledby="title desc">
+<title id="title">روزے کی تربیت کا تین رخی خاکہ</title>
+<desc id="desc">An Urdu, non-depictive learning diagram showing three connected dimensions of fasting: bodily discipline, inward training of patience and gratitude, and social empathy and responsibility. Taqwa is shown as the Qur'anic goal. The diagram is not a legal classification or spiritual score.</desc>
+<rect width="1400" height="1050" fill="#f7f5ef"/>
+<text x="700" y="72" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="43" font-weight="700" fill="#17324d">روزے کی تربیت: جسم، دل اور معاشرہ</text>
+<text x="700" y="120" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="22" fill="#526477">قرآنی مقصد: تقویٰ — البقرہ 2:183</text>
+<path d="M700 190 L1040 790 L360 790 Z" fill="#e6edf4" stroke="#6f879c" stroke-width="4"/>
+<path d="M700 190 L870 490 L530 490 Z" fill="#edf4eb" stroke="#80a18a" stroke-width="3"/>
+<path d="M530 490 L870 490 L1040 790 L360 790 Z" fill="#f8efe3" stroke="#bd9b70" stroke-width="3"/>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle">
+<text x="700" y="285" font-size="34" font-weight="700" fill="#21483b">دل کی تربیت</text>
+<text x="700" y="330" font-size="22" fill="#345247">صبر • شکر • جواب دہی</text>
+<text x="700" y="385" font-size="18" fill="#526477">خواہش اور ردِعمل کو اصول کے تابع رکھنے کی کوشش</text>
+<text x="700" y="575" font-size="35" font-weight="700" fill="#604627">جسم کی تربیت</text>
+<text x="700" y="620" font-size="23" fill="#6d5438">بھوک • پیاس • معمولات میں نظم</text>
+<text x="700" y="668" font-size="19" fill="#765f45">صحت اور استطاعت کا احترام</text>
+<rect x="410" y="715" width="580" height="88" rx="18" fill="#17324d"/>
+<text x="700" y="752" font-size="32" font-weight="700" fill="#fff">معاشرتی تربیت</text>
+<text x="700" y="783" font-size="20" fill="#e8eef5">ہمدردی • خدمت • حقوق کا خیال</text>
+</g>
+<rect x="340" y="850" width="720" height="100" rx="24" fill="#fff" stroke="#a9b6c1" stroke-width="2"/>
+<text x="700" y="892" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="31" font-weight="700" fill="#17324d">تقویٰ کی طرف تربیت</text>
+<text x="700" y="927" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="18" fill="#526477">تعلیمی خاکہ — شرعی ارکان، قانونی چارٹ یا روحانی پیمانہ نہیں</text>
+<text x="700" y="1000" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="18" fill="#526477">روزہ صحت کو نقصان پہنچانے یا دوسروں پر دباؤ ڈالنے کا نام نہیں۔ تفصیلی احکام کے لیے A08 اور اہلِ علم۔</text>
+</svg>
