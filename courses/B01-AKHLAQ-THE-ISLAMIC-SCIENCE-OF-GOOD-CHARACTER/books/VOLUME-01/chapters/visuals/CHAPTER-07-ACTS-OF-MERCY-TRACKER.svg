@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">اعمالِ رحمت کا سات روزہ جائزہ</title>
+<desc id="desc">سات دن کی خالی جدول جس میں انسان، جانور یا ماحول کے لیے محفوظ اور باعزت عمل لکھا جا سکتا ہے۔ ذاتی تفصیلات یا تصاویر درکار نہیں۔</desc>
+<rect width="1200" height="760" rx="28" fill="#fbfaf6"/>
+<text x="600" y="70" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="40" fill="#203b36">اعمالِ رحمت — سات روزہ جائزہ</text>
+<text x="600" y="112" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#53635d">ایک عمل انسان کے لیے، ایک جانور یا ماحول کے لیے</text>
+<rect x="65" y="150" width="1070" height="500" rx="18" fill="#ffffff" stroke="#9bb2a5" stroke-width="3"/>
+<path d="M65 220 H1135 M65 281 H1135 M65 342 H1135 M65 403 H1135 M65 464 H1135 M65 525 H1135 M65 586 H1135" stroke="#c6d4cc" stroke-width="2"/>
+<path d="M190 150 V650 M660 150 V650" stroke="#9bb2a5" stroke-width="3"/>
+<g font-family="Noto Naskh Arabic, serif" fill="#203b36" font-size="23" text-anchor="middle">
+<text x="125" y="195">دن</text><text x="425" y="195">انسان کے لیے عمل</text><text x="895" y="195">جانور / ماحول کے لیے عمل</text>
+<text x="125" y="260">1</text><text x="125" y="321">2</text><text x="125" y="382">3</text><text x="125" y="443">4</text><text x="125" y="504">5</text><text x="125" y="565">6</text><text x="125" y="626">7</text>
+</g>
+<rect x="95" y="675" width="1010" height="58" rx="14" fill="#e5efe9"/>
+<text x="600" y="712" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="22" fill="#203b36">عمل محفوظ، باعزت اور رضامندی کے ساتھ ہو؛ ذاتی معلومات درج نہ کریں۔</text>
+</svg>
