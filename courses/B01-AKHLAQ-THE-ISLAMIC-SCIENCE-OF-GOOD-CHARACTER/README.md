@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B01
 
-This is the B01 course workspace. Chapters 01–04 now have initial Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapters 05–14 remain at outline stage. The first draft is not scholar-approved or publication-ready.
+This is the B01 course workspace. Chapters 01–05 now have initial Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapters 06–14 remain at outline stage. The first draft is not scholar-approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B01 course workspace. Chapters 01–04 now have initial Urdu editori
 - Core textbook: *Beautiful Character: Building the Muslim Personality Through Akhlaq*
 - Planned volumes: 1 · Planned chapters: 14
 - Target age: 7–25 · Prerequisites: None; A03 recommended
-- Status: **Chapters 01–04 first editorial drafts; 4/14 chapters drafted**
+- Status: **Chapters 01–05 first editorial drafts; 5/14 chapters drafted**
 
 ## Chapter progress
 
@@ -26,6 +26,7 @@ This is the B01 course workspace. Chapters 01–04 now have initial Urdu editori
 - [Chapter 02 manuscript](books/VOLUME-01/chapters/CHAPTER-02-QURANIC-FOUNDATION-OF-GOOD-CHARACTER.md) · [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) · [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Visual 1](books/VOLUME-01/chapters/visuals/CHAPTER-02-QURANIC-GUIDANCE-TO-CHARACTER.svg) · [Visual 2](books/VOLUME-01/chapters/visuals/CHAPTER-02-QURANIC-VIRTUES-OVERVIEW.svg)
 - [Chapter 03 manuscript](books/VOLUME-01/chapters/CHAPTER-03-CHARACTER-OF-PROPHET-MUHAMMAD.md) · [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) · [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md) · [Visual 1](books/VOLUME-01/chapters/visuals/CHAPTER-03-SEERAH-SOURCE-RESEARCH-METHOD.svg) · [Visual 2](books/VOLUME-01/chapters/visuals/CHAPTER-03-PROPHETIC-CHARACTER-THEMES.svg)
 - [Chapter 04 manuscript](books/VOLUME-01/chapters/CHAPTER-04-TRUTHFULNESS-AND-TRUSTWORTHINESS.md) · [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md) · [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md) · [Integrity pillars visual](books/VOLUME-01/chapters/visuals/CHAPTER-04-INTEGRITY-PILLARS.svg) · [Trust audit worksheet](books/VOLUME-01/chapters/visuals/CHAPTER-04-TRUST-AUDIT-WORKSHEET.svg)
+- [Chapter 05 manuscript](books/VOLUME-01/chapters/CHAPTER-05-PATIENCE-AND-GRATITUDE.md) · [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md) · [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md) · [Sabr and shukr balance](books/VOLUME-01/chapters/visuals/CHAPTER-05-SABR-SHUKR-BALANCE.svg) · [Seven-day reflection worksheet](books/VOLUME-01/chapters/visuals/CHAPTER-05-SEVEN-DAY-REFLECTION.svg)
 - [Chapter 01 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
 - [Chapter 01 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
 
