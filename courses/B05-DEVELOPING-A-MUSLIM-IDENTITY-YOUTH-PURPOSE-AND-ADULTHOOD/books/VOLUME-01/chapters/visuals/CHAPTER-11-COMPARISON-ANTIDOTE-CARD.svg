@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Comparison Antidote Card — سماجی موازنے سے متوازن سوچ تک</title>
+  <desc id="desc">An Urdu-first educational flow card showing four steps: notice the comparison, remember that a post is only a selected part of life, return attention to gratitude and personal values, and choose one realistic next step. A note says gratitude does not deny difficulties and likes or followers do not measure human worth.</desc>
+  <defs>
+    <style>
+      .heading{font:700 34px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#102a43}
+      .sub{font:500 19px "Noto Sans",sans-serif;fill:#486581}
+      .step{font:700 25px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#102a43}
+      .txt{font:500 19px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#334e68}
+      .note{font:700 21px "Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#243b53}
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#475569"/></marker>
+  </defs>
+  <rect width="1200" height="900" fill="#f8fafc"/>
+  <rect x="32" y="28" width="1136" height="844" rx="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="600" y="82" text-anchor="middle" class="heading">سماجی موازنے سے متوازن سوچ تک</text>
+  <text x="600" y="116" text-anchor="middle" class="sub">Comparison antidote • سوچ، شکر اور ایک مناسب قدم</text>
+
+  <g>
+    <rect x="270" y="160" width="660" height="118" rx="20" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <text x="600" y="204" text-anchor="middle" class="step">۱ — موازنہ پہچانیں</text>
+    <text x="600" y="240" text-anchor="middle" class="txt">کیا میں اپنی قدر کو کسی پوسٹ یا تعداد سے ناپ رہا ہوں؟</text>
+  </g>
+  <path d="M600 280 V326" stroke="#475569" stroke-width="4" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="270" y="340" width="660" height="118" rx="20" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+    <text x="600" y="384" text-anchor="middle" class="step">۲ — مکمل حقیقت یاد کریں</text>
+    <text x="600" y="420" text-anchor="middle" class="txt">پوسٹ زندگی کا منتخب حصہ ہے، پوری کہانی نہیں۔</text>
+  </g>
+  <path d="M600 460 V506" stroke="#475569" stroke-width="4" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="270" y="520" width="660" height="118" rx="20" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+    <text x="600" y="564" text-anchor="middle" class="step">۳ — شکر اور اقدار کی طرف لوٹیں</text>
+    <text x="600" y="600" text-anchor="middle" class="txt">اپنی نعمت، صلاحیت اور اصل مقصد یاد کریں۔</text>
+  </g>
+  <path d="M600 640 V686" stroke="#475569" stroke-width="4" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="270" y="700" width="660" height="100" rx="20" fill="#ede9fe" stroke="#6d28d9" stroke-width="3"/>
+    <text x="600" y="742" text-anchor="middle" class="step">۴ — ایک مناسب قدم چنیں</text>
+    <text x="600" y="775" text-anchor="middle" class="txt">سیکھیں، مشق کریں، یا مواد سے عارضی فاصلہ رکھیں۔</text>
+  </g>
+  <text x="600" y="840" text-anchor="middle" class="note">شکر مشکلات سے انکار نہیں؛ likes اور followers انسانی قدر نہیں ناپتے۔</text>
+</svg>
