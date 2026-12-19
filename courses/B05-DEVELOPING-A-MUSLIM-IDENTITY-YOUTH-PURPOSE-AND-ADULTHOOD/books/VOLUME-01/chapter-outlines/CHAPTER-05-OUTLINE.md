@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 5
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package committed; source and review gates open
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial editorial package committed.** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two SVG visuals exist on main. No religious source is verified and no scholarly, educational, editorial, accessibility or safeguarding approval is implied.
 
 ## Chapter Purpose
 
@@ -89,12 +89,13 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first draft committed; editorial development remains open
+- Source collation: Pending selected print-edition checks
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial and Urdu/Arabic review: Pending
+- Accessibility and safeguarding review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
@@ -102,3 +103,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Implementation note — 19 December 2026
+
+The initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals have been committed. The friendship audit and three refusal-line rehearsal are private and optional; real personal disclosures are not required. Close-friend Hadith research leads are recorded separately (Bukhari 2101; Abu Dawud 4833; Tirmidhi 2378), with grading and source-edition differences preserved for specialist review. All Qur'anic, Hadith, classical and academic leads remain UNVERIFIED. All human review and publication gates remain open.
