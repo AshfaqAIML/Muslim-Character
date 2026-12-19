@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B03
 
-This is the B03 manuscript workspace. The mandatory consolidated `course_outline_document.md` was created before drafting. Chapters 01–13 now have initial Urdu editorial packages, each with a separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. **First-draft progress: 13/14 (92.9%).** No chapter has been approved by qualified scholars or passed publication gates.
+This is the B03 manuscript workspace. The mandatory consolidated `course_outline_document.md` was created before drafting. All 14 chapters now have initial Urdu editorial packages, each with a separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. **First-draft progress: 14/14 (100%).** No chapter has been approved by qualified scholars or passed publication gates.
 
 ## Documents
 
@@ -67,8 +67,8 @@ This is the B03 manuscript workspace. The mandatory consolidated `course_outline
 - Core textbook: *Purifying the Heart: Tazkiyah, Self-Discipline and Spiritual Growth*
 - Planned volumes: 1 · Planned chapters: 14
 - Target age: 14+ · Prerequisites: A01, A02 and B01
-- Current first-draft progress: **7/14**
-- Status: **Chapters 01–06 editorial packages drafted; source collation and all review gates pending**
+- Current first-draft progress: **14/14 (100%)**
+- Status: **All 14 initial editorial packages drafted; source collation and all review gates pending**
 
 ## How to write subsequent chapters
 
@@ -82,3 +82,14 @@ This is the B03 manuscript workspace. The mandatory consolidated `course_outline
 ## Open course-level decisions
 
 D-03 (single-volume allocation) and D-04 (three-part grouping) remain proposals pending curriculum-owner decisions. Chapter titles and numbers remain unchanged.
+
+
+## Chapter 14 — Building a Lifelong Programme of Tazkiyah
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-14-BUILDING-A-LIFELONG-PROGRAMME-OF-TAZKIYAH.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-14-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-14-SOURCE-REGISTER.md)
+- [Personal Tazkiyah programme planner](books/VOLUME-01/chapters/visuals/CHAPTER-14-PERSONAL-TAZKIYAH-PROGRAMME-PLANNER.svg)
+- [B03 course synthesis map](books/VOLUME-01/chapters/visuals/CHAPTER-14-B03-COURSE-SYNTHESIS-MAP.svg)
+
+**First-draft production status:** All 14 chapter packages have an initial manuscript, separate teacher key, preliminary source register and two original visuals. This completes the first-draft pass only. Source collation, qualified scholarly review, Urdu/Arabic proofing, educational review, accessibility review, safeguarding review and publication approval remain open.
