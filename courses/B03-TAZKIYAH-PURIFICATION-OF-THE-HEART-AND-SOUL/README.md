@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B03
 
-This is the B03 manuscript workspace. The mandatory consolidated `course_outline_document.md` was created before drafting. Chapters 01–07 now have initial Urdu editorial packages, each with a separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. **First-draft progress: 7/14 (50%).** No chapter has been approved by qualified scholars or passed publication gates.
+This is the B03 manuscript workspace. The mandatory consolidated `course_outline_document.md` was created before drafting. Chapters 01–08 now have initial Urdu editorial packages, each with a separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. **First-draft progress: 8/14 (57.1%).** No chapter has been approved by qualified scholars or passed publication gates.
 
 ## Documents
 
