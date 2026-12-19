@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** B01 and B05
 - **Primary discipline:** Islamic ethics and personal wellbeing
-- **Course status:** Initial editorial production underway — Chapters 01–02 of 12 have initial packages; source collation and all human review gates remain open
+- **Course status:** Initial editorial production underway — Chapters 01–03 of 12 have initial packages; source collation and all human review gates remain open
 
 ## Course Description
 
@@ -73,6 +73,10 @@ Existing manuscript editions:
 
 None documented.
 
+## Chapter 03 production note
+
+Chapter 03 — *Anger and Self-Control* now has an initial five-file package: Urdu-first manuscript, separate teacher answer key, preliminary source register and two accessible original SVGs. Its “Prophetic anger protocol” is explicitly an editorial teaching map across distinct reports, not a single transmitted sequence. Wudu-related narration grading is disclosed and not presented as an established Prophetic requirement. Source collation and every qualified human review gate remain open.
+
 ## Cross-Course Relationships
 
 | This course | Other course | Shared topic | Difference in purpose | Recommended treatment |
@@ -95,4 +99,4 @@ Chapter 01 — *Understanding Human Emotions* — now has an initial Urdu-first 
 
 ## Production status update — 19 December 2026
 
-Chapter 02 — *The Heart, Mind and Human Conduct* — now has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Heart-Mind-Body Diagram; Pause Practice Card). B06 first-draft progress is **2/12 chapter packages and 4/24 visuals**. The chapter uses the heart–mind–body model as a limited teaching aid, not a literal medical model or a claim of unanimous scholarly terminology. It discusses the heart narration in its lawful/unlawful/doubtful context and paraphrases the Sunnah supplication for directing hearts towards obedience; the Muslim numbering variation requires reconciliation against the selected printed edition. Resentment, anxiety and gratitude are explained as possible influences on conduct, not deterministic diagnoses. Source collation, qualified scholarly and psychological/educational review, Urdu/Arabic, editorial, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions. **Next: Chapter 03 — Anger and Self-Control.**
+Chapter 02 — *The Heart, Mind and Human Conduct* — now has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Heart-Mind-Body Diagram; Pause Practice Card). B06 first-draft progress is **3/12 chapter packages and 6/24 visuals**. The chapter uses the heart–mind–body model as a limited teaching aid, not a literal medical model or a claim of unanimous scholarly terminology. It discusses the heart narration in its lawful/unlawful/doubtful context and paraphrases the Sunnah supplication for directing hearts towards obedience; the Muslim numbering variation requires reconciliation against the selected printed edition. Resentment, anxiety and gratitude are explained as possible influences on conduct, not deterministic diagnoses. Source collation, qualified scholarly and psychological/educational review, Urdu/Arabic, editorial, accessibility and safeguarding gates remain open. D-03 and D-04 remain owner decisions. **Next: Chapter 04 — Fear, Hope and Worry.**
