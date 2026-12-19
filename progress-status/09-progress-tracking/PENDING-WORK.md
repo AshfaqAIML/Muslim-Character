@@ -1,3 +1,11 @@
+### B03 — Chapter 12 initial editorial package drafted — 19 December 2026
+
+Committed the initial Urdu-first editorial package for **Chapter 12 — The Relationship Between Shariah and Tasawwuf**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Shariah–Tasawwuf Unity Diagram; Spiritual Guidance Boundary Checklist). B03 first-draft progress: **12/14 (85.7%)**.
+
+The package follows the exact Chapter 12 outline: an introductory definition of Tasawwuf in relation to Ihsan and Tazkiyah; the Hadith of Jibril as a source requiring exact verification; historical distinctions among core religious teachings, later terminology and institutional forms; scholarly definitions and reading leads; fair treatment of accusations and questions about innovation; and boundaries for spiritual states, teachers and claims. It neither endorses every practice under a Sufi label nor dismisses the entire discipline through blanket accusations. Disputed definitions, etymologies, historical claims and specific legal examples are flagged for specialist review. Qur'anic locators, Hadith of Jibril, classical works and scholar attributions remain unverified source leads; no unverified Arabic wording, translation, Hadith number, chain, grading, printed edition, page or scholar quotation is asserted. The manuscript explicitly states that dreams, kashf, ilham or a teacher's claim cannot override Qur'an and Sunnah or cancel obligations and people's rights. It also rejects coercion, forced secrecy, exploitation and isolation from safe support. Source collation and qualified Sunni-Hanafi/Barelvi Tasawwuf, Aqidah, Hadith, tafsir, fiqh, historical, educational, Urdu/Arabic, accessibility and safeguarding reviews remain pending. D-03 and D-04 remain unresolved owner decisions. This is an initial editorial draft, not scholarly approval or publication.
+
+**Next:** B03 Chapter 13 — *Spiritual Teachers and Scholarly Supervision*.
+
 ### B03 — Chapter 11 initial editorial package drafted — 19 December 2026
 
 Committed the initial Urdu-first editorial package for **Chapter 11 — Muhasabah and Self-Examination**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Muhasabah Notebook Guide; Review Question Card). B03 first-draft progress: **11/14 (78.6%)**.
