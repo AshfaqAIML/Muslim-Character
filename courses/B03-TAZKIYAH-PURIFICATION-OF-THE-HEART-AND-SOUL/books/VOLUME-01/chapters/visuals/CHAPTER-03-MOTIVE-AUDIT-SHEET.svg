@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">ہفتہ وار نیت اور محرک کا نجی جائزہ</title>
+<desc id="desc">An optional private worksheet for reflecting on a permissible good deed, the motives behind it, and one way to improve. It is not for submission, inspection or grading.</desc>
+<defs><style>
+.bg{fill:#f7f5ef}.card{fill:#fff;stroke:#3d586b;stroke-width:2}.head{font:700 35px sans-serif;fill:#172b3a}.sub{font:700 25px sans-serif;fill:#20394d}.body{font:21px sans-serif;fill:#354b5b}.small{font:18px sans-serif;fill:#536575}.rule{stroke:#9aaab5;stroke-width:2}
+</style></defs>
+<rect class="bg" width="1200" height="760" rx="24"/>
+<text x="600" y="72" text-anchor="middle" class="head">ہفتہ وار نیت اور محرک کا جائزہ</text>
+<text x="600" y="112" text-anchor="middle" class="small">اختیاری اور نجی سرگرمی — ذاتی انکشاف یا جمع کروانا لازم نہیں</text>
+<rect class="card" x="80" y="155" width="1040" height="145" rx="18"/>
+<text x="1050" y="202" text-anchor="end" class="sub">میں نے کون سا اچھا اور جائز عمل کیا؟</text>
+<path class="rule" d="M130 250 H1070 M130 278 H1070"/>
+<rect class="card" x="80" y="325" width="1040" height="145" rx="18"/>
+<text x="1050" y="372" text-anchor="end" class="sub">اس عمل کے پیچھے کون سے محرکات تھے؟</text>
+<path class="rule" d="M130 420 H1070 M130 448 H1070"/>
+<rect class="card" x="80" y="495" width="1040" height="145" rx="18"/>
+<text x="1050" y="542" text-anchor="end" class="sub">اگلی بار مقصد یا طریقہ کیسے بہتر بنا سکتا ہوں؟</text>
+<path class="rule" d="M130 590 H1070 M130 618 H1070"/>
+<text x="600" y="690" text-anchor="middle" class="small">استاد اسے جمع یا چیک نہیں کرے گا؛ اخلاص اور ایمان کو نمبر نہیں دیا جاتا۔</text>
+<text x="600" y="720" text-anchor="middle" class="small">طالب علم فرضی مثال استعمال کر سکتا ہے یا سرگرمی چھوڑ سکتا ہے۔</text>
+</svg>
