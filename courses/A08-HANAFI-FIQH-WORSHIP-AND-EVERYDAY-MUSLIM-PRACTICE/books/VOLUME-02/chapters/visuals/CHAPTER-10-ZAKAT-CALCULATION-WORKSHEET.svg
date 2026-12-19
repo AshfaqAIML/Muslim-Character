@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">زکوٰۃ کے تعلیمی حساب کی ورک شیٹ</title>
+<desc id="desc">چار مرحلوں کی غیر حتمی تعلیمی ورک شیٹ: اثاثوں کی فہرست، فقہی شرائط کی تصدیق، واجب الادا ذمہ داریوں کی تحقیق، اور منظور شدہ مفروضات کے ساتھ حساب۔</desc>
+<rect width="1200" height="900" fill="#f8f7f2"/>
+<text x="600" y="72" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="40" fill="#17324d">زکوٰۃ کے تعلیمی حساب کی ورک شیٹ</text>
+<text x="600" y="115" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="21" fill="#526477">حقیقی فتویٰ نہیں — ہر مرحلے پر معتبر حنفی ماخذ سے تصدیق ضروری</text>
+<g font-family="Noto Naskh Arabic, serif">
+<rect x="80" y="160" width="1040" height="145" rx="20" fill="#e4edf3" stroke="#45657a" stroke-width="3"/>
+<text x="1060" y="205" text-anchor="end" font-size="29" fill="#17324d">۱ — اثاثوں کی فہرست</text>
+<text x="1060" y="247" text-anchor="end" font-size="21" fill="#334e62">نقدی، سونا/چاندی، تجارتی مال، قابلِ وصول رقوم، دیگر اموال</text>
+<text x="1060" y="280" text-anchor="end" font-size="17" fill="#526477">ہر اثاثے کی ملکیت، نوعیت، قیمت اور تاریخ درج کریں</text>
+<path d="M600 306 V350" stroke="#45657a" stroke-width="4"/><path d="M588 340 L600 356 L612 340" fill="none" stroke="#45657a" stroke-width="4"/>
+<rect x="80" y="365" width="1040" height="145" rx="20" fill="#e8efe4" stroke="#58764f" stroke-width="3"/>
+<text x="1060" y="410" text-anchor="end" font-size="29" fill="#25442c">۲ — شرائط کی تصدیق</text>
+<text x="1060" y="452" text-anchor="end" font-size="21" fill="#405a45">نصاب، حول، مال کی قسم اور متعلقہ فقہی شرط</text>
+<text x="1060" y="485" text-anchor="end" font-size="17" fill="#526477">موجودہ نصاب/قیمت معتبر تاریخ بند ذریعے سے معلوم کریں</text>
+<path d="M600 511 V555" stroke="#45657a" stroke-width="4"/><path d="M588 545 L600 561 L612 545" fill="none" stroke="#45657a" stroke-width="4"/>
+<rect x="80" y="570" width="1040" height="145" rx="20" fill="#f4ead7" stroke="#98713a" stroke-width="3"/>
+<text x="1060" y="615" text-anchor="end" font-size="29" fill="#5b421e">۳ — واجب الادا ذمہ داریاں</text>
+<text x="1060" y="657" text-anchor="end" font-size="21" fill="#70572f">قرض کی نوعیت، واجب الادا رقم، مدت اور کٹوتی کا حکم</text>
+<text x="1060" y="690" text-anchor="end" font-size="17" fill="#70572f">ہر ذمہ داری کو الگ درج کریں؛ خودکار کٹوتی نہ کریں</text>
+<path d="M600 716 V760" stroke="#45657a" stroke-width="4"/><path d="M588 750 L600 766 L612 750" fill="none" stroke="#45657a" stroke-width="4"/>
+<rect x="80" y="775" width="1040" height="90" rx="20" fill="#eee6f2" stroke="#735b83" stroke-width="3"/>
+<text x="1060" y="815" text-anchor="end" font-size="27" fill="#493655">۴ — منظور شدہ مفروضات پر حساب اور عالم سے تصدیق</text>
+<text x="1060" y="845" text-anchor="end" font-size="16" fill="#5f4e6b">حسابی نتیجہ اور شرعی حکم کو الگ رکھیں</text>
+</g></svg>
