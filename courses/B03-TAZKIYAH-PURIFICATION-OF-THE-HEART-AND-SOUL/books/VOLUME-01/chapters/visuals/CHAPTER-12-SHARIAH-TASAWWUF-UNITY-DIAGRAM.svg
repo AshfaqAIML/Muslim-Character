@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">Shariah and Tasawwuf relationship diagram</title><desc id="desc">A conceptual diagram showing Qur'an and Sunnah as the standard, comprehensive Shariah guidance and inward ethical cultivation as integrated dimensions of a complete Muslim life, with Ihsan as a connecting quality and accountability as the test.</desc>
+<rect width="1200" height="850" rx="28" fill="#f7f5ef"/>
+<text x="600" y="68" text-anchor="middle" font-family="sans-serif" font-size="37" font-weight="700" fill="#243447">SHARIAH &amp; TASAWWUF</text>
+<text x="600" y="109" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#526273">A connected view of a complete Islamic life</text>
+<rect x="150" y="145" width="900" height="105" rx="22" fill="#243e59"/>
+<text x="600" y="188" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#ffffff">QUR'AN &amp; SUNNAH</text>
+<text x="600" y="221" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#e6edf4">The foundational measure for belief, worship, conduct and claims</text>
+<path d="M600 250 V285" stroke="#64748b" stroke-width="4" fill="none"/>
+<path d="M600 285 H330 V315 M600 285 H870 V315" stroke="#64748b" stroke-width="4" fill="none"/>
+<rect x="90" y="315" width="480" height="220" rx="22" fill="#e5edf3" stroke="#7897ad" stroke-width="3"/>
+<text x="330" y="362" text-anchor="middle" font-family="sans-serif" font-size="29" font-weight="700" fill="#274b63">SHARIAH</text>
+<text x="330" y="402" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#304a5e">Guidance and responsibility</text>
+<text x="140" y="449" font-family="sans-serif" font-size="18" fill="#304a5e">• Worship and religious duties</text>
+<text x="140" y="483" font-family="sans-serif" font-size="18" fill="#304a5e">• معاملات، ethics and human rights</text>
+<text x="140" y="517" font-family="sans-serif" font-size="18" fill="#304a5e">• Lawful limits and accountability</text>
+<rect x="630" y="315" width="480" height="220" rx="22" fill="#e7eee5" stroke="#86a58c" stroke-width="3"/>
+<text x="870" y="362" text-anchor="middle" font-family="sans-serif" font-size="29" font-weight="700" fill="#31543c">TASAWWUF</text>
+<text x="870" y="402" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#31543c">Inward and ethical cultivation</text>
+<text x="680" y="449" font-family="sans-serif" font-size="18" fill="#31543c">• Ikhlas and God-consciousness</text>
+<text x="680" y="483" font-family="sans-serif" font-size="18" fill="#31543c">• Tazkiyah and character reform</text>
+<text x="680" y="517" font-family="sans-serif" font-size="18" fill="#31543c">• Humility, patience and remembrance</text>
+<path d="M330 535 V580 H600 M870 535 V580 H600 V610" stroke="#64748b" stroke-width="4" fill="none"/>
+<rect x="390" y="610" width="420" height="104" rx="22" fill="#f3e8d4" stroke="#c6a76c" stroke-width="3"/>
+<text x="600" y="653" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#6a4e1e">IHSAN</text>
+<text x="600" y="685" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#6a4e1e">Sincerity and excellence in worship and conduct</text>
+<rect x="120" y="750" width="960" height="62" rx="16" fill="#ffffff" stroke="#c8cfd3" stroke-width="2"/>
+<text x="600" y="789" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#243447">No spiritual claim, dream or teacher overrides the foundational measure.</text>
+</svg>
