@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">Forgiveness and Safety Matrix — معافی اور حفاظت کا فرق</title>
+<desc id="desc">An educational matrix distinguishing forgiveness, reconciliation, trust and safety. Forgiveness is a personal process; reconciliation is optional; trust requires reliable behaviour over time; safety boundaries remain necessary.</desc>
+<rect width="1200" height="850" rx="30" fill="#f8fafc"/>
+<text x="600" y="70" text-anchor="middle" font-family="sans-serif" font-size="42" font-weight="700" fill="#172554">Forgiveness and Safety</text>
+<text x="600" y="118" text-anchor="middle" font-family="sans-serif" font-size="31" fill="#334155">معافی، صلح، اعتماد اور حفاظت — چار الگ پہلو</text>
+<g font-family="sans-serif">
+<g transform="translate(70 170)"><rect width="500" height="230" rx="25" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/><text x="250" y="55" font-size="34" font-weight="700" text-anchor="middle" fill="#1e3a8a">Forgiveness</text><text x="250" y="105" font-size="29" text-anchor="middle" fill="#1d4ed8">معافی</text><text x="250" y="155" font-size="23" text-anchor="middle" fill="#1e40af">A personal process</text><text x="250" y="190" font-size="22" text-anchor="middle" fill="#1e40af">دل کی اپنی رفتار</text></g>
+<g transform="translate(630 170)"><rect width="500" height="230" rx="25" fill="#fef3c7" stroke="#d97706" stroke-width="3"/><text x="250" y="55" font-size="34" font-weight="700" text-anchor="middle" fill="#78350f">Reconciliation</text><text x="250" y="105" font-size="29" text-anchor="middle" fill="#92400e">صلح</text><text x="250" y="155" font-size="23" text-anchor="middle" fill="#92400e">Optional relationship repair</text><text x="250" y="190" font-size="22" text-anchor="middle" fill="#92400e">اختیاری، محفوظ ہو تو</text></g>
+<g transform="translate(70 445)"><rect width="500" height="230" rx="25" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/><text x="250" y="55" font-size="34" font-weight="700" text-anchor="middle" fill="#14532d">Trust</text><text x="250" y="105" font-size="29" text-anchor="middle" fill="#166534">اعتماد</text><text x="250" y="155" font-size="23" text-anchor="middle" fill="#166534">Built through reliable action</text><text x="250" y="190" font-size="22" text-anchor="middle" fill="#166534">وقت اور مسلسل عمل</text></g>
+<g transform="translate(630 445)"><rect width="500" height="230" rx="25" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/><text x="250" y="55" font-size="34" font-weight="700" text-anchor="middle" fill="#7f1d1d">Safety</text><text x="250" y="105" font-size="29" text-anchor="middle" fill="#991b1b">حفاظت</text><text x="250" y="155" font-size="23" text-anchor="middle" fill="#991b1b">A necessary boundary</text><text x="250" y="190" font-size="22" text-anchor="middle" fill="#991b1b">ہر حال میں مقدم</text></g>
+</g>
+<rect x="145" y="725" width="910" height="75" rx="18" fill="#172554"/>
+<text x="600" y="773" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#ffffff">Forgiveness does not require renewed access.</text>
+<text x="600" y="830" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#475569">معافی کا مطلب دوبارہ رسائی دینا نہیں۔</text>
+</svg>
