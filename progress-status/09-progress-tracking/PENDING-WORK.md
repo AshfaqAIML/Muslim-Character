@@ -1,3 +1,13 @@
+### B05 — Chapter 10 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 10 — Independence and Accountability** to the main branch: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Independence Ladder; Personal Ledger Template). B05 first-draft progress is now **10/12 chapter packages**: ten manuscripts, ten separate teacher keys, ten preliminary source registers and twenty original SVG visuals.
+
+The chapter follows the three approved topics: staged independence; self-accountability through a personal ledger and flexible monthly review; and progressively assumed financial, family and community responsibilities. It respects differing abilities, resources and family circumstances; avoids rigid age or gender assumptions; and distinguishes respect for parents from accepting abuse or unsafe instructions. The ledger is optional and private, not a devotional scorecard. Financial teaching is limited to basic budgeting and record-keeping, with detailed Islamic finance referred to D07; detailed worship rulings and practice remain with A08 and B04.
+
+Research leads include Qur'an 4:58, 6:164, 17:34, 17:36, 31:14–15, 2:286 and 103:1–3; Sahih al-Bukhari 7138; Sahih Muslim 1829a; and selected classical and adolescent-development literature. Online locator pages for Bukhari 7138 and Muslim 1829a were checked, but every source entry remains **UNVERIFIED** pending selected printed-edition collation, translation and tafsir checks, numbering reconciliation and qualified review. The two Hadith placements remain distinct; their historical household examples require contextual scholarly review and must not be converted into rigid modern gender roles.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir and Hadith review, educational/family-development, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance. **Next B05 task:** Chapter 11 — *Digital Identity and Social Pressure*.
+
 ### B05 — Chapter 09 initial editorial package committed — 19 December 2026
 
 Committed **Chapter 09 — Failure, Patience and Growth** to the main branch: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Resilience Cycle Diagram; Failure Journal Template). B05 first-draft progress is now **9/12 chapter packages**: nine manuscripts, nine separate teacher keys, nine preliminary source registers and eighteen original SVG visuals.
@@ -6,7 +16,7 @@ The chapter follows the approved three-topic outline. It distinguishes a setback
 
 Preliminary source leads: Qur'an 2:155–157, 3:159, 12:83–87, 21:83–84, 37:139–148 and 94:5–6; Bukhari 5640, 5641–5642 and 4418; Muslim 2999 and 2769a–c; and selected classical/educational literature. The Bukhari 5640 placement is distinguished from 5641–5642. The Ka'b narrative is recorded separately at Bukhari 4418 and Muslim 2769a–c. All entries remain **UNVERIFIED** pending selected print-edition collation, translation and tafsir checks, numbering reconciliation and qualified review. No scholarly review gate is complete.
 
-Qualified Sunni Hanafi/Ahl-e-Sunnat Aqidah, Tafsir and Hadith review, educational, editorial, Urdu/Arabic, accessibility and safeguarding review remain open. The chapter does not replace medical, mental-health, legal or emergency support. D-03/D-04 remain owner decisions. **Next B05 task:** Chapter 10 — *Independence and Accountability*.
+Qualified Sunni Hanafi/Ahl-e-Sunnat Aqidah, Tafsir and Hadith review, educational, editorial, Urdu/Arabic, accessibility and safeguarding review remain open. The chapter does not replace medical, mental-health, legal or emergency support. D-03/D-04 remain owner decisions. **Next B05 task at the time of this Chapter 09 entry:** Chapter 10 — *Independence and Accountability* (completed in the entry above; next is Chapter 11).
 
 ### B05 — Chapter 08 initial editorial package committed — 19 December 2026
 
