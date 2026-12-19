@@ -1,3 +1,18 @@
+### B04 — Chapter 03 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 03 — Developing Khushu in Salah.** as an initial Urdu-first editorial package:
+- Chapter manuscript.
+- Separate teacher answer key.
+- Preliminary source register.
+- Two original non-depictive SVGs: Khushu Training Ladder and Prayer Presence Journal.
+- Updated Chapter 03 outline status, Volume I chapter index, B04 README, book specification, course architecture, consolidated course outline and progress dashboards.
+
+B04 progress is now **3/12 chapter packages**: three manuscripts, three separate teacher keys, three preliminary source registers and six original SVG visuals. The manuscript covers khushu's meaning, Qur'anic anchors 23:1–2 and 29:45, obstacles and reasonable responses, a step-by-step training method, and an optional two-week practice. The journal is private and has no spiritual score or compulsory disclosure.
+
+Source status: three Qur'anic leads are **UNVERIFIED** pending exact printed Mushaf, approved Urdu translation and tafsir collation. No Hadith is quoted. Digital tafsir pages are locator aids only. Qualified Tafsir/Hanafi review as relevant, Urdu proofreading, educational, accessibility and safeguarding review remain outstanding. This package is not scholarly approved or publication-ready. D-03 and D-04 remain owner decisions.
+
+**Next B04 task:** Chapter 04 — *The Spiritual Meaning of Fasting.* Consult its exact outline and consolidated B04 plan before drafting; preserve the one-chapter package process.
+
 ### B04 — Chapter 02 initial editorial package committed — 19 December 2026
 
 Committed **Chapter 02 — The Difference Between Ritual and Spiritual Meaning.** as an initial Urdu-first editorial package:
