@@ -2,14 +2,12 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B01
 
-This is the B01 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the B01 course workspace. Chapter 01 now has an initial Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapters 02–14 remain at outline stage. The first draft is not scholar-approved or publication-ready.
 
 ## Documents
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
+- [Consolidated course outline document](course_outline_document.md) — 14-chapter sequence, boundaries, outcomes, sources and review controls
 - Volume specifications and chapter outlines:
 
 - [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (14 chapter outlines)
@@ -19,7 +17,14 @@ teaching material.
 - Core textbook: *Beautiful Character: Building the Muslim Personality Through Akhlaq*
 - Planned volumes: 1 · Planned chapters: 14
 - Target age: 7–25 · Prerequisites: None; A03 recommended
-- Status: **Planned — architecture and outlines only**
+- Status: **Chapter 01 first editorial draft; 1/14 chapters drafted**
+
+## Chapter progress
+
+- [Volume I chapter index](books/VOLUME-01/chapters/README.md)
+- [Chapter 01 manuscript](books/VOLUME-01/chapters/CHAPTER-01-WHAT-IS-AKHLAQ.md)
+- [Chapter 01 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Chapter 01 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
 
 ## How to write a chapter here
 
