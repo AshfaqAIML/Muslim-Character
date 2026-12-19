@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">Boundary response ladder</title>
+<desc id="desc">Urdu educational diagram showing four possible responses in low-risk situations: state a boundary, restate it, create distance, and involve trusted support. A prominent safety note explains that threats, violence, coercion or abuse require immediate safety and support; learners do not have to confront the person.</desc>
+<rect width="1200" height="820" rx="24" fill="#f7f5f0"/>
+<text x="600" y="62" text-anchor="middle" font-family="sans-serif" font-size="38" font-weight="700" fill="#17283c">BOUNDARY RESPONSE LADDER</text>
+<text x="600" y="105" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#40566a">کم خطرے والی صورتِ حال میں ممکنہ تعلیمی خاکہ</text>
+<g font-family="sans-serif">
+<rect x="115" y="145" width="970" height="112" rx="18" fill="#e5edf3" stroke="#47647c" stroke-width="3"/>
+<circle cx="175" cy="201" r="31" fill="#31556c"/><text x="175" y="212" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">1</text>
+<text x="980" y="194" text-anchor="end" font-size="31" font-weight="700" fill="#17283c" direction="rtl">حد واضح کریں</text>
+<text x="980" y="229" text-anchor="end" font-size="21" fill="#40566a" direction="rtl">“براہِ کرم میری چیز لینے سے پہلے پوچھیں۔”</text>
+<path d="M600 259 V278" stroke="#526b80" stroke-width="5"/><path d="M586 267 L600 281 L614 267" fill="none" stroke="#526b80" stroke-width="5"/>
+<rect x="175" y="287" width="910" height="112" rx="18" fill="#dcebe2" stroke="#416a51" stroke-width="3"/>
+<circle cx="235" cy="343" r="31" fill="#416a51"/><text x="235" y="354" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">2</text>
+<text x="980" y="336" text-anchor="end" font-size="31" font-weight="700" fill="#17283c" direction="rtl">دوبارہ واضح کریں</text>
+<text x="980" y="371" text-anchor="end" font-size="21" fill="#40566a" direction="rtl">“میں نے کہا تھا کہ پہلے اجازت لیں۔”</text>
+<path d="M630 401 V420" stroke="#526b80" stroke-width="5"/><path d="M616 409 L630 423 L644 409" fill="none" stroke="#526b80" stroke-width="5"/>
+<rect x="235" y="429" width="850" height="112" rx="18" fill="#f3e8d4" stroke="#9b783c" stroke-width="3"/>
+<circle cx="295" cy="485" r="31" fill="#8b682c"/><text x="295" y="496" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">3</text>
+<text x="980" y="478" text-anchor="end" font-size="31" font-weight="700" fill="#17283c" direction="rtl">فاصلہ اختیار کریں</text>
+<text x="980" y="513" text-anchor="end" font-size="21" fill="#40566a" direction="rtl">گفتگو روکیں، جگہ بدلیں یا رابطہ محدود کریں۔</text>
+<path d="M660 543 V562" stroke="#526b80" stroke-width="5"/><path d="M646 551 L660 565 L674 551" fill="none" stroke="#526b80" stroke-width="5"/>
+<rect x="295" y="571" width="790" height="100" rx="18" fill="#e9e7f3" stroke="#615b8b" stroke-width="3"/>
+<circle cx="355" cy="621" r="31" fill="#615b8b"/><text x="355" y="632" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">4</text>
+<text x="980" y="615" text-anchor="end" font-size="31" font-weight="700" fill="#17283c" direction="rtl">مدد شامل کریں</text>
+<text x="980" y="648" text-anchor="end" font-size="21" fill="#40566a" direction="rtl">قابلِ اعتماد بالغ، ادارہ یا متعلقہ مدد۔</text>
+<rect x="75" y="700" width="1050" height="88" rx="18" fill="#f4dfdc" stroke="#8b3e37" stroke-width="3"/>
+<text x="1085" y="737" text-anchor="end" font-size="25" font-weight="700" fill="#7c2924" direction="rtl">خطرہ، تشدد، دھمکی یا جبر ہو تو سیڑھی مکمل نہ کریں۔</text>
+<text x="1085" y="770" text-anchor="end" font-size="19" fill="#7c2924" direction="rtl">پہلے محفوظ جگہ اور فوری قابلِ اعتماد مدد حاصل کریں؛ سامنا کرنا لازم نہیں۔</text>
+</g>
+</svg>
