@@ -50,7 +50,7 @@ are recorded in the [reconciliation note](./00-project-foundation/STATUS-RECONCI
 | School | Subject area | Status | Repository evidence |
 |---|---|---|---|
 | A | Foundations of Islam and Muslim Identity | **In progress** | A02 has a complete first-draft chapter set and assessment draft; YE-01 has child-edition drafts; A03 has Chapters 1–10 in first-draft form, each with a separate key and an original visual. A01/A02 mapping remains unresolved. |
-| B | Character, Spirituality and Personal Development | **In progress** | B01 parent-course first-draft set 14/14; B02 parent-course has a consolidated outline and Chapter 01 first-draft package; YE-05 remains a separate child-level pathway edition. |
+| B | Character, Spirituality and Personal Development | **In progress** | B01 parent-course first-draft set 14/14; B02 parent-course has a consolidated outline and Chapters 01–04 first-draft packages (4/13); YE-05 remains a separate child-level pathway edition. |
 | C | Muslim Family and Relationships | **Planned** | Proposed family-series scope exists; no book manuscript is recorded. |
 | D | Islam and the Modern World | **Planned** | Course titles are catalogued; no active manuscript workspace is recorded for this school. |
 | E | Islamic Civilisation, Leadership and the Future | **Planned** | Course titles are catalogued; no active manuscript workspace is recorded for this school. |
