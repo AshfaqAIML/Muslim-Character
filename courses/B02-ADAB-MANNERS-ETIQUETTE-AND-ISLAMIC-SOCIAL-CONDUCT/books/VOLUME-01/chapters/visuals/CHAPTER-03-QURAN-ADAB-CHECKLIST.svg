@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Qur'an adab checklist</title>
+<desc id="desc">A non-depictive checklist for respectful handling of the Mushaf: choose a clean safe place, handle pages carefully, keep it protected, listen attentively, reduce distractions, and learn meaning from trusted sources. It avoids fiqh rulings.</desc>
+<rect width="1200" height="900" fill="#f7f6f0"/>
+<text x="600" y="75" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#24463b">QUR'AN ADAB CHECKLIST</text>
+<text x="600" y="118" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#65756d">Respect in handling · listening · learning · living</text>
+<g font-family="Arial,sans-serif">
+<g transform="translate(100 175)">
+<rect width="1000" height="88" rx="18" fill="#e3eee8" stroke="#648a76" stroke-width="2"/>
+<rect x="28" y="25" width="36" height="36" rx="6" fill="none" stroke="#315d49" stroke-width="3"/><path d="M36 43 l9 9 17 -21" fill="none" stroke="#315d49" stroke-width="4"/>
+<text x="92" y="38" font-size="24" font-weight="700" fill="#254b39">Choose a clean, dry and safe place</text><text x="92" y="67" font-size="18" fill="#49675a">Keep the Mushaf protected and easy to access.</text>
+</g>
+<g transform="translate(100 282)">
+<rect width="1000" height="88" rx="18" fill="#e8edf3" stroke="#7188a0" stroke-width="2"/>
+<rect x="28" y="25" width="36" height="36" rx="6" fill="none" stroke="#3d5875" stroke-width="3"/><path d="M36 43 l9 9 17 -21" fill="none" stroke="#3d5875" stroke-width="4"/>
+<text x="92" y="38" font-size="24" font-weight="700" fill="#304b68">Handle pages carefully</text><text x="92" y="67" font-size="18" fill="#536b84">Avoid damage, spills and unnecessary objects on it.</text>
+</g>
+<g transform="translate(100 389)">
+<rect width="1000" height="88" rx="18" fill="#f2e9dc" stroke="#a58a62" stroke-width="2"/>
+<rect x="28" y="25" width="36" height="36" rx="6" fill="none" stroke="#82633b" stroke-width="3"/><path d="M36 43 l9 9 17 -21" fill="none" stroke="#82633b" stroke-width="4"/>
+<text x="92" y="38" font-size="24" font-weight="700" fill="#674c29">Listen with attention</text><text x="92" y="67" font-size="18" fill="#806747">Pause unnecessary conversation during recitation.</text>
+</g>
+<g transform="translate(100 496)">
+<rect width="1000" height="88" rx="18" fill="#eee8f2" stroke="#9079a1" stroke-width="2"/>
+<rect x="28" y="25" width="36" height="36" rx="6" fill="none" stroke="#644d79" stroke-width="3"/><path d="M36 43 l9 9 17 -21" fill="none" stroke="#644d79" stroke-width="4"/>
+<text x="92" y="38" font-size="24" font-weight="700" fill="#513b67">Reduce avoidable distractions</text><text x="92" y="67" font-size="18" fill="#705b82">Set aside nonessential phone use when practical.</text>
+</g>
+<g transform="translate(100 603)">
+<rect width="1000" height="88" rx="18" fill="#e3edf0" stroke="#688b95" stroke-width="2"/>
+<rect x="28" y="25" width="36" height="36" rx="6" fill="none" stroke="#3f6c78" stroke-width="3"/><path d="M36 43 l9 9 17 -21" fill="none" stroke="#3f6c78" stroke-width="4"/>
+<text x="92" y="38" font-size="24" font-weight="700" fill="#315b65">Learn meanings from trusted sources</text><text x="92" y="67" font-size="18" fill="#54767e">Ask teachers and consult reliable translations and tafsir.</text>
+</g>
+<g transform="translate(100 710)">
+<rect width="1000" height="88" rx="18" fill="#f1e5e4" stroke="#a47a77" stroke-width="2"/>
+<rect x="28" y="25" width="36" height="36" rx="6" fill="none" stroke="#805652" stroke-width="3"/><path d="M36 43 l9 9 17 -21" fill="none" stroke="#805652" stroke-width="4"/>
+<text x="92" y="38" font-size="24" font-weight="700" fill="#65413e">Let guidance shape daily conduct</text><text x="92" y="67" font-size="18" fill="#86615e">Practise honesty, fairness, mercy and responsibility.</text>
+</g>
+</g>
+<text x="600" y="850" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#65756d">Learning aid only · general etiquette, not a fiqh ruling · consult qualified Hanafi guidance for legal details</text>
+</svg>
