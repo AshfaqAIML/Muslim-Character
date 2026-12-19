@@ -472,7 +472,7 @@ Chapter 13 — *The Opening of Makkah* — first Urdu editorial manuscript, sepa
 ## B01 — Akhlaq: The Islamic Science of Good Character
 
 **Workspace:** `courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/`  
-**Current position:** Chapters 01–10 have initial Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. The consolidated `course_outline_document.md` and Volume I chapter index are maintained. First-draft progress: **10/14**. None of these drafts is scholar-approved or publication-ready.
+**Current position:** Chapters 01–11 have initial Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. The consolidated `course_outline_document.md` and Volume I chapter index are maintained. First-draft progress: **11/14**. None of these drafts is scholar-approved or publication-ready.
 
 | ID | Pending task | Status | Completion evidence |
 |---|---|---|---|
@@ -510,4 +510,9 @@ Chapter 09 — *Forgiveness and Controlling Anger* — first Urdu editorial manu
 
 ### B01 — Chapter 10 completed — 19 December 2026
 
-Committed the first Urdu editorial package for **Generosity and Helping Others**: manuscript, separate teacher answer key, preliminary source register, generosity forms wheel SVG and monthly giving plan SVG. Updated the course README, Volume I chapter index and central course-status dashboard. B01 first-draft progress is now 10/14. The manuscript distinguishes generosity from reckless giving, preserves family/financial obligations, and protects privacy and consent. Qur'anic references remain research locators; no unverified Hadith text, number or grading is asserted. Printed-edition verification and qualified scholarly, Urdu/Arabic, educational and safeguarding review remain pending. **Next chapter: B01 Chapter 11 — Avoiding Pride, Jealousy and Backbiting.**
+Committed the first Urdu editorial package for **Generosity and Helping Others**: manuscript, separate teacher answer key, preliminary source register, generosity forms wheel SVG and monthly giving plan SVG. Updated the course README, Volume I chapter index and central course-status dashboard. B01 first-draft progress is now 11/14. The manuscript distinguishes generosity from reckless giving, preserves family/financial obligations, and protects privacy and consent. Qur'anic references remain research locators; no unverified Hadith text, number or grading is asserted. Printed-edition verification and qualified scholarly, Urdu/Arabic, educational and safeguarding review remain pending. **Next chapter: B01 Chapter 11 — Avoiding Pride, Jealousy and Backbiting.**
+
+
+### B01 — Chapter 11 completed — 19 December 2026
+
+Committed the first Urdu editorial package for **Avoiding Pride, Jealousy and Backbiting**: manuscript, separate teacher answer key, preliminary source register, heart-discipline checklist SVG and seven-day tongue-care tracker SVG. Updated the course README, Volume I chapter index and central course-status dashboard. B01 first-draft progress is now 11/14. The manuscript distinguishes ordinary/involuntary feelings from harmful choices, ghibah from false accusation, and necessary safeguarding disclosure from unnecessary fault-finding. “Sixty excuses” is not presented as a hadith or fixed religious number. Qur'anic references remain research locators; no unverified Hadith text, number or grading is asserted. Printed-edition verification and qualified scholarly, Urdu/Arabic, educational and safeguarding review remain pending. **Next chapter: B01 Chapter 12 — Character in Public and Private.**
