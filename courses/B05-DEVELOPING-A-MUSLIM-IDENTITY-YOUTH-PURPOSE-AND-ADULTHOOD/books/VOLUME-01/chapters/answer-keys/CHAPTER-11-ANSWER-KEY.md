@@ -20,7 +20,7 @@ A learner may use a fictional or sample profile. Do not ask learners to provide 
 ### Question 1
 **Why should an online profile not be treated as a person's complete identity or measure of worth?**
 
-**Model answer:** A profile shows only selected information that a person or platform displays. It does not show the person's full circumstances, private experiences, character, intentions or worth. A profile can introduce someone, but it cannot provide a complete judgment of them.
+**Model answer:** Online conduct affects real people, so adab, truthfulness, privacy and respect apply online as well as face to face. A profile shows only selected information that a person or platform displays. It does not show the person's full circumstances, private experiences, character, intentions or worth. A profile can introduce someone, but it cannot provide a complete judgment of them.
 
 **Acceptable alternatives:** A learner may say that a profile is a partial picture; a quiet user and a popular user both have dignity; public posts do not reveal the whole life.
 
@@ -29,7 +29,7 @@ A learner may use a fictional or sample profile. Do not ask learners to provide 
 ### Question 2
 **Give two legitimate uses of anonymity and one misuse.**
 
-**Model answer:** A pseudonym may protect privacy, allow safe creative work, separate professional and personal identities, or protect someone who faces a real risk. Misuse includes using a hidden identity to harass, threaten, deceive or spread another person's private information. Anonymity does not remove ethical responsibility.
+**Model answer:** A pseudonym may protect privacy, allow safe creative work, separate professional and personal identities, or protect someone who faces a real risk. Misuse includes using a hidden identity to harass, threaten, deceive or spread another person's private information. Anonymity does not remove ethical responsibility. A learner may also mention the belief that Allah's knowledge is not limited by the name a person displays; Qur'an 96:14 is a preliminary research lead for this teaching point, subject to contextual tafsir review. This belief never gives classmates or teachers permission to spy on, expose or access another person's private account.
 
 **Acceptable alternatives:** A learner may describe a protected support group or safety-sensitive discussion as a legitimate privacy reason.
 
