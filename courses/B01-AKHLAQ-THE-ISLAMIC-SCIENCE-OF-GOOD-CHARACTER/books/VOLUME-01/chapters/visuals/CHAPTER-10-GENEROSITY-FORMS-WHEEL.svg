@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">سخاوت کی مختلف صورتیں</title><desc id="desc">مرکز میں سخاوت ہے اور اس کے گرد مال، وقت، علم و مہارت، خدمت، اچھا مشورہ اور باوقار معافی کی چھ صورتیں دکھائی گئی ہیں۔</desc>
+<rect width="1200" height="900" rx="34" fill="#f7f5ef"/>
+<text x="600" y="78" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="42" fill="#183b35">سخاوت کی مختلف صورتیں</text>
+<text x="600" y="125" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="21" fill="#52635d">Generosity is more than giving money</text>
+<g stroke="#9aaea3" stroke-width="5" fill="none">
+<path d="M600 450 L300 260 M600 450 L600 220 M600 450 L900 260 M600 450 L300 650 M600 450 L600 700 M600 450 L900 650"/>
+</g>
+<circle cx="600" cy="450" r="142" fill="#183b35"/>
+<text x="600" y="435" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="43" fill="#fff">سخاوت</text>
+<text x="600" y="480" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="22" fill="#e6eee9">Generosity</text>
+<g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+<rect x="115" y="175" width="370" height="150" rx="24" fill="#e7efe9" stroke="#6f9785" stroke-width="3"/><text x="300" y="235" font-size="35" fill="#183b35">مال</text><text x="300" y="278" font-size="23" fill="#435c51">ضرورت کے مطابق مالی مدد</text>
+<rect x="415" y="145" width="370" height="150" rx="24" fill="#f0eadb" stroke="#b59a61" stroke-width="3"/><text x="600" y="205" font-size="35" fill="#574625">وقت</text><text x="600" y="248" font-size="23" fill="#65583f">توجہ اور شرکت</text>
+<rect x="715" y="175" width="370" height="150" rx="24" fill="#e5edf4" stroke="#7897b2" stroke-width="3"/><text x="900" y="235" font-size="35" fill="#29465e">علم و مہارت</text><text x="900" y="278" font-size="23" fill="#465e72">سکھانا اور رہنمائی</text>
+<rect x="115" y="575" width="370" height="150" rx="24" fill="#f2e7e3" stroke="#b88778" stroke-width="3"/><text x="300" y="635" font-size="35" fill="#633e34">خدمت</text><text x="300" y="678" font-size="23" fill="#76584f">محنت سے آسانی پیدا کرنا</text>
+<rect x="415" y="655" width="370" height="150" rx="24" fill="#e9e6f1" stroke="#9388b4" stroke-width="3"/><text x="600" y="715" font-size="35" fill="#443c68">اچھا مشورہ</text><text x="600" y="758" font-size="23" fill="#5d567c">درست اور مفید رہنمائی</text>
+<rect x="715" y="575" width="370" height="150" rx="24" fill="#e7eee4" stroke="#8aa17c" stroke-width="3"/><text x="900" y="635" font-size="35" fill="#405538">حسنِ معاملہ</text><text x="900" y="678" font-size="23" fill="#586b50">نرمی اور باوقار درگزر</text>
+</g>
+<text x="600" y="860" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="20" fill="#52635d">مدد ہمیشہ جائز، باعزت، محفوظ اور استطاعت کے مطابق ہو۔</text>
+</svg>
