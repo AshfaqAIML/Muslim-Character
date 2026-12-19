@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">دل اور رویّے کا خود احتسابی چارٹ</title><desc id="desc">تکبر، حسد اور غیبت کے بجائے عاجزی، شکر و خیر خواہی، اور زبان کی حفاظت کے متبادل رویّے دکھائے گئے ہیں۔ یہ تشخیص یا دوسروں پر لیبل لگانے کا آلہ نہیں۔</desc>
+<rect width="1200" height="900" rx="30" fill="#f8f7f2"/>
+<text x="600" y="75" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="42" fill="#203d35">دل اور رویّے کا خود احتسابی چارٹ</text>
+<text x="600" y="120" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="20" fill="#5a6962">A reflection guide — not a diagnosis or a label for others</text>
+<g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+<rect x="75" y="175" width="1050" height="185" rx="22" fill="#f3e7e3" stroke="#b77f73" stroke-width="3"/>
+<text x="600" y="225" font-size="34" fill="#6b3e35">تکبر — جب میں حق قبول نہ کروں</text>
+<text x="600" y="278" font-size="25" fill="#6b3e35">متبادل: عاجزی، غلطی تسلیم کرنا، دوسروں کا احترام</text>
+<text x="600" y="322" font-size="21" fill="#76584f">سوال: کیا میں درست بات کو اس کے بولنے والے کی حیثیت سے پرکھ رہا ہوں؟</text>
+<rect x="75" y="390" width="1050" height="185" rx="22" fill="#f3eddb" stroke="#b49a60" stroke-width="3"/>
+<text x="600" y="440" font-size="34" fill="#5d4a22">حسد — جب دوسرے کی نعمت پر دل تنگ ہو</text>
+<text x="600" y="493" font-size="25" fill="#5d4a22">متبادل: شکر، خیر کی دعا، اپنی جائز کوشش</text>
+<text x="600" y="537" font-size="21" fill="#75613b">سوال: میں اس احساس کو کس مفید عمل کی طرف موڑ سکتا ہوں؟</text>
+<rect x="75" y="605" width="1050" height="185" rx="22" fill="#e5edf3" stroke="#7898b0" stroke-width="3"/>
+<text x="600" y="655" font-size="34" fill="#29485e">غیبت — جب غیر ضروری عیب بیان ہو</text>
+<text x="600" y="708" font-size="25" fill="#29485e">متبادل: خاموشی، موضوع بدلنا، باادب اور ضروری گفتگو</text>
+<text x="600" y="752" font-size="21" fill="#4b6477">سوال: کیا یہ بات درست، ضروری اور مناسب شخص سے کہی جا رہی ہے؟</text>
+</g>
+<text x="600" y="850" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="19" fill="#5a6962">حفاظت، انصاف یا مدد کے لیے ضروری اطلاع کو خاموشی سے نہ روکیں۔</text>
+</svg>
