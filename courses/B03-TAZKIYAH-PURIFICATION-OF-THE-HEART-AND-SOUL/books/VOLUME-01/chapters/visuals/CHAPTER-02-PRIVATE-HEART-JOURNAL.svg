@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">تین سطری نجی محاسبہ</title>
+<desc id="desc">An optional private daily reflection worksheet with three prompts: a good action, an opportunity to improve, and one realistic next step. It is not to be submitted or graded.</desc>
+<defs><style>
+.bg{fill:#f7f5ef}.card{fill:#fff;stroke:#3d586b;stroke-width:2}.head{font:700 36px sans-serif;fill:#172b3a}.sub{font:700 25px sans-serif;fill:#20394d}.body{font:21px sans-serif;fill:#354b5b}.small{font:18px sans-serif;fill:#536575}.rule{stroke:#9aaab5;stroke-width:2}
+</style></defs>
+<rect class="bg" width="1200" height="760" rx="24"/>
+<text x="600" y="75" text-anchor="middle" class="head">تین سطری نجی محاسبہ</text>
+<text x="600" y="115" text-anchor="middle" class="small">اختیاری سرگرمی — دو ہفتوں کے لیے، صرف اپنی ذات کے لیے</text>
+<rect class="card" x="80" y="165" width="1040" height="145" rx="18"/>
+<text x="1040" y="210" text-anchor="end" class="sub">آج میں نے کون سا اچھا اخلاقی عمل اختیار کیا؟</text>
+<path class="rule" d="M130 260 H1070 M130 286 H1070"/>
+<rect class="card" x="80" y="335" width="1040" height="145" rx="18"/>
+<text x="1040" y="380" text-anchor="end" class="sub">آج کس موقع پر رویّے میں بہتری کی ضرورت تھی؟</text>
+<path class="rule" d="M130 430 H1070 M130 456 H1070"/>
+<rect class="card" x="80" y="505" width="1040" height="145" rx="18"/>
+<text x="1040" y="550" text-anchor="end" class="sub">کل کے لیے میرا ایک حقیقت پسندانہ قدم کیا ہے؟</text>
+<path class="rule" d="M130 600 H1070 M130 626 H1070"/>
+<text x="600" y="700" text-anchor="middle" class="small">اس ڈائری کو جمع، چیک یا دوسروں کے سامنے پڑھنا لازم نہیں۔</text>
+<text x="600" y="730" text-anchor="middle" class="small">نجی عبادت، گناہ، خاندانی مسئلہ یا ذہنی کیفیت لکھنے کی ضرورت نہیں۔</text>
+</svg>
