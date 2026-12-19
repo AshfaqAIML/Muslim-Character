@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Planning specification; Chapter 01 initial editorial draft committed.** The remaining thirteen chapters are planned and undrafted. No content has been reviewed or approved by qualified scholars; religious quotations may appear only after source verification during manuscript development.
 
 ## Book Identity
 
