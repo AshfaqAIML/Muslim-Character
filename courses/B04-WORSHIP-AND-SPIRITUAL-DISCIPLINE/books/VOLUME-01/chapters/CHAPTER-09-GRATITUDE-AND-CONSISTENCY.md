@@ -1,4 +1,4 @@
-# B04 — Chapter 09: Gratitude and Consistency
+# B04 — Chapter 09: Gratitude and Consistency.
 
 **Book:** *Beyond Routine: Developing Khushu, Dhikr, Dua and a Meaningful Relationship With Allah*  
 **School:** B — Character, Spirituality and Personal Development  
