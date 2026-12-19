@@ -1,3 +1,18 @@
+### B04 — Chapter 05 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 05 — Dua: Supplication and Dependence on Allah.** as an initial Urdu-first editorial package:
+- Chapter manuscript.
+- Separate teacher answer key.
+- Preliminary source register.
+- Two original non-depictive SVG visuals: Du'a Manners Card and Du'a Notebook Guide.
+- Updated Chapter 05 outline status, Volume I chapter index, B04 README, book specification, course architecture, consolidated course outline and progress dashboards.
+
+B04 progress is now **5/12 chapter packages**: five manuscripts, five separate teacher keys, five preliminary source registers and ten original SVG visuals. The chapter follows the outline's themes: du'a as worship and dependence, manners including praise and salawat, lawful provision, patience, and the question of apparently unanswered supplication. It distinguishes the separate Tirmidhi reports indexed as 3372 and 3371, limits the Fadalah report to its prayer context, contextualises the report about the father's supplication without coercive use, and treats the three-outcome report as an unverified research lead. The dua notebook is optional and private; it must never be collected or scored.
+
+Source status: Qur'anic leads 40:60 and 2:186, Hadith leads and classical-work leads remain **UNVERIFIED** pending collation against the project-selected printed Mushaf, translation, tafsir and Hadith editions. Online locators are research aids only. No Arabic Qur'anic or Hadith text or word-for-word translation is quoted. Qualified Tafsir/Hadith/Hanafi review as relevant, Urdu proofreading, educational, accessibility and safeguarding review remain outstanding. This package is not scholarly approved or publication-ready. D-03 and D-04 remain owner decisions.
+
+**Next B04 task:** Chapter 06 — *Dhikr and Remembrance.* Consult its exact outline and consolidated B04 plan before drafting; preserve the one-chapter package process.
+
 ### B04 — Chapter 04 initial editorial package committed — 19 December 2026
 
 Committed **Chapter 04 — The Spiritual Meaning of Fasting.** as an initial Urdu-first editorial package:
