@@ -89,3 +89,8 @@ The chapter follows the exact outline: assembling daily, weekly and monthly prac
 
 **B03 first-draft milestone:** All 14 of 14 planned chapter packages are now present. The next phase is edition selection, source collation and multidisciplinary review—not another chapter in the current outline. This is not scholarly approval or publication clearance.
 
+
+### B04 — Chapter 06 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 06 — Dhikr and Remembrance** to `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Day Stations Wheel; Station Wordings Card). B04 first-draft progress is now **6/12 chapter packages**: six manuscripts, six teacher answer keys, six preliminary source registers and twelve SVG visuals. Chapter 06 follows the approved three-topic outline: the rewards and forms of dhikr, daily stations, and the connection between remembrance and a tranquil heart. It distinguishes Bukhari 6407 from the separate hadith qudsi in Bukhari 7405. Selected daily wordings have online discovery locators, but all source-register entries remain UNVERIFIED pending the selected printed Mushaf, translations, hadith collections and dua editions. The clothing station uses general gratitude rather than an unverified fixed formula; breath is reflective imagery, not a prescribed count or ritual; facial appearance is not a test of faith or sincerity. The one-month exercise is flexible and does not collect private devotional records. Qualified Sunni Aqidah/Hadith/Tafsir/Hanafi, Urdu/Arabic, educational, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. **Next: B04 Chapter 07 — Qur'an Recitation and Reflection.**
+
