@@ -20,14 +20,14 @@
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 10 | A03, A05, A06, A07, YE-01, A02, YE-03, YE-04, YE-05 and B01; A03 and YE-03 are paused |
-| Chapter manuscripts across these workspaces | 108 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 4 B01 |
-| Separate chapter answer keys | 108 | Matching the 108 current chapter manuscripts |
-| Chapters not yet drafted in these ten workspaces | 20 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 4 / 14 |
+| Chapter manuscripts across these workspaces | 109 | 10 A03 + 13 A05 + 14 A06 + 15 A07 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 5 B01 |
+| Separate chapter answer keys | 109 | Matching the 109 current chapter manuscripts |
+| Chapters not yet drafted in these ten workspaces | 19 | A03 has 10 / 12; A05 has 13 / 13; A06 has 14 / 14; A07 has 15 / 16; YE-01, A02, YE-03 and YE-04 each have 12; YE-05 has 5 / 12; B01 has 5 / 14 |
 | Books ready for publication | 0 | All eight manuscript workspaces have open quality or publication gates |
 
 <text> </text>
 
-**Important:** The 107 drafted manuscripts represent first-draft work across ten course/edition workspaces.
+**Important:** The 109 drafted manuscripts represent first-draft work across ten course/edition workspaces.
 
 ---
 
@@ -73,7 +73,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 
 | Course | Planned volumes | Workspace / current content | Draft progress | Current stage |
 |---|---:|---|---:|---|
-| [B01 — Akhlaq](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/README.md) | 1 | Volume I Chapters 01–04 manuscripts, separate teacher keys, preliminary source registers and eight original SVG visuals; consolidated course outline document created | 4 / 14 | First Urdu editorial drafts; source collation and all review gates pending |
+| [B01 — Akhlaq](../../courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/README.md) | 1 | Volume I Chapters 01–05 manuscripts, separate teacher keys, preliminary source registers and ten original SVG visuals; consolidated course outline document created | 5 / 14 | First Urdu editorial drafts; source collation and all review gates pending |
 | B02 — Adab | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B03 — Tazkiyah | 1 | No manuscript workspace found | 0 / planned | Planned |
 | B04 — Worship and Spiritual Discipline | 1 | No manuscript workspace found | 0 / planned | Planned |
