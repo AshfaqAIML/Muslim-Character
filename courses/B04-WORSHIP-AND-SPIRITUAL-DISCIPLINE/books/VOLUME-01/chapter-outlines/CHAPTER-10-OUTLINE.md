@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 10
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu editorial package committed — 19 December 2026; review gates open
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu editorial package committed — 19 December 2026.** The manuscript, separate teacher answer key, preliminary source register and two original SVGs are present. Nothing in the package has been approved by qualified scholars or cleared for publication; all source records remain UNVERIFIED.
 
 ## Chapter Purpose
 
@@ -89,12 +89,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu editorial draft committed; review pending
+- Source collation: Preliminary locator research recorded; printed-edition collation pending
+- Scholarly review: Pending, including Tafsir, Hadith and Hanafi fiqh review
+- Educational review: Pending
+- Editorial review: Pending
+- Publication: Not approved; review gates remain open
 
 ## Editorial Notes
 
@@ -102,3 +102,10 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Chapter 10 editorial and source-control note — 19 December 2026
+
+The manuscript preserves the official purpose, learning objectives, three topic groups, key questions, memorisation task and two visual resources. It distinguishes the Qur'anic supplications associated with Yunus and Ayyub (21:87–88; 21:83–84), the Prophetic distress supplication (Bukhari 6346), Salat al-Hajah (Tirmidhi 479) and Salat al-Tawbah (Tirmidhi 406 / Abu Dawud 1521). The specific Salat al-Hajah report has differing chain evaluations and contemporary Hanafi application. The manuscript does not teach one fixed procedure as unanimous; detailed rulings are referred to A08 and the assigned qualified Hanafi/Ahl-e-Sunnat jurist. Broader tazkiyah teaching about tawbah is cross-referred to B03.
+
+No precise Arabic text, translation, special count or guaranteed outcome is added before source collation. The chapter must not frame illness, disability, grief, menstruation or hardship as weak faith, and must preserve access to treatment, protection and support. Its trial journal is voluntary and private.
