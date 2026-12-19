@@ -1,0 +1,21 @@
+# B03 — Volume I Chapter Package Index
+
+**Course:** Tazkiyah: Purification of the Heart and Soul  
+**Book:** *Purifying the Heart: Tazkiyah, Self-Discipline and Spiritual Growth*  
+**Status:** Initial editorial drafting in progress — source collation and qualified review pending.
+
+| Chapter | Urdu-first manuscript | Teacher key | Preliminary source register | Original visuals |
+|---|---|---|---|---|
+| 01 — What Is Tazkiyah? | [Manuscript](CHAPTER-01-WHAT-IS-TAZKIYAH.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Nafs states](visuals/CHAPTER-01-STATES-OF-THE-NAFS-DIAGRAM.svg) · [Learning journey](visuals/CHAPTER-01-TAZKIYAH-LEARNING-JOURNEY.svg) |
+| 02 — The Heart in Islamic Teaching | [Manuscript](CHAPTER-02-THE-HEART-IN-ISLAMIC-TEACHING.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Heart states](visuals/CHAPTER-02-HEART-STATES-DIAGRAM.svg) · [Private journal](visuals/CHAPTER-02-PRIVATE-HEART-JOURNAL.svg) |
+
+## Production rules
+
+- Consult the consolidated `course_outline_document.md`, course architecture, volume specification and the exact chapter outline before drafting.
+- Keep Urdu as the primary explanatory language; Arabic revealed text may be included only after exact-source verification.
+- Every chapter package has a separate teacher answer key, preliminary source register and two original non-depictive visuals.
+- Distinguish unverified source locators from verified references. Never invent quotations, Hadith numbers, grading, editions or page numbers.
+- Update this index and central trackers after each committed package.
+- An initial draft is not scholarly approval or publication clearance.
+
+**Current first-draft progress: 2/14.** Next catalogue chapter: **Chapter 03 — Niyyah and Sincerity.**
