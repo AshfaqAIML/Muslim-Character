@@ -128,3 +128,16 @@ The manuscript records the disagreement around the specific Salat al-Hajah repor
 The chapter explicitly states that illness, disability, grief, menstruation, financial difficulty or mental distress must not be treated as proof of weak faith. It does not promise immediate healing or a guaranteed worldly outcome from a particular supplication. It preserves access to treatment, safeguarding, trusted support and emergency help. The trial journal is private and optional. Arabic memorisation material will be inserted only after the selected Mushaf, translation and Hadith editions have been checked. Qualified Tafsir, Hadith, Hanafi/Ahl-e-Sunnat, Urdu/Arabic, educational, accessibility and safeguarding review remains open.
 
 **Next: B04 Chapter 11 — Balancing Worship, Family and Work.**
+
+
+### B04 — Chapter 11 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 11 — Balancing Worship, Family and Work** to `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Integrated Life Wheel; Weekly Schedule Template). B04 first-draft progress is now **11/12 chapter packages**: eleven manuscripts, eleven separate teacher answer keys, eleven preliminary source registers and twenty-two SVG visuals.
+
+The chapter follows the approved three-topic structure: the integrated life, correction of imbalance, and connecting lawful responsibilities with devotion. Hadith research leads include Bukhari 5063 (three men who proposed extreme forms of worship), Bukhari 1968 (Salman and Abu al-Darda and the rights of the Lord, self and family), Bukhari 5199 (body, eyes and wife's rights in a specific admonition), Bukhari 55 (spending on family with hope of reward), Bukhari 2072 (earning through one's own labour), and Muslim 2664 (the strong believer and beneficial effort). Qur'anic leads include 4:36, 17:23, 62:9–10 and 28:77. All source entries remain **UNVERIFIED** pending exact printed-edition collation.
+
+The three Hadith reports about balanced devotion are kept distinct; they are not merged into one narration. The strong-believer report is not framed as physical strength, income or productivity, and its statement that there is good in both believers is retained. The manuscript does not assume every learner is married, employed or responsible for children; it recognises study, household work, caregiving, illness and disability. A lawful task may become a means of reward with sound intention and correct conduct, but intention does not make an unlawful action permissible or excuse neglecting obligatory worship or others' rights. The weekly schedule is adaptable and is not a new religious duty.
+
+Qualified Hadith, Tafsir, Hanafi/Ahl-e-Sunnat, family-ethics, Urdu/Arabic, educational, accessibility and safeguarding reviews remain open. Detailed fiqh of family rights remains outside B04 and must be referred to qualified sources and the appropriate family curriculum. The schedule must not be used to collect private family details, rank learners or grade piety.
+
+**Next: B04 Chapter 12 — Building a Sustainable Worship Routine.**
