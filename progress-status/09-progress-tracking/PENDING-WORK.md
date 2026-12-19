@@ -472,11 +472,11 @@ Chapter 13 — *The Opening of Makkah* — first Urdu editorial manuscript, sepa
 ## B01 — Akhlaq: The Islamic Science of Good Character
 
 **Workspace:** `courses/B01-AKHLAQ-THE-ISLAMIC-SCIENCE-OF-GOOD-CHARACTER/`  
-**Current position:** Chapters 01–08 have initial Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. The consolidated `course_outline_document.md` and Volume I chapter index are maintained. First-draft progress: **8/14**. None of these drafts is scholar-approved or publication-ready.
+**Current position:** Chapters 01–09 have initial Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. The consolidated `course_outline_document.md` and Volume I chapter index are maintained. First-draft progress: **9/14**. None of these drafts is scholar-approved or publication-ready.
 
 | ID | Pending task | Status | Completion evidence |
 |---|---|---|---|
-| B01-01 | Complete first-draft packages for Chapters 06–14, one chapter at a time, following the authoritative outlines. | IN PROGRESS — 8/14 | Chapter 08 manuscript, separate teacher key, preliminary Qur'an/Hadith/classical source register and two original non-depictive SVG visuals committed; Chapters 01–07 packages remain indexed. |
+| B01-01 | Complete first-draft packages for Chapters 06–14, one chapter at a time, following the authoritative outlines. | IN PROGRESS — 9/14 | Chapter 09 manuscript, separate teacher key, preliminary Qur'an/Hadith/classical source register and two original non-depictive SVG visuals committed; Chapters 01–08 packages remain indexed. |
 | B01-02 | Select and record exact printed editions for the Qur'an, Kanz-ul-Iman, Hadith collections and classical Akhlaq works used. | BLOCKED — EDITION DETAILS REQUIRED | Publisher, editor/muhaqqiq, printing, edition, year, volumes and page-level inspection record. |
 | B01-03 | Verify every Qur'anic passage, translation and tafsir context used in the manuscript. | OPEN | Selected Mushaf and translation edition; checked Arabic, translation and context record. |
 | B01-04 | Select and verify any Hadith reports before adding quotations or numbers. | OPEN | Collection, book/chapter, edition-specific number, Arabic matn, narrator, grading authority, commentary and reviewer. |
@@ -501,3 +501,8 @@ Chapter 07 — *Mercy, Kindness and Compassion* — first Urdu editorial manuscr
 ### B01 — Chapter 08 update — 19 December 2026
 
 Chapter 08 — *Justice and Fairness* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed. B01 first-draft progress: **8/14**. Exact printed-edition collation, qualified scholarly review, Urdu/Arabic proofreading, educational and safeguarding review remain open. Next: Chapter 09 — Forgiveness and Controlling Anger.
+
+
+### B01 — Chapter 09 update — 19 December 2026
+
+Chapter 09 — *Forgiveness and Controlling Anger* — first Urdu editorial manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals committed. B01 first-draft progress: **9/14**. The manuscript distinguishes anger as a feeling from harmful action, and forgiveness from reconciliation and restored trust. It preserves the right to seek protection, report harm and retain legitimate claims; forgiveness must not be forced or used to return a learner to unsafe contact. Qur'anic references are research locators, not verbatim quotations. Exact printed-edition collation, qualified scholarly review, Urdu/Arabic proofreading, educational and safeguarding review remain open. Next: Chapter 10 — Generosity and Helping Others.
