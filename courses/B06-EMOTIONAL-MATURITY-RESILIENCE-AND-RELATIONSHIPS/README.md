@@ -17,7 +17,7 @@ The B06 workspace develops emotional literacy, compassionate communication, heal
 - Core textbook: *The Balanced Muslim: Emotional Intelligence, Resilience and Healthy Relationships*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 11–25 · Prerequisites: B01 and B05
-- Status: **Chapters 01–10 of 12 have initial editorial packages; source collation and all human review gates remain open.**
+- Status: **Chapters 01–11 of 12 have initial editorial packages; source collation and all human review gates remain open.**
 
 ## Chapter 01 — Understanding Human Emotions
 
@@ -161,3 +161,14 @@ B06 has **9/12 initial chapter packages**: nine Urdu-first manuscripts, nine sep
 - [Helper map worksheet (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-10-HELPER-MAP-WORKSHEET.svg)
 
 This chapter presents faith, meaning, skills and people as a modern four-part teaching aid; develops an optional private resilience plan; and normalises appropriate help-seeking. Early-warning signs are not diagnoses, and immediate safety or professional support takes priority when needed.
+
+
+## Chapter 11 — Mental Health Literacy and Professional Help
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-11-MENTAL-HEALTH-LITERACY-AND-PROFESSIONAL-HELP.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Mental health literacy card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-11-MENTAL-HEALTH-LITERACY-CARD.svg)
+- [Personal help resources template (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-11-PERSONAL-HELP-RESOURCES-TEMPLATE.svg)
+
+The chapter distinguishes ordinary emotional experiences from persistent, severe or impairing concerns that may warrant professional assessment, and immediate danger requiring urgent local help. It does not diagnose, prescribe, or treat spiritual support as a replacement for care. The personal help card is optional and private; local resource details require current official verification.
