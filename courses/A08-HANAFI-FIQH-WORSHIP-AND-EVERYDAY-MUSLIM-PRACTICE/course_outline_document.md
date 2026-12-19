@@ -3,7 +3,7 @@
 **Course:** Hanafi Fiqh: Worship and Everyday Muslim Practice  
 **Permanent ID:** A08  
 **Core textbook:** *Living by Islamic Law: A Practical Introduction to Hanafi Fiqh*  
-**Current planning focus:** Chapter 10 — Zakat and Financial Responsibility  
+**Current planning focus:** Chapter 11 — Hajj and Umrah  
 **Status:** Consolidated planning record; not scholarly approval.
 
 ## Authority and hierarchy
@@ -100,7 +100,7 @@ Required: specialist Hanafi fiqh review; Qur'an/Hadith source collation; Arabic 
 
 ## Progress snapshot
 
-Chapters 01–08: first Urdu editorial drafts, separate answer keys, preliminary source registers and two non-depictive SVG visuals each. Chapter 09 has a first-draft package; Chapter 10 is the current first-draft task. Exact printed editions and all specialist review gates remain open.
+Chapters 01–08: first Urdu editorial drafts, separate answer keys, preliminary source registers and two non-depictive SVG visuals each. Chapter 09 has a first-draft package; Chapters 09–11 have first-draft packages. Exact printed editions and all specialist review gates remain open.
 
 
 ## Chapter 10 — exact outline-derived brief
@@ -161,3 +161,50 @@ Chapters 01–08: first Urdu editorial drafts, separate answer keys, preliminary
 
 ### Review gates
 Specialist Hanafi fiqh review; Qur'an/Hadith collation; current-price source review where used; Urdu proofreading; educational/age-level review; safeguarding/accessibility review; final editorial review. Drafting does not constitute approval.
+
+
+## Chapter 11 — exact outline-derived brief
+
+**Official title:** Hajj and Umrah.  
+**Volume:** II — Fasting, Zakat and Hajj.  
+**Purpose:** Teach Hajj and Umrah: their rites' meanings and methods as a spiritual journey.
+
+### Learning objectives
+- Explain Hajj's obligation and the journey's stations.
+- Present the rites in order with their meanings.
+- Introduce Umrah and the visitor's adab.
+
+### Required topics
+**Topic 01 — The journey of a lifetime:** obligation conditions; ihram and equality; Makkah, Mina, Arafah and Muzdalifah.  
+**Topic 02 — The rites in order:** tawaf and sa'y; standing at Arafah; stoning, sacrifice and shaving; farewell tawaf.  
+**Topic 03 — Umrah and the visitor's adab:** Umrah method and timing; Madinah visit, mosque and etiquette at the Prophet's ﷺ grave; return and changed life.
+
+**Key questions:** What are Hajj's main stations and rites? What does ihram teach the pilgrim?  
+**Practical application:** Build a Hajj stations map with each rite's meaning annotated.
+
+### Content boundaries and risk controls
+- Preserve differences among Hajj types (ifrad, qiran and tamattu'); do not present one sequence as universal.
+- Do not give personal rulings for استطاعت, women/travel, debt, disability, proxy Hajj, illness, menstruation/postpartum, missed rites, crowding, dam or penalties without edition-level Hanafi verification and specialist review.
+- Distinguish types of tawaf and their legal status; do not merge tawaf al-qudum, al-ziyarah and al-wada'.
+- Do not imply every pilgrim owes hady; its application depends on Hajj type and conditions.
+- Do not invent Arabic text, Hadith numbers, grading, edition/page locators, current logistics or historical details.
+- Treat «الحج عرفة» as a report requiring exact wording, chain, collection, variants and grading verification before quotation.
+- Separate Madinah visitor etiquette from disputed or unverified narrations and practices.
+- Prioritise safety and official crowd-management instructions; the diagram is not a route or operational plan.
+- No depictions of Prophets, Companions, angels or unseen beings.
+
+### Source and evidence plan
+
+**Qur'an:** Al-Baqarah 2:158 and 2:196; Aal 'Imran 3:97; Al-Hajj 22:27–29. Verify Arabic and approved Urdu translation against selected printed editions.  
+**Hadith:** Investigate Sahih al-Bukhari and Sahih Muslim, Kitab al-Hajj, and relevant Al-Muwatta reports. Record exact matn, narrator, book/chapter, edition-specific number, volume/page, variants, grading authority and Hanafi application.  
+**Hanafi fiqh:** Prioritise Kitab al-Hajj in *Mukhtasar al-Quduri*, *Al-Hidaya*, *Bada'i al-Sana'i*, *Radd al-Muhtar*, and relevant Hajj/Umrah chapters in *Nur al-Idah* with *Maraqi al-Falah*. Record actual printed editions and page locators after inspection.
+
+### Required Chapter 11 package
+1. Urdu-first, DOCX-ready manuscript with learning outcomes, terms, structured lessons, recap and assessments.
+2. Separate teacher answer key.
+3. Chapter-specific source register with open verification actions.
+4. Two original, accessible and non-depictive SVGs: Hajj stations map and rites order card.
+5. Update Volume II specification/index, A08 README, central dashboard and pending tracker after commit and read-back verification.
+
+### Review gates
+Specialist Hanafi fiqh review; Qur'an/Hadith collation; Arabic and Urdu proofreading; educational/age-level review; accessibility/safeguarding review; final editorial review. Drafting does not constitute approval.
