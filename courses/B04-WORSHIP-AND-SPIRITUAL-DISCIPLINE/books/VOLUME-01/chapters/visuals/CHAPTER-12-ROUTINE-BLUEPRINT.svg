@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">A sustainable worship routine blueprint</title>
+  <desc id="desc">An accessible planning diagram showing daily foundations, weekly rhythms, monthly reviews and yearly renewal. It separates essential responsibilities from optional practices and highlights flexibility, privacy and adaptation.</desc>
+  <rect width="1200" height="900" fill="#F7F8FA"/>
+  <rect x="50" y="42" width="1100" height="110" rx="22" fill="#172B4D"/>
+  <text x="90" y="91" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="38" font-weight="700">SUSTAINABLE WORSHIP ROUTINE</text>
+  <text x="90" y="126" fill="#DCE6F2" font-family="Arial, sans-serif" font-size="20">A flexible personal plan — not a new religious obligation</text>
+
+  <rect x="55" y="190" width="1090" height="205" rx="20" fill="#FFFFFF" stroke="#C6D0DC" stroke-width="2"/>
+  <text x="85" y="235" fill="#172B4D" font-family="Arial, sans-serif" font-size="28" font-weight="700">DAILY ANCHORS</text>
+  <rect x="85" y="260" width="320" height="100" rx="14" fill="#E7EEF7" stroke="#52749A" stroke-width="2"/>
+  <text x="110" y="298" fill="#172B4D" font-family="Arial, sans-serif" font-size="21" font-weight="700">FOUNDATION</text>
+  <text x="110" y="330" fill="#172B4D" font-family="Arial, sans-serif" font-size="18">Obligations · rights · rest</text>
+  <rect x="440" y="260" width="320" height="100" rx="14" fill="#EAF3F0" stroke="#4D806D" stroke-width="2"/>
+  <text x="465" y="298" fill="#174B3C" font-family="Arial, sans-serif" font-size="21" font-weight="700">OPTIONAL PRACTICE</text>
+  <text x="465" y="330" fill="#174B3C" font-family="Arial, sans-serif" font-size="18">Dhikr · Qur'an · du'a</text>
+  <rect x="795" y="260" width="320" height="100" rx="14" fill="#F6F0E5" stroke="#A17A3F" stroke-width="2"/>
+  <text x="820" y="298" fill="#5A421F" font-family="Arial, sans-serif" font-size="21" font-weight="700">PRIVATE REVIEW</text>
+  <text x="820" y="330" fill="#5A421F" font-family="Arial, sans-serif" font-size="18">One gentle question</text>
+
+  <rect x="55" y="425" width="520" height="185" rx="20" fill="#FFFFFF" stroke="#C6D0DC" stroke-width="2"/>
+  <text x="85" y="470" fill="#172B4D" font-family="Arial, sans-serif" font-size="27" font-weight="700">WEEKLY RHYTHM</text>
+  <text x="90" y="515" fill="#25364A" font-family="Arial, sans-serif" font-size="21">• Jumu'ah — learn the rulings through A08</text>
+  <text x="90" y="552" fill="#25364A" font-family="Arial, sans-serif" font-size="21">• Optional family or learning circle</text>
+  <text x="90" y="589" fill="#25364A" font-family="Arial, sans-serif" font-size="21">• Space for simplicity and rest</text>
+
+  <rect x="625" y="425" width="520" height="185" rx="20" fill="#FFFFFF" stroke="#C6D0DC" stroke-width="2"/>
+  <text x="655" y="470" fill="#172B4D" font-family="Arial, sans-serif" font-size="27" font-weight="700">MONTHLY REVIEW</text>
+  <text x="660" y="515" fill="#25364A" font-family="Arial, sans-serif" font-size="21">• Two private check-ins</text>
+  <text x="660" y="552" fill="#25364A" font-family="Arial, sans-serif" font-size="21">• Keep what is realistic</text>
+  <text x="660" y="589" fill="#25364A" font-family="Arial, sans-serif" font-size="21">• Adjust one small thing</text>
+
+  <rect x="55" y="640" width="1090" height="155" rx="20" fill="#FFFFFF" stroke="#C6D0DC" stroke-width="2"/>
+  <text x="85" y="685" fill="#172B4D" font-family="Arial, sans-serif" font-size="27" font-weight="700">YEARLY RENEWAL</text>
+  <rect x="85" y="710" width="300" height="55" rx="12" fill="#E7EEF7"/>
+  <text x="110" y="746" fill="#172B4D" font-family="Arial, sans-serif" font-size="20" font-weight="700">Ramadan — adapt with care</text>
+  <rect x="420" y="710" width="300" height="55" rx="12" fill="#EAF3F0"/>
+  <text x="445" y="746" fill="#174B3C" font-family="Arial, sans-serif" font-size="20" font-weight="700">Life changes — revise</text>
+  <rect x="755" y="710" width="360" height="55" rx="12" fill="#F6F0E5"/>
+  <text x="780" y="746" fill="#5A421F" font-family="Arial, sans-serif" font-size="20" font-weight="700">No invented dates or duties</text>
+
+  <text x="600" y="850" text-anchor="middle" fill="#35465A" font-family="Arial, sans-serif" font-size="18">Protect obligations and rights · Keep voluntary acts manageable · Respect privacy · Adapt when life changes</text>
+</svg>
