@@ -1,3 +1,15 @@
+### B05 — Chapter 08 initial editorial package committed — 19 December 2026
+
+Committed **Chapter 08 — Personal Discipline and Time Management** to `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Weekly Time-Block Planner; Optional Habit Tracker). B05 first-draft progress is now **8/12 chapter packages**: eight manuscripts, eight separate teacher keys, eight preliminary source registers and sixteen original SVG visuals.
+
+The chapter follows the approved three-topic outline: time as a trust (health, free time, Surah al-'Asr and accountability); practical systems (weekly plan, prayer rhythms, focused work, rest and recreation); and habit architecture (one keystone habit at a time, supportive environment and tracking without legalism). The weekly schedule is prayer-aware but does not turn Salah into a productivity technique or prescribe local prayer times. Rest, sleep, health, family duties, study/work and recreation remain legitimate planning considerations. The habit worksheet is optional and private; missed days are not failures, and no devotional streak, fixed dhikr count or spiritual score is created.
+
+Online research locators include Qur'an 103:1–3; Bukhari 6412 (health and free time); Bukhari 6464 and Muslim 782a (moderation/consistency); Bukhari 5199 (a specific report about bodily, eye and spousal rights); and Tirmidhi 2417 (accountability for life, knowledge, wealth and body). These entries remain **UNVERIFIED** pending the project's selected printed Mushaf, Kanz-ul-Iman, Khazain-ul-Irfan and Hadith editions, numbering reconciliation, Urdu translation/tafsir checks and qualified review. Classical and contemporary educational research leads remain UNVERIFIED; no unsupported habit-formation statistic, fixed devotional count or productivity guarantee is asserted.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir/Hadith, educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain owner decisions. This is an initial editorial package only, not scholarly approval or publication clearance.
+
+**Next B05 task:** Chapter 09 — *Failure, Patience and Growth.*
+
 ### B04 — Chapter 06 preliminary online source-locator audit recorded — 19 December 2026
 
 Added a dated, clearly limited online locator spot-check to the existing [Chapter 06 preliminary source register](../../courses/B04-WORSHIP-AND-SPIRITUAL-DISCIPLINE/books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md). The cross-check records the Qur'anic research locators (13:28, 33:41–42, 2:152 and 43:13–14) and the online Hadith locator matches. It clarifies that Bukhari 6324 contains both the waking and bedtime wording; Bukhari 6407 and 7405 are distinct reports; the leaving-home formula is indexed in Riyad as-Salihin 83; the travel supplication is indexed at Sahih Muslim 1342 via Ibn 'Umar; and the Anas return report has the specific online locator Sahih Muslim 1345a alongside Riyad as-Salihin 987. These routes are kept separate.
