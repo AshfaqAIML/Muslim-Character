@@ -16,7 +16,7 @@ This document consolidates the authoritative B04 course identity, learner profil
 
 It is the working reference to consult before drafting any B04 chapter. The individual chapter-outline files remain the controlling source for each chapter's exact title, purpose, learning objectives, topics, key questions, practical task, visual resources, and assessment plan. This consolidation does not replace or silently revise those files.
 
-**Current manuscript progress: 7 / 12.** B04 has a course architecture, a volume specification and twelve chapter outlines. Chapters 01–07 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and two original SVG visuals each. Chapters 08–12 remain undrafted; source collation and all human review gates remain open.
+**Current manuscript progress: 8 / 12.** B04 has a course architecture, a volume specification and twelve chapter outlines. Chapters 01–08 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and two original SVG visuals each. Chapters 09–12 remain undrafted; source collation and all human review gates remain open.
 
 ## Authority and document hierarchy
 
@@ -621,3 +621,8 @@ Chapter 05, **Dua: Supplication and Dependence on Allah.**, now has an initial U
 ### Chapter 07 production update — 19 December 2026
 
 Chapter 07 — **Qur'an Recitation and Reflection** — has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals (Reflective Recitation Guide; Qur'an Devotion Planner). The manuscript follows the outline: recitation as devotion, a reflective method and daily Qur'an engagement. It distinguishes tilawah, translation, tafsir and tadabbur, and treats Qur'an 17:78 in the context of Fajr Salah. Sahih Muslim 798a is used to encourage learners who struggle with recitation. The five-ayah / three-week exercise is educational and optional, not a prescribed religious quantity. Source collation and scholarly, tajwid, educational, editorial, Urdu/Arabic, accessibility and safeguarding review remain pending; no approval is claimed.
+
+
+### Chapter 08 production update — 19 December 2026
+
+Chapter 08 — **Night Worship and Personal Devotion** — has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Night Prayer Guide; Sleep-Worship Schedule). It follows the exact three-topic outline: the night's virtue, form and realism, and a sustainable practice. The text distinguishes voluntary night prayer from Hanafi Witr (wajib, three rak'ahs), and refers detailed procedure to A08. The last-third narration is handled without a physical modality or created comparison and requires specialist Sunni Aqidah review. Bukhari 5199 supports the lesson on protecting bodily and family rights. The two-week practice remains optional and private. Qur'anic, Hadith and fiqh sources remain UNVERIFIED pending selected printed-edition collation; scholarly, educational, Urdu/Arabic, accessibility and safeguarding gates remain open.
