@@ -106,3 +106,14 @@ The chapter-to-volume allocation above is a **new editorial proposal** (decision
 
 **Status:** First editorial draft only; no scholar approval is claimed.
 
+
+## Chapter 15 production status — final chapter
+
+- [Chapter 15 manuscript](chapters/CHAPTER-15-FINDING-RELIABLE-ANSWERS-TO-PRACTICAL-FIQH-QUESTIONS.md)
+- [Teacher answer key](chapters/answer-keys/CHAPTER-15-ANSWER-KEY.md)
+- [Source register](chapters/source-registers/CHAPTER-15-SOURCE-REGISTER.md)
+- [Question workflow](chapters/visuals/CHAPTER-15-FIQH-QUESTION-WORKFLOW.svg)
+- [Course practice synthesis map](chapters/visuals/CHAPTER-15-COURSE-PRACTICE-SYNTHESIS-MAP.svg)
+
+**Status:** First editorial draft only; A08 initial chapter drafting is complete at 15/15. Scholarly and publication review gates remain open.
+
