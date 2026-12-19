@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">میرا متوازن رمضان منصوبہ</title>
+<desc id="desc">خالی ہفتہ وار منصوبہ جس میں قرآن کا مطالعہ، عبادت و دعا، تعلیم و ذمہ داریاں، خدمت و صدقہ، آرام اور ہفتہ وار جائزے کے خانے ہیں۔</desc>
+<rect width="1200" height="900" fill="#fbfaf6"/>
+<text x="600" y="75" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="40" fill="#17324d">میرا متوازن رمضان منصوبہ</text>
+<text x="600" y="118" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="22" fill="#526477">اپنی صحت، تعلیم، کام اور گھر کی ذمہ داریوں کے مطابق پُر کریں</text>
+<g font-family="Noto Naskh Arabic, serif" fill="#17324d">
+<rect x="65" y="165" width="1070" height="90" rx="16" fill="#e4edf3" stroke="#45657a" stroke-width="2"/>
+<text x="1090" y="205" text-anchor="end" font-size="25">قرآن کا مطالعہ / تلاوت</text><text x="1090" y="235" text-anchor="end" font-size="17" fill="#526477">روزانہ کا قابلِ عمل ہدف: ______________________________</text>
+<rect x="65" y="275" width="1070" height="90" rx="16" fill="#e8efe4" stroke="#58764f" stroke-width="2"/>
+<text x="1090" y="315" text-anchor="end" font-size="25">عبادت، دعا اور ذکر</text><text x="1090" y="345" text-anchor="end" font-size="17" fill="#526477">اپنی استطاعت کے مطابق معمول: __________________________</text>
+<rect x="65" y="385" width="1070" height="90" rx="16" fill="#f4ead7" stroke="#98713a" stroke-width="2"/>
+<text x="1090" y="425" text-anchor="end" font-size="25">تعلیم، کام اور خاندانی ذمہ داریاں</text><text x="1090" y="455" text-anchor="end" font-size="17" fill="#70572f">اہم کام اور اوقات: ___________________________________</text>
+<rect x="65" y="495" width="1070" height="90" rx="16" fill="#eee6f2" stroke="#735b83" stroke-width="2"/>
+<text x="1090" y="535" text-anchor="end" font-size="25">خدمت، صدقہ اور حسنِ سلوک</text><text x="1090" y="565" text-anchor="end" font-size="17" fill="#5f4e6b">اس ہفتے کا ایک نیک کام: ______________________________</text>
+<rect x="65" y="605" width="1070" height="90" rx="16" fill="#e9ecef" stroke="#65717a" stroke-width="2"/>
+<text x="1090" y="645" text-anchor="end" font-size="25">آرام اور صحت</text><text x="1090" y="675" text-anchor="end" font-size="17" fill="#526477">نیند اور آرام کا منصوبہ: ______________________________</text>
+<rect x="65" y="715" width="1070" height="115" rx="16" fill="#f5e7e4" stroke="#98635b" stroke-width="2"/>
+<text x="1090" y="755" text-anchor="end" font-size="25">ہفتہ وار جائزہ</text><text x="1090" y="790" text-anchor="end" font-size="17" fill="#70514b">کیا بہتر ہوا؟ __________________  اگلے ہفتے کی اصلاح: __________________</text>
+</g></svg>
