@@ -18,7 +18,7 @@ A learner may use a fictional or sample profile. Do not ask learners to provide 
 ## Model answers to the review questions
 
 ### Question 1
-**Why should an online profile not be treated as a person's complete identity or measure of worth?**
+**Why does adab apply online, and why should a profile not be treated as a person's complete identity or measure of worth?**
 
 **Model answer:** Online conduct affects real people, so adab, truthfulness, privacy and respect apply online as well as face to face. A profile shows only selected information that a person or platform displays. It does not show the person's full circumstances, private experiences, character, intentions or worth. A profile can introduce someone, but it cannot provide a complete judgment of them.
 
@@ -45,9 +45,9 @@ A learner may use a fictional or sample profile. Do not ask learners to provide 
 **Look for:** Avoid absolutes such as “everything stays forever” or “deleting a post always removes it completely.”
 
 ### Question 4
-**What is the difference between social comparison and useful inspiration? Why are likes and followers not a measure of human worth?**
+**How can someone step out of the comparison trap, and how is useful inspiration different? Why are likes and followers not a measure of human worth?**
 
-**Model answer:** Useful inspiration encourages someone to learn from another person's effort and choose a realistic next step. Harmful comparison treats another person's selected public moments as a complete picture and uses them to judge one's own worth. Likes and followers measure platform engagement, not truth, knowledge, sincerity, faith or dignity.
+**Model answer:** A person can notice when they are comparing, remember that a post shows only a selected part of someone's life, return attention to gratitude and personal values, and choose one realistic next step. Useful inspiration encourages learning from another person's effort without treating their public moments as a complete picture or judging one's own worth. Likes and followers measure platform engagement, not truth, knowledge, sincerity, faith or dignity.
 
 **Acceptable alternatives:** A learner may explain that online posts do not show the whole context; popularity does not prove that a claim is true.
 
