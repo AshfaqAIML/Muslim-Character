@@ -401,16 +401,17 @@ A package is an initial editorial draft only after its files exist and have been
 
 ## Initial B05 production state
 
-At the creation of this planning document:
+Current production state after Chapter 01 package creation:
 
 - Course architecture: present.
 - Volume specification: present.
 - Individual chapter outlines: 12 / 12 present.
-- Consolidated course outline document: created here.
-- Chapter manuscripts: 0 / 12.
-- Separate teacher answer keys: 0 / 12.
-- Preliminary chapter source registers: 0 / 12.
-- Original SVG visuals: 0 / 24.
-- Source collation and all human review gates: not started.
+- Consolidated course outline document: present and maintained.
+- Chapter manuscripts: 1 / 12.
+- Separate teacher answer keys: 1 / 12.
+- Preliminary chapter source registers: 1 / 12; all entries UNVERIFIED.
+- Original SVG visuals: 2 / 24.
+- Chapter 01 outline, course README and chapter index: updated.
+- Source collation and all human review gates: pending.
 
-**Next authorised production task:** B05 — Chapter 01, *Who Am I as a Muslim?* Create one complete chapter package using its exact outline and the Chapter 01 provisional source map above. Re-inspect the individual outline, source framework and the cross-course architecture before drafting.
+**Next authorised production task:** B05 — Chapter 02, *Human Purpose and Personal Responsibility.* Re-open its exact outline, source framework and cross-course boundaries before drafting.
