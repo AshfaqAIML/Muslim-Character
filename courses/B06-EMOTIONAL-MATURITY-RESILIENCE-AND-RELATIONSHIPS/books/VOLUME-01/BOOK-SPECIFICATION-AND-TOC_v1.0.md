@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial editorial production underway.** Chapter 01 has an initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals. Chapters 02–12 remain outline-only. Source collation and all scholarly, psychological/educational, editorial, accessibility and safeguarding gates remain open; nothing is approved or publication-ready.
 
 ## Book Identity
 
@@ -81,3 +81,7 @@ This is the only planned core volume of the course.
 ## Volume Boundary Proposal
 
 The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+
+### Chapter 01 — Understanding Human Emotions
+
+Chapter 01 now has its Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Emotion Triangle Diagram; Body Signals Map). B06 first-draft coverage is **1/12 chapter packages and 2/24 visuals**. The chapter introduces emotions in the Islamic frame, distinguishes feeling/thought/action, teaches precise emotional vocabulary and begins private, low-stakes self-awareness practice. The trigger log is not collected or graded; body signals are not treated as a diagnosis. All Qur'anic, Hadith, classical and contemporary research leads remain UNVERIFIED. Qualified scholarly, psychological/educational, editorial, Urdu/Arabic, accessibility and safeguarding review remain open. D-03 and D-04 remain curriculum-owner decisions. This is not scholarly approval or publication clearance.
