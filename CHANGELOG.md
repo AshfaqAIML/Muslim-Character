@@ -287,3 +287,13 @@ All notable project changes will be recorded here.
 - Added two original illustrative visual assets.
 
 This is a planning release. No textbook manuscripts are marked complete or scholar-approved.
+
+
+## 19 December 2026 — B03 Chapter 01 initial editorial package
+
+- Added the Urdu-first editorial manuscript for **B03 — Chapter 01: What Is Tazkiyah?**, preserving the catalogue title, outline objectives and scope.
+- Added a separate teacher answer key and a preliminary chapter source register.
+- Added two original, accessible, non-depictive SVG visuals: the introductory states-of-the-nafs diagram and the Tazkiyah learning journey.
+- Updated the B03 workspace README, course directory, course-status tracker, progress dashboard and `PENDING-WORK.md`.
+- Qur'anic passages remain research locators; no Arabic text, translation, Hadith wording, Hadith number, grading, scholar quotation or unverified printed-page reference is asserted. Printed-source collation and all qualified review gates remain open.
+- B03 first-draft progress: **1/14**. This is not scholarly approval or publication readiness.
