@@ -20,7 +20,7 @@
 | Document version | 1.0 |
 | Preparation date | 19 December 2026 |
 | Document status | Consolidated planning document. It is not a manuscript, not scholarly approval, and not a publication release. |
-| Repository branch / source state | `main` @ `9568bfe` (repository state inspected for this document) |
+| Repository branch / source state | `main` @ `0e2bf05` (repository state inspected for this document) |
 
 **Exact source documents consulted for this consolidation**
 
@@ -60,7 +60,7 @@
 | Prerequisites | A03 and A08 |
 | Primary discipline | Ibadah and spiritual development |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Initial editorial production underway — Chapters 01–04 of 12 have initial editorial packages; source collation and reviews pending |
+| Current production state | Initial editorial production underway — Chapters 01–05 of 12 have initial editorial packages; source collation and reviews pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -222,7 +222,7 @@ Why it belongs here: the chapter carries its part's purpose — deepen the purpo
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 8 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 10 committed for this course so far).
 - Cross-references to preserve: A03 (Worship and its meaning); B03 (Spiritual growth).
 - Current production state: manuscript — Initial Urdu editorial draft committed; not approved; source collation — Preliminary register created; printed-source collation not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
@@ -305,7 +305,7 @@ Why it belongs here: the chapter carries its part's purpose — deepen the purpo
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 8 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 10 committed for this course so far).
 - Cross-references to preserve: A03 (Worship and its meaning); B03 (Spiritual growth).
 - Current production state: manuscript — Initial Urdu editorial draft committed — review pending; source collation — Initial online locator checks only; printed-source collation not started; all source records UNVERIFIED; scholarly review — Not started — qualified review required; educational review — Not started — review required; editorial review — Not started — Urdu proofreading required; publication — Not started — all publication gates remain open.
 
@@ -389,7 +389,7 @@ Why it belongs here: the chapter carries its part's purpose — deepen the purpo
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 8 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 10 committed for this course so far).
 - Cross-references to preserve: A03 (Worship and its meaning); B03 (Spiritual growth).
 - Current production state: manuscript — Initial Urdu editorial draft committed — review pending; source collation — Digital locator checks only; printed-source collation not started; all source records UNVERIFIED; scholarly review — Not started — qualified Tafsir/Hanafi review required where relevant; educational review — Not started — review required; editorial review — Not started — Urdu proofreading required; publication — Not started — all publication gates remain open.
 
@@ -472,7 +472,7 @@ Why it belongs here: the chapter carries its part's purpose — deepen the purpo
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 8 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 10 committed for this course so far).
 - Cross-references to preserve: A03 (Worship and its meaning); B03 (Spiritual growth).
 - Current production state: manuscript — Initial Urdu editorial draft committed — review pending; source collation — Digital locator checks only; printed-source collation not started; all source records UNVERIFIED; scholarly review — Not started — qualified Tafsir/Hadith/Hanafi review required where relevant; educational review — Not started — review required; editorial review — Not started — Urdu proofreading required; publication — Not started — all publication gates remain open.
 
@@ -487,7 +487,7 @@ Why it belongs here: the chapter carries its part's purpose — deepen the purpo
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — The Wider Landscape of Devotion (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial editorial package drafted — source collation and review pending.
 
 **Educational purpose**
 
@@ -555,9 +555,9 @@ Why it belongs here: the chapter carries its part's purpose — extend devotion 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 8 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 10 committed for this course so far).
 - Cross-references to preserve: A03 (Worship and its meaning); B03 (Spiritual growth).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — Initial Urdu-first draft committed; source collation — Not started; scholarly review — Pending; educational review — Not started; editorial review — Not started; publication — Not approved.
 
 ---
 
@@ -638,7 +638,7 @@ Why it belongs here: the chapter carries its part's purpose — extend devotion 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 8 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 10 committed for this course so far).
 - Cross-references to preserve: A03 (Worship and its meaning); B03 (Spiritual growth).
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
@@ -721,7 +721,7 @@ Why it belongs here: the chapter carries its part's purpose — extend devotion 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 8 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 10 committed for this course so far).
 - Cross-references to preserve: A03 (Worship and its meaning); B03 (Spiritual growth).
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
@@ -804,7 +804,7 @@ Why it belongs here: the chapter carries its part's purpose — extend devotion 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 8 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 10 committed for this course so far).
 - Cross-references to preserve: A03 (Worship and its meaning); B03 (Spiritual growth).
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
@@ -887,7 +887,7 @@ Why it belongs here: the chapter carries its part's purpose — extend devotion 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 8 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 10 committed for this course so far).
 - Cross-references to preserve: A03 (Worship and its meaning); B03 (Spiritual growth).
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
@@ -970,7 +970,7 @@ Why it belongs here: the chapter carries its part's purpose — grasp worship's 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 8 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 10 committed for this course so far).
 - Cross-references to preserve: A03 (Worship and its meaning); B03 (Spiritual growth).
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
@@ -1053,7 +1053,7 @@ Why it belongs here: the chapter carries its part's purpose — grasp worship's 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 8 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 10 committed for this course so far).
 - Cross-references to preserve: A03 (Worship and its meaning); B03 (Spiritual growth).
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
@@ -1136,7 +1136,7 @@ Why it belongs here: the chapter carries its part's purpose — grasp worship's 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 8 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 10 committed for this course so far).
 - Cross-references to preserve: A03 (Worship and its meaning); B03 (Spiritual growth); forward link to B06 — Emotional Maturity, Resilience and Relationships.
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
@@ -1322,7 +1322,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Hadith printed editions and numbering systems are not yet selected. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 | The scholarly orientation and assigned reviewers await formal owner confirmation (D-06). | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Initial editorial production underway — Chapters 01–04 of 12 have initial editorial packages; source collation and reviews pending. Architecture and outlines are planning only; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
+Current production state of this course: Initial editorial production underway — Chapters 01–05 of 12 have initial editorial packages; source collation and reviews pending. Architecture and outlines are planning only; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
 
 ---
 
