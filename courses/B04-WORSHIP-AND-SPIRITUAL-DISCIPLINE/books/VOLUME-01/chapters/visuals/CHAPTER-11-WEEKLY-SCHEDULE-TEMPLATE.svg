@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Integrated Weekly Schedule — B04 Chapter 11</title>
+  <desc id="desc">An adaptable Urdu weekly planning template with separate spaces for obligatory worship, education or lawful work, family responsibilities, health and rest, and review. It is a personal learning tool, not a religiously prescribed timetable or a scorecard.</desc>
+  <defs>
+    <style>
+      .h1{font:700 40px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#21463b}
+      .sub{font:20px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#5d7167}
+      .hd{font:700 23px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#264b40}
+      .tx{font:18px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#43574f}
+      .sm{font:16px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#60736a}
+    </style>
+  </defs>
+  <rect width="1200" height="900" rx="32" fill="#edf2ed"/>
+  <rect x="42" y="36" width="1116" height="828" rx="26" fill="#fff" stroke="#d1ddd1" stroke-width="2"/>
+  <text x="600" y="98" text-anchor="middle" class="h1" direction="rtl">میرا مربوط ہفتہ وار شیڈول</text>
+  <text x="600" y="138" text-anchor="middle" class="sub" direction="rtl">اپنے حالات، مقامی نماز کے اوقات اور حقیقی ذمہ داریوں کے مطابق بھریں</text>
+
+  <rect x="88" y="175" width="1024" height="94" rx="17" fill="#f2f6f1" stroke="#d0ddd0" stroke-width="2"/>
+  <text x="1050" y="214" text-anchor="end" class="hd" direction="rtl">میری اہم ذمہ داریاں</text>
+  <text x="1050" y="248" text-anchor="end" class="sm" direction="rtl">فرض عبادات • تعلیم / حلال کام • خاندان • صحت اور آرام</text>
+
+  <g>
+    <rect x="88" y="294" width="1024" height="88" rx="15" fill="#fff" stroke="#d4ded4" stroke-width="2"/>
+    <text x="1050" y="332" text-anchor="end" class="hd" direction="rtl">فرض عبادات اور دینی مطالعہ</text>
+    <text x="1050" y="363" text-anchor="end" class="sm" direction="rtl">ضروری عبادات کے لیے مناسب جگہ؛ اختیاری اہداف الگ رکھیں۔</text>
+
+    <rect x="88" y="398" width="1024" height="88" rx="15" fill="#fff" stroke="#d4ded4" stroke-width="2"/>
+    <text x="1050" y="436" text-anchor="end" class="hd" direction="rtl">تعلیم، حلال کام یا گھر کی ذمہ داری</text>
+    <text x="1050" y="467" text-anchor="end" class="sm" direction="rtl">مطالعہ، ملازمت، کاروبار، گھر کا کام یا نگہداشت — جو میرے حالات پر لاگو ہو۔</text>
+
+    <rect x="88" y="502" width="1024" height="88" rx="15" fill="#fff" stroke="#d4ded4" stroke-width="2"/>
+    <text x="1050" y="540" text-anchor="end" class="hd" direction="rtl">خاندان، خدمت اور باہمی تعاون</text>
+    <text x="1050" y="571" text-anchor="end" class="sm" direction="rtl">گھر والوں کے حقوق، گفتگو اور ذمہ داریوں کی منصفانہ تقسیم۔</text>
+
+    <rect x="88" y="606" width="1024" height="88" rx="15" fill="#fff" stroke="#d4ded4" stroke-width="2"/>
+    <text x="1050" y="644" text-anchor="end" class="hd" direction="rtl">صحت، نیند اور آرام</text>
+    <text x="1050" y="675" text-anchor="end" class="sm" direction="rtl">اپنی صحت اور جسمانی ضرورت کو منصوبے میں شامل کریں۔</text>
+  </g>
+
+  <rect x="88" y="711" width="1024" height="100" rx="17" fill="#183b36"/>
+  <text x="1050" y="748" text-anchor="end" style="font:700 22px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#fff" direction="rtl">ہفتے کے آخر میں جائزہ</text>
+  <text x="1050" y="781" text-anchor="end" style="font:17px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#e1eee8" direction="rtl">کیا منصوبہ حقیقت پسندانہ تھا؟ کیا کسی ذمہ داری کو بانٹنے یا وقت بدلنے کی ضرورت ہے؟</text>
+</svg>
