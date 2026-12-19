@@ -2,7 +2,7 @@
 
 **School B — Character, Spirituality and Personal Development** · Permanent course ID B01
 
-This is the B01 course workspace. Chapters 01–08 now have initial Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapters 09–14 remain at outline stage. The first draft is not scholar-approved or publication-ready.
+This is the B01 course workspace. Chapters 01–09 now have initial Urdu editorial manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Chapters 10–14 remain at outline stage. The first draft is not scholar-approved or publication-ready.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the B01 course workspace. Chapters 01–08 now have initial Urdu editori
 - Core textbook: *Beautiful Character: Building the Muslim Personality Through Akhlaq*
 - Planned volumes: 1 · Planned chapters: 14
 - Target age: 7–25 · Prerequisites: None; A03 recommended
-- Status: **Chapters 01–08 first editorial drafts; 8/14 chapters drafted**
+- Status: **Chapters 01–09 first editorial drafts; 9/14 chapters drafted**
 
 ## Chapter progress
 
@@ -40,3 +40,5 @@ This is the B01 course workspace. Chapters 01–08 now have initial Urdu editori
 3. Verify every religious source through the approved register before writing.
 4. Follow the textbook template and editorial style guide.
 5. Submit for educational, editorial and scholarly review — no self-approval.
+
+- [Chapter 09 manuscript](books/VOLUME-01/chapters/CHAPTER-09-FORGIVENESS-AND-CONTROLLING-ANGER.md) · [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md) · [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md) · [Anger pause plan](books/VOLUME-01/chapters/visuals/CHAPTER-09-ANGER-PAUSE-PLAN.svg) · [Forgiveness, reconciliation and trust](books/VOLUME-01/chapters/visuals/CHAPTER-09-FORGIVENESS-RECONCILIATION-TRUST.svg)
