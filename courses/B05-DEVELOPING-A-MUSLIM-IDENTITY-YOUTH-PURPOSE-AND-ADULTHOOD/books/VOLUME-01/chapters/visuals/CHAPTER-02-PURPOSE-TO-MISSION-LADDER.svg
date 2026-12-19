@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980" role="img" aria-labelledby="title desc">
+  <title id="title">مقصد سے ذاتی مشن تک — Purpose-to-Mission Ladder</title>
+  <desc id="desc">A bilingual Urdu-English step diagram linking the Qur'anic purpose of worship, trust and responsibility, values and strengths, a personal mission statement, and practical goals. A note clarifies that this is an educational planning aid, not a religious obligation or measure of personal worth.</desc>
+  <rect width="1200" height="980" fill="#F7F8FA"/>
+  <rect x="55" y="35" width="1090" height="120" rx="22" fill="#172B4D"/>
+  <text x="600" y="82" text-anchor="middle" fill="#FFFFFF" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="40" font-weight="700">مقصد سے ذاتی مشن تک</text>
+  <text x="600" y="123" text-anchor="middle" fill="#DCE6F2" font-family="Arial, sans-serif" font-size="21">From purpose to personal direction — a flexible learning guide</text>
+
+  <rect x="120" y="205" width="960" height="122" rx="18" fill="#E7EEF7" stroke="#52749A" stroke-width="2"/>
+  <text x="600" y="250" text-anchor="middle" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700">بنیادی مقصد: اللہ تعالیٰ کی عبادت</text>
+  <text x="600" y="289" text-anchor="middle" fill="#40536A" font-family="Arial, sans-serif" font-size="19">Foundational purpose: worship Allah · Qur'an 51:56</text>
+
+  <path d="M600 328 L600 368" stroke="#52749A" stroke-width="5" stroke-linecap="round"/>
+  <path d="M588 356 L600 371 L612 356" fill="none" stroke="#52749A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="160" y="380" width="880" height="112" rx="18" fill="#EAF3F0" stroke="#4D806D" stroke-width="2"/>
+  <text x="600" y="425" text-anchor="middle" fill="#174B3C" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="30" font-weight="700">امانت، ذمہ داری اور جواب دہی</text>
+  <text x="600" y="462" text-anchor="middle" fill="#31594D" font-family="Arial, sans-serif" font-size="19">Trust, responsibility and accountability · Qur'an 2:30, 33:72, 67:2</text>
+
+  <path d="M600 493 L600 533" stroke="#4D806D" stroke-width="5" stroke-linecap="round"/>
+  <path d="M588 521 L600 536 L612 521" fill="none" stroke="#4D806D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="200" y="545" width="800" height="112" rx="18" fill="#F6F0E5" stroke="#A17A3F" stroke-width="2"/>
+  <text x="600" y="590" text-anchor="middle" fill="#5A421F" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="30" font-weight="700">اقدار، صلاحیتیں اور حالات</text>
+  <text x="600" y="627" text-anchor="middle" fill="#6A5532" font-family="Arial, sans-serif" font-size="19">Values, abilities, opportunities and real-life circumstances</text>
+
+  <path d="M600 658 L600 698" stroke="#A17A3F" stroke-width="5" stroke-linecap="round"/>
+  <path d="M588 686 L600 701 L612 686" fill="none" stroke="#A17A3F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="240" y="710" width="720" height="100" rx="18" fill="#FFFFFF" stroke="#52749A" stroke-width="2"/>
+  <text x="600" y="752" text-anchor="middle" fill="#172B4D" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="30" font-weight="700">ایک جملے میں ذاتی مشن</text>
+  <text x="600" y="785" text-anchor="middle" fill="#40536A" font-family="Arial, sans-serif" font-size="18">A personal mission — clear, honest and revisable</text>
+
+  <path d="M600 811 L600 846" stroke="#52749A" stroke-width="5" stroke-linecap="round"/>
+  <path d="M588 834 L600 849 L612 834" fill="none" stroke="#52749A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="300" y="858" width="600" height="75" rx="16" fill="#172B4D"/>
+  <text x="600" y="889" text-anchor="middle" fill="#FFFFFF" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" font-weight="700">قابلِ عمل اہداف اور پہلا قدم</text>
+  <text x="600" y="918" text-anchor="middle" fill="#DCE6F2" font-family="Arial, sans-serif" font-size="17">Practical goals and one next step</text>
+
+  <text x="600" y="965" text-anchor="middle" fill="#35465A" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="17">تعلیمی رہنما — کوئی نئی شرعی پابندی یا انسان کی قدر ناپنے کا پیمانہ نہیں۔</text>
+</svg>
