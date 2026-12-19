@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** A02 and B01
 - **Primary discipline:** Youth Tarbiyah and personal development
-- **Course status:** Initial editorial production underway — Chapters 01–11 of 12 have initial editorial packages; source collation and reviews pending
+- **Course status:** Initial editorial packages for Chapters 01–12 of 12 are committed; source collation and all human review gates remain pending
 
 ## Course Description
 
@@ -122,3 +122,7 @@ Chapters 01–10 now have initial Urdu-first manuscripts, separate teacher answe
 ## Production status update — 19 December 2026
 
 Chapters 01–11 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and twenty-two original non-depictive SVG visuals in total. B05 progress is **11/12 chapter packages**. Chapter 11 addresses digital identity, comparison, gratitude and values-aligned online presence. Its audit is private and optional and does not require an account disclosure. Detailed adab remains with B02 and technical digital ethics remains with D05. All religious and educational leads remain UNVERIFIED pending source collation and qualified review. Educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. **Next: Chapter 12 — Preparing for Responsible Adulthood.**
+
+## Production status update — 19 December 2026
+
+Chapters 01–12 now have initial Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and twenty-four original non-depictive SVG visuals. B05's sequential first-draft package pass is **12/12 complete**. Chapter 12 closes the course through its five-domain readiness plan, flexible five-year milestones, safe mentor/companions guidance, responsible-adult discussion and private covenant. It does not impose a single legal-age threshold, employment or marital milestone, nor grade faith or sincerity. The closing du'a is not presented as a fixed transmitted formula; no wording or special virtue is attributed without verification. All Qur'anic locators, Hadith source areas, classical leads and proposed educational research remain UNVERIFIED pending exact printed-source collation and qualified review. Scholarly, educational, editorial, Urdu/Arabic, accessibility, safeguarding and publication gates remain open. D-03 and D-04 remain owner decisions. **Next B05 phase:** source collation and multidisciplinary review across the completed first-draft set.
