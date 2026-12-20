@@ -837,3 +837,12 @@ The package follows the individual Chapter 03 outline: (1) maintenance (food, cl
 Qur'an 4:34 is expressly held for specialist contextual tafsir and Hanafi fiqh review; it is not presented as unlimited male authority. No universal nafaqah amount or unverified legal ruling is supplied. Protection is distinguished from surveillance and coercive control. Bukhari 676 remains a preliminary locator pending printed-edition collation. No source is publication-verified.
 
 Outstanding work includes collation of Qur'anic Arabic and Kanz-ul-Iman, selected tafsir, exact passages in *Al-Hidaya*, *Bada'i al-Sana'i* and *Radd al-Muhtar*, and Bukhari 676 against the selected printed edition. Qualified Sunni Hanafi scholar, legal-context, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions.
+
+
+## C02 — Chapter 04 initial editorial package — 20 December 2026
+
+C02 Chapter 04 — *The Wife's Rights and Responsibilities* — has an initial five-file package on `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register and two SVG visuals (Wife's Rights Card; Honour Roll of Muslim Women). Initial drafting progress: **4/13 chapter packages and 8/26 planned SVG visuals**.
+
+The manuscript follows the outline's three topics: (1) guaranteed rights—mahr, maintenance and kind treatment; education and worship; her own property and earnings; (2) responsibilities—household care in its classical frame with flexibility, cooperation in ma'ruf and the wife's influence in the home; (3) honoured contributions—the triple honour hadith, working wife's rights and scholar-mother legacy cross-reference to C06. The one-page wife's rights charter is included.
+
+Overlap controls: detailed mahr/nafaqah content remains in Chapter 05; household-work allocation in Chapter 06; verified women scholars' biographies in C06. Bukhari 5971 and Muslim 2548 are preliminary locators only; no source is publication-verified. Printed-source collation, specialist Hanafi review, safeguarding, educational, editorial, Urdu/Arabic and accessibility approvals remain pending.
