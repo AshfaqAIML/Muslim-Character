@@ -89,12 +89,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first draft committed; review pending
+- Source collation: Research leads registered; all UNVERIFIED; printed-source collation pending
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
+- Publication: Not started; all release gates open
 
 ## Editorial Notes
 
@@ -102,3 +102,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Initial package record — 20 December 2026
+
+The initial five-file package is committed: manuscript, separate teacher answer key, preliminary source register and two original accessible SVG visuals. The approved three-topic scope is preserved. All religious source leads remain UNVERIFIED; no popular hadith slogan is presented as authenticated. No fixed mahr limit, universal nafaqah amount or individual legal/fiqh ruling is asserted. Specialist scholarly, Hadith, local legal/financial, educational, safeguarding, Urdu/Arabic, editorial and accessibility review remains pending. D-03 and D-04 remain curriculum-owner decisions.
