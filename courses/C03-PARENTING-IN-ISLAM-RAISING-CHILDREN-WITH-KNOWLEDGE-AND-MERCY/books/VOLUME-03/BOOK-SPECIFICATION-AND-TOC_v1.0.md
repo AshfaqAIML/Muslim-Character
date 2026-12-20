@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapter 13 has an initial five-file Urdu-first editorial package.** The package is an unverified first draft, not scholarly approval or publication clearance. Chapters 14–17 remain at outline stage. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial drafting underway — Chapters 13–14 have initial five-file Urdu-first editorial packages.** These packages are unverified first drafts, not scholarly approval or publication clearance. Chapters 15–17 remain at outline stage. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
@@ -91,3 +91,22 @@ Volume III initial drafting progress: **1/5 chapter packages and 2/10 planned SV
 The chapter preserves the approved scope: adolescent identity/peers/online context (with detailed treatment referred to C05), brain development and emotion, spiritual fluctuations without shame, a small number of clear non-negotiable boundaries, gradually delegated choices, written family agreements, side-by-side time, parent self-regulation and repair, and the role of a safe mentor. It does not determine puberty/taklif or provide a fiqh ruling, mental-health diagnosis, treatment, or digital-safety curriculum.
 
 All Qur'anic and Hadith research leads remain **UNVERIFIED**. Developmental and health materials are source leads requiring professional review and local adaptation. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, adolescent-development/clinical, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open.
+
+
+## Initial Drafting Record — Chapter 14 — 20 December 2026
+
+Chapter 14 — *Special Educational Needs and Individual Differences* — now has an initial five-file Urdu-first editorial package:
+
+- [Manuscript](chapters/CHAPTER-14-SPECIAL-EDUCATIONAL-NEEDS-AND-INDIVIDUAL-DIFFERENCES.md)
+- [Separate teacher answer key](chapters/answer-keys/CHAPTER-14-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-14-SOURCE-REGISTER.md)
+- [Special Needs Support Map SVG](chapters/visuals/CHAPTER-14-SPECIAL-NEEDS-SUPPORT-MAP.svg)
+- [Sibling Care Checklist SVG](chapters/visuals/CHAPTER-14-SIBLING-CARE-CHECKLIST.svg)
+
+Volume III initial drafting progress: **2/5 chapter packages and 4/10 planned SVG visuals**. C03 overall initial drafting progress: **14/17 chapters and 28/34 planned SVG visuals**. This is draft production only; all human review gates remain open. Volume themes and chapter-to-volume allocation remain proposals under D-03, and D-04 remains open.
+
+The chapter preserves the approved three-topic scope: (1) the dignity and individual strengths of every child, Prophet's ﷺ tenderness to vulnerable people as an unverified research area, and a no-blame religious frame; (2) assessment, diagnosis boundaries, school support, Indian disability/education frameworks and a private advocacy file; and (3) sibling wellbeing, caregiver respite and the support community. It is strengths-based and avoids reducing a child to a diagnosis. Screening is not diagnosis; the manuscript does not prescribe therapy or determine legal eligibility.
+
+The source register includes official references to the RPwD Act 2016, Samagra Shiksha, RBSK 2.0, UDID, RCI, National Trust and current WHO/UNICEF/UNESCO material. Local availability, current law, individual eligibility, credentials and service pathways require professional confirmation.
+
+All Qur'anic and Hadith research leads remain **UNVERIFIED**. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, disability-led, clinical/rehabilitation, inclusive-education, legal, sibling-wellbeing, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open.
