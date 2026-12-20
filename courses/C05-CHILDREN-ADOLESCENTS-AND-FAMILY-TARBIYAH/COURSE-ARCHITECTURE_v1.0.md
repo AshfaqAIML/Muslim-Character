@@ -1,6 +1,6 @@
 # C05 Course Architecture — v1.0
 
-**Status: planning architecture with initial Chapter 01 draft package.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+**Status: planning architecture with initial Chapter 01–02 draft packages.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
 
 ## Course Identity
 
@@ -12,7 +12,7 @@
 - **Target age:** 13–25 for learner edition; parent edition 18+
 - **Prerequisites:** B05 and B06
 - **Primary discipline:** Youth Tarbiyah and developmental education
-- **Course status:** Initial drafting underway — Chapter 01 five-file Urdu-first package committed; Chapters 02–12 remain outline-only; all human review gates open
+- **Course status:** Initial drafting underway — Chapters 01–02 five-file Urdu-first packages committed; Chapters 03–12 remain outline-only; all human review gates open
 
 ## Course Description
 
@@ -92,3 +92,8 @@ never declare religious content approved.
 ## Chapter 01 implementation note — 20 December 2026
 
 The initial package is recorded in the [Chapter production index](books/VOLUME-01/chapters/README.md). The manuscript preserves the approved topic boundaries and defines a four-step course method: understand, connect, teach and guide. It treats the fitrah narration as an unverified research lead, not as a quotation or a stand-alone developmental theory. No age-of-taklif ruling, puberty lesson, clinical diagnosis or detailed developmental stage chart is introduced here; those topics remain with their assigned later chapters. All scholarly, child-development, educational, safeguarding, editorial and publication gates remain open.
+
+
+## Chapter 02 implementation note — 20 December 2026
+
+The [Chapter production index](books/VOLUME-01/chapters/README.md) records the five-file package. The manuscript uses broad, overlapping stage bands and distinguishes developmental age from physical maturation, legal adulthood and Islamic taklif. It treats the seven/ten prayer-training report as an unverified lead and leaves detailed taklif and puberty rulings to Chapter 04. Its Director/Coach/Consultant/Partner roles are educational metaphors, not rigid parenting rules. All human review gates remain open.
