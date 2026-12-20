@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–08 have initial five-file Urdu-first packages; Chapters 09–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
+**Status: Initial drafting underway — Chapters 01–09 have initial five-file Urdu-first packages; Chapters 10–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
 
 ## Book Identity
 
@@ -217,3 +217,22 @@ Qur'an 31:13–19 and 49:13 are recorded as research leads only; the manuscript 
 Cross-course boundaries: B05 Chapter 01 owns learner identity statement; B05 Chapter 03 owns Ummah belonging; B05 Chapter 04 owns confidence/arrogance; B06 Chapter 06 owns healthy boundaries/self-respect; C05 Chapter 09 owns detailed online risks; Chapter 10 owns broad emotional changes/family communication. All religious, educational, developmental, mental-health, safeguarding, Urdu/Arabic, editorial and SVG accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, educational, safeguarding or publication approval is implied.
 
 **C05 initial drafting progress:** 8/12 five-file chapter packages and 16/24 planned SVG visuals.
+
+
+## Initial Drafting Record — Chapter 09 — 20 December 2026
+
+Chapter 09 — *Digital Media and Online Risks* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-09-DIGITAL-MEDIA-AND-ONLINE-RISKS.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Digital Risk Map SVG](books/VOLUME-01/chapters/visuals/CHAPTER-09-DIGITAL-RISK-MAP.svg)
+- [Family Media Agreement SVG](books/VOLUME-01/chapters/visuals/CHAPTER-09-FAMILY-MEDIA-AGREEMENT.svg)
+
+The package follows the approved risk, protection and discernment topics. It distinguishes content, contact and conduct risks; introduces paid random rewards, loot boxes and gaming-related spending cautiously; explains high-level grooming warning signs without graphic detail or diagnosis; and describes recommendation feeds at a high level. The protection system covers co-configured settings, privacy/permission/purchase checks, family media agreement and no-punish reporting. Discernment covers source, author, date, evidence and context checks, pause-before-share and flexible screen-free rest. The practical application is drafting and signing the family media agreement.
+
+Cross-course boundaries: C03 Chapter 12 owns the younger-child baseline agreement; D05 Chapters 03/04/07/08/09 own detailed social-media conduct/attention, digital addiction, cyberbullying, online relationships and gaming ethics; C05 Chapter 06 owns general privacy/boundaries; C05 Chapter 10 owns broad emotional communication; C05 Chapter 12 owns detailed safeguarding, grooming response, evidence handling and legal reporting. C05 Chapter 09 is the parent/family protection layer, not a full digital-ethics textbook or incident-response SOP.
+
+Qur'an 49:6 is a research lead only and remains UNVERIFIED; no Arabic text or word-for-word translation is used. UNICEF/eSafety/WHO/Ofcom/UNESCO/UK Government material provides contemporary safety, privacy, gaming, clinical and media-literacy context, not Islamic proof or Indian law. The India cybercrime portal is a reporting locator; 1930 is for financial cyber fraud, 112 for emergency/police response. Current India/J&K service, legal and institutional obligations require qualified review at publication. No specific app, game or random-reward feature receives a legal or fiqh ruling. All human review gates remain open.
+
+**C05 initial drafting progress:** 9/12 five-file chapter packages and 18/24 planned SVG visuals.
