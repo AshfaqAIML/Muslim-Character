@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">بچے کے ساتھ تعلق کی رہنمائی — Father Connection Guide</title>
+  <desc id="desc">An Urdu-first, non-depictive learning guide showing three flexible ways a father can connect with children as they grow: play and secure attention, shared learning and coaching, and listening and consultation as independence develops. The stages are illustrative rather than fixed age bands. The footer stresses dignity, safety and individual differences.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f4f2eb}.sheet{fill:#fff;stroke:#d5d0c4;stroke-width:2}.dark{fill:#203c37}
+      .title{font:700 36px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#fff}
+      .sub{font:18px 'Noto Sans Arabic',sans-serif;fill:#e5eee9}
+      .h{font:700 25px 'Noto Sans Arabic',sans-serif;fill:#203c37}
+      .t{font:18px 'Noto Sans Arabic',sans-serif;fill:#2c3933}
+      .small{font:15px 'Noto Sans Arabic',sans-serif;fill:#59675f}
+      .card{fill:#fbfaf6;stroke:#dcd7cc;stroke-width:1.6}
+      .circle{fill:#e2eee6;stroke:#a6bda9;stroke-width:1.5}
+      .num{font:700 22px sans-serif;fill:#203c37}
+      .note{fill:#f4efe3;stroke:#d9c8a6;stroke-width:1.5}
+      .line{stroke:#9fb3a5;stroke-width:3;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="920"/>
+  <rect class="sheet" x="26" y="24" width="1148" height="872" rx="20"/>
+  <rect class="dark" x="26" y="24" width="1148" height="124" rx="20"/>
+  <text class="title" x="1138" y="78" text-anchor="end">بچے کے ساتھ تعلق کی رہنمائی</text>
+  <text class="sub" x="1138" y="116" text-anchor="end">تعلق عمر، ضرورت اور بچے کی انفرادی صلاحیت کے ساتھ بدلتا ہے</text>
+
+  <text class="h" x="1138" y="198" text-anchor="end">تین لچک دار انداز</text>
+  <g>
+    <rect class="card" x="62" y="228" width="1076" height="148" rx="15"/>
+    <circle class="circle" cx="1080" cy="282" r="30"/>
+    <text class="num" x="1080" y="290" text-anchor="middle">1</text>
+    <text class="h" x="1025" y="274" text-anchor="end">کھیل اور محفوظ توجہ</text>
+    <text class="t" x="1025" y="310" text-anchor="end">• ساتھ کھیلیں، سوال سنیں اور دلچسپی کو اہمیت دیں۔</text>
+    <text class="t" x="1025" y="342" text-anchor="end">• روزمرہ معمول، حفاظت اور محبت سے بھرا ماحول بنائیں۔</text>
+
+    <line class="line" x1="600" y1="376" x2="600" y2="402"/>
+    <rect class="card" x="62" y="404" width="1076" height="148" rx="15"/>
+    <circle class="circle" cx="1080" cy="458" r="30"/>
+    <text class="num" x="1080" y="466" text-anchor="middle">2</text>
+    <text class="h" x="1025" y="450" text-anchor="end">مشترکہ سیکھنا اور رہنمائی</text>
+    <text class="t" x="1025" y="486" text-anchor="end">• ہنر دکھائیں، ساتھ مشق کریں اور غلطی سے سیکھنے دیں۔</text>
+    <text class="t" x="1025" y="518" text-anchor="end">• عمر و صلاحیت کے مطابق ذمہ داری دیں، موازنہ نہ کریں۔</text>
+
+    <line class="line" x1="600" y1="552" x2="600" y2="578"/>
+    <rect class="card" x="62" y="580" width="1076" height="148" rx="15"/>
+    <circle class="circle" cx="1080" cy="634" r="30"/>
+    <text class="num" x="1080" y="642" text-anchor="middle">3</text>
+    <text class="h" x="1025" y="626" text-anchor="end">سننا اور مشورہ</text>
+    <text class="t" x="1025" y="662" text-anchor="end">• بڑے ہوتے بچے کی رائے، حدود اور جائز انتخاب کو سنیں۔</text>
+    <text class="t" x="1025" y="694" text-anchor="end">• مشورہ دیں؛ ہر اختلاف کو نافرمانی یا بے ادبی نہ کہیں۔</text>
+  </g>
+
+  <rect class="note" x="62" y="754" width="1076" height="104" rx="14"/>
+  <text class="h" x="1100" y="794" text-anchor="end">ہر بچہ الگ ہے</text>
+  <text class="small" x="1100" y="824" text-anchor="end">یہ مثالیں قطعی عمر بندی نہیں۔ مزاج، صحت، معذوری، تجربے اور حالات کے مطابق تعلق اور مدد بدلیں۔</text>
+  <text class="small" x="600" y="882" text-anchor="middle">تربیت میں محبت، حفاظت، عزت اور بچے کی بڑھتی ہوئی خود مختاری سب اہم ہیں۔</text>
+</svg>
