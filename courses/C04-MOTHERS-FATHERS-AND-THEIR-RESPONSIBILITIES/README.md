@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C04
 
-This is the C04 course workspace. **Chapters 01–10 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and twenty original accessible SVG visuals. Chapter 12 remains at outline stage. The package is an unverified first draft, not scholarly-approved or publication-ready teaching material.
+This is the C04 course workspace. **Chapters 01–11 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and twenty-two original accessible SVG visuals. Chapter 12 remains at outline stage. The package is an unverified first draft, not scholarly-approved or publication-ready teaching material.
 
 ## Documents
 
