@@ -13,7 +13,7 @@
 | 10 | Women and Professional Development | [Manuscript](CHAPTER-10-WOMEN-AND-PROFESSIONAL-DEVELOPMENT.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | 2 | Initial Urdu-first editorial draft; review pending |
 | 11 | Social Participation and Community Service | [Manuscript](CHAPTER-11-SOCIAL-PARTICIPATION-AND-COMMUNITY-SERVICE.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | 2 | Initial Urdu-first editorial draft; review pending |
 | 12 | Modesty, Dignity and Personal Boundaries | [Manuscript](CHAPTER-12-MODESTY-DIGNITY-AND-PERSONAL-BOUNDARIES.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | 2 | Initial Urdu-first editorial draft; review pending |
-| 13 | Women, Leadership and Scholarly Contribution | [Outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | 0 | Outline only |
+| 13 | Women, Leadership and Scholarly Contribution | [Manuscript](CHAPTER-13-WOMEN-LEADERSHIP-AND-SCHOLARLY-CONTRIBUTION.md) | [Answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-13-SOURCE-REGISTER.md) | 2 | Initial Urdu-first editorial draft; review pending |
 | 14 | Contemporary Questions Facing Muslim Women | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
 
 ## Chapter 09 visual resources
@@ -36,9 +36,14 @@
 - [Modesty Verses Study Card](visuals/CHAPTER-12-MODESTY-VERSES-STUDY-CARD.svg)
 - [Modesty Charter Template](visuals/CHAPTER-12-MODESTY-CHARTER-TEMPLATE.svg)
 
+## Chapter 13 visual resources
+
+- [Leadership Record Gallery](visuals/CHAPTER-13-LEADERSHIP-RECORD-GALLERY.svg)
+- [Fair-Answer Framework](visuals/CHAPTER-13-FAIR-ANSWER-FRAMEWORK.svg)
+
 ## Progress
 
-- Initial chapter packages: **4 / 6** in Volume II; **12 / 14** across the proposed full C06 allocation.
-- Original SVG visuals: **8 / 12** planned in Volume II; **24 / 28** across the proposed 14-chapter C06 allocation.
+- Initial chapter packages: **5 / 6** in Volume II; **13 / 14** across the proposed full C06 allocation.
+- Original SVG visuals: **10 / 12** planned in Volume II; **26 / 28** across the proposed 14-chapter C06 allocation.
 - Source status: preliminary digital research leads only; selected printed-source collation and qualified review pending.
 - Volume allocation decision D-03 and parts grouping decision D-04 remain open.
