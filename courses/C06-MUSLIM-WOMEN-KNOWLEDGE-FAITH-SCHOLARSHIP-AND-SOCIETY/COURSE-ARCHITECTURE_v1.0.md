@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13+
 - **Prerequisites:** A02, B01 and B05
 - **Primary discipline:** Women's Islamic education and scholarship
-- **Course status:** Chapter 01 initial Urdu-first five-file package committed; Chapters 02–14 remain outline-only; all reviews pending
+- **Course status:** Chapters 01–02 initial Urdu-first five-file packages committed; Chapters 03–14 remain outline-only; all reviews pending
 
 ## Course Description
 
@@ -85,9 +85,10 @@ Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.
 ## Initial Manuscript Production Record
 
 - **Chapter 01 — Women in the Qur'anic Worldview:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed under Volume I.
-- **Progress:** 1 / 14 proposed course chapters; 2 / 28 proposed SVG visuals.
-- **Remaining chapters:** Chapters 02–14 remain at outline stage.
-- **Source status:** all Qur'anic, Hadith, tafsir and commentary leads remain subject to selected printed-edition collation; no source in the new register is publication-verified.
+- **Chapter 02 — Spiritual Equality and Accountability:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed under Volume I.
+- **Progress:** 2 / 14 proposed course chapters; 4 / 28 proposed SVG visuals.
+- **Remaining chapters:** Chapters 03–14 remain at outline stage.
+- **Source status:** all Qur'anic, Hadith, tafsir, commentary and fiqh leads remain subject to selected printed-edition collation; no source in either new register is publication-verified.
 - **Review status:** scholarly, educational, safeguarding, Urdu/Arabic, editorial, accessibility and publication reviews remain open.
 - **Owner decisions:** D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain unresolved curriculum-owner decisions.
 
