@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial draft production.** Chapters 01–04 have initial five-file Urdu-first packages; Chapters 05–13 remain outlines only. Source collation and all scholarly, educational, safeguarding, language, editorial and accessibility reviews remain pending. Nothing on this page is publication-approved.
+**Status: Initial draft production.** Chapters 01–05 have initial five-file Urdu-first packages; Chapters 06–13 remain outlines only. Source collation and all scholarly, educational, safeguarding, language, editorial and accessibility reviews remain pending. Nothing on this page is publication-approved.
 
 ## Book Identity
 
@@ -17,12 +17,12 @@
 
 | Measure | Current status |
 |---|---:|
-| Chapter packages | 4/13 |
-| Original SVG visuals | 8/26 |
-| Source registers | 4/13 |
+| Chapter packages | 5/13 |
+| Original SVG visuals | 10/26 |
+| Source registers | 5/13 |
 | Scholarly and other human reviews | Pending |
 
-Chapters 01–04 each have a manuscript, separate teacher answer key, preliminary source register and two original SVG visuals. Chapter 04 includes the Integrity Audit Sheet and Restitution Tracker. Chapter-to-volume assignment remains a proposal under D-03; this status update does not approve the allocation.
+Chapters 01–05 each have a manuscript, separate teacher answer key, preliminary source register and two original SVG visuals. Chapter 05 includes the Husband Habits Card and Failure-Recovery Guide. Chapter-to-volume assignment remains a proposal under D-03; this status update does not approve the allocation.
 
 ## Purpose and Scope
 
