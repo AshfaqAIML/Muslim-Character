@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">شوہر کی ذمہ داریوں کا چارٹر</title>
+<desc id="desc">اردو قابلِ طباعت ورک شیٹ جس میں مالی ذمہ داری، تحفظ اور موجودگی، اور مشاورت و خدمت کے تین وعدوں کے لیے خالی جگہ ہے۔ یہ خود احتسابی کا آلہ ہے، قانونی معاہدہ یا دوسرے فرد کی نگرانی کا ذریعہ نہیں۔</desc>
+<rect width="1200" height="1500" fill="#f5f2ea"/>
+<rect x="45" y="45" width="1110" height="1410" rx="32" fill="#fff" stroke="#d8d0c0" stroke-width="3"/>
+<rect x="45" y="45" width="1110" height="220" rx="32" fill="#263d38"/>
+<text x="600" y="130" text-anchor="middle" font-family="Noto Naskh Arabic, sans-serif" font-size="50" font-weight="700" fill="#fff">شوہر کی ذمہ داریوں کا چارٹر</text>
+<text x="600" y="195" text-anchor="middle" font-family="Noto Naskh Arabic, sans-serif" font-size="27" fill="#e7dfce">تین قابلِ عمل خدمت کے وعدے</text>
+<g font-family="Noto Naskh Arabic, sans-serif">
+<rect x="100" y="320" width="1000" height="265" rx="24" fill="#e9eff6" stroke="#7189a8" stroke-width="3"/>
+<text x="1030" y="385" text-anchor="end" font-size="34" font-weight="700" fill="#344f70">مالی ذمہ داری</text>
+<text x="1030" y="445" text-anchor="end" font-size="24" fill="#34465a">میرا وعدہ:</text>
+<line x1="170" y1="485" x2="1030" y2="485" stroke="#8d9caf" stroke-width="2"/>
+<text x="1030" y="535" text-anchor="end" font-size="22" fill="#34465a">کب اور کیسے جائزہ لوں گا؟</text>
+<line x1="170" y1="560" x2="1030" y2="560" stroke="#8d9caf" stroke-width="2"/>
+<rect x="100" y="625" width="1000" height="265" rx="24" fill="#eaf0e9" stroke="#6f8b73" stroke-width="3"/>
+<text x="1030" y="690" text-anchor="end" font-size="34" font-weight="700" fill="#31553b">تحفظ اور عملی موجودگی</text>
+<text x="1030" y="750" text-anchor="end" font-size="24" fill="#344a38">میرا وعدہ:</text>
+<line x1="170" y1="790" x2="1030" y2="790" stroke="#8c9d8c" stroke-width="2"/>
+<text x="1030" y="840" text-anchor="end" font-size="22" fill="#344a38">کب اور کیسے جائزہ لوں گا؟</text>
+<line x1="170" y1="865" x2="1030" y2="865" stroke="#8c9d8c" stroke-width="2"/>
+<rect x="100" y="930" width="1000" height="265" rx="24" fill="#f8eee1" stroke="#c29354" stroke-width="3"/>
+<text x="1030" y="995" text-anchor="end" font-size="34" font-weight="700" fill="#7a5526">مشاورت اور گھر میں خدمت</text>
+<text x="1030" y="1055" text-anchor="end" font-size="24" fill="#59452c">میرا وعدہ:</text>
+<line x1="170" y1="1095" x2="1030" y2="1095" stroke="#c2a77f" stroke-width="2"/>
+<text x="1030" y="1145" text-anchor="end" font-size="22" fill="#59452c">کب اور کیسے جائزہ لوں گا؟</text>
+<line x1="170" y1="1170" x2="1030" y2="1170" stroke="#c2a77f" stroke-width="2"/>
+<rect x="100" y="1240" width="1000" height="155" rx="22" fill="#f6e9e8" stroke="#bd7770" stroke-width="3"/>
+<text x="600" y="1295" text-anchor="middle" font-size="29" font-weight="700" fill="#793d38">یاد رکھیں</text>
+<text x="1020" y="1345" text-anchor="end" font-size="22" fill="#4a302e">یہ خود احتسابی ہے؛ کسی دوسرے کی نگرانی یا کنٹرول نہیں۔</text>
+<text x="1020" y="1380" text-anchor="end" font-size="22" fill="#4a302e">اپنی استطاعت، سلامتی، انصاف اور احترام کا لحاظ رکھیں۔</text>
+</g>
+</svg>
