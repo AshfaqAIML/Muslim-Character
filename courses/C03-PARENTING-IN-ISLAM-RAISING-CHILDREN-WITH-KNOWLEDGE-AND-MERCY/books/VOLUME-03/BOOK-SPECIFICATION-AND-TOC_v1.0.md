@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 13–15 have initial five-file Urdu-first editorial packages.** These packages are unverified first drafts, not scholarly approval or publication clearance. Chapters 15–17 remain at outline stage. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial drafting underway — Chapters 13–16 have initial five-file Urdu-first editorial packages.** These packages are unverified first drafts, not scholarly approval or publication clearance. Chapter 17 remains at outline stage. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
@@ -103,7 +103,7 @@ Chapter 14 — *Special Educational Needs and Individual Differences* — now ha
 - [Special Needs Support Map SVG](chapters/visuals/CHAPTER-14-SPECIAL-NEEDS-SUPPORT-MAP.svg)
 - [Sibling Care Checklist SVG](chapters/visuals/CHAPTER-14-SIBLING-CARE-CHECKLIST.svg)
 
-Volume III initial drafting progress: **3/5 chapter packages and 6/10 planned SVG visuals**. C03 overall initial drafting progress: **15/17 chapters and 30/34 planned SVG visuals**. This is draft production only; all human review gates remain open. Volume themes and chapter-to-volume allocation remain proposals under D-03, and D-04 remains open.
+Volume III initial drafting progress: **4/5 chapter packages and 8/10 planned SVG visuals**. C03 overall initial drafting progress: **16/17 chapters and 32/34 planned SVG visuals**. This is draft production only; all human review gates remain open. Volume themes and chapter-to-volume allocation remain proposals under D-03, and D-04 remains open.
 
 The chapter preserves the approved three-topic scope: (1) the dignity and individual strengths of every child, Prophet's ﷺ tenderness to vulnerable people as an unverified research area, and a no-blame religious frame; (2) assessment, diagnosis boundaries, school support, Indian disability/education frameworks and a private advocacy file; and (3) sibling wellbeing, caregiver respite and the support community. It is strengths-based and avoids reducing a child to a diagnosis. Screening is not diagnosis; the manuscript does not prescribe therapy or determine legal eligibility.
 
@@ -127,3 +127,22 @@ Volume III initial drafting progress: **3/5 chapter packages and 6/10 planned SV
 The manuscript follows the approved three-topic scope: (1) the power of parental modelling, the child's observation of household relationships, anger, honesty and worship; (2) a five-domain audit of speech/anger/honesty, worship/ethical habits, family relationships, treatment of others, and screen/digital use; and (3) repairing the model through specific accountability, apology, appropriate restitution and visible change over time. The practical task is the five-domain self-audit and one visible change. It does not claim parents are the child's only influence or duplicate C04's detailed study of motherhood/fatherhood responsibilities. It distinguishes ordinary disagreement from violence, coercion and abuse.
 
 All Qur'anic and Hadith research leads remain **UNVERIFIED**; no Arabic text, translation or specific Hadith quotation is included. Contemporary research leads include UNICEF positive-parenting guidance, AAP family-media guidance and limited experimental observational-learning studies; their scope and evidence limitations are recorded. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, educational, family/safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open.
+
+
+## Initial Drafting Record — Chapter 16 — 20 December 2026
+
+Chapter 16 — *Partnership Between Parents* — now has an initial five-file Urdu-first editorial package:
+
+- [Manuscript](chapters/CHAPTER-16-PARTNERSHIP-BETWEEN-PARENTS.md)
+- [Separate teacher answer key](chapters/answer-keys/CHAPTER-16-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-16-SOURCE-REGISTER.md)
+- [Parenting Covenant Template SVG](chapters/visuals/CHAPTER-16-PARENTING-COVENANT-TEMPLATE.svg)
+- [Monthly Parenting Meeting Agenda SVG](chapters/visuals/CHAPTER-16-MONTHLY-PARENTING-MEETING-AGENDA.svg)
+
+Volume III initial drafting progress: **4/5 chapter packages and 8/10 planned SVG visuals**. C03 overall initial drafting progress: **16/17 chapters and 32/34 planned SVG visuals**. This is draft production only; all human review gates remain open. Volume themes and chapter-to-volume allocation remain proposals under D-03, and D-04 remains open.
+
+The chapter follows the approved three-topic scope: (1) a shared parenting vision and written covenant, consistent core values/rules and respectful boundaries with extended family; (2) routine disagreements handled privately, workable compromise, and no child as messenger/mediator; and (3) respectful speech, visible affection/appreciation and occasional age-appropriate repair witnessed by children. A key safety qualification clarifies that a united front is not blind agreement or concealment of abuse; when there is fear, coercion, violence or immediate risk, safety comes first and joint meetings/mediation are not compulsory. The monthly parenting meeting and covenant are voluntary educational tools, not a legal contract or religious formula.
+
+The C03/C04 boundary is preserved: C03 addresses everyday coordination around the child's upbringing; C04 owns detailed parental roles, family shura/decision-making and separation-specific co-parenting. Religious research leads include Qur'an 2:233, 17:23–24, 25:74, 31:13–19, 46:15 and 66:6. No Arabic or translation is quoted as verified and no specific Hadith text is quoted. Contemporary research includes Zhang & Wu's April 2026 systematic synthesis of 23 studies on constructive interparental conflict, AAP's clinical report published online 16 November 2026 (separation/divorce-specific), UNICEF/Belize's context-specific parenting training guide and UNICEF Asia-Pacific's positive-parenting guidance of 20 April 2026. Their limitations and scope boundaries are recorded.
+
+All religious sources remain **UNVERIFIED**. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, family/clinical, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, safeguarding or publication approval is implied.
