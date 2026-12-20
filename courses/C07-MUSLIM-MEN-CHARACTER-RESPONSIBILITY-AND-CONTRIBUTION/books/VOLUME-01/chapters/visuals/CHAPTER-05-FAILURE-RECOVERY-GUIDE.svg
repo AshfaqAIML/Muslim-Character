@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="950" viewBox="0 0 1200 950" role="img" aria-labelledby="title desc">
+  <title id="title">غلطی کے بعد اصلاح — Failure Recovery Guide</title>
+  <desc id="desc">An Urdu-first flow guide for responding to harmful marital behaviour: stop the harm, make sure everyone is safe, take responsibility without excuses, listen without pressure, apologise and repair where appropriate, and demonstrate sustained change. A prominent safety note says abuse, threats or coercion require support and are not ordinary disagreements; mediation is not always safe.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f4f2eb}.sheet{fill:#fff;stroke:#d5d0c4;stroke-width:2}.dark{fill:#203c37}
+      .title{font:700 35px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#fff}
+      .sub{font:18px 'Noto Sans Arabic',sans-serif;fill:#e5eee9}
+      .h{font:700 22px 'Noto Sans Arabic',sans-serif;fill:#203c37}
+      .t{font:17px 'Noto Sans Arabic',sans-serif;fill:#2c3933}
+      .small{font:15px 'Noto Sans Arabic',sans-serif;fill:#59675f}
+      .card{fill:#fbfaf6;stroke:#dcd7cc;stroke-width:1.5}
+      .good{fill:#eaf2ec;stroke:#b4cbb9;stroke-width:1.5}
+      .warn{fill:#f7ece8;stroke:#d7b9ac;stroke-width:1.5}
+      .num{fill:#dce9e0;stroke:#a5bba9;stroke-width:1.5}
+      .n{font:700 19px sans-serif;fill:#203c37}
+      .line{stroke:#91a69a;stroke-width:3;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="950"/>
+  <rect class="sheet" x="26" y="24" width="1148" height="902" rx="20"/>
+  <rect class="dark" x="26" y="24" width="1148" height="120" rx="20"/>
+  <text class="title" x="1138" y="78" text-anchor="end">غلطی کے بعد اصلاح</text>
+  <text class="sub" x="1138" y="114" text-anchor="end">ذمہ داری قبول کریں، نقصان روکیں اور مستقل تبدیلی دکھائیں</text>
+
+  <text class="h" x="1138" y="190" text-anchor="end">اصلاح کے چھ مراحل</text>
+  <g>
+    <rect class="card" x="70" y="218" width="1060" height="76" rx="12"/>
+    <circle class="num" cx="1082" cy="256" r="24"/><text class="n" x="1082" y="263" text-anchor="middle">1</text>
+    <text class="h" x="1038" y="250" text-anchor="end">نقصان دہ عمل روکیں</text>
+    <text class="small" x="1038" y="276" text-anchor="end">چیخ، توہین، دھمکی یا تشدد فوراً بند کریں۔</text>
+
+    <line class="line" x1="600" y1="294" x2="600" y2="315"/>
+    <rect class="card" x="70" y="316" width="1060" height="76" rx="12"/>
+    <circle class="num" cx="1082" cy="354" r="24"/><text class="n" x="1082" y="361" text-anchor="middle">2</text>
+    <text class="h" x="1038" y="348" text-anchor="end">حفاظت کو یقینی بنائیں</text>
+    <text class="small" x="1038" y="374" text-anchor="end">خطرہ ہو تو محفوظ جگہ اور متعلقہ مدد مقدم ہے۔</text>
+
+    <line class="line" x1="600" y1="392" x2="600" y2="413"/>
+    <rect class="card" x="70" y="414" width="1060" height="76" rx="12"/>
+    <circle class="num" cx="1082" cy="452" r="24"/><text class="n" x="1082" y="459" text-anchor="middle">3</text>
+    <text class="h" x="1038" y="446" text-anchor="end">اپنی ذمہ داری مانیں</text>
+    <text class="small" x="1038" y="472" text-anchor="end">"میں غصے میں تھا" کہہ کر نقصان کا جواز نہ بنائیں۔</text>
+
+    <line class="line" x1="600" y1="490" x2="600" y2="511"/>
+    <rect class="card" x="70" y="512" width="1060" height="76" rx="12"/>
+    <circle class="num" cx="1082" cy="550" r="24"/><text class="n" x="1082" y="557" text-anchor="middle">4</text>
+    <text class="h" x="1038" y="544" text-anchor="end">متاثرہ شخص کی بات سنیں</text>
+    <text class="small" x="1038" y="570" text-anchor="end">اسے بولنے، حدود رکھنے یا وقت لینے کا حق دیں۔</text>
+
+    <line class="line" x1="600" y1="588" x2="600" y2="609"/>
+    <rect class="good" x="70" y="610" width="1060" height="76" rx="12"/>
+    <circle class="num" cx="1082" cy="648" r="24"/><text class="n" x="1082" y="655" text-anchor="middle">5</text>
+    <text class="h" x="1038" y="642" text-anchor="end">معذرت، تلافی اور مناسب مدد</text>
+    <text class="small" x="1038" y="668" text-anchor="end">جہاں محفوظ ہو نقصان درست کریں؛ ضرورت پر ماہر یا ادارہ شامل کریں۔</text>
+
+    <line class="line" x1="600" y1="686" x2="600" y2="707"/>
+    <rect class="good" x="70" y="708" width="1060" height="76" rx="12"/>
+    <circle class="num" cx="1082" cy="746" r="24"/><text class="n" x="1082" y="753" text-anchor="middle">6</text>
+    <text class="h" x="1038" y="740" text-anchor="end">مستقل تبدیلی دکھائیں</text>
+    <text class="small" x="1038" y="766" text-anchor="end">نئی عادت اور مسلسل عمل سے اعتماد دوبارہ بننے کا موقع دیں۔</text>
+  </g>
+
+  <rect class="warn" x="70" y="808" width="1060" height="84" rx="12"/>
+  <text class="h" x="1098" y="842" text-anchor="end">تشدد، دھمکی یا جبر عام اختلاف نہیں</text>
+  <text class="small" x="1098" y="870" text-anchor="end">محفوظ مدد اور قانونی/ادارہ جاتی تحفظ حاصل کریں؛ زبردستی مصالحت یا غیر محفوظ مشترکہ گفتگو لازم نہیں۔</text>
+  <text class="small" x="600" y="912" text-anchor="middle">معافی یا فوری اعتماد متاثرہ شخص کا اختیار ہے؛ تبدیلی کا ثبوت مسلسل عمل ہے۔</text>
+</svg>
