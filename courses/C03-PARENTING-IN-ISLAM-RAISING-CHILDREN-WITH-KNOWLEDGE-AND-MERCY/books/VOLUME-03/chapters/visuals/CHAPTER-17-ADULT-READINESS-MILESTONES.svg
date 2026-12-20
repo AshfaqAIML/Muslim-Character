@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="840" viewBox="0 0 1440 840" role="img" aria-labelledby="title desc">
+  <title id="title">ذمہ داری کی منتقلی کے مراحل</title>
+  <desc id="desc">والدین اور نوجوان کے درمیان ذمہ داری منتقل کرنے کا چار مرحلوں پر مشتمل راستہ: دیکھنا، ساتھ کرنا، خود کرنا، اور جائزہ و مشورہ۔ نیچے والدین کے مشیر بننے اور محبت کا رابطہ برقرار رکھنے کی یاد دہانی ہے۔</desc>
+  <rect width="1440" height="840" fill="#f7f5ef"/>
+  <rect x="55" y="48" width="1330" height="744" rx="30" fill="#ffffff" stroke="#253e50" stroke-width="3"/>
+  <text x="720" y="118" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="42" font-weight="700" fill="#173447">ذمہ داری کی منتقلی کے مراحل</text>
+  <text x="720" y="164" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="22" fill="#425968">اعتماد، مشق اور باہمی احترام کے ساتھ</text>
+  <g stroke="#78909c" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M365 350 H455"/>
+    <path d="M695 350 H785"/>
+    <path d="M1025 350 H1115"/>
+  </g>
+  <g fill="#78909c">
+    <path d="M445 337 L465 350 L445 363 Z"/>
+    <path d="M775 337 L795 350 L775 363 Z"/>
+    <path d="M1105 337 L1125 350 L1105 363 Z"/>
+  </g>
+  <g>
+    <rect x="110" y="235" width="255" height="230" rx="22" fill="#e8f0f2" stroke="#446577" stroke-width="3"/>
+    <circle cx="237" cy="290" r="29" fill="#446577"/>
+    <text x="237" y="300" text-anchor="middle" font-family="sans-serif" font-size="27" fill="#ffffff" font-weight="700">1</text>
+    <text x="237" y="365" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="33" fill="#173447" font-weight="700">دیکھنا</text>
+    <text x="237" y="411" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#324c5a">طریقہ سمجھنا</text>
+  </g>
+  <g>
+    <rect x="455" y="235" width="240" height="230" rx="22" fill="#edf1e8" stroke="#58704f" stroke-width="3"/>
+    <circle cx="575" cy="290" r="29" fill="#58704f"/>
+    <text x="575" y="300" text-anchor="middle" font-family="sans-serif" font-size="27" fill="#ffffff" font-weight="700">2</text>
+    <text x="575" y="365" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="33" fill="#243d2a" font-weight="700">ساتھ کرنا</text>
+    <text x="575" y="411" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#40553f">مشترکہ مشق</text>
+  </g>
+  <g>
+    <rect x="785" y="235" width="240" height="230" rx="22" fill="#f5eee3" stroke="#927044" stroke-width="3"/>
+    <circle cx="905" cy="290" r="29" fill="#927044"/>
+    <text x="905" y="300" text-anchor="middle" font-family="sans-serif" font-size="27" fill="#ffffff" font-weight="700">3</text>
+    <text x="905" y="365" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="33" fill="#594321" font-weight="700">خود کرنا</text>
+    <text x="905" y="411" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#66543c">ذمہ داری سنبھالنا</text>
+  </g>
+  <g>
+    <rect x="1115" y="235" width="220" height="230" rx="22" fill="#eeeaf4" stroke="#6a5c82" stroke-width="3"/>
+    <circle cx="1225" cy="290" r="29" fill="#6a5c82"/>
+    <text x="1225" y="300" text-anchor="middle" font-family="sans-serif" font-size="27" fill="#ffffff" font-weight="700">4</text>
+    <text x="1225" y="365" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="29" fill="#3d3350" font-weight="700">جائزہ و مشورہ</text>
+    <text x="1225" y="411" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="19" fill="#504965">مدد دستیاب رہے</text>
+  </g>
+  <rect x="150" y="525" width="1140" height="125" rx="20" fill="#173447"/>
+  <text x="720" y="575" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="31" fill="#ffffff" font-weight="700">والدین کا نیا کردار</text>
+  <text x="720" y="618" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="23" fill="#ffffff">حکم دینے والے نگران سے بااعتماد مشیر اور مددگار تک</text>
+  <text x="720" y="710" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="23" fill="#354d5b">ہر فرد کی صلاحیت، حالات اور ضرورت کے مطابق رفتار مختلف ہو سکتی ہے۔</text>
+  <text x="720" y="754" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="20" fill="#526874">خودمختاری کا مطلب تنہائی نہیں؛ ضرورت کے وقت مدد مانگنا بھی ایک مہارت ہے۔</text>
+</svg>
