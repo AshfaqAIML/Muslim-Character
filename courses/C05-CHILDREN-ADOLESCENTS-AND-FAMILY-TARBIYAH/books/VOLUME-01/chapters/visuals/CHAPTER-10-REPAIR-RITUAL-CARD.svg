@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">اختلاف کے بعد دوبارہ رابطہ — اختیاری خاندانی معمول</title>
+<desc id="desc">چھ مرحلوں کا غیر مذہبی، اختیاری خاندانی معمول: محفوظ وقفہ، گفتگو کی دعوت، واقعہ اور احساس بیان کرنا، اپنی ذمہ داری اور معذرت، چھوٹا قابلِ عمل معاہدہ، اور بعد میں جائزہ۔ نیچے واضح کیا گیا ہے کہ بدسلوکی، جبر یا فوری خطرے میں مصالحت مسلط نہ کی جائے بلکہ حفاظت اور مناسب مدد کو ترجیح دی جائے۔</desc>
+<defs>
+ <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5F6F2"/><stop offset="1" stop-color="#E9F0EA"/></linearGradient>
+ <linearGradient id="h2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#204A46"/><stop offset="1" stop-color="#376D5B"/></linearGradient>
+ <filter id="sh2" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#1B3F38" flood-opacity=".13"/></filter>
+</defs>
+<rect width="1200" height="1500" rx="40" fill="url(#bg2)"/>
+<rect x="36" y="36" width="1128" height="205" rx="30" fill="url(#h2)"/>
+<text x="1100" y="111" fill="#FFFFFF" font-size="45" font-weight="700" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">اختلاف کے بعد دوبارہ رابطہ</text>
+<text x="1100" y="166" fill="#DDEEE5" font-size="27" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">چھ آسان قدم — عزت، ذمہ داری اور مناسب حدود کے ساتھ</text>
+<rect x="70" y="275" width="1060" height="94" rx="20" fill="#FFF4D9" stroke="#B38A3E" stroke-width="3"/>
+<text x="1080" y="315" fill="#674B1F" font-size="25" font-weight="700" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">یہ اختیاری خاندانی معمول ہے، مقررہ عبادت یا شرعی طریقہ نہیں۔</text>
+<text x="1080" y="348" fill="#674B1F" font-size="20" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">ہر شخص اپنی رفتار، رازداری اور حدود کے ساتھ شریک ہوسکتا ہے۔</text>
+<g filter="url(#sh2)" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
+ <rect x="70" y="405" width="1060" height="128" rx="22" fill="#FFFFFF"/>
+ <circle cx="1050" cy="469" r="37" fill="#DCEBE4"/><text x="1050" y="483" font-size="34" font-weight="700" fill="#285C47" text-anchor="middle">۱</text>
+ <text x="970" y="455" font-size="31" font-weight="700" fill="#204A46" text-anchor="end" direction="rtl" unicode-bidi="plaintext">امن اور مناسب وقفہ</text>
+ <text x="970" y="496" font-size="23" fill="#40564C" text-anchor="end" direction="rtl" unicode-bidi="plaintext">سب کو پرسکون ہونے کا وقت دیں؛ واپسی کا وقت واضح کریں۔</text>
+ <rect x="70" y="555" width="1060" height="128" rx="22" fill="#FFFFFF"/>
+ <circle cx="1050" cy="619" r="37" fill="#E7E4F1"/><text x="1050" y="633" font-size="34" font-weight="700" fill="#594B73" text-anchor="middle">۲</text>
+ <text x="970" y="605" font-size="31" font-weight="700" fill="#204A46" text-anchor="end" direction="rtl" unicode-bidi="plaintext">گفتگو کی دعوت</text>
+ <text x="970" y="646" font-size="23" fill="#40564C" text-anchor="end" direction="rtl" unicode-bidi="plaintext">پوچھیں: “کیا اب ہم اس بات پر سکون سے گفتگو کرسکتے ہیں؟”</text>
+ <rect x="70" y="705" width="1060" height="128" rx="22" fill="#FFFFFF"/>
+ <circle cx="1050" cy="769" r="37" fill="#F3E5D8"/><text x="1050" y="783" font-size="34" font-weight="700" fill="#865831" text-anchor="middle">۳</text>
+ <text x="970" y="755" font-size="31" font-weight="700" fill="#204A46" text-anchor="end" direction="rtl" unicode-bidi="plaintext">واقعہ اور احساس بیان کریں</text>
+ <text x="970" y="796" font-size="23" fill="#40564C" text-anchor="end" direction="rtl" unicode-bidi="plaintext">الزام کے بجائے بتائیں: کیا ہوا، اور اس کا اثر کیا تھا؟</text>
+ <rect x="70" y="855" width="1060" height="128" rx="22" fill="#FFFFFF"/>
+ <circle cx="1050" cy="919" r="37" fill="#DDE8F2"/><text x="1050" y="933" font-size="34" font-weight="700" fill="#315E80" text-anchor="middle">۴</text>
+ <text x="970" y="905" font-size="31" font-weight="700" fill="#204A46" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اپنی ذمہ داری تسلیم کریں</text>
+ <text x="970" y="946" font-size="23" fill="#40564C" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اپنی غلطی واضح کہیں؛ “لیکن تم نے بھی” سے معذرت نہ بگاڑیں۔</text>
+ <rect x="70" y="1005" width="1060" height="128" rx="22" fill="#FFFFFF"/>
+ <circle cx="1050" cy="1069" r="37" fill="#F0E7BC"/><text x="1050" y="1083" font-size="34" font-weight="700" fill="#76602A" text-anchor="middle">۵</text>
+ <text x="970" y="1055" font-size="31" font-weight="700" fill="#204A46" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ایک چھوٹا معاہدہ</text>
+ <text x="970" y="1096" font-size="23" fill="#40564C" text-anchor="end" direction="rtl" unicode-bidi="plaintext">آئندہ کے لیے ایک واضح، ممکن اور منصفانہ قدم طے کریں۔</text>
+ <rect x="70" y="1155" width="1060" height="128" rx="22" fill="#FFFFFF"/>
+ <circle cx="1050" cy="1219" r="37" fill="#E1EAD9"/><text x="1050" y="1233" font-size="34" font-weight="700" fill="#4D673A" text-anchor="middle">۶</text>
+ <text x="970" y="1205" font-size="31" font-weight="700" fill="#204A46" text-anchor="end" direction="rtl" unicode-bidi="plaintext">بعد میں جائزہ لیں</text>
+ <text x="970" y="1246" font-size="23" fill="#40564C" text-anchor="end" direction="rtl" unicode-bidi="plaintext">پوچھیں: کیا یہ قدم مددگار رہا؟ کیا بدلنے کی ضرورت ہے؟</text>
+</g>
+<rect x="70" y="1320" width="1060" height="120" rx="22" fill="#FCE9E5" stroke="#B85D50" stroke-width="3"/>
+<text x="1080" y="1365" fill="#7E332B" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="end" direction="rtl" unicode-bidi="plaintext">حفاظت، مصالحت سے پہلے</text>
+<text x="1080" y="1405" fill="#65342E" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="21" text-anchor="end" direction="rtl" unicode-bidi="plaintext">بدسلوکی، جبر، دھمکی یا غیر محفوظ طاقت کے فرق میں مشترکہ mediation یا معافی مسلط نہ کریں؛ محفوظ مدد لیں۔</text>
+</svg>
