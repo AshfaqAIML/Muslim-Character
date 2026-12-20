@@ -727,3 +727,21 @@ Initial five-file package committed for *Teaching Faith to Young Children*. Befo
 - **Safeguarding and editorial:** Complete review of question privacy, non-shaming responses, no forced religious disclosure, no child fear-based compliance and age-appropriate language; proofread Urdu/Arabic, test RTL layout and validate both SVGs. Keep D-03 and D-04 open until curriculum-owner decision.
 
 All religious entries remain UNVERIFIED. No Aqidah interpretation, Hadith grading, fiqh ruling, medical/psychological diagnosis, scholarly approval or publication status may be represented as verified without documented human review.
+
+
+## C03 — Chapter 08 review and source-verification work — 20 December 2026
+
+Initial five-file package committed for *Manners, Character and Habits*. Before review or publication:
+
+- Verify Qur'an 17:23–24, 31:18–19, 49:11 and 9:119 (and any other passage retained) against the approved printed Mushaf, Kanz-ul-Iman/approved Urdu translation and relevant tafsir; confirm context and claim-fit.
+- Collate Sahih al-Bukhari 6094, 5376 and 6236 and Sahih Muslim 223 against selected printed editions: narrator, chain, complete Arabic, kitab/bab, edition-specific numbering, translation, variants, commentary and exact instructional use. Obtain qualified Sunni Hanafi/Ahl-e-Sunnat Hadith/fiqh review.
+- Clarify the term `al-tuhur` in Muslim 223 from the full Arabic, accepted translations and commentaries. Do not equate ritual purification with every household tidiness or paraphrase it as a claim that domestic cleaning is “half of faith.”
+- Do not use Tirmidhi 1919 as a definitive proof until the Imam al-Tirmidhi note, narrator Zarbi, complete routes and differences in later grading are assessed by a qualified Hadith scholar.
+- Preserve the B02 links: B02 Chapter 08 for meal/cleanliness detail and B02 Chapter 09 for greetings/visiting. Check those source registers before any later duplication; their references remain unverified. The inspected B02 course outline/index has no separate sleeping-adab chapter, so do not invent one or attribute sleep rules to B02.
+- Review the 30-day chart with a child-development/education reviewer. The month is a tracking period, not a scientifically guaranteed habit-formation deadline. Ensure goals are specific, achievable and selected with the child; avoid demerits, public ranking, sibling comparisons, shame, coercion or rewards for religious sincerity.
+- Review AAP *Positive Reinforcement Through Rewards* (last updated 6 November 2023; source adapted from *Caring for Your School-Age Child: Ages 5 to 12*), AAP 2026 clinical report for school-aged 5–10, UNICEF Asia Pacific (20 April 2026), Bencéné Fekete et al. (2026, Hungarian first-grade teacher sample) and Hosokawa et al. (2023, observational family-routines study). Record full bibliographic details and evidence limits; do not generalise a Hungarian teacher sample or US guidance to all Indian families.
+- Review praise for sincerity, specificity, timing and child preference; public praise only when wise and welcome. Do not attribute modern praise techniques as a verbatim Prophetic formula.
+- Complete safeguarding review ensuring respect for elders never means unquestioning obedience to unsafe adults; children may refuse unsafe requests and report concerns. Ensure no food, water, sleep, love, education, worship, safety or other basic need is used as a reward or penalty.
+- Complete educational, Urdu/Arabic, editorial and accessibility checks; validate right-to-left layout and both SVGs. Keep D-03 and D-04 open until curriculum-owner decision.
+
+All religious entries remain UNVERIFIED. No Hadith grading, fiqh ruling, educational/clinical approval or publication status may be represented as verified without documented human review.
