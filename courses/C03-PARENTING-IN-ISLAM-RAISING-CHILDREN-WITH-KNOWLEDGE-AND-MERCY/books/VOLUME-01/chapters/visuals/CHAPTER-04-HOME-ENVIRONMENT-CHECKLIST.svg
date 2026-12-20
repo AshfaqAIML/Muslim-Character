@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" role="img" aria-labelledby="title desc">
+<title id="title">گھر کے روحانی ماحول کا جائزہ</title>
+<desc id="desc">ایک غیر تصویری جائزہ کارڈ جس میں قرآن و ذکر، نماز، دعا، جمعہ، اسکرین، بچے کی جگہ اور مہمان نوازی کے پہلو درج ہیں۔</desc>
+<rect x="24" y="24" width="1152" height="832" rx="28" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+<text x="600" y="82" text-anchor="middle" font-size="38" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#0f172a">گھر کے روحانی ماحول کا جائزہ</text>
+<text x="600" y="122" text-anchor="middle" font-size="20" font-family="Noto Sans, sans-serif" fill="#475569">Home Environment Checklist · A one-week trial</text>
+<g>
+<rect x="92" y="168" width="1016" height="116" rx="16" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="1030" y="214" text-anchor="end" font-size="28" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#1e3a8a">قرآن، ذکر اور گفتگو</text>
+<text x="1030" y="250" text-anchor="end" font-size="18" font-family="Noto Sans, sans-serif" fill="#1e3a8a">Respectful recitation · lived kindness · less unnecessary noise</text>
+</g>
+<g>
+<rect x="92" y="310" width="1016" height="116" rx="16" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="1030" y="356" text-anchor="end" font-size="28" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#14532d">نماز اور دعا</text>
+<text x="1030" y="392" text-anchor="end" font-size="18" font-family="Noto Sans, sans-serif" fill="#14532d">Safe usable space · adults model worship · gentle routines</text>
+</g>
+<g>
+<rect x="92" y="452" width="1016" height="116" rx="16" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="1030" y="498" text-anchor="end" font-size="28" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#78350f">اسکرین اور آواز</text>
+<text x="1030" y="534" text-anchor="end" font-size="18" font-family="Noto Sans, sans-serif" fill="#78350f">Screen-free meals / bedtime · age-appropriate media</text>
+</g>
+<g>
+<rect x="92" y="594" width="1016" height="116" rx="16" fill="#f3e8ff" stroke="#7e22ce" stroke-width="3"/>
+<text x="1030" y="640" text-anchor="end" font-size="28" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#581c87">بچے کی جگہ اور مہمان</text>
+<text x="1030" y="676" text-anchor="end" font-size="18" font-family="Noto Sans, sans-serif" fill="#581c87">Calm · safe · privacy · bodily boundaries</text>
+</g>
+<rect x="180" y="742" width="840" height="74" rx="16" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="600" y="788" text-anchor="middle" font-size="21" font-family="Noto Sans, sans-serif" fill="#0f172a">Choose two small improvements · Review after seven days</text>
+</svg>
