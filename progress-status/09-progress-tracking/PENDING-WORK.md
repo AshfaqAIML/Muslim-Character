@@ -650,3 +650,18 @@ Initial five-file package committed for *The Child's Rights and Dignity*. Before
 - Keep D-03 (chapter-to-volume allocation) and D-04 (parts grouping) open until curriculum-owner decision.
 
 All source entries remain UNVERIFIED. No religious quotation, medical claim, legal ruling, scholarly approval or publication status may be represented as verified without documented human review.
+
+
+## C03 — Chapter 03 review and source-verification work — 20 December 2026
+
+Initial five-file package committed for *Preparing for Parenthood*. Before any chapter is treated as reviewed or publication-ready:
+
+- Verify Bukhari 5467 in the selected printed edition, its Arabic wording, narrator, chapter, numbering and commentary; ensure the manuscript continues to distinguish the narrated event from untrained modern feeding instructions.
+- Verify Tirmidhi 1514 through its routes, exact Arabic, Imam al-Tirmidhi's own grading/comment, later grading assessments and classical sharh. Preserve genuine grading differences and obtain qualified Sunni Hanafi/Ahl-e-Sunnat review; do not call the practice obligatory.
+- Verify Abu Dawud 2838 and 2837 in the chosen printed edition, preserving Abu Dawud's wording note and textual variant. Obtain issue-specific Hanafi review of aqiqah status, timing, number, distribution, naming and shaving. Do not invent costs or make a seventh-day party mandatory.
+- Collate any Qur'anic passages actually retained with the approved printed Mushaf, Kanz-ul-Iman, tafsir and exact claim.
+- Obtain obstetric/midwifery and neonatal review of pregnancy, newborn handling, feeding, postnatal follow-up and safety. Recheck WHO guidance and CDC's infant-honey warning at publication; no chapter wording substitutes for local clinician advice.
+- Complete safeguarding, educational, Urdu/Arabic, editorial and accessibility review; confirm activities do not force disclosure or burden the mother with visitors/rituals.
+- Keep D-03 (chapter-to-volume allocation) and D-04 (parts grouping) open until curriculum-owner decision.
+
+All religious entries remain UNVERIFIED. No religious quotation, grading, medical advice, scholarly approval or publication status may be represented as verified without documented human review.
