@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 13–16 have initial five-file Urdu-first editorial packages.** These packages are unverified first drafts, not scholarly approval or publication clearance. Chapter 17 remains at outline stage. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial drafting complete — Chapters 13–17 have initial five-file Urdu-first editorial packages.** These packages are unverified first drafts, not scholarly approval or publication clearance. Chapter 17 remains at outline stage. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
@@ -146,3 +146,22 @@ The chapter follows the approved three-topic scope: (1) a shared parenting visio
 The C03/C04 boundary is preserved: C03 addresses everyday coordination around the child's upbringing; C04 owns detailed parental roles, family shura/decision-making and separation-specific co-parenting. Religious research leads include Qur'an 2:233, 17:23–24, 25:74, 31:13–19, 46:15 and 66:6. No Arabic or translation is quoted as verified and no specific Hadith text is quoted. Contemporary research includes Zhang & Wu's April 2026 systematic synthesis of 23 studies on constructive interparental conflict, AAP's clinical report published online 16 November 2026 (separation/divorce-specific), UNICEF/Belize's context-specific parenting training guide and UNICEF Asia-Pacific's positive-parenting guidance of 20 April 2026. Their limitations and scope boundaries are recorded.
 
 All religious sources remain **UNVERIFIED**. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, family/clinical, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, safeguarding or publication approval is implied.
+
+
+## Initial Drafting Record — Chapter 17 — 20 December 2026
+
+Chapter 17 — *Raising Responsible and Independent Adults* — now has its initial five-file Urdu-first editorial package:
+
+- [Manuscript](chapters/CHAPTER-17-RAISING-RESPONSIBLE-AND-INDEPENDENT-ADULTS.md)
+- [Separate teacher answer key](chapters/answer-keys/CHAPTER-17-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-17-SOURCE-REGISTER.md)
+- [Release milestones and family blessing-card SVG](chapters/visuals/CHAPTER-17-ADULT-READINESS-MILESTONES.svg)
+- [Life-skills checklist SVG](chapters/visuals/CHAPTER-17-LIFE-SKILLS-CHECKLIST.svg)
+
+The manuscript follows the outline's three-topic structure: release prepared through counsel and demonstrated life skills; responsibility transferred from parental rules toward self-governance and parent-as-consultant; and the family relationship kept open through respectful return-home understandings and continuing care. It treats independence as capacity- and circumstance-sensitive rather than a fixed age, leaving-home requirement or universal marriage/parenthood milestone. The family blessing activity is optional and contains no invented transmitted supplication or prescribed religious ceremony.
+
+C03 Volume III initial drafting is now **5/5 chapter packages and 10/10 planned SVG visuals**. C03 overall initial drafting is **17/17 packages and 34/34 visuals**. All human review gates remain open. Religious references remain UNVERIFIED. The source register records Indian emerging-adult research and RBI financial education resources, while distinguishing these from religious evidence and noting limits of international research samples.
+
+Cross-course boundaries: C05 Chapter 11 owns learner-facing adulthood preparation and life-skills teaching; B05 Chapters 10 and 12 own the young person's independence/accountability and broader adulthood-readiness work; D07 owns detailed Islamic finance; C03 Chapter 14 informs personalised, strengths-based support. C03 Chapter 17 focuses on parents' role in transferring responsibility and sustaining the parent–adult-child relationship.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, developmental/family, financial-education, health/disability, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain outstanding. D-03 and D-04 remain curriculum-owner decisions. This is draft production only, not scholarly, clinical, legal, financial, safeguarding or publication approval.
