@@ -10,7 +10,7 @@
 |---|---|---:|---:|
 | 13 | [Parenting Through Adolescence](CHAPTER-13-PARENTING-THROUGH-ADOLESCENCE.md) | 5 files | 2 |
 | 14 | [Special Educational Needs and Individual Differences](CHAPTER-14-SPECIAL-EDUCATIONAL-NEEDS-AND-INDIVIDUAL-DIFFERENCES.md) | 5 files | 2 |
-| 15 | [Parents as Role Models](../chapter-outlines/CHAPTER-15-OUTLINE.md) | Planned | 0 |
+| 15 | [Parents as Role Models](CHAPTER-15-PARENTS-AS-ROLE-MODELS.md) | 5 files | 2 |
 | 16 | [Partnership Between Parents](../chapter-outlines/CHAPTER-16-OUTLINE.md) | Planned | 0 |
 | 17 | [Raising Responsible and Independent Adults](../chapter-outlines/CHAPTER-17-OUTLINE.md) | Planned | 0 |
 
@@ -32,11 +32,20 @@
 
 ## Progress
 
-- Volume III: **2/5 initial chapter packages; 4/10 planned SVG visuals.**
-- C03 overall: **14/17 initial chapter packages; 28/34 planned SVG visuals.**
+- Volume III: **3/5 initial chapter packages; 6/10 planned SVG visuals.**
+- C03 overall: **15/17 initial chapter packages; 30/34 planned SVG visuals.**
 - Volume I: 6/6 initial packages; 12/12 SVG visuals.
 - Volume II: 6/6 initial packages; 12/12 SVG visuals.
 
 ## Open review gates
 
 All religious sources remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, adolescent-development/clinical review, disability-led and rehabilitation review, inclusive education, current legal/service verification, sibling wellbeing, safeguarding, Urdu/Arabic proofing, editorial review, RTL/layout QA and SVG accessibility review remain open. Decisions D-03 and D-04 remain with the curriculum owner.
+
+
+## Chapter 15 files
+
+- [Urdu-first manuscript](CHAPTER-15-PARENTS-AS-ROLE-MODELS.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-15-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-15-SOURCE-REGISTER.md)
+- [Model Audit Sheet SVG](visuals/CHAPTER-15-MODEL-AUDIT-SHEET.svg)
+- [Repair Conversation Guide SVG](visuals/CHAPTER-15-REPAIR-CONVERSATION-GUIDE.svg)
