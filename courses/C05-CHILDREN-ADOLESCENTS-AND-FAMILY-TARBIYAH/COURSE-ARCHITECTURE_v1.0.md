@@ -1,6 +1,6 @@
 # C05 Course Architecture — v1.0
 
-**Status: planning architecture with initial Chapter 01–04 draft packages.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+**Status: planning architecture with initial Chapter 01–05 draft packages.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
 
 ## Course Identity
 
@@ -12,7 +12,7 @@
 - **Target age:** 13–25 for learner edition; parent edition 18+
 - **Prerequisites:** B05 and B06
 - **Primary discipline:** Youth Tarbiyah and developmental education
-- **Course status:** Initial drafting underway — Chapters 01–04 five-file Urdu-first packages committed; Chapters 05–12 remain outline-only; all human review gates open
+- **Course status:** Initial drafting underway — Chapters 01–05 five-file Urdu-first packages committed; Chapters 06–12 remain outline-only; all human review gates open
 
 ## Course Description
 
@@ -107,3 +107,8 @@ The [Chapter production index](books/VOLUME-01/chapters/README.md) records the i
 ## Chapter 04 implementation note — 20 December 2026
 
 The [Chapter production index](books/VOLUME-01/chapters/README.md) records the initial five-file package. The manuscript distinguishes physical puberty from fiqh bulugh, describes physical/emotional changes in respectful non-graphic language, introduces worship duties without detailed chapter overlap, and includes a private milestone conversation kit. The precise Hanafi age/sign position remains open: online summaries and classical excerpts require reconciliation in the project's selected printed editions and a qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholar's review. No public disclosure or personal bulugh calculation is requested. All human review gates remain open.
+
+
+## Chapter 05 implementation note — 20 December 2026
+
+The [Chapter production index](books/VOLUME-01/chapters/README.md) records the initial five-file package. The manuscript distinguishes physical hygiene and ritual taharah, introduces ghusl/wudu and hayd/nifas/istihadah without simplifying individual cases, and builds practical home/school/mosque/gym hygiene routines. It includes menstrual product choice, safe washing/drying/disposal and privacy. Ghusl causes/faraid, wudu nullifiers and all menstrual timing/rulings remain UNVERIFIED pending the project's selected printed Hanafi/Ahl-e-Sunnat/Barelvi editions and qualified scholar approval. Medical guidance is health context, not fiqh. All human review gates remain open.
