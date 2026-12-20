@@ -1,3 +1,13 @@
+### C01 — Chapter 06 initial editorial package committed — 20 December 2026
+
+Chapter 06 — *Mahr and Financial Responsibilities* — now has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals (Mahr Explainer Card; Wedding and First-Year Budget Template). C01 first-draft progress is **6/12 initial chapter packages and 12/24 planned SVG visuals**. It follows the approved outline: mahr as the wife's right, prompt/deferred portions; financial duties including nafaqah, wife's separate property and earnings, and cooperative models without injustice; and responsible wedding and first-year budgeting. No fixed mahr limit, universal nafaqah amount or individual ruling is given. Popular hadith slogans about wedding simplicity are not presented as authenticated.
+
+All Qur'anic, Hadith and classical fiqh leads remain **UNVERIFIED**. Printed-source collation, Hadith authentication, tafsir/sharh, and qualified Sunni Hanafi/Ahl-e-Sunnat review remain pending. Current local legal and financial review, safeguarding, educational, Urdu/Arabic, editorial and accessibility gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal or publication approval is implied.
+
+**Next C01 task:** Chapter 07 — *Expectations and Communication*.
+
+---
+
 ### C01 — Chapter 05 initial editorial package committed — 20 December 2026
 
 Chapter 05 — *Consent and the Marriage Contract* — now has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Contract Anatomy Diagram; fictional Sample Nikah Certificate). C01 first-draft progress is **5/12 initial chapter packages and 10/24 planned SVG visuals**. The chapter follows the approved three-topic outline: consent established (including silence distinguished from coercion and consent treated as an ongoing ethical responsibility); contract essentials in the Hanafi school (ijab, qabul, witnesses, wali, khutbah, public announcement and written conditions); and coercion confronted through safe support. It avoids declaring any individual marriage contract valid or invalid. The sample certificate is fictional, non-official and not a legally valid form.
