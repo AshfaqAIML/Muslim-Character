@@ -8,7 +8,7 @@
 
 - **Mahr:** A financial right belonging to the wife by reason of the marriage contract; it is not a purchase price or the family's property.
 - **Prompt (mu'ajjal) mahr:** A portion designated for prompt payment.
-- **Deferred (mu'ajjal/deferred) mahr:** A portion whose payment is deferred according to the agreed terms and applicable rules. Teachers should use the precise terminology in the selected Hanafi source; avoid confusing transliterations.
+- **Deferred (muwajjal) mahr:** A portion whose payment is deferred according to the agreed terms and applicable rules. Teachers should use the precise terminology in the selected Hanafi source; avoid confusing transliterations.
 - **Nafaqah:** Maintenance obligations discussed in Islamic family jurisprudence; application and amount have detailed conditions.
 - **Personal property:** Property belonging to an individual, including a wife's own earnings and assets.
 - **Voluntary contribution:** A freely chosen contribution; it must not be presented as an automatic transfer of ownership or a coerced obligation.
