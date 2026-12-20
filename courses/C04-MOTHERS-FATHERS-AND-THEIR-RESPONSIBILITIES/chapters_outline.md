@@ -1157,7 +1157,7 @@ The manuscript follows the three approved topics: the adult child's role and kin
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — The Father's Road (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first editorial package drafted on 20 December 2026; human review pending.
 
 **Educational purpose**
 
@@ -1225,9 +1225,20 @@ Why it belongs here: the chapter carries its part's purpose — fatherhood's pre
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
-- Cross-references to preserve: C03 (Parents' roles).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Two original non-depicting SVG visuals as specified above (two original accessible SVG drafts committed).
+- Cross-references to preserve: C03 (child development); C04 Chapters 05, 06, 08, 09, 10 and 11; relevant family-education and safeguarding guidance.
+- Current production state: manuscript — initial draft committed; preliminary source register — committed with contemporary educational sources and religious leads marked UNVERIFIED; scholarly review — open; family-education review — open; safeguarding review — open; editorial/accessibility review — open; publication — not approved.
+
+### Implementation status — 20 December 2026
+
+The initial five-file package is committed:
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-12-BUILDING-A-COMPASSIONATE-FAMILY-CULTURE.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Family Culture Canvas SVG](books/VOLUME-01/chapters/visuals/CHAPTER-12-FAMILY-CULTURE-CANVAS.svg)
+- [Family Rituals Calendar SVG](books/VOLUME-01/chapters/visuals/CHAPTER-12-FAMILY-RITUALS-CALENDAR.svg)
+
+The manuscript follows the three approved topics: compassion, respectful voice and visible repair; rituals, language and a family motto; and generational transfer including grandparents' contribution and dua for righteous descendants. It qualifies forgiveness: no forced forgiveness, reconciliation or unsafe contact; accountability, safety and boundaries remain. Family rituals are examples to adapt for work, disability, budget, culture, separated homes and personal preference. Qur'anic and classical references remain UNVERIFIED; no Qur'anic quotation or Hadith is included.
 
 ---
 
