@@ -846,3 +846,13 @@ C02 Chapter 04 — *The Wife's Rights and Responsibilities* — has an initial f
 The manuscript follows the outline's three topics: (1) guaranteed rights—mahr, maintenance and kind treatment; education and worship; her own property and earnings; (2) responsibilities—household care in its classical frame with flexibility, cooperation in ma'ruf and the wife's influence in the home; (3) honoured contributions—the triple honour hadith, working wife's rights and scholar-mother legacy cross-reference to C06. The one-page wife's rights charter is included.
 
 Overlap controls: detailed mahr/nafaqah content remains in Chapter 05; household-work allocation in Chapter 06; verified women scholars' biographies in C06. Bukhari 5971 and Muslim 2548 are preliminary locators only; no source is publication-verified. Printed-source collation, specialist Hanafi review, safeguarding, educational, editorial, Urdu/Arabic and accessibility approvals remain pending.
+
+
+
+## C02 — Chapter 05 initial editorial package — 20 December 2026
+
+C02 Chapter 05 — *Mahr, Maintenance and Financial Duties* — now has an initial five-file package on `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register, Household Finance Map SVG and Monthly Budget Worksheet SVG. Initial drafting progress: **5/13 chapter packages and 10/26 planned SVG visuals**.
+
+The package follows the exact outline: separate property/shared life; the husband's maintenance duty; the wife's optional contribution as a gift rather than a duty; transparent money meetings; personal, joint and savings accounts; a jointly built budget; debt, emergency savings, zakat and sadaqah. The manuscript does not prescribe a universal nafaqah amount, present a joint-account structure as religiously mandatory, or calculate individual zakat. The budget activity may use fictional figures and does not request private financial disclosures.
+
+All Qur'anic, Hadith and Hanafi fiqh leads remain **UNVERIFIED**. Printed Mushaf/translation/tafsir collation, exact Hadith selection and authentication if used, classical fiqh passage and edition verification, qualified Sunni Hanafi/Ahl-e-Sunnat review, local legal/financial review, safeguarding, educational, Urdu/Arabic, editorial and accessibility gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal or publication approval is implied.
