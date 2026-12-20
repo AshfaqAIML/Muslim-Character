@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1180" viewBox="0 0 900 1180" role="img" aria-labelledby="title desc">
+  <title id="title">Legacy project starter</title>
+  <desc id="desc">An Urdu step-by-step worksheet for exploring a sustainable legacy or community-benefit project. Five panels cover identifying a real need, consulting the community, permission and transparent resources, maintenance and safeguarding, and reviewing benefit. The footer warns that the worksheet does not itself establish a waqf or guarantee a religious reward.</desc>
+  <rect width="900" height="1180" rx="34" fill="#f4f6f8"/>
+  <rect x="34" y="34" width="832" height="1112" rx="28" fill="#ffffff" stroke="#26374a" stroke-width="3"/>
+  <text x="450" y="100" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, sans-serif" font-size="39" text-anchor="middle" fill="#14263d" direction="rtl">خیر کے کام کا پائیدار آغاز</text>
+  <text x="450" y="146" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#526174">Legacy project starter · Need, permission and sustainability</text>
+  <g font-family="Noto Naskh Arabic, sans-serif">
+    <rect x="88" y="190" width="724" height="128" rx="18" fill="#edf3f8" stroke="#9db0c2" stroke-width="2"/>
+    <circle cx="150" cy="254" r="34" fill="#26374a"/>
+    <text x="150" y="265" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">1</text>
+    <text x="760" y="240" font-size="27" text-anchor="end" fill="#14263d" direction="rtl">حقیقی ضرورت پہچانیں</text>
+    <text x="760" y="282" font-size="18" text-anchor="end" fill="#394b5d" direction="rtl">کس کو فائدہ ہوگا؟ ضرورت کی تصدیق کیسے ہوئی؟</text>
+
+    <rect x="88" y="345" width="724" height="128" rx="18" fill="#f1f5ed" stroke="#a9b59b" stroke-width="2"/>
+    <circle cx="150" cy="409" r="34" fill="#435640"/>
+    <text x="150" y="420" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">2</text>
+    <text x="760" y="395" font-size="27" text-anchor="end" fill="#263b2b" direction="rtl">متعلقہ لوگوں سے مشورہ</text>
+    <text x="760" y="437" font-size="18" text-anchor="end" fill="#435640" direction="rtl">کیا کمیونٹی اور ادارے نے اس ضرورت کو تسلیم کیا؟</text>
+
+    <rect x="88" y="500" width="724" height="128" rx="18" fill="#f8f1e9" stroke="#c5a989" stroke-width="2"/>
+    <circle cx="150" cy="564" r="34" fill="#7a5634"/>
+    <text x="150" y="575" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">3</text>
+    <text x="760" y="550" font-size="27" text-anchor="end" fill="#4e3926" direction="rtl">اجازت اور شفاف وسائل</text>
+    <text x="760" y="592" font-size="18" text-anchor="end" fill="#6b4c31" direction="rtl">ذمہ دار کون؟ رقم، سامان اور حساب کیسے سنبھلے گا؟</text>
+
+    <rect x="88" y="655" width="724" height="128" rx="18" fill="#edf3f8" stroke="#9db0c2" stroke-width="2"/>
+    <circle cx="150" cy="719" r="34" fill="#26374a"/>
+    <text x="150" y="730" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">4</text>
+    <text x="760" y="705" font-size="27" text-anchor="end" fill="#14263d" direction="rtl">دیکھ بھال اور حفاظت</text>
+    <text x="760" y="747" font-size="18" text-anchor="end" fill="#394b5d" direction="rtl">مرمت، رازداری، رضامندی اور نگرانی کا کیا انتظام ہے؟</text>
+
+    <rect x="88" y="810" width="724" height="128" rx="18" fill="#f1f5ed" stroke="#a9b59b" stroke-width="2"/>
+    <circle cx="150" cy="874" r="34" fill="#435640"/>
+    <text x="150" y="885" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">5</text>
+    <text x="760" y="860" font-size="27" text-anchor="end" fill="#263b2b" direction="rtl">فائدے کا جائزہ</text>
+    <text x="760" y="902" font-size="18" text-anchor="end" fill="#435640" direction="rtl">کیا کام جاری ہے، اور کیا اس سے حقیقی فائدہ ہو رہا ہے؟</text>
+  </g>
+
+  <rect x="88" y="972" width="724" height="130" rx="18" fill="#fff8e8" stroke="#c6a45a" stroke-width="2"/>
+  <text x="450" y="1015" font-family="Noto Naskh Arabic, sans-serif" font-size="23" text-anchor="middle" fill="#5c4823" direction="rtl">یاد رکھیں</text>
+  <text x="450" y="1054" font-family="Noto Naskh Arabic, sans-serif" font-size="18" text-anchor="middle" fill="#5c4823" direction="rtl">یہ خاکہ خود بخود وقف یا صدقۂ جاریہ کی شرعی/قانونی حیثیت ثابت نہیں کرتا۔</text>
+  <text x="450" y="1082" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#6c6454">Use qualified scholarly, legal and institutional guidance before implementation.</text>
+</svg>
