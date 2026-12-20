@@ -21,6 +21,18 @@ teaching material.
 - Target age: 14–25 · Prerequisites: A01–A03
 - Status: **Planned — architecture and outlines only**
 
+## Chapter production progress
+
+### Chapter 01 — What Is a Worldview?
+
+**Initial five-file editorial package committed on 20 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Worldview Lens Diagram SVG and Worldview Self-Diagnosis Worksheet SVG. All source entries remain UNVERIFIED. Source collation, qualified scholarly review, educational review, Urdu proofreading, safeguarding and accessibility review remain pending. No scholarly approval or publication clearance is implied.
+
+- [Chapter 01 manuscript](books/VOLUME-01/chapters/CHAPTER-01-WHAT-IS-A-WORLDVIEW.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Worldview lens diagram](books/VOLUME-01/chapters/visuals/CHAPTER-01-WORLDVIEW-LENS-DIAGRAM.svg)
+- [Self-diagnosis worksheet](books/VOLUME-01/chapters/visuals/CHAPTER-01-WORLDVIEW-SELF-DIAGNOSIS-WORKSHEET.svg)
+
 ## How to write a chapter here
 
 1. Read the course architecture for boundaries and the overlap register.
