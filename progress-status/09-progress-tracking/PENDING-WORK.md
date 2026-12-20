@@ -939,3 +939,28 @@ Initial five-file Urdu-first package committed for *Parenthood and Amanah*. Befo
 All religious source entries remain **UNVERIFIED**. No Hadith grade, fiqh ruling, local legal advice, clinical conclusion, safeguarding approval, scholarly approval or publication clearance may be represented as verified without documented human review.
 
 **Next C04 drafting task:** Chapter 02 — *The Status and Responsibilities of Mothers*. Re-open the exact Chapter 02 outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
+
+
+---
+
+## C04 — Chapter 02 review and source-verification work — 20 December 2026
+
+Initial five-file Urdu-first package committed for *The Status and Responsibilities of Mothers*. Before review or publication:
+
+- Collate Sahih al-Bukhari 5971 and Sahih Muslim 2548a–b against the selected printed editions. Verify Arabic wording, narrator, book/chapter, edition-specific numbering, adopted Urdu translation, variants and commentary. Obtain qualified Hadith and Sunni Hanafi/Ahl-e-Sunnat review of the report's use for good companionship and its limits.
+- Collate the Jahimah report located online at Sunan al-Nasa'i 3104 and the related Musnad Ahmad route cited in secondary scholarly discussion. Compare full isnads, variants, text, edition numbering and grading authorities. Review the different assessments reported online (including Darussalam's locator grade and Shu'ayb al-Arna'ut's chain assessment for the related route). Do not present the shortened popular slogan as a stand-alone, universally agreed wording or use the report to establish unlimited maternal authority.
+- Verify Qur'an 31:14, 46:15, 2:233, 17:23–24, 25:74 and 4:36 against the selected printed Mushaf, Kanz-ul-Iman/approved Urdu translation and tafsir. Preserve that 31:14 is Allah's address/instruction to people, not Luqman's direct speech. For 2:233, review the legal and contextual meaning of breastfeeding, parental consultation, duration and support before any fiqh claim is made.
+- No specific narration on the reward of pregnancy, childbirth, nursing or a prescribed maternal du'a has been selected or quoted in the manuscript. If added, identify its full text, route, narrator, collection, grading and commentary in the printed source before use. Do not invent a fixed reward or promise.
+- Obtain specialist Sunni Hanafi/Ahl-e-Sunnat review of the meaning and boundaries of maternal honour, nursing-related issues, parental obligations, the mother's rights and any potentially competing rights. No personal fiqh ruling is issued by this draft.
+- Review the 2026 NHM SSBSK Operational Guidelines, particularly postnatal maternal care and mental-health screening/support (section 3.2.4 and related ASHA/ANM annexure). Verify current J&K/UT adoption, district availability, referral pathways and scheme details before publication. Do not promise a home visit, scheme benefit or service that has not been confirmed locally.
+- Review WHO *Recommendations on Maternal Health*, 2nd edition (21 March 2025), WHO *Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience* (30 March 2022), WHO/UNICEF breastfeeding counselling implementation guidance (31 December 2021) and WHO's 2025 compendium on respectful maternal and newborn care. Keep screening distinct from diagnosis; any screening must connect to assessment, qualified care and follow-up.
+- Recheck official Tele-MANAS access (14416) and current service availability at publication. It is a general mental-health support route, not an emergency service or postpartum-specific diagnosis/treatment plan.
+- Obtain obstetric/maternal-health and perinatal mental-health review of all pregnancy, childbirth, nursing, postnatal and mental-health content. Avoid medical instructions, treatment promises or fixed recovery timelines.
+- Obtain family/education review of the “first madrasa” and emotional-anchor metaphors. Make clear that mothers are not the only educators or the family's sole emotional workers; fathers, other caregivers, teachers and institutions have responsibilities too.
+- Review the single-mother support plan for respect, privacy, varied family situations, safe support, non-stigmatising language and access to local services. Do not require contact, reconciliation or joint meetings with an unsafe former partner or relative.
+- Review breastfeeding language to avoid stigma or coercion. A mother's worth, love and religious standing are not measured by ability or method of feeding. Respect clinical advice and the mother's circumstances and informed choices.
+- Complete Urdu/Arabic proofreading, RTL layout checks, SVG contrast/title/description/alt-text review, educational and editorial review. Keep D-03 and D-04 open until curriculum-owner decisions.
+
+All religious entries remain **UNVERIFIED**. No Hadith grading, fiqh ruling, medical diagnosis, local legal advice, service entitlement, safeguarding approval, scholarly approval or publication clearance may be represented as completed without documented human review.
+
+**Next C04 drafting task:** Chapter 03 — *The Status and Responsibilities of Fathers*. Re-open its exact outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
