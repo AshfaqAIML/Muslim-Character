@@ -66,7 +66,15 @@
 - **Required collation:** Selected printed Bukhari edition, exact location, wording, attribution and commentary.
 - **Status:** Digital locator found; print collation OPEN.
 
-### HAD-C06-03-003 — Jami' al-Tirmidhi 3883: Companions consult Aisha
+### HAD-C06-03-003 — Sunan Ibn Majah 224: seeking knowledge
+
+- **Narrator:** Anas ibn Malik (رضي الله عنه).
+- **Locator:** https://sunnah.com/ibnmajah:224
+- **Use:** Cross-reference to Chapter 02, where grading differences and the necessary-knowledge principle are already addressed.
+- **Limit:** Do not repeat the report as an undisputedly authentic chain or use it without the Chapter 02 qualification.
+- **Status:** Cross-reference; detailed grading OPEN in Chapter 02 register.
+
+### HAD-C06-03-004 — Jami' al-Tirmidhi 3883: Companions consult Aisha
 
 - **Companion narrator:** Abu Musa al-Ash'ari (رضي الله عنه).
 - **Collection:** Jami' al-Tirmidhi, Chapters on Virtues, chapter concerning the virtue of Aisha.
@@ -77,14 +85,6 @@
 - **Required collation:** Selected printed edition of Jami' al-Tirmidhi; exact Arabic matn, narrator, chain, book/chapter, numbering, Al-Tirmidhi's grading, variant routes, Urdu translation and relevant commentary. Obtain qualified Sunni Hanafi/Ahl-e-Sunnat Hadith review.
 - **Limit:** One report illustrates scholarly consultation; it does not supply a complete biography, full teaching corpus or all aspects of Aisha's scholarly authority.
 - **Status:** Digital source located; print collation and scholarly review OPEN.
-
-### HAD-C06-03-002 — Sunan Ibn Majah 224: seeking knowledge
-
-- **Narrator:** Anas ibn Malik (رضي الله عنه).
-- **Locator:** https://sunnah.com/ibnmajah:224
-- **Use:** Cross-reference to Chapter 02, where grading differences and the necessary-knowledge principle are already addressed.
-- **Limit:** Do not repeat the report as an undisputedly authentic chain or use it without the Chapter 02 qualification.
-- **Status:** Cross-reference; detailed grading OPEN in Chapter 02 register.
 
 ## Classical and historical research
 
