@@ -78,3 +78,13 @@ Official chapter titles and order remain controlled by the Master Curriculum Cat
 - [Appreciation Diary Template (SVG)](visuals/CHAPTER-07-APPRECIATION-DIARY-TEMPLATE.svg)
 
 **Status:** Initial editorial draft. All source collation and specialist scholarly, clinical/educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending.
+
+## Chapter 08 — Intimacy, Privacy and Respect
+
+- [Urdu-first manuscript](CHAPTER-08-INTIMACY-PRIVACY-AND-RESPECT.md)
+- [Teacher answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Intimacy Dignity Card (SVG)](visuals/CHAPTER-08-INTIMACY-DIGNITY-CARD.svg)
+- [Bedroom Covenant Sheet (SVG)](visuals/CHAPTER-08-BEDROOM-COVENANT-SHEET.svg)
+
+**Status:** Initial adults-only, non-graphic editorial draft. Religious-source collation and specialist scholarly, sexual-health, psychological, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain pending.
