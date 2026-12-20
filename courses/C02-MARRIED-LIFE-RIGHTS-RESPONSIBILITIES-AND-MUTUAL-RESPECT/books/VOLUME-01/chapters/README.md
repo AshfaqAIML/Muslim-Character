@@ -108,3 +108,13 @@ Official chapter titles and order remain controlled by the Master Curriculum Cat
 - [Mediation Pathway Diagram (SVG)](visuals/CHAPTER-10-MEDIATION-PATHWAY-DIAGRAM.svg)
 
 **Status:** Initial educational draft. Qur'anic/Hadith collation, hakamayn fiqh review, safeguarding, counselling, educational, Urdu/Arabic, editorial and accessibility reviews remain pending.
+
+## Chapter 11 — Abuse, Neglect and Protection
+
+- [Urdu-first manuscript](CHAPTER-11-ABUSE-NEGLECT-AND-PROTECTION.md)
+- [Teacher answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Abuse Signs Poster (SVG)](visuals/CHAPTER-11-ABUSE-SIGNS-POSTER.svg)
+- [Help Network Card (SVG)](visuals/CHAPTER-11-HELP-NETWORK-CARD.svg)
+
+**Status:** Initial educational and safeguarding draft. Religious-source collation, specialist Hanafi review, current legal, clinical, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending. India/J&K contact details require rechecking before reprint.
