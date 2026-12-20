@@ -692,6 +692,19 @@ Why it belongs here: the chapter carries its part's purpose — faith, worship, 
 - Cross-references to preserve: B01 (Teaching character to children).
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
+
+**Chapter implementation status — 20 December 2026**
+
+The initial five-file Urdu-first package is now committed:
+
+- [Manuscript](books/VOLUME-01/chapters/CHAPTER-06-MODESTY-PRIVACY-AND-BOUNDARIES.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Haya Dignity Card SVG](books/VOLUME-01/chapters/visuals/CHAPTER-06-HAYA-DIGNITY-CARD.svg)
+- [Privacy Protocol List SVG](books/VOLUME-01/chapters/visuals/CHAPTER-06-PRIVACY-PROTOCOL-LIST.svg)
+
+The manuscript preserves the approved topics and practical conversation. It distinguishes positive haya from shame, treats boys and girls reciprocally, separates privacy from unsafe secrecy and avoids requiring personal disclosure. Sahih Muslim 35a and Qur'an 24:30–31 / 24:58–59 remain UNVERIFIED research locators pending print, translation, tafsir and qualified scholarly review. India service/legal references are leads only; local safeguarding/legal review is open. All human review and publication gates remain open.
+
 ---
 
 ### Chapter 07 — Friendships and Peer Pressure
