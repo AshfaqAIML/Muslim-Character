@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Communication Cycle Poster</title>
+<desc id="desc">Urdu-first educational poster showing a flexible communication rhythm: daily check-in, weekly conversation, monthly review, agreed action and repair.</desc>
+<rect width="1200" height="760" rx="28" fill="#f6f5ef"/>
+<text x="600" y="72" text-anchor="middle" font-size="40" font-family="Noto Sans Arabic, sans-serif" fill="#26384b">گفتگو کا صحت مند چکر</text>
+<text x="600" y="115" text-anchor="middle" font-size="22" fill="#5b6875">Flexible family practice · Not a fixed religious schedule</text>
+<g stroke="#7b8c8c" stroke-width="5" fill="none">
+<path d="M360 250 H430 M770 250 H840 M1010 340 V430 M840 520 H770 M430 520 H360 M190 430 V340"/>
+</g>
+<g font-family="Noto Sans Arabic, sans-serif">
+<rect x="70" y="185" width="290" height="150" rx="20" fill="#dcebe4" stroke="#648a76" stroke-width="3"/>
+<text x="215" y="245" text-anchor="middle" font-size="30" fill="#254638">روزانہ رابطہ</text><text x="215" y="285" text-anchor="middle" font-size="20" fill="#254638">مختصر خیریت</text>
+<rect x="430" y="185" width="340" height="150" rx="20" fill="#e4e8f4" stroke="#7884aa" stroke-width="3"/>
+<text x="600" y="245" text-anchor="middle" font-size="30" fill="#343e65">ہفتہ وار گفتگو</text><text x="600" y="285" text-anchor="middle" font-size="20" fill="#343e65">ذمہ داریاں اور ترجیحات</text>
+<rect x="840" y="185" width="290" height="150" rx="20" fill="#f2e5d9" stroke="#b18460" stroke-width="3"/>
+<text x="985" y="245" text-anchor="middle" font-size="30" fill="#68462f">ماہانہ جائزہ</text><text x="985" y="285" text-anchor="middle" font-size="20" fill="#68462f">فیصلے اور اگلا قدم</text>
+<rect x="840" y="430" width="290" height="150" rx="20" fill="#e4e8f4" stroke="#7884aa" stroke-width="3"/>
+<text x="985" y="490" text-anchor="middle" font-size="30" fill="#343e65">عمل اور جائزہ</text><text x="985" y="530" text-anchor="middle" font-size="20" fill="#343e65">ذمہ دار، تاریخ، وسائل</text>
+<rect x="430" y="430" width="340" height="150" rx="20" fill="#dcebe4" stroke="#648a76" stroke-width="3"/>
+<text x="600" y="490" text-anchor="middle" font-size="30" fill="#254638">اصلاح کی کوشش</text><text x="600" y="530" text-anchor="middle" font-size="20" fill="#254638">سننا، معذرت، دوبارہ بات</text>
+<rect x="70" y="430" width="290" height="150" rx="20" fill="#f2e5d9" stroke="#b18460" stroke-width="3"/>
+<text x="215" y="490" text-anchor="middle" font-size="30" fill="#68462f">احترام</text><text x="215" y="530" text-anchor="middle" font-size="20" fill="#68462f">نرمی اور توجہ</text>
+</g>
+<rect x="150" y="635" width="900" height="70" rx="16" fill="#26384b"/>
+<text x="600" y="679" text-anchor="middle" font-size="25" font-family="Noto Sans Arabic, sans-serif" fill="#ffffff">سنیں • سمجھیں • مشورہ کریں • عمل کا جائزہ لیں</text>
+</svg>
