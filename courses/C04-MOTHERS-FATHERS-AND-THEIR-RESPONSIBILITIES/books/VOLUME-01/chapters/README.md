@@ -18,8 +18,16 @@
 | 08 | [Family Decision-Making](CHAPTER-08-FAMILY-DECISION-MAKING.md) | 5 files | 2 |
 | 09 | [Supporting Children Through Difficulties](CHAPTER-09-SUPPORTING-CHILDREN-THROUGH-DIFFICULTIES.md) | 5 files | 2 |
 | 10 | [Parenting During Family Separation](CHAPTER-10-PARENTING-DURING-FAMILY-SEPARATION.md) | 5 files | 2 |
-| 11 | [Care for Elderly Parents](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Planned | 0 |
+| 11 | [Care for Elderly Parents](CHAPTER-11-CARE-FOR-ELDERLY-PARENTS.md) | 5 files | 2 |
 | 12 | [Building a Compassionate Family Culture](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Planned | 0 |
+
+## Chapter 11 files
+
+- [Urdu-first manuscript](CHAPTER-11-CARE-FOR-ELDERLY-PARENTS.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Elder Care Plan Template SVG](visuals/CHAPTER-11-ELDER-CARE-PLAN-TEMPLATE.svg)
+- [Final-Season Checklist SVG](visuals/CHAPTER-11-FINAL-SEASON-CHECKLIST.svg)
 
 ## Chapter 10 files
 
@@ -103,9 +111,9 @@
 
 ## Progress
 
-- C04 overall: **10/12 initial chapter packages; 20/24 planned SVG visuals.**
+- C04 overall: **11/12 initial chapter packages; 22/24 planned SVG visuals.**
 - Volume I: **8/12 initial chapter packages; 16/24 planned SVG visuals.**
-- Chapters 11–12 remain at outline stage.
+- Chapter 12 remains at outline stage.
 - All religious entries remain **UNVERIFIED**. Selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review remain open.
 - Educational/family, child-rights/safeguarding, Urdu/Arabic proofreading, editorial, RTL/layout and SVG accessibility reviews remain open.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
@@ -201,3 +209,16 @@
 - New spouses are treated with respect and clear boundaries; a child is not pressured to use parental titles or replace a parent.
 - Mosque/community support must be consensual, confidential, practical and safeguarding-led. Single-parent status is not stigmatised.
 - No maintenance amount, custody rule, legal obligation or fiqh ruling is issued. C04 Chapter 06 owns detailed finances. All Qur'anic, Hadith and classical leads remain UNVERIFIED.
+
+
+### Chapter 11 scope notes
+
+- Elder care is person-centred; age alone does not remove a parent's autonomy or decision-making voice. Consent, privacy, dignity and safety remain central.
+- Medical care planning organises clinical information and follow-up; family members must not change medication or treatment without qualified medical direction.
+- Financial assistance must preserve the parent's property, private credentials and consent. The chapter does not determine legal capacity, inheritance, maintenance amount or property rights.
+- Sibling work is shared according to capacity, time, skills, distance and parent preferences; tasks are not assigned by gender stereotype.
+- Caregiver respite and well-being are part of sustainable care, not selfishness or neglect.
+- The phrase “care as expiation” is not framed as guaranteed forgiveness or a transactional promise. Reward is hoped for; the exact religious claim requires review.
+- Qur'an 31:14 and 31:15 are distinguished; kindness to non-Muslim parents is separated from obedience in a religiously prohibited matter. All Qur'anic, Hadith and classical leads remain UNVERIFIED.
+- Talqin and funeral rites are not presented as a complete ritual/fiqh manual. Sahih Muslim online locators 916a, 1004a, 939a and 943 require printed-source collation and qualified Hanafi/Ahl-e-Sunnat review.
+- J&K 2021 Rules and Srinagar helpline 14567 are signposts only; current tribunal procedures, services and local availability require confirmation.
