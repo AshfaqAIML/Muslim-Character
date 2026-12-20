@@ -992,3 +992,31 @@ Initial five-file Urdu-first package committed for *The Status and Responsibilit
 All religious entries remain **UNVERIFIED**. No Hadith grading, fiqh ruling, legal advice, clinical conclusion, child-contact determination, mentoring clearance, scholarly approval, safeguarding approval or publication clearance may be represented as completed without documented human review.
 
 **Next C04 drafting task:** Chapter 04 — *Maternal Care and Child Development*. Re-open the exact Chapter 04 outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
+
+
+---
+
+## C04 — Chapter 04 review and source-verification work — 20 December 2026
+
+Initial five-file Urdu-first package committed for *Maternal Care and Child Development*. Before review or publication:
+
+- Verify Qur'an 31:14, 46:15, 2:233, 17:23–24, 25:74 and 4:36 against the selected printed Mushaf, approved Urdu translation and tafsir. Record exact claim-fit. Keep the two-year breastfeeding discussion in its full context and obtain qualified Sunni Hanafi/Ahl-e-Sunnat review before any fiqh conclusion.
+- No specific Hadith about the fixed reward for pregnancy, childbirth, nursing or a forty-day postpartum practice has been selected. If a later writer adds one, identify the full Arabic, collection, book/chapter, number and numbering edition, narrator, routes, grading authority, translation and commentary, then obtain Hadith and scholarly review. Do not invent a reward amount, guarantee or ritual.
+- Confirm that “forty days” is only a voluntary family-support planning window. It is neither a medical recovery deadline nor a fiqh ruling on nifas. The exact Hanafi rules of nifas, its duration, and related worship questions must be considered only in a qualified Hanafi fiqh review and must not be conflated with postpartum medical recovery.
+- Review the maternal health content against NHM SSBSK Operational Guidelines 2026, especially Section 3.2.4 (printed pp. 28–29), post-partum care, danger-sign referral, mental-health screening/support, ASHA/ANM home visits and relevant annexures. The PDF screenshot service returned an access error during review; a human reviewer must inspect the official PDF page images and verify exact wording before final production.
+- Verify current Jammu and Kashmir/UT implementation of SSBSK, ASHA/ANM/AWW availability, district referral facilities and current Tele-MANAS/AAM pathways. Do not imply that every family is entitled to a particular home visit, counsellor or local service without confirming implementation.
+- Review WHO *Recommendations on Maternal Health*, 2nd edition (2025), including postnatal contacts and perinatal mental-health screening/referral. Screening must be linked to trained assessment, diagnosis, management and follow-up; family members must not administer clinical tools or interpret scores.
+- Review WHO *Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience* (2022) and ensure the mother's preferences, dignity, cultural context and family support are clearly included.
+- Review WHO/UNICEF breastfeeding counselling guidance (2021) and WHO Infant and Young Child Feeding fact sheet (4 August 2026). Distinguish the health recommendation (exclusive breastfeeding for six months, complementary foods from around six months, continued breastfeeding up to two years or beyond) from Qur'an 2:233 and from Hanafi fiqh. No shaming, coercion or universal medical command; individual feeding questions go to a qualified health professional.
+- Review WHO Kangaroo Mother Care clinical practice guide (14 November 2025) and 2022 preterm/low-birth-weight guidance. Make KMC a specialist-supported care pathway, not an unsupervised technique taught as a universal routine.
+- Review WHO Improving Early Childhood Development guideline (2020), UNICEF India ECD resources and the Government of India MCP Card Guidebook (2018). Confirm current local card version and service pathways; the 2018 guide may not reflect the newest local card/service arrangements.
+- Review AAP first-year milestone examples (2, 4, 6, 9 and 12 months) as contextual examples only, not Indian diagnostic standards. Retain the India MCP Card and local paediatric guidance as the more relevant family-facing reference. Milestones are not pass/fail tests; consider prematurity, disability, illness and individual variation; any regression or concern requires professional review.
+- Review the relationship between attachment theory and religious ethics. Do not claim a modern developmental construct is identical to a Qur'anic/Hadith concept or that science proves a religious text. Keep distinct evidence systems and compare only carefully.
+- Obtain obstetric/maternal-health, paediatric/newborn, lactation and perinatal mental-health specialist review of medical wording, danger signs, referral, feeding and growth/development content. Avoid individual diagnosis, prescription, treatment or fixed recovery timelines.
+- Review the postpartum depression and psychosis section. Distinguish short-lived mood changes from persistent/worsening distress; identify hallucinations, severe confusion, manic symptoms or thoughts of self-harm/harm to the baby as urgent signs requiring prompt professional/emergency assessment. Do not stigmatise or attribute symptoms to weak faith.
+- Complete family-education and safeguarding review of consent, privacy, role-sharing, non-coercive feeding support, vulnerable families and children with disability/special needs. Do not require public disclosure of pregnancy loss, infertility, depression, birth trauma or family conflict.
+- Complete Urdu/Arabic proofreading, RTL layout, SVG title/description/contrast/alt-text review, educational and editorial review. Keep D-03 and D-04 open pending curriculum-owner decisions.
+
+All religious entries remain **UNVERIFIED**. No Hadith grading, fiqh ruling, medical diagnosis, developmental diagnosis, treatment plan, local service entitlement, safeguarding approval, scholarly approval or publication clearance may be represented as completed without documented human review.
+
+**Next C04 drafting task:** Chapter 05 — *Fatherhood, Presence and Emotional Support*. Re-open the exact Chapter 05 outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
