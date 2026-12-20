@@ -9,7 +9,7 @@
 - **Volume:** I
 - **Chapter Number:** 9
 - **Target Learner:** 16+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file editorial package committed — review pending
 
 **Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
@@ -90,12 +90,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial draft committed
+- Teacher answer key: Initial draft committed
+- Preliminary source register: Created; all entries UNVERIFIED
+- Two SVG visuals: Created; accessibility/production review pending
+- Source collation: Pending
+- Scholarly and Hadith review: Pending
+- Medical/educational/psychological and safeguarding review: Pending
+- Local legal review: Pending where relevant
+- Urdu/Arabic proofreading and editorial review: Pending
+- Accessibility and publication: Pending
 
 ## Editorial Notes
 
@@ -103,3 +107,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Initial package record — 20 December 2026
+
+The manuscript, teacher answer key, preliminary source register and two SVG visuals are linked from the [Volume I chapter index](../chapters/README.md). The package preserves the approved three-topic outline. The conversation checklist and outcome guide are optional educational aids; green/amber/red indicators are not diagnoses or legal/religious categories. All source leads remain UNVERIFIED and every specialist review gate remains open. No scholarly or publication approval is implied.
