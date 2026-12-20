@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C03
 
-This is the C03 course workspace. Chapters 01–07 now have initial five-file Urdu-first editorial packages (manuscripts, teacher answer keys, preliminary source registers and twelve accessible SVG visuals). These are unverified first drafts, not scholarly-approved or publication-ready teaching material. Chapters 08–17 remain planned.
+This is the C03 course workspace. Chapters 01–07 now have initial five-file Urdu-first editorial packages (manuscripts, teacher answer keys, preliminary source registers and fourteen accessible SVG visuals). These are unverified first drafts, not scholarly-approved or publication-ready teaching material. Chapters 08–17 remain planned.
 
 ## Documents
 
