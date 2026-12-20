@@ -9,7 +9,7 @@
 - **Volume:** II
 - **Chapter Number:** 13
 - **Target Learner:** 13+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package committed — review pending
 
 **Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
@@ -89,12 +89,20 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Full manuscript: Initial Urdu-first editorial draft committed
+- Source collation: Preliminary register committed; selected printed-edition collation pending
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
 - Publication: Not started
+
+## Chapter 13 package links
+
+- [Urdu-first manuscript](../chapters/CHAPTER-13-WOMEN-LEADERSHIP-AND-SCHOLARLY-CONTRIBUTION.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-13-SOURCE-REGISTER.md)
+- [Leadership Record Gallery SVG](../chapters/visuals/CHAPTER-13-LEADERSHIP-RECORD-GALLERY.svg)
+- [Fair-Answer Framework SVG](../chapters/visuals/CHAPTER-13-FAIR-ANSWER-FRAMEWORK.svg)
 
 ## Editorial Notes
 
