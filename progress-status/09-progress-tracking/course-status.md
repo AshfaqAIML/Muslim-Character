@@ -1051,4 +1051,21 @@ Contemporary research leads include the AAP *Positive Reinforcement Through Rewa
 
 All religious source entries remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat Hadith/fiqh review, child-development/educational review, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, educational or publication approval is implied.
 
-**Next C03 task:** Chapter 09 — *Education and Intellectual Development*. Re-open its exact outline and course/source/assessment/safeguarding documents before drafting.
+**Next C03 task after Chapter 08:** Chapter 09 — *Education and Intellectual Development* (now completed; see the record below).
+
+
+## C03 — Chapter 09 initial editorial package — 20 December 2026
+
+C03 Chapter 09 — *Education and Intellectual Development* — now has an initial five-file Urdu-first package on `main`: manuscript, separate teacher answer key, preliminary source register, Home Learning Audit SVG and Reading Hour Poster SVG. Current initial drafting progress: **9/17 chapter packages and 18/34 planned SVG visuals** (Volume I: 6/6 chapters and 12/12 visuals; Volume II: 3/6 chapters and 6/12 visuals).
+
+The package follows the exact outline for ages 7–12: (1) the Islamic vision of education — beneficial knowledge, the pen, curiosity, and the relationship between deen and dunya learning; (2) school support without anxiety — effort and learning strategies, homework routine and parental role, and early response to persistent learning difficulty; (3) home learning culture — a home library and reading hour, the weekly family halaqah linked to C04, and thoughtful limits on screen use. The practical activity is to establish a weekly family reading hour and build a home library through a library/book-sharing visit or a low-cost alternative.
+
+**C04 cross-reference:** C04 Chapter 07 — *Shared Educational Responsibility* — owns the parents' shared duty, allocation of teaching roles, parent learning, school partnership and organisation of the weekly family halaqah. C03 focuses on the child's learning and intellectual development; it does not duplicate C04's detailed parent-role map. Sahih Muslim 2699a is not used as a direct proof for a prescribed home halaqah format; its online locator refers to gatherings in mosques, and the family session here is an educational design proposal.
+
+Religious research leads include Qur'an 96:1–5, 20:114, 58:11, 39:9 and 31:13–19; Sahih al-Bukhari 68, 69 and 5027; Sahih Muslim 2699a. All remain **UNVERIFIED** pending selected printed editions, exact text, narrator, book/chapter, edition-specific numbering, translation, tafsir/sharh and qualified Sunni Hanafi/Ahl-e-Sunnat review. The manuscript preserves the context of Qur'an 20:114 and does not promise examination results from the supplication for increased knowledge.
+
+Contemporary evidence leads include the AAP 2026 clinical report (school-age 5–10 development and specific praise), UNICEF Asia-Pacific 6–10 positive-parenting guidance (homework broken into steps, effort, breaks and routine), UNICEF India 8–11 guidance (open questions, everyday reading/writing and child participation), and a May 2026 systematic review/meta-analysis of targeted reading interventions in Grades 4–12. These have differing populations, purposes and evidence types; none is a diagnosis tool, universal prescription or religious authority. Persistent learning difficulties are referred to teachers and appropriate trained professionals rather than diagnosed by parents.
+
+All review gates remain open: printed-source collation, qualified religious review, child-development/educational review, safeguarding, Urdu/Arabic, editorial and accessibility. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, educational or publication approval is implied.
+
+**Next C03 task:** Chapter 10 — *Discipline Without Humiliation*. Re-open its exact outline and course/source/assessment/safeguarding documents before drafting.
