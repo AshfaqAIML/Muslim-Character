@@ -1,3 +1,21 @@
+### C07 — Chapter 06 initial editorial package — 20 December 2026
+
+## Chapter 06 production record — 20 December 2026
+
+Chapter 06 — *Fatherhood and Child Tarbiyah* — now has an initial five-file Urdu-first editorial package in the proposed Volume I workspace: manuscript, separate teacher answer key, preliminary source and verification register, Father Connection Guide SVG and Blessing Script Card SVG. C07 progress is **6/13 initial chapter packages and 12/26 planned SVG visuals**. Chapters 07–13 remain outlines only.
+
+The package follows the approved three-topic scope: (1) the father's tarbiyah — prayer and blessing for children, teaching through presence and stories, mentoring sons and honouring daughters; (2) connection according to age and need — play and attention, shared learning and coaching, then listening and consultation as autonomy develops; and (3) blessing and release — encouraging children toward adult responsibility, respecting an adult child's marriage and choices, and the grandfather's continued but bounded contribution. The manuscript preserves the outline's cross-reference to C04 — *Mothers, Fathers and Their Responsibilities* — and adds C03 — *Parenting in Islam* — as a deeper child-development resource. It states that C04 is a separate 18+ course, while C07 is aimed at learners 13+.
+
+**Source qualifications:** Qur'anic research leads are Luqman 31:13–19, At-Tahrim 66:6, Ibrahim 14:40 and Al-Furqan 25:74. Hadith locators are Sahih al-Bukhari 893, 5997 and 2587, and Sahih Muslim 2316 and 1631. Online source pages were used as discovery locators; the manuscript uses Urdu paraphrases only. The Luqman passage is treated in context, including its mention of parents and the mother's hardship. Bukhari 893 is read as shared responsibility, not unlimited paternal authority. Bukhari 2587 is limited to its reported gift context; no complete gift or inheritance ruling is claimed. Every source in the preliminary register remains UNVERIFIED pending print-edition collation, approved Urdu translation, tafsir/commentary and qualified scholarly review.
+
+The three age-connection labels are educational illustrations, not fixed religious or psychological age categories. The chapter rejects coercion, humiliation and fear-based parenting; supports children's dignity, boundaries, fairness and increasing agency; and does not require a learner to disclose family circumstances or have parenting experience. The sample spoken blessing is labelled as ordinary author-written language, not a quoted Hadith or fixed religious formula.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat and Hadith review, child-development, educational, disability-inclusion, safeguarding, Urdu/Arabic proofreading, editorial and accessibility reviews remain open. D-03 (proposed chapter-to-volume allocation) and D-04 (proposed parts grouping) remain curriculum-owner decisions. No scholarly or publication approval is implied.
+
+**Next C07 task:** Chapter 07 — *Financial Provision and Halal Livelihood.*
+
+---
+
 ### C07 — Chapter 05 initial editorial package — 20 December 2026
 
 ## Chapter 05 production record — 20 December 2026
