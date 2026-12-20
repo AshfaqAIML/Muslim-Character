@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13+
 - **Prerequisites:** A02, B01 and B05
 - **Primary discipline:** Islamic male education and family ethics
-- **Course status:** Initial draft production — Chapters 01–09 initial packages committed; 9/13 chapters; review pending
+- **Course status:** Initial draft production — Chapters 01–10 initial packages committed; 10/13 chapters; review pending
 
 ## Course Description
 
@@ -51,9 +51,9 @@ allocation is a new editorial proposal (decision D-03).
 
 | Measure | Current status |
 |---|---:|
-| Initial Urdu-first chapter packages | 9/13 |
-| Original planned SVG visuals | 18/26 |
-| Source registers created | 9/13 |
+| Initial Urdu-first chapter packages | 10/13 |
+| Original planned SVG visuals | 20/26 |
+| Source registers created | 10/13 |
 | Human scholarly / educational / safeguarding / language / editorial reviews | Pending |
 | Publication approval | None |
 
@@ -75,6 +75,9 @@ allocation is a new editorial proposal (decision D-03).
 **Chapter 08 — Emotional Maturity and Communication** has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Emotion Vocabulary Card SVG and Listening Drills Sheet SVG. It follows the outline's three topics: emotional literacy, speaking skills and listening as discipline. The manuscript separates feelings from assumptions and actions, teaches practical communication skills without presenting them as treatment, and includes safeguarding boundaries for disclosures, threats and unsafe situations. Its religious locators remain UNVERIFIED; educational, emotional-health, safeguarding, Urdu and accessibility reviews remain pending.
 
 **Chapter 09 — Anger, Abuse and Self-Control** has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Anger Map Template SVG and Change Path Checklist SVG. It distinguishes anger as an emotion from abuse as harmful behaviour or a pattern of coercive control; rejects victim-blaming and excuses; and presents an early-warning / safe-pause protocol alongside full accountability, specialist perpetrator intervention and survivor/child safety. The Anger Map is private and may use a fictional character; students are not required to disclose family experiences. The manuscript includes India/J&K helpline locators which must be rechecked before publication. Religious, professional, clinical, legal, educational, local-service and accessibility reviews remain pending; no source is publication-approved.
+
+
+**Chapter 10 — Respect for Women and Human Dignity** has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Respect Code Card SVG and Bystander Intervention Scripts SVG. It follows the approved three-topic scope: men's own gaze and inner discipline (Qur'an 24:30 read with 24:31); respectful conduct in family, education and professional interactions, including compliments without objectification and acceptance of non-reciprocated boundaries; and safe collective response to harassment through bystander action and peer accountability. The manuscript distinguishes self-discipline from policing women's lives, rejects victim-blaming and treats women's dignity, agency and privacy as central. Its practical activity is an educational respect code which may be drafted for a fictional group; real-world outreach is not mandatory. Qur'anic and Hadith locators, POSH Act/POCSO legal locators and professional bystander guidance all remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi and Hadith review, current Indian legal review, educational/bystander-intervention review, safeguarding, Urdu/Arabic, editorial and SVG accessibility checks remain pending.
 
 
 ## Source and Reference Requirements
