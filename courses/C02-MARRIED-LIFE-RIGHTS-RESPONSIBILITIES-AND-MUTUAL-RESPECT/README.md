@@ -168,3 +168,17 @@ The initial five-file package follows the exact outline: (1) conflict rules—no
 - [Mediation Pathway Diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-10-MEDIATION-PATHWAY-DIAGRAM.svg)
 
 **Production status:** 10/13 initial chapter packages and 20/26 planned SVG visuals. Qur'anic, Hadith and classical Hanafi source leads remain UNVERIFIED. Specialist scholarly, counselling/safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain pending. Drafting is not approval or publication.
+
+## Chapter 11 — Abuse, Neglect and Protection — initial editorial package
+
+The initial five-file package follows the exact outline: (1) defining abuse—physical violence, emotional and financial abuse patterns, and neglect involving maintenance/care and emotional needs; (2) protective response—survivor safety over family reputation, responsible community intervention, and the careful use of religious and civil protections together; and (3) the helping network—trained imams, hotlines, One Stop Centres/shelter referrals and long-term recovery. The manuscript is adults-only, Urdu-first, and distinguishes ordinary disagreement from patterns involving harm, coercion, fear or control. It does not force reporting, leaving, forgiveness, reconciliation or joint mediation.
+
+The India/Jammu and Kashmir resource edition was checked on 20 December 2026 and includes 112, 181, NCW 14490, NALSA legal aid 15100, Child Helpline 1098, and the currently listed Srinagar One Stop Centre directory details. Contact details and service availability must be rechecked before every reprint.
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-11-ABUSE-NEGLECT-AND-PROTECTION.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Abuse Signs Poster (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-11-ABUSE-SIGNS-POSTER.svg)
+- [Help Network Card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-11-HELP-NETWORK-CARD.svg)
+
+**Production status:** 11/13 initial chapter packages and 22/26 planned SVG visuals. All religious sources remain UNVERIFIED. Specialist Sunni Hanafi/Ahl-e-Sunnat, safeguarding/domestic-abuse, legal, clinical/psychological, educational, Urdu/Arabic, editorial and accessibility reviews remain pending. Drafting is not approval or publication.
