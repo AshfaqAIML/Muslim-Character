@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–10 have initial five-file Urdu-first packages; Chapters 11–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
+**Status: Initial drafting underway — Chapters 01–11 have initial five-file Urdu-first packages; Chapter 12 remains outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
 
 ## Book Identity
 
@@ -255,3 +255,24 @@ Cross-course boundaries: C05 Chapter 04 retains puberty and taklif; Chapter 08 r
 Qur'an 17:23–24 and 31:13–19 are research leads only and remain UNVERIFIED pending selected printed Mushaf, approved Urdu translation, tafsir/context and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. General Hadith and classical source families are also UNVERIFIED; no exact narration or grading is asserted. UNICEF India, CDC, HHS, AAP and NIMH provide educational/health context; MoHFW Tele-MANAS 14416 and MHA emergency 112 provide India service locators subject to publication-time recheck. No diagnosis or treatment advice is issued.
 
 All scholarly, developmental/psychological, clinical, family/parenting, safeguarding, India/J&K service/legal, Urdu/Arabic, editorial and SVG accessibility reviews remain open. No scholarly, clinical, legal, educational, safeguarding or publication approval is implied.
+
+
+## Initial Drafting Record — Chapter 11 — 20 December 2026
+
+Chapter 11 — *Preparing Young People for Adulthood* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-11-PREPARING-YOUNG-PEOPLE-FOR-ADULTHOOD.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Handover Timeline SVG](books/VOLUME-01/chapters/visuals/CHAPTER-11-HANDOVER-TIMELINE.svg)
+- [Life Skills Checklist SVG](books/VOLUME-01/chapters/visuals/CHAPTER-11-LIFE-SKILLS-CHECKLIST.svg)
+
+The manuscript follows the approved three-topic structure: staged transfer of autonomy and decisions; practical life skills in personal finance, food, laundry, administration, health, safe home-care and Islamic learning; and an optional coming-of-age recognition event, personal du'a/gift and home-return expectations. The practical application is a family celebration/recognition plan and an individualised life-skills checklist.
+
+Cross-course boundaries: C05 Chapter 03 owns foundational responsibility and household chores; Chapter 04 owns puberty, bulugh, taklif and fiqh; Chapters 08–10 retain identity, digital safety and family communication; Chapter 12 retains detailed safeguarding. C04 Chapter 06 owns household/family financial architecture and parental financial responsibility; C05 Chapter 11 covers the young person's practical budgeting and daily financial administration.
+
+The staged-handover model is individual and skill-specific, not tied to a universal leaving-home age. The checklist is adaptable to ability, health, disability, family resources and local access. The optional celebration is not a prescribed Islamic ritual or a marker of legal adulthood or taklif; no fixed du'a text is asserted. Home-return expectations emphasise privacy, dignity, autonomy, safety and fair contribution.
+
+Qur'an 17:23–24, 31:13–19 and 66:6 and the general Hadith/classical source areas remain UNVERIFIED pending selected printed-source collation, approved Urdu translation, tafsir/context and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. UNICEF, RBI, WHO, NHM, FSSAI, DigiLocker and MHA sources are contextual educational or service references, not Islamic evidence or personal professional advice. No investment/product recommendation, medical diagnosis, legal conclusion or fiqh ruling is issued.
+
+All scholarly, developmental/educational, financial-literacy, health, food-safety, accessibility, legal/administrative, safeguarding, Urdu/Arabic, editorial and SVG accessibility reviews remain open. No scholarly, financial, clinical, legal, educational, safeguarding or publication approval is implied.
