@@ -13,3 +13,14 @@
 ## Production sequence
 
 Official chapter titles and order remain controlled by the Master Curriculum Catalogue and individual chapter outline files. Do not retitle, renumber, add or remove chapters without a documented curriculum-owner decision.
+
+
+## Chapter 02 — The Mutual Rights of Husband and Wife
+
+- [Urdu-first manuscript](CHAPTER-02-THE-MUTUAL-RIGHTS-OF-HUSBAND-AND-WIFE.md)
+- [Teacher answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Mutual Rights Table (SVG)](visuals/CHAPTER-02-MUTUAL-RIGHTS-TABLE.svg)
+- [Service Pledge Card (SVG)](visuals/CHAPTER-02-SERVICE-PLEDGE-CARD.svg)
+
+**Status:** Initial editorial draft. Source collation and all specialist review gates remain pending.
