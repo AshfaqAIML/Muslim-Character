@@ -108,10 +108,10 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Implementation files — 20 December 2026
 
-- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-09-SUPPORTING-CHILDREN-THROUGH-DIFFICULTIES.md)
-- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
-- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
-- [Support Ladder SVG](books/VOLUME-01/chapters/visuals/CHAPTER-09-SUPPORT-LADDER.svg)
-- [Bullying Response Protocol SVG](books/VOLUME-01/chapters/visuals/CHAPTER-09-BULLYING-RESPONSE-PROTOCOL.svg)
+- [Urdu-first manuscript](../chapters/CHAPTER-09-SUPPORTING-CHILDREN-THROUGH-DIFFICULTIES.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Support Ladder SVG](../chapters/visuals/CHAPTER-09-SUPPORT-LADDER.svg)
+- [Bullying Response Protocol SVG](../chapters/visuals/CHAPTER-09-BULLYING-RESPONSE-PROTOCOL.svg)
 
 The manuscript does not quote Qur'anic verses or Hadith. Contemporary UNICEF and RCI pages are recorded as online research leads, not as religious evidence, diagnosis or legal advice. B06 Chapter 10 is retained as the learner-facing resilience/help-seeking cross-reference. The chapter does not replace clinical care, school procedures or local safeguarding requirements.
