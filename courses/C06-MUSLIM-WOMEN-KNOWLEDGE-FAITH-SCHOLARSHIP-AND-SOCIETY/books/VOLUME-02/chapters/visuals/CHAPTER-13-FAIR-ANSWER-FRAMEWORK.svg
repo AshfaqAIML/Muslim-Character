@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">قیادت کے سوال پر منصفانہ علمی جواب — Fair-Answer Framework</title>
+  <desc id="desc">An Urdu five-step framework for discussing women and leadership fairly: identify the role, read the primary source, distinguish juristic categories, represent scholarly views accurately, and seek qualified review for a real case. It distinguishes the hadith about the Persian ruler from other leadership domains.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f7f5"/><stop offset="1" stop-color="#edf0f5"/></linearGradient>
+    <style>
+      .h{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:38px;font-weight:700;fill:#173b36}
+      .sub{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:20px;fill:#59676b}
+      .num{font-family:Arial,sans-serif;font-size:23px;font-weight:700;fill:#fff}
+      .ct{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:24px;font-weight:700;fill:#1b3d39}
+      .tx{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:17px;fill:#516167}
+    </style>
+  </defs>
+  <rect width="1200" height="800" rx="30" fill="url(#bg)"/>
+  <text x="600" y="73" text-anchor="middle" class="h">قیادت کے سوال پر منصفانہ علمی جواب</text>
+  <text x="600" y="113" text-anchor="middle" class="sub">نہ روایت کو نظر انداز کریں، نہ اس کے دائرے کو بغیر دلیل وسیع کریں</text>
+
+  <g transform="translate(70 155)">
+    <rect width="1060" height="92" rx="18" fill="#fff" stroke="#bfcdc7" stroke-width="2"/>
+    <circle cx="58" cy="46" r="28" fill="#4e8275"/><text x="58" y="54" text-anchor="middle" class="num">1</text>
+    <text x="560" y="40" text-anchor="middle" class="ct">منصب کی شناخت کریں</text>
+    <text x="560" y="68" text-anchor="middle" class="tx">حاکم، قاضی، مفتی، استاد، مشیر یا ادارہ جاتی منتظم؟</text>
+  </g>
+  <path d="M600 249 V270" stroke="#91a49b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M589 262 L600 275 L611 262" fill="none" stroke="#91a49b" stroke-width="4" stroke-linejoin="round"/>
+
+  <g transform="translate(70 285)">
+    <rect width="1060" height="92" rx="18" fill="#fff" stroke="#cfcbb4" stroke-width="2"/>
+    <circle cx="58" cy="46" r="28" fill="#8f8151"/><text x="58" y="54" text-anchor="middle" class="num">2</text>
+    <text x="560" y="40" text-anchor="middle" class="ct">اصل ماخذ پڑھیں</text>
+    <text x="560" y="68" text-anchor="middle" class="tx">حدیث 4425، پورا سیاق، قرآن 27 کا واقعہ، منتخب تفسیر</text>
+  </g>
+  <path d="M600 379 V400" stroke="#b3a982" stroke-width="4" stroke-linecap="round"/>
+  <path d="M589 392 L600 405 L611 392" fill="none" stroke="#b3a982" stroke-width="4" stroke-linejoin="round"/>
+
+  <g transform="translate(70 415)">
+    <rect width="1060" height="92" rx="18" fill="#fff" stroke="#c4ccda" stroke-width="2"/>
+    <circle cx="58" cy="46" r="28" fill="#6e819e"/><text x="58" y="54" text-anchor="middle" class="num">3</text>
+    <text x="560" y="40" text-anchor="middle" class="ct">فقہی زمروں میں فرق کریں</text>
+    <text x="560" y="68" text-anchor="middle" class="tx">امامتِ کبریٰ، قضا، افتاء، تعلیم اور مشاورت الگ مباحث ہیں</text>
+  </g>
+  <path d="M600 509 V530" stroke="#9ba9bd" stroke-width="4" stroke-linecap="round"/>
+  <path d="M589 522 L600 535 L611 522" fill="none" stroke="#9ba9bd" stroke-width="4" stroke-linejoin="round"/>
+
+  <g transform="translate(70 545)">
+    <rect width="1060" height="92" rx="18" fill="#fff" stroke="#d0c2cd" stroke-width="2"/>
+    <circle cx="58" cy="46" r="28" fill="#8b7186"/><text x="58" y="54" text-anchor="middle" class="num">4</text>
+    <text x="560" y="40" text-anchor="middle" class="ct">علمی آراء درست نسبت سے بیان کریں</text>
+    <text x="560" y="68" text-anchor="middle" class="tx">کلاسیکی موقف، اختلاف، جدید تحقیق اور اتفاق کو الگ رکھیں</text>
+  </g>
+  <path d="M600 639 V660" stroke="#ad9baa" stroke-width="4" stroke-linecap="round"/>
+  <path d="M589 652 L600 665 L611 652" fill="none" stroke="#ad9baa" stroke-width="4" stroke-linejoin="round"/>
+
+  <g transform="translate(70 675)">
+    <rect width="1060" height="85" rx="18" fill="#173b36"/>
+    <circle cx="58" cy="42" r="27" fill="#9ab9ad"/><text x="58" y="50" text-anchor="middle" class="num">5</text>
+    <text x="560" y="37" text-anchor="middle" style="font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:23px;font-weight:700;fill:#fff">عملی حکم کے لیے اہلِ علم سے رجوع کریں</text>
+    <text x="560" y="64" text-anchor="middle" style="font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:17px;fill:#e0ece6">آن لائن مضمون، تحقیقی حوالہ یا خاکہ ذاتی فتویٰ نہیں</text>
+  </g>
+</svg>
