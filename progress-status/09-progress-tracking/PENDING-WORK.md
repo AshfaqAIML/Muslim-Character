@@ -1,3 +1,21 @@
+### C07 — Chapter 02 initial editorial package — 20 December 2026
+
+## Chapter 02 production record — 20 December 2026
+
+Chapter 02 — *Faith, Accountability and Self-Discipline* — now has an initial five-file Urdu-first editorial package in the proposed Volume I workspace: manuscript, separate teacher answer key, preliminary source and verification register, Five Daily Anchors SVG and Morning Routine Card SVG. C07 progress is **2/13 initial chapter packages and 4/26 planned SVG visuals**. Chapters 03–13 remain outlines only.
+
+The package follows the approved three-topic outline: (1) private disciplines — Fajr, the trained gaze, responsible speech and financial honesty; (2) five daily anchors — prayer, reading, suitable physical activity, work or study, and review, with a flexible morning plan and weekly reflection; and (3) owning mistakes — a no-excuses audit, meaningful apology and appropriate restitution. It explicitly distinguishes obligatory prayer from personal routine habits. It interprets the outline's phrase "weekly sabbath of reflection" as a non-ritual weekly review and planning exercise, not as a new Islamic observance or Sabbath. The charter does not impose one timetable on all learners and includes adjustments for health, disability, shift work, sleep and family duties.
+
+**Source qualifications:** Qur'anic research leads are 99:7–8, 24:30–31, 4:29 and 62:9–10. Hadith discovery locators are Sahih al-Bukhari 657, 6018 and 5188, and Sahih Muslim 1532a. The manuscript uses paraphrases only and includes no verbatim Arabic or translation. Bukhari 657's severe warning is not used to shame learners or judge unknown personal circumstances; Bukhari 5188 is contextualised as responsibility within entrusted roles, not unlimited male authority; and Muslim 1532a is used only for the general ethics of truth and disclosure in a sale. Online references are preliminary locators. Printed-edition collation, numbering reconciliation, approved Urdu translation, tafsir/commentary and qualified human review remain outstanding. All entries remain UNVERIFIED.
+
+The five-anchor routine is an educational planning tool, not five equal religious obligations. Fitness suggestions are subject to age, ability and health. Private reflection is not graded for sincerity and does not require disclosure of personal practice. Apology does not replace restitution where another person's right has been affected; "quiet restitution" must never mean hiding a loss from the person entitled to know or concealing abuse or fraud.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat and Hadith review, educational, safeguarding, Urdu/Arabic proofreading, editorial and accessibility reviews remain open. D-03 (proposed chapter-to-volume allocation) and D-04 (proposed parts grouping) remain curriculum-owner decisions. No scholarly or publication approval is implied.
+
+**Next C07 task:** Chapter 03 — *Strength With Mercy and Humility.*
+
+---
+
 ### C07 — Chapter 01 initial editorial package — 20 December 2026
 
 ## Chapter 01 production record — 20 December 2026
