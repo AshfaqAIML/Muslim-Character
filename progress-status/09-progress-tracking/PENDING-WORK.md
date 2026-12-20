@@ -1,3 +1,17 @@
+### C06 — Chapter 07 initial editorial package — 20 December 2026
+
+## Chapter 07 production record — 20 December 2026
+
+Chapter 07 — *Women's Education and Intellectual Development* — now has an initial five-file Urdu-first editorial package committed under the proposed Volume I allocation: manuscript, separate teacher answer key, preliminary source register, Education Mandate Card SVG and Mentorship Plan SVG. C06 first-draft progress is **7/14 proposed course chapter packages** and **14/28 proposed SVG visuals**; Volume I stands at **7/8 packages and 14/16 visuals**.
+
+The package follows the approved three-topic scope: the Islamic value of learning and girls' education; barriers including the false divide between religious commitment and study, stereotypes about educated women and marriage, safety/maḥram questions and financial constraints; and higher education through scholarships, mentorship, navigating academic institutions and research by Muslim women. It does not reduce women's educational value to future motherhood. It distinguishes Qur'anic research references from verified quotations, includes no unverified Hadith wording or grading, and does not issue a blanket Hanafi fatwa about commuting, travel, maḥram or residence. The manuscript includes a UNESCO 2026 data example but explicitly labels it as general population evidence, not Muslim-specific or Kashmir-specific. Its applied mentorship task is consent-based and includes safeguarding protections for minors.
+
+The two original SVGs are non-depictive and include accessible descriptions. Source-register entries remain **UNVERIFIED** pending selected Mushaf/translation/tafsir collation, printed-source checks, qualified Hanafi/Ahl-e-Sunnat review, educational and safeguarding review, Urdu/Arabic proofreading, editorial and accessibility checks. Current scholarship eligibility and deadlines must be rechecked against official notices at time of use. D-03 and D-04 remain curriculum-owner decisions. No scholarly or publication approval is implied.
+
+**Next C06 task:** Chapter 08 — *Worship, Purification and Fiqh*. Re-open its exact outline and all governing course, source, teaching, assessment and safeguarding documents before drafting.
+
+---
+
 ### C06 — Chapter 06 initial editorial package — 20 December 2026
 
 ## Chapter 06 production record — 20 December 2026
