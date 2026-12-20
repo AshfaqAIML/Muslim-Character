@@ -942,3 +942,14 @@ The research register includes Qur'anic leads on marital conduct, child care, li
 All religious entries remain **UNVERIFIED**. Selected Mushaf/translation/tafsir collation, exact Hadith verification, classical Hanafi passage collation, qualified Sunni Hanafi/Ahl-e-Sunnat review, legal, child-safeguarding, clinical/psychological, educational, Urdu/Arabic, editorial and accessibility reviews remain open. No scholarly, legal, clinical or publication approval is implied. D-03 and D-04 remain curriculum-owner decisions.
 
 **C02 initial drafting milestone:** 13/13 chapter packages, 13/13 teacher answer keys, 13/13 preliminary source registers and 26/26 original SVG visuals. This is completion of initial editorial drafting only; it is not completion of source verification, scholarly review or publication approval.
+
+
+## C03 — Chapter 01 initial editorial package — 20 December 2026
+
+C03 Chapter 01 — *Parenthood as a Trust* — now has an initial five-file package on `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register, Amanah Framework SVG and Family Mission Template SVG. Initial drafting progress: **1/17 chapter packages and 2/34 planned SVG visuals** (Volume I: 1/6 chapters and 2/12 visuals).
+
+The package follows the exact outline: (1) children as an amanah and parental accountability, with Qur'an 25:74 as a research locator; (2) parenthood's purpose, distinguishing Tarbiyah of body, heart and mind from treating children as extensions of parental ambition; and (3) a shared family covenant/mission statement with review points as the child grows. The mission statement is an optional modern educational exercise, not a prescribed religious formula. The manuscript does not claim that parents control a child's faith or ultimate outcome, does not quote unverified Arabic text or Hadith, and does not assume one family structure. Activities require no private disclosure.
+
+All Qur'anic, Hadith, classical and developmental-science entries remain **UNVERIFIED**. Printed Mushaf and Kanz-ul-Iman collation, tafsir review, exact Hadith identification if used, classical source edition/page collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, paediatric/developmental, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied.
+
+**Next C03 task:** Chapter 02 — *The Child's Rights and Dignity*. Re-open its exact outline and governing course, source, assessment and safeguarding documents before drafting.
