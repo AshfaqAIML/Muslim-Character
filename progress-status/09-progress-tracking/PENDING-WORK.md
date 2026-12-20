@@ -1,3 +1,37 @@
+### C07 — Chapter 09 initial editorial package — 20 December 2026
+
+## Chapter 09 production record — 20 December 2026
+
+Chapter 09 — *Anger, Abuse and Self-Control* — now has an initial five-file Urdu-first editorial package in the proposed Volume I workspace: manuscript, separate teacher answer key, preliminary source and verification register, Anger Map Template SVG and Change Path Checklist SVG. C07 progress is **9/13 initial chapter packages, 9/13 source registers and 18/26 planned SVG visuals**. Chapters 10–13 remain outline-only.
+
+The package follows the approved three-topic scope: (1) confronting the truth — acknowledging the toll of male violence, refusing to excuse family abuse and dismantling common justifications; (2) the control protocol — recognising physiological warning signs, taking a safe exit/cool-down pause and examining pride, stress and learned models without treating them as excuses; and (3) the abuser's path — full ownership, specialist programmes alongside tawbah, and long-term verification of change. The personal Anger Map is private and may be completed using a fictional character; no student is asked to disclose family violence, personal anger or trauma.
+
+**Safeguarding boundary:** the manuscript distinguishes anger as an emotion from abuse as harmful conduct or coercive control. It rejects victim-blaming, forced reconciliation, pressured forgiveness, unsafe joint mediation and the idea that a survivor must manage the perpetrator's anger. The change path requires accountability and suitable professional intervention with survivor and child safety as primary concerns; an ordinary anger-management lesson, apology or promise is not presented as proof of change.
+
+**Source qualifications:** Qur'anic discovery locators are 4:19, 30:21, 2:231 and 4:135. Hadith locators are Sahih Muslim 2328a and 2609b, Jami' al-Tirmidhi 3895 and Sunan Abi Dawud 4782. The preliminary professional / official register includes WHO violence guidance, UK Home Office perpetrator-intervention standards, Respect guidance, WHO safety-planning material, India Women Helpline 181, Srinagar Child Helpline 1098 and national emergency number 112. These are research locators, not final scholarly, clinical, legal or local-service verification. All religious and professional source entries remain **UNVERIFIED** pending print-edition collation, approved Urdu translation, tafsir/sharh, relevant professional review and rechecking current service information.
+
+The manuscript does not issue a ruling on Qur'an 4:34, a diagnosis, legal opinion, or treatment plan. It keeps local helpline details subject to current official confirmation. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi and Hadith review, domestic-abuse/safeguarding practitioner review, perpetrator-intervention evidence review, clinical-boundary and referral review, India/J&K legal and service-directory review, educational, Urdu/Arabic, editorial and accessibility reviews remain open. No scholarly, clinical, legal, safeguarding or publication approval is implied.
+
+**Next C07 task:** Chapter 10 — *Respect for Women and Human Dignity*. Re-open its exact approved outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
+
+---
+
+### C07 — Chapter 08 initial editorial package — 20 December 2026
+
+## Chapter 08 production record — 20 December 2026
+
+Chapter 08 — *Emotional Maturity and Communication* — now has an initial five-file Urdu-first editorial package: manuscript, separate teacher answer key, preliminary source and verification register, Emotion Vocabulary Card SVG and Listening Drills Sheet SVG. C07 progress is **8/13 initial chapter packages, 8/13 source registers and 16/26 planned SVG visuals**. Chapters 10–13 remain outline-only.
+
+The package follows the approved topics of emotional literacy, speaking skills and listening as discipline. It distinguishes a feeling from an inference about another person's intention and from the action a learner chooses. It provides an emotion vocabulary, a naming-before-acting sequence, first-person statements, appropriate vulnerability with a safe person, difficult-conversation preparation, full-attention listening, follow-up questions and permission before offering solutions.
+
+**Safeguarding and educational boundaries:** communication tools are presented as practical exercises, not therapy or a guarantee of conflict resolution. Students do not have to disclose private experiences or submit a personal diary. Listening does not require agreement, compulsory eye contact or continued engagement with an unsafe person; safeguarding concerns require appropriate support. Cross-reference to B06 and the C07 overlap review remain to be checked against the approved course architecture.
+
+All Qur'anic and Hadith discovery locators remain **UNVERIFIED** pending selected printed editions, approved Urdu translation, tafsir/sharh and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. Educational, emotional-health, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending. No scholarly, clinical or publication approval is implied.
+
+**Next C07 task:** Chapter 09 — *Anger, Abuse and Self-Control*. Re-open its exact approved outline and the governing source and safeguarding requirements before drafting.
+
+---
+
 ### C07 — Chapter 07 initial editorial package — 20 December 2026
 
 ## Chapter 07 production record — 20 December 2026
