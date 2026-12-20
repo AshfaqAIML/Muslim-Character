@@ -136,3 +136,18 @@ All Qur'anic, Hadith and classical fiqh leads remain UNVERIFIED. Current statuto
 - [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
 - [Mutual Rights and Responsibilities (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-10-MUTUAL-RIGHTS-AND-RESPONSIBILITIES.svg)
 - [Marriage Documents and Protection Checklist (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-10-MARRIAGE-DOCUMENTS-AND-PROTECTION-CHECKLIST.svg)
+
+
+## Chapter 11 production record — 20 December 2026
+
+Chapter 11 — *Preparing for Married Life* — now has an initial five-file Urdu-first editorial package: manuscript, separate teacher answer key, preliminary source register, First-Year Roadmap SVG and Couple Worship Planner SVG. It follows the approved three-topic scope: practical household setup (home, roles, routines, shared meals/money administration/chores, emergency and savings planning); worship as a couple (a realistic home prayer rhythm, fasting with regard to circumstances, a small learning circle and personal du'a); and first-year challenges (a flexible month 1–12 adjustment map, common everyday disagreements and constructive communication, and early mentoring/help-seeking). The calendar is a planning aid, not a universal timetable. Household work is discussed reciprocally without fixed gender stereotypes. Religious quotations are not reproduced as authenticated; Qur'anic and Hadith references remain research leads. Safety and qualified support take priority where coercion, threats or abuse are present. Activities are optional and may use fictional examples; learners are not asked to disclose personal circumstances.
+
+All religious sources remain UNVERIFIED pending selected printed-source collation, approved translation and tafsir/sharh, exact Hadith authentication if selected, and qualified Sunni Hanafi/Ahl-e-Sunnat review. Educational, family/psychological, safeguarding, current local legal (where relevant), Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, clinical or publication approval is implied.
+
+### Chapter 11 files
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-11-PREPARING-FOR-MARRIED-LIFE.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [First-Year Roadmap (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-11-FIRST-YEAR-ROADMAP.svg)
+- [Couple Worship Planner (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-11-COUPLE-WORSHIP-PLANNER.svg)
