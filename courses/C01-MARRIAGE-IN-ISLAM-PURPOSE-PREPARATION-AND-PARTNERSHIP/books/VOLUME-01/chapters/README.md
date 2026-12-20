@@ -57,3 +57,14 @@ All religious sources remain UNVERIFIED pending selected printed-source collatio
 - [Preliminary source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md)
 - [First-Year Roadmap (SVG)](visuals/CHAPTER-11-FIRST-YEAR-ROADMAP.svg)
 - [Couple Worship Planner (SVG)](visuals/CHAPTER-11-COUPLE-WORSHIP-PLANNER.svg)
+
+
+## Chapter 12 — Recognising and Preventing Abuse
+
+- [Urdu-first manuscript](CHAPTER-12-RECOGNISING-AND-PREVENTING-ABUSE.md)
+- [Teacher answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Abuse Warning Signs Card (SVG)](visuals/CHAPTER-12-ABUSE-WARNING-SIGNS-CARD.svg)
+- [Safety Resources List (SVG)](visuals/CHAPTER-12-SAFETY-RESOURCES-LIST.svg)
+
+**Status:** Initial editorial draft; source collation and all specialist review gates remain pending.
