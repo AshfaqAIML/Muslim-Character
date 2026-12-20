@@ -47,6 +47,7 @@
   <rect x="150" y="525" width="1140" height="125" rx="20" fill="#173447"/>
   <text x="720" y="575" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="31" fill="#ffffff" font-weight="700">والدین کا نیا کردار</text>
   <text x="720" y="618" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="23" fill="#ffffff">حکم دینے والے نگران سے بااعتماد مشیر اور مددگار تک</text>
-  <text x="720" y="710" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="23" fill="#354d5b">ہر فرد کی صلاحیت، حالات اور ضرورت کے مطابق رفتار مختلف ہو سکتی ہے۔</text>
-  <text x="720" y="754" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="20" fill="#526874">خودمختاری کا مطلب تنہائی نہیں؛ ضرورت کے وقت مدد مانگنا بھی ایک مہارت ہے۔</text>
+  <rect x="250" y="672" width="940" height="94" rx="18" fill="#f5eee3" stroke="#927044" stroke-width="2"/>
+  <text x="720" y="710" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="26" font-weight="700" fill="#594321">والدین کی دعا اور خیرخواہی</text>
+  <text x="720" y="746" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="20" fill="#66543c">اپنے الفاظ میں دعا لکھیں؛ کوئی مخصوص الفاظ یا تقریب لازم نہیں۔</text>
 </svg>
