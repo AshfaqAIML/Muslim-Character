@@ -40,7 +40,7 @@ Titles and numbering are fixed by the Master Curriculum Catalogue. Do not retitl
 | 05 | Consent and the Marriage Contract | **Committed** — manuscript, teacher key, source register, two SVGs |
 | 06 | Mahr and Financial Responsibilities | **Committed** — manuscript, teacher key, source register, two SVGs |
 | 07 | Expectations and Communication | **Committed** — manuscript, teacher key, source register, two SVGs |
-| 08 | Family Involvement and Cultural Practices | Planned |
+| 08 | Family Involvement and Cultural Practices | **Committed** — manuscript, teacher key, source register, two SVGs |
 | 09 | Premarital Conversations | Planned |
 | 10 | Understanding Legal and Religious Responsibilities | Planned |
 | 11 | Preparing for Married Life | Planned |
@@ -102,3 +102,8 @@ Chapter 06 — *Mahr and Financial Responsibilities* — has an initial five-fil
 ## Chapter 07 production record — 20 December 2026
 
 Chapter 07 — *Expectations and Communication* — now has an initial five-file Urdu-first editorial package. It follows the approved outline's three topics: expectations aligned; communication training; and the adjustment season. The expectation worksheet and weekly check-in agenda are original accessible non-depictive SVGs. Activities are optional and may use fictional cases; no personal relationship or family disclosure is required. Ordinary disagreement is distinguished from intimidation, coercion and abuse. Communication and mediation are not recommended as substitutes for safety support. All religious leads remain UNVERIFIED and specialist scholarly, Hadith, legal/safeguarding, educational/psychological, Urdu/Arabic, editorial and accessibility review remains pending. D-03 and D-04 remain open; no scholarly or publication approval is implied.
+
+
+## Chapter 08 production record — 20 December 2026
+
+Chapter 08 — *Family Involvement and Cultural Practices* — has an initial five-file Urdu-first editorial package: detailed manuscript, separate teacher answer key, preliminary source register, Family Boundary Map SVG and Wedding Culture Audit Checklist SVG. It preserves the approved three-topic scope: the new home's standing (family honour, consultation without surrendering household responsibility, and balanced accountable leadership); evaluating culture (retaining lawful and beneficial custom, rejecting practices that violate rights, and auditing wedding culture); and in-law dynamics (respect with boundaries, taking the new household's legitimate rights seriously without erasing parents' rights, and de-escalating family conflict). The family-involvement agreement covers visits, finances and decision rights. Activities are optional and may use fictional cases. The manuscript does not issue individual fiqh or legal rulings and distinguishes custom, ethical guidance, Hanafi fiqh and local law. Mediation is not recommended as a default where coercion, threats or abuse make it unsafe. All source leads remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, Hadith (if selected), educational, safeguarding, current local legal, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly or publication approval is implied.
