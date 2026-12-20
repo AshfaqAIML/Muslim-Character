@@ -1166,3 +1166,18 @@ C03/C04 boundaries are maintained: C03 focuses on the child's everyday experienc
 Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, family/clinical, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain open. No scholarly, clinical, legal, safeguarding or publication approval is implied.
 
 **Next C03 task:** Chapter 17 — *Raising Responsible and Independent Adults*. Re-open its exact outline, course architecture, source policy, assessment and safeguarding documents before drafting.
+
+
+### C03 — Chapter 17 initial editorial package committed — 20 December 2026
+
+C03 Chapter 17 — *Raising Responsible and Independent Adults* — now has an initial five-file Urdu-first package on main: manuscript, separate teacher answer key, preliminary source register, Release Milestones and Family Blessing Card SVG, and Life-Skills Checklist SVG. C03 initial drafting is now **17/17 chapter packages and 34/34 planned SVG visuals** (Volume I 6/6 packages and 12/12 visuals; Volume II 6/6 and 12/12; Volume III 5/5 and 10/10).
+
+The manuscript preserves the approved three-topic scope: (1) preparing the release through counsel, demonstrated life skills and basic financial literacy; (2) transferring responsibility from parental rules toward self-governance, shifting parents from managers to consultants, and offering an optional family blessing; and (3) keeping the door open through mutually respectful return-home understandings and lifelong care. The chapter defines independence as capacity- and circumstance-sensitive. It is not a test based on leaving home, immediate financial self-sufficiency, marriage or having children. The blessing activity is optional and does not invent a transmitted supplication or prescribe a religious ceremony.
+
+Important cross-course boundary: C05 Chapter 11 owns the young person's learner-facing preparation for adulthood and life-skills teaching; B05 Chapters 10 and 12 own the young person's self-accountability and broad adulthood-readiness plan; D07 owns detailed Islamic finance; C03 Chapter 14 informs individualised, strengths-based support. C03 Chapter 17 remains parent-facing: verify practice, transfer responsibility, move from control to consultation and sustain the relationship after the young adult's transition.
+
+Research leads include Mitra & Arnett's 2021 mixed-methods study of young adults in India (modest samples; not nationally representative), two autonomy-support studies with US and Lithuanian emerging-adult samples (not directly generalisable to South Asian families), and RBI's FAME/financial-education resources and National Strategy for Financial Inclusion 2025–30. These support practical educational framing only, not religious authority or personal financial advice. All religious references remain **UNVERIFIED**; no Arabic Qur'anic text, translation, specific Hadith or prescribed du'a is quoted.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, child/adult-development, family/clinical, financial-education, health/disability, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, financial, safeguarding or publication approval is implied.
+
+**C03 initial drafting milestone:** All 17/17 chapter packages and 34/34 SVG visuals are now present. Next dependency is not another C03 chapter: selected printed-source collation and qualified multidisciplinary review across the course.
