@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13+
 - **Prerequisites:** A02, B01 and B05
 - **Primary discipline:** Islamic male education and family ethics
-- **Course status:** Initial draft production — Chapters 01–12 initial packages committed; 12/13 chapters; review pending
+- **Course status:** Initial draft production — Chapters 01–13 initial packages committed; 13/13 chapters; review pending
 
 ## Course Description
 
@@ -51,9 +51,9 @@ allocation is a new editorial proposal (decision D-03).
 
 | Measure | Current status |
 |---|---:|
-| Initial Urdu-first chapter packages | 12/13 |
-| Original planned SVG visuals | 24/26 |
-| Source registers created | 12/13 |
+| Initial Urdu-first chapter packages | 13/13 |
+| Original planned SVG visuals | 26/26 |
+| Source registers created | 13/13 |
 | Human scholarly / educational / safeguarding / language / editorial reviews | Pending |
 | Publication approval | None |
 
@@ -85,6 +85,9 @@ allocation is a new editorial proposal (decision D-03).
 
 
 **Chapter 12 — Professional Ethics and Leadership** now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Professional Ethics Charter Template SVG and Leadership Tests Card SVG. It follows the approved scope: work as worship with clear and fair agreements, mutual employee/employer ethics and professional excellence; leadership through amanah, justice, consultation and honest ownership of credit/blame; and the tests of flattery, favouritism and leaving a role cleanly. The chapter distinguishes the just ruler narration from ordinary school/workplace leadership, and treats the professional ethics charter as an educational exercise rather than a real contract. It refers specialist contract and commercial questions to D07, which remains a planning-only course workspace. All Qur'anic, Hadith, classical, legal and professional entries remain UNVERIFIED; qualified scholarly, educational, legal/professional, Urdu/Arabic, safeguarding, editorial and accessibility reviews remain pending. No approval is implied.
+
+
+**Chapter 13 — Lifelong Learning and Spiritual Development** now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Five-Year Growth Plan Template SVG and Legacy Project Starter SVG. It follows the approved topics: continuing learning through changing life stages; a flexible five-year Islamic and practical learning plan, skill/health maintenance and a sustainable reading life; and the legacy question through beneficial knowledge and carefully planned community benefit. The manuscript explicitly does not attribute “Seek knowledge from the cradle to the grave” to the Prophet ﷺ; it treats it as a popular counsel requiring source caution. Qur'anic locators include 20:114, 39:9, 3:190–191, 16:43, 29:69, 58:11 and 96:1–5; Hadith locators include Sahih Muslim 2699a/1631 and Sahih al-Bukhari 5027. Every entry remains UNVERIFIED pending printed-source collation, qualified scholarly review and editorial checks. The five-year plan is a flexible learning tool, not a universal religious syllabus; a proposed legacy project is not automatically a legally constituted waqf or guaranteed sadaqah jariyah. No approval is implied.
 
 ## Source and Reference Requirements
 
