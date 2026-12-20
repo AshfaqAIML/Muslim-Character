@@ -1284,4 +1284,29 @@ Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly, Hadith, child-development
 
 **C05 initial drafting progress:** 3/12 five-file chapter packages and 6/24 planned SVG visuals committed.
 
-**Next C05 drafting task:** Chapter 04 — *Puberty and Religious Accountability*. Re-open its exact outline and specialist review requirements, plus the C05 architecture, Chapter 03 boundaries, source verification policy, editorial guide and safeguarding policy before drafting. Treat puberty content with privacy, dignity and age-appropriate language; do not infer an individual's signs, health status or legal/fiqh position in a classroom activity.
+
+
+
+## C05 — Chapter 04 initial editorial package — 20 December 2026
+
+### Chapter 04 production record — 20 December 2026
+
+Chapter 04 — *Puberty and Religious Accountability* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/CHAPTER-04-PUBERTY-AND-RELIGIOUS-ACCOUNTABILITY.md)
+- [Separate teacher answer key](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Puberty Guide for Parents SVG](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/visuals/CHAPTER-04-PUBERTY-GUIDE-FOR-PARENTS.svg)
+- [Milestone Conversation Scripts SVG](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/visuals/CHAPTER-04-MILESTONE-CONVERSATION-SCRIPTS.svg)
+
+The chapter follows the approved topics: understanding physical changes, emotional and neurological development, privacy/dignity; religious adulthood, fiqh signs and the general arrival of salah/fasting/modesty responsibilities; and openness supported through honest parent–adolescent conversations. The practical application is a milestone conversation kit with a trusted adult, health and fiqh contacts, privacy safeguards and follow-up.
+
+**Critical fiqh qualification:** The chapter does not publish a personal bulugh calculator or an unqualified age table. Digital Hanafi fatwa summaries commonly describe 15 lunar years as the dominant/relevant position, but the online references also surface classical differences and edition-specific details. The exact selected Sunni Hanafi/Ahl-e-Sunnat/Barelvi position must be reconciled against the chosen printed sources — including *Mukhtasar al-Quduri*, *Radd al-Muhtar*, *Al-Fatawa al-Hindiyyah*, *Bahar-e-Shariat* and relevant *Fatawa Ridawiyyah* passages — and approved by a qualified project scholar. The “pen lifted from three” locators (Sunan Abi Dawud 4403; Jamiʿ al-Tirmidhi 1423) remain UNVERIFIED pending printed-source/hadith-specialist collation, including wording, routes, grades, commentary and numbering variants. Qur'anic leads, especially al-Nur 24:58–59, remain UNVERIFIED pending chosen Mushaf, Urdu translation and tafsir review.
+
+**Safeguarding and scope qualifications:** No learner is asked to disclose bodily signs, menstruation dates, wet-dream experiences or a personal religious status in public. Medical questions are directed to qualified clinicians; individual fiqh questions to a qualified Hanafi scholar. Physical puberty and fiqh bulugh are kept distinct. General worship introductions only: Chapter 05 owns detailed menstruation/taharah and Chapter 06 owns detailed modesty/boundaries. Persistent emotional distress is not dismissed as “just hormones.” Privacy is respected, while safety concerns and abuse disclosures require appropriate protective action. Milestone celebrations are optional and do not announce private bodily details.
+
+Contemporary sources include WHO, HHS Office of Population Affairs, NHS, Mayo Clinic and India's National Health Mission/RKSK. They support health/developmental and adolescent-service context, not Islamic legal evidence, personal diagnosis or project medical approval. All qualified religious, hadith, medical, child-development, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain open. No scholarly, medical, legal, educational, safeguarding or publication approval is implied.
+
+**C05 initial drafting progress:** 4/12 five-file chapter packages and 8/24 planned SVG visuals committed.
+
+**Next C05 drafting task:** Chapter 05 — *Personal Hygiene and Taharah*. Re-open the exact outline and source verification policy, plus the C05 architecture, Chapter 04/06 boundaries, editorial guide and safeguarding policy. Keep detailed menstruation, purification and related fiqh in its approved scope; verify every ruling against selected printed Hanafi/Barelvi sources and qualified specialist review. Do not solicit private bodily disclosures in group work.
