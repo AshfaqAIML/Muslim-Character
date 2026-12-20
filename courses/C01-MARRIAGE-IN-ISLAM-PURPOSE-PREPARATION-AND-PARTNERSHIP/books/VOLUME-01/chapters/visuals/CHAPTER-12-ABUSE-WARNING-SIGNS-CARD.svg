@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+  <title id="title">بدسلوکی کی پہچان — خطرے کی نشانیاں</title>
+  <desc id="desc">اردو تعلیمی کارڈ جس میں جسمانی، جذباتی، مالی اور روحانی بدسلوکی کی مثالیں، عام اختلاف اور جابرانہ کنٹرول کا فرق، اور فوری خطرے میں محفوظ مدد لینے کی یاد دہانی ہے۔</desc>
+  <rect width="1200" height="1500" fill="#f5f2ea"/>
+  <rect x="48" y="48" width="1104" height="1404" rx="34" fill="#fff" stroke="#d8d0c0" stroke-width="3"/>
+  <rect x="48" y="48" width="1104" height="220" rx="34" fill="#243b35"/>
+  <path d="M48 230 H1152 V268 H48 Z" fill="#243b35"/>
+  <text x="600" y="132" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="52" font-weight="700" fill="#fff">بدسلوکی کی پہچان</text>
+  <text x="600" y="198" text-anchor="middle" font-family="Noto Naskh Arabic, sans-serif" font-size="28" fill="#e8dfc9">خوف، جبر اور نقصان کو معمولی اختلاف نہ سمجھیں</text>
+  <g font-family="Noto Naskh Arabic, sans-serif">
+    <rect x="100" y="320" width="480" height="230" rx="24" fill="#f9e9e5" stroke="#bd6a58" stroke-width="3"/>
+    <text x="340" y="372" text-anchor="middle" font-size="34" font-weight="700" fill="#71372e">جسمانی بدسلوکی</text>
+    <text x="135" y="430" font-size="25" fill="#382c29">• مارنا، دھکا دینا یا گلا دبانا</text>
+    <text x="135" y="476" font-size="25" fill="#382c29">• راستہ روکنا یا قید کرنا</text>
+    <text x="135" y="522" font-size="25" fill="#382c29">• چیزیں پھینک کر خوف دلانا</text>
+    <rect x="620" y="320" width="480" height="230" rx="24" fill="#f9efe0" stroke="#c08b42" stroke-width="3"/>
+    <text x="860" y="372" text-anchor="middle" font-size="34" font-weight="700" fill="#76501e">جذباتی بدسلوکی</text>
+    <text x="655" y="430" font-size="25" fill="#382c29">• مسلسل تذلیل یا گالی</text>
+    <text x="655" y="476" font-size="25" fill="#382c29">• دھمکی، خوف اور الزام تراشی</text>
+    <text x="655" y="522" font-size="25" fill="#382c29">• خاندان سے الگ کرنا</text>
+    <rect x="100" y="585" width="480" height="230" rx="24" fill="#e9f0e8" stroke="#66856c" stroke-width="3"/>
+    <text x="340" y="637" text-anchor="middle" font-size="34" font-weight="700" fill="#31553b">مالی بدسلوکی</text>
+    <text x="135" y="695" font-size="25" fill="#26352a">• ضروری رقم روکنا</text>
+    <text x="135" y="741" font-size="25" fill="#26352a">• آمدنی یا دستاویزات پر ناجائز قبضہ</text>
+    <text x="135" y="787" font-size="25" fill="#26352a">• زبردستی قرض یا مالی دباؤ</text>
+    <rect x="620" y="585" width="480" height="230" rx="24" fill="#e8eef5" stroke="#6c83a2" stroke-width="3"/>
+    <text x="860" y="637" text-anchor="middle" font-size="34" font-weight="700" fill="#344b69">روحانی بدسلوکی</text>
+    <text x="655" y="695" font-size="25" fill="#293849">• دین کے نام پر دھمکی</text>
+    <text x="655" y="741" font-size="25" fill="#293849">• عبادت یا مدد سے روکنا</text>
+    <text x="655" y="787" font-size="25" fill="#293849">• ناجائز اطاعت کے لیے شرمندہ کرنا</text>
+    <rect x="100" y="855" width="1000" height="245" rx="24" fill="#f3f0e8" stroke="#9a8c70" stroke-width="3"/>
+    <text x="600" y="910" text-anchor="middle" font-size="34" font-weight="700" fill="#4c4538">عام اختلاف اور جابرانہ کنٹرول</text>
+    <text x="150" y="970" font-size="26" fill="#2e342f">عام اختلاف: دونوں بات کر سکیں، خوف یا سزا نہ ہو، حل پر رضامندی ممکن ہو۔</text>
+    <text x="150" y="1025" font-size="26" fill="#7a342b">جابرانہ کنٹرول: دھمکی، نگرانی، تنہائی، خوف یا آزادی پر ناجائز پابندی۔</text>
+    <text x="600" y="1068" text-anchor="middle" font-size="22" fill="#625b4d">یہ تعلیمی رہنما ہے، تشخیص یا قانونی فیصلہ نہیں۔</text>
+    <rect x="100" y="1140" width="1000" height="230" rx="24" fill="#243b35"/>
+    <text x="600" y="1198" text-anchor="middle" font-size="34" font-weight="700" fill="#fff">یاد رکھیں</text>
+    <text x="600" y="1255" text-anchor="middle" font-size="27" fill="#fff">خطرہ ہو تو اکیلے سامنا نہ کریں۔ محفوظ مدد حاصل کریں۔</text>
+    <text x="600" y="1310" text-anchor="middle" font-size="24" fill="#e8dfc9">فوری خطرے میں اپنے علاقے کی تصدیق شدہ ایمرجنسی خدمت سے رابطہ کریں۔</text>
+    <text x="600" y="1350" text-anchor="middle" font-size="20" fill="#e8dfc9">رنگ کے علاوہ عنوانات اور الفاظ بھی ہر زمرے کی شناخت کرتے ہیں۔</text>
+  </g>
+</svg>
