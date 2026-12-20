@@ -3,7 +3,7 @@
 
 **Course:** C06 — Muslim Women: Knowledge, Faith, Scholarship and Society  
 **Chapter:** 05  
-**Status:** Preliminary register. No entry is publication-verified. Online databases and abstracts are discovery tools; selected printed editions, primary-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat, historical, editorial and educational reviews remain outstanding.
+**Status:** Preliminary register. Every research lead below is explicitly UNVERIFIED pending selected printed-edition collation and qualified review. No entry is publication-verified. Online databases and abstracts are discovery tools; selected printed editions, primary-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat, historical, editorial and educational reviews remain outstanding.
 
 ## Verification protocol
 
@@ -22,14 +22,14 @@
 
 ### HIST-C06-05-001 — Women scholars across centuries; chronological patterns
 
-- **Primary/major academic study:** Asma Sayeed, *Women and the Transmission of Religious Knowledge in Islam: A Social and Intellectual History* (Cambridge University Press, 2013).
+- **Major academic study:** Asma Sayeed, *Women and the Transmission of Religious Knowledge in Islam: A Social and Intellectual History* (Cambridge University Press, 2013).
 - **Publisher locator:** https://www.cambridge.org/core/books/women-and-the-transmission-of-religious-knowledge-in-islam/31725711489DC490A744289FD7D6759C
 - **University record:** https://nes.princeton.edu/publications/women-and-transmission-religious-knowledge-islam
 - **Subject:** Women's hadith transmission from the first Islamic centuries to the early Ottoman period; chronological variation in women's participation; relationship to social, intellectual and legal developments.
 - **Proposed use:** A nuanced timeline that rejects both universal-exclusion and uninterrupted-empowerment narratives.
 - **Limit:** This book focuses especially on Hadith; its patterns should not be treated as a complete census of women's work in all sciences or all Muslim societies.
 - **Verification:** Read the whole book or relevant chapters against cited primary sources and check the selected edition/page references.
-- **Status:** Publisher and university descriptions located; full scholarly collation OPEN.
+- **Evidence status:** UNVERIFIED — Publisher and university descriptions located; full scholarly collation OPEN.
 
 ### HIST-C06-05-002 — Scale and limits of the Al-Muhaddithat biographical project
 
@@ -41,17 +41,18 @@
 - **Critical qualification:** The author cautions that it is too early to distinguish the number of rawiyat (narrators) from muhaddithat (hadith scholars) by a simple count; the research base and access to all known sources are incomplete. Do not say that all 10,000 entries represent equally credentialed jurists, teachers or authors.
 - **Proposed use:** Show the scale of biographical recovery while teaching the difference between a corpus of entries and a verified count of specialists.
 - **Verification:** Confirm exact printed editions, volumes, entry scope, criteria for inclusion and the author's later clarifications.
-- **Status:** Author's own description located; independent audit and edition collation OPEN.
+- **Evidence status:** UNVERIFIED — Author's own description located; independent audit and edition collation OPEN.
 
 ### HIST-C06-05-003 — Women and Hadith transmission in Mamluk Damascus
 
-- **Research article:** Asma Sayeed, “Women and Hadith Transmission: Two Case Studies from Mamluk Damascus.”
-- **Digital locator:** https://www.ilmgate.org/wp-content/uploads/2011/02/Women-and-%E1%B8%A4ad%C4%ABth-Transmission-Two-Case-Studies-from-Mamluk-Damascus.pdf
+- **Research article:** Asma Sayeed, “Women and Ḥadīth Transmission: Two Case Studies from Mamluk Damascus,” *Studia Islamica* 95 (2002), pp. 71–94.
+- **Stable locator:** https://www.jstor.org/stable/1596142
+- **Digital copy locator:** https://www.ilmgate.org/wp-content/uploads/2011/02/Women-and-%E1%B8%A4ad%C4%ABth-Transmission-Two-Case-Studies-from-Mamluk-Damascus.pdf
 - **Subject:** Case studies and collective portrait of women transmitters; teacher/student networks, male-female scholarly interactions and teaching outside formal salaried madrasa posts.
 - **Proposed use:** Historical context for Zaynab bint al-Kamal and women's teaching networks.
 - **Limit:** Mamluk Damascus is a regional and chronological case study, not a stand-in for all centuries or all regions.
 - **Verification:** Confirm publication metadata, exact page range, footnotes and the primary biographies cited in the final manuscript.
-- **Status:** Scholarly article locator identified; print and page collation OPEN.
+- **Evidence status:** UNVERIFIED — Scholarly article locator identified; print and page collation OPEN.
 
 ### TERM-C06-05-001 — Sama', qira'ah, ijazah and rihla
 
@@ -59,7 +60,7 @@
 - **Proposed definitions:** Sama' — hearing from a teacher; qira'ah — reading before a teacher; ijazah — authorization to transmit a text/report; rihla — journey for knowledge.
 - **Limit:** Definitions and legal/technical requirements varied by discipline and period; do not describe an ijazah as equivalent to a modern accredited degree.
 - **Verification:** Check specialist Hadith terminology references and the actual wording on the selected ijazah/sama' documents.
-- **Status:** Working glossary; specialist review OPEN.
+- **Evidence status:** UNVERIFIED — Working glossary; specialist review OPEN.
 
 ---
 
@@ -73,13 +74,16 @@
 - **Alternative edition locator:** *Mu'jam al-Shuyukh al-Kabir*, Maktabat al-Siddiq, Taif, 1st ed. (1988), vol. 1, p. 248 (verify edition/page and entry number).
 - **Primary biographical source 2:** Ibn Hajar al-'Asqalani, *al-Durar al-Kamina fi A'yan al-Mi'a al-Thamina*, entry for Zaynab bint Ahmad / Bint al-Kamal.
 - **Research locators:** https://tarajm.com/people/52745 and https://www.fahares.net/sources/zirikli/3/65-8
-- **Academic case study:** Jonathan P. Berkey, “Women and Hadith Transmission: Two Case Studies from Mamluk Damascus,” Mamluk Studies Review, vol. XIV (2010), article DOI/metadata to confirm.
-- **Digital locator:** https://knowledge.uchicago.edu/record/756/files/MamlukStudiesReview_XIV_2010.pdf
+- **Relevant supplementary study:** Jonathan P. Berkey, “Al-Subkī and His Women,” *Mamlūk Studies Review* 14 (2010), pp. 1–17, DOI 10.6082/M10R9MJF.
+- **Digital locator:** https://knowledge.uchicago.edu/records/ygded-byp57
+- **Separate focused article:** Asma Sayeed, “Women and Ḥadīth Transmission: Two Case Studies from Mamluk Damascus,” *Studia Islamica* 95 (2002), pp. 71–94.
+- **Stable locator:** https://www.jstor.org/stable/1596142
+- **Use distinction:** Sayeed's article is the focused case study; Berkey's article examines al-Subkī's scholarly network and female transmitters within it. Neither should be mislabeled as the other's work.
 - **Subject:** Zaynab's teachers, hearing of Hadith, permissions from scholars in several regions, later teaching and students.
 - **Proposed use:** Demonstrate scholarly transmission and ijazah networks in Mamluk-era Damascus.
 - **Cautions:** Do not equate a large number of ijazahs with a modern academic qualification. The phrase “a camel-load of ijazahs” is a biographical expression, not a verified modern inventory. Do not say she personally travelled to every city from which an ijazah-giver came. Different digital reproductions/OCRs show variant birth-date readings; use the more securely attested death date 740 AH / 1339 CE, and do not include an exact birth year unless verified against the chosen edition.
 - **Verification:** Collate al-Dhahabi, Ibn Hajar, al-Zirikli and the modern case study; confirm exact name, death date, dates, teacher/student data, hadith titles, edition metadata and page references.
-- **Status:** Primary and secondary locators identified; exact edition and chronology review OPEN.
+- **Evidence status:** UNVERIFIED — Primary and secondary locators identified; exact edition and chronology review OPEN.
 
 ### BIO-C06-05-002 — Fatimah bint Muhammad al-Samarqandiyya
 
@@ -97,7 +101,7 @@
 - **Proposed use:** A woman jurist's scholarly training and participation in Hanafi legal reasoning.
 - **Cautions:** The report about correcting al-Kasani and signatures on fatwas is transmitted through biographical accounts; do not imply that an original signed fatwa has been examined. Do not add exact birth/death years without evidence. Keep the claim that she memorised *Tuhfat al-Fuqaha'* tied to the Hanafi biographical source.
 - **Verification:** Collate al-Qurashi's Arabic entry and edition pages, Ibn al-Hinna'i's entry, Ibn al-'Adim's report as quoted, and Iranica's wording; verify the chain of quotation and context.
-- **Status:** Strong Hanafi biographical locator and academic overview located; full print collation OPEN.
+- **Evidence status:** UNVERIFIED — Strong Hanafi biographical locator and academic overview located; full print collation OPEN.
 
 ### BIO-C06-05-003 — 'A'isha al-Ba'uniyya
 
@@ -116,7 +120,7 @@
 - **Proposed use:** Demonstrate women’s original literary and devotional production beyond Hadith transmission.
 - **Cautions:** Do not turn a scholar's description into a religious ruling. Do not claim she was “the first woman seerah writer” without a separate comparative study. Distinguish her own count of works from the number of extant manuscripts. Do not imply all her works survive.
 - **Verification:** Identify all available critical editions and manuscript records; confirm titles, chronology, self-referential passages and Homerin's references to primary biographies.
-- **Status:** Strong academic and publisher locators identified; manuscript/edition collation OPEN.
+- **Evidence status:** UNVERIFIED — Strong academic and publisher locators identified; manuscript/edition collation OPEN.
 
 ### HIST-C06-05-004 — Why the record is less visible in popular histories
 
@@ -130,7 +134,7 @@
 - **Proposed use:** Distinguish archival survival, biographical selection, informal teaching, institutional opportunities, historiography and modern curricular visibility.
 - **Limit:** No single cause explains all missing names or gaps. Do not state that colonialism alone erased women's scholarship. Do not infer that a woman was uneducated because her works or biography are not extant.
 - **Verification:** Read the relevant academic chapters, note region and century, identify each argument's evidence, and obtain qualified historical review.
-- **Status:** Academic research leads located; chapter/page collation OPEN.
+- **Evidence status:** UNVERIFIED — Academic research leads located; chapter/page collation OPEN.
 
 ---
 
