@@ -181,7 +181,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | C01 — Marriage Preparation | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C02 — Married Life and Responsibilities | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C03 — Parenting | 3 | No manuscript workspace found | 0 / planned | Planned |
-| C04 — Motherhood and Fatherhood | 1 | Chapters 01–02 manuscripts, teacher keys, source registers and 4 SVG visuals committed | 2 / 12 | Initial drafts — review pending |
+| C04 — Motherhood and Fatherhood | 1 | Chapters 01–03 manuscripts, teacher keys, source registers and 6 SVG visuals committed | 3 / 12 | Initial drafts — review pending |
 | C05 — Childhood and Adolescent Tarbiyah | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C06 — Muslim Women | 2 | No manuscript workspace found | 0 / planned | Planned |
 | C07 — Muslim Men | 1 | No manuscript workspace found | 0 / planned | Planned |
@@ -1213,3 +1213,18 @@ Cross-course boundaries: C04 Chapter 04 owns detailed maternal care, pregnancy, 
 Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly and Hadith review, maternal-health/obstetric, perinatal mental-health, family education, safeguarding, service-pathway, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, medical, legal, safeguarding or publication approval is implied.
 
 **Next C04 task:** Chapter 03 — *The Status and Responsibilities of Fathers*. Re-open its exact outline, course architecture, source policy, assessment and safeguarding documents before drafting.
+
+
+### C04 — Chapter 03 initial editorial package committed — 20 December 2026
+
+C04 Chapter 03 — *The Status and Responsibilities of Fathers* — now has an initial five-file Urdu-first package on main: manuscript, separate teacher answer key, preliminary source register, Father Duties Triangle SVG and Father Engagement Calendar SVG. C04 initial drafting progress is **3/12 chapter packages and 6/24 planned SVG visuals**. Chapters 04–12 remain at outline stage.
+
+The manuscript follows the approved scope: (1) father duties as provider, protector and guide; (2) fatherhood recovered through presence, encouragement/du'a and age-appropriate safe play; and (3) the distant/absent-father question, evidence and context, safe re-engagement and community male mentoring. The provider/protector/guide triangle is an ethical teaching framework, not an exhaustive list of Hanafi legal obligations. The ten-hour one-to-one monthly plan is a flexible learning exercise, not a medical/developmental threshold or religious obligation. No guaranteed special effect or prescribed wording for a father's du'a is asserted.
+
+**Research and statistics:** The Government of India's Time Use Survey 2024 reports that among ages 15–59, 21.4% of men and 41% of women participated in unpaid caregiving, with participant averages of 74 and 140 minutes per day respectively. These measure unpaid household caregiving, not father absence. UNDP/Sambodhi's October 2026 urban-care baseline reports self-reported partner caregiving among selected childcare-access groups (82%, 67%, 73% daily) and excludes divorced/separated/widowed respondents from that partner question; it is not a national absent-father statistic. A 2025 qualitative study interviewed ten low-income urban Bengaluru fathers and described work and structural constraints alongside desire for more involvement. A 2026 meta-analysis of 65 studies reports associations between father involvement and young children's social-emotional competence (weighted correlations .10–.22); these are associations, not proof of causation or a recommended minimum number of hours. All limits are recorded in the source register.
+
+**Cross-course boundaries:** C04 Chapter 05 owns detailed father-child emotional connection and daily habits; Chapter 06 owns detailed family financial architecture; Chapter 07 owns shared education roles and school partnerships; C02 Chapter 03 owns husbandhood/qiwamah/nafaqah within its Hanafi marital-law scope; C03 owns child developmental stages; C07 Chapter 05 covers broader husbandhood and C07 Chapter 11 broader male community service. C04 Chapter 03 is fatherhood-specific and focuses on the father-child relationship.
+
+All religious entries remain **UNVERIFIED**. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly/Hadith review, family/child-development, safeguarding, research-methodology, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, safeguarding or publication approval is implied.
+
+**Next C04 task:** Chapter 04 — *Maternal Care and Child Development*. Re-open its exact outline, course architecture, source policy, assessment and safeguarding documents before drafting.
