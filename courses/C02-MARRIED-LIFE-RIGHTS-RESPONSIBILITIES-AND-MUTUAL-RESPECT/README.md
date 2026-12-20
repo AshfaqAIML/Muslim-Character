@@ -45,3 +45,20 @@ The manuscript distinguishes the nikah contract from the daily work of maintaini
 - [Marriage Maintenance Calendar (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-01-MARRIAGE-MAINTENANCE-CALENDAR.svg)
 
 **Production status:** 1/13 initial chapter packages and 2/26 planned SVG visuals. Drafting is not approval or publication.
+
+
+## Chapter 02 — initial editorial package — 20 December 2026
+
+The second initial editorial package has been created for Chapter 02 — *The Mutual Rights of Husband and Wife*. It contains an Urdu-first manuscript, separate teacher answer key, preliminary source register, Mutual Rights Table SVG and Service Pledge Card SVG. It follows the individual outline's three topics: rights listed; Qur'anic balance; and moving from entitlement to service. It preserves the fixed official chapter title and number.
+
+The manuscript treats the outline's rights categories as study headings rather than a complete or independently binding legal schedule. It distinguishes enforceable/obligatory rights from voluntary kindness, and explicitly warns against using ihsan, respect or reconciliation to pressure someone to surrender rights or remain unsafe. Qur'an 2:228 is kept in its divorce/iddah/return context; Qur'an 4:128 is not presented as compulsory reconciliation. Jami' al-Tirmidhi 3895 is a preliminary locator only. Printed-edition collation, Kanz-ul-Iman and tafsir verification, grading comparison and qualified Sunni Hanafi/Ahl-e-Sunnat review remain open. No source is publication-verified.
+
+### Chapter 02 files
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-02-THE-MUTUAL-RIGHTS-OF-HUSBAND-AND-WIFE.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Mutual Rights Table (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-02-MUTUAL-RIGHTS-TABLE.svg)
+- [Service Pledge Card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-02-SERVICE-PLEDGE-CARD.svg)
+
+**Production status:** 2/13 initial chapter packages and 4/26 planned SVG visuals. Drafting is not approval or publication.
