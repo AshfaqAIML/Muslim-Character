@@ -1020,3 +1020,30 @@ Initial five-file Urdu-first package committed for *Maternal Care and Child Deve
 All religious entries remain **UNVERIFIED**. No Hadith grading, fiqh ruling, medical diagnosis, developmental diagnosis, treatment plan, local service entitlement, safeguarding approval, scholarly approval or publication clearance may be represented as completed without documented human review.
 
 **Next C04 drafting task:** Chapter 05 — *Fatherhood, Presence and Emotional Support*. Re-open the exact Chapter 05 outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
+
+
+---
+
+## C04 — Chapter 05 review and source-verification work — 20 December 2026
+
+Initial five-file Urdu-first package committed for *Fatherhood, Presence and Emotional Support*. Before review or publication:
+
+- Collate Sahih al-Bukhari 5997 against the selected printed edition. Verify the Arabic wording, narrator, book/chapter, number in the edition used by the project, translation, route and context. Review the lesson about affection and mercy without implying that every child must accept a kiss or hug.
+- Collate Sahih al-Bukhari 6003. Verify that the two persons named are Usamah ibn Zayd and al-Hasan ibn Ali, and check the Arabic wording, narrator, chain/route, numbering, translation and commentary. Keep this separate from the Fatimah welcome narration.
+- Collate Jami at-Tirmidhi 3872 and record Imam al-Tirmidhi's own “hasan sahih gharib min hadha al-wajh” grading separately from the displayed Darussalam “Sahih” label. Check the route, narrator Aishah, wording and variants in the project's selected printed edition and any relevant Tirmidhi commentary.
+- Collate Sunan Abi Dawud 5217 and compare the narration with Tirmidhi 3872. The online page displays al-Albani's “Sahih” grade; do not attribute that grade to Abu Dawud or present it as unanimous grading. Review the chain, wording and numbering against the selected printed edition.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholar and Hadith specialist review of all four locators, their claim-fit and the limits of the lessons drawn. All Hadith references remain UNVERIFIED until this is documented.
+- Review the manuscript's description of Prophetic tenderness and the daughter-related narration so that the examples are not used to diminish sons, other daughters, or reciprocal family respect. No invented sayings, special rewards or prescribed family ritual may be added.
+- Review the ten-minute daily father-child ritual as an adaptable educational practice, not a scientific minimum, clinical recommendation or religious obligation. C03 Chapter 11 has a fifteen-minute daily child-focused listening practice; keep the scope distinction clear and do not treat either number as a threshold.
+- Review UNICEF Asia-Pacific positive-parenting guidance (20 April 2026) and verify that “warmth with guidance” means affection plus clear, calm, age-appropriate and nonviolent limits; not permissiveness or harsh control.
+- Review the CDC child-led special-play guidance and adapt its young-child/toddler scope carefully. Ensure activities are safe, accessible and led by the child's interests; do not generalise one routine to older children/teens or children with disability.
+- Review UNICEF's child communication guidance about eye level, active listening and reflective listening. Do not require eye contact or use physical level as a rigid rule; account for neurodivergent children, disability, personal space and different communication preferences.
+- Review the WHO-hosted Parenting for Lifelong Health handbook section “Putting things right”. Ensure the father acknowledges his own conduct, listens to the child's feelings, does not demand forgiveness and takes a practical step to prevent repetition. A verbal apology is not a substitute for ending ongoing harm.
+- Review Raising Children Network's parent anger-management guidance and localise referral resources. Distinguish the feeling of anger from harmful reactions such as yelling, humiliation or violence. Repeated loss of control requires appropriate support; protect children and follow local safeguarding/reporting duties.
+- Review bedtime content against the parenting handbook and the 2024 review of sleep-related practices in children aged 1–3. Present a consistent calming sequence as optional and age-sensitive; do not claim one exact timing or adult presence is optimal for every child. Any religious du'a included in a later edition requires separate source authentication and should not be presented as a fixed ritual without evidence.
+- Obtain family/child-development and safeguarding review of consent, touch, body boundaries, forced affection, nonviolent discipline, apology, family forms and older children/teen communication. Do not ask learners to disclose private trauma or family conflict.
+- Complete Urdu/Arabic proofreading, RTL layout, SVG title/description/contrast/alt-text review, educational and editorial review. Keep D-03 and D-04 open pending curriculum-owner decisions.
+
+All Hadith entries remain **UNVERIFIED**. No grading consensus, fiqh ruling, psychological diagnosis, child-development guarantee, legal/safeguarding determination, scholarly approval or publication clearance may be represented as completed without documented human review.
+
+**Next C04 drafting task:** Chapter 06 — *Financial Provision and Household Responsibility*. Re-open the exact Chapter 06 outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
