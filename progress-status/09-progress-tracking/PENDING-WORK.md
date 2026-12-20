@@ -1,3 +1,13 @@
+### C01 — Chapter 07 initial editorial package — 20 December 2026
+
+Chapter 07 — *Expectations and Communication* — now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register and two original accessible SVG visuals (Expectation Alignment Worksheet; Weekly Check-in Agenda). C01 first-draft progress is **7/12 initial packages and 14/24 planned SVG visuals**. The approved three-topic scope is preserved: expectation sheets covering roles, money, family and religious practice; making unspoken rules explicit and documenting compromise kindly; speaker–listener practice, weekly check-in and repair phrases; and the adjustment season, including two family cultures, homesickness and in-law navigation. Exercises are optional and may use fictional examples. Communication tools are modern educational methods, not Prophetic formulas. Coercion, threats and abuse are not treated as ordinary communication problems; safety and qualified support take priority.
+
+All religious leads remain **UNVERIFIED** pending selected printed-source collation, exact Hadith identification/grading if reports are selected, tafsir/sharh and qualified Sunni Hanafi/Ahl-e-Sunnat review. Educational/psychological, safeguarding, current local legal, Urdu/Arabic, editorial and accessibility gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly or publication approval is implied.
+
+**Next C01 task:** Chapter 08 — *Family Involvement and Cultural Practices*. Re-open its exact approved outline and the governing course/source/safeguarding documents before drafting.
+
+---
+
 ### C01 — Chapter 06 initial editorial package — 20 December 2026
 
 Chapter 06 — *Mahr and Financial Responsibilities* — now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register and two original accessible SVG visuals (Mahr Explainer Card; Wedding and First-Year Budget Template). C01 first-draft progress is **6/12 initial packages and 12/24 planned SVG visuals**. The approved three-topic scope is preserved: mahr as the wife's right (including prompt and deferred portions); financial responsibilities (nafaqah, the wife's separate property and earnings, and cooperative arrangements without injustice); and responsible wedding/first-year household budgeting. No fixed mahr minimum/maximum, universal maintenance amount or individual legal/fiqh ruling is asserted. Popular simplicity-related hadith slogans are not quoted as authenticated.
