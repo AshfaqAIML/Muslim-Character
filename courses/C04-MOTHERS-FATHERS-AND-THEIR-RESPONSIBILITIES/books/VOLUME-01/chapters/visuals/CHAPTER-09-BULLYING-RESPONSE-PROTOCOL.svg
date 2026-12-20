@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Bullying کی اطلاع پر والدین اور اسکول کا عملی طریقہ</title>
+  <desc id="desc">بچے کی بات سنیں، فوری خطرہ دیکھیں، ضروری حقائق محفوظ کریں، اسکول کے ذمہ دار فرد سے رابطہ کریں، حفاظتی اقدامات طے کریں اور follow-up کریں۔ تشدد، انتقام یا زبردستی مصالحت کا مشورہ نہیں دیا جاتا۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fc}.heading{font-family:Arial,sans-serif;font-size:32px;font-weight:700;fill:#17233a}
+      .sub{font-family:Arial,sans-serif;font-size:18px;fill:#45536c}
+      .node{fill:#fff;stroke:#496080;stroke-width:2.2}
+      .num{fill:#294a70}
+      .ntext{font-family:Arial,sans-serif;font-size:20px;font-weight:700;fill:#fff}
+      .ntitle{font-family:Arial,sans-serif;font-size:23px;font-weight:700;fill:#1e2b43}
+      .body{font-family:Arial,sans-serif;font-size:17px;fill:#3c4960}
+      .arrow{stroke:#53647c;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .warn{fill:#fff1eb;stroke:#a84d2c;stroke-width:2.4}
+      .wtitle{font-family:Arial,sans-serif;font-size:21px;font-weight:700;fill:#87381e}
+      .wbody{font-family:Arial,sans-serif;font-size:16px;fill:#5b3427}
+      .safe{fill:#eef5ef;stroke:#49715b;stroke-width:2}
+      .stitle{font-family:Arial,sans-serif;font-size:19px;font-weight:700;fill:#284c37}
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#53647c"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="900"/>
+  <text class="heading" x="600" y="60" text-anchor="middle">Bullying کی اطلاع پر والدین اور اسکول کا عملی طریقہ</text>
+  <text class="sub" x="600" y="95" text-anchor="middle">بچے پر الزام نہیں — بالغ افراد حفاظت اور مناسب کارروائی کے ذمہ دار ہیں</text>
+
+  <rect class="node" x="95" y="145" width="500" height="105" rx="16"/>
+  <circle class="num" cx="145" cy="197" r="25"/><text class="ntext" x="145" y="204" text-anchor="middle">۱</text>
+  <text class="ntitle" x="555" y="185" text-anchor="end">پرسکون انداز میں سنیں</text>
+  <text class="body" x="555" y="218" text-anchor="end">یقین دلائیں: بتانا درست تھا؛ یہ بچے کی غلطی نہیں۔</text>
+
+  <path class="arrow" d="M345 252 L345 284" marker-end="url(#arr)"/>
+  <rect class="node" x="95" y="295" width="500" height="105" rx="16"/>
+  <circle class="num" cx="145" cy="347" r="25"/><text class="ntext" x="145" y="354" text-anchor="middle">۲</text>
+  <text class="ntitle" x="555" y="335" text-anchor="end">فوری حفاظت دیکھیں</text>
+  <text class="body" x="555" y="368" text-anchor="end">چوٹ، دھمکی، بلیک میل، بدسلوکی یا فوری خطرہ؟</text>
+
+  <path class="arrow" d="M345 402 L345 434" marker-end="url(#arr)"/>
+  <rect class="node" x="95" y="445" width="500" height="105" rx="16"/>
+  <circle class="num" cx="145" cy="497" r="25"/><text class="ntext" x="145" y="504" text-anchor="middle">۳</text>
+  <text class="ntitle" x="555" y="485" text-anchor="end">ضروری حقائق محفوظ کریں</text>
+  <text class="body" x="555" y="518" text-anchor="end">تاریخ، جگہ، واقعہ اور متعلقہ پیغام نجی طور پر محفوظ رکھیں۔</text>
+
+  <path class="arrow" d="M345 552 L345 584" marker-end="url(#arr)"/>
+  <rect class="node" x="95" y="595" width="500" height="105" rx="16"/>
+  <circle class="num" cx="145" cy="647" r="25"/><text class="ntext" x="145" y="654" text-anchor="middle">۴</text>
+  <text class="ntitle" x="555" y="635" text-anchor="end">اسکول کے ذمہ دار سے رابطہ</text>
+  <text class="body" x="555" y="668" text-anchor="end">استاد، کونسلر، سربراہ یا safeguarding ذمہ دار۔</text>
+
+  <path class="arrow" d="M345 702 L345 734" marker-end="url(#arr)"/>
+  <rect class="node" x="95" y="745" width="500" height="105" rx="16"/>
+  <circle class="num" cx="145" cy="797" r="25"/><text class="ntext" x="145" y="804" text-anchor="middle">۵</text>
+  <text class="ntitle" x="555" y="785" text-anchor="end">تحفظ اور follow-up</text>
+  <text class="body" x="555" y="818" text-anchor="end">ذمہ دار فرد، حفاظتی اقدام اور دوبارہ جائزے کی تاریخ طے کریں۔</text>
+
+  <rect class="warn" x="675" y="150" width="430" height="260" rx="18"/>
+  <text class="wtitle" x="890" y="198" text-anchor="middle">فوری خطرہ ہو تو</text>
+  <text class="wbody" x="890" y="240" text-anchor="middle">بچے کو محفوظ جگہ پہنچائیں۔</text>
+  <text class="wbody" x="890" y="274" text-anchor="middle">مقامی ہنگامی، طبی یا حفاظتی مدد لیں۔</text>
+  <text class="wbody" x="890" y="308" text-anchor="middle">اسکول کی معمول کی کارروائی کا انتظار نہ کریں۔</text>
+  <text class="wbody" x="890" y="352" text-anchor="middle">بچے سے بار بار تفتیش نہ کریں۔</text>
+  <text class="wtitle" x="890" y="384" text-anchor="middle">حفاظت پہلے</text>
+
+  <rect class="safe" x="675" y="455" width="430" height="250" rx="18"/>
+  <text class="stitle" x="890" y="500" text-anchor="middle">جن کاموں سے بچیں</text>
+  <text class="body" x="890" y="545" text-anchor="middle">انتقامی تشدد یا “واپس مارنے” کی تلقین</text>
+  <text class="body" x="890" y="582" text-anchor="middle">زبردستی آمنے سامنے صلح یا معافی</text>
+  <text class="body" x="890" y="619" text-anchor="middle">نجی مواد کو عوامی طور پر پھیلانا</text>
+  <text class="body" x="890" y="656" text-anchor="middle">بچے کو قصوروار یا شرمندہ کرنا</text>
+
+  <text class="sub" x="890" y="770" text-anchor="middle">اسکول کی تحریری پالیسی اور مقامی</text>
+  <text class="sub" x="890" y="800" text-anchor="middle">safeguarding طریقۂ کار کی پیروی کریں۔</text>
+  <text class="sub" x="600" y="885" text-anchor="middle">تعلیمی خاکہ — ہر سنگین واقعے پر مدد دیں؛ bullying کا لیبل ثابت ہونے کا انتظار نہ کریں۔</text>
+</svg>
