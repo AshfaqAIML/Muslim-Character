@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Household Finance Map</title>
+<desc id="desc">An accessible flow diagram showing personal ownership, agreed shared expenses, savings, debt review, and charity as separate parts of a household finance meeting.</desc>
+<rect width="1200" height="760" rx="28" fill="#f7f5ef"/>
+<text x="600" y="65" text-anchor="middle" font-size="34" font-family="sans-serif" font-weight="700" fill="#202b38">HOUSEHOLD FINANCE MAP</text>
+<text x="600" y="105" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#435466">A practical model — not a mandatory religious formula</text>
+<rect x="390" y="145" width="420" height="90" rx="18" fill="#dce8f2" stroke="#34546f" stroke-width="3"/>
+<text x="600" y="182" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="700" fill="#20384c">MONEY MEETING</text>
+<text x="600" y="211" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#20384c">Consent • clarity • no coercion</text>
+<path d="M600 235 V275 M180 275 H1020 M180 275 V310 M460 275 V310 M740 275 V310 M1020 275 V310" fill="none" stroke="#526779" stroke-width="4"/>
+<g font-family="sans-serif" text-anchor="middle">
+<rect x="55" y="310" width="250" height="145" rx="16" fill="#e8e2f4" stroke="#66518c" stroke-width="3"/>
+<text x="180" y="350" font-size="22" font-weight="700" fill="#35274d">PERSONAL</text><text x="180" y="382" font-size="18" fill="#35274d">Each person's</text><text x="180" y="408" font-size="18" fill="#35274d">own property</text>
+<rect x="335" y="310" width="250" height="145" rx="16" fill="#dceee3" stroke="#3e7655" stroke-width="3"/>
+<text x="460" y="350" font-size="22" font-weight="700" fill="#234832">SHARED COSTS</text><text x="460" y="382" font-size="18" fill="#234832">Agreed household</text><text x="460" y="408" font-size="18" fill="#234832">contributions</text>
+<rect x="615" y="310" width="250" height="145" rx="16" fill="#f8e8ce" stroke="#95652d" stroke-width="3"/>
+<text x="740" y="350" font-size="22" font-weight="700" fill="#593b1b">SAVINGS</text><text x="740" y="382" font-size="18" fill="#593b1b">Emergency reserve</text><text x="740" y="408" font-size="18" fill="#593b1b">and goals</text>
+<rect x="895" y="310" width="250" height="145" rx="16" fill="#f1dddd" stroke="#914b4b" stroke-width="3"/>
+<text x="1020" y="350" font-size="22" font-weight="700" fill="#5c2929">DEBT</text><text x="1020" y="382" font-size="18" fill="#5c2929">Terms, due dates</text><text x="1020" y="408" font-size="18" fill="#5c2929">and repayment plan</text>
+</g>
+<path d="M460 455 V500 H600 V530 M740 455 V500 H600" fill="none" stroke="#526779" stroke-width="4"/>
+<rect x="365" y="530" width="470" height="105" rx="18" fill="#e4e8d7" stroke="#657448" stroke-width="3"/>
+<text x="600" y="572" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="700" fill="#354022">CHARITY &amp; REVIEW</text>
+<text x="600" y="605" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#354022">Zakat calculation • sadaqah • next meeting</text>
+<text x="600" y="700" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#435466">Protect ownership. Agree shared expenses. Keep records safely.</text>
+</svg>
