@@ -181,7 +181,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | C01 — Marriage Preparation | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C02 — Married Life and Responsibilities | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C03 — Parenting | 3 | No manuscript workspace found | 0 / planned | Planned |
-| C04 — Motherhood and Fatherhood | 1 | Chapters 01–07 manuscripts, separate teacher keys, preliminary source registers and 14 original SVG visuals committed | 7 / 12 | Initial drafts — review pending |
+| C04 — Motherhood and Fatherhood | 1 | Chapters 01–08 manuscripts, separate teacher keys, preliminary source registers and 16 original SVG visuals committed | 8 / 12 | Initial drafts — review pending |
 | C05 — Childhood and Adolescent Tarbiyah | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C06 — Muslim Women | 2 | No manuscript workspace found | 0 / planned | Planned |
 | C07 — Muslim Men | 1 | No manuscript workspace found | 0 / planned | Planned |
@@ -1298,3 +1298,22 @@ Cross-course boundaries remain explicit: C03 owns the child's age/stage learning
 All scholarly/Hadith, family-education, school/teacher, Indian/J&K education-law, safeguarding, inclusion, Urdu/Arabic, editorial and SVG accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, safeguarding or publication approval is implied.
 
 **Next C04 task:** Chapter 08 — *Family Decision-Making*. Re-open its exact outline and the governing course/source/assessment/editorial/safeguarding documents before drafting.
+
+
+### C04 — Chapter 08 initial editorial package committed — 20 December 2026
+
+Chapter 08 — *Family Decision-Making* — now has an initial five-file Urdu-first package on `main`: manuscript, separate teacher answer key, preliminary source register, Shura Circle Diagram SVG and Family Meeting Agenda SVG. C04 initial drafting progress is **8/12 chapter packages and 16/24 planned SVG visuals**. Chapters 09–12 remain at outline stage.
+
+The package follows the exact approved three-topic outline: (1) family shura as a home culture, parents' private counsel followed by an appropriate family circle, and decisions communicated with reasons; (2) age-appropriate consultation with children, choices within legitimate boundaries and disagreement expressed with adab; and (3) merciful handling of deadlocks, consultation with a suitably qualified trusted adviser and return to verified Qur'anic/Sunnah guidance.
+
+**Editorial and safeguarding qualifications:** Shura is not reduced to voting or majority rule; it cannot cancel individual rights, consent, privacy, safety or established religious duties. Children's views are heard according to maturity, understanding, communication needs and the effect of the decision, without making children mediators for parental disputes or responsible for adult marital/financial burdens. The outline's tie-breaker topic is not converted into a gender-exclusive or universal legal/fiqh rule. Trusted advisers must be competent, impartial, safe and appropriate to the issue. In abuse, coercion, threats or unsafe power imbalance, safety and independent appropriate support take priority over joint mediation.
+
+Qur'anic research locators include 42:38, 3:159, 2:233 and 31:13–19. The manuscript preserves the specific contexts of these passages: 2:233 is not generalised beyond the nursing/weaning and parental-consultation context. Sahih al-Bukhari 7390 is recorded as an Istikhara research locator; it is not used to claim that dreams are required or that Istikhara replaces facts, shura, professional advice or responsibility. All religious sources remain **UNVERIFIED** pending selected printed-source collation, tafsir/sharh, exact Hadith wording/route/numbering, translation and qualified Sunni Hanafi/Ahl-e-Sunnat review.
+
+UNCRC Article 12 and UNICEF child-friendly materials are contextual educational/rights sources, not Islamic primary evidence or individual legal advice. Local legal applications, especially decisions involving custody, guardianship, medical consent or family disputes, require qualified local advice. No individual legal ruling is issued.
+
+Cross-course boundaries remain clear: C04 Chapter 07 owns teaching-role allocation and school partnership; Chapter 09 owns detailed child difficulty support and professional-help pathways; Chapter 06 owns family financial architecture; C03 retains the child's developmental and age/stage learning journey. C04 Chapter 08 owns the broader family decision process.
+
+All scholarly/Tafsir/Hadith, family education/child participation, safeguarding, relevant legal/professional, Urdu/Arabic, editorial and SVG accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, safeguarding or publication approval is implied.
+
+**Next C04 task:** Chapter 09 — *Supporting Children Through Difficulties*. Re-open its exact outline and the governing course/source/assessment/editorial/safeguarding documents before drafting.
