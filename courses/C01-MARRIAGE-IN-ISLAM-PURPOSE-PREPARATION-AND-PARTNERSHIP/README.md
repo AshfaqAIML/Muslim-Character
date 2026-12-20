@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C01
 
-This is the C01 course architecture and manuscript workspace. Chapters 01–08 have initial Urdu-first editorial packages; all scholarly, educational, legal/safeguarding, editorial and publication review gates remain open. Drafting does not imply approval.
+This is the C01 course architecture and manuscript workspace. Chapters 01–09 have initial Urdu-first editorial packages; all scholarly, educational, legal/safeguarding, editorial and publication review gates remain open. Drafting does not imply approval.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the C01 course architecture and manuscript workspace. Chapters 01–08 h
 - Core textbook: *Marriage in Islam: Choosing, Preparing and Building a Faithful Partnership*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 16+ · Prerequisites: A02, A03, B01
-- Status: **Chapters 01–08 initial packages drafted; 4 chapters planned; all review gates open**
+- Status: **Chapters 01–09 initial packages drafted; 3 chapters planned; all review gates open**
 
 ## How to write a chapter here
 
@@ -106,3 +106,16 @@ Chapter 08 — *Family Involvement and Cultural Practices* — has an initial fi
 - [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
 - [Family Boundary Map (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-08-FAMILY-BOUNDARY-MAP.svg)
 - [Wedding Culture Audit Checklist (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-08-WEDDING-CULTURE-AUDIT-CHECKLIST.svg)
+
+
+## Chapter 09 production record — 20 December 2026
+
+Chapter 09 — *Premarital Conversations* — now has an initial five-file Urdu-first editorial package: manuscript, separate teacher answer key, preliminary source register, Premarital Conversation Checklist SVG and Conversation Outcome Guide SVG. It preserves the approved three-topic scope: essential conversations about children, finances, religion, location, education/work, family obligations and health; hard-conversation skills including a respectful opening, a safe time-out, curiosity and written follow-up; and the careful use of outcomes through green, amber and red indicators, personal deal-breakers and appropriate counselling. The indicators are educational prompts, not diagnoses or legal/religious categories. The communication tools are modern educational methods, not Prophetic formulas. Coercion, threats, violence and exploitation are not treated as ordinary communication problems; safety and qualified support take priority. Exercises are optional and may use fictional cases. All source leads remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, Hadith (if selected), medical, educational/psychological, safeguarding, current local legal, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly or publication approval is implied.
+
+### Chapter 09 files
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-09-PREMARITAL-CONVERSATIONS.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Premarital Conversation Checklist (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-09-PREMARITAL-CONVERSATION-CHECKLIST.svg)
+- [Conversation Outcome Guide (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-09-CONVERSATION-OUTCOME-GUIDE.svg)
