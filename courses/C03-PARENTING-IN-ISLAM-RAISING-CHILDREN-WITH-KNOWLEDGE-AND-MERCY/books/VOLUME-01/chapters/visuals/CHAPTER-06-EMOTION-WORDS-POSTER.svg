@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" role="img" aria-labelledby="title desc">
+  <title id="title">احساسات کے نام اور محفوظ ردِعمل</title>
+  <desc id="desc">بچوں کے لیے چھ بنیادی احساسات اور بالغ کے جواب کے تین مراحل: احساس دیکھیں، نام دیں، اور محفوظ حد یا مدد پیش کریں۔ تمام احساسات سنے جا سکتے ہیں، مگر نقصان دہ عمل روکا جاتا ہے۔</desc>
+  <rect width="1200" height="840" rx="28" fill="#f7f5ef"/>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#27343b">
+    <text x="600" y="76" text-anchor="middle" font-size="38" font-weight="700">احساسات کے نام اور محفوظ ردِعمل</text>
+    <text x="600" y="120" text-anchor="middle" font-size="22">بچے کے احساس کو سنیں؛ نقصان دہ عمل پر حد قائم رکھیں</text>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <rect x="70" y="175" width="320" height="170" rx="22" fill="#fff" stroke="#6e9b83" stroke-width="3"/>
+    <circle cx="230" cy="230" r="34" fill="#dceee1"/>
+    <text x="230" y="242" font-size="30" fill="#315e42">☺</text>
+    <text x="230" y="300" font-size="31" font-weight="700" fill="#315e42">خوشی</text>
+    <text x="230" y="329" font-size="17" fill="#52675a">میں خوش ہوں</text>
+    <rect x="440" y="175" width="320" height="170" rx="22" fill="#fff" stroke="#7798b3" stroke-width="3"/>
+    <circle cx="600" cy="230" r="34" fill="#e2edf7"/>
+    <text x="600" y="242" font-size="30" fill="#345776">☹</text>
+    <text x="600" y="300" font-size="31" font-weight="700" fill="#345776">اداسی</text>
+    <text x="600" y="329" font-size="17" fill="#52677b">میرا دل اداس ہے</text>
+    <rect x="810" y="175" width="320" height="170" rx="22" fill="#fff" stroke="#b68b65" stroke-width="3"/>
+    <circle cx="970" cy="230" r="34" fill="#f8eadc"/>
+    <text x="970" y="242" font-size="30" fill="#80512f">!</text>
+    <text x="970" y="300" font-size="31" font-weight="700" fill="#80512f">خوف</text>
+    <text x="970" y="329" font-size="17" fill="#795b44">مجھے ڈر لگ رہا ہے</text>
+    <rect x="70" y="380" width="320" height="170" rx="22" fill="#fff" stroke="#bb7777" stroke-width="3"/>
+    <circle cx="230" cy="435" r="34" fill="#f8e2e2"/>
+    <text x="230" y="447" font-size="30" fill="#8b4444">↗</text>
+    <text x="230" y="505" font-size="31" font-weight="700" fill="#8b4444">غصہ</text>
+    <text x="230" y="534" font-size="17" fill="#805757">میں ناراض ہوں</text>
+    <rect x="440" y="380" width="320" height="170" rx="22" fill="#fff" stroke="#a18aaf" stroke-width="3"/>
+    <circle cx="600" cy="435" r="34" fill="#eee7f2"/>
+    <text x="600" y="447" font-size="30" fill="#644d70">?</text>
+    <text x="600" y="505" font-size="31" font-weight="700" fill="#644d70">الجھن</text>
+    <text x="600" y="534" font-size="17" fill="#6b5d74">مجھے سمجھ نہیں آ رہی</text>
+    <rect x="810" y="380" width="320" height="170" rx="22" fill="#fff" stroke="#b49b5c" stroke-width="3"/>
+    <circle cx="970" cy="435" r="34" fill="#f5efdb"/>
+    <text x="970" y="447" font-size="30" fill="#776326">…</text>
+    <text x="970" y="505" font-size="31" font-weight="700" fill="#776326">مایوسی</text>
+    <text x="970" y="534" font-size="17" fill="#786b45">میری کوشش کامیاب نہیں ہوئی</text>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <rect x="70" y="610" width="320" height="130" rx="20" fill="#e4eee7" stroke="#648572" stroke-width="2"/>
+    <text x="230" y="660" font-size="27" font-weight="700" fill="#31543f">1 — دیکھیں</text>
+    <text x="230" y="700" font-size="19" fill="#42594b">کیا محسوس ہو رہا ہے؟</text>
+    <rect x="440" y="610" width="320" height="130" rx="20" fill="#e5edf4" stroke="#718ca2" stroke-width="2"/>
+    <text x="600" y="660" font-size="27" font-weight="700" fill="#36536c">2 — نام دیں</text>
+    <text x="600" y="700" font-size="19" fill="#4e6274">سادہ اور نرم الفاظ</text>
+    <rect x="810" y="610" width="320" height="130" rx="20" fill="#f5e9dd" stroke="#b28a63" stroke-width="2"/>
+    <text x="970" y="660" font-size="27" font-weight="700" fill="#76502d">3 — مدد دیں</text>
+    <text x="970" y="700" font-size="19" fill="#795f43">حفاظت، حد یا حل</text>
+  </g>
+  <text x="600" y="790" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="20" fill="#4d5e64">ہر احساس سنا جا سکتا ہے؛ ہر عمل کی اجازت نہیں۔</text>
+</svg>
