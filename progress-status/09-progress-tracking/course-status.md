@@ -1680,3 +1680,10 @@ The package follows the approved three-topic structure: (1) the duty of protecti
 All legal, safeguarding, medical/clinical, trauma-informed, educational, scholarly, India/J&K service, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No legal, clinical, scholarly, institutional, educational or publication approval is implied.
 
 **Next C05 phase:** Full source collation and qualified legal, safeguarding, scholarly, educational, clinical, Urdu/Arabic, editorial and accessibility reviews; resolve D-03/D-04 and all production gates before publication.
+
+
+### D01 — Chapter 01 initial editorial package — 20 December 2026
+
+D01 — *The Islamic Worldview and Modern Life*, Chapter 01 — *What Is a Worldview?* — now has an initial five-file Urdu-first editorial package committed in Volume I: manuscript, separate teacher answer key, preliminary source and verification register, Worldview Lens Diagram SVG and Worldview Self-Diagnosis Worksheet SVG. Initial draft progress: **1/12 manuscripts, 1/12 answer keys, 1/12 source registers and 2/24 SVG visuals**. The package follows the official three-topic outline: (1) what a worldview is; (2) diagnosing one's lens through family, media, education and consistency between beliefs and life; and (3) describing before judging and comparing fairly. The practical activity is a private, one-page worldview self-diagnosis.
+
+No Qur'anic or Hadith wording is quoted. Course-level Qur'anic and Hadith references and classical works are research leads only. All source entries remain UNVERIFIED pending selected printed Mushaf/translation and scholarly editions, contextual collation and qualified human review. The manuscript does not claim scholarly, educational, editorial, safeguarding or publication approval. D-03 and D-04 remain curriculum-owner decisions. Urdu proofreading, accessibility testing and all review gates remain open.
