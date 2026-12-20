@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">تربیہ کا راستہ: سمجھیں، تعلق قائم کریں، سکھائیں، رہنمائی کریں</title>
+<desc id="desc">چار مرحلوں کا غیر تصویری تعلیمی خاکہ۔ پہلا مرحلہ بچے کی عمر، مزاج، صلاحیت اور حالات کو سمجھنا ہے۔ دوسرا اعتماد اور احترام کا تعلق قائم کرنا ہے۔ تیسرا درست اور عمر کے مطابق تعلیم دینا ہے۔ چوتھا مشق، حدود اور مناسب مدد سے رہنمائی کرنا ہے۔ نیچے یاددہانی ہے کہ یہ مسلسل عمل ہے اور ضرورت پر پہلے مرحلے کی طرف واپس آئیں۔</desc>
+<defs><style>
+.bg{fill:#f7f8fc}.h{font-family:Arial,sans-serif;font-size:34px;font-weight:700;fill:#19263d}.sub{font-family:Arial,sans-serif;font-size:18px;fill:#4a5870}
+.card{fill:#fff;stroke:#476788;stroke-width:2.3}.num{font-family:Arial,sans-serif;font-size:25px;font-weight:700;fill:#234967}.title{font-family:Arial,sans-serif;font-size:25px;font-weight:700;fill:#21364f}.body{font-family:Arial,sans-serif;font-size:17px;fill:#40536b}
+.core{fill:#eaf2fb;stroke:#3d6486;stroke-width:2.5}.ct{font-family:Arial,sans-serif;font-size:21px;font-weight:700;fill:#1c3b58}.cb{font-family:Arial,sans-serif;font-size:16px;fill:#344c65}
+.arrow{stroke:#536d87;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style></defs>
+<rect class="bg" width="1200" height="900"/>
+<text class="h" x="600" y="62" text-anchor="middle">تربیہ کا راستہ</text>
+<text class="sub" x="600" y="100" text-anchor="middle">سمجھیں ← تعلق قائم کریں ← سکھائیں ← رہنمائی کریں</text>
+
+<rect class="card" x="80" y="155" width="470" height="230" rx="24"/>
+<text class="num" x="315" y="205" text-anchor="middle">مرحلہ ۱</text>
+<text class="title" x="315" y="250" text-anchor="middle">سمجھیں</text>
+<text class="body" x="315" y="295" text-anchor="middle">عمر، مزاج اور صلاحیت دیکھیں</text>
+<text class="body" x="315" y="330" text-anchor="middle">بچے کی بات اور حالات سنیں</text>
+<text class="body" x="315" y="365" text-anchor="middle">اندازے کے بجائے سوال کریں</text>
+
+<rect class="card" x="650" y="155" width="470" height="230" rx="24"/>
+<text class="num" x="885" y="205" text-anchor="middle">مرحلہ ۲</text>
+<text class="title" x="885" y="250" text-anchor="middle">تعلق قائم کریں</text>
+<text class="body" x="885" y="295" text-anchor="middle">اعتماد اور احترام دکھائیں</text>
+<text class="body" x="885" y="330" text-anchor="middle">محفوظ گفتگو کا موقع دیں</text>
+<text class="body" x="885" y="365" text-anchor="middle">حدود کے ساتھ ساتھ سنیں</text>
+
+<path class="arrow" d="M550 270 H630 M615 255 L630 270 L615 285"/>
+<path class="arrow" d="M885 385 V440 H600 V470 M585 455 L600 470 L615 455"/>
+<path class="arrow" d="M315 385 V440 H600"/>
+
+<rect class="card" x="80" y="485" width="470" height="220" rx="24"/>
+<text class="num" x="315" y="535" text-anchor="middle">مرحلہ ۳</text>
+<text class="title" x="315" y="580" text-anchor="middle">سکھائیں</text>
+<text class="body" x="315" y="625" text-anchor="middle">درست اور عمر کے مطابق علم</text>
+<text class="body" x="315" y="660" text-anchor="middle">مثال، گفتگو اور عملی مشق</text>
+
+<rect class="card" x="650" y="485" width="470" height="220" rx="24"/>
+<text class="num" x="885" y="535" text-anchor="middle">مرحلہ ۴</text>
+<text class="title" x="885" y="580" text-anchor="middle">رہنمائی کریں</text>
+<text class="body" x="885" y="625" text-anchor="middle">مناسب حد، مشق اور مدد</text>
+<text class="body" x="885" y="660" text-anchor="middle">پیش رفت دیکھیں، طریقہ بدلیں</text>
+
+<path class="arrow" d="M550 595 H630 M615 580 L630 595 L615 610"/>
+
+<rect class="core" x="110" y="755" width="980" height="75" rx="20"/>
+<text class="ct" x="600" y="787" text-anchor="middle">تربیہ ایک مسلسل عمل ہے، سیدھی لکیر نہیں</text>
+<text class="cb" x="600" y="815" text-anchor="middle">ضرورت ہو تو دوبارہ سمجھنے اور تعلق قائم کرنے کے مرحلے پر آئیں</text>
+</svg>
