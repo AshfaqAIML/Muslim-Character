@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+<title id="title">گھر کے بچے حقوق کا جائزہ</title>
+<desc id="desc">گھر کے ماحول کے جائزے کے لیے ایک غیر تصویری چیک لسٹ، ہر حق کے سامنے موجود ہے، بہتری درکار ہے یا لاگو نہیں کا خانہ۔</desc>
+<rect x="24" y="24" width="1152" height="812" rx="28" fill="#fff" stroke="#334155" stroke-width="3"/>
+<text x="600" y="82" text-anchor="middle" font-size="37" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#0f172a">گھر کے حقوق کا جائزہ</text>
+<text x="600" y="120" text-anchor="middle" font-size="19" font-family="Noto Sans, sans-serif" fill="#475569">Home Child-Rights Audit · Private and optional</text>
+<rect x="72" y="155" width="1056" height="70" rx="12" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="1045" y="198" text-anchor="end" font-size="23" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#0f172a">جائزے کا پہلو</text>
+<text x="620" y="198" text-anchor="middle" font-size="18" font-family="Noto Sans, sans-serif" fill="#0f172a">موجود ہے</text>
+<text x="390" y="198" text-anchor="middle" font-size="18" font-family="Noto Sans, sans-serif" fill="#0f172a">بہتری درکار</text>
+<text x="160" y="198" text-anchor="middle" font-size="18" font-family="Noto Sans, sans-serif" fill="#0f172a">لاگو نہیں</text>
+<g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="22" fill="#0f172a">
+<text x="1045" y="282" text-anchor="end">شناخت، نام اور معلومات میں دیانت</text>
+<text x="1045" y="357" text-anchor="end">ضروریات اور مناسب نگہداشت</text>
+<text x="1045" y="432" text-anchor="end">تعلیم اور سیکھنے کے مواقع</text>
+<text x="1045" y="507" text-anchor="end">عزت سے گفتگو اور عدمِ تذلیل</text>
+<text x="1045" y="582" text-anchor="end">ہر بچے کی ضرورت کے مطابق توجہ</text>
+<text x="1045" y="657" text-anchor="end">جسمانی، جذباتی اور ڈیجیٹل تحفظ</text>
+<text x="1045" y="732" text-anchor="end">عمر کے مطابق بات سننے کا موقع</text>
+</g>
+<g fill="none" stroke="#94a3b8" stroke-width="2">
+<path d="M72 237 H1128 M72 312 H1128 M72 387 H1128 M72 462 H1128 M72 537 H1128 M72 612 H1128 M72 687 H1128 M72 762 H1128"/>
+<path d="M270 225 V762 M505 225 V762 M735 225 V762"/>
+</g>
+<g fill="none" stroke="#475569" stroke-width="2">
+<rect x="145" y="256" width="28" height="28" rx="4"/><rect x="375" y="256" width="28" height="28" rx="4"/><rect x="605" y="256" width="28" height="28" rx="4"/>
+<rect x="145" y="331" width="28" height="28" rx="4"/><rect x="375" y="331" width="28" height="28" rx="4"/><rect x="605" y="331" width="28" height="28" rx="4"/>
+<rect x="145" y="406" width="28" height="28" rx="4"/><rect x="375" y="406" width="28" height="28" rx="4"/><rect x="605" y="406" width="28" height="28" rx="4"/>
+<rect x="145" y="481" width="28" height="28" rx="4"/><rect x="375" y="481" width="28" height="28" rx="4"/><rect x="605" y="481" width="28" height="28" rx="4"/>
+<rect x="145" y="556" width="28" height="28" rx="4"/><rect x="375" y="556" width="28" height="28" rx="4"/><rect x="605" y="556" width="28" height="28" rx="4"/>
+<rect x="145" y="631" width="28" height="28" rx="4"/><rect x="375" y="631" width="28" height="28" rx="4"/><rect x="605" y="631" width="28" height="28" rx="4"/>
+<rect x="145" y="706" width="28" height="28" rx="4"/><rect x="375" y="706" width="28" height="28" rx="4"/><rect x="605" y="706" width="28" height="28" rx="4"/>
+</g>
+<text x="600" y="805" text-anchor="middle" font-size="16" font-family="Noto Sans, sans-serif" fill="#475569">No names or private family/medical information required · Choose two practical improvements</text>
+</svg>
