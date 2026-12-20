@@ -872,3 +872,22 @@ Initial five-file Urdu-first package committed for *Parents as Role Models*. Bef
 - Complete Urdu/Arabic proofreading, RTL layout, SVG accessibility/contrast, educational, scholarly, editorial and safeguarding review. Keep D-03 and D-04 open until curriculum-owner decisions.
 
 All Qur'anic/Hadith entries remain **UNVERIFIED**. No scholarly approval, psychological conclusion, legal ruling, safeguarding sign-off or publication clearance may be represented as complete without documented human review.
+
+
+## C03 — Chapter 16 review and source-verification work — 20 December 2026
+
+Initial five-file Urdu-first package committed for *Partnership Between Parents*. Before review or publication:
+
+- Verify Qur'an 2:233, 17:23–24, 25:74, 31:13–19, 46:15 and 66:6 against the selected printed Mushaf, approved translation and tafsir. Record exact Arabic, translator/edition, contextual interpretation and claim-fit. Do not convert these verses into a modern parenting contract or meeting procedure without qualified interpretation.
+- No specific Hadith text is presently quoted. Decide whether an exact report is necessary; if included, collate full text, narrator, chain, selected printed edition, kitab/bab, edition-specific number, grading/authority, commentary and claim-fit. No weak/fabricated report.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat review of the religious framing of mutual responsibility, consultation, family conduct and each Qur'anic research lead. Distinguish ethical advice from a fiqh ruling or legal marital agreement.
+- Review Zhang & Wu, “Constructive Interparental Conflict and Children's Outcomes: A Systematic Research Synthesis,” *Journal of Marital and Family Therapy* 52(2), e70135, April 2026, DOI 10.1111/jmft.70135 (23 peer-reviewed quantitative studies from 2015–2025). Check full methods, sample/population diversity, heterogeneity, moderators and limitations. Preserve association language; do not imply causal certainty or recommend exposing children to frightening/intense conflict.
+- Review AAP's “Supporting Children, Adolescents, and Families Experiencing Separation and Divorce: Clinical Report,” published online 16 November 2026, DOI 10.1542/peds.2026-079372. This source concerns separation/divorce specifically; do not generalise legal, custody or relationship recommendations to all married households or to J&K law.
+- Review UNICEF/Belize *The Art of Parenting: Training Guide*, section on parental conflict management (printed pp. 145–146), retaining its Belize programme context and the age of the underlying guide. Its advice to hold heated conversations privately must never be used to hide abuse, threats, coercion or child-safety concerns.
+- Review UNICEF Asia-Pacific “Positive parenting vs. Strict parenting” (20 April 2026) for its parent-facing explanation of shared parenting, calm rules and modelling. Record source limits and regional context.
+- Obtain qualified family/clinical, educational and safeguarding review of “united front”, “never undermining”, extended-family boundaries, ordinary disagreement and visible repair. Explain that unity means child-centred cooperation, not blind agreement or concealment of harm.
+- Joint meetings, mediation or reconciliation must not be presented as mandatory where fear, coercion, violence, abuse or immediate danger makes contact unsafe. Protect the child; do not make the child a messenger, spy, mediator, loyalty-test subject, emotional caretaker or keeper of unsafe secrets.
+- Review the Parenting Covenant and monthly meeting agenda for disability/neurodiversity, literacy, work schedules, family diversity, separated/kinship/guardian care and economic variation. They are voluntary educational tools, not legal agreements, religious formulas or a test of parental worth.
+- Complete Urdu/Arabic proofreading, RTL layout, SVG accessibility/contrast, educational review, safeguarding review, editorial and qualified scholarly review. Keep D-03 and D-04 open until curriculum-owner decisions.
+
+All religious entries remain **UNVERIFIED**. No fiqh ruling, legal opinion, clinical conclusion, safeguarding approval, scholarly approval or publication clearance may be represented as verified without documented human review.
