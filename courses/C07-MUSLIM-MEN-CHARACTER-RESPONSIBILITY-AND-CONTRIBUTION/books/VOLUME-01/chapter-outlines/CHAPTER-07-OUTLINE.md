@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 7
 - **Target Learner:** 13+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file draft package committed — reviews pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial five-file draft package committed.** The Urdu-first manuscript, teacher answer key, preliminary source register and two original SVGs are in the course workspace. Source collation and all scholarly, educational, safeguarding, language, editorial and accessibility reviews remain pending. Nothing on this page is publication-approved.
 
 ## Chapter Purpose
 
@@ -70,7 +70,7 @@ Chapter-specific reports must carry collection, book/chapter, number, wording an
 
 Course-level scholars and reading from the Master Curriculum Catalogue: Abu Hanifa, al-Ghazali, al-Nawawi, Shah Waliullah, Ibn Hajar and Imam Ahmad Raza Khan.; *Riyad al-Salihin*, *Al-Adab al-Mufrad*, *Bidayat al-Hidaya* and selected Hanafi family and commercial jurisprudence..
 
-The manuscript writer must verify editions and page numbers against printed sources before citation. Internet quotations alone do not qualify.
+The manuscript writer must verify editions and page numbers against printed sources before citation. Internet quotations alone do not qualify. Chapter 07's preliminary register includes a chapter-specific research lead to Qur'an 2:275–279 for the riba topic; this is not a new course-level anchor or a verified citation.
 
 ## Visual Resources
 
@@ -89,12 +89,13 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first draft committed
+- Source collation: Preliminary register created; printed-edition collation pending
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
+- Safeguarding and accessibility review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
