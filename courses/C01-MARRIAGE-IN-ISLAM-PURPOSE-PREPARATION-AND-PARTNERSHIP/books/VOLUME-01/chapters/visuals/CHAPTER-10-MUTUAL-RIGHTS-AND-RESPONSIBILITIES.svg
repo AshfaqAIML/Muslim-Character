@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Mutual Rights and Responsibilities</title>
+<desc id="desc">An Urdu-first two-way matrix of shared marital responsibilities, with balanced headings for each spouse and shared household principles: dignity, good treatment, consultation, privacy, financial clarity and safety. It avoids assigning unilateral authority.</desc>
+<rect width="1200" height="900" fill="#f7f4ee"/>
+<text x="600" y="65" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="700" fill="#25364a">ازدواجی حقوق اور ذمہ داریاں</text>
+<text x="600" y="108" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#526174">باہمی عزت · انصاف · واضح ذمہ داری · تحفظ</text>
+<g font-family="sans-serif">
+<rect x="70" y="155" width="500" height="270" rx="20" fill="#ffffff" stroke="#8295a8" stroke-width="2"/>
+<rect x="630" y="155" width="500" height="270" rx="20" fill="#ffffff" stroke="#8295a8" stroke-width="2"/>
+<text x="530" y="205" text-anchor="end" font-size="29" font-weight="700" fill="#25405c">شوہر کے حقوق و ذمہ داریاں</text>
+<text x="1090" y="205" text-anchor="end" font-size="29" font-weight="700" fill="#25405c">بیوی کے حقوق و ذمہ داریاں</text>
+<g fill="#31445a" font-size="21">
+<text x="530" y="255" text-anchor="end">• حسنِ سلوک اور عزت کا لحاظ</text>
+<text x="530" y="300" text-anchor="end">• متعلقہ مالی ذمہ داریوں کی ادائیگی</text>
+<text x="530" y="345" text-anchor="end">• رہائش اور ضروریات کا ذمہ دارانہ انتظام</text>
+<text x="530" y="390" text-anchor="end">• رازداری، انصاف اور مشاورت</text>
+<text x="1090" y="255" text-anchor="end">• حسنِ سلوک اور عزت کا لحاظ</text>
+<text x="1090" y="300" text-anchor="end">• ذاتی ملکیت اور حقوق کا احترام</text>
+<text x="1090" y="345" text-anchor="end">• گھر اور تعلق میں رضاکارانہ تعاون</text>
+<text x="1090" y="390" text-anchor="end">• رازداری، انصاف اور مشاورت</text>
+</g>
+<path d="M570 285 H630 M615 270 L630 285 L615 300" stroke="#647b91" stroke-width="4" fill="none"/>
+<path d="M630 315 H570 M585 300 L570 315 L585 330" stroke="#647b91" stroke-width="4" fill="none"/>
+<rect x="180" y="475" width="840" height="255" rx="22" fill="#e8eef4" stroke="#7c91a6" stroke-width="2"/>
+<text x="600" y="525" text-anchor="middle" font-size="29" font-weight="700" fill="#25364a">مشترکہ اصول</text>
+<g fill="#2f4358" font-size="22">
+<text x="920" y="585" text-anchor="end">عزت اور حسنِ سلوک</text>
+<text x="920" y="635" text-anchor="end">مشاورت اور واضح گفتگو</text>
+<text x="920" y="685" text-anchor="end">رازداری، امانت اور تحفظ</text>
+<text x="280" y="585" text-anchor="start">انصاف اور نقصان سے بچاؤ</text>
+<text x="280" y="635" text-anchor="start">حقوق اور ذمہ داری کی وضاحت</text>
+<text x="280" y="685" text-anchor="start">ضرورت پر اہلِ علم و ماہر سے مدد</text>
+</g>
+<rect x="150" y="770" width="900" height="70" rx="16" fill="#fff2d8" stroke="#c28a28" stroke-width="2"/>
+<text x="600" y="813" text-anchor="middle" font-size="20" fill="#684a19">یہ تعلیمی خاکہ ہے، مکمل فقہی فہرست نہیں؛ کسی حق کو جبر یا ظلم کا جواز نہ بنائیں۔</text>
+</g>
+</svg>
