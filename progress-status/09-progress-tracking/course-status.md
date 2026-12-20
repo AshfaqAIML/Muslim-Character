@@ -856,3 +856,13 @@ C02 Chapter 05 — *Mahr, Maintenance and Financial Duties* — now has an initi
 The package follows the exact outline: separate property/shared life; the husband's maintenance duty; the wife's optional contribution as a gift rather than a duty; transparent money meetings; personal, joint and savings accounts; a jointly built budget; debt, emergency savings, zakat and sadaqah. The manuscript does not prescribe a universal nafaqah amount, present a joint-account structure as religiously mandatory, or calculate individual zakat. The budget activity may use fictional figures and does not request private financial disclosures.
 
 All Qur'anic, Hadith and Hanafi fiqh leads remain **UNVERIFIED**. Printed Mushaf/translation/tafsir collation, exact Hadith selection and authentication if used, classical fiqh passage and edition verification, qualified Sunni Hanafi/Ahl-e-Sunnat review, local legal/financial review, safeguarding, educational, Urdu/Arabic, editorial and accessibility gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal or publication approval is implied.
+
+
+
+## C02 — Chapter 06 initial editorial package — 20 December 2026
+
+C02 Chapter 06 — *Household Work and Shared Cooperation* — now has an initial five-file package on `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register, Household Task Map SVG and Generosity Clauses Card SVG. Initial drafting progress: **6/13 chapter packages and 12/26 planned SVG visuals**.
+
+The package follows the individual outline: (1) the Prophetic model of household service; (2) fair negotiation by time, capacity and skill, life-stage changes and outsourcing where feasible; and (3) generosity over score-keeping, appreciation and making invisible labour visible. The “60–40 giving mindset” is framed only as an optional generosity exercise—not a legal allocation, religious ratio or fixed task split. The manuscript avoids gender-war framing, coercive expectations and unverified claims about the legal obligation of particular domestic tasks.
+
+The report about the Prophet's ﷺ household service is not quoted verbatim. Bukhari 676 is a preliminary locator only and must be checked against the selected printed edition. All source leads remain **UNVERIFIED**. Qualified Sunni Hanafi/Ahl-e-Sunnat review of domestic-work jurisprudence, Hadith and tafsir collation, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal or publication approval is implied.
