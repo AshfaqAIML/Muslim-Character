@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–04 have initial five-file Urdu-first packages; Chapters 05–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
+**Status: Initial drafting underway — Chapters 01–05 have initial five-file Urdu-first packages; Chapters 06–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
 
 ## Book Identity
 
@@ -95,7 +95,7 @@ Chapter 01 — *Understanding Childhood and Adolescence* — now has an initial 
 
 The manuscript follows the approved three-topic structure: child's nature (fitrah, temperament differences and age-appropriate expectations); tarbiyah versus control (nurturing growth, self-governance and relationship); and the C05 method (understand, connect, teach, guide; adult self-work; Islamic and developmental knowledge together). It intentionally leaves the detailed stages of human development to Chapter 02 and puberty/religious accountability to Chapter 04. The fitrah report remains UNVERIFIED and no religious quotation appears. Contemporary WHO, UNICEF and Harvard sources are entered as developmental/educational context, not Islamic primary evidence or individual clinical advice. Scholarly, child-development, educational, safeguarding, editorial and accessibility reviews remain open.
 
-**C05 initial drafting progress:** 4/12 five-file chapter packages and 8/24 planned SVG visuals.
+**C05 initial drafting progress:** 5/12 five-file chapter packages and 10/24 planned SVG visuals.
 
 
 ## Initial Drafting Record — Chapter 02 — 20 December 2026
@@ -141,3 +141,22 @@ Chapter 04 — *Puberty and Religious Accountability* — now has an initial fiv
 The manuscript follows the approved sequence: physical and emotional changes (with individual variation, brain development, privacy and dignity); religious adulthood (fiqh signs, general introduction to salah/fasting/modesty and dignified milestone recognition); and openness supported (parent as askable source, honest answers and a shame-free but sin-aware frame). It includes a parent milestone-conversation kit. It does not publish an individual status calculator or an unqualified age chart. The Hanafi signs/age discussion is recorded as unresolved until the selected classical and Urdu Barelvi/Hanafi printed editions are collated and a qualified scholar approves the chosen wording. Health information is contextual, not diagnosis. Chapter 05 owns detailed menstruation/taharah, and Chapter 06 owns detailed modesty/boundaries. All review gates remain open.
 
 **C05 initial drafting progress:** 4/12 five-file chapter packages and 8/24 planned SVG visuals.
+
+
+## Initial Drafting Record — Chapter 05 — 20 December 2026
+
+Chapter 05 — *Personal Hygiene and Taharah* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-05-PERSONAL-HYGIENE-AND-TAHARAH.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Puberty Taharah Card SVG](books/VOLUME-01/chapters/visuals/CHAPTER-05-PUBERTY-TAHARAH-CARD.svg)
+- [Personal Hygiene Checklist SVG](books/VOLUME-01/chapters/visuals/CHAPTER-05-PERSONAL-HYGIENE-CHECKLIST.svg)
+
+The manuscript follows the approved sequence: taharah after puberty (ghusl and its causes, wudu during school days, and common purity questions); hygiene habits (daily checklist, sweat/skin changes, menstrual hygiene and mosque/gym kit); and dignity maintained (plain answers, no mockery, privacy and same-gender guidance where appropriate). The practical activity is a private, co-created hygiene checklist for home and school.
+
+**Critical fiqh qualification:** The manuscript provides only a general introduction to the commonly taught Hanafi ghusl causes and three faraid. Detailed ghusl conditions, wudu invalidators, hayd/nifas/istihadah rules, date calculations, discharge and clothing-purity cases remain UNVERIFIED pending collation of the selected printed project references — especially *Bahar-e-Shariat*, *Fatawa Ridawiyyah*, *Al-Fatawa al-Hindiyyah*, *Al-Durr al-Mukhtar*, *Radd al-Muhtar* and *Maraqi al-Falah* — and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholar approval. No personal calculator or qada decision is published. Hadith leads Sahih Muslim 223 and 257a and Qur'anic leads al-Ma'idah 5:6 and al-Baqarah 2:222 remain UNVERIFIED.
+
+Contemporary health and hygiene context is drawn from WHO, Government of India/NHM menstrual-hygiene resources, UNICEF, and NHS. These sources support dignity, access to products, sanitation, privacy, reusable-product care and clinical referral; they are not Islamic legal evidence or individual medical advice. All scholarly, medical, educational, safeguarding, Urdu/Arabic, editorial and accessibility review gates remain open.
+
+**C05 initial drafting progress:** 5/12 five-file chapter packages and 10/24 planned SVG visuals.
