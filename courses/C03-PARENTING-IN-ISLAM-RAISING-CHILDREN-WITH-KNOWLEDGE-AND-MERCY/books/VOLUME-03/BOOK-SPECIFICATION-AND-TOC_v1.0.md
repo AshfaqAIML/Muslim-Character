@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting complete — Chapters 13–17 have initial five-file Urdu-first editorial packages.** These packages are unverified first drafts, not scholarly approval or publication clearance. Chapter 17 remains at outline stage. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial drafting complete — Chapters 13–17 have initial five-file Urdu-first editorial packages.** These packages are unverified first drafts, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
