@@ -1,3 +1,25 @@
+### C07 — Chapter 07 initial editorial package — 20 December 2026
+
+## Chapter 07 production record — 20 December 2026
+
+Chapter 07 — *Financial Provision and Halal Livelihood* — now has an initial five-file Urdu-first editorial package in the proposed Volume I workspace: manuscript, separate teacher answer key, preliminary source and verification register, Halal Career Compass SVG and Generosity Commitment Card SVG. C07 progress is **7/13 initial chapter packages, 7/13 source registers and 14/26 planned SVG visuals**. Chapters 08–13 remain outline-only.
+
+The package follows the exact approved three-topic scope: (1) provision as worship — the dignity and reward of work, the family's right over surplus and the honest day's wage; (2) career choice and excellence — the Ummah's needs as a career compass, stacked skills and ihsan at work as dawah; and (3) money's corruptions — riba and grey income, greed and the bigger-house trap, and generosity as an antidote habit. The practical activity preserves the approved audit of halal income and one generosity commitment, but permits fictional cases and does not require any learner to disclose household income, debt, employment or private family circumstances.
+
+**Cross-course boundaries:** C04 — *Mothers, Fathers and Their Responsibilities* — remains the advanced adult reference for shared parental and family financial responsibilities. D07 — *Work, Wealth, Economics and Social Justice in Islam* — owns detailed commercial ethics, riba, Zakat, debt and Islamic-finance material. C07 Chapter 07 is an introductory character-and-responsibility treatment for ages 13+, not a complete maintenance ruling, personal financial guide or fatwa on a named product, contract or person's mixed income.
+
+**Source qualifications:** Qur'anic discovery locators are 4:29, 4:135, 9:105, 17:34, 23:8, 28:26, 33:35 and 62:10, with chapter-specific 2:275–279 for the riba topic. Hadith locators are Sahih al-Bukhari 2072 and 2079 and Sahih Muslim 1015. Online pages were used as discovery locators, not as print-edition verification. The manuscript uses Urdu paraphrases only, not Arabic or verbatim translation. All thirteen source records remain UNVERIFIED pending selected printed Mushaf and Hadith editions, approved Urdu translation, tafsir/commentary, exact claim checks and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. No modern financial product or individual income is pronounced halal or haram.
+
+The manuscript explains that worker and employer both have responsibilities; does not equate male dignity with earning power; recognises illness, disability, unemployment, education, care work and financial hardship without stigma; and treats career examples as non-prescriptive. It warns that riba is a serious Qur'anic subject but does not reduce every modern contract, bank product, loan, fee, investment or mixed income to a one-line rule. Students are directed to bring full factual details to a qualified Hanafi mufti or Dar al-Ifta, and legal/employment disputes to relevant local professionals. The generosity activity may be financial, educational or service-based and must not pressure students into giving money.
+
+The separate teacher key contains five review questions, a fictional commercial case, acceptable answer guidance, a 10-point rubric and alternatives for students who cannot or should not disclose personal circumstances. Both SVGs are original, non-depictive, and include accessible titles, descriptions and Urdu labels.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi and Hadith review, Islamic commercial-law/finance review, C04 overlap review, educational/career review, safeguarding, Urdu/Arabic proofreading, editorial and SVG accessibility checks remain open. D-03 (proposed chapter-to-volume allocation) and D-04 (proposed parts grouping) remain curriculum-owner decisions. No scholarly, financial, legal, educational, safeguarding or publication approval is implied.
+
+**Next C07 task:** Chapter 08 — *Emotional Maturity and Communication*. Re-open its exact approved outline and all governing architecture, source, assessment, editorial and safeguarding documents before drafting.
+
+---
+
 ### C07 — Chapter 06 initial editorial package — 20 December 2026
 
 ## Chapter 06 production record — 20 December 2026
