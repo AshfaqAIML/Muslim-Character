@@ -10,7 +10,7 @@
 | Chapter | Official title | Manuscript | Teacher key | Preliminary source register | Original SVG visuals | Status |
 |---:|---|---|---|---:|---:|---|
 | 01 | Women in the Qur'anic Worldview | [Manuscript](CHAPTER-01-WOMEN-IN-THE-QURANIC-WORLDVIEW.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | 2 | Initial Urdu-first editorial draft; review pending |
-| 02 | Spiritual Equality and Accountability | — | — | — | 0 | Outline only |
+| 02 | Spiritual Equality and Accountability | [Manuscript](CHAPTER-02-SPIRITUAL-EQUALITY-AND-ACCOUNTABILITY.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | 2 | Initial Urdu-first editorial draft; review pending |
 | 03 | Women's Right to Religious Knowledge | — | — | — | 0 | Outline only |
 | 04 | Women Companions as Teachers and Transmitters | — | — | — | 0 | Outline only |
 | 05 | Women Scholars Throughout Islamic History | — | — | — | 0 | Outline only |
@@ -23,9 +23,14 @@
 - [Qur'anic Texts Reference Set](visuals/CHAPTER-01-QURANIC-TEXTS-REFERENCE-SET.svg)
 - [Context Reading Guide](visuals/CHAPTER-01-CONTEXT-READING-GUIDE.svg)
 
+## Chapter 02 visual resources
+
+- [Equality Texts Card](visuals/CHAPTER-02-EQUALITY-TEXTS-CARD.svg)
+- [Hard Questions Notebook](visuals/CHAPTER-02-HARD-QUESTIONS-NOTEBOOK.svg)
+
 ## Progress
 
-- Initial chapter packages: **1 / 8** in Volume I; **1 / 14** in the proposed full C06 allocation.
-- Original SVG visuals: **2 / 16** planned in Volume I; **2 / 28** across the proposed 14-chapter C06 allocation.
+- Initial chapter packages: **2 / 8** in Volume I; **2 / 14** in the proposed full C06 allocation.
+- Original SVG visuals: **4 / 16** planned in Volume I; **4 / 28** across the proposed 14-chapter C06 allocation.
 - Source status: preliminary digital research leads only; printed-source collation and qualified review pending.
 - Volume allocation decision D-03 and parts grouping decision D-04 remain open.
