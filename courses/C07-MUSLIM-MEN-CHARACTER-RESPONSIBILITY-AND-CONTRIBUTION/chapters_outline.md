@@ -56,7 +56,7 @@
 | Prerequisites | A02, B01 and B05 |
 | Primary discipline | Islamic male education and family ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Chapters 01–06 initial five-file Urdu-first packages committed; 6/13 packages and 12/26 SVGs; source collation and reviews pending |
+| Current production state | Chapters 01–07 initial five-file Urdu-first packages committed; 7/13 packages and 14/26 SVGs; source collation and reviews pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -691,20 +691,26 @@ Why it belongs here: the chapter carries its part's purpose — duties as son, h
 
 ### Chapter 07 — Financial Provision and Halal Livelihood
 
+**Initial five-file Urdu-first editorial package committed (not reviewed or publication-approved):**
+
+- Manuscript: books/VOLUME-01/chapters/CHAPTER-07-FINANCIAL-PROVISION-AND-HALAL-LIVELIHOOD.md
+- Teacher answer key: books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md
+- Source register: books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md
+- SVG 1: books/VOLUME-01/chapters/visuals/CHAPTER-07-HALAL-CAREER-COMPASS.svg
+- SVG 2: books/VOLUME-01/chapters/visuals/CHAPTER-07-GENEROSITY-COMMITMENT-CARD.svg
+
 **Chapter identity**
 
 - Permanent chapter number: 7.
 - Official chapter title: "Financial Provision and Halal Livelihood" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 2 — Responsibility in Family and Work (mid-part chapter; proposed grouping, decision D-04 open).
+- Part assignment: Part 2 — Responsibility in Family and Work (proposed grouping, decision D-04 open).
 - Target learner: 13+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first package committed; source collation and all reviews pending.
 
 **Educational purpose**
 
-Teach financial provision and halal livelihood for men.
-Follows Chapter 6 ("Fatherhood and Child Tarbiyah"); prepares the ground for Chapter 8 ("Emotional Maturity and Communication").
-Why it belongs here: the chapter carries its part's purpose — duties as son, husband and father; earning with integrity and service — within the course's discipline (Islamic male education and family ethics).
+Teach financial provision and halal livelihood for men. The chapter follows Chapter 06 and prepares the ground for Chapter 08. It treats provision as worship and responsibility while rejecting the idea that a man's dignity is measured only by income.
 
 **Detailed content structure (topics and subtopics, verbatim from the chapter outline)**
 
@@ -723,52 +729,33 @@ Why it belongs here: the chapter carries its part's purpose — duties as son, h
 - Greed and the bigger-house trap
 - Generosity as the antidote habit
 
-**Key concepts and required definitions.** The central concepts of this chapter are: "Provision as worship"; "Career choice and excellence"; "Money's corruptions". Each religious or technical term named in the topics and subtopics above must be defined in standard readable Urdu at first use, with consistent Arabic transliteration and, where needed, a brief English gloss explained on first use.
-
-**Key questions the chapter must address (verbatim from the outline)**
-
+**Key questions**
 - How is provision worship?
 - What are money's corruptions for a man?
 
-**Practical application (verbatim from the outline).** Audit your income's halal status and set one generosity commitment.
+**Practical application**
+The manuscript uses the approved practical application: audit the halal status of income and set one generosity commitment. The exercise can use a fictional case and never requires learners to disclose household income, debt, employment or private family circumstances.
 
 **Evidence and sources**
 
-- Qur'anic anchor areas (course-level leads, not verified chapter citations): 4:29; 4:135; 9:105; 17:34; 23:8; 28:26; 33:35; 62:10.
-- Hadith source areas (course-level leads): Sahih al-Bukhari and Muslim, Kitab al-Nikah, Kitab al-Adab, Kitab al-Buyu and narrations concerning responsibility and family conduct; Riyad al-Salihin, relevant ethical chapters.
-- Classical and academic leads: Abu Hanifa, al-Ghazali, al-Nawawi, Shah Waliullah, Ibn Hajar and Imam Ahmad Raza Khan; *Riyad al-Salihin*, *Al-Adab al-Mufrad*, *Bidayat al-Hidaya* and selected Hanafi family and commercial jurisprudence.
-- These are **source leads, not verified citations**. Before any quotation: select the exact passage, verify against the chosen printed Mushaf and Urdu translation (for the Qur'an), record collection, book/chapter, number, wording and grading (for Hadith), and register the item in the chapter's preliminary source register with an honest evidence-status label. No quotation, hadith number, grading, edition or page reference may be supplied from memory or invented.
+The preliminary register maps Qur'an 4:29, 4:135, 9:105, 17:34, 23:8, 28:26, 33:35 and 62:10; adds Qur'an 2:275–279 as a chapter-specific research lead for the riba topic; and registers Sahih al-Bukhari 2072 and 2079 and Sahih Muslim 1015. These are discovery locators, not verified project citations. No Arabic text or verbatim translation is reproduced. Every entry remains UNVERIFIED pending selected printed editions, approved Urdu translation, tafsir/commentary, claim-level collation and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. No modern bank, loan, insurance, investment, employment or mixed-income product is declared halal or haram by this teaching draft.
 
-**Teaching method**
+**Cross-references to preserve**
+- C04 — Mothers, Fathers and Their Responsibilities: advanced adult treatment of shared family responsibilities and family financial matters.
+- D07 — Work, Wealth, Economics and Social Justice in Islam: detailed work, trade, riba, Zakat and Islamic-finance study.
+- C07 Chapter 05 — The Responsibilities of Husbandhood: related family responsibility; this chapter supplies the earning and wider financial-ethics lens.
 
-- Teach through the topic sequence above: introduce the key questions, define terms, explain with verified evidence and context, apply, clarify misunderstandings, summarise and assess.
-- Examples must suit the target learner (13+); use realistic school, home, work or community scenarios and label any fictional scenario as a composite.
-- Age-appropriate learning activity: the practical application above is the chapter's applied activity; where it involves personal reflection it remains optional and private.
-- Reflection prompts: reuse the key questions above for private reflection or guided discussion; questions must invite thought, never shame.
+**Safeguarding and teaching controls**
 
-**Assessment**
+The package avoids equating manhood with earning power and recognises disability, illness, unemployment, education, care work and financial hardship without stigma. Students are not asked to reveal family money, debt or disputes. Complex fiqh questions are referred to qualified Hanafi scholars; legal and employment disputes to appropriate local professionals. The chapter is introductory educational material, not financial, legal or religious advice.
 
-- Knowledge questions based on the chapter's key terms and facts.
-- Understanding questions based on the key questions above.
-- Application questions based on the practical application above.
-- One optional reflection prompt connecting the chapter to the learner's life (private; never graded for sincerity).
-- A source-check activity where suitable (identify what a reference says and what it does not establish).
-- Weightings follow the Master Curriculum Catalogue Part XII recommended distribution; do not invent new weightings.
-
-**Visual resources**
-
-- Visual 1: **Halal career compass** — an original, non-depictive educational visual. It should communicate the chapter's core content (Provision as worship; Career choice and excellence; Money's corruptions) in an accessible diagrammatic form, with Urdu labels and descriptive alt-text.
-- Visual 2: **Generosity commitment card** — an original, non-depictive educational visual. It should communicate the chapter's core content (Provision as worship; Career choice and excellence; Money's corruptions) in an accessible diagrammatic form, with Urdu labels and descriptive alt-text.
-- All visuals must be non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; accessibility-checked (alt-text, contrast, no meaning carried by colour alone).
-
-**Chapter production requirements**
-
-- Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
-- Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
-- Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
-- Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+**Current production state**
+- Manuscript: Initial Urdu-first draft committed.
+- Teacher key: Separate key with five review questions, case study and 10-point rubric committed.
+- Source collation: Preliminary register created; all entries UNVERIFIED.
+- Visuals: Two original SVGs committed with Urdu labels, title and description.
+- Scholarly, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews: Pending.
+- Publication: Not approved.
 
 ---
 
