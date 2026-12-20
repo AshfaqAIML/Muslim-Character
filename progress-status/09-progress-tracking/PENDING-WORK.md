@@ -1,3 +1,21 @@
+### C07 — Chapter 01 initial editorial package — 20 December 2026
+
+## Chapter 01 production record — 20 December 2026
+
+Chapter 01 — *What Does It Mean to Be a Muslim Man?* — now has an initial five-file Urdu-first editorial package in the proposed Volume I workspace: manuscript, separate teacher answer key, preliminary source and verification register, Manhood Definitions Table SVG and Personal Responsibility Charter SVG. C07 progress is **1/13 initial chapter packages and 2/26 planned SVG visuals**. Chapters 02–13 remain outlines only.
+
+The package follows the individual outline's three-topic scope: (1) the Islamic definition of manhood through self-control, good conduct and service-oriented responsibility; (2) a careful contrast between dominance-oriented machismo, emotional suppression and responsible character; and (3) a private, practical responsibility charter with voluntary, safe accountability. The manuscript avoids measuring a person's worth by income, marriage, fatherhood, physical ability or public status. It does not prescribe an individual family or legal ruling.
+
+**Source qualifications:** Qur'anic research leads are 33:35, 23:8, 4:135 and 28:26. Hadith discovery locators are Sahih al-Bukhari 6114, Sahih Muslim 2609a–b and Jamiʿ at-Tirmidhi 3895. The two anger-control reports are treated as parallel support for one principle. Tirmidhi 3895 is kept in its specific marital context and is not generalized as a verbatim statement about every family member. No Arabic Qur'anic or Hadith text or verbatim translation is reproduced. Online locators are not final verification: print-edition collation, numbering reconciliation, translation identification, contextual commentary and qualified review remain outstanding. The register marks the religious entries NEEDS-SCHOLAR-REVIEW; classical works are UNVERIFIED.
+
+The personal charter is an educational exercise, not a shari'ah oath, vow or binding religious commitment. Sharing is optional. It does not require private family disclosures. The anger teaching is not to be used to excuse violence, normalize abuse or silence a person seeking safety.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly and Hadith review, educational, safeguarding, Urdu/Arabic proofreading, editorial and accessibility reviews remain open. D-03 (proposed chapter-to-volume allocation) and D-04 (proposed parts grouping) remain curriculum-owner decisions. No scholarly or publication approval is implied.
+
+**Next C07 task:** Chapter 02 — *Faith, Accountability and Self-Discipline.*
+
+---
+
 ### C06 — Chapter 14 initial editorial package — 20 December 2026
 
 ## Chapter 14 production record — 20 December 2026
