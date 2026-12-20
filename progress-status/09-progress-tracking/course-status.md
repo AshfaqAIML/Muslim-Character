@@ -1,3 +1,21 @@
+### C07 — Chapter 10 initial editorial package — 20 December 2026
+
+## Chapter 10 production record — 20 December 2026
+
+Chapter 10 — *Respect for Women and Human Dignity* — now has an initial five-file Urdu-first editorial package in the proposed Volume I workspace: manuscript, separate teacher answer key, preliminary source and verification register, Respect Code Card SVG and Bystander Intervention Scripts SVG. C07 progress is **10/13 initial chapter packages, 10/13 source registers and 20/26 planned SVG visuals**. Chapters 11–13 remain outline-only.
+
+The package follows the approved three-topic scope: (1) the gaze and the heart — Qur'an 24:30 addresses believing men before 24:31 addresses believing women; the manuscript teaches men to begin with their own gaze, chastity and conduct and rejects using the verse to police women's clothing or public lives; (2) respectful conduct — adab in family, educational and professional interactions, compliments without objectification and acceptance of boundaries even when interest is not returned; and (3) confronting harassment — safe bystander intervention, refusal of degrading peer-group talk and men's collective responsibility. The practical respect code may be drafted for a fictional group; real-world outreach to three peers is not mandatory for assessment.
+
+**Safeguarding and educational boundaries:** the manuscript treats women as people with agency, privacy and dignity, not as possessions or symbols of family honour. It distinguishes respectful praise from objectification, and silence or politeness from consent. Bystander scripts are safety-first: create distraction, ask the affected person, rally appropriate support and extend support afterward. Students are not asked to disclose experiences, share images, investigate, confront a suspect or promise absolute secrecy. The material does not issue legal advice or define the outcome of an individual complaint.
+
+**Source qualifications:** Qur'anic locators are 24:30, 24:31, 17:70, 49:13, 33:35 and 49:11–12. Hadith locators are Sahih Muslim 2159a and 49a, Sahih al-Bukhari 9 and 6018. Professional/legal locators include RAINN's CARE bystander approach, the POSH Act 2013 official India Code text, MWCD's official legislation/publication indexes (which list a POSH workplace handbook dated 12 May 2026), the POCSO Act 2012 and UN System model policy guidance. All religious, legal and professional entries remain **UNVERIFIED** pending selected printed-edition collation, approved Urdu translation, tafsir/sharh, current consolidated legal text, retrieval/review of the Ministry handbook, local legal and safeguarding review, and qualified educational assessment.
+
+The chapter is not a complete Hanafi ruling on gaze, adornment or gender interaction; it does not describe every legal form of harassment and does not replace workplace complaint mechanisms or child-protection procedures. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi and Hadith review, Indian legal review of POSH/POCSO and current rules, bystander-intervention and gender-safety educational review, safeguarding review, age suitability, Urdu/Arabic proofreading, editorial and SVG accessibility checks remain open. No scholarly, legal, educational, safeguarding or publication approval is implied.
+
+**Next C07 task:** Chapter 11 — *Brotherhood, Friendship and Community Service*. Re-open its exact approved outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
+
+---
+
 ### C07 — Chapter 09 initial editorial package — 20 December 2026
 
 ## Chapter 09 production record — 20 December 2026
