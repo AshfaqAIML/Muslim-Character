@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial drafting underway — Chapter 13 has an initial five-file Urdu-first editorial package.** The package is an unverified first draft, not scholarly approval or publication clearance. Chapters 14–17 remain at outline stage. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
@@ -74,3 +74,20 @@ This course plans 3 core volumes. The complete volume architecture is documented
 ## Volume Boundary Proposal
 
 The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+
+
+## Initial Drafting Record — 20 December 2026
+
+Chapter 13 — *Parenting Through Adolescence* — has an initial five-file Urdu-first editorial package:
+
+- [Manuscript](chapters/CHAPTER-13-PARENTING-THROUGH-ADOLESCENCE.md)
+- [Separate teacher answer key](chapters/answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-13-SOURCE-REGISTER.md)
+- [Teen World Guide SVG](chapters/visuals/CHAPTER-13-TEEN-WORLD-GUIDE.svg)
+- [Written Family Agreement Template SVG](chapters/visuals/CHAPTER-13-WRITTEN-FAMILY-AGREEMENT-TEMPLATE.svg)
+
+Volume III initial drafting progress: **1/5 chapter packages and 2/10 planned SVG visuals**. C03 overall initial drafting progress: **13/17 chapters and 26/34 planned SVG visuals**. This is draft production only; every review gate remains open. Volume themes and chapter-to-volume allocation remain proposals under D-03, and D-04 remains open.
+
+The chapter preserves the approved scope: adolescent identity/peers/online context (with detailed treatment referred to C05), brain development and emotion, spiritual fluctuations without shame, a small number of clear non-negotiable boundaries, gradually delegated choices, written family agreements, side-by-side time, parent self-regulation and repair, and the role of a safe mentor. It does not determine puberty/taklif or provide a fiqh ruling, mental-health diagnosis, treatment, or digital-safety curriculum.
+
+All Qur'anic and Hadith research leads remain **UNVERIFIED**. Developmental and health materials are source leads requiring professional review and local adaptation. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, adolescent-development/clinical, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open.
