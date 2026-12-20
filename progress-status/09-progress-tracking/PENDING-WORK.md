@@ -1,3 +1,19 @@
+### C06 — Chapter 12 initial editorial package — 20 December 2026
+
+## Chapter 12 production record — 20 December 2026
+
+Chapter 12 — *Modesty, Dignity and Personal Boundaries* — has an initial five-file Urdu-first editorial package committed under the proposed Volume II allocation: manuscript, separate teacher answer key, preliminary source register, Modesty Verses Study Card SVG and Modesty Charter Template SVG. C06 first-draft progress is **12/14 proposed course chapter packages** and **24/28 proposed SVG visuals**; Volume I remains **8/8 packages and 16/16 visuals**, and Volume II stands at **4/6 packages and 8/12 visuals**.
+
+The package follows the approved three-topic outline: (1) modesty from the sources — Qur'an 24:30–31 and 33:59 as research locators, clothing and broader modesty, and the fact that the Qur'anic sequence addresses men before women; (2) beyond dress — speech, gaze, conduct, inner haya, digital profiles, photographs, privacy and consent; and (3) dignity guarded — harassment, rejection of objectification, personal boundaries and current support/reporting awareness. The practical assignment is a personal modesty charter covering dress, speech, gaze and digital presence. The manuscript expressly states that harassment is the responsibility of the person who commits it, not the person targeted; haya must not be used to silence complaints or prevent a learner from seeking help. It provides age-aware safeguarding advice and does not require personal disclosure.
+
+**Source qualifications:** Qur'anic passages 24:30–31, 33:59 and 33:58; Hadith locators Bukhari 24 and Muslim 36a; Ahl-e-Sunnat tafsir/Hanafi fiqh leads; POSH Act, 2013; SHe-Box; BNS sections 75 and 77; POCSO; the National Cyber Crime Reporting Portal; and government helplines are registered as research leads. Digital legal information was screened on 20 December 2026; current law, local J&K/UT application, rules, portal steps and support availability require qualified legal/safeguarding review and refresh at publication. No Arabic quotation or verbatim Urdu translation is reproduced, and no source entry is promoted to VERIFIED.
+
+The two original non-depictive SVGs include accessible title and description elements. Selected printed-source collation, Ahl-e-Sunnat Hanafi scholarly review, legal review, child safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No religious, legal, safeguarding or publication approval is implied.
+
+**Next C06 task:** Chapter 13 — *Women, Leadership and Scholarly Contribution*. Re-open its exact outline and governing source, teaching, assessment and safeguarding documents before drafting.
+
+---
+
 ### C06 — Chapter 11 initial editorial package — 20 December 2026
 
 ## Chapter 11 production record — 20 December 2026
@@ -10,7 +26,7 @@ The package follows the approved three-topic outline: (1) participation within b
 
 The package includes two original non-depictive SVGs with accessible title and description elements. Educational, safeguarding, organisational/legal, Urdu/Arabic, editorial, scholarly and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No religious, legal, scholarly or publication approval is implied.
 
-**Next C06 task:** Chapter 12 — *Modesty, Dignity and Personal Boundaries*. Re-open its exact outline and governing source, teaching, assessment and safeguarding documents before drafting.
+**Next C06 task:** Chapter 13 — *Women, Leadership and Scholarly Contribution*. Re-open its exact outline and governing source, teaching, assessment and safeguarding documents before drafting.
 
 ---
 
