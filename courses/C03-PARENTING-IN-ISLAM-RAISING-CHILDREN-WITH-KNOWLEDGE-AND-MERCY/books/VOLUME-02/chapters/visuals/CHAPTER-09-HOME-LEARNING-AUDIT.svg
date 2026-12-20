@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+  <title id="title">گھر میں سیکھنے کا تین حصوں پر مشتمل ماحول</title>
+  <desc id="desc">تین حصے دکھائے گئے ہیں: سوالات اور علم کی جستجو، اسکول کے ساتھ مددگار شراکت، اور گھر میں مطالعہ و گفتگو۔ ہر حصے کے نیچے والدین کے قابل عمل اقدامات درج ہیں۔</desc>
+  <rect width="1200" height="850" rx="28" fill="#f5f6f1"/>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#29363b">
+    <text x="600" y="76" text-anchor="middle" font-size="39" font-weight="700">گھر میں سیکھنے کا ماحول</text>
+    <text x="600" y="122" text-anchor="middle" font-size="22">علم کی قدر • اسکول کی مدد • گھر میں مطالعہ</text>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <rect x="65" y="190" width="340" height="440" rx="24" fill="#e7efe9" stroke="#779783" stroke-width="3"/>
+    <circle cx="235" cy="265" r="46" fill="#d0e2d5"/>
+    <text x="235" y="279" font-size="34" font-weight="700" fill="#355d43">1</text>
+    <text x="235" y="355" font-size="29" font-weight="700" fill="#355d43">علم اور تجسس</text>
+    <g fill="#4d6254" font-size="21">
+      <text x="235" y="420">سوال غور سے سنیں</text>
+      <text x="235" y="465">معلوم اور نامعلوم الگ کریں</text>
+      <text x="235" y="510">کتاب یا معتبر ماخذ دیکھیں</text>
+      <text x="235" y="555">غلطی کو سیکھنے کا موقع بنائیں</text>
+    </g>
+    <rect x="430" y="190" width="340" height="440" rx="24" fill="#e8edf4" stroke="#7b91ae" stroke-width="3"/>
+    <circle cx="600" cy="265" r="46" fill="#d6e1f0"/>
+    <text x="600" y="279" font-size="34" font-weight="700" fill="#3b5673">2</text>
+    <text x="600" y="355" font-size="29" font-weight="700" fill="#3b5673">اسکول کی مدد</text>
+    <g fill="#536981" font-size="21">
+      <text x="600" y="420">نمبر نہیں، سیکھنے کو بھی دیکھیں</text>
+      <text x="600" y="465">ہوم ورک میں رہنمائی دیں</text>
+      <text x="600" y="510">استاد سے رابطہ رکھیں</text>
+      <text x="600" y="555">مشکل پر مناسب مدد لیں</text>
+    </g>
+    <rect x="795" y="190" width="340" height="440" rx="24" fill="#f3ebdc" stroke="#b49a65" stroke-width="3"/>
+    <circle cx="965" cy="265" r="46" fill="#eadfbe"/>
+    <text x="965" y="279" font-size="34" font-weight="700" fill="#705a2e">3</text>
+    <text x="965" y="355" font-size="29" font-weight="700" fill="#705a2e">گھر میں مطالعہ</text>
+    <g fill="#756746" font-size="21">
+      <text x="965" y="420">کتابوں تک رسائی بنائیں</text>
+      <text x="965" y="465">ہفتہ وار پڑھنے کا وقت</text>
+      <text x="965" y="510">گفتگو اور family halaqah</text>
+      <text x="965" y="555">اسکرین کا متوازن استعمال</text>
+    </g>
+  </g>
+  <rect x="90" y="685" width="1020" height="95" rx="20" fill="#fff" stroke="#d5ddd6" stroke-width="3"/>
+  <text x="600" y="726" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="24" font-weight="700" fill="#334b3e">والدین کا بنیادی کردار</text>
+  <text x="600" y="761" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="20" fill="#52635a">سہولت دیں، سوال سنیں، حوصلہ دیں، ضرورت پر مدد حاصل کریں۔</text>
+  <text x="600" y="820" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="18" fill="#69766e">نمبر بچے کی قدر یا مستقبل کا مکمل فیصلہ نہیں۔</text>
+</svg>
