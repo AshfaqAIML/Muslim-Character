@@ -152,7 +152,7 @@ This section consolidates all 12 planned chapters in their official order. Chapt
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Foundations of Tarbiyah (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 13–25 for learner edition; parent edition 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first editorial package drafted 20 December 2026; human review pending.
 
 **Educational purpose**
 
@@ -220,9 +220,19 @@ Why it belongs here: the chapter carries its part's purpose — understand the c
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals committed: Tarbiyah Path Diagram and Philosophy Template.
 - Cross-references to preserve: B01 (Teaching character to children).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — initial draft committed; separate teacher answer key — committed; preliminary source register — committed with religious leads UNVERIFIED; two original accessible SVG drafts — committed; scholarly review — open; child-development/educational review — open; safeguarding review — open; editorial/accessibility review — open; publication — not approved.
+
+**Implementation files — 20 December 2026**
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-01-UNDERSTANDING-CHILDHOOD-AND-ADOLESCENCE.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Tarbiyah Path Diagram SVG](books/VOLUME-01/chapters/visuals/CHAPTER-01-TARBIYAH-PATH-DIAGRAM.svg)
+- [Tarbiyah Philosophy Template SVG](books/VOLUME-01/chapters/visuals/CHAPTER-01-PHILOSOPHY-TEMPLATE.svg)
+
+The initial draft preserves the three approved topics and practical application. It distinguishes the C05 learner age band (13–25) from WHO's use of adolescent and youth age categories; does not reproduce Chapter 02's stage chart or Chapter 04's puberty/taklif content; and does not quote the fitrah narration. Human review remains open.
 
 ---
 
