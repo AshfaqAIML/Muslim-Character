@@ -249,11 +249,11 @@ C04 initial drafting progress: **8/12 chapter packages and 16/24 planned SVG vis
 
 Chapter 09 — *Supporting Children Through Difficulties* — now has an initial five-file Urdu-first editorial package:
 
-- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-09-SUPPORTING-CHILDREN-THROUGH-DIFFICULTIES.md)
-- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
-- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
-- [Support Ladder SVG](books/VOLUME-01/chapters/visuals/CHAPTER-09-SUPPORT-LADDER.svg)
-- [Bullying Response Protocol SVG](books/VOLUME-01/chapters/visuals/CHAPTER-09-BULLYING-RESPONSE-PROTOCOL.svg)
+- [Urdu-first manuscript](chapters/CHAPTER-09-SUPPORTING-CHILDREN-THROUGH-DIFFICULTIES.md)
+- [Separate teacher answer key](chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Support Ladder SVG](chapters/visuals/CHAPTER-09-SUPPORT-LADDER.svg)
+- [Bullying Response Protocol SVG](chapters/visuals/CHAPTER-09-BULLYING-RESPONSE-PROTOCOL.svg)
 
 The manuscript follows the approved three-topic scope: (1) the supporting stance — safety and emotional support before coaching, listening fully and keeping love separate from performance; (2) common difficulties — academic failure, bullying, anxiety/fear, grief and change; and (3) professional help — warning signs, careful provider selection and school support services. The practical application is a family's difficulty-response protocol based on a fictional or low-risk scenario.
 
