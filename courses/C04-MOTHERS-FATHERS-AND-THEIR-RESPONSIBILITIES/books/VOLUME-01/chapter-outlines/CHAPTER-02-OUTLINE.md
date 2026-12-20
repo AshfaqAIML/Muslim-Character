@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 2
 - **Target Learner:** 18+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file Urdu-first editorial package committed — human review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial five-file Urdu-first editorial package committed on 20 December 2026.** The manuscript, separate teacher answer key, preliminary source register and two accessible SVG visuals are present. All religious sources remain UNVERIFIED; no scholarly, educational, safeguarding or publication approval is implied.
 
 ## Chapter Purpose
 
@@ -89,12 +89,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first manuscript committed
+- Separate teacher answer key: Committed
+- Preliminary source register: Committed; all religious entries remain UNVERIFIED
+- Visual 1: Mothers' Honour Card SVG committed
+- Visual 2: Mother Support Checklist SVG committed
+- Selected printed-source collation: Not started
+- Qualified scholarly and Hadith review: Pending
+- Maternal-health/family-support and educational review: Pending
+- Safeguarding, Urdu/Arabic, editorial and accessibility review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
@@ -102,3 +106,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Initial editorial package — 20 December 2026
+
+- [Urdu-first manuscript](../chapters/CHAPTER-02-STATUS-AND-RESPONSIBILITIES-OF-MOTHERS.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Mothers' Honour Card SVG](../chapters/visuals/CHAPTER-02-MOTHERS-HONOUR-CARD.svg)
+- [Mother Support Checklist SVG](../chapters/visuals/CHAPTER-02-MOTHER-SUPPORT-CHECKLIST.svg)
+
+**Important source qualifications:** The threefold mother narration is discussed in the context of the question about good companionship (online locators: Bukhari 5971 and Muslim 2548a–b). The “Paradise beneath her feet” wording is linked to the specific Jahimah report (online locator: Nasa'i 3104), not presented as a context-free slogan. Qur'an 31:14 is correctly attributed to Allah's instruction to people within Surah Luqman; it is not presented as Luqman's direct speech. All religious entries remain UNVERIFIED pending selected printed-source collation and qualified review.
+
+The chapter includes contemporary maternal-health and family-support research leads, including NHM SSBSK 2026 and WHO 2025/2022 guidance. These are health/education sources, not Islamic primary evidence or personal medical advice. C04 Chapter 04 retains detailed maternal-care and child-development teaching; C04 Chapter 03 retains detailed paternal responsibilities. No human-review or publication approval is implied.
