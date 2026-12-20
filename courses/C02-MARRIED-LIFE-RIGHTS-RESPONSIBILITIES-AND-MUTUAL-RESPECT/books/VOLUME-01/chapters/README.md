@@ -24,3 +24,14 @@ Official chapter titles and order remain controlled by the Master Curriculum Cat
 - [Service Pledge Card (SVG)](visuals/CHAPTER-02-SERVICE-PLEDGE-CARD.svg)
 
 **Status:** Initial editorial draft. Source collation and all specialist review gates remain pending.
+
+
+## Chapter 03 — The Husband's Responsibilities
+
+- [Urdu-first manuscript](CHAPTER-03-THE-HUSBANDS-RESPONSIBILITIES.md)
+- [Teacher answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Qiwamah Responsibility Explainer (SVG)](visuals/CHAPTER-03-QIWAMAH-RESPONSIBILITY-EXPLAINER.svg)
+- [Husband Responsibility Charter (SVG)](visuals/CHAPTER-03-HUSBAND-RESPONSIBILITY-CHARTER.svg)
+
+**Status:** Initial editorial draft. Qur'an 4:34 interpretation, printed-source collation and all specialist review gates remain pending.
