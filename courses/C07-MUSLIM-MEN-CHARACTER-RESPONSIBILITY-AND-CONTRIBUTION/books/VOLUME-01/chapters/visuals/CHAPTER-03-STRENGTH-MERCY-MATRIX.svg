@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+  <title id="title">قوت اور رحمت کا توازن — Strength and Mercy Matrix</title>
+  <desc id="desc">An Urdu educational matrix comparing responsible strength and compassion with their harmful opposites. It highlights justice, safe protection, humility and service, and warns against domination, passivity, arrogance and public shaming.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f3ec}.dark{fill:#203c37}.panel{fill:#fff;stroke:#d8d2c5;stroke-width:2}
+      .title{font:700 36px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#fff}
+      .sub{font:18px 'Noto Sans Arabic',sans-serif;fill:#e5eeea}
+      .h{font:700 25px 'Noto Sans Arabic',sans-serif;fill:#203c37}
+      .t{font:19px 'Noto Sans Arabic',sans-serif;fill:#26332f}
+      .small{font:16px 'Noto Sans Arabic',sans-serif;fill:#56645e}
+      .good{fill:#edf3ef;stroke:#c4d6cb;stroke-width:1.5}
+      .bad{fill:#f5eee8;stroke:#ddc7b7;stroke-width:1.5}
+      .rule{stroke:#ded9cf;stroke-width:1.5}
+      .tag{fill:#dbe8df;stroke:#9db9a8;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="850"/>
+  <rect class="dark" x="34" y="28" width="1132" height="118" rx="20"/>
+  <text class="title" x="1128" y="80" text-anchor="end">قوت اور رحمت کا توازن</text>
+  <text class="sub" x="1128" y="116" text-anchor="end">اسلامی اخلاق میں طاقت کا مقصد: حق، حفاظت، خدمت اور انصاف</text>
+
+  <text class="h" x="1138" y="194" text-anchor="end">چار رویّوں کا تقابل</text>
+
+  <rect class="good" x="622" y="220" width="526" height="220" rx="18"/>
+  <rect class="bad" x="52" y="220" width="526" height="220" rx="18"/>
+  <rect class="bad" x="622" y="462" width="526" height="220" rx="18"/>
+  <rect class="good" x="52" y="462" width="526" height="220" rx="18"/>
+
+  <text class="h" x="1110" y="264" text-anchor="end">قوت + رحمت</text>
+  <text class="t" x="1110" y="308" text-anchor="end">• حق کے لیے ثابت قدمی</text>
+  <text class="t" x="1110" y="348" text-anchor="end">• کمزور کی محفوظ مدد</text>
+  <text class="t" x="1110" y="388" text-anchor="end">• اختیار کے ساتھ انصاف</text>
+  <text class="t" x="1110" y="428" text-anchor="end">• غلطی پر اصلاح اور خدمت</text>
+
+  <text class="h" x="540" y="264" text-anchor="end">قوت بغیر رحمت</text>
+  <text class="t" x="540" y="308" text-anchor="end">• دھمکی اور غلبہ جمانا</text>
+  <text class="t" x="540" y="348" text-anchor="end">• کمزور کی تذلیل</text>
+  <text class="t" x="540" y="388" text-anchor="end">• اختیار کا ناجائز استعمال</text>
+  <text class="t" x="540" y="428" text-anchor="end">• انتقام اور تکبر</text>
+
+  <text class="h" x="1110" y="506" text-anchor="end">رحمت کے ساتھ وقار</text>
+  <text class="t" x="1110" y="550" text-anchor="end">• نرم مگر واضح گفتگو</text>
+  <text class="t" x="1110" y="590" text-anchor="end">• مشورہ اور احترام</text>
+  <text class="t" x="1110" y="630" text-anchor="end">• مدد اور حدود کا لحاظ</text>
+  <text class="t" x="1110" y="670" text-anchor="end">• انصاف کے ساتھ معافی</text>
+
+  <text class="h" x="540" y="506" text-anchor="end">نرمی کو بے عملی سمجھنا</text>
+  <text class="t" x="540" y="550" text-anchor="end">• حق کی بات سے گریز</text>
+  <text class="t" x="540" y="590" text-anchor="end">• خطرے میں مدد نہ لینا</text>
+  <text class="t" x="540" y="630" text-anchor="end">• جائز حق چھوڑ دینا</text>
+  <text class="t" x="540" y="670" text-anchor="end">• ناانصافی کو معمول بنانا</text>
+
+  <rect class="panel" x="52" y="710" width="1096" height="92" rx="16"/>
+  <text class="h" x="1110" y="750" text-anchor="end">یاد رکھنے کا اصول</text>
+  <text class="small" x="1110" y="782" text-anchor="end">رحمت کا مطلب ظلم قبول کرنا نہیں؛ قوت کا مطلب دوسروں پر ظلم کرنا نہیں۔ حفاظت محفوظ اور قانونی طریقے سے کریں۔</text>
+  <text class="small" x="600" y="834" text-anchor="middle">تعلیمی بصری خاکہ — کسی فرد کی جسمانی طاقت یا قدر کی درجہ بندی نہیں</text>
+</svg>
