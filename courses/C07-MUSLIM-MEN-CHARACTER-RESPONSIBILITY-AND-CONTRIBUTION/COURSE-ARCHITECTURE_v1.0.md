@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13+
 - **Prerequisites:** A02, B01 and B05
 - **Primary discipline:** Islamic male education and family ethics
-- **Course status:** Initial draft production — Chapters 01–06 packages committed; 6/13 chapters; review pending
+- **Course status:** Initial draft production — Chapters 01–09 initial packages committed; 9/13 chapters; review pending
 
 ## Course Description
 
@@ -51,9 +51,9 @@ allocation is a new editorial proposal (decision D-03).
 
 | Measure | Current status |
 |---|---:|
-| Initial Urdu-first chapter packages | 6/13 |
-| Original planned SVG visuals | 12/26 |
-| Source registers created | 6/13 |
+| Initial Urdu-first chapter packages | 9/13 |
+| Original planned SVG visuals | 18/26 |
+| Source registers created | 9/13 |
 | Human scholarly / educational / safeguarding / language / editorial reviews | Pending |
 | Publication approval | None |
 
@@ -70,6 +70,12 @@ allocation is a new editorial proposal (decision D-03).
 **Chapter 06 — Fatherhood and Child Tarbiyah** now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Father Connection Guide SVG and Blessing Script Card SVG. It preserves the outline's C04 cross-reference to *Mothers, Fathers and Their Responsibilities* and also points to C03 for deeper parenting material. The manuscript distinguishes C07's 13+ introductory scope from C04's 18+ adult course. Its age-based connection model is pedagogical, not a fixed religious age taxonomy; it foregrounds mercy, fairness, child safety, agency and shared parental responsibilities. All source entries and human reviews remain pending.
 
 **Chapter 07 — Financial Provision and Halal Livelihood** now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Halal Career Compass SVG and Generosity Commitment Card SVG. It follows the three approved topic blocks: provision as worship (including the family's right over surplus and an honest day's wage); career choice and excellence (community need, layered skills and ihsan at work); and money's corruptions (riba and grey income, greed and the bigger-house trap, and generosity). The chapter preserves its C04 link to *Mothers, Fathers and Their Responsibilities* for adult-level family financial responsibilities and its D07 link to *Work, Wealth, Economics and Social Justice in Islam* for detailed commercial ethics, riba and Islamic finance. It is an introductory 13+ ethical chapter, not a personal financial guide or a fatwa on a named product, contract or person's income. Its source register includes Qur'anic locators 4:29, 4:135, 9:105, 17:34, 23:8, 28:26, 33:35 and 62:10; chapter-specific 2:275–279 for the riba topic; and Sahih al-Bukhari 2072/2079 and Sahih Muslim 1015. All entries remain UNVERIFIED pending printed-edition collation, approved Urdu translation, tafsir/commentary and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. Career and financial examples are non-prescriptive, and learners are not asked to disclose household income or debt.
+
+
+**Chapter 08 — Emotional Maturity and Communication** has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Emotion Vocabulary Card SVG and Listening Drills Sheet SVG. It follows the outline's three topics: emotional literacy, speaking skills and listening as discipline. The manuscript separates feelings from assumptions and actions, teaches practical communication skills without presenting them as treatment, and includes safeguarding boundaries for disclosures, threats and unsafe situations. Its religious locators remain UNVERIFIED; educational, emotional-health, safeguarding, Urdu and accessibility reviews remain pending.
+
+**Chapter 09 — Anger, Abuse and Self-Control** has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Anger Map Template SVG and Change Path Checklist SVG. It distinguishes anger as an emotion from abuse as harmful behaviour or a pattern of coercive control; rejects victim-blaming and excuses; and presents an early-warning / safe-pause protocol alongside full accountability, specialist perpetrator intervention and survivor/child safety. The Anger Map is private and may use a fictional character; students are not required to disclose family experiences. The manuscript includes India/J&K helpline locators which must be rechecked before publication. Religious, professional, clinical, legal, educational, local-service and accessibility reviews remain pending; no source is publication-approved.
+
 
 ## Source and Reference Requirements
 
