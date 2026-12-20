@@ -80,3 +80,16 @@ Chapter 05 — *Consent and the Marriage Contract* — now has an initial five-f
 - [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
 - [Contract Anatomy Diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-05-CONTRACT-ANATOMY-DIAGRAM.svg)
 - [Sample Nikah Certificate (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-05-SAMPLE-NIKAH-CERTIFICATE.svg)
+
+
+## Chapter 06 production update — 20 December 2026
+
+Chapter 06 — *Mahr and Financial Responsibilities* — now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Mahr Explainer Card SVG and Wedding and First-Year Budget Template SVG. It follows the approved three-topic scope: mahr as the wife's right (including prompt and deferred portions); financial duties (nafaqah, the wife's separate property and earnings, and cooperative models without injustice); and wedding/first-year budgeting with attention to ruinous spending. No fixed mahr limit, universal maintenance amount or individual legal/fiqh ruling is asserted. All religious source leads remain UNVERIFIED and require printed-source collation and qualified Hanafi/Ahl-e-Sunnat review. Local legal and financial claims require current specialist review. D-03 and D-04 remain open; no publication approval is implied.
+
+### Chapter 06 files
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-06-MAHR-AND-FINANCIAL-RESPONSIBILITIES.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Mahr Explainer Card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-06-MAHR-EXPLAINER-CARD.svg)
+- [Wedding and First-Year Budget Template (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-06-WEDDING-AND-FIRST-YEAR-BUDGET-TEMPLATE.svg)
