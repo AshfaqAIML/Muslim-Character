@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13+
 - **Prerequisites:** A02, B01 and B05
 - **Primary discipline:** Islamic male education and family ethics
-- **Course status:** Planned — no manuscript
+- **Course status:** Initial draft production — Chapter 01 package committed; 1/13 chapters; review pending
 
 ## Course Description
 
@@ -46,6 +46,18 @@ The parts grouping is a **new editorial proposal** (decision D-04 in the inspect
 
 Volume themes are quoted from the Books & Manuscript Catalogue §2; the chapter-to-volume
 allocation is a new editorial proposal (decision D-03).
+
+## Manuscript Production Status
+
+| Measure | Current status |
+|---|---:|
+| Initial Urdu-first chapter packages | 1/13 |
+| Original planned SVG visuals | 2/26 |
+| Source registers created | 1/13 |
+| Human scholarly / educational / safeguarding / language / editorial reviews | Pending |
+| Publication approval | None |
+
+**Chapter 01 — What Does It Mean to Be a Muslim Man?** has an initial five-file package: manuscript, separate teacher answer key, preliminary source register and two original SVG visuals. All religious source entries remain unverified or awaiting specialist review; selected print-edition collation and all human review gates remain open. This status does not approve the proposed D-03 volume allocation or D-04 parts grouping.
 
 ## Source and Reference Requirements
 
