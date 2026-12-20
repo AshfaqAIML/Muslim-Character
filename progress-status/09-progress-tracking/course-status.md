@@ -182,7 +182,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | C02 — Married Life and Responsibilities | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C03 — Parenting | 3 | No manuscript workspace found | 0 / planned | Planned |
 | C04 — Motherhood and Fatherhood | 1 | Chapters 01–12 manuscripts, separate teacher keys, preliminary source registers and 24 original SVG visuals committed | 12 / 12 | Initial drafts — review pending |
-| C05 — Childhood and Adolescent Tarbiyah | 1 | Chapters 01–02 Urdu-first manuscripts, separate teacher keys, preliminary source registers and 4 original SVG visuals committed | 2 / 12 | Initial drafts — review pending |
+| C05 — Childhood and Adolescent Tarbiyah | 1 | Chapters 01–03 Urdu-first manuscripts, separate teacher keys, preliminary source registers and 6 original SVG visuals committed | 3 / 12 | Initial drafts — review pending |
 | C06 — Muslim Women | 2 | No manuscript workspace found | 0 / planned | Planned |
 | C07 — Muslim Men | 1 | No manuscript workspace found | 0 / planned | Planned |
 
