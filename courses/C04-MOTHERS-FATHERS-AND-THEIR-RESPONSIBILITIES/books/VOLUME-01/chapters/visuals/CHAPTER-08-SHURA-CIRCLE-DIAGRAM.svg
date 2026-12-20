@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1220" viewBox="0 0 1600 1220" role="img" aria-labelledby="title desc">
+  <title id="title">خاندانی شوریٰ — باہمی مشاورت کا دائرہ</title>
+  <desc id="desc">ایک غیرتصویری اردو خاکہ جس میں خاندانی شوریٰ کے مرکزی اصول دکھائے گئے ہیں: متعلقہ افراد کو سننا، معلومات اور حقوق دیکھنا، متبادل پر غور کرنا، ذمہ داری سے فیصلہ کرنا، وجہ سمجھانا اور نظرِثانی کرنا۔ خاکہ واضح کرتا ہے کہ مشاورت ووٹنگ نہیں اور کسی فرد کے حق، رضامندی یا حفاظت کو ختم نہیں کرتی۔</desc>
+  <rect width="1600" height="1220" fill="#f4f3ed"/>
+  <rect x="42" y="36" width="1516" height="1148" rx="30" fill="#ffffff" stroke="#29485a" stroke-width="3"/>
+  <text x="800" y="108" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="50" font-weight="700" fill="#173447">خاندانی شوریٰ</text>
+  <text x="800" y="160" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="24" fill="#49606d">سننا، سمجھنا، مشورہ اور ذمہ داری کے ساتھ فیصلہ</text>
+
+  <circle cx="800" cy="612" r="232" fill="#edf3f3" stroke="#446577" stroke-width="5"/>
+  <circle cx="800" cy="612" r="170" fill="#173f50" stroke="#102d3a" stroke-width="4"/>
+  <text x="800" y="578" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="42" font-weight="700" fill="#ffffff">مشترکہ</text>
+  <text x="800" y="632" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="42" font-weight="700" fill="#ffffff">خاندانی</text>
+  <text x="800" y="686" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="27" font-weight="700" fill="#e4edf0">شوریٰ</text>
+
+  <g stroke="#8ba1a8" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M800 375 L800 300"/>
+    <path d="M1000 490 L1110 420"/>
+    <path d="M1000 735 L1110 810"/>
+    <path d="M800 850 L800 930"/>
+    <path d="M600 735 L490 810"/>
+    <path d="M600 490 L490 420"/>
+  </g>
+
+  <g font-family="Noto Sans Arabic, sans-serif" direction="rtl" unicode-bidi="plaintext">
+    <rect x="585" y="210" width="430" height="106" rx="18" fill="#e8f0f2" stroke="#446577" stroke-width="3"/>
+    <text x="800" y="254" text-anchor="middle" font-size="31" font-weight="700" fill="#173447">متعلقہ افراد کو سنیں</text>
+    <text x="800" y="290" text-anchor="middle" font-size="20" fill="#324c5a">کس پر فیصلہ اثر انداز ہوگا؟</text>
+
+    <rect x="1080" y="345" width="390" height="120" rx="18" fill="#edf1e8" stroke="#58704f" stroke-width="3"/>
+    <text x="1275" y="393" text-anchor="middle" font-size="31" font-weight="700" fill="#243d2a">حقائق اور حقوق</text>
+    <text x="1275" y="432" text-anchor="middle" font-size="20" fill="#40553f">علم، حفاظت، رضامندی اور حدود</text>
+
+    <rect x="1080" y="760" width="390" height="120" rx="18" fill="#f5eee3" stroke="#927044" stroke-width="3"/>
+    <text x="1275" y="808" text-anchor="middle" font-size="31" font-weight="700" fill="#594321">متبادل پر غور</text>
+    <text x="1275" y="847" text-anchor="middle" font-size="20" fill="#66543c">فائدے، مشکل اور ممکنہ اثرات</text>
+
+    <rect x="585" y="920" width="430" height="116" rx="18" fill="#eeeaf4" stroke="#6a5c82" stroke-width="3"/>
+    <text x="800" y="969" text-anchor="middle" font-size="31" font-weight="700" fill="#3d3350">ذمہ داری سے فیصلہ</text>
+    <text x="800" y="1008" text-anchor="middle" font-size="20" fill="#504965">وجہ، ذمہ دار شخص اور اگلا قدم</text>
+
+    <rect x="130" y="760" width="390" height="120" rx="18" fill="#e9eef2" stroke="#526b7a" stroke-width="3"/>
+    <text x="325" y="808" text-anchor="middle" font-size="31" font-weight="700" fill="#203c4b">وجہ سمجھائیں</text>
+    <text x="325" y="847" text-anchor="middle" font-size="20" fill="#3d5360">عمر اور ضرورت کے مطابق وضاحت</text>
+
+    <rect x="130" y="345" width="390" height="120" rx="18" fill="#f3e9e8" stroke="#8a5b55" stroke-width="3"/>
+    <text x="325" y="393" text-anchor="middle" font-size="31" font-weight="700" fill="#563a37">نظرِثانی کریں</text>
+    <text x="325" y="432" text-anchor="middle" font-size="20" fill="#604744">حالات بدلیں تو دوبارہ جائزہ</text>
+  </g>
+
+  <rect x="130" y="1070" width="1340" height="70" rx="16" fill="#173447"/>
+  <text x="800" y="1115" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="24" font-weight="700" fill="#ffffff">شوریٰ ووٹنگ نہیں؛ کسی فرد کا حق، رضامندی یا حفاظت اکثریت سے ختم نہیں ہوتی۔</text>
+</svg>
