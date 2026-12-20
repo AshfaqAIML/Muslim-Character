@@ -1124,4 +1124,25 @@ Initial five-file Urdu-first package committed for *Family Decision-Making*. Bef
 
 All Qur'anic, Hadith and classical religious entries remain **UNVERIFIED**. No fatwa, custody/guardianship ruling, legal opinion, medical/psychological advice, mediation approval, scholarly approval, safeguarding approval or publication clearance may be represented as complete without named human review.
 
-**Next C04 drafting task:** Chapter 09 — *Supporting Children Through Difficulties*. Re-open its exact approved outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
+
+
+
+### C04 — Chapter 09 initial editorial package — 20 December 2026
+
+## Chapter 09 production record — 20 December 2026
+
+Chapter 09 — *Supporting Children Through Difficulties* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/CHAPTER-09-SUPPORTING-CHILDREN-THROUGH-DIFFICULTIES.md)
+- [Separate teacher answer key](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Support Ladder SVG](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/visuals/CHAPTER-09-SUPPORT-LADDER.svg)
+- [Bullying Response Protocol SVG](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/visuals/CHAPTER-09-BULLYING-RESPONSE-PROTOCOL.svg)
+
+The package follows the approved outline: the parent-support stance; academic failure, bullying, anxiety/fear, grief and change; and professional-help decisions including warning signs, provider selection and school support. It adds a practical family response protocol. The manuscript places safety, calm presence and listening before ordinary coaching. For bullying it assigns protection and follow-up to responsible adults; it does not endorse retaliation or forced mediation. Anxiety and grief sections remain non-clinical. Immediate risk or self-harm concerns require prompt local support and cannot wait for an exercise or routine school process.
+
+The source register records online UNICEF guidance on bullying, school response, anxiety, adolescent support, bereavement and crisis coping, plus current RCI guidance on the Central Rehabilitation Register. RCI language is limited to checking credentials and active registration when a provider claims the regulated clinical-psychologist category; it does not imply one registration rule for every mental-health professional. The B06 Chapter 10 cross-reference is retained for learner-facing resilience and help-seeking. No Qur'anic quotation or Hadith has been inserted. All Qur'anic, Hadith and classical religious source leads remain **UNVERIFIED**; printed collation and qualified Sunni Hanafi/Ahl-e-Sunnat review remain open. Clinical/psychological, school education, safeguarding, India/J&K regulatory/legal, Urdu/Arabic, editorial and accessibility reviews remain open. No scholarly, clinical, legal, safeguarding or publication approval is implied.
+
+C04 first-draft progress is **9/12 initial packages and 18/24 planned SVG visuals**. Chapters 10–12 remain at outline stage. D-03 and D-04 remain curriculum-owner decisions.
+
+**Next C04 drafting task:** Chapter 10 — *Parenting During Family Separation*. Re-open its exact approved outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
