@@ -13,13 +13,21 @@
 | 03 | [The Status and Responsibilities of Fathers](CHAPTER-03-STATUS-AND-RESPONSIBILITIES-OF-FATHERS.md) | 5 files | 2 |
 | 04 | [Maternal Care and Child Development](CHAPTER-04-MATERNAL-CARE-AND-CHILD-DEVELOPMENT.md) | 5 files | 2 |
 | 05 | [Fatherhood, Presence and Emotional Support](CHAPTER-05-FATHERHOOD-PRESENCE-AND-EMOTIONAL-SUPPORT.md) | 5 files | 2 |
-| 06 | [Financial Provision and Household Responsibility](../chapter-outlines/CHAPTER-06-OUTLINE.md) | Planned | 0 |
+| 06 | [Financial Provision and Household Responsibility](CHAPTER-06-FINANCIAL-PROVISION-AND-HOUSEHOLD-RESPONSIBILITY.md) | 5 files | 2 |
 | 07 | [Shared Educational Responsibility](../chapter-outlines/CHAPTER-07-OUTLINE.md) | Planned | 0 |
 | 08 | [Family Decision-Making](../chapter-outlines/CHAPTER-08-OUTLINE.md) | Planned | 0 |
 | 09 | [Supporting Children Through Difficulties](../chapter-outlines/CHAPTER-09-OUTLINE.md) | Planned | 0 |
 | 10 | [Parenting During Family Separation](../chapter-outlines/CHAPTER-10-OUTLINE.md) | Planned | 0 |
 | 11 | [Care for Elderly Parents](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Planned | 0 |
 | 12 | [Building a Compassionate Family Culture](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Planned | 0 |
+
+## Chapter 06 files
+
+- [Urdu-first manuscript](CHAPTER-06-FINANCIAL-PROVISION-AND-HOUSEHOLD-RESPONSIBILITY.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Family Financial Architecture Checklist SVG](visuals/CHAPTER-06-FAMILY-FINANCIAL-ARCHITECTURE-CHECKLIST.svg)
+- [Will Planning Starter SVG](visuals/CHAPTER-06-WILL-PLANNING-STARTER.svg)
 
 ## Chapter 05 files
 
@@ -63,9 +71,9 @@
 
 ## Progress
 
-- C04 overall: **5/12 initial chapter packages; 10/24 planned SVG visuals.**
-- Volume I: **5/12 initial chapter packages; 10/24 planned SVG visuals.**
-- Chapters 06–12 remain at outline stage.
+- C04 overall: **6/12 initial chapter packages; 12/24 planned SVG visuals.**
+- Volume I: **6/12 initial chapter packages; 12/24 planned SVG visuals.**
+- Chapters 07–12 remain at outline stage.
 - All religious entries remain **UNVERIFIED**. Selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review remain open.
 - Educational/family, child-rights/safeguarding, Urdu/Arabic proofreading, editorial, RTL/layout and SVG accessibility reviews remain open.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
@@ -106,4 +114,13 @@
 - Affection must respect a child's bodily boundaries and preferences; direct eye contact is not compulsory for every child.
 - The bedtime ritual is an optional calming routine, not a prescribed religious ritual.
 - Apology means accepting responsibility for harmful adult conduct; do not demand immediate forgiveness or use apology to excuse repeated harm.
+
+
+
+### Chapter 06 scope notes
+
+- C02 Chapter 05 owns detailed marital property, mahr, nafaqah, spouse contribution, money meeting, accounts, debt/savings and zakat within marriage; C04 Chapter 06 focuses on child/dependant-family planning, education goals, risk protection, resilience and documentation.
+- Bukhari 5351 and Muslim 995 are separate Hadith locators; all religious sources remain UNVERIFIED pending printed-edition collation.
+- No universal budget percentage, emergency-fund amount, investment scheme, return or insurance/takaful product is recommended.
+- The will-planning starter is a checklist, not a will form, legal opinion or inheritance calculator. J&K succession law and personal-law application require qualified local review.
 
