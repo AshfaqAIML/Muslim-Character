@@ -891,3 +891,28 @@ Initial five-file Urdu-first package committed for *Partnership Between Parents*
 - Complete Urdu/Arabic proofreading, RTL layout, SVG accessibility/contrast, educational review, safeguarding review, editorial and qualified scholarly review. Keep D-03 and D-04 open until curriculum-owner decisions.
 
 All religious entries remain **UNVERIFIED**. No fiqh ruling, legal opinion, clinical conclusion, safeguarding approval, scholarly approval or publication clearance may be represented as verified without documented human review.
+
+
+---
+
+## C03 — Chapter 17 initial editorial package committed — 20 December 2026
+
+The final C03 chapter, Chapter 17 — *Raising Responsible and Independent Adults* — has been committed as an initial five-file Urdu-first editorial package: manuscript, separate teacher answer key, preliminary source register and two original accessible SVG visuals (Release Milestones and Family Blessing Card; Life-Skills Checklist).
+
+C03 initial drafting is complete: **17/17 chapter packages and 34/34 planned SVG visuals**. Volume I is 6/6 packages and 12/12 visuals; Volume II is 6/6 and 12/12; Volume III is 5/5 and 10/10. This is production completion, not approval or publication readiness.
+
+The Chapter 17 manuscript centres the parent-facing transition: counsel and gradual transfer of responsibilities; verification and practice of household, health, financial, administrative, digital and relationship skills; parents shifting from managers to consultants; and an open, respectful family relationship if the adult child leaves or returns home. It avoids treating leaving home, immediate financial self-sufficiency, marriage or future grandchildren as universal milestones. The blessing card invites personal wording and does not invent or prescribe a transmitted du'a or ceremony.
+
+Cross-course boundaries: C05 Chapter 11 owns learner-facing preparation and life-skills education; B05 Chapters 10 and 12 own young-person self-accountability and broad adulthood readiness; D07 owns detailed Islamic finance; C03 Chapter 14 supports individualised and strengths-based treatment of different abilities and support needs. C03 Chapter 17 is about the parent's release and the continuing parent–adult-child relationship.
+
+Religious source leads remain UNVERIFIED. No Qur'anic Arabic, translation, specific Hadith, legal ruling or prescribed du'a is quoted. Research leads include an Indian emerging-adulthood study with modest samples; autonomy-support studies conducted with US and Lithuanian samples, with transferability cautions; and current RBI financial-education resources.
+
+### Remaining C03 work — review and verification
+
+- Upload the selected printed Mushaf, approved Urdu translation and Tafsir editions, and the selected Hadith/classical books, or record their exact publisher, editor/translator, edition, printing and year details.
+- Collate every religious source against those editions; reconcile exact wording, numbering, translation and context; then obtain qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review.
+- Complete child/adult-development, family/clinical, financial-education, health/disability, educational, safeguarding, Urdu/Arabic, editorial, RTL and SVG accessibility reviews.
+- Resolve curriculum-owner decisions D-03 and D-04.
+- Re-check current official links and any financial/consumer-protection material at the time of final publication.
+
+No scholarly, clinical, legal, financial, safeguarding or publication approval is implied. The next C03 milestone is selected-source collation and multidisciplinary review, not further initial chapter drafting.
