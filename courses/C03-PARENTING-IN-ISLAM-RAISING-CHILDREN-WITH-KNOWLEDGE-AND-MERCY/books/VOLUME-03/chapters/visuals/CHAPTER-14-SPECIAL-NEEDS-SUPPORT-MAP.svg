@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1500" viewBox="0 0 1500 1500" role="img" aria-labelledby="title desc" xml:lang="ur">
+  <title id="title">خاندان کا معاونت کا نقشہ</title>
+  <desc id="desc">ایک قابلِ طباعت support map جس میں بچے کی آواز اور ترجیحات مرکز میں ہیں، اور صحت، تعلیم، assessment و بحالی، حقوق و سرٹیفکیشن، روزمرہ مدد و respite، اور کمیونٹی کے لیے رابطہ، تصدیق کی تاریخ اور اگلا قدم لکھنے کے خانے ہیں۔</desc>
+  <rect width="1500" height="1500" fill="#F7F5EF"/>
+  <rect x="35" y="35" width="1430" height="1430" rx="30" fill="#FFFFFF" stroke="#D9D5CA" stroke-width="3"/>
+  <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="middle" direction="rtl">
+    <text x="750" y="110" font-size="49" font-weight="700" fill="#203B35">خاندان کا معاونت کا نقشہ</text>
+    <text x="750" y="160" font-size="25" fill="#59665F">موجودہ رابطے، مدد کی ضرورت اور اگلے قدم کو ایک جگہ منظم کریں</text>
+  </g>
+  <rect x="390" y="205" width="720" height="180" rx="26" fill="#203B35"/>
+  <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="middle" direction="rtl">
+    <text x="750" y="265" font-size="37" font-weight="700" fill="#FFFFFF">مرکز میں بچہ</text>
+    <text x="750" y="315" font-size="25" fill="#EAF1ED">اس کی آواز • قوت • پسند • رابطے کا طریقہ • ترجیحات</text>
+    <text x="750" y="355" font-size="21" fill="#EAF1ED">یہ نقشہ بچے کے لیے ہے، بچے کو کسی label تک محدود کرنے کے لیے نہیں</text>
+  </g>
+  <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl">
+    <rect x="70" y="435" width="650" height="260" rx="22" fill="#EAF1ED" stroke="#66877A" stroke-width="3"/>
+    <text x="680" y="490" font-size="32" font-weight="700" fill="#203B35" text-anchor="end">۱۔ صحت اور طبی رابطے</text>
+    <text x="680" y="535" font-size="22" fill="#40554C" text-anchor="end">ڈاکٹر / متعلقہ ماہر / follow-up</text>
+    <text x="680" y="585" font-size="20" fill="#40554C" text-anchor="end">رابطہ یا ادارہ:</text><line x1="120" y1="592" x2="520" y2="592" stroke="#AEB8B1" stroke-width="2"/>
+    <text x="680" y="632" font-size="20" fill="#40554C" text-anchor="end">تصدیق کی تاریخ:</text><line x1="120" y1="640" x2="520" y2="640" stroke="#AEB8B1" stroke-width="2"/>
+    <text x="680" y="677" font-size="20" fill="#40554C" text-anchor="end">اگلا قدم:</text><line x1="120" y1="684" x2="520" y2="684" stroke="#AEB8B1" stroke-width="2"/>
+
+    <rect x="780" y="435" width="650" height="260" rx="22" fill="#F5EFE5" stroke="#B28B56" stroke-width="3"/>
+    <text x="1390" y="490" font-size="32" font-weight="700" fill="#57452F" text-anchor="end">۲۔ تعلیم اور اسکول</text>
+    <text x="1390" y="535" font-size="22" fill="#5C4D3D" text-anchor="end">استاد / special educator / IEP</text>
+    <text x="1390" y="585" font-size="20" fill="#5C4D3D" text-anchor="end">رابطہ یا ادارہ:</text><line x1="830" y1="592" x2="1230" y2="592" stroke="#BBAE9B" stroke-width="2"/>
+    <text x="1390" y="632" font-size="20" fill="#5C4D3D" text-anchor="end">تصدیق کی تاریخ:</text><line x1="830" y1="640" x2="1230" y2="640" stroke="#BBAE9B" stroke-width="2"/>
+    <text x="1390" y="677" font-size="20" fill="#5C4D3D" text-anchor="end">اگلا قدم:</text><line x1="830" y1="684" x2="1230" y2="684" stroke="#BBAE9B" stroke-width="2"/>
+
+    <rect x="70" y="735" width="650" height="260" rx="22" fill="#EEF0F7" stroke="#7A82A8" stroke-width="3"/>
+    <text x="680" y="790" font-size="32" font-weight="700" fill="#303956" text-anchor="end">۳۔ Assessment اور بحالی</text>
+    <text x="680" y="835" font-size="22" fill="#414A67" text-anchor="end">مجاز ماہر / therapy / assistive device</text>
+    <text x="680" y="885" font-size="20" fill="#414A67" text-anchor="end">رابطہ یا ادارہ:</text><line x1="120" y1="892" x2="520" y2="892" stroke="#AEB3C8" stroke-width="2"/>
+    <text x="680" y="932" font-size="20" fill="#414A67" text-anchor="end">تصدیق کی تاریخ:</text><line x1="120" y1="940" x2="520" y2="940" stroke="#AEB3C8" stroke-width="2"/>
+    <text x="680" y="977" font-size="20" fill="#414A67" text-anchor="end">اگلا قدم:</text><line x1="120" y1="984" x2="520" y2="984" stroke="#AEB3C8" stroke-width="2"/>
+
+    <rect x="780" y="735" width="650" height="260" rx="22" fill="#F3EBF0" stroke="#A47B92" stroke-width="3"/>
+    <text x="1390" y="790" font-size="32" font-weight="700" fill="#563E4E" text-anchor="end">۴۔ حقوق اور سرٹیفکیشن</text>
+    <text x="1390" y="835" font-size="22" fill="#624D5A" text-anchor="end">UDID / مجاز اتھارٹی / قانونی مدد</text>
+    <text x="1390" y="885" font-size="20" fill="#624D5A" text-anchor="end">رابطہ یا ادارہ:</text><line x1="830" y1="892" x2="1230" y2="892" stroke="#BCA7B3" stroke-width="2"/>
+    <text x="1390" y="932" font-size="20" fill="#624D5A" text-anchor="end">تصدیق کی تاریخ:</text><line x1="830" y1="940" x2="1230" y2="940" stroke="#BCA7B3" stroke-width="2"/>
+    <text x="1390" y="977" font-size="20" fill="#624D5A" text-anchor="end">اگلا قدم:</text><line x1="830" y1="984" x2="1230" y2="984" stroke="#BCA7B3" stroke-width="2"/>
+
+    <rect x="70" y="1035" width="650" height="260" rx="22" fill="#F0F1EA" stroke="#89936F" stroke-width="3"/>
+    <text x="680" y="1090" font-size="32" font-weight="700" fill="#465033" text-anchor="end">۵۔ روزمرہ مدد اور respite</text>
+    <text x="680" y="1135" font-size="22" fill="#566047" text-anchor="end">محفوظ caregiver / سواری / آرام کا وقفہ</text>
+    <text x="680" y="1185" font-size="20" fill="#566047" text-anchor="end">رابطہ یا انتظام:</text><line x1="120" y1="1192" x2="520" y2="1192" stroke="#B3B9A2" stroke-width="2"/>
+    <text x="680" y="1232" font-size="20" fill="#566047" text-anchor="end">تصدیق کی تاریخ:</text><line x1="120" y1="1240" x2="520" y2="1240" stroke="#B3B9A2" stroke-width="2"/>
+    <text x="680" y="1277" font-size="20" fill="#566047" text-anchor="end">اگلا قدم:</text><line x1="120" y1="1284" x2="520" y2="1284" stroke="#B3B9A2" stroke-width="2"/>
+
+    <rect x="780" y="1035" width="650" height="260" rx="22" fill="#EAF0F2" stroke="#6F929B" stroke-width="3"/>
+    <text x="1390" y="1090" font-size="32" font-weight="700" fill="#2D5059" text-anchor="end">۶۔ بہن بھائی اور کمیونٹی</text>
+    <text x="1390" y="1135" font-size="22" fill="#405C63" text-anchor="end">الگ وقت / parent group / قابلِ اعتماد معاونت</text>
+    <text x="1390" y="1185" font-size="20" fill="#405C63" text-anchor="end">رابطہ یا انتظام:</text><line x1="830" y1="1192" x2="1230" y2="1192" stroke="#A9B8BC" stroke-width="2"/>
+    <text x="1390" y="1232" font-size="20" fill="#405C63" text-anchor="end">تصدیق کی تاریخ:</text><line x1="830" y1="1240" x2="1230" y2="1240" stroke="#A9B8BC" stroke-width="2"/>
+    <text x="1390" y="1277" font-size="20" fill="#405C63" text-anchor="end">اگلا قدم:</text><line x1="830" y1="1284" x2="1230" y2="1284" stroke="#A9B8BC" stroke-width="2"/>
+  </g>
+  <rect x="70" y="1330" width="1360" height="85" rx="18" fill="#203B35"/>
+  <text x="750" y="1385" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="middle" direction="rtl">یاد رکھیں: رابطہ اور خدمت کی دستیابی، اہلیت، اخراجات اور حفاظت کی موجودہ تصدیق ضروری ہے۔</text>
+  <text x="750" y="1445" font-family="Arial, sans-serif" font-size="17" fill="#68736D" text-anchor="middle">C03 — Chapter 14 | تعلیمی ورک شیٹ، طبی یا قانونی مشورہ نہیں</text>
+</svg>
