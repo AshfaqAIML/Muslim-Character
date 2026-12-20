@@ -679,3 +679,18 @@ Initial five-file package committed for *Spiritual Environment of the Home*. Bef
 - Complete educational, Urdu/Arabic, editorial and accessibility review, including RTL layout and SVG checks. Keep D-03 and D-04 open until curriculum-owner decision.
 
 All religious entries remain UNVERIFIED. No religious quotation, fiqh ruling, medical recommendation, scholarly approval or publication status may be represented as verified without documented human review.
+
+
+## C03 — Chapter 05 review and source-verification work — 20 December 2026
+
+Initial five-file package committed for *Infancy and Early Childhood*. Before any chapter is treated as reviewed or publication-ready:
+
+- Collate Qur'an 2:233, 31:13–19 and 25:74 (and any other retained passage) against the approved printed Mushaf, Kanz-ul-Iman and relevant tafsir. Confirm the verse context and ensure no individualized feeding/weaning timetable or unverified formula is inferred.
+- Verify Sahih al-Bukhari 5997 and 516 in the selected printed editions: narrator, complete Arabic wording, kitab/bab, edition-specific numbering, translation, variants, relevant classical sharh and the exact educational use. Obtain qualified Sunni Hanafi/Ahl-e-Sunnat review. Do not derive a prayer-validity or movement ruling from the narration without specialist fiqh review.
+- Obtain paediatric and developmental review of responsive feeding, sleep wording, early language, play, developmental milestone framing and referral language. Recheck WHO's 2023 complementary-feeding recommendation at publication and preserve its 6–23-month age scope; do not generalize it to newborns or replace local clinical advice.
+- Review the WHO/UNICEF/World Bank Nurturing Care Framework (2018), UNICEF first-two-years parenting guidance and current CDC developmental resources. Confirm the latest versions and applicability to Indian families; CDC milestones are not a diagnostic or standardized screening tool.
+- Obtain qualified local clinical guidance for safe sleep and age-appropriate feeding if such specifics are retained in a future revision. This manuscript intentionally does not prescribe a sleep position, feeding schedule, sleep-training method, diagnosis or treatment.
+- Complete safeguarding review of physical affection, child bodily boundaries, carer selection, privacy, images and unsafe secrets. Ensure no forced hugs/kisses and no humiliating or coercive practice.
+- Complete educational, Urdu/Arabic proofreading, editorial and accessibility review; validate right-to-left layout and both SVGs. Keep D-03 and D-04 open until curriculum-owner decision.
+
+All religious entries remain UNVERIFIED. No religious quotation, fiqh ruling, medical recommendation, developmental diagnosis, scholarly approval or publication status may be represented as verified without documented human review. Chapter 06 retains the detailed emotional-security, separation/fears and play-as-language material.
