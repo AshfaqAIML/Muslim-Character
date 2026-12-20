@@ -1,3 +1,21 @@
+### C07 — Chapter 03 initial editorial package — 20 December 2026
+
+## Chapter 03 production record — 20 December 2026
+
+Chapter 03 — *Strength With Mercy and Humility* — now has an initial five-file Urdu-first editorial package in the proposed Volume I workspace: manuscript, separate teacher answer key, preliminary source and verification register, Strength-Mercy Matrix SVG and Service Opportunities List SVG. C07 progress is **3/13 initial chapter packages and 6/26 planned SVG visuals**. Chapters 04–13 remain outlines only.
+
+The package follows the approved three-topic outline: (1) the prophetic blend — courage and firmness alongside mercy, consultation and service at home; (2) strength in service — safe protection of vulnerable people, standing for justice even when inconvenient, and physical health as an individualised responsibility; and (3) humility in strength — recognising dependence on Allah, willingly doing useful work without status-seeking, and giving fair credit to others. The manuscript does not equate strength with domination, violence or unlimited authority. Its practical safeguarding guidance rejects vigilantism and directs learners toward safe adults, institutions and lawful support.
+
+**Source qualifications:** Qur'anic research leads are 3:159, 4:36, 93:9–10, 5:8 and 25:63. Hadith locators are Sahih al-Bukhari 676, Sahih Muslim 2664 and Sahih Muslim 2588. Online source pages provide preliminary text and numbering locators: Bukhari 676 describes the Prophet's ﷺ service to his household; Muslim 2664 praises beneficial effort and seeking Allah's help while explicitly recognising that there is good in both the strong and weak believer; Muslim 2588 discusses humility for Allah. No Arabic or verbatim translation is reproduced. Printed-edition collation, approved Urdu translation, tafsir/commentary, Hadith numbering and qualified scholarly review remain outstanding. All entries remain UNVERIFIED.
+
+The manuscript treats "physical training as amanah" as an educational application about health stewardship, not a universal religious fitness requirement, prescribed sport or body standard. The protection activity is age-appropriate and non-violent. No learner is required to disclose personal experiences or a vulnerable person's identity. Humility is not framed as accepting abuse or surrendering legitimate rights; service must respect consent, privacy and fair treatment.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat and Hadith review, educational, safeguarding, Urdu/Arabic proofreading, editorial and accessibility reviews remain open. D-03 (proposed chapter-to-volume allocation) and D-04 (proposed parts grouping) remain curriculum-owner decisions. No scholarly or publication approval is implied.
+
+**Next C07 task:** Chapter 04 — *Honesty, Trustworthiness and Integrity.*
+
+---
+
 ### C07 — Chapter 02 initial editorial package committed — 20 December 2026
 
 ## Chapter 02 production record — 20 December 2026
@@ -218,7 +236,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | C04 — Motherhood and Fatherhood | 1 | Chapters 01–12 manuscripts, separate teacher keys, preliminary source registers and 24 original SVG visuals committed | 12 / 12 | Initial drafts — review pending |
 | C05 — Childhood and Adolescent Tarbiyah | 1 | Chapters 01–12 Urdu-first manuscripts, separate teacher keys, preliminary source registers and 24 original SVG visuals committed | 12 / 12 | Initial drafts — review pending |
 | C06 — Muslim Women | 2 | Chapters 01–14 initial Urdu-first manuscripts, separate teacher keys, preliminary source registers and 28 original SVG visuals committed | 14 / 14 planned | Initial drafts — review pending |
-| C07 — Muslim Men | 1 | Chapters 01–02 initial five-file Urdu-first packages and 4 SVGs committed; review pending | 2/13 packages · 4/26 SVGs | Initial draft production |
+| C07 — Muslim Men | 1 | Chapters 01–03 initial five-file Urdu-first packages and 6 SVGs committed; review pending | 3/13 packages · 6/26 SVGs | Initial draft production |
 
 ### School D — Islam and the Modern World
 
