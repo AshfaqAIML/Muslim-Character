@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial draft production in progress.** Course Chapters 09–10 now have initial five-file Urdu-first editorial packages; Chapters 11–14 remain outline-only. The packages are not reviewed or approved teaching material, and no scholarly or publication approval is implied.
+**Status: Initial draft production in progress.** Course Chapters 09–11 now have initial five-file Urdu-first editorial packages; Chapters 12–14 remain outline-only. The packages are not reviewed or approved teaching material, and no scholarly or publication approval is implied.
 
 ## Book Identity
 
@@ -47,8 +47,9 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 
 - **Course Chapter 09 — Marriage, Rights and Family Responsibilities:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register, Women's Rights Summary Card SVG and Cultural Correction Guide SVG committed; review pending.
 - **Course Chapter 10 — Women and Professional Development:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register, Work Conditions Card SVG and Career and Family Seasons Planner SVG committed; review pending.
-- **Progress:** 2 / 6 proposed Volume II chapter packages; 4 / 12 proposed Volume II SVG visuals.
-- **Remaining chapters:** Course Chapters 11–14 remain outline-only.
+- **Course Chapter 11 — Social Participation and Community Service:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register, Participation Boundaries Card SVG and Service Project Starter SVG committed; review pending.
+- **Progress:** 3 / 6 proposed Volume II chapter packages; 6 / 12 proposed Volume II SVG visuals.
+- **Remaining chapters:** Course Chapters 12–14 remain outline-only.
 - **Source status:** all source-register entries remain UNVERIFIED pending selected printed-edition collation and qualified review.
 - **Owner decisions:** D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain unresolved curriculum-owner decisions.
 
