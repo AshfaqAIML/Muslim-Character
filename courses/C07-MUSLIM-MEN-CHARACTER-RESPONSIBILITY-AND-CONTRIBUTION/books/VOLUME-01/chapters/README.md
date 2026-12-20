@@ -31,14 +31,22 @@ This directory stores the chapter manuscripts and their separate teaching and ve
 - Visual 1 — [Strength-Mercy Matrix](visuals/CHAPTER-03-STRENGTH-MERCY-MATRIX.svg)
 - Visual 2 — [Service Opportunities List](visuals/CHAPTER-03-SERVICE-OPPORTUNITIES-LIST.svg)
 
+## Chapter 04 — Honesty, Trustworthiness and Integrity
+
+- [Urdu-first manuscript](CHAPTER-04-HONESTY-TRUSTWORTHINESS-AND-INTEGRITY.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Source and verification register](source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- Visual 1 — [Integrity Audit Sheet](visuals/CHAPTER-04-INTEGRITY-AUDIT-SHEET.svg)
+- Visual 2 — [Restitution Tracker](visuals/CHAPTER-04-RESTITUTION-TRACKER.svg)
+
 ## Production totals
 
 | Deliverable | Completed | Planned |
 |---|---:|---:|
-| Initial manuscript packages | 3 | 13 |
-| Teacher answer keys | 3 | 13 |
-| Source registers | 3 | 13 |
-| Original SVG visuals | 6 | 26 |
+| Initial manuscript packages | 4 | 13 |
+| Teacher answer keys | 4 | 13 |
+| Source registers | 4 | 13 |
+| Original SVG visuals | 8 | 26 |
 
 ## Editorial and scholarly status
 
@@ -49,4 +57,4 @@ This directory stores the chapter manuscripts and their separate teaching and ve
 - Urdu/Arabic proofreading, editorial and accessibility checks: pending.
 - Publication approval: not granted.
 
-The proposed chapter-to-volume allocation (D-03) and proposed three-part grouping (D-04) remain curriculum-owner decisions. No source entry in Chapters 01–03 is marked VERIFIED.
+The proposed chapter-to-volume allocation (D-03) and proposed three-part grouping (D-04) remain curriculum-owner decisions. No source entry in Chapters 01–04 is marked VERIFIED.
