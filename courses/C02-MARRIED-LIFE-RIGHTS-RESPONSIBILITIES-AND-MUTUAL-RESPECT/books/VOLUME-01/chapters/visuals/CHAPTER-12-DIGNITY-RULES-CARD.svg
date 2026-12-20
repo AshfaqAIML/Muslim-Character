@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Dignity Rules Card for Separation</title>
+<desc id="desc">Urdu-first card of practical dignity rules during separation: protect children, keep private matters off social media, document financial rights, avoid pressure, seek qualified advice and prioritise safety.</desc>
+<rect width="1200" height="900" rx="30" fill="#f5f4ef"/>
+<text x="600" y="75" text-anchor="middle" font-size="42" font-family="Noto Sans Arabic, sans-serif" fill="#26384b">علیحدگی کے دوران عزت کے اصول</text>
+<text x="600" y="118" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#68737d">Dignity rules · Practical educational checklist</text>
+<g font-family="Noto Sans Arabic, sans-serif" fill="#26384b">
+<rect x="85" y="160" width="1030" height="95" rx="17" fill="#e0eae4" stroke="#668a77" stroke-width="2"/>
+<circle cx="150" cy="207" r="25" fill="#668a77"/><text x="150" y="216" text-anchor="middle" font-size="24" fill="#fff">۱</text>
+<text x="1040" y="218" text-anchor="end" font-size="29">بچوں کو پیغام رساں یا فریق نہ بنائیں</text>
+<rect x="85" y="275" width="1030" height="95" rx="17" fill="#e3e8f3" stroke="#7785ab" stroke-width="2"/>
+<circle cx="150" cy="322" r="25" fill="#7785ab"/><text x="150" y="331" text-anchor="middle" font-size="24" fill="#fff">۲</text>
+<text x="1040" y="333" text-anchor="end" font-size="29">سوشل میڈیا پر تذلیل اور نجی افشا نہیں</text>
+<rect x="85" y="390" width="1030" height="95" rx="17" fill="#f3e8d5" stroke="#b18a4b" stroke-width="2"/>
+<circle cx="150" cy="437" r="25" fill="#b18a4b"/><text x="150" y="446" text-anchor="middle" font-size="24" fill="#fff">۳</text>
+<text x="1040" y="448" text-anchor="end" font-size="29">مہر، نفقہ اور ادائیگیوں کا الگ ریکارڈ رکھیں</text>
+<rect x="85" y="505" width="1030" height="95" rx="17" fill="#e0eae4" stroke="#668a77" stroke-width="2"/>
+<circle cx="150" cy="552" r="25" fill="#668a77"/><text x="150" y="561" text-anchor="middle" font-size="24" fill="#fff">۴</text>
+<text x="1040" y="563" text-anchor="end" font-size="29">آزاد قانونی اور فقہی مشورہ حاصل کریں</text>
+<rect x="85" y="620" width="1030" height="95" rx="17" fill="#e3e8f3" stroke="#7785ab" stroke-width="2"/>
+<circle cx="150" cy="667" r="25" fill="#7785ab"/><text x="150" y="676" text-anchor="middle" font-size="24" fill="#fff">۵</text>
+<text x="1040" y="678" text-anchor="end" font-size="29">صلح، واپسی یا معافی پر جبر نہ کریں</text>
+</g>
+<rect x="85" y="750" width="1030" height="95" rx="17" fill="#26384b"/>
+<text x="600" y="792" text-anchor="middle" font-size="26" font-family="Noto Sans Arabic, sans-serif" fill="#ffffff">حفاظت ہمیشہ خاندانی شہرت کے دباؤ پر مقدم ہے</text>
+<text x="600" y="825" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#ffffff">Educational checklist · Seek qualified help for actual cases</text>
+</svg>
