@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 13–14 have initial five-file Urdu-first editorial packages.** These packages are unverified first drafts, not scholarly approval or publication clearance. Chapters 15–17 remain at outline stage. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial drafting underway — Chapters 13–15 have initial five-file Urdu-first editorial packages.** These packages are unverified first drafts, not scholarly approval or publication clearance. Chapters 15–17 remain at outline stage. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
@@ -103,10 +103,27 @@ Chapter 14 — *Special Educational Needs and Individual Differences* — now ha
 - [Special Needs Support Map SVG](chapters/visuals/CHAPTER-14-SPECIAL-NEEDS-SUPPORT-MAP.svg)
 - [Sibling Care Checklist SVG](chapters/visuals/CHAPTER-14-SIBLING-CARE-CHECKLIST.svg)
 
-Volume III initial drafting progress: **2/5 chapter packages and 4/10 planned SVG visuals**. C03 overall initial drafting progress: **14/17 chapters and 28/34 planned SVG visuals**. This is draft production only; all human review gates remain open. Volume themes and chapter-to-volume allocation remain proposals under D-03, and D-04 remains open.
+Volume III initial drafting progress: **3/5 chapter packages and 6/10 planned SVG visuals**. C03 overall initial drafting progress: **15/17 chapters and 30/34 planned SVG visuals**. This is draft production only; all human review gates remain open. Volume themes and chapter-to-volume allocation remain proposals under D-03, and D-04 remains open.
 
 The chapter preserves the approved three-topic scope: (1) the dignity and individual strengths of every child, Prophet's ﷺ tenderness to vulnerable people as an unverified research area, and a no-blame religious frame; (2) assessment, diagnosis boundaries, school support, Indian disability/education frameworks and a private advocacy file; and (3) sibling wellbeing, caregiver respite and the support community. It is strengths-based and avoids reducing a child to a diagnosis. Screening is not diagnosis; the manuscript does not prescribe therapy or determine legal eligibility.
 
 The source register includes official references to the RPwD Act 2016, Samagra Shiksha, RBSK 2.0, UDID, RCI, National Trust and current WHO/UNICEF/UNESCO material. Local availability, current law, individual eligibility, credentials and service pathways require professional confirmation.
 
 All Qur'anic and Hadith research leads remain **UNVERIFIED**. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, disability-led, clinical/rehabilitation, inclusive-education, legal, sibling-wellbeing, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open.
+
+
+## Initial Drafting Record — Chapter 15 — 20 December 2026
+
+Chapter 15 — *Parents as Role Models* — now has an initial five-file Urdu-first editorial package:
+
+- [Manuscript](chapters/CHAPTER-15-PARENTS-AS-ROLE-MODELS.md)
+- [Separate teacher answer key](chapters/answer-keys/CHAPTER-15-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-15-SOURCE-REGISTER.md)
+- [Model Audit Sheet SVG](chapters/visuals/CHAPTER-15-MODEL-AUDIT-SHEET.svg)
+- [Repair Conversation Guide SVG](chapters/visuals/CHAPTER-15-REPAIR-CONVERSATION-GUIDE.svg)
+
+Volume III initial drafting progress: **3/5 chapter packages and 6/10 planned SVG visuals**. C03 overall initial drafting progress: **15/17 chapters and 30/34 planned SVG visuals**. This is draft production only; all human review gates remain open. Volume themes and chapter-to-volume allocation remain proposals under D-03, and D-04 remains open.
+
+The manuscript follows the approved three-topic scope: (1) the power of parental modelling, the child's observation of household relationships, anger, honesty and worship; (2) a five-domain audit of speech/anger/honesty, worship/ethical habits, family relationships, treatment of others, and screen/digital use; and (3) repairing the model through specific accountability, apology, appropriate restitution and visible change over time. The practical task is the five-domain self-audit and one visible change. It does not claim parents are the child's only influence or duplicate C04's detailed study of motherhood/fatherhood responsibilities. It distinguishes ordinary disagreement from violence, coercion and abuse.
+
+All Qur'anic and Hadith research leads remain **UNVERIFIED**; no Arabic text, translation or specific Hadith quotation is included. Contemporary research leads include UNICEF positive-parenting guidance, AAP family-media guidance and limited experimental observational-learning studies; their scope and evidence limitations are recorded. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, educational, family/safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open.
