@@ -19,7 +19,15 @@
 | 09 | [Supporting Children Through Difficulties](CHAPTER-09-SUPPORTING-CHILDREN-THROUGH-DIFFICULTIES.md) | 5 files | 2 |
 | 10 | [Parenting During Family Separation](CHAPTER-10-PARENTING-DURING-FAMILY-SEPARATION.md) | 5 files | 2 |
 | 11 | [Care for Elderly Parents](CHAPTER-11-CARE-FOR-ELDERLY-PARENTS.md) | 5 files | 2 |
-| 12 | [Building a Compassionate Family Culture](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Planned | 0 |
+| 12 | [Building a Compassionate Family Culture](CHAPTER-12-BUILDING-A-COMPASSIONATE-FAMILY-CULTURE.md) | 5 files | 2 |
+
+## Chapter 12 files
+
+- [Urdu-first manuscript](CHAPTER-12-BUILDING-A-COMPASSIONATE-FAMILY-CULTURE.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Family Culture Canvas SVG](visuals/CHAPTER-12-FAMILY-CULTURE-CANVAS.svg)
+- [Family Rituals Calendar SVG](visuals/CHAPTER-12-FAMILY-RITUALS-CALENDAR.svg)
 
 ## Chapter 11 files
 
@@ -111,7 +119,7 @@
 
 ## Progress
 
-- C04 overall: **11/12 initial chapter packages; 22/24 planned SVG visuals.**
+- C04 overall: **12/12 initial chapter packages; 24/24 planned SVG visuals.**
 - Volume I: **8/12 initial chapter packages; 16/24 planned SVG visuals.**
 - Chapter 12 remains at outline stage.
 - All religious entries remain **UNVERIFIED**. Selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review remain open.
@@ -222,3 +230,14 @@
 - Qur'an 31:14 and 31:15 are distinguished; kindness to non-Muslim parents is separated from obedience in a religiously prohibited matter. All Qur'anic, Hadith and classical leads remain UNVERIFIED.
 - Talqin and funeral rites are not presented as a complete ritual/fiqh manual. Sahih Muslim online locators 916a, 1004a, 939a and 943 require printed-source collation and qualified Hanafi/Ahl-e-Sunnat review.
 - J&K 2021 Rules and Srinagar helpline 14567 are signposts only; current tribunal procedures, services and local availability require confirmation.
+
+
+### Chapter 12 scope notes
+
+- Compassion combines warmth and clear limits; it does not remove accountability, child safety or the right to speak up.
+- Apology, repair, forgiveness, reconciliation and restored trust are distinct. No person is pressured to forgive, hug, reconcile or return to unsafe contact, especially in abuse/coercion cases.
+- Family rituals are flexible examples, not universal requirements; adapt for schedules, disability, finances, family structure and consent.
+- Gratitude and praise are truthful and specific; avoid sibling comparison and conditional affection.
+- Grandparents' experience and traditions may be honoured while preserving autonomy, child safety and other family members' rights.
+- Al-Furqan 25:74 is a chapter-specific Qur'anic research lead; no verse text or Hadith is quoted. All religious and classical leads remain UNVERIFIED.
+- Cross-course boundaries are preserved: Chapter 08 owns shura/decision-making; Chapter 09 owns child difficulty support; Chapter 10 owns separated-household parenting; Chapter 11 owns practical elder care.
