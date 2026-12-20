@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+<title id="title">ڈیجیٹل خطرات کا نقشہ — مواد، رابطہ، عمل اور حفاظت</title>
+<desc id="desc">غیر تصویری Urdu infographic جس میں آن لائن خطرات کی تین اقسام مواد، رابطہ اور عمل دکھائی گئی ہیں۔ نیچے خاندان کے حفاظتی اقدامات، والدین کے ساتھ رابطہ اور شیئر کرنے سے پہلے تصدیق کا اصول ہے۔ یہ مکمل cybercrime یا safeguarding protocol نہیں۔</desc>
+<defs><style>
+.bg{fill:#f6f8fb}.head{font-family:Arial,sans-serif;font-size:43px;font-weight:700;fill:#1b2d44}.sub{font-family:Arial,sans-serif;font-size:21px;fill:#506177}
+.panel{fill:#fff;stroke:#8495a8;stroke-width:2}.blue{fill:#eaf2fb;stroke:#567da3;stroke-width:2}.gold{fill:#fbf3e2;stroke:#a48743;stroke-width:2}.rose{fill:#f8edf1;stroke:#9a7181;stroke-width:2}.green{fill:#edf5ef;stroke:#668b70;stroke-width:2}
+.h{font-family:Arial,sans-serif;font-size:30px;font-weight:700;fill:#263d57}.body{font-family:Arial,sans-serif;font-size:20px;fill:#3e536b}.small{font-family:Arial,sans-serif;font-size:17px;fill:#586c81}
+</style></defs>
+<rect class="bg" width="1600" height="1200"/>
+<text class="head" x="800" y="68" text-anchor="middle">ڈیجیٹل خطرات کا نقشہ</text>
+<text class="sub" x="800" y="112" text-anchor="middle">آن لائن دنیا میں تین بنیادی سوال: کیا دکھائی دے رہا ہے؟ کون رابطہ کررہا ہے؟ ہم کیا کررہے ہیں؟</text>
+
+<rect class="blue" x="70" y="165" width="460" height="370" rx="24"/>
+<text class="h" x="300" y="225" text-anchor="middle">۱ — مواد</text>
+<text class="body" x="300" y="285" text-anchor="middle">نامناسب یا پریشان کن مواد</text>
+<text class="body" x="300" y="330" text-anchor="middle">غلط خبر / گمراہ کن دعویٰ</text>
+<text class="body" x="300" y="375" text-anchor="middle">فریب اور مشکوک اشتہار</text>
+<text class="small" x="300" y="465" text-anchor="middle">اگلا قدم: رکیں، ماخذ دیکھیں،</text>
+<text class="small" x="300" y="493" text-anchor="middle">ضرورت پر report کریں</text>
+
+<rect class="gold" x="570" y="165" width="460" height="370" rx="24"/>
+<text class="h" x="800" y="225" text-anchor="middle">۲ — رابطہ</text>
+<text class="body" x="800" y="285" text-anchor="middle">جھوٹی شناخت یا مشکوک اکاؤنٹ</text>
+<text class="body" x="800" y="330" text-anchor="middle">ذاتی معلومات یا تحائف کا دباؤ</text>
+<text class="body" x="800" y="375" text-anchor="middle">راز، دھمکی یا بلیک میلنگ</text>
+<text class="small" x="800" y="465" text-anchor="middle">اگلا قدم: جواب روکیں، محفوظ بالغ</text>
+<text class="small" x="800" y="493" text-anchor="middle">کو بتائیں، block/report</text>
+
+<rect class="rose" x="1070" y="165" width="460" height="370" rx="24"/>
+<text class="h" x="1300" y="225" text-anchor="middle">۳ — عمل</text>
+<text class="body" x="1300" y="285" text-anchor="middle">ہراسانی یا تضحیک</text>
+<text class="body" x="1300" y="330" text-anchor="middle">نجی تصویر/بات بلااجازت شیئر کرنا</text>
+<text class="body" x="1300" y="375" text-anchor="middle">غیر ذمہ دارانہ خریداری یا فریب</text>
+<text class="small" x="1300" y="465" text-anchor="middle">اگلا قدم: نقصان روکیں، مدد لیں،</text>
+<text class="small" x="1300" y="493" text-anchor="middle">جوابدہی اور اصلاح کا راستہ</text>
+
+<rect class="green" x="70" y="600" width="1460" height="260" rx="24"/>
+<text class="h" x="800" y="660" text-anchor="middle">خاندان کا حفاظتی نظام</text>
+<text class="body" x="800" y="720" text-anchor="middle">Settings ساتھ ترتیب دیں  •  Privacy اور location دیکھیں  •  Purchases محدود کریں</text>
+<text class="body" x="800" y="770" text-anchor="middle">قابلِ اعتماد بالغ طے کریں  •  No-punish reporting وعدہ کریں  •  وقتاً فوقتاً review</text>
+<text class="small" x="800" y="820" text-anchor="middle">Parental controls مددگار ہیں، مکمل تحفظ یا گفتگو کا متبادل نہیں۔</text>
+
+<rect class="panel" x="70" y="920" width="1460" height="175" rx="24"/>
+<text class="h" x="800" y="975" text-anchor="middle">Pause-before-share</text>
+<text class="body" x="800" y="1030" text-anchor="middle">Source • Author • Date • Evidence • Context</text>
+<text class="small" x="800" y="1065" text-anchor="middle">تصدیق نہ ہو تو آگے نہ بھیجیں۔ خطرہ ہو تو محفوظ مدد تک پہنچیں۔</text>
+<text class="small" x="800" y="1155" text-anchor="middle">C05 Chapter 09 — Digital Media and Online Risks | ابتدائی تعلیمی visual — review باقی</text>
+</svg>
