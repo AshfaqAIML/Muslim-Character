@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1120" viewBox="0 0 1440 1120" role="img" aria-labelledby="title desc">
+  <title id="title">حمل سے پہلے سال تک ماں اور بچے کی نگہداشت</title>
+  <desc id="desc">ایک تعلیمی نقشہ جو چار مراحل دکھاتا ہے: حمل کے دوران نگہداشت اور طبی follow-up، ولادت میں محفوظ اور باعزت سہولت، بعد از ولادت ماں کی صحت اور خاندان کی مدد، اور بچے کے پہلے سال میں جواب دہ نگہداشت و ترقیاتی اشارے۔ یہ چارٹ طبی تشخیص یا نفاس کی مدت کا حکم نہیں دیتا۔</desc>
+  <rect width="1440" height="1120" fill="#f6f4ed"/>
+  <rect x="48" y="42" width="1344" height="1036" rx="30" fill="#ffffff" stroke="#29485a" stroke-width="3"/>
+  <text x="720" y="112" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="43" font-weight="700" fill="#173447">حمل سے پہلے سال تک ماں اور بچے کی نگہداشت</text>
+  <text x="720" y="158" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#49606d">صحت، خاندان کی معاونت اور جواب دہ نگہداشت کا مسلسل سفر</text>
+  <path d="M250 280 H1190" stroke="#8aa0a8" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#8aa0a8">
+    <path d="M1177 265 L1200 280 L1177 295 Z"/>
+  </g>
+  <g>
+    <rect x="95" y="220" width="290" height="360" rx="22" fill="#e8f0f2" stroke="#446577" stroke-width="3"/>
+    <circle cx="240" cy="280" r="32" fill="#446577"/>
+    <text x="240" y="291" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#ffffff">1</text>
+    <text x="240" y="350" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="31" font-weight="700" fill="#173447">حمل</text>
+    <text x="240" y="405" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#324c5a">طبی معائنہ</text>
+    <text x="240" y="442" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#324c5a">غذا اور آرام</text>
+    <text x="240" y="479" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#324c5a">پیدائش کی تیاری</text>
+    <text x="240" y="535" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="18" fill="#49606d">ماں کی رضامندی اور سہارا</text>
+  </g>
+  <g>
+    <rect x="430" y="220" width="290" height="360" rx="22" fill="#edf1e8" stroke="#58704f" stroke-width="3"/>
+    <circle cx="575" cy="280" r="32" fill="#58704f"/>
+    <text x="575" y="291" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#ffffff">2</text>
+    <text x="575" y="350" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="31" font-weight="700" fill="#243d2a">ولادت</text>
+    <text x="575" y="405" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#40553f">محفوظ طبی نگہداشت</text>
+    <text x="575" y="442" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#40553f">باوقار سلوک</text>
+    <text x="575" y="479" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#40553f">ماں اور بچے کا جائزہ</text>
+    <text x="575" y="535" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="18" fill="#58704f">تربیت یافتہ عملے کی مدد</text>
+  </g>
+  <g>
+    <rect x="765" y="220" width="290" height="360" rx="22" fill="#f5eee3" stroke="#927044" stroke-width="3"/>
+    <circle cx="910" cy="280" r="32" fill="#927044"/>
+    <text x="910" y="291" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#ffffff">3</text>
+    <text x="910" y="350" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="31" font-weight="700" fill="#594321">بعد از ولادت</text>
+    <text x="910" y="405" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#66543c">طبی follow-up</text>
+    <text x="910" y="442" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#66543c">آرام اور غذائیت</text>
+    <text x="910" y="479" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#66543c">ذہنی صحت اور خاندان</text>
+    <text x="910" y="535" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="18" fill="#927044">مدد کی مدت ضرورت کے مطابق</text>
+  </g>
+  <g>
+    <rect x="1100" y="220" width="245" height="360" rx="22" fill="#eeeaf4" stroke="#6a5c82" stroke-width="3"/>
+    <circle cx="1222" cy="280" r="32" fill="#6a5c82"/>
+    <text x="1222" y="291" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#ffffff">4</text>
+    <text x="1222" y="350" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="30" font-weight="700" fill="#3d3350">پہلا سال</text>
+    <text x="1222" y="405" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="20" fill="#504965">تعلق اور گفتگو</text>
+    <text x="1222" y="442" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="20" fill="#504965">خوراک اور کھیل</text>
+    <text x="1222" y="479" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="20" fill="#504965">ترقیاتی مشاہدہ</text>
+    <text x="1222" y="535" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="18" fill="#6a5c82">ضرورت پر بروقت referral</text>
+  </g>
+  <rect x="130" y="660" width="1180" height="145" rx="22" fill="#173447"/>
+  <text x="720" y="715" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="30" font-weight="700" fill="#ffffff">خاندان کا مشترکہ کردار</text>
+  <text x="720" y="764" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="23" fill="#ffffff">آرام، گھر کے کام، بچے کی نگہداشت، طبی رابطہ اور ماں کی بات سننا</text>
+  <rect x="155" y="842" width="1130" height="105" rx="18" fill="#f5eee3" stroke="#927044" stroke-width="2"/>
+  <text x="720" y="888" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="25" font-weight="700" fill="#594321">چالیس دن صحت یابی کی مقررہ حد نہیں۔</text>
+  <text x="720" y="923" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="19" fill="#66543c">طبی follow-up اور معاونت ماں اور بچے کی ضرورت کے مطابق جاری رہتی ہے۔</text>
+  <text x="720" y="1005" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="18" fill="#526874">یہ تعلیمی نقشہ ہے؛ طبی فیصلہ، تشخیص یا فقہی حکم نہیں۔</text>
+</svg>
