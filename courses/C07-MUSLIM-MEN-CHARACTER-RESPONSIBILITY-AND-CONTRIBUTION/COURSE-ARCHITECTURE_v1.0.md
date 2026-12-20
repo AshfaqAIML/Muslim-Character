@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13+
 - **Prerequisites:** A02, B01 and B05
 - **Primary discipline:** Islamic male education and family ethics
-- **Course status:** Initial draft production — Chapters 01–03 packages committed; 3/13 chapters; review pending
+- **Course status:** Initial draft production — Chapters 01–04 packages committed; 4/13 chapters; review pending
 
 ## Course Description
 
@@ -51,9 +51,9 @@ allocation is a new editorial proposal (decision D-03).
 
 | Measure | Current status |
 |---|---:|
-| Initial Urdu-first chapter packages | 3/13 |
-| Original planned SVG visuals | 6/26 |
-| Source registers created | 3/13 |
+| Initial Urdu-first chapter packages | 4/13 |
+| Original planned SVG visuals | 8/26 |
+| Source registers created | 4/13 |
 | Human scholarly / educational / safeguarding / language / editorial reviews | Pending |
 | Publication approval | None |
 
@@ -62,6 +62,8 @@ allocation is a new editorial proposal (decision D-03).
 **Chapter 02 — Faith, Accountability and Self-Discipline** now also has an initial five-file package: Urdu-first manuscript, separate teacher answer key, preliminary source register, Five Daily Anchors SVG and Morning Routine Card SVG. The chapter distinguishes obligatory prayer from personal routine habits, treats weekly review as a non-ritual planning exercise, and keeps all source entries unverified pending print-edition collation and specialist review.
 
 **Chapter 03 — Strength With Mercy and Humility** now also has an initial five-file package: Urdu-first manuscript, separate teacher answer key, preliminary source register, Strength-Mercy Matrix SVG and Service Opportunities List SVG. The manuscript joins mercy with justice, service and humility; it treats physical training as an individualised health practice, not a universal religious fitness requirement. Protection is framed as safe and lawful support rather than vigilantism. All religious source entries remain unverified pending print-edition collation and qualified review.
+
+**Chapter 04 — Honesty, Trustworthiness and Integrity** now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Integrity Audit Sheet SVG and Restitution Tracker SVG. The manuscript distinguishes a debt that an able person unjustifiably delays from genuine inability to pay; treats tax compliance as jurisdiction-specific legal context rather than a blanket religious ruling; and identifies the al-Amin title as Sira tradition, not a Hadith citation. Source collation and all human reviews remain pending.
 
 ## Source and Reference Requirements
 
