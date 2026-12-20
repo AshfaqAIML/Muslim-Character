@@ -35,3 +35,14 @@ Official chapter titles and order remain controlled by the Master Curriculum Cat
 - [Husband Responsibility Charter (SVG)](visuals/CHAPTER-03-HUSBAND-RESPONSIBILITY-CHARTER.svg)
 
 **Status:** Initial editorial draft. Qur'an 4:34 interpretation, printed-source collation and all specialist review gates remain pending.
+
+
+## Chapter 04 — The Wife's Rights and Responsibilities
+
+- [Urdu-first manuscript](CHAPTER-04-THE-WIFES-RIGHTS-AND-RESPONSIBILITIES.md)
+- [Teacher answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Wife's Rights Card (SVG)](visuals/CHAPTER-04-WIFES-RIGHTS-CARD.svg)
+- [Honour Roll of Muslim Women (SVG)](visuals/CHAPTER-04-HONOUR-ROLL-OF-MUSLIM-WOMEN.svg)
+
+**Status:** Initial editorial draft; scholarly and publication review pending.
