@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C04
 
-This is the C04 course workspace. **Chapters 01–10 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and sixteen original accessible SVG visuals. Chapters 11–12 remain at outline stage. The package is an unverified first draft, not scholarly-approved or publication-ready teaching material.
+This is the C04 course workspace. **Chapters 01–10 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and twenty original accessible SVG visuals. Chapter 12 remains at outline stage. The package is an unverified first draft, not scholarly-approved or publication-ready teaching material.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the C04 course workspace. **Chapters 01–10 now have initial five-file 
 - Core textbook: *Muslim Motherhood and Fatherhood: Compassion, Responsibility and Family Leadership*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 18+ · Prerequisites: C03 recommended
-- Status: **Initial drafting underway — 10/12 chapter packages and 20/24 planned SVG visuals; all human review gates remain open**
+- Status: **Initial drafting underway — 11/12 chapter packages and 22/24 planned SVG visuals; all human review gates remain open**
 
 ## How to write a chapter here
 
@@ -40,8 +40,9 @@ This is the C04 course workspace. **Chapters 01–10 now have initial five-file 
 - Chapter 08 — [Family Decision-Making](books/VOLUME-01/chapters/CHAPTER-08-FAMILY-DECISION-MAKING.md): initial package drafted.
 - Chapter 09 — [Supporting Children Through Difficulties](books/VOLUME-01/chapters/CHAPTER-09-SUPPORTING-CHILDREN-THROUGH-DIFFICULTIES.md): initial package drafted.
 - Chapter 10 — [Parenting During Family Separation](books/VOLUME-01/chapters/CHAPTER-10-PARENTING-DURING-FAMILY-SEPARATION.md): initial package drafted.
+- Chapter 11 — [Care for Elderly Parents](books/VOLUME-01/chapters/CHAPTER-11-CARE-FOR-ELDERLY-PARENTS.md): initial package drafted.
 - The initial package contains a separate teacher answer key, preliminary source register and two original accessible non-depictive SVG visuals.
-- Initial drafting progress: **10/12 chapter packages and 20/24 planned SVG visuals**. Chapters 11–12 remain at outline stage.
+- Initial drafting progress: **11/12 chapter packages and 22/24 planned SVG visuals**. Chapter 12 remains at outline stage.
 - All religious source entries remain **UNVERIFIED**. Selected printed-source collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, educational/family, child-rights/safeguarding, Urdu/Arabic, editorial and accessibility review remain open.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
 
@@ -57,3 +58,7 @@ This is the C04 course workspace. **Chapters 01–10 now have initial five-file 
 
 - Chapter 10 follows the child-first, co-parenting and single-parent support topics. It distinguishes specific harmful loyalty-pressure behaviours from a clinical or legal label, and makes contact/co-parenting conditional on safety. The agreement template is educational only and does not amend a court order.
 - The Chapter 10 source register records AAP, UNICEF, NALSA and the specific Supreme Court judgment 2024 INSC 397 as contextual sources. The judgment is not treated as a universal custody formula. All Qur'anic, Hadith and classical religious leads remain UNVERIFIED; family-law, safeguarding, scholarly, educational, editorial and accessibility reviews remain open.
+
+
+- Chapter 11 follows the approved elder-care, practical planning and final-season topics. It centres the older parent's dignity, autonomy and consent; includes medical, financial, emotional and home-safety planning; and distributes sibling work according to capacity and parent preference. Caregiver respite is treated as part of sustainable care.
+- End-of-life care is qualified by the parent's preferences and clinical guidance. Talqin and funeral matters are source-led topics awaiting qualified Sunni Hanafi/Ahl-e-Sunnat review. The source register records WHO/DGHS, Elderline 14567, the Srinagar district helpline listing, India Code and J&K Rules 2021. All Qur'anic, Hadith and classical entries remain UNVERIFIED; legal, health, safeguarding, scholarly and accessibility reviews remain open.
