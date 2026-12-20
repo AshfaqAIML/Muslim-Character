@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">قوامیت — ذمہ داری اور جواب دہی کا مطالعہ</title>
+<desc id="desc">اردو تعلیمی خاکہ: قوامیت کو قرآن 4:34 کے سیاق میں مطالعے کا موضوع بتاتا ہے اور ذمہ داری، خدمت، مشاورت اور جواب دہی کو سوالات کے طور پر دکھاتا ہے۔ یہ مکمل فقہی تعریف نہیں اور غیر محدود اختیار یا تشدد کی اجازت نہیں دیتا۔</desc>
+<rect width="1200" height="1500" fill="#f5f2ea"/>
+<rect x="45" y="45" width="1110" height="1410" rx="32" fill="#fff" stroke="#d8d0c0" stroke-width="3"/>
+<rect x="45" y="45" width="1110" height="225" rx="32" fill="#263d38"/>
+<text x="600" y="135" text-anchor="middle" font-family="Noto Naskh Arabic, sans-serif" font-size="52" font-weight="700" fill="#fff">قوامیت (قِوامہ)</text>
+<text x="600" y="205" text-anchor="middle" font-family="Noto Naskh Arabic, sans-serif" font-size="27" fill="#e7dfce">قرآن 4:34 — سیاق، تفسیر اور فقہی تحقیق کا موضوع</text>
+<g font-family="Noto Naskh Arabic, sans-serif">
+<rect x="115" y="335" width="970" height="170" rx="24" fill="#e9eff6" stroke="#7189a8" stroke-width="3"/>
+<text x="600" y="405" text-anchor="middle" font-size="36" font-weight="700" fill="#344f70">ذمہ داری کے سوالات</text>
+<text x="600" y="462" text-anchor="middle" font-size="26" fill="#34465a">کفالت • جواب دہی • معروف • عدل</text>
+<rect x="115" y="555" width="970" height="170" rx="24" fill="#eaf0e9" stroke="#6f8b73" stroke-width="3"/>
+<text x="600" y="625" text-anchor="middle" font-size="36" font-weight="700" fill="#31553b">عملی خدمت کے سوالات</text>
+<text x="600" y="682" text-anchor="middle" font-size="26" fill="#344a38">خاندان کی ضروریات • مشاورت • عملی شرکت</text>
+<rect x="115" y="775" width="970" height="170" rx="24" fill="#f8eee1" stroke="#c29354" stroke-width="3"/>
+<text x="600" y="845" text-anchor="middle" font-size="36" font-weight="700" fill="#7a5526">علمی مطالعے کے تقاضے</text>
+<text x="600" y="902" text-anchor="middle" font-size="25" fill="#59452c">مکمل آیت • سیاق • تفسیر • فقہِ حنفی</text>
+<rect x="115" y="995" width="970" height="260" rx="24" fill="#f6e9e8" stroke="#bd7770" stroke-width="3"/>
+<text x="600" y="1065" text-anchor="middle" font-size="36" font-weight="700" fill="#793d38">کیا مراد نہیں؟</text>
+<text x="1010" y="1135" text-anchor="end" font-size="27" fill="#4a302e">• غیر محدود اختیار یا ہر معاملے میں کنٹرول</text>
+<text x="1010" y="1190" text-anchor="end" font-size="27" fill="#4a302e">• تذلیل، دھمکی، جبر یا تشدد کا جواز</text>
+<rect x="115" y="1300" width="970" height="95" rx="20" fill="#263d38"/>
+<text x="600" y="1358" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">یہ تعلیمی خاکہ ہے، مکمل فقہی تعریف یا فتویٰ نہیں۔</text>
+</g>
+</svg>
