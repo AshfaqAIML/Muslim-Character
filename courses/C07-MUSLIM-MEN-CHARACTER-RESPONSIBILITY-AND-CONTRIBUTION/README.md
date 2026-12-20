@@ -3,8 +3,8 @@
 **School C — The Muslim Family and Relationships** · Permanent course ID C07
 
 This C07 workspace contains the course architecture, volume specification and chapter
-outlines. **Chapters 01–10 now have initial five-file Urdu-first editorial packages**; the
-remaining three chapters are not yet drafted. The package is an initial draft only:
+outlines. **Chapters 01–11 now have initial five-file Urdu-first editorial packages**; the
+remaining two chapters are not yet drafted. The package is an initial draft only:
 source collation and scholarly, educational, safeguarding, language, editorial and
 accessibility reviews remain pending. Nothing is publication-approved.
 
@@ -53,12 +53,17 @@ accessibility reviews remain pending. Nothing is publication-approved.
 - [Chapter 10 source and verification register](books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
 - [Chapter 10 visuals — Respect Code Card and Bystander Intervention Scripts](books/VOLUME-01/chapters/visuals/)
 
+- [Chapter 11 manuscript — Brotherhood, Friendship and Community Service](books/VOLUME-01/chapters/CHAPTER-11-BROTHERHOOD-FRIENDSHIP-AND-COMMUNITY-SERVICE.md)
+- [Chapter 11 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Chapter 11 source and verification register](books/VOLUME-01/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Chapter 11 visuals — Brotherhood Rights Card and Circle Starter Guide](books/VOLUME-01/chapters/visuals/)
+
 ## Quick facts
 
 - Core textbook: *The Muslim Man: Faith, Character, Responsibility and Service*
 - Planned volumes: 1 · Planned chapters: 13
 - Target age: 13+ · Prerequisites: A02, B01 and B05
-- Status: **Chapters 01–10 initial packages committed — 10/13; source collation and reviews pending**
+- Status: **Chapters 01–11 initial packages committed — 11/13; source collation and reviews pending**
 
 ## How to write a chapter here
 
