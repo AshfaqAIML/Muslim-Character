@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–07 have initial five-file Urdu-first editorial packages; Chapters 08–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
+**Status: Initial drafting underway — Chapters 01–08 have initial five-file Urdu-first editorial packages; Chapters 09–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
 
 ## Book Identity
 
@@ -222,3 +222,24 @@ The family halaqah is explicitly an optional contemporary educational arrangemen
 Cross-course boundaries are preserved: C03 owns the child's age/stage learning journey; C04 Chapter 07 owns the parent-facing role-sharing and school-partnership framework. Chapters 02–03 own detailed maternal/paternal roles; Chapter 05 owns detailed father-child connection; Chapter 06 owns education-cost and family financial planning; Chapter 08 owns wider family decision-making.
 
 C04 initial drafting progress: **7/12 chapter packages and 14/24 planned SVG visuals**. Chapters 08–12 remain at outline stage. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly and Hadith review, family/parenting education, school/teacher, Indian/J&K education-law, child safeguarding, inclusion, Urdu/Arabic, editorial and SVG accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, safeguarding or publication approval is implied.
+
+
+## Initial Drafting Record — Chapter 08 — 20 December 2026
+
+Chapter 08 — *Family Decision-Making* — now has an initial five-file Urdu-first editorial package:
+
+- [Urdu-first manuscript](chapters/CHAPTER-08-FAMILY-DECISION-MAKING.md)
+- [Separate teacher answer key](chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Shura Circle Diagram SVG](chapters/visuals/CHAPTER-08-SHURA-CIRCLE-DIAGRAM.svg)
+- [Family Meeting Agenda SVG](chapters/visuals/CHAPTER-08-FAMILY-MEETING-AGENDA.svg)
+
+The manuscript follows the approved three-topic scope: (1) family shura as a home culture, private parental counsel followed by an appropriate family circle, and decisions communicated with reasons; (2) child participation according to maturity, understanding and the decision's impact, choices within legitimate boundaries, and disagreement with adab; and (3) merciful handling of deadlocks, use of a suitably qualified and impartial trusted adviser, and return to verified Qur'anic/Sunnah guidance with specialist review where needed.
+
+**Editorial qualifications:** Shura is not reduced to voting or majority rule; no person's consent, property, privacy, safety or established religious duty can be overridden by a family majority. Children are heard meaningfully but are not made mediators for parental disputes or responsible for adult marital/financial decisions. The “tie-breaker” is not made gender-exclusive or a universal legal/fiqh rule. In abuse, coercion, threats or unsafe power imbalance, safety and independent appropriate support take priority over joint mediation. Istikhara is presented as a research lead for devotional guidance, not as a substitute for facts, shura, professional advice or responsibility; no dream requirement is asserted.
+
+Qur'anic research leads include 42:38, 3:159, 2:233 and 31:13–19. The manuscript preserves the different contexts of these passages: 2:233 is not generalised beyond the nursing/weaning and parental-consultation context. Sahih al-Bukhari 7390 is a research locator for the Istikhara report. All religious entries remain **UNVERIFIED** pending selected printed-edition collation, tafsir/sharh, exact Hadith wording/route/numbering, translation and qualified Sunni Hanafi/Ahl-e-Sunnat review. UNCRC Article 12 and UNICEF child-friendly materials are contextual educational/rights references, not Islamic primary evidence or individual legal advice.
+
+Cross-course boundaries are preserved: C04 Chapter 07 owns teaching-role allocation and school partnership; Chapter 09 owns detailed support for children through bullying, anxiety, grief and professional-help needs; Chapter 06 owns family financial planning; C03 retains the child's developmental/age-stage learning journey. C04 Chapter 08 covers wider family consultation and decisions without duplicating those subjects.
+
+C04 initial drafting progress: **8/12 chapter packages and 16/24 planned SVG visuals**. Chapters 09–12 remain at outline stage. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly/Tafsir/Hadith, family education/child participation, safeguarding, Indian/J&K legal (where applicable), relevant professional, Urdu/Arabic, editorial and SVG accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, safeguarding or publication approval is implied.
