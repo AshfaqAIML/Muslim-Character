@@ -874,7 +874,7 @@ Why it belongs here: the chapter carries its part's purpose — fatherhood's pre
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — The Father's Road (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first editorial package drafted on 20 December 2026; human review pending.
 
 **Educational purpose**
 
@@ -943,9 +943,20 @@ Why it belongs here: the chapter carries its part's purpose — fatherhood's pre
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
-- Cross-references to preserve: C03 (Parents' roles).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 2 original accessible SVGs committed).
+- Cross-references to preserve: C03 (child development); C04 Chapters 05, 07, 08 and 10; B06 Chapter 10 (Resilience and Seeking Support).
+- Current production state: manuscript — initial draft committed; preliminary source register — committed with online contemporary sources and religious leads marked UNVERIFIED; scholarly review — open; educational/clinical/safeguarding review — open; editorial/accessibility review — open; publication — not approved.
+
+### Implementation status — 20 December 2026
+
+The initial five-file package is committed:
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-09-SUPPORTING-CHILDREN-THROUGH-DIFFICULTIES.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Support Ladder SVG](books/VOLUME-01/chapters/visuals/CHAPTER-09-SUPPORT-LADDER.svg)
+- [Bullying Response Protocol SVG](books/VOLUME-01/chapters/visuals/CHAPTER-09-BULLYING-RESPONSE-PROTOCOL.svg)
+
+The manuscript follows the outline's three-topic sequence. Its response model is safety and emotional support before coaching; its bullying protocol assigns protective action to adults and school personnel; anxiety and grief guidance is non-clinical; and professional referral language is explicitly not diagnostic. The RCI reference is limited to checking recognised qualifications and active registration when a provider claims the regulated clinical-psychologist category. No religious quotation or Hadith report is used. All religious research leads remain UNVERIFIED. Human review remains required.
 
 ---
 
