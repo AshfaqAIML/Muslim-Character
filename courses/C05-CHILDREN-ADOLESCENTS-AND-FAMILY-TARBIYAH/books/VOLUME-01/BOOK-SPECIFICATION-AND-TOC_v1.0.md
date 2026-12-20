@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–11 have initial five-file Urdu-first packages; Chapter 12 remains outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
+**Status: Initial drafting underway — All 12 chapters have initial five-file Urdu-first packages; scholarly, legal, safeguarding, educational, editorial and publication reviews remain pending.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
 
 ## Book Identity
 
@@ -276,3 +276,22 @@ The staged-handover model is individual and skill-specific, not tied to a univer
 Qur'an 17:23–24, 31:13–19 and 66:6 and the general Hadith/classical source areas remain UNVERIFIED pending selected printed-source collation, approved Urdu translation, tafsir/context and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. UNICEF, RBI, WHO, NHM, FSSAI, DigiLocker and MHA sources are contextual educational or service references, not Islamic evidence or personal professional advice. No investment/product recommendation, medical diagnosis, legal conclusion or fiqh ruling is issued.
 
 All scholarly, developmental/educational, financial-literacy, health, food-safety, accessibility, legal/administrative, safeguarding, Urdu/Arabic, editorial and SVG accessibility reviews remain open. No scholarly, financial, clinical, legal, educational, safeguarding or publication approval is implied.
+
+
+## Initial Drafting Record — Chapter 12 — 20 December 2026
+
+Chapter 12 — *Safeguarding and Responding to Abuse* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-12-SAFEGUARDING-AND-RESPONDING-TO-ABUSE.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Signs Poster — Parent Version SVG](books/VOLUME-01/chapters/visuals/CHAPTER-12-SIGNS-POSTER-PARENT.svg)
+- [Response Protocol Card SVG](books/VOLUME-01/chapters/visuals/CHAPTER-12-RESPONSE-PROTOCOL-CARD.svg)
+
+The package follows the three approved topics: duty of protection; non-specific indicators and grooming patterns; and disclosure response, medical/legal reporting and recovery support. Practical work is a hypothetical response-protocol exercise and keeping verified child-protection contacts accessible.
+
+The course learner band is 13–25; POCSO's definition of child is under 18. The manuscript distinguishes this age boundary, the Section 19 route to SJPU/local police for relevant POCSO concerns, 112 emergency response, 1098 Child Helpline and NCPCR's additional complaint mechanisms. All current legal, local service and institutional details require qualified India/J&K review before publication/use. The manuscript is not a full legal manual or institution-specific SOP.
+
+Indicators are not proof or diagnosis. Teachers and parents do not investigate, interrogate, confront, repeat interviews or mediate. Medical/forensic examination and investigation remain with qualified professionals and competent authorities. No disclosure is required; no sexual imagery involving children is copied or circulated.
+
+Qur'anic, Hadith and classical research leads remain UNVERIFIED pending selected printed-source collation, translation/context checks and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. All legal, safeguarding, clinical, educational, scholarly, Urdu/Arabic, editorial and SVG accessibility reviews remain open. Completion of this package is not publication approval.
