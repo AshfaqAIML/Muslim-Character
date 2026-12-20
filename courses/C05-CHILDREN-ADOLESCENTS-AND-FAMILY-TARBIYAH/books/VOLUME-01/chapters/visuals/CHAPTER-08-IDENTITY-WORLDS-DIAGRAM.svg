@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+<title id="title">شناخت کی دنیا — ایمان، گھر، اسکول، کمیونٹی اور آن لائن ماحول</title>
+<desc id="desc">ایک غیر تصویری تعلیمی نقشہ۔ مرکز میں ایمان اور بنیادی اقدار بطور رہنما ہیں۔ اس کے گرد چار شناختی ماحول ہیں: گھر، اسکول، کمیونٹی اور آن لائن دنیا۔ ہر ماحول کے نیچے غور کے سوالات ہیں۔ نقشہ کسی طالب علم سے ذاتی معلومات ظاہر کرنے کا مطالبہ نہیں کرتا۔</desc>
+<defs><style>
+.bg{fill:#f6f8fb}.h{font-family:Arial,sans-serif;font-size:42px;font-weight:700;fill:#1c2e45}.sub{font-family:Arial,sans-serif;font-size:21px;fill:#506177}
+.panel{fill:#fff;stroke:#8294a8;stroke-width:2}.blue{fill:#eaf2fb;stroke:#567da3;stroke-width:2}.green{fill:#edf5ef;stroke:#668b70;stroke-width:2}.gold{fill:#fbf3e2;stroke:#a48743;stroke-width:2}.rose{fill:#f8edf1;stroke:#9a7181;stroke-width:2}
+.head{font-family:Arial,sans-serif;font-size:29px;font-weight:700;fill:#263d57}.body{font-family:Arial,sans-serif;font-size:20px;fill:#3e536b}.small{font-family:Arial,sans-serif;font-size:17px;fill:#586c81}
+</style></defs>
+<rect class="bg" width="1600" height="1200"/>
+<text class="h" x="800" y="65" text-anchor="middle">شناخت کی دنیا</text>
+<text class="sub" x="800" y="110" text-anchor="middle">مختلف کردار، ایک باوقار اور ذمہ دار شخصیت</text>
+
+<rect class="blue" x="80" y="165" width="620" height="250" rx="24"/>
+<text class="head" x="390" y="220" text-anchor="middle">گھر اور خاندان</text>
+<text class="body" x="390" y="275" text-anchor="middle">خاندانی کردار، زبان، محبت اور ذمہ داریاں</text>
+<text class="body" x="390" y="320" text-anchor="middle">میں گھر میں کیا سیکھتا/سیکھتی ہوں؟</text>
+<text class="small" x="390" y="370" text-anchor="middle">ہر خاندان اور تجربہ مختلف ہوسکتا ہے</text>
+
+<rect class="green" x="900" y="165" width="620" height="250" rx="24"/>
+<text class="head" x="1210" y="220" text-anchor="middle">اسکول / کالج</text>
+<text class="body" x="1210" y="275" text-anchor="middle">علم، دلچسپیاں، ساتھی اور سیکھنے کے مواقع</text>
+<text class="body" x="1210" y="320" text-anchor="middle">میں کون سی مہارت بڑھانا چاہتا/چاہتی ہوں؟</text>
+<text class="small" x="1210" y="370" text-anchor="middle">موازنہ نہیں — سیکھنے اور تعاون پر توجہ</text>
+
+<rect class="gold" x="80" y="745" width="620" height="250" rx="24"/>
+<text class="head" x="390" y="800" text-anchor="middle">مسجد / کمیونٹی</text>
+<text class="body" x="390" y="855" text-anchor="middle">ایمان، تعلق، خدمت اور مثبت رول ماڈلز</text>
+<text class="body" x="390" y="900" text-anchor="middle">میں کہاں محفوظ طور پر سیکھ اور حصہ لے سکتا/سکتی ہوں؟</text>
+<text class="small" x="390" y="950" text-anchor="middle">تعلق میں احترام، حفاظت اور شمولیت ضروری ہیں</text>
+
+<rect class="rose" x="900" y="745" width="620" height="250" rx="24"/>
+<text class="head" x="1210" y="800" text-anchor="middle">آن لائن دنیا</text>
+<text class="body" x="1210" y="855" text-anchor="middle">معلومات، دلچسپیاں، رابطے اور منتخب مناظر</text>
+<text class="body" x="1210" y="900" text-anchor="middle">کیا میں پوسٹ کو مکمل حقیقت سمجھ رہا/رہی ہوں؟</text>
+<text class="small" x="1210" y="950" text-anchor="middle">مواد، وقت اور اپنے احساسات پر غور کریں</text>
+
+<rect class="panel" x="510" y="485" width="580" height="250" rx="28"/>
+<text class="head" x="800" y="545" text-anchor="middle">مرکزی رہنما</text>
+<text class="body" x="800" y="605" text-anchor="middle">ایمان اور بنیادی اقدار</text>
+<text class="body" x="800" y="650" text-anchor="middle">سچائی • امانت • عدل • رحم • علم • ذمہ داری</text>
+<text class="small" x="800" y="695" text-anchor="middle">ہر ماحول میں احترام اور دیانت کا خیال</text>
+
+<g stroke="#8a9caf" stroke-width="3" fill="none" stroke-dasharray="9 8">
+<path d="M700 365 L640 485"/><path d="M900 365 L960 485"/>
+<path d="M700 745 L640 735"/><path d="M900 745 L960 735"/>
+</g>
+
+<text class="small" x="800" y="1070" text-anchor="middle">یہ نقشہ غور و فکر کا ذریعہ ہے؛ ذاتی معلومات لکھنا یا کسی کے سامنے ظاہر کرنا لازم نہیں۔</text>
+<text class="small" x="800" y="1145" text-anchor="middle">C05 Chapter 08 — Identity and Self-Respect | ابتدائی تعلیمی visual — review باقی</text>
+</svg>
