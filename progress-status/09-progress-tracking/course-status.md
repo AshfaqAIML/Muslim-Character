@@ -886,3 +886,13 @@ The package follows the exact outline: (1) intimacy honoured—the garment metap
 No Qur'anic or Hadith wording is quoted as verified. Qur'an 2:187, 4:19 and 30:21, a relevant Sahih Muslim report, and classical Hanafi references remain **UNVERIFIED** research leads. Printed-source collation, qualified Sunni Hanafi/Ahl-e-Sunnat review of marital rights and excuses, sexual-health and psychological review, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain open. No scholarly, clinical or publication approval is implied. D-03 and D-04 remain curriculum-owner decisions.
 
 **Next C02 task:** Chapter 09 — *Communication and Decision-Making*. Re-open its exact outline and governing course, source, assessment and safeguarding documents before drafting.
+
+## C02 — Chapter 09 initial editorial package — 20 December 2026
+
+C02 Chapter 09 — *Communication and Decision-Making* — now has an initial five-file package on `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register, Communication Cycle Poster SVG and Monthly Review Agenda SVG. Initial drafting progress: **9/13 chapter packages and 18/26 planned SVG visuals**.
+
+The package follows the exact outline: (1) communication cycle—daily download, weekly check-in, monthly review, speaker-listener rules and repair attempts; (2) shura at home—consultation, age-appropriate listening to children, areas of agreed responsibility and disagreement without humiliation; and (3) standoffs—optional 48-hour pause, third-option search, trusted mentor couple and istikhara together. The manuscript explicitly labels the 48-hour period and meeting routines as optional modern tools, not Sunnah or fixed Shariah rules. It does not transfer adult responsibility to children or treat household leadership as unlimited authority. It warns that joint mediation may be unsafe where coercion or violence exists; safety and individual support take priority.
+
+No Qur'anic or Hadith wording is quoted as verified. Qur'an 3:159 and 42:38, course-level C02 Qur'anic anchors, Hadith reports about istikhara and good family conduct, and classical Hanafi works remain **UNVERIFIED** research leads. Printed-source collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open. No scholarly, legal or publication approval is implied. D-03 and D-04 remain curriculum-owner decisions.
+
+**Next C02 task:** Chapter 10 — *Conflict, Anger and Reconciliation*. Re-open its exact outline and governing course, source, assessment and safeguarding documents before drafting.
