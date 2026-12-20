@@ -6,7 +6,7 @@
 **Textbook:** The Muslim Woman: Faith, Knowledge, Dignity, Rights and Contribution  
 **Volume:** II — Women Scholars, Intellectual Heritage and Contemporary Contribution *(proposed allocation under D-03)*  
 **Audience:** 13+ · **Primary language:** Urdu  
-**Status:** Initial Urdu-first editorial draft. This is not scholarly, legal or publication approval. Volume allocation and Part 2 grouping remain proposals under D-03 and D-04. Religious, jurisprudential and current legal source leads remain subject to verification.
+**Status:** Initial Urdu-first editorial draft; scholarly, legal, educational, editorial, safeguarding, Urdu/Arabic and accessibility reviews pending. This is not scholarly, legal or publication approval. Volume allocation and Part 2 grouping remain proposals under D-03 and D-04. Religious, jurisprudential and current legal source leads remain subject to verification.
 
 ---
 
