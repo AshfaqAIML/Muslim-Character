@@ -16,10 +16,18 @@
 | 06 | [Financial Provision and Household Responsibility](CHAPTER-06-FINANCIAL-PROVISION-AND-HOUSEHOLD-RESPONSIBILITY.md) | 5 files | 2 |
 | 07 | [Shared Educational Responsibility](CHAPTER-07-SHARED-EDUCATIONAL-RESPONSIBILITY.md) | 5 files | 2 |
 | 08 | [Family Decision-Making](CHAPTER-08-FAMILY-DECISION-MAKING.md) | 5 files | 2 |
-| 09 | [Supporting Children Through Difficulties](../chapter-outlines/CHAPTER-09-OUTLINE.md) | Planned | 0 |
+| 09 | [Supporting Children Through Difficulties](CHAPTER-09-SUPPORTING-CHILDREN-THROUGH-DIFFICULTIES.md) | 5 files | 2 |
 | 10 | [Parenting During Family Separation](../chapter-outlines/CHAPTER-10-OUTLINE.md) | Planned | 0 |
 | 11 | [Care for Elderly Parents](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Planned | 0 |
 | 12 | [Building a Compassionate Family Culture](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Planned | 0 |
+
+## Chapter 09 files
+
+- [Urdu-first manuscript](CHAPTER-09-SUPPORTING-CHILDREN-THROUGH-DIFFICULTIES.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Support Ladder SVG](visuals/CHAPTER-09-SUPPORT-LADDER.svg)
+- [Bullying Response Protocol SVG](visuals/CHAPTER-09-BULLYING-RESPONSE-PROTOCOL.svg)
 
 ## Chapter 08 files
 
@@ -87,9 +95,9 @@
 
 ## Progress
 
-- C04 overall: **8/12 initial chapter packages; 16/24 planned SVG visuals.**
+- C04 overall: **9/12 initial chapter packages; 18/24 planned SVG visuals.**
 - Volume I: **8/12 initial chapter packages; 16/24 planned SVG visuals.**
-- Chapters 09–12 remain at outline stage.
+- Chapters 10–12 remain at outline stage.
 - All religious entries remain **UNVERIFIED**. Selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review remain open.
 - Educational/family, child-rights/safeguarding, Urdu/Arabic proofreading, editorial, RTL/layout and SVG accessibility reviews remain open.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
@@ -163,3 +171,14 @@
 - Qur'an 2:233 is retained only in its nursing/weaning and parental-consultation context. Bukhari 7390 is only an Istikhara research locator; all religious sources remain UNVERIFIED.
 - UNCRC Article 12 and UNICEF materials are contextual educational/rights sources, not Islamic primary evidence or individual legal advice.
 - C04 Chapter 09 owns detailed support for children through difficulties; Chapter 08 handles the decision process, not clinical or specialist intervention.
+
+
+### Chapter 09 scope notes
+
+- Comfort, safety and listening precede ordinary coaching; immediate danger or self-harm concerns require urgent local support without waiting for a staged process.
+- Academic results are not treated as a measure of a child's worth; the comeback plan identifies barriers and uses small goals with teacher support.
+- Bullying is discussed through intent, repetition and power imbalance, while serious one-off violence or threats still require a response. No retaliatory violence or forced face-to-face mediation is advised.
+- Anxiety and grief guidance is non-clinical. Grief is not assigned a fixed sequence or timetable; professional assessment is recommended when concerns persist, intensify or impair daily life.
+- RCI registration comments are narrowly scoped to the regulated clinical-psychologist category; credentials and applicable regulation must be checked for the actual provider.
+- B06 Chapter 10 is cross-referenced for general resilience and help-seeking. C04 Chapter 09 owns caregiver-facing child support, not child diagnosis or treatment.
+- UNICEF and RCI sources are contextual contemporary references, not Islamic primary evidence. All Qur'anic, Hadith and classical entries remain UNVERIFIED.
