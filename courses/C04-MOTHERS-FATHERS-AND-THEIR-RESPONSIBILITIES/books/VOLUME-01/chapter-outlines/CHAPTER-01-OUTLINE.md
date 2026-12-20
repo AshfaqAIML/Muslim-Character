@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 1
 - **Target Learner:** 18+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file Urdu-first editorial package committed — human review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial five-file Urdu-first editorial package committed on 20 December 2026.** The manuscript, separate teacher answer key, preliminary source register and two accessible SVG visuals are present. All religious sources remain UNVERIFIED; no scholarly, educational, safeguarding or publication approval is implied.
 
 ## Chapter Purpose
 
@@ -89,12 +89,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first manuscript committed
+- Separate teacher answer key: Committed
+- Preliminary source register: Committed; all religious entries remain UNVERIFIED
+- Visual 1: Amanah Responsibility Map SVG committed
+- Visual 2: Parental Commitment Template SVG committed
+- Selected printed-source collation: Not started
+- Qualified scholarly review: Pending
+- Educational and family review: Pending
+- Safeguarding, Urdu/Arabic, editorial and accessibility review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
@@ -102,3 +106,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Initial editorial package — 20 December 2026
+
+- [Urdu-first manuscript](../chapters/CHAPTER-01-PARENTHOOD-AND-AMANAH.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Amanah Responsibility Map SVG](../chapters/visuals/CHAPTER-01-AMANAH-RESPONSIBILITY-MAP.svg)
+- [Parental Commitment Template SVG](../chapters/visuals/CHAPTER-01-PARENTAL-COMMITMENT-TEMPLATE.svg)
+
+**Editorial clarification:** The outline's “children as Allah's loan” wording is treated as a metaphorical prompt for discussing amanah, not as a literal loan, Qur'anic quotation, Hadith quotation or statement of parental ownership. The manuscript explains that the child has an independent human personality and dignity. Its written parental commitment is a voluntary educational family document, not a qasam, nadhr, legal contract or prescribed religious ritual.
+
+The chapter keeps C03's child-development treatment separate from C04's parent-facing vocation and shared responsibilities. It does not pre-empt Chapters 02 and 03 on the specific responsibilities of mothers and fathers. All Qur'anic/Hadith leads remain UNVERIFIED; no specific Hadith text, prescribed du'a or fiqh ruling is quoted. Human review gates remain open.
