@@ -1380,4 +1380,23 @@ The package preserves the exact three-topic outline: (1) online risks across con
 
 All religious/Tafsir, digital safety, educational, safeguarding, India/J&K legal, clinical/gaming, Urdu/Arabic, editorial and accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, educational, safeguarding or publication approval is implied.
 
-**Next C05 task:** Chapter 10 — *Emotional Changes and Family Communication*. Re-open its exact approved outline, C05 Chapter 09/12 boundaries, C05 architecture, source verification policy, editorial guide and safeguarding policy before drafting.
+**Next C05 task:** Chapter 11 — *Preparing Young People for Adulthood*. Re-open its exact approved outline, C05 architecture, source verification policy, editorial guide and safeguarding policy before drafting.
+
+
+### C05 — Chapter 10 initial editorial package committed — 20 December 2026
+
+Chapter 10 — *Emotional Changes and Family Communication* — now has an initial five-file Urdu-first package on \`main\`: manuscript, separate teacher answer key, preliminary source register, Teen Storm Guide SVG and Repair Routine Card SVG. C05 initial drafting progress is **10/12 chapter packages and 20/24 planned SVG visuals**. Chapters 11–12 remain at outline stage.
+
+The package follows the approved three-topic structure: (1) emotional changes, individual variation, withdrawal and the parent's calm; (2) side-by-side conversations, interest in the adolescent's world and listening without lecturing; and (3) parental apology, an optional reconnect routine and when to wait or act. The practical activity remains three low-pressure side-by-side conversations in one week.
+
+**Cross-course boundaries:** C05 Chapter 04 owns puberty and religious-accountability detail; Chapter 08 owns identity/self-respect; Chapter 09 owns digital safety; Chapter 12 owns detailed safeguarding and abuse response. B06 owns detailed learner-facing emotional literacy, self-regulation, communication, conflict resolution, resilience and mental-health literacy. C05 Chapter 10 is family/parent-facing and does not duplicate those full curricula.
+
+**Developmental and mental-health qualifications:** The manuscript avoids treating all adolescents as moody, irrational or neurologically identical. Development is shaped by multiple factors and individual context; privacy/withdrawal is not automatically pathology or rejection. Persistent or impairing distress warrants qualified professional support; self-harm, suicidal thoughts, abuse or immediate danger require prompt action rather than a waiting period. Tele-MANAS 14416 and emergency 112 are included as Indian service locators and must be rechecked before publication/use.
+
+**Safeguarding qualifications:** No personal disclosure is required. A reconnect routine is an optional family habit, not a prescribed religious ritual. Ordinary conflict may allow a pause and later repair; abuse, coercion, threats, exploitation or an unsafe power imbalance require safety and independent support, not forced mediation, forgiveness or reconciliation.
+
+**Source qualifications:** Qur'an 17:23–24 and 31:13–19 remain UNVERIFIED research leads pending selected printed Mushaf, Urdu translation, tafsir/context and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. General Hadith source areas are research leads only. UNICEF India, CDC, HHS, AAP and NIMH sources provide educational/health context; MoHFW Tele-MANAS 14416 and MHA 112 provide India service locators. None is a substitute for individual clinical assessment, legal advice or scholarly review.
+
+All scholarly, developmental/psychological, clinical, educational, safeguarding, India/J&K service/legal, Urdu/Arabic, editorial and accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, educational, safeguarding or publication approval is implied.
+
+**Next C05 task:** Chapter 11 — *Preparing Young People for Adulthood*. Re-open its exact approved outline, C05 architecture, source verification policy, editorial guide and safeguarding policy before drafting.
