@@ -961,7 +961,7 @@ Why it belongs here: the chapter carries its part's purpose — family responsib
 - Volume assignment: Volume II — Women Scholars, Intellectual Heritage and Contemporary Contribution (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Women Scholars, Intellectual Heritage and Contemporary Contribution (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 13+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first five-file editorial package committed — review pending.
 
 **Educational purpose**
 
@@ -1029,10 +1029,17 @@ Why it belongs here: the chapter carries its part's purpose — family responsib
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (both Chapter 10 visuals are committed; 20/28 proposed course visuals are committed across the first ten packages).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — initial Urdu-first editorial draft committed; source collation — preliminary register committed, religious and historical entries UNVERIFIED; scholarly review — not started; educational review — not started; editorial review — not started; publication — not started.
 
+
+**Chapter 10 package links**
+- [Urdu-first manuscript](books/VOLUME-02/chapters/CHAPTER-10-WOMEN-AND-PROFESSIONAL-DEVELOPMENT.md)
+- [Separate teacher answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-02/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Work Conditions Card SVG](books/VOLUME-02/chapters/visuals/CHAPTER-10-WORK-CONDITIONS-CARD.svg)
+- [Career and Family Seasons Planner SVG](books/VOLUME-02/chapters/visuals/CHAPTER-10-CAREER-FAMILY-SEASONS-PLANNER.svg)
 ---
 
 ### Chapter 11 — Social Participation and Community Service
