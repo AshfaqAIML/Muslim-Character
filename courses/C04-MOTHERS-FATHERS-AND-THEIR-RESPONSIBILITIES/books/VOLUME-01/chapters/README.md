@@ -17,9 +17,17 @@
 | 07 | [Shared Educational Responsibility](CHAPTER-07-SHARED-EDUCATIONAL-RESPONSIBILITY.md) | 5 files | 2 |
 | 08 | [Family Decision-Making](CHAPTER-08-FAMILY-DECISION-MAKING.md) | 5 files | 2 |
 | 09 | [Supporting Children Through Difficulties](CHAPTER-09-SUPPORTING-CHILDREN-THROUGH-DIFFICULTIES.md) | 5 files | 2 |
-| 10 | [Parenting During Family Separation](../chapter-outlines/CHAPTER-10-OUTLINE.md) | Planned | 0 |
+| 10 | [Parenting During Family Separation](CHAPTER-10-PARENTING-DURING-FAMILY-SEPARATION.md) | 5 files | 2 |
 | 11 | [Care for Elderly Parents](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Planned | 0 |
 | 12 | [Building a Compassionate Family Culture](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Planned | 0 |
+
+## Chapter 10 files
+
+- [Urdu-first manuscript](CHAPTER-10-PARENTING-DURING-FAMILY-SEPARATION.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Co-parenting Charter SVG](visuals/CHAPTER-10-CO-PARENTING-CHARTER.svg)
+- [Single-parent Support Map SVG](visuals/CHAPTER-10-SINGLE-PARENT-SUPPORT-MAP.svg)
 
 ## Chapter 09 files
 
@@ -95,9 +103,9 @@
 
 ## Progress
 
-- C04 overall: **9/12 initial chapter packages; 18/24 planned SVG visuals.**
+- C04 overall: **10/12 initial chapter packages; 20/24 planned SVG visuals.**
 - Volume I: **8/12 initial chapter packages; 16/24 planned SVG visuals.**
-- Chapters 10–12 remain at outline stage.
+- Chapters 11–12 remain at outline stage.
 - All religious entries remain **UNVERIFIED**. Selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review remain open.
 - Educational/family, child-rights/safeguarding, Urdu/Arabic proofreading, editorial, RTL/layout and SVG accessibility reviews remain open.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
@@ -182,3 +190,14 @@
 - RCI registration comments are narrowly scoped to the regulated clinical-psychologist category; credentials and applicable regulation must be checked for the actual provider.
 - B06 Chapter 10 is cross-referenced for general resilience and help-seeking. C04 Chapter 09 owns caregiver-facing child support, not child diagnosis or treatment.
 - UNICEF and RCI sources are contextual contemporary references, not Islamic primary evidence. All Qur'anic, Hadith and classical entries remain UNVERIFIED.
+
+
+### Chapter 10 scope notes
+
+- Child-first is a welfare and safety principle, not an automatic equal-time or shared-custody rule. Contact with both parents is safety-qualified.
+- “Alienating behaviour” is treated through specific conduct and its effects, not as a diagnosis or a shortcut label for either parent. A child's refusal of contact or report of fear must be assessed on its own facts.
+- The Supreme Court of India judgment 2024 INSC 397 is context-specific; it is not presented as a universal custody formula or an automatic rule across personal laws.
+- A co-parenting agreement worksheet does not replace or amend a court order. Unsafe direct co-parenting, handovers or mediation are not recommended.
+- New spouses are treated with respect and clear boundaries; a child is not pressured to use parental titles or replace a parent.
+- Mosque/community support must be consensual, confidential, practical and safeguarding-led. Single-parent status is not stigmatised.
+- No maintenance amount, custody rule, legal obligation or fiqh ruling is issued. C04 Chapter 06 owns detailed finances. All Qur'anic, Hadith and classical leads remain UNVERIFIED.
