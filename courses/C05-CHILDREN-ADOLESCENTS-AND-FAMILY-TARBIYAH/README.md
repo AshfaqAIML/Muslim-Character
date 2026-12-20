@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C05
 
-This is the C05 course architecture workspace. **Chapter 01 now has an initial five-file Urdu-first editorial package**: manuscript, separate teacher answer key, preliminary source register and two original accessible SVG visuals. Chapters 02–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
+This is the C05 course architecture workspace. **Chapters 01–02 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and four original accessible SVG visuals. Chapters 03–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the C05 course architecture workspace. **Chapter 01 now has an initial f
 - Core textbook: *Growing Up Muslim: Childhood, Adolescence and the Journey to Responsibility*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 13–25 for learner edition; parent edition 18+ · Prerequisites: B05 and B06
-- Status: **Initial drafting underway — Chapter 01/12 package committed; review pending**
+- Status: **Initial drafting underway — Chapters 01–02/12 packages committed; review pending**
 
 ## How to write a chapter here
 
@@ -37,3 +37,14 @@ This is the C05 course architecture workspace. **Chapter 01 now has an initial f
 - [Tarbiyah Philosophy Template SVG](books/VOLUME-01/chapters/visuals/CHAPTER-01-PHILOSOPHY-TEMPLATE.svg)
 
 Chapter 01 introduces fitrah, temperament differences, age- and ability-sensitive expectations, tarbiyah versus control, relationship as the channel of teaching, and the course method: understand, connect, teach, guide. It preserves Chapter 02's ownership of the detailed developmental stage map and Chapter 04's ownership of puberty and religious accountability. The fitrah narration and all religious source leads remain UNVERIFIED; no Qur'anic or Hadith text is quoted. Child-development, educational, safeguarding, scholarly, editorial and accessibility reviews remain open.
+
+
+## Chapter 02 initial package — 20 December 2026
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-02-THE-STAGES-OF-HUMAN-DEVELOPMENT.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Development Timeline SVG](books/VOLUME-01/chapters/visuals/CHAPTER-02-DEVELOPMENT-TIMELINE.svg)
+- [Style-Shift Planner SVG](books/VOLUME-01/chapters/visuals/CHAPTER-02-STYLE-SHIFT-PLANNER.svg)
+
+Chapter 02 maps infancy/toddlerhood, early childhood, middle childhood, adolescence and young adulthood, with indicative and overlapping age bands. It connects these stages to trust/exploration, imagination/rules, competence/peers, identity/autonomy and partnership, then introduces the Director, Coach, Consultant and Partner parenting-style metaphors. The seven/ten prayer-training report is treated as an UNVERIFIED research lead; the manuscript distinguishes prayer instruction from taklif, does not quote the narration and does not provide a physical-punishment method. Chapter 04 retains puberty/taklif detail. Developmental, scholarly, safeguarding, editorial and accessibility reviews remain open.
