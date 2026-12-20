@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180" role="img" aria-labelledby="title desc">
+  <title id="title">تعلیمی ذمہ داریوں کی مشترکہ تقسیم</title>
+  <desc id="desc">ایک قابلِ ترمیم اردو تعلیمی جدول۔ اس میں قرآن و قراءت، نماز کا تعارف، آداب، مطالعہ، زندگی کی مہارتیں اور اسکول رابطے کے شعبے ہیں۔ ہر شعبے میں رہنمائی کرنے والے، معاون کردار اور جائزے کی جگہ ہے۔ نیچے واضح ہے کہ کردار جنس کے بجائے علم، صلاحیت، وقت اور بچے کی ضرورت کے مطابق بانٹے جائیں۔</desc>
+  <rect width="1600" height="1180" fill="#f5f3ec"/>
+  <rect x="44" y="36" width="1512" height="1108" rx="28" fill="#ffffff" stroke="#29485a" stroke-width="3"/>
+  <text x="800" y="104" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="48" font-weight="700" fill="#173447">تعلیمی ذمہ داریوں کی مشترکہ تقسیم</text>
+  <text x="800" y="154" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="23" fill="#49606d">صلاحیت، علم، وقت اور بچے کی ضرورت کے مطابق قابلِ ترمیم منصوبہ</text>
+
+  <g font-family="Noto Sans Arabic, sans-serif" direction="rtl" unicode-bidi="plaintext">
+    <rect x="105" y="205" width="1390" height="82" rx="15" fill="#173f50"/>
+    <text x="1380" y="255" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">تعلیمی شعبہ</text>
+    <text x="950" y="255" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">رہنمائی کرنے والا</text>
+    <text x="565" y="255" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">معاون کردار</text>
+    <text x="235" y="255" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">جائزہ</text>
+
+    <g stroke="#c6d2d5" stroke-width="2">
+      <path d="M105 287 H1495 M105 407 H1495 M105 527 H1495 M105 647 H1495 M105 767 H1495 M105 887 H1495 M105 1007 H1495"/>
+      <path d="M440 205 V1007 M760 205 V1007 M1140 205 V1007"/>
+    </g>
+
+    <g fill="#e9f0f2">
+      <rect x="106" y="288" width="1388" height="118"/>
+      <rect x="106" y="528" width="1388" height="118"/>
+      <rect x="106" y="768" width="1388" height="118"/>
+    </g>
+    <g fill="#f4f5f1">
+      <rect x="106" y="408" width="1388" height="118"/>
+      <rect x="106" y="648" width="1388" height="118"/>
+      <rect x="106" y="888" width="1388" height="118"/>
+    </g>
+
+    <g font-size="25" fill="#173447">
+      <text x="1380" y="342" text-anchor="middle" font-weight="700">قرآن اور قراءت</text>
+      <text x="950" y="333" text-anchor="middle">علم/قراءت رکھنے والا</text>
+      <text x="950" y="370" text-anchor="middle">والد، والدہ یا استاد</text>
+      <text x="565" y="333" text-anchor="middle">مشق کا وقت اور</text>
+      <text x="565" y="370" text-anchor="middle">معتبر مدد فراہم کرے</text>
+      <text x="235" y="333" text-anchor="middle">استاد کی رائے،</text>
+      <text x="235" y="370" text-anchor="middle">بچے کی سمجھ</text>
+
+      <text x="1380" y="462" text-anchor="middle" font-weight="700">نماز کا تعارف</text>
+      <text x="950" y="453" text-anchor="middle">معتبر علم رکھنے والا</text>
+      <text x="950" y="490" text-anchor="middle">بالغ/استاد</text>
+      <text x="565" y="453" text-anchor="middle">معمولات اور سوالات</text>
+      <text x="565" y="490" text-anchor="middle">میں تعاون</text>
+      <text x="235" y="453" text-anchor="middle">فہم اور سوالات؛</text>
+      <text x="235" y="490" text-anchor="middle">ضرورت پر اہلِ علم</text>
+
+      <text x="1380" y="582" text-anchor="middle" font-weight="700">آداب اور کردار</text>
+      <text x="950" y="573" text-anchor="middle">دونوں والدین اپنی</text>
+      <text x="950" y="610" text-anchor="middle">مثال سے رہنمائی کریں</text>
+      <text x="565" y="573" text-anchor="middle">روزمرہ مشق اور</text>
+      <text x="565" y="610" text-anchor="middle">حوصلہ افزائی</text>
+      <text x="235" y="573" text-anchor="middle">باوقار گفتگو،</text>
+      <text x="235" y="610" text-anchor="middle">بغیر شرمندگی</text>
+
+      <text x="1380" y="702" text-anchor="middle" font-weight="700">مطالعہ اور اسکول</text>
+      <text x="950" y="693" text-anchor="middle">وقت/مہارت کے مطابق</text>
+      <text x="950" y="730" text-anchor="middle">والد یا والدہ</text>
+      <text x="565" y="693" text-anchor="middle">کتاب، جگہ اور</text>
+      <text x="565" y="730" text-anchor="middle">استاد سے رابطہ</text>
+      <text x="235" y="693" text-anchor="middle">دلچسپی، پیش رفت،</text>
+      <text x="235" y="730" text-anchor="middle">بچے کی رائے</text>
+
+      <text x="1380" y="822" text-anchor="middle" font-weight="700">زندگی کی مہارتیں</text>
+      <text x="950" y="813" text-anchor="middle">موضوع کے مطابق</text>
+      <text x="950" y="850" text-anchor="middle">مختلف بالغ</text>
+      <text x="565" y="813" text-anchor="middle">عملی مشق اور</text>
+      <text x="565" y="850" text-anchor="middle">محفوظ موقع</text>
+      <text x="235" y="813" text-anchor="middle">خود اعتمادی،</text>
+      <text x="235" y="850" text-anchor="middle">ضرورت کے مطابق مدد</text>
+
+      <text x="1380" y="942" text-anchor="middle" font-weight="700">اسکول رابطہ</text>
+      <text x="950" y="933" text-anchor="middle">جس کے لیے وقت</text>
+      <text x="950" y="970" text-anchor="middle">دستیاب ہو</text>
+      <text x="565" y="933" text-anchor="middle">سوالات تیار کرنا،</text>
+      <text x="565" y="970" text-anchor="middle">اگلے قدم پر تعاون</text>
+      <text x="235" y="933" text-anchor="middle">ملاقات، منصوبہ،</text>
+      <text x="235" y="970" text-anchor="middle">رازداری</text>
+    </g>
+  </g>
+
+  <rect x="105" y="1030" width="1390" height="78" rx="16" fill="#173447"/>
+  <text x="800" y="1078" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="25" font-weight="700" fill="#ffffff">کردار جنس کے بجائے علم، صلاحیت، وقت اور بچے کی ضرورت کے مطابق بانٹیں۔</text>
+</svg>
