@@ -12,7 +12,7 @@
 | 01 | [Understanding Childhood and Adolescence](CHAPTER-01-UNDERSTANDING-CHILDHOOD-AND-ADOLESCENCE.md) | 5 files | 2 |
 | 02 | [The Stages of Human Development](CHAPTER-02-THE-STAGES-OF-HUMAN-DEVELOPMENT.md) | 5 files | 2 |
 | 03 | [Teaching Responsibility Gradually](CHAPTER-03-TEACHING-RESPONSIBILITY-GRADUALLY.md) | 5 files | 2 |
-| 04 | [Puberty and Religious Accountability](../chapter-outlines/CHAPTER-04-OUTLINE.md) | Outline only | 0 |
+| 04 | [Puberty and Religious Accountability](CHAPTER-04-PUBERTY-AND-RELIGIOUS-ACCOUNTABILITY.md) | 5 files | 2 |
 | 05 | [Personal Hygiene and Taharah](../chapter-outlines/CHAPTER-05-OUTLINE.md) | Outline only | 0 |
 | 06 | [Modesty, Privacy and Boundaries](../chapter-outlines/CHAPTER-06-OUTLINE.md) | Outline only | 0 |
 | 07 | [Friendships and Peer Pressure](../chapter-outlines/CHAPTER-07-OUTLINE.md) | Outline only | 0 |
@@ -22,7 +22,7 @@
 | 11 | [Preparing Young People for Adulthood](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Outline only | 0 |
 | 12 | [Safeguarding and Responding to Abuse](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Outline only | 0 |
 
-**Initial production progress:** 3/12 chapter packages and 6/24 planned SVG visuals.
+**Initial production progress:** 4/12 chapter packages and 8/24 planned SVG visuals.
 
 ## Chapter 01 files
 
@@ -87,3 +87,22 @@
 - Pocket money is not compulsory and basic needs are never conditional on chores.
 - In the broken-plate example, adult safety and clean-up come first; a child is not asked to handle broken glass.
 - AAP, UNICEF, CFPB and ILO sources provide contemporary educational context, not religious proof or local legal advice.
+
+
+## Chapter 04 files
+
+- [Urdu-first manuscript](CHAPTER-04-PUBERTY-AND-RELIGIOUS-ACCOUNTABILITY.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Puberty Guide for Parents SVG](visuals/CHAPTER-04-PUBERTY-GUIDE-FOR-PARENTS.svg)
+- [Milestone Conversation Scripts SVG](visuals/CHAPTER-04-MILESTONE-CONVERSATION-SCRIPTS.svg)
+
+## Chapter 04 scope notes
+
+- Medical puberty and fiqh bulugh are distinct concepts; the manuscript does not provide a personal bulugh calculator or an unqualified age chart.
+- Hanafi signs and age thresholds remain UNVERIFIED pending selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly review. Online summaries and their classical citations require reconciliation.
+- The “pen lifted from three” digital locators (Sunan Abi Dawud 4403 and Jamiʿ al-Tirmidhi 1423) remain UNVERIFIED pending hadith specialist review and edition-specific numbering reconciliation.
+- General salah, fasting and modesty introductions only; Chapter 05 owns detailed menstruation/taharah, and Chapter 06 owns detailed modesty/boundaries.
+- Physical/emotional descriptions are non-graphic and non-diagnostic; no personal bodily disclosures or public status decisions.
+- The milestone conversation kit preserves privacy while directing medical questions to clinicians and fiqh questions to qualified scholars.
+- WHO, HHS, NHS, Mayo Clinic and India's National Health Mission provide health/developmental/service context, not fiqh proof.
