@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">ذمہ دار FAQ تیار کرنے کا سانچہ — FAQ Curation Template</title>
+  <desc id="desc">An Urdu worksheet with five fields for each FAQ: a clear question, its category, an appropriate source, the source's limits and a qualified referral. It includes a bottom reminder not to invent answers and to protect personal identity.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5f7f5"/><stop offset="1" stop-color="#edf1f4"/></linearGradient>
+    <style>
+      .h{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:39px;font-weight:700;fill:#173b36}
+      .sub{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:20px;fill:#59686c}
+      .num{font-family:Arial,sans-serif;font-size:23px;font-weight:700;fill:#fff}
+      .ct{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:22px;font-weight:700;fill:#1d3f39}
+      .tx{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:17px;fill:#59666a}
+    </style>
+  </defs>
+  <rect width="1200" height="820" rx="30" fill="url(#bg)"/>
+  <text x="600" y="68" text-anchor="middle" class="h">ذمہ دار FAQ تیار کرنے کا سانچہ</text>
+  <text x="600" y="108" text-anchor="middle" class="sub">ہر سوال کے لیے پانچ مرحلے مکمل کریں؛ جواب نہ معلوم ہو تو تحقیق درکار لکھیں</text>
+
+  <g transform="translate(75 150)">
+    <rect width="1050" height="102" rx="18" fill="#fff" stroke="#bfcec7" stroke-width="2"/>
+    <circle cx="58" cy="51" r="29" fill="#4d8274"/><text x="58" y="59" text-anchor="middle" class="num">1</text>
+    <text x="575" y="43" text-anchor="middle" class="ct">سوال واضح کریں</text>
+    <text x="575" y="73" text-anchor="middle" class="tx">ایک یا دو جملے؛ شناخت یا نجی کہانی ظاہر نہ ہو</text>
+  </g>
+
+  <g transform="translate(75 278)">
+    <rect width="1050" height="102" rx="18" fill="#fff" stroke="#cfcab3" stroke-width="2"/>
+    <circle cx="58" cy="51" r="29" fill="#918250"/><text x="58" y="59" text-anchor="middle" class="num">2</text>
+    <text x="575" y="43" text-anchor="middle" class="ct">نوعیت متعین کریں</text>
+    <text x="575" y="73" text-anchor="middle" class="tx">دینی، خاندانی، تعلیم، کام، قانونی، صحت یا حفاظت</text>
+  </g>
+
+  <g transform="translate(75 406)">
+    <rect width="1050" height="102" rx="18" fill="#fff" stroke="#c3cada" stroke-width="2"/>
+    <circle cx="58" cy="51" r="29" fill="#6d829f"/><text x="58" y="59" text-anchor="middle" class="num">3</text>
+    <text x="575" y="43" text-anchor="middle" class="ct">مناسب ماخذ درج کریں</text>
+    <text x="575" y="73" text-anchor="middle" class="tx">آیت، حدیث، فقہی متن، علمی تحقیق یا سرکاری صفحہ</text>
+  </g>
+
+  <g transform="translate(75 534)">
+    <rect width="1050" height="102" rx="18" fill="#fff" stroke="#d0c3ce" stroke-width="2"/>
+    <circle cx="58" cy="51" r="29" fill="#8b7186"/><text x="58" y="59" text-anchor="middle" class="num">4</text>
+    <text x="575" y="43" text-anchor="middle" class="ct">ماخذ کی حد لکھیں</text>
+    <text x="575" y="73" text-anchor="middle" class="tx">یہ کیا ثابت کرتا ہے؟ کون سا سوال ابھی باقی ہے؟</text>
+  </g>
+
+  <g transform="translate(75 662)">
+    <rect width="1050" height="102" rx="18" fill="#fff" stroke="#bfcfc8" stroke-width="2"/>
+    <circle cx="58" cy="51" r="29" fill="#4d8274"/><text x="58" y="59" text-anchor="middle" class="num">5</text>
+    <text x="575" y="43" text-anchor="middle" class="ct">درست referral دیں</text>
+    <text x="575" y="73" text-anchor="middle" class="tx">عالمہ/مفتی، counsellor، وکیل یا متعلقہ سرکاری سروس</text>
+  </g>
+
+  <text x="600" y="797" text-anchor="middle" style="font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:17px;font-weight:700;fill:#456158">حوالہ گھڑیں نہیں؛ ذاتی معلومات محفوظ رکھیں؛ ضرورت ہو تو “مزید تحقیق درکار ہے” لکھیں</text>
+</svg>
