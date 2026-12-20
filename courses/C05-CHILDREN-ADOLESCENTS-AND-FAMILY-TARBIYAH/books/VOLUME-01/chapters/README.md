@@ -14,7 +14,7 @@
 | 03 | [Teaching Responsibility Gradually](CHAPTER-03-TEACHING-RESPONSIBILITY-GRADUALLY.md) | 5 files | 2 |
 | 04 | [Puberty and Religious Accountability](CHAPTER-04-PUBERTY-AND-RELIGIOUS-ACCOUNTABILITY.md) | 5 files | 2 |
 | 05 | [Personal Hygiene and Taharah](CHAPTER-05-PERSONAL-HYGIENE-AND-TAHARAH.md) | 5 files | 2 |
-| 06 | [Modesty, Privacy and Boundaries](../chapter-outlines/CHAPTER-06-OUTLINE.md) | Outline only | 0 |
+| 06 | [Modesty, Privacy and Boundaries](CHAPTER-06-MODESTY-PRIVACY-AND-BOUNDARIES.md) | 5 files | 2 |
 | 07 | [Friendships and Peer Pressure](../chapter-outlines/CHAPTER-07-OUTLINE.md) | Outline only | 0 |
 | 08 | [Identity and Self-Respect](../chapter-outlines/CHAPTER-08-OUTLINE.md) | Outline only | 0 |
 | 09 | [Digital Media and Online Risks](../chapter-outlines/CHAPTER-09-OUTLINE.md) | Outline only | 0 |
@@ -22,7 +22,7 @@
 | 11 | [Preparing Young People for Adulthood](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Outline only | 0 |
 | 12 | [Safeguarding and Responding to Abuse](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Outline only | 0 |
 
-**Initial production progress:** 5/12 chapter packages and 10/24 planned SVG visuals.
+**Initial production progress:** 6/12 chapter packages and 12/24 planned SVG visuals.
 
 ## Chapter 01 files
 
@@ -125,3 +125,23 @@
 - Menstrual product selection is preference/access-based; reusable material requires washing and complete drying; used products are disposed of safely and not flushed.
 - No public disclosure of personal menstrual dates, discharge, ghusl reasons or impurity experiences. Same-gender guidance may be arranged where appropriate without delaying medical or safeguarding support.
 - WHO, Government of India/NHM, UNICEF and NHS resources provide health/hygiene context, not fiqh proof or personal diagnosis.
+
+
+## Chapter 06 files
+
+- [Urdu-first manuscript](CHAPTER-06-MODESTY-PRIVACY-AND-BOUNDARIES.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Haya Dignity Card SVG](visuals/CHAPTER-06-HAYA-DIGNITY-CARD.svg)
+- [Privacy Protocol List SVG](visuals/CHAPTER-06-PRIVACY-PROTOCOL-LIST.svg)
+
+## Chapter 06 scope notes
+
+- Preserves the outline's three topics: haya's beauty; bodily, household and digital privacy; and open, age-appropriate discussion of feelings, relationships, marriage and engagement.
+- Haya is taught as positive dignity and ethical restraint, not shame, fear, gendered humiliation or silence about harm; both boys and girls carry responsibilities for gaze, conduct and respect.
+- The manuscript treats Qur'an 24:30–31 and 24:58–59 and Sahih Muslim 35a as research locators; all remain UNVERIFIED pending selected printed-source collation, translation/context checks and qualified scholar review. “Haya is beauty” is not falsely attributed as a Hadith wording.
+- Privacy protocols cover knocking/permission, body boundaries, guest/cousin/sleepover arrangements and basic digital privacy. Full online risk content remains in Chapter 09.
+- The manuscript distinguishes legitimate privacy from unsafe secrecy. Threats, coercion, inappropriate touch, blackmail or image-based pressure must be brought to a safe adult; learners are not asked to investigate or confront anyone.
+- India helpline and POCSO references are legal/service research leads, not legal advice or an institutional reporting SOP. Child Helpline 1098 and emergency 112 details must be reconfirmed before publication.
+- Chapter 07 owns friendship/peer pressure; Chapter 08 identity/self-respect; Chapter 10 broader emotional communication; Chapter 12 detailed safeguarding/abuse response.
+- All scholarly, Hadith/Tafsir, safeguarding, India/J&K legal, educational, Urdu/Arabic, editorial and SVG accessibility review gates remain open.
