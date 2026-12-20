@@ -16,7 +16,7 @@ gates remain open.
 - [Volume I Chapter Index](books/VOLUME-01/chapters/README.md) — live chapter-package status
 - Volume specifications and chapter outlines:
 
-- [Volume I — Women's Foundations, Rights and Religious Education](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (8 chapters; Chapter 01 initial package committed)
+- [Volume I — Women's Foundations, Rights and Religious Education](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (8 chapters; Chapters 01–02 initial packages committed)
 - [Volume II — Women Scholars, Intellectual Heritage and Contemporary Contribution](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (6 chapter outlines)
 
 ## Quick facts
