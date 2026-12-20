@@ -181,7 +181,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | C01 — Marriage Preparation | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C02 — Married Life and Responsibilities | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C03 — Parenting | 3 | No manuscript workspace found | 0 / planned | Planned |
-| C04 — Motherhood and Fatherhood | 1 | No manuscript workspace found | 0 / planned | Planned |
+| C04 — Motherhood and Fatherhood | 1 | Chapter 01 manuscript, teacher key, source register and 2 SVG visuals committed | 1 / 12 | Initial draft — review pending |
 | C05 — Childhood and Adolescent Tarbiyah | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C06 — Muslim Women | 2 | No manuscript workspace found | 0 / planned | Planned |
 | C07 — Muslim Men | 1 | No manuscript workspace found | 0 / planned | Planned |
@@ -1181,3 +1181,18 @@ Research leads include Mitra & Arnett's 2021 mixed-methods study of young adults
 Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, child/adult-development, family/clinical, financial-education, health/disability, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, financial, safeguarding or publication approval is implied.
 
 **C03 initial drafting milestone:** All 17/17 chapter packages and 34/34 SVG visuals are now present. Next dependency is not another C03 chapter: selected printed-source collation and qualified multidisciplinary review across the course.
+
+
+### C04 — Chapter 01 initial editorial package committed — 20 December 2026
+
+C04 Chapter 01 — *Parenthood and Amanah* — now has an initial five-file Urdu-first package on main: manuscript, separate teacher answer key, preliminary source register, Amanah Responsibility Map SVG and Parental Commitment Template SVG. C04 initial drafting progress is **1/12 chapter packages and 2/24 planned SVG visuals**. Chapters 02–12 remain at outline stage.
+
+The manuscript follows the outline's three topics: (1) parenthood as amanah, accountability, and du'a alongside practical duty; (2) the child as a person with dignity rather than parental property, limits on parental authority, fairness and raising without parental ego; and (3) a shared written commitment with review points. The outline's “children as Allah's loan” phrase is treated as a metaphorical prompt for amanah, not a literal loan, quotation or ownership statement. The written parental commitment is a voluntary family document, not a qasam, nadhr, legal contract or prescribed religious ritual.
+
+C03/C04 scope is preserved: C03 owns the child's developmental journey and age-specific child-centred practice; C04 owns the parental vocation and shared responsibilities. Chapter 01 establishes the common ethical foundation without pre-empting Chapter 02's detailed study of mothers or Chapter 03's detailed study of fathers.
+
+Religious references include Qur'anic research locators 2:233, 17:23–24, 31:14, 46:15, 25:74 and 4:36, and non-specific Hadith source areas. All remain **UNVERIFIED**; the manuscript quotes no Arabic Qur'an, translation, specific Hadith, detailed Last-Day questioning formula or prescribed du'a. Contemporary comparative sources include the Convention on the Rights of the Child (1989), the Committee on the Rights of the Child's statement on Article 5 (11 October 2023), UNICEF Asia-Pacific positive-parenting guidance (20 April 2026) and UNICEF India's early-childhood-development page. These are clearly separated from Islamic primary evidence and do not constitute local legal advice.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, Hadith (if a specific report is selected), family/parenting education, child-rights/safeguarding, local legal (where required), Urdu/Arabic, editorial and accessibility review remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, clinical, safeguarding or publication approval is implied.
+
+**Next C04 task:** Chapter 02 — *The Status and Responsibilities of Mothers*. Re-open its exact outline, course architecture, source policy, assessment and safeguarding documents before drafting.
