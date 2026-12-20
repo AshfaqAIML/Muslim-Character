@@ -16,7 +16,7 @@ This is the C02 course architecture workspace. It holds the planning documents (
 - Core textbook: *The Muslim Marriage: Husband, Wife, Partnership and Family Harmony*
 - Planned volumes: 1 · Planned chapters: 13
 - Target age: 18+ · Prerequisites: C01 recommended
-- Status: **Planned — architecture and outlines only**
+- Status: **13/13 initial chapter packages drafted; source verification, scholarly review and publication gates remain open**
 
 ## How to write a chapter here
 
