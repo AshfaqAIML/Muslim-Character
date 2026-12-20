@@ -1153,3 +1153,16 @@ Religious research leads include Qur'an 33:21, 61:2–3, 3:134, 16:90, 17:23–2
 The chapter preserves C03/C04 boundaries: C04 owns detailed motherhood/fatherhood roles and responsibilities; C03 focuses on what children observe in everyday family life. Education/psychology, family/safeguarding, scholarly, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain open. No scholarly, clinical, safeguarding or publication approval is implied.
 
 **Next C03 task:** Chapter 16 — *Partnership Between Parents*. Re-open its exact outline, course architecture, overlap register, source policy, assessment and safeguarding documents before drafting.
+
+
+### C03 — Chapter 16 initial editorial package committed — 20 December 2026
+
+C03 Chapter 16 — *Partnership Between Parents* — now has an initial five-file Urdu-first package on `main`: manuscript, separate teacher answer key, preliminary source register, Parenting Covenant Template SVG and Monthly Parenting Meeting Agenda SVG. C03 initial drafting progress is **16/17 chapter packages and 32/34 planned SVG visuals** (Volume I: 6/6 chapters and 12/12 visuals; Volume II: 6/6 chapters and 12/12 visuals; Volume III: 4/5 chapters and 8/10 visuals).
+
+The manuscript follows the approved three-topic scope: (1) the shared parenting vision and covenant, consistency on values/rules and respectful coordination with extended family; (2) routine disagreements handled privately, workable compromise and not undermining the other parent in front of children; and (3) respectful speech, visible appreciation/affection, and occasional age-appropriate repair witnessed by children. It preserves the monthly parenting meeting as the practical task. Important safety qualification: “united front” does not mean blind agreement, hiding abuse or silencing a child. Safety takes priority in cases of fear, coercion, violence, abuse or immediate risk; joint meetings or mediation are not compulsory when unsafe.
+
+C03/C04 boundaries are maintained: C03 focuses on the child's everyday experience of parental coordination; C04 owns detailed parent roles/vocations, family shura/decision-making and separation-specific co-parenting. Religious research leads include Qur'an 2:233, 17:23–24, 25:74, 31:13–19, 46:15 and 66:6. No Arabic or translation is quoted as verified and no specific Hadith text is quoted. All religious entries remain **UNVERIFIED**. Contemporary sources include a 2026 systematic research synthesis on constructive interparental conflict, AAP's 16 November 2026 separation/divorce clinical report, UNICEF/Belize's parenting training guide and UNICEF Asia-Pacific's 20 April 2026 positive-parenting explainer; limitations and application boundaries are recorded.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, family/clinical, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain open. No scholarly, clinical, legal, safeguarding or publication approval is implied.
+
+**Next C03 task:** Chapter 17 — *Raising Responsible and Independent Adults*. Re-open its exact outline, course architecture, source policy, assessment and safeguarding documents before drafting.
