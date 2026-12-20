@@ -28,3 +28,20 @@ teaching material.
 3. Verify every religious source through the approved register before writing.
 4. Follow the textbook template and editorial style guide.
 5. Submit for educational, editorial and scholarly review — no self-approval.
+
+
+## Chapter 01 — initial editorial package — 20 December 2026
+
+The first initial editorial package has been created for Chapter 01 — *Marriage as a Continuing Trust*. It contains an Urdu-first manuscript, separate teacher answer key, preliminary source register, Trust Ledger Card SVG and Marriage Maintenance Calendar SVG. The package follows the controlling Chapter 01 outline: the continuing trust; the investment audit; and maintenance habits. It does not alter the official chapter title, numbering, course identity or the proposed D-03/D-04 architecture decisions.
+
+The manuscript distinguishes the nikah contract from the daily work of maintaining trust; explains amanah as responsibility rather than ownership or control; and labels the time/attention/service/communication audit and daily/weekly/annual calendar as modern optional educational methods, not religious obligations or diagnostic measures. It does not assume every adult learner is married and does not require disclosure of private relationship details. The Qur'an 30:21 and Hadith references Sahih al-Bukhari 7138 and Sahih Muslim 1829a are preliminary research locators only. Exact printed-edition collation, Kanz-ul-Iman and tafsir verification, Hadith commentary and specialist Sunni Hanafi/Ahl-e-Sunnat review remain open. No source is publication-verified.
+
+### Chapter 01 files
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-01-MARRIAGE-AS-A-CONTINUING-TRUST.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Trust Ledger Card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-01-TRUST-LEDGER-CARD.svg)
+- [Marriage Maintenance Calendar (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-01-MARRIAGE-MAINTENANCE-CALENDAR.svg)
+
+**Production status:** 1/13 initial chapter packages and 2/26 planned SVG visuals. Drafting is not approval or publication.
