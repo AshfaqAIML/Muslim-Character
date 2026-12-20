@@ -1932,3 +1932,12 @@ Committed the initial five-file package for Chapter 01 — *What Is a Worldview?
 ### D01 — Chapter 02 initial package — 20 December 2026
 
 Committed the initial five-file package for Chapter 02 — The Islamic Understanding of Reality: Urdu-first manuscript, separate teacher answer key, preliminary source register, Reality Layers Diagram SVG and Worldview Comparison Chart SVG. Progress: **2/12 initial chapter packages, 2/12 source registers and 4/24 SVGs**. All source entries remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. Next: collate selected printed Mushaf/translation and tafsir; verify classical kalam and Sufi texts; obtain qualified Sunni Hanafi/Ahl-e-Sunnat and specialist Sufi terminology review; obtain academic philosophy review; proofread Urdu/Arabic; complete educational, safeguarding and accessibility checks; resolve D-03/D-04. No approval or publication clearance is implied.
+
+
+## D01 — Chapter 03 initial package record — 20 December 2026
+
+Chapter 03 — *Allah, Creation and Human Purpose* — has an initial five-file Urdu-first editorial package committed on `main`: manuscript, separate teacher answer key, preliminary source register and two original accessible SVG visuals. D01 drafting progress is now **3/12 manuscripts, 3/12 answer keys, 3/12 source registers and 6/24 SVG visuals**.
+
+The package covers Tawheed as the centre, creation and the human trust, worship and knowledge, dunya as an examination analogy, objective purpose and practical weekly implications. It preserves the approved outline's three-topic structure and the purpose-chain activity.
+
+**Outstanding work:** all Qur'anic leads remain UNVERIFIED pending selected printed Mushaf, approved Urdu translation and tafsir/context collation. No specific Hadith is currently used; any later inclusion requires exact collection, book/chapter, number, wording, grading and print-edition review. Classical works remain research leads pending edition/page verification. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, Urdu/Arabic proofreading, educational, editorial, safeguarding and accessibility review remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly approval or publication clearance is implied.
