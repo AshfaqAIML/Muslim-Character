@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1180" viewBox="0 0 900 1180" role="img" aria-labelledby="title desc">
+  <title id="title">Brotherhood rights card</title>
+  <desc id="desc">An Urdu educational card summarising six social rights from the six-right wording cited as Sahih Muslim 2162b: greeting, invitation, sincere counsel, responding to a sneeze after praise of Allah, visiting the sick and attending a funeral. It warns that this is a learning summary and detailed rulings require review.</desc>
+  <rect width="900" height="1180" rx="34" fill="#f4f6f8"/>
+  <rect x="34" y="34" width="832" height="1112" rx="28" fill="#ffffff" stroke="#26374a" stroke-width="3"/>
+  <text x="450" y="105" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, sans-serif" font-size="35" text-anchor="middle" fill="#14263d" direction="rtl">اخوت کے چھ حقوق</text>
+  <text x="450" y="150" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#526174">A learning summary · Sahih Muslim 2162b locator</text>
+  <g font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, sans-serif" text-anchor="middle">
+    <rect x="72" y="195" width="356" height="230" rx="22" fill="#edf3f8" stroke="#9db0c2" stroke-width="2"/>
+    <circle cx="250" cy="245" r="32" fill="#26374a"/>
+    <text x="250" y="256" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">1</text>
+    <text x="250" y="320" font-size="30" fill="#14263d" direction="rtl">سلام کرنا</text>
+    <text x="250" y="365" font-size="20" fill="#394b5d" direction="rtl">ملاقات پر خیر خواہی سے سلام</text>
+    <text x="250" y="395" font-size="17" fill="#526174">Begin with dignity and peace</text>
+
+    <rect x="472" y="195" width="356" height="230" rx="22" fill="#edf3f8" stroke="#9db0c2" stroke-width="2"/>
+    <circle cx="650" cy="245" r="32" fill="#26374a"/>
+    <text x="650" y="256" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">2</text>
+    <text x="650" y="320" font-size="30" fill="#14263d" direction="rtl">دعوت قبول کرنا</text>
+    <text x="650" y="365" font-size="20" fill="#394b5d" direction="rtl">مناسب دعوت کا احترام</text>
+    <text x="650" y="395" font-size="17" fill="#526174">Respond with courtesy</text>
+
+    <rect x="72" y="455" width="356" height="230" rx="22" fill="#f2f4ec" stroke="#a9b59b" stroke-width="2"/>
+    <circle cx="250" cy="505" r="32" fill="#435640"/>
+    <text x="250" y="516" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">3</text>
+    <text x="250" y="580" font-size="30" fill="#263b2b" direction="rtl">مخلصانہ نصیحت</text>
+    <text x="250" y="625" font-size="20" fill="#435640" direction="rtl">مشورہ مانگے تو خیر خواہی</text>
+    <text x="250" y="655" font-size="17" fill="#526174">Be truthful, gentle and informed</text>
+
+    <rect x="472" y="455" width="356" height="230" rx="22" fill="#f2f4ec" stroke="#a9b59b" stroke-width="2"/>
+    <circle cx="650" cy="505" r="32" fill="#435640"/>
+    <text x="650" y="516" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">4</text>
+    <text x="650" y="580" font-size="28" fill="#263b2b" direction="rtl">چھینک پر دعا</text>
+    <text x="650" y="625" font-size="20" fill="#435640" direction="rtl">الحمدللہ کہنے کے بعد جواب</text>
+    <text x="650" y="655" font-size="17" fill="#526174">Observe the narration's context</text>
+
+    <rect x="72" y="715" width="356" height="230" rx="22" fill="#f8f1e9" stroke="#c5a989" stroke-width="2"/>
+    <circle cx="250" cy="765" r="32" fill="#7a5634"/>
+    <text x="250" y="776" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">5</text>
+    <text x="250" y="840" font-size="30" fill="#4e3926" direction="rtl">بیمار کی عیادت</text>
+    <text x="250" y="885" font-size="20" fill="#6b4c31" direction="rtl">مریض کی سہولت کا خیال</text>
+    <text x="250" y="915" font-size="17" fill="#526174">Respect health and comfort</text>
+
+    <rect x="472" y="715" width="356" height="230" rx="22" fill="#f8f1e9" stroke="#c5a989" stroke-width="2"/>
+    <circle cx="650" cy="765" r="32" fill="#7a5634"/>
+    <text x="650" y="776" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">6</text>
+    <text x="650" y="840" font-size="30" fill="#4e3926" direction="rtl">جنازے میں شرکت</text>
+    <text x="650" y="885" font-size="20" fill="#6b4c31" direction="rtl">میت اور اہلِ خانہ کا احترام</text>
+    <text x="650" y="915" font-size="17" fill="#526174">Offer dignity and support</text>
+  </g>
+  <rect x="72" y="980" width="756" height="125" rx="18" fill="#fff8e8" stroke="#c6a45a" stroke-width="2"/>
+  <text x="450" y="1025" font-family="Noto Naskh Arabic, sans-serif" font-size="22" text-anchor="middle" fill="#5c4823" direction="rtl">اہم وضاحت</text>
+  <text x="450" y="1065" font-family="Noto Naskh Arabic, sans-serif" font-size="18" text-anchor="middle" fill="#5c4823" direction="rtl">یہ چھ حقوق والی روایت کا تعلیمی خلاصہ ہے؛ فقہی تفصیل کے لیے B02 اور اہلِ علم سے رجوع کریں۔</text>
+  <text x="450" y="1092" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#6c6454">The nearby 2162a wording is a five-right variant. Verify print editions before publication.</text>
+</svg>
