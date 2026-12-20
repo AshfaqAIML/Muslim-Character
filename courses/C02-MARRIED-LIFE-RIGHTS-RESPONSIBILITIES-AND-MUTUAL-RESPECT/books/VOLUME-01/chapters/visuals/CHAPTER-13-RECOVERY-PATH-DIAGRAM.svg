@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="980" viewBox="0 0 1300 980" role="img" aria-labelledby="title desc">
+<title id="title">Family Recovery Path Diagram</title>
+<desc id="desc">Urdu-first diagram for an optional safe recovery pathway: assess safety, name harm, own responsibility, apologise and make restitution, create clear agreements, review consistent behaviour, and choose a safe new family arrangement. The path does not require restoring a marriage.</desc>
+<rect width="1300" height="980" rx="30" fill="#f6f5ef"/>
+<text x="650" y="68" text-anchor="middle" font-size="42" font-family="Noto Sans Arabic, sans-serif" fill="#26384b">خاندانی بحالی کا راستہ</text>
+<text x="650" y="110" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#68737d">A safety-aware educational pathway · Not a requirement to reunite</text>
+<g font-family="Noto Sans Arabic, sans-serif" text-anchor="middle">
+<rect x="360" y="145" width="580" height="95" rx="18" fill="#f4dfdc" stroke="#a85e55" stroke-width="3"/>
+<text x="650" y="183" font-size="28" fill="#633832">۱۔ حفاظت کا جائزہ</text>
+<text x="650" y="218" font-size="20" fill="#633832">خطرہ ہو تو پہلے انفرادی مدد</text>
+<path d="M650 240 V280" stroke="#7b878d" stroke-width="5"/>
+<rect x="360" y="280" width="580" height="85" rx="17" fill="#e3e8f3" stroke="#7785ab" stroke-width="3"/>
+<text x="650" y="333" font-size="28" fill="#343f64">۲۔ نقصان کو واضح نام دیں</text>
+<path d="M650 365 V405" stroke="#7b878d" stroke-width="5"/>
+<rect x="360" y="405" width="580" height="85" rx="17" fill="#e0eae4" stroke="#668a77" stroke-width="3"/>
+<text x="650" y="458" font-size="28" fill="#294b3b">۳۔ ذمہ داری قبول کریں</text>
+<path d="M650 490 V530" stroke="#7b878d" stroke-width="5"/>
+<rect x="360" y="530" width="580" height="85" rx="17" fill="#f3e8d5" stroke="#b18a4b" stroke-width="3"/>
+<text x="650" y="583" font-size="28" fill="#654c25">۴۔ معذرت اور ممکنہ تلافی</text>
+<path d="M650 615 V655" stroke="#7b878d" stroke-width="5"/>
+<rect x="360" y="655" width="580" height="85" rx="17" fill="#e3e8f3" stroke="#7785ab" stroke-width="3"/>
+<text x="650" y="708" font-size="28" fill="#343f64">۵۔ نئے واضح معاہدے</text>
+<path d="M650 740 V780" stroke="#7b878d" stroke-width="5"/>
+<rect x="360" y="780" width="580" height="85" rx="17" fill="#e0eae4" stroke="#668a77" stroke-width="3"/>
+<text x="650" y="833" font-size="28" fill="#294b3b">۶۔ وقت کے ساتھ عمل کا جائزہ</text>
+<rect x="75" y="895" width="1150" height="55" rx="13" fill="#26384b"/>
+<text x="650" y="932" font-size="23" fill="#ffffff">نتیجہ: محفوظ بحالی، نئی خاندانی ترتیب، یا باوقار علیحدگی</text>
+</g>
+</svg>
