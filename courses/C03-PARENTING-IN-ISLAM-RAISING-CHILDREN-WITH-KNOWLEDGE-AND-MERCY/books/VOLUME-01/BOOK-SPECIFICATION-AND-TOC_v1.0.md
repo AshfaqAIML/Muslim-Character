@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway.** Chapter 01 has an initial Urdu-first editorial package; Chapters 02–06 remain planned. The draft is not source-verified, scholarly approved or publication-ready. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial drafting underway.** Chapters 01–02 have initial Urdu-first editorial packages; Chapters 03–06 remain planned. The draft is not source-verified, scholarly approved or publication-ready. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
