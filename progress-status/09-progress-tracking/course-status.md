@@ -1,3 +1,21 @@
+### C07 — Chapter 04 initial editorial package — 20 December 2026
+
+## Chapter 04 production record — 20 December 2026
+
+Chapter 04 — *Honesty, Trustworthiness and Integrity* — now has an initial five-file Urdu-first editorial package in the proposed Volume I workspace: manuscript, separate teacher answer key, preliminary source and verification register, Integrity Audit Sheet SVG and Restitution Tracker SVG. C07 progress is **4/13 initial chapter packages and 8/26 planned SVG visuals**. Chapters 05–13 remain outlines only.
+
+The package follows the approved scope: (1) integrity, the promise standard, the Sira tradition concerning al-Amin, and consistency between private and public conduct; (2) honest work, money, taxes, debts and family financial priorities; and (3) restoration through a private restitution list, realistic repayment or repair, and trust rebuilt through a consistent pattern. The manuscript distinguishes ethical principles from case-specific fiqh and current legal obligations. Tax discussion is jurisdiction-sensitive and does not prescribe rates or individual liability. It distinguishes an able debtor's unjustified delay from genuine inability to pay, and it does not require unsafe contact or public disclosure.
+
+**Source qualifications:** Qur'anic research leads are 4:58, 4:29, 2:282, 9:119, 17:34 and 23:8. Hadith locators are Sahih al-Bukhari 33, Sahih al-Bukhari 6094, Sahih al-Bukhari 2287 and Sahih Muslim 995. The manuscript uses Urdu paraphrases only. Bukhari 33 is taught as a warning about actions, not as permission to declare an individual a hypocrite or judge their inner faith. The al-Amin reference is explicitly described as Sira tradition connected with Ibn Ishaq/Ibn Hisham and Qadi Iyad's *Al-Shifa*, not as a Hadith citation. Printed-edition collation, approved Urdu translations, relevant tafsir/commentary, Sira passage verification and qualified scholarly review remain outstanding. All source entries remain UNVERIFIED.
+
+The practical restitution activity is private and learner-sensitive. It may use a fictional case or an ordinary school/work example where the learner has no actual outstanding debt or harm to repair. No learner is required to disclose income, debt, family finances or another person's identity. Trust restoration is not treated as an entitlement to immediate forgiveness or renewed access.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat and Hadith/Sira review, commercial and family-law review where needed, education, safeguarding, Urdu/Arabic proofreading, editorial and accessibility reviews remain open. D-03 (proposed chapter-to-volume allocation) and D-04 (proposed parts grouping) remain curriculum-owner decisions. No scholarly or publication approval is implied.
+
+**Next C07 task:** Chapter 05 — *The Responsibilities of Husbandhood.*
+
+---
+
 ### C07 — Chapter 03 initial editorial package — 20 December 2026
 
 ## Chapter 03 production record — 20 December 2026
@@ -236,7 +254,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | C04 — Motherhood and Fatherhood | 1 | Chapters 01–12 manuscripts, separate teacher keys, preliminary source registers and 24 original SVG visuals committed | 12 / 12 | Initial drafts — review pending |
 | C05 — Childhood and Adolescent Tarbiyah | 1 | Chapters 01–12 Urdu-first manuscripts, separate teacher keys, preliminary source registers and 24 original SVG visuals committed | 12 / 12 | Initial drafts — review pending |
 | C06 — Muslim Women | 2 | Chapters 01–14 initial Urdu-first manuscripts, separate teacher keys, preliminary source registers and 28 original SVG visuals committed | 14 / 14 planned | Initial drafts — review pending |
-| C07 — Muslim Men | 1 | Chapters 01–03 initial five-file Urdu-first packages and 6 SVGs committed; review pending | 3/13 packages · 6/26 SVGs | Initial draft production |
+| C07 — Muslim Men | 1 | Chapters 01–04 initial five-file Urdu-first packages and 8 SVGs committed; review pending | 4/13 packages · 8/26 SVGs | Initial draft production |
 
 ### School D — Islam and the Modern World
 
