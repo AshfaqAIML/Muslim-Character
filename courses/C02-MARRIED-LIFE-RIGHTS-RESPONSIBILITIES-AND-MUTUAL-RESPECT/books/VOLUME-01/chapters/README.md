@@ -128,3 +128,13 @@ Official chapter titles and order remain controlled by the Master Curriculum Cat
 - [Dignity Rules Card (SVG)](visuals/CHAPTER-12-DIGNITY-RULES-CARD.svg)
 
 **Status:** Initial educational draft. All religious references remain unverified; specialist Hanafi, legal, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending. Current Indian/J&K statutory law and procedure require local legal review before publication.
+
+## Chapter 13 — Rebuilding Family Life After Conflict
+
+- [Urdu-first manuscript](CHAPTER-13-REBUILDING-FAMILY-LIFE-AFTER-CONFLICT.md)
+- [Teacher answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-13-SOURCE-REGISTER.md)
+- [Recovery Path Diagram (SVG)](visuals/CHAPTER-13-RECOVERY-PATH-DIAGRAM.svg)
+- [Blended Family Guide (SVG)](visuals/CHAPTER-13-BLENDED-FAMILY-GUIDE.svg)
+
+**Status:** Initial educational draft. Religious-source collation and specialist Hanafi, child-safeguarding, legal, clinical/psychological, educational, Urdu/Arabic, editorial and accessibility reviews remain pending.
