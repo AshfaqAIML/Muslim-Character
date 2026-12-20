@@ -57,6 +57,10 @@ Expected answer: Umm Sulaym asked a direct religious question about a woman's ri
 
 Teacher boundary: The report contains an intimate subject. For younger learners, use the minimal contextual summary and do not invite personal examples, disclosures or follow-up questions about learners' bodies. The detailed ruling belongs in the later purity/fiqh chapter.
 
+**Aisha as a teacher — Jami' al-Tirmidhi 3883**
+
+Expected answer: Abu Musa reports that when the Companions had difficulty understanding a Hadith, they asked Aisha and found knowledge with her. Al-Tirmidhi records the grading “hasan sahih gharib” in the report. This is a concrete example of the Mother of the Believers serving as a scholarly reference for Companions. The full wording, route, chosen print edition and commentary still require collation; the detailed biography is reserved for Chapter 04.
+
 **Aisha's statement**
 
 Expected answer: Bukhari's Book of Knowledge includes Aisha's statement praising the women of the Ansar for not letting shyness prevent them from understanding religion. Teach it as Aisha's statement, not as a saying of the Prophet ﷺ.
