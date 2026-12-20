@@ -1,3 +1,17 @@
+### C06 — Chapter 09 initial editorial package — 20 December 2026
+
+## Chapter 09 production record — 20 December 2026
+
+Chapter 09 — *Marriage, Rights and Family Responsibilities* — now has an initial five-file Urdu-first editorial package under the proposed Volume II allocation: manuscript, separate teacher answer key, preliminary source register, Women's Rights Summary Card SVG and Cultural Correction Guide SVG. C06 first-draft progress is **9/14 proposed course chapter packages** and **18/28 proposed SVG visuals**; the proposed Volume I allocation remains at **8/8 packages and 16/16 visuals**, and Volume II stands at **1/6 packages and 2/12 visuals**.
+
+The package follows the approved three-topic outline: women's rights in marriage and family (consent, mahr, maintenance, education, worship, property and earnings); family responsibilities (the value of home and care work, flexible cooperation and the mother's important but not exclusive role in children's upbringing); and cultural distortions (dowry demands confused with mahr, barriers to consent, and stigma directed at widowed or divorced women). It cross-references C01 and C02 for detailed marriage-contract and married-life topics rather than duplicating their full scope. It does not prescribe a single domestic-labour model, issue personal fatwas, decide marriage validity, calculate inheritance shares or give legal advice. The workshop activity uses fictional examples and requires no personal disclosure.
+
+The two original SVGs are non-depictive and include accessibility title/description elements. The source register identifies Qur'anic research locators (4:4, 4:7, 4:19, 4:32, 9:71 and 30:21), South Asian Ahl-e-Sunnat/Hanafi and classical Hanafi book leads, and Hadith collections only as areas for further source selection. No Arabic quotation, Hadith wording, Hadith number or grading is used in the manuscript. All entries remain **UNVERIFIED** pending the selected Mushaf and Urdu translation, exact printed-edition collation, full context, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, Hadith review if reports are later selected, Urdu/Arabic proofreading, educational and safeguarding review, editorial and accessibility checks. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal or publication approval is implied.
+
+**Next C06 task:** Chapter 10 — *Women and Professional Development*. Re-open its exact approved outline and all governing source, teaching, assessment and safeguarding documents before drafting.
+
+---
+
 ### C06 — Chapter 08 initial editorial package — 20 December 2026
 
 ## Chapter 08 production record — 20 December 2026
