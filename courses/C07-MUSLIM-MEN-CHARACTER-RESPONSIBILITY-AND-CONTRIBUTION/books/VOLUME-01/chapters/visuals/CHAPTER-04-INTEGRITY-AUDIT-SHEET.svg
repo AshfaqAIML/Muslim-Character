@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">دیانت کا نجی جائزہ — Integrity Audit Sheet</title>
+  <desc id="desc">An Urdu-first private self-reflection worksheet. Six checks cover honest speech, promises, entrusted items, accurate work records, financial clarity and correcting mistakes. The footer states that responses are private and are not an assessment of faith or sincerity.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f3ed}.sheet{fill:#fff;stroke:#d7d1c5;stroke-width:2}.dark{fill:#203c37}
+      .title{font:700 36px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#fff}
+      .sub{font:18px 'Noto Sans Arabic',sans-serif;fill:#e4eee8}
+      .h{font:700 24px 'Noto Sans Arabic',sans-serif;fill:#203c37}
+      .t{font:19px 'Noto Sans Arabic',sans-serif;fill:#27342f}
+      .small{font:15px 'Noto Sans Arabic',sans-serif;fill:#56635e}
+      .card{fill:#fbfaf6;stroke:#ded9cf;stroke-width:1.5}
+      .check{fill:#fff;stroke:#71887b;stroke-width:2}
+      .line{stroke:#b8c1ba;stroke-width:1.4;stroke-dasharray:5 4}
+      .note{fill:#edf3ef;stroke:#c5d7cb;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="900"/>
+  <rect class="sheet" x="26" y="24" width="1148" height="852" rx="20"/>
+  <rect class="dark" x="26" y="24" width="1148" height="122" rx="20"/>
+  <text class="title" x="1138" y="78" text-anchor="end">دیانت کا نجی جائزہ</text>
+  <text class="sub" x="1138" y="116" text-anchor="end">اپنے وعدے، امانت اور روزمرہ معاملات کو دیانت سے دیکھیں</text>
+
+  <text class="h" x="1138" y="194" text-anchor="end">اپنے آپ سے یہ سوالات پوچھیں</text>
+  <text class="small" x="1138" y="224" text-anchor="end">ہر سوال پر غور کریں؛ کسی جواب کو جماعت میں ظاہر کرنا ضروری نہیں۔</text>
+
+  <g>
+    <rect class="card" x="62" y="250" width="1076" height="78" rx="12"/>
+    <rect class="check" x="1064" y="270" width="36" height="36" rx="7"/>
+    <text class="t" x="1032" y="283" text-anchor="end">کیا میری بات اور بیان حقیقت کے مطابق ہوتے ہیں؟</text>
+    <text class="small" x="1032" y="310" text-anchor="end">غلطی ہو تو کیا میں اسے درست کرتا ہوں؟</text>
+
+    <rect class="card" x="62" y="342" width="1076" height="78" rx="12"/>
+    <rect class="check" x="1064" y="362" width="36" height="36" rx="7"/>
+    <text class="t" x="1032" y="375" text-anchor="end">کیا میں صرف وہی وعدہ کرتا ہوں جسے پورا کر سکتا ہوں؟</text>
+    <text class="small" x="1032" y="402" text-anchor="end">رکاوٹ آئے تو کیا دوسرے شخص کو بروقت بتاتا ہوں؟</text>
+
+    <rect class="card" x="62" y="434" width="1076" height="78" rx="12"/>
+    <rect class="check" x="1064" y="454" width="36" height="36" rx="7"/>
+    <text class="t" x="1032" y="467" text-anchor="end">کیا میں دوسروں کے مال، وقت اور اعتماد کی حفاظت کرتا ہوں؟</text>
+    <text class="small" x="1032" y="494" text-anchor="end">امانت اور نجی معلومات کو بلاوجہ ظاہر تو نہیں کرتا؟</text>
+
+    <rect class="card" x="62" y="526" width="1076" height="78" rx="12"/>
+    <rect class="check" x="1064" y="546" width="36" height="36" rx="7"/>
+    <text class="t" x="1032" y="559" text-anchor="end">کیا میری حاضری، کام اور مالی ریکارڈ درست ہوتے ہیں؟</text>
+    <text class="small" x="1032" y="586" text-anchor="end">کیا میں کسی دوسرے کی محنت کا درست اعتراف کرتا ہوں؟</text>
+
+    <rect class="card" x="62" y="618" width="1076" height="78" rx="12"/>
+    <rect class="check" x="1064" y="638" width="36" height="36" rx="7"/>
+    <text class="t" x="1032" y="651" text-anchor="end">کیا قرض اور مالی وعدوں کا واضح حساب رکھتا ہوں؟</text>
+    <text class="small" x="1032" y="678" text-anchor="end">رقم، تاریخ اور تبدیلیوں کو درست درج کرتا ہوں؟</text>
+  </g>
+
+  <rect class="note" x="62" y="716" width="1076" height="108" rx="14"/>
+  <text class="h" x="1100" y="756" text-anchor="end">ایک اگلا قدم</text>
+  <text class="small" x="1100" y="788" text-anchor="end">ایک ایسی عادت منتخب کریں جسے بہتر بنا سکتے ہیں۔ چھوٹا اور حقیقت پسندانہ قدم لکھیں۔</text>
+  <line class="line" x1="150" y1="808" x2="1085" y2="808"/>
+  <text class="small" x="600" y="854" text-anchor="middle">یہ نجی اصلاحی مشق ہے؛ کسی شخص کے ایمان، نیت یا مالی حالت کی درجہ بندی نہیں۔</text>
+</svg>
