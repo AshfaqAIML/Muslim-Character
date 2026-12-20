@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">خدمتِ خلق کا منصوبہ — Service Project Starter</title>
+  <desc id="desc">An accessible Urdu seven-step planning diagram: identify a real need, set a clear goal, form a responsible team, plan resources and budget, establish safeguarding and privacy, keep transparent records, and review outcomes.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5f7f5"/><stop offset="1" stop-color="#edf1f6"/></linearGradient>
+    <style>
+      .h{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:38px;font-weight:700;fill:#183b36}
+      .sub{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:21px;fill:#56666d}
+      .num{font-family:Arial,sans-serif;font-size:23px;font-weight:700;fill:#fff}
+      .ct{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:26px;font-weight:700;fill:#1d3d3a}
+      .tx{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:18px;fill:#53636a}
+    </style>
+  </defs>
+  <rect width="1200" height="780" rx="30" fill="url(#bg2)"/>
+  <text x="600" y="74" text-anchor="middle" class="h">خدمتِ خلق: ایک چھوٹا مگر منظم منصوبہ</text>
+  <text x="600" y="116" text-anchor="middle" class="sub">ضرورت سے آغاز کریں؛ امانت، حفاظت اور جائزے کے ساتھ آگے بڑھیں</text>
+
+  <g transform="translate(60 170)">
+    <rect width="500" height="125" rx="20" fill="#fff" stroke="#c4d3cc" stroke-width="2"/>
+    <circle cx="62" cy="62" r="29" fill="#477d70"/><text x="62" y="70" text-anchor="middle" class="num">1</text>
+    <text x="280" y="50" text-anchor="middle" class="ct">ضرورت پہچانیں</text>
+    <text x="280" y="84" text-anchor="middle" class="tx">سنیں، مشورہ کریں، اصل مسئلہ سمجھیں</text>
+  </g>
+  <g transform="translate(640 170)">
+    <rect width="500" height="125" rx="20" fill="#fff" stroke="#c4d3cc" stroke-width="2"/>
+    <circle cx="62" cy="62" r="29" fill="#477d70"/><text x="62" y="70" text-anchor="middle" class="num">2</text>
+    <text x="280" y="50" text-anchor="middle" class="ct">واضح مقصد بنائیں</text>
+    <text x="280" y="84" text-anchor="middle" class="tx">محدود، حقیقت پسندانہ اور مفید ہدف</text>
+  </g>
+  <path d="M560 232 H640" stroke="#91a79d" stroke-width="4" stroke-linecap="round"/>
+
+  <g transform="translate(60 330)">
+    <rect width="500" height="125" rx="20" fill="#fff" stroke="#c8c9b5" stroke-width="2"/>
+    <circle cx="62" cy="62" r="29" fill="#8c8050"/><text x="62" y="70" text-anchor="middle" class="num">3</text>
+    <text x="280" y="50" text-anchor="middle" class="ct">ذمہ دار ٹیم بنائیں</text>
+    <text x="280" y="84" text-anchor="middle" class="tx">کردار، وقت اور بالغ نگرانی واضح کریں</text>
+  </g>
+  <g transform="translate(640 330)">
+    <rect width="500" height="125" rx="20" fill="#fff" stroke="#c8c9b5" stroke-width="2"/>
+    <circle cx="62" cy="62" r="29" fill="#8c8050"/><text x="62" y="70" text-anchor="middle" class="num">4</text>
+    <text x="280" y="50" text-anchor="middle" class="ct">وسائل اور بجٹ</text>
+    <text x="280" y="84" text-anchor="middle" class="tx">اجازت، سامان، رسید اور خرچ کا طریقہ</text>
+  </g>
+  <path d="M560 392 H640" stroke="#b0a77e" stroke-width="4" stroke-linecap="round"/>
+
+  <g transform="translate(60 490)">
+    <rect width="500" height="125" rx="20" fill="#fff" stroke="#c4c9d7" stroke-width="2"/>
+    <circle cx="62" cy="62" r="29" fill="#657995"/><text x="62" y="70" text-anchor="middle" class="num">5</text>
+    <text x="280" y="50" text-anchor="middle" class="ct">حفاظت اور رازداری</text>
+    <text x="280" y="84" text-anchor="middle" class="tx">رضامندی، محفوظ رابطہ، شکایت اور حدود</text>
+  </g>
+  <g transform="translate(640 490)">
+    <rect width="500" height="125" rx="20" fill="#fff" stroke="#c4c9d7" stroke-width="2"/>
+    <circle cx="62" cy="62" r="29" fill="#657995"/><text x="62" y="70" text-anchor="middle" class="num">6</text>
+    <text x="280" y="50" text-anchor="middle" class="ct">حساب اور شفافیت</text>
+    <text x="280" y="84" text-anchor="middle" class="tx">ذمہ داری، آمدنی، خرچ اور رپورٹ</text>
+  </g>
+  <path d="M560 552 H640" stroke="#91a0b6" stroke-width="4" stroke-linecap="round"/>
+
+  <g transform="translate(350 650)">
+    <rect width="500" height="82" rx="18" fill="#183b36"/>
+    <circle cx="58" cy="41" r="25" fill="#8db8a7"/><text x="58" y="49" text-anchor="middle" class="num">7</text>
+    <text x="290" y="51" text-anchor="middle" style="font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:26px;font-weight:700;fill:#fff">جائزہ لیں اور سیکھیں</text>
+  </g>
+</svg>
