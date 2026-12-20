@@ -3,7 +3,7 @@
 **Book:** The Muslim Man: Faith, Character, Responsibility and Service  
 **Course:** Muslim Men: Character, Responsibility and Contribution  
 **Target learners:** 13+ · **Primary language:** Urdu  
-**Status:** Initial draft production — 7/13 chapter packages · 14/26 SVG visuals
+**Status:** Initial draft production — 9/13 chapter packages · 18/26 SVG visuals
 
 This directory stores the chapter manuscripts and their separate teaching and verification materials. A package marked as an initial draft is not a scholarly approval or publication release.
 
@@ -63,14 +63,30 @@ This directory stores the chapter manuscripts and their separate teaching and ve
 - Visual 1 — [Halal Career Compass](visuals/CHAPTER-07-HALAL-CAREER-COMPASS.svg)
 - Visual 2 — [Generosity Commitment Card](visuals/CHAPTER-07-GENEROSITY-COMMITMENT-CARD.svg)
 
+## Chapter 08 — Emotional Maturity and Communication
+
+- [Urdu-first manuscript](CHAPTER-08-EMOTIONAL-MATURITY-AND-COMMUNICATION.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Source and verification register](source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- Visual 1 — [Emotion Vocabulary Card](visuals/CHAPTER-08-EMOTION-VOCABULARY-CARD.svg)
+- Visual 2 — [Listening Drills Sheet](visuals/CHAPTER-08-LISTENING-DRILLS-SHEET.svg)
+
+## Chapter 09 — Anger, Abuse and Self-Control
+
+- [Urdu-first manuscript](CHAPTER-09-ANGER-ABUSE-AND-SELF-CONTROL.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Source and verification register](source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- Visual 1 — [Anger Map Template](visuals/CHAPTER-09-ANGER-MAP-TEMPLATE.svg)
+- Visual 2 — [Change Path Checklist](visuals/CHAPTER-09-CHANGE-PATH-CHECKLIST.svg)
+
 ## Production totals
 
 | Deliverable | Completed | Planned |
 |---|---:|---:|
-| Initial manuscript packages | 7 | 13 |
-| Teacher answer keys | 7 | 13 |
-| Source registers | 7 | 13 |
-| Original SVG visuals | 14 | 26 |
+| Initial manuscript packages | 9 | 13 |
+| Teacher answer keys | 9 | 13 |
+| Source registers | 9 | 13 |
+| Original SVG visuals | 18 | 26 |
 
 ## Editorial and scholarly status
 
@@ -81,4 +97,4 @@ This directory stores the chapter manuscripts and their separate teaching and ve
 - Urdu/Arabic proofreading, editorial and accessibility checks: pending.
 - Publication approval: not granted.
 
-The proposed chapter-to-volume allocation (D-03) and proposed three-part grouping (D-04) remain curriculum-owner decisions. No source entry in Chapters 01–07 is marked VERIFIED.
+The proposed chapter-to-volume allocation (D-03) and proposed three-part grouping (D-04) remain curriculum-owner decisions. No source entry in Chapters 01–09 is marked VERIFIED.
