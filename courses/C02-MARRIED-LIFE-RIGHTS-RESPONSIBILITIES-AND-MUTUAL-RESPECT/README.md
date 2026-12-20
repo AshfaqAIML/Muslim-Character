@@ -110,3 +110,16 @@ Chapter 05 follows its exact outline: separate property and shared life; the hus
 - [Monthly Budget Worksheet (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-05-MONTHLY-BUDGET-WORKSHEET.svg)
 
 **Production status:** 5/13 initial chapter packages and 10/26 planned SVG visuals. All sources remain UNVERIFIED; specialist scholarly, legal-context, financial-literacy, safeguarding, educational, Urdu/Arabic, editorial and accessibility review remains pending.
+
+
+## Chapter 06 — Household Work and Shared Cooperation — initial package
+
+Chapter 06 follows the individual outline: the Prophetic model of household service; fair task negotiation by capacity, time and skill; life-stage adjustments; outsourcing where feasible; and generosity instead of score-keeping. The 60–40 mindset is explicitly an optional generosity exercise, not a religious ratio or fixed division of labour.
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-06-HOUSEHOLD-WORK-AND-SHARED-COOPERATION.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Household Task Map (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-06-HOUSEHOLD-TASK-MAP.svg)
+- [Generosity Clauses Card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-06-GENEROSITY-CLAUSES-CARD.svg)
+
+**Production status:** 6/13 initial chapter packages and 12/26 planned SVG visuals. Hadith locators and all Qur'anic/fiqh research leads remain UNVERIFIED; specialist scholarly, safeguarding, educational, Urdu/Arabic, editorial and accessibility review remains pending.
