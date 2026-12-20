@@ -20,9 +20,9 @@
 | 09 | [Digital Media and Online Risks](CHAPTER-09-DIGITAL-MEDIA-AND-ONLINE-RISKS.md) | 5 files | 2 |
 | 10 | [Emotional Changes and Family Communication](CHAPTER-10-EMOTIONAL-CHANGES-AND-FAMILY-COMMUNICATION.md) | 5 files | 2 |
 | 11 | [Preparing Young People for Adulthood](CHAPTER-11-PREPARING-YOUNG-PEOPLE-FOR-ADULTHOOD.md) | 5 files | 2 |
-| 12 | [Safeguarding and Responding to Abuse](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Outline only | 0 |
+| 12 | [Safeguarding and Responding to Abuse](CHAPTER-12-SAFEGUARDING-AND-RESPONDING-TO-ABUSE.md) | 5 files | 2 |
 
-**Initial production progress:** 11/12 chapter packages and 22/24 planned SVG visuals.
+**Initial production progress:** 12/12 chapter packages and 24/24 planned SVG visuals.
 
 ## Chapter 01 files
 
@@ -250,3 +250,22 @@ The package follows the approved three-topic outline: (1) a staged transfer of d
 **Source qualifications:** Qur'an 17:23–24, 31:13–19 and 66:6 are research leads only and remain UNVERIFIED pending selected printed Mushaf, Urdu translation, tafsir/context and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. General Hadith/classical source areas remain UNVERIFIED. UNICEF's 2025 adolescent life-skills guide, RBI FAME, WHO health-service guidance, India's NHM adolescent health programme, FSSAI food-safety materials, DigiLocker and MHA 112 provide educational or service context, not Islamic proof or personal professional advice.
 
 All scholarly, developmental/educational, financial-literacy, health, food-safety, disability/accessibility, legal/administrative, safeguarding, Urdu/Arabic, editorial and SVG accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, financial, legal, educational, safeguarding or publication approval is implied.
+
+
+## Chapter 12 initial package — 20 December 2026
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-12-SAFEGUARDING-AND-RESPONDING-TO-ABUSE.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Signs Poster — Parent Version SVG](books/VOLUME-01/chapters/visuals/CHAPTER-12-SIGNS-POSTER-PARENT.svg)
+- [Response Protocol Card SVG](books/VOLUME-01/chapters/visuals/CHAPTER-12-RESPONSE-PROTOCOL-CARD.svg)
+
+The package follows the approved three-topic outline: (1) the duty of protection in homes, mosques, schools and other institutions; (2) possible non-specific indicators, grooming patterns and online grooming; and (3) the first response to disclosure, medical and legal reporting, and recovery support. The practical task is to learn the response protocol and keep current child-protection contacts accessible.
+
+**Legal and age qualifications:** The course includes learners aged 13–25. POCSO defines a child as a person below 18; its child-specific legal/reporting route must not be applied automatically to learners aged 18–25. For suspected POCSO offences involving a child under 18, Section 19 reporting is to the Special Juvenile Police Unit or local police. Internal institutional handling does not replace the statutory route. Immediate danger uses emergency 112; Child Helpline 1098 is a separate child-protection support route. NCPCR POCSO e-Box and the J&K/Ladakh e-Baal Nidan portal are additional complaint pathways, not emergency services or replacements for Section 19 reporting.
+
+**Safeguarding qualifications:** Indicators are non-specific and neither prove nor rule out abuse. Grooming is described only as a high-level pattern of trust-building, gifts/favours, secrecy, isolation, boundary violations or threats. The response guidance is listen, reassure, assess immediate safety, explain limits of confidentiality, avoid leading questions/repeated accounts/confrontation/investigation, report via the appropriate route, and support recovery. Sexual imagery involving children must not be copied, forwarded or circulated. Medical/forensic examination and investigation remain with qualified professionals and competent authorities. No learner must disclose personal experiences.
+
+**Source qualifications:** POCSO Act 2012, current statutory section locators, POCSO Rules 2020, NCPCR manuals, Ministry of Women and Child Development Child Helpline information, MHA ERSS 112, NCPCR complaint portals, WHO clinical guidance and UNICEF safeguarding resources are listed in the preliminary register. All legal applicability, rules, local Srinagar/J&K contact operation and institutional duties must be checked by qualified reviewers before publication/use. Qur'anic and Hadith leads remain UNVERIFIED pending selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review.
+
+All legal, safeguarding, clinical/trauma-informed, educational, scholarly, India/J&K service, Urdu/Arabic, editorial and SVG accessibility review gates remain open. No legal, clinical, scholarly, institutional or publication approval is implied.
