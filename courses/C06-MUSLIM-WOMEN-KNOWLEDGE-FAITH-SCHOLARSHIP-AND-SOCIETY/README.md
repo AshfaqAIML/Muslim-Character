@@ -2,9 +2,9 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C06
 
-This is the C06 course and manuscript workspace. **Chapters 01–11 now have initial five-file
+This is the C06 course and manuscript workspace. **Chapters 01–12 now have initial five-file
 Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source
-registers and twenty-two original SVG visuals. Chapters 12–14 remain outline-only. The package is
+registers and twenty-two original SVG visuals. Chapters 13–14 remain outline-only. The package is
 a first editorial draft, not reviewed or approved teaching material; all source collation,
 scholarly, educational, editorial, safeguarding, Urdu/Arabic, accessibility and publication
 gates remain open.
@@ -18,14 +18,14 @@ gates remain open.
 - Volume specifications and chapter outlines:
 
 - [Volume I — Women's Foundations, Rights and Religious Education](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (8 chapters; Chapters 01–08 initial packages committed)
-- [Volume II — Women Scholars, Intellectual Heritage and Contemporary Contribution](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 09–11 initial packages committed; Chapters 12–14 remain outline-only)
+- [Volume II — Women Scholars, Intellectual Heritage and Contemporary Contribution](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 09–12 initial packages committed; Chapters 13–14 remain outline-only)
 
 ## Quick facts
 
 - Core textbook: *The Muslim Woman: Faith, Knowledge, Dignity, Rights and Contribution*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 13+ · Prerequisites: A02, B01 and B05
-- Production: **11/14 initial chapter packages** · **22/28 planned SVG visuals** · all reviews pending
+- Production: **12/14 initial chapter packages** · **24/28 planned SVG visuals** · all reviews pending
 
 ## How to write a chapter here
 
