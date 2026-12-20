@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–05 have initial five-file Urdu-first packages; Chapters 06–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
+**Status: Initial drafting underway — Chapters 01–06 have initial five-file Urdu-first packages; Chapters 07–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
 
 ## Book Identity
 
@@ -160,3 +160,22 @@ The manuscript follows the approved sequence: taharah after puberty (ghusl and i
 Contemporary health and hygiene context is drawn from WHO, Government of India/NHM menstrual-hygiene resources, UNICEF, and NHS. These sources support dignity, access to products, sanitation, privacy, reusable-product care and clinical referral; they are not Islamic legal evidence or individual medical advice. All scholarly, medical, educational, safeguarding, Urdu/Arabic, editorial and accessibility review gates remain open.
 
 **C05 initial drafting progress:** 5/12 five-file chapter packages and 10/24 planned SVG visuals.
+
+
+## Initial Drafting Record — Chapter 06 — 20 December 2026
+
+Chapter 06 — *Modesty, Privacy and Boundaries* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-06-MODESTY-PRIVACY-AND-BOUNDARIES.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Haya Dignity Card SVG](books/VOLUME-01/chapters/visuals/CHAPTER-06-HAYA-DIGNITY-CARD.svg)
+- [Privacy Protocol List SVG](books/VOLUME-01/chapters/visuals/CHAPTER-06-PRIVACY-PROTOCOL-LIST.svg)
+
+The manuscript preserves the outline's three topics: haya as positive dignity and a branch of faith; bodily, family and digital privacy; and open, age-appropriate discussion of feelings, relationships, marriage and engagement. It avoids gendered shaming, does not convert “Haya's beauty” into a fabricated Hadith wording, and distinguishes privacy from unsafe secrecy. It gives practical permission/knocking, guest/cousin/sleepover and basic digital-sharing protocols, while leaving the full online-risk curriculum to Chapter 09. The practical conversation is optional and may use fictional scenarios; learners are not asked to disclose personal experiences.
+
+Qur'an 24:30–31 and 24:58–59 and Sahih Muslim 35a are research locators, not verified project citations. Exact printed Arabic, selected Urdu translation, numbering, tafsir/sharh and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly review remain outstanding. UNICEF child-safety material informs contextual body-boundary and safe-secret education, not Islamic evidence or Indian law. Ministry of Women and Child Development information on Child Helpline 1098 (24-hour, integrated with 112) and POCSO Section 19 are India referral/legal leads; current local operation, statutory amendments and institutional reporting procedures require qualified J&K safeguarding/legal review. The chapter does not provide legal advice or a full reporting SOP and does not tell learners to investigate or confront a suspected offender.
+
+Cross-course boundaries: Chapter 05 retains hygiene/taharah; Chapter 07 owns friendship/peer pressure; Chapter 08 identity/self-respect; Chapter 09 detailed online risks; Chapter 10 broad emotional changes/family communication; Chapter 12 full safeguarding and response to abuse. All scholarly, Hadith/Tafsir, safeguarding, local legal, educational, Urdu/Arabic, editorial and SVG accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, safeguarding or publication approval is implied.
+
+**C05 initial drafting progress:** 6/12 five-file chapter packages and 12/24 planned SVG visuals.
