@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 10
 - **Target Learner:** 13–25 for learner edition; parent edition 18+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file Urdu-first package committed — 20 December 2026; human review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial five-file Urdu-first editorial package committed 20 December 2026.** This remains an initial draft only. Nothing on this page or in the package has been approved by qualified scholars or relevant professionals; religious references remain research leads pending verification and human review.
 
 ## Chapter Purpose
 
@@ -87,14 +87,24 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
+## Initial five-file package — 20 December 2026
+
+- [Urdu-first manuscript](../chapters/CHAPTER-10-EMOTIONAL-CHANGES-AND-FAMILY-COMMUNICATION.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Teen Storm Guide SVG](../chapters/visuals/CHAPTER-10-TEEN-STORM-GUIDE.svg)
+- [Repair Routine Card SVG](../chapters/visuals/CHAPTER-10-REPAIR-RITUAL-CARD.svg)
+
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial Urdu-first editorial draft committed; revision pending
+- Source collation: Preliminary register created; exact printed-source verification pending
 - Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Educational/developmental review: Not started
+- Clinical/mental-health and safeguarding review: Not started
+- Editorial and Urdu/Arabic proofing: Not started
+- SVG accessibility review: Not started
+- Publication: Not approved
 
 ## Editorial Notes
 
