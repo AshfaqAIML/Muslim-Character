@@ -1210,11 +1210,19 @@ Why it belongs here: the chapter carries its part's purpose — family responsib
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above; both Chapter 12 visuals are committed.
 - Cross-references to preserve: none recorded in this course's architecture.
 - Current production state: manuscript — initial Urdu-first editorial draft committed; source collation — preliminary register committed, printed collation pending; scholarly review — pending; educational review — pending; editorial review — pending; publication — not started.
 
 ---
+
+**Chapter 12 package links**
+- [Urdu-first manuscript](books/VOLUME-02/chapters/CHAPTER-12-MODESTY-DIGNITY-AND-PERSONAL-BOUNDARIES.md)
+- [Separate teacher answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-02/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Modesty Verses Study Card SVG](books/VOLUME-02/chapters/visuals/CHAPTER-12-MODESTY-VERSES-STUDY-CARD.svg)
+- [Modesty Charter Template SVG](books/VOLUME-02/chapters/visuals/CHAPTER-12-MODESTY-CHARTER-TEMPLATE.svg)
+- [Volume II chapter index](books/VOLUME-02/chapters/README.md)
 
 ### Chapter 13 — Women, Leadership and Scholarly Contribution
 
