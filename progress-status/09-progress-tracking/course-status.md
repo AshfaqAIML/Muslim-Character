@@ -181,7 +181,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | C01 — Marriage Preparation | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C02 — Married Life and Responsibilities | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C03 — Parenting | 3 | No manuscript workspace found | 0 / planned | Planned |
-| C04 — Motherhood and Fatherhood | 1 | Chapters 01–03 manuscripts, teacher keys, source registers and 6 SVG visuals committed | 3 / 12 | Initial drafts — review pending |
+| C04 — Motherhood and Fatherhood | 1 | Chapters 01–04 manuscripts, teacher keys, source registers and 8 SVG visuals committed | 4 / 12 | Initial drafts — review pending |
 | C05 — Childhood and Adolescent Tarbiyah | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C06 — Muslim Women | 2 | No manuscript workspace found | 0 / planned | Planned |
 | C07 — Muslim Men | 1 | No manuscript workspace found | 0 / planned | Planned |
@@ -1228,3 +1228,20 @@ The manuscript follows the approved scope: (1) father duties as provider, protec
 All religious entries remain **UNVERIFIED**. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly/Hadith review, family/child-development, safeguarding, research-methodology, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, safeguarding or publication approval is implied.
 
 **Next C04 task:** Chapter 04 — *Maternal Care and Child Development*. Re-open its exact outline, course architecture, source policy, assessment and safeguarding documents before drafting.
+
+
+### C04 — Chapter 04 initial editorial package committed — 20 December 2026
+
+C04 Chapter 04 — *Maternal Care and Child Development* — now has an initial five-file Urdu-first package on main: manuscript, separate teacher answer key, preliminary source register, Maternal Journey Map SVG and Postnatal Support Plan Template SVG. C04 initial drafting progress is **4/12 chapter packages and 8/24 planned SVG visuals**. Chapters 05–12 remain at outline stage.
+
+The manuscript follows the approved three-topic scope: (1) pregnancy, childbirth, an optional first-forty-day family-support period and nursing; (2) attachment/responsive caregiving and a non-diagnostic first-year milestone overview; and (3) maternal recovery, postnatal mental-health support and family/community responsibilities.
+
+**Important editorial safeguards:** “Forty days” is a family-support planning window, not a universal clinical recovery period or a fiqh ruling on nifas. No specific pregnancy/childbirth reward narration, prescribed forty-day rite or unverified du'a is asserted. The Qur'anic two-year nursing reference is distinguished from WHO/UNICEF health guidance and no mother is shamed or coerced about breastfeeding. First-year milestones are observational examples, not diagnostic thresholds. Screening/diagnosis of postpartum depression or anxiety is left to trained health professionals; severe symptoms require prompt professional or emergency assessment.
+
+Modern reference leads include NHM SSBSK Operational Guidelines 2026, WHO maternal-health guidance (2025), WHO postnatal-care guidance (2022), WHO/UNICEF breastfeeding counselling implementation guidance (2021), WHO infant-feeding guidance (4 August 2026), WHO early-childhood-development guidance (2020), WHO Kangaroo Mother Care guide (2025), UNICEF India ECD, the Government of India's MCP Card Guidebook (2018) and AAP first-year milestone examples. These are health and educational sources, not Islamic primary evidence or personal medical instructions. All religious source entries remain **UNVERIFIED**.
+
+Cross-course boundaries: C04 Chapter 02 owns maternal status, responsibilities and general social support; Chapter 05 owns detailed father-child presence and emotional support; Chapter 06 owns household financial architecture; C03 owns the fuller age/stage child-development curriculum. Chapter 04 focuses on maternal health/postpartum care and a concise first-year overview. It does not issue a clinical diagnosis, individual treatment plan or Hanafi fiqh ruling.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly/Hadith, obstetric/maternal-health, paediatric/newborn, perinatal mental-health, breastfeeding/lactation, family education, safeguarding, local service implementation, Urdu/Arabic, educational, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, medical, legal, safeguarding or publication approval is implied.
+
+**Next C04 task:** Chapter 05 — *Fatherhood, Presence and Emotional Support*. Re-open its exact outline, course architecture, source policy, assessment and safeguarding documents before drafting.
