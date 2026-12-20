@@ -1211,3 +1211,29 @@ The package follows the approved marks, rituals/language and generational-transf
 The source register records UNICEF Asia Pacific positive-parenting guidance (20 April 2026), UNICEF communication guidance, UNICEF India positive parenting, UNICEF State of Palestine routines/structure guidance and CDC specific-praise guidance (30 April 2026). These are contemporary educational sources, not Islamic primary evidence or therapy. Al-Furqan 25:74 and course-level Qur'anic anchors remain UNVERIFIED research leads; no Hadith or Qur'anic text is quoted. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, family-education, safeguarding/trauma-informed, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, safeguarding or publication approval is implied.
 
 **C04 initial first-draft production sequence complete:** 12/12 chapter packages and 24/24 planned SVG visuals committed. The next work is cross-chapter review, source collation and human approval—not another initial chapter package. All human review gates remain open.
+
+
+
+## C05 — Chapter 01 initial editorial package — 20 December 2026
+
+### Chapter 01 production record — 20 December 2026
+
+Chapter 01 — *Understanding Childhood and Adolescence* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/CHAPTER-01-UNDERSTANDING-CHILDHOOD-AND-ADOLESCENCE.md)
+- [Separate teacher answer key](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Tarbiyah Path Diagram SVG](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/visuals/CHAPTER-01-TARBIYAH-PATH-DIAGRAM.svg)
+- [Tarbiyah Philosophy Template SVG](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/visuals/CHAPTER-01-PHILOSOPHY-TEMPLATE.svg)
+
+The manuscript follows the approved three-topic scope: (1) the child's nature — fitrah, temperament differences and age-appropriate expectations; (2) tarbiyah versus control — nurturing growth, self-governance and relationship; and (3) the course method — understand, connect, teach, guide, adult self-work, and Islamic/developmental knowledge together. The required practical task is a one-paragraph tarbiyah philosophy statement.
+
+**Scope and safeguarding qualifications:** The C05 learner-edition range of 13–25 is not treated as one developmental stage. WHO age categories are referenced as population definitions, not individual maturity, legal adulthood or Islamic taklif. Chapter 02 retains ownership of detailed developmental-stage mapping; Chapter 04 retains puberty and religious accountability. Temperament, disability and neurodivergence are not moral labels or diagnoses. The relationship section does not promise absolute confidentiality; concerns about harm must follow appropriate safeguarding procedures. No personal disclosure is required.
+
+The fitrah narration is a research lead from Sahih al-Bukhari and Sahih Muslim only. Its exact printed wording, kitab/bab, numbering, narrator, variants, translation and scholarly interpretation remain **UNVERIFIED**. No Qur'anic or Hadith text is quoted. The source register records WHO adolescent health and WHO South-East Asia age conventions, UNICEF developmental variation guidance, and Harvard University's Center on the Developing Child's responsive-interaction resource. These are developmental/educational context, not Islamic primary evidence or individual clinical advice.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly, Hadith, child-development, family-education, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open. No religious, clinical, educational, safeguarding or publication approval is implied.
+
+**C05 initial drafting progress:** 1/12 five-file chapter packages and 2/24 planned SVG visuals committed.
+
+**Next C05 drafting task:** Chapter 02 — *The Stages of Human Development*. Re-open its exact outline, C05 architecture, Chapter 01 boundaries, source verification policy, editorial guide and safeguarding policy before drafting. Preserve Chapter 04's ownership of puberty and religious accountability, and do not infer legal or fiqh rulings from developmental age bands.
