@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">رحمت بھری خاندانی ثقافت کا خاکہ</title>
+<desc id="desc">تین حصوں پر مشتمل خاندانی ثقافت کا canvas: رحمت اور احترام کی نشانیاں، روزمرہ کے معمولات اور شکرگزاری کی زبان، اور اگلی نسل تک اقدار کی منتقلی۔ درمیان میں عملی قدر ہے: جو کہیں اسے عمل سے دکھائیں۔ نیچے یاددہانی ہے کہ معافی زبردستی نہیں اور حفاظت و حدود برقرار رہتی ہیں۔</desc>
+<defs><style>
+.bg{fill:#f7f8fc}.h{font-family:Arial,sans-serif;font-size:34px;font-weight:700;fill:#18233b}.sub{font-family:Arial,sans-serif;font-size:18px;fill:#48556e}
+.card{fill:#fff;stroke:#526b86;stroke-width:2.2}.title{font-family:Arial,sans-serif;font-size:25px;font-weight:700;fill:#1c2d45}.body{font-family:Arial,sans-serif;font-size:17px;fill:#405069}
+.core{fill:#eaf2fb;stroke:#355d83;stroke-width:3}.ct{font-family:Arial,sans-serif;font-size:24px;font-weight:700;fill:#193957}.cb{font-family:Arial,sans-serif;font-size:16px;fill:#31465e}
+.note{fill:#fff2eb;stroke:#a64a28;stroke-width:2.3}.nt{font-family:Arial,sans-serif;font-size:19px;font-weight:700;fill:#833a22}.nb{font-family:Arial,sans-serif;font-size:15px;fill:#5a392c}
+</style></defs>
+<rect class="bg" width="1200" height="900"/>
+<text class="h" x="600" y="60" text-anchor="middle">رحمت بھری خاندانی ثقافت کا خاکہ</text>
+<text class="sub" x="600" y="98" text-anchor="middle">گھر کی ثقافت الفاظ، رویوں اور بار بار دہرائے گئے اعمال سے بنتی ہے</text>
+
+<rect class="card" x="70" y="150" width="330" height="300" rx="22"/>
+<text class="title" x="235" y="200" text-anchor="middle">۱ — رحمت اور احترام</text>
+<text class="body" x="235" y="250" text-anchor="middle">نرم مگر واضح گفتگو</text>
+<text class="body" x="235" y="290" text-anchor="middle">سننا اور سوال کی گنجائش</text>
+<text class="body" x="235" y="330" text-anchor="middle">غلطی پر اعتراف و اصلاح</text>
+<text class="body" x="235" y="370" text-anchor="middle">حفاظت اور مناسب حدود</text>
+<text class="body" x="235" y="410" text-anchor="middle">بغیر تحقیر کے اختلاف</text>
+
+<rect class="card" x="435" y="150" width="330" height="300" rx="22"/>
+<text class="title" x="600" y="200" text-anchor="middle">۲ — معمولات اور زبان</text>
+<text class="body" x="600" y="250" text-anchor="middle">مشترکہ کھانا یا چائے</text>
+<text class="body" x="600" y="290" text-anchor="middle">مختصر مطالعہ / گفتگو</text>
+<text class="body" x="600" y="330" text-anchor="middle">سیر، کھیل یا خدمت</text>
+<text class="body" x="600" y="370" text-anchor="middle">شکرگزاری اور مخصوص تعریف</text>
+<text class="body" x="600" y="410" text-anchor="middle">مختصر اور قابلِ عمل motto</text>
+
+<rect class="card" x="800" y="150" width="330" height="300" rx="22"/>
+<text class="title" x="965" y="200" text-anchor="middle">۳ — اگلی نسل</text>
+<text class="body" x="965" y="250" text-anchor="middle">بڑوں کی عملی مثال</text>
+<text class="body" x="965" y="290" text-anchor="middle">بزرگوں کی کہانیاں اور زبان</text>
+<text class="body" x="965" y="330" text-anchor="middle">بچوں کی عمر کے مطابق شرکت</text>
+<text class="body" x="965" y="370" text-anchor="middle">سوال اور گفتگو کی آزادی</text>
+<text class="body" x="965" y="410" text-anchor="middle">روایت کا محفوظ جائزہ</text>
+
+<rect class="core" x="270" y="500" width="660" height="170" rx="25"/>
+<text class="ct" x="600" y="555" text-anchor="middle">جو کہیں، اسے عمل سے دکھائیں</text>
+<text class="cb" x="600" y="598" text-anchor="middle">رحمت • انصاف • سچائی • تعاون • ذمہ داری</text>
+<text class="cb" x="600" y="635" text-anchor="middle">خاندانی motto روزمرہ رویے سے معنی پاتا ہے</text>
+
+<rect class="note" x="100" y="710" width="1000" height="145" rx="20"/>
+<text class="nt" x="600" y="755" text-anchor="middle">اہم حفاظتی یاددہانی</text>
+<text class="nb" x="600" y="795" text-anchor="middle">معافی زبردستی نہیں؛ بدسلوکی کو معمول نہ بنائیں۔ حفاظت، رازداری اور حدود برقرار رہتی ہیں۔</text>
+<text class="nb" x="600" y="827" text-anchor="middle">ہر رسم کو خاندان کے وقت، وسائل، صحت، معذوری اور ساخت کے مطابق ڈھالیں۔</text>
+</svg>
