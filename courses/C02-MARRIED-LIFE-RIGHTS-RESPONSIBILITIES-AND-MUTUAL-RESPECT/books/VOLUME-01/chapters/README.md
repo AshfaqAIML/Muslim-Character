@@ -118,3 +118,13 @@ Official chapter titles and order remain controlled by the Master Curriculum Cat
 - [Help Network Card (SVG)](visuals/CHAPTER-11-HELP-NETWORK-CARD.svg)
 
 **Status:** Initial educational and safeguarding draft. Religious-source collation, specialist Hanafi review, current legal, clinical, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending. India/J&K contact details require rechecking before reprint.
+
+## Chapter 12 — Divorce, Khula and Legal Separation
+
+- [Urdu-first manuscript](CHAPTER-12-DIVORCE-KHULA-AND-LEGAL-SEPARATION.md)
+- [Teacher answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Divorce Process Map (SVG)](visuals/CHAPTER-12-DIVORCE-PROCESS-MAP.svg)
+- [Dignity Rules Card (SVG)](visuals/CHAPTER-12-DIGNITY-RULES-CARD.svg)
+
+**Status:** Initial educational draft. All religious references remain unverified; specialist Hanafi, legal, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending. Current Indian/J&K statutory law and procedure require local legal review before publication.
