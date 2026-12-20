@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+  <title id="title">ازدواجی تعلق کی دیکھ بھال — روزانہ، ہفتہ وار، سالانہ</title>
+  <desc id="desc">اردو منصوبہ بندی کارڈ جس میں روزانہ سلام اور خیریت، ہفتہ وار مختصر مشاورت، اور سالانہ گھر اور تعلق کے جائزے کی اختیاری مثالیں اور اپنی عادت لکھنے کے خالی خانے ہیں۔ یہ شرعی فرض یا یکساں معیار نہیں۔</desc>
+  <rect width="1200" height="1500" fill="#f5f2ea"/>
+  <rect x="48" y="48" width="1104" height="1404" rx="34" fill="#fff" stroke="#d8d0c0" stroke-width="3"/>
+  <rect x="48" y="48" width="1104" height="220" rx="34" fill="#263d38"/>
+  <path d="M48 230 H1152 V268 H48 Z" fill="#263d38"/>
+  <text x="600" y="130" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="48" font-weight="700" fill="#fff">ازدواجی تعلق کی دیکھ بھال</text>
+  <text x="600" y="192" text-anchor="middle" font-family="Noto Naskh Arabic, sans-serif" font-size="27" fill="#e7dfce">اپنے حالات کے مطابق چھوٹی اور ممکن عادتیں</text>
+  <g font-family="Noto Naskh Arabic, sans-serif">
+    <rect x="110" y="330" width="980" height="265" rx="26" fill="#eaf0e9" stroke="#6f8b73" stroke-width="3"/>
+    <text x="1010" y="390" text-anchor="end" font-size="39" font-weight="700" fill="#31553b">روزانہ</text>
+    <text x="1010" y="445" text-anchor="end" font-size="26" fill="#2e3a30">ممکنہ عادت: سلام، خیریت، شکریہ یا مختصر تعاون</text>
+    <text x="1010" y="505" text-anchor="end" font-size="24" fill="#596457">میری / ہماری قابلِ عمل عادت:</text>
+    <line x1="170" y1="545" x2="1010" y2="545" stroke="#8c9d8c" stroke-width="2"/>
+    <rect x="110" y="635" width="980" height="265" rx="26" fill="#e9eff6" stroke="#7189a8" stroke-width="3"/>
+    <text x="1010" y="695" text-anchor="end" font-size="39" font-weight="700" fill="#344f70">ہفتہ وار</text>
+    <text x="1010" y="750" text-anchor="end" font-size="26" fill="#2d3c4d">ممکنہ عادت: مختصر مشاورت یا مشترکہ وقت</text>
+    <text x="1010" y="810" text-anchor="end" font-size="24" fill="#5b6877">میری / ہماری قابلِ عمل عادت:</text>
+    <line x1="170" y1="850" x2="1010" y2="850" stroke="#8d9caf" stroke-width="2"/>
+    <rect x="110" y="940" width="980" height="265" rx="26" fill="#f8eee1" stroke="#c29354" stroke-width="3"/>
+    <text x="1010" y="1000" text-anchor="end" font-size="39" font-weight="700" fill="#7a5526">سالانہ</text>
+    <text x="1010" y="1055" text-anchor="end" font-size="26" fill="#4c3b26">ممکنہ عادت: گھر، صحت، مالیات اور تعلق کا جائزہ</text>
+    <text x="1010" y="1115" text-anchor="end" font-size="24" fill="#78674e">میری / ہماری قابلِ عمل عادت:</text>
+    <line x1="170" y1="1155" x2="1010" y2="1155" stroke="#c2a77f" stroke-width="2"/>
+    <rect x="110" y="1245" width="980" height="145" rx="22" fill="#263d38"/>
+    <text x="600" y="1295" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">یاد رکھیں</text>
+    <text x="600" y="1340" text-anchor="middle" font-size="22" fill="#e7dfce">یہ اختیاری منصوبہ بندی ہے، شرعی فرض یا ازدواجی کامیابی کا پیمانہ نہیں۔</text>
+    <text x="600" y="1372" text-anchor="middle" font-size="20" fill="#e7dfce">مالی، صحت، وقت اور نگہداشت کے حالات کے مطابق تبدیلی کریں۔</text>
+  </g>
+</svg>
