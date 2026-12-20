@@ -1092,7 +1092,7 @@ The package preserves the approved three-topic sequence and the three side-by-si
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — Adolescence and Beyond (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 13–25 for learner edition; parent edition 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first package committed 20 December 2026; human review pending.
 
 **Educational purpose**
 
@@ -1165,6 +1165,17 @@ Why it belongs here: the chapter carries its part's purpose — puberty, identit
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
 ---
+
+
+**Initial production package — 20 December 2026**
+
+- Urdu-first manuscript: [CHAPTER-11-PREPARING-YOUNG-PEOPLE-FOR-ADULTHOOD.md](books/VOLUME-01/chapters/CHAPTER-11-PREPARING-YOUNG-PEOPLE-FOR-ADULTHOOD.md)
+- Teacher answer key: [CHAPTER-11-ANSWER-KEY.md](books/VOLUME-01/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- Preliminary source register: [CHAPTER-11-SOURCE-REGISTER.md](books/VOLUME-01/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- Handover Timeline: [CHAPTER-11-HANDOVER-TIMELINE.svg](books/VOLUME-01/chapters/visuals/CHAPTER-11-HANDOVER-TIMELINE.svg)
+- Life Skills Checklist: [CHAPTER-11-LIFE-SKILLS-CHECKLIST.svg](books/VOLUME-01/chapters/visuals/CHAPTER-11-LIFE-SKILLS-CHECKLIST.svg)
+
+The package preserves the approved staged-handover, practical-life-skills and launch/return-home topics. Readiness is individual and skill-specific, not tied to a universal leaving-home age. C05 Chapter 03 owns foundational responsibility teaching; Chapter 04 owns bulugh/taklif and fiqh; C04 Chapter 06 owns household financial architecture. The coming-of-age event is optional family/cultural recognition, not a prescribed religious ritual or marker of taklif. No fixed du'a text is asserted. Financial, health, food-safety, administrative and religious matters remain subject to the professional and scholarly review gates recorded in the source register.
 
 ### Chapter 12 — Safeguarding and Responding to Abuse
 
