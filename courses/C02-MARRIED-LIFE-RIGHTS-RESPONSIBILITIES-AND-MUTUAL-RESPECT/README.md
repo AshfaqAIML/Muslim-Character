@@ -62,3 +62,20 @@ The manuscript treats the outline's rights categories as study headings rather t
 - [Service Pledge Card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-02-SERVICE-PLEDGE-CARD.svg)
 
 **Production status:** 2/13 initial chapter packages and 4/26 planned SVG visuals. Drafting is not approval or publication.
+
+
+## Chapter 03 — initial editorial package — 20 December 2026
+
+The third initial editorial package has been created for Chapter 03 — *The Husband's Responsibilities*, following the individual outline's exact purpose, learning objectives and three topics: (1) maintenance (nafaqah); (2) protection and presence; and (3) leadership as service. The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals.
+
+The manuscript treats Qur'an 4:34 as a specialist tafsir/fiqh subject, not as a claim of unlimited authority. Food, clothing and housing are identified as nafaqah study areas; no universal monetary amount or unverified legal ruling is supplied. Protection is distinguished from surveillance or coercive control. Family presence, consultation and service are taught as practical responsibilities without displacing the need for qualified legal and Hanafi fiqh review.
+
+### Chapter 03 files
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-03-THE-HUSBANDS-RESPONSIBILITIES.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Qiwamah Responsibility Explainer (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-03-QIWAMAH-RESPONSIBILITY-EXPLAINER.svg)
+- [Husband Responsibility Charter (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-03-HUSBAND-RESPONSIBILITY-CHARTER.svg)
+
+**Production status:** 3/13 initial chapter packages and 6/26 planned SVG visuals. All source collation, scholarly, legal-context, safeguarding, educational, editorial and accessibility approvals remain pending.
