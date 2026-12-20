@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Intimacy Dignity Card</title>
+<desc id="desc">An Urdu-first non-depictive adult education visual summarising dignity, tenderness, mutual consideration, privacy and safety in marriage.</desc>
+<rect width="1200" height="760" rx="28" fill="#f7f4ed"/>
+<text x="600" y="76" text-anchor="middle" font-size="40" font-family="Noto Sans Arabic, sans-serif" fill="#24364b">ازدواجی قربت: عزت اور امانت</text>
+<text x="600" y="120" text-anchor="middle" font-size="22" fill="#536273">Adult learning visual · Non-graphic · Mutual dignity</text>
+<rect x="390" y="160" width="420" height="95" rx="18" fill="#dce9e3" stroke="#527765" stroke-width="3"/>
+<text x="600" y="218" text-anchor="middle" font-size="31" font-family="Noto Sans Arabic, sans-serif" fill="#183d32">اعتماد اور باہمی خیال</text>
+<path d="M600 255 V300 M600 300 H200 V340 M600 300 V340 M600 300 H1000 V340" fill="none" stroke="#8a9a91" stroke-width="4"/>
+<rect x="55" y="340" width="290" height="145" rx="18" fill="#e5e8f3" stroke="#777b9a" stroke-width="3"/>
+<text x="200" y="395" text-anchor="middle" font-size="29" font-family="Noto Sans Arabic, sans-serif" fill="#343a59">نرمی</text>
+<text x="200" y="435" text-anchor="middle" font-size="20" fill="#343a59">Tenderness</text>
+<rect x="455" y="340" width="290" height="145" rx="18" fill="#f3e5d9" stroke="#b57d5a" stroke-width="3"/>
+<text x="600" y="395" text-anchor="middle" font-size="29" font-family="Noto Sans Arabic, sans-serif" fill="#633d2b">رازداری</text>
+<text x="600" y="435" text-anchor="middle" font-size="20" fill="#633d2b">Privacy</text>
+<rect x="855" y="340" width="290" height="145" rx="18" fill="#e1ebf2" stroke="#6686a3" stroke-width="3"/>
+<text x="1000" y="395" text-anchor="middle" font-size="29" font-family="Noto Sans Arabic, sans-serif" fill="#29445d">صحت اور حفاظت</text>
+<text x="1000" y="435" text-anchor="middle" font-size="20" fill="#29445d">Health and safety</text>
+<path d="M200 485 V535 H600 M600 485 V535 M1000 485 V535 H600 V570" fill="none" stroke="#8a9a91" stroke-width="4"/>
+<rect x="190" y="570" width="820" height="120" rx="20" fill="#26384b"/>
+<text x="600" y="615" text-anchor="middle" font-size="30" font-family="Noto Sans Arabic, sans-serif" fill="#ffffff">جبر، تحقیر اور دھمکی نہیں</text>
+<text x="600" y="655" text-anchor="middle" font-size="21" fill="#ffffff">No coercion · No humiliation · No threats</text>
+</svg>
