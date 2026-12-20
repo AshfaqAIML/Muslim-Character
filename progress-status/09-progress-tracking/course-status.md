@@ -181,7 +181,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | C01 — Marriage Preparation | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C02 — Married Life and Responsibilities | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C03 — Parenting | 3 | No manuscript workspace found | 0 / planned | Planned |
-| C04 — Motherhood and Fatherhood | 1 | Chapters 01–06 manuscripts, teacher keys, source registers and 12 SVG visuals committed | 6 / 12 | Initial drafts — review pending |
+| C04 — Motherhood and Fatherhood | 1 | Chapters 01–07 manuscripts, separate teacher keys, preliminary source registers and 14 original SVG visuals committed | 7 / 12 | Initial drafts — review pending |
 | C05 — Childhood and Adolescent Tarbiyah | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C06 — Muslim Women | 2 | No manuscript workspace found | 0 / planned | Planned |
 | C07 — Muslim Men | 1 | No manuscript workspace found | 0 / planned | Planned |
@@ -1281,3 +1281,20 @@ The manuscript follows the approved three-topic scope: (1) provision as worship 
 No fixed budget percentage, emergency-fund amount, investment product, guaranteed return, insurance/takaful recommendation, zakat calculation, will form or inheritance distribution is provided. All human-review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, financial, insurance, safeguarding or publication approval is implied.
 
 **Next C04 task:** Chapter 07 — *Shared Educational Responsibility*. Re-open its exact outline, course architecture, source policy, assessment and safeguarding documents before drafting.
+
+
+### C04 — Chapter 07 initial editorial package committed — 20 December 2026
+
+Chapter 07 — *Shared Educational Responsibility* — now has an initial five-file Urdu-first package on `main`: manuscript, separate teacher answer key, preliminary source register, Teaching Roles Matrix SVG and Family Halaqah Guide SVG. C04 initial drafting progress is **7/12 chapter packages and 14/24 planned SVG visuals**. Chapters 08–12 remain at outline stage.
+
+The package follows the exact three-topic outline: (1) shared parental responsibility for the child's deen education and the parents' own continued learning; (2) role allocation through a flexible gifts/skills-and-time audit, Qur'an, salah, manners and life skills, and consistency between caregivers; and (3) school selection, teacher relationship/follow-up and an optional family halaqah. The outline's father/ mother teaching phrase is not treated as a rigid gender division: both parents can teach and learn, and practical roles follow competence, availability, the child's needs and access to qualified instruction. Guardians and other responsible caregivers are recognised where relevant.
+
+The family halaqah is clearly an optional educational arrangement, not a prescribed ritual or a fixed time, day or sequence. Sahih Muslim 2699a is recorded only as a mosque-gathering research locator; it is not described as prescribing a home format. Bukhari 7138 is a broad responsibility research lead, not a complete modern role-allocation rule. Qur'anic locators include 66:6, 20:132 and 31:13–19, with 2:233 carefully retained in its specific nursing/consultation context rather than generalised to school selection. All religious entries remain **UNVERIFIED** pending selected printed-source collation, approved Urdu translation, tafsir/sharh and qualified Sunni Hanafi/Ahl-e-Sunnat review.
+
+Contemporary educational context includes NCF-SE 2023, the RTE Act 2009, Ministry of Education parental-engagement guidance and EEF parental-engagement research. These are not Islamic primary evidence; exact document metadata, current legal scope, school-category exceptions and local applicability require professional review. No school is endorsed and no legal conclusion is issued.
+
+Cross-course boundaries remain explicit: C03 owns the child's age/stage learning journey; C04 Chapter 07 owns parent-facing teaching-role allocation and school partnership. C04 Chapters 02–03 own the detailed maternal/paternal roles; Chapter 05 owns father-child presence; Chapter 06 owns education-cost and family financial planning; Chapter 08 owns wider family decision-making.
+
+All scholarly/Hadith, family-education, school/teacher, Indian/J&K education-law, safeguarding, inclusion, Urdu/Arabic, editorial and SVG accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, safeguarding or publication approval is implied.
+
+**Next C04 task:** Chapter 08 — *Family Decision-Making*. Re-open its exact outline and the governing course/source/assessment/editorial/safeguarding documents before drafting.
