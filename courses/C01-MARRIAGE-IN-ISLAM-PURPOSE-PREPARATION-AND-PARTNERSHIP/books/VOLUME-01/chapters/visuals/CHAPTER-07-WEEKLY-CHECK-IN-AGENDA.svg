@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">Weekly check-in meeting agenda</title>
+<desc id="desc">A five-step, twenty-to-thirty-minute agenda for a respectful weekly check-in: appreciation, practical planning, one concern, one next step, and a review date. A safety note says the tool is not for situations involving threats, coercion or abuse.</desc>
+<rect width="1200" height="820" fill="#f8fafc"/>
+<rect x="36" y="32" width="1128" height="756" rx="24" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<text x="600" y="88" text-anchor="middle" font-size="36" font-weight="700" fill="#172554">WEEKLY CHECK-IN</text>
+<text x="600" y="128" text-anchor="middle" font-size="24" fill="#334155">ہفتہ وار باہمی جائزہ</text>
+<text x="600" y="164" text-anchor="middle" font-size="20" fill="#475569">20–30 minutes • Equal time • One issue at a time</text>
+<g font-family="sans-serif">
+<g transform="translate(100 205)">
+<rect width="1000" height="88" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<circle cx="48" cy="44" r="26" fill="#075985"/><text x="48" y="53" font-size="25" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+<text x="96" y="38" font-size="25" font-weight="700" fill="#0c4a6e">Appreciation</text><text x="96" y="67" font-size="19" fill="#164e63">Name one helpful action or positive moment.</text>
+</g>
+<g transform="translate(100 310)">
+<rect width="1000" height="88" rx="14" fill="#ecfccb" stroke="#4d7c0f" stroke-width="2"/>
+<circle cx="48" cy="44" r="26" fill="#3f6212"/><text x="48" y="53" font-size="25" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+<text x="96" y="38" font-size="25" font-weight="700" fill="#365314">Practical planning</text><text x="96" y="67" font-size="19" fill="#3f6212">Review schedules, home tasks and agreed essentials.</text>
+</g>
+<g transform="translate(100 415)">
+<rect width="1000" height="88" rx="14" fill="#fef3c7" stroke="#a16207" stroke-width="2"/>
+<circle cx="48" cy="44" r="26" fill="#854d0e"/><text x="48" y="53" font-size="25" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+<text x="96" y="38" font-size="25" font-weight="700" fill="#78350f">One concern</text><text x="96" y="67" font-size="19" fill="#78350f">Listen, paraphrase and clarify without blame.</text>
+</g>
+<g transform="translate(100 520)">
+<rect width="1000" height="88" rx="14" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2"/>
+<circle cx="48" cy="44" r="26" fill="#6b21a8"/><text x="48" y="53" font-size="25" text-anchor="middle" fill="#fff" font-weight="700">4</text>
+<text x="96" y="38" font-size="25" font-weight="700" fill="#581c87">One next step</text><text x="96" y="67" font-size="19" fill="#581c87">Choose a realistic action; leave unresolved issues open.</text>
+</g>
+<g transform="translate(100 625)">
+<rect width="1000" height="88" rx="14" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+<circle cx="48" cy="44" r="26" fill="#9f1239"/><text x="48" y="53" font-size="25" text-anchor="middle" fill="#fff" font-weight="700">5</text>
+<text x="96" y="38" font-size="25" font-weight="700" fill="#881337">Review date</text><text x="96" y="67" font-size="19" fill="#881337">Agree when to revisit the action or question.</text>
+</g>
+</g>
+<rect x="100" y="735" width="1000" height="34" rx="8" fill="#7f1d1d"/>
+<text x="600" y="758" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">Not for threats, coercion or abuse: prioritise safety and qualified support.</text>
+</svg>
