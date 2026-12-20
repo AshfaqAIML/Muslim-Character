@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">مسلمان مرد کے کردار کی بنیادیں — Manhood Definitions Table</title>
+  <desc id="desc">A two-column Urdu educational comparison of dominance-based habits and responsible character, followed by four foundations: trust, justice, mercy and truthfulness.</desc>
+  <defs><style>
+    .bg{fill:#f7f4ed}.panel{fill:#fff;stroke:#d9d2c4;stroke-width:2}.head{fill:#203b36}.head2{fill:#e8eee9}
+    .title{font:700 34px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#fff}
+    .sub{font:18px 'Noto Sans Arabic',sans-serif;fill:#e8eee9}
+    .h{font:700 22px 'Noto Sans Arabic',sans-serif;fill:#203b36}
+    .t{font:19px 'Noto Sans Arabic',sans-serif;fill:#26332f}
+    .small{font:16px 'Noto Sans Arabic',sans-serif;fill:#4b5b55}
+    .pill{fill:#f0eee7;stroke:#c9c2b4;stroke-width:1.5}.rule{stroke:#d9d2c4;stroke-width:1.5}
+  </style></defs>
+  <rect class="bg" width="1200" height="760"/>
+  <rect class="head" x="32" y="28" width="1136" height="112" rx="18"/>
+  <text class="title" x="1136" y="78" text-anchor="end">مسلمان مرد کے کردار کی بنیادیں</text>
+  <text class="sub" x="1136" y="112" text-anchor="end">غلبہ جمانے کے بجائے ذمہ داری، عدل اور ضبطِ نفس</text>
+  <rect class="panel" x="32" y="164" width="552" height="354" rx="16"/>
+  <rect class="panel" x="616" y="164" width="552" height="354" rx="16"/>
+  <rect class="head2" x="32" y="164" width="552" height="58" rx="16"/>
+  <rect class="head2" x="616" y="164" width="552" height="58" rx="16"/>
+  <text class="h" x="560" y="203" text-anchor="end">غلبہ جمانے کا رویّہ</text>
+  <text class="h" x="1144" y="203" text-anchor="end">ذمہ داری کا رویّہ</text>
+  <g class="t">
+    <text x="548" y="264" text-anchor="end">دباؤ اور دھمکی سے بات منوانا</text>
+    <text x="548" y="320" text-anchor="end">غصے میں توہین یا انتقام</text>
+    <text x="548" y="376" text-anchor="end">غلطی کا الزام دوسروں پر ڈالنا</text>
+    <text x="548" y="432" text-anchor="end">صرف شہرت اور ظاہری تاثر کی فکر</text>
+    <text x="548" y="488" text-anchor="end">خدمت کو دوسروں کا کام سمجھنا</text>
+    <text x="1132" y="264" text-anchor="end">سننا، دلیل دینا اور انصاف کرنا</text>
+    <text x="1132" y="320" text-anchor="end">رکنا، ضبط کرنا اور اصلاح کرنا</text>
+    <text x="1132" y="376" text-anchor="end">غلطی ماننا اور تلافی کرنا</text>
+    <text x="1132" y="432" text-anchor="end">تنہائی میں بھی دیانت داری</text>
+    <text x="1132" y="488" text-anchor="end">اپنے حصے کی خدمت اور ذمہ داری</text>
+  </g>
+  <g class="rule">
+    <line x1="56" y1="282" x2="560" y2="282"/><line x1="56" y1="338" x2="560" y2="338"/><line x1="56" y1="394" x2="560" y2="394"/><line x1="56" y1="450" x2="560" y2="450"/>
+    <line x1="640" y1="282" x2="1144" y2="282"/><line x1="640" y1="338" x2="1144" y2="338"/><line x1="640" y1="394" x2="1144" y2="394"/><line x1="640" y1="450" x2="1144" y2="450"/>
+  </g>
+  <text class="h" x="1136" y="570" text-anchor="end">چار اخلاقی بنیادیں</text>
+  <g>
+    <rect class="pill" x="32" y="592" width="270" height="112" rx="14"/>
+    <rect class="pill" x="318" y="592" width="270" height="112" rx="14"/>
+    <rect class="pill" x="604" y="592" width="270" height="112" rx="14"/>
+    <rect class="pill" x="890" y="592" width="278" height="112" rx="14"/>
+    <text class="h" x="282" y="637" text-anchor="end">امانت</text><text class="small" x="282" y="672" text-anchor="end">سپرد ذمہ داری کی حفاظت</text>
+    <text class="h" x="568" y="637" text-anchor="end">عدل</text><text class="small" x="568" y="672" text-anchor="end">حق کے مطابق انصاف</text>
+    <text class="h" x="854" y="637" text-anchor="end">رحمت</text><text class="small" x="854" y="672" text-anchor="end">نرمی اور خیر خواہی</text>
+    <text class="h" x="1148" y="637" text-anchor="end">صدق</text><text class="small" x="1148" y="672" text-anchor="end">سچائی اور دیانت</text>
+  </g>
+  <text class="small" x="600" y="738" text-anchor="middle">تعلیمی جدول — کسی فرد یا پوری ثقافت کے بارے میں فیصلہ نہیں</text>
+</svg>
