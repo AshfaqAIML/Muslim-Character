@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C04
 
-This is the C04 course workspace. **Chapters 01–04 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and eight original accessible SVG visuals. Chapters 05–12 remain at outline stage. The package is an unverified first draft, not scholarly-approved or publication-ready teaching material.
+This is the C04 course workspace. **Chapters 01–05 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and ten original accessible SVG visuals. Chapters 06–12 remain at outline stage. The package is an unverified first draft, not scholarly-approved or publication-ready teaching material.
 
 ## Documents
 
@@ -34,8 +34,9 @@ This is the C04 course workspace. **Chapters 01–04 now have initial five-file 
 - Chapter 02 — [The Status and Responsibilities of Mothers](books/VOLUME-01/chapters/CHAPTER-02-STATUS-AND-RESPONSIBILITIES-OF-MOTHERS.md): initial package drafted.
 - Chapter 03 — [The Status and Responsibilities of Fathers](books/VOLUME-01/chapters/CHAPTER-03-STATUS-AND-RESPONSIBILITIES-OF-FATHERS.md): initial package drafted.
 - Chapter 04 — [Maternal Care and Child Development](books/VOLUME-01/chapters/CHAPTER-04-MATERNAL-CARE-AND-CHILD-DEVELOPMENT.md): initial package drafted.
+- Chapter 05 — [Fatherhood, Presence and Emotional Support](books/VOLUME-01/chapters/CHAPTER-05-FATHERHOOD-PRESENCE-AND-EMOTIONAL-SUPPORT.md): initial package drafted.
 - The initial package contains a separate teacher answer key, preliminary source register and two original accessible non-depictive SVG visuals.
-- Initial drafting progress: **4/12 chapter packages and 8/24 planned SVG visuals**. Chapters 05–12 remain at outline stage.
+- Initial drafting progress: **5/12 chapter packages and 10/24 planned SVG visuals**. Chapters 06–12 remain at outline stage.
 - All religious source entries remain **UNVERIFIED**. Selected printed-source collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, educational/family, child-rights/safeguarding, Urdu/Arabic, editorial and accessibility review remain open.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
 
