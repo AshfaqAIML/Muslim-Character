@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">مسلم خواتین کی خدمات — علم، تربیت اور معاشرہ</title>
+<desc id="desc">غیر شخصی اردو تعلیمی خاکہ جو مسلم خواتین کی خدمات کو علم، روایت و تدریس، خاندان و تربیت، معاشی و سماجی خدمت اور تحقیق کے شعبوں میں دکھاتا ہے۔ یہ کسی غیر مصدقہ تاریخی شخصیت یا واقعے کا دعویٰ نہیں کرتا؛ نام اور سوانح C06 کے منظور شدہ مصادر سے شامل ہوں گے۔</desc>
+<rect width="1200" height="1500" fill="#f5f2ea"/>
+<rect x="45" y="45" width="1110" height="1410" rx="32" fill="#fff" stroke="#d8d0c0" stroke-width="3"/>
+<rect x="45" y="45" width="1110" height="225" rx="32" fill="#3e5145"/>
+<text x="600" y="135" text-anchor="middle" font-family="Noto Naskh Arabic, sans-serif" font-size="48" font-weight="700" fill="#fff">مسلم خواتین کی خدمات</text>
+<text x="600" y="200" text-anchor="middle" font-family="Noto Naskh Arabic, sans-serif" font-size="27" fill="#e7dfce">علم • روایت • تربیت • خدمت</text>
+<g font-family="Noto Naskh Arabic, sans-serif">
+<rect x="115" y="335" width="970" height="155" rx="24" fill="#e9eff6" stroke="#7189a8" stroke-width="3"/>
+<text x="600" y="400" text-anchor="middle" font-size="36" font-weight="700" fill="#344f70">علم اور تحقیق</text>
+<text x="600" y="450" text-anchor="middle" font-size="25" fill="#34465a">مطالعہ، تصنیف اور علمی سوال</text>
+<rect x="115" y="535" width="970" height="155" rx="24" fill="#eaf0e9" stroke="#6f8b73" stroke-width="3"/>
+<text x="600" y="600" text-anchor="middle" font-size="36" font-weight="700" fill="#31553b">روایت اور تدریس</text>
+<text x="600" y="650" text-anchor="middle" font-size="25" fill="#344a38">علم کی حفاظت اور اگلی نسل تک منتقلی</text>
+<rect x="115" y="735" width="970" height="155" rx="24" fill="#f8eee1" stroke="#c29354" stroke-width="3"/>
+<text x="600" y="800" text-anchor="middle" font-size="36" font-weight="700" fill="#7a5526">خاندان اور تربیت</text>
+<text x="600" y="850" text-anchor="middle" font-size="25" fill="#59452c">نگہداشت، رہنمائی اور اخلاقی تربیت</text>
+<rect x="115" y="935" width="970" height="155" rx="24" fill="#f0eaf5" stroke="#9a80ad" stroke-width="3"/>
+<text x="600" y="1000" text-anchor="middle" font-size="36" font-weight="700" fill="#604775">معاشی اور سماجی خدمت</text>
+<text x="600" y="1050" text-anchor="middle" font-size="25" fill="#51435e">ہنر، تعاون اور اجتماعی بھلائی</text>
+<rect x="115" y="1135" width="970" height="190" rx="24" fill="#f6e9e8" stroke="#bd7770" stroke-width="3"/>
+<text x="600" y="1200" text-anchor="middle" font-size="34" font-weight="700" fill="#793d38">تاریخی نام اور سوانح</text>
+<text x="600" y="1255" text-anchor="middle" font-size="24" fill="#4a302e">صرف C06 کے تصدیق شدہ مصادر سے شامل کیے جائیں</text>
+<text x="600" y="1295" text-anchor="middle" font-size="22" fill="#4a302e">یہ خاکہ کسی غیر مصدقہ شخصیت یا واقعے کا دعویٰ نہیں۔</text>
+<text x="600" y="1380" text-anchor="middle" font-size="24" fill="#3e5145">عورت کی علمی، اخلاقی، معاشی اور تربیتی خدمات قابلِ اعتراف ہیں۔</text>
+</g>
+</svg>
