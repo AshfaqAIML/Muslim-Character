@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1600" role="img" aria-labelledby="title desc">
+<title id="title">قرآنی نصوص: عورت کی انسانیت، عزت اور جواب دہی</title>
+<desc id="desc">اردو تعلیمی نقشہ جس میں چھ قرآنی حوالوں کے موضوعات الگ خانوں میں دکھائے گئے ہیں: مشترک انسانی اصل، میاں بیوی کا باہمی تعلق، اولاد آدم کی عزت، مؤمن مردوں اور عورتوں کے اوصاف، عورتوں کی بیعت، اور ایمان و نیک عمل کا اجر۔ ہر حوالہ کے ساتھ محدود تعلیمی نکتہ درج ہے۔</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8F4"/><stop offset="1" stop-color="#EAF0E9"/></linearGradient>
+ <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#203F38"/><stop offset="1" stop-color="#496D5B"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#1D3C32" flood-opacity=".12"/></filter>
+</defs>
+<rect width="1400" height="1600" rx="40" fill="url(#bg)"/>
+<rect x="40" y="40" width="1320" height="235" rx="30" fill="url(#head)"/>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+ <text x="1290" y="115" font-size="48" font-weight="700" fill="#FFFFFF">قرآنی نصوص کا مطالعہ</text>
+ <text x="1290" y="178" font-size="31" fill="#E6EEE8">عورت کی انسانیت، عزت اور روحانی جواب دہی</text>
+ <text x="1290" y="225" font-size="21" fill="#D4E2D8">حوالہ، سیاق اور معتبر تفسیر کو ساتھ رکھیں</text>
+</g>
+<g filter="url(#shadow)" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
+ <rect x="70" y="320" width="600" height="280" rx="24" fill="#FFFFFF"/>
+ <rect x="70" y="320" width="600" height="12" rx="6" fill="#46745F"/>
+ <text x="620" y="388" font-size="32" font-weight="700" fill="#254B3E" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مشترک انسانی اصل</text>
+ <text x="620" y="440" font-size="28" font-weight="700" fill="#6B755A" text-anchor="end">النساء 4:1</text>
+ <text x="620" y="493" font-size="23" fill="#40554C" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ایک جان، اس کا جوڑا، مرد و عورت</text>
+ <text x="620" y="535" font-size="20" fill="#65736A" text-anchor="end" direction="rtl" unicode-bidi="plaintext">سیاق: تقویٰ اور رشتہ داری کے حقوق</text>
+ <rect x="730" y="320" width="600" height="280" rx="24" fill="#FFFFFF"/>
+ <rect x="730" y="320" width="600" height="12" rx="6" fill="#9A8053"/>
+ <text x="1280" y="388" font-size="32" font-weight="700" fill="#254B3E" text-anchor="end" direction="rtl" unicode-bidi="plaintext">میاں بیوی کا باہمی تعلق</text>
+ <text x="1280" y="440" font-size="28" font-weight="700" fill="#8A6A3C" text-anchor="end">البقرہ 2:187</text>
+ <text x="1280" y="493" font-size="23" fill="#40554C" text-anchor="end" direction="rtl" unicode-bidi="plaintext">دونوں ایک دوسرے کے لیے لباس</text>
+ <text x="1280" y="535" font-size="20" fill="#65736A" text-anchor="end" direction="rtl" unicode-bidi="plaintext">سیاق: رمضان کے روزوں کے احکام</text>
+ <rect x="70" y="640" width="600" height="280" rx="24" fill="#FFFFFF"/>
+ <rect x="70" y="640" width="600" height="12" rx="6" fill="#5E7695"/>
+ <text x="620" y="708" font-size="32" font-weight="700" fill="#254B3E" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اولادِ آدم کی عزت</text>
+ <text x="620" y="760" font-size="28" font-weight="700" fill="#4E6A89" text-anchor="end">بنی اسرائیل 17:70</text>
+ <text x="620" y="813" font-size="23" fill="#40554C" text-anchor="end" direction="rtl" unicode-bidi="plaintext">انسانی خاندان کی تکریم</text>
+ <text x="620" y="855" font-size="20" fill="#65736A" text-anchor="end" direction="rtl" unicode-bidi="plaintext">عزت کے ساتھ اخلاقی جواب دہی بھی</text>
+ <rect x="730" y="640" width="600" height="280" rx="24" fill="#FFFFFF"/>
+ <rect x="730" y="640" width="600" height="12" rx="6" fill="#8D6C9A"/>
+ <text x="1280" y="708" font-size="32" font-weight="700" fill="#254B3E" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ایمان کے اوصاف اور اجر</text>
+ <text x="1280" y="760" font-size="28" font-weight="700" fill="#775B83" text-anchor="end">الاحزاب 33:35</text>
+ <text x="1280" y="813" font-size="23" fill="#40554C" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مؤمن مرد اور مؤمن عورتیں</text>
+ <text x="1280" y="855" font-size="20" fill="#65736A" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ایمان، عمل، مغفرت اور اجر</text>
+ <rect x="70" y="960" width="600" height="280" rx="24" fill="#FFFFFF"/>
+ <rect x="70" y="960" width="600" height="12" rx="6" fill="#AD715E"/>
+ <text x="620" y="1028" font-size="32" font-weight="700" fill="#254B3E" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مؤمن عورتوں کی بیعت</text>
+ <text x="620" y="1080" font-size="28" font-weight="700" fill="#98634E" text-anchor="end">الممتحنہ 60:12</text>
+ <text x="620" y="1133" font-size="23" fill="#40554C" text-anchor="end" direction="rtl" unicode-bidi="plaintext">دینی اور اخلاقی عہد</text>
+ <text x="620" y="1175" font-size="20" fill="#65736A" text-anchor="end" direction="rtl" unicode-bidi="plaintext">تاریخی سیاق اور شرائط محفوظ رکھیں</text>
+ <rect x="730" y="960" width="600" height="280" rx="24" fill="#FFFFFF"/>
+ <rect x="730" y="960" width="600" height="12" rx="6" fill="#698D75"/>
+ <text x="1280" y="1028" font-size="32" font-weight="700" fill="#254B3E" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ایمان اور نیک عمل</text>
+ <text x="1280" y="1080" font-size="28" font-weight="700" fill="#52745A" text-anchor="end">النحل 16:97</text>
+ <text x="1280" y="1133" font-size="23" fill="#40554C" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مرد ہو یا عورت، ایمان اور عمل</text>
+ <text x="1280" y="1175" font-size="20" fill="#65736A" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اچھا اجر اور جواب دہی</text>
+</g>
+<rect x="70" y="1290" width="1260" height="230" rx="24" fill="#F9F0DF" stroke="#B28B4B" stroke-width="3"/>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+ <text x="1275" y="1348" font-size="30" font-weight="700" fill="#76572A">علمی احتیاط</text>
+ <text x="1275" y="1402" font-size="23" fill="#604C31">ہر آیت کو مکمل سیاق، منتخب ترجمے اور معتبر تفسیر کے ساتھ پڑھیں۔</text>
+ <text x="1275" y="1448" font-size="23" fill="#604C31">روحانی جواب دہی کو ہر فقہی حکم کی یکسانیت نہ سمجھیں۔</text>
+ <text x="1275" y="1492" font-size="21" fill="#604C31">یہ حوالہ جاتی نقشہ ہے؛ حتمی مطبوعہ متن کا متبادل نہیں۔</text>
+</g>
+</svg>
