@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">والدین کی نگہداشت کا مشترکہ منصوبہ</title>
+<desc id="desc">چار شعبوں پر مشتمل بزرگ والدین کا نگہداشت منصوبہ: طبی معلومات، مالی حفاظت، جذباتی و سماجی مدد، اور گھر/روزمرہ حفاظت۔ نیچے والدین کی مرضی، بہن بھائیوں کی منصفانہ ذمہ داری اور caregiver respite کے اصول درج ہیں۔</desc>
+<defs><style>
+.bg{fill:#f7f8fc}.h{font-family:Arial,sans-serif;font-size:34px;font-weight:700;fill:#18233b}.sub{font-family:Arial,sans-serif;font-size:18px;fill:#48556e}
+.card{fill:#fff;stroke:#506b87;stroke-width:2.2}.t{font-family:Arial,sans-serif;font-size:24px;font-weight:700;fill:#1b2d46}.b{font-family:Arial,sans-serif;font-size:17px;fill:#3f4f65}
+.center{fill:#eaf2fb;stroke:#345a82;stroke-width:3}.ct{font-family:Arial,sans-serif;font-size:24px;font-weight:700;fill:#193957}
+.rule{fill:#eef5ef;stroke:#4d7059;stroke-width:2}.rt{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#284c37}
+</style></defs>
+<rect class="bg" width="1200" height="900"/>
+<text class="h" x="600" y="60" text-anchor="middle">والدین کی نگہداشت کا مشترکہ منصوبہ</text>
+<text class="sub" x="600" y="98" text-anchor="middle">والدین کی مرضی اور حفاظت کو مرکز رکھ کر چار بنیادی شعبے منظم کریں</text>
+
+<rect class="card" x="60" y="145" width="500" height="240" rx="20"/>
+<text class="t" x="310" y="192" text-anchor="middle">۱ — طبی نگہداشت</text>
+<text class="b" x="310" y="237" text-anchor="middle">معالج اور ہنگامی رابطے</text>
+<text class="b" x="310" y="272" text-anchor="middle">ادویات، الرجی اور ڈاکٹر کی ہدایات</text>
+<text class="b" x="310" y="307" text-anchor="middle">ملاقاتیں، رپورٹس اور follow-up</text>
+<text class="b" x="310" y="342" text-anchor="middle">نقل و حرکت، نظر، سماعت، غذا</text>
+
+<rect class="card" x="640" y="145" width="500" height="240" rx="20"/>
+<text class="t" x="890" y="192" text-anchor="middle">۲ — مالی حفاظت</text>
+<text class="b" x="890" y="237" text-anchor="middle">آمدنی اور ضروری اخراجات</text>
+<text class="b" x="890" y="272" text-anchor="middle">بل، علاج اور سفر کا ریکارڈ</text>
+<text class="b" x="890" y="307" text-anchor="middle">اجازت اور شفاف لین دین</text>
+<text class="b" x="890" y="342" text-anchor="middle">PIN/OTP اور دھوکے سے حفاظت</text>
+
+<rect class="center" x="405" y="405" width="390" height="130" rx="22"/>
+<text class="ct" x="600" y="458" text-anchor="middle">والدین کی مرضی</text>
+<text class="sub" x="600" y="495" text-anchor="middle">خودمختاری • عزت • رازداری • حفاظت</text>
+
+<rect class="card" x="60" y="565" width="500" height="210" rx="20"/>
+<text class="t" x="310" y="610" text-anchor="middle">۳ — جذباتی اور سماجی مدد</text>
+<text class="b" x="310" y="652" text-anchor="middle">گفتگو، تنہائی میں کمی</text>
+<text class="b" x="310" y="687" text-anchor="middle">دوست، خاندان، پسندیدہ سرگرمیاں</text>
+<text class="b" x="310" y="722" text-anchor="middle">روحانی اور ثقافتی ترجیحات</text>
+
+<rect class="card" x="640" y="565" width="500" height="210" rx="20"/>
+<text class="t" x="890" y="610" text-anchor="middle">۴ — گھر اور روزمرہ تحفظ</text>
+<text class="b" x="890" y="652" text-anchor="middle">روشنی، راستے، باتھ روم</text>
+<text class="b" x="890" y="687" text-anchor="middle">گرنے کے خطرے اور معاون آلات</text>
+<text class="b" x="890" y="722" text-anchor="middle">رضامندی، abuse/neglect سے حفاظت</text>
+
+<rect class="rule" x="80" y="800" width="1040" height="78" rx="18"/>
+<text class="rt" x="600" y="830" text-anchor="middle">منصوبے کی پائیداری</text>
+<text class="b" x="600" y="857" text-anchor="middle">بہن بھائیوں میں منصفانہ تقسیم • caregiver کے لیے respite • باقاعدہ جائزہ</text>
+</svg>
