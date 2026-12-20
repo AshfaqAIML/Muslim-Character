@@ -1114,3 +1114,16 @@ Religious research leads include Qur'an 66:6, 17:23–24, 31:13–19 and 24:58�
 Paediatric/emergency-care, child-development, digital-safety, legal, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open. Abuse or imminent danger requires protective action and appropriate local referral/reporting. No learner should be pressured to disclose private experiences. No scholarly, clinical, legal, safeguarding-policy or publication approval is implied.
 
 **Next C03 task:** Chapter 13 — *Parenting Through Adolescence*. Re-open its exact approved outline and course/source/assessment/safeguarding documents before drafting.
+
+
+### C03 — Chapter 13 initial editorial package committed — 20 December 2026
+
+C03 Chapter 13 — *Parenting Through Adolescence* — now has an initial five-file Urdu-first package on `main`: manuscript, separate teacher answer key, preliminary source register, Teen World Guide SVG and Written Family Agreement Template SVG. C03 initial drafting progress is **13/17 chapter packages and 26/34 planned SVG visuals** (Volume I: 6/6 chapters and 12/12 visuals; Volume II: 6/6 chapters and 12/12 visuals; Volume III: 1/5 chapters and 2/10 visuals).
+
+The manuscript follows the exact three-topic outline: (1) the adolescent's world — identity, peers and online context (with detailed peer and digital-risk treatment referred to C05), balanced brain-development explanation, and spiritual fluctuations handled without shame; (2) rules into consultation — a small number of clear safety/ethical boundaries, choices handed over gradually and a written family agreement that includes both parent and teen responsibilities; and (3) connection through storms — low-pressure side-by-side time, parent self-regulation and apology/repair, and the safe mentor's supportive role. The agreement is a revisable educational tool, not a legal contract or fiqh ruling. The educational age band 13–17 does not determine puberty, taklif or legal status.
+
+Religious research leads include Qur'an 17:23–24, 25:74, 31:13–19, 46:15 and 66:6. No Arabic or translation is quoted as verified; no specific Hadith text is quoted. All religious entries remain **UNVERIFIED** pending selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat review. Contemporary research leads include WHO adolescent development and mental-health guidance, National Academies adolescent development report, NIMH teen-brain guidance, UNICEF adolescent-parenting guidance and UNICEF India parent guidance; these are developmental/health/educational sources, not religious authorities.
+
+Adolescent-development/clinical, safeguarding, educational, scholarly, Urdu/Arabic, editorial and accessibility reviews remain open. The chapter does not replace professional mental-health care, safeguarding procedures or specialist religious/legal advice. Cross-course boundaries with C05 Chapters 07, 09, 10, 11 and 12 are recorded in the source register. D-03 and D-04 remain open. No scholarly, clinical, legal, safeguarding or publication approval is implied.
+
+**Next C03 task:** Chapter 14 — *Special Educational Needs and Individual Differences*. Re-open its exact outline, course architecture, source policy, assessment framework and safeguarding documents before drafting.
