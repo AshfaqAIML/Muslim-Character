@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1120" viewBox="0 0 1500 1120" role="img" aria-labelledby="title desc">
+<title id="title">حیا اور وقار — تعلیم کارڈ</title>
+<desc id="desc">غیر تصویری تعلیمی کارڈ جس میں حیا کو مثبت وقار، احترام اور ذمہ داری کے طور پر دکھایا گیا ہے۔ مرد و عورت دونوں کی ذمہ داری، لباس و نگاہ کی تربیت، سوال پوچھنے کا حق اور کسی کو شرمندہ نہ کرنے کے اصول درج ہیں۔ مذہبی جزئیات انسانی scholarly review کے منتظر ہیں۔</desc>
+<defs><style>
+.bg{fill:#f7f8fc}.h{font-family:Arial,sans-serif;font-size:42px;font-weight:700;fill:#1c2e45}.sub{font-family:Arial,sans-serif;font-size:20px;fill:#506177}
+.card{fill:#fff;stroke:#7589a0;stroke-width:2}.blue{fill:#eaf2fb;stroke:#52789a;stroke-width:2}.green{fill:#edf5ef;stroke:#638b70;stroke-width:2}.gold{fill:#faf1df;stroke:#a17c37;stroke-width:2}.rose{fill:#f8edf1;stroke:#98677c;stroke-width:2}
+.head{font-family:Arial,sans-serif;font-size:27px;font-weight:700;fill:#263e59}.body{font-family:Arial,sans-serif;font-size:21px;fill:#3d526a}.small{font-family:Arial,sans-serif;font-size:18px;fill:#53657a}
+</style></defs>
+<rect class="bg" width="1500" height="1120"/>
+<text class="h" x="750" y="68" text-anchor="middle">حیا اور وقار</text>
+<text class="sub" x="750" y="112" text-anchor="middle">حیا خوف یا شرمندگی نہیں — یہ احترام، ذمہ داری اور اچھے کردار کا راستہ ہے</text>
+
+<rect class="blue" x="70" y="160" width="660" height="265" rx="22"/>
+<text class="head" x="400" y="210" text-anchor="middle">حیا کا مثبت مفہوم</text>
+<text class="body" x="400" y="270" text-anchor="middle">اپنی عزت اور دوسروں کی حدود کا احترام</text>
+<text class="body" x="400" y="315" text-anchor="middle">سچائی، شائستہ گفتگو اور ذمہ دارانہ عمل</text>
+<text class="body" x="400" y="360" text-anchor="middle">سوال، علم اور مدد مانگنے کی گنجائش</text>
+
+<rect class="green" x="770" y="160" width="660" height="265" rx="22"/>
+<text class="head" x="1100" y="210" text-anchor="middle">دونوں کی ذمہ داری</text>
+<text class="body" x="1100" y="270" text-anchor="middle">لڑکے اور لڑکیاں: نگاہ اور زبان کا لحاظ</text>
+<text class="body" x="1100" y="315" text-anchor="middle">لباس، وقار اور نجی حدود کی حفاظت</text>
+<text class="body" x="1100" y="360" text-anchor="middle">کسی کے جسم یا لباس پر مذاق نہیں</text>
+
+<rect class="gold" x="70" y="465" width="660" height="265" rx="22"/>
+<text class="head" x="400" y="515" text-anchor="middle">روزمرہ کے آداب</text>
+<text class="body" x="400" y="575" text-anchor="middle">داخل ہونے سے پہلے دستک اور اجازت</text>
+<text class="body" x="400" y="620" text-anchor="middle">ذاتی تصویر، پیغام یا ڈائری نہ پھیلائیں</text>
+<text class="body" x="400" y="665" text-anchor="middle">اجازت اور آرام کا خیال رکھیں</text>
+
+<rect class="rose" x="770" y="465" width="660" height="265" rx="22"/>
+<text class="head" x="1100" y="515" text-anchor="middle">یہ حیا نہیں</text>
+<text class="body" x="1100" y="575" text-anchor="middle">علمی سوال سے روکنا یا تذلیل کرنا</text>
+<text class="body" x="1100" y="620" text-anchor="middle">دھمکی، ناجائز لمس یا بلیک میلنگ چھپانا</text>
+<text class="body" x="1100" y="665" text-anchor="middle">متاثرہ شخص پر الزام لگانا</text>
+
+<rect class="card" x="70" y="775" width="1360" height="190" rx="22"/>
+<text class="head" x="750" y="825" text-anchor="middle">یاد رکھیں</text>
+<text class="body" x="750" y="885" text-anchor="middle">حیا باوقار زندگی سکھاتی ہے؛ غیر محفوظ صورت میں مدد مانگنا بھی ذمہ داری ہے۔</text>
+<text class="small" x="750" y="925" text-anchor="middle">Sahih Muslim 35a ایک تحقیقی حوالہ ہے؛ مطبوعہ نسخے اور اہلِ علم سے تصدیق باقی ہے۔</text>
+<text class="small" x="750" y="1060" text-anchor="middle">C05 — Modesty, Privacy and Boundaries | ابتدائی تعلیمی مسودہ — منظوری باقی</text>
+</svg>
