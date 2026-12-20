@@ -1,3 +1,19 @@
+### C06 — Chapter 10 initial editorial package — 20 December 2026
+
+## Chapter 10 production record — 20 December 2026
+
+Chapter 10 — *Women and Professional Development* — has an initial five-file Urdu-first editorial package under the proposed Volume II allocation: manuscript, separate teacher answer key, preliminary source register, Work Conditions Card SVG and Career and Family Seasons Planner SVG. C06 first-draft progress is **10/14 proposed course chapter packages** and **20/28 proposed SVG visuals**; Volume I remains **8/8 packages and 16/16 visuals**, and Volume II stands at **2/6 packages and 4/12 visuals**.
+
+The package covers women's work in early Islamic history (the commercial activity attributed to Khadijah and the report of al-Rubayyi bint Mu'awwidh and women's care for the wounded); conditions of dignity (lawful duties, dress and workplace conditions, the distinction between ordinary workplace interaction and travel requiring a separate mahram ruling, and protection against harassment); and balance across life stages (career, family, worship, health, support systems and rejecting perfectionist guilt). Historical claims are described cautiously; uncertain commercial figures and embellished details are not repeated. The Bukhari report is a research locator, not a universal modern employment ruling.
+
+The package includes a tradition-specific research lead attributed to Imam Ahmad Raza Khan's *Fatawa Razawiyya* vol. 22, p. 248 as reproduced in Dawat-e-Islami material. The printed edition, complete passage, context and present-day application remain subject to qualified Ahl-e-Sunnat Hanafi review. The chapter does not present a one-size-fits-all ruling for every profession, commute or journey. The India section introduces the Sexual Harassment of Women at Workplace Act, 2013 and the SHe-Box/committee framework as jurisdiction-specific legal awareness, not case advice; current official guidance must be checked again at publication and legal review is pending.
+
+The two original SVGs are non-depictive and include accessibility title/description elements. Religious and historical source-register entries remain **UNVERIFIED** pending printed-edition collation and specialist review. Current Indian legal material requires official-text refresh and qualified legal review. Urdu/Arabic proofreading, educational, safeguarding, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal or publication approval is implied.
+
+**Next C06 task:** Chapter 11 — *Social Participation and Community Service*. Re-open its exact approved outline and governing source, teaching, assessment and safeguarding documents before drafting.
+
+---
+
 ### C06 — Chapter 09 initial editorial package — 20 December 2026
 
 ## Chapter 09 production record — 20 December 2026
