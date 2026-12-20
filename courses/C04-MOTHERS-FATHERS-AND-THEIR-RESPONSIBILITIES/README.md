@@ -38,7 +38,7 @@ This is the C04 course workspace. **Chapters 01–07 now have initial five-file 
 - Chapter 06 — [Financial Provision and Household Responsibility](books/VOLUME-01/chapters/CHAPTER-06-FINANCIAL-PROVISION-AND-HOUSEHOLD-RESPONSIBILITY.md): initial package drafted.
 - Chapter 07 — [Shared Educational Responsibility](books/VOLUME-01/chapters/CHAPTER-07-SHARED-EDUCATIONAL-RESPONSIBILITY.md): initial package drafted.
 - The initial package contains a separate teacher answer key, preliminary source register and two original accessible non-depictive SVG visuals.
-- Initial drafting progress: **7/12 chapter packages and 14/24 planned SVG visuals**. Chapters 07–12 remain at outline stage.
+- Initial drafting progress: **7/12 chapter packages and 14/24 planned SVG visuals**. Chapters 08–12 remain at outline stage.
 - All religious source entries remain **UNVERIFIED**. Selected printed-source collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, educational/family, child-rights/safeguarding, Urdu/Arabic, editorial and accessibility review remain open.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
 
