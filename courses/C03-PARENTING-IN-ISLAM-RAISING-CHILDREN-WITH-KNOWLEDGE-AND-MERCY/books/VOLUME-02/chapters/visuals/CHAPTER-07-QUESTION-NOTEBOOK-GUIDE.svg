@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+  <title id="title">بچے کی سوالی نوٹ بک</title>
+  <desc id="desc">سوالی نوٹ بک کے چھ خانے: تاریخ، بچے کا اصل سوال، بچے کا خیال، ابتدائی جواب، تحقیق یا عالم سے رجوع، اور واپس جواب دینے کی تاریخ۔ نوٹ بک سوالات کی عزت اور ماخذ کی جانچ کے لیے ہے۔</desc>
+  <rect width="1200" height="850" rx="28" fill="#f6f5ef"/>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#29373d">
+    <text x="600" y="78" text-anchor="middle" font-size="38" font-weight="700">بچے کی سوالی نوٹ بک</text>
+    <text x="600" y="122" text-anchor="middle" font-size="22">سوال سنیں • جواب سوچیں • تحقیق کریں • واپس آئیں</text>
+  </g>
+  <rect x="85" y="165" width="1030" height="570" rx="28" fill="#fff" stroke="#d5ddd7" stroke-width="3"/>
+  <g stroke="#dfe5df" stroke-width="2">
+    <path d="M120 285 H1080 M120 390 H1080 M120 495 H1080 M120 600 H1080"/>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif">
+    <g fill="#365e4a">
+      <text x="1045" y="225" text-anchor="end" font-size="28" font-weight="700">1 — تاریخ</text>
+      <text x="1045" y="330" text-anchor="end" font-size="28" font-weight="700">2 — بچے کا اصل سوال</text>
+      <text x="1045" y="435" text-anchor="end" font-size="28" font-weight="700">3 — بچے کا خیال</text>
+      <text x="1045" y="540" text-anchor="end" font-size="28" font-weight="700">4 — ہمارا ابتدائی جواب</text>
+      <text x="1045" y="645" text-anchor="end" font-size="28" font-weight="700">5 — تحقیق / عالم سے رجوع</text>
+      <text x="1045" y="710" text-anchor="end" font-size="23" font-weight="700">6 — دوبارہ جواب دینے کی تاریخ</text>
+    </g>
+    <g fill="#87958d" font-size="18">
+      <text x="155" y="225" text-anchor="start">______________________________</text>
+      <text x="155" y="330" text-anchor="start">_______________________________________________</text>
+      <text x="155" y="435" text-anchor="start">_______________________________________________</text>
+      <text x="155" y="540" text-anchor="start">_______________________________________________</text>
+      <text x="155" y="645" text-anchor="start">_______________________________________________</text>
+      <text x="155" y="710" text-anchor="start">______________________________</text>
+    </g>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <rect x="150" y="765" width="900" height="55" rx="15" fill="#e6eee8" stroke="#8ca794" stroke-width="2"/>
+    <text x="600" y="802" font-size="19" fill="#3f5a48">یہ امتحان نہیں؛ بچے کے سوال کی عزت اور درست جواب کی ذمہ داری ہے۔</text>
+  </g>
+</svg>
