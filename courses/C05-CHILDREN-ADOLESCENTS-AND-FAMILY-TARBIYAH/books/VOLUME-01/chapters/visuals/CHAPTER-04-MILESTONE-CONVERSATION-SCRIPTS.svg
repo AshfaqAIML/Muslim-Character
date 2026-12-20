@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1120" viewBox="0 0 1500 1120" role="img" aria-labelledby="title desc">
+<title id="title">بلوغت پر گفتگو: والدین کے لیے مرحلہ وار رہنما</title>
+<desc id="desc">ایک مرحلہ وار conversation guide: پرسکون نجی وقت منتخب کرنا، بات شروع کرنا، نوجوان کی بات سننا، درست اور عمر کے مطابق جواب دینا، طبی سوال ڈاکٹر اور فقہی سوال مستند حنفی عالم تک پہنچانا، رازداری اور حفاظتی حدود واضح کرنا، اور بعد میں دوبارہ پوچھنے کا موقع دینا۔ نیچے چار مکالماتی مثالیں اور رازداری کی یاددہانی ہیں۔</desc>
+<defs><style>
+.bg{fill:#f7f8fc}.h{font-family:Arial,sans-serif;font-size:38px;font-weight:700;fill:#1d2d44}.sub{font-family:Arial,sans-serif;font-size:20px;fill:#4d5e74}
+.box{fill:#fff;stroke:#7d8ea4;stroke-width:2}.num{font-family:Arial,sans-serif;font-size:23px;font-weight:700;fill:#315a7b}.t{font-family:Arial,sans-serif;font-size:22px;font-weight:700;fill:#243c57}.b{font-family:Arial,sans-serif;font-size:18px;fill:#40546c}
+.q{fill:#eaf2fb;stroke:#547493;stroke-width:2}.a{fill:#edf5ef;stroke:#5e886d;stroke-width:2}.w{fill:#fff1e6;stroke:#ad673a;stroke-width:2}.wt{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#823f20}.small{font-family:Arial,sans-serif;font-size:16px;fill:#506178}
+</style></defs>
+<rect class="bg" width="1500" height="1120"/>
+<text class="h" x="750" y="65" text-anchor="middle">بلوغت پر گفتگو کا رہنما</text>
+<text class="sub" x="750" y="108" text-anchor="middle">سنیں، سچ بولیں، رازداری رکھیں، اور ضرورت پر درست مدد حاصل کریں</text>
+
+<rect class="box" x="75" y="155" width="410" height="150" rx="18"/>
+<text class="num" x="280" y="197" text-anchor="middle">۱ — وقت منتخب کریں</text>
+<text class="b" x="280" y="242" text-anchor="middle">پرسکون، نجی اور جلدی سے پاک</text>
+<text class="b" x="280" y="274" text-anchor="middle">موقع؛ عوامی مجلس نہیں</text>
+
+<rect class="box" x="545" y="155" width="410" height="150" rx="18"/>
+<text class="num" x="750" y="197" text-anchor="middle">۲ — نرم آغاز کریں</text>
+<text class="b" x="750" y="242" text-anchor="middle">“سوال کرنا درست ہے؛ میں</text>
+<text class="b" x="750" y="274" text-anchor="middle">تمہیں درست معلومات دوں گا/گی۔”</text>
+
+<rect class="box" x="1015" y="155" width="410" height="150" rx="18"/>
+<text class="num" x="1220" y="197" text-anchor="middle">۳ — پہلے سنیں</text>
+<text class="b" x="1220" y="242" text-anchor="middle">بات مکمل ہونے دیں؛ شرمندہ،</text>
+<text class="b" x="1220" y="274" text-anchor="middle">مذاق یا فوری فیصلہ نہ کریں</text>
+
+<path d="M485 230 L545 230 M955 230 L1015 230" stroke="#66819d" stroke-width="4" stroke-linecap="round"/>
+<path d="M530 219 L545 230 L530 241 M1000 219 L1015 230 L1000 241" fill="none" stroke="#66819d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect class="box" x="75" y="345" width="410" height="165" rx="18"/>
+<text class="num" x="280" y="389" text-anchor="middle">۴ — سچائی سے جواب</text>
+<text class="b" x="280" y="434" text-anchor="middle">سوال کے مطابق سادہ، درست</text>
+<text class="b" x="280" y="466" text-anchor="middle">اور غیر گرافک معلومات دیں</text>
+
+<rect class="box" x="545" y="345" width="410" height="165" rx="18"/>
+<text class="num" x="750" y="389" text-anchor="middle">۵ — درست ماہر تک پہنچائیں</text>
+<text class="b" x="750" y="434" text-anchor="middle">طبی سوال → ڈاکٹر</text>
+<text class="b" x="750" y="466" text-anchor="middle">فقہی سوال → مستند حنفی عالم</text>
+
+<rect class="box" x="1015" y="345" width="410" height="165" rx="18"/>
+<text class="num" x="1220" y="389" text-anchor="middle">۶ — حدود واضح کریں</text>
+<text class="b" x="1220" y="434" text-anchor="middle">نجی معلومات محفوظ؛ خطرے یا</text>
+<text class="b" x="1220" y="466" text-anchor="middle">بدسلوکی میں حفاظت مقدم</text>
+
+<path d="M280 305 L280 345 M750 305 L750 345 M1220 305 L1220 345" stroke="#66819d" stroke-width="4" stroke-linecap="round"/>
+<path d="M269 330 L280 345 L291 330 M739 330 L750 345 L761 330 M1209 330 L1220 345 L1231 330" fill="none" stroke="#66819d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect class="box" x="75" y="550" width="1350" height="105" rx="18"/>
+<text class="num" x="750" y="592" text-anchor="middle">۷ — دوبارہ بات کا دروازہ کھلا رکھیں</text>
+<text class="b" x="750" y="628" text-anchor="middle">“ابھی بات نہ کرنا چاہو تو ٹھیک ہے؛ تم بعد میں بھی سوال کرسکتے ہو۔”</text>
+
+<rect class="q" x="75" y="695" width="650" height="145" rx="18"/>
+<text class="t" x="400" y="736" text-anchor="middle">اگر والدین کو جواب معلوم نہ ہو</text>
+<text class="b" x="400" y="780" text-anchor="middle">“میں اندازہ نہیں لگاؤں گا/گی؛ ہم</text>
+<text class="b" x="400" y="811" text-anchor="middle">مستند ڈاکٹر یا عالم سے پوچھتے ہیں۔”</text>
+
+<rect class="a" x="775" y="695" width="650" height="145" rx="18"/>
+<text class="t" x="1100" y="736" text-anchor="middle">اگر نوجوان ابھی بات نہ کرنا چاہے</text>
+<text class="b" x="1100" y="780" text-anchor="middle">“کوئی بات نہیں؛ تم جب تیار ہو</text>
+<text class="b" x="1100" y="811" text-anchor="middle">تو بات کرسکتے ہو یا مدد مانگ سکتے ہو۔”</text>
+
+<rect class="w" x="75" y="880" width="1350" height="100" rx="18"/>
+<text class="wt" x="750" y="920" text-anchor="middle">رازداری کا احترام کریں — مگر فوری خطرے، بدسلوکی یا حفاظت کے مسئلے میں مدد حاصل کریں</text>
+<text class="small" x="750" y="954" text-anchor="middle">کسی نوجوان سے ذاتی جسمانی علامات، تاریخ یا تجربہ کلاس میں بیان کرنے کا مطالبہ نہ کریں۔</text>
+
+<text class="small" x="750" y="1030" text-anchor="middle">یہ مثالیں تعلیمی مکالمے ہیں؛ انہیں نبی، صحابی یا عالم سے منسوب نہ کریں۔</text>
+</svg>
