@@ -14,7 +14,7 @@ gates remain open.
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - [Consolidated chapter outline](chapters_outline.md) — controlling planning reference for all 14 chapter outlines
 - [Volume I Chapter Index](books/VOLUME-01/chapters/README.md) — live chapter-package status
-- [Volume specifications and chapter outlines]:
+- Volume specifications and chapter outlines:
 
 - [Volume I — Women's Foundations, Rights and Religious Education](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (8 chapters; Chapter 01 initial package committed)
 - [Volume II — Women Scholars, Intellectual Heritage and Contemporary Contribution](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (6 chapter outlines)
