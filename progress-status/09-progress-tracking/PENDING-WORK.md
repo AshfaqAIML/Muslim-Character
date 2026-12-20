@@ -964,3 +964,31 @@ Initial five-file Urdu-first package committed for *The Status and Responsibilit
 All religious entries remain **UNVERIFIED**. No Hadith grading, fiqh ruling, medical diagnosis, local legal advice, service entitlement, safeguarding approval, scholarly approval or publication clearance may be represented as completed without documented human review.
 
 **Next C04 drafting task:** Chapter 03 — *The Status and Responsibilities of Fathers*. Re-open its exact outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
+
+
+---
+
+## C04 — Chapter 03 review and source-verification work — 20 December 2026
+
+Initial five-file Urdu-first package committed for *The Status and Responsibilities of Fathers*. Before review or publication:
+
+- Collate Sahih al-Bukhari 7138 and Sahih Muslim 1829a against the project's selected printed editions. Verify narrator, complete Arabic wording, book/chapter, numbering system, variants, approved Urdu translation and commentary. Obtain qualified Hadith and Sunni Hanafi/Ahl-e-Sunnat review. Ensure the whole narration's treatment of both male and female caregiving responsibilities is preserved.
+- Verify Qur'an 31:13–19, 66:6, 2:233, 4:36, 14:40, 25:74 and any later-added passages against the selected printed Mushaf, approved Urdu translation and tafsir. Do not infer a complete legal framework for qiwamah, nafaqah, custody or father-only authority from these general research locators.
+- Review the distinction between ethical responsibilities and the detailed Hanafi rules for nafaqah, qiwamah, custody/access and marital duties. C02 Chapter 03 remains the detailed husbandhood/fiqh owner; this chapter must not publish an individual legal ruling.
+- Review the provider/protector/guide triangle as a teaching framework, not an exhaustive religious/legal classification. Confirm that father responsibility is presented alongside mothers' and other caregivers' roles without reducing mothers or assuming one family structure.
+- Review the claim about a father's du'a. No specific transmitted supplication, fixed reward, special guarantee of acceptance or father-exclusive formula is included. If any are added, identify the exact source, route, wording, grading and context before use.
+- Review MoSPI Time Use Survey 2024 and the Government of India's 25 March 2026 PIB/parliamentary release. Confirm that 21.4%/41% are age 15–59 unpaid household-caregiving participation rates and 74/140 minutes are averages among participants; do not call these father-absence or father-child contact rates. Recheck underlying TUS tables and definitions before publication.
+- Review UNDP/Sambodhi, *Baseline Assessment: Boosting Female Labour Force Participation through Strengthened Urban Care Ecosystem* (October 2026). Confirm the overall N=1,493 sample, the specific childcare-access groups, partner-care question denominators (N=529, N=195, N=728), self-reported respondent perspective, p-value and exclusion of divorced/separated/widowed women from the partner question. Do not present the 82%/67%/73% rates as nationally representative or as a measure of emotional father presence/absence.
+- Review Lobo et al. (2025), PLOS ONE, DOI 10.1371/journal.pone.0334717: ten purposively selected low-income urban Bengaluru fathers, qualitative exploratory design. It provides themes and lived experiences, not prevalence or causal estimates.
+- Review Zheng et al. (2026), *Early Childhood Research Quarterly* 74, 26–34, DOI 10.1016/j.ecresq.2025.08.001. The meta-analysis covers 65 studies and reports weighted correlations .10–.22; avoid causal claims, avoid prescribing hours and note study/population heterogeneity.
+- Review McLanahan, Tach & Schneider (2013), *Annual Review of Sociology* 39, 399–427, DOI 10.1146/annurev-soc-071312-145704. Interpret its review of causal designs and outcomes carefully; acknowledge the research context and do not assume a child in a single-parent or non-resident-father family has a fixed outcome.
+- Review UNICEF's *Supporting Families for Gender-Transformative Parenting* (February 2023) and ensure community mentoring and father-engagement approaches are inclusive, strengths-based and locally adapted.
+- Review the 2020 systematic review of father-child play and the rough-and-tumble play safety guide. Ensure physical play is age-appropriate, voluntary and immediately stopped when a child shows fear, pain or discomfort. Never equate roughness with discipline or masculinity; never shake or throw an infant.
+- Review safe re-engagement language. Distinguish work-related distance, migration, illness, death, divorce/separation, legal restrictions, emotional disengagement and abuse. Contact or reconciliation must not be required where a child is unsafe or unwilling. Obtain child assent where developmentally appropriate and respect court/professional guidance where relevant.
+- Review community male mentoring: vetting, consent, transparent meetings, boundaries, supervision, reporting pathways and the local institution's safeguarding procedure. A mentor is not an automatic replacement parent or a person with unrestricted access to children.
+- Confirm that the ten-hour monthly individual-time challenge is explicitly a flexible educational planning exercise. It is not a scientific minimum, clinical recommendation, religious obligation or a benchmark used to shame fathers with inflexible work, disability, illness or other constraints.
+- Complete family/child-development, safeguarding, Urdu/Arabic, editorial, RTL, SVG accessibility and educational reviews. Keep D-03 and D-04 open pending curriculum-owner decisions.
+
+All religious entries remain **UNVERIFIED**. No Hadith grading, fiqh ruling, legal advice, clinical conclusion, child-contact determination, mentoring clearance, scholarly approval, safeguarding approval or publication clearance may be represented as completed without documented human review.
+
+**Next C04 drafting task:** Chapter 04 — *Maternal Care and Child Development*. Re-open the exact Chapter 04 outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
