@@ -37,8 +37,8 @@ Titles and numbering are fixed by the Master Curriculum Catalogue. Do not retitl
 | 02 | Love, Mercy and Tranquillity | **Committed** — manuscript, teacher key, source register, two SVGs |
 | 03 | Readiness for Marriage | **Committed** — manuscript, teacher key, source register, two SVGs |
 | 04 | Choosing a Spouse and Compatibility | **Committed** — manuscript, teacher key, source register, two SVGs |
-| 05 | Consent and the Marriage Contract | Planned |
-| 06 | Mahr and Financial Responsibilities | Planned |
+| 05 | Consent and the Marriage Contract | **Committed** — manuscript, teacher key, source register, two SVGs |
+| 06 | Mahr and Financial Responsibilities | **Committed** — manuscript, teacher key, source register, two SVGs |
 | 07 | Expectations and Communication | **Committed** — manuscript, teacher key, source register, two SVGs |
 | 08 | Family Involvement and Cultural Practices | Planned |
 | 09 | Premarital Conversations | Planned |
