@@ -1191,4 +1191,23 @@ The source register records WHO ICOPE, WHO dementia/palliative-care guidance, DG
 
 C04 first-draft progress is **11/12 initial packages and 22/24 planned SVG visuals**. Chapter 12 remains at outline stage.
 
-**Next C04 drafting task:** Chapter 12 — *Building a Compassionate Family Culture*. Re-open its exact approved outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
+
+
+
+### C04 — Initial 12-chapter first-draft sequence complete — 20 December 2026
+
+## Chapter 12 production record — 20 December 2026
+
+Chapter 12 — *Building a Compassionate Family Culture* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/CHAPTER-12-BUILDING-A-COMPASSIONATE-FAMILY-CULTURE.md)
+- [Separate teacher answer key](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Family Culture Canvas SVG](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/visuals/CHAPTER-12-FAMILY-CULTURE-CANVAS.svg)
+- [Family Rituals Calendar SVG](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/visuals/CHAPTER-12-FAMILY-RITUALS-CALENDAR.svg)
+
+The package follows the approved marks, rituals/language and generational-transfer sequence. It includes the family motto and three-ritual activity. Its core safeguard is that compassion and calm boundaries coexist; the home is not required to be silent, and every person retains a right to speak up about danger. Forgiveness is not forced and is not equated with reconciliation, restored trust or return to unsafe contact. Rituals are adaptable rather than compulsory. Grandparents' role is honoured without overriding safety or individual rights.
+
+The source register records UNICEF Asia Pacific positive-parenting guidance (20 April 2026), UNICEF communication guidance, UNICEF India positive parenting, UNICEF State of Palestine routines/structure guidance and CDC specific-praise guidance (30 April 2026). These are contemporary educational sources, not Islamic primary evidence or therapy. Al-Furqan 25:74 and course-level Qur'anic anchors remain UNVERIFIED research leads; no Hadith or Qur'anic text is quoted. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, family-education, safeguarding/trauma-informed, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, safeguarding or publication approval is implied.
+
+**C04 initial first-draft production sequence complete:** 12/12 chapter packages and 24/24 planned SVG visuals committed. The next work is cross-chapter review, source collation and human approval—not another initial chapter package. All human review gates remain open.
