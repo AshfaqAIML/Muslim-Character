@@ -1075,3 +1075,26 @@ Initial five-file Urdu-first package committed for *Financial Provision and Hous
 All religious entries remain **UNVERIFIED**. No fatwa, zakat calculation, investment recommendation, insurance/takaful endorsement, tax advice, will instrument, inheritance allocation, legal opinion, scholarly approval, safeguarding approval or publication clearance may be represented as completed without documented human review.
 
 **Next C04 drafting task:** Chapter 07 — *Shared Educational Responsibility*. Re-open the exact Chapter 07 outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
+
+
+## C04 — Chapter 07 review and source-verification work — 20 December 2026
+
+Initial five-file Urdu-first package committed for *Shared Educational Responsibility*. Before the chapter is treated as reviewed or published:
+
+- Collate Qur'an 66:6, 20:132 and 31:13–19 against the selected printed Mushaf, approved Urdu translation (including the project's adopted Kanz-ul-Iman/translation policy) and relevant tafsir. Record exact Arabic only after direct collation. Verify the precise claim each passage supports. Keep Qur'an 2:233 in its nursing/weaning and parental-consultation context; do not use it as a general school-choice verse. If retaining 17:23–24, 46:15, 25:74 or 4:36, record the exact educational claim and tafsir context individually.
+- Collate Sahih al-Bukhari 7138 against the selected printed edition: exact Arabic, narrator, route, kitab/bab, edition-specific numbering, translation and Fath al-Bari/appropriate commentary. It is a general responsibility lead and must not be treated as a standalone complete allocation of modern teaching roles.
+- Collate Sahih Muslim 2699a in the selected printed edition and relevant Sharh Muslim. Preserve its mosque-gathering context. Do not present it as prescribing a home halaqah, weekly schedule, duration, sequence or household ritual.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly and Hadith review of all selected religious content, the gendered wording in the original outline, the use of 66:6/20:132/31:13–19, and the distinction between ethical guidance and individual fiqh rulings.
+- Check all classical leads (Ihya Ulum al-Din, Riyad al-Salihin, Fath al-Bari, recognised Hanafi works) in actual printed editions. Record author/editor, publisher, printing, year, volume, section/page and language; independently trace any Hadith quoted in a secondary book. Do not invent page numbers or quote from memory.
+- Obtain family/parenting-education review of shared parental responsibility, gender fairness, single-parent/guardian households, economic constraints, work schedules, literacy, disability, neurodivergence, language diversity and access to qualified teachers.
+- Obtain school/teacher review of the selection criteria, teacher-conference questions, parent-school communication and the distinction between supporting homework and completing a child's work.
+- Verify the exact title, publisher, official copy, version, section/page and continuing status of National Curriculum Framework for School Education 2023 and the Ministry of Education parental-participation guidance. Do not turn a policy framework into a legal mandate or claim universal effects from international evidence.
+- Obtain current Indian/Jammu and Kashmir education-law review of the RTE Act 2009 provisions mentioned in the source register, including scope, school categories, statutory exceptions, School Management Committee applicability and any post-reorganisation or subsequent amendments/orders. Do not say a specific school is compliant or non-compliant based on this chapter.
+- Review the family halaqah guide and manuscript safeguarding language. Participation must be voluntary and age-appropriate; no learner should be compelled to disclose family matters, religious doubts, trauma, private school records or personal grades. Never use humiliation, threats, physical punishment, public comparison or coercion as teaching methods.
+- Review the teaching-role matrix SVG and family halaqah guide SVG for XML validity, Urdu/Arabic shaping, RTL layout, correct reading order, title/description accessibility, contrast and legibility at print and screen sizes.
+- Complete Urdu/Arabic proofreading, academic editing, educational assessment review and final source-to-claim audit. Reflection remains private and is never graded for sincerity.
+- Preserve the C03/C04 boundary: C03 owns the child's age/stage learning journey and child-facing learning plan; C04 Chapter 07 owns parent-facing role allocation, school partnership and home learning arrangements. Preserve Chapter 08 for wider family decision-making.
+
+All Qur'anic, Hadith and classical entries remain **UNVERIFIED**. No fatwa, child-specific fiqh ruling, legal opinion, school endorsement, educational diagnosis, scholarly approval, safeguarding approval or publication clearance may be represented as completed without named human review.
+
+**Next C04 drafting task:** Chapter 08 — *Family Decision-Making*. Re-open its exact approved outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
