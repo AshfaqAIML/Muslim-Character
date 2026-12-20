@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13+
 - **Prerequisites:** A02, B01 and B05
 - **Primary discipline:** Islamic male education and family ethics
-- **Course status:** Initial draft production — Chapters 01–11 initial packages committed; 11/13 chapters; review pending
+- **Course status:** Initial draft production — Chapters 01–12 initial packages committed; 12/13 chapters; review pending
 
 ## Course Description
 
@@ -51,9 +51,9 @@ allocation is a new editorial proposal (decision D-03).
 
 | Measure | Current status |
 |---|---:|
-| Initial Urdu-first chapter packages | 11/13 |
-| Original planned SVG visuals | 22/26 |
-| Source registers created | 11/13 |
+| Initial Urdu-first chapter packages | 12/13 |
+| Original planned SVG visuals | 24/26 |
+| Source registers created | 12/13 |
 | Human scholarly / educational / safeguarding / language / editorial reviews | Pending |
 | Publication approval | None |
 
@@ -82,6 +82,9 @@ allocation is a new editorial proposal (decision D-03).
 
 
 **Chapter 11 — Brotherhood, Friendship and Community Service** now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Brotherhood Rights Card SVG and Circle Starter Guide SVG. It follows the outline's three topics: the six rights of meeting, help at need and honest counsel; a voluntary weekly halaqah, activity fellowship and consent-based accountability pairing; and mosque service, safeguarded mentoring and emergency preparedness. The manuscript records the six-right wording at Sahih Muslim 2162b separately from the adjacent five-right wording at 2162a, and directs detailed adab study to B02. Weekly circles and accountability pairs are educational options, not new religious obligations. Mentoring involving minors remains institution-led and safeguarding-governed; non-trained learners are not assigned emergency rescue duties. All Qur'anic, Hadith, classical, legal, safeguarding and local training sources remain UNVERIFIED pending selected printed-source collation and qualified review. No review or publication approval is implied.
+
+
+**Chapter 12 — Professional Ethics and Leadership** now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Professional Ethics Charter Template SVG and Leadership Tests Card SVG. It follows the approved scope: work as worship with clear and fair agreements, mutual employee/employer ethics and professional excellence; leadership through amanah, justice, consultation and honest ownership of credit/blame; and the tests of flattery, favouritism and leaving a role cleanly. The chapter distinguishes the just ruler narration from ordinary school/workplace leadership, and treats the professional ethics charter as an educational exercise rather than a real contract. It refers specialist contract and commercial questions to D07, which remains a planning-only course workspace. All Qur'anic, Hadith, classical, legal and professional entries remain UNVERIFIED; qualified scholarly, educational, legal/professional, Urdu/Arabic, safeguarding, editorial and accessibility reviews remain pending. No approval is implied.
 
 ## Source and Reference Requirements
 
@@ -120,6 +123,8 @@ None documented.
 | C07 Chapter 07 | [D07 — Work, Wealth, Economics and Social Justice in Islam](../D07-WORK-WEALTH-ECONOMICS-AND-SOCIAL-JUSTICE-IN-ISLAM/README.md) | Halal livelihood, work, riba and financial ethics | D07 is the dedicated intermediate/advanced course for commercial jurisprudence, riba, Zakat and Islamic finance; C07 is an introductory character-and-responsibility chapter for ages 13+. | Keep C07 to general ethical orientation and refer detailed contracts, contemporary financial products and rulings to D07 and qualified Hanafi specialists. |
 
 | C07 Chapter 11 | [B02 — Adab: Manners, Etiquette and Islamic Social Conduct](../B02-ADAB-MANNERS-ETIQUETTE-AND-ISLAMIC-SOCIAL-CONDUCT/README.md) | The six rights of meeting and detailed social adab | B02 owns the fuller adab curriculum; C07 Chapter 11 is a 13+ introductory application to brotherhood and community service. | Summarise the six-right report accurately and refer detailed adab and fiqh treatment to B02; do not merge variant wordings or duplicate the B02 curriculum. |
+
+| C07 Chapter 12 | [D07 — Work, Wealth, Economics and Social Justice in Islam](../D07-WORK-WEALTH-ECONOMICS-AND-SOCIAL-JUSTICE-IN-ISLAM/README.md) | Work ethics, contracts and professional excellence | D07 is the planned intermediate/advanced course for commercial and economic detail; C07 Chapter 12 is a 13+ introductory ethics and leadership chapter. | Keep C07 to general principles of honesty, fairness, competence and accountability; refer detailed contract, wage, trade and commercial jurisprudence to D07 and qualified specialists. D07 is currently architecture-only. |
 
 Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md](../../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md)
 
