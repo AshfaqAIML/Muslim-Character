@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" role="img" aria-labelledby="title desc">
+<title id="title">ولادت سے متعلق روایات: تحقیق اور حفاظت</title>
+<desc id="desc">ایک غیر تصویری چارٹ جو اذان، تحنیک، عقیقہ اور نام رکھنے سے متعلق تحقیقی موضوعات، انسانی جائزے اور نومولود کی طبی حفاظت کو الگ دکھاتا ہے۔</desc>
+<rect x="24" y="24" width="1152" height="792" rx="28" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+<text x="600" y="82" text-anchor="middle" font-size="38" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#0f172a">ولادت سے متعلق روایات</text>
+<text x="600" y="121" text-anchor="middle" font-size="20" font-family="Noto Sans, sans-serif" fill="#475569">Birth traditions · Research carefully · Protect the newborn</text>
+<g>
+<rect x="82" y="170" width="480" height="150" rx="18" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="322" y="222" text-anchor="middle" font-size="31" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#1e3a8a">اذان</text>
+<text x="322" y="264" text-anchor="middle" font-size="19" font-family="Noto Sans, sans-serif" fill="#1e3a8a">Tirmidhi 1514 · grading assessments differ</text>
+<text x="322" y="293" text-anchor="middle" font-size="16" font-family="Noto Sans, sans-serif" fill="#1e3a8a">Not taught as an obligation</text>
+</g>
+<g>
+<rect x="638" y="170" width="480" height="150" rx="18" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="878" y="222" text-anchor="middle" font-size="31" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#14532d">تحنیک</text>
+<text x="878" y="264" text-anchor="middle" font-size="19" font-family="Noto Sans, sans-serif" fill="#14532d">Bukhari 5467 · date in a narrated event</text>
+<text x="878" y="293" text-anchor="middle" font-size="16" font-family="Noto Sans, sans-serif" fill="#14532d">Not layperson feeding instructions</text>
+</g>
+<g>
+<rect x="82" y="360" width="480" height="150" rx="18" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="322" y="412" text-anchor="middle" font-size="31" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#78350f">عقیقہ</text>
+<text x="322" y="454" text-anchor="middle" font-size="19" font-family="Noto Sans, sans-serif" fill="#78350f">Abu Dawud 2838 · verify wording and fiqh</text>
+<text x="322" y="483" text-anchor="middle" font-size="16" font-family="Noto Sans, sans-serif" fill="#78350f">No financial pressure</text>
+</g>
+<g>
+<rect x="638" y="360" width="480" height="150" rx="18" fill="#f3e8ff" stroke="#7e22ce" stroke-width="3"/>
+<text x="878" y="412" text-anchor="middle" font-size="31" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#581c87">نام اور حلق</text>
+<text x="878" y="454" text-anchor="middle" font-size="19" font-family="Noto Sans, sans-serif" fill="#581c87">Check exact report and Hanafi guidance</text>
+<text x="878" y="483" text-anchor="middle" font-size="16" font-family="Noto Sans, sans-serif" fill="#581c87">Avoid unsupported claims</text>
+</g>
+<rect x="110" y="560" width="980" height="165" rx="20" fill="#ffe4e6" stroke="#be123c" stroke-width="3"/>
+<text x="600" y="612" text-anchor="middle" font-size="32" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#881337">نومولود کی حفاظت مقدم ہے</text>
+<text x="600" y="654" text-anchor="middle" font-size="20" font-family="Noto Sans, sans-serif" fill="#881337">No honey under 12 months · No untrained oral feeding</text>
+<text x="600" y="685" text-anchor="middle" font-size="18" font-family="Noto Sans, sans-serif" fill="#881337">Consult a paediatric / neonatal professional for feeding and safety</text>
+<text x="600" y="774" text-anchor="middle" font-size="16" font-family="Noto Sans, sans-serif" fill="#475569">Educational research map · Religious source and fiqh review remain open</text>
+</svg>
