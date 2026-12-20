@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1120" viewBox="0 0 1500 1120" role="img" aria-labelledby="title desc">
+<title id="title">گھر، اسکول، مسجد اور جم کے لیے ذاتی صفائی کی checklist</title>
+<desc id="desc">چار حصوں پر مشتمل ذاتی صفائی کی فہرست: روزانہ ہاتھ، دانت، بدن اور لباس کی صفائی؛ ماہواری کے مواد کی باقاعدہ تبدیلی، reusable cloth کی دھلائی اور مکمل خشک کرنا؛ اسکول، مسجد اور جم کے لیے ضروری ذاتی سامان؛ اور رازداری، مدد اور صحت کی علامات کے لیے محفوظ راستہ۔</desc>
+<defs><style>
+.bg{fill:#f7f8fc}.h{font-family:Arial,sans-serif;font-size:38px;font-weight:700;fill:#1c2e45}.sub{font-family:Arial,sans-serif;font-size:19px;fill:#506177}
+.card{fill:#fff;stroke:#7589a0;stroke-width:2}.blue{fill:#eaf2fb;stroke:#52789a;stroke-width:2}.green{fill:#edf5ef;stroke:#638b70;stroke-width:2}.gold{fill:#faf1df;stroke:#a17c37;stroke-width:2}.rose{fill:#f8edf1;stroke:#98677c;stroke-width:2}
+.head{font-family:Arial,sans-serif;font-size:24px;font-weight:700;fill:#263e59}.body{font-family:Arial,sans-serif;font-size:18px;fill:#3d526a}.small{font-family:Arial,sans-serif;font-size:16px;fill:#53657a}.tick{font-family:Arial,sans-serif;font-size:22px;font-weight:700;fill:#315a7b}
+</style></defs>
+<rect class="bg" width="1500" height="1120"/>
+<text class="h" x="750" y="58" text-anchor="middle">ذاتی صفائی کی checklist</text>
+<text class="sub" x="750" y="100" text-anchor="middle">اپنی ضرورت کے مطابق معمول بنائیں — صفائی، سہولت اور وقار</text>
+
+<rect class="blue" x="65" y="135" width="670" height="385" rx="20"/>
+<text class="head" x="400" y="180" text-anchor="middle">روزانہ کا معمول</text>
+<text class="tick" x="120" y="235">□</text><text class="body" x="165" y="235">صبح و رات دانت صاف کریں</text>
+<text class="tick" x="120" y="285">□</text><text class="body" x="165" y="285">کھانے سے پہلے اور بیت الخلا کے بعد ہاتھ دھوئیں</text>
+<text class="tick" x="120" y="335">□</text><text class="body" x="165" y="335">ضرورت کے مطابق بدن اور پاؤں صاف/خشک کریں</text>
+<text class="tick" x="120" y="385">□</text><text class="body" x="165" y="385">صاف لباس، جرابیں اور ذاتی تولیہ استعمال کریں</text>
+<text class="tick" x="120" y="435">□</text><text class="body" x="165" y="435">ورزش کے بعد گیلے کپڑے تبدیل کریں</text>
+<text class="small" x="400" y="482" text-anchor="middle">پسینہ آنا خود غسلِ فرض کا سبب نہیں</text>
+
+<rect class="rose" x="765" y="135" width="670" height="385" rx="20"/>
+<text class="head" x="1100" y="180" text-anchor="middle">ماہواری کا محفوظ انتظام</text>
+<text class="tick" x="820" y="235">□</text><text class="body" x="865" y="235">اپنی پسند کا صاف product ساتھ رکھیں</text>
+<text class="tick" x="820" y="285">□</text><text class="body" x="865" y="285">بہاؤ اور product ہدایت کے مطابق تبدیل کریں</text>
+<text class="tick" x="820" y="335">□</text><text class="body" x="865" y="335">تبدیلی سے پہلے/بعد ہاتھ دھوئیں</text>
+<text class="tick" x="820" y="385">□</text><text class="body" x="865" y="385">Reusable cloth صابن/پانی سے دھوئیں</text>
+<text class="tick" x="820" y="435">□</text><text class="body" x="865" y="435">مکمل خشک کرکے صاف جگہ پر رکھیں</text>
+<text class="small" x="1100" y="482" text-anchor="middle">استعمال شدہ product کو toilet میں flush نہ کریں</text>
+
+<rect class="green" x="65" y="550" width="670" height="315" rx="20"/>
+<text class="head" x="400" y="595" text-anchor="middle">اسکول / مسجد / جم بیگ</text>
+<text class="tick" x="120" y="650">□</text><text class="body" x="165" y="650">صاف towel اور پانی کی بوتل</text>
+<text class="tick" x="120" y="700">□</text><text class="body" x="165" y="700">Extra socks / underwear / shirt</text>
+<text class="tick" x="120" y="750">□</text><text class="body" x="165" y="750">Tissue اور بند pouch یا wet bag</text>
+<text class="tick" x="120" y="800">□</text><text class="body" x="165" y="800">ضرورت کے مطابق personal hygiene items</text>
+<text class="small" x="400" y="838" text-anchor="middle">ذاتی سامان دوسروں کے ساتھ مشترک نہ کریں</text>
+
+<rect class="gold" x="765" y="550" width="670" height="315" rx="20"/>
+<text class="head" x="1100" y="595" text-anchor="middle">مدد اور رازداری</text>
+<text class="tick" x="820" y="650">□</text><text class="body" x="865" y="650">پانی، صابن، نجی جگہ اور bin معلوم ہو</text>
+<text class="tick" x="820" y="700">□</text><text class="body" x="865" y="700">قابلِ اعتماد بالغ/اسکول رابطہ معلوم ہو</text>
+<text class="tick" x="820" y="750">□</text><text class="body" x="865" y="750">فقہی سوال کے لیے مستند حنفی رہنما معلوم ہو</text>
+<text class="tick" x="820" y="800">□</text><text class="body" x="865" y="800">طبی پریشانی میں ڈاکٹر سے مدد لیں</text>
+<text class="small" x="1100" y="838" text-anchor="middle">ذاتی تاریخ یا علامات عوامی طور پر نہ بتائیں</text>
+
+<rect class="card" x="65" y="895" width="1370" height="150" rx="20"/>
+<text class="head" x="750" y="940" text-anchor="middle">یاد رکھیں</text>
+<text class="body" x="750" y="982" text-anchor="middle">شدید درد، بہت زیادہ خون، مسلسل خارش یا غیر معمولی علامات میں طبی مدد لیں۔</text>
+<text class="body" x="750" y="1016" text-anchor="middle">ذاتی فقہی سوالات نجی طور پر مستند عالم سے پوچھیں؛ شرمندگی یا مذاق کی کوئی جگہ نہیں۔</text>
+</svg>
