@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C03
 
-This is the C03 course workspace. Chapters 01–16 now have initial five-file Urdu-first editorial packages (manuscripts, teacher answer keys, preliminary source registers and thirty-two accessible SVG visuals). These are unverified first drafts, not scholarly-approved or publication-ready teaching material. Chapter 17 remains planned.
+This is the C03 course workspace. Chapters 01–17 now have initial five-file Urdu-first editorial packages (manuscripts, teacher answer keys, preliminary source registers and thirty-two accessible SVG visuals). These are unverified first drafts, not scholarly-approved or publication-ready teaching material. Chapter 17 remains planned.
 
 ## Documents
 
@@ -18,7 +18,7 @@ This is the C03 course workspace. Chapters 01–16 now have initial five-file Ur
 - Core textbook: *Raising the Muslim Generation: Parenting, Tarbiyah and Child Development*
 - Planned volumes: 3 · Planned chapters: 17
 - Target age: Prospective parents and parents · Prerequisites: A02, B01 and C01 recommended
-- Status: **Initial drafting — Chapters 01–14 of 17 have editorial packages; all review gates remain open**
+- Status: **Initial drafting complete — 17/17 chapter packages and 34/34 planned SVG visuals; all human review gates remain open**
 
 ## Production status
 
@@ -38,9 +38,10 @@ This is the C03 course workspace. Chapters 01–16 now have initial five-file Ur
 - Chapter 14 — [Special Educational Needs and Individual Differences](books/VOLUME-03/chapters/CHAPTER-14-SPECIAL-EDUCATIONAL-NEEDS-AND-INDIVIDUAL-DIFFERENCES.md): initial package drafted.
 - Chapter 15 — [Parents as Role Models](books/VOLUME-03/chapters/CHAPTER-15-PARENTS-AS-ROLE-MODELS.md): initial package drafted.
 - Chapter 16 — [Partnership Between Parents](books/VOLUME-03/chapters/CHAPTER-16-PARTNERSHIP-BETWEEN-PARENTS.md): initial package drafted.
+- Chapter 17 — [Raising Responsible and Independent Adults](books/VOLUME-03/chapters/CHAPTER-17-RAISING-RESPONSIBLE-AND-INDEPENDENT-ADULTS.md): initial package drafted.
 - Each package includes a manuscript, separate teacher answer key, preliminary source register and two original accessible non-depictive SVGs.
-- Initial drafting progress: 16/17 chapters; Volume I 6/6; Volume II 6/6; Volume III 4/5; thirty-two of 34 planned SVG visuals.
-- All religious references remain UNVERIFIED. Source collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, child-development, obstetric/neonatal, paediatric, educational, safeguarding, Urdu/Arabic, editorial and accessibility review remain open.
+- Initial drafting progress: 17/17 chapters and 34/34 planned SVG visuals; Volume I 6/6; Volume II 6/6; Volume III 5/5.
+- All religious references remain UNVERIFIED. Selected printed-source collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, child/adult-development, obstetric/neonatal, paediatric, family/clinical, financial-education, disability-led, educational, safeguarding, Urdu/Arabic, editorial and accessibility review remain open.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
 
 ## How to write a chapter here
