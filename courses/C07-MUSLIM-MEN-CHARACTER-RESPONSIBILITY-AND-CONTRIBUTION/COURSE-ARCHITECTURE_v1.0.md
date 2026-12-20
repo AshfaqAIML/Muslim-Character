@@ -100,7 +100,8 @@ None documented.
 
 | This course | Other course | Shared topic | Difference in purpose | Recommended treatment |
 |---|---|---|---|---|
-| — | — | No registered overlaps | — | — |
+| C07 Chapter 06 | [C03 — Parenting in Islam](../C03-PARENTING-IN-ISLAM-RAISING-CHILDREN-WITH-KNOWLEDGE-AND-MERCY/README.md) | Child tarbiyah, age-related connection and parental guidance | C03 is the broader multi-volume parenting and child-development course; C07 introduces the father's responsibility for learners aged 13+. | Refer learners to C03 for deeper child-development, attachment, education and discipline topics; do not duplicate its full curriculum. |
+| C07 Chapter 06 | [C04 — Mothers, Fathers and Their Responsibilities](../C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/README.md) | Fatherhood, parental responsibility and family leadership | C04 is an advanced adult course for learners aged 18+ and treats shared motherhood and fatherhood; C07 is a 13+ introductory chapter in a course for men. | Preserve the outline's C04 cross-reference and signpost C04 for adult-level study; do not replace mutual parental responsibility with an exclusively paternal model. |
 
 Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md](../../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md)
 
