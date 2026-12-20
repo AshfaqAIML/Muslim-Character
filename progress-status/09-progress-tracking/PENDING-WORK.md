@@ -1259,4 +1259,29 @@ Contemporary sources include WHO life-course and adolescent-health pages, UNICEF
 
 **C05 initial drafting progress:** 2/12 five-file chapter packages and 4/24 planned SVG visuals committed.
 
-**Next C05 drafting task:** Chapter 03 — *Teaching Responsibility Gradually*. Re-open its exact outline, the C05 architecture, Chapter 02 boundaries, source verification policy, editorial guide and safeguarding policy before drafting. Preserve Chapter 04's ownership of puberty and taklif and avoid turning stage ranges into rigid responsibility rules.
+
+
+
+## C05 — Chapter 03 initial editorial package — 20 December 2026
+
+### Chapter 03 production record — 20 December 2026
+
+Chapter 03 — *Teaching Responsibility Gradually* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/CHAPTER-03-TEACHING-RESPONSIBILITY-GRADUALLY.md)
+- [Separate teacher answer key](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Responsibility Ladder SVG](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/visuals/CHAPTER-03-RESPONSIBILITY-LADDER.svg)
+- [Age Chore Matrix SVG](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/visuals/CHAPTER-03-AGE-CHORE-MATRIX.svg)
+
+The chapter follows the approved topics: graduated trust (including Help, Do, Own, Teach and a carefully bounded historical example from the report of Anas ibn Malik); the chore and trust ladder (illustrative chore matrix, financial learning steps and decision rights); and failure as training (broken-plate scenario, natural/logical consequences, repair and effort/recovery praise). The practical task is to map each child's responsibility ladder with current rungs marked.
+
+**Safeguarding and scope qualifications:** Household tasks must be reasonable, safe and age-/ability-sensitive, and must not displace education, rest, play, health or development. Tasks are shared fairly without gender stereotyping. A child must not become the primary caregiver for siblings or an adult, nor carry adult emotional or financial responsibilities. Pocket money is not compulsory and basic needs are never conditional on chores. In the broken-plate scenario, the adult secures the area and handles broken glass; the child may take part only in safe, proportionate repair or practice. Natural consequences must never expose a child to danger or deprivation.
+
+The Anas report is registered as Sahih al-Bukhari 2768 based on a digital locator, but its exact selected printed edition, chapter, numbering, Arabic, translation and scholarly interpretation remain **UNVERIFIED**. It is used only as a particular historical example of trust and dignified treatment, not a universal instruction for child employment or adult service. Contemporary sources include American Academy of Pediatrics/HealthyChildren.org, UNICEF Parenting, UNICEF Sri Lanka, UNICEF India, UNICEF Asia Pacific, CFPB and ILO. These are educational, financial-literacy or child-protection context, not Islamic primary evidence, diagnosis or local legal advice.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly, Hadith, child-development, family-education, child-protection/labour-law, financial-education, Urdu/Arabic, editorial and accessibility reviews remain open. No religious, clinical, legal, financial, educational, safeguarding or publication approval is implied.
+
+**C05 initial drafting progress:** 3/12 five-file chapter packages and 6/24 planned SVG visuals committed.
+
+**Next C05 drafting task:** Chapter 04 — *Puberty and Religious Accountability*. Re-open its exact outline and specialist review requirements, plus the C05 architecture, Chapter 03 boundaries, source verification policy, editorial guide and safeguarding policy before drafting. Treat puberty content with privacy, dignity and age-appropriate language; do not infer an individual's signs, health status or legal/fiqh position in a classroom activity.
