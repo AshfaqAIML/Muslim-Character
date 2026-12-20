@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" role="img" aria-labelledby="title desc">
+  <title id="title">ایک عادت کی تشکیل کے تین مرحلے</title>
+  <desc id="desc">واضح عمل، مانوس موقع اور مددگار ردعمل کے تین باہم مربوط مراحل دکھائے گئے ہیں۔ نیچے مثال ہے کہ بچے کو روزمرہ سلام، سچائی یا ترتیب کی عادت میں کیسے مدد دی جا سکتی ہے۔</desc>
+  <rect width="1200" height="840" rx="28" fill="#f6f5ef"/>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#27353a">
+    <text x="600" y="76" text-anchor="middle" font-size="38" font-weight="700">ایک عادت کی تشکیل</text>
+    <text x="600" y="120" text-anchor="middle" font-size="22">چھوٹی مشق • مانوس موقع • مناسب حوصلہ افزائی</text>
+  </g>
+  <g stroke="#aebdb3" stroke-width="5" fill="none">
+    <path d="M280 315 H920"/>
+    <path d="M280 315 V335 M600 315 V335 M920 315 V335"/>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <rect x="70" y="190" width="420" height="225" rx="24" fill="#e4eee7" stroke="#6b9279" stroke-width="3"/>
+    <circle cx="280" cy="250" r="38" fill="#c9dfd0"/>
+    <text x="280" y="263" font-size="30" font-weight="700" fill="#315840">1</text>
+    <text x="280" y="325" font-size="31" font-weight="700" fill="#315840">واضح عمل</text>
+    <text x="280" y="370" font-size="20" fill="#52695a">بچے کو معلوم ہو کیا کرنا ہے</text>
+    <rect x="390" y="190" width="420" height="225" rx="24" fill="#e5edf5" stroke="#758ea7" stroke-width="3"/>
+    <circle cx="600" cy="250" r="38" fill="#d2e1ef"/>
+    <text x="600" y="263" font-size="30" font-weight="700" fill="#365470">2</text>
+    <text x="600" y="325" font-size="31" font-weight="700" fill="#365470">مانوس موقع</text>
+    <text x="600" y="370" font-size="20" fill="#53697d">اسے روزمرہ کے وقت سے جوڑیں</text>
+    <rect x="710" y="190" width="420" height="225" rx="24" fill="#f5ecdc" stroke="#b49a61" stroke-width="3"/>
+    <circle cx="920" cy="250" r="38" fill="#eee1c2"/>
+    <text x="920" y="263" font-size="30" font-weight="700" fill="#725d2d">3</text>
+    <text x="920" y="325" font-size="31" font-weight="700" fill="#725d2d">مددگار ردِعمل</text>
+    <text x="920" y="370" font-size="20" fill="#786844">نمونہ، یاددہانی اور سچی تعریف</text>
+  </g>
+  <rect x="100" y="485" width="1000" height="245" rx="25" fill="#fff" stroke="#d5ddd7" stroke-width="3"/>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif">
+    <text x="1050" y="540" text-anchor="end" font-size="29" font-weight="700" fill="#33463c">مثال: سلام کی مشق</text>
+    <text x="1050" y="590" text-anchor="end" font-size="22" fill="#4f6257">عمل: گھر میں کسی سے ملتے وقت مناسب انداز میں سلام کرنا۔</text>
+    <text x="1050" y="635" text-anchor="end" font-size="22" fill="#4f6257">موقع: گھر میں داخل ہونا یا کسی گھر والے سے ملنا۔</text>
+    <text x="1050" y="680" text-anchor="end" font-size="22" fill="#4f6257">ردِعمل: والدین خود سلام کریں، بچے کی کوشش کو دیکھیں اور شکریہ کہیں۔</text>
+  </g>
+  <text x="600" y="790" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="19" fill="#5a6862">ایک مہینہ جائزے کی مدت ہے، ہر بچے کے لیے عادت بننے کی ضمانت نہیں۔</text>
+</svg>
