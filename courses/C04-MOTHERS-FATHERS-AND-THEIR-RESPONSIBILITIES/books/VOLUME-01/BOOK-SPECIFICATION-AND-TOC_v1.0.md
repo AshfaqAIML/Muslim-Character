@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–09 have initial five-file Urdu-first editorial packages; Chapters 10–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
+**Status: Initial drafting underway — Chapters 01–10 have initial five-file Urdu-first editorial packages; Chapters 11–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
 
 ## Book Identity
 
@@ -264,3 +264,22 @@ Contemporary research leads include UNICEF resources on bullying, school respons
 Cross-course boundaries are preserved: C04 Chapter 05 owns broader father-child presence; Chapter 07 owns shared educational roles and the general school partnership; Chapter 08 owns family consultation; Chapter 10 owns detailed separation-related parenting; C03 owns child development; B06 Chapter 10 is cross-referenced for learner-facing resilience and help-seeking. Clinical/psychological, school education, safeguarding, Indian/Jammu and Kashmir regulatory/legal, scholarly, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, safeguarding or publication approval is implied.
 
 C04 initial drafting progress: **9/12 chapter packages and 18/24 planned SVG visuals**. Chapters 10–12 remain at outline stage.
+
+
+## Initial Drafting Record — Chapter 10 — 20 December 2026
+
+Chapter 10 — *Parenting During Family Separation* — now has an initial five-file Urdu-first editorial package:
+
+- [Urdu-first manuscript](chapters/CHAPTER-10-PARENTING-DURING-FAMILY-SEPARATION.md)
+- [Separate teacher answer key](chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Co-parenting Charter SVG](chapters/visuals/CHAPTER-10-CO-PARENTING-CHARTER.svg)
+- [Single-parent Support Map SVG](chapters/visuals/CHAPTER-10-SINGLE-PARENT-SUPPORT-MAP.svg)
+
+The manuscript follows the approved three-topic scope: (1) the child-first principle, protection from adult grievances and harmful loyalty pressure, and routine stability across homes; (2) safe co-parenting, a practical agreement, calm handovers and the respectful role of a new spouse; and (3) practical single-parent support from mosque/community, realistic time and financial management, and the continuing parental role of a non-resident parent. The applied activity is an educational co-parenting agreement template.
+
+**Editorial and legal/safeguarding qualifications:** Child-first does not mean automatic equal custody or compulsory contact in every case. Abuse, threats, coercion, stalking or other safety risks may require restricted or indirect contact and qualified protective/legal advice. The draft does not diagnose “Parental Alienation Syndrome” or routinely label a parent; it describes specific harmful conduct while recognising that a child's refusal of contact may reflect genuine experiences or safety concerns. The Supreme Court of India judgment *Col. Ramneesh Pal Singh v. Sugandhi Aggarwal* (2024 INSC 397) is used only as a case-specific research source for its caution against premature labels and its discussion of child welfare; it is not a universal custody formula. The co-parenting template is not a legal contract, custody order or amendment to existing orders. No maintenance figure or personal-law conclusion is given. NALSA legal aid and Ministry child-protection services are signposted only as resources to check against current eligibility and local availability.
+
+Contemporary sources include American Academy of Pediatrics/HealthyChildren guidance on child adjustment and co-parenting; UNICEF's Global Parenting Support Framework on family/community parenting supports; the Supreme Court judgment 2024 INSC 397; NALSA Legal Aid; and Ministry of Women and Child Development material on Mission Vatsalya. These sources are not Islamic primary evidence. Qur'anic and Hadith leads remain unverified; no Qur'anic quotation or Hadith appears in the manuscript. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, Indian/Jammu and Kashmir family-law, child safeguarding/domestic-abuse, family-education/community, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, custody, safeguarding or publication approval is implied.
+
+C04 initial drafting progress: **10/12 chapter packages and 20/24 planned SVG visuals**. Chapters 11–12 remain at outline stage.
