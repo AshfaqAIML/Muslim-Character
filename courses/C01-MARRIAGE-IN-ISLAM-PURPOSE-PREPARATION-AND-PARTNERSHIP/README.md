@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C01
 
-This is the C01 course architecture and manuscript workspace. Chapters 01–04 have initial Urdu-first editorial packages; all scholarly, educational, legal/safeguarding, editorial and publication review gates remain open. Drafting does not imply approval.
+This is the C01 course architecture and manuscript workspace. Chapters 01–07 have initial Urdu-first editorial packages; all scholarly, educational, legal/safeguarding, editorial and publication review gates remain open. Drafting does not imply approval.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the C01 course architecture and manuscript workspace. Chapters 01–04 h
 - Core textbook: *Marriage in Islam: Choosing, Preparing and Building a Faithful Partnership*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 16+ · Prerequisites: A02, A03, B01
-- Status: **Chapters 01–04 initial packages drafted; 8 chapters planned; all review gates open**
+- Status: **Chapters 01–07 initial packages drafted; 5 chapters planned; all review gates open**
 
 ## How to write a chapter here
 
