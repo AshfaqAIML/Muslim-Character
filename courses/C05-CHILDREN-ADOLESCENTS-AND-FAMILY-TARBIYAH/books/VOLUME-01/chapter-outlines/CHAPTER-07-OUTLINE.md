@@ -11,7 +11,7 @@
 - **Target Learner:** 13–25 for learner edition; parent edition 18+
 - **Chapter Status:** Initial five-file Urdu-first editorial package committed 20 December 2026; human review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status:** The approved outline is now implemented in an initial five-file Urdu-first editorial draft package. Nothing on this page or in the package has been reviewed or approved by qualified scholars; religious references remain research leads pending verification and human review.
 
 ## Chapter Purpose
 
@@ -89,12 +89,15 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial draft committed; human revision pending
+- Preliminary source register: Created; printed-source collation not completed
+- Scholarly/Hadith/Tafsir review: OPEN
+- Educational/parenting review: OPEN
+- Substance-use/clinical review: OPEN
+- Safeguarding and local referral review: OPEN
+- Urdu/Arabic proofing and editorial review: OPEN
+- SVG accessibility review: OPEN
+- Publication: NOT APPROVED
 
 ## Editorial Notes
 
