@@ -194,3 +194,15 @@ The initial five-file package follows the exact outline: (1) divorce as a seriou
 - [Dignity Rules Card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-12-DIGNITY-RULES-CARD.svg)
 
 **Production status:** 12/13 initial chapter packages and 24/26 planned SVG visuals. Religious sources remain UNVERIFIED. Specialist Sunni Hanafi/Ahl-e-Sunnat, current J&K legal, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending. Statutes and procedures must be rechecked before release. Drafting is not approval or publication.
+
+## Chapter 13 — Rebuilding Family Life After Conflict — initial editorial package
+
+The final initial five-file package follows the exact outline: (1) recovery through naming harms, owning responsibility, structured apologies and new agreements; (2) rebuilding trust through consistent actions, proportionate verification rather than surveillance, and respect for time; and (3) remarriage and step-families, co-parenting after separation, and the extended family's supportive role. The manuscript makes clear that rebuilding does not require restoring a marriage; safe separation and responsible parenting arrangements may be the appropriate outcome. It does not assume that a step-parent automatically changes a child's lineage, inheritance, mahram status or legal guardianship.
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-13-REBUILDING-FAMILY-LIFE-AFTER-CONFLICT.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-13-SOURCE-REGISTER.md)
+- [Recovery Path Diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-13-RECOVERY-PATH-DIAGRAM.svg)
+- [Blended Family Guide (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-13-BLENDED-FAMILY-GUIDE.svg)
+
+**Production status:** 13/13 initial chapter packages and 26/26 planned SVG visuals. Qur'anic, Hadith and classical Hanafi sources remain UNVERIFIED. Specialist Sunni Hanafi/Ahl-e-Sunnat, legal, safeguarding, clinical/psychological, educational, Urdu/Arabic, editorial and accessibility reviews remain pending. Drafting is not approval or publication.
