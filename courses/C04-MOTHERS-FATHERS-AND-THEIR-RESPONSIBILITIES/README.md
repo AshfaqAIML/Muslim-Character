@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C04
 
-This is the C04 course workspace. **Chapters 01–08 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and sixteen original accessible SVG visuals. Chapters 09–12 remain at outline stage. The package is an unverified first draft, not scholarly-approved or publication-ready teaching material.
+This is the C04 course workspace. **Chapters 01–08 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and sixteen original accessible SVG visuals. Chapters 10–12 remain at outline stage. The package is an unverified first draft, not scholarly-approved or publication-ready teaching material.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the C04 course workspace. **Chapters 01–08 now have initial five-file 
 - Core textbook: *Muslim Motherhood and Fatherhood: Compassion, Responsibility and Family Leadership*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 18+ · Prerequisites: C03 recommended
-- Status: **Initial drafting underway — 8/12 chapter packages and 16/24 planned SVG visuals; all human review gates remain open**
+- Status: **Initial drafting underway — 9/12 chapter packages and 18/24 planned SVG visuals; all human review gates remain open**
 
 ## How to write a chapter here
 
@@ -38,6 +38,7 @@ This is the C04 course workspace. **Chapters 01–08 now have initial five-file 
 - Chapter 06 — [Financial Provision and Household Responsibility](books/VOLUME-01/chapters/CHAPTER-06-FINANCIAL-PROVISION-AND-HOUSEHOLD-RESPONSIBILITY.md): initial package drafted.
 - Chapter 07 — [Shared Educational Responsibility](books/VOLUME-01/chapters/CHAPTER-07-SHARED-EDUCATIONAL-RESPONSIBILITY.md): initial package drafted.
 - Chapter 08 — [Family Decision-Making](books/VOLUME-01/chapters/CHAPTER-08-FAMILY-DECISION-MAKING.md): initial package drafted.
+- Chapter 09 — [Supporting Children Through Difficulties](books/VOLUME-01/chapters/CHAPTER-09-SUPPORTING-CHILDREN-THROUGH-DIFFICULTIES.md): initial package drafted.
 - The initial package contains a separate teacher answer key, preliminary source register and two original accessible non-depictive SVG visuals.
 - Initial drafting progress: **8/12 chapter packages and 16/24 planned SVG visuals**. Chapters 09–12 remain at outline stage.
 - All religious source entries remain **UNVERIFIED**. Selected printed-source collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, educational/family, child-rights/safeguarding, Urdu/Arabic, editorial and accessibility review remain open.
@@ -47,3 +48,7 @@ This is the C04 course workspace. **Chapters 01–08 now have initial five-file 
 - Chapter 07 follows the approved three-topic outline: shared duty, flexible division of educational roles, and school partnership with an optional family halaqah. Its role matrix avoids a rigid gender division; all religious source leads remain UNVERIFIED.
 
 - Chapter 08 preserves the approved shura, child-participation and deadlock topics; consultation is not reduced to voting, and children's voices are included without transferring adult responsibilities. All religious source leads remain UNVERIFIED.
+
+
+- Chapter 09 follows the approved support, common-difficulties and professional-help topics. It prioritises safety and listening before coaching; treats bullying through protective adult action and school follow-up; and distinguishes supportive coping from clinical assessment. B06 Chapter 10 is cross-referenced for learner-facing resilience/help-seeking context.
+- Chapter 09's source register records current UNICEF and RCI online research leads. All Qur'anic, Hadith and classical religious entries remain UNVERIFIED; clinical, safeguarding, legal/regulatory, educational, editorial and accessibility reviews remain open.
