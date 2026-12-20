@@ -2,9 +2,9 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C06
 
-This is the C06 course and manuscript workspace. **Chapter 01 now has an initial five-file
-Urdu-first editorial package**: manuscript, separate teacher answer key, preliminary source
-register and two original SVG visuals. Chapters 02–14 remain outline-only. The package is
+This is the C06 course and manuscript workspace. **Chapters 01–02 now have initial five-file
+Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source
+registers and four original SVG visuals. Chapters 03–14 remain outline-only. The package is
 a first editorial draft, not reviewed or approved teaching material; all source collation,
 scholarly, educational, editorial, safeguarding, Urdu/Arabic, accessibility and publication
 gates remain open.
@@ -24,7 +24,7 @@ gates remain open.
 - Core textbook: *The Muslim Woman: Faith, Knowledge, Dignity, Rights and Contribution*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 13+ · Prerequisites: A02, B01 and B05
-- Production: **1/14 initial chapter packages** · **2/28 planned SVG visuals** · all reviews pending
+- Production: **2/14 initial chapter packages** · **4/28 planned SVG visuals** · all reviews pending
 
 ## How to write a chapter here
 
