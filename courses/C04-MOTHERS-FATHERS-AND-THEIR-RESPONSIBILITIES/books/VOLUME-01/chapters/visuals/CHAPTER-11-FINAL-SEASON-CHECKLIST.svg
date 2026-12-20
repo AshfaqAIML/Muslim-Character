@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">زندگی کے آخری مرحلے اور وفات کے بعد رہنمائی کی فہرست</title>
+<desc id="desc">تین حصوں کی checklist: زندگی کے آخری ایام میں والدین کی مرضی، طبی ٹیم اور سکون؛ talqin کے معاملے میں نرم یاد دہانی اور دینی رہنمائی؛ وفات کے بعد غسل، کفن، جنازہ، تدفین، رازداری اور دعا و صدقہ۔ یہ طبی یا فقہی فتویٰ نہیں۔</desc>
+<defs><style>
+.bg{fill:#f7f8fc}.h{font-family:Arial,sans-serif;font-size:33px;font-weight:700;fill:#18233b}.sub{font-family:Arial,sans-serif;font-size:18px;fill:#48556e}
+.card{fill:#fff;stroke:#526a84;stroke-width:2}.title{font-family:Arial,sans-serif;font-size:23px;font-weight:700;fill:#1c2c45}.body{font-family:Arial,sans-serif;font-size:17px;fill:#3d4c63}
+.warn{fill:#fff2eb;stroke:#a64a28;stroke-width:2}.wt{font-family:Arial,sans-serif;font-size:19px;font-weight:700;fill:#853b22}.wb{font-family:Arial,sans-serif;font-size:16px;fill:#5c392b}
+.tick{fill:#eaf2fb;stroke:#345a82;stroke-width:2}
+</style></defs>
+<rect class="bg" width="1200" height="900"/>
+<text class="h" x="600" y="58" text-anchor="middle">زندگی کے آخری مرحلے اور وفات کے بعد رہنمائی</text>
+<text class="sub" x="600" y="95" text-anchor="middle">عزت، رضامندی، آرام اور معتبر طبی و دینی رہنمائی</text>
+
+<rect class="card" x="65" y="135" width="1070" height="235" rx="20"/>
+<text class="title" x="600" y="180" text-anchor="middle">۱ — زندگی کے آخری ایام</text>
+<circle class="tick" cx="125" cy="220" r="10"/><text class="body" x="170" y="226">والدین کی ترجیحات اور گفتگو کی خواہش معلوم کریں۔</text>
+<circle class="tick" cx="125" cy="262" r="10"/><text class="body" x="170" y="268">طبی ٹیم سے comfort، درد اور نگہداشت کے بارے میں بات کریں۔</text>
+<circle class="tick" cx="125" cy="304" r="10"/><text class="body" x="170" y="310">پسندیدہ اہلِ خانہ، روحانی مدد اور رازداری کا احترام کریں۔</text>
+<circle class="tick" cx="125" cy="346" r="10"/><text class="body" x="170" y="352">علاج یا دواؤں کے فیصلے خود سے نہ کریں۔</text>
+
+<rect class="card" x="65" y="395" width="1070" height="170" rx="20"/>
+<text class="title" x="600" y="440" text-anchor="middle">۲ — Talqin اور دینی موجودگی</text>
+<circle class="tick" cx="125" cy="480" r="10"/><text class="body" x="170" y="486">اگر والدین سن/سمجھ سکتے ہوں تو نرمی اور سہولت سے یاد دہانی دیں۔</text>
+<circle class="tick" cx="125" cy="522" r="10"/><text class="body" x="170" y="528">فقہی طریقہ، مواقع اور تفصیل مستند سنی حنفی عالم سے معلوم کریں۔</text>
+
+<rect class="card" x="65" y="590" width="1070" height="205" rx="20"/>
+<text class="title" x="600" y="635" text-anchor="middle">۳ — وفات کے بعد</text>
+<circle class="tick" cx="125" cy="675" r="10"/><text class="body" x="170" y="681">مجاز عملے سے وفات اور ضروری قانونی دستاویزات کی تصدیق۔</text>
+<circle class="tick" cx="125" cy="717" r="10"/><text class="body" x="170" y="723">غسل، کفن، نمازِ جنازہ اور تدفین میں معتبر رہنمائی۔</text>
+<circle class="tick" cx="125" cy="759" r="10"/><text class="body" x="170" y="765">رازداری، مرحوم کی عزت، دعا اور جائز صدقہ؛ حقوق الگ ادا ہوں۔</text>
+
+<rect class="warn" x="90" y="815" width="1020" height="70" rx="16"/>
+<text class="wt" x="600" y="844" text-anchor="middle">اہم یاددہانی</text>
+<text class="wb" x="600" y="869" text-anchor="middle">یہ checklist طبی علاج، فقہی فتویٰ، وراثت یا قانونی کارروائی کا متبادل نہیں۔</text>
+</svg>
