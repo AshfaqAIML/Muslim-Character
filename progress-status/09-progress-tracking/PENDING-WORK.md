@@ -1,3 +1,23 @@
+### C07 — Chapter 12 initial editorial package — 20 December 2026
+
+## Chapter 12 production record — 20 December 2026
+
+Chapter 12 — *Professional Ethics and Leadership* — now has an initial five-file Urdu-first editorial package in the proposed Volume I workspace: manuscript, separate teacher answer key, preliminary source and verification register, Professional Ethics Charter Template SVG and Leadership Tests Card SVG. C07 progress is **12/13 initial chapter packages, 12/13 source registers and 24/26 planned SVG visuals**. Chapter 13 remains outline-only.
+
+The package follows the approved three-topic scope: (1) work as worship — understood conditionally through sound intention, lawful/ethical purpose, fair agreement and work quality; mutual employee/employer ethical duties; and professional excellence (D07 link); (2) leading with amanah — authority as a responsibility, justice, consultation and honest ownership of credit and mistakes; and (3) power's tests — resisting manipulative flattery, rejecting favouritism and making a clean handover when a role ends. The practical activity is a three-commitment professional ethics charter; a fictional school/team/volunteer role is an acceptable setting.
+
+**Religious and contextual qualifications:** Qur'anic locators include 62:10, 9:105, 4:29, 17:34, 28:26, 4:58, 3:159, 42:38, 4:135, 5:8, 53:32, 23:8 and 33:35. Hadith locators include Sahih al-Bukhari 2270, 7138, 660 and 33, and Sahih Muslim 1829a. The just-ruler narration is kept distinct from ordinary school, workplace or volunteer leadership; its use is limited to the moral seriousness of justice in authority. No Hadith wording is quoted. All religious locators remain UNVERIFIED pending print-edition collation, Urdu translation and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi and Hadith review.
+
+**Professional and legal boundaries:** the chapter introduces ethical conduct only. It does not determine the validity of a contract, set a wage rule, interpret local labour law, provide HR advice or settle an employment dispute. Those questions depend on the actual agreement and jurisdiction and require qualified advice. D07 — *Work, Wealth, Economics and Social Justice in Islam* — is a planned intermediate/advanced course with planning documents only; this chapter links to it for future detailed commercial jurisprudence rather than implying D07 teaching content is already available.
+
+**Safeguarding and educational boundaries:** examples are age-appropriate and may use fictional school or team scenarios; learners are not asked to reveal employment, salary, family finances or workplace disputes. The charter is a learning worksheet, not a legal contract. Power is framed as limited entrusted responsibility, not unlimited control. All reviews remain pending.
+
+All Qur'anic, Hadith, classical, legal/employment, professional, D07-boundary, educational, safeguarding, Urdu/Arabic, editorial and accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, educational, safeguarding or publication approval is implied.
+
+**Next C07 chapter:** Chapter 13 — *Lifelong Learning and Spiritual Development*. Re-open its individual outline and all controlling course/review policies before drafting.
+
+---
+
 ### C07 — Chapter 11 initial editorial package — 20 December 2026
 
 ## Chapter 11 production record — 20 December 2026
