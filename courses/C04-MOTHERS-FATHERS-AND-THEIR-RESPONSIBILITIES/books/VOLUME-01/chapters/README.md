@@ -9,7 +9,7 @@
 | Chapter | Title | Initial package | SVG visuals |
 |---|---|---:|---:|
 | 01 | [Parenthood and Amanah](CHAPTER-01-PARENTHOOD-AND-AMANAH.md) | 5 files | 2 |
-| 02 | [The Status and Responsibilities of Mothers](../chapter-outlines/CHAPTER-02-OUTLINE.md) | Planned | 0 |
+| 02 | [The Status and Responsibilities of Mothers](CHAPTER-02-STATUS-AND-RESPONSIBILITIES-OF-MOTHERS.md) | 5 files | 2 |
 | 03 | [The Status and Responsibilities of Fathers](../chapter-outlines/CHAPTER-03-OUTLINE.md) | Planned | 0 |
 | 04 | [Maternal Care and Child Development](../chapter-outlines/CHAPTER-04-OUTLINE.md) | Planned | 0 |
 | 05 | [Fatherhood, Presence and Emotional Support](../chapter-outlines/CHAPTER-05-OUTLINE.md) | Planned | 0 |
@@ -21,6 +21,14 @@
 | 11 | [Care for Elderly Parents](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Planned | 0 |
 | 12 | [Building a Compassionate Family Culture](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Planned | 0 |
 
+## Chapter 02 files
+
+- [Urdu-first manuscript](CHAPTER-02-STATUS-AND-RESPONSIBILITIES-OF-MOTHERS.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Mothers' Honour Card SVG](visuals/CHAPTER-02-MOTHERS-HONOUR-CARD.svg)
+- [Mother Support Checklist SVG](visuals/CHAPTER-02-MOTHER-SUPPORT-CHECKLIST.svg)
+
 ## Chapter 01 files
 
 - [Urdu-first manuscript](CHAPTER-01-PARENTHOOD-AND-AMANAH.md)
@@ -31,9 +39,9 @@
 
 ## Progress
 
-- C04 overall: **1/12 initial chapter packages; 2/24 planned SVG visuals.**
-- Volume I: **1/12 initial chapter packages; 2/24 planned SVG visuals.**
-- Chapters 02–12 remain at outline stage.
+- C04 overall: **2/12 initial chapter packages; 4/24 planned SVG visuals.**
+- Volume I: **2/12 initial chapter packages; 4/24 planned SVG visuals.**
+- Chapters 03–12 remain at outline stage.
 - All religious entries remain **UNVERIFIED**. Selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review remain open.
 - Educational/family, child-rights/safeguarding, Urdu/Arabic proofreading, editorial, RTL/layout and SVG accessibility reviews remain open.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
@@ -44,4 +52,5 @@
 - C04 Chapter 01 establishes the shared ethical foundation. Chapter 02 owns detailed maternal status and responsibilities; Chapter 03 owns detailed paternal status and responsibilities.
 - The phrase “children as Allah's loan” in the outline is treated as a metaphorical prompt for amanah, not a literal loan, textual quotation or parental ownership claim.
 - The written parental commitment is voluntary and educational; it is not qasam, nadhr, a legal contract or prescribed ritual.
+
 
