@@ -529,7 +529,7 @@ Why it belongs here: the chapter carries its part's purpose — establish the qu
 - Volume assignment: Volume I — Women's Foundations, Rights and Religious Education (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Women's Foundations, Rights and Religious Education (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 13+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first editorial package committed — review pending.
 
 **Educational purpose**
 
@@ -597,9 +597,17 @@ Why it belongs here: the chapter carries its part's purpose — establish the qu
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (both Chapter 05 visuals are now committed).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — initial Urdu-first editorial draft committed; source collation — preliminary register committed, printed collation pending; scholarly review — not started; educational review — not started; editorial review — not started; publication — not started.
+
+**Chapter 05 package links**
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-05-WOMEN-SCHOLARS-THROUGHOUT-ISLAMIC-HISTORY.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Women Scholars Timeline SVG](books/VOLUME-01/chapters/visuals/CHAPTER-05-WOMEN-SCHOLARS-TIMELINE.svg)
+- [Research Starter Bibliography SVG](books/VOLUME-01/chapters/visuals/CHAPTER-05-RESEARCH-STARTER-BIBLIOGRAPHY.svg)
+- [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 
 ---
 
