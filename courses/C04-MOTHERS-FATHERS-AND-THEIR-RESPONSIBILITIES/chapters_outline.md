@@ -1063,7 +1063,7 @@ The manuscript preserves the approved three-topic sequence: child-first parentin
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — The Father's Road (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first editorial package drafted on 20 December 2026; human review pending.
 
 **Educational purpose**
 
@@ -1131,9 +1131,20 @@ Why it belongs here: the chapter carries its part's purpose — fatherhood's pre
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
-- Cross-references to preserve: C03 (Parents' roles).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Two original non-depicting SVG visuals as specified above (two original accessible SVG drafts committed).
+- Cross-references to preserve: C03 (child development and parent-facing care boundaries); C04 Chapters 02, 03, 06, 10 and 12; relevant health, social-welfare and legal services.
+- Current production state: manuscript — initial draft committed; preliminary source register — committed with contemporary health/government/legal references and religious leads marked UNVERIFIED; scholarly review — open; geriatric/palliative-care and safeguarding review — open; Indian/J&K legal and social-service review — open; educational, Urdu/Arabic, editorial and accessibility review — open; publication — not approved.
+
+### Implementation status — 20 December 2026
+
+The initial five-file package is committed:
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-11-CARE-FOR-ELDERLY-PARENTS.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Elder Care Plan Template SVG](books/VOLUME-01/chapters/visuals/CHAPTER-11-ELDER-CARE-PLAN-TEMPLATE.svg)
+- [Final-Season Checklist SVG](books/VOLUME-01/chapters/visuals/CHAPTER-11-FINAL-SEASON-CHECKLIST.svg)
+
+The manuscript follows the three approved topics: the adult child's role and kindness to parents (including non-Muslim parents), practical elder care with medical/financial/emotional planning and shared sibling responsibilities, and the final season with talqin, funeral rights, dua and sadaqah. It centres the parent's dignity, autonomy, privacy and consent. Clinical actions and end-of-life decisions remain with the patient and qualified care team; family members must not change treatment or medication independently. Caregiver respite is included. Religious and fiqh details remain research leads only pending printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat review. The J&K source register notes the 2021 Rules and current district helpline listing as signposts, not a case-specific legal answer.
 
 ---
 
