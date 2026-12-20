@@ -245,7 +245,7 @@ The initial draft preserves the three approved topics and practical application.
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Foundations of Tarbiyah (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 13–25 for learner edition; parent edition 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first editorial package drafted 20 December 2026; human review pending.
 
 **Educational purpose**
 
@@ -316,9 +316,19 @@ Why it belongs here: the chapter carries its part's purpose — understand the c
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals committed: Development Timeline and Style-Shift Planner.
 - Cross-references to preserve: B01 (Teaching character to children).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — initial draft committed; separate teacher answer key — committed; preliminary source register — committed with religious leads UNVERIFIED; two original accessible SVG drafts — committed; scholarly review — open; child-development/educational review — open; safeguarding review — open; editorial/accessibility review — open; publication — not approved.
+
+**Implementation files — 20 December 2026**
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-02-THE-STAGES-OF-HUMAN-DEVELOPMENT.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Development Timeline SVG](books/VOLUME-01/chapters/visuals/CHAPTER-02-DEVELOPMENT-TIMELINE.svg)
+- [Style-Shift Planner SVG](books/VOLUME-01/chapters/visuals/CHAPTER-02-STYLE-SHIFT-PLANNER.svg)
+
+The manuscript follows the approved stage map and parenting-style shift. Stage ages are indicative and overlapping, not fixed milestones. The seven/ten prayer-training report remains UNVERIFIED; the manuscript does not quote it or provide a physical-punishment method. It distinguishes prayer instruction from taklif and preserves Chapter 04's ownership of puberty and detailed religious accountability.
 
 ---
 
