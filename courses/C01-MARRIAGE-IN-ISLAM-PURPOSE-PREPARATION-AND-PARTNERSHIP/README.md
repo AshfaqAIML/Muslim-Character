@@ -67,3 +67,16 @@ Chapter 04 — *Choosing a Spouse and Compatibility* — now has an initial five
 - [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
 - [Criteria Ladder Diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-04-CRITERIA-LADDER-DIAGRAM.svg)
 - [Question Bank for Meetings (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-04-QUESTION-BANK-FOR-MEETINGS.svg)
+
+
+## Chapter 05 production update — 20 December 2026
+
+Chapter 05 — *Consent and the Marriage Contract* — now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Contract Anatomy Diagram SVG and fictional Sample Nikah Certificate SVG. The approved three-topic scope is preserved: consent (including the distinction between silence and coercion); contract essentials in the Hanafi school (ijab, qabul, witnesses, wali, khutbah, announcement and written conditions); and safe responses to coercion. The manuscript does not issue a ruling on the validity of any individual contract, and it distinguishes religious fiqh questions from current local legal requirements. The sample certificate is fictional and not an official or valid legal form. All religious and legal source leads remain UNVERIFIED; qualified scholarly, Hadith, local legal, safeguarding, educational, Urdu/Arabic, editorial and accessibility review remains pending. D-03 and D-04 remain curriculum-owner decisions.
+
+### Chapter 05 files
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-05-CONSENT-AND-THE-MARRIAGE-CONTRACT.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Contract Anatomy Diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-05-CONTRACT-ANATOMY-DIAGRAM.svg)
+- [Sample Nikah Certificate (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-05-SAMPLE-NIKAH-CERTIFICATE.svg)
