@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+  <title id="title">ذمہ داری اور حقیقی تبدیلی کا راستہ</title>
+  <desc id="desc">بدسلوکی کرنے والے شخص کے لیے جواب دہی کی چھ مرحلہ وار یاد دہانی: عمل کا سچ تسلیم کرنا، الزام نہ دینا، نقصان روکنا، متاثرہ افراد کی حفاظت، ماہر پروگرام میں شرکت اور وقت کے ساتھ قابلِ مشاہدہ تبدیلی۔ متاثرہ شخص پر معافی یا تعلق جاری رکھنے کا دباؤ نہ ڈالنے کی تنبیہ بھی شامل ہے۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#dcfce7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="1000" rx="38" fill="url(#bg)"/>
+  <rect x="32" y="32" width="1336" height="936" rx="30" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+  <text x="700" y="105" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="50" font-weight="700" fill="#0f172a">ذمہ داری اور حقیقی تبدیلی کا راستہ</text>
+  <text x="700" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#475569">Change Path Checklist · وعدے نہیں، مسلسل محفوظ عمل</text>
+  <g font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" direction="rtl">
+    <rect x="120" y="205" width="1160" height="90" rx="18" fill="#eff6ff" stroke="#93c5fd" stroke-width="3"/>
+    <circle cx="1210" cy="250" r="28" fill="#1d4ed8"/><text x="1210" y="260" text-anchor="middle" font-size="28" fill="#fff">۱</text>
+    <text x="1145" y="244" text-anchor="end" font-size="29" font-weight="700" fill="#1e3a8a">اپنے عمل کو پوری سچائی سے تسلیم کریں</text>
+    <text x="1145" y="278" text-anchor="end" font-size="21" fill="#1e40af">نقصان کو کم نہ کریں، واقعے کی حقیقت سے نہ بھاگیں۔</text>
+    <rect x="120" y="320" width="1160" height="90" rx="18" fill="#fff7ed" stroke="#fdba74" stroke-width="3"/>
+    <circle cx="1210" cy="365" r="28" fill="#c2410c"/><text x="1210" y="375" text-anchor="middle" font-size="28" fill="#fff">۲</text>
+    <text x="1145" y="359" text-anchor="end" font-size="29" font-weight="700" fill="#9a3412">متاثرہ فرد یا حالات کو الزام نہ دیں</text>
+    <text x="1145" y="393" text-anchor="end" font-size="21" fill="#7c2d12">غصہ، دباؤ، حسد یا ماضی تشدد کا جواز نہیں۔</text>
+    <rect x="120" y="435" width="1160" height="90" rx="18" fill="#fef2f2" stroke="#fca5a5" stroke-width="3"/>
+    <circle cx="1210" cy="480" r="28" fill="#b91c1c"/><text x="1210" y="490" text-anchor="middle" font-size="28" fill="#fff">۳</text>
+    <text x="1145" y="474" text-anchor="end" font-size="29" font-weight="700" fill="#991b1b">نقصان دہ رویّہ روکیں اور حدود مانیں</text>
+    <text x="1145" y="508" text-anchor="end" font-size="21" fill="#7f1d1d">دھمکی، پیچھا، دباؤ یا انتقام سے مکمل اجتناب۔</text>
+    <rect x="120" y="550" width="1160" height="90" rx="18" fill="#ecfeff" stroke="#67e8f9" stroke-width="3"/>
+    <circle cx="1210" cy="595" r="28" fill="#0e7490"/><text x="1210" y="605" text-anchor="middle" font-size="28" fill="#fff">۴</text>
+    <text x="1145" y="589" text-anchor="end" font-size="29" font-weight="700" fill="#155e75">متاثرہ افراد اور بچوں کی حفاظت مقدم رکھیں</text>
+    <text x="1145" y="623" text-anchor="end" font-size="21" fill="#164e63">معافی، ملاقات یا رشتہ جاری رکھنے کا دباؤ نہ ڈالیں۔</text>
+    <rect x="120" y="665" width="1160" height="90" rx="18" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="3"/>
+    <circle cx="1210" cy="710" r="28" fill="#6d28d9"/><text x="1210" y="720" text-anchor="middle" font-size="28" fill="#fff">۵</text>
+    <text x="1145" y="704" text-anchor="end" font-size="29" font-weight="700" fill="#5b21b6">تربیت یافتہ ماہر کے پروگرام میں شریک ہوں</text>
+    <text x="1145" y="738" text-anchor="end" font-size="21" fill="#4c1d95">صرف غصہ نہیں؛ اختیار، کنٹرول اور جواب دہی پر کام کریں۔</text>
+    <rect x="120" y="780" width="1160" height="90" rx="18" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="3"/>
+    <circle cx="1210" cy="825" r="28" fill="#047857"/><text x="1210" y="835" text-anchor="middle" font-size="28" fill="#fff">۶</text>
+    <text x="1145" y="819" text-anchor="end" font-size="29" font-weight="700" fill="#065f46">وقت کے ساتھ تبدیلی کا ثبوت دیں</text>
+    <text x="1145" y="853" text-anchor="end" font-size="21" fill="#064e3b">مسلسل محفوظ رویّہ، حدود کا احترام اور نگرانی قبول کریں۔</text>
+  </g>
+  <rect x="95" y="895" width="1210" height="45" rx="14" fill="#7f1d1d"/>
+  <text x="700" y="926" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="21" font-weight="700" fill="#ffffff">متاثرہ فرد معافی، مصالحت یا رشتہ جاری رکھنے کا پابند نہیں۔ حفاظت مقدم ہے۔</text>
+</svg>
