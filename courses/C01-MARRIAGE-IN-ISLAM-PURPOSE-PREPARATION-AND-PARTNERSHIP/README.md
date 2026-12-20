@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C01
 
-This is the C01 course architecture and manuscript workspace. Chapters 01–09 have initial Urdu-first editorial packages; all scholarly, educational, legal/safeguarding, editorial and publication review gates remain open. Drafting does not imply approval.
+This is the C01 course architecture and manuscript workspace. Chapters 01–10 have initial Urdu-first editorial packages; all scholarly, educational, legal/safeguarding, editorial and publication review gates remain open. Drafting does not imply approval.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the C01 course architecture and manuscript workspace. Chapters 01–09 h
 - Core textbook: *Marriage in Islam: Choosing, Preparing and Building a Faithful Partnership*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 16+ · Prerequisites: A02, A03, B01
-- Status: **Chapters 01–09 initial packages drafted; 3 chapters planned; all review gates open**
+- Status: **Chapters 01–10 initial packages drafted; 2 chapters planned; all review gates open**
 
 ## How to write a chapter here
 
@@ -119,3 +119,20 @@ Chapter 09 — *Premarital Conversations* — now has an initial five-file Urdu-
 - [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
 - [Premarital Conversation Checklist (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-09-PREMARITAL-CONVERSATION-CHECKLIST.svg)
 - [Conversation Outcome Guide (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-09-CONVERSATION-OUTCOME-GUIDE.svg)
+
+
+## Chapter 10 production record — 20 December 2026
+
+Chapter 10 — *Understanding Legal and Religious Responsibilities* — now has an initial five-file Urdu-first editorial package: manuscript, separate teacher answer key, preliminary source register, Mutual Rights and Responsibilities SVG, and Marriage Documents and Protection Checklist SVG. It follows the approved three-topic scope: balanced rights and duties (good treatment, companionship, maintenance/housing, ma'ruf and Qur'an 2:228 as a research lead); civil law alongside religious nikah (registration, wills, inheritance/next-of-kin concepts, and the distinction between mosque records and statutory certificates); and documents/protections (nikah-nama, mahr/conditions, proportionate financial disclosure, safe document handling and qualified support).
+
+Legal content uses an India/Jammu and Kashmir teaching example and is deliberately qualified. The manuscript identifies the Prohibition of Child Marriage Act, 2006 and the removal of the former J&K exclusion effective 31 October 2019; the Special Marriage Act, 1954; the J&K Revenue Department Marriage Certificate service/SOP; the Muslim Personal Law (Shariat) Application Act, 1937; and the J&K Muslim Marriages Registration Act, 1981. Crucially, the India Code text for the 1981 Act includes a commencement-by-Gazette provision and a footnote that it is yet to be enforced. The chapter does not claim that Act is currently in force without a later Gazette notification. The J&K government's described certificate service lists the Special Marriage Act, 1954 as its governing act; this is not generalised to every religious nikah. No inheritance shares, individual marriage-validity determinations or case-specific legal advice are given. Learners are warned not to share identity documents, passwords, PINs or OTPs in public or insecure places. Exercises may use fictional jurisdictions and do not require private disclosures.
+
+All Qur'anic, Hadith and classical fiqh leads remain UNVERIFIED. Current statutory amendments, Gazette commencement notices, local procedures, legal interpretation and application require qualified Jammu and Kashmir family-law review. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, Hadith, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal or publication approval is implied.
+
+### Chapter 10 files
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-10-UNDERSTANDING-LEGAL-AND-RELIGIOUS-RESPONSIBILITIES.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Mutual Rights and Responsibilities (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-10-MUTUAL-RIGHTS-AND-RESPONSIBILITIES.svg)
+- [Marriage Documents and Protection Checklist (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-10-MARRIAGE-DOCUMENTS-AND-PROTECTION-CHECKLIST.svg)
