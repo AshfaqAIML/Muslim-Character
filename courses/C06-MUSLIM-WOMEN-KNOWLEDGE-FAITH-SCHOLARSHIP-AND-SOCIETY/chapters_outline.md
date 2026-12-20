@@ -688,7 +688,7 @@ Why it belongs here: the chapter carries its part's purpose — establish the qu
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (both Chapter 09 visuals are now committed; 18/28 proposed course visuals are committed across the first nine packages).
+- Two original non-depicting SVG visuals as specified above (both Chapter 06 visuals are now committed).
 - Cross-references to preserve: none recorded in this course's architecture.
 - Current production state: manuscript — initial Urdu-first editorial draft committed; source collation — preliminary register committed, all entries UNVERIFIED; scholarly review — not started; educational review — not started; editorial review — not started; publication — not started.
 
@@ -703,7 +703,7 @@ Why it belongs here: the chapter carries its part's purpose — establish the qu
 - Volume assignment: Volume I — Women's Foundations, Rights and Religious Education (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Women's Foundations, Rights and Religious Education (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 13+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first five-file editorial package committed — review pending.
 
 **Educational purpose**
 
@@ -771,9 +771,9 @@ Why it belongs here: the chapter carries its part's purpose — establish the qu
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (both Chapter 07 visuals are now committed).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — initial Urdu-first editorial draft committed; source collation — preliminary register committed, all entries UNVERIFIED; scholarly review — not started; educational review — not started; editorial review — not started; publication — not started.
 
 ---
 
@@ -786,7 +786,7 @@ Why it belongs here: the chapter carries its part's purpose — establish the qu
 - Volume assignment: Volume I — Women's Foundations, Rights and Religious Education (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Women's Foundations, Rights and Religious Education (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 13+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first five-file editorial package committed — review pending.
 
 **Educational purpose**
 
@@ -854,9 +854,9 @@ Why it belongs here: the chapter carries its part's purpose — establish the qu
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (both Chapter 08 visuals are now committed).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — initial Urdu-first editorial draft committed; source collation — preliminary register committed, all entries UNVERIFIED; scholarly review — not started; educational review — not started; editorial review — not started; publication — not started.
 
 ---
 
@@ -871,7 +871,7 @@ Why it belongs here: the chapter carries its part's purpose — establish the qu
 - Volume assignment: Volume II — Women Scholars, Intellectual Heritage and Contemporary Contribution (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Women Scholars, Intellectual Heritage and Contemporary Contribution (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 13+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first five-file editorial package committed — review pending.
 
 **Educational purpose**
 
@@ -939,9 +939,9 @@ Why it belongs here: the chapter carries its part's purpose — family responsib
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (both Chapter 09 visuals are now committed; 18/28 proposed course visuals are committed across the first nine packages).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — initial Urdu-first editorial draft committed; source collation — preliminary register committed, all entries UNVERIFIED; scholarly review — not started; educational review — not started; editorial review — not started; publication — not started.
 
 **Chapter 09 package links**
 - [Urdu-first manuscript](books/VOLUME-02/chapters/CHAPTER-09-MARRIAGE-RIGHTS-AND-FAMILY-RESPONSIBILITIES.md)
