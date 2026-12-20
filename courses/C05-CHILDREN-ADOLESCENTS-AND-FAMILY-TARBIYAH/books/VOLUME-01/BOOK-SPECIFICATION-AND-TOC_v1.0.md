@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–03 have initial five-file Urdu-first packages; Chapters 04–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
+**Status: Initial drafting underway — Chapters 01–04 have initial five-file Urdu-first packages; Chapters 05–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
 
 ## Book Identity
 
@@ -95,7 +95,7 @@ Chapter 01 — *Understanding Childhood and Adolescence* — now has an initial 
 
 The manuscript follows the approved three-topic structure: child's nature (fitrah, temperament differences and age-appropriate expectations); tarbiyah versus control (nurturing growth, self-governance and relationship); and the C05 method (understand, connect, teach, guide; adult self-work; Islamic and developmental knowledge together). It intentionally leaves the detailed stages of human development to Chapter 02 and puberty/religious accountability to Chapter 04. The fitrah report remains UNVERIFIED and no religious quotation appears. Contemporary WHO, UNICEF and Harvard sources are entered as developmental/educational context, not Islamic primary evidence or individual clinical advice. Scholarly, child-development, educational, safeguarding, editorial and accessibility reviews remain open.
 
-**C05 initial drafting progress:** 3/12 five-file chapter packages and 6/24 planned SVG visuals.
+**C05 initial drafting progress:** 4/12 five-file chapter packages and 8/24 planned SVG visuals.
 
 
 ## Initial Drafting Record — Chapter 02 — 20 December 2026
@@ -126,3 +126,18 @@ Chapter 03 — *Teaching Responsibility Gradually* — now has an initial five-f
 The manuscript follows the approved sequence: graduated trust (the Help, Do, Own, Teach ladder and the Anas report as a bounded historical example); the chore and trust ladder (illustrative age-/capacity-sensitive chore matrix, financial learning steps and expanding decision rights); and failure as training (the broken-plate safety response, natural/logical consequences, repair and recovery praise). It distinguishes reasonable family contribution from hazardous/excessive child work and parentification, protects education, rest, play, health and safety, and rejects gendered task assignment. The historical report remains UNVERIFIED pending exact printed-source collation and qualified scholarly review. Contemporary AAP, UNICEF, CFPB and ILO resources are educational/financial-literacy/child-protection context, not Islamic primary evidence or local legal advice. All human review gates remain open.
 
 **C05 initial drafting progress:** 3/12 five-file chapter packages and 6/24 planned SVG visuals.
+
+
+## Initial Drafting Record — Chapter 04 — 20 December 2026
+
+Chapter 04 — *Puberty and Religious Accountability* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-04-PUBERTY-AND-RELIGIOUS-ACCOUNTABILITY.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Puberty Guide for Parents SVG](books/VOLUME-01/chapters/visuals/CHAPTER-04-PUBERTY-GUIDE-FOR-PARENTS.svg)
+- [Milestone Conversation Scripts SVG](books/VOLUME-01/chapters/visuals/CHAPTER-04-MILESTONE-CONVERSATION-SCRIPTS.svg)
+
+The manuscript follows the approved sequence: physical and emotional changes (with individual variation, brain development, privacy and dignity); religious adulthood (fiqh signs, general introduction to salah/fasting/modesty and dignified milestone recognition); and openness supported (parent as askable source, honest answers and a shame-free but sin-aware frame). It includes a parent milestone-conversation kit. It does not publish an individual status calculator or an unqualified age chart. The Hanafi signs/age discussion is recorded as unresolved until the selected classical and Urdu Barelvi/Hanafi printed editions are collated and a qualified scholar approves the chosen wording. Health information is contextual, not diagnosis. Chapter 05 owns detailed menstruation/taharah, and Chapter 06 owns detailed modesty/boundaries. All review gates remain open.
+
+**C05 initial drafting progress:** 4/12 five-file chapter packages and 8/24 planned SVG visuals.
