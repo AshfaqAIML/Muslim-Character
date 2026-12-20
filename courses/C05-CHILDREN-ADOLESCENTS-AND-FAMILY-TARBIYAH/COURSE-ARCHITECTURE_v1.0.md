@@ -1,6 +1,6 @@
 # C05 Course Architecture — v1.0
 
-**Status: planning architecture with initial Chapter 01–09 draft packages.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+**Status: planning architecture with initial Chapter 01–10 draft packages.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
 
 ## Course Identity
 
@@ -12,7 +12,7 @@
 - **Target age:** 13–25 for learner edition; parent edition 18+
 - **Prerequisites:** B05 and B06
 - **Primary discipline:** Youth Tarbiyah and developmental education
-- **Course status:** Initial drafting underway — Chapters 01–09 five-file Urdu-first packages committed; Chapters 10–12 remain outline-only; all human review gates open
+- **Course status:** Initial drafting underway — Chapters 01–10 five-file Urdu-first packages committed; Chapters 11–12 remain outline-only; all human review gates open
 
 ## Course Description
 
@@ -132,3 +132,12 @@ The [Chapter production index](books/VOLUME-01/chapters/README.md) records the i
 ## Chapter 09 implementation note — 20 December 2026
 
 The [Chapter production index](books/VOLUME-01/chapters/README.md) records the initial five-file package. It follows the three approved topics: online risks; family protection system; and digital discernment. The manuscript uses content/contact/conduct as a teaching taxonomy, describes gaming random-reward mechanics without legal or fiqh classification, and presents grooming indicators as warning signs only. It includes family-co-configured settings, a shared media agreement, no-punish reporting, information-verification habits and screen-free rest periods. C05 Chapter 09 is parent/family-facing; D05 owns detailed digital ethics, attention, cyberbullying, online relationships and gaming ethics; C05 Chapter 12 owns detailed safeguarding and reporting response. Qur'an 49:6 remains UNVERIFIED pending printed-source, translation, tafsir and scholar review. Contemporary UNICEF, eSafety, WHO, Ofcom, UNESCO and government references are contextual information, not Islamic evidence or Indian legal advice. The cybercrime portal, 1930 and 112 are recorded with their different purposes; current local/service/legal details require review before publication. All human review gates remain open.
+
+
+## Chapter 10 implementation note — 20 December 2026
+
+The [Chapter production index](books/VOLUME-01/chapters/README.md) records the initial five-file package. The manuscript follows the three approved topics: understanding emotional changes and the parent's calm; keeping communication open through side-by-side conversation and attentive listening; and repairing ordinary relational ruptures through responsibility, apology and an optional reconnect routine. The practical activity is three low-pressure side-by-side conversations during the week.
+
+The text avoids age-deterministic brain claims and does not treat all adolescents as irrational or identical. Withdrawal and privacy are not automatically pathology or rejection; persistent or impairing distress deserves qualified professional attention. Immediate danger, self-harm/suicide concerns, abuse, coercion or exploitation require prompt safety and appropriate referral, not a routine wait-and-talk approach. For India, Tele-MANAS 14416 and emergency 112 are recorded as current service locators subject to publication-time recheck.
+
+The reconnect routine is an optional modern family habit, not a religious ritual. Joint mediation or forced reconciliation is not recommended where abuse, coercion, threats or unsafe power imbalance exist. C05 Chapter 10 remains family/parent-facing; B06 retains detailed emotional literacy and conflict-resolution curricula. Qur'an 17:23–24 and 31:13–19 and the general Hadith source areas remain UNVERIFIED research leads pending printed-source collation and qualified review. All developmental, clinical, scholarly, educational, safeguarding, Urdu/Arabic, editorial and accessibility gates remain open. No scholarly, clinical, legal or publication approval is implied.
