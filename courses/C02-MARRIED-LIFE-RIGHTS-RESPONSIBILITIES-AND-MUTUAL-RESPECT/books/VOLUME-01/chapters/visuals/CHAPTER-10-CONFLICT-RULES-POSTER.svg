@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Conflict Rules Poster</title>
+<desc id="desc">Urdu-first poster describing six practical boundaries for respectful conflict: no insults, curses, contempt, threats, unnecessary exposure of private matters, or coercion; includes a safety-first note.</desc>
+<rect width="1200" height="800" rx="30" fill="#f5f4ef"/>
+<text x="600" y="76" text-anchor="middle" font-size="42" font-family="Noto Sans Arabic, sans-serif" fill="#26384b">اختلاف کے دوران چھ اخلاقی حدود</text>
+<text x="600" y="122" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#66717b">Conflict rules · Respect does not require surrendering safety</text>
+<g font-family="Noto Sans Arabic, sans-serif">
+<rect x="75" y="175" width="500" height="130" rx="18" fill="#f3dfdc" stroke="#a95e55" stroke-width="3"/>
+<circle cx="125" cy="240" r="27" fill="#a95e55"/><text x="125" y="249" text-anchor="middle" font-size="26" fill="#fff">۱</text>
+<text x="500" y="250" text-anchor="end" font-size="32" fill="#633832">گالی اور لعنت نہیں</text>
+<rect x="625" y="175" width="500" height="130" rx="18" fill="#f3dfdc" stroke="#a95e55" stroke-width="3"/>
+<circle cx="675" cy="240" r="27" fill="#a95e55"/><text x="675" y="249" text-anchor="middle" font-size="26" fill="#fff">۲</text>
+<text x="1050" y="250" text-anchor="end" font-size="32" fill="#633832">تحقیر اور تمسخر نہیں</text>
+<rect x="75" y="335" width="500" height="130" rx="18" fill="#f3e9d6" stroke="#b28a4c" stroke-width="3"/>
+<circle cx="125" cy="400" r="27" fill="#b28a4c"/><text x="125" y="409" text-anchor="middle" font-size="26" fill="#fff">۳</text>
+<text x="500" y="410" text-anchor="end" font-size="32" fill="#694d25">دھمکی اور خوف نہیں</text>
+<rect x="625" y="335" width="500" height="130" rx="18" fill="#f3e9d6" stroke="#b28a4c" stroke-width="3"/>
+<circle cx="675" cy="400" r="27" fill="#b28a4c"/><text x="675" y="409" text-anchor="middle" font-size="26" fill="#fff">۴</text>
+<text x="1050" y="410" text-anchor="end" font-size="32" fill="#694d25">نجی راز کی تشہیر نہیں</text>
+<rect x="75" y="495" width="500" height="130" rx="18" fill="#e0e9e4" stroke="#668b78" stroke-width="3"/>
+<circle cx="125" cy="560" r="27" fill="#668b78"/><text x="125" y="569" text-anchor="middle" font-size="26" fill="#fff">۵</text>
+<text x="500" y="570" text-anchor="end" font-size="32" fill="#294b3b">جبر اور کنٹرول نہیں</text>
+<rect x="625" y="495" width="500" height="130" rx="18" fill="#e0e9e4" stroke="#668b78" stroke-width="3"/>
+<circle cx="675" cy="560" r="27" fill="#668b78"/><text x="675" y="569" text-anchor="middle" font-size="26" fill="#fff">۶</text>
+<text x="1050" y="570" text-anchor="end" font-size="32" fill="#294b3b">ذلت کو ہتھیار نہ بنائیں</text>
+</g>
+<rect x="75" y="670" width="1050" height="82" rx="16" fill="#26384b"/>
+<text x="600" y="721" text-anchor="middle" font-size="26" font-family="Noto Sans Arabic, sans-serif" fill="#ffffff">تشدد یا خوف ہو تو ثالثی نہیں؛ پہلے حفاظت اور مدد</text>
+</svg>
