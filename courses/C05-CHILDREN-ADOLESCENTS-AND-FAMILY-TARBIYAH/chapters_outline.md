@@ -434,7 +434,7 @@ The manuscript follows the responsibility ladder, chore/money/decision progressi
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — The Journey Through Childhood (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 13–25 for learner edition; parent edition 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first editorial package drafted 20 December 2026; human review pending.
 
 **Educational purpose**
 
@@ -502,9 +502,19 @@ Why it belongs here: the chapter carries its part's purpose — faith, worship, 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals committed: Puberty Guide for Parents and Milestone Conversation Scripts.
 - Cross-references to preserve: B01 (Teaching character to children).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — initial draft committed; separate teacher answer key — committed; preliminary source register — committed with all religious leads UNVERIFIED; two original accessible SVG drafts — committed; printed-source collation — open; qualified Hanafi/Barelvi scholarly review — open, especially age/sign position; adolescent-health and child-development review — open; safeguarding and family-education review — open; editorial/accessibility review — open; publication — not approved.
+
+**Implementation files — 20 December 2026**
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-04-PUBERTY-AND-RELIGIOUS-ACCOUNTABILITY.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Puberty Guide for Parents SVG](books/VOLUME-01/chapters/visuals/CHAPTER-04-PUBERTY-GUIDE-FOR-PARENTS.svg)
+- [Milestone Conversation Scripts SVG](books/VOLUME-01/chapters/visuals/CHAPTER-04-MILESTONE-CONVERSATION-SCRIPTS.svg)
+
+The manuscript separates medical puberty and fiqh bulugh, uses non-graphic respectful language, and includes a parent–adolescent milestone conversation kit. It does not request public disclosure or calculate an individual's status. Exact Hanafi signs/age must be reconciled using the selected classical and Urdu Barelvi/Hanafi printed sources. Chapter 05 retains detailed menstruation/taharah; Chapter 06 retains detailed modesty/boundaries.
 
 ---
 
