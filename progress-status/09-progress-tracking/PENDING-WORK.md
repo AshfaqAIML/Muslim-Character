@@ -1382,3 +1382,20 @@ The package follows the exact three-topic outline: (1) identity formation and th
 All scholarly/Tafsir, educational/developmental, family/parenting, mental-health, safeguarding, Urdu/Arabic, editorial and SVG accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, educational, safeguarding or publication approval is implied.
 
 **Next C05 task:** Chapter 09 — *Digital Media and Online Risks*. Re-open its exact approved outline, Chapter 08/10 boundaries, C05 architecture, source verification policy, editorial guide and safeguarding policy before drafting.
+
+
+### C05 — Chapter 09 initial editorial package committed — 20 December 2026
+
+Chapter 09 — *Digital Media and Online Risks* — now has an initial five-file Urdu-first package on `main`: manuscript, separate teacher answer key, preliminary source register, Digital Risk Map SVG and Family Media Agreement SVG. C05 initial drafting progress is **9/12 chapter packages and 18/24 planned SVG visuals**. Chapters 10–12 remain outline-only.
+
+The package preserves the exact three-topic outline: (1) online risks across content, contact and conduct, including gaming features, grooming warning signs and recommendation feeds; (2) a co-designed family protection system with settings, agreement and no-punish reporting; and (3) source evaluation, pause-before-share and screen-free reset. The practical application is drafting and signing the family media agreement.
+
+**Cross-course boundaries:** C03 Chapter 12 owns the younger-child media agreement baseline; D05 Chapters 03/04/07/08/09 own detailed social-media conduct/attention, digital addiction, cyberbullying, online relationships and gaming ethics; C05 Chapter 06 owns general privacy/boundaries; Chapter 10 owns broad emotional changes/family communication; Chapter 12 owns detailed safeguarding, grooming response, evidence handling and legal reporting. C05 Chapter 09 is the youth/family protection layer, not a complete digital ethics curriculum or incident-response SOP.
+
+**Source qualifications:** Qur'an 49:6 is a research locator only and remains UNVERIFIED pending selected Mushaf, approved Urdu translation, tafsir/context and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholar review. No Arabic text or word-for-word translation is reproduced. UNICEF, eSafety, WHO, Ofcom, UNESCO and UK Government sources provide contemporary online-safety, privacy, gaming, clinical and media-literacy context, not Islamic proof or Indian legal advice. The India National Cyber Crime Reporting Portal is recorded as a reporting locator; 1930 is for financial cyber fraud and 112 for emergency/police response. Current portal categories, local service operation, online gaming law/rules and institutional duties require qualified India/J&K legal and safeguarding review before publication.
+
+**Safeguarding qualifications:** Grooming signs are warning patterns, not proof or a diagnostic checklist; a young person is never blamed for being targeted. No personal account, password, image, message, contact list or real incident is required. The no-punish reporting rule means listen and protect first, not blanket immunity from later proportionate accountability. Detailed grooming/abuse response and legal reporting remain in C05 Chapter 12 and institutional policy. No explicit material is requested, forwarded or investigated by learners.
+
+All religious/Tafsir, digital safety, educational, safeguarding, India/J&K legal, clinical/gaming, Urdu/Arabic, editorial and accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, educational, safeguarding or publication approval is implied.
+
+**Next C05 task:** Chapter 10 — *Emotional Changes and Family Communication*. Re-open its exact approved outline, C05 Chapter 09/12 boundaries, C05 architecture, source verification policy, editorial guide and safeguarding policy before drafting.
