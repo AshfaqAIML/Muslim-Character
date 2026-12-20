@@ -876,3 +876,13 @@ The package follows the exact outline: (1) emotional needs—being heard, valued
 No Qur'anic or Hadith text is quoted as verified. Qur'an 30:21 and 4:19, relevant Bukhari/Muslim chapters, classical Hanafi works and modern health/relationship research remain research leads only. All entries are **UNVERIFIED** pending selected printed-source collation, approved Urdu translation and tafsir/sharh, exact report identification and grading where applicable, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, and current clinical/psychological review. Educational, safeguarding, Urdu/Arabic, editorial and accessibility gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied.
 
 **Next C02 task:** Chapter 08 — *Intimacy, Privacy and Respect*. Re-open its exact outline and governing course, source, assessment and safeguarding documents before drafting.
+
+## C02 — Chapter 08 initial editorial package — 20 December 2026
+
+C02 Chapter 08 — *Intimacy, Privacy and Respect* — now has an initial five-file package on `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register, Intimacy Dignity Card SVG and Bedroom Covenant Sheet SVG. Initial drafting progress: **8/13 chapter packages and 16/26 planned SVG visuals**.
+
+The package follows the exact outline: (1) intimacy honoured—the garment metaphor, a Hadith research lead about reward in lawful intimacy, and mutual consideration; (2) consideration and dignity—tenderness, careful non-coercive communication about refusal, and protection of bedroom privacy; and (3) modern intrusions—pornography's distorted expectations, phones in the bedroom, comparison and performance pressure. The manuscript is adults-only, non-graphic and Urdu-first. It does not state a simplistic unconditional entitlement or unqualified legal rule about refusal. It distinguishes confidentiality from concealment that would block safety, healthcare or legal protection. The bedroom covenant is optional, private and mutually agreed.
+
+No Qur'anic or Hadith wording is quoted as verified. Qur'an 2:187, 4:19 and 30:21, a relevant Sahih Muslim report, and classical Hanafi references remain **UNVERIFIED** research leads. Printed-source collation, qualified Sunni Hanafi/Ahl-e-Sunnat review of marital rights and excuses, sexual-health and psychological review, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain open. No scholarly, clinical or publication approval is implied. D-03 and D-04 remain curriculum-owner decisions.
+
+**Next C02 task:** Chapter 09 — *Communication and Decision-Making*. Re-open its exact outline and governing course, source, assessment and safeguarding documents before drafting.
