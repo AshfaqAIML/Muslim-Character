@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial draft production.** Chapter 01 has an initial five-file Urdu-first package; Chapters 02–13 remain outlines only. Source collation and all scholarly, educational, safeguarding, language, editorial and accessibility reviews remain pending. Nothing on this page is publication-approved.
 
 ## Book Identity
 
@@ -12,6 +12,17 @@
 - **Volume:** I of 1 — Complete single-volume core textbook
 - **Planned chapters:** 13 (chapters 1–13 of the course outline)
 - **Primary language:** Urdu (Arabic for revealed texts; English supplementary)
+
+## Initial Manuscript Production Status
+
+| Measure | Current status |
+|---|---:|
+| Chapter packages | 1/13 |
+| Original SVG visuals | 2/26 |
+| Source registers | 1/13 |
+| Scholarly and other human reviews | Pending |
+
+Chapter 01 has a manuscript, separate teacher answer key, preliminary source register and two original SVG visuals. Chapter-to-volume assignment remains a proposal under D-03; this status update does not approve the allocation.
 
 ## Purpose and Scope
 
