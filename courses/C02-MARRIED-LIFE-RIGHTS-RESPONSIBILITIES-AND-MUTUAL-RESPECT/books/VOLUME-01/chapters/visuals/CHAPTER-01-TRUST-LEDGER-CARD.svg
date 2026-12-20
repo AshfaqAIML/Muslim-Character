@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+  <title id="title">ازدواجی امانت — تعلق کے چار پہلو</title>
+  <desc id="desc">اردو تعلیمی خاکہ جو ازدواجی تعلق کے جائزے کے چار پہلو دکھاتا ہے: وقت، توجہ، خدمت اور تعاون، اور گفتگو۔ یہ اختیاری تعلیمی سرگرمی ہے، شرعی پیمانہ یا تشخیص نہیں۔</desc>
+  <rect width="1200" height="1500" fill="#f5f2ea"/>
+  <rect x="48" y="48" width="1104" height="1404" rx="34" fill="#fff" stroke="#d8d0c0" stroke-width="3"/>
+  <rect x="48" y="48" width="1104" height="220" rx="34" fill="#263d38"/>
+  <path d="M48 230 H1152 V268 H48 Z" fill="#263d38"/>
+  <text x="600" y="130" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="50" font-weight="700" fill="#fff">ازدواجی امانت</text>
+  <text x="600" y="192" text-anchor="middle" font-family="Noto Naskh Arabic, sans-serif" font-size="27" fill="#e7dfce">تعلق کی دیکھ بھال کے چار پہلو</text>
+  <g font-family="Noto Naskh Arabic, sans-serif">
+    <rect x="110" y="330" width="450" height="260" rx="26" fill="#eaf0e9" stroke="#6f8b73" stroke-width="3"/>
+    <text x="335" y="400" text-anchor="middle" font-size="42" font-weight="700" fill="#31553b">وقت</text>
+    <text x="335" y="465" text-anchor="middle" font-size="26" fill="#2e3a30">ایک دوسرے کے لیے</text>
+    <text x="335" y="510" text-anchor="middle" font-size="26" fill="#2e3a30">حقیقت پسندانہ وقت</text>
+    <text x="335" y="555" text-anchor="middle" font-size="22" fill="#596457">کام اور صحت کا خیال</text>
+    <rect x="640" y="330" width="450" height="260" rx="26" fill="#e9eff6" stroke="#7189a8" stroke-width="3"/>
+    <text x="865" y="400" text-anchor="middle" font-size="42" font-weight="700" fill="#344f70">توجہ</text>
+    <text x="865" y="465" text-anchor="middle" font-size="26" fill="#2d3c4d">بات سننا اور</text>
+    <text x="865" y="510" text-anchor="middle" font-size="26" fill="#2d3c4d">خیریت دریافت کرنا</text>
+    <text x="865" y="555" text-anchor="middle" font-size="22" fill="#5b6877">وقفے کی ضرورت کا احترام</text>
+    <rect x="110" y="640" width="450" height="260" rx="26" fill="#f8eee1" stroke="#c29354" stroke-width="3"/>
+    <text x="335" y="710" text-anchor="middle" font-size="42" font-weight="700" fill="#7a5526">خدمت اور تعاون</text>
+    <text x="335" y="775" text-anchor="middle" font-size="26" fill="#4c3b26">روزمرہ ذمہ داریوں</text>
+    <text x="335" y="820" text-anchor="middle" font-size="26" fill="#4c3b26">میں ممکنہ مدد</text>
+    <text x="335" y="865" text-anchor="middle" font-size="22" fill="#78674e">حالات اور صلاحیت کے مطابق</text>
+    <rect x="640" y="640" width="450" height="260" rx="26" fill="#f6e9e8" stroke="#bd7770" stroke-width="3"/>
+    <text x="865" y="710" text-anchor="middle" font-size="42" font-weight="700" fill="#793d38">گفتگو</text>
+    <text x="865" y="775" text-anchor="middle" font-size="26" fill="#4a302e">واضح اور باعزت</text>
+    <text x="865" y="820" text-anchor="middle" font-size="26" fill="#4a302e">بات چیت</text>
+    <text x="865" y="865" text-anchor="middle" font-size="22" fill="#765b58">اختلاف میں بھی احترام</text>
+    <rect x="110" y="960" width="980" height="245" rx="26" fill="#f3f0e8" stroke="#a99e87" stroke-width="3"/>
+    <text x="600" y="1020" text-anchor="middle" font-size="35" font-weight="700" fill="#4d493e">اپنے آپ سے پوچھیں</text>
+    <text x="1035" y="1080" text-anchor="end" font-size="27" fill="#39372f">• کون سا پہلو مناسب طور پر نبھ رہا ہے؟</text>
+    <text x="1035" y="1130" text-anchor="end" font-size="27" fill="#39372f">• کہاں بہتری کی گنجائش ہے؟</text>
+    <text x="1035" y="1180" text-anchor="end" font-size="27" fill="#39372f">• ایک چھوٹا قابلِ عمل قدم کیا ہو سکتا ہے؟</text>
+    <rect x="110" y="1260" width="980" height="125" rx="22" fill="#263d38"/>
+    <text x="600" y="1310" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">یہ جدید تعلیمی سرگرمی ہے، شرعی پیمانہ یا تشخیص نہیں۔</text>
+    <text x="600" y="1355" text-anchor="middle" font-size="22" fill="#e7dfce">اسے الزام، نمبر دینے یا کنٹرول کے لیے استعمال نہ کریں۔</text>
+  </g>
+</svg>
