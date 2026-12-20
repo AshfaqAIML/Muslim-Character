@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">Monthly Review Agenda</title>
+<desc id="desc">Urdu-first printable agenda for an optional monthly marital check-in, with appreciation, one concern, upcoming responsibilities, shared decisions and follow-up.</desc>
+<rect width="1200" height="820" rx="28" fill="#f7f4ed"/>
+<text x="600" y="72" text-anchor="middle" font-size="40" font-family="Noto Sans Arabic, sans-serif" fill="#26384b">ماہانہ جائزے کا ایجنڈا</text>
+<text x="600" y="115" text-anchor="middle" font-size="22" fill="#5b6875">اختیاری عملی نشست · وقت اور ترتیب حالات کے مطابق</text>
+<g font-family="Noto Sans Arabic, sans-serif" fill="#26384b">
+<rect x="85" y="155" width="1030" height="85" rx="15" fill="#dcebe4" stroke="#648a76" stroke-width="2"/>
+<text x="1065" y="207" text-anchor="end" font-size="29">۱۔ گزشتہ ماہ کی اچھی باتیں</text>
+<rect x="85" y="260" width="1030" height="85" rx="15" fill="#e4e8f4" stroke="#7884aa" stroke-width="2"/>
+<text x="1065" y="312" text-anchor="end" font-size="29">۲۔ ایک مشکل معاملہ، الزام کے بغیر</text>
+<rect x="85" y="365" width="1030" height="85" rx="15" fill="#f2e5d9" stroke="#b18460" stroke-width="2"/>
+<text x="1065" y="417" text-anchor="end" font-size="29">۳۔ آنے والی ذمہ داریاں اور ضروریات</text>
+<rect x="85" y="470" width="1030" height="85" rx="15" fill="#dcebe4" stroke="#648a76" stroke-width="2"/>
+<text x="1065" y="522" text-anchor="end" font-size="29">۴۔ اگلے ماہ کے دو یا تین فیصلے</text>
+<rect x="85" y="575" width="1030" height="85" rx="15" fill="#e4e8f4" stroke="#7884aa" stroke-width="2"/>
+<text x="1065" y="627" text-anchor="end" font-size="29">۵۔ ذمہ دار فرد، وسائل اور جائزے کی تاریخ</text>
+<rect x="85" y="680" width="1030" height="85" rx="15" fill="#26384b"/>
+<text x="1065" y="733" text-anchor="end" font-size="27" fill="#ffffff">اختلاف باقی ہو تو اسے دیانت داری سے درج کریں</text>
+</g>
+</svg>
