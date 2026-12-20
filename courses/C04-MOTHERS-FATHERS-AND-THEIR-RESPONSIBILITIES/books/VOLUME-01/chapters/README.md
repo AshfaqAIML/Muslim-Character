@@ -14,12 +14,20 @@
 | 04 | [Maternal Care and Child Development](CHAPTER-04-MATERNAL-CARE-AND-CHILD-DEVELOPMENT.md) | 5 files | 2 |
 | 05 | [Fatherhood, Presence and Emotional Support](CHAPTER-05-FATHERHOOD-PRESENCE-AND-EMOTIONAL-SUPPORT.md) | 5 files | 2 |
 | 06 | [Financial Provision and Household Responsibility](CHAPTER-06-FINANCIAL-PROVISION-AND-HOUSEHOLD-RESPONSIBILITY.md) | 5 files | 2 |
-| 07 | [Shared Educational Responsibility](../chapter-outlines/CHAPTER-07-OUTLINE.md) | Planned | 0 |
+| 07 | [Shared Educational Responsibility](CHAPTER-07-SHARED-EDUCATIONAL-RESPONSIBILITY.md) | 5 files | 2 |
 | 08 | [Family Decision-Making](../chapter-outlines/CHAPTER-08-OUTLINE.md) | Planned | 0 |
 | 09 | [Supporting Children Through Difficulties](../chapter-outlines/CHAPTER-09-OUTLINE.md) | Planned | 0 |
 | 10 | [Parenting During Family Separation](../chapter-outlines/CHAPTER-10-OUTLINE.md) | Planned | 0 |
 | 11 | [Care for Elderly Parents](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Planned | 0 |
 | 12 | [Building a Compassionate Family Culture](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Planned | 0 |
+
+## Chapter 07 files
+
+- [Urdu-first manuscript](CHAPTER-07-SHARED-EDUCATIONAL-RESPONSIBILITY.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Teaching Roles Matrix SVG](visuals/CHAPTER-07-TEACHING-ROLES-MATRIX.svg)
+- [Family Halaqah Guide SVG](visuals/CHAPTER-07-FAMILY-HALAQAH-GUIDE.svg)
 
 ## Chapter 06 files
 
@@ -71,9 +79,9 @@
 
 ## Progress
 
-- C04 overall: **6/12 initial chapter packages; 12/24 planned SVG visuals.**
+- C04 overall: **7/12 initial chapter packages; 14/24 planned SVG visuals.**
 - Volume I: **6/12 initial chapter packages; 12/24 planned SVG visuals.**
-- Chapters 07–12 remain at outline stage.
+- Chapters 08–12 remain at outline stage.
 - All religious entries remain **UNVERIFIED**. Selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review remain open.
 - Educational/family, child-rights/safeguarding, Urdu/Arabic proofreading, editorial, RTL/layout and SVG accessibility reviews remain open.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
@@ -124,3 +132,14 @@
 - No universal budget percentage, emergency-fund amount, investment scheme, return or insurance/takaful product is recommended.
 - The will-planning starter is a checklist, not a will form, legal opinion or inheritance calculator. J&K succession law and personal-law application require qualified local review.
 
+
+
+### Chapter 07 scope notes
+
+- The teaching-role matrix is a flexible planning aid, not a fixed gender division or a legal/fiqh allocation of duties.
+- Parents' own learning and honest source-checking are included; uncertainty must not be filled with invented religious answers.
+- Sahih Muslim 2699a concerns a mosque gathering in its report context; it is not presented as prescribing a home halaqah format.
+- The family halaqah is optional and adaptable, not a required ritual, fixed duration or uniform weekly schedule.
+- C03 owns the child's developmental and age/stage learning journey; C04 Chapter 07 owns the parent-facing role-sharing and school partnership.
+- NCF-SE 2023 and RTE 2009 are contextual Indian education references; legal applicability, school-category exceptions and current rules require professional review.
+- No public exercise should collect a child's private grades, family conflict, disability information or identifiable school records.
