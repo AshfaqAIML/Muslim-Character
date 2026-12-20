@@ -783,3 +783,16 @@ Initial five-file package committed for *Discipline Without Humiliation*. Before
 - Complete Urdu/Arabic proofreading, RTL layout, accessible contrast and SVG validation. Keep D-03 and D-04 open until curriculum-owner decision.
 
 All religious entries remain UNVERIFIED. No fiqh ruling, clinical conclusion, legal conclusion, safeguarding approval or publication clearance may be represented as verified without documented human review.
+
+
+## C03 — Chapter 11 initial editorial package — 20 December 2026
+
+C03 Chapter 11 — *Communication and Listening* — now has an initial five-file Urdu-first package on \`main\`: manuscript, separate teacher answer key, preliminary source register, Listening Skills Card SVG and No-Explosion Promise Certificate SVG. Initial drafting progress: **11/17 chapter packages and 22/34 planned SVG visuals** (Volume I: 6/6 chapters and 12/12 visuals; Volume II: 5/6 chapters and 10/12 visuals).
+
+The package follows the exact three-topic outline: (1) the listening parent — eye-level/full attention, feelings heard before advice and a proposed fifteen-minute daily one-to-one routine; (2) age-adjusted conversation — honouring younger children's stories, exploring middle-years questions and consulting pre-teens; and (3) keeping channels open — a no-explosion promise, natural low-pressure car/kitchen conversations and an optional bedtime heart-check. The fifteen-minute target is identified as an adaptable educational routine, not a universal scientific minimum. Eye contact is not required; accessible communication, disability and neurodiversity are respected. The no-explosion promise is not an absolute secrecy or no-consequences promise; immediate safety and appropriate support take priority.
+
+Religious research leads include Qur'an 3:159, 31:13–19, 20:44 and 17:53, plus Bukhari 6136 and 6038. Their original context and limitations are recorded; no Arabic or translation is quoted as verified. All religious items remain **UNVERIFIED** pending selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat review. Contemporary research leads include AAP HealthyChildren communication guidance and UNICEF guidance on difficult conversations; these are educational/health resources, not religious authorities.
+
+Educational/child-development, safeguarding, local support/reporting, Urdu/Arabic, editorial and accessibility reviews remain open. The chapter does not replace speech-language, hearing, developmental, mental-health, medical or safeguarding support. No learner should be pressured to disclose private experiences. No scholarly, clinical, legal or publication approval is implied.
+
+**Next C03 task:** Chapter 12 — *Physical Safety and Digital Protection*. Re-open its exact approved outline and course/source/assessment/safeguarding documents before drafting.
