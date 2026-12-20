@@ -694,3 +694,20 @@ Initial five-file package committed for *Infancy and Early Childhood*. Before an
 - Complete educational, Urdu/Arabic proofreading, editorial and accessibility review; validate right-to-left layout and both SVGs. Keep D-03 and D-04 open until curriculum-owner decision.
 
 All religious entries remain UNVERIFIED. No religious quotation, fiqh ruling, medical recommendation, developmental diagnosis, scholarly approval or publication status may be represented as verified without documented human review. Chapter 06 retains the detailed emotional-security, separation/fears and play-as-language material.
+
+
+## C03 — Chapter 06 review and source-verification work — 20 December 2026
+
+Initial five-file package committed for *Attachment, Care and Emotional Security*. Before any chapter is treated as reviewed or publication-ready:
+
+- Verify Sahih al-Bukhari 3371 and 5017, and Sahih Muslim 2318a if retained, in the selected printed editions: narrator, complete Arabic wording, kitab/bab, edition-specific numbering, translation, variants, grading where applicable, classical sharh and exact educational use. Obtain qualified Sunni Hanafi/Ahl-e-Sunnat review. Do not prescribe fixed numbers, guarantee outcomes or call a child-specific practice obligatory without evidence.
+- Review the chapter's language on emotional security, naming feelings, co-regulation, repair after conflict and consistency among caregivers with a qualified child-development/psychological reviewer. Do not diagnose attachment styles or imply that one missed interaction causes lasting harm.
+- Obtain clinical review of night fears, nightmares, night-terror distinctions, persistent anxiety and referral wording. Keep the chapter non-diagnostic and preserve the distinction between reassurance, spiritual comfort and professional care.
+- Review nursery transition guidance with a child-development and safeguarding specialist; assess caregiver trustworthiness, handover practices, child distress, accessible adjustments and family circumstances. Never tell caregivers to ignore evidence of unsafe childcare.
+- Review sibling-transition guidance for developmental appropriateness; ensure the older child is not made responsible for the baby or forced into affection.
+- Review WHO/UNICEF/World Bank Nurturing Care Framework (2018), Harvard serve-and-return resource, CDC emotion coaching (updated 30 April 2026), AAP/HealthyChildren separation, nursery and night-fears guidance, and WHO under-five sedentary/screen/play guidance (2019). Check their latest versions, source populations, evidence strength and applicability in India. Preserve the WHO under-five age scope; do not extend age-specific screen limits automatically to ages 5–6.
+- **YE-02 dependency:** its current README, placeholder edition specification and consolidated outline state no commissioned specification, manuscript or chapter list exists. Do not add a specific story, chapter number or fictional dialogue to C03. Revisit the cross-reference only after a qualified YE-02 specification and source-reviewed materials exist.
+- Complete safeguarding review of child disclosures, body boundaries, forced affection, family conflict and privacy. Do not normalize abuse or recommend reconciliation/return to an unsafe caregiver.
+- Complete qualified educational, Urdu/Arabic proofreading, editorial and accessibility review; validate RTL layout and both SVGs. Keep D-03 and D-04 open until curriculum-owner decision.
+
+All religious entries remain UNVERIFIED. No religious quotation, fiqh ruling, medical/psychological diagnosis, treatment recommendation, scholarly approval or publication status may be represented as verified without documented human review.
