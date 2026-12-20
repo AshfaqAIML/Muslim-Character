@@ -10,7 +10,7 @@
 | Chapter | Official title | Initial package | SVG visuals |
 |---:|---|---:|---:|
 | 01 | [Understanding Childhood and Adolescence](CHAPTER-01-UNDERSTANDING-CHILDHOOD-AND-ADOLESCENCE.md) | 5 files | 2 |
-| 02 | [The Stages of Human Development](../chapter-outlines/CHAPTER-02-OUTLINE.md) | Outline only | 0 |
+| 02 | [The Stages of Human Development](CHAPTER-02-THE-STAGES-OF-HUMAN-DEVELOPMENT.md) | 5 files | 2 |
 | 03 | [Teaching Responsibility Gradually](../chapter-outlines/CHAPTER-03-OUTLINE.md) | Outline only | 0 |
 | 04 | [Puberty and Religious Accountability](../chapter-outlines/CHAPTER-04-OUTLINE.md) | Outline only | 0 |
 | 05 | [Personal Hygiene and Taharah](../chapter-outlines/CHAPTER-05-OUTLINE.md) | Outline only | 0 |
@@ -22,7 +22,7 @@
 | 11 | [Preparing Young People for Adulthood](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Outline only | 0 |
 | 12 | [Safeguarding and Responding to Abuse](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Outline only | 0 |
 
-**Initial production progress:** 1/12 chapter packages and 2/24 planned SVG visuals.
+**Initial production progress:** 2/12 chapter packages and 4/24 planned SVG visuals.
 
 ## Chapter 01 files
 
@@ -50,3 +50,21 @@
 - Safeguarding and accessibility review: OPEN.
 - Urdu/Arabic proofing and editorial review: OPEN.
 - Publication approval: NOT GRANTED.
+
+
+## Chapter 02 files
+
+- [Urdu-first manuscript](CHAPTER-02-THE-STAGES-OF-HUMAN-DEVELOPMENT.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Development Timeline SVG](visuals/CHAPTER-02-DEVELOPMENT-TIMELINE.svg)
+- [Style-Shift Planner SVG](visuals/CHAPTER-02-STYLE-SHIFT-PLANNER.svg)
+
+## Chapter 02 scope notes
+
+- Stage bands are indicative and overlapping; they are not diagnostic milestones or legal/fiqh cut-offs.
+- Infancy/toddlerhood, early childhood, middle childhood, adolescence and young adulthood are mapped to their general needs; no single parenting approach is fixed to a birthday.
+- The Director, Coach, Consultant and Partner model is a flexible educational metaphor.
+- The seven/ten prayer-training report remains UNVERIFIED. The manuscript distinguishes prayer instruction from taklif, does not quote the report and does not give a physical-punishment procedure.
+- Chapter 04 retains puberty and detailed religious accountability; Chapter 03 retains graduated chore/trust ladders.
+- WHO, UNICEF and CDC resources are developmental/educational context, not religious proof or individual diagnosis.
