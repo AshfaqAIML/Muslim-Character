@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="svgtitle svgdesc">
+  <title id="svgtitle">حلال پیشہ منتخب کرنے کا رہنما</title>
+  <desc id="svgdesc">ایک اصل تعلیمی خاکہ جس میں پیشہ منتخب کرنے کے چار سوال دکھائے گئے ہیں: صلاحیت اور مہارت، لوگوں کی ضرورت، امانت اور حلال حدود، اور سیکھنے و ترقی کا راستہ۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1f5f9"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="center" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#134e4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="36" fill="url(#bg)"/>
+  <rect x="34" y="34" width="1132" height="732" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+  <text x="600" y="105" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="42" font-weight="700" fill="#0f172a">حلال پیشہ منتخب کرنے کا رہنما</text>
+  <text x="600" y="150" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="23" fill="#475569">تنخواہ کے ساتھ صلاحیت، امانت اور خدمت کو بھی معیار بنائیں</text>
+  <path d="M600 385 L600 285 M600 515 L600 615 M490 450 L300 450 M710 450 L900 450" stroke="#94a3b8" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="600" cy="450" r="116" fill="url(#center)" stroke="#0f172a" stroke-width="4"/>
+  <text x="600" y="432" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="34" font-weight="700" fill="#ffffff">مفید اور</text>
+  <text x="600" y="478" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="34" font-weight="700" fill="#ffffff">حلال کام</text>
+  <g>
+    <rect x="390" y="190" width="420" height="112" rx="22" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <circle cx="432" cy="246" r="25" fill="#2563eb"/>
+    <text x="432" y="255" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#fff">1</text>
+    <text x="610" y="238" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="30" font-weight="700" fill="#1e3a8a">صلاحیت اور مہارت</text>
+    <text x="610" y="274" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="20" fill="#1e40af">میں کیا سیکھ سکتا ہوں؟</text>
+  </g>
+  <g>
+    <rect x="390" y="590" width="420" height="112" rx="22" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+    <circle cx="432" cy="646" r="25" fill="#16a34a"/>
+    <text x="432" y="655" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#fff">2</text>
+    <text x="610" y="638" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="30" font-weight="700" fill="#14532d">لوگوں کی ضرورت</text>
+    <text x="610" y="674" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="20" fill="#166534">میرا کام کس کو فائدہ دے گا؟</text>
+  </g>
+  <g>
+    <rect x="70" y="365" width="350" height="170" rx="22" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+    <circle cx="112" cy="407" r="25" fill="#d97706"/>
+    <text x="112" y="416" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#fff">3</text>
+    <text x="255" y="455" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="29" font-weight="700" fill="#78350f">امانت اور حدود</text>
+    <text x="255" y="495" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="20" fill="#92400e">کیا طریقہ دیانت دار ہے؟</text>
+  </g>
+  <g>
+    <rect x="780" y="365" width="350" height="170" rx="22" fill="#f3e8ff" stroke="#9333ea" stroke-width="3"/>
+    <circle cx="822" cy="407" r="25" fill="#9333ea"/>
+    <text x="822" y="416" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#fff">4</text>
+    <text x="965" y="455" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="29" font-weight="700" fill="#581c87">سیکھنے کا راستہ</text>
+    <text x="965" y="495" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="20" fill="#6b21a8">اگلا عملی قدم کیا ہے؟</text>
+  </g>
+  <text x="600" y="735" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="18" fill="#64748b">یہ تدریسی خاکہ ہے، کسی پیشے کے شرعی حکم یا کامیابی کی ضمانت نہیں۔</text>
+</svg>
