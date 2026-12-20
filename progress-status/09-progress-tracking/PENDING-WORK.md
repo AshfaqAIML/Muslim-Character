@@ -1309,4 +1309,29 @@ Contemporary sources include WHO, HHS Office of Population Affairs, NHS, Mayo Cl
 
 **C05 initial drafting progress:** 4/12 five-file chapter packages and 8/24 planned SVG visuals committed.
 
-**Next C05 drafting task:** Chapter 05 — *Personal Hygiene and Taharah*. Re-open the exact outline and source verification policy, plus the C05 architecture, Chapter 04/06 boundaries, editorial guide and safeguarding policy. Keep detailed menstruation, purification and related fiqh in its approved scope; verify every ruling against selected printed Hanafi/Barelvi sources and qualified specialist review. Do not solicit private bodily disclosures in group work.
+
+
+
+## C05 — Chapter 05 initial editorial package — 20 December 2026
+
+### Chapter 05 production record — 20 December 2026
+
+Chapter 05 — *Personal Hygiene and Taharah* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/CHAPTER-05-PERSONAL-HYGIENE-AND-TAHARAH.md)
+- [Separate teacher answer key](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Puberty Taharah Card SVG](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/visuals/CHAPTER-05-PUBERTY-TAHARAH-CARD.svg)
+- [Personal Hygiene Checklist SVG](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/visuals/CHAPTER-05-PERSONAL-HYGIENE-CHECKLIST.svg)
+
+The chapter follows the approved topics: taharah after puberty (ghusl causes, wudu maintenance through school days and common purity questions); hygiene habits (daily routine, sweat/skin changes, menstrual hygiene, mosque and gym essentials); and dignity maintained (plain answers, no mocking, same-gender guidance where appropriate). The practical task is a private co-created hygiene checklist for home and school.
+
+**Critical fiqh qualification:** The manuscript provides only a high-level introduction to commonly taught Hanafi ghusl causes and three faraid. The detailed ghusl procedure/conditions, wudu nullifiers, hayd/nifas/istihadah timing, discharge, irregular bleeding, clothing purity and qada issues remain **UNVERIFIED** pending selected printed-source collation — especially *Bahar-e-Shariat*, *Fatawa Ridawiyyah*, *Al-Fatawa al-Hindiyyah*, *Al-Durr al-Mukhtar*, *Radd al-Muhtar* and *Maraqi al-Falah* — plus qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholar approval. Search-extracted text from a digital *Bahar-e-Shariat* copy is recorded only as a locator; the selected printed project edition and page citations have not been confirmed. No personal calendar/fiqh calculator is published. Hadith leads Sahih Muslim 223 and 257a and Qur'anic leads al-Ma'idah 5:6 and al-Baqarah 2:222 remain UNVERIFIED.
+
+**Health and hygiene context:** WHO, Government of India/NHM menstrual-hygiene guidance, UNICEF and NHS sources support information, affordable product access, sanitation, privacy, safe product care, appropriate disposal and clinical referral. These are not Islamic legal evidence or individual medical diagnosis. Menstrual products are chosen according to comfort, access and product instructions; reusable material needs thorough washing and complete drying. No learner is asked to disclose menstrual dates, discharge, ghusl causes or personal impurity experiences in public. Severe pain, heavy bleeding or persistent unusual symptoms should be referred to a qualified clinician.
+
+Qualified religious, Hadith, medical/adolescent-health, school hygiene, safeguarding, educational, Urdu/Arabic, editorial and SVG accessibility reviews remain open. No scholarly, medical, legal, educational, safeguarding or publication approval is implied.
+
+**C05 initial drafting progress:** 5/12 five-file chapter packages and 10/24 planned SVG visuals committed.
+
+**Next C05 drafting task:** Chapter 06 — *Modesty, Privacy and Boundaries*. Re-open the exact outline, Chapter 04/05 boundaries, the C05 architecture, source verification policy, editorial guide and safeguarding policy. Preserve dignity and reciprocal treatment; detailed relationship guidance should be age-appropriate and must not expose learner private information.
