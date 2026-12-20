@@ -9,9 +9,9 @@
 - **Volume:** III
 - **Chapter Number:** 17
 - **Target Learner:** Prospective parents and parents
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file editorial package committed — review gates pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial five-file Urdu-first editorial package committed on 20 December 2026.** The manuscript, separate teacher answer key, preliminary source register and two accessible SVG visuals are present. All religious source leads remain UNVERIFIED; no scholarly, educational, safeguarding or publication approval is implied.
 
 ## Chapter Purpose
 
@@ -74,8 +74,8 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 ## Visual Resources
 
-- Release milestones checklist
-- Blessing card
+- Release milestones roadmap with a family blessing-card section
+- Life-skills checklist
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
@@ -89,12 +89,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first manuscript committed
+- Separate teacher answer key: Committed
+- Preliminary source register: Committed; all religious entries remain UNVERIFIED
+- Visual 1: Release milestones roadmap and family blessing-card section SVG committed
+- Visual 2: Life-skills checklist SVG committed
+- Selected printed-source collation: Not started
+- Qualified scholarly review: Pending
+- Educational and developmental review: Pending
+- Safeguarding, Urdu/Arabic, editorial and accessibility review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
@@ -102,3 +106,20 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Initial editorial package — 20 December 2026
+
+The initial five-file package is committed on main:
+
+- [Urdu-first manuscript](../chapters/CHAPTER-17-RAISING-RESPONSIBLE-AND-INDEPENDENT-ADULTS.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-17-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-17-SOURCE-REGISTER.md)
+- [Release milestones and family blessing-card SVG](../chapters/visuals/CHAPTER-17-ADULT-READINESS-MILESTONES.svg)
+- [Life-skills checklist SVG](../chapters/visuals/CHAPTER-17-LIFE-SKILLS-CHECKLIST.svg)
+
+The package preserves the outline's three topics: (1) prepare the release through counsel, life-skills practice and basic financial literacy; (2) transfer responsibility from parental rules to the young adult's self-governance while parents become consultants and offer a voluntary family blessing; and (3) keep the relationship open through respectful return-home understandings and lifelong care. The chapter treats readiness as capacity- and circumstance-sensitive, not a fixed age or a requirement to leave home, marry, become financially independent immediately or have children. Its family blessing card invites personal wording and does not supply an invented transmitted du'a or prescribed ceremony.
+
+Cross-course boundaries are recorded: C05 Chapter 11 owns the learner-facing preparation and life-skills education; B05 Chapters 10 and 12 own the young person's self-accountability and broad adulthood readiness plan; D07 owns detailed Islamic finance; C03 Ch14 informs an individualised, strengths-based approach. C03 Ch17 remains parent-facing and addresses the parent's transfer of responsibility and continuing relationship. Religious references remain UNVERIFIED; no Arabic Qur'anic text, translation, specific Hadith or prescribed du'a is quoted. The source register includes Indian emerging-adult research, current RBI financial-education material and limited international autonomy-support studies with population and transferability caveats.
+
+Initial C03 drafting progress is **17/17 chapter packages and 34/34 planned SVG visuals** (Volume I 6/6 packages and 12/12 SVGs; Volume II 6/6 and 12/12; Volume III 5/5 and 10/10). This is completion of initial drafting only. Selected printed-source collation, qualified Sunni Hanafi/Ahl-e-Sunnat review, developmental/family, financial-education, health/disability, safeguarding, Urdu/Arabic, editorial and accessibility review remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, financial, safeguarding or publication approval is implied.
