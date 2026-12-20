@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="900" viewBox="0 0 1300 900" role="img" aria-labelledby="title desc">
+<title id="title">Blended Family Guide</title>
+<desc id="desc">Urdu-first guide to building a respectful step-family: give children time, respect existing relationships, clarify adult roles and boundaries, keep sibling treatment fair, coordinate safely with co-parents, and protect each child's wellbeing.</desc>
+<rect width="1300" height="900" rx="30" fill="#f6f5ef"/>
+<text x="650" y="70" text-anchor="middle" font-size="42" font-family="Noto Sans Arabic, sans-serif" fill="#26384b">نئے خاندان کی تعمیر: رہنما اصول</text>
+<text x="650" y="112" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#68737d">Blended family guide · Every child needs time, dignity and safety</text>
+<g font-family="Noto Sans Arabic, sans-serif">
+<rect x="85" y="155" width="1130" height="110" rx="18" fill="#e0eae4" stroke="#668a77" stroke-width="3"/>
+<circle cx="150" cy="210" r="28" fill="#668a77"/><text x="150" y="220" text-anchor="middle" font-size="25" fill="#fff">۱</text>
+<text x="1145" y="220" text-anchor="end" font-size="30" fill="#294b3b">بچے کو نئے تعلق کے لیے وقت دیں</text>
+<rect x="85" y="290" width="1130" height="110" rx="18" fill="#e3e8f3" stroke="#7785ab" stroke-width="3"/>
+<circle cx="150" cy="345" r="28" fill="#7785ab"/><text x="150" y="355" text-anchor="middle" font-size="25" fill="#fff">۲</text>
+<text x="1145" y="355" text-anchor="end" font-size="30" fill="#343f64">پہلے سے موجود محفوظ رشتوں کا احترام</text>
+<rect x="85" y="425" width="1130" height="110" rx="18" fill="#f3e8d5" stroke="#b18a4b" stroke-width="3"/>
+<circle cx="150" cy="480" r="28" fill="#b18a4b"/><text x="150" y="490" text-anchor="middle" font-size="25" fill="#fff">۳</text>
+<text x="1145" y="490" text-anchor="end" font-size="30" fill="#654c25">کردار، نظم و ضبط اور حدود واضح رکھیں</text>
+<rect x="85" y="560" width="1130" height="110" rx="18" fill="#e0eae4" stroke="#668a77" stroke-width="3"/>
+<circle cx="150" cy="615" r="28" fill="#668a77"/><text x="150" y="625" text-anchor="middle" font-size="25" fill="#fff">۴</text>
+<text x="1145" y="625" text-anchor="end" font-size="30" fill="#294b3b">ہر بچے کے ساتھ انصاف اور مستقل مزاجی</text>
+<rect x="85" y="695" width="1130" height="110" rx="18" fill="#e3e8f3" stroke="#7785ab" stroke-width="3"/>
+<circle cx="150" cy="750" r="28" fill="#7785ab"/><text x="150" y="760" text-anchor="middle" font-size="25" fill="#fff">۵</text>
+<text x="1145" y="760" text-anchor="end" font-size="30" fill="#343f64">محفوظ co-parenting اور بچے کی فلاح مقدم</text>
+<text x="650" y="855" text-anchor="middle" font-size="20" fill="#6a747d">فقہی/قانونی سوالات: نسب، محرمیت، وراثت اور ولایت — اہلِ علم/قانون سے تصدیق کریں۔</text>
+</g>
+</svg>
