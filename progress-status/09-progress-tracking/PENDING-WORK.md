@@ -665,3 +665,17 @@ Initial five-file package committed for *Preparing for Parenthood*. Before any c
 - Keep D-03 (chapter-to-volume allocation) and D-04 (parts grouping) open until curriculum-owner decision.
 
 All religious entries remain UNVERIFIED. No religious quotation, grading, medical advice, scholarly approval or publication status may be represented as verified without documented human review.
+
+
+## C03 — Chapter 04 review and source-verification work — 20 December 2026
+
+Initial five-file package committed for *Spiritual Environment of the Home*. Before any chapter is treated as reviewed or publication-ready:
+
+- Collate Qur'an 20:132, 66:6, 62:9–10 and 25:74 against the selected printed Mushaf, Kanz-ul-Iman and relevant tafsir. Confirm that claims match the specific verse context and obtain qualified Hanafi interpretation review.
+- Verify Sahih Muslim 780, Bukhari 6324 and Bukhari 6018 in the selected printed editions: Arabic text, narrator, collection, book/chapter, edition-specific numbering, translation and classical commentary. Record any variant or caveat; no page or edition may be guessed.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat review of household recitation, home prayer, family dua routines and Friday boundaries. Do not present the proposed prayer area, bedtime rhythm, family Friday activities or group-dua format as obligatory without verified evidence and scholarly approval.
+- Review the AAP 2026 digital ecosystems policy and current family-media resources; review WHO under-five movement/sedentary behaviour/sleep guidance and obtain local paediatric/child-development review before using age-specific recommendations.
+- Complete safeguarding review of guest interactions, child bodily boundaries, privacy, photographs, room safety and family screen rules; ensure a child is not forced into physical contact or religious participation.
+- Complete educational, Urdu/Arabic, editorial and accessibility review, including RTL layout and SVG checks. Keep D-03 and D-04 open until curriculum-owner decision.
+
+All religious entries remain UNVERIFIED. No religious quotation, fiqh ruling, medical recommendation, scholarly approval or publication status may be represented as verified without documented human review.
