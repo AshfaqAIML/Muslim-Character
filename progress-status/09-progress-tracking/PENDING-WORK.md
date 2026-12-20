@@ -1,3 +1,25 @@
+### C07 — Chapter 11 initial editorial package — 20 December 2026
+
+## Chapter 11 production record — 20 December 2026
+
+Chapter 11 — *Brotherhood, Friendship and Community Service* — now has an initial five-file Urdu-first editorial package in the proposed Volume I workspace: manuscript, separate teacher answer key, preliminary source and verification register, Brotherhood Rights Card SVG and Circle Starter Guide SVG. C07 progress is **11/13 initial chapter packages, 11/13 source registers and 22/26 planned SVG visuals**. Chapters 12–13 remain outline-only.
+
+The package follows the approved three-topic scope: (1) brotherhood rights — six rights of meeting, practical help at need and honest counsel; (2) the men's circle — voluntary weekly halaqah, activity fellowship and a consent-based accountability pair; and (3) community service — a permission-based mosque rota, safeguarded mentoring for boys without a father's day-to-day presence, and safe emergency preparedness. The practical application is to join or plan a weekly men's halaqah and take one appropriate service role; learners without access to a local circle may complete a fictional or supervised low-risk plan.
+
+**Hadith-numbering qualification:** the manuscript uses the six-right wording identified as Sahih Muslim 2162b (Book 39, Hadith 6) and records the adjacent five-right wording at 2162a separately. It does not merge the two texts. Sahih al-Bukhari 2442, Sahih Muslim 2585 and 2699a, and Sahih al-Bukhari 57 are provisional research locators. All Hadith wording, editions, numbering, translation and commentary remain UNVERIFIED pending print-edition collation and qualified review.
+
+**Safeguarding and practical boundaries:** a weekly halaqah and accountability pair are educational options, not new obligatory rituals or systems for surveillance. Participation and reflection are voluntary; no passwords, private disclosures or payment are required. Mentoring minors must be arranged through an approved institution, with guardian permission, the child's willingness, screened/trained adults, observable settings, safe communications and a safeguarding lead. Learners aged 13+ are not substitute parents or unsupervised mentors. Emergency response teaching is limited to preparedness, reporting and safe assistance within existing training; students are not directed into dangerous rescue or untrained first aid.
+
+**Cross-course boundary:** B02 — *Adab: Manners, Etiquette and Islamic Social Conduct* — owns the detailed adab treatment. C07 Chapter 11 gives a brief six-rights summary and links to B02 rather than duplicating its full curriculum or independently settling detailed fiqh rulings.
+
+**Source qualifications:** Qur'anic locators include 49:10, 5:2, 9:71, 4:36, 9:105, 17:34, 23:8, 28:26, 33:35 and 62:10. Hadith locators include Sahih Muslim 2162b/2162a, 2585 and 2699a, and Sahih al-Bukhari 2442 and 57. Indian Red Cross Society J&K emergency-preparedness/first-aid information and the POCSO Act are recorded as professional/legal research leads. These are not publication-verified citations or a substitute for current legal, first-aid or safeguarding advice. Every register entry is UNVERIFIED; printed Mushaf/Urdu translation, Hadith edition/numbering, tafsir/sharh, scholarly, local legal, professional, safeguarding, Urdu/Arabic, educational and accessibility reviews remain pending.
+
+All scholarly, Hadith, child-safeguarding, legal, emergency-preparedness, educational, Urdu/Arabic, editorial and accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, educational, safeguarding or publication approval is implied.
+
+**Next C07 chapter:** Chapter 12 — *Professional Ethics and Leadership*. Re-open its individual outline and all controlling course/review policies before drafting.
+
+---
+
 ### C07 — Chapter 10 initial editorial package — 20 December 2026
 
 ## Chapter 10 production record — 20 December 2026
