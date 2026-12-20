@@ -2,10 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C03
 
-This is the C03 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the C03 course workspace. Chapter 01 now has an initial five-file Urdu-first editorial package (manuscript, teacher answer key, preliminary source register and two accessible SVG visuals). It is an unverified first draft, not scholarly-approved or publication-ready teaching material. Chapters 02–17 remain planned.
 
 ## Documents
 
@@ -21,7 +18,14 @@ teaching material.
 - Core textbook: *Raising the Muslim Generation: Parenting, Tarbiyah and Child Development*
 - Planned volumes: 3 · Planned chapters: 17
 - Target age: Prospective parents and parents · Prerequisites: A02, B01 and C01 recommended
-- Status: **Planned — architecture and outlines only**
+- Status: **Initial drafting — Chapter 01 of 17 has an editorial package; all review gates remain open**
+
+## Production status
+
+- Chapter 01 — [Parenthood as a Trust](books/VOLUME-01/chapters/CHAPTER-01-PARENTHOOD-AS-A-TRUST.md): initial package drafted.
+- Package: manuscript, separate teacher answer key, preliminary source register and two original accessible non-depictive SVGs.
+- All religious references remain UNVERIFIED. Source collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, child-development, educational, safeguarding, Urdu/Arabic, editorial and accessibility review remain open.
+- D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
 
 ## How to write a chapter here
 
