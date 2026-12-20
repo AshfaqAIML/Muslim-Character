@@ -1,6 +1,6 @@
 # C05 Course Architecture — v1.0
 
-**Status: planning architecture with initial Chapter 01–02 draft packages.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+**Status: planning architecture with initial Chapter 01–03 draft packages.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
 
 ## Course Identity
 
@@ -12,7 +12,7 @@
 - **Target age:** 13–25 for learner edition; parent edition 18+
 - **Prerequisites:** B05 and B06
 - **Primary discipline:** Youth Tarbiyah and developmental education
-- **Course status:** Initial drafting underway — Chapters 01–02 five-file Urdu-first packages committed; Chapters 03–12 remain outline-only; all human review gates open
+- **Course status:** Initial drafting underway — Chapters 01–03 five-file Urdu-first packages committed; Chapters 04–12 remain outline-only; all human review gates open
 
 ## Course Description
 
@@ -97,3 +97,8 @@ The initial package is recorded in the [Chapter production index](books/VOLUME-0
 ## Chapter 02 implementation note — 20 December 2026
 
 The [Chapter production index](books/VOLUME-01/chapters/README.md) records the five-file package. The manuscript uses broad, overlapping stage bands and distinguishes developmental age from physical maturation, legal adulthood and Islamic taklif. It treats the seven/ten prayer-training report as an unverified lead and leaves detailed taklif and puberty rulings to Chapter 04. Its Director/Coach/Consultant/Partner roles are educational metaphors, not rigid parenting rules. All human review gates remain open.
+
+
+## Chapter 03 implementation note — 20 December 2026
+
+The [Chapter production index](books/VOLUME-01/chapters/README.md) records the initial five-file package. The approved outline is implemented through a graduated responsibility ladder, illustrative chore matrix, money-learning progression, decision-rights framework and failure-as-training scenario. The Anas ibn Malik report is carefully limited to a particular historical example and remains UNVERIFIED pending printed-source and scholarly review. Family contribution must not become excessive child work or parentification; school, rest, play, health and safety remain protected. All human review gates remain open.
