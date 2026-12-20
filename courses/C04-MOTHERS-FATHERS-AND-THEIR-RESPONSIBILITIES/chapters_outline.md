@@ -56,7 +56,7 @@
 | Prerequisites | C03 recommended |
 | Primary discipline | Family Tarbiyah and Islamic ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Initial drafting underway — Chapters 01–06 five-file packages committed; Chapters 07–12 remain at outline stage |
+| Current production state | Initial drafting underway — Chapters 01–07 five-file packages committed; Chapters 08–12 remain at outline stage |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
