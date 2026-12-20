@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">میرا حیا چارٹر — Modesty Charter Template</title>
+  <desc id="desc">An accessible Urdu four-part personal charter template for clothing, gaze, speech and digital presence, with a central reminder of inner accountability and respect for others' dignity. It does not prescribe a single garment or require personal disclosure.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f6f1"/><stop offset="1" stop-color="#edf1f5"/></linearGradient>
+    <style>
+      .h{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:40px;font-weight:700;fill:#183b36}
+      .sub{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:21px;fill:#56656a}
+      .ct{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:28px;font-weight:700;fill:#1d4039}
+      .tx{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:19px;fill:#4b5d62}
+      .sm{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:17px;fill:#59696d}
+    </style>
+  </defs>
+  <rect width="1200" height="800" rx="30" fill="url(#bg)"/>
+  <text x="600" y="75" text-anchor="middle" class="h">میرا حیا چارٹر</text>
+  <text x="600" y="116" text-anchor="middle" class="sub">اپنے حالات اور دینی رہنمائی کے مطابق قابلِ عمل اصول لکھیں</text>
+
+  <g transform="translate(70 165)">
+    <rect width="505" height="205" rx="22" fill="#fff" stroke="#bfd0c8" stroke-width="2"/>
+    <rect width="505" height="10" rx="5" fill="#4c8173"/>
+    <circle cx="75" cy="76" r="32" fill="#e5f1ec"/>
+    <path d="M57 70 Q75 50 93 70 L93 100 L57 100 Z" fill="none" stroke="#4c8173" stroke-width="4"/>
+    <text x="305" y="78" text-anchor="middle" class="ct">لباس</text>
+    <text x="305" y="125" text-anchor="middle" class="tx">ستر، وقار اور مناسب لباس</text>
+    <text x="305" y="159" text-anchor="middle" class="sm">اپنے فقہی سوالات مستند عالمہ/مفتی سے پوچھیں</text>
+    <path d="M45 183 H460" stroke="#d8e2dd" stroke-width="2" stroke-dasharray="7 7"/>
+  </g>
+
+  <g transform="translate(625 165)">
+    <rect width="505" height="205" rx="22" fill="#fff" stroke="#c9c8b1" stroke-width="2"/>
+    <rect width="505" height="10" rx="5" fill="#8e8050"/>
+    <circle cx="75" cy="76" r="32" fill="#f1efdf"/>
+    <path d="M43 77 Q75 42 107 77 Q75 112 43 77 Z" fill="none" stroke="#897a4a" stroke-width="4"/>
+    <circle cx="75" cy="77" r="9" fill="#897a4a"/>
+    <text x="305" y="78" text-anchor="middle" class="ct">نگاہ</text>
+    <text x="305" y="125" text-anchor="middle" class="tx">پاکیزگی، احترام اور پرائیویسی</text>
+    <text x="305" y="159" text-anchor="middle" class="sm">دوسروں کی تصاویر اور معلومات کی حفاظت</text>
+    <path d="M45 183 H460" stroke="#e2dfca" stroke-width="2" stroke-dasharray="7 7"/>
+  </g>
+
+  <g transform="translate(70 400)">
+    <rect width="505" height="205" rx="22" fill="#fff" stroke="#c4cad8" stroke-width="2"/>
+    <rect width="505" height="10" rx="5" fill="#677b99"/>
+    <circle cx="75" cy="76" r="32" fill="#e9edf4"/>
+    <path d="M54 62 H96 M54 77 H90 M54 92 H83" stroke="#5c7393" stroke-width="5" stroke-linecap="round"/>
+    <text x="305" y="78" text-anchor="middle" class="ct">گفتگو</text>
+    <text x="305" y="125" text-anchor="middle" class="tx">سچ، احترام اور واضح حدود</text>
+    <text x="305" y="159" text-anchor="middle" class="sm">ضروری سوال اور مدد مانگنے میں جھجک نہیں</text>
+    <path d="M45 183 H460" stroke="#d8dfeb" stroke-width="2" stroke-dasharray="7 7"/>
+  </g>
+
+  <g transform="translate(625 400)">
+    <rect width="505" height="205" rx="22" fill="#fff" stroke="#c9c2d2" stroke-width="2"/>
+    <rect width="505" height="10" rx="5" fill="#806d92"/>
+    <circle cx="75" cy="76" r="32" fill="#f0ebf4"/>
+    <rect x="58" y="47" width="34" height="58" rx="7" fill="none" stroke="#78658a" stroke-width="4"/>
+    <circle cx="75" cy="95" r="3" fill="#78658a"/>
+    <text x="305" y="78" text-anchor="middle" class="ct">ڈیجیٹل موجودگی</text>
+    <text x="305" y="125" text-anchor="middle" class="tx">رازداری، اجازت اور محفوظ رابطہ</text>
+    <text x="305" y="159" text-anchor="middle" class="sm">اکاؤنٹ، مقام، تصویر اور پیغام کا خیال</text>
+    <path d="M45 183 H460" stroke="#e2dbea" stroke-width="2" stroke-dasharray="7 7"/>
+  </g>
+
+  <g transform="translate(70 645)">
+    <rect width="1060" height="100" rx="22" fill="#183b36"/>
+    <text x="530" y="40" text-anchor="middle" style="font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:25px;font-weight:700;fill:#fff">باطنی حیا، اللہ کے سامنے جواب دہی اور دوسروں کی عزت</text>
+    <text x="530" y="73" text-anchor="middle" style="font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:18px;fill:#e6efeb">یہ ذاتی مطالعے کا چارٹر ہے؛ کسی کو اپنی نجی زندگی ظاہر کرنا لازم نہیں</text>
+  </g>
+</svg>
