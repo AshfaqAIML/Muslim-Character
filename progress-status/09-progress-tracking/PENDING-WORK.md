@@ -1922,3 +1922,8 @@ The package follows the three-topic outline: (1) the documented record — women
 All primary biographies, manuscript attributions, printed editions/pages, chronology, teachers/students, Hanafi fiqh, Sufi writings, academic interpretations, Sunni Hanafi/Ahl-e-Sunnat assessment, educational, safeguarding, Urdu/Arabic, editorial and SVG accessibility reviews remain open. No source is marked VERIFIED and no publication or scholarly approval is implied.
 
 **Next C06 task:** Chapter 06 — *Women and Hadith Scholarship*. Re-open its exact outline and distinguish general women scholars' history from the specialist study of hadith methodology, narration, rijal, isnad, teaching and women muhaddithat; verify named scholars and examples against primary Hadith and biographical sources before drafting.
+
+
+### D01 — Chapter 01 initial package — 20 December 2026
+
+Committed the initial five-file package for Chapter 01 — *What Is a Worldview?*: Urdu-first manuscript, separate teacher answer key, preliminary source register, Worldview Lens Diagram SVG and Worldview Self-Diagnosis Worksheet SVG. Progress: **1/12 initial chapter packages, 1/12 source registers and 2/24 SVGs**. All source entries remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. Next work: collate selected printed sources only where needed, assign qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly and educational reviewers, proofread Urdu/Arabic, test accessibility and safeguarding, and resolve owner decisions D-03/D-04. No approval or publication clearance is implied.
