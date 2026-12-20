@@ -16,13 +16,13 @@
 | 05 | [Personal Hygiene and Taharah](CHAPTER-05-PERSONAL-HYGIENE-AND-TAHARAH.md) | 5 files | 2 |
 | 06 | [Modesty, Privacy and Boundaries](CHAPTER-06-MODESTY-PRIVACY-AND-BOUNDARIES.md) | 5 files | 2 |
 | 07 | [Friendships and Peer Pressure](CHAPTER-07-FRIENDSHIPS-AND-PEER-PRESSURE.md) | 5 files | 2 |
-| 08 | [Identity and Self-Respect](../chapter-outlines/CHAPTER-08-OUTLINE.md) | Outline only | 0 |
+| 08 | [Identity and Self-Respect](CHAPTER-08-IDENTITY-AND-SELF-RESPECT.md) | 5 files | 2 |
 | 09 | [Digital Media and Online Risks](../chapter-outlines/CHAPTER-09-OUTLINE.md) | Outline only | 0 |
 | 10 | [Emotional Changes and Family Communication](../chapter-outlines/CHAPTER-10-OUTLINE.md) | Outline only | 0 |
 | 11 | [Preparing Young People for Adulthood](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Outline only | 0 |
 | 12 | [Safeguarding and Responding to Abuse](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Outline only | 0 |
 
-**Initial production progress:** 7/12 chapter packages and 14/24 planned SVG visuals.
+**Initial production progress:** 8/12 chapter packages and 16/24 planned SVG visuals.
 
 ## Chapter 01 files
 
@@ -166,3 +166,23 @@
 - UNICEF guidance supports parent connection and pressure-refusal pedagogy as contextual educational material. Government of India helpline 14446 is recorded from the PIB release dated 18 December 2026; local service coverage must be rechecked before publication.
 - Substance use, dependence or health concerns are referred to qualified professionals; the chapter avoids stigma and does not assign treatment responsibility to peers.
 - Chapters 08–12 remain outline-only; all scholarly, education, safeguarding, clinical, Urdu/Arabic, editorial and accessibility review gates remain open.
+
+
+## Chapter 08 files
+
+- [Urdu-first manuscript](CHAPTER-08-IDENTITY-AND-SELF-RESPECT.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Identity Worlds Diagram SVG](visuals/CHAPTER-08-IDENTITY-WORLDS-DIAGRAM.svg)
+- [Strengths Discovery Sheet SVG](visuals/CHAPTER-08-STRENGTHS-DISCOVERY-SHEET.svg)
+
+## Chapter 08 scope notes
+
+- Preserves the three approved topics: identity formation across teen years and contexts; Islamic identity with respect for lawful culture and diverse Muslim role models; and genuine self-respect through comparison awareness, strengths and parent language.
+- C05 is parent/educator-facing and complements B05 Chapter 01 (learner identity statement), B05 Chapter 03 (Ummah belonging), and B05 Chapter 04 (confidence without arrogance). B06 Chapter 06 owns the detailed boundaries/self-respect skillset.
+- Identity questions are not automatically a crisis or a diagnosis. Development is gradual and individual; no universal identity timetable is asserted.
+- Faith is presented as the central religious anchor without requiring the erasure of family, language, regional, cultural or civic identities. No cultural practice is declared religiously valid/invalid without appropriate knowledge and scholarly review.
+- The practical strengths-and-identity session is private and voluntary; personal statements and worksheets are not collected by default. “Discovery still in progress” is an acceptable response.
+- Qur'an 31:13–19 and 49:13 are research locators only; no Arabic wording or final translation is quoted. Both remain UNVERIFIED pending selected Mushaf, Urdu translation, tafsir and qualified scholar review.
+- UNICEF and APA materials provide developmental/parenting/social-media context, not Islamic primary evidence, a clinical assessment or an individual intervention plan.
+- All scholarly, educational, mental-health, safeguarding, Urdu/Arabic, editorial and SVG accessibility review gates remain open.
