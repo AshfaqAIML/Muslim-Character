@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial drafting underway — Chapter 01 has an initial five-file Urdu-first editorial package; Chapters 02–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
 
 ## Book Identity
 
@@ -81,3 +81,22 @@ This is the only planned core volume of the course.
 ## Volume Boundary Proposal
 
 The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+
+
+## Initial Drafting Record — Chapter 01 — 20 December 2026
+
+Chapter 01 — *Parenthood and Amanah* — now has an initial five-file Urdu-first editorial package:
+
+- [Manuscript](chapters/CHAPTER-01-PARENTHOOD-AND-AMANAH.md)
+- [Separate teacher answer key](chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Amanah Responsibility Map SVG](chapters/visuals/CHAPTER-01-AMANAH-RESPONSIBILITY-MAP.svg)
+- [Parental Commitment Template SVG](chapters/visuals/CHAPTER-01-PARENTAL-COMMITMENT-TEMPLATE.svg)
+
+The manuscript follows the approved three topics: (1) parenthood as amanah, accountability and the pairing of du'a with practical duty; (2) the child as a person with dignity rather than parental property, parental authority's limits, fairness and raising without making the child an instrument of parental ego; and (3) a shared, written and revisable parental commitment. The outline's “children as Allah's loan” wording is treated as a metaphorical prompt, not a literal loan or ownership claim. The written commitment is voluntary and is not a qasam, nadhr, legal contract or prescribed religious ritual.
+
+The chapter preserves C03/C04 boundaries: C03 owns the child-facing developmental journey and age-specific parenting application; C04 owns the parent-facing vocation and responsibilities. It establishes the shared foundation without taking over the detailed status/responsibilities of mothers (Chapter 02) or fathers (Chapter 03). It does not issue an individual fiqh ruling or local legal advice.
+
+The source register includes Qur'anic research locators and non-specific Hadith source areas that all remain **UNVERIFIED**, plus the UN Convention on the Rights of the Child (1989), the Committee on the Rights of the Child statement on Article 5 (11 October 2023), UNICEF Asia-Pacific's positive-parenting explainer (20 April 2026), and UNICEF India's early childhood development page. International child-rights material is clearly identified as educational/legal context, not Islamic primary evidence or a substitute for local law.
+
+C04 initial drafting progress: **1/12 chapter packages and 2/24 planned SVG visuals**. The other eleven chapters remain at outline stage. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, family/parenting education, child-rights and safeguarding, current legal (where legal claims are added), Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, safeguarding or publication approval is implied.
