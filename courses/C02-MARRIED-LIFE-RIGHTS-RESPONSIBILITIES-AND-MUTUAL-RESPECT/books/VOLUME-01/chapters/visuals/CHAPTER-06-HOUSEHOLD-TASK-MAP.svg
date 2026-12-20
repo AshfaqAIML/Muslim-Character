@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Household Task Map</title>
+<desc id="desc">A practical household task map grouping daily care, home operations, planning and invisible work, followed by a fair negotiation process based on capacity and consent.</desc>
+<rect width="1200" height="800" rx="28" fill="#f7f6f1"/>
+<text x="600" y="62" text-anchor="middle" font-family="sans-serif" font-size="36" font-weight="700" fill="#263849">HOUSEHOLD TASK MAP</text>
+<text x="600" y="103" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#536474">Make visible what keeps a home running</text>
+<g font-family="sans-serif" text-anchor="middle">
+<rect x="65" y="155" width="500" height="190" rx="18" fill="#dcebe3" stroke="#48765b" stroke-width="3"/>
+<text x="315" y="198" font-size="25" font-weight="700" fill="#244b34">DAILY CARE</text>
+<text x="315" y="239" font-size="20" fill="#244b34">Meals • dishes • cleaning</text><text x="315" y="273" font-size="20" fill="#244b34">Laundry • care routines</text><text x="315" y="307" font-size="20" fill="#244b34">Children • elders • sick family</text>
+<rect x="635" y="155" width="500" height="190" rx="18" fill="#e3e5f3" stroke="#5c6190" stroke-width="3"/>
+<text x="885" y="198" font-size="25" font-weight="700" fill="#30365f">HOME OPERATIONS</text>
+<text x="885" y="239" font-size="20" fill="#30365f">Shopping • bills • repairs</text><text x="885" y="273" font-size="20" fill="#30365f">Appointments • school needs</text><text x="885" y="307" font-size="20" fill="#30365f">Supplies • guest arrangements</text>
+<rect x="65" y="380" width="500" height="175" rx="18" fill="#f5e7d3" stroke="#9b713e" stroke-width="3"/>
+<text x="315" y="423" font-size="25" font-weight="700" fill="#62441f">INVISIBLE WORK</text>
+<text x="315" y="465" font-size="20" fill="#62441f">Remembering • anticipating</text><text x="315" y="499" font-size="20" fill="#62441f">Scheduling • coordinating</text><text x="315" y="533" font-size="20" fill="#62441f">Noticing what needs doing</text>
+<rect x="635" y="380" width="500" height="175" rx="18" fill="#f0dfdf" stroke="#915656" stroke-width="3"/>
+<text x="885" y="423" font-size="25" font-weight="700" fill="#5d3030">NEGOTIATE FAIRLY</text>
+<text x="885" y="465" font-size="20" fill="#5d3030">Time • health • skills</text><text x="885" y="499" font-size="20" fill="#5d3030">Capacity • consent • life stage</text><text x="885" y="533" font-size="20" fill="#5d3030">Review and adjust</text>
+</g>
+<path d="M315 345 V365 H600 V590 M885 345 V365 H600 M315 555 V590 H600" fill="none" stroke="#647585" stroke-width="4"/>
+<rect x="250" y="590" width="700" height="125" rx="20" fill="#dce8ed" stroke="#49697c" stroke-width="3"/>
+<text x="600" y="635" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#263f50">A SHARED, ADAPTABLE PLAN</text>
+<text x="600" y="675" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#263f50">No task is beneath anyone • no fixed gender formula • no coercion</text>
+<text x="600" y="760" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#536474">A task list is a cooperation tool, not an accusation ledger.</text>
+</svg>
