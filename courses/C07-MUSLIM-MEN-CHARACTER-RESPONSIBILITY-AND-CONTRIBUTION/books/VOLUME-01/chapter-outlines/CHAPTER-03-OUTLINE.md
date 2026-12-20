@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 3
 - **Target Learner:** 13+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file Urdu-first package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial draft package created.** This outline remains the controlling scope. The manuscript is not scholarly, educational or publication-approved; source collation and all human reviews remain pending.
 
 ## Chapter Purpose
 
@@ -87,13 +87,21 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
+## Initial Manuscript Package
+
+- [Urdu-first manuscript](../chapters/CHAPTER-03-STRENGTH-WITH-MERCY-AND-HUMILITY.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source and verification register](../chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Strength-Mercy Matrix SVG](../chapters/visuals/CHAPTER-03-STRENGTH-MERCY-MATRIX.svg)
+- [Service Opportunities List SVG](../chapters/visuals/CHAPTER-03-SERVICE-OPPORTUNITIES-LIST.svg)
+
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Full manuscript: Initial Urdu-first draft committed; revision pending
+- Source collation: Preliminary online locators recorded; printed verification pending
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
 - Publication: Not started
 
 ## Editorial Notes
