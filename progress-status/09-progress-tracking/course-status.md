@@ -1127,3 +1127,16 @@ Religious research leads include Qur'an 17:23–24, 25:74, 31:13–19, 46:15 and
 Adolescent-development/clinical, safeguarding, educational, scholarly, Urdu/Arabic, editorial and accessibility reviews remain open. The chapter does not replace professional mental-health care, safeguarding procedures or specialist religious/legal advice. Cross-course boundaries with C05 Chapters 07, 09, 10, 11 and 12 are recorded in the source register. D-03 and D-04 remain open. No scholarly, clinical, legal, safeguarding or publication approval is implied.
 
 **Next C03 task:** Chapter 14 — *Special Educational Needs and Individual Differences*. Re-open its exact outline, course architecture, source policy, assessment framework and safeguarding documents before drafting.
+
+
+### C03 — Chapter 14 initial editorial package committed — 20 December 2026
+
+C03 Chapter 14 — *Special Educational Needs and Individual Differences* — now has an initial five-file Urdu-first package on `main`: manuscript, separate teacher answer key, preliminary source register, Special Needs Support Map SVG and Sibling Care Checklist SVG. C03 initial drafting progress is **14/17 chapter packages and 28/34 planned SVG visuals** (Volume I: 6/6 chapters and 12/12 visuals; Volume II: 6/6 chapters and 12/12 visuals; Volume III: 2/5 chapters and 4/10 visuals).
+
+The manuscript follows the approved three-topic scope: (1) the child's dignity, individual strengths and support needs; Prophetic tenderness as a research area; and a no-blame religious frame; (2) screening versus assessment versus diagnosis, the health/school/service pathway, an advocacy file and India-context disability/education support; and (3) siblings' own needs, caregiver respite and safe support communities. The chapter does not diagnose, prescribe therapy or guarantee benefits. The child's voice, privacy, dignity and participation remain central.
+
+Religious research leads include Qur'an 17:70, 80:1–10, 17:23–24, 25:74, 31:13–19, 46:15 and 66:6. No Arabic or translation is quoted as verified and no specific Hadith is quoted. All religious entries remain **UNVERIFIED** pending printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat review. Current government sources include RPwD Act 2016 (including distinct benchmark-disability provisions), Samagra Shiksha, RBSK 2.0, UDID, RCI, National Trust and dated Ministry of Education updates. International research leads include WHO, UNICEF and UNESCO inclusive education/caregiver resources. These sources require current legal, clinical, education and local implementation review.
+
+Disability-led, clinical/rehabilitation, inclusive-education, current legal/service, sibling-wellbeing, caregiver, safeguarding, scholarly, Urdu/Arabic, editorial and accessibility reviews remain open. District availability and individual eligibility must be confirmed; D-03 and D-04 remain open. No scholarly, clinical, legal, safeguarding or publication approval is implied.
+
+**Next C03 task:** Chapter 15 — *Parents as Role Models*. Re-open its exact outline, architecture, source policy, assessment and safeguarding documents before drafting.
