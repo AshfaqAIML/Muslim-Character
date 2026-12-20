@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C05
 
-This is the C05 course architecture workspace. **Chapters 01–08 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and sixteen original accessible SVG visuals. Chapters 09–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
+This is the C05 course architecture workspace. **Chapters 01–09 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and eighteen original accessible SVG visuals. Chapters 10–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
 
 ## Documents
 
@@ -17,8 +17,8 @@ This is the C05 course architecture workspace. **Chapters 01–08 now have initi
 - Core textbook: *Growing Up Muslim: Childhood, Adolescence and the Journey to Responsibility*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 13–25 for learner edition; parent edition 18+ · Prerequisites: B05 and B06
-- Status: **Initial drafting underway — Chapters 01–08/12 packages committed; review pending**
-- Initial drafting progress: **8/12 five-file chapter packages and 16/24 planned SVG visuals**
+- Status: **Initial drafting underway — Chapters 01–09/12 packages committed; review pending**
+- Initial drafting progress: **9/12 five-file chapter packages and 18/24 planned SVG visuals**
 
 ## How to write a chapter here
 
@@ -125,3 +125,18 @@ Chapter 08 preserves its approved scope and applies it to parent/educator practi
 Qur'an 31:13–19 and 49:13 remain UNVERIFIED research locators pending selected Mushaf, translation, tafsir and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. UNICEF and APA materials support contemporary identity, parenting and social-comparison context only; they are not Islamic evidence or individual clinical advice. No identity question is treated as a diagnosis, and all human review gates remain open.
 
 **C05 initial drafting progress:** 8/12 five-file chapter packages and 16/24 planned SVG visuals.
+
+
+## Chapter 09 initial package — 20 December 2026
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-09-DIGITAL-MEDIA-AND-ONLINE-RISKS.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Digital Risk Map SVG](books/VOLUME-01/chapters/visuals/CHAPTER-09-DIGITAL-RISK-MAP.svg)
+- [Family Media Agreement SVG](books/VOLUME-01/chapters/visuals/CHAPTER-09-FAMILY-MEDIA-AGREEMENT.svg)
+
+Chapter 09 follows the approved scope by naming content, contact and conduct risks; explaining gaming-related random rewards and grooming warning signs without issuing a legal/fiqh classification or diagnostic checklist; and building a family protection system through shared settings, a family media agreement and a no-punish reporting rule. Discernment includes source/author/date/evidence/context checks, pause-before-share and a flexible screen-free rest period. C05 is parent/family-facing; D05 owns the detailed curricula on digital ethics, attention, cyberbullying, online relationships and gaming. C05 Chapter 12 owns detailed abuse-response and legal reporting protocol.
+
+Qur'an 49:6 remains UNVERIFIED pending selected Mushaf, approved Urdu translation, tafsir and qualified scholar review; no Arabic text is quoted. UNICEF, eSafety, WHO, Ofcom, UNESCO and UK Government sources are contextual online-safety, privacy, clinical, media-literacy or game-design references, not Islamic proof or Indian law. The National Cyber Crime Reporting Portal is recorded as an India reporting locator; 1930 is for financial cyber fraud and 112 for emergencies/police. Current service categories, gaming law/rules and institutional reporting duties require qualified review and recheck at publication.
+
+**C05 initial drafting progress:** 9/12 five-file chapter packages and 18/24 planned SVG visuals.
