@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–09 have initial five-file Urdu-first packages; Chapters 10–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
+**Status: Initial drafting underway — Chapters 01–10 have initial five-file Urdu-first packages; Chapters 11–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
 
 ## Book Identity
 
@@ -236,3 +236,22 @@ Cross-course boundaries: C03 Chapter 12 owns the younger-child baseline agreemen
 Qur'an 49:6 is a research lead only and remains UNVERIFIED; no Arabic text or word-for-word translation is used. UNICEF/eSafety/WHO/Ofcom/UNESCO/UK Government material provides contemporary safety, privacy, gaming, clinical and media-literacy context, not Islamic proof or Indian law. The India cybercrime portal is a reporting locator; 1930 is for financial cyber fraud, 112 for emergency/police response. Current India/J&K service, legal and institutional obligations require qualified review at publication. No specific app, game or random-reward feature receives a legal or fiqh ruling. All human review gates remain open.
 
 **C05 initial drafting progress:** 9/12 five-file chapter packages and 18/24 planned SVG visuals.
+
+
+## Initial Drafting Record — Chapter 10 — 20 December 2026
+
+Chapter 10 — *Emotional Changes and Family Communication* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-10-EMOTIONAL-CHANGES-AND-FAMILY-COMMUNICATION.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Teen Storm Guide SVG](books/VOLUME-01/chapters/visuals/CHAPTER-10-TEEN-STORM-GUIDE.svg)
+- [Repair Routine Card SVG](books/VOLUME-01/chapters/visuals/CHAPTER-10-REPAIR-RITUAL-CARD.svg)
+
+The manuscript follows the approved emotional-change, open-channel and relationship-repair topics. It treats adolescent development as varied and contextual, distinguishes privacy from persistent or impairing distress, and offers practical family communication methods without replacing B06's detailed learner-facing emotional-literacy curriculum. It includes parent pause/listening, side-by-side conversation, permission-before-advice, clear parental apology and an optional post-conflict reconnect routine. The practical application remains three low-pressure side-by-side conversations in one week.
+
+Cross-course boundaries: C05 Chapter 04 retains puberty and taklif; Chapter 08 retains identity/self-respect; Chapter 09 retains digital safety; Chapter 12 retains detailed safeguarding and abuse response. B06 owns detailed emotional literacy, self-regulation, conflict resolution, resilience and mental-health literacy. The reconnect routine is an ordinary optional family habit, not a prescribed religious act. Safety and independent support take priority over joint mediation where abuse, coercion, threats or unsafe power imbalance exist.
+
+Qur'an 17:23–24 and 31:13–19 are research leads only and remain UNVERIFIED pending selected printed Mushaf, approved Urdu translation, tafsir/context and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. General Hadith and classical source families are also UNVERIFIED; no exact narration or grading is asserted. UNICEF India, CDC, HHS, AAP and NIMH provide educational/health context; MoHFW Tele-MANAS 14416 and MHA emergency 112 provide India service locators subject to publication-time recheck. No diagnosis or treatment advice is issued.
+
+All scholarly, developmental/psychological, clinical, family/parenting, safeguarding, India/J&K service/legal, Urdu/Arabic, editorial and SVG accessibility reviews remain open. No scholarly, clinical, legal, educational, safeguarding or publication approval is implied.
