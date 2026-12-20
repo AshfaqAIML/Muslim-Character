@@ -4,7 +4,7 @@
 
 This is the C06 course and manuscript workspace. **Chapters 01–12 now have initial five-file
 Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source
-registers and twenty-two original SVG visuals. Chapters 13–14 remain outline-only. The package is
+registers and twenty-four original SVG visuals. Chapters 13–14 remain outline-only. The package is
 a first editorial draft, not reviewed or approved teaching material; all source collation,
 scholarly, educational, editorial, safeguarding, Urdu/Arabic, accessibility and publication
 gates remain open.
