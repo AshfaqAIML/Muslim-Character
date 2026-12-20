@@ -1,50 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
 <title id="title">واحد والد یا والدہ کے لیے مدد کا نقشہ</title>
-<desc id="desc">مرکز میں والد یا والدہ اور بچہ ہیں۔ ارد گرد پانچ معاون حلقے ہیں: قابلِ اعتماد رشتہ دار/دوست، مسجد و برادری، اسکول، صحت و ذہنی صحت کے ماہرین، اور قانونی و حفاظتی خدمات۔ نیچے چار اصول: اجازت، رازداری، جانچ شدہ رضاکار، اور خطرے میں فوری متعلقہ مدد۔</desc>
-<defs>
-<style>
+<desc id="desc">مرکز میں والد یا والدہ اور بچہ ہیں۔ ارد گرد پانچ معاون حلقے ہیں: قابلِ اعتماد رشتہ دار یا دوست، مسجد و برادری، اسکول، صحت و ذہنی صحت کے ماہرین، اور قانونی و حفاظتی خدمات۔ نیچے چار اصول ہیں: اجازت، رازداری، جانچ شدہ رضاکار، اور خطرے میں فوری متعلقہ مدد۔</desc>
+<defs><style>
 .bg{fill:#f7f8fc}.h{font-family:Arial,sans-serif;font-size:34px;font-weight:700;fill:#18233b}.sub{font-family:Arial,sans-serif;font-size:18px;fill:#48556e}
 .center{fill:#eaf2fb;stroke:#345a82;stroke-width:3}.ct{font-family:Arial,sans-serif;font-size:25px;font-weight:700;fill:#193957}.cb{font-family:Arial,sans-serif;font-size:16px;fill:#31465e}
-.node{fill:#fff;stroke:#536b87;stroke-width:2}.nt{font-family:Arial,sans-serif;font-size:22px;font-weight:700;fill:#1c2c45}.nb{font-family:Arial,sans-serif;font-size:16px;fill:#42516a}
-.line{stroke:#71829a;stroke-width:3;stroke-linecap:round}.rule{fill:#eef5ef;stroke:#4d7059;stroke-width:2}.rt{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#284c37}.foot{font-family:Arial,sans-serif;font-size:15px;fill:#48556e}
-</style>
-</defs>
+.node{fill:#fff;stroke:#536b87;stroke-width:2}.nt{font-family:Arial,sans-serif;font-size:21px;font-weight:700;fill:#1c2c45}.nb{font-family:Arial,sans-serif;font-size:15px;fill:#42516a}
+.line{stroke:#71829a;stroke-width:3;stroke-linecap:round}.rule{fill:#eef5ef;stroke:#4d7059;stroke-width:2}.rt{font-family:Arial,sans-serif;font-size:19px;font-weight:700;fill:#284c37}.foot{font-family:Arial,sans-serif;font-size:15px;fill:#48556e}
+</style></defs>
 <rect class="bg" width="1200" height="900"/>
-<text class="h" x="600" y="60" text-anchor="middle">واحد والد یا والدہ کے لیے مدد کا نقشہ</text>
-<text class="sub" x="600" y="97" text-anchor="middle">مدد خاندان کی اجازت، ضرورت اور حفاظت کے مطابق منتخب کریں</text>
+<text class="h" x="600" y="58" text-anchor="middle">واحد والد یا والدہ کے لیے مدد کا نقشہ</text>
+<text class="sub" x="600" y="94" text-anchor="middle">مدد خاندان کی اجازت، ضرورت اور حفاظت کے مطابق منتخب کریں</text>
 
-<path class="line" d="M600 430 L300 260 M600 430 L900 260 M600 470 L300 650 M600 470 L900 650 M600 505 L600 725"/>
-<rect class="center" x="420" y="345" width="360" height="190" rx="25"/>
-<text class="ct" x="600" y="402" text-anchor="middle">والد/والدہ اور بچہ</text>
-<text class="cb" x="600" y="443" text-anchor="middle">اصل ضرورت کیا ہے؟</text>
-<text class="cb" x="600" y="474" text-anchor="middle">کون سی مدد قبول ہے؟</text>
-<text class="cb" x="600" y="505" text-anchor="middle">کیا یہ محفوظ ہے؟</text>
+<path class="line" d="M600 330 L240 285 M600 330 L960 285 M600 510 L240 565 M600 510 L600 565 M600 510 L960 565"/>
+<rect class="center" x="420" y="330" width="360" height="180" rx="25"/>
+<text class="ct" x="600" y="388" text-anchor="middle">والد/والدہ اور بچہ</text>
+<text class="cb" x="600" y="430" text-anchor="middle">اصل ضرورت کیا ہے؟</text>
+<text class="cb" x="600" y="461" text-anchor="middle">کون سی مدد قبول ہے؟</text>
+<text class="cb" x="600" y="492" text-anchor="middle">کیا یہ محفوظ ہے؟</text>
 
-<rect class="node" x="65" y="140" width="400" height="150" rx="18"/>
-<text class="nt" x="265" y="188" text-anchor="middle">۱ — قابلِ اعتماد رشتہ دار/دوست</text>
-<text class="nb" x="265" y="228" text-anchor="middle">گھر کا کھانا، اسکول سفر،</text>
-<text class="nb" x="265" y="255" text-anchor="middle">مختصر respite، سننے والا فرد۔</text>
+<rect class="node" x="70" y="145" width="340" height="140" rx="17"/>
+<text class="nt" x="240" y="190" text-anchor="middle">۱ — قابلِ اعتماد رشتہ دار/دوست</text>
+<text class="nb" x="240" y="228" text-anchor="middle">گھر کا کھانا، اسکول سفر،</text>
+<text class="nb" x="240" y="255" text-anchor="middle">مختصر respite، سننے والا فرد۔</text>
 
-<rect class="node" x="735" y="140" width="400" height="150" rx="18"/>
-<text class="nt" x="935" y="188" text-anchor="middle">۲ — مسجد اور برادری</text>
-<text class="nb" x="935" y="228" text-anchor="middle">اجازت سے راشن، مطالعہ مدد،</text>
-<text class="nb" x="935" y="255" text-anchor="middle">معتبر خدمات تک رہنمائی۔</text>
+<rect class="node" x="790" y="145" width="340" height="140" rx="17"/>
+<text class="nt" x="960" y="190" text-anchor="middle">۲ — مسجد اور برادری</text>
+<text class="nb" x="960" y="228" text-anchor="middle">اجازت سے راشن، مطالعہ مدد،</text>
+<text class="nb" x="960" y="255" text-anchor="middle">معتبر خدمات تک رہنمائی۔</text>
 
-<rect class="node" x="65" y="590" width="400" height="150" rx="18"/>
-<text class="nt" x="265" y="638" text-anchor="middle">۳ — اسکول</text>
-<text class="nb" x="265" y="678" text-anchor="middle">استاد، کونسلر، تعلیم کی</text>
-<text class="nb" x="265" y="705" text-anchor="middle">تسلسل اور خصوصی معاونت۔</text>
+<rect class="node" x="70" y="565" width="340" height="140" rx="17"/>
+<text class="nt" x="240" y="610" text-anchor="middle">۳ — اسکول</text>
+<text class="nb" x="240" y="648" text-anchor="middle">استاد، کونسلر، تعلیم کا تسلسل</text>
+<text class="nb" x="240" y="675" text-anchor="middle">اور خصوصی معاونت۔</text>
 
-<rect class="node" x="735" y="590" width="400" height="150" rx="18"/>
-<text class="nt" x="935" y="638" text-anchor="middle">۴ — صحت اور ذہنی صحت</text>
-<text class="nb" x="935" y="678" text-anchor="middle">ڈاکٹر، ماہرِ نفسیات،</text>
-<text class="nb" x="935" y="705" text-anchor="middle">ضرورت کے مطابق علاج/مشورہ۔</text>
+<rect class="node" x="430" y="565" width="340" height="140" rx="17"/>
+<text class="nt" x="600" y="610" text-anchor="middle">۴ — قانونی و حفاظتی خدمات</text>
+<text class="nb" x="600" y="648" text-anchor="middle">DLSA/Legal Services،</text>
+<text class="nb" x="600" y="675" text-anchor="middle">مجاز child-protection مدد۔</text>
 
-<rect class="node" x="420" y="650" width="360" height="115" rx="18"/>
-<text class="nt" x="600" y="694" text-anchor="middle">۵ — قانونی و حفاظتی خدمات</text>
-<text class="nb" x="600" y="730" text-anchor="middle">DLSA/Legal Services، مجاز تحفظ۔</text>
+<rect class="node" x="790" y="565" width="340" height="140" rx="17"/>
+<text class="nt" x="960" y="610" text-anchor="middle">۵ — صحت اور ذہنی صحت</text>
+<text class="nb" x="960" y="648" text-anchor="middle">ڈاکٹر، ماہرِ نفسیات،</text>
+<text class="nb" x="960" y="675" text-anchor="middle">ضرورت کے مطابق مدد۔</text>
 
-<rect class="rule" x="80" y="790" width="1040" height="83" rx="18"/>
-<text class="rt" x="600" y="824" text-anchor="middle">مدد کے چار اصول</text>
-<text class="foot" x="600" y="851" text-anchor="middle">اجازت لیں • رازداری رکھیں • رضاکاروں کی جانچ و نگرانی کریں • خطرے میں فوری متعلقہ مدد حاصل کریں</text>
+<rect class="rule" x="80" y="760" width="1040" height="110" rx="18"/>
+<text class="rt" x="600" y="801" text-anchor="middle">مدد کے چار اصول</text>
+<text class="foot" x="600" y="835" text-anchor="middle">اجازت لیں • رازداری رکھیں • رضاکاروں کی جانچ اور نگرانی کریں</text>
+<text class="foot" x="600" y="858" text-anchor="middle">خطرے میں فوری متعلقہ حفاظتی یا ہنگامی مدد حاصل کریں۔</text>
 </svg>
