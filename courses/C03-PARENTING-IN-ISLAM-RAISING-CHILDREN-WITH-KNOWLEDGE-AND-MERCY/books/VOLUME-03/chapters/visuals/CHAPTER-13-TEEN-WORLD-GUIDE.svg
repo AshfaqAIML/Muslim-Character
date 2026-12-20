@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc" xml:lang="ur">
+  <title id="title">نوجوان کی دنیا — والدین کے لیے رہنما</title>
+  <desc id="desc">ایک تعلیمی چارٹ جس میں نوجوانی کے چار پہلو — شناخت، جذبات اور نشوونما، ساتھی اور آن لائن دنیا، روحانی معمولات — اور والدین کے عملی ردِعمل دکھائے گئے ہیں۔</desc>
+  <rect width="1400" height="1000" fill="#F7F5EF"/>
+  <rect x="36" y="36" width="1328" height="928" rx="30" fill="#FFFFFF" stroke="#D9D5CA" stroke-width="3"/>
+  <text x="700" y="105" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="50" font-weight="700" fill="#203B35" text-anchor="middle" direction="rtl">نوجوان کی دنیا</text>
+  <text x="700" y="155" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#58645D" text-anchor="middle" direction="rtl">والدین کے لیے چار پہلو اور ایک متوازن طرزِ عمل</text>
+  <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl" text-anchor="middle">
+    <rect x="735" y="210" width="565" height="265" rx="24" fill="#EAF1ED" stroke="#66877A" stroke-width="3"/>
+    <circle cx="1230" cy="255" r="24" fill="#315B4F"/><text x="1230" y="265" font-size="25" fill="#FFFFFF" font-weight="700">۱</text>
+    <text x="1015" y="275" font-size="36" font-weight="700" fill="#203B35">شناخت اور خودمختاری</text>
+    <text x="1015" y="335" font-size="25" fill="#344B42">دلچسپیاں، صلاحیتیں، اقدار اور اپنی رائے</text>
+    <text x="1015" y="382" font-size="25" fill="#344B42">ہر سوال کو بغاوت نہ سمجھیں</text>
+    <text x="1015" y="430" font-size="25" fill="#344B42">موزوں معاملات میں انتخاب دیں</text>
+    <rect x="100" y="210" width="565" height="265" rx="24" fill="#F5EFE5" stroke="#B28B56" stroke-width="3"/>
+    <circle cx="595" cy="255" r="24" fill="#856239"/><text x="595" y="265" font-size="25" fill="#FFFFFF" font-weight="700">۲</text>
+    <text x="380" y="275" font-size="36" font-weight="700" fill="#57452F">جذبات اور دماغی نشوونما</text>
+    <text x="380" y="335" font-size="25" fill="#5C4D3D">جذبات، منصوبہ بندی اور فیصلے سیکھنا</text>
+    <text x="380" y="382" font-size="25" fill="#5C4D3D">ترقی کی رفتار ہر فرد میں مختلف</text>
+    <text x="380" y="430" font-size="25" fill="#5C4D3D">صلاحیت پر اعتماد، مناسب رہنمائی</text>
+    <rect x="735" y="510" width="565" height="265" rx="24" fill="#EEF0F7" stroke="#7A82A8" stroke-width="3"/>
+    <circle cx="1230" cy="555" r="24" fill="#4C5682"/><text x="1230" y="565" font-size="25" fill="#FFFFFF" font-weight="700">۳</text>
+    <text x="1015" y="575" font-size="36" font-weight="700" fill="#303956">ساتھی اور آن لائن دنیا</text>
+    <text x="1015" y="635" font-size="25" fill="#414A67">دوستی، تعلق اور ڈیجیٹل تجربات اہم</text>
+    <text x="1015" y="682" font-size="25" fill="#414A67">دلچسپی سے سنیں، تفتیش سے نہیں</text>
+    <text x="1015" y="730" font-size="25" fill="#414A67">تفصیل کے لیے C05 ابواب 07 اور 09</text>
+    <rect x="100" y="510" width="565" height="265" rx="24" fill="#F3EBF0" stroke="#A47B92" stroke-width="3"/>
+    <circle cx="595" cy="555" r="24" fill="#775168"/><text x="595" y="565" font-size="25" fill="#FFFFFF" font-weight="700">۴</text>
+    <text x="380" y="575" font-size="36" font-weight="700" fill="#563E4E">روحانی معمولات</text>
+    <text x="380" y="635" font-size="25" fill="#624D5A">سوال اور رغبت میں اتار چڑھاؤ ممکن</text>
+    <text x="380" y="682" font-size="25" fill="#624D5A">تحقیر کے بجائے علم اور نرمی</text>
+    <text x="380" y="730" font-size="25" fill="#624D5A">شدید پریشانی ہو تو مدد حاصل کریں</text>
+  </g>
+  <rect x="100" y="815" width="1200" height="105" rx="24" fill="#203B35"/>
+  <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="middle" direction="rtl">
+    <text x="700" y="860" font-size="31" font-weight="700" fill="#FFFFFF">والدین کا متوازن ردِعمل</text>
+    <text x="700" y="900" font-size="26" fill="#EAF1ED">سنیں  •  سمجھیں  •  واضح حدود رکھیں  •  مشاورت کریں  •  ضرورت پر مدد لیں</text>
+  </g>
+  <text x="700" y="945" font-family="Arial, sans-serif" font-size="16" fill="#68736D" text-anchor="middle">C03 — Chapter 13 | تعلیمی رہنما، تشخیص یا طبی مشورہ نہیں</text>
+</svg>
