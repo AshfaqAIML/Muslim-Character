@@ -3,7 +3,7 @@
 <desc id="desc">Accessible Urdu-first support card listing Indian emergency, women, legal aid and child helpline numbers, plus the Srinagar One Stop Centre directory listing and a reminder to verify current contact details safely.</desc>
 <rect width="1200" height="900" rx="30" fill="#f5f4ef"/>
 <text x="600" y="70" text-anchor="middle" font-size="42" font-family="Noto Sans Arabic, sans-serif" fill="#26384b">مدد کے اہم رابطے</text>
-<text x="600" y="112" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#68737d">India / Jammu & Kashmir · Verify details before use</text>
+<text x="600" y="112" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#68737d">India / Jammu &amp; Kashmir · Verify details before use</text>
 <g font-family="sans-serif">
 <rect x="80" y="155" width="480" height="130" rx="20" fill="#f4dfdc" stroke="#a85e55" stroke-width="3"/>
 <text x="320" y="205" text-anchor="middle" font-size="28" fill="#633832">EMERGENCY</text><text x="320" y="258" text-anchor="middle" font-size="58" font-weight="bold" fill="#633832">112</text>
