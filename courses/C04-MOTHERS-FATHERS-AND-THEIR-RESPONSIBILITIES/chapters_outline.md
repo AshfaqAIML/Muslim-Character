@@ -969,7 +969,7 @@ The manuscript follows the outline's three-topic sequence. Its response model is
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — The Father's Road (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first editorial package drafted on 20 December 2026; human review pending.
 
 **Educational purpose**
 
@@ -1037,9 +1037,20 @@ Why it belongs here: the chapter carries its part's purpose — fatherhood's pre
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
-- Cross-references to preserve: C03 (Parents' roles).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Two original non-depicting SVG visuals as specified above (two accessible SVG drafts committed).
+- Cross-references to preserve: C03 (child development); C04 Chapters 06–09; C02 (marital/family-law boundaries); relevant legal and safeguarding services.
+- Current production state: manuscript — initial draft committed; preliminary source register — committed with contemporary sources and religious leads marked UNVERIFIED; scholarly review — open; Indian/J&K family-law and safeguarding review — open; family-education, Urdu/Arabic, editorial and accessibility review — open; publication — not approved.
+
+### Implementation status — 20 December 2026
+
+The initial five-file package is committed:
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-10-PARENTING-DURING-FAMILY-SEPARATION.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Co-parenting Charter SVG](books/VOLUME-01/chapters/visuals/CHAPTER-10-CO-PARENTING-CHARTER.svg)
+- [Single-parent Support Map SVG](books/VOLUME-01/chapters/visuals/CHAPTER-10-SINGLE-PARENT-SUPPORT-MAP.svg)
+
+The manuscript preserves the approved three-topic sequence: child-first parenting and stability; co-parenting and safe handovers; single-parent community, time and financial support. The co-parenting charter and support map are original accessible SVG drafts. The outline's strong “poisonous sin” wording is editorially qualified: the manuscript discusses specific harmful behaviours without diagnosing “Parental Alienation Syndrome” or labelling a parent without facts. Safe contact is not presumed where abuse, coercion or threats are present. The 2024 Supreme Court source is used as a case-specific research reference, not a universal custody formula. All religious leads remain UNVERIFIED.
 
 ---
 
