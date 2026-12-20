@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–11 have initial five-file Urdu-first editorial packages; Chapter 12 remains at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
+**Status: Initial drafting underway — Chapters 01–12 have initial five-file Urdu-first editorial packages; all human review gates remain open.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
 
 ## Book Identity
 
@@ -304,3 +304,22 @@ The manuscript follows the approved three-topic scope: (1) the adult child's ser
 Contemporary sources include WHO ICOPE, WHO dementia and palliative-care guidance, DGHS NPHCE, PIB Elderline 14567, the Srinagar district's official helpline listing, India Code's 2007 Act and the J&K Official Gazette's 2021 Rules (SO-383). These are health/government/legal-context materials, not Islamic primary evidence or individual medical/legal advice. Service availability and current local procedures must be rechecked before use. Geriatric/palliative-care, elder safeguarding, Indian/Jammu and Kashmir legal/social-service, scholarly, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, medical, legal, safeguarding or publication approval is implied.
 
 C04 initial drafting progress: **11/12 chapter packages and 22/24 planned SVG visuals**. Chapter 12 remains at outline stage.
+
+
+## Initial Drafting Record — Chapter 12 — 20 December 2026
+
+Chapter 12 — *Building a Compassionate Family Culture* — now has an initial five-file Urdu-first editorial package:
+
+- [Urdu-first manuscript](chapters/CHAPTER-12-BUILDING-A-COMPASSIONATE-FAMILY-CULTURE.md)
+- [Separate teacher answer key](chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Family Culture Canvas SVG](chapters/visuals/CHAPTER-12-FAMILY-CULTURE-CANVAS.svg)
+- [Family Rituals Calendar SVG](chapters/visuals/CHAPTER-12-FAMILY-RITUALS-CALENDAR.svg)
+
+The manuscript follows the approved three-topic scope: (1) compassion as the default tone, respectful voice and visible forgiveness through apology/repair; (2) family rituals, gratitude and praise language, and a written motto; and (3) intergenerational transfer, including the respectful role of grandparents and dua for righteous descendants. The required applied activity is a family motto and three rituals to begin during the month.
+
+**Editorial and safeguarding qualifications:** Compassion is paired with clear limits, safety and accountability. A “soft home” is not a silent home; adults and children can speak up about danger. Apology, repair, forgiveness, reconciliation, contact and restored trust are distinct. No one is required to forgive, hug, reconcile or return to unsafe contact, particularly in abuse, violence or coercion cases. Rituals are examples to adapt to schedules, disability, language, finances, separated households, family structure and consent. A family motto has value only when reflected in daily actions. Grandparents' experience is honoured without treating every custom as compulsory or overriding safety and rights.
+
+Contemporary research leads include UNICEF Asia Pacific's 20 April 2026 positive-parenting guide; UNICEF's communication guidance; UNICEF India's positive-parenting resource; UNICEF State of Palestine's family-routine guidance; and CDC's 30 April 2026 specific-praise guidance. These are educational sources, not Islamic primary evidence, clinical treatment or a universal family formula. Qur'anic anchors including Al-Furqan 25:74 are registered as research leads only. No Qur'anic quotation or Hadith is included. All religious and classical entries remain **UNVERIFIED** pending printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat review. Family-education, safeguarding/trauma-informed, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, safeguarding or publication approval is implied.
+
+**C04 initial first-draft production sequence complete:** 12/12 five-file chapter packages and 24/24 planned SVG visuals are committed. This is not scholarly approval, final validation or publication clearance.
