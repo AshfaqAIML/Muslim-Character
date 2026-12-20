@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C04
 
-This is the C04 course workspace. **Chapters 01–02 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and four original accessible SVG visuals. Chapters 03–12 remain at outline stage. The package is an unverified first draft, not scholarly-approved or publication-ready teaching material.
+This is the C04 course workspace. **Chapters 01–03 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and six original accessible SVG visuals. Chapters 04–12 remain at outline stage. The package is an unverified first draft, not scholarly-approved or publication-ready teaching material.
 
 ## Documents
 
@@ -32,8 +32,9 @@ This is the C04 course workspace. **Chapters 01–02 now have initial five-file 
 
 - Chapter 01 — [Parenthood and Amanah](books/VOLUME-01/chapters/CHAPTER-01-PARENTHOOD-AND-AMANAH.md): initial package drafted.
 - Chapter 02 — [The Status and Responsibilities of Mothers](books/VOLUME-01/chapters/CHAPTER-02-STATUS-AND-RESPONSIBILITIES-OF-MOTHERS.md): initial package drafted.
+- Chapter 03 — [The Status and Responsibilities of Fathers](books/VOLUME-01/chapters/CHAPTER-03-STATUS-AND-RESPONSIBILITIES-OF-FATHERS.md): initial package drafted.
 - The initial package contains a separate teacher answer key, preliminary source register and two original accessible non-depictive SVG visuals.
-- Initial drafting progress: **2/12 chapter packages and 4/24 planned SVG visuals**. Chapters 03–12 remain at outline stage.
+- Initial drafting progress: **3/12 chapter packages and 6/24 planned SVG visuals**. Chapters 04–12 remain at outline stage.
 - All religious source entries remain **UNVERIFIED**. Selected printed-source collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, educational/family, child-rights/safeguarding, Urdu/Arabic, editorial and accessibility review remain open.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
 
