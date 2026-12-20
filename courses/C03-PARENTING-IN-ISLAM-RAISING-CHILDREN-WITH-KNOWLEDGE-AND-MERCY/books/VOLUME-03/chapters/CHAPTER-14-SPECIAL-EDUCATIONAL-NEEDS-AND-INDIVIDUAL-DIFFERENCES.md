@@ -178,6 +178,8 @@ IEP میں بچے کی موجودہ صلاحیت، چند قابلِ پیمائ�
 
 **National Trust:** یہ ادارہ مخصوص قانونی دائرے میں autism، cerebral palsy، intellectual disability اور multiple disabilities سے متعلق welfare اور support schemes فراہم کرتا ہے۔ Disha، Vikaas، Niramaya اور دوسری اسکیموں کے نام یا پرانی تفصیل دیکھ کر خودکار اہلیت فرض نہ کریں؛ موجودہ scheme guidelines، منظور شدہ مرکز، عمر اور eligibility کی تصدیق کریں۔ [LAW-14-05]
 
+**جموں و کشمیر میں مقامی رابطے کی مثال:** Composite Regional Centre (CRC) Srinagar کی سرکاری ویب سائٹ اسے Bemina, Bye-Pass, Srinagar میں واقع rehabilitation و skill-development مرکز کے طور پر متعارف کراتی ہے اور UDID درخواست/تجدید کے سرکاری links بھی دیتی ہے۔ ویب سائٹ پر درج خدمات، متعلقہ شعبے، appointment، referral، عمر/اہلیت، موجودہ رابطہ اور سفر سے پہلے کی ضروریات براہِ راست مرکز سے معلوم کریں۔ یہ ذکر کسی مخصوص علاج، فوری appointment یا ہر ضلع میں خدمت کی دستیابی کی ضمانت نہیں۔ [SRC-14-10]
+
 **ماہر کی اہلیت:** RCI کے فعال رجسٹر میں متعلقہ rehabilitation professional کی رجسٹریشن/qualification جانچیں۔ ہر counsellor، therapist یا online coach ایک ہی سطح کی طبی یا تعلیمی اہلیت نہیں رکھتا۔ [SRC-14-09]
 
 قانونی معلومات کی یہ فہرست عمومی رہنمائی ہے، کسی انفرادی کیس پر قانونی مشورہ نہیں۔ اسکول کے ساتھ اختلاف ہو تو پہلے تحریری طور پر مسئلہ، بچے کی ضرورت، مانگی گئی سہولت اور جواب درج کریں۔ اس کے بعد اسکول کے سربراہ، متعلقہ تعلیمی افسر، مقامی disability authority یا مناسب legal-aid service سے رہنمائی لیں۔ فوری حفاظتی خطرے یا بدسلوکی کو عام تعلیمی تنازع سمجھ کر نہ چھوڑیں۔
