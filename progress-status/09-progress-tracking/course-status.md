@@ -181,7 +181,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | C01 — Marriage Preparation | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C02 — Married Life and Responsibilities | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C03 — Parenting | 3 | No manuscript workspace found | 0 / planned | Planned |
-| C04 — Motherhood and Fatherhood | 1 | Chapters 01–04 manuscripts, teacher keys, source registers and 8 SVG visuals committed | 4 / 12 | Initial drafts — review pending |
+| C04 — Motherhood and Fatherhood | 1 | Chapters 01–05 manuscripts, teacher keys, source registers and 10 SVG visuals committed | 5 / 12 | Initial drafts — review pending |
 | C05 — Childhood and Adolescent Tarbiyah | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C06 — Muslim Women | 2 | No manuscript workspace found | 0 / planned | Planned |
 | C07 — Muslim Men | 1 | No manuscript workspace found | 0 / planned | Planned |
@@ -1245,3 +1245,22 @@ Cross-course boundaries: C04 Chapter 02 owns maternal status, responsibilities a
 Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly/Hadith, obstetric/maternal-health, paediatric/newborn, perinatal mental-health, breastfeeding/lactation, family education, safeguarding, local service implementation, Urdu/Arabic, educational, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, medical, legal, safeguarding or publication approval is implied.
 
 **Next C04 task:** Chapter 05 — *Fatherhood, Presence and Emotional Support*. Re-open its exact outline, course architecture, source policy, assessment and safeguarding documents before drafting.
+
+
+### C04 — Chapter 05 initial editorial package committed — 20 December 2026
+
+C04 Chapter 05 — *Fatherhood, Presence and Emotional Support* — now has an initial five-file Urdu-first package on main: manuscript, separate teacher answer key, preliminary source register, Father Presence Ladder SVG and Bedtime Ritual Card SVG. C04 initial drafting progress is **5/12 chapter packages and 10/24 planned SVG visuals**. Chapters 06–12 remain at outline stage.
+
+The manuscript follows the approved scope: (1) Prophetic tenderness with children, the Usamah/al-Hasan report, the Fatimah welcome report and listening at the child's level; (2) daily ten-minute father-child connection, one-to-one activities and entering the child's world; and (3) warmth with clear limits, bedtime routines and repair after anger.
+
+**Hadith distinctions:** Bukhari 5997 is the report about kissing al-Hasan and mercy; Bukhari 6003 is the distinct report about placing Usamah and al-Hasan on two thighs and embracing them; Tirmidhi 3872 and Abu Dawud 5217 record the Fatimah welcome report. The source register distinguishes Imam al-Tirmidhi's own grading from the page's separately displayed Darussalam grade and records al-Albani's displayed grade for Abu Dawud 5217. All Hadith entries remain **UNVERIFIED** pending selected printed-edition collation and qualified review.
+
+**Practice qualifications:** The ten-minute ritual is an adaptable educational starting point, not a scientifically established minimum, clinical prescription or measure of parental love. C03 Chapter 11's fifteen-minute daily listening activity has a broader child-focused scope; the two figures are separate teaching exercises, not competing thresholds. The chapter respects a child's bodily boundaries and communication preferences, keeps bedtime practice optional and non-prescriptive, and explains that a father should apologise for harmful adult conduct without surrendering reasonable limits or demanding immediate forgiveness.
+
+Contemporary sources include Zheng et al.'s 2026 meta-analysis (65 studies; weighted correlations .10–.22 between father involvement and young children's social-emotional competence, associations not proof of causation), a 2024 systematic review on father involvement and early emotion regulation (ten studies; no significant direct pooled link reported in the abstract, with moderated associations), UNICEF Asia-Pacific positive-parenting guidance (20 April 2026), CDC child-led play guidance, UNICEF communication guidance, the WHO-hosted Parenting for Lifelong Health parent handbook and parent anger-management/repair guidance. These are educational/research sources, not Islamic primary evidence or guarantees for individual outcomes.
+
+Cross-course boundaries: C04 Chapter 03 owns the father's general responsibilities; Chapter 06 owns detailed financial provision and household finance; C03 Chapter 11 owns child-focused communication/listening by age; C03 Chapter 15 owns broad parent role-modelling; C03 Chapter 16 owns the partnership between parents. This chapter focuses on father-child emotional presence and practical relationship routines.
+
+All Hadith locators remain **UNVERIFIED**. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly/Hadith review, child/family education, developmental and safeguarding review, Urdu/Arabic proofreading, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, safeguarding or publication approval is implied.
+
+**Next C04 task:** Chapter 06 — *Financial Provision and Household Responsibility*. Re-open its exact outline, course architecture, source policy, assessment and safeguarding documents before drafting.
