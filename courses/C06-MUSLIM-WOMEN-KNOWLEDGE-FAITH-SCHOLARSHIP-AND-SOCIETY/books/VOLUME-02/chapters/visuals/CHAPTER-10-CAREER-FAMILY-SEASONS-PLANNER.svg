@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+  <title id="title">پیشہ اور خاندان — زندگی کے ادوار کا منصوبہ</title>
+  <desc id="desc">ایک غیر تصویری منصوبہ ساز جس میں تعلیم، کام، دیکھ بھال، وقفہ یا دوبارہ تربیت جیسے ممکنہ ادوار کے ساتھ ایمان، خاندان، صحت، مہارت اور مدد کے نظام کو منصوبہ بندی کے مستقل پہلو دکھایا گیا ہے۔ یہ کوئی لازمی زندگی کی ترتیب نہیں۔</desc>
+  <defs>
+    <style>
+      .heading{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:34px;font-weight:700;fill:#172554}
+      .sub{font-family:"Noto Sans Arabic",sans-serif;font-size:19px;fill:#334155}
+      .head{font-family:"Noto Sans Arabic",sans-serif;font-size:22px;font-weight:700;fill:#ffffff}
+      .body{font-family:"Noto Sans Arabic",sans-serif;font-size:19px;fill:#1e293b}
+      .small{font-family:"Noto Sans Arabic",sans-serif;font-size:16px;fill:#475569}
+      .panel{fill:#ffffff;stroke:#cbd5e1;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1200" height="850" fill="#f8fafc"/>
+  <text x="600" y="62" class="heading" text-anchor="middle" direction="rtl">پیشہ اور خاندان — زندگی کے ادوار کا منصوبہ</text>
+  <text x="600" y="100" class="sub" text-anchor="middle" direction="rtl">یہ ممکنہ مثالیں ہیں؛ ہر فرد کی زندگی کی ترتیب مختلف ہو سکتی ہے۔</text>
+
+  <rect x="65" y="140" width="510" height="58" rx="14" fill="#1d4ed8"/>
+  <text x="320" y="177" class="head" text-anchor="middle" direction="rtl">ممکنہ ادوار</text>
+  <rect x="625" y="140" width="510" height="58" rx="14" fill="#0f766e"/>
+  <text x="880" y="177" class="head" text-anchor="middle" direction="rtl">ہر دور میں دیکھنے کے پہلو</text>
+
+  <g>
+    <rect x="65" y="220" width="510" height="76" rx="14" class="panel"/>
+    <text x="540" y="251" class="body" text-anchor="end" direction="rtl">تعلیم اور بنیادی مہارت</text>
+    <text x="540" y="279" class="small" text-anchor="end" direction="rtl">مطالعہ، تربیت، رہنمائی اور تجربہ</text>
+    <rect x="65" y="310" width="510" height="76" rx="14" class="panel"/>
+    <text x="540" y="341" class="body" text-anchor="end" direction="rtl">ملازمت، کاروبار یا تحقیق</text>
+    <text x="540" y="369" class="small" text-anchor="end" direction="rtl">کام، آمدنی، ٹیم اور پیشہ ورانہ ترقی</text>
+    <rect x="65" y="400" width="510" height="76" rx="14" class="panel"/>
+    <text x="540" y="431" class="body" text-anchor="end" direction="rtl">خاندانی یا نگہداشت کی ذمہ داریاں</text>
+    <text x="540" y="459" class="small" text-anchor="end" direction="rtl">بچوں، بزرگوں یا ضرورت مندوں کی خدمت</text>
+    <rect x="65" y="490" width="510" height="76" rx="14" class="panel"/>
+    <text x="540" y="521" class="body" text-anchor="end" direction="rtl">وقفہ، صحت یا نئی سمت</text>
+    <text x="540" y="549" class="small" text-anchor="end" direction="rtl">آرام، علاج، دوبارہ تربیت یا کام میں واپسی</text>
+
+    <rect x="625" y="220" width="510" height="76" rx="14" class="panel"/>
+    <text x="1100" y="251" class="body" text-anchor="end" direction="rtl">ایمان اور عبادت</text>
+    <text x="1100" y="279" class="small" text-anchor="end" direction="rtl">فرض عبادت، علم اور عملی سہولت</text>
+    <rect x="625" y="310" width="510" height="76" rx="14" class="panel"/>
+    <text x="1100" y="341" class="body" text-anchor="end" direction="rtl">خاندان اور تعلقات</text>
+    <text x="1100" y="369" class="small" text-anchor="end" direction="rtl">مشاورت، تعاون اور منصفانہ تقسیم</text>
+    <rect x="625" y="400" width="510" height="76" rx="14" class="panel"/>
+    <text x="1100" y="431" class="body" text-anchor="end" direction="rtl">صحت اور آرام</text>
+    <text x="1100" y="459" class="small" text-anchor="end" direction="rtl">علاج، آرام، حفاظت اور حدود</text>
+    <rect x="625" y="490" width="510" height="76" rx="14" class="panel"/>
+    <text x="1100" y="521" class="body" text-anchor="end" direction="rtl">مہارت اور مدد کا نظام</text>
+    <text x="1100" y="549" class="small" text-anchor="end" direction="rtl">استاد، مینٹور، خاندان، ساتھی اور ادارہ</text>
+  </g>
+
+  <rect x="65" y="610" width="1070" height="145" rx="20" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <text x="600" y="654" class="head" text-anchor="middle" fill="#0f172a" direction="rtl">ہر مرحلے پر تین سوال</text>
+  <text x="600" y="696" class="body" text-anchor="middle" direction="rtl">اس وقت میری اہم اقدار کیا ہیں؟  •  مجھے کس مدد کی ضرورت ہے؟</text>
+  <text x="600" y="731" class="body" text-anchor="middle" direction="rtl">حالات بدلیں تو اپنے منصوبے میں کیا تبدیلی لاؤں؟</text>
+  <text x="600" y="795" class="small" text-anchor="middle" direction="rtl">یہ لچک دار منصوبہ ساز ہے؛ شادی، اولاد یا ملازمت کی کوئی لازمی ترتیب مقرر نہیں کرتا۔</text>
+</svg>
