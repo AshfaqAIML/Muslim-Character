@@ -251,7 +251,7 @@ Why it belongs here: the chapter carries its part's purpose — define manhood, 
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — The Muslim Man's Foundation (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 13+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first package committed; source collation and review pending.
 
 **Educational purpose**
 
@@ -1408,7 +1408,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Hadith printed editions and numbering systems | Not locked in this workspace | Record the exact editions and numbering used by the reference register. |
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 
-Current production state of this course: Planned — no manuscript. Architecture and outlines are planning only; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
+Current production state of this course: Chapters 01–02 have initial five-file Urdu-first packages (2/13 packages and 4/26 SVG visuals). Chapters 03–13 remain outline-only. Source collation, scholarly, educational, safeguarding, language, editorial and accessibility review remain pending; no scholarly approval or publication status may be claimed.
 
 ---
 
