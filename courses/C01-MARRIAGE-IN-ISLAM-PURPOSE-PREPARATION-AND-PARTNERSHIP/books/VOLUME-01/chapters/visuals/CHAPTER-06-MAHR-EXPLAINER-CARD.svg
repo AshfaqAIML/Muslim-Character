@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Mahr explainer card</title>
+<desc id="desc">An Urdu-first educational card explaining that mahr is the wife's right, not a price or family property, and showing prompt and deferred portions with a reminder to document terms and seek qualified Hanafi guidance.</desc>
+<rect width="1200" height="760" rx="28" fill="#f5f2e9"/>
+<text x="600" y="72" text-anchor="middle" font-size="40" font-family="Noto Naskh Arabic, serif" fill="#173d36">مہر: بیوی کا حق</text>
+<text x="600" y="112" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#4d655c">MAHR · A financial right arising from marriage</text>
+<rect x="100" y="155" width="1000" height="120" rx="22" fill="#dcece3" stroke="#4f8068" stroke-width="2"/>
+<text x="600" y="204" text-anchor="middle" font-size="31" font-family="Noto Naskh Arabic, serif" fill="#183e31">قیمت نہیں، حق ہے</text>
+<text x="600" y="244" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#355b49">Not a purchase price · Not the family's property</text>
+<path d="M600 280 V320" stroke="#4f8068" stroke-width="4"/>
+<rect x="100" y="330" width="475" height="160" rx="20" fill="#e4e8f5" stroke="#747eaa" stroke-width="2"/>
+<text x="337" y="382" text-anchor="middle" font-size="31" font-family="Noto Naskh Arabic, serif" fill="#343b68">مہرِ معجل</text>
+<text x="337" y="425" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#4c557f">Prompt portion</text>
+<text x="337" y="460" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#4c557f">Clarify when and how it is paid</text>
+<rect x="625" y="330" width="475" height="160" rx="20" fill="#f5e8d5" stroke="#ad8757" stroke-width="2"/>
+<text x="862" y="382" text-anchor="middle" font-size="31" font-family="Noto Naskh Arabic, serif" fill="#66482b">مہرِ مؤجل</text>
+<text x="862" y="425" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#80613c">Deferred portion</text>
+<text x="862" y="460" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#80613c">Record the agreed payment terms</text>
+<rect x="100" y="525" width="1000" height="145" rx="20" fill="#e6edf0" stroke="#67818e" stroke-width="2"/>
+<text x="600" y="570" text-anchor="middle" font-size="26" font-family="Noto Naskh Arabic, serif" fill="#254354">واضح لکھیں، سمجھ کر طے کریں</text>
+<text x="600" y="608" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#426071">Amount · nature · prompt/deferred portion · payment terms</text>
+<text x="600" y="640" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#426071">Specific rulings require a qualified Hanafi scholar.</text>
+<text x="600" y="715" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#7c4538">Educational overview only · Not a fatwa or legal opinion</text>
+</svg>
