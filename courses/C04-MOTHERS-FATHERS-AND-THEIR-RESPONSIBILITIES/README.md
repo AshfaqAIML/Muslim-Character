@@ -2,24 +2,22 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C04
 
-This is the C04 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the C04 course workspace. **Chapter 01 now has an initial five-file Urdu-first editorial package**: manuscript, separate teacher answer key, preliminary source register and two original accessible SVG visuals. Chapters 02–12 remain at outline stage. The package is an unverified first draft, not scholarly-approved or publication-ready teaching material.
 
 ## Documents
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
 
-- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (12 chapter outlines)
+- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (12 chapters)
+- [Chapter production index](books/VOLUME-01/chapters/README.md)
 
 ## Quick facts
 
 - Core textbook: *Muslim Motherhood and Fatherhood: Compassion, Responsibility and Family Leadership*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 18+ · Prerequisites: C03 recommended
-- Status: **Planned — architecture and outlines only**
+- Status: **Initial drafting underway — 1/12 chapter packages and 2/24 planned SVG visuals; all human review gates remain open**
 
 ## How to write a chapter here
 
@@ -28,3 +26,13 @@ teaching material.
 3. Verify every religious source through the approved register before writing.
 4. Follow the textbook template and editorial style guide.
 5. Submit for educational, editorial and scholarly review — no self-approval.
+
+
+## Production status
+
+- Chapter 01 — [Parenthood and Amanah](books/VOLUME-01/chapters/CHAPTER-01-PARENTHOOD-AND-AMANAH.md): initial package drafted.
+- The initial package contains a separate teacher answer key, preliminary source register and two original accessible non-depictive SVG visuals.
+- Initial drafting progress: **1/12 chapter packages and 2/24 planned SVG visuals**. Chapters 02–12 remain at outline stage.
+- All religious source entries remain **UNVERIFIED**. Selected printed-source collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, educational/family, child-rights/safeguarding, Urdu/Arabic, editorial and accessibility review remain open.
+- D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
+
