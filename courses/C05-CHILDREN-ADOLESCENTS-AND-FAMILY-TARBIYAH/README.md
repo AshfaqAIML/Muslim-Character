@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C05
 
-This is the C05 course architecture workspace. **Chapters 01–06 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and ten original accessible SVG visuals. Chapters 07–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
+This is the C05 course architecture workspace. **Chapters 01–07 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and ten original accessible SVG visuals. Chapters 08–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
 
 ## Documents
 
@@ -17,8 +17,8 @@ This is the C05 course architecture workspace. **Chapters 01–06 now have initi
 - Core textbook: *Growing Up Muslim: Childhood, Adolescence and the Journey to Responsibility*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 13–25 for learner edition; parent edition 18+ · Prerequisites: B05 and B06
-- Status: **Initial drafting underway — Chapters 01–06/12 packages committed; review pending**
-- Initial drafting progress: **6/12 five-file chapter packages and 12/24 planned SVG visuals**
+- Status: **Initial drafting underway — Chapters 01–07/12 packages committed; review pending**
+- Initial drafting progress: **7/12 five-file chapter packages and 14/24 planned SVG visuals**
 
 ## How to write a chapter here
 
@@ -95,3 +95,18 @@ Chapter 05 distinguishes bodily hygiene from ritual taharah; introduces wudu, gh
 Chapter 06 follows the approved three-topic outline. It presents haya as positive dignity and responsibility for boys and girls; explains bodily, household and basic digital privacy; and provides a shame-free conversation framework for feelings, relationships, marriage and engagement. It distinguishes ordinary privacy from unsafe secrecy and signposts safe-adult support for coercion, inappropriate touch, threats, blackmail or image-based pressure. The manuscript does not require personal disclosures or tell learners to investigate/confront anyone. Qur'an 24:30–31 and 24:58–59 and Sahih Muslim 35a remain UNVERIFIED research leads pending printed-source, translation and scholarly review. The online locator for the Hadith is not treated as final project verification. India Child Helpline 1098, emergency 112 and POCSO Section 19 are service/legal research references, not a complete institutional SOP or legal advice. Chapters 07–12 remain outline-only. All human review gates remain open.
 
 **C05 initial drafting progress:** 6/12 five-file chapter packages and 12/24 planned SVG visuals.
+
+
+## Chapter 07 initial package — 20 December 2026
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-07-FRIENDSHIPS-AND-PEER-PRESSURE.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Pressure Scenario Cards SVG](books/VOLUME-01/chapters/visuals/CHAPTER-07-PRESSURE-SCENARIO-CARDS.svg)
+- [Open-Door Agreement SVG](books/VOLUME-01/chapters/visuals/CHAPTER-07-OPEN-DOOR-AGREEMENT.svg)
+
+Chapter 07 follows the exact three-topic outline. It treats the influence of close companionship without stigmatizing friends by background or making categorical claims about interfaith friendship. It provides refusal scripts for party, substance and relationship pressure, alongside a safe exit plan, family code word and backup transport. The parent connection section establishes a “no explosion” response: protect and listen first, then discuss accountability when safe. The chapter includes appropriate contact with friends' families and positive home hosting. It complements B05 Chapter 05's learner-facing *Friendship and Peer Pressure* material rather than duplicating it.
+
+Sunan Abi Dawud 4833 and Qur'an 43:67 remain UNVERIFIED research locators pending selected printed-source, translation, grading and tafsir review. UNICEF India and UNICEF regional guidance provide parenting/education context, not Islamic primary evidence. The Government of India PIB release dated 18 December 2026 confirms national de-addiction helpline 14446; reconfirm the number and local J&K services at publication. The text does not diagnose substance use or replace clinical/safeguarding support. All human review gates remain open.
+
+**C05 initial drafting progress:** 7/12 five-file chapter packages and 14/24 planned SVG visuals.
