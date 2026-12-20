@@ -156,3 +156,15 @@ The initial five-file package follows the controlling outline: (1) communication
 - [Monthly Review Agenda (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-09-MONTHLY-REVIEW-AGENDA.svg)
 
 **Production status:** 9/13 initial chapter packages and 18/26 planned SVG visuals. Religious sources remain UNVERIFIED; scholarly, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending. Drafting is not approval or publication.
+
+## Chapter 10 — Conflict, Reconciliation and Mediation — initial editorial package
+
+The initial five-file package follows the exact outline: (1) conflict rules—no contempt, curse or exposure, careful treatment of private/intimate matters, and anger/time-out guidance linked to B06 Chapter 08; (2) repair and forgiveness—a sincere apology framework, restitution where harm was done, and forgiveness considered through Qur'an 3:134 without coercion; and (3) mediation—Qur'an 4:35 as a research anchor for hakamayn, wise neutral mediators and normalising professional counselling. Modern tools are not described as religious formulas or fixed rulings. The package explicitly distinguishes safe disagreement from abuse/coercion and cross-refers detailed protection to C02 Chapter 11.
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-10-CONFLICT-RECONCILIATION-AND-MEDIATION.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Conflict Rules Poster (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-10-CONFLICT-RULES-POSTER.svg)
+- [Mediation Pathway Diagram (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-10-MEDIATION-PATHWAY-DIAGRAM.svg)
+
+**Production status:** 10/13 initial chapter packages and 20/26 planned SVG visuals. Qur'anic, Hadith and classical Hanafi source leads remain UNVERIFIED. Specialist scholarly, counselling/safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain pending. Drafting is not approval or publication.
