@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 4
 - **Target Learner:** 18+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file Urdu-first editorial package committed — human review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial five-file Urdu-first editorial package committed on 20 December 2026.** The manuscript, separate teacher answer key, preliminary source register and two accessible SVG visuals are present. All religious entries remain UNVERIFIED; clinical, scholarly, educational, safeguarding and publication reviews remain pending.
 
 ## Chapter Purpose
 
@@ -89,12 +89,17 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first manuscript committed
+- Separate teacher answer key: Committed
+- Preliminary source register: Committed; religious entries remain UNVERIFIED
+- Visual 1: Maternal Journey Map SVG committed
+- Visual 2: Postnatal Support Plan Template SVG committed
+- Selected printed-source collation: Not started
+- Qualified scholarly and Hadith review: Pending
+- Maternal-health/obstetric and paediatric review: Pending
+- Perinatal mental-health and family-education review: Pending
+- Safeguarding, Urdu/Arabic, editorial and accessibility review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
@@ -102,3 +107,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Initial editorial package — 20 December 2026
+
+- [Urdu-first manuscript](../chapters/CHAPTER-04-MATERNAL-CARE-AND-CHILD-DEVELOPMENT.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Maternal Journey Map SVG](../chapters/visuals/CHAPTER-04-MATERNAL-JOURNEY-MAP.svg)
+- [Postnatal Support Plan Template SVG](../chapters/visuals/CHAPTER-04-POSTNATAL-SUPPORT-PLAN-TEMPLATE.svg)
+
+**Editorial and evidence qualifications:** “Forty days” is treated as an optional family-support planning window, not a universal medical recovery period or a fiqh ruling on nifas. No Hadith promising a fixed reward for pregnancy/childbirth or prescribing a forty-day custom has been selected. Qur'anic references remain research locators pending printed-source and tafsir review. The two-year breastfeeding passage is kept distinct from WHO/UNICEF health recommendations; neither is used to shame or compel a mother.
+
+The first-year milestone overview contains examples, not a diagnostic test. Postpartum mental-health screening and clinical evaluation are for trained health personnel; severe symptoms require prompt professional/emergency assessment. WHO, NHM and developmental references in the source register are clinical/educational context, not Islamic primary evidence or individual medical advice. Cross-course boundaries with C04 Chapters 02, 05, 06 and C03 are preserved.
