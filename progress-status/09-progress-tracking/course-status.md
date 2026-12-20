@@ -1016,3 +1016,22 @@ Contemporary research leads include the WHO/UNICEF/World Bank Nurturing Care Fra
 D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions. No scholarly, clinical, educational or publication approval is implied.
 
 **Next C03 task:** Volume I initial-draft audit and transition planning for Volume II — Chapter 07. Re-open the exact Chapter 07 outline and course architecture before drafting.
+
+
+## C03 — Chapter 07 initial editorial package — 20 December 2026
+
+C03 Chapter 07 — *Teaching Faith to Young Children* — now has an initial five-file package on `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register, Faith Teaching Sequence Card SVG and Question Notebook Guide SVG. Initial drafting progress: **7/17 chapter packages and 14/34 planned SVG visuals** (Volume I: 6/6 chapters and 12/12 visuals; Volume II: 1/6 chapters and 2/12 visuals).
+
+The package follows the exact outline for children aged 4–7: (1) love-first faith—introducing Allah as the Loving Creator, the Prophet ﷺ as beloved before detailed Seerah, and Jannah's gardens and glad tidings before frightening warnings; (2) story and example—simple verified Prophetic stories (with the YE-02 dependency preserved), parents' visible worship as the child's curriculum, and an affectionate, playful introduction to Salah around age seven; and (3) children's questions—including the sensitive “Where is Allah?” question, welcoming curiosity and starting a question notebook. The practical activity is to record questions and answer one daily. The manuscript keeps all child-facing Aqidah wording provisional for specialist review, rejects anthropomorphic or spatial depictions, does not use Jahannam as a behaviour threat, and does not create Prophetic dialogue or story details.
+
+**Important Hadith qualification:** Sunan Abi Dawud 495 is recorded only as a preliminary locator. The accessible online matn contains not only the seven-year prayer instruction but also disciplinary wording relating to age ten and separate sleeping arrangements; it must not be silently truncated. The manuscript does not issue a fiqh ruling or endorse physical punishment. Qualified Hanafi scholarly review of the complete narration and interpretation is outstanding; the project's safeguarding policy excludes hitting, humiliation, threats and coercion as educational methods.
+
+Religious research leads include Qur'an 31:13–19, 21:107, 2:25, 18:107, 85:14, 112:1–4 and 42:11; Sunan Abi Dawud 495; and Sahih al-Bukhari 5997 if retained. All remain **UNVERIFIED** pending selected printed editions, exact text, translation, tafsir/sharh, grading comparisons and specialist review. Preliminary Aqidah research includes Hanafi/Maturidi secondary and classical source leads for the “Where is Allah?” question; no institutional wording has been approved.
+
+Contemporary research leads include CDC preschool positive-parenting guidance (updated 20 February 2026), an open 2023 study of religious and moral questions among preschool children aged 4–6, Lee et al.'s 2023 study of children's attributions of positive and negative traits to God, Roehlkepartain's 10 September 2025 discussion of children's big questions, and AAP/HealthyChildren's family media plan (updated 20 January 2026). These are research leads with age and population limitations, not religious authorities or local clinical guidance.
+
+**YE-02 dependency:** the current YE-02 README and outline state that no commissioned specification, chapter list or manuscript exists. No specific story or chapter is invented or attributed to YE-02; its C03 cross-reference remains a future dependency.
+
+All religious entries remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat Aqidah and Hadith/fiqh review, developmental/educational review, safeguarding, Urdu/Arabic, editorial and accessibility review remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, medical, educational or publication approval is implied.
+
+**Next C03 task:** Chapter 08 — *Manners, Character and Habits*. Re-open its exact outline and course/source/assessment/safeguarding requirements before drafting.
