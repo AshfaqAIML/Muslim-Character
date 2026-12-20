@@ -1531,7 +1531,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The academic biographical sources for women scholars are not yet collected and verified. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state at the time of this update: Chapters 01–07 have initial Urdu-first five-file editorial packages committed; Chapters 08–14 remain at outline stage. This consolidated file remains a planning reference, not a manuscript or scholarly approval. Source collation, scholarly, educational, safeguarding, Urdu/Arabic, editorial, accessibility and publication reviews remain open for every chapter.
+Current production state at the time of this update: Chapters 01–08 have initial Urdu-first five-file editorial packages committed; Chapters 09–14 remain at outline stage. This consolidated file remains a planning reference, not a manuscript or scholarly approval. Source collation, scholarly, educational, safeguarding, Urdu/Arabic, editorial, accessibility and publication reviews remain open for every chapter.
 
 ---
 
