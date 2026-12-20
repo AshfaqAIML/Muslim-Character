@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial draft production in progress.** Course Chapter 09 now has an initial five-file Urdu-first editorial package; Chapters 10–14 remain outline-only. The package is not reviewed or approved teaching material, and no scholarly or publication approval is implied.
 
 ## Book Identity
 
@@ -42,6 +42,14 @@ Identify major women scholars and Hadith transmitters; explain core Islamic righ
 6. [Contemporary Questions Facing Muslim Women.](chapter-outlines/CHAPTER-14-OUTLINE.md)
 
 Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 and must not be renumbered or retitled without a curriculum-owner decision.
+
+## Initial manuscript production record
+
+- **Course Chapter 09 — Marriage, Rights and Family Responsibilities:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register, Women's Rights Summary Card SVG and Cultural Correction Guide SVG committed; review pending.
+- **Progress:** 1 / 6 proposed Volume II chapter packages; 2 / 12 proposed Volume II SVG visuals.
+- **Remaining chapters:** Course Chapters 10–14 remain outline-only.
+- **Source status:** all source-register entries remain UNVERIFIED pending selected printed-edition collation and qualified review.
+- **Owner decisions:** D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain unresolved curriculum-owner decisions.
 
 ## Source and Reference Requirements
 
