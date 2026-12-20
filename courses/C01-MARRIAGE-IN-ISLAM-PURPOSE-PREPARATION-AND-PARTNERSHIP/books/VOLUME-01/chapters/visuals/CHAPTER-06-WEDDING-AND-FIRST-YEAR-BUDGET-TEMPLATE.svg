@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">Wedding and first-year budget planning template</title>
+<desc id="desc">A fictional Urdu-English budget worksheet with categories for wedding costs, monthly household expenses, reliable income, savings and emergency funds. Blank fields are provided; no real personal financial information is shown.</desc>
+<rect width="1200" height="850" rx="26" fill="#f2f5f3"/>
+<rect x="70" y="45" width="1060" height="760" rx="20" fill="#fff" stroke="#587b6a" stroke-width="3"/>
+<text x="600" y="100" text-anchor="middle" font-size="35" font-family="Noto Naskh Arabic, serif" fill="#214538">شادی اور پہلے سال کا بجٹ</text>
+<text x="600" y="137" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#567267">WEDDING &amp; FIRST-YEAR HOUSEHOLD BUDGET · FICTIONAL TEMPLATE</text>
+<rect x="110" y="165" width="980" height="52" rx="8" fill="#e2eee7"/>
+<text x="140" y="199" font-size="21" font-family="sans-serif" fill="#254b39">One-time wedding / setup costs</text>
+<text x="1050" y="199" text-anchor="end" font-size="18" font-family="sans-serif" fill="#426b56">Estimated · Actual</text>
+<g font-family="Noto Naskh Arabic, serif" font-size="21" fill="#294638">
+<text x="1040" y="260" text-anchor="end">نکاح / دستاویزات</text>
+<text x="1040" y="310" text-anchor="end">کھانا / دعوت</text>
+<text x="1040" y="360" text-anchor="end">لباس / سفر</text>
+<text x="1040" y="410" text-anchor="end">رہائش کی تیاری</text>
+</g>
+<g stroke="#a5b7ad" stroke-width="2"><line x1="130" y1="270" x2="650" y2="270"/><line x1="130" y1="320" x2="650" y2="320"/><line x1="130" y1="370" x2="650" y2="370"/><line x1="130" y1="420" x2="650" y2="420"/></g>
+<rect x="110" y="450" width="980" height="52" rx="8" fill="#e5eaf3"/>
+<text x="140" y="484" font-size="21" font-family="sans-serif" fill="#334766">Monthly household plan</text>
+<g font-family="Noto Naskh Arabic, serif" font-size="20" fill="#334766">
+<text x="1040" y="545" text-anchor="end">رہائش · خوراک · بل</text>
+<text x="1040" y="595" text-anchor="end">سفر · علاج · قرض</text>
+<text x="1040" y="645" text-anchor="end">بچت · ہنگامی فنڈ</text>
+</g>
+<g stroke="#aab5c5" stroke-width="2"><line x1="130" y1="555" x2="650" y2="555"/><line x1="130" y1="605" x2="650" y2="605"/><line x1="130" y1="655" x2="650" y2="655"/></g>
+<rect x="110" y="690" width="980" height="76" rx="10" fill="#f6eadb"/>
+<text x="600" y="722" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#654b2f">Monthly balance = reliable net income − total monthly expenses</text>
+<text x="600" y="750" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#7a5b3d">Use fictional figures in class · No personal financial disclosure required</text>
+</svg>
