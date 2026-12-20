@@ -1,3 +1,21 @@
+### C06 — Chapter 14 initial editorial package — 20 December 2026
+
+## Chapter 14 production record — 20 December 2026
+
+Chapter 14 — *Contemporary Questions Facing Muslim Women* — has an initial five-file Urdu-first editorial package committed under the proposed Volume II allocation: manuscript, separate teacher answer key, preliminary source and referral register, Contemporary Questions Map SVG and FAQ Curation Template SVG. This completes the proposed C06 first-draft production target: **14/14 initial chapter packages** and **28/28 planned SVG visuals**. Volume I remains **8/8 packages and 16/16 visuals**; Volume II is now **6/6 packages and 12/12 visuals**.
+
+The package follows the approved three-topic outline: (1) collecting current questions — identity, feminism and Islam, marriage delays, education/career, Muslim women's lives in non-Muslim-majority societies and spiritual nurture at home; (2) answering honestly — source-first method, careful description of scholarly disagreement and separation of cultural custom from religious ruling; and (3) directing help — a question notebook, qualified scholars, counselling/legal referrals and a safe sisterhood support circle. It includes exactly ten FAQ entries and a structured exercise for curating ten sourced questions with answer limits and referrals. It avoids treating feminism as one uniform position, imposing one life plan, or turning an academic or public-service source into a fatwa.
+
+**Referral qualifications:** Digital official sources screened 20 December 2026 include Tele-MANAS (14416; PIB Ministry of Health release dated 9 October 2026 describes 24/7 multilingual support), Ministry of Women and Child Development Women Helpline (181), NALSA legal aid (15100), Child Helpline (1098), Ministry of Home Affairs ERSS (112), Srinagar District Government helpline directory, and the official Constitution of India edition as on 1 May 2026. These are referral research leads only. Human review must confirm current service operation, eligibility, local J&K/UT implementation, language access and publication wording. A helpline does not guarantee a case outcome; emergency services, counselling, legal aid and religious advice are distinct.
+
+**Academic and religious source qualifications:** Oxford Handbook chapter by Mulki Al-Sharmani (published 21 May 2026) and the 2024 *Modern Asian Studies* article on Muslim women's activism in India are academic research leads, not universal positions or fatwas. Qur'anic and fiqh leads remain unverified pending selected printed-edition collation and qualified Sunni Hanafi/Ahl-e-Sunnat review. No verbatim Arabic Qur'anic or Hadith passage is reproduced.
+
+Both original non-depictive SVGs include title and description elements. Educational, scholarly, legal-resource, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. All fourteen chapter packages are initial drafts only; course completion does not mean scholarly or publication approval.
+
+**Next work after chapter production:** conduct a coordinated C06 source-collation and review pass across all 14 chapter registers; confirm D-03 and D-04 with the curriculum owner; complete educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews; then pass through the nine publication gates. No new chapter is planned in the current 14-chapter architecture.
+
+---
+
 ### C06 — Chapter 13 initial editorial package — 20 December 2026
 
 ## Chapter 13 production record — 20 December 2026
@@ -10,7 +28,7 @@ The package follows the approved three-topic outline: (1) the leadership questio
 
 All religious and historical entries remain **UNVERIFIED** pending selected printed-edition collation, exact primary-source review and qualified Sunni Hanafi/Ahl-e-Sunnat scholarly assessment. The qualified spectrum on the Persia report, judicial authority, ifta and modern political leadership requires specialist review. Educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No fatwa, legal ruling or publication approval is implied.
 
-**Next C06 task:** Chapter 14 — *Contemporary Questions Facing Muslim Women*. Re-open its exact outline and governing source, teaching, assessment and safeguarding documents before drafting.
+**Next C06 task:** No further chapter is planned. Begin coordinated source collation and formal review across C06 Chapters 01–14; confirm D-03 and D-04 with the curriculum owner.
 
 ---
 
