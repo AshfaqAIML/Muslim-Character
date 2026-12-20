@@ -1456,3 +1456,19 @@ The package follows the approved three-topic structure: (1) the duty of protecti
 All legal, safeguarding, medical/clinical, trauma-informed, educational, scholarly, India/J&K service, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No legal, clinical, scholarly, institutional, educational or publication approval is implied.
 
 **Next C05 phase:** Full source collation and qualified legal, safeguarding, scholarly, educational, clinical, Urdu/Arabic, editorial and accessibility reviews; resolve D-03/D-04 and all production gates before publication.
+
+---
+
+### C06 — Chapter 01 initial editorial package committed — 20 December 2026
+
+**Chapter 01 — *Women in the Qur'anic Worldview*** now has an initial five-file Urdu-first package on \`main\`: manuscript, separate teacher answer key, preliminary source register, Qur'anic Texts Reference Set SVG and Context Reading Guide SVG. The Volume I chapter index is updated. C06 initial drafting progress is **1/14 chapter packages and 2/28 planned SVG visuals** across the proposed full course allocation. Chapters 02–14 remain outline-only. The two-volume chapter allocation is still the D-03 editorial proposal; it is not an approved curriculum decision.
+
+The package follows the exact three-topic outline: (1) foundational texts — the single soul and its mate (4:1), spouses as garments (2:187), and the honoured children of Adam (17:70); (2) personhood affirmed — direct Qur'anic address to women, the believing women's pledge (60:12), and their own spiritual agency/accountability; and (3) misreadings corrected — the full context of the "deficient in intelligence and religion" Hadith, the Qur'anic Adam-and-his-wife narrative, and the distinction between revelation and culture. The practical application is a five-text study-circle note.
+
+**Religious-source qualifications:** Qur'anic references are locators only; no Arabic or verbatim Kanz-ul-Iman wording is claimed as finally collated. The selected printed Mushaf, approved Kanz-ul-Iman edition and relevant tafsir must be recorded and checked. Sahih al-Bukhari 304 was located online and its complete Eid context and stated examples have been used as a draft-level research lead; it is not yet collated in the project's selected printed edition. Badr al-Din al-'Ayni's *'Umdat al-Qari* is a commentary lead for the limits of generalising the narration; exact printed edition, volume/page, context and qualified Hanafi/Ahl-e-Sunnat review remain pending. Qur'an 2:282's debt-documentation context must not be generalised to every evidentiary category. The Adam narrative is based on Qur'an 2:35–37, 7:19–23 and 20:115–123; no inherited guilt or sole blame of women is attributed.
+
+**Teaching and safeguarding qualifications:** Learners are not asked to disclose personal experiences, menstrual history, family arrangements, marital questions or private religious practice. Do not turn the Hadith into gender-based insult or a judgement on an individual's intellect or spiritual worth. Do not stage a class debate on women's dignity. Questions requiring detailed fiqh, testimony law or personal rulings must be referred to a qualified Sunni Hanafi scholar. Cultural customs are not automatically divine commands; neither should a custom be declared unlawful without proper evidence and qualified review.
+
+All Qur'anic Arabic/Urdu, Tafsir, Hadith, Hadith commentary, Hanafi fiqh, historical, educational, safeguarding, Urdu/Arabic proofreading, editorial and SVG accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, educational, safeguarding or publication approval is implied.
+
+**Next C06 task:** Chapter 02 — *Spiritual Equality and Accountability*. Re-open its exact approved outline and the C06 course architecture, source framework, editorial requirements and safeguarding policy before drafting.
