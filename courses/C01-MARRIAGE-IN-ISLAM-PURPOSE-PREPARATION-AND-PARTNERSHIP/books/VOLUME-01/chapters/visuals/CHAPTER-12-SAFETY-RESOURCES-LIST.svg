@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+  <title id="title">محفوظ مدد کے وسائل — اپنی مقامی فہرست بنائیں</title>
+  <desc id="desc">خالی خانوں پر مشتمل اردو worksheet جس میں ہنگامی خدمت، قابل اعتماد شخص، گھریلو تشدد کی مدد، بچوں کا تحفظ، طبی مدد، قانونی امداد اور دینی رہنمائی کے مقامی تصدیق شدہ رابطے درج کیے جا سکتے ہیں۔</desc>
+  <rect width="1200" height="1500" fill="#f5f2ea"/>
+  <rect x="48" y="48" width="1104" height="1404" rx="34" fill="#fff" stroke="#d8d0c0" stroke-width="3"/>
+  <rect x="48" y="48" width="1104" height="220" rx="34" fill="#243b35"/>
+  <path d="M48 230 H1152 V268 H48 Z" fill="#243b35"/>
+  <text x="600" y="130" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="48" font-weight="700" fill="#fff">محفوظ مدد کے وسائل</text>
+  <text x="600" y="194" text-anchor="middle" font-family="Noto Naskh Arabic, sans-serif" font-size="27" fill="#e8dfc9">اپنے ملک اور علاقے کے درست رابطے تصدیق کے بعد لکھیں</text>
+  <g font-family="Noto Naskh Arabic, sans-serif">
+    <text x="1050" y="330" text-anchor="end" font-size="27" fill="#333">ملک / علاقہ: __________________________________________</text>
+    <text x="1050" y="385" text-anchor="end" font-size="27" fill="#333">تصدیق کی تاریخ: ________________________________________</text>
+    <g fill="#f6f4ee" stroke="#b7ad9a" stroke-width="2">
+      <rect x="100" y="435" width="1000" height="112" rx="18"/>
+      <rect x="100" y="570" width="1000" height="112" rx="18"/>
+      <rect x="100" y="705" width="1000" height="112" rx="18"/>
+      <rect x="100" y="840" width="1000" height="112" rx="18"/>
+      <rect x="100" y="975" width="1000" height="112" rx="18"/>
+      <rect x="100" y="1110" width="1000" height="112" rx="18"/>
+    </g>
+    <g font-size="29" font-weight="700" fill="#243b35">
+      <text x="1050" y="480" text-anchor="end">ہنگامی پولیس / ایمرجنسی خدمت</text>
+      <text x="1050" y="615" text-anchor="end">قابلِ اعتماد محفوظ رابطہ</text>
+      <text x="1050" y="750" text-anchor="end">گھریلو تشدد / خواتین کی مدد</text>
+      <text x="1050" y="885" text-anchor="end">بچوں کا تحفظ / safeguarding</text>
+      <text x="1050" y="1020" text-anchor="end">طبی اور قانونی امداد</text>
+      <text x="1050" y="1155" text-anchor="end">تربیت یافتہ مشیر / دینی رہنمائی</text>
+    </g>
+    <g font-size="22" fill="#5a554c">
+      <text x="145" y="520">نام / نمبر / محفوظ رابطے کا طریقہ: __________________________________</text>
+      <text x="145" y="655">نام / نمبر / محفوظ رابطے کا طریقہ: __________________________________</text>
+      <text x="145" y="790">نام / نمبر / محفوظ رابطے کا طریقہ: __________________________________</text>
+      <text x="145" y="925">نام / نمبر / محفوظ رابطے کا طریقہ: __________________________________</text>
+      <text x="145" y="1060">نام / نمبر / محفوظ رابطے کا طریقہ: __________________________________</text>
+      <text x="145" y="1195">نام / نمبر / محفوظ رابطے کا طریقہ: __________________________________</text>
+    </g>
+    <rect x="100" y="1260" width="1000" height="145" rx="20" fill="#f8e9e5" stroke="#bd6a58" stroke-width="3"/>
+    <text x="600" y="1308" text-anchor="middle" font-size="26" font-weight="700" fill="#71372e">حفاظتی یاد دہانی</text>
+    <text x="600" y="1352" text-anchor="middle" font-size="21" fill="#4a302b">صرف سرکاری یا مستند مقامی ذرائع سے رابطے تصدیق کریں۔</text>
+    <text x="600" y="1384" text-anchor="middle" font-size="20" fill="#4a302b">اگر آلہ نگرانی میں ہو تو رابطہ کرنے کا محفوظ طریقہ پہلے سوچیں۔</text>
+  </g>
+</svg>
