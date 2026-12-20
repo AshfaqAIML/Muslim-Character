@@ -14,7 +14,7 @@
 | 03 | Women's Right to Religious Knowledge | [Manuscript](CHAPTER-03-WOMENS-RIGHT-TO-RELIGIOUS-KNOWLEDGE.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | 2 | Initial Urdu-first editorial draft; review pending |
 | 04 | Women Companions as Teachers and Transmitters | [Manuscript](CHAPTER-04-WOMEN-COMPANIONS-AS-TEACHERS-AND-TRANSMITTERS.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | 2 | Initial Urdu-first editorial draft; review pending |
 | 05 | Women Scholars Throughout Islamic History | [Manuscript](CHAPTER-05-WOMEN-SCHOLARS-THROUGHOUT-ISLAMIC-HISTORY.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | 2 | Initial Urdu-first editorial draft; review pending |
-| 06 | Women and Hadith Scholarship | — | — | — | 0 | Outline only |
+| 06 | Women and Hadith Scholarship | [Manuscript](CHAPTER-06-WOMEN-AND-HADITH-SCHOLARSHIP.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | 2 | Initial Urdu-first editorial draft; review pending |
 | 07 | Women's Education and Intellectual Development | — | — | — | 0 | Outline only |
 | 08 | Worship, Purification and Fiqh | — | — | — | 0 | Outline only |
 
@@ -43,9 +43,14 @@
 - [Women Scholars Timeline](visuals/CHAPTER-05-WOMEN-SCHOLARS-TIMELINE.svg)
 - [Research Starter Bibliography](visuals/CHAPTER-05-RESEARCH-STARTER-BIBLIOGRAPHY.svg)
 
+## Chapter 06 visual resources
+
+- [Hadith Transmission Chain](visuals/CHAPTER-06-HADITH-TRANSMISSION-CHAIN.svg)
+- [Ijazah Certificate Research Guide](visuals/CHAPTER-06-IJAZAH-CERTIFICATE-RESEARCH-GUIDE.svg)
+
 ## Progress
 
-- Initial chapter packages: **5 / 8** in Volume I; **5 / 14** in the proposed full C06 allocation.
-- Original SVG visuals: **10 / 16** planned in Volume I; **10 / 28** across the proposed 14-chapter C06 allocation.
+- Initial chapter packages: **6 / 8** in Volume I; **6 / 14** in the proposed full C06 allocation.
+- Original SVG visuals: **12 / 16** planned in Volume I; **12 / 28** across the proposed 14-chapter C06 allocation.
 - Source status: preliminary digital research leads only; printed-source collation and qualified review pending.
 - Volume allocation decision D-03 and parts grouping decision D-04 remain open.
