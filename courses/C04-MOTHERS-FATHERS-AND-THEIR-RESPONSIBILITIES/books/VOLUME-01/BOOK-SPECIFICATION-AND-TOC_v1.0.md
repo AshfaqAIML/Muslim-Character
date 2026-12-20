@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–08 have initial five-file Urdu-first editorial packages; Chapters 09–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
+**Status: Initial drafting underway — Chapters 01–09 have initial five-file Urdu-first editorial packages; Chapters 10–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
 
 ## Book Identity
 
@@ -243,3 +243,24 @@ Qur'anic research leads include 42:38, 3:159, 2:233 and 31:13–19. The manuscri
 Cross-course boundaries are preserved: C04 Chapter 07 owns teaching-role allocation and school partnership; Chapter 09 owns detailed support for children through bullying, anxiety, grief and professional-help needs; Chapter 06 owns family financial planning; C03 retains the child's developmental/age-stage learning journey. C04 Chapter 08 covers wider family consultation and decisions without duplicating those subjects.
 
 C04 initial drafting progress: **8/12 chapter packages and 16/24 planned SVG visuals**. Chapters 09–12 remain at outline stage. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly/Tafsir/Hadith, family education/child participation, safeguarding, Indian/J&K legal (where applicable), relevant professional, Urdu/Arabic, editorial and SVG accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, safeguarding or publication approval is implied.
+
+
+## Initial Drafting Record — Chapter 09 — 20 December 2026
+
+Chapter 09 — *Supporting Children Through Difficulties* — now has an initial five-file Urdu-first editorial package:
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-09-SUPPORTING-CHILDREN-THROUGH-DIFFICULTIES.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Support Ladder SVG](books/VOLUME-01/chapters/visuals/CHAPTER-09-SUPPORT-LADDER.svg)
+- [Bullying Response Protocol SVG](books/VOLUME-01/chapters/visuals/CHAPTER-09-BULLYING-RESPONSE-PROTOCOL.svg)
+
+The manuscript follows the approved three-topic scope: (1) the supporting stance — safety and emotional support before coaching, listening fully and keeping love separate from performance; (2) common difficulties — academic failure, bullying, anxiety/fear, grief and change; and (3) professional help — warning signs, careful provider selection and school support services. The practical application is a family's difficulty-response protocol based on a fictional or low-risk scenario.
+
+**Editorial and safeguarding qualifications:** This is parent-facing educational guidance, not a child psychology manual, clinical assessment, treatment plan, legal opinion or institutional safeguarding procedure. Immediate danger, self-harm/suicide concerns, abuse or threats require urgent local support and must not wait for a normal classroom or school process. Bullying response prioritises the child's safety, adult responsibility, proportionate documentation, school contact and follow-up; retaliatory violence and forced mediation are not advised. Anxiety and grief guidance is non-clinical, and grief is not assigned a fixed sequence or deadline. Professional referral language is not diagnostic. RCI registration is discussed only in connection with a provider claiming the regulated clinical-psychologist category; the exact qualification, register status and scope must be checked.
+
+Contemporary research leads include UNICEF resources on bullying, school response, anxiety, adolescent mental-health support, bereavement and crisis coping, plus RCI's Central Rehabilitation Register guidance. These are educational or regulatory context, not Islamic primary evidence or individual legal advice. Qur'anic and classical references from the outline are registered as research leads only; no Qur'anic quotation or Hadith is used in the manuscript. All religious entries remain **UNVERIFIED** pending printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat review.
+
+Cross-course boundaries are preserved: C04 Chapter 05 owns broader father-child presence; Chapter 07 owns shared educational roles and the general school partnership; Chapter 08 owns family consultation; Chapter 10 owns detailed separation-related parenting; C03 owns child development; B06 Chapter 10 is cross-referenced for learner-facing resilience and help-seeking. Clinical/psychological, school education, safeguarding, Indian/Jammu and Kashmir regulatory/legal, scholarly, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, safeguarding or publication approval is implied.
+
+C04 initial drafting progress: **9/12 chapter packages and 18/24 planned SVG visuals**. Chapters 10–12 remain at outline stage.
