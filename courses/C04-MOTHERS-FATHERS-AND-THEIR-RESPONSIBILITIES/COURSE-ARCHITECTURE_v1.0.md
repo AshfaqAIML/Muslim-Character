@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 18+
 - **Prerequisites:** C03 recommended
 - **Primary discipline:** Family Tarbiyah and Islamic ethics
-- **Course status:** Initial drafting underway — Chapters 01–06 packages committed; Chapters 07–12 remain at outline stage
+- **Course status:** Initial drafting underway — Chapters 01–07 packages committed; Chapters 08–12 remain at outline stage
 
 ## Course Description
 
