@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C05
 
-This is the C05 course architecture workspace. **Chapters 01–04 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and eight original accessible SVG visuals. Chapters 05–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
+This is the C05 course architecture workspace. **Chapters 01–05 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and ten original accessible SVG visuals. Chapters 06–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
 
 ## Documents
 
@@ -17,8 +17,8 @@ This is the C05 course architecture workspace. **Chapters 01–04 now have initi
 - Core textbook: *Growing Up Muslim: Childhood, Adolescence and the Journey to Responsibility*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 13–25 for learner edition; parent edition 18+ · Prerequisites: B05 and B06
-- Status: **Initial drafting underway — Chapters 01–04/12 packages committed; review pending**
-- Initial drafting progress: **4/12 five-file chapter packages and 8/24 planned SVG visuals**
+- Status: **Initial drafting underway — Chapters 01–05/12 packages committed; review pending**
+- Initial drafting progress: **5/12 five-file chapter packages and 10/24 planned SVG visuals**
 
 ## How to write a chapter here
 
@@ -71,3 +71,14 @@ Chapter 03 introduces the Help → Do → Own → Teach responsibility ladder, a
 - [Milestone Conversation Scripts SVG](books/VOLUME-01/chapters/visuals/CHAPTER-04-MILESTONE-CONVERSATION-SCRIPTS.svg)
 
 Chapter 04 explains physical puberty, emotional and neurological development, privacy and dignity, the distinction between medical puberty and fiqh bulugh, and a parent–adolescent milestone conversation kit. The manuscript introduces salah, Ramadan fasting and modesty only at a general level and cross-refers detailed menstruation/taharah to Chapter 05 and modesty/boundaries to Chapter 06. The age/sign discussion in Hanafi fiqh remains deliberately unresolved pending collation of the selected classical and Urdu Barelvi/Hanafi printed sources and qualified scholar approval. No learner's private bodily details or personal bulugh calculation are requested. Medical, religious, safeguarding, educational and editorial review gates remain open.
+
+
+## Chapter 05 initial package — 20 December 2026
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-05-PERSONAL-HYGIENE-AND-TAHARAH.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Puberty Taharah Card SVG](books/VOLUME-01/chapters/visuals/CHAPTER-05-PUBERTY-TAHARAH-CARD.svg)
+- [Personal Hygiene Checklist SVG](books/VOLUME-01/chapters/visuals/CHAPTER-05-PERSONAL-HYGIENE-CHECKLIST.svg)
+
+Chapter 05 distinguishes bodily hygiene from ritual taharah; introduces wudu, ghusl, hayd, nifas and istihadah; provides a non-graphic school-day hygiene routine, menstrual-material handling, and mosque/gym kit suggestions; and emphasizes dignity, privacy and same-gender guidance where appropriate. It deliberately avoids a personal menstrual/fiqh calculator or detailed case rulings. The commonly taught Hanafi three ghusl faraid and all ghusl/wudu/menstrual rules remain UNVERIFIED pending the project's selected printed Hanafi/Barelvi sources and qualified scholar review. WHO, Government of India/NHM, UNICEF and NHS resources are health/hygiene context, not religious evidence. Medical, scholarly, educational, safeguarding, editorial and accessibility review gates remain open.
