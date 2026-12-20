@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080" role="img" aria-labelledby="title desc">
+  <title id="title">سونے سے پہلے محبت بھرا معمول</title>
+  <desc id="desc">پانچ مرحلوں پر مشتمل bedtime routine card: دن کی رفتار آہستہ کرنا، صفائی اور دانت صاف کرنا، اگلے دن کی تیاری، مختصر کہانی یا دل کی بات، اور بچے کی ضرورت کے مطابق سونے کا وقت۔ یہ ایک اختیاری خاندانی معمول ہے، کوئی لازمی مذہبی رسم یا ہر بچے کے لیے ایک جیسا طبی شیڈول نہیں۔</desc>
+  <rect width="1440" height="1080" fill="#f6f4ed"/>
+  <rect x="48" y="42" width="1344" height="996" rx="30" fill="#ffffff" stroke="#29485a" stroke-width="3"/>
+  <text x="720" y="112" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="43" font-weight="700" fill="#173447">سونے سے پہلے محبت بھرا معمول</text>
+  <text x="720" y="158" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="22" fill="#49606d">دن کا اختتام سکون، گفتگو اور مستقل مزاجی کے ساتھ</text>
+  <g direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif">
+    <rect x="150" y="215" width="1140" height="120" rx="18" fill="#e8f0f2" stroke="#446577" stroke-width="3"/>
+    <circle cx="1225" cy="275" r="30" fill="#446577"/>
+    <text x="1225" y="285" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#ffffff">1</text>
+    <text x="1155" y="275" text-anchor="end" font-size="31" font-weight="700" fill="#173447">دن کی رفتار آہستہ کریں</text>
+    <text x="290" y="275" text-anchor="middle" font-size="21" fill="#324c5a">اسکرین اور شور کم، پرسکون سرگرمی</text>
+
+    <rect x="150" y="370" width="1140" height="120" rx="18" fill="#edf1e8" stroke="#58704f" stroke-width="3"/>
+    <circle cx="1225" cy="430" r="30" fill="#58704f"/>
+    <text x="1225" y="440" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#ffffff">2</text>
+    <text x="1155" y="430" text-anchor="end" font-size="31" font-weight="700" fill="#243d2a">صفائی اور دانت صاف کریں</text>
+    <text x="290" y="430" text-anchor="middle" font-size="21" fill="#40553f">بچے کی عمر کے مطابق مدد</text>
+
+    <rect x="150" y="525" width="1140" height="120" rx="18" fill="#f5eee3" stroke="#927044" stroke-width="3"/>
+    <circle cx="1225" cy="585" r="30" fill="#927044"/>
+    <text x="1225" y="595" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#ffffff">3</text>
+    <text x="1155" y="585" text-anchor="end" font-size="31" font-weight="700" fill="#594321">اگلے دن کی تیاری</text>
+    <text x="290" y="585" text-anchor="middle" font-size="21" fill="#66543c">لباس، کتاب یا ضروری سامان</text>
+
+    <rect x="150" y="680" width="1140" height="120" rx="18" fill="#eeeaf4" stroke="#6a5c82" stroke-width="3"/>
+    <circle cx="1225" cy="740" r="30" fill="#6a5c82"/>
+    <text x="1225" y="750" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#ffffff">4</text>
+    <text x="1155" y="740" text-anchor="end" font-size="31" font-weight="700" fill="#3d3350">کہانی یا دل کی بات</text>
+    <text x="290" y="740" text-anchor="middle" font-size="21" fill="#504965">آج کی خوشی یا پریشانی سنیں</text>
+
+    <rect x="150" y="835" width="1140" height="120" rx="18" fill="#e8edf0" stroke="#526b7a" stroke-width="3"/>
+    <circle cx="1225" cy="895" r="30" fill="#526b7a"/>
+    <text x="1225" y="905" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#ffffff">5</text>
+    <text x="1155" y="895" text-anchor="end" font-size="31" font-weight="700" fill="#203c4b">پرسکون وقت پر سونا</text>
+    <text x="290" y="895" text-anchor="middle" font-size="21" fill="#3d5360">عمر اور ضرورت کے مطابق معمول</text>
+  </g>
+  <text x="720" y="1000" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="19" fill="#526874">اختیاری خاندانی معمول؛ لازمی مذہبی رسم یا ہر بچے کے لیے یکساں طبی نسخہ نہیں۔</text>
+</svg>
