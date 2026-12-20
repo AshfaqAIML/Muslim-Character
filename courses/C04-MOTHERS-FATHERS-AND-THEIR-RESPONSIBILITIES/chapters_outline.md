@@ -708,7 +708,7 @@ C04 Chapter 06 focuses on parental/dependant-family financial planning, educatio
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — The Father's Road (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first editorial package committed — human review pending.
 
 **Educational purpose**
 
@@ -776,9 +776,9 @@ Why it belongs here: the chapter carries its part's purpose — fatherhood's pre
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original accessible non-depicting SVG visuals committed: Teaching Roles Matrix and Family Halaqah Guide.
 - Cross-references to preserve: C03 (Parents' roles).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial five-file package committed; source collation and specialist/human reviews pending; publication not approved.
 
 ---
 
@@ -1373,8 +1373,8 @@ The following remain open. None of them is settled by the existence of this plan
 | Hadith printed editions and numbering systems | Not locked in this workspace | Record the exact editions and numbering used by the reference register. |
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 
-Current production state of this course: Initial drafting underway — Chapters 01–06 have initial five-file Urdu-first editorial packages; Chapters 07–12 remain at outline stage. The consolidated outline remains a planning document and no scholarly approval or publication status may be claimed from the existence of draft files.
+Current production state of this course: Initial drafting underway — Chapters 01–07 have initial five-file Urdu-first editorial packages; Chapters 08–12 remain at outline stage. The consolidated outline remains a planning document and no scholarly approval or publication status may be claimed from the existence of draft files.
 
 ---
 
-**End of C04 Consolidated Chapters Outline — Version 1.0 (19 December 2026).**
+**End of C04 Consolidated Chapters Outline — Version 1.0 (20 December 2026; Chapter 07 drafting record added).**
