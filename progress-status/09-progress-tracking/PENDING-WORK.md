@@ -635,3 +635,18 @@ Initial editorial package committed for *Parenthood as a Trust* (manuscript, tea
 - Confirm D-03 (chapter-to-volume allocation) and D-04 (parts grouping) with the curriculum owner; both remain open.
 
 All source-register entries remain UNVERIFIED. No religious quotation, clinical claim, scholarly approval or publication status may be represented as verified without documented human review.
+
+
+## C03 — Chapter 02 review and source-verification work — 20 December 2026
+
+Initial five-file package committed for *The Child's Rights and Dignity*. Before review or publication:
+
+- Collate Qur'an 23:12–14, 2:233, 17:31, 33:5, 66:6 and any other passages actually retained against the selected printed Mushaf, Kanz-ul-Iman and relevant tafsir.
+- Identify exact Hadith reports on fairness between children, mercy, parental responsibility and prenatal stages/soul discussion. Record narrator, original wording, collection, book/chapter, edition-specific number, translation, grading authority and classical sharh. Do not state a fixed soul-breathing date until the exact narration and specialist interpretation are verified.
+- Collate exact Hanafi passages on the specific questions retained about nasab, maintenance, gifts/fairness, kafalah and guardianship; distinguish these from inheritance and legal parentage. Obtain qualified Sunni Hanafi/Ahl-e-Sunnat review.
+- Do not use this chapter to decide an individual abortion, pregnancy, medical, lineage, custody, maintenance or guardianship matter. Obtain qualified obstetric/paediatric, safeguarding and local legal review as relevant.
+- Assemble current independently reviewed maternal-health, developmental and child-protection sources; check methodology, age ranges and limitations.
+- Complete educational, Urdu/Arabic, editorial and accessibility review, including right-to-left layout testing.
+- Keep D-03 (chapter-to-volume allocation) and D-04 (parts grouping) open until curriculum-owner decision.
+
+All source entries remain UNVERIFIED. No religious quotation, medical claim, legal ruling, scholarly approval or publication status may be represented as verified without documented human review.
