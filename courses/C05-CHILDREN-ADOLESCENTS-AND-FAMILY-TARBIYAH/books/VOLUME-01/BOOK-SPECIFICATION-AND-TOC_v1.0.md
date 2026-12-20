@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial drafting underway — Chapter 01 has an initial five-file Urdu-first package; Chapters 02–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
 
 ## Book Identity
 
@@ -81,3 +81,18 @@ This is the only planned core volume of the course.
 ## Volume Boundary Proposal
 
 The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+
+
+## Initial Drafting Record — Chapter 01 — 20 December 2026
+
+Chapter 01 — *Understanding Childhood and Adolescence* — now has an initial five-file package:
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-01-UNDERSTANDING-CHILDHOOD-AND-ADOLESCENCE.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Tarbiyah Path Diagram SVG](books/VOLUME-01/chapters/visuals/CHAPTER-01-TARBIYAH-PATH-DIAGRAM.svg)
+- [Tarbiyah Philosophy Template SVG](books/VOLUME-01/chapters/visuals/CHAPTER-01-PHILOSOPHY-TEMPLATE.svg)
+
+The manuscript follows the approved three-topic structure: child's nature (fitrah, temperament differences and age-appropriate expectations); tarbiyah versus control (nurturing growth, self-governance and relationship); and the C05 method (understand, connect, teach, guide; adult self-work; Islamic and developmental knowledge together). It intentionally leaves the detailed stages of human development to Chapter 02 and puberty/religious accountability to Chapter 04. The fitrah report remains UNVERIFIED and no religious quotation appears. Contemporary WHO, UNICEF and Harvard sources are entered as developmental/educational context, not Islamic primary evidence or individual clinical advice. Scholarly, child-development, educational, safeguarding, editorial and accessibility reviews remain open.
+
+**C05 initial drafting progress:** 1/12 five-file chapter packages and 2/24 planned SVG visuals.
