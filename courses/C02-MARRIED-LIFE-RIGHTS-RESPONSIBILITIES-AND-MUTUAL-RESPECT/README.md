@@ -135,3 +135,15 @@ The initial five-file package for Chapter 07 follows the controlling outline's t
 - [Appreciation Diary Template (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-07-APPRECIATION-DIARY-TEMPLATE.svg)
 
 **Production status:** 7/13 initial chapter packages and 14/26 planned SVG visuals. All religious sources remain UNVERIFIED; scholarly, clinical/psychological, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending. Drafting is not approval or publication.
+
+## Chapter 08 — Intimacy, Privacy and Respect — initial editorial package
+
+The initial five-file package follows the exact outline: intimacy honoured (garment metaphor, reward report research lead, mutual consideration); consideration and dignity (tenderness, non-coercive communication around refusal, privacy); and modern intrusions (pornography, phones, comparison and performance pressure). The material is adults-only, non-graphic and Urdu-first. It does not make an unqualified legal claim about refusal, entitlement or intimate acts. Safety, healthcare and legal support are not blocked by a simplistic secrecy rule.
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-08-INTIMACY-PRIVACY-AND-RESPECT.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Intimacy Dignity Card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-08-INTIMACY-DIGNITY-CARD.svg)
+- [Bedroom Covenant Sheet (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-08-BEDROOM-COVENANT-SHEET.svg)
+
+**Production status:** 8/13 initial chapter packages and 16/26 planned SVG visuals. Religious sources remain UNVERIFIED; specialist scholarly, sexual-health, psychological, safeguarding, educational, Urdu/Arabic, editorial and accessibility review remains pending. Drafting is not approval or publication.
