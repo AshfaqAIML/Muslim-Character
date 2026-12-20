@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1160" viewBox="0 0 900 1160" role="img" aria-labelledby="title desc">
+  <title id="title">Circle starter guide</title>
+  <desc id="desc">An Urdu planning guide for a voluntary weekly learning circle. Five steps cover welcome, study, respectful discussion, choosing one service task and reviewing. A lower panel lists safety commitments for minors and participants. This is an educational routine, not an obligatory ritual.</desc>
+  <rect width="900" height="1160" rx="34" fill="#f4f6f8"/>
+  <rect x="34" y="34" width="832" height="1092" rx="28" fill="#ffffff" stroke="#26374a" stroke-width="3"/>
+  <text x="450" y="104" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, sans-serif" font-size="36" text-anchor="middle" fill="#14263d" direction="rtl">ہفتہ وار حلقہ: ایک سادہ آغاز</text>
+  <text x="450" y="146" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#526174">A voluntary learning circle · a practical guide</text>
+
+  <g font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, sans-serif">
+    <rect x="92" y="190" width="716" height="115" rx="18" fill="#edf3f8" stroke="#a5b6c5" stroke-width="2"/>
+    <circle cx="155" cy="247" r="34" fill="#26374a"/>
+    <text x="155" y="258" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">1</text>
+    <text x="740" y="237" font-size="28" text-anchor="end" fill="#14263d" direction="rtl">خوش آمدید اور خیریت</text>
+    <text x="740" y="277" font-size="19" text-anchor="end" fill="#394b5d" direction="rtl">مختصر سلام، حال احوال، نئے ساتھی کے لیے جگہ</text>
+
+    <rect x="92" y="325" width="716" height="115" rx="18" fill="#edf3f8" stroke="#a5b6c5" stroke-width="2"/>
+    <circle cx="155" cy="382" r="34" fill="#26374a"/>
+    <text x="155" y="393" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">2</text>
+    <text x="740" y="372" font-size="28" text-anchor="end" fill="#14263d" direction="rtl">مطالعہ اور سمجھ</text>
+    <text x="740" y="412" font-size="19" text-anchor="end" fill="#394b5d" direction="rtl">معتبر مواد، استاد کی رہنمائی، سوال کی گنجائش</text>
+
+    <rect x="92" y="460" width="716" height="115" rx="18" fill="#f2f4ec" stroke="#a9b59b" stroke-width="2"/>
+    <circle cx="155" cy="517" r="34" fill="#435640"/>
+    <text x="155" y="528" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">3</text>
+    <text x="740" y="507" font-size="28" text-anchor="end" fill="#263b2b" direction="rtl">باادب گفتگو</text>
+    <text x="740" y="547" font-size="19" text-anchor="end" fill="#435640" direction="rtl">اختلاف میں احترام؛ ذاتی بات بتانا لازم نہیں</text>
+
+    <rect x="92" y="595" width="716" height="115" rx="18" fill="#f8f1e9" stroke="#c5a989" stroke-width="2"/>
+    <circle cx="155" cy="652" r="34" fill="#7a5634"/>
+    <text x="155" y="663" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">4</text>
+    <text x="740" y="642" font-size="28" text-anchor="end" fill="#4e3926" direction="rtl">ایک خدمت منتخب کریں</text>
+    <text x="740" y="682" font-size="19" text-anchor="end" fill="#6b4c31" direction="rtl">اجازت کے ساتھ چھوٹا، مفید اور محفوظ کام</text>
+
+    <rect x="92" y="730" width="716" height="115" rx="18" fill="#f8f1e9" stroke="#c5a989" stroke-width="2"/>
+    <circle cx="155" cy="787" r="34" fill="#7a5634"/>
+    <text x="155" y="798" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">5</text>
+    <text x="740" y="777" font-size="28" text-anchor="end" fill="#4e3926" direction="rtl">جائزہ اور اگلی نشست</text>
+    <text x="740" y="817" font-size="19" text-anchor="end" fill="#6b4c31" direction="rtl">کیا مفید رہا؟ کیا بہتر یا زیادہ محفوظ ہو سکتا ہے؟</text>
+  </g>
+
+  <rect x="92" y="890" width="716" height="190" rx="20" fill="#fff8e8" stroke="#c6a45a" stroke-width="2"/>
+  <text x="450" y="935" font-family="Noto Naskh Arabic, sans-serif" font-size="26" text-anchor="middle" fill="#5c4823" direction="rtl">حفاظت اور اعتماد</text>
+  <g font-family="Noto Naskh Arabic, sans-serif" font-size="18" fill="#5c4823" text-anchor="end" direction="rtl">
+    <text x="770" y="975">• کم عمر شرکاء کے لیے ذمہ دار بالغ اور منظور شدہ جگہ۔</text>
+    <text x="770" y="1010">• شرکت رضاکارانہ؛ نجی انکشاف، رقم یا پاس ورڈ کا مطالبہ نہیں۔</text>
+    <text x="770" y="1045">• بچے کی mentoring صرف ادارے کی safeguarding نگرانی میں۔</text>
+  </g>
+  <text x="450" y="1100" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#6c6454">A proposed educational routine — not a prescribed or obligatory religious ritual.</text>
+</svg>
