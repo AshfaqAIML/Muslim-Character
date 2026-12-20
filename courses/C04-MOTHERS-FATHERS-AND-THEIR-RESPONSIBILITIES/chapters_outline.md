@@ -791,7 +791,7 @@ Why it belongs here: the chapter carries its part's purpose — fatherhood's pre
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — The Father's Road (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first editorial package committed — human review pending.
 
 **Educational purpose**
 
@@ -859,9 +859,9 @@ Why it belongs here: the chapter carries its part's purpose — fatherhood's pre
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original accessible non-depicting SVG visuals committed: Shura Circle Diagram and Family Meeting Agenda.
 - Cross-references to preserve: C03 (Parents' roles).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial five-file package committed; source collation and specialist/human reviews pending; publication not approved.
 
 ---
 
@@ -1373,8 +1373,26 @@ The following remain open. None of them is settled by the existence of this plan
 | Hadith printed editions and numbering systems | Not locked in this workspace | Record the exact editions and numbering used by the reference register. |
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 
-Current production state of this course: Initial drafting underway — Chapters 01–07 have initial five-file Urdu-first editorial packages; Chapters 08–12 remain at outline stage. The consolidated outline remains a planning document and no scholarly approval or publication status may be claimed from the existence of draft files.
+Current production state of this course: Initial drafting underway — Chapters 01–08 have initial five-file Urdu-first editorial packages; Chapters 09–12 remain at outline stage. The consolidated outline remains a planning document and no scholarly approval or publication status may be claimed from the existence of draft files.
 
 ---
 
-**End of C04 Consolidated Chapters Outline — Version 1.0 (20 December 2026; Chapter 07 drafting record added).**
+## P. Chapter 08 initial drafting record — 20 December 2026
+
+Chapter 08 — *Family Decision-Making* — now has an initial five-file Urdu-first package:
+
+- [Manuscript](books/VOLUME-01/chapters/CHAPTER-08-FAMILY-DECISION-MAKING.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Shura Circle Diagram SVG](books/VOLUME-01/chapters/visuals/CHAPTER-08-SHURA-CIRCLE-DIAGRAM.svg)
+- [Family Meeting Agenda SVG](books/VOLUME-01/chapters/visuals/CHAPTER-08-FAMILY-MEETING-AGENDA.svg)
+
+The package follows the approved three-topic outline: family shura as a home culture, age-appropriate child participation and merciful deadlock handling. Shura is not reduced to voting; the child's voice is heard without transferring adult burdens; the “tie-breaker” is not made a gender-exclusive or universal legal/fiqh rule; and joint mediation is not recommended as a default in abuse, coercion or unsafe power imbalance. The family-meeting activity is an applied educational process, not a prescribed religious ritual.
+
+Qur'an 42:38, 3:159, 2:233 and 31:13–19 are research leads with their distinct contexts preserved. Bukhari 7390 is an Istikhara report locator, not proof that dreams are required or that Istikhara replaces facts and consultation. All religious leads remain UNVERIFIED pending printed-edition collation, tafsir/sharh, Hadith grading and qualified review. UNCRC Article 12/UNICEF material is contextual educational/rights guidance, not Islamic primary evidence or individual legal advice.
+
+C04 Chapter 07 retains shared educational roles and school partnership; Chapter 09 retains detailed child difficulty support; Chapter 06 retains financial architecture; C03 retains the child's developmental/age-stage journey. C04 Chapter 08 covers the general family decision process.
+
+C04 initial drafting progress is **8/12 packages and 16/24 planned SVG visuals**. Chapters 09–12 remain at outline stage. All scholarly, Hadith, family education, child-participation, safeguarding, relevant legal/professional, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain owner decisions. No scholarly approval or publication release is implied.
+
+**End of C04 Consolidated Chapters Outline — Version 1.0 (20 December 2026; Chapters 07–08 drafting records added).**
