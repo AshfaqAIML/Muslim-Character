@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1020" viewBox="0 0 1400 1020" role="img" aria-labelledby="title desc">
+<title id="title">گھر کے کاموں کا عمر اور صلاحیت کے مطابق منصوبہ</title>
+<desc id="desc">گھر کے کاموں کی ایک غیر لازمی planning matrix۔ پانچ عمومی مرحلے ہیں: ابتدائی بچپن، درمیانی بچپن کا آغاز، درمیانی بچپن کا بعد کا حصہ، نوجوانی، اور جوانی کی ابتدا۔ ہر مرحلے کے لیے مثالیں اور بالغ کی نگرانی/حفاظت کی حد درج ہے۔ نیچے یاددہانی ہے کہ یہ rigid age chart نہیں اور کام تعلیم، آرام، کھیل یا صحت کو متاثر نہ کریں۔</desc>
+<defs><style>
+.bg{fill:#f8f9fc}.h{font-family:Arial,sans-serif;font-size:34px;font-weight:700;fill:#1b2940}.sub{font-family:Arial,sans-serif;font-size:18px;fill:#4c5a70}
+.head{fill:#eaf2fb;stroke:#496985;stroke-width:2}.cell{fill:#fff;stroke:#8091a5;stroke-width:1.5}
+.ht{font-family:Arial,sans-serif;font-size:20px;font-weight:700;fill:#233b55}.t{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#273e57}.b{font-family:Arial,sans-serif;font-size:16px;fill:#41536a}
+.note{fill:#fff1e7;stroke:#a65a31;stroke-width:2}.nt{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#813d21}
+</style></defs>
+<rect class="bg" width="1400" height="1020"/>
+<text class="h" x="700" y="58" text-anchor="middle">گھر کے کاموں کا منصوبہ</text>
+<text class="sub" x="700" y="98" text-anchor="middle">مثالی سرگرمیاں — اصل انتخاب صلاحیت، حفاظت اور وقت کے مطابق</text>
+
+<rect class="head" x="50" y="135" width="260" height="70" rx="12"/>
+<text class="ht" x="180" y="178" text-anchor="middle">عمومی مرحلہ</text>
+<rect class="head" x="320" y="135" width="580" height="70" rx="12"/>
+<text class="ht" x="610" y="178" text-anchor="middle">ممکنہ کام</text>
+<rect class="head" x="910" y="135" width="440" height="70" rx="12"/>
+<text class="ht" x="1130" y="178" text-anchor="middle">مدد اور حفاظتی حد</text>
+
+<rect class="cell" x="50" y="215" width="260" height="125" rx="10"/>
+<text class="t" x="180" y="260" text-anchor="middle">ابتدائی بچپن</text>
+<text class="b" x="180" y="295" text-anchor="middle">مختصر اور کھیل کے ساتھ</text>
+<rect class="cell" x="320" y="215" width="580" height="125" rx="10"/>
+<text class="b" x="610" y="260" text-anchor="middle">کھلونے واپس رکھنا، رومال رکھنا،</text>
+<text class="b" x="610" y="292" text-anchor="middle">کتاب واپس رکھنا، کپڑے ٹوکری میں ڈالنا</text>
+<rect class="cell" x="910" y="215" width="440" height="125" rx="10"/>
+<text class="b" x="1130" y="260" text-anchor="middle">بالغ قریب ہو؛ شیشہ، چاقو،</text>
+<text class="b" x="1130" y="292" text-anchor="middle">گرم چیز یا کیمیکل نہیں</text>
+
+<rect class="cell" x="50" y="350" width="260" height="125" rx="10"/>
+<text class="t" x="180" y="395" text-anchor="middle">درمیانی بچپن</text>
+<text class="b" x="180" y="430" text-anchor="middle">ابتدائی حصہ</text>
+<rect class="cell" x="320" y="350" width="580" height="125" rx="10"/>
+<text class="b" x="610" y="395" text-anchor="middle">بستر درست کرنا، کتابیں ترتیب دینا،</text>
+<text class="b" x="610" y="427" text-anchor="middle">پودے کو پانی، کپڑے الگ کرنا</text>
+<rect class="cell" x="910" y="350" width="440" height="125" rx="10"/>
+<text class="b" x="1130" y="395" text-anchor="middle">واضح ہدایت، محفوظ سامان،</text>
+<text class="b" x="1130" y="427" text-anchor="middle">نتیجے سے زیادہ مشق اہم</text>
+
+<rect class="cell" x="50" y="485" width="260" height="125" rx="10"/>
+<text class="t" x="180" y="530" text-anchor="middle">درمیانی بچپن</text>
+<text class="b" x="180" y="565" text-anchor="middle">بعد کا حصہ</text>
+<rect class="cell" x="320" y="485" width="580" height="125" rx="10"/>
+<text class="b" x="610" y="530" text-anchor="middle">اسکول بیگ، کپڑے تہہ کرنا،</text>
+<text class="b" x="610" y="562" text-anchor="middle">آسان ناشتہ، خریداری فہرست</text>
+<rect class="cell" x="910" y="485" width="440" height="125" rx="10"/>
+<text class="b" x="1130" y="530" text-anchor="middle">کھانا/باہر جانا بالغ نگرانی سے؛</text>
+<text class="b" x="1130" y="562" text-anchor="middle">خطرناک اوزار یا سفر نہیں</text>
+
+<rect class="cell" x="50" y="620" width="260" height="125" rx="10"/>
+<text class="t" x="180" y="665" text-anchor="middle">نوجوانی</text>
+<rect class="cell" x="320" y="620" width="580" height="125" rx="10"/>
+<text class="b" x="610" y="665" text-anchor="middle">اپنے کپڑے، سادہ کھانا، ہفتہ وار</text>
+<text class="b" x="610" y="697" text-anchor="middle">کام کی منصوبہ بندی، محدود خریداری</text>
+<rect class="cell" x="910" y="620" width="440" height="125" rx="10"/>
+<text class="b" x="1130" y="665" text-anchor="middle">تعلیم، آرام، کھیل اور صحت کا</text>
+<text class="b" x="1130" y="697" text-anchor="middle">توازن؛ بالغ نگہداشت منتقل نہ کریں</text>
+
+<rect class="cell" x="50" y="755" width="260" height="125" rx="10"/>
+<text class="t" x="180" y="800" text-anchor="middle">جوانی کی ابتدا</text>
+<rect class="cell" x="320" y="755" width="580" height="125" rx="10"/>
+<text class="b" x="610" y="800" text-anchor="middle">اپنا انتظام، مشترکہ کھانا، مالی/گھریلو</text>
+<text class="b" x="610" y="832" text-anchor="middle">ذمہ داریاں باہمی اتفاق سے</text>
+<rect class="cell" x="910" y="755" width="440" height="125" rx="10"/>
+<text class="b" x="1130" y="800" text-anchor="middle">رضامندانہ معاہدہ، رازداری</text>
+<text class="b" x="1130" y="832" text-anchor="middle">اور خودمختاری کا احترام</text>
+
+<rect class="note" x="70" y="900" width="1260" height="75" rx="15"/>
+<text class="nt" x="700" y="932" text-anchor="middle">یہ سخت عمر وار معیار نہیں — معذوری، صحت، ماحول اور صلاحیت کو دیکھیں</text>
+<text class="b" x="700" y="961" text-anchor="middle">کام تعلیم، کھیل، آرام، صحت یا حفاظت پر غیر متناسب بوجھ نہ ڈالے</text>
+</svg>
