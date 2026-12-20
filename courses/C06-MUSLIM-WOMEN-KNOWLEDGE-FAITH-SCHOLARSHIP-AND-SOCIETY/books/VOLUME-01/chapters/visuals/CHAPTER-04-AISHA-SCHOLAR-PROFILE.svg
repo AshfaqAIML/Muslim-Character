@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1700" role="img" aria-labelledby="title desc">
+<title id="title">حضرت عائشہ رضی اللہ عنہا — علم اور روایت کا نیٹ ورک</title>
+<desc id="desc">غیر تمثیلی تعلیمی خاکہ جس میں حضرت عائشہ رضی اللہ عنہا کے علمی مقام کے شواہد دکھائے گئے ہیں: صحابہ کا ان سے سوال کرنا، تابعین میں ان کے شاگرد، روایت کی معروف تعداد 2210 کے ساتھ شمار کی احتیاط، اور بعض روایات پر ان کے علمی استدراکات۔ کوئی انسانی تصویر شامل نہیں۔</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8F4"/><stop offset="1" stop-color="#EAEFF0"/></linearGradient>
+ <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34495A"/><stop offset="1" stop-color="#647C82"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#263A47" flood-opacity=".12"/></filter>
+</defs>
+<rect width="1400" height="1700" rx="42" fill="url(#bg)"/>
+<rect x="42" y="42" width="1316" height="220" rx="30" fill="url(#head)"/>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+ <text x="1290" y="118" font-size="47" font-weight="700" fill="#FFFFFF">حضرت عائشہ رضی اللہ عنہا — علمی مقام</text>
+ <text x="1290" y="180" font-size="29" fill="#E4ECEF">معلمہ، راویہ، فقیہہ اور علمی ناقدہ</text>
+ <text x="1290" y="220" font-size="20" fill="#D5E2E5">شواہد، شاگرد اور علمی طریقۂ مطالعہ</text>
+</g>
+<rect x="410" y="315" width="580" height="145" rx="28" fill="#FFFFFF" stroke="#66858A" stroke-width="3" filter="url(#shadow)"/>
+<text x="700" y="372" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="34" font-weight="700" fill="#2F535C" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ام المؤمنین حضرت عائشہ</text>
+<text x="700" y="420" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#5F7478" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">علم کی طرف رجوع اور علم کی منتقلی</text>
+<path d="M700 460 V515 M220 515 H1180 M220 515 V575 M550 515 V575 M850 515 V575 M1180 515 V575" fill="none" stroke="#9BAFB0" stroke-width="5" stroke-linecap="round"/>
+<g filter="url(#shadow)" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
+ <rect x="70" y="575" width="300" height="300" rx="22" fill="#FFFFFF"/>
+ <text x="340" y="635" font-size="27" font-weight="700" fill="#456A58" text-anchor="end" direction="rtl" unicode-bidi="plaintext">صحابہ کا رجوع</text>
+ <text x="340" y="690" font-size="22" fill="#52645A" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ابو موسیٰ اشعری</text>
+ <text x="340" y="733" font-size="21" fill="#52645A" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مشکل حدیث پر سوال</text>
+ <text x="340" y="820" font-size="18" fill="#78867C" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ترمذی 3883</text>
+ <rect x="400" y="575" width="300" height="300" rx="22" fill="#FFFFFF"/>
+ <text x="670" y="635" font-size="27" font-weight="700" fill="#5A6688" text-anchor="end" direction="rtl" unicode-bidi="plaintext">تابعین شاگرد</text>
+ <text x="670" y="690" font-size="21" fill="#536078" text-anchor="end" direction="rtl" unicode-bidi="plaintext">عروہ • قاسم</text>
+ <text x="670" y="733" font-size="21" fill="#536078" text-anchor="end" direction="rtl" unicode-bidi="plaintext">عمرہ • مسروق</text>
+ <text x="670" y="820" font-size="18" fill="#77839A" text-anchor="end" direction="rtl" unicode-bidi="plaintext">سوانحی مصادر کی تحقیق</text>
+ <rect x="730" y="575" width="300" height="300" rx="22" fill="#FFFFFF"/>
+ <text x="1000" y="635" font-size="27" font-weight="700" fill="#8B6E4F" text-anchor="end" direction="rtl" unicode-bidi="plaintext">روایت کی تعداد</text>
+ <text x="1000" y="725" font-size="48" font-weight="700" fill="#806240" text-anchor="end">2,210</text>
+ <text x="1000" y="775" font-size="20" fill="#716758" text-anchor="end" direction="rtl" unicode-bidi="plaintext">معروف شمار بندی</text>
+ <text x="1000" y="820" font-size="18" fill="#897E6D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">منفرد متون کا عدد نہیں</text>
+ <rect x="1060" y="575" width="270" height="300" rx="22" fill="#FFFFFF"/>
+ <text x="1300" y="635" font-size="27" font-weight="700" fill="#945E57" text-anchor="end" direction="rtl" unicode-bidi="plaintext">علمی استدراک</text>
+ <text x="1300" y="690" font-size="21" fill="#705853" text-anchor="end" direction="rtl" unicode-bidi="plaintext">روایت کا سیاق</text>
+ <text x="1300" y="733" font-size="21" fill="#705853" text-anchor="end" direction="rtl" unicode-bidi="plaintext">متن اور شواہد</text>
+ <text x="1300" y="820" font-size="18" fill="#8D7770" text-anchor="end" direction="rtl" unicode-bidi="plaintext">زرکشی؛ رحمان 2024</text>
+</g>
+<rect x="90" y="930" width="1220" height="260" rx="26" fill="#F2F0E6" stroke="#B49B66" stroke-width="3"/>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+ <text x="1265" y="990" font-size="31" font-weight="700" fill="#725A31">علمی نقد کے بنیادی مراحل</text>
+ <text x="1265" y="1050" font-size="23" fill="#5F543E">۱۔ اصل روایت اور سند کی شناخت</text>
+ <text x="1265" y="1095" font-size="23" fill="#5F543E">۲۔ متن، سیاق اور دوسری متعلقہ نصوص کا تقابل</text>
+ <text x="1265" y="1140" font-size="23" fill="#5F543E">۳۔ دلیل کے ساتھ وضاحت؛ راوی یا صحابی کی تحقیر سے اجتناب</text>
+</g>
+<rect x="90" y="1230" width="1220" height="300" rx="26" fill="#E8EEF0" stroke="#78949B" stroke-width="3"/>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+ <text x="1265" y="1290" font-size="31" font-weight="700" fill="#31545D">اہم ماخذی احتیاط</text>
+ <text x="1265" y="1350" font-size="23" fill="#4E6269">2210 ایک معروف سوانحی/روایتی عدد ہے؛ طرق اور تکرار کی گنتی الگ ہو سکتی ہے۔</text>
+ <text x="1265" y="1395" font-size="23" fill="#4E6269">شاگردوں کی فہرست منتخب ہے؛ مکمل نہیں۔</text>
+ <text x="1265" y="1440" font-size="23" fill="#4E6269">ہر استدراک کو اس کے اصل متن اور دلیل کے ساتھ الگ جانچیں۔</text>
+ <text x="1265" y="1490" font-size="19" fill="#6E7A7F">المحدّثات، ص 248؛ جامع ترمذی 3883؛ سنن دارمی 2901؛ Oxford 2024</text>
+</g>
+<text x="700" y="1605" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#68756D">تعلیمی خاکہ — حدیث، سوانح اور جدید تحقیق کے مکمل مطالعے کا متبادل نہیں</text>
+</svg>
