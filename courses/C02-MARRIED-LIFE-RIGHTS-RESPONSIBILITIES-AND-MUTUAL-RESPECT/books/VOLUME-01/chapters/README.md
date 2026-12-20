@@ -98,3 +98,13 @@ Official chapter titles and order remain controlled by the Master Curriculum Cat
 - [Monthly Review Agenda (SVG)](visuals/CHAPTER-09-MONTHLY-REVIEW-AGENDA.svg)
 
 **Status:** Initial educational draft. Religious-source collation and specialist scholarly, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending.
+
+## Chapter 10 — Conflict, Reconciliation and Mediation
+
+- [Urdu-first manuscript](CHAPTER-10-CONFLICT-RECONCILIATION-AND-MEDIATION.md)
+- [Teacher answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Conflict Rules Poster (SVG)](visuals/CHAPTER-10-CONFLICT-RULES-POSTER.svg)
+- [Mediation Pathway Diagram (SVG)](visuals/CHAPTER-10-MEDIATION-PATHWAY-DIAGRAM.svg)
+
+**Status:** Initial educational draft. Qur'anic/Hadith collation, hakamayn fiqh review, safeguarding, counselling, educational, Urdu/Arabic, editorial and accessibility reviews remain pending.
