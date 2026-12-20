@@ -79,3 +79,21 @@ The manuscript treats Qur'an 4:34 as a specialist tafsir/fiqh subject, not as a 
 - [Husband Responsibility Charter (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-03-HUSBAND-RESPONSIBILITY-CHARTER.svg)
 
 **Production status:** 3/13 initial chapter packages and 6/26 planned SVG visuals. All source collation, scholarly, legal-context, safeguarding, educational, editorial and accessibility approvals remain pending.
+
+
+## Chapter 04 — initial editorial package — 20 December 2026
+
+The initial five-file package for Chapter 04 — *The Wife's Rights and Responsibilities* — has been created in accordance with the individual outline. It includes an Urdu-first manuscript, separate teacher answer key, preliminary source register, Wife's Rights Card SVG and Honour Roll of Muslim Women SVG.
+
+The manuscript covers guaranteed rights (mahr, maintenance, kind treatment, education, worship, property and earnings); responsibilities (household care in its classical discussion with flexibility, cooperation in ma'ruf, and the wife's influence in family life); and honoured contributions (the triple honour hadith, working wives' rights, and a cross-reference to C06 for Muslim women scholars). It preserves the outline's one-page rights charter.
+
+Overlap controls: detailed mahr/nafaqah treatment remains in Chapter 05; household-work allocation remains in Chapter 06; verified biographies and scholarly legacy are referred to C06. The triple honour hadith references Bukhari 5971 and Muslim 2548 as preliminary online numbering locators only. No source is publication-verified and all specialist reviews remain open.
+
+Files:
+- [Manuscript](books/VOLUME-01/chapters/CHAPTER-04-THE-WIFES-RIGHTS-AND-RESPONSIBILITIES.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Wife's Rights Card SVG](books/VOLUME-01/chapters/visuals/CHAPTER-04-WIFES-RIGHTS-CARD.svg)
+- [Honour Roll of Muslim Women SVG](books/VOLUME-01/chapters/visuals/CHAPTER-04-HONOUR-ROLL-OF-MUSLIM-WOMEN.svg)
+
+**Production status:** 4/13 initial chapter packages and 8/26 planned SVG visuals. All scholarly, source, safeguarding, educational, editorial and accessibility approvals remain pending.
