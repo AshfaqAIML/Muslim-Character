@@ -182,3 +182,15 @@ The India/Jammu and Kashmir resource edition was checked on 20 December 2026 and
 - [Help Network Card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-11-HELP-NETWORK-CARD.svg)
 
 **Production status:** 11/13 initial chapter packages and 22/26 planned SVG visuals. All religious sources remain UNVERIFIED. Specialist Sunni Hanafi/Ahl-e-Sunnat, safeguarding/domestic-abuse, legal, clinical/psychological, educational, Urdu/Arabic, editorial and accessibility reviews remain pending. Drafting is not approval or publication.
+
+## Chapter 12 — Divorce, Khula and Legal Separation — initial editorial package
+
+The initial five-file package follows the exact outline: (1) divorce as a serious last resort, with safe repair considered where appropriate and the familiar “most disliked permitted thing” narration flagged for disputed grading; (2) an introductory distinction among Hanafi talaq classifications/countability/iddat, khula, mubaraat, delegated talaq, judicial dissolution and Indian civil procedure; and (3) protection of children, fair treatment of mahr/maintenance claims and dignity/privacy during separation. It avoids a DIY talaq formula or case-specific status/iddat calculation. It states that instant talaq-e-biddat is void and illegal under the 2019 Act, without generalising that rule to all forms of talaq. It carefully distinguishes the 1939 Act judicial dissolution route from khula and marks J&K legal application for local counsel review.
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-12-DIVORCE-KHULA-AND-LEGAL-SEPARATION.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Divorce Process Map (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-12-DIVORCE-PROCESS-MAP.svg)
+- [Dignity Rules Card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-12-DIGNITY-RULES-CARD.svg)
+
+**Production status:** 12/13 initial chapter packages and 24/26 planned SVG visuals. Religious sources remain UNVERIFIED. Specialist Sunni Hanafi/Ahl-e-Sunnat, current J&K legal, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending. Statutes and procedures must be rechecked before release. Drafting is not approval or publication.
