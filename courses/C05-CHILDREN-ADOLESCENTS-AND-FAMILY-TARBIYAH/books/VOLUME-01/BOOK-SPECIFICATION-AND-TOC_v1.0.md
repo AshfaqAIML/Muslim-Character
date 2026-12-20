@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapter 01 has an initial five-file Urdu-first package; Chapters 02–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
+**Status: Initial drafting underway — Chapters 01–02 have initial five-file Urdu-first packages; Chapters 03–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
 
 ## Book Identity
 
@@ -95,4 +95,19 @@ Chapter 01 — *Understanding Childhood and Adolescence* — now has an initial 
 
 The manuscript follows the approved three-topic structure: child's nature (fitrah, temperament differences and age-appropriate expectations); tarbiyah versus control (nurturing growth, self-governance and relationship); and the C05 method (understand, connect, teach, guide; adult self-work; Islamic and developmental knowledge together). It intentionally leaves the detailed stages of human development to Chapter 02 and puberty/religious accountability to Chapter 04. The fitrah report remains UNVERIFIED and no religious quotation appears. Contemporary WHO, UNICEF and Harvard sources are entered as developmental/educational context, not Islamic primary evidence or individual clinical advice. Scholarly, child-development, educational, safeguarding, editorial and accessibility reviews remain open.
 
-**C05 initial drafting progress:** 1/12 five-file chapter packages and 2/24 planned SVG visuals.
+**C05 initial drafting progress:** 2/12 five-file chapter packages and 4/24 planned SVG visuals.
+
+
+## Initial Drafting Record — Chapter 02 — 20 December 2026
+
+Chapter 02 — *The Stages of Human Development* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-02-THE-STAGES-OF-HUMAN-DEVELOPMENT.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Development Timeline SVG](books/VOLUME-01/chapters/visuals/CHAPTER-02-DEVELOPMENT-TIMELINE.svg)
+- [Style-Shift Planner SVG](books/VOLUME-01/chapters/visuals/CHAPTER-02-STYLE-SHIFT-PLANNER.svg)
+
+The manuscript follows the approved five-stage map and the Islamic milestones/style-shift topics. Age bands are indicative and overlapping. It distinguishes the seven/ten prayer-training report from the onset of taklif, leaves puberty and detailed fiqh to Chapter 04, and does not provide a physical-punishment method. The source register includes WHO, UNICEF India, UNICEF Data and CDC developmental resources, plus the digital hadith locator and contemporary Hanafi answers as research leads. All religious leads remain UNVERIFIED; scholarly, developmental, educational, safeguarding, editorial and accessibility reviews remain open.
+
+**C05 initial drafting progress:** 2/12 five-file chapter packages and 4/24 planned SVG visuals.
