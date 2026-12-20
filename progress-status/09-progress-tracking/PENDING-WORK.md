@@ -1168,4 +1168,27 @@ The preliminary source register records AAP/HealthyChildren guidance, UNICEF's G
 
 C04 first-draft progress is **10/12 initial packages and 20/24 planned SVG visuals**. Chapters 11–12 remain at outline stage.
 
-**Next C04 drafting task:** Chapter 11 — *Care for Elderly Parents*. Re-open its exact approved outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
+
+
+
+### C04 — Chapter 11 initial editorial package — 20 December 2026
+
+## Chapter 11 production record — 20 December 2026
+
+Chapter 11 — *Care for Elderly Parents* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/CHAPTER-11-CARE-FOR-ELDERLY-PARENTS.md)
+- [Separate teacher answer key](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Elder Care Plan Template SVG](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/visuals/CHAPTER-11-ELDER-CARE-PLAN-TEMPLATE.svg)
+- [Final-Season Checklist SVG](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/visuals/CHAPTER-11-FINAL-SEASON-CHECKLIST.svg)
+
+The package follows the approved elderly-parent service, practical care and final-season topics. It contains a medical/financial/emotional/home-safety plan, sibling task-sharing, caregiver respite, end-of-life presence, and a post-death checklist. The manuscript centres elder autonomy, consent, privacy and dignity. It prohibits family members from changing treatment or medication independently and makes clinical comfort decisions dependent on the patient's preferences and professional guidance.
+
+The chapter deliberately avoids gender-stereotyped caregiving assignments and treats respite as part of sustainable care. It does not claim that a specific act of care automatically expiates sins. The religious discussion distinguishes Luqman 31:14 and 31:15 and records talqin/funeral/sadaqah matters for qualified review; no Qur'anic text or Hadith is quoted verbatim. All Qur'anic, Hadith and classical leads remain **UNVERIFIED** pending printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat review.
+
+The source register records WHO ICOPE, WHO dementia/palliative-care guidance, DGHS NPHCE, the 23 September 2026 PIB Elderline 14567 release, Srinagar district's official helpline listing, India Code's 2007 Act and J&K Official Gazette Rules 2021 (SO-383). These are contextual health/government/legal sources, not individual advice. Current local service availability and tribunal procedure must be confirmed. Geriatric/palliative-care, elder safeguarding, Indian/Jammu and Kashmir legal/social-service, educational, scholarly, Urdu/Arabic, editorial and accessibility reviews remain open. No medical, legal, scholarly, safeguarding or publication approval is implied. D-03 and D-04 remain curriculum-owner decisions.
+
+C04 first-draft progress is **11/12 initial packages and 22/24 planned SVG visuals**. Chapter 12 remains at outline stage.
+
+**Next C04 drafting task:** Chapter 12 — *Building a Compassionate Family Culture*. Re-open its exact approved outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
