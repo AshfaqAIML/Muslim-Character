@@ -1,3 +1,15 @@
+### C01 — Chapter 09 initial editorial package — 20 December 2026
+
+## Chapter 09 production record — 20 December 2026
+
+Chapter 09 — *Premarital Conversations* — now has an initial five-file Urdu-first editorial package: manuscript, separate teacher answer key, preliminary source register, Premarital Conversation Checklist SVG and Conversation Outcome Guide SVG. It preserves the approved three-topic scope: essential conversations about children, finances, religion, location, education/work, family obligations and health; hard-conversation skills including a respectful opening, a safe time-out, curiosity and written follow-up; and the careful use of outcomes through green, amber and red indicators, personal deal-breakers and appropriate counselling. The indicators are educational prompts, not diagnoses or legal/religious categories. The communication tools are modern educational methods, not Prophetic formulas. Coercion, threats, violence and exploitation are not treated as ordinary communication problems; safety and qualified support take priority. Exercises are optional and may use fictional cases. All source leads remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, Hadith (if selected), medical, educational/psychological, safeguarding, current local legal, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly or publication approval is implied.
+
+C01 first-draft progress is **9/12 initial packages and 18/24 planned SVG visuals**.
+
+**Next C01 task:** Chapter 10 — *Understanding Legal and Religious Responsibilities*. Re-open its exact approved outline and all governing course, source, teaching, assessment and safeguarding documents before drafting.
+
+---
+
 ### C01 — Chapter 08 initial editorial package — 20 December 2026
 
 Chapter 08 — *Family Involvement and Cultural Practices* — now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register and two original accessible SVG visuals (Family Boundary Map; Wedding Culture Audit Checklist). C01 first-draft progress is **8/12 initial packages and 16/24 planned SVG visuals**. The approved three-topic scope is preserved: the new home's standing (family honour, consultation without surrendering household responsibility, balanced accountable leadership); culture evaluation (lawful and beneficial custom, rejecting practices that violate rights, wedding-culture audit); and in-law dynamics (respect with boundaries, legitimate rights of the new household without erasing parents' rights, conflict de-escalation). The family-involvement agreement covers visits, finances and decision rights. Exercises are optional and may use fictional examples. No individual fiqh or legal ruling is issued; custom, ethics, Hanafi fiqh and local law are distinguished. Mediation is not a default where coercion, threats or abuse make it unsafe.
