@@ -999,3 +999,20 @@ Contemporary research leads include the WHO/UNICEF/World Bank *Nurturing Care Fr
 All Qur'anic, Hadith and classical source entries remain **UNVERIFIED**. Selected Mushaf and Kanz-ul-Iman collation, tafsir, exact printed Hadith edition and numbering, translation, commentary and qualified Sunni Hanafi/Ahl-e-Sunnat review remain open. Paediatric, developmental, feeding/sleep, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open. No scholarly, medical or publication approval is implied. D-03 and D-04 remain curriculum-owner decisions.
 
 **Next C03 task:** Chapter 06 — *Attachment, Care and Emotional Security*. Re-open its exact outline and governing source, assessment and safeguarding documents before drafting.
+
+
+## C03 — Chapter 06 initial editorial package — 20 December 2026
+
+C03 Chapter 06 — *Attachment, Care and Emotional Security* — now has an initial five-file package on `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register, Emotion Words Poster SVG and Floor-Time Guide SVG. Initial drafting progress: **6/17 chapter packages and 12/34 planned SVG visuals** (Volume I: 6/6 chapters and 12/12 visuals).
+
+The package follows the exact approved outline for approximately ages 3–6: (1) emotional security—naming feelings, repairing relationship ruptures and establishing consistency among parents/carers; (2) fears and separations—night fears and protective duas, a gentle nursery transition plan, and preparing a child for a new sibling; and (3) play as language—following the child's lead during floor time, storytelling about the Prophets ﷺ, and screen-free play zones and times. The practical application combines daily child-led floor-time play with naming feelings in three ordinary interactions. The manuscript distinguishes emotions from unsafe behaviour, does not diagnose attachment styles or mental-health conditions, and does not normalize abuse or use reconciliation advice where a child is unsafe.
+
+Religious research leads include Sahih al-Bukhari 3371 (the Prophet's seeking refuge for al-Hasan and al-Husayn) and 5017 (the bedtime recitation report), with Muslim 2318a as an optional compassion lead. They remain UNVERIFIED until the selected printed editions, exact wording, numbering, translation, commentary and qualified Sunni Hanafi/Ahl-e-Sunnat review are complete. No Arabic wording is presented as verified, and no dua is framed as a guaranteed cure or substitute for clinical support.
+
+Contemporary research leads include the WHO/UNICEF/World Bank Nurturing Care Framework (2018), Harvard Center on the Developing Child's serve-and-return resource, CDC emotion-coaching guidance updated 30 April 2026, AAP/HealthyChildren separation and sibling-transition guidance, AAP night-fears information, and WHO under-five screen/play guidance (2019). The chapter explicitly preserves the WHO guideline's under-five age scope; no numerical recommendation is extended automatically to ages 5–6. Clinical/developmental, psychological, educational, safeguarding, Urdu/Arabic, editorial and accessibility review remain open.
+
+**YE-02 dependency note:** the repository's YE-02 README and consolidated outline state that the course is only a placeholder and has no commissioned specification, chapter list or manuscript. Chapter 06 therefore does not invent a YE-02 story or chapter reference. The C03 outline's cross-reference is retained as a future dependency requiring YE-02 commissioning and source review.
+
+D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions. No scholarly, clinical, educational or publication approval is implied.
+
+**Next C03 task:** Volume I initial-draft audit and transition planning for Volume II — Chapter 07. Re-open the exact Chapter 07 outline and course architecture before drafting.
