@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">خدمت کے محفوظ مواقع — Service Opportunities Checklist</title>
+  <desc id="desc">An Urdu-first printable checklist of safe service actions for learners: educational support, accessibility, neighbourly care, respectful assistance, fair treatment and responsible reporting. It includes safety, consent and privacy reminders.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f3ec}.sheet{fill:#fff;stroke:#d8d2c5;stroke-width:2}.dark{fill:#203c37}
+      .title{font:700 36px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#fff}
+      .sub{font:18px 'Noto Sans Arabic',sans-serif;fill:#e5eeea}
+      .h{font:700 24px 'Noto Sans Arabic',sans-serif;fill:#203c37}
+      .t{font:18px 'Noto Sans Arabic',sans-serif;fill:#26332f}
+      .small{font:15px 'Noto Sans Arabic',sans-serif;fill:#56645e}
+      .card{fill:#fbfaf6;stroke:#ded9cf;stroke-width:1.5}
+      .check{fill:#e9f0eb;stroke:#a7bcae;stroke-width:2}
+      .warn{fill:#f5eee2;stroke:#d8c8a8;stroke-width:1.5}
+      .line{stroke:#b8c1ba;stroke-width:1.5;stroke-dasharray:5 4}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="900"/>
+  <rect class="sheet" x="28" y="24" width="1144" height="852" rx="20"/>
+  <rect class="dark" x="28" y="24" width="1144" height="122" rx="20"/>
+  <text class="title" x="1138" y="78" text-anchor="end">خدمت کے محفوظ مواقع</text>
+  <text class="sub" x="1138" y="116" text-anchor="end">ایک چھوٹا، باعزت اور قابلِ عمل قدم منتخب کریں</text>
+
+  <text class="h" x="1138" y="198" text-anchor="end">آپ کیا کر سکتے ہیں؟</text>
+
+  <g>
+    <rect class="card" x="62" y="222" width="1076" height="76" rx="12"/>
+    <rect class="check" x="1060" y="241" width="38" height="38" rx="8"/>
+    <text class="t" x="1028" y="251" text-anchor="end">کسی طالب علم کو سبق یا مطالعے میں مدد دینا</text>
+    <text class="small" x="1028" y="278" text-anchor="end">مدد اس کی رضامندی اور عزت کے ساتھ</text>
+
+    <rect class="card" x="62" y="312" width="1076" height="76" rx="12"/>
+    <rect class="check" x="1060" y="331" width="38" height="38" rx="8"/>
+    <text class="t" x="1028" y="341" text-anchor="end">کسی مشترکہ جگہ کی صفائی یا ترتیب میں حصہ لینا</text>
+    <text class="small" x="1028" y="368" text-anchor="end">اپنی عمر اور ذمہ داری کے مطابق</text>
+
+    <rect class="card" x="62" y="402" width="1076" height="76" rx="12"/>
+    <rect class="check" x="1060" y="421" width="38" height="38" rx="8"/>
+    <text class="t" x="1028" y="431" text-anchor="end">بزرگ یا ضرورت مند پڑوسی کے لیے مناسب سہولت</text>
+    <text class="small" x="1028" y="458" text-anchor="end">مدد سے پہلے پوچھیں کہ انہیں کیا مناسب لگتا ہے</text>
+
+    <rect class="card" x="62" y="492" width="1076" height="76" rx="12"/>
+    <rect class="check" x="1060" y="511" width="38" height="38" rx="8"/>
+    <text class="t" x="1028" y="521" text-anchor="end">قابلِ رسائی راستے یا مشترکہ سہولت کی نشاندہی</text>
+    <text class="small" x="1028" y="548" text-anchor="end">کسی معذوری یا ذاتی حالت کا اندازہ خود سے نہ لگائیں</text>
+
+    <rect class="card" x="62" y="582" width="1076" height="76" rx="12"/>
+    <rect class="check" x="1060" y="601" width="38" height="38" rx="8"/>
+    <text class="t" x="1028" y="611" text-anchor="end">گروپ کے کام میں دوسروں کی محنت کا درست اعتراف</text>
+    <text class="small" x="1028" y="638" text-anchor="end">کریڈٹ نہ چھپائیں، نہ کسی کا کام اپنے نام کریں</text>
+  </g>
+
+  <rect class="warn" x="62" y="682" width="1076" height="142" rx="14"/>
+  <text class="h" x="1098" y="722" text-anchor="end">حفاظت، رضامندی اور رازداری</text>
+  <text class="t" x="1098" y="758" text-anchor="end">• خطرے میں خود مقابلہ نہ کریں؛ قابلِ اعتماد بالغ یا متعلقہ ادارے سے مدد لیں۔</text>
+  <text class="t" x="1098" y="790" text-anchor="end">• تصویر، نام یا نجی معلومات اجازت کے بغیر شیئر نہ کریں۔</text>
+  <text class="small" x="600" y="852" text-anchor="middle">خدمت کا مقصد دوسروں کی عزت اور فائدہ ہے، تشہیر، شرمندگی یا ذاتی برتری نہیں۔</text>
+</svg>
