@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 12
 - **Target Learner:** 13–25 for learner edition; parent edition 18+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file Urdu-first package committed — 20 December 2026; human review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial five-file Urdu-first editorial package committed 20 December 2026.** This remains an initial draft only. Nothing on this page or in the package has been approved by qualified scholars or relevant professionals; legal, clinical, safeguarding and religious references remain subject to qualified review.
 
 ## Chapter Purpose
 
@@ -87,14 +87,24 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
+## Initial five-file package — 20 December 2026
+
+- [Urdu-first manuscript](../chapters/CHAPTER-12-SAFEGUARDING-AND-RESPONDING-TO-ABUSE.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Signs Poster — Parent Version SVG](../chapters/visuals/CHAPTER-12-SIGNS-POSTER-PARENT.svg)
+- [Response Protocol Card SVG](../chapters/visuals/CHAPTER-12-RESPONSE-PROTOCOL-CARD.svg)
+
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial Urdu-first editorial draft committed; revision pending
+- Source collation: Preliminary register created; statutory and local service verification pending qualified review
+- Legal and institutional safeguarding review: Not started
+- Clinical/trauma-informed and educational review: Not started
 - Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Editorial and Urdu/Arabic proofing: Not started
+- SVG accessibility review: Not started
+- Publication: Not approved
 
 ## Editorial Notes
 
