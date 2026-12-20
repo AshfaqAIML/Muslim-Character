@@ -1,6 +1,6 @@
 # C05 Course Architecture — v1.0
 
-**Status: planning architecture with initial Chapter 01–08 draft packages.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+**Status: planning architecture with initial Chapter 01–09 draft packages.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
 
 ## Course Identity
 
@@ -12,7 +12,7 @@
 - **Target age:** 13–25 for learner edition; parent edition 18+
 - **Prerequisites:** B05 and B06
 - **Primary discipline:** Youth Tarbiyah and developmental education
-- **Course status:** Initial drafting underway — Chapters 01–08 five-file Urdu-first packages committed; Chapters 09–12 remain outline-only; all human review gates open
+- **Course status:** Initial drafting underway — Chapters 01–09 five-file Urdu-first packages committed; Chapters 10–12 remain outline-only; all human review gates open
 
 ## Course Description
 
@@ -127,3 +127,8 @@ The [Chapter production index](books/VOLUME-01/chapters/README.md) records the i
 ## Chapter 08 implementation note — 20 December 2026
 
 The [Chapter production index](books/VOLUME-01/chapters/README.md) records the initial five-file package. It follows the identity forge, rooted-in-Islam and genuine-self-respect topics. C05's treatment is parent/educator-facing and complements B05 Chapters 01, 03 and 04 and B06 Chapter 06 rather than repeating them. The manuscript covers identity across home, school, community and online contexts; the relationship between faith and lawful culture; Muslim role models; curated-feed comparison; strengths discovery; and constructive parent language. The practical session is voluntary and private. Qur'an 31:13–19 and 49:13 remain UNVERIFIED research locators pending selected Mushaf, Urdu translation, tafsir and qualified review. UNICEF and APA resources are contextual education/parenting/psychology sources only. All scholarly, educational, mental-health, safeguarding, Urdu/Arabic, editorial and SVG accessibility gates remain open.
+
+
+## Chapter 09 implementation note — 20 December 2026
+
+The [Chapter production index](books/VOLUME-01/chapters/README.md) records the initial five-file package. It follows the three approved topics: online risks; family protection system; and digital discernment. The manuscript uses content/contact/conduct as a teaching taxonomy, describes gaming random-reward mechanics without legal or fiqh classification, and presents grooming indicators as warning signs only. It includes family-co-configured settings, a shared media agreement, no-punish reporting, information-verification habits and screen-free rest periods. C05 Chapter 09 is parent/family-facing; D05 owns detailed digital ethics, attention, cyberbullying, online relationships and gaming ethics; C05 Chapter 12 owns detailed safeguarding and reporting response. Qur'an 49:6 remains UNVERIFIED pending printed-source, translation, tafsir and scholar review. Contemporary UNICEF, eSafety, WHO, Ofcom, UNESCO and government references are contextual information, not Islamic evidence or Indian legal advice. The cybercrime portal, 1930 and 112 are recorded with their different purposes; current local/service/legal details require review before publication. All human review gates remain open.
