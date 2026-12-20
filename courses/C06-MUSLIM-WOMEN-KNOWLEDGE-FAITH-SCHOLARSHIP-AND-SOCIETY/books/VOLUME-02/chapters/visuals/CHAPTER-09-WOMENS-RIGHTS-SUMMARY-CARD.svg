@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">خواتین کے حقوق اور خاندانی تعاون — خلاصہ کارڈ</title>
+  <desc id="desc">ایک غیر تصویری تعلیمی خاکہ جس میں عورت کے بنیادی حقوق، گھر کی باہمی ذمہ داریاں اور مستند مدد کے راستے تین الگ حصوں میں دکھائے گئے ہیں۔ اس خاکے میں کوئی مذہبی شخصیت یا انسانی منظر نہیں بنایا گیا۔</desc>
+  <defs>
+    <style>
+      .heading{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:34px;font-weight:700;fill:#172554}
+      .sub{font-family:"Noto Sans Arabic",sans-serif;font-size:20px;fill:#334155}
+      .cardtitle{font-family:"Noto Sans Arabic",sans-serif;font-size:25px;font-weight:700;fill:#0f172a}
+      .item{font-family:"Noto Sans Arabic",sans-serif;font-size:22px;fill:#1e293b}
+      .note{font-family:"Noto Sans Arabic",sans-serif;font-size:18px;fill:#475569}
+      .panel{fill:#ffffff;stroke:#cbd5e1;stroke-width:2}
+      .line{stroke:#64748b;stroke-width:2;fill:none}
+    </style>
+  </defs>
+  <rect width="1200" height="820" fill="#f8fafc"/>
+  <text x="600" y="62" text-anchor="middle" class="heading" direction="rtl">خواتین کے حقوق اور خاندانی تعاون</text>
+  <text x="600" y="100" text-anchor="middle" class="sub" direction="rtl">حقوق، ذمہ داریاں اور مدد — ابتدائی تعلیمی خلاصہ</text>
+
+  <rect x="65" y="145" width="500" height="435" rx="24" class="panel"/>
+  <text x="315" y="195" text-anchor="middle" class="cardtitle" direction="rtl">عورت کے اہم حقوق</text>
+  <path d="M110 218 H520" class="line"/>
+  <g text-anchor="end" direction="rtl" class="item">
+    <text x="505" y="270">نکاح میں عزت اور رضامندی</text>
+    <text x="505" y="326">مہر اور نفقے کے شرعی اصول</text>
+    <text x="505" y="382">تعلیم اور فرض عبادت</text>
+    <text x="505" y="438">ذاتی ملکیت اور آمدنی</text>
+    <text x="505" y="494">وراثت اور باوقار برتاؤ</text>
+  </g>
+  <circle cx="125" cy="262" r="7" fill="#2563eb"/>
+  <circle cx="125" cy="318" r="7" fill="#2563eb"/>
+  <circle cx="125" cy="374" r="7" fill="#2563eb"/>
+  <circle cx="125" cy="430" r="7" fill="#2563eb"/>
+  <circle cx="125" cy="486" r="7" fill="#2563eb"/>
+  <text x="315" y="545" text-anchor="middle" class="note" direction="rtl">ہر جزئی مسئلے کے لیے مستند فقہی رہنمائی ضروری ہے۔</text>
+
+  <rect x="635" y="145" width="500" height="435" rx="24" class="panel"/>
+  <text x="885" y="195" text-anchor="middle" class="cardtitle" direction="rtl">خاندان کی مشترکہ ذمہ داریاں</text>
+  <path d="M680 218 H1090" class="line"/>
+  <g text-anchor="end" direction="rtl" class="item">
+    <text x="1075" y="270">مشاورت اور باہمی احترام</text>
+    <text x="1075" y="326">بچوں کی حفاظت اور تربیت</text>
+    <text x="1075" y="382">گھر کے کاموں میں تعاون</text>
+    <text x="1075" y="438">بزرگوں اور ضرورت مندوں کی دیکھ بھال</text>
+    <text x="1075" y="494">تعلیم، آرام اور صحت کا خیال</text>
+  </g>
+  <circle cx="695" cy="262" r="7" fill="#0f766e"/>
+  <circle cx="695" cy="318" r="7" fill="#0f766e"/>
+  <circle cx="695" cy="374" r="7" fill="#0f766e"/>
+  <circle cx="695" cy="430" r="7" fill="#0f766e"/>
+  <circle cx="695" cy="486" r="7" fill="#0f766e"/>
+  <text x="885" y="545" text-anchor="middle" class="note" direction="rtl">ذمہ داریوں کی تقسیم حالات اور صلاحیت کے مطابق ہو۔</text>
+
+  <rect x="65" y="615" width="1070" height="125" rx="22" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <text x="600" y="662" text-anchor="middle" class="cardtitle" direction="rtl">مستند مدد کے راستے</text>
+  <text x="600" y="704" text-anchor="middle" class="sub" direction="rtl">فقہی مسئلہ: مستند حنفی مفتیہ/مفتی  •  قانونی مسئلہ: مقامی قانونی ماہر  •  خطرہ: محفوظ حفاظتی مدد</text>
+  <text x="600" y="780" text-anchor="middle" class="note" direction="rtl">یہ عمومی تعلیمی خاکہ ہے؛ ذاتی فتویٰ یا قانونی مشورہ نہیں۔</text>
+</svg>
