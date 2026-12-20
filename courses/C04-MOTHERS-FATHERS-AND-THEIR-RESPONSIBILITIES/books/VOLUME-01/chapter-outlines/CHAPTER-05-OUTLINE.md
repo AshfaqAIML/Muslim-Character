@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 5
 - **Target Learner:** 18+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file Urdu-first editorial package committed — human review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial five-file Urdu-first editorial package committed on 20 December 2026.** The manuscript, separate teacher answer key, preliminary source register and two accessible SVG visuals are present. Hadith source locators remain UNVERIFIED pending printed-edition collation and qualified review; educational, safeguarding and publication reviews remain open.
 
 ## Chapter Purpose
 
@@ -89,12 +89,15 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first manuscript committed
+- Separate teacher answer key: Committed
+- Preliminary source register: Committed; all Hadith entries remain UNVERIFIED
+- Visual 1: Father Presence Ladder SVG committed
+- Visual 2: Bedtime Ritual Card SVG committed
+- Selected printed-source collation and Hadith review: Pending
+- Family/child-development and educational review: Pending
+- Safeguarding, Urdu/Arabic, editorial and accessibility review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
@@ -102,3 +105,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Initial editorial package — 20 December 2026
+
+- [Urdu-first manuscript](../chapters/CHAPTER-05-FATHERHOOD-PRESENCE-AND-EMOTIONAL-SUPPORT.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Father Presence Ladder SVG](../chapters/visuals/CHAPTER-05-FATHER-PRESENCE-LADDER.svg)
+- [Bedtime Ritual Card SVG](../chapters/visuals/CHAPTER-05-BEDTIME-RITUAL-CARD.svg)
+
+**Editorial and source qualifications:** Bukhari 5997 and 6003, Tirmidhi 3872 and Abu Dawud 5217 are recorded as distinct research locators. Tirmidhi's own grading and the modern website's separately displayed grading are distinguished. All remain UNVERIFIED pending selected printed-edition collation and scholarly review. The ten-minute daily father-child ritual is a practical starting point, not a scientific minimum or a measure of parental love. C03 Chapter 11's broader fifteen-minute listening activity remains a separate educational prompt, not a competing threshold.
+
+The manuscript distinguishes affection from unwanted touch, listening from forced eye contact, positive discipline from permissiveness, and apology from the loss of reasonable boundaries. A father may apologise for shouting or hurtful conduct without requiring the child to forgive immediately. The bedtime sequence is an optional family routine, not a prescribed religious ritual.
