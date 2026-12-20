@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13+
 - **Prerequisites:** A02, B01 and B05
 - **Primary discipline:** Islamic male education and family ethics
-- **Course status:** Initial draft production — Chapters 01–05 packages committed; 5/13 chapters; review pending
+- **Course status:** Initial draft production — Chapters 01–06 packages committed; 6/13 chapters; review pending
 
 ## Course Description
 
@@ -51,9 +51,9 @@ allocation is a new editorial proposal (decision D-03).
 
 | Measure | Current status |
 |---|---:|
-| Initial Urdu-first chapter packages | 5/13 |
-| Original planned SVG visuals | 10/26 |
-| Source registers created | 5/13 |
+| Initial Urdu-first chapter packages | 6/13 |
+| Original planned SVG visuals | 12/26 |
+| Source registers created | 6/13 |
 | Human scholarly / educational / safeguarding / language / editorial reviews | Pending |
 | Publication approval | None |
 
@@ -66,6 +66,8 @@ allocation is a new editorial proposal (decision D-03).
 **Chapter 04 — Honesty, Trustworthiness and Integrity** now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Integrity Audit Sheet SVG and Restitution Tracker SVG. The manuscript distinguishes a debt that an able person unjustifiably delays from genuine inability to pay; treats tax compliance as jurisdiction-specific legal context rather than a blanket religious ruling; and identifies the al-Amin title as Sira tradition, not a Hadith citation. Source collation and all human reviews remain pending.
 
 **Chapter 05 — The Responsibilities of Husbandhood** now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Husband Habits Card SVG and Failure-Recovery Guide SVG. It cross-references C07 Chapter 02 on self-discipline. Its three teaching pillars are an educational framework, not a complete legal list; it distinguishes maintenance and kindness from unlimited authority, supports the wife's agency, and treats abuse and coercion as safeguarding concerns. All source entries and human reviews remain pending.
+
+**Chapter 06 — Fatherhood and Child Tarbiyah** now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Father Connection Guide SVG and Blessing Script Card SVG. It preserves the outline's C04 cross-reference to *Mothers, Fathers and Their Responsibilities* and also points to C03 for deeper parenting material. The manuscript distinguishes C07's 13+ introductory scope from C04's 18+ adult course. Its age-based connection model is pedagogical, not a fixed religious age taxonomy; it foregrounds mercy, fairness, child safety, agency and shared parental responsibilities. All source entries and human reviews remain pending.
 
 ## Source and Reference Requirements
 
