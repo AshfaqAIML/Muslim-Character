@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
+<title id="title">انسانی نشوونما کا عمومی تعلیمی نقشہ</title>
+<desc id="desc">پانچ وسیع مراحل کا ایک غیر تشخیصی timeline: شیر خوارگی اور toddlerhood، ابتدائی بچپن، درمیانی بچپن، نوجوانی، اور جوانی کی ابتدا۔ ہر مرحلے کے لیے نمایاں ضرورت اور والدین کا موزوں عمومی انداز درج ہے۔ عمر کے دائرے تقریبی اور متداخل ہیں؛ انہیں سخت حد یا تشخیص نہ سمجھا جائے۔</desc>
+<defs><style>
+.bg{fill:#f8f9fc}.h{font-family:Arial,sans-serif;font-size:36px;font-weight:700;fill:#1b2940}.sub{font-family:Arial,sans-serif;font-size:20px;fill:#4c5a70}
+.card{fill:#fff;stroke:#536f8b;stroke-width:2}.num{font-family:Arial,sans-serif;font-size:22px;font-weight:700;fill:#2b4d6b}.t{font-family:Arial,sans-serif;font-size:24px;font-weight:700;fill:#20364d}.age{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#5e4c2e}.b{font-family:Arial,sans-serif;font-size:17px;fill:#41536a}.note{fill:#fff1e7;stroke:#a65a31;stroke-width:2}.nt{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#813d21}
+</style></defs>
+<rect class="bg" width="1400" height="980"/>
+<text class="h" x="700" y="62" text-anchor="middle">انسانی نشوونما کا عمومی تعلیمی نقشہ</text>
+<text class="sub" x="700" y="105" text-anchor="middle">ضرورت بدلتی ہے، اس لیے تربیت کا انداز بھی بدلتا ہے</text>
+
+<rect class="card" x="55" y="155" width="245" height="560" rx="20"/>
+<text class="num" x="177" y="205" text-anchor="middle">مرحلہ ۱</text>
+<text class="t" x="177" y="250" text-anchor="middle">شیر خوارگی</text>
+<text class="t" x="177" y="282" text-anchor="middle">اور toddlerhood</text>
+<text class="age" x="177" y="335" text-anchor="middle">پیدائش تا تقریباً ۲ سال</text>
+<text class="b" x="177" y="395" text-anchor="middle">محفوظ نگہداشت</text>
+<text class="b" x="177" y="435" text-anchor="middle">اعتماد اور دریافت</text>
+<text class="b" x="177" y="475" text-anchor="middle">جواب دہ تعلق</text>
+<text class="b" x="177" y="545" text-anchor="middle">انداز: Director</text>
+<text class="b" x="177" y="585" text-anchor="middle">ڈھانچہ اور حفاظت</text>
+
+<rect class="card" x="325" y="155" width="245" height="560" rx="20"/>
+<text class="num" x="447" y="205" text-anchor="middle">مرحلہ ۲</text>
+<text class="t" x="447" y="250" text-anchor="middle">ابتدائی بچپن</text>
+<text class="age" x="447" y="335" text-anchor="middle">تقریباً ۳ تا ۵/۶ سال</text>
+<text class="b" x="447" y="395" text-anchor="middle">تخیل اور کھیل</text>
+<text class="b" x="447" y="435" text-anchor="middle">زبان اور سوال</text>
+<text class="b" x="447" y="475" text-anchor="middle">سادہ اصول</text>
+<text class="b" x="447" y="545" text-anchor="middle">انداز: Director</text>
+<text class="b" x="447" y="585" text-anchor="middle">واضح ہدایت اور choices</text>
+
+<rect class="card" x="595" y="155" width="245" height="560" rx="20"/>
+<text class="num" x="717" y="205" text-anchor="middle">مرحلہ ۳</text>
+<text class="t" x="717" y="250" text-anchor="middle">درمیانی بچپن</text>
+<text class="age" x="717" y="335" text-anchor="middle">تقریباً ۶ تا ۱۰/۱۱ سال</text>
+<text class="b" x="717" y="395" text-anchor="middle">مہارت اور صلاحیت</text>
+<text class="b" x="717" y="435" text-anchor="middle">دوستی اور peers</text>
+<text class="b" x="717" y="475" text-anchor="middle">مشق اور feedback</text>
+<text class="b" x="717" y="545" text-anchor="middle">انداز: Coach</text>
+<text class="b" x="717" y="585" text-anchor="middle">مشق اور رہنمائی</text>
+
+<rect class="card" x="865" y="155" width="245" height="560" rx="20"/>
+<text class="num" x="987" y="205" text-anchor="middle">مرحلہ ۴</text>
+<text class="t" x="987" y="250" text-anchor="middle">نوجوانی</text>
+<text class="age" x="987" y="335" text-anchor="middle">WHO: ۱۰ تا ۱۹ سال</text>
+<text class="b" x="987" y="395" text-anchor="middle">شناخت اور خودمختاری</text>
+<text class="b" x="987" y="435" text-anchor="middle">دوست اور تعلقات</text>
+<text class="b" x="987" y="475" text-anchor="middle">ذمہ دار انتخاب</text>
+<text class="b" x="987" y="545" text-anchor="middle">انداز: Consultant</text>
+<text class="b" x="987" y="585" text-anchor="middle">گفتگو اور مشورہ</text>
+
+<rect class="card" x="1135" y="155" width="210" height="560" rx="20"/>
+<text class="num" x="1240" y="205" text-anchor="middle">مرحلہ ۵</text>
+<text class="t" x="1240" y="250" text-anchor="middle">جوانی کی ابتدا</text>
+<text class="age" x="1240" y="335" text-anchor="middle">تقریباً ۱۸+؛ حدود بدلتی ہیں</text>
+<text class="b" x="1240" y="395" text-anchor="middle">شراکت اور ذمہ داری</text>
+<text class="b" x="1240" y="435" text-anchor="middle">تعلیم/کام کے فیصلے</text>
+<text class="b" x="1240" y="475" text-anchor="middle">مناسب خودمختاری</text>
+<text class="b" x="1240" y="545" text-anchor="middle">انداز: Partner</text>
+<text class="b" x="1240" y="585" text-anchor="middle">باہمی احترام</text>
+
+<rect class="note" x="85" y="770" width="1230" height="145" rx="20"/>
+<text class="nt" x="700" y="815" text-anchor="middle">یاد رکھیں: عمرانی دائرے تقریبی اور متداخل ہیں</text>
+<text class="b" x="700" y="855" text-anchor="middle">صحت، معذوری، ماحول، ثقافت، تجربہ اور انفرادی رفتار کو بھی دیکھیں</text>
+<text class="b" x="700" y="887" text-anchor="middle">یہ تربیتی نقشہ ہے، تشخیصی جدول یا بلوغ/تکلیف کا فقہی چارٹ نہیں</text>
+</svg>
