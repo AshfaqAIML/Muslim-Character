@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1800" viewBox="0 0 1400 1800" role="img" aria-labelledby="title desc" xml:lang="ur">
+  <title id="title">خاندانی باہمی معاہدہ — نوجوانی</title>
+  <desc id="desc">والدین اور نوجوان کے لیے قابلِ طباعت خالی ورک شیٹ۔ اس میں مشترکہ مقصد، بنیادی حدود، قابلِ انتخاب معاملات، دونوں فریقوں کی ذمہ داریاں، اختلاف کے وقت طریقہ اور جائزے کی تاریخ کے خانے ہیں۔</desc>
+  <rect width="1400" height="1800" fill="#F7F5EF"/><rect x="40" y="40" width="1320" height="1720" rx="28" fill="#FFFFFF" stroke="#D9D5CA" stroke-width="3"/>
+  <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl" text-anchor="middle">
+    <text x="700" y="115" font-size="48" font-weight="700" fill="#203B35">ہمارا خاندانی باہمی معاہدہ</text>
+    <text x="700" y="165" font-size="26" fill="#59665F">نوجوان کی رائے، والدین کی ذمہ داری اور مشترکہ اعتماد</text>
+  </g>
+  <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl">
+    <text x="1260" y="235" font-size="27" font-weight="700" fill="#203B35" text-anchor="end">خاندان / شرکاء کے نام:</text><line x1="120" y1="250" x2="1160" y2="250" stroke="#AEB8B1" stroke-width="2"/>
+    <text x="1260" y="300" font-size="27" font-weight="700" fill="#203B35" text-anchor="end">معاہدے کی تاریخ:</text><line x1="760" y1="315" x2="1160" y2="315" stroke="#AEB8B1" stroke-width="2"/>
+    <rect x="100" y="350" width="1200" height="190" rx="18" fill="#EAF1ED" stroke="#66877A" stroke-width="2"/>
+    <text x="1250" y="400" font-size="30" font-weight="700" fill="#203B35" text-anchor="end">۱۔ ہمارا مشترکہ مقصد</text>
+    <text x="1250" y="450" font-size="22" fill="#40554C" text-anchor="end">ہم یہ معاہدہ کیوں بنا رہے ہیں؟</text>
+    <line x1="150" y1="485" x2="1220" y2="485" stroke="#AEB8B1" stroke-width="2"/><line x1="150" y1="520" x2="1220" y2="520" stroke="#AEB8B1" stroke-width="2"/>
+    <rect x="100" y="565" width="1200" height="250" rx="18" fill="#F5EFE5" stroke="#B28B56" stroke-width="2"/>
+    <text x="1250" y="615" font-size="30" font-weight="700" fill="#57452F" text-anchor="end">۲۔ ہماری بنیادی اور حفاظتی حدود</text>
+    <text x="1250" y="660" font-size="22" fill="#5C4D3D" text-anchor="end">چند واضح اصول لکھیں اور ہر اصول کی وجہ سمجھائیں۔</text>
+    <text x="1250" y="710" font-size="21" fill="#5C4D3D" text-anchor="end">حد ۱:</text><line x1="150" y1="715" x2="1120" y2="715" stroke="#BBAE9B" stroke-width="2"/>
+    <text x="1250" y="755" font-size="21" fill="#5C4D3D" text-anchor="end">حد ۲:</text><line x1="150" y1="760" x2="1120" y2="760" stroke="#BBAE9B" stroke-width="2"/>
+    <text x="1250" y="800" font-size="21" fill="#5C4D3D" text-anchor="end">حد ۳:</text><line x1="150" y1="805" x2="1120" y2="805" stroke="#BBAE9B" stroke-width="2"/>
+    <rect x="100" y="840" width="1200" height="210" rx="18" fill="#EEF0F7" stroke="#7A82A8" stroke-width="2"/>
+    <text x="1250" y="890" font-size="30" font-weight="700" fill="#303956" text-anchor="end">۳۔ کن معاملات میں نوجوان کو انتخاب ملے گا؟</text>
+    <text x="1250" y="940" font-size="22" fill="#414A67" text-anchor="end">محفوظ انتخاب، ذمہ داری اور اس کی حد لکھیں۔</text>
+    <line x1="150" y1="985" x2="1220" y2="985" stroke="#AEB3C8" stroke-width="2"/><line x1="150" y1="1025" x2="1220" y2="1025" stroke="#AEB3C8" stroke-width="2"/>
+    <rect x="100" y="1075" width="1200" height="235" rx="18" fill="#F3EBF0" stroke="#A47B92" stroke-width="2"/>
+    <text x="1250" y="1125" font-size="30" font-weight="700" fill="#563E4E" text-anchor="end">۴۔ ہماری الگ الگ ذمہ داریاں</text>
+    <text x="1250" y="1170" font-size="23" fill="#624D5A" text-anchor="end">نوجوان کیا کرے گا؟</text><line x1="150" y1="1195" x2="1220" y2="1195" stroke="#BCA7B3" stroke-width="2"/>
+    <text x="1250" y="1240" font-size="23" fill="#624D5A" text-anchor="end">والدین کیا کریں گے؟</text><line x1="150" y1="1265" x2="1220" y2="1265" stroke="#BCA7B3" stroke-width="2"/>
+    <rect x="100" y="1335" width="1200" height="185" rx="18" fill="#EAF1ED" stroke="#66877A" stroke-width="2"/>
+    <text x="1250" y="1385" font-size="30" font-weight="700" fill="#203B35" text-anchor="end">۵۔ اختلاف یا مشکل آنے پر ہمارا طریقہ</text>
+    <text x="1250" y="1430" font-size="22" fill="#40554C" text-anchor="end">وقفہ، دوبارہ گفتگو، اصلاح اور ضرورت پر محفوظ مدد کا طریقہ:</text>
+    <line x1="150" y1="1475" x2="1220" y2="1475" stroke="#AEB8B1" stroke-width="2"/><line x1="150" y1="1510" x2="1220" y2="1510" stroke="#AEB8B1" stroke-width="2"/>
+    <text x="1250" y="1575" font-size="27" font-weight="700" fill="#203B35" text-anchor="end">۶۔ معاہدے کا جائزہ لینے کی تاریخ:</text><line x1="620" y1="1585" x2="1120" y2="1585" stroke="#AEB8B1" stroke-width="2"/>
+    <text x="1250" y="1640" font-size="22" fill="#40554C" text-anchor="end">نوجوان کے دستخط (اختیاری):</text><line x1="150" y1="1650" x2="530" y2="1650" stroke="#AEB8B1" stroke-width="2"/>
+    <text x="1250" y="1700" font-size="22" fill="#40554C" text-anchor="end">والدین / سرپرست:</text><line x1="650" y1="1710" x2="1120" y2="1710" stroke="#AEB8B1" stroke-width="2"/>
+  </g>
+  <text x="700" y="1745" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="18" fill="#68736D" text-anchor="middle" direction="rtl">یہ تعلیمی ورک شیٹ ہے؛ قانونی دستاویز، فتویٰ یا مکمل safeguarding policy نہیں۔</text>
+</svg>
