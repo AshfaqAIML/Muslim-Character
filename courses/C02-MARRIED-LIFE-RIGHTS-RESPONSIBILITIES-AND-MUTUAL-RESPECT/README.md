@@ -2,10 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C02
 
-This is the C02 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the C02 course architecture workspace. It holds the planning documents (course architecture, volume specifications and chapter outlines) alongside initial editorial chapter drafts recorded below. These drafts are not reviewed or approved teaching material; the architecture remains a planning document.
 
 ## Documents
 
@@ -147,3 +144,15 @@ The initial five-file package follows the exact outline: intimacy honoured (garm
 - [Bedroom Covenant Sheet (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-08-BEDROOM-COVENANT-SHEET.svg)
 
 **Production status:** 8/13 initial chapter packages and 16/26 planned SVG visuals. Religious sources remain UNVERIFIED; specialist scholarly, sexual-health, psychological, safeguarding, educational, Urdu/Arabic, editorial and accessibility review remains pending. Drafting is not approval or publication.
+
+## Chapter 09 — Communication and Decision-Making — initial editorial package
+
+The initial five-file package follows the controlling outline: (1) communication cycle—daily download, weekly check-in, monthly review, speaker-listener rules and repair attempts; (2) shura at home—consultation, age-appropriate listening to children, agreed areas of responsibility and disagreement without humiliation; and (3) standoffs—an optional 48-hour pause, third-option search, trusted mentor couple and istikhara. Modern timeframes and tools are not presented as religious rules. Safety takes priority where coercion or violence exists.
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-09-COMMUNICATION-AND-DECISION-MAKING.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Communication Cycle Poster (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-09-COMMUNICATION-CYCLE-POSTER.svg)
+- [Monthly Review Agenda (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-09-MONTHLY-REVIEW-AGENDA.svg)
+
+**Production status:** 9/13 initial chapter packages and 18/26 planned SVG visuals. Religious sources remain UNVERIFIED; scholarly, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending. Drafting is not approval or publication.
