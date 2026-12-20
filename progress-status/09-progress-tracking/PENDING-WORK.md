@@ -853,3 +853,22 @@ Initial five-file Urdu-first package committed for *Special Educational Needs an
 - Complete Urdu/Arabic proofreading, RTL layout, SVG accessibility and contrast checks, specialist education, legal and editorial review. Keep D-03 and D-04 open until curriculum-owner decisions.
 
 All religious entries remain **UNVERIFIED**. No diagnosis, therapy plan, professional credential, legal opinion, service entitlement, safeguarding approval, scholarly approval or publication clearance may be represented as verified without documented human review.
+
+
+## C03 — Chapter 15 review and source-verification work — 20 December 2026
+
+Initial five-file Urdu-first package committed for *Parents as Role Models*. Before review or publication:
+
+- Verify Qur'an 33:21, 61:2–3, 3:134, 16:90, 17:23–24, 31:13–19, 25:74 and 66:6 against the selected printed Mushaf, approved Urdu translation and relevant tafsir. Preserve context. Do not equate parents with the Prophet ﷺ as a model, nor use 61:2–3 as a context-free label of hypocrisy against a parent.
+- No specific Hadith text is presently quoted. Decide whether an exact report is needed; if used, collate full wording, narrator, chain, selected printed edition, kitab/bab, edition-specific number, grading/authority, variants, commentary and claim-fit. Do not insert unverified reports to decorate the lesson.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat review of the religious language on worship, sincerity, repentance/tawbah, human rights, parental conduct and anger. Keep personal reflection distinct from fiqh ruling.
+- Review UNICEF Asia-Pacific positive-parenting guidance (20 April 2026), UNICEF Belize *The Art of Parenting* training guide (context-specific programme guide), UNICEF India positive-parenting explainer (16 June 2022), AAP digital role-model guidance (2024) and AAP family media/digital ecosystem guidance (updated 20 January and 3 June 2026). Record current versions, regional contexts and limits before publication.
+- Review observational-learning experiments by Ma et al. (2018; peer modelling, five-year-old children) and Talwar et al. (2019; children aged 5–8, N=224). These controlled studies concern specific honesty tasks; they do not establish that parents alone determine a child's moral character or predict an individual's future.
+- Obtain education/psychology review of the chapter's claims about imitation, family examples, conflict and child learning. Retain the distinction between modelling as one influence and the many influences on development (temperament, peers, school, wider family and context).
+- Obtain family/safeguarding review of the parent's relationship section. Distinguish respectful disagreement from domestic abuse, coercive control, threats, violence or intimidation. Do not tell a child to mediate, keep unsafe secrets or remain in danger; safe support takes priority.
+- Review the apology/repair section: the child must not be required to comfort a parent, forgive immediately, disclose trauma or take responsibility for adult behaviour. Apology must not replace restitution or accountability.
+- Check the five-domain audit for accessibility, different family structures, single-parent/kinship care, gender reciprocity, disability, language diversity and economic variation. Avoid implying a child from a separated or single-parent household lacks positive role models.
+- Confirm that examples involving service workers, elders and people with less social power teach dignity without stereotyping. Respect for an elder never means obedience to an unsafe adult.
+- Complete Urdu/Arabic proofreading, RTL layout, SVG accessibility/contrast, educational, scholarly, editorial and safeguarding review. Keep D-03 and D-04 open until curriculum-owner decisions.
+
+All Qur'anic/Hadith entries remain **UNVERIFIED**. No scholarly approval, psychological conclusion, legal ruling, safeguarding sign-off or publication clearance may be represented as complete without documented human review.
