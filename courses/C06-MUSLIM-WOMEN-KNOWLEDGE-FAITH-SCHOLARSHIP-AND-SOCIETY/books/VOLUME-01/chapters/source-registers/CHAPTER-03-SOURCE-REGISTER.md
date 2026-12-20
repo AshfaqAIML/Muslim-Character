@@ -66,6 +66,18 @@
 - **Required collation:** Selected printed Bukhari edition, exact location, wording, attribution and commentary.
 - **Status:** Digital locator found; print collation OPEN.
 
+### HAD-C06-03-003 — Jami' al-Tirmidhi 3883: Companions consult Aisha
+
+- **Companion narrator:** Abu Musa al-Ash'ari (رضي الله عنه).
+- **Collection:** Jami' al-Tirmidhi, Chapters on Virtues, chapter concerning the virtue of Aisha.
+- **Online locator:** https://sunnah.com/tirmidhi/49/283
+- **Subject:** Abu Musa reports that when the Companions found a Hadith difficult, they asked Aisha and found that she had knowledge concerning it.
+- **Grading shown in the digital locator:** Al-Tirmidhi's statement in the report is “hasan sahih gharib”; the site's displayed Darussalam grade is Hasan. Do not merge these into one unattributed judgement.
+- **Proposed use:** A concrete example of Aisha, Mother of the Believers, as a scholarly reference and teacher for Companions. It also makes the “mothers of the believers as teachers” topic concrete without duplicating the full biography reserved for Chapter 04.
+- **Required collation:** Selected printed edition of Jami' al-Tirmidhi; exact Arabic matn, narrator, chain, book/chapter, numbering, Al-Tirmidhi's grading, variant routes, Urdu translation and relevant commentary. Obtain qualified Sunni Hanafi/Ahl-e-Sunnat Hadith review.
+- **Limit:** One report illustrates scholarly consultation; it does not supply a complete biography, full teaching corpus or all aspects of Aisha's scholarly authority.
+- **Status:** Digital source located; print collation and scholarly review OPEN.
+
 ### HAD-C06-03-002 — Sunan Ibn Majah 224: seeking knowledge
 
 - **Narrator:** Anas ibn Malik (رضي الله عنه).
@@ -152,6 +164,7 @@ Do not maintain a static list as if it were a permanent recommendation. Check th
 | Women requested a dedicated teaching time | Bukhari 101 | That separate teaching is the only valid format in every context |
 | Women asked direct religious questions | Bukhari 130; Muslim 313a | That this specific report explicitly places the exchange inside a mosque |
 | Modesty did not prevent seeking religious understanding | Aisha's Companion statement as recorded by Bukhari | That the Companion statement is itself a Prophetic Hadith |
+| Aisha served as a scholarly reference for Companions | Jami' al-Tirmidhi 3883 | A complete biography or teaching corpus from one report | 
 | Women taught and transmitted across multiple periods | Nadwi; Sayeed; underlying biographies, isnads and ijazahs | That every woman in every era had equal access |
 | Women's education varied historically | Sayeed's chronological/social analysis; specific records | A single timeless story of total exclusion or universal empowerment |
 | Modern course is a suitable option | Institutional documents and direct verification | Suitability, doctrinal alignment, safety or current admissions based on a webpage alone |
