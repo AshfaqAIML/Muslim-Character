@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+  <title id="title">تدریجی رہنمائی اور اصلاح کی ترتیب</title>
+  <desc id="desc">یاددہانی، واضح تنبیہ اور اصلاح کا موقع، متعلقہ اور متناسب نتیجہ، پھر سیکھنے اور تعلق کی مرمت کے چار مرحلے۔ ایک حفاظتی نوٹ بتاتا ہے کہ فوری خطرے میں پہلے حفاظت کی جائے۔</desc>
+  <rect width="1200" height="850" rx="28" fill="#f6f5ef"/>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#2c393d">
+    <text x="600" y="76" text-anchor="middle" font-size="39" font-weight="700">تدریجی رہنمائی اور اصلاح</text>
+    <text x="600" y="120" text-anchor="middle" font-size="22">حد واضح • ردِعمل متناسب • تعلق محفوظ</text>
+  </g>
+  <g stroke="#aab8b0" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M250 315 H950"/>
+    <path d="M250 315 V340 M483 315 V340 M717 315 V340 M950 315 V340"/>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <rect x="65" y="185" width="370" height="230" rx="24" fill="#e5eee8" stroke="#759581" stroke-width="3"/>
+    <circle cx="250" cy="245" r="38" fill="#cee0d3"/>
+    <text x="250" y="258" font-size="30" font-weight="700" fill="#355a42">1</text>
+    <text x="250" y="315" font-size="29" font-weight="700" fill="#355a42">یاددہانی</text>
+    <text x="250" y="365" font-size="20" fill="#52685a">اصول مختصر اور واضح بتائیں</text>
+    <rect x="415" y="185" width="370" height="230" rx="24" fill="#e8edf4" stroke="#7b91a8" stroke-width="3"/>
+    <circle cx="600" cy="245" r="38" fill="#d5e1ed"/>
+    <text x="600" y="258" font-size="30" font-weight="700" fill="#3b5570">2</text>
+    <text x="600" y="315" font-size="29" font-weight="700" fill="#3b5570">واضح تنبیہ</text>
+    <text x="600" y="365" font-size="20" fill="#52677b">اصلاح اور درست انتخاب کا موقع</text>
+    <rect x="765" y="185" width="370" height="230" rx="24" fill="#f3eadb" stroke="#b59b65" stroke-width="3"/>
+    <circle cx="950" cy="245" r="38" fill="#eadfbe"/>
+    <text x="950" y="258" font-size="30" font-weight="700" fill="#705b31">3</text>
+    <text x="950" y="315" font-size="29" font-weight="700" fill="#705b31">مناسب نتیجہ</text>
+    <text x="950" y="365" font-size="20" fill="#756747">متعلقہ، محفوظ اور متناسب</text>
+  </g>
+  <rect x="150" y="475" width="900" height="125" rx="23" fill="#e9e4ef" stroke="#9683a1" stroke-width="3"/>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <circle cx="240" cy="535" r="34" fill="#ded2e4"/>
+    <text x="240" y="547" font-size="28" font-weight="700" fill="#604d67">4</text>
+    <text x="660" y="530" font-size="29" font-weight="700" fill="#604d67">سیکھنا اور تعلق کی مرمت</text>
+    <text x="660" y="568" font-size="20" fill="#6d5d72">نقصان درست کریں، متبادل سکھائیں، دوبارہ رابطہ قائم کریں</text>
+  </g>
+  <rect x="95" y="655" width="1010" height="125" rx="22" fill="#fff" stroke="#d3ddd5" stroke-width="3"/>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <text x="600" y="702" font-size="25" font-weight="700" fill="#3c5145">حفاظت پہلے</text>
+    <text x="600" y="742" font-size="20" fill="#52645a">فوری خطرے میں پہلے بچے کو محفوظ کریں؛ بعد کی گفتگو اور نتیجہ بعد میں۔</text>
+  </g>
+  <text x="600" y="822" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="18" fill="#66746c">یہ ایک تعلیمی ترتیب ہے، غیرمحقق fixed شرعی فارمولا نہیں۔</text>
+</svg>
