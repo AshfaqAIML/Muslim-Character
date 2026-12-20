@@ -48,3 +48,14 @@ This is the D01 course architecture and manuscript workspace. Chapter 01 and Cha
 - [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
 - [Reality layers diagram](books/VOLUME-01/chapters/visuals/CHAPTER-02-REALITY-LAYERS-DIAGRAM.svg)
 - [Worldview comparison chart](books/VOLUME-01/chapters/visuals/CHAPTER-02-WORLDVIEW-COMPARISON-CHART.svg)
+
+
+### Chapter 03 — Allah, Creation and Human Purpose
+
+**Initial five-file editorial package committed on 20 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Purpose Chain Diagram SVG and Meaning Comparison Table SVG. All source entries remain UNVERIFIED. Printed-source and tafsir collation, qualified Sunni Hanafi/Ahl-e-Sunnat review, Urdu/Arabic proofreading, educational, editorial, safeguarding and accessibility reviews remain pending. No scholarly approval or publication clearance is implied.
+
+- [Chapter 03 manuscript](books/VOLUME-01/chapters/CHAPTER-03-ALLAH-CREATION-AND-HUMAN-PURPOSE.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Purpose chain diagram](books/VOLUME-01/chapters/visuals/CHAPTER-03-PURPOSE-CHAIN-DIAGRAM.svg)
+- [Meaning comparison table](books/VOLUME-01/chapters/visuals/CHAPTER-03-MEANING-COMPARISON-TABLE.svg)
