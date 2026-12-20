@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C05
 
-This is the C05 course architecture workspace. **Chapters 01–10 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and twenty original accessible SVG visuals. Chapters 11–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
+This is the C05 course architecture workspace. **Chapters 01–11 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and twenty-two original accessible SVG visuals. Chapter 12 remains at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
 
 ## Documents
 
@@ -17,8 +17,8 @@ This is the C05 course architecture workspace. **Chapters 01–10 now have initi
 - Core textbook: *Growing Up Muslim: Childhood, Adolescence and the Journey to Responsibility*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 13–25 for learner edition; parent edition 18+ · Prerequisites: B05 and B06
-- Status: **Initial drafting underway — Chapters 01–10/12 packages committed; review pending**
-- Initial drafting progress: **10/12 five-file chapter packages and 20/24 planned SVG visuals**
+- Status: **Initial drafting underway — Chapters 01–11/12 packages committed; review pending**
+- Initial drafting progress: **11/12 five-file chapter packages and 22/24 planned SVG visuals**
 
 ## How to write a chapter here
 
@@ -161,3 +161,24 @@ The package preserves the approved three-topic outline: (1) emotional intensity,
 **Source qualifications:** Qur'an 17:23–24 and 31:13–19 are research leads only and remain UNVERIFIED pending selected printed Mushaf, approved Urdu translation, tafsir/context and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. General Hadith source areas remain unverified; no exact Hadith quotation, number or grading is claimed. UNICEF India, CDC, HHS, AAP, NIMH and MoHFW/MHA sources provide contemporary educational, health or service context, not Islamic proof or individual clinical advice.
 
 All scholarly, developmental/psychological, clinical, educational, family/parenting, safeguarding, India/J&K service/legal, Urdu/Arabic, editorial and SVG accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, educational, safeguarding or publication approval is implied.
+
+
+## Chapter 11 initial package — 20 December 2026
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-11-PREPARING-YOUNG-PEOPLE-FOR-ADULTHOOD.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Handover Timeline SVG](books/VOLUME-01/chapters/visuals/CHAPTER-11-HANDOVER-TIMELINE.svg)
+- [Life Skills Checklist SVG](books/VOLUME-01/chapters/visuals/CHAPTER-11-LIFE-SKILLS-CHECKLIST.svg)
+
+The package follows the approved three-topic outline: (1) a staged transfer of decision-making and responsibility, with parents moving from coach to consultant; (2) practical life skills in money, cooking, laundry, administration, health, safe home-care and personal Islamic learning; and (3) an optional family launch/recognition event, personal du'a and gift, and mutually agreed home-return expectations. The practical application remains the family's coming-of-age/recognition plan plus a tailored life-skills checklist.
+
+**Cross-course boundaries:** C05 Chapter 03 owns the foundational responsibility ladder and household chores; Chapter 04 owns bulugh, taklif and detailed fiqh; Chapters 08–10 own identity, digital safety and emotional/family communication; Chapter 12 owns detailed safeguarding. C04 Chapter 06 owns household financial architecture and parental financial responsibilities; C05 Chapter 11 teaches the young person's own budgeting, basic banking safety and daily financial administration. No household fiqh, investment recommendation or specific financial product is offered.
+
+**Developmental and accessibility qualifications:** Readiness is skill-specific and individual; there is no universal departure age or single success path. Young people may live with family, leave home, return home or require ongoing support. Checklist tasks should be adapted for disability, health, safety, language, access and family resources. Household skills are taught equitably rather than allocated by rigid gender stereotypes.
+
+**Religious and safeguarding qualifications:** The coming-of-age event is an optional family/cultural celebration, not a prescribed Islamic rite or a marker of bulugh/taklif. Personal du'a may be made in one's own words; no fixed text or ritual is asserted. Home-return agreements should respect privacy, dignity, autonomy, fair contribution and safety. Coercion, abuse or an unsafe home requires appropriate safeguarding support rather than forced reconciliation.
+
+**Source qualifications:** Qur'an 17:23–24, 31:13–19 and 66:6 are research leads only and remain UNVERIFIED pending selected printed Mushaf, Urdu translation, tafsir/context and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. General Hadith/classical source areas remain UNVERIFIED. UNICEF's 2025 adolescent life-skills guide, RBI FAME, WHO health-service guidance, India's NHM adolescent health programme, FSSAI food-safety materials, DigiLocker and MHA 112 provide educational or service context, not Islamic proof or personal professional advice.
+
+All scholarly, developmental/educational, financial-literacy, health, food-safety, disability/accessibility, legal/administrative, safeguarding, Urdu/Arabic, editorial and SVG accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, financial, legal, educational, safeguarding or publication approval is implied.
