@@ -1,3 +1,13 @@
+### C01 — Chapter 07 initial editorial package committed — 20 December 2026
+
+Chapter 07 — *Expectations and Communication* — now has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original accessible non-depictive SVG visuals (Expectation Alignment Worksheet; Weekly Check-in Agenda). C01 first-draft progress is **7/12 initial chapter packages and 14/24 planned SVG visuals**. It follows the approved outline: expectations about roles, money, family and religious practice; unspoken rules and respectful compromise; speaker–listener practice, weekly check-in and repair phrases; and adjustment to two family cultures, homesickness and in-law relationships. Activities are optional and can use fictional examples. Modern communication exercises are not presented as Prophetic formulas. Coercion, threats and abuse are not framed as ordinary disagreements; safety and qualified support take priority.
+
+All Qur'anic, Hadith and classical fiqh leads remain **UNVERIFIED**. Printed-source collation, tafsir/sharh, Hadith authentication if selected, qualified Sunni Hanafi/Ahl-e-Sunnat review, educational/psychological, safeguarding, current local legal, Urdu/Arabic, editorial and accessibility gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal or publication approval is implied.
+
+**Next C01 task:** Chapter 08 — *Family Involvement and Cultural Practices*.
+
+---
+
 ### C01 — Chapter 06 initial editorial package committed — 20 December 2026
 
 Chapter 06 — *Mahr and Financial Responsibilities* — now has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals (Mahr Explainer Card; Wedding and First-Year Budget Template). C01 first-draft progress is **6/12 initial chapter packages and 12/24 planned SVG visuals**. It follows the approved outline: mahr as the wife's right, prompt/deferred portions; financial duties including nafaqah, wife's separate property and earnings, and cooperative models without injustice; and responsible wedding and first-year budgeting. No fixed mahr limit, universal nafaqah amount or individual ruling is given. Popular hadith slogans about wedding simplicity are not presented as authenticated.
