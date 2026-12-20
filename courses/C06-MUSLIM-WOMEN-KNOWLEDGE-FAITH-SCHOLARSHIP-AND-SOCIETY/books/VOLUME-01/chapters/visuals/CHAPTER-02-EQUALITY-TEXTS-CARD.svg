@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1600" role="img" aria-labelledby="title desc">
+<title id="title">ایمان، عمل اور اجر — مرد اور عورت کی روحانی جواب دہی</title>
+<desc id="desc">اردو تعلیمی کارڈ جس میں سورۂ احزاب 33:35، سورۂ نساء 4:124، سورۂ ممتحنہ 60:12 اور سورۂ توبہ 9:71 کے موضوعات اور ان سے اخذ ہونے والے محدود نکات درج ہیں۔ نچلے حصے میں وضاحت ہے کہ روحانی جواب دہی کی مساوات کا مطلب ہر فقہی حکم کی یکسانیت نہیں۔</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8F4"/><stop offset="1" stop-color="#E8EFE9"/></linearGradient>
+ <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#203F38"/><stop offset="1" stop-color="#4B705B"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#203C31" flood-opacity=".12"/></filter>
+</defs>
+<rect width="1400" height="1600" rx="40" fill="url(#bg)"/>
+<rect x="40" y="40" width="1320" height="220" rx="30" fill="url(#head)"/>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+ <text x="1290" y="120" font-size="48" font-weight="700" fill="#FFFFFF">ایمان، عمل اور اجر</text>
+ <text x="1290" y="180" font-size="31" fill="#E3EEE6">مرد اور عورت کی روحانی جواب دہی</text>
+ <text x="1290" y="224" font-size="21" fill="#D4E4D9">قرآنی حوالہ، مکمل سیاق اور محدود نتیجہ</text>
+</g>
+<g filter="url(#shadow)" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
+ <rect x="70" y="315" width="1260" height="235" rx="25" fill="#FFFFFF"/>
+ <rect x="70" y="315" width="1260" height="12" rx="6" fill="#4A7962"/>
+ <text x="1270" y="382" font-size="35" font-weight="700" fill="#254B3E" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اوصافِ ایمان اور نیکی</text>
+ <text x="1270" y="435" font-size="29" font-weight="700" fill="#54745E" text-anchor="end">الاحزاب 33:35</text>
+ <text x="1270" y="488" font-size="24" fill="#42594D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مسلمان، مؤمن، صابر، صادق، صدقہ دینے والے، روزہ دار، پاک دامن اور ذکر کرنے والے — مرد اور عورت دونوں</text>
+ <text x="1270" y="525" font-size="20" fill="#69766D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">وعدہ: مغفرت اور اجرِ عظیم</text>
+ <rect x="70" y="585" width="600" height="255" rx="24" fill="#FFFFFF"/>
+ <rect x="70" y="585" width="600" height="12" rx="6" fill="#8B7452"/>
+ <text x="620" y="655" font-size="31" font-weight="700" fill="#254B3E" text-anchor="end" direction="rtl" unicode-bidi="plaintext">نیک عمل اور ایمان</text>
+ <text x="620" y="705" font-size="27" font-weight="700" fill="#806644" text-anchor="end">النساء 4:124</text>
+ <text x="620" y="758" font-size="22" fill="#42594D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مرد ہو یا عورت؛ ایمان کے ساتھ نیک عمل</text>
+ <text x="620" y="800" font-size="20" fill="#69766D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اجر میں ناانصافی نہیں</text>
+ <rect x="730" y="585" width="600" height="255" rx="24" fill="#FFFFFF"/>
+ <rect x="730" y="585" width="600" height="12" rx="6" fill="#647D9A"/>
+ <text x="1280" y="655" font-size="31" font-weight="700" fill="#254B3E" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مؤمن عورتوں کا عہد</text>
+ <text x="1280" y="705" font-size="27" font-weight="700" fill="#526D8C" text-anchor="end">الممتحنہ 60:12</text>
+ <text x="1280" y="758" font-size="22" fill="#42594D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ایمان اور اخلاقی پابندیوں کا اپنا اقرار</text>
+ <text x="1280" y="800" font-size="20" fill="#69766D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">عہد کا سیاق اور شرائط محفوظ رکھیں</text>
+ <rect x="70" y="875" width="1260" height="220" rx="25" fill="#FFFFFF"/>
+ <rect x="70" y="875" width="1260" height="12" rx="6" fill="#9A6D84"/>
+ <text x="1270" y="946" font-size="33" font-weight="700" fill="#254B3E" text-anchor="end" direction="rtl" unicode-bidi="plaintext">نیکی میں باہمی تعاون</text>
+ <text x="1270" y="997" font-size="27" font-weight="700" fill="#875D75" text-anchor="end">التوبہ 9:71</text>
+ <text x="1270" y="1045" font-size="23" fill="#42594D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مؤمن مرد اور مؤمن عورتیں خیر کے کام میں ایک دوسرے کے مددگار ہیں</text>
+</g>
+<rect x="70" y="1130" width="1260" height="350" rx="28" fill="#F7F0E1" stroke="#B79B65" stroke-width="3"/>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+ <text x="1270" y="1198" font-size="34" font-weight="700" fill="#75572C">اس باب کا بنیادی اصول</text>
+ <text x="1270" y="1260" font-size="26" fill="#5B4B32">عورت اور مرد دونوں اپنے ایمان اور عمل کے بارے میں اللہ تعالیٰ کے حضور جواب دہ ہیں۔</text>
+ <text x="1270" y="1320" font-size="26" fill="#5B4B32">رخصت یا مخصوص فقہی حکم کسی کی روحانی کم تری نہیں۔</text>
+ <text x="1270" y="1380" font-size="25" fill="#5B4B32">اصل ذمہ داری، شرطِ وجوب اور عملی کیفیت کو الگ الگ سمجھیں۔</text>
+ <text x="1270" y="1440" font-size="21" fill="#76664B">حوالہ جاتی کارڈ — حتمی ترجمے اور تفسیر کے لیے منتخب مطبوعہ نسخہ دیکھیں۔</text>
+</g>
+<text x="700" y="1545" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#68756C">C06 • Chapter 02 • Teaching reference</text>
+</svg>
