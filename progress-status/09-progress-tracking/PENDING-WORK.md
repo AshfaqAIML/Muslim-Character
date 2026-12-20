@@ -1,3 +1,13 @@
+### C01 — Chapter 05 initial editorial package — 20 December 2026
+
+Chapter 05 — *Consent and the Marriage Contract* — now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register and two original accessible SVG visuals (Contract Anatomy Diagram; fictional Sample Nikah Certificate). C01 first-draft progress is **5/12 initial packages and 10/24 planned SVG visuals**. The package preserves the approved topics: free and informed consent; the distinction between silence and coercion; Hanafi contract concepts including ijab, qabul, witnesses, wali, khutbah, announcement and written conditions; and safe, supported responses to coercion. It does not issue a ruling on the validity of an individual contract. The certificate visual is fictional and not an official or legally valid form.
+
+All religious source leads remain **UNVERIFIED** pending printed-source collation, exact Hadith report identification and grading, tafsir/sharh, and qualified Hanafi/Ahl-e-Sunnat review. Current Indian and Jammu and Kashmir legal requirements, registration procedures and safeguarding pathways require review by qualified local legal and safeguarding professionals. Educational, Urdu/Arabic, editorial and accessibility gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly or publication approval is implied.
+
+**Next C01 task:** Chapter 06 — *Mahr and Financial Responsibilities*. Re-open its exact approved outline and the governing course/source/safeguarding documents before drafting.
+
+---
+
 ### C01 — Chapter 04 initial editorial package committed — 20 December 2026
 
 Chapter 04 — *Choosing a Spouse and Compatibility* — now has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Criteria Ladder Diagram; Question Bank for Meetings). C01 first-draft progress is **4/12 initial chapter packages and 8/24 planned SVG visuals**. The package follows the approved three-topic outline: selection criteria (religion and character first, attraction within bounds, family/background without racism); compatibility (values, life goals, practical matters and temperament); and the searching process (appropriate family involvement and supervised meetings, respectful questions and red flags, istikhara and consultation). The well-known report about four reasons for marriage is a research lead only; no direct quotation or grading is presented as verified. The manuscript rejects coercion, discrimination, intrusive investigation and unsafe confrontation. The criteria-list activity is private and optional and may use a fictional example.
