@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">توجہ سے سننے کی چار عادتیں</title>
+  <desc id="desc">والدین کے لیے چار مرحلوں پر مشتمل کارڈ: رکیں، سنیں، سمجھ کی تصدیق کریں، پھر پوچھیں کہ بچے کو سننے، مدد یا مشورے میں سے کیا چاہیے۔ آنکھوں میں دیکھنا ہر بچے کے لیے لازمی نہیں۔</desc>
+  <rect width="1200" height="900" fill="#f7f5ef"/>
+  <rect x="48" y="48" width="1104" height="804" rx="34" fill="#fffdf9" stroke="#d8d6cc" stroke-width="3"/>
+  <text x="600" y="128" text-anchor="middle" direction="rtl" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="48" font-weight="700" fill="#263f4b">توجہ سے سننے کی چار عادتیں</text>
+  <text x="600" y="174" text-anchor="middle" direction="rtl" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="23" fill="#687780">پہلے سمجھیں، پھر جواب دیں</text>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle" direction="rtl">
+    <rect x="100" y="230" width="450" height="210" rx="26" fill="#e8eff0" stroke="#9bb4b8" stroke-width="3"/>
+    <circle cx="160" cy="290" r="34" fill="#c7dcdf"/><text x="160" y="302" font-size="30" font-weight="700" fill="#385a63">1</text>
+    <text x="350" y="307" font-size="38" font-weight="700" fill="#294d56">رکیں</text>
+    <text x="325" y="367" font-size="25" fill="#526d75">فون رکھیں، جلدی میں جواب نہ دیں</text>
+    <text x="325" y="405" font-size="21" fill="#526d75">اپنی توجہ بچے کی طرف کریں</text>
+    <rect x="650" y="230" width="450" height="210" rx="26" fill="#edf1e5" stroke="#b4c29b" stroke-width="3"/>
+    <circle cx="710" cy="290" r="34" fill="#d7e1c4"/><text x="710" y="302" font-size="30" font-weight="700" fill="#526343">2</text>
+    <text x="900" y="307" font-size="38" font-weight="700" fill="#42543c">سنیں</text>
+    <text x="875" y="367" font-size="25" fill="#5c6b51">بات مکمل ہونے دیں</text>
+    <text x="875" y="405" font-size="21" fill="#5c6b51">درمیان میں نصیحت نہ کریں</text>
+    <rect x="100" y="485" width="450" height="210" rx="26" fill="#f4eadc" stroke="#cdb18d" stroke-width="3"/>
+    <circle cx="160" cy="545" r="34" fill="#ead7bd"/><text x="160" y="557" font-size="30" font-weight="700" fill="#71583b">3</text>
+    <text x="350" y="562" font-size="36" font-weight="700" fill="#765b3a">سمجھ دہرائیں</text>
+    <text x="325" y="622" font-size="24" fill="#80694e">کیا میں نے درست سمجھا؟</text>
+    <text x="325" y="660" font-size="21" fill="#80694e">احساس کو تسلیم کریں</text>
+    <rect x="650" y="485" width="450" height="210" rx="26" fill="#eee8f2" stroke="#b5a3c1" stroke-width="3"/>
+    <circle cx="710" cy="545" r="34" fill="#ddd0e6"/><text x="710" y="557" font-size="30" font-weight="700" fill="#644f70">4</text>
+    <text x="900" y="562" font-size="38" font-weight="700" fill="#5c4768">پوچھیں</text>
+    <text x="875" y="622" font-size="23" fill="#71617b">سنوں، مدد کروں یا مشورہ دوں؟</text>
+    <text x="875" y="660" font-size="21" fill="#71617b">بچے کی ضرورت معلوم کریں</text>
+  </g>
+  <rect x="100" y="745" width="1000" height="70" rx="18" fill="#fff" stroke="#d8d6cc" stroke-width="2"/>
+  <text x="600" y="790" text-anchor="middle" direction="rtl" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="22" fill="#42545b">آنکھوں میں دیکھنا لازم نہیں؛ بچے کے قابلِ رسائی طریقۂ گفتگو کا احترام کریں۔</text>
+</svg>
