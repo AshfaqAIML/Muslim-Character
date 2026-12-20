@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Planning specification with initial Chapter 01 editorial package committed.** Chapter 01 has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals. Chapters 02–08 remain outline-only. No content has been approved by qualified scholars; all source collation, scholarly, educational, safeguarding, Urdu/Arabic, editorial, accessibility and publication reviews remain open.
 
 ## Book Identity
 
@@ -12,6 +12,14 @@
 - **Volume:** I of 2 — Women's Foundations, Rights and Religious Education
 - **Planned chapters:** 8 (chapters 1–8 of the course outline)
 - **Primary language:** Urdu (Arabic for revealed texts; English supplementary)
+
+## Current Production Record
+
+- Chapter 01 — **initial editorial package committed**; see [Volume I chapter index](chapters/README.md).
+- Chapters 02–08 — outline-only; no manuscript packages yet.
+- Current count: 1 / 8 Volume I chapter packages and 2 / 16 proposed Volume I SVG visuals.
+- The volume allocation itself remains an editorial proposal under decision D-03 and requires curriculum-owner approval.
+- This production record does not change the status of any religious source or review gate.
 
 ## Purpose and Scope
 
