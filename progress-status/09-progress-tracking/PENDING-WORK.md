@@ -916,3 +916,26 @@ Religious source leads remain UNVERIFIED. No Qur'anic Arabic, translation, speci
 - Re-check current official links and any financial/consumer-protection material at the time of final publication.
 
 No scholarly, clinical, legal, financial, safeguarding or publication approval is implied. The next C03 milestone is selected-source collation and multidisciplinary review, not further initial chapter drafting.
+
+
+---
+
+## C04 — Chapter 01 review and source-verification work — 20 December 2026
+
+Initial five-file Urdu-first package committed for *Parenthood and Amanah*. Before review or publication:
+
+- Verify Qur'an 2:233, 17:23–24, 31:14, 46:15, 25:74 and 4:36 against the selected printed Mushaf, approved Urdu translation and relevant tafsir. Record exact claim-fit and context. Do not add Arabic text or translation until verified.
+- The outline mentions accountability for family on the Last Day, but no specific Hadith is identified in the current manuscript. If a report is selected, identify the exact collection, kitab/bab, numbering edition, narrator, complete Arabic, translation, routes, grading authority, variants and commentary; obtain qualified Hadith and interpretive review. Do not invent wording or a list of questions.
+- Review the phrase “children as Allah's loan” with qualified scholars. The manuscript presently treats it as a metaphorical outline prompt for amanah, not a literal loan, source quotation or ownership claim. Decide whether the wording should remain in the official outline or be clarified by a curriculum-owner decision.
+- Review the distinction between amanah, parental rights/duties, ethical advice and Hanafi fiqh obligations with qualified Sunni Hanafi/Ahl-e-Sunnat scholars. No legal or fiqh ruling is issued by this draft.
+- Review the “parent's vow” terminology. The manuscript and visual explicitly define it as a voluntary educational family commitment, not qasam, nadhr, a legal contract or a prescribed religious ritual. Confirm that this distinction is clear and appropriate.
+- Review the use of the Convention on the Rights of the Child (UNICEF official text, Articles 2, 3, 5, 6, 7, 18 and 19) and the Committee on the Rights of the Child's 11 October 2023 statement on Article 5. These are international child-rights sources; do not present them as Islamic primary sources or as advice on an individual India/J&K legal matter.
+- Review UNICEF Asia-Pacific's “Positive parenting vs. Strict parenting” (20 April 2026) and UNICEF India's Early Childhood Development page. Record regional/age scope and limits; do not treat either as a universal parenting prescription or clinical instrument.
+- Obtain family/parenting-education review of shared parental responsibility, diverse family structures, single-parent and guardian care, gender fairness, economic limitations, disability and differing child needs. Ensure the general foundation does not pre-empt C04 Chapters 02 and 03 on mothers' and fathers' specific responsibilities.
+- Obtain child-rights and safeguarding review of parental authority, physical/mental violence, neglect, coercion, private information, unsafe secrets, child participation and help-seeking. Do not normalise harm as a family matter or require a child to preserve family reputation at the expense of safety.
+- Verify that the educational exercise can be completed with a fictional family and never requires disclosure of private trauma, infertility, pregnancy loss, abuse or family conflict.
+- Complete Urdu/Arabic proofreading, RTL layout testing, SVG title/description, contrast and accessibility review; obtain editorial and educational review. Keep D-03 and D-04 open until the curriculum owner resolves them.
+
+All religious source entries remain **UNVERIFIED**. No Hadith grade, fiqh ruling, local legal advice, clinical conclusion, safeguarding approval, scholarly approval or publication clearance may be represented as verified without documented human review.
+
+**Next C04 drafting task:** Chapter 02 — *The Status and Responsibilities of Mothers*. Re-open the exact Chapter 02 outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
