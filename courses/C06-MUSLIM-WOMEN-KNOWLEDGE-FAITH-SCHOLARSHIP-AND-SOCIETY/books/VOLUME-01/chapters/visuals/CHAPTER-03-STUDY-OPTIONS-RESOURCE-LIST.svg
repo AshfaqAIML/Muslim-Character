@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1750" role="img" aria-labelledby="title desc">
+<title id="title">خواتین کے لیے اسلامی تعلیم کے مقامی اور آن لائن اختیارات</title>
+<desc id="desc">اردو فیصلہ سازی کارڈ جس میں مقامی مدرسہ یا درس، خواتین استادہ، آن لائن کورس، طویل المدت نصاب اور منظم ذاتی مطالعے کے راستے دکھائے گئے ہیں۔ ہر راستے کے ساتھ استاد، نصاب، فقہی و اعتقادی منہج، حفاظت، رازداری، فیس اور اوقات جانچنے کے اصول ہیں۔ یہ کسی ادارے کی توثیق نہیں کرتا۔</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8F4"/><stop offset="1" stop-color="#EBEEF1"/></linearGradient>
+ <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34485C"/><stop offset="1" stop-color="#627C83"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#273B4A" flood-opacity=".12"/></filter>
+</defs>
+<rect width="1400" height="1750" rx="42" fill="url(#bg)"/>
+<rect x="42" y="42" width="1316" height="225" rx="30" fill="url(#head)"/>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+ <text x="1290" y="118" font-size="47" font-weight="700" fill="#FFFFFF">تعلیم کا راستہ کیسے منتخب کریں؟</text>
+ <text x="1290" y="180" font-size="29" fill="#E5ECEE">مقامی اور آن لائن راستے — جانچ کے بعد انتخاب</text>
+ <text x="1290" y="222" font-size="21" fill="#D6E3E6">کوئی فہرست خود بخود توثیق یا ضمانت نہیں</text>
+</g>
+<g filter="url(#shadow)" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
+ <rect x="80" y="315" width="1240" height="165" rx="24" fill="#FFFFFF"/>
+ <rect x="80" y="315" width="12" height="165" rx="6" fill="#57765F"/>
+ <text x="1260" y="375" font-size="30" font-weight="700" fill="#2D5340" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مقامی مدرسہ یا مسجد کا درس</text>
+ <text x="1260" y="425" font-size="23" fill="#4E6254" text-anchor="end" direction="rtl" unicode-bidi="plaintext">نصاب، استادہ، اوقات، محفوظ ماحول اور موجودہ داخلہ براہِ راست جانچیں۔</text>
+ <rect x="80" y="510" width="1240" height="165" rx="24" fill="#FFFFFF"/>
+ <rect x="80" y="510" width="12" height="165" rx="6" fill="#8A7956"/>
+ <text x="1260" y="570" font-size="30" font-weight="700" fill="#6E5A39" text-anchor="end" direction="rtl" unicode-bidi="plaintext">خاتون عالمہ یا مفتیہ سے مطالعہ</text>
+ <text x="1260" y="620" font-size="23" fill="#625846" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مخصوص سوالات، بنیادی فقہ اور تدریجی رہنمائی کے لیے موزوں راستہ۔</text>
+ <rect x="80" y="705" width="1240" height="165" rx="24" fill="#FFFFFF"/>
+ <rect x="80" y="705" width="12" height="165" rx="6" fill="#6B7797"/>
+ <text x="1260" y="765" font-size="30" font-weight="700" fill="#4D5C80" text-anchor="end" direction="rtl" unicode-bidi="plaintext">آن لائن خواتین کے کورس</text>
+ <text x="1260" y="815" font-size="23" fill="#536078" text-anchor="end" direction="rtl" unicode-bidi="plaintext">لائیو یا ریکارڈڈ کلاس؛ رازداری، اساتذہ اور منہج کی جانچ ضروری۔</text>
+ <rect x="80" y="900" width="1240" height="165" rx="24" fill="#FFFFFF"/>
+ <rect x="80" y="900" width="12" height="165" rx="6" fill="#A16F64"/>
+ <text x="1260" y="960" font-size="30" font-weight="700" fill="#85574E" text-anchor="end" direction="rtl" unicode-bidi="plaintext">طویل المدت عالمہ یا تخصصی نصاب</text>
+ <text x="1260" y="1010" font-size="23" fill="#66534F" text-anchor="end" direction="rtl" unicode-bidi="plaintext">داخلہ شرائط، کتابیں، امتحان، سند اور علمی نگرانی معلوم کریں۔</text>
+ <rect x="80" y="1095" width="1240" height="165" rx="24" fill="#FFFFFF"/>
+ <rect x="80" y="1095" width="12" height="165" rx="6" fill="#71836A"/>
+ <text x="1260" y="1155" font-size="30" font-weight="700" fill="#4F654B" text-anchor="end" direction="rtl" unicode-bidi="plaintext">منظم ذاتی مطالعہ مع استاد کی رہنمائی</text>
+ <text x="1260" y="1205" font-size="23" fill="#56644F" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کم وقت میں آغاز ممکن؛ سوالات کے لیے مستند استاد ضروری۔</text>
+</g>
+<rect x="80" y="1300" width="1240" height="335" rx="26" fill="#F5F0E4" stroke="#B49A61" stroke-width="3"/>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+ <text x="1265" y="1360" font-size="30" font-weight="700" fill="#71562E">داخلے سے پہلے لازماً جانچیں</text>
+ <text x="1265" y="1415" font-size="23" fill="#5C513D">۱۔ استادہ کی اہلیت اور علمی نگرانی</text>
+ <text x="1265" y="1458" font-size="23" fill="#5C513D">۲۔ نصاب، بنیادی کتابیں اور فقہی و اعتقادی منہج</text>
+ <text x="1265" y="1501" font-size="23" fill="#5C513D">۳۔ نابالغوں کی حفاظت، ریکارڈنگ اور ذاتی معلومات کی رازداری</text>
+ <text x="1265" y="1544" font-size="23" fill="#5C513D">۴۔ فیس، اوقات، حاضری، امتحان اور سند کی شرائط</text>
+ <text x="1265" y="1587" font-size="23" fill="#5C513D">۵۔ سوالات، شکایت اور کورس چھوڑنے کا محفوظ طریقہ</text>
+</g>
+<text x="700" y="1695" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#69756D">ادارہ جاتی فہرست وقت کے ساتھ بدلے گی؛ براہِ راست تصدیق کے بغیر توثیق نہ کریں</text>
+</svg>
