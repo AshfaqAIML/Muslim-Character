@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 11
 - **Target Learner:** 18+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file editorial package drafted — 20 December 2026; human review pending.
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial editorial package committed.** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals are linked below. Nothing has been reviewed or approved by qualified scholars; all religious leads remain UNVERIFIED and human review gates remain open.
 
 ## Chapter Purpose
 
@@ -89,12 +89,15 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first draft committed — [manuscript](../chapters/CHAPTER-11-CARE-FOR-ELDERLY-PARENTS.md)
+- Separate teacher answer key: Initial draft committed — [answer key](../chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- Preliminary source register: Committed — [source register](../chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md); religious leads UNVERIFIED
+- Visuals: Two original accessible SVG drafts committed — Elder Care Plan Template and Final-Season Checklist
+- Printed-source collation and qualified scholarly review: Not started
+- Geriatric/palliative-care and elder-safeguarding review: Not started
+- Indian/Jammu and Kashmir legal and social-service review: Not started
+- Educational, editorial and accessibility review: Not started
+- Publication: Not approved
 
 ## Editorial Notes
 
@@ -102,3 +105,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Implementation files — 20 December 2026
+
+- [Urdu-first manuscript](../chapters/CHAPTER-11-CARE-FOR-ELDERLY-PARENTS.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Elder Care Plan Template SVG](../chapters/visuals/CHAPTER-11-ELDER-CARE-PLAN-TEMPLATE.svg)
+- [Final-Season Checklist SVG](../chapters/visuals/CHAPTER-11-FINAL-SEASON-CHECKLIST.svg)
+
+The chapter respects elder autonomy and consent, caregiver capacity and respite, and professional limits on medical and legal decisions. J&K rules and Elderline are listed as research/referral signposts subject to current local confirmation. Talqin and funeral details remain pending qualified religious review; all religious locators remain UNVERIFIED.
