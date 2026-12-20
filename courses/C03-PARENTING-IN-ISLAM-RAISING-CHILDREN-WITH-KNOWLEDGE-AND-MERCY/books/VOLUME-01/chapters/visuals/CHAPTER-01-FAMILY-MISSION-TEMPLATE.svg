@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">خاندانی مشن: مشترکہ عہد کا قابلِ تکمیل خاکہ</title>
+<desc id="desc">خالی خانوں پر مشتمل ایک غیر تصویری ورک شیٹ: اقدار، روزمرہ اعمال، محفوظ گفتگو، اختلاف کا طریقہ اور نظرثانی کی تاریخ۔</desc>
+<rect x="24" y="24" width="1152" height="772" rx="26" fill="#fff" stroke="#334155" stroke-width="3"/>
+<text x="600" y="82" text-anchor="middle" font-size="38" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#0f172a">ہمارا خاندانی مشن</text>
+<text x="600" y="120" text-anchor="middle" font-size="20" font-family="Noto Sans, sans-serif" fill="#475569">A shared, revisable family agreement</text>
+<g fill="#eff6ff" stroke="#1d4ed8" stroke-width="2">
+<rect x="72" y="160" width="1056" height="120" rx="16"/>
+<rect x="72" y="304" width="1056" height="120" rx="16"/>
+<rect x="72" y="448" width="1056" height="120" rx="16"/>
+<rect x="72" y="592" width="1056" height="120" rx="16"/>
+</g>
+<g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#1e3a8a" font-size="27">
+<text x="1080" y="205" text-anchor="end">ہماری تین بنیادی اقدار</text>
+<text x="1080" y="350" text-anchor="end">ہر قدر کے روزمرہ اعمال</text>
+<text x="1080" y="494" text-anchor="end">محفوظ گفتگو اور اختلاف کا طریقہ</text>
+<text x="1080" y="638" text-anchor="end">اگلی نظرثانی: تاریخ اور عمر/حالات</text>
+</g>
+<g stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 7">
+<path d="M120 235 H1080 M120 380 H1080 M120 525 H1080 M120 670 H1080"/>
+</g>
+<text x="600" y="755" text-anchor="middle" font-size="17" font-family="Noto Sans, sans-serif" fill="#475569">Optional learning worksheet · Adapt to the family's circumstances · No personal disclosure required</text>
+</svg>
