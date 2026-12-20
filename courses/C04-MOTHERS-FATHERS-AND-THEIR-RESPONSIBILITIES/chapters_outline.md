@@ -56,7 +56,7 @@
 | Prerequisites | C03 recommended |
 | Primary discipline | Family Tarbiyah and Islamic ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Initial drafting underway — Chapters 01–03 five-file packages committed; Chapters 04–12 remain at outline stage |
+| Current production state | Initial drafting underway — Chapters 01–04 five-file packages committed; Chapters 05–12 remain at outline stage |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -430,7 +430,7 @@ Statistics are clearly qualified. MoSPI/PIB Time Use Survey 2024 reports unpaid 
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — The Mother's Road (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first editorial package committed — human review pending.
 
 **Educational purpose**
 
@@ -500,9 +500,20 @@ Why it belongs here: the chapter carries its part's purpose — motherhood's sta
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: C03 (Parents' roles).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript, separate teacher answer key, preliminary source register and two SVG visuals committed; source collation and all human review gates pending; publication not approved.
 
 ---
+
+**Chapter 04 initial editorial package — 20 December 2026**
+
+- Urdu-first manuscript: \`books/VOLUME-01/chapters/CHAPTER-04-MATERNAL-CARE-AND-CHILD-DEVELOPMENT.md\`.
+- Separate teacher answer key: \`books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md\`.
+- Preliminary source register: \`books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md\`.
+- Two original accessible SVGs: Maternal Journey Map and Postnatal Support Plan Template.
+
+“Forty days” is treated as an optional family-support planning window, not a universal recovery deadline, medical rule or fiqh ruling on nifas. No unverified pregnancy/childbirth reward narration or forty-day ritual is asserted. The Qur'anic two-year nursing reference is kept separate from WHO/UNICEF health guidance. Milestones are examples for observation, not diagnosis; postpartum mental-health screening and diagnosis belong to trained health professionals.
+
+C04 Chapter 04 focuses on maternal health, postnatal care and a concise first-year developmental overview. C04 Chapter 02 owns maternal status/general support; Chapter 05 owns detailed father-child emotional presence; Chapter 06 owns financial architecture; C03 owns the fuller child-stage parenting curriculum. All religious references remain UNVERIFIED.
 
 ### Chapter 05 — Fatherhood, Presence and Emotional Support
 
@@ -1344,7 +1355,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Hadith printed editions and numbering systems | Not locked in this workspace | Record the exact editions and numbering used by the reference register. |
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 
-Current production state of this course: Initial drafting underway — Chapters 01–03 have initial five-file Urdu-first editorial packages; Chapters 04–12 remain at outline stage. The consolidated outline remains a planning document and no scholarly approval or publication status may be claimed from the existence of draft files.
+Current production state of this course: Initial drafting underway — Chapters 01–04 have initial five-file Urdu-first editorial packages; Chapters 05–12 remain at outline stage. The consolidated outline remains a planning document and no scholarly approval or publication status may be claimed from the existence of draft files.
 
 ---
 
