@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–05 have initial five-file Urdu-first editorial packages; Chapters 06–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
+**Status: Initial drafting underway — Chapters 01–06 have initial five-file Urdu-first editorial packages; Chapters 07–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
 
 ## Book Identity
 
@@ -182,3 +182,24 @@ Contemporary reference leads include a 2026 father-involvement meta-analysis (65
 Cross-course boundaries: C04 Chapter 03 owns general paternal role/duties; Chapter 06 owns detailed financial provision and household finance; C03 Chapter 11 owns detailed age-based communication/listening; C03 Chapter 15 owns broad parent role-modelling; C03 Chapter 16 owns partnership between parents. C04 Chapter 05 focuses specifically on father-child connection, warmth, routines and repair.
 
 C04 initial drafting progress: **5/12 chapter packages and 10/24 planned SVG visuals**. Chapters 06–12 remain at outline stage. Qualified Sunni Hanafi/Ahl-e-Sunnat Hadith and scholarly review, child/family education, developmental and safeguarding review, Urdu/Arabic proofreading, editorial and SVG accessibility review remain open.
+
+
+## Initial Drafting Record — Chapter 06 — 20 December 2026
+
+Chapter 06 — *Financial Provision and Household Responsibility* — now has an initial five-file Urdu-first editorial package:
+
+- [Manuscript](chapters/CHAPTER-06-FINANCIAL-PROVISION-AND-HOUSEHOLD-RESPONSIBILITY.md)
+- [Separate teacher answer key](chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Family Financial Architecture Checklist SVG](chapters/visuals/CHAPTER-06-FAMILY-FINANCIAL-ARCHITECTURE-CHECKLIST.svg)
+- [Will Planning Starter SVG](chapters/visuals/CHAPTER-06-WILL-PLANNING-STARTER.svg)
+
+The manuscript follows the approved three-topic structure: (1) provision as worship, the reward of spending on family, family responsibilities before public charity optics and ethical earning; (2) a family financial architecture for needs, obligations, savings, charity, insurance/risk protection, will/document readiness and children's education; and (3) dignity and adjustment in job loss, gratitude and training in wealth seasons, and avoiding anxiety and arrogance.
+
+**Cross-course boundary:** C02 Chapter 05 — *Mahr, Maintenance and Financial Duties* — already owns the detailed marital-law treatment of separate property, mahr, nafaqah, spouse income, household money meetings, accounts, debt, savings and zakat. C04 Chapter 06 therefore applies a parenting/dependant-family lens: long-term education costs, household financial resilience, protective planning, documentation and teaching children responsible money habits. It does not transfer or alter any person's property or fiqh duty.
+
+**Source and legal qualifications:** Sahih al-Bukhari 5351 and Sahih Muslim 995 are recorded as separate online research locators for spending on family; all religious entries remain UNVERIFIED pending printed-edition collation and qualified Hadith/Hanafi review. SEBI and RBI are used for financial-literacy context, not as Islamic sources or product recommendations. IRDAI's 2024 policyholder regulations provide a regulatory lead for policy documents, claim processes and grievance routes. The Indian Succession Act 1925 section 58 and J&K Muslim Personal Law (Shariat) Application Act 2007 are recorded as legal research leads only; no will validity, inheritance share or J&K-specific testamentary conclusion is issued.
+
+No fixed budget percentage, emergency-fund amount, investment return, specific product, insurance/takaful recommendation, Zakat calculation, will form or inheritance chart is provided. The will-planning starter is a document-readiness checklist only. All human review gates remain open.
+
+C04 initial drafting progress is **6/12 chapter packages and 12/24 planned SVG visuals**. Chapters 07–12 remain at outline stage. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly/Hadith, J&K succession-law, regulated financial/insurance, education, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending.
