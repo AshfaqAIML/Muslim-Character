@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapter 01 has an initial five-file Urdu-first editorial package; Chapters 02–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
+**Status: Initial drafting underway — Chapters 01–02 have initial five-file Urdu-first editorial packages; Chapters 03–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
 
 ## Book Identity
 
@@ -100,3 +100,22 @@ The chapter preserves C03/C04 boundaries: C03 owns the child-facing developmenta
 The source register includes Qur'anic research locators and non-specific Hadith source areas that all remain **UNVERIFIED**, plus the UN Convention on the Rights of the Child (1989), the Committee on the Rights of the Child statement on Article 5 (11 October 2023), UNICEF Asia-Pacific's positive-parenting explainer (20 April 2026), and UNICEF India's early childhood development page. International child-rights material is clearly identified as educational/legal context, not Islamic primary evidence or a substitute for local law.
 
 C04 initial drafting progress: **1/12 chapter packages and 2/24 planned SVG visuals**. The other eleven chapters remain at outline stage. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, family/parenting education, child-rights and safeguarding, current legal (where legal claims are added), Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, safeguarding or publication approval is implied.
+
+
+## Initial Drafting Record — Chapter 02 — 20 December 2026
+
+Chapter 02 — *The Status and Responsibilities of Mothers* — now has an initial five-file Urdu-first editorial package:
+
+- [Manuscript](chapters/CHAPTER-02-STATUS-AND-RESPONSIBILITIES-OF-MOTHERS.md)
+- [Separate teacher answer key](chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Mothers' Honour Card SVG](chapters/visuals/CHAPTER-02-MOTHERS-HONOUR-CARD.svg)
+- [Mother Support Checklist SVG](chapters/visuals/CHAPTER-02-MOTHER-SUPPORT-CHECKLIST.svg)
+
+The manuscript follows the approved scope: (1) the mother's priority in good companionship, the specific narration concerning serving one's mother, and Qur'anic references to maternal hardship; (2) responsibilities around nurturing, early learning and the emotional environment, with fair recognition of differing pregnancy, birth, nursing and caregiving experiences; and (3) practical support from husbands/partners, family and community, including rest, maternal mental wellbeing and support for single mothers.
+
+The manuscript carefully distinguishes the Bukhari/Muslim threefold mother report from the separate Jahimah narration in Nasa'i and avoids using the popular shortened slogan without context. It corrects the outline's attribution risk: Qur'an 31:14 is Allah's instruction to people in Surah Luqman, not a direct statement by Luqman. Religious locators remain UNVERIFIED. No Arabic or Urdu quotation, detailed fiqh ruling, prescribed du'a or medical instruction is presented as verified.
+
+Current contextual sources include NHM's SSBSK Operational Guidelines 2026, WHO's maternal-health guideline (2025), WHO's positive postnatal-care guidance (2022), WHO/UNICEF breastfeeding counselling implementation guidance (2021) and the official Tele-MANAS service. They are health/service references, not Islamic primary evidence; current district implementation and service pathways require confirmation before publication.
+
+Cross-course boundaries are maintained: Chapter 04 owns detailed maternal health, pregnancy, birth, postpartum care and child development; Chapter 03 owns detailed fatherhood; Chapter 06 owns financial provision and household architecture; C03 owns the child's developmental experience. C04 initial drafting progress is **2/12 chapter packages and 4/24 planned SVG visuals**. Chapters 03–12 remain at outline stage. All human review gates remain open.
