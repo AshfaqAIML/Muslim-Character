@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">امانتِ اولاد: والدین کی ذمہ داریوں کا خاکہ</title>
+<desc id="desc">ایک غیر تصویری تعلیمی خاکہ جس میں امانت کے مرکز سے حفاظت، نگہداشت، تربیت، تعلیم اور عزت و حفاظت کے اصول دکھائے گئے ہیں۔</desc>
+<rect x="24" y="24" width="1152" height="712" rx="28" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+<text x="600" y="86" text-anchor="middle" font-size="38" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#0f172a">اولاد: امانت اور ذمہ داری</text>
+<rect x="420" y="130" width="360" height="116" rx="22" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="600" y="178" text-anchor="middle" font-size="32" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#1e3a8a">امانت</text>
+<text x="600" y="215" text-anchor="middle" font-size="20" font-family="Noto Sans, sans-serif" fill="#1e3a8a">Trust · Accountability</text>
+<path d="M600 246 V292 M210 292 H990 M210 292 V332 M470 292 V332 M730 292 V332 M990 292 V332" fill="none" stroke="#475569" stroke-width="4"/>
+<g>
+<rect x="85" y="332" width="250" height="142" rx="18" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="210" y="384" text-anchor="middle" font-size="29" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#14532d">حفاظت</text>
+<text x="210" y="425" text-anchor="middle" font-size="19" font-family="Noto Sans, sans-serif" fill="#14532d">Safety</text>
+<text x="210" y="453" text-anchor="middle" font-size="16" font-family="Noto Sans, sans-serif" fill="#14532d">Safe environment</text>
+</g>
+<g>
+<rect x="345" y="332" width="250" height="142" rx="18" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="470" y="384" text-anchor="middle" font-size="29" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#78350f">نگہداشت</text>
+<text x="470" y="425" text-anchor="middle" font-size="19" font-family="Noto Sans, sans-serif" fill="#78350f">Care</text>
+<text x="470" y="453" text-anchor="middle" font-size="16" font-family="Noto Sans, sans-serif" fill="#78350f">Health and needs</text>
+</g>
+<g>
+<rect x="605" y="332" width="250" height="142" rx="18" fill="#f3e8ff" stroke="#7e22ce" stroke-width="3"/>
+<text x="730" y="384" text-anchor="middle" font-size="29" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#581c87">تربیت</text>
+<text x="730" y="425" text-anchor="middle" font-size="19" font-family="Noto Sans, sans-serif" fill="#581c87">Tarbiyah</text>
+<text x="730" y="453" text-anchor="middle" font-size="16" font-family="Noto Sans, sans-serif" fill="#581c87">Character and growth</text>
+</g>
+<g>
+<rect x="865" y="332" width="250" height="142" rx="18" fill="#ffe4e6" stroke="#be123c" stroke-width="3"/>
+<text x="990" y="384" text-anchor="middle" font-size="29" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#881337">تعلیم</text>
+<text x="990" y="425" text-anchor="middle" font-size="19" font-family="Noto Sans, sans-serif" fill="#881337">Learning</text>
+<text x="990" y="453" text-anchor="middle" font-size="16" font-family="Noto Sans, sans-serif" fill="#881337">Knowledge and thought</text>
+</g>
+<path d="M600 474 V526" stroke="#475569" stroke-width="4"/>
+<rect x="250" y="526" width="700" height="132" rx="20" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+<text x="600" y="574" text-anchor="middle" font-size="29" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#0f172a">ہر مرحلے میں عزت، رحمت اور جواب دہی</text>
+<text x="600" y="615" text-anchor="middle" font-size="20" font-family="Noto Sans, sans-serif" fill="#334155">Dignity · Mercy · Accountability</text>
+<text x="600" y="694" text-anchor="middle" font-size="16" font-family="Noto Sans, sans-serif" fill="#475569">Educational framework · Not a legal checklist or fatwa</text>
+</svg>
