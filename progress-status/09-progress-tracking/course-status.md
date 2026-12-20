@@ -1140,3 +1140,16 @@ Religious research leads include Qur'an 17:70, 80:1–10, 17:23–24, 25:74, 31:
 Disability-led, clinical/rehabilitation, inclusive-education, current legal/service, sibling-wellbeing, caregiver, safeguarding, scholarly, Urdu/Arabic, editorial and accessibility reviews remain open. District availability and individual eligibility must be confirmed; D-03 and D-04 remain open. No scholarly, clinical, legal, safeguarding or publication approval is implied.
 
 **Next C03 task:** Chapter 15 — *Parents as Role Models*. Re-open its exact outline, architecture, source policy, assessment and safeguarding documents before drafting.
+
+
+### C03 — Chapter 15 initial editorial package committed — 20 December 2026
+
+C03 Chapter 15 — *Parents as Role Models* — now has an initial five-file Urdu-first package on `main`: manuscript, separate teacher answer key, preliminary source register, Model Audit Sheet SVG and Repair Conversation Guide SVG. C03 initial drafting progress is **15/17 chapter packages and 30/34 planned SVG visuals** (Volume I: 6/6 chapters and 12/12 visuals; Volume II: 6/6 chapters and 12/12 visuals; Volume III: 3/5 chapters and 6/10 visuals).
+
+The manuscript follows the approved three-topic scope: (1) modelling's power — the child's observation of parents' character, the household relationship example, anger, honesty and worship; (2) a five-domain parent self-audit — speech/anger/honesty, worship/ethical routine, family relationships/home environment, treatment of others (including service workers and elders), and screen/digital habits; and (3) repairing the model — naming a mistake, taking responsibility, listening, making appropriate restitution and showing change over time. The practical task is to complete the five-domain audit and choose one visible change. The chapter presents modelling as an important influence, not the only influence on a child's behaviour. It distinguishes respectful disagreement from violence, coercion and abuse and does not require a child to mediate adult conflict or comfort a parent after an apology.
+
+Religious research leads include Qur'an 33:21, 61:2–3, 3:134, 16:90, 17:23–24, 31:13–19, 25:74 and 66:6. No Arabic or translation is quoted as verified and no specific Hadith text is quoted. All religious entries remain **UNVERIFIED** pending selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat review. Contemporary research leads include UNICEF positive-parenting resources, AAP digital role-modelling guidance and controlled observational-learning studies. Their source limitations and study populations are recorded; they are not religious authorities.
+
+The chapter preserves C03/C04 boundaries: C04 owns detailed motherhood/fatherhood roles and responsibilities; C03 focuses on what children observe in everyday family life. Education/psychology, family/safeguarding, scholarly, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain open. No scholarly, clinical, safeguarding or publication approval is implied.
+
+**Next C03 task:** Chapter 16 — *Partnership Between Parents*. Re-open its exact outline, course architecture, overlap register, source policy, assessment and safeguarding documents before drafting.
