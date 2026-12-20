@@ -518,3 +518,10 @@ Chapter 11 — *Preparing for Married Life* — now has an initial five-file Urd
 All religious sources remain UNVERIFIED pending selected printed-source collation, approved translation and tafsir/sharh, exact Hadith authentication if selected, and qualified Sunni Hanafi/Ahl-e-Sunnat review. Educational, family/psychological, safeguarding, current local legal (where relevant), Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, clinical or publication approval is implied.
 
 C01 first-draft progress is **11/12 initial chapter packages and 22/24 planned SVG visuals**. Remaining initial package: Chapter 12 — *Recognising and Preventing Abuse*. Continue to keep all scholarly, safeguarding, educational, legal (where relevant), language, editorial and accessibility gates open until reviewed.
+
+
+## C01 — Chapter 12 review and publication work remains open — 20 December 2026
+
+The initial editorial package for C01 Chapter 12 — *Recognising and Preventing Abuse* — is now present on `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register, Abuse Warning Signs Card SVG and Safety Resources List SVG. Initial drafting is complete for C01 (12/12 packages; 24/24 planned SVG visuals). This is not scholarly approval or publication readiness.
+
+**Outstanding work:** collate Qur'an 4:19 and 4:75 against the selected Mushaf, approved Urdu translation and tafsir; collate Sahih Muslim 2328a and 1218a and Sahih al-Bukhari 5185–5186 against selected printed editions; obtain specialist contextual review of the sensitive wording in Muslim 1218a; verify classical Hanafi references and contemporary safeguarding research; complete specialist Sunni Hanafi/Ahl-e-Sunnat, Hadith, safeguarding, legal, educational/psychological, Urdu/Arabic, editorial and accessibility reviews; verify country-specific emergency/domestic-abuse/child-protection/legal-aid contacts for every local edition; and complete the required production and release gates. Do not mark any source VERIFIED or the chapter approved without human evidence.
