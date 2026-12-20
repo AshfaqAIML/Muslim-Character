@@ -57,3 +57,14 @@ Official chapter titles and order remain controlled by the Master Curriculum Cat
 - [Monthly Budget Worksheet (SVG)](visuals/CHAPTER-05-MONTHLY-BUDGET-WORKSHEET.svg)
 
 **Status:** Initial editorial draft. All source collation and specialist review gates remain pending.
+
+
+## Chapter 06 — Household Work and Shared Cooperation
+
+- [Urdu-first manuscript](CHAPTER-06-HOUSEHOLD-WORK-AND-SHARED-COOPERATION.md)
+- [Teacher answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Household Task Map (SVG)](visuals/CHAPTER-06-HOUSEHOLD-TASK-MAP.svg)
+- [Generosity Clauses Card (SVG)](visuals/CHAPTER-06-GENEROSITY-CLAUSES-CARD.svg)
+
+**Status:** Initial editorial draft. Hadith/source collation and all specialist review gates remain pending.
