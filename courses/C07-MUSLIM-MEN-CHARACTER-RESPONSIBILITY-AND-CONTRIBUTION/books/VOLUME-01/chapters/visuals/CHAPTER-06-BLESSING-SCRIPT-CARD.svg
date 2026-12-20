@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">اولاد کے لیے دعا اور حوصلہ — Blessing Script Card</title>
+  <desc id="desc">An Urdu-first, non-depictive card that encourages a parent or guardian to offer a child a personal prayer and sincere words of encouragement, acknowledge a real effort, listen to the child and offer support. The sample blessing is explicitly labelled as original everyday wording, not a quoted Hadith or fixed religious formula.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f4f2eb}.sheet{fill:#fff;stroke:#d5d0c4;stroke-width:2}.dark{fill:#203c37}
+      .title{font:700 36px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#fff}
+      .sub{font:18px 'Noto Sans Arabic',sans-serif;fill:#e5eee9}
+      .h{font:700 25px 'Noto Sans Arabic',sans-serif;fill:#203c37}
+      .t{font:20px 'Noto Sans Arabic',sans-serif;fill:#2c3933}
+      .small{font:15px 'Noto Sans Arabic',sans-serif;fill:#59675f}
+      .card{fill:#fbfaf6;stroke:#dcd7cc;stroke-width:1.6}
+      .dua{fill:#edf3ef;stroke:#bfd2c4;stroke-width:1.6}
+      .step{fill:#e2eee6;stroke:#a6bda9;stroke-width:1.5}
+      .num{font:700 20px sans-serif;fill:#203c37}
+      .note{fill:#f4efe3;stroke:#d9c8a6;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="920"/>
+  <rect class="sheet" x="26" y="24" width="1148" height="872" rx="20"/>
+  <rect class="dark" x="26" y="24" width="1148" height="124" rx="20"/>
+  <text class="title" x="1138" y="78" text-anchor="end">اولاد کے لیے دعا اور حوصلہ</text>
+  <text class="sub" x="1138" y="116" text-anchor="end">محبت کے الفاظ، خیر کی دعا اور بچے کی بات سننا</text>
+
+  <rect class="dua" x="62" y="190" width="1076" height="260" rx="18"/>
+  <text class="h" x="1090" y="238" text-anchor="end">اپنے الفاظ میں ایک دعا</text>
+  <text class="t" x="1090" y="298" text-anchor="end">اللہ تمہیں خیر، علم، صحت، اچھے اخلاق</text>
+  <text class="t" x="1090" y="340" text-anchor="end">اور درست فیصلوں کی توفیق دے۔</text>
+  <text class="t" x="1090" y="382" text-anchor="end">ہم تمہاری بھلائی چاہتے ہیں؛ ضرورت ہو تو ہم سے بات کر سکتے ہو۔</text>
+  <text class="small" x="1090" y="424" text-anchor="end">یہ عام دعائیہ مثال ہے؛ حدیث کا لفظی متن یا مقررہ شرعی صیغہ نہیں۔</text>
+
+  <text class="h" x="1138" y="510" text-anchor="end">دعا کے ساتھ یہ چار کام بھی کریں</text>
+  <g>
+    <rect class="card" x="62" y="538" width="1076" height="68" rx="12"/>
+    <circle class="step" cx="1080" cy="572" r="22"/><text class="num" x="1080" y="579" text-anchor="middle">1</text>
+    <text class="t" x="1038" y="580" text-anchor="end">بچے کی ایک حقیقی کوشش یا خوبی کا اعتراف کریں۔</text>
+
+    <rect class="card" x="62" y="620" width="1076" height="68" rx="12"/>
+    <circle class="step" cx="1080" cy="654" r="22"/><text class="num" x="1080" y="661" text-anchor="middle">2</text>
+    <text class="t" x="1038" y="662" text-anchor="end">اس کی بات پوری توجہ سے سنیں۔</text>
+
+    <rect class="card" x="62" y="702" width="1076" height="68" rx="12"/>
+    <circle class="step" cx="1080" cy="736" r="22"/><text class="num" x="1080" y="743" text-anchor="middle">3</text>
+    <text class="t" x="1038" y="744" text-anchor="end">پوچھیں کہ اسے کس مدد کی ضرورت ہے۔</text>
+
+    <rect class="card" x="62" y="784" width="1076" height="68" rx="12"/>
+    <circle class="step" cx="1080" cy="818" r="22"/><text class="num" x="1080" y="825" text-anchor="middle">4</text>
+    <text class="t" x="1038" y="826" text-anchor="end">اس کی عمر اور حالات کے مطابق اگلا قدم طے کریں۔</text>
+  </g>
+
+  <text class="small" x="600" y="882" text-anchor="middle">دعا محبت اور خیر خواہی ہے؛ اسے بچے پر دباؤ، موازنہ یا کسی نتیجے کی ضمانت نہ بنائیں۔</text>
+</svg>
