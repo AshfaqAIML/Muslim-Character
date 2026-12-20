@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C05
 
-This is the C05 course architecture workspace. **Chapters 01–03 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and six original accessible SVG visuals. Chapters 04–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
+This is the C05 course architecture workspace. **Chapters 01–04 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and eight original accessible SVG visuals. Chapters 05–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
 
 ## Documents
 
@@ -17,8 +17,8 @@ This is the C05 course architecture workspace. **Chapters 01–03 now have initi
 - Core textbook: *Growing Up Muslim: Childhood, Adolescence and the Journey to Responsibility*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 13–25 for learner edition; parent edition 18+ · Prerequisites: B05 and B06
-- Status: **Initial drafting underway — Chapters 01–03/12 packages committed; review pending**
-- Initial drafting progress: **3/12 five-file chapter packages and 6/24 planned SVG visuals**
+- Status: **Initial drafting underway — Chapters 01–04/12 packages committed; review pending**
+- Initial drafting progress: **4/12 five-file chapter packages and 8/24 planned SVG visuals**
 
 ## How to write a chapter here
 
@@ -60,3 +60,14 @@ Chapter 02 maps infancy/toddlerhood, early childhood, middle childhood, adolesce
 - [Age Chore Matrix SVG](books/VOLUME-01/chapters/visuals/CHAPTER-03-AGE-CHORE-MATRIX.svg)
 
 Chapter 03 introduces the Help → Do → Own → Teach responsibility ladder, age- and ability-sensitive household contributions, fair chore sharing, gradual money skills and expanding decision rights. It treats the Anas ibn Malik report as a specific historical example of trust and dignified treatment, not a universal instruction for child service or adult workloads. The broken-plate lesson prioritises safety, calm explanation, proportionate repair and a chance to practise again. The manuscript explicitly avoids hazardous tasks, excessive workloads, gendered chores, conditional basic needs and parentification. The report remains UNVERIFIED pending printed-source collation and qualified review; all human review gates remain open.
+
+
+## Chapter 04 initial package — 20 December 2026
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-04-PUBERTY-AND-RELIGIOUS-ACCOUNTABILITY.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Puberty Guide for Parents SVG](books/VOLUME-01/chapters/visuals/CHAPTER-04-PUBERTY-GUIDE-FOR-PARENTS.svg)
+- [Milestone Conversation Scripts SVG](books/VOLUME-01/chapters/visuals/CHAPTER-04-MILESTONE-CONVERSATION-SCRIPTS.svg)
+
+Chapter 04 explains physical puberty, emotional and neurological development, privacy and dignity, the distinction between medical puberty and fiqh bulugh, and a parent–adolescent milestone conversation kit. The manuscript introduces salah, Ramadan fasting and modesty only at a general level and cross-refers detailed menstruation/taharah to Chapter 05 and modesty/boundaries to Chapter 06. The age/sign discussion in Hanafi fiqh remains deliberately unresolved pending collation of the selected classical and Urdu Barelvi/Hanafi printed sources and qualified scholar approval. No learner's private bodily details or personal bulugh calculation are requested. Medical, religious, safeguarding, educational and editorial review gates remain open.
