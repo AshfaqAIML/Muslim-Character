@@ -553,3 +553,11 @@ The initial five-file editorial package for C02 Chapter 03 — *The Husband's Re
 The initial five-file editorial package for Chapter 04 — *The Wife's Rights and Responsibilities* — is on `main`. C02 initial drafting progress: 4/13 packages and 8/26 planned SVG visuals.
 
 Outstanding: collate Qur'anic Arabic and Kanz-ul-Iman from selected printed editions; obtain qualified Hanafi review of mahr, nafaqah, property/earnings, education/worship and household-care rulings; collate Bukhari 5971 and Muslim 2548 against selected printed editions; confirm overlap with Chapters 05 and 06; verify C06 women-scholars' names and biographies against approved sources; complete scholarly, legal-context, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews. No source may be marked verified without documented collation and human review.
+
+
+
+## C02 — Chapter 05 review work remains open — 20 December 2026
+
+The initial five-file editorial package for Chapter 05 — *Mahr, Maintenance and Financial Duties* — is on `main`. C02 initial drafting progress: **5/13 packages and 10/26 planned SVG visuals**. Scope includes separate property, nafaqah, the wife's voluntary contribution, household financial transparency and budgeting, debt, emergency savings, zakat and sadaqah.
+
+**Outstanding work:** collate selected Qur'anic passages (including the context-sensitive use of 2:233 and any selected 65:6–7) against the chosen Mushaf, Kanz-ul-Iman and approved tafsir; select exact Hadith reports only where needed and verify their wording, numbering edition and grading; locate and record exact passages and full edition metadata in *Al-Hidaya*, *Bada'i al-Sana'i* and *Radd al-Muhtar*; obtain qualified Sunni Hanafi/Ahl-e-Sunnat review of ownership, nafaqah, voluntary contributions and zakat; obtain current local legal/financial review of banking, debt and tax examples; and complete safeguarding, educational, Urdu/Arabic, editorial and accessibility review. No source may be marked VERIFIED and no chapter may be described as approved without documented human review. D-03 and D-04 remain curriculum-owner decisions.
