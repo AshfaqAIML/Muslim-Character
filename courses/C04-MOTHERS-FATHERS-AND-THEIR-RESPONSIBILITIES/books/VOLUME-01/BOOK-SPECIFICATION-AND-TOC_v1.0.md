@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–03 have initial five-file Urdu-first editorial packages; Chapters 04–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
+**Status: Initial drafting underway — Chapters 01–04 have initial five-file Urdu-first editorial packages; Chapters 05–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
 
 ## Book Identity
 
@@ -138,3 +138,24 @@ The “absent-father crisis” is presented without overclaiming. India's Time U
 Cross-course boundaries are preserved: C04 Chapter 05 owns detailed father-child emotional connection and daily habits; Chapter 06 owns detailed household financial architecture; Chapter 07 owns shared education roles and school partnership; C02 Chapter 03 owns husbandhood, qiwamah and nafaqah within its Hanafi marriage-law frame; C03 owns child developmental stages; C07 Chapter 05 addresses wider husbandhood and C07 Chapter 11 general male community service. C04 Chapter 03 focuses on fatherhood and the child-facing relationship.
 
 C04 initial drafting progress: **3/12 chapter packages and 6/24 planned SVG visuals**. Chapters 04–12 remain at outline stage. All human review gates remain open; D-03 and D-04 remain curriculum-owner decisions.
+
+
+## Initial Drafting Record — Chapter 04 — 20 December 2026
+
+Chapter 04 — *Maternal Care and Child Development* — now has an initial five-file Urdu-first editorial package:
+
+- [Manuscript](chapters/CHAPTER-04-MATERNAL-CARE-AND-CHILD-DEVELOPMENT.md)
+- [Separate teacher answer key](chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Maternal Journey Map SVG](chapters/visuals/CHAPTER-04-MATERNAL-JOURNEY-MAP.svg)
+- [Postnatal Support Plan Template SVG](chapters/visuals/CHAPTER-04-POSTNATAL-SUPPORT-PLAN-TEMPLATE.svg)
+
+The manuscript preserves the approved three-topic structure: (1) maternal journey through pregnancy, birth, a planned first-forty-day family support period and nursing; (2) attachment/responsive care and a non-diagnostic first-year development map; and (3) maternal recovery, postnatal mental-health support and family/community assistance.
+
+**Important qualifications:** Forty days is an optional support-planning window, not a universal recovery timeline, medical rule or fiqh ruling on nifas. The Qur'anic two-year nursing reference is distinguished from WHO/UNICEF feeding recommendations. No specific pregnancy/childbirth reward narration or prescribed forty-day religious practice is claimed. Milestones are observations, not diagnostic cut-offs. Family members are not asked to diagnose postpartum depression; trained health workers and clinicians handle screening and care pathways.
+
+Contemporary source leads include NHM SSBSK Operational Guidelines 2026, WHO maternal-health guidance (2025), WHO postnatal-care guidance (2022), WHO/UNICEF breastfeeding counselling (2021), WHO feeding guidance (4 August 2026), WHO early-childhood-development guidance (2020), WHO Kangaroo Mother Care guide (2025), UNICEF India ECD, India's MCP Card guide and AAP milestone examples. These are clinical/educational references, not Islamic primary evidence or individual medical advice. All religious entries remain UNVERIFIED.
+
+Cross-course boundaries: C04 Chapter 02 owns maternal status/responsibilities and general support; Chapter 05 owns detailed father-child presence/emotional support; Chapter 06 owns detailed household financial architecture; C03 owns the child's fuller age/stage parenting curriculum. C04 Chapter 04 focuses on maternal health/postnatal care and a concise first-year developmental overview.
+
+C04 initial drafting progress is **4/12 chapter packages and 8/24 planned SVG visuals**. Chapters 05–12 remain at outline stage. Obstetric/maternal-health, paediatric, perinatal mental-health, Hanafi/scholarly, family, safeguarding, local service, Urdu/Arabic, educational, editorial and accessibility review remain open.
