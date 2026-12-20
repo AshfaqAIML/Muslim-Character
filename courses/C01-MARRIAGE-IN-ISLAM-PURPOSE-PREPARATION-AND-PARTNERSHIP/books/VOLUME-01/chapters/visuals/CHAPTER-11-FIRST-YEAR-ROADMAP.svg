@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">پہلے سال کی لچک دار تیاری کا نقشہ</title>
+<desc id="desc">بارہ ماہ کے چھ دوماہی مراحل دکھانے والا تعلیمی نقشہ۔ ہر مرحلے میں گھر، بجٹ، عبادت، بدلتے حالات اور سالانہ جائزے کے موضوعات ہیں۔ یہ لازمی شیڈول نہیں۔</desc>
+<rect width="1200" height="760" fill="#f7f5ef"/>
+<text x="600" y="58" text-anchor="middle" font-size="34" font-family="sans-serif" fill="#17324d">پہلے سال کی تیاری — ایک لچک دار نقشہ</text>
+<text x="600" y="96" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#425466">ہر گھر کے حالات مختلف ہیں؛ ترتیب اور وقت ضرورت کے مطابق بدلیں</text>
+<g font-family="sans-serif" fill="#17324d">
+<rect x="70" y="145" width="330" height="150" rx="18" fill="#e4edf2" stroke="#6c8798" stroke-width="2"/>
+<text x="235" y="183" text-anchor="middle" font-size="24" font-weight="bold">ماہ ۱–۲</text><text x="235" y="222" text-anchor="middle" font-size="19">رہائش اور بنیادی معمولات</text><text x="235" y="254" text-anchor="middle" font-size="16">ضروری سامان، رازداری، روزمرہ کام</text>
+<rect x="435" y="145" width="330" height="150" rx="18" fill="#e8eee2" stroke="#71876a" stroke-width="2"/>
+<text x="600" y="183" text-anchor="middle" font-size="24" font-weight="bold">ماہ ۳–۴</text><text x="600" y="222" text-anchor="middle" font-size="19">بجٹ اور ذمہ داریاں</text><text x="600" y="254" text-anchor="middle" font-size="16">اخراجات، کاموں کی منصفانہ تقسیم</text>
+<rect x="800" y="145" width="330" height="150" rx="18" fill="#f3eadb" stroke="#a58b5e" stroke-width="2"/>
+<text x="965" y="183" text-anchor="middle" font-size="24" font-weight="bold">ماہ ۵–۶</text><text x="965" y="222" text-anchor="middle" font-size="19">عبادت اور مطالعہ</text><text x="965" y="254" text-anchor="middle" font-size="16">قابلِ عمل معمول، باہمی نرمی</text>
+<path d="M400 220 H430 M765 220 H795" stroke="#526b7a" stroke-width="4" fill="none"/>
+<rect x="70" y="350" width="330" height="150" rx="18" fill="#eee5ef" stroke="#8d7192" stroke-width="2"/>
+<text x="235" y="388" text-anchor="middle" font-size="24" font-weight="bold">ماہ ۷–۸</text><text x="235" y="427" text-anchor="middle" font-size="19">بدلتے حالات</text><text x="235" y="459" text-anchor="middle" font-size="16">کام، تعلیم، سفر اور آرام</text>
+<rect x="435" y="350" width="330" height="150" rx="18" fill="#e4edf2" stroke="#6c8798" stroke-width="2"/>
+<text x="600" y="388" text-anchor="middle" font-size="24" font-weight="bold">ماہ ۹–۱۰</text><text x="600" y="427" text-anchor="middle" font-size="19">بچت اور آئندہ اہداف</text><text x="600" y="459" text-anchor="middle" font-size="16">مرمت، ہنگامی فنڈ، ترجیحات</text>
+<rect x="800" y="350" width="330" height="150" rx="18" fill="#e8eee2" stroke="#71876a" stroke-width="2"/>
+<text x="965" y="388" text-anchor="middle" font-size="24" font-weight="bold">ماہ ۱۱–۱۲</text><text x="965" y="427" text-anchor="middle" font-size="19">جائزہ اور نئے اہداف</text><text x="965" y="459" text-anchor="middle" font-size="16">کیا بہتر ہوا؟ کس مدد کی ضرورت ہے؟</text>
+<path d="M235 295 V345 M600 295 V345 M965 295 V345" stroke="#526b7a" stroke-width="4"/>
+<rect x="160" y="555" width="880" height="112" rx="16" fill="#17324d"/>
+<text x="600" y="598" text-anchor="middle" font-size="23" fill="#ffffff" font-weight="bold">ہر مرحلے میں چار سوال</text>
+<text x="600" y="635" text-anchor="middle" font-size="18" fill="#ffffff">کیا ضروری ہے؟ کیا قابلِ عمل ہے؟ کیا بدلنا چاہیے؟ کب مدد لینی ہے؟</text>
+<text x="600" y="710" text-anchor="middle" font-size="16" fill="#425466">یہ نقشہ گفتگو کا ذریعہ ہے، کامیابی کا امتحان یا لازمی مدت نہیں۔</text>
+</g></svg>
