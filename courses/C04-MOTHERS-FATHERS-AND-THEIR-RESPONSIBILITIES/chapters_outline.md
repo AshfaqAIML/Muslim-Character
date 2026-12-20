@@ -56,7 +56,7 @@
 | Prerequisites | C03 recommended |
 | Primary discipline | Family Tarbiyah and Islamic ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Initial drafting underway — Chapters 01–02 five-file packages committed; Chapters 03–12 remain at outline stage |
+| Current production state | Initial drafting underway — Chapters 01–03 five-file packages committed; Chapters 04–12 remain at outline stage |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -336,7 +336,7 @@ NHM SSBSK 2026 and WHO maternal-health/postnatal guidance inform practical-suppo
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Divine Design of Motherhood and Fatherhood (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first editorial package committed — human review pending.
 
 **Educational purpose**
 
@@ -406,9 +406,20 @@ Why it belongs here: the chapter carries its part's purpose — establish the is
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: C03 (Parents' roles).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript, separate teacher answer key, preliminary source register and two SVG visuals committed; source collation and all human review gates pending; publication not approved.
 
 ---
+
+**Chapter 03 initial editorial package — 20 December 2026**
+
+- Urdu-first manuscript: \`books/VOLUME-01/chapters/CHAPTER-03-STATUS-AND-RESPONSIBILITIES-OF-FATHERS.md\`.
+- Separate teacher answer key: \`books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md\`.
+- Preliminary source register: \`books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md\`.
+- Two original accessible SVGs: Father Duties Triangle and Father Engagement Calendar.
+
+The chapter preserves the approved three topics. It describes the provider/protector/guide framework as an ethical teaching model, not an exhaustive fiqh list. “Father's du'a” is treated as ordinary parental supplication and encouragement; no special guaranteed acceptance or prescribed wording is asserted. The ten-hour one-to-one monthly plan remains an adaptable exercise, not a developmental threshold or religious obligation.
+
+Statistics are clearly qualified. MoSPI/PIB Time Use Survey 2024 reports unpaid caregiving participation, not father absence. UNDP/Sambodhi's October 2026 urban-care baseline is a selected project sample with women's self-report and exclusions. A 2025 qualitative study of ten low-income Bengaluru fathers is exploratory; a 2026 meta-analysis reports associations, not proof of causation. All religious leads remain UNVERIFIED.
 
 ### Chapter 04 — Maternal Care and Child Development
 
@@ -1333,7 +1344,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Hadith printed editions and numbering systems | Not locked in this workspace | Record the exact editions and numbering used by the reference register. |
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 
-Current production state of this course: Initial drafting underway — Chapters 01–02 have initial five-file Urdu-first editorial packages; Chapters 03–12 remain at outline stage. The consolidated outline remains a planning document and no scholarly approval or publication status may be claimed from the existence of draft files.
+Current production state of this course: Initial drafting underway — Chapters 01–03 have initial five-file Urdu-first editorial packages; Chapters 04–12 remain at outline stage. The consolidated outline remains a planning document and no scholarly approval or publication status may be claimed from the existence of draft files.
 
 ---
 
