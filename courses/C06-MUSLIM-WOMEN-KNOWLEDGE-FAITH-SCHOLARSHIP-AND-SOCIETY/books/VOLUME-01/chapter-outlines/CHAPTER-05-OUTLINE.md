@@ -74,8 +74,8 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 ## Visual Resources
 
-- Women scholars timeline
-- Research starter bibliography
+- [Women Scholars Timeline](../chapters/visuals/CHAPTER-05-WOMEN-SCHOLARS-TIMELINE.svg)
+- [Research Starter Bibliography](../chapters/visuals/CHAPTER-05-RESEARCH-STARTER-BIBLIOGRAPHY.svg)
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
