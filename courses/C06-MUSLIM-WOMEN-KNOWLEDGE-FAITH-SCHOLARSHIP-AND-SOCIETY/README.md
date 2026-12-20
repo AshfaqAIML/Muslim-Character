@@ -2,17 +2,21 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C06
 
-This is the C06 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the C06 course and manuscript workspace. **Chapter 01 now has an initial five-file
+Urdu-first editorial package**: manuscript, separate teacher answer key, preliminary source
+register and two original SVG visuals. Chapters 02–14 remain outline-only. The package is
+a first editorial draft, not reviewed or approved teaching material; all source collation,
+scholarly, educational, editorial, safeguarding, Urdu/Arabic, accessibility and publication
+gates remain open.
 
 ## Documents
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
-- Volume specifications and chapter outlines:
+- [Consolidated chapter outline](chapters_outline.md) — controlling planning reference for all 14 chapter outlines
+- [Volume I Chapter Index](books/VOLUME-01/chapters/README.md) — live chapter-package status
+- [Volume specifications and chapter outlines]:
 
-- [Volume I — Women's Foundations, Rights and Religious Education](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (8 chapter outlines)
+- [Volume I — Women's Foundations, Rights and Religious Education](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (8 chapters; Chapter 01 initial package committed)
 - [Volume II — Women Scholars, Intellectual Heritage and Contemporary Contribution](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (6 chapter outlines)
 
 ## Quick facts
@@ -20,7 +24,7 @@ teaching material.
 - Core textbook: *The Muslim Woman: Faith, Knowledge, Dignity, Rights and Contribution*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 13+ · Prerequisites: A02, B01 and B05
-- Status: **Planned — architecture and outlines only**
+- Production: **1/14 initial chapter packages** · **2/28 planned SVG visuals** · all reviews pending
 
 ## How to write a chapter here
 
