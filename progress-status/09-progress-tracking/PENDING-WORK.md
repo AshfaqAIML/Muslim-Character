@@ -621,3 +621,17 @@ The initial five-file editorial package for Chapter 13 — *Rebuilding Family Li
 **Outstanding contemporary/legal work:** obtain full-text and methodological review of Jensen's 2022 systematic review/meta-analysis on stepparent-child relationship outcomes; verify complete bibliographic details and recommendations in the 2026 AAP clinical report on separation/divorce and assess applicability to Indian contexts; verify the official *Yashita Sahu v. State of Rajasthan* judgment and subsequent legal treatment; obtain current Jammu & Kashmir review of child welfare, custody/guardianship, co-parenting, remarriage, step-parent roles, lineage and local procedures. Check whether any recent national or J&K developments alter the current legal position before publication. Co-parenting guidance must remain conditional on safety; do not recommend forced contact or shared arrangements where abuse/coercion exists.
 
 Complete child-safeguarding, domestic-abuse, clinical/psychological, educational, Urdu/Arabic, editorial and accessibility reviews. Revisit all 13 chapter packages for consistency, cross-references, repeated concepts, source-register completeness, formatting and SVG accessibility. No source may be marked VERIFIED and no chapter may be described as approved without documented human review. D-03 and D-04 remain curriculum-owner decisions.
+
+
+## C03 — Chapter 01 review and source-verification work — 20 December 2026
+
+Initial editorial package committed for *Parenthood as a Trust* (manuscript, teacher key, source register, two SVGs). Before any chapter is treated as reviewed or publication-ready:
+
+- Collate Qur'an 25:74 and any other selected passages against the approved printed Mushaf and Kanz-ul-Iman edition; verify exact Arabic, translation, tafsir, context and intended claims.
+- Identify exact Hadith reports only if used; record narrator, collection, book/chapter, edition-specific number, Arabic wording, translation, grading authority and commentary. No generic narration or guessed locator.
+- Obtain exact printed editions and page/section references for any classical works; record author tradition and obtain qualified Sunni Hanafi/Ahl-e-Sunnat review.
+- Assemble an independently reviewed developmental-science bibliography; obtain paediatric/developmental and educational review.
+- Complete safeguarding, Urdu/Arabic proofreading, editorial and accessibility review; validate RTL layout in final DOCX/PDF.
+- Confirm D-03 (chapter-to-volume allocation) and D-04 (parts grouping) with the curriculum owner; both remain open.
+
+All source-register entries remain UNVERIFIED. No religious quotation, clinical claim, scholarly approval or publication status may be represented as verified without documented human review.
