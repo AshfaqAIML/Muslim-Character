@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C03
 
-This is the C03 course workspace. Chapters 01–02 now have initial five-file Urdu-first editorial packages (manuscripts, teacher answer keys, preliminary source registers and four accessible SVG visuals). These are unverified first drafts, not scholarly-approved or publication-ready teaching material. Chapters 03–17 remain planned.
+This is the C03 course workspace. Chapters 01–03 now have initial five-file Urdu-first editorial packages (manuscripts, teacher answer keys, preliminary source registers and six accessible SVG visuals). These are unverified first drafts, not scholarly-approved or publication-ready teaching material. Chapters 04–17 remain planned.
 
 ## Documents
 
@@ -18,15 +18,16 @@ This is the C03 course workspace. Chapters 01–02 now have initial five-file Ur
 - Core textbook: *Raising the Muslim Generation: Parenting, Tarbiyah and Child Development*
 - Planned volumes: 3 · Planned chapters: 17
 - Target age: Prospective parents and parents · Prerequisites: A02, B01 and C01 recommended
-- Status: **Initial drafting — Chapters 01–02 of 17 have editorial packages; all review gates remain open**
+- Status: **Initial drafting — Chapters 01–03 of 17 have editorial packages; all review gates remain open**
 
 ## Production status
 
 - Chapter 01 — [Parenthood as a Trust](books/VOLUME-01/chapters/CHAPTER-01-PARENTHOOD-AS-A-TRUST.md): initial package drafted.
 - Chapter 02 — [The Child's Rights and Dignity](books/VOLUME-01/chapters/CHAPTER-02-THE-CHILDS-RIGHTS-AND-DIGNITY.md): initial package drafted.
+- Chapter 03 — [Preparing for Parenthood](books/VOLUME-01/chapters/CHAPTER-03-PREPARING-FOR-PARENTHOOD.md): initial package drafted.
 - Each package includes a manuscript, separate teacher answer key, preliminary source register and two original accessible non-depictive SVGs.
-- Initial drafting progress: 2/17 chapters; Volume I 2/6.
-- All religious references remain UNVERIFIED. Source collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, child-development, paediatric, educational, safeguarding, Urdu/Arabic, editorial and accessibility review remain open.
+- Initial drafting progress: 2/17 chapters; Volume I 3/6.
+- All religious references remain UNVERIFIED. Source collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, child-development, obstetric/neonatal, paediatric, educational, safeguarding, Urdu/Arabic, editorial and accessibility review remain open.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
 
 ## How to write a chapter here
