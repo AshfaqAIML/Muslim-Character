@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13+
 - **Prerequisites:** A02, B01 and B05
 - **Primary discipline:** Women's Islamic education and scholarship
-- **Course status:** Chapters 01–13 initial Urdu-first five-file packages committed; Chapter 14 remains outline-only; all reviews pending
+- **Course status:** Chapters 01–14 initial Urdu-first five-file packages committed; all scholarly, educational, safeguarding, editorial, Urdu/Arabic, accessibility and publication reviews remain pending
 
 ## Course Description
 
@@ -97,8 +97,9 @@ Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.
 - **Chapter 11 — Social Participation and Community Service:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed under proposed Volume II. The package distinguishes Prophetic-era mosque reports from case-specific Hanafi rulings, covers women's service and historical waqf with regional qualifications, and gives a practical model for transparent, safe community projects.
 - **Chapter 12 — Modesty, Dignity and Personal Boundaries:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed under proposed Volume II. The package distinguishes the Qur'anic sequence addressing men and women, treats modesty beyond dress, addresses digital boundaries and objectification, and gives age-aware harassment support/reporting awareness without victim-blaming or issuing individual legal/fiqh rulings.
 - **Chapter 13 — Women, Leadership and Scholarly Contribution:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed under proposed Volume II. The package distinguishes political sovereignty from qada, ifta, teaching, advice and institutional leadership; presents the Persia report and scholarly debate carefully; documents scholarly, advisory and political examples; and provides a safe, accountable mentorship pathway.
-- **Progress:** 13 / 14 proposed course chapters; 26 / 28 proposed SVG visuals.
-- **Remaining chapters:** Chapter 14 remains at outline stage.
+- **Chapter 14 — Contemporary Questions Facing Muslim Women:** initial Urdu-first manuscript, separate teacher answer key, preliminary source and referral register and two original SVG visuals committed under proposed Volume II. The package provides ten source-aware FAQs across identity, feminism, marriage, education, work, plural societies, family spiritual life, scholarly disagreement and appropriate referrals; India-specific helpline and legal-aid routes are flagged for publication-time rechecking.
+- **Progress:** 14 / 14 proposed course chapters; 28 / 28 proposed SVG visuals.
+- **Remaining chapters:** None; all 14 initial chapter packages are committed.
 - **Source status:** all Qur'anic, Hadith, tafsir, commentary and fiqh leads remain subject to selected printed-edition collation; no source in either new register is publication-verified.
 - **Review status:** scholarly, educational, safeguarding, Urdu/Arabic, editorial, accessibility and publication reviews remain open.
 - **Owner decisions:** D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain unresolved curriculum-owner decisions.
