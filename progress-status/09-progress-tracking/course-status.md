@@ -1068,4 +1068,21 @@ Contemporary evidence leads include the AAP 2026 clinical report (school-age 5�
 
 All review gates remain open: printed-source collation, qualified religious review, child-development/educational review, safeguarding, Urdu/Arabic, editorial and accessibility. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, educational or publication approval is implied.
 
-**Next C03 task:** Chapter 10 — *Discipline Without Humiliation*. Re-open its exact outline and course/source/assessment/safeguarding documents before drafting.
+**Next C03 task after Chapter 09:** Chapter 10 — *Discipline Without Humiliation* (now completed; see the record below).
+
+
+## C03 — Chapter 10 initial editorial package — 20 December 2026
+
+C03 Chapter 10 — *Discipline Without Humiliation* — now has an initial five-file Urdu-first package on `main`: manuscript, separate teacher answer key, preliminary source register, Discipline Ladder Poster SVG and Nonviolent Alternatives Cards SVG. Initial drafting progress: **10/17 chapter packages and 20/34 planned SVG visuals** (Volume I: 6/6 chapters and 12/12 visuals; Volume II: 4/6 chapters and 8/12 visuals).
+
+The package follows the exact outline: (1) gradual guidance — reminder, warning and consequence; prayer-related age stages with the age-ten reference; and anger in discipline; (2) alternatives — natural/logical consequences, calm space/reset and proportionate loss of privileges; (3) repair — parent apology, reconnection and a one-week discipline journal. The practical application is to adopt the gradual framework and log a week's discipline decisions.
+
+**Religious source qualification:** Abu Dawud 495 is not truncated; the register records all three topics in the report: prayer instruction at seven, physical-discipline wording concerning ten, and separate sleeping arrangements. The online locator displays al-Albani's grade Hasan Sahih; printed-source collation, full routes, variants, commentary and qualified Hanafi/Ahl-e-Sunnat review remain open. Abu Dawud 494 is separately recorded as a related variant. Bukhari 6116 is general advice concerning anger and does not by its wording alone establish a specific fiqh formula for every discipline decision. Abu Dawud 4784 (wudu at anger) is recorded with the online locator's al-Albani grading Da'if and is not used as an established rule. Muslim 2328a and Bukhari 6038 are also contextual research leads, not standalone legal adjudications.
+
+The gradual sequence reminder → warning → consequence is presented as a practical teaching framework, not a verified fixed Shariah formula. “Do not discipline while emotionally escalated” is an operational safeguarding rule in this draft; the outline's word “forbidden” needs qualified scholarly review before it is stated as a formal legal category.
+
+Contemporary evidence leads include WHO's corporal-punishment factsheet (11 May 2026), WHO's technical report (11 August 2025), WHO's parenting-interventions guideline (10 February 2023), AAP's *Effective Discipline to Raise Healthy Children* policy statement (2018, reaffirmed June 2024), and UNICEF positive-discipline guidance. These are health/education/safeguarding resources, not religious authorities or individualized legal advice. The draft's applied methods are non-violent and non-humiliating; no operational instructions for physical punishment are provided.
+
+All religious source entries remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat Hadith and fiqh review, child-development/educational review, safeguarding, Urdu/Arabic, editorial and accessibility checks remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, educational or publication approval is implied.
+
+**Next C03 task:** Chapter 11 — *Communication and Listening*. Re-open its exact outline and course/source/assessment/safeguarding documents before drafting.
