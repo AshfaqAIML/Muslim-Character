@@ -181,7 +181,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | C01 — Marriage Preparation | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C02 — Married Life and Responsibilities | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C03 — Parenting | 3 | No manuscript workspace found | 0 / planned | Planned |
-| C04 — Motherhood and Fatherhood | 1 | Chapter 01 manuscript, teacher key, source register and 2 SVG visuals committed | 1 / 12 | Initial draft — review pending |
+| C04 — Motherhood and Fatherhood | 1 | Chapters 01–02 manuscripts, teacher keys, source registers and 4 SVG visuals committed | 2 / 12 | Initial drafts — review pending |
 | C05 — Childhood and Adolescent Tarbiyah | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C06 — Muslim Women | 2 | No manuscript workspace found | 0 / planned | Planned |
 | C07 — Muslim Men | 1 | No manuscript workspace found | 0 / planned | Planned |
@@ -1196,3 +1196,20 @@ Religious references include Qur'anic research locators 2:233, 17:23–24, 31:14
 Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, Hadith (if a specific report is selected), family/parenting education, child-rights/safeguarding, local legal (where required), Urdu/Arabic, editorial and accessibility review remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, clinical, safeguarding or publication approval is implied.
 
 **Next C04 task:** Chapter 02 — *The Status and Responsibilities of Mothers*. Re-open its exact outline, course architecture, source policy, assessment and safeguarding documents before drafting.
+
+
+### C04 — Chapter 02 initial editorial package committed — 20 December 2026
+
+C04 Chapter 02 — *The Status and Responsibilities of Mothers* — now has an initial five-file Urdu-first package on main: manuscript, separate teacher answer key, preliminary source register, Mothers' Honour Card SVG and Mother Support Checklist SVG. C04 initial drafting progress is **2/12 chapter packages and 4/24 planned SVG visuals**. Chapters 03–12 remain at outline stage.
+
+The manuscript follows the outline's three topics: (1) the mother's standing in good companionship, the specific Jahimah narration concerning service to one's mother, and Qur'anic passages about maternal hardship; (2) maternal nurturing, early learning and the emotional environment; and (3) practical support from husbands/partners, family and community, including rest, maternal health, mental wellbeing and a support network for single mothers.
+
+**Source qualifications:** Bukhari 5971 and Muslim 2548a–b are explained as answering a question about good companionship. The Jahimah report is recorded separately at the online locator Sunan al-Nasa'i 3104, with its particular context and grading discussions flagged for review. The popular shortened slogan is not presented as a context-free quotation. Qur'an 31:14 is correctly attributed to Allah's instruction to people within Surah Luqman, not Luqman's direct speech. All religious references remain **UNVERIFIED**; no Arabic text, selected Urdu translation, detailed fiqh ruling or prescribed du'a is quoted as verified.
+
+Contemporary maternal-support resources include NHM SSBSK Operational Guidelines 2026, WHO maternal-health recommendations (2025), WHO postnatal-care guidance (2022), WHO/UNICEF breastfeeding-counselling guidance (2021) and the official Tele-MANAS service. These are health and service references, not Islamic primary evidence. State/UT and district service implementation must be rechecked before publication.
+
+Cross-course boundaries: C04 Chapter 04 owns detailed maternal care, pregnancy, childbirth, postpartum care and child development; Chapter 03 owns detailed fatherhood; Chapter 06 owns financial provision/household architecture; C03 owns the child's developmental experience. This chapter focuses on maternal status, responsibilities and practical support.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly and Hadith review, maternal-health/obstetric, perinatal mental-health, family education, safeguarding, service-pathway, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, medical, legal, safeguarding or publication approval is implied.
+
+**Next C04 task:** Chapter 03 — *The Status and Responsibilities of Fathers*. Re-open its exact outline, course architecture, source policy, assessment and safeguarding documents before drafting.
