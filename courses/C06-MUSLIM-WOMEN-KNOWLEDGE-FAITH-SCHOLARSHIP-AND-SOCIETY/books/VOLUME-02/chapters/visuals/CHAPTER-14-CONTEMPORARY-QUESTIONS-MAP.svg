@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">معاصر سوالات کا نقشہ — Contemporary Questions Map</title>
+  <desc id="desc">An Urdu educational diagram mapping contemporary questions facing Muslim women across identity and faith, marriage and family, education and work, plural society, spiritual life at home, and help and referrals. The centre reminds learners to separate sources, scholarship, lived circumstances and qualified support.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f7f5"/><stop offset="1" stop-color="#e9eef3"/></linearGradient>
+    <style>
+      .h{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:39px;font-weight:700;fill:#183b36}
+      .sub{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:20px;fill:#5a686c}
+      .ct{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:24px;font-weight:700;fill:#1b3e39}
+      .tx{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:17px;fill:#516167}
+      .core{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:22px;font-weight:700;fill:#fff}
+      .core2{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:17px;fill:#e5efea}
+      .line{stroke:#9aada5;stroke-width:4;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect width="1200" height="800" rx="30" fill="url(#bg)"/>
+  <text x="600" y="68" text-anchor="middle" class="h">مسلم خواتین کے معاصر سوالات</text>
+  <text x="600" y="108" text-anchor="middle" class="sub">ہر سوال کی نوعیت پہچانیں؛ ایک ہی جواب ہر معاملے کے لیے کافی نہیں</text>
+
+  <path d="M600 392 L292 255 M600 392 L908 255 M600 392 L292 535 M600 392 L908 535 M600 392 L600 230 M600 392 L600 600" class="line" opacity=".65"/>
+
+  <g transform="translate(55 150)">
+    <rect width="360" height="175" rx="22" fill="#fff" stroke="#bdd0c8" stroke-width="2"/>
+    <rect width="360" height="10" rx="5" fill="#4b8173"/>
+    <text x="180" y="58" text-anchor="middle" class="ct">شناخت اور ایمان</text>
+    <text x="180" y="99" text-anchor="middle" class="tx">اسلام، feminism، حقوق، روحانی قدر</text>
+    <text x="180" y="135" text-anchor="middle" class="tx">اصل ماخذ اور علمی تعبیر میں فرق</text>
+  </g>
+
+  <g transform="translate(785 150)">
+    <rect width="360" height="175" rx="22" fill="#fff" stroke="#ccc7ae" stroke-width="2"/>
+    <rect width="360" height="10" rx="5" fill="#918250"/>
+    <text x="180" y="58" text-anchor="middle" class="ct">نکاح اور خاندان</text>
+    <text x="180" y="99" text-anchor="middle" class="tx">نکاح میں تاخیر، رضامندی، توقعات</text>
+    <text x="180" y="135" text-anchor="middle" class="tx">حقوق، حالات اور قانونی تقاضے</text>
+  </g>
+
+  <g transform="translate(55 470)">
+    <rect width="360" height="175" rx="22" fill="#fff" stroke="#c2cada" stroke-width="2"/>
+    <rect width="360" height="10" rx="5" fill="#6d829f"/>
+    <text x="180" y="58" text-anchor="middle" class="ct">تعلیم اور پیشہ</text>
+    <text x="180" y="99" text-anchor="middle" class="tx">تعلیم، career، مالی ضرورت</text>
+    <text x="180" y="135" text-anchor="middle" class="tx">کام، گھر اور صحت میں توازن</text>
+  </g>
+
+  <g transform="translate(785 470)">
+    <rect width="360" height="175" rx="22" fill="#fff" stroke="#d0c0cd" stroke-width="2"/>
+    <rect width="360" height="10" rx="5" fill="#876d83"/>
+    <text x="180" y="58" text-anchor="middle" class="ct">معاشرہ اور شہری زندگی</text>
+    <text x="180" y="99" text-anchor="middle" class="tx">غیر مسلم اکثریتی معاشرے</text>
+    <text x="180" y="135" text-anchor="middle" class="tx">مذہبی شناخت، حقوق اور قانون</text>
+  </g>
+
+  <g transform="translate(420 145)">
+    <rect width="360" height="132" rx="20" fill="#fff" stroke="#c8d4ca" stroke-width="2"/>
+    <text x="180" y="52" text-anchor="middle" class="ct">گھر میں روحانی زندگی</text>
+    <text x="180" y="90" text-anchor="middle" class="tx">باہمی تربیت اور مشترکہ ذمہ داری</text>
+  </g>
+
+  <g transform="translate(420 565)">
+    <rect width="360" height="132" rx="20" fill="#fff" stroke="#c8c5d2" stroke-width="2"/>
+    <text x="180" y="52" text-anchor="middle" class="ct">مدد اور رہنمائی</text>
+    <text x="180" y="90" text-anchor="middle" class="tx">عالمہ، counsellor، وکیل، محفوظ حلقہ</text>
+  </g>
+
+  <g transform="translate(425 320)">
+    <rect width="350" height="145" rx="25" fill="#183b36"/>
+    <text x="175" y="49" text-anchor="middle" class="core">سوال کو واضح کریں</text>
+    <text x="175" y="85" text-anchor="middle" class="core2">ماخذ · اہلِ علم · حالات</text>
+    <text x="175" y="116" text-anchor="middle" class="core2">ضرورت ہو تو متعلقہ ماہر</text>
+  </g>
+
+  <rect x="55" y="725" width="1090" height="48" rx="15" fill="#e3ebe6"/>
+  <text x="600" y="757" text-anchor="middle" style="font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:18px;font-weight:700;fill:#35564d">کسی خاتون کی کہانی سب کی کہانی نہیں؛ سوال سنیں، شناخت محفوظ رکھیں، جلدی فیصلہ نہ کریں</text>
+</svg>
