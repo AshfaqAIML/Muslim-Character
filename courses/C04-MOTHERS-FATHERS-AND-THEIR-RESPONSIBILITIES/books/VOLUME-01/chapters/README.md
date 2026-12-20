@@ -15,11 +15,19 @@
 | 05 | [Fatherhood, Presence and Emotional Support](CHAPTER-05-FATHERHOOD-PRESENCE-AND-EMOTIONAL-SUPPORT.md) | 5 files | 2 |
 | 06 | [Financial Provision and Household Responsibility](CHAPTER-06-FINANCIAL-PROVISION-AND-HOUSEHOLD-RESPONSIBILITY.md) | 5 files | 2 |
 | 07 | [Shared Educational Responsibility](CHAPTER-07-SHARED-EDUCATIONAL-RESPONSIBILITY.md) | 5 files | 2 |
-| 08 | [Family Decision-Making](../chapter-outlines/CHAPTER-08-OUTLINE.md) | Planned | 0 |
+| 08 | [Family Decision-Making](CHAPTER-08-FAMILY-DECISION-MAKING.md) | 5 files | 2 |
 | 09 | [Supporting Children Through Difficulties](../chapter-outlines/CHAPTER-09-OUTLINE.md) | Planned | 0 |
 | 10 | [Parenting During Family Separation](../chapter-outlines/CHAPTER-10-OUTLINE.md) | Planned | 0 |
 | 11 | [Care for Elderly Parents](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Planned | 0 |
 | 12 | [Building a Compassionate Family Culture](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Planned | 0 |
+
+## Chapter 08 files
+
+- [Urdu-first manuscript](CHAPTER-08-FAMILY-DECISION-MAKING.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Shura Circle Diagram SVG](visuals/CHAPTER-08-SHURA-CIRCLE-DIAGRAM.svg)
+- [Family Meeting Agenda SVG](visuals/CHAPTER-08-FAMILY-MEETING-AGENDA.svg)
 
 ## Chapter 07 files
 
@@ -79,9 +87,9 @@
 
 ## Progress
 
-- C04 overall: **7/12 initial chapter packages; 14/24 planned SVG visuals.**
-- Volume I: **6/12 initial chapter packages; 12/24 planned SVG visuals.**
-- Chapters 08–12 remain at outline stage.
+- C04 overall: **8/12 initial chapter packages; 16/24 planned SVG visuals.**
+- Volume I: **8/12 initial chapter packages; 16/24 planned SVG visuals.**
+- Chapters 09–12 remain at outline stage.
 - All religious entries remain **UNVERIFIED**. Selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review remain open.
 - Educational/family, child-rights/safeguarding, Urdu/Arabic proofreading, editorial, RTL/layout and SVG accessibility reviews remain open.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
@@ -143,3 +151,15 @@
 - C03 owns the child's developmental and age/stage learning journey; C04 Chapter 07 owns the parent-facing role-sharing and school partnership.
 - NCF-SE 2023 and RTE 2009 are contextual Indian education references; legal applicability, school-category exceptions and current rules require professional review.
 - No public exercise should collect a child's private grades, family conflict, disability information or identifiable school records.
+
+
+### Chapter 08 scope notes
+
+- Shura is not a vote or majority rule that cancels rights, consent, safety or established religious obligations.
+- Child participation depends on maturity, understanding, communication needs and the decision's impact; children are not mediators for parental disputes or responsible for adult burdens.
+- The “parents' tie-breaker” is not turned into a gender-exclusive or universal legal/fiqh rule; the responsibility depends on the matter, rights and applicable guidance.
+- A trusted adviser must be competent for the issue, impartial, safe and respectful of confidentiality; age or family status alone is insufficient.
+- Joint mediation is not a default response to abuse, coercion, threats or unsafe power imbalance; safety and independent help take priority.
+- Qur'an 2:233 is retained only in its nursing/weaning and parental-consultation context. Bukhari 7390 is only an Istikhara research locator; all religious sources remain UNVERIFIED.
+- UNCRC Article 12 and UNICEF materials are contextual educational/rights sources, not Islamic primary evidence or individual legal advice.
+- C04 Chapter 09 owns detailed support for children through difficulties; Chapter 08 handles the decision process, not clinical or specialist intervention.
