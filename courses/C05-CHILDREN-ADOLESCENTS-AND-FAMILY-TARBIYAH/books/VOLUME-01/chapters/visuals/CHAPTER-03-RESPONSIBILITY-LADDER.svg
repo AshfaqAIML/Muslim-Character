@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
+<title id="title">ذمہ داری کی چار درجوں والی سیڑھی</title>
+<desc id="desc">چار واضح درجے: مدد کرنا، خود کرنا، ذمہ داری سنبھالنا، اور سکھانا۔ ہر درجے کے ساتھ ایک مختصر وضاحت ہے۔ نچلے حصے میں یاددہانی ہے کہ کام کے مطابق درجہ مختلف ہوسکتا ہے، اور تعلیم، صحت، آرام، کھیل اور حفاظت ہمیشہ مقدم ہیں۔</desc>
+<defs><style>
+.bg{fill:#f8f9fc}.h{font-family:Arial,sans-serif;font-size:36px;font-weight:700;fill:#1b2940}.sub{font-family:Arial,sans-serif;font-size:20px;fill:#4c5a70}
+.step{stroke:#536f8b;stroke-width:2.2}.n{font-family:Arial,sans-serif;font-size:22px;font-weight:700;fill:#294968}.t{font-family:Arial,sans-serif;font-size:27px;font-weight:700;fill:#20364d}.b{font-family:Arial,sans-serif;font-size:18px;fill:#41536a}
+.note{fill:#fff1e7;stroke:#a65a31;stroke-width:2}.nt{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#813d21}
+</style></defs>
+<rect class="bg" width="1400" height="980"/>
+<text class="h" x="700" y="65" text-anchor="middle">ذمہ داری کی سیڑھی</text>
+<text class="sub" x="700" y="108" text-anchor="middle">مدد سے مہارت تک — ہر قدم پر مناسب اعتماد اور مدد</text>
+
+<rect class="step" x="80" y="660" width="290" height="190" rx="20" fill="#edf3fa"/>
+<text class="n" x="225" y="710" text-anchor="middle">درجہ ۱</text>
+<text class="t" x="225" y="760" text-anchor="middle">مدد کرنا</text>
+<text class="b" x="225" y="805" text-anchor="middle">بالغ کے ساتھ کام کا حصہ</text>
+
+<rect class="step" x="400" y="510" width="290" height="190" rx="20" fill="#e9f2ec"/>
+<text class="n" x="545" y="560" text-anchor="middle">درجہ ۲</text>
+<text class="t" x="545" y="610" text-anchor="middle">خود کرنا</text>
+<text class="b" x="545" y="655" text-anchor="middle">نگرانی میں کام خود مکمل</text>
+
+<rect class="step" x="720" y="360" width="290" height="190" rx="20" fill="#f8f0df"/>
+<text class="n" x="865" y="410" text-anchor="middle">درجہ ۳</text>
+<text class="t" x="865" y="460" text-anchor="middle">ذمہ داری سنبھالنا</text>
+<text class="b" x="865" y="505" text-anchor="middle">محدود کام مسلسل کرنا</text>
+
+<rect class="step" x="1040" y="210" width="290" height="190" rx="20" fill="#f2ebf7"/>
+<text class="n" x="1185" y="260" text-anchor="middle">درجہ ۴</text>
+<text class="t" x="1185" y="310" text-anchor="middle">سکھانا</text>
+<text class="b" x="1185" y="355" text-anchor="middle">محفوظ طریقہ سمجھانا</text>
+
+<path d="M370 710 L400 660 M690 560 L720 510 M1010 410 L1040 360" stroke="#536f8b" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M385 655 L400 660 L395 675 M705 505 L720 510 L715 525 M1025 355 L1040 360 L1035 375" stroke="#536f8b" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect class="note" x="90" y="885" width="1220" height="65" rx="16"/>
+<text class="nt" x="700" y="925" text-anchor="middle">ہر کام کی سیڑھی الگ ہوسکتی ہے — حفاظت، تعلیم، آرام اور کھیل مقدم ہیں</text>
+</svg>
