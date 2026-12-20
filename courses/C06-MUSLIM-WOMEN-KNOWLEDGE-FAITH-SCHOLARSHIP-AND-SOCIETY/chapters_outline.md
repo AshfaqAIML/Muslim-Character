@@ -1574,3 +1574,12 @@ Current production state at the time of this update: Chapters 01–08 have initi
 ---
 
 **End of C06 Consolidated Chapters Outline — Version 1.0 (19 December 2026).**
+
+**Chapter 14 package links**
+- [Urdu-first manuscript](books/VOLUME-02/chapters/CHAPTER-14-CONTEMPORARY-QUESTIONS-FACING-MUSLIM-WOMEN.md)
+- [Separate teacher answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-14-ANSWER-KEY.md)
+- [Preliminary source and referral register](books/VOLUME-02/chapters/source-registers/CHAPTER-14-SOURCE-REGISTER.md)
+- [Contemporary Questions Map SVG](books/VOLUME-02/chapters/visuals/CHAPTER-14-CONTEMPORARY-QUESTIONS-MAP.svg)
+- [FAQ Curation Template SVG](books/VOLUME-02/chapters/visuals/CHAPTER-14-FAQ-CURATION-TEMPLATE.svg)
+- [Volume II chapter index](books/VOLUME-02/chapters/README.md)
+
