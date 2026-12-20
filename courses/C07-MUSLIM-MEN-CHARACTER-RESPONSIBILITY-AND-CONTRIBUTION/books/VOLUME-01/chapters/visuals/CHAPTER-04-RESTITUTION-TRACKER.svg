@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">تلافی اور حق کی ادائیگی کا منصوبہ — Restitution Tracker</title>
+  <desc id="desc">An Urdu-first private planning sheet for repairing a wrong or fulfilling an outstanding obligation. It includes steps to identify the affected right, stop further harm, seek safe advice, agree on a realistic remedy and review progress. It warns not to disclose sensitive details or make unsafe contact.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f3ed}.sheet{fill:#fff;stroke:#d7d1c5;stroke-width:2}.dark{fill:#203c37}
+      .title{font:700 35px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#fff}
+      .sub{font:18px 'Noto Sans Arabic',sans-serif;fill:#e4eee8}
+      .h{font:700 23px 'Noto Sans Arabic',sans-serif;fill:#203c37}
+      .t{font:18px 'Noto Sans Arabic',sans-serif;fill:#27342f}
+      .small{font:15px 'Noto Sans Arabic',sans-serif;fill:#56635e}
+      .card{fill:#fbfaf6;stroke:#ded9cf;stroke-width:1.5}
+      .num{fill:#dce9e0;stroke:#a5bcae;stroke-width:1.5}
+      .numtext{font:700 19px sans-serif;fill:#203c37}
+      .warn{fill:#f5eee2;stroke:#d8c8a8;stroke-width:1.5}
+      .line{stroke:#bdc5bf;stroke-width:1.4}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="900"/>
+  <rect class="sheet" x="26" y="24" width="1148" height="852" rx="20"/>
+  <rect class="dark" x="26" y="24" width="1148" height="122" rx="20"/>
+  <text class="title" x="1138" y="78" text-anchor="end">تلافی اور حق کی ادائیگی کا منصوبہ</text>
+  <text class="sub" x="1138" y="116" text-anchor="end">حق تسلیم کریں، محفوظ قدم اٹھائیں، اور مستقل اصلاح کریں</text>
+
+  <text class="h" x="1138" y="192" text-anchor="end">اصلاح کے پانچ مراحل</text>
+
+  <g>
+    <rect class="card" x="62" y="220" width="1076" height="86" rx="12"/>
+    <circle class="num" cx="1090" cy="263" r="25"/>
+    <text class="numtext" x="1090" y="270" text-anchor="middle">1</text>
+    <text class="h" x="1045" y="255" text-anchor="end">متاثرہ حق پہچانیں</text>
+    <text class="small" x="1045" y="282" text-anchor="end">کیا رقم، چیز، وقت، وعدہ یا معلومات متاثر ہوئی؟</text>
+
+    <rect class="card" x="62" y="320" width="1076" height="86" rx="12"/>
+    <circle class="num" cx="1090" cy="363" r="25"/>
+    <text class="numtext" x="1090" y="370" text-anchor="middle">2</text>
+    <text class="h" x="1045" y="355" text-anchor="end">مزید نقصان روکیں</text>
+    <text class="small" x="1045" y="382" text-anchor="end">غلطی جاری ہو تو اسے روکیں اور درست ریکارڈ محفوظ کریں۔</text>
+
+    <rect class="card" x="62" y="420" width="1076" height="86" rx="12"/>
+    <circle class="num" cx="1090" cy="463" r="25"/>
+    <text class="numtext" x="1090" y="470" text-anchor="middle">3</text>
+    <text class="h" x="1045" y="455" text-anchor="end">محفوظ رہنمائی لیں</text>
+    <text class="small" x="1045" y="482" text-anchor="end">ضرورت پر ذمہ دار بالغ، مستند عالم، وکیل یا متعلقہ ماہر سے مشورہ کریں۔</text>
+
+    <rect class="card" x="62" y="520" width="1076" height="86" rx="12"/>
+    <circle class="num" cx="1090" cy="563" r="25"/>
+    <text class="numtext" x="1090" y="570" text-anchor="middle">4</text>
+    <text class="h" x="1045" y="555" text-anchor="end">حقیقت پسندانہ تلافی طے کریں</text>
+    <text class="small" x="1045" y="582" text-anchor="end">واپسی، مرمت، درستگی یا ادائیگی کا مناسب طریقہ اور تاریخ طے کریں۔</text>
+
+    <rect class="card" x="62" y="620" width="1076" height="86" rx="12"/>
+    <circle class="num" cx="1090" cy="663" r="25"/>
+    <text class="numtext" x="1090" y="670" text-anchor="middle">5</text>
+    <text class="h" x="1045" y="655" text-anchor="end">عمل اور جائزہ</text>
+    <text class="small" x="1045" y="682" text-anchor="end">ہر قدم درج کریں؛ رکاوٹ آئے تو بروقت اطلاع اور نیا منصوبہ بنائیں۔</text>
+  </g>
+
+  <rect class="warn" x="62" y="728" width="1076" height="104" rx="14"/>
+  <text class="h" x="1100" y="765" text-anchor="end">حفاظت اور رازداری</text>
+  <text class="small" x="1100" y="794" text-anchor="end">یہ نجی ریکارڈ ہے۔ حساس نام، شناخت یا مالی تفصیل عام نہ کریں؛ غیر محفوظ رابطہ یا سامنا لازم نہیں۔</text>
+  <text class="small" x="600" y="860" text-anchor="middle">کسی کی معافی یا فوری اعتماد کا مطالبہ نہ کریں؛ اعتماد وقت اور مستقل عمل سے بنتا ہے۔</text>
+</svg>
