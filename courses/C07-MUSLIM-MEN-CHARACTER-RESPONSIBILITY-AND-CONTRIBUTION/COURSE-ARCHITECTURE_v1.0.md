@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13+
 - **Prerequisites:** A02, B01 and B05
 - **Primary discipline:** Islamic male education and family ethics
-- **Course status:** Initial draft production — Chapters 01–02 packages committed; 2/13 chapters; review pending
+- **Course status:** Initial draft production — Chapters 01–03 packages committed; 3/13 chapters; review pending
 
 ## Course Description
 
@@ -51,15 +51,17 @@ allocation is a new editorial proposal (decision D-03).
 
 | Measure | Current status |
 |---|---:|
-| Initial Urdu-first chapter packages | 2/13 |
-| Original planned SVG visuals | 4/26 |
-| Source registers created | 2/13 |
+| Initial Urdu-first chapter packages | 3/13 |
+| Original planned SVG visuals | 6/26 |
+| Source registers created | 3/13 |
 | Human scholarly / educational / safeguarding / language / editorial reviews | Pending |
 | Publication approval | None |
 
 **Chapter 01 — What Does It Mean to Be a Muslim Man?** has an initial five-file package: manuscript, separate teacher answer key, preliminary source register and two original SVG visuals. All religious source entries remain unverified or awaiting specialist review; selected print-edition collation and all human review gates remain open. This status does not approve the proposed D-03 volume allocation or D-04 parts grouping.
 
 **Chapter 02 — Faith, Accountability and Self-Discipline** now also has an initial five-file package: Urdu-first manuscript, separate teacher answer key, preliminary source register, Five Daily Anchors SVG and Morning Routine Card SVG. The chapter distinguishes obligatory prayer from personal routine habits, treats weekly review as a non-ritual planning exercise, and keeps all source entries unverified pending print-edition collation and specialist review.
+
+**Chapter 03 — Strength With Mercy and Humility** now also has an initial five-file package: Urdu-first manuscript, separate teacher answer key, preliminary source register, Strength-Mercy Matrix SVG and Service Opportunities List SVG. The manuscript joins mercy with justice, service and humility; it treats physical training as an individualised health practice, not a universal religious fitness requirement. Protection is framed as safe and lawful support rather than vigilantism. All religious source entries remain unverified pending print-edition collation and qualified review.
 
 ## Source and Reference Requirements
 
