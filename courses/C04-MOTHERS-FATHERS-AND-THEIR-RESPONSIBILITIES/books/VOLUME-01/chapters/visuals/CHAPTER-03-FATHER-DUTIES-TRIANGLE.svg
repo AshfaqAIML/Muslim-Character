@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="940" viewBox="0 0 1440 940" role="img" aria-labelledby="title desc">
+  <title id="title">باپ کی تین بنیادی ذمہ داریاں</title>
+  <desc id="desc">ایک مثلث کے تین کونوں میں باپ کی ذمہ داریاں دکھائی گئی ہیں: استطاعت کے مطابق کفالت، جسمانی اور جذباتی حفاظت، اور دینی و اخلاقی رہنمائی۔ مرکز میں بچے کی عزت اور بھلائی ہے۔ نیچے واضح کیا گیا ہے کہ یہ ذمہ داریاں ماں اور دوسرے محفوظ نگہداشت کنندگان کے کردار کو ختم نہیں کرتیں۔</desc>
+  <rect width="1440" height="940" fill="#f6f4ed"/>
+  <rect x="48" y="42" width="1344" height="856" rx="30" fill="#ffffff" stroke="#29485a" stroke-width="3"/>
+  <text x="720" y="112" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="44" font-weight="700" fill="#173447">باپ کی تین بنیادی ذمہ داریاں</text>
+  <text x="720" y="158" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="22" fill="#49606d">کفالت، حفاظت اور رہنمائی — باہمی احترام کے ساتھ</text>
+  <polygon points="720,225 365,690 1075,690" fill="#f6f8f8" stroke="#6b8793" stroke-width="7" stroke-linejoin="round"/>
+  <g>
+    <rect x="535" y="190" width="370" height="155" rx="22" fill="#e8f0f2" stroke="#446577" stroke-width="3"/>
+    <circle cx="720" cy="222" r="22" fill="#446577"/>
+    <text x="720" y="231" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#ffffff">1</text>
+    <text x="720" y="278" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="34" font-weight="700" fill="#173447">کفالت</text>
+    <text x="720" y="318" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="20" fill="#324c5a">استطاعت، دیانت اور ضروریات</text>
+  </g>
+  <g>
+    <rect x="185" y="575" width="420" height="145" rx="22" fill="#edf1e8" stroke="#58704f" stroke-width="3"/>
+    <circle cx="235" cy="610" r="22" fill="#58704f"/>
+    <text x="235" y="619" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#ffffff">2</text>
+    <text x="395" y="632" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="34" font-weight="700" fill="#243d2a">حفاظت</text>
+    <text x="395" y="675" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="20" fill="#40553f">جسمانی اور جذباتی تحفظ</text>
+  </g>
+  <g>
+    <rect x="835" y="575" width="420" height="145" rx="22" fill="#f5eee3" stroke="#927044" stroke-width="3"/>
+    <circle cx="885" cy="610" r="22" fill="#927044"/>
+    <text x="885" y="619" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#ffffff">3</text>
+    <text x="1045" y="632" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="34" font-weight="700" fill="#594321">رہنمائی</text>
+    <text x="1045" y="675" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="20" fill="#66543c">تعلیم، اخلاق اور اچھی مثال</text>
+  </g>
+  <circle cx="720" cy="500" r="112" fill="#173f50" stroke="#102d3a" stroke-width="4"/>
+  <text x="720" y="480" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="32" font-weight="700" fill="#ffffff">بچے کی بھلائی</text>
+  <text x="720" y="524" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#e4edf0">عزت، حفاظت اور ترقی</text>
+  <rect x="145" y="770" width="1150" height="80" rx="18" fill="#173447"/>
+  <text x="720" y="820" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="25" font-weight="700" fill="#ffffff">یہ ذمہ داریاں ماں اور دوسرے محفوظ نگہداشت کنندگان کی شرکت کے ساتھ ادا ہو سکتی ہیں۔</text>
+  <text x="720" y="875" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="19" fill="#526874">باپ ہونا صرف مالی کفالت نہیں؛ اس میں وقت، نگہداشت اور جواب دہی بھی شامل ہیں۔</text>
+</svg>
