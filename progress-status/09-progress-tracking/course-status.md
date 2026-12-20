@@ -182,7 +182,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | C02 — Married Life and Responsibilities | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C03 — Parenting | 3 | No manuscript workspace found | 0 / planned | Planned |
 | C04 — Motherhood and Fatherhood | 1 | Chapters 01–12 manuscripts, separate teacher keys, preliminary source registers and 24 original SVG visuals committed | 12 / 12 | Initial drafts — review pending |
-| C05 — Childhood and Adolescent Tarbiyah | 1 | Chapters 01–11 Urdu-first manuscripts, separate teacher keys, preliminary source registers and 22 original SVG visuals committed | 11 / 12 | Initial drafts — review pending |
+| C05 — Childhood and Adolescent Tarbiyah | 1 | Chapters 01–12 Urdu-first manuscripts, separate teacher keys, preliminary source registers and 24 original SVG visuals committed | 12 / 12 | Initial drafts — review pending |
 | C06 — Muslim Women | 2 | No manuscript workspace found | 0 / planned | Planned |
 | C07 — Muslim Men | 1 | No manuscript workspace found | 0 / planned | Planned |
 
@@ -1380,7 +1380,7 @@ The package preserves the exact three-topic outline: (1) online risks across con
 
 All religious/Tafsir, digital safety, educational, safeguarding, India/J&K legal, clinical/gaming, Urdu/Arabic, editorial and accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, educational, safeguarding or publication approval is implied.
 
-**Next C05 task:** Chapter 12 — *Safeguarding and Responding to Abuse*. Re-open its exact approved outline, C05 architecture, source verification policy, editorial guide and safeguarding policy before drafting.
+**Next C05 phase:** Full source collation and qualified legal, safeguarding, scholarly, educational, clinical, Urdu/Arabic, editorial and accessibility reviews; resolve D-03/D-04 and all production gates before publication.
 
 
 ### C05 — Chapter 10 initial editorial package committed — 20 December 2026
@@ -1419,3 +1419,22 @@ The package follows the approved three-topic structure: (1) staged autonomy, sup
 All scholarly, educational/developmental, financial-literacy, health, food-safety, disability/accessibility, safeguarding, India/J&K legal/administrative, Urdu/Arabic, editorial and SVG accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, financial, legal, educational, safeguarding or publication approval is implied.
 
 **Next C05 task:** Chapter 12 — *Safeguarding and Responding to Abuse*. Re-open its exact approved outline, C05 architecture, source verification policy, editorial guide and safeguarding policy before drafting.
+
+
+### C05 — Chapter 12 initial editorial package committed — 20 December 2026
+
+Chapter 12 — *Safeguarding and Responding to Abuse* — now has an initial five-file Urdu-first package on \`main\`: manuscript, separate teacher answer key, preliminary source register, Signs Poster (Parent Version) SVG and Response Protocol Card SVG. C05 initial drafting progress is **12/12 chapter packages and 24/24 planned SVG visuals**. All twelve C05 chapters now have initial editorial packages; this is not publication clearance.
+
+The package follows the approved three-topic structure: (1) the duty of protection at home, mosque, school and institutions; (2) non-specific indicators, grooming patterns, gifts/secrecy and online grooming; and (3) the first response to disclosure, medical and police reporting, and recovery support. The practical application is to learn the response protocol and keep the national child-protection numbers accessible.
+
+**Legal and age qualifications:** C05 serves ages 13–25. POCSO's definition of child is under 18; do not apply its child-specific reporting route automatically to learners aged 18–25. For suspected POCSO offences involving children under 18, Section 19 reporting is to the SJPU or local police; internal institutional handling is not a substitute. 112 is the nationwide emergency number; 1098 is the child helpline under Mission Vatsalya, integrated with ERSS-112. NCPCR POCSO e-Box and the J&K/Ladakh complaint portal are additional child-rights routes, not emergency services or substitutes for statutory police reporting. Recheck all local and national pathways before publication and use.
+
+**Safeguarding qualifications:** Indicators are non-specific and must not be treated as proof or diagnosis. Grooming is described only as a high-level pattern; no graphic or operational detail is included. A disclosure response requires calm listening, reassurance, truthful explanation of confidentiality limits, immediate safety assessment and appropriate reporting. Teachers/parents must not interrogate, repeat the interview, confront the alleged person, investigate or mediate. Medical/forensic processes are for qualified professionals and competent authorities. No personal disclosure is required; no child sexual imagery is copied or circulated.
+
+**Cross-course boundaries:** C05 Chapter 06 owns personal privacy and boundaries; Chapter 09 owns general digital risk and family digital protection; Chapter 12 owns the detailed safeguarding and responding/reporting layer. Chapter 12 is not a clinical protocol, full institution-specific SOP or legal manual.
+
+**Source qualifications:** POCSO Act 2012 and its current section locators, POCSO Rules 2020, NCPCR guidance and complaint routes, MWCD Child Helpline 1098, MHA ERSS 112, WHO clinical guidance and UNICEF safeguarding resources are listed in the preliminary source register. Qur'anic and general Hadith leads remain UNVERIFIED pending selected printed Mushaf/translation, tafsir/sharh, exact source checks and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review.
+
+All legal, safeguarding, medical/clinical, trauma-informed, educational, scholarly, India/J&K service, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No legal, clinical, scholarly, institutional, educational or publication approval is implied.
+
+**Next C05 phase:** Full source collation and qualified legal, safeguarding, scholarly, educational, clinical, Urdu/Arabic, editorial and accessibility reviews; resolve D-03/D-04 and all production gates before publication.
