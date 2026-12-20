@@ -1,3 +1,23 @@
+### C07 — Chapter 13 initial editorial package — 20 December 2026
+
+## Chapter 13 production record — 20 December 2026
+
+Chapter 13 — *Lifelong Learning and Spiritual Development* — now has an initial five-file Urdu-first editorial package in the proposed Volume I workspace: manuscript, separate teacher answer key, preliminary source and verification register, Five-Year Growth Plan Template SVG and Legacy Project Starter SVG. C07 now has **13/13 initial chapter packages, 13/13 source registers and 26/26 planned SVG visuals**. All thirteen chapters have initial draft packages; this is not scholarly approval or publication clearance.
+
+The package follows the approved three-topic scope: (1) the growing man — continuing learning, changing life seasons and sharing experience responsibly; (2) the learning plan — a flexible five-year Islamic and practical study framework, skills/health maintenance and a sustainable reading life; and (3) the legacy question — beneficial knowledge, carefully considered sadaqah jariyah projects and the course's closing du'a. The practical activity is a five-year growth plan and the beginning of one appropriate legacy project; a fictional or institution-supervised plan is an acceptable alternative.
+
+**Hadith attribution qualification:** the familiar “Seek knowledge from the cradle to the grave” maxim is not attributed to the Prophet ﷺ. Hanafi-oriented research leads describe it as a saying rather than an established Prophetic Hadith; the precise bibliographic details of Shaykh 'Abd al-Fattah Abu Ghuddah's *Qimat al-Zaman 'inda al-'Ulama* still require print-edition/page collation. The manuscript instead identifies separate research locators: Sahih Muslim 2699a (seeking knowledge and gatherings for Qur'an learning), Sahih al-Bukhari 5027 (learning and teaching Qur'an), and Sahih Muslim 1631 (ongoing charity, beneficial knowledge and a righteous child who prays for the deceased). No Arabic Hadith wording is quoted.
+
+**Source qualifications:** Qur'anic locators include 20:114, 39:9, 3:190–191, 16:43, 29:69, 58:11 and 96:1–5. All Qur'anic and Hadith locators remain UNVERIFIED pending selected printed Mushaf/translation, tafsir, Hadith editions/numbering, commentary and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. Online locators and the attribution research for the popular maxim are discovery leads only.
+
+**Educational, health and legacy boundaries:** the five-year plan is an adaptable educational framework, not a fixed or obligatory religious syllabus and not a promise of scholarly qualification. Fitness language is non-clinical and provides no universal exercise prescription. Life stages are not assigned rigid ages. A legacy idea does not automatically establish a valid waqf, sadaqah jariyah or guaranteed reward; real projects require verified need, permission, transparent resources, maintenance, privacy/safeguarding and relevant scholarly/legal guidance. Mentoring remains institution-led and safeguarded. The final Urdu du'a is explicitly an original educational supplication, not a quotation from the Qur'an or Hadith.
+
+All scholarly, Hadith attribution, educational, health-language, safeguarding, charitable/legal, Urdu/Arabic, editorial and accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, medical, educational, safeguarding or publication approval is implied.
+
+**C07 initial package drafting:** all 13/13 chapter packages and 26/26 SVG visuals are now committed. The next phase is full printed-source collation, correction where needed, qualified specialist reviews, educational and safeguarding review, Urdu/Arabic proofreading, SVG/document accessibility testing, and owner decisions D-03/D-04 before any publication release.
+
+---
+
 ### C07 — Chapter 12 initial editorial package — 20 December 2026
 
 ## Chapter 12 production record — 20 December 2026
