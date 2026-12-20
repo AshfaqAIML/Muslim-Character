@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+<title id="title">دباؤ کے سامنے انکار — عملی منظرنامے</title>
+<desc id="desc">چار غیر تصویری تربیتی کارڈ جن میں پارٹی کے دباؤ، نشہ آور چیز کی پیشکش، نامناسب تعلق یا خفیہ ملاقات کے دباؤ، اور bullying یا دھوکے سے انکار کے مختصر جملے اور محفوظ مدد کے اقدامات درج ہیں۔</desc>
+<defs><style>
+.bg{fill:#f6f8fb}.h{font-family:Arial,sans-serif;font-size:42px;font-weight:700;fill:#1b2e45}.sub{font-family:Arial,sans-serif;font-size:21px;fill:#4d627a}
+.card{fill:#fff;stroke:#8a9bad;stroke-width:2}.blue{fill:#edf4fb;stroke:#547a9f;stroke-width:2}.green{fill:#eef6ef;stroke:#6a8a70;stroke-width:2}.gold{fill:#fbf4e6;stroke:#9e813f;stroke-width:2}.rose{fill:#faeff1;stroke:#a36f7c;stroke-width:2}
+.head{font-family:Arial,sans-serif;font-size:28px;font-weight:700;fill:#263c55}.body{font-family:Arial,sans-serif;font-size:22px;fill:#3c5269}.small{font-family:Arial,sans-serif;font-size:18px;fill:#53677d}.tag{font-family:Arial,sans-serif;font-size:19px;font-weight:700;fill:#29465f}
+</style></defs>
+<rect class="bg" width="1600" height="1200"/>
+<text class="h" x="800" y="70" text-anchor="middle">دباؤ کے سامنے انکار</text>
+<text class="sub" x="800" y="116" text-anchor="middle">مختصر جواب • محفوظ فاصلہ • قابلِ اعتماد مدد</text>
+
+<rect class="blue" x="70" y="165" width="700" height="350" rx="24"/>
+<text class="head" x="420" y="220" text-anchor="middle">۱ — پارٹی یا gathering کا دباؤ</text>
+<text class="body" x="420" y="290" text-anchor="middle">“نہیں، یہ میرے لیے مناسب نہیں۔</text>
+<text class="body" x="420" y="330" text-anchor="middle">میں اب واپس جارہا/رہی ہوں۔”</text>
+<line x1="140" y1="365" x2="700" y2="365" stroke="#9aabba" stroke-width="1.5"/>
+<text class="tag" x="420" y="410" text-anchor="middle">اگلا قدم</text>
+<text class="small" x="420" y="450" text-anchor="middle">محفوظ بالغ کو بتائیں، رابطہ کریں اور</text>
+<text class="small" x="420" y="480" text-anchor="middle">پہلے سے طے شدہ سواری لیں۔</text>
+
+<rect class="rose" x="830" y="165" width="700" height="350" rx="24"/>
+<text class="head" x="1180" y="220" text-anchor="middle">۲ — نشہ آور چیز کی پیشکش</text>
+<text class="body" x="1180" y="290" text-anchor="middle">“نہیں، میں یہ استعمال نہیں کرتا/کرتی۔</text>
+<text class="body" x="1180" y="330" text-anchor="middle">دوبارہ پیش نہ کریں۔”</text>
+<line x1="900" y1="365" x2="1460" y2="365" stroke="#b79aa1" stroke-width="1.5"/>
+<text class="tag" x="1180" y="410" text-anchor="middle">اگلا قدم</text>
+<text class="small" x="1180" y="450" text-anchor="middle">محفوظ جگہ جائیں؛ قابلِ اعتماد بالغ</text>
+<text class="small" x="1180" y="480" text-anchor="middle">یا گھر سے رابطہ کریں۔</text>
+
+<rect class="gold" x="70" y="565" width="700" height="350" rx="24"/>
+<text class="head" x="420" y="620" text-anchor="middle">۳ — تعلق یا خفیہ ملاقات کا دباؤ</text>
+<text class="body" x="420" y="690" text-anchor="middle">“میں اس بات کے لیے رضامند نہیں ہوں۔</text>
+<text class="body" x="420" y="730" text-anchor="middle">مجھ پر دباؤ نہ ڈالیں۔”</text>
+<line x1="140" y1="765" x2="700" y2="765" stroke="#b9a77d" stroke-width="1.5"/>
+<text class="tag" x="420" y="810" text-anchor="middle">اگلا قدم</text>
+<text class="small" x="420" y="850" text-anchor="middle">گفتگو ختم کریں، محفوظ شخص کو بتائیں؛</text>
+<text class="small" x="420" y="880" text-anchor="middle">خطرے میں اکیلے سامنا نہ کریں۔</text>
+
+<rect class="green" x="830" y="565" width="700" height="350" rx="24"/>
+<text class="head" x="1180" y="620" text-anchor="middle">۴ — جھوٹ، bullying یا خطرناک challenge</text>
+<text class="body" x="1180" y="690" text-anchor="middle">“میں کسی کو نقصان پہنچانے یا</text>
+<text class="body" x="1180" y="730" text-anchor="middle">ذلیل کرنے میں شامل نہیں ہوں گا/گی۔”</text>
+<line x1="900" y1="765" x2="1460" y2="765" stroke="#8eaa92" stroke-width="1.5"/>
+<text class="tag" x="1180" y="810" text-anchor="middle">اگلا قدم</text>
+<text class="small" x="1180" y="850" text-anchor="middle">فاصلہ اختیار کریں اور ذمہ دار</text>
+<text class="small" x="1180" y="880" text-anchor="middle">بالغ/استاد سے مدد لیں۔</text>
+
+<rect class="card" x="70" y="970" width="1460" height="150" rx="22"/>
+<text class="head" x="800" y="1020" text-anchor="middle">یاد رکھنے کے چار قدم</text>
+<text class="body" x="800" y="1070" text-anchor="middle">واضح “نہیں” کہیں  •  محفوظ جگہ جائیں  •  گھر/code word استعمال کریں  •  ضرورت پر emergency مدد لیں</text>
+<text class="small" x="800" y="1150" text-anchor="middle">C05 Chapter 07 — Friendships and Peer Pressure | ابتدائی تعلیمی visual — review باقی</text>
+</svg>
