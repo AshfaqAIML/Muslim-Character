@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 8
 - **Target Learner:** 13–25 for learner edition; parent edition 18+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file Urdu-first editorial package committed 20 December 2026; human review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status:** The approved outline is now implemented in an initial five-file Urdu-first editorial draft package. Nothing on this page or in the package has been reviewed or approved by qualified scholars; religious references remain research leads pending verification and human review.
 
 ## Chapter Purpose
 
@@ -89,12 +89,15 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial draft committed; human revision pending
+- Preliminary source register: Created; printed-source collation not completed
+- Scholarly/Tafsir review: OPEN
+- Educational/developmental review: OPEN
+- Mental-health review: OPEN
+- Safeguarding review: OPEN
+- Urdu/Arabic proofing and editorial review: OPEN
+- SVG accessibility review: OPEN
+- Publication: NOT APPROVED
 
 ## Editorial Notes
 
@@ -102,3 +105,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Initial implementation record — 20 December 2026
+
+The initial five-file Urdu-first editorial package has been committed:
+
+- [Manuscript](../chapters/CHAPTER-08-IDENTITY-AND-SELF-RESPECT.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Identity Worlds Diagram SVG](../chapters/visuals/CHAPTER-08-IDENTITY-WORLDS-DIAGRAM.svg)
+- [Strengths Discovery Sheet SVG](../chapters/visuals/CHAPTER-08-STRENGTHS-DISCOVERY-SHEET.svg)
+
+Initial draft completed; printed-source verification, qualified Tafsir/scholarly review, educational/developmental review, mental-health and safeguarding review, Urdu/Arabic proofreading, SVG accessibility and publication approval remain OPEN. Qur'anic references are research locators only.
