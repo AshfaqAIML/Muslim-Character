@@ -1,3 +1,19 @@
+### C01 — Chapter 10 initial editorial package — 20 December 2026
+
+## Chapter 10 production record — 20 December 2026
+
+Chapter 10 — *Understanding Legal and Religious Responsibilities* — now has an initial five-file Urdu-first editorial package: manuscript, separate teacher answer key, preliminary source register, Mutual Rights and Responsibilities SVG, and Marriage Documents and Protection Checklist SVG. It follows the approved three-topic scope: balanced rights and duties (good treatment, companionship, maintenance/housing, ma'ruf and Qur'an 2:228 as a research lead); civil law alongside religious nikah (registration, wills, inheritance/next-of-kin concepts, and the distinction between mosque records and statutory certificates); and documents/protections (nikah-nama, mahr/conditions, proportionate financial disclosure, safe document handling and qualified support).
+
+Legal content uses an India/Jammu and Kashmir teaching example and is deliberately qualified. The manuscript identifies the Prohibition of Child Marriage Act, 2006 and the removal of the former J&K exclusion effective 31 October 2019; the Special Marriage Act, 1954; the J&K Revenue Department Marriage Certificate service/SOP; the Muslim Personal Law (Shariat) Application Act, 1937; and the J&K Muslim Marriages Registration Act, 1981. Crucially, the India Code text for the 1981 Act includes a commencement-by-Gazette provision and a footnote that it is yet to be enforced. The chapter does not claim that Act is currently in force without a later Gazette notification. The J&K government's described certificate service lists the Special Marriage Act, 1954 as its governing act; this is not generalised to every religious nikah. No inheritance shares, individual marriage-validity determinations or case-specific legal advice are given. Learners are warned not to share identity documents, passwords, PINs or OTPs in public or insecure places. Exercises may use fictional jurisdictions and do not require private disclosures.
+
+All Qur'anic, Hadith and classical fiqh leads remain UNVERIFIED. Current statutory amendments, Gazette commencement notices, local procedures, legal interpretation and application require qualified Jammu and Kashmir family-law review. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, Hadith, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal or publication approval is implied.
+
+C01 first-draft progress is **10/12 initial packages and 20/24 planned SVG visuals**.
+
+**Next C01 task:** Chapter 11 — *Preparing for Married Life*. Re-open its exact approved outline and all governing course, source, teaching, assessment and safeguarding documents before drafting.
+
+---
+
 ### C01 — Chapter 09 initial editorial package — 20 December 2026
 
 ## Chapter 09 production record — 20 December 2026
