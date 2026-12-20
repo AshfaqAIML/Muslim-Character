@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">خواتین کے اہم فقہی مسائل — Women's Fiqh Reference Card</title>
+<desc id="desc">An Urdu-first educational reference card that separates menstruation-related prayer and fasting rules, Quran-related questions, mosque and Tarawih questions, and Hajj questions. It is explicitly an introductory Hanafi learning aid, not a personal fatwa. Individual cases must be referred to qualified Ahl-e-Sunnat Hanafi scholars.</desc>
+<defs><style>
+.bg{fill:#f5f6f2}.panel{fill:#ffffff;stroke:#2d4352;stroke-width:3}.blue{fill:#e8eff2;stroke:#385767;stroke-width:2}.gold{fill:#f5ecd8;stroke:#82632d;stroke-width:2}.rose{fill:#f5e8e5;stroke:#874d43;stroke-width:2}.ink{fill:#192b37;font-family:Arial,sans-serif}.title{font-size:48px;font-weight:700}.subtitle{font-size:24px}.head{font-size:30px;font-weight:700}.body{font-size:24px}.small{font-size:20px}.muted{fill:#53636b}.rule{stroke:#b2bdc1;stroke-width:2}
+</style></defs>
+<rect class="bg" width="1600" height="1100"/>
+<text x="800" y="78" class="ink title" text-anchor="middle" direction="rtl">خواتین کے اہم فقہی مسائل</text>
+<text x="800" y="120" class="ink subtitle muted" text-anchor="middle">Women's Worship, Purification and Fiqh — Introductory Hanafi Reference</text>
+<rect x="95" y="175" width="680" height="330" rx="25" class="panel"/>
+<text x="720" y="230" class="ink head" text-anchor="end" direction="rtl">حیض، نماز اور روزہ</text>
+<text x="720" y="286" class="ink body" text-anchor="end" direction="rtl">• حیض میں فرض نماز ادا نہیں کی جاتی</text>
+<text x="720" y="333" class="ink body" text-anchor="end" direction="rtl">• ان نمازوں کی قضا نہیں</text>
+<text x="720" y="380" class="ink body" text-anchor="end" direction="rtl">• رمضان کے روزوں کی قضا لازم ہے</text>
+<text x="720" y="427" class="ink body" text-anchor="end" direction="rtl">• طہر ثابت ہونے کے بعد غسل</text>
+<text x="720" y="476" class="ink small muted" text-anchor="end" direction="rtl">پیچیدہ خون یا عادت کے مسائل مفتیہ سے پوچھیں</text>
+<rect x="825" y="175" width="680" height="330" rx="25" class="panel"/>
+<text x="1450" y="230" class="ink head" text-anchor="end" direction="rtl">قرآن، ذکر اور دعا</text>
+<text x="1450" y="286" class="ink body" text-anchor="end" direction="rtl">• تلاوت اور مصحف چھونے کے احکام الگ ہیں</text>
+<text x="1450" y="333" class="ink body" text-anchor="end" direction="rtl">• ذکر، درود اور دعا کی گنجائش</text>
+<text x="1450" y="380" class="ink body" text-anchor="end" direction="rtl">• قرآن سننا، خود تلاوت کرنا نہیں</text>
+<text x="1450" y="427" class="ink body" text-anchor="end" direction="rtl">• ڈیجیٹل اسکرین/ترجمہ کے سوالات الگ پوچھیں</text>
+<text x="1450" y="476" class="ink small muted" text-anchor="end" direction="rtl">معلمہ اور خاص صورتوں کے الگ احکام ہو سکتے ہیں</text>
+<rect x="95" y="545" width="680" height="310" rx="25" class="panel"/>
+<text x="720" y="600" class="ink head" text-anchor="end" direction="rtl">مسجد، جماعت اور تراویح</text>
+<text x="720" y="656" class="ink body" text-anchor="end" direction="rtl">• مسجد کی نماز اور دینی درس الگ سوال ہیں</text>
+<text x="720" y="703" class="ink body" text-anchor="end" direction="rtl">• حنفی رہنمائی میں گھر کی نماز افضل</text>
+<text x="720" y="750" class="ink body" text-anchor="end" direction="rtl">• تراویح ادا کریں؛ جماعتی صورت مفتی سے پوچھیں</text>
+<text x="720" y="800" class="ink small muted" text-anchor="end" direction="rtl">مقام، صف بندی اور انتظام کی تفصیل اہم ہے</text>
+<rect x="825" y="545" width="680" height="310" rx="25" class="panel"/>
+<text x="1450" y="600" class="ink head" text-anchor="end" direction="rtl">احرام اور حج</text>
+<text x="1450" y="656" class="ink body" text-anchor="end" direction="rtl">• حیض احرام کو خود بخود ختم نہیں کرتا</text>
+<text x="1450" y="703" class="ink body" text-anchor="end" direction="rtl">• دیگر مناسک ادا؛ طواف الگ مسئلہ</text>
+<text x="1450" y="750" class="ink body" text-anchor="end" direction="rtl">• طوافِ زیارت باقی ہو تو فوری مفتی سے رابطہ</text>
+<text x="1450" y="800" class="ink small muted" text-anchor="end" direction="rtl">طوافِ وداع اور طوافِ زیارت کو خلط نہ کریں</text>
+<rect x="95" y="895" width="1410" height="120" rx="22" class="rose"/>
+<text x="800" y="940" class="ink head" text-anchor="middle" direction="rtl">اہم تنبیہ</text>
+<text x="800" y="980" class="ink body" text-anchor="middle" direction="rtl">یہ ابتدائی تعلیمی خلاصہ ہے، ذاتی فتویٰ نہیں۔ حیض، استحاضہ، قضا یا حج کے پیچیدہ مسئلے میں مستند حنفی مفتیہ/مفتی سے رجوع کریں۔</text>
+<text x="800" y="1065" class="ink small muted" text-anchor="middle">C06 · Chapter 08 · Women's Fiqh Reference Card · Initial educational draft</text>
+</svg>
