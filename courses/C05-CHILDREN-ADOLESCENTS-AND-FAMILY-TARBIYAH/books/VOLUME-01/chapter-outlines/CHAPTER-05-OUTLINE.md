@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 5
 - **Target Learner:** 13–25 for learner edition; parent edition 18+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file editorial package drafted — 20 December 2026; human review pending.
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial editorial package committed.** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals are linked below. Nothing has been reviewed or approved by qualified scholars; all religious leads remain UNVERIFIED and human review gates remain open.
 
 ## Chapter Purpose
 
@@ -89,12 +89,15 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first draft committed — [manuscript](../chapters/CHAPTER-05-PERSONAL-HYGIENE-AND-TAHARAH.md)
+- Separate teacher answer key: Initial draft committed — [answer key](../chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- Preliminary source register: Committed — [source register](../chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md); religious leads UNVERIFIED
+- Visuals: Two original accessible SVG drafts committed — Puberty Taharah Card and Personal Hygiene Checklist
+- Printed-source collation and qualified Hanafi/Barelvi scholarly review: Not started
+- Medical/adolescent-health and school-hygiene review: Not started
+- Safeguarding, educational and family-education review: Not started
+- Editorial and accessibility review: Not started
+- Publication: Not approved
 
 ## Editorial Notes
 
@@ -102,3 +105,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Implementation files — 20 December 2026
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-05-PERSONAL-HYGIENE-AND-TAHARAH.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Puberty Taharah Card SVG](books/VOLUME-01/chapters/visuals/CHAPTER-05-PUBERTY-TAHARAH-CARD.svg)
+- [Personal Hygiene Checklist SVG](books/VOLUME-01/chapters/visuals/CHAPTER-05-PERSONAL-HYGIENE-CHECKLIST.svg)
+
+The manuscript distinguishes everyday body hygiene from ritual purity; introduces the common Hanafi ghusl faraid and wudu maintenance at a high level; and treats hayd, nifas, istihadah and other personal cases as specialist questions, not a simple calendar chart. It includes daily and menstrual hygiene, mosque/gym essentials, safe product care, privacy, and a private home/school checklist. All fiqh leads remain UNVERIFIED pending the selected printed project editions and qualified scholar review.
