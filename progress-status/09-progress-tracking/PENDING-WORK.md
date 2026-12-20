@@ -811,3 +811,21 @@ Religious research leads include Qur'an 66:6, 17:23–24, 31:13–19 and 24:58�
 Paediatric/emergency-care, child-development, digital-safety, legal, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open. Abuse or imminent danger requires protective action and appropriate local referral/reporting. No learner should be pressured to disclose private experiences. No scholarly, clinical, legal, safeguarding-policy or publication approval is implied.
 
 **Next C03 task:** Chapter 13 — *Parenting Through Adolescence*. Re-open its exact approved outline and course/source/assessment/safeguarding documents before drafting.
+
+
+## C03 — Chapter 13 review and source-verification work — 20 December 2026
+
+Initial five-file Urdu-first package committed for *Parenting Through Adolescence*. Before review or publication:
+
+- Verify Qur'an 17:23–24, 25:74, 31:13–19, 46:15 and 66:6 (and any further passage retained) against the approved printed Mushaf, Kanz-ul-Iman/approved Urdu translation and relevant tafsir. Record full context, translator/edition and precise claim-fit. Do not use 17:23–24 to silence a young person's safety concerns or use 46:15 to create an age-based legal rule.
+- No specific Hadith text is presently quoted. Decide whether a specific report is needed; if so, collate it from the selected printed collection, including full Arabic, narrator, chain, kitab/bab, edition-specific numbering, grading, commentary and intended claim. Do not add an unverified narration for decorative authority.
+- Obtain written qualified Sunni Hanafi/Ahl-e-Sunnat review of parental rights and duties, spiritual fluctuation, religious questioning, and any passage that may imply a fiqh rule about puberty, taklif or worship. The chapter's educational ages 13–17 do not determine religious puberty or legal capacity.
+- Review WHO adolescent development Q&A (19 October 2020), WHO adolescent mental health fact sheet (1 September 2025), National Academies *The Promise of Adolescence* (May 2019), NIMH *The Teen Brain: 7 Things to Know*, UNICEF *Parenting of Adolescents: Programming Guidance* (February 2021, pp. 25–28), UNICEF India parent guidance (1 June 2022) and AAP boundary-setting material. Record publication/version dates, full references, evidence limits and regional applicability. These are health/education sources, not religious authorities.
+- Correct all deterministic or simplistic brain claims. Do not say that teens cannot reason, that every adolescent takes risks, or that one universal age marks completion of development. Explain individual variation, learning and environmental effects.
+- Obtain adolescent-development/clinical review of the spiritual-fluctuation section, changes in sleep/mood/appetite/functioning, and help-seeking language. Make clear that mental-health conditions are not evidence of weak faith and that persistent distress or self-harm concern needs appropriate professional support. Add local referral routes only after verifying their current availability.
+- Obtain safeguarding review of negotiated boundaries, privacy, family conflict, mentors, digital context and unsafe caregivers. A mentor must not create secrecy, dependency or an unsupervised unsafe relationship. Do not recommend reconciliation/mediation where coercion or abuse makes it unsafe.
+- Review the written agreement for accessible language, disability/neurodiversity, low literacy, family diversity, variable finances and different levels of access to devices/transport. Ensure that the form is a learning aid, not a legal contract or a blanket list of fiqh obligations.
+- Preserve scope boundaries: C05 Chapter 07 owns peer-pressure/refusal training; C05 Chapter 09 owns detailed digital risks; C05 Chapter 10 owns the learner-facing emotional-communication treatment; C05 Chapter 11 owns adult-transition/life-skills launch; C05 Chapter 12 owns safeguarding and reporting detail.
+- Complete Urdu/Arabic proofreading, RTL layout tests, SVG accessibility/contrast checks, educational review and editorial review. Keep D-03 and D-04 open until curriculum-owner decisions.
+
+All religious entries remain **UNVERIFIED**. No Hadith grading, fiqh ruling, clinical diagnosis, safeguarding approval, scholarly approval or publication status may be represented as verified without documented human review.
