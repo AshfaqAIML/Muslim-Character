@@ -2,24 +2,27 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C07
 
-This is the C07 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This C07 workspace contains the course architecture, volume specification and chapter
+outlines. **Chapter 01 now has an initial five-file Urdu-first editorial package**; the
+remaining twelve chapters are not yet drafted. The package is an initial draft only:
+source collation and scholarly, educational, safeguarding, language, editorial and
+accessibility reviews remain pending. Nothing is publication-approved.
 
 ## Documents
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
-- Volume specifications and chapter outlines:
-
 - [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (13 chapter outlines)
+- [Chapter 01 manuscript — What Does It Mean to Be a Muslim Man?](books/VOLUME-01/chapters/CHAPTER-01-WHAT-DOES-IT-MEAN-TO-BE-A-MUSLIM-MAN.md)
+- [Chapter 01 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Chapter 01 source and verification register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Chapter 01 visuals](books/VOLUME-01/chapters/visuals/)
 
 ## Quick facts
 
 - Core textbook: *The Muslim Man: Faith, Character, Responsibility and Service*
 - Planned volumes: 1 · Planned chapters: 13
 - Target age: 13+ · Prerequisites: A02, B01 and B05
-- Status: **Planned — architecture and outlines only**
+- Status: **Chapter 01 initial package committed — 1/13; source collation and reviews pending**
 
 ## How to write a chapter here
 
