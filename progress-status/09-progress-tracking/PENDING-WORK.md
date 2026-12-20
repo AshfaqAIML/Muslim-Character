@@ -1,3 +1,13 @@
+### C01 — Chapter 06 initial editorial package — 20 December 2026
+
+Chapter 06 — *Mahr and Financial Responsibilities* — now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register and two original accessible SVG visuals (Mahr Explainer Card; Wedding and First-Year Budget Template). C01 first-draft progress is **6/12 initial packages and 12/24 planned SVG visuals**. The approved three-topic scope is preserved: mahr as the wife's right (including prompt and deferred portions); financial responsibilities (nafaqah, the wife's separate property and earnings, and cooperative arrangements without injustice); and responsible wedding/first-year household budgeting. No fixed mahr minimum/maximum, universal maintenance amount or individual legal/fiqh ruling is asserted. Popular simplicity-related hadith slogans are not quoted as authenticated.
+
+All religious leads remain **UNVERIFIED** pending printed-source collation, exact Hadith identification and grading, tafsir/sharh and qualified Hanafi/Ahl-e-Sunnat review. Current Indian/Jammu and Kashmir legal claims and any financial/legal advice require appropriately qualified local review. Educational, safeguarding, Urdu/Arabic, editorial and accessibility gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly or publication approval is implied.
+
+**Next C01 task:** Chapter 07 — *Expectations and Communication*. Re-open its exact approved outline and the governing course/source/safeguarding documents before drafting.
+
+---
+
 ### C01 — Chapter 05 initial editorial package — 20 December 2026
 
 Chapter 05 — *Consent and the Marriage Contract* — now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register and two original accessible SVG visuals (Contract Anatomy Diagram; fictional Sample Nikah Certificate). C01 first-draft progress is **5/12 initial packages and 10/24 planned SVG visuals**. The package preserves the approved topics: free and informed consent; the distinction between silence and coercion; Hanafi contract concepts including ijab, qabul, witnesses, wali, khutbah, announcement and written conditions; and safe, supported responses to coercion. It does not issue a ruling on the validity of an individual contract. The certificate visual is fictional and not an official or legally valid form.
