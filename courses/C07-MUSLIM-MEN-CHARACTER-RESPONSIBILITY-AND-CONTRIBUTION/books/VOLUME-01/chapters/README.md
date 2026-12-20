@@ -1,0 +1,36 @@
+# C07 — Volume I Chapter Manuscripts
+
+**Book:** The Muslim Man: Faith, Character, Responsibility and Service  
+**Course:** Muslim Men: Character, Responsibility and Contribution  
+**Target learners:** 13+ · **Primary language:** Urdu  
+**Status:** Initial draft production — 1/13 chapter packages · 2/26 SVG visuals
+
+This directory stores the chapter manuscripts and their separate teaching and verification materials. A package marked as an initial draft is not a scholarly approval or publication release.
+
+## Chapter 01 — What Does It Mean to Be a Muslim Man?
+
+- [Urdu-first manuscript](CHAPTER-01-WHAT-DOES-IT-MEAN-TO-BE-A-MUSLIM-MAN.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Source and verification register](source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- Visual 1 — [Manhood Definitions Table](visuals/CHAPTER-01-MANHOOD-DEFINITIONS-TABLE.svg)
+- Visual 2 — [Personal Responsibility Charter](visuals/CHAPTER-01-PERSONAL-RESPONSIBILITY-CHARTER.svg)
+
+## Production totals
+
+| Deliverable | Completed | Planned |
+|---|---:|---:|
+| Initial manuscript packages | 1 | 13 |
+| Teacher answer keys | 1 | 13 |
+| Source registers | 1 | 13 |
+| Original SVG visuals | 2 | 26 |
+
+## Editorial and scholarly status
+
+- Manuscript: initial Urdu-first draft.
+- Religious sources: online locators identified; print-edition collation and expert review pending.
+- Scholarly and Hadith review: pending.
+- Educational and safeguarding review: pending.
+- Urdu/Arabic proofreading, editorial and accessibility checks: pending.
+- Publication approval: not granted.
+
+The proposed chapter-to-volume allocation (D-03) and proposed three-part grouping (D-04) remain curriculum-owner decisions. No source entry in Chapter 01 is marked VERIFIED.
