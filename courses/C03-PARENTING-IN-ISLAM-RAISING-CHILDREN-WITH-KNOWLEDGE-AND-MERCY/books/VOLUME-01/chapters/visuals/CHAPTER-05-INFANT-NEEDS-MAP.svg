@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">بچے کی بنیادی ضروریات کا نقشہ</title>
+  <desc id="desc">پیدائش سے تین سال تک بچے کی چھ باہم مربوط ضروریات: غذا، آرام، انسانی قربت، گفتگو، کھیل اور حفاظت۔ یہ تعلیمی خاکہ ہے، طبی ہدایت نامہ نہیں۔</desc>
+  <rect width="1200" height="820" rx="28" fill="#f7f4ec"/>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#20313a">
+    <text x="600" y="74" text-anchor="middle" font-size="38" font-weight="700">بچے کی بنیادی ضروریات</text>
+    <text x="600" y="118" text-anchor="middle" font-size="22">پیدائش سے تین سال • محبت، توجہ اور محفوظ ماحول</text>
+  </g>
+  <g stroke="#8a9b91" stroke-width="4" fill="none">
+    <path d="M600 410 L600 235"/>
+    <path d="M600 410 L890 285"/>
+    <path d="M600 410 L890 560"/>
+    <path d="M600 410 L600 650"/>
+    <path d="M600 410 L310 560"/>
+    <path d="M600 410 L310 285"/>
+  </g>
+  <g>
+    <rect x="435" y="332" width="330" height="156" rx="24" fill="#dce9e1" stroke="#557a68" stroke-width="4"/>
+    <text x="600" y="393" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="32" fill="#20313a" font-weight="700">جواب دہ نگہداشت</text>
+    <text x="600" y="438" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="19" fill="#20313a">Notice • Understand • Respond</text>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <rect x="475" y="155" width="250" height="120" rx="20" fill="#fff" stroke="#9a7654" stroke-width="3"/>
+    <text x="600" y="207" font-size="30" fill="#493b2e" font-weight="700">غذا</text>
+    <text x="600" y="244" font-size="18" fill="#5c5147">بھوک اور پیٹ بھرنے کے اشارے</text>
+    <rect x="795" y="205" width="330" height="145" rx="20" fill="#fff" stroke="#68869a" stroke-width="3"/>
+    <text x="960" y="263" font-size="30" fill="#26465b" font-weight="700">قربت اور توجہ</text>
+    <text x="960" y="302" font-size="18" fill="#405b6b">چہرہ، آواز اور مناسب لمس</text>
+    <rect x="795" y="495" width="330" height="145" rx="20" fill="#fff" stroke="#8c7797" stroke-width="3"/>
+    <text x="960" y="553" font-size="30" fill="#4e3b5b" font-weight="700">گفتگو اور کتاب</text>
+    <text x="960" y="592" font-size="18" fill="#665572">بات، جواب، کہانی اور مطالعہ</text>
+    <rect x="475" y="600" width="250" height="125" rx="20" fill="#fff" stroke="#9b8d59" stroke-width="3"/>
+    <text x="600" y="654" font-size="30" fill="#554a24" font-weight="700">آرام</text>
+    <text x="600" y="692" font-size="18" fill="#6a613b">لچکدار اور محفوظ معمول</text>
+    <rect x="75" y="495" width="330" height="145" rx="20" fill="#fff" stroke="#7e9868" stroke-width="3"/>
+    <text x="240" y="553" font-size="30" fill="#3f562f" font-weight="700">کھیل اور حرکت</text>
+    <text x="240" y="592" font-size="18" fill="#566d48">عمر کے مطابق محفوظ دریافت</text>
+    <rect x="75" y="205" width="330" height="145" rx="20" fill="#fff" stroke="#a67575" stroke-width="3"/>
+    <text x="240" y="263" font-size="30" fill="#663e3e" font-weight="700">حفاظت</text>
+    <text x="240" y="302" font-size="18" fill="#795252">محفوظ جگہ اور قابلِ اعتماد بالغ</text>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#52636a">
+    <text x="600" y="780" text-anchor="middle" font-size="18">یہ چھ الگ ڈبے نہیں؛ بچے کی ضروریات ایک دوسرے سے جڑی ہوئی ہیں۔</text>
+  </g>
+</svg>
