@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="svgtitle svgdesc">
+  <title id="svgtitle">میرا سخاوت اور خدمت کا عہد</title>
+  <desc id="svgdesc">ایک پُر کرنے کے قابل تعلیمی کارڈ جس میں خیر کے کام، مناسب وقت، اپنی استطاعت، مستقل مزاجی اور جائزے کے لیے خالی جگہیں ہیں۔ یہ مالی عطیہ لازم نہیں کرتا۔</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7ed"/>
+      <stop offset="1" stop-color="#ffedd5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="36" fill="#f1f5f9"/>
+  <rect x="36" y="36" width="1128" height="728" rx="30" fill="url(#paper)" stroke="#c2410c" stroke-width="4"/>
+  <path d="M85 120 Q600 40 1115 120" fill="none" stroke="#fdba74" stroke-width="5"/>
+  <text x="600" y="145" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="48" font-weight="700" fill="#7c2d12">میرا سخاوت اور خدمت کا عہد</text>
+  <text x="600" y="190" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="24" fill="#9a3412">اپنی استطاعت کے مطابق، مستقل اور باوقار خیر</text>
+  <g fill="#fff" stroke="#ea580c" stroke-width="3">
+    <rect x="105" y="240" width="990" height="110" rx="18"/>
+    <rect x="105" y="375" width="990" height="110" rx="18"/>
+    <rect x="105" y="510" width="990" height="110" rx="18"/>
+  </g>
+  <g direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" fill="#7c2d12">
+    <text x="1040" y="282" text-anchor="end" font-size="28" font-weight="700">میں کون سا خیر کا کام کروں گا؟</text>
+    <text x="1040" y="418" text-anchor="end" font-size="28" font-weight="700">میں اسے کب اور کتنی بار کروں گا؟</text>
+    <text x="1040" y="553" text-anchor="end" font-size="28" font-weight="700">میں ایک ماہ بعد کیا جائزہ لوں گا؟</text>
+  </g>
+  <g stroke="#fdba74" stroke-width="3" stroke-linecap="round">
+    <path d="M150 320 H1040"/>
+    <path d="M150 455 H1040"/>
+    <path d="M150 590 H1040"/>
+  </g>
+  <rect x="105" y="650" width="990" height="65" rx="16" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="600" y="692" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="22" fill="#7c2d12">خیر صرف رقم سے نہیں؛ علم، وقت اور خدمت بھی فائدہ پہنچاتے ہیں۔</text>
+  <text x="600" y="742" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="16" fill="#9a3412">اپنی اور اہلِ خانہ کی ضروری ذمہ داریوں اور استطاعت کا خیال رکھیں۔</text>
+</svg>
