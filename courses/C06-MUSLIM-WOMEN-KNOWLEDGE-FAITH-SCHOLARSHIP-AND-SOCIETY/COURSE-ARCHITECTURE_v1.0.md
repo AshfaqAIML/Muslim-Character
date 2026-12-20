@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13+
 - **Prerequisites:** A02, B01 and B05
 - **Primary discipline:** Women's Islamic education and scholarship
-- **Course status:** Chapters 01–07 initial Urdu-first five-file packages committed; Chapters 08–14 remain outline-only; all reviews pending
+- **Course status:** Chapters 01–08 initial Urdu-first five-file packages committed; Chapters 09–14 remain outline-only; all reviews pending
 
 ## Course Description
 
@@ -91,8 +91,9 @@ Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.
 - **Chapter 05 — Women Scholars Throughout Islamic History:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed under Volume I.
 - **Chapter 06 — Women and Hadith Scholarship:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed under proposed Volume I. The two-hundred-women al-Maqdisi certificate claim remains UNVERIFIED.
 - **Chapter 07 — Women's Education and Intellectual Development:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed under proposed Volume I. Qur'anic references remain research leads; UNESCO statistics are population-level and not Muslim-specific.
-- **Progress:** 7 / 14 proposed course chapters; 14 / 28 proposed SVG visuals.
-- **Remaining chapters:** Chapters 08–14 remain at outline stage.
+- **Chapter 08 — Worship, Purification and Fiqh:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed under proposed Volume I. The chapter uses Ahl-e-Sunnat/Hanafi research leads; all fiqh details and source locators remain subject to print collation and qualified review. It does not issue personal fatwas.
+- **Progress:** 8 / 14 proposed course chapters; 16 / 28 proposed SVG visuals.
+- **Remaining chapters:** Chapters 09–14 remain at outline stage.
 - **Source status:** all Qur'anic, Hadith, tafsir, commentary and fiqh leads remain subject to selected printed-edition collation; no source in either new register is publication-verified.
 - **Review status:** scholarly, educational, safeguarding, Urdu/Arabic, editorial, accessibility and publication reviews remain open.
 - **Owner decisions:** D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain unresolved curriculum-owner decisions.
