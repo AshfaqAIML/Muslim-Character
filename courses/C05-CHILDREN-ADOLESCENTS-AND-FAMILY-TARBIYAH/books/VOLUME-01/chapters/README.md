@@ -11,7 +11,7 @@
 |---:|---|---:|---:|
 | 01 | [Understanding Childhood and Adolescence](CHAPTER-01-UNDERSTANDING-CHILDHOOD-AND-ADOLESCENCE.md) | 5 files | 2 |
 | 02 | [The Stages of Human Development](CHAPTER-02-THE-STAGES-OF-HUMAN-DEVELOPMENT.md) | 5 files | 2 |
-| 03 | [Teaching Responsibility Gradually](../chapter-outlines/CHAPTER-03-OUTLINE.md) | Outline only | 0 |
+| 03 | [Teaching Responsibility Gradually](CHAPTER-03-TEACHING-RESPONSIBILITY-GRADUALLY.md) | 5 files | 2 |
 | 04 | [Puberty and Religious Accountability](../chapter-outlines/CHAPTER-04-OUTLINE.md) | Outline only | 0 |
 | 05 | [Personal Hygiene and Taharah](../chapter-outlines/CHAPTER-05-OUTLINE.md) | Outline only | 0 |
 | 06 | [Modesty, Privacy and Boundaries](../chapter-outlines/CHAPTER-06-OUTLINE.md) | Outline only | 0 |
@@ -22,7 +22,7 @@
 | 11 | [Preparing Young People for Adulthood](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Outline only | 0 |
 | 12 | [Safeguarding and Responding to Abuse](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Outline only | 0 |
 
-**Initial production progress:** 2/12 chapter packages and 4/24 planned SVG visuals.
+**Initial production progress:** 3/12 chapter packages and 6/24 planned SVG visuals.
 
 ## Chapter 01 files
 
@@ -68,3 +68,22 @@
 - The seven/ten prayer-training report remains UNVERIFIED. The manuscript distinguishes prayer instruction from taklif, does not quote the report and does not give a physical-punishment procedure.
 - Chapter 04 retains puberty and detailed religious accountability; Chapter 03 retains graduated chore/trust ladders.
 - WHO, UNICEF and CDC resources are developmental/educational context, not religious proof or individual diagnosis.
+
+
+## Chapter 03 files
+
+- [Urdu-first manuscript](CHAPTER-03-TEACHING-RESPONSIBILITY-GRADUALLY.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Responsibility Ladder SVG](visuals/CHAPTER-03-RESPONSIBILITY-LADDER.svg)
+- [Age Chore Matrix SVG](visuals/CHAPTER-03-AGE-CHORE-MATRIX.svg)
+
+## Chapter 03 scope notes
+
+- The four responsibility rungs are Help, Do, Own and Teach; individual tasks can be at different rungs.
+- The Anas ibn Malik report is used only as a bounded historical example of trust and dignified treatment; it does not prescribe child employment or adult service. Its exact selected-edition details remain UNVERIFIED.
+- Household work must be age-/ability-sensitive, safe, reasonable and compatible with education, rest, play and health. No parentification or hazardous chores.
+- Boys and girls receive equal opportunities to learn care, cleaning, cooking, organisation, planning and money skills.
+- Pocket money is not compulsory and basic needs are never conditional on chores.
+- In the broken-plate example, adult safety and clean-up come first; a child is not asked to handle broken glass.
+- AAP, UNICEF, CFPB and ILO sources provide contemporary educational context, not religious proof or local legal advice.
