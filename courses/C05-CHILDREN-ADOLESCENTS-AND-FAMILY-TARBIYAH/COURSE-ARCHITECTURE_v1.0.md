@@ -1,6 +1,6 @@
 # C05 Course Architecture — v1.0
 
-**Status: planning architecture with initial Chapter 01–05 draft packages.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+**Status: planning architecture with initial Chapter 01–06 draft packages.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
 
 ## Course Identity
 
@@ -12,7 +12,7 @@
 - **Target age:** 13–25 for learner edition; parent edition 18+
 - **Prerequisites:** B05 and B06
 - **Primary discipline:** Youth Tarbiyah and developmental education
-- **Course status:** Initial drafting underway — Chapters 01–05 five-file Urdu-first packages committed; Chapters 06–12 remain outline-only; all human review gates open
+- **Course status:** Initial drafting underway — Chapters 01–06 five-file Urdu-first packages committed; Chapters 07–12 remain outline-only; all human review gates open
 
 ## Course Description
 
@@ -112,3 +112,8 @@ The [Chapter production index](books/VOLUME-01/chapters/README.md) records the i
 ## Chapter 05 implementation note — 20 December 2026
 
 The [Chapter production index](books/VOLUME-01/chapters/README.md) records the initial five-file package. The manuscript distinguishes physical hygiene and ritual taharah, introduces ghusl/wudu and hayd/nifas/istihadah without simplifying individual cases, and builds practical home/school/mosque/gym hygiene routines. It includes menstrual product choice, safe washing/drying/disposal and privacy. Ghusl causes/faraid, wudu nullifiers and all menstrual timing/rulings remain UNVERIFIED pending the project's selected printed Hanafi/Ahl-e-Sunnat/Barelvi editions and qualified scholar approval. Medical guidance is health context, not fiqh. All human review gates remain open.
+
+
+## Chapter 06 implementation note — 20 December 2026
+
+The [Chapter production index](books/VOLUME-01/chapters/README.md) records the initial five-file package. The manuscript follows the approved topics: haya's beauty; bodily, household and digital privacy; and open discussion of relationships. It uses a reciprocal approach to modesty and gaze for boys and girls, distinguishes privacy from unsafe secrecy, and includes age-appropriate family conversation guidance. The “haya is beauty” heading is not presented as a Hadith wording. Sahih Muslim 35a and Qur'anic 24:30–31 and 24:58–59 are research locators only; exact printed-source, translation, tafsir and qualified scholarly checks remain open. Child Helpline 1098, emergency 112 and POCSO Section 19 are included as India-related referral/legal leads; the chapter is not an institutional safeguarding SOP or legal advice. It does not require personal disclosure or ask learners to investigate abuse. All scholarly, Hadith/Tafsir, safeguarding, India/J&K legal, educational, Urdu/Arabic, editorial and accessibility gates remain open.
