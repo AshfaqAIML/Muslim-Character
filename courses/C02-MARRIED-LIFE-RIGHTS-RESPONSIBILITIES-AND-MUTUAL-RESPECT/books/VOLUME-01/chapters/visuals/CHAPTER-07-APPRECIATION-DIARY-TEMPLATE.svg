@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">One-Month Appreciation Diary Template</title>
+<desc id="desc">A reusable Urdu-first appreciation diary page with space for a date, one appreciated action, the feeling it created, and an optional next conversation. Participation is voluntary and private.</desc>
+<rect width="1200" height="820" rx="28" fill="#f7f4ed"/>
+<text x="600" y="72" text-anchor="middle" font-size="40" font-family="Noto Sans Arabic, sans-serif" fill="#25364a">قدر دانی کی ڈائری</text>
+<text x="600" y="116" text-anchor="middle" font-size="22" fill="#536273">One-month optional reflection template · Keep private and voluntary</text>
+<rect x="80" y="155" width="1040" height="100" rx="16" fill="#e4ece7" stroke="#6e8a7b" stroke-width="3"/>
+<text x="1040" y="195" text-anchor="end" font-size="26" font-family="Noto Sans Arabic, sans-serif" fill="#253d32">تاریخ</text>
+<line x1="150" y1="220" x2="970" y2="220" stroke="#82958d" stroke-width="2"/>
+<rect x="80" y="280" width="1040" height="160" rx="16" fill="#ffffff" stroke="#9aa8a0" stroke-width="2"/>
+<text x="1060" y="325" text-anchor="end" font-size="27" font-family="Noto Sans Arabic, sans-serif" fill="#25364a">آج میں نے کس بات کی قدر کی؟</text>
+<text x="1060" y="365" text-anchor="end" font-size="18" fill="#536273">What action or quality did I appreciate?</text>
+<line x1="130" y1="400" x2="1070" y2="400" stroke="#c4ccc6" stroke-width="2"/>
+<rect x="80" y="465" width="1040" height="145" rx="16" fill="#ffffff" stroke="#9aa8a0" stroke-width="2"/>
+<text x="1060" y="510" text-anchor="end" font-size="27" font-family="Noto Sans Arabic, sans-serif" fill="#25364a">اس سے مجھے کیا احساس ہوا؟</text>
+<text x="1060" y="550" text-anchor="end" font-size="18" fill="#536273">How did it make me feel?</text>
+<line x1="130" y1="580" x2="1070" y2="580" stroke="#c4ccc6" stroke-width="2"/>
+<rect x="80" y="635" width="1040" height="115" rx="16" fill="#e7e5f2" stroke="#77729a" stroke-width="2"/>
+<text x="1060" y="680" text-anchor="end" font-size="25" font-family="Noto Sans Arabic, sans-serif" fill="#34304e">کیا کوئی بات ہے جس پر ہم گفتگو کرنا چاہیں؟</text>
+<text x="1060" y="716" text-anchor="end" font-size="18" fill="#34304e">Optional next conversation — leave blank if not useful or safe.</text>
+</svg>
