@@ -1317,3 +1317,18 @@ Cross-course boundaries remain clear: C04 Chapter 07 owns teaching-role allocati
 All scholarly/Tafsir/Hadith, family education/child participation, safeguarding, relevant legal/professional, Urdu/Arabic, editorial and SVG accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, safeguarding or publication approval is implied.
 
 **Next C04 task:** Chapter 09 — *Supporting Children Through Difficulties*. Re-open its exact outline and the governing course/source/assessment/editorial/safeguarding documents before drafting.
+
+
+### C05 — Chapter 06 initial editorial package committed — 20 December 2026
+
+Chapter 06 — *Modesty, Privacy and Boundaries* — now has an initial five-file Urdu-first package on `main`: manuscript, separate teacher answer key, preliminary source register, Haya Dignity Card SVG and Privacy Protocol List SVG. C05 initial drafting progress is **6/12 chapter packages and 12/24 planned SVG visuals**. Chapters 07–12 remain outline-only.
+
+The package follows the exact three-topic outline: (1) haya's beauty and its relation to faith; (2) bodily, household and digital privacy, including guests/cousins/sleepovers; and (3) open, age-appropriate discussion of feelings, relationships, marriage and engagement. It teaches haya as positive dignity rather than shame or fear, and reciprocal responsibility for boys and girls. The practical family conversation may use fictional examples and requires no learner disclosure.
+
+**Source qualifications:** Qur'an 24:30–31 and 24:58–59 and Sahih Muslim 35a are research locators, not verified project citations. The source register records Sahih Muslim 35a's online numbering variants and explicitly does not attribute the outline phrase “Haya's beauty” as a Hadith quotation. Printed Arabic, chosen Urdu translation, numbering, tafsir/sharh and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review remain open. UNICEF child-safety material is contextual guidance, not Islamic evidence or Indian law. Ministry of Women and Child Development information on Child Helpline 1098 (24-hour, integrated with 112) and POCSO Section 19 are service/legal research leads; current amendments, local operation and institutional reporting procedures require qualified India/J&K legal and safeguarding review.
+
+**Safeguarding qualifications:** The manuscript distinguishes legitimate privacy from unsafe secrecy. Threats, coercion, inappropriate touch, blackmail or image-based pressure must be brought to a safe adult; learners are not asked to investigate, confront anyone, provide personal disclosures or share identifiable stories. Detailed abuse recognition/response remains in Chapter 12; full digital risk material remains in Chapter 09.
+
+Cross-course boundaries: Chapter 05 retains hygiene/taharah; Chapter 07 owns friendships/peer pressure; Chapter 08 identity/self-respect; Chapter 09 detailed online risks; Chapter 10 broader emotional changes/family communication; Chapter 12 detailed safeguarding and abuse response. All scholarly, Hadith/Tafsir, safeguarding, India/J&K legal, educational, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, safeguarding or publication approval is implied.
+
+**Next C05 task:** Chapter 07 — *Friendships and Peer Pressure*. Re-open the exact approved outline and the governing course/source/assessment/editorial/safeguarding documents before drafting.
