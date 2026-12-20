@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planning specification with initial Chapters 01–03 editorial packages committed.** All three chapters have Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and two original SVG visuals each. Chapters 04–08 remain outline-only. No content has been approved by qualified scholars; all source collation, scholarly, educational, safeguarding, Urdu/Arabic, editorial, accessibility and publication reviews remain open.
+**Status: Planning specification with initial Chapters 01–04 editorial packages committed.** All four chapters have Urdu-first manuscripts, separate teacher answer keys, preliminary source registers and two original SVG visuals each. Chapters 05–08 remain outline-only. No content has been approved by qualified scholars; all source collation, scholarly, educational, safeguarding, Urdu/Arabic, editorial, accessibility and publication reviews remain open.
 
 ## Book Identity
 
@@ -18,8 +18,9 @@
 - Chapter 01 — **initial editorial package committed**.
 - Chapter 02 — **initial editorial package committed**.
 - Chapter 03 — **initial editorial package committed**.
-- Chapters 04–08 — outline-only; no manuscript packages yet.
-- Current count: 3 / 8 Volume I chapter packages and 6 / 16 proposed Volume I SVG visuals.
+- Chapter 04 — **initial editorial package committed**.
+- Chapters 05–08 — outline-only; no manuscript packages yet.
+- Current count: 4 / 8 Volume I chapter packages and 8 / 16 proposed Volume I SVG visuals.
 - See the [Volume I chapter index](chapters/README.md) for package links.
 - The volume allocation itself remains an editorial proposal under decision D-03 and requires curriculum-owner approval.
 - This production record does not change the status of any religious source or review gate.
