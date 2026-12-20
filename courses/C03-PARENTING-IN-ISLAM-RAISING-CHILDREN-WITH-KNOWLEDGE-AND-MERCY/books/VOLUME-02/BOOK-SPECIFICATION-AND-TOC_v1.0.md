@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial drafting underway.** Chapter 07 has an initial five-file Urdu-first editorial package; Chapters 08–12 remain outline-only. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
@@ -31,6 +31,10 @@ The volume's teaching boundaries are set by the course architecture's parts and 
 ## Learning Outcomes
 
 Develop age-appropriate parenting strategies; explain parental responsibilities; understand the foundations of moral and spiritual education; identify when specialist developmental or medical support is needed.
+
+## Chapter production index
+
+- [Volume II chapter index and package status](chapters/README.md)
 
 ## Proposed Table of Contents
 
