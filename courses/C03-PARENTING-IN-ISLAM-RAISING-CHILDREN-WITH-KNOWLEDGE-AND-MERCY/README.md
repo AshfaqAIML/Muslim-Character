@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C03
 
-This is the C03 course workspace. Chapters 01–15 now have initial five-file Urdu-first editorial packages (manuscripts, teacher answer keys, preliminary source registers and thirty accessible SVG visuals). These are unverified first drafts, not scholarly-approved or publication-ready teaching material. Chapters 16–17 remain planned.
+This is the C03 course workspace. Chapters 01–16 now have initial five-file Urdu-first editorial packages (manuscripts, teacher answer keys, preliminary source registers and thirty-two accessible SVG visuals). These are unverified first drafts, not scholarly-approved or publication-ready teaching material. Chapter 17 remains planned.
 
 ## Documents
 
@@ -37,8 +37,9 @@ This is the C03 course workspace. Chapters 01–15 now have initial five-file Ur
 - Chapter 13 — [Parenting Through Adolescence](books/VOLUME-03/chapters/CHAPTER-13-PARENTING-THROUGH-ADOLESCENCE.md): initial package drafted.
 - Chapter 14 — [Special Educational Needs and Individual Differences](books/VOLUME-03/chapters/CHAPTER-14-SPECIAL-EDUCATIONAL-NEEDS-AND-INDIVIDUAL-DIFFERENCES.md): initial package drafted.
 - Chapter 15 — [Parents as Role Models](books/VOLUME-03/chapters/CHAPTER-15-PARENTS-AS-ROLE-MODELS.md): initial package drafted.
+- Chapter 16 — [Partnership Between Parents](books/VOLUME-03/chapters/CHAPTER-16-PARTNERSHIP-BETWEEN-PARENTS.md): initial package drafted.
 - Each package includes a manuscript, separate teacher answer key, preliminary source register and two original accessible non-depictive SVGs.
-- Initial drafting progress: 15/17 chapters; Volume I 6/6; Volume II 6/6; Volume III 3/5; thirty of 34 planned SVG visuals.
+- Initial drafting progress: 16/17 chapters; Volume I 6/6; Volume II 6/6; Volume III 4/5; thirty-two of 34 planned SVG visuals.
 - All religious references remain UNVERIFIED. Source collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, child-development, obstetric/neonatal, paediatric, educational, safeguarding, Urdu/Arabic, editorial and accessibility review remain open.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
 
