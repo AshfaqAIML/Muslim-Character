@@ -1236,4 +1236,27 @@ Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly, Hadith, child-development
 
 **C05 initial drafting progress:** 1/12 five-file chapter packages and 2/24 planned SVG visuals committed.
 
-**Next C05 drafting task:** Chapter 02 — *The Stages of Human Development*. Re-open its exact outline, C05 architecture, Chapter 01 boundaries, source verification policy, editorial guide and safeguarding policy before drafting. Preserve Chapter 04's ownership of puberty and religious accountability, and do not infer legal or fiqh rulings from developmental age bands.
+
+
+
+## C05 — Chapter 02 initial editorial package — 20 December 2026
+
+### Chapter 02 production record — 20 December 2026
+
+Chapter 02 — *The Stages of Human Development* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/CHAPTER-02-THE-STAGES-OF-HUMAN-DEVELOPMENT.md)
+- [Separate teacher answer key](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Development Timeline SVG](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/visuals/CHAPTER-02-DEVELOPMENT-TIMELINE.svg)
+- [Style-Shift Planner SVG](../../courses/C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/books/VOLUME-01/chapters/visuals/CHAPTER-02-STYLE-SHIFT-PLANNER.svg)
+
+The manuscript maps infancy/toddlerhood, early childhood, middle childhood, adolescence and young adulthood. Age ranges are indicative and overlap; they are not developmental diagnoses or legal/fiqh cut-offs. The style-shift framework uses Director, Coach, Consultant and Partner as flexible educational metaphors. The practical application asks learners to map each child's stage, current parenting style and next shift.
+
+**Religious and safeguarding qualifications:** The seven/ten prayer-training narration is recorded as a research lead, including the digital locator Sunan Abi Dawud 495 and related locator 494, but all remain **UNVERIFIED** pending selected printed edition, exact Arabic, numbering, narrator/routes, grading, Urdu translation and qualified scholarly review. The manuscript does not quote the narration or translate/operationalize its physical-discipline wording. It distinguishes prayer training from taklif and leaves puberty/accountability details to Chapter 04. A contemporary Hanafi scholarly explanation is logged as a research lead, not final project approval. No harm, injury, humiliation, threat or abuse is normalized.
+
+Contemporary sources include WHO life-course and adolescent-health pages, UNICEF India and UNICEF Data developmental information, and CDC milestone resources. These are health/developmental context, not Islamic primary evidence, diagnosis or individual clinical advice. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly, Hadith, child-development, education, safeguarding/legal, Urdu/Arabic, editorial and accessibility reviews remain open. No scholarly, clinical, legal, educational, safeguarding or publication approval is implied.
+
+**C05 initial drafting progress:** 2/12 five-file chapter packages and 4/24 planned SVG visuals committed.
+
+**Next C05 drafting task:** Chapter 03 — *Teaching Responsibility Gradually*. Re-open its exact outline, the C05 architecture, Chapter 02 boundaries, source verification policy, editorial guide and safeguarding policy before drafting. Preserve Chapter 04's ownership of puberty and taklif and avoid turning stage ranges into rigid responsibility rules.
