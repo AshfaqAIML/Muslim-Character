@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">حدیث کی روایت کا علمی سلسلہ — Transmission Chain Learning Map</title>
+<desc id="desc">An accessible educational diagram showing a teacher, student, transmission chain (isnad), transmitted text (matn), and research checks. It does not depict a sacred figure or claim a real chain.</desc>
+<defs><style>
+.bg{fill:#f7f5ef}.panel{fill:#fff;stroke:#26364a;stroke-width:3}.node{fill:#e8f0f6;stroke:#26364a;stroke-width:3}.accent{fill:#f4e7c7;stroke:#6c5124;stroke-width:3}.ink{fill:#172638;font-family:Arial,sans-serif}.h1{font-size:46px;font-weight:700}.h2{font-size:30px;font-weight:700}.body{font-size:25px}.small{font-size:21px}.line{stroke:#26364a;stroke-width:5;fill:none}.muted{fill:#4c5a67}
+</style><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#26364a"/></marker></defs>
+<rect class="bg" width="1600" height="1000"/>
+<text x="800" y="82" class="ink h1" text-anchor="middle" direction="rtl">حدیث کی روایت: استاد سے شاگرد تک</text>
+<text x="800" y="126" class="ink body muted" text-anchor="middle">A learning map of transmission — not a historical chain or a Hadith grading</text>
+<rect x="100" y="185" width="1400" height="260" rx="28" class="panel"/>
+<text x="800" y="235" class="ink h2" text-anchor="middle" direction="rtl">روایت کا بنیادی سلسلہ</text>
+<rect x="180" y="280" width="260" height="110" rx="18" class="node"/>
+<text x="310" y="325" class="ink h2" text-anchor="middle" direction="rtl">استاد</text><text x="310" y="360" class="ink small" text-anchor="middle">Teacher / Shaykh</text>
+<path d="M455 335 H600" class="line" marker-end="url(#arrow)"/>
+<rect x="625" y="280" width="350" height="110" rx="18" class="accent"/>
+<text x="800" y="325" class="ink h2" text-anchor="middle" direction="rtl">سماع یا قراءت</text><text x="800" y="360" class="ink small" text-anchor="middle">Audition or reading</text>
+<path d="M990 335 H1130" class="line" marker-end="url(#arrow)"/>
+<rect x="1155" y="280" width="260" height="110" rx="18" class="node"/>
+<text x="1285" y="325" class="ink h2" text-anchor="middle" direction="rtl">شاگرد</text><text x="1285" y="360" class="ink small" text-anchor="middle">Student / Transmitter</text>
+<rect x="100" y="490" width="670" height="300" rx="24" class="panel"/>
+<text x="435" y="545" class="ink h2" text-anchor="middle" direction="rtl">سند (Isnād)</text>
+<text x="435" y="590" class="ink body" text-anchor="middle" direction="rtl">راویوں کا سلسلہ</text>
+<rect x="180" y="635" width="110" height="70" rx="14" class="node"/><text x="235" y="679" class="ink body" text-anchor="middle">A</text>
+<path d="M300 670 H360" class="line" marker-end="url(#arrow)"/>
+<rect x="380" y="635" width="110" height="70" rx="14" class="node"/><text x="435" y="679" class="ink body" text-anchor="middle">B</text>
+<path d="M500 670 H560" class="line" marker-end="url(#arrow)"/>
+<rect x="580" y="635" width="110" height="70" rx="14" class="node"/><text x="635" y="679" class="ink body" text-anchor="middle">C</text>
+<text x="435" y="750" class="ink small muted" text-anchor="middle" direction="rtl">یہ صرف علامتی مثال ہے؛ حقیقی سند نہیں۔</text>
+<rect x="830" y="490" width="670" height="300" rx="24" class="panel"/>
+<text x="1165" y="545" class="ink h2" text-anchor="middle" direction="rtl">متن (Matn)</text>
+<text x="1165" y="590" class="ink body" text-anchor="middle" direction="rtl">روایت کے الفاظ یا مضمون</text>
+<rect x="925" y="630" width="480" height="90" rx="16" class="accent"/>
+<text x="1165" y="685" class="ink body" text-anchor="middle" direction="rtl">متن کا تقابل اور سیاق کا مطالعہ</text>
+<text x="800" y="855" class="ink h2" text-anchor="middle" direction="rtl">تحقیق میں دونوں کا مطالعہ ضروری ہے</text>
+<text x="800" y="902" class="ink body muted" text-anchor="middle">Names, routes, wording, and context must be checked against reliable sources.</text>
+<text x="800" y="960" class="ink small muted" text-anchor="middle">C06 · Chapter 06 · Educational visual · Initial draft</text>
+</svg>
