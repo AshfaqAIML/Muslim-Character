@@ -151,3 +151,21 @@ All religious sources remain UNVERIFIED pending selected printed-source collatio
 - [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
 - [First-Year Roadmap (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-11-FIRST-YEAR-ROADMAP.svg)
 - [Couple Worship Planner (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-11-COUPLE-WORSHIP-PLANNER.svg)
+
+
+
+## Chapter 12 production record — 20 December 2026
+
+Chapter 12 — *Recognising and Preventing Abuse* — now has an initial five-file Urdu-first editorial package: manuscript, separate teacher answer key, preliminary source register, Abuse Warning Signs Card SVG and Safety Resources List SVG. C01 first-draft progress is **12/12 initial chapter packages and 24/24 planned SVG visuals**. The chapter follows its approved three-topic outline: abuse types and warning signs (physical, emotional, financial and spiritual abuse; coercive control versus ordinary conflict; courtship red flags); Islam's ethical position (the Prophet's ﷺ conduct, the Farewell Pilgrimage counsel concerning women, and community responsibility); and protection/resources (trusted contacts, safety planning, qualified scholars and organisations, and safe separation without shame).
+
+The manuscript distinguishes ordinary disagreement from coercive control and does not require learners to disclose personal experiences. It does not pressure survivors to reconcile, forgive, confront an abuser or use joint mediation where unsafe. It treats safety as the priority and distinguishes religious guidance from legal, medical, psychological and emergency services. The sensitive wording in Sahih Muslim 1218a is explicitly flagged for specialist contextual review and is not presented as permission for abuse.
+
+Preliminary online locator checks identify Qur'an 4:19 and 4:75; Sahih Muslim 2328a and 1218a; and Sahih al-Bukhari 5185–5186. These are not publication-verified. All source entries remain UNVERIFIED or NEEDS-SCHOLAR-REVIEW pending selected printed-source collation, approved Urdu translation and tafsir/sharh, exact Hadith wording and context, and qualified human review. Local emergency and safeguarding contacts must be verified for each country/edition before publication. Specialist Sunni Hanafi/Ahl-e-Sunnat scholarly, Hadith, safeguarding, legal, educational/psychological, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal or publication approval is implied.
+
+### Chapter 12 files
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-12-RECOGNISING-AND-PREVENTING-ABUSE.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Abuse Warning Signs Card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-12-ABUSE-WARNING-SIGNS-CARD.svg)
+- [Safety Resources List (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-12-SAFETY-RESOURCES-LIST.svg)
