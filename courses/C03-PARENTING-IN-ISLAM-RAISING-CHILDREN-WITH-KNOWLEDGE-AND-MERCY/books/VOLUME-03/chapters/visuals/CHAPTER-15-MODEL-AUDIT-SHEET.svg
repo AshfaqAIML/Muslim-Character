@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1900" viewBox="0 0 1500 1900" role="img" aria-labelledby="title desc" xml:lang="ur">
+ <title id="title">والدین کی مثال — پانچ شعبوں کا خود احتسابی جائزہ</title>
+ <desc id="desc">والدین کے لیے قابلِ طباعت خود جائزہ شیٹ۔ پانچ شعبے: گفتگو اور سچائی، عبادت اور اخلاق، گھر کے تعلقات، دوسروں سے برتاؤ، اسکرین اور ڈیجیٹل عادات۔ ہر حصے میں مضبوط پہلو، بہتری کا موقع اور ایک قابلِ مشاہدہ تبدیلی درج کرنے کی جگہ ہے۔</desc>
+ <rect width="1500" height="1900" fill="#F7F5EF"/>
+ <rect x="35" y="35" width="1430" height="1830" rx="30" fill="#FFFFFF" stroke="#D9D5CA" stroke-width="3"/>
+ <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl" text-anchor="middle">
+  <text x="750" y="112" font-size="48" font-weight="700" fill="#203B35">والدین کی مثال — پانچ شعبوں کا جائزہ</text>
+  <text x="750" y="165" font-size="25" fill="#59665F">یہ درجہ بندی نہیں؛ اپنے عمل کو دیکھنے اور ایک تبدیلی منتخب کرنے کی مشق ہے</text>
+ </g>
+ <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl">
+  <text x="1360" y="235" font-size="25" font-weight="700" fill="#203B35" text-anchor="end">اپنے لیے تاریخ:</text>
+  <line x1="910" y1="245" x2="1270" y2="245" stroke="#AEB8B1" stroke-width="2"/>
+ </g>
+ <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl">
+  <rect x="90" y="285" width="1320" height="240" rx="22" fill="#EAF1ED" stroke="#66877A" stroke-width="3"/>
+  <text x="1360" y="335" font-size="30" font-weight="700" fill="#203B35" text-anchor="end">۱۔ گفتگو، غصہ اور سچائی</text>
+  <text x="1360" y="382" font-size="22" fill="#40554C" text-anchor="end">کیا میرا لہجہ، غصے کا اظہار اور وعدے میرے بیان کردہ اصولوں سے ملتے ہیں؟</text>
+  <text x="1360" y="432" font-size="22" fill="#40554C" text-anchor="end">میرا مضبوط پہلو:</text><line x1="160" y1="440" x2="1230" y2="440" stroke="#AEB8B1" stroke-width="2"/>
+  <text x="1360" y="482" font-size="22" fill="#40554C" text-anchor="end">بہتری کا موقع:</text><line x1="160" y1="490" x2="1230" y2="490" stroke="#AEB8B1" stroke-width="2"/>
+
+  <rect x="90" y="550" width="1320" height="240" rx="22" fill="#F5EFE5" stroke="#B28B56" stroke-width="3"/>
+  <text x="1360" y="600" font-size="30" font-weight="700" fill="#57452F" text-anchor="end">۲۔ عبادت اور اخلاقی معمول</text>
+  <text x="1360" y="647" font-size="22" fill="#5C4D3D" text-anchor="end">کیا میرے معمولات کے ساتھ انصاف، امانت اور دوسروں کے حقوق بھی نظر آتے ہیں؟</text>
+  <text x="1360" y="697" font-size="22" fill="#5C4D3D" text-anchor="end">میرا مضبوط پہلو:</text><line x1="160" y1="705" x2="1230" y2="705" stroke="#BBAE9B" stroke-width="2"/>
+  <text x="1360" y="747" font-size="22" fill="#5C4D3D" text-anchor="end">بہتری کا موقع:</text><line x1="160" y1="755" x2="1230" y2="755" stroke="#BBAE9B" stroke-width="2"/>
+
+  <rect x="90" y="815" width="1320" height="240" rx="22" fill="#EEF0F7" stroke="#7A82A8" stroke-width="3"/>
+  <text x="1360" y="865" font-size="30" font-weight="700" fill="#303956" text-anchor="end">۳۔ باہمی تعلق اور گھر کا ماحول</text>
+  <text x="1360" y="912" font-size="22" fill="#414A67" text-anchor="end">کیا گھر میں اختلاف، تعاون اور ذمہ داری کے ساتھ احترام اور حفاظت بھی نظر آتی ہے؟</text>
+  <text x="1360" y="962" font-size="22" fill="#414A67" text-anchor="end">میرا مضبوط پہلو:</text><line x1="160" y1="970" x2="1230" y2="970" stroke="#AEB3C8" stroke-width="2"/>
+  <text x="1360" y="1012" font-size="22" fill="#414A67" text-anchor="end">بہتری کا موقع:</text><line x1="160" y1="1020" x2="1230" y2="1020" stroke="#AEB3C8" stroke-width="2"/>
+
+  <rect x="90" y="1080" width="1320" height="240" rx="22" fill="#F3EBF0" stroke="#A47B92" stroke-width="3"/>
+  <text x="1360" y="1130" font-size="30" font-weight="700" fill="#563E4E" text-anchor="end">۴۔ دوسروں سے برتاؤ</text>
+  <text x="1360" y="1177" font-size="22" fill="#624D5A" text-anchor="end">کیا میں بزرگوں، خدمت فراہم کرنے والوں اور کم اختیار لوگوں سے عزت سے پیش آتا/آتی ہوں؟</text>
+  <text x="1360" y="1227" font-size="22" fill="#624D5A" text-anchor="end">میرا مضبوط پہلو:</text><line x1="160" y1="1235" x2="1230" y2="1235" stroke="#BCA7B3" stroke-width="2"/>
+  <text x="1360" y="1277" font-size="22" fill="#624D5A" text-anchor="end">بہتری کا موقع:</text><line x1="160" y1="1285" x2="1230" y2="1285" stroke="#BCA7B3" stroke-width="2"/>
+
+  <rect x="90" y="1345" width="1320" height="240" rx="22" fill="#F0F1EA" stroke="#89936F" stroke-width="3"/>
+  <text x="1360" y="1395" font-size="30" font-weight="700" fill="#465033" text-anchor="end">۵۔ اسکرین اور ڈیجیٹل عادات</text>
+  <text x="1360" y="1442" font-size="22" fill="#566047" text-anchor="end">کیا میری ٹیکنالوجی کی عادت بچوں کے لیے متوازن اور بااحترام مثال ہے؟</text>
+  <text x="1360" y="1492" font-size="22" fill="#566047" text-anchor="end">میرا مضبوط پہلو:</text><line x1="160" y1="1500" x2="1230" y2="1500" stroke="#B3B9A2" stroke-width="2"/>
+  <text x="1360" y="1542" font-size="22" fill="#566047" text-anchor="end">بہتری کا موقع:</text><line x1="160" y1="1550" x2="1230" y2="1550" stroke="#B3B9A2" stroke-width="2"/>
+
+  <rect x="90" y="1610" width="1320" height="180" rx="22" fill="#203B35"/>
+  <text x="1360" y="1660" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="end">میری ایک قابلِ مشاہدہ تبدیلی</text>
+  <text x="1360" y="1705" font-size="22" fill="#EAF1ED" text-anchor="end">میں کون سا عمل، کب اور کس طریقے سے بدلوں گا/گی؟</text>
+  <line x1="160" y1="1740" x2="1230" y2="1740" stroke="#A9C2B7" stroke-width="2"/>
+  <text x="1360" y="1780" font-size="20" fill="#EAF1ED" text-anchor="end">جائزے کی تاریخ:</text><line x1="400" y1="1788" x2="900" y2="1788" stroke="#A9C2B7" stroke-width="2"/>
+ </g>
+ <text x="750" y="1835" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="18" fill="#68736D" text-anchor="middle" direction="rtl">نجی خود احتسابی — بچے کو والدین کا نگران یا اسکور دینے والا نہ بنائیں۔</text>
+</svg>
