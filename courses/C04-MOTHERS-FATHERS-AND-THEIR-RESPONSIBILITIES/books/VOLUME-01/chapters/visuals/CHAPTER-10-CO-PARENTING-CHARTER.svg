@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">بچے کے لیے مشترکہ والدینانہ چارٹر</title>
+<desc id="desc">مرکز میں بچے کی حفاظت اور ضرورت ہے۔ اس کے گرد چھ اصول ہیں: بالغ رابطہ براہِ راست، بچے کو فریق نہ بنانا، معمولات کا تسلسل، صحت و تعلیم کی معلومات بانٹنا، handover کو پرسکون رکھنا، اور رازداری کا احترام۔ علیحدہ حفاظتی راستہ بتاتا ہے کہ abuse یا coercion میں براہِ راست مشترکہ co-parenting یا mediation کو فرض نہ کریں۔</desc>
+<defs>
+<style>
+.bg{fill:#f7f8fc}.h{font-family:Arial,sans-serif;font-size:34px;font-weight:700;fill:#18233b}.sub{font-family:Arial,sans-serif;font-size:18px;fill:#48556e}
+.core{fill:#eaf2fb;stroke:#345a82;stroke-width:3}.ct{font-family:Arial,sans-serif;font-size:26px;font-weight:700;fill:#193957}.cb{font-family:Arial,sans-serif;font-size:17px;fill:#31465e}
+.node{fill:#fff;stroke:#536b87;stroke-width:2}.nt{font-family:Arial,sans-serif;font-size:22px;font-weight:700;fill:#1c2c45}.nb{font-family:Arial,sans-serif;font-size:16px;fill:#42516a}
+.line{stroke:#71829a;stroke-width:3;stroke-linecap:round}
+.warn{fill:#fff2eb;stroke:#a64a28;stroke-width:2.5}.wt{font-family:Arial,sans-serif;font-size:21px;font-weight:700;fill:#873b22}.wb{font-family:Arial,sans-serif;font-size:16px;fill:#5c392b}
+</style>
+</defs>
+<rect class="bg" width="1200" height="900"/>
+<text class="h" x="600" y="62" text-anchor="middle">بچے کے لیے مشترکہ والدینانہ چارٹر</text>
+<text class="sub" x="600" y="99" text-anchor="middle">صرف محفوظ حالات میں — بالغ اختلاف بچے پر منتقل نہ ہو</text>
+
+<path class="line" d="M600 420 L600 270 M600 420 L310 280 M600 420 L890 280 M600 470 L310 650 M600 470 L890 650 M600 470 L600 760"/>
+<rect class="core" x="420" y="340" width="360" height="180" rx="26"/>
+<text class="ct" x="600" y="397" text-anchor="middle">بچے کی ضرورت</text>
+<text class="cb" x="600" y="435" text-anchor="middle">حفاظت • صحت • تعلیم</text>
+<text class="cb" x="600" y="465" text-anchor="middle">استحکام • جذباتی سکون</text>
+<text class="cb" x="600" y="495" text-anchor="middle">عمر کے مطابق آواز</text>
+
+<rect class="node" x="70" y="145" width="360" height="140" rx="18"/>
+<text class="nt" x="250" y="192" text-anchor="middle">۱ — براہِ راست بالغ رابطہ</text>
+<text class="nb" x="250" y="230" text-anchor="middle">شیڈول، صحت اور ضروری فیصلے</text>
+<text class="nb" x="250" y="257" text-anchor="middle">بالغ افراد خود طے کریں۔</text>
+
+<rect class="node" x="770" y="145" width="360" height="140" rx="18"/>
+<text class="nt" x="950" y="192" text-anchor="middle">۲ — بچے کو فریق نہ بنائیں</text>
+<text class="nb" x="950" y="230" text-anchor="middle">نہ پیغام رساں، نہ جاسوس،</text>
+<text class="nb" x="950" y="257" text-anchor="middle">نہ محبت/وفاداری کا امتحان۔</text>
+
+<rect class="node" x="70" y="600" width="360" height="140" rx="18"/>
+<text class="nt" x="250" y="647" text-anchor="middle">۳ — معمولات میں تسلسل</text>
+<text class="nb" x="250" y="685" text-anchor="middle">اسکول، نیند، صحت اور کھیل؛</text>
+<text class="nb" x="250" y="712" text-anchor="middle">ہر گھر میں یکساں ہونا لازم نہیں۔</text>
+
+<rect class="node" x="770" y="600" width="360" height="140" rx="18"/>
+<text class="nt" x="950" y="647" text-anchor="middle">۴ — ضروری معلومات بانٹیں</text>
+<text class="nb" x="950" y="685" text-anchor="middle">طبی، تعلیمی اور ہنگامی</text>
+<text class="nb" x="950" y="712" text-anchor="middle">معلومات محفوظ طریقے سے دیں۔</text>
+
+<rect class="node" x="420" y="120" width="360" height="140" rx="18"/>
+<text class="nt" x="600" y="167" text-anchor="middle">۵ — پرسکون handover</text>
+<text class="nb" x="600" y="205" text-anchor="middle">واضح وقت، سامان، مختصر گفتگو؛</text>
+<text class="nb" x="600" y="232" text-anchor="middle">بچے کے سامنے جھگڑا نہیں۔</text>
+
+<rect class="node" x="420" y="650" width="360" height="115" rx="18"/>
+<text class="nt" x="600" y="696" text-anchor="middle">۶ — رازداری اور احترام</text>
+<text class="nb" x="600" y="733" text-anchor="middle">نجی تفصیل بلااجازت شائع نہ کریں۔</text>
+
+<rect class="warn" x="130" y="790" width="940" height="88" rx="18"/>
+<text class="wt" x="600" y="824" text-anchor="middle">حفاظتی استثنا</text>
+<text class="wb" x="600" y="853" text-anchor="middle">تشدد، abuse، دھمکی یا coercion میں براہِ راست co-parenting/mediation فرض نہ کریں؛ مجاز حفاظتی و قانونی مدد لیں۔</text>
+</svg>
