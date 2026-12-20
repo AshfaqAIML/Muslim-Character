@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">معاشرتی غلط فہمیوں کی اصلاح — خواتین کے حقوق</title>
+  <desc id="desc">ایک غیر تصویری دو کالمی رہنما جس میں چار نقصان دہ معاشرتی غلط فہمیوں کے مقابل درست تعلیمی اصول، اور آخر میں محفوظ مدد کا راستہ دکھایا گیا ہے۔ اس میں کوئی انسانی یا مقدس شخصیت کی تصویر نہیں۔</desc>
+  <defs>
+    <style>
+      .heading{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:34px;font-weight:700;fill:#172554}
+      .sub{font-family:"Noto Sans Arabic",sans-serif;font-size:20px;fill:#334155}
+      .head{font-family:"Noto Sans Arabic",sans-serif;font-size:23px;font-weight:700;fill:#ffffff}
+      .body{font-family:"Noto Sans Arabic",sans-serif;font-size:20px;fill:#1e293b}
+      .small{font-family:"Noto Sans Arabic",sans-serif;font-size:17px;fill:#475569}
+      .box{fill:#ffffff;stroke:#cbd5e1;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1200" height="820" fill="#f8fafc"/>
+  <text x="600" y="62" class="heading" text-anchor="middle" direction="rtl">معاشرتی غلط فہمیوں کی اصلاح</text>
+  <text x="600" y="99" class="sub" text-anchor="middle" direction="rtl">رسم اور حق میں فرق پہچانیے</text>
+
+  <rect x="625" y="135" width="510" height="58" rx="14" fill="#9f1239"/>
+  <text x="880" y="173" class="head" text-anchor="middle" direction="rtl">نقصان دہ غلط فہمی</text>
+  <rect x="65" y="135" width="510" height="58" rx="14" fill="#0f766e"/>
+  <text x="320" y="173" class="head" text-anchor="middle" direction="rtl">درست تعلیمی اصول</text>
+
+  <g>
+    <rect x="625" y="215" width="510" height="105" rx="16" class="box"/>
+    <text x="1100" y="255" class="body" text-anchor="end" direction="rtl">مہر اور جہیز ایک ہی چیز ہیں</text>
+    <text x="1100" y="289" class="small" text-anchor="end" direction="rtl">یا دلہن کے گھر سے سامان مانگنا لازم ہے</text>
+    <rect x="65" y="215" width="510" height="105" rx="16" class="box"/>
+    <text x="540" y="255" class="body" text-anchor="end" direction="rtl">مہر بیوی کا حق ہے؛ جہیز الگ معاشرتی تصور ہے</text>
+    <text x="540" y="289" class="small" text-anchor="end" direction="rtl">تحفہ رضاکارانہ ہو؛ مطالبہ اور تحقیر نہ ہو</text>
+
+    <rect x="625" y="340" width="510" height="105" rx="16" class="box"/>
+    <text x="1100" y="380" class="body" text-anchor="end" direction="rtl">خاندان کی عزت کے لیے عورت پر دباؤ درست ہے</text>
+    <text x="1100" y="414" class="small" text-anchor="end" direction="rtl">خاموشی کو ہر حال میں خوش دلی نہ سمجھا جائے</text>
+    <rect x="65" y="340" width="510" height="105" rx="16" class="box"/>
+    <text x="540" y="380" class="body" text-anchor="end" direction="rtl">رائے، عزت اور رضامندی کو سنجیدگی سے لیا جائے</text>
+    <text x="540" y="414" class="small" text-anchor="end" direction="rtl">تفصیلی فقہی سوال C01 اور مستند عالم سے پوچھیں</text>
+
+    <rect x="625" y="465" width="510" height="105" rx="16" class="box"/>
+    <text x="1100" y="505" class="body" text-anchor="end" direction="rtl">گھر کے تمام کام صرف عورت کی ذمہ داری ہیں</text>
+    <text x="1100" y="539" class="small" text-anchor="end" direction="rtl">اس کی تعلیم، صحت اور آرام اہم نہیں</text>
+    <rect x="65" y="465" width="510" height="105" rx="16" class="box"/>
+    <text x="540" y="505" class="body" text-anchor="end" direction="rtl">گھریلو محنت قابلِ قدر؛ تعاون باہمی ہو</text>
+    <text x="540" y="539" class="small" text-anchor="end" direction="rtl">ذمہ داریاں حالات، وقت اور صلاحیت کے مطابق بانٹیں</text>
+
+    <rect x="625" y="590" width="510" height="105" rx="16" class="box"/>
+    <text x="1100" y="630" class="body" text-anchor="end" direction="rtl">بیوگی یا طلاق عورت کی بے عزتی کی وجہ ہے</text>
+    <text x="1100" y="664" class="small" text-anchor="end" direction="rtl">اسے بدنام یا سماجی طور پر الگ کیا جائے</text>
+    <rect x="65" y="590" width="510" height="105" rx="16" class="box"/>
+    <text x="540" y="630" class="body" text-anchor="end" direction="rtl">ہر عورت کا وقار اور بنیادی حقوق برقرار ہیں</text>
+    <text x="540" y="664" class="small" text-anchor="end" direction="rtl">احترام، رازداری اور مدد فراہم کریں</text>
+  </g>
+  <text x="600" y="755" class="small" text-anchor="middle" direction="rtl">خطرہ یا تشدد ہو تو اکیلے مقابلہ نہ کریں؛ محفوظ بالغ اور متعلقہ حفاظتی مدد سے رابطہ کریں۔</text>
+</svg>
