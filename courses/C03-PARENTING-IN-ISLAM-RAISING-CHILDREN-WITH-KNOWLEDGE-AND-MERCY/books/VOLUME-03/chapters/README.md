@@ -12,7 +12,7 @@
 | 14 | [Special Educational Needs and Individual Differences](CHAPTER-14-SPECIAL-EDUCATIONAL-NEEDS-AND-INDIVIDUAL-DIFFERENCES.md) | 5 files | 2 |
 | 15 | [Parents as Role Models](CHAPTER-15-PARENTS-AS-ROLE-MODELS.md) | 5 files | 2 |
 | 16 | [Partnership Between Parents](CHAPTER-16-PARTNERSHIP-BETWEEN-PARENTS.md) | 5 files | 2 |
-| 17 | [Raising Responsible and Independent Adults](../chapter-outlines/CHAPTER-17-OUTLINE.md) | Planned | 0 |
+| 17 | [Raising Responsible and Independent Adults](CHAPTER-17-RAISING-RESPONSIBLE-AND-INDEPENDENT-ADULTS.md) | 5 files | 2 |
 
 ## Chapter 14 files
 
@@ -32,14 +32,14 @@
 
 ## Progress
 
-- Volume III: **4/5 initial chapter packages; 8/10 planned SVG visuals.**
-- C03 overall: **16/17 initial chapter packages; 32/34 planned SVG visuals.**
+- Volume III: **5/5 initial chapter packages; 10/10 planned SVG visuals.**
+- C03 overall: **17/17 initial chapter packages; 34/34 planned SVG visuals.**
 - Volume I: 6/6 initial packages; 12/12 SVG visuals.
 - Volume II: 6/6 initial packages; 12/12 SVG visuals.
 
 ## Open review gates
 
-All religious sources remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, adolescent-development/clinical review, disability-led and rehabilitation review, inclusive education, current legal/service verification, sibling wellbeing, safeguarding, Urdu/Arabic proofing, editorial review, RTL/layout QA and SVG accessibility review remain open. Decisions D-03 and D-04 remain with the curriculum owner.
+All religious sources remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, child/adult-development and family review, financial-education review, disability-led and rehabilitation review, inclusive education, current legal/service verification where applicable, health, sibling wellbeing, safeguarding, Urdu/Arabic proofing, editorial review, RTL/layout QA and SVG accessibility review remain open. Decisions D-03 and D-04 remain with the curriculum owner.
 
 
 ## Chapter 15 files
@@ -58,3 +58,13 @@ All religious sources remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat sch
 - [Preliminary source register](source-registers/CHAPTER-16-SOURCE-REGISTER.md)
 - [Parenting Covenant Template SVG](visuals/CHAPTER-16-PARENTING-COVENANT-TEMPLATE.svg)
 - [Monthly Parenting Meeting Agenda SVG](visuals/CHAPTER-16-MONTHLY-PARENTING-MEETING-AGENDA.svg)
+
+
+## Chapter 17 files
+
+- [Urdu-first manuscript](CHAPTER-17-RAISING-RESPONSIBLE-AND-INDEPENDENT-ADULTS.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-17-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-17-SOURCE-REGISTER.md)
+- [Release milestones and family blessing-card SVG](visuals/CHAPTER-17-ADULT-READINESS-MILESTONES.svg)
+- [Life-skills checklist SVG](visuals/CHAPTER-17-LIFE-SKILLS-CHECKLIST.svg)
+
