@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">تصورِ حقیقت کا تقابلی چارٹ</title>
+<desc id="desc">اسلامی تصورِ حقیقت، فلسفیانہ مادّیّت اور دیگر فلسفیانہ موقف کا تقابل کرنے کے لیے سوالات پر مبنی خالی چارٹ۔ یہ کسی نظریے کی حتمی یا مکمل تعریف نہیں۔</desc>
+<rect width="1200" height="850" fill="#fbfaf7"/>
+<text x="600" y="60" text-anchor="middle" font-size="34" font-family="Noto Nastaliq Urdu, serif" fill="#173f52">تصورِ حقیقت: منصفانہ تقابل</text>
+<text x="600" y="102" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#52616b">پہلے منتخب نظریے کی درست تعریف کریں، پھر سوالات پر موازنہ کریں</text>
+<rect x="55" y="145" width="1090" height="75" rx="14" fill="#eaf0f2" stroke="#8ba0aa" stroke-width="2"/>
+<text x="1100" y="190" text-anchor="end" font-size="21" font-family="Noto Nastaliq Urdu, serif" fill="#173f52">منتخب فلسفیانہ موقف / ماخذ: ______________________________________________</text>
+<g font-family="Noto Nastaliq Urdu, serif" font-size="21" fill="#233746">
+<text x="1120" y="275" text-anchor="end">تقابلی سوال</text>
+<text x="805" y="275" text-anchor="middle">اسلامی تصور</text>
+<text x="385" y="275" text-anchor="middle">منتخب فلسفیانہ موقف</text>
+</g>
+<g stroke="#aebcc3" stroke-width="2" fill="#ffffff">
+<rect x="70" y="295" width="1060" height="88" rx="10"/>
+<rect x="70" y="393" width="1060" height="88" rx="10"/>
+<rect x="70" y="491" width="1060" height="88" rx="10"/>
+<rect x="70" y="589" width="1060" height="88" rx="10"/>
+<rect x="70" y="687" width="1060" height="88" rx="10"/>
+<path d="M530 295 V775 M930 295 V775" fill="none"/>
+</g>
+<g font-family="Noto Nastaliq Urdu, serif" font-size="19" fill="#233746" text-anchor="middle">
+<text x="1030" y="350">حقیقت میں کیا شامل ہے؟</text>
+<text x="730" y="350">____________________</text><text x="330" y="350">____________________</text>
+<text x="1030" y="448">علم کے ذرائع کیا ہیں؟</text>
+<text x="730" y="448">____________________</text><text x="330" y="448">____________________</text>
+<text x="1030" y="546">انسان اور کائنات کا تعلق؟</text>
+<text x="730" y="546">____________________</text><text x="330" y="546">____________________</text>
+<text x="1030" y="644">موت کے بعد کا موقف؟</text>
+<text x="730" y="644">____________________</text><text x="330" y="644">____________________</text>
+<text x="1030" y="742">معنی اور اخلاق کی بنیاد؟</text>
+<text x="730" y="742">____________________</text><text x="330" y="742">____________________</text>
+</g>
+<text x="600" y="818" text-anchor="middle" font-size="15" font-family="Noto Nastaliq Urdu, serif" fill="#52616b">کسی نظریے کو تمام سائنس دانوں یا تمام غیر مذہبی افراد کا موقف نہ کہیں؛ اختلافات درج کریں۔</text>
+</svg>
