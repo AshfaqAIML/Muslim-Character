@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">ہفتہ وار خاندانی مطالعے کا منصوبہ</title>
+  <desc id="desc">چار مرحلوں پر مشتمل reading hour poster: کتاب منتخب کریں، وقت طے کریں، ساتھ پڑھیں اور گفتگو کریں، پھر اگلے ہفتے کے لیے جائزہ لیں۔ لائبریری نہ ہو تو ادھار یا گھر کی کتابیں متبادل ہیں۔</desc>
+  <rect width="1200" height="900" rx="28" fill="#f7f6f0"/>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#29363b">
+    <text x="600" y="72" text-anchor="middle" font-size="39" font-weight="700">ہفتہ وار خاندانی مطالعہ</text>
+    <text x="600" y="118" text-anchor="middle" font-size="22">مختصر وقت • بچے کا انتخاب • گفتگو • تسلسل</text>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <rect x="90" y="175" width="470" height="235" rx="24" fill="#e6eee8" stroke="#779783" stroke-width="3"/>
+    <circle cx="325" cy="238" r="38" fill="#cfe0d4"/>
+    <text x="325" y="251" font-size="31" font-weight="700" fill="#345c43">1</text>
+    <text x="325" y="305" font-size="29" font-weight="700" fill="#345c43">کتاب منتخب کریں</text>
+    <text x="325" y="353" font-size="20" fill="#52665a">بچے کی دلچسپی کا موضوع</text>
+    <text x="325" y="383" font-size="18" fill="#52665a">گھر، ادھار یا لائبریری</text>
+    <rect x="640" y="175" width="470" height="235" rx="24" fill="#e8edf4" stroke="#7b91ae" stroke-width="3"/>
+    <circle cx="875" cy="238" r="38" fill="#d6e1f0"/>
+    <text x="875" y="251" font-size="31" font-weight="700" fill="#3b5673">2</text>
+    <text x="875" y="305" font-size="29" font-weight="700" fill="#3b5673">وقت طے کریں</text>
+    <text x="875" y="353" font-size="20" fill="#536981">ہفتے کا مناسب دن اور وقت</text>
+    <text x="875" y="383" font-size="18" fill="#536981">آرام اور دوسری ذمہ داریاں بھی</text>
+    <rect x="90" y="455" width="470" height="235" rx="24" fill="#f3ebdc" stroke="#b49a65" stroke-width="3"/>
+    <circle cx="325" cy="518" r="38" fill="#eadfbe"/>
+    <text x="325" y="531" font-size="31" font-weight="700" fill="#705a2e">3</text>
+    <text x="325" y="585" font-size="29" font-weight="700" fill="#705a2e">ساتھ پڑھیں</text>
+    <text x="325" y="633" font-size="20" fill="#756746">باری باری یا اونچی آواز میں</text>
+    <text x="325" y="663" font-size="18" fill="#756746">ضرورت پر آڈیو یا تصویری مواد</text>
+    <rect x="640" y="455" width="470" height="235" rx="24" fill="#eee7ef" stroke="#9d84a2" stroke-width="3"/>
+    <circle cx="875" cy="518" r="38" fill="#e0d2e3"/>
+    <text x="875" y="531" font-size="31" font-weight="700" fill="#654d6a">4</text>
+    <text x="875" y="585" font-size="29" font-weight="700" fill="#654d6a">گفتگو کریں</text>
+    <text x="875" y="633" font-size="20" fill="#6f5e73">آج کیا نیا سیکھا؟</text>
+    <text x="875" y="663" font-size="18" fill="#6f5e73">اگلے ہفتے کا موضوع منتخب کریں</text>
+  </g>
+  <rect x="90" y="745" width="1020" height="95" rx="20" fill="#fff" stroke="#d5ddd6" stroke-width="3"/>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <text x="600" y="787" font-size="23" font-weight="700" fill="#334b3e">یاد رکھیں</text>
+    <text x="600" y="820" font-size="19" fill="#52635a">کتابیں کم ہوں تو ادھار، تبادلہ یا گھر میں موجود مواد بھی کافی آغاز ہے۔</text>
+  </g>
+</svg>
