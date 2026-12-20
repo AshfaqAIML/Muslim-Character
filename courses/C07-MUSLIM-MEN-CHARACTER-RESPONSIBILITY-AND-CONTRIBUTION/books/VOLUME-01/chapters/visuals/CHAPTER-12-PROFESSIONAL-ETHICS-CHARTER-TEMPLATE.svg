@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1180" viewBox="0 0 900 1180" role="img" aria-labelledby="title desc">
+  <title id="title">Professional ethics charter template</title>
+  <desc id="desc">An Urdu educational worksheet for a learner to write three leadership commitments: honesty and amanah, fairness and consultation, and accountability and clean handover. Each commitment has blank lines for an action and a check. The lower panel reminds learners to choose a fictional or suitable role and not disclose private employment or financial information.</desc>
+  <rect width="900" height="1180" rx="34" fill="#f4f6f8"/>
+  <rect x="34" y="34" width="832" height="1112" rx="28" fill="#ffffff" stroke="#26374a" stroke-width="3"/>
+  <text x="450" y="100" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, sans-serif" font-size="36" text-anchor="middle" fill="#14263d" direction="rtl">میرا پیشہ ورانہ اخلاقی منشور</text>
+  <text x="450" y="145" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#526174">Three leadership commitments · Student worksheet</text>
+
+  <rect x="86" y="185" width="728" height="92" rx="16" fill="#edf3f8" stroke="#9db0c2" stroke-width="2"/>
+  <text x="774" y="225" font-family="Noto Naskh Arabic, sans-serif" font-size="22" text-anchor="end" fill="#14263d" direction="rtl">میرا کردار / ذمہ داری</text>
+  <line x1="115" y1="250" x2="590" y2="250" stroke="#8293a2" stroke-width="2"/>
+
+  <g font-family="Noto Naskh Arabic, sans-serif">
+    <rect x="86" y="310" width="728" height="210" rx="18" fill="#f5f7f9" stroke="#a5b6c5" stroke-width="2"/>
+    <circle cx="145" cy="365" r="30" fill="#26374a"/>
+    <text x="145" y="375" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+    <text x="770" y="360" font-size="27" text-anchor="end" fill="#14263d" direction="rtl">امانت اور دیانت</text>
+    <text x="770" y="402" font-size="18" text-anchor="end" fill="#394b5d" direction="rtl">میں کام، وقت، وسائل اور وعدوں میں سچائی کیسے رکھوں گا؟</text>
+    <text x="770" y="450" font-size="18" text-anchor="end" fill="#526174" direction="rtl">میرا عملی قدم:</text>
+    <line x1="125" y1="465" x2="620" y2="465" stroke="#8293a2" stroke-width="2"/>
+    <text x="770" y="495" font-size="18" text-anchor="end" fill="#526174" direction="rtl">میں اسے کیسے جانچوں گا؟</text>
+
+    <rect x="86" y="545" width="728" height="210" rx="18" fill="#f3f6f0" stroke="#a9b59b" stroke-width="2"/>
+    <circle cx="145" cy="600" r="30" fill="#435640"/>
+    <text x="145" y="610" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+    <text x="770" y="595" font-size="27" text-anchor="end" fill="#263b2b" direction="rtl">انصاف اور مشورہ</text>
+    <text x="770" y="637" font-size="18" text-anchor="end" fill="#435640" direction="rtl">میں تعلق کے بجائے مناسب معیار اور سب کی آواز کیسے سنوں گا؟</text>
+    <text x="770" y="685" font-size="18" text-anchor="end" fill="#526174" direction="rtl">میرا عملی قدم:</text>
+    <line x1="125" y1="700" x2="620" y2="700" stroke="#8293a2" stroke-width="2"/>
+    <text x="770" y="730" font-size="18" text-anchor="end" fill="#526174" direction="rtl">میں اسے کیسے جانچوں گا؟</text>
+
+    <rect x="86" y="780" width="728" height="210" rx="18" fill="#f8f1e9" stroke="#c5a989" stroke-width="2"/>
+    <circle cx="145" cy="835" r="30" fill="#7a5634"/>
+    <text x="145" y="845" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+    <text x="770" y="830" font-size="27" text-anchor="end" fill="#4e3926" direction="rtl">جواب دہی اور صاف حوالگی</text>
+    <text x="770" y="872" font-size="18" text-anchor="end" fill="#6b4c31" direction="rtl">میں اپنی غلطی، دوسروں کے کریڈٹ اور امانت کا خیال کیسے رکھوں گا؟</text>
+    <text x="770" y="920" font-size="18" text-anchor="end" fill="#526174" direction="rtl">میرا عملی قدم:</text>
+    <line x1="125" y1="935" x2="620" y2="935" stroke="#8293a2" stroke-width="2"/>
+    <text x="770" y="965" font-size="18" text-anchor="end" fill="#526174" direction="rtl">میں اسے کیسے جانچوں گا؟</text>
+  </g>
+
+  <rect x="86" y="1015" width="728" height="90" rx="16" fill="#fff8e8" stroke="#c6a45a" stroke-width="2"/>
+  <text x="450" y="1052" font-family="Noto Naskh Arabic, sans-serif" font-size="20" text-anchor="middle" fill="#5c4823" direction="rtl">فرضی یا مناسب تعلیمی کردار استعمال کریں۔</text>
+  <text x="450" y="1082" font-family="Noto Naskh Arabic, sans-serif" font-size="17" text-anchor="middle" fill="#5c4823" direction="rtl">ذاتی ملازمت، تنخواہ یا خاندانی مالی معلومات بتانا ضروری نہیں۔</text>
+</svg>
