@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–06 have initial five-file Urdu-first editorial packages; Chapters 07–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
+**Status: Initial drafting underway — Chapters 01–07 have initial five-file Urdu-first editorial packages; Chapters 08–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
 
 ## Book Identity
 
@@ -203,3 +203,22 @@ The manuscript follows the approved three-topic structure: (1) provision as wors
 No fixed budget percentage, emergency-fund amount, investment return, specific product, insurance/takaful recommendation, Zakat calculation, will form or inheritance chart is provided. The will-planning starter is a document-readiness checklist only. All human review gates remain open.
 
 C04 initial drafting progress is **6/12 chapter packages and 12/24 planned SVG visuals**. Chapters 07–12 remain at outline stage. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly/Hadith, J&K succession-law, regulated financial/insurance, education, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending.
+
+
+## Initial Drafting Record — Chapter 07 — 20 December 2026
+
+Chapter 07 — *Shared Educational Responsibility* — now has an initial five-file Urdu-first editorial package:
+
+- [Urdu-first manuscript](chapters/CHAPTER-07-SHARED-EDUCATIONAL-RESPONSIBILITY.md)
+- [Separate teacher answer key](chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Teaching Roles Matrix SVG](chapters/visuals/CHAPTER-07-TEACHING-ROLES-MATRIX.svg)
+- [Family Halaqah Guide SVG](chapters/visuals/CHAPTER-07-FAMILY-HALAQAH-GUIDE.svg)
+
+The manuscript preserves the approved three-topic outline: (1) shared parental responsibility for the child's deen education and the parents' own continued learning; (2) flexible role allocation by knowledge, aptitude, time, child need and access to qualified instruction; and (3) school selection, respectful teacher partnership and home learning. The outline's “father as imam-teacher; mother as first madrasa” wording is treated as a reminder of parental educational responsibility, not a rigid or exclusive gender division. One-parent households, guardians and other responsible caregivers are not treated as deficient.
+
+The family halaqah is explicitly an optional contemporary educational arrangement, not a prescribed ritual. Sahih Muslim 2699a is recorded only as a mosque-gathering research locator; it is not said to prescribe a home format, duration, schedule or sequence. The manuscript does not quote unverified Arabic or Urdu text. Qur'anic passages, Bukhari 7138, Muslim 2699a and classical references remain **UNVERIFIED** pending selected printed-edition collation, tafsir/sharh, translation and qualified Sunni Hanafi/Ahl-e-Sunnat review. NCF-SE 2023 and the RTE Act are education/legal context only; local applicability and current wording require professional review.
+
+Cross-course boundaries are preserved: C03 owns the child's age/stage learning journey; C04 Chapter 07 owns the parent-facing role-sharing and school-partnership framework. Chapters 02–03 own detailed maternal/paternal roles; Chapter 05 owns detailed father-child connection; Chapter 06 owns education-cost and family financial planning; Chapter 08 owns wider family decision-making.
+
+C04 initial drafting progress: **7/12 chapter packages and 14/24 planned SVG visuals**. Chapters 08–12 remain at outline stage. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly and Hadith review, family/parenting education, school/teacher, Indian/J&K education-law, child safeguarding, inclusion, Urdu/Arabic, editorial and SVG accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, safeguarding or publication approval is implied.
