@@ -829,3 +829,27 @@ Initial five-file Urdu-first package committed for *Parenting Through Adolescenc
 - Complete Urdu/Arabic proofreading, RTL layout tests, SVG accessibility/contrast checks, educational review and editorial review. Keep D-03 and D-04 open until curriculum-owner decisions.
 
 All religious entries remain **UNVERIFIED**. No Hadith grading, fiqh ruling, clinical diagnosis, safeguarding approval, scholarly approval or publication status may be represented as verified without documented human review.
+
+
+## C03 — Chapter 14 review and source-verification work — 20 December 2026
+
+Initial five-file Urdu-first package committed for *Special Educational Needs and Individual Differences*. Before review or publication:
+
+- Verify Qur'an 17:70, 80:1–10, 17:23–24, 25:74, 31:13–19, 46:15 and 66:6 against the approved printed Mushaf, Kanz-ul-Iman/approved Urdu translation and relevant tafsir. Record context, translator/edition and claim-fit. For Abasa 80:1–10, verify all reports about the occasion and interpretive discussion; do not identify a person or construct an unverified prophetic narrative as certain.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat review of language about dignity, trial, gift, patience, divine wisdom, blame, Prophetic tenderness and every religious implication. Do not claim a particular disability is divine punishment or the result of a parent's sin; do not claim to know Allah's specific wisdom in an individual case.
+- No specific Hadith text is currently quoted. If a report on mercy, care for vulnerable people, children or Prophetic conduct is needed, identify the exact report and collate its full wording, narrator, chain, printed edition, kitab/bab, number, grading, commentary and claim-fit. Do not insert an unverified report merely to satisfy a heading.
+- Review the chapter with disability-led and relevant clinical/rehabilitation specialists. Check respectful terminology and person-first/identity-first preference, disability/neurodiversity accuracy, developmental variation, diagnosis limitations, screening, professional roles, assessment referrals, therapies and assistive technology. The chapter must not diagnose or prescribe treatment.
+- Check the current consolidated RPwD Act 2016, Rules, amendments, J&K applicable regulations and local remedies. Confirm sections 3, 4, 7, 9, 16, 17 and 31. Preserve that section 31 refers specifically to children with benchmark disability aged 6–18. Do not overgeneralise legal entitlements or advise families on an individual legal case.
+- Recheck Samagra Shiksha's current scheme/framework, inclusive-education support, current State/UT plans, financial norms, IEP practice, special educator/resource-centre staffing and current district-level availability. The framework cited in the register is dated 12 October 2022 and is described as evolving; newer directions may supersede parts of it.
+- Recheck RBSK 2.0 current eligibility, 0–18 screening scope, 38-condition list and local DEIC referrals with district health authorities. Do not imply every diagnosis is covered or that a screening result is a diagnosis.
+- Recheck UDID / disability certificate application workflow, designated hospitals and medical authorities, benchmark thresholds, valid categories, documents, renewal, benefit eligibility and privacy rules. A certificate is not a measure of a child's worth and should not be portrayed as a prerequisite for dignity or all basic educational support.
+- Recheck PRASHAST current version, teacher training, school confidentiality, referral procedure and the explicit screening-not-diagnosis limitation. The 2022 NCERT booklet is a locator and may be superseded.
+- Verify RCI active CRR registration, exact professional category and scope for any named specialist. Check other regulators for medical/health providers. Do not guarantee competence from a title alone.
+- Recheck National Trust schemes, covered categories, age/eligibility, current list of registered organisations and centre availability. The National Trust Act's historical statutory title contains legacy terminology; use contemporary dignified language except in exact legal citations.
+- Review caregiver/sibling sections with a safeguarding professional. Ensure no child is made a permanent caregiver, messenger, therapist or parental substitute; siblings receive attention and the right to their own activities. Check privacy, parentification, abuse/neglect and unsafe-caregiver risks.
+- Obtain clinical/education review of respite and support-map wording. Respite must use a safe and trustworthy caregiver; no untrained or unsafe person should be assumed appropriate.
+- Adapt service maps to each State/UT/district at publication. Do not invent local phone numbers, centres, fees, benefits, waiting times or entitlement. Ensure all listed providers and contacts are checked immediately before release.
+- Review the advocacy-file exercise for data minimisation, consent/assent, health and education record privacy, accessibility and secure sharing.
+- Complete Urdu/Arabic proofreading, RTL layout, SVG accessibility and contrast checks, specialist education, legal and editorial review. Keep D-03 and D-04 open until curriculum-owner decisions.
+
+All religious entries remain **UNVERIFIED**. No diagnosis, therapy plan, professional credential, legal opinion, service entitlement, safeguarding approval, scholarly approval or publication clearance may be represented as verified without documented human review.
