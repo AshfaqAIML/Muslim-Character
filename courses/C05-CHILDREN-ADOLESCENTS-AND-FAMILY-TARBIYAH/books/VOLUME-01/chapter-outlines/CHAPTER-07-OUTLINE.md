@@ -9,7 +9,7 @@
 - **Volume:** I
 - **Chapter Number:** 7
 - **Target Learner:** 13–25 for learner edition; parent edition 18+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file Urdu-first editorial package committed 20 December 2026; human review pending
 
 **Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
@@ -102,3 +102,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Initial implementation record — 20 December 2026
+
+The initial five-file Urdu-first editorial package has been committed:
+
+- [Manuscript](../chapters/CHAPTER-07-FRIENDSHIPS-AND-PEER-PRESSURE.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Pressure Scenario Cards SVG](../chapters/visuals/CHAPTER-07-PRESSURE-SCENARIO-CARDS.svg)
+- [Open-Door Agreement SVG](../chapters/visuals/CHAPTER-07-OPEN-DOOR-AGREEMENT.svg)
+
+Initial draft completed; source collation, qualified religious review, education/parenting review, substance-use/clinical review, safeguarding review, Urdu/Arabic proofing, SVG accessibility and publication approval remain OPEN. The online hadith and Qur'anic locators are not approved project citations.
