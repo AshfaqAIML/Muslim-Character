@@ -1,3 +1,19 @@
+### C07 — Chapter 01 initial editorial package committed — 20 December 2026
+
+## Chapter 01 production record — 20 December 2026
+
+Chapter 01 — *What Does It Mean to Be a Muslim Man?* — has an initial five-file Urdu-first editorial package: manuscript, separate teacher answer key, preliminary source and verification register, Manhood Definitions Table SVG and Personal Responsibility Charter SVG. C07 first-draft progress is **1/13 initial chapter packages and 2/26 planned SVG visuals**. Chapters 02–13 remain outlines only.
+
+The manuscript follows the outline's three-topic scope: Islamic character and self-control; dominance versus responsibility, emotional maturity versus suppression and character versus reputation; and a personal responsibility charter. It avoids stereotypes about all men or cultures, does not equate strength with dominance, and does not define worth by income, marriage, fatherhood or physical ability. The charter is educational, not a religious oath; sharing is optional and no private disclosure is required.
+
+The source register records Qur'an 33:35, 23:8, 4:135 and 28:26, plus Bukhari 6114, Muslim 2609a–b and Tirmidhi 3895. No Arabic or verbatim translation is reproduced. Online locators are preliminary only; print-edition reconciliation and qualified Sunni Hanafi/Ahl-e-Sunnat and Hadith review remain pending. All sources remain unverified or in need of specialist review.
+
+Educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly or publication approval is implied.
+
+**Next C07 task:** Chapter 02 — *Faith, Accountability and Self-Discipline.*
+
+---
+
 ### C01 — Chapter 10 initial editorial package committed — 20 December 2026
 
 ## Chapter 10 production record — 20 December 2026
@@ -184,7 +200,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | C04 — Motherhood and Fatherhood | 1 | Chapters 01–12 manuscripts, separate teacher keys, preliminary source registers and 24 original SVG visuals committed | 12 / 12 | Initial drafts — review pending |
 | C05 — Childhood and Adolescent Tarbiyah | 1 | Chapters 01–12 Urdu-first manuscripts, separate teacher keys, preliminary source registers and 24 original SVG visuals committed | 12 / 12 | Initial drafts — review pending |
 | C06 — Muslim Women | 2 | Chapters 01–14 initial Urdu-first manuscripts, separate teacher keys, preliminary source registers and 28 original SVG visuals committed | 14 / 14 planned | Initial drafts — review pending |
-| C07 — Muslim Men | 1 | No manuscript workspace found | 0 / planned | Planned |
+| C07 — Muslim Men | 1 | Chapter 01 initial five-file Urdu-first package and 2 SVGs committed; review pending | 1/13 packages · 2/26 SVGs | Initial draft production |
 
 ### School D — Islam and the Modern World
 
