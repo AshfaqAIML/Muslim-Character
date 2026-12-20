@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–04 have initial five-file Urdu-first editorial packages; Chapters 05–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
+**Status: Initial drafting underway — Chapters 01–05 have initial five-file Urdu-first editorial packages; Chapters 06–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
 
 ## Book Identity
 
@@ -159,3 +159,26 @@ Contemporary source leads include NHM SSBSK Operational Guidelines 2026, WHO mat
 Cross-course boundaries: C04 Chapter 02 owns maternal status/responsibilities and general support; Chapter 05 owns detailed father-child presence/emotional support; Chapter 06 owns detailed household financial architecture; C03 owns the child's fuller age/stage parenting curriculum. C04 Chapter 04 focuses on maternal health/postnatal care and a concise first-year developmental overview.
 
 C04 initial drafting progress is **4/12 chapter packages and 8/24 planned SVG visuals**. Chapters 05–12 remain at outline stage. Obstetric/maternal-health, paediatric, perinatal mental-health, Hanafi/scholarly, family, safeguarding, local service, Urdu/Arabic, educational, editorial and accessibility review remain open.
+
+
+## Initial Drafting Record — Chapter 05 — 20 December 2026
+
+Chapter 05 — *Fatherhood, Presence and Emotional Support* — now has an initial five-file Urdu-first editorial package:
+
+- [Manuscript](chapters/CHAPTER-05-FATHERHOOD-PRESENCE-AND-EMOTIONAL-SUPPORT.md)
+- [Separate teacher answer key](chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Father Presence Ladder SVG](chapters/visuals/CHAPTER-05-FATHER-PRESENCE-LADDER.svg)
+- [Bedtime Ritual Card SVG](chapters/visuals/CHAPTER-05-BEDTIME-RITUAL-CARD.svg)
+
+The chapter follows the approved three-topic outline: (1) Prophetic tenderness with children, the Usamah/al-Hasan report, the Fatimah welcome report and listening at the child's level; (2) a daily ten-minute father-child connection practice, individual activities and entering the child's world; and (3) warmth with clear limits, bedtime routine and repair after anger.
+
+**Source qualifications:** The chapter distinguishes Bukhari 5997 (affection for al-Hasan), Bukhari 6003 (Usamah and al-Hasan together), Tirmidhi 3872 and Abu Dawud 5217 (Fatimah's reciprocal welcome). Tirmidhi's quoted grading and the page's separate Darussalam grade are recorded distinctly; Abu Dawud's page displays al-Albani's grade. All Hadith locators remain UNVERIFIED pending selected printed-edition collation and specialist review.
+
+The ten-minute practice is a flexible starting point, not a scientifically established minimum or measure of parental love. C03 Chapter 11 has its own fifteen-minute daily listening activity; these are educational exercises with different scope, not thresholds. The chapter preserves distinctions between affection and unwanted touch, listening and forced eye contact, warmth and permissiveness, apology and abandoning reasonable boundaries, and a bedtime sequence and a prescribed religious ritual.
+
+Contemporary reference leads include a 2026 father-involvement meta-analysis (65 studies; weighted correlations .10–.22, associations not proof of causation), a 2024 systematic review on father involvement and early emotion regulation (ten studies; no significant direct links in the abstract, with moderated associations), UNICEF Asia-Pacific positive parenting guidance (20 April 2026), CDC child-led play guidance, UNICEF communication resources, the WHO-hosted Parenting for Lifelong Health parent handbook and parent anger-repair guidance. These are educational/research references, not Islamic primary evidence or outcome guarantees.
+
+Cross-course boundaries: C04 Chapter 03 owns general paternal role/duties; Chapter 06 owns detailed financial provision and household finance; C03 Chapter 11 owns detailed age-based communication/listening; C03 Chapter 15 owns broad parent role-modelling; C03 Chapter 16 owns partnership between parents. C04 Chapter 05 focuses specifically on father-child connection, warmth, routines and repair.
+
+C04 initial drafting progress: **5/12 chapter packages and 10/24 planned SVG visuals**. Chapters 06–12 remain at outline stage. Qualified Sunni Hanafi/Ahl-e-Sunnat Hadith and scholarly review, child/family education, developmental and safeguarding review, Urdu/Arabic proofreading, editorial and SVG accessibility review remain open.
