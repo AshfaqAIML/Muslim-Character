@@ -1,3 +1,13 @@
+### C01 — Chapter 08 initial editorial package committed — 20 December 2026
+
+Chapter 08 — *Family Involvement and Cultural Practices* — now has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original accessible non-depictive SVG visuals (Family Boundary Map; Wedding Culture Audit Checklist). C01 first-draft progress is **8/12 initial chapter packages and 16/24 planned SVG visuals**. It follows the approved outline: family honour and the new home's standing; consultation with parents while retaining responsible household decision-making; balanced, accountable leadership; lawful custom and rejecting practices that violate rights; wedding-culture audit; respectful in-law boundaries; the new household's legitimate rights without erasing parents' rights; and conflict de-escalation. The family-involvement agreement addresses visits, finances and decision rights. Activities may use fictional examples. The manuscript avoids individual fiqh/legal rulings and distinguishes custom, ethics, Hanafi fiqh and local law. Mediation is not recommended as a default where coercion, threats or abuse make it unsafe.
+
+All Qur'anic, Hadith and classical fiqh leads remain **UNVERIFIED**. Printed-source collation, tafsir/sharh, Hadith authentication if selected, qualified Sunni Hanafi/Ahl-e-Sunnat review, educational, safeguarding, current local legal, Urdu/Arabic, editorial and accessibility gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal or publication approval is implied.
+
+**Next C01 task:** Chapter 09 — *Premarital Conversations*.
+
+---
+
 ### C01 — Chapter 07 initial editorial package committed — 20 December 2026
 
 Chapter 07 — *Expectations and Communication* — now has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original accessible non-depictive SVG visuals (Expectation Alignment Worksheet; Weekly Check-in Agenda). C01 first-draft progress is **7/12 initial chapter packages and 14/24 planned SVG visuals**. It follows the approved outline: expectations about roles, money, family and religious practice; unspoken rules and respectful compromise; speaker–listener practice, weekly check-in and repair phrases; and adjustment to two family cultures, homesickness and in-law relationships. Activities are optional and can use fictional examples. Modern communication exercises are not presented as Prophetic formulas. Coercion, threats and abuse are not framed as ordinary disagreements; safety and qualified support take priority.
