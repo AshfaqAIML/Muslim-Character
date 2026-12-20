@@ -1,6 +1,6 @@
 # C05 Course Architecture — v1.0
 
-**Status: planning architecture with initial Chapter 01–11 draft packages.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+**Status: planning architecture with initial Chapter 01–12 draft packages.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
 
 ## Course Identity
 
@@ -12,7 +12,7 @@
 - **Target age:** 13–25 for learner edition; parent edition 18+
 - **Prerequisites:** B05 and B06
 - **Primary discipline:** Youth Tarbiyah and developmental education
-- **Course status:** Initial drafting underway — Chapters 01–11 five-file Urdu-first packages committed; Chapter 12 remains outline-only; all human review gates open
+- **Course status:** Initial drafting underway — Chapters 01–12 five-file Urdu-first packages committed; all human review gates remain open; all human review gates open
 
 ## Course Description
 
@@ -150,3 +150,14 @@ The [Chapter production index](books/VOLUME-01/chapters/README.md) records the i
 Practical content covers budgeting and safe banking; cooking, food hygiene and laundry; documents, calendars and administration; health-service navigation and safe medication principles; recognising the limits of DIY repairs; and personal ownership of Islamic learning/practice. C05 Chapter 03 retains foundational responsibility/chore teaching; Chapter 04 retains bulugh/taklif/fiqh; C04 Chapter 06 retains family financial architecture. No individual financial, medical, legal or fiqh advice is issued.
 
 The coming-of-age recognition event is optional family/cultural practice, not a prescribed Islamic ritual or a marker of legal adulthood, bulugh or taklif. Personal du'a is not assigned a fixed text or ritual. Home-return agreements are framed around consent, privacy, dignity, safety and fair shared contribution; coercion or abuse requires safeguarding support, not forced reconciliation. UNICEF, RBI, WHO, NHM, FSSAI, DigiLocker and MHA sources provide educational/service context only. Qur'anic and general Hadith leads remain UNVERIFIED. All scholarly, educational, financial, health, safeguarding, Urdu/Arabic, editorial and accessibility review gates remain open.
+
+
+## Chapter 12 implementation note — 20 December 2026
+
+The [Chapter production index](books/VOLUME-01/chapters/README.md) records the initial five-file Urdu-first package. The manuscript follows the approved topics of protection duties, possible indicators/grooming and disclosure/reporting/recovery. It includes family and institutional safeguarding principles, non-specific warning signs, high-level online grooming awareness and a calm, non-leading response to disclosure.
+
+The legal discussion distinguishes the course's 13–25 learner band from POCSO's under-18 definition of a child. For relevant suspected POCSO offences involving a child, Section 19 reporting is to SJPU/local police; institutional internal handling is not a substitute. 112 is emergency response; 1098 is the child helpline under Mission Vatsalya integrated with ERSS-112. NCPCR POCSO e-Box and the J&K/Ladakh portal are additional complaint pathways. Legal applicability, current rules, local services and institutional duties require qualified review.
+
+The manuscript does not turn indicators into proof, does not require disclosure, and does not ask teachers/parents to investigate, interview repeatedly, confront the alleged person or mediate. Medical/forensic steps remain with qualified professionals and competent authorities. Child sexual imagery must not be copied or circulated. Recovery support must preserve survivor dignity, privacy, safety and autonomy; forced forgiveness or reconciliation is not prescribed.
+
+Qur'anic and Hadith leads remain UNVERIFIED pending printed-source collation and qualified review. All legal, clinical, safeguarding, educational, scholarly, Urdu/Arabic, editorial and accessibility gates remain open. No legal, clinical, scholarly or publication approval is implied.
