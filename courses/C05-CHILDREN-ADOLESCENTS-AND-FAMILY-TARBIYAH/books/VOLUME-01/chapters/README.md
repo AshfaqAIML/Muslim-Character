@@ -13,7 +13,7 @@
 | 02 | [The Stages of Human Development](CHAPTER-02-THE-STAGES-OF-HUMAN-DEVELOPMENT.md) | 5 files | 2 |
 | 03 | [Teaching Responsibility Gradually](CHAPTER-03-TEACHING-RESPONSIBILITY-GRADUALLY.md) | 5 files | 2 |
 | 04 | [Puberty and Religious Accountability](CHAPTER-04-PUBERTY-AND-RELIGIOUS-ACCOUNTABILITY.md) | 5 files | 2 |
-| 05 | [Personal Hygiene and Taharah](../chapter-outlines/CHAPTER-05-OUTLINE.md) | Outline only | 0 |
+| 05 | [Personal Hygiene and Taharah](CHAPTER-05-PERSONAL-HYGIENE-AND-TAHARAH.md) | 5 files | 2 |
 | 06 | [Modesty, Privacy and Boundaries](../chapter-outlines/CHAPTER-06-OUTLINE.md) | Outline only | 0 |
 | 07 | [Friendships and Peer Pressure](../chapter-outlines/CHAPTER-07-OUTLINE.md) | Outline only | 0 |
 | 08 | [Identity and Self-Respect](../chapter-outlines/CHAPTER-08-OUTLINE.md) | Outline only | 0 |
@@ -22,7 +22,7 @@
 | 11 | [Preparing Young People for Adulthood](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Outline only | 0 |
 | 12 | [Safeguarding and Responding to Abuse](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Outline only | 0 |
 
-**Initial production progress:** 4/12 chapter packages and 8/24 planned SVG visuals.
+**Initial production progress:** 5/12 chapter packages and 10/24 planned SVG visuals.
 
 ## Chapter 01 files
 
@@ -106,3 +106,22 @@
 - Physical/emotional descriptions are non-graphic and non-diagnostic; no personal bodily disclosures or public status decisions.
 - The milestone conversation kit preserves privacy while directing medical questions to clinicians and fiqh questions to qualified scholars.
 - WHO, HHS, NHS, Mayo Clinic and India's National Health Mission provide health/developmental/service context, not fiqh proof.
+
+
+## Chapter 05 files
+
+- [Urdu-first manuscript](CHAPTER-05-PERSONAL-HYGIENE-AND-TAHARAH.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Puberty Taharah Card SVG](visuals/CHAPTER-05-PUBERTY-TAHARAH-CARD.svg)
+- [Personal Hygiene Checklist SVG](visuals/CHAPTER-05-PERSONAL-HYGIENE-CHECKLIST.svg)
+
+## Chapter 05 scope notes
+
+- Distinguishes body hygiene, ritual taharah, wudu, ghusl and najasah.
+- Introduces common Hanafi ghusl causes and three faraid only at a high level; detailed conditions and exceptions remain UNVERIFIED pending selected printed-source and scholar review.
+- Hayd, nifas, istihadah, discharge, irregular bleeding, wudu nullifiers, date calculations and qada are not reduced to a personal chart.
+- Everyday hygiene covers hands, teeth, skin, sweat, clothes, menstrual product care, and mosque/gym preparation.
+- Menstrual product selection is preference/access-based; reusable material requires washing and complete drying; used products are disposed of safely and not flushed.
+- No public disclosure of personal menstrual dates, discharge, ghusl reasons or impurity experiences. Same-gender guidance may be arranged where appropriate without delaying medical or safeguarding support.
+- WHO, Government of India/NHM, UNICEF and NHS resources provide health/hygiene context, not fiqh proof or personal diagnosis.
