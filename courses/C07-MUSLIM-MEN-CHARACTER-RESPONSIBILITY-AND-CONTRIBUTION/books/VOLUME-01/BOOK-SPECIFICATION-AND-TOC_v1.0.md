@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial draft production.** Chapters 01–06 have initial five-file Urdu-first packages; Chapters 07–13 remain outlines only. Source collation and all scholarly, educational, safeguarding, language, editorial and accessibility reviews remain pending. Nothing on this page is publication-approved.
+**Status: Initial draft production.** Chapters 01–07 have initial five-file Urdu-first packages; Chapters 08–13 remain outlines only. Source collation and all scholarly, educational, safeguarding, language, editorial and accessibility reviews remain pending. Nothing on this page is publication-approved.
 
 ## Book Identity
 
@@ -17,12 +17,12 @@
 
 | Measure | Current status |
 |---|---:|
-| Chapter packages | 6/13 |
-| Original SVG visuals | 12/26 |
-| Source registers | 6/13 |
+| Chapter packages | 7/13 |
+| Original SVG visuals | 14/26 |
+| Source registers | 7/13 |
 | Scholarly and other human reviews | Pending |
 
-Chapters 01–06 each have a manuscript, separate teacher answer key, preliminary source register and two original SVG visuals. Chapter 06 includes the Father Connection Guide and Blessing Script Card. Chapter-to-volume assignment remains a proposal under D-03; this status update does not approve the allocation.
+Chapters 01–07 each have a manuscript, separate teacher answer key, preliminary source register and two original SVG visuals. Chapter 06 includes the Father Connection Guide and Blessing Script Card; Chapter 07 includes the Halal Career Compass and Generosity Commitment Card. Chapter-to-volume assignment remains a proposal under D-03; this status update does not approve the allocation.
 
 ## Purpose and Scope
 
@@ -63,7 +63,8 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 
 ## Source and Reference Requirements
 
-- **Qur'anic anchors (course level):** 4:29; 4:135; 9:105; 17:34; 23:8; 28:26; 33:35; 62:10.
+- **Chapter 07-specific research lead:** Qur'an 2:275–279 is additionally registered for the riba discussion; it is a chapter-specific lead, not an expansion of the course-level anchor list. Its Urdu translation, tafsir, Hanafi application and all modern-contract examples require specialist review.
+- **Qur'anic anchors (course level): 4:29; 4:135; 9:105; 17:34; 23:8; 28:26; 33:35; 62:10.
 - **Hadith source areas (course level):** Sahih al-Bukhari and Muslim, Kitab al-Nikah, Kitab al-Adab, Kitab al-Buyu and narrations concerning responsibility and family conduct; Riyad al-Salihin, relevant ethical chapters.
 - **Relevant scholars:** Abu Hanifa, al-Ghazali, al-Nawawi, Shah Waliullah, Ibn Hajar and Imam Ahmad Raza Khan.
 - **Supplementary reading:** *Riyad al-Salihin*, *Al-Adab al-Mufrad*, *Bidayat al-Hidaya* and selected Hanafi family and commercial jurisprudence.
