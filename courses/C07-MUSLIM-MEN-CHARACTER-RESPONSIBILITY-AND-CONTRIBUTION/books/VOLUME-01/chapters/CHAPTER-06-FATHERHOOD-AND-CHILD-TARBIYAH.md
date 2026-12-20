@@ -276,4 +276,4 @@
 - قرآن مجید: سورۃ لقمان 31:13–19؛ سورۃ التحریم 66:6؛ سورۃ ابراہیم 14:40؛ سورۃ الفرقان 25:74۔
 - حدیث: صحیح البخاری 893؛ صحیح البخاری 5997؛ صحیح البخاری 2587؛ صحیح مسلم 2316؛ صحیح مسلم 1631۔
 - متعلقہ نصوص کی ابتدائی شناخت Source Register میں درج ہے۔ مطبوعہ نسخوں، تراجم، سیاق، نمبرنگ، تفسیر، حدیثی شرح اور اہلِ علم سے تصدیق باقی ہے۔
-- مزید مطالعاتی روابط: C03 — Parenting in Islam اور C04 — Mothers, Fathers and Their Responsibilities؛ یہ زیادہ تفصیلی الگ نصاب ہیں، اس باب کا متبادل نہیں۔
+- مزید مطالعاتی روابط: [C03 — Parenting in Islam: Raising Children With Knowledge and Mercy](../../../../C03-PARENTING-IN-ISLAM-RAISING-CHILDREN-WITH-KNOWLEDGE-AND-MERCY/README.md) اور [C04 — Mothers, Fathers and Their Responsibilities](../../../../C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/README.md)۔ C03 بچوں کی نشوونما اور تربیت کا الگ نصاب ہے؛ C04 بالغ سیکھنے والوں (18+) کے لیے والدین کی مشترکہ ذمہ داریوں کا تفصیلی نصاب ہے۔ یہ دونوں C07 کے اس 13+ تعلیمی باب کا متبادل نہیں۔
