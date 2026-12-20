@@ -3,8 +3,8 @@
 **School C — The Muslim Family and Relationships** · Permanent course ID C07
 
 This C07 workspace contains the course architecture, volume specification and chapter
-outlines. **Chapters 01–07 now have initial five-file Urdu-first editorial packages**; the
-remaining six chapters are not yet drafted. The package is an initial draft only:
+outlines. **Chapters 01–08 now have initial five-file Urdu-first editorial packages**; the
+remaining five chapters are not yet drafted. The package is an initial draft only:
 source collation and scholarly, educational, safeguarding, language, editorial and
 accessibility reviews remain pending. Nothing is publication-approved.
 
@@ -40,13 +40,17 @@ accessibility reviews remain pending. Nothing is publication-approved.
 - [Chapter 07 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
 - [Chapter 07 source and verification register](books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
 - [Chapter 07 visuals — Halal Career Compass and Generosity Commitment Card](books/VOLUME-01/chapters/visuals/)
+- [Chapter 08 manuscript — Emotional Maturity and Communication](books/VOLUME-01/chapters/CHAPTER-08-EMOTIONAL-MATURITY-AND-COMMUNICATION.md)
+- [Chapter 08 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Chapter 08 source and verification register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Chapter 08 visuals — Emotion Vocabulary Card and Listening Drills Sheet](books/VOLUME-01/chapters/visuals/)
 
 ## Quick facts
 
 - Core textbook: *The Muslim Man: Faith, Character, Responsibility and Service*
 - Planned volumes: 1 · Planned chapters: 13
 - Target age: 13+ · Prerequisites: A02, B01 and B05
-- Status: **Chapters 01–07 initial packages committed — 7/13; source collation and reviews pending**
+- Status: **Chapters 01–08 initial packages committed — 8/13; source collation and reviews pending**
 
 ## How to write a chapter here
 
