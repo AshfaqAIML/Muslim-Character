@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">Monthly Household Budget Worksheet</title>
+<desc id="desc">A printable blank worksheet with columns for budget category, planned amount, actual amount and notes, plus a reminder to protect privacy and review debt and savings.</desc>
+<rect width="1200" height="820" rx="24" fill="#fbfaf6"/>
+<text x="600" y="65" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="700" fill="#253443">MONTHLY HOUSEHOLD BUDGET</text>
+<text x="600" y="105" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#526170">Fill in together • use realistic figures • review without blame</text>
+<rect x="55" y="145" width="1090" height="62" rx="10" fill="#dce8f2" stroke="#607b91" stroke-width="2"/>
+<g font-family="sans-serif" font-size="20" fill="#253443"><text x="80" y="184">Month:</text><line x1="155" y1="188" x2="430" y2="188" stroke="#607b91" stroke-width="2"/><text x="500" y="184">Review date:</text><line x1="625" y1="188" x2="900" y2="188" stroke="#607b91" stroke-width="2"/></g>
+<rect x="55" y="235" width="1090" height="58" fill="#334e68"/>
+<g font-family="sans-serif" font-size="20" font-weight="700" fill="#ffffff"><text x="80" y="272">CATEGORY</text><text x="500" y="272">PLANNED</text><text x="700" y="272">ACTUAL</text><text x="890" y="272">NOTES</text></g>
+<g stroke="#aab4bd" stroke-width="2" fill="none">
+<path d="M55 293 H1145 M55 355 H1145 M55 417 H1145 M55 479 H1145 M55 541 H1145 M55 603 H1145 M55 665 H1145 M55 727 H1145"/>
+<path d="M460 235 V727 M660 235 V727 M850 235 V727"/>
+</g>
+<g font-family="sans-serif" font-size="19" fill="#253443">
+<text x="80" y="333">Income</text><text x="80" y="395">Housing and bills</text><text x="80" y="457">Food and essentials</text><text x="80" y="519">Travel / education</text><text x="80" y="581">Debt repayment</text><text x="80" y="643">Emergency savings</text><text x="80" y="705">Zakat / sadaqah / other</text>
+</g>
+<text x="600" y="780" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#526170">Do not write account passwords, PINs, OTPs or sensitive identifiers on this sheet.</text>
+</svg>
