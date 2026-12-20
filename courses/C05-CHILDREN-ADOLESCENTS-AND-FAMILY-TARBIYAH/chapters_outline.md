@@ -904,7 +904,7 @@ The package follows all three approved topics and the practical strengths-and-id
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — Adolescence and Beyond (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 13–25 for learner edition; parent edition 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first editorial package committed 20 December 2026; human review pending.
 
 **Educational purpose**
 
@@ -975,6 +975,17 @@ Why it belongs here: the chapter carries its part's purpose — puberty, identit
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: B01 (Teaching character to children).
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+
+
+**Implementation files — 20 December 2026**
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-09-DIGITAL-MEDIA-AND-ONLINE-RISKS.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Digital Risk Map SVG](books/VOLUME-01/chapters/visuals/CHAPTER-09-DIGITAL-RISK-MAP.svg)
+- [Family Media Agreement SVG](books/VOLUME-01/chapters/visuals/CHAPTER-09-FAMILY-MEDIA-AGREEMENT.svg)
+
+The initial package preserves the approved risks/protection/discernment topics and family media agreement activity. It distinguishes content/contact/conduct risks; uses careful non-diagnostic gaming and grooming language; co-configures settings; establishes the no-punish reporting rule; and teaches source verification and screen-free reset. D05 owns detailed digital ethics/attention/cyberbullying/online relationship/gaming curricula; C05 Chapter 12 owns detailed abuse response and legal reporting. Qur'an 49:6 remains UNVERIFIED. Contemporary online-safety sources are contextual and not Islamic proof or Indian legal advice. Current India/J&K law and reporting pathways require qualified human review. All review and publication gates remain open.
 
 ---
 
