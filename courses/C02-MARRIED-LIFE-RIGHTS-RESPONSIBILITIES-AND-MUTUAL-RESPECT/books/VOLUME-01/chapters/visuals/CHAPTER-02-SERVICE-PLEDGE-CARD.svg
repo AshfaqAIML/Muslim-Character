@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">خدمت اور خیرخواہی — رضاکارانہ عہد</title>
+<desc id="desc">اردو تعلیمی کارڈ جو رضاکارانہ خدمت، احترام اور انصاف کے لیے تین خالی عہد پیش کرتا ہے، اور واضح کرتا ہے کہ کسی کو واجب حق یا تحفظ چھوڑنے پر مجبور نہیں کیا جا سکتا۔</desc>
+<rect width="1200" height="1500" fill="#f5f2ea"/>
+<rect x="48" y="48" width="1104" height="1404" rx="34" fill="#fff" stroke="#d8d0c0" stroke-width="3"/>
+<rect x="48" y="48" width="1104" height="225" rx="34" fill="#263d38"/>
+<text x="600" y="135" text-anchor="middle" font-family="Noto Naskh Arabic, sans-serif" font-size="49" font-weight="700" fill="#fff">خدمت اور خیرخواہی</text>
+<text x="600" y="200" text-anchor="middle" font-family="Noto Naskh Arabic, sans-serif" font-size="27" fill="#e7dfce">حق کی ادائیگی کے ساتھ رضاکارانہ بھلائی</text>
+<g font-family="Noto Naskh Arabic, sans-serif">
+<rect x="110" y="335" width="980" height="220" rx="24" fill="#eaf0e9" stroke="#6f8b73" stroke-width="3"/>
+<text x="1015" y="395" text-anchor="end" font-size="31" font-weight="700" fill="#31553b">میری ایک رضاکارانہ خدمت</text>
+<line x1="180" y1="475" x2="1015" y2="475" stroke="#8c9d8c" stroke-width="2"/>
+<line x1="180" y1="515" x2="1015" y2="515" stroke="#8c9d8c" stroke-width="2"/>
+<rect x="110" y="600" width="980" height="220" rx="24" fill="#e9eff6" stroke="#7189a8" stroke-width="3"/>
+<text x="1015" y="660" text-anchor="end" font-size="31" font-weight="700" fill="#344f70">ایک باعزت گفتگو یا تعاون</text>
+<line x1="180" y1="740" x2="1015" y2="740" stroke="#8d9caf" stroke-width="2"/>
+<line x1="180" y1="780" x2="1015" y2="780" stroke="#8d9caf" stroke-width="2"/>
+<rect x="110" y="865" width="980" height="220" rx="24" fill="#f8eee1" stroke="#c29354" stroke-width="3"/>
+<text x="1015" y="925" text-anchor="end" font-size="31" font-weight="700" fill="#7a5526">ایک منصفانہ اور ممکن قدم</text>
+<line x1="180" y1="1005" x2="1015" y2="1005" stroke="#c2a77f" stroke-width="2"/>
+<line x1="180" y1="1045" x2="1015" y2="1045" stroke="#c2a77f" stroke-width="2"/>
+<rect x="110" y="1130" width="980" height="260" rx="24" fill="#f6e9e8" stroke="#bd7770" stroke-width="3"/>
+<text x="600" y="1195" text-anchor="middle" font-size="31" font-weight="700" fill="#793d38">ضروری یاد دہانی</text>
+<text x="1015" y="1255" text-anchor="end" font-size="24" fill="#4a302e">• اپنے واجب حق، نفقہ یا تحفظ سے دست بردار ہونا لازم نہیں۔</text>
+<text x="1015" y="1305" text-anchor="end" font-size="24" fill="#4a302e">• خدمت رضاکارانہ بھلائی ہے، جبر یا دباؤ نہیں۔</text>
+<text x="1015" y="1355" text-anchor="end" font-size="24" fill="#4a302e">• کسی کو نجی زندگی کی تفصیل ظاہر کرنے کی ضرورت نہیں۔</text>
+</g>
+</svg>
