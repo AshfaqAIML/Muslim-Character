@@ -745,3 +745,23 @@ Initial five-file package committed for *Manners, Character and Habits*. Before 
 - Complete educational, Urdu/Arabic, editorial and accessibility checks; validate right-to-left layout and both SVGs. Keep D-03 and D-04 open until curriculum-owner decision.
 
 All religious entries remain UNVERIFIED. No Hadith grading, fiqh ruling, educational/clinical approval or publication status may be represented as verified without documented human review.
+
+
+## C03 — Chapter 09 review and source-verification work — 20 December 2026
+
+Initial five-file package committed for *Education and Intellectual Development*. Before review or publication:
+
+- Verify Qur'an 96:1–5, 20:114, 58:11, 39:9 and 31:13–19 (and any other passage retained) against the approved printed Mushaf, Kanz-ul-Iman/approved Urdu translation and relevant tafsir. Preserve each verse's context and claim-fit, particularly the revelation context of 20:114.
+- Collate Bukhari 68, 69 and 5027 and Muslim 2699a against selected printed editions: narrator, chain, exact Arabic, book/chapter, edition-specific numbering, translation, variants, commentary and qualified review.
+- Obtain Sunni Hanafi/Ahl-e-Sunnat scholarly review of any doctrinal or fiqh classification of knowledge. Do not claim every information-gathering activity is automatically worship or that all categories of knowledge have identical rulings.
+- Check AAP's 2026 *Framework for Approaching Healthy Mental and Emotional Development in Pediatrics* in full; record its 5–10 school-age content, US clinical context, cited evidence and limits.
+- Check UNICEF Asia-Pacific 6–10 positive-parenting content and UNICEF India's 8–11 play/love/learning guidance in full; record publication/version details, linked evidence and geographic/application limits.
+- Review Killingly et al., *Educational Research Review* 51 (May 2026), article 100758, DOI 10.1016/j.edurev.2025.100758. It studies reading interventions for students with reading difficulties in Grades 4–12; do not generalise its aggregate results to all children, all learning difficulties or home reading alone.
+- Obtain child-development/education review of persistent learning-difficulty indicators and referral language. Ensure the manuscript is not used as a screening/diagnostic instrument; parents must not label, diagnose, medicate or treat a child.
+- Review homework guidance: parents support learning without completing assignments; protect sleep, play, health and family relationships; liaise with teachers where workload or difficulty persists.
+- Check C04 Chapter 07 — *Shared Educational Responsibility* — cross-reference. C04 owns shared parental teaching roles, school partnership and halaqah organisation; C03 owns the child's learning stage. Do not present Muslim 2699a as prescribing a specific home halaqah format.
+- Review home library and weekly reading-hour options for low-resource households, multiple languages, borrowing/book exchange and accessibility.
+- Review age-appropriate digital learning and screen guidance; do not invent universal minute limits. Protect reading, play, sleep, movement, family conversation and privacy.
+- Complete Urdu/Arabic proofreading, RTL layout, SVG accessibility and safeguarding review. Keep D-03 and D-04 open until curriculum-owner decision.
+
+All religious entries remain UNVERIFIED. No clinical diagnosis, school accreditation judgment, fiqh ruling, educational approval or publication status may be represented as verified without documented human review.
