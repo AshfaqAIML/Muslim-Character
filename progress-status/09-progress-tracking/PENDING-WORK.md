@@ -1145,4 +1145,27 @@ The source register records online UNICEF guidance on bullying, school response,
 
 C04 first-draft progress is **9/12 initial packages and 18/24 planned SVG visuals**. Chapters 10–12 remain at outline stage. D-03 and D-04 remain curriculum-owner decisions.
 
-**Next C04 drafting task:** Chapter 10 — *Parenting During Family Separation*. Re-open its exact approved outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
+
+
+
+### C04 — Chapter 10 initial editorial package — 20 December 2026
+
+## Chapter 10 production record — 20 December 2026
+
+Chapter 10 — *Parenting During Family Separation* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/CHAPTER-10-PARENTING-DURING-FAMILY-SEPARATION.md)
+- [Separate teacher answer key](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Co-parenting Charter SVG](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/visuals/CHAPTER-10-CO-PARENTING-CHARTER.svg)
+- [Single-parent Support Map SVG](../../courses/C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/books/VOLUME-01/chapters/visuals/CHAPTER-10-SINGLE-PARENT-SUPPORT-MAP.svg)
+
+The package follows the approved child-first, co-parenting and single-parent support topics. It includes a practical agreement template, a child-centred handover section, boundaries for the new spouse, community support safeguards and a high-level time/financial planning section. It does not prescribe a maintenance amount, custody schedule or specific personal-law outcome.
+
+**Critical editorial qualification:** The outline's “poisonous sin” phrase is not adopted as a blanket religious or legal finding. The manuscript describes specific loyalty-pressure and relationship-undermining behaviours, but does not diagnose “Parental Alienation Syndrome” or presume that a child's refusal of contact proves manipulation. The Supreme Court of India judgment 2024 INSC 397 cautions against premature, routine labelling and discusses specific behaviour and child welfare in its own case context. It must not be represented as a universal custody rule. Contact with both parents is safety-qualified; abuse, coercion, threats or other risk can require protected, indirect or restricted arrangements. The co-parenting worksheet is not a court order or legal contract.
+
+The preliminary source register records AAP/HealthyChildren guidance, UNICEF's Global Parenting Support Framework, the Supreme Court judgment, NALSA Legal Aid and Ministry of Women and Child Development Mission Vatsalya material. These are educational or legal-context sources, not Islamic primary evidence or individual legal advice. No Qur'anic quotation or Hadith is inserted. All Qur'anic, Hadith and classical religious leads remain **UNVERIFIED**. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, Indian/Jammu and Kashmir family-law, safeguarding/domestic-abuse, family education/community, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No legal, custody, scholarly, safeguarding or publication approval is implied.
+
+C04 first-draft progress is **10/12 initial packages and 20/24 planned SVG visuals**. Chapters 11–12 remain at outline stage.
+
+**Next C04 drafting task:** Chapter 11 — *Care for Elderly Parents*. Re-open its exact approved outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
