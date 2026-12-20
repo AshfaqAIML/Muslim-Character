@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1300" viewBox="0 0 1600 1300" role="img" aria-labelledby="title desc">
+<title id="title">خاندانی میڈیا معاہدہ — قابلِ تکمیل ورک شیٹ</title>
+<desc id="desc">ایک قابلِ تکمیل Urdu template جس میں آلات، استعمال کے مقاصد، اوقات، privacy، purchases، trusted adult، no-punish reporting، والدین کے وعدے اور نظرثانی کی تاریخ درج کرنے کی جگہ ہے۔ اسے خاندان کی ضرورت کے مطابق مل کر پُر کیا جائے۔</desc>
+<defs><style>
+.bg{fill:#f6f8fb}.head{font-family:Arial,sans-serif;font-size:42px;font-weight:700;fill:#1b2d44}.sub{font-family:Arial,sans-serif;font-size:20px;fill:#506177}
+.panel{fill:#fff;stroke:#8495a8;stroke-width:2}.blue{fill:#eaf2fb;stroke:#567da3;stroke-width:2}.green{fill:#edf5ef;stroke:#668b70;stroke-width:2}.gold{fill:#fbf3e2;stroke:#a48743;stroke-width:2}.rose{fill:#f8edf1;stroke:#9a7181;stroke-width:2}
+.h{font-family:Arial,sans-serif;font-size:25px;font-weight:700;fill:#263d57}.body{font-family:Arial,sans-serif;font-size:18px;fill:#3e536b}.small{font-family:Arial,sans-serif;font-size:16px;fill:#586c81}.field{font-family:Arial,sans-serif;font-size:17px;fill:#3e536b}.line{stroke:#aab7c5;stroke-width:1.4;stroke-dasharray:6 5}
+</style></defs>
+<rect class="bg" width="1600" height="1300"/>
+<text class="head" x="800" y="62" text-anchor="middle">خاندانی میڈیا معاہدہ</text>
+<text class="sub" x="800" y="105" text-anchor="middle">یہ معاہدہ مل کر بنائیں — حفاظت، اعتماد، ذمہ داری اور مناسب آزادی</text>
+
+<rect class="blue" x="65" y="145" width="710" height="230" rx="20"/>
+<text class="h" x="420" y="190" text-anchor="middle">۱ — آلات اور مقاصد</text>
+<text class="field" x="110" y="240">Devices / Apps / Games: _________________________________</text>
+<line class="line" x1="110" y1="280" x2="730" y2="280"/>
+<text class="field" x="110" y="320">اہم استعمال / Purpose: ____________________________________</text>
+<line class="line" x1="110" y1="350" x2="730" y2="350"/>
+
+<rect class="green" x="825" y="145" width="710" height="230" rx="20"/>
+<text class="h" x="1180" y="190" text-anchor="middle">۲ — وقت اور جگہ</text>
+<text class="field" x="870" y="240">Screen-free times / مقامات: ______________________________</text>
+<line class="line" x1="870" y1="280" x2="1490" y2="280"/>
+<text class="field" x="870" y="320">Sleep / Study / Meals: ___________________________________</text>
+<line class="line" x1="870" y1="350" x2="1490" y2="350"/>
+
+<rect class="gold" x="65" y="410" width="710" height="250" rx="20"/>
+<text class="h" x="420" y="455" text-anchor="middle">۳ — Privacy اور رابطہ</text>
+<text class="field" x="110" y="510">Location / Photos / Passwords: ___________________________</text>
+<line class="line" x1="110" y1="550" x2="730" y2="550"/>
+<text class="field" x="110" y="590">Friend requests / Groups / Permissions: ___________________</text>
+<line class="line" x1="110" y1="630" x2="730" y2="630"/>
+
+<rect class="rose" x="825" y="410" width="710" height="250" rx="20"/>
+<text class="h" x="1180" y="455" text-anchor="middle">۴ — Purchases اور مدد</text>
+<text class="field" x="870" y="510">Purchase approval / Budget: _____________________________</text>
+<line class="line" x1="870" y1="550" x2="1490" y2="550"/>
+<text class="field" x="870" y="590">Trusted adult / Contact: _________________________________</text>
+<line class="line" x1="870" y1="630" x2="1490" y2="630"/>
+
+<rect class="panel" x="65" y="695" width="1470" height="285" rx="20"/>
+<text class="h" x="800" y="742" text-anchor="middle">۵ — No-punish reporting اور والدین کے وعدے</text>
+<text class="body" x="800" y="795" text-anchor="middle">ہم مسئلہ بتانے پر پہلے سنیں گے، حفاظت کریں گے اور فوری تذلیل یا سزا نہیں دیں گے۔</text>
+<text class="body" x="800" y="835" text-anchor="middle">ہم بھی privacy کا احترام کریں گے، اپنی settings دیکھیں گے اور screen-free وقت میں حصہ لیں گے۔</text>
+<text class="field" x="120" y="900">نوجوان کا وعدہ / حصہ: ___________________________________</text>
+<line class="line" x1="120" y1="935" x2="1480" y2="935"/>
+<text class="field" x="120" y="965">والدین/سرپرست کا وعدہ: __________________________________</text>
+
+<rect class="blue" x="65" y="1015" width="1470" height="180" rx="20"/>
+<text class="h" x="800" y="1060" text-anchor="middle">۶ — معاہدے کی نظرثانی</text>
+<text class="field" x="150" y="1115">Review date / اگلی تاریخ: ___________________</text>
+<text class="field" x="850" y="1115">سب سے پہلے تبدیلی کس سے تجویز ہوگی؟ __________________</text>
+<text class="small" x="800" y="1160" text-anchor="middle">یہ باہمی معاہدہ ہے؛ عمر، حالات، تعلیم اور ضرورت کے مطابق اسے تبدیل کریں۔</text>
+<text class="small" x="800" y="1260" text-anchor="middle">C05 Chapter 09 — Digital Media and Online Risks | خاندانی ورک شیٹ — اشاعت سے پہلے accessibility review باقی</text>
+</svg>
