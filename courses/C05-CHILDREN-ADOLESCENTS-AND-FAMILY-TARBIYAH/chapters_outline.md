@@ -341,7 +341,7 @@ The manuscript follows the approved stage map and parenting-style shift. Stage a
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Foundations of Tarbiyah (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 13–25 for learner edition; parent edition 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first editorial package drafted 20 December 2026; human review pending.
 
 **Educational purpose**
 
@@ -409,9 +409,19 @@ Why it belongs here: the chapter carries its part's purpose — understand the c
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals committed: Responsibility Ladder and Age Chore Matrix.
 - Cross-references to preserve: B01 (Teaching character to children).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — initial draft committed; separate teacher answer key — committed; preliminary source register — committed with religious leads UNVERIFIED; two original accessible SVG drafts — committed; scholarly review — open; child-development/education review — open; child-protection/labour-law review — open; financial-education review — open; editorial/accessibility review — open; publication — not approved.
+
+**Implementation files — 20 December 2026**
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-03-TEACHING-RESPONSIBILITY-GRADUALLY.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Responsibility Ladder SVG](books/VOLUME-01/chapters/visuals/CHAPTER-03-RESPONSIBILITY-LADDER.svg)
+- [Age Chore Matrix SVG](books/VOLUME-01/chapters/visuals/CHAPTER-03-AGE-CHORE-MATRIX.svg)
+
+The manuscript follows the responsibility ladder, chore/money/decision progression and failure-as-training sequence. The Anas report is a bounded historical example, not a universal instruction. The chapter protects education, rest, play, health, safety and age-appropriate workload, and does not transfer adult caregiver roles to children. The report remains UNVERIFIED pending printed-source collation and scholar review.
 
 ---
 
