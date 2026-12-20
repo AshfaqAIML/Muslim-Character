@@ -1,3 +1,21 @@
+### C07 — Chapter 05 initial editorial package — 20 December 2026
+
+## Chapter 05 production record — 20 December 2026
+
+Chapter 05 — *The Responsibilities of Husbandhood* — now has an initial five-file Urdu-first editorial package in the proposed Volume I workspace: manuscript, separate teacher answer key, preliminary source and verification register, Husband Habits Card SVG and Failure-Recovery Guide SVG. C07 progress is **5/13 initial chapter packages and 10/26 planned SVG visuals**. Chapters 06–13 remain outlines only.
+
+The package follows the approved three-topic scope: (1) service leadership — maintenance, presence and spiritual example, the atmosphere of the home, and support for a wife's flourishing; (2) daily habits — greeting, sincere attention, listening, one agreed household responsibility, and an adaptable weekly check-in; and (3) common failures — financial or emotional absence, persistent criticism without appreciation, anger and repair. The manuscript cross-references C07 Chapter 02 on self-discipline. It reframes the outline's phrase "the wife's flourishing as his project" to preserve her own agency, choices and lawful aspirations. The suggested habits are educational examples, not new religious rituals or a full list of legal duties.
+
+**Source qualifications:** Qur'anic research leads are 30:21, 4:19 and 2:228. Hadith locators are Sahih al-Bukhari 5200, 5364 and 676; Sahih Muslim 1468b and 2328a; Sunan Abi Dawud 2142; and Jamiʿ at-Tirmidhi 3895. Online sources were checked as discovery locators. The manuscript uses paraphrases only. Qur'an 2:228 is expressly contextualised within divorce/iddah/reconciliation, not presented as a general exhaustive code. Bukhari 5200 is taught with the report's mention of both male and female responsibility. Abu Dawud 2142 preserves the online page's displayed al-Albani grading (Hasan Sahih) as a research note, while recognising that grading and Hanafi interpretation require review. Tirmidhi 3895 records al-Tirmidhi's displayed wording and the separate Darussalam grade. No source in the register is marked VERIFIED.
+
+The manuscript distinguishes financial maintenance and kind treatment from unlimited authority. It does not require public disclosure of family or marital experience. For learners aged 13+, the activity is future-oriented and can be practised as age-appropriate respect and household cooperation with family members; it does not ask minors to undertake marital roles. Abuse, threats and coercion are not treated as ordinary disagreements. The package explicitly rejects forced mediation where it is unsafe and directs safeguarding concerns to appropriate support.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat, Hadith and family-law review, education, safeguarding, Urdu/Arabic proofreading, editorial and accessibility reviews remain open. D-03 (proposed chapter-to-volume allocation) and D-04 (proposed parts grouping) remain curriculum-owner decisions. No scholarly or publication approval is implied.
+
+**Next C07 task:** Chapter 06 — *Fatherhood and Child Tarbiyah.*
+
+---
+
 ### C07 — Chapter 04 initial editorial package — 20 December 2026
 
 ## Chapter 04 production record — 20 December 2026
@@ -254,7 +272,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | C04 — Motherhood and Fatherhood | 1 | Chapters 01–12 manuscripts, separate teacher keys, preliminary source registers and 24 original SVG visuals committed | 12 / 12 | Initial drafts — review pending |
 | C05 — Childhood and Adolescent Tarbiyah | 1 | Chapters 01–12 Urdu-first manuscripts, separate teacher keys, preliminary source registers and 24 original SVG visuals committed | 12 / 12 | Initial drafts — review pending |
 | C06 — Muslim Women | 2 | Chapters 01–14 initial Urdu-first manuscripts, separate teacher keys, preliminary source registers and 28 original SVG visuals committed | 14 / 14 planned | Initial drafts — review pending |
-| C07 — Muslim Men | 1 | Chapters 01–04 initial five-file Urdu-first packages and 8 SVGs committed; review pending | 4/13 packages · 8/26 SVGs | Initial draft production |
+| C07 — Muslim Men | 1 | Chapters 01–05 initial five-file Urdu-first packages and 10 SVGs committed; review pending | 5/13 packages · 10/26 SVGs | Initial draft production |
 
 ### School D — Islam and the Modern World
 
