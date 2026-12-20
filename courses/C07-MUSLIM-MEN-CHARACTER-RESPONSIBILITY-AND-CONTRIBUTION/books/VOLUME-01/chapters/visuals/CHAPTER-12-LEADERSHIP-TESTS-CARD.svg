@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1180" viewBox="0 0 900 1180" role="img" aria-labelledby="title desc">
+  <title id="title">Leadership tests card</title>
+  <desc id="desc">An Urdu reference card showing three ethical tests of leadership: resisting manipulative flattery, rejecting favouritism through transparent criteria, and leaving power through a clean handover. Each panel has a practical response. The footer states that authority is a trust and not ownership of people or resources.</desc>
+  <rect width="900" height="1180" rx="34" fill="#f4f6f8"/>
+  <rect x="34" y="34" width="832" height="1112" rx="28" fill="#ffffff" stroke="#26374a" stroke-width="3"/>
+  <text x="450" y="105" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, sans-serif" font-size="38" text-anchor="middle" fill="#14263d" direction="rtl">قیادت کے تین امتحان</text>
+  <text x="450" y="150" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#526174">Three tests of authority · Keep amanah at the centre</text>
+
+  <g font-family="Noto Naskh Arabic, sans-serif">
+    <rect x="86" y="200" width="728" height="245" rx="22" fill="#edf3f8" stroke="#9db0c2" stroke-width="2"/>
+    <circle cx="150" cy="265" r="34" fill="#26374a"/>
+    <text x="150" y="276" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">1</text>
+    <text x="760" y="262" font-size="31" text-anchor="end" fill="#14263d" direction="rtl">چاپلوسی کا امتحان</text>
+    <text x="760" y="310" font-size="20" text-anchor="end" fill="#394b5d" direction="rtl">مبالغہ آمیز تعریف کو سچائی اور دلیل کا بدل نہ بننے دیں۔</text>
+    <text x="760" y="365" font-size="21" text-anchor="end" fill="#14263d" direction="rtl">عملی جواب:</text>
+    <text x="760" y="405" font-size="18" text-anchor="end" fill="#394b5d" direction="rtl">شواہد دیکھیں، اختلاف سنیں، اور حقیقی کوشش کی مناسب قدر کریں۔</text>
+
+    <rect x="86" y="480" width="728" height="245" rx="22" fill="#f3f6f0" stroke="#a9b59b" stroke-width="2"/>
+    <circle cx="150" cy="545" r="34" fill="#435640"/>
+    <text x="150" y="556" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">2</text>
+    <text x="760" y="542" font-size="31" text-anchor="end" fill="#263b2b" direction="rtl">جانبداری کا امتحان</text>
+    <text x="760" y="590" font-size="20" text-anchor="end" fill="#435640" direction="rtl">دوستی یا رشتہ داری کو غیر منصفانہ ترجیح نہ بنائیں۔</text>
+    <text x="760" y="645" font-size="21" text-anchor="end" fill="#263b2b" direction="rtl">عملی جواب:</text>
+    <text x="760" y="685" font-size="18" text-anchor="end" fill="#435640" direction="rtl">پہلے معیار طے کریں، سب پر یکساں لاگو کریں، مفاد کا ٹکراؤ بتائیں۔</text>
+
+    <rect x="86" y="760" width="728" height="245" rx="22" fill="#f8f1e9" stroke="#c5a989" stroke-width="2"/>
+    <circle cx="150" cy="825" r="34" fill="#7a5634"/>
+    <text x="150" y="836" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">3</text>
+    <text x="760" y="822" font-size="31" text-anchor="end" fill="#4e3926" direction="rtl">عہدہ چھوڑنے کا امتحان</text>
+    <text x="760" y="870" font-size="20" text-anchor="end" fill="#6b4c31" direction="rtl">اختیار ختم ہونے پر بھی امانت اور ذمہ داری برقرار رہتی ہے۔</text>
+    <text x="760" y="925" font-size="21" text-anchor="end" fill="#4e3926" direction="rtl">عملی جواب:</text>
+    <text x="760" y="965" font-size="18" text-anchor="end" fill="#6b4c31" direction="rtl">ریکارڈ، سامان اور منظور شدہ رسائی واپس یا درست طور پر منتقل کریں۔</text>
+  </g>
+
+  <rect x="86" y="1038" width="728" height="68" rx="16" fill="#26374a"/>
+  <text x="450" y="1080" font-family="Noto Naskh Arabic, sans-serif" font-size="24" text-anchor="middle" fill="#ffffff" direction="rtl">اختیار ملکیت نہیں؛ امانت اور جواب دہی ہے۔</text>
+</svg>
