@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–06 have initial five-file Urdu-first packages; Chapters 07–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
+**Status: Initial drafting underway — Chapters 01–07 have initial five-file Urdu-first packages; Chapters 08–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
 
 ## Book Identity
 
@@ -179,3 +179,22 @@ Qur'an 24:30–31 and 24:58–59 and Sahih Muslim 35a are research locators, not
 Cross-course boundaries: Chapter 05 retains hygiene/taharah; Chapter 07 owns friendship/peer pressure; Chapter 08 identity/self-respect; Chapter 09 detailed online risks; Chapter 10 broad emotional changes/family communication; Chapter 12 full safeguarding and response to abuse. All scholarly, Hadith/Tafsir, safeguarding, local legal, educational, Urdu/Arabic, editorial and SVG accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, safeguarding or publication approval is implied.
 
 **C05 initial drafting progress:** 6/12 five-file chapter packages and 12/24 planned SVG visuals.
+
+
+## Initial Drafting Record — Chapter 07 — 20 December 2026
+
+Chapter 07 — *Friendships and Peer Pressure* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-07-FRIENDSHIPS-AND-PEER-PRESSURE.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Pressure Scenario Cards SVG](books/VOLUME-01/chapters/visuals/CHAPTER-07-PRESSURE-SCENARIO-CARDS.svg)
+- [Open-Door Agreement SVG](books/VOLUME-01/chapters/visuals/CHAPTER-07-OPEN-DOOR-AGREEMENT.svg)
+
+The manuscript preserves the approved topics: the companion principle (including the outline's B05 link); friendship audit and positive communities; refusal scripts for party, substance and relationship pressure; rehearsed exit plans and a family code word; and parent connection through the no-explosion rule, knowing friends' families and hosting. The “no explosion” approach means safety and listening first, not the removal of later accountability. C05 remains parent/educator-facing, complementing B05 Chapter 05's learner-focused friendship and peer-pressure course. The practical activity is rehearsal of three refusal scripts using fictional scenarios.
+
+Sunan Abi Dawud 4833 and Qur'an 43:67 are recorded as research leads, not verified project citations. Online numbering and the displayed al-Albani grading require selected printed-edition collation, Arabic/Urdu translation, context, commentary and qualified Hadith/Tafsir/Hanafi review. UNICEF India and regional UNICEF resources are education/parenting context, not Islamic primary evidence. The Government of India PIB release of 18 December 2026 confirms the national de-addiction helpline 14446; the number and local J&K referrals must be reconfirmed at publication. The chapter does not diagnose substance use or replace treatment, clinical or safeguarding support.
+
+Cross-course boundaries: B05 Chapter 05 owns learner-facing friendship and peer-pressure development; C05 Chapters 06 and 08 own privacy/boundaries and identity/self-respect; Chapter 09 owns detailed online risks; Chapter 10 owns broad emotional changes/family communication; Chapter 12 owns detailed safeguarding/abuse response. All scholarly, education, clinical, safeguarding, local service, Urdu/Arabic, editorial and accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, medical, legal, safeguarding or publication approval is implied.
+
+**C05 initial drafting progress:** 7/12 five-file chapter packages and 14/24 planned SVG visuals.
