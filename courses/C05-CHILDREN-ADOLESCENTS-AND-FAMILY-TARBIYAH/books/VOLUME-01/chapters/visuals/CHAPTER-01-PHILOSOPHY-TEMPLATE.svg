@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">میرا تربیتی فلسفہ — تحریری سانچہ</title>
+<desc id="desc">ایک قابلِ مطالعہ خالی تحریری template جس میں چھ حصے ہیں: بچے کی عزت اور فطرت، انفرادی مزاج، عمر و صلاحیت کے مطابق توقع، تعلق اور محفوظ گفتگو، واضح حدود و رہنمائی، اور بالغ کی اپنی اصلاح و مدد لینا۔ آخر میں ایک پیراگراف لکھنے کی جگہ ہے۔</desc>
+<defs><style>
+.bg{fill:#f8f9fc}.h{font-family:Arial,sans-serif;font-size:34px;font-weight:700;fill:#19263d}.sub{font-family:Arial,sans-serif;font-size:18px;fill:#4a5870}
+.box{fill:#fff;stroke:#59718a;stroke-width:2}.t{font-family:Arial,sans-serif;font-size:21px;font-weight:700;fill:#253b55}.b{font-family:Arial,sans-serif;font-size:16px;fill:#495a70}
+.write{stroke:#a2adbb;stroke-width:1.4;fill:none}.note{fill:#edf4fb;stroke:#476b8d;stroke-width:2}.nt{font-family:Arial,sans-serif;font-size:17px;font-weight:700;fill:#294d6b}
+</style></defs>
+<rect class="bg" width="1200" height="900"/>
+<text class="h" x="600" y="58" text-anchor="middle">میرا تربیتی فلسفہ</text>
+<text class="sub" x="600" y="96" text-anchor="middle">ایک پیراگراف میں اپنے بنیادی اصول واضح کریں</text>
+
+<rect class="box" x="65" y="140" width="340" height="170" rx="18"/>
+<text class="t" x="235" y="185" text-anchor="middle">۱ — عزت اور فطرت</text>
+<text class="b" x="235" y="225" text-anchor="middle">میں بچے کی عزت اور سوال کی</text>
+<text class="b" x="235" y="253" text-anchor="middle">گنجائش کیسے محفوظ رکھوں گا؟</text>
+
+<rect class="box" x="430" y="140" width="340" height="170" rx="18"/>
+<text class="t" x="600" y="185" text-anchor="middle">۲ — انفرادی مزاج</text>
+<text class="b" x="600" y="225" text-anchor="middle">میں فرق کو label یا موازنہ</text>
+<text class="b" x="600" y="253" text-anchor="middle">بنائے بغیر کیسے سمجھوں گا؟</text>
+
+<rect class="box" x="795" y="140" width="340" height="170" rx="18"/>
+<text class="t" x="965" y="185" text-anchor="middle">۳ — عمر اور صلاحیت</text>
+<text class="b" x="965" y="225" text-anchor="middle">میں توقع اور مدد کو موجودہ</text>
+<text class="b" x="965" y="253" text-anchor="middle">صلاحیت کے مطابق کیسے رکھوں گا؟</text>
+
+<rect class="box" x="65" y="340" width="340" height="170" rx="18"/>
+<text class="t" x="235" y="385" text-anchor="middle">۴ — تعلق</text>
+<text class="b" x="235" y="425" text-anchor="middle">میں اعتماد، سننے اور محفوظ</text>
+<text class="b" x="235" y="453" text-anchor="middle">گفتگو کا موقع کیسے دوں گا؟</text>
+
+<rect class="box" x="430" y="340" width="340" height="170" rx="18"/>
+<text class="t" x="600" y="385" text-anchor="middle">۵ — حدود اور رہنمائی</text>
+<text class="b" x="600" y="425" text-anchor="middle">میں محبت کے ساتھ واضح اور</text>
+<text class="b" x="600" y="453" text-anchor="middle">متناسب حدود کیسے رکھوں گا؟</text>
+
+<rect class="box" x="795" y="340" width="340" height="170" rx="18"/>
+<text class="t" x="965" y="385" text-anchor="middle">۶ — میری اپنی اصلاح</text>
+<text class="b" x="965" y="425" text-anchor="middle">میں خود کیا سیکھوں گا اور</text>
+<text class="b" x="965" y="453" text-anchor="middle">ضرورت پر کس سے مدد لوں گا؟</text>
+
+<rect class="note" x="80" y="550" width="1040" height="70" rx="16"/>
+<text class="nt" x="600" y="593" text-anchor="middle">ان نکات کو جوڑ کر ایک مختصر، حقیقت پسندانہ پیراگراف لکھیں</text>
+
+<rect class="box" x="80" y="650" width="1040" height="190" rx="18"/>
+<path class="write" d="M115 700 H1085 M115 740 H1085 M115 780 H1085 M115 820 H1085"/>
+<text class="b" x="600" y="681" text-anchor="middle">میرا تربیتی اصول یہ ہوگا کہ ...</text>
+</svg>
