@@ -181,7 +181,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | C01 — Marriage Preparation | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C02 — Married Life and Responsibilities | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C03 — Parenting | 3 | No manuscript workspace found | 0 / planned | Planned |
-| C04 — Motherhood and Fatherhood | 1 | Chapters 01–05 manuscripts, teacher keys, source registers and 10 SVG visuals committed | 5 / 12 | Initial drafts — review pending |
+| C04 — Motherhood and Fatherhood | 1 | Chapters 01–06 manuscripts, teacher keys, source registers and 12 SVG visuals committed | 6 / 12 | Initial drafts — review pending |
 | C05 — Childhood and Adolescent Tarbiyah | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C06 — Muslim Women | 2 | No manuscript workspace found | 0 / planned | Planned |
 | C07 — Muslim Men | 1 | No manuscript workspace found | 0 / planned | Planned |
@@ -1264,3 +1264,20 @@ Cross-course boundaries: C04 Chapter 03 owns the father's general responsibiliti
 All Hadith locators remain **UNVERIFIED**. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly/Hadith review, child/family education, developmental and safeguarding review, Urdu/Arabic proofreading, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, safeguarding or publication approval is implied.
 
 **Next C04 task:** Chapter 06 — *Financial Provision and Household Responsibility*. Re-open its exact outline, course architecture, source policy, assessment and safeguarding documents before drafting.
+
+
+### C04 — Chapter 06 initial editorial package committed — 20 December 2026
+
+C04 Chapter 06 — *Financial Provision and Household Responsibility* — now has an initial five-file Urdu-first package on main: manuscript, separate teacher answer key, preliminary source register, Family Financial Architecture Checklist SVG and Will Planning Starter SVG. C04 initial drafting progress is **6/12 chapter packages and 12/24 planned SVG visuals**. Chapters 07–12 remain at outline stage.
+
+The manuscript follows the approved three-topic scope: (1) provision as worship and the reward of spending on family; family needs before charity optics; lawful and honest earning; (2) the family's financial architecture for budget, needs, obligations, savings, charity, risk protection/insurance, wills/documents and children's education; and (3) dignified adaptation to job loss, gratitude and training in wealth seasons, and avoiding anxiety and arrogance.
+
+**Hadith/source qualification:** Sahih al-Bukhari 5351 and Sahih Muslim 995 are recorded as distinct online research locators. The first concerns spending on family with intention to seek reward; the second compares the reward of spending on family with other listed spending. Exact wording, printed-edition numbering, routes, Urdu translation and qualified Hadith/Hanafi review remain pending. All religious entries are **UNVERIFIED**.
+
+**Cross-course boundary:** C02 Chapter 05 — *Mahr, Maintenance and Financial Duties* — already covers separate property, mahr, nafaqah, the wife's optional contribution, household money meetings, personal/joint accounts, budget, debt, emergency savings and zakat in the marital-law frame. C04 Chapter 06 therefore focuses on the parenting/dependant-family layer: education planning, financial resilience, risk protection, estate-document readiness and teaching children responsible financial habits. It does not transfer or alter any person's property or fiqh obligation.
+
+**Modern financial/legal qualifications:** RBI and SEBI materials are financial-literacy context, not Islamic source evidence or product recommendations. SEBI cautions that investment returns are not guaranteed and highlights goals, horizon and risk. The IRDAI Policyholder Interests Regulations 2024 are recorded for policy documentation, claim process and grievance routes. The will-planning checklist is not a will form, inheritance chart or legal instrument. The Indian Succession Act 1925 Section 58 and J&K Muslim Personal Law (Shariat) Application Act 2007 are listed as legal research leads only; they do not by themselves resolve any household's current testamentary succession, will validity or inheritance. Qualified local J&K succession-law and Hanafi review is required.
+
+No fixed budget percentage, emergency-fund amount, investment product, guaranteed return, insurance/takaful recommendation, zakat calculation, will form or inheritance distribution is provided. All human-review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, financial, insurance, safeguarding or publication approval is implied.
+
+**Next C04 task:** Chapter 07 — *Shared Educational Responsibility*. Re-open its exact outline, course architecture, source policy, assessment and safeguarding documents before drafting.
