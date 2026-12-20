@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Contract anatomy: understand before signing</title>
+<desc id="desc">An Urdu-first educational diagram showing the stages of reviewing a marriage contract: free informed consent, offer and acceptance, qualified review of witnesses and wali requirements, reading written conditions, and understanding documentation. It warns that the diagram is not a legal checklist or ruling.</desc>
+<rect width="1200" height="760" rx="28" fill="#f7f4ec"/>
+<text x="600" y="64" text-anchor="middle" font-size="34" font-family="Noto Naskh Arabic, serif" fill="#173b36">نکاح کے معاہدے کو سمجھیں</text>
+<text x="600" y="104" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#4a5b55">Contract anatomy · Educational overview, not a validity checklist</text>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle">
+<rect x="80" y="150" width="1040" height="94" rx="18" fill="#dcebe3" stroke="#47745f" stroke-width="2"/>
+<text x="600" y="188" font-size="27" fill="#173b36">آزادانہ اور باخبر رضامندی</text><text x="600" y="220" font-size="18" fill="#365b4b">Free choice · time to ask · genuine ability to decline</text>
+<path d="M600 245 V278" stroke="#47745f" stroke-width="4"/><path d="M588 267 L600 282 L612 267" fill="none" stroke="#47745f" stroke-width="4"/>
+<rect x="80" y="292" width="490" height="110" rx="18" fill="#e8e6f4" stroke="#77709a" stroke-width="2"/>
+<text x="325" y="334" font-size="26" fill="#373354">ایجاب</text><text x="325" y="370" font-size="18" fill="#4d496b">Offer</text>
+<rect x="630" y="292" width="490" height="110" rx="18" fill="#e8e6f4" stroke="#77709a" stroke-width="2"/>
+<text x="875" y="334" font-size="26" fill="#373354">قبول</text><text x="875" y="370" font-size="18" fill="#4d496b">Acceptance</text>
+<path d="M325 405 V435 H600 M875 405 V435 H600 V466" stroke="#77709a" stroke-width="3" fill="none"/>
+<rect x="80" y="470" width="1040" height="94" rx="18" fill="#f4e8d5" stroke="#aa8050" stroke-width="2"/>
+<text x="600" y="508" font-size="26" fill="#624323">گواہ، ولی اور دیگر فقہی شرائط</text><text x="600" y="540" font-size="18" fill="#735838">School-specific details require qualified Hanafi fiqh review</text>
+<path d="M600 565 V590" stroke="#aa8050" stroke-width="4"/>
+<rect x="80" y="594" width="500" height="96" rx="18" fill="#dfe8f1" stroke="#55718d" stroke-width="2"/>
+<text x="330" y="632" font-size="25" fill="#233e58">تحریری شرائط</text><text x="330" y="663" font-size="17" fill="#3e5b78">Read, clarify, record accurately</text>
+<rect x="620" y="594" width="500" height="96" rx="18" fill="#dfe8f1" stroke="#55718d" stroke-width="2"/>
+<text x="870" y="632" font-size="25" fill="#233e58">دستاویز اور رجسٹریشن</text><text x="870" y="663" font-size="17" fill="#3e5b78">Check the applicable local process</text>
+</g>
+<text x="600" y="730" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#7b4038">یہ خاکہ تعلیمی ہے؛ کسی مخصوص نکاح کی صحت یا قانونی حیثیت کا فیصلہ نہیں۔</text>
+</svg>
