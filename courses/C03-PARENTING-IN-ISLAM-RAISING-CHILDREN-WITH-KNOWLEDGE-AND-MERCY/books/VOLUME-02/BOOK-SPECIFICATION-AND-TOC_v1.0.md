@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway.** Chapter 07 has an initial five-file Urdu-first editorial package; Chapters 08–12 remain outline-only. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial drafting underway.** Chapters 07–08 have initial five-file Urdu-first editorial packages; Chapters 09–12 remain outline-only. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
