@@ -3,8 +3,8 @@
 **School C — The Muslim Family and Relationships** · Permanent course ID C07
 
 This C07 workspace contains the course architecture, volume specification and chapter
-outlines. **Chapters 01–08 now have initial five-file Urdu-first editorial packages**; the
-remaining five chapters are not yet drafted. The package is an initial draft only:
+outlines. **Chapters 01–09 now have initial five-file Urdu-first editorial packages**; the
+remaining four chapters are not yet drafted. The package is an initial draft only:
 source collation and scholarly, educational, safeguarding, language, editorial and
 accessibility reviews remain pending. Nothing is publication-approved.
 
@@ -44,13 +44,17 @@ accessibility reviews remain pending. Nothing is publication-approved.
 - [Chapter 08 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
 - [Chapter 08 source and verification register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
 - [Chapter 08 visuals — Emotion Vocabulary Card and Listening Drills Sheet](books/VOLUME-01/chapters/visuals/)
+- [Chapter 09 manuscript — Anger, Abuse and Self-Control](books/VOLUME-01/chapters/CHAPTER-09-ANGER-ABUSE-AND-SELF-CONTROL.md)
+- [Chapter 09 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Chapter 09 source and verification register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Chapter 09 visuals — Anger Map and Change Path Checklist](books/VOLUME-01/chapters/visuals/)
 
 ## Quick facts
 
 - Core textbook: *The Muslim Man: Faith, Character, Responsibility and Service*
 - Planned volumes: 1 · Planned chapters: 13
 - Target age: 13+ · Prerequisites: A02, B01 and B05
-- Status: **Chapters 01–08 initial packages committed — 8/13; source collation and reviews pending**
+- Status: **Chapters 01–09 initial packages committed — 9/13; source collation and reviews pending**
 
 ## How to write a chapter here
 
