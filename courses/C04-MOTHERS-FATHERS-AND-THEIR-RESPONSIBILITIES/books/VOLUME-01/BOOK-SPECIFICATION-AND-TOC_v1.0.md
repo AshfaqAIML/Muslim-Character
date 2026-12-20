@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–10 have initial five-file Urdu-first editorial packages; Chapters 11–12 remain at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
+**Status: Initial drafting underway — Chapters 01–11 have initial five-file Urdu-first editorial packages; Chapter 12 remains at outline stage.** The package is an unverified first draft, not scholarly approval or publication clearance. Nothing on this page has been reviewed or approved by qualified scholars.
 
 ## Book Identity
 
@@ -283,3 +283,24 @@ The manuscript follows the approved three-topic scope: (1) the child-first princ
 Contemporary sources include American Academy of Pediatrics/HealthyChildren guidance on child adjustment and co-parenting; UNICEF's Global Parenting Support Framework on family/community parenting supports; the Supreme Court judgment 2024 INSC 397; NALSA Legal Aid; and Ministry of Women and Child Development material on Mission Vatsalya. These sources are not Islamic primary evidence. Qur'anic and Hadith leads remain unverified; no Qur'anic quotation or Hadith appears in the manuscript. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, Indian/Jammu and Kashmir family-law, child safeguarding/domestic-abuse, family-education/community, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, custody, safeguarding or publication approval is implied.
 
 C04 initial drafting progress: **10/12 chapter packages and 20/24 planned SVG visuals**. Chapters 11–12 remain at outline stage.
+
+
+## Initial Drafting Record — Chapter 11 — 20 December 2026
+
+Chapter 11 — *Care for Elderly Parents* — now has an initial five-file Urdu-first editorial package:
+
+- [Urdu-first manuscript](chapters/CHAPTER-11-CARE-FOR-ELDERLY-PARENTS.md)
+- [Separate teacher answer key](chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Elder Care Plan Template SVG](chapters/visuals/CHAPTER-11-ELDER-CARE-PLAN-TEMPLATE.svg)
+- [Final-Season Checklist SVG](chapters/visuals/CHAPTER-11-FINAL-SEASON-CHECKLIST.svg)
+
+The manuscript follows the approved three-topic scope: (1) the adult child's service, dua and honour of parents, including non-Muslim parents with a clear distinction between kindness and obedience in a prohibited matter; (2) practical medical, financial, emotional and home-safety planning, sibling task-sharing and caregiver respite; and (3) end-of-life presence and preferences, talqin, funeral rights, and continuing dua/sadaqah. The practical application is a sibling-coordinated care plan.
+
+**Editorial and safeguarding qualifications:** Older parents retain dignity, privacy, consent and autonomy; age alone is not incapacity. Medical care, medication, hydration and end-of-life decisions require qualified clinical guidance and respect for the parent's preferences and applicable law. Financial assistance must not become unauthorised control of bank/property matters. Tasks should be shared by capacity, skill, time, distance and the parent's wishes—not gender stereotype. “Care as expiation” is not presented as a guarantee of forgiveness or a transactional promise. Caregiver respite is treated as part of sustainable care; abuse, neglect, coercion or financial exploitation must not be hidden as a private family matter.
+
+**Religious qualifications:** No Qur'anic text or Hadith is quoted verbatim. Qur'anic research leads include Al-Isra 17:23–24 and Luqman 31:14–15, with their contexts kept distinct. Sahih Muslim online locators 916a (talqin), 1004a (sadaqah on behalf of the deceased), 939a (washing) and 943 (shrouding) are recorded as research leads only; printed-source collation, selected Urdu translation, sharh and qualified Sunni Hanafi/Ahl-e-Sunnat review remain open. The manuscript does not present a full funeral or post-death ritual procedure.
+
+Contemporary sources include WHO ICOPE, WHO dementia and palliative-care guidance, DGHS NPHCE, PIB Elderline 14567, the Srinagar district's official helpline listing, India Code's 2007 Act and the J&K Official Gazette's 2021 Rules (SO-383). These are health/government/legal-context materials, not Islamic primary evidence or individual medical/legal advice. Service availability and current local procedures must be rechecked before use. Geriatric/palliative-care, elder safeguarding, Indian/Jammu and Kashmir legal/social-service, scholarly, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, medical, legal, safeguarding or publication approval is implied.
+
+C04 initial drafting progress: **11/12 chapter packages and 22/24 planned SVG visuals**. Chapter 12 remains at outline stage.
