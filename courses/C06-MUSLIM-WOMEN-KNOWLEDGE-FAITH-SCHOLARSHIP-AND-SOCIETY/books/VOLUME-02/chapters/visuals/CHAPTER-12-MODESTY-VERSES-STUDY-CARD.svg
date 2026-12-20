@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">حیا کی قرآنی رہنمائی — Modesty Verses Study Card</title>
+  <desc id="desc">Urdu educational visual showing the sequence of Surah An-Nur 24:30 for believing men and 24:31 for believing women, followed by a reminder that modesty includes dress, gaze, conduct and dignity. It warns that clothing never excuses harassment.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f7f4"/><stop offset="1" stop-color="#e8eef4"/></linearGradient>
+    <style>
+      .h{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:40px;font-weight:700;fill:#183b36}
+      .s{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:22px;fill:#53666a}
+      .n{font-family:Arial,sans-serif;font-size:30px;font-weight:700;fill:#fff}
+      .ct{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:28px;font-weight:700;fill:#1d3e39}
+      .tx{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:21px;fill:#34484b}
+      .sm{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:18px;fill:#5b696d}
+    </style>
+  </defs>
+  <rect width="1200" height="780" rx="30" fill="url(#bg)"/>
+  <text x="600" y="76" text-anchor="middle" class="h">حیا: لباس، نگاہ اور کردار</text>
+  <text x="600" y="118" text-anchor="middle" class="s">سورۂ نور 24:30–31 — دونوں کے لیے ذمہ داری اور پاکیزہ طرزِ عمل</text>
+
+  <g transform="translate(95 165)">
+    <rect width="1010" height="170" rx="24" fill="#fff" stroke="#b7cbc2" stroke-width="2"/>
+    <circle cx="110" cy="84" r="48" fill="#487c70"/>
+    <text x="110" y="95" text-anchor="middle" class="n">30</text>
+    <text x="600" y="67" text-anchor="middle" class="ct">پہلا خطاب: ایمان والے مرد</text>
+    <text x="600" y="111" text-anchor="middle" class="tx">نگاہ کی حفاظت اور پاک دامنی کی ذمہ داری</text>
+    <text x="600" y="144" text-anchor="middle" class="sm">خود احتسابی، احترام اور جواب دہی</text>
+  </g>
+
+  <path d="M600 338 V375" stroke="#78958b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M585 364 L600 382 L615 364" fill="none" stroke="#78958b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g transform="translate(95 395)">
+    <rect width="1010" height="170" rx="24" fill="#fff" stroke="#c7c7ad" stroke-width="2"/>
+    <circle cx="110" cy="84" r="48" fill="#8d8051"/>
+    <text x="110" y="95" text-anchor="middle" class="n">31</text>
+    <text x="600" y="67" text-anchor="middle" class="ct">اگلا خطاب: ایمان والی عورتیں</text>
+    <text x="600" y="111" text-anchor="middle" class="tx">نگاہ، پاک دامنی، زینت اور لباس کی ہدایات</text>
+    <text x="600" y="144" text-anchor="middle" class="sm">آیات کا سیاق اور فقہی تشریح معتبر تفسیر سے سمجھیں</text>
+  </g>
+
+  <g transform="translate(95 600)">
+    <rect width="1010" height="90" rx="18" fill="#183b36"/>
+    <text x="600" y="38" text-anchor="middle" style="font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:24px;font-weight:700;fill:#fff">حیا صرف لباس نہیں: نگاہ، گفتگو، کردار اور دوسروں کی عزت بھی</text>
+    <text x="600" y="69" text-anchor="middle" style="font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:18px;fill:#e4efea">لباس کسی کو ہراسانی کی اجازت نہیں دیتا؛ ذمہ داری ہراساں کرنے والے پر ہے</text>
+  </g>
+</svg>
