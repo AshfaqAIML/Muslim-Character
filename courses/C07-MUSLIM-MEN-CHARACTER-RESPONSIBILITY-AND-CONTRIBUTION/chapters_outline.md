@@ -410,7 +410,7 @@ Why it belongs here: the chapter carries its part's purpose — define manhood, 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (two original visuals committed for this chapter).
 - Cross-references to preserve: none recorded in this course's architecture.
 - Current production state: manuscript — Initial Urdu-first package committed; source collation — preliminary register created, printed verification pending; scholarly review — Pending; educational review — Pending; editorial review — Pending; publication — Not started.
 
