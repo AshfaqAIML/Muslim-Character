@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">معتبر فقہی سوال کے ذرائع — Reliable Fiqh Question Channels</title>
+<desc id="desc">An Urdu-first flowchart for identifying a fiqh question, choosing a qualified Hanafi female scholar or recognised Darul Ifta, sharing only relevant private details, checking the scope and evidence of an answer, and recording it in a private fiqh notebook. It also directs medical concerns to healthcare professionals.</desc>
+<defs><style>
+.bg{fill:#f5f6f2}.box{fill:#ffffff;stroke:#2c4654;stroke-width:3}.step{fill:#e8eff2;stroke:#385767;stroke-width:2}.warm{fill:#f4ecd9;stroke:#80632f;stroke-width:2}.alert{fill:#f5e8e5;stroke:#874d43;stroke-width:2}.ink{fill:#192b37;font-family:Arial,sans-serif}.title{font-size:48px;font-weight:700}.sub{font-size:24px}.head{font-size:29px;font-weight:700}.body{font-size:23px}.small{font-size:19px}.muted{fill:#53636b}.line{stroke:#2c4654;stroke-width:4;fill:none}
+</style><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#2c4654"/></marker></defs>
+<rect class="bg" width="1600" height="1100"/>
+<text x="800" y="78" class="ink title" text-anchor="middle" direction="rtl">معتبر فقہی سوال کے ذرائع</text>
+<text x="800" y="120" class="ink sub muted" text-anchor="middle">A safe pathway to a reliable Hanafi answer</text>
+<rect x="120" y="180" width="570" height="150" rx="22" class="box"/>
+<circle cx="190" cy="235" r="31" class="step"/><text x="190" y="246" class="ink head" text-anchor="middle">1</text>
+<text x="625" y="242" class="ink head" text-anchor="end" direction="rtl">سوال کی نوعیت واضح کریں</text>
+<text x="625" y="288" class="ink body" text-anchor="end" direction="rtl">حیض، نماز، روزہ، قرآن، مسجد یا حج؟</text>
+<path d="M700 255 H875" class="line" marker-end="url(#arrow)"/>
+<rect x="900" y="180" width="580" height="150" rx="22" class="box"/>
+<circle cx="970" cy="235" r="31" class="step"/><text x="970" y="246" class="ink head" text-anchor="middle">2</text>
+<text x="1415" y="242" class="ink head" text-anchor="end" direction="rtl">اہلِ علم منتخب کریں</text>
+<text x="1415" y="288" class="ink body" text-anchor="end" direction="rtl">مستند مفتیہ، عالمہ یا دارالافتاء</text>
+<path d="M1190 335 V390 H1080" class="line" marker-end="url(#arrow)"/>
+<rect x="900" y="415" width="580" height="150" rx="22" class="box"/>
+<circle cx="970" cy="470" r="31" class="step"/><text x="970" y="481" class="ink head" text-anchor="middle">3</text>
+<text x="1415" y="477" class="ink head" text-anchor="end" direction="rtl">ضروری تفصیل محفوظ طریقے سے دیں</text>
+<text x="1415" y="523" class="ink body" text-anchor="end" direction="rtl">صرف متعلقہ معلومات؛ نجی ڈیٹا محدود رکھیں</text>
+<path d="M890 490 H710" class="line" marker-end="url(#arrow)"/>
+<rect x="120" y="415" width="570" height="150" rx="22" class="box"/>
+<circle cx="190" cy="470" r="31" class="step"/><text x="190" y="481" class="ink head" text-anchor="middle">4</text>
+<text x="625" y="477" class="ink head" text-anchor="end" direction="rtl">جواب کا دائرہ سمجھیں</text>
+<text x="625" y="523" class="ink body" text-anchor="end" direction="rtl">حنفی ماخذ، شرائط اور مزید سوالات معلوم کریں</text>
+<path d="M405 570 V635" class="line" marker-end="url(#arrow)"/>
+<rect x="120" y="660" width="570" height="150" rx="22" class="box"/>
+<circle cx="190" cy="715" r="31" class="step"/><text x="190" y="726" class="ink head" text-anchor="middle">5</text>
+<text x="625" y="722" class="ink head" text-anchor="end" direction="rtl">فقہی نوٹ بک میں درج کریں</text>
+<text x="625" y="768" class="ink body" text-anchor="end" direction="rtl">تاریخ، ماخذ، خلاصہ اور حدود لکھیں</text>
+<path d="M700 735 H875" class="line" marker-end="url(#arrow)"/>
+<rect x="900" y="660" width="580" height="150" rx="22" class="box"/>
+<circle cx="970" cy="715" r="31" class="step"/><text x="970" y="726" class="ink head" text-anchor="middle">6</text>
+<text x="1415" y="722" class="ink head" text-anchor="end" direction="rtl">ضرورت پر دوبارہ رجوع</text>
+<text x="1415" y="768" class="ink body" text-anchor="end" direction="rtl">حالات بدلیں تو نیا سوال؛ طبی مسئلے پر ڈاکٹر</text>
+<rect x="120" y="865" width="1360" height="145" rx="22" class="warm"/>
+<text x="800" y="912" class="ink head" text-anchor="middle" direction="rtl">قابلِ اعتماد ذرائع</text>
+<text x="800" y="953" class="ink body" text-anchor="middle" direction="rtl">مستند حنفی مفتیہ/عالمہ • اہلِ سنت حنفی دارالافتاء • منتخب فقہی کتابیں اور ان کے محقق نسخے</text>
+<text x="800" y="988" class="ink small muted" text-anchor="middle">غیر معروف سوشل میڈیا اکاؤنٹ، فارورڈ شدہ جواب یا نامعلوم WhatsApp گروپ کافی نہیں۔</text>
+<rect x="120" y="1030" width="1360" height="42" rx="14" class="alert"/>
+<text x="800" y="1058" class="ink small" text-anchor="middle" direction="rtl">نابالغ طالبات کے سوالات میں رازداری، مناسب سرپرست اور ادارے کے حفاظتی اصولوں کا خیال رکھیں۔</text>
+</svg>
