@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C05
 
-This is the C05 course architecture workspace. **Chapters 01–02 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and four original accessible SVG visuals. Chapters 03–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
+This is the C05 course architecture workspace. **Chapters 01–03 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and six original accessible SVG visuals. Chapters 04–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
 
 ## Documents
 
@@ -17,8 +17,8 @@ This is the C05 course architecture workspace. **Chapters 01–02 now have initi
 - Core textbook: *Growing Up Muslim: Childhood, Adolescence and the Journey to Responsibility*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 13–25 for learner edition; parent edition 18+ · Prerequisites: B05 and B06
-- Status: **Initial drafting underway — Chapters 01–02/12 packages committed; review pending**
-- Initial drafting progress: **2/12 five-file chapter packages and 4/24 planned SVG visuals**
+- Status: **Initial drafting underway — Chapters 01–03/12 packages committed; review pending**
+- Initial drafting progress: **3/12 five-file chapter packages and 6/24 planned SVG visuals**
 
 ## How to write a chapter here
 
@@ -49,3 +49,14 @@ Chapter 01 introduces fitrah, temperament differences, age- and ability-sensitiv
 - [Style-Shift Planner SVG](books/VOLUME-01/chapters/visuals/CHAPTER-02-STYLE-SHIFT-PLANNER.svg)
 
 Chapter 02 maps infancy/toddlerhood, early childhood, middle childhood, adolescence and young adulthood, with indicative and overlapping age bands. It connects these stages to trust/exploration, imagination/rules, competence/peers, identity/autonomy and partnership, then introduces the Director, Coach, Consultant and Partner parenting-style metaphors. The seven/ten prayer-training report is treated as an UNVERIFIED research lead; the manuscript distinguishes prayer instruction from taklif, does not quote the narration and does not provide a physical-punishment method. Chapter 04 retains puberty/taklif detail. Developmental, scholarly, safeguarding, editorial and accessibility reviews remain open.
+
+
+## Chapter 03 initial package — 20 December 2026
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-03-TEACHING-RESPONSIBILITY-GRADUALLY.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Responsibility Ladder SVG](books/VOLUME-01/chapters/visuals/CHAPTER-03-RESPONSIBILITY-LADDER.svg)
+- [Age Chore Matrix SVG](books/VOLUME-01/chapters/visuals/CHAPTER-03-AGE-CHORE-MATRIX.svg)
+
+Chapter 03 introduces the Help → Do → Own → Teach responsibility ladder, age- and ability-sensitive household contributions, fair chore sharing, gradual money skills and expanding decision rights. It treats the Anas ibn Malik report as a specific historical example of trust and dignified treatment, not a universal instruction for child service or adult workloads. The broken-plate lesson prioritises safety, calm explanation, proportionate repair and a chance to practise again. The manuscript explicitly avoids hazardous tasks, excessive workloads, gendered chores, conditional basic needs and parentification. The report remains UNVERIFIED pending printed-source collation and qualified review; all human review gates remain open.
