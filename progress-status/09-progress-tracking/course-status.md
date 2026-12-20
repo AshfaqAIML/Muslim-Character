@@ -182,7 +182,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | C02 — Married Life and Responsibilities | 1 | No manuscript workspace found | 0 / planned | Planned |
 | C03 — Parenting | 3 | No manuscript workspace found | 0 / planned | Planned |
 | C04 — Motherhood and Fatherhood | 1 | Chapters 01–12 manuscripts, separate teacher keys, preliminary source registers and 24 original SVG visuals committed | 12 / 12 | Initial drafts — review pending |
-| C05 — Childhood and Adolescent Tarbiyah | 1 | Chapters 01–05 Urdu-first manuscripts, separate teacher keys, preliminary source registers and 10 original SVG visuals committed | 5 / 12 | Initial drafts — review pending |
+| C05 — Childhood and Adolescent Tarbiyah | 1 | Chapters 01–07 Urdu-first manuscripts, separate teacher keys, preliminary source registers and 14 original SVG visuals committed | 7 / 12 | Initial drafts — review pending |
 | C06 — Muslim Women | 2 | No manuscript workspace found | 0 / planned | Planned |
 | C07 — Muslim Men | 1 | No manuscript workspace found | 0 / planned | Planned |
 
@@ -1332,3 +1332,18 @@ The package follows the exact three-topic outline: (1) haya's beauty and its rel
 Cross-course boundaries: Chapter 05 retains hygiene/taharah; Chapter 07 owns friendships/peer pressure; Chapter 08 identity/self-respect; Chapter 09 detailed online risks; Chapter 10 broader emotional changes/family communication; Chapter 12 detailed safeguarding and abuse response. All scholarly, Hadith/Tafsir, safeguarding, India/J&K legal, educational, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal, safeguarding or publication approval is implied.
 
 **Next C05 task:** Chapter 07 — *Friendships and Peer Pressure*. Re-open the exact approved outline and the governing course/source/assessment/editorial/safeguarding documents before drafting.
+
+
+### C05 — Chapter 07 initial editorial package committed — 20 December 2026
+
+Chapter 07 — *Friendships and Peer Pressure* — now has an initial five-file Urdu-first package on `main`: manuscript, separate teacher answer key, preliminary source register, Pressure Scenario Cards SVG and Open-Door Agreement SVG. C05 initial drafting progress is **7/12 chapter packages and 14/24 planned SVG visuals**. Chapters 08–12 remain outline-only.
+
+The package preserves the exact three-topic outline: (1) the companion principle, friendship audit and positive communities; (2) refusal scripts for party, substance and relationship pressure, rehearsed exit plans and a family code word; and (3) parent connection through the no-explosion rule, knowing friends' families and hosting as influence. C05 provides the parent/educator-facing complement to B05 Chapter 05 — *Friendship and Peer Pressure* — rather than duplicating its learner-facing course. The manuscript avoids assigning permanent moral labels to people based on background; it teaches learners to assess patterns of conduct, mutual respect, boundaries and influence.
+
+Sunan Abi Dawud 4833 and Qur'an 43:67 are recorded as research locators, not verified project citations. Online Hadith numbering and the displayed al-Albani Hasan grade require selected printed-edition collation, exact Arabic/Urdu translation, context, commentary and qualified review. UNICEF India and UNICEF regional sources provide modern parenting/education context. The Government of India PIB release dated 18 December 2026 confirms the national de-addiction helpline 14446; confirm current operation and local J&K referrals before publication. This chapter is not clinical advice, legal guidance or a complete institutional safeguarding SOP.
+
+**Safeguarding qualifications:** Learners are not asked to disclose real friends, substance use, relationships or mistakes. Refusal scripts are practice tools, not a guarantee; safe exit, trusted adult, transport and emergency support are included. “No explosion rule” requires parents to protect/listen first but does not remove later boundaries or proportionate accountability. Substance-use concerns should be referred to qualified professionals without stigma; peers are not assigned treatment or secrecy responsibilities.
+
+All scholarly, Hadith/Tafsir, educational, family/parenting, substance-use/clinical, safeguarding, India/J&K service, Urdu/Arabic, editorial and SVG accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, medical, legal, safeguarding or publication approval is implied.
+
+**Next C05 task:** Chapter 08 — *Identity and Self-Respect*. Re-open its exact outline, B05 overlap, C05 architecture, source verification policy, editorial guide and safeguarding policy before drafting.
