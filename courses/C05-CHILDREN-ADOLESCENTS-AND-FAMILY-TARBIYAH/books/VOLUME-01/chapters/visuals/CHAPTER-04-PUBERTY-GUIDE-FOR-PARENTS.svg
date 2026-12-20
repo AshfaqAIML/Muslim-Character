@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1120" viewBox="0 0 1500 1120" role="img" aria-labelledby="title desc">
+<title id="title">بلوغت: والدین کے لیے جسمانی تبدیلیوں کا رہنما</title>
+<desc id="desc">ایک غیر تصویری، معلوماتی رہنما جس میں نوجوانوں میں ممکنہ مشترک جسمانی تبدیلیاں، بعض لڑکیوں اور بعض لڑکوں میں ہونے والی تبدیلیاں، جذباتی نشوونما، انفرادی فرق اور طبی و شرعی بلوغ کے فرق کو الگ دکھایا گیا ہے۔ نیچے یاددہانی ہے کہ ذاتی تشخیص یا فقہی فیصلہ کسی چارٹ سے نہ کیا جائے، بلکہ ڈاکٹر یا مستند حنفی عالم سے نجی طور پر رجوع کیا جائے۔</desc>
+<defs><style>
+.bg{fill:#f7f8fc}.h{font-family:Arial,sans-serif;font-size:38px;font-weight:700;fill:#1d2d44}.sub{font-family:Arial,sans-serif;font-size:20px;fill:#4d5e74}
+.card{fill:#fff;stroke:#8091a6;stroke-width:2}.head{font-family:Arial,sans-serif;font-size:25px;font-weight:700;fill:#243c57}
+.body{font-family:Arial,sans-serif;font-size:20px;fill:#344b64}.small{font-family:Arial,sans-serif;font-size:17px;fill:#506178}
+.em{fill:#eaf2fb;stroke:#507393;stroke-width:2}.f{fill:#f6edf6;stroke:#946a98;stroke-width:2}.m{fill:#eaf3ee;stroke:#5a866a;stroke-width:2}
+.warn{fill:#fff1e6;stroke:#ad673a;stroke-width:2}.wt{font-family:Arial,sans-serif;font-size:20px;font-weight:700;fill:#823f20}.b{font-family:Arial,sans-serif;font-size:18px;fill:#485c73}
+</style></defs>
+<rect class="bg" width="1500" height="1120"/>
+<text class="h" x="750" y="65" text-anchor="middle">بلوغت: والدین کے لیے رہنما</text>
+<text class="sub" x="750" y="108" text-anchor="middle">جسمانی تبدیلیاں فطری ہیں — ہر فرد کی رفتار اور ترتیب مختلف ہوسکتی ہے</text>
+
+<rect class="card" x="60" y="150" width="430" height="370" rx="22"/>
+<rect class="em" x="60" y="150" width="430" height="72" rx="20"/>
+<text class="head" x="275" y="197" text-anchor="middle">مشترک ممکنہ تبدیلیاں</text>
+<text class="body" x="275" y="265" text-anchor="middle">• قد اور وزن میں اضافہ</text>
+<text class="body" x="275" y="312" text-anchor="middle">• جلد، پسینہ اور جسمانی بو میں فرق</text>
+<text class="body" x="275" y="359" text-anchor="middle">• جسمانی بالوں میں اضافہ</text>
+<text class="body" x="275" y="406" text-anchor="middle">• نیند، بھوک اور توانائی میں تبدیلی</text>
+<text class="body" x="275" y="453" text-anchor="middle">• ہڈیوں اور پٹھوں کی نشوونما</text>
+
+<rect class="card" x="535" y="150" width="430" height="370" rx="22"/>
+<rect class="f" x="535" y="150" width="430" height="72" rx="20"/>
+<text class="head" x="750" y="197" text-anchor="middle">بعض لڑکیوں میں</text>
+<text class="body" x="750" y="265" text-anchor="middle">• چھاتی کی نشوونما</text>
+<text class="body" x="750" y="312" text-anchor="middle">• ماہواری کا آغاز</text>
+<text class="body" x="750" y="359" text-anchor="middle">• جسمانی ساخت اور کولہوں میں فرق</text>
+<text class="body" x="750" y="406" text-anchor="middle">• ابتدا میں ماہواری بے قاعدہ ہوسکتی ہے</text>
+<text class="small" x="750" y="468" text-anchor="middle">ضرورت پر طبی مدد اور درست supplies مہیا کریں</text>
+
+<rect class="card" x="1010" y="150" width="430" height="370" rx="22"/>
+<rect class="m" x="1010" y="150" width="430" height="72" rx="20"/>
+<text class="head" x="1225" y="197" text-anchor="middle">بعض لڑکوں میں</text>
+<text class="body" x="1225" y="265" text-anchor="middle">• آواز کا گہرا ہونا</text>
+<text class="body" x="1225" y="312" text-anchor="middle">• کندھوں اور پٹھوں میں تبدیلی</text>
+<text class="body" x="1225" y="359" text-anchor="middle">• تولیدی اعضاء کی نشوونما</text>
+<text class="body" x="1225" y="406" text-anchor="middle">• نیند میں غیر ارادی احتلام ممکن</text>
+<text class="small" x="1225" y="468" text-anchor="middle">ذاتی سوال نجی اور احترام کے ساتھ سنیں</text>
+
+<rect class="card" x="60" y="550" width="1380" height="205" rx="22"/>
+<text class="head" x="750" y="600" text-anchor="middle">جذبات اور سوچ میں تبدیلی</text>
+<text class="body" x="750" y="650" text-anchor="middle">ہارمونز، دماغی نشوونما، نیند، دوست، اسکول، خاندان اور ماحول سب اثر انداز ہوسکتے ہیں۔</text>
+<text class="body" x="750" y="694" text-anchor="middle">جذباتی نظم اور فیصلہ سازی بتدریج بہتر ہوتے ہیں؛ ہر نوجوان کا تجربہ الگ ہے۔</text>
+<text class="small" x="750" y="731" text-anchor="middle">مسلسل اداسی، خوف یا روزمرہ زندگی متاثر ہو تو اسے صرف “ہارمونز” کہہ کر نظرانداز نہ کریں۔</text>
+
+<rect class="warn" x="60" y="785" width="1380" height="125" rx="20"/>
+<text class="wt" x="750" y="832" text-anchor="middle">طبی بلوغت اور شرعی بلوغ ایک ہی چیز نہیں</text>
+<text class="b" x="750" y="872" text-anchor="middle">ظاہری جسمانی تبدیلی سے خود فقہی فیصلہ نہ کریں — علامات اور عمر کے مسئلے کے لیے مستند حنفی عالم سے نجی رہنمائی لیں۔</text>
+
+<text class="small" x="750" y="962" text-anchor="middle">کسی کے جسم، آواز، وزن، ماہواری یا ذاتی تجربے پر مذاق، موازنہ یا عوامی تبصرہ نہ کریں۔</text>
+<text class="small" x="750" y="1000" text-anchor="middle">یہ عمومی تعلیمی رہنما ہے؛ تشویش ہو تو مستند ڈاکٹر سے رجوع کریں۔</text>
+</svg>
