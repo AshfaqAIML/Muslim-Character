@@ -953,3 +953,14 @@ The package follows the exact outline: (1) children as an amanah and parental ac
 All Qur'anic, Hadith, classical and developmental-science entries remain **UNVERIFIED**. Printed Mushaf and Kanz-ul-Iman collation, tafsir review, exact Hadith identification if used, classical source edition/page collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, paediatric/developmental, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied.
 
 **Next C03 task:** Chapter 02 — *The Child's Rights and Dignity*. Re-open its exact outline and governing course, source, assessment and safeguarding documents before drafting.
+
+
+## C03 — Chapter 02 initial editorial package — 20 December 2026
+
+C03 Chapter 02 — *The Child's Rights and Dignity* — now has an initial five-file package on `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register, Child Rights Charter SVG and Home Rights Audit SVG. Initial drafting progress: **2/17 chapter packages and 4/34 planned SVG visuals** (Volume I: 2/6 chapters and 4/12 visuals).
+
+The package follows the exact outline: (1) child rights—lineage, maintenance, education, a good name, fairness between children, and protection from harm/exploitation; (2) unborn child—Qur'an 23:12–14 as a research anchor, sensitively separating Qur'anic stages, Hadith/theological discussion of the soul, and modern embryology, alongside the mother's care and respect for unborn life; and (3) a household audit for favouritism, the child's age-appropriate voice and dignity. The manuscript avoids giving a fixed date for the breathing of the soul, a medical timetable derived from scripture, an abortion ruling, an individual lineage/guardianship ruling or a universal maintenance amount. It distinguishes nasab, care/kafalah and legal guardianship; fairness from identical treatment; and parental responsibility from forcing a child to carry adult decisions. The audit is private and may use a fictional household.
+
+All Qur'anic, Hadith, classical and developmental/clinical entries remain **UNVERIFIED**. Printed Mushaf and Kanz-ul-Iman collation, tafsir review, exact Hadith identification and grading, classical Hanafi passage collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, paediatric/obstetric and developmental review, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain open. Any real pregnancy, abortion, lineage, custody, maintenance or guardianship question requires qualified individual advice. D-03 and D-04 remain curriculum-owner decisions. No scholarly, medical, legal or publication approval is implied.
+
+**Next C03 task:** Chapter 03 — *Preparing for Parenthood*. Re-open its exact outline and governing source, assessment and safeguarding documents before drafting.
