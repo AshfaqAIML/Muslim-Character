@@ -1,3 +1,17 @@
+### C06 — Chapter 08 initial editorial package — 20 December 2026
+
+## Chapter 08 production record — 20 December 2026
+
+Chapter 08 — *Worship, Purification and Fiqh* — now has an initial five-file Urdu-first editorial package committed under the proposed Volume I allocation: manuscript, separate teacher answer key, preliminary source register, Women's Fiqh Reference Card SVG and Reliable Fiqh Question Channels SVG. C06 first-draft progress is **8/14 proposed course chapter packages** and **16/28 proposed SVG visuals**; Volume I stands at **8/8 packages and 16/16 visuals**.
+
+The package preserves the approved three-topic scope: women's worship fiqh (menstruation and prayer/fasting in the Hanafi school, mosque attendance, congregation and Tarawih); common questions (Qur'an touching and recitation, missed Ramadan fasts and planning, ihram and Hajj); and reliable access to women scholars, question channels and a private fiqh notebook. It distinguishes hayd, tuhr, istihada and nifas; explains the general qada distinction between missed Ramadan fasts and prayers; separates mosque prayer from attendance at a religious lesson; and distinguishes Tawaf al-Ziyara from Tawaf al-Wida. No individual fatwa is issued, and the 3/10/15-day summary is expressly not a tool for deciding a complex bleeding case. Medical concerns are referred to healthcare professionals. Source leads prioritise the project's Ahl-e-Sunnat/Hanafi tradition, including *Bahar-e-Shariat*, *Fatawa Razawiyya* and Dawat-e-Islami's official scholarly resources; other Hanafi institutions are labelled as comparative rather than silently treated as the adopted institutional authority.
+
+The two original SVGs are non-depictive and include accessibility descriptions. All source entries remain **UNVERIFIED** pending selected printed-edition collation, exact Hadith numbering/wording checks, qualified Ahl-e-Sunnat Hanafi scholarly and Hadith review, Urdu/Arabic proofreading, educational, safeguarding, editorial and accessibility review. Current Hajj administration and travel requirements must be checked against official notices at time of use. D-03 and D-04 remain curriculum-owner decisions. No scholarly approval, personal fatwa or publication approval is implied.
+
+**Next C06 task:** Chapter 09 — *Marriage, Rights and Family Responsibilities*. Re-open its exact outline and all governing course, source, teaching, assessment and safeguarding documents before drafting.
+
+---
+
 ### C06 — Chapter 07 initial editorial package — 20 December 2026
 
 ## Chapter 07 production record — 20 December 2026
