@@ -56,7 +56,7 @@
 | Prerequisites | A02, B01 and B05 |
 | Primary discipline | Islamic male education and family ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Chapters 01–07 initial five-file Urdu-first packages committed; 7/13 packages and 14/26 SVGs; source collation and reviews pending |
+| Current production state | Chapters 01–09 initial five-file Urdu-first packages committed; 9/13 packages and 18/26 SVGs; source collation and reviews pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -768,7 +768,7 @@ The package avoids equating manhood with earning power and recognises disability
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Responsibility in Family and Work (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 13+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first draft package committed — source collation and all reviews pending.
 
 **Educational purpose**
 
@@ -838,7 +838,7 @@ Why it belongs here: the chapter carries its part's purpose — duties as son, h
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — Initial five-file Urdu-first package committed; source collation — preliminary register created, all entries UNVERIFIED; scholarly review — Pending; educational review — Pending; safeguarding review — Pending; editorial review — Pending; publication — Not started.
 
 ---
 
@@ -851,7 +851,7 @@ Why it belongs here: the chapter carries its part's purpose — duties as son, h
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — Contribution to Community and the Future (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 13+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first draft package committed — source collation and all reviews pending.
 
 **Educational purpose**
 
@@ -921,7 +921,7 @@ Why it belongs here: the chapter carries its part's purpose — brotherhood, com
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — Initial five-file Urdu-first package committed; source collation — preliminary register created, all entries UNVERIFIED; scholarly review — Pending; educational review — Pending; safeguarding review — Pending; editorial review — Pending; publication — Not started.
 
 ---
 
@@ -1426,7 +1426,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Hadith printed editions and numbering systems | Not locked in this workspace | Record the exact editions and numbering used by the reference register. |
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 
-Current production state of this course: Chapters 01–06 have initial five-file Urdu-first packages (6/13 packages and 12/26 SVG visuals). Chapters 07–13 remain outline-only. Source collation, scholarly, educational, safeguarding, language, editorial and accessibility review remain pending; no scholarly approval or publication status may be claimed.
+Current production state of this course: Chapters 01–09 have initial five-file Urdu-first packages (9/13 packages and 18/26 SVG visuals). Chapters 10–13 remain outline-only. Source collation and scholarly, educational, safeguarding, language, editorial and accessibility reviews remain pending; no scholarly approval or publication status may be claimed. Source collation, scholarly, educational, safeguarding, language, editorial and accessibility review remain pending; no scholarly approval or publication status may be claimed.
 
 ---
 
