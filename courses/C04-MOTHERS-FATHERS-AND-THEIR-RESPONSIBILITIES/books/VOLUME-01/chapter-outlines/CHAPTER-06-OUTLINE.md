@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 6
 - **Target Learner:** 18+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file Urdu-first editorial package committed — human review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial five-file Urdu-first editorial package committed on 20 December 2026.** The manuscript, separate teacher answer key, preliminary source register and two accessible SVG visuals are present. Religious sources remain UNVERIFIED; financial, insurance, legal, educational and scholarly reviews remain pending.
 
 ## Chapter Purpose
 
@@ -89,12 +89,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first manuscript committed
+- Separate teacher answer key: Committed
+- Preliminary source register: Committed; all religious entries remain UNVERIFIED
+- Visual 1: Family Financial Architecture Checklist SVG committed
+- Visual 2: Will Planning Starter SVG committed
+- Selected printed-source collation and Hadith review: Pending
+- Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review: Pending
+- J&K legal/succession, insurance and financial education review: Pending
+- Safeguarding, Urdu/Arabic, editorial and accessibility review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
@@ -102,3 +106,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Initial editorial package — 20 December 2026
+
+- [Urdu-first manuscript](../chapters/CHAPTER-06-FINANCIAL-PROVISION-AND-HOUSEHOLD-RESPONSIBILITY.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Family Financial Architecture Checklist SVG](../chapters/visuals/CHAPTER-06-FAMILY-FINANCIAL-ARCHITECTURE-CHECKLIST.svg)
+- [Will Planning Starter SVG](../chapters/visuals/CHAPTER-06-WILL-PLANNING-STARTER.svg)
+
+**Scope and legal qualifications:** The chapter's focus is family/parenting financial architecture: needs, obligations, savings, charity, children's education, financial-risk protection, document readiness and responses to hardship/abundance. C02 Chapter 05 retains the detailed spousal property, mahr, nafaqah and joint-budget/household money frame. This chapter does not change any person's fiqh duty or property right.
+
+No fixed budget percentage, emergency-fund amount, insurance/takaful product, investment scheme or return is prescribed. Bukhari 5351 and Muslim 995 are online Hadith locators; all religious entries remain UNVERIFIED. Insurance and takaful permissibility remains a separate scholarly question. The will-planning visual is a document-preparation checklist, not a will form or inheritance calculator. The J&K and Indian succession-law references require current local lawyer review; no inheritance shares or will-validity conclusions are stated.
