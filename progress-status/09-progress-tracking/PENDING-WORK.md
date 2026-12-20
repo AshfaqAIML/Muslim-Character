@@ -1,3 +1,19 @@
+### C06 — Chapter 11 initial editorial package — 20 December 2026
+
+## Chapter 11 production record — 20 December 2026
+
+Chapter 11 — *Social Participation and Community Service* — has an initial five-file Urdu-first editorial package committed under the proposed Volume II allocation: manuscript, separate teacher answer key, preliminary source register, Participation Boundaries Card SVG and Service Project Starter SVG. C06 first-draft progress is **11/14 proposed course chapter packages** and **22/28 proposed SVG visuals**; Volume I remains **8/8 packages and 16/16 visuals**, and Volume II stands at **3/6 packages and 6/12 visuals**.
+
+The package follows the approved three-topic outline: (1) participation within bounds — women's mosque attendance in Prophetic-era reports, public voice and questions, and a careful separation of fiqh from local custom; (2) service sectors — education, health, social work, charity leadership and women's historical organisations; and (3) organisations built — women's community circles, transparent funding/governance and partnerships with men's organisations. The practical application is to join or start one women's community-service project. The manuscript distinguishes historical evidence from present-day Hanafi application and avoids blanket rulings about mosque attendance or shared public spaces. It presents Ottoman waqf research as a geographically and chronologically bounded example, not a universal account of all Muslim societies.
+
+**Source qualifications:** Bukhari 899–900, Muslim 890a–c and Qur'an 9:71 are preliminary research locators. No Arabic quotation or verbatim Urdu translation is reproduced. The Oxford Research Encyclopedia entry by Sadullah Yıldırım (published 5 June 2026) and Zeinab A. Abul-Magd's waqf overview are modern research leads; their full articles, bibliographic data, methods and exact claims still require inspection. All religious and historical entries remain **UNVERIFIED** pending selected printed-edition collation and qualified Sunni Hanafi/Ahl-e-Sunnat review. Specific waqf examples, regional history, charitable categories and any legal structure for a real organisation require further verification.
+
+The package includes two original non-depictive SVGs with accessible title and description elements. Educational, safeguarding, organisational/legal, Urdu/Arabic, editorial, scholarly and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No religious, legal, scholarly or publication approval is implied.
+
+**Next C06 task:** Chapter 12 — *Modesty, Dignity and Personal Boundaries*. Re-open its exact outline and governing source, teaching, assessment and safeguarding documents before drafting.
+
+---
+
 ### C06 — Chapter 10 initial editorial package — 20 December 2026
 
 ## Chapter 10 production record — 20 December 2026
@@ -10,7 +26,7 @@ The package includes a tradition-specific research lead attributed to Imam Ahmad
 
 The two original SVGs are non-depictive and include accessibility title/description elements. Religious and historical source-register entries remain **UNVERIFIED** pending printed-edition collation and specialist review. Current Indian legal material requires official-text refresh and qualified legal review. Urdu/Arabic proofreading, educational, safeguarding, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, legal or publication approval is implied.
 
-**Next C06 task:** Chapter 11 — *Social Participation and Community Service*. Re-open its exact approved outline and governing source, teaching, assessment and safeguarding documents before drafting.
+**Next C06 task:** Chapter 12 — *Modesty, Dignity and Personal Boundaries*. Re-open its exact outline and governing source, teaching, assessment and safeguarding documents before drafting.
 
 ---
 
