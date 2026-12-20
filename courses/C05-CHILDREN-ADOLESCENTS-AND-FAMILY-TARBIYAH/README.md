@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C05
 
-This is the C05 course architecture workspace. **Chapters 01–05 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and ten original accessible SVG visuals. Chapters 06–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
+This is the C05 course architecture workspace. **Chapters 01–06 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and ten original accessible SVG visuals. Chapters 07–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
 
 ## Documents
 
@@ -17,8 +17,8 @@ This is the C05 course architecture workspace. **Chapters 01–05 now have initi
 - Core textbook: *Growing Up Muslim: Childhood, Adolescence and the Journey to Responsibility*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 13–25 for learner edition; parent edition 18+ · Prerequisites: B05 and B06
-- Status: **Initial drafting underway — Chapters 01–05/12 packages committed; review pending**
-- Initial drafting progress: **5/12 five-file chapter packages and 10/24 planned SVG visuals**
+- Status: **Initial drafting underway — Chapters 01–06/12 packages committed; review pending**
+- Initial drafting progress: **6/12 five-file chapter packages and 12/24 planned SVG visuals**
 
 ## How to write a chapter here
 
@@ -82,3 +82,16 @@ Chapter 04 explains physical puberty, emotional and neurological development, pr
 - [Personal Hygiene Checklist SVG](books/VOLUME-01/chapters/visuals/CHAPTER-05-PERSONAL-HYGIENE-CHECKLIST.svg)
 
 Chapter 05 distinguishes bodily hygiene from ritual taharah; introduces wudu, ghusl, hayd, nifas and istihadah; provides a non-graphic school-day hygiene routine, menstrual-material handling, and mosque/gym kit suggestions; and emphasizes dignity, privacy and same-gender guidance where appropriate. It deliberately avoids a personal menstrual/fiqh calculator or detailed case rulings. The commonly taught Hanafi three ghusl faraid and all ghusl/wudu/menstrual rules remain UNVERIFIED pending the project's selected printed Hanafi/Barelvi sources and qualified scholar review. WHO, Government of India/NHM, UNICEF and NHS resources are health/hygiene context, not religious evidence. Medical, scholarly, educational, safeguarding, editorial and accessibility review gates remain open.
+
+
+## Chapter 06 initial package — 20 December 2026
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-06-MODESTY-PRIVACY-AND-BOUNDARIES.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Haya Dignity Card SVG](books/VOLUME-01/chapters/visuals/CHAPTER-06-HAYA-DIGNITY-CARD.svg)
+- [Privacy Protocol List SVG](books/VOLUME-01/chapters/visuals/CHAPTER-06-PRIVACY-PROTOCOL-LIST.svg)
+
+Chapter 06 follows the approved three-topic outline. It presents haya as positive dignity and responsibility for boys and girls; explains bodily, household and basic digital privacy; and provides a shame-free conversation framework for feelings, relationships, marriage and engagement. It distinguishes ordinary privacy from unsafe secrecy and signposts safe-adult support for coercion, inappropriate touch, threats, blackmail or image-based pressure. The manuscript does not require personal disclosures or tell learners to investigate/confront anyone. Qur'an 24:30–31 and 24:58–59 and Sahih Muslim 35a remain UNVERIFIED research leads pending printed-source, translation and scholarly review. The online locator for the Hadith is not treated as final project verification. India Child Helpline 1098, emergency 112 and POCSO Section 19 are service/legal research references, not a complete institutional SOP or legal advice. Chapters 07–12 remain outline-only. All human review gates remain open.
+
+**C05 initial drafting progress:** 6/12 five-file chapter packages and 12/24 planned SVG visuals.
