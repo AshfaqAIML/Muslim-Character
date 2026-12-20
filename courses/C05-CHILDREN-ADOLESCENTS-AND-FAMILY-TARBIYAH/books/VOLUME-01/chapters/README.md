@@ -165,7 +165,7 @@
 - Sunan Abi Dawud 4833 and Qur'an 43:67 remain UNVERIFIED research locators pending printed-source, translation, grading and tafsir review.
 - UNICEF guidance supports parent connection and pressure-refusal pedagogy as contextual educational material. Government of India helpline 14446 is recorded from the PIB release dated 18 December 2026; local service coverage must be rechecked before publication.
 - Substance use, dependence or health concerns are referred to qualified professionals; the chapter avoids stigma and does not assign treatment responsibility to peers.
-- Chapters 09–12 remain outline-only; all scholarly, education, safeguarding, clinical, Urdu/Arabic, editorial and accessibility review gates remain open.
+- Chapters 10–12 remain outline-only; all scholarly, education, safeguarding, clinical, Urdu/Arabic, editorial and accessibility review gates remain open.
 
 
 ## Chapter 08 files
