@@ -46,3 +46,14 @@ Official chapter titles and order remain controlled by the Master Curriculum Cat
 - [Honour Roll of Muslim Women (SVG)](visuals/CHAPTER-04-HONOUR-ROLL-OF-MUSLIM-WOMEN.svg)
 
 **Status:** Initial editorial draft; scholarly and publication review pending.
+
+
+## Chapter 05 — Mahr, Maintenance and Financial Duties
+
+- [Urdu-first manuscript](CHAPTER-05-MAHR-MAINTENANCE-AND-FINANCIAL-DUTIES.md)
+- [Teacher answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Household Finance Map (SVG)](visuals/CHAPTER-05-HOUSEHOLD-FINANCE-MAP.svg)
+- [Monthly Budget Worksheet (SVG)](visuals/CHAPTER-05-MONTHLY-BUDGET-WORKSHEET.svg)
+
+**Status:** Initial editorial draft. All source collation and specialist review gates remain pending.
