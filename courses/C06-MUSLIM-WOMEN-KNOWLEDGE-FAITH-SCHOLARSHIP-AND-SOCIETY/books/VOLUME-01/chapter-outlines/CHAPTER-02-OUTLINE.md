@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 2
 - **Target Learner:** 13+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial draft committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Chapter 02 initial editorial package exists.** The Urdu-first manuscript, separate teacher key, preliminary source register and two SVG visuals are committed. No scholarly, educational, editorial, safeguarding, Urdu/Arabic, accessibility or publication approval is implied; printed-source collation remains open.
 
 ## Chapter Purpose
 
@@ -87,10 +87,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
-## Future Chapter Development
+## Current Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial Urdu-first editorial draft committed — [manuscript](../chapters/CHAPTER-02-SPIRITUAL-EQUALITY-AND-ACCOUNTABILITY.md)
+- Teacher resource: Separate [answer key](../chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) committed
+- Source collation: [Preliminary source register](../chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) committed; printed collation not started
+- Visuals: Two original SVG visuals committed; accessibility review pending
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
