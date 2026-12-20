@@ -18,6 +18,7 @@ This is the C05 course architecture workspace. **Chapters 01–02 now have initi
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 13–25 for learner edition; parent edition 18+ · Prerequisites: B05 and B06
 - Status: **Initial drafting underway — Chapters 01–02/12 packages committed; review pending**
+- Initial drafting progress: **2/12 five-file chapter packages and 4/24 planned SVG visuals**
 
 ## How to write a chapter here
 
