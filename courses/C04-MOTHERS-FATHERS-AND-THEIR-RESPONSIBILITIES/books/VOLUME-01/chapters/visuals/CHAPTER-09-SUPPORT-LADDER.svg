@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">والدین کا سہارا — مدد کی پانچ سیڑھیاں</title>
+  <desc id="desc">پانچ مرحلوں کا تعلیمی خاکہ: پہلے حفاظت، پھر ساتھ، سننا، مشترکہ منصوبہ اور جائزہ۔ فوری خطرے میں ہنگامی مدد کا الگ راستہ ہے اور سیڑھیوں کا انتظار نہیں کیا جاتا۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fc}.heading{font-family:Arial,sans-serif;font-size:34px;font-weight:700;fill:#16213b}
+      .sub{font-family:Arial,sans-serif;font-size:18px;fill:#46536b}
+      .step{fill:#fff;stroke:#465b81;stroke-width:2}
+      .stepNo{font-family:Arial,sans-serif;font-size:23px;font-weight:700;fill:#fff}
+      .stepTitle{font-family:Arial,sans-serif;font-size:25px;font-weight:700;fill:#16213b}
+      .stepBody{font-family:Arial,sans-serif;font-size:17px;fill:#38465e}
+      .side{fill:#fff4ed;stroke:#a44a29;stroke-width:2.5}
+      .sideTitle{font-family:Arial,sans-serif;font-size:22px;font-weight:700;fill:#85351d}
+      .sideBody{font-family:Arial,sans-serif;font-size:17px;fill:#5b3428}
+      .arrow{stroke:#52617a;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .foot{font-family:Arial,sans-serif;font-size:16px;fill:#46536b}
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#52617a"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="900"/>
+  <text class="heading" x="600" y="65" text-anchor="middle">والدین کا سہارا — مدد کی پانچ سیڑھیاں</text>
+  <text class="sub" x="600" y="102" text-anchor="middle">بچے کی مشکل میں ترتیب: حفاظت، موجودگی، سننا، منصوبہ اور جائزہ</text>
+
+  <rect class="step" x="95" y="155" width="610" height="112" rx="18"/>
+  <circle cx="145" cy="211" r="26" fill="#24436b"/><text class="stepNo" x="145" y="219" text-anchor="middle">۱</text>
+  <text class="stepTitle" x="660" y="198" text-anchor="end">حفاظت پہلے</text>
+  <text class="stepBody" x="660" y="232" text-anchor="end">فوری خطرہ، دھمکی، بدسلوکی یا خود کو نقصان کا خدشہ دیکھیں۔</text>
+
+  <path class="arrow" d="M400 270 L400 296" marker-end="url(#arr)"/>
+  <rect class="step" x="165" y="310" width="610" height="112" rx="18"/>
+  <circle cx="215" cy="366" r="26" fill="#315c72"/><text class="stepNo" x="215" y="374" text-anchor="middle">۲</text>
+  <text class="stepTitle" x="730" y="353" text-anchor="end">ساتھ اور سکون دیں</text>
+  <text class="stepBody" x="730" y="387" text-anchor="end">اپنا لہجہ سنبھالیں؛ بچے کو بتائیں کہ وہ تنہا نہیں۔</text>
+
+  <path class="arrow" d="M470 425 L470 451" marker-end="url(#arr)"/>
+  <rect class="step" x="235" y="465" width="610" height="112" rx="18"/>
+  <circle cx="285" cy="521" r="26" fill="#3e6c64"/><text class="stepNo" x="285" y="529" text-anchor="middle">۳</text>
+  <text class="stepTitle" x="800" y="508" text-anchor="end">پوری بات سنیں</text>
+  <text class="stepBody" x="800" y="542" text-anchor="end">احساس تسلیم کریں؛ ضرورت اور حقائق سمجھیں، الزام نہ دیں۔</text>
+
+  <path class="arrow" d="M540 580 L540 606" marker-end="url(#arr)"/>
+  <rect class="step" x="305" y="620" width="610" height="112" rx="18"/>
+  <circle cx="355" cy="676" r="26" fill="#5e6b50"/><text class="stepNo" x="355" y="684" text-anchor="middle">۴</text>
+  <text class="stepTitle" x="870" y="663" text-anchor="end">مشترکہ اگلا قدم</text>
+  <text class="stepBody" x="870" y="697" text-anchor="end">گھر، اسکول یا متعلقہ ماہر کے ساتھ قابلِ عمل منصوبہ بنائیں۔</text>
+
+  <path class="arrow" d="M610 735 L610 761" marker-end="url(#arr)"/>
+  <rect class="step" x="375" y="775" width="610" height="92" rx="18"/>
+  <circle cx="425" cy="821" r="26" fill="#6c5b7b"/><text class="stepNo" x="425" y="829" text-anchor="middle">۵</text>
+  <text class="stepTitle" x="940" y="813" text-anchor="end">جائزہ اور تسلسل</text>
+  <text class="stepBody" x="940" y="843" text-anchor="end">دیکھیں کہ مدد مؤثر ہے یا مزید مدد چاہیے۔</text>
+
+  <rect class="side" x="790" y="165" width="330" height="245" rx="18"/>
+  <text class="sideTitle" x="955" y="210" text-anchor="middle">فوری مدد کا راستہ</text>
+  <text class="sideBody" x="955" y="250" text-anchor="middle">خود کو نقصان، خودکشی کی بات،</text>
+  <text class="sideBody" x="955" y="281" text-anchor="middle">بدسلوکی، تشدد یا فوری خطرہ</text>
+  <text class="sideBody" x="955" y="326" text-anchor="middle">محفوظ جگہ اور مقامی ہنگامی،</text>
+  <text class="sideBody" x="955" y="357" text-anchor="middle">طبی یا حفاظتی مدد فوراً حاصل کریں۔</text>
+  <text class="sideTitle" x="955" y="389" text-anchor="middle">سیڑھی کا انتظار نہ کریں</text>
+  <text class="foot" x="600" y="892" text-anchor="middle">تعلیمی خاکہ — تشخیص، علاج یا ادارہ جاتی حفاظتی پالیسی کا متبادل نہیں۔</text>
+</svg>
