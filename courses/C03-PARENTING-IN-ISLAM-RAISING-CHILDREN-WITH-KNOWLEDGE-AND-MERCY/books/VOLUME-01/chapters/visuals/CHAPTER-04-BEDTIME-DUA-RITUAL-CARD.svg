@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" role="img" aria-labelledby="title desc">
+<title id="title">سونے سے پہلے نرم خاندانی معمول</title>
+<desc id="desc">ایک اختیاری، عمر کے مطابق bedtime routine کارڈ جس میں اسکرین بند کرنا، سکون، دعا، محبت بھری گفتگو اور آرام شامل ہیں۔</desc>
+<rect x="24" y="24" width="1152" height="792" rx="28" fill="#fff" stroke="#334155" stroke-width="3"/>
+<text x="600" y="82" text-anchor="middle" font-size="38" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#0f172a">سونے سے پہلے کا نرم معمول</text>
+<text x="600" y="122" text-anchor="middle" font-size="20" font-family="Noto Sans, sans-serif" fill="#475569">Bedtime dua routine · Gentle and optional</text>
+<g>
+<rect x="120" y="170" width="960" height="100" rx="16" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="1000" y="213" text-anchor="end" font-size="28" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#1e3a8a">اسکرین اور شور کم کریں</text>
+<text x="1000" y="246" text-anchor="end" font-size="18" font-family="Noto Sans, sans-serif" fill="#1e3a8a">Quiet the room · put devices away</text>
+</g>
+<path d="M600 270 V302" stroke="#64748b" stroke-width="3"/>
+<g>
+<rect x="120" y="302" width="960" height="100" rx="16" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="1000" y="345" text-anchor="end" font-size="28" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#14532d">آرام اور ضروری تیاری</text>
+<text x="1000" y="378" text-anchor="end" font-size="18" font-family="Noto Sans, sans-serif" fill="#14532d">Comfort · hygiene · safe sleep space</text>
+</g>
+<path d="M600 402 V434" stroke="#64748b" stroke-width="3"/>
+<g>
+<rect x="120" y="434" width="960" height="100" rx="16" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="1000" y="477" text-anchor="end" font-size="28" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#78350f">شکر، مختصر دعا اور پیار</text>
+<text x="1000" y="510" text-anchor="end" font-size="18" font-family="Noto Sans, sans-serif" fill="#78350f">Parent models a bedtime remembrance (Bukhari 6324 research lead)</text>
+</g>
+<path d="M600 534 V566" stroke="#64748b" stroke-width="3"/>
+<g>
+<rect x="120" y="566" width="960" height="100" rx="16" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2"/>
+<text x="1000" y="609" text-anchor="end" font-size="28" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#581c87">بچے کی عمر کے مطابق رہنمائی</text>
+<text x="1000" y="642" text-anchor="end" font-size="18" font-family="Noto Sans, sans-serif" fill="#581c87">No pressure to repeat words · respond to the child's needs</text>
+</g>
+<text x="600" y="740" text-anchor="middle" font-size="18" font-family="Noto Sans, sans-serif" fill="#475569">An optional family routine, not a new religious obligation or a test of faith</text>
+</svg>
