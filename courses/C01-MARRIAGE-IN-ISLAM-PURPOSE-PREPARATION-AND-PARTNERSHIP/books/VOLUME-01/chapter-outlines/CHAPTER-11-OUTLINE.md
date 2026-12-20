@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 11
 - **Target Learner:** 16+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial editorial package drafted — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial editorial package drafted — review pending.** The five-file package is an editorial draft, not scholarly approval or publication clearance. All religious quotations and source leads require verification before use.
 
 ## Chapter Purpose
 
@@ -89,11 +89,11 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Full manuscript: Initial draft completed; editorial review pending
+- Source collation: Not started; all leads UNVERIFIED
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
 - Publication: Not started
 
 ## Editorial Notes
