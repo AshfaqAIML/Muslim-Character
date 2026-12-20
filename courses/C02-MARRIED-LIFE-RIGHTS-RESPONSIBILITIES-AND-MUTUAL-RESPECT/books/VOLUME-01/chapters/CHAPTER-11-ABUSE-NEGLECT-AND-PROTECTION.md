@@ -151,7 +151,7 @@ One Stop Centre (OSC) تشدد سے متاثرہ خواتین کو ایک جگہ
 
 **Srinagar کی سرکاری directory listing:** J&K e-Nyaya Sarathi کی OSC directory میں Srinagar One Stop Centre کو SKIMS (JVC) Hospital، مین گیٹ کے دائیں جانب، Bemina, Srinagar 190018 پر درج کیا گیا ہے۔ اسی فہرست میں Centre Administrator کا رابطہ **6005312460** درج ہے۔ یہ تفصیل directory میں درج معلومات ہے، دستیابی کی ضمانت نہیں؛ سفر سے پہلے 181 یا directory سے دوبارہ تصدیق کریں۔ اگر فون محفوظ نہیں تو کسی قابلِ اعتماد شخص یا محفوظ آلے سے رابطہ کریں۔
 
-سhelter homes کے محفوظ پتے عام عوامی مواد میں درج کرنا مناسب نہیں ہو سکتا۔ ضلع کے مطابق محفوظ shelter، Protection Officer اور service provider کی تازہ تفصیل 181/One Stop Centre کے ذریعے معلوم کریں۔ کسی غیر تصدیق شدہ گھر، فرد یا سوشل میڈیا اکاؤنٹ کو سرکاری shelter نہ سمجھیں۔
+پناہ گاہوں کے محفوظ پتے عام عوامی مواد میں درج کرنا مناسب نہیں ہو سکتا۔ ضلع کے مطابق محفوظ shelter، Protection Officer اور service provider کی تازہ تفصیل 181/One Stop Centre کے ذریعے معلوم کریں۔ کسی غیر تصدیق شدہ گھر، فرد یا سوشل میڈیا اکاؤنٹ کو سرکاری shelter نہ سمجھیں۔
 
 ### طویل مدتی بحالی
 
