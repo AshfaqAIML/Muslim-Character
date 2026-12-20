@@ -17,12 +17,12 @@
 | 06 | [Modesty, Privacy and Boundaries](CHAPTER-06-MODESTY-PRIVACY-AND-BOUNDARIES.md) | 5 files | 2 |
 | 07 | [Friendships and Peer Pressure](CHAPTER-07-FRIENDSHIPS-AND-PEER-PRESSURE.md) | 5 files | 2 |
 | 08 | [Identity and Self-Respect](CHAPTER-08-IDENTITY-AND-SELF-RESPECT.md) | 5 files | 2 |
-| 09 | [Digital Media and Online Risks](../chapter-outlines/CHAPTER-09-OUTLINE.md) | Outline only | 0 |
+| 09 | [Digital Media and Online Risks](CHAPTER-09-DIGITAL-MEDIA-AND-ONLINE-RISKS.md) | 5 files | 2 |
 | 10 | [Emotional Changes and Family Communication](../chapter-outlines/CHAPTER-10-OUTLINE.md) | Outline only | 0 |
 | 11 | [Preparing Young People for Adulthood](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Outline only | 0 |
 | 12 | [Safeguarding and Responding to Abuse](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Outline only | 0 |
 
-**Initial production progress:** 8/12 chapter packages and 16/24 planned SVG visuals.
+**Initial production progress:** 9/12 chapter packages and 18/24 planned SVG visuals.
 
 ## Chapter 01 files
 
@@ -186,3 +186,25 @@
 - Qur'an 31:13–19 and 49:13 are research locators only; no Arabic wording or final translation is quoted. Both remain UNVERIFIED pending selected Mushaf, Urdu translation, tafsir and qualified scholar review.
 - UNICEF and APA materials provide developmental/parenting/social-media context, not Islamic primary evidence, a clinical assessment or an individual intervention plan.
 - All scholarly, educational, mental-health, safeguarding, Urdu/Arabic, editorial and SVG accessibility review gates remain open.
+
+
+## Chapter 09 files
+
+- [Urdu-first manuscript](CHAPTER-09-DIGITAL-MEDIA-AND-ONLINE-RISKS.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Digital Risk Map SVG](visuals/CHAPTER-09-DIGITAL-RISK-MAP.svg)
+- [Family Media Agreement SVG](visuals/CHAPTER-09-FAMILY-MEDIA-AGREEMENT.svg)
+
+## Chapter 09 scope notes
+
+- Preserves the approved topics: content/contact/conduct risks; gaming, gambling-adjacent features, grooming signs and recommendation feeds; shared settings, family media agreement and no-punish reporting; source-checking, pause-before-share and screen-free reset.
+- The chapter presents three risk categories as a teaching framework, not a diagnosis. It does not label all screen use, platforms or games harmful.
+- Paid random-reward mechanics are distinguished from ordinary in-app purchases. Not every loot box is automatically classified as gambling; no individual game receives a legal or fiqh ruling here.
+- Grooming indicators are warning signs, not proof or a diagnostic checklist. Detailed response, evidence handling and legal reporting remain in C05 Chapter 12.
+- D05 owns detailed social-media conduct/attention, cyberbullying, online relationships and gaming ethics; C05 Chapter 09 owns the family protection system and basic discernment. C03 Chapter 12 owns the younger-child media agreement baseline.
+- The no-punish reporting rule means listen and protect first, not blanket immunity from later proportionate accountability.
+- Qur'an 49:6 is a research locator for verification and remains UNVERIFIED pending selected Mushaf, approved Urdu translation, tafsir and qualified scholar review. No Arabic text or word-for-word translation is quoted.
+- UNICEF, eSafety, WHO, Ofcom, UNESCO and UK Government references provide contextual online-safety, privacy, gaming, media-literacy or clinical information, not Islamic proof or Indian law.
+- The India Cyber Crime Reporting Portal is recorded as an official reporting locator; 1930 is identified for financial cyber fraud, while 112 is the emergency/police route. Recheck current categories, laws and local referral routes before publication.
+- All scholarly, digital safety, safeguarding, India/J&K legal, clinical, educational, Urdu/Arabic, editorial and SVG accessibility gates remain open.
