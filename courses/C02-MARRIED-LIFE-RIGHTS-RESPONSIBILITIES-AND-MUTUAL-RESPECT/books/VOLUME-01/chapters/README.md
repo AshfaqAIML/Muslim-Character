@@ -68,3 +68,13 @@ Official chapter titles and order remain controlled by the Master Curriculum Cat
 - [Generosity Clauses Card (SVG)](visuals/CHAPTER-06-GENEROSITY-CLAUSES-CARD.svg)
 
 **Status:** Initial editorial draft. Hadith/source collation and all specialist review gates remain pending.
+
+## Chapter 07 — Emotional and Physical Wellbeing
+
+- [Urdu-first manuscript](CHAPTER-07-EMOTIONAL-AND-PHYSICAL-WELLBEING.md)
+- [Teacher answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Emotional Needs Chart (SVG)](visuals/CHAPTER-07-EMOTIONAL-NEEDS-CHART.svg)
+- [Appreciation Diary Template (SVG)](visuals/CHAPTER-07-APPRECIATION-DIARY-TEMPLATE.svg)
+
+**Status:** Initial editorial draft. All source collation and specialist scholarly, clinical/educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending.
