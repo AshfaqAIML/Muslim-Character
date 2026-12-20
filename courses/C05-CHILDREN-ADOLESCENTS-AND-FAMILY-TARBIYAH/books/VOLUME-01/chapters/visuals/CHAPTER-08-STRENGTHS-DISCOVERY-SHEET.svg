@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+<title id="title">صلاحیتیں دریافت کرنے کی ورک شیٹ</title>
+<desc id="desc">ایک غیر تصویری ورک شیٹ جس میں دلچسپیاں، مشق سے بہتر ہونے والے کام، کردار کی خوبیاں، قابلِ اعتماد لوگوں کا مشاہدہ اور اگلا چھوٹا قدم لکھنے کی جگہیں ہیں۔ کوئی خاص صلاحیت معلوم نہ ہو تو دریافت جاری ہے لکھا جاسکتا ہے۔</desc>
+<defs><style>
+.bg{fill:#f6f8fb}.h{font-family:Arial,sans-serif;font-size:42px;font-weight:700;fill:#1c2e45}.sub{font-family:Arial,sans-serif;font-size:20px;fill:#506177}
+.panel{fill:#fff;stroke:#8294a8;stroke-width:2}.blue{fill:#eaf2fb;stroke:#567da3;stroke-width:2}.green{fill:#edf5ef;stroke:#668b70;stroke-width:2}.gold{fill:#fbf3e2;stroke:#a48743;stroke-width:2}.rose{fill:#f8edf1;stroke:#9a7181;stroke-width:2}
+.head{font-family:Arial,sans-serif;font-size:27px;font-weight:700;fill:#263d57}.body{font-family:Arial,sans-serif;font-size:19px;fill:#3e536b}.small{font-family:Arial,sans-serif;font-size:17px;fill:#586c81}.line{stroke:#a6b4c3;stroke-width:1.5;stroke-dasharray:5 5}
+</style></defs>
+<rect class="bg" width="1600" height="1200"/>
+<text class="h" x="800" y="65" text-anchor="middle">صلاحیتیں دریافت کرنے کی ورک شیٹ</text>
+<text class="sub" x="800" y="110" text-anchor="middle">یہ امتحان نہیں — دلچسپی، مشق، خوبی اور سیکھنے کے اگلے قدم پر غور</text>
+
+<rect class="blue" x="70" y="155" width="700" height="290" rx="22"/>
+<text class="head" x="420" y="210" text-anchor="middle">۱ — مجھے کن کاموں میں دلچسپی ہے؟</text>
+<text class="body" x="120" y="265">مثال: پڑھنا، بنانا، سیکھنا، کھیل، لکھنا، مدد کرنا</text>
+<line class="line" x1="120" y1="315" x2="720" y2="315"/>
+<line class="line" x1="120" y1="365" x2="720" y2="365"/>
+<line class="line" x1="120" y1="415" x2="720" y2="415"/>
+
+<rect class="green" x="830" y="155" width="700" height="290" rx="22"/>
+<text class="head" x="1180" y="210" text-anchor="middle">۲ — کس کام میں مشق سے بہتری آئی؟</text>
+<text class="body" x="880" y="265">مثال: مسئلہ حل کرنا، زبان، تنظیم، ہنر، سننا</text>
+<line class="line" x1="880" y1="315" x2="1480" y2="315"/>
+<line class="line" x1="880" y1="365" x2="1480" y2="365"/>
+<line class="line" x1="880" y1="415" x2="1480" y2="415"/>
+
+<rect class="gold" x="70" y="485" width="700" height="290" rx="22"/>
+<text class="head" x="420" y="540" text-anchor="middle">۳ — کون سی خوبی عمل میں نظر آئی؟</text>
+<text class="body" x="120" y="595">مثال: صبر، دیانت، تعاون، رحم، باریک بینی</text>
+<line class="line" x1="120" y1="645" x2="720" y2="645"/>
+<line class="line" x1="120" y1="695" x2="720" y2="695"/>
+<line class="line" x1="120" y1="745" x2="720" y2="745"/>
+
+<rect class="rose" x="830" y="485" width="700" height="290" rx="22"/>
+<text class="head" x="1180" y="540" text-anchor="middle">۴ — کس سے سیکھ سکتا/سکتی ہوں؟</text>
+<text class="body" x="880" y="595">مثال: استاد، والدین، رہنما، دوست یا ماہر</text>
+<line class="line" x1="880" y1="645" x2="1480" y2="645"/>
+<line class="line" x1="880" y1="695" x2="1480" y2="695"/>
+<line class="line" x1="880" y1="745" x2="1480" y2="745"/>
+
+<rect class="panel" x="70" y="815" width="1460" height="230" rx="22"/>
+<text class="head" x="800" y="870" text-anchor="middle">۵ — میرا ایک چھوٹا اگلا قدم</text>
+<text class="body" x="800" y="920" text-anchor="middle">کون سی مہارت آزمانا، مشق کرنا یا کسی کی خدمت میں استعمال کرنا چاہتا/چاہتی ہوں؟</text>
+<line class="line" x1="140" y1="975" x2="1460" y2="975"/>
+<line class="line" x1="140" y1="1020" x2="1460" y2="1020"/>
+
+<text class="small" x="800" y="1090" text-anchor="middle">اگر ابھی واضح جواب نہیں تو لکھیں: “دریافت جاری ہے” — یہ بھی درست جواب ہے۔</text>
+<text class="small" x="800" y="1150" text-anchor="middle">C05 Chapter 08 — Identity and Self-Respect | نجی اور رضاکارانہ سرگرمی</text>
+</svg>
