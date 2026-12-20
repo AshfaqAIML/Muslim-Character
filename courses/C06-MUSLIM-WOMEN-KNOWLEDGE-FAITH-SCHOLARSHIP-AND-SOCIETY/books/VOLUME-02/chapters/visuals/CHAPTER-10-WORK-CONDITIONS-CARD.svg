@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">باوقار کام اور محفوظ ماحول — رہنما کارڈ</title>
+  <desc id="desc">ایک غیر تصویری تعلیمی کارڈ جس میں جائز کام، شرعی وقار، سفر کے الگ سوال، ہراسانی سے تحفظ اور مستند رہنمائی کے پانچ نکات دکھائے گئے ہیں۔ کوئی انسانی منظر یا مقدس شخصیت شامل نہیں۔</desc>
+  <defs>
+    <style>
+      .heading{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:34px;font-weight:700;fill:#172554}
+      .sub{font-family:"Noto Sans Arabic",sans-serif;font-size:20px;fill:#334155}
+      .title{font-family:"Noto Sans Arabic",sans-serif;font-size:24px;font-weight:700;fill:#0f172a}
+      .body{font-family:"Noto Sans Arabic",sans-serif;font-size:19px;fill:#334155}
+      .small{font-family:"Noto Sans Arabic",sans-serif;font-size:17px;fill:#475569}
+      .panel{fill:#ffffff;stroke:#cbd5e1;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1200" height="820" fill="#f8fafc"/>
+  <text x="600" y="65" class="heading" text-anchor="middle" direction="rtl">باوقار کام اور محفوظ ماحول</text>
+  <text x="600" y="103" class="sub" text-anchor="middle" direction="rtl">پیشہ ورانہ فیصلہ کرنے سے پہلے پانچ پہلو دیکھیں</text>
+
+  <g>
+    <rect x="90" y="145" width="1020" height="100" rx="18" class="panel"/>
+    <circle cx="1040" cy="195" r="25" fill="#2563eb"/>
+    <text x="1040" y="204" text-anchor="middle" font-size="23" fill="#fff">1</text>
+    <text x="980" y="184" class="title" text-anchor="end" direction="rtl">کام کی نوعیت</text>
+    <text x="980" y="217" class="body" text-anchor="end" direction="rtl">اصل فرائض، معاہدہ اور آمدنی کے طریقے کو سمجھیں۔</text>
+
+    <rect x="90" y="265" width="1020" height="100" rx="18" class="panel"/>
+    <circle cx="1040" cy="315" r="25" fill="#0f766e"/>
+    <text x="1040" y="324" text-anchor="middle" font-size="23" fill="#fff">2</text>
+    <text x="980" y="304" class="title" text-anchor="end" direction="rtl">وقار اور شرعی حدود</text>
+    <text x="980" y="337" class="body" text-anchor="end" direction="rtl">لباس، پردہ، خلوت اور موجودہ ماحول کا مستند جائزہ لیں۔</text>
+
+    <rect x="90" y="385" width="1020" height="100" rx="18" class="panel"/>
+    <circle cx="1040" cy="435" r="25" fill="#7c3aed"/>
+    <text x="1040" y="444" text-anchor="middle" font-size="23" fill="#fff">3</text>
+    <text x="980" y="424" class="title" text-anchor="end" direction="rtl">سفر اور محرم</text>
+    <text x="980" y="457" class="body" text-anchor="end" direction="rtl">روزمرہ آمدورفت اور فقہی سفر کے سوال الگ رکھیں۔</text>
+
+    <rect x="90" y="505" width="1020" height="100" rx="18" class="panel"/>
+    <circle cx="1040" cy="555" r="25" fill="#be123c"/>
+    <text x="1040" y="564" text-anchor="middle" font-size="23" fill="#fff">4</text>
+    <text x="980" y="544" class="title" text-anchor="end" direction="rtl">تحفظ اور شکایت</text>
+    <text x="980" y="577" class="body" text-anchor="end" direction="rtl">ہراسانی، دھمکی یا بدلے کی کارروائی کو معمول نہ سمجھیں۔</text>
+
+    <rect x="90" y="625" width="1020" height="100" rx="18" class="panel"/>
+    <circle cx="1040" cy="675" r="25" fill="#b45309"/>
+    <text x="1040" y="684" text-anchor="middle" font-size="23" fill="#fff">5</text>
+    <text x="980" y="664" class="title" text-anchor="end" direction="rtl">مستند رہنمائی</text>
+    <text x="980" y="697" class="body" text-anchor="end" direction="rtl">فقہی سوال: مفتیہ/مفتی  •  قانونی سوال: مقامی ماہر</text>
+  </g>
+  <text x="600" y="780" class="small" text-anchor="middle" direction="rtl">یہ عمومی تعلیمی خاکہ ہے؛ ذاتی فتویٰ یا قانونی مشورہ نہیں۔</text>
+</svg>
