@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C01
 
-This is the C01 course architecture and manuscript workspace. Chapters 01–07 have initial Urdu-first editorial packages; all scholarly, educational, legal/safeguarding, editorial and publication review gates remain open. Drafting does not imply approval.
+This is the C01 course architecture and manuscript workspace. Chapters 01–08 have initial Urdu-first editorial packages; all scholarly, educational, legal/safeguarding, editorial and publication review gates remain open. Drafting does not imply approval.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the C01 course architecture and manuscript workspace. Chapters 01–07 h
 - Core textbook: *Marriage in Islam: Choosing, Preparing and Building a Faithful Partnership*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 16+ · Prerequisites: A02, A03, B01
-- Status: **Chapters 01–07 initial packages drafted; 5 chapters planned; all review gates open**
+- Status: **Chapters 01–08 initial packages drafted; 4 chapters planned; all review gates open**
 
 ## How to write a chapter here
 
@@ -93,3 +93,16 @@ Chapter 06 — *Mahr and Financial Responsibilities* — now has an initial five
 - [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
 - [Mahr Explainer Card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-06-MAHR-EXPLAINER-CARD.svg)
 - [Wedding and First-Year Budget Template (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-06-WEDDING-AND-FIRST-YEAR-BUDGET-TEMPLATE.svg)
+
+
+## Chapter 08 production record — 20 December 2026
+
+Chapter 08 — *Family Involvement and Cultural Practices* — has an initial five-file Urdu-first editorial package: detailed manuscript, separate teacher answer key, preliminary source register, Family Boundary Map SVG and Wedding Culture Audit Checklist SVG. It preserves the approved three-topic scope: the new home's standing (family honour, consultation without surrendering household responsibility, and balanced accountable leadership); evaluating culture (retaining lawful and beneficial custom, rejecting practices that violate rights, and auditing wedding culture); and in-law dynamics (respect with boundaries, taking the new household's legitimate rights seriously without erasing parents' rights, and de-escalating family conflict). The family-involvement agreement covers visits, finances and decision rights. Activities are optional and may use fictional cases. The manuscript does not issue individual fiqh or legal rulings and distinguishes custom, ethical guidance, Hanafi fiqh and local law. Mediation is not recommended as a default where coercion, threats or abuse make it unsafe. All source leads remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, Hadith (if selected), educational, safeguarding, current local legal, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly or publication approval is implied.
+
+### Chapter 08 files
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-08-FAMILY-INVOLVEMENT-AND-CULTURAL-PRACTICES.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Family Boundary Map (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-08-FAMILY-BOUNDARY-MAP.svg)
+- [Wedding Culture Audit Checklist (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-08-WEDDING-CULTURE-AUDIT-CHECKLIST.svg)
