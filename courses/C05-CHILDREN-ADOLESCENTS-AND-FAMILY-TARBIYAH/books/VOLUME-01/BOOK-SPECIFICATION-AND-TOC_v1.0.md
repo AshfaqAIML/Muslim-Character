@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 01–07 have initial five-file Urdu-first packages; Chapters 08–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
+**Status: Initial drafting underway — Chapters 01–08 have initial five-file Urdu-first packages; Chapters 09–12 remain outline-only.** Nothing on this page has been reviewed or approved by qualified scholars; all religious leads remain subject to source verification and human review.
 
 ## Book Identity
 
@@ -198,3 +198,22 @@ Sunan Abi Dawud 4833 and Qur'an 43:67 are recorded as research leads, not verifi
 Cross-course boundaries: B05 Chapter 05 owns learner-facing friendship and peer-pressure development; C05 Chapters 06 and 08 own privacy/boundaries and identity/self-respect; Chapter 09 owns detailed online risks; Chapter 10 owns broad emotional changes/family communication; Chapter 12 owns detailed safeguarding/abuse response. All scholarly, education, clinical, safeguarding, local service, Urdu/Arabic, editorial and accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, medical, legal, safeguarding or publication approval is implied.
 
 **C05 initial drafting progress:** 7/12 five-file chapter packages and 14/24 planned SVG visuals.
+
+
+## Initial Drafting Record — Chapter 08 — 20 December 2026
+
+Chapter 08 — *Identity and Self-Respect* — now has an initial five-file Urdu-first package:
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-08-IDENTITY-AND-SELF-RESPECT.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Identity Worlds Diagram SVG](books/VOLUME-01/chapters/visuals/CHAPTER-08-IDENTITY-WORLDS-DIAGRAM.svg)
+- [Strengths Discovery Sheet SVG](books/VOLUME-01/chapters/visuals/CHAPTER-08-STRENGTHS-DISCOVERY-SHEET.svg)
+
+The package follows the exact three topics: identity formation across home, school and digital contexts; Muslim identity, lawful culture and role models; and genuine self-respect through curated-feed awareness, strengths and parental language. C05 is explicitly parent/educator-facing. It complements B05 Chapter 01 (learner identity statement), B05 Chapter 03 (Ummah belonging), B05 Chapter 04 (confidence without arrogance), and B06 Chapter 06 (self-respect and boundaries). It does not treat identity questions as a universal crisis, diagnosis or fixed age sequence. The practical strengths-and-identity session is voluntary and private; the learner need not submit personal information.
+
+Qur'an 31:13–19 and 49:13 are recorded as research leads only; the manuscript quotes neither Arabic text nor a word-for-word translation. Exact selected Mushaf, Urdu translation, tafsir/context and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review remain open. UNICEF's adolescent identity framework and India parenting guidance, and APA material on social-media comparison, are contemporary education/psychology context; they do not establish Islamic rulings or diagnose individuals. The APA advisory notes that social-media effects depend on user and content context and that evidence limitations remain; the chapter does not claim every social-media use is harmful.
+
+Cross-course boundaries: B05 Chapter 01 owns learner identity statement; B05 Chapter 03 owns Ummah belonging; B05 Chapter 04 owns confidence/arrogance; B06 Chapter 06 owns healthy boundaries/self-respect; C05 Chapter 09 owns detailed online risks; Chapter 10 owns broad emotional changes/family communication. All religious, educational, developmental, mental-health, safeguarding, Urdu/Arabic, editorial and SVG accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, educational, safeguarding or publication approval is implied.
+
+**C05 initial drafting progress:** 8/12 five-file chapter packages and 16/24 planned SVG visuals.
