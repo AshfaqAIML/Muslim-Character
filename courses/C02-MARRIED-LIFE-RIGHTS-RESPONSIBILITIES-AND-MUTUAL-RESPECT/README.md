@@ -123,3 +123,15 @@ Chapter 06 follows the individual outline: the Prophetic model of household serv
 - [Generosity Clauses Card (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-06-GENEROSITY-CLAUSES-CARD.svg)
 
 **Production status:** 6/13 initial chapter packages and 12/26 planned SVG visuals. Hadith locators and all Qur'anic/fiqh research leads remain UNVERIFIED; specialist scholarly, safeguarding, educational, Urdu/Arabic, editorial and accessibility review remains pending.
+
+## Chapter 07 — Emotional and Physical Wellbeing — initial editorial package — 20 December 2026
+
+The initial five-file package for Chapter 07 follows the controlling outline's three topics: emotional needs (being heard, valued and chosen; respect and affection without rigid gender generalisations; direct requests rather than hidden tests); nourishing habits (daily affection and leaving ritual, weekly undistracted time, appreciation diary); and shared wellbeing (sleep, exercise, meals, stress seasons, illness and caregiving). The appreciation diary is optional and private. Health guidance is educational, not clinical advice; no universal prescription is given. No specific Qur'anic or Hadith quotation is presented as verified.
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-07-EMOTIONAL-AND-PHYSICAL-WELLBEING.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Emotional Needs Chart (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-07-EMOTIONAL-NEEDS-CHART.svg)
+- [Appreciation Diary Template (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-07-APPRECIATION-DIARY-TEMPLATE.svg)
+
+**Production status:** 7/13 initial chapter packages and 14/26 planned SVG visuals. All religious sources remain UNVERIFIED; scholarly, clinical/psychological, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending. Drafting is not approval or publication.
