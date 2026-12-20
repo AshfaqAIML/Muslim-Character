@@ -56,7 +56,7 @@
 | Prerequisites | A02, B01 and B05 |
 | Primary discipline | Islamic male education and family ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Chapter 01 initial five-file Urdu-first package committed; 1/13 packages and 2/26 SVGs; source collation and reviews pending |
+| Current production state | Chapters 01–02 initial five-file Urdu-first packages committed; 2/13 packages and 4/26 SVGs; source collation and reviews pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -161,7 +161,7 @@ This section consolidates all 13 planned chapters in their official order. Chapt
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — The Muslim Man's Foundation (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 13+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first package committed; source collation and review pending.
 
 **Educational purpose**
 
@@ -236,6 +236,13 @@ Why it belongs here: the chapter carries its part's purpose — define manhood, 
 ---
 
 ### Chapter 02 — Faith, Accountability and Self-Discipline
+
+**Initial draft package now committed (not reviewed or publication-approved):**
+
+- Manuscript: books/VOLUME-01/chapters/CHAPTER-02-FAITH-ACCOUNTABILITY-AND-SELF-DISCIPLINE.md
+- Teacher answer key: books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md
+- Source register: books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md
+- SVG visuals: books/VOLUME-01/chapters/visuals/
 
 **Chapter identity**
 
@@ -315,7 +322,7 @@ Why it belongs here: the chapter carries its part's purpose — define manhood, 
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — Initial Urdu-first package committed; source collation — preliminary register created, printed verification pending; scholarly review — Pending; educational review — Pending; editorial review — Pending; publication — Not started.
 
 ---
 
