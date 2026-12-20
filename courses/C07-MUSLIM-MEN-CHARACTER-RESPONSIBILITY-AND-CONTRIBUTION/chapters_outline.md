@@ -56,7 +56,7 @@
 | Prerequisites | A02, B01 and B05 |
 | Primary discipline | Islamic male education and family ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Chapters 01–11 initial five-file Urdu-first packages committed; 11/13 packages and 22/26 SVGs; source collation and reviews pending |
+| Current production state | Chapters 01–12 initial five-file Urdu-first packages committed; 12/13 packages and 24/26 SVGs; source collation and reviews pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -1100,7 +1100,7 @@ Why it belongs here: the chapter carries its part's purpose — brotherhood, com
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — Contribution to Community and the Future (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 13+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first draft package committed; all review gates pending.
 
 **Educational purpose**
 
@@ -1168,9 +1168,9 @@ Why it belongs here: the chapter carries its part's purpose — brotherhood, com
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
-- Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Two original non-depicting SVG visuals as specified above (Professional Ethics Charter Template and Leadership Tests Card; both committed).
+- Cross-reference to preserve: D07 — Work, Wealth, Economics and Social Justice in Islam; C07 provides an introductory ethical overview and refers specialist commercial/contract jurisprudence to D07. D07 currently has planning documents only.
+- Current production state: manuscript — Initial five-file Urdu-first package committed; source collation — preliminary register created, all entries UNVERIFIED; scholarly review — Pending; educational review — Pending; safeguarding review — Pending; editorial and accessibility review — Pending; publication — Not started.
 
 ---
 
@@ -1426,7 +1426,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Hadith printed editions and numbering systems | Not locked in this workspace | Record the exact editions and numbering used by the reference register. |
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 
-Current production state of this course: Chapters 01–11 have initial five-file Urdu-first packages (11/13 packages and 22/26 SVG visuals). Chapters 12–13 remain outline-only. Source collation and scholarly, educational, safeguarding, language, editorial and accessibility reviews remain pending; no scholarly approval or publication status may be claimed.
+Current production state of this course: Chapters 01–12 have initial five-file Urdu-first packages (12/13 packages and 24/26 SVG visuals). Chapter 13 remains outline-only. Source collation and scholarly, educational, safeguarding, language, editorial and accessibility reviews remain pending; no scholarly approval or publication status may be claimed.
 
 ---
 
