@@ -1,6 +1,6 @@
 # C05 Course Architecture — v1.0
 
-**Status: planning architecture with initial Chapter 01–10 draft packages.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+**Status: planning architecture with initial Chapter 01–11 draft packages.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
 
 ## Course Identity
 
@@ -12,7 +12,7 @@
 - **Target age:** 13–25 for learner edition; parent edition 18+
 - **Prerequisites:** B05 and B06
 - **Primary discipline:** Youth Tarbiyah and developmental education
-- **Course status:** Initial drafting underway — Chapters 01–10 five-file Urdu-first packages committed; Chapters 11–12 remain outline-only; all human review gates open
+- **Course status:** Initial drafting underway — Chapters 01–11 five-file Urdu-first packages committed; Chapter 12 remains outline-only; all human review gates open
 
 ## Course Description
 
@@ -141,3 +141,12 @@ The [Chapter production index](books/VOLUME-01/chapters/README.md) records the i
 The text avoids age-deterministic brain claims and does not treat all adolescents as irrational or identical. Withdrawal and privacy are not automatically pathology or rejection; persistent or impairing distress deserves qualified professional attention. Immediate danger, self-harm/suicide concerns, abuse, coercion or exploitation require prompt safety and appropriate referral, not a routine wait-and-talk approach. For India, Tele-MANAS 14416 and emergency 112 are recorded as current service locators subject to publication-time recheck.
 
 The reconnect routine is an optional modern family habit, not a religious ritual. Joint mediation or forced reconciliation is not recommended where abuse, coercion, threats or unsafe power imbalance exist. C05 Chapter 10 remains family/parent-facing; B06 retains detailed emotional literacy and conflict-resolution curricula. Qur'an 17:23–24 and 31:13–19 and the general Hadith source areas remain UNVERIFIED research leads pending printed-source collation and qualified review. All developmental, clinical, scholarly, educational, safeguarding, Urdu/Arabic, editorial and accessibility gates remain open. No scholarly, clinical, legal or publication approval is implied.
+
+
+## Chapter 11 implementation note — 20 December 2026
+
+The [Chapter production index](books/VOLUME-01/chapters/README.md) records the initial five-file Urdu-first package. The manuscript follows the approved staged-handover, life-skills and launch/blessing topics. It frames autonomy as a skill-specific supported → supervised → independent process rather than a fixed-age threshold; parents move from doing tasks for a young person to coaching and consulting while remaining available for appropriate support.
+
+Practical content covers budgeting and safe banking; cooking, food hygiene and laundry; documents, calendars and administration; health-service navigation and safe medication principles; recognising the limits of DIY repairs; and personal ownership of Islamic learning/practice. C05 Chapter 03 retains foundational responsibility/chore teaching; Chapter 04 retains bulugh/taklif/fiqh; C04 Chapter 06 retains family financial architecture. No individual financial, medical, legal or fiqh advice is issued.
+
+The coming-of-age recognition event is optional family/cultural practice, not a prescribed Islamic ritual or a marker of legal adulthood, bulugh or taklif. Personal du'a is not assigned a fixed text or ritual. Home-return agreements are framed around consent, privacy, dignity, safety and fair shared contribution; coercion or abuse requires safeguarding support, not forced reconciliation. UNICEF, RBI, WHO, NHM, FSSAI, DigiLocker and MHA sources provide educational/service context only. Qur'anic and general Hadith leads remain UNVERIFIED. All scholarly, educational, financial, health, safeguarding, Urdu/Arabic, editorial and accessibility review gates remain open.
