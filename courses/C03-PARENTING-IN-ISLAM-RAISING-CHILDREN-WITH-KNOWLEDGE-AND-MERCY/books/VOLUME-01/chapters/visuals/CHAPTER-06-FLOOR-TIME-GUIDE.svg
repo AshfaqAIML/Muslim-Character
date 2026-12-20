@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+  <title id="title">بچے کی رہنمائی میں کھیلنے کا طریقہ</title>
+  <desc id="desc">چھ مرحلوں کا فلور ٹائم رہنما: قریب بیٹھیں، مشاہدہ کریں، بچے کی دلچسپی کی پیروی کریں، کھیل بیان کریں، توقف دیں، اور باری و حفاظت برقرار رکھیں۔</desc>
+  <rect width="1200" height="850" rx="28" fill="#f4f6f3"/>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#26363c">
+    <text x="600" y="78" text-anchor="middle" font-size="38" font-weight="700">بچے کی رہنمائی میں کھیلنا</text>
+    <text x="600" y="122" text-anchor="middle" font-size="22">Floor Time • تعلق، گفتگو اور محفوظ دریافت</text>
+  </g>
+  <g stroke="#a9b9ae" stroke-width="4" fill="none">
+    <path d="M300 260 H900"/>
+    <path d="M900 260 V530 H300"/>
+    <path d="M300 260 V530"/>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <rect x="95" y="175" width="410" height="165" rx="22" fill="#fff" stroke="#6c917b" stroke-width="3"/>
+    <circle cx="300" cy="218" r="30" fill="#dcebe1"/>
+    <text x="300" y="229" font-size="26" font-weight="700" fill="#315b42">1</text>
+    <text x="300" y="277" font-size="29" font-weight="700" fill="#315b42">قریب بیٹھیں</text>
+    <text x="300" y="316" font-size="18" fill="#53675b">محفوظ جگہ پر بچے کی سطح پر آئیں</text>
+    <rect x="695" y="175" width="410" height="165" rx="22" fill="#fff" stroke="#718fa7" stroke-width="3"/>
+    <circle cx="900" cy="218" r="30" fill="#e2edf5"/>
+    <text x="900" y="229" font-size="26" font-weight="700" fill="#365773">2</text>
+    <text x="900" y="277" font-size="29" font-weight="700" fill="#365773">مشاہدہ کریں</text>
+    <text x="900" y="316" font-size="18" fill="#526a7d">بچے کی دلچسپی پہچانیں</text>
+    <rect x="695" y="445" width="410" height="165" rx="22" fill="#fff" stroke="#a38ab0" stroke-width="3"/>
+    <circle cx="900" cy="488" r="30" fill="#eee7f2"/>
+    <text x="900" y="499" font-size="26" font-weight="700" fill="#674e75">3</text>
+    <text x="900" y="547" font-size="29" font-weight="700" fill="#674e75">پیروی کریں</text>
+    <text x="900" y="586" font-size="18" fill="#705c78">کھیل کا رخ فوراً نہ بدلیں</text>
+    <rect x="95" y="445" width="410" height="165" rx="22" fill="#fff" stroke="#b69a5c" stroke-width="3"/>
+    <circle cx="300" cy="488" r="30" fill="#f4eedc"/>
+    <text x="300" y="499" font-size="26" font-weight="700" fill="#75612b">4</text>
+    <text x="300" y="547" font-size="29" font-weight="700" fill="#75612b">بیان کریں</text>
+    <text x="300" y="586" font-size="18" fill="#796a46">جو ہو رہا ہے اسے لفظ دیں</text>
+    <rect x="95" y="665" width="410" height="125" rx="22" fill="#fff" stroke="#b67f68" stroke-width="3"/>
+    <text x="300" y="713" font-size="28" font-weight="700" fill="#80533f">5 — توقف دیں</text>
+    <text x="300" y="754" font-size="18" fill="#806253">جواب اور خیال کا وقت</text>
+    <rect x="695" y="665" width="410" height="125" rx="22" fill="#fff" stroke="#7d9272" stroke-width="3"/>
+    <text x="900" y="713" font-size="28" font-weight="700" fill="#4c6342">6 — باری اور حفاظت</text>
+    <text x="900" y="754" font-size="18" fill="#596c4f">تعاون، نگرانی اور محفوظ حد</text>
+  </g>
+  <text x="600" y="825" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="17" fill="#56656a">کھیل امتحان نہیں؛ بچے کی دلچسپی اور باہمی تعلق اہم ہیں۔</text>
+</svg>
