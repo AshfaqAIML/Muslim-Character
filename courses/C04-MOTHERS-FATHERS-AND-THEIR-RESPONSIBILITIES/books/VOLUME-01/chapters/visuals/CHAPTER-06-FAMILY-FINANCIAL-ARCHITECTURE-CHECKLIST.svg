@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1140" viewBox="0 0 1440 1140" role="img" aria-labelledby="title desc">
+  <title id="title">خاندان کا مالی نظام: سات بنیادی حصے</title>
+  <desc id="desc">ایک تعلیمی مالی نقشہ جس کے مرکز میں خاندان کی مالی ذمہ داری ہے، اور اس کے گرد سات حصے دکھائے گئے ہیں: آمدنی، ضروریات، واجبات و قرض، بچوں کی تعلیم، بچت، زکوٰۃ و صدقہ، اور خطرات سے تحفظ و دستاویزات۔ چارٹ کوئی مخصوص بجٹ فیصد، سرمایہ کاری یا بیمہ تجویز نہیں کرتا۔</desc>
+  <rect width="1440" height="1140" fill="#f6f4ed"/>
+  <rect x="48" y="42" width="1344" height="1056" rx="30" fill="#ffffff" stroke="#29485a" stroke-width="3"/>
+  <text x="720" y="112" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="44" font-weight="700" fill="#173447">خاندان کا مالی نظام</text>
+  <text x="720" y="158" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="22" fill="#49606d">آمدنی، ذمہ داری، بچت اور مستقبل کی تیاری</text>
+  <circle cx="720" cy="570" r="168" fill="#173f50" stroke="#102d3a" stroke-width="5"/>
+  <text x="720" y="535" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="39" font-weight="700" fill="#ffffff">خاندانی</text>
+  <text x="720" y="585" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="39" font-weight="700" fill="#ffffff">مالی ذمہ داری</text>
+  <text x="720" y="630" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="20" fill="#e4edf0">منصوبہ اور جائزہ</text>
+  <g stroke="#8aa0a8" stroke-width="6" stroke-linecap="round">
+    <path d="M720 400 L720 310"/>
+    <path d="M570 470 L445 370"/>
+    <path d="M870 470 L995 370"/>
+    <path d="M550 620 L400 700"/>
+    <path d="M890 620 L1040 700"/>
+    <path d="M640 710 L555 850"/>
+    <path d="M800 710 L885 850"/>
+  </g>
+  <g font-family="Noto Sans Arabic, sans-serif">
+    <rect x="530" y="205" width="380" height="110" rx="18" fill="#e8f0f2" stroke="#446577" stroke-width="3"/>
+    <text x="720" y="250" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="30" font-weight="700" fill="#173447">آمدنی</text>
+    <text x="720" y="286" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="19" fill="#324c5a">ذرائع، وقت اور یقینی/متغیر رقم</text>
+
+    <rect x="125" y="300" width="350" height="112" rx="18" fill="#edf1e8" stroke="#58704f" stroke-width="3"/>
+    <text x="300" y="347" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="30" font-weight="700" fill="#243d2a">ضروریات</text>
+    <text x="300" y="384" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="19" fill="#40553f">رہائش، خوراک، علاج اور بل</text>
+
+    <rect x="965" y="300" width="350" height="112" rx="18" fill="#f5eee3" stroke="#927044" stroke-width="3"/>
+    <text x="1140" y="347" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="30" font-weight="700" fill="#594321">واجبات اور قرض</text>
+    <text x="1140" y="384" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="19" fill="#66543c">رقم، شرائط اور تاریخیں</text>
+
+    <rect x="105" y="665" width="390" height="120" rx="18" fill="#eeeaf4" stroke="#6a5c82" stroke-width="3"/>
+    <text x="300" y="713" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="30" font-weight="700" fill="#3d3350">بچوں کی تعلیم</text>
+    <text x="300" y="751" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="19" fill="#504965">مقصد، مدت اور دستیاب وسائل</text>
+
+    <rect x="945" y="665" width="390" height="120" rx="18" fill="#e9eef2" stroke="#526b7a" stroke-width="3"/>
+    <text x="1140" y="713" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="30" font-weight="700" fill="#203c4b">بچت</text>
+    <text x="1140" y="751" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="19" fill="#3d5360">ہنگامی اور مستقبل کے اہداف</text>
+
+    <rect x="350" y="840" width="410" height="110" rx="18" fill="#f3e9e8" stroke="#8a5b55" stroke-width="3"/>
+    <text x="555" y="885" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="29" font-weight="700" fill="#563a37">زکوٰۃ اور صدقہ</text>
+    <text x="555" y="921" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="19" fill="#604744">الگ احکام اور حساب</text>
+
+    <rect x="760" y="840" width="410" height="110" rx="18" fill="#f2eee5" stroke="#8d7848" stroke-width="3"/>
+    <text x="965" y="885" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="29" font-weight="700" fill="#594b29">خطرات سے تحفظ</text>
+    <text x="965" y="921" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="19" fill="#685b3c">بیمہ، وصیت اور دستاویزات</text>
+  </g>
+  <rect x="150" y="990" width="1140" height="66" rx="16" fill="#173447"/>
+  <text x="720" y="1032" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="23" font-weight="700" fill="#ffffff">کوئی ایک فیصدی بجٹ یا مالی مصنوعات ہر خاندان کے لیے لازم نہیں۔</text>
+</svg>
