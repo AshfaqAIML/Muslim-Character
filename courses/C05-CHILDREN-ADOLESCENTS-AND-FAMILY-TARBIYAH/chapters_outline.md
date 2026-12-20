@@ -620,7 +620,7 @@ The manuscript separates body hygiene from ritual taharah, covers the three topi
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — The Journey Through Childhood (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 13–25 for learner edition; parent edition 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first package committed 20 December 2026; human review pending.
 
 **Educational purpose**
 
@@ -1443,3 +1443,14 @@ Current production state of this course: Planned — no manuscript. Architecture
 ---
 
 **End of C05 Consolidated Chapters Outline — Version 1.0 (19 December 2026).**
+
+
+## Chapter 12 — Initial production package — 20 December 2026
+
+- Urdu-first manuscript: [CHAPTER-12-SAFEGUARDING-AND-RESPONDING-TO-ABUSE.md](books/VOLUME-01/chapters/CHAPTER-12-SAFEGUARDING-AND-RESPONDING-TO-ABUSE.md)
+- Teacher answer key: [CHAPTER-12-ANSWER-KEY.md](books/VOLUME-01/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- Preliminary source register: [CHAPTER-12-SOURCE-REGISTER.md](books/VOLUME-01/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- Signs Poster — Parent Version: [CHAPTER-12-SIGNS-POSTER-PARENT.svg](books/VOLUME-01/chapters/visuals/CHAPTER-12-SIGNS-POSTER-PARENT.svg)
+- Response Protocol Card: [CHAPTER-12-RESPONSE-PROTOCOL-CARD.svg](books/VOLUME-01/chapters/visuals/CHAPTER-12-RESPONSE-PROTOCOL-CARD.svg)
+
+The package retains the approved duty-of-protection, indicators/grooming and respond/report structure. It distinguishes POCSO's under-18 child definition from the wider 13–25 course audience, and records the Section 19 reporting route for relevant POCSO concerns. Indicators are non-specific; disclosure response is calm and non-leading; teachers/parents do not investigate, confront or mediate. Current law, local services and institution-specific procedures require qualified review. No learner disclosure is required and no publication approval is implied.
