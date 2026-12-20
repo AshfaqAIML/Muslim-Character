@@ -1,8 +1,6 @@
 # C05 Course Architecture — v1.0
 
-**Status: planning architecture.** This document organises the C05 course for manuscript
-commissioning. It creates no content, changes no permanent ID, and implies no scholarly
-approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+**Status: planning architecture with initial Chapter 01 draft package.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
 
 ## Course Identity
 
@@ -14,7 +12,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13–25 for learner edition; parent edition 18+
 - **Prerequisites:** B05 and B06
 - **Primary discipline:** Youth Tarbiyah and developmental education
-- **Course status:** Planned — no manuscript
+- **Course status:** Initial drafting underway — Chapter 01 five-file Urdu-first package committed; Chapters 02–12 remain outline-only; all human review gates open
 
 ## Course Description
 
@@ -89,3 +87,8 @@ Educational, editorial and safeguarding review required; specialist scholarly re
 
 Publication gates: Books & Manuscript Catalogue §8 (nine gates). A coding agent may
 never declare religious content approved.
+
+
+## Chapter 01 implementation note — 20 December 2026
+
+The initial package is recorded in the [Chapter production index](books/VOLUME-01/chapters/README.md). The manuscript preserves the approved topic boundaries and defines a four-step course method: understand, connect, teach and guide. It treats the fitrah narration as an unverified research lead, not as a quotation or a stand-alone developmental theory. No age-of-taklif ruling, puberty lesson, clinical diagnosis or detailed developmental stage chart is introduced here; those topics remain with their assigned later chapters. All scholarly, child-development, educational, safeguarding, editorial and publication gates remain open.
