@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial draft production.** Chapters 01–10 have initial five-file Urdu-first packages; Chapters 11–13 remain outlines only. Source collation and all scholarly, educational, safeguarding, language, editorial and accessibility reviews remain pending. Nothing on this page is publication-approved.
+**Status: Initial draft production.** Chapters 01–11 have initial five-file Urdu-first packages; Chapters 12–13 remain outlines only. Source collation and all scholarly, educational, safeguarding, language, editorial and accessibility reviews remain pending. Nothing on this page is publication-approved.
 
 ## Book Identity
 
@@ -17,12 +17,12 @@
 
 | Measure | Current status |
 |---|---:|
-| Chapter packages | 10/13 |
-| Original SVG visuals | 20/26 |
-| Source registers | 10/13 |
+| Chapter packages | 11/13 |
+| Original SVG visuals | 22/26 |
+| Source registers | 11/13 |
 | Scholarly and other human reviews | Pending |
 
-Chapters 01–10 each have a manuscript, separate teacher answer key, preliminary source register and two original SVG visuals. Chapter 06 includes the Father Connection Guide and Blessing Script Card; Chapter 07 includes the Halal Career Compass and Generosity Commitment Card; Chapter 08 includes the Emotion Vocabulary Card and Listening Drills Sheet; Chapter 09 includes the Anger Map Template and Change Path Checklist; Chapter 10 includes the Respect Code Card and Bystander Intervention Scripts. All source collation and human review gates remain pending. Chapters 11–13 remain outline-only. Chapter-to-volume assignment remains a proposal under D-03; this status update does not approve the allocation.
+Chapters 01–11 each have a manuscript, separate teacher answer key, preliminary source register and two original SVG visuals. Chapter 06 includes the Father Connection Guide and Blessing Script Card; Chapter 07 includes the Halal Career Compass and Generosity Commitment Card; Chapter 08 includes the Emotion Vocabulary Card and Listening Drills Sheet; Chapter 09 includes the Anger Map Template and Change Path Checklist; Chapter 10 includes the Respect Code Card and Bystander Intervention Scripts; Chapter 11 includes the Brotherhood Rights Card and Circle Starter Guide. All source collation and human review gates remain pending. Chapters 12–13 remain outline-only. Chapter-to-volume assignment remains a proposal under D-03; this status update does not approve the allocation.
 
 ## Purpose and Scope
 
