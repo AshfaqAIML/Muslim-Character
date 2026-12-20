@@ -3,7 +3,7 @@
 **Book:** The Muslim Man: Faith, Character, Responsibility and Service  
 **Course:** Muslim Men: Character, Responsibility and Contribution  
 **Target learners:** 13+ · **Primary language:** Urdu  
-**Status:** Initial draft production — 12/13 chapter packages · 24/26 SVG visuals
+**Status:** Initial draft production — 13/13 chapter packages · 26/26 SVG visuals
 
 This directory stores the chapter manuscripts and their separate teaching and verification materials. A package marked as an initial draft is not a scholarly approval or publication release.
 
@@ -105,14 +105,23 @@ This directory stores the chapter manuscripts and their separate teaching and ve
 - Visual 1 — [Professional Ethics Charter Template](visuals/CHAPTER-12-PROFESSIONAL-ETHICS-CHARTER-TEMPLATE.svg)
 - Visual 2 — [Leadership Tests Card](visuals/CHAPTER-12-LEADERSHIP-TESTS-CARD.svg)
 
+
+## Chapter 13 — Lifelong Learning and Spiritual Development
+
+- [Urdu-first manuscript](CHAPTER-13-LIFELONG-LEARNING-AND-SPIRITUAL-DEVELOPMENT.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- [Source and verification register](source-registers/CHAPTER-13-SOURCE-REGISTER.md)
+- Visual 1 — [Five-Year Growth Plan Template](visuals/CHAPTER-13-FIVE-YEAR-GROWTH-PLAN-TEMPLATE.svg)
+- Visual 2 — [Legacy Project Starter](visuals/CHAPTER-13-LEGACY-PROJECT-STARTER.svg)
+
 ## Production totals
 
 | Deliverable | Completed | Planned |
 |---|---:|---:|
-| Initial manuscript packages | 12 | 13 |
-| Teacher answer keys | 12 | 13 |
-| Source registers | 12 | 13 |
-| Original SVG visuals | 24 | 26 |
+| Initial manuscript packages | 13 | 13 |
+| Teacher answer keys | 13 | 13 |
+| Source registers | 13 | 13 |
+| Original SVG visuals | 26 | 26 |
 
 ## Editorial and scholarly status
 
@@ -123,4 +132,4 @@ This directory stores the chapter manuscripts and their separate teaching and ve
 - Urdu/Arabic proofreading, editorial and accessibility checks: pending.
 - Publication approval: not granted.
 
-The proposed chapter-to-volume allocation (D-03) and proposed three-part grouping (D-04) remain curriculum-owner decisions. No source entry in Chapters 01–12 is marked VERIFIED.
+The proposed chapter-to-volume allocation (D-03) and proposed three-part grouping (D-04) remain curriculum-owner decisions. No source entry in Chapters 01–13 is marked VERIFIED.
