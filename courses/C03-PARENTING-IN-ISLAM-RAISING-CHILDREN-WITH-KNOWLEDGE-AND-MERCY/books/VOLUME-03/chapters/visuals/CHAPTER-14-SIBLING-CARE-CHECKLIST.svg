@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1500" viewBox="0 0 1400 1500" role="img" aria-labelledby="title desc" xml:lang="ur">
+  <title id="title">بہن بھائیوں کی توجہ اور wellbeing چیک لسٹ</title>
+  <desc id="desc">والدین کے لیے چیک لسٹ جس میں ہر بہن بھائی کے ساتھ الگ وقت، احساسات سننا، عمر کے مطابق وضاحت، ذاتی دلچسپیاں، رضاکارانہ چھوٹی مدد، غیرضروری caregiving سے تحفظ اور ضرورت کے وقت انفرادی مدد شامل ہے۔</desc>
+  <rect width="1400" height="1500" fill="#F7F5EF"/>
+  <rect x="38" y="38" width="1324" height="1424" rx="30" fill="#FFFFFF" stroke="#D9D5CA" stroke-width="3"/>
+  <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl" text-anchor="middle">
+    <text x="700" y="115" font-size="47" font-weight="700" fill="#203B35">بہن بھائیوں کی توجہ اور wellbeing</text>
+    <text x="700" y="165" font-size="25" fill="#59665F">ہر بچے کو سنا جائے، وقت ملے اور عمر کے مطابق اپنی زندگی جینے کی جگہ ہو</text>
+  </g>
+  <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl">
+    <text x="1260" y="235" font-size="27" font-weight="700" fill="#203B35" text-anchor="end">بچے / بہن بھائی کا نام (اختیاری):</text>
+    <line x1="120" y1="245" x2="850" y2="245" stroke="#AEB8B1" stroke-width="2"/>
+    <text x="1260" y="295" font-size="23" fill="#40554C" text-anchor="end">جائزے کی تاریخ:</text>
+    <line x1="760" y1="305" x2="1120" y2="305" stroke="#AEB8B1" stroke-width="2"/>
+  </g>
+  <rect x="85" y="350" width="1230" height="920" rx="22" fill="#F7FAF8" stroke="#9BB0A4" stroke-width="2"/>
+  <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl">
+    <g fill="#203B35" font-size="25" font-weight="700">
+      <text x="1240" y="420" text-anchor="end">والدین کے لیے غور اور عمل کی فہرست</text>
+    </g>
+    <g stroke="#66877A" stroke-width="2.5" fill="none">
+      <rect x="1190" y="460" width="30" height="30" rx="5"/><rect x="1190" y="565" width="30" height="30" rx="5"/>
+      <rect x="1190" y="670" width="30" height="30" rx="5"/><rect x="1190" y="775" width="30" height="30" rx="5"/>
+      <rect x="1190" y="880" width="30" height="30" rx="5"/><rect x="1190" y="985" width="30" height="30" rx="5"/>
+      <rect x="1190" y="1090" width="30" height="30" rx="5"/><rect x="1190" y="1195" width="30" height="30" rx="5"/>
+    </g>
+    <g fill="#344B42" font-size="22" text-anchor="end">
+      <text x="1150" y="484">اس بچے کے لیے الگ، باقاعدہ وقت رکھا گیا ہے۔</text>
+      <text x="1150" y="589">اس کے احساسات اور سوالات کو بغیر ڈانٹ سنا گیا ہے۔</text>
+      <text x="1150" y="694">خاندانی صورتِ حال کی عمر کے مطابق، سچی وضاحت دی گئی ہے۔</text>
+      <text x="1150" y="799">اس کی اپنی تعلیم، دوستوں، کھیل اور دلچسپیوں کو وقت ملتا ہے۔</text>
+      <text x="1150" y="904">اسے دوسرے بچے سے موازنہ یا شرمندہ نہیں کیا جاتا۔</text>
+      <text x="1150" y="1009">چھوٹی مدد صرف رضاکارانہ، محفوظ اور عمر کے مطابق ہے۔</text>
+      <text x="1150" y="1114">اسے مستقل caregiver، messenger یا والدین کا متبادل نہیں بنایا گیا۔</text>
+      <text x="1150" y="1219">اس کی اپنی پریشانی یا مدد کی ضرورت بھی دیکھی گئی ہے۔</text>
+    </g>
+  </g>
+  <rect x="85" y="1305" width="1230" height="105" rx="18" fill="#F5EFE5" stroke="#B28B56" stroke-width="2"/>
+  <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl" text-anchor="middle">
+    <text x="700" y="1350" font-size="25" font-weight="700" fill="#57452F">اگلا چھوٹا قدم</text>
+    <text x="700" y="1390" font-size="21" fill="#5C4D3D">اس بچے کے ساتھ کون سا وقت یا سرگرمی طے کریں گے؟</text>
+  </g>
+  <line x1="180" y1="1435" x2="1220" y2="1435" stroke="#BBAE9B" stroke-width="2"/>
+  <text x="700" y="1470" font-family="Arial, sans-serif" font-size="16" fill="#68736D" text-anchor="middle">C03 — Chapter 14 | بہن بھائی کی wellbeing؛ اسے caregiving کی ذمہ داری دینے کا فارم نہیں</text>
+</svg>
