@@ -423,7 +423,8 @@ Why it belongs here: the chapter carries its part's purpose — define manhood, 
 - Manuscript: books/VOLUME-01/chapters/CHAPTER-04-HONESTY-TRUSTWORTHINESS-AND-INTEGRITY.md
 - Teacher answer key: books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md
 - Source register: books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md
-- SVG visuals: books/VOLUME-01/chapters/visuals/
+- Integrity Audit Sheet SVG: books/VOLUME-01/chapters/visuals/CHAPTER-04-INTEGRITY-AUDIT-SHEET.svg
+- Restitution Tracker SVG: books/VOLUME-01/chapters/visuals/CHAPTER-04-RESTITUTION-TRACKER.svg
 
 **Chapter identity**
 
@@ -500,7 +501,7 @@ Why it belongs here: the chapter carries its part's purpose — duties as son, h
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (both committed for Chapter 04).
 - Cross-references to preserve: none recorded in this course's architecture.
 - Current production state: manuscript — Initial Urdu-first package committed; source collation — preliminary register created, printed verification pending; scholarly review — Pending; educational review — Pending; editorial review — Pending; publication — Not started.
 
