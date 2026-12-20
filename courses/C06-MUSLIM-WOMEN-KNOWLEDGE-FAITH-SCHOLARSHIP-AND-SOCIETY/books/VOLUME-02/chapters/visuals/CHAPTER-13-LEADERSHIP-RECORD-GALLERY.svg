@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+  <title id="title">خواتین کی قیادت کے تاریخی میدان — Leadership Record Gallery</title>
+  <desc id="desc">Urdu educational diagram showing four distinct documented leadership domains: scholarship and teaching, advice and public counsel, political leadership, and business or institutional stewardship. The visual warns that these roles are not interchangeable and every historical claim requires source checking.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5f7f4"/><stop offset="1" stop-color="#e9eef3"/></linearGradient>
+    <style>
+      .h{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:39px;font-weight:700;fill:#173b36}
+      .sub{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:21px;fill:#58676a}
+      .ct{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:27px;font-weight:700;fill:#1b3d39}
+      .tx{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:19px;fill:#41545a}
+      .sm{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:17px;fill:#667277}
+      .line{fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect width="1200" height="790" rx="30" fill="url(#bg)"/>
+  <text x="600" y="70" text-anchor="middle" class="h">خواتین کی قیادت: مختلف میدان، الگ ذمہ داریاں</text>
+  <text x="600" y="112" text-anchor="middle" class="sub">تاریخی کردار کو اس کے اصل ماخذ، دائرۂ اختیار اور سیاق کے ساتھ سمجھیں</text>
+
+  <g transform="translate(55 155)">
+    <rect width="525" height="230" rx="24" fill="#fff" stroke="#b9cec5" stroke-width="2"/>
+    <rect width="525" height="11" rx="5" fill="#4b8173"/>
+    <circle cx="90" cy="90" r="48" fill="#e8f2ed"/>
+    <path d="M68 66 H112 V116 H68 Z M76 78 H104 M76 90 H104 M76 102 H96" class="line" stroke="#4b8173"/>
+    <text x="320" y="75" text-anchor="middle" class="ct">علم اور تدریس</text>
+    <text x="320" y="119" text-anchor="middle" class="tx">عالمہ، مفتیہ، محدثہ، معلمہ</text>
+    <text x="320" y="157" text-anchor="middle" class="sm">علم، سند، تصنیف اور فتویٰ کی ذمہ داری</text>
+    <text x="320" y="190" text-anchor="middle" class="sm">مثالیں: فاطمہ السمرقندی، شُہدہ الکاتبة</text>
+  </g>
+
+  <g transform="translate(620 155)">
+    <rect width="525" height="230" rx="24" fill="#fff" stroke="#c9c9af" stroke-width="2"/>
+    <rect width="525" height="11" rx="5" fill="#928351"/>
+    <circle cx="90" cy="90" r="48" fill="#f3f0df"/>
+    <path d="M62 72 Q90 48 118 72 M62 72 Q90 96 118 72 M90 72 V120 M72 120 H108" class="line" stroke="#877848"/>
+    <text x="320" y="75" text-anchor="middle" class="ct">مشورہ اور عوامی خدمت</text>
+    <text x="320" y="119" text-anchor="middle" class="tx">رائے، مشاورت، سفارتی بصیرت</text>
+    <text x="320" y="157" text-anchor="middle" class="sm">مشورہ اور رسمی عہدہ ایک چیز نہیں</text>
+    <text x="320" y="190" text-anchor="middle" class="sm">مثال: حدیبیہ کے موقع پر اُمِّ سلمہؓ کا مشورہ</text>
+  </g>
+
+  <g transform="translate(55 420)">
+    <rect width="525" height="230" rx="24" fill="#fff" stroke="#c4cada" stroke-width="2"/>
+    <rect width="525" height="11" rx="5" fill="#6b7f9e"/>
+    <circle cx="90" cy="90" r="48" fill="#eaf0f6"/>
+    <path d="M90 46 L126 62 V90 Q126 120 90 137 Q54 120 54 90 V62 Z M74 91 L86 103 L108 78" class="line" stroke="#5d7394"/>
+    <text x="320" y="75" text-anchor="middle" class="ct">سیاسی قیادت</text>
+    <text x="320" y="119" text-anchor="middle" class="tx">حکمرانی، ریاستی فیصلہ سازی</text>
+    <text x="320" y="157" text-anchor="middle" class="sm">اقتدار، تاریخی حالات اور فقہی بحث الگ جانچیں</text>
+    <text x="320" y="190" text-anchor="middle" class="sm">مثالیں: رضیہ سلطانہ، شجر الدر</text>
+  </g>
+
+  <g transform="translate(620 420)">
+    <rect width="525" height="230" rx="24" fill="#fff" stroke="#d0c0cc" stroke-width="2"/>
+    <rect width="525" height="11" rx="5" fill="#886d83"/>
+    <circle cx="90" cy="90" r="48" fill="#f1ebf1"/>
+    <path d="M62 110 H118 M70 110 V81 H110 V110 M77 81 V65 H103 V81 M90 65 V49 M83 49 H97" class="line" stroke="#80677d"/>
+    <text x="320" y="75" text-anchor="middle" class="ct">کاروبار اور ادارہ</text>
+    <text x="320" y="119" text-anchor="middle" class="tx">کاروباری رہنما، سرپرست، منتظمہ</text>
+    <text x="320" y="157" text-anchor="middle" class="sm">وسائل، عملہ، نظم اور جواب دہی</text>
+    <text x="320" y="190" text-anchor="middle" class="sm">تفصیلی مثالیں: ابواب 10 اور 11</text>
+  </g>
+
+  <rect x="55" y="690" width="1090" height="62" rx="17" fill="#173b36"/>
+  <text x="600" y="729" text-anchor="middle" style="font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:23px;font-weight:700;fill:#fff">ایک منصب کا حکم دوسرے منصب پر خودکار طور پر لاگو نہ کریں</text>
+</svg>
