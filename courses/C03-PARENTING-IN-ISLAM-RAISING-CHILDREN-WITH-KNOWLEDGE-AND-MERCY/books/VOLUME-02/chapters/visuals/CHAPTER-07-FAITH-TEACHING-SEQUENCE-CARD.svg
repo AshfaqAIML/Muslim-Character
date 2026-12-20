@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" role="img" aria-labelledby="title desc">
+  <title id="title">محبت سے ایمان سکھانے کی ترتیب</title>
+  <desc id="desc">چھ غیرتصویری تعلیمی مراحل: اللہ تعالیٰ کو خالق اور رحیم رب کے طور پر جاننا، رسول اللہ ﷺ سے محبت، جنت کی امید، والدین کا عملی نمونہ، مستند کہانی اور بچے کے سوالات۔ عقیدتی عبارت scholar review کے تابع ہے۔</desc>
+  <rect width="1200" height="840" rx="28" fill="#f7f5ee"/>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" fill="#26343b">
+    <text x="600" y="74" text-anchor="middle" font-size="38" font-weight="700">محبت سے ایمان سکھانے کی ترتیب</text>
+    <text x="600" y="118" text-anchor="middle" font-size="22">عمر 4–7 سال • محبت، امید، نمونہ اور سوال</text>
+  </g>
+  <g stroke="#b3c1b7" stroke-width="4" fill="none">
+    <path d="M600 245 V285 M600 430 V470 M600 615 V650"/>
+    <path d="M340 355 H860"/>
+    <path d="M340 555 H860"/>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <rect x="330" y="160" width="540" height="125" rx="22" fill="#e4eee7" stroke="#6c917b" stroke-width="3"/>
+    <text x="600" y="211" font-size="31" font-weight="700" fill="#31543f">1 — اللہ تعالیٰ کی پہچان</text>
+    <text x="600" y="254" font-size="20" fill="#4e6557">خالق، رحیم رب اور نعمتوں پر شکر</text>
+    <rect x="70" y="285" width="480" height="145" rx="22" fill="#e8edf4" stroke="#718da5" stroke-width="3"/>
+    <text x="310" y="340" font-size="29" font-weight="700" fill="#35536e">2 — رسول اللہ ﷺ سے محبت</text>
+    <text x="310" y="383" font-size="19" fill="#52687b">رحمت، سچائی اور اچھا نمونہ</text>
+    <rect x="650" y="285" width="480" height="145" rx="22" fill="#f5ecd9" stroke="#b69a58" stroke-width="3"/>
+    <text x="890" y="340" font-size="29" font-weight="700" fill="#6b5626">3 — جنت کی امید</text>
+    <text x="890" y="383" font-size="19" fill="#76643e">رحمت، خوش خبری اور نیکی</text>
+    <rect x="70" y="470" width="480" height="145" rx="22" fill="#f0e8f4" stroke="#a58bb2" stroke-width="3"/>
+    <text x="310" y="525" font-size="29" font-weight="700" fill="#604b6d">4 — والدین کا نمونہ</text>
+    <text x="310" y="568" font-size="19" fill="#6b5a76">نماز، دعا، شکر اور اچھا اخلاق</text>
+    <rect x="650" y="470" width="480" height="145" rx="22" fill="#f6e7e2" stroke="#b47d6c" stroke-width="3"/>
+    <text x="890" y="525" font-size="29" font-weight="700" fill="#784e41">5 — مستند کہانی</text>
+    <text x="890" y="568" font-size="19" fill="#825f54">ماخذ درست؛ مکالمہ خود سے نہیں</text>
+    <rect x="330" y="650" width="540" height="125" rx="22" fill="#e8edf4" stroke="#718da5" stroke-width="3"/>
+    <text x="600" y="702" font-size="31" font-weight="700" fill="#35536e">6 — سوالات کی حوصلہ افزائی</text>
+    <text x="600" y="745" font-size="20" fill="#52687b">سنیں، درست جواب دیں، تحقیق کریں</text>
+  </g>
+  <text x="600" y="814" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="17" fill="#59686d">یہ تعلیمی ترتیب ہے؛ عقیدتی نصوص کی منظوری اہلِ علم سے ضروری ہے۔</text>
+</svg>
