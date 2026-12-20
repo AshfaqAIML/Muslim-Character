@@ -56,7 +56,7 @@
 | Prerequisites | A02, B01 and B05 |
 | Primary discipline | Islamic male education and family ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Planned — no manuscript |
+| Current production state | Chapter 01 initial five-file Urdu-first package committed; 1/13 packages and 2/26 SVGs; source collation and reviews pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -145,6 +145,15 @@ This section consolidates all 13 planned chapters in their official order. Chapt
 
 ### Chapter 01 — What Does It Mean to Be a Muslim Man?
 
+**Initial draft package now committed (not reviewed or publication-approved):**
+
+- Manuscript: `books/VOLUME-01/chapters/CHAPTER-01-WHAT-DOES-IT-MEAN-TO-BE-A-MUSLIM-MAN.md`
+- Teacher answer key: `books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md`
+- Source register: `books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md`
+- SVG visuals: `books/VOLUME-01/chapters/visuals/`
+
+
+
 **Chapter identity**
 
 - Permanent chapter number: 1.
@@ -222,7 +231,7 @@ Why it belongs here: the chapter carries its part's purpose — define manhood, 
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — Initial Urdu-first package committed; source collation — preliminary register created, printed verification pending; scholarly review — Pending; educational review — Pending; editorial review — Pending; publication — Not started.
 
 ---
 
