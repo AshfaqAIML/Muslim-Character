@@ -56,7 +56,7 @@
 | Prerequisites | C03 recommended |
 | Primary discipline | Family Tarbiyah and Islamic ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Initial drafting underway — Chapters 01–05 five-file packages committed; Chapters 06–12 remain at outline stage |
+| Current production state | Initial drafting underway — Chapters 01–06 five-file packages committed; Chapters 07–12 remain at outline stage |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -616,7 +616,7 @@ The chapter distinguishes Bukhari 5997, Bukhari 6003, Tirmidhi 3872 and Abu Dawu
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — The Mother's Road (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first editorial package committed — human review pending.
 
 **Educational purpose**
 
@@ -686,9 +686,18 @@ Why it belongs here: the chapter carries its part's purpose — motherhood's sta
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: C03 (Parents' roles).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript, separate teacher answer key, preliminary source register and two SVG visuals committed; selected printed-source collation and all specialist review gates pending; publication not approved.
 
 ---
+
+**Chapter 06 initial editorial package — 20 December 2026**
+
+- Urdu-first manuscript: \`books/VOLUME-01/chapters/CHAPTER-06-FINANCIAL-PROVISION-AND-HOUSEHOLD-RESPONSIBILITY.md\`.
+- Separate teacher answer key: \`books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md\`.
+- Preliminary source register: \`books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md\`.
+- Two original accessible SVGs: Family Financial Architecture Checklist and Will Planning Starter.
+
+C04 Chapter 06 focuses on parental/dependant-family financial planning, education costs, risk protection, documentation, resilience and family habits. C02 Chapter 05 retains the detailed marital property, mahr, nafaqah and joint-budget/household-money frame. Bukhari 5351 and Muslim 995 remain UNVERIFIED locators. No fixed budget percentage, investment return, insurance/takaful product, zakat calculation or will form is supplied. The J&K and Indian succession references are research leads only; no local legal conclusion or inheritance formula is given.
 
 ### Chapter 07 — Shared Educational Responsibility
 
@@ -1364,7 +1373,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Hadith printed editions and numbering systems | Not locked in this workspace | Record the exact editions and numbering used by the reference register. |
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 
-Current production state of this course: Initial drafting underway — Chapters 01–05 have initial five-file Urdu-first editorial packages; Chapters 06–12 remain at outline stage. The consolidated outline remains a planning document and no scholarly approval or publication status may be claimed from the existence of draft files.
+Current production state of this course: Initial drafting underway — Chapters 01–06 have initial five-file Urdu-first editorial packages; Chapters 07–12 remain at outline stage. The consolidated outline remains a planning document and no scholarly approval or publication status may be claimed from the existence of draft files.
 
 ---
 
