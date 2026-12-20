@@ -88,3 +88,13 @@ Official chapter titles and order remain controlled by the Master Curriculum Cat
 - [Bedroom Covenant Sheet (SVG)](visuals/CHAPTER-08-BEDROOM-COVENANT-SHEET.svg)
 
 **Status:** Initial adults-only, non-graphic editorial draft. Religious-source collation and specialist scholarly, sexual-health, psychological, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain pending.
+
+## Chapter 09 — Communication and Decision-Making
+
+- [Urdu-first manuscript](CHAPTER-09-COMMUNICATION-AND-DECISION-MAKING.md)
+- [Teacher answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Communication Cycle Poster (SVG)](visuals/CHAPTER-09-COMMUNICATION-CYCLE-POSTER.svg)
+- [Monthly Review Agenda (SVG)](visuals/CHAPTER-09-MONTHLY-REVIEW-AGENDA.svg)
+
+**Status:** Initial educational draft. Religious-source collation and specialist scholarly, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending.
