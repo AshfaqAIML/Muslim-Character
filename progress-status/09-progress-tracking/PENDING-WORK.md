@@ -1,3 +1,17 @@
+### C06 — Chapter 06 initial editorial package — 20 December 2026
+
+## Chapter 06 production record — 20 December 2026
+
+Chapter 06 — *Women and Hadith Scholarship* — now has an initial five-file Urdu-first editorial package committed under the proposed Volume I allocation: manuscript, separate teacher answer key, preliminary source register, Hadith Transmission Chain SVG and Ijazah Certificate Research Guide SVG. C06 first-draft progress is **6/14 proposed course chapter packages** and **12/28 proposed SVG visuals**; Volume I stands at **6/8 packages and 12/16 visuals**.
+
+The package follows the approved outline's three topics: women as Hadith transmitters and the careful distinction between narrators, teachers, musnidat and critics; written ijazah, audition records and women's teaching circles; and narrator reliability, including the distinction between riwāyah and shahādah. Karīma al-Marwaziyya's transmission of *Ṣaḥīḥ al-Bukhārī* is discussed with a specialist modern study as a research lead. The outline's “al-Maqdisī certificate listing two hundred women” claim remains **UNVERIFIED** because the exact manuscript, shelfmark and edition have not yet been identified. No Hadith number, Arabic matn, translation or grading is invented. The practical chain-tracing task assesses source literacy, not learners' authority to grade Hadith.
+
+The two SVGs are original, non-depictive teaching visuals. The ijazah visual is clearly identified as a fictional research template, not a historical certificate. Source register entries remain UNVERIFIED pending printed-source collation, classical-source checks and qualified scholarly review. Educational, safeguarding, Urdu/Arabic, editorial, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly or publication approval is implied.
+
+**Next C06 task:** Chapter 07 — *Women's Education and Intellectual Development*. Re-open its exact outline and all governing course, source, teaching, assessment and safeguarding documents before drafting.
+
+---
+
 ### C01 — Chapter 10 initial editorial package — 20 December 2026
 
 ## Chapter 10 production record — 20 December 2026
