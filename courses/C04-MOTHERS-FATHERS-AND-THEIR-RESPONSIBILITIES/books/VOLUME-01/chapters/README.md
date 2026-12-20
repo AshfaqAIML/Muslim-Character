@@ -10,7 +10,7 @@
 |---|---|---:|---:|
 | 01 | [Parenthood and Amanah](CHAPTER-01-PARENTHOOD-AND-AMANAH.md) | 5 files | 2 |
 | 02 | [The Status and Responsibilities of Mothers](CHAPTER-02-STATUS-AND-RESPONSIBILITIES-OF-MOTHERS.md) | 5 files | 2 |
-| 03 | [The Status and Responsibilities of Fathers](../chapter-outlines/CHAPTER-03-OUTLINE.md) | Planned | 0 |
+| 03 | [The Status and Responsibilities of Fathers](CHAPTER-03-STATUS-AND-RESPONSIBILITIES-OF-FATHERS.md) | 5 files | 2 |
 | 04 | [Maternal Care and Child Development](../chapter-outlines/CHAPTER-04-OUTLINE.md) | Planned | 0 |
 | 05 | [Fatherhood, Presence and Emotional Support](../chapter-outlines/CHAPTER-05-OUTLINE.md) | Planned | 0 |
 | 06 | [Financial Provision and Household Responsibility](../chapter-outlines/CHAPTER-06-OUTLINE.md) | Planned | 0 |
@@ -20,6 +20,14 @@
 | 10 | [Parenting During Family Separation](../chapter-outlines/CHAPTER-10-OUTLINE.md) | Planned | 0 |
 | 11 | [Care for Elderly Parents](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Planned | 0 |
 | 12 | [Building a Compassionate Family Culture](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Planned | 0 |
+
+## Chapter 03 files
+
+- [Urdu-first manuscript](CHAPTER-03-STATUS-AND-RESPONSIBILITIES-OF-FATHERS.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Father Duties Triangle SVG](visuals/CHAPTER-03-FATHER-DUTIES-TRIANGLE.svg)
+- [Father Engagement Calendar SVG](visuals/CHAPTER-03-FATHER-ENGAGEMENT-CALENDAR.svg)
 
 ## Chapter 02 files
 
@@ -39,9 +47,9 @@
 
 ## Progress
 
-- C04 overall: **2/12 initial chapter packages; 4/24 planned SVG visuals.**
+- C04 overall: **3/12 initial chapter packages; 6/24 planned SVG visuals.**
 - Volume I: **2/12 initial chapter packages; 4/24 planned SVG visuals.**
-- Chapters 03–12 remain at outline stage.
+- Chapters 04–12 remain at outline stage.
 - All religious entries remain **UNVERIFIED**. Selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review remain open.
 - Educational/family, child-rights/safeguarding, Urdu/Arabic proofreading, editorial, RTL/layout and SVG accessibility reviews remain open.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
@@ -53,4 +61,13 @@
 - The phrase “children as Allah's loan” in the outline is treated as a metaphorical prompt for amanah, not a literal loan, textual quotation or parental ownership claim.
 - The written parental commitment is voluntary and educational; it is not qasam, nadhr, a legal contract or prescribed ritual.
 
+
+
+
+### Chapter 03 scope notes
+
+- The father-duties triangle is a teaching framework (provision, protection, guidance), not a complete legal list of Hanafi obligations.
+- The ten-hour one-to-one monthly activity is an adaptable learning exercise, not a proven minimum dose.
+- India TUS 2024 caregiving participation is not an absent-father statistic; UNDP 2026 urban-care partner-care findings have sample and respondent exclusions.
+- Re-engagement and male mentoring must be child-centred, consensual, transparent and safeguarded. Unsafe contact or abuse is not to be normalised.
 
