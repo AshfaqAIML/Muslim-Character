@@ -32,7 +32,7 @@ The programme contains five schools and 36 permanent parent courses. The core pl
 | C02 | Married Life and Responsibilities | 1 | Planned; architecture workspace and consolidated chapter-outline document ready, no manuscript | [C02](C02-MARRIED-LIFE-RIGHTS-RESPONSIBILITIES-AND-MUTUAL-RESPECT/README.md) |
 | C03 | Parenting | 3 | Planned; architecture workspace and consolidated chapter-outline document ready, no manuscript | [C03](C03-PARENTING-IN-ISLAM-RAISING-CHILDREN-WITH-KNOWLEDGE-AND-MERCY/README.md) |
 | C04 | Motherhood and Fatherhood | 1 | Planned; architecture workspace and consolidated chapter-outline document ready, no manuscript | [C04](C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/README.md) |
-| C05 | Childhood and Adolescent Tarbiyah | 1 | Chapters 01–03 initial five-file Urdu-first packages and 6 SVGs committed; 3/12, reviews pending | [C05](C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/README.md) |
+| C05 | Childhood and Adolescent Tarbiyah | 1 | Chapters 01–04 initial five-file Urdu-first packages and 8 SVGs committed; 4/12, reviews pending | [C05](C05-CHILDREN-ADOLESCENTS-AND-FAMILY-TARBIYAH/README.md) |
 | C06 | Muslim Women | 2 | Planned; architecture workspace and consolidated chapter-outline document ready, no manuscript | [C06](C06-MUSLIM-WOMEN-KNOWLEDGE-FAITH-SCHOLARSHIP-AND-SOCIETY/README.md) |
 | C07 | Muslim Men | 1 | Planned; architecture workspace and consolidated chapter-outline document ready, no manuscript | [C07](C07-MUSLIM-MEN-CHARACTER-RESPONSIBILITY-AND-CONTRIBUTION/README.md) |
 | D01 | Islamic Worldview | 1 | Planned; architecture workspace and consolidated chapter-outline document ready, no manuscript | [D01](D01-THE-ISLAMIC-WORLDVIEW-AND-MODERN-LIFE/README.md) |
