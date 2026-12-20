@@ -546,3 +546,10 @@ The initial five-file editorial package for C02 Chapter 02 — *The Mutual Right
 The initial five-file editorial package for C02 Chapter 03 — *The Husband's Responsibilities* — is now on `main`: Urdu-first manuscript, separate teacher answer key, preliminary source register, Qiwamah Responsibility Explainer SVG and Husband Responsibility Charter SVG. C02 initial drafting progress is 3/13 packages and 6/26 planned SVG visuals.
 
 **Outstanding work:** verify Qur'an 4:34 from the selected Mushaf and Kanz-ul-Iman; obtain a written specialist Sunni Hanafi tafsir/fiqh review of qiwamah, its grounds, scope and limits; collate Qur'an 2:233, 65:7, 4:19 and 42:38 in context; collate Bukhari 676 against the selected printed edition and translation; identify exact Hanafi fiqh passages and edition metadata for nafaqah; and complete legal-context, scholar, safeguarding, education, Urdu/Arabic, editorial and accessibility review. No source may be marked VERIFIED without documented human review. D-03 and D-04 remain curriculum-owner decisions.
+
+
+## C02 — Chapter 04 review work remains open — 20 December 2026
+
+The initial five-file editorial package for Chapter 04 — *The Wife's Rights and Responsibilities* — is on `main`. C02 initial drafting progress: 4/13 packages and 8/26 planned SVG visuals.
+
+Outstanding: collate Qur'anic Arabic and Kanz-ul-Iman from selected printed editions; obtain qualified Hanafi review of mahr, nafaqah, property/earnings, education/worship and household-care rulings; collate Bukhari 5971 and Muslim 2548 against selected printed editions; confirm overlap with Chapters 05 and 06; verify C06 women-scholars' names and biographies against approved sources; complete scholarly, legal-context, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews. No source may be marked verified without documented collation and human review.
