@@ -39,7 +39,7 @@ Titles and numbering are fixed by the Master Curriculum Catalogue. Do not retitl
 | 04 | Choosing a Spouse and Compatibility | **Committed** — manuscript, teacher key, source register, two SVGs |
 | 05 | Consent and the Marriage Contract | Planned |
 | 06 | Mahr and Financial Responsibilities | Planned |
-| 07 | Expectations and Communication | Planned |
+| 07 | Expectations and Communication | **Committed** — manuscript, teacher key, source register, two SVGs |
 | 08 | Family Involvement and Cultural Practices | Planned |
 | 09 | Premarital Conversations | Planned |
 | 10 | Understanding Legal and Religious Responsibilities | Planned |
@@ -97,3 +97,8 @@ Chapter 05 — *Consent and the Marriage Contract* — has an initial five-file 
 ## Chapter 06 production status — 20 December 2026
 
 Chapter 06 — *Mahr and Financial Responsibilities* — has an initial five-file editorial package: detailed Urdu-first manuscript, separate teacher answer key, preliminary source register, Mahr Explainer Card SVG and Wedding and First-Year Budget Template SVG. The approved topics are preserved: mahr as the wife's right (gift/right, not price; prompt and deferred portions); financial responsibilities (husband's nafaqah duty, wife's separate property and earnings, and cooperative arrangements without injustice); and wedding and first-year household budgeting with avoidance of ruinous wedding culture. The manuscript does not set a fixed mahr minimum/maximum or universal nafaqah amount and does not issue individual fiqh or legal rulings. Popular simplicity-related hadith slogans are explicitly not quoted as authenticated. All religious sources remain UNVERIFIED. Specialist Hanafi/Ahl-e-Sunnat, Hadith, local legal/financial, educational, safeguarding, Urdu/Arabic, editorial and accessibility review remains pending. D-03 and D-04 remain open; no publication approval is implied.
+
+
+## Chapter 07 production record — 20 December 2026
+
+Chapter 07 — *Expectations and Communication* — now has an initial five-file Urdu-first editorial package. It follows the approved outline's three topics: expectations aligned; communication training; and the adjustment season. The expectation worksheet and weekly check-in agenda are original accessible non-depictive SVGs. Activities are optional and may use fictional cases; no personal relationship or family disclosure is required. Ordinary disagreement is distinguished from intimidation, coercion and abuse. Communication and mediation are not recommended as substitutes for safety support. All religious leads remain UNVERIFIED and specialist scholarly, Hadith, legal/safeguarding, educational/psychological, Urdu/Arabic, editorial and accessibility review remains pending. D-03 and D-04 remain open; no scholarly or publication approval is implied.
