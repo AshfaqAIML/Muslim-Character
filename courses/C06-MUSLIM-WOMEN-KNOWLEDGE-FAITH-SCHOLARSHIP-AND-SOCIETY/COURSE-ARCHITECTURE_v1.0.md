@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13+
 - **Prerequisites:** A02, B01 and B05
 - **Primary discipline:** Women's Islamic education and scholarship
-- **Course status:** Chapters 01–03 initial Urdu-first five-file packages committed; Chapters 04–14 remain outline-only; all reviews pending
+- **Course status:** Chapters 01–04 initial Urdu-first five-file packages committed; Chapters 05–14 remain outline-only; all reviews pending
 
 ## Course Description
 
@@ -87,8 +87,9 @@ Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.
 - **Chapter 01 — Women in the Qur'anic Worldview:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed under Volume I.
 - **Chapter 02 — Spiritual Equality and Accountability:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed under Volume I.
 - **Chapter 03 — Women's Right to Religious Knowledge:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed under Volume I.
-- **Progress:** 3 / 14 proposed course chapters; 6 / 28 proposed SVG visuals.
-- **Remaining chapters:** Chapters 04–14 remain at outline stage.
+- **Chapter 04 — Women Companions as Teachers and Transmitters:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed under Volume I.
+- **Progress:** 4 / 14 proposed course chapters; 8 / 28 proposed SVG visuals.
+- **Remaining chapters:** Chapters 05–14 remain at outline stage.
 - **Source status:** all Qur'anic, Hadith, tafsir, commentary and fiqh leads remain subject to selected printed-edition collation; no source in either new register is publication-verified.
 - **Review status:** scholarly, educational, safeguarding, Urdu/Arabic, editorial, accessibility and publication reviews remain open.
 - **Owner decisions:** D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain unresolved curriculum-owner decisions.
