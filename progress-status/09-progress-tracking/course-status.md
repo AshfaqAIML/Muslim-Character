@@ -1099,3 +1099,18 @@ Religious research leads include Qur'an 3:159, 31:13–19, 20:44 and 17:53, plus
 Educational/child-development, safeguarding, local support/reporting, Urdu/Arabic, editorial and accessibility reviews remain open. The chapter does not replace speech-language, hearing, developmental, mental-health, medical or safeguarding support. No learner should be pressured to disclose private experiences. No scholarly, clinical, legal or publication approval is implied.
 
 **Next C03 task:** Chapter 12 — *Physical Safety and Digital Protection*. Re-open its exact approved outline and course/source/assessment/safeguarding documents before drafting.
+
+
+## C03 — Chapter 12 initial editorial package committed — 20 December 2026
+
+C03 Chapter 12 — *Physical Safety and Digital Protection* — now has an initial five-file Urdu-first package on \`main\`: manuscript, separate teacher answer key, preliminary source register, Safety Teaching Cards SVG and Safe Adults List Template SVG. Initial drafting progress: **12/17 chapter packages and 24/34 planned SVG visuals** (Volume I: 6/6 chapters and 12/12 visuals; Volume II: 6/6 chapters and 12/12 visuals). Volume II's six initial packages are complete; this is not review or publication approval.
+
+The manuscript follows the approved three-topic scope: (1) calm safety education for roads, water and the home; a family emergency plan and first-aid awareness for parents; (2) a family media agreement, transparent parental controls configured with the child and an open/no-punish reporting protocol; and (3) correct, age-appropriate body-safety language, privacy boundaries, safe versus harmful secrets and a private Safe Adults List. It focuses on the parent-child safety needs of ages 7–12. The deeper treatment of adolescent digital media and online risks remains with C05 Chapter 09 — *Digital Media and Online Risks* — rather than being duplicated here.
+
+India-context safety information identifies the national emergency number 112, Child Helpline 1098 and POCSO Act Sections 19 and 21 as current research leads. The POCSO entry is a legal locator and requires legal review; the manuscript does not replace institutional safeguarding procedures or individualized legal advice. AIIMS NPIC and other first-aid resources are included as research leads; contact details and local applicability must be rechecked before publication.
+
+Religious research leads include Qur'an 66:6, 17:23–24, 31:13–19 and 24:58–59, and Bukhari 7138. No Arabic or translation is quoted as verified. All religious items remain **UNVERIFIED** pending selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat review. Contemporary sources include WHO road/water safety, UNICEF child online safety/privacy and body-safety resources, India NHM home-injury material, official MHA/WCD child-protection resources and AIIMS poison-information guidance; these are legal/health/educational research leads, not religious authorities.
+
+Paediatric/emergency-care, child-development, digital-safety, legal, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open. Abuse or imminent danger requires protective action and appropriate local referral/reporting. No learner should be pressured to disclose private experiences. No scholarly, clinical, legal, safeguarding-policy or publication approval is implied.
+
+**Next C03 task:** Chapter 13 — *Parenting Through Adolescence*. Re-open its exact approved outline and course/source/assessment/safeguarding documents before drafting.
