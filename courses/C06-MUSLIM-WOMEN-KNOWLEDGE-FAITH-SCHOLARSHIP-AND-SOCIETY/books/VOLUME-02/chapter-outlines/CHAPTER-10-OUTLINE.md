@@ -13,6 +13,10 @@
 
 **Status: Initial Urdu-first five-file editorial package committed — review pending.** The manuscript, separate teacher key, preliminary source register and two SVG visuals are first editorial drafts only. Nothing on this page or in the package has been reviewed or approved by qualified scholars; source leads remain subject to verification.
 
+## Production Status
+
+The initial five-file Urdu-first editorial package is committed: manuscript, separate teacher answer key, preliminary source register and two original SVG visuals. Source collation, scholarly, legal, educational, safeguarding, language, editorial and accessibility reviews remain pending. All religious and historical source leads remain UNVERIFIED; this is not an approved teaching resource.
+
 ## Chapter Purpose
 
 Address women and professional development.
