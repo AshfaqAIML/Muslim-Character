@@ -15,14 +15,14 @@
 | 04 | [Puberty and Religious Accountability](CHAPTER-04-PUBERTY-AND-RELIGIOUS-ACCOUNTABILITY.md) | 5 files | 2 |
 | 05 | [Personal Hygiene and Taharah](CHAPTER-05-PERSONAL-HYGIENE-AND-TAHARAH.md) | 5 files | 2 |
 | 06 | [Modesty, Privacy and Boundaries](CHAPTER-06-MODESTY-PRIVACY-AND-BOUNDARIES.md) | 5 files | 2 |
-| 07 | [Friendships and Peer Pressure](../chapter-outlines/CHAPTER-07-OUTLINE.md) | Outline only | 0 |
+| 07 | [Friendships and Peer Pressure](CHAPTER-07-FRIENDSHIPS-AND-PEER-PRESSURE.md) | 5 files | 2 |
 | 08 | [Identity and Self-Respect](../chapter-outlines/CHAPTER-08-OUTLINE.md) | Outline only | 0 |
 | 09 | [Digital Media and Online Risks](../chapter-outlines/CHAPTER-09-OUTLINE.md) | Outline only | 0 |
 | 10 | [Emotional Changes and Family Communication](../chapter-outlines/CHAPTER-10-OUTLINE.md) | Outline only | 0 |
 | 11 | [Preparing Young People for Adulthood](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Outline only | 0 |
 | 12 | [Safeguarding and Responding to Abuse](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Outline only | 0 |
 
-**Initial production progress:** 6/12 chapter packages and 12/24 planned SVG visuals.
+**Initial production progress:** 7/12 chapter packages and 14/24 planned SVG visuals.
 
 ## Chapter 01 files
 
@@ -145,3 +145,24 @@
 - India helpline and POCSO references are legal/service research leads, not legal advice or an institutional reporting SOP. Child Helpline 1098 and emergency 112 details must be reconfirmed before publication.
 - Chapter 07 owns friendship/peer pressure; Chapter 08 identity/self-respect; Chapter 10 broader emotional communication; Chapter 12 detailed safeguarding/abuse response.
 - All scholarly, Hadith/Tafsir, safeguarding, India/J&K legal, educational, Urdu/Arabic, editorial and SVG accessibility review gates remain open.
+
+
+## Chapter 07 files
+
+- [Urdu-first manuscript](CHAPTER-07-FRIENDSHIPS-AND-PEER-PRESSURE.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Pressure Scenario Cards SVG](visuals/CHAPTER-07-PRESSURE-SCENARIO-CARDS.svg)
+- [Open-Door Agreement SVG](visuals/CHAPTER-07-OPEN-DOOR-AGREEMENT.svg)
+
+## Chapter 07 scope notes
+
+- Preserves the approved three topics: the companion principle; refusal training for party, substance and relationship pressure; and the parent's open-door connection, friendship with friends' families and hosting as influence.
+- C05 is the parent/educator-facing complement to B05 Chapter 05 — Friendship and Peer Pressure. It does not duplicate the full learner-facing B05 course.
+- The companion principle is presented as influence and reflection, not as a command to reject everyone of a different religion, language, class or family background. Friendship is assessed by patterns of conduct, boundaries, respect and mutual influence rather than permanent person-labels.
+- Refusal scripts are modern practice examples, not Prophetic wording or guarantees. The package includes safe exit, transport, code word, backup contact and a parent response that prioritises safety before later accountability.
+- “No explosion rule” does not mean no boundaries or consequences. It means a young person can report danger or a mistake without immediate humiliation or anger.
+- Sunan Abi Dawud 4833 and Qur'an 43:67 remain UNVERIFIED research locators pending printed-source, translation, grading and tafsir review.
+- UNICEF guidance supports parent connection and pressure-refusal pedagogy as contextual educational material. Government of India helpline 14446 is recorded from the PIB release dated 18 December 2026; local service coverage must be rechecked before publication.
+- Substance use, dependence or health concerns are referred to qualified professionals; the chapter avoids stigma and does not assign treatment responsibility to peers.
+- Chapters 08–12 remain outline-only; all scholarly, education, safeguarding, clinical, Urdu/Arabic, editorial and accessibility review gates remain open.
