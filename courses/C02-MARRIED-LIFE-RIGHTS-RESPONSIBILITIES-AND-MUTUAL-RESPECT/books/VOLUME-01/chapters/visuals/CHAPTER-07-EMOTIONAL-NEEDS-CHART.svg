@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Emotional Needs and Communication Chart</title>
+<desc id="desc">An Urdu-first educational chart showing listening, respect, affection, clear requests and personal differences as connected parts of emotional care in marriage.</desc>
+<rect width="1200" height="760" rx="28" fill="#f7f4ed"/>
+<text x="600" y="72" text-anchor="middle" font-size="38" font-family="Noto Sans Arabic, sans-serif" fill="#25364a">جذباتی ضرورتیں اور گفتگو</text>
+<text x="600" y="116" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#536273">Emotional needs are personal; ask, listen and respond with care</text>
+<rect x="390" y="165" width="420" height="105" rx="20" fill="#dce9e3" stroke="#547968" stroke-width="3"/>
+<text x="600" y="210" text-anchor="middle" font-size="29" font-family="Noto Sans Arabic, sans-serif" fill="#183d32">ایک دوسرے کو سننا</text>
+<text x="600" y="245" text-anchor="middle" font-size="20" fill="#183d32">Listen without interrupting</text>
+<path d="M600 270 V320 M600 320 H210 V360 M600 320 V360 M600 320 H990 V360" fill="none" stroke="#82958d" stroke-width="4"/>
+<rect x="55" y="360" width="310" height="140" rx="18" fill="#e7e5f2" stroke="#77729a" stroke-width="3"/>
+<text x="210" y="410" text-anchor="middle" font-size="28" font-family="Noto Sans Arabic, sans-serif" fill="#34304e">احترام</text>
+<text x="210" y="450" text-anchor="middle" font-size="20" fill="#34304e">Dignity and regard</text>
+<rect x="445" y="360" width="310" height="140" rx="18" fill="#f5e4d9" stroke="#b77d5b" stroke-width="3"/>
+<text x="600" y="410" text-anchor="middle" font-size="28" font-family="Noto Sans Arabic, sans-serif" fill="#633c2a">محبت و شفقت</text>
+<text x="600" y="450" text-anchor="middle" font-size="20" fill="#633c2a">Affection and warmth</text>
+<rect x="835" y="360" width="310" height="140" rx="18" fill="#e2ebf4" stroke="#6687a6" stroke-width="3"/>
+<text x="990" y="410" text-anchor="middle" font-size="28" font-family="Noto Sans Arabic, sans-serif" fill="#29445e">قدر شناسی</text>
+<text x="990" y="450" text-anchor="middle" font-size="20" fill="#29445e">Notice effort and value</text>
+<path d="M210 500 V550 H600 M600 500 V550 M990 500 V550 H600 V585" fill="none" stroke="#82958d" stroke-width="4"/>
+<rect x="250" y="585" width="700" height="115" rx="20" fill="#25364a"/>
+<text x="600" y="630" text-anchor="middle" font-size="29" font-family="Noto Sans Arabic, sans-serif" fill="#ffffff">ضرورت صاف لفظوں میں بیان کریں</text>
+<text x="600" y="668" text-anchor="middle" font-size="21" fill="#ffffff">Make a clear request — do not set hidden tests</text>
+</svg>
