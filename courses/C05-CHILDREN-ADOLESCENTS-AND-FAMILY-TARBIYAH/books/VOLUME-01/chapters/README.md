@@ -18,11 +18,11 @@
 | 07 | [Friendships and Peer Pressure](CHAPTER-07-FRIENDSHIPS-AND-PEER-PRESSURE.md) | 5 files | 2 |
 | 08 | [Identity and Self-Respect](CHAPTER-08-IDENTITY-AND-SELF-RESPECT.md) | 5 files | 2 |
 | 09 | [Digital Media and Online Risks](CHAPTER-09-DIGITAL-MEDIA-AND-ONLINE-RISKS.md) | 5 files | 2 |
-| 10 | [Emotional Changes and Family Communication](../chapter-outlines/CHAPTER-10-OUTLINE.md) | Outline only | 0 |
+| 10 | [Emotional Changes and Family Communication](CHAPTER-10-EMOTIONAL-CHANGES-AND-FAMILY-COMMUNICATION.md) | 5 files | 2 |
 | 11 | [Preparing Young People for Adulthood](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Outline only | 0 |
 | 12 | [Safeguarding and Responding to Abuse](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Outline only | 0 |
 
-**Initial production progress:** 9/12 chapter packages and 18/24 planned SVG visuals.
+**Initial production progress:** 10/12 chapter packages and 20/24 planned SVG visuals.
 
 ## Chapter 01 files
 
@@ -208,3 +208,24 @@
 - UNICEF, eSafety, WHO, Ofcom, UNESCO and UK Government references provide contextual online-safety, privacy, gaming, media-literacy or clinical information, not Islamic proof or Indian law.
 - The India Cyber Crime Reporting Portal is recorded as an official reporting locator; 1930 is identified for financial cyber fraud, while 112 is the emergency/police route. Recheck current categories, laws and local referral routes before publication.
 - All scholarly, digital safety, safeguarding, India/J&K legal, clinical, educational, Urdu/Arabic, editorial and SVG accessibility gates remain open.
+
+
+## Chapter 10 initial package — 20 December 2026
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-10-EMOTIONAL-CHANGES-AND-FAMILY-COMMUNICATION.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Teen Storm Guide SVG](books/VOLUME-01/chapters/visuals/CHAPTER-10-TEEN-STORM-GUIDE.svg)
+- [Repair Routine Card SVG](books/VOLUME-01/chapters/visuals/CHAPTER-10-REPAIR-RITUAL-CARD.svg)
+
+The package preserves the approved three-topic outline: (1) emotional intensity, individual variation, withdrawal and parental calm; (2) side-by-side conversations, genuine interest and listening before advice; and (3) parent apology, an optional reconnect routine and the distinction between a useful pause and an urgent safety response. The practical task remains three low-pressure side-by-side conversations in the week. The routine is explicitly an ordinary optional family habit, not a prescribed act of worship or a fiqh ruling.
+
+**Cross-course boundaries:** C05 Chapter 04 retains puberty and religious-accountability detail; Chapter 08 retains identity and self-respect; Chapter 09 retains digital safety and online-risk reporting; Chapter 12 retains detailed safeguarding, abuse response and reporting. B06 owns the detailed learner-facing emotional-literacy, self-regulation, communication, conflict-resolution, resilience and mental-health literacy curricula. C05 Chapter 10 focuses on family/parent communication and parental modelling.
+
+**Developmental and mental-health qualifications:** Emotional change is not reduced to hormones, brain development or one age milestone. The manuscript recognises individual and contextual variation and avoids claims that young people are irrational or unable to make responsible decisions. Withdrawal and privacy are not automatically pathology or rejection. Persistent or impairing distress warrants qualified help; self-harm, suicidal thoughts, abuse or immediate danger require prompt safeguarding/emergency action. Tele-MANAS 14416 and MHA emergency 112 are listed as India service locators and must be rechecked before publication/use.
+
+**Safeguarding qualifications:** No student must disclose private family conflict, trauma or mental-health history. Ordinary disagreement may allow a pause and later conversation; abuse, coercion, threats, exploitation or unsafe power imbalance must not be handled through forced mediation, reconciliation, forgiveness or contact. Safety and appropriate independent support take priority.
+
+**Source qualifications:** Qur'an 17:23–24 and 31:13–19 are research leads only and remain UNVERIFIED pending selected printed Mushaf, approved Urdu translation, tafsir/context and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. General Hadith source areas remain unverified; no exact Hadith quotation, number or grading is claimed. UNICEF India, CDC, HHS, AAP, NIMH and MoHFW/MHA sources provide contemporary educational, health or service context, not Islamic proof or individual clinical advice.
+
+All scholarly, developmental/psychological, clinical, educational, family/parenting, safeguarding, India/J&K service/legal, Urdu/Arabic, editorial and SVG accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, educational, safeguarding or publication approval is implied.
