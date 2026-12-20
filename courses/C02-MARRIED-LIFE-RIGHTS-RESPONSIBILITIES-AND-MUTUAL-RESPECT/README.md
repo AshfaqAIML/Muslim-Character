@@ -97,3 +97,16 @@ Files:
 - [Honour Roll of Muslim Women SVG](books/VOLUME-01/chapters/visuals/CHAPTER-04-HONOUR-ROLL-OF-MUSLIM-WOMEN.svg)
 
 **Production status:** 4/13 initial chapter packages and 8/26 planned SVG visuals. All scholarly, source, safeguarding, educational, editorial and accessibility approvals remain pending.
+
+
+## Chapter 05 — Mahr, Maintenance and Financial Duties — initial package
+
+Chapter 05 follows its exact outline: separate property and shared life; the husband's maintenance duty; the wife's voluntary contribution; transparent money meetings; personal, joint and savings accounts; a jointly built budget; debt, emergency savings, zakat and sadaqah. The manuscript deliberately does not turn a wife's voluntary contribution into an obligation or prescribe a universal nafaqah amount. Zakat and individual Hanafi rulings require qualified review.
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-05-MAHR-MAINTENANCE-AND-FINANCIAL-DUTIES.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Household Finance Map (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-05-HOUSEHOLD-FINANCE-MAP.svg)
+- [Monthly Budget Worksheet (SVG)](books/VOLUME-01/chapters/visuals/CHAPTER-05-MONTHLY-BUDGET-WORKSHEET.svg)
+
+**Production status:** 5/13 initial chapter packages and 10/26 planned SVG visuals. All sources remain UNVERIFIED; specialist scholarly, legal-context, financial-literacy, safeguarding, educational, Urdu/Arabic, editorial and accessibility review remains pending.
