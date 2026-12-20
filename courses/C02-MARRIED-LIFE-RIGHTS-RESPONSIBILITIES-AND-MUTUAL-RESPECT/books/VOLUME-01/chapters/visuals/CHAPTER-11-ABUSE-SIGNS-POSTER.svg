@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Abuse Signs Poster</title>
+<desc id="desc">Urdu-first educational poster describing possible patterns of physical, emotional, economic, sexual abuse and neglect, with a reminder that context matters and safety comes first.</desc>
+<rect width="1200" height="900" rx="30" fill="#f6f5ef"/>
+<text x="600" y="70" text-anchor="middle" font-size="42" font-family="Noto Sans Arabic, sans-serif" fill="#26384b">بدسلوکی کی ممکنہ علامات</text>
+<text x="600" y="112" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#65717b">Patterns may involve harm, fear, coercion or control</text>
+<g font-family="Noto Sans Arabic, sans-serif">
+<rect x="70" y="160" width="500" height="150" rx="20" fill="#f4dfdc" stroke="#a85e55" stroke-width="3"/>
+<text x="530" y="208" text-anchor="end" font-size="31" fill="#633832">جسمانی تشدد</text>
+<text x="530" y="252" text-anchor="end" font-size="21" fill="#633832">مارنا، دھکا، گلا دبانا، زخمی کرنا</text>
+<rect x="630" y="160" width="500" height="150" rx="20" fill="#f4e8d4" stroke="#b18a4b" stroke-width="3"/>
+<text x="1090" y="208" text-anchor="end" font-size="31" fill="#654c25">جذباتی / زبانی بدسلوکی</text>
+<text x="1090" y="252" text-anchor="end" font-size="21" fill="#654c25">تحقیر، دھمکی، تنہائی، خوف</text>
+<rect x="70" y="340" width="500" height="150" rx="20" fill="#e3e8f3" stroke="#7785ab" stroke-width="3"/>
+<text x="530" y="388" text-anchor="end" font-size="31" fill="#343f64">مالی کنٹرول</text>
+<text x="530" y="432" text-anchor="end" font-size="21" fill="#343f64">ضروریات، ملکیت یا وسائل روکنا</text>
+<rect x="630" y="340" width="500" height="150" rx="20" fill="#e0eae4" stroke="#668a77" stroke-width="3"/>
+<text x="1090" y="388" text-anchor="end" font-size="31" fill="#294b3b">جنسی جبر</text>
+<text x="1090" y="432" text-anchor="end" font-size="21" fill="#294b3b">دھمکی یا زبردستی سے جسمانی حدود توڑنا</text>
+<rect x="70" y="520" width="500" height="150" rx="20" fill="#e3e8f3" stroke="#7785ab" stroke-width="3"/>
+<text x="530" y="568" text-anchor="end" font-size="31" fill="#343f64">غفلت</text>
+<text x="530" y="612" text-anchor="end" font-size="21" fill="#343f64">ضروری دیکھ بھال یا بنیادی مدد روکنا</text>
+<rect x="630" y="520" width="500" height="150" rx="20" fill="#f4e8d4" stroke="#b18a4b" stroke-width="3"/>
+<text x="1090" y="568" text-anchor="end" font-size="31" fill="#654c25">جبر اور تنہائی</text>
+<text x="1090" y="612" text-anchor="end" font-size="21" fill="#654c25">نگرانی، رابطے روکنا، مسلسل خوف</text>
+</g>
+<rect x="70" y="710" width="1060" height="120" rx="18" fill="#26384b"/>
+<text x="600" y="755" text-anchor="middle" font-size="25" font-family="Noto Sans Arabic, sans-serif" fill="#ffffff">ایک علامت خود بخود قانونی تشخیص نہیں؛ سیاق، اثر،</text>
+<text x="600" y="795" text-anchor="middle" font-size="25" font-family="Noto Sans Arabic, sans-serif" fill="#ffffff">خوف، کنٹرول اور مجموعی حالات اہم ہیں۔ حفاظت پہلے۔</text>
+</svg>
