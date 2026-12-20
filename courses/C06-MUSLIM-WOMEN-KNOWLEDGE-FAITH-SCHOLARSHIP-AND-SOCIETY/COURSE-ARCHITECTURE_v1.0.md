@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13+
 - **Prerequisites:** A02, B01 and B05
 - **Primary discipline:** Women's Islamic education and scholarship
-- **Course status:** Chapters 01–11 initial Urdu-first five-file packages committed; Chapters 12–14 remain outline-only; all reviews pending
+- **Course status:** Chapters 01–12 initial Urdu-first five-file packages committed; Chapters 13–14 remain outline-only; all reviews pending
 
 ## Course Description
 
@@ -95,8 +95,9 @@ Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.
 - **Chapter 09 — Marriage, Rights and Family Responsibilities:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed under proposed Volume II. It preserves the approved rights/responsibilities/cultural-distortions scope, cross-references C01–C02, and does not issue personal fatwas or legal advice. All source leads remain UNVERIFIED.
 - **Chapter 10 — Women and Professional Development:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed under proposed Volume II. The package treats historical accounts cautiously, distinguishes the workplace from travel-related mahram questions, includes harassment-protection awareness and does not issue a case-specific fatwa or legal opinion.
 - **Chapter 11 — Social Participation and Community Service:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed under proposed Volume II. The package distinguishes Prophetic-era mosque reports from case-specific Hanafi rulings, covers women's service and historical waqf with regional qualifications, and gives a practical model for transparent, safe community projects.
-- **Progress:** 11 / 14 proposed course chapters; 22 / 28 proposed SVG visuals.
-- **Remaining chapters:** Chapters 12–14 remain at outline stage.
+- **Chapter 12 — Modesty, Dignity and Personal Boundaries:** initial Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals committed under proposed Volume II. The package distinguishes the Qur'anic sequence addressing men and women, treats modesty beyond dress, addresses digital boundaries and objectification, and gives age-aware harassment support/reporting awareness without victim-blaming or issuing individual legal/fiqh rulings.
+- **Progress:** 12 / 14 proposed course chapters; 24 / 28 proposed SVG visuals.
+- **Remaining chapters:** Chapters 13–14 remain at outline stage.
 - **Source status:** all Qur'anic, Hadith, tafsir, commentary and fiqh leads remain subject to selected printed-edition collation; no source in either new register is publication-verified.
 - **Review status:** scholarly, educational, safeguarding, Urdu/Arabic, editorial, accessibility and publication reviews remain open.
 - **Owner decisions:** D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain unresolved curriculum-owner decisions.
