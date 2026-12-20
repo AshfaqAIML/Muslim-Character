@@ -89,12 +89,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first draft committed; review pending
+- Source collation: Research leads registered; all UNVERIFIED; printed-source collation pending
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
+- Publication: Not started; all release gates open
 
 ## Editorial Notes
 
@@ -102,3 +102,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Initial package record — 20 December 2026
+
+The five-file initial editorial package is committed: manuscript, separate teacher answer key, preliminary source register, Contract Anatomy Diagram SVG and fictional Sample Nikah Certificate SVG. The manuscript preserves all three approved topic areas. No religious quotation is presented as authenticated; source leads remain UNVERIFIED. No ruling is issued on the validity of a particular marriage contract. The sample certificate is a fictional teaching visual, not a legal form. Specialist Hanafi/Ahl-e-Sunnat, Hadith, current local legal, safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain pending. D-03 and D-04 remain curriculum-owner decisions.
