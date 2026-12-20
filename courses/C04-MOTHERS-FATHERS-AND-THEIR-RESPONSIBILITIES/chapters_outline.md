@@ -56,7 +56,7 @@
 | Prerequisites | C03 recommended |
 | Primary discipline | Family Tarbiyah and Islamic ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Planned — no manuscript |
+| Current production state | Initial drafting underway — Chapter 01 five-file package committed; Chapters 02–12 remain at outline stage |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -150,7 +150,7 @@ This section consolidates all 12 planned chapters in their official order. Chapt
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Divine Design of Motherhood and Fatherhood (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first editorial package committed — human review pending.
 
 **Educational purpose**
 
@@ -220,9 +220,18 @@ Why it belongs here: the chapter carries its part's purpose — establish the is
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: C03 (Parents' roles).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript, teacher answer key, preliminary source register and two SVG visuals committed; source collation and all human review gates pending; publication not approved.
 
 ---
+
+**Chapter 01 initial editorial package — 20 December 2026**
+
+- Urdu-first manuscript: \`books/VOLUME-01/chapters/CHAPTER-01-PARENTHOOD-AND-AMANAH.md\`.
+- Separate teacher answer key: \`books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md\`.
+- Preliminary source register: \`books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md\`.
+- Two original accessible SVGs: Amanah Responsibility Map and Parental Commitment Template.
+
+All religious source leads remain UNVERIFIED. The phrase “children as Allah's loan” is handled as an outline metaphor for amanah, not a literal loan, textual quotation or ownership claim. The parental vow is a voluntary family commitment, not qasam, nadhr, a legal contract or a prescribed ritual. C03's child-development scope and C04's parent-vocation scope remain distinct. Chapters 02–03 retain detailed mother/father responsibilities. No human review or publication approval is implied.
 
 ### Chapter 02 — The Status and Responsibilities of Mothers
 
@@ -1313,7 +1322,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Hadith printed editions and numbering systems | Not locked in this workspace | Record the exact editions and numbering used by the reference register. |
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 
-Current production state of this course: Planned — no manuscript. Architecture and outlines are planning only; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
+Current production state of this course: Initial drafting underway — Chapter 01 has an initial five-file Urdu-first editorial package; Chapters 02–12 remain at outline stage. The consolidated outline remains a planning document and no scholarly approval or publication status may be claimed from the existence of draft files.
 
 ---
 
