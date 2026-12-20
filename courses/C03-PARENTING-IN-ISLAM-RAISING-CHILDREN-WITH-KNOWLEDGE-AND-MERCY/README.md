@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C03
 
-This is the C03 course workspace. Chapters 01–12 now have initial five-file Urdu-first editorial packages (manuscripts, teacher answer keys, preliminary source registers and twenty-four accessible SVG visuals). These are unverified first drafts, not scholarly-approved or publication-ready teaching material. Chapters 13–17 remain planned.
+This is the C03 course workspace. Chapters 01–13 now have initial five-file Urdu-first editorial packages (manuscripts, teacher answer keys, preliminary source registers and twenty-six accessible SVG visuals). These are unverified first drafts, not scholarly-approved or publication-ready teaching material. Chapters 14–17 remain planned.
 
 ## Documents
 
@@ -18,7 +18,7 @@ This is the C03 course workspace. Chapters 01–12 now have initial five-file Ur
 - Core textbook: *Raising the Muslim Generation: Parenting, Tarbiyah and Child Development*
 - Planned volumes: 3 · Planned chapters: 17
 - Target age: Prospective parents and parents · Prerequisites: A02, B01 and C01 recommended
-- Status: **Initial drafting — Chapters 01–12 of 17 have editorial packages; all review gates remain open**
+- Status: **Initial drafting — Chapters 01–13 of 17 have editorial packages; all review gates remain open**
 
 ## Production status
 
@@ -34,8 +34,9 @@ This is the C03 course workspace. Chapters 01–12 now have initial five-file Ur
 - Chapter 10 — [Discipline Without Humiliation](books/VOLUME-02/chapters/CHAPTER-10-DISCIPLINE-WITHOUT-HUMILIATION.md): initial package drafted.
 - Chapter 11 — [Communication and Listening](books/VOLUME-02/chapters/CHAPTER-11-COMMUNICATION-AND-LISTENING.md): initial package drafted.
 - Chapter 12 — [Physical Safety and Digital Protection](books/VOLUME-02/chapters/CHAPTER-12-PHYSICAL-SAFETY-AND-DIGITAL-PROTECTION.md): initial package drafted.
+- Chapter 13 — [Parenting Through Adolescence](books/VOLUME-03/chapters/CHAPTER-13-PARENTING-THROUGH-ADOLESCENCE.md): initial package drafted.
 - Each package includes a manuscript, separate teacher answer key, preliminary source register and two original accessible non-depictive SVGs.
-- Initial drafting progress: 12/17 chapters; Volume I 6/6; Volume II 6/6; twenty-four of 34 planned SVG visuals.
+- Initial drafting progress: 13/17 chapters; Volume I 6/6; Volume II 6/6; Volume III 1/5; twenty-six of 34 planned SVG visuals.
 - All religious references remain UNVERIFIED. Source collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, child-development, obstetric/neonatal, paediatric, educational, safeguarding, Urdu/Arabic, editorial and accessibility review remain open.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
 
