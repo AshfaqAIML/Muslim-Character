@@ -998,7 +998,7 @@ The initial package preserves the approved risks/protection/discernment topics a
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — Adolescence and Beyond (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 13–25 for learner edition; parent edition 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first package committed 20 December 2026; human review pending.
 
 **Educational purpose**
 
@@ -1071,6 +1071,17 @@ Why it belongs here: the chapter carries its part's purpose — puberty, identit
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
 ---
+
+
+**Initial production package — 20 December 2026**
+
+- Urdu-first manuscript: [CHAPTER-10-EMOTIONAL-CHANGES-AND-FAMILY-COMMUNICATION.md](books/VOLUME-01/chapters/CHAPTER-10-EMOTIONAL-CHANGES-AND-FAMILY-COMMUNICATION.md)
+- Teacher answer key: [CHAPTER-10-ANSWER-KEY.md](books/VOLUME-01/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- Preliminary source register: [CHAPTER-10-SOURCE-REGISTER.md](books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- Teen Storm Guide: [CHAPTER-10-TEEN-STORM-GUIDE.svg](books/VOLUME-01/chapters/visuals/CHAPTER-10-TEEN-STORM-GUIDE.svg)
+- Repair Routine Card: [CHAPTER-10-REPAIR-RITUAL-CARD.svg](books/VOLUME-01/chapters/visuals/CHAPTER-10-REPAIR-RITUAL-CARD.svg)
+
+The package preserves the approved three-topic sequence and the three side-by-side conversation practical task. It distinguishes developmental variation from deterministic age claims; ordinary privacy from persistent/impairing distress; and normal conflict repair from abuse or unsafe power imbalance. The reconnect routine is optional and non-religious. B06 retains detailed learner-facing emotional literacy and conflict-resolution. Religious leads remain UNVERIFIED; professional, educational, clinical and safeguarding reviews remain open.
 
 ### Chapter 11 — Preparing Young People for Adulthood
 
