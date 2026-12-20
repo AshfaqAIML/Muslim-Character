@@ -765,3 +765,21 @@ Initial five-file package committed for *Education and Intellectual Development*
 - Complete Urdu/Arabic proofreading, RTL layout, SVG accessibility and safeguarding review. Keep D-03 and D-04 open until curriculum-owner decision.
 
 All religious entries remain UNVERIFIED. No clinical diagnosis, school accreditation judgment, fiqh ruling, educational approval or publication status may be represented as verified without documented human review.
+
+
+## C03 — Chapter 10 review and source-verification work — 20 December 2026
+
+Initial five-file package committed for *Discipline Without Humiliation*. Before review or publication:
+
+- Verify Qur'an 3:134, 42:37, 66:6 and 17:23–24 against approved printed Mushaf, Kanz-ul-Iman/approved Urdu translation, tafsir, context and claim-fit.
+- Collate Sunan Abi Dawud 494 and 495 against selected printed editions. Record each report's full Arabic, narrator, chain, wording, variants, book/chapter, numbering, Abu Dawud's notes, grading authorities, commentary and claim-fit. Do not truncate 495: its online matn includes prayer instruction at seven, physical-discipline wording concerning ten, and the separate-beds instruction.
+- Obtain written Sunni Hanafi/Ahl-e-Sunnat scholar review of the age-seven/ten language, the exact legal scope of the reports, ta'dib terminology, historical commentaries, and the difference between legal discourse and this course's present non-violent pedagogical practice. Do not provide any method or operational instruction for hitting.
+- Verify Sahih al-Bukhari 6116 and 6038, Sahih Muslim 2328a, and Sunan Abi Dawud 4784 in selected printed editions, with full text, narrators, chain, book/chapter, edition-specific numbering, variants, grading, translation and sharh. The online locator grades Abu Dawud 4784 Da'if by al-Albani; do not treat wudu as an established required treatment for anger.
+- Obtain qualified scholar review of “Shariah's gradual discipline ladder” and the outline question's “anger forbidden state” wording. The reminder → warning → consequence sequence is currently an educational framework, not a verified fixed religious formula. Bukhari 6116 is general anger advice; it does not alone formulate a specific legal rule for every parental disciplinary decision.
+- Review WHO *Corporal punishment of children and health* (11 May 2026), WHO technical document B09424 (11 August 2025), WHO parenting-interventions guideline (10 February 2023), AAP *Effective Discipline to Raise Healthy Children* policy statement (2018; reaffirmed June 2024), and UNICEF positive-discipline pages in full. Record exact citations, scope, target ages, evidence strength and limitations. These are contemporary health/educational sources, not fiqh evidence.
+- Obtain child-development/education review of natural/logical consequences, calm spaces, reset routines and short/related privilege limits. Check that natural consequences never expose children to danger and that calm spaces are never confinement, isolation, humiliation or deprivation.
+- Safeguarding review: no physical punishment instruction; no threats, public shame, intimidation, sibling comparison, or withholding food, water, sleep, treatment, education, love, safety or other essentials. Parent apology must not require the child to comfort or immediately forgive the adult. Any suspected abuse or imminent danger requires protective action and local reporting/support procedures, not routine discipline advice.
+- Review the one-week discipline journal for privacy and ensure it assesses parents' own decisions, not the child's worth or personality.
+- Complete Urdu/Arabic proofreading, RTL layout, accessible contrast and SVG validation. Keep D-03 and D-04 open until curriculum-owner decision.
+
+All religious entries remain UNVERIFIED. No fiqh ruling, clinical conclusion, legal conclusion, safeguarding approval or publication clearance may be represented as verified without documented human review.
