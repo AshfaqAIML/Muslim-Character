@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">خاندانی معمولات کا چار ہفتوں کا کیلنڈر</title>
+<desc id="desc">چار ہفتوں کے خاندانی معمولات کا منصوبہ۔ ہر ہفتے ایک مشترکہ گفتگو یا کھانے کا وقت، ایک مختصر مطالعہ یا حلقہ، اور ایک سیر، کھیل یا خدمت کی سرگرمی تجویز کی گئی ہے۔ دن اور وقت خاندان کی دستیابی کے مطابق منتخب کیے جائیں۔ آخر میں چار ہفتوں کے بعد جائزہ لینے کی یاددہانی ہے۔</desc>
+<defs><style>
+.bg{fill:#f7f8fc}.h{font-family:Arial,sans-serif;font-size:34px;font-weight:700;fill:#18233b}.sub{font-family:Arial,sans-serif;font-size:18px;fill:#48556e}
+.head{fill:#eaf2fb;stroke:#466889;stroke-width:2}.week{fill:#fff;stroke:#60738d;stroke-width:1.8}
+.ht{font-family:Arial,sans-serif;font-size:22px;font-weight:700;fill:#1e3854}.wt{font-family:Arial,sans-serif;font-size:20px;font-weight:700;fill:#263751}.body{font-family:Arial,sans-serif;font-size:16px;fill:#405069}
+.rule{fill:#eef5ef;stroke:#4d7059;stroke-width:2}.rt{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#284c37}
+</style></defs>
+<rect class="bg" width="1200" height="900"/>
+<text class="h" x="600" y="58" text-anchor="middle">خاندانی معمولات کا چار ہفتوں کا کیلنڈر</text>
+<text class="sub" x="600" y="95" text-anchor="middle">چھوٹے، کم خرچ اور قابلِ عمل معمولات — اپنے دن اور وقت خود منتخب کریں</text>
+
+<rect class="head" x="60" y="135" width="250" height="80" rx="16"/>
+<text class="ht" x="185" y="184" text-anchor="middle">ہفتہ ۱</text>
+<rect class="week" x="60" y="225" width="250" height="185" rx="16"/>
+<text class="wt" x="185" y="270" text-anchor="middle">رابطہ</text>
+<text class="body" x="185" y="315" text-anchor="middle">ایک مشترکہ گفتگو</text>
+<text class="body" x="185" y="347" text-anchor="middle">دن کی ایک اچھی بات</text>
+<text class="body" x="185" y="379" text-anchor="middle">اور ایک مشکل بات سنیں</text>
+
+<rect class="head" x="350" y="135" width="250" height="80" rx="16"/>
+<text class="ht" x="475" y="184" text-anchor="middle">ہفتہ ۲</text>
+<rect class="week" x="350" y="225" width="250" height="185" rx="16"/>
+<text class="wt" x="475" y="270" text-anchor="middle">سیکھنا</text>
+<text class="body" x="475" y="315" text-anchor="middle">مختصر مطالعہ یا حلقہ</text>
+<text class="body" x="475" y="347" text-anchor="middle">ایک سوال، سب کی آواز</text>
+<text class="body" x="475" y="379" text-anchor="middle">بغیر شرمندہ کیے گفتگو</text>
+
+<rect class="head" x="640" y="135" width="250" height="80" rx="16"/>
+<text class="ht" x="765" y="184" text-anchor="middle">ہفتہ ۳</text>
+<rect class="week" x="640" y="225" width="250" height="185" rx="16"/>
+<text class="wt" x="765" y="270" text-anchor="middle">خوشی اور ساتھ</text>
+<text class="body" x="765" y="315" text-anchor="middle">سیر، کھیل یا گھر کی سرگرمی</text>
+<text class="body" x="765" y="347" text-anchor="middle">کم خرچ اور محفوظ انتخاب</text>
+<text class="body" x="765" y="379" text-anchor="middle">سب کے لیے مناسب متبادل</text>
+
+<rect class="head" x="930" y="135" width="210" height="80" rx="16"/>
+<text class="ht" x="1035" y="184" text-anchor="middle">ہفتہ ۴</text>
+<rect class="week" x="930" y="225" width="210" height="185" rx="16"/>
+<text class="wt" x="1035" y="270" text-anchor="middle">جائزہ</text>
+<text class="body" x="1035" y="315" text-anchor="middle">کیا مفید رہا؟</text>
+<text class="body" x="1035" y="347" text-anchor="middle">کیا بدلنا ہے؟</text>
+<text class="body" x="1035" y="379" text-anchor="middle">آگے کا ایک قدم</text>
+
+<rect class="rule" x="90" y="465" width="1020" height="150" rx="20"/>
+<text class="rt" x="600" y="510" text-anchor="middle">ہر ہفتے کے تین اختیاری مواقع</text>
+<text class="body" x="600" y="550" text-anchor="middle">۱ — کھانا/چائے یا فون پر رابطہ</text>
+<text class="body" x="600" y="580" text-anchor="middle">۲ — مختصر مطالعہ یا سیکھنے کی گفتگو</text>
+<text class="body" x="600" y="610" text-anchor="middle">۳ — کھیل، سیر، کہانی یا خدمت</text>
+
+<rect class="week" x="90" y="650" width="1020" height="190" rx="20"/>
+<text class="wt" x="600" y="700" text-anchor="middle">اپنے خاندان کے لیے جگہ پُر کریں</text>
+<text class="body" x="600" y="742" text-anchor="middle">ہمارا منتخب دن/وقت: ______________________________</text>
+<text class="body" x="600" y="778" text-anchor="middle">متبادل شرکت یا رسائی کا طریقہ: ______________________</text>
+<text class="body" x="600" y="814" text-anchor="middle">چار ہفتوں کے بعد جائزے کی تاریخ: ___________________</text>
+</svg>
