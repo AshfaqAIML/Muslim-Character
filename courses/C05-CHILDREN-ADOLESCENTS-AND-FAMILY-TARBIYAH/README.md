@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C05
 
-This is the C05 course architecture workspace. **Chapters 01–07 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and ten original accessible SVG visuals. Chapters 08–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
+This is the C05 course architecture workspace. **Chapters 01–08 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and ten original accessible SVG visuals. Chapters 09–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
 
 ## Documents
 
@@ -17,8 +17,8 @@ This is the C05 course architecture workspace. **Chapters 01–07 now have initi
 - Core textbook: *Growing Up Muslim: Childhood, Adolescence and the Journey to Responsibility*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 13–25 for learner edition; parent edition 18+ · Prerequisites: B05 and B06
-- Status: **Initial drafting underway — Chapters 01–07/12 packages committed; review pending**
-- Initial drafting progress: **7/12 five-file chapter packages and 14/24 planned SVG visuals**
+- Status: **Initial drafting underway — Chapters 01–08/12 packages committed; review pending**
+- Initial drafting progress: **8/12 five-file chapter packages and 16/24 planned SVG visuals**
 
 ## How to write a chapter here
 
@@ -110,3 +110,18 @@ Chapter 07 follows the exact three-topic outline. It treats the influence of clo
 Sunan Abi Dawud 4833 and Qur'an 43:67 remain UNVERIFIED research locators pending selected printed-source, translation, grading and tafsir review. UNICEF India and UNICEF regional guidance provide parenting/education context, not Islamic primary evidence. The Government of India PIB release dated 18 December 2026 confirms national de-addiction helpline 14446; reconfirm the number and local J&K services at publication. The text does not diagnose substance use or replace clinical/safeguarding support. All human review gates remain open.
 
 **C05 initial drafting progress:** 7/12 five-file chapter packages and 14/24 planned SVG visuals.
+
+
+## Chapter 08 initial package — 20 December 2026
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-08-IDENTITY-AND-SELF-RESPECT.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Identity Worlds Diagram SVG](books/VOLUME-01/chapters/visuals/CHAPTER-08-IDENTITY-WORLDS-DIAGRAM.svg)
+- [Strengths Discovery Sheet SVG](books/VOLUME-01/chapters/visuals/CHAPTER-08-STRENGTHS-DISCOVERY-SHEET.svg)
+
+Chapter 08 preserves its approved scope and applies it to parent/educator practice. It explains identity across home, school, community and online contexts; roots Muslim identity in faith while respecting lawful language, family and cultural ties; and builds self-respect through comparison awareness, strengths discovery and constructive parental words. It explicitly complements B05 Chapters 01/03/04 and B06 Chapter 06 instead of duplicating their learner-facing identity, Ummah, confidence or boundary curricula. The strengths-and-identity session is voluntary and private.
+
+Qur'an 31:13–19 and 49:13 remain UNVERIFIED research locators pending selected Mushaf, translation, tafsir and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. UNICEF and APA materials support contemporary identity, parenting and social-comparison context only; they are not Islamic evidence or individual clinical advice. No identity question is treated as a diagnosis, and all human review gates remain open.
+
+**C05 initial drafting progress:** 8/12 five-file chapter packages and 16/24 planned SVG visuals.
