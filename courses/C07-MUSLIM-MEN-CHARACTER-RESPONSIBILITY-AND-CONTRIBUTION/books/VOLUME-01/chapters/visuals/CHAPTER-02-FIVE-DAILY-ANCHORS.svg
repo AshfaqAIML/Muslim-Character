@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">پانچ روزانہ بنیادیں — Five Daily Anchors</title>
+  <desc id="desc">An Urdu-first educational poster showing five daily planning areas: obligatory prayer, beneficial reading, suitable physical activity, responsible work or study, and daily review. It explicitly distinguishes prayer from personal habit planning.</desc>
+  <defs><style>
+    .bg{fill:#f5f3ed}.panel{fill:#fff;stroke:#d8d4c9;stroke-width:2}.dark{fill:#203c37}
+    .title{font:700 38px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#fff}
+    .sub{font:18px 'Noto Sans Arabic',sans-serif;fill:#e6eeea}
+    .num{font:700 28px sans-serif;fill:#fff}
+    .h{font:700 25px 'Noto Sans Arabic',sans-serif;fill:#203c37}
+    .t{font:19px 'Noto Sans Arabic',sans-serif;fill:#26332f}
+    .small{font:16px 'Noto Sans Arabic',sans-serif;fill:#52635c}
+    .tag{fill:#e8eee9;stroke:#b9c9c0;stroke-width:1.5}
+    .warn{fill:#f4efe2;stroke:#d7c8a6;stroke-width:1.5}
+    .line{stroke:#dedbd2;stroke-width:1.5}
+  </style></defs>
+  <rect class="bg" width="1200" height="900"/>
+  <rect class="dark" x="34" y="28" width="1132" height="126" rx="20"/>
+  <text class="title" x="1128" y="84" text-anchor="end">پانچ روزانہ بنیادیں</text>
+  <text class="sub" x="1128" y="122" text-anchor="end">عبادت، علم، صحت، ذمہ داری اور محاسبہ — ایک متوازن معمول</text>
+
+  <g>
+    <rect class="panel" x="54" y="184" width="1092" height="116" rx="16"/>
+    <circle cx="1080" cy="242" r="34" fill="#315c52"/><text class="num" x="1080" y="252" text-anchor="middle">۱</text>
+    <text class="h" x="1018" y="230" text-anchor="end">نماز</text>
+    <text class="t" x="1018" y="265" text-anchor="end">فرض نمازوں کے اوقات اور تیاری کا خیال</text>
+    <rect class="tag" x="90" y="218" width="150" height="48" rx="24"/>
+    <text class="small" x="165" y="248" text-anchor="middle">دینی فرض</text>
+
+    <rect class="panel" x="54" y="322" width="1092" height="116" rx="16"/>
+    <circle cx="1080" cy="380" r="34" fill="#496e63"/><text class="num" x="1080" y="390" text-anchor="middle">۲</text>
+    <text class="h" x="1018" y="368" text-anchor="end">مطالعہ</text>
+    <text class="t" x="1018" y="403" text-anchor="end">قرآن فہمی اور مفید علم کے لیے مناسب وقت</text>
+    <rect class="tag" x="90" y="356" width="150" height="48" rx="24"/>
+    <text class="small" x="165" y="386" text-anchor="middle">ذاتی عادت</text>
+
+    <rect class="panel" x="54" y="460" width="1092" height="116" rx="16"/>
+    <circle cx="1080" cy="518" r="34" fill="#557a70"/><text class="num" x="1080" y="528" text-anchor="middle">۳</text>
+    <text class="h" x="1018" y="506" text-anchor="end">جسمانی سرگرمی</text>
+    <text class="t" x="1018" y="541" text-anchor="end">عمر، صحت اور استطاعت کے مطابق محفوظ حرکت</text>
+    <rect class="tag" x="90" y="494" width="150" height="48" rx="24"/>
+    <text class="small" x="165" y="524" text-anchor="middle">ذاتی عادت</text>
+
+    <rect class="panel" x="54" y="598" width="1092" height="116" rx="16"/>
+    <circle cx="1080" cy="656" r="34" fill="#66867d"/><text class="num" x="1080" y="666" text-anchor="middle">۴</text>
+    <text class="h" x="1018" y="644" text-anchor="end">کام یا تعلیم</text>
+    <text class="t" x="1018" y="679" text-anchor="end">پڑھائی، روزگار، ہنر یا گھر کی ذمہ داری دیانت سے</text>
+    <rect class="tag" x="90" y="632" width="150" height="48" rx="24"/>
+    <text class="small" x="165" y="662" text-anchor="middle">ذمہ داری</text>
+
+    <rect class="panel" x="54" y="736" width="1092" height="116" rx="16"/>
+    <circle cx="1080" cy="794" r="34" fill="#78958c"/><text class="num" x="1080" y="804" text-anchor="middle">۵</text>
+    <text class="h" x="1018" y="782" text-anchor="end">جائزہ</text>
+    <text class="t" x="1018" y="817" text-anchor="end">کیا درست ہوا؟ کیا اصلاح چاہیے؟ اگلا قدم کیا ہے؟</text>
+    <rect class="tag" x="90" y="770" width="150" height="48" rx="24"/>
+    <text class="small" x="165" y="800" text-anchor="middle">ذاتی عادت</text>
+  </g>
+  <text class="small" x="600" y="884" text-anchor="middle">یہ منصوبہ بندی کا نمونہ ہے؛ پانچوں امور ایک ہی شرعی درجے کے نہیں۔ اپنے حالات کے مطابق معمول بنائیں۔</text>
+</svg>
