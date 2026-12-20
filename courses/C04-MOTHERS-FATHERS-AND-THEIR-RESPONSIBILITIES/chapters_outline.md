@@ -56,7 +56,7 @@
 | Prerequisites | C03 recommended |
 | Primary discipline | Family Tarbiyah and Islamic ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Initial drafting underway — Chapter 01 five-file package committed; Chapters 02–12 remain at outline stage |
+| Current production state | Initial drafting underway — Chapters 01–02 five-file packages committed; Chapters 03–12 remain at outline stage |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -242,7 +242,7 @@ All religious source leads remain UNVERIFIED. The phrase “children as Allah's 
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Divine Design of Motherhood and Fatherhood (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first editorial package committed — human review pending.
 
 **Educational purpose**
 
@@ -312,9 +312,20 @@ Why it belongs here: the chapter carries its part's purpose — establish the is
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: C03 (Parents' roles).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript, separate teacher answer key, preliminary source register and two SVG visuals committed; source collation and all human review gates pending; publication not approved.
 
 ---
+
+**Chapter 02 initial editorial package — 20 December 2026**
+
+- Urdu-first manuscript: \`books/VOLUME-01/chapters/CHAPTER-02-STATUS-AND-RESPONSIBILITIES-OF-MOTHERS.md\`.
+- Separate teacher answer key: \`books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md\`.
+- Preliminary source register: \`books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md\`.
+- Two original accessible SVGs: Mothers' Honour Card and Mother Support Checklist.
+
+The manuscript distinguishes Bukhari 5971/Muslim 2548a–b (the question about good companionship) from the Jahimah report located at Nasa'i 3104. The shortened popular phrase is not treated as a context-free quotation. Qur'an 31:14 is attributed to Allah's instruction to people in Surah Luqman, not Luqman's direct speech. All religious locators remain UNVERIFIED pending printed-edition collation and qualified review.
+
+NHM SSBSK 2026 and WHO maternal-health/postnatal guidance inform practical-support language only; they are not Islamic evidence or individual medical advice. Detailed maternal care remains with Chapter 04, detailed fatherhood with Chapter 03, and financial provision with Chapter 06.
 
 ### Chapter 03 — The Status and Responsibilities of Fathers
 
@@ -1322,7 +1333,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Hadith printed editions and numbering systems | Not locked in this workspace | Record the exact editions and numbering used by the reference register. |
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 
-Current production state of this course: Initial drafting underway — Chapter 01 has an initial five-file Urdu-first editorial package; Chapters 02–12 remain at outline stage. The consolidated outline remains a planning document and no scholarly approval or publication status may be claimed from the existence of draft files.
+Current production state of this course: Initial drafting underway — Chapters 01–02 have initial five-file Urdu-first editorial packages; Chapters 03–12 remain at outline stage. The consolidated outline remains a planning document and no scholarly approval or publication status may be claimed from the existence of draft files.
 
 ---
 
