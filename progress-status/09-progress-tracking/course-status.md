@@ -1035,3 +1035,20 @@ Contemporary research leads include CDC preschool positive-parenting guidance (u
 All religious entries remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat Aqidah and Hadith/fiqh review, developmental/educational review, safeguarding, Urdu/Arabic, editorial and accessibility review remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, medical, educational or publication approval is implied.
 
 **Next C03 task:** Chapter 08 — *Manners, Character and Habits*. Re-open its exact outline and course/source/assessment/safeguarding requirements before drafting.
+
+
+## C03 — Chapter 08 initial editorial package — 20 December 2026
+
+C03 Chapter 08 — *Manners, Character and Habits* — now has an initial five-file Urdu-first package on `main`: manuscript, separate teacher answer key, preliminary source register, Habit Formation Flow SVG and Family Habit Chart SVG. Initial drafting progress: **8/17 chapter packages and 16/34 planned SVG visuals** (Volume I: 6/6 chapters and 12/12 visuals; Volume II: 2/6 chapters and 4/12 visuals).
+
+The package follows the exact approved outline for middle childhood (7–10): (1) habit formation—daily practice of manners, small consistent expectations and a family habit chart with rewards; (2) Prophetic manners by stage—truthfulness, respect for elders, kindness to younger people, cleanliness and order; and (3) encouragement over fear—notice good behaviour, use specific praise where wise and prepare for the fear-free discipline alternatives in Chapter 10. The practical application is a month-long family chart for three selected manners. A month is a review interval, not a promise that every habit forms in 30 days.
+
+**B02 cross-reference:** the C03 manuscript sends detailed eating/drinking/cleanliness material to B02 Chapter 08 and greeting/visiting/hospitality to B02 Chapter 09. It does not duplicate their full material. The inspected B02 consolidated outline and chapter index do not list a dedicated sleeping-manners chapter; therefore C03 refers only to bedtime as a general family routine and does not invent a B02 sleep chapter or attribute a sleep rule to B02.
+
+Religious research leads include Qur'an 17:23–24, 31:18–19, 49:11 and 9:119; Sahih al-Bukhari 6094, 5376 and 6236; and Sahih Muslim 223. These remain **UNVERIFIED** until selected printed editions, complete text, narrator, book/chapter, edition-specific numbering, translation, commentary and qualified Sunni Hanafi/Ahl-e-Sunnat review are complete. The manuscript distinguishes the Hadith term `al-tuhur` (purification) from general domestic tidiness; it does not claim that every household cleaning act is “half of faith.” Tirmidhi 1919 is not used as an established proof because the available online locator includes Imam al-Tirmidhi's own *gharib* note and narrator criticism alongside a later Hasan grading.
+
+Contemporary research leads include the AAP *Positive Reinforcement Through Rewards* page (last updated 6 November 2023; based on school-age guidance), the AAP 2026 clinical report on healthy mental and emotional development (including a 5–10 age section), UNICEF Asia Pacific's positive-parenting explainer (20 April 2026), a 20 January 2026 Hungarian first-grade learning-habits study, and a 2023 family-routines observational study. These sources have different populations, methods and applicability; none is a universal prescription or religious authority. The chart avoids public ranking, demerits, shame, sibling comparison, rewards for worship/sincerity, and withholding any essential need. It is to be phased out as the routine becomes familiar.
+
+All religious source entries remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat Hadith/fiqh review, child-development/educational review, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, educational or publication approval is implied.
+
+**Next C03 task:** Chapter 09 — *Education and Intellectual Development*. Re-open its exact outline and course/source/assessment/safeguarding documents before drafting.
