@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">اچھے ازدواجی برتاؤ کی عادتیں — Husband Habits Card</title>
+  <desc id="desc">An Urdu-first educational card with four habits: begin with a respectful greeting, show sincere appreciation and attention, listen carefully, and take shared household responsibility. A weekly check-in is shown as an optional adaptable habit, not a religious ritual. The card notes that these are examples of mutual respect, not a complete legal list or a requirement for unmarried learners to enact marital roles.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f4f2eb}.sheet{fill:#fff;stroke:#d5d0c4;stroke-width:2}.dark{fill:#203c37}
+      .title{font:700 36px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#fff}
+      .sub{font:18px 'Noto Sans Arabic',sans-serif;fill:#e5eee9}
+      .h{font:700 24px 'Noto Sans Arabic',sans-serif;fill:#203c37}
+      .t{font:19px 'Noto Sans Arabic',sans-serif;fill:#2c3933}
+      .small{font:15px 'Noto Sans Arabic',sans-serif;fill:#59675f}
+      .card{fill:#fbfaf6;stroke:#dcd7cc;stroke-width:1.5}
+      .circle{fill:#e2eee6;stroke:#a5bba9;stroke-width:1.5}
+      .n{font:700 21px sans-serif;fill:#203c37}
+      .note{fill:#f4efe3;stroke:#d9c8a6;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="900"/>
+  <rect class="sheet" x="26" y="24" width="1148" height="852" rx="20"/>
+  <rect class="dark" x="26" y="24" width="1148" height="128" rx="20"/>
+  <text class="title" x="1138" y="80" text-anchor="end">روزمرہ کی اچھی عادتیں</text>
+  <text class="sub" x="1138" y="120" text-anchor="end">احترام، توجہ، سننا اور باہمی تعاون</text>
+
+  <text class="h" x="1138" y="206" text-anchor="end">چھوٹے کام، باعزت تعلق</text>
+  <g>
+    <rect class="card" x="62" y="238" width="1076" height="100" rx="14"/>
+    <circle class="circle" cx="1080" cy="288" r="27"/>
+    <text class="n" x="1080" y="296" text-anchor="middle">1</text>
+    <text class="h" x="1030" y="278" text-anchor="end">سلام اور احترام سے آغاز</text>
+    <text class="t" x="1030" y="310" text-anchor="end">گھر آتے وقت سلام کریں، نرم لہجے میں بات کریں اور دوسرے کی موجودگی کو اہمیت دیں۔</text>
+
+    <rect class="card" x="62" y="354" width="1076" height="100" rx="14"/>
+    <circle class="circle" cx="1080" cy="404" r="27"/>
+    <text class="n" x="1080" y="412" text-anchor="middle">2</text>
+    <text class="h" x="1030" y="394" text-anchor="end">قدردانی اور چھوٹی توجہ</text>
+    <text class="t" x="1030" y="426" text-anchor="end">سچی تعریف، شکریہ یا مناسب چھوٹی توجہ؛ دکھاوا یا مہنگا تحفہ ضروری نہیں۔</text>
+
+    <rect class="card" x="62" y="470" width="1076" height="100" rx="14"/>
+    <circle class="circle" cx="1080" cy="520" r="27"/>
+    <text class="n" x="1080" y="528" text-anchor="middle">3</text>
+    <text class="h" x="1030" y="510" text-anchor="end">غور سے سننا</text>
+    <text class="t" x="1030" y="542" text-anchor="end">بات مکمل سنیں، تحقیر نہ کریں اور ضرورت ہو تو وضاحت مانگیں۔</text>
+
+    <rect class="card" x="62" y="586" width="1076" height="100" rx="14"/>
+    <circle class="circle" cx="1080" cy="636" r="27"/>
+    <text class="n" x="1080" y="644" text-anchor="middle">4</text>
+    <text class="h" x="1030" y="626" text-anchor="end">گھر کی ذمہ داری میں تعاون</text>
+    <text class="t" x="1030" y="658" text-anchor="end">باہمی اتفاق سے ایک کام سنبھالیں اور اسے مسلسل انجام دیں۔</text>
+  </g>
+
+  <rect class="note" x="62" y="710" width="1076" height="112" rx="14"/>
+  <text class="h" x="1100" y="750" text-anchor="end">ہفتہ وار حال احوال</text>
+  <text class="small" x="1100" y="780" text-anchor="end">ممکن ہو تو ہفتے میں ایک وقت گفتگو اور مشترکہ منصوبہ بندی کے لیے رکھیں۔ وقت اور طریقہ حالات کے مطابق بدل سکتا ہے۔</text>
+  <text class="small" x="600" y="856" text-anchor="middle">یہ تعلیمی مثالیں ہیں، نہ کہ نکاح کے تمام قانونی احکام یا نئی مذہبی عبادت۔</text>
+</svg>
