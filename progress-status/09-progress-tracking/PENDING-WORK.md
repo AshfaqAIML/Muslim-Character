@@ -1365,3 +1365,20 @@ Sunan Abi Dawud 4833 and Qur'an 43:67 are recorded as research locators, not ver
 All scholarly, Hadith/Tafsir, educational, family/parenting, substance-use/clinical, safeguarding, India/J&K service, Urdu/Arabic, editorial and SVG accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, medical, legal, safeguarding or publication approval is implied.
 
 **Next C05 task:** Chapter 08 — *Identity and Self-Respect*. Re-open its exact outline, B05 overlap, C05 architecture, source verification policy, editorial guide and safeguarding policy before drafting.
+
+
+### C05 — Chapter 08 initial editorial package committed — 20 December 2026
+
+Chapter 08 — *Identity and Self-Respect* — now has an initial five-file Urdu-first package on `main`: manuscript, separate teacher answer key, preliminary source register, Identity Worlds Diagram SVG and Strengths Discovery Sheet SVG. C05 initial drafting progress is **8/12 chapter packages and 16/24 planned SVG visuals**. Chapters 09–12 remain outline-only.
+
+The package follows the exact three-topic outline: (1) identity formation and the influence of home, school, community and online worlds; (2) Muslim identity as the central religious anchor while honouring lawful culture, diverse Muslim experiences and positive role models; and (3) genuine self-respect through awareness of curated online comparison, strengths discovery and constructive parental language. The practical application is a private, voluntary strengths-and-identity session with each teen.
+
+**Cross-course distinction:** B05 Chapter 01 owns the learner's personal identity statement; B05 Chapter 03 owns detailed learner-facing Ummah belonging; B05 Chapter 04 owns confidence/arrogance; B06 Chapter 06 owns self-respect and healthy boundaries. C05 Chapter 08 focuses on parental/educator support and does not duplicate those treatments. Chapter 09 retains detailed digital media/online risks; Chapter 10 retains broad emotional changes/family communication.
+
+**Source qualifications:** Qur'an 31:13–19 and 49:13 are research locators, not verified project citations. Arabic text and word-for-word translation are not reproduced. Selected Mushaf, approved Urdu translation, tafsir/context and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review remain pending. UNICEF and APA materials provide developmental, parenting and social-media context, not Islamic evidence or individual clinical advice. Identity exploration is not treated as a universal crisis or diagnosis; the manuscript acknowledges individual variation and the limitations of social-media research.
+
+**Safeguarding qualifications:** Learners are not asked to disclose private identity, family, religious, cultural or mental-health information. The strengths-and-identity session is optional/private; “discovery still in progress” is an acceptable response. Concerning or impairing distress requires an appropriate professional/safeguarding pathway, not teacher diagnosis.
+
+All scholarly/Tafsir, educational/developmental, family/parenting, mental-health, safeguarding, Urdu/Arabic, editorial and SVG accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, educational, safeguarding or publication approval is implied.
+
+**Next C05 task:** Chapter 09 — *Digital Media and Online Risks*. Re-open its exact approved outline, Chapter 08/10 boundaries, C05 architecture, source verification policy, editorial guide and safeguarding policy before drafting.
