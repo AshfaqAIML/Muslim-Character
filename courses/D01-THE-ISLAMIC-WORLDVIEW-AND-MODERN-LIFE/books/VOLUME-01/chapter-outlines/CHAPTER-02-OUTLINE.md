@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 2
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file editorial package committed — 20 December 2026; human review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial draft package committed — 20 December 2026.** This is not scholarly or publication approval. Religious sources remain UNVERIFIED until source collation and qualified human review.
 
 ## Chapter Purpose
 
@@ -87,14 +87,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
-## Future Chapter Development
+## Chapter Development Status — 20 December 2026
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Urdu-first manuscript: committed
+- Separate teacher answer key: committed
+- Preliminary source and verification register: committed; all entries UNVERIFIED
+- Two accessible editable SVG visuals: committed
+- Qur'an/tafsir and classical printed-source collation: pending
+- Qualified Sunni Hanafi/Ahl-e-Sunnat and specialist Sufi terminology review: pending
+- Academic philosophy, educational, editorial, safeguarding and accessibility review: pending
+- Publication: not approved; all publication gates remain open
 
 ## Editorial Notes
 
