@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 8
 - **Target Learner:** 16+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file editorial package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial educational manuscript and supporting package committed; source verification and specialist review pending.** Nothing on this page or in the package has been approved by qualified scholars; religious quotations remain research leads and must be verified before use.
 
 ## Chapter Purpose
 
@@ -89,12 +89,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial draft committed
+- Teacher answer key: Initial draft committed
+- Preliminary source register: Created; all entries UNVERIFIED
+- Two SVG visuals: Created; accessibility/production review pending
+- Source collation: Pending
+- Scholarly review: Pending
+- Educational and safeguarding review: Pending
+- Current local legal review: Pending where relevant
+- Urdu/Arabic proofreading and editorial review: Pending
+- Accessibility and publication: Pending
 
 ## Editorial Notes
 
@@ -102,3 +106,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Chapter 08 production record — 20 December 2026
+
+Chapter 08 — *Family Involvement and Cultural Practices* — has an initial five-file Urdu-first editorial package: detailed manuscript, separate teacher answer key, preliminary source register, Family Boundary Map SVG and Wedding Culture Audit Checklist SVG. It preserves the approved three-topic scope: the new home's standing (family honour, consultation without surrendering household responsibility, and balanced accountable leadership); evaluating culture (retaining lawful and beneficial custom, rejecting practices that violate rights, and auditing wedding culture); and in-law dynamics (respect with boundaries, taking the new household's legitimate rights seriously without erasing parents' rights, and de-escalating family conflict). The family-involvement agreement covers visits, finances and decision rights. Activities are optional and may use fictional cases. The manuscript does not issue individual fiqh or legal rulings and distinguishes custom, ethical guidance, Hanafi fiqh and local law. Mediation is not recommended as a default where coercion, threats or abuse make it unsafe. All source leads remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, Hadith (if selected), educational, safeguarding, current local legal, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly or publication approval is implied.
