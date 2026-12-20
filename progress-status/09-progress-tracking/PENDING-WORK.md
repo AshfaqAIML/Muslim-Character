@@ -1,3 +1,19 @@
+### C06 — Chapter 13 initial editorial package — 20 December 2026
+
+## Chapter 13 production record — 20 December 2026
+
+Chapter 13 — *Women, Leadership and Scholarly Contribution* — has an initial five-file Urdu-first editorial package committed under the proposed Volume II allocation: manuscript, separate teacher answer key, preliminary source register, Leadership Record Gallery SVG and Fair-Answer Framework SVG. C06 first-draft progress is **13/14 proposed course chapter packages** and **26/28 proposed SVG visuals**; Volume I remains **8/8 packages and 16/16 visuals**, and Volume II stands at **5/6 packages and 10/12 visuals**.
+
+The package follows the approved three-topic outline: (1) the leadership question — the Persia report, its context and the distinction between classical political-legal positions and contemporary scholarship; (2) leadership domains — women as scholars, muftias and teachers, as advisers and public contributors, as political rulers, and as business/institutional leaders; and (3) preparation today — leadership skills, mentorship, humility, service and accountability. The manuscript distinguishes imamat al-kubra, qada, ifta, teaching, advice and institutional/business leadership rather than treating them as one office. It presents Fatima al-Samarqandi, Shuhda al-Katiba, A'isha al-Ba'uniyya, Umm Salama, Razia Sultan and Shajar al-Durr as different kinds of examples, each requiring source checks.
+
+**Source qualifications:** Sahih al-Bukhari 4425 and 2731–2732, Qur'an 27:23–44, and selected classical Hanafi political/fiqh and biographical sources are research locators. The manuscript does not reproduce Arabic quotations or verbatim Urdu translations. Modern studies by Shahla Haeri, Mohammad Fadel, D. Fairchild Ruggles, Marlé Hammond and Th. Emil Homerin are academic leads, not fatwas or a substitute for Ahl-e-Sunnat Hanafi review. The Umm Salama account supports a counsel example; it does not establish that she formally signed or witnessed the Hudaybiyyah treaty. No named woman has yet been verified in the register as a formal witness or signatory to a named state treaty; that claim remains an open research task.
+
+All religious and historical entries remain **UNVERIFIED** pending selected printed-edition collation, exact primary-source review and qualified Sunni Hanafi/Ahl-e-Sunnat scholarly assessment. The qualified spectrum on the Persia report, judicial authority, ifta and modern political leadership requires specialist review. Educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No fatwa, legal ruling or publication approval is implied.
+
+**Next C06 task:** Chapter 14 — *Contemporary Questions Facing Muslim Women*. Re-open its exact outline and governing source, teaching, assessment and safeguarding documents before drafting.
+
+---
+
 ### C06 — Chapter 12 initial editorial package — 20 December 2026
 
 ## Chapter 12 production record — 20 December 2026
@@ -10,7 +26,7 @@ The package follows the approved three-topic outline: (1) modesty from the sourc
 
 The two original non-depictive SVGs include accessible title and description elements. Selected printed-source collation, Ahl-e-Sunnat Hanafi scholarly review, legal review, child safeguarding, educational, Urdu/Arabic, editorial and accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No religious, legal, safeguarding or publication approval is implied.
 
-**Next C06 task:** Chapter 13 — *Women, Leadership and Scholarly Contribution*. Re-open its exact outline and governing source, teaching, assessment and safeguarding documents before drafting.
+**Next C06 task:** Chapter 14 — *Contemporary Questions Facing Muslim Women*. Re-open its exact outline and governing source, teaching, assessment and safeguarding documents before drafting.
 
 ---
 
