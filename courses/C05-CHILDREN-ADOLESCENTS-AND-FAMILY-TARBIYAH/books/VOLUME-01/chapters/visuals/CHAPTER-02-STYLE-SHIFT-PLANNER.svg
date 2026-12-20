@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
+<title id="title">تربیتی انداز میں تبدیلی کا منصوبہ</title>
+<desc id="desc">چار والدینی اندازوں کا تعلیمی planner: Director چھوٹے بچے کے لیے محفوظ ڈھانچہ، Coach درمیانی بچپن کے لیے مشق اور feedback، Consultant نوجوان کے لیے گفتگو اور مشورہ، اور Partner بالغ اولاد کے لیے باہمی احترام۔ نچلے حصے میں موجودہ انداز، مطلوبہ تبدیلی اور اگلا قدم لکھنے کی جگہ ہے۔</desc>
+<defs><style>
+.bg{fill:#f8f9fc}.h{font-family:Arial,sans-serif;font-size:36px;font-weight:700;fill:#1b2940}.sub{font-family:Arial,sans-serif;font-size:20px;fill:#4c5a70}
+.card{fill:#fff;stroke:#536f8b;stroke-width:2}.t{font-family:Arial,sans-serif;font-size:24px;font-weight:700;fill:#20364d}.en{font-family:Arial,sans-serif;font-size:19px;font-weight:700;fill:#5d6a7b}.b{font-family:Arial,sans-serif;font-size:17px;fill:#41536a}
+.note{fill:#edf4fb;stroke:#476b8d;stroke-width:2}.nt{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#294d6b}.line{stroke:#a7b2bf;stroke-width:1.5}
+</style></defs>
+<rect class="bg" width="1400" height="980"/>
+<text class="h" x="700" y="60" text-anchor="middle">تربیتی انداز میں تبدیلی کا منصوبہ</text>
+<text class="sub" x="700" y="103" text-anchor="middle">ایک ہی انداز ہر عمر اور ہر فرد کے لیے کافی نہیں</text>
+
+<rect class="card" x="65" y="150" width="300" height="330" rx="22"/>
+<text class="t" x="215" y="202" text-anchor="middle">راستہ دکھانے والا</text>
+<text class="en" x="215" y="238" text-anchor="middle">Director</text>
+<text class="b" x="215" y="295" text-anchor="middle">محفوظ ڈھانچہ</text>
+<text class="b" x="215" y="335" text-anchor="middle">مختصر واضح ہدایات</text>
+<text class="b" x="215" y="375" text-anchor="middle">routine اور مثال</text>
+<text class="b" x="215" y="435" text-anchor="middle">ابتدائی برسوں میں زیادہ</text>
+
+<rect class="card" x="395" y="150" width="300" height="330" rx="22"/>
+<text class="t" x="545" y="202" text-anchor="middle">مربی / Coach</text>
+<text class="en" x="545" y="238" text-anchor="middle">Coach</text>
+<text class="b" x="545" y="295" text-anchor="middle">مشق اور feedback</text>
+<text class="b" x="545" y="335" text-anchor="middle">مہارت کی تعمیر</text>
+<text class="b" x="545" y="375" text-anchor="middle">غلطی سے سیکھنا</text>
+<text class="b" x="545" y="435" text-anchor="middle">درمیانی بچپن میں زیادہ</text>
+
+<rect class="card" x="725" y="150" width="300" height="330" rx="22"/>
+<text class="t" x="875" y="202" text-anchor="middle">مشیر</text>
+<text class="en" x="875" y="238" text-anchor="middle">Consultant</text>
+<text class="b" x="875" y="295" text-anchor="middle">سننا اور سوال کرنا</text>
+<text class="b" x="875" y="335" text-anchor="middle">متبادل اور نتائج</text>
+<text class="b" x="875" y="375" text-anchor="middle">مناسب حفاظتی حدود</text>
+<text class="b" x="875" y="435" text-anchor="middle">نوجوانی میں زیادہ</text>
+
+<rect class="card" x="1055" y="150" width="280" height="330" rx="22"/>
+<text class="t" x="1195" y="202" text-anchor="middle">شراکت دار</text>
+<text class="en" x="1195" y="238" text-anchor="middle">Partner</text>
+<text class="b" x="1195" y="295" text-anchor="middle">باہمی احترام</text>
+<text class="b" x="1195" y="335" text-anchor="middle">مشورہ اور رضامندی</text>
+<text class="b" x="1195" y="375" text-anchor="middle">بالغ خودمختاری</text>
+<text class="b" x="1195" y="435" text-anchor="middle">جوانی کی ابتدا میں زیادہ</text>
+
+<rect class="note" x="90" y="520" width="1220" height="90" rx="18"/>
+<text class="nt" x="700" y="560" text-anchor="middle">یہ مستقل کردار نہیں، ضرورت کے مطابق بدلنے والے تعلیمی استعارے ہیں</text>
+<text class="b" x="700" y="590" text-anchor="middle">حفاظت اور باہمی احترام ہر مرحلے میں برقرار رہتے ہیں</text>
+
+<rect class="card" x="90" y="650" width="1220" height="250" rx="20"/>
+<text class="t" x="700" y="695" text-anchor="middle">میرا مرحلہ وار جائزہ</text>
+<text class="b" x="180" y="745" text-anchor="start">بچے / فرضی کردار کا عمومی مرحلہ:</text>
+<path class="line" d="M520 750 H1230"/>
+<text class="b" x="180" y="790" text-anchor="start">میرا موجودہ غالب انداز:</text>
+<path class="line" d="M520 795 H1230"/>
+<text class="b" x="180" y="835" text-anchor="start">مطلوبہ تبدیلی:</text>
+<path class="line" d="M520 840 H1230"/>
+<text class="b" x="180" y="880" text-anchor="start">اگلا چھوٹا قدم:</text>
+<path class="line" d="M520 885 H1230"/>
+</svg>
