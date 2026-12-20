@@ -2,7 +2,7 @@
 
 **School C — The Muslim Family and Relationships** · Permanent course ID C05
 
-This is the C05 course architecture workspace. **Chapters 01–09 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and eighteen original accessible SVG visuals. Chapters 10–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
+This is the C05 course architecture workspace. **Chapters 01–10 now have initial five-file Urdu-first editorial packages**: manuscripts, separate teacher answer keys, preliminary source registers and twenty original accessible SVG visuals. Chapters 11–12 remain at outline stage. This is an unverified first draft; no scholarly, educational, safeguarding or publication approval is implied.
 
 ## Documents
 
@@ -17,8 +17,8 @@ This is the C05 course architecture workspace. **Chapters 01–09 now have initi
 - Core textbook: *Growing Up Muslim: Childhood, Adolescence and the Journey to Responsibility*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 13–25 for learner edition; parent edition 18+ · Prerequisites: B05 and B06
-- Status: **Initial drafting underway — Chapters 01–09/12 packages committed; review pending**
-- Initial drafting progress: **9/12 five-file chapter packages and 18/24 planned SVG visuals**
+- Status: **Initial drafting underway — Chapters 01–10/12 packages committed; review pending**
+- Initial drafting progress: **10/12 five-file chapter packages and 20/24 planned SVG visuals**
 
 ## How to write a chapter here
 
@@ -140,3 +140,24 @@ Chapter 09 follows the approved scope by naming content, contact and conduct ris
 Qur'an 49:6 remains UNVERIFIED pending selected Mushaf, approved Urdu translation, tafsir and qualified scholar review; no Arabic text is quoted. UNICEF, eSafety, WHO, Ofcom, UNESCO and UK Government sources are contextual online-safety, privacy, clinical, media-literacy or game-design references, not Islamic proof or Indian law. The National Cyber Crime Reporting Portal is recorded as an India reporting locator; 1930 is for financial cyber fraud and 112 for emergencies/police. Current service categories, gaming law/rules and institutional reporting duties require qualified review and recheck at publication.
 
 **C05 initial drafting progress:** 9/12 five-file chapter packages and 18/24 planned SVG visuals.
+
+
+## Chapter 10 initial package — 20 December 2026
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-10-EMOTIONAL-CHANGES-AND-FAMILY-COMMUNICATION.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Teen Storm Guide SVG](books/VOLUME-01/chapters/visuals/CHAPTER-10-TEEN-STORM-GUIDE.svg)
+- [Repair Routine Card SVG](books/VOLUME-01/chapters/visuals/CHAPTER-10-REPAIR-RITUAL-CARD.svg)
+
+The package preserves the approved three-topic outline: (1) emotional intensity, individual variation, withdrawal and parental calm; (2) side-by-side conversations, genuine interest and listening before advice; and (3) parent apology, an optional reconnect routine and the distinction between a useful pause and an urgent safety response. The practical task remains three low-pressure side-by-side conversations in the week. The routine is explicitly an ordinary optional family habit, not a prescribed act of worship or a fiqh ruling.
+
+**Cross-course boundaries:** C05 Chapter 04 retains puberty and religious-accountability detail; Chapter 08 retains identity and self-respect; Chapter 09 retains digital safety and online-risk reporting; Chapter 12 retains detailed safeguarding, abuse response and reporting. B06 owns the detailed learner-facing emotional-literacy, self-regulation, communication, conflict-resolution, resilience and mental-health literacy curricula. C05 Chapter 10 focuses on family/parent communication and parental modelling.
+
+**Developmental and mental-health qualifications:** Emotional change is not reduced to hormones, brain development or one age milestone. The manuscript recognises individual and contextual variation and avoids claims that young people are irrational or unable to make responsible decisions. Withdrawal and privacy are not automatically pathology or rejection. Persistent or impairing distress warrants qualified help; self-harm, suicidal thoughts, abuse or immediate danger require prompt safeguarding/emergency action. Tele-MANAS 14416 and MHA emergency 112 are listed as India service locators and must be rechecked before publication/use.
+
+**Safeguarding qualifications:** No student must disclose private family conflict, trauma or mental-health history. Ordinary disagreement may allow a pause and later conversation; abuse, coercion, threats, exploitation or unsafe power imbalance must not be handled through forced mediation, reconciliation, forgiveness or contact. Safety and appropriate independent support take priority.
+
+**Source qualifications:** Qur'an 17:23–24 and 31:13–19 are research leads only and remain UNVERIFIED pending selected printed Mushaf, approved Urdu translation, tafsir/context and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. General Hadith source areas remain unverified; no exact Hadith quotation, number or grading is claimed. UNICEF India, CDC, HHS, AAP, NIMH and MoHFW/MHA sources provide contemporary educational, health or service context, not Islamic proof or individual clinical advice.
+
+All scholarly, developmental/psychological, clinical, educational, family/parenting, safeguarding, India/J&K service/legal, Urdu/Arabic, editorial and SVG accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, educational, safeguarding or publication approval is implied.
