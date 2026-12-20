@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Conversation Outcome Guide</title>
+<desc id="desc">A three-level Urdu educational guide: green means clear and workable alignment, amber means further information or qualified advice is needed, and red means serious safety or rights concerns requiring safety-focused support. The colours are not a diagnosis or religious ruling.</desc>
+<rect width="1200" height="900" fill="#f7f4ee"/>
+<text x="600" y="68" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="700" fill="#26364a">گفتگو کے نتائج: اگلا قدم کیسے چنیں؟</text>
+<text x="600" y="112" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#536273">سبز، زرد اور سرخ اشارے — تعلیمی رہنمائی، فتویٰ یا تشخیص نہیں</text>
+<g font-family="sans-serif">
+<rect x="90" y="165" width="1020" height="180" rx="22" fill="#e5f2e8" stroke="#4d8b62" stroke-width="3"/>
+<circle cx="190" cy="255" r="52" fill="#4d8b62"/><path d="M165 255 l18 18 36 -42" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1030" y="215" text-anchor="end" font-size="30" font-weight="700" fill="#214d31">سبز — بات واضح اور قابلِ عمل</text>
+<text x="1030" y="258" text-anchor="end" font-size="20" fill="#244a32">دونوں کی ترجیحات سمجھی گئی ہیں؛ احترام کے ساتھ عملی منصوبہ بن سکتا ہے۔</text>
+<text x="1030" y="300" text-anchor="end" font-size="20" fill="#244a32">اگلا قدم: اتفاق شدہ باتیں لکھیں اور ضرورت پر دوبارہ جائزہ لیں۔</text>
+<rect x="90" y="375" width="1020" height="180" rx="22" fill="#fff2d8" stroke="#c28a28" stroke-width="3"/>
+<path d="M190 420 L245 510 H135 Z" fill="#c28a28"/><text x="190" y="490" text-anchor="middle" font-size="42" font-weight="700" fill="#ffffff">!</text>
+<text x="1030" y="425" text-anchor="end" font-size="30" font-weight="700" fill="#704b10">زرد — مزید وضاحت یا مشورہ درکار</text>
+<text x="1030" y="468" text-anchor="end" font-size="20" fill="#674b1e">اہم اختلاف، نامکمل معلومات یا ماہر سے مشورے کی ضرورت ہے۔</text>
+<text x="1030" y="510" text-anchor="end" font-size="20" fill="#674b1e">اگلا قدم: سوال واضح کریں، وقت لیں اور اہل مشورہ حاصل کریں۔</text>
+<rect x="90" y="585" width="1020" height="180" rx="22" fill="#f8e4e3" stroke="#ad4e4a" stroke-width="3"/>
+<path d="M160 635 L220 695 M220 635 L160 695" stroke="#ad4e4a" stroke-width="14" stroke-linecap="round"/>
+<text x="1030" y="635" text-anchor="end" font-size="30" font-weight="700" fill="#7c2926">سرخ — حفاظت یا بنیادی حقوق کا خطرہ</text>
+<text x="1030" y="678" text-anchor="end" font-size="20" fill="#6f302d">جبر، دھمکی، تشدد، استحصال یا خوف کو عام اختلاف نہ سمجھیں۔</text>
+<text x="1030" y="720" text-anchor="end" font-size="20" fill="#6f302d">اگلا قدم: حفاظت مقدم؛ مناسب قابلِ اعتماد اور پیشہ ورانہ مدد لیں۔</text>
+</g>
+<text x="600" y="820" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#26364a">مشترکہ مشاورت یا ثالثی وہاں مناسب نہیں جہاں خوف، جبر یا تشدد اسے غیر محفوظ بنائے۔</text>
+<text x="600" y="855" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#536273">رنگ اکیلے فیصلہ نہیں کرتے؛ ہر صورت کے حقائق اور حفاظت کو سمجھیں۔</text>
+</svg>
