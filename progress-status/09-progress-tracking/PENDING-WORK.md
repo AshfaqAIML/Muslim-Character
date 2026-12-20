@@ -1098,3 +1098,30 @@ Initial five-file Urdu-first package committed for *Shared Educational Responsib
 All Qur'anic, Hadith and classical entries remain **UNVERIFIED**. No fatwa, child-specific fiqh ruling, legal opinion, school endorsement, educational diagnosis, scholarly approval, safeguarding approval or publication clearance may be represented as completed without named human review.
 
 **Next C04 drafting task:** Chapter 08 — *Family Decision-Making*. Re-open its exact approved outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
+
+
+## C04 — Chapter 08 review and source-verification work — 20 December 2026
+
+Initial five-file Urdu-first package committed for *Family Decision-Making*. Before the chapter is treated as reviewed or published:
+
+- Collate Qur'an 42:38 against the selected printed Mushaf and approved Urdu translation. Check the full surrounding passage and selected tafsir; the verse describes qualities of believers and mutual consultation, but does not itself provide a complete household voting or governance code.
+- Collate Qur'an 3:159 with its surrounding verses and selected tafsir. Verify the historical/Prophetic context and the relation of leniency, pardon, seeking forgiveness, consultation and resolve. Do not make a stand-alone universal household procedure from a paraphrase.
+- Collate Qur'an 2:233 and selected tafsir. Preserve its specific nursing/weaning, parental consent and consultation context; do not generalise it to every family decision or treat it as a complete family governance rule.
+- Collate Qur'an 31:13–19, 17:23–24, 46:15 and 25:74 only where each is linked to a precise claim. Distinguish Luqman's reported speech from Allah's separate instruction to people in 31:14. Check context, approved Urdu translation and tafsir.
+- Collate Sahih al-Bukhari 7390 in the selected printed edition: exact Arabic wording, narrator, sanad/route, kitab/bab, numbering scheme, Urdu translation, grading evidence and relevant commentary. Preserve alternative numbering systems; do not invent or merge edition numbers. Keep the report as an Istikhara locator only; do not claim a dream is required or that Istikhara replaces consultation, facts or responsibility.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly review of shura, the limits of consultation, rights and obligations, the family application of 42:38/3:159/2:233 and the framing of Istikhara.
+- Review whether additional authentic Hadith on consultation is necessary. Do not add a narration from memory or cite a secondary book without tracing it to its primary source, wording, route and grading.
+- Verify all classical commentary leads (Tafsir Ibn Kathir, Ma'arif al-Qur'an, Khazain al-Irfan, Riyad al-Salihin, Ihya Ulum al-Din and any Hanafi work retained) against actual editions. Record author, editor/translator, publisher, printing, year, volume, page/section and exact use. Do not invent page numbers or scholars' quotations.
+- Obtain family-education/child-participation review of the maturity and impact model, children with disabilities or communication needs, varied family structures, single-parent/guardian homes and low-resource circumstances. Avoid a rigid age table.
+- Review the teaching that shura is not merely voting and cannot cancel personal rights, consent, privacy, safety or established religious duties. Do not convert “parents' tie-breaker” into a gender-exclusive or universal Hanafi/legal rule; have a qualified scholar review any specific fiqh claim.
+- Verify UNICEF's official CRC text (Article 12) and General Comment No. 12 (CRC/C/GC/12, 20 July 2009) against official documents. Record exact paragraphs/pages and explain that these are contextual educational/rights references, not Islamic primary sources or individual local legal advice.
+- Obtain current Indian/Jammu and Kashmir legal review before adding claims about guardianship, custody, parental consent, medical decisions or family-dispute mechanisms. The current draft gives no individual legal conclusion.
+- Obtain safeguarding review of the “trusted elder” and deadlock sections. A trusted adviser must be competent, impartial, safe, conflict-aware and respectful of confidentiality. Where violence, coercion, threats, exploitation or unsafe power imbalance exists, do not recommend joint mediation as the default; safety and independent help take priority.
+- Review all activities to ensure learners are not asked to disclose family conflict, abuse, finances, private communications or a child's sensitive information. No child should be made a mediator between parents or asked to choose a parent.
+- Review both SVGs for XML validity, Urdu/Arabic shaping, RTL, text hierarchy, contrast, title/description accessibility, print legibility and screen-reader order.
+- Complete Urdu/Arabic proofing, academic editing, educational assessment review and the final source-to-claim audit. Reflections remain private and are never graded for sincerity.
+- Preserve course boundaries: C04 Chapter 07 owns educational role-sharing/school partnership; C04 Chapter 09 owns detailed support for children through difficulties and professional referral; C04 Chapter 06 owns financial architecture; C03 owns the child's age/stage development pathway.
+
+All Qur'anic, Hadith and classical religious entries remain **UNVERIFIED**. No fatwa, custody/guardianship ruling, legal opinion, medical/psychological advice, mediation approval, scholarly approval, safeguarding approval or publication clearance may be represented as complete without named human review.
+
+**Next C04 drafting task:** Chapter 09 — *Supporting Children Through Difficulties*. Re-open its exact approved outline and all governing course, source, assessment, editorial and safeguarding documents before drafting.
