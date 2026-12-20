@@ -12,7 +12,7 @@
 | 02 | [The Status and Responsibilities of Mothers](CHAPTER-02-STATUS-AND-RESPONSIBILITIES-OF-MOTHERS.md) | 5 files | 2 |
 | 03 | [The Status and Responsibilities of Fathers](CHAPTER-03-STATUS-AND-RESPONSIBILITIES-OF-FATHERS.md) | 5 files | 2 |
 | 04 | [Maternal Care and Child Development](CHAPTER-04-MATERNAL-CARE-AND-CHILD-DEVELOPMENT.md) | 5 files | 2 |
-| 05 | [Fatherhood, Presence and Emotional Support](../chapter-outlines/CHAPTER-05-OUTLINE.md) | Planned | 0 |
+| 05 | [Fatherhood, Presence and Emotional Support](CHAPTER-05-FATHERHOOD-PRESENCE-AND-EMOTIONAL-SUPPORT.md) | 5 files | 2 |
 | 06 | [Financial Provision and Household Responsibility](../chapter-outlines/CHAPTER-06-OUTLINE.md) | Planned | 0 |
 | 07 | [Shared Educational Responsibility](../chapter-outlines/CHAPTER-07-OUTLINE.md) | Planned | 0 |
 | 08 | [Family Decision-Making](../chapter-outlines/CHAPTER-08-OUTLINE.md) | Planned | 0 |
@@ -20,6 +20,14 @@
 | 10 | [Parenting During Family Separation](../chapter-outlines/CHAPTER-10-OUTLINE.md) | Planned | 0 |
 | 11 | [Care for Elderly Parents](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Planned | 0 |
 | 12 | [Building a Compassionate Family Culture](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Planned | 0 |
+
+## Chapter 05 files
+
+- [Urdu-first manuscript](CHAPTER-05-FATHERHOOD-PRESENCE-AND-EMOTIONAL-SUPPORT.md)
+- [Separate teacher answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Father Presence Ladder SVG](visuals/CHAPTER-05-FATHER-PRESENCE-LADDER.svg)
+- [Bedtime Ritual Card SVG](visuals/CHAPTER-05-BEDTIME-RITUAL-CARD.svg)
 
 ## Chapter 04 files
 
@@ -55,9 +63,9 @@
 
 ## Progress
 
-- C04 overall: **4/12 initial chapter packages; 8/24 planned SVG visuals.**
-- Volume I: **4/12 initial chapter packages; 8/24 planned SVG visuals.**
-- Chapters 05–12 remain at outline stage.
+- C04 overall: **5/12 initial chapter packages; 10/24 planned SVG visuals.**
+- Volume I: **5/12 initial chapter packages; 10/24 planned SVG visuals.**
+- Chapters 06–12 remain at outline stage.
 - All religious entries remain **UNVERIFIED**. Selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review remain open.
 - Educational/family, child-rights/safeguarding, Urdu/Arabic proofreading, editorial, RTL/layout and SVG accessibility reviews remain open.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
@@ -88,4 +96,14 @@
 - The Qur'anic two-year nursing reference is distinct from WHO/UNICEF feeding guidance; no mother is shamed or coerced.
 - First-year milestones are observational prompts, not diagnostic tests. Postpartum mental-health screening/diagnosis belongs to trained health professionals.
 - NHM/WHO/UNICEF/AAP materials are health and educational references, not Islamic primary evidence or individual medical advice.
+
+
+
+### Chapter 05 scope notes
+
+- Bukhari 5997, Bukhari 6003, Tirmidhi 3872 and Abu Dawud 5217 are distinct hadith locators; grading and edition collation remain open.
+- The ten-minute daily father-child practice is a flexible educational prompt, not a developmental threshold. C03 Chapter 11's fifteen-minute listening task is a separate broader activity, not a competing minimum.
+- Affection must respect a child's bodily boundaries and preferences; direct eye contact is not compulsory for every child.
+- The bedtime ritual is an optional calming routine, not a prescribed religious ritual.
+- Apology means accepting responsibility for harmful adult conduct; do not demand immediate forgiveness or use apology to excuse repeated harm.
 
