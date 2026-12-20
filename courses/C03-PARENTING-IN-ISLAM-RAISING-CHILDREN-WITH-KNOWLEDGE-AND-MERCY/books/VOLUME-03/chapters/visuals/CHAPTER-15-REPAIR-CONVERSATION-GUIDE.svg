@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1500" viewBox="0 0 1500 1500" role="img" aria-labelledby="title desc" xml:lang="ur">
+ <title id="title">غلطی کے بعد والدین کی اصلاح اور تلافی — گفتگو گائیڈ</title>
+ <desc id="desc">چھ مراحل کا تعلیمی رہنما: توقف، عمل کا نام، ذمہ داری قبول، بچے کو سننا، مناسب تلافی، اور وقت کے ساتھ تبدیلی دکھانا۔ نیچے واضح کیا گیا ہے کہ بچے سے فوری معافی یا والدین کو تسلی دینے کا مطالبہ نہ کیا جائے۔</desc>
+ <rect width="1500" height="1500" fill="#F7F5EF"/>
+ <rect x="35" y="35" width="1430" height="1430" rx="30" fill="#FFFFFF" stroke="#D9D5CA" stroke-width="3"/>
+ <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl" text-anchor="middle">
+  <text x="750" y="112" font-size="48" font-weight="700" fill="#203B35">غلطی کے بعد اصلاح اور تلافی</text>
+  <text x="750" y="163" font-size="25" fill="#59665F">والدین کے لیے ایک پُرسکون گفتگو کا رہنما</text>
+ </g>
+ <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl">
+  <rect x="135" y="215" width="1230" height="125" rx="22" fill="#EAF1ED" stroke="#66877A" stroke-width="2.5"/>
+  <circle cx="1280" cy="277" r="31" fill="#315B4F"/><text x="1280" y="287" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="middle">۱</text>
+  <text x="1215" y="270" font-size="31" font-weight="700" fill="#203B35" text-anchor="end">توقف اور سکون</text>
+  <text x="1215" y="310" font-size="22" fill="#40554C" text-anchor="end">ضرورت ہو تو محفوظ وقفہ لیں؛ گفتگو دوبارہ کرنے کا وقت طے کریں۔</text>
+
+  <rect x="135" y="365" width="1230" height="125" rx="22" fill="#F5EFE5" stroke="#B28B56" stroke-width="2.5"/>
+  <circle cx="1280" cy="427" r="31" fill="#856239"/><text x="1280" y="437" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="middle">۲</text>
+  <text x="1215" y="420" font-size="31" font-weight="700" fill="#57452F" text-anchor="end">اپنے عمل کا نام لیں</text>
+  <text x="1215" y="460" font-size="22" fill="#5C4D3D" text-anchor="end">“میں نے تم سے اونچی آواز میں بات کی۔” — مخصوص عمل بتائیں۔</text>
+
+  <rect x="135" y="515" width="1230" height="125" rx="22" fill="#EEF0F7" stroke="#7A82A8" stroke-width="2.5"/>
+  <circle cx="1280" cy="577" r="31" fill="#4C5682"/><text x="1280" y="587" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="middle">۳</text>
+  <text x="1215" y="570" font-size="31" font-weight="700" fill="#303956" text-anchor="end">ذمہ داری قبول کریں</text>
+  <text x="1215" y="610" font-size="22" fill="#414A67" text-anchor="end">“یہ میرا غلط طریقہ تھا۔” — “تم نے مجبور کیا” جیسے بہانے نہ بنائیں۔</text>
+
+  <rect x="135" y="665" width="1230" height="125" rx="22" fill="#F3EBF0" stroke="#A47B92" stroke-width="2.5"/>
+  <circle cx="1280" cy="727" r="31" fill="#775168"/><text x="1280" y="737" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="middle">۴</text>
+  <text x="1215" y="720" font-size="31" font-weight="700" fill="#563E4E" text-anchor="end">بچے کو سنیں</text>
+  <text x="1215" y="760" font-size="22" fill="#624D5A" text-anchor="end">اس کا تجربہ سنیں؛ جواب یا جذبات پر بحث اور دباؤ نہ ڈالیں۔</text>
+
+  <rect x="135" y="815" width="1230" height="125" rx="22" fill="#F0F1EA" stroke="#89936F" stroke-width="2.5"/>
+  <circle cx="1280" cy="877" r="31" fill="#596541"/><text x="1280" y="887" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="middle">۵</text>
+  <text x="1215" y="870" font-size="31" font-weight="700" fill="#465033" text-anchor="end">مناسب تلافی کریں</text>
+  <text x="1215" y="910" font-size="22" fill="#566047" text-anchor="end">نقصان درست کریں؛ ضرورت ہو تو کسی محفوظ بالغ/ماہر سے مدد لیں۔</text>
+
+  <rect x="135" y="965" width="1230" height="125" rx="22" fill="#EAF0F2" stroke="#6F929B" stroke-width="2.5"/>
+  <circle cx="1280" cy="1027" r="31" fill="#2D5059"/><text x="1280" y="1037" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="middle">۶</text>
+  <text x="1215" y="1020" font-size="31" font-weight="700" fill="#2D5059" text-anchor="end">وقت کے ساتھ تبدیلی دکھائیں</text>
+  <text x="1215" y="1060" font-size="22" fill="#405C63" text-anchor="end">آئندہ اسی صورت حال میں نیا عمل اپنائیں؛ ضرورت پر دوبارہ اصلاح کریں۔</text>
+ </g>
+ <rect x="135" y="1130" width="1230" height="230" rx="22" fill="#203B35"/>
+ <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl">
+  <text x="1300" y="1180" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="end">یاد رکھنے کی چار باتیں</text>
+  <text x="1300" y="1225" font-size="22" fill="#EAF1ED" text-anchor="end">• بچے سے فوراً معافی یا “کوئی بات نہیں” کہنے کا مطالبہ نہ کریں۔</text>
+  <text x="1300" y="1268" font-size="22" fill="#EAF1ED" text-anchor="end">• بچے کو والدین کے احساسِ جرم کی تسلی دینے کا ذمہ دار نہ بنائیں۔</text>
+  <text x="1300" y="1311" font-size="22" fill="#EAF1ED" text-anchor="end">• معذرت ضروری حفاظتی حد یا بالغ کی جواب دہی ختم نہیں کرتی۔</text>
+  <text x="1300" y="1354" font-size="22" fill="#EAF1ED" text-anchor="end">• تشدد یا abuse ہو تو حفاظت اور مناسب مدد، گفتگو کی مشق سے پہلے ہے۔</text>
+ </g>
+ <text x="750" y="1415" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="18" fill="#68736D" text-anchor="middle" direction="rtl">C03 — Chapter 15 | تربیتی رہنما، قانونی یا نفسیاتی مشورہ نہیں</text>
+</svg>
