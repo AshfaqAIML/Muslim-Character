@@ -155,7 +155,7 @@
 
 ## Topic 03 — Legacy and contemporary teaching
 
-### HIST-C06-04-001 — Women's scholarship and the public record
+### HIST-C06-04-002 — Women's scholarship and the public record
 
 - **Research leads:** Muhammad Akram Nadwi, *Al-Muhaddithat*; Asma Sayeed, *Women and the Transmission of Religious Knowledge in Islam*; Sofia Rehman, *Gendering the Hadith Tradition*.
 - **Proposed use:** Context for women's contributions as transmitters, teachers and critical scholars.
