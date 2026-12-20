@@ -3,8 +3,7 @@
 **School C — The Muslim Family and Relationships** · Permanent course ID C07
 
 This C07 workspace contains the course architecture, volume specification and chapter
-outlines. **Chapters 01–12 now have initial five-file Urdu-first editorial packages**; the
-remaining chapter is not yet drafted. The package is an initial draft only:
+outlines. **Chapters 01–13 now have initial five-file Urdu-first editorial packages**. All chapter packages are initial drafts; source collation and scholarly, educational, safeguarding, language, editorial and accessibility reviews remain pending. The package is an initial draft only:
 source collation and scholarly, educational, safeguarding, language, editorial and
 accessibility reviews remain pending. Nothing is publication-approved.
 
@@ -63,12 +62,17 @@ accessibility reviews remain pending. Nothing is publication-approved.
 - [Chapter 12 source and verification register](books/VOLUME-01/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
 - [Chapter 12 visuals — Professional Ethics Charter Template and Leadership Tests Card](books/VOLUME-01/chapters/visuals/)
 
+- [Chapter 13 manuscript — Lifelong Learning and Spiritual Development](books/VOLUME-01/chapters/CHAPTER-13-LIFELONG-LEARNING-AND-SPIRITUAL-DEVELOPMENT.md)
+- [Chapter 13 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- [Chapter 13 source and verification register](books/VOLUME-01/chapters/source-registers/CHAPTER-13-SOURCE-REGISTER.md)
+- [Chapter 13 visuals — Five-Year Growth Plan Template and Legacy Project Starter](books/VOLUME-01/chapters/visuals/)
+
 ## Quick facts
 
 - Core textbook: *The Muslim Man: Faith, Character, Responsibility and Service*
 - Planned volumes: 1 · Planned chapters: 13
 - Target age: 13+ · Prerequisites: A02, B01 and B05
-- Status: **Chapters 01–12 initial packages committed — 12/13; source collation and reviews pending**
+- Status: **Chapters 01–13 initial packages committed — 13/13; source collation and reviews pending**
 
 ## How to write a chapter here
 
