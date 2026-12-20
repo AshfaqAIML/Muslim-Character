@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13+
 - **Prerequisites:** A02, B01 and B05
 - **Primary discipline:** Islamic male education and family ethics
-- **Course status:** Initial draft production — Chapters 01–10 initial packages committed; 10/13 chapters; review pending
+- **Course status:** Initial draft production — Chapters 01–11 initial packages committed; 11/13 chapters; review pending
 
 ## Course Description
 
@@ -51,9 +51,9 @@ allocation is a new editorial proposal (decision D-03).
 
 | Measure | Current status |
 |---|---:|
-| Initial Urdu-first chapter packages | 10/13 |
-| Original planned SVG visuals | 20/26 |
-| Source registers created | 10/13 |
+| Initial Urdu-first chapter packages | 11/13 |
+| Original planned SVG visuals | 22/26 |
+| Source registers created | 11/13 |
 | Human scholarly / educational / safeguarding / language / editorial reviews | Pending |
 | Publication approval | None |
 
@@ -79,6 +79,9 @@ allocation is a new editorial proposal (decision D-03).
 
 **Chapter 10 — Respect for Women and Human Dignity** has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Respect Code Card SVG and Bystander Intervention Scripts SVG. It follows the approved three-topic scope: men's own gaze and inner discipline (Qur'an 24:30 read with 24:31); respectful conduct in family, education and professional interactions, including compliments without objectification and acceptance of non-reciprocated boundaries; and safe collective response to harassment through bystander action and peer accountability. The manuscript distinguishes self-discipline from policing women's lives, rejects victim-blaming and treats women's dignity, agency and privacy as central. Its practical activity is an educational respect code which may be drafted for a fictional group; real-world outreach is not mandatory. Qur'anic and Hadith locators, POSH Act/POCSO legal locators and professional bystander guidance all remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi and Hadith review, current Indian legal review, educational/bystander-intervention review, safeguarding, Urdu/Arabic, editorial and SVG accessibility checks remain pending.
 
+
+
+**Chapter 11 — Brotherhood, Friendship and Community Service** now has an initial five-file Urdu-first package: manuscript, separate teacher answer key, preliminary source register, Brotherhood Rights Card SVG and Circle Starter Guide SVG. It follows the outline's three topics: the six rights of meeting, help at need and honest counsel; a voluntary weekly halaqah, activity fellowship and consent-based accountability pairing; and mosque service, safeguarded mentoring and emergency preparedness. The manuscript records the six-right wording at Sahih Muslim 2162b separately from the adjacent five-right wording at 2162a, and directs detailed adab study to B02. Weekly circles and accountability pairs are educational options, not new religious obligations. Mentoring involving minors remains institution-led and safeguarding-governed; non-trained learners are not assigned emergency rescue duties. All Qur'anic, Hadith, classical, legal, safeguarding and local training sources remain UNVERIFIED pending selected printed-source collation and qualified review. No review or publication approval is implied.
 
 ## Source and Reference Requirements
 
@@ -115,6 +118,8 @@ None documented.
 | C07 Chapter 06 | [C04 — Mothers, Fathers and Their Responsibilities](../C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/README.md) | Fatherhood, parental responsibility and family leadership | C04 is an advanced adult course for learners aged 18+ and treats shared motherhood and fatherhood; C07 is a 13+ introductory chapter in a course for men. | Preserve the outline's C04 cross-reference and signpost C04 for adult-level study; do not replace mutual parental responsibility with an exclusively paternal model. |
 | C07 Chapter 07 | [C04 — Mothers, Fathers and Their Responsibilities](../C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/README.md) | Family financial responsibilities and provision | C04 treats shared parental vocations and detailed adult family responsibilities; C07 introduces financial provision and earning ethics for learners aged 13+. | Preserve the C04 link for adult-level family financial duties; do not reduce either parent to a single financial role or imply that this chapter is a full maintenance ruling. |
 | C07 Chapter 07 | [D07 — Work, Wealth, Economics and Social Justice in Islam](../D07-WORK-WEALTH-ECONOMICS-AND-SOCIAL-JUSTICE-IN-ISLAM/README.md) | Halal livelihood, work, riba and financial ethics | D07 is the dedicated intermediate/advanced course for commercial jurisprudence, riba, Zakat and Islamic finance; C07 is an introductory character-and-responsibility chapter for ages 13+. | Keep C07 to general ethical orientation and refer detailed contracts, contemporary financial products and rulings to D07 and qualified Hanafi specialists. |
+
+| C07 Chapter 11 | [B02 — Adab: Manners, Etiquette and Islamic Social Conduct](../B02-ADAB-MANNERS-ETIQUETTE-AND-ISLAMIC-SOCIAL-CONDUCT/README.md) | The six rights of meeting and detailed social adab | B02 owns the fuller adab curriculum; C07 Chapter 11 is a 13+ introductory application to brotherhood and community service. | Summarise the six-right report accurately and refer detailed adab and fiqh treatment to B02; do not merge variant wordings or duplicate the B02 curriculum. |
 
 Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md](../../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md)
 
