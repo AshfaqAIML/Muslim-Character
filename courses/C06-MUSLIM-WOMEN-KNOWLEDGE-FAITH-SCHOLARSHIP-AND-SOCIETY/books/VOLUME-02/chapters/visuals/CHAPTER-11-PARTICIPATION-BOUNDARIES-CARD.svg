@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">شرکت اور ذمہ دار حدود — Participation Boundaries Card</title>
+  <desc id="desc">A three-part Urdu educational diagram covering mosque and community participation, respectful public voice, and careful fiqh-based consideration of shared public spaces. It distinguishes historical evidence from case-specific rulings.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f7f4"/><stop offset="1" stop-color="#e8eef4"/></linearGradient>
+    <style>
+      .h{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:38px;font-weight:700;fill:#173b36}
+      .sub{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:22px;fill:#52646a}
+      .ct{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:28px;font-weight:700;fill:#183d3a}
+      .tx{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:21px;fill:#263c42}
+      .sm{font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:18px;fill:#52646a}
+    </style>
+  </defs>
+  <rect width="1200" height="760" rx="30" fill="url(#bg)"/>
+  <text x="600" y="74" text-anchor="middle" class="h">سماجی شرکت: علم، وقار اور ذمہ داری</text>
+  <text x="600" y="116" text-anchor="middle" class="sub">تاریخی شواہد کو سمجھیں، حالات کا جائزہ لیں، اور اہلِ علم سے رہنمائی لیں</text>
+
+  <g transform="translate(55 165)">
+    <rect width="345" height="450" rx="24" fill="#ffffff" stroke="#b9cbc5" stroke-width="2"/>
+    <rect width="345" height="12" rx="6" fill="#4d887b"/>
+    <circle cx="172" cy="83" r="42" fill="#e5f1ec"/>
+    <path d="M145 90 Q172 45 199 90 V111 H145 Z M138 114 H206 M172 44 V28" fill="none" stroke="#326b60" stroke-width="5" stroke-linecap="round"/>
+    <text x="172" y="168" text-anchor="middle" class="ct">مسجد اور اجتماع</text>
+    <text x="172" y="220" text-anchor="middle" class="tx">
+      <tspan x="172" dy="0">نبوی دور کی روایات</tspan>
+      <tspan x="172" dy="38">خواتین کی شرکت کے شواہد</tspan>
+      <tspan x="172" dy="38">محفوظ اور مناسب سہولت</tspan>
+      <tspan x="172" dy="38">مقامی فقہی رہنمائی</tspan>
+    </text>
+    <text x="172" y="415" text-anchor="middle" class="sm">حدیث کا سیاق اور موجودہ حکم الگ جانچیں</text>
+  </g>
+
+  <g transform="translate(427 165)">
+    <rect width="345" height="450" rx="24" fill="#ffffff" stroke="#c8c8b2" stroke-width="2"/>
+    <rect width="345" height="12" rx="6" fill="#9b8b56"/>
+    <circle cx="172" cy="83" r="42" fill="#f4f0df"/>
+    <path d="M148 104 L148 70 L172 52 L196 70 L196 104 M158 85 H186 M158 97 H186" fill="none" stroke="#796b3e" stroke-width="5" stroke-linecap="round"/>
+    <text x="172" y="168" text-anchor="middle" class="ct">باوقار آواز</text>
+    <text x="172" y="220" text-anchor="middle" class="tx">
+      <tspan x="172" dy="0">سوال اور علم</tspan>
+      <tspan x="172" dy="38">مشورہ اور تحریری رائے</tspan>
+      <tspan x="172" dy="38">احترام اور درست معلومات</tspan>
+      <tspan x="172" dy="38">نجی حدود اور رضامندی</tspan>
+    </text>
+    <text x="172" y="415" text-anchor="middle" class="sm">کسی کو ذاتی بات بتانے پر مجبور نہ کریں</text>
+  </g>
+
+  <g transform="translate(799 165)">
+    <rect width="345" height="450" rx="24" fill="#ffffff" stroke="#c1c6d5" stroke-width="2"/>
+    <rect width="345" height="12" rx="6" fill="#687c9b"/>
+    <circle cx="172" cy="83" r="42" fill="#e9edf5"/>
+    <path d="M172 42 L205 57 V84 Q205 108 172 121 Q139 108 139 84 V57 Z" fill="none" stroke="#526989" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M155 82 L167 94 L190 70" fill="none" stroke="#526989" stroke-width="5" stroke-linecap="round"/>
+    <text x="172" y="168" text-anchor="middle" class="ct">مشترکہ عوامی جگہ</text>
+    <text x="172" y="220" text-anchor="middle" class="tx">
+      <tspan x="172" dy="0">فقہی اصول اور سیاق</tspan>
+      <tspan x="172" dy="38">خلوت، نظر اور حیا</tspan>
+      <tspan x="172" dy="38">ضرورت، نظم اور حفاظت</tspan>
+      <tspan x="172" dy="38">مستند اہلِ علم سے سوال</tspan>
+    </text>
+    <text x="172" y="415" text-anchor="middle" class="sm">نہ ہر صورت ایک جیسی، نہ بے قید اجازت</text>
+  </g>
+
+  <rect x="55" y="650" width="1090" height="58" rx="16" fill="#173b36"/>
+  <text x="600" y="687" text-anchor="middle" style="font-family:'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;font-size:22px;font-weight:700;fill:#ffffff">اصول: دلیل، وقار، حفاظت، ذمہ داری اور اہلِ علم کی رہنمائی</text>
+</svg>
