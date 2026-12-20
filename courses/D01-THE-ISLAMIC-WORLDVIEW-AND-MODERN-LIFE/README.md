@@ -2,10 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the D01 course architecture and manuscript workspace. Chapter 01 and Chapter 02 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -40,3 +37,14 @@ teaching material.
 3. Verify every religious source through the approved register before writing.
 4. Follow the textbook template and editorial style guide.
 5. Submit for educational, editorial and scholarly review — no self-approval.
+
+
+### Chapter 02 — The Islamic Understanding of Reality
+
+**Initial five-file editorial package committed on 20 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Reality Layers Diagram SVG and Worldview Comparison Chart SVG. All source entries remain UNVERIFIED. No Qur'anic or Hadith wording is quoted. Qualified Sunni Hanafi/Ahl-e-Sunnat theological review, specialist review of wahdat al-wujud terminology, academic philosophy review, Urdu proofreading, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+
+- [Chapter 02 manuscript](books/VOLUME-01/chapters/CHAPTER-02-THE-ISLAMIC-UNDERSTANDING-OF-REALITY.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Reality layers diagram](books/VOLUME-01/chapters/visuals/CHAPTER-02-REALITY-LAYERS-DIAGRAM.svg)
+- [Worldview comparison chart](books/VOLUME-01/chapters/visuals/CHAPTER-02-WORLDVIEW-COMPARISON-CHART.svg)
