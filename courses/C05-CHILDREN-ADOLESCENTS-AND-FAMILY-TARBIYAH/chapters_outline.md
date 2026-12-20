@@ -716,7 +716,7 @@ The manuscript preserves the approved topics and practical conversation. It dist
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — The Journey Through Childhood (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 13–25 for learner edition; parent edition 18+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file Urdu-first editorial package committed 20 December 2026; human review pending.
 
 **Educational purpose**
 
@@ -787,6 +787,17 @@ Why it belongs here: the chapter carries its part's purpose — faith, worship, 
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: B01 (Teaching character to children).
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+
+
+**Implementation files — 20 December 2026**
+
+- [Urdu-first manuscript](books/VOLUME-01/chapters/CHAPTER-07-FRIENDSHIPS-AND-PEER-PRESSURE.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Pressure Scenario Cards SVG](books/VOLUME-01/chapters/visuals/CHAPTER-07-PRESSURE-SCENARIO-CARDS.svg)
+- [Open-Door Agreement SVG](books/VOLUME-01/chapters/visuals/CHAPTER-07-OPEN-DOOR-AGREEMENT.svg)
+
+The initial package preserves all three topics and the three-script practical activity. It is parent/educator-facing and complements B05 Chapter 05 — *Friendship and Peer Pressure*. It does not label people by background; it evaluates influence through patterns of conduct and mutual respect. It teaches refusal, safe exit, code word, transport planning and a calm “no explosion” response, followed by proportionate accountability when safe. Sunan Abi Dawud 4833 and Qur'an 43:67 remain UNVERIFIED research locators. UNICEF parenting sources and the Government of India's 18 December 2026 PIB helpline reference are contextual, subject to relevant professional and pre-publication review. All human review and publication gates remain open.
 
 ---
 
