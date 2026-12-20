@@ -9,7 +9,7 @@
 - **Volume:** II
 - **Chapter Number:** 14
 - **Target Learner:** 13+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package committed — review pending
 
 **Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
@@ -90,12 +90,20 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Full manuscript: Initial Urdu-first editorial draft committed
+- Source collation: Preliminary source and referral register committed; exact source and current service verification pending
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
 - Publication: Not started
+
+## Chapter 14 package links
+
+- [Urdu-first manuscript](../chapters/CHAPTER-14-CONTEMPORARY-QUESTIONS-FACING-MUSLIM-WOMEN.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-14-ANSWER-KEY.md)
+- [Preliminary source and referral register](../chapters/source-registers/CHAPTER-14-SOURCE-REGISTER.md)
+- [Contemporary Questions Map SVG](../chapters/visuals/CHAPTER-14-CONTEMPORARY-QUESTIONS-MAP.svg)
+- [FAQ Curation Template SVG](../chapters/visuals/CHAPTER-14-FAQ-CURATION-TEMPLATE.svg)
 
 ## Editorial Notes
 
