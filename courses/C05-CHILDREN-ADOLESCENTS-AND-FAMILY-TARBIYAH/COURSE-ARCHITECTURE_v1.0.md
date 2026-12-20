@@ -1,6 +1,6 @@
 # C05 Course Architecture — v1.0
 
-**Status: planning architecture with initial Chapter 01–06 draft packages.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
+**Status: planning architecture with initial Chapter 01–07 draft packages.** This document organises the C05 course for manuscript commissioning. It creates no new permanent ID and implies no scholarly approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0.
 
 ## Course Identity
 
@@ -12,7 +12,7 @@
 - **Target age:** 13–25 for learner edition; parent edition 18+
 - **Prerequisites:** B05 and B06
 - **Primary discipline:** Youth Tarbiyah and developmental education
-- **Course status:** Initial drafting underway — Chapters 01–06 five-file Urdu-first packages committed; Chapters 07–12 remain outline-only; all human review gates open
+- **Course status:** Initial drafting underway — Chapters 01–07 five-file Urdu-first packages committed; Chapters 08–12 remain outline-only; all human review gates open
 
 ## Course Description
 
@@ -117,3 +117,8 @@ The [Chapter production index](books/VOLUME-01/chapters/README.md) records the i
 ## Chapter 06 implementation note — 20 December 2026
 
 The [Chapter production index](books/VOLUME-01/chapters/README.md) records the initial five-file package. The manuscript follows the approved topics: haya's beauty; bodily, household and digital privacy; and open discussion of relationships. It uses a reciprocal approach to modesty and gaze for boys and girls, distinguishes privacy from unsafe secrecy, and includes age-appropriate family conversation guidance. The “haya is beauty” heading is not presented as a Hadith wording. Sahih Muslim 35a and Qur'anic 24:30–31 and 24:58–59 are research locators only; exact printed-source, translation, tafsir and qualified scholarly checks remain open. Child Helpline 1098, emergency 112 and POCSO Section 19 are included as India-related referral/legal leads; the chapter is not an institutional safeguarding SOP or legal advice. It does not require personal disclosure or ask learners to investigate abuse. All scholarly, Hadith/Tafsir, safeguarding, India/J&K legal, educational, Urdu/Arabic, editorial and accessibility gates remain open.
+
+
+## Chapter 07 implementation note — 20 December 2026
+
+The [Chapter production index](books/VOLUME-01/chapters/README.md) records the initial five-file package. It preserves the companion-principle, refusal-training and parent-connection topics. C05's treatment is parent/educator-facing and complements B05 Chapter 05 — *Friendship and Peer Pressure*. The manuscript teaches a non-stigmatizing friendship audit, clear refusal, rehearsed safe exit, family code word, calm parent response, friend-family contact and positive hosting. It distinguishes the “no explosion rule” from a no-accountability policy. Sunan Abi Dawud 4833 and Qur'an 43:67 are research locators only and remain UNVERIFIED pending print, translation, grading/tafsir and qualified scholar review. UNICEF materials are educational context; PIB's 18 December 2026 release supports the current 14446 de-addiction helpline locator, subject to rechecking local services before publication. All scholarly, educational, clinical, safeguarding, Urdu/Arabic, editorial and accessibility gates remain open.
