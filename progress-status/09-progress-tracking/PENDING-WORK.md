@@ -1398,7 +1398,7 @@ The package preserves the exact three-topic outline: (1) online risks across con
 
 All religious/Tafsir, digital safety, educational, safeguarding, India/J&K legal, clinical/gaming, Urdu/Arabic, editorial and accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, educational, safeguarding or publication approval is implied.
 
-**Next C05 task:** Chapter 11 — *Preparing Young People for Adulthood*. Re-open its exact approved outline, C05 architecture, source verification policy, editorial guide and safeguarding policy before drafting.
+**Next C05 task:** Chapter 12 — *Safeguarding and Responding to Abuse*. Re-open its exact approved outline, C05 architecture, source verification policy, editorial guide and safeguarding policy before drafting.
 
 
 ### C05 — Chapter 10 initial editorial package committed — 20 December 2026
@@ -1418,3 +1418,22 @@ The package follows the approved three-topic structure: (1) emotional changes, i
 All scholarly, developmental/psychological, clinical, educational, safeguarding, India/J&K service/legal, Urdu/Arabic, editorial and accessibility review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, legal, educational, safeguarding or publication approval is implied.
 
 **Next C05 task:** Chapter 11 — *Preparing Young People for Adulthood*. Re-open its exact approved outline, C05 architecture, source verification policy, editorial guide and safeguarding policy before drafting.
+
+
+### C05 — Chapter 11 initial editorial package committed — 20 December 2026
+
+Chapter 11 — *Preparing Young People for Adulthood* — now has an initial five-file Urdu-first package on \`main\`: manuscript, separate teacher answer key, preliminary source register, Handover Timeline SVG and Life Skills Checklist SVG. C05 initial drafting progress is **11/12 chapter packages and 22/24 planned SVG visuals**. Chapter 12 remains at outline stage.
+
+The package follows the approved three-topic structure: (1) staged autonomy, supported decisions and the parent's changing role from coach to consultant; (2) practical money, cooking, laundry, administrative, health, safe repair and personal Islamic learning skills; and (3) an optional family celebration, personal du'a/gift and the principles for a young adult returning home. The practical application is the family's launch/recognition plan and an individualised life-skills checklist.
+
+**Cross-course boundaries:** C05 Chapter 03 owns the foundation of gradual responsibility and household tasks; Chapter 04 owns bulugh/taklif and detailed fiqh; Chapters 08–10 cover identity, digital safety and family communication; Chapter 12 retains detailed safeguarding. C04 Chapter 06 owns family financial architecture and parental financial responsibilities, while C05 Chapter 11 teaches a young person daily budgeting, basic banking safety and personal financial administration.
+
+**Developmental and accessibility qualifications:** Readiness is individual and skill-specific; there is no universal age for leaving home or single path to adulthood. The package recognises adult children who live with family, leave home, return home or require ongoing support. Skills and checklist tasks must be adapted for disability, health, access, language, safety and family resources; household skills are not assigned by rigid gender stereotypes.
+
+**Religious and safeguarding qualifications:** A coming-of-age celebration is optional family/cultural recognition, not a prescribed Islamic ritual or a marker of bulugh/taklif. No fixed blessing du'a or ceremony wording is claimed. Home-return expectations should be discussed mutually and preserve privacy, dignity, autonomy, fair contribution and safety. Coercion, abuse or unsafe living situations need safeguarding support, not forced mediation or reconciliation.
+
+**Source qualifications:** Qur'an 17:23–24, 31:13–19 and 66:6 remain UNVERIFIED research leads pending selected printed Mushaf, Urdu translation, tafsir/context and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review. General Hadith/classical source areas are research leads only. UNICEF, RBI, WHO, NHM, FSSAI, DigiLocker and MHA sources provide educational, financial-literacy, health, food-safety, administrative or emergency context, not Islamic proof or individual professional advice.
+
+All scholarly, educational/developmental, financial-literacy, health, food-safety, disability/accessibility, safeguarding, India/J&K legal/administrative, Urdu/Arabic, editorial and SVG accessibility reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical, financial, legal, educational, safeguarding or publication approval is implied.
+
+**Next C05 task:** Chapter 12 — *Safeguarding and Responding to Abuse*. Re-open its exact approved outline, C05 architecture, source verification policy, editorial guide and safeguarding policy before drafting.
