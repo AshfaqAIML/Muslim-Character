@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Mediation Pathway Diagram</title>
+<desc id="desc">Urdu-first decision path for marital disagreements: first assess safety; unsafe cases go to individual safety support, while safe and voluntary cases may proceed through suitable neutral mediators, hearing both sides, a clear agreement and follow-up.</desc>
+<rect width="1200" height="900" rx="30" fill="#f6f5ef"/>
+<text x="600" y="70" text-anchor="middle" font-size="42" font-family="Noto Sans Arabic, sans-serif" fill="#26384b">ثالثی کا محفوظ راستہ</text>
+<text x="600" y="112" text-anchor="middle" font-size="22" fill="#66717b">Mediation pathway · Only when safe and voluntary</text>
+<g font-family="Noto Sans Arabic, sans-serif" text-anchor="middle">
+<rect x="325" y="155" width="550" height="105" rx="20" fill="#e4e8f4" stroke="#7884aa" stroke-width="3"/>
+<text x="600" y="198" font-size="30" fill="#343e65">پہلا سوال</text><text x="600" y="235" font-size="23" fill="#343e65">کیا مشترکہ گفتگو محفوظ ہے؟</text>
+<path d="M600 260 V310 M600 310 H300 V360 M600 310 H900 V360" fill="none" stroke="#7b8c8c" stroke-width="5"/>
+<rect x="75" y="360" width="450" height="145" rx="20" fill="#f3dfdc" stroke="#a95e55" stroke-width="3"/>
+<text x="300" y="408" font-size="29" fill="#633832">نہیں / شک یا خوف</text><text x="300" y="449" font-size="23" fill="#633832">انفرادی حفاظت اور مدد</text><text x="300" y="481" font-size="18" fill="#633832">مشترکہ ثالثی پر اصرار نہ کریں</text>
+<rect x="675" y="360" width="450" height="145" rx="20" fill="#dcebe4" stroke="#648a76" stroke-width="3"/>
+<text x="900" y="408" font-size="29" fill="#254638">ہاں، اور دونوں رضامند</text><text x="900" y="449" font-size="23" fill="#254638">موزوں غیر جانب دار ثالث</text><text x="900" y="481" font-size="18" fill="#254638">حدود اور رازداری واضح کریں</text>
+<path d="M900 505 V550" stroke="#7b8c8c" stroke-width="5"/>
+<rect x="675" y="550" width="450" height="105" rx="18" fill="#e4e8f4" stroke="#7884aa" stroke-width="3"/>
+<text x="900" y="593" font-size="27" fill="#343e65">دونوں کی بات سنیں</text><text x="900" y="627" font-size="20" fill="#343e65">حقائق اور خدشات الگ کریں</text>
+<path d="M900 655 V690" stroke="#7b8c8c" stroke-width="5"/>
+<rect x="675" y="690" width="450" height="105" rx="18" fill="#f3e9d6" stroke="#b28a4c" stroke-width="3"/>
+<text x="900" y="733" font-size="27" fill="#694d25">واضح معاہدہ اور پیروی</text><text x="900" y="767" font-size="20" fill="#694d25">ذمہ دار، وقت، جائزے کی تاریخ</text>
+<text x="300" y="550" font-size="20" fill="#633832">C02 Chapter 11:</text><text x="300" y="580" font-size="20" fill="#633832">Abuse, Neglect & Protection</text>
+<text x="300" y="623" font-size="18" fill="#633832">انفرادی ماہر/محفوظ ادارے سے رابطہ</text>
+</g>
+<rect x="75" y="820" width="1050" height="48" rx="12" fill="#26384b"/>
+<text x="600" y="853" text-anchor="middle" font-size="21" font-family="Noto Sans Arabic, sans-serif" fill="#ffffff">ثالثی کا مقصد اصلاح ہے، کسی پر صلح یا معافی مسلط کرنا نہیں</text>
+</svg>
