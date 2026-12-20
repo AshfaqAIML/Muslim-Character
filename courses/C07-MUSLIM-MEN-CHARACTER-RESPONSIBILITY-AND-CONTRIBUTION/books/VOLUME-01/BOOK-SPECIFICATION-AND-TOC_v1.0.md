@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial draft production.** Chapters 01–02 have initial five-file Urdu-first packages; Chapters 03–13 remain outlines only. Source collation and all scholarly, educational, safeguarding, language, editorial and accessibility reviews remain pending. Nothing on this page is publication-approved.
+**Status: Initial draft production.** Chapters 01–03 have initial five-file Urdu-first packages; Chapters 04–13 remain outlines only. Source collation and all scholarly, educational, safeguarding, language, editorial and accessibility reviews remain pending. Nothing on this page is publication-approved.
 
 ## Book Identity
 
@@ -17,12 +17,12 @@
 
 | Measure | Current status |
 |---|---:|
-| Chapter packages | 2/13 |
-| Original SVG visuals | 4/26 |
-| Source registers | 2/13 |
+| Chapter packages | 3/13 |
+| Original SVG visuals | 6/26 |
+| Source registers | 3/13 |
 | Scholarly and other human reviews | Pending |
 
-Chapters 01–02 each have a manuscript, separate teacher answer key, preliminary source register and two original SVG visuals. Chapter 02 includes the Five Daily Anchors poster and Morning Routine Card. Chapter-to-volume assignment remains a proposal under D-03; this status update does not approve the allocation.
+Chapters 01–03 each have a manuscript, separate teacher answer key, preliminary source register and two original SVG visuals. Chapter 03 includes the Strength-Mercy Matrix and Service Opportunities List. Chapter-to-volume assignment remains a proposal under D-03; this status update does not approve the allocation.
 
 ## Purpose and Scope
 
