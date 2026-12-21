@@ -1,3 +1,28 @@
+### D03 — Chapter 06 initial Urdu-first package — 22 December 2026
+
+Chapter 06 — *Metaphysics and the Question of Existence* (مابعد الطبیعیات اور وجود کا سوال) — now has a four-file working package committed on main: learner manuscript, separate instructor answer key, preliminary source register and package README.
+
+**Package files**
+- [Learner manuscript](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapters/CHAPTER-06-METAPHYSICS-AND-EXISTENCE.md)
+- [Instructor answer key](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Package README](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapters/CHAPTER-06-README.md)
+
+**Outstanding work**
+1. Select the specific Avicennian or kalam proof treatment with qualified philosophy and kalam specialists.
+2. Collate exact printed primary texts; record selected editions, translations, sections/pages and relevant objections.
+3. Approve technical Urdu/Arabic terminology for māhiyyah, wujūd, wājib al-wujūd, mumkin al-wujūd, wājib bi-ghayrihi, basāṭah and tasalsul.
+4. Define the regress under discussion; distinguish temporal sequence from explanatory or essentially dependent series.
+5. Obtain qualified theological review of divine simplicity, tawḥīd, attributes and analogy limits.
+6. Decide whether “metaphysics as kalam's grammar” is retained, qualified or amended by the curriculum owner.
+7. **Do not create the two proposed SVG visuals yet.** The Chapter 06 dossier requires approval of the selected proof, terminology and theological framing first.
+8. Complete specialist, educational, editorial, Urdu/Arabic, safeguarding, accessibility and RTL reviews.
+9. Lock Qur'an and Hadith editions before any religious quotation. No Chapter 06 Qur'anic or Hadith wording is currently selected.
+
+**D03 count after Chapter 06:** 6/17 learner working drafts; 6 preliminary source registers; 6 instructor answer keys; 8 original educational SVG assets (Chapters 02–05); 11 chapters remain; 0 approved manuscripts. D-03, D-04 and D-06 remain open. Drafting authorisation is not scholarly or publication approval.
+
+---
+
 ### D03 — Chapter 05 initial Urdu-first package — 22 December 2026
 
 Chapter 05 — *Valid Arguments and Fallacies* (درست دلائل اور مغالطے) — now has an initial six-file package committed on `main`: Urdu-first learner manuscript, separate instructor answer key, preliminary source and verification register, package README, fallacy field guide SVG and media fallacy log SVG. All six package files were read back from GitHub after commit.
