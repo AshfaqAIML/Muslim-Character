@@ -1,3 +1,19 @@
+## 21 December 2026 — D01 Chapter 12: Living With an Islamic Worldview Today
+
+- Expanded the Urdu-first learner manuscript to 44,886 characters while preserving the official three-topic scope: assemble the six-part framework; apply it to a contemporary dilemma while respecting legitimate scholarly differences; and practise the examined life through annual review, intellectual companionship and a closing supplication.
+- Developed reality, purpose, knowledge, responsibility, freedom and identity as an integrated teaching synthesis. The chapter explicitly states that this is a D01 pedagogical framework, not a formal creed formula, direct scriptural quotation or substitute for specialist scholarship.
+- Expanded the fictional AI/synthetic-media case study. It distinguishes a file's provenance and integrity from the authenticity of the event depicted, the accuracy of a caption and the surrounding context. Learners are taught verification, restraint, correction and expert referral, not forensic identification.
+- Recorded technical research locators for NIST AI 100-4 (2024; page updated 2026), the C2PA Content Credentials Explainer, NeurIPS 2025 AIGIBench, UNESCO's Media and Information Literacy framework (updated 26 June 2026) and Stanford's Civic Online Reasoning research (19 April 2022). Technical limits and source scope are recorded; no detector is presented as conclusive.
+- Expanded the teacher answer key to 19,096 characters and the preliminary source/verification register to 20,840 characters. Added a dedicated expanded-draft pending-work checklist (12,204 characters).
+- Added an annual worldview review that is explicitly private and reflective, not a measure of faith, piety, mental health or personal worth. Expanded guidance on muhasabah, useful intellectual companionship, domain-specific expertise, books and online algorithms.
+- The original closing Urdu supplication is clearly labelled as authored course wording; it is not presented as Qur'an, Hadith or a prescribed transmitted formula.
+- Redesigned two original non-depictive SVGs: Six-Question Worldview Learning Framework and Contemporary Decision Analysis and Review Worksheet. Title, description and ARIA metadata are present; browser and print rendering inspection remains pending.
+- All religious references remain UNVERIFIED pending selected printed Mushaf, Urdu translation, tafsir, Hadith and classical-source collation; qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly review, technical, educational, safeguarding, privacy, accessibility, Urdu/Arabic and editorial checks remain open.
+- Updated the Chapter 12 outline, D01 README, course architecture, book specification, central course directory and changelog. D01 progress is now Chapters 01–12 expanded.
+- This is an expanded first educational draft, not a fatwa, legal opinion, forensic report, psychological assessment, scholarly approval or publication clearance.
+
+---
+
 ## 21 December 2026 — D01 Chapter 11: Identity and the Muslim Ummah
 
 - Expanded the Urdu-first learner manuscript to 43,178 characters while preserving the official three-topic scope: layered identity and the Ummah; civic citizenship and solidarity in the nation-state and diaspora age; and local contribution in response to wider needs.
