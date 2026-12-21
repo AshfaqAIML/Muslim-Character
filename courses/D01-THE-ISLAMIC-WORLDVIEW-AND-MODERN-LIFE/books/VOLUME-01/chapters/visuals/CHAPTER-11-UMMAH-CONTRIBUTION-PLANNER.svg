@@ -1,24 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
-<title id="title">From a global concern to a local contribution</title>
-<desc id="desc">A five-step worksheet asks learners to identify a need, verify it, connect it locally, choose a safe action within their skills, and review the result.</desc>
-<rect width="1200" height="820" fill="#f7f5ef"/>
-<text x="600" y="68" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172b3a">FROM CONCERN TO CONTRIBUTION</text>
-<text x="600" y="108" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#405665">A practical planner for responsible Ummah service</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">From Ummah concern to a safe local contribution</title>
+<desc id="desc">A six-stage planning worksheet guides learners to define a need, verify evidence, consult affected people, match skills and partners, plan a safe action, and review results. A footer highlights consent, privacy, safeguarding, transparency and learning.</desc>
+<rect width="1200" height="900" fill="#f7f5ef"/>
+<text x="600" y="62" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172b3a">FROM CONCERN TO CONTRIBUTION</text>
+<text x="600" y="101" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#405665">A six-stage planner for a realistic, respectful and reviewable local response</text>
 <g font-family="Arial,sans-serif">
-<rect x="105" y="155" width="990" height="105" rx="18" fill="#e4eee9" stroke="#315b50" stroke-width="3"/>
-<text x="145" y="195" font-size="23" font-weight="700" fill="#21483e">1 · IDENTIFY A NEED</text>
-<text x="145" y="230" font-size="18" fill="#334955">What problem matters? Who is affected? ______________________________</text>
-<rect x="105" y="285" width="990" height="105" rx="18" fill="#dce8f1" stroke="#446b88" stroke-width="3"/>
-<text x="145" y="325" font-size="23" font-weight="700" fill="#244c68">2 · VERIFY THE INFORMATION</text>
-<text x="145" y="360" font-size="18" fill="#334955">Which reliable source confirms it? What remains uncertain? ______________</text>
-<rect x="105" y="415" width="990" height="105" rx="18" fill="#f5e8c9" stroke="#98733b" stroke-width="3"/>
-<text x="145" y="455" font-size="23" font-weight="700" fill="#684c20">3 · FIND A LOCAL CONNECTION</text>
-<text x="145" y="490" font-size="18" fill="#334955">Where can a small, useful response begin near me? _____________________</text>
-<rect x="105" y="545" width="990" height="105" rx="18" fill="#f2d9d3" stroke="#9a5748" stroke-width="3"/>
-<text x="145" y="585" font-size="23" font-weight="700" fill="#713e34">4 · PLAN A SAFE ACTION</text>
-<text x="145" y="620" font-size="18" fill="#334955">My skill · partner · time limit · consent and privacy checks: ______________</text>
-<rect x="105" y="675" width="990" height="105" rx="18" fill="#e9e3f2" stroke="#665187" stroke-width="3"/>
-<text x="145" y="715" font-size="23" font-weight="700" fill="#493866">5 · REVIEW AND IMPROVE</text>
-<text x="145" y="750" font-size="18" fill="#334955">What changed? What did I learn? What is the next responsible step? ______</text>
+<rect x="85" y="145" width="490" height="150" rx="20" fill="#e4eee9" stroke="#315b50" stroke-width="3"/>
+<circle cx="133" cy="190" r="28" fill="#315b50"/>
+<text x="133" y="199" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">1</text>
+<text x="180" y="188" font-size="25" font-weight="700" fill="#21483e">DEFINE THE NEED</text>
+<text x="120" y="235" font-size="18" fill="#334955">What specific problem is present?</text>
+<text x="120" y="266" font-size="17" fill="#334955">Who is affected? What is not yet known?</text>
+<rect x="625" y="145" width="490" height="150" rx="20" fill="#dce8f1" stroke="#446b88" stroke-width="3"/>
+<circle cx="673" cy="190" r="28" fill="#446b88"/>
+<text x="673" y="199" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">2</text>
+<text x="720" y="188" font-size="25" font-weight="700" fill="#244c68">VERIFY THE EVIDENCE</text>
+<text x="660" y="235" font-size="18" fill="#334955">Check the original source, date and place.</text>
+<text x="660" y="266" font-size="17" fill="#334955">What is confirmed, disputed or unknown?</text>
+<path d="M575 220 L625 220" stroke="#71838c" stroke-width="4"/>
+<rect x="85" y="335" width="490" height="150" rx="20" fill="#f5e8c9" stroke="#98733b" stroke-width="3"/>
+<circle cx="133" cy="380" r="28" fill="#98733b"/>
+<text x="133" y="389" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">3</text>
+<text x="180" y="378" font-size="25" font-weight="700" fill="#684c20">LISTEN AND CONSULT</text>
+<text x="120" y="425" font-size="18" fill="#334955">Ask affected people or a trusted expert.</text>
+<text x="120" y="456" font-size="17" fill="#334955">Respect choice, consent and privacy.</text>
+<rect x="625" y="335" width="490" height="150" rx="20" fill="#efe4ed" stroke="#795776" stroke-width="3"/>
+<circle cx="673" cy="380" r="28" fill="#795776"/>
+<text x="673" y="389" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">4</text>
+<text x="720" y="378" font-size="25" font-weight="700" fill="#65415f">MATCH SKILLS AND PARTNERS</text>
+<text x="660" y="425" font-size="18" fill="#334955">What can the team safely do?</text>
+<text x="660" y="456" font-size="17" fill="#334955">What training or supervision is needed?</text>
+<path d="M575 410 L625 410" stroke="#71838c" stroke-width="4"/>
+<rect x="85" y="525" width="490" height="150" rx="20" fill="#e8e9f4" stroke="#5d638e" stroke-width="3"/>
+<circle cx="133" cy="570" r="28" fill="#5d638e"/>
+<text x="133" y="579" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">5</text>
+<text x="180" y="568" font-size="25" font-weight="700" fill="#41486f">PLAN A SAFE ACTION</text>
+<text x="120" y="615" font-size="18" fill="#334955">Set a small goal, timeline and roles.</text>
+<text x="120" y="646" font-size="17" fill="#334955">Check permission, safeguarding and cost.</text>
+<rect x="625" y="525" width="490" height="150" rx="20" fill="#e9e2d9" stroke="#806a55" stroke-width="3"/>
+<circle cx="673" cy="570" r="28" fill="#806a55"/>
+<text x="673" y="579" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">6</text>
+<text x="720" y="568" font-size="25" font-weight="700" fill="#5d4a38">REVIEW AND IMPROVE</text>
+<text x="660" y="615" font-size="18" fill="#334955">What changed? What did participants say?</text>
+<text x="660" y="646" font-size="17" fill="#334955">What remains uncertain or should change?</text>
+<path d="M575 600 L625 600" stroke="#71838c" stroke-width="4"/>
+<rect x="115" y="725" width="970" height="105" rx="18" fill="#173b47"/>
+<text x="600" y="766" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">PROTECT DIGNITY AT EVERY STAGE</text>
+<text x="600" y="801" text-anchor="middle" font-size="19" fill="#e8f0f2">CONSENT · PRIVACY · SAFEGUARDING · TRANSPARENCY · LEARNING</text>
 </g>
 </svg>
