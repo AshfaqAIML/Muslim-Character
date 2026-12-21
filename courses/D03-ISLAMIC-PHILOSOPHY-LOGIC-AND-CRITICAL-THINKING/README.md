@@ -6,7 +6,7 @@
 
 **Pre-drafting preparation started; no learner manuscript or teacher answer key exists.**
 
-The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–03 now each have a pre-drafting research and specialist-review dossier.
+The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–04 now each have a pre-drafting research and specialist-review dossier.
 
 Manuscript drafting is **BLOCKED / NOT AUTHORISED** until the course's own D-06 requirement is met: qualified philosophy and kalam specialists must review the blueprint before manuscript writing. The chapter-to-volume allocation (D-03) and parts grouping (D-04) also remain curriculum-owner decisions. All three dossiers are stored under the proposed Volume I workspace; that volume assignment remains provisional while D-03 is open.
 
@@ -25,6 +25,8 @@ No content in this workspace is represented as scholarly approved, educationally
 - [Chapter 02 pre-drafting research and review dossier](books/VOLUME-01/research-dossiers/CHAPTER-02-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
 - [Chapter 03 — Reason, Revelation and Experience outline](books/VOLUME-01/chapter-outlines/CHAPTER-03-OUTLINE.md)
 - [Chapter 03 pre-drafting research and review dossier](books/VOLUME-01/research-dossiers/CHAPTER-03-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
+- [Chapter 04 — Introduction to Logic outline](books/VOLUME-01/chapter-outlines/CHAPTER-04-OUTLINE.md)
+- [Chapter 04 pre-drafting research and review dossier](books/VOLUME-01/research-dossiers/CHAPTER-04-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
 
 ## Quick facts
 
