@@ -1,28 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
-<title id="title">My personal modernity charter worksheet</title>
-<desc id="desc">A blank three-column worksheet for choices to adopt, adapt or refuse. Each column includes space for a choice, reason, likely effect and practical step. A footer reminds learners to mark uncertain matters for further research and that this is not a fatwa.</desc>
-<rect width="1200" height="820" fill="#fbfaf6"/>
-<text x="600" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#19344d">MY PERSONAL MODERNITY CHARTER</text>
-<text x="600" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#475569">Choose thoughtfully · give a reason · take one practical step</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1120" viewBox="0 0 1500 1120" role="img" aria-labelledby="title desc">
+<title id="title">Personal modernity charter worksheet: adopt, adapt, refuse and research</title>
+<desc id="desc">A printable personal worksheet with three main columns for Adopt, Adapt and Refuse. Each asks for a choice, a reason, a likely benefit or risk and a practical safeguard. A separate box below says uncertain religious or legal issues should be marked further research needed and referred to qualified experts. Private disclosure is not required.</desc>
+<rect width="1500" height="1120" fill="#ffffff"/>
+<text x="750" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#172554">My Personal Modernity Charter</text>
+<text x="750" y="102" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#475569">Choose thoughtfully • explain why • protect rights • review the result</text>
+<text x="90" y="154" font-family="Arial,sans-serif" font-size="18" fill="#334155">Topic / example (optional): ______________________________</text>
+<text x="970" y="154" font-family="Arial,sans-serif" font-size="18" fill="#334155">Date: __________________</text>
 <g>
-<rect x="45" y="135" width="350" height="575" rx="20" fill="#e4efe6" stroke="#4e795b" stroke-width="3"/>
-<rect x="425" y="135" width="350" height="575" rx="20" fill="#e7edf3" stroke="#526d86" stroke-width="3"/>
-<rect x="805" y="135" width="350" height="575" rx="20" fill="#f1e8df" stroke="#98704b" stroke-width="3"/>
+<rect x="55" y="195" width="440" height="680" rx="22" fill="#e5f0e7" stroke="#4b7958" stroke-width="3"/>
+<rect x="530" y="195" width="440" height="680" rx="22" fill="#e7edf4" stroke="#56728d" stroke-width="3"/>
+<rect x="1005" y="195" width="440" height="680" rx="22" fill="#f4e9df" stroke="#986f4f" stroke-width="3"/>
 </g>
 <g font-family="Arial,sans-serif" text-anchor="middle" font-weight="700">
-<text x="220" y="185" font-size="30" fill="#28533a">ADOPT</text><text x="600" y="185" font-size="30" fill="#294b68">ADAPT</text><text x="980" y="185" font-size="30" fill="#68472d">REFUSE</text>
-<text x="220" y="218" font-size="17" fill="#385b43">Useful and ethically sound</text><text x="600" y="218" font-size="17" fill="#405a70">Useful with clear limits</text><text x="980" y="218" font-size="17" fill="#70543c">Harmful or ethically unsound</text>
+<text x="275" y="250" font-size="33" fill="#28543a">ADOPT</text><text x="275" y="284" font-size="18" fill="#385f47">Useful and ethically sound</text>
+<text x="750" y="250" font-size="33" fill="#294e6b">ADAPT</text><text x="750" y="284" font-size="18" fill="#405f7a">Useful with safeguards or limits</text>
+<text x="1225" y="250" font-size="33" fill="#704b30">REFUSE</text><text x="1225" y="284" font-size="18" fill="#78583f">Clearly harmful or unjust</text>
 </g>
-<g font-family="Arial,sans-serif" font-size="18" fill="#334155">
-<text x="70" y="270">Choice:</text><text x="70" y="385">Reason:</text><text x="70" y="500">Likely effect:</text><text x="70" y="615">My next step:</text>
-<text x="450" y="270">Choice:</text><text x="450" y="385">Reason:</text><text x="450" y="500">Likely effect:</text><text x="450" y="615">My next step:</text>
-<text x="830" y="270">Choice:</text><text x="830" y="385">Reason:</text><text x="830" y="500">Likely effect:</text><text x="830" y="615">My next step:</text>
+<g font-family="Arial,sans-serif" font-size="20" fill="#334155">
+<text x="85" y="350">My choice:</text><text x="85" y="485">Reason:</text><text x="85" y="620">Benefit / risk:</text><text x="85" y="755">Practical safeguard:</text>
+<text x="560" y="350">My choice:</text><text x="560" y="485">Reason:</text><text x="560" y="620">Benefit / risk:</text><text x="560" y="755">Practical safeguard:</text>
+<text x="1035" y="350">My choice:</text><text x="1035" y="485">Reason:</text><text x="1035" y="620">Benefit / risk:</text><text x="1035" y="755">Practical safeguard:</text>
 </g>
 <g stroke="#aab7c3" stroke-width="2" fill="none">
-<path d="M70 330 H370 M70 445 H370 M70 560 H370 M70 675 H370"/>
-<path d="M450 330 H750 M450 445 H750 M450 560 H750 M450 675 H750"/>
-<path d="M830 330 H1130 M830 445 H1130 M830 560 H1130 M830 675 H1130"/>
+<path d="M85 415 H465 M85 550 H465 M85 685 H465 M85 820 H465"/>
+<path d="M560 415 H940 M560 550 H940 M560 685 H940 M560 820 H940"/>
+<path d="M1035 415 H1415 M1035 550 H1415 M1035 685 H1415 M1035 820 H1415"/>
 </g>
-<rect x="90" y="735" width="1020" height="55" rx="12" fill="#e9e6dc" stroke="#9a8b6c" stroke-width="1.5"/>
-<text x="600" y="769" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#514631">Unsure? Write “further research needed.” This reflection is not a fatwa or legal document.</text>
+<rect x="55" y="915" width="1390" height="135" rx="18" fill="#fff4cf" stroke="#ad7c27" stroke-width="2.5"/>
+<text x="85" y="955" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#704d16">Unsure? Mark “Further research needed”.</text>
+<text x="85" y="991" font-family="Arial,sans-serif" font-size="18" fill="#704d16">Do not invent a religious or legal ruling. Check reliable evidence and ask a qualified expert where appropriate.</text>
+<text x="85" y="1025" font-family="Arial,sans-serif" font-size="17" fill="#704d16">This reflection is not a fatwa or legal document. You do not need to disclose private beliefs, family matters or finances.</text>
 </svg>
