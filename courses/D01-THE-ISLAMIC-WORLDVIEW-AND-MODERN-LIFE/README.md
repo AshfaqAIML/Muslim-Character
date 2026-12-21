@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapters 01–11 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–12 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -49,6 +49,20 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–11 n
 - [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
 - [Two gifts, one Giver diagram](books/VOLUME-01/chapters/visuals/CHAPTER-05-TWO-GIFTS-ONE-GIVER.svg)
 - [Reason and revelation response map](books/VOLUME-01/chapters/visuals/CHAPTER-05-REASON-AND-REVELATION-RESPONSE-MAP.svg)
+
+### Chapter 12 — Living With an Islamic Worldview Today
+
+**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Six-Part Worldview Framework SVG and Contemporary Decision Worksheet SVG. It follows the approved three-topic outline: (1) assemble the six-part framework—reality, purpose, knowledge, responsibility, freedom and identity—and express it in daily and weekly life; (2) work through a contemporary case, respect legitimate scholarly differences and write a reasoned decision; and (3) practise annual worldview review, choose beneficial scholarly companionship and close the course with a clearly identified original Urdu supplication.
+
+The case study is explicitly hypothetical and concerns a potentially AI-generated viral claim. It teaches verification, restraint, correction and referral to technical expertise; it does not claim that detection tools can conclusively authenticate all media. The six-part framework is identified as a pedagogical synthesis of the course, not a formal creed formula or direct scriptural quotation. The closing Urdu supplication is original course wording, not a transmitted Qur'anic or Prophetic text.
+
+No Qur'anic or Hadith wording is quoted. Course-level Qur'anic locators 2:30, 2:143, 4:135, 16:90, 17:70, 49:13, 51:56 and 67:2 remain UNVERIFIED. Hadith source areas in Sahih al-Bukhari and Sahih Muslim require exact report, edition-specific numbering, wording and commentary verification. Classical works are research directions only, not verified citations. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly review, printed-source collation, specialist Hadith verification, AI/media technical review, Urdu/Arabic proofreading, educational, safeguarding, editorial and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+
+- [Chapter 12 manuscript](books/VOLUME-01/chapters/CHAPTER-12-LIVING-WITH-AN-ISLAMIC-WORLDVIEW-TODAY.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Six-part worldview framework](books/VOLUME-01/chapters/visuals/CHAPTER-12-SIX-PART-WORLDVIEW-FRAMEWORK.svg)
+- [Contemporary decision worksheet](books/VOLUME-01/chapters/visuals/CHAPTER-12-CONTEMPORARY-DECISION-WORKSHEET.svg)
 
 ### Chapter 11 — Identity and the Muslim Ummah
 
