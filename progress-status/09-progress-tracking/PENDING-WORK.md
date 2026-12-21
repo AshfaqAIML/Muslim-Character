@@ -2247,3 +2247,43 @@ All research-register entries remain UNVERIFIED leads. Research overviews and en
 **Next authorised work:** obtain D-03/D-04 decisions and complete D-06 specialist review. Finalise the historical period, translation examples, method comparison cases, terminology and adopted Sunni framing. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. No scholarly approval or publication clearance is implied.
 
 **Status:** Pre-drafting preparation only.
+
+## D03 — Chapter 11 — Al-Kindi, Al-Farabi and Ibn Sina
+
+**Current state (21 December 2026):** The Chapter 11 pre-drafting research and specialist-review dossier is committed in the proposed Volume II workspace. Chapters 01–11 now have dossiers. No learner manuscript, teacher answer key or final teaching visuals have been created. D03 manuscript progress remains **0/17**. D-03 is still open, so the Volume II location is provisional.
+
+**Dossier:** [Chapter 11 — Al-Kindi, Al-Farabi and Ibn Sina pre-drafting research and review dossier](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-02/research-dossiers/CHAPTER-11-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md).
+
+**Specific conceptual and editorial issues:**
+- Treat al-Kindi's “philosopher of the Arabs” as a historical honorific; do not equate Arabic-language philosophy with Arab ethnicity.
+- Verify the exact primary passage behind “truth wherever found”; do not reproduce a familiar paraphrase as an authenticated quotation.
+- Distinguish al-Kindi's philosophical theology from later Avicennian metaphysics and from the programme's own reviewed account of tawhid.
+- Al-Farabi's biography, ethnicity, itinerary and some attributions are uncertain; state only what the selected historical sources support.
+- “The Second Teacher” is an intellectual honorific, not a formal office or a universally identical ranking.
+- Explain al-Farabi's logic through selected texts and demonstrate influence without claiming he invented logic or single-handedly introduced Aristotle.
+- Teach the virtuous city as a philosophical and normative model, not a description of an actual historical polity or a ready-made modern political blueprint.
+- Explain the floating/flying/suspended man as a thought experiment about self-awareness; its precise target and implications are debated. It is not an empirical experiment or a complete proof of immortality or bodily resurrection.
+- Chapter 06 owns the detailed Necessary Existent and metaphysical argument; Chapter 08 owns the extended philosophy-of-soul treatment.
+- Treat the Canon of Medicine as a historically influential premodern medical encyclopaedia, never as current clinical advice.
+- “What the scholars accepted, refined and rejected” must identify named scholars, texts, propositions and periods. There was no single universal verdict on falsafa.
+- Al-Ghazali's critique was selective and included philosophical appropriation; avoid the false story that he simply ended philosophy. Leave full *Tahafut* analysis to Chapter 12.
+- Fakhr al-Din al-Razi's engagement with Avicenna combined close study and criticism; Chapter 14 owns the fuller kalam survey.
+- Do not project later Sunni, Hanafi, Ashʿari, Maturidi or South Asian Ahl-e-Sunnat/Barelvi labels backwards onto the three philosophers without evidence.
+
+**Blocking decisions and evidence requirements:**
+- D-03 — curriculum owner must approve, revise or reject the proposed chapter-to-volume allocation; Chapter 11's Volume II location is provisional.
+- D-04 — curriculum owner must approve, revise or reject the proposed two-part grouping.
+- D-06 — qualified philosophy/logic and kalam specialists must review the D03 blueprint before any manuscript writing.
+- Confirm the approved Sunni/Hanafi/Ahl-e-Sunnat orientation and appoint named specialists in al-Kindi, al-Farabi, Ibn Sina, Arabic-language falsafa, logic, kalam, Islamic intellectual history and history of medicine.
+- Select exact Arabic primary-text editions and translations; verify the al-Kindi passage, al-Farabi's logic and political writings, Ibn Sina's *Kitab al-Nafs* and *Ilahiyyat*, and the historical *Canon* source.
+- Decide the exact reception case studies for al-Ghazali and Fakhr al-Din al-Razi; retain the Chapter 12 and Chapter 14 boundaries.
+- Verify all biographical dates, work-attributions, translations and historical claims against reliable sources; record unresolved issues rather than guessing.
+- Keep all preliminary references UNVERIFIED until the relevant human checks are complete.
+- Complete separate scholarly, historical, history-of-medicine, educational, Urdu/Arabic, editorial and accessibility reviews.
+
+All 32 research-register entries remain UNVERIFIED leads. No Qur'anic or Hadith wording is quoted or selected in the dossier. No source has been marked VERIFIED, and no scholarly, medical, educational or publication approval is implied.
+
+**Next authorised work:** obtain D-03/D-04 decisions and complete D-06 specialist review. Chapter 12 may receive a pre-drafting research and specialist-review dossier in sequence, but no learner manuscript, answer key or final visuals may be commissioned until the required gates are explicitly cleared.
+
+**Status:** Pre-drafting preparation only.
+
