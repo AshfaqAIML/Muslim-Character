@@ -232,7 +232,7 @@ Why it belongs here: the chapter carries its part's purpose — ground science i
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original, non-depicting SVG visuals committed for Chapter 14; XML-validated and rendered at 1400 px. Platform accessibility and browser rendering checks remain pending.
 - Cross-references to preserve: E04 (Science in Muslim civilisation).
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
