@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 2
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package committed; review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial editorial package committed.** The manuscript, separate teacher answer key, preliminary source register and two original SVG visuals are present. All religious and historical source leads remain UNVERIFIED; no scholarly approval or publication clearance is implied.
 
 ## Chapter Purpose
 
@@ -89,12 +89,24 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first editorial draft committed
+- Separate teacher answer key: Committed
+- Preliminary source register: Committed; all leads UNVERIFIED
+- Two original SVG visuals: Committed
+- Source collation: Pending
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial and Urdu/Arabic proofreading: Pending
+- Accessibility and safeguarding review: Pending
+- Publication: Not approved / not started
+
+## Committed Chapter 02 package
+
+- [Urdu-first manuscript](../chapters/CHAPTER-02-REVELATION-REASON-AND-OBSERVATION.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Three paths of knowledge diagram SVG](../chapters/visuals/CHAPTER-02-THREE-PATHS-OF-KNOWLEDGE.svg)
+- [Claim-check myth-buster SVG](../chapters/visuals/CHAPTER-02-CLAIM-CHECK-MYTH-BUSTER.svg)
 
 ## Editorial Notes
 
