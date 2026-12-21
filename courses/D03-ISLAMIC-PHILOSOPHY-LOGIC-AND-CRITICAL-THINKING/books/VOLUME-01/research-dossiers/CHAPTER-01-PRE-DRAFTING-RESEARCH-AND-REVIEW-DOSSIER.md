@@ -10,13 +10,17 @@
 **Date:** 21 December 2026  
 **Status:** Pre-drafting research and review dossier only. This is not a learner manuscript, teacher answer key, approved source register, scholarly opinion or publication-ready material.
 
+## Drafting authorisation reconciliation — 21 December 2026
+
+The current D03 course README records the project owner's authorisation to prepare working drafts for **all 17 chapters in syllabus order**. This course-wide decision supersedes any earlier statement in this research dossier that D-06, D-03 or D-04 blocks manuscript drafting. D-03 (proposed volume allocation) and D-04 (proposed parts grouping) remain open curriculum-owner decisions, but do not block working drafts. D-06 specialist review remains mandatory before scholarly/educational approval or publication; it is not a precondition for preparing a clearly labelled working draft. No review, approval, source verification or publication clearance is implied by this authorisation. Chapter-specific source and evidence limitations recorded below still apply.
+
 ---
 
 ## 1. Why this dossier exists
 
-The Chapter 01 outline asks the writer to introduce philosophy's questions and uses, Islam's historical engagement with philosophical inquiry, and the course's critical-but-respectful stance. The course architecture separately states that philosophy and theological questions require specialist scholarly review. The consolidated course outline records D-06 — specialist review of the blueprint before manuscript writing — as open.
+The Chapter 01 outline asks the writer to introduce philosophy's questions and uses, Islam's historical engagement with philosophical inquiry, and the course's critical-but-respectful stance. The course architecture separately states that philosophy and theological questions require specialist scholarly review. The consolidated course outline records D-06 — specialist review of the blueprint before scholarly/educational approval or publication — as open.
 
-Accordingly, this dossier prepares the research and review work without crossing the manuscript gate. **No learner-facing chapter prose or answer key is commissioned by this file.** No doctrinal conclusion, fatwa, historical verdict or quotation is approved here.
+Accordingly, this dossier prepares the research and review work without crossing the manuscript gate. This dossier itself is not the learner manuscript or answer key; those deliverables are separately authorised under the current D03 course README. No doctrinal conclusion, fatwa, historical verdict or quotation is approved here.
 
 ## 2. Controlling curriculum
 
@@ -48,7 +52,7 @@ The outline proposes: “Write your three life questions and one-line Islamic an
 
 ## 3. Governance gates — do not bypass
 
-| Gate | Current state | Required before manuscript drafting |
+| Gate | Current state | Required before scholarly/educational approval or publication |
 |---|---|---|
 | D-03 — chapter-to-volume allocation | OPEN | Curriculum owner approves, revises or rejects the proposed allocation of chapters 1–9 to Volume I and 10–17 to Volume II. |
 | D-04 — parts/units grouping | OPEN | Curriculum owner approves, revises or rejects the proposed two-part grouping. |
@@ -145,9 +149,9 @@ Until the required gates are recorded as complete, this workspace does **not** c
 2. Appoint qualified philosophy and kalam reviewers and confirm the scholarly orientation for D03.
 3. Review this dossier and the exact Chapter 01 outline under D-06; record reviewer names/roles, date, scope, requested changes and decision.
 4. Select the printed editions and translations required by any sources the reviewers approve for use.
-5. Only after the manuscript gate is explicitly cleared, prepare the Urdu-first learner chapter, separate teacher key, final preliminary source register and the two non-depictive SVG visuals specified in the outline.
+5. Prepare and maintain the authorised working draft now; the manuscript remains unreviewed until the required specialist review is recorded. Then prepare the Urdu-first learner chapter, separate teacher key, final preliminary source register and the two non-depictive SVG visuals specified in the outline.
 6. Keep all later educational, scholarly, Urdu/Arabic, safeguarding, accessibility and publication gates open until separately completed.
 
 ---
 
-**Honest status:** D03 Chapter 01 research preparation started. Manuscript drafting remains **BLOCKED / NOT AUTHORISED** by the course's own unresolved D-06 review requirement. D-03 and D-04 remain curriculum-owner decisions. Nothing in this dossier is a scholarly approval or publication clearance.
+**Honest status:** Chapter 01 has an unreviewed learner working draft and preliminary source register; this dossier records research and review questions only. Working-draft production is authorised for this chapter under the course-wide D03 decision. D-06 review remains mandatory before scholarly/educational approval or publication. D-03 and D-04 remain curriculum-owner decisions. Nothing in this dossier is a scholarly approval or publication clearance.
