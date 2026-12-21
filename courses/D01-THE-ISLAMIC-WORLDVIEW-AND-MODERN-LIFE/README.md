@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapters 01–09 now have expanded Urdu-first educational drafts and updated teaching packages. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapters 01–10 now have expanded Urdu-first educational drafts and updated teaching packages. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -16,7 +16,7 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–12 h
 - Core textbook: *The Islamic Worldview: Humanity, Knowledge, Society and the Meaning of Life*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 14–25 · Prerequisites: A01–A03
-- Status: **12/12 initial chapter packages committed; Chapters 01–09 expanded; all source and publication review gates remain open**
+- Status: **12/12 initial chapter packages committed; Chapters 01–10 expanded; all source and publication review gates remain open**
 
 ## Chapter production progress
 
@@ -89,13 +89,20 @@ Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly review, printed-source col
 
 ### Chapter 10 — Modernity and Changing Social Values
 
-**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Modernity's Ledger SVG and Personal Modernity Charter SVG. It follows the approved three-topic outline: (1) assess modernity's potential goods and discontents; (2) examine equality, progress and individualism through Islamic ethical principles; and (3) live thoughtfully by adopting useful goods without uncritically adopting every associated worldview claim, practising critical consumption and contributing constructively.
+**Expanded Urdu-first educational draft committed on 21 December 2026.** The learner manuscript (39,304 characters) now examines modernity as a contested, multidimensional historical process rather than one uniform ideology or lifestyle. It balances potential goods—medicine, education, connectivity, research and rights awareness—with possible concerns such as consumerism, fragmented attention, social disconnection and unequal access. These are assessed contextually; the chapter does not claim that modern technology inevitably causes social or moral decline.
 
-The manuscript treats modernity as a contested, multidimensional historical and social term, not one unified creed. It identifies medicine, literacy, connectivity and rights awareness as potential goods, while treating consumerism, fragmented attention, isolation and unequal access as concerns requiring context and evidence. It distinguishes equal human dignity and basic rights from identical capacities, circumstances or responsibilities; differences in roles must not be used to excuse denial of rights or justice. Specific fiqh and legal questions remain outside scope and require qualified professionals.
+The values section distinguishes basic human dignity and rights from identical capacities, roles, circumstances or outcomes; it explicitly rejects using role differences to excuse denial of dignity, safety or justice. It compares material progress with moral development, and personal dignity with isolating individualism, without oversimplifying equality, family or social roles. Specific fiqh and local legal conclusions remain outside scope.
 
-The practical application is a personal charter with three categories: adopt, adapt and refuse. Learners may use fictional examples and are not required to disclose private beliefs, family disputes, finances or digital habits.
+The practical activity is an Adopt / Adapt / Refuse Personal Modernity Charter. It includes “Further research needed” for uncertain religious or legal questions, and it does not require disclosure of private beliefs, family matters, finances or personal digital habits. The package includes a separate expanded teacher key (13,024 characters), preliminary source register (13,916 characters), dedicated pending-work checklist (7,246 characters), a redesigned Modernity Ledger SVG and Personal Modernity Charter SVG.
 
-No Qur'anic or Hadith wording is quoted. Course-level Qur'anic locators 2:30, 2:143, 4:135, 16:90, 17:70, 49:13, 51:56 and 67:2 remain UNVERIFIED research leads. Hadith source areas are not specific citations; no Hadith is quoted. Classical works and modern social-science readings are research directions only, not verified citations. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi theological review, printed-source collation, peer-reviewed history/sociology/philosophy/public-health/development source review, equality and social-role conceptual review, Urdu/Arabic proofreading, educational, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+Online research locators were checked for the SAGE entry on multiple modernities; Dietrich Jung's 2024 article and 2023 book on Islamic modernities; WHO material on vaccines and social connection; ITU Facts and Figures 2025; UNDP Human Development Report 2025; the UN Universal Declaration of Human Rights; and Stanford Encyclopedia of Philosophy entries on equality and egalitarianism. The 2025 ITU internet-access figures are dated as 2025, not presented as 2026 data. These checks are source discovery only. All religious and academic entries remain UNVERIFIED pending full-source collation and qualified review. No scholarly approval or publication clearance is implied.
+
+- [Expanded learner manuscript](books/VOLUME-01/chapters/CHAPTER-10-MODERNITY-AND-CHANGING-SOCIAL-VALUES.md)
+- [Expanded teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Expanded preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Modernity ledger](books/VOLUME-01/chapters/visuals/CHAPTER-10-MODERNITY-LEDGER.svg)
+- [Personal modernity charter](books/VOLUME-01/chapters/visuals/CHAPTER-10-PERSONAL-MODERNITY-CHARTER.svg)
+- [Expanded-draft pending-work checklist](books/VOLUME-01/chapters/pending-work/CHAPTER-10-EXPANDED-DRAFT-PENDING-WORK.md)
 
 ### Chapter 09 — Religion, Culture and Civilisation
 
