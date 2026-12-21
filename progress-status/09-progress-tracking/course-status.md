@@ -1,3 +1,15 @@
+### D02 — Chapter 06 initial editorial package — 21 December 2026
+
+## Chapter 06 production record — 21 December 2026
+
+Chapter 06 — *Mathematics and Astronomy in Islamic History* (اسلامی تاریخ میں ریاضی اور علمِ فلکیات) — now has an initial five-file Urdu-first editorial package: learner manuscript, separate teacher answer key, preliminary source register, Mathematics and Astronomy Timeline SVG and Qibla/Spherical Geometry SVG. D02 now has **6/15 initial chapter packages, 6/15 preliminary source registers and 12/30 planned SVG visuals**.
+
+The package covers al-Khwarizmi’s systematic exposition of algebra, the historical word origins of algebra and algorithm, the contribution of Indian mathematical traditions, trigonometry and spherical geometry, zīj astronomical tables, observatories and observational programmes, astronomy’s role in prayer-time calculation, qibla and lunar calendars, and al-Biruni’s geodetic work near Nandana. It deliberately avoids claiming that al-Khwarizmi invented all algebra or that a single civilisation created mathematics. It distinguishes astronomical calculation from fiqh rulings and notes that religious practice was one important motivation among theoretical, geographical, institutional and intercultural drivers of astronomy.
+
+The source register now lists initial research pathways including MacTutor (University of St Andrews), the ICOMOS–IAU/UNESCO astronomy thematic study, University of Chicago Press’s *History of Cartography*, Encyclopaedia Iranica and Oxford Academic. These are research leads, not completed edition-level citations. Primary texts, exact editions and pages, historical interpretation, and all source claims still require collation and specialist verification.
+
+No Qur'anic or Hadith wording is quoted, and no Hadith is selected. Qur'anic references remain UNVERIFIED research leads. Prayer-time, crescent and qibla fiqh questions require qualified Sunni Hanafi/Ahl-e-Sunnat review; this chapter is not a fatwa or local prayer-time guide. History-of-science, mathematics/astronomy, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending. No scholarly approval or publication clearance is implied.
+
 ### D02 — Chapter 05 initial editorial package — 21 December 2026
 
 ## Chapter 05 production record — 21 December 2026
@@ -473,7 +485,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | Course | Planned volumes | Workspace / current content | Draft progress | Current stage |
 |---|---:|---|---:|---|
 | D01 — Islamic Worldview | 1 | No manuscript workspace found | 0 / planned | Planned |
-| D02 — Islam and Science | 2 | Chapters 01–05 initial packages: 5 manuscripts, 5 teacher keys, 5 source registers and 10 SVGs committed | 5 / 15 | Initial drafts; source collation and review pending |
+| D02 — Islam and Science | 2 | Chapters 01–06 initial packages: 6 manuscripts, 6 teacher keys, 6 source registers and 12 SVGs committed | 6 / 15 | Initial drafts; source collation and review pending |
 | D03 — Islamic Philosophy and Logic | 2 | No manuscript workspace found | 0 / planned | Planned |
 | D04 — Questions of Faith | 2 | No manuscript workspace found | 0 / planned | Planned |
 | D05 — Digital Muslim | 1 | No manuscript workspace found | 0 / planned | Planned |
