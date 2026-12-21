@@ -13,3 +13,9 @@ Preliminary chapter-level source registers and review records. All source leads 
 
 - [Preliminary source register](CHAPTER-02-SOURCE-REGISTER.md) — Qur'anic locators, Hadith research areas, classical and scientific reading leads; all remain UNVERIFIED.
 - [Pending-work checklist](CHAPTER-02-PENDING-WORK.md) — source, science, scholarly and educational review actions.
+
+
+## Chapter 03
+
+- [Preliminary source register](CHAPTER-03-SOURCE-REGISTER.md) — Qur'anic locations, Hadith research areas, classical and academic references; all remain UNVERIFIED.
+- [Pending-work checklist](CHAPTER-03-PENDING-WORK.md) — specialist Aqeedah, source, educational and editorial review actions.
