@@ -1689,6 +1689,14 @@ D01 — *The Islamic Worldview and Modern Life*, Chapter 01 — *What Is a World
 No Qur'anic or Hadith wording is quoted. Course-level Qur'anic and Hadith references and classical works are research leads only. All source entries remain UNVERIFIED pending selected printed Mushaf/translation and scholarly editions, contextual collation and qualified human review. The manuscript does not claim scholarly, educational, editorial, safeguarding or publication approval. D-03 and D-04 remain curriculum-owner decisions. Urdu proofreading, accessibility testing and all review gates remain open.
 
 
+### D01 — Chapter 05 initial editorial package — 21 December 2026
+
+Chapter 05 — *The Relationship Between Revelation and Reason* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Two Gifts, One Giver SVG and Reason and Revelation Response Map SVG. D01 progress is **5/12 manuscripts, 5/12 answer keys, 5/12 source registers and 10/24 SVG visuals**.
+
+The package follows the approved three-topic outline: (1) reason and revelation as gifts from Allah, including reason's scope and limits; (2) complementary roles — reason understanding revelation and revelation guiding reason, with an introductory account of scholarly method and errors of interpretation; and (3) a careful response to the “religion against reason” accusation, including Qur'an 2:170 and the distinction between reliable testimony and unexamined claims. The practical activity is a one-page essay on how reason serves faith. The prophetic-testimony discussion is introductory and links to D03; it does not attempt a full proof of prophethood.
+
+No Qur'anic or Hadith wording is quoted. Qur'anic locator 2:170 and general reflection passages remain UNVERIFIED research leads. Classical works by al-Maturidi, al-Ghazali, al-Nasafi and Shah Wali Allah are candidate research directions only; no page-level citation is claimed. Printed-source and tafsir collation, qualified Sunni Hanafi/Ahl-e-Sunnat theological review, Urdu/Arabic proofreading, educational, editorial, safeguarding and accessibility review remain pending. D-03 and D-04 remain curriculum-owner decisions. No scholarly approval or publication clearance is implied.
+
 ### D01 — Chapter 04 initial editorial package — 21 December 2026
 
 Chapter 04 — *Human Nature and Dignity* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Human Dimensions Diagram SVG and Dignity Implications Checklist SVG. D01 progress is **4/12 manuscripts, 4/12 answer keys, 4/12 source registers and 8/24 SVG visuals**.
