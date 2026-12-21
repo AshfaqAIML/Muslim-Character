@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Verify before sharing: seven-step protocol</title>
+<desc id="desc">A practical seven-step checklist: pause, clarify the claim, find the original source, check the source, compare independent evidence, examine context and decide whether to share.</desc>
+<rect width="1200" height="760" fill="#fbfaf7"/>
+<text x="600" y="65" text-anchor="middle" font-family="sans-serif" font-size="34" fill="#202b38">شیئر کرنے سے پہلے تصدیق کریں</text>
+<text x="600" y="105" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#536273">A seven-step responsible knowledge habit</text>
+<g font-family="sans-serif">
+<g><rect x="100" y="145" width="1000" height="68" rx="14" fill="#e0ebf3" stroke="#527b9b" stroke-width="2"/><circle cx="145" cy="179" r="22" fill="#253b55"/><text x="145" y="187" text-anchor="middle" font-size="21" fill="#fff">1</text><text x="190" y="187" font-size="23" fill="#17344d">رکیں — Pause before reacting</text></g>
+<g><rect x="100" y="225" width="1000" height="68" rx="14" fill="#e8e3f1" stroke="#78639a" stroke-width="2"/><circle cx="145" cy="259" r="22" fill="#4a3868"/><text x="145" y="267" text-anchor="middle" font-size="21" fill="#fff">2</text><text x="190" y="267" font-size="23" fill="#34254e">دعویٰ واضح کریں — State the claim precisely</text></g>
+<g><rect x="100" y="305" width="1000" height="68" rx="14" fill="#e5eee1" stroke="#62815b" stroke-width="2"/><circle cx="145" cy="339" r="22" fill="#385333"/><text x="145" y="347" text-anchor="middle" font-size="21" fill="#fff">3</text><text x="190" y="347" font-size="23" fill="#263f27">اصل ماخذ تلاش کریں — Find the original source</text></g>
+<g><rect x="100" y="385" width="1000" height="68" rx="14" fill="#f4e9d8" stroke="#a47b45" stroke-width="2"/><circle cx="145" cy="419" r="22" fill="#75552b"/><text x="145" y="427" text-anchor="middle" font-size="21" fill="#fff">4</text><text x="190" y="427" font-size="23" fill="#543b1c">ماخذ جانچیں — Check author, date and expertise</text></g>
+<g><rect x="100" y="465" width="1000" height="68" rx="14" fill="#dce8ed" stroke="#527b9b" stroke-width="2"/><circle cx="145" cy="499" r="22" fill="#253b55"/><text x="145" y="507" text-anchor="middle" font-size="21" fill="#fff">5</text><text x="190" y="507" font-size="23" fill="#17344d">تقابل کریں — Compare independent reliable sources</text></g>
+<g><rect x="100" y="545" width="1000" height="68" rx="14" fill="#eee9df" stroke="#857b69" stroke-width="2"/><circle cx="145" cy="579" r="22" fill="#514a3d"/><text x="145" y="587" text-anchor="middle" font-size="21" fill="#fff">6</text><text x="190" y="587" font-size="23" fill="#373329">سیاق دیکھیں — Check context and limitations</text></g>
+<g><rect x="100" y="625" width="1000" height="68" rx="14" fill="#e5eee1" stroke="#62815b" stroke-width="2"/><circle cx="145" cy="659" r="22" fill="#385333"/><text x="145" y="667" text-anchor="middle" font-size="21" fill="#fff">7</text><text x="190" y="667" font-size="23" fill="#263f27">فیصلہ کریں — Share with citation, correct, or pause</text></g>
+</g>
+</svg>
