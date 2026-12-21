@@ -6,7 +6,7 @@
 
 **All 17 chapters are authorised for sequential working-draft production; specialist review and approval remain separate gates.**
 
-The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have research and specialist-review dossiers. Chapters 01 and 02 now have Urdu-first learner working drafts; Chapter 02 also has a preliminary source register, instructor answer key and two original educational SVG visuals. All remaining chapters remain authorised for sequential drafting.
+The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have research and specialist-review dossiers. Chapters 01–03 now have Urdu-first learner working drafts. Chapter 02 has a preliminary source register, instructor answer key and two original educational SVG visuals; Chapter 03 has a preliminary source register, instructor answer key and two original educational SVG visuals. Chapters 04–17 remain authorised for sequential drafting.
 
 ### Course-wide drafting authorisation
 
@@ -50,6 +50,12 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - [Chapter 02 — claim-to-source worksheet](books/VOLUME-01/chapters/visuals/CHAPTER-02-CLAIM-TO-SOURCE-WORKSHEET.svg)
 - [Chapter 03 — Reason, Revelation and Experience outline](books/VOLUME-01/chapter-outlines/CHAPTER-03-OUTLINE.md)
 - [Chapter 03 pre-drafting research and review dossier](books/VOLUME-01/research-dossiers/CHAPTER-03-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
+- [Chapter 03 — Reason, Revelation and Experience learner working draft](books/VOLUME-01/chapters/CHAPTER-03-REASON-REVELATION-AND-EXPERIENCE.md)
+- [Chapter 03 instructor answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Chapter 03 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Chapter 03 — production package README](books/VOLUME-01/chapters/CHAPTER-03-README.md)
+- [Chapter 03 — three witnesses visual](books/VOLUME-01/chapters/visuals/CHAPTER-03-THREE-WITNESSES.svg)
+- [Chapter 03 — conflict resolution flowchart](books/VOLUME-01/chapters/visuals/CHAPTER-03-CONFLICT-RESOLUTION-FLOWCHART.svg)
 - [Chapter 04 — Introduction to Logic outline](books/VOLUME-01/chapter-outlines/CHAPTER-04-OUTLINE.md)
 - [Chapter 04 pre-drafting research and review dossier](books/VOLUME-01/research-dossiers/CHAPTER-04-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
 - [Chapter 05 — Valid Arguments and Fallacies outline](books/VOLUME-01/chapter-outlines/CHAPTER-05-OUTLINE.md)
@@ -79,18 +85,19 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - Planned volumes: 2 · Planned chapters: 17
 - Target age: 17+ · Prerequisites: A02, D01 and D02
 - Primary language: Urdu (Arabic for verified revealed texts; English supplementary)
-- Learner manuscripts: **2 working drafts / 17 authorised** (15 remain to be drafted)
-- Preliminary source registers: **2**
-- Teacher answer keys: **1**
+- Learner manuscripts: **3 working drafts / 17 authorised** (14 remain to be drafted)
+- Preliminary source registers: **3**
+- Teacher answer keys: **2**
 - Chapter 02 educational SVG visuals: **2**
+- Chapter 03 educational SVG visuals: **2**
 - Approved manuscripts: **0**
-- Current stage: **2/17 working drafts prepared; all 17 authorised for sequential drafting. D-03, D-04 and D-06 remain open as structural/review gates**
+- Current stage: **3/17 working drafts prepared; all 17 authorised for sequential drafting. D-03, D-04 and D-06 remain open as structural/review gates**
 
 ## Chapter commissioning sequence
 
 1. Read the course architecture, consolidated outline, exact chapter outline and relevant research dossier.
 2. Draft **all 17 chapters in syllabus order**, one chapter at a time. D-03 and D-04 decisions may be completed in parallel; until recorded, preserve the proposed volume and parts placements as provisional.
-3. Read each chapter's exact outline and available research dossier. If a planning-file issue is found (including the duplicated topic entry in Chapter 02), record it in the chapter's editorial notes and do not silently invent a resolution.
+3. Read each chapter's exact outline and available research dossier. If a planning-file issue is found (including duplicated topic entries in Chapters 02 and 03), record it in the chapter's editorial notes and do not silently invent a resolution.
 4. Maintain every manuscript as a clearly labelled working draft for review. Use transparent qualifications where scholarly positions, source editions or historical interpretations remain unsettled.
 5. Obtain and record D-06 review by qualified philosophy and kalam specialists. Record reviewer names/roles, date, scope, findings and required amendments. No AI agent may claim this review has occurred without that record; it is required before scholarly/educational approval or publication, not before drafting.
 6. Confirm the approved scholarly orientation and named reviewers. Until that is recorded, avoid presenting disputed positions as settled course doctrine and distinguish historical description from the course's evaluative stance.
