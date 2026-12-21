@@ -1,3 +1,21 @@
+### D03 — Chapter 06 production state — 22 December 2026
+
+| Measure | Current state |
+|---|---:|
+| Learner working drafts | 6 / 17 |
+| Remaining authorised drafts | 11 |
+| Preliminary source registers | 6 |
+| Instructor answer keys | 6 |
+| Educational SVG assets | 8 (Chapters 02–05) |
+| Chapter 06 SVG assets | Deferred pending specialist approval |
+| Scholarly/educationally approved manuscripts | 0 |
+
+Chapter 06 — *Metaphysics and the Question of Existence* — has an initial Urdu-first learner draft, instructor answer key, preliminary source register and package README. The learner manuscript and answer key are unreviewed. Its two planned visuals were intentionally not created because the controlling research dossier requires prior specialist approval of the selected proof, terminology and theological framing.
+
+D-03 (volume allocation), D-04 (parts grouping) and D-06 (specialist review) remain open. They do not block draft preparation, but the required human reviews and other approval gates remain mandatory before approval or publication. All Chapter 06 source leads remain UNVERIFIED; no Qur'an or Hadith quotation has been selected.
+
+---
+
 ### D03 — Chapter 05 initial Urdu-first working package — 22 December 2026
 
 Chapter 05 — *Valid Arguments and Fallacies* (درست دلائل اور مغالطے) — has been added to the proposed Volume I workspace with a six-file package: learner manuscript, separate instructor answer key, preliminary source register, package README and two original SVG teaching visuals. All six files were read back from GitHub on `main`.
