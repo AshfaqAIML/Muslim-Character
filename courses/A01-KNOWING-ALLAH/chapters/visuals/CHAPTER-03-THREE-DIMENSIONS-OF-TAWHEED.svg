@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Three teaching dimensions for studying Tawheed</title>
+<desc id="desc">A central Tawheed panel connects to three learning panels: Lordship, worship, and the Divine Names and Attributes. A note explains that this is a teaching framework rather than the only historical Sunni classification.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101d3d"/><stop offset="1" stop-color="#304a75"/></linearGradient>
+ <linearGradient id="central" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4d7"/><stop offset="1" stop-color="#e8d4a6"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#eaf1fb"/></linearGradient>
+</defs>
+<rect width="1200" height="900" rx="28" fill="url(#bg)"/>
+<text x="600" y="68" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#fff">TAWHEED — A THREE-PART LEARNING MAP</text>
+<text x="600" y="108" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#d7e5fc">One foundational belief · three connected angles for study</text>
+<path d="M600 360 L600 300 M480 470 L350 500 M720 470 L850 500" fill="none" stroke="#9fc4ff" stroke-width="7" stroke-linecap="round"/>
+<rect x="390" y="160" width="420" height="150" rx="26" fill="url(#central)"/>
+<text x="600" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#1f3152">توحید</text>
+<text x="600" y="264" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#1f3152">Allah's absolute Oneness</text>
+<rect x="60" y="390" width="330" height="285" rx="22" fill="url(#panel)"/>
+<circle cx="225" cy="450" r="32" fill="#33558a"/><text x="225" y="459" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#fff">1</text>
+<text x="225" y="520" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#1f3152">ربوبیت</text>
+<text x="225" y="558" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#31547f">Lordship</text>
+<text x="225" y="600" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#344767">Allah alone is the true</text>
+<text x="225" y="625" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#344767">Creator, Owner and Sustainer.</text>
+<rect x="435" y="390" width="330" height="285" rx="22" fill="url(#panel)"/>
+<circle cx="600" cy="450" r="32" fill="#33558a"/><text x="600" y="459" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#fff">2</text>
+<text x="600" y="520" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#1f3152">عبادت</text>
+<text x="600" y="558" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#31547f">Worship</text>
+<text x="600" y="600" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#344767">Worship and devotional</text>
+<text x="600" y="625" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#344767">acts belong to Allah alone.</text>
+<rect x="810" y="390" width="330" height="285" rx="22" fill="url(#panel)"/>
+<circle cx="975" cy="450" r="32" fill="#33558a"/><text x="975" y="459" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#fff">3</text>
+<text x="975" y="520" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#1f3152">اسماء و صفات</text>
+<text x="975" y="558" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#31547f">Names and Attributes</text>
+<text x="975" y="600" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#344767">Allah's revealed Names and</text>
+<text x="975" y="625" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#344767">perfect Attributes are unique.</text>
+<rect x="70" y="720" width="1060" height="115" rx="18" fill="#dce8f8"/>
+<text x="600" y="760" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#20385f">Important teaching note</text>
+<text x="600" y="795" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#304767">This three-part arrangement is a learning framework. Classical scholars have used</text>
+<text x="600" y="820" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#304767">different terms and structures to explain Tawheed.</text>
+<text x="600" y="875" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#d7e5fc">Study the full doctrine with qualified teachers and reliable sources.</text>
+</svg>
