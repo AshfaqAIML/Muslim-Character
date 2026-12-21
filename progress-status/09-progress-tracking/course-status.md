@@ -1,3 +1,13 @@
+### A01 — Chapter 04 initial editorial package — 21 December 2026
+
+Chapter 04 — *Allah's Beautiful Names: Knowing Him Through His Names* (اللہ تعالیٰ کے اسمائے حسنیٰ: ان کے ناموں کے ذریعے معرفت) — now has an initial Urdu-first learner manuscript, separate teacher answer key, preliminary source register, pending-work checklist and two original SVG learning aids. A01 core-textbook progress is **4/10**; the separate YE-01 child edition remains 12/12 and is tracked independently.
+
+The chapter follows the controlling outline: (1) the source and careful use of Allah's Names; (2) the selected Names Ar-Rahman, Ar-Raheem, Al-Aleem, Al-Ghafur, As-Samee and Al-Baseer; and (3) calling upon Allah by His Names and connecting their meanings to character and daily conduct. The ten-name card adds Al-Malik, Al-Khaliq, Al-Hakeem and Al-Wadud as a selected learning aid, explicitly not an exhaustive list.
+
+The manuscript uses Quranic locators, not unverified full verse quotations or translations, and does not quote Hadith matn, numbers or grading. It distinguishes the well-known ninety-nine-Names report from later enumerated lists without asserting a complete agreed list. The sample supplications are identified as original educational wording, not Prophetic quotations. Meaning glosses are approximate and all source-register entries remain UNVERIFIED pending printed Mushaf/Kanz-ul-Iman comparison and qualified review. The two original non-depictive SVGs are a selected-Names poster and a matching activity sheet.
+
+No source verification, scholarly approval, fatwa, publication clearance or production release is claimed.
+
 ### D02 — Chapter 15 initial editorial package — 21 December 2026
 
 ## Chapter 15 production record — 21 December 2026
@@ -561,7 +571,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 
 | Course | Planned volumes | Workspace / current content | Draft progress | Current stage |
 |---|---:|---|---:|---|
-| [A01 — Knowing Allah](../../courses/A01-KNOWING-ALLAH/README.md) | 1 | Core textbook Chapters 01–03 manuscripts, separate keys and source registers; Chapter 02 and 03 have two visuals each; separate YE-01 child edition has 12 drafts | 3 / 10 core chapters; YE-01 12 / 12 | Chapters 01–03 initial editorial drafts; source collation, Aqeedah review, Chapter 02 science review and educational review required |
+| [A01 — Knowing Allah](../../courses/A01-KNOWING-ALLAH/README.md) | 1 | Core textbook Chapters 01–04 manuscripts, separate keys and preliminary source registers; Chapters 02–04 have two visuals each; separate YE-01 child edition has 12 drafts | 4 / 10 core chapters; YE-01 12 / 12 | Chapters 01–04 initial editorial drafts; source collation, Aqeedah review, Chapter 02 science review and educational review required |
 | [A02 — Foundations of Iman](../../courses/A02-FOUNDATIONS-OF-IMAN/README.md) | 1 | Dedicated A02 workspace | 12 / 12 | First drafts; review required |
 | [A03 — Understanding Islam](../../courses/A03-UNDERSTANDING-ISLAM/README.md) | 1 | Dedicated A03 workspace; Chapters 1–10 manuscripts, separate keys and original SVGs | 10 / 12 | Paused by owner; resume at Chapter 11; review required |
 | A04 — Qur'anic Sciences | 1 | No manuscript workspace found | 0 / planned | Planned |
