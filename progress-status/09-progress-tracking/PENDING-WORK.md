@@ -1,3 +1,19 @@
+### D03 — Chapter 04 initial Urdu-first package — 22 December 2026
+
+Chapter 04 — *Introduction to Logic* (منطق کا تعارف) — now has an initial six-file package committed on `main`: Urdu-first learner manuscript, separate instructor answer key, preliminary source and verification register, package README, syllogism structure SVG and argument journal template SVG. All six files were read back from GitHub after commit.
+
+D03 now has **4/17 learner working drafts**, **4 preliminary source registers**, **4 instructor answer keys**, and **6 original educational SVG visuals** (two each for Chapters 02–04). Chapters 01–04 are the current learner-draft frontier; 13 chapters remain to be drafted. All materials remain unreviewed working drafts, not scholarly, educational or doctrinal approvals.
+
+The chapter introduces logic in Islamic learning, terms and propositions, categorical syllogism, major/minor/middle terms, validity, truth and soundness, and daily argument reconstruction from news and advertisements. The historical account distinguishes mantiq from jadal, balagha and usul al-fiqh and avoids treating Arabic logic as passive copying or a uniform curriculum. The three syllogism examples and fictional advertisement are newly composed teaching examples, not attributed to classical authors.
+
+**Editorial issue retained:** the controlling outline asks for “famous worked examples” but specifies none. The manuscript uses clearly labelled teaching examples only. A curriculum-owner/editorial lead and qualified logic reviewer must select any historical/canonical worked examples and document their exact sources and rationale.
+
+No Qur'an or Hadith wording is quoted, and no Hadith report is selected. Online academic references were consulted as discovery aids; the source register keeps all entries UNVERIFIED pending full bibliographic work, selected editions, primary-source collation and human specialist review.
+
+D-03 (volume allocation), D-04 (parts grouping), D-06 (qualified philosophy/logic/kalam review), classical source edition selection, Urdu terminology, educational, editorial, safeguarding and accessibility reviews remain open. No scholarly approval or publication clearance is claimed.
+
+---
+
 ### D03 — Chapter 03 initial Urdu-first package — 22 December 2026
 
 Chapter 03 — *Reason, Revelation and Experience* (عقل، وحی اور تجربہ) — now has an initial six-file package committed on `main`: Urdu-first learner manuscript, separate instructor answer key, preliminary source and verification register, package README, and two original SVG learning visuals (the three-witnesses diagram and apparent-conflict resolution flowchart).
