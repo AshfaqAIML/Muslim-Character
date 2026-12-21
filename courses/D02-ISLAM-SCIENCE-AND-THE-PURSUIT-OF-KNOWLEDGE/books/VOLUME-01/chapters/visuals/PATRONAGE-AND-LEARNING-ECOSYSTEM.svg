@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+<title id="title">علمی سرپرستی کا نظام: وقف، دربار، نجی عطیات اور علمی نتائج</title>
+<desc id="desc">تعلیمی خاکہ جو تین الگ وسائل کے ذرائع دکھاتا ہے: وقف، شاہی یا درباری سرپرستی، اور نجی یا خاندانی معاونت۔ یہ ذرائع کتابیں، عمارت، وظیفہ، آلات اور وقت فراہم کر سکتے ہیں؛ ان سے تعلیم، ترجمہ، کتب خانہ، طب اور فلکی تحقیق کو مدد ملتی ہے۔ آخر میں شفافیت، احتساب اور علمی آزادی کی شرائط دکھائی گئی ہیں۔</desc>
+<defs>
+ <style>
+  .urdu{font-family:"Noto Sans Arabic","Noto Naskh Arabic",sans-serif}
+  .latin{font-family:Arial,sans-serif}
+  .title{font-size:39px;font-weight:700;fill:#fff}
+  .subtitle{font-size:20px;fill:#dbe7e3}
+  .head{font-size:24px;font-weight:700;fill:#173b46}
+  .body{font-size:19px;fill:#405b61}
+  .small{font-size:15px;fill:#63777a}
+  .card{stroke:#cbd8d3;stroke-width:2}
+ </style>
+ <marker id="flow" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#4a7d7d"/></marker>
+</defs>
+<rect width="1400" height="1000" fill="#f2f5f1"/>
+<rect x="34" y="28" width="1332" height="944" rx="28" fill="#fff" stroke="#d6e0dc" stroke-width="2"/>
+<rect x="34" y="28" width="1332" height="148" rx="28" fill="#173b46"/>
+<path d="M34 148 H1366 V176 H34 Z" fill="#173b46"/>
+<text x="700" y="88" text-anchor="middle" class="urdu title">علمی سرپرستی: وسائل سے علمی نتائج تک</text>
+<text x="700" y="130" text-anchor="middle" class="latin subtitle">Patronage, learning institutions and research accountability</text>
+
+<text x="700" y="226" text-anchor="middle" class="urdu head">وسائل فراہم کرنے کے تین مختلف ذرائع</text>
+
+<rect x="76" y="265" width="370" height="160" rx="18" fill="#e8f1ed" class="card"/>
+<text x="261" y="310" text-anchor="middle" class="urdu head">وقف</text>
+<text x="261" y="351" text-anchor="middle" class="urdu body">مقررہ مقصد کے لیے مخصوص</text>
+<text x="261" y="380" text-anchor="middle" class="urdu body">اثاثے کی آمدنی</text>
+<text x="261" y="408" text-anchor="middle" class="latin small">Endowment deed · designated income</text>
+
+<rect x="515" y="265" width="370" height="160" rx="18" fill="#e9eef5" class="card"/>
+<text x="700" y="310" text-anchor="middle" class="urdu head">شاہی / درباری سرپرستی</text>
+<text x="700" y="351" text-anchor="middle" class="urdu body">حکمران یا وزیر کے فراہم کردہ</text>
+<text x="700" y="380" text-anchor="middle" class="urdu body">مالی و ادارہ جاتی وسائل</text>
+<text x="700" y="408" text-anchor="middle" class="latin small">Court patronage · political priorities</text>
+
+<rect x="954" y="265" width="370" height="160" rx="18" fill="#f5efdf" class="card"/>
+<text x="1139" y="310" text-anchor="middle" class="urdu head">نجی / خاندانی معاونت</text>
+<text x="1139" y="351" text-anchor="middle" class="urdu body">عطیہ، کتاب، رہائش، وظیفہ</text>
+<text x="1139" y="380" text-anchor="middle" class="urdu body">یا شخصی تعاون</text>
+<text x="1139" y="408" text-anchor="middle" class="latin small">Private donors · family networks</text>
+
+<!-- arrows and resources -->
+<path d="M261 432 V477 H700 V504" fill="none" stroke="#4a7d7d" stroke-width="5" marker-end="url(#flow)"/>
+<path d="M700 432 V504" fill="none" stroke="#4a7d7d" stroke-width="5" marker-end="url(#flow)"/>
+<path d="M1139 432 V477 H700 V504" fill="none" stroke="#4a7d7d" stroke-width="5" marker-end="url(#flow)"/>
+
+<rect x="254" y="515" width="892" height="116" rx="18" fill="#f4f6f3" stroke="#cbd8d3" stroke-width="2"/>
+<text x="700" y="555" text-anchor="middle" class="urdu head">ممکنہ وسائل</text>
+<g>
+ <rect x="294" y="574" width="150" height="42" rx="10" fill="#fff" stroke="#cbd8d3"/>
+ <text x="369" y="602" text-anchor="middle" class="urdu body">کتابیں</text>
+ <rect x="462" y="574" width="150" height="42" rx="10" fill="#fff" stroke="#cbd8d3"/>
+ <text x="537" y="602" text-anchor="middle" class="urdu body">عمارت</text>
+ <rect x="630" y="574" width="150" height="42" rx="10" fill="#fff" stroke="#cbd8d3"/>
+ <text x="705" y="602" text-anchor="middle" class="urdu body">وظائف</text>
+ <rect x="798" y="574" width="150" height="42" rx="10" fill="#fff" stroke="#cbd8d3"/>
+ <text x="873" y="602" text-anchor="middle" class="urdu body">آلات</text>
+ <rect x="966" y="574" width="150" height="42" rx="10" fill="#fff" stroke="#cbd8d3"/>
+ <text x="1041" y="602" text-anchor="middle" class="urdu body">وقت و معاونین</text>
+</g>
+
+<path d="M700 632 V678" stroke="#4a7d7d" stroke-width="5" marker-end="url(#flow)"/>
+<text x="700" y="669" text-anchor="middle" class="latin small">Resources can support, but do not guarantee, scholarly work</text>
+
+<rect x="76" y="690" width="1248" height="130" rx="18" fill="#e8f1ed" stroke="#c5d8cf" stroke-width="2"/>
+<text x="700" y="729" text-anchor="middle" class="urdu head">علمی سرگرمیاں اور نتائج</text>
+<g>
+ <rect x="106" y="750" width="225" height="52" rx="11" fill="#fff" stroke="#c5d8cf"/><text x="218" y="784" text-anchor="middle" class="urdu body">تعلیم و شاگردی</text>
+ <rect x="362" y="750" width="225" height="52" rx="11" fill="#fff" stroke="#c5d8cf"/><text x="474" y="784" text-anchor="middle" class="urdu body">ترجمہ و تصنیف</text>
+ <rect x="618" y="750" width="225" height="52" rx="11" fill="#fff" stroke="#c5d8cf"/><text x="730" y="784" text-anchor="middle" class="urdu body">کتب خانہ</text>
+ <rect x="874" y="750" width="225" height="52" rx="11" fill="#fff" stroke="#c5d8cf"/><text x="986" y="784" text-anchor="middle" class="urdu body">طب و رصدگاہ</text>
+ <rect x="1130" y="750" width="160" height="52" rx="11" fill="#fff" stroke="#c5d8cf"/><text x="1210" y="784" text-anchor="middle" class="urdu body" font-size="17">عملی تحقیق</text>
+</g>
+
+<rect x="76" y="850" width="1248" height="84" rx="18" fill="#f7e9e3" stroke="#dfbdaf" stroke-width="2"/>
+<text x="700" y="882" text-anchor="middle" class="urdu head" fill="#713e2e">ضروری شرائط: شفافیت، احتساب اور علمی آزادی</text>
+<text x="700" y="913" text-anchor="middle" class="urdu body" fill="#713e2e">وقف نامہ اور سرپرست کی شرائط دیکھیں؛ مالی ترجیحات تحقیق کے نتیجے کو پہلے سے طے نہ کریں۔</text>
+<text x="700" y="957" text-anchor="middle" class="latin small">Historical arrangements varied by place, period and institution · not every school or library used the same model</text>
+</svg>
