@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">متنازع سائنسی موضوع کا منصفانہ مطالعہ</title>
+<desc id="desc">فریم ورک تین الگ سطحیں دکھاتا ہے: سائنسی شواہد اور ان کی حیثیت، فلسفیانہ مفروضے، اور مسلم علمی و تفسیری موقف۔ یہ مختلف مسلم آراء کو ایک ہی موقف یا سائنسی نتائج کے برابر درجہ نہیں دیتا۔</desc>
+<defs><style>
+.bg{fill:#f7f4ec}.panel{fill:#fff;stroke:#385465;stroke-width:2}.ink{fill:#172b3a;font-family:serif}.sub{fill:#425466;font-family:serif}.head{font-size:38px;font-weight:700}.h{font-size:27px;font-weight:700}.t{font-size:22px}.sm{font-size:18px}.tag{fill:#e8edf0;stroke:#526b7a;stroke-width:1.5}
+</style></defs>
+<rect class="bg" width="1600" height="1120"/>
+<text x="800" y="76" text-anchor="middle" class="ink head">متنازع سائنسی موضوع کا منصفانہ مطالعہ</text>
+<text x="800" y="120" text-anchor="middle" class="sub t">کائنات، ارتقا یا شعور — تین الگ سوالی سطحیں</text>
+<rect x="90" y="210" width="440" height="520" rx="24" class="panel"/>
+<text x="310" y="270" text-anchor="middle" class="ink h">سائنسی شواہد</text>
+<text x="140" y="345" class="ink t">• مشاہدہ اور پیمائش</text>
+<text x="140" y="405" class="ink t">• فوسل، جینیات یا اعصابی ڈیٹا</text>
+<text x="140" y="465" class="ink t">• علمی اتفاق اور کھلے سوال</text>
+<text x="140" y="525" class="ink t">• ماخذ اور طریقۂ تحقیق</text>
+<text x="140" y="625" class="sub sm">سوال: موجودہ شواہد کیا بتاتے ہیں؟</text>
+<rect x="580" y="210" width="440" height="520" rx="24" class="panel"/>
+<text x="800" y="270" text-anchor="middle" class="ink h">فلسفیانہ سوالات</text>
+<text x="630" y="345" class="ink t">• علت اور آخری سبب</text>
+<text x="630" y="405" class="ink t">• مادّہ اور حقیقت</text>
+<text x="630" y="465" class="ink t">• شعور اور ذہن</text>
+<text x="630" y="525" class="ink t">• سائنس کے دائرے کی حد</text>
+<text x="630" y="625" class="sub sm">سوال: شواہد سے آگے کیا استدلال ہے؟</text>
+<rect x="1070" y="210" width="440" height="520" rx="24" class="panel"/>
+<text x="1290" y="270" text-anchor="middle" class="ink h">مسلم علمی و تفسیری آراء</text>
+<text x="1120" y="345" class="ink t">• اصل عالم یا مصنف کی نسبت</text>
+<text x="1120" y="405" class="ink t">• دلائل اور اصولِ تفسیر</text>
+<text x="1120" y="465" class="ink t">• موقف کا دائرہ اور سیاق</text>
+<text x="1120" y="525" class="ink t">• اختلاف اور غیر یقینی</text>
+<text x="1120" y="625" class="sub sm">سوال: اہلِ علم نے کیا اور کیوں کہا؟</text>
+<path d="M530 470 H570" stroke="#547486" stroke-width="3"/>
+<path d="M1020 470 H1060" stroke="#547486" stroke-width="3"/>
+<rect x="170" y="805" width="1260" height="205" rx="24" fill="#e9eef1" stroke="#536b79" stroke-width="2"/>
+<text x="800" y="860" text-anchor="middle" class="ink h">تحقیق میں دیانت کے اصول</text>
+<text x="240" y="920" class="ink t">1. کسی موقف کو غلط نسبت نہ دیں۔</text>
+<text x="800" y="920" class="ink t">2. سائنسی اتفاق کو محض ایک مذہبی رائے نہ کہیں۔</text>
+<text x="240" y="970" class="ink t">3. دینی اختلاف سے خود فتویٰ یا تکفیر نہ نکالیں۔</text>
+<text x="800" y="970" class="ink t">4. حدود، ماخذ اور غیر یقینی کو واضح رکھیں۔</text>
+</svg>
