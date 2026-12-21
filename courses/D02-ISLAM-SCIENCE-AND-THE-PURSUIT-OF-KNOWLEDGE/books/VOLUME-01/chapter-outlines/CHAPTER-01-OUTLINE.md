@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 1
 - **Target Learner:** 14–25
-- **Chapter Status:** Initial Urdu-first editorial package committed; review pending
+- **Chapter Status:** Expanded first Urdu-first educational draft committed — 21 December 2026; review pending
 
-**Status: Initial editorial package committed.** The manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals are present. All religious source leads remain UNVERIFIED; no scholarly approval or publication clearance is implied.
+**Status: Expanded first educational draft committed — not approved.** The learner manuscript, separate teacher key, preliminary source register, two redesigned SVG visuals and dedicated pending-work checklist are present. All religious source leads remain UNVERIFIED; no scholarly approval or publication clearance is implied.
 
 ## Chapter Purpose
 
@@ -87,18 +87,17 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
-## Future Chapter Development
+## Expanded First Editorial Draft — 21 December 2026
 
-- Full manuscript: Initial Urdu-first editorial draft committed
-- Separate teacher answer key: Committed
-- Preliminary source register: Committed; all leads UNVERIFIED
-- Two original SVG visuals: Committed
-- Source collation: Pending
-- Scholarly review: Pending
-- Educational review: Pending
-- Editorial and Urdu/Arabic proofreading: Pending
-- Accessibility and safeguarding review: Pending
-- Publication: Not approved / not started
+- Learner manuscript: expanded Urdu-first draft committed (43,121 characters).
+- Separate teacher answer key: expanded (15,248 characters).
+- Preliminary source and verification register: expanded (20,349 characters); all religious entries UNVERIFIED.
+- Dedicated expanded-draft pending-work checklist committed (11,649 characters).
+- Two original non-depictive SVG visuals redesigned: Knowledge Tree and Annual Personal Knowledge Plan.
+- Online locators checked for Qur'anic passages, Hadith reports about seeking knowledge, Hanafi discussions of personal and communal learning obligations, al-Ghazali's *Kitab al-'Ilm* and selected academic research. Online discovery is not printed-source collation.
+- Specialist Hadith, Hanafi fiqh, qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi, academic, educational, Urdu/Arabic, safeguarding, accessibility and editorial reviews remain pending.
+- Browser and print rendering inspection of both SVGs remains pending.
+- Publication: Not approved.
 
 ## Committed Chapter 01 package
 
@@ -107,6 +106,15 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - [Preliminary source register](../chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
 - [Knowledge tree diagram SVG](../chapters/visuals/CHAPTER-01-KNOWLEDGE-TREE-DIAGRAM.svg)
 - [Personal knowledge plan template SVG](../chapters/visuals/CHAPTER-01-PERSONAL-KNOWLEDGE-PLAN-TEMPLATE.svg)
+
+## Expanded Chapter 01 Package
+
+- [Expanded Urdu-first learner manuscript](../chapters/CHAPTER-01-KNOWLEDGE-IN-THE-ISLAMIC-WORLDVIEW.md)
+- [Expanded teacher answer key](../chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Expanded preliminary source register](../chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Knowledge tree diagram SVG](../chapters/visuals/CHAPTER-01-KNOWLEDGE-TREE-DIAGRAM.svg)
+- [Annual personal knowledge plan SVG](../chapters/visuals/CHAPTER-01-PERSONAL-KNOWLEDGE-PLAN-TEMPLATE.svg)
+- [Expanded-draft pending-work checklist](../chapters/pending-work/CHAPTER-01-EXPANDED-DRAFT-PENDING-WORK.md)
 
 ## Editorial Notes
 
