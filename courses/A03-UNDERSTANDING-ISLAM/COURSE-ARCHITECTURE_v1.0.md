@@ -1,6 +1,6 @@
 # A03 Course Architecture — v1.0 (reconciliation)
 
-**Status: manuscript workspace exists.** A03's workspace was opened on 18 December 2026 and now holds eleven drafted chapter manuscripts (of the planned twelve) with separate answer keys, original SVG visuals, a chapter index, a scope/source plan and completion records — plus the planning documents below. This architecture document reconciles that workspace with the Master Curriculum Catalogue instead of duplicating it.
+**Status: manuscript workspace exists.** A03's workspace was opened on 18 December 2026 and now holds twelve drafted chapter manuscripts (of the planned twelve) with separate answer keys, original SVG visuals, a chapter index, a scope/source plan and completion records — plus the planning documents below. This architecture document reconciles that workspace with the Master Curriculum Catalogue instead of duplicating it.
 
 ## Course Identity
 
@@ -13,13 +13,13 @@
 
 ## Existing Manuscript Workspace
 
-- Chapters 1–11 of 12: first Urdu editorial drafts with separate answer keys and original non-depictive SVG visuals
+- Chapters 1–12 of 12: first Urdu editorial drafts with separate answer keys and original non-depictive SVG visuals
 - Chapter index, scope and source plan, completion status records (see the workspace README)
 - Honest status: **first drafts; printed-source collation, qualified scholarly review, copy-edit and publication approval remain pending** (central pending-work tracker)
 
 ## Reconciliation With the Catalogue
 
-The Master Curriculum Catalogue's twelve-chapter list for A03 maps one-to-one onto the workspace's chapter sequence. Chapters 1–11 are drafted; Chapter 12 remains planned and follows the chapter outline in `books/VOLUME-01/chapter-outlines/`. No chapter is added, removed or retitled by this architecture.
+The Master Curriculum Catalogue's twelve-chapter list for A03 maps one-to-one onto the workspace's chapter sequence. Chapters 1–12 are drafted; the full first-draft sequence is present in `books/VOLUME-01/chapter-outlines/`. No chapter is added, removed or retitled by this architecture.
 
 ## Proposed Table of Contents
 
@@ -36,7 +36,7 @@ The Master Curriculum Catalogue's twelve-chapter list for A03 maps one-to-one on
 | 9 | Introduction to the Hanafi School. | First editorial draft |
 | 10 | Ijma, Qiyas and Islamic Legal Reasoning. | First editorial draft |
 | 11 | Worship, Ethics and Social Responsibility. | First editorial draft |
-| 12 | Living Islam as a Complete Way of Life. | Planned — outline only |
+| 12 | Living Islam as a Complete Way of Life. | First editorial draft |
 
 ## Pathway Editions
 
