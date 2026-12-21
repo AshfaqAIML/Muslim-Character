@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Structure of a categorical syllogism</title>
+<desc id="desc">A clear diagram presents a two-premise categorical syllogism, the conclusion, and the minor, middle and major terms. It shows that the middle term links the minor and major terms.</desc>
+<rect width="1200" height="900" fill="#f7f5ef"/>
+<text x="600" y="60" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="36" font-weight="700" fill="#182b3a">Categorical Syllogism — قیاسِ اقترانی</text>
+<text x="600" y="106" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="22" fill="#52616b">Two premises, three terms, one conclusion</text>
+<rect x="160" y="160" width="880" height="135" rx="24" fill="#e5edf4" stroke="#38556b" stroke-width="3"/>
+<text x="600" y="205" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="24" font-weight="700" fill="#18364b">مقدمہ اول — Major Premise</text>
+<text x="600" y="255" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="30" fill="#18364b">Every M is P</text>
+<text x="600" y="280" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="17" fill="#18364b">Every mammal is an animal</text>
+<rect x="160" y="320" width="880" height="135" rx="24" fill="#e6efe7" stroke="#476b50" stroke-width="3"/>
+<text x="600" y="365" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="24" font-weight="700" fill="#274b30">مقدمہ دوم — Minor Premise</text>
+<text x="600" y="415" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="30" fill="#274b30">Every S is M</text>
+<text x="600" y="440" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="17" fill="#274b30">Every dog is a mammal</text>
+<path d="M600 455 V500" stroke="#536574" stroke-width="4"/>
+<path d="M580 485 L600 510 L620 485" fill="none" stroke="#536574" stroke-width="4"/>
+<rect x="160" y="520" width="880" height="145" rx="24" fill="#f3eadb" stroke="#8b6b3c" stroke-width="3"/>
+<text x="600" y="565" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="25" font-weight="700" fill="#5c4527">نتیجہ — Conclusion</text>
+<text x="600" y="615" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="32" fill="#5c4527">Every S is P</text>
+<text x="600" y="646" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="18" fill="#5c4527">Every dog is an animal</text>
+<g font-family="Noto Sans, sans-serif" text-anchor="middle">
+<rect x="105" y="710" width="300" height="115" rx="18" fill="#ffffff" stroke="#52758d" stroke-width="2"/>
+<text x="255" y="751" font-size="25" font-weight="700" fill="#24495e">S — حدِ اصغر</text><text x="255" y="788" font-size="21" fill="#24495e">Subject of conclusion</text><text x="255" y="813" font-size="17" fill="#52616b">Dog</text>
+<rect x="450" y="710" width="300" height="115" rx="18" fill="#ffffff" stroke="#6c805a" stroke-width="2"/>
+<text x="600" y="751" font-size="25" font-weight="700" fill="#3d572d">M — حدِ اوسط</text><text x="600" y="788" font-size="21" fill="#3d572d">Connects both premises</text><text x="600" y="813" font-size="17" fill="#52616b">Mammal</text>
+<rect x="795" y="710" width="300" height="115" rx="18" fill="#ffffff" stroke="#9a7547" stroke-width="2"/>
+<text x="945" y="751" font-size="25" font-weight="700" fill="#6b4a26">P — حدِ اکبر</text><text x="945" y="788" font-size="21" fill="#6b4a26">Predicate of conclusion</text><text x="945" y="813" font-size="17" fill="#52616b">Animal</text>
+</g>
+<text x="600" y="870" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="18" fill="#2c3940">Valid form does not by itself prove that premises are true.</text>
+</svg>
