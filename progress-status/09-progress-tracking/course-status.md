@@ -1,3 +1,11 @@
+### A03 — Chapter 11 initial editorial package — 21 December 2026
+
+Chapter 11 — *Worship, Ethics and Social Responsibility* (عبادت، اخلاق اور معاشرتی ذمہ داری) — now has a first Urdu editorial manuscript, separate teacher answer key, preliminary chapter-specific source register, pending-work checklist and two original SVG learning aids. The manuscript follows the approved outline: worship and character (Salah, Sawm and Zakat), duties to parents, relatives, neighbours and the needy, honesty in trade and work, and a one-week reflection on how prayer affects daily interactions. The required chapter-end “حوالہ جات اور مزید مطالعہ” section is included.
+
+A03 first-draft progress is now **11/12 manuscripts and 11/12 separate answer keys**. Chapter 12 remains planned — *Living Islam as a Complete Way of Life*. Online locator checks were made for Qur'an 29:45, 2:183, 4:36, 16:90 and 9:103 and for selected reports in Sahih al-Bukhari; these are locator checks only. Printed Mushaf/Kanz-ul-Iman comparison, printed Hadith editions and numbering, qualified Hanafi scholarly review, A08 cross-check for legal rulings, education, Urdu, safeguarding, accessibility and publication QA remain open. No scholarly approval, fatwa or publication clearance is implied.
+
+---
+
 ### A01 — Chapter 10 initial editorial package — 21 December 2026
 
 Chapter 10 — *Living With Awareness of Allah* (اللہ تعالیٰ کی نگرانی کے شعور کے ساتھ زندگی گزارنا) — now has an initial Urdu-first learner manuscript, separate teacher answer key, preliminary source register, chapter-specific pending-work checklist and two original SVG learning aids. The manuscript follows the controlling outline: the Jibril/Ihsan teaching theme, honesty when alone, a selected morning/evening remembrance routine, pausing before actions, nightly one-line self-review, A01 course recap, one continuing habit and the bridge to A02 — Foundations of Iman. It includes a seven-day personal awareness plan.
@@ -607,7 +615,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 |---|---:|---|---:|---|
 | [A01 — Knowing Allah](../../courses/A01-KNOWING-ALLAH/README.md) | 1 | Core textbook Chapters 01–10 manuscripts, separate keys and preliminary source registers; Chapters 02–10 have two visuals each; separate YE-01 child edition has 12 drafts | 10 / 10 core chapters; YE-01 12 / 12 | Chapters 01–10 initial editorial drafts; source collation, specialist Aqeedah/fiqh/Hadith review, educational, Urdu, safeguarding, accessibility and production QA required |
 | [A02 — Foundations of Iman](../../courses/A02-FOUNDATIONS-OF-IMAN/README.md) | 1 | Dedicated A02 workspace | 12 / 12 | First drafts; review required |
-| [A03 — Understanding Islam](../../courses/A03-UNDERSTANDING-ISLAM/README.md) | 1 | Dedicated A03 workspace; Chapters 1–10 manuscripts, separate keys and original SVGs | 10 / 12 | Paused by owner; resume at Chapter 11; review required |
+| [A03 — Understanding Islam](../../courses/A03-UNDERSTANDING-ISLAM/README.md) | 1 | Dedicated A03 workspace; Chapters 1–11 manuscripts and separate keys; original SVGs; Chapter 11 source register and pending-work checklist | 11 / 12 | Chapter 12 remains; source, Hanafi scholarly, educational, Urdu, safeguarding and publication review required |
 | A04 — Qur'anic Sciences | 1 | No manuscript workspace found | 0 / planned | Planned |
 | [A05 — Tafsir and Thematic Study](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/README.md) | 3 | Volume I Chapters 01–04, Volume II Chapters 05–08 and Volume III Chapters 09–13 drafts, separate answer keys, source registers and twenty-six original SVGs | 13 / 13 | First-draft set complete; source and specialist review required |
 | [A06 — Hadith and Sunnah](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/README.md) | 2 | Volume I Chapters 01–06 and Volume II Chapters 07–14 manuscripts, separate keys, source registers and twenty-eight original SVGs | 14 / 14 | First-draft set complete; print collation and specialist review pending |
