@@ -4,7 +4,7 @@
 <defs>
   <linearGradient id="paper" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#fbf7ed"/><stop offset="1" stop-color="#edf2ed"/></linearGradient>
   <style>
-    .heading{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:42px;fill:#173c38}
+    .heading{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:42px;fill:#173c38}.hero{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:42px;fill:#fffdf5}.headernote{fill:#dce9df}
     .sub{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:25px;fill:#52685f}
     .arabic{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:38px;fill:#173c38}
     .urdu{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:29px;fill:#263e39}
@@ -16,8 +16,8 @@
 </defs>
 <rect width="1200" height="1450" fill="url(#paper)"/>
 <rect x="48" y="42" width="1104" height="154" rx="26" fill="#1d4941"/>
-<text x="600" y="106" text-anchor="middle" class="heading" fill="#fffdf5">اسمائے حسنیٰ: نام اور مفہوم ملائیں</text>
-<text x="600" y="153" text-anchor="middle" class="tiny" fill="#dce9df">A01 • Chapter 04 • Matching activity</text>
+<text x="600" y="106" text-anchor="middle" class="hero">اسمائے حسنیٰ: نام اور مفہوم ملائیں</text>
+<text x="600" y="153" text-anchor="middle" class="tiny headernote">A01 • Chapter 04 • Matching activity</text>
 <text x="80" y="246" class="sub">طالب علم: ____________________________</text>
 <text x="690" y="246" class="sub">تاریخ: __________________</text>
 <text x="80" y="295" class="sub">ہدایات: بائیں طرف ہر نام کو دائیں طرف مناسب ابتدائی مفہوم سے ملائیں۔</text>
