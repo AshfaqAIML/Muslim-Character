@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" role="img" aria-labelledby="title desc">
+  <title id="title">دل سے عمل تک — رحمت، شکر، امید اور محبت</title>
+  <desc id="desc">A non-depictive conceptual flow diagram linking awareness of mercy, gratitude, hope and love to observable actions such as repentance, prayer, remembrance, justice, kindness and responsible use of blessings. It does not depict the heart, soul or unseen as physical forms.</desc>
+  <rect width="1280" height="900" fill="#f7f8f5"/>
+  <rect x="32" y="28" width="1216" height="844" rx="28" fill="#fff" stroke="#d3dbd4" stroke-width="2"/>
+  <text x="640" y="88" text-anchor="middle" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="40" fill="#315146">دل سے عمل تک</text>
+  <text x="640" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#64736b">رحمت، شکر، امید اور محبت کے عملی اثرات</text>
+  <g font-family="Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <rect x="125" y="180" width="480" height="115" rx="20" fill="#edf4ee" stroke="#c8d9ca" stroke-width="2"/>
+    <text x="365" y="222" font-size="29" fill="#365541">رحمت</text><text x="365" y="260" font-size="19" fill="#617263">اللہ تعالیٰ کی رحمت سے امید</text>
+    <rect x="675" y="180" width="480" height="115" rx="20" fill="#f6f2e7" stroke="#e0d7c2" stroke-width="2"/>
+    <text x="915" y="222" font-size="29" fill="#665739">شکر</text><text x="915" y="260" font-size="19" fill="#786c52">نعمت کو پہچاننا اور قدر کرنا</text>
+    <rect x="125" y="340" width="480" height="115" rx="20" fill="#eef4f5" stroke="#cbdcde" stroke-width="2"/>
+    <text x="365" y="382" font-size="29" fill="#365a62">امید</text><text x="365" y="420" font-size="19" fill="#61777c">دعا، رجوع اور اصلاح کا حوصلہ</text>
+    <rect x="675" y="340" width="480" height="115" rx="20" fill="#f5efec" stroke="#e0cec5" stroke-width="2"/>
+    <text x="915" y="382" font-size="29" fill="#704f42">محبت</text><text x="915" y="420" font-size="19" fill="#876b5d">اطاعت، ذکر اور خیر کی طلب</text>
+    <path d="M365 295 V325 M915 295 V325 M365 455 V500 M915 455 V500" stroke="#8b9d91" stroke-width="4" fill="none"/>
+    <path d="M352 313 L365 330 L378 313 M902 313 L915 330 L928 313 M352 488 L365 505 L378 488 M902 488 L915 505 L928 488" stroke="#8b9d91" stroke-width="4" fill="none"/>
+    <rect x="125" y="510" width="1030" height="112" rx="18" fill="#f1f4ef" stroke="#d3ddd0" stroke-width="2"/>
+    <text x="640" y="553" font-size="27" fill="#3e5846">دل کی کیفیت سے روزمرہ عمل تک</text>
+    <text x="640" y="591" font-size="19" fill="#647466">توبہ • دعا • ذکر • عدل • رحم • امانت • نعمت کا درست استعمال</text>
+    <path d="M640 622 V670" stroke="#8b9d91" stroke-width="4" fill="none"/>
+    <path d="M627 655 L640 672 L653 655" stroke="#8b9d91" stroke-width="4" fill="none"/>
+    <rect x="245" y="675" width="790" height="105" rx="20" fill="#eaf2eb" stroke="#c7d7c8" stroke-width="2"/>
+    <text x="640" y="718" font-size="27" fill="#315146">متوازن اور ذمہ دارانہ زندگی</text>
+    <text x="640" y="752" font-size="19" fill="#5d7163">امید کے ساتھ اصلاح، شکر کے ساتھ خدمت، محبت کے ساتھ اطاعت</text>
+  </g>
+  <text x="640" y="840" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="17" fill="#64736b">تصوری خاکہ ہے؛ کسی باطنی کیفیت یا روح کی جسمانی تصویر نہیں۔</text>
+</svg>
