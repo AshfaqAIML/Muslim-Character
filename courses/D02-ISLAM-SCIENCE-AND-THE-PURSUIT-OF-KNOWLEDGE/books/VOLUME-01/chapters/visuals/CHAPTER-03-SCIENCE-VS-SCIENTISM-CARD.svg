@@ -1,21 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">سائنس اور سائنس پرستی میں فرق</title>
-<desc id="desc">دو تقابلی کارڈ۔ سائنس قدرتی دنیا کے قابلِ جانچ سوالات کی منظم تحقیق ہے؛ سائنس پرستی فلسفیانہ دعویٰ ہے کہ صرف سائنسی طریقہ ہی تمام معتبر علم یا معنی خیز سوالات کا فیصلہ کر سکتا ہے۔ نچلے حصے میں متوازن رویہ بیان کیا گیا ہے۔</desc>
-<rect width="1200" height="760" rx="28" fill="#f7f8fc"/>
-<text x="600" y="70" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="36" font-weight="700" fill="#18233b">سائنس ≠ سائنس پرستی</text>
-<text x="600" y="112" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="19" fill="#526078">اصطلاحات کو واضح رکھیں؛ تنقید کو تحقیق دشمنی نہ بنائیں</text>
-<rect x="75" y="165" width="500" height="385" rx="24" fill="#e5f1ff" stroke="#4b83bd" stroke-width="3"/>
-<text x="325" y="220" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="32" font-weight="700" fill="#16416d">سائنس</text>
-<text x="120" y="285" font-family="Noto Sans, sans-serif" font-size="22" fill="#20344d">
-<tspan x="120" dy="0">• قدرتی دنیا کا منظم مطالعہ</tspan><tspan x="120" dy="54">• مشاہدہ، تجربہ اور پیمائش</tspan><tspan x="120" dy="54">• شواہد کے مطابق نتائج</tspan><tspan x="120" dy="54">• تنقید اور نظرثانی کی گنجائش</tspan>
-</text>
-<rect x="625" y="165" width="500" height="385" rx="24" fill="#fff0e5" stroke="#c47b48" stroke-width="3"/>
-<text x="875" y="220" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="32" font-weight="700" fill="#80451e">سائنس پرستی</text>
-<text x="670" y="285" font-family="Noto Sans, sans-serif" font-size="22" fill="#4b3325">
-<tspan x="670" dy="0">• ایک فلسفیانہ موقف</tspan><tspan x="670" dy="54">• سائنس کو ہر علم کا واحد معیار</tspan><tspan x="670" dy="54">• معنی اور اخلاق کو بھی اسی تک محدود کرنا</tspan><tspan x="670" dy="54">• خود بھی فلسفیانہ دلیل کا محتاج</tspan>
-</text>
-<rect x="145" y="590" width="910" height="105" rx="20" fill="#e8f4eb" stroke="#57936c" stroke-width="2"/>
-<text x="600" y="632" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="25" font-weight="700" fill="#205b40">متوازن رویہ</text>
-<text x="600" y="668" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="20" fill="#234535">سائنس کی مضبوط شواہد پر مبنی کامیابیوں کا احترام کریں، اور ہر سوال کے لیے مناسب علمی طریقہ اختیار کریں۔</text>
-<text x="600" y="730" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="15" fill="#667085">یہ تعلیمی خاکہ ہے؛ اصطلاح scientism کی تعریف مختلف علمی مباحث میں مختلف ہو سکتی ہے۔</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">سائنس اور سائنس پرستی — ایک محتاط امتیاز</title>
+<desc id="desc">سائنس کی تحقیقی سرگرمی اور scientism کی متنازع فلسفیانہ اصطلاح میں فرق۔ نیچے وضاحت ہے کہ سائنس پرستی کی اصطلاح ہر مصنف میں یکساں نہیں اور اس پر تنقید سائنس کی مخالفت نہیں۔</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eff2f4"/></linearGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#23313a" flood-opacity=".1"/></filter>
+</defs>
+<rect width="1440" height="900" rx="34" fill="url(#bg)"/>
+<text x="720" y="84" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="46" font-weight="700" fill="#1b3442">سائنس اور سائنس پرستی</text>
+<text x="720" y="132" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="23" fill="#5a6c75">ایک تحقیقی سرگرمی، ایک متنازع فلسفیانہ اصطلاح</text>
+<g filter="url(#shadow)">
+  <rect x="75" y="190" width="610" height="430" rx="28" fill="#ffffff" stroke="#5489ac" stroke-width="3"/>
+  <rect x="755" y="190" width="610" height="430" rx="28" fill="#ffffff" stroke="#b27d56" stroke-width="3"/>
+</g>
+<g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif">
+  <rect x="75" y="190" width="610" height="100" rx="28" fill="#e6f1f8"/>
+  <text x="380" y="254" text-anchor="middle" font-size="40" font-weight="700" fill="#225879">سائنس</text>
+  <text x="125" y="350" font-size="26" fill="#31576f">• قدرتی مظاہر کا منظم مطالعہ</text>
+  <text x="125" y="407" font-size="26" fill="#31576f">• سوال، شواہد اور مناسب طریقہ</text>
+  <text x="125" y="464" font-size="26" fill="#31576f">• تنقیدی جائزہ اور شفافیت</text>
+  <text x="125" y="521" font-size="26" fill="#31576f">• نئی شہادت پر نظرثانی</text>
+  <text x="380" y="578" text-anchor="middle" font-size="20" fill="#607b8a">ایک متنوع علمی و تحقیقی سرگرمی</text>
+
+  <rect x="755" y="190" width="610" height="100" rx="28" fill="#f7ede5"/>
+  <text x="1060" y="254" text-anchor="middle" font-size="40" font-weight="700" fill="#80502e">سائنس پرستی</text>
+  <text x="805" y="350" font-size="25" fill="#755337">• فلسفیانہ مباحث کی متنازع اصطلاح</text>
+  <text x="805" y="407" font-size="25" fill="#755337">• بعض صورتوں میں سائنس کو واحد</text>
+  <text x="835" y="446" font-size="25" fill="#755337">معتبر علم کا معیار سمجھنا</text>
+  <text x="805" y="503" font-size="25" fill="#755337">• تعریف اور استعمال میں اختلاف</text>
+  <text x="805" y="560" font-size="25" fill="#755337">• منصفانہ دلیل اور سیاق درکار</text>
+  <text x="1060" y="594" text-anchor="middle" font-size="18" fill="#8b745f">ہر مصنف اس اصطلاح کو ایک ہی معنی میں نہیں لیتا</text>
+</g>
+<rect x="150" y="675" width="1140" height="140" rx="26" fill="#193e36" filter="url(#shadow)"/>
+<g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+  <text x="720" y="730" font-size="34" font-weight="700" fill="#ffffff">متوازن رویہ</text>
+  <text x="720" y="775" font-size="24" fill="#e2eee7">سائنسی شواہد کا احترام کریں؛ ہر سوال کے لیے مناسب علمی طریقہ اختیار کریں۔</text>
+</g>
+<text x="720" y="866" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="19" fill="#5e6d75">سائنس پرستی کی اصطلاح کو غیر محتاط الزام یا سائنس کی مخالفت کے معنی میں استعمال نہ کریں۔</text>
 </svg>
