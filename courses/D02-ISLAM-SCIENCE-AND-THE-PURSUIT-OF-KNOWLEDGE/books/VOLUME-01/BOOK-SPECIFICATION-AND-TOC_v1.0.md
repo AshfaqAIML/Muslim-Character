@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Chapter 01–11 packages committed; Chapter 01 expanded on 21 December 2026.** Manuscripts remain unapproved drafts; all religious source entries and publication gates remain open. No scholarly approval or publication clearance is implied.
 
 ## Book Identity
 
