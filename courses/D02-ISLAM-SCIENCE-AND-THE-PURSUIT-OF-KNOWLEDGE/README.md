@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D02
 
-This D02 workspace contains the course architecture, volume specifications and chapter outlines, plus initial Urdu-first editorial packages for Chapters 01–12. The manuscript is an unreviewed draft; its source register is preliminary and all leads remain UNVERIFIED. No scholarly approval or publication clearance is implied.
+This D02 workspace contains the course architecture, volume specifications and chapter outlines, plus initial Urdu-first editorial packages for Chapters 01–13. The manuscript is an unreviewed draft; its source register is preliminary and all leads remain UNVERIFIED. No scholarly approval or publication clearance is implied.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This D02 workspace contains the course architecture, volume specifications and c
 - Core textbook: *Islam and Science: Revelation, Investigation, Discovery and Human Knowledge*
 - Planned volumes: 2 · Planned chapters: 15
 - Target age: 14–25 · Prerequisites: A01, A04 and D01
-- Status: **Chapters 01–12 initial packages drafted (12/15); Chapters 13–15 remain planned**
+- Status: **Chapters 01–13 initial packages drafted (13/15); Chapters 14–15 remain planned**
 
 ## Chapter production status
 
