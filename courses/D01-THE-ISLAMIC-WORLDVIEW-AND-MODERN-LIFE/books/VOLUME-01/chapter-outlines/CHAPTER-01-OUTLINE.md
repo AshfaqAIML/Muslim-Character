@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 1
 - **Target Learner:** 14–25
-- **Chapter Status:** Initial five-file editorial package committed — 20 December 2026; human review pending
+- **Chapter Status:** Expanded Urdu-first educational first draft and updated supporting package committed — 21 December 2026; all human review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Expanded educational first draft committed.** The official purpose, learning objectives, three topics, key questions and practical application below remain the controlling structure. The manuscript has been expanded without changing the permanent chapter ID or title. Nothing has been approved by qualified scholars; all religious source leads remain UNVERIFIED.
 
 ## Chapter Purpose
 
@@ -89,10 +89,10 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Chapter Development Status — 20 December 2026
 
-- Initial Urdu-first manuscript: committed
+- Expanded Urdu-first manuscript: committed; original chapter purpose, objectives and topic sequence preserved
 - Separate teacher answer key: committed
-- Preliminary source and verification register: committed; all entries UNVERIFIED
-- Two accessible editable SVG visuals: committed
+- Expanded preliminary source and verification register: committed; academic and religious entries remain UNVERIFIED
+- Two accessible non-depictive SVG visuals: updated and committed; browser, print and accessibility testing pending
 - Printed-source collation: pending
 - Scholarly, educational, editorial, safeguarding and accessibility review: pending
 - Publication: not approved; publication gates remain open
