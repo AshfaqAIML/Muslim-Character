@@ -1,26 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
-<title id="title">Meaning and purpose comparison table</title>
-<desc id="desc">A two-column educational comparison of a purpose grounded in Islamic belief and personal goals chosen within that purpose, with a caution against caricaturing other views.</desc>
-<rect width="1200" height="620" fill="#f8fafc"/>
-<text x="600" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#172033">Purpose and Personal Meaning | مقصد اور ذاتی معنی</text>
-<rect x="70" y="95" width="510" height="390" rx="14" fill="#eaf0fb" stroke="#58719b" stroke-width="2"/>
-<rect x="620" y="95" width="510" height="390" rx="14" fill="#eaf5ef" stroke="#56816b" stroke-width="2"/>
-<g font-family="Arial,sans-serif" fill="#172033">
-<text x="325" y="145" text-anchor="middle" font-size="23" font-weight="700">Foundational purpose</text>
-<text x="325" y="180" text-anchor="middle" font-size="20">بنیادی مقصد</text>
-<text x="875" y="145" text-anchor="middle" font-size="23" font-weight="700">Personal goals</text>
-<text x="875" y="180" text-anchor="middle" font-size="20">ذاتی اہداف</text>
-<g font-size="18">
-<text x="105" y="235">• Grounded in divine guidance</text>
-<text x="105" y="280">• Frames worship and accountability</text>
-<text x="105" y="325">• Gives ethical direction to choices</text>
-<text x="105" y="370">• Not invented solely by preference</text>
-<text x="655" y="235">• Chosen by a person within limits</text>
-<text x="655" y="280">• May include study, work or service</text>
-<text x="655" y="325">• Can change with life circumstances</text>
-<text x="655" y="370">• Must remain ethically responsible</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 900" role="img" aria-labelledby="title desc">
+<title id="title">بنیادی مقصد، ذاتی اہداف اور معنیِ زندگی کے فلسفیانہ سوالات</title>
+<desc id="desc">ایک تعلیمی تقابلی چارٹ۔ بائیں حصہ اسلامی تصور میں بنیادی مقصد کو الٰہی ہدایت اور بندگی سے وابستہ دکھاتا ہے۔ درمیانی حصہ ذاتی اہداف جیسے تعلیم، روزگار، خاندان اور خدمت کو بنیادی مقصد کے اندر منتخب منصوبوں کے طور پر دکھاتا ہے۔ دائیں حصہ فلسفیانہ مباحث میں subjective، objective اور God-based accounts of meaning کی موجودگی اور اختلافات کو بیان کرتا ہے۔ چارٹ تمام غیر مذہبی موقفوں کو ایک نظریے میں محدود نہیں کرتا۔</desc>
+<rect width="1500" height="900" fill="#fbfaf7"/>
+<text x="750" y="58" text-anchor="middle" font-size="39" font-family="Noto Nastaliq Urdu, serif" fill="#173f52">مقصد اور معنیِ زندگی</text>
+<text x="750" y="103" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#52616b">بنیادی مقصد، ذاتی اہداف اور فلسفیانہ بحث کے درمیان فرق</text>
+
+<rect x="55" y="150" width="430" height="480" rx="22" fill="#e8eef8" stroke="#58719b" stroke-width="3"/>
+<text x="270" y="205" text-anchor="middle" font-size="29" font-family="Noto Nastaliq Urdu, serif" fill="#203d61">اسلامی بنیادی مقصد</text>
+<text x="270" y="245" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#405b7c">FOUNDATIONAL PURPOSE</text>
+<g font-family="Noto Nastaliq Urdu, serif" font-size="21" fill="#233746" text-anchor="middle">
+<text x="270" y="320">خالق کی ہدایت</text>
+<text x="270" y="370">بندگی اور عبادت</text>
+<text x="270" y="420">اخلاقی ذمہ داری</text>
+<text x="270" y="470">عدل اور امانت</text>
+<text x="270" y="520">آخرت کی جواب دہی</text>
 </g>
+<text x="270" y="585" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#405b7c">The chapter's Islamic standpoint</text>
+
+<rect x="535" y="150" width="430" height="480" rx="22" fill="#e7f3ec" stroke="#56816b" stroke-width="3"/>
+<text x="750" y="205" text-anchor="middle" font-size="29" font-family="Noto Nastaliq Urdu, serif" fill="#1c4936">ذاتی اہداف</text>
+<text x="750" y="245" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#385b49">PERSONAL GOALS</text>
+<g font-family="Noto Nastaliq Urdu, serif" font-size="21" fill="#233746" text-anchor="middle">
+<text x="750" y="320">تعلیم اور ہنر</text>
+<text x="750" y="370">حلال روزگار</text>
+<text x="750" y="420">خاندان اور تعلقات</text>
+<text x="750" y="470">خدمت اور تحقیق</text>
+<text x="750" y="520">صحت اور جائز ترقی</text>
 </g>
-<rect x="130" y="515" width="940" height="65" rx="12" fill="#fff3df" stroke="#a77939" stroke-width="1.5"/>
-<text x="600" y="555" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#493719">Do not caricature other philosophies; compare clearly defined positions fairly.</text>
+<text x="750" y="585" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#385b49">Chosen projects within ethical limits</text>
+
+<rect x="1015" y="150" width="430" height="480" rx="22" fill="#fff1df" stroke="#a77939" stroke-width="3"/>
+<text x="1230" y="205" text-anchor="middle" font-size="29" font-family="Noto Nastaliq Urdu, serif" fill="#70431e">فلسفیانہ مباحث</text>
+<text x="1230" y="245" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#84552d">PHILOSOPHICAL ACCOUNTS</text>
+<g font-family="Noto Nastaliq Urdu, serif" font-size="20" fill="#233746" text-anchor="middle">
+<text x="1230" y="320">Subjective: وابستگی اور اہداف</text>
+<text x="1230" y="375">Objective: قدر اور قابلِ قدر عمل</text>
+<text x="1230" y="430">God-based: خدا اور مقصد</text>
+<text x="1230" y="485">دیگر موقف اور اندرونی اختلافات</text>
+</g>
+<text x="1230" y="585" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#84552d">No single consensus across all theories</text>
+
+<rect x="90" y="690" width="1320" height="135" rx="20" fill="#ffffff" stroke="#9aabb5" stroke-width="2"/>
+<text x="750" y="735" text-anchor="middle" font-size="25" font-family="Noto Nastaliq Urdu, serif" fill="#173f52">منصفانہ تقابل کے تین اصول</text>
+<g font-family="Noto Nastaliq Urdu, serif" font-size="19" fill="#34495a" text-anchor="middle">
+<text x="320" y="785">مخصوص مفکر اور ماخذ منتخب کریں</text>
+<text x="750" y="785">اصطلاحات اور دلیل واضح کریں</text>
+<text x="1180" y="785">اختلاف اور حدود تسلیم کریں</text>
+</g>
+<text x="750" y="865" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#52616b">تعلیمی خاکہ — تقابل کا مقصد کسی موقف کو مسخ کرنا نہیں؛ طلبہ سے ذاتی اعتقاد ظاہر کرنا لازم نہیں۔</text>
 </svg>
