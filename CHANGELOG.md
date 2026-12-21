@@ -419,3 +419,15 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Updated the A01 course README and chapter, assessment, review and visual indexes; refreshed the course directory, central course-status ledger and architecture tracker.
 - A01 core textbook first-draft progress: **10/10 initial editorial manuscripts**. The separate YE-01 child edition remains **12/12** and is tracked independently.
 - All new source leads remain **UNVERIFIED**. Printed-source collation, Hadith takhrij, adhkar authentication, qualified Hanafi-Maturidi/Ahl-e-Sunnat Aqeedah review, educational, Urdu/Arabic, safeguarding, accessibility, editorial and final production gates remain open. No scholarly approval, fatwa or publication clearance is implied.
+
+
+## 21 December 2026 — A03 Chapter 11 initial editorial package
+
+- Added the Urdu-first learner manuscript for **A03 — Chapter 11: Worship, Ethics and Social Responsibility** (عبادت، اخلاق اور معاشرتی ذمہ داری), aligned with the controlling outline.
+- Added a separate teacher answer key, preliminary chapter-specific source register and pending-work checklist.
+- Added two original non-depictive SVG learning resources: the **Worship-to-Ethics Flow** and **Social Duties Checklist**.
+- The manuscript integrates the moral and social dimensions of Salah, Sawm and Zakat; duties to parents, relatives, neighbours and people in need; truthful trade and work; and the one-week prayer-to-interaction reflection. It includes the required chapter-end “حوالہ جات اور مزید مطالعہ — References and Further Reading” section.
+- Online locators were checked for Qur'an 29:45, 2:183, 4:36, 16:90 and 9:103, and selected Sahih al-Bukhari reports. These are not printed-source collation or scholarly approval. No unverified Arabic matn or translation is presented as authenticated; legal rulings remain within the A08 boundary.
+- Updated the A03 README, chapter index, asset register, completion status, consolidated chapters outline, course architecture, central course-status ledger, architecture tracker and main course directory.
+- A03 first-draft progress: **11/12 manuscripts and 11/12 answer keys**. Chapter 12 remains planned.
+- Printed-source collation, Hadith edition/numbering checks, qualified Hanafi scholarly review, A08 legal cross-check, educational, Urdu, safeguarding, accessibility and publication gates remain open. No fatwa or publication clearance is implied.
