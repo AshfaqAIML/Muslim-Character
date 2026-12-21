@@ -1,12 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">ریاضی اور فلکیات کی علمی روایت</title><desc id="desc">مختلف تہذیبوں اور علمی مراکز کے باہمی اثرات کی غیر خطی زمانی جھلک: قدیم ریاضیاتی روایتیں، ہندوستانی عددی علم، الخوارزمی، ابتدائی زیج، بعد کے رصدگاہی مراکز اور جدید علمی تحقیق۔</desc>
-<defs><style>.t{font-family:Arial,'Noto Sans Arabic',sans-serif;fill:#172033}.h{font-size:34px;font-weight:700}.sub{font-size:19px;fill:#475569}.box{fill:#f8fafc;stroke:#475569;stroke-width:2;rx:16}.year{font-size:20px;font-weight:700}.txt{font-size:18px}</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6" fill="#64748b"/></marker></defs>
-<rect width="1200" height="760" fill="#fff"/><text x="600" y="58" text-anchor="middle" class="t h">ریاضی اور فلکیات: ایک مشترکہ علمی سفر</text><text x="600" y="96" text-anchor="middle" class="t sub">علمی ترقی مختلف تہذیبوں کے مشاہدے، ترجمے، تنقید اور تعاون سے آگے بڑھی</text>
-<path d="M130 355H1070" stroke="#64748b" stroke-width="5" fill="none" marker-end="url(#arr)"/>
-<g><circle cx="150" cy="355" r="13" fill="#334155"/><rect x="45" y="155" width="215" height="150" class="box"/><text x="152" y="190" text-anchor="middle" class="t year">قدیم زمانے</text><text x="152" y="230" text-anchor="middle" class="t txt">بابلی، مصری، یونانی،</text><text x="152" y="258" text-anchor="middle" class="t txt">ہندوستانی اور دیگر</text><text x="152" y="286" text-anchor="middle" class="t txt">ریاضیاتی روایتیں</text></g>
-<g><circle cx="375" cy="355" r="13" fill="#334155"/><rect x="270" y="420" width="215" height="155" class="box"/><text x="377" y="458" text-anchor="middle" class="t year">ابتدائی عباسی دور</text><text x="377" y="498" text-anchor="middle" class="t txt">ترجمہ، عددی نظام،</text><text x="377" y="526" text-anchor="middle" class="t txt">حسابی اور فلکیاتی</text><text x="377" y="554" text-anchor="middle" class="t txt">جدولوں کی تدوین</text></g>
-<g><circle cx="600" cy="355" r="13" fill="#334155"/><rect x="495" y="155" width="215" height="150" class="box"/><text x="602" y="190" text-anchor="middle" class="t year">الخوارزمی</text><text x="602" y="230" text-anchor="middle" class="t txt">الجبر کی منظم تدریس،</text><text x="602" y="258" text-anchor="middle" class="t txt">حساب اور زیج سے</text><text x="602" y="286" text-anchor="middle" class="t txt">وابستہ کام</text></g>
-<g><circle cx="825" cy="355" r="13" fill="#334155"/><rect x="720" y="420" width="215" height="155" class="box"/><text x="827" y="458" text-anchor="middle" class="t year">بعد کے علمی مراکز</text><text x="827" y="498" text-anchor="middle" class="t txt">مراغہ، سمرقند اور</text><text x="827" y="526" text-anchor="middle" class="t txt">دیگر مراکز میں</text><text x="827" y="554" text-anchor="middle" class="t txt">رصد اور حساب</text></g>
-<g><circle cx="1050" cy="355" r="13" fill="#334155"/><rect x="945" y="155" width="215" height="150" class="box"/><text x="1052" y="190" text-anchor="middle" class="t year">البیرونی</text><text x="1052" y="230" text-anchor="middle" class="t txt">مثلثات، جغرافیہ،</text><text x="1052" y="258" text-anchor="middle" class="t txt">زمین کی پیمائش اور</text><text x="1052" y="286" text-anchor="middle" class="t txt">تقابلی مطالعہ</text></g>
-<rect x="120" y="630" width="960" height="78" rx="16" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/><text x="600" y="675" text-anchor="middle" class="t year">یہ خطِ زمانی مکمل فہرست نہیں؛ تاریخ میں متعدد متوازی اور باہم مربوط روایتیں موجود ہیں۔</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="940" viewBox="0 0 1440 940" role="img" aria-labelledby="title desc">
+<title id="title">ریاضی اور فلکیات کی مشترکہ علمی روایت</title>
+<desc id="desc">منتخب تاریخی پڑاؤ: قدیم تہذیبوں کی ریاضی اور فلکیات، عباسی دور کے ترجمہ و تحقیق کے حلقے، الخوارزمی اور الجبرا، نویں تا دسویں صدی کے فلکیات دان، البیرونی اور geodesy، مراغہ رصدگاہ، اور الغ بیگ و سمرقند کے زیج۔ یہ مکمل فہرست یا پیمانے کے مطابق زمانی نقشہ نہیں۔</desc>
+<defs>
+<style>
+.t{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;direction:rtl;unicode-bidi:plaintext;fill:#172033}
+.title{font-size:38px;font-weight:700}.sub{font-size:20px;fill:#475569}
+.card{fill:#ffffff;stroke:#334155;stroke-width:2.4;rx:18}
+.year{font-size:19px;font-weight:700;fill:#475569}
+.head{font-size:23px;font-weight:700}
+.body{font-size:17px;fill:#475569}
+.line{stroke:#64748b;stroke-width:5;fill:none;stroke-linecap:round}
+.connector{stroke:#94a3b8;stroke-width:3;fill:none}
+.dot{fill:#0f172a;stroke:#ffffff;stroke-width:3}
+.note{fill:#e2e8f0;stroke:#64748b;stroke-width:2;rx:16}
+.noteText{font-size:19px;fill:#334155}
+</style>
+</defs>
+<rect width="1440" height="940" fill="#f8fafc"/>
+<text class="t title" x="720" y="68" text-anchor="middle">ریاضی اور فلکیات: مشترکہ علمی روایت</text>
+<text class="t sub" x="720" y="108" text-anchor="middle">مشاہدہ، حساب، ترجمہ، تنقید اور ادارہ جاتی تعاون کے منتخب تاریخی پڑاؤ</text>
+
+<path class="line" d="M95 455H1345"/>
+<path class="connector" d="M115 455V345M320 455V565M525 455V345M730 455V565M935 455V345M1140 455V565M1340 455V345"/>
+
+<!-- 1 -->
+<rect class="card" x="35" y="150" width="185" height="195"/>
+<text class="t year" x="127" y="185" text-anchor="middle">قدیم ادوار</text>
+<text class="t head" x="127" y="225" text-anchor="middle">قدیم روایتیں</text>
+<text class="t body" x="127" y="264" text-anchor="middle">بابلی، مصری،</text>
+<text class="t body" x="127" y="292" text-anchor="middle">یونانی، ہندوستانی</text>
+<text class="t body" x="127" y="320" text-anchor="middle">اور چینی علم</text>
+<circle class="dot" cx="115" cy="455" r="14"/>
+
+<!-- 2 -->
+<rect class="card" x="227" y="565" width="185" height="205"/>
+<text class="t year" x="319" y="602" text-anchor="middle">آٹھویں–نویں صدی</text>
+<text class="t head" x="319" y="642" text-anchor="middle">ترجمہ و تحقیق</text>
+<text class="t body" x="319" y="682" text-anchor="middle">یونانی، سریانی،</text>
+<text class="t body" x="319" y="710" text-anchor="middle">فارسی اور سنسکرت</text>
+<text class="t body" x="319" y="738" text-anchor="middle">متون سے تبادلہ</text>
+<circle class="dot" cx="320" cy="455" r="14"/>
+
+<!-- 3 -->
+<rect class="card" x="432" y="150" width="185" height="195"/>
+<text class="t year" x="524" y="185" text-anchor="middle">تقریباً 780–850ء</text>
+<text class="t head" x="524" y="225" text-anchor="middle">الخوارزمی</text>
+<text class="t body" x="524" y="264" text-anchor="middle">الجبر و المقابلہ،</text>
+<text class="t body" x="524" y="292" text-anchor="middle">حسابی طریقے،</text>
+<text class="t body" x="524" y="320" text-anchor="middle">زیج سے وابستہ کام</text>
+<circle class="dot" cx="525" cy="455" r="14"/>
+
+<!-- 4 -->
+<rect class="card" x="637" y="565" width="185" height="205"/>
+<text class="t year" x="729" y="602" text-anchor="middle">نویں–دسویں صدی</text>
+<text class="t head" x="729" y="642" text-anchor="middle">فلکیات دان</text>
+<text class="t body" x="729" y="682" text-anchor="middle">البتانی، ابوالوفا،</text>
+<text class="t body" x="729" y="710" text-anchor="middle">ابن یونس اور</text>
+<text class="t body" x="729" y="738" text-anchor="middle">الصوفی کے کام</text>
+<circle class="dot" cx="730" cy="455" r="14"/>
+
+<!-- 5 -->
+<rect class="card" x="842" y="150" width="185" height="195"/>
+<text class="t year" x="934" y="185" text-anchor="middle">973–1048ء</text>
+<text class="t head" x="934" y="225" text-anchor="middle">البیرونی</text>
+<text class="t body" x="934" y="264" text-anchor="middle">جغرافیہ، فلکیات،</text>
+<text class="t body" x="934" y="292" text-anchor="middle">کروی مثلثات اور</text>
+<text class="t body" x="934" y="320" text-anchor="middle">زمینی پیمائش</text>
+<circle class="dot" cx="935" cy="455" r="14"/>
+
+<!-- 6 -->
+<rect class="card" x="1047" y="565" width="185" height="205"/>
+<text class="t year" x="1139" y="602" text-anchor="middle">1259ء سے</text>
+<text class="t head" x="1139" y="642" text-anchor="middle">مراغہ رصدگاہ</text>
+<text class="t body" x="1139" y="682" text-anchor="middle">طوسی اور علمی ٹیم،</text>
+<text class="t body" x="1139" y="710" text-anchor="middle">آلات، مشاہدات،</text>
+<text class="t body" x="1139" y="738" text-anchor="middle">زیج الایلخانی</text>
+<circle class="dot" cx="1140" cy="455" r="14"/>
+
+<!-- 7 -->
+<rect class="card" x="1247" y="150" width="185" height="195"/>
+<text class="t year" x="1339" y="185" text-anchor="middle">1420–1439ء</text>
+<text class="t head" x="1339" y="225" text-anchor="middle">سمرقند</text>
+<text class="t body" x="1339" y="264" text-anchor="middle">مدرسہ، رصدگاہ،</text>
+<text class="t body" x="1339" y="292" text-anchor="middle">الغ بیگ، الکاشی،</text>
+<text class="t body" x="1339" y="320" text-anchor="middle">زیج سلطانی</text>
+<circle class="dot" cx="1340" cy="455" r="14"/>
+
+<rect class="note" x="80" y="820" width="1280" height="80"/>
+<text class="t noteText" x="720" y="854" text-anchor="middle">یہ منتخب تاریخی پڑاؤ ہیں، مکمل یا پیمانے کے مطابق خطِ زمانی نہیں۔</text>
+<text class="t noteText" x="720" y="882" text-anchor="middle">علمی ترقی مختلف تہذیبوں، افراد، ٹیموں اور اداروں کے باہمی کام سے آگے بڑھی۔</text>
 </svg>
