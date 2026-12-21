@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">اسلام اور سائنس سے متعلق تین عام غلط فہمیاں</title>
+<desc id="desc">تین کارڈ تین دعووں کو دکھاتے ہیں: قرآن کو سائنس کی درسی کتاب کہنا، مسلمانوں کو پورے Dark Ages کا سبب کہنا، اور سائنس کے خدا کو غلط ثابت کرنے کا دعویٰ۔ ہر ایک کے ساتھ غلطی کی نوعیت اور ایک زیادہ درست سوال دیا گیا ہے۔</desc>
+<defs><style>
+.bg{fill:#f7f4ec}.panel{fill:#fff;stroke:#385465;stroke-width:2}.ink{fill:#172b3a;font-family:serif}.sub{fill:#425466;font-family:serif}.head{font-size:38px;font-weight:700}.h{font-size:27px;font-weight:700}.t{font-size:22px}.sm{font-size:18px}.tag{fill:#e9eef1;stroke:#526b7a;stroke-width:1.5}
+</style></defs>
+<rect class="bg" width="1600" height="1120"/>
+<text x="800" y="72" text-anchor="middle" class="ink head">اسلام اور سائنس سے متعلق تین عام غلط فہمیاں</text>
+<text x="800" y="118" text-anchor="middle" class="sub t">دعویٰ، غلطی کی نوعیت، اور زیادہ درست سوال</text>
+<rect x="70" y="200" width="460" height="690" rx="26" class="panel"/>
+<text x="300" y="260" text-anchor="middle" class="ink h">1 — قرآن سائنس کی کتاب ہے</text>
+<rect x="110" y="300" width="380" height="115" rx="18" class="tag"/>
+<text x="300" y="345" text-anchor="middle" class="ink t">غلط زمرہ</text>
+<text x="300" y="382" text-anchor="middle" class="sub sm">ہدایت اور درسی کتاب کے مقاصد الگ ہیں</text>
+<text x="120" y="490" class="ink t">درست فہم:</text>
+<text x="120" y="545" class="ink t">قدرتی مظاہر کا ذکر غور و فکر</text>
+<text x="120" y="585" class="ink t">کی دعوت ہو سکتا ہے؛ اس سے ہر</text>
+<text x="120" y="625" class="ink t">جدید سائنسی نظریہ آیت میں</text>
+<text x="120" y="665" class="ink t">واضح طور پر موجود نہیں ہو جاتا۔</text>
+<text x="120" y="755" class="sub sm">زیادہ درست سوال:</text>
+<text x="120" y="800" class="ink t">آیت کا سیاق اور معتبر تفسیر</text>
+<text x="120" y="840" class="ink t">کیا بتاتے ہیں؟</text>
+
+<rect x="570" y="200" width="460" height="690" rx="26" class="panel"/>
+<text x="800" y="260" text-anchor="middle" class="ink h">2 — مسلمانوں نے Dark Ages بنائے</text>
+<rect x="610" y="300" width="380" height="115" rx="18" class="tag"/>
+<text x="800" y="345" text-anchor="middle" class="ink t">زمانی اور علّی سادگی</text>
+<text x="800" y="382" text-anchor="middle" class="sub sm">وسیع تاریخ کو ایک سبب میں سمیٹنا</text>
+<text x="620" y="490" class="ink t">درست فہم:</text>
+<text x="620" y="545" class="ink t">ابتدائی قرونِ وسطیٰ کی حدیں</text>
+<text x="620" y="585" class="ink t">اور “Dark Ages” کی اصطلاح</text>
+<text x="620" y="625" class="ink t">خود زیرِ بحث ہیں؛ مختلف خطوں</text>
+<text x="620" y="665" class="ink t">میں حالات ایک جیسے نہیں تھے۔</text>
+<text x="620" y="755" class="sub sm">زیادہ درست سوال:</text>
+<text x="620" y="800" class="ink t">کس خطے میں، کس زمانے میں،</text>
+<text x="620" y="840" class="ink t">کون سے عوامل کام کر رہے تھے؟</text>
+
+<rect x="1070" y="200" width="460" height="690" rx="26" class="panel"/>
+<text x="1300" y="260" text-anchor="middle" class="ink h">3 — سائنس خدا کو رد کرتی ہے</text>
+<rect x="1110" y="300" width="380" height="115" rx="18" class="tag"/>
+<text x="1300" y="345" text-anchor="middle" class="ink t">زمرہ جاتی خلط</text>
+<text x="1300" y="382" text-anchor="middle" class="sub sm">تجرباتی اور مابعد الطبیعی سوال الگ</text>
+<text x="1120" y="490" class="ink t">درست فہم:</text>
+<text x="1120" y="545" class="ink t">سائنس مخصوص قدرتی دعووں</text>
+<text x="1120" y="585" class="ink t">کو جانچ سکتی ہے؛ خالق کے</text>
+<text x="1120" y="625" class="ink t">وجود جیسے فلسفیانہ سوالات</text>
+<text x="1120" y="665" class="ink t">مزید استدلال بھی مانگتے ہیں۔</text>
+<text x="1120" y="755" class="sub sm">زیادہ درست سوال:</text>
+<text x="1120" y="800" class="ink t">کون سا مخصوص تجرباتی دعویٰ</text>
+<text x="1120" y="840" class="ink t">کس نتیجے سے متاثر ہوا؟</text>
+
+<rect x="200" y="960" width="1200" height="95" rx="22" fill="#e8edf0" stroke="#526b7a" stroke-width="2"/>
+<text x="800" y="1018" text-anchor="middle" class="ink h">ہر عمومی دعوے کو مخصوص، قابلِ جانچ سوال میں تبدیل کریں۔</text>
+</svg>
