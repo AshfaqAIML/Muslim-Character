@@ -6,8 +6,8 @@
 **Academic level:** Foundation II–Intermediate  
 **Target age:** 11–19 years  
 **Prerequisites:** A01 and A02, or equivalent knowledge  
-**Updated:** 18 December 2026  
-**Overall status:** IN PROGRESS — COURSE WORKSPACE AND CHAPTERS 1–10 FIRST DRAFT CREATED
+**Updated:** 21 December 2026  
+**Overall status:** IN PROGRESS — COURSE WORKSPACE AND CHAPTERS 1–11 FIRST DRAFT CREATED
 
 ## Deliverable status
 
@@ -47,11 +47,17 @@
 | Chapter 10 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-10-IJMA-QIYAS-ISLAMIC-LEGAL-REASONING.md |
 | Chapter 10 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md |
 | Chapter 10 original visual | CREATED — ORIGINAL SVG | assets/A03-CH10-IJMA-QIYAS-LEGAL-REASONING.svg |
+| Chapter 11 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-11-WORSHIP-ETHICS-AND-SOCIAL-RESPONSIBILITY.md |
+| Chapter 11 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md |
+| Chapter 11 original visual 1 | CREATED — ORIGINAL SVG | assets/A03-CH11-WORSHIP-TO-ETHICS-FLOW.svg |
+| Chapter 11 original visual 2 | CREATED — ORIGINAL SVG | assets/A03-CH11-SOCIAL-DUTIES-CHECKLIST.svg |
+| Chapter 11 preliminary source register | INITIAL DRAFT — ONLINE LOCATORS IDENTIFIED | reviews/CHAPTER-11-SOURCE-REGISTER.md |
+| Chapter 11 pending-work checklist | CREATED | reviews/CHAPTER-11-PENDING-WORK.md |
 | Visual asset register | CREATED | assets/README.md |
-| Chapters 11–12 | PLANNED | See chapter index and book specification |
-| Separate answer keys 11–12 | PLANNED | One teacher-facing key per chapter |
-| Further original visuals | PLANNED | Chapters 1–10 visuals created; add where visuals improve comprehension |
-| Chapter-level source register | IN PROGRESS | Chapters 1–10 online locators recorded in scope/source plan |
+| Chapter 12 | PLANNED — OUTLINE ONLY | See chapter index and book specification |
+| Chapter 12 separate answer key | PLANNED | One teacher-facing key for Chapter 12 |
+| Further original visuals | IN PROGRESS | Chapters 1–11 have original visuals; Chapter 11 has two; add only where useful |
+| Chapter-level source register | IN PROGRESS | Chapters 1–10 online locators recorded in scope/source plan; Chapter 11 separate preliminary register with online locator checks |
 | Printed-source selection and collation | NOT STARTED | Exact Mushaf, Kanz-ul-Iman, Hadith and classical editions must be selected |
 | Qualified scholarly review | NOT STARTED | Requires named qualified reviewers and recorded decisions |
 | Urdu copy-edit and age-level review | NOT STARTED | Required for all chapters |
@@ -60,11 +66,11 @@
 
 ## Content count
 
-**10 / 12** chapter manuscripts drafted; **10 / 12** separate answer keys present; **10** original non-depictive SVG visuals created. Two chapters remain planned.
+**11 / 12** chapter manuscripts drafted; **11 / 12** separate answer keys present; **12** original non-depictive SVG visuals created. Chapter 12 remains planned.
 
 ## Next production sequence
 
-1. Draft Chapter 11 — عبادت، اخلاق اور معاشرتی ذمہ داری — with a complete Urdu lesson, separate answer key and original visual where helpful.
+1. Draft Chapter 12 — اسلام کو ایک مکمل طرزِ زندگی کے طور پر اپنانا — with a complete Urdu lesson, separate answer key, chapter-end references and original visuals where helpful.
 2. Continue the approved twelve-chapter sequence; add chapter-end references to every manuscript.
 3. Complete claim-level online locator checks, then compare every quotation against selected printed editions.
 4. Obtain qualified Sunni/Hanafi scholarly review, Urdu proofreading, age-level and educational review.
