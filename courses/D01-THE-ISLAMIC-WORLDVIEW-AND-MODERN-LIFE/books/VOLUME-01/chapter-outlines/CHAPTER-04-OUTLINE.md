@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 4
 - **Target Learner:** 14–25
-- **Chapter Status:** Initial five-file editorial package committed — review pending
+- **Chapter Status:** Expanded Urdu-first educational draft committed — all source and review gates pending
 
-**Status: Initial five-file editorial package committed — 21 December 2026.** The manuscript, teacher answer key, preliminary source register and two original SVG visuals are drafts only. All source entries remain UNVERIFIED; no scholarly approval or publication clearance is implied.
+**Status: Expanded Urdu-first educational draft committed — 21 December 2026.** The learner manuscript, expanded teacher answer key, expanded preliminary source register, dedicated expanded-draft pending-work checklist and two redesigned original SVG visuals are drafts only. All final source entries remain UNVERIFIED; no scholarly approval or publication clearance is implied.
 
 ## Chapter Purpose
 
@@ -38,6 +38,8 @@ By the end of this chapter, learners should be able to:
 1. The honour of Adam's children (17:70)
 2. Every life sacred: the single-soul principle
 3. Dignity regardless of race, wealth or ability
+
+**Locator clarification for Topic 02:** Qur'an 4:1 is used for the shared human-origin theme. Qur'an 5:32 is a distinct passage that refers to an ordinance for the Children of Israel and requires its own context and tafsir; it is not the single-origin passage or a context-free statement of every legal case.
 
 ### Topic 03 — Reductionisms answered
 
@@ -89,8 +91,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Initial draft committed
-- Source collation: Pending
+- Full manuscript: Expanded educational first draft committed — 21 December 2026
+- Source collation: Pending — all locators remain UNVERIFIED
 - Scholarly review: Pending
 - Educational review: Pending
 - Editorial review: Pending
@@ -113,3 +115,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - [Dignity implications checklist](../chapters/visuals/CHAPTER-04-DIGNITY-IMPLICATIONS-CHECKLIST.svg)
 
 The package preserves the approved three-topic scope. All sources remain UNVERIFIED; printed-source and tafsir collation, qualified Sunni Hanafi/Ahl-e-Sunnat review, specialist terminology review, Urdu/Arabic proofreading, educational, safeguarding, editorial and accessibility reviews remain pending.
+
+## Expanded draft package record — 21 December 2026
+
+- [Expanded Urdu-first learner manuscript](../chapters/CHAPTER-04-HUMAN-NATURE-AND-DIGNITY.md)
+- [Expanded teacher answer key](../chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Expanded preliminary source and verification register](../chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Human dimensions diagram](../chapters/visuals/CHAPTER-04-HUMAN-DIMENSIONS-DIAGRAM.svg)
+- [Dignity implications checklist](../chapters/visuals/CHAPTER-04-DIGNITY-IMPLICATIONS-CHECKLIST.svg)
+- [Expanded-draft pending-work checklist](../chapters/pending-work/CHAPTER-04-EXPANDED-DRAFT-PENDING-WORK.md)
+
+The expanded draft preserves the approved three-topic scope while adding explicit context controls for Qur'an 4:1 and 5:32, epistemic limits regarding ruh, non-clinical treatment of nafs descriptions, and a distinction between basic human dignity and moral/spiritual rank. Genetics, economic conditions and accessibility are handled as important but partial explanatory lenses. All sources remain UNVERIFIED; printed-source collation, qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review, specialist academic review, Urdu/Arabic proofreading, safeguarding, educational, editorial and accessibility reviews remain pending. No scholarly approval or publication clearance is implied.
