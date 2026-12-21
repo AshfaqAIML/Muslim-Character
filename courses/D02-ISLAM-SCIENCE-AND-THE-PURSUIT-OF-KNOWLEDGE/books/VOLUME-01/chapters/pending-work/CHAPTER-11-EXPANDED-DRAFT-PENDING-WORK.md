@@ -96,19 +96,20 @@
 
 ## Current status
 
-- Learner manuscript: Expanded Urdu-first draft committed; primary-source and specialist review pending.
-- Teacher answer key: Expanded; teaching validation pending.
-- Source register: 23 claim-level entries plus supplementary research leads; every entry remains UNVERIFIED.
-- Multilingual transmission map: Corrected source committed, rendered at 1400 px and visually inspected; final GitHub read-back still required.
-- Contribution/evidence table: Existing asset retained; standard-size visual inspection complete.
-- Pending-work tracker: Created.
+- Learner manuscript: Expanded Urdu-first draft committed and GitHub read-back verified; primary-source and specialist review pending.
+- Teacher answer key: Expanded and GitHub read-back verified; teaching validation pending.
+- Source register: 23 claim-level entries with expanded research leads; every entry remains UNVERIFIED.
+- Multilingual transmission map: Corrected source committed, XML-validated, rendered at 1400 px, visually inspected and GitHub read-back verified.
+- Contribution/evidence table: Existing asset retained, XML-validated, rendered at 1400 px, visually inspected and GitHub read-back verified.
+- Pending-work tracker: Created, updated and GitHub read-back verified.
 - Scholarly review: Pending.
 - Educational review: Pending.
 - Urdu copy-editing: Pending.
 - Accessibility review: Partial; browser, zoom, grayscale and platform integration checks remain pending.
 - Platform integration: Not confirmed in this production pass.
+- Repository read-back: All six deliverables fetched from main; required headings/content markers passed; both SVG files retain title/description metadata and close correctly. SVG XML parsing and standard-size visual inspection completed.
 - Publication clearance: Pending.
 
 ## Required next action
 
-Render and inspect the corrected multilingual map, then fetch the learner manuscript, teacher key, source register, tracker and both SVGs from the main branch. Verify content sizes, expected headings, XML integrity, title/description metadata, RTL text and read-back. Route the chapter for specialist scholarly, educational, Urdu editorial and accessibility review.
+Route the expanded chapter for specialist scholarly review, educational review, Urdu copy-editing and accessibility review. Complete the primary-text and page-level source checks listed above before marking any source entry VERIFIED or requesting publication clearance.
