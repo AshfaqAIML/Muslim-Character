@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 14–25
 - **Prerequisites:** A01, A04 and D01
 - **Primary discipline:** Science, philosophy of science and Islamic knowledge
-- **Course status:** Planned — no manuscript
+- **Course status:** Initial editorial packages for Chapters 01–15 committed; Volume I Chapter 01 expanded; source collation, scholarly and publication review gates remain open
 
 ## Course Description
 
