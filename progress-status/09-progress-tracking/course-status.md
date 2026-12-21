@@ -1689,6 +1689,15 @@ D01 — *The Islamic Worldview and Modern Life*, Chapter 01 — *What Is a World
 No Qur'anic or Hadith wording is quoted. Course-level Qur'anic and Hadith references and classical works are research leads only. All source entries remain UNVERIFIED pending selected printed Mushaf/translation and scholarly editions, contextual collation and qualified human review. The manuscript does not claim scholarly, educational, editorial, safeguarding or publication approval. D-03 and D-04 remain curriculum-owner decisions. Urdu proofreading, accessibility testing and all review gates remain open.
 
 
+### D01 — Chapter 07 initial editorial package — 21 December 2026
+
+Chapter 07 — *Individual and Collective Responsibility* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Ship and Shared Responsibility SVG and Responsibility Circles Map SVG. D01 progress is **7/12 manuscripts, 7/12 answer keys, 7/12 source registers and 14/24 SVG visuals**.
+
+The package follows the approved three-topic outline: (1) personal accountability and shared community duties, including the ship analogy, free-riding and social loafing; (2) enjoining good carefully, including knowledge, ability, harm, the hand/speech/heart report and wisdom in invitation; and (3) mapping responsibility across self, family, neighbours, education/work, the Ummah and humanity. The practical activity is a personal responsibility map with one realistic commitment per circle.
+
+No Qur'anic or Hadith wording is quoted. Qur'anic locators 6:164, 53:38–39, 16:125 and 4:135, 5:8, 49:10–13 remain UNVERIFIED research leads. The ship parable is presented only as an unattributed educational analogy; its exact Hadith attribution, wording, routes and grading require verification. The hand/speech/heart report is a research lead only and is not quoted. Free-riding and social loafing are modern descriptive concepts requiring academic source selection. Qualified Sunni Hanafi/Ahl-e-Sunnat theological, Hadith and fiqh review, printed-source collation, social-science source review, Urdu/Arabic proofreading, educational, safeguarding and accessibility checks remain pending. D-03 and D-04 remain curriculum-owner decisions. No scholarly approval or publication clearance is implied.
+
+
 ### D01 — Chapter 06 initial editorial package — 21 December 2026
 
 Chapter 06 — *Knowledge, Truth and Moral Responsibility* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Knowledge as Trust Diagram SVG and Verify Before Sharing Card SVG. D01 progress is **6/12 manuscripts, 6/12 answer keys, 6/12 source registers and 12/24 SVG visuals**.
