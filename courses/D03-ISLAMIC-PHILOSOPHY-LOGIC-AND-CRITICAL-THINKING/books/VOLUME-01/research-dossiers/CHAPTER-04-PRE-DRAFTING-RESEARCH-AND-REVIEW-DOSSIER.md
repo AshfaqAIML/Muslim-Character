@@ -10,13 +10,17 @@
 **Date:** 21 December 2026  
 **Status:** Pre-drafting research and review dossier only. This is not a learner manuscript, teacher answer key, approved source register, scholarly opinion or publication-ready material.
 
+## Drafting authorisation reconciliation — 21 December 2026
+
+The current D03 course README records the project owner's authorisation to prepare working drafts for **all 17 chapters in syllabus order**. This course-wide decision supersedes any earlier statement in this research dossier that D-06, D-03 or D-04 blocks manuscript drafting. D-03 (proposed volume allocation) and D-04 (proposed parts grouping) remain open curriculum-owner decisions, but do not block working drafts. D-06 specialist review remains mandatory before scholarly/educational approval or publication; it is not a precondition for preparing a clearly labelled working draft. No review, approval, source verification or publication clearance is implied by this authorisation. Chapter-specific source and evidence limitations recorded below still apply.
+
 ---
 
 ## 1. Why this dossier exists
 
 The official Chapter 04 outline introduces logic as a discipline for evaluating reasoning. It requires an account of logic in Islamic learning, the syllogism, and practical argument analysis in news and advertisements. The chapter's learning goals are to explain logic's place in Islamic scholarship, teach terms/propositions/syllogisms and practise everyday logical literacy.
 
-The D03 course architecture and consolidated outline require specialist review of philosophical and theological questions before manuscript writing. D-06 remains open. This dossier prepares the research and review work without crossing that gate. It does not claim that logic alone proves the truth of premises, settles religious questions, or replaces evidence and specialist scholarship.
+The D03 course architecture and consolidated outline require specialist review of philosophical and theological questions before scholarly/educational approval or publication. D-06 remains open. This dossier prepares the research and review work without crossing that gate. It does not claim that logic alone proves the truth of premises, settles religious questions, or replaces evidence and specialist scholarship.
 
 ## 2. Controlling curriculum
 
@@ -66,11 +70,11 @@ The activity should teach faithful reconstruction before critique. Learners shou
 
 ## 3. Governance gates — do not bypass
 
-| Gate | Current state | Required before manuscript drafting |
+| Gate | Current state | Required before scholarly/educational approval or publication |
 |---|---|---|
 | D-03 — chapter-to-volume allocation | OPEN | Curriculum owner approves, revises or rejects the proposed allocation of chapters 1–9 to Volume I and 10–17 to Volume II. |
 | D-04 — parts/units grouping | OPEN | Curriculum owner approves, revises or rejects the proposed two-part grouping. |
-| D-06 — specialist review of blueprint content | OPEN | Qualified philosophy and kalam specialists review the D03 blueprint and the chapter's account of logic in Islamic learning before manuscript writing. |
+| D-06 — specialist review of blueprint content | OPEN | Qualified philosophy and kalam specialists review the D03 blueprint and the chapter's account of logic in Islamic learning before scholarly/educational approval or publication. |
 | "Famous worked examples" selection | OPEN — not specified | Curriculum owner/editorial lead and logic reviewer choose examples and document why they are suitable; do not invent an inherited canon of examples. |
 | Scholarly orientation and reviewer assignment | OPEN | Confirm the approved orientation and named reviewers. The project's source framework identifies a working Sunni, Hanafi and traditional South Asian Ahl-e-Sunnat/Barelvi orientation; precise doctrinal positions require advisory-board ratification. |
 | Primary classical texts and editions | OPEN | Select reliable printed editions/translations, identify exact passages and record school/tradition, translator/editor and edition data. |
@@ -223,9 +227,9 @@ Until the required gates are recorded as complete, this workspace does **not** c
 5. Review the syllogism teaching sequence and approve Urdu terminology for terms, propositions, premises, conclusions, validity and soundness.
 6. Review the practical media-reconstruction activity for accuracy, context, privacy and political neutrality.
 7. Review this dossier and the exact Chapter 04 outline under D-06; record reviewer names/roles, date, scope, requested changes and decision.
-8. Only after the manuscript gate is explicitly cleared, prepare the Urdu-first learner chapter, separate teacher key, preliminary source register and the two original accessible SVG visuals specified in the outline.
+8. Prepare and maintain the authorised working draft now; the manuscript remains unreviewed until the required specialist review is recorded. Then prepare the Urdu-first learner chapter, separate teacher key, preliminary source register and the two original accessible SVG visuals specified in the outline.
 9. Complete educational, scholarly, Urdu/Arabic, editorial, safeguarding, accessibility and publication gates separately.
 
 ---
 
-**Honest status:** D03 Chapter 04 research preparation started. Manuscript drafting remains **BLOCKED / NOT AUTHORISED** by the course's unresolved D-06 review requirement. D-03 and D-04 remain curriculum-owner decisions. The examples requested in Topic 02 are unspecified and remain unselected. Nothing in this dossier is scholarly approval or publication clearance.
+**Honest status:** Chapter 04 research preparation is recorded; its learner manuscript has not yet been produced. Drafting is authorised; no scholarly approval or publication clearance is claimed. Working-draft production is authorised for this chapter under the course-wide D03 decision. D-06 review remains mandatory before scholarly/educational approval or publication. D-03 and D-04 remain curriculum-owner decisions. The examples requested in Topic 02 are unspecified and remain unselected. Nothing in this dossier is scholarly approval or publication clearance.
