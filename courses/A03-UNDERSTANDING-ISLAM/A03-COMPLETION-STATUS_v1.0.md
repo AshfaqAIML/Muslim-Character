@@ -52,9 +52,13 @@
 | Chapter 11 original visual 1 | CREATED — ORIGINAL SVG | assets/A03-CH11-WORSHIP-TO-ETHICS-FLOW.svg |
 | Chapter 11 original visual 2 | CREATED — ORIGINAL SVG | assets/A03-CH11-SOCIAL-DUTIES-CHECKLIST.svg |
 | Chapter 11 preliminary source register | INITIAL DRAFT — ONLINE LOCATORS IDENTIFIED | reviews/CHAPTER-11-SOURCE-REGISTER.md |
-| Chapter 11 pending-work checklist | CREATED | reviews/CHAPTER-11-PENDING-WORK.md |\n| Chapter 12 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-12-LIVING-ISLAM-AS-A-COMPLETE-WAY-OF-LIFE.md |\n| Chapter 12 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md |\n| Chapter 12 original visual 1 | CREATED — ORIGINAL SVG | assets/A03-CH12-COMPLETE-WAY-OF-LIFE-SYNTHESIS.svg |\n| Chapter 12 original visual 2 | CREATED — ORIGINAL SVG | assets/A03-CH12-NEXT-LEARNING-JOURNEY-MAP.svg |\n| Chapter 12 preliminary source register | INITIAL DRAFT — ONLINE LOCATORS IDENTIFIED | reviews/CHAPTER-12-SOURCE-REGISTER.md |\n| Chapter 12 pending-work checklist | CREATED | reviews/CHAPTER-12-PENDING-WORK.md |
+| Chapter 11 pending-work checklist | CREATED | reviews/CHAPTER-11-PENDING-WORK.md |
+| Chapter 12 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-12-LIVING-ISLAM-AS-A-COMPLETE-WAY-OF-LIFE.md |
+| Chapter 12 original visual 1 | CREATED — ORIGINAL SVG | assets/A03-CH12-COMPLETE-WAY-OF-LIFE-SYNTHESIS.svg |
+| Chapter 12 original visual 2 | CREATED — ORIGINAL SVG | assets/A03-CH12-NEXT-LEARNING-JOURNEY-MAP.svg |
+| Chapter 12 preliminary source register | INITIAL DRAFT — ONLINE LOCATORS IDENTIFIED | reviews/CHAPTER-12-SOURCE-REGISTER.md |
+| Chapter 12 pending-work checklist | CREATED | reviews/CHAPTER-12-PENDING-WORK.md |
 | Visual asset register | CREATED | assets/README.md |
-| Chapter 12 | FIRST EDITORIAL DRAFT | chapters/CHAPTER-12-LIVING-ISLAM-AS-A-COMPLETE-WAY-OF-LIFE.md |
 | Chapter 12 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md |
 | Further original visuals | INITIAL SET COMPLETE | Chapters 1–12 have original visuals; Chapters 11 and 12 have two each |
 | Chapter-level source register | IN PROGRESS | Chapters 1–10 online locators recorded in scope/source plan; Chapters 11 and 12 have separate preliminary registers with online locator checks |
