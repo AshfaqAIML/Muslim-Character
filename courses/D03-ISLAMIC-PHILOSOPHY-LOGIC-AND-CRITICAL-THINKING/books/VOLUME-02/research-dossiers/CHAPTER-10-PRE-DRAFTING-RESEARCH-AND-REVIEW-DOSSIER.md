@@ -587,6 +587,6 @@ A reviewer assignment is not an endorsement of the whole course. Record the exac
 
 **Not completed:** primary-source collation; verified quotations; final selection of historical case studies; approval of the Ahl al-Sunnat “middle path” formulation; curriculum-owner decisions; D-06 specialist review; learner manuscript; teacher answer key; final visuals; educational approval; or publication clearance.
 
-**Current D03 progress:** ten pre-drafting research/review dossiers (Chapters 01–10); **0/17 learner manuscripts**. Chapters 01–09 are stored in the proposed Volume I workspace, and Chapter 10 is stored in the proposed Volume II workspace, solely because D-03 has not yet been resolved.
+**Current D03 progress at this update:** Chapters 01–02 learner working drafts; **2/17 learner manuscripts**. Ten research/review dossiers (Chapters 01–10) exist. Chapter 10 remains authorised for sequential drafting; its proposed Volume II placement remains provisional pending D-03.
 
 **Next authorised task:** Chapter 11 — *Al-Kindi, Al-Farabi and Ibn Sina*. Re-open its exact individual outline and all controlling course/review policies. Use Chapter 10 as the historical and methodological context; do not repeat its translation-movement overview or treat its provisional case-study list as an approved biography source register.
