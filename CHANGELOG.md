@@ -1,3 +1,18 @@
+## 21 December 2026 — D01 Chapter 10: Modernity and Changing Social Values
+
+- Expanded the Urdu-first learner manuscript to 39,304 characters while preserving the official three-topic structure: modernity's ledger; equality, progress and individualism; and thoughtful living through adoption, adaptation, critical consumption and constructive contribution.
+- Treated modernity as a contested, multidimensional historical and social process, not a single ideology or uniform Western lifestyle. Added a careful introduction to multiple modernities and to distinct Muslim engagements with modern social change.
+- Balanced potential goods—medicine, vaccination, education, connectivity, research and rights awareness—with possible concerns such as consumerism, fragmented attention, social disconnection and unequal access. The manuscript avoids attributing every concern to technology or modernity as a sole cause.
+- Strengthened the equality section by distinguishing basic human dignity/rights from identical circumstances, capacities, roles or outcomes; explicitly states that differences in responsibilities cannot be used casually to deny dignity, safety or justice. Specific gender, family and legal rulings remain outside the chapter's scope.
+- Distinguished material progress from moral development, and personal dignity/accountability from harmful or isolating individualism.
+- Expanded the teacher key (13,024 characters) and preliminary source register (13,916 characters); added a dedicated expanded-draft pending-work checklist (7,246 characters).
+- Checked online locators for the SAGE entry on multiple modernities; Dietrich Jung's 2024 article and 2023 book on Islamic modernities; WHO vaccination and social-connection material; ITU Facts and Figures 2025; UNDP Human Development Report 2025; the UN Universal Declaration of Human Rights; and Stanford Encyclopedia of Philosophy entries on Egalitarianism and Equality. ITU internet-usage figures are explicitly dated to 2025; online discovery is not full-source collation. All final entries remain UNVERIFIED.
+- Redesigned two accessible non-depictive SVGs: Modernity's Ledger and the Personal Modernity Charter. Browser and print rendering inspection remains pending.
+- Updated the Chapter 10 outline, D01 README, course architecture, book specification, central course directory and changelog. D01 progress is now Chapters 01–10 expanded; all source and publication gates remain open.
+- This is an expanded first editorial draft, not a fatwa, legal opinion, scholarly approval or publication clearance.
+
+---
+
 ## 21 December 2026 — D01 Chapter 09: Religion, Culture and Civilisation
 
 - Expanded the Urdu-first learner manuscript to 39,987 characters while preserving the three-topic structure: distinguish religion, culture and civilisation; understand Islam's relationship with local cultures and ʿurf; and audit ten inherited practices.
