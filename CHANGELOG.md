@@ -359,3 +359,15 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Reconciled the Chapter 01 outline, Volume I specification and B03 course architecture so none incorrectly states that no manuscript exists.
 - Qur'anic passages remain research locators; no Arabic text, translation, Hadith wording, Hadith number, grading, scholar quotation or unverified printed-page reference is asserted. Printed-source collation and all qualified review gates remain open.
 - B03 first-draft progress: **1/14**. This is not scholarly approval or publication readiness.
+
+
+## 21 December 2026 — A01 Chapter 04 initial editorial package
+
+- Added the Urdu-first learner manuscript for **A01 — Chapter 04: Allah's Beautiful Names: Knowing Him Through His Names** (اسمائے حسنیٰ), aligned with the controlling outline.
+- Added a separate teacher answer key, preliminary source register and chapter-specific pending-work checklist.
+- Added two original, non-depictive SVG learning aids: a ten-selected-Names poster and a names-to-meanings matching worksheet.
+- The manuscript develops the six outline-specified names and provides four more selected names for the ten-name learning card. The card is explicitly not an exhaustive or definitive list.
+- Sample supplications are labelled as original educational wording, not quotations from the Qur'an or Sunnah. No Hadith text, number or grading is quoted. Quranic references remain locators pending printed Mushaf/Kanz-ul-Iman and tafsir collation.
+- Updated the A01 course README and chapter, assessment, review and visual indexes; updated the course directory, course-status tracker and progress dashboard.
+- Chapter 04 remains an initial editorial draft. All source leads are **UNVERIFIED**; qualified Hanafi-Maturidi/Ahl-e-Sunnat Aqeedah review, educational review, Urdu proofreading, accessibility review and publication gates remain open.
+- A01 core textbook progress: **4/10**. The separate YE-01 child edition remains 12/12 and is tracked independently.
