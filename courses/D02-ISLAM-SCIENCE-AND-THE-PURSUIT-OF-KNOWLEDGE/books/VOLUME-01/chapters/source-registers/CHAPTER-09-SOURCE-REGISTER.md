@@ -56,3 +56,30 @@ The chapter outline lists course-level Qur'anic and Hadith research areas. No Qu
 - Complete educational, safeguarding, Urdu/Arabic, editorial and accessibility review.
 
 **No entry is verified. No scholarly approval or publication clearance is implied.**
+
+## Additional source-check notes from this production pass
+
+The following institutional descriptions and research summaries were inspected online while expanding the learner chapter. They strengthen preliminary source discovery but do not replace page-level work in the original texts.
+
+| Source ID | Institutional detail inspected | Use in the chapter | Remaining check |
+|---|---|---|---|
+| G09-W01 | Bodleian Libraries: al-Idrisi world-map witness, dated 1553, MS Pococke 375; south-at-top orientation is described | Distinguishes a later manuscript copy from the lost 12th-century silver map and explains orientation | Inspect full manuscript, folios, text and map sequence |
+| G09-W02 | Library of Congress: identifies al-Idrisi and a later copy of the geographical work, with catalogue description | Supports the manuscript/reconstruction distinction | Verify manuscript genealogy and translation details |
+| G09-W03 | UC Berkeley ORIAS: describes the Rihla being written after Ibn Battuta's return and Ibn Juzayy's role | Supports textual mediation and the approximate writing date | Check Arabic text and critical translation passage by passage |
+| G09-W04 | UC Berkeley ORIAS: lists the broad journey chronology from North Africa and Hijaz through Iraq/Persia, East Africa, Anatolia, Central Asia, India, Maldives/Sri Lanka, China, al-Andalus and Mali | Supports the teaching map's broad sequence | Compare every route segment to the printed critical translation |
+| G09-W05 | Oxford History of Science Museum: Islamic-world instrument collection includes astrolabes; explanatory page identifies the rete and time/altitude functions | Supports the astrolabe description and its ancient antecedents with later development | Verify each part against technical diagrams and named instruments |
+| G09-W06 | U.S. National Library of Medicine: summarises disagreement among Paul Kraus, Fuat Sezgin and later scholars on the Jabirian corpus | Supports the cautious discussion of disputed authorship | Read Kraus, Sezgin, Haq and later historiography in full |
+| G09-W07 | UNESCO World Heritage Centre: describes qanat tunnels, vertical shafts, gravity flow, reservoirs, watermills and community management | Supports the linked engineering and social-management section | Verify local chronology and avoid generalising from Iranian sites to all regions |
+| G09-W08 | UNESCO Silk Roads publication: describes China's earlier paper-making and Samarkand as an important Central Asian centre | Supports the paper-making history | Check the underlying chapter references and chronology against specialist codicology |
+| G09-W09 | Springer chapter on paper-making diffusion: states that paper was being manufactured in Baghdad by the late eighth century and outlines mechanised beating/mill processes | Supports the Baghdad and production-process overview | Check exact page references and regional variations |
+
+## Source interpretation cautions
+
+- Institutional collection pages describe a particular artefact or manuscript; they do not automatically establish that every instrument of its type had the same structure or use.
+- A teaching itinerary is a reconstruction based on a source; it should not be presented as a surveyed historical route with precise coordinates.
+- A scholarly disagreement must be represented as disagreement, not as a settled conclusion. The Jabirian corpus debate remains a central example.
+- A museum image or modern reconstruction is an interpretive object and needs attribution and a date; it is not automatically an original medieval artefact.
+- The UNESCO qanat description is specific to Iranian sites and cannot alone establish every qanat's chronology or social structure.
+- The papermaking account is regional and multi-stage; avoid collapsing Chinese origins, Central Asian transfer and the Baghdad industry into one date.
+
+**Web inspection is preliminary research only. Exact Arabic texts, printed editions, folios and expert review remain pending.**
