@@ -14,7 +14,7 @@ The programme contains five schools and 36 permanent parent courses. The core pl
 
 | ID | Course | Planned volumes | Current content status | Course workspace / next step |
 |---|---|---:|---|---|
-| A01 | Knowing Allah | 1 | Core textbook: Chapters 01–07/10 Urdu-first manuscripts, answer keys and preliminary source registers; Chapters 02–07 have two visuals each; YE-01 child edition: 12/12 drafts; all review pending | [A01 core](A01-KNOWING-ALLAH/README.md) · [YE-01](YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/README.md) |
+| A01 | Knowing Allah | 1 | Core textbook: Chapters 01–08/10 Urdu-first manuscripts, answer keys and preliminary source registers; Chapters 02–08 have two visuals each; YE-01 child edition: 12/12 drafts; all review pending | [A01 core](A01-KNOWING-ALLAH/README.md) · [YE-01](YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/README.md) |
 | A02 | Foundations of Iman | 1 | 12/12 chapters and answer keys drafted; review pending | [A02](A02-FOUNDATIONS-OF-IMAN/README.md) |
 | A03 | Understanding Islam | 1 | Chapters 1–10 Urdu first drafts, separate answer keys and original SVGs committed; 10/12. Next: Chapter 11. | [A03](A03-UNDERSTANDING-ISLAM/README.md) |
 | A04 | Qur'anic Sciences | 1 | Planning brief consolidated; architecture and 13 outlines ready; 0/13 chapter manuscripts | [A04](A04-THE-QURAN-REVELATION-RECITATION-AND-SCIENCES/README.md) |
