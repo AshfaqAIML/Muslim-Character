@@ -152,10 +152,11 @@ No Qur'anic or Hadith wording is quoted. Qur'anic locators 2:30, 2:143, 4:135, 1
 
 ### Chapter 03 — Allah, Creation and Human Purpose
 
-**Initial five-file editorial package committed on 20 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Purpose Chain Diagram SVG and Meaning Comparison Table SVG. All source entries remain UNVERIFIED. Printed-source and tafsir collation, qualified Sunni Hanafi/Ahl-e-Sunnat review, Urdu/Arabic proofreading, educational, editorial, safeguarding and accessibility reviews remain pending. No scholarly approval or publication clearance is implied.
+**Expanded Urdu-first educational draft committed on 21 December 2026.** The chapter now develops Tawhid as the worldview's centre; Allah as Creator, Owner and Provider; creation's purpose and human limits; dignity, khilafah and amanah; worship, knowledge, accountability and the test of life; Islamic success; and the distinction between foundational purpose and personal goals. Its philosophical section acknowledges the variety of subjective, objective and God-based meaning theories without caricaturing religious or non-religious positions. The expanded package includes a revised teacher key, a source register with online Qur'anic and academic locators, two redesigned non-depictive SVG visuals and a chapter-specific pending-work checklist. All entries remain UNVERIFIED pending printed-source collation and qualified review. Qualified Sunni Hanafi/Ahl-e-Sunnat tafsir and theological review, Urdu/Arabic proofreading, educational, safeguarding, accessibility and publication gates remain open. No scholarly approval or publication clearance is implied.
 
-- [Chapter 03 manuscript](books/VOLUME-01/chapters/CHAPTER-03-ALLAH-CREATION-AND-HUMAN-PURPOSE.md)
-- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
-- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
-- [Purpose chain diagram](books/VOLUME-01/chapters/visuals/CHAPTER-03-PURPOSE-CHAIN-DIAGRAM.svg)
-- [Meaning comparison table](books/VOLUME-01/chapters/visuals/CHAPTER-03-MEANING-COMPARISON-TABLE.svg)
+- [Expanded Chapter 03 learner manuscript](books/VOLUME-01/chapters/CHAPTER-03-ALLAH-CREATION-AND-HUMAN-PURPOSE.md)
+- [Expanded teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Expanded preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Purpose-chain diagram](books/VOLUME-01/chapters/visuals/CHAPTER-03-PURPOSE-CHAIN-DIAGRAM.svg)
+- [Meaning and purpose comparison chart](books/VOLUME-01/chapters/visuals/CHAPTER-03-MEANING-COMPARISON-TABLE.svg)
+- [Expanded-draft pending-work checklist](books/VOLUME-01/chapters/pending-work/CHAPTER-03-EXPANDED-DRAFT-PENDING-WORK.md)
