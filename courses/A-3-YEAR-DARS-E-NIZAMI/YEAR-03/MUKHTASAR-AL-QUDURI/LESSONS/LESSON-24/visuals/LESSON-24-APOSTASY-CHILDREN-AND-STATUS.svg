@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">ارتداد، مہر، اولاد اور سابقہ نکاح کے احکام</title>
+<desc id="desc">قدوری کے تاریخی فقہی متن میں ایک زوج کے ارتداد، بیک وقت رجوع، بچوں کے دینی انتساب اور غیر مسلموں کے سابقہ نکاح کے اہم نکات۔</desc>
+<defs>
+<style>
+.bg{fill:#faf8f2}.ink{fill:#1d2a23}.muted{fill:#55614f}.green{fill:#1f3a30}.soft{fill:#e4ede7}.gold{fill:#f5edd9}.card{fill:#fffdf7;stroke:#c9dbd1;stroke-width:2}.line{stroke:#b08a3e;stroke-width:2;fill:none}.title{font:700 30px sans-serif}.head{font:700 21px sans-serif}.body{font:500 17px sans-serif}.small{font:500 14px sans-serif}
+</style>
+</defs>
+<rect class="bg" width="1200" height="900"/>
+<rect x="28" y="26" width="1144" height="848" rx="28" fill="none" stroke="#c9dbd1" stroke-width="2"/>
+<text x="600" y="78" text-anchor="middle" class="title ink">ارتداد، مہر، اولاد اور سابقہ نکاح</text>
+<text x="600" y="114" text-anchor="middle" class="small muted">مختصر القدوری — کتاب النکاح — ص 228</text>
+
+<rect x="74" y="150" width="500" height="244" rx="18" class="card"/>
+<text x="324" y="190" text-anchor="middle" class="head ink">ایک زوج کا ارتداد</text>
+<text x="324" y="237" text-anchor="middle" class="body ink">فرقت بغیر طلاق</text>
+<line x1="130" y1="258" x2="518" y2="258" stroke="#e5e0d2" stroke-width="2"/>
+<text x="324" y="300" text-anchor="middle" class="body ink">شوہر مرتد: دخول کے بعد مکمل،</text>
+<text x="324" y="330" text-anchor="middle" class="body ink">قبل از دخول نصف مہر</text>
+<text x="324" y="366" text-anchor="middle" class="small muted">بیوی مرتد: دخول کے بعد مہر؛ پہلے نہیں</text>
+
+<rect x="626" y="150" width="500" height="244" rx="18" class="soft" stroke="#a1c1b1" stroke-width="2"/>
+<text x="876" y="190" text-anchor="middle" class="head ink">دونوں بیک وقت رجوع کریں</text>
+<text x="876" y="248" text-anchor="middle" class="body ink">قدوری: سابقہ نکاح برقرار</text>
+<line x1="682" y1="270" x2="1070" y2="270" stroke="#c9dbd1" stroke-width="2"/>
+<text x="876" y="314" text-anchor="middle" class="small muted">امام زفر کا اختلاف ہدایہ میں منقول</text>
+<text x="876" y="354" text-anchor="middle" class="small muted">اصل عبارت میں بیک وقت ہونے کی قید اہم</text>
+
+<path class="line" d="M324 394 V430 H600 M876 394 V430 H600 V460"/>
+<rect x="74" y="460" width="1052" height="164" rx="18" class="gold" stroke="#ddc488" stroke-width="2"/>
+<text x="600" y="502" text-anchor="middle" class="head ink">اولاد کا دینی انتساب</text>
+<text x="600" y="548" text-anchor="middle" class="body ink">ایک والد مسلمان: نابالغ بچہ اسی کے دین پر</text>
+<text x="600" y="586" text-anchor="middle" class="body ink">ایک والد کتابی، دوسرا مجوسی: بچہ کتابی</text>
+
+<rect x="74" y="658" width="1052" height="150" rx="18" class="card"/>
+<text x="600" y="700" text-anchor="middle" class="head ink">غیر مسلموں کا سابقہ نکاح</text>
+<text x="600" y="746" text-anchor="middle" class="body ink">ان کے مذہب میں جائز عقد: دونوں اسلام لائیں تو برقرار</text>
+<text x="600" y="780" text-anchor="middle" class="body ink">مجوسی کا ماں یا بیٹی سے نکاح: اسلام کے بعد تفریق</text>
+
+<text x="600" y="844" text-anchor="middle" class="small muted">تاریخی فقہی مطالعہ؛ موجودہ قانونی، مذہبی یا شہری حیثیت کا فیصلہ نہیں۔</text>
+</svg>
