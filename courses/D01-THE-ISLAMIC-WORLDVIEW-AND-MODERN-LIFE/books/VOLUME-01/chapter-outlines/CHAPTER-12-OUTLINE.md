@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 12
 - **Target Learner:** 14–25
-- **Chapter Status:** Initial five-file editorial package committed — 21 December 2026; source collation and all reviews pending
+- **Chapter Status:** Expanded first educational draft committed — 21 December 2026; source collation and all reviews pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Expanded first educational draft — not approved.** The learner manuscript, teacher key, preliminary source register, two revised SVG visuals and dedicated pending-work checklist have been expanded. Nothing on this page or in the manuscript has been approved by qualified scholars; religious references remain unverified research leads.
 
 ## Chapter Purpose
 
@@ -87,12 +87,17 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
-## Initial Draft Package — 21 December 2026
+## Expanded First Editorial Draft — 21 December 2026
 
-- Urdu-first manuscript, separate teacher answer key and preliminary source register committed.
-- Two original accessible SVG visuals committed: Six-Part Worldview Framework and Contemporary Decision Worksheet.
-- Source collation: Not started; all source entries UNVERIFIED.
-- Scholarly, Hadith, technical AI/media, educational, language, safeguarding, editorial and accessibility reviews: Pending.
+- Expanded Urdu-first learner manuscript committed (44,886 characters).
+- Expanded separate teacher answer key committed (19,096 characters).
+- Expanded preliminary source and verification register committed (20,840 characters).
+- Dedicated expanded-draft pending-work checklist committed (12,204 characters).
+- Two original non-depictive SVG visuals redesigned: Six-Question Worldview Learning Framework and Contemporary Decision Analysis and Review Worksheet.
+- Contemporary AI/media sources reviewed at discovery level: NIST, C2PA, NeurIPS 2025, UNESCO and Stanford. Technical claims are limited to their documented scope; no detector is presented as conclusive.
+- The six-part model is identified as a D01 pedagogical synthesis, not a formal creed formula. The closing Urdu supplication is original course wording, not transmitted scripture or Hadith.
+- Religious source collation, qualified scholarly review, technical, educational, safeguarding, Urdu/Arabic, accessibility and editorial reviews remain pending.
+- Browser and print rendering inspection of both SVGs remains pending.
 - Publication: Not approved.
 
 ## Editorial Notes
