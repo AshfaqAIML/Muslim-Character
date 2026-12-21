@@ -1,22 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
-<title id="title">Ten-practice culture audit worksheet</title>
-<desc id="desc">A blank worksheet with ten rows and columns for practice, purpose, initial category, effects on rights and dignity, and next step. It reminds learners that uncertain cases can be marked for further research.</desc>
-<rect width="1200" height="820" fill="#fbfaf6"/>
-<text x="600" y="54" text-anchor="middle" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#18324a">CULTURE AUDIT · دس روایات کا جائزہ</text>
-<text x="600" y="91" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#475569">Describe respectfully · check purpose and effects · ask when uncertain</text>
-<rect x="40" y="125" width="1120" height="620" fill="#fff" stroke="#526b7d" stroke-width="2"/>
-<rect x="40" y="125" width="1120" height="58" fill="#dce8f2"/>
-<g font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#18324a" text-anchor="middle">
-<text x="92" y="160">#</text><text x="255" y="160">Practice / رسم</text><text x="455" y="160">Purpose</text><text x="650" y="150">Initial category</text><text x="650" y="171" font-size="13">Religious / Cultural / Review / Unsure</text><text x="855" y="160">Rights &amp; effects</text><text x="1060" y="160">Next step</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1150" viewBox="0 0 1500 1150" role="img" aria-labelledby="title desc">
+<title id="title">Ten-practice culture audit worksheet with four provisional categories</title>
+<desc id="desc">A printable ten-row worksheet. Columns record a neutral description, purpose and context, affected people and rights, one of four provisional categories, and evidence or next step. Categories are clear religious basis, cultural form with no apparent conflict, rights or harm concern requiring expert review, and uncertain or further research needed. A safety note says no private family disclosures are required and learners must not issue fatwas.</desc>
+<rect width="1500" height="1150" fill="#ffffff"/>
+<text x="750" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#172554">Ten-Practice Culture Audit</text>
+<text x="750" y="104" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#475569">Describe fairly • understand purpose • consider people affected • ask when uncertain</text>
+<text x="90" y="155" font-family="Arial,sans-serif" font-size="18" fill="#334155">Practice / topic (optional): ______________________________</text>
+<text x="930" y="155" font-family="Arial,sans-serif" font-size="18" fill="#334155">Date: __________________</text>
+<rect x="55" y="195" width="1390" height="745" rx="12" fill="#fff" stroke="#475569" stroke-width="2.5"/>
+<rect x="55" y="195" width="1390" height="100" rx="12" fill="#e2e8f0"/>
+<path d="M55 295 H1445 M55 359 H1445 M55 423 H1445 M55 487 H1445 M55 551 H1445 M55 615 H1445 M55 679 H1445 M55 743 H1445 M55 807 H1445 M55 871 H1445 M55 935 H1445" stroke="#94a3b8" stroke-width="1.8"/>
+<path d="M125 195 V940 M395 195 V940 M650 195 V940 M985 195 V940 M1215 195 V940" stroke="#94a3b8" stroke-width="1.8"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#172554">
+<text x="90" y="254" font-size="19" font-weight="700">No.</text>
+<text x="260" y="235" font-size="19" font-weight="700">Practice / description</text><text x="260" y="263" font-size="15">What happens?</text>
+<text x="522" y="235" font-size="19" font-weight="700">Purpose / context</text><text x="522" y="263" font-size="15">What does it mean?</text>
+<text x="817" y="235" font-size="19" font-weight="700">People / rights</text><text x="817" y="263" font-size="15">Who is affected?</text>
+<text x="1100" y="235" font-size="19" font-weight="700">Provisional category</text><text x="1100" y="263" font-size="15">Choose one; do not issue a ruling</text>
+<text x="1330" y="235" font-size="19" font-weight="700">Next step</text><text x="1330" y="263" font-size="15">What should be checked?</text>
+<g font-size="21" font-weight="700"><text x="90" y="339">1</text><text x="90" y="403">2</text><text x="90" y="467">3</text><text x="90" y="531">4</text><text x="90" y="595">5</text><text x="90" y="659">6</text><text x="90" y="723">7</text><text x="90" y="787">8</text><text x="90" y="851">9</text><text x="90" y="915">10</text></g>
 </g>
-<g stroke="#b8c2cc" stroke-width="1.5" fill="none">
-<path d="M145 125 V745 M365 125 V745 M545 125 V745 M755 125 V745 M955 125 V745"/>
-</g>
-<g stroke="#cbd5df" stroke-width="1.5">
-<path d="M40 183 H1160 M40 239 H1160 M40 295 H1160 M40 351 H1160 M40 407 H1160 M40 463 H1160 M40 519 H1160 M40 575 H1160 M40 631 H1160 M40 687 H1160 M40 745 H1160"/>
-</g>
-<g font-family="Arial,sans-serif" font-size="18" fill="#334155" text-anchor="middle">
-<text x="92" y="218">1</text><text x="92" y="274">2</text><text x="92" y="330">3</text><text x="92" y="386">4</text><text x="92" y="442">5</text><text x="92" y="498">6</text><text x="92" y="554">7</text><text x="92" y="610">8</text><text x="92" y="666">9</text><text x="92" y="722">10</text>
-</g>
-<text x="600" y="785" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#475569">This is a learning exercise, not a fatwa. Use “further research needed” and consult qualified scholars.</text>
+<rect x="55" y="970" width="1390" height="140" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="82" y="1008" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#78350f">Four provisional categories</text>
+<text x="82" y="1040" font-family="Arial,sans-serif" font-size="16" fill="#78350f">1. Clear religious basis   2. Cultural form — no apparent conflict identified   3. Rights / harm question — expert review needed   4. Uncertain — further research</text>
+<text x="82" y="1078" font-family="Arial,sans-serif" font-size="16" fill="#78350f">This is a learning exercise, not a fatwa or family investigation. Do not record private details; fictional examples are acceptable.</text>
 </svg>
