@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 12
 - **Target Learner:** 17+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Authorised for Working Draft — Not Yet Started
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Working draft authorised; learner manuscript not yet created for this chapter.** The project owner's D03 course-wide authorisation permits sequential working-draft preparation for Chapters 01–17. This individual outline remains a planning document and has not been reviewed or approved by qualified scholars; religious quotations remain research locators until exact wording, edition, translation and context are verified.
 
 ## Chapter Purpose
 
