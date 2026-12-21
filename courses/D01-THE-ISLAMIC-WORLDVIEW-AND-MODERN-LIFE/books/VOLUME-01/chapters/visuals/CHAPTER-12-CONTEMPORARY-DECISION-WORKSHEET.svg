@@ -1,26 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
-<title id="title">Six-question contemporary decision worksheet</title>
-<desc id="desc">A printable worksheet provides six prompts—reality, purpose, knowledge, responsibility, freedom and identity—plus a decision, reasoning, possible harm, mitigation and review date.</desc>
-<rect width="1200" height="850" fill="#f7f5ef"/>
-<text x="600" y="62" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172b3a">WORK A DECISION THROUGH THE FRAMEWORK</text>
-<text x="600" y="102" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#405665">Write what you know, what you need to check and what you will do</text>
-<g font-family="Arial,sans-serif" fill="#243746">
-<rect x="75" y="135" width="500" height="115" rx="18" fill="#dce8f1" stroke="#446b88" stroke-width="3"/>
-<text x="105" y="175" font-size="24" font-weight="700">1 · REALITY</text><text x="105" y="211" font-size="18">What is known? What remains uncertain?</text>
-<rect x="625" y="135" width="500" height="115" rx="18" fill="#e4eee9" stroke="#315b50" stroke-width="3"/>
-<text x="655" y="175" font-size="24" font-weight="700">2 · PURPOSE</text><text x="655" y="211" font-size="18">What good purpose is relevant?</text>
-<rect x="75" y="270" width="500" height="115" rx="18" fill="#f5e8c9" stroke="#98733b" stroke-width="3"/>
-<text x="105" y="310" font-size="24" font-weight="700">3 · KNOWLEDGE</text><text x="105" y="346" font-size="18">Which reliable source or expert is needed?</text>
-<rect x="625" y="270" width="500" height="115" rx="18" fill="#f2d9d3" stroke="#9a5748" stroke-width="3"/>
-<text x="655" y="310" font-size="24" font-weight="700">4 · RESPONSIBILITY</text><text x="655" y="346" font-size="18">Whose rights or interests may be affected?</text>
-<rect x="75" y="405" width="500" height="115" rx="18" fill="#e9e3f2" stroke="#665187" stroke-width="3"/>
-<text x="105" y="445" font-size="24" font-weight="700">5 · FREEDOM</text><text x="105" y="481" font-size="18">Which pressures or habits influence my choice?</text>
-<rect x="625" y="405" width="500" height="115" rx="18" fill="#e5e8dc" stroke="#66724b" stroke-width="3"/>
-<text x="655" y="445" font-size="24" font-weight="700">6 · IDENTITY</text><text x="655" y="481" font-size="18">How can I act with integrity and respect?</text>
-<rect x="75" y="555" width="1050" height="235" rx="18" fill="#ffffff" stroke="#8b989e" stroke-width="2"/>
-<text x="110" y="600" font-size="23" font-weight="700">MY DECISION AND REASONING</text>
-<text x="110" y="646" font-size="18">Decision: _________________________________________________________________</text>
-<text x="110" y="690" font-size="18">Possible harm and how I will reduce it: _______________________________________</text>
-<text x="110" y="734" font-size="18">Who can advise me? _____________________  Review date: ____________________</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1050" role="img" aria-labelledby="title desc">
+<title id="title">Contemporary decision analysis and review worksheet</title>
+<desc id="desc">A structured worksheet offers six prompts for reality, purpose, knowledge, responsibility, freedom and identity, then space to record evidence, uncertainty, expert advice, decision, possible harm, mitigation and a review condition. The footer says private or hypothetical examples are acceptable.</desc>
+<rect width="1200" height="1050" fill="#f7f5ef"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172b3a">WORK A DECISION THROUGH THE FRAMEWORK</text>
+<text x="600" y="98" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#405665">Record what is known, what needs checking and who may be affected</text>
+<g font-family="Arial,sans-serif">
+<rect x="70" y="140" width="510" height="120" rx="18" fill="#dce8f1" stroke="#446b88" stroke-width="3"/>
+<text x="103" y="181" font-size="24" font-weight="700" fill="#244c68">1 · REALITY</text>
+<text x="103" y="218" font-size="17" fill="#334955">What is known? What remains uncertain?</text>
+<line x1="103" y1="240" x2="540" y2="240" stroke="#8299a7" stroke-width="2"/>
+<rect x="620" y="140" width="510" height="120" rx="18" fill="#e4eee9" stroke="#315b50" stroke-width="3"/>
+<text x="653" y="181" font-size="24" font-weight="700" fill="#21483e">2 · PURPOSE</text>
+<text x="653" y="218" font-size="17" fill="#334955">What good purpose should guide the choice?</text>
+<line x1="653" y1="240" x2="1090" y2="240" stroke="#829d90" stroke-width="2"/>
+<rect x="70" y="285" width="510" height="120" rx="18" fill="#f5e8c9" stroke="#98733b" stroke-width="3"/>
+<text x="103" y="326" font-size="24" font-weight="700" fill="#684c20">3 · KNOWLEDGE</text>
+<text x="103" y="363" font-size="17" fill="#334955">Which source, method or expert is needed?</text>
+<line x1="103" y1="385" x2="540" y2="385" stroke="#b59b6c" stroke-width="2"/>
+<rect x="620" y="285" width="510" height="120" rx="18" fill="#f2d9d3" stroke="#9a5748" stroke-width="3"/>
+<text x="653" y="326" font-size="24" font-weight="700" fill="#713e34">4 · RESPONSIBILITY</text>
+<text x="653" y="363" font-size="17" fill="#334955">Whose rights, safety or interests may be affected?</text>
+<line x1="653" y1="385" x2="1090" y2="385" stroke="#ba8276" stroke-width="2"/>
+<rect x="70" y="430" width="510" height="120" rx="18" fill="#e9e3f2" stroke="#665187" stroke-width="3"/>
+<text x="103" y="471" font-size="24" font-weight="700" fill="#493866">5 · FREEDOM</text>
+<text x="103" y="508" font-size="17" fill="#334955">What pressure, habit or fear affects my choice?</text>
+<line x1="103" y1="530" x2="540" y2="530" stroke="#9b8ab9" stroke-width="2"/>
+<rect x="620" y="430" width="510" height="120" rx="18" fill="#e5e8dc" stroke="#66724b" stroke-width="3"/>
+<text x="653" y="471" font-size="24" font-weight="700" fill="#485333">6 · IDENTITY</text>
+<text x="653" y="508" font-size="17" fill="#334955">How do I act with integrity and respect?</text>
+<line x1="653" y1="530" x2="1090" y2="530" stroke="#929b77" stroke-width="2"/>
+<rect x="70" y="580" width="1060" height="330" rx="18" fill="#ffffff" stroke="#8b989e" stroke-width="2"/>
+<text x="105" y="625" font-size="23" font-weight="700" fill="#243746">DECISION RECORD</text>
+<text x="105" y="668" font-size="18" fill="#334955">Decision and reasons: ___________________________________________________________</text>
+<line x1="105" y1="680" x2="1090" y2="680" stroke="#c3c9cc" stroke-width="1.5"/>
+<text x="105" y="723" font-size="18" fill="#334955">Evidence checked and what remains uncertain: _____________________________________</text>
+<line x1="105" y1="735" x2="1090" y2="735" stroke="#c3c9cc" stroke-width="1.5"/>
+<text x="105" y="778" font-size="18" fill="#334955">Expert or trusted adviser needed: _________________________________________________</text>
+<line x1="105" y1="790" x2="1090" y2="790" stroke="#c3c9cc" stroke-width="1.5"/>
+<text x="105" y="833" font-size="18" fill="#334955">Possible harm and how it can be reduced: __________________________________________</text>
+<text x="105" y="875" font-size="18" fill="#334955">Review when / if: ________________________________________________________________</text>
+<rect x="120" y="935" width="960" height="75" rx="16" fill="#173b47"/>
+<text x="600" y="966" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">A THOUGHTFUL DECISION CAN INCLUDE “I DO NOT KNOW YET.”</text>
+<text x="600" y="992" text-anchor="middle" font-size="16" fill="#e8f0f2">Use a private or fictional example; sensitive personal disclosure is not required.</text>
 </g>
 </svg>
