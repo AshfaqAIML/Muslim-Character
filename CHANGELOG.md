@@ -1,3 +1,15 @@
+## 21 December 2026 — A01 Chapter 02: Why Does the Universe Exist?
+
+- Added the Urdu-first Chapter 02 learner manuscript (approximately 31.7k characters), separate teacher answer key and preliminary source register to the A01 core textbook workspace.
+- Followed the controlling outline's three topics: the universe as a created order; reflection on creation; and purpose in creation. Preserved its key distinctions between signs and worship, scientific description and theological reflection, and observation and unsupported claims about the unseen.
+- Added a conceptual cosmos-to-atom scale map and a Qur'anic creation-signs study map as original, non-depictive SVG resources. The scale illustration is explicitly not proportional; the reference map identifies locators, not Qur'anic quotations or final tafsir.
+- Included learning activities, age-band guidance, glossary, misconception checks, self-assessment and chapter-end References and Further Reading.
+- No Qur'anic Arabic, Hadith wording or unapproved translation is reproduced. Qur'anic, classical and science-source leads remain UNVERIFIED pending printed-edition/source checks and qualified review.
+- Added a chapter-specific pending-work checklist and updated the A01 workspace, chapter/assessment/review indexes, course directory, course-status ledger and changelog. A01 core textbook progress is now **2/10 manuscripts**; the separate YE-01 child edition remains 12/12 first drafts.
+- Scientific and theological review, printed-source collation, Aqeedah/Tafsir review, age-suitability, Urdu, safeguarding, editorial and accessibility gates remain open. This is an initial editorial draft, not scholarly approval or publication clearance.
+
+---
+
 ## 21 December 2026 — A01 Chapter 01: Who Is Allah? Understanding Our Creator
 
 - Began the A01 core textbook manuscript sequence in the master repository. Chapter 01 now has a substantial Urdu-first learner manuscript (approximately 29.5k characters), a separate teacher answer key and a preliminary source register.
