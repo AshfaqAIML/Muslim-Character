@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">Radāʿ: Duration, Quantity and Mixed Milk Decision Matrix</title>
+  <desc id="desc">A study flowchart of the Hanafi text's suckling period, quantity principle and outcomes when milk is mixed with water, food, medicine, animal milk or another woman's milk.</desc>
+  <defs><style>
+    .bg{fill:#fbfaf6}.box{fill:#fff;stroke:#84998b;stroke-width:2}.green{fill:#e7efe9;stroke:#47715d;stroke-width:2}.gold{fill:#f6efdf;stroke:#ad8c4b;stroke-width:2}.t{font:18px sans-serif;fill:#25362d}.s{font:15px sans-serif;fill:#4e6256}.h{font:700 23px sans-serif;fill:#183f31}.line{stroke:#557663;stroke-width:3;fill:none}
+  </style></defs>
+  <rect class="bg" width="1200" height="780"/>
+  <text x="600" y="45" text-anchor="middle" class="h">رضاعت — Duration, Quantity and Mixture Rules</text>
+  <rect class="green" x="330" y="80" width="540" height="92" rx="16"/>
+  <text x="600" y="117" text-anchor="middle" class="h">Is feeding within the recognised period?</text>
+  <text x="600" y="148" text-anchor="middle" class="s">Classical legal threshold; not medical or feeding guidance</text>
+  <path class="line" d="M600 172 V215"/>
+  <rect class="box" x="80" y="215" width="490" height="125" rx="15"/>
+  <text x="325" y="254" text-anchor="middle" class="h">Duration in al-Quduri</text>
+  <text x="325" y="292" text-anchor="middle" class="t">Abu Hanifah: 30 months</text>
+  <text x="325" y="320" text-anchor="middle" class="t">Abu Yusuf &amp; Muhammad: 2 years</text>
+  <rect class="box" x="630" y="215" width="490" height="125" rx="15"/>
+  <text x="875" y="254" text-anchor="middle" class="h">Quantity in Hanafi text</text>
+  <text x="875" y="292" text-anchor="middle" class="t">Small or large amount: same rule</text>
+  <text x="875" y="320" text-anchor="middle" class="s">Shafi‘i view in al-Hidayah: five distinct feeds</text>
+  <path class="line" d="M325 340 V390 H600 M875 340 V390 H600 V425"/>
+  <rect class="green" x="340" y="425" width="520" height="75" rx="14"/>
+  <text x="600" y="472" text-anchor="middle" class="h">If milk is mixed, identify the other substance</text>
+  <path class="line" d="M600 500 V535 H150 V570 M600 535 H375 V570 M600 535 H600 V570 M600 535 H825 V570 M600 535 H1050 V570"/>
+  <rect class="box" x="40" y="570" width="220" height="130" rx="13"/>
+  <text x="150" y="605" text-anchor="middle" class="h">پانی</text>
+  <text x="150" y="640" text-anchor="middle" class="s">Milk dominant: effect</text>
+  <text x="150" y="670" text-anchor="middle" class="s">Water dominant: no</text>
+  <rect class="box" x="265" y="570" width="220" height="130" rx="13"/>
+  <text x="375" y="605" text-anchor="middle" class="h">غذا</text>
+  <text x="375" y="640" text-anchor="middle" class="s">Abu Hanifah: no</text>
+  <text x="375" y="670" text-anchor="middle" class="s">Two jurists: if milk dominates</text>
+  <rect class="box" x="490" y="570" width="220" height="130" rx="13"/>
+  <text x="600" y="605" text-anchor="middle" class="h">دوا</text>
+  <text x="600" y="640" text-anchor="middle" class="s">Milk dominant:</text>
+  <text x="600" y="670" text-anchor="middle" class="s">effect applies</text>
+  <rect class="box" x="715" y="570" width="220" height="130" rx="13"/>
+  <text x="825" y="605" text-anchor="middle" class="h">جانور کا دودھ</text>
+  <text x="825" y="640" text-anchor="middle" class="s">Human milk dominant:</text>
+  <text x="825" y="670" text-anchor="middle" class="s">effect applies</text>
+  <rect class="box" x="940" y="570" width="220" height="130" rx="13"/>
+  <text x="1050" y="605" text-anchor="middle" class="h">دو عورتیں</text>
+  <text x="1050" y="640" text-anchor="middle" class="s">Abu Hanifah / Abu Yusuf:</text>
+  <text x="1050" y="670" text-anchor="middle" class="s">dominant; Muhammad: both</text>
+  <text x="600" y="750" text-anchor="middle" class="s">Compare the original text with al-Hidayah's additional narrations and qualifications.</text>
+</svg>
