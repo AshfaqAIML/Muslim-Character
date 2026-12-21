@@ -9,7 +9,7 @@
 - **Volume:** I
 - **Chapter Number:** 12
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial five-file editorial package committed — 21 December 2026; source collation and all reviews pending
 
 **Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
@@ -87,14 +87,13 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
-## Future Chapter Development
+## Initial Draft Package — 21 December 2026
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Urdu-first manuscript, separate teacher answer key and preliminary source register committed.
+- Two original accessible SVG visuals committed: Six-Part Worldview Framework and Contemporary Decision Worksheet.
+- Source collation: Not started; all source entries UNVERIFIED.
+- Scholarly, Hadith, technical AI/media, educational, language, safeguarding, editorial and accessibility reviews: Pending.
+- Publication: Not approved.
 
 ## Editorial Notes
 
