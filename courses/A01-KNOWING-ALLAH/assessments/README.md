@@ -16,3 +16,7 @@ Separate teacher answer keys and assessment materials for the A01 core textbook.
 ## Chapter 03
 
 - [Teacher answer key](CHAPTER-03-ANSWER-KEY.md) — sample answers, teaching notes and assessment rubric.
+
+## Chapter 04
+
+- [Teacher answer key](CHAPTER-04-ANSWER-KEY.md) — sample answers, name meanings, activity guidance and assessment rubric.
