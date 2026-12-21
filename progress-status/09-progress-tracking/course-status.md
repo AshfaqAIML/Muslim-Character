@@ -1,3 +1,15 @@
+### D03 — Chapter 05 initial Urdu-first working package — 22 December 2026
+
+Chapter 05 — *Valid Arguments and Fallacies* (درست دلائل اور مغالطے) — has been added to the proposed Volume I workspace with a six-file package: learner manuscript, separate instructor answer key, preliminary source register, package README and two original SVG teaching visuals. All six files were read back from GitHub on `main`.
+
+The chapter covers formal fallacies (affirming the consequent, denying the antecedent and undistributed middle) and a contextual set of informal fallacies (ad hominem, straw man, false dilemma, authority, popularity, emotion, slippery slope and hasty generalisation). It teaches fair reconstruction, clarifying questions and humble correction. The media task accepts “insufficient evidence” rather than forcing labels, and uses only newly composed fictional examples in the manuscript.
+
+Academic entries were consulted as research aids; every source lead remains UNVERIFIED pending selected editions, full bibliographic work and specialist review. No Qur'anic or Hadith text is quoted and no specific report is selected. No scholarly, educational or publication approval is claimed.
+
+D03 drafting counts: **5/17 learner working drafts; 5 preliminary source registers; 5 instructor answer keys; 8 SVG visuals (Chapters 02–05).** D-03, D-04 and D-06 and all specialist/educational/editorial/Urdu/accessibility gates remain open.
+
+---
+
 ### D03 — Chapter 04 initial Urdu-first working package — 22 December 2026
 
 Chapter 04 — *Introduction to Logic* (منطق کا تعارف) — has been added to the proposed Volume I workspace with a six-file package: learner manuscript, separate instructor answer key, preliminary source register, package README and two original SVG teaching visuals. All six files were read back from GitHub on `main`.
