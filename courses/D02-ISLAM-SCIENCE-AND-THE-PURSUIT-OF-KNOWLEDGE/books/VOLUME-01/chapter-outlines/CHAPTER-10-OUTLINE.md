@@ -11,7 +11,7 @@
 - **Target Learner:** 14–25
 - **Chapter Status:** Planned — Outline Only
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial five-file editorial package committed — 21 December 2026.** The Urdu-first learner manuscript, teacher answer key, preliminary source register and two original SVG visuals are committed. All source entries remain UNVERIFIED; specialist, scholarly, educational and editorial review gates remain open.
 
 ## Chapter Purpose
 
@@ -39,11 +39,9 @@ By the end of this chapter, learners should be able to:
 2. Libraries and the book trade
 3. The madrasa-to-observatory pipeline
 
-### Topic 03 — The ecosystem
+### Editorial note on topic grouping
 
-1. Patronage: courts, mosques and endowments funding inquiry
-2. Libraries and the book trade
-3. The madrasa-to-observatory pipeline
+The supplied outline repeats the same “Ecosystem” heading and subtopics under Topics 02 and 03. The manuscript consolidates these duplicated items into one section on institutions, patronage, libraries and observatories, then retains the distinct “Today's lessons” section. The scope and learning objectives are preserved; the duplication is not reproduced as redundant teaching content.
 
 ### Topic 04 — Today's lessons
 
@@ -95,12 +93,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first draft committed; review pending
+- Source collation: Preliminary register created; all entries UNVERIFIED
+- Scholarly review: Pending (history of education, manuscript culture, ijaza, waqf and qualified Sunni Hanafi/Ahl-e-Sunnat review)
+- Educational review: Pending
+- Editorial review: Pending
+- Publication: Not approved; all publication gates open
 
 ## Editorial Notes
 
