@@ -2,12 +2,14 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A01
 
-This is the A01 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the A01 core textbook workspace. Chapter 01 now has an initial Urdu-first learner manuscript, a separate teacher answer key and a preliminary source register. The remaining nine core chapters are still outline-only. All new material is an editorial draft pending source collation and qualified review; nothing is approved for publication.
 
 ## Documents
+
+- [Chapter 01 learner manuscript](chapters/CHAPTER-01-WHO-IS-ALLAH-UNDERSTANDING-OUR-CREATOR.md)
+- [Chapter 01 teacher answer key](assessments/CHAPTER-01-ANSWER-KEY.md)
+- [Chapter 01 preliminary source register](reviews/CHAPTER-01-SOURCE-REGISTER.md)
+- [Chapter 01 pending-work and review checklist](reviews/CHAPTER-01-PENDING-WORK.md)
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
