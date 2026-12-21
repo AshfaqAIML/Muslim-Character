@@ -2092,3 +2092,40 @@ All research-register entries in the dossier remain UNVERIFIED leads. Online enc
 **Next authorised work:** obtain D-03/D-04 decisions and complete D-06 specialist review; confirm the historical proof selection, terminology, regress scope and doctrinal boundaries. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. No scholarly approval or publication clearance is implied.
 
 **Status:** Pre-drafting preparation only.
+
+
+## D03 — Chapter 07 — The Concept of Causality
+
+**Current state (21 December 2026):** The Chapter 07 pre-drafting research and specialist-review dossier is committed. Chapters 01–07 now have dossiers. No learner manuscript, teacher answer key or final teaching visuals have been created. D03 manuscript progress remains **0/17**.
+
+**Dossier:** [Chapter 07 — The Concept of Causality pre-drafting research and review dossier](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/research-dossiers/CHAPTER-07-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md).
+
+**Specific conceptual and editorial issues:**
+- The Chapter 07 boundary with Chapter 06 must be preserved: Chapter 06 treats existence, essence, necessary/contingent being and explanatory dependence; Chapter 07 treats causal relations, natural powers, necessary connections, divine agency and regularity.
+- “The philosophers' necessary causation” must be attributed to named traditions and selected primary texts. Define when a complete cause and its conditions are said to necessitate an effect; do not attribute one uniform thesis to all Muslim philosophers.
+- Al-Ghazali's fire-and-cotton challenge concerns whether observed cause/effect pairs are necessarily connected independently of Allah. Explain divine custom (ʿādah), ordinary regularity, miracles and omnipotence without implying that nature is chaotic or that God learns habits.
+- The interpretation of al-Ghazali's occasionalism and his room for secondary causation is disputed. Avoid a simplistic claim that every text expresses one global occasionalist system.
+- “The later synthesis positions” names no scholars or texts. Averroes' response is a significant defence/refinement of natural causal powers, not automatically a final synthesis; owner and specialists must select any later positions and justify them.
+- Hume's later analysis of habit, constant conjunction and necessary connection is a useful comparison, but conceptual similarity does not prove direct influence. Distinguish Hume's epistemological context from al-Ghazali's theological concern with divine agency and miracles.
+- Quantum indeterminacy is not equivalent to universal randomness, the absence of causation, or proof of divine intervention, miracles or free will. Interpretations differ; some retain deterministic dynamics, while collapse approaches introduce stochastic outcomes.
+- Keep empirical results, mathematical formalism, interpretation and theological inference separate. The quantum example requires review by a qualified physicist or quantum-foundations specialist.
+- “What the revelation commits us to” needs a qualified religious reviewer and selected printed/verified sources; no Qur'anic or Hadith wording is quoted in the dossier.
+- The debate map and position template must not imply direct Humean influence, a simplistic two-camp history, or a theological conclusion from quantum physics.
+
+**Blocking decisions and evidence requirements:**
+- D-03 — curriculum owner must approve, revise or reject the proposed chapter-to-volume allocation.
+- D-04 — curriculum owner must approve, revise or reject the proposed two-part grouping.
+- D-06 — qualified philosophy and kalam specialists must review the D03 blueprint and this chapter's treatment before manuscript writing.
+- Confirm approved scholarly orientation and appoint named specialists in Avicennian causality, al-Ghazali, Averroes, Sunni kalam and Urdu/Arabic terminology.
+- Select and collate the exact printed primary passages from Avicenna, al-Ghazali and Averroes; confirm edition, translation and pages.
+- Document the proposed “later synthesis” selection and distinguish it from a direct reply or defence of one side.
+- Check Hume's *Enquiry* Section VII and/or *Treatise* against a selected critical edition; support any influence claim with specialist historical evidence.
+- Assign a quantum foundations reviewer to check the chosen scientific example, probability, indeterminism and interpretation limits.
+- Lock printed Mushaf/Urdu translation and Hadith editions before any religious quotation; no Qur'anic or Hadith wording is quoted in the dossier.
+- Complete separate scholarly, physics, educational, editorial, safeguarding, Urdu/Arabic and accessibility reviews.
+
+All research-register entries remain UNVERIFIED leads. Online encyclopaedias and abstracts are research aids, not primary-text verification or scholarly approval.
+
+**Next authorised work:** obtain D-03/D-04 decisions and complete D-06 review. Confirm the selected historical positions, quantum-science boundaries, Hume comparison and source editions. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. No scholarly approval or publication clearance is implied.
+
+**Status:** Pre-drafting preparation only.
