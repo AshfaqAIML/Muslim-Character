@@ -1,3 +1,15 @@
+## 21 December 2026 — D01 Chapter 02: The Islamic Understanding of Reality
+
+- Expanded the Urdu-first learner manuscript into a detailed educational chapter while preserving the controlling outline: reality's layers; comparison of selected philosophical maps; and the practical implications of belief in the unseen.
+- Strengthened the Creator/creation distinction and treated wajib al-wujud and mumkin al-wujud as technical kalam/philosophical terms requiring specialist review.
+- Distinguished seen and unseen matters, revelation and human interpretation, natural-science methods and metaphysical claims.
+- Carefully separated physicalism/materialism, methodological and ontological naturalism, dualism, pantheism and panentheism; added explicit caution that waḥdat al-wujūd must not be reduced to a simple pantheism label.
+- Expanded the teacher key, source register and chapter-specific pending-work checklist; updated two accessible, non-depictive SVG resources.
+- Recorded contemporary academic philosophy references and Qur'anic locators as UNVERIFIED research leads. No Qur'anic or Hadith wording is quoted in the manuscript.
+- Updated the D01 README, Chapter 02 outline and central course directory. Source collation, qualified Sunni Hanafi/Ahl-e-Sunnat kalam review, specialist Sufi terminology review, academic philosophy/science review, Urdu, educational, safeguarding, accessibility and publication gates remain open. This is an expanded educational first draft, not scholarly approval or publication clearance.
+
+---
+
 ## 21 December 2026 — A01 Chapter 03: The Oneness of Allah: Understanding Tawheed
 
 - Added the full Urdu-first Chapter 03 learner manuscript (approximately 37.2k characters), separate teacher answer key, preliminary source register and chapter-specific pending-work checklist.
