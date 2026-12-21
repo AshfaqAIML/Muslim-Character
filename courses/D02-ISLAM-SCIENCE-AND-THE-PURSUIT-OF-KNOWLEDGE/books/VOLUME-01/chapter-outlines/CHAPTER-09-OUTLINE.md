@@ -11,7 +11,7 @@
 - **Target Learner:** 14–25
 - **Chapter Status:** Planned — Outline Only
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial five-file editorial package committed — 21 December 2026.** The Urdu-first learner manuscript, teacher answer key, preliminary source register and two original SVG visuals are committed. All source entries remain UNVERIFIED; specialist, scholarly, educational and editorial review gates remain open.
 
 ## Chapter Purpose
 
@@ -89,12 +89,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first draft committed; review pending
+- Source collation: Preliminary register created; all entries UNVERIFIED
+- Scholarly review: Pending (history of geography, chemistry, technology, agriculture and qualified Sunni Hanafi/Ahl-e-Sunnat review)
+- Educational review: Pending
+- Editorial review: Pending
+- Publication: Not approved; all publication gates open
 
 ## Editorial Notes
 
