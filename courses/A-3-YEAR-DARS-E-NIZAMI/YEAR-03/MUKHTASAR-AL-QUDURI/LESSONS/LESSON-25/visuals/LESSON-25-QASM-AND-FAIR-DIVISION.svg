@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Qasm: Fair Division of Overnight Residence</title>
+  <desc id="desc">A teaching diagram showing fair allocation, the equality rule for two free wives, and the distinction between overnight residence and intercourse.</desc>
+  <defs><style>
+    .bg{fill:#fbfaf6}.panel{fill:#fff;stroke:#9ba99f;stroke-width:2}.head{fill:#173e31}.headtxt{font:700 25px sans-serif;fill:#fff}.txt{font:20px sans-serif;fill:#24352d}.small{font:16px sans-serif;fill:#45584d}.accent{fill:#e9efe7;stroke:#557663;stroke-width:2}.line{stroke:#557663;stroke-width:3;fill:none}
+  </style></defs>
+  <rect class="bg" width="1200" height="720"/>
+  <text x="600" y="52" text-anchor="middle" class="headtxt" style="fill:#173e31">قَسْم — Fair Allocation of Overnight Residence</text>
+  <rect class="panel" x="60" y="105" width="1080" height="150" rx="18"/>
+  <rect class="head" x="60" y="105" width="1080" height="48" rx="18"/>
+  <text x="600" y="137" text-anchor="middle" class="headtxt">Core Rule | بنیادی اصول</text>
+  <text x="600" y="193" text-anchor="middle" class="txt">Two free wives → equitable allocation of the turn / overnight stay</text>
+  <text x="600" y="226" text-anchor="middle" class="small">Whether both are virgins, both previously married, or of different marital histories</text>
+  <path class="line" d="M600 255 V300 M600 300 H305 V335 M600 300 H895 V335"/>
+  <rect class="accent" x="90" y="335" width="430" height="125" rx="16"/>
+  <text x="305" y="378" text-anchor="middle" class="headtxt" style="fill:#173e31">Equal stay</text>
+  <text x="305" y="415" text-anchor="middle" class="txt">شب باشی / قیام</text>
+  <text x="305" y="443" text-anchor="middle" class="small">The enforceable qasm allocation</text>
+  <rect class="accent" x="680" y="335" width="430" height="125" rx="16"/>
+  <text x="895" y="378" text-anchor="middle" class="headtxt" style="fill:#173e31">Not a numerical quota</text>
+  <text x="895" y="415" text-anchor="middle" class="txt">مباشرت کی تعداد</text>
+  <text x="895" y="443" text-anchor="middle" class="small">Not what this passage equalises</text>
+  <path class="line" d="M305 460 V505 H600 V535 M895 460 V505 H600"/>
+  <rect class="panel" x="150" y="535" width="900" height="125" rx="18"/>
+  <text x="600" y="575" text-anchor="middle" class="headtxt" style="fill:#173e31">Keep separate legal subjects distinct</text>
+  <text x="600" y="612" text-anchor="middle" class="txt">Qasm ≠ nafaqah ≠ every aspect of marital conduct</text>
+  <text x="600" y="640" text-anchor="middle" class="small">Historical rules are studied in their own context; no contemporary legal application is implied.</text>
+</svg>

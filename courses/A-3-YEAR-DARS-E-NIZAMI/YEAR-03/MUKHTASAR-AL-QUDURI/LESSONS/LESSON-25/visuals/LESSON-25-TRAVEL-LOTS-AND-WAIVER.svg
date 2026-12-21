@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Travel, Drawing Lots, and Waiving a Turn</title>
+  <desc id="desc">A flowchart explaining the classical text's travel rule, recommended lottery in Hanafi commentary, and a wife's ability to withdraw consent to transfer a future turn.</desc>
+  <defs><style>
+    .bg{fill:#fbfaf6}.panel{fill:#fff;stroke:#9ba99f;stroke-width:2}.head{fill:#173e31}.headtxt{font:700 24px sans-serif;fill:#fff}.txt{font:19px sans-serif;fill:#24352d}.small{font:16px sans-serif;fill:#45584d}.accent{fill:#e9efe7;stroke:#557663;stroke-width:2}.gold{fill:#f4eddd;stroke:#ab8b4e;stroke-width:2}.line{stroke:#557663;stroke-width:3;fill:none}
+  </style></defs>
+  <rect class="bg" width="1200" height="760"/>
+  <text x="600" y="52" text-anchor="middle" class="headtxt" style="fill:#173e31">Travel, Lots and Voluntary Waiver</text>
+  <rect class="panel" x="335" y="92" width="530" height="95" rx="16"/>
+  <text x="600" y="130" text-anchor="middle" class="headtxt" style="fill:#173e31">Travel is intended</text>
+  <text x="600" y="162" text-anchor="middle" class="small">Routine home-based rotation is not applied in the same way.</text>
+  <path class="line" d="M600 187 V230"/>
+  <rect class="accent" x="330" y="230" width="540" height="115" rx="16"/>
+  <text x="600" y="271" text-anchor="middle" class="headtxt" style="fill:#173e31">Choose whether and whom to accompany</text>
+  <text x="600" y="309" text-anchor="middle" class="txt">Quduri: drawing lots is preferable (الأولى أن يقرع)</text>
+  <path class="line" d="M600 345 V390 M600 390 H315 V430 M600 390 H885 V430"/>
+  <rect class="gold" x="70" y="430" width="490" height="130" rx="16"/>
+  <text x="315" y="474" text-anchor="middle" class="headtxt" style="fill:#5c4718">Hanafi explanation</text>
+  <text x="315" y="514" text-anchor="middle" class="txt">Recommended for goodwill and fairness</text>
+  <text x="315" y="541" text-anchor="middle" class="small">The commentary records a stricter Shafi‘i position.</text>
+  <rect class="panel" x="640" y="430" width="490" height="130" rx="16"/>
+  <text x="885" y="474" text-anchor="middle" class="headtxt" style="fill:#173e31">A wife gives her turn</text>
+  <text x="885" y="514" text-anchor="middle" class="txt">Permitted with her consent</text>
+  <text x="885" y="541" text-anchor="middle" class="small">The report of Sawdah and ʿA’ishah is the example.</text>
+  <path class="line" d="M885 560 V610"/>
+  <rect class="accent" x="640" y="610" width="490" height="105" rx="16"/>
+  <text x="885" y="650" text-anchor="middle" class="headtxt" style="fill:#173e31">Future consent may be withdrawn</text>
+  <text x="885" y="685" text-anchor="middle" class="small">Juristic explanation: she may reclaim a future turn.</text>
+  <text x="315" y="640" text-anchor="middle" class="small">Keep hadith report and juristic inference separate.</text>
+  <text x="600" y="742" text-anchor="middle" class="small">Historical study, not contemporary legal advice or an endorsement of historical slavery rules.</text>
+</svg>
