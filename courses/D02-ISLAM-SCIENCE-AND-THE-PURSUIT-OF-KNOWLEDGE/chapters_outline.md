@@ -1256,7 +1256,7 @@ Why it belongs here: the chapter carries its part's purpose — assess method hi
 - Volume assignment: Volume II — Scientific Method, Modern Discoveries and Contemporary Questions (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Scientific Method, Modern Discoveries and Contemporary Questions (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Expanded preliminary Urdu-first manuscript, aligned teacher answer key, preliminary source register and two rendered SVGs committed to main; specialist review and publication clearance pending.
 
 **Educational purpose**
 
@@ -1276,10 +1276,12 @@ Why it belongs here: the chapter carries its part's purpose — assess method hi
 - Cherry-picked history from some critics
 - The verification-standards double application
 
-*Topic 03 — Weak arguments answered*
+*Topic 03 — Weak arguments answered (duplicated in the controlling individual outline; see editorial note below)*
 - Concordist over-claims from some Muslim apologists
 - Cherry-picked history from some critics
 - The verification-standards double application
+
+**Editorial anomaly and handling:** Topic 03 repeats Topic 02's title and all three subtopics verbatim in the individual outline. The manuscript preserves the official purpose while using Topic 03 as an applied audit-and-correction section; this is an editorial interpretation only, not a curriculum-owner-approved amendment. Confirm the intended Topic 03 wording before final publication.
 
 *Topic 04 — Intellectual honesty modelled*
 - Conceding what is true in opposing views
@@ -1331,7 +1333,7 @@ Why it belongs here: the chapter carries its part's purpose — assess method hi
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: E04 (Science in Muslim civilisation).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: expanded preliminary Urdu-first manuscript and 20-question teacher key committed; 19 preliminary source leads recorded, all UNVERIFIED; two SVG visuals XML-validated, rendered at 1400 px and visually inspected; source/page collation — Pending; scholarly review — Pending; educational review — Pending; editorial review — Pending; publication — Not approved.
 
 ---
 
