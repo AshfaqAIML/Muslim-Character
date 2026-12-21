@@ -59,12 +59,12 @@
 <path d="M354 420 H384" stroke="#3e7f82" stroke-width="4" marker-end="url(#routeArrow)"/>
 <path d="M668 420 H698" stroke="#3e7f82" stroke-width="4" marker-end="url(#routeArrow)"/>
 <path d="M982 420 H1012" stroke="#3e7f82" stroke-width="4" marker-end="url(#routeArrow)"/>
-<path d="M1170 519 V558 H230 V574" fill="none" stroke="#3e7f82" stroke-width="4" marker-end="url(#routeArrow)"/>
+<path d="M1170 519 V574" fill="none" stroke="#3e7f82" stroke-width="4" marker-end="url(#routeArrow)"/>
 
 <!-- lower row, sequence flows right to left -->
 <rect x="76" y="592" width="276" height="190" rx="18" fill="#e8f1ed" class="card"/>
 <circle cx="112" cy="628" r="22" fill="#2f777a"/><text x="112" y="635" text-anchor="middle" class="latin" font-size="19" font-weight="700" fill="#fff">8</text>
-<text x="240" y="634" text-anchor="middle" class="urdu heading">واپسی، اندلس اور مالی</text>
+<text x="240" y="634" text-anchor="middle" class="urdu heading" font-size="19">واپسی، اندلس، مالی</text>
 <text x="214" y="668" text-anchor="middle" class="date">1346–1355</text>
 <text x="214" y="711" text-anchor="middle" class="urdu body">مراکش واپسی، بعد کے سفر، تدوین</text>
 <text x="214" y="743" text-anchor="middle" class="latin small">Return · al-Andalus · Mali · Rihla</text>
