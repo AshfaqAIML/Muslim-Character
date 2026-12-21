@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 11
 - **Target Learner:** 14–25
-- **Chapter Status:** Initial five-file editorial package committed — 21 December 2026; source collation and all reviews pending
+- **Chapter Status:** Expanded first editorial draft committed — 21 December 2026; printed-source collation and specialist reviews pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Expanded first editorial draft — not approved.** The learner manuscript, teacher key, preliminary source register, two SVG visuals and dedicated pending-work checklist have been expanded. Nothing on this page or in the manuscript has been approved by qualified scholars; religious references remain research leads pending printed-source collation.
 
 ## Chapter Purpose
 
@@ -87,13 +87,17 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
-## Initial Draft Package — 21 December 2026
+## Expanded First Editorial Draft — 21 December 2026
 
-- Urdu-first manuscript, separate teacher answer key and preliminary source register committed.
-- Two original accessible SVG visuals committed: Identity Layers Diagram and Ummah Contribution Planner.
-- Source collation: Not started; all source entries UNVERIFIED.
-- Scholarly, Hadith, educational, legal-scope, safeguarding, language, editorial and accessibility reviews: Pending.
-- Publication: Not approved.
+- Expanded Urdu-first learner manuscript committed (43,178 characters).
+- Expanded separate teacher answer key committed (14,062 characters).
+- Expanded preliminary source and verification register committed (18,297 characters).
+- Dedicated expanded-draft pending-work checklist committed (11,163 characters).
+- Two redesigned original, non-depictive SVG visuals committed: Belonging Without Erasing Difference and From Concern to Contribution.
+- Research locators checked for selected Qur'anic/Hadith materials and contemporary academic studies. Online discovery is not printed-source collation; all religious source entries remain UNVERIFIED.
+- Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly review, specialist Hadith review, local legal-scope review where necessary, academic, educational, Urdu/Arabic, safeguarding, accessibility and editorial reviews remain pending.
+- Browser and print rendering inspection of the SVGs remains pending.
+- Publication: Not approved; this is an expanded first editorial draft only.
 
 ## Editorial Notes
 
