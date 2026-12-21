@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">قبلہ اور کروی مثلثات</title><desc id="desc">تصوری خاکہ جس میں کرہ ارض پر مقام الف اور مکہ مکرمہ کے مقام ب کو بڑی دائرہ نما قوس سے جوڑا گیا ہے۔ عرض البلد اور طول البلد سے سمت کے حساب کا تصور دکھایا گیا ہے، نقشہ یا فقہی ہدایت نہیں۔</desc>
+<defs><style>.t{font-family:Arial,'Noto Sans Arabic',sans-serif;fill:#172033}.h{font-size:34px;font-weight:700}.sub{font-size:19px;fill:#475569}.lab{font-size:23px;font-weight:700}.small{font-size:18px}.sphere{fill:#f8fafc;stroke:#334155;stroke-width:3}.grid{fill:none;stroke:#94a3b8;stroke-width:2}.route{fill:none;stroke:#0f766e;stroke-width:5;stroke-dasharray:10 7}.pt{fill:#0f766e;stroke:#fff;stroke-width:3}</style></defs>
+<rect width="1200" height="760" fill="#fff"/><text x="600" y="58" text-anchor="middle" class="t h">قبلہ کی سمت: کروی جیومیٹری کا تصور</text><text x="600" y="98" text-anchor="middle" class="t sub">دو جغرافیائی مقامات کے درمیان بڑی دائرہ نما سمت</text>
+<circle cx="405" cy="385" r="235" class="sphere"/>
+<ellipse cx="405" cy="385" rx="235" ry="85" class="grid"/><ellipse cx="405" cy="385" rx="110" ry="235" class="grid"/>
+<path d="M175 385H635M405 150V620" class="grid"/>
+<path d="M290 220 Q405 280 520 220M290 550 Q405 490 520 550" class="grid"/>
+<path d="M255 270 Q390 320 525 510" class="route"/>
+<circle cx="255" cy="270" r="10" class="pt"/><circle cx="525" cy="510" r="10" class="pt"/>
+<text x="210" y="238" class="t lab">مقام الف</text><text x="535" y="535" class="t lab">مکہ مکرمہ</text>
+<rect x="700" y="180" width="430" height="125" rx="16" fill="#f8fafc" stroke="#64748b" stroke-width="2"/><text x="730" y="225" class="t lab">جغرافیائی نقاط</text><text x="730" y="265" class="t small">عرض البلد اور طول البلد</text>
+<rect x="700" y="340" width="430" height="125" rx="16" fill="#f8fafc" stroke="#64748b" stroke-width="2"/><text x="730" y="385" class="t lab">کروی مثلثات</text><text x="730" y="425" class="t small">کرۂ ارض پر سمت اور زاویہ کا حساب</text>
+<rect x="700" y="500" width="430" height="125" rx="16" fill="#f8fafc" stroke="#64748b" stroke-width="2"/><text x="730" y="545" class="t lab">عملی استعمال</text><text x="730" y="585" class="t small">جدول، آلات اور جدید حسابی طریقے</text>
+<text x="600" y="700" text-anchor="middle" class="t sub">یہ تعلیمی خاکہ ہے، پیمانے کے مطابق نقشہ یا نماز کے لیے انفرادی سمت کا آلہ نہیں۔</text>
+</svg>
