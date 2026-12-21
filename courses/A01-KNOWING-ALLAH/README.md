@@ -2,7 +2,7 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A01
 
-This is the A01 core textbook workspace. Chapters 01–05 now have initial Urdu-first learner manuscripts, separate teacher answer keys and preliminary source registers. Chapters 02, 03, 04 and 05 each have two original visual resources. The remaining five core chapters are still outline-only. All new material is an editorial draft pending source collation and qualified review; nothing is approved for publication.
+This is the A01 core textbook workspace. Chapters 01–06 now have initial Urdu-first learner manuscripts, separate teacher answer keys and preliminary source registers. Chapters 02, 03, 04, 05 and 06 each have two original visual resources. The remaining four core chapters are still outline-only. All new material is an editorial draft pending source collation and qualified review; nothing is approved for publication.
 
 ## Documents
 
@@ -30,6 +30,11 @@ This is the A01 core textbook workspace. Chapters 01–05 now have initial Urdu-
 - [Chapter 05 preliminary source register](reviews/CHAPTER-05-SOURCE-REGISTER.md)
 - [Chapter 05 pending-work and review checklist](reviews/CHAPTER-05-PENDING-WORK.md)
 - [Chapter 05 visual resources](chapters/visuals/README.md)
+- [Chapter 06 learner manuscript](chapters/CHAPTER-06-SIGNS-OF-ALLAH-IN-THE-UNIVERSE-AND-WITHIN-OURSELVES.md)
+- [Chapter 06 teacher answer key](assessments/CHAPTER-06-ANSWER-KEY.md)
+- [Chapter 06 preliminary source register](reviews/CHAPTER-06-SOURCE-REGISTER.md)
+- [Chapter 06 pending-work and review checklist](reviews/CHAPTER-06-PENDING-WORK.md)
+- [Chapter 06 visual resources](chapters/visuals/README.md)
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
@@ -41,7 +46,7 @@ This is the A01 core textbook workspace. Chapters 01–05 now have initial Urdu-
 - Core textbook: *Knowing Allah: Discovering Our Creator, His Attributes, Mercy and Wisdom*
 - Planned volumes: 1 · Planned chapters: 10
 - Target age: 7–15; introductory adult edition · Prerequisites: None
-- Status: **In progress — Chapters 01–05 initial editorial drafts; review pending**
+- Status: **In progress — Chapters 01–06 initial editorial drafts; review pending**
 
 ## How to write a chapter here
 
