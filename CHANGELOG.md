@@ -431,3 +431,15 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Updated the A03 README, chapter index, asset register, completion status, consolidated chapters outline, course architecture, central course-status ledger, architecture tracker and main course directory.
 - A03 first-draft progress: **11/12 manuscripts and 11/12 answer keys**. Chapter 12 remains planned.
 - Printed-source collation, Hadith edition/numbering checks, qualified Hanafi scholarly review, A08 legal cross-check, educational, Urdu, safeguarding, accessibility and publication gates remain open. No fatwa or publication clearance is implied.
+
+
+## 21 December 2026 — A03 Chapter 12 and first-draft sequence completed
+
+- Added the Urdu-first learner manuscript for **A03 — Chapter 12: Living Islam as a Complete Way of Life** (اسلام کو ایک مکمل طرزِ زندگی کے طور پر اپنانا), aligned with the controlling outline.
+- Added a separate teacher answer key, preliminary chapter-specific source register and pending-work checklist.
+- Added two original non-depictive SVG learning resources: the **Complete Way of Life Synthesis** diagram and **Next Learning Journey Map**.
+- The manuscript integrates Islam, Iman, Ihsan, Shariah and Fiqh; connects knowledge, worship, character and service with daily, yearly and lifelong practice; and maps future study through A02, A04, A08 and Schools B–E.
+- Included the mandatory chapter-end “حوالہ جات اور مزید مطالعہ — References and Further Reading” section. Online locators were identified for selected Qur'anic passages, the Hadith of Jibril and Sahih al-Bukhari 8; these are not printed-source collation or scholarly approval. No unverified Arabic matn or published Urdu translation is presented as authenticated.
+- Updated the A03 README, chapter index, asset register, completion status, consolidated chapters outline, course architecture, central course-status ledger, architecture tracker, main course directory and changelog.
+- A03 first-draft progress: **12/12 manuscripts and 12/12 separate answer keys**, with **14 original non-depictive SVGs**. This completes the first editorial drafting sequence only.
+- Printed-source collation, Hadith edition/numbering checks, qualified Hanafi scholarly review, educational, Urdu, safeguarding, accessibility, cumulative assessment, final production QA and publication gates remain open. No fatwa or publication clearance is implied.
