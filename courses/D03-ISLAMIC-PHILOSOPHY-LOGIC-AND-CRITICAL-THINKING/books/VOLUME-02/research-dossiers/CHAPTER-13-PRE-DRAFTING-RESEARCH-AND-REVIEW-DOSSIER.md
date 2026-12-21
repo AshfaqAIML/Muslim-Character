@@ -10,6 +10,10 @@
 **Date:** 21 December 2026  
 **Status:** Pre-drafting research and specialist-review dossier only. This is not a learner manuscript, teacher answer key, approved source register, religious ruling, scholarly opinion or publication-ready material.
 
+## Drafting authorisation reconciliation — 21 December 2026
+
+The current D03 course README records the project owner's authorisation to prepare working drafts for **all 17 chapters in syllabus order**. This course-wide decision supersedes any earlier statement in this research dossier that D-06, D-03 or D-04 blocks manuscript drafting. D-03 (proposed volume allocation) and D-04 (proposed parts grouping) remain open curriculum-owner decisions, but do not block working drafts. D-06 specialist review remains mandatory before scholarly/educational approval or publication; it is not a precondition for preparing a clearly labelled working draft. No review, approval, source verification or publication clearance is implied by this authorisation. Chapter-specific source and evidence limitations recorded below still apply.
+
 ---
 
 ## 1. Why this dossier exists
@@ -28,7 +32,7 @@ A fourth risk is turning the *Tahāfut al-tahāfut* into a simple victory over a
 
 The programme's proposed Sunni, Hanafi and traditional South Asian Ahl-e-Sunnat/Barelvi orientation is a governance framework awaiting advisory-board ratification. Ibn Rushd is historically associated with the Maliki legal tradition of al-Andalus. He must not be retroactively classified as Hanafi or Barelvi. His philosophical and theological positions must be distinguished from the programme's own doctrinal instruction, which requires qualified review.
 
-This dossier is confined to pre-drafting research and specialist questions. It does not clear the D03 manuscript gate. D-06 still requires qualified philosophy/logic and kalam specialists to review the course blueprint before manuscript writing. D-03 (chapter-to-volume allocation) and D-04 (the proposed two-part grouping) remain curriculum-owner decisions. The Volume II path is a working location only.
+This dossier is confined to pre-drafting research and specialist questions. It does not clear the D03 manuscript gate. D-06 still requires qualified philosophy/logic and kalam specialists to review the course blueprint before scholarly/educational approval or publication. D-03 (chapter-to-volume allocation) and D-04 (the proposed two-part grouping) remain curriculum-owner decisions. The Volume II path is a working location only.
 
 ## 2. Controlling curriculum
 
@@ -607,7 +611,7 @@ Reviewer names, qualifications, institutional affiliations and approval dates mu
 
 Chapter 13 now has a pre-drafting research and specialist-review plan covering Ibn Rushd's biography and intellectual setting; the breadth of his works; the harmony principle; the juridical case for philosophical study; the three-audiences framework; the apparent-meaning and *taʾwīl* discussion; the response to al-Ghazali; the legal defence of philosophy; and Arabic, Hebrew and Latin reception.
 
-**All 30 research-register entries remain UNVERIFIED.** The selected Arabic primary-text editions and approved translations have not been collated for this dossier. No Qur'anic or Hadith wording has been selected or quoted. No qualified reviewer has approved this chapter. D-03, D-04 and D-06 remain open. Chapter 13's Volume II location remains provisional. No learner manuscript, teacher answer key or final visual has been created.
+**All 30 research-register entries remain UNVERIFIED.** The selected Arabic primary-text editions and approved translations have not been collated for this dossier. No Qur'anic or Hadith wording has been selected or quoted. No qualified reviewer has approved this chapter. D-03, D-04 and D-06 remain open. Chapter 13's Volume II location remains provisional. At the date of this research dossier, no learner manuscript, teacher answer key or final visual had been created. The current course-wide authorisation now permits their working-draft production.
 
 **Current D03 progress after this dossier:** 13 of 17 chapters have pre-drafting research/review dossiers; learner manuscripts remain 0 of 17.
 
