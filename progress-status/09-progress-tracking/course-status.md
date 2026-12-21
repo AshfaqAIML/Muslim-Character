@@ -561,7 +561,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 
 | Course | Planned volumes | Workspace / current content | Draft progress | Current stage |
 |---|---:|---|---:|---|
-| [A01 — Knowing Allah](../../courses/A01-KNOWING-ALLAH/README.md) | 1 | Core textbook Chapter 01 manuscript, answer key and source register; separate YE-01 child edition has 12 drafts | 1 / 10 core chapters; YE-01 12 / 12 | Chapter 01 initial editorial draft; source collation and qualified review required |
+| [A01 — Knowing Allah](../../courses/A01-KNOWING-ALLAH/README.md) | 1 | Core textbook Chapters 01–02 manuscripts, separate keys and source registers; Chapter 02 has two visuals; separate YE-01 child edition has 12 drafts | 2 / 10 core chapters; YE-01 12 / 12 | Chapters 01–02 initial editorial drafts; source collation, science review and qualified review required |
 | [A02 — Foundations of Iman](../../courses/A02-FOUNDATIONS-OF-IMAN/README.md) | 1 | Dedicated A02 workspace | 12 / 12 | First drafts; review required |
 | [A03 — Understanding Islam](../../courses/A03-UNDERSTANDING-ISLAM/README.md) | 1 | Dedicated A03 workspace; Chapters 1–10 manuscripts, separate keys and original SVGs | 10 / 12 | Paused by owner; resume at Chapter 11; review required |
 | A04 — Qur'anic Sciences | 1 | No manuscript workspace found | 0 / planned | Planned |
