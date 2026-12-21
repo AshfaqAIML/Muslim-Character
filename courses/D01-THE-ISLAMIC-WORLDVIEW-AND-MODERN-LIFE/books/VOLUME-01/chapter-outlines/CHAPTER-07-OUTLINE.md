@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 7
 - **Target Learner:** 14–25
-- **Chapter Status:** Initial five-file editorial package committed — 21 December 2026
+- **Chapter Status:** Expanded Urdu-first educational draft committed — review pending
 
-**Status: Initial educational draft package committed — 21 December 2026.** The manuscript, teacher answer key, preliminary source register and two accessible SVG visuals are committed. All religious sources remain UNVERIFIED; no text is quoted from Qur'an or Hadith. Qualified scholarly, educational, safeguarding, language and accessibility reviews remain pending. No scholarly approval or publication clearance is implied.
+**Status: Expanded Urdu-first educational draft package committed — 21 December 2026.** The learner manuscript, expanded teacher answer key, expanded preliminary source register, expanded-draft pending-work checklist and two redesigned accessible SVG visuals are committed. Online Qur'anic/Hadith locators are discovery checks only; all final sources remain UNVERIFIED pending printed-source collation and qualified review. No scholarly approval or publication clearance is implied.
 
 ## Chapter Purpose
 
@@ -60,6 +60,8 @@ Course-level anchor passages from the Master Curriculum Catalogue: 2:30; 2:143; 
 
 Chapter-specific passages must be selected, verified against a chosen mushaf and translation, and registered in the approved reference record during manuscript development. No Qur'anic text may be quoted in the manuscript without this verification.
 
+**Interpretive and safety note:** The ship parable is identified with the online *Sahih al-Bukhari* 2493 locator; the hand/speech/heart narration is identified with *Sahih Muslim* 49a. Exact printed editions, numbering, translation and commentary remain pending. The latter is not taught as a general licence for private physical enforcement. Learners are not to police peers or confront alleged wrongdoers; safeguarding and legitimate authority take priority.
+
 ## Hadith References
 
 Course-level source areas from the Master Curriculum Catalogue: Sahih al-Bukhari and Muslim, Kitab al-Iman, Kitab al-Ilm and Kitab al-Riqaq; verified narrations concerning intention, responsibility, justice and knowledge.
@@ -89,8 +91,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Initial draft committed
-- Source collation: Pending — all entries UNVERIFIED
+- Full manuscript: Expanded learner draft committed — 21 December 2026
+- Source collation: Pending — all final entries remain UNVERIFIED
 - Scholarly review: Pending
 - Educational review: Pending
 - Editorial review: Pending
@@ -102,3 +104,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+## Expanded draft package record — 21 December 2026
+
+- [Expanded learner manuscript](../chapters/CHAPTER-07-INDIVIDUAL-AND-COLLECTIVE-RESPONSIBILITY.md)
+- [Expanded teacher answer key](../chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Expanded preliminary source and verification register](../chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Ship and shared responsibility diagram](../chapters/visuals/CHAPTER-07-SHIP-AND-SHARED-RESPONSIBILITY.svg)
+- [Responsibility circles map](../chapters/visuals/CHAPTER-07-RESPONSIBILITY-CIRCLES-MAP.svg)
+- [Expanded-draft pending-work checklist](../chapters/pending-work/CHAPTER-07-EXPANDED-DRAFT-PENDING-WORK.md)
+
+The expanded draft preserves the approved three-topic scope: personal and collective responsibility; careful enjoining of good; and practical responsibility circles. It distinguishes collective duty from identical roles, social-science descriptions from moral diagnosis, and moral advice from coercive or legally authorised intervention. All religious and academic source entries remain UNVERIFIED pending printed-source collation and qualified specialist review.
