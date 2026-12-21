@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapters 01–05 now have expanded Urdu-first educational drafts and updated teaching packages. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapters 01–06 now have expanded Urdu-first educational drafts and updated teaching packages. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -16,7 +16,7 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–12 h
 - Core textbook: *The Islamic Worldview: Humanity, Knowledge, Society and the Meaning of Life*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 14–25 · Prerequisites: A01–A03
-- Status: **12/12 initial chapter packages committed; Chapters 01–05 expanded; all source and publication review gates remain open**
+- Status: **12/12 initial chapter packages committed; Chapters 01–06 expanded; all source and publication review gates remain open**
 
 ## Chapter production progress
 
@@ -127,13 +127,17 @@ No Qur'anic or Hadith wording is quoted. Qur'anic locators 2:30, 2:143, 4:135, 1
 
 ### Chapter 06 — Knowledge, Truth and Moral Responsibility
 
-**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Knowledge as Trust Diagram SVG and Verify Before Sharing Card SVG. Qur'anic locators 96:1–5, 68:1 and 82:10–12 remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. Modern concepts including post-truth, attention economics and expert consensus require academic source selection and review. Qualified Sunni Hanafi/Ahl-e-Sunnat review, printed-source collation, media/information-literacy, Urdu/Arabic, educational, editorial, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+**Expanded Urdu-first educational draft committed on 21 December 2026.** The learner manuscript (40,963 characters) and separate teacher answer key (14,737 characters) now expand knowledge as trust, the first revelation and the pen, accountability, information overload, attention economics, post-truth and group-based bias, expert consensus, honest uncertainty, epistemic injustice, source evaluation, citation, misinformation/disinformation and ethical correction. "Tribe-truth" is explicitly marked as a teaching label, not a standard technical or religious term. The seven-step verification protocol and one-week learner habit have been expanded. Two accessible, non-depictive SVG visuals have been redesigned, and a dedicated expanded-draft pending-work checklist has been added.
 
-- [Chapter 06 manuscript](books/VOLUME-01/chapters/CHAPTER-06-KNOWLEDGE-TRUTH-AND-MORAL-RESPONSIBILITY.md)
-- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
-- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+Online Qur'anic and academic sources were checked as research locators only. All religious and academic entries remain UNVERIFIED pending selected printed Mushaf/translation and tafsir collation, exact classical and academic reference checks, qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review, media-literacy review, Urdu/Arabic proofreading, educational, safeguarding, privacy, accessibility and editorial checks. No scholarly approval or publication clearance is implied.
+
+- [Expanded learner manuscript](books/VOLUME-01/chapters/CHAPTER-06-KNOWLEDGE-TRUTH-AND-MORAL-RESPONSIBILITY.md)
+- [Expanded teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Expanded preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
 - [Knowledge as trust diagram](books/VOLUME-01/chapters/visuals/CHAPTER-06-KNOWLEDGE-AS-TRUST-DIAGRAM.svg)
 - [Verify before sharing card](books/VOLUME-01/chapters/visuals/CHAPTER-06-VERIFY-BEFORE-SHARING-CARD.svg)
+- [Expanded-draft pending-work checklist](books/VOLUME-01/chapters/pending-work/CHAPTER-06-EXPANDED-DRAFT-PENDING-WORK.md)
+
 
 ## How to write a chapter here
 
