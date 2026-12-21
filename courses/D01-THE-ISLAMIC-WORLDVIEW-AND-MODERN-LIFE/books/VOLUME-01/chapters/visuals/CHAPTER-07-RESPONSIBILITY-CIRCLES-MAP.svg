@@ -1,30 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
-<title id="title">My responsibility circles</title>
-<desc id="desc">A five-circle concentric responsibility map from self at the centre to family, local community, education or workplace, and humanity. Each circle has a prompt for one realistic action within the learner's capacity and authority.</desc>
-<rect width="1200" height="800" fill="#f8fafc"/>
-<text x="600" y="60" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172554">My Responsibility Map</text>
-<text x="600" y="100" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#334155">Choose one realistic, safe action in each circle</text>
-<circle cx="600" cy="425" r="285" fill="#dbeafe" stroke="#1d4ed8" stroke-width="4"/>
-<circle cx="600" cy="425" r="225" fill="#dcfce7" stroke="#15803d" stroke-width="4"/>
-<circle cx="600" cy="425" r="165" fill="#fef3c7" stroke="#b45309" stroke-width="4"/>
-<circle cx="600" cy="425" r="105" fill="#fce7f3" stroke="#be185d" stroke-width="4"/>
-<circle cx="600" cy="425" r="52" fill="#fff" stroke="#7c3aed" stroke-width="4"/>
-<g font-family="Arial,sans-serif" text-anchor="middle" fill="#172554">
-<text x="600" y="420" font-size="18" font-weight="700">SELF</text><text x="600" y="444" font-size="14">My choices</text>
-<text x="600" y="335" font-size="20" font-weight="700">FAMILY</text>
-<text x="600" y="275" font-size="20" font-weight="700">LOCAL COMMUNITY</text>
-<text x="600" y="215" font-size="20" font-weight="700">EDUCATION / WORK</text>
-<text x="600" y="165" font-size="20" font-weight="700">HUMANITY</text>
-</g>
-<g font-family="Arial,sans-serif" fill="#334155">
-<rect x="55" y="180" width="250" height="130" rx="14" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
-<text x="75" y="215" font-size="19" font-weight="700">My next step</text><text x="75" y="250" font-size="17">What can I do this week?</text><text x="75" y="280" font-size="17">__________________</text>
-<rect x="895" y="180" width="250" height="130" rx="14" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
-<text x="915" y="215" font-size="19" font-weight="700">My limits</text><text x="915" y="250" font-size="17">What needs permission,</text><text x="915" y="275" font-size="17">expertise or support?</text>
-<rect x="55" y="555" width="250" height="130" rx="14" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
-<text x="75" y="590" font-size="19" font-weight="700">My support</text><text x="75" y="625" font-size="17">Who can help safely?</text><text x="75" y="655" font-size="17">__________________</text>
-<rect x="895" y="555" width="250" height="130" rx="14" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
-<text x="915" y="590" font-size="19" font-weight="700">My review</text><text x="915" y="625" font-size="17">When will I reflect?</text><text x="915" y="655" font-size="17">__________________</text>
-</g>
-<text x="600" y="755" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#475569">A private planning tool — not a ranking of people or a tool for monitoring others.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">My responsibility circles from self to humanity</title>
+  <desc id="desc">A non-depictive concentric map with five circles: self, family, local community, education or work, and the Ummah and humanity. Side panels ask the learner to consider one realistic action, ability and authority, safe support and a review date. The caption says circles are connected and do not mean duties or authority are identical.</desc>
+  <rect width="1200" height="900" rx="28" fill="#F8F7F2"/>
+  <text x="600" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#1C3140">میری ذمہ داری کے دائرے</text>
+  <text x="600" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#586873">Choose actions that fit your capacity, role and circumstances</text>
+
+  <g>
+    <circle cx="600" cy="470" r="300" fill="#E4EEF4" stroke="#7396A9" stroke-width="4"/>
+    <circle cx="600" cy="470" r="245" fill="#E8F0E6" stroke="#829D78" stroke-width="4"/>
+    <circle cx="600" cy="470" r="190" fill="#F5EBDD" stroke="#C3A06A" stroke-width="4"/>
+    <circle cx="600" cy="470" r="135" fill="#F0E9F1" stroke="#A58BA9" stroke-width="4"/>
+    <circle cx="600" cy="470" r="78" fill="#FFFFFF" stroke="#5D6F95" stroke-width="4"/>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="455" font-size="24" font-weight="700" fill="#3E4D6C">اپنی ذات</text>
+    <text x="600" y="487" font-size="15" fill="#53617B">My choices</text>
+    <text x="600" y="364" font-size="21" font-weight="700" fill="#5C4160">خاندان</text>
+    <text x="600" y="290" font-size="21" font-weight="700" fill="#715222">مقامی برادری</text>
+    <text x="600" y="222" font-size="21" font-weight="700" fill="#3F5A36">تعلیم / کام</text>
+    <text x="600" y="176" font-size="21" font-weight="700" fill="#35596B">امت اور انسانیت</text>
+  </g>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="55" y="200" width="230" height="138" rx="16" fill="#FFFFFF" stroke="#94A8B2" stroke-width="2"/>
+    <text x="75" y="238" font-size="20" font-weight="700" fill="#294354">میرا عمل</text>
+    <text x="75" y="274" font-size="16" fill="#4C626F">اس ہفتے کیا کرسکتا ہوں؟</text>
+    <text x="75" y="310" font-size="16" fill="#6B7D86">________________</text>
+
+    <rect x="915" y="200" width="230" height="138" rx="16" fill="#FFFFFF" stroke="#94A8B2" stroke-width="2"/>
+    <text x="935" y="238" font-size="20" font-weight="700" fill="#294354">میری حدود</text>
+    <text x="935" y="274" font-size="16" fill="#4C626F">کہاں اجازت، مہارت یا</text>
+    <text x="935" y="300" font-size="16" fill="#4C626F">اختیار درکار ہے؟</text>
+
+    <rect x="55" y="605" width="230" height="138" rx="16" fill="#FFFFFF" stroke="#94A8B2" stroke-width="2"/>
+    <text x="75" y="643" font-size="20" font-weight="700" fill="#294354">میری مدد</text>
+    <text x="75" y="679" font-size="16" fill="#4C626F">محفوظ طریقے سے کون</text>
+    <text x="75" y="705" font-size="16" fill="#4C626F">مدد کرسکتا ہے؟</text>
+
+    <rect x="915" y="605" width="230" height="138" rx="16" fill="#FFFFFF" stroke="#94A8B2" stroke-width="2"/>
+    <text x="935" y="643" font-size="20" font-weight="700" fill="#294354">میرا جائزہ</text>
+    <text x="935" y="679" font-size="16" fill="#4C626F">کب پیش رفت دیکھوں گا؟</text>
+    <text x="935" y="715" font-size="16" fill="#6B7D86">________________</text>
+  </g>
+
+  <rect x="235" y="790" width="730" height="56" rx="15" fill="#233F52"/>
+  <text x="600" y="824" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#FFFFFF">Circles are connected; duties, capacity and authority are not identical.</text>
+  <text x="600" y="875" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#596B74">Private planning tool — not a ranking system or a way to monitor other people.</text>
 </svg>
