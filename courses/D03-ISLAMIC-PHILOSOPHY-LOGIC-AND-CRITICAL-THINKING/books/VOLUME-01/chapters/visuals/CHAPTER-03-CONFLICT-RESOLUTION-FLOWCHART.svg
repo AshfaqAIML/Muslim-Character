@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1450" viewBox="0 0 1200 1450" role="img" aria-labelledby="title desc">
+<title id="title">Method for examining an apparent conflict</title>
+<desc id="desc">A vertical flowchart asks learners to clarify the two claims, identify their sources, examine interpretation and context, test the reasoning, assess observations, compare evidence strength, and reach a limited conclusion or refer to a specialist.</desc>
+<rect width="1200" height="1450" fill="#f7f5ef"/>
+<text x="600" y="62" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="34" font-weight="700" fill="#182b3a">Apparent Conflict: A Careful Method</text>
+<text x="600" y="105" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="23" fill="#52616b">بظاہر تعارض کی جانچ — مرحلہ وار طریقہ</text>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M0 0 L10 6 L0 12 Z" fill="#536574"/></marker></defs>
+<g font-family="Noto Sans, sans-serif" text-anchor="middle">
+<rect x="300" y="150" width="600" height="108" rx="20" fill="#e5edf4" stroke="#38556b" stroke-width="3"/>
+<text x="600" y="193" font-size="27" font-weight="700" fill="#18364b">1. دعوے واضح کریں</text><text x="600" y="229" font-size="20" fill="#18364b">What exactly appears to conflict?</text>
+<path d="M600 258 V305" stroke="#536574" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="300" y="315" width="600" height="108" rx="20" fill="#e6efe7" stroke="#476b50" stroke-width="3"/>
+<text x="600" y="358" font-size="27" font-weight="700" fill="#274b30">2. ماخذ پہچانیں</text><text x="600" y="394" font-size="20" fill="#274b30">Original text, report, study or testimony?</text>
+<path d="M600 423 V470" stroke="#536574" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="300" y="480" width="600" height="108" rx="20" fill="#f3eadb" stroke="#8b6b3c" stroke-width="3"/>
+<text x="600" y="523" font-size="27" font-weight="700" fill="#5c4527">3. معنی اور سیاق دیکھیں</text><text x="600" y="559" font-size="20" fill="#5c4527">Translation, interpretation, context and scope</text>
+<path d="M600 588 V635" stroke="#536574" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="300" y="645" width="600" height="108" rx="20" fill="#eee8f3" stroke="#6b5480" stroke-width="3"/>
+<text x="600" y="688" font-size="27" font-weight="700" fill="#49365b">4. استدلال پرکھیں</text><text x="600" y="724" font-size="20" fill="#49365b">Premises, inference, assumptions and terms</text>
+<path d="M600 753 V800" stroke="#536574" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="300" y="810" width="600" height="108" rx="20" fill="#e4eeee" stroke="#477275" stroke-width="3"/>
+<text x="600" y="853" font-size="27" font-weight="700" fill="#285456">5. شواہد اور مشاہدہ دیکھیں</text><text x="600" y="889" font-size="20" fill="#285456">Method, sample, records and alternatives</text>
+<path d="M600 918 V965" stroke="#536574" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="300" y="975" width="600" height="108" rx="20" fill="#f4e8e5" stroke="#8b554a" stroke-width="3"/>
+<text x="600" y="1018" font-size="27" font-weight="700" fill="#633a33">6. درجۂ ثبوت طے کریں</text><text x="600" y="1054" font-size="20" fill="#633a33">Strong · probable · disputed · insufficient</text>
+<path d="M600 1083 V1130" stroke="#536574" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="250" y="1140" width="700" height="130" rx="20" fill="#ffffff" stroke="#536574" stroke-width="3"/>
+<text x="600" y="1188" font-size="27" font-weight="700" fill="#273943">7. محتاط نتیجہ یا رجوع</text><text x="600" y="1227" font-size="20" fill="#273943">Explain, qualify, defer, or consult a qualified specialist</text><text x="600" y="1254" font-size="17" fill="#52616b">“Insufficient evidence” can be a responsible conclusion.</text>
+<rect x="120" y="1320" width="960" height="78" rx="18" fill="#e9e9e6" stroke="#7b858a" stroke-width="2"/>
+<text x="600" y="1368" font-size="22" fill="#2c3940">علمی تواضع: ثبوت سے زیادہ دعویٰ نہ کریں</text>
+</g></svg>
