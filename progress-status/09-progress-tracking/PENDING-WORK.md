@@ -1941,3 +1941,22 @@ Chapter 03 — *Allah, Creation and Human Purpose* — has an initial five-file 
 The package covers Tawheed as the centre, creation and the human trust, worship and knowledge, dunya as an examination analogy, objective purpose and practical weekly implications. It preserves the approved outline's three-topic structure and the purpose-chain activity.
 
 **Outstanding work:** all Qur'anic leads remain UNVERIFIED pending selected printed Mushaf, approved Urdu translation and tafsir/context collation. No specific Hadith is currently used; any later inclusion requires exact collection, book/chapter, number, wording, grading and print-edition review. Classical works remain research leads pending edition/page verification. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, Urdu/Arabic proofreading, educational, editorial, safeguarding and accessibility review remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly approval or publication clearance is implied.
+
+
+## D03 — Islamic Philosophy, Logic and Critical Thinking — Chapter 01
+
+**Current state (21 December 2026):** Course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated outline are present. The Chapter 01 pre-drafting research and specialist-review dossier is committed. No learner manuscript, answer key or final teaching visuals have been created.
+
+**Dossier:** [Chapter 01 — What Is Philosophy? pre-drafting research and review dossier](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/research-dossiers/CHAPTER-01-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md).
+
+**Blocking decisions and evidence requirements:**
+- D-03 — curriculum owner must approve, revise or reject the proposed chapter-to-volume allocation.
+- D-04 — curriculum owner must approve, revise or reject the proposed two-part grouping.
+- D-06 — qualified philosophy and kalam specialists must review the course blueprint before any manuscript writing. This is a D03-specific requirement in the consolidated course outline.
+- Confirm the approved scholarly orientation and assign named reviewers; the source framework says the advisory board must ratify precise doctrinal positions.
+- Select reliable printed editions and translations for classical philosophical works; record selected Mushaf, Urdu translation and Hadith editions before any religious quotation.
+- All religious and classical-source leads in the Chapter 01 dossier are UNVERIFIED. No AI-generated locator or internet snippet is source verification.
+
+**Next authorised work:** obtain the owner's D-03/D-04 decisions and complete a documented D-06 specialist review of the course blueprint and Chapter 01 dossier. Only then may the learner manuscript and answer key be commissioned. Scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain separate and open.
+
+**Status:** Pre-drafting preparation only. No scholarly approval or publication clearance is implied.
