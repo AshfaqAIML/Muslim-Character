@@ -6,6 +6,9 @@
 
 > **Status:** consolidated planning document — not a manuscript, not scholarly approval, not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
 
+> **Production update — 22 December 2026:** Chapters 01–06 now have Urdu-first learner working drafts. There are 6 preliminary source registers and 6 instructor answer keys. The repository contains 8 educational SVG assets (Chapters 02–05); Chapter 06's two proposed visuals are deferred under its research dossier until the selected proof, terminology and theological treatment are approved by specialists. All six learner manuscripts remain unreviewed working drafts.
+
+
 ---
 
 ## A. Document control
@@ -594,7 +597,7 @@ Why it belongs here: the chapter carries its part's purpose — build the tools 
 - Volume assignment: Volume I — Introduction to Reasoning, Logic and Islamic Philosophy (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Introduction to Reasoning, Logic and Islamic Philosophy (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial learner working draft prepared — unreviewed.
 
 **Educational purpose**
 
@@ -667,6 +670,16 @@ Why it belongs here: the chapter carries its part's purpose — build the tools 
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
 ---
+
+
+**Production package — 22 December 2026**
+
+- Learner manuscript: [CHAPTER-06-METAPHYSICS-AND-EXISTENCE.md](books/VOLUME-01/chapters/CHAPTER-06-METAPHYSICS-AND-EXISTENCE.md)
+- Instructor answer key: [CHAPTER-06-ANSWER-KEY.md](books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- Preliminary source register: [CHAPTER-06-SOURCE-REGISTER.md](books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- Package README: [CHAPTER-06-README.md](books/VOLUME-01/chapters/CHAPTER-06-README.md)
+- Visual status: the two proposed visual resources are deferred pending specialist approval; no SVG assets have been created.
+- Manuscript and answer key remain unreviewed; the source register contains no verified citations.
 
 ### Chapter 07 — The Concept of Causality
 
@@ -1763,7 +1776,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The reliable editions/translations of the classical philosophical works named in the catalogue are not yet selected. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: **2/17 Urdu-first working drafts prepared** (Chapters 01–02); Chapters 03–17 are authorised for sequential drafting. The two-volume placement and parts grouping remain provisional pending D-03/D-04. D-06 specialist review and all scholarly, educational, editorial, language, safeguarding, accessibility and publication gates remain open. No scholarly approval or publication status may be claimed for any part of this course from the existence of the drafts or planning documents alone.
+Current production state of this course as of 22 December 2026: **6/17 Urdu-first working drafts prepared** (Chapters 01–06); Chapters 07–17 are authorised for sequential drafting. The course has 6 preliminary source registers, 6 instructor answer keys and 8 educational SVG visuals. Chapter 06 visuals remain deferred until the proof, terminology and theological treatment receive specialist approval. The two-volume placement and parts grouping remain provisional pending D-03/D-04. D-06 specialist review and all scholarly, educational, editorial, language, safeguarding, accessibility and publication gates remain open. No scholarly approval or publication status may be claimed for any part of this course from the existence of the drafts or planning documents alone.
 
 ---
 
