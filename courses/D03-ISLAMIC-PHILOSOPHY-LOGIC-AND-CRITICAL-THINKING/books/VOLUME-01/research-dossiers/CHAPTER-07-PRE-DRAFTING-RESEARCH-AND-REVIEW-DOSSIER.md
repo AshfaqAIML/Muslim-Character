@@ -10,6 +10,10 @@
 **Date:** 21 December 2026  
 **Status:** Pre-drafting research and specialist-review dossier only. This is not a learner manuscript, teacher answer key, approved source register, fatwa, scholarly opinion or publication-ready material.
 
+## Drafting authorisation reconciliation — 21 December 2026
+
+The current D03 course README records the project owner's authorisation to prepare working drafts for **all 17 chapters in syllabus order**. This course-wide decision supersedes any earlier statement in this research dossier that D-06, D-03 or D-04 blocks manuscript drafting. D-03 (proposed volume allocation) and D-04 (proposed parts grouping) remain open curriculum-owner decisions, but do not block working drafts. D-06 specialist review remains mandatory before scholarly/educational approval or publication; it is not a precondition for preparing a clearly labelled working draft. No review, approval, source verification or publication clearance is implied by this authorisation. Chapter-specific source and evidence limitations recorded below still apply.
+
 ---
 
 ## 1. Why this dossier exists
@@ -18,7 +22,7 @@ The official Chapter 07 outline examines causality across three stages: the hist
 
 Chapter 07 follows Chapter 06 — *Metaphysics and the Question of Existence*. The boundary matters. Chapter 06 introduces being, essence, necessary and contingent existence, and the question of explanatory dependence. Chapter 07 studies the relation between causes and effects, the status of creaturely causal powers, regularity, divine agency, and what modern physics can and cannot establish. It may cross-reference Chapter 06, but must not reproduce its full metaphysical proof or assume that a proof about the ultimate ground of existence settles every question about natural causation.
 
-The D03 architecture requires qualified philosophy and kalam specialists to review the course blueprint before manuscript writing (D-06). The proposed allocation of Chapters 01–09 to Volume I (D-03) and the proposed two-part grouping (D-04) are also still awaiting curriculum-owner decisions. This dossier prepares research and review without bypassing any gate.
+The D03 architecture requires qualified philosophy and kalam specialists to review the course blueprint before scholarly/educational approval or publication (D-06). The proposed allocation of Chapters 01–09 to Volume I (D-03) and the proposed two-part grouping (D-04) are also still awaiting curriculum-owner decisions. This dossier prepares research and review without bypassing any gate.
 
 The key editorial risk is presenting a multi-century debate as a simple contest between “Islam” and “science,” or between “faith” and “reason.” The historical positions are more varied. Philosophers, theologians and later commentators disagreed over what causes do, whether natural powers are genuine, whether observed causal patterns entail necessary connections, how divine agency relates to created processes, and how miracles should be understood. Modern physics raises technical and interpretive questions that require physicists and philosophers of physics; it does not directly settle a theological position.
 
@@ -131,7 +135,7 @@ The reviewer should also investigate:
 - The way divine agency, creaturely powers, regularity, miracles and human responsibility are balanced in selected later positions.
 - The distinction between explaining a historical synthesis and endorsing it as the course's doctrinal position.
 
-Averroes' response should not automatically be labelled a final synthesis. It is a historically important defence and refinement of causal efficacy. The owner and specialists must decide which later positions genuinely meet the outline's plural wording, and record exact primary texts and rationale before manuscript writing.
+Averroes' response should not automatically be labelled a final synthesis. It is a historically important defence and refinement of causal efficacy. The owner and specialists must decide which later positions genuinely meet the outline's plural wording, and record exact primary texts and rationale before scholarly/educational approval or publication.
 
 ### 3.5 Hume's “similar questions arriving later”
 
@@ -387,11 +391,11 @@ Potential design requirements for later review:
 
 ## 12. Governance gates — do not bypass
 
-| Gate | Current state | Required before manuscript drafting |
+| Gate | Current state | Required before scholarly/educational approval or publication |
 |---|---|---|
 | D-03 — chapter-to-volume allocation | OPEN | Curriculum owner approves, revises or rejects the proposed allocation of Chapters 01–09 to Volume I and 10–17 to Volume II. |
 | D-04 — parts grouping | OPEN | Curriculum owner approves, revises or rejects the proposed two-part grouping. |
-| D-06 — specialist review of blueprint | OPEN | Qualified philosophy and kalam specialists review the D03 blueprint and this chapter's treatment before any manuscript writing. |
+| D-06 — specialist review of blueprint | OPEN | Qualified philosophy and kalam specialists review the D03 blueprint and this chapter's treatment before scholarly/educational approval or publication. |
 | Approved scholarly orientation | OPEN | Advisory board ratifies the exact doctrinal orientation and named reviewers; the current working orientation is not itself ratification. |
 | Historical position selection | OPEN | Owner and specialists select the precise Avicennian, Ghazalian, Averroist and later positions and primary sources. |
 | Al-Ghazali interpretive scope | OPEN | Specialist records the account of occasionalism, divine habit, possible secondary causation and relevant interpretive disputes. |
@@ -424,7 +428,7 @@ A reviewer assignment is not an endorsement of the whole course. Record the exac
 
 - [ ] Curriculum owner records D-03 decision.
 - [ ] Curriculum owner records D-04 decision.
-- [ ] D-06 review of the complete D03 blueprint is documented before manuscript writing.
+- [ ] D-06 review of the complete D03 blueprint is documented before scholarly/educational approval or publication.
 - [ ] Approved Sunni scholarly orientation and named reviewers are recorded.
 - [ ] The selected Avicennian position is checked against a selected printed primary text.
 - [ ] The seventeenth discussion of al-Ghazali's *Tahāfut* is checked against the selected printed edition and Arabic source.
@@ -446,6 +450,6 @@ A reviewer assignment is not an endorsement of the whole course. Record the exac
 
 **Not completed:** printed-source collation; verified citations; approved historical position selection; religious review; physics review; learner manuscript; teacher answer key; final visuals; educational approval; or publication clearance.
 
-**Current D03 progress:** seven pre-drafting research/review dossiers (Chapters 01–07); **0/17 learner manuscripts**. The Chapter 07 file is stored in the proposed Volume I workspace solely because D-03 has not yet been resolved.
+**Current D03 progress at this update:** Chapters 01–02 learner working drafts; **2/17 learner manuscripts**. Dossiers 01–07 exist. D-03/D-04 are provisional structural decisions; D-06 is an approval/review gate, not a drafting block. The Chapter 07 file is stored in the proposed Volume I workspace solely because D-03 has not yet been resolved.
 
 **Next authorised task:** Chapter 08 — *The Soul, Consciousness and Human Nature*. Re-open its exact individual outline and all controlling course/review policies. Preserve the distinction between Chapter 07's causal powers and event relations and Chapter 08's questions about soul, consciousness and human nature.
