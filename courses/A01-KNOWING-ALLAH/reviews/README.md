@@ -47,3 +47,9 @@ Preliminary chapter-level source registers and review records. All source leads 
 
 - [Preliminary source register](CHAPTER-08-SOURCE-REGISTER.md) — Qur'anic locators, Hadith research areas and Aqeedah/fiqh checks; all remain UNVERIFIED.
 - [Pending-work checklist](CHAPTER-08-PENDING-WORK.md) — specialist, source, educational, safeguarding and editorial review actions.
+
+
+## Chapter 09
+
+- [Preliminary source register](CHAPTER-09-SOURCE-REGISTER.md) — Qur'anic locators, separate hadith research leads for the birds narration and camel wording, and Aqeedah/fiqh checks; all UNVERIFIED.
+- [Pending-work checklist](CHAPTER-09-PENDING-WORK.md) — source collation, specialist review, education, safeguarding and publication actions.
