@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">امہ اور حُرّہ کو نکاح میں جمع کرنے کی تاریخی فقہی ترتیب</title>
+<desc id="desc">مختصر القدوری کے بیان کے مطابق امہ کے بعد آزاد عورت سے نکاح اور آزاد عورت کے موجود ہوتے ہوئے امہ سے نکاح کی ممانعت کا تعلیمی تقابل۔</desc>
+<defs>
+<style>
+.bg{fill:#faf8f2}.ink{fill:#1d2a23}.muted{fill:#55614f}.green{fill:#1f3a30}.soft{fill:#e4ede7}.gold{fill:#f5edd9}.card{fill:#fffdf7;stroke:#c9dbd1;stroke-width:2}.line{stroke:#b08a3e;stroke-width:2;fill:none}.title{font:700 30px sans-serif}.head{font:700 22px sans-serif}.body{font:500 19px sans-serif}.small{font:500 15px sans-serif}
+</style>
+</defs>
+<rect class="bg" width="1200" height="820"/>
+<rect x="28" y="26" width="1144" height="768" rx="28" fill="none" stroke="#c9dbd1" stroke-width="2"/>
+<text x="600" y="78" text-anchor="middle" class="title ink">امہ اور حُرّہ کو نکاح میں جمع کرنے کی ترتیب</text>
+<text x="600" y="114" text-anchor="middle" class="small muted">مختصر القدوری — کتاب النکاح — کلاسیکی فقہی سیاق</text>
+<rect x="350" y="150" width="500" height="74" rx="18" class="green"/>
+<text x="600" y="196" text-anchor="middle" class="head" fill="#f7f5ef">پہلے سے موجود ازدواجی عقد</text>
+<path class="line" d="M600 224 V265 H300 V300 M600 265 H900 V300"/>
+<rect x="74" y="300" width="452" height="100" rx="18" class="gold" stroke="#ddc488" stroke-width="2"/>
+<text x="300" y="342" text-anchor="middle" class="head ink">پہلے حُرّہ</text>
+<text x="300" y="374" text-anchor="middle" class="body muted">بعد میں امہ سے نکاح</text>
+<rect x="674" y="300" width="452" height="100" rx="18" class="soft" stroke="#a1c1b1" stroke-width="2"/>
+<text x="900" y="342" text-anchor="middle" class="head ink">پہلے امہ</text>
+<text x="900" y="374" text-anchor="middle" class="body muted">بعد میں حُرّہ سے نکاح</text>
+<path class="line" d="M300 400 V442 M900 400 V442"/>
+<rect x="74" y="442" width="452" height="170" rx="18" class="card"/>
+<text x="300" y="484" text-anchor="middle" class="head ink">قدوری کے متن میں</text>
+<text x="300" y="535" text-anchor="middle" class="body ink">اجازت نہیں</text>
+<text x="300" y="574" text-anchor="middle" class="small muted">حُرّہ کے ساتھ امہ کو جمع کرنے کی ممانعت</text>
+<rect x="674" y="442" width="452" height="170" rx="18" class="card"/>
+<text x="900" y="484" text-anchor="middle" class="head ink">قدوری کے متن میں</text>
+<text x="900" y="535" text-anchor="middle" class="body ink">اجازت ہے</text>
+<text x="900" y="574" text-anchor="middle" class="small muted">امہ کے بعد حُرّہ سے نکاح کی گنجائش</text>
+<rect x="74" y="644" width="1052" height="94" rx="18" class="gold" stroke="#ddc488" stroke-width="2"/>
+<text x="600" y="681" text-anchor="middle" class="body ink">یہ ترتیب ایک تاریخی قانونی ادارے کی کلاسیکی فقہی بحث ہے۔</text>
+<text x="600" y="712" text-anchor="middle" class="small muted">غلامی کی توثیق، احیا یا آج کے افراد پر اطلاق نہیں۔</text>
+<text x="600" y="770" text-anchor="middle" class="small muted">شرح میں بعض اختلافی تفصیلات بھی منقول ہیں؛ اصل متن اور شرح الگ پڑھیں۔</text>
+</svg>
