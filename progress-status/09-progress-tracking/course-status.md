@@ -1,3 +1,17 @@
+### D02 — Chapter 10 initial editorial package — 21 December 2026
+
+## Chapter 10 production record — 21 December 2026
+
+Chapter 10 — *Muslim Scholars and Their Intellectual Networks* (مسلم علماء اور ان کے علمی روابط) — now has an initial five-file Urdu-first editorial package committed: learner manuscript, separate teacher answer key, preliminary source and verification register, Tusi Scholarly Network Map SVG, and Patronage and Knowledge Ecosystem SVG. D02 now has **10/15 initial chapter packages, 10/15 preliminary source registers and 20/30 planned SVG visuals**.
+
+The package follows the outline's objectives: teacher–student relations across cities, ijaza, correspondence and debate, patronage, waqf, libraries, book markets, madrasas, hospitals and observatories, and contemporary lessons for mentorship and research collaboration. The practical activity diagrams Nasir al-Din al-Tusi's documented study journey through Tus, Nishapur and Mosul and separately represents the later Maragha observatory project and Hülegü Khan's role as patron.
+
+Historical qualifications are made explicit. Ijaza is treated as a range of permissions/certificates, including transmission, audition, presentation/memorization and authorization to teach law or issue legal opinions; it is not treated as one standard modern degree, and its scope and evidentiary value varied. Women's participation in transmission and some teaching/authorization contexts is acknowledged without generalizing their opportunities across all periods. The translation movement is presented as multi-lingual and collaborative, including the Syriac Christian physician-translator Hunayn ibn Ishaq, his son Ishaq and his pupil/relative Hubaysh. The manuscript cautions against depicting Bayt al-Hikma as a modern-style university directing all translation activity. Waqf and court patronage are distinguished, and institutional funding arrangements are treated as case-specific. Libraries, book markets and manuscript copying are included as part of the scholarly ecosystem. The outline's repeated “Topic 03 — The ecosystem” was consolidated into the preceding ecosystem section rather than reproduced as duplicate content.
+
+The preliminary register includes Devin J. Stewart's *Encyclopaedia Iranica* entry on ijaza; Sabine Schmidtke's Getty study of Muslim written heritage; Uwe Vagelpohl and Ignacio Sánchez's 2022 chapter on Arabic sources for translation; Ibn Abi Usaybi'a-based translation biographies; Stephen P. Blake's study of Maragha; Hadi Joráti's Max Planck project; UNESCO/ICOMOS–IAU's astronomy heritage study; and Konrad Hirschler's research on the Ashrafiya library catalogue, alongside specialist work on the Arabic book trade. These are research leads, not completed edition-level citations. Manuscript examples, selected editions, exact pages and individual teacher–student connections require further collation.
+
+No Qur'anic or Hadith wording is quoted, and no Hadith is selected. Course-level religious references remain research leads only. History of education, manuscript studies, ijaza, waqf, translation history, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending. All source entries are marked UNVERIFIED. This is an initial educational draft, not scholarly approval or publication clearance.
+
 ### D02 — Chapter 09 initial editorial package — 21 December 2026
 
 ## Chapter 09 production record — 21 December 2026
