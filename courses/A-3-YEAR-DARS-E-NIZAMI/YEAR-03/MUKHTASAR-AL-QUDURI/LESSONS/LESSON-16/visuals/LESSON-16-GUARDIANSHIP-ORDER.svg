@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Guardianship order in the cited classical Hanafi passage</title>
+<desc id="desc">A comparison of the positions attributed to Abu Hanifa and Abu Yusuf, and to Muhammad, with the respective reasoning explained by al-Ayni in al-Binayah.</desc>
+<defs>
+  <style>
+    .bg{fill:#f7f7f4}.ink{fill:#172033}.muted{fill:#536176}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.a{fill:#e7f0ff;stroke:#7196c9;stroke-width:2}.b{fill:#fff1df;stroke:#ce9b5b;stroke-width:2}.line{stroke:#64748b;stroke-width:3;fill:none}.small{font:20px Arial,sans-serif}.body{font:24px Arial,sans-serif}.head{font: bold 32px Arial,sans-serif}.title{font:bold 38px Arial,sans-serif}
+  </style>
+</defs>
+<rect class="bg" width="1200" height="760" rx="26"/>
+<text x="600" y="66" text-anchor="middle" class="title ink">Guardianship in one specific classical case</text>
+<text x="600" y="105" text-anchor="middle" class="small muted">Mukhtasar al-Quduri — marriage guardianship; commentary distinguished from base text</text>
+<rect x="350" y="145" width="500" height="118" rx="18" class="card"/>
+<text x="600" y="188" text-anchor="middle" class="head ink">Father and son both present</text>
+<text x="600" y="225" text-anchor="middle" class="body muted">A woman described in the classical text as al-majnunah</text>
+<path d="M600 263 V305 M300 305 H900 M300 305 V344 M900 305 V344" class="line"/>
+<rect x="80" y="344" width="440" height="190" rx="20" class="a"/>
+<text x="300" y="390" text-anchor="middle" class="head ink">Abu Hanifa &amp; Abu Yusuf</text>
+<text x="300" y="450" text-anchor="middle" class="title" fill="#24518a">Son</text>
+<text x="300" y="492" text-anchor="middle" class="body ink">Priority through agnatic order</text>
+<rect x="680" y="344" width="440" height="190" rx="20" class="b"/>
+<text x="900" y="390" text-anchor="middle" class="head ink">Muhammad</text>
+<text x="900" y="450" text-anchor="middle" class="title" fill="#885515">Father</text>
+<text x="900" y="492" text-anchor="middle" class="body ink">Greater paternal affection</text>
+<rect x="80" y="575" width="1040" height="115" rx="16" class="card"/>
+<text x="600" y="617" text-anchor="middle" class="body ink">The reasons above are explained in al-Binayah; Quduri's base text records the disagreement.</text>
+<text x="600" y="653" text-anchor="middle" class="small muted">Scope: this is not a modern medical diagnosis or a general ruling on legal capacity, consent, or all forms of guardianship.</text>
+</svg>
