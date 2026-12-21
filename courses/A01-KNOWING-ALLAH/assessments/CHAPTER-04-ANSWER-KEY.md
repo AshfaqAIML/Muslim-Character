@@ -73,6 +73,25 @@
 
 مفاہیم سادہ تعلیمی glosses ہیں۔ منتخب ترجمہ، لغت، تفسیر اور اہلِ علم کی وضاحت کے بعد کارڈ کے حتمی الفاظ منظور کیے جائیں۔
 
+## SVG matching activity — teacher key
+
+For the shuffled worksheet **CHAPTER-04-NAMES-MEANINGS-MATCHING-ACTIVITY.svg**, the correct matches are:
+
+| نام نمبر | مفہوم کا حرف |
+|---:|:---:|
+| 1 — الرحمٰن | F |
+| 2 — العلیم | I |
+| 3 — الغفور | J |
+| 4 — السمیع | G |
+| 5 — البصیر | D |
+| 6 — الملک | E |
+| 7 — الخالق | B |
+| 8 — الحکیم | C |
+| 9 — الودود | H |
+| 10 — الرحیم | A |
+
+The letters correspond to the meanings printed in the activity sheet. Accept correct oral or written explanations in the learner's own words; the matching task tests only the introductory glosses, not a complete theological definition.
+
 ## سرگرمیوں کے لیے رہنمائی
 
 ### سرگرمی 1 — نام، مفہوم اور عمل
