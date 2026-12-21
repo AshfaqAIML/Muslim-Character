@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">علم کا درخت</title>
+<desc id="desc">اردو تعلیمی خاکہ جس میں علم کا مرکزی تصور تین شاخوں میں تقسیم ہے: علم کی طلب، علم کی اقسام، اور علم کے آداب۔ ہر شاخ کے تحت متعلقہ بنیادی نکات درج ہیں۔</desc>
+<rect width="1200" height="760" rx="28" fill="#f7f5ef"/>
+<text x="600" y="76" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="38" fill="#173b35">علم کا درخت</text>
+<rect x="430" y="115" width="340" height="88" rx="20" fill="#173b35"/>
+<text x="600" y="170" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="34" fill="#ffffff">علم: نعمت اور امانت</text>
+<path d="M600 203 V245 M200 245 H1000 M200 245 V285 M600 245 V285 M1000 245 V285" fill="none" stroke="#587b70" stroke-width="7" stroke-linecap="round"/>
+<g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+<rect x="55" y="285" width="290" height="110" rx="18" fill="#dcebe4" stroke="#587b70" stroke-width="3"/>
+<text x="200" y="333" font-size="29" fill="#173b35">علم کی طلب</text><text x="200" y="372" font-size="22" fill="#284d45">سوال • مطالعہ • مقصد</text>
+<rect x="455" y="285" width="290" height="110" rx="18" fill="#e7e4f2" stroke="#77709b" stroke-width="3"/>
+<text x="600" y="333" font-size="29" fill="#343052">علم کی اقسام</text><text x="600" y="372" font-size="22" fill="#343052">وحی • انسانی تحقیق</text>
+<rect x="855" y="285" width="290" height="110" rx="18" fill="#f5e7d6" stroke="#a77c4d" stroke-width="3"/>
+<text x="1000" y="333" font-size="29" fill="#674624">علم کے آداب</text><text x="1000" y="372" font-size="22" fill="#674624">نیت • عاجزی • دیانت</text>
+<path d="M200 395 V445 M600 395 V445 M1000 395 V445" fill="none" stroke="#8a9b91" stroke-width="5"/>
+<rect x="55" y="445" width="290" height="155" rx="16" fill="#ffffff" stroke="#b8c9c0" stroke-width="2"/>
+<text x="200" y="492" font-size="23" fill="#263f38">ذاتی و اجتماعی</text><text x="200" y="530" font-size="23" fill="#263f38">ذمہ داری</text><text x="200" y="570" font-size="19" fill="#52645d">فرضِ عین • فرضِ کفایہ</text>
+<rect x="455" y="445" width="290" height="155" rx="16" fill="#ffffff" stroke="#c5bfd9" stroke-width="2"/>
+<text x="600" y="492" font-size="23" fill="#343052">ہر سوال کا</text><text x="600" y="530" font-size="23" fill="#343052">مناسب طریقہ</text><text x="600" y="570" font-size="19" fill="#5c5875">نصوص • مشاہدہ • تجربہ</text>
+<rect x="855" y="445" width="290" height="155" rx="16" fill="#ffffff" stroke="#d8c5ad" stroke-width="2"/>
+<text x="1000" y="492" font-size="23" fill="#674624">سچائی اور خدمت</text><text x="1000" y="530" font-size="23" fill="#674624">کے لیے علم</text><text x="1000" y="570" font-size="19" fill="#786348">حوالہ • اصلاح • احترام</text>
+</g>
+<text x="600" y="680" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="19" fill="#52645d">تعلیمی خاکہ — فقہی یا عقائدی درجہ بندی کا متبادل نہیں</text>
+</svg>
