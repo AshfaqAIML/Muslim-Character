@@ -1689,6 +1689,15 @@ D01 — *The Islamic Worldview and Modern Life*, Chapter 01 — *What Is a World
 No Qur'anic or Hadith wording is quoted. Course-level Qur'anic and Hadith references and classical works are research leads only. All source entries remain UNVERIFIED pending selected printed Mushaf/translation and scholarly editions, contextual collation and qualified human review. The manuscript does not claim scholarly, educational, editorial, safeguarding or publication approval. D-03 and D-04 remain curriculum-owner decisions. Urdu proofreading, accessibility testing and all review gates remain open.
 
 
+### D01 — Chapter 08 initial editorial package — 21 December 2026
+
+Chapter 08 — *Islam and the Meaning of Freedom* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Freedom Types Diagram SVG and One-Week Freedom Journal SVG. D01 progress is **8/12 manuscripts, 8/12 answer keys, 8/12 source registers and 16/24 SVG visuals**.
+
+The package follows the approved three-topic scope: (1) freedom from tyranny and compulsion, freedom for purpose and growth, and the risk of becoming controlled by desire; (2) the Qur'anic frame, including the research lead Qur'an 2:256, desire versus guidance and the effect of harmful habits on moral agency; and (3) addressing the tension with modern freedom by acknowledging rights-oriented goods, discussing limits related to harm and others' rights, and presenting disciplined flourishing. The practical activity is a one-week freedom journal. The manuscript preserves the distinction between worship of Allah and human domination, and does not claim that all modern theories of liberty are one uniform doctrine.
+
+No Qur'anic or Hadith wording is quoted. Qur'anic locators 2:256, 25:43 and 45:23 remain UNVERIFIED research leads. No specific Hadith is used. Classical scholarship and modern political-philosophy references are research directions only, not verified citations. Qualified Sunni Hanafi/Ahl-e-Sunnat theological and fiqh review, printed-source collation, academic political-philosophy and legal-scope review, Urdu/Arabic proofreading, educational, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+
+
 ### D01 — Chapter 07 initial editorial package — 21 December 2026
 
 Chapter 07 — *Individual and Collective Responsibility* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Ship and Shared Responsibility SVG and Responsibility Circles Map SVG. D01 progress is **7/12 manuscripts, 7/12 answer keys, 7/12 source registers and 14/24 SVG visuals**.
