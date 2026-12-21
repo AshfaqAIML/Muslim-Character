@@ -183,7 +183,7 @@ Important safeguards:
 1. Which work and edition will anchor the profile: *The Opinions of the People of the Virtuous City*, *The Political Regime*, *The Book of Religion*, *The Enumeration of the Sciences* or a carefully selected combination?
 2. What evidence supports the label “Second Teacher,” and what does the title mean in the history of philosophy?
 3. Which logical arts and texts best demonstrate his influence without overwhelming the learner?
-4. How do the chosen translations render *madina fاضila*, *saʿada*, *milla* and the relevant terms for rulership and knowledge?
+4. How do the chosen translations render *al-madīna al-fāḍila*, *saʿada*, *milla* and the relevant terms for rulership and knowledge?
 5. What are the main scholarly disagreements about his political and religious philosophy, including the extent of his access to Plato's works?
 6. How can the virtuous city be taught as a historical philosophical model without presenting it as a ready-made modern political blueprint?
 
@@ -191,7 +191,7 @@ Important safeguards:
 
 ### 6.1 Life and intellectual project
 
-Abu Ali al-Husayn ibn Abd Allah Ibn Sina, known in Latin and European scholarship as Avicenna, lived approximately 970/980–1037 CE. The exact birth year is reported differently in reference works; the manuscript should follow the date and qualification adopted by the chosen specialist historical source. He was a physician and philosopher whose work brought together logic, natural philosophy, mathematics, metaphysics, psychology, medicine and other fields in a highly systematic intellectual project.
+Abu Ali al-Husayn ibn Abd Allah Ibn Sina, known in Latin and European scholarship as Avicenna, lived from the late tenth century to 1037 CE. The exact birth year is reported differently in reference works; the manuscript should follow the date and qualification adopted by the chosen specialist historical source. He was a physician and philosopher whose work brought together logic, natural philosophy, mathematics, metaphysics, psychology, medicine and other fields in a highly systematic intellectual project.
 
 His *Kitab al-Shifaʾ* (*The Book of Healing/Cure*) is a major philosophical encyclopaedia, not a medical treatment manual. It organises logic, theoretical philosophy and practical philosophy and presents a revised and developed account of the philosophical sciences. His other works, including *al-Najat* and *al-Isharat wa-l-tanbihat*, are also important but must not be conflated with one another.
 
@@ -364,7 +364,7 @@ The approved outline must remain unchanged. The following issues are for the cur
 | R11-29 | *Fakhr al-Din al-Razi*, “Stanford Encyclopedia of Philosophy,” first published 5 February 2023 | Orientation to post-Avicennian critique | UNVERIFIED — secondary overview |
 | R11-30 | Frank Griffel, *The Formation of Post-Classical Philosophy in Islam* (Oxford University Press, 2021) | Post-classical transformation and reception | UNVERIFIED — inspect exact sections and competing interpretations |
 | R11-31 | Robert Wisnovsky, “Avicenna and the Avicennian Tradition,” in *The Cambridge Companion to Arabic Philosophy* (Cambridge University Press; chapter published online 2006) | Transition from falsafa and kalam to post-Avicennian synthesis | UNVERIFIED — check full chapter and bibliographic details |
-| R11-32 | Peter Adamson, *Philosophy in the Islamic World: A History of Philosophy Without Any Gaps* / *A Very Short Introduction* edition as selected | Broad comparative historical context | UNVERIFIED — choose the exact title and edition before citation |
+| R11-32 | Peter Adamson, *Philosophy in the Islamic World: A Very Short Introduction* (Oxford University Press, 2016) | Broad comparative historical context | UNVERIFIED — choose the exact title and edition before citation |
 
 ## 11. Preliminary framework for the practical assignment
 
