@@ -17,4 +17,9 @@ Non-depictive educational SVG resources for the A01 core textbook.
 - CHAPTER-06-SIGNS-IN-SKY-AND-SEA-ANNOTATED-ILLUSTRATION.svg
 - CHAPTER-06-SIGNS-WITHIN-OURSELVES-BODY-MAP-ACTIVITY.svg
 
+## Chapter 07 — Why Were Human Beings Created?
+
+- CHAPTER-07-FLOW-DIAGRAM-FROM-CREATION-TO-PURPOSE.svg
+- CHAPTER-07-ILLUSTRATION-AMANAH-OF-RESPONSIBILITY.svg
+
 All visuals must remain non-depictive of Allah, Prophets, angels or the unseen. They are educational diagrams only. Arabic/Urdu text and RTL layout require visual QA in supported browsers and in final DOCX/PDF rendering. Source and rights details must be entered before publication.
