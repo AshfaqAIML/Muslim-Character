@@ -1689,6 +1689,14 @@ D01 — *The Islamic Worldview and Modern Life*, Chapter 01 — *What Is a World
 No Qur'anic or Hadith wording is quoted. Course-level Qur'anic and Hadith references and classical works are research leads only. All source entries remain UNVERIFIED pending selected printed Mushaf/translation and scholarly editions, contextual collation and qualified human review. The manuscript does not claim scholarly, educational, editorial, safeguarding or publication approval. D-03 and D-04 remain curriculum-owner decisions. Urdu proofreading, accessibility testing and all review gates remain open.
 
 
+### D01 — Chapter 06 initial editorial package — 21 December 2026
+
+Chapter 06 — *Knowledge, Truth and Moral Responsibility* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Knowledge as Trust Diagram SVG and Verify Before Sharing Card SVG. D01 progress is **6/12 manuscripts, 6/12 answer keys, 6/12 source registers and 12/24 SVG visuals**.
+
+The package follows the approved three-topic outline: (1) knowledge as trust — the first revelation's command to read, increasing responsibility with knowledge, and the pen/record; (2) today's information ecosystem — information overload, attention economics, post-truth and group-based bias, expertise, consensus and honest uncertainty; and (3) the responsible habit — verification before sharing, source ranking and citation, and saying “I don't know” when appropriate. The practical application is a seven-day personal verification protocol. The cross-reference to D05 is preserved; platform-specific digital ethics remains outside this chapter.
+
+No Qur'anic or Hadith wording is quoted. Qur'anic locators 96:1–5, 68:1 and 82:10–12 remain UNVERIFIED research leads. No specific Hadith is used. Contemporary concepts require selection and direct collation of credible academic sources; no modern academic source is yet approved. Qualified Sunni Hanafi/Ahl-e-Sunnat review, printed-source and tafsir collation, media/information-literacy review, Urdu/Arabic proofreading, educational, editorial, safeguarding and accessibility review remain pending. D-03 and D-04 remain curriculum-owner decisions. No scholarly approval or publication clearance is implied.
+
 ### D01 — Chapter 05 initial editorial package — 21 December 2026
 
 Chapter 05 — *The Relationship Between Revelation and Reason* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Two Gifts, One Giver SVG and Reason and Revelation Response Map SVG. D01 progress is **5/12 manuscripts, 5/12 answer keys, 5/12 source registers and 10/24 SVG visuals**.
