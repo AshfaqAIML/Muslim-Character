@@ -1,3 +1,15 @@
+### D03 — Chapter 04 initial Urdu-first working package — 22 December 2026
+
+Chapter 04 — *Introduction to Logic* (منطق کا تعارف) — has been added to the proposed Volume I workspace with a six-file package: learner manuscript, separate instructor answer key, preliminary source register, package README and two original SVG teaching visuals. All six files were read back from GitHub on `main`.
+
+The chapter introduces logic as a method for examining argument form; terms, propositions, premises and conclusions; categorical syllogism and its three terms; validity versus truth and soundness; and daily media-argument literacy. It distinguishes mantiq from jadal, balagha and usul al-fiqh and includes a three-argument news-analysis assignment. The “famous worked examples” in the outline are unspecified; only newly composed classroom examples are used, without false classical attribution.
+
+No Qur'an or Hadith text is quoted and no Hadith report is selected. The source register has academic and classical research leads, but all remain UNVERIFIED pending full source collation and human specialist review. No scholarly, educational or publication approval is claimed.
+
+D03 drafting counts: **4/17 learner working drafts; 4 preliminary source registers; 4 instructor answer keys; 6 SVG visuals (Chapters 02–04).** D-03, D-04 and D-06 and all specialist/educational/editorial/Urdu/accessibility gates remain open.
+
+---
+
 ### D03 — Chapter 03 initial Urdu-first working package — 22 December 2026
 
 Chapter 03 — *Reason, Revelation and Experience* (عقل، وحی اور تجربہ) — has been added to the proposed Volume I workspace with a six-file initial package: learner manuscript, separate instructor answer key, preliminary source register, package README and two original SVG teaching visuals. GitHub read-back verified all six committed files on `main`.
