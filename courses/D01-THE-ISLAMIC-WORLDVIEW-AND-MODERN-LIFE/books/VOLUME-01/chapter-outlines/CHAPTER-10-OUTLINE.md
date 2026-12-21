@@ -87,6 +87,10 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
+## Production Status
+
+**Initial five-file editorial package committed on 21 December 2026.** Manuscript, teacher answer key, preliminary source register and two accessible SVG visuals are present. All source entries remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi theological review, printed-source collation, modernity/social-science evidence review, conceptual review of equality and social roles, Urdu/Arabic proofreading, educational, safeguarding and accessibility review remain pending. No scholarly approval or publication clearance is implied.
+
 ## Future Chapter Development
 
 - Full manuscript: Not started
