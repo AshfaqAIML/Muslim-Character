@@ -1,3 +1,19 @@
+## 21 December 2026 — D02 Volume I Chapter 01: Knowledge in the Islamic Worldview
+
+- Expanded the Urdu-first learner manuscript to 43,121 characters while preserving the official three-topic structure: the Qur'anic mandate for knowledge; types and methods of knowledge; and the etiquette of seeking and teaching.
+- Developed Q 96:1–5 as the principal research passage on recitation, the Lord, creation, the pen and divine teaching. Discussed Q 39:9, 20:114, 17:36 and other course-level passages with attention to their contexts; no unverified Arabic or published Urdu translation is quoted.
+- Distinguished revelation, reason, sensory perception, observation, experiment, testimony and scholarly tradition. The chapter explains that different questions require suitable methods and that empirical investigation should not be conflated with tafsir or fiqh.
+- Expanded farḍ ʿayn and farḍ kifāyah as context-sensitive categories. It avoids automatically classifying every profession or academic course as a specific legal obligation and directs personal rulings to qualified Hanafi scholars.
+- Addressed the report theme of angels lowering their wings for the seeker of knowledge and the comparison between scholar and worshipper. The source register records separate Abu Dawud, Tirmidhi and Ibn Majah references and their online grading/chain notes; the learner manuscript avoids an unverified composite quotation and rejects elitist misuse.
+- Expanded the teacher answer key to 15,248 characters and preliminary source/verification register to 20,349 characters. Added a dedicated expanded-draft pending-work checklist (11,649 characters).
+- Checked online locators for Qur'anic passages, Hanafi discussions of farḍ ʿayn/farḍ kifāyah, al-Ghazali's *Kitab al-'Ilm*, Osman Bakar's classification of knowledge, Louay Safi's work on inquiry methods, Al-Zarnuji's concept of knowledge, and contemporary studies of al-Bukhari's *Kitab al-'Ilm*. Online discovery is not printed-source collation; a hosted Bakar PDF extract was not fully accessible in this review and is marked accordingly.
+- Redesigned two original non-depictive SVGs: Knowledge Tree and Annual Personal Knowledge Plan. Title, description and ARIA metadata are present; browser and print rendering inspection remains pending.
+- All religious entries remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly review, printed Mushaf/translation/tafsir collation, specialist Hadith takhrij, printed Hanafi fiqh source review, academic, Urdu/Arabic, educational, safeguarding, inclusion, accessibility and editorial checks remain open.
+- Updated the Chapter 01 outline, D02 README, course architecture, Volume I book specification, central course directory and changelog. Volume I initial chapter packages remain present; Chapter 01 is now the first expanded chapter in D02.
+- This is an expanded first educational draft, not a fatwa, scholarly approval or publication clearance.
+
+---
+
 ## 21 December 2026 — D01 Chapter 12: Living With an Islamic Worldview Today
 
 - Expanded the Urdu-first learner manuscript to 44,886 characters while preserving the official three-topic scope: assemble the six-part framework; apply it to a contemporary dilemma while respecting legitimate scholarly differences; and practise the examined life through annual review, intellectual companionship and a closing supplication.
