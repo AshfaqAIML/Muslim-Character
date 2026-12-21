@@ -1,3 +1,18 @@
+## 21 December 2026 — D01 Chapter 09: Religion, Culture and Civilisation
+
+- Expanded the Urdu-first learner manuscript to 39,987 characters while preserving the three-topic structure: distinguish religion, culture and civilisation; understand Islam's relationship with local cultures and ʿurf; and audit ten inherited practices.
+- Strengthened the conceptual distinction between dīn/religion, culture and civilisation. The chapter treats the three as connected but non-identical; civilisation is explained as a broad historical and institutional formation influenced by religion, culture, politics, economy, knowledge, trade and exchange—not simply religion embodied in society.
+- Clarified the difference between revelation, translation, tafsir, fiqh reasoning, descriptive social custom and a specific legal ruling. The universal Islamic message is distinguished from any one regional language, dress, cuisine or social form.
+- Expanded the discussion of ʿurf as a technical fiqh topic. Checked the International Islamic Fiqh Academy's Resolution 47 (9/5), and a 2026 Hanafi-focused scholarly article by Ahmet Muhammet Peşe; the latter's proposal of ʿurf fikrī is identified only as a contemporary scholarly proposal, not as consensus. The chapter does not treat every old or popular custom as legally authoritative.
+- Reworked the ten-practice audit from categorical “Islamic / neutral / un-Islamic” labels into four provisional categories: clear religious basis; cultural form with no apparent conflict identified; rights/harm concern requiring expert review; and uncertain / further research needed. Learners are not asked to issue fatwas, judge a family's faith or disclose private matters.
+- Expanded the teacher answer key (16,216 characters), preliminary source register (13,361 characters) and dedicated expanded-draft pending-work checklist (8,455 characters).
+- Checked online discovery locators for IIFA Resolution 47, UNESCO's 2001 cultural-diversity declaration and intangible-heritage materials, OpenStax anthropology resources on religion and culture, Cambridge University Press's chapter on Islamic civilisation, and Qur'anic research leads 49:13, 30:22, 5:8, 4:135, 16:90 and 17:70. These checks are not printed-source collation or scholarly review; all final entries remain UNVERIFIED.
+- Redesigned two accessible non-depictive SVGs: the Connected Concepts Diagram and the Four-Category Culture Audit Worksheet. Browser and print rendering checks remain pending.
+- Updated the Chapter 09 outline, D01 README, course architecture, book specification, central course directory and this changelog. D01 progress is now Chapters 01–09 expanded; all source and publication gates remain open.
+- This is an expanded first editorial draft, not a fatwa, scholarly approval or publication clearance.
+
+---
+
 ## 21 December 2026 — D01 Chapter 08: Islam and the Meaning of Freedom
 
 - Expanded the Urdu-first learner manuscript to 37,081 characters while preserving the official three-topic outline: freedom from tyranny and compulsion; freedom for purpose and growth; and the problem of unlimited choice and unexamined desire.
