@@ -1,3 +1,19 @@
+## 21 December 2026 — D01 Chapter 11: Identity and the Muslim Ummah
+
+- Expanded the Urdu-first learner manuscript to 43,178 characters while preserving the official three-topic scope: layered identity and the Ummah; civic citizenship and solidarity in the nation-state and diaspora age; and local contribution in response to wider needs.
+- Clarified the distinction between Ummah, nationality, ethnicity, language, homeland and legal citizenship. “Primary Ummah belonging” is explained as an ethical compass, not a blanket override of civic law or an automatic answer to complex legal or fiqh questions.
+- Expanded the treatment of human diversity, racism, national and regional identity, constructive love of homeland, blind nationalism, plural belonging and diaspora. The text avoids reducing Muslims to one political, cultural or national identity.
+- Added a cautious discussion of the Farewell Sermon material: separate reports, transmission and later compilations are distinguished; no popular composite wording is presented as a verbatim authenticated Hadith.
+- Added careful guidance on global concern, online verification, privacy, group-based blame, safe humanitarian cooperation and the limits of individual capacity.
+- Expanded the teacher answer key to 14,062 characters, preliminary source and verification register to 18,297 characters, and dedicated expanded-draft pending-work checklist to 11,163 characters.
+- Checked online locators for Qur'an 49:13 and its surrounding context; Sahih Muslim 2585 and 2586a–d; Sahih al-Bukhari 6011; research on Farewell Sermon transmission; John O. Voll's Cambridge chapter on Islam and nationalism; Tanweer Fazal's Oxford chapter on Muslim identity in India; Michelle Byng's 2017 study of second-generation Muslim Americans; Ayhan Kaya's accepted 14 December 2026 article on Muslim-origin youth in Europe; Mubashar Hasan's chapter on transnational Ummah networks in Bangladesh; and the UN Universal Declaration of Human Rights. Abstract-only and early-version limits are recorded; online discovery is not printed-source collation.
+- All religious source entries remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly review, printed Mushaf/translation/tafsir collation, specialist Hadith and Farewell Sermon review, local legal-scope review, academic, Urdu/Arabic, educational, safeguarding, inclusion, accessibility and editorial review remain open.
+- Redesigned two original non-depictive SVGs: Belonging Without Erasing Difference and From Concern to Contribution. Title, description and ARIA metadata are present; browser and print rendering inspection remains pending.
+- Updated the Chapter 11 outline, D01 README, course architecture, book specification and central course progress row. D01 progress is now Chapters 01–11 expanded.
+- This is an expanded first editorial draft only, not a fatwa, legal opinion, scholarly approval or publication clearance.
+
+---
+
 ## 21 December 2026 — D01 Chapter 10: Modernity and Changing Social Values
 
 - Expanded the Urdu-first learner manuscript to 39,304 characters while preserving the official three-topic structure: modernity's ledger; equality, progress and individualism; and thoughtful living through adoption, adaptation, critical consumption and constructive contribution.
