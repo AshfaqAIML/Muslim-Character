@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapters 01–09 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–10 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -49,6 +49,16 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–09 n
 - [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
 - [Two gifts, one Giver diagram](books/VOLUME-01/chapters/visuals/CHAPTER-05-TWO-GIFTS-ONE-GIVER.svg)
 - [Reason and revelation response map](books/VOLUME-01/chapters/visuals/CHAPTER-05-REASON-AND-REVELATION-RESPONSE-MAP.svg)
+
+### Chapter 10 — Modernity and Changing Social Values
+
+**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Modernity's Ledger SVG and Personal Modernity Charter SVG. It follows the approved three-topic outline: (1) assess modernity's potential goods and discontents; (2) examine equality, progress and individualism through Islamic ethical principles; and (3) live thoughtfully by adopting useful goods without uncritically adopting every associated worldview claim, practising critical consumption and contributing constructively.
+
+The manuscript treats modernity as a contested, multidimensional historical and social term, not one unified creed. It identifies medicine, literacy, connectivity and rights awareness as potential goods, while treating consumerism, fragmented attention, isolation and unequal access as concerns requiring context and evidence. It distinguishes equal human dignity and basic rights from identical capacities, circumstances or responsibilities; differences in roles must not be used to excuse denial of rights or justice. Specific fiqh and legal questions remain outside scope and require qualified professionals.
+
+The practical application is a personal charter with three categories: adopt, adapt and refuse. Learners may use fictional examples and are not required to disclose private beliefs, family disputes, finances or digital habits.
+
+No Qur'anic or Hadith wording is quoted. Course-level Qur'anic locators 2:30, 2:143, 4:135, 16:90, 17:70, 49:13, 51:56 and 67:2 remain UNVERIFIED research leads. Hadith source areas are not specific citations; no Hadith is quoted. Classical works and modern social-science readings are research directions only, not verified citations. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi theological review, printed-source collation, peer-reviewed history/sociology/philosophy/public-health/development source review, equality and social-role conceptual review, Urdu/Arabic proofreading, educational, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
 
 ### Chapter 09 — Religion, Culture and Civilisation
 
