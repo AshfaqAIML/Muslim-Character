@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Bimaristan: treatment, teaching and public service</title>
+<desc id="desc">A conceptual diagram of the functions found in some historical bimaristans: patient care, medical learning, medicines and charitable support. It notes that institutions differed by place and period.</desc>
+<rect width="1200" height="760" fill="#f7f5ef"/>
+<text x="600" y="65" text-anchor="middle" font-family="sans-serif" font-size="35" font-weight="700" fill="#203047">بیمارستان: علاج، تعلیم اور خدمت</text>
+<text x="600" y="105" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#526273">A conceptual view of functions in some historical institutions</text>
+<rect x="400" y="145" width="400" height="115" rx="22" fill="#dce8e5" stroke="#52796f" stroke-width="3"/>
+<text x="600" y="195" text-anchor="middle" font-family="sans-serif" font-size="32" font-weight="700" fill="#203047">بیمارستان</text>
+<text x="600" y="230" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#526273">Bimaristan · place for the sick</text>
+<g stroke="#78909c" stroke-width="5" fill="none"><path d="M600 260 V315 H220 V360"/><path d="M600 315 V360"/><path d="M600 315 H980 V360"/></g>
+<g font-family="sans-serif">
+<rect x="65" y="360" width="310" height="210" rx="20" fill="#fff" stroke="#78909c" stroke-width="3"/>
+<text x="220" y="415" text-anchor="middle" font-size="27" font-weight="700" fill="#203047">علاج و نگہداشت</text>
+<text x="220" y="460" text-anchor="middle" font-size="20" fill="#526273">Patient care</text>
+<text x="220" y="500" text-anchor="middle" font-size="18" fill="#526273">Assessment, treatment</text>
+<text x="220" y="527" text-anchor="middle" font-size="18" fill="#526273">and recovery support</text>
+<rect x="445" y="360" width="310" height="210" rx="20" fill="#fff" stroke="#78909c" stroke-width="3"/>
+<text x="600" y="415" text-anchor="middle" font-size="27" font-weight="700" fill="#203047">طبی تعلیم</text>
+<text x="600" y="460" text-anchor="middle" font-size="20" fill="#526273">Medical learning</text>
+<text x="600" y="500" text-anchor="middle" font-size="18" fill="#526273">Observation, discussion</text>
+<text x="600" y="527" text-anchor="middle" font-size="18" fill="#526273">and supervised practice</text>
+<rect x="825" y="360" width="310" height="210" rx="20" fill="#fff" stroke="#78909c" stroke-width="3"/>
+<text x="980" y="415" text-anchor="middle" font-size="27" font-weight="700" fill="#203047">ادویہ و رفاہ</text>
+<text x="980" y="460" text-anchor="middle" font-size="20" fill="#526273">Medicines and support</text>
+<text x="980" y="500" text-anchor="middle" font-size="18" fill="#526273">Provision and charitable</text>
+<text x="980" y="527" text-anchor="middle" font-size="18" fill="#526273">care where documented</text>
+</g>
+<rect x="65" y="620" width="1070" height="88" rx="15" fill="#e8e6dc"/>
+<text x="600" y="656" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#203047">ہر بیمارستان کی سہولتیں اور خدمات ایک جیسی نہیں تھیں۔</text>
+<text x="600" y="685" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#526273">Not every institution offered every function; verify the city, period and evidence.</text>
+</svg>
