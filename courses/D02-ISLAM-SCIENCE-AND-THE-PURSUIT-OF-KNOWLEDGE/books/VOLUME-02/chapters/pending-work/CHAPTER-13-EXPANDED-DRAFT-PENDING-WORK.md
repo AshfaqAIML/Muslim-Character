@@ -24,6 +24,7 @@
 - Expanded the learner assessment to 22 sequential questions and added a research-spectrum table plus a 20-mark assessment rubric.
 - Expanded the teacher answer key with model answers for all 22 questions, section-specific teaching guidance, misconceptions, presentation support and a teacher completion checklist.
 - Expanded the preliminary source register to 28 claim-level entries. All entries remain explicitly UNVERIFIED.
+- Cross-checked the learner's 14 explicit source-ID markers against the expanded source register; all referenced IDs resolve to the intended claim entries.
 - Updated the chapter outline and the D02 consolidated outline to mark the chapter as an expanded draft with review pending.
 - Identified and recorded that Topic 03 in the chapter outline duplicates Topic 02 and its three subtopics verbatim. The learner manuscript consolidates the repeated subject matter rather than duplicating it.
 - Parsed both existing SVGs as XML and rendered them with Inkscape at 1400 px.
@@ -109,7 +110,7 @@
 - Controversial topic framework: XML validated, rendered at 1400 px, visually inspected and exact local Git blob hash matched the committed GitHub blob SHA.
 - Chapter outline: Status updated; duplicate-topic issue documented and awaiting curriculum-owner confirmation.
 - Consolidated D02 outline: Chapter 13 status updated and read-back verified.
-- Repository verification: Six chapter deliverables and both updated outlines were fetched from main. Required headings and content markers passed; question numbering and answer count match; all 28 source entries remain UNVERIFIED; SVG title/description metadata, Urdu labels and closing tags passed.
+- Repository verification: Six chapter deliverables and both updated outlines were fetched from main. Required headings and content markers passed; question numbering and answer count match; all 28 source entries remain UNVERIFIED; SVG title/description metadata, Urdu labels and closing tags passed. The final learner citation-ID correction was also fetched and verified on main.
 - Pending-work tracker: Created, updated and read-back verified.
 - Scientific specialist review: Pending.
 - Religious/theological specialist review: Pending.
