@@ -1,3 +1,17 @@
+### D02 — Chapter 08 initial editorial package — 21 December 2026
+
+## Chapter 08 production record — 21 December 2026
+
+Chapter 08 — *Optics, Physics and Natural Philosophy* (بصریات، طبیعیات اور فلسفۂ طبیعت) — now has an initial five-file Urdu-first editorial package committed: learner manuscript, separate teacher answer key, preliminary source and verification register, Ibn al-Haytham Profile SVG and Camera Obscura Experiment Guide SVG. D02 now has **8/15 initial chapter packages, 8/15 preliminary source registers and 16/30 planned SVG visuals**.
+
+The package follows the approved outline: (1) Ibn al-Haytham, *Kitab al-Manazir*, theories of vision, mathematical and experimental optics, and the dark chamber; (2) mechanics and the contributions of Thabit ibn Qurra, the Banu Musa and al-Biruni, including balance theory and specific-gravity measurements; and (3) Latin transmission of optical knowledge and the wider methodological legacy. The practical activity is a low-risk pinhole camera obscura observation, with an adult making the pinhole and explicit prohibition on aiming at or viewing the Sun through an optical device.
+
+The manuscript deliberately avoids claiming that Ibn al-Haytham invented the camera obscura or the entire modern scientific method, that his account of the eye was identical to modern physiology, or that the European Renaissance was caused by one scholar. It presents his contribution as part of a longer exchange involving Greek, Arabic, Syriac, Persian and Latin scholarly traditions. It distinguishes Thabit's medieval mechanics from modern engineering and treats al-Biruni's historical measurements with caution about units and manuscript transmission.
+
+The preliminary register includes Elaheh Kheirandish's Cambridge History of Science chapter on optics and mechanics (2013), Dominique Raynaud's critical edition of Ibn al-Haytham's camera obscura treatise (Springer, 2016), Dallas G. Denery's Oxford Bibliographies entry on medieval optics (2019), the Islamic Scientific Manuscripts Initiative's Banu Musa biography, MacTutor's Thabit ibn Qurra entry, and S. M. Razaullah Ansari's article on al-Biruni in the *Indian Journal of History of Science* (1975). These are research leads, not completed edition-level citations. Original texts, selected editions and translations, page-level citations, dates and transmission details require collation and specialist verification.
+
+No Qur'anic or Hadith wording is quoted, and no Hadith is selected. Course-level religious references remain research leads only. History-of-science, optics, mechanics, mathematics, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending. All source entries are marked UNVERIFIED. This is an initial educational draft, not scholarly approval or publication clearance.
+
 ### D02 — Chapter 07 initial editorial package — 21 December 2026
 
 ## Chapter 07 production record — 21 December 2026
