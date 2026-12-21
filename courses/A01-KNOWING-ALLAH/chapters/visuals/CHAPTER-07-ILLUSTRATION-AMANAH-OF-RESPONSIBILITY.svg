@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" role="img" aria-labelledby="title desc">
+  <title id="title">امانت اور ذمہ داری — روزمرہ زندگی کے میدان</title>
+  <desc id="desc">A non-depictive educational illustration arranging five responsibility areas around the concept of amanah: self and health, time, knowledge, relationships and shared environment. It includes a note that responsibility should be age-appropriate and within one's capacity.</desc>
+  <rect width="1280" height="900" fill="#f7f7f2"/>
+  <rect x="32" y="28" width="1216" height="844" rx="28" fill="#ffffff" stroke="#d7d4c8" stroke-width="2"/>
+  <text x="640" y="88" text-anchor="middle" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="40" fill="#3d4e37">امانت اور ذمہ داری</text>
+  <text x="640" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#66705e">روزمرہ زندگی میں ذمہ داری کے مختلف میدان</text>
+  <circle cx="640" cy="475" r="132" fill="#eaf1e8" stroke="#b9cbb4" stroke-width="3"/>
+  <text x="640" y="455" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="38" fill="#35543c">امانت</text>
+  <text x="640" y="500" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="22" fill="#556b52">ذمہ داری اور</text>
+  <text x="640" y="530" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="22" fill="#556b52">جواب دہی</text>
+  <g stroke="#9bac96" stroke-width="4" fill="none">
+    <path d="M550 365 L390 280"/><path d="M730 365 L890 280"/>
+    <path d="M508 485 L320 485"/><path d="M772 485 L960 485"/>
+    <path d="M640 608 L640 680"/>
+  </g>
+  <g font-family="Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <rect x="90" y="180" width="330" height="150" rx="20" fill="#edf4ee" stroke="#c5d7c8" stroke-width="2"/>
+    <text x="255" y="225" font-size="27" fill="#31533c">اپنی ذات اور صحت</text>
+    <text x="255" y="263" font-size="19" fill="#5b6e60">حفاظت • آرام • صفائی</text>
+    <text x="255" y="293" font-size="17" fill="#65776a">اپنی استطاعت اور حالات کے مطابق</text>
+    <rect x="860" y="180" width="330" height="150" rx="20" fill="#f4f1e7" stroke="#ddd4bc" stroke-width="2"/>
+    <text x="1025" y="225" font-size="27" fill="#665735">وقت</text>
+    <text x="1025" y="263" font-size="19" fill="#77694d">تعلیم • آرام • وعدے</text>
+    <text x="1025" y="293" font-size="17" fill="#82765d">متوازن استعمال</text>
+    <rect x="80" y="410" width="310" height="150" rx="20" fill="#eef3f5" stroke="#c8d9de" stroke-width="2"/>
+    <text x="235" y="455" font-size="27" fill="#375661">علم</text>
+    <text x="235" y="493" font-size="19" fill="#5b7078">سچائی • تحقیق • دیانت</text>
+    <text x="235" y="523" font-size="17" fill="#63777e">نقل اور غلط معلومات سے بچیں</text>
+    <rect x="890" y="410" width="310" height="150" rx="20" fill="#f5eee9" stroke="#e0cec1" stroke-width="2"/>
+    <text x="1045" y="455" font-size="27" fill="#714f3e">تعلقات اور حقوق</text>
+    <text x="1045" y="493" font-size="19" fill="#806456">احترام • عدل • نرمی</text>
+    <text x="1045" y="523" font-size="17" fill="#8b7467">ہر فرد کی عزت محفوظ رکھیں</text>
+    <rect x="390" y="680" width="500" height="130" rx="20" fill="#edf3e9" stroke="#cad8c2" stroke-width="2"/>
+    <text x="640" y="725" font-size="27" fill="#3d5836">مشترکہ ماحول</text>
+    <text x="640" y="765" font-size="19" fill="#617458">پانی • پودے • جانور • عوامی جگہیں</text>
+    <text x="640" y="792" font-size="17" fill="#6c7d63">حفاظت اور ضیاع سے بچاؤ</text>
+  </g>
+  <rect x="180" y="830" width="920" height="28" rx="9" fill="#f8f1e8"/>
+  <text x="640" y="850" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="16" fill="#705c43">ذمہ داری عمر، صحت اور استطاعت کے مطابق ہو؛ بچوں پر بالغوں کے مسائل نہ ڈالیں۔</text>
+</svg>
