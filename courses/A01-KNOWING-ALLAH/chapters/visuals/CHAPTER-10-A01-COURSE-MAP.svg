@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1100" role="img" aria-labelledby="title desc">
+  <title id="title">A01 — اللہ تعالیٰ کو جاننے کا تعلیمی نقشہ</title>
+  <desc id="desc">A01 کورس کے دس ابواب کو پانچ جوڑوں میں دکھانے والا نقشہ: خالق کی معرفت اور کائنات؛ توحید اور اسمائے حسنیٰ؛ صفات اور کائنات کی نشانیاں؛ انسانی مقصد اور رحمت و شکر؛ توکل اور روزمرہ زندگی میں احسان کا شعور۔</desc>
+  <rect width="1400" height="1100" rx="30" fill="#f5f7fb"/>
+  <rect x="36" y="36" width="1328" height="1028" rx="26" fill="#ffffff" stroke="#d9dfeb" stroke-width="3"/>
+  <text x="700" y="100" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="46" fill="#18243b" direction="rtl">اللہ تعالیٰ کو جاننے کا تعلیمی نقشہ</text>
+  <text x="700" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#526078">A01 — Knowing Allah · Ten-Chapter Learning Map</text>
+  <g font-family="Noto Naskh Arabic, Arial, sans-serif" text-anchor="middle">
+    <rect x="90" y="200" width="570" height="130" rx="20" fill="#eef6f2" stroke="#a9c9b9" stroke-width="3"/>
+    <text x="130" y="246" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#174b38">01</text>
+    <text x="375" y="252" font-size="31" fill="#174b38" direction="rtl">اللہ تعالیٰ کو جاننا</text>
+    <text x="375" y="295" font-size="22" fill="#42675a" direction="rtl">ہمارا خالق کون ہے؟</text>
+    <rect x="740" y="200" width="570" height="130" rx="20" fill="#eef3fb" stroke="#b5c5e0" stroke-width="3"/>
+    <text x="780" y="246" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#243e69">02</text>
+    <text x="1025" y="252" font-size="31" fill="#243e69" direction="rtl">کائنات کیوں موجود ہے؟</text>
+    <text x="1025" y="295" font-size="22" fill="#506381" direction="rtl">غور و فکر اور علم کی قدر</text>
+
+    <rect x="90" y="365" width="570" height="130" rx="20" fill="#f1effb" stroke="#c3b8e0" stroke-width="3"/>
+    <text x="130" y="411" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#463b70">03</text>
+    <text x="375" y="417" font-size="31" fill="#463b70" direction="rtl">توحید</text>
+    <text x="375" y="460" font-size="22" fill="#625a83" direction="rtl">اللہ تعالیٰ کی وحدانیت</text>
+    <rect x="740" y="365" width="570" height="130" rx="20" fill="#fff3e8" stroke="#e5c4a0" stroke-width="3"/>
+    <text x="780" y="411" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#69401f">04</text>
+    <text x="1025" y="417" font-size="31" fill="#69401f" direction="rtl">اسمائے حسنیٰ</text>
+    <text x="1025" y="460" font-size="22" fill="#8b6040" direction="rtl">ناموں کے ذریعے معرفت</text>
+
+    <rect x="90" y="530" width="570" height="130" rx="20" fill="#eaf4f8" stroke="#acd0df" stroke-width="3"/>
+    <text x="130" y="576" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#1f4f60">05</text>
+    <text x="375" y="582" font-size="31" fill="#1f4f60" direction="rtl">اللہ تعالیٰ کی صفات</text>
+    <text x="375" y="625" font-size="22" fill="#4d7480" direction="rtl">علم، قدرت، رحمت اور حکمت</text>
+    <rect x="740" y="530" width="570" height="130" rx="20" fill="#f8eff4" stroke="#dfbfd0" stroke-width="3"/>
+    <text x="780" y="576" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#76435e">06</text>
+    <text x="1025" y="582" font-size="31" fill="#76435e" direction="rtl">کائنات اور اپنی ذات کی نشانیاں</text>
+    <text x="1025" y="625" font-size="22" fill="#8a6077" direction="rtl">مشاہدہ اور شکر</text>
+
+    <rect x="90" y="695" width="570" height="130" rx="20" fill="#f4f5e9" stroke="#d4d6ae" stroke-width="3"/>
+    <text x="130" y="741" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#55572c">07</text>
+    <text x="375" y="747" font-size="31" fill="#55572c" direction="rtl">انسانی تخلیق کا مقصد</text>
+    <text x="375" y="790" font-size="22" fill="#73764b" direction="rtl">عبادت، امانت اور ذمہ داری</text>
+    <rect x="740" y="695" width="570" height="130" rx="20" fill="#fff7e9" stroke="#e7d2a6" stroke-width="3"/>
+    <text x="780" y="741" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#76551e">08</text>
+    <text x="1025" y="747" font-size="31" fill="#76551e" direction="rtl">رحمت، شکر، امید اور محبت</text>
+    <text x="1025" y="790" font-size="22" fill="#947242" direction="rtl">توبہ اور اچھے عمل</text>
+
+    <rect x="90" y="860" width="570" height="130" rx="20" fill="#eef3fb" stroke="#b5c5e0" stroke-width="3"/>
+    <text x="130" y="906" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#243e69">09</text>
+    <text x="375" y="912" font-size="31" fill="#243e69" direction="rtl">توکل اور انسانی ذمہ داری</text>
+    <text x="375" y="955" font-size="22" fill="#506381" direction="rtl">کوشش، دعا اور صبر</text>
+    <rect x="740" y="860" width="570" height="130" rx="20" fill="#eef6f2" stroke="#a9c9b9" stroke-width="3"/>
+    <text x="780" y="906" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#174b38">10</text>
+    <text x="1025" y="912" font-size="31" fill="#174b38" direction="rtl">احسان اور روزمرہ شعور</text>
+    <text x="1025" y="955" font-size="22" fill="#42675a" direction="rtl">ذکر، سچائی اور محاسبہ</text>
+  </g>
+  <text x="700" y="1030" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="22" fill="#526078" direction="rtl">یہ نقشہ مطالعے کی ترتیب دکھاتا ہے؛ ہر باب کے دلائل اور تفصیل الگ ہیں۔</text>
+</svg>
