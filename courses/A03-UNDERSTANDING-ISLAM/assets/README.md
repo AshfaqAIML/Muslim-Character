@@ -18,7 +18,7 @@
 | [A03-CH09-HANAFI-SCHOOL-HISTORICAL-DEVELOPMENT.svg](./A03-CH09-HANAFI-SCHOOL-HISTORICAL-DEVELOPMENT.svg) | 9 | Shows the gradual development of the Hanafi scholarly tradition from early Kufa learning through Abu Hanifa's circle, his major students and later juristic literature. | Original project-created SVG. |
 | [A03-CH10-IJMA-QIYAS-LEGAL-REASONING.svg](./A03-CH10-IJMA-QIYAS-LEGAL-REASONING.svg) | 10 | Distinguishes Ijma from Qiyas and maps the four elements of analogy while noting the limits of each method. | Original project-created SVG. |
 | [A03-CH11-WORSHIP-TO-ETHICS-FLOW.svg](./A03-CH11-WORSHIP-TO-ETHICS-FLOW.svg) | 11 | Shows the teaching pathway from ritual worship to moral formation and responsible action in society. | Original project-created SVG. |
-| [A03-CH11-SOCIAL-DUTIES-CHECKLIST.svg](./A03-CH11-SOCIAL-DUTIES-CHECKLIST.svg) | 11 | Provides a practical checklist for family, neighbours, trade/work and people in need. | Original project-created SVG. |
+| [A03-CH11-SOCIAL-DUTIES-CHECKLIST.svg](./A03-CH11-SOCIAL-DUTIES-CHECKLIST.svg) | 11 | Provides a practical checklist for family, neighbours, trade/work and people in need. | Original project-created SVG. |\n| [A03-CH12-COMPLETE-WAY-OF-LIFE-SYNTHESIS.svg](./A03-CH12-COMPLETE-WAY-OF-LIFE-SYNTHESIS.svg) | 12 | Integrates Islam, Iman, Ihsan, Shariah and Fiqh with knowledge, worship, character and service. | Original project-created SVG. |\n| [A03-CH12-NEXT-LEARNING-JOURNEY-MAP.svg](./A03-CH12-NEXT-LEARNING-JOURNEY-MAP.svg) | 12 | Maps possible next study routes into A02, A04, A08 and Schools B–E without asserting a fixed prerequisite sequence. | Original project-created SVG. |
 
 ## Visual quality notes
 
