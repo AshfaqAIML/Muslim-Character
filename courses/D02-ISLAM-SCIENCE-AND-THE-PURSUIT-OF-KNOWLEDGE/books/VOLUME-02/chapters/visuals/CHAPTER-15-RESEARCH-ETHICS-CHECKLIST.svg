@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">تحقیقی اخلاقیات کی ابتدائی جانچ فہرست</title>
+<desc id="desc">تحقیق شروع کرنے سے پہلے آٹھ سوالات کی فہرست: مقصد و سماجی قدر، شرکاء اور رضامندی، فائدہ و نقصان، انصاف اور رسائی، رازداری، دوہرا استعمال، آزاد اخلاقی و قانونی جائزہ، اور مسلسل نگرانی و اصلاح۔</desc>
+<defs><style>
+.bg{fill:#f7f4ec}.card{fill:#fff;stroke:#385465;stroke-width:2}.ink{fill:#172b3a;font-family:serif}.sub{fill:#425466;font-family:serif}.head{font-size:38px;font-weight:700}.h{font-size:25px;font-weight:700}.t{font-size:21px}.sm{font-size:18px}.tag{fill:#e8edf0;stroke:#526b7a;stroke-width:1.5}
+</style></defs>
+<rect class="bg" width="1600" height="1120"/>
+<text x="800" y="70" text-anchor="middle" class="ink head">تحقیقی اخلاقیات کی ابتدائی جانچ فہرست</text>
+<text x="800" y="112" text-anchor="middle" class="sub t">منصوبہ شروع کرنے سے پہلے — اور تحقیق کے دوران دوبارہ</text>
+
+<rect x="90" y="180" width="680" height="155" rx="22" class="card"/>
+<text x="135" y="235" class="ink h">1 — مقصد اور سماجی قدر</text>
+<text x="135" y="290" class="ink t">کیا سوال حقیقی ضرورت کا جواب دیتا ہے؟ کیا طریقہ معتبر ہے؟</text>
+
+<rect x="830" y="180" width="680" height="155" rx="22" class="card"/>
+<text x="875" y="235" class="ink h">2 — شرکاء اور رضامندی</text>
+<text x="875" y="290" class="ink t">کیا آزاد، باخبر رضامندی اور دستبرداری کا حق محفوظ ہے؟</text>
+
+<rect x="90" y="370" width="680" height="155" rx="22" class="card"/>
+<text x="135" y="425" class="ink h">3 — فائدہ، نقصان اور غیر یقینی</text>
+<text x="135" y="480" class="ink t">کس کو فائدہ ہوگا؟ کس کو نقصان؟ کم خطرہ متبادل ہے؟</text>
+
+<rect x="830" y="370" width="680" height="155" rx="22" class="card"/>
+<text x="875" y="425" class="ink h">4 — انصاف اور رسائی</text>
+<text x="875" y="480" class="ink t">کیا بوجھ اور فوائد منصفانہ تقسیم ہوں گے؟</text>
+
+<rect x="90" y="560" width="680" height="155" rx="22" class="card"/>
+<text x="135" y="615" class="ink h">5 — رازداری اور ڈیٹا</text>
+<text x="135" y="670" class="ink t">کیا معلومات ضرورت کے مطابق محفوظ اور استعمال ہوں گی؟</text>
+
+<rect x="830" y="560" width="680" height="155" rx="22" class="card"/>
+<text x="875" y="615" class="ink h">6 — دوہرا استعمال</text>
+<text x="875" y="670" class="ink t">کیا نتائج نقصان، جبر یا غلط استعمال میں جا سکتے ہیں؟</text>
+
+<rect x="90" y="750" width="680" height="155" rx="22" class="card"/>
+<text x="135" y="805" class="ink h">7 — آزاد جائزہ اور اجازت</text>
+<text x="135" y="860" class="ink t">کیا متعلقہ اخلاقی، حفاظتی اور قانونی منظوری حاصل ہے؟</text>
+
+<rect x="830" y="750" width="680" height="155" rx="22" class="card"/>
+<text x="875" y="805" class="ink h">8 — نگرانی اور اصلاح</text>
+<text x="875" y="860" class="ink t">خطرہ بڑھے یا غلطی ہو تو اطلاع اور روکنے کا راستہ کیا ہے؟</text>
+
+<rect x="210" y="950" width="1180" height="95" rx="22" class="tag"/>
+<text x="800" y="1008" text-anchor="middle" class="ink h">اخلاقی منظوری، قانون اور حفاظتی تقاضے ایک دوسرے کا متبادل نہیں۔</text>
+</svg>
