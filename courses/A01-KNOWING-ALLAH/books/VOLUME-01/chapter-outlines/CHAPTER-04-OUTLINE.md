@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 4
 - **Target Learner:** 7–15; introductory adult edition
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial draft prepared; review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-first editorial package prepared.** The controlling outline remains in force. A learner manuscript, separate teacher answer key, preliminary source register, pending-work checklist and two original SVG learning aids are committed. Nothing on this page or in the manuscript has been approved by qualified scholars; all source locators remain subject to printed-source collation and review.
 
 ## Chapter Purpose
 
@@ -92,11 +92,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Full manuscript: Initial Urdu-first editorial draft prepared
+- Teacher answer key: Prepared
+- Preliminary source register: Prepared; all entries UNVERIFIED
+- Visual resources: Two original SVG learning aids prepared
+- Source collation: Pending
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
 - Publication: Not started
 
 ## Editorial Notes
