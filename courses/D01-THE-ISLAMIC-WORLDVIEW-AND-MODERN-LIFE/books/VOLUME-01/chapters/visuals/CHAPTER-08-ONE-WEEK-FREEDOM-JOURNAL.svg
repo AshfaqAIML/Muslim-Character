@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">One-week freedom journal</title>
+<desc id="desc">A printable seven-day reflection worksheet with columns for a choice, pressure or habit, purpose, impact on others and one improvement. It reminds learners not to record sensitive private information.</desc>
+<rect width="1200" height="820" fill="#f8fafc"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172554">My One-Week Freedom Journal</text>
+<text x="600" y="98" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#475569">Reflect on choices, purpose, discipline and the rights of others</text>
+<g font-family="Arial,sans-serif" fill="#172554">
+<rect x="45" y="140" width="1110" height="570" rx="12" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<rect x="45" y="140" width="1110" height="70" rx="12" fill="#dbeafe"/>
+<path d="M45 210 H1155 M45 281 H1155 M45 352 H1155 M45 423 H1155 M45 494 H1155 M45 565 H1155 M45 636 H1155" stroke="#94a3b8" stroke-width="2"/>
+<path d="M120 140 V710 M345 140 V710 M565 140 V710 M770 140 V710 M960 140 V710" stroke="#94a3b8" stroke-width="2"/>
+<g font-size="17" font-weight="700" text-anchor="middle">
+<text x="82" y="181">Day</text><text x="232" y="171">My choice</text><text x="232" y="192" font-size="14">What did I decide?</text>
+<text x="455" y="171">Pressure / habit</text><text x="455" y="192" font-size="14">What influenced me?</text>
+<text x="667" y="171">Purpose</text><text x="667" y="192" font-size="14">What mattered?</text>
+<text x="865" y="171">Others</text><text x="865" y="192" font-size="14">Any impact?</text>
+<text x="1057" y="171">Next step</text><text x="1057" y="192" font-size="14">One improvement</text>
+</g>
+<g font-size="19" font-weight="700" text-anchor="middle">
+<text x="82" y="253">1</text><text x="82" y="324">2</text><text x="82" y="395">3</text><text x="82" y="466">4</text><text x="82" y="537">5</text><text x="82" y="608">6</text><text x="82" y="679">7</text>
+</g>
+</g>
+<rect x="75" y="735" width="1050" height="55" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="600" y="769" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#78350f">Keep this private if you wish. Do not record sensitive personal details or information about others.</text>
+</svg>
