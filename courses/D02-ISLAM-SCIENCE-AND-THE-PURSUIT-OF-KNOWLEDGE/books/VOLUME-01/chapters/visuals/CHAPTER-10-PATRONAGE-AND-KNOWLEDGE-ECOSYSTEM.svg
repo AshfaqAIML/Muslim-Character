@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="850" viewBox="0 0 1300 850" role="img" aria-labelledby="title desc">
+<title id="title">Patronage and the scholarly ecosystem</title>
+<desc id="desc">An educational diagram showing how several sources of support, including courts, waqf endowments, private donors, scholars and book markets, could support teachers, translators, scribes, libraries, madrasas, hospitals and observatories. The diagram also highlights accountability and the risks of dependence or shifting priorities.</desc>
+<rect width="1300" height="850" fill="#f5f6f2"/>
+<text x="650" y="58" text-anchor="middle" font-family="sans-serif" font-size="36" font-weight="700" fill="#233849">علمی سرپرستی اور علم کا نظام</text>
+<text x="650" y="100" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#5b6d72">Patronage · resources · institutions · accountability</text>
+<g font-family="sans-serif" font-size="20" fill="#233849" text-anchor="middle">
+<rect x="70" y="160" width="255" height="115" rx="17" fill="#e8eef4" stroke="#8297ad" stroke-width="2"/>
+<text x="197" y="205" font-size="25" font-weight="700">دربار</text><text x="197" y="240" font-size="18">حکومتی سرپرستی</text>
+<rect x="365" y="160" width="255" height="115" rx="17" fill="#e5efed" stroke="#789b91" stroke-width="2"/>
+<text x="492" y="205" font-size="25" font-weight="700">وقف</text><text x="492" y="240" font-size="18">مخصوص اثاثہ اور آمدنی</text>
+<rect x="660" y="160" width="255" height="115" rx="17" fill="#f1eadb" stroke="#b99e6d" stroke-width="2"/>
+<text x="787" y="205" font-size="25" font-weight="700">نجی عطیات</text><text x="787" y="240" font-size="18">اہلِ ثروت اور خاندان</text>
+<rect x="955" y="160" width="255" height="115" rx="17" fill="#eee6ef" stroke="#a38ba6" stroke-width="2"/>
+<text x="1082" y="205" font-size="25" font-weight="700">کتابی بازار</text><text x="1082" y="240" font-size="18">خریدار، ورّاق، کاتب</text>
+</g>
+<g fill="none" stroke="#879b99" stroke-width="4">
+<path d="M197 275 V335 H650 V370"/>
+<path d="M492 275 V335 H650"/>
+<path d="M787 275 V335 H650"/>
+<path d="M1082 275 V335 H650"/>
+</g>
+<rect x="400" y="370" width="500" height="115" rx="20" fill="#dce8e5" stroke="#52796f" stroke-width="3"/>
+<text x="650" y="415" text-anchor="middle" font-family="sans-serif" font-size="29" font-weight="700" fill="#233849">علمی کام کے لیے وسائل</text>
+<text x="650" y="454" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#526a70">وقت · کتاب · کاغذ · آلات · سفر · رہائش</text>
+<path d="M650 485 V540 M650 540 H210 V585 M650 540 V585 M650 540 H1090 V585" fill="none" stroke="#52796f" stroke-width="4"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#233849">
+<rect x="70" y="585" width="280" height="125" rx="17" fill="#fff" stroke="#8297ad" stroke-width="2"/>
+<text x="210" y="630" font-size="24" font-weight="700">اساتذہ اور مترجمین</text><text x="210" y="669" font-size="18" fill="#526a70">درس · تحقیق · ترجمہ</text>
+<rect x="510" y="585" width="280" height="125" rx="17" fill="#fff" stroke="#8297ad" stroke-width="2"/>
+<text x="650" y="630" font-size="24" font-weight="700">کتب خانے اور مدارس</text><text x="650" y="669" font-size="18" fill="#526a70">مطالعہ · درس · حفاظت</text>
+<rect x="950" y="585" width="280" height="125" rx="17" fill="#fff" stroke="#8297ad" stroke-width="2"/>
+<text x="1090" y="630" font-size="24" font-weight="700">شفاخانے اور رصدگاہیں</text><text x="1090" y="669" font-size="18" fill="#526a70">خدمت · مشاہدہ · آلات</text>
+</g>
+<rect x="70" y="755" width="550" height="68" rx="14" fill="#e5efed"/>
+<text x="345" y="783" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#23474a">فائدہ</text>
+<text x="345" y="808" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#405b61">وسائل، تسلسل، رسائی اور تعاون</text>
+<rect x="680" y="755" width="550" height="68" rx="14" fill="#f4e7e0"/>
+<text x="955" y="783" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#7b3929">خطرات</text>
+<text x="955" y="808" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#7b3929">سیاسی ترجیحات، مالی انحصار، غیر شفافیت</text>
+</svg>
