@@ -34,3 +34,8 @@ Separate teacher answer keys and assessment materials for the A01 core textbook.
 ## Chapter 07
 
 - [Teacher answer key](CHAPTER-07-ANSWER-KEY.md) — sample answers, practical-application guidance and assessment rubric.
+
+
+## Chapter 08
+
+- [Teacher answer key](CHAPTER-08-ANSWER-KEY.md) — sample answers, gratitude activity guidance and assessment rubric.
