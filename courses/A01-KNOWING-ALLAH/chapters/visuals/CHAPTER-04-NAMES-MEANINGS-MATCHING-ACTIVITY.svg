@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1450" viewBox="0 0 1200 1450" role="img" aria-labelledby="title desc">
+<title id="title">اسمائے حسنیٰ — نام اور مفہوم ملانے کی سرگرمی</title>
+<desc id="desc">A printable non-depictive matching activity. Learners connect ten selected Divine Names to short Urdu learning meanings. The list is selected, not exhaustive. A separate answer key is included in the accompanying teacher key file.</desc>
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#fbf7ed"/><stop offset="1" stop-color="#edf2ed"/></linearGradient>
+  <style>
+    .heading{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:42px;fill:#173c38}
+    .sub{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:25px;fill:#52685f}
+    .arabic{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:38px;fill:#173c38}
+    .urdu{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:29px;fill:#263e39}
+    .latin{font-family:Arial,sans-serif;font-size:15px;letter-spacing:1px;fill:#6c7c73}
+    .tiny{font-family:Arial,sans-serif;font-size:15px;fill:#62736b}
+    .card{fill:#fffefa;stroke:#bdcfc3;stroke-width:2}
+    .line{stroke:#8da79a;stroke-width:2;stroke-dasharray:7 8;fill:none;opacity:.8}
+  </style>
+</defs>
+<rect width="1200" height="1450" fill="url(#paper)"/>
+<rect x="48" y="42" width="1104" height="154" rx="26" fill="#1d4941"/>
+<text x="600" y="106" text-anchor="middle" class="heading" fill="#fffdf5">اسمائے حسنیٰ: نام اور مفہوم ملائیں</text>
+<text x="600" y="153" text-anchor="middle" class="tiny" fill="#dce9df">A01 • Chapter 04 • Matching activity</text>
+<text x="80" y="246" class="sub">طالب علم: ____________________________</text>
+<text x="690" y="246" class="sub">تاریخ: __________________</text>
+<text x="80" y="295" class="sub">ہدایات: بائیں طرف ہر نام کو دائیں طرف مناسب ابتدائی مفہوم سے ملائیں۔</text>
+<text x="80" y="336" class="tiny">یہ دس منتخب نام ہیں، اللہ تعالیٰ کے تمام ناموں کی مکمل فہرست نہیں۔</text>
+<g transform="translate(70,375)">
+  <text x="238" y="-18" text-anchor="middle" class="sub">نام — Names</text>
+  <text x="868" y="-18" text-anchor="middle" class="sub">ابتدائی مفہوم — Meanings</text>
+  <g>
+    <rect class="card" x="0" y="0" width="420" height="88" rx="16"/>
+    <circle cx="35" cy="44" r="16" fill="#1d4941"/><text x="35" y="50" text-anchor="middle" font-family="Arial" font-size="15" fill="#fff">1</text>
+    <text class="arabic" x="385" y="57" text-anchor="end">الرَّحْمَٰن</text>
+    <rect class="card" x="0" y="104" width="420" height="88" rx="16"/>
+    <circle cx="35" cy="148" r="16" fill="#1d4941"/><text x="35" y="154" text-anchor="middle" font-family="Arial" font-size="15" fill="#fff">2</text>
+    <text class="arabic" x="385" y="161" text-anchor="end">الْعَلِيم</text>
+    <rect class="card" x="0" y="208" width="420" height="88" rx="16"/>
+    <circle cx="35" cy="252" r="16" fill="#1d4941"/><text x="35" y="258" text-anchor="middle" font-family="Arial" font-size="15" fill="#fff">3</text>
+    <text class="arabic" x="385" y="265" text-anchor="end">الْغَفُور</text>
+    <rect class="card" x="0" y="312" width="420" height="88" rx="16"/>
+    <circle cx="35" cy="356" r="16" fill="#1d4941"/><text x="35" y="362" text-anchor="middle" font-family="Arial" font-size="15" fill="#fff">4</text>
+    <text class="arabic" x="385" y="369" text-anchor="end">السَّمِيع</text>
+    <rect class="card" x="0" y="416" width="420" height="88" rx="16"/>
+    <circle cx="35" cy="460" r="16" fill="#1d4941"/><text x="35" y="466" text-anchor="middle" font-family="Arial" font-size="15" fill="#fff">5</text>
+    <text class="arabic" x="385" y="473" text-anchor="end">الْبَصِير</text>
+    <rect class="card" x="0" y="520" width="420" height="88" rx="16"/>
+    <circle cx="35" cy="564" r="16" fill="#1d4941"/><text x="35" y="570" text-anchor="middle" font-family="Arial" font-size="15" fill="#fff">6</text>
+    <text class="arabic" x="385" y="577" text-anchor="end">الْمَلِك</text>
+    <rect class="card" x="0" y="624" width="420" height="88" rx="16"/>
+    <circle cx="35" cy="668" r="16" fill="#1d4941"/><text x="35" y="674" text-anchor="middle" font-family="Arial" font-size="15" fill="#fff">7</text>
+    <text class="arabic" x="385" y="681" text-anchor="end">الْخَالِق</text>
+    <rect class="card" x="0" y="728" width="420" height="88" rx="16"/>
+    <circle cx="35" cy="772" r="16" fill="#1d4941"/><text x="35" y="778" text-anchor="middle" font-family="Arial" font-size="15" fill="#fff">8</text>
+    <text class="arabic" x="385" y="785" text-anchor="end">الْحَكِيم</text>
+    <rect class="card" x="0" y="832" width="420" height="88" rx="16"/>
+    <circle cx="35" cy="876" r="16" fill="#1d4941"/><text x="35" y="882" text-anchor="middle" font-family="Arial" font-size="15" fill="#fff">9</text>
+    <text class="arabic" x="385" y="889" text-anchor="end">الْوَدُود</text>
+    <rect class="card" x="0" y="936" width="420" height="88" rx="16"/>
+    <circle cx="35" cy="980" r="16" fill="#1d4941"/><text x="35" y="986" text-anchor="middle" font-family="Arial" font-size="15" fill="#fff">10</text>
+    <text class="arabic" x="385" y="993" text-anchor="end">الرَّحِيم</text>
+  </g>
+  <g>
+    <rect class="card" x="600" y="0" width="460" height="88" rx="16"/>
+    <text class="urdu" x="1030" y="55" text-anchor="end">بہت رحم فرمانے والا</text><text class="latin" x="620" y="28">A</text>
+    <rect class="card" x="600" y="104" width="460" height="88" rx="16"/>
+    <text class="urdu" x="1030" y="55+104" text-anchor="end">پیدا فرمانے والا</text><text class="latin" x="620" y="132">B</text>
+    <rect class="card" x="600" y="208" width="460" height="88" rx="16"/>
+    <text class="urdu" x="1030" y="55+208" text-anchor="end">کامل حکمت والا</text><text class="latin" x="620" y="236">C</text>
+    <rect class="card" x="600" y="312" width="460" height="88" rx="16"/>
+    <text class="urdu" x="1030" y="55+312" text-anchor="end">سب کچھ دیکھنے والا</text><text class="latin" x="620" y="340">D</text>
+    <rect class="card" x="600" y="416" width="460" height="88" rx="16"/>
+    <text class="urdu" x="1030" y="55+416" text-anchor="end">حقیقی بادشاہ اور مالک</text><text class="latin" x="620" y="444">E</text>
+    <rect class="card" x="600" y="520" width="460" height="88" rx="16"/>
+    <text class="urdu" x="1030" y="55+520" text-anchor="end">نہایت وسیع رحمت والا</text><text class="latin" x="620" y="548">F</text>
+    <rect class="card" x="600" y="624" width="460" height="88" rx="16"/>
+    <text class="urdu" x="1030" y="55+624" text-anchor="end">سب کچھ سننے والا</text><text class="latin" x="620" y="652">G</text>
+    <rect class="card" x="600" y="728" width="460" height="88" rx="16"/>
+    <text class="urdu" x="1030" y="55+728" text-anchor="end">محبت فرمانے والا</text><text class="latin" x="620" y="756">H</text>
+    <rect class="card" x="600" y="832" width="460" height="88" rx="16"/>
+    <text class="urdu" x="1030" y="55+832" text-anchor="end">کامل علم والا</text><text class="latin" x="620" y="860">I</text>
+    <rect class="card" x="600" y="936" width="460" height="88" rx="16"/>
+    <text class="urdu" x="1030" y="55+936" text-anchor="end">بہت بخشنے والا</text><text class="latin" x="620" y="964">J</text>
+  </g>
+</g>
+<rect x="70" y="1430" width="1060" height="1.5" stroke="#9db2a5"/>
+<text x="600" y="1412" text-anchor="middle" class="tiny">Teacher: verify Arabic spelling and meanings from the approved Mushaf and review edition before classroom use.</text>
+</svg>
