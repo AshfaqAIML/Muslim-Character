@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 17+
 - **Prerequisites:** A02, D01 and D02
 - **Primary discipline:** Islamic philosophy, logic and intellectual history
-- **Course status:** Planned — no manuscript
+- **Course status:** Working drafts commenced — Chapters 01–02 of 17; all chapters authorised for sequential drafting
 
 ## Course Description
 
@@ -81,9 +81,9 @@ None documented.
 
 Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md](../../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md)
 
-## Review Requirements Before Any Manuscript
+## Review Requirements for Approval and Publication
 
-Philosophy and theological questions (specialist scholarly review required)
+Philosophy and theological questions require qualified specialist review before scholarly/educational approval or publication. The course-wide owner authorisation allows working drafts to be prepared while D-03, D-04 and D-06 remain open; these gates do not suspend sequential draft production.
 
-Publication gates: Books & Manuscript Catalogue §8 (nine gates). A coding agent may
+Publication gates follow the Books & Manuscript Catalogue §8 (nine gates). A coding agent may
 never declare religious content approved.
