@@ -1,64 +1,152 @@
 # Chapter 03 — Teacher Answer Key
-## اللہ تعالیٰ، تخلیق اور انسانی مقصد
+## Allah, Creation and Human Purpose — استاد کے لیے تفصیلی جوابی رہنما
 
-**Status:** Initial teaching aid. Not a fatwa, scholarly approval or publication-ready key.
+**Course:** D01 — The Islamic Worldview and Modern Life  
+**Chapter:** 03 — Allah, Creation and Human Purpose  
+**Learners:** 14–25  
+**Status:** Expanded educational support material; qualified scholarly, educational and editorial review pending.
 
-## Learning objectives
+## تدریسی مقصد
 
-Learners should connect Tawheed to the worldview, explain creation's purpose and human responsibility at an introductory level, and give an Islamic answer to the question of life's meaning.
+طالب علم توحید کو اسلامی عالمی تصور کا مرکز سمجھے؛ اللہ تعالیٰ اور مخلوق کے فرق کو واضح کرے؛ تخلیق کے بامقصد ہونے اور انسانی علم کی محدودیت کو ساتھ سمجھے؛ انسان کی عزت، اختیار اور ذمہ داری کا تعلق بیان کرے؛ عبادت، علم، آزمائش اور کامیابی کے تصورات کو جوڑے؛ اور بنیادی مقصد و ذاتی اہداف کے فرق کو ایک ہفتہ وار منصوبے میں ظاہر کرے۔
 
-## Core teaching points
+اس باب میں عقائد، تفسیر، عبادت اور انسانی مقصد کے حساس مباحث ہیں۔ استاد کو مسودے کو ابتدائی تدریسی متن سمجھنا چاہیے، نہ کہ فتویٰ یا مکمل عقیدہ کی کتاب۔ قرآنی حوالہ جات کے online locators کا مطلب یہ نہیں کہ منتخب مطبوعہ Mushaf، ترجمہ اور tafsir کی collation ہو چکی ہے۔
 
-- Tawheed organises belief, worship, ethics, knowledge and responsibility around Allah تعالیٰ as the one Creator and rightful object of worship.
-- Creator and creation are not identical. Avoid anthropomorphic descriptions or claims that the universe is part of Allah.
-- Creation is not purposeless, but humans cannot claim to know the complete wisdom behind every individual event.
-- Human dignity and agency coexist with limits, duties and accountability.
-- Khilafah/amanah must not be taught as unlimited personal domination or a licence to exploit people or resources.
-- Worship includes formal acts and a broader orientation of obedience; ordinary permissible actions may become rewarded through sound intention and lawful conduct, but not every action is automatically worship.
-- Dunya as an examination is an analogy, not a literal equivalence.
-- Worldly achievement can be valuable but is not the sole measure of success.
-- The learner's personal purpose-chain should translate broad principles into modest, realistic weekly actions.
+## تدریسی خاکہ
 
-## Suggested responses
+اس باب کو تین یا چار نشستوں میں پڑھایا جا سکتا ہے۔
 
-**How does Tawheed organise the worldview?**  
-It places Allah as Creator, Owner and the one worthy of worship at the centre. It frames human life as dependent on Allah and accountable to Him, shaping how a person treats knowledge, resources, other people and personal choices.
+### نشست اول — توحید اور تخلیق
 
-**Why does human dignity not remove accountability?**  
-Dignity recognises the value and rights of human beings. Accountability recognises that choices affect others and that abilities and opportunities carry responsibilities. Neither principle cancels the other.
+1. Chapter 1 کے worldview framework سے ربط قائم کریں: حقیقت، علم اور قدر۔
+2. اللہ تعالیٰ کے خالق، مالک اور رازق ہونے کا تعارف دیں۔
+3. خالق اور مخلوق کے فرق کو واضح کریں؛ کسی جسمانی تشبیہ یا تصویر سے گریز کریں۔
+4. تخلیق کے بامقصد ہونے اور انسان کی محدود معلومات میں فرق سمجھائیں۔
+5. واضح کریں کہ ہر خاص مصیبت کی متعین حکمت بتانے کا اختیار ہمیں حاصل نہیں۔
 
-**What is the difference between purpose and personal goals?**  
-Purpose gives life its fundamental direction under divine guidance. Personal goals are chosen projects or milestones—study, work, family care or service—that should remain within ethical and religious boundaries.
+### نشست دوم — انسان، عزت اور امانت
 
-**Does the examination analogy mean every hardship is punishment?**  
-No. The analogy describes moral responsibility in life. It does not permit a teacher or learner to assign a definite divine reason to another person's suffering or judge their faith.
+1. انسان کی عزت اور جواب دہی کو ساتھ پڑھائیں۔
+2. سورۃ البقرۃ 2:30 میں خلیفہ کے لفظ کی مختلف تفسیری جہات کی موجودگی کا تعارف دیں؛ کسی ایک مختصر معنی کو تمام مفسرین کا واحد موقف نہ کہیں۔
+3. امانت کے مضمون کو ذمہ داری اور اختیار کے ساتھ جوڑیں؛ آیت 33:72 کے تمام تفسیری مباحث کا احاطہ کرنے کا دعویٰ نہ کریں۔
+4. واضح کریں کہ خلافت یا امانت بے قید تسلط، استحصال یا دوسروں پر ملکیت کا لائسنس نہیں۔
+5. معذوری، غربت یا بیماری کو انسانی قدر میں کمی کا سبب نہ سمجھیں۔
 
-**How should worldly success be discussed?**  
-Avoid both extremes: treating wealth/status as the final measure, or dismissing education, livelihood and service as unimportant. Ask whether success is pursued lawfully and used responsibly.
+### نشست سوم — عبادت، علم، آزمائش اور کامیابی
 
-## Purpose-chain assessment rubric
+1. رسمی عبادات اور وسیع تر بندگی کے مفہوم میں فرق واضح کریں۔
+2. نیت کے ساتھ عمل کا جائز اور دیانت دارانہ ہونا بھی ضروری بتائیں۔
+3. علم، وحی، عقل، مشاہدے اور اہلِ علم سے رجوع کا کردار واضح کریں۔
+4. دنیا کو امتحان سے تشبیہ دیتے وقت واضح کریں کہ یہ analogy محدود ہے؛ اللہ تعالیٰ انسانی ممتحن کی طرح محدود علم رکھنے والے نہیں۔
+5. کامیابی کو محض دولت یا شہرت سے نہ جوڑیں؛ دنیاوی اہداف کی جائز اور مفید حیثیت بھی تسلیم کریں۔
 
-| Criterion | Strong | Developing |
-|---|---|---|
-| Creator and creation | Clearly distinguishes Creator from creation | Partial or ambiguous distinction |
-| Human responsibility | Includes dignity, limits and accountability | Mentions only rights or only duties |
-| Purpose | Relates worship and ethical living to divine guidance | Gives a vague personal slogan |
-| Weekly actions | Two or three realistic, observable actions | Actions are unclear or impractical |
-| Reflection | Explains why actions express purpose | Lists actions without explanation |
+### نشست چہارم — مقصد اور عملی زندگی
 
-Assess reasoning and clarity, not the learner's private level of religiosity or personal disclosure.
+1. بنیادی مقصد اور ذاتی اہداف کا فرق پڑھائیں۔
+2. subjective، objective اور God-based theories of meaning کا غیر جانب دار تعارف دیں۔
+3. واضح کریں کہ اس باب میں اسلامی موقف پیش کیا جا رہا ہے، دوسرے فلسفیانہ مکاتب کا فیصلہ نہیں۔
+4. purpose-chain کے پانچ حلقے مکمل کروائیں۔
+5. طلبہ کو نجی عبادات یا ذاتی مشکلات ظاہر کرنے پر مجبور نہ کریں؛ فرضی مثال قبول کریں۔
 
-## Teaching cautions
+## کلیدی تصورات — قابلِ قبول جوابات
 
-- Do not quote Qur'an or Hadith from memory as if the wording and reference were verified. Use approved printed editions and the source register.
-- Do not present a particular interpretation of khilafah as exhaustive without qualified tafsir review.
-- Do not say every disaster, illness or loss has one identifiable reason.
-- Do not imply that poverty, disability or illness reflects weak faith.
-- Do not use the exam analogy to frighten, shame or silence learners.
-- Do not make students disclose private worship, family circumstances, grief or personal struggles.
-- Avoid gender stereotypes in assigning examples of household, professional or community responsibility.
-- Where a learner raises a complex theological question, record it respectfully and refer it to a qualified scholar rather than improvising a definitive ruling.
+### توحید عالمی تصور کو کیسے منظم کرتی ہے؟
 
-## Review gates
+توحید اللہ تعالیٰ کو خالق، مالک اور مستحقِ عبادت مانتی ہے۔ اس سے حقیقت کا تصور، علم کے ذرائع، اخلاقی اقدار، زندگی کا مقصد اور انسانی جواب دہی ایک مرکز سے مربوط ہوتے ہیں۔ مکمل جواب میں طالب علم کو کم از کم دو روزمرہ مثالیں دینی چاہییں، مثلاً امانت، حلال کمائی، انصاف یا علم میں دیانت۔
 
-Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly and tafsir review; printed Mushaf and translation collation; Hadith source verification if any reports are later added; educational and safeguarding review; Urdu/Arabic proofreading; editorial and accessibility checks. All remain pending.
+### اللہ تعالیٰ خالق، مالک اور رازق ہیں
+
+اللہ تعالیٰ کائنات اور تمام مخلوقات کے خالق ہیں، حقیقی مالک ہیں اور رزق عطا کرنے والے ہیں۔ انسان کو محنت اور جائز ذرائع اختیار کرنے کی ذمہ داری ہے؛ توکل کا مطلب اسباب ترک کرنا نہیں۔
+
+### تخلیق بامقصد ہے مگر ہر حکمت معلوم نہیں
+
+اسلامی عقیدہ تخلیق کو بے مقصد نہیں سمجھتا۔ مگر انسان کو ہر خاص واقعے کی مکمل حکمت معلوم نہیں۔ بیماری یا مصیبت زدہ شخص کے بارے میں قطعی وجہ بیان کرنا یا اس کے ایمان پر فیصلہ کرنا درست نہیں۔
+
+### خلافت اور امانت
+
+خلافت کا مضمون قرآن میں زمین میں خلیفہ مقرر کیے جانے کے حوالے سے آتا ہے۔ اس کی تفسیر میں مختلف اقوال اور جہات موجود ہیں۔ اس باب کا عملی تعلیمی خلاصہ یہ ہے کہ انسان کو ذمہ داری، عدل اور اللہ تعالیٰ کی ہدایت کے مطابق عمل کی طرف بلایا جاتا ہے، نہ کہ دوسروں پر بے قید اختیار یا وسائل کے استحصال کی طرف۔
+
+### عبادت کا خاص اور وسیع مفہوم
+
+مقرر شرعی عبادات کی اپنی شرائط و احکام ہیں۔ بندگی کا وسیع مفہوم زندگی کو اللہ تعالیٰ کی اطاعت، اخلاق اور حقوق کے ساتھ گزارنے سے متعلق ہے۔ کسی دنیاوی کام کو اجر کا ذریعہ بننے کے لیے درست نیت، جائز عمل اور مناسب طریقہ درکار ہے؛ ہر سرگرمی خود بخود عبادت نہیں۔
+
+### امتحان کی تشبیہ
+
+دنیا کو امتحان سے تشبیہ دینا انسانی انتخاب اور جواب دہی سمجھانے کا ایک محدود تعلیمی ذریعہ ہے۔ اللہ تعالیٰ کو انسانی ممتحن کی طرح محدود علم یا نئی معلومات حاصل کرنے کی ضرورت نہیں۔ امتحان کی مثال پوری حقیقت کی وضاحت نہیں کرتی۔
+
+### دنیاوی اور اسلامی کامیابی
+
+دولت، تعلیم، صحت، منصب اور شہرت دنیاوی کامیابی کے پہلو ہو سکتے ہیں۔ اسلامی کامیابی اللہ تعالیٰ کی رضا، ایمان، نیک عمل، عدل، تقویٰ اور آخرت کی فلاح سے وابستہ ہے۔ دنیاوی کامیابی کو ردّ نہ کریں، مگر اسے حتمی معیار بھی نہ بنائیں۔
+
+### بنیادی مقصد اور ذاتی اہداف
+
+بنیادی مقصد زندگی کی اصل سمت اور اللہ تعالیٰ کے سامنے جواب دہی سے متعلق ہے۔ ذاتی اہداف اس سمت میں اختیار کیے گئے جائز منصوبے ہیں، جیسے تعلیم، روزگار، خاندان، ہنر اور خدمت۔ ذاتی خواہش ظلم یا دھوکے کو درست نہیں بنا سکتی۔
+
+### Objective اور subjective معنی
+
+Subjective theories معنی کو کسی فرد کی ترجیحات، وابستگی یا منتخب اہداف کے ساتھ جوڑتی ہیں۔ Objective theories ایسی اقدار یا سرگرمیوں کی بات کرتی ہیں جو صرف کسی فرد کی پسند کے باعث اہم نہیں ہوتیں۔ God-based theories زندگی کے بنیادی معنی کو خدا یا الٰہی مقصد سے متعلق کر سکتی ہیں۔ ان کے اندر اختلاف موجود ہے؛ طالب علم کو کسی مخصوص فلسفی یا کتاب کے موقف کے ساتھ مثال دینی چاہیے۔
+
+## جائزہ سوالات کے نمونہ جوابات
+
+1. **توحید کا عالمی تصور پر اثر:** اللہ تعالیٰ کو خالق و مالک ماننے سے انسان حقیقت، علم اور اقدار کو ایک دینی مرکز سے دیکھتا ہے۔ وہ امانت، انصاف، علم، عبادت اور جواب دہی کو اپنی زندگی کے فیصلوں میں شامل کرتا ہے۔
+2. **خالق اور مخلوق کا فرق:** اللہ تعالیٰ خالق اور بے نیاز ہیں؛ کائنات مخلوق اور محتاج ہے۔ دونوں کو ایک نوع یا ایک حقیقت قرار دینا اسلامی عقیدے کے خلاف ہے۔
+3. **تخلیق اور محدود علم:** تخلیق بامقصد ہے، مگر انسان ہر خاص واقعے کی مکمل حکمت نہیں جانتا۔ اس لیے غیب کی غیر ثابت شدہ تفصیلات بیان نہیں کرنی چاہییں۔
+4. **عبادت اور بے نیازی:** اللہ تعالیٰ عبادت کے محتاج نہیں۔ عبادت انسان کی بندگی، اطاعت، شکر اور اصلاح سے متعلق ہے۔
+5. **امانت:** امانت سپرد کیے گئے حقوق، وسائل، ذمہ داری یا اختیار کی حفاظت ہے۔ اس سے انصاف اور حدود کی پابندی لازم آتی ہے۔
+6. **آزمائش:** صحت، مال، علم اور اختیار بھی ذمہ داری کے مواقع ہیں؛ آزمائش صرف مشکل نہیں۔
+7. **مقصد اور ذاتی معنی:** بنیادی مقصد پہلے سے قائم دینی سمت ہے؛ ذاتی اہداف اس سمت کے اندر منتخب منصوبے ہیں۔
+8. **روزمرہ اطلاق:** ایک قابلِ قبول جواب میں علم، خاندان، عبادت، انصاف، خدمت یا امانت سے متعلق دو یا تین حقیقت پسندانہ ہفتہ وار اقدامات شامل ہوں۔
+
+## عملی سرگرمی کی جانچ — 30 نمبر
+
+| معیار | نمبر | مضبوط کارکردگی |
+|---|---:|---|
+| Creator/Tawheed | 5 | خالق و مخلوق اور توحید کا بنیادی تعلق واضح کرتا ہے |
+| Creation and human dignity | 5 | تخلیق، انسانی عزت، حدود اور ذمہ داری کا تعلق درست دکھاتا ہے |
+| Purpose and worship | 5 | عبادت، نیت، علم اور جائز عمل میں فرق کرتا ہے |
+| Accountability/test analogy | 4 | آزمائش کو متوازن سمجھتا ہے اور analogy کی حد بیان کرتا ہے |
+| Foundational purpose vs personal goals | 4 | بنیادی مقصد اور منتخب اہداف الگ رکھتا ہے |
+| Weekly action plan | 5 | 2–3 واضح، قابلِ عمل اور اخلاقی اقدامات طے کرتا ہے |
+| Clarity and reflection | 2 | منصوبے کی وجہ واضح کرتا ہے |
+| **کل** | **30** | |
+
+**اہم:** طالب علم کی نجی عبادت، ایمان کی کیفیت، روحانی مقام، خاندانی حالات، معذوری، غربت یا ذاتی مشکلات پر نمبر نہ دیں۔ فرضی مثال یا غیر ذاتی منصوبہ مکمل طور پر قابلِ قبول ہے۔
+
+## عام غلط فہمیاں اور اصلاح
+
+| غلط فہمی | استاد کی وضاحت |
+|---|---|
+| اللہ تعالیٰ کو عبادت کی ضرورت ہے | عبادت انسان کی بندگی اور اصلاح کے لیے ہے؛ اللہ تعالیٰ بے نیاز ہیں |
+| ہر واقعے کی حکمت ہم جان سکتے ہیں | انسان کا علم محدود ہے؛ مخصوص مصیبت کے بارے میں قطعی دعویٰ نہ کریں |
+| خلافت کا مطلب بے قید اقتدار ہے | خلافت اور امانت ذمہ داری اور حدود سے جڑے تصورات ہیں |
+| ہر دنیاوی کام خود بخود عبادت ہے | نیت کے ساتھ عمل کا جائز اور درست ہونا بھی اہم ہے |
+| امتحان کی مثال لفظی حقیقت ہے | یہ محدود تعلیمی تشبیہ ہے؛ اللہ تعالیٰ انسانی ممتحن نہیں |
+| آزمائش صرف بیماری یا غربت ہے | مال، صحت، علم اور اختیار بھی ذمہ داری کے مواقع ہیں |
+| دنیاوی کامیابی بالکل بے معنی ہے | جائز تعلیم، روزگار اور خدمت مفید ہو سکتے ہیں |
+| دولت مند ہونا اللہ کے ہاں کامیابی کا قطعی ثبوت ہے | کسی فرد کے باطنی مقام یا آخری انجام کا فیصلہ نہیں کیا جا سکتا |
+| ہر غیر مذہبی شخص معنی خود ہی گھڑتا ہے | فلسفے میں subjective، objective اور دوسرے نظریات موجود ہیں؛ مخصوص موقف کی درست نمائندگی ضروری ہے |
+| ذاتی مقصد اور بنیادی دینی مقصد ایک ہی ہیں | ذاتی اہداف بنیادی مقصد کے اندر منتخب منصوبے ہیں |
+
+## تدریسی، حفاظتی اور حساسیت کے اصول
+
+- طالب علم سے ذاتی عبادات، خاندانی زندگی، بیماری، مالی حالات یا نجی کمزوری ظاہر کرنے کا مطالبہ نہ کریں۔
+- فرضی مثال، عمومی منصوبہ یا غیر ذاتی reflection قبول کریں۔
+- کسی کی مصیبت کو اس کے گناہ یا ایمان کی کمی کا ثبوت نہ کہیں۔
+- معذوری، بیماری، غربت یا معاشی حالات کو انسانی قدر کا پیمانہ نہ بنائیں۔
+- “دنیا امتحان ہے” کی تشبیہ سے خوف، شرمندگی یا خاموشی مسلط نہ کریں۔
+- کسی طالب علم یا دوسرے فرد کے ایمان، نیت یا آخری انجام پر فیصلہ نہ سنائیں۔
+- مرد و عورت کے کرداروں کے بارے میں غیر ثابت شدہ stereotypes نہ بنائیں؛ ذمہ داری اور حقوق کو منصفانہ انداز میں سمجھائیں۔
+- خلافت، امانت، صفاتِ الٰہی یا تفسیر کے تخصصی سوالات اہلِ علم کے سپرد کریں۔
+- طلبہ کو اپنی زندگی کے اہداف خود سوچنے دیں؛ استاد کسی مخصوص پیشے، معاشی مرتبے یا سماجی طرزِ زندگی کو واحد بامقصد راستہ قرار نہ دے۔
+
+## عمر اور علمی سطح کے مطابق تدریسی فرق
+
+**14–17 سال:** خالق، تخلیق، عبادت، امانت اور روزمرہ ذمہ داری کی واضح مثالیں استعمال کریں۔ فلسفۂ معنیِ زندگی کے objective/subjective مباحث کا صرف ابتدائی تعارف دیں۔
+
+**18–25 سال:** وحی، عقل، انسانی اختیار، خلیفہ اور امانت کی تفسیری جہات، کامیابی کے معیار اور جدید فلسفۂ معنیِ زندگی میں مختلف موقفوں پر زیادہ گہرائی سے کام کرائیں۔ ایک مخصوص فلسفیانہ ماخذ اور ایک مخصوص قرآنی locator کی تحقیق کی مشق بھی شامل کی جا سکتی ہے۔
+
+## ماخذی احتیاط اور review gates
+
+اس باب میں کوئی قرآنی عربی متن، حدیثی عبارت یا غیر تصدیق شدہ ترجمہ نقل نہیں کیا گیا۔ سورۃ البقرۃ 2:21، 2:30؛ الانعام 6:162؛ الاحزاب 33:72–73؛ الذاریات 51:56–58؛ المؤمنون 23:115؛ اور الملک 67:2 تحقیق کے online locators ہیں، printed-source verification نہیں۔ تمام اندراجات UNVERIFIED رہیں گے جب تک منتخب مصحف، اردو ترجمہ، tafsir اور مطبوعہ ایڈیشن کی collation نہ ہو۔
+
+**زیرِ التوا جائزے:** اہلِ سنت حنفی/Ahl-e-Sunnat scholarly review؛ خلافت و امانت کی tafsir review؛ عبادت و نیت کی علمی و فقہی جانچ؛ اگر کوئی حدیث بعد میں شامل ہو تو مکمل takhrij؛ معاصر فلسفۂ معنیِ زندگی کی academic review؛ اردو/عربی proofreading؛ تعلیمی و assessment review؛ safeguarding اور accessibility review۔ یہ جوابی رہنما منظور شدہ یا اشاعت کے لیے تیار مواد نہیں۔
