@@ -8,15 +8,15 @@
 **Chapter:** 02 — The Nature of Knowledge  
 **Working location:** Volume I research workspace (the D-03 chapter-to-volume allocation remains a proposal)  
 **Date:** 21 December 2026  
-**Status:** Pre-drafting research and review dossier only. This is not a learner manuscript, teacher answer key, approved source register, scholarly opinion or publication-ready material.
+**Status:** Research and review dossier accompanying a Chapter 02 unreviewed working draft. It is not an approved source register, scholarly opinion or publication-ready material.
 
 ---
 
 ## 1. Why this dossier exists
 
-The controlling Chapter 02 outline asks learners to examine what knowledge is, how people know, the limits and varieties of scepticism, testimony, revelation and intellectual humility. The course architecture and consolidated outline require specialist review of philosophical and theological questions before manuscript writing. D-06 remains open.
+The controlling Chapter 02 outline asks learners to examine what knowledge is, how people know, the limits and varieties of scepticism, testimony, revelation and intellectual humility. The course architecture and consolidated outline require specialist review of philosophical and theological questions before scholarly/educational approval or publication. The course-wide drafting authorisation recorded in the D03 README permits working-draft preparation while D-06 remains open.
 
-This dossier organises research questions, terminology, source leads and review risks. **It does not commission learner-facing chapter prose.** No doctrinal conclusion, universal hierarchy of all knowledge claims, fatwa, historical verdict or quotation is approved here.
+This dossier organises research questions, terminology, source leads and review risks for the working draft. It does not confer doctrinal approval, authorise a fatwa, settle a universal hierarchy of knowledge claims, or approve quotations or historical verdicts.
 
 ## 2. Controlling curriculum
 
@@ -69,12 +69,12 @@ The activity requires careful redesign/review before learner use. A single unive
 
 ## 3. Governance gates — do not bypass
 
-| Gate | Current state | Required before manuscript drafting |
+| Gate | Current state | Required before scholarly/educational approval or publication |
 |---|---|---|
-| D-03 — chapter-to-volume allocation | OPEN | Curriculum owner approves, revises or rejects the proposed allocation of chapters 1–9 to Volume I and 10–17 to Volume II. |
-| D-04 — parts/units grouping | OPEN | Curriculum owner approves, revises or rejects the proposed two-part grouping. |
-| D-06 — specialist review of blueprint content | OPEN | Qualified philosophy and kalam specialists review the course blueprint and this chapter's philosophical/theological treatment before manuscript writing. |
-| Topic 02 / Topic 03 duplication | OPEN — editorial discrepancy | Curriculum owner/editorial authority decides whether to preserve, merge or replace the duplicated topic; no change is made here. |
+| D-03 — chapter-to-volume allocation | OPEN — does not block drafting | Curriculum owner approves, revises or rejects the proposed allocation of chapters 1–9 to Volume I and 10–17 to Volume II before final volume-level approval. |
+| D-04 — parts/units grouping | OPEN — does not block drafting | Curriculum owner approves, revises or rejects the proposed two-part grouping before final course-structure approval. |
+| D-06 — specialist review of blueprint content | OPEN — not a precondition for working drafts | Qualified philosophy and kalam specialists review the course blueprint and this chapter's philosophical/theological treatment before scholarly/educational approval or publication. |
+| Topic 02 / Topic 03 duplication | OPEN — editorial discrepancy; does not block draft | The manuscript flags the duplicate and teaches the repeated material once. Curriculum owner/editorial authority must decide whether to preserve, merge or replace it; no replacement topic is invented here. |
 | Scholarly orientation and reviewer assignment | OPEN | Confirm the approved orientation and named reviewers. The project framework's working orientation is Sunni, Hanafi and traditional South Asian Ahl-e-Sunnat/Barelvi; precise doctrinal positions require advisory-board ratification. |
 | Primary text editions and translations | OPEN | Select reliable printed editions and translations for classical texts that reviewers approve for use. |
 | Qur'an and Hadith editions | NOT LOCKED | Record the selected printed Mushaf, Urdu translation, Hadith editions and numbering systems before any quotation or specific report is used. |
@@ -180,27 +180,32 @@ This is a planning sequence only, not approved learner prose:
 | “Radical doubt is self-defeating” | Topic 02 proposes this as a subtopic | Specify which argument is self-defeating and address forms of scepticism that the argument does not refute. |
 | “Revelation as the highest testimony” | Topic 02 subtopic | Specialist theological review; distinguish revelation itself from human reports, interpretation and claims made in its name. |
 
-## 9. Deliverables deliberately not created
+## 9. Chapter 02 deliverables and current status
 
-Until the required gates are recorded as complete, this workspace does **not** contain:
+The following working-draft deliverables now exist:
 
-- a learner manuscript;
-- a teacher answer key or marking scheme;
-- final chapter visuals carrying substantive epistemological or theological claims;
-- verified Qur'an or Hadith quotations;
-- a final source ranking or a claim that one universal hierarchy has scholarly approval;
-- a claim that the curriculum, volume boundaries or chapter blueprint has scholarly approval.
+- learner manuscript: created; unreviewed;
+- preliminary instructor answer key: created; unreviewed;
+- preliminary source register: created; source collation incomplete;
+- two original non-depictive educational SVG visuals: created; visual QA and final reader rendering remain pending;
+- Qur'an/Hadith quotations: none included; reference locators remain unverified;
+- final source ranking: none asserted; the activity matches sources to claim domains;
+- scholarly/educational approval: not recorded;
+- publication clearance: not recorded.
 
-## 10. Next authorised actions
+These are draft artifacts, not approval evidence.
 
-1. Curriculum owner records decisions D-03 and D-04.
-2. Appoint qualified philosophy and kalam reviewers and confirm the approved scholarly orientation for D03.
-3. Resolve the duplicate Topic 02 / Topic 03 entry through a documented curriculum decision.
-4. Review this dossier and the exact Chapter 02 outline under D-06; record reviewer names/roles, date, scope, requested changes and decision.
-5. Select printed editions/translations for any classical works reviewers approve. Lock the Mushaf, Urdu translation and Hadith editions before any religious quotation.
-6. Only after the manuscript gate is explicitly cleared, prepare the Urdu-first learner chapter, separate teacher key, preliminary source register and the two non-depictive SVG visuals specified in the official outline.
-7. Complete educational, scholarly, Urdu/Arabic, editorial, safeguarding, accessibility and publication gates separately.
+## 10. Next review and production actions
+
+1. Obtain qualified philosophy and kalam review of the learner manuscript, answer key and the epistemological treatment in this dossier; record reviewer names/roles, date, scope, findings and requested amendments.
+2. Confirm the approved scholarly orientation and named reviewers through the curriculum governance process.
+3. Resolve the duplicate Topic 02 / Topic 03 entry through a documented curriculum-owner/editorial decision. Until then, keep the discrepancy explicit and do not invent a replacement topic.
+4. Select and collate reliable printed editions/translations for any classical texts proposed for direct quotation or close paraphrase.
+5. Lock the printed Mushaf, Urdu translation and Hadith editions before adding any Qur'an/Hadith quotation. The current manuscript contains no such quotation.
+6. Complete educational review of the examples, activities, assessment and claim-to-source matching exercise; then conduct Urdu/Arabic, editorial, safeguarding and accessibility review.
+7. Reconcile D-03 and D-04 structural decisions when the curriculum owner records them. They do not suspend the sequential drafting authorisation.
+8. Only after the required human review and evidence are recorded may the chapter be considered for approval or publication.
 
 ---
 
-**Honest status:** D03 Chapter 02 research preparation started. Manuscript drafting remains **BLOCKED / NOT AUTHORISED** by the course's unresolved D-06 review requirement. D-03 and D-04 remain curriculum-owner decisions. The duplicated topic in the official outline is flagged, not silently edited. Nothing in this dossier is scholarly approval or publication clearance.
+**Honest status:** D03 Chapter 02 Urdu-first learner working draft, preliminary instructor answer key, preliminary source register and two educational SVGs have been created under the course-wide drafting authorisation. Drafting is **not blocked** by D-03, D-04 or D-06. Those decisions/reviews remain open as structural and approval gates. The duplicate Topic 02 / Topic 03 entry is flagged and unresolved. No scholarly approval or publication clearance is claimed.
