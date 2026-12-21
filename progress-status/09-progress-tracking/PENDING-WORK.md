@@ -2327,3 +2327,45 @@ No Qur'anic or Hadith wording is quoted or selected in the dossier. No source ha
 
 **Status:** Pre-drafting preparation only.
 
+## D03 — Chapter 13 — Ibn Rushd and the Debate on Philosophy
+
+**Current state (21 December 2026):** The Chapter 13 pre-drafting research and specialist-review dossier is committed in the proposed Volume II workspace. Chapters 01–13 now have dossiers. No learner manuscript, teacher answer key or final teaching visuals have been created. D03 manuscript progress remains **0/17**. D-03 is still open, so the Volume II location is provisional.
+
+**Dossier:** [Chapter 13 — Ibn Rushd and the Debate on Philosophy pre-drafting research and review dossier](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-02/research-dossiers/CHAPTER-13-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md).
+
+**Specific conceptual and editorial issues:**
+- Ibn Rushd's biography is incomplete; verify appointments, dates and family context, and state that the causes of his final disgrace/exile remain unclear.
+- Do not reduce Ibn Rushd to a Latin commentator on Aristotle. Present his Arabic work in philosophy, law, theology and medicine, then explain the later Hebrew and Latin reception.
+- The “truth does not contradict truth” principle refers to true demonstration and true revelation; it does not validate every claim labelled philosophy or permit arbitrary reinterpretation.
+- Explain the juridical form of the *Decisive Treatise*. Its defence of philosophical inquiry is not a modern secular manifesto or a claim that everyone must study advanced metaphysics.
+- Distinguish the three discourse modes and audience categories in the *Decisive Treatise* from the broader five-part logical taxonomy (demonstrative, dialectical, rhetorical, poetic and sophistical).
+- Do not teach the three audiences as immutable social castes or a hierarchy of human worth; identify them as a historically situated scheme of assent and discourse.
+- The Qur'anic hermeneutic and *taʾwīl* method must be presented with its linguistic and methodological constraints; do not present it as unrestricted individual interpretation.
+- Explain Ibn Rushd's caution about advanced interpretations and public communication as a significant, contested aspect of his method rather than endorsing it uncritically.
+- “The scholar's freedom within the law” is a medieval juridical-philosophical argument, not a ready-made modern doctrine of constitutional or academic freedom.
+- Compare al-Ghazali and Ibn Rushd on selected propositions with exact source passages; do not claim that the brief chapter settles the whole *Tahafut* debate.
+- For creation/eternity, distinguish temporal beginning from causal or ontological dependence.
+- For divine knowledge, do not caricature the philosophers as saying that God knows nothing of particulars.
+- For resurrection, distinguish the soul, intellect, personal survival and bodily resurrection; refer normative creed teaching to A02 and approved Aqidah review.
+- Keep the detailed causality treatment in Chapter 07 and cross-reference Chapter 12.
+- Distinguish Ibn Rushd's own views from later Latin Averroist positions; document Arabic, Hebrew and Latin reception separately.
+- Ibn Rushd's historical legal affiliation is Maliki; do not relabel him Hanafi or Barelvi.
+
+**Blocking decisions and evidence requirements:**
+- D-03 — curriculum owner must approve, revise or reject the proposed chapter-to-volume allocation; Chapter 13's Volume II location is provisional.
+- D-04 — curriculum owner must approve, revise or reject the proposed two-part grouping.
+- D-06 — qualified philosophy/logic and kalam specialists must review the D03 blueprint before any manuscript writing.
+- Confirm the approved Sunni/Hanafi/Ahl-e-Sunnat orientation and appoint named Ibn Rushd, Arabic falsafa, logic, Qur'anic hermeneutics, Maliki fiqh, kalam, history-of-philosophy and Urdu/Arabic reviewers.
+- Select and collate exact Arabic editions and approved translations of *Faṣl al-maqāl*, *Tahafut al-tahafut*, *al-Kashf* and relevant legal/logic works.
+- Verify the three-audiences discussion, *taʾwīl* conditions, legal reasoning, and selected replies to al-Ghazali against the printed sources.
+- Confirm one narrow comparative debate issue and its rubric; distinguish premise, inference, interpretive rule and doctrinal judgement.
+- Gather historically grounded evidence for Arabic, Hebrew and Latin reception and distinguish later Averroism from Ibn Rushd's own positions.
+- Keep all 30 preliminary bibliography entries UNVERIFIED until human source checks are complete.
+- Complete separate scholarly, legal, Qur'anic/Tafsir, historical, educational, Urdu/Arabic, safeguarding, accessibility and editorial reviews.
+
+All 30 research-register entries remain UNVERIFIED. No Qur'anic or Hadith wording is quoted or selected in the dossier. No source has been marked VERIFIED, and no scholarly, legal, educational or publication approval is implied.
+
+**Next authorised work:** obtain D-03/D-04 decisions and complete D-06 specialist review. Chapter 14 may receive a pre-drafting research and specialist-review dossier in sequence, but no learner manuscript, answer key or final visuals may be commissioned until the required gates are explicitly cleared.
+
+**Status:** Pre-drafting preparation only.
+
