@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 3
 - **Target Learner:** 14–25
-- **Chapter Status:** Initial five-file editorial package committed — review pending
+- **Chapter Status:** Expanded Urdu-first educational first draft and updated supporting package committed — 21 December 2026; all human review pending
 
-**Status: Initial five-file editorial package committed — 20 December 2026.** The manuscript, teacher answer key, preliminary source register and two original SVG visuals are drafts only. All source entries remain UNVERIFIED; no scholarly approval or publication clearance is implied.
+**Status: Expanded educational first draft committed — 21 December 2026.** The official purpose, learning objectives, three topics, key questions and purpose-chain activity below remain the controlling structure. The manuscript has been substantially expanded without changing the permanent chapter ID or title. All religious and academic entries remain UNVERIFIED; no scholarly approval or publication clearance is implied.
 
 ## Chapter Purpose
 
@@ -89,8 +89,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Initial draft committed
-- Source collation: Pending
+- Expanded Urdu-first manuscript: committed; controlling three-topic structure preserved
+- Expanded source register: committed; online locators identified, printed-source/tafsir collation pending
 - Scholarly review: Pending
 - Educational review: Pending
 - Editorial review: Pending
@@ -103,12 +103,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
 
-## Initial package record — 20 December 2026
+## Expanded package record — 21 December 2026
 
-- [Urdu-first manuscript](../chapters/CHAPTER-03-ALLAH-CREATION-AND-HUMAN-PURPOSE.md)
-- [Teacher answer key](../chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
-- [Preliminary source register](../chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Expanded Urdu-first manuscript](../chapters/CHAPTER-03-ALLAH-CREATION-AND-HUMAN-PURPOSE.md)
+- [Expanded teacher answer key](../chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Expanded preliminary source register](../chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
 - [Purpose chain diagram](../chapters/visuals/CHAPTER-03-PURPOSE-CHAIN-DIAGRAM.svg)
 - [Meaning comparison table](../chapters/visuals/CHAPTER-03-MEANING-COMPARISON-TABLE.svg)
 
-The package preserves the approved three-topic scope. All sources remain UNVERIFIED; printed-source and tafsir collation, qualified Sunni Hanafi/Ahl-e-Sunnat review, Urdu/Arabic proofreading, educational, editorial, safeguarding and accessibility reviews remain pending.
+The expanded package preserves the controlling three-topic scope. It includes a purpose-chain diagram, a meaning/purpose comparison chart and a chapter-specific pending-work checklist. All sources remain UNVERIFIED; printed-source and tafsir collation, qualified Sunni Hanafi/Ahl-e-Sunnat review, Urdu/Arabic proofreading, educational, editorial, safeguarding and accessibility reviews remain pending.
+
+- [Expanded-draft pending-work checklist](../chapters/pending-work/CHAPTER-03-EXPANDED-DRAFT-PENDING-WORK.md)
