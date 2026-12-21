@@ -140,13 +140,14 @@ No Qur'anic or Hadith wording is quoted. Qur'anic locators 2:30, 2:143, 4:135, 1
 
 ### Chapter 02 — The Islamic Understanding of Reality
 
-**Initial five-file editorial package committed on 20 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Reality Layers Diagram SVG and Worldview Comparison Chart SVG. All source entries remain UNVERIFIED. No Qur'anic or Hadith wording is quoted. Qualified Sunni Hanafi/Ahl-e-Sunnat theological review, specialist review of wahdat al-wujud terminology, academic philosophy review, Urdu proofreading, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+**Expanded Urdu-first educational draft committed on 21 December 2026.** The chapter now develops the Creator/creation distinction, the seen and unseen, wajib al-wujud and mumkin al-wujud, angels, revelation and the Hereafter, science versus metaphysical claims, physicalism and naturalism, dualism, pantheism and panentheism, and the careful historical treatment of waḥdat al-wujūd. The expanded package includes an updated teacher key, an expanded academic and religious source register, two revised accessible non-depictive SVGs and a dedicated pending-work checklist. All religious and academic entries remain UNVERIFIED pending source collation and human review. Qualified Sunni Hanafi/Ahl-e-Sunnat kalam review, specialist Sufi terminology review, academic philosophy/science review, Urdu proofreading, educational, safeguarding and accessibility gates remain open. No scholarly approval or publication clearance is implied.
 
-- [Chapter 02 manuscript](books/VOLUME-01/chapters/CHAPTER-02-THE-ISLAMIC-UNDERSTANDING-OF-REALITY.md)
-- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
-- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
-- [Reality layers diagram](books/VOLUME-01/chapters/visuals/CHAPTER-02-REALITY-LAYERS-DIAGRAM.svg)
-- [Worldview comparison chart](books/VOLUME-01/chapters/visuals/CHAPTER-02-WORLDVIEW-COMPARISON-CHART.svg)
+- [Expanded Chapter 02 learner manuscript](books/VOLUME-01/chapters/CHAPTER-02-THE-ISLAMIC-UNDERSTANDING-OF-REALITY.md)
+- [Expanded teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Expanded preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Reality layers and Creator/creation diagram](books/VOLUME-01/chapters/visuals/CHAPTER-02-REALITY-LAYERS-DIAGRAM.svg)
+- [Fair-comparison worksheet](books/VOLUME-01/chapters/visuals/CHAPTER-02-WORLDVIEW-COMPARISON-CHART.svg)
+- [Expanded-draft pending-work checklist](books/VOLUME-01/chapters/pending-work/CHAPTER-02-EXPANDED-DRAFT-PENDING-WORK.md)
 
 
 ### Chapter 03 — Allah, Creation and Human Purpose
