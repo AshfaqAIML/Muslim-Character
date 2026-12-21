@@ -10,6 +10,10 @@
 **Date:** 21 December 2026  
 **Status:** Pre-drafting research and specialist-review dossier only. This is not a learner manuscript, teacher answer key, approved source register, religious ruling, scholarly opinion or publication-ready material.
 
+## Drafting authorisation reconciliation — 21 December 2026
+
+The current D03 course README records the project owner's authorisation to prepare working drafts for **all 17 chapters in syllabus order**. This course-wide decision supersedes any earlier statement in this research dossier that D-06, D-03 or D-04 blocks manuscript drafting. D-03 (proposed volume allocation) and D-04 (proposed parts grouping) remain open curriculum-owner decisions, but do not block working drafts. D-06 specialist review remains mandatory before scholarly/educational approval or publication; it is not a precondition for preparing a clearly labelled working draft. No review, approval, source verification or publication clearance is implied by this authorisation. Chapter-specific source and evidence limitations recorded below still apply.
+
 ---
 
 ## 1. Purpose, scope and principal editorial risks
@@ -32,7 +36,7 @@ This is not a general catechism, a manual of polemics or a catalogue of every Is
 
 **Risk 7 — Confusing kalam with falsafa.** They overlap in subject matter and, especially in later periods, in logical and metaphysical vocabulary. Yet they developed distinct projects, source hierarchies, argumentative conventions and historical contexts. Compare purpose, sources, questions, method and representative texts, not a simplistic reason-versus-revelation binary.
 
-This dossier is limited to pre-drafting research and specialist questions. It does not clear the D03 manuscript gate. D-06 still requires qualified philosophy/logic and kalam specialists to review the course blueprint before manuscript writing. D-03 (chapter-to-volume allocation) and D-04 (the proposed two-part grouping) remain curriculum-owner decisions. The Volume II path is a working location only.
+This dossier is limited to pre-drafting research and specialist questions. It does not clear the D03 manuscript gate. D-06 still requires qualified philosophy/logic and kalam specialists to review the course blueprint before scholarly/educational approval or publication. D-03 (chapter-to-volume allocation) and D-04 (the proposed two-part grouping) remain curriculum-owner decisions. The Volume II path is a working location only.
 
 ## 2. Controlling curriculum
 
@@ -384,7 +388,7 @@ These are research leads, not approved citations. The writer must inspect the fu
 
 **D-04 — Parts grouping:** The two-part division of the 17 chapters is an editorial proposal and remains open. Do not treat Chapter 14's placement in Part 2 as approved.
 
-**D-06 — Philosophy and kalam blueprint review:** Manuscript drafting is blocked until qualified philosophy/logic and kalam specialists review the D03 blueprint. The record must identify reviewer names and qualifications; exact documents reviewed; tradition and scope; concerns and requested revisions; decision and date; and whether progression to manuscript commissioning is approved. A coding agent, author or editor cannot self-approve religious content or waive D-06.
+**D-06 — Philosophy and kalam blueprint review:** Working-draft production is authorised while this review remains open. Qualified philosophy/logic and kalam specialists must review the D03 blueprint and chapter before scholarly/educational approval or publication. The record must identify reviewer names and qualifications; exact documents reviewed; tradition and scope; concerns and requested revisions; decision and date; and whether progression to manuscript commissioning is approved. A coding agent, author or editor cannot self-approve religious content or waive D-06.
 
 The wider programme's proposed Sunni/Hanafi/Ahl-e-Sunnat-Barelvi orientation also requires advisory-board ratification. Chapter 14 cannot silently assume this decision has been made.
 
@@ -397,7 +401,7 @@ The wider programme's proposed Sunni/Hanafi/Ahl-e-Sunnat-Barelvi orientation als
 5. Collate primary-text references at page/section level.
 6. Complete Urdu/Arabic terminology review.
 7. Record any official-outline changes through a formal curriculum-owner decision.
-8. Only after the manuscript gate is explicitly cleared may the team prepare the Urdu-first learner manuscript, separate teacher key, preliminary source register and two non-depictive accessible SVG visuals.
+8. The team is authorised to prepare the working draft now; before scholarly/educational approval or publication, it must the Urdu-first learner manuscript, separate teacher key, preliminary source register and two non-depictive accessible SVG visuals.
 9. Complete educational, scholarly, Urdu/Arabic, editorial, safeguarding, accessibility and publication gates separately.
 
 ---
@@ -406,4 +410,4 @@ The wider programme's proposed Sunni/Hanafi/Ahl-e-Sunnat-Barelvi orientation als
 
 **Next chapter in the proposed sequence:** Chapter 15 — Ibn Arabi and Philosophical Mysticism. Its work must begin as a pre-drafting research and specialist-review dossier only, retain all open gates, and use the exact individual outline as the controlling document.
 
-**Honest status:** D03 Chapter 14 research preparation is recorded. Manuscript drafting remains **BLOCKED / NOT AUTHORISED** by the unresolved D-06 specialist-review requirement. D-03 and D-04 remain curriculum-owner decisions. All 25 research-register entries remain UNVERIFIED. Nothing in this dossier is scholarly approval, religious ruling, educational approval or publication clearance.
+**Honest status:** D03 Chapter 14 research preparation is recorded. Manuscript drafting remains **AUTHORISED FOR WORKING-DRAFT PRODUCTION — NOT YET PRODUCED AT DOSSIER DATE** by the unresolved D-06 specialist-review requirement. D-03 and D-04 remain curriculum-owner decisions. All 25 research-register entries remain UNVERIFIED. Nothing in this dossier is scholarly approval, religious ruling, educational approval or publication clearance.
