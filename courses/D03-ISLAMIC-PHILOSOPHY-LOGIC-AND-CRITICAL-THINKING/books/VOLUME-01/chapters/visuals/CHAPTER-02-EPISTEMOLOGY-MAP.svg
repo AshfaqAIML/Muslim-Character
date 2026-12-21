@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">علم کے ذرائع اور دعوے کی نوعیت</title>
+  <desc id="desc">A non-linear educational map showing six sources or routes of knowledge around a central claim. It emphasises matching a source to the type of claim and checking its reliability rather than ranking all sources on one universal ladder.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fa}.card{fill:#fff;stroke:#3d5268;stroke-width:2}.center{fill:#e8eef5;stroke:#17324d;stroke-width:3}
+      .h{font-family:"Noto Naskh Arabic",serif;font-size:29px;font-weight:700;fill:#102a43}
+      .t{font-family:"Noto Naskh Arabic",serif;font-size:23px;fill:#243b53}
+      .s{font-family:"Noto Naskh Arabic",serif;font-size:19px;fill:#486581}
+      .line{stroke:#627d98;stroke-width:3;fill:none}
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1400" height="900" rx="24"/>
+  <text x="700" y="58" text-anchor="middle" class="h" direction="rtl">علم کے ذرائع: ایک باہمی نقشہ</text>
+  <text x="700" y="94" text-anchor="middle" class="s" direction="rtl">ہر دعوے کے لیے موزوں ماخذ اور اس کی حدود الگ جانچی جاتی ہیں</text>
+
+  <path class="line" d="M700 390 L700 240 M700 510 L700 650 M560 450 L340 300 M840 450 L1060 300 M560 500 L340 650 M840 500 L1060 650"/>
+  <rect class="center" x="500" y="350" width="400" height="190" rx="24"/>
+  <text x="700" y="410" text-anchor="middle" class="h" direction="rtl">علمی دعویٰ</text>
+  <text x="700" y="452" text-anchor="middle" class="t" direction="rtl">میں کیا جاننے کا دعویٰ کررہا ہوں؟</text>
+  <text x="700" y="493" text-anchor="middle" class="s" direction="rtl">نوعیت · دلیل · اعتماد کی حد</text>
+
+  <rect class="card" x="470" y="135" width="460" height="120" rx="18"/>
+  <text x="700" y="184" text-anchor="middle" class="h" direction="rtl">ادراکِ حسی</text>
+  <text x="700" y="222" text-anchor="middle" class="s" direction="rtl">مشاہدہ، پیمائش، تجربہ اور اعادہ</text>
+
+  <rect class="card" x="95" y="220" width="360" height="135" rx="18"/>
+  <text x="275" y="270" text-anchor="middle" class="h" direction="rtl">حافظہ</text>
+  <text x="275" y="310" text-anchor="middle" class="s" direction="rtl">ماضی کی معلومات اور تجربات</text>
+
+  <rect class="card" x="945" y="220" width="360" height="135" rx="18"/>
+  <text x="1125" y="270" text-anchor="middle" class="h" direction="rtl">عقل و استدلال</text>
+  <text x="1125" y="310" text-anchor="middle" class="s" direction="rtl">مقدمات، اصول اور نتائج</text>
+
+  <rect class="card" x="95" y="590" width="360" height="135" rx="18"/>
+  <text x="275" y="640" text-anchor="middle" class="h" direction="rtl">باطنی ادراک</text>
+  <text x="275" y="680" text-anchor="middle" class="s" direction="rtl">اپنی کیفیت اور شعوری تجربہ</text>
+
+  <rect class="card" x="945" y="590" width="360" height="135" rx="18"/>
+  <text x="1125" y="640" text-anchor="middle" class="h" direction="rtl">خبر و شہادت</text>
+  <text x="1125" y="680" text-anchor="middle" class="s" direction="rtl">ماخذ، اہلیت، دیانت اور سیاق</text>
+
+  <rect class="card" x="470" y="650" width="460" height="120" rx="18"/>
+  <text x="700" y="700" text-anchor="middle" class="h" direction="rtl">وحی — اسلامی علمیات میں</text>
+  <text x="700" y="738" text-anchor="middle" class="s" direction="rtl">الٰہی ہدایت؛ انسانی نقل و تشریح الگ جانچ کا موضوع</text>
+
+  <rect x="120" y="795" width="1160" height="64" rx="14" fill="#e8eef5" stroke="#9fb3c8" stroke-width="2"/>
+  <text x="700" y="835" text-anchor="middle" class="t" direction="rtl">یاد رکھیں: یہ ذرائع ایک عالمی سیڑھی نہیں؛ دعوے کی نوعیت کے مطابق ان کا استعمال اور اعتماد جانچیں۔</text>
+</svg>
