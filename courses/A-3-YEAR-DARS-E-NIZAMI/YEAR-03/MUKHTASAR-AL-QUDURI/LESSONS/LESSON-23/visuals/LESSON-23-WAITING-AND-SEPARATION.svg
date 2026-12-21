@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">عنین، مجبوب اور خصی کے احکام کا تقابل</title>
+<desc id="desc">قدوری کے مطابق عنین اور خصی کے لیے ایک سال کی مہلت اور مجبوب کے لیے فوری عدالتی تفریق۔</desc>
+<defs>
+<style>
+.bg{fill:#faf8f2}.ink{fill:#1d2a23}.muted{fill:#55614f}.green{fill:#1f3a30}.soft{fill:#e4ede7}.gold{fill:#f5edd9}.card{fill:#fffdf7;stroke:#c9dbd1;stroke-width:2}.line{stroke:#b08a3e;stroke-width:2;fill:none}.title{font:700 30px sans-serif}.head{font:700 21px sans-serif}.body{font:500 18px sans-serif}.small{font:500 15px sans-serif}
+</style>
+</defs>
+<rect class="bg" width="1200" height="900"/>
+<rect x="28" y="26" width="1144" height="848" rx="28" fill="none" stroke="#c9dbd1" stroke-width="2"/>
+<text x="600" y="78" text-anchor="middle" class="title ink">عنین، مجبوب اور خصی</text>
+<text x="600" y="114" text-anchor="middle" class="small muted">مختصر القدوری — ص 226 — حکم اور مدت کا تقابل</text>
+
+<rect x="74" y="150" width="330" height="300" rx="18" class="soft" stroke="#a1c1b1" stroke-width="2"/>
+<text x="239" y="196" text-anchor="middle" class="head ink">عنین</text>
+<text x="239" y="252" text-anchor="middle" class="body ink">ایک سال کی مہلت</text>
+<line x1="130" y1="278" x2="348" y2="278" stroke="#c9dbd1" stroke-width="2"/>
+<text x="239" y="322" text-anchor="middle" class="body ink">تعلق قائم ہو جائے</text>
+<text x="239" y="356" text-anchor="middle" class="small muted">اس بنیاد پر تفریق نہیں</text>
+<text x="239" y="398" text-anchor="middle" class="body ink">نہ ہو اور عورت مانگے</text>
+<text x="239" y="427" text-anchor="middle" class="small muted">قاضی تفریق کرتا ہے</text>
+
+<rect x="435" y="150" width="330" height="300" rx="18" class="gold" stroke="#ddc488" stroke-width="2"/>
+<text x="600" y="196" text-anchor="middle" class="head ink">مجبوب</text>
+<text x="600" y="252" text-anchor="middle" class="body ink">فوری تفریق</text>
+<line x1="491" y1="278" x2="709" y2="278" stroke="#ddc488" stroke-width="2"/>
+<text x="600" y="322" text-anchor="middle" class="body ink">ایک سال انتظار نہیں</text>
+<text x="600" y="356" text-anchor="middle" class="small muted">شرح کے مطابق انتظار بے فائدہ</text>
+<text x="600" y="407" text-anchor="middle" class="small muted">تفریق قاضی کے ذریعے</text>
+
+<rect x="796" y="150" width="330" height="300" rx="18" class="soft" stroke="#a1c1b1" stroke-width="2"/>
+<text x="961" y="196" text-anchor="middle" class="head ink">خصی</text>
+<text x="961" y="252" text-anchor="middle" class="body ink">عنین جیسی مہلت</text>
+<line x1="852" y1="278" x2="1070" y2="278" stroke="#c9dbd1" stroke-width="2"/>
+<text x="961" y="322" text-anchor="middle" class="body ink">ایک سال</text>
+<text x="961" y="356" text-anchor="middle" class="small muted">شرح کے مطابق امکان باقی سمجھا گیا</text>
+<text x="961" y="407" text-anchor="middle" class="small muted">بعد ازاں عورت کا مطالبہ اہم</text>
+
+<path class="line" d="M239 450 V500 H600 M600 450 V500 M961 450 V500 H600 V530"/>
+<rect x="74" y="530" width="1052" height="186" rx="18" class="card"/>
+<text x="600" y="574" text-anchor="middle" class="head ink">عنین کی تفریق کے بعد</text>
+<text x="600" y="620" text-anchor="middle" class="body ink">حنفی متن: طلاقِ بائن</text>
+<text x="600" y="655" text-anchor="middle" class="body ink">خلوت کی صورت میں مہرِ کامل</text>
+<text x="600" y="688" text-anchor="middle" class="small muted">شرح میں امام شافعی کا فسخ والا اختلاف نقل ہے۔</text>
+
+<rect x="74" y="748" width="1052" height="80" rx="18" class="green"/>
+<text x="600" y="783" text-anchor="middle" class="body" fill="#f7f5ef">قدیم فقہی اصطلاحات؛ جدید طبی تشخیص یا مشورہ نہیں۔</text>
+<text x="600" y="809" text-anchor="middle" class="small" fill="#e4ede7">کسی حقیقی ازدواجی یا طبی صورتِ حال پر خودکار اطلاق نہ کریں۔</text>
+<text x="600" y="856" text-anchor="middle" class="small muted">قدوری کا اصل متن اور شروح کی تفصیلات الگ رکھیں۔</text>
+</svg>
