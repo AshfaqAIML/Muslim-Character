@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Architecture and TOC established; initial chapter packages committed. Chapters 01–08 now have expanded Urdu-first educational drafts.** Manuscripts remain unapproved drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open. No scholarly approval or publication clearance is implied.
+**Status: Architecture and TOC established; initial chapter packages committed. Chapters 01–09 now have expanded Urdu-first educational drafts.** Manuscripts remain unapproved drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open. No scholarly approval or publication clearance is implied.
 
 ## Book Identity
 
