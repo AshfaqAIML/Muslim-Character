@@ -2207,3 +2207,43 @@ All research-register entries remain UNVERIFIED leads. Secondary research is for
 **Next authorised work:** obtain D-03/D-04 decisions and complete D-06 specialist review. Confirm the adopted metaethical diagram, Euthyphro response, Ashʿarī–Māturīdī source selection, A02 cross-reference and criteria for responsibility. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. No scholarly approval or publication clearance is implied.
 
 **Status:** Pre-drafting preparation only.
+
+
+## D03 — Chapter 10 — Early Muslim Philosophical Traditions
+
+**Current state (21 December 2026):** The Chapter 10 pre-drafting research and specialist-review dossier is committed in the proposed Volume II workspace. Chapters 01–10 now have dossiers. No learner manuscript, teacher answer key or final teaching visuals have been created. D03 manuscript progress remains **0/17**. D-03 is still open, so the Volume II location is provisional.
+
+**Dossier:** [Chapter 10 — Early Muslim Philosophical Traditions pre-drafting research and review dossier](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-02/research-dossiers/CHAPTER-10-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md).
+
+**Specific conceptual and editorial issues:**
+- The early translation movement was a multilingual collaboration. Christian translators, Syriac scholarly traditions, Muslim patrons and scholars, Sabian and other participants contributed; do not describe the movement as a Muslim-only translation programme.
+- Distinguish Arabic philosophy, Islamic philosophy and Arab philosophy. Arabic-language philosophy includes authors who were not ethnically Arab and non-Muslim writers working in Arabic.
+- Translation was not only word substitution: the history includes Syriac intermediaries, revision, paraphrase, commentary, textual comparison and later adaptation.
+- The *Theology of Aristotle* and *Book of Causes* circulated under historically misleading attributions; explain their connection to Plotinus and Proclus, respectively, without treating medieval authors as if they knew modern philological findings.
+- Chapter 10 should introduce the Kindi circle and Baghdad Peripatetic setting but leave full al-Kindi, al-Farabi and Ibn Sina profiles to Chapter 11.
+- Muʿtazila history has early and later stages, Basran and Baghdadi strands and internal diversity. It is not a single timeless doctrine or simply “Greek rationalism.”
+- “Ahl al-Sunnat” is a broad identity, not one unchanged early school. Distinguish early Sunni traditionalist scholarship from developing Ashʿari and Maturidi traditions, and do not project later school labels backwards.
+- “Reason-first versus revelation-first” is not an adequate binary. Compare authority, the scope of unaided reason, revelation, interpretive rules and standards of proof. Philosophers and theologians used reason and engaged revealed sources in different ways.
+- The “Ahl al-Sunnat middle path” requires an explicit comparison and a documented decision by qualified reviewers. Avoid claiming universal consensus or treating “middle” as an unexplained compliment.
+- The phrase “first generations' method disputes” needs a defined time range and author set. Do not use “the Salaf” as an imprecise label for all early writers.
+- The practical activity's “two methods” must be two selected historical case studies, not a claim that early Muslim intellectual history contained only two methods.
+- The timeline should show overlapping networks, languages, translation, commentary and theological argument rather than a single linear progress narrative.
+
+**Blocking decisions and evidence requirements:**
+- D-03 — curriculum owner must approve, revise or reject the proposed chapter-to-volume allocation; Chapter 10's Volume II location is provisional.
+- D-04 — curriculum owner must approve, revise or reject the proposed two-part grouping.
+- D-06 — qualified philosophy and kalām specialists must review the D03 blueprint and Chapter 10 treatment before manuscript writing.
+- Confirm the approved Sunni/Hanafi/Ahl-e-Sunnat orientation and appoint named early falsafa, translation-history, Muʿtazili, Sunni traditionalist, Ashʿari and Maturidi reviewers.
+- Select primary texts and exact printed/critical editions; verify attribution, language route, original title, editor/translator, publisher, year, section/page and historical context.
+- Select documented examples from the translation movement and the Kindi circle without duplicating Chapter 11.
+- Decide which Muʿtazili and Ahl al-Sunnat authors/periods are compared; show internal variation and identify historical labels used by each source.
+- Define “reason-first,” “revelation-first” and “middle path” as precise methodological questions; do not use them as blanket labels.
+- Confirm the intended meaning of “first generations' method disputes.”
+- Verify any Qur'anic or Hadith selection through the approved source policy; no religious wording is quoted or selected in the dossier.
+- Complete separate scholarly, historical, educational, editorial, Urdu/Arabic, safeguarding and accessibility reviews.
+
+All research-register entries remain UNVERIFIED leads. Research overviews and encyclopedia entries are orientation aids, not primary-text verification or scholarly approval.
+
+**Next authorised work:** obtain D-03/D-04 decisions and complete D-06 specialist review. Finalise the historical period, translation examples, method comparison cases, terminology and adopted Sunni framing. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. No scholarly approval or publication clearance is implied.
+
+**Status:** Pre-drafting preparation only.
