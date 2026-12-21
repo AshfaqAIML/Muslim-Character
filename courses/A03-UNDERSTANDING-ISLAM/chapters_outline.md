@@ -65,7 +65,7 @@
 | Prerequisites | A01 and A02, or equivalent knowledge |
 | Primary discipline | Islamic studies and introductory Fiqh |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | In progress — chapters 1–10 of 12 exist as first editorial drafts with separate answer keys and original SVG visuals; chapters 11–12 remain planned (outline only); printed-source collation, qualified scholarly review and publication approval remain outstanding. |
+| Current production state | In progress — chapters 1–11 of 12 exist as first editorial drafts with separate answer keys and original SVG visuals; Chapter 11 has a dedicated source register and two original visuals; Chapter 12 remains planned (outline only); printed-source collation, qualified scholarly review and publication approval remain outstanding. |
 
 ### Course description (verbatim)
 
