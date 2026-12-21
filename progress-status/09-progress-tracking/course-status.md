@@ -1,3 +1,17 @@
+### D02 — Chapter 04 initial editorial package — 21 December 2026
+
+## Chapter 04 production record — 21 December 2026
+
+Chapter 04 — *The Scientific Method* (سائنسی طریقۂ تحقیق) — now has an initial five-file Urdu-first editorial package: learner manuscript, separate teacher answer key, preliminary source and verification register, Scientific Method Cycle SVG and Enquiry Design Worksheet SVG. D02 now has **4/15 initial chapter packages, 4/15 preliminary source registers and 8/30 planned SVG visuals**.
+
+The package follows the outline: (1) the research cycle from observation and question through hypothesis, prediction, experiment/observation, measurement, analysis, communication, peer review and revision; (2) historical roots and fruits, with cautious treatment of Muslim scholars and the gradual, cross-cultural development of modern science; and (3) a safe classroom enquiry design using paper-towel water absorption, including variables, controls, repeated measurements, data recording and honest reporting.
+
+**Methodological qualifications:** the manuscript makes clear that scientific disciplines do not all follow one rigid sequence. Falsifiability is explained as an important philosophical criterion for testable claims, not a simplistic universal rule that one experiment instantly proves or disproves every scientific proposition. Peer review is treated as useful scrutiny, not a guarantee. Historical figures such as Ibn al-Haytham, al-Biruni, al-Razi and Ibn Sina are named as research leads, not declared sole inventors of the modern scientific method.
+
+**Religious and source qualifications:** Qur'anic research locators remain course-level leads; no Qur'anic Arabic text, Urdu translation or Hadith wording is quoted, and no Hadith is selected. Historical, Islamic, philosophical and scientific-method references remain **UNVERIFIED** pending printed-edition collation and qualified review. The classroom activity is limited to ordinary materials and includes safety and integrity instructions.
+
+All history-of-science, philosophy-of-science, scientific-method, Sunni Hanafi/Ahl-e-Sunnat scholarly, educational, safeguarding, Urdu/Arabic, editorial and accessibility review gates remain open. No scholarly or publication approval is implied.
+
 ### D02 — Chapter 03 initial editorial package — 21 December 2026
 
 ## Chapter 03 production record — 21 December 2026
