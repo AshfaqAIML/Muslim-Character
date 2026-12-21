@@ -97,7 +97,7 @@ flowchart LR
 | **A** | Foundations of Islam and Muslim Identity | 8 | In progress — complete first-draft sets in A02, A05, A06, A07 and A08; A03 paused at 10/12; A04 planned |
 | **B** | Character, Spirituality and Personal Development | 6 | In progress — B01, B02, B03, B04 and B05 initial first-draft sets complete; B06 at 5/12; YE-05 pathway edition at 5/12 |
 | **C** | Muslim Family and Relationships | 7 | Planned |
-| **D** | Islam and the Modern World | 8 | Planned |
+| **D** | Islam and the Modern World | 8 | In progress — D01/D02 draft sets exist; D03 has 17 chapters authorised for sequential working-draft production; specialist review and approval remain pending |
 | **E** | Islamic Civilisation, Leadership and the Future | 7 | Planned |
 
 ### The five learner pathways
