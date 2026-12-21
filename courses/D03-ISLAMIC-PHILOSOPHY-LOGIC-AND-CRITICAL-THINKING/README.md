@@ -6,7 +6,7 @@
 
 **All 17 chapters are authorised for sequential working-draft production; specialist review and approval remain separate gates.**
 
-The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have research and specialist-review dossiers. Chapters 01–03 now have Urdu-first learner working drafts. Chapter 02 has a preliminary source register, instructor answer key and two original educational SVG visuals; Chapter 03 has a preliminary source register, instructor answer key and two original educational SVG visuals. Chapters 04–17 remain authorised for sequential drafting.
+The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have research and specialist-review dossiers. Chapters 01–04 now have Urdu-first learner working drafts. Each of Chapters 01–04 has a preliminary source register and instructor answer key; Chapters 02–04 each have two original educational SVG visuals. Chapters 05–17 remain authorised for sequential drafting.
 
 ### Course-wide drafting authorisation
 
@@ -14,7 +14,7 @@ The project owner has authorised the preparation of working drafts for **Chapter
 
 This authorisation removes the production block only. It does **not** mean that the course blueprint or any chapter has passed specialist review, and it does not grant scholarly approval, educational approval, doctrinal authority, clearance for unsupervised teaching or publication permission. D-06 review by qualified philosophy and kalam specialists remains required before scholarly/educational approval or publication. Educational, editorial, safeguarding, Urdu/Arabic and accessibility reviews remain separate.
 
-Chapters 01 and 02 are **unreviewed working drafts**. The same draft-only status applies to every chapter produced under this authorisation. Religious interpretation, historical framing, terminology and philosophical/theological claims remain subject to qualified review and correction. Qur'an and Hadith passages must not be quoted unless the exact wording, translation, context and edition have been verified and registered.
+Chapters 01–04 are **unreviewed working drafts**. The same draft-only status applies to every chapter produced under this authorisation. Religious interpretation, historical framing, terminology and philosophical/theological claims remain subject to qualified review and correction. Qur'an and Hadith passages must not be quoted unless the exact wording, translation, context and edition have been verified and registered.
 
 Chapter 02's outline contains a duplicated topic entry/numbering issue. This is an editorial issue to log and reconcile against the outline; it is not a course-wide drafting block. Do not reproduce duplicated material in the manuscript merely because it appears twice in the planning file. Record any proposed correction transparently for editorial confirmation.
 
@@ -56,6 +56,12 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - [Chapter 03 — production package README](books/VOLUME-01/chapters/CHAPTER-03-README.md)
 - [Chapter 03 — three witnesses visual](books/VOLUME-01/chapters/visuals/CHAPTER-03-THREE-WITNESSES.svg)
 - [Chapter 03 — conflict resolution flowchart](books/VOLUME-01/chapters/visuals/CHAPTER-03-CONFLICT-RESOLUTION-FLOWCHART.svg)
+- [Chapter 04 — Introduction to Logic learner working draft](books/VOLUME-01/chapters/CHAPTER-04-INTRODUCTION-TO-LOGIC.md)
+- [Chapter 04 instructor answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Chapter 04 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Chapter 04 — production package README](books/VOLUME-01/chapters/CHAPTER-04-README.md)
+- [Chapter 04 — syllogism structure diagram](books/VOLUME-01/chapters/visuals/CHAPTER-04-SYLLOGISM-STRUCTURE.svg)
+- [Chapter 04 — argument journal template](books/VOLUME-01/chapters/visuals/CHAPTER-04-ARGUMENT-JOURNAL-TEMPLATE.svg)
 - [Chapter 04 — Introduction to Logic outline](books/VOLUME-01/chapter-outlines/CHAPTER-04-OUTLINE.md)
 - [Chapter 04 pre-drafting research and review dossier](books/VOLUME-01/research-dossiers/CHAPTER-04-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
 - [Chapter 05 — Valid Arguments and Fallacies outline](books/VOLUME-01/chapter-outlines/CHAPTER-05-OUTLINE.md)
@@ -85,13 +91,15 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - Planned volumes: 2 · Planned chapters: 17
 - Target age: 17+ · Prerequisites: A02, D01 and D02
 - Primary language: Urdu (Arabic for verified revealed texts; English supplementary)
-- Learner manuscripts: **3 working drafts / 17 authorised** (14 remain to be drafted)
-- Preliminary source registers: **3**
-- Teacher answer keys: **2**
+- Learner manuscripts: **4 working drafts / 17 authorised** (13 remain to be drafted)
+- Preliminary source registers: **4**
+- Teacher answer keys: **4**
 - Chapter 02 educational SVG visuals: **2**
 - Chapter 03 educational SVG visuals: **2**
+- Chapter 04 educational SVG visuals: **2**
+- Total educational SVG visuals: **6**
 - Approved manuscripts: **0**
-- Current stage: **3/17 working drafts prepared; all 17 authorised for sequential drafting. D-03, D-04 and D-06 remain open as structural/review gates**
+- Current stage: **4/17 working drafts prepared; all 17 authorised for sequential drafting. D-03, D-04 and D-06 remain open as structural/review gates**
 
 ## Chapter commissioning sequence
 
