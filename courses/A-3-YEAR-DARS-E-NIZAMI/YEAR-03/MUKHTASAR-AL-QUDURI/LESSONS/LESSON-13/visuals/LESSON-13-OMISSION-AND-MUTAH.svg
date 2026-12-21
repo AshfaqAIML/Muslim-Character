@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Mahr omitted or invalidly specified</title>
+  <desc id="desc">A diagram of the text's rules where mahr was not named or was stipulated as absent: customary equivalent mahr after consummation or husband's death, mutah after divorce before consummation or seclusion. Invalid items named as mahr lead to customary equivalent while the marriage remains valid in the text.</desc>
+  <defs><style>
+    .bg{fill:#f5f3ee}.head{fill:#163b3a}.ht{font:700 29px sans-serif;fill:#fff}.hs{font:18px sans-serif;fill:#e8eee9}
+    .card{fill:#fff;stroke:#d7d0c3;stroke-width:2}.green{fill:#eef4f1;stroke:#6c9488;stroke-width:2}.gold{fill:#f8f0e2;stroke:#c49a58;stroke-width:2}.red{fill:#f8ece8;stroke:#bd8975;stroke-width:2}
+    .t{font:700 21px sans-serif;fill:#173f3d}.s{font:17px sans-serif;fill:#435652}.small{font:15px sans-serif;fill:#65553c}.line{stroke:#759389;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  </style></defs>
+  <rect class="bg" width="1200" height="800"/>
+  <rect class="head" x="28" y="24" width="1144" height="108" rx="18"/>
+  <text class="ht" x="600" y="68" text-anchor="middle">عدمِ تسمیہ · OMITTED OR INVALIDLY NAMED MAHR</text>
+  <text class="hs" x="600" y="104" text-anchor="middle">The separate outcomes named in the text</text>
+
+  <rect class="card" x="320" y="158" width="560" height="90" rx="14"/>
+  <text class="t" x="600" y="196" text-anchor="middle">مہر نامزد نہیں، یا مہر نہ ہونے کی شرط</text>
+  <text class="s" x="600" y="226" text-anchor="middle">No mahr specified / contract says no mahr</text>
+
+  <path class="line" d="M600 248 V276 H310 V308 M600 276 H890 V308"/>
+  <rect class="green" x="70" y="308" width="480" height="156" rx="14"/>
+  <text class="t" x="310" y="349" text-anchor="middle">دخول یا شوہر کی وفات</text>
+  <text class="s" x="310" y="388" text-anchor="middle">Consummation / husband's death</text>
+  <text class="t" x="310" y="432" text-anchor="middle">مہرِ مثل</text>
+  <rect class="gold" x="650" y="308" width="480" height="156" rx="14"/>
+  <text class="t" x="890" y="349" text-anchor="middle">دخول یا خلوہ سے پہلے طلاق</text>
+  <text class="s" x="890" y="388" text-anchor="middle">Divorce before consummation / seclusion</text>
+  <text class="t" x="890" y="432" text-anchor="middle">متعہ · تین تاریخی لباس</text>
+
+  <rect class="red" x="130" y="510" width="940" height="132" rx="14"/>
+  <text class="t" x="600" y="550" text-anchor="middle">خمر یا خنزیر مہر نامزد ہو</text>
+  <text class="s" x="600" y="586" text-anchor="middle">The text: marriage valid; woman receives mahr al-mithl.</text>
+  <text class="small" x="600" y="616" text-anchor="middle">The named object and the validity of the marriage are treated separately.</text>
+
+  <rect class="card" x="130" y="675" width="940" height="88" rx="14"/>
+  <text class="t" x="600" y="712" text-anchor="middle">عقد کے بعد باہمی رضامندی سے مہر مقرر ہو</text>
+  <text class="s" x="600" y="742" text-anchor="middle">Later agreed amount: due after consummation or death; mut'ah before consummation / seclusion.</text>
+  <text class="small" x="600" y="789" text-anchor="middle">Classical Hanafi passage map — not a modern legal or financial instruction.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Specified mahr outcomes in Mukhtasar al-Quduri</title>
+  <desc id="desc">A simplified diagram showing the text's rule for a specified mahr of ten dirhams or more: full named amount after consummation or husband's death, and half if divorce occurs before consummation or seclusion.</desc>
+  <defs><style>
+    .bg{fill:#f5f3ee}.head{fill:#163b3a}.ht{font:700 30px sans-serif;fill:#fff}.hs{font:18px sans-serif;fill:#e8eee9}
+    .card{fill:#fff;stroke:#d7d0c3;stroke-width:2}.green{fill:#eef4f1;stroke:#6c9488;stroke-width:2}.gold{fill:#f8f0e2;stroke:#c49a58;stroke-width:2}.muted{font:15px sans-serif;fill:#65553c}
+    .t{font:700 23px sans-serif;fill:#173f3d}.s{font:18px sans-serif;fill:#435652}.line{stroke:#759389;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  </style></defs>
+  <rect class="bg" width="1200" height="760"/>
+  <rect class="head" x="28" y="24" width="1144" height="110" rx="18"/>
+  <text class="ht" x="600" y="68" text-anchor="middle">المهر المسمّى · SPECIFIED MAHR</text>
+  <text class="hs" x="600" y="104" text-anchor="middle">The rule stated for a named mahr of ten dirhams or more</text>
+
+  <rect class="card" x="340" y="166" width="520" height="94" rx="14"/>
+  <text class="t" x="600" y="205" text-anchor="middle">مہر مقرر ہو</text>
+  <text class="s" x="600" y="235" text-anchor="middle">Specified mahr (10 dirhams or more)</text>
+
+  <path class="line" d="M600 260 V294 H310 V330 M600 294 H890 V330"/>
+  <rect class="green" x="70" y="330" width="480" height="178" rx="16"/>
+  <text class="t" x="310" y="374" text-anchor="middle">دخول یا شوہر کی وفات</text>
+  <text class="s" x="310" y="416" text-anchor="middle">Consummation / husband's death</text>
+  <text class="t" x="310" y="466" text-anchor="middle">پورا مہرِ مسمّیٰ</text>
+  <text class="s" x="310" y="492" text-anchor="middle">Full named amount</text>
+
+  <rect class="gold" x="650" y="330" width="480" height="178" rx="16"/>
+  <text class="t" x="890" y="374" text-anchor="middle">دخول یا خلوہ سے پہلے طلاق</text>
+  <text class="s" x="890" y="416" text-anchor="middle">Divorce before consummation / seclusion</text>
+  <text class="t" x="890" y="466" text-anchor="middle">نصف مہرِ مسمّیٰ</text>
+  <text class="s" x="890" y="492" text-anchor="middle">Half the named amount</text>
+
+  <rect class="card" x="70" y="554" width="1060" height="126" rx="16"/>
+  <text class="t" x="600" y="595" text-anchor="middle">اہم حد بندی · Scope note</text>
+  <text class="s" x="600" y="630" text-anchor="middle">Khulwah has further conditions in the next lesson; not every private meeting is automatically</text>
+  <text class="s" x="600" y="656" text-anchor="middle">treated as valid seclusion in the legal discussion.</text>
+  <text class="muted" x="600" y="710" text-anchor="middle">Historical Hanafi text summary — not contemporary legal or financial advice.</text>
+</svg>
