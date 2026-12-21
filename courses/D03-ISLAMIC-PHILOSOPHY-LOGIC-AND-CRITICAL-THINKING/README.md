@@ -2,30 +2,41 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D03
 
-This is the D03 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+## Current production state
+
+**Pre-drafting preparation started; no learner manuscript or teacher answer key exists.**
+
+The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapter 01 now also has a pre-drafting research and specialist-review dossier.
+
+Manuscript drafting is **BLOCKED / NOT AUTHORISED** until the course's own D-06 requirement is met: qualified philosophy and kalam specialists must review the blueprint before manuscript writing. The chapter-to-volume allocation (D-03) and parts grouping (D-04) also remain curriculum-owner decisions. The Chapter 01 dossier is stored under the proposed Volume I workspace; that volume assignment remains provisional while D-03 is open.
+
+No content in this workspace is represented as scholarly approved, educationally approved or publication-ready.
 
 ## Documents
 
-- [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
+- [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, objectives, structure, source requirements and cross-course boundaries
+- [Consolidated 17-chapter outline](chapters_outline.md) — course-wide planning reference
 - Volume specifications and chapter outlines:
-
-- [Volume I — Introduction to Reasoning, Logic and Islamic Philosophy](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (9 chapter outlines)
-- [Volume II — Classical Debates and Contemporary Philosophical Questions](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (8 chapter outlines)
+  - [Volume I — Introduction to Reasoning, Logic and Islamic Philosophy](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (9 chapter outlines; allocation proposal)
+  - [Volume II — Classical Debates and Contemporary Philosophical Questions](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (8 chapter outlines; allocation proposal)
+- [Chapter 01 — What Is Philosophy? outline](books/VOLUME-01/chapter-outlines/CHAPTER-01-OUTLINE.md)
+- [Chapter 01 pre-drafting research and review dossier](books/VOLUME-01/research-dossiers/CHAPTER-01-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
 
 ## Quick facts
 
 - Core textbook: *Reasoning and Revelation: Islamic Philosophy, Logic and Intellectual Inquiry*
 - Planned volumes: 2 · Planned chapters: 17
 - Target age: 17+ · Prerequisites: A02, D01 and D02
-- Status: **Planned — architecture and outlines only**
+- Primary language: Urdu (Arabic for verified revealed texts; English supplementary)
+- Current manuscript count: **0 / 17**
+- Current stage: **Pre-drafting research; D-03, D-04 and D-06 gates open**
 
-## How to write a chapter here
+## Chapter commissioning sequence
 
-1. Read the course architecture for boundaries and the overlap register.
-2. Open the chapter's outline file for purpose, objectives, topics and sources.
-3. Verify every religious source through the approved register before writing.
-4. Follow the textbook template and editorial style guide.
-5. Submit for educational, editorial and scholarly review — no self-approval.
+1. Read the course architecture, consolidated outline and exact chapter outline.
+2. Resolve the curriculum-owner decisions D-03 and D-04.
+3. Obtain and record D-06 specialist review of the philosophy/theology blueprint before manuscript prose is written.
+4. Confirm the approved scholarly orientation and named reviewers.
+5. Select reliable printed editions and translations for any classical texts; lock the printed Mushaf, Urdu translation and Hadith editions before any religious quotation.
+6. Only after the relevant gates are explicitly cleared, prepare the Urdu-first learner manuscript, separate teacher answer key, preliminary source register and two non-depictive accessible SVG visuals.
+7. Complete educational, editorial, Urdu/Arabic, safeguarding, accessibility and scholarly review separately. No self-approval.
