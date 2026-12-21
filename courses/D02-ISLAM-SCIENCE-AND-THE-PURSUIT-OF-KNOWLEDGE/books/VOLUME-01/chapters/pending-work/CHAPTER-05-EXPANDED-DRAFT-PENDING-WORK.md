@@ -108,18 +108,19 @@
 
 ### SVG اور بصری QA
 
-- [ ] دونوں SVG فائلوں کا XML parser یا مساوی validator سے validation۔
-- [ ] ہر SVG کو کم از کم 100% اور 200% zoom پر browser/renderer میں دیکھنا۔
+- [x] دونوں SVG فائلوں کا XML parser سے validation؛ دونوں XML فائلیں درست parse ہوئیں۔
+- [x] اردو glyphs کی حمایت رکھنے والے Pango/WeasyPrint renderer میں دونوں مکمل SVG previews کا معائنہ؛ دونوں میں بنیادی layout، خانوں، arrows، labels اور footer کی clipping یا overlap نظر نہیں آیا۔
+- [ ] browser-native rendering کی مختلف browsers اور operating systems پر حتمی جانچ؛ مقامی Chromium headless run مکمل نہ ہو سکا۔
 - [ ] اردو عبارت، RTL، عنوان، labels اور footer clipping نہ ہو۔
 - [ ] connector arrows، cards اور labels آپس میں overlap نہ کریں۔
 - [ ] رنگوں کا contrast اور greyscale readability جانچی جائے۔
 - [ ] SVG title اور desc درست اور واضح ہوں۔
-- [ ] گرافک کے متن کا متبادل بیان طالب علم باب میں موجود رہے۔
+- [x] گرافک کے متن کا متبادل بیان طالب علم باب اور SVG desc elements میں موجود ہے۔
 - [ ] rendered screenshots سے حتمی منظوری کے بعد ہی "visual QA complete" لکھا جائے۔
 
 ### GitHub اور اشاعتی QA
 
-- [ ] تمام چھ فائلوں کو main سے دوبارہ fetch کرکے content read-back verify کریں۔
+- [x] تمام چھ فائلوں کے تازہ commits سے GitHub read-back کیا گیا؛ موجودہ SHA اور content واپس ملنے کی تصدیق ہوئی۔
 - [ ] ہر Markdown فائل کے headings، tables، code spans اور links کا syntax جائزہ۔
 - [ ] broken links اور غلط path casing کی جانچ۔
 - [ ] repository index/course navigation میں باب 05 کی موجودگی کی تصدیق، اگر وہاں الگ فہرست برقرار ہے۔
