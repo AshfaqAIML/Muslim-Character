@@ -3,7 +3,7 @@
 
 **Course:** A03 — Understanding Islam: Shariah, Fiqh, Iman and Ihsan  
 **Chapter:** 12 — Living Islam as a Complete Way of Life  
-**Register status:** Online locators identified on 21 December 2026; printed-source collation and qualified scholarly review remain pending.  
+**Register status:** Online locators identified on 21 December 2026. All source claims and interpretations remain **UNVERIFIED** pending printed-source collation and qualified scholarly review.  
 **Rule:** An online locator check is not printed-source collation, Urdu translation approval, Hadith takhrij, or scholarly sign-off.
 
 ## Qur'anic source leads
