@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D02
 
-This D02 workspace contains the course architecture, volume specifications and chapter outlines, plus initial Urdu-first editorial packages for Chapters 01–10. The manuscript is an unreviewed draft; its source register is preliminary and all leads remain UNVERIFIED. No scholarly approval or publication clearance is implied.
+This D02 workspace contains the course architecture, volume specifications and chapter outlines, plus initial Urdu-first editorial packages for Chapters 01–11. The manuscript is an unreviewed draft; its source register is preliminary and all leads remain UNVERIFIED. No scholarly approval or publication clearance is implied.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This D02 workspace contains the course architecture, volume specifications and c
 - Core textbook: *Islam and Science: Revelation, Investigation, Discovery and Human Knowledge*
 - Planned volumes: 2 · Planned chapters: 15
 - Target age: 14–25 · Prerequisites: A01, A04 and D01
-- Status: **Chapters 01–10 initial packages drafted (10/15); remaining chapters planned**
+- Status: **Chapters 01–11 initial packages drafted (11/15); remaining chapters planned**
 
 ## Chapter production status
 
@@ -31,7 +31,8 @@ This D02 workspace contains the course architecture, volume specifications and c
 - **Chapter 08 — Optics, Physics and Natural Philosophy:** initial five-file Urdu-first package committed; source collation and all review gates remain open.
 - **Chapter 09 — Geography, Chemistry and Technology:** initial five-file Urdu-first package committed; source collation and all review gates remain open.
 - **Chapter 10 — Muslim Scholars and Their Intellectual Networks:** initial five-file Urdu-first package committed; source collation and all review gates remain open.
-- **Chapters 11–15:** architecture and outlines only; no manuscripts yet.
+- **Chapter 11 — Translation, Preservation and Knowledge Exchange:** initial five-file Urdu-first package committed; source collation and all review gates remain open.
+- **Chapters 12–15:** architecture and outlines only; no manuscripts yet.
 
 ## How to write a chapter here
 
