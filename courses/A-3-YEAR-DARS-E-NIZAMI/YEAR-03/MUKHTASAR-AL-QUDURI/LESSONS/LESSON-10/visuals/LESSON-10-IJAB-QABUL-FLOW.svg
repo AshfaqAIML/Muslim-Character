@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">ایجاب و قبول کا تدریسی بہاؤ</title>
+<desc id="desc">نکاح کے عقد میں پیش کش، قبول، شرائط کی جانچ اور اس کے نتیجے میں عقد کی تکمیل کا تعلیمی چار مرحلہ خاکہ۔</desc>
+<rect width="1200" height="700" fill="#f7f4ed"/>
+<text x="600" y="75" text-anchor="middle" font-family="sans-serif" font-size="38" font-weight="700" fill="#243044">عقدِ نکاح — ایجاب اور قبول</text>
+<g font-family="sans-serif" text-anchor="middle">
+<rect x="70" y="190" width="235" height="250" rx="22" fill="#e7edf5" stroke="#49627f" stroke-width="3"/>
+<text x="187" y="265" font-size="32" font-weight="700" fill="#243044">ایجاب</text>
+<text x="187" y="325" font-size="22" fill="#34445a">نکاح کی پیش کش</text>
+<text x="187" y="370" font-size="19" fill="#34445a">واضح عقدی بیان</text>
+<path d="M310 315 H360 M345 298 L365 315 L345 332" fill="none" stroke="#718096" stroke-width="5"/>
+<rect x="375" y="190" width="235" height="250" rx="22" fill="#e5efe8" stroke="#47735c" stroke-width="3"/>
+<text x="492" y="265" font-size="32" font-weight="700" fill="#244d37">قبول</text>
+<text x="492" y="325" font-size="22" fill="#244d37">پیش کش قبول کرنا</text>
+<text x="492" y="370" font-size="19" fill="#244d37">اسی عقد سے متعلق</text>
+<path d="M615 315 H665 M650 298 L670 315 L650 332" fill="none" stroke="#718096" stroke-width="5"/>
+<rect x="680" y="190" width="235" height="250" rx="22" fill="#f3ead8" stroke="#9a7541" stroke-width="3"/>
+<text x="797" y="265" font-size="32" font-weight="700" fill="#62471f">شرائط</text>
+<text x="797" y="325" font-size="22" fill="#62471f">اہلیت، گواہ</text>
+<text x="797" y="370" font-size="19" fill="#62471f">رضامندی اور دیگر ضوابط</text>
+<path d="M920 315 H970 M955 298 L975 315 L955 332" fill="none" stroke="#718096" stroke-width="5"/>
+<rect x="985" y="190" width="145" height="250" rx="22" fill="#e5efe8" stroke="#47735c" stroke-width="3"/>
+<text x="1057" y="265" font-size="27" font-weight="700" fill="#244d37">عقد</text>
+<text x="1057" y="325" font-size="19" fill="#244d37">تمام شرائط</text>
+<text x="1057" y="365" font-size="19" fill="#244d37">کی تکمیل</text>
+<rect x="150" y="520" width="900" height="90" rx="18" fill="#243044"/>
+<text x="600" y="575" font-size="25" fill="#ffffff">صرف لفظ یا وعدہ کافی نہیں؛ تمام شرعی شرائط الگ جانچیں</text>
+</g>
+</svg>

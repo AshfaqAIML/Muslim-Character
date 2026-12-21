@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">مختصر القدوری کے مطابق الفاظِ عقد</title>
+<desc id="desc">اوپر پانچ الفاظ جو متن میں نکاح کے لیے مذکور ہیں؛ نیچے اجارہ اور اباحت جو متن کے مطابق عقد قائم نہیں کرتے۔ اعارہ بعض نسخوں میں variant کے طور پر درج ہے۔</desc>
+<rect width="1200" height="760" fill="#f7f4ed"/>
+<text x="600" y="72" text-anchor="middle" font-family="sans-serif" font-size="38" font-weight="700" fill="#243044">الفاظِ عقد — مختصر القدوری</text>
+<text x="600" y="120" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#566174">لفظ، معنی اور نکاح کا مخصوص سیاق ملحوظ رہیں</text>
+<g font-family="sans-serif" text-anchor="middle">
+<rect x="65" y="180" width="1070" height="300" rx="24" fill="#e5efe8" stroke="#47735c" stroke-width="3"/>
+<text x="600" y="235" font-size="30" font-weight="700" fill="#244d37">متن میں نکاح کے لیے مذکور الفاظ</text>
+<g fill="#ffffff" stroke="#47735c" stroke-width="2">
+<rect x="92" y="280" width="180" height="130" rx="15"/>
+<rect x="302" y="280" width="180" height="130" rx="15"/>
+<rect x="512" y="280" width="180" height="130" rx="15"/>
+<rect x="722" y="280" width="180" height="130" rx="15"/>
+<rect x="932" y="280" width="180" height="130" rx="15"/>
+</g>
+<g fill="#244d37">
+<text x="182" y="340" font-size="28" font-weight="700">النکاح</text>
+<text x="392" y="340" font-size="28" font-weight="700">التزویج</text>
+<text x="602" y="340" font-size="28" font-weight="700">التملیک</text>
+<text x="812" y="340" font-size="28" font-weight="700">الهبة</text>
+<text x="1022" y="340" font-size="28" font-weight="700">الصدقة</text>
+</g>
+<text x="600" y="445" font-size="19" fill="#244d37">نکاح کے عقدی معنی، ایجاب و قبول اور شرائط کے ساتھ</text>
+<rect x="125" y="525" width="950" height="145" rx="22" fill="#f1e4e3" stroke="#945451" stroke-width="3"/>
+<text x="600" y="580" font-size="29" font-weight="700" fill="#713b39">متن کے مطابق غیر منعقد الفاظ</text>
+<text x="420" y="630" font-size="27" fill="#713b39">الإجارة</text>
+<text x="780" y="630" font-size="27" fill="#713b39">الإباحة</text>
+<text x="600" y="710" font-size="18" fill="#566174">الإعارة بعض متنی نقلوں میں اضافی variant ہے</text>
+</g>
+</svg>
