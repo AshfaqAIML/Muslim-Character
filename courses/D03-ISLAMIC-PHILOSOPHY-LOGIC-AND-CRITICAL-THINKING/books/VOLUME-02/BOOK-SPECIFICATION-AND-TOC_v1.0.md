@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Planned Volume II — no Volume II chapter manuscript has been created yet.** Chapters 10–17 are authorised for sequential working-draft production under the course-wide D03 decision. The Volume II allocation remains provisional pending D-03, and no part of this volume has been reviewed or approved by qualified scholars; religious quotations remain research leads until verified.
 
 ## Book Identity
 
@@ -76,4 +76,4 @@ This course plans 2 core volumes. The complete volume architecture is documented
 
 ## Volume Boundary Proposal
 
-The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+The chapter-to-volume allocation above remains a **provisional editorial proposal** (decision D-03). The course-wide authorisation permits working drafts to be prepared in this proposed workspace while the curriculum owner reviews the allocation. Volume placement must not be presented as formally approved until D-03 is recorded. Volume themes are quoted from the Books & Manuscript Catalogue §2.
