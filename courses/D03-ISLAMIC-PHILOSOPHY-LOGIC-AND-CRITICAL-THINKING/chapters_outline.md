@@ -28,6 +28,7 @@
 - `courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/README.md`
 - `courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md`
 - `courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapter-outlines/CHAPTER-01-OUTLINE.md` through `CHAPTER-09-OUTLINE.md` (9 outline files)
+- Chapter 02 production files: learner manuscript, instructor answer key, preliminary source register, two SVG visuals and chapter README under `books/VOLUME-01/chapters/`
 - `courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md`
 - `courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-02/chapter-outlines/CHAPTER-01-OUTLINE.md` through `CHAPTER-08-OUTLINE.md` (8 outline files)
 - `progress-status/01-curriculum-architecture/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md` (controlling course identity, chapter titles, source mapping, assessment design, Parts VII, IX and XII)
@@ -58,7 +59,7 @@
 | Prerequisites | A02, D01 and D02 |
 | Primary discipline | Islamic philosophy, logic and intellectual history |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | 14/17 pre-drafting research/review dossiers committed; 0/17 manuscripts; D-03, D-04 and D-06 gates remain open |
+| Current production state | 14/17 pre-drafting research/review dossiers committed; 2/17 Urdu-first working manuscripts prepared (Chapters 01–02); all 17 chapters authorised for sequential working-draft production; D-03/D-04 structural decisions and D-06 scholarly review remain open but do not block drafting |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -1756,13 +1757,13 @@ The following remain open. None of them is settled by the existence of this plan
 |---|---|---|
 | D-03 — chapter-to-volume allocation (2 volumes) | Open; the allocation in the volume specifications is an editorial proposal | Curriculum owner to approve, revise or reject the allocation. |
 | D-04 — parts/units grouping (2 parts) | Open; the parts grouping is an editorial proposal | Curriculum owner to approve, revise or reject the grouping. |
-| D-06 — scholarly review of blueprint content before manuscript writing | Open; no scholarly review recorded for this course's subject matter | Obtain the specialist reviews listed in Section G before any manuscript is treated as reviewed. |
+| D-06 — scholarly review of blueprint content before scholarly/educational approval or publication | Open; no scholarly review recorded for this course's subject matter; **not a drafting block** | Obtain the specialist reviews listed in Section G before any manuscript is treated as reviewed, approved or publishable. |
 | Exact printed Mushaf and Urdu translation edition | Not locked in this workspace | Record the selected edition, publisher and printing before any quotation. |
 | Hadith printed editions and numbering systems | Not locked in this workspace | Record the exact editions and numbering used by the reference register. |
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The reliable editions/translations of the classical philosophical works named in the catalogue are not yet selected. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Planned — no manuscript. Architecture and outlines are planning only; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
+Current production state of this course: **2/17 Urdu-first working drafts prepared** (Chapters 01–02); Chapters 03–17 are authorised for sequential drafting. The two-volume placement and parts grouping remain provisional pending D-03/D-04. D-06 specialist review and all scholarly, educational, editorial, language, safeguarding, accessibility and publication gates remain open. No scholarly approval or publication status may be claimed for any part of this course from the existence of the drafts or planning documents alone.
 
 ---
 
