@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">سائنسی تحقیق کا عمومی چکر</title>
+<desc id="desc">آٹھ مرحلوں کا چکر: مشاہدہ اور سوال، پس منظر کا مطالعہ، مفروضہ اور پیش گوئی، تجربہ یا مشاہدہ، پیمائش اور ڈیٹا، تجزیہ اور حدود، ابلاغ اور ہم مرتبہ جائزہ، نظرثانی اور نیا سوال۔ خاکہ واضح کرتا ہے کہ عمل تکراری ہے، جامد لکیر نہیں۔</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#64748b"/></marker></defs>
+<rect width="1200" height="820" rx="28" fill="#f7f8fc"/>
+<text x="600" y="65" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="36" font-weight="700" fill="#18233b">سائنسی تحقیق کا عمومی چکر</text>
+<text x="600" y="105" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="19" fill="#526078">تحقیق سوال، شواہد، تنقید اور نظرثانی کے درمیان آگے بڑھتی ہے</text>
+<g font-family="Noto Sans, sans-serif" text-anchor="middle">
+<rect x="390" y="145" width="420" height="76" rx="18" fill="#e5f1ff" stroke="#4b83bd" stroke-width="2"/><text x="600" y="192" font-size="24" font-weight="700" fill="#16416d">۱۔ مشاہدہ اور سوال</text>
+<rect x="790" y="270" width="340" height="76" rx="18" fill="#eee9ff" stroke="#8068b5" stroke-width="2"/><text x="960" y="317" font-size="22" font-weight="700" fill="#493875">۲۔ پس منظر کا مطالعہ</text>
+<rect x="790" y="420" width="340" height="76" rx="18" fill="#e6f5ed" stroke="#4c9872" stroke-width="2"/><text x="960" y="467" font-size="22" font-weight="700" fill="#205b40">۳۔ مفروضہ اور پیش گوئی</text>
+<rect x="390" y="565" width="420" height="76" rx="18" fill="#fff0e5" stroke="#c47b48" stroke-width="2"/><text x="600" y="612" font-size="24" font-weight="700" fill="#80451e">۴۔ تجربہ یا مشاہدہ</text>
+<rect x="70" y="420" width="340" height="76" rx="18" fill="#e5f1ff" stroke="#4b83bd" stroke-width="2"/><text x="240" y="467" font-size="22" font-weight="700" fill="#16416d">۵۔ پیمائش اور ڈیٹا</text>
+<rect x="70" y="270" width="340" height="76" rx="18" fill="#eee9ff" stroke="#8068b5" stroke-width="2"/><text x="240" y="317" font-size="22" font-weight="700" fill="#493875">۶۔ تجزیہ اور حدود</text>
+<rect x="390" y="690" width="420" height="76" rx="18" fill="#e6f5ed" stroke="#4c9872" stroke-width="2"/><text x="600" y="737" font-size="22" font-weight="700" fill="#205b40">۷۔ ابلاغ، تنقید اور جائزہ</text>
+<rect x="440" y="270" width="320" height="76" rx="18" fill="#fff0e5" stroke="#c47b48" stroke-width="2"/><text x="600" y="317" font-size="22" font-weight="700" fill="#80451e">۸۔ نظرثانی / نیا سوال</text>
+</g>
+<g fill="none" stroke="#64748b" stroke-width="4" marker-end="url(#arrow)">
+<path d="M810 185 C900 190 960 215 960 270"/><path d="M960 346 V420"/><path d="M790 458 C730 505 720 530 700 565"/><path d="M390 603 C320 590 240 550 240 496"/><path d="M240 420 V346"/><path d="M410 308 C455 280 470 280 440 308" opacity="0"/><path d="M410 308 H440"/><path d="M600 346 V690"/>
+</g>
+<text x="600" y="795" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" fill="#667085">یہ تعلیمی خاکہ ہے؛ مختلف علوم میں مراحل کی ترتیب اور طریقے بدل سکتے ہیں۔</text>
+</svg>
