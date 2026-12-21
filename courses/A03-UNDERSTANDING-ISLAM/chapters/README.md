@@ -4,7 +4,7 @@
 **Book:** *Living Islam: The Foundations, Structure and Practice of the Muslim Faith*  
 **Urdu working title:** اسلام کی سمجھ: شریعت، فقہ، ایمان اور احسان  
 **Academic level:** Foundation II–Intermediate · Ages 11–19  
-**Status:** 11 / 12 first editorial drafts
+**Status:** 12 / 12 first editorial drafts
 
 | Chapter | Urdu title | Manuscript | Separate answer key | Status |
 |---:|---|---|---|---|
@@ -19,7 +19,7 @@
 | 09 | فقہ حنفی کا تعارف | [Chapter 9](./CHAPTER-09-INTRODUCTION-TO-HANAFI-SCHOOL.md) | [Key](./answer-keys/CHAPTER-09-ANSWER-KEY.md) | First editorial draft |
 | 10 | اجماع، قیاس اور اسلامی فقہی استدلال | [Chapter 10](./CHAPTER-10-IJMA-QIYAS-ISLAMIC-LEGAL-REASONING.md) | [Key](./answer-keys/CHAPTER-10-ANSWER-KEY.md) | First editorial draft |
 | 11 | عبادت، اخلاق اور معاشرتی ذمہ داری | [Chapter 11](./CHAPTER-11-WORSHIP-ETHICS-AND-SOCIAL-RESPONSIBILITY.md) | [Key](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | First editorial draft |
-| 12 | اسلام کو ایک مکمل طرزِ زندگی کے طور پر اپنانا | Planned | Planned | Not started |
+| 12 | اسلام کو ایک مکمل طرزِ زندگی کے طور پر اپنانا | [Chapter 12](./CHAPTER-12-LIVING-ISLAM-AS-A-COMPLETE-WAY-OF-LIFE.md) | [Key](./answer-keys/CHAPTER-12-ANSWER-KEY.md) | First editorial draft |
 
 ## Chapter production requirements
 
