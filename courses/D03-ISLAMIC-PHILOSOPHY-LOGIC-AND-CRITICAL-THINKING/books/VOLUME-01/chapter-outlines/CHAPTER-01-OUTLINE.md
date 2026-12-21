@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 1
 - **Target Learner:** 17+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Draft Created — Unreviewed Working Manuscript
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Unreviewed learner working manuscript exists.** Chapter 01's learner manuscript and preliminary source register have been committed under the D03 course-wide drafting authorisation. Nothing on this page or in the package has been reviewed or approved by qualified scholars; religious quotations remain locators only until selected editions and exact wording are verified.
 
 ## Chapter Purpose
 
@@ -87,14 +87,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
-## Future Chapter Development
+## Current Chapter Development Status
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Learner manuscript: Working draft created; unreviewed.
+- Preliminary source register: Created; exact printed-source collation remains incomplete.
+- Scholarly review: Not started.
+- Educational review: Not started.
+- Editorial and Urdu/Arabic review: Not started.
+- Publication: Not started.
+
+The course-wide D03 authorisation permits working-draft production; D-06 and the other review gates remain required before approval or publication.
 
 ## Editorial Notes
 
