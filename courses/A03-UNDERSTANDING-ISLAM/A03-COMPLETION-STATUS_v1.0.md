@@ -7,7 +7,7 @@
 **Target age:** 11–19 years  
 **Prerequisites:** A01 and A02, or equivalent knowledge  
 **Updated:** 21 December 2026  
-**Overall status:** IN PROGRESS — COURSE WORKSPACE AND CHAPTERS 1–11 FIRST DRAFT CREATED
+**Overall status:** IN PROGRESS — COURSE WORKSPACE AND CHAPTERS 1–12 FIRST DRAFT CREATED
 
 ## Deliverable status
 
@@ -52,12 +52,12 @@
 | Chapter 11 original visual 1 | CREATED — ORIGINAL SVG | assets/A03-CH11-WORSHIP-TO-ETHICS-FLOW.svg |
 | Chapter 11 original visual 2 | CREATED — ORIGINAL SVG | assets/A03-CH11-SOCIAL-DUTIES-CHECKLIST.svg |
 | Chapter 11 preliminary source register | INITIAL DRAFT — ONLINE LOCATORS IDENTIFIED | reviews/CHAPTER-11-SOURCE-REGISTER.md |
-| Chapter 11 pending-work checklist | CREATED | reviews/CHAPTER-11-PENDING-WORK.md |
+| Chapter 11 pending-work checklist | CREATED | reviews/CHAPTER-11-PENDING-WORK.md |\n| Chapter 12 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-12-LIVING-ISLAM-AS-A-COMPLETE-WAY-OF-LIFE.md |\n| Chapter 12 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md |\n| Chapter 12 original visual 1 | CREATED — ORIGINAL SVG | assets/A03-CH12-COMPLETE-WAY-OF-LIFE-SYNTHESIS.svg |\n| Chapter 12 original visual 2 | CREATED — ORIGINAL SVG | assets/A03-CH12-NEXT-LEARNING-JOURNEY-MAP.svg |\n| Chapter 12 preliminary source register | INITIAL DRAFT — ONLINE LOCATORS IDENTIFIED | reviews/CHAPTER-12-SOURCE-REGISTER.md |\n| Chapter 12 pending-work checklist | CREATED | reviews/CHAPTER-12-PENDING-WORK.md |
 | Visual asset register | CREATED | assets/README.md |
-| Chapter 12 | PLANNED — OUTLINE ONLY | See chapter index and book specification |
-| Chapter 12 separate answer key | PLANNED | One teacher-facing key for Chapter 12 |
-| Further original visuals | IN PROGRESS | Chapters 1–11 have original visuals; Chapter 11 has two; add only where useful |
-| Chapter-level source register | IN PROGRESS | Chapters 1–10 online locators recorded in scope/source plan; Chapter 11 separate preliminary register with online locator checks |
+| Chapter 12 | FIRST EDITORIAL DRAFT | chapters/CHAPTER-12-LIVING-ISLAM-AS-A-COMPLETE-WAY-OF-LIFE.md |
+| Chapter 12 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md |
+| Further original visuals | INITIAL SET COMPLETE | Chapters 1–12 have original visuals; Chapters 11 and 12 have two each |
+| Chapter-level source register | IN PROGRESS | Chapters 1–10 online locators recorded in scope/source plan; Chapters 11 and 12 have separate preliminary registers with online locator checks |
 | Printed-source selection and collation | NOT STARTED | Exact Mushaf, Kanz-ul-Iman, Hadith and classical editions must be selected |
 | Qualified scholarly review | NOT STARTED | Requires named qualified reviewers and recorded decisions |
 | Urdu copy-edit and age-level review | NOT STARTED | Required for all chapters |
@@ -66,15 +66,15 @@
 
 ## Content count
 
-**11 / 12** chapter manuscripts drafted; **11 / 12** separate answer keys present; **12** original non-depictive SVG visuals created. Chapter 12 remains planned.
+**12 / 12** chapter manuscripts drafted; **12 / 12** separate answer keys present; **14** original non-depictive SVG visuals created. All chapter first drafts are present; review and publication gates remain open.
 
 ## Next production sequence
 
-1. Draft Chapter 12 — اسلام کو ایک مکمل طرزِ زندگی کے طور پر اپنانا — with a complete Urdu lesson, separate answer key, chapter-end references and original visuals where helpful.
-2. Continue the approved twelve-chapter sequence; add chapter-end references to every manuscript.
-3. Complete claim-level online locator checks, then compare every quotation against selected printed editions.
-4. Obtain qualified Sunni/Hanafi scholarly review, Urdu proofreading, age-level and educational review.
-5. Draft and pilot the terminology assessment, written examination and Hanafi-school research presentation.
+1. Complete the course-level source, content and consistency audit across all twelve chapters.
+2. Complete printed-source collation, qualified Hanafi scholarly review, Urdu copy-edit and age-level educational review.
+3. Prepare and pilot the cumulative terminology assessment, written examination and Hanafi-school research presentation.
+4. Complete safeguarding, accessibility, final DOCX/PDF visual QA and publication readiness checks.
+5. Obtain owner approval and record version lock only after required review evidence is documented.
 6. Do not mark A03 approved or publication-ready until the required evidence and sign-offs are recorded.
 
 ## Current review gates
