@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 950" role="img" aria-labelledby="title desc">
+  <title id="title">میری معاشرتی ذمہ داریوں کی فہرست</title>
+  <desc id="desc">چار حصوں پر مشتمل checklist: گھر اور خاندان، پڑوسی اور کمیونٹی، تجارت اور کام، اور ضرورت مند افراد۔ ہر حصے میں سچائی، احترام، امانت اور مدد کے قابل عمل نکات ہیں۔</desc>
+  <rect width="1300" height="950" rx="28" fill="#f5f7fb"/>
+  <rect x="32" y="32" width="1236" height="886" rx="24" fill="#ffffff" stroke="#d9dfeb" stroke-width="3"/>
+  <text x="650" y="97" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="43" fill="#18243b" direction="rtl">میری معاشرتی ذمہ داریوں کی فہرست</text>
+  <text x="650" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#526078">A Social Duties Checklist</text>
+  <g font-family="Noto Naskh Arabic, Arial, sans-serif">
+    <rect x="90" y="180" width="530" height="290" rx="20" fill="#eef6f2" stroke="#a9c9b9" stroke-width="3"/>
+    <text x="355" y="227" text-anchor="middle" font-size="31" fill="#174b38" direction="rtl">گھر اور خاندان</text>
+    <g font-size="23" fill="#264b3b">
+      <text x="570" y="280" text-anchor="end" direction="rtl">☐ احترام سے بات کرنا</text>
+      <text x="570" y="330" text-anchor="end" direction="rtl">☐ مناسب گھر کے کام میں مدد</text>
+      <text x="570" y="380" text-anchor="end" direction="rtl">☐ امانت اور وعدے کا خیال</text>
+      <text x="570" y="430" text-anchor="end" direction="rtl">☐ غلطی پر اصلاح کی کوشش</text>
+    </g>
+    <rect x="680" y="180" width="530" height="290" rx="20" fill="#eef3fb" stroke="#b5c5e0" stroke-width="3"/>
+    <text x="945" y="227" text-anchor="middle" font-size="31" fill="#243e69" direction="rtl">پڑوسی اور کمیونٹی</text>
+    <g font-size="23" fill="#2b3d5d">
+      <text x="1160" y="280" text-anchor="end" direction="rtl">☐ بلاوجہ تکلیف نہ دینا</text>
+      <text x="1160" y="330" text-anchor="end" direction="rtl">☐ مشترکہ جگہ کا خیال</text>
+      <text x="1160" y="380" text-anchor="end" direction="rtl">☐ ضرورت پر مناسب مدد</text>
+      <text x="1160" y="430" text-anchor="end" direction="rtl">☐ عزت اور رازداری کا احترام</text>
+    </g>
+    <rect x="90" y="510" width="530" height="290" rx="20" fill="#fff7e9" stroke="#e7d2a6" stroke-width="3"/>
+    <text x="355" y="557" text-anchor="middle" font-size="31" fill="#76551e" direction="rtl">تجارت اور کام</text>
+    <g font-size="23" fill="#76551e">
+      <text x="570" y="610" text-anchor="end" direction="rtl">☐ قیمت اور معیار درست بتانا</text>
+      <text x="570" y="660" text-anchor="end" direction="rtl">☐ عیب نہ چھپانا</text>
+      <text x="570" y="710" text-anchor="end" direction="rtl">☐ وعدہ اور وقت پورا کرنا</text>
+      <text x="570" y="760" text-anchor="end" direction="rtl">☐ دوسرے کا کام اپنے نام نہ کرنا</text>
+    </g>
+    <rect x="680" y="510" width="530" height="290" rx="20" fill="#f1effb" stroke="#c3b8e0" stroke-width="3"/>
+    <text x="945" y="557" text-anchor="middle" font-size="31" fill="#463b70" direction="rtl">ضرورت مند اور کمزور افراد</text>
+    <g font-size="23" fill="#51477a">
+      <text x="1160" y="610" text-anchor="end" direction="rtl">☐ استطاعت کے مطابق مدد</text>
+      <text x="1160" y="660" text-anchor="end" direction="rtl">☐ عزتِ نفس محفوظ رکھنا</text>
+      <text x="1160" y="710" text-anchor="end" direction="rtl">☐ ذاتی معلومات نہ پھیلانا</text>
+      <text x="1160" y="760" text-anchor="end" direction="rtl">☐ محفوظ مدد تک رہنمائی</text>
+    </g>
+  </g>
+  <rect x="100" y="830" width="1100" height="58" rx="14" fill="#18243b"/>
+  <text x="650" y="868" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="23" fill="#ffffff" direction="rtl">نیکی، احترام اور انصاف کے ساتھ دوسروں کے حقوق کا خیال رکھو۔</text>
+</svg>
