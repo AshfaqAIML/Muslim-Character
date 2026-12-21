@@ -1,23 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">Shared responsibility: the ship analogy</title>
-<desc id="desc">An original classroom diagram showing a shared boat supported by individual contributions, shared rules, communication and safety. It is labelled as an educational analogy, not a verified hadith quotation.</desc>
-<rect width="1200" height="760" fill="#f5f7fb"/>
-<text x="600" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172554">Shared Responsibility</text>
-<text x="600" y="104" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#334155">A classroom analogy: individual actions can affect a shared community</text>
-<path d="M170 390 Q600 470 1030 390 L940 545 Q600 620 260 545 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="6"/>
-<path d="M170 390 Q600 470 1030 390" fill="none" stroke="#dbeafe" stroke-width="8"/>
-<rect x="310" y="275" width="580" height="115" rx="22" fill="#fff" stroke="#0f172a" stroke-width="3"/>
-<text x="600" y="320" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#0f172a">Our shared space</text>
-<text x="600" y="356" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#334155">Family • School • Workplace • Community</text>
-<g font-family="Arial,sans-serif" text-anchor="middle">
-<rect x="90" y="160" width="230" height="100" rx="16" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
-<text x="205" y="202" font-size="22" font-weight="700" fill="#1e3a8a">My conduct</text><text x="205" y="232" font-size="17" fill="#1e3a8a">Personal accountability</text>
-<rect x="485" y="145" width="230" height="100" rx="16" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
-<text x="600" y="187" font-size="22" font-weight="700" fill="#14532d">Our cooperation</text><text x="600" y="217" font-size="17" fill="#14532d">Fair contribution</text>
-<rect x="880" y="160" width="230" height="100" rx="16" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-<text x="995" y="202" font-size="22" font-weight="700" fill="#78350f">Shared safeguards</text><text x="995" y="232" font-size="17" fill="#78350f">Rules and safety</text>
-<text x="600" y="680" font-size="22" font-weight="700" fill="#172554">Contribute • Communicate • Protect shared rights</text>
-<text x="600" y="715" font-size="16" fill="#475569">Educational analogy only — not a verified Hadith quotation or a licence for private enforcement.</text>
-</g>
-<path d="M205 260 L360 390 M600 245 L600 275 M995 260 L840 390" fill="none" stroke="#475569" stroke-width="4" stroke-dasharray="10 8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Shared responsibility: the ship parable</title>
+  <desc id="desc">A non-depictive educational diagram of a shared vessel divided into upper and lower areas, with a marked common hull and three supporting principles: personal accountability, shared rights and safe responsible action. The caption identifies the story's online locator as Sahih al-Bukhari 2493 and says the diagram is not a licence for private enforcement.</desc>
+  <rect width="1200" height="820" rx="28" fill="#F5F7FA"/>
+  <text x="600" y="65" text-anchor="middle" font-family="Arial, sans-serif" font-size="35" font-weight="700" fill="#172B3A">مشترک کشتی، مشترک ذمہ داری</text>
+  <text x="600" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#52636D">Shared actions can protect or endanger a common good</text>
+
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="110" y="160" width="280" height="115" rx="18" fill="#E6EEF5" stroke="#7C9AB1" stroke-width="2"/>
+    <text x="250" y="205" font-size="24" font-weight="700" fill="#24465C">ذاتی جواب دہی</text>
+    <text x="250" y="240" font-size="17" fill="#466072">Personal conduct</text>
+
+    <rect x="460" y="160" width="280" height="115" rx="18" fill="#E8F0E6" stroke="#8BA47E" stroke-width="2"/>
+    <text x="600" y="205" font-size="24" font-weight="700" fill="#3B5634">مشترک حقوق</text>
+    <text x="600" y="240" font-size="17" fill="#536C4A">Shared rights</text>
+
+    <rect x="810" y="160" width="280" height="115" rx="18" fill="#F4EBDD" stroke="#C6A06A" stroke-width="2"/>
+    <text x="950" y="205" font-size="24" font-weight="700" fill="#684D24">محفوظ تعاون</text>
+    <text x="950" y="240" font-size="17" fill="#77603C">Safe cooperation</text>
+  </g>
+
+  <path d="M150 400 Q600 455 1050 400 L950 595 Q600 670 250 595 Z" fill="#B8D7E6" stroke="#28566E" stroke-width="6"/>
+  <path d="M165 400 Q600 454 1035 400" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+  <path d="M250 490 Q600 535 950 490" fill="none" stroke="#527E94" stroke-width="4" stroke-dasharray="12 10"/>
+  <path d="M600 435 L600 610" stroke="#527E94" stroke-width="3" stroke-dasharray="8 8"/>
+  <rect x="390" y="438" width="420" height="125" rx="18" fill="#FFFFFF" stroke="#3C687D" stroke-width="3"/>
+  <text x="600" y="484" font-family="Arial, sans-serif" text-anchor="middle" font-size="26" font-weight="700" fill="#21475A">مشترک ماحول</text>
+  <text x="600" y="523" font-family="Arial, sans-serif" text-anchor="middle" font-size="18" fill="#405F70">خاندان • ادارہ • برادری</text>
+
+  <rect x="140" y="695" width="920" height="70" rx="16" fill="#223E52"/>
+  <text x="600" y="724" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF">Online source locator: Sahih al-Bukhari 2493 · print collation pending</text>
+  <text x="600" y="750" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#D7E2E9">Educational analogy only — not a legal rule or licence for private force.</text>
 </svg>
