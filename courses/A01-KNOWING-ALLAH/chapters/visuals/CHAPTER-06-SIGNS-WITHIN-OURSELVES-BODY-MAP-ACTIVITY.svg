@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" role="img" aria-labelledby="title desc">
+  <title id="title">اپنے اندر کی نشانیاں — جسمانی خاکہ اور مشاہداتی سرگرمی</title>
+  <desc id="desc">An accessible, non-graphic, simplified human body outline with callouts for brain, eyes, ears, lungs, heart, hands and feet. A note explicitly states that conscience and soul are not mapped to body parts.</desc>
+  <rect width="1280" height="900" fill="#f7f8f5"/>
+  <rect x="32" y="28" width="1216" height="844" rx="28" fill="#fff" stroke="#d2dcd7" stroke-width="2"/>
+  <text x="640" y="88" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="38" fill="#254c43">اپنے اندر کی نشانیاں</text>
+  <text x="640" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#5c6d65">سادہ جسمانی خاکہ — سیکھنے اور مشاہدے کے لیے</text>
+  <g stroke="#5d7d73" stroke-width="4" fill="#e9f1ec">
+    <circle cx="640" cy="255" r="74"/>
+    <path d="M590 332 Q540 365 530 445 L510 585 Q505 620 535 625 Q560 628 570 594 L600 465 L600 610 L585 760 Q580 790 610 795 Q640 800 645 765 L650 625 L655 765 Q660 800 690 795 Q720 790 715 760 L700 610 L700 465 L730 594 Q740 628 765 625 Q795 620 790 585 L770 445 Q760 365 710 332Z"/>
+    <path d="M590 355 Q535 360 505 430 L465 540 Q452 575 480 585 Q505 595 520 560 L568 460" fill="none" stroke-linecap="round"/>
+    <path d="M710 355 Q765 360 795 430 L835 540 Q848 575 820 585 Q795 595 780 560 L732 460" fill="none" stroke-linecap="round"/>
+  </g>
+  <g fill="#d5e6e0" stroke="#63877b" stroke-width="2">
+    <path d="M608 225 q-15 -25 5 -35 q20 -10 34 8 q10 20 -6 38 q-16 15 -33 -11"/>
+    <ellipse cx="615" cy="245" rx="14" ry="8"/><ellipse cx="665" cy="245" rx="14" ry="8"/>
+    <path d="M635 390 q-36 10 -34 55 q0 44 28 55 q24 -10 25 -46 q0 -46 -19 -64"/>
+    <path d="M645 390 q36 10 34 55 q0 44 -28 55 q-24 -10 -25 -46 q0 -46 19 -64"/>
+    <path d="M640 485 q-24 -30 -48 -6 q-18 22 5 43 l43 35 l43 -35 q23 -21 5 -43 q-24 -24 -48 6Z"/>
+  </g>
+  <g stroke="#6f8d82" stroke-width="3" fill="none">
+    <path d="M575 245 H385 L320 215"/><path d="M707 245 H885 L945 215"/>
+    <path d="M600 425 H390 L325 410"/><path d="M680 425 H885 L950 410"/>
+    <path d="M640 520 H900 L955 540"/><path d="M475 565 H340 L280 615"/><path d="M810 565 H930 L995 615"/>
+    <path d="M612 750 H390 L335 755"/><path d="M670 750 H890 L945 755"/>
+  </g>
+  <g font-family="Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <rect x="95" y="170" width="245" height="80" rx="14" fill="#eef5f1" stroke="#c7d8ce"/>
+    <text x="217" y="205" font-size="24" fill="#284f43">دماغ</text><text x="217" y="232" font-size="17" fill="#53685c">سوچ اور نظم کے کئی افعال</text>
+    <rect x="940" y="170" width="245" height="80" rx="14" fill="#eef5f1" stroke="#c7d8ce"/>
+    <text x="1062" y="205" font-size="24" fill="#284f43">آنکھیں اور کان</text><text x="1062" y="232" font-size="17" fill="#53685c">دیکھنا اور سننا</text>
+    <rect x="95" y="370" width="245" height="80" rx="14" fill="#eef5f1" stroke="#c7d8ce"/>
+    <text x="217" y="405" font-size="24" fill="#284f43">پھیپھڑے</text><text x="217" y="432" font-size="17" fill="#53685c">سانس کے عمل میں حصہ</text>
+    <rect x="940" y="370" width="245" height="80" rx="14" fill="#eef5f1" stroke="#c7d8ce"/>
+    <text x="1062" y="405" font-size="24" fill="#284f43">جسمانی حرکت</text><text x="1062" y="432" font-size="17" fill="#53685c">عضلات، ہڈیاں اور اعصاب</text>
+    <rect x="940" y="500" width="245" height="80" rx="14" fill="#f7f3e9" stroke="#ddd4bd"/>
+    <text x="1062" y="535" font-size="24" fill="#665637">دل</text><text x="1062" y="562" font-size="17" fill="#75664a">خون کی گردش میں کردار</text>
+    <rect x="95" y="575" width="245" height="80" rx="14" fill="#eef5f1" stroke="#c7d8ce"/>
+    <text x="217" y="610" font-size="24" fill="#284f43">ہاتھ</text><text x="217" y="637" font-size="17" fill="#53685c">کام، لمس اور مدد</text>
+    <rect x="940" y="715" width="245" height="80" rx="14" fill="#eef5f1" stroke="#c7d8ce"/>
+    <text x="1062" y="750" font-size="24" fill="#284f43">پاؤں</text><text x="1062" y="777" font-size="17" fill="#53685c">چلنے اور توازن میں حصہ</text>
+    <rect x="95" y="715" width="245" height="80" rx="14" fill="#f7f3e9" stroke="#ddd4bd"/>
+    <text x="217" y="750" font-size="24" fill="#665637">سانس</text><text x="217" y="777" font-size="17" fill="#75664a">زندگی کا ضروری عمل</text>
+  </g>
+  <rect x="385" y="825" width="510" height="32" rx="10" fill="#f8eee8" stroke="#e2c8b8"/>
+  <text x="640" y="848" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="16" fill="#774a38">ضمیر اور روح کو جسم کے کسی حصے پر نشان زد نہ کریں۔</text>
+</svg>
