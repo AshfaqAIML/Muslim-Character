@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 14
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Expanded preliminary Urdu-first manuscript and teacher key committed; scholarly, educational and editorial review pending.
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Expanded preliminary draft — not reviewed or approved.** The Urdu-first learner manuscript, teacher answer key, preliminary source register and two SVG visuals are committed. Specialist scholarly review, source collation, educational review, editorial review and publication clearance remain pending. No religious quotation has been inserted without verification.
 
 ## Chapter Purpose
 
@@ -44,6 +44,8 @@ By the end of this chapter, learners should be able to:
 1. Concordist over-claims from some Muslim apologists
 2. Cherry-picked history from some critics
 3. The verification-standards double application
+
+**Editorial anomaly:** Topic 03 duplicates Topic 02 word-for-word in the controlling outline. The manuscript therefore treats Topic 02 as identifying and explaining the weaknesses, and Topic 03 as a second-level applied audit and correction exercise, without claiming new official curriculum scope. Curriculum-owner confirmation of the intended Topic 03 wording remains pending.
 
 ### Topic 04 — Intellectual honesty modelled
 
@@ -95,16 +97,19 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Expanded preliminary Urdu-first draft committed; final review pending
+- Teacher answer key: 20 model answers aligned to 20 learner questions
+- Source collation: 19 preliminary source leads; all marked UNVERIFIED
+- Visual resources: Two original SVG source files present, XML validated, rendered at 1400 px and visually inspected
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
 - Educational, editorial and safeguarding review required; specialist scholarly review recommended for the subject matter.
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
+- The Topic 02/03 duplication is a recorded curriculum anomaly; do not treat the manuscript's applied Topic 03 structure as formal approval of a revised catalogue.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
