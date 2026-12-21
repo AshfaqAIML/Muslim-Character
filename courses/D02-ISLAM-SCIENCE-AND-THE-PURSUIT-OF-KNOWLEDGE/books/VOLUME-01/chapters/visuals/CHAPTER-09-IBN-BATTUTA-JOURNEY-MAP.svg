@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="850" viewBox="0 0 1300 850" role="img" aria-labelledby="title desc">
+<title id="title">Ibn Battuta's journey: a schematic learning map</title>
+<desc id="desc">A schematic, non-scale map showing the broad route described in Ibn Battuta's Rihla from Tangier across North Africa to Egypt and the Hijaz, then through Iraq and Persia toward Central Asia and India, with later reported journeys through the Indian Ocean, Southeast Asia and China. A dotted line marks details that require source verification.</desc>
+<rect width="1300" height="850" fill="#f6f4ec"/>
+<text x="650" y="55" text-anchor="middle" font-family="sans-serif" font-size="36" font-weight="700" fill="#233849">ابن بطوطہ کے سفر: ایک تعلیمی نقشہ</text>
+<text x="650" y="94" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#5b6d72">Ibn Battuta's journeys · schematic route, not to scale</text>
+<rect x="65" y="135" width="1170" height="565" rx="22" fill="#e7efeb" stroke="#8ba29b" stroke-width="2"/>
+<g fill="#d9c9a9" stroke="#9d927d" stroke-width="2">
+<path d="M150 275 L220 220 L335 220 L395 265 L365 330 L300 370 L205 350 L140 320 Z"/>
+<path d="M330 370 L390 340 L460 360 L475 430 L430 490 L370 465 L335 420 Z"/>
+<path d="M470 265 L555 235 L630 260 L665 320 L620 360 L540 350 L480 315 Z"/>
+<path d="M620 350 L705 330 L790 355 L820 410 L765 460 L680 440 L635 400 Z"/>
+<path d="M800 400 L900 365 L990 405 L1030 470 L975 520 L880 505 L820 455 Z"/>
+<path d="M1000 495 L1085 490 L1140 535 L1105 585 L1020 570 L985 530 Z"/>
+<path d="M590 455 L655 465 L680 540 L640 610 L585 585 L565 520 Z"/>
+<path d="M425 510 L480 525 L505 610 L465 650 L415 615 L400 560 Z"/>
+</g>
+<g font-family="sans-serif" font-size="17" fill="#596766">
+<text x="260" y="290" text-anchor="middle">شمالی افریقہ</text>
+<text x="395" y="395" text-anchor="middle">مصر</text>
+<text x="560" y="295" text-anchor="middle">شام / حجاز</text>
+<text x="715" y="390" text-anchor="middle">عراق و ایران</text>
+<text x="915" y="430" text-anchor="middle">وسطی ایشیا</text>
+<text x="1050" y="530" text-anchor="middle">چین و مشرقی ایشیا</text>
+<text x="625" y="560" text-anchor="middle">برصغیر</text>
+<text x="450" y="580" text-anchor="middle">مغربی افریقہ</text>
+<text x="100" y="670" font-size="15">بحیرۂ روم</text>
+<text x="805" y="660" font-size="15">بحرِ ہند</text>
+</g>
+<g fill="none" stroke="#2e7180" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M185 300 Q270 280 375 385 Q465 330 555 300 Q620 360 710 390 Q770 380 900 435 Q820 500 630 550"/>
+<path d="M630 550 Q685 600 750 625 Q825 655 900 615"/>
+</g>
+<path d="M900 615 Q980 630 1050 540" fill="none" stroke="#bd7a37" stroke-width="6" stroke-dasharray="12 12" stroke-linecap="round"/>
+<g fill="#fff" stroke="#2e7180" stroke-width="4">
+<circle cx="185" cy="300" r="10"/><circle cx="375" cy="385" r="10"/><circle cx="555" cy="300" r="10"/><circle cx="710" cy="390" r="10"/><circle cx="900" cy="435" r="10"/><circle cx="630" cy="550" r="10"/><circle cx="750" cy="625" r="10"/><circle cx="900" cy="615" r="10"/>
+</g>
+<g font-family="sans-serif" font-size="18" font-weight="700" fill="#233849">
+<text x="180" y="270">طنجہ</text><text x="375" y="420">قاہرہ</text><text x="550" y="270">مکہ و مدینہ</text><text x="710" y="425">بغداد</text><text x="900" y="405">وسطی ایشیا</text><text x="630" y="585">دہلی</text><text x="740" y="655">مالدیپ / سری لنکا</text><text x="900" y="590">سُمطرہ</text>
+</g>
+<g transform="translate(90 160)" font-family="sans-serif">
+<rect width="300" height="82" rx="12" fill="#fff" stroke="#8ba29b"/>
+<path d="M20 28 H90" stroke="#2e7180" stroke-width="6" stroke-linecap="round"/>
+<text x="110" y="34" font-size="17" fill="#233849">رحلہ میں بیان کردہ عمومی مراحل</text>
+<path d="M20 58 H90" stroke="#bd7a37" stroke-width="6" stroke-dasharray="10 10"/>
+<text x="110" y="64" font-size="17" fill="#233849">تفصیل کی مزید جانچ ضروری</text>
+</g>
+<rect x="65" y="730" width="1170" height="76" rx="16" fill="#eee7d8"/>
+<text x="650" y="762" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#233849">یہ نقشہ راستوں کا خاکہ ہے، پیمانے کے مطابق جغرافیائی نقشہ نہیں۔</text>
+<text x="650" y="790" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#5b6d72">Ibn Battuta's account is textually mediated; route details, especially later legs, must be checked against specialist sources.</text>
+</svg>
