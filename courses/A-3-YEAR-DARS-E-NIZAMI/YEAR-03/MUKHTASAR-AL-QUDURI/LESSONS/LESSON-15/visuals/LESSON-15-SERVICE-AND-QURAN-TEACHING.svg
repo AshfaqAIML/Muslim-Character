@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">Service and Qur'an teaching named as mahr</title>
+  <desc id="desc">A teaching diagram of two cases in the text: one year's service by a free husband or teaching Qur'an named as mahr; in each case the woman is entitled to mahr al-mithl in the Hanafi passage. A historically enslaved man case is shown separately as historical law.</desc>
+  <defs><style>
+    .bg{fill:#f5f3ee}.head{fill:#163b3a}.ht{font:700 29px sans-serif;fill:#fff}.hs{font:18px sans-serif;fill:#e8eee9}
+    .card{fill:#fff;stroke:#d7d0c3;stroke-width:2}.green{fill:#eef4f1;stroke:#6c9488;stroke-width:2}.gold{fill:#f8f0e2;stroke:#c49a58;stroke-width:2}.muted{font:15px sans-serif;fill:#65553c}
+    .t{font:700 21px sans-serif;fill:#173f3d}.s{font:17px sans-serif;fill:#435652}.line{stroke:#759389;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  </style></defs>
+  <rect class="bg" width="1200" height="780"/>
+  <rect class="head" x="28" y="24" width="1144" height="108" rx="18"/>
+  <text class="ht" x="600" y="68" text-anchor="middle">الخِدْمَةُ وَتَعْلِيمُ القُرْآنِ · SERVICE & TEACHING</text>
+  <text class="hs" x="600" y="104" text-anchor="middle">Cases named in Mukhtaṣar al-Qudūrī</text>
+
+  <rect class="card" x="330" y="158" width="540" height="84" rx="14"/>
+  <text class="t" x="600" y="193" text-anchor="middle">مہر کے طور پر منفعت نامزد کرنا</text>
+  <text class="s" x="600" y="221" text-anchor="middle">Naming a service or teaching benefit as mahr</text>
+
+  <path class="line" d="M600 242 V274 H310 V305 M600 274 H890 V305"/>
+  <rect class="green" x="70" y="305" width="480" height="156" rx="14"/>
+  <text class="t" x="310" y="347" text-anchor="middle">ایک سال کی خدمت</text>
+  <text class="s" x="310" y="386" text-anchor="middle">A free man's service to the woman</text>
+  <text class="s" x="310" y="422" text-anchor="middle">for one year</text>
+
+  <rect class="green" x="650" y="305" width="480" height="156" rx="14"/>
+  <text class="t" x="890" y="347" text-anchor="middle">تعلیمِ قرآن</text>
+  <text class="s" x="890" y="386" text-anchor="middle">Teaching the Qur'an to the woman</text>
+  <text class="s" x="890" y="422" text-anchor="middle">as the named mahr</text>
+
+  <path class="line" d="M310 461 V500 H600 V527 M890 461 V500 H600"/>
+  <rect class="gold" x="230" y="535" width="740" height="90" rx="14"/>
+  <text class="t" x="600" y="572" text-anchor="middle">قدوری کے مطابق: عورت کا مہرِ مثل</text>
+  <text class="s" x="600" y="602" text-anchor="middle">The woman remains entitled to mahr al-mithl.</text>
+
+  <rect class="card" x="120" y="658" width="960" height="80" rx="14"/>
+  <text class="t" x="600" y="691" text-anchor="middle">تاریخی الگ صورت</text>
+  <text class="s" x="600" y="720" text-anchor="middle">The next sentence concerns an enslaved man under the historical slavery system; not contemporary guidance.</text>
+  <text class="muted" x="600" y="767" text-anchor="middle">The named service/teaching does not erase the woman's separate mahr right in this text.</text>
+</svg>

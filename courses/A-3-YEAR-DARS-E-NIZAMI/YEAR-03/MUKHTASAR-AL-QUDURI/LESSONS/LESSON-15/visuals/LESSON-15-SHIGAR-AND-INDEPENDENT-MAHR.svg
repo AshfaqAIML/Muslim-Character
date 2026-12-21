@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">Shighar and each woman's independent mahr</title>
+  <desc id="desc">A teaching diagram: shighar exchanges one marriage contract for another without an independent dowry. The hadith prohibits it; Quduri's Hanafi passage records both contracts as valid and assigns a separate mahr al-mithl to each woman.</desc>
+  <defs><style>
+    .bg{fill:#f5f3ee}.head{fill:#163b3a}.ht{font:700 30px sans-serif;fill:#fff}.hs{font:18px sans-serif;fill:#e8eee9}
+    .card{fill:#fff;stroke:#d7d0c3;stroke-width:2}.red{fill:#f8ece8;stroke:#bd8975;stroke-width:2}.green{fill:#eef4f1;stroke:#6c9488;stroke-width:2}.gold{fill:#f8f0e2;stroke:#c49a58;stroke-width:2}
+    .t{font:700 22px sans-serif;fill:#173f3d}.s{font:18px sans-serif;fill:#435652}.small{font:15px sans-serif;fill:#65553c}.line{stroke:#759389;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  </style></defs>
+  <rect class="bg" width="1200" height="780"/>
+  <rect class="head" x="28" y="24" width="1144" height="108" rx="18"/>
+  <text class="ht" x="600" y="68" text-anchor="middle">نِكَاحُ الشِّغَار · SHIGHAR</text>
+  <text class="hs" x="600" y="104" text-anchor="middle">The exchange-condition and the separate rights of both women</text>
+
+  <rect class="card" x="330" y="158" width="540" height="94" rx="14"/>
+  <text class="t" x="600" y="198" text-anchor="middle">ایک نکاح دوسرے کا عوض بنے</text>
+  <text class="s" x="600" y="229" text-anchor="middle">One marriage contract is made the consideration for the other</text>
+
+  <path class="line" d="M600 252 V282"/>
+  <rect class="red" x="145" y="290" width="910" height="108" rx="14"/>
+  <text class="t" x="600" y="331" text-anchor="middle">حدیث: نکاحِ شغار سے ممانعت</text>
+  <text class="s" x="600" y="364" text-anchor="middle">Sahih Muslim 1415a · Sunan Abi Dawud 2074</text>
+
+  <path class="line" d="M600 398 V430"/>
+  <rect class="gold" x="145" y="438" width="910" height="115" rx="14"/>
+  <text class="t" x="600" y="479" text-anchor="middle">مختصر القدوری کا حنفی بیان</text>
+  <text class="s" x="600" y="514" text-anchor="middle">Both contracts are stated as valid; this is not an endorsement of the prohibited exchange-condition.</text>
+
+  <path class="line" d="M600 553 V586 H320 V612 M600 586 H880 V612"/>
+  <rect class="green" x="70" y="612" width="500" height="104" rx="14"/>
+  <text class="t" x="320" y="653" text-anchor="middle">عورت اوّل</text>
+  <text class="s" x="320" y="688" text-anchor="middle">Her own independent mahr al-mithl</text>
+  <rect class="green" x="630" y="612" width="500" height="104" rx="14"/>
+  <text class="t" x="880" y="653" text-anchor="middle">عورت دوم</text>
+  <text class="s" x="880" y="688" text-anchor="middle">Her own independent mahr al-mithl</text>
+
+  <text class="small" x="600" y="757" text-anchor="middle">Neither woman is a payment or substitute for the other. Historical Hanafi text map only.</text>
+</svg>
