@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">دعوے کے مطابق ماخذ کی جانچ</title>
+  <desc id="desc">An accessible blank worksheet for learners to identify a claim, classify its domain, choose a suitable source, check the source, consider contrary evidence and state a calibrated confidence level.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfcfd}.panel{fill:#fff;stroke:#51677d;stroke-width:2}.head{fill:#e8eef5;stroke:#51677d;stroke-width:2}
+      .h{font-family:"Noto Naskh Arabic",serif;font-size:31px;font-weight:700;fill:#102a43}
+      .t{font-family:"Noto Naskh Arabic",serif;font-size:23px;fill:#243b53}
+      .small{font-family:"Noto Naskh Arabic",serif;font-size:19px;fill:#486581}
+      .rule{stroke:#b8c7d6;stroke-width:2}
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1400" height="900" rx="24"/>
+  <text x="700" y="60" class="h" text-anchor="middle" direction="rtl">دعوے کے مطابق ماخذ کی جانچ — طالب علم کی ورک شیٹ</text>
+  <text x="700" y="98" class="small" text-anchor="middle" direction="rtl">کسی ایک ماخذ کو ہر حال میں سب سے اعلیٰ نہ سمجھیں؛ سوال کے مطابق موزوں ذریعہ منتخب کریں۔</text>
+
+  <rect class="panel" x="80" y="135" width="1240" height="95" rx="16"/>
+  <text x="1260" y="174" class="t" text-anchor="end" direction="rtl">دعویٰ کیا ہے؟</text>
+  <line class="rule" x1="120" y1="203" x2="1280" y2="203"/>
+
+  <rect class="panel" x="80" y="250" width="1240" height="90" rx="16"/>
+  <text x="1260" y="288" class="t" text-anchor="end" direction="rtl">یہ کس نوعیت کا دعویٰ ہے؟</text>
+  <text x="1260" y="320" class="small" text-anchor="end" direction="rtl">تجرباتی · تاریخی · ریاضیاتی · دینی · اخلاقی · شخصی · دیگر</text>
+
+  <rect class="panel" x="80" y="360" width="1240" height="105" rx="16"/>
+  <text x="1260" y="401" class="t" text-anchor="end" direction="rtl">اس کے لیے کون سا ماخذ یا طریقہ موزوں ہے؟</text>
+  <text x="1260" y="438" class="small" text-anchor="end" direction="rtl">مشاہدہ · اصل دستاویز · تجربہ · ماہر · معتبر روایت · استدلال · متعلقہ نص</text>
+
+  <rect class="panel" x="80" y="485" width="600" height="150" rx="16"/>
+  <text x="620" y="528" class="t" text-anchor="end" direction="rtl">ماخذ کی جانچ</text>
+  <text x="620" y="565" class="small" text-anchor="end" direction="rtl">اہلیت؟ اصل تک رسائی؟ دیانت؟ تاریخ و سیاق؟</text>
+  <line class="rule" x1="120" y1="600" x2="620" y2="600"/>
+
+  <rect class="panel" x="720" y="485" width="600" height="150" rx="16"/>
+  <text x="1260" y="528" class="t" text-anchor="end" direction="rtl">مخالف یا متبادل شہادت</text>
+  <text x="1260" y="565" class="small" text-anchor="end" direction="rtl">کون سی نئی معلومات نتیجہ بدل سکتی ہے؟</text>
+  <line class="rule" x1="760" y1="600" x2="1260" y2="600"/>
+
+  <rect class="head" x="80" y="655" width="1240" height="75" rx="16"/>
+  <text x="1260" y="702" class="t" text-anchor="end" direction="rtl">میرا اعتماد: مضبوط بنیاد · غالب امکان · ابتدائی رائے · معلومات ناکافی</text>
+
+  <rect class="panel" x="80" y="750" width="1240" height="95" rx="16"/>
+  <text x="1260" y="788" class="t" text-anchor="end" direction="rtl">میرا ذمہ دارانہ نتیجہ</text>
+  <line class="rule" x1="120" y1="820" x2="1280" y2="820"/>
+</svg>
