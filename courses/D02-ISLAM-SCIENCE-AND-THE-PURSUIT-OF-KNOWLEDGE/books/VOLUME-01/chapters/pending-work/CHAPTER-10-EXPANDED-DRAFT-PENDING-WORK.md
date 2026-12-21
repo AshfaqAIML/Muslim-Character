@@ -58,12 +58,12 @@
 
 ## Accessibility and visual QA
 
-- Validate both SVGs for XML well-formedness, title/description, RTL Urdu, font fallback, contrast and visible labels.
-- Render both SVGs with Inkscape or equivalent and inspect all nodes, arrows, connectors, captions and footers.
-- Confirm the Tusi diagram shows Hülegü as patron, not teacher; institutions as nodes, not individuals; and unknown links as uncertain.
-- Confirm the patronage diagram distinguishes waqf, royal support and private contributions.
-- Test standard size, enlarged zoom, browser-native rendering and grayscale legibility.
-- Check platform captions and alternative descriptions; no meaning should depend on colour alone.
+- Both final SVG sources parsed successfully with Python's XML parser and contain title/description metadata, right-to-left Urdu text and font fallbacks.
+- Both final SVGs were rendered with Inkscape at 1400 × 1000 and visually inspected at standard size.
+- Scholarly-network map explicitly separates travel/institutional stages from patronage; it places Hülegü Khan as Maragha's political patron, not Tusi's teacher. The Tusi label was shortened after visual review to fit the Maragha node.
+- Patronage explainer distinguishes waqf, court/royal patronage and private/family support, then maps possible resources to learning and research activities and closes with transparency/accountability/academic freedom.
+- Final renders were inspected for legibility, connector placement, spacing and visible cautions. No clipping or overlap remained in the final standard-size render.
+- Enlarged zoom, browser-native rendering, grayscale testing and learning-platform caption/alt-text integration remain open.
 
 ## Research and ethical boundaries
 
@@ -79,8 +79,8 @@
 - Learner manuscript: Expanded Urdu draft prepared; primary-text/folio citation work pending.
 - Teacher answer key: Expanded; specialist validation pending.
 - Source register: 14 initial claims plus 9 institutional research notes; page-level verification pending.
-- Scholarly-network map SVG: New original draft; rendering and visual QA pending.
-- Patronage and learning ecosystem SVG: New original draft; rendering and visual QA pending.
+- Scholarly-network map SVG: New original, rendered and standard-size visual inspection complete; enlarged/browser/grayscale checks pending.
+- Patronage and learning ecosystem SVG: New original, rendered and standard-size visual inspection complete; enlarged/browser/grayscale checks pending.
 - Scholarly review: Pending.
 - Educational review: Pending.
 - Urdu copy-editing: Pending.
