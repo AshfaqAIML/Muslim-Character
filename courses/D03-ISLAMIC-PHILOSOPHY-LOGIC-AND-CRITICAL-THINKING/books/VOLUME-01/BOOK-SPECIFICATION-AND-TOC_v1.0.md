@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Partial editorial working drafts.** Chapters 01–04 have unreviewed learner manuscripts in the proposed Volume I workspace. Each has a preliminary source register and instructor answer key; Chapters 02–04 each have two original SVG visuals. The remaining chapters are planned/authorised for sequential drafting. Nothing in this volume has been reviewed or approved by qualified scholars; religious quotations remain unverified until checked against selected editions.
+**Status: Partial editorial working drafts.** Chapters 01–05 have unreviewed learner manuscripts in the proposed Volume I workspace. Each has a preliminary source register and instructor answer key; Chapters 02–05 each have two original SVG visuals. The remaining chapters are planned/authorised for sequential drafting. Nothing in this volume has been reviewed or approved by qualified scholars; religious quotations remain unverified until checked against selected editions.
 
 ## Book Identity
 
