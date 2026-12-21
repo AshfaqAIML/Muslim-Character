@@ -620,7 +620,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 |---|---:|---|---:|---|
 | D01 — Islamic Worldview | 1 | No manuscript workspace found | 0 / planned | Planned |
 | D02 — Islam and Science | 2 | Chapters 01–06 initial packages: 6 manuscripts, 6 teacher keys, 6 source registers and 12 SVGs committed | 6 / 15 | Initial drafts; source collation and review pending |
-| D03 — Islamic Philosophy, Logic and Critical Thinking | 2 | Course architecture, two proposed volume specifications and 17 chapter outlines exist; Chapter 01–03 pre-drafting research/review dossiers committed; no manuscript | 0 / 17 manuscripts | Pre-drafting; D-06 specialist review, D-03/D-04 owner decisions and Chapter 02–03 outline discrepancies open |
+| D03 — Islamic Philosophy, Logic and Critical Thinking | 2 | Course architecture, two proposed volume specifications and 17 chapter outlines exist; Chapter 01–04 pre-drafting research/review dossiers committed; no manuscript | 0 / 17 manuscripts | Pre-drafting; D-06 specialist review, D-03/D-04 owner decisions and Chapter 02–03 outline discrepancies open |
 | D04 — Questions of Faith | 2 | No manuscript workspace found | 0 / planned | Planned |
 | D05 — Digital Muslim | 1 | No manuscript workspace found | 0 / planned | Planned |
 | D06 — Contemporary Islamic Ethics | 1 | No manuscript workspace found | 0 / planned | Planned |
