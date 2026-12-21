@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">تحقیقی سوال اور تجربہ ڈیزائن کرنے کی ورک شیٹ</title>
+<desc id="desc">طلبہ کے لیے خالی ورک شیٹ جس میں تحقیقی سوال، مفروضہ، پیش گوئی، آزاد اور تابع متغیر، کنٹرولز، سامان، طریقۂ کار، ڈیٹا، حدود اور حفاظتی احتیاطیں درج کرنے کی جگہ ہے۔</desc>
+<rect width="1200" height="850" rx="26" fill="#f7f8fc"/>
+<text x="600" y="58" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="34" font-weight="700" fill="#18233b">تحقیق ڈیزائن کرنے کی ورک شیٹ</text>
+<text x="80" y="105" font-family="Noto Sans, sans-serif" font-size="18" fill="#526078">نام: ____________________________    تاریخ: ____________________________</text>
+<g font-family="Noto Sans, sans-serif" fill="#18233b">
+<rect x="70" y="140" width="1060" height="95" rx="15" fill="#e5f1ff" stroke="#4b83bd" stroke-width="2"/><text x="100" y="178" font-size="22" font-weight="700">تحقیقی سوال</text><text x="100" y="211" font-size="17" fill="#526078">میں کس قابلِ تحقیق سوال کا جواب تلاش کر رہا/رہی ہوں؟</text>
+<rect x="70" y="255" width="510" height="105" rx="15" fill="#eee9ff" stroke="#8068b5" stroke-width="2"/><text x="100" y="293" font-size="22" font-weight="700">مفروضہ اور پیش گوئی</text><text x="100" y="326" font-size="17" fill="#526078">میرا اندازہ کیا ہے، اور کیوں؟</text>
+<rect x="620" y="255" width="510" height="105" rx="15" fill="#e6f5ed" stroke="#4c9872" stroke-width="2"/><text x="650" y="293" font-size="22" font-weight="700">متغیرات</text><text x="650" y="326" font-size="17" fill="#526078">آزاد: __________ تابع: __________</text>
+<rect x="70" y="380" width="510" height="105" rx="15" fill="#fff0e5" stroke="#c47b48" stroke-width="2"/><text x="100" y="418" font-size="22" font-weight="700">کنٹرولز اور سامان</text><text x="100" y="451" font-size="17" fill="#526078">کیا چیزیں یکساں رکھنی ہیں؟ کیا درکار ہے؟</text>
+<rect x="620" y="380" width="510" height="105" rx="15" fill="#e5f1ff" stroke="#4b83bd" stroke-width="2"/><text x="650" y="418" font-size="22" font-weight="700">طریقۂ کار</text><text x="650" y="451" font-size="17" fill="#526078">دوسرا شخص تحقیق کیسے دہرا سکے گا؟</text>
+<rect x="70" y="505" width="1060" height="105" rx="15" fill="#eee9ff" stroke="#8068b5" stroke-width="2"/><text x="100" y="543" font-size="22" font-weight="700">ڈیٹا اور نتائج</text><text x="100" y="576" font-size="17" fill="#526078">کیا ناپوں گا/گی؟ کون سی اکائی استعمال ہوگی؟ نتائج کیسے درج ہوں گے؟</text>
+<rect x="70" y="630" width="510" height="105" rx="15" fill="#e6f5ed" stroke="#4c9872" stroke-width="2"/><text x="100" y="668" font-size="22" font-weight="700">حدود اور غیر یقینی</text><text x="100" y="701" font-size="17" fill="#526078">کون سی غلطی یا متبادل وضاحت ممکن ہے؟</text>
+<rect x="620" y="630" width="510" height="105" rx="15" fill="#fff0e5" stroke="#c47b48" stroke-width="2"/><text x="650" y="668" font-size="22" font-weight="700">حفاظت اور دیانت</text><text x="650" y="701" font-size="17" fill="#526078">اجازت، نگرانی اور نتائج کی سچی رپورٹنگ؟</text>
+</g>
+<text x="600" y="790" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="17" fill="#526078">نتیجہ مفروضے کے خلاف ہو تب بھی تمام ڈیٹا درج کریں؛ تحقیق کا مقصد شواہد سمجھنا ہے۔</text>
+</svg>
