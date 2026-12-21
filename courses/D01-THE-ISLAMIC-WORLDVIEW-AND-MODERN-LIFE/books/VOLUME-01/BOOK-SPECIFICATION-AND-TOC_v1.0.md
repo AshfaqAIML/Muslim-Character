@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Architecture and TOC established; initial chapter packages committed. Chapter 01 now has an expanded Urdu-first educational draft.** Manuscripts remain unapproved drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open. No scholarly approval or publication clearance is implied.
 
 ## Book Identity
 
