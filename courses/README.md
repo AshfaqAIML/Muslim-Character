@@ -16,7 +16,7 @@ The programme contains five schools and 36 permanent parent courses. The core pl
 |---|---|---:|---|---|
 | A01 | Knowing Allah | 1 | Core textbook: Chapters 01–10/10 Urdu-first manuscripts, answer keys and preliminary source registers; Chapters 02–10 have two visuals each; YE-01 child edition: 12/12 drafts; all review pending | [A01 core](A01-KNOWING-ALLAH/README.md) · [YE-01](YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/README.md) |
 | A02 | Foundations of Iman | 1 | 12/12 chapters and answer keys drafted; review pending | [A02](A02-FOUNDATIONS-OF-IMAN/README.md) |
-| A03 | Understanding Islam | 1 | Chapters 1–10 Urdu first drafts, separate answer keys and original SVGs committed; 10/12. Next: Chapter 11. | [A03](A03-UNDERSTANDING-ISLAM/README.md) |
+| A03 | Understanding Islam | 1 | Chapters 1–11 Urdu first drafts, separate answer keys and original SVGs committed; 11/12. Next: Chapter 12. | [A03](A03-UNDERSTANDING-ISLAM/README.md) |
 | A04 | Qur'anic Sciences | 1 | Planning brief consolidated; architecture and 13 outlines ready; 0/13 chapter manuscripts | [A04](A04-THE-QURAN-REVELATION-RECITATION-AND-SCIENCES/README.md) |
 | A05 | Tafsir and Thematic Study | 3 | Volume I Chapters 01–04, Volume II Chapters 05–08 and Volume III Chapters 09–13 first editorial drafts, separate answer keys, source registers and 26 original SVGs committed; 13/13. | [A05](A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/README.md) |
 | A06 | Hadith and Sunnah | 2 | Volume I Chapters 01–06 and Volume II Chapters 07–14 first-draft sets complete; A06 total 14/14 manuscripts and separate keys, 28 original SVGs; source collation and review pending | [A06](A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/README.md) |
