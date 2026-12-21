@@ -102,14 +102,15 @@
 
 ## Current status
 
-- Learner manuscript: Expanded Urdu-first draft committed; final question placement and repository read-back pending.
-- Teacher answer key: Expanded with 22 model answers; read-back and answer-to-question alignment pending.
-- Source register: Expanded to 28 claim-level entries; all 28 remain UNVERIFIED.
-- Science engagement card: XML validated, rendered at 1400 px and visually inspected.
-- Controversial topic framework: XML validated, rendered at 1400 px and visually inspected.
+- Learner manuscript: Expanded Urdu-first draft committed and read-back verified (40,902 characters / 501 lines); 22 review questions are sequentially numbered 1–22.
+- Teacher answer key: Expanded and read-back verified; contains 22 sequential model answers matching the learner questions.
+- Source register: Expanded to 28 claim-level entries; all 28 are present and marked UNVERIFIED; read-back verified.
+- Science engagement card: XML validated, rendered at 1400 px, visually inspected and exact local Git blob hash matched the committed GitHub blob SHA.
+- Controversial topic framework: XML validated, rendered at 1400 px, visually inspected and exact local Git blob hash matched the committed GitHub blob SHA.
 - Chapter outline: Status updated; duplicate-topic issue documented and awaiting curriculum-owner confirmation.
-- Consolidated D02 outline: Chapter 13 status updated.
-- Pending-work tracker: Created.
+- Consolidated D02 outline: Chapter 13 status updated and read-back verified.
+- Repository verification: Six chapter deliverables and both updated outlines were fetched from main. Required headings and content markers passed; question numbering and answer count match; all 28 source entries remain UNVERIFIED; SVG title/description metadata, Urdu labels and closing tags passed.
+- Pending-work tracker: Created, updated and read-back verified.
 - Scientific specialist review: Pending.
 - Religious/theological specialist review: Pending.
 - Urdu copy-editing: Pending.
@@ -120,4 +121,4 @@
 
 ## Required next action
 
-Read back all six chapter deliverables and the two updated outline documents from the main branch. Verify that the learner's 22 questions are sequential, the teacher key contains 22 corresponding answers, all 28 source entries remain UNVERIFIED, and both SVG files retain title/description metadata and XML integrity. Then route the chapter for scientific, religious, educational, Urdu editorial and accessibility review.
+Route the expanded chapter for scientific peer review, qualified Sunni Hanafi/Ahl-e-Sunnat theological review, educational and safeguarding review, professional Urdu copy-editing and expanded accessibility testing. Resolve the duplicated Topic 02/Topic 03 outline wording with the curriculum owner before publication. Keep all 28 source entries UNVERIFIED until claim-to-source collation is complete.
