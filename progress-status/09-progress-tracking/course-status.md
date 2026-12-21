@@ -1,3 +1,17 @@
+### D02 — Chapter 03 initial editorial package — 21 December 2026
+
+## Chapter 03 production record — 21 December 2026
+
+Chapter 03 — *What Is Science?* (سائنس کیا ہے؟) — now has an initial five-file Urdu-first editorial package in the proposed Volume I workspace: learner manuscript, separate teacher answer key, preliminary source and verification register, Domains of Knowledge SVG and Science vs Scientism Card SVG. D02 now has **3/15 initial chapter packages, 3/15 preliminary source registers and 6/30 planned SVG visuals**.
+
+The package follows the approved three-topic outline: (1) what science is — testable questions about the natural world, methodological diversity and practical assumptions about order and intelligibility; (2) what science is not — not a complete philosophy of reality or an independent moral lawgiver, with a careful distinction between science and scientism; and (3) humble confidence — provisional trust in relevant expertise, recognition of scientific limits and a Muslim ethic of gratitude and responsible use of knowledge. The practical activity sorts fifteen questions across empirical science, philosophical/ethical reasoning and revelation/dini guidance, while allowing questions that require more than one discipline.
+
+**Conceptual qualifications:** the manuscript avoids presenting science as one rigid universal recipe. It distinguishes observations, experiments, models, hypotheses and evidence, and treats reproducibility, peer review and expert consensus as important but not infallible. Scientism is identified as a philosophical position, not as a synonym for science or for every scientist's view. The chapter does not imply that science is irrelevant to ethical questions; empirical evidence can inform ethical decisions, while values and normative reasoning are also required.
+
+**Religious and source qualifications:** Qur'anic research locators are 3:190–191, 10:101, 16:43, 17:36, 20:114, 29:20, 35:28 and 96:1–5. No Qur'anic Arabic text, Urdu translation or Hadith wording is quoted. No Hadith has been selected. All Qur'anic, tafsir, Islamic epistemology, philosophy-of-science and scientific-method entries remain **UNVERIFIED** pending selected printed editions, page-level collation and qualified specialist review. The chapter explicitly cautions against forcing modern scientific theories into Qur'anic interpretation.
+
+All Sunni Hanafi/Ahl-e-Sunnat scholarly, tafsir, philosophy-of-science, scientific-method, educational, Urdu/Arabic, editorial and accessibility review gates remain open. No scholarly, educational or publication approval is implied.
+
 ### C07 — Chapter 13 initial editorial package — 20 December 2026
 
 ## Chapter 13 production record — 20 December 2026
