@@ -1,3 +1,13 @@
+### A01 — Chapters 05–07 initial editorial packages — 21 December 2026
+
+Chapters 05–07 of the A01 core textbook now have initial Urdu-first learner manuscripts, separate teacher answer keys, preliminary source registers, chapter-specific pending-work checklists and two original SVG visuals per chapter. The new packages cover: Chapter 05 — Allah's Attributes: Knowledge, Power, Mercy and Wisdom; Chapter 06 — Signs of Allah in the Universe and Within Ourselves; and Chapter 07 — Why Were Human Beings Created? The three chapters preserve their controlling-outline boundaries and are linked from the A01 course, chapter, assessment, review and visual indexes.
+
+A01 core-textbook drafting progress is now **7/10 initial chapter manuscripts**. The separate YE-01 child edition remains **12/12** and is tracked independently. This is a drafting count only: all new source-register entries remain UNVERIFIED; printed Mushaf/Kanz-ul-Iman and tafsir collation, qualified Aqeedah/fiqh and relevant subject review, educational, Urdu/Arabic, safeguarding, accessibility and editorial review remain open. No scholarly approval, fatwa or publication clearance is implied.
+
+Chapter 05's key caution is to distinguish divine attributes from created qualities and not claim knowledge of the particular hidden wisdom behind every event. Chapter 06 keeps scientific explanation distinct from theological reflection and avoids unsupported scientific concordism. Chapter 07 distinguishes prescribed worship from wider ethical conduct, clarifies that good intention does not make an impermissible act permissible, and treats khalifah/amanah as an introductory responsibility theme requiring specialist interpretation.
+
+---
+
 ### A01 — Chapter 04 initial editorial package — 21 December 2026
 
 Chapter 04 — *Allah's Beautiful Names: Knowing Him Through His Names* (اللہ تعالیٰ کے اسمائے حسنیٰ: ان کے ناموں کے ذریعے معرفت) — now has an initial Urdu-first learner manuscript, separate teacher answer key, preliminary source register, pending-work checklist and two original SVG learning aids. A01 core-textbook progress is **4/10**; the separate YE-01 child edition remains 12/12 and is tracked independently.
@@ -571,7 +581,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 
 | Course | Planned volumes | Workspace / current content | Draft progress | Current stage |
 |---|---:|---|---:|---|
-| [A01 — Knowing Allah](../../courses/A01-KNOWING-ALLAH/README.md) | 1 | Core textbook Chapters 01–04 manuscripts, separate keys and preliminary source registers; Chapters 02–04 have two visuals each; separate YE-01 child edition has 12 drafts | 4 / 10 core chapters; YE-01 12 / 12 | Chapters 01–04 initial editorial drafts; source collation, Aqeedah review, Chapter 02 science review and educational review required |
+| [A01 — Knowing Allah](../../courses/A01-KNOWING-ALLAH/README.md) | 1 | Core textbook Chapters 01–07 manuscripts, separate keys and preliminary source registers; Chapters 02–07 have two visuals each; separate YE-01 child edition has 12 drafts | 7 / 10 core chapters; YE-01 12 / 12 | Chapters 01–07 initial editorial drafts; source collation, specialist Aqeedah/fiqh review, science review where relevant, educational, Urdu, safeguarding and accessibility review required |
 | [A02 — Foundations of Iman](../../courses/A02-FOUNDATIONS-OF-IMAN/README.md) | 1 | Dedicated A02 workspace | 12 / 12 | First drafts; review required |
 | [A03 — Understanding Islam](../../courses/A03-UNDERSTANDING-ISLAM/README.md) | 1 | Dedicated A03 workspace; Chapters 1–10 manuscripts, separate keys and original SVGs | 10 / 12 | Paused by owner; resume at Chapter 11; review required |
 | A04 — Qur'anic Sciences | 1 | No manuscript workspace found | 0 / planned | Planned |
