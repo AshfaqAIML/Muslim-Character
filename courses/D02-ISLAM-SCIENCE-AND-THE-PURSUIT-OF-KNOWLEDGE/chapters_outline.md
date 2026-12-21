@@ -1346,7 +1346,7 @@ Why it belongs here: the chapter carries its part's purpose — assess method hi
 - Volume assignment: Volume II — Scientific Method, Modern Discoveries and Contemporary Questions (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Scientific Method, Modern Discoveries and Contemporary Questions (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Expanded preliminary Urdu-first manuscript, 20-question learner assessment, 20-answer teacher key, 15-entry preliminary source register and two rendered SVGs committed to main; specialist reviews and publication clearance pending.
 
 **Educational purpose**
 
@@ -1414,9 +1414,9 @@ Why it belongs here: the chapter carries its part's purpose — assess method hi
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original, non-depicting SVG visuals committed for Chapter 15; XML-validated, rendered at 1400 px and visually inspected. Browser/platform accessibility checks remain pending.
 - Cross-references to preserve: E04 (Science in Muslim civilisation); forward link to D05 — The Digital Muslim and D06 — Contemporary Ethical Questions.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: expanded preliminary Urdu-first manuscript (40,924 characters at last update) and 20-question teacher key committed; 15 source leads recorded, all UNVERIFIED; two SVG visuals validated/rendered; source/page collation — Pending; religious, bioethics, research governance and AI ethics review — Pending; educational review — Pending; editorial review — Pending; publication — Not approved.
 
 ---
 
