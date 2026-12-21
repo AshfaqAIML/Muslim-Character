@@ -71,7 +71,8 @@
 - Existing source parsed successfully and was rendered with Inkscape at 1400 px.
 - Initial visual inspection identified connecting lines crossing the explanatory label.
 - Updated source now places an opaque background behind the note and explicitly describes lines as schematic connectors rather than directional arrows.
-- Re-render the corrected source at standard size and visually inspect it before marking visual QA complete.
+- Corrected source was re-rendered with Inkscape at 1400 px and visually inspected; the explanatory note is legible and no longer intersects the connecting lines.
+- The diagram is conceptual and the caption explicitly states that connectors are schematic, not a single directional pipeline.
 - Browser-native rendering, enlarged zoom, grayscale, contrast measurement and learning-platform caption/alt-text integration remain open.
 
 ### Contribution and evidence table
@@ -98,7 +99,7 @@
 - Learner manuscript: Expanded Urdu-first draft committed; primary-source and specialist review pending.
 - Teacher answer key: Expanded; teaching validation pending.
 - Source register: 23 claim-level entries plus supplementary research leads; every entry remains UNVERIFIED.
-- Multilingual transmission map: Corrected source committed; corrected render/read-back still required.
+- Multilingual transmission map: Corrected source committed, rendered at 1400 px and visually inspected; final GitHub read-back still required.
 - Contribution/evidence table: Existing asset retained; standard-size visual inspection complete.
 - Pending-work tracker: Created.
 - Scholarly review: Pending.
