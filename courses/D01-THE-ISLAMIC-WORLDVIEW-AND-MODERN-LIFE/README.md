@@ -50,6 +50,16 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–05 n
 - [Two gifts, one Giver diagram](books/VOLUME-01/chapters/visuals/CHAPTER-05-TWO-GIFTS-ONE-GIVER.svg)
 - [Reason and revelation response map](books/VOLUME-01/chapters/visuals/CHAPTER-05-REASON-AND-REVELATION-RESPONSE-MAP.svg)
 
+### Chapter 06 — Knowledge, Truth and Moral Responsibility
+
+**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Knowledge as Trust Diagram SVG and Verify Before Sharing Card SVG. Qur'anic locators 96:1–5, 68:1 and 82:10–12 remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. Modern concepts including post-truth, attention economics and expert consensus require academic source selection and review. Qualified Sunni Hanafi/Ahl-e-Sunnat review, printed-source collation, media/information-literacy, Urdu/Arabic, educational, editorial, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+
+- [Chapter 06 manuscript](books/VOLUME-01/chapters/CHAPTER-06-KNOWLEDGE-TRUTH-AND-MORAL-RESPONSIBILITY.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Knowledge as trust diagram](books/VOLUME-01/chapters/visuals/CHAPTER-06-KNOWLEDGE-AS-TRUST-DIAGRAM.svg)
+- [Verify before sharing card](books/VOLUME-01/chapters/visuals/CHAPTER-06-VERIFY-BEFORE-SHARING-CARD.svg)
+
 ## How to write a chapter here
 
 1. Read the course architecture for boundaries and the overlap register.
