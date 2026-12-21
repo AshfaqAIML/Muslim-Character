@@ -32,7 +32,9 @@ This D02 workspace contains the course architecture, volume specifications and c
 - **Chapter 09 — Geography, Chemistry and Technology:** initial five-file Urdu-first package committed; source collation and all review gates remain open.
 - **Chapter 10 — Muslim Scholars and Their Intellectual Networks:** initial five-file Urdu-first package committed; source collation and all review gates remain open.
 - **Chapter 11 — Translation, Preservation and Knowledge Exchange:** initial five-file Urdu-first package committed; source collation and all review gates remain open.
-- **Chapter 12 — The History of Scientific Method:** initial five-file Urdu-first package committed in Volume II; source collation and all review gates remain open.\n- **Chapters 13–15:** architecture and outlines only; no manuscripts yet.
+- **Chapter 12 — The History of Scientific Method:** initial five-file Urdu-first package committed in Volume II; source collation and all review gates remain open.
+- **Chapter 13 — Islam, Contemporary Science and Technology:** initial five-file Urdu-first package committed in Volume II; source collation and all review gates remain open.
+- **Chapters 14–15:** architecture and outlines only; no manuscripts yet.
 
 ## How to write a chapter here
 
