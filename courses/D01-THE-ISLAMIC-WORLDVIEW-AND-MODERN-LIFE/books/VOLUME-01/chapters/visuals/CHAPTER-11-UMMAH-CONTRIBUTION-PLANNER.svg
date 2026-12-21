@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">From a global concern to a local contribution</title>
+<desc id="desc">A five-step worksheet asks learners to identify a need, verify it, connect it locally, choose a safe action within their skills, and review the result.</desc>
+<rect width="1200" height="820" fill="#f7f5ef"/>
+<text x="600" y="68" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172b3a">FROM CONCERN TO CONTRIBUTION</text>
+<text x="600" y="108" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#405665">A practical planner for responsible Ummah service</text>
+<g font-family="Arial,sans-serif">
+<rect x="105" y="155" width="990" height="105" rx="18" fill="#e4eee9" stroke="#315b50" stroke-width="3"/>
+<text x="145" y="195" font-size="23" font-weight="700" fill="#21483e">1 · IDENTIFY A NEED</text>
+<text x="145" y="230" font-size="18" fill="#334955">What problem matters? Who is affected? ______________________________</text>
+<rect x="105" y="285" width="990" height="105" rx="18" fill="#dce8f1" stroke="#446b88" stroke-width="3"/>
+<text x="145" y="325" font-size="23" font-weight="700" fill="#244c68">2 · VERIFY THE INFORMATION</text>
+<text x="145" y="360" font-size="18" fill="#334955">Which reliable source confirms it? What remains uncertain? ______________</text>
+<rect x="105" y="415" width="990" height="105" rx="18" fill="#f5e8c9" stroke="#98733b" stroke-width="3"/>
+<text x="145" y="455" font-size="23" font-weight="700" fill="#684c20">3 · FIND A LOCAL CONNECTION</text>
+<text x="145" y="490" font-size="18" fill="#334955">Where can a small, useful response begin near me? _____________________</text>
+<rect x="105" y="545" width="990" height="105" rx="18" fill="#f2d9d3" stroke="#9a5748" stroke-width="3"/>
+<text x="145" y="585" font-size="23" font-weight="700" fill="#713e34">4 · PLAN A SAFE ACTION</text>
+<text x="145" y="620" font-size="18" fill="#334955">My skill · partner · time limit · consent and privacy checks: ______________</text>
+<rect x="105" y="675" width="990" height="105" rx="18" fill="#e9e3f2" stroke="#665187" stroke-width="3"/>
+<text x="145" y="715" font-size="23" font-weight="700" fill="#493866">5 · REVIEW AND IMPROVE</text>
+<text x="145" y="750" font-size="18" fill="#334955">What changed? What did I learn? What is the next responsible step? ______</text>
+</g>
+</svg>
