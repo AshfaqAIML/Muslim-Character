@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Partial editorial working drafts.** Chapters 01–05 have unreviewed learner manuscripts in the proposed Volume I workspace. Each has a preliminary source register and instructor answer key; Chapters 02–05 each have two original SVG visuals. The remaining chapters are planned/authorised for sequential drafting. Nothing in this volume has been reviewed or approved by qualified scholars; religious quotations remain unverified until checked against selected editions.
+**Status: Partial editorial working drafts.** Chapters 01–06 have unreviewed learner manuscripts in the proposed Volume I workspace. Each has a preliminary source register and instructor answer key. Chapters 02–05 each have two original SVG visuals. Chapter 06's two proposed visuals are deferred until its selected proof, terminology and theological framing receive specialist approval. Chapters 07–09 remain authorised for sequential drafting. Nothing in this volume has been reviewed or approved by qualified scholars; religious quotations remain unverified until checked against selected editions.
 
 ## Book Identity
 
@@ -78,3 +78,13 @@ This course plans 2 core volumes. The complete volume architecture is documented
 ## Volume Boundary Proposal
 
 The chapter-to-volume allocation above remains a **provisional editorial proposal** (decision D-03). The course-wide authorisation permits working drafts to be prepared in the proposed workspace while the curriculum owner reviews this allocation. Volume placement must not be presented as formally approved until D-03 is recorded.
+
+
+## Production snapshot — 22 December 2026
+
+- Learner manuscripts prepared: **6/9 chapters allocated provisionally to this volume** (Chapters 01–06).
+- Preliminary source registers: **6**.
+- Instructor answer keys: **6**.
+- Educational SVG assets: **8**, all currently assigned to Chapters 02–05.
+- Chapter 06's two planned visuals remain deferred pending specialist decisions; this is an intentional research-dossier restriction.
+- Manuscripts remain unreviewed working drafts. The volume allocation itself remains provisional under D-03.
