@@ -1,28 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">عالمی تصور کی عینک</title>
-<desc id="desc">ایک تعلیمی خاکہ جس میں حقیقت، علم اور قدر کے تین سوالات مرکزی عالمی تصور کو تشکیل دیتے اور فیصلوں پر اثر انداز ہوتے دکھائے گئے ہیں۔</desc>
-<rect width="1200" height="760" fill="#f7f5ef"/>
-<text x="600" y="66" text-anchor="middle" font-size="34" font-family="Noto Nastaliq Urdu, serif" fill="#172b3a">عالمی تصور: سوچنے کی عینک</text>
-<text x="600" y="108" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#425466">بنیادی مفروضے ہماری سمجھ اور فیصلوں کو متاثر کرتے ہیں</text>
-<rect x="390" y="155" width="420" height="110" rx="22" fill="#173f52"/>
-<text x="600" y="204" text-anchor="middle" font-size="29" font-family="Noto Nastaliq Urdu, serif" fill="#ffffff">عالمی تصور</text>
-<text x="600" y="238" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#e4edf0">Worldview</text>
-<path d="M600 265 V315 M600 315 H210 V350 M600 315 V350 M600 315 H990 V350" fill="none" stroke="#718899" stroke-width="4"/>
-<rect x="65" y="350" width="290" height="155" rx="18" fill="#e6efe9" stroke="#557b68" stroke-width="3"/>
-<text x="210" y="405" text-anchor="middle" font-size="30" font-family="Noto Nastaliq Urdu, serif" fill="#1c4936">حقیقت</text>
-<text x="210" y="444" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#1c4936">Reality</text>
-<text x="210" y="478" text-anchor="middle" font-size="16" font-family="Noto Nastaliq Urdu, serif" fill="#1c4936">کیا موجود ہے؟</text>
-<rect x="455" y="350" width="290" height="155" rx="18" fill="#e8edf6" stroke="#5d729b" stroke-width="3"/>
-<text x="600" y="405" text-anchor="middle" font-size="30" font-family="Noto Nastaliq Urdu, serif" fill="#293f68">علم</text>
-<text x="600" y="444" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#293f68">Knowledge</text>
-<text x="600" y="478" text-anchor="middle" font-size="16" font-family="Noto Nastaliq Urdu, serif" fill="#293f68">ہم کیسے جانتے ہیں؟</text>
-<rect x="845" y="350" width="290" height="155" rx="18" fill="#f5eadf" stroke="#a46d3d" stroke-width="3"/>
-<text x="990" y="405" text-anchor="middle" font-size="30" font-family="Noto Nastaliq Urdu, serif" fill="#70431e">قدر</text>
-<text x="990" y="444" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#70431e">Value</text>
-<text x="990" y="478" text-anchor="middle" font-size="16" font-family="Noto Nastaliq Urdu, serif" fill="#70431e">کیا اہم یا درست ہے؟</text>
-<path d="M210 505 V555 H600 M600 505 V555 M990 505 V555 H600 V590" fill="none" stroke="#718899" stroke-width="4"/>
-<rect x="365" y="590" width="470" height="100" rx="20" fill="#ffffff" stroke="#173f52" stroke-width="3"/>
-<text x="600" y="633" text-anchor="middle" font-size="27" font-family="Noto Nastaliq Urdu, serif" fill="#173f52">فیصلے اور طرزِ زندگی</text>
-<text x="600" y="665" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#425466">Choices · Priorities · Actions</text>
-<text x="600" y="730" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#52616b">تعلیمی خاکہ — اصطلاحات کو سمجھنے کے لیے، نہ کہ مکمل فلسفیانہ درجہ بندی</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1100" role="img" aria-labelledby="title desc">
+<title id="title">عالمی تصور: بنیادی سوالات اور زندگی سے تعلق</title>
+<desc id="desc">ایک غیر تصویری تعلیمی خاکہ۔ اوپر عالمی تصور کی وضاحت ہے، درمیان میں حقیقت، علم اور قدر کے تین بنیادی سوالات ہیں، اور نیچے انسان، مقصد، معاشرہ اور ماحول کے عملی پہلو اور روزمرہ فیصلوں سے تعلق دکھایا گیا ہے۔ بیرونی اثرات میں خاندان، ثقافت، تعلیم، روایت، میڈیا اور تجربہ شامل ہیں۔ یہ تدریسی خاکہ ہے، ہر علمی روایت کی لازمی یا مکمل درجہ بندی نہیں۔</desc>
+<rect width="1500" height="1100" fill="#fbfaf7"/>
+<text x="750" y="62" text-anchor="middle" font-size="42" font-family="Noto Nastaliq Urdu, serif" fill="#173f52">عالمی تصور: سوچنے کا بنیادی فریم ورک</text>
+<text x="750" y="108" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#52616b">Worldview · حقیقت، علم، قدر اور زندگی کے بارے میں باہم مربوط تصورات</text>
+<rect x="395" y="145" width="710" height="112" rx="24" fill="#173f52"/>
+<text x="750" y="192" text-anchor="middle" font-size="34" font-family="Noto Nastaliq Urdu, serif" fill="#ffffff">عالمی تصور</text>
+<text x="750" y="229" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#e8f0f3">Assumptions · Beliefs · Values · Interpretive habits</text>
+<path d="M750 257 V300 M750 300 H255 V335 M750 300 V335 M750 300 H1245 V335" fill="none" stroke="#718899" stroke-width="4"/>
+<rect x="70" y="335" width="370" height="200" rx="22" fill="#e6efe9" stroke="#557b68" stroke-width="3"/>
+<text x="255" y="390" text-anchor="middle" font-size="34" font-family="Noto Nastaliq Urdu, serif" fill="#1c4936">حقیقت</text>
+<text x="255" y="426" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#1c4936">REALITY</text>
+<text x="255" y="475" text-anchor="middle" font-size="22" font-family="Noto Nastaliq Urdu, serif" fill="#1c4936">کیا موجود ہے؟</text>
+<text x="255" y="508" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#385b49">Universe · Humanity · Existence</text>
+<rect x="565" y="335" width="370" height="200" rx="22" fill="#e8edf6" stroke="#5d729b" stroke-width="3"/>
+<text x="750" y="390" text-anchor="middle" font-size="34" font-family="Noto Nastaliq Urdu, serif" fill="#293f68">علم</text>
+<text x="750" y="426" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#293f68">KNOWLEDGE</text>
+<text x="750" y="475" text-anchor="middle" font-size="22" font-family="Noto Nastaliq Urdu, serif" fill="#293f68">ہم کیسے جانتے ہیں؟</text>
+<text x="750" y="508" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#41577d">Sources · Evidence · Reasoning</text>
+<rect x="1060" y="335" width="370" height="200" rx="22" fill="#f5eadf" stroke="#a46d3d" stroke-width="3"/>
+<text x="1245" y="390" text-anchor="middle" font-size="34" font-family="Noto Nastaliq Urdu, serif" fill="#70431e">قدر</text>
+<text x="1245" y="426" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#70431e">VALUE</text>
+<text x="1245" y="475" text-anchor="middle" font-size="22" font-family="Noto Nastaliq Urdu, serif" fill="#70431e">کیا اہم یا درست ہے؟</text>
+<text x="1245" y="508" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#84552d">Good · Justice · Responsibility</text>
+<path d="M255 535 V580 H750 M750 535 V580 M1245 535 V580 H750 V615" fill="none" stroke="#718899" stroke-width="4"/>
+<text x="750" y="610" text-anchor="middle" font-size="25" font-family="Noto Nastaliq Urdu, serif" fill="#173f52">یہ سوالات زندگی کے کئی پہلوؤں میں ظاہر ہوتے ہیں</text>
+<rect x="65" y="650" width="320" height="145" rx="18" fill="#ffffff" stroke="#8aa2ac" stroke-width="2"/>
+<text x="225" y="699" text-anchor="middle" font-size="27" font-family="Noto Nastaliq Urdu, serif" fill="#173f52">انسان اور شناخت</text>
+<text x="225" y="737" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#52616b">Human nature · Identity</text>
+<text x="225" y="770" text-anchor="middle" font-size="17" font-family="Noto Nastaliq Urdu, serif" fill="#52616b">میں کون ہوں؟</text>
+<rect x="410" y="650" width="320" height="145" rx="18" fill="#ffffff" stroke="#8aa2ac" stroke-width="2"/>
+<text x="570" y="699" text-anchor="middle" font-size="27" font-family="Noto Nastaliq Urdu, serif" fill="#173f52">مقصد اور معنی</text>
+<text x="570" y="737" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#52616b">Purpose · Meaning</text>
+<text x="570" y="770" text-anchor="middle" font-size="17" font-family="Noto Nastaliq Urdu, serif" fill="#52616b">زندگی کس لیے ہے؟</text>
+<rect x="755" y="650" width="320" height="145" rx="18" fill="#ffffff" stroke="#8aa2ac" stroke-width="2"/>
+<text x="915" y="699" text-anchor="middle" font-size="27" font-family="Noto Nastaliq Urdu, serif" fill="#173f52">معاشرہ اور تعلقات</text>
+<text x="915" y="737" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#52616b">Society · Relationships</text>
+<text x="915" y="770" text-anchor="middle" font-size="17" font-family="Noto Nastaliq Urdu, serif" fill="#52616b">ہم کیسے رہیں؟</text>
+<rect x="1100" y="650" width="335" height="145" rx="18" fill="#ffffff" stroke="#8aa2ac" stroke-width="2"/>
+<text x="1267" y="699" text-anchor="middle" font-size="27" font-family="Noto Nastaliq Urdu, serif" fill="#173f52">فطرت اور مستقبل</text>
+<text x="1267" y="737" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#52616b">Nature · Future</text>
+<text x="1267" y="770" text-anchor="middle" font-size="17" font-family="Noto Nastaliq Urdu, serif" fill="#52616b">ہماری ذمہ داری کیا ہے؟</text>
+<rect x="130" y="835" width="1240" height="110" rx="20" fill="#eaf0f2" stroke="#8ba0aa" stroke-width="2"/>
+<text x="750" y="880" text-anchor="middle" font-size="26" font-family="Noto Nastaliq Urdu, serif" fill="#173f52">تشکیل دینے والے ممکنہ اثرات</text>
+<text x="750" y="916" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#425466">Family · Language &amp; culture · Education · Religious &amp; social tradition · Friends · Media · Experience · Reflection</text>
+<rect x="270" y="970" width="960" height="78" rx="18" fill="#173f52"/>
+<text x="750" y="1018" text-anchor="middle" font-size="27" font-family="Noto Nastaliq Urdu, serif" fill="#ffffff">سمجھ → تحقیق → ترجیح → فیصلہ → عمل</text>
+<text x="750" y="1080" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#52616b">تعلیمی خاکہ — کسی ایک عالمی تصور کی مکمل یا لازمی درجہ بندی نہیں؛ حقیقت کو شواہد اور دلیل سے جانچنا ضروری ہے۔</text>
 </svg>
