@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 5
 - **Target Learner:** 14–25
-- **Chapter Status:** Initial five-file editorial package committed — 21 December 2026
+- **Chapter Status:** Expanded Urdu-first educational draft committed — review pending
 
-**Status: Initial editorial draft package committed — 21 December 2026.** Source collation and all qualified reviews remain pending. No scholarly approval or publication clearance is implied.
+**Status: Expanded Urdu-first educational draft package committed — 21 December 2026.** The learner manuscript, expanded teacher key, expanded preliminary source register, expanded-draft pending-work checklist and two redesigned original SVG visuals remain drafts. All sources are UNVERIFIED; no scholarly approval or publication clearance is implied.
 
 ## Chapter Purpose
 
@@ -38,6 +38,8 @@ By the end of this chapter, learners should be able to:
 1. Reason understanding revelation; revelation guiding reason
 2. The scholars' harmony method
 3. Where conflict appears: misreading either
+
+**Scope clarification:** The historical comparison is not a claim that either Muslim or European/Christian thought had one uniform position on faith and reason. The manuscript treats these histories as diverse and interconnected, and keeps detailed arguments for Prophethood within D03.
 
 ### Topic 03 — The accusation answered
 
@@ -89,8 +91,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Initial manuscript package: Committed — 21 December 2026
-- Source collation: Pending
+- Expanded learner manuscript and teaching package: Committed — 21 December 2026
+- Source collation: Pending — all final source entries remain UNVERIFIED
 - Scholarly review: Pending
 - Educational review: Pending
 - Editorial review: Pending
@@ -102,3 +104,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+## Expanded draft package record — 21 December 2026
+
+- [Expanded Urdu-first learner manuscript](../chapters/CHAPTER-05-THE-RELATIONSHIP-BETWEEN-REVELATION-AND-REASON.md)
+- [Expanded teacher answer key](../chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Expanded preliminary source and verification register](../chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Two gifts, one Giver diagram](../chapters/visuals/CHAPTER-05-TWO-GIFTS-ONE-GIVER.svg)
+- [Reason and revelation response map](../chapters/visuals/CHAPTER-05-REASON-AND-REVELATION-RESPONSE-MAP.svg)
+- [Expanded-draft pending-work checklist](../chapters/pending-work/CHAPTER-05-EXPANDED-DRAFT-PENDING-WORK.md)
+
+The expanded draft preserves the approved three-topic scope. It distinguishes reason as a human faculty from particular rational theories; revelation from human interpretation; unexamined inherited practice from qualified scholarly learning; and empirical science from every moral or metaphysical question. All final source entries remain UNVERIFIED. Printed-source collation, qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review, academic historical/philosophical review, Urdu/Arabic proofreading, educational, safeguarding, accessibility and editorial checks remain pending. No scholarly approval or publication clearance is implied.
