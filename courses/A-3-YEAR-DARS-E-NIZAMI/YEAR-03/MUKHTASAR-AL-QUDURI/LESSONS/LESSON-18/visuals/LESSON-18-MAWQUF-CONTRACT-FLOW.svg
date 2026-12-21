@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Suspended marriage contract: ratification or rejection</title>
+<desc id="desc">A flow chart showing the classical Hanafi ruling: a contract made without prior authorization is suspended where an authorized approver exists; ratification makes it effective, rejection makes it void.</desc>
+<defs><style>
+.bg{fill:#f7f7f4}.ink{fill:#172033}.muted{fill:#536176}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.blue{fill:#e8f0fb;stroke:#7d9cc5;stroke-width:2}.amber{fill:#fff1df;stroke:#ce9b5b;stroke-width:2}.red{fill:#fce8e6;stroke:#cf8580;stroke-width:2}.line{stroke:#64748b;stroke-width:3;fill:none}.small{font:20px Arial,sans-serif}.body{font:24px Arial,sans-serif}.head{font:bold 30px Arial,sans-serif}.title{font:bold 38px Arial,sans-serif}
+</style></defs>
+<rect class="bg" width="1200" height="760" rx="26"/>
+<text x="600" y="62" text-anchor="middle" class="title ink">Nikah Mawquf — suspended contract</text>
+<text x="600" y="102" text-anchor="middle" class="small muted">A classical Hanafi doctrine; not a general permission for non-consensual marriage</text>
+<rect x="260" y="142" width="680" height="122" rx="18" class="card"/>
+<text x="600" y="187" text-anchor="middle" class="head ink">Contract concluded without prior authority</text>
+<text x="600" y="228" text-anchor="middle" class="body muted">A legally competent approver must exist (له مجيز)</text>
+<path d="M600 264 V307 M600 307 H300 V350 M600 307 H900 V350" class="line"/>
+<rect x="75" y="350" width="450" height="172" rx="20" class="blue"/>
+<text x="300" y="396" text-anchor="middle" class="head ink">Ratification — إجازة</text>
+<text x="300" y="456" text-anchor="middle" class="title" fill="#24518a">Effective</text>
+<text x="300" y="492" text-anchor="middle" class="body ink">جاز / نافذ</text>
+<rect x="675" y="350" width="450" height="172" rx="20" class="red"/>
+<text x="900" y="396" text-anchor="middle" class="head ink">Rejection — رد</text>
+<text x="900" y="456" text-anchor="middle" class="title" fill="#9f3b36">Void</text>
+<text x="900" y="492" text-anchor="middle" class="body ink">بطل</text>
+<rect x="75" y="580" width="1050" height="108" rx="18" class="card"/>
+<text x="600" y="620" text-anchor="middle" class="body ink">Mawquf is neither immediately effective nor automatically void.</text>
+<text x="600" y="656" text-anchor="middle" class="small muted">Scope: the cited classical doctrine; not modern legal advice or blanket permission for coercion.</text>
+</svg>

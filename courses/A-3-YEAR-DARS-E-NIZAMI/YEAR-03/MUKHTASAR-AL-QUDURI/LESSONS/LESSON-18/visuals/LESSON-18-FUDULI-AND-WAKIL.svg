@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">Distinguishing fuduli and wakil in marriage</title>
+<desc id="desc">A diagram distinguishing an authorized agent from an unauthorized actor, with the Hanafi suspended-contract rule and the Shafii view attributed to the cited commentaries.</desc>
+<defs><style>
+.bg{fill:#f7f7f4}.ink{fill:#172033}.muted{fill:#536176}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.blue{fill:#e8f0fb;stroke:#7d9cc5;stroke-width:2}.amber{fill:#fff1df;stroke:#ce9b5b;stroke-width:2}.red{fill:#fce8e6;stroke:#cf8580;stroke-width:2}.line{stroke:#64748b;stroke-width:3;fill:none}.small{font:19px Arial,sans-serif}.body{font:23px Arial,sans-serif}.head{font:bold 28px Arial,sans-serif}.title{font:bold 36px Arial,sans-serif}
+</style></defs>
+<rect class="bg" width="1200" height="820" rx="26"/>
+<text x="600" y="60" text-anchor="middle" class="title ink">Wakil and Fuduli — two different roles</text>
+<text x="600" y="100" text-anchor="middle" class="small muted">The distinction is explained in al-Binayah and al-Hidayah</text>
+<rect x="65" y="140" width="510" height="178" rx="18" class="blue"/>
+<text x="320" y="184" text-anchor="middle" class="head ink">Wakil — authorized agent</text>
+<text x="320" y="230" text-anchor="middle" class="body ink">Prior permission or authority</text>
+<text x="320" y="270" text-anchor="middle" class="small muted">Acts within the authority granted</text>
+<rect x="625" y="140" width="510" height="178" rx="18" class="amber"/>
+<text x="880" y="184" text-anchor="middle" class="head ink">Fuduli — unauthorized actor</text>
+<text x="880" y="230" text-anchor="middle" class="body ink">No prior authorization</text>
+<text x="880" y="270" text-anchor="middle" class="small muted">Acts on another person's behalf</text>
+<path d="M880 318 V365" class="line"/>
+<rect x="625" y="365" width="510" height="150" rx="18" class="card"/>
+<text x="880" y="410" text-anchor="middle" class="head ink">Hanafi explanation</text>
+<text x="880" y="454" text-anchor="middle" class="body ink">If a competent approver exists:</text>
+<text x="880" y="490" text-anchor="middle" class="small ink">contract remains suspended pending approval</text>
+<rect x="65" y="570" width="1070" height="160" rx="18" class="red"/>
+<text x="600" y="612" text-anchor="middle" class="head ink">Contrasting view attributed to Imam al-Shafi'i</text>
+<text x="600" y="658" text-anchor="middle" class="body ink">Unauthorized dispositions are invalid, rather than suspended for ratification.</text>
+<text x="600" y="700" text-anchor="middle" class="small muted">This is a limited comparison from the cited Hanafi commentaries, not a full survey of schools.</text>
+<text x="600" y="780" text-anchor="middle" class="small muted">A historical jurisprudential diagram; do not use it to decide any real marriage dispute.</text>
+</svg>
