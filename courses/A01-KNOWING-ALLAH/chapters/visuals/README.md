@@ -26,4 +26,8 @@ Non-depictive educational SVG resources for the A01 core textbook.
 - CHAPTER-09-MY-EFFORT-AND-ALLAHS-DECREE.svg
 - CHAPTER-09-WORRY-TO-ACTION-TO-TRUST.svg
 
+## Chapter 10 — Living With Awareness of Allah
+- CHAPTER-10-A01-COURSE-MAP.svg
+- CHAPTER-10-SEVEN-DAY-AWARENESS-PLAN.svg
+
 All visuals must remain non-depictive of Allah, Prophets, angels or the unseen. They are educational diagrams only. Arabic/Urdu text and RTL layout require visual QA in supported browsers and in final DOCX/PDF rendering. Source and rights details must be entered before publication.
