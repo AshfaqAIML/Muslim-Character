@@ -12,7 +12,7 @@ Legend: ✅ complete · 🔶 partial · — not applicable
 
 | Course | Course architecture | Book specifications | Chapter blueprints | Manuscript | Scholarly review | Educational review | Editorial review | Publication |
 |---|---|---|---|---|---|---|---|---|
-| A01 | ✅ | ✅ (1) | ✅ (10) | 7/10 initial editorial drafts | None | OPEN | OPEN | OPEN | OPEN |
+| A01 | ✅ | ✅ (1) | ✅ (10) | 8/10 initial editorial drafts | None | OPEN | OPEN | OPEN | OPEN |
 | A02 | ✅ (reconciliation) | ✅ (existing) | ✅ (existing manuscripts) | — | 12/12 first drafts | OPEN | OPEN | OPEN | OPEN |
 | A03 | ✅ (reconciliation) | ✅ (generated + owner workspace) | ✅ (generated; chapters 1–3 have manuscripts) | — | 3/12 first drafts | OPEN | OPEN | OPEN | OPEN |
 | A04 | ✅ | ✅ (1) | ✅ (13) | — | None | OPEN | OPEN | OPEN | OPEN |
