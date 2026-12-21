@@ -1,3 +1,15 @@
+### D02 — Chapter 07 initial editorial package — 21 December 2026
+
+## Chapter 07 production record — 21 December 2026
+
+Chapter 07 — *Medicine and Medical Institutions* (طب اور اسلامی تاریخ کے طبی ادارے) — now has an initial five-file Urdu-first editorial package committed: learner manuscript, separate teacher answer key, preliminary source and verification register, Physicians and Their Work SVG, and Bimaristan: Hospital Evolution SVG. D02 now has **7/15 initial chapter packages, 7/15 preliminary source registers and 14/30 planned SVG visuals**.
+
+The package introduces al-Razi, Ibn Sina and al-Zahrawi; the bimaristan as a historically varied institution for care and, in some settings, medical learning; physician oversight; public-health history; and ethical duties toward patients. It emphasizes the diverse intellectual settings in which medicine developed, including Greek, Syriac, Persian, Indian and other traditions, and the participation of scholars and practitioners from different religious backgrounds. It avoids treating historical hospitals as identical to modern hospitals, asserting a single uncontested origin for them, or equating medieval physician examinations with modern licensing systems. It does not present historical remedies as current medical advice.
+
+The preliminary register includes Peter E. Pormann's study of al-Razi and tenth-century Baghdad, the NCBI Bookshelf chapter on medical practice and hospitals, academic work on the medieval Islamic hospital, and further specialist research leads. These are starting points, not completed edition-level citations. Primary texts, selected editions, exact pages, translated quotations and contested chronology require collation and specialist verification.
+
+No Qur'anic or Hadith wording is quoted, and no Hadith is selected. Religious references remain research leads only. Medical history, hospital historiography, medical ethics, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain pending. All source entries are marked UNVERIFIED. This is an initial educational draft, not clinical guidance, a fatwa, scholarly approval or publication clearance.
+
 ### D02 — Chapter 06 initial editorial package — 21 December 2026
 
 ## Chapter 06 production record — 21 December 2026
