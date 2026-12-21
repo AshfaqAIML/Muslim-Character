@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D02
 
-This D02 workspace contains the course architecture, volume specifications and chapter outlines, plus initial Urdu-first editorial packages for Chapters 01–06. The manuscript is an unreviewed draft; its source register is preliminary and all leads remain UNVERIFIED. No scholarly approval or publication clearance is implied.
+This D02 workspace contains the course architecture, volume specifications and chapter outlines, plus initial Urdu-first editorial packages for Chapters 01–07. The manuscript is an unreviewed draft; its source register is preliminary and all leads remain UNVERIFIED. No scholarly approval or publication clearance is implied.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This D02 workspace contains the course architecture, volume specifications and c
 - Core textbook: *Islam and Science: Revelation, Investigation, Discovery and Human Knowledge*
 - Planned volumes: 2 · Planned chapters: 15
 - Target age: 14–25 · Prerequisites: A01, A04 and D01
-- Status: **Chapters 01–06 initial packages drafted (6/15); remaining chapters planned**
+- Status: **Chapters 01–07 initial packages drafted (7/15); remaining chapters planned**
 
 ## Chapter production status
 
@@ -25,7 +25,10 @@ This D02 workspace contains the course architecture, volume specifications and c
 - **Chapter 02 — Revelation, Reason and Observation:** initial five-file Urdu-first package committed (manuscript, teacher answer key, preliminary source register and two SVG visuals). Source collation and all review gates remain open.
 - **Chapter 03 — What Is Science?:** initial five-file Urdu-first package committed (manuscript, teacher answer key, preliminary source register and two SVG visuals). Source collation and all review gates remain open.
 - **Chapter 04 — The Scientific Method:** initial five-file Urdu-first package committed (manuscript, teacher answer key, preliminary source register and two SVG visuals). Source collation and all review gates remain open.
-- **Chapters 05–15:** architecture and outlines only; no manuscripts yet.
+- **Chapter 05 — Observation, Experiment and Evidence:** initial five-file package committed; source collation and review gates remain open.
+- **Chapter 06 — Mathematics and Astronomy in Islamic History:** initial five-file package committed; source collation and review gates remain open.
+- **Chapter 07 — Medicine and Medical Institutions:** initial five-file package committed; source collation and review gates remain open.
+- **Chapters 08–15:** architecture and outlines only; no manuscripts yet.
 
 ## How to write a chapter here
 
