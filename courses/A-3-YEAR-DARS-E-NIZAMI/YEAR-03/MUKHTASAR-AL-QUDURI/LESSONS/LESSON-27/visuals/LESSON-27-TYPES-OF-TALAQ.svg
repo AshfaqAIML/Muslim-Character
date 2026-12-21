@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="740" viewBox="0 0 1200 740" role="img" aria-labelledby="title desc">
+  <title id="title">Three Classical Forms of Talaq in Mukhtasar al-Quduri</title>
+  <desc id="desc">A comparative educational diagram of aḥsan, sunnah and bidʿah divorce, distinguishing timing, number and legal effect in the classical Hanafi text.</desc>
+  <defs><style>
+    .bg{fill:#fbfaf6}.box{fill:#fff;stroke:#879b8d;stroke-width:2}.green{fill:#e6eee8;stroke:#4e765f;stroke-width:2}.gold{fill:#f6efdf;stroke:#b18f4c;stroke-width:2}.red{fill:#f5e9e5;stroke:#a35e53;stroke-width:2}.h{font:700 25px sans-serif;fill:#183f31}.t{font:20px sans-serif;fill:#24352d}.s{font:16px sans-serif;fill:#4e6256}.line{stroke:#607f6e;stroke-width:3;fill:none}
+  </style></defs>
+  <rect class="bg" width="1200" height="740"/>
+  <text x="600" y="52" class="h" text-anchor="middle">طلاق کی تین صورتیں — Three Forms of Talaq</text>
+  <rect class="green" x="65" y="105" width="340" height="230" rx="18"/>
+  <text x="235" y="150" class="h" text-anchor="middle">أحسن الطلاق</text>
+  <text x="235" y="190" class="t" text-anchor="middle">One pronouncement</text>
+  <text x="235" y="230" class="t" text-anchor="middle">Non-intercourse tuhr</text>
+  <text x="235" y="270" class="t" text-anchor="middle">Wait through ʿiddah</text>
+  <text x="235" y="310" class="s" text-anchor="middle">The most preferred form in this text</text>
+  <rect class="gold" x="430" y="105" width="340" height="230" rx="18"/>
+  <text x="600" y="150" class="h" text-anchor="middle">طلاق السنة</text>
+  <text x="600" y="190" class="t" text-anchor="middle">Three separate pronouncements</text>
+  <text x="600" y="230" class="t" text-anchor="middle">Across three tuhrs</text>
+  <text x="600" y="270" class="t" text-anchor="middle">One in each period</text>
+  <text x="600" y="310" class="s" text-anchor="middle">The Sunnah number sequence</text>
+  <rect class="red" x="795" y="105" width="340" height="230" rx="18"/>
+  <text x="965" y="150" class="h" text-anchor="middle">طلاق البدعة</text>
+  <text x="965" y="190" class="t" text-anchor="middle">Three in one statement</text>
+  <text x="965" y="230" class="t" text-anchor="middle">or three in one tuhr</text>
+  <text x="965" y="270" class="t" text-anchor="middle">Prohibited method</text>
+  <text x="965" y="310" class="s" text-anchor="middle">Quduri: effective, but sinful</text>
+  <path class="line" d="M235 335 V390 H600 M600 335 V390 M965 335 V390 H600 V420"/>
+  <rect class="box" x="170" y="420" width="860" height="125" rx="18"/>
+  <text x="600" y="465" class="h" text-anchor="middle">Two separate questions</text>
+  <text x="600" y="505" class="t" text-anchor="middle">Was the method proper?  ≠  Did legal effect occur?</text>
+  <rect class="box" x="100" y="590" width="1000" height="95" rx="16"/>
+  <text x="600" y="630" class="t" text-anchor="middle">This is the classical Hanafi presentation of al-Quduri.</text>
+  <text x="600" y="662" class="s" text-anchor="middle">It is not a personal fatwa, legal advice, or a universal statement of all legal systems.</text>
+</svg>
