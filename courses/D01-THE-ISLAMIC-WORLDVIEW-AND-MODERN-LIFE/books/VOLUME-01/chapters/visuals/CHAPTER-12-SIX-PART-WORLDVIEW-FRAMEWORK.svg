@@ -1,28 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
-<title id="title">The six-part Islamic worldview framework</title>
-<desc id="desc">Six connected panels present reality, purpose, knowledge, responsibility, freedom and identity, with justice, worship and service shown as guiding ethical commitments.</desc>
-<rect width="1200" height="820" fill="#f7f5ef"/>
-<text x="600" y="70" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#172b3a">A SIX-PART WORLDVIEW FRAMEWORK</text>
-<text x="600" y="112" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#405665">Six connected questions for thoughtful daily living</text>
-<g font-family="Arial,sans-serif">
-<rect x="100" y="165" width="450" height="175" rx="24" fill="#dce8f1" stroke="#446b88" stroke-width="3"/>
-<text x="325" y="220" text-anchor="middle" font-size="31" font-weight="700" fill="#244c68">1 · REALITY</text>
-<text x="325" y="265" text-anchor="middle" font-size="20" fill="#334955">What is true about the world</text><text x="325" y="294" text-anchor="middle" font-size="20" fill="#334955">and human life?</text>
-<rect x="650" y="165" width="450" height="175" rx="24" fill="#e4eee9" stroke="#315b50" stroke-width="3"/>
-<text x="875" y="220" text-anchor="middle" font-size="31" font-weight="700" fill="#21483e">2 · PURPOSE</text>
-<text x="875" y="265" text-anchor="middle" font-size="20" fill="#334955">What gives life direction</text><text x="875" y="294" text-anchor="middle" font-size="20" fill="#334955">and meaning?</text>
-<rect x="100" y="380" width="450" height="175" rx="24" fill="#f5e8c9" stroke="#98733b" stroke-width="3"/>
-<text x="325" y="435" text-anchor="middle" font-size="31" font-weight="700" fill="#684c20">3 · KNOWLEDGE</text>
-<text x="325" y="480" text-anchor="middle" font-size="20" fill="#334955">How do I know what</text><text x="325" y="509" text-anchor="middle" font-size="20" fill="#334955">is reliable?</text>
-<rect x="650" y="380" width="450" height="175" rx="24" fill="#f2d9d3" stroke="#9a5748" stroke-width="3"/>
-<text x="875" y="435" text-anchor="middle" font-size="31" font-weight="700" fill="#713e34">4 · RESPONSIBILITY</text>
-<text x="875" y="480" text-anchor="middle" font-size="20" fill="#334955">Who is affected by</text><text x="875" y="509" text-anchor="middle" font-size="20" fill="#334955">my actions?</text>
-<rect x="100" y="595" width="450" height="155" rx="24" fill="#e9e3f2" stroke="#665187" stroke-width="3"/>
-<text x="325" y="650" text-anchor="middle" font-size="31" font-weight="700" fill="#493866">5 · FREEDOM</text>
-<text x="325" y="695" text-anchor="middle" font-size="20" fill="#334955">How do I choose with</text><text x="325" y="724" text-anchor="middle" font-size="20" fill="#334955">purpose and discipline?</text>
-<rect x="650" y="595" width="450" height="155" rx="24" fill="#e5e8dc" stroke="#66724b" stroke-width="3"/>
-<text x="875" y="650" text-anchor="middle" font-size="31" font-weight="700" fill="#485333">6 · IDENTITY</text>
-<text x="875" y="695" text-anchor="middle" font-size="20" fill="#334955">How do I belong with</text><text x="875" y="724" text-anchor="middle" font-size="20" fill="#334955">justice and respect?</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">D01 six-question worldview learning framework</title>
+<desc id="desc">Six connected cards ask about reality, purpose, knowledge, responsibility, freedom and identity. A central circle labels the diagram as a D01 teaching synthesis, not a formal creed formula. A lower band gives a short loop: understand, verify, consider, decide and review.</desc>
+<rect width="1200" height="900" fill="#f7f5ef"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172b3a">SIX QUESTIONS FOR THOUGHTFUL LIVING</text>
+<text x="600" y="98" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#405665">A connected learning framework from the D01 course</text>
+<g stroke="#8a9aa0" stroke-width="4" fill="none">
+<path d="M600 230 L600 345"/>
+<path d="M395 270 L470 370"/>
+<path d="M805 270 L730 370"/>
+<path d="M395 540 L470 470"/>
+<path d="M805 540 L730 470"/>
+<path d="M600 600 L600 635"/>
 </g>
-<text x="600" y="790" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#405665">Guided by worship · justice · knowledge · service</text>
+<g font-family="Arial,sans-serif">
+<rect x="70" y="145" width="355" height="150" rx="22" fill="#dce8f1" stroke="#446b88" stroke-width="3"/>
+<text x="247" y="190" text-anchor="middle" font-size="27" font-weight="700" fill="#244c68">1 · REALITY</text>
+<text x="247" y="231" text-anchor="middle" font-size="18" fill="#334955">What is known?</text>
+<text x="247" y="260" text-anchor="middle" font-size="17" fill="#334955">What remains uncertain?</text>
+<rect x="775" y="145" width="355" height="150" rx="22" fill="#e4eee9" stroke="#315b50" stroke-width="3"/>
+<text x="952" y="190" text-anchor="middle" font-size="27" font-weight="700" fill="#21483e">2 · PURPOSE</text>
+<text x="952" y="231" text-anchor="middle" font-size="18" fill="#334955">What good is sought?</text>
+<text x="952" y="260" text-anchor="middle" font-size="17" fill="#334955">What gives this direction?</text>
+<rect x="70" y="355" width="355" height="150" rx="22" fill="#f5e8c9" stroke="#98733b" stroke-width="3"/>
+<text x="247" y="400" text-anchor="middle" font-size="27" font-weight="700" fill="#684c20">3 · KNOWLEDGE</text>
+<text x="247" y="441" text-anchor="middle" font-size="18" fill="#334955">Which source or expert</text>
+<text x="247" y="470" font-size="17" text-anchor="middle" fill="#334955">fits this kind of question?</text>
+<rect x="775" y="355" width="355" height="150" rx="22" fill="#f2d9d3" stroke="#9a5748" stroke-width="3"/>
+<text x="952" y="400" text-anchor="middle" font-size="27" font-weight="700" fill="#713e34">4 · RESPONSIBILITY</text>
+<text x="952" y="441" text-anchor="middle" font-size="18" fill="#334955">Who may be affected?</text>
+<text x="952" y="470" text-anchor="middle" font-size="17" fill="#334955">Which rights matter?</text>
+<rect x="70" y="565" width="355" height="150" rx="22" fill="#e9e3f2" stroke="#665187" stroke-width="3"/>
+<text x="247" y="610" text-anchor="middle" font-size="27" font-weight="700" fill="#493866">5 · FREEDOM</text>
+<text x="247" y="651" text-anchor="middle" font-size="18" fill="#334955">Which pressures shape</text>
+<text x="247" y="680" text-anchor="middle" font-size="17" fill="#334955">my choice?</text>
+<rect x="775" y="565" width="355" height="150" rx="22" fill="#e5e8dc" stroke="#66724b" stroke-width="3"/>
+<text x="952" y="610" text-anchor="middle" font-size="27" font-weight="700" fill="#485333">6 · IDENTITY</text>
+<text x="952" y="651" text-anchor="middle" font-size="18" fill="#334955">How can I act with</text>
+<text x="952" y="680" text-anchor="middle" font-size="17" fill="#334955">integrity and respect?</text>
+<circle cx="600" cy="440" r="137" fill="#173b47" stroke="#ffffff" stroke-width="8"/>
+<text x="600" y="390" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">D01 COURSE</text>
+<text x="600" y="426" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">TEACHING</text>
+<text x="600" y="462" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">SYNTHESIS</text>
+<text x="600" y="500" text-anchor="middle" font-size="15" fill="#e8f0f2">Not a formal creed formula</text>
+<rect x="120" y="770" width="960" height="78" rx="18" fill="#173b47"/>
+<text x="600" y="801" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">UNDERSTAND → VERIFY → CONSIDER → DECIDE → REVIEW</text>
+<text x="600" y="828" text-anchor="middle" font-size="16" fill="#e8f0f2">Use the questions flexibly; seek qualified help when needed.</text>
+</g>
 </svg>
