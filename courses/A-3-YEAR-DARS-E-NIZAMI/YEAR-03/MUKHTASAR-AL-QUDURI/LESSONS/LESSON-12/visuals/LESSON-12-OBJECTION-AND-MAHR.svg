@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">Kafaah objection and mahr al-mithl</title>
+  <desc id="desc">An educational map of the text's sequence: marriage without kufu, guardians' objection, judicial separation in the commentary, and a separate clause about a reduced customary dowry. It is not private authority to coerce.</desc>
+  <defs><style>
+    .bg{fill:#f5f3ee}.head{fill:#163b3a}.ht{font:700 29px sans-serif;fill:#fff}.hs{font:18px sans-serif;fill:#e8eee9}
+    .card{fill:#fff;stroke:#d7d0c3;stroke-width:2}.green{fill:#eef4f1;stroke:#6c9488;stroke-width:2}.gold{fill:#f8f0e2;stroke:#c49a58;stroke-width:2}.warn{fill:#fbf2df;stroke:#c89b47;stroke-width:2}
+    .t{font:700 21px sans-serif;fill:#173f3d}.s{font:17px sans-serif;fill:#435652}.small{font:15px sans-serif;fill:#65553c}.line{stroke:#759389;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  </style></defs>
+  <rect class="bg" width="1200" height="780"/>
+  <rect class="head" x="28" y="24" width="1144" height="110" rx="18"/>
+  <text class="ht" x="600" y="68" text-anchor="middle">KAFĀ’AH · OBJECTION · MAHR AL-MITHL</text>
+  <text class="hs" x="600" y="104" text-anchor="middle">Sequence in the matn, with the commentary's procedural clarification</text>
+
+  <rect class="card" x="340" y="166" width="520" height="84" rx="14"/>
+  <text class="t" x="600" y="201" text-anchor="middle">Marriage contracted without kufu</text>
+  <text class="s" x="600" y="229" text-anchor="middle">Quduri: guardians may seek separation</text>
+
+  <path class="line" d="M600 250 V284"/>
+  <rect class="green" x="250" y="290" width="700" height="96" rx="14"/>
+  <text class="t" x="600" y="330" text-anchor="middle">شرح الجوهرة النيرة · Judicial process</text>
+  <text class="s" x="600" y="360" text-anchor="middle">The commentary says separation takes place through the judge / authority</text>
+
+  <path class="line" d="M600 386 V421"/>
+  <rect class="gold" x="250" y="428" width="700" height="118" rx="14"/>
+  <text class="t" x="600" y="470" text-anchor="middle">A separate clause: reduction from mahr al-mithl</text>
+  <text class="s" x="600" y="502" text-anchor="middle">Quduri attributes guardians' objection to Abū Ḥanīfah</text>
+  <text class="s" x="600" y="527" text-anchor="middle">until the customary equivalent is completed or separation occurs</text>
+
+  <rect class="card" x="90" y="590" width="1020" height="112" rx="14"/>
+  <text class="t" x="600" y="631" text-anchor="middle">Keep the legal questions separate</text>
+  <text class="s" x="600" y="664" text-anchor="middle">Kafā’ah · Mahr al-mithl · Contract validity · Court procedure</text>
+  <text class="small" x="600" y="689" text-anchor="middle">They are related in the passage, but are not interchangeable.</text>
+
+  <rect class="warn" x="90" y="722" width="1020" height="42" rx="9"/>
+  <text class="small" x="600" y="749" text-anchor="middle">Academic diagram only — never a licence for private coercion or a statement of current law.</text>
+</svg>

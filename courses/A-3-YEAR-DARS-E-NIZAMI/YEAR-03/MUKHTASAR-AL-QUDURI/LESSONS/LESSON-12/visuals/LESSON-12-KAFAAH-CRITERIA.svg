@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Kafaah criteria in Mukhtasar al-Quduri</title>
+  <desc id="desc">The four areas named by the text: lineage, religion, financial ability to provide mahr and maintenance, and occupations. A note distinguishes these historical legal categories from human worth.</desc>
+  <defs><style>
+    .bg{fill:#f5f3ee}.head{fill:#163b3a}.ht{font:700 30px sans-serif;fill:#fff}.hs{font:18px sans-serif;fill:#e8eee9}
+    .card{fill:#fff;stroke:#d7d0c3;stroke-width:2}.a{fill:#eef4f1;stroke:#6c9488;stroke-width:2}.b{fill:#f7f0e4;stroke:#c49a58;stroke-width:2}
+    .t{font:700 25px sans-serif;fill:#173f3d}.s{font:18px sans-serif;fill:#435652}.small{font:16px sans-serif;fill:#65553c}
+  </style></defs>
+  <rect class="bg" width="1200" height="760"/>
+  <rect class="head" x="28" y="24" width="1144" height="112" rx="18"/>
+  <text class="ht" x="600" y="69" text-anchor="middle">الكفاءة في النكاح · KAFĀ’AH</text>
+  <text class="hs" x="600" y="105" text-anchor="middle">The criteria named in Mukhtaṣar al-Qudūrī</text>
+
+  <rect class="a" x="70" y="184" width="500" height="150" rx="16"/>
+  <text class="t" x="320" y="230" text-anchor="middle">النسب · Lineage</text>
+  <text class="s" x="320" y="273" text-anchor="middle">A historical family-status category</text>
+  <text class="s" x="320" y="302" text-anchor="middle">in the classical legal discussion</text>
+
+  <rect class="a" x="630" y="184" width="500" height="150" rx="16"/>
+  <text class="t" x="880" y="230" text-anchor="middle">الدين · Religion</text>
+  <text class="s" x="880" y="273" text-anchor="middle">Religious state / commitment</text>
+  <text class="s" x="880" y="302" text-anchor="middle">as discussed by jurists</text>
+
+  <rect class="b" x="70" y="370" width="500" height="166" rx="16"/>
+  <text class="t" x="320" y="417" text-anchor="middle">المال · Financial ability</text>
+  <text class="s" x="320" y="459" text-anchor="middle">Mahr · مہر</text>
+  <text class="s" x="320" y="491" text-anchor="middle">Maintenance · نفقہ</text>
+  <text class="small" x="320" y="520" text-anchor="middle">Quduri's own clarification</text>
+
+  <rect class="b" x="630" y="370" width="500" height="166" rx="16"/>
+  <text class="t" x="880" y="417" text-anchor="middle">الصنائع · Occupations</text>
+  <text class="s" x="880" y="459" text-anchor="middle">Mentioned briefly in the matn</text>
+  <text class="s" x="880" y="491" text-anchor="middle">Detailed treatment differs in commentaries</text>
+
+  <rect class="card" x="70" y="575" width="1060" height="132" rx="16"/>
+  <text class="t" x="600" y="618" text-anchor="middle">Important distinction</text>
+  <text class="s" x="600" y="653" text-anchor="middle">These are historical legal categories — not a scale of human dignity, piety,</text>
+  <text class="s" x="600" y="680" text-anchor="middle">moral worth, or permission to demean a family, community, or profession.</text>
+</svg>
