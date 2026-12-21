@@ -1,29 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">علم کے دائرے: تجربی سائنس، فلسفیانہ غور اور وحی و دینی رہنمائی</title>
-<desc id="desc">تین باہم مربوط خانوں کا تعلیمی خاکہ۔ تجربی سائنس قابلِ مشاہدہ قدرتی سوالات، فلسفیانہ غور معنی اور دلیل، اور وحی و دینی رہنمائی الٰہی ہدایت اور اخلاقی ذمہ داری سے متعلق ہے۔ مشترکہ مسائل میں ہر دائرہ اپنا مناسب حصہ ادا کرتا ہے۔</desc>
-<rect width="1200" height="760" rx="28" fill="#f7f8fc"/>
-<text x="600" y="65" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="34" font-weight="700" fill="#18233b">علم کے دائرے اور ان کا باہمی تعلق</text>
-<text x="600" y="105" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="18" fill="#526078">ہر سوال کے لیے مناسب طریقۂ تحقیق اور واضح حدود ضروری ہیں</text>
-<rect x="70" y="155" width="320" height="310" rx="22" fill="#e5f1ff" stroke="#4b83bd" stroke-width="3"/>
-<text x="230" y="205" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="27" font-weight="700" fill="#16416d">تجربی سائنس</text>
-<text x="105" y="255" font-family="Noto Sans, sans-serif" font-size="20" fill="#20344d">
-<tspan x="105" dy="0">• مشاہدہ اور پیمائش</tspan><tspan x="105" dy="42">• تجربہ اور ڈیٹا</tspan><tspan x="105" dy="42">• مفروضے اور ماڈل</tspan><tspan x="105" dy="42">• شواہد اور نظرثانی</tspan>
-</text>
-<rect x="440" y="155" width="320" height="310" rx="22" fill="#eee9ff" stroke="#8068b5" stroke-width="3"/>
-<text x="600" y="205" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="27" font-weight="700" fill="#493875">فلسفیانہ غور</text>
-<text x="475" y="255" font-family="Noto Sans, sans-serif" font-size="20" fill="#30264a">
-<tspan x="475" dy="0">• معنی اور مفہوم</tspan><tspan x="475" dy="42">• منطق اور دلیل</tspan><tspan x="475" dy="42">• علم کی حدود</tspan><tspan x="475" dy="42">• اخلاقی استدلال</tspan>
-</text>
-<rect x="810" y="155" width="320" height="310" rx="22" fill="#e6f5ed" stroke="#4c9872" stroke-width="3"/>
-<text x="970" y="205" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="27" font-weight="700" fill="#205b40">وحی و دینی رہنمائی</text>
-<text x="845" y="255" font-family="Noto Sans, sans-serif" font-size="20" fill="#234535">
-<tspan x="845" dy="0">• الٰہی ہدایت</tspan><tspan x="845" dy="42">• مقصدِ حیات</tspan><tspan x="845" dy="42">• اخلاقی ذمہ داری</tspan><tspan x="845" dy="42">• متن، سیاق، تفسیر</tspan>
-</text>
-<path d="M390 315 H440 M760 315 H810" stroke="#66758d" stroke-width="4" stroke-linecap="round"/>
-<path d="M415 303 l12 12 -12 12 M785 303 l12 12 -12 12" fill="none" stroke="#66758d" stroke-width="4"/>
-<rect x="130" y="525" width="940" height="155" rx="22" fill="#fff" stroke="#b9c3d3" stroke-width="2"/>
-<text x="600" y="570" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="25" font-weight="700" fill="#18233b">مشترکہ مسائل میں تعاون</text>
-<text x="600" y="615" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="19" fill="#39465c">مثال: صاف پانی — سائنس آلودگی ناپتی ہے؛ فلسفہ انصاف اور ذمہ داری پر غور کرتا ہے؛</text>
-<text x="600" y="647" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="19" fill="#39465c">دینی رہنمائی امانت، جان کے تحفظ اور خدمت کی اخلاقی سمت واضح کرتی ہے۔</text>
-<text x="600" y="720" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="15" fill="#667085">خاکے میں خانوں کی علیحدگی طریقۂ کار کے فرق کو ظاہر کرتی ہے، باہمی عدمِ تعلق کو نہیں۔</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">علم کے دائرے — تحقیق، استدلال اور رہنمائی</title>
+<desc id="desc">اردو تعلیمی خاکہ تجربی سائنس، فلسفیانہ و رسمی استدلال، اور وحی و دینی رہنمائی کے الگ دائرے اور مشترکہ عملی مسائل میں ان کے تعاون کو دکھاتا ہے۔</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8faf8"/><stop offset="1" stop-color="#edf2ef"/></linearGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#23352e" flood-opacity=".09"/></filter>
+</defs>
+<rect width="1440" height="900" rx="34" fill="url(#bg)"/>
+<text x="720" y="83" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="46" font-weight="700" fill="#173d34">علم کے دائرے اور ان کا باہمی تعلق</text>
+<text x="720" y="132" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="23" fill="#52645d">ہر سوال کے لیے مناسب ماخذ، دلیل اور طریقۂ تحقیق ضروری ہے</text>
+<g filter="url(#shadow)">
+  <rect x="70" y="200" width="400" height="390" rx="28" fill="#ffffff" stroke="#5d8db7" stroke-width="3"/>
+  <rect x="520" y="200" width="400" height="390" rx="28" fill="#ffffff" stroke="#8b80ad" stroke-width="3"/>
+  <rect x="970" y="200" width="400" height="390" rx="28" fill="#ffffff" stroke="#5e967a" stroke-width="3"/>
+</g>
+<g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+  <rect x="70" y="200" width="400" height="94" rx="28" fill="#e7f1fa"/>
+  <text x="270" y="261" font-size="37" font-weight="700" fill="#245477">تجربی سائنس</text>
+  <text x="270" y="348" font-size="27" font-weight="700" fill="#294f6c">بنیادی سوال</text>
+  <text x="270" y="390" font-size="23" fill="#4b687c">قدرتی دنیا میں کیا دیکھا،</text>
+  <text x="270" y="425" font-size="23" fill="#4b687c">ناپا اور جانچا جاسکتا ہے؟</text>
+  <line x1="125" y1="455" x2="415" y2="455" stroke="#d6e4ee" stroke-width="2"/>
+  <text x="270" y="502" font-size="22" fill="#3f6989">مشاہدہ • تجربہ • پیمائش</text>
+  <text x="270" y="542" font-size="22" fill="#3f6989">ڈیٹا • شواہد • ماڈل</text>
+
+  <rect x="520" y="200" width="400" height="94" rx="28" fill="#efecf6"/>
+  <text x="720" y="261" font-size="37" font-weight="700" fill="#4e456f">فلسفیانہ و رسمی غور</text>
+  <text x="720" y="348" font-size="27" font-weight="700" fill="#554c7a">بنیادی سوال</text>
+  <text x="720" y="390" font-size="23" fill="#696186">دلیل، تعریف اور نتیجے میں</text>
+  <text x="720" y="425" font-size="23" fill="#696186">کیا منطقی ربط ہے؟</text>
+  <line x1="575" y1="455" x2="865" y2="455" stroke="#e1dced" stroke-width="2"/>
+  <text x="720" y="502" font-size="22" fill="#635a88">منطق • ریاضی • مفہوم</text>
+  <text x="720" y="542" font-size="22" fill="#635a88">علمیات • اخلاقی استدلال</text>
+
+  <rect x="970" y="200" width="400" height="94" rx="28" fill="#e8f2eb"/>
+  <text x="1170" y="261" font-size="37" font-weight="700" fill="#285b43">وحی و دینی رہنمائی</text>
+  <text x="1170" y="348" font-size="27" font-weight="700" fill="#32684e">بنیادی سوال</text>
+  <text x="1170" y="390" font-size="23" fill="#547564">ہدایت، مقصد اور دینی</text>
+  <text x="1170" y="425" font-size="23" fill="#547564">ذمہ داری کیا ہے؟</text>
+  <line x1="1025" y1="455" x2="1315" y2="455" stroke="#d9e8dd" stroke-width="2"/>
+  <text x="1170" y="502" font-size="22" fill="#47715b">متن • سنت • سیاق</text>
+  <text x="1170" y="542" font-size="22" fill="#47715b">تفسیر • معتبر اصول</text>
+</g>
+<path d="M270 600 V655 H720 M720 600 V655 M1170 600 V655 H720 V680" fill="none" stroke="#87958d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="180" y="680" width="1080" height="140" rx="27" fill="#193f36" filter="url(#shadow)"/>
+<g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+  <text x="720" y="735" font-size="34" font-weight="700" fill="#ffffff">مشترکہ عملی مسئلہ: صاف پانی</text>
+  <text x="720" y="778" font-size="23" fill="#e1eee7">سائنس آلودگی ناپتی ہے • فلسفہ انصاف پر غور کرتا ہے • دینی اصول ذمہ داری کی سمت دیتے ہیں</text>
+</g>
+<text x="720" y="866" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="19" fill="#5e7068">یہ تعلیمی خاکہ ہے؛ مختلف دائرے ایک دوسرے کے متبادل نہیں اور ایک مسئلے میں تعاون کرسکتے ہیں۔</text>
 </svg>
