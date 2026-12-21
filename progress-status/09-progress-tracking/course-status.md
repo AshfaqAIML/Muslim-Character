@@ -1689,6 +1689,17 @@ D01 — *The Islamic Worldview and Modern Life*, Chapter 01 — *What Is a World
 No Qur'anic or Hadith wording is quoted. Course-level Qur'anic and Hadith references and classical works are research leads only. All source entries remain UNVERIFIED pending selected printed Mushaf/translation and scholarly editions, contextual collation and qualified human review. The manuscript does not claim scholarly, educational, editorial, safeguarding or publication approval. D-03 and D-04 remain curriculum-owner decisions. Urdu proofreading, accessibility testing and all review gates remain open.
 
 
+### D01 — Chapter 11 initial editorial package — 21 December 2026
+
+Chapter 11 — *Identity and the Muslim Ummah* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Identity Layers Diagram SVG and Ummah Contribution Planner SVG. D01 progress is **11/12 manuscripts, 11/12 answer keys, 11/12 source registers and 22/24 SVG visuals**.
+
+The package follows the approved three-topic outline: (1) layered identity and the distinction between Ummah, nation, ethnicity and language; (2) civic citizenship and Ummah solidarity in the nation-state and diaspora contexts; and (3) converting concern for Ummah-scale needs into safe, practical local contribution. The manuscript explains that religious belonging does not erase language, heritage or lawful civic duties. It distinguishes constructive love of homeland from blind nationalism, and global solidarity from unverified online outrage or paralysis. The practical activity asks learners to identify a need, verify information, find a local connection, plan a safe contribution and review its impact. Learners may use fictional or supervised plans and are not required to disclose private family, political or financial information.
+
+No Qur'anic or Hadith wording is quoted. Qur'anic locators 49:13, 3:103, 4:135, 8:46, 9:71 and 49:10 remain UNVERIFIED research leads. Hadith source areas concerning brotherhood and mutual support require exact collection, book/chapter, edition-specific numbering, wording, grading and commentary. Popular Farewell Sermon formulations are not quoted or treated as verified verbatim Prophetic wording; their individual reports require specialist Hadith research. Classical works and contemporary research are directions only, not verified citations.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly review, printed-source collation, specialist Hadith verification, legal/citizenship scope review, academic review of nationalism and diaspora, Urdu/Arabic proofreading, educational, safeguarding, editorial and accessibility checks remain pending. No scholarly approval, legal advice or publication clearance is implied.
+
+
 ### D01 — Chapter 10 initial editorial package — 21 December 2026
 
 Chapter 10 — *Modernity and Changing Social Values* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Modernity's Ledger SVG and Personal Modernity Charter SVG. D01 progress is **10/12 manuscripts, 10/12 answer keys, 10/12 source registers and 20/24 SVG visuals**.
