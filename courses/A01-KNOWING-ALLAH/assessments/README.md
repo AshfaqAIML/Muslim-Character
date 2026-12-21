@@ -39,3 +39,8 @@ Separate teacher answer keys and assessment materials for the A01 core textbook.
 ## Chapter 08
 
 - [Teacher answer key](CHAPTER-08-ANSWER-KEY.md) — sample answers, gratitude activity guidance and assessment rubric.
+
+
+## Chapter 09
+
+- [Teacher answer key](CHAPTER-09-ANSWER-KEY.md) — sample answers, tawakkul teaching guidance and safeguarding-aware assessment rubric.
