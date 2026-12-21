@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapter 01 and Chapter 02 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–04 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -29,6 +29,16 @@ This is the D01 course architecture and manuscript workspace. Chapter 01 and Cha
 - [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
 - [Worldview lens diagram](books/VOLUME-01/chapters/visuals/CHAPTER-01-WORLDVIEW-LENS-DIAGRAM.svg)
 - [Self-diagnosis worksheet](books/VOLUME-01/chapters/visuals/CHAPTER-01-WORLDVIEW-SELF-DIAGNOSIS-WORKSHEET.svg)
+
+### Chapter 04 — Human Nature and Dignity
+
+**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Human Dimensions Diagram SVG and Dignity Implications Checklist SVG. All source entries remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat tafsir and theological review, specialist fitrah/nafs/ruh terminology review, Urdu/Arabic proofreading, educational, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+
+- [Chapter 04 manuscript](books/VOLUME-01/chapters/CHAPTER-04-HUMAN-NATURE-AND-DIGNITY.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Human dimensions diagram](books/VOLUME-01/chapters/visuals/CHAPTER-04-HUMAN-DIMENSIONS-DIAGRAM.svg)
+- [Dignity implications checklist](books/VOLUME-01/chapters/visuals/CHAPTER-04-DIGNITY-IMPLICATIONS-CHECKLIST.svg)
 
 ## How to write a chapter here
 
