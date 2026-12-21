@@ -1,23 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
-<title id="title">Two gifts, one Giver: reason and revelation</title>
-<desc id="desc">An educational diagram showing reason and revelation as distinct gifts from Allah, with complementary roles in human understanding and guidance.</desc>
-<rect width="1200" height="720" fill="#f7f5ef"/>
-<text x="600" y="72" text-anchor="middle" font-size="34" font-family="sans-serif" fill="#202b38">دو نعمتیں، ایک عطا کرنے والا</text>
-<text x="600" y="116" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#536273">Two gifts — distinct roles, complementary guidance</text>
-<rect x="420" y="155" width="360" height="92" rx="18" fill="#253b55"/>
-<text x="600" y="211" text-anchor="middle" font-size="30" font-family="sans-serif" fill="#ffffff">اللہ تعالیٰ</text>
-<path d="M510 247 L300 330 M690 247 L900 330" stroke="#536273" stroke-width="4" fill="none"/>
-<rect x="90" y="330" width="420" height="210" rx="20" fill="#dce9f2" stroke="#527b9b" stroke-width="3"/>
-<text x="300" y="385" text-anchor="middle" font-size="30" font-family="sans-serif" fill="#17344d">عقل</text>
-<text x="300" y="430" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#17344d">غور • فہم • استدلال</text>
-<text x="300" y="470" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#17344d">تحقیق • موازنہ • نتائج</text>
-<text x="300" y="510" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#17344d">Reason: inquiry and understanding</text>
-<rect x="690" y="330" width="420" height="210" rx="20" fill="#e8e2f2" stroke="#78639a" stroke-width="3"/>
-<text x="900" y="385" text-anchor="middle" font-size="30" font-family="sans-serif" fill="#34254e">وحی</text>
-<text x="900" y="430" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#34254e">ہدایت • مقصد • اخلاقی حدود</text>
-<text x="900" y="470" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#34254e">غیب • عبادت • جواب دہی</text>
-<text x="900" y="510" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#34254e">Revelation: divine guidance</text>
-<path d="M300 540 L300 590 L600 590 M900 540 L900 590 L600 590" stroke="#536273" stroke-width="4" fill="none"/>
-<rect x="360" y="590" width="480" height="76" rx="16" fill="#dce8d8" stroke="#62815b" stroke-width="3"/>
-<text x="600" y="637" text-anchor="middle" font-size="25" font-family="sans-serif" fill="#263f27">علم، فہم اور ذمہ دارانہ عمل</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Two gifts, one Giver: reason and revelation</title>
+  <desc id="desc">A non-depictive educational model. Reason is a human capacity for understanding and inquiry. Revelation is divine guidance about faith, worship, purpose and moral responsibility. Human interpretation is shown as a separate learning process that uses language, context and scholarly methods. The diagram does not claim that every apparent disagreement is simple.</desc>
+  <rect width="1200" height="820" rx="28" fill="#F7F5F0"/>
+  <text x="600" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#1D2F3D">دو نعمتیں، ایک عطا کرنے والا</text>
+  <text x="600" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#52616B">Reason and revelation: distinct roles, responsible understanding</text>
+
+  <rect x="405" y="138" width="390" height="82" rx="18" fill="#203F55"/>
+  <text x="600" y="174" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">اللہ تعالیٰ کی عطا</text>
+  <text x="600" y="201" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#E4EDF2">One Giver · no depiction</text>
+
+  <path d="M495 220 L310 288 M705 220 L890 288" stroke="#687F8D" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <rect x="75" y="288" width="470" height="205" rx="22" fill="#E4EEF4" stroke="#6C92A8" stroke-width="3"/>
+  <text x="310" y="336" text-anchor="middle" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#1E465B">عقل · Reason</text>
+  <text x="310" y="379" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#2C4D5D">سمجھ • سوال • استدلال</text>
+  <text x="310" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#36596A">مشاہدہ • تحقیق • موازنہ</text>
+  <text x="310" y="457" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#36596A">Human capacity with limits</text>
+
+  <rect x="655" y="288" width="470" height="205" rx="22" fill="#EEE8F4" stroke="#9B84B0" stroke-width="3"/>
+  <text x="890" y="336" text-anchor="middle" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#4B3A5D">وحی · Revelation</text>
+  <text x="890" y="379" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#5A486A">ہدایت • مقصد • عبادت</text>
+  <text x="890" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#655572">اخلاقی ذمہ داری • غیب</text>
+  <text x="890" y="457" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#655572">Divine guidance through Prophets</text>
+
+  <path d="M310 493 L310 555 L600 555 M890 493 L890 555 L600 555" stroke="#687F8D" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <rect x="270" y="555" width="660" height="125" rx="22" fill="#F5EBD9" stroke="#BE9A63" stroke-width="3"/>
+  <text x="600" y="596" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#62461F">انسانی فہم و تحقیق</text>
+  <text x="600" y="632" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#705B3D">Language · Context · Evidence · Scholarly methods</text>
+  <text x="600" y="658" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#705B3D">Human interpretation is not identical to revelation itself</text>
+
+  <rect x="350" y="716" width="500" height="62" rx="16" fill="#E4EDE1" stroke="#7C9972" stroke-width="2"/>
+  <text x="600" y="755" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#344C31">ذمہ دارانہ علم اور عمل</text>
+  <path d="M600 680 V716" stroke="#687F8D" stroke-width="4"/>
+  <text x="600" y="802" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#56636A">Conceptual teaching diagram · not a formula that resolves every apparent conflict</text>
 </svg>
