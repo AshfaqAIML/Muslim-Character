@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">دعویٰ جانچنے کی ورک شیٹ</title><desc id="desc">طالب علم کے لیے خالی ورک شیٹ جس میں دعویٰ، اصل ماخذ، مطالعے کی قسم، نمونہ، پیمائش، تعصب، سببیت، نتیجہ اور غیر یقینی درج کرنے کے خانے ہیں۔</desc>
+<defs><style>.t{font-family:Arial,'Noto Sans Arabic',sans-serif;fill:#172033}.h{font-size:34px;font-weight:700}.lab{font-size:21px;font-weight:700}.hint{font-size:16px;fill:#475569}.line{stroke:#64748b;stroke-width:1.8;fill:none}.panel{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:12}</style></defs>
+<rect width="1200" height="820" fill="#fff"/><text x="600" y="55" text-anchor="middle" class="t h">دعویٰ جانچنے کی ورک شیٹ</text>
+<text x="70" y="105" class="t lab">دعویٰ / سوال:</text><path d="M250 110H1125" class="line"/>
+<rect x="65" y="145" width="520" height="125" class="panel"/><text x="90" y="183" class="t lab">اصل ماخذ</text><text x="90" y="215" class="t hint">اصل تحقیق، مصنف، تاریخ اور ناشر درج کریں۔</text><path d="M90 245H555" class="line"/>
+<rect x="615" y="145" width="520" height="125" class="panel"/><text x="640" y="183" class="t lab">مطالعے کی قسم</text><text x="640" y="215" class="t hint">مشاہداتی، تجرباتی، کیس سیریز، منظم جائزہ؟</text><path d="M640 245H1105" class="line"/>
+<rect x="65" y="295" width="520" height="125" class="panel"/><text x="90" y="333" class="t lab">نمونہ اور پیمائش</text><text x="90" y="365" class="t hint">کس کو شامل کیا؟ کیا اور کیسے ناپا؟</text><path d="M90 395H555" class="line"/>
+<rect x="615" y="295" width="520" height="125" class="panel"/><text x="640" y="333" class="t lab">تعصب اور متبادل عوامل</text><text x="640" y="365" class="t hint">انتخاب، confounding، توقعات، مفادات؟</text><path d="M640 395H1105" class="line"/>
+<rect x="65" y="445" width="520" height="125" class="panel"/><text x="90" y="483" class="t lab">ارتباط یا سببیت؟</text><text x="90" y="515" class="t hint">کیا سبب کا دعویٰ ڈیزائن سے ثابت ہوتا ہے؟</text><path d="M90 545H555" class="line"/>
+<rect x="615" y="445" width="520" height="125" class="panel"/><text x="640" y="483" class="t lab">نتیجہ اور شواہد</text><text x="640" y="515" class="t hint">تائید، عدم تائید، یا ناکافی/ملے جلے شواہد؟</text><path d="M640 545H1105" class="line"/>
+<rect x="65" y="595" width="1070" height="115" class="panel"/><text x="90" y="635" class="t lab">غیر یقینی، حدود اور اگلا سوال</text><text x="90" y="670" class="t hint">کیا معلوم نہیں؟ کون سا نیا ثبوت نتیجہ بدل سکتا ہے؟</text><path d="M90 688H1105" class="line"/>
+<text x="600" y="770" text-anchor="middle" class="t hint">صحتی سرگرمی طبی مشورہ نہیں؛ ذاتی تشخیص یا علاج کا فیصلہ اس ورک شیٹ سے نہ کریں۔</text>
+</svg>
