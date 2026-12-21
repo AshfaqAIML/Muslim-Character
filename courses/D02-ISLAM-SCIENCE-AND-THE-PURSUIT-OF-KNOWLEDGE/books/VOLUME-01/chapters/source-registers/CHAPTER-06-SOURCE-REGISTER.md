@@ -36,6 +36,17 @@ Course-level source areas میں صحیح البخاری، کتاب العلم؛
 
 اس باب میں کوئی حدیث منتخب یا نقل نہیں کی گئی۔ اگر بعد میں حدیث شامل کی جائے تو مکمل متن، کتاب/باب، نمبر، سند و درجہ، منتخب مطبوعہ ایڈیشن اور شرح کی تصدیق اہلِ علم سے ضروری ہوگی۔ کمزور یا موضوع روایت استعمال نہ ہو۔ کسی عمومی روایت کو کسی خاص ریاضیاتی نظریے یا فلکیاتی طریقے کی براہِ راست دلیل نہ بنایا جائے، جب تک استدلال کی علمی و شرعی تصدیق نہ ہو۔
 
+
+## ابتدائی ڈیجیٹل تحقیقی راستے — مطبوعہ تصدیق پھر بھی لازم
+
+- MacTutor History of Mathematics, University of St Andrews, “Al-Khwarizmi”: https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/ — الجبرا، حسابی متن، فلکیاتی زیج اور علمی اثر کے لیے۔
+- ICOMOS–IAU, *Heritage Sites of Astronomy and Archaeoastronomy in the Context of the UNESCO World Heritage Convention*, thematic study: https://whc.unesco.org/document/104639/ — زیج، ابتدائی مشاہداتی پروگرام، قبلہ، نماز کے اوقات اور قمری تقویم کے تاریخی سیاق کے لیے۔
+- Raymond P. Mercier, “Geodesy,” *The History of Cartography*, Vol. 2, Book 1, University of Chicago Press: https://press.uchicago.edu/books/hoc/HOC_V2_B1/HOC_VOLUME2_Book1_chapter8.pdf — اسلامی جغرافیہ اور البیرونی کے نندانہ/افق والے طریقے کے لیے۔
+- Encyclopaedia Iranica, “Bīrūnī, Abū Rayḥān IV. Geography”: https://www.iranicaonline.org/articles/biruni-abu-rayhan-index/biruni-abu-rayhan-iv/ — البیرونی کے جغرافیائی اور زمینی پیمائش کے کام کے لیے۔
+- Oxford Academic, “The Geodesist,” *Journey of Ideas About the Earth*: https://doi.org/10.1093/9780197805541.003.0019 — البیرونی کی geodesy اور قبلہ کے تاریخی تناظر کے لیے۔
+
+یہ ڈیجیٹل راستے ابتدائی تلاش میں معاون ہیں، مگر منصوبے کے مطبوعہ تصدیقی معیار کی جگہ نہیں لیتے۔ ہر ماخذ کا مصنف، ناشر، ایڈیشن/ورژن، صفحات، تاریخِ رسائی اور متعلقہ دعوے سے مطابقت کی جانچ باقی ہے۔
+
 ## فقہی تصدیق کے لیے مخصوص امور
 
 - نماز کے اوقات، خصوصاً عصر کے سایے اور شفق کی فقہی تعریفیں۔
