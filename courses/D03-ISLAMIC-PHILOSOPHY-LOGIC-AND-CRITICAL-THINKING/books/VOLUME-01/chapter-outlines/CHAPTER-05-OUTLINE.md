@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 5
 - **Target Learner:** 17+
-- **Chapter Status:** Authorised for Working Draft — Not Yet Started
+- **Chapter Status:** Initial Working Draft Prepared — Unreviewed
 
-**Status: Working draft authorised; learner manuscript not yet created for this chapter.** The project owner's D03 course-wide authorisation permits sequential working-draft preparation for Chapters 01–17. This individual outline remains a planning document and has not been reviewed or approved by qualified scholars; religious quotations remain research locators until exact wording, edition, translation and context are verified.
+**Status: Initial Urdu-first learner working draft and six-file package created on 22 December 2026; all materials remain unreviewed.** The project owner's D03 course-wide authorisation permits sequential working-draft preparation for Chapters 01–17. This individual outline remains a planning document and has not been reviewed or approved by qualified scholars; religious quotations remain research locators until exact wording, edition, translation and context are verified.
 
 ## Chapter Purpose
 
@@ -89,11 +89,13 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
+- Full manuscript: Initial learner working draft created; not approved
+- Source collation: Preliminary register created; all source leads UNVERIFIED; full collation pending
+- Instructor answer key: Preliminary teaching aid created; not approved
+- Visuals: Two original SVGs created; accessibility review pending
+- Scholarly review: Not started — D-06 remains open
 - Educational review: Not started
-- Editorial review: Not started
+- Editorial and Urdu terminology review: Not started
 - Publication: Not started
 
 ## Editorial Notes
