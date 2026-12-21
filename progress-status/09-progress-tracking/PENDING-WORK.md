@@ -2129,3 +2129,42 @@ All research-register entries remain UNVERIFIED leads. Online encyclopaedias and
 **Next authorised work:** obtain D-03/D-04 decisions and complete D-06 review. Confirm the selected historical positions, quantum-science boundaries, Hume comparison and source editions. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. No scholarly approval or publication clearance is implied.
 
 **Status:** Pre-drafting preparation only.
+
+
+## D03 — Chapter 08 — The Soul, Consciousness and Human Nature
+
+**Current state (21 December 2026):** The Chapter 08 pre-drafting research and specialist-review dossier is committed. Chapters 01–08 now have dossiers. No learner manuscript, teacher answer key or final teaching visuals have been created. D03 manuscript progress remains **0/17**.
+
+**Dossier:** [Chapter 08 — The Soul, Consciousness and Human Nature pre-drafting research and review dossier](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/research-dossiers/CHAPTER-08-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md).
+
+**Specific conceptual and editorial issues:**
+- Nafs, rūḥ, qalb, ʿaql, self, soul and mind are not interchangeable across Qur'anic, theological, philosophical and Sufi texts. Definitions must be author- and context-specific.
+- Avicenna's suspended / flying man is a philosophical thought experiment about self-awareness. Its exact conclusion and contested interpretation must be stated; it is not an empirical experiment or a complete proof of every doctrine of immortality and resurrection.
+- Arguments from the unity of consciousness, persistence through change, intellectual universals and immateriality have distinct premises. The unity of experience must not be treated as an automatic proof of a simple immaterial substance.
+- Physicalism and functionalism are different kinds of philosophical account. Physicalism is a broad metaphysical thesis; functionalism characterises mental states by their roles. Do not use the terms as synonyms.
+- The hard problem and explanatory gap concern the relation between objective physical/functional descriptions and first-person subjective experience. Do not say physics or neuroscience cannot study consciousness; distinguish neural correlates and mechanisms from philosophical explanation.
+- Current consciousness science has multiple competing theories and has not converged on a single accepted theory. Theistic explanatory claims must be stated as specific philosophical arguments, not asserted as experimentally proved or treated as an automatic solution.
+- Body-soul integration, hylomorphism, Avicennian rational-soul dualism and selected kalam positions must be compared historically and not collapsed into a single “Islamic view.”
+- The appetitive, blaming and tranquil nafs descriptions must be checked against selected Qur'anic passages and tafsir. Do not turn them into a rigid, universal clinical or chronological ladder.
+- The outline's “resurrection philosophical case” must distinguish soul survival, personal identity and bodily resurrection. Avicenna's philosophical position must not be presented as the course's normative creed; al-Ghazali's twentieth discussion and the approved Sunni theological account require qualified review.
+- D03 owns the philosophical comparison; B03 owns practical tazkiyah instruction, while D04 owns pastoral doubt-resolution pathways. Cross-reference those courses rather than duplicating their full content.
+
+**Blocking decisions and evidence requirements:**
+- D-03 — curriculum owner must approve, revise or reject the proposed chapter-to-volume allocation.
+- D-04 — curriculum owner must approve, revise or reject the proposed two-part grouping.
+- D-06 — qualified philosophy and kalam specialists must review the D03 blueprint and Chapter 08 treatment before manuscript writing.
+- Confirm the approved scholarly orientation and appoint named specialists in Avicenna, Islamic philosophical psychology, Sunni kalam, Qur'anic exegesis, philosophy of mind, neuroscience/consciousness science, resurrection and Urdu/Arabic terminology.
+- Select and collate exact printed primary passages from Avicenna's *al-Shifāʾ* / *al-Najāt*, al-Ghazali's *Iḥyāʾ* and *Tahāfut*, Aristotle (if hylomorphism is retained), and approved Sunni kalam sources.
+- Review the flying-man argument's exact premises and scholarly interpretations.
+- Approve the precise treatment of the hard problem, qualia, neural correlates and contemporary theories; check any scientific claims with a qualified reviewer.
+- Determine the theistic explanatory argument and state its premises and limits.
+- Verify the nafs terminology and candidate Qur'anic references (12:53; 75:2; 89:27–30; 17:85) against the selected printed Mushaf, Kanz-ul-Iman translation and tafsir before quoting or interpreting.
+- Confirm the treatment of soul survival and bodily resurrection with a qualified Sunni scholar and selected primary sources.
+- Lock Hadith editions if any report is later selected; no Hadith wording is quoted or selected in the dossier.
+- Complete separate scholarly, neuroscience, educational, editorial, Urdu/Arabic, safeguarding and accessibility reviews.
+
+All research-register entries remain UNVERIFIED leads. Online encyclopaedias, article abstracts and current consciousness reviews are research aids, not primary-text verification or scholarly approval.
+
+**Next authorised work:** obtain D-03/D-04 decisions and complete D-06 specialist review. Confirm the philosophical positions, theistic argument, nafs terminology, resurrection scope and current consciousness-science boundaries. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. No scholarly approval or publication clearance is implied.
+
+**Status:** Pre-drafting preparation only.
