@@ -1,49 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1040" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1050" role="img" aria-labelledby="title desc">
 <title id="title">سائنسی تحقیق کا تکراری چکر</title>
-<desc id="desc">تحقیق کے آٹھ باہم مربوط مراحل: سوال، سابقہ علم، ڈیزائن، ڈیٹا، تجزیہ، رپورٹ، تنقید اور نظرثانی۔ نچلا حصہ واضح کرتا ہے کہ تحقیق کا طریقہ سوال اور شعبے کے مطابق بدلتا ہے۔</desc>
+<desc id="desc">آٹھ الگ خانوں میں تحقیقی عمل: سوال، سابقہ علم، ڈیزائن، ڈیٹا جمع کرنا، تجزیہ، رپورٹ، تنقید اور نظرثانی۔ تیر ایک تکراری چکر بناتے ہیں اور بتاتے ہیں کہ مختلف علوم میں طریقے مختلف ہوسکتے ہیں۔</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8faf9"/><stop offset="1" stop-color="#edf2ef"/></linearGradient>
- <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#23352e" flood-opacity=".10"/></filter>
+ <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#23352e" flood-opacity=".09"/></filter>
  <marker id="arr" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0 L0 6 L8 3 Z" fill="#61756a"/></marker>
 </defs>
-<rect width="1440" height="1040" rx="34" fill="url(#bg)"/>
+<rect width="1440" height="1050" rx="34" fill="url(#bg)"/>
 <text x="720" y="78" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="48" font-weight="700" fill="#173d34">سائنسی تحقیق کا تکراری چکر</text>
-<text x="720" y="128" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="24" fill="#566b61">سوال سے شواہد، تجزیے، تنقید اور نظرثانی تک</text>
+<text x="720" y="128" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="24" fill="#566b61">سوال، شواہد، تجزیہ، تنقید اور نظرثانی</text>
 <g filter="url(#shadow)" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
- <rect x="475" y="185" width="490" height="100" rx="22" fill="#e5f0fa" stroke="#5488b0" stroke-width="3"/>
- <text x="720" y="229" font-size="31" font-weight="700" fill="#255777">۱۔ تحقیقی سوال</text><text x="720" y="264" font-size="20" fill="#557287">مسئلہ واضح اور محدود کریں</text>
+ <rect x="100" y="180" width="430" height="100" rx="22" fill="#e5f0fa" stroke="#5488b0" stroke-width="3"/>
+ <text x="315" y="224" font-size="30" font-weight="700" fill="#255777">۱۔ تحقیقی سوال</text><text x="315" y="258" font-size="20" fill="#557287">مسئلہ واضح اور محدود کریں</text>
 
- <rect x="905" y="340" width="430" height="100" rx="22" fill="#eeeaf7" stroke="#857aab" stroke-width="3"/>
- <text x="1120" y="384" font-size="29" font-weight="700" fill="#50476f">۲۔ سابقہ علم</text><text x="1120" y="419" font-size="20" fill="#6b6485">ماخذ اور ادبی جائزہ</text>
+ <rect x="760" y="180" width="430" height="100" rx="22" fill="#eeeaf7" stroke="#857aab" stroke-width="3"/>
+ <text x="975" y="224" font-size="30" font-weight="700" fill="#50476f">۲۔ سابقہ علم</text><text x="975" y="258" font-size="20" fill="#6b6485">ماخذ اور ادبی جائزہ</text>
 
- <rect x="905" y="520" width="430" height="100" rx="22" fill="#e7f2eb" stroke="#5d9276" stroke-width="3"/>
- <text x="1120" y="564" font-size="29" font-weight="700" fill="#2c6649">۳۔ تحقیقی ڈیزائن</text><text x="1120" y="599" font-size="20" fill="#5c7e6a">طریقہ، نمونہ اور متغیرات</text>
+ <rect x="760" y="370" width="430" height="100" rx="22" fill="#e7f2eb" stroke="#5d9276" stroke-width="3"/>
+ <text x="975" y="414" font-size="30" font-weight="700" fill="#2c6649">۳۔ تحقیقی ڈیزائن</text><text x="975" y="448" font-size="20" fill="#5c7e6a">طریقہ، نمونہ اور متغیرات</text>
 
- <rect x="475" y="680" width="490" height="100" rx="22" fill="#f8ede2" stroke="#b7895b" stroke-width="3"/>
- <text x="720" y="724" font-size="31" font-weight="700" fill="#81572f">۴۔ ڈیٹا جمع کرنا</text><text x="720" y="759" font-size="20" fill="#8a7258">مشاہدہ، تجربہ اور پیمائش</text>
+ <rect x="100" y="370" width="430" height="100" rx="22" fill="#f8ede2" stroke="#b7895b" stroke-width="3"/>
+ <text x="315" y="414" font-size="30" font-weight="700" fill="#81572f">۴۔ ڈیٹا جمع کرنا</text><text x="315" y="448" font-size="20" fill="#8a7258">مشاہدہ، تجربہ اور پیمائش</text>
 
- <rect x="105" y="520" width="430" height="100" rx="22" fill="#e5f0fa" stroke="#5488b0" stroke-width="3"/>
- <text x="320" y="564" font-size="29" font-weight="700" fill="#255777">۵۔ تجزیہ</text><text x="320" y="599" font-size="20" fill="#557287">ڈیٹا، فرق اور غیر یقینی</text>
+ <rect x="100" y="560" width="430" height="100" rx="22" fill="#e5f0fa" stroke="#5488b0" stroke-width="3"/>
+ <text x="315" y="604" font-size="30" font-weight="700" fill="#255777">۵۔ تجزیہ</text><text x="315" y="638" font-size="20" fill="#557287">ڈیٹا، فرق اور غیر یقینی</text>
 
- <rect x="105" y="340" width="430" height="100" rx="22" fill="#eeeaf7" stroke="#857aab" stroke-width="3"/>
- <text x="320" y="384" font-size="29" font-weight="700" fill="#50476f">۶۔ رپورٹ</text><text x="320" y="419" font-size="20" fill="#6b6485">طریقہ، نتائج اور حدود</text>
+ <rect x="760" y="560" width="430" height="100" rx="22" fill="#eeeaf7" stroke="#857aab" stroke-width="3"/>
+ <text x="975" y="604" font-size="30" font-weight="700" fill="#50476f">۶۔ رپورٹ</text><text x="975" y="638" font-size="20" fill="#6b6485">طریقہ، نتائج اور حدود</text>
 
- <rect x="475" y="850" width="490" height="100" rx="22" fill="#e7f2eb" stroke="#5d9276" stroke-width="3"/>
- <text x="720" y="894" font-size="29" font-weight="700" fill="#2c6649">۷۔ تنقید اور تصدیق</text><text x="720" y="929" font-size="20" fill="#5c7e6a">آزاد جانچ اور تکرار</text>
+ <rect x="760" y="750" width="430" height="100" rx="22" fill="#e7f2eb" stroke="#5d9276" stroke-width="3"/>
+ <text x="975" y="794" font-size="30" font-weight="700" fill="#2c6649">۷۔ تنقید اور تصدیق</text><text x="975" y="828" font-size="20" fill="#5c7e6a">آزاد جانچ اور تکرار</text>
 
- <rect x="475" y="340" width="490" height="100" rx="22" fill="#f8ede2" stroke="#b7895b" stroke-width="3"/>
- <text x="720" y="384" font-size="29" font-weight="700" fill="#81572f">۸۔ نظرثانی / نیا سوال</text><text x="720" y="419" font-size="20" fill="#8a7258">نئے شواہد سے اصلاح</text>
+ <rect x="100" y="750" width="430" height="100" rx="22" fill="#f8ede2" stroke="#b7895b" stroke-width="3"/>
+ <text x="315" y="794" font-size="30" font-weight="700" fill="#81572f">۸۔ نظرثانی / نیا سوال</text><text x="315" y="828" font-size="20" fill="#8a7258">نئے شواہد سے اصلاح</text>
 </g>
 <g fill="none" stroke="#61756a" stroke-width="5" marker-end="url(#arr)" stroke-linecap="round" stroke-linejoin="round">
- <path d="M965 235 C1040 240 1120 260 1120 340"/>
- <path d="M1120 440 V520"/>
- <path d="M905 570 C830 628 820 648 790 680"/>
- <path d="M475 730 C390 724 320 680 320 620"/>
- <path d="M320 520 V440"/>
- <path d="M535 390 H475"/>
- <path d="M720 440 V850"/>
- <path d="M475 900 C280 900 60 820 60 560 V390 H105"/>
+ <path d="M530 230 H760"/>
+ <path d="M975 280 V370"/>
+ <path d="M760 420 H530"/>
+ <path d="M315 470 V560"/>
+ <path d="M530 610 H760"/>
+ <path d="M975 660 V750"/>
+ <path d="M760 800 H530"/>
+ <path d="M100 800 H48 V230 H100"/>
 </g>
-<rect x="165" y="975" width="1110" height="45" rx="18" fill="#193f36"/>
-<text x="720" y="1006" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="20" fill="#ffffff">یہ عمومی خاکہ ہے؛ ہر شعبے میں مراحل، ترتیب اور طریقے مختلف ہوسکتے ہیں۔</text>
+<rect x="150" y="920" width="1140" height="72" rx="22" fill="#193f36"/>
+<text x="720" y="965" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="22" fill="#ffffff">یہ عمومی خاکہ ہے؛ ہر شعبے میں طریقے اور ترتیب سوال کے مطابق بدل سکتے ہیں۔</text>
 </svg>
