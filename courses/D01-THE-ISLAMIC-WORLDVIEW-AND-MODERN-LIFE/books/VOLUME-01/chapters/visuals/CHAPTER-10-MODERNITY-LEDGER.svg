@@ -1,29 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">Modernity's ledger: benefits, concerns and fair assessment</title>
-<desc id="desc">A balanced two-column ledger lists potential benefits such as medicine, education, connectivity and rights awareness, and possible concerns such as consumerism, fragmented attention, isolation and unequal access. A bottom row gives five questions for fair assessment.</desc>
-<rect width="1200" height="760" fill="#f8f7f2"/>
-<text x="600" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#19344d">MODERNITY'S LEDGER</text>
-<text x="600" y="94" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#475569">A fair assessment avoids both blind praise and blanket rejection</text>
-<rect x="65" y="130" width="515" height="350" rx="20" fill="#e2eee5" stroke="#47765a" stroke-width="3"/>
-<rect x="620" y="130" width="515" height="350" rx="20" fill="#f1e8dd" stroke="#98704b" stroke-width="3"/>
-<text x="322" y="180" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#244a34">POTENTIAL GOODS</text>
-<text x="877" y="180" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#68472d">POSSIBLE DISCONTENTS</text>
-<g font-family="Arial,sans-serif" font-size="23" fill="#243b32">
-<text x="112" y="238">• Medicine and public health</text><text x="112" y="294">• Literacy and education</text><text x="112" y="350">• Connectivity and knowledge access</text><text x="112" y="406">• Awareness of rights and justice</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
+<title id="title">Modernity's ledger: potential goods, possible discontents and fair assessment</title>
+<desc id="desc">A balanced comparison chart. Potential goods include medicine and public health, literacy and education, connectivity and knowledge access, and rights awareness. Possible discontents include consumerism and status pressure, fragmented attention, social disconnection and unequal access. A lower assessment panel asks about evidence, who benefits, who bears costs, ethical values, and alternatives. A note says the items are possibilities, not universal outcomes.</desc>
+<rect width="1400" height="980" fill="#f8fafc"/>
+<text x="700" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#172554">Modernity's Ledger</text>
+<text x="700" y="102" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#475569">Assess concrete changes — not slogans about “modern” or “old”</text>
+<rect x="65" y="150" width="610" height="430" rx="24" fill="#e2f0e7" stroke="#3f7653" stroke-width="4"/>
+<rect x="725" y="150" width="610" height="430" rx="24" fill="#f5e9df" stroke="#986a46" stroke-width="4"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<text x="370" y="205" font-size="30" font-weight="700" fill="#1f5132">POTENTIAL GOODS</text>
+<text x="1030" y="205" font-size="30" font-weight="700" fill="#71482d">POSSIBLE DISCONTENTS</text>
 </g>
-<g font-family="Arial,sans-serif" font-size="23" fill="#553f2e">
-<text x="667" y="238">• Consumerism and status pressure</text><text x="667" y="294">• Fragmented attention</text><text x="667" y="350">• Isolation and weakened connection</text><text x="667" y="406">• Unequal access and exploitation</text>
+<g font-family="Arial,sans-serif" font-size="24" fill="#244333">
+<circle cx="125" cy="270" r="8" fill="#3f7653"/><text x="153" y="278">Medicine and public health</text>
+<circle cx="125" cy="345" r="8" fill="#3f7653"/><text x="153" y="353">Literacy, education and research</text>
+<circle cx="125" cy="420" r="8" fill="#3f7653"/><text x="153" y="428">Connectivity and knowledge access</text>
+<circle cx="125" cy="495" r="8" fill="#3f7653"/><text x="153" y="503">Awareness of rights and justice</text>
 </g>
-<text x="600" y="525" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#19344d">ASK BEFORE YOU ACCEPT OR REJECT</text>
-<g fill="#e3eaf1" stroke="#49677f" stroke-width="2">
-<rect x="55" y="558" width="205" height="115" rx="15"/><rect x="285" y="558" width="205" height="115" rx="15"/><rect x="515" y="558" width="205" height="115" rx="15"/><rect x="745" y="558" width="205" height="115" rx="15"/><rect x="975" y="558" width="170" height="115" rx="15"/>
+<g font-family="Arial,sans-serif" font-size="24" fill="#5e432f">
+<circle cx="785" cy="270" r="8" fill="#986a46"/><text x="813" y="278">Consumerism and status pressure</text>
+<circle cx="785" cy="345" r="8" fill="#986a46"/><text x="813" y="353">Fragmented attention</text>
+<circle cx="785" cy="420" r="8" fill="#986a46"/><text x="813" y="428">Social disconnection</text>
+<circle cx="785" cy="495" r="8" fill="#986a46"/><text x="813" y="503">Unequal access and exploitation</text>
 </g>
-<g font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#19344d" text-anchor="middle">
-<text x="157" y="604">What is</text><text x="157" y="630">the evidence?</text>
-<text x="387" y="604">Who benefits</text><text x="387" y="630">and who loses?</text>
-<text x="617" y="604">What harms</text><text x="617" y="630">may occur?</text>
-<text x="847" y="604">Which values</text><text x="847" y="630">are involved?</text>
-<text x="1060" y="604">Better</text><text x="1060" y="630">alternatives?</text>
+<rect x="85" y="620" width="1230" height="240" rx="22" fill="#e7edf4" stroke="#526d86" stroke-width="3"/>
+<text x="700" y="674" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#1e3a5f">A FAIR ASSESSMENT</text>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#263f59">
+<rect x="115" y="710" width="215" height="105" rx="14" fill="#fff" stroke="#71869a" stroke-width="2"/>
+<rect x="365" y="710" width="215" height="105" rx="14" fill="#fff" stroke="#71869a" stroke-width="2"/>
+<rect x="615" y="710" width="215" height="105" rx="14" fill="#fff" stroke="#71869a" stroke-width="2"/>
+<rect x="865" y="710" width="175" height="105" rx="14" fill="#fff" stroke="#71869a" stroke-width="2"/>
+<rect x="1075" y="710" width="205" height="105" rx="14" fill="#fff" stroke="#71869a" stroke-width="2"/>
+<text x="222" y="753" font-size="20" font-weight="700">What is</text><text x="222" y="782" font-size="20">the evidence?</text>
+<text x="472" y="753" font-size="20" font-weight="700">Who benefits?</text><text x="472" y="782" font-size="20">Who is excluded?</text>
+<text x="722" y="753" font-size="20" font-weight="700">What costs</text><text x="722" y="782" font-size="20">or harms arise?</text>
+<text x="952" y="753" font-size="20" font-weight="700">Which values</text><text x="952" y="782" font-size="20">are involved?</text>
+<text x="1177" y="753" font-size="20" font-weight="700">Is there a</text><text x="1177" y="782" font-size="20">better option?</text>
 </g>
-<text x="600" y="720" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#475569">These are evaluation prompts, not claims that every society experiences each item in the same way.</text>
+<text x="700" y="910" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#475569">These are possible benefits and concerns, not universal outcomes or proof of one causal explanation.</text>
+<text x="700" y="942" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#64748b">Consider context, access, safety, human dignity and the rights of others.</text>
 </svg>
