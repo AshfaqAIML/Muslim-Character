@@ -2168,3 +2168,42 @@ All research-register entries remain UNVERIFIED leads. Online encyclopaedias, ar
 **Next authorised work:** obtain D-03/D-04 decisions and complete D-06 specialist review. Confirm the philosophical positions, theistic argument, nafs terminology, resurrection scope and current consciousness-science boundaries. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. No scholarly approval or publication clearance is implied.
 
 **Status:** Pre-drafting preparation only.
+
+
+## D03 — Chapter 09 — Ethics and Moral Responsibility
+
+**Current state (21 December 2026):** The Chapter 09 pre-drafting research and specialist-review dossier is committed. Chapters 01–09 now have dossiers. No learner manuscript, teacher answer key or final teaching visuals have been created. D03 manuscript progress remains **0/17**.
+
+**Dossier:** [Chapter 09 — Ethics and Moral Responsibility pre-drafting research and review dossier](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/research-dossiers/CHAPTER-09-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md).
+
+**Specific conceptual and editorial issues:**
+- The outline's list “realism, relativism and emotivism” is not one mutually exclusive taxonomy. Realism concerns moral truth/value, relativism concerns dependence on standards, and emotivism concerns the meaning/function of moral judgments. The teaching diagram must show the dimensions separately.
+- Distinguish descriptive cultural disagreement from metaethical relativism; do not assume disagreement proves relativism.
+- Explain Hume's is/ought problem narrowly: a purely descriptive set of premises does not yield a normative conclusion without a value/ought bridge premise. Facts remain relevant to moral reasoning; the interpretation and scope of Hume's argument are contested.
+- Evolutionary explanations may explain the origins of moral dispositions and cooperation, but they do not by themselves settle moral justification. Evolutionary debunking arguments and realist responses both need fair presentation.
+- The Euthyphro dilemma originated in Plato's discussion of piety and was later extended to moral obligation. Present its two horns and distinguish divine command, divine nature, obligation and moral value; do not declare a single universal Islamic answer.
+- Ashʿarī and Māturīdī approaches must be compared through moral ontology, moral epistemology and the grounding of obligation. Do not portray Ashʿarīs as irrationalists or Māturīdīs as merely Muʿtazilī; later Ashʿarī thought and school-internal variation matter.
+- Recent research by Ayman Shihadeh specifically warns against the common caricature that Ashʿarīs were simply anti-rationalist. This requires reading the late 11th–12th century debate in its historical context.
+- A02 Chapter 11 already teaches the basic Hanafi-Māturīdī approach to qadar, choice, effort and accountability. D03 should extend it philosophically, not duplicate or silently revise its creed explanation.
+- Kasb, ikhtiyār, qudrah and divine creation require qualified specialist treatment. Do not map medieval kalām schools directly onto modern compatibilist or libertarian labels.
+- Praise and blame require analysis of intention, knowledge, capacity, voluntariness, control and coercion, but the chapter must distinguish moral responsibility from case-specific legal liability and must not issue fiqh rulings.
+- The “moral life as worship” subtopic must be bounded against B01 Akhlaq and B03 Tazkiyah, which own the systematic character and spiritual-purification curricula.
+
+**Blocking decisions and evidence requirements:**
+- D-03 — curriculum owner must approve, revise or reject the proposed chapter-to-volume allocation.
+- D-04 — curriculum owner must approve, revise or reject the proposed two-part grouping.
+- D-06 — qualified philosophy and kalam specialists must review the D03 blueprint and this chapter's treatment before manuscript writing.
+- Confirm the approved scholarly orientation and appoint named Ashʿarī, Hanafi-Māturīdī/Ahl-e-Sunnat, metaethics, Hume/evolutionary ethics and free-will reviewers.
+- Select exact primary texts and printed editions from Plato, Hume, al-Ashʿarī, al-Māturīdī and the selected later kalām commentators.
+- Decide which response strategies answer which aspect of the Euthyphro problem; distinguish moral ontology, moral knowledge and obligation.
+- Verify selected Ashʿarī–Māturīdī comparisons against primary texts and peer-reviewed research; record internal variation and historical context.
+- Cross-reference and reconcile D03 with A02 Chapter 11 after qualified scholarly review; the current A02 draft itself is awaiting review.
+- Define the selected framework for praise/blame and coercion; keep legal rulings outside the D03 chapter.
+- Select Qur'anic and Hadith passages only through the approved source policy; no Qur'anic or Hadith wording is quoted in the dossier.
+- Complete separate scholarly, educational, editorial, Urdu/Arabic, safeguarding and accessibility reviews.
+
+All research-register entries remain UNVERIFIED leads. Secondary research is for scholarly orientation only; it is not a substitute for primary-text collation or doctrinal approval.
+
+**Next authorised work:** obtain D-03/D-04 decisions and complete D-06 specialist review. Confirm the adopted metaethical diagram, Euthyphro response, Ashʿarī–Māturīdī source selection, A02 cross-reference and criteria for responsibility. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. No scholarly approval or publication clearance is implied.
+
+**Status:** Pre-drafting preparation only.
