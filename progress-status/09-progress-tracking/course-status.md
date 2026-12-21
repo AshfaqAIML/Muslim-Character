@@ -1689,6 +1689,17 @@ D01 — *The Islamic Worldview and Modern Life*, Chapter 01 — *What Is a World
 No Qur'anic or Hadith wording is quoted. Course-level Qur'anic and Hadith references and classical works are research leads only. All source entries remain UNVERIFIED pending selected printed Mushaf/translation and scholarly editions, contextual collation and qualified human review. The manuscript does not claim scholarly, educational, editorial, safeguarding or publication approval. D-03 and D-04 remain curriculum-owner decisions. Urdu proofreading, accessibility testing and all review gates remain open.
 
 
+### D01 — Chapter 12 initial editorial package — 21 December 2026
+
+Chapter 12 — *Living With an Islamic Worldview Today* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Six-Part Worldview Framework SVG and Contemporary Decision Worksheet SVG. D01 now has **12/12 initial manuscripts, 12/12 answer keys, 12/12 source registers and 24/24 SVG visuals**.
+
+The package follows the approved three-topic outline: (1) assemble the six-part framework—reality, purpose, knowledge, responsibility, freedom and identity—and express it in daily and weekly life; (2) work through a contemporary case, respect legitimate scholarly differences and write a reasoned decision; and (3) practise annual worldview review, choose beneficial scholarly companionship and close the course with a clearly identified original Urdu supplication.
+
+The case study is explicitly hypothetical and concerns a potentially AI-generated viral claim. It teaches verification, restraint, correction and referral to technical expertise; it does not claim that detection tools can conclusively authenticate all media. The six-part framework is identified as a pedagogical synthesis of the course, not a formal creed formula or direct scriptural quotation. The closing Urdu supplication is original course wording, not a transmitted Qur'anic or Prophetic text.
+
+No Qur'anic or Hadith wording is quoted. Course-level Qur'anic locators 2:30, 2:143, 4:135, 16:90, 17:70, 49:13, 51:56 and 67:2 remain UNVERIFIED. Hadith source areas in Sahih al-Bukhari and Sahih Muslim require exact report, edition-specific numbering, wording and commentary verification. Classical works are research directions only, not verified citations. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly review, printed-source collation, specialist Hadith verification, AI/media technical review, Urdu/Arabic proofreading, educational, safeguarding, editorial and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+
+
 ### D01 — Chapter 11 initial editorial package — 21 December 2026
 
 Chapter 11 — *Identity and the Muslim Ummah* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Identity Layers Diagram SVG and Ummah Contribution Planner SVG. D01 progress is **11/12 manuscripts, 11/12 answer keys, 11/12 source registers and 22/24 SVG visuals**.
