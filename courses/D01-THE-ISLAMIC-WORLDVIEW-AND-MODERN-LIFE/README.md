@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapters 01–10 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–11 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -49,6 +49,22 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–10 n
 - [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
 - [Two gifts, one Giver diagram](books/VOLUME-01/chapters/visuals/CHAPTER-05-TWO-GIFTS-ONE-GIVER.svg)
 - [Reason and revelation response map](books/VOLUME-01/chapters/visuals/CHAPTER-05-REASON-AND-REVELATION-RESPONSE-MAP.svg)
+
+### Chapter 11 — Identity and the Muslim Ummah
+
+**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Identity Layers Diagram SVG and Ummah Contribution Planner SVG. It follows the approved three-topic outline: (1) layered identity and the distinction between Ummah, nation, ethnicity and language; (2) civic citizenship and Ummah solidarity in the nation-state and diaspora contexts; and (3) converting concern for Ummah-scale needs into safe, practical local contribution.
+
+The manuscript explains that religious belonging does not erase language, heritage or lawful civic duties. It distinguishes constructive love of homeland from blind nationalism, and global solidarity from unverified online outrage or paralysis. The practical activity asks learners to identify a need, verify information, find a local connection, plan a safe contribution and review its impact. Learners may use fictional or supervised plans and are not required to disclose private family, political or financial information.
+
+No Qur'anic or Hadith wording is quoted. Qur'anic locators 49:13, 3:103, 4:135, 8:46, 9:71 and 49:10 remain UNVERIFIED research leads. Hadith source areas concerning brotherhood and mutual support require exact collection, book/chapter, edition-specific numbering, wording, grading and commentary. Popular Farewell Sermon formulations are not quoted or treated as verified verbatim Prophetic wording; their individual reports require specialist Hadith research. Classical works and contemporary research are directions only, not verified citations.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly review, printed-source collation, specialist Hadith verification, legal/citizenship scope review, academic review of nationalism and diaspora, Urdu/Arabic proofreading, educational, safeguarding, editorial and accessibility checks remain pending. No scholarly approval, legal advice or publication clearance is implied.
+
+- [Chapter 11 manuscript](books/VOLUME-01/chapters/CHAPTER-11-IDENTITY-AND-THE-MUSLIM-UMMAH.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Identity layers diagram](books/VOLUME-01/chapters/visuals/CHAPTER-11-IDENTITY-LAYERS-DIAGRAM.svg)
+- [Ummah contribution planner](books/VOLUME-01/chapters/visuals/CHAPTER-11-UMMAH-CONTRIBUTION-PLANNER.svg)
 
 ### Chapter 10 — Modernity and Changing Social Values
 
