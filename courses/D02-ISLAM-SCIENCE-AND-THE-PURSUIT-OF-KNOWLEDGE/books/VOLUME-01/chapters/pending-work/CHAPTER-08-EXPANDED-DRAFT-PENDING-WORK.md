@@ -45,11 +45,11 @@
 - Confirm that the practical activity can be completed with safe materials and suitable adult supervision.
 
 ### Accessibility and visual QA
-- Validate both SVG files for XML well-formedness, title/description, RTL text support, font fallbacks and contrast.
-- Render both SVGs with Inkscape or an equivalent renderer and inspect every label, connector, arrow and footer.
-- Test both visuals at ordinary page width and enlarged zoom; check grayscale legibility.
-- Confirm that no line or label overlaps and that the diagram does not imply the eye and camera obscura are identical.
-- Check visual captions and alternative descriptions in the final learning platform.
+- Both SVG files parsed successfully with Python's XML parser; each includes SVG title and description metadata, RTL Urdu text and Arabic font fallbacks.
+- Both visuals were rendered with Inkscape at 1200 × 900 and visually inspected at standard view size.
+- Camera-obscura aperture/screen labels were repositioned after the first visual inspection; separate orange and blue ray markers were added and checked.
+- The profile diagram was visually inspected for text legibility, layout and flow; it explicitly avoids depicting a portrait or asserting that Ibn al-Haytham was the sole inventor of modern science.
+- Enlarged 200% zoom, browser-native rendering, grayscale testing and learning-platform caption/alt-text integration remain open.
 
 ## Research boundaries
 
@@ -64,8 +64,8 @@
 - Learner manuscript: Expanded draft prepared; page-level source collation pending.
 - Teacher answer key: Expanded; specialist validation pending.
 - Source register: Expanded; every item preliminary/not fully page-verified.
-- Camera obscura SVG: Revised draft; render and visual inspection pending.
-- Ibn al-Haytham profile SVG: Revised draft; render and visual inspection pending.
+- Camera obscura SVG: Rendered and standard-size visual inspection complete; browser/zoom/grayscale checks pending.
+- Ibn al-Haytham profile SVG: Rendered and standard-size visual inspection complete; browser/zoom/grayscale checks pending.
 - Scholarly review: Pending.
 - Educational review: Pending.
 - Urdu copy-editing and accessibility review: Pending.
