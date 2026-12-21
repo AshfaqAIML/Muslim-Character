@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D02
 
-This D02 workspace contains the course architecture, volume specifications and chapter outlines, plus initial Urdu-first editorial packages for Chapters 01–14. The manuscript is an unreviewed draft; its source register is preliminary and all leads remain UNVERIFIED. No scholarly approval or publication clearance is implied.
+This D02 workspace contains the course architecture, volume specifications and chapter outlines, plus initial Urdu-first editorial packages for Chapters 01–15. The manuscript is an unreviewed draft; its source register is preliminary and all leads remain UNVERIFIED. No scholarly approval or publication clearance is implied.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This D02 workspace contains the course architecture, volume specifications and c
 - Core textbook: *Islam and Science: Revelation, Investigation, Discovery and Human Knowledge*
 - Planned volumes: 2 · Planned chapters: 15
 - Target age: 14–25 · Prerequisites: A01, A04 and D01
-- Status: **Chapters 01–14 initial packages drafted (14/15); Chapter 15 remains planned**
+- Status: **Chapters 01–15 initial packages drafted (15/15); all 15 chapter packages are present, with scholarly and publication review still pending**
 
 ## Chapter production status
 
@@ -35,7 +35,7 @@ This D02 workspace contains the course architecture, volume specifications and c
 - **Chapter 12 — The History of Scientific Method:** initial five-file Urdu-first package committed in Volume II; source collation and all review gates remain open.
 - **Chapter 13 — Islam, Contemporary Science and Technology:** initial five-file Urdu-first package committed in Volume II; source collation and all review gates remain open.
 - **Chapter 14 — Scientific Misconceptions and Weak Arguments:** initial five-file Urdu-first package committed in Volume II; source collation and all review gates remain open.
-- **Chapter 15 — Scientific Responsibility and Human Welfare:** architecture and outline only; no manuscript yet.
+- **Chapter 15 — Scientific Responsibility and Human Welfare:** initial five-file Urdu-first package committed in Volume II; all source and review gates remain open. This completes the initial 15/15 chapter-package sequence.
 
 ## How to write a chapter here
 
