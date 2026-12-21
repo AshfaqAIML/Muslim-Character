@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="850" viewBox="0 0 1300 850" role="img" aria-labelledby="title desc">
+<title id="title">Nasir al-Din al-Tusi scholarly network map</title>
+<desc id="desc">A diagram showing Tusi's documented early education: in Tus with his father and uncle, in Nishapur with Farid al-Din al-Damad and Qutb al-Din al-Misri, and in Mosul with Kamal al-Din ibn Yunus. A separate dotted patronage link connects Hülegü Khan to the Maragha Observatory project, where Tusi later worked. The diagram distinguishes teachers from patron and institution.</desc>
+<rect width="1300" height="850" fill="#f5f6f2"/>
+<text x="650" y="58" text-anchor="middle" font-family="sans-serif" font-size="35" font-weight="700" fill="#203849">نصیر الدین طوسی: ایک علمی نیٹ ورک</text>
+<text x="650" y="98" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#5b6d72">Nasir al-Din al-Tusi · study journey and later institutional setting</text>
+<g font-family="sans-serif">
+<rect x="460" y="140" width="380" height="95" rx="18" fill="#e4ede9" stroke="#557d73" stroke-width="3"/>
+<text x="650" y="182" text-anchor="middle" font-size="27" font-weight="700" fill="#233849">نصیر الدین طوسی</text>
+<text x="650" y="213" text-anchor="middle" font-size="18" fill="#526a70">1201–1274 · عالم، ریاضی دان اور ماہرِ فلکیات</text>
+<path d="M650 235 V280 M650 280 H210 V330 M650 280 H650 V330 M650 280 H1090 V330" fill="none" stroke="#3b7580" stroke-width="5"/>
+<rect x="65" y="330" width="290" height="210" rx="18" fill="#fff" stroke="#6b8990" stroke-width="2"/>
+<text x="210" y="374" text-anchor="middle" font-size="25" font-weight="700" fill="#233849">طوس</text>
+<text x="210" y="417" text-anchor="middle" font-size="20" fill="#405a62">والد</text>
+<text x="210" y="447" text-anchor="middle" font-size="17" fill="#5b6d72">روایتی / دینی و عقلی علوم</text>
+<text x="210" y="489" text-anchor="middle" font-size="20" fill="#405a62">چچا</text>
+<text x="210" y="519" text-anchor="middle" font-size="17" fill="#5b6d72">فلسفۂ مابعد الطبیعیات</text>
+<rect x="505" y="330" width="290" height="210" rx="18" fill="#fff" stroke="#6b8990" stroke-width="2"/>
+<text x="650" y="374" text-anchor="middle" font-size="25" font-weight="700" fill="#233849">نیشاپور</text>
+<text x="650" y="417" text-anchor="middle" font-size="19" fill="#405a62">فرید الدین داماد</text>
+<text x="650" y="447" text-anchor="middle" font-size="17" fill="#5b6d72">فلسفہ</text>
+<text x="650" y="489" text-anchor="middle" font-size="19" fill="#405a62">قطب الدین مصری</text>
+<text x="650" y="519" text-anchor="middle" font-size="17" fill="#5b6d72">طب</text>
+<rect x="945" y="330" width="290" height="210" rx="18" fill="#fff" stroke="#6b8990" stroke-width="2"/>
+<text x="1090" y="374" text-anchor="middle" font-size="25" font-weight="700" fill="#233849">موصل</text>
+<text x="1090" y="417" text-anchor="middle" font-size="19" fill="#405a62">کمال الدین ابن یونس</text>
+<text x="1090" y="447" text-anchor="middle" font-size="17" fill="#5b6d72">ریاضی اور فلکیات</text>
+<text x="1090" y="497" text-anchor="middle" font-size="16" fill="#7b6a53">1220ء کی دہائی</text>
+<path d="M650 540 V610" stroke="#8a7652" stroke-width="5" stroke-dasharray="11 10"/>
+<rect x="455" y="610" width="390" height="130" rx="18" fill="#eee8db" stroke="#9b835a" stroke-width="3"/>
+<text x="650" y="655" text-anchor="middle" font-size="26" font-weight="700" fill="#4b422f">مراغہ کی رصدگاہ</text>
+<text x="650" y="692" text-anchor="middle" font-size="19" fill="#665942">1259ء سے علمی منصوبہ · طوسی نمایاں منتظم</text>
+<rect x="65" y="620" width="290" height="120" rx="18" fill="#f1e8e4" stroke="#b37c67" stroke-width="2"/>
+<text x="210" y="662" text-anchor="middle" font-size="24" font-weight="700" fill="#6e4032">ہلاکو خان</text>
+<text x="210" y="700" text-anchor="middle" font-size="18" fill="#7a5146">رصدگاہ کا سیاسی سرپرست</text>
+<path d="M355 680 H455" stroke="#b16b50" stroke-width="5" stroke-dasharray="12 9"/>
+<rect x="945" y="620" width="290" height="120" rx="18" fill="#e8eef4" stroke="#8197ad" stroke-width="2"/>
+<text x="1090" y="661" text-anchor="middle" font-size="22" font-weight="700" fill="#344d68">علمی ٹیم اور وسائل</text>
+<text x="1090" y="694" text-anchor="middle" font-size="17" fill="#4c6176">آلات · کتب خانہ · مشاہدہ</text>
+<text x="1090" y="720" text-anchor="middle" font-size="16" fill="#4c6176">مختلف شعبوں کے اہلِ علم</text>
+<path d="M845 675 H945" stroke="#3b7580" stroke-width="5"/>
+<rect x="65" y="780" width="1170" height="48" rx="12" fill="#fff" stroke="#a8b3af"/>
+<path d="M95 804 H165" stroke="#3b7580" stroke-width="5"/>
+<text x="178" y="810" font-size="16" fill="#445a61">استاد / شاگرد یا علمی مطالعہ</text>
+<path d="M520 804 H590" stroke="#b16b50" stroke-width="5" stroke-dasharray="11 8"/>
+<text x="604" y="810" font-size="16" fill="#445a61">سرپرستی / ادارہ جاتی تعلق</text>
+<text x="1125" y="810" text-anchor="end" font-size="15" fill="#647779">ماخذ: Blake (2016) · خاکہ تعلیمی مقصد کے لیے</text>
+</g>
+</svg>
