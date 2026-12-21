@@ -33,6 +33,13 @@
 | D02-14-S12 | مذہبی اور سائنسی استدلال کے درمیان تعلق پر اضافی مطالعہ | Majid Daneshgar, “The Qur’an and Science, Part III: Makers of the Scientific Miraculousness,” *Zygon* 58(4) (2023), pp. 1005–1028, DOI: 10.1111/zygo.12930. https://onlinelibrary.wiley.com/doi/abs/10.1111/zygo.12930 | تاریخی تشکیل، مصنف کے بیان کردہ سماجی/سیاسی سیاق اور علمی تعبیر کے فرق کی جانچ | UNVERIFIED |
 | D02-14-S13 | علمی دیانت، معلوماتی ابلاغ اور misinformation کی حد | National Academies, *Understanding and Addressing Misinformation About Science* (2025), DOI: 10.17226/27894 | false, misleading, disinformation، benign simplification اور values disagreement کے فرق | UNVERIFIED |
 
+| D02-14-S14 | سائنسی طریقۂ کار اور اس کے مختلف طریقے | Stanford Encyclopedia of Philosophy, “Scientific Method,” substantive revision 8 August 2026. https://plato.stanford.edu/entries/scientific-method/ | طریقۂ کار، نظریہ سازی، مشاہدہ، تجربہ اور سائنسی طریقوں کی تنوع؛ متن کے تازہ ترین ورژن اور مصنف کی حوالہ جاتی بنیاد کی جانچ | UNVERIFIED |
+| D02-14-S15 | سائنسی نظریات اور مشاہداتی شواہد کا تعلق | Stanford Encyclopedia of Philosophy, “Theory and Observation in Science,” substantive revision 12 January 2026. https://plato.stanford.edu/entries/science-theory-observation/ | شواہد اور نظریات کے تعلق کی فلسفیانہ بحث؛ مخصوص تعریفوں اور حدود کا جائزہ | UNVERIFIED |
+| D02-14-S16 | سائنس، غیر سائنس اور pseudoscience میں امتیاز | Stanford Encyclopedia of Philosophy, “Science and Pseudo-Science.” https://plato.stanford.edu/entries/pseudo-science/ | یہ امتیاز کہ ہر non-science pseudoscience نہیں؛ سائنسی demarcation کے مختلف نظریات اور ماخذ کی موجودہ نظرِ ثانی | UNVERIFIED |
+| D02-14-S17 | سائنسی تحقیق میں reproducibility اور replicability | National Academies of Sciences, Engineering, and Medicine, *Reproducibility and Replicability in Science* (2019), DOI: 10.17226/25303. https://nap.nationalacademies.org/catalog/25303/reproducibility-and-replicability-in-science | اصطلاحات کی درست تعریف، مختلف شعبوں میں اطلاق، اور یہ احتیاط کہ تکرار اعتماد کا اہم راستہ ہے مگر واحد معیار نہیں | UNVERIFIED |
+| D02-14-S18 | یورپ میں 500–1000ء کے تاریخی تنوع اور ادارہ جاتی تسلسل | Julia M. H. Smith, *Europe after Rome: A New Cultural History 500–1000* (Oxford University Press, 2007), DOI: 10.1093/acprof:oso/9780192892638.001.0001. https://academic.oup.com/book/10212 | کتاب کے متعلقہ ابواب، اصل مصادر، علاقائی مطالعے اور مصنف کے استدلال کی جانچ؛ پورے یورپ پر غیر ضروری تعمیم سے بچیں | UNVERIFIED |
+| D02-14-S19 | 400–800ء میں یورپ و بحیرۂ روم کی علاقائی تاریخ | Chris Wickham, *Framing the Early Middle Ages: Europe and the Mediterranean, 400–800* (Oxford University Press, 2005), DOI: 10.1093/acprof:oso/9780199264490.001.0001. https://academic.oup.com/book/27643 | دستاویزی اور آثارِ قدیمہ کے شواہد کا تقابل؛ علاقائی تبدیلی اور تسلسل کے دعووں کی اصل ابواب سے جانچ | UNVERIFIED |
+
 ## دعوے اور مطلوبہ ثبوت
 
 | مسودے کا دعویٰ | کیا ثابت کرنا ہوگا؟ | اشاعت سے پہلے شرط |
@@ -43,6 +50,10 @@
 | بعض concordist دعوے مبالغہ آمیز ہو سکتے ہیں | مخصوص آیت، اصل عربی، سیاق، تفسیر، سائنسی ماخذ اور scientific consensus | ہر دعویٰ الگ جانچیں؛ تمام i'jaz ʿilmi مباحث کو ایک ہی درجے میں نہ رکھیں |
 | بعض ناقدین cherry-picked history استعمال کرتے ہیں | انتخابی شواہد، غائب سیاق، مختلف علاقوں اور periods کو نظر انداز کرنے کی مثال | مخصوص مصنف/متن اور اس کے اصل تاریخی حوالوں کی جانچ |
 | double standard سے بچنا ضروری ہے | اپنے اور مخالف موقف کے لیے یکساں source criteria | آڈٹ میں ایک ہی rubric کا عملی اطلاق دکھائیں |
+
+| سائنس اور pseudoscience کی حد | سائنس، غیر سائنس، ناقص سائنس اور pseudoscience کے فرق پر فلسفیانہ بحث | تعریف کو کسی ایک سائنسی شعبے یا مذہبی مباحث پر غیر ضروری طور پر لاگو نہ کریں؛ S14–S16 کا مکمل مطالعہ |
+| سائنسی نتیجے کی تکرار | reproducibility/replicability اور سائنسی خود اصلاح | NASEM 2019 کی اصطلاحات اور caveats؛ انہیں واحد ثبوتی معیار نہ بنائیں؛ S17 |
+| ابتدائی قرونِ وسطیٰ کی علاقائی تاریخ | یورپ 400–1000ء میں علاقائی تنوع، تسلسل اور تبدیلی | Smith اور Wickham کی متعلقہ جلدوں/ابواب سے page-level claim collation؛ S18–S19 |
 
 ## قرآنی اور حدیثی ماخذ
 
@@ -74,4 +85,4 @@ SVG میں رنگ کے بغیر بھی معنی واضح ہوں؛ اردو عب�
 - [ ] SVG accessibility اور RTL جانچ
 - [ ] تمام citations کی edition/page-level collation
 
-**حتمی حیثیت:** UNVERIFIED — source collation and specialist review pending.
+**حتمی حیثیت:** UNVERIFIED — source collation and specialist review pending. The additional leads D02-14-S14 through D02-14-S19 are research leads only; none has received page-level verification or scholarly clearance.
