@@ -1,6 +1,6 @@
 ### D03 — Chapter 06 initial Urdu-first package — 22 December 2026
 
-Chapter 06 — *Metaphysics and the Question of Existence* (مابعد الطبیعیات اور وجود کا سوال) — now has a four-file working package committed on main: learner manuscript, separate instructor answer key, preliminary source register and package README.
+Chapter 06 — *Metaphysics and the Question of Existence* (مابعد الطبیعیات اور وجود کا سوال) — now has a four-file working package committed on main: learner manuscript, separate instructor answer key, preliminary source register and package README. All four package files were read back from GitHub after the course-status updates.
 
 **Package files**
 - [Learner manuscript](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapters/CHAPTER-06-METAPHYSICS-AND-EXISTENCE.md)
