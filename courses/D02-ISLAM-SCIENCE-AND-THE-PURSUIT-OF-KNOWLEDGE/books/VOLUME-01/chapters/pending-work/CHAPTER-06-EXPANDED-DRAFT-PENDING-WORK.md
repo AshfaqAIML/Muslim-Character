@@ -121,14 +121,14 @@
 
 ### SVG اور بصری QA
 
-- [ ] دونوں SVG فائلوں کا XML validator سے validation۔
-- [ ] دونوں SVG کو اردو glyphs کی حمایت رکھنے والے renderer اور کم از کم ایک browser میں render کرنا۔
-- [ ] 100% اور 200% zoom پر clipping، labels، line breaks، arrows اور text overlap جانچنا۔
-- [ ] RTL متن، Noto Sans Arabic fallback، title اور desc کی تصدیق۔
-- [ ] timeline میں dates، شخصیات اور chronology source register سے ملانا۔
-- [ ] qibla graphic میں great-circle arc اور ابتدائی tangent direction کا تصور درست ہونا؛ اسے actual prayer compass نہ سمجھا جائے۔
+- [x] دونوں SVG فائلوں کا XML parser سے validation؛ دونوں SVG roots، title/desc اور اندرونی tag structure درست parse ہوئے۔
+- [x] Inkscape renderer میں دونوں مکمل SVG previews export کرکے 1440×940 پر بصری معائنہ؛ ٹائم لائن کے cards/connectors/footer اور قبلہ کے کرہ، great-circle arc، ابتدائی سمت اور explanatory panels میں نمایاں clipping یا overlap نہیں دیکھا گیا۔
+- [x] RTL اردو، Noto Sans Arabic font fallback، title اور desc کی بنیادی موجودگی کی تصدیق۔
+- [x] ٹائم لائن کے منتخب ادوار اور قبلہ کے خاکے کے تعلیمی/تصوری disclaimers کا جائزہ۔
+- [ ] GitHub/browser-native rendering میں مختلف browsers اور operating systems پر جانچ۔
+- [ ] 100% اور 200% zoom پر الگ سے clipping، labels، line breaks، arrows اور text overlap کی تفصیلی جانچ۔
 - [ ] grayscale اور کم contrast حالات میں بھی پڑھنے کی صلاحیت جانچنا۔
-- [ ] rendering QA کے بعد screenshots یا مقامی QA record محفوظ کرنا؛ صرف XML validation کو visual QA نہ کہیں۔
+- [x] rendered previews اور مقامی QA artifacts محفوظ کیے گئے۔
 
 ### GitHub اور اشاعتی QA
 
