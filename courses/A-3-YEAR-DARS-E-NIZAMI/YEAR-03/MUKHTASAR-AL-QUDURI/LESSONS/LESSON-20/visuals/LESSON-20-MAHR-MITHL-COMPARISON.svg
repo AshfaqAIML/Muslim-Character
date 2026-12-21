@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+<title id="title">مہرِ مثل کے تقابلی اصول</title>
+<desc id="desc">قدوری کے مطابق مہرِ مثل کے لیے متعلقہ پدری رشتہ دار، تقابلی اوصاف اور مہرِ مسمّی کی حد۔</desc>
+<defs>
+  <style>
+    .bg{fill:#faf8f2}.ink{fill:#1d2a23}.muted{fill:#55614f}.green{fill:#1f3a30}.green2{fill:#e4ede7}.gold{fill:#f5edd9}.line{stroke:#b08a3e;stroke-width:2;fill:none}.card{fill:#fffdf7;stroke:#c9dbd1;stroke-width:2}.title{font:700 32px sans-serif}.head{font:700 22px sans-serif}.body{font:500 18px sans-serif}.small{font:500 15px sans-serif}
+  </style>
+</defs>
+<rect class="bg" width="1200" height="860"/>
+<rect x="28" y="26" width="1144" height="808" rx="28" fill="none" stroke="#c9dbd1" stroke-width="2"/>
+<text x="600" y="82" text-anchor="middle" class="title ink">مہرِ مثل کے تقابلی اصول</text>
+<text x="600" y="118" text-anchor="middle" class="small muted">مختصر القدوری — کتاب النکاح — صفحہ 225</text>
+<rect x="350" y="150" width="500" height="76" rx="18" class="green"/>
+<text x="600" y="198" text-anchor="middle" class="head" fill="#f7f5ef">مہرِ مثل کا تعین</text>
+<path class="line" d="M600 226 V270 H300 V296 M600 270 H900 V296"/>
+<rect x="74" y="296" width="452" height="190" rx="18" class="card"/>
+<text x="300" y="334" text-anchor="middle" class="head ink">قدوری کے بیان کردہ رشتہ دار</text>
+<text x="300" y="380" text-anchor="middle" class="body ink">بہنیں</text>
+<text x="300" y="417" text-anchor="middle" class="body ink">پھوپھیاں</text>
+<text x="300" y="454" text-anchor="middle" class="body ink">چچا زاد بہنیں</text>
+<rect x="674" y="296" width="452" height="190" rx="18" class="gold" stroke="#ddc488" stroke-width="2"/>
+<text x="900" y="334" text-anchor="middle" class="head ink">کب ماں اور خالائیں معیار نہیں؟</text>
+<text x="900" y="380" text-anchor="middle" class="body ink">جب وہ پدری قبیلے سے نہ ہوں</text>
+<text x="900" y="426" text-anchor="middle" class="small muted">ماں اسی پدری قبیلے سے ہو تو شرح میں</text>
+<text x="900" y="451" text-anchor="middle" class="small muted">اس کے مہر کے اعتبار کی گنجائش بیان ہوئی ہے۔</text>
+<path class="line" d="M300 486 V520 M900 486 V520"/>
+<rect x="74" y="520" width="1052" height="150" rx="18" class="green2" stroke="#a1c1b1" stroke-width="2"/>
+<text x="600" y="558" text-anchor="middle" class="head ink">قدوری کے آٹھ تقابلی اوصاف</text>
+<text x="600" y="602" text-anchor="middle" class="body ink">عمر • حسن • عفت • مال • عقل • دین • شہر • زمانہ</text>
+<text x="600" y="639" text-anchor="middle" class="small muted">شروح میں نسب اور بکارت/ثیوبت جیسے اضافی اوصاف بھی ذکر ہوئے ہیں۔</text>
+<rect x="74" y="704" width="1052" height="82" rx="18" class="card"/>
+<text x="600" y="739" text-anchor="middle" class="head ink">مہر کی حد</text>
+<text x="600" y="769" text-anchor="middle" class="body muted">مہرِ مسمّی مقرر ہو تو مہرِ مثل اس سے زیادہ نہیں؛ یہ محض حسابی اوسط نہیں۔</text>
+<text x="600" y="814" text-anchor="middle" class="small muted">یہ تاریخی فقہی تقابل ہے؛ انسانی کرامت یا جدید قانونی رہنمائی کا پیمانہ نہیں۔</text>
+</svg>
