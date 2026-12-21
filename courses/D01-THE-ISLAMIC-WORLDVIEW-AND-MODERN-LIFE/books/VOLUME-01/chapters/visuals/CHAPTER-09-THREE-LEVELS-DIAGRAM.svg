@@ -1,18 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
-<title id="title">Religion, culture and civilisation: three connected levels</title>
-<desc id="desc">An educational diagram showing revealed religious guidance, diverse local cultural expressions, and wider social institutions and achievements as related but distinct levels.</desc>
-<rect width="1200" height="720" fill="#f7f5ef"/>
-<text x="600" y="62" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#18324a">THREE CONNECTED LEVELS</text>
-<rect x="120" y="112" width="960" height="145" rx="22" fill="#dce8f2" stroke="#315a78" stroke-width="3"/>
-<text x="600" y="163" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#18324a">RELIGION · دین</text>
-<text x="600" y="207" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#18324a">Foundational revealed guidance · belief · worship · ethics</text>
-<path d="M600 258 V294" stroke="#526b7d" stroke-width="4"/><path d="M588 282 L600 296 L612 282" fill="none" stroke="#526b7d" stroke-width="4"/>
-<rect x="120" y="304" width="960" height="145" rx="22" fill="#e8e3d4" stroke="#89754b" stroke-width="3"/>
-<text x="600" y="355" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#4b402c">CULTURE · ثقافت</text>
-<text x="600" y="399" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#4b402c">Local and historical forms · language · food · dress · customs</text>
-<path d="M600 450 V486" stroke="#526b7d" stroke-width="4"/><path d="M588 474 L600 488 L612 474" fill="none" stroke="#526b7d" stroke-width="4"/>
-<rect x="120" y="496" width="960" height="145" rx="22" fill="#dce9df" stroke="#47765a" stroke-width="3"/>
-<text x="600" y="547" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#244a34">CIVILISATION · تہذیب</text>
-<text x="600" y="591" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#244a34">Collective institutions · knowledge · justice · arts · public life</text>
-<text x="600" y="683" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#4b5563">Related, not interchangeable · Cultural forms vary; ethical and religious principles guide evaluation</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="850" viewBox="0 0 1400 850" role="img" aria-labelledby="title desc">
+<title id="title">Religion, culture and civilisation: connected but distinct</title>
+<desc id="desc">Three connected panels explain religion as revealed guidance and religious life, culture as learned and changing shared forms, and civilisation as broad historical and institutional systems. Two-way arrows show mutual influence. A note says this is a teaching framework rather than a hierarchy and that no one culture represents all Muslims.</desc>
+<rect width="1400" height="850" fill="#f8fafc"/>
+<text x="700" y="60" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#172554">Three Connected Ideas</text>
+<text x="700" y="105" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#475569">Related in real life — distinct for careful study</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+  <rect x="60" y="165" width="390" height="420" rx="24" fill="#dbeafe" stroke="#1d4ed8" stroke-width="4"/>
+  <circle cx="255" cy="235" r="48" fill="#1d4ed8"/>
+  <path d="M255 201 L255 269 M221 235 H289" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <text x="255" y="330" font-size="34" font-weight="700" fill="#1e3a8a">RELIGION / DĪN</text>
+  <text x="255" y="375" font-size="21" font-weight="700" fill="#1e40af">Revealed guidance</text>
+  <text x="255" y="425" font-size="20" fill="#334155">Faith • Worship • Ethics</text>
+  <text x="255" y="459" font-size="20" fill="#334155">Moral purpose • Accountability</text>
+  <text x="255" y="520" font-size="17" fill="#1e3a8a">Text, interpretation and application</text>
+  <text x="255" y="548" font-size="17" fill="#1e3a8a">must be distinguished.</text>
+
+  <rect x="505" y="165" width="390" height="420" rx="24" fill="#fef3c7" stroke="#b45309" stroke-width="4"/>
+  <circle cx="700" cy="235" r="48" fill="#b45309"/>
+  <path d="M676 244 Q700 203 724 244 M682 253 H718" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <text x="700" y="330" font-size="34" font-weight="700" fill="#78350f">CULTURE</text>
+  <text x="700" y="375" font-size="21" font-weight="700" fill="#92400e">Learned shared forms</text>
+  <text x="700" y="425" font-size="20" fill="#334155">Language • Food • Dress</text>
+  <text x="700" y="459" font-size="20" fill="#334155">Customs • Arts • Memory</text>
+  <text x="700" y="520" font-size="17" fill="#78350f">Varies by time, place and group;</text>
+  <text x="700" y="548" font-size="17" fill="#78350f">changes and contains diversity.</text>
+
+  <rect x="950" y="165" width="390" height="420" rx="24" fill="#dcfce7" stroke="#15803d" stroke-width="4"/>
+  <circle cx="1145" cy="235" r="48" fill="#15803d"/>
+  <path d="M1118 252 V222 L1145 203 L1172 222 V252 M1128 252 V230 H1162 V252" stroke="#fff" stroke-width="6" fill="none" stroke-linejoin="round"/>
+  <text x="1145" y="330" font-size="34" font-weight="700" fill="#14532d">CIVILISATION</text>
+  <text x="1145" y="375" font-size="21" font-weight="700" fill="#166534">Historical systems</text>
+  <text x="1145" y="425" font-size="20" fill="#334155">Institutions • Knowledge</text>
+  <text x="1145" y="459" font-size="20" fill="#334155">Trade • Law • Arts • Cities</text>
+  <text x="1145" y="520" font-size="17" fill="#14532d">Plural societies and institutions;</text>
+  <text x="1145" y="548" font-size="17" fill="#14532d">achievements and failures both matter.</text>
+
+  <path d="M455 355 H500 M490 343 L502 355 L490 367" stroke="#64748b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M500 390 H455 M465 378 L453 390 L465 402" stroke="#64748b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M900 355 H945 M935 343 L947 355 L935 367" stroke="#64748b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M945 390 H900 M910 378 L898 390 L910 402" stroke="#64748b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="700" y="640" font-size="24" font-weight="700" fill="#172554">Mutual influence — not a hierarchy</text>
+  <rect x="100" y="680" width="1200" height="105" rx="18" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <text x="700" y="722" font-size="20" fill="#334155">A shared Islamic commitment does not require one language, one cuisine,</text>
+  <text x="700" y="754" font-size="20" fill="#334155">one dress style or one regional custom. No single society represents all Muslims.</text>
+  <text x="700" y="824" font-size="16" fill="#64748b">Teaching model only • Specific religious and legal applications require qualified review.</text>
+</g>
 </svg>
