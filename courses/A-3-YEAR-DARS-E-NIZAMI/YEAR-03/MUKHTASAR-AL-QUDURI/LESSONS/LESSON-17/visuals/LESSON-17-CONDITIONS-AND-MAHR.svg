@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Marriage conditions and their effect on the specified mahr</title>
+<desc id="desc">Flow diagram of the Mukhtasar al-Quduri passage: fulfilment yields the named mahr; breach by marrying another or moving her from the town yields mahr al-mithl in the text.</desc>
+<defs><style>
+.bg{fill:#f7f7f4}.ink{fill:#172033}.muted{fill:#536176}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.good{fill:#e8f0fb;stroke:#7d9cc5;stroke-width:2}.breach{fill:#fff1df;stroke:#ce9b5b;stroke-width:2}.line{stroke:#64748b;stroke-width:3;fill:none}.small{font:20px Arial,sans-serif}.body{font:24px Arial,sans-serif}.head{font:bold 30px Arial,sans-serif}.title{font:bold 38px Arial,sans-serif}
+</style></defs>
+<rect class="bg" width="1200" height="760" rx="26"/>
+<text x="600" y="62" text-anchor="middle" class="title ink">Marriage conditions and mahr outcome</text>
+<text x="600" y="102" text-anchor="middle" class="small muted">Mukhtasar al-Quduri — a classical Hanafi text, not a modern legal calculator</text>
+<rect x="300" y="140" width="600" height="120" rx="18" class="card"/>
+<text x="600" y="184" text-anchor="middle" class="head ink">Specified mahr: 1,000 dirhams</text>
+<text x="600" y="224" text-anchor="middle" class="body muted">Condition: do not remove her from town / do not marry another</text>
+<path d="M600 260 V298 M600 298 H300 V338 M600 298 H900 V338" class="line"/>
+<rect x="70" y="338" width="460" height="190" rx="20" class="good"/>
+<text x="300" y="384" text-anchor="middle" class="head ink">Condition fulfilled</text>
+<text x="300" y="444" text-anchor="middle" class="title" fill="#24518a">Mahr al-musamma</text>
+<text x="300" y="486" text-anchor="middle" class="body ink">The named amount remains due</text>
+<rect x="670" y="338" width="460" height="190" rx="20" class="breach"/>
+<text x="900" y="384" text-anchor="middle" class="head ink">Condition breached</text>
+<text x="900" y="444" text-anchor="middle" class="title" fill="#885515">Mahr al-mithl</text>
+<text x="900" y="486" text-anchor="middle" class="body ink">The text names the comparable mahr</text>
+<rect x="90" y="578" width="1020" height="108" rx="16" class="card"/>
+<text x="600" y="618" text-anchor="middle" class="body ink">Commentary distinguishes contract validity from the condition's effect on mahr.</text>
+<text x="600" y="654" text-anchor="middle" class="small muted">This is not an added penalty or a statement of universal enforceability under every school or modern law.</text>
+</svg>

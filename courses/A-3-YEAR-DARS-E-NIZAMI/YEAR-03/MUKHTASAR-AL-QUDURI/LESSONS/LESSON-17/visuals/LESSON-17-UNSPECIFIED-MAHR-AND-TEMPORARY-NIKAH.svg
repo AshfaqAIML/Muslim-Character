@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">Unspecified mahr items and temporary marriage</title>
+<desc id="desc">Comparison of an animal with a known kind but unspecified quality, an animal with no kind specified, an unspecified garment, mutah, and fixed-term marriage.</desc>
+<defs><style>
+.bg{fill:#f7f7f4}.ink{fill:#172033}.muted{fill:#536176}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.blue{fill:#e8f0fb;stroke:#7d9cc5;stroke-width:2}.amber{fill:#fff1df;stroke:#ce9b5b;stroke-width:2}.red{fill:#fce8e6;stroke:#cf8580;stroke-width:2}.line{stroke:#64748b;stroke-width:3;fill:none}.small{font:18px Arial,sans-serif}.body{font:22px Arial,sans-serif}.head{font:bold 27px Arial,sans-serif}.title{font:bold 36px Arial,sans-serif}
+</style></defs>
+<rect class="bg" width="1200" height="820" rx="26"/>
+<text x="600" y="58" text-anchor="middle" class="title ink">Unspecified mahr and temporary marriage</text>
+<text x="600" y="98" text-anchor="middle" class="small muted">Classical Hanafi text with commentary distinctions</text>
+<rect x="65" y="135" width="510" height="155" rx="18" class="blue"/>
+<text x="320" y="178" text-anchor="middle" class="head ink">Animal: kind named</text>
+<text x="320" y="220" text-anchor="middle" class="body ink">Quality unspecified</text>
+<text x="320" y="260" text-anchor="middle" class="small ink">Middle quality, or its value</text>
+<rect x="625" y="135" width="510" height="155" rx="18" class="amber"/>
+<text x="880" y="178" text-anchor="middle" class="head ink">Animal: kind not named</text>
+<text x="880" y="220" text-anchor="middle" class="body ink">Only "an animal"</text>
+<text x="880" y="260" text-anchor="middle" class="small ink">Mahr al-mithl (commentary)</text>
+<rect x="65" y="320" width="510" height="126" rx="18" class="amber"/>
+<text x="320" y="365" text-anchor="middle" class="head ink">Garment not specified</text>
+<text x="320" y="407" text-anchor="middle" class="body ink">Kind/type unknown</text>
+<text x="320" y="432" text-anchor="middle" class="small ink">Mahr al-mithl</text>
+<rect x="625" y="320" width="510" height="126" rx="18" class="red"/>
+<text x="880" y="365" text-anchor="middle" class="head ink">Mut'ah and muwaqqat</text>
+<text x="880" y="407" text-anchor="middle" class="body ink">Temporary form / term fixed in contract</text>
+<text x="880" y="432" text-anchor="middle" class="small ink">Both invalid in Quduri's text</text>
+<rect x="65" y="482" width="1070" height="144" rx="18" class="card"/>
+<text x="600" y="526" text-anchor="middle" class="head ink">Commentarial nuance</text>
+<text x="600" y="568" text-anchor="middle" class="body ink">Al-Jawhara records Zufar's differing view on a fixed-term marriage;</text>
+<text x="600" y="601" text-anchor="middle" class="body ink">it also distinguishes that from an indefinite contract with a later divorce condition.</text>
+<rect x="65" y="667" width="1070" height="102" rx="18" class="card"/>
+<text x="600" y="708" text-anchor="middle" class="body ink">Do not merge the base text with the commentary's additional detail.</text>
+<text x="600" y="744" text-anchor="middle" class="small muted">Educational study only; not a ruling on a real contract or modern legal question.</text>
+</svg>
