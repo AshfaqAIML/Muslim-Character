@@ -6,7 +6,7 @@
 
 **Controlled Chapter 01 working draft commissioned; specialist review remains pending.**
 
-The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have pre-drafting research and specialist-review dossiers. Chapter 01 now has a controlled learner-manuscript draft created under the project owner's explicit direction for review and further development.
+The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have pre-drafting research and specialist-review dossiers. Chapter 01 now has a controlled learner-manuscript draft and a preliminary source register created under the project owner's explicit direction for review and further development.
 
 ### Scope of this drafting exception
 
@@ -37,6 +37,7 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - [Chapter 01 — What Is Philosophy? outline](books/VOLUME-01/chapter-outlines/CHAPTER-01-OUTLINE.md)
 - [Chapter 01 pre-drafting research and review dossier](books/VOLUME-01/research-dossiers/CHAPTER-01-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
 - [Chapter 01 — What Is Philosophy? learner working draft](books/VOLUME-01/chapters/CHAPTER-01-WHAT-IS-PHILOSOPHY.md)
+- [Chapter 01 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
 - [Chapter 02 — The Nature of Knowledge outline](books/VOLUME-01/chapter-outlines/CHAPTER-02-OUTLINE.md)
 - [Chapter 02 pre-drafting research and review dossier](books/VOLUME-01/research-dossiers/CHAPTER-02-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
 - [Chapter 03 — Reason, Revelation and Experience outline](books/VOLUME-01/chapter-outlines/CHAPTER-03-OUTLINE.md)
@@ -71,6 +72,8 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - Target age: 17+ · Prerequisites: A02, D01 and D02
 - Primary language: Urdu (Arabic for verified revealed texts; English supplementary)
 - Learner manuscripts: **1 working draft / 17 planned**
+- Preliminary source registers: **1**
+- Teacher answer keys: **0**
 - Approved manuscripts: **0**
 - Current stage: **Controlled Chapter 01 drafting; D-03, D-04 and D-06 gates remain open**
 
