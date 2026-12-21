@@ -4,23 +4,25 @@
 
 ## Current production state
 
-**Controlled Chapter 01 working draft commissioned; specialist review remains pending.**
+**All 17 chapters are authorised for sequential working-draft production; specialist review and approval remain separate gates.**
 
-The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have pre-drafting research and specialist-review dossiers. Chapter 01 now has a controlled learner-manuscript draft and a preliminary source register created under the project owner's explicit direction for review and further development.
+The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have pre-drafting research and specialist-review dossiers. Chapter 01 has a learner-manuscript working draft and preliminary source register. This owner-directed authorisation now extends working-draft production to **all 17 chapters**, in syllabus order.
 
-### Scope of this drafting exception
+### Course-wide drafting authorisation
 
-This exception applies **only to Chapter 01 — What Is Philosophy?** It permits a working manuscript to be prepared while the specialist review is pending, so that reviewers can assess actual teaching prose as well as the outline and research dossier. It does **not** record or imply that the D03 blueprint has passed specialist review.
+The project owner has authorised the preparation of working drafts for **Chapters 01–17**. No chapter is blocked from draft preparation by the still-open D-03 volume-allocation decision, D-04 parts/units decision or D-06 specialist-review gate. Draft chapters may be prepared while those matters are being resolved; the current two-volume placements and proposed parts grouping must be labelled **provisional** until the curriculum owner records the structural decisions.
 
-The Chapter 01 manuscript is an **unreviewed working draft**. It is not scholarly approved, educationally approved, doctrinally authoritative, cleared for unsupervised teaching, or publication-ready. Any religious interpretation, historical framing, terminology and philosophical/theological claims remain subject to qualified review and correction. Qur'an and Hadith passages are not to be quoted unless the exact wording, translation, context and edition have been verified and registered.
+This authorisation removes the production block only. It does **not** mean that the course blueprint or any chapter has passed specialist review, and it does not grant scholarly approval, educational approval, doctrinal authority, clearance for unsupervised teaching or publication permission. D-06 review by qualified philosophy and kalam specialists remains required before scholarly/educational approval or publication. Educational, editorial, safeguarding, Urdu/Arabic and accessibility reviews remain separate.
 
-This is a chapter-specific exception only. It does not authorize drafting the remaining chapters.
+Chapter 01 remains an **unreviewed working draft**. The same draft-only status applies to every chapter produced under this authorisation. Religious interpretation, historical framing, terminology and philosophical/theological claims remain subject to qualified review and correction. Qur'an and Hadith passages must not be quoted unless the exact wording, translation, context and edition have been verified and registered.
+
+Chapter 02's outline contains a duplicated topic entry/numbering issue. This is an editorial issue to log and reconcile against the outline; it is not a course-wide drafting block. Do not reproduce duplicated material in the manuscript merely because it appears twice in the planning file. Record any proposed correction transparently for editorial confirmation.
 
 ### Decisions and review gates still open
 
-- **D-03 — Chapter-to-volume allocation:** OPEN. Chapters 01–09 are stored under the proposed Volume I workspace and Chapters 10–17 under the proposed Volume II workspace; these placements remain provisional until the curriculum owner records the decision.
-- **D-04 — Parts/units grouping:** OPEN. The proposed two-part grouping remains provisional until the curriculum owner records the decision.
-- **D-06 — Specialist review:** OPEN. Qualified philosophy and kalam specialists must review the blueprint and Chapter 01 draft, record their scope and findings, and identify required revisions before scholarly/educational approval or publication.
+- **D-03 — Chapter-to-volume allocation:** OPEN; **does not block drafting**. Chapters 01–09 are stored under the proposed Volume I workspace and Chapters 10–17 under the proposed Volume II workspace. Keep these placements provisional until the curriculum owner records the decision.
+- **D-04 — Parts/units grouping:** OPEN; **does not block drafting**. Keep the proposed two-part grouping provisional until the curriculum owner records the decision.
+- **D-06 — Specialist review:** OPEN; **not a precondition for preparing working drafts**. Qualified philosophy and kalam specialists must review the blueprint and chapter drafts, record their scope and findings, and identify required revisions before scholarly/educational approval or publication.
 - **Scholarly orientation and reviewer assignment:** OPEN. Confirm the approved orientation and named reviewers. The project framework's working orientation is Sunni, Hanafi and traditional South Asian Ahl-e-Sunnat/Barelvi; precise doctrinal positions require advisory-board ratification.
 - **Primary text editions and translations:** OPEN. Select reliable printed editions and translations for any classical text to be quoted or closely paraphrased.
 - **Qur'an and Hadith editions:** NOT LOCKED. Record the selected printed Mushaf, Urdu translation, Hadith editions and numbering systems before any quotation or specific report is used.
@@ -71,21 +73,21 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - Planned volumes: 2 · Planned chapters: 17
 - Target age: 17+ · Prerequisites: A02, D01 and D02
 - Primary language: Urdu (Arabic for verified revealed texts; English supplementary)
-- Learner manuscripts: **1 working draft / 17 planned**
+- Learner manuscripts: **1 working draft / 17 authorised** (16 remain to be drafted)
 - Preliminary source registers: **1**
 - Teacher answer keys: **0**
 - Approved manuscripts: **0**
-- Current stage: **Controlled Chapter 01 drafting; D-03, D-04 and D-06 gates remain open**
+- Current stage: **All 17 chapters authorised for sequential drafting; D-03, D-04 and D-06 remain open as structural/review gates**
 
 ## Chapter commissioning sequence
 
 1. Read the course architecture, consolidated outline, exact chapter outline and relevant research dossier.
-2. Record the curriculum-owner decisions D-03 and D-04. Existing volume and parts groupings remain provisional until then.
-3. For Chapter 01 only, prepare and maintain a clearly labelled working draft for specialist review under the project-owner's chapter-specific drafting exception.
-4. Obtain and record D-06 review by qualified philosophy and kalam specialists. Record reviewer names/roles, date, scope, findings and required amendments. No AI agent may claim this review has occurred without that record.
-5. Confirm the approved scholarly orientation and named reviewers.
-6. Select reliable printed editions and translations for any classical texts; lock the printed Mushaf, Urdu translation and Hadith editions before any religious quotation.
-7. Keep all draft claims, Qur'an/Hadith references and source leads explicitly marked for verification until checked against the approved editions and reviewed.
-8. Complete scholarly, educational, editorial, Urdu/Arabic, safeguarding and accessibility reviews separately. Only after those reviews and the relevant curriculum decisions are recorded may the material be considered for approval or publication.
-9. The Chapter 01 exception does not authorize drafting the remaining chapters; their commissioning must follow the approved course workflow.
+2. Draft **all 17 chapters in syllabus order**, one chapter at a time. D-03 and D-04 decisions may be completed in parallel; until recorded, preserve the proposed volume and parts placements as provisional.
+3. Read each chapter's exact outline and available research dossier. If a planning-file issue is found (including the duplicated topic entry in Chapter 02), record it in the chapter's editorial notes and do not silently invent a resolution.
+4. Maintain every manuscript as a clearly labelled working draft for review. Use transparent qualifications where scholarly positions, source editions or historical interpretations remain unsettled.
+5. Obtain and record D-06 review by qualified philosophy and kalam specialists. Record reviewer names/roles, date, scope, findings and required amendments. No AI agent may claim this review has occurred without that record; it is required before scholarly/educational approval or publication, not before drafting.
+6. Confirm the approved scholarly orientation and named reviewers. Until that is recorded, avoid presenting disputed positions as settled course doctrine and distinguish historical description from the course's evaluative stance.
+7. Select reliable printed editions and translations for any classical texts; lock the printed Mushaf, Urdu translation and Hadith editions before any religious quotation.
+8. Keep all draft claims, Qur'an/Hadith references and source leads explicitly marked for verification until checked against the approved editions and reviewed.
+9. Complete scholarly, educational, editorial, Urdu/Arabic, safeguarding and accessibility reviews separately. Only after the required human decisions and evidence are recorded may material be considered for approval or publication.
 
