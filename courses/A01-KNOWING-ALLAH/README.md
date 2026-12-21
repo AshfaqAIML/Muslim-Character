@@ -2,7 +2,7 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A01
 
-This is the A01 core textbook workspace. Chapters 01–08 now have initial Urdu-first learner manuscripts, separate teacher answer keys and preliminary source registers. Chapters 02, 03, 04, 05, 06, 07 and 08 each have two original visual resources. The remaining two core chapters are still outline-only. All new material is an editorial draft pending source collation and qualified review; nothing is approved for publication.
+This is the A01 core textbook workspace. Chapters 01–09 now have initial Urdu-first learner manuscripts, separate teacher answer keys and preliminary source registers. Chapters 02–09 each have two original visual resources. Chapter 10 remains outline-only. All new material is an editorial draft pending source collation and qualified review; nothing is approved for publication.
 
 ## Documents
 
@@ -45,6 +45,11 @@ This is the A01 core textbook workspace. Chapters 01–08 now have initial Urdu-
 - [Chapter 08 preliminary source register](reviews/CHAPTER-08-SOURCE-REGISTER.md)
 - [Chapter 08 pending-work and review checklist](reviews/CHAPTER-08-PENDING-WORK.md)
 - [Chapter 08 visual resources](chapters/visuals/README.md)
+- [Chapter 09 learner manuscript](chapters/CHAPTER-09-TRUST-IN-ALLAH-AND-HUMAN-RESPONSIBILITY.md)
+- [Chapter 09 teacher answer key](assessments/CHAPTER-09-ANSWER-KEY.md)
+- [Chapter 09 preliminary source register](reviews/CHAPTER-09-SOURCE-REGISTER.md)
+- [Chapter 09 pending-work and review checklist](reviews/CHAPTER-09-PENDING-WORK.md)
+- [Chapter 09 visual resources](chapters/visuals/README.md)
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
@@ -56,7 +61,7 @@ This is the A01 core textbook workspace. Chapters 01–08 now have initial Urdu-
 - Core textbook: *Knowing Allah: Discovering Our Creator, His Attributes, Mercy and Wisdom*
 - Planned volumes: 1 · Planned chapters: 10
 - Target age: 7–15; introductory adult edition · Prerequisites: None
-- Status: **In progress — Chapters 01–08 initial editorial drafts; review pending**
+- Status: **In progress — Chapters 01–09 initial editorial drafts; Chapter 10 outline only; review pending**
 
 ## How to write a chapter here
 
