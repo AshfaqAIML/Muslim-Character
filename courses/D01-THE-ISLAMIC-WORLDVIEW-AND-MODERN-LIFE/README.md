@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapters 01–05 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–07 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -49,6 +49,16 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–05 n
 - [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
 - [Two gifts, one Giver diagram](books/VOLUME-01/chapters/visuals/CHAPTER-05-TWO-GIFTS-ONE-GIVER.svg)
 - [Reason and revelation response map](books/VOLUME-01/chapters/visuals/CHAPTER-05-REASON-AND-REVELATION-RESPONSE-MAP.svg)
+
+### Chapter 07 — Individual and Collective Responsibility
+
+**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Ship and Shared Responsibility SVG and Responsibility Circles Map SVG. All religious source entries remain UNVERIFIED. The ship image is used only as an educational analogy, not as a verified Hadith quotation; the hand/speech/heart report is a research lead without quoted wording. Qualified Sunni Hanafi/Ahl-e-Sunnat review, Hadith and fiqh verification, academic social-science source collation, Urdu/Arabic proofreading, educational, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+
+- [Chapter 07 manuscript](books/VOLUME-01/chapters/CHAPTER-07-INDIVIDUAL-AND-COLLECTIVE-RESPONSIBILITY.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Ship and shared responsibility diagram](books/VOLUME-01/chapters/visuals/CHAPTER-07-SHIP-AND-SHARED-RESPONSIBILITY.svg)
+- [Responsibility circles map](books/VOLUME-01/chapters/visuals/CHAPTER-07-RESPONSIBILITY-CIRCLES-MAP.svg)
 
 ### Chapter 06 — Knowledge, Truth and Moral Responsibility
 
