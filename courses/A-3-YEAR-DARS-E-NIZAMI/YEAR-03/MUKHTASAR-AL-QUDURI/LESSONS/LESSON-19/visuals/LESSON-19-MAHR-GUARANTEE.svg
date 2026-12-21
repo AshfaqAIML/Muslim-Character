@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Guardian guarantee of the mahr</title>
+<desc id="desc">Diagram showing the husband as principal mahr debtor, the guardian as guarantor, the woman's choice to claim from either, and the guarantor's possible recourse to the husband when payment was made at his instruction.</desc>
+<defs><style>.bg{fill:#f7f7f4}.ink{fill:#172033}.muted{fill:#536176}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.blue{fill:#e8f0fb;stroke:#7d9cc5;stroke-width:2}.amber{fill:#fff1df;stroke:#ce9b5b;stroke-width:2}.green{fill:#e8f4ec;stroke:#76a58b;stroke-width:2}.line{stroke:#64748b;stroke-width:3;fill:none}.small{font:19px Arial,sans-serif}.body{font:23px Arial,sans-serif}.head{font:bold 29px Arial,sans-serif}.title{font:bold 38px Arial,sans-serif}</style></defs>
+<rect class="bg" width="1200" height="760" rx="26"/>
+<text x="600" y="62" text-anchor="middle" class="title ink">Mahr guarantee — one debt, two responsible parties</text>
+<text x="600" y="102" text-anchor="middle" class="small muted">Mukhtasar al-Quduri with al-Jawhara al-Nayyira commentary</text>
+<rect x="380" y="140" width="440" height="112" rx="18" class="card"/>
+<text x="600" y="184" text-anchor="middle" class="head ink">Mahr owed to the woman</text>
+<text x="600" y="222" text-anchor="middle" class="body muted">One financial right</text>
+<path d="M600 252 V292 M600 292 H300 V330 M600 292 H900 V330" stroke="#64748b" stroke-width="3" fill="none"/>
+<rect x="65" y="330" width="470" height="148" rx="18" class="blue"/>
+<text x="300" y="374" text-anchor="middle" class="head ink">Husband</text>
+<text x="300" y="420" text-anchor="middle" class="body ink">Principal debtor</text>
+<text x="300" y="454" text-anchor="middle" class="small muted">Original mahr obligation</text>
+<rect x="665" y="330" width="470" height="148" rx="18" class="amber"/>
+<text x="900" y="374" text-anchor="middle" class="head ink">Guardian / wali</text>
+<text x="900" y="420" text-anchor="middle" class="body ink">Valid guarantor</text>
+<text x="900" y="454" text-anchor="middle" class="small muted">Additional source of recovery</text>
+<path d="M300 478 V523 H600 V558 M900 478 V523 H600" stroke="#64748b" stroke-width="3" fill="none"/>
+<rect x="210" y="558" width="780" height="92" rx="18" class="green"/>
+<text x="600" y="596" text-anchor="middle" class="head ink">Woman may claim from husband or guarantor</text>
+<text x="600" y="630" text-anchor="middle" class="small ink">Once paid in full, the same debt is discharged — no double recovery.</text>
+<text x="600" y="700" text-anchor="middle" class="small muted">If the guardian paid at the husband's instruction, commentary allows recourse against him.</text>
+</svg>

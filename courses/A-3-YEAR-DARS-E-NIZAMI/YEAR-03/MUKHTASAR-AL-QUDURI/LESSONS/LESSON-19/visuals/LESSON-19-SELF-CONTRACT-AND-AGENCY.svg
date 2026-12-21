@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">Cousin self-contract and marriage agency</title>
+<desc id="desc">Diagram of two distinct classical Hanafi cases: a paternal cousin acting as guardian where he has authority, and an adult woman authorising a man to contract marriage with himself in the presence of two witnesses.</desc>
+<defs><style>.bg{fill:#f7f7f4}.ink{fill:#172033}.muted{fill:#536176}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.blue{fill:#e8f0fb;stroke:#7d9cc5;stroke-width:2}.amber{fill:#fff1df;stroke:#ce9b5b;stroke-width:2}.red{fill:#fce8e6;stroke:#cf8580;stroke-width:2}.small{font:19px Arial,sans-serif}.body{font:23px Arial,sans-serif}.head{font:bold 28px Arial,sans-serif}.title{font:bold 36px Arial,sans-serif}</style></defs>
+<rect class="bg" width="1200" height="780" rx="26"/>
+<text x="600" y="60" text-anchor="middle" class="title ink">Marriage agency — two distinct cases</text>
+<text x="600" y="100" text-anchor="middle" class="small muted">Mukhtasar al-Quduri — classical Hanafi discussion</text>
+<rect x="65" y="140" width="510" height="220" rx="18" class="blue"/>
+<text x="320" y="183" text-anchor="middle" class="head ink">Paternal cousin</text>
+<text x="320" y="226" text-anchor="middle" class="body ink">May contract marriage to his cousin</text>
+<text x="320" y="265" text-anchor="middle" class="small ink">Only where the relevant guardianship exists</text>
+<text x="320" y="305" text-anchor="middle" class="small muted">Commentary distinguishes minor / adult cases</text>
+<text x="320" y="337" text-anchor="middle" class="small muted">Zufar's disagreement recorded</text>
+<rect x="625" y="140" width="510" height="220" rx="18" class="amber"/>
+<text x="880" y="183" text-anchor="middle" class="head ink">Woman authorises a man</text>
+<text x="880" y="226" text-anchor="middle" class="body ink">To contract marriage with himself</text>
+<text x="880" y="265" text-anchor="middle" class="small ink">Her permission is explicit</text>
+<text x="880" y="305" text-anchor="middle" class="small ink">Two witnesses must be present</text>
+<text x="880" y="337" text-anchor="middle" class="small muted">Zufar and al-Shafi'i disagreement recorded</text>
+<rect x="65" y="414" width="1070" height="170" rx="18" class="card"/>
+<text x="600" y="458" text-anchor="middle" class="head ink">Hanafi explanation</text>
+<text x="600" y="503" text-anchor="middle" class="body ink">The marriage agent is a messenger / representative (معبر وسفير)</text>
+<text x="600" y="542" text-anchor="middle" class="body ink">The commentary distinguishes this role from an agent in a sale.</text>
+<rect x="65" y="630" width="1070" height="95" rx="18" class="red"/>
+<text x="600" y="670" text-anchor="middle" class="head ink">Historical jurisprudential discussion</text>
+<text x="600" y="704" text-anchor="middle" class="small ink">Not a modern rule on child marriage or an actual marriage dispute.</text>
+</svg>
