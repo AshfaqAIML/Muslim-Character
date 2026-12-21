@@ -10,13 +10,17 @@
 **Date:** 21 December 2026  
 **Status:** Pre-drafting research and review dossier only. This is not a learner manuscript, teacher answer key, approved source register, scholarly opinion or publication-ready material.
 
+## Drafting authorisation reconciliation — 21 December 2026
+
+The current D03 course README records the project owner's authorisation to prepare working drafts for **all 17 chapters in syllabus order**. This course-wide decision supersedes any earlier statement in this research dossier that D-06, D-03 or D-04 blocks manuscript drafting. D-03 (proposed volume allocation) and D-04 (proposed parts grouping) remain open curriculum-owner decisions, but do not block working drafts. D-06 specialist review remains mandatory before scholarly/educational approval or publication; it is not a precondition for preparing a clearly labelled working draft. No review, approval, source verification or publication clearance is implied by this authorisation. Chapter-specific source and evidence limitations recorded below still apply.
+
 ---
 
 ## 1. Why this dossier exists
 
 The official Chapter 03 outline asks learners to understand reason, revelation and experience as distinct “witnesses”; to examine apparent conflicts; and to apply a method to prayer and wellbeing, miracle claims and testimony chains. These are substantive philosophical, theological, historical and empirical subjects.
 
-The course architecture and consolidated outline require specialist review of philosophy and theological questions before manuscript writing. D-06 remains open. This dossier organises the questions and evidence needed for that review. **It does not authorise learner-facing chapter prose.** It makes no ruling about a particular disputed report, miracle, theological position, medical effect or interpretation.
+The course architecture and consolidated outline require specialist review of philosophy and theological questions before scholarly/educational approval or publication. D-06 remains open. This dossier organises the questions and evidence needed for that review. It is a research dossier rather than the learner manuscript; the separate course-wide D03 authorisation permits that manuscript to be drafted. It makes no ruling about a particular disputed report, miracle, theological position, medical effect or interpretation.
 
 ## 2. Controlling curriculum
 
@@ -70,11 +74,11 @@ The final learning activity should teach learners to identify exactly what is in
 
 ## 3. Governance gates — do not bypass
 
-| Gate | Current state | Required before manuscript drafting |
+| Gate | Current state | Required before scholarly/educational approval or publication |
 |---|---|---|
 | D-03 — chapter-to-volume allocation | OPEN | Curriculum owner approves, revises or rejects the proposed allocation of chapters 1–9 to Volume I and 10–17 to Volume II. |
 | D-04 — parts/units grouping | OPEN | Curriculum owner approves, revises or rejects the proposed two-part grouping. |
-| D-06 — specialist review of blueprint content | OPEN | Qualified philosophy and kalam specialists review the course blueprint and this chapter's theological/philosophical treatment before manuscript writing. |
+| D-06 — specialist review of blueprint content | OPEN | Qualified philosophy and kalam specialists review the course blueprint and this chapter's theological/philosophical treatment before scholarly/educational approval or publication. |
 | Topic 02 / Topic 03 duplication | OPEN — editorial discrepancy | Curriculum owner/editorial authority decides whether to preserve, merge or replace the duplicated topic; no change is made here. |
 | Scholarly orientation and reviewer assignment | OPEN | Confirm the approved orientation and named reviewers. The project's source framework identifies a working Sunni, Hanafi and traditional South Asian Ahl-e-Sunnat/Barelvi orientation, while requiring advisory-board ratification of precise doctrinal positions. |
 | Classical terminology and theological distinctions | OPEN | Specialists approve use and explanation of revelation, wahy, mu'jiza, karama, khariq al-'ada, sihr and related terms as relevant. |
@@ -243,9 +247,9 @@ Until the required gates are recorded as complete, this workspace does **not** c
 5. Have a competent health-science reviewer assess the proposed prayer/wellbeing case and define the limits of the available evidence.
 6. Have qualified kalam and Hadith specialists approve the introductory handling of mu'jiza, karama, miracle reports and testimony chains.
 7. Review this dossier and the exact Chapter 03 outline under D-06; record reviewer names/roles, date, scope, requested changes and decision.
-8. Only after the manuscript gate is explicitly cleared, prepare the Urdu-first learner chapter, separate teacher key, preliminary source register and the two non-depictive SVG visuals specified in the outline.
+8. Prepare and maintain the authorised working draft now; the manuscript remains unreviewed until the required specialist review is recorded. Then prepare the Urdu-first learner chapter, separate teacher key, preliminary source register and the two non-depictive SVG visuals specified in the outline.
 9. Complete educational, scholarly, Urdu/Arabic, editorial, safeguarding, accessibility and publication gates separately.
 
 ---
 
-**Honest status:** D03 Chapter 03 research preparation started. Manuscript drafting remains **BLOCKED / NOT AUTHORISED** by the course's unresolved D-06 review requirement. D-03 and D-04 remain curriculum-owner decisions. The duplicated Topic 02 / Topic 03 entry is flagged, not silently edited. Nothing in this dossier is scholarly, clinical or publication approval.
+**Honest status:** Chapter 03 research preparation is recorded; its learner manuscript has not yet been produced. Drafting is authorised; no scholarly approval or publication clearance is claimed. Working-draft production is authorised for this chapter under the course-wide D03 decision. D-06 review remains mandatory before scholarly/educational approval or publication. D-03 and D-04 remain curriculum-owner decisions. The duplicated Topic 02 / Topic 03 entry is flagged, not silently edited. Nothing in this dossier is scholarly, clinical or publication approval.
