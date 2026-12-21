@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Reason and revelation: a careful response map</title>
+<desc id="desc">A five-step learning map: clarify the claim, identify its source, verify evidence, study context and consult qualified expertise where needed.</desc>
+<rect width="1200" height="760" fill="#fbfaf7"/>
+<text x="600" y="70" text-anchor="middle" font-size="34" font-family="sans-serif" fill="#202b38">دعویٰ کا جواب: تحقیق کا راستہ</text>
+<text x="600" y="112" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#536273">A responsible response to “religion is against reason”</text>
+<g font-family="sans-serif" text-anchor="middle">
+<rect x="300" y="155" width="600" height="82" rx="16" fill="#e4edf5" stroke="#527b9b" stroke-width="3"/>
+<text x="600" y="205" font-size="25" fill="#17344d">۱۔ دعویٰ واضح کریں — Clarify the claim</text>
+<path d="M600 237 V275" stroke="#596b7b" stroke-width="4"/>
+<path d="M590 264 L600 278 L610 264" fill="none" stroke="#596b7b" stroke-width="4"/>
+<rect x="300" y="285" width="600" height="82" rx="16" fill="#e9e4f1" stroke="#78639a" stroke-width="3"/>
+<text x="600" y="335" font-size="25" fill="#34254e">۲۔ ماخذ پہچانیں — Identify the source</text>
+<path d="M600 367 V405" stroke="#596b7b" stroke-width="4"/>
+<path d="M590 394 L600 408 L610 394" fill="none" stroke="#596b7b" stroke-width="4"/>
+<rect x="300" y="415" width="600" height="82" rx="16" fill="#e5eee1" stroke="#62815b" stroke-width="3"/>
+<text x="600" y="465" font-size="25" fill="#263f27">۳۔ دلیل کی تصدیق — Verify the evidence</text>
+<path d="M600 497 V535" stroke="#596b7b" stroke-width="4"/>
+<path d="M590 524 L600 538 L610 524" fill="none" stroke="#596b7b" stroke-width="4"/>
+<rect x="300" y="545" width="600" height="82" rx="16" fill="#f5e9d8" stroke="#a47b45" stroke-width="3"/>
+<text x="600" y="595" font-size="25" fill="#543b1c">۴۔ سیاق سمجھیں — Study the context</text>
+<path d="M600 627 V665" stroke="#596b7b" stroke-width="4"/>
+<path d="M590 654 L600 668 L610 654" fill="none" stroke="#596b7b" stroke-width="4"/>
+<rect x="300" y="675" width="600" height="70" rx="16" fill="#dce8ed" stroke="#527b9b" stroke-width="3"/>
+<text x="600" y="719" font-size="23" fill="#17344d">۵۔ ضرورت پر اہلِ علم سے رجوع کریں</text>
+</g>
+</svg>
