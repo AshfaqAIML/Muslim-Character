@@ -3,7 +3,7 @@
 <desc id="desc">چھ مرحلوں کا تحقیقی راستہ: سوال اور نمونہ طے کرنا، مشاہدہ ریکارڈ کرنا، پیمائش اور غیر یقینی درج کرنا، ڈیٹا منظم کرنا، تجزیہ و تقابل کرنا، آزادانہ جانچ، پھر شواہد کی قوت کے مطابق نتیجہ دینا۔</desc>
 <defs>
 <style>
-.bg{fill:#f8fafc}.t{font-family:Arial,'Noto Sans Arabic',sans-serif;fill:#172033}.title{font-size:38px;font-weight:700}.subtitle{font-size:21px;fill:#475569}.card{fill:#ffffff;stroke:#334155;stroke-width:2.5;rx:22}.num{fill:#0f172a}.numt{font-size:20px;font-weight:700;fill:#ffffff}.head{font-size:27px;font-weight:700}.body{font-size:19px;fill:#475569}.arrow{stroke:#475569;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.note{fill:#e2e8f0;stroke:#64748b;stroke-width:2;rx:18}.notet{font-size:22px;font-weight:700}.small{font-size:18px;fill:#475569}
+.bg{fill:#f8fafc}.t{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;direction:rtl;unicode-bidi:plaintext;fill:#172033}.title{font-size:38px;font-weight:700}.subtitle{font-size:21px;fill:#475569}.card{fill:#ffffff;stroke:#334155;stroke-width:2.5;rx:22}.num{fill:#0f172a}.numt{font-size:20px;font-weight:700;fill:#ffffff}.head{font-size:27px;font-weight:700}.body{font-size:19px;fill:#475569}.arrow{stroke:#475569;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.note{fill:#e2e8f0;stroke:#64748b;stroke-width:2;rx:18}.notet{font-size:22px;font-weight:700}.small{font-size:18px;fill:#475569}
 </style>
 <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#475569"/></marker>
 </defs>
