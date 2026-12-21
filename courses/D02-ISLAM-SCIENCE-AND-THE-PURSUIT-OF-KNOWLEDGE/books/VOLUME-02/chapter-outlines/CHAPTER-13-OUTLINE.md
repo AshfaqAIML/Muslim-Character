@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 13
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Expanded Draft — Review Pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Expanded Urdu-first draft package updated — 21 December 2026.** The learner chapter, teacher answer key, expanded preliminary source register and two chapter visuals are in the repository. All source entries remain UNVERIFIED; primary-source collation, scientific, philosophical, religious, educational, editorial and accessibility review remain open.
 
 ## Chapter Purpose
 
@@ -95,14 +95,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Expanded Urdu-first draft committed; review pending
+- Source collation: Expanded claim-level register committed; all entries UNVERIFIED
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
+- Publication: Not approved; publication gates open
 
 ## Editorial Notes
+
+- **Outline duplication requiring curriculum-owner confirmation:** Topic 03 (“The big topics worked”) repeats Topic 02 and all three of its subtopics verbatim. The manuscript consolidates those repeated items into one structured treatment of cosmology, evolution and neuroscience rather than duplicating them. The research agenda remains a separate section corresponding to Topic 04. This editorial handling prevents redundant teaching content; it does not amend the official topic wording or resolve the curriculum decision.
 
 - Educational, editorial and safeguarding review required; specialist scholarly review recommended for the subject matter.
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
