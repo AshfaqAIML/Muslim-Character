@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">معاصر سائنس کے ساتھ ذمہ دارانہ تعامل</title>
+<desc id="desc">کارڈ چار مراحل دکھاتا ہے: سائنسی دعوے اور شواہد کو جانچنا، سائنس کے دائرے اور حدود پہچاننا، قرآنی تفسیر کو اس کے اصولوں کے ساتھ پڑھنا، اور ٹیکنالوجی کے اخلاقی پہلوؤں کے لیے D06 اور اہلِ تخصص کی طرف رجوع کرنا۔</desc>
+<defs><style>
+.bg{fill:#f7f4ec}.panel{fill:#fff;stroke:#385465;stroke-width:2}.ink{fill:#172b3a;font-family:serif}.sub{fill:#425466;font-family:serif}.head{font-size:38px;font-weight:700}.h{font-size:27px;font-weight:700}.t{font-size:22px}.sm{font-size:18px}.tag{fill:#e8edf0;stroke:#526b7a;stroke-width:1.5}.arrow{stroke:#547486;stroke-width:4;fill:none}
+</style><marker id="ar" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0L12 6L0 12z" fill="#547486"/></marker></defs>
+<rect class="bg" width="1600" height="1120"/>
+<text x="800" y="76" text-anchor="middle" class="ink head">معاصر سائنس کے ساتھ ذمہ دارانہ تعامل</text>
+<text x="800" y="120" text-anchor="middle" class="sub t">شواہد کو سمجھیں، حدود پہچانیں، دینی متن کو اصول کے ساتھ پڑھیں</text>
+<rect x="90" y="210" width="650" height="300" rx="24" class="panel"/>
+<text x="415" y="270" text-anchor="middle" class="ink h">1 — سائنسی دعوے کی جانچ</text>
+<text x="145" y="335" class="ink t">• دعویٰ کس شواہد پر قائم ہے؟</text>
+<text x="145" y="385" class="ink t">• نتیجہ مضبوط، عارضی یا زیرِ تحقیق ہے؟</text>
+<text x="145" y="435" class="ink t">• ماخذ، تاریخ اور ماہرین کا جائزہ کیا ہے؟</text>
+<rect x="860" y="210" width="650" height="300" rx="24" class="panel"/>
+<text x="1185" y="270" text-anchor="middle" class="ink h">2 — علم کی حدود</text>
+<text x="915" y="335" class="ink t">• سائنس قدرتی مظاہر کو جانچتی ہے۔</text>
+<text x="915" y="385" class="ink t">• فلسفیانہ دعویٰ الگ دلیل مانگتا ہے۔</text>
+<text x="915" y="435" class="ink t">• مابعد الطبیعی سوال کو سائنسی نتیجہ نہ کہیں۔</text>
+<path d="M740 360 H850" class="arrow" marker-end="url(#ar)"/>
+<rect x="90" y="600" width="650" height="300" rx="24" class="panel"/>
+<text x="415" y="660" text-anchor="middle" class="ink h">3 — تفسیر میں احتیاط</text>
+<text x="145" y="725" class="ink t">• عربی زبان اور سیاق کی رعایت</text>
+<text x="145" y="775" class="ink t">• معتبر تفاسیر اور اصولِ تفسیر</text>
+<text x="145" y="825" class="ink t">• آیت کو عارضی ماڈل سے نہ باندھیں</text>
+<rect x="860" y="600" width="650" height="300" rx="24" class="panel"/>
+<text x="1185" y="660" text-anchor="middle" class="ink h">4 — اخلاق اور ذمہ داری</text>
+<text x="915" y="725" class="ink t">• دریافت اور اس کے استعمال میں فرق</text>
+<text x="915" y="775" class="ink t">• ٹیکنالوجی کی تفصیلی اخلاقیات: D06</text>
+<text x="915" y="825" class="ink t">• حساس دینی سوال: اہلِ تخصص سے رجوع</text>
+<path d="M415 510 V590" class="arrow" marker-end="url(#ar)"/>
+<path d="M1185 510 V590" class="arrow" marker-end="url(#ar)"/>
+<rect x="285" y="970" width="1030" height="78" rx="18" class="tag"/>
+<text x="800" y="1019" text-anchor="middle" class="ink t">اصول: مضبوط شواہد کا اعتراف، علمی حدود کی دیانت، اور درست نسبت</text>
+</svg>
