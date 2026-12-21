@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1060" viewBox="0 0 1440 1060" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1120" viewBox="0 0 1440 1120" role="img" aria-labelledby="title desc">
 <title id="title">تاریخِ طب کے منتخب طبیب اور ان کے کام</title>
 <desc id="desc">چھ تاریخی طبی شخصیات کا تقابلی خاکہ: الرازی اور ان کی طبی تحریریں، ابن سینا اور القانون، الزہراوی اور التصریف، ابن زہر اور کتاب التيسير، ابن النفیس اور pulmonary circulation کی تاریخی توضیح، منصور بن الیاس اور تشریح بدن انسان۔ تمام تاریخیں تقریباً یا سرگرمی کے زمانے کے مطابق ہیں؛ مخصوص دعووں کے لیے اصل متون اور جدید تحقیق سے تصدیق درکار ہے۔</desc>
 <defs>
@@ -58,10 +58,10 @@
 <text class="t body" x="1170" y="615" text-anchor="middle">ہڈیوں، اعصاب، عضلات،</text>
 <text class="t body" x="1170" y="645" text-anchor="middle">وریدوں اور شریانوں کے خاکے</text>
 
-<rect class="note" x="65" y="740" width="1310" height="115"/>
+<rect class="note" x="65" y="735" width="1310" height="135"/>
 <text class="t h" x="720" y="785" text-anchor="middle">تاریخی مطالعے کا اصول</text>
 <text class="t body" x="720" y="820" text-anchor="middle">کسی طبیب کی علمی اہمیت کو اس کے اصل متن، زمانے، سابقہ روایت اور بعد کے اثر کے ساتھ سمجھیں۔</text>
-<text class="t body" x="720" y="845" text-anchor="middle">تاریخی علاج کو جدید طبی مشورہ نہ سمجھیں۔</text>
+<text class="t body" x="720" y="850" text-anchor="middle">تاریخی علاج کو جدید طبی مشورہ نہ سمجھیں۔</text>
 
-<text class="t date" x="720" y="925" text-anchor="middle">Dates are approximate; attributions and claims require source-level verification.</text>
+<text class="t date" x="720" y="955" text-anchor="middle">Dates are approximate; attributions and claims require source-level verification.</text>
 </svg>
