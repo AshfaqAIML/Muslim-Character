@@ -7,7 +7,7 @@
   <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#315f54" stroke-opacity=".08" stroke-width="1"/></pattern>
   <style>
     .arabic{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:47px;fill:#173c38}
-    .urdu{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:29px;fill:#263e39}
+    .urdu{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:29px;fill:#263e39}.hero{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:46px;fill:#fffdf5}.headernote{fill:#d8e8dc}
     .latin{font-family:Arial,sans-serif;font-size:18px;letter-spacing:1.3px;fill:#58716a}
     .ref{font-family:Arial,sans-serif;font-size:16px;fill:#71827b}
     .card{fill:#fffdf8;stroke:#c7d3ca;stroke-width:2}
@@ -17,8 +17,8 @@
 <rect width="1200" height="1500" fill="url(#bg)"/>
 <rect width="1200" height="1500" fill="url(#grid)"/>
 <rect x="52" y="48" width="1096" height="178" rx="28" fill="url(#banner)"/>
-<text x="600" y="119" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" letter-spacing="3" fill="#d8e8dc">A01 • KNOWING ALLAH • CHAPTER 04</text>
-<text x="600" y="181" text-anchor="middle" class="urdu" font-size="46" fill="#fffdf5">اللہ تعالیٰ کے منتخب اسمائے حسنیٰ</text>
+<text x="600" y="119" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" letter-spacing="3" class="headernote">A01 • KNOWING ALLAH • CHAPTER 04</text>
+<text x="600" y="181" text-anchor="middle" class="hero">اللہ تعالیٰ کے منتخب اسمائے حسنیٰ</text>
 <text x="600" y="260" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#536c64">Ten selected Names for learning • منتخب تعلیمی فہرست</text>
 <g transform="translate(62,300)">
   <g transform="translate(0,0)">
@@ -51,7 +51,7 @@
     <text class="arabic" x="485" y="79" text-anchor="end">الْغَفُور</text>
     <text class="latin" x="28" y="111">AL-GHAFUR</text>
     <text class="urdu" x="485" y="148" text-anchor="end">بہت بخشنے والا</text>
-    <text class="ref" x="28" y="177">Qur’an locator: 2:173; 39:53</text>
+    <text class="ref" x="28" y="177">Qur’an locator: 2:173</text>
   </g>
   <g transform="translate(0,440)">
     <rect class="card" x="0" y="0" width="515" height="195" rx="22"/>
