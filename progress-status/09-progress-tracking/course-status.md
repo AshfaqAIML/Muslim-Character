@@ -1689,6 +1689,20 @@ D01 — *The Islamic Worldview and Modern Life*, Chapter 01 — *What Is a World
 No Qur'anic or Hadith wording is quoted. Course-level Qur'anic and Hadith references and classical works are research leads only. All source entries remain UNVERIFIED pending selected printed Mushaf/translation and scholarly editions, contextual collation and qualified human review. The manuscript does not claim scholarly, educational, editorial, safeguarding or publication approval. D-03 and D-04 remain curriculum-owner decisions. Urdu proofreading, accessibility testing and all review gates remain open.
 
 
+### D01 — Chapter 04 initial editorial package — 21 December 2026
+
+Chapter 04 — *Human Nature and Dignity* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Human Dimensions Diagram SVG and Dignity Implications Checklist SVG. D01 progress is **4/12 manuscripts, 4/12 answer keys, 4/12 source registers and 8/24 SVG visuals**.
+
+The package follows the approved three-topic outline: (1) fitrah and the integrated human person, including body, intellect, will, spirit and an introductory treatment of nafs; (2) human dignity, the honour of Adam's children and the single-soul principle; and (3) the limits of “just genes” and “just economics” explanations, followed by practical dignity commitments in a school or workplace.
+
+**Terminology and religious qualifications:** fitrah is not presented as complete inborn knowledge of every doctrine or ruling. The Qur'anic descriptions of nafs al-ammarah, al-lawwamah and al-mutma'innah are not presented as a fixed clinical taxonomy or universal developmental sequence. The manuscript avoids speculative descriptions of ruh. Qur'anic locators 4:1, 5:32, 17:70, 30:30, 49:13, 75:2, 89:27–30, 91:7–10 and 17:85 remain UNVERIFIED research leads; no Qur'anic or Hadith wording is quoted. Hadith is not used until exact reports can be collated.
+
+All printed-source, tafsir, qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi, specialist fitrah/nafs/ruh terminology, educational, disability-accessibility, safeguarding, Urdu/Arabic, editorial and SVG accessibility reviews remain pending. No scholarly, clinical, legal or publication approval is implied.
+
+### D01 — Chapter 03 initial editorial package — 20 December 2026
+
+Chapter 03 — *Allah, Creation and Human Purpose* — has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source register and two original SVG visuals. It follows the approved three-topic scope: Tawheed as the centre, worship/knowledge/test/accountability as purpose's structure, and objective purpose with practical daily implications. All source entries remain UNVERIFIED. Printed-source and tafsir collation, qualified Sunni Hanafi/Ahl-e-Sunnat review, Urdu/Arabic proofreading, educational, safeguarding, editorial and accessibility review remain pending. No scholarly approval or publication clearance is implied.
+
 ### D01 — Chapter 02 initial editorial package — 20 December 2026
 
 D01 — The Islamic Worldview and Modern Life, Chapter 02 — The Islamic Understanding of Reality — now has an initial five-file package committed: Urdu-first manuscript, separate teacher answer key, preliminary source register, Reality Layers Diagram SVG and Worldview Comparison Chart SVG. Initial draft progress: **2/12 manuscripts, 2/12 answer keys, 2/12 source registers and 4/24 SVG visuals**. The chapter covers the seen and unseen, the Creator/creation distinction, and careful comparison of materialism, philosophical naturalism, dualism, pantheism and the historically specific Sufi term wahdat al-wujud. It explicitly distinguishes scientific method from philosophical materialism and avoids treating wahdat al-wujud as a simple synonym for pantheism.
