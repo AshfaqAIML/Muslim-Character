@@ -1312,7 +1312,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Exact printed Mushaf and Kanz-ul-Iman editions are not yet selected; Hadith and classical Fiqh/Usul editions are not yet selected. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 | No parts/units grouping has been proposed for this course; any future grouping is a new owner decision (the catalogue's chapter numbering remains controlling). | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: In progress — chapters 1–10 of 12 exist as first editorial drafts with separate answer keys and original SVG visuals; chapters 11–12 remain planned (outline only); printed-source collation, qualified scholarly review and publication approval remain outstanding. Architecture, specifications and outlines are planning only; existing manuscripts are first editorial drafts. No scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
+Current production state of this course: In progress — all twelve chapters exist as first editorial drafts with separate answer keys and original SVG visuals; Chapters 11 and 12 also have dedicated preliminary source registers and pending-work checklists. Printed-source collation, qualified scholarly review, educational review and publication approval remain outstanding. Architecture, specifications and outlines are planning only; existing manuscripts are first editorial drafts. No scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
 
 ---
 
