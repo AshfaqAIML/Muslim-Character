@@ -2059,3 +2059,36 @@ The package covers Tawheed as the centre, creation and the human trust, worship 
 **Next authorised work:** obtain D-03/D-04 decisions, appoint specialists and complete D-06 review of the logic/fallacies blueprint. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. Scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain separate and open.
 
 **Status:** Pre-drafting preparation only. No scholarly approval or publication clearance is implied.
+
+
+## D03 — Chapter 06 — Metaphysics and the Question of Existence
+
+**Current state (21 December 2026):** The Chapter 06 pre-drafting research and specialist-review dossier is committed. Chapters 01–06 now have dossiers. No learner manuscript, teacher answer key or final teaching visuals have been created. D03 manuscript progress remains **0/17**.
+
+**Dossier:** [Chapter 06 — Metaphysics and the Question of Existence pre-drafting research and review dossier](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/research-dossiers/CHAPTER-06-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md).
+
+**Specific conceptual and editorial issues:**
+- The distinction between essence (māhiyyah) and existence (wujūd) must be presented as a historically situated philosophical account, especially in its Avicennian form; it is not an uncontested formula shared identically by all Islamic theologians and philosophers.
+- Clarify necessary in itself, possible/contingent in itself, and necessary through another. Do not define contingency merely as temporariness, or describe Allah as one object among other objects.
+- The outline's claim that an infinite regress of dependent beings fails must identify the kind of regress and the exact premises. Distinguish temporal succession from essentially ordered causal/explanatory dependence; do not claim that all infinite temporal sequences have thereby been disproved.
+- Select and verify the scholars and proofs intended by “the scholars' metaphysical proofs of Allah.” The Avicennian argument from possibility/necessity must not be collapsed into kalam arguments from temporal origination (ḥudūth).
+- “Metaphysics as kalam's grammar” is an unexplained metaphor and requires a documented scholarly/editorial decision.
+- The technical meaning of divine simplicity, the limits of analogy, and the Urdu terms for these concepts require qualified Sunni kalam and Urdu/Arabic review.
+- The practical activity's three examples must illustrate contingent created things without treating an ordinary object as an example of the Necessary Existent. The metaphysics ladder and proof card must not depict Allah, the unseen or a hierarchy of created beings topped by Allah.
+
+**Blocking decisions and evidence requirements:**
+- D-03 — curriculum owner must approve, revise or reject the proposed chapter-to-volume allocation.
+- D-04 — curriculum owner must approve, revise or reject the proposed two-part grouping.
+- D-06 — qualified philosophy and kalam specialists must review the D03 blueprint and this chapter's treatment before manuscript writing.
+- Confirm the approved scholarly orientation and appoint named specialists in Avicennian metaphysics, Sunni kalam (including Māturīdī/Hanafi expertise), theology and Urdu/Arabic terminology.
+- Choose exact primary works and printed editions for Avicenna and any selected kalam responses; verify book/chapter/page and translation before citation.
+- Define the selected causal/regress argument, its premises, scope and relevant objections.
+- Decide the treatment of “metaphysics as kalam's grammar” and divine simplicity.
+- Lock printed Mushaf/Urdu translation and Hadith editions before any religious quotation; no Qur'anic or Hadith wording is quoted in the dossier.
+- Complete separate educational, editorial, safeguarding and accessibility reviews.
+
+All research-register entries in the dossier remain UNVERIFIED leads. Online encyclopaedia entries and abstracts are research aids, not primary-text verification or scholarly approval.
+
+**Next authorised work:** obtain D-03/D-04 decisions and complete D-06 specialist review; confirm the historical proof selection, terminology, regress scope and doctrinal boundaries. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. No scholarly approval or publication clearance is implied.
+
+**Status:** Pre-drafting preparation only.
