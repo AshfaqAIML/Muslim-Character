@@ -14,7 +14,7 @@
 
 | جزو | موجودہ حالت | اگلا لازمی مرحلہ |
 |---|---|---|
-| اردو learner manuscript | توسیع شدہ ابتدائی مسودہ committed؛ 40,124 حروف، 496 سطور | علمی، دینی، اخلاقی، سائنسی، لسانی اور تعلیمی جائزہ |
+| اردو learner manuscript | توسیع شدہ ابتدائی مسودہ committed؛ 40,924 حروف، 506 سطور | علمی، دینی، اخلاقی، سائنسی، لسانی اور تعلیمی جائزہ |
 | Teacher answer key | 20 model answers؛ 20 learner questions سے ایک بہ ایک مطابقت؛ 13,013 حروف، 149 سطور | استاد اور assessment specialist کی جانچ |
 | Source register | 15 preliminary source leads؛ تمام UNVERIFIED؛ 10,940 حروف، 86 سطور | اصل اشاعت/متن، دائرۂ اطلاق اور claim-to-source collation |
 | Visual 1 | SVG XML-valid؛ 1400 px پر render اور بصری معائنہ مکمل | browser/platform، RTL، contrast اور screen-reader جانچ |
