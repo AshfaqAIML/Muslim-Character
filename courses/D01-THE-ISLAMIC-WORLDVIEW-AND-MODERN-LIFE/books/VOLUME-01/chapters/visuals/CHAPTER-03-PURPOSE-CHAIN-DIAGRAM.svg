@@ -1,16 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
-<title id="title">Purpose chain: Creator to weekly action</title>
-<desc id="desc">A five-stage horizontal learning diagram: Creator, creation, human responsibility, purpose, and practical weekly actions. It is an educational concept diagram and does not depict Allah or the unseen.</desc>
-<rect width="1200" height="420" fill="#f7f8fa"/>
-<text x="600" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#172033">Purpose Chain | مقصد کا سلسلہ</text>
-<text x="600" y="82" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#475569">A learning framework — not a depiction of the Divine or the unseen</text>
-<g font-family="Arial,sans-serif" text-anchor="middle">
-<g><rect x="35" y="145" width="190" height="150" rx="18" fill="#e8eefc" stroke="#526b9a" stroke-width="2"/><text x="130" y="195" font-size="23" font-weight="700" fill="#172033">Creator</text><text x="130" y="232" font-size="20" fill="#172033">خالق</text><text x="130" y="265" font-size="14" fill="#475569">Allah is the source</text></g>
-<g><rect x="275" y="145" width="190" height="150" rx="18" fill="#e8f4ef" stroke="#4d806d" stroke-width="2"/><text x="370" y="195" font-size="23" font-weight="700" fill="#172033">Creation</text><text x="370" y="232" font-size="20" fill="#172033">مخلوق</text><text x="370" y="265" font-size="14" fill="#475569">Life and resources</text></g>
-<g><rect x="515" y="145" width="190" height="150" rx="18" fill="#fff2df" stroke="#a77939" stroke-width="2"/><text x="610" y="195" font-size="23" font-weight="700" fill="#172033">Human</text><text x="610" y="232" font-size="20" fill="#172033">انسان</text><text x="610" y="265" font-size="14" fill="#475569">Dignity and trust</text></g>
-<g><rect x="755" y="145" width="190" height="150" rx="18" fill="#f0eafa" stroke="#78619a" stroke-width="2"/><text x="850" y="195" font-size="23" font-weight="700" fill="#172033">Purpose</text><text x="850" y="232" font-size="20" fill="#172033">مقصد</text><text x="850" y="265" font-size="14" fill="#475569">Worship and good</text></g>
-<g><rect x="995" y="145" width="170" height="150" rx="18" fill="#e9f0f5" stroke="#547487" stroke-width="2"/><text x="1080" y="190" font-size="21" font-weight="700" fill="#172033">My week</text><text x="1080" y="225" font-size="19" fill="#172033">میرا ہفتہ</text><text x="1080" y="258" font-size="13" fill="#475569">Practical actions</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 720" role="img" aria-labelledby="title desc">
+<title id="title">مقصدِ زندگی کا سلسلہ: خالق سے میرے ہفتے تک</title>
+<desc id="desc">ایک غیر تصویری تعلیمی خاکہ جس میں پانچ مربوط مرحلے ہیں: خالق، تخلیق اور عطا کردہ وسائل، انسان کی عزت و امانت، بنیادی مقصد یعنی بندگی اور ذمہ دارانہ زندگی، اور ہفتہ وار قابلِ عمل اقدامات۔ خاکہ اللہ تعالیٰ یا غیب کی کوئی تصویر پیش نہیں کرتا۔</desc>
+<rect width="1500" height="720" fill="#fbfaf7"/>
+<text x="750" y="55" text-anchor="middle" font-size="39" font-family="Noto Nastaliq Urdu, serif" fill="#173f52">مقصدِ زندگی کا سلسلہ</text>
+<text x="750" y="98" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#52616b">خالق → تخلیق → انسان → مقصد → میرا ہفتہ</text>
+<g font-family="Noto Nastaliq Urdu, serif" text-anchor="middle">
+<rect x="45" y="155" width="250" height="245" rx="22" fill="#e8eefc" stroke="#526b9a" stroke-width="3"/>
+<text x="170" y="215" font-size="33" fill="#172b46">خالق</text>
+<text x="170" y="260" font-size="18" font-family="sans-serif" fill="#475569">CREATOR</text>
+<text x="170" y="315" font-size="21" fill="#172b46">اللہ تعالیٰ</text>
+<text x="170" y="355" font-size="16" fill="#475569">مالک، رازق اور بے نیاز</text>
+
+<rect x="345" y="155" width="250" height="245" rx="22" fill="#e8f4ef" stroke="#4d806d" stroke-width="3"/>
+<text x="470" y="215" font-size="33" fill="#1c4936">تخلیق</text>
+<text x="470" y="260" font-size="18" font-family="sans-serif" fill="#385b49">CREATION</text>
+<text x="470" y="315" font-size="21" fill="#1c4936">زندگی اور وسائل</text>
+<text x="470" y="355" font-size="16" fill="#385b49">عطا، مواقع اور حکمت</text>
+
+<rect x="645" y="155" width="250" height="245" rx="22" fill="#fff2df" stroke="#a77939" stroke-width="3"/>
+<text x="770" y="215" font-size="33" fill="#70431e">انسان</text>
+<text x="770" y="260" font-size="18" font-family="sans-serif" fill="#84552d">HUMAN</text>
+<text x="770" y="315" font-size="21" fill="#70431e">عزت، اختیار، امانت</text>
+<text x="770" y="355" font-size="16" fill="#84552d">حقوق اور جواب دہی</text>
+
+<rect x="945" y="155" width="250" height="245" rx="22" fill="#f0eafa" stroke="#78619a" stroke-width="3"/>
+<text x="1070" y="215" font-size="33" fill="#49365f">مقصد</text>
+<text x="1070" y="260" font-size="18" font-family="sans-serif" fill="#655184">PURPOSE</text>
+<text x="1070" y="315" font-size="21" fill="#49365f">بندگی اور خیر</text>
+<text x="1070" y="355" font-size="16" fill="#655184">علم، عبادت، اخلاق</text>
+
+<rect x="1245" y="155" width="210" height="245" rx="22" fill="#e9f0f5" stroke="#547487" stroke-width="3"/>
+<text x="1350" y="215" font-size="30" fill="#254354">میرا ہفتہ</text>
+<text x="1350" y="260" font-size="17" font-family="sans-serif" fill="#425466">MY WEEK</text>
+<text x="1350" y="315" font-size="19" fill="#254354">دو یا تین کام</text>
+<text x="1350" y="355" font-size="15" fill="#52616b">حقیقت پسندانہ اقدامات</text>
 </g>
-<g stroke="#334155" stroke-width="3" fill="none"><path d="M228 220h40m-10 -9 10 9 -10 9"/><path d="M468 220h40m-10 -9 10 9 -10 9"/><path d="M708 220h40m-10 -9 10 9 -10 9"/><path d="M948 220h40m-10 -9 10 9 -10 9"/></g>
-<text x="600" y="355" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#475569">Ask: What responsibility follows from each stage?</text>
+<g stroke="#334155" stroke-width="4" fill="none">
+<path d="M300 277 H335 M325 265 L337 277 L325 289"/>
+<path d="M600 277 H635 M625 265 L637 277 L625 289"/>
+<path d="M900 277 H935 M925 265 L937 277 L925 289"/>
+<path d="M1200 277 H1235 M1225 265 L1237 277 L1225 289"/>
+</g>
+
+<rect x="110" y="455" width="1280" height="165" rx="22" fill="#ffffff" stroke="#9aabb5" stroke-width="2"/>
+<text x="750" y="500" text-anchor="middle" font-size="26" font-family="Noto Nastaliq Urdu, serif" fill="#173f52">ہر مرحلے کے بعد سوال کیجیے</text>
+<g font-family="Noto Nastaliq Urdu, serif" font-size="19" fill="#34495a" text-anchor="middle">
+<text x="250" y="550">میں کس کے سامنے جواب دہ ہوں؟</text>
+<text x="500" y="550">مجھے کون سے وسائل ملے؟</text>
+<text x="750" y="550">میرے حقوق اور ذمہ داریاں کیا ہیں؟</text>
+<text x="1000" y="550">کون سا اصول میری سمت طے کرتا ہے؟</text>
+<text x="1250" y="550">میں اس ہفتے کیا کر سکتا ہوں؟</text>
+</g>
+<text x="750" y="665" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#52616b">تعلیمی خاکہ — اللہ تعالیٰ یا غیب کی کوئی تصویر نہیں؛ ذاتی جوابات ظاہر کرنا لازم نہیں۔</text>
 </svg>
