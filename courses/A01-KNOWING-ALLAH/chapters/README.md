@@ -8,6 +8,7 @@ This directory contains the Urdu-first core textbook manuscripts for A01 — Kno
 | Chapter | Official title | Manuscript | Status |
 |---:|---|---|---|
 | 01 | Who Is Allah? Understanding Our Creator | [Urdu-first manuscript](CHAPTER-01-WHO-IS-ALLAH-UNDERSTANDING-OUR-CREATOR.md) | Initial editorial draft; source collation and review pending |
-| 02–10 | See the [approved chapter outlines](../books/VOLUME-01/chapter-outlines/) | Not started | Outline only |
+| 02 | Why Does the Universe Exist? | [Urdu-first manuscript](CHAPTER-02-WHY-DOES-THE-UNIVERSE-EXIST.md) | Initial editorial draft; source collation, science review and scholarly review pending |
+| 03–10 | See the [controlling chapter outlines](../books/VOLUME-01/chapter-outlines/) | Not started | Outline only |
 
-The chapter title and scope remain aligned with the controlling outline. The manuscript is a first draft, not scholarly approval or publication clearance.
+Each manuscript title and scope remains aligned with its controlling outline. These are first editorial drafts, not scholarly approval or publication clearance.
