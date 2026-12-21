@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="850" viewBox="0 0 1300 850" role="img" aria-labelledby="title desc">
+<title id="title">Contribution and evidence comparison table</title>
+<desc id="desc">A comparison table distinguishing source author, translators or mediators, documented scholarly activity, and appropriate historical credit for four examples: Ptolemy's Almagest, Indian astronomy, al-Khwarizmi's algebra, and Ibn al-Haytham's optics. The table emphasizes specific attribution rather than giving a whole civilisation sole credit.</desc>
+<rect width="1300" height="850" fill="#f6f4ed"/>
+<text x="650" y="55" text-anchor="middle" font-family="sans-serif" font-size="36" font-weight="700" fill="#243849">علمی خدمات اور شواہد: منصفانہ کریڈٹ</text>
+<text x="650" y="95" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#5c6c73">Contribution evidence table · authorship, mediation and later work</text>
+<g font-family="sans-serif">
+<rect x="55" y="140" width="1190" height="75" rx="12" fill="#263f50"/>
+<text x="175" y="185" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">مثال</text>
+<text x="430" y="185" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">اصل ماخذ / مصنف</text>
+<text x="735" y="185" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">ترجمہ، واسطہ یا علمی کام</text>
+<text x="1070" y="185" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">منصفانہ کریڈٹ</text>
+<g fill="#ffffff" stroke="#bdc8c3" stroke-width="2">
+<rect x="55" y="225" width="1190" height="122" rx="10"/>
+<rect x="55" y="355" width="1190" height="122" rx="10"/>
+<rect x="55" y="485" width="1190" height="122" rx="10"/>
+<rect x="55" y="615" width="1190" height="122" rx="10"/>
+</g>
+<g fill="#233849" text-anchor="middle">
+<text x="175" y="270" font-size="23" font-weight="700">المجسطی</text><text x="175" y="302" font-size="16" fill="#5c6c73">Almagest</text>
+<text x="430" y="270" font-size="21">بطلیموس</text><text x="430" y="302" font-size="16" fill="#5c6c73">Ptolemy · Greek text</text>
+<text x="735" y="264" font-size="18">عربی تراجم، نظرثانی</text><text x="735" y="291" font-size="18">اور پھر جیرارڈ کا لاطینی ترجمہ</text><text x="735" y="318" font-size="15" fill="#5c6c73">Arabic versions / Latin from Arabic</text>
+<text x="1070" y="270" font-size="18">بطلیموس: اصل تصنیف؛</text><text x="1070" y="300" font-size="18">مترجمین و مصلحین: اپنی خدمات</text>
+<text x="175" y="400" font-size="23" font-weight="700">سندھند</text><text x="175" y="432" font-size="16" fill="#5c6c73">Sindhind tradition</text>
+<text x="430" y="400" font-size="21">ہندوستانی فلکیات</text><text x="430" y="432" font-size="16" fill="#5c6c73">Brahmagupta and others</text>
+<text x="735" y="394" font-size="18">عربی میں منتقلی، مطالعہ</text><text x="735" y="421" font-size="18">اور البیرونی کی تحقیق</text><text x="735" y="448" font-size="15" fill="#5c6c73">Translation / study / comparison</text>
+<text x="1070" y="400" font-size="18">ہندوستانی ماخذ اور</text><text x="1070" y="430" font-size="18">عربی محققین دونوں کو کریڈٹ</text>
+<text x="175" y="530" font-size="23" font-weight="700">الجبر</text><text x="175" y="562" font-size="16" fill="#5c6c73">Algebra</text>
+<text x="430" y="530" font-size="21">الخوارزمی</text><text x="430" y="562" font-size="16" fill="#5c6c73">Earlier mathematical traditions too</text>
+<text x="735" y="524" font-size="18">خطی و تربيعی مساوات کے</text><text x="735" y="551" font-size="18">طریقوں کی منظم پیشکش</text><text x="735" y="578" font-size="15" fill="#5c6c73">Systematisation and further tradition</text>
+<text x="1070" y="530" font-size="18">الخوارزمی کی مخصوص</text><text x="1070" y="560" font-size="18">علمی خدمت؛ واحد موجد نہیں</text>
+<text x="175" y="660" font-size="23" font-weight="700">بصریات</text><text x="175" y="692" font-size="16" fill="#5c6c73">Optics</text>
+<text x="430" y="660" font-size="21">یونانی سابقہ متون</text><text x="430" y="692" font-size="16" fill="#5c6c73">Ptolemy and earlier traditions</text>
+<text x="735" y="654" font-size="18">ابن الہیثم کی تنقید،</text><text x="735" y="681" font-size="18">ریاضی اور تجرباتی تحقیق</text><text x="735" y="708" font-size="15" fill="#5c6c73">Critical analysis and original work</text>
+<text x="1070" y="660" font-size="18">سابقہ علم اور ابن الہیثم</text><text x="1070" y="690" font-size="18">دونوں کے کردار واضح</text>
+</g>
+</g>
+<rect x="55" y="770" width="1190" height="48" rx="12" fill="#e7eee9"/>
+<text x="650" y="800" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#284b45">اصل مصنف، مترجم، شارح، نقاد اور بعد کے محقق کو الگ الگ پہچانیں۔</text>
+</svg>
