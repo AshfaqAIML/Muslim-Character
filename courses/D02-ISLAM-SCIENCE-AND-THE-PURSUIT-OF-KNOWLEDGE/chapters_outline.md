@@ -1085,7 +1085,7 @@ Why it belongs here: the chapter carries its part's purpose — ground science i
 - Volume assignment: Volume II — Scientific Method, Modern Discoveries and Contemporary Questions (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Scientific Method, Modern Discoveries and Contemporary Questions (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Expanded Draft — Review Pending.
 
 **Educational purpose**
 
@@ -1155,7 +1155,7 @@ Why it belongs here: the chapter carries its part's purpose — assess method hi
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: E04 (Science in Muslim civilisation).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: expanded Urdu learner manuscript and teacher key committed; preliminary source register expanded with all entries UNVERIFIED; scholarly review — Pending; educational review — Pending; editorial review — Pending; publication — Not approved.
 
 ---
 
