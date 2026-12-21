@@ -1,3 +1,13 @@
+### D03 — Chapter 03 initial Urdu-first working package — 22 December 2026
+
+Chapter 03 — *Reason, Revelation and Experience* (عقل، وحی اور تجربہ) — has been added to the proposed Volume I workspace with a six-file initial package: learner manuscript, separate instructor answer key, preliminary source register, package README and two original SVG teaching visuals. GitHub read-back verified all six committed files on `main`.
+
+The manuscript covers the distinct roles of reason, revelation and experience; a method for examining apparent conflicts; the repeated Topic 02/Topic 03 outline issue; and practical cases on prayer/wellbeing, miracle claims and sanad/matn. No Qur'an or Hadith wording is quoted, no Hadith report is selected, and no medical or clinical efficacy claim is made. Source leads remain unverified.
+
+D03 drafting counts: **3/17 learner working drafts; 3 preliminary source registers; 2 instructor answer keys; 4 SVG visuals (Chapters 02–03).** D-03, D-04 and D-06 and all specialist/educational/editorial/Urdu/Arabic/safeguarding/accessibility gates remain open. This is not scholarly approval or publication clearance.
+
+---
+
 ### A03 — Chapter 12 and first-draft sequence completed — 21 December 2026
 
 Chapter 12 — *Living Islam as a Complete Way of Life* (اسلام کو ایک مکمل طرزِ زندگی کے طور پر اپنانا) — now has a first Urdu editorial manuscript, separate teacher answer key, preliminary chapter-specific source register, pending-work checklist and two original SVG learning aids. It integrates Islam, Iman, Ihsan, Shariah and Fiqh; connects knowledge, worship, character and service with daily, yearly and lifelong practice; and maps the next study routes through A02, A04, A08 and Schools B–E. The required chapter-end “حوالہ جات اور مزید مطالعہ” section is included.
