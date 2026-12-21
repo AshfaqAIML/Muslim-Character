@@ -11,7 +11,7 @@
 - **Target Learner:** 14–25
 - **Chapter Status:** Planned — Outline Only
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial five-file editorial package committed — review pending.** Learner manuscript, teacher answer key, preliminary source register and two original SVG visuals are committed. This is an unreviewed draft, not scholarly approval or publication clearance.
 
 ## Chapter Purpose
 
@@ -74,8 +74,8 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 ## Visual Resources
 
-- Math-astronomy timeline
-- Qiblah calculation illustration
+- Math-astronomy timeline SVG
+- Qiblah and spherical geometry SVG
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
@@ -89,12 +89,13 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first draft committed; revision pending
+- Source collation: Not started; all leads UNVERIFIED
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
+- Safeguarding and accessibility review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
