@@ -52,13 +52,12 @@
 
 ## Accessibility and visual QA
 
-- Validate both SVGs for XML well-formedness, title/description, RTL Urdu, font fallbacks and contrast.
-- Render both SVGs with Inkscape or an equivalent renderer.
-- Inspect every geographic label, route line, timeline label, legend, connector and footer.
-- Ensure the Ibn Battuta map does not imply precise surveyed coordinates; retain a visible schematic/not-to-scale statement.
-- Ensure the technology timeline separates long-running traditions from single-date works and labels uncertain textual chronologies.
-- Test standard size, enlarged zoom, browser-native rendering and grayscale legibility.
-- Check final captions and alternative descriptions in the learning platform.
+- Both SVGs were parsed successfully with Python's XML parser and contain title/description metadata, RTL Urdu text and font fallbacks.
+- Both SVGs were rendered with Inkscape at 1400 px width and visually inspected at standard size.
+- The Ibn Battuta route map was revised after first inspection: the route now connects stage 4 downward to stage 5 and proceeds across the lower row in sequence; long labels were shortened/repositioned.
+- The timeline now separates Ibn Battuta's travel period (1325–1354) from the later compilation of the Rihla (about 1355).
+- The map retains an explicit schematic/not-to-scale statement; the timeline marks the Jabirian corpus as layered and disputed rather than a single fixed author-date.
+- Enlarged zoom, browser-native rendering, grayscale testing and learning-platform caption/alt-text integration remain open.
 
 ## Research and safety boundaries
 
@@ -73,8 +72,8 @@
 - Learner manuscript: Expanded Urdu draft prepared; page-level source collation pending.
 - Teacher answer key: Expanded; specialist validation pending.
 - Source register: 18 claim areas and 9 institutional verification notes; edition-level checks pending.
-- Ibn Battuta map SVG: Redesigned draft; rendering and visual QA pending.
-- Technology timeline SVG: Redesigned draft; rendering and visual QA pending.
+- Ibn Battuta map SVG: Rendered and standard-size visual inspection complete; enlarged/browser/grayscale checks pending.
+- Technology timeline SVG: Rendered and standard-size visual inspection complete; enlarged/browser/grayscale checks pending.
 - Scholarly review: Pending.
 - Educational review: Pending.
 - Urdu copy-editing: Pending.
