@@ -9,3 +9,9 @@
 - [The Shahadah calligraphy card](CHAPTER-03-SHAHADAH-CALLIGRAPHY-CARD.svg) — the two testimonies with transliteration and introductory meaning.
 
 The SVGs are original, non-depictive learning aids with embedded title and description metadata. Learners should learn the Shahadah's pronunciation and the Qur'anic passages from approved print sources and a qualified teacher. All related source and scholarly review gates remain open.
+
+## Chapter 04 — Allah's Beautiful Names
+- [Ten selected Beautiful Names poster](CHAPTER-04-TEN-BEAUTIFUL-NAMES-POSTER.svg) — non-depictive reference poster with Arabic names, approximate learning meanings and Quranic locators; not an exhaustive list.
+- [Names and meanings matching activity](CHAPTER-04-NAMES-MEANINGS-MATCHING-ACTIVITY.svg) — printable learner worksheet; review Arabic spelling and meanings against approved sources before classroom use.
+
+The Chapter 04 visuals are original text-led learning aids. Their references are preliminary locator leads, not printed-source verification or scholarly approval.
