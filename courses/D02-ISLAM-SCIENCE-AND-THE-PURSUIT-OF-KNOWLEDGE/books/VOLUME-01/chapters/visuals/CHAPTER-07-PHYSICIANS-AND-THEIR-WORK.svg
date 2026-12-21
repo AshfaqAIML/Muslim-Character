@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Three physicians in the history of medicine</title>
+<desc id="desc">An educational comparison of al-Razi, Ibn Sina and al-Zahrawi, showing their principal medical works and historical contributions, with a note to verify claims against specialist sources.</desc>
+<rect width="1200" height="760" fill="#f7f5ef"/>
+<text x="600" y="62" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="700" fill="#203047">تاریخِ طب کے تین نمایاں نام</text>
+<text x="600" y="100" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#526273">Three physicians · works and historical contributions</text>
+<g font-family="sans-serif">
+<rect x="65" y="150" width="330" height="450" rx="22" fill="#fff" stroke="#78909c" stroke-width="3"/>
+<circle cx="230" cy="220" r="42" fill="#e5edf0"/><text x="230" y="232" text-anchor="middle" font-size="34" fill="#203047">رازی</text>
+<text x="230" y="300" text-anchor="middle" font-size="27" font-weight="700" fill="#203047">الرازی</text>
+<text x="230" y="337" text-anchor="middle" font-size="19" fill="#526273">c. 865–925 CE</text>
+<text x="95" y="395" font-size="21" fill="#203047">• الحاوی فی الطب</text>
+<text x="95" y="435" font-size="21" fill="#203047">• کتاب المنصوری</text>
+<text x="95" y="490" font-size="19" fill="#526273">Clinical observation, medical</text>
+<text x="95" y="518" font-size="19" fill="#526273">writing and attention to uncertainty</text>
+<rect x="435" y="150" width="330" height="450" rx="22" fill="#fff" stroke="#78909c" stroke-width="3"/>
+<circle cx="600" cy="220" r="42" fill="#e5edf0"/><text x="600" y="232" text-anchor="middle" font-size="34" fill="#203047">سینا</text>
+<text x="600" y="300" text-anchor="middle" font-size="27" font-weight="700" fill="#203047">ابن سینا</text>
+<text x="600" y="337" text-anchor="middle" font-size="19" fill="#526273">980–1037 CE</text>
+<text x="465" y="395" font-size="21" fill="#203047">• القانون فی الطب</text>
+<text x="465" y="450" font-size="19" fill="#526273">Systematised and discussed</text>
+<text x="465" y="478" font-size="19" fill="#526273">medical knowledge of his era;</text>
+<text x="465" y="506" font-size="19" fill="#526273">widely studied in later centuries</text>
+<rect x="805" y="150" width="330" height="450" rx="22" fill="#fff" stroke="#78909c" stroke-width="3"/>
+<circle cx="970" cy="220" r="42" fill="#e5edf0"/><text x="970" y="232" text-anchor="middle" font-size="34" fill="#203047">زہراوی</text>
+<text x="970" y="300" text-anchor="middle" font-size="27" font-weight="700" fill="#203047">الزہراوی</text>
+<text x="970" y="337" text-anchor="middle" font-size="19" fill="#526273">c. 936–1013 CE</text>
+<text x="835" y="395" font-size="21" fill="#203047">• التصریف</text>
+<text x="835" y="450" font-size="19" fill="#526273">Surgical writing and illustrated</text>
+<text x="835" y="478" font-size="19" fill="#526273">instruments; practical skill and</text>
+<text x="835" y="506" font-size="19" fill="#526273">careful training</text>
+</g>
+<rect x="65" y="630" width="1070" height="82" rx="14" fill="#e8e6dc"/>
+<text x="600" y="664" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#203047">تاریخی احترام کے ساتھ تنقیدی مطالعہ بھی ضروری ہے۔</text>
+<text x="600" y="692" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#526273">Dates and attributions are approximate research leads; verify editions and specialist scholarship.</text>
+</svg>
