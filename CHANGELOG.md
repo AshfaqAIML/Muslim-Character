@@ -1,3 +1,16 @@
+## 21 December 2026 — A01 Chapter 03: The Oneness of Allah: Understanding Tawheed
+
+- Added the full Urdu-first Chapter 03 learner manuscript (approximately 37.2k characters), separate teacher answer key, preliminary source register and chapter-specific pending-work checklist.
+- Followed the controlling outline: the meaning of Tawheed; Lordship, worship, and Names/Attributes; what Tawheed forbids; major and minor shirk in outline; the exclusive right of Allah; du'a and tawakkul; the Shahadah; the practical effects of Tawheed; and Surah al-Ikhlas.
+- Added two original non-depictive SVG resources: a three-dimensions concept diagram and a Shahadah calligraphy card, both with accessibility metadata.
+- Added a historical qualification: the three-part arrangement is used as a teaching framework, not represented as the only universally accepted classical Sunni taxonomy. The manuscript flags the historical development of these categories for specialist review.
+- Kept sensitive questions about ordinary help, tawassul, intercession, istighatha, riya and takfir carefully bounded. The chapter does not issue rulings on disputed cases or label individuals/groups.
+- No Qur'anic Arabic, Hadith wording or unapproved translation is reproduced in the learner text. Qur'anic, Hadith, classical and academic leads remain UNVERIFIED.
+- Updated the A01 workspace, chapter/assessment/review/visual indexes, course directory, course-status ledger, progress dashboard and changelog. A01 core textbook progress is now **3/10 manuscripts**; the separate YE-01 child edition remains 12/12 first drafts.
+- Qualified Hanafi-Maturidi/Ahl-e-Sunnat Aqeedah and Tafsir review, Hadith takhrij, terminology review, Urdu proofreading, educational, safeguarding and accessibility gates remain open. This is an initial editorial draft, not scholarly approval or publication clearance.
+
+---
+
 ## 21 December 2026 — A01 Chapter 02: Why Does the Universe Exist?
 
 - Added the Urdu-first Chapter 02 learner manuscript (approximately 31.7k characters), separate teacher answer key and preliminary source register to the A01 core textbook workspace.
