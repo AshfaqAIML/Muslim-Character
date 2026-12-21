@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1050" viewBox="0 0 1200 1050" role="img" aria-labelledby="title desc">
+<title id="title">Argument journal template</title>
+<desc id="desc">A printable blank worksheet with spaces for source and date, claim, explicit premises, hidden assumptions, conclusion, argument type, evidence quality and follow-up question.</desc>
+<rect width="1200" height="1050" fill="#f7f5ef"/>
+<text x="600" y="58" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="36" font-weight="700" fill="#182b3a">Argument Journal — دلیل کا روزنامچہ</text>
+<text x="600" y="98" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="21" fill="#52616b">Reconstruct first. Evaluate fairly. Record what remains unknown.</text>
+<g font-family="Noto Sans, sans-serif" fill="#21313b">
+<rect x="70" y="140" width="1060" height="105" rx="16" fill="#fff" stroke="#557186" stroke-width="2"/>
+<text x="100" y="180" font-size="23" font-weight="700">1. Source, title and date — ماخذ، عنوان اور تاریخ</text>
+<line x1="100" y1="215" x2="1090" y2="215" stroke="#aab5bb" stroke-width="2"/>
+<rect x="70" y="265" width="1060" height="105" rx="16" fill="#fff" stroke="#557186" stroke-width="2"/>
+<text x="100" y="305" font-size="23" font-weight="700">2. Main claim — مرکزی دعویٰ</text>
+<line x1="100" y1="340" x2="1090" y2="340" stroke="#aab5bb" stroke-width="2"/>
+<rect x="70" y="390" width="1060" height="150" rx="16" fill="#e5edf4" stroke="#557186" stroke-width="2"/>
+<text x="100" y="430" font-size="23" font-weight="700">3. Explicit premises — واضح مقدمات</text>
+<line x1="100" y1="475" x2="1090" y2="475" stroke="#aab5bb" stroke-width="2"/>
+<line x1="100" y1="510" x2="1090" y2="510" stroke="#aab5bb" stroke-width="2"/>
+<rect x="70" y="560" width="510" height="125" rx="16" fill="#e6efe7" stroke="#58745d" stroke-width="2"/>
+<text x="95" y="602" font-size="22" font-weight="700">4. Hidden assumptions</text><text x="95" y="632" font-size="20">پوشیدہ مفروضے</text>
+<line x1="95" y1="660" x2="550" y2="660" stroke="#aab5bb" stroke-width="2"/>
+<rect x="620" y="560" width="510" height="125" rx="16" fill="#f3eadb" stroke="#8b6b3c" stroke-width="2"/>
+<text x="645" y="602" font-size="22" font-weight="700">5. Conclusion — نتیجہ</text>
+<line x1="645" y1="660" x2="1100" y2="660" stroke="#aab5bb" stroke-width="2"/>
+<rect x="70" y="705" width="510" height="125" rx="16" fill="#eee8f3" stroke="#6b5480" stroke-width="2"/>
+<text x="95" y="748" font-size="22" font-weight="700">6. Argument type</text><text x="95" y="779" font-size="20">Deduction · Induction · Abduction</text>
+<rect x="620" y="705" width="510" height="125" rx="16" fill="#e4eeee" stroke="#477275" stroke-width="2"/>
+<text x="645" y="748" font-size="22" font-weight="700">7. Evidence quality — ثبوت</text><text x="645" y="779" font-size="20">Strong · Limited · Unclear · Disputed</text>
+<rect x="70" y="850" width="1060" height="125" rx="16" fill="#fff" stroke="#9a6455" stroke-width="2"/>
+<text x="100" y="893" font-size="23" font-weight="700">8. Follow-up question — مزید تحقیق کا سوال</text>
+<line x1="100" y1="945" x2="1090" y2="945" stroke="#aab5bb" stroke-width="2"/>
+</g>
+<text x="600" y="1015" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="18" fill="#52616b">Do not record private details or repeat unverified allegations.</text>
+</svg>
