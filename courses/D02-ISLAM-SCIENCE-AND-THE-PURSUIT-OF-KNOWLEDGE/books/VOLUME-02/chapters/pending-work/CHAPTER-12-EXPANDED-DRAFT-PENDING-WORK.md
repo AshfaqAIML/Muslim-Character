@@ -7,7 +7,7 @@
 
 - Consulted the controlling Chapter 12 outline and preserved its permanent title, learning objectives, three topics, key questions, practical presentation and two required visual resources.
 - Inspected the existing learner manuscript, teacher answer key, source register and two SVG visuals before making revisions.
-- Expanded the learner manuscript from 16,651 characters / 220 lines to a substantially fuller 38,589-character / 427-line Urdu-first chapter.
+- Expanded the learner manuscript from 16,651 characters / 220 lines to a substantially fuller 38,558-character / 424-line Urdu-first chapter.
 - Added expanded definitions for variables, controlled variables, hypotheses, replication, reproducibility, uncertainty, peer review and research ethics.
 - Clarified that modern scientific method is not a single rigid sequence used identically in every discipline.
 - Expanded Greek contributions with the relationship between Aristotle's logic and observational work, Euclidean proof and mathematical approaches to physical problems.
@@ -18,14 +18,16 @@
 - Clarified that ijāzah, munāẓarah and modern journal peer review have limited conceptual similarities but distinct purposes, participants and institutional histories.
 - Expanded research investment as a system of education, training, infrastructure, stable resources, intellectual freedom, ethics, publication and international cooperation.
 - Added a local-problem research illustration and a practical research-cycle explanation.
-- Expanded the review questions from 8 to 18 and added further terminology and a measurement-literacy activity.
+- Expanded the review questions from 8 to 18, placed them in one sequential list (1–18), aligned them with all 18 teacher model answers and added further terminology and a measurement-literacy activity.
 - Expanded the teacher answer key from 7,801 characters / 116 lines to more than 15,000 characters, with model answers for all 18 questions, teaching sequence, presentation plan, misconception checks and teacher completion list.
 - Expanded the source register from 15 claim leads to an enlarged register with 13 additional historical and academic research leads; every item remains UNVERIFIED.
 - Rendered both existing SVG files with Inkscape at 1400 px and visually inspected them at standard size.
 - Confirmed both SVG files parse as XML and contain title and description metadata. Both are non-depictive and include Urdu labels.
 - Confirmed the timeline is legible and its captions warn against a single civilisational point of origin; dashed links indicate selected transmission rather than a complete universal chain.
 - Confirmed the research-investment diagram is legible and presents research as a system involving skills, resources, institutions, ethical practice and societal needs.
-- The learner, answer key and source register were updated on the main branch. Final repository read-back and outline/tracker status updates remain to be completed.
+- The learner manuscript, teacher answer key, source register, pending-work tracker and both SVGs were fetched from the main branch after updates. Expected headings and markers passed read-back checks; the learner's 18 questions are sequential, all 18 teacher answers are present, and all 28 source entries remain UNVERIFIED.
+- Both SVG files were parsed as XML, rendered with Inkscape at 1400 px and visually inspected. Their local source content matched the committed Git blob hashes.
+- The Chapter 12 outline, D02 consolidated chapters outline and Volume II specification were updated and fetched again to confirm the corrected production status.
 
 ## Primary-source and scholarly work still outstanding
 
@@ -100,19 +102,20 @@
 
 ## Current status
 
-- Learner manuscript: Expanded Urdu-first draft committed; primary-text and specialist review pending.
-- Teacher answer key: Expanded with all 18 model answers and teaching guidance; validation pending.
-- Source register: Expanded; all entries remain UNVERIFIED.
-- Method-history timeline: XML validated, rendered at 1400 px and visually inspected.
-- Research-investment framework: XML validated, rendered at 1400 px and visually inspected.
-- Pending-work tracker: Created.
+- Learner manuscript: Expanded Urdu-first draft committed and read-back verified (38,558 characters / 424 lines); 18 review questions are sequentially numbered; primary-text and specialist review pending.
+- Teacher answer key: Expanded with all 18 model answers and teaching guidance; read-back verified; teaching validation pending.
+- Source register: Expanded to 28 claim-level entries; all 28 are marked UNVERIFIED and read-back verified.
+- Method-history timeline: XML validated, rendered at 1400 px, visually inspected and GitHub read-back verified.
+- Research-investment framework: XML validated, rendered at 1400 px, visually inspected and GitHub read-back verified.
+- Pending-work tracker: Created, updated and read-back verified.
 - Scholarly review: Pending.
 - Urdu copy-editing: Pending.
 - Educational review: Pending.
 - Accessibility: Partial; browser, zoom, grayscale and platform checks remain pending.
 - Platform integration: Not confirmed in this production pass.
+- Repository verification: All six chapter deliverables and three relevant planning/status documents were fetched from main; required content markers passed. SVG XML integrity, title/description metadata, Urdu labels and closing tags passed.
 - Publication clearance: Pending.
 
 ## Required next action
 
-Fetch the learner manuscript, teacher key, source register, tracker and both SVGs from the main branch. Verify exact content markers and file integrity; then route the chapter for primary-source collation, specialist history-of-science review, Urdu copy-editing, educational review and accessibility review.
+Route the chapter for primary-source collation, specialist history-of-science review, Urdu copy-editing, educational review and accessibility review. Keep source entries UNVERIFIED until each selected text, edition and page or manuscript witness has been checked.
