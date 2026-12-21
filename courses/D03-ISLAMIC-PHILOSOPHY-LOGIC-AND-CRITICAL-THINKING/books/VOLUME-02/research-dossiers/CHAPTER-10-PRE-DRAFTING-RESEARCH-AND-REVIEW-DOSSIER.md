@@ -10,6 +10,10 @@
 **Date:** 21 December 2026  
 **Status:** Pre-drafting research and specialist-review dossier only. This is not a learner manuscript, teacher answer key, approved source register, religious ruling, scholarly opinion or publication-ready material.
 
+## Drafting authorisation reconciliation — 21 December 2026
+
+The current D03 course README records the project owner's authorisation to prepare working drafts for **all 17 chapters in syllabus order**. This course-wide decision supersedes any earlier statement in this research dossier that D-06, D-03 or D-04 blocks manuscript drafting. D-03 (proposed volume allocation) and D-04 (proposed parts grouping) remain open curriculum-owner decisions, but do not block working drafts. D-06 specialist review remains mandatory before scholarly/educational approval or publication; it is not a precondition for preparing a clearly labelled working draft. No review, approval, source verification or publication clearance is implied by this authorisation. Chapter-specific source and evidence limitations recorded below still apply.
+
 ---
 
 ## 1. Why this dossier exists
@@ -24,7 +28,7 @@ A second risk is to present the translation movement as the work of Muslims alon
 
 The project framework proposes a Sunni, Hanafi and traditional South Asian Ahl-e-Sunnat/Barelvi working orientation, but it requires advisory-board ratification of precise doctrinal positions. The dossier therefore identifies the adopted orientation as a governance decision, not as an accomplished scholarly approval.
 
-The D03 architecture requires qualified philosophy and kalām specialists to review the course blueprint before manuscript writing (D-06). The proposed allocation of Chapters 01–09 to Volume I and Chapters 10–17 to Volume II (D-03), and the proposed two-part grouping (D-04), remain curriculum-owner decisions. Chapter 10 is placed in the proposed Volume II workspace for repository continuity only.
+The D03 architecture requires qualified philosophy and kalām specialists to review the course blueprint before scholarly/educational approval or publication (D-06). The proposed allocation of Chapters 01–09 to Volume I and Chapters 10–17 to Volume II (D-03), and the proposed two-part grouping (D-04), remain curriculum-owner decisions. Chapter 10 is placed in the proposed Volume II workspace for repository continuity only.
 
 ## 2. Controlling curriculum
 
@@ -517,11 +521,11 @@ Potential design requirements for later review:
 
 ## 14. Governance gates — do not bypass
 
-| Gate | Current state | Required before manuscript drafting |
+| Gate | Current state | Required before scholarly/educational approval or publication |
 |---|---|---|
 | D-03 — chapter-to-volume allocation | OPEN | Curriculum owner approves, revises or rejects the proposed allocation of Chapters 01–09 to Volume I and 10–17 to Volume II. |
 | D-04 — parts grouping | OPEN | Curriculum owner approves, revises or rejects the proposed two-part grouping. |
-| D-06 — specialist review of blueprint | OPEN | Qualified philosophy and kalām specialists review the D03 blueprint and this chapter's treatment before manuscript writing. |
+| D-06 — specialist review of blueprint | OPEN | Qualified philosophy and kalām specialists review the D03 blueprint and this chapter's treatment before scholarly/educational approval or publication. |
 | Approved scholarly orientation | OPEN | Advisory board ratifies the exact Sunni, Hanafi, traditional South Asian Ahl-e-Sunnat/Barelvi orientation and names reviewers; current working orientation is not ratification. |
 | Translation history | OPEN | Specialist confirms selected period boundaries, translators, languages, patrons and attribution examples. |
 | Text attribution | OPEN | Greek and Arabic textual specialist checks the *Theology of Aristotle*, *Book of Causes* and other selected pseudo-Aristotelian texts. |
@@ -556,7 +560,7 @@ A reviewer assignment is not an endorsement of the whole course. Record the exac
 
 - [ ] Curriculum owner records D-03 decision.
 - [ ] Curriculum owner records D-04 decision.
-- [ ] D-06 review of the complete D03 blueprint is documented before manuscript writing.
+- [ ] D-06 review of the complete D03 blueprint is documented before scholarly/educational approval or publication.
 - [ ] Approved scholarly orientation and named reviewers are recorded.
 - [ ] The translation period and language routes are checked against specialist histories and selected primary material.
 - [ ] Translators, patrons, editors and philosophical authors are clearly distinguished.
