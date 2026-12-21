@@ -22,7 +22,8 @@ This D02 workspace contains the course architecture, volume specifications and c
 ## Chapter production status
 
 - **Chapter 01 — Knowledge in the Islamic Worldview:** initial five-file package committed (manuscript, teacher answer key, preliminary source register and two SVG visuals). Source collation and all review gates remain open.
-- **Chapters 02–15:** architecture and outlines only; no manuscripts yet.
+- **Chapter 02 — Revelation, Reason and Observation:** initial five-file Urdu-first package committed (manuscript, teacher answer key, preliminary source register and two SVG visuals). Source collation and all review gates remain open.
+- **Chapters 03–15:** architecture and outlines only; no manuscripts yet.
 
 ## How to write a chapter here
 
