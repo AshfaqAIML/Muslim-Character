@@ -10,6 +10,10 @@
 **Date:** 21 December 2026  
 **Status:** Pre-drafting research and specialist-review dossier only. This is not a learner manuscript, teacher answer key, approved source register, fatwa, psychological assessment, clinical guidance, scholarly opinion or publication-ready material.
 
+## Drafting authorisation reconciliation — 21 December 2026
+
+The current D03 course README records the project owner's authorisation to prepare working drafts for **all 17 chapters in syllabus order**. This course-wide decision supersedes any earlier statement in this research dossier that D-06, D-03 or D-04 blocks manuscript drafting. D-03 (proposed volume allocation) and D-04 (proposed parts grouping) remain open curriculum-owner decisions, but do not block working drafts. D-06 specialist review remains mandatory before scholarly/educational approval or publication; it is not a precondition for preparing a clearly labelled working draft. No review, approval, source verification or publication clearance is implied by this authorisation. Chapter-specific source and evidence limitations recorded below still apply.
+
 ---
 
 ## 1. Why this dossier exists
@@ -24,7 +28,7 @@ This is a multi-disciplinary chapter. It needs at least four distinct kinds of r
 
 The chapter must not present an Avicennian philosophical argument as the only Islamic anthropology, treat current neuroscience as having settled every metaphysical question, or turn Qur'anic moral descriptions of the nafs into a modern clinical taxonomy. Philosophical comparison is not a fatwa, a psychological diagnosis or a test of a learner's religious standing.
 
-The D03 architecture requires qualified philosophy and kalam specialists to review the course blueprint before manuscript writing (D-06). The proposed allocation of Chapters 01–09 to Volume I (D-03) and the proposed two-part grouping (D-04) are still awaiting curriculum-owner decisions. This dossier prepares the research and review without bypassing those gates.
+The D03 architecture requires qualified philosophy and kalam specialists to review the course blueprint before scholarly/educational approval or publication (D-06). The proposed allocation of Chapters 01–09 to Volume I (D-03) and the proposed two-part grouping (D-04) are still awaiting curriculum-owner decisions. This dossier prepares the research and review without bypassing those gates.
 
 ## 2. Controlling curriculum
 
@@ -456,11 +460,11 @@ Potential design requirements for later review:
 
 ## 12. Governance gates — do not bypass
 
-| Gate | Current state | Required before manuscript drafting |
+| Gate | Current state | Required before scholarly/educational approval or publication |
 |---|---|---|
 | D-03 — chapter-to-volume allocation | OPEN | Curriculum owner approves, revises or rejects the proposed allocation of Chapters 01–09 to Volume I and 10–17 to Volume II. |
 | D-04 — parts grouping | OPEN | Curriculum owner approves, revises or rejects the proposed two-part grouping. |
-| D-06 — specialist review of blueprint | OPEN | Qualified philosophy and kalam specialists review the D03 blueprint and this chapter's treatment before any manuscript writing. |
+| D-06 — specialist review of blueprint | OPEN | Qualified philosophy and kalam specialists review the D03 blueprint and this chapter's treatment before scholarly/educational approval or publication. |
 | Approved scholarly orientation | OPEN | Advisory board ratifies the exact doctrinal orientation and named reviewers; the current working orientation is not itself ratification. |
 | Philosophical position selection | OPEN | Owner and reviewers select the specific soul arguments, rival theories and primary texts. |
 | Flying-man interpretation | OPEN | Avicennian specialist selects the text, explains the argument and records important scholarly objections. |
@@ -495,7 +499,7 @@ A reviewer assignment is not an endorsement of the whole course. Record the exac
 
 - [ ] Curriculum owner records D-03 decision.
 - [ ] Curriculum owner records D-04 decision.
-- [ ] D-06 review of the complete D03 blueprint is documented before manuscript writing.
+- [ ] D-06 review of the complete D03 blueprint is documented before scholarly/educational approval or publication.
 - [ ] Approved Sunni scholarly orientation and named reviewers are recorded.
 - [ ] The selected Avicennian arguments are checked against printed primary texts.
 - [ ] The flying-man argument's exact conclusion and disputed interpretations are documented.
@@ -520,6 +524,6 @@ A reviewer assignment is not an endorsement of the whole course. Record the exac
 
 **Not completed:** printed-source collation; verified religious citations; approved philosophical position selection; scholarly review; neuroscience review; learner manuscript; teacher answer key; final visuals; educational approval; or publication clearance.
 
-**Current D03 progress:** eight pre-drafting research/review dossiers (Chapters 01–08); **0/17 learner manuscripts**. The Chapter 08 file is stored in the proposed Volume I workspace solely because D-03 has not yet been resolved.
+**Current D03 progress at this update:** Chapters 01–02 learner working drafts; **2/17 learner manuscripts**. Dossiers 01–08 exist. D-03/D-04 are provisional structural decisions; D-06 is an approval/review gate, not a drafting block. The Chapter 08 file is stored in the proposed Volume I workspace solely because D-03 has not yet been resolved.
 
 **Next authorised task:** Chapter 09 — *Ethics and Moral Responsibility*. Re-open its exact individual outline and all controlling course/review policies. Preserve the distinction between Chapter 08's metaphysical questions about soul, consciousness and personhood and Chapter 09's account of ethical normativity, moral agency and responsibility.
