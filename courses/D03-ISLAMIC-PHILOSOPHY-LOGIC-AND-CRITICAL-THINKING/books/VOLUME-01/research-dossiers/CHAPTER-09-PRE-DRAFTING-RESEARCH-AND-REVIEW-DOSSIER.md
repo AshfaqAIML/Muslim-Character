@@ -618,6 +618,6 @@ A reviewer assignment is not an endorsement of the whole course. Record the exac
 
 **Not completed:** printed-source collation; verified Qur'anic or Hadith citations; approved doctrinal exposition; curriculum-owner decisions; D-06 scholarly review; learner manuscript; teacher answer key; final visuals; educational approval; or publication clearance.
 
-**Current D03 progress:** nine pre-drafting research/review dossiers (Chapters 01–09); **0/17 learner manuscripts**. The Chapter 09 file is stored in the proposed Volume I workspace solely because D-03 has not yet been resolved.
+**Current D03 progress at this update:** Chapters 01–02 learner working drafts; **2/17 learner manuscripts**. Nine research/review dossiers (Chapters 01–09) exist. Chapter 09 remains authorised for sequential drafting; its proposed Volume I placement remains provisional pending D-03.
 
 **Next authorised task:** Chapter 10 — *Early Muslim Philosophical Traditions*. Re-open its exact individual outline and all controlling course/review policies. Preserve the distinction between Chapter 09's metaethics and moral responsibility and Chapter 10's historical survey of early Muslim philosophical traditions.
