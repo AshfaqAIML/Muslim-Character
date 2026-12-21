@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">فقہی حکم اور انفرادی اطلاق میں فرق</title>
+<desc id="desc">چار مرحلوں کا تدریسی بہاؤ: اصل متن پڑھنا، اصطلاح سمجھنا، حقیقی حالات کی تحقیق، اور اہل علم سے رجوع۔</desc>
+<rect width="1200" height="700" fill="#f7f4ed"/>
+<text x="600" y="80" text-anchor="middle" font-size="38" font-family="sans-serif" fill="#243044" font-weight="700">اصل حکم سے انفرادی اطلاق تک</text>
+<g font-family="sans-serif" text-anchor="middle">
+<rect x="65" y="210" width="245" height="230" rx="22" fill="#e7edf5" stroke="#49627f" stroke-width="3"/>
+<text x="187" y="280" font-size="29" fill="#243044" font-weight="700">متن</text>
+<text x="187" y="335" font-size="21" fill="#34445a">اصل عربی عبارت</text>
+<text x="187" y="375" font-size="21" fill="#34445a">اور اس کا سیاق</text>
+<path d="M315 325 H365" stroke="#718096" stroke-width="6" fill="none"/>
+<path d="M350 310 L370 325 L350 340" stroke="#718096" stroke-width="6" fill="none"/>
+<rect x="375" y="210" width="245" height="230" rx="22" fill="#e5efe8" stroke="#47735c" stroke-width="3"/>
+<text x="497" y="280" font-size="29" fill="#244d37" font-weight="700">اصطلاح</text>
+<text x="497" y="335" font-size="21" fill="#244d37">کتابیہ، مجوسیہ،</text>
+<text x="497" y="375" font-size="21" fill="#244d37">وثنیہ وغیرہ</text>
+<path d="M625 325 H675" stroke="#718096" stroke-width="6" fill="none"/>
+<path d="M660 310 L680 325 L660 340" stroke="#718096" stroke-width="6" fill="none"/>
+<rect x="685" y="210" width="245" height="230" rx="22" fill="#f3ead8" stroke="#9a7541" stroke-width="3"/>
+<text x="807" y="280" font-size="29" fill="#62471f" font-weight="700">تحقیق</text>
+<text x="807" y="335" font-size="21" fill="#62471f">حقیقی عقائد،</text>
+<text x="807" y="375" font-size="21" fill="#62471f">حالات اور موانع</text>
+<path d="M935 325 H985" stroke="#718096" stroke-width="6" fill="none"/>
+<path d="M970 310 L990 325 L970 340" stroke="#718096" stroke-width="6" fill="none"/>
+<rect x="995" y="210" width="145" height="230" rx="22" fill="#f1e4e3" stroke="#945451" stroke-width="3"/>
+<text x="1067" y="280" font-size="25" fill="#713b39" font-weight="700">رجوع</text>
+<text x="1067" y="335" font-size="19" fill="#713b39">مستند</text>
+<text x="1067" y="375" font-size="19" fill="#713b39">مفتی</text>
+<rect x="160" y="520" width="880" height="90" rx="18" fill="#243044"/>
+<text x="600" y="575" font-size="25" fill="#ffffff">کلاسیکی حکم کا مطالعہ، ذاتی فتویٰ دینے کے برابر نہیں</text>
+</g>
+</svg>
