@@ -1,41 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
-<title id="title">Safe camera obscura observation guide</title>
-<desc id="desc">A step-by-step educational diagram of a shoebox camera obscura. Light from a bright scene passes through a small pinhole, crossing at the aperture and forming an inverted image on a screen. Safety note: never point it at the Sun and an adult makes the hole.</desc>
-<rect width="1200" height="820" fill="#f5f6f2"/>
-<text x="600" y="58" text-anchor="middle" font-family="sans-serif" font-size="35" font-weight="700" fill="#183a45">کیمرہ اوبسکیورا: محفوظ مشاہدہ</text>
-<text x="600" y="98" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#526a70">Camera obscura · How a pinhole forms an inverted image</text>
-<g font-family="sans-serif">
-<rect x="60" y="150" width="1080" height="435" rx="22" fill="#ffffff" stroke="#89999a" stroke-width="2"/>
-<text x="120" y="205" font-size="21" font-weight="700" fill="#183a45">روشن منظر</text>
-<text x="120" y="235" font-size="18" fill="#526a70">Bright scene (not the Sun)</text>
-<path d="M132 385 L132 285 L173 285 L173 385 Z" fill="#d9e8dc" stroke="#61877b" stroke-width="3"/>
-<path d="M132 285 L152 258 L173 285" fill="#a9c8b9" stroke="#61877b" stroke-width="3"/>
-<circle cx="152" cy="315" r="12" fill="#e3b85b"/>
-<path d="M110 395 H205" stroke="#61877b" stroke-width="5"/>
-<rect x="300" y="250" width="690" height="270" rx="16" fill="#dce4e3" stroke="#526a70" stroke-width="4"/>
-<rect x="320" y="270" width="650" height="230" rx="9" fill="#192e3b"/>
-<rect x="295" y="340" width="14" height="90" fill="#d0b98c"/>
-<circle cx="302" cy="385" r="5" fill="#ffffff" stroke="#183a45" stroke-width="2"/>
-<rect x="960" y="270" width="15" height="230" fill="#f4edcf" stroke="#a99d76" stroke-width="2"/>
-<path d="M190 290 L302 385 L964 452" fill="none" stroke="#d79a3b" stroke-width="5"/>
-<path d="M190 395 L302 385 L964 318" fill="none" stroke="#d79a3b" stroke-width="5"/>
-<path d="M190 290 L302 385 L964 452" fill="none" stroke="#d79a3b" stroke-width="2" stroke-dasharray="8 8"/>
-<path d="M190 395 L302 385 L964 318" fill="none" stroke="#d79a3b" stroke-width="2" stroke-dasharray="8 8"/>
-<path d="M920 315 L920 455" stroke="#f6f1df" stroke-width="2"/>
-<path d="M938 325 L938 445" stroke="#f6f1df" stroke-width="2"/>
-<path d="M950 340 L950 430" stroke="#f6f1df" stroke-width="2"/>
-<text x="302" y="230" text-anchor="middle" font-size="18" fill="#526a70">چھوٹا سوراخ</text>
-<text x="967" y="240" text-anchor="middle" font-size="18" fill="#526a70">پردہ</text>
-<text x="643" y="555" text-anchor="middle" font-size="20" font-weight="700" fill="#183a45">ڈبے کے اندر تصویر الٹی بنتی ہے</text>
-<text x="643" y="580" text-anchor="middle" font-size="17" fill="#526a70">The rays cross at the aperture; top and bottom are reversed.</text>
-<rect x="60" y="620" width="510" height="125" rx="17" fill="#e5efed"/>
-<text x="90" y="663" font-size="22" font-weight="700" fill="#183a45">سامان اور مراحل</text>
-<text x="90" y="699" font-size="18" fill="#405b61">ڈبہ · فوائل · باریک سوراخ · سفید پردہ</text>
-<text x="90" y="726" font-size="17" fill="#405b61">بند کریں، تاریک کریں، روشن منظر کی طرف رخ کریں۔</text>
-<rect x="605" y="620" width="535" height="125" rx="17" fill="#f4e7e0" stroke="#b86c4b" stroke-width="2"/>
-<text x="635" y="663" font-size="22" font-weight="700" fill="#7b3929">حفاظت</text>
-<text x="635" y="699" font-size="18" fill="#7b3929">سورج کی طرف ہرگز نہ کریں۔ سوراخ بالغ شخص بنائے۔</text>
-<text x="635" y="726" font-size="17" fill="#7b3929">سورج کو کسی سوراخ، لینس یا آلے سے نہ دیکھیں۔</text>
-<text x="600" y="785" text-anchor="middle" font-size="16" fill="#667a7d">Schematic only · Not to scale · Use adult supervision</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">کیمرہ اوبسکیورا: روشنی اور الٹی تصویر</title>
+<desc id="desc">تعلیمی خاکہ جس میں روشن منظر سے آنے والی دو شعاعیں تاریک ڈبے کے باریک سوراخ پر ایک دوسرے کو عبور کرکے مخالف پردے پر الٹی تصویر بناتی ہیں۔ نیچے محفوظ تجربے کے مراحل اور سورج کی طرف آلہ نہ کرنے کی تنبیہ ہے۔</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#d68a32"/></marker>
+  <style>
+    .urdu{font-family:"Noto Sans Arabic","Noto Naskh Arabic",sans-serif}
+    .latin{font-family:Arial,sans-serif}
+    .heading{font-size:34px;font-weight:700;fill:#173b46}
+    .sub{font-size:19px;fill:#526b70}
+    .label{font-size:22px;font-weight:700;fill:#173b46}
+    .body{font-size:18px;fill:#38565d}
+    .small{font-size:15px;fill:#536b70}
+  </style>
+</defs>
+<rect width="1200" height="900" fill="#f3f5f1"/>
+<rect x="38" y="30" width="1124" height="840" rx="26" fill="#fff" stroke="#d4dfdb" stroke-width="2"/>
+<text x="600" y="82" text-anchor="middle" class="urdu heading">کیمرہ اوبسکیورا: روشنی اور الٹی تصویر</text>
+<text x="600" y="116" text-anchor="middle" class="latin sub">Camera obscura · Light rays cross at a pinhole</text>
+
+<rect x="78" y="156" width="1044" height="500" rx="22" fill="#f7f8f4" stroke="#d8e1de" stroke-width="2"/>
+<text x="177" y="205" text-anchor="middle" class="urdu label">روشن منظر</text>
+<text x="177" y="233" text-anchor="middle" class="latin sub">Bright scene</text>
+<rect x="132" y="308" width="95" height="224" rx="7" fill="#d8e9e2" stroke="#548176" stroke-width="3"/>
+<path d="M132 308 L179 260 L227 308" fill="#b5d2c4" stroke="#548176" stroke-width="3"/>
+<rect x="158" y="370" width="18" height="50" fill="#f3f5f1" stroke="#548176" stroke-width="2"/>
+<rect x="190" y="370" width="18" height="50" fill="#f3f5f1" stroke="#548176" stroke-width="2"/>
+<path d="M117 536 H244" stroke="#548176" stroke-width="7" stroke-linecap="round"/>
+<circle cx="179" cy="277" r="8" fill="#d79a43"/>
+<text x="180" y="573" text-anchor="middle" class="urdu body">سورج نہیں، عام روشن منظر</text>
+<text x="180" y="598" text-anchor="middle" class="latin small">Never point the box at the Sun</text>
+
+<rect x="302" y="244" width="736" height="310" rx="18" fill="#dfe6e2" stroke="#627b7e" stroke-width="4"/>
+<rect x="323" y="265" width="694" height="268" rx="9" fill="#172d39"/>
+<rect x="300" y="385" width="14" height="65" fill="#d9bd8e" stroke="#9a8058" stroke-width="2"/>
+<circle cx="307" cy="417" r="5" fill="#fff" stroke="#173b46" stroke-width="2"/>
+<rect x="996" y="265" width="16" height="268" fill="#f5eed8" stroke="#b3a57c" stroke-width="2"/>
+
+<path d="M222 310 L307 417 L995 505" fill="none" stroke="#d68a32" stroke-width="5" marker-end="url(#arrow)"/>
+<path d="M222 532 L307 417 L995 295" fill="none" stroke="#66b8cf" stroke-width="5" marker-end="url(#arrow)"/>
+<path d="M222 310 L307 417" stroke="#f3c47a" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M222 532 L307 417" stroke="#b0e1ed" stroke-width="2" stroke-dasharray="7 7"/>
+
+<path d="M963 324 L963 475" stroke="#f4e7b8" stroke-width="3" stroke-linecap="round"/>
+<path d="M949 339 L963 324 L977 339" fill="none" stroke="#f4e7b8" stroke-width="3"/>
+<path d="M949 460 L963 475 L977 460" fill="none" stroke="#f4e7b8" stroke-width="3"/>
+<text x="656" y="295" text-anchor="middle" class="urdu" font-size="21" fill="#e4ece8">تاریک ڈبے کے اندر</text>
+<text x="656" y="322" text-anchor="middle" class="latin" font-size="16" fill="#b9c9c5">Inside the dark chamber</text>
+<text x="307" y="226" text-anchor="middle" class="urdu label">باریک سوراخ</text>
+<text x="307" y="250" text-anchor="middle" class="latin small">Pinhole aperture</text>
+<text x="1004" y="226" text-anchor="middle" class="urdu label">پردہ</text>
+<text x="1004" y="248" text-anchor="middle" class="latin small">Screen</text>
+<text x="660" y="590" text-anchor="middle" class="urdu" font-size="22" font-weight="700" fill="#173b46">شعاعیں سوراخ پر ایک دوسرے کو عبور کرتی ہیں</text>
+<text x="660" y="619" text-anchor="middle" class="latin sub">Top of the scene appears low; bottom appears high</text>
+
+<rect x="78" y="684" width="500" height="142" rx="18" fill="#e7f0ec" stroke="#bdd2c9" stroke-width="2"/>
+<text x="112" y="727" class="urdu label">مشاہدے کے مراحل</text>
+<text x="112" y="762" class="urdu body">ڈبہ تاریک کریں · سوراخ باریک رکھیں</text>
+<text x="112" y="793" class="urdu body">پردے پر تصویر دیکھیں · نوٹس لکھیں</text>
+<text x="112" y="816" class="latin small">Change one condition at a time</text>
+
+<rect x="600" y="684" width="522" height="142" rx="18" fill="#f7e9e2" stroke="#d6ab98" stroke-width="2"/>
+<text x="634" y="727" class="urdu label" fill="#7d3d2d">اہم حفاظت</text>
+<text x="634" y="762" class="urdu body" fill="#743c30">سورج کی طرف ہرگز رخ نہ کریں۔</text>
+<text x="634" y="793" class="urdu body" fill="#743c30">سوراخ صرف بالغ شخص بنائے۔</text>
+<text x="634" y="816" class="latin small" fill="#743c30">Never look at the Sun through any optical device</text>
+<text x="600" y="852" text-anchor="middle" class="latin small">Schematic · not to scale · the box is not a complete model of the human eye</text>
 </svg>
