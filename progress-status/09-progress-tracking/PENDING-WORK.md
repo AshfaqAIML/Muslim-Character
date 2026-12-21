@@ -1,3 +1,17 @@
+### D03 — Chapter 03 initial Urdu-first package — 22 December 2026
+
+Chapter 03 — *Reason, Revelation and Experience* (عقل، وحی اور تجربہ) — now has an initial six-file package committed on `main`: Urdu-first learner manuscript, separate instructor answer key, preliminary source and verification register, package README, and two original SVG learning visuals (the three-witnesses diagram and apparent-conflict resolution flowchart).
+
+D03 now has **3/17 Urdu-first learner working drafts**, **3 preliminary source registers**, **2 instructor answer keys**, and **4 original educational SVG visuals** across Chapters 02–03. Chapter 01's existing manuscript is included in the learner-draft count. This is initial drafting only; no chapter is scholarly, educationally or doctrinally approved, and no publication release is implied.
+
+The manuscript explains the distinct roles of reason, revelation and experience; carefully separates revelation from human transmission, translation and interpretation; sets out a stepwise method for examining apparent conflicts; and applies the framework to prayer and wellbeing, miracle claims, and sanad/matn literacy. It does not quote Qur'an or Hadith wording. Qur'anic locators are research leads only; no Hadith report has been selected. No clinical efficacy claim is made, and students are not asked to grade narrations or adjudicate specialised theological questions.
+
+**Editorial discrepancy retained:** the controlling Chapter 03 outline repeats Topic 02 verbatim as Topic 03. The learner manuscript retains the repeated heading, uses Topic 03 for further practice and scope limitations, and explicitly records the issue for curriculum-owner/editorial decision. It does not claim that a replacement topic has been approved.
+
+D-03 (volume allocation), D-04 (parts grouping), D-06 (qualified philosophy/kalam review), scholarly orientation, printed-source collation, Hadith verification, education, health-science (if empirical material is later added), Urdu/Arabic, editorial, safeguarding and accessibility reviews remain open. All source-register entries are UNVERIFIED. No approval or publication permission is claimed.
+
+---
+
 ### C07 — Chapter 13 initial editorial package — 20 December 2026
 
 ## Chapter 13 production record — 20 December 2026
