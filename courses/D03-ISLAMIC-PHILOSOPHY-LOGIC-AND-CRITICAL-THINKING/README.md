@@ -6,9 +6,9 @@
 
 **Pre-drafting preparation started; no learner manuscript or teacher answer key exists.**
 
-The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–11 now each have a pre-drafting research and specialist-review dossier.
+The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–12 now each have a pre-drafting research and specialist-review dossier.
 
-Manuscript drafting is **BLOCKED / NOT AUTHORISED** until the course's own D-06 requirement is met: qualified philosophy and kalam specialists must review the blueprint before manuscript writing. The chapter-to-volume allocation (D-03) and parts grouping (D-04) also remain curriculum-owner decisions. Chapters 01–09 are stored under the proposed Volume I workspace and Chapters 10–11 under the proposed Volume II workspace; both volume assignments remain provisional while D-03 is open.
+Manuscript drafting is **BLOCKED / NOT AUTHORISED** until the course's own D-06 requirement is met: qualified philosophy and kalam specialists must review the blueprint before manuscript writing. The chapter-to-volume allocation (D-03) and parts grouping (D-04) also remain curriculum-owner decisions. Chapters 01–09 are stored under the proposed Volume I workspace and Chapters 10–12 under the proposed Volume II workspace; both volume assignments remain provisional while D-03 is open.
 
 No content in this workspace is represented as scholarly approved, educationally approved or publication-ready.
 
@@ -41,6 +41,8 @@ No content in this workspace is represented as scholarly approved, educationally
 - [Chapter 10 pre-drafting research and review dossier](books/VOLUME-02/research-dossiers/CHAPTER-10-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
 - [Chapter 11 — Al-Kindi, Al-Farabi and Ibn Sina outline](books/VOLUME-02/chapter-outlines/CHAPTER-11-OUTLINE.md)
 - [Chapter 11 pre-drafting research and specialist-review dossier](books/VOLUME-02/research-dossiers/CHAPTER-11-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
+- [Chapter 12 — Al-Ghazali and Philosophical Criticism outline](books/VOLUME-02/chapter-outlines/CHAPTER-12-OUTLINE.md)
+- [Chapter 12 pre-drafting research and review dossier](books/VOLUME-02/research-dossiers/CHAPTER-12-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
 
 ## Quick facts
 
