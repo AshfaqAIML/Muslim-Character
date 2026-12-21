@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapters 01–07 now have expanded Urdu-first educational drafts and updated teaching packages. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapters 01–08 now have expanded Urdu-first educational drafts and updated teaching packages. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -16,7 +16,7 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–12 h
 - Core textbook: *The Islamic Worldview: Humanity, Knowledge, Society and the Meaning of Life*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 14–25 · Prerequisites: A01–A03
-- Status: **12/12 initial chapter packages committed; Chapters 01–07 expanded; all source and publication review gates remain open**
+- Status: **12/12 initial chapter packages committed; Chapters 01–08 expanded; all source and publication review gates remain open**
 
 ## Chapter production progress
 
@@ -107,14 +107,16 @@ No Qur'anic or Hadith wording is quoted. Qur'anic locators 2:30, 2:143, 4:135, 1
 
 ### Chapter 08 — Islam and the Meaning of Freedom
 
-**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Freedom Types Diagram SVG and One-Week Freedom Journal SVG. Qur'anic locators 2:256, 25:43 and 45:23 remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. The chapter distinguishes freedom from unjust coercion, freedom for meaningful purpose and responsible choice, while acknowledging valuable themes in modern liberty debates. Qualified Sunni Hanafi/Ahl-e-Sunnat theological and fiqh review, printed-source collation, academic political-philosophy and legal-scope review, Urdu/Arabic proofreading, educational, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+**Expanded Urdu-first educational draft committed on 21 December 2026.** The learner manuscript (37,081 characters) now develops freedom from unjust coercion, freedom for meaningful purpose and responsible choice; distinguishes the chapter's pedagogical triad from negative liberty, positive liberty and non-domination; examines Qur'anic research leads on compulsion and desire with contextual cautions; and compares modern liberty debates without treating them as one uniform doctrine. The package includes an expanded teacher key (12,631 characters), preliminary source register (12,082 characters), a dedicated expanded-draft pending-work checklist and two revised accessible non-depictive SVG visuals.
 
-- [Chapter 08 manuscript](books/VOLUME-01/chapters/CHAPTER-08-ISLAM-AND-THE-MEANING-OF-FREEDOM.md)
-- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
-- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
-- [Freedom types diagram](books/VOLUME-01/chapters/visuals/CHAPTER-08-FREEDOM-TYPES-DIAGRAM.svg)
-- [One-week freedom journal](books/VOLUME-01/chapters/visuals/CHAPTER-08-ONE-WEEK-FREEDOM-JOURNAL.svg)
+Online locators were checked for Qur'an 2:256, 25:43, 45:23, 16:125 and 17:70; Stanford Encyclopedia of Philosophy entries on positive/negative liberty and republicanism; Isaiah Berlin's “Two Concepts of Liberty”; John Stuart Mill's *On Liberty* and scholarly commentary on the Harm Principle; and UN Human Rights Committee General Comment No. 22. These are discovery checks only. All religious, classical and academic source entries remain UNVERIFIED pending selected printed-source collation and qualified review. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly and fiqh review, academic political-philosophy and legal-scope review, Urdu/Arabic proofreading, educational, safeguarding, privacy, accessibility and editorial checks remain open. The learner journal requires no personal disclosure and accepts fictional examples. No scholarly approval, legal advice or publication clearance is implied.
 
+- [Expanded learner manuscript](books/VOLUME-01/chapters/CHAPTER-08-ISLAM-AND-THE-MEANING-OF-FREEDOM.md)
+- [Expanded teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Expanded preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Freedom dimensions diagram](books/VOLUME-01/chapters/visuals/CHAPTER-08-FREEDOM-TYPES-DIAGRAM.svg)
+- [Seven-day freedom journal](books/VOLUME-01/chapters/visuals/CHAPTER-08-ONE-WEEK-FREEDOM-JOURNAL.svg)
+- [Expanded-draft pending-work checklist](books/VOLUME-01/chapters/pending-work/CHAPTER-08-EXPANDED-DRAFT-PENDING-WORK.md)
 ### Chapter 07 — Individual and Collective Responsibility
 
 **Expanded Urdu-first educational draft committed on 21 December 2026.** The learner manuscript (34,221 characters) and separate teacher answer key (15,521 characters) now expand individual accountability, shared responsibility, the ship parable, free-riding and social loafing, and the careful application of enjoining good. The package identifies the ship narration with the online *Sahih al-Bukhari* 2493 locator and the hand/speech/heart narration with *Sahih Muslim* 49a, while keeping printed collation and qualified Hadith review open. It explicitly distinguishes individual ethical responsibility from legitimate authority and rejects vigilantism, coercion, unsafe confrontation and peer policing. The responsibility map extends from self and family to community, education/work, the Ummah and humanity. Two accessible non-depictive SVG visuals have been redesigned and a dedicated expanded-draft pending-work checklist has been added.
