@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Valid and invalid seclusion in Lesson 14</title>
+  <desc id="desc">A teaching map based on the text: no impediment means valid seclusion and full mahr after divorce. Illness, Ramadan fast, ihram or menstruation make it invalid in the passage, and half mahr applies. The commentary distinguishes waiting period from full mahr.</desc>
+  <defs><style>
+    .bg{fill:#f5f3ee}.head{fill:#163b3a}.ht{font:700 29px sans-serif;fill:#fff}.hs{font:18px sans-serif;fill:#e8eee9}
+    .card{fill:#fff;stroke:#d7d0c3;stroke-width:2}.green{fill:#eef4f1;stroke:#6c9488;stroke-width:2}.gold{fill:#f8f0e2;stroke:#c49a58;stroke-width:2}.red{fill:#f8ece8;stroke:#bd8975;stroke-width:2}
+    .t{font:700 21px sans-serif;fill:#173f3d}.s{font:17px sans-serif;fill:#435652}.small{font:15px sans-serif;fill:#65553c}.line{stroke:#759389;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  </style></defs>
+  <rect class="bg" width="1200" height="820"/>
+  <rect class="head" x="28" y="24" width="1144" height="108" rx="18"/>
+  <text class="ht" x="600" y="68" text-anchor="middle">الخلوة الصحيحة والفاسدة · KHALWA</text>
+  <text class="hs" x="600" y="104" text-anchor="middle">A simplified map of the passage and its commentary</text>
+
+  <rect class="card" x="340" y="154" width="520" height="84" rx="14"/>
+  <text class="t" x="600" y="188" text-anchor="middle">خلوہ: کیا دخول سے مانع موجود ہے؟</text>
+  <text class="s" x="600" y="216" text-anchor="middle">Is there an impediment to intercourse?</text>
+  <path class="line" d="M600 238 V270 H310 V302 M600 270 H890 V302"/>
+
+  <rect class="green" x="70" y="302" width="480" height="196" rx="16"/>
+  <text class="t" x="310" y="342" text-anchor="middle">کوئی معتبر مانع نہیں</text>
+  <text class="s" x="310" y="378" text-anchor="middle">No relevant natural or legal impediment</text>
+  <text class="t" x="310" y="425" text-anchor="middle">خلوۂ صحیحہ</text>
+  <text class="s" x="310" y="463" text-anchor="middle">After divorce: full mahr</text>
+
+  <rect class="red" x="650" y="302" width="480" height="196" rx="16"/>
+  <text class="t" x="890" y="342" text-anchor="middle">مرض · رمضان · احرام · حیض</text>
+  <text class="s" x="890" y="378" text-anchor="middle">The impediments named in the text</text>
+  <text class="t" x="890" y="425" text-anchor="middle">خلوۂ فاسدہ</text>
+  <text class="s" x="890" y="463" text-anchor="middle">After divorce: half mahr in the passage</text>
+
+  <path class="line" d="M890 498 V536"/>
+  <rect class="gold" x="650" y="544" width="480" height="116" rx="14"/>
+  <text class="t" x="890" y="585" text-anchor="middle">شرح کی مزید وضاحت</text>
+  <text class="s" x="890" y="618" text-anchor="middle">Invalid seclusion may still entail ʿiddah;</text>
+  <text class="s" x="890" y="642" text-anchor="middle">it does not establish the full mahr.</text>
+
+  <rect class="card" x="70" y="700" width="1060" height="86" rx="14"/>
+  <text class="t" x="600" y="735" text-anchor="middle">اہم فرق</text>
+  <text class="s" x="600" y="765" text-anchor="middle">Mahr entitlement and the waiting period are separate legal questions.</text>
+  <text class="small" x="600" y="807" text-anchor="middle">Historical Hanafi text map — not a ruling for a real divorce or private dispute.</text>
+</svg>

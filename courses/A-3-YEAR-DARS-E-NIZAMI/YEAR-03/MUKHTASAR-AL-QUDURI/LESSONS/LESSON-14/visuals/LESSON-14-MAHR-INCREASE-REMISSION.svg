@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Mahr increase and remission in Lesson 14</title>
+  <desc id="desc">Two separate rules: an increase after the contract binds after consummation or husband's death and drops on divorce before consummation; a wife's remission of some of her mahr is valid in the text.</desc>
+  <defs><style>
+    .bg{fill:#f5f3ee}.head{fill:#163b3a}.ht{font:700 30px sans-serif;fill:#fff}.hs{font:18px sans-serif;fill:#e8eee9}
+    .card{fill:#fff;stroke:#d7d0c3;stroke-width:2}.green{fill:#eef4f1;stroke:#6c9488;stroke-width:2}.gold{fill:#f8f0e2;stroke:#c49a58;stroke-width:2}
+    .t{font:700 22px sans-serif;fill:#173f3d}.s{font:17px sans-serif;fill:#435652}.small{font:15px sans-serif;fill:#65553c}.line{stroke:#759389;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  </style></defs>
+  <rect class="bg" width="1200" height="760"/>
+  <rect class="head" x="28" y="24" width="1144" height="108" rx="18"/>
+  <text class="ht" x="600" y="68" text-anchor="middle">الزيادة والحَطّ · INCREASE & REMISSION</text>
+  <text class="hs" x="600" y="104" text-anchor="middle">Two distinct clauses in Mukhtaṣar al-Qudūrī</text>
+
+  <rect class="card" x="340" y="158" width="520" height="84" rx="14"/>
+  <text class="t" x="600" y="192" text-anchor="middle">مہر میں عقد کے بعد اضافہ</text>
+  <text class="s" x="600" y="220" text-anchor="middle">An increase made after the marriage contract</text>
+  <path class="line" d="M600 242 V274 H310 V310 M600 274 H890 V310"/>
+
+  <rect class="green" x="70" y="310" width="480" height="155" rx="16"/>
+  <text class="t" x="310" y="350" text-anchor="middle">دخول یا شوہر کی وفات</text>
+  <text class="s" x="310" y="390" text-anchor="middle">Consummation or husband's death</text>
+  <text class="t" x="310" y="433" text-anchor="middle">اضافہ لازم</text>
+
+  <rect class="gold" x="650" y="310" width="480" height="155" rx="16"/>
+  <text class="t" x="890" y="350" text-anchor="middle">دخول سے پہلے طلاق</text>
+  <text class="s" x="890" y="390" text-anchor="middle">Divorce before consummation</text>
+  <text class="t" x="890" y="433" text-anchor="middle">اضافہ ساقط</text>
+
+  <path class="line" d="M600 465 V510"/>
+  <rect class="card" x="170" y="522" width="860" height="134" rx="16"/>
+  <text class="t" x="600" y="565" text-anchor="middle">عورت کا اپنے مہر میں سے کچھ معاف کرنا</text>
+  <text class="s" x="600" y="603" text-anchor="middle">Her remission of part of her mahr (ḥaṭṭ) is valid in the text.</text>
+  <text class="small" x="600" y="631" text-anchor="middle">Read as her own right; never as a licence for pressure or coercion.</text>
+  <text class="small" x="600" y="704" text-anchor="middle">Classical Hanafi text summary — not a modern legal ruling.</text>
+</svg>
