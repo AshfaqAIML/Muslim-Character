@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 2
 - **Target Learner:** 17+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Draft Created — Unreviewed Working Manuscript
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Unreviewed working manuscript exists.** The learner manuscript, preliminary source register and instructor answer key have been created under the course-wide drafting authorisation. Nothing on this page or in the package has been reviewed or approved by qualified scholars; religious quotations remain prohibited until the selected editions and wording are verified.
 
 ## Chapter Purpose
 
@@ -95,12 +95,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Learner manuscript: Working draft created; unreviewed
+- Instructor answer key: Preliminary draft created; unreviewed
+- Preliminary source register: Created; source collation incomplete
+- Educational visuals: 2 original SVGs created; accessibility and reader rendering review pending
 - Scholarly review: Not started
 - Educational review: Not started
-- Editorial review: Not started
+- Editorial and Urdu/Arabic review: Not started
 - Publication: Not started
+
+**Editorial discrepancy:** Topic 03 repeats Topic 02 verbatim. The manuscript records the duplication and avoids duplicating teaching prose; formal preserve/merge/replace decision remains open.
 
 ## Editorial Notes
 
