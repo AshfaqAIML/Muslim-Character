@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapters 01–08 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–09 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -49,6 +49,14 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–08 n
 - [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
 - [Two gifts, one Giver diagram](books/VOLUME-01/chapters/visuals/CHAPTER-05-TWO-GIFTS-ONE-GIVER.svg)
 - [Reason and revelation response map](books/VOLUME-01/chapters/visuals/CHAPTER-05-REASON-AND-REVELATION-RESPONSE-MAP.svg)
+
+### Chapter 09 — Religion, Culture and Civilisation
+
+**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Three Levels Diagram SVG and Culture Audit Worksheet SVG. It follows the approved three-topic outline: (1) distinguish religion, culture and civilisation; (2) explain Islam's universal guidance alongside legitimate cultural diversity, including the limited and conditional role of sound custom (عرف); and (3) evaluate ten inherited practices respectfully, distinguishing known religious principles, non-conflicting cultural forms, practices needing review and uncertain cases.
+
+The chapter treats عرف as a technical subject in Hanafi jurisprudence, not as a blanket approval of custom. Learners are instructed not to issue personal fatwas, judge families' faith or disclose sensitive family information. Complex questions about worship, marriage, inheritance, financial rights or disputed customs must be referred to qualified Sunni Hanafi scholars. Historical claims about Islamic civilisation require region- and period-specific academic sources.
+
+No Qur'anic or Hadith wording is quoted. Qur'anic locators 2:30, 2:143, 4:135, 16:90, 17:70, 49:13, 51:56 and 67:2 remain UNVERIFIED research leads. No specific Hadith is used. Classical works and modern academic studies are research directions only, not verified citations. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi theological and specialist fiqh review, printed-source collation, academic cultural/history review, Urdu/Arabic proofreading, educational, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
 
 ### Chapter 08 — Islam and the Meaning of Freedom
 
