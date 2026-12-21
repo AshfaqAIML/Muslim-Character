@@ -3,7 +3,7 @@
 <desc id="desc">طلبہ کے لیے خالی ورک شیٹ: دعویٰ، اصل ماخذ، مطالعے کی قسم، آبادی اور نمونہ، متغیرات و پیمائش، تعصب و confounding، نتائج اور effect size، سببیت اور متبادل توضیحات، حدود اور آئندہ شواہد، اور محتاط نتیجہ درج کرنے کے خانے۔</desc>
 <defs>
 <style>
-.bg{fill:#ffffff}.t{font-family:Arial,'Noto Sans Arabic',sans-serif;fill:#172033}.title{font-size:38px;font-weight:700}.subtitle{font-size:20px;fill:#475569}.panel{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:16}.head{font-size:23px;font-weight:700}.hint{font-size:17px;fill:#475569}.line{stroke:#94a3b8;stroke-width:1.8;fill:none}.rowlabel{font-size:20px;font-weight:700}.foot{font-size:17px;fill:#475569}
+.bg{fill:#ffffff}.t{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;direction:rtl;unicode-bidi:plaintext;fill:#172033}.title{font-size:38px;font-weight:700}.subtitle{font-size:20px;fill:#475569}.panel{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:16}.head{font-size:23px;font-weight:700}.hint{font-size:17px;fill:#475569}.line{stroke:#94a3b8;stroke-width:1.8;fill:none}.rowlabel{font-size:20px;font-weight:700}.foot{font-size:17px;fill:#475569}
 </style>
 </defs>
 <rect class="bg" x="0" y="0" width="1440" height="1260"/>
