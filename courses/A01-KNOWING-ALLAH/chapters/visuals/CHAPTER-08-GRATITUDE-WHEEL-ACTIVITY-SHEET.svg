@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" role="img" aria-labelledby="title desc">
+  <title id="title">شکر کا پہیہ — نعمت پہچانیں، شکر کریں، درست استعمال کریں</title>
+  <desc id="desc">An accessible gratitude activity wheel with four steps: notice a blessing, appreciate it, express thanks, and use it responsibly. A reflection area asks the learner to list five blessings and one act of thankfulness for each. Participation does not require disclosing private circumstances.</desc>
+  <rect width="1280" height="900" fill="#f7f7f2"/>
+  <rect x="32" y="28" width="1216" height="844" rx="28" fill="#fff" stroke="#d8d5c9" stroke-width="2"/>
+  <text x="640" y="88" text-anchor="middle" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="40" fill="#3d5944">شکر کا پہیہ</text>
+  <text x="640" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#667466">نعمت پہچانیں • دل سے قدر کریں • زبان سے شکر • عمل سے درست استعمال</text>
+  <circle cx="640" cy="420" r="185" fill="#f7f8f4" stroke="#cad8ca" stroke-width="3"/>
+  <path d="M640 235 A185 185 0 0 1 825 420 L640 420Z" fill="#e8f1e8" stroke="#fff" stroke-width="4"/>
+  <path d="M825 420 A185 185 0 0 1 640 605 L640 420Z" fill="#f4f0e4" stroke="#fff" stroke-width="4"/>
+  <path d="M640 605 A185 185 0 0 1 455 420 L640 420Z" fill="#edf3f4" stroke="#fff" stroke-width="4"/>
+  <path d="M455 420 A185 185 0 0 1 640 235 L640 420Z" fill="#f5ece7" stroke="#fff" stroke-width="4"/>
+  <circle cx="640" cy="420" r="78" fill="#fff" stroke="#b8cbb9" stroke-width="3"/>
+  <text x="640" y="430" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="34" fill="#365541">شکر</text>
+  <g font-family="Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <text x="690" y="305" font-size="25" fill="#365541">نعمت پہچانیں</text>
+    <text x="755" y="475" font-size="24" fill="#665739">دل سے قدر</text>
+    <text x="585" y="540" font-size="24" fill="#365a62">زبان سے شکر</text>
+    <text x="525" y="360" font-size="24" fill="#704f42">عمل سے شکر</text>
+    <rect x="90" y="665" width="1100" height="145" rx="18" fill="#f8f8f4" stroke="#d7ddcf" stroke-width="2"/>
+    <text x="640" y="704" font-size="27" fill="#3d5944">میری پانچ نعمتیں اور پانچ شکر کے اعمال</text>
+    <text x="640" y="746" font-size="19" fill="#61705e">ہر نعمت کے سامنے ایک چھوٹا، محفوظ اور حقیقی عمل لکھیں۔</text>
+    <text x="640" y="780" font-size="17" fill="#6d7968">ذاتی یا نجی حالات بتانا ضروری نہیں؛ عمومی یا فرضی مثال بھی استعمال کی جا سکتی ہے۔</text>
+  </g>
+  <g fill="#7b927e">
+    <circle cx="640" cy="210" r="7"/><circle cx="850" cy="420" r="7"/><circle cx="640" cy="630" r="7"/><circle cx="430" cy="420" r="7"/>
+  </g>
+  <text x="640" y="845" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="17" fill="#667466">یہ سرگرمی شکر کی تربیت ہے، ایمان یا اخلاص کی grading نہیں۔</text>
+</svg>
