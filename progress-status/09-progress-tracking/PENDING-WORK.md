@@ -1984,3 +1984,28 @@ The package covers Tawheed as the centre, creation and the human trust, worship 
 **Next authorised work:** obtain the D-03/D-04 decisions; resolve the outline duplication; complete a documented D-06 specialist review of the blueprint and this dossier. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. Scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain separate and open.
 
 **Status:** Pre-drafting preparation only. No scholarly approval or publication clearance is implied.
+
+
+## D03 — Chapter 03 — Reason, Revelation and Experience
+
+**Current state (21 December 2026):** The Chapter 03 pre-drafting research and specialist-review dossier is committed. Chapters 01 and 02 also have pre-drafting dossiers. No learner manuscript, teacher answer key or final teaching visuals have been created. Current D03 manuscript progress remains **0/17**.
+
+**Dossier:** [Chapter 03 — Reason, Revelation and Experience pre-drafting research and review dossier](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/research-dossiers/CHAPTER-03-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md).
+
+**Specific editorial issue:** the controlling individual outline and consolidated course outline repeat Topic 02 and Topic 03 exactly, both headed “Conflict resolution” with the same four subtopics. This is recorded as an unresolved discrepancy. Do not silently delete, merge or rewrite either topic; obtain a documented curriculum-owner/editorial decision.
+
+**Conceptual and review risks:** reason must not be portrayed as an infallible mechanical calculator; revelation as divine communication must be distinguished from human transmission, translation, interpretation and claims made in its name; individual experience, collective experience and empirical observation have different strengths and limitations. Any prayer/wellbeing worked case must distinguish spiritual meaning, empirical association, causation and clinical treatment. Miracle assessment must separate theological categories, historical claims and report authentication; mu'jiza, karama, magic and deception require qualified kalam review. Learners must not be asked to grade Hadith or authenticate miracle claims.
+
+**Blocking decisions and evidence requirements:**
+- D-03 — curriculum owner must approve, revise or reject the proposed chapter-to-volume allocation.
+- D-04 — curriculum owner must approve, revise or reject the proposed two-part grouping.
+- D-06 — qualified philosophy and kalam specialists must review the D03 blueprint and Chapter 03 treatment before manuscript writing.
+- Resolve the duplicate Topic 02 / Topic 03 entry by a documented curriculum decision.
+- Confirm approved scholarly orientation and appoint named reviewers.
+- Have a competent health-science reviewer assess the prayer/wellbeing example and its research limits.
+- Have qualified kalam and Hadith specialists review terminology and the handling of mu'jiza, karama, miracle reports and transmission chains.
+- Lock printed Mushaf, Urdu translation, Hadith and classical text editions before quotation. All dossier references remain UNVERIFIED research leads.
+
+**Next authorised work:** obtain D-03/D-04 decisions; resolve the outline duplication; complete D-06 specialist review and health-science review of the proposed case study. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. Scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain separate and open.
+
+**Status:** Pre-drafting preparation only. No scholarly, clinical or publication approval is implied.
