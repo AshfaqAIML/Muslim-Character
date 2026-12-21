@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1300" height="850" viewBox="0 0 1300 850" role="img" aria-labelledby="title desc">
 <title id="title">Multilingual knowledge transmission map</title>
-<desc id="desc">A conceptual transmission map. Greek, Syriac, Persian/Pahlavi and Sanskrit/Indian source traditions entered Arabic through multiple translation and scholarly routes. Arabic-language scholars translated, corrected, commented on and extended texts. Later Arabic and Greek works passed into Latin and Hebrew through translators and centres such as Toledo, Sicily and southern Italy. Arrows represent selected historical pathways, not an exhaustive or one-way chain.</desc>
+<desc id="desc">A conceptual map of selected knowledge pathways. Greek, Syriac, Persian/Pahlavi and Sanskrit/Indian traditions contributed texts and methods to Arabic scholarship through multiple routes. Arabic-language scholars translated, corrected, commented on and extended texts. Later Arabic and Greek works entered Latin, Hebrew and other language traditions through translators and centres such as Toledo, Sicily and southern Italy. The connecting lines are schematic and do not represent one universal or one-way chain.</desc>
 <rect width="1300" height="850" fill="#f6f4ed"/>
 <text x="650" y="55" text-anchor="middle" font-family="sans-serif" font-size="36" font-weight="700" fill="#243849">علمی متون کا کثیر لسانی سفر</text>
 <text x="650" y="95" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#5c6c73">Multilingual knowledge transmission · selected routes, not a single pipeline</text>
@@ -32,6 +32,7 @@
 <rect x="860" y="690" width="385" height="105" rx="18" fill="#f1eadb" stroke="#b99e6d" stroke-width="2"/>
 <text x="1052" y="730" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#625032">عبرانی اور دیگر زبانیں</text>
 <text x="1052" y="765" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#6b5c43">Hebrew and other traditions</text>
-<text x="650" y="640" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#5c6c73">Selected routes through translators, manuscripts and centres such as Toledo and Sicily</text>
-<text x="650" y="825" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#69797e">Historical flows were multi-directional, intermittent and text-specific; arrows are schematic.</text>
+<rect x="250" y="620" width="800" height="42" rx="9" fill="#f6f4ed"/>
+<text x="650" y="648" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#5c6c73">Selected routes through translators, manuscripts and centres such as Toledo and Sicily</text>
+<text x="650" y="825" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#69797e">Historical flows were multi-directional, intermittent and text-specific; connecting lines are schematic.</text>
 </svg>
