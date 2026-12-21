@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">My personal modernity charter worksheet</title>
+<desc id="desc">A blank three-column worksheet for choices to adopt, adapt or refuse. Each column includes space for a choice, reason, likely effect and practical step. A footer reminds learners to mark uncertain matters for further research and that this is not a fatwa.</desc>
+<rect width="1200" height="820" fill="#fbfaf6"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#19344d">MY PERSONAL MODERNITY CHARTER</text>
+<text x="600" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#475569">Choose thoughtfully · give a reason · take one practical step</text>
+<g>
+<rect x="45" y="135" width="350" height="575" rx="20" fill="#e4efe6" stroke="#4e795b" stroke-width="3"/>
+<rect x="425" y="135" width="350" height="575" rx="20" fill="#e7edf3" stroke="#526d86" stroke-width="3"/>
+<rect x="805" y="135" width="350" height="575" rx="20" fill="#f1e8df" stroke="#98704b" stroke-width="3"/>
+</g>
+<g font-family="Arial,sans-serif" text-anchor="middle" font-weight="700">
+<text x="220" y="185" font-size="30" fill="#28533a">ADOPT</text><text x="600" y="185" font-size="30" fill="#294b68">ADAPT</text><text x="980" y="185" font-size="30" fill="#68472d">REFUSE</text>
+<text x="220" y="218" font-size="17" fill="#385b43">Useful and ethically sound</text><text x="600" y="218" font-size="17" fill="#405a70">Useful with clear limits</text><text x="980" y="218" font-size="17" fill="#70543c">Harmful or ethically unsound</text>
+</g>
+<g font-family="Arial,sans-serif" font-size="18" fill="#334155">
+<text x="70" y="270">Choice:</text><text x="70" y="385">Reason:</text><text x="70" y="500">Likely effect:</text><text x="70" y="615">My next step:</text>
+<text x="450" y="270">Choice:</text><text x="450" y="385">Reason:</text><text x="450" y="500">Likely effect:</text><text x="450" y="615">My next step:</text>
+<text x="830" y="270">Choice:</text><text x="830" y="385">Reason:</text><text x="830" y="500">Likely effect:</text><text x="830" y="615">My next step:</text>
+</g>
+<g stroke="#aab7c3" stroke-width="2" fill="none">
+<path d="M70 330 H370 M70 445 H370 M70 560 H370 M70 675 H370"/>
+<path d="M450 330 H750 M450 445 H750 M450 560 H750 M450 675 H750"/>
+<path d="M830 330 H1130 M830 445 H1130 M830 560 H1130 M830 675 H1130"/>
+</g>
+<rect x="90" y="735" width="1020" height="55" rx="12" fill="#e9e6dc" stroke="#9a8b6c" stroke-width="1.5"/>
+<text x="600" y="769" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#514631">Unsure? Write “further research needed.” This reflection is not a fatwa or legal document.</text>
+</svg>
