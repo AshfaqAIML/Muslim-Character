@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">طریقۂ تحقیق کی تاریخی تشکیل</title>
+<desc id="desc">ایک زمانی خاکہ جو قدیم یونانی منطق و ریاضی، اسلامی علمی روایت میں ترجمہ و تنقید و تجربہ، اور ابتدائی جدید و جدید علمی اداروں کو باہمی اثرات اور تسلسل کے ساتھ دکھاتا ہے۔ یہ کسی ایک تہذیب کو واحد موجد نہیں بتاتا۔</desc>
+<defs><style>
+.bg{fill:#f7f4ec}.panel{fill:#fff;stroke:#34495e;stroke-width:2}.ink{fill:#172b3a;font-family:serif}.sub{fill:#425466;font-family:serif}.head{font-size:38px;font-weight:700}.h{font-size:27px;font-weight:700}.t{font-size:22px}.small{font-size:18px}.line{stroke:#677d8c;stroke-width:4;fill:none}.dash{stroke:#8c6d3f;stroke-width:3;stroke-dasharray:9 8;fill:none}.tag{fill:#e9e2d2;stroke:#7d6749;stroke-width:1.5}
+</style><marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0L12 6L0 12z" fill="#677d8c"/></marker></defs>
+<rect class="bg" width="1600" height="1120"/>
+<text x="800" y="72" text-anchor="middle" class="ink head">طریقۂ تحقیق کی تاریخی تشکیل</text>
+<text x="800" y="116" text-anchor="middle" class="sub t">مختلف زمانے، علمی روایتیں اور ادارے — کوئی ایک جامد یا واحد نقطۂ آغاز نہیں</text>
+<path d="M260 570 H1340" class="line" marker-end="url(#arrow)"/>
+<circle cx="260" cy="570" r="12" fill="#34495e"/><circle cx="800" cy="570" r="12" fill="#34495e"/><circle cx="1340" cy="570" r="12" fill="#34495e"/>
+<rect x="75" y="190" width="370" height="310" rx="22" class="panel"/>
+<text x="260" y="240" text-anchor="middle" class="ink h">قدیم یونانی روایتیں</text>
+<text x="110" y="295" class="ink t">• منطق اور قیاس</text>
+<text x="110" y="340" class="ink t">• ریاضیاتی برہان</text>
+<text x="110" y="385" class="ink t">• فطرت کا مشاہدہ</text>
+<text x="110" y="430" class="ink t">• مختلف فلسفیانہ مکاتب</text>
+<rect x="105" y="458" width="310" height="28" rx="12" class="tag"/>
+<text x="260" y="479" text-anchor="middle" class="ink small">ایک متنوع روایت، یکساں نظریہ نہیں</text>
+<rect x="615" y="190" width="370" height="310" rx="22" class="panel"/>
+<text x="800" y="240" text-anchor="middle" class="ink h">اسلامی علمی ماحول</text>
+<text x="650" y="295" class="ink t">• ترجمہ، شرح اور تقابل</text>
+<text x="650" y="340" class="ink t">• تنقید اور اصلاح</text>
+<text x="650" y="385" class="ink t">• مشاہدہ اور تجربہ</text>
+<text x="650" y="430" class="ink t">• ریاضی اور پیمائش</text>
+<rect x="645" y="458" width="310" height="28" rx="12" class="tag"/>
+<text x="800" y="479" text-anchor="middle" class="ink small">متعدد زبانیں، مراکز اور علماء</text>
+<rect x="1155" y="190" width="370" height="310" rx="22" class="panel"/>
+<text x="1340" y="240" text-anchor="middle" class="ink h">ابتدائی جدید تا جدید</text>
+<text x="1190" y="295" class="ink t">• بہتر علمی آلات</text>
+<text x="1190" y="340" class="ink t">• طباعت اور علمی مراسلت</text>
+<text x="1190" y="385" class="ink t">• انجمنیں اور جامعات</text>
+<text x="1190" y="430" class="ink t">• جرائد اور تخصصی جائزہ</text>
+<rect x="1185" y="458" width="310" height="28" rx="12" class="tag"/>
+<text x="1340" y="479" text-anchor="middle" class="ink small">ادارہ جاتی تبدیلیاں تدریجی تھیں</text>
+<path d="M445 350 C520 270 535 270 615 350" class="dash"/>
+<path d="M985 350 C1060 270 1075 270 1155 350" class="dash"/>
+<text x="530" y="270" text-anchor="middle" class="sub small">متون اور سوالات کی ترسیل</text>
+<text x="1070" y="270" text-anchor="middle" class="sub small">مزید ترسیل اور تبدیلی</text>
+<rect x="180" y="665" width="1240" height="300" rx="24" fill="#e9eef1" stroke="#536b79" stroke-width="2"/>
+<text x="800" y="720" text-anchor="middle" class="ink h">تاریخی مطالعے کے اصول</text>
+<text x="270" y="790" class="ink t">1. تسلسل کو پہچانیں، مگر فرق مٹائیں نہیں۔</text>
+<text x="270" y="840" class="ink t">2. اصل مصنف، مترجم، شارح اور بعد کے محقق کو الگ کریڈٹ دیں۔</text>
+<text x="270" y="890" class="ink t">3. جدید اصطلاحات کو ماضی پر بے احتیاطی سے لاگو نہ کریں۔</text>
+<text x="270" y="940" class="ink t">4. ہر دعوے کو ماخذ، سیاق اور شواہد سے جانچیں۔</text>
+<text x="800" y="1040" text-anchor="middle" class="sub small">تعلیمی خاکہ — قطعی یا مکمل تاریخ نہیں؛ مخصوص واقعات کے لیے ماخذی تصدیق درکار ہے۔</text>
+</svg>
