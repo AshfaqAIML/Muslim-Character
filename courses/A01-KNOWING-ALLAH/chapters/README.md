@@ -15,6 +15,7 @@ This directory contains the Urdu-first core textbook manuscripts for A01 — Kno
 | 06 | Signs of Allah in the Universe and Within Ourselves | [Urdu-first manuscript](CHAPTER-06-SIGNS-OF-ALLAH-IN-THE-UNIVERSE-AND-WITHIN-OURSELVES.md) | Initial editorial draft; source and science review pending |
 | 07 | Why Were Human Beings Created? | [Urdu-first manuscript](CHAPTER-07-WHY-WERE-HUMAN-BEINGS-CREATED.md) | Initial editorial draft; source and specialist review pending |
 | 08 | Mercy, Gratitude, Hope and Love of Allah | [Urdu-first manuscript](CHAPTER-08-MERCY-GRATITUDE-HOPE-AND-LOVE-OF-ALLAH.md) | Initial editorial draft; source and specialist review pending |
-| 09–10 | See the [controlling chapter outlines](../books/VOLUME-01/chapter-outlines/) | Not started | Outline only |
+| 09 | Trust in Allah and Human Responsibility | [Urdu-first manuscript](CHAPTER-09-TRUST-IN-ALLAH-AND-HUMAN-RESPONSIBILITY.md) | Initial editorial draft; source collation and specialist Aqeedah review pending |
+| 10 | See the [controlling chapter outline](../books/VOLUME-01/chapter-outlines/CHAPTER-10-OUTLINE.md) | Not started | Outline only |
 
 Each manuscript title and scope remains aligned with its controlling outline. These are first editorial drafts, not scholarly approval or publication clearance.
