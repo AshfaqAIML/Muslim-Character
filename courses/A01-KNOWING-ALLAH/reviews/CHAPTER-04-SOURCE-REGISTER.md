@@ -79,10 +79,16 @@
 
 - Quran.com, Al-A'raf 7:180 — https://quran.com/en/al-araf/180
 - Quran.com, Al-Hashr 59:22–24 — https://quran.com/page/548
+- Quran.com, Al-Fatihah 1:3 — https://quran.com/al-fatihah/3
 - Quran.com, Ar-Rahman 55:1 — https://quran.com/ar-rahman/1
 - Quran.com, Al-Baqarah 2:32 — https://quran.com/al-baqarah/32
+- Quran.com, Al-Baqarah 2:127 — https://quran.com/en/al-baqarah/127
+- Quran.com, Al-Baqarah 2:173 — https://quran.com/al-baqarah/173
+- Quran.com, An-Nisa 4:58 — https://quran.com/an-nisa/58
+- Quran.com, Al-Isra 17:1 — https://quran.com/al-isra/1
 - Quran.com, Al-Hashr 59:23 — https://quran.com/al-hashr/23
 - Quran.com, Al-Hashr 59:24 — https://quran.com/al-hashr/24
+- Quran.com, Al-Buruj 85:14 — https://quran.com/al-buruj/14
 
 **حیثیت:** discovery aids only؛ متن، ترجمہ، قراءت، سیاق، تفسیر اور طباعتی حوالہ سبھی کی آزادانہ جانچ باقی ہے۔
 
