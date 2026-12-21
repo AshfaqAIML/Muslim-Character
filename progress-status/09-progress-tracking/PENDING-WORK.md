@@ -1960,3 +1960,27 @@ The package covers Tawheed as the centre, creation and the human trust, worship 
 **Next authorised work:** obtain the owner's D-03/D-04 decisions and complete a documented D-06 specialist review of the course blueprint and Chapter 01 dossier. Only then may the learner manuscript and answer key be commissioned. Scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain separate and open.
 
 **Status:** Pre-drafting preparation only. No scholarly approval or publication clearance is implied.
+
+
+## D03 — Chapter 02 — The Nature of Knowledge
+
+**Current state (21 December 2026):** The Chapter 02 pre-drafting research and specialist-review dossier is committed. No learner manuscript, teacher answer key or final teaching visuals have been created. Chapter 01 also has its pre-drafting dossier. Current D03 manuscript progress remains **0/17**.
+
+**Dossier:** [Chapter 02 — The Nature of Knowledge pre-drafting research and review dossier](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/research-dossiers/CHAPTER-02-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md).
+
+**Specific editorial issue:** the controlling individual chapter outline and consolidated outline repeat Topic 02 and Topic 03 exactly, including the same title (“Scepticism and answers”) and the same three subtopics. This is recorded as an unresolved discrepancy. Do not silently delete, merge or rewrite a topic; obtain a documented curriculum-owner/editorial decision.
+
+**Conceptual review risks:** do not present justified true belief as an uncontested final definition; do not imply that every epistemologist accepts one universal ranking of sources; distinguish human testimony from revelation and from fallible claims made in religion's name; distinguish global scepticism, local scepticism and responsible uncertainty. The practical source-ranking activity requires review so that source domains and reliability conditions are not collapsed into one simplistic ladder.
+
+**Blocking decisions and evidence requirements:**
+- D-03 — curriculum owner must approve, revise or reject the proposed chapter-to-volume allocation.
+- D-04 — curriculum owner must approve, revise or reject the proposed two-part grouping.
+- D-06 — qualified philosophy and kalam specialists must review the D03 blueprint and the Chapter 02 treatment before manuscript writing.
+- Resolve the duplicate Topic 02 / Topic 03 entry by a documented curriculum decision.
+- Confirm the approved scholarly orientation and assign named reviewers.
+- Select reliable classical text editions/translations; lock the printed Mushaf, Urdu translation and Hadith editions before any religious quotation.
+- All religious, classical and academic entries in this dossier remain UNVERIFIED research leads. Online encyclopaedia entries are secondary research aids, not primary texts or scholarly approval.
+
+**Next authorised work:** obtain the D-03/D-04 decisions; resolve the outline duplication; complete a documented D-06 specialist review of the blueprint and this dossier. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. Scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain separate and open.
+
+**Status:** Pre-drafting preparation only. No scholarly approval or publication clearance is implied.
