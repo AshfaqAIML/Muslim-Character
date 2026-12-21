@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">آزادی کے بعد عورت کے اختیار کا تاریخی فقہی خاکہ</title>
+<desc id="desc">مالک کے ذریعے نکاح، عورت کی آزادی اور اختیار کے بعد عقد برقرار رکھنے یا فسخ کرنے کی صورت۔ مکاتَبہ کا حکم بھی شامل ہے۔</desc>
+<defs>
+<style>
+.bg{fill:#faf8f2}.ink{fill:#1d2a23}.muted{fill:#55614f}.green{fill:#1f3a30}.soft{fill:#e4ede7}.gold{fill:#f5edd9}.card{fill:#fffdf7;stroke:#c9dbd1;stroke-width:2}.line{stroke:#b08a3e;stroke-width:2;fill:none}.title{font:700 30px sans-serif}.head{font:700 22px sans-serif}.body{font:500 18px sans-serif}.small{font:500 15px sans-serif}
+</style>
+</defs>
+<rect class="bg" width="1200" height="850"/>
+<rect x="28" y="26" width="1144" height="798" rx="28" fill="none" stroke="#c9dbd1" stroke-width="2"/>
+<text x="600" y="78" text-anchor="middle" class="title ink">آزادی کے بعد عورت کا اختیار</text>
+<text x="600" y="115" text-anchor="middle" class="small muted">مختصر القدوری — ص 226 — تاریخی فقہی سیاق</text>
+
+<rect x="300" y="150" width="600" height="82" rx="18" class="green"/>
+<text x="600" y="183" text-anchor="middle" class="head" fill="#f7f5ef">مالک نے نکاح کرایا</text>
+<text x="600" y="211" text-anchor="middle" class="small" fill="#e4ede7">عقد پہلے سے مؤثر ہونے کی کلاسیکی صورت</text>
+<path class="line" d="M600 232 V276"/>
+<rect x="350" y="276" width="500" height="82" rx="18" class="soft" stroke="#a1c1b1" stroke-width="2"/>
+<text x="600" y="310" text-anchor="middle" class="head ink">عورت آزاد ہو گئی</text>
+<text x="600" y="338" text-anchor="middle" class="small muted">متن میں شوہر آزاد ہو یا مملوک، دونوں شامل</text>
+<path class="line" d="M600 358 V402 H300 V438 M600 402 H900 V438"/>
+<rect x="74" y="438" width="452" height="112" rx="18" class="gold" stroke="#ddc488" stroke-width="2"/>
+<text x="300" y="480" text-anchor="middle" class="head ink">اختیار استعمال نہ کرے</text>
+<text x="300" y="515" text-anchor="middle" class="body muted">نکاح برقرار</text>
+<rect x="674" y="438" width="452" height="112" rx="18" class="soft" stroke="#a1c1b1" stroke-width="2"/>
+<text x="900" y="480" text-anchor="middle" class="head ink">اختیار استعمال کرے</text>
+<text x="900" y="515" text-anchor="middle" class="body muted">شرح کے مطابق فسخ / فرقت</text>
+<rect x="74" y="598" width="1052" height="112" rx="18" class="card"/>
+<text x="600" y="638" text-anchor="middle" class="head ink">مکاتَبہ</text>
+<text x="600" y="673" text-anchor="middle" class="body muted">بدلِ کتابت ادا کرکے آزاد ہونے والی عورت کے لیے بھی قدوری نے یہی حکم بیان کیا۔</text>
+<rect x="74" y="736" width="1052" height="54" rx="14" class="green"/>
+<text x="600" y="770" text-anchor="middle" class="small" fill="#f7f5ef">یہ تاریخی قانونی حکم ہے؛ غلامی کی توثیق یا موجودہ دور کے لیے ہدایت نہیں۔</text>
+</svg>
