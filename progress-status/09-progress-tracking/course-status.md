@@ -1,3 +1,11 @@
+### A01 — Chapter 10 initial editorial package — 21 December 2026
+
+Chapter 10 — *Living With Awareness of Allah* (اللہ تعالیٰ کی نگرانی کے شعور کے ساتھ زندگی گزارنا) — now has an initial Urdu-first learner manuscript, separate teacher answer key, preliminary source register, chapter-specific pending-work checklist and two original SVG learning aids. The manuscript follows the controlling outline: the Jibril/Ihsan teaching theme, honesty when alone, a selected morning/evening remembrance routine, pausing before actions, nightly one-line self-review, A01 course recap, one continuing habit and the bridge to A02 — Foundations of Iman. It includes a seven-day personal awareness plan.
+
+A01 core-textbook drafting progress is now **10/10 initial chapter manuscripts**. This is completion of the first editorial drafting sequence only. The separate YE-01 child edition remains **12/12** and is tracked independently. All Chapter 10 source leads remain **UNVERIFIED**. Hadith of Jibril text and grading, selected morning/evening adhkar, Qur'anic text/translation/tafsir, and classical references require edition-level collation. Specialist Hanafi-Maturidi/Ahl-e-Sunnat Aqeedah and Hadith review, educational, Urdu/Arabic, safeguarding, accessibility, editorial and final production review remain open. The chapter avoids visualising Allah, grading inner sincerity, coercing personal disclosure or turning awareness into fear. No scholarly approval, fatwa or publication clearance is implied.
+
+---
+
 ### A01 — Chapter 09 initial editorial package — 21 December 2026
 
 Chapter 09 — *Trust in Allah and Human Responsibility* (اللہ تعالیٰ پر توکل اور انسانی ذمہ داری) — now has an initial Urdu-first learner manuscript, separate teacher answer key, preliminary source register, chapter-specific pending-work checklist and two original SVG learning aids. The manuscript follows the controlling outline: the meaning of tawakkul; effort, du'a and patience together; and human responsibility, choices and turning worry into practical action. It includes a seven-day study-and-du'a practice.
@@ -597,7 +605,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 
 | Course | Planned volumes | Workspace / current content | Draft progress | Current stage |
 |---|---:|---|---:|---|
-| [A01 — Knowing Allah](../../courses/A01-KNOWING-ALLAH/README.md) | 1 | Core textbook Chapters 01–09 manuscripts, separate keys and preliminary source registers; Chapters 02–09 have two visuals each; Chapter 10 outline-only; separate YE-01 child edition has 12 drafts | 9 / 10 core chapters; YE-01 12 / 12 | Chapters 01–09 initial editorial drafts; source collation, specialist Aqeedah/fiqh review, science review where relevant, educational, Urdu, safeguarding and accessibility review required |
+| [A01 — Knowing Allah](../../courses/A01-KNOWING-ALLAH/README.md) | 1 | Core textbook Chapters 01–10 manuscripts, separate keys and preliminary source registers; Chapters 02–10 have two visuals each; separate YE-01 child edition has 12 drafts | 10 / 10 core chapters; YE-01 12 / 12 | Chapters 01–10 initial editorial drafts; source collation, specialist Aqeedah/fiqh/Hadith review, educational, Urdu, safeguarding, accessibility and production QA required |
 | [A02 — Foundations of Iman](../../courses/A02-FOUNDATIONS-OF-IMAN/README.md) | 1 | Dedicated A02 workspace | 12 / 12 | First drafts; review required |
 | [A03 — Understanding Islam](../../courses/A03-UNDERSTANDING-ISLAM/README.md) | 1 | Dedicated A03 workspace; Chapters 1–10 manuscripts, separate keys and original SVGs | 10 / 12 | Paused by owner; resume at Chapter 11; review required |
 | A04 — Qur'anic Sciences | 1 | No manuscript workspace found | 0 / planned | Planned |
