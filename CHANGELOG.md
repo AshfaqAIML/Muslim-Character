@@ -1,3 +1,18 @@
+## 21 December 2026 — D01 Chapter 08: Islam and the Meaning of Freedom
+
+- Expanded the Urdu-first learner manuscript to 37,081 characters while preserving the official three-topic outline: freedom from tyranny and compulsion; freedom for purpose and growth; and the problem of unlimited choice and unexamined desire.
+- Distinguished the chapter's teaching categories (freedom from, freedom for and responsible choice) from the academic conceptions of negative liberty, positive liberty and freedom as non-domination; the categories are not presented as synonyms or an exhaustive taxonomy.
+- Expanded the Qur'anic discussion around 2:256, 25:43, 45:23, 16:125 and 17:70 with contextual cautions. No Qur'anic wording, translation or Hadith is quoted as verified. All final religious sources remain UNVERIFIED pending selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat review.
+- Acknowledged valuable themes in modern liberty debates, including conscience, expression, privacy, non-domination, education and institutional accountability; added a measured discussion of harm, licence, consent, proportionality and social relationships without depicting all modern political thought as one doctrine.
+- Added fictional case studies concerning educational choice, workplace authority, digital habits, privacy, religious questions and fair institutional rules; expanded privacy and safeguarding safeguards for the one-week journal.
+- Expanded the teacher answer key (12,631 characters) and preliminary source register (12,082 characters); added a dedicated expanded-draft pending-work checklist.
+- Checked online discovery locators for Qur'an 2:256, 25:43, 45:23, 16:125 and 17:70; Stanford Encyclopedia of Philosophy on positive/negative liberty and republicanism; Isaiah Berlin's “Two Concepts of Liberty”; Mill's *On Liberty* and academic discussion of the Harm Principle; and UN Human Rights Committee General Comment No. 22. These checks are not printed-source collation, legal review or scholarly approval; the source register keeps every final entry UNVERIFIED.
+- Replaced both initial SVGs with revised accessible, non-depictive visuals: the Freedom Dimensions and Ethical Foundations Diagram and the Seven-Day Freedom Reflection Journal. Browser and print rendering inspection remains pending.
+- Updated the Chapter 08 controlling outline, D01 README, course architecture, book specification, central course directory and this changelog. D01 progress is now Chapters 01–08 expanded; all source and publication gates remain open.
+- This is an expanded first editorial draft, not a fatwa, legal opinion, scholarly approval or publication clearance.
+
+---
+
 ## 21 December 2026 — D01 Chapter 07: Individual and Collective Responsibility
 
 - Expanded the Urdu-first learner manuscript while preserving the approved three-topic scope: individual/collective responsibility; careful enjoining of good; and practical responsibility mapping.
