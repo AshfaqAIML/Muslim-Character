@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1100" viewBox="0 0 1400 1100" role="img" aria-labelledby="title desc">
+<title id="title">Media fallacy log</title>
+<desc id="desc">A printable worksheet with five rows for recording a media source, date, claim, premises, conclusion, possible fallacy, the evidence for the diagnosis, a fair alternative interpretation and a respectful response. It includes a note that insufficient evidence is a valid answer and students must not force a fallacy label.</desc>
+<rect width="1400" height="1100" fill="#f7f5ef"/>
+<text x="700" y="58" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="38" font-weight="700" fill="#182b3a">Media Fallacy Log — میڈیا مغالطہ لاگ</text>
+<text x="700" y="101" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="21" fill="#52616b">Collect context. Reconstruct fairly. Explain the defect. Respond respectfully.</text>
+<rect x="70" y="140" width="1260" height="98" rx="16" fill="#e5edf4" stroke="#557186" stroke-width="2"/>
+<text x="100" y="180" font-family="Noto Sans, sans-serif" font-size="23" font-weight="700" fill="#18364b">Source, title, author/organisation and date — ماخذ، عنوان، تاریخ</text>
+<line x1="100" y1="215" x2="1290" y2="215" stroke="#9cafbb" stroke-width="2"/>
+<g font-family="Noto Sans, sans-serif">
+<rect x="70" y="260" width="1260" height="570" rx="16" fill="#fff" stroke="#8b6b3c" stroke-width="2"/>
+<g stroke="#c2c7c9" stroke-width="2">
+<line x1="70" y1="374" x2="1330" y2="374"/>
+<line x1="70" y1="488" x2="1330" y2="488"/>
+<line x1="70" y1="602" x2="1330" y2="602"/>
+<line x1="70" y1="716" x2="1330" y2="716"/>
+<line x1="270" y1="260" x2="270" y2="830"/>
+<line x1="800" y1="260" x2="800" y2="830"/>
+</g>
+<g fill="#5c4527" font-size="20" font-weight="700">
+<text x="170" y="315" text-anchor="middle">اندراج</text>
+<text x="170" y="345" text-anchor="middle">Entry</text>
+<text x="535" y="315" text-anchor="middle">اصل دعویٰ، مقدمات اور نتیجہ</text>
+<text x="535" y="345" text-anchor="middle">Claim · premises · conclusion</text>
+<text x="1065" y="315" text-anchor="middle">تجزیہ اور جواب</text>
+<text x="1065" y="345" text-anchor="middle">Diagnosis · evidence · response</text>
+</g>
+<g fill="#33444f" font-size="22">
+<text x="170" y="430" text-anchor="middle">1</text><text x="170" y="544" text-anchor="middle">2</text><text x="170" y="658" text-anchor="middle">3</text><text x="170" y="772" text-anchor="middle">4</text><text x="170" y="815" text-anchor="middle">5</text>
+</g>
+<g stroke="#c2c7c9" stroke-width="2">
+<line x1="295" y1="420" x2="775" y2="420"/><line x1="295" y1="450" x2="775" y2="450"/>
+<line x1="825" y1="420" x2="1305" y2="420"/><line x1="825" y1="450" x2="1305" y2="450"/>
+<line x1="295" y1="534" x2="775" y2="534"/><line x1="295" y1="564" x2="775" y2="564"/>
+<line x1="825" y1="534" x2="1305" y2="534"/><line x1="825" y1="564" x2="1305" y2="564"/>
+<line x1="295" y1="648" x2="775" y2="648"/><line x1="295" y1="678" x2="775" y2="678"/>
+<line x1="825" y1="648" x2="1305" y2="648"/><line x1="825" y1="678" x2="1305" y2="678"/>
+<line x1="295" y1="762" x2="775" y2="762"/><line x1="295" y1="792" x2="775" y2="792"/>
+<line x1="825" y1="762" x2="1305" y2="762"/><line x1="825" y1="792" x2="1305" y2="792"/>
+</g>
+</g>
+<rect x="70" y="860" width="1260" height="155" rx="18" fill="#e6efe7" stroke="#58745d" stroke-width="2"/>
+<text x="105" y="905" font-family="Noto Sans, sans-serif" font-size="23" font-weight="700" fill="#274b30">ضروری نوٹ</text>
+<text x="105" y="945" font-family="Noto Sans, sans-serif" font-size="20" fill="#274b30">اگر کسی مثال میں مغالطہ ثابت کرنے کے لیے کافی معلومات نہ ہوں تو “ثبوت ناکافی” لکھیں۔</text>
+<text x="105" y="980" font-family="Noto Sans, sans-serif" font-size="19" fill="#274b30">Do not invent a fallacy, publish private information, or repeat an unverified allegation.</text>
+<text x="700" y="1060" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="18" fill="#52616b">A fair response addresses the argument, not the person's dignity.</text>
+</svg>
