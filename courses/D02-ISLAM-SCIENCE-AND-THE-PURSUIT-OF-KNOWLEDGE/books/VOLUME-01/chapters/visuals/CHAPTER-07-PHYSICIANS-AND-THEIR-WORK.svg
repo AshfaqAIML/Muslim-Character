@@ -1,36 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">Three physicians in the history of medicine</title>
-<desc id="desc">An educational comparison of al-Razi, Ibn Sina and al-Zahrawi, showing their principal medical works and historical contributions, with a note to verify claims against specialist sources.</desc>
-<rect width="1200" height="760" fill="#f7f5ef"/>
-<text x="600" y="62" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="700" fill="#203047">تاریخِ طب کے تین نمایاں نام</text>
-<text x="600" y="100" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#526273">Three physicians · works and historical contributions</text>
-<g font-family="sans-serif">
-<rect x="65" y="150" width="330" height="450" rx="22" fill="#fff" stroke="#78909c" stroke-width="3"/>
-<circle cx="230" cy="220" r="42" fill="#e5edf0"/><text x="230" y="232" text-anchor="middle" font-size="34" fill="#203047">رازی</text>
-<text x="230" y="300" text-anchor="middle" font-size="27" font-weight="700" fill="#203047">الرازی</text>
-<text x="230" y="337" text-anchor="middle" font-size="19" fill="#526273">c. 865–925 CE</text>
-<text x="95" y="395" font-size="21" fill="#203047">• الحاوی فی الطب</text>
-<text x="95" y="435" font-size="21" fill="#203047">• کتاب المنصوری</text>
-<text x="95" y="490" font-size="19" fill="#526273">Clinical observation, medical</text>
-<text x="95" y="518" font-size="19" fill="#526273">writing and attention to uncertainty</text>
-<rect x="435" y="150" width="330" height="450" rx="22" fill="#fff" stroke="#78909c" stroke-width="3"/>
-<circle cx="600" cy="220" r="42" fill="#e5edf0"/><text x="600" y="232" text-anchor="middle" font-size="34" fill="#203047">سینا</text>
-<text x="600" y="300" text-anchor="middle" font-size="27" font-weight="700" fill="#203047">ابن سینا</text>
-<text x="600" y="337" text-anchor="middle" font-size="19" fill="#526273">980–1037 CE</text>
-<text x="465" y="395" font-size="21" fill="#203047">• القانون فی الطب</text>
-<text x="465" y="450" font-size="19" fill="#526273">Systematised and discussed</text>
-<text x="465" y="478" font-size="19" fill="#526273">medical knowledge of his era;</text>
-<text x="465" y="506" font-size="19" fill="#526273">widely studied in later centuries</text>
-<rect x="805" y="150" width="330" height="450" rx="22" fill="#fff" stroke="#78909c" stroke-width="3"/>
-<circle cx="970" cy="220" r="42" fill="#e5edf0"/><text x="970" y="232" text-anchor="middle" font-size="34" fill="#203047">زہراوی</text>
-<text x="970" y="300" text-anchor="middle" font-size="27" font-weight="700" fill="#203047">الزہراوی</text>
-<text x="970" y="337" text-anchor="middle" font-size="19" fill="#526273">c. 936–1013 CE</text>
-<text x="835" y="395" font-size="21" fill="#203047">• التصریف</text>
-<text x="835" y="450" font-size="19" fill="#526273">Surgical writing and illustrated</text>
-<text x="835" y="478" font-size="19" fill="#526273">instruments; practical skill and</text>
-<text x="835" y="506" font-size="19" fill="#526273">careful training</text>
-</g>
-<rect x="65" y="630" width="1070" height="82" rx="14" fill="#e8e6dc"/>
-<text x="600" y="664" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#203047">تاریخی احترام کے ساتھ تنقیدی مطالعہ بھی ضروری ہے۔</text>
-<text x="600" y="692" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#526273">Dates and attributions are approximate research leads; verify editions and specialist scholarship.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1060" viewBox="0 0 1440 1060" role="img" aria-labelledby="title desc">
+<title id="title">تاریخِ طب کے منتخب طبیب اور ان کے کام</title>
+<desc id="desc">چھ تاریخی طبی شخصیات کا تقابلی خاکہ: الرازی اور ان کی طبی تحریریں، ابن سینا اور القانون، الزہراوی اور التصریف، ابن زہر اور کتاب التيسير، ابن النفیس اور pulmonary circulation کی تاریخی توضیح، منصور بن الیاس اور تشریح بدن انسان۔ تمام تاریخیں تقریباً یا سرگرمی کے زمانے کے مطابق ہیں؛ مخصوص دعووں کے لیے اصل متون اور جدید تحقیق سے تصدیق درکار ہے۔</desc>
+<defs>
+<style>
+.t{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;direction:rtl;unicode-bidi:plaintext;fill:#172033}
+.title{font-size:39px;font-weight:700}.sub{font-size:20px;fill:#475569}
+.card{fill:#ffffff;stroke:#64748b;stroke-width:2.2;rx:18}
+.h{font-size:24px;font-weight:700}.date{font-size:18px;fill:#64748b}.work{font-size:18px;font-weight:700}.body{font-size:17px;fill:#475569}
+.note{fill:#e2e8f0;stroke:#64748b;stroke-width:2;rx:16}
+</style>
+</defs>
+<rect width="1440" height="1060" fill="#f8fafc"/>
+<text class="t title" x="720" y="65" text-anchor="middle">تاریخِ طب کے منتخب طبیب اور ان کے کام</text>
+<text class="t sub" x="720" y="105" text-anchor="middle">تصانیف، طبی موضوعات اور تاریخی اہمیت — مختصر تعارف</text>
+
+<!-- Row 1 -->
+<rect class="card" x="65" y="155" width="410" height="250"/>
+<text class="t h" x="270" y="205" text-anchor="middle">ابو بکر الرازی</text>
+<text class="t date" x="270" y="238" text-anchor="middle">تقریباً 865–925ء</text>
+<text class="t work" x="270" y="285" text-anchor="middle">الحاوی · المنصوری</text>
+<text class="t body" x="270" y="330" text-anchor="middle">مریض کا مشاہدہ، طبی تحریر،</text>
+<text class="t body" x="270" y="360" text-anchor="middle">اور چیچک و خسرہ کا تقابل</text>
+
+<rect class="card" x="515" y="155" width="410" height="250"/>
+<text class="t h" x="720" y="205" text-anchor="middle">ابن سینا</text>
+<text class="t date" x="720" y="238" text-anchor="middle">980–1037ء</text>
+<text class="t work" x="720" y="285" text-anchor="middle">القانون فی الطب</text>
+<text class="t body" x="720" y="330" text-anchor="middle">طبی علم کی پانچ کتابوں میں</text>
+<text class="t body" x="720" y="360" text-anchor="middle">وسیع اور منظم تدوین</text>
+
+<rect class="card" x="965" y="155" width="410" height="250"/>
+<text class="t h" x="1170" y="205" text-anchor="middle">الزہراوی</text>
+<text class="t date" x="1170" y="238" text-anchor="middle">تقریباً 936–1013ء</text>
+<text class="t work" x="1170" y="285" text-anchor="middle">التصریف</text>
+<text class="t body" x="1170" y="330" text-anchor="middle">جراحی کے متون، آلات اور</text>
+<text class="t body" x="1170" y="360" text-anchor="middle">تصویری وضاحتیں</text>
+
+<!-- Row 2 -->
+<rect class="card" x="65" y="440" width="410" height="250"/>
+<text class="t h" x="270" y="490" text-anchor="middle">ابن زہر</text>
+<text class="t date" x="270" y="523" text-anchor="middle">تقریباً 1091–1161ء</text>
+<text class="t work" x="270" y="570" text-anchor="middle">کتاب التيسير</text>
+<text class="t body" x="270" y="615" text-anchor="middle">علاج اور طبی واقعات کی</text>
+<text class="t body" x="270" y="645" text-anchor="middle">case-based تحریریں</text>
+
+<rect class="card" x="515" y="440" width="410" height="250"/>
+<text class="t h" x="720" y="490" text-anchor="middle">ابن النفیس</text>
+<text class="t date" x="720" y="523" text-anchor="middle">تقریباً 1213–1288ء</text>
+<text class="t work" x="720" y="570" text-anchor="middle">شرح تشريح القانون</text>
+<text class="t body" x="720" y="615" text-anchor="middle">پھیپھڑوں کے ذریعے خون کی</text>
+<text class="t body" x="720" y="645" text-anchor="middle">گردش کی تاریخی توضیح</text>
+
+<rect class="card" x="965" y="440" width="410" height="250"/>
+<text class="t h" x="1170" y="490" text-anchor="middle">منصور بن الیاس</text>
+<text class="t date" x="1170" y="523" text-anchor="middle">چودھویں صدی کے اواخر</text>
+<text class="t work" x="1170" y="570" text-anchor="middle">تشریح بدن انسان</text>
+<text class="t body" x="1170" y="615" text-anchor="middle">ہڈیوں، اعصاب، عضلات،</text>
+<text class="t body" x="1170" y="645" text-anchor="middle">وریدوں اور شریانوں کے خاکے</text>
+
+<rect class="note" x="65" y="740" width="1310" height="115"/>
+<text class="t h" x="720" y="785" text-anchor="middle">تاریخی مطالعے کا اصول</text>
+<text class="t body" x="720" y="820" text-anchor="middle">کسی طبیب کی علمی اہمیت کو اس کے اصل متن، زمانے، سابقہ روایت اور بعد کے اثر کے ساتھ سمجھیں۔</text>
+<text class="t body" x="720" y="845" text-anchor="middle">تاریخی علاج کو جدید طبی مشورہ نہ سمجھیں۔</text>
+
+<text class="t date" x="720" y="925" text-anchor="middle">Dates are approximate; attributions and claims require source-level verification.</text>
 </svg>
