@@ -1,28 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">Three dimensions of freedom</title>
-<desc id="desc">An educational diagram showing freedom from unjust coercion, freedom for meaningful purpose, and freedom of responsible choice. A foundation below the three columns lists dignity, justice, responsibility and the rights of others.</desc>
-<rect width="1200" height="760" fill="#f8fafc"/>
-<text x="600" y="65" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#172554">Three Dimensions of Freedom</text>
-<text x="600" y="105" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#475569">A teaching framework — not an exhaustive philosophical taxonomy</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">Freedom dimensions and ethical foundations</title>
+<desc id="desc">Three teaching dimensions: freedom from unjust coercion, freedom for meaningful purpose, and responsible choice. A foundation lists dignity, justice, non-domination, accountability and the rights of others. A note distinguishes this teaching model from academic liberty classifications.</desc>
+<rect width="1200" height="850" fill="#f8fafc"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#172554">Freedom: Three Teaching Dimensions</text>
+<text x="600" y="98" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#475569">A learning framework — not an exhaustive philosophical taxonomy</text>
 <g font-family="Arial,sans-serif" text-anchor="middle">
-<rect x="65" y="180" width="330" height="350" rx="22" fill="#dbeafe" stroke="#1d4ed8" stroke-width="4"/>
-<circle cx="230" cy="245" r="42" fill="#1d4ed8"/><text x="230" y="258" font-size="36" fill="#fff">←</text>
-<text x="230" y="325" font-size="28" font-weight="700" fill="#1e3a8a">Freedom from</text>
-<text x="230" y="370" font-size="21" fill="#1e3a8a">Unjust coercion</text>
-<text x="230" y="410" font-size="18" fill="#334155">Protection from oppression,</text><text x="230" y="440" font-size="18" fill="#334155">threats and exploitation</text>
-<rect x="435" y="180" width="330" height="350" rx="22" fill="#dcfce7" stroke="#15803d" stroke-width="4"/>
-<circle cx="600" cy="245" r="42" fill="#15803d"/><text x="600" y="258" font-size="36" fill="#fff">◎</text>
-<text x="600" y="325" font-size="28" font-weight="700" fill="#14532d">Freedom for</text>
-<text x="600" y="370" font-size="21" fill="#14532d">Meaningful purpose</text>
-<text x="600" y="410" font-size="18" fill="#334155">Learning, worship, growth</text><text x="600" y="440" font-size="18" fill="#334155">and beneficial service</text>
-<rect x="805" y="180" width="330" height="350" rx="22" fill="#fef3c7" stroke="#b45309" stroke-width="4"/>
-<circle cx="970" cy="245" r="42" fill="#b45309"/><text x="970" y="258" font-size="36" fill="#fff">✓</text>
-<text x="970" y="325" font-size="28" font-weight="700" fill="#78350f">Responsible choice</text>
-<text x="970" y="370" font-size="21" fill="#78350f">Agency with limits</text>
-<text x="970" y="410" font-size="18" fill="#334155">Self-discipline, fairness</text><text x="970" y="440" font-size="18" fill="#334155">and respect for others</text>
-<rect x="115" y="585" width="970" height="100" rx="18" fill="#e2e8f0" stroke="#475569" stroke-width="3"/>
-<text x="600" y="625" font-size="23" font-weight="700" fill="#172554">A just foundation</text>
-<text x="600" y="660" font-size="20" fill="#334155">Human dignity • Justice • Accountability • Others' rights and safety</text>
-<text x="600" y="725" font-size="16" fill="#64748b">The categories are a learning aid; detailed theological and legal questions need qualified review.</text>
-</g>
-</svg>
+<rect x="55" y="155" width="345" height="390" rx="22" fill="#dbeafe" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="227" cy="225" r="45" fill="#1d4ed8"/><path d="M204 225 H250 M214 210 L199 225 L214 240" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="227" y="310" font-size="28" font-weight="700" fill="#1e3a8a">Freedom from</text><text x="227" y="350" font-size="22" font-weight="700" fill="#1e40af">Protection</text>
+<text x="227" y="397" font-size="19" fill="#334155">Unjust coercion</text><text x="227" y="428" font-size="19" fill="#334155">Threats and exploitation</text><text x="227" y="459" font-size="19" fill="#334155">Arbitrary control</text><text x="227" y="505" font-size="16" fill="#1e3a8a">Ask: What must not dominate?</text>
+<rect x="427" y="155" width="345" height="390" rx="22" fill="#dcfce7" stroke="#15803d" stroke-width="4"/>
+<circle cx="599" cy="225" r="45" fill="#15803d"/><path d="M578 235 L599 205 L620 235 M599 205 V250" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="599" y="310" font-size="28" font-weight="700" fill="#14532d">Freedom for</text><text x="599" y="350" font-size="22" font-weight="700" fill="#166534">Opportunity</text>
+<text x="599" y="397" font-size="19" fill="#334155">Learning and worship</text><text x="599" y="428" font-size="19" fill="#334155">Growth and meaningful work</text><text x="599" y="459" font-size="19" fill="#334155">Service and responsibility</text><text x="599" y="505" font-size="16" fill="#14532d">Ask: What good can be pursued?</text>
+<rect x="799" y="155" width="345" height="390" rx="22" fill="#fef3c7" stroke="#b45309" stroke-width="4"/>
+<circle cx="971" cy="225" r="45" fill="#b45309"/><path d="M947 225 L964 242 L996 207" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="971" y="310" font-size="28" font-weight="700" fill="#78350f">Responsible choice</text><text x="971" y="350" font-size="22" font-weight="700" fill="#92400e">Agency</text>
+<text x="971" y="397" font-size="19" fill="#334155">Purpose and reflection</text><text x="971" y="428" font-size="19" fill="#334155">Rights and safety of others</text><text x="971" y="459" font-size="19" fill="#334155">Accountability</text><text x="971" y="505" font-size="16" fill="#78350f">Ask: How should I choose?</text>
+<rect x="90" y="590" width="1020" height="135" rx="18" fill="#e2e8f0" stroke="#475569" stroke-width="3"/>
+<text x="600" y="633" font-size="26" font-weight="700" fill="#172554">Ethical foundations</text>
+<text x="600" y="675" font-size="21" fill="#334155">Human dignity • Justice • Non-domination • Accountability • Others' rights</text>
+<text x="600" y="704" font-size="16" fill="#475569">Divine servitude gives the believer moral direction; it does not grant humans absolute power over others.</text>
+<text x="600" y="775" font-size="17" fill="#64748b">Negative liberty, positive liberty and non-domination are related but distinct academic concepts.</text>
+<text x="600" y="803" font-size="17" fill="#64748b">Specific theological and legal applications require qualified review.</text>
+</g></svg>
