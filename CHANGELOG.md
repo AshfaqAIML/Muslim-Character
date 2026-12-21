@@ -1,3 +1,16 @@
+## 21 December 2026 — D01 Chapter 04: Human Nature and Dignity
+
+- Expanded the Urdu-first learner manuscript to a detailed educational draft while preserving the approved three-topic scope: fitrah and integrated human nature; the Qur'anic grounding of dignity; and the limits of genetic and economic reductionism.
+- Distinguished fitrah as innate disposition from detailed conscious religious knowledge; integrated body, reason, will, emotional/social life and spiritual orientation without speculative claims about ruh.
+- Treated nafs al-ammarah, al-lawwamah and al-mutma'innah as Qur'anic descriptions requiring contextual tafsir, not as a fixed clinical taxonomy; flagged the interpretive context of 12:53.
+- Distinguished basic human dignity from spiritual/moral rank. Clarified the source functions of Qur'an 4:1 (shared origin), 5:32 (an ordinance referring to the Children of Israel and the sanctity-of-life discussion), 17:70 (human honour) and 49:13 (diversity and taqwa).
+- Expanded the treatment of genetics, gene-environment interaction, social determinants, disability inclusion, accessibility, privacy and practical institutional dignity.
+- Expanded the teacher answer key and preliminary source register; added the dedicated expanded-draft pending-work checklist and redesigned two accessible, non-depictive SVG visuals.
+- Checked online locators for Qur'an 30:30, 17:85, 12:53, 75:2, 89:27–30, 17:70, 4:1, 5:32 and 49:13, alongside NIH genetics, WHO social determinants and UN disability-accessibility materials. These are discovery/locator checks only; all final source entries remain UNVERIFIED pending selected printed-source collation and qualified review.
+- Updated the D01 README, Chapter 04 outline, central course directory and changelog. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi tafsir and theological review, genetics/social-science/disability inclusion review, Urdu/Arabic proofreading, educational, safeguarding, accessibility and publication gates remain open. This is an expanded educational first draft, not scholarly approval or publication clearance.
+
+---
+
 ## 21 December 2026 — D01 Chapter 03: Allah, Creation and Human Purpose
 
 - Expanded the Urdu-first learner manuscript while preserving the controlling three-topic outline: Tawhid as the worldview's centre; the structure of purpose through worship, knowledge and accountability; and the meaning of a purposeful life.
