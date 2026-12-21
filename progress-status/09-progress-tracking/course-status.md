@@ -1689,6 +1689,18 @@ D01 — *The Islamic Worldview and Modern Life*, Chapter 01 — *What Is a World
 No Qur'anic or Hadith wording is quoted. Course-level Qur'anic and Hadith references and classical works are research leads only. All source entries remain UNVERIFIED pending selected printed Mushaf/translation and scholarly editions, contextual collation and qualified human review. The manuscript does not claim scholarly, educational, editorial, safeguarding or publication approval. D-03 and D-04 remain curriculum-owner decisions. Urdu proofreading, accessibility testing and all review gates remain open.
 
 
+### D01 — Chapter 10 initial editorial package — 21 December 2026
+
+Chapter 10 — *Modernity and Changing Social Values* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Modernity's Ledger SVG and Personal Modernity Charter SVG. D01 progress is **10/12 manuscripts, 10/12 answer keys, 10/12 source registers and 20/24 SVG visuals**.
+
+The package follows the approved three-topic outline: (1) assess modernity's potential goods and discontents; (2) examine equality, progress and individualism through Islamic ethical principles; and (3) live thoughtfully by adopting useful goods without uncritically adopting every associated worldview claim, practising critical consumption and contributing constructively.
+
+The manuscript treats modernity as a contested, multidimensional historical and social term, not one unified creed. It identifies medicine, literacy, connectivity and rights awareness as potential goods, while treating consumerism, fragmented attention, isolation and unequal access as concerns requiring context and evidence. It distinguishes equal human dignity and basic rights from identical capacities, circumstances or responsibilities; differences in roles must not be used to excuse denial of rights or justice. Specific fiqh and legal questions remain outside scope and require qualified professionals.
+
+The practical application is a personal charter with three categories: adopt, adapt and refuse. Learners may use fictional examples and are not required to disclose private beliefs, family disputes, finances or digital habits.
+
+No Qur'anic or Hadith wording is quoted. Course-level Qur'anic locators 2:30, 2:143, 4:135, 16:90, 17:70, 49:13, 51:56 and 67:2 remain UNVERIFIED research leads. Hadith source areas are not specific citations; no Hadith is quoted. Classical works and modern social-science readings are research directions only, not verified citations. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi theological review, printed-source collation, peer-reviewed history/sociology/philosophy/public-health/development source review, equality and social-role conceptual review, Urdu/Arabic proofreading, educational, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+
 ### D01 — Chapter 09 initial editorial package — 21 December 2026
 
 Chapter 09 — *Religion, Culture and Civilisation* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Three Levels Diagram SVG and Culture Audit Worksheet SVG. D01 progress is **9/12 manuscripts, 9/12 answer keys, 9/12 source registers and 18/24 SVG visuals**.
