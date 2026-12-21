@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapter 01 now has an expanded Urdu-first educational draft and an updated teaching package. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapters 01–04 now have expanded Urdu-first educational drafts and updated teaching packages. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -16,7 +16,7 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–12 h
 - Core textbook: *The Islamic Worldview: Humanity, Knowledge, Society and the Meaning of Life*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 14–25 · Prerequisites: A01–A03
-- Status: **12/12 initial chapter packages committed; Chapter 01 expanded; all source and publication review gates remain open**
+- Status: **12/12 initial chapter packages committed; Chapters 01–04 expanded; all source and publication review gates remain open**
 
 ## Chapter production progress
 
@@ -33,13 +33,16 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–12 h
 
 ### Chapter 04 — Human Nature and Dignity
 
-**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Human Dimensions Diagram SVG and Dignity Implications Checklist SVG. All source entries remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat tafsir and theological review, specialist fitrah/nafs/ruh terminology review, Urdu/Arabic proofreading, educational, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+**Expanded Urdu-first educational draft committed on 21 December 2026.** The learner manuscript (39,016 characters) and separate teacher answer key (11,448 characters) now provide a substantially expanded treatment of fitrah; body, reason, will, ruh and nafs; the Qur'anic grounding of human dignity; shared human origin; the contextual use of Qur'an 5:32; genetics and gene-environment interaction; economic and social conditions; and practical dignity, privacy and accessibility. The teacher package explicitly rejects clinical diagnosis through nafs terminology, genetic determinism and status-based human worth. Two accessible non-depictive SVG visuals have been redesigned, and a dedicated expanded-draft pending-work checklist has been added.
 
-- [Chapter 04 manuscript](books/VOLUME-01/chapters/CHAPTER-04-HUMAN-NATURE-AND-DIGNITY.md)
-- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
-- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+The online Qur'anic and professional source locators were checked for discovery only. All final source entries remain UNVERIFIED pending selected printed Mushaf/translation and tafsir collation, classical edition verification, qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review, academic and disability-inclusion review, Urdu/Arabic proofreading, educational, safeguarding, accessibility and editorial checks. No scholarly approval or publication clearance is implied.
+
+- [Expanded learner manuscript](books/VOLUME-01/chapters/CHAPTER-04-HUMAN-NATURE-AND-DIGNITY.md)
+- [Expanded teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Expanded preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
 - [Human dimensions diagram](books/VOLUME-01/chapters/visuals/CHAPTER-04-HUMAN-DIMENSIONS-DIAGRAM.svg)
 - [Dignity implications checklist](books/VOLUME-01/chapters/visuals/CHAPTER-04-DIGNITY-IMPLICATIONS-CHECKLIST.svg)
+- [Expanded-draft pending-work checklist](books/VOLUME-01/chapters/pending-work/CHAPTER-04-EXPANDED-DRAFT-PENDING-WORK.md)
 
 ### Chapter 05 — The Relationship Between Revelation and Reason
 
