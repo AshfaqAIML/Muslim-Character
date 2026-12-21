@@ -1689,6 +1689,16 @@ D01 — *The Islamic Worldview and Modern Life*, Chapter 01 — *What Is a World
 No Qur'anic or Hadith wording is quoted. Course-level Qur'anic and Hadith references and classical works are research leads only. All source entries remain UNVERIFIED pending selected printed Mushaf/translation and scholarly editions, contextual collation and qualified human review. The manuscript does not claim scholarly, educational, editorial, safeguarding or publication approval. D-03 and D-04 remain curriculum-owner decisions. Urdu proofreading, accessibility testing and all review gates remain open.
 
 
+### D01 — Chapter 09 initial editorial package — 21 December 2026
+
+Chapter 09 — *Religion, Culture and Civilisation* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Three Levels Diagram SVG and Culture Audit Worksheet SVG. D01 progress is **9/12 manuscripts, 9/12 answer keys, 9/12 source registers and 18/24 SVG visuals**.
+
+The package follows the approved three-topic outline: (1) distinguish religion, culture and civilisation; (2) show how Islam's universal guidance can coexist with legitimate local cultural forms, while explaining that custom (عرف) has a limited and conditional role in Hanafi jurisprudence; and (3) conduct a respectful ten-practice culture audit. The chapter distinguishes foundational religious guidance from variable cultural expression and wider civilisational institutions. It avoids equating every common Muslim practice with religion or treating every unfamiliar custom as invalid.
+
+The practical activity asks learners to identify the purpose and effects of ten inherited practices, consider rights and dignity, and mark uncertain matters for further research. Learners must not issue personal fatwas, judge families' faith or disclose sensitive family information. Detailed questions about worship, marriage, inheritance, financial rights or disputed customs are referred to qualified Sunni Hanafi scholars.
+
+No Qur'anic or Hadith wording is quoted. Qur'anic locators 2:30, 2:143, 4:135, 16:90, 17:70, 49:13, 51:56 and 67:2 remain UNVERIFIED research leads. No specific Hadith is used. Classical works and modern academic studies are research directions only, not verified citations. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi theological and specialist fiqh review, printed-source collation, academic cultural/history review, Urdu/Arabic proofreading, educational, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+
 ### D01 — Chapter 08 initial editorial package — 21 December 2026
 
 Chapter 08 — *Islam and the Meaning of Freedom* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Freedom Types Diagram SVG and One-Week Freedom Journal SVG. D01 progress is **8/12 manuscripts, 8/12 answer keys, 8/12 source registers and 16/24 SVG visuals**.
