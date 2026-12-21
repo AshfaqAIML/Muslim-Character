@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">علم کے تین راستے</title>
+<desc id="desc">اردو خاکہ وحی، عقل اور مشاہدے کے الگ کردار اور ان کے مشترک ذمہ دارانہ استعمال کو دکھاتا ہے۔</desc>
+<rect width="1200" height="760" rx="28" fill="#f7f5ef"/>
+<text x="600" y="72" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="40" fill="#173b35">علم کے تین راستے</text>
+<text x="600" y="116" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="22" fill="#52645d">الگ دائرے، واضح حدود، ذمہ دارانہ فہم</text>
+<g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+<rect x="55" y="180" width="320" height="245" rx="22" fill="#e4eee8" stroke="#557d6b" stroke-width="4"/>
+<text x="215" y="235" font-size="36" fill="#173b35">وحی</text>
+<text x="215" y="290" font-size="25" fill="#284d45">ہدایت اور اخلاقی سمت</text>
+<text x="215" y="340" font-size="21" fill="#405e52">نص • زبان • سیاق</text>
+<text x="215" y="377" font-size="21" fill="#405e52">تفسیر • معتبر اصول</text>
+<rect x="440" y="180" width="320" height="245" rx="22" fill="#e9e6f2" stroke="#7c75a0" stroke-width="4"/>
+<text x="600" y="235" font-size="36" fill="#343052">عقل</text>
+<text x="600" y="290" font-size="25" fill="#454064">فہم اور استدلال</text>
+<text x="600" y="340" font-size="21" fill="#5b5676">منطق • موازنہ</text>
+<text x="600" y="377" font-size="21" fill="#5b5676">تنقیدی غور • دلیل</text>
+<rect x="825" y="180" width="320" height="245" rx="22" fill="#f4e9dc" stroke="#aa8052" stroke-width="4"/>
+<text x="985" y="235" font-size="36" fill="#674624">مشاہدہ</text>
+<text x="985" y="290" font-size="25" fill="#765432">قدرتی دنیا کا مطالعہ</text>
+<text x="985" y="340" font-size="21" fill="#826747">پیمائش • تجربہ</text>
+<text x="985" y="377" font-size="21" fill="#826747">شواہد • تکرار</text>
+<path d="M215 425 V485 H600 M600 425 V485 M985 425 V485 H600 V525" fill="none" stroke="#7b8b82" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="300" y="525" width="600" height="115" rx="22" fill="#173b35"/>
+<text x="600" y="573" font-size="31" fill="#ffffff">ذمہ دارانہ فہم اور عمل</text>
+<text x="600" y="613" font-size="21" fill="#e6eee9">علمی دیانت • حدود کا اعتراف • انسانوں کی خدمت</text>
+</g>
+<text x="600" y="700" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="18" fill="#52645d">تعلیمی خاکہ؛ تینوں راستوں کو ایک ہی طریقۂ تحقیق قرار نہیں دیتا</text>
+</svg>
