@@ -1,3 +1,16 @@
+## 21 December 2026 — D01 Chapter 03: Allah, Creation and Human Purpose
+
+- Expanded the Urdu-first learner manuscript while preserving the controlling three-topic outline: Tawhid as the worldview's centre; the structure of purpose through worship, knowledge and accountability; and the meaning of a purposeful life.
+- Deepened the Creator/creation distinction, divine wisdom and human epistemic limits, human dignity, khilafah and amanah, while avoiding a single unqualified interpretation of contested tafsir terms.
+- Clarified the difference between prescribed worship and wider servitude, and explained that ordinary actions are not automatically worship without lawful conduct and sound intention.
+- Limited the "life as examination" analogy and avoided attributing specific suffering to a person's sins or faith.
+- Distinguished foundational purpose from personal goals and introduced subjective, objective and God-based philosophical theories without caricaturing all non-religious or religious positions.
+- Expanded the teacher answer key, source register and pending-work checklist; redesigned two accessible non-depictive SVG visuals.
+- Checked online locators for Qur'an 2:21–22, 2:30, 33:72–73, 51:56–58, 67:2, 23:115 and 6:162, and the current Stanford Encyclopedia of Philosophy entry on meaning in life. All remain UNVERIFIED for final manuscript use pending printed-source collation and human review; no Qur'anic or Hadith wording is quoted.
+- Updated the D01 README, Chapter 03 outline, central course directory and changelog. Qualified Sunni Hanafi/Ahl-e-Sunnat tafsir review, Urdu/Arabic proofreading, educational, safeguarding, accessibility and publication gates remain open. This is an expanded educational first draft, not scholarly approval or publication clearance.
+
+---
+
 ## 21 December 2026 — D01 Chapter 02: The Islamic Understanding of Reality
 
 - Expanded the Urdu-first learner manuscript into a detailed educational chapter while preserving the controlling outline: reality's layers; comparison of selected philosophical maps; and the practical implications of belief in the unseen.
