@@ -16,9 +16,6 @@
   <rect x="145" y="720" width="1150" height="108" rx="23" fill="#e7f0e9" stroke="#557e6b" stroke-width="3"/>
 </g>
 <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif">
-  <circle cx="220" cy="234" r=" thirty" fill="#173f35"/>
-</g>
-<g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif">
   <circle cx="220" cy="234" r="32" fill="#173f35"/><text x="220" y="245" text-anchor="middle" font-size="27" fill="#ffffff">۱</text>
   <text x="295" y="225" font-size="31" font-weight="700" fill="#1e4a3d">دعویٰ واضح کریں</text>
   <text x="295" y="264" font-size="22" fill="#586f64">اصل بات کو مختصر، مخصوص اور قابلِ جانچ الفاظ میں لکھیں۔</text>
