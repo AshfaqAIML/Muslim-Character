@@ -1,3 +1,17 @@
+### D03 — Chapter 05 initial Urdu-first package — 22 December 2026
+
+Chapter 05 — *Valid Arguments and Fallacies* (درست دلائل اور مغالطے) — now has an initial six-file package committed on `main`: Urdu-first learner manuscript, separate instructor answer key, preliminary source and verification register, package README, fallacy field guide SVG and media fallacy log SVG. All six package files were read back from GitHub after commit.
+
+D03 now has **5/17 learner working drafts**, **5 preliminary source registers**, **5 instructor answer keys**, and **8 original educational SVG visuals** (two each for Chapters 02–05). Chapters 01–05 are the current learner-draft frontier; 12 chapters remain to be drafted. All materials remain unreviewed working drafts, not scholarly, educational or doctrinal approvals.
+
+The chapter covers affirming the consequent, denying the antecedent and undistributed middle; ad hominem, straw man, false dilemma, appeals to authority, popularity and emotion, slippery slope and hasty generalisation; and a respectful correction method. It includes symbolic forms, Urdu explanations, counterexamples and a five-item media-analysis activity. The activity does not force fallacy labels: “insufficient evidence to classify” is an accepted response. All teaching scenarios are newly composed fictional examples, not allegations about real people.
+
+Academic online entries on fallacy theory and informal logic were consulted as research aids; all source-register entries remain UNVERIFIED pending full bibliography, selected editions, terminology confirmation and human specialist review. No Qur'an or Hadith text is quoted and no specific narration is selected.
+
+D-03 (volume allocation), D-04 (parts grouping), D-06 (qualified philosophy/logic/kalam review), fallacy taxonomy and Urdu technical terminology, media-example review, educational, editorial, safeguarding and accessibility reviews remain open. No scholarly approval or publication clearance is claimed.
+
+---
+
 ### D03 — Chapter 04 initial Urdu-first package — 22 December 2026
 
 Chapter 04 — *Introduction to Logic* (منطق کا تعارف) — now has an initial six-file package committed on `main`: Urdu-first learner manuscript, separate instructor answer key, preliminary source and verification register, package README, syllogism structure SVG and argument journal template SVG. All six files were read back from GitHub after commit.
