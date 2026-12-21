@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapters 01–08 now have expanded Urdu-first educational drafts and updated teaching packages. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapters 01–09 now have expanded Urdu-first educational drafts and updated teaching packages. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -16,7 +16,7 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–12 h
 - Core textbook: *The Islamic Worldview: Humanity, Knowledge, Society and the Meaning of Life*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 14–25 · Prerequisites: A01–A03
-- Status: **12/12 initial chapter packages committed; Chapters 01–08 expanded; all source and publication review gates remain open**
+- Status: **12/12 initial chapter packages committed; Chapters 01–09 expanded; all source and publication review gates remain open**
 
 ## Chapter production progress
 
@@ -99,11 +99,20 @@ No Qur'anic or Hadith wording is quoted. Course-level Qur'anic locators 2:30, 2:
 
 ### Chapter 09 — Religion, Culture and Civilisation
 
-**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Three Levels Diagram SVG and Culture Audit Worksheet SVG. It follows the approved three-topic outline: (1) distinguish religion, culture and civilisation; (2) explain Islam's universal guidance alongside legitimate cultural diversity, including the limited and conditional role of sound custom (عرف); and (3) evaluate ten inherited practices respectfully, distinguishing known religious principles, non-conflicting cultural forms, practices needing review and uncertain cases.
+**Expanded Urdu-first educational draft committed on 21 December 2026.** The learner manuscript (39,987 characters) now distinguishes dīn/religion, culture and civilisation as connected but non-identical concepts; explains the difference between revelation, interpretation and popular practice; and treats culture as learned, changing and internally diverse. It expands the relationship between Islam's universal guidance and local cultural expressions, and introduces ʿurf as a technical subject in fiqh without treating every widespread custom as legally authoritative.
 
-The chapter treats عرف as a technical subject in Hanafi jurisprudence, not as a blanket approval of custom. Learners are instructed not to issue personal fatwas, judge families' faith or disclose sensitive family information. Complex questions about worship, marriage, inheritance, financial rights or disputed customs must be referred to qualified Sunni Hanafi scholars. Historical claims about Islamic civilisation require region- and period-specific academic sources.
+The chapter also corrects the oversimplified tendency to describe civilisation as simply religion embodied in society: historical civilisations are broad formations shaped by institutions, knowledge, trade, law, politics, economy, local cultures and cross-cultural exchange. The ten-practice audit uses four provisional categories rather than asking students to label relatives or communities “un-Islamic”: (1) clear religious basis; (2) cultural form with no apparent conflict identified; (3) rights/harm concern requiring expert review; and (4) uncertain / further research needed. No personal fatwa or forced family disclosure is part of the activity.
 
-No Qur'anic or Hadith wording is quoted. Qur'anic locators 2:30, 2:143, 4:135, 16:90, 17:70, 49:13, 51:56 and 67:2 remain UNVERIFIED research leads. No specific Hadith is used. Classical works and modern academic studies are research directions only, not verified citations. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi theological and specialist fiqh review, printed-source collation, academic cultural/history review, Urdu/Arabic proofreading, educational, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+The package includes a separate expanded teacher key (16,216 characters), preliminary source register (13,361 characters), dedicated expanded-draft pending-work checklist (8,455 characters), a redesigned Connected Concepts Diagram SVG and a redesigned Culture Audit Worksheet SVG. Both visuals include accessible title/description metadata and require browser/print rendering review.
+
+Online locators were checked for IIFA Resolution 47 (9/5) on ʿurf; a recent 2026 Hanafi custom-theory article by Ahmet Muhammet Peşe; UNESCO's 2001 cultural-diversity declaration and intangible-heritage material; OpenStax anthropology sections on religion and culture; Cambridge University Press's overview chapter on Islamic civilisation; and Qur'anic research leads 49:13, 30:22, 5:8, 4:135, 16:90 and 17:70. These are source-discovery checks only. All sources remain UNVERIFIED pending printed-source collation and qualified scholarly, specialist fiqh and academic review. No scholarly approval, fatwa or publication clearance is implied.
+
+- [Expanded learner manuscript](books/VOLUME-01/chapters/CHAPTER-09-RELIGION-CULTURE-AND-CIVILISATION.md)
+- [Expanded teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Expanded preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Connected concepts diagram](books/VOLUME-01/chapters/visuals/CHAPTER-09-THREE-LEVELS-DIAGRAM.svg)
+- [Ten-practice culture audit worksheet](books/VOLUME-01/chapters/visuals/CHAPTER-09-CULTURE-AUDIT-WORKSHEET.svg)
+- [Expanded-draft pending-work checklist](books/VOLUME-01/chapters/pending-work/CHAPTER-09-EXPANDED-DRAFT-PENDING-WORK.md)
 
 ### Chapter 08 — Islam and the Meaning of Freedom
 
