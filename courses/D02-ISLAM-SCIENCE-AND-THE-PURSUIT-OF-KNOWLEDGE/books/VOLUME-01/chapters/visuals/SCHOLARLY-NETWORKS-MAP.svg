@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+<title id="title">نصیر الدین طوسی کا علمی نیٹ ورک: اساتذہ، شہر اور سرپرستی</title>
+<desc id="desc">غیر تمثیلی تعلیمی نیٹ ورک خاکہ۔ طوسی کے ابتدائی اساتذہ اور شہروں کو الگ خانوں میں دکھاتا ہے: طوس میں والد اور چچا، نیشاپور میں فرید الدین داماد اور قطب الدین مصری، موصل میں کمال الدین ابن یونس، اور مراغہ کی رصدگاہ۔ ہلاکو خان کو الگ سرپرستی کے خانے میں رکھا گیا ہے، استاد کے طور پر نہیں۔</desc>
+<defs>
+ <style>
+ .urdu{font-family:"Noto Sans Arabic","Noto Naskh Arabic",sans-serif}
+ .latin{font-family:Arial,sans-serif}
+ .title{font-size:39px;font-weight:700;fill:#fff}
+ .subtitle{font-size:20px;fill:#d8e6e2}
+ .head{font-size:24px;font-weight:700;fill:#183b46}
+ .body{font-size:19px;fill:#405c62}
+ .small{font-size:15px;fill:#62777b}
+ .tag{font-size:17px;font-weight:700;fill:#33545b}
+ </style>
+ <marker id="travelArrow" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#3c7e83"/></marker>
+ <marker id="patronArrow" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#b27b38"/></marker>
+</defs>
+<rect width="1400" height="1000" fill="#f2f5f1"/>
+<rect x="34" y="28" width="1332" height="944" rx="28" fill="#fff" stroke="#d6e0dc" stroke-width="2"/>
+<rect x="34" y="28" width="1332" height="148" rx="28" fill="#173b46"/>
+<path d="M34 148 H1366 V176 H34 Z" fill="#173b46"/>
+<text x="700" y="88" text-anchor="middle" class="urdu title">نصیر الدین طوسی کا علمی نیٹ ورک</text>
+<text x="700" y="130" text-anchor="middle" class="latin subtitle">Teachers · Cities · Institution · Patronage (not one continuous credential chain)</text>
+
+<rect x="72" y="208" width="1256" height="86" rx="16" fill="#f5f7f3" stroke="#d8e1dc" stroke-width="2"/>
+<text x="700" y="246" text-anchor="middle" class="urdu head">رابطوں کی اقسام الگ الگ سمجھیں</text>
+<text x="700" y="275" text-anchor="middle" class="urdu body">استاد و شاگرد ≠ سفر ≠ ادارہ ≠ سرپرستی</text>
+
+<!-- city panels -->
+<rect x="72" y="350" width="280" height="255" rx="18" fill="#e7f0ec" stroke="#c3d6ce" stroke-width="2"/>
+<rect x="72" y="350" width="280" height="48" rx="18" fill="#d7e8e0"/>
+<text x="212" y="382" text-anchor="middle" class="urdu head">طوس</text>
+<text x="212" y="427" text-anchor="middle" class="latin small">Tus · early education</text>
+<rect x="105" y="450" width="214" height="55" rx="12" fill="#fff" stroke="#b8cec3"/>
+<text x="212" y="484" text-anchor="middle" class="urdu body">والد: ابتدائی علوم</text>
+<rect x="105" y="520" width="214" height="55" rx="12" fill="#fff" stroke="#b8cec3"/>
+<text x="212" y="554" text-anchor="middle" class="urdu body">چچا: فلسفیانہ مباحث</text>
+
+<rect x="390" y="350" width="280" height="255" rx="18" fill="#e9eef5" stroke="#c9d4e0" stroke-width="2"/>
+<rect x="390" y="350" width="280" height="48" rx="18" fill="#dbe5f0"/>
+<text x="530" y="382" text-anchor="middle" class="urdu head">نیشاپور</text>
+<text x="530" y="427" text-anchor="middle" class="latin small">Nishapur · c. 1213 onward</text>
+<rect x="423" y="450" width="214" height="55" rx="12" fill="#fff" stroke="#c2cedb"/>
+<text x="530" y="484" text-anchor="middle" class="urdu body" font-size="17">فرید الدین داماد</text>
+<text x="530" y="500" text-anchor="middle" class="latin small">Philosophy</text>
+<rect x="423" y="520" width="214" height="55" rx="12" fill="#fff" stroke="#c2cedb"/>
+<text x="530" y="554" text-anchor="middle" class="urdu body" font-size="17">قطب الدین مصری</text>
+<text x="530" y="570" text-anchor="middle" class="latin small">Medicine</text>
+
+<rect x="708" y="350" width="280" height="255" rx="18" fill="#f5efdf" stroke="#ded1b1" stroke-width="2"/>
+<rect x="708" y="350" width="280" height="48" rx="18" fill="#eee3c9"/>
+<text x="848" y="382" text-anchor="middle" class="urdu head">موصل</text>
+<text x="848" y="427" text-anchor="middle" class="latin small">Mosul · during the 1220s</text>
+<rect x="741" y="468" width="214" height="75" rx="12" fill="#fff" stroke="#d7c59e"/>
+<text x="848" y="500" text-anchor="middle" class="urdu body" font-size="17">کمال الدین ابن یونس</text>
+<text x="848" y="526" text-anchor="middle" class="latin small">Mathematics and astronomy</text>
+
+<rect x="1026" y="350" width="302" height="255" rx="18" fill="#eee9f3" stroke="#d4c7dd" stroke-width="2"/>
+<rect x="1026" y="350" width="302" height="48" rx="18" fill="#e4dceb"/>
+<text x="1177" y="382" text-anchor="middle" class="urdu head">مراغہ</text>
+<text x="1177" y="427" text-anchor="middle" class="latin small">Maragha · from 1259</text>
+<rect x="1064" y="468" width="226" height="75" rx="12" fill="#fff" stroke="#cfc0d9"/>
+<text x="1177" y="500" text-anchor="middle" class="urdu body">رصدگاہ کا منصوبہ</text>
+<text x="1177" y="526" text-anchor="middle" class="latin small">Observations · library · staff</text>
+
+<!-- travel connections -->
+<path d="M354 474 H382" stroke="#3c7e83" stroke-width="5" marker-end="url(#travelArrow)"/>
+<path d="M672 474 H700" stroke="#3c7e83" stroke-width="5" marker-end="url(#travelArrow)"/>
+<path d="M990 474 H1018" stroke="#3c7e83" stroke-width="5" marker-end="url(#travelArrow)"/>
+<text x="366" y="450" text-anchor="middle" class="latin small">travel</text>
+<text x="684" y="450" text-anchor="middle" class="latin small">travel</text>
+<text x="1004" y="450" text-anchor="middle" class="latin small">later work</text>
+
+<!-- patronage, independent line -->
+<rect x="1026" y="662" width="302" height="128" rx="18" fill="#fbf1df" stroke="#dfc28c" stroke-width="2"/>
+<text x="1177" y="704" text-anchor="middle" class="urdu head" fill="#6d4c21">ہلاکو خان</text>
+<text x="1177" y="738" text-anchor="middle" class="urdu body">سیاسی سرپرست</text>
+<text x="1177" y="765" text-anchor="middle" class="latin small">Patron of the Maragha project</text>
+<path d="M1177 658 V614" fill="none" stroke="#b27b38" stroke-width="5" stroke-dasharray="10 8" marker-end="url(#patronArrow)"/>
+<text x="1212" y="636" class="urdu small" fill="#8a632c">سرپرستی</text>
+
+<rect x="72" y="662" width="916" height="128" rx="18" fill="#f5f7f3" stroke="#d8e1dc" stroke-width="2"/>
+<text x="530" y="704" text-anchor="middle" class="urdu head">ڈایاگرام کو کیسے پڑھیں؟</text>
+<path d="M120 740 H220" stroke="#3c7e83" stroke-width="5" marker-end="url(#travelArrow)"/>
+<text x="245" y="746" class="urdu body">سفر یا علمی مرحلہ</text>
+<path d="M490 740 H590" stroke="#b27b38" stroke-width="5" stroke-dasharray="10 8" marker-end="url(#patronArrow)"/>
+<text x="615" y="746" class="urdu body">سیاسی / مالی سرپرستی</text>
+<text x="530" y="775" text-anchor="middle" class="latin small">The diagram distinguishes evidence-backed roles; it is not a complete biography.</text>
+
+<rect x="72" y="834" width="1256" height="92" rx="16" fill="#f7e9e3" stroke="#ddbaaa" stroke-width="2"/>
+<text x="700" y="871" text-anchor="middle" class="urdu head" fill="#713e2e">تاریخی احتیاط</text>
+<text x="700" y="901" text-anchor="middle" class="urdu body" fill="#713e2e">ہلاکو خان طوسی کے استاد نہیں تھے؛ وہ مراغہ کے منصوبے کے سیاسی سرپرست تھے۔ ہر اضافی تعلق کے لیے الگ ماخذ ضروری ہے۔</text>
+</svg>
