@@ -1,3 +1,17 @@
+## 21 December 2026 — D01 Chapter 05: The Relationship Between Revelation and Reason
+
+- Expanded the Urdu-first learner manuscript while preserving the approved three-topic structure: two gifts, one Giver; complementary roles of reason and revelation; and the accusation that religion is against reason.
+- Distinguished reason as a human faculty from particular reasoning methods and philosophical theories; distinguished divine revelation from human interpretation, translation, scholarly opinion and custom.
+- Expanded the methods for examining apparent conflict: clarify the claim, identify source, verify provenance, read context, examine inference, identify appropriate expertise and state uncertainty honestly.
+- Expanded Qur'anic reflection locators 3:190–191 and 47:24; treated 2:170 in context as a criticism of unexamined ancestral following, not a blanket condemnation of learning from qualified scholars.
+- Added a nuanced account of Muslim intellectual diversity (kalam and falsafa), the complexity of al-Ghazali's engagement with philosophy, and the plurality and interconnectedness of European/Christian and Islamicate intellectual histories.
+- Kept Prophetic testimony introductory and linked detailed arguments to D03; clarified that ordinary testimony and Prophethood are not identical.
+- Expanded the teacher answer key and preliminary source register; added a dedicated pending-work checklist and redesigned two accessible, non-depictive SVG visuals.
+- Checked online locators for Qur'an 2:170–171, 3:190–191 and 47:24–28, and current academic entries on Arabic/Islamic philosophy of religion, al-Ghazali, medieval philosophy and faith/reason. These are locator/research checks only; all final source entries remain UNVERIFIED pending printed-source collation and qualified review.
+- Updated the D01 README, Chapter 05 outline, central course directory and changelog. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi theological review, academic historical/philosophical review, Urdu/Arabic proofreading, educational, safeguarding, accessibility and publication gates remain open. This is an expanded educational first draft, not scholarly approval or publication clearance.
+
+---
+
 ## 21 December 2026 — D01 Chapter 04: Human Nature and Dignity
 
 - Expanded the Urdu-first learner manuscript to a detailed educational draft while preserving the approved three-topic scope: fitrah and integrated human nature; the Qur'anic grounding of dignity; and the limits of genetic and economic reductionism.
