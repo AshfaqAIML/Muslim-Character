@@ -1,27 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
-<title id="title">Knowledge as trust and responsibility</title>
-<desc id="desc">An educational diagram showing knowledge received, checked, understood, communicated honestly and used responsibly.</desc>
-<rect width="1200" height="720" fill="#f7f6f1"/>
-<text x="600" y="68" text-anchor="middle" font-family="sans-serif" font-size="34" fill="#202b38">علم ایک امانت ہے</text>
-<text x="600" y="110" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#536273">Knowledge carries responsibility at every step</text>
-<g font-family="sans-serif" text-anchor="middle">
-<rect x="70" y="205" width="190" height="170" rx="18" fill="#e0ebf3" stroke="#527b9b" stroke-width="3"/>
-<text x="165" y="270" font-size="27" fill="#17344d">حصول</text><text x="165" y="312" font-size="19" fill="#17344d">Learn</text><text x="165" y="345" font-size="16" fill="#17344d">معتبر ماخذ</text>
-<path d="M260 290 H295 M285 280 L297 290 L285 300" stroke="#536273" stroke-width="4" fill="none"/>
-<rect x="305" y="205" width="190" height="170" rx="18" fill="#e8e3f1" stroke="#78639a" stroke-width="3"/>
-<text x="400" y="270" font-size="27" fill="#34254e">تحقیق</text><text x="400" y="312" font-size="19" fill="#34254e">Verify</text><text x="400" y="345" font-size="16" fill="#34254e">دلیل و سیاق</text>
-<path d="M495 290 H530 M520 280 L532 290 L520 300" stroke="#536273" stroke-width="4" fill="none"/>
-<rect x="540" y="205" width="190" height="170" rx="18" fill="#e5eee1" stroke="#62815b" stroke-width="3"/>
-<text x="635" y="270" font-size="27" fill="#263f27">فہم</text><text x="635" y="312" font-size="19" fill="#263f27">Understand</text><text x="635" y="345" font-size="16" fill="#263f27">حدود پہچانیں</text>
-<path d="M730 290 H765 M755 280 L767 290 L755 300" stroke="#536273" stroke-width="4" fill="none"/>
-<rect x="775" y="205" width="190" height="170" rx="18" fill="#f4e9d8" stroke="#a47b45" stroke-width="3"/>
-<text x="870" y="270" font-size="27" fill="#543b1c">ابلاغ</text><text x="870" y="312" font-size="19" fill="#543b1c">Communicate</text><text x="870" y="345" font-size="16" fill="#543b1c">درست حوالہ</text>
-<path d="M965 290 H1000 M990 280 L1002 290 L990 300" stroke="#536273" stroke-width="4" fill="none"/>
-<rect x="1010" y="205" width="150" height="170" rx="18" fill="#dce8ed" stroke="#527b9b" stroke-width="3"/>
-<text x="1085" y="270" font-size="27" fill="#17344d">عمل</text><text x="1085" y="312" font-size="19" fill="#17344d">Act</text><text x="1085" y="345" font-size="16" fill="#17344d">جواب دہی</text>
-</g>
-<rect x="180" y="455" width="840" height="130" rx="20" fill="#253b55"/>
-<text x="600" y="505" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#ffffff">علم + دیانت + ذمہ داری</text>
-<text x="600" y="548" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#e8edf2">Knowledge is not only what we know, but how we use and share it.</text>
-<text x="600" y="655" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#536273">A learning framework — not a religious ruling or a fixed ranking of knowledge.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Knowledge as trust and responsibility</title>
+  <desc id="desc">A five-stage educational diagram: receive information, check its source, understand its context, communicate it honestly and use it responsibly. A footer notes that these stages form a learning framework rather than a guarantee of certainty.</desc>
+  <rect width="1200" height="820" rx="28" fill="#F7F5F0"/>
+  <text x="600" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#1C3140">علم ایک امانت ہے</text>
+  <text x="600" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#566773">Knowledge carries responsibility at every stage</text>
+
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="70" y="230" width="190" height="210" rx="20" fill="#E4EEF4" stroke="#6E91A5" stroke-width="3"/>
+    <circle cx="165" cy="275" r="24" fill="#2F5E73"/>
+    <text x="165" y="284" font-size="24" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="165" y="340" font-size="26" font-weight="700" fill="#1D4659">حصول</text>
+    <text x="165" y="378" font-size="18" fill="#385667">Receive</text>
+    <text x="165" y="412" font-size="15" fill="#526773">ماخذ پہچانیں</text>
+
+    <path d="M260 335 H292" stroke="#71858E" stroke-width="4"/>
+    <path d="M282 325 L296 335 L282 345" fill="none" stroke="#71858E" stroke-width="4"/>
+
+    <rect x="295" y="230" width="190" height="210" rx="20" fill="#EEE9F4" stroke="#9A88AE" stroke-width="3"/>
+    <circle cx="390" cy="275" r="24" fill="#67507D"/>
+    <text x="390" y="284" font-size="24" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="390" y="340" font-size="26" font-weight="700" fill="#4C3E60">تحقیق</text>
+    <text x="390" y="378" font-size="18" fill="#5B4E68">Verify</text>
+    <text x="390" y="412" font-size="15" fill="#6A5E75">اصل اور دلیل دیکھیں</text>
+
+    <path d="M485 335 H517" stroke="#71858E" stroke-width="4"/>
+    <path d="M507 325 L521 335 L507 345" fill="none" stroke="#71858E" stroke-width="4"/>
+
+    <rect x="520" y="230" width="190" height="210" rx="20" fill="#E8EEE4" stroke="#8EA47F" stroke-width="3"/>
+    <circle cx="615" cy="275" r="24" fill="#536F44"/>
+    <text x="615" y="284" font-size="24" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="615" y="340" font-size="26" font-weight="700" fill="#405637">فہم</text>
+    <text x="615" y="378" font-size="18" fill="#4F6447">Understand</text>
+    <text x="615" y="412" font-size="15" fill="#5D7155">سیاق اور حد سمجھیں</text>
+
+    <path d="M710 335 H742" stroke="#71858E" stroke-width="4"/>
+    <path d="M732 325 L746 335 L732 345" fill="none" stroke="#71858E" stroke-width="4"/>
+
+    <rect x="745" y="230" width="190" height="210" rx="20" fill="#F5EBDD" stroke="#C09B65" stroke-width="3"/>
+    <circle cx="840" cy="275" r="24" fill="#916A31"/>
+    <text x="840" y="284" font-size="24" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="840" y="340" font-size="26" font-weight="700" fill="#65491F">ابلاغ</text>
+    <text x="840" y="378" font-size="18" fill="#705A3D">Communicate</text>
+    <text x="840" y="412" font-size="15" fill="#816B4D">حوالہ اور احتیاط</text>
+
+    <path d="M935 335 H967" stroke="#71858E" stroke-width="4"/>
+    <path d="M957 325 L971 335 L957 345" fill="none" stroke="#71858E" stroke-width="4"/>
+
+    <rect x="970" y="230" width="160" height="210" rx="20" fill="#E7ECF3" stroke="#8798B4" stroke-width="3"/>
+    <circle cx="1050" cy="275" r="24" fill="#506383"/>
+    <text x="1050" y="284" font-size="24" font-weight="700" fill="#FFFFFF">5</text>
+    <text x="1050" y="340" font-size="25" font-weight="700" fill="#3E4F6E">عمل</text>
+    <text x="1050" y="378" font-size="18" fill="#52637F">Use</text>
+    <text x="1050" y="412" font-size="15" fill="#61718A">ذمہ داری ادا کریں</text>
+  </g>
+
+  <rect x="150" y="520" width="900" height="150" rx="22" fill="#203F53"/>
+  <text x="600" y="568" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">علم کا اخلاقی تقاضا</text>
+  <text x="600" y="610" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#E6EDF1">درست نسبت · دیانت · غیر یقینی کا اعتراف · اصلاح</text>
+  <text x="600" y="642" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#D1DEE5">A learning framework — not a guarantee that every claim can be verified</text>
+  <text x="600" y="750" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#596A73">If evidence remains incomplete, record the claim as unverified rather than forcing a conclusion.</text>
 </svg>
