@@ -1,3 +1,15 @@
+### D02 — Chapter 05 initial editorial package — 21 December 2026
+
+## Chapter 05 production record — 21 December 2026
+
+Chapter 05 — *Observation, Experiment and Evidence* (مشاہدہ، تجربہ اور شواہد) — now has an initial five-file Urdu-first package committed: learner manuscript, separate teacher answer key, preliminary source and verification register, Observation-to-Evidence SVG and Claim Evaluation Worksheet SVG. D02 now has **5/15 initial chapter packages, 5/15 preliminary source registers and 10/30 planned SVG visuals**.
+
+The package follows the approved outline: (1) trained observation, separating description from interpretation, measurement uncertainty and laboratory notebooks; (2) evidence evaluation, including anecdote versus systematic evidence, correlation versus causation, sample size and statistical significance; and (3) protection against confirmation bias and research misconduct, with replication and independent scrutiny. The practical task evaluates two contrasting, non-sensitive health claims using original sources, study design, sample, measurement, bias, uncertainty and cautious conclusions.
+
+**Methodological qualifications:** the evidence hierarchy is presented as a question- and discipline-dependent teaching framework, not a universal fixed ladder. Statistical significance is not equated with truth, effect size or practical importance. A large sample cannot repair a biased design. Correlation is not causation. Failure to replicate is not by itself proof of fraud. Fabrication, falsification and plagiarism are distinguished, and historical accusations are not made without reliable documentation. The health-claims exercise is educational, not medical advice; it excludes treatment decisions and personal health disclosures.
+
+No Qur'anic or Hadith wording is quoted, and no Hadith is selected. Qur'anic locators remain UNVERIFIED research leads. Statistical, medical, methodological and historical source entries remain UNVERIFIED pending exact edition-level collation and expert review. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, relevant medical/public-health and statistics review, educational, safeguarding, Urdu/Arabic, editorial and accessibility checks remain open. No scholarly approval or publication clearance is implied.
+
 ### D02 — Chapter 04 initial editorial package — 21 December 2026
 
 ## Chapter 04 production record — 21 December 2026
@@ -461,7 +473,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | Course | Planned volumes | Workspace / current content | Draft progress | Current stage |
 |---|---:|---|---:|---|
 | D01 — Islamic Worldview | 1 | No manuscript workspace found | 0 / planned | Planned |
-| D02 — Islam and Science | 2 | Chapters 01–02 initial packages: 2 manuscripts, 2 teacher keys, 2 source registers and 4 SVGs committed | 2 / 15 | Initial drafts; source collation and review pending |
+| D02 — Islam and Science | 2 | Chapters 01–05 initial packages: 5 manuscripts, 5 teacher keys, 5 source registers and 10 SVGs committed | 5 / 15 | Initial drafts; source collation and review pending |
 | D03 — Islamic Philosophy and Logic | 2 | No manuscript workspace found | 0 / planned | Planned |
 | D04 — Questions of Faith | 2 | No manuscript workspace found | 0 / planned | Planned |
 | D05 — Digital Muslim | 1 | No manuscript workspace found | 0 / planned | Planned |
