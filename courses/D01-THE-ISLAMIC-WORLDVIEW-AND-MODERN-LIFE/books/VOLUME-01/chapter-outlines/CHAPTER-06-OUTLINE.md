@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 6
 - **Target Learner:** 14–25
-- **Chapter Status:** Initial five-file editorial package committed — 21 December 2026
+- **Chapter Status:** Expanded Urdu-first educational draft committed — review pending
 
-**Status: Initial editorial draft package committed — 21 December 2026.** Source collation and all qualified reviews remain pending. No scholarly approval or publication clearance is implied.
+**Status: Expanded Urdu-first educational draft package committed — 21 December 2026.** The learner manuscript, expanded teacher key, expanded preliminary source register, expanded-draft pending-work checklist and two redesigned original SVG visuals are educational drafts only. All final source entries remain UNVERIFIED; no scholarly approval or publication clearance is implied.
 
 ## Chapter Purpose
 
@@ -38,6 +38,8 @@ By the end of this chapter, learners should be able to:
 1. Information overload and attention economics
 2. Post-truth and tribe-truth temptations
 3. Expertise, consensus and honest uncertainty
+
+**Interpretive note:** "Tribe-truth" is a teaching label used to describe group-based double standards; it is not a formal academic or religious category. "I don't know" is taught as intellectual honesty with a responsible next step, not as a substitute for reasonable inquiry.
 
 ### Topic 03 — The responsible habit
 
@@ -89,8 +91,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Initial manuscript package: Committed — 21 December 2026
-- Source collation: Pending
+- Expanded learner manuscript and teaching package: Committed — 21 December 2026
+- Source collation: Pending — all final entries remain UNVERIFIED
 - Scholarly review: Pending
 - Educational review: Pending
 - Editorial review: Pending
@@ -102,3 +104,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+## Expanded draft package record — 21 December 2026
+
+- [Expanded Urdu-first learner manuscript](../chapters/CHAPTER-06-KNOWLEDGE-TRUTH-AND-MORAL-RESPONSIBILITY.md)
+- [Expanded teacher answer key](../chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Expanded preliminary source and verification register](../chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Knowledge as trust diagram](../chapters/visuals/CHAPTER-06-KNOWLEDGE-AS-TRUST-DIAGRAM.svg)
+- [Verify before sharing card](../chapters/visuals/CHAPTER-06-VERIFY-BEFORE-SHARING-CARD.svg)
+- [Expanded-draft pending-work checklist](../chapters/pending-work/CHAPTER-06-EXPANDED-DRAFT-PENDING-WORK.md)
+
+The expanded package preserves the approved three-topic scope. It distinguishes information from knowledge, evidence from popularity, expertise from fame, consensus from blind majority and misinformation from deliberate disinformation. Contemporary concepts are presented with their limits, and the chapter defers detailed platform/AI safety to D05. Qur'anic, classical and contemporary research entries remain UNVERIFIED pending print-source collation and qualified human review. No scholarly approval or publication clearance is implied.
