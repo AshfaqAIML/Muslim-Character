@@ -33,6 +33,9 @@
 | D02-15-S12 | تحقیقی فوائد کی منصفانہ تقسیم اور سماجی ذمہ داری | UNESCO, *Universal Declaration on Bioethics and Human Rights* (2005), Articles 14–17 | health, nutrition, water, poverty, benefit-sharing, future generations, environment and biodiversity; claims matched to exact articles | UNVERIFIED |
 | D02-15-S13 | غلط استعمال اور dual-use research کی تعریف | WHO, “What is dual-use research of concern?”, https://www.who.int/news-room/questions-and-answers/item/what-is-dual-use-research-of-concern | WHO definition, scope across life sciences and other domains, current explanatory context | UNVERIFIED |
 
+| D02-15-S14 | AI، انسانی حقوق، رازداری، شفافیت، نگرانی اور جواب دہی | UNESCO, *Recommendation on the Ethics of Artificial Intelligence*, adopted 23 November 2021. https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence | متعلقہ دفعات: privacy/data protection، transparency/explainability، responsibility/accountability، human oversight اور surveillance؛ اسے قانونی منظوری یا ہر AI system کے لیے ایک ہی operational rule نہ کہیں | UNVERIFIED |
+| D02-15-S15 | سائنس اور سائنسی محققین کا سماجی کردار، شمولیت اور انسانی فلاح | UNESCO, *Recommendation on Science and Scientific Researchers*, adopted 13 November 2017. https://www.unesco.org/en/legal-affairs/recommendation-science-and-scientific-researchers | سائنس کی سماجی ذمہ داری، مساوی شرکت، انسانی فلاح، تحقیق کے فوائد تک رسائی اور محققین کی ذمہ داری؛ اصل متن اور متعلقہ دفعات کی جانچ | UNVERIFIED |
+
 ## دعوے اور مطلوبہ ثبوت
 
 | مسودے کا دعویٰ | کیا ثابت کرنا ہوگا؟ | اشاعت سے پہلے شرط |
@@ -44,6 +47,9 @@
 | ethics committees protocols کا جائزہ لیتی ہیں | WMA/CIOMS/ICMR scope | human participants اور health research کے دائرے کو عمومی science governance نہ بنائیں |
 | 2026 single ethics review India میں multicentre research سے متعلق ہے | ICMR 2026 operational guidelines | موجودہ اصل PDF، scope اور local/site-specific conditions کی مکمل جانچ |
 | research integrity میں fabrication, falsification, plagiarism شامل ہیں | ICMR policy، NASEM، Oxford | exact definitions اور honest error/questionable practices سے فرق |
+
+| AI اور ڈیٹا پر مبنی فیصلوں میں نگرانی/جوابدہی | AI lifecycle، human oversight، transparency، explainability، privacy اور accountability | UNESCO Recommendation on AI کے متعلقہ paragraphs؛ context-specific limits اور national law سے تعلق کی جانچ؛ S14 |
+| تحقیق کے فوائد سب تک پہنچانے اور سائنس کی سماجی ذمہ داری | inclusion، equity، access to science and its benefits، researcher responsibility | UNESCO Recommendation on Science and Scientific Researchers کے اصل متن سے مخصوص دعووں کی collation؛ S15 |
 
 ## قرآنی اور حدیثی ماخذ
 
@@ -76,4 +82,4 @@ SVG title، desc، alt text، contrast، Urdu RTL اور screen-reader compatibi
 - [ ] SVG accessibility and RTL review
 - [ ] all source entries claim-to-source collation
 
-**حتمی حیثیت:** UNVERIFIED — source collation and specialist review pending.
+**حتمی حیثیت:** UNVERIFIED — all 15 entries remain preliminary research leads. Page-level collation, legal-scope checks and specialist review are pending; no source is publication-verified.
