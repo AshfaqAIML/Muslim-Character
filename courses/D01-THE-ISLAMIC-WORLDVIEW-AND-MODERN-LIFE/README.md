@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapters 01–06 now have expanded Urdu-first educational drafts and updated teaching packages. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapters 01–07 now have expanded Urdu-first educational drafts and updated teaching packages. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -16,7 +16,7 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–12 h
 - Core textbook: *The Islamic Worldview: Humanity, Knowledge, Society and the Meaning of Life*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 14–25 · Prerequisites: A01–A03
-- Status: **12/12 initial chapter packages committed; Chapters 01–06 expanded; all source and publication review gates remain open**
+- Status: **12/12 initial chapter packages committed; Chapters 01–07 expanded; all source and publication review gates remain open**
 
 ## Chapter production progress
 
@@ -117,13 +117,17 @@ No Qur'anic or Hadith wording is quoted. Qur'anic locators 2:30, 2:143, 4:135, 1
 
 ### Chapter 07 — Individual and Collective Responsibility
 
-**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Ship and Shared Responsibility SVG and Responsibility Circles Map SVG. All religious source entries remain UNVERIFIED. The ship image is used only as an educational analogy, not as a verified Hadith quotation; the hand/speech/heart report is a research lead without quoted wording. Qualified Sunni Hanafi/Ahl-e-Sunnat review, Hadith and fiqh verification, academic social-science source collation, Urdu/Arabic proofreading, educational, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+**Expanded Urdu-first educational draft committed on 21 December 2026.** The learner manuscript (34,221 characters) and separate teacher answer key (15,521 characters) now expand individual accountability, shared responsibility, the ship parable, free-riding and social loafing, and the careful application of enjoining good. The package identifies the ship narration with the online *Sahih al-Bukhari* 2493 locator and the hand/speech/heart narration with *Sahih Muslim* 49a, while keeping printed collation and qualified Hadith review open. It explicitly distinguishes individual ethical responsibility from legitimate authority and rejects vigilantism, coercion, unsafe confrontation and peer policing. The responsibility map extends from self and family to community, education/work, the Ummah and humanity. Two accessible non-depictive SVG visuals have been redesigned and a dedicated expanded-draft pending-work checklist has been added.
 
-- [Chapter 07 manuscript](books/VOLUME-01/chapters/CHAPTER-07-INDIVIDUAL-AND-COLLECTIVE-RESPONSIBILITY.md)
-- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
-- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+Online Qur'anic and Hadith locators and selected academic/social-science sources were checked for discovery only. All final source entries remain UNVERIFIED pending selected printed Mushaf/translation/tafsir and Hadith edition collation, exact *Fath al-Mulhim* review, qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi fiqh and Hadith review, social-science review, Urdu/Arabic proofreading, educational, safeguarding, privacy and accessibility checks. No scholarly approval or publication clearance is implied.
+
+- [Expanded learner manuscript](books/VOLUME-01/chapters/CHAPTER-07-INDIVIDUAL-AND-COLLECTIVE-RESPONSIBILITY.md)
+- [Expanded teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Expanded preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
 - [Ship and shared responsibility diagram](books/VOLUME-01/chapters/visuals/CHAPTER-07-SHIP-AND-SHARED-RESPONSIBILITY.svg)
 - [Responsibility circles map](books/VOLUME-01/chapters/visuals/CHAPTER-07-RESPONSIBILITY-CIRCLES-MAP.svg)
+- [Expanded-draft pending-work checklist](books/VOLUME-01/chapters/pending-work/CHAPTER-07-EXPANDED-DRAFT-PENDING-WORK.md)
+
 
 ### Chapter 06 — Knowledge, Truth and Moral Responsibility
 
