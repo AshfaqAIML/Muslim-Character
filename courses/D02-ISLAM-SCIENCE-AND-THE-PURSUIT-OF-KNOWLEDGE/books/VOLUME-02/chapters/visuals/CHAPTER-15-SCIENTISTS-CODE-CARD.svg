@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">سائنس دان کا ضابطۂ اخلاق اور D02 عہد</title>
+<desc id="desc">محقق کے دس اصول: سچائی، معتبر طریقہ، انسانی وقار، رضامندی و رازداری، انصاف، خطرے کا جائزہ، مفادات کا اعلان، درست کریڈٹ، غلطی کی اصلاح، اور علم کے فائدے بانٹنا۔ نیچے کورس کا اختتامی عہد ہے۔</desc>
+<defs><style>
+.bg{fill:#f7f4ec}.card{fill:#fff;stroke:#385465;stroke-width:2}.ink{fill:#172b3a;font-family:serif}.sub{fill:#425466;font-family:serif}.head{font-size:38px;font-weight:700}.h{font-size:24px;font-weight:700}.t{font-size:20px}.sm{font-size:18px}.tag{fill:#e8edf0;stroke:#526b7a;stroke-width:1.5}
+</style></defs>
+<rect class="bg" width="1600" height="1120"/>
+<text x="800" y="70" text-anchor="middle" class="ink head">سائنس دان کا ضابطۂ اخلاق</text>
+<text x="800" y="112" text-anchor="middle" class="sub t">علم، امانت اور انسانی فلاح — دس عملی وعدے</text>
+
+<rect x="85" y="170" width="680" height="105" rx="18" class="card"/>
+<text x="125" y="215" class="ink h">1 — مقصد حقیقی فائدہ ہو</text>
+<text x="125" y="250" class="sub t">تحقیق کا سوال اور سماجی قدر واضح رکھو۔</text>
+<rect x="835" y="170" width="680" height="105" rx="18" class="card"/>
+<text x="875" y="215" class="ink h">2 — طریقہ معتبر ہو</text>
+<text x="875" y="250" class="sub t">معلوم، آزمودہ اور قابلِ جانچ طریقہ استعمال کرو۔</text>
+
+<rect x="85" y="295" width="680" height="105" rx="18" class="card"/>
+<text x="125" y="340" class="ink h">3 — انسان کی عزت محفوظ ہو</text>
+<text x="125" y="375" class="sub t">حقوق، رضامندی اور رازداری کا احترام کرو۔</text>
+<rect x="835" y="295" width="680" height="105" rx="18" class="card"/>
+<text x="875" y="340" class="ink h">4 — انصاف برقرار رکھو</text>
+<text x="875" y="375" class="sub t">تحقیق کے بوجھ اور فوائد کی منصفانہ تقسیم کرو۔</text>
+
+<rect x="85" y="420" width="680" height="105" rx="18" class="card"/>
+<text x="125" y="465" class="ink h">5 — خطرات کو پہچانو</text>
+<text x="125" y="500" class="sub t">غلط استعمال اور دوہرے استعمال کا جائزہ لو۔</text>
+<rect x="835" y="420" width="680" height="105" rx="18" class="card"/>
+<text x="875" y="465" class="ink h">6 — مفادات ظاہر کرو</text>
+<text x="875" y="500" class="sub t">اپنے مالی، ادارہ جاتی یا ذاتی تعلقات بتاؤ۔</text>
+
+<rect x="85" y="545" width="680" height="105" rx="18" class="card"/>
+<text x="125" y="590" class="ink h">7 — ڈیٹا سچائی سے لکھو</text>
+<text x="125" y="625" class="sub t">نتیجہ نہ گھڑو، نہ بدل کر پیش کرو۔</text>
+<rect x="835" y="545" width="680" height="105" rx="18" class="card"/>
+<text x="875" y="590" class="ink h">8 — دوسروں کو کریڈٹ دو</text>
+<text x="875" y="625" class="sub t">مصنف، شریک اور معاون کا حق پہچانو۔</text>
+
+<rect x="85" y="670" width="680" height="105" rx="18" class="card"/>
+<text x="125" y="715" class="ink h">9 — غلطی درست کرو</text>
+<text x="125" y="750" class="sub t">حدود، ناکامی اور اصلاح واضح کرو۔</text>
+<rect x="835" y="670" width="680" height="105" rx="18" class="card"/>
+<text x="875" y="715" class="ink h">10 — علم کے فوائد بانٹو</text>
+<text x="875" y="750" class="sub t">کمزور اور کم وسائل رکھنے والوں کو نظرانداز نہ کرو۔</text>
+
+<rect x="170" y="825" width="1260" height="195" rx="26" class="tag"/>
+<text x="800" y="880" text-anchor="middle" class="ink h">D02 — اختتامی عہد</text>
+<text x="800" y="935" text-anchor="middle" class="ink t">علم کو سچائی، امانت، انصاف اور انسانی فلاح کی خدمت میں لگاؤں گا۔</text>
+<text x="800" y="975" text-anchor="middle" class="sub t">اپنی حدود پہچانوں گا، غلطی درست کروں گا، اور نقصان سے بچاؤ کی ذمہ داری قبول کروں گا۔</text>
+<text x="800" y="1070" text-anchor="middle" class="sub sm">تعلیمی بصری کارڈ — دعائیہ عبارت یا شرعی حکم کا متبادل نہیں۔</text>
+</svg>
