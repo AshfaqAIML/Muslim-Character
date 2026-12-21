@@ -11,7 +11,7 @@
 
 ## موجودہ حیثیت
 
-A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ابواب کے منظور شدہ catalogue sequence کے مطابق ابتدائی تعلیمی ڈھانچا تیار کیا گیا ہے۔ ابواب 1–10 کے اردو اداریاتی مسودے، الگ استاد کی جوابی کلیدیں اور اصل غیر تصویری SVG خاکے شامل ہیں۔
+A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ابواب کے منظور شدہ catalogue sequence کے مطابق ابتدائی تعلیمی ڈھانچا تیار کیا گیا ہے۔ ابواب 1–11 کے اردو اداریاتی مسودے، الگ استاد کی جوابی کلیدیں اور اصل غیر تصویری SVG خاکے شامل ہیں۔
 
 یہ پہلا اداریاتی مسودہ ہے، حتمی نصابی یا علمی منظوری نہیں۔ قرآن و حدیث کے آن لائن مقامات ابتدائی طور پر درج ہیں؛ منتخب مطبوعہ مصادر سے مقابلہ، اہلِ علم کی نظرِ ثانی، اردو تدوین اور تعلیمی جائزہ باقی ہیں۔
 
@@ -68,6 +68,12 @@ A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ا�
 - [Chapter 10 — اجماع، قیاس اور اسلامی فقہی استدلال](./chapters/CHAPTER-10-IJMA-QIYAS-ISLAMIC-LEGAL-REASONING.md)
 - [Chapter 10 teacher answer key](./chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
 - [Chapter 10 visual — Ijma and Qiyas](./assets/A03-CH10-IJMA-QIYAS-LEGAL-REASONING.svg)
+- [Chapter 11 — عبادت، اخلاق اور معاشرتی ذمہ داری](./chapters/CHAPTER-11-WORSHIP-ETHICS-AND-SOCIAL-RESPONSIBILITY.md)
+- [Chapter 11 teacher answer key](./chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Chapter 11 preliminary source register](./reviews/CHAPTER-11-SOURCE-REGISTER.md)
+- [Chapter 11 pending-work checklist](./reviews/CHAPTER-11-PENDING-WORK.md)
+- [Chapter 11 visual — Worship to Ethics](./assets/A03-CH11-WORSHIP-TO-ETHICS-FLOW.svg)
+- [Chapter 11 visual — Social Duties Checklist](./assets/A03-CH11-SOCIAL-DUTIES-CHECKLIST.svg)
 - [Visual asset register](./assets/README.md)
 
 ## Teaching and age adaptation
@@ -101,7 +107,7 @@ A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ا�
 
 Continue the twelve chapters in the [chapter index](./chapters/README.md) in the same order as the Master Curriculum Catalogue. Each chapter requires a full Urdu manuscript, a separate teacher-facing answer key, chapter-end references and an original non-depictive visual where it improves learning.
 
-**Next chapter:** Chapter 11 — عبادت، اخلاق اور معاشرتی ذمہ داری۔
+**Next chapter:** Chapter 12 — اسلام کو ایک مکمل طرزِ زندگی کے طور پر اپنانا۔
 
 
 ## Architecture documents (planning)
