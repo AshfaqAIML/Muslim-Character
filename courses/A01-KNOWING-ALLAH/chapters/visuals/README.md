@@ -4,12 +4,17 @@ Non-depictive educational SVG resources for the A01 core textbook.
 
 ## Chapter 04 — Allah's Beautiful Names
 
-- `CHAPTER-04-TEN-BEAUTIFUL-NAMES-POSTER.svg`
-- `CHAPTER-04-NAMES-MEANINGS-MATCHING-ACTIVITY.svg`
+- CHAPTER-04-TEN-BEAUTIFUL-NAMES-POSTER.svg
+- CHAPTER-04-NAMES-MEANINGS-MATCHING-ACTIVITY.svg
 
 ## Chapter 05 — Allah's Attributes: Knowledge, Power, Mercy and Wisdom
 
-- `CHAPTER-05-DIVINE-ATTRIBUTES-AND-HUMAN-QUALITIES-COMPARISON.svg`
-- `CHAPTER-05-ADAB-WHEN-LEARNING-ABOUT-ATTRIBUTES-DIAGRAM.svg`
+- CHAPTER-05-DIVINE-ATTRIBUTES-AND-HUMAN-QUALITIES-COMPARISON.svg
+- CHAPTER-05-ADAB-WHEN-LEARNING-ABOUT-ATTRIBUTES-DIAGRAM.svg
+
+## Chapter 06 — Signs of Allah in the Universe and Within Ourselves
+
+- CHAPTER-06-SIGNS-IN-SKY-AND-SEA-ANNOTATED-ILLUSTRATION.svg
+- CHAPTER-06-SIGNS-WITHIN-OURSELVES-BODY-MAP-ACTIVITY.svg
 
 All visuals must remain non-depictive of Allah, Prophets, angels or the unseen. They are educational diagrams only. Arabic/Urdu text and RTL layout require visual QA in supported browsers and in final DOCX/PDF rendering. Source and rights details must be entered before publication.
