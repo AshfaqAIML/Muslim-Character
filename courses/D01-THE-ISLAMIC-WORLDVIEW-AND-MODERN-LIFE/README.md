@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapters 01–07 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–08 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -49,6 +49,16 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–07 n
 - [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
 - [Two gifts, one Giver diagram](books/VOLUME-01/chapters/visuals/CHAPTER-05-TWO-GIFTS-ONE-GIVER.svg)
 - [Reason and revelation response map](books/VOLUME-01/chapters/visuals/CHAPTER-05-REASON-AND-REVELATION-RESPONSE-MAP.svg)
+
+### Chapter 08 — Islam and the Meaning of Freedom
+
+**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Freedom Types Diagram SVG and One-Week Freedom Journal SVG. Qur'anic locators 2:256, 25:43 and 45:23 remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. The chapter distinguishes freedom from unjust coercion, freedom for meaningful purpose and responsible choice, while acknowledging valuable themes in modern liberty debates. Qualified Sunni Hanafi/Ahl-e-Sunnat theological and fiqh review, printed-source collation, academic political-philosophy and legal-scope review, Urdu/Arabic proofreading, educational, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+
+- [Chapter 08 manuscript](books/VOLUME-01/chapters/CHAPTER-08-ISLAM-AND-THE-MEANING-OF-FREEDOM.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Freedom types diagram](books/VOLUME-01/chapters/visuals/CHAPTER-08-FREEDOM-TYPES-DIAGRAM.svg)
+- [One-week freedom journal](books/VOLUME-01/chapters/visuals/CHAPTER-08-ONE-WEEK-FREEDOM-JOURNAL.svg)
 
 ### Chapter 07 — Individual and Collective Responsibility
 
