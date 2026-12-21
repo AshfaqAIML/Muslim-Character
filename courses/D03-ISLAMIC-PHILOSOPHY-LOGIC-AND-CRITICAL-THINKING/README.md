@@ -6,7 +6,7 @@
 
 **Pre-drafting preparation started; no learner manuscript or teacher answer key exists.**
 
-The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapter 01 now also has a pre-drafting research and specialist-review dossier.
+The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01 and 02 now each have a pre-drafting research and specialist-review dossier.
 
 Manuscript drafting is **BLOCKED / NOT AUTHORISED** until the course's own D-06 requirement is met: qualified philosophy and kalam specialists must review the blueprint before manuscript writing. The chapter-to-volume allocation (D-03) and parts grouping (D-04) also remain curriculum-owner decisions. The Chapter 01 dossier is stored under the proposed Volume I workspace; that volume assignment remains provisional while D-03 is open.
 
@@ -21,6 +21,8 @@ No content in this workspace is represented as scholarly approved, educationally
   - [Volume II — Classical Debates and Contemporary Philosophical Questions](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (8 chapter outlines; allocation proposal)
 - [Chapter 01 — What Is Philosophy? outline](books/VOLUME-01/chapter-outlines/CHAPTER-01-OUTLINE.md)
 - [Chapter 01 pre-drafting research and review dossier](books/VOLUME-01/research-dossiers/CHAPTER-01-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
+- [Chapter 02 — The Nature of Knowledge outline](books/VOLUME-01/chapter-outlines/CHAPTER-02-OUTLINE.md)
+- [Chapter 02 pre-drafting research and review dossier](books/VOLUME-01/research-dossiers/CHAPTER-02-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
 
 ## Quick facts
 
