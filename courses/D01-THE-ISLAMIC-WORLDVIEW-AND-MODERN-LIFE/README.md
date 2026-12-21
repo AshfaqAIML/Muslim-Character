@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapters 01–04 now have expanded Urdu-first educational drafts and updated teaching packages. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapters 01–05 now have expanded Urdu-first educational drafts and updated teaching packages. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -16,7 +16,7 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–12 h
 - Core textbook: *The Islamic Worldview: Humanity, Knowledge, Society and the Meaning of Life*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 14–25 · Prerequisites: A01–A03
-- Status: **12/12 initial chapter packages committed; Chapters 01–04 expanded; all source and publication review gates remain open**
+- Status: **12/12 initial chapter packages committed; Chapters 01–05 expanded; all source and publication review gates remain open**
 
 ## Chapter production progress
 
@@ -46,13 +46,16 @@ The online Qur'anic and professional source locators were checked for discovery 
 
 ### Chapter 05 — The Relationship Between Revelation and Reason
 
-**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Two Gifts, One Giver SVG and Reason and Revelation Response Map SVG. All source entries remain UNVERIFIED. Qur'anic text is not quoted; 2:170 is a research locator requiring full-context and tafsir verification. Classical scholarship references are research leads only. Qualified Sunni Hanafi/Ahl-e-Sunnat theological review, printed-source collation, Urdu/Arabic proofreading, educational, editorial, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+**Expanded Urdu-first educational draft committed on 21 December 2026.** The learner manuscript (39,045 characters) and separate teacher answer key (15,089 characters) now explore reason as a human faculty, revelation as divine guidance, the distinction between revealed text and human interpretation, methods for examining apparent conflicts, Qur'anic calls to reflection, and careful use of Qur'an 2:170. The historical discussion recognises diversity within Muslim kalam and falsafa and within European/Christian thought, including cross-language intellectual exchange; it avoids simplistic "Islam versus the West" narratives. The treatment of Prophetic testimony is introductory and refers the detailed arguments to D03. Two accessible non-depictive SVG visuals have been redesigned, and a dedicated expanded-draft pending-work checklist has been added.
 
-- [Chapter 05 manuscript](books/VOLUME-01/chapters/CHAPTER-05-THE-RELATIONSHIP-BETWEEN-REVELATION-AND-REASON.md)
-- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
-- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+Online Qur'anic and academic locators were checked for discovery only. All final source entries remain UNVERIFIED pending printed Mushaf/translation and tafsir collation, exact classical edition checks, qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly review, historical/academic review, Urdu/Arabic proofreading, educational, safeguarding, accessibility and editorial checks. No scholarly approval or publication clearance is implied.
+
+- [Expanded learner manuscript](books/VOLUME-01/chapters/CHAPTER-05-THE-RELATIONSHIP-BETWEEN-REVELATION-AND-REASON.md)
+- [Expanded teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Expanded preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
 - [Two gifts, one Giver diagram](books/VOLUME-01/chapters/visuals/CHAPTER-05-TWO-GIFTS-ONE-GIVER.svg)
 - [Reason and revelation response map](books/VOLUME-01/chapters/visuals/CHAPTER-05-REASON-AND-REVELATION-RESPONSE-MAP.svg)
+- [Expanded-draft pending-work checklist](books/VOLUME-01/chapters/pending-work/CHAPTER-05-EXPANDED-DRAFT-PENDING-WORK.md)
 
 ### Chapter 12 — Living With an Islamic Worldview Today
 
