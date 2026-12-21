@@ -2009,3 +2009,28 @@ The package covers Tawheed as the centre, creation and the human trust, worship 
 **Next authorised work:** obtain D-03/D-04 decisions; resolve the outline duplication; complete D-06 specialist review and health-science review of the proposed case study. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. Scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain separate and open.
 
 **Status:** Pre-drafting preparation only. No scholarly, clinical or publication approval is implied.
+
+
+## D03 — Chapter 04 — Introduction to Logic
+
+**Current state (21 December 2026):** The Chapter 04 pre-drafting research and specialist-review dossier is committed. Chapters 01–03 also have pre-drafting dossiers. No learner manuscript, teacher answer key or final teaching visuals have been created. Current D03 manuscript progress remains **0/17**.
+
+**Dossier:** [Chapter 04 — Introduction to Logic pre-drafting research and review dossier](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/research-dossiers/CHAPTER-04-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md).
+
+**Specific editorial gap:** Topic 02 asks for “the famous worked examples” but does not identify any examples. Do not invent a fixed canon or select examples without the curriculum owner/editorial lead and logic reviewer documenting the selection and source.
+
+**Conceptual guardrails:** Logic evaluates inferential relationships; it does not by itself establish that premises are true. A valid deductive argument can still have false premises; a sound deductive argument is valid and has true premises. A syllogism is one important form of deductive inference, not a synonym for every argument. Do not conflate formal logic with dialectic, rhetoric, grammar or usul al-fiqh, while showing historically documented interactions among these disciplines. Historical claims about Muslim logicians and primer traditions need exact source selection and review.
+
+**Blocking decisions and evidence requirements:**
+- D-03 — curriculum owner must approve, revise or reject the proposed chapter-to-volume allocation.
+- D-04 — curriculum owner must approve, revise or reject the proposed two-part grouping.
+- D-06 — qualified philosophy/logic and kalam specialists must review the D03 blueprint and Chapter 04 treatment before manuscript writing.
+- Choose and document the examples for Topic 02 with exact source and selection rationale.
+- Confirm the approved scholarly orientation and assign named reviewers.
+- Approve Urdu terminology for mantiq, term, proposition, premise, conclusion, validity, soundness and syllogism.
+- Review the everyday media argument activity for faithful reconstruction, source/date context, privacy and neutrality.
+- Lock printed classical-text editions and any religious-source editions before quotation. All dossier entries remain UNVERIFIED research leads.
+
+**Next authorised work:** obtain D-03/D-04 decisions, appoint specialists, resolve the examples selection, and complete D-06 review. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. Scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain separate and open.
+
+**Status:** Pre-drafting preparation only. No scholarly approval or publication clearance is implied.
