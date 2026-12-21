@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapters 01–12 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapter 01 now has an expanded Urdu-first educational draft and an updated teaching package. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -16,19 +16,20 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–12 n
 - Core textbook: *The Islamic Worldview: Humanity, Knowledge, Society and the Meaning of Life*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 14–25 · Prerequisites: A01–A03
-- Status: **Planned — architecture and outlines only**
+- Status: **12/12 initial chapter packages committed; Chapter 01 expanded; all source and publication review gates remain open**
 
 ## Chapter production progress
 
 ### Chapter 01 — What Is a Worldview?
 
-**Initial five-file editorial package committed on 20 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Worldview Lens Diagram SVG and Worldview Self-Diagnosis Worksheet SVG. All source entries remain UNVERIFIED. Source collation, qualified scholarly review, educational review, Urdu proofreading, safeguarding and accessibility review remain pending. No scholarly approval or publication clearance is implied.
+**Expanded Urdu-first educational draft committed on 21 December 2026.** This replaces the initial short draft with a much more detailed treatment of the worldview concept, its core questions, related concepts, formation and influences, private self-diagnosis, and a transparent method for fair comparison. The updated package includes an expanded teacher key, expanded preliminary source register, two revised accessible SVG visuals and a dedicated pending-work checklist. Academic and religious source entries remain UNVERIFIED. Source collation, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, educational review, Urdu proofreading, safeguarding, accessibility and publication gates remain open. No scholarly approval or publication clearance is implied.
 
-- [Chapter 01 manuscript](books/VOLUME-01/chapters/CHAPTER-01-WHAT-IS-A-WORLDVIEW.md)
-- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
-- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
-- [Worldview lens diagram](books/VOLUME-01/chapters/visuals/CHAPTER-01-WORLDVIEW-LENS-DIAGRAM.svg)
-- [Self-diagnosis worksheet](books/VOLUME-01/chapters/visuals/CHAPTER-01-WORLDVIEW-SELF-DIAGNOSIS-WORKSHEET.svg)
+- [Expanded Chapter 01 learner manuscript](books/VOLUME-01/chapters/CHAPTER-01-WHAT-IS-A-WORLDVIEW.md)
+- [Expanded teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Expanded preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Worldview framework diagram](books/VOLUME-01/chapters/visuals/CHAPTER-01-WORLDVIEW-LENS-DIAGRAM.svg)
+- [Detailed self-diagnosis worksheet](books/VOLUME-01/chapters/visuals/CHAPTER-01-WORLDVIEW-SELF-DIAGNOSIS-WORKSHEET.svg)
+- [Expanded-draft pending-work checklist](books/VOLUME-01/chapters/pending-work/CHAPTER-01-EXPANDED-DRAFT-PENDING-WORK.md)
 
 ### Chapter 04 — Human Nature and Dignity
 
