@@ -2287,3 +2287,43 @@ All 32 research-register entries remain UNVERIFIED leads. No Qur'anic or Hadith 
 
 **Status:** Pre-drafting preparation only.
 
+## D03 — Chapter 12 — Al-Ghazali and Philosophical Criticism
+
+**Current state (21 December 2026):** The Chapter 12 pre-drafting research and specialist-review dossier is committed in the proposed Volume II workspace. Chapters 01–12 now have dossiers. No learner manuscript, teacher answer key or final teaching visuals have been created. D03 manuscript progress remains **0/17**. D-03 is still open, so the Volume II location is provisional.
+
+**Dossier:** [Chapter 12 — Al-Ghazali and Philosophical Criticism pre-drafting research and review dossier](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-02/research-dossiers/CHAPTER-12-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md).
+
+**Specific conceptual and editorial issues:**
+- Treat *al-Munqidh min al-dalal* as a first-person intellectual and spiritual self-narrative, not a complete chronological diary. Compare its account with independent historical evidence.
+- Do not impose a modern diagnosis on al-Ghazali's spiritual crisis or reduce the reasons for leaving Baghdad to one unproven explanation.
+- Explain the *Ihya*'s four quarters—worship, social customs, destructive traits and saving virtues—without implying that it replaces fiqh or that every report inside it is authentic.
+- Verify every Hadith selected from the *Ihya* independently under the source policy.
+- Distinguish the *Maqasid al-falasifa* as a report/exposition of philosophical teachings from endorsement; its chronological relationship to the *Tahafut* requires specialist care.
+- The *Tahafut* contains twenty discussions; al-Ghazali's strongest final classification concerns three particular doctrines. Do not imply that all twenty discussions, all philosophy or all philosophers were declared unbelief.
+- Any description of al-Ghazali's takfir judgement is a historical and theological account requiring qualified review; it must not become a classroom task to label contemporary people or groups.
+- The seventeenth discussion questions necessary causal connection. Do not reduce the argument to “causes do not exist,” “fire never burns” or “science is false.”
+- Occasionalism and secondary causality are subject to competing scholarly interpretations; mark the issue as contested and cross-reference Chapter 07.
+- In the bodily-resurrection discussion, distinguish bodily resurrection from the soul's survival and from a denial of every form of afterlife.
+- Use Ibn Rushd's *Tahafut al-tahafut* as a response text, not as a simplistic final victory. Keep his broader life and philosophy in Chapter 13.
+- Test the “al-Ghazali caused the decline of philosophy” narrative against post-Ghazali developments across regions, disciplines and centuries; do not replace one simplistic narrative with another.
+- Al-Ghazali's historical Shafi'i and Ashʿari affiliations must not be relabelled Hanafi or Barelvi.
+- Keep the twenty-discussion structure, three severe doctrines, causality, bodily resurrection and post-Ghazali legacy tied to precise primary-text passages and verified translations.
+
+**Blocking decisions and evidence requirements:**
+- D-03 — curriculum owner must approve, revise or reject the proposed chapter-to-volume allocation; Chapter 12's Volume II location is provisional.
+- D-04 — curriculum owner must approve, revise or reject the proposed two-part grouping.
+- D-06 — qualified philosophy/logic and kalam specialists must review the D03 blueprint before any manuscript writing.
+- Confirm the approved Sunni/Hanafi/Ahl-e-Sunnat orientation and appoint named specialists in al-Ghazali, kalam, Avicennian philosophy, Ibn Rushd, Islamic intellectual history, Hadith, Urdu and Arabic.
+- Select and collate exact Arabic editions and approved translations of the *Munqidh*, *Ihya*, *Maqasid*, *Tahafut* and *Tahafut al-tahafut*.
+- Verify the 20 discussions and final three-doctrine classification, the 17th and 20th discussions, and the selected Ibn Rushd response passages.
+- Confirm a safe, evidence-based debate exercise and a neutral assessment rubric; do not ask learners to issue takfir.
+- Gather post-Ghazali examples from multiple regions, periods and disciplines.
+- Keep all 32 preliminary bibliography entries UNVERIFIED until human source checks are complete.
+- Complete separate scholarly, historical, educational, Hadith, Urdu/Arabic, safeguarding, accessibility and editorial reviews.
+
+No Qur'anic or Hadith wording is quoted or selected in the dossier. No source has been marked VERIFIED, and no scholarly, educational or publication approval is implied.
+
+**Next authorised work:** obtain D-03/D-04 decisions and complete D-06 specialist review. Chapter 13 may receive a pre-drafting research and specialist-review dossier in sequence, but no learner manuscript, answer key or final visuals may be commissioned until the required gates are explicitly cleared.
+
+**Status:** Pre-drafting preparation only.
+
