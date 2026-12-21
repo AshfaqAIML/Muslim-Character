@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapters 01–10 now have expanded Urdu-first educational drafts and updated teaching packages. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapters 01–11 now have expanded Urdu-first educational drafts and updated teaching packages. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -16,7 +16,7 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–12 h
 - Core textbook: *The Islamic Worldview: Humanity, Knowledge, Society and the Meaning of Life*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 14–25 · Prerequisites: A01–A03
-- Status: **12/12 initial chapter packages committed; Chapters 01–10 expanded; all source and publication review gates remain open**
+- Status: **12/12 initial chapter packages committed; Chapters 01–11 expanded; all source and publication review gates remain open**
 
 ## Chapter production progress
 
@@ -73,19 +73,22 @@ No Qur'anic or Hadith wording is quoted. Course-level Qur'anic locators 2:30, 2:
 
 ### Chapter 11 — Identity and the Muslim Ummah
 
-**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Identity Layers Diagram SVG and Ummah Contribution Planner SVG. It follows the approved three-topic outline: (1) layered identity and the distinction between Ummah, nation, ethnicity and language; (2) civic citizenship and Ummah solidarity in the nation-state and diaspora contexts; and (3) converting concern for Ummah-scale needs into safe, practical local contribution.
+**Expanded Urdu-first educational draft committed on 21 December 2026.** The learner manuscript (43,178 characters) now treats Ummah belonging as a wide religious and ethical affiliation while distinguishing it from nationality, ethnicity, language, homeland and legal citizenship. It clarifies that “primary moral belonging” is an ethical compass, not a blanket override of civic law or a ready-made answer to every legal or fiqh question.
 
-The manuscript explains that religious belonging does not erase language, heritage or lawful civic duties. It distinguishes constructive love of homeland from blind nationalism, and global solidarity from unverified online outrage or paralysis. The practical activity asks learners to identify a need, verify information, find a local connection, plan a safe contribution and review its impact. Learners may use fictional or supervised plans and are not required to disclose private family, political or financial information.
+The three official topics remain intact: (1) layered identity, human diversity and the rejection of racial superiority; (2) citizenship and Ummah solidarity in the nation-state and diaspora contexts; and (3) matching Ummah-scale needs to learner skills through safe local contribution. The chapter handles Qur'an 49:13 with full-context safeguards, treats Farewell Sermon material as reports requiring source-by-source research rather than reproducing a popular composite wording, and distinguishes contextual academic studies from universal claims about Muslims.
 
-No Qur'anic or Hadith wording is quoted. Qur'anic locators 49:13, 3:103, 4:135, 8:46, 9:71 and 49:10 remain UNVERIFIED research leads. Hadith source areas concerning brotherhood and mutual support require exact collection, book/chapter, edition-specific numbering, wording, grading and commentary. Popular Farewell Sermon formulations are not quoted or treated as verified verbatim Prophetic wording; their individual reports require specialist Hadith research. Classical works and contemporary research are directions only, not verified citations.
+The expanded teacher key is 14,062 characters; the preliminary source and verification register is 18,297 characters; and the dedicated expanded-draft pending-work checklist is 11,163 characters. Online locators were checked for Qur'an 49:13, selected Sahih al-Bukhari/Sahih Muslim reports, research on Farewell Sermon transmission, Cambridge/Oxford scholarship on Islam, nationalism and Indian Muslim identity, Michelle Byng's study of second-generation Muslim Americans, Ayhan Kaya's accepted 14 December 2026 article on Muslim-origin youth in Europe, and the UN Universal Declaration of Human Rights. Abstract-only and early-version limits are recorded. Online discovery is not printed-source collation; all religious source entries remain UNVERIFIED.
 
-Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly review, printed-source collation, specialist Hadith verification, legal/citizenship scope review, academic review of nationalism and diaspora, Urdu/Arabic proofreading, educational, safeguarding, editorial and accessibility checks remain pending. No scholarly approval, legal advice or publication clearance is implied.
+Two redesigned, original, non-depictive SVG visuals are included: the Belonging Without Erasing Difference diagram and the From Concern to Contribution planner. Their title, description and ARIA metadata are present; browser and print rendering inspection remains pending.
 
-- [Chapter 11 manuscript](books/VOLUME-01/chapters/CHAPTER-11-IDENTITY-AND-THE-MUSLIM-UMMAH.md)
-- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
-- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
-- [Identity layers diagram](books/VOLUME-01/chapters/visuals/CHAPTER-11-IDENTITY-LAYERS-DIAGRAM.svg)
-- [Ummah contribution planner](books/VOLUME-01/chapters/visuals/CHAPTER-11-UMMAH-CONTRIBUTION-PLANNER.svg)
+Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly review, Qur'an and Hadith collation, specialist review of Farewell Sermon reports, local legal review where needed, academic, Urdu/Arabic, educational, safeguarding, inclusion, accessibility and editorial checks remain open. This is an expanded first editorial draft, not a fatwa, legal opinion, scholarly approval or publication clearance.
+
+- [Expanded learner manuscript](books/VOLUME-01/chapters/CHAPTER-11-IDENTITY-AND-THE-MUSLIM-UMMAH.md)
+- [Expanded teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Expanded preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Belonging without erasing difference diagram](books/VOLUME-01/chapters/visuals/CHAPTER-11-IDENTITY-LAYERS-DIAGRAM.svg)
+- [From concern to contribution planner](books/VOLUME-01/chapters/visuals/CHAPTER-11-UMMAH-CONTRIBUTION-PLANNER.svg)
+- [Expanded-draft pending-work checklist](books/VOLUME-01/chapters/pending-work/CHAPTER-11-EXPANDED-DRAFT-PENDING-WORK.md)
 
 ### Chapter 10 — Modernity and Changing Social Values
 
