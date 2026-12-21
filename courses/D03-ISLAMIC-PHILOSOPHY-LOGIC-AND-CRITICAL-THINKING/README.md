@@ -6,7 +6,7 @@
 
 **All 17 chapters are authorised for sequential working-draft production; specialist review and approval remain separate gates.**
 
-The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have pre-drafting research and specialist-review dossiers. Chapter 01 has a learner-manuscript working draft and preliminary source register. This owner-directed authorisation now extends working-draft production to **all 17 chapters**, in syllabus order.
+The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have research and specialist-review dossiers. Chapters 01 and 02 now have Urdu-first learner working drafts; Chapter 02 also has a preliminary source register, instructor answer key and two original educational SVG visuals. All remaining chapters remain authorised for sequential drafting.
 
 ### Course-wide drafting authorisation
 
@@ -14,7 +14,7 @@ The project owner has authorised the preparation of working drafts for **Chapter
 
 This authorisation removes the production block only. It does **not** mean that the course blueprint or any chapter has passed specialist review, and it does not grant scholarly approval, educational approval, doctrinal authority, clearance for unsupervised teaching or publication permission. D-06 review by qualified philosophy and kalam specialists remains required before scholarly/educational approval or publication. Educational, editorial, safeguarding, Urdu/Arabic and accessibility reviews remain separate.
 
-Chapter 01 remains an **unreviewed working draft**. The same draft-only status applies to every chapter produced under this authorisation. Religious interpretation, historical framing, terminology and philosophical/theological claims remain subject to qualified review and correction. Qur'an and Hadith passages must not be quoted unless the exact wording, translation, context and edition have been verified and registered.
+Chapters 01 and 02 are **unreviewed working drafts**. The same draft-only status applies to every chapter produced under this authorisation. Religious interpretation, historical framing, terminology and philosophical/theological claims remain subject to qualified review and correction. Qur'an and Hadith passages must not be quoted unless the exact wording, translation, context and edition have been verified and registered.
 
 Chapter 02's outline contains a duplicated topic entry/numbering issue. This is an editorial issue to log and reconcile against the outline; it is not a course-wide drafting block. Do not reproduce duplicated material in the manuscript merely because it appears twice in the planning file. Record any proposed correction transparently for editorial confirmation.
 
@@ -42,6 +42,12 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - [Chapter 01 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
 - [Chapter 02 — The Nature of Knowledge outline](books/VOLUME-01/chapter-outlines/CHAPTER-02-OUTLINE.md)
 - [Chapter 02 pre-drafting research and review dossier](books/VOLUME-01/research-dossiers/CHAPTER-02-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
+- [Chapter 02 — The Nature of Knowledge learner working draft](books/VOLUME-01/chapters/CHAPTER-02-THE-NATURE-OF-KNOWLEDGE.md)
+- [Chapter 02 instructor answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Chapter 02 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Chapter 02 — production package README](books/VOLUME-01/chapters/CHAPTER-02-README.md)
+- [Chapter 02 — epistemology map](books/VOLUME-01/chapters/visuals/CHAPTER-02-EPISTEMOLOGY-MAP.svg)
+- [Chapter 02 — claim-to-source worksheet](books/VOLUME-01/chapters/visuals/CHAPTER-02-CLAIM-TO-SOURCE-WORKSHEET.svg)
 - [Chapter 03 — Reason, Revelation and Experience outline](books/VOLUME-01/chapter-outlines/CHAPTER-03-OUTLINE.md)
 - [Chapter 03 pre-drafting research and review dossier](books/VOLUME-01/research-dossiers/CHAPTER-03-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
 - [Chapter 04 — Introduction to Logic outline](books/VOLUME-01/chapter-outlines/CHAPTER-04-OUTLINE.md)
@@ -73,11 +79,12 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - Planned volumes: 2 · Planned chapters: 17
 - Target age: 17+ · Prerequisites: A02, D01 and D02
 - Primary language: Urdu (Arabic for verified revealed texts; English supplementary)
-- Learner manuscripts: **1 working draft / 17 authorised** (16 remain to be drafted)
-- Preliminary source registers: **1**
-- Teacher answer keys: **0**
+- Learner manuscripts: **2 working drafts / 17 authorised** (15 remain to be drafted)
+- Preliminary source registers: **2**
+- Teacher answer keys: **1**
+- Chapter 02 educational SVG visuals: **2**
 - Approved manuscripts: **0**
-- Current stage: **All 17 chapters authorised for sequential drafting; D-03, D-04 and D-06 remain open as structural/review gates**
+- Current stage: **2/17 working drafts prepared; all 17 authorised for sequential drafting. D-03, D-04 and D-06 remain open as structural/review gates**
 
 ## Chapter commissioning sequence
 
