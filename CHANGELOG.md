@@ -382,3 +382,16 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - All Qur'anic references remain research locators; no unverified Qur'anic or Hadith wording, numbering or grading is presented as authenticated. Chapter 07 distinguishes general good conduct from prescribed worship and does not allow good intention to justify impermissible means.
 - A01 core textbook progress: **7/10 initial editorial manuscripts**. The separate YE-01 child edition remains 12/12 and is tracked independently.
 - All new source leads remain **UNVERIFIED**. Printed-source collation, qualified Aqeedah/fiqh and subject-matter review, educational, Urdu/Arabic, safeguarding, accessibility and editorial gates remain open. No scholarly approval, fatwa or publication clearance is implied.
+
+
+## 21 December 2026 — A01 Chapter 08 initial editorial package
+
+- Added the Urdu-first learner manuscript for **A01 — Chapter 08: Mercy, Gratitude, Hope and Love of Allah**, aligned with the controlling outline.
+- Added a separate teacher answer key, preliminary source register and chapter-specific pending-work checklist.
+- Added two original non-depictive SVG learning resources: the Heart-to-Actions Diagram and the Gratitude Wheel Activity Sheet.
+- The manuscript follows the three outline topics: receiving Allah's mercy (including repentance and the research lead concerning mercy preceding anger); gratitude and hope (heart, speech and action; hope in Allah's promise; avoiding despair); and loving Allah (obedience, du'a, remembrance and loving what Allah loves).
+- The practical application asks learners to list five blessings and one act of thankfulness for each. A one-week gratitude practice is also included.
+- No Qur'anic or Hadith wording, Hadith number or grading is presented as verified. The famous mercy report remains a research lead until checked against a selected edition and qualified commentary. Repentance is not used to bypass restitution or the rights of others.
+- Updated the A01 course README and chapter, assessment, review and visual indexes; refreshed the courses directory, central course-status ledger and architecture tracker.
+- A01 core textbook progress: **8/10 initial editorial manuscripts**. The separate YE-01 child edition remains 12/12 and is tracked independently.
+- All new source leads remain **UNVERIFIED**. Printed-source collation, qualified Aqeedah/fiqh/Hadith review, educational, Urdu/Arabic, safeguarding, accessibility and editorial gates remain open. No scholarly approval, fatwa or publication clearance is implied.
