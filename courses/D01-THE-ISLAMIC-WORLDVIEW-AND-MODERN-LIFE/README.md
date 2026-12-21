@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapters 01–04 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–05 now have initial five-file editorial packages. These are drafts only; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -39,6 +39,16 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–04 n
 - [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
 - [Human dimensions diagram](books/VOLUME-01/chapters/visuals/CHAPTER-04-HUMAN-DIMENSIONS-DIAGRAM.svg)
 - [Dignity implications checklist](books/VOLUME-01/chapters/visuals/CHAPTER-04-DIGNITY-IMPLICATIONS-CHECKLIST.svg)
+
+### Chapter 05 — The Relationship Between Revelation and Reason
+
+**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Two Gifts, One Giver SVG and Reason and Revelation Response Map SVG. All source entries remain UNVERIFIED. Qur'anic text is not quoted; 2:170 is a research locator requiring full-context and tafsir verification. Classical scholarship references are research leads only. Qualified Sunni Hanafi/Ahl-e-Sunnat theological review, printed-source collation, Urdu/Arabic proofreading, educational, editorial, safeguarding and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+
+- [Chapter 05 manuscript](books/VOLUME-01/chapters/CHAPTER-05-THE-RELATIONSHIP-BETWEEN-REVELATION-AND-REASON.md)
+- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Two gifts, one Giver diagram](books/VOLUME-01/chapters/visuals/CHAPTER-05-TWO-GIFTS-ONE-GIVER.svg)
+- [Reason and revelation response map](books/VOLUME-01/chapters/visuals/CHAPTER-05-REASON-AND-REVELATION-RESPONSE-MAP.svg)
 
 ## How to write a chapter here
 
