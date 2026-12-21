@@ -395,3 +395,15 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Updated the A01 course README and chapter, assessment, review and visual indexes; refreshed the courses directory, central course-status ledger and architecture tracker.
 - A01 core textbook progress: **8/10 initial editorial manuscripts**. The separate YE-01 child edition remains 12/12 and is tracked independently.
 - All new source leads remain **UNVERIFIED**. Printed-source collation, qualified Aqeedah/fiqh/Hadith review, educational, Urdu/Arabic, safeguarding, accessibility and editorial gates remain open. No scholarly approval, fatwa or publication clearance is implied.
+
+
+## 21 December 2026 — A01 Chapter 09 initial editorial package
+
+- Added the Urdu-first learner manuscript for **A01 — Chapter 09: Trust in Allah and Human Responsibility** (اللہ تعالیٰ پر توکل اور انسانی ذمہ داری), aligned with the controlling outline.
+- Added a separate teacher answer key, preliminary source register and chapter-specific pending-work checklist.
+- Added two original non-depictive SVG learning resources: **My Effort and Allah's Decree** and **From Worry to Action to Trust**.
+- The manuscript covers the meaning of tawakkul, effort and trust together, du'a after taking appropriate means, patience with outcomes, human responsibility, and turning worry into a small practical step. It includes a seven-day study-and-du'a activity.
+- The bird-provision narration and the popular “tie your camel” wording are kept as distinct hadith research leads. No unverified wording, number, narrator or grading is quoted. The chapter does not promise that effort guarantees a preferred outcome or treat failure as proof of weak faith.
+- Updated the A01 course README and chapter, assessment, review and visual indexes; refreshed the course directory, central course-status ledger and architecture tracker.
+- A01 core textbook progress: **9/10 initial editorial manuscripts**. The separate YE-01 child edition remains **12/12** and is tracked independently.
+- All new source leads remain **UNVERIFIED**. Printed-source collation, exact hadith takhrij, qualified Hanafi-Maturidi/Ahl-e-Sunnat Aqeedah and fiqh review, educational, Urdu/Arabic, safeguarding, accessibility and editorial gates remain open. No scholarly approval, fatwa or publication clearance is implied.
