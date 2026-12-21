@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 880" role="img" aria-labelledby="title desc">
+  <title id="title">عبادت سے اخلاق اور معاشرتی ذمہ داری تک</title>
+  <desc id="desc">ایک تعلیمی flow diagram: نماز، روزہ اور زکوٰۃ جیسی عبادات سے تربیتی توجہ، پھر سچائی، ضبط نفس، انصاف اور امانت، اور اس کے نتیجے میں خاندان، پڑوسیوں اور معاملات میں ذمہ دارانہ عمل۔ یہ نقشہ کسی فرد کی عبادت کی قبولیت کا فیصلہ نہیں کرتا۔</desc>
+  <defs>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="1300" height="880" rx="28" fill="#f5f7fb"/>
+  <rect x="32" y="32" width="1236" height="816" rx="24" fill="#ffffff" stroke="#d9dfeb" stroke-width="3"/>
+  <text x="650" y="95" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="42" fill="#18243b" direction="rtl">عبادت سے اخلاق اور معاشرتی ذمہ داری تک</text>
+  <text x="650" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#526078">Worship → Character → Social Responsibility</text>
+  <g font-family="Noto Naskh Arabic, Arial, sans-serif" text-anchor="middle">
+    <rect x="120" y="190" width="1060" height="145" rx="22" fill="#eef3fb" stroke="#b5c5e0" stroke-width="3"/>
+    <text x="650" y="238" font-size="32" fill="#243e69" direction="rtl">عبادات</text>
+    <rect x="205" y="260" width="245" height="54" rx="12" fill="#ffffff" stroke="#c6d2e5"/>
+    <rect x="528" y="260" width="245" height="54" rx="12" fill="#ffffff" stroke="#c6d2e5"/>
+    <rect x="851" y="260" width="245" height="54" rx="12" fill="#ffffff" stroke="#c6d2e5"/>
+    <text x="328" y="296" font-size="23" fill="#243e69" direction="rtl">نماز</text>
+    <text x="650" y="296" font-size="23" fill="#243e69" direction="rtl">روزہ</text>
+    <text x="974" y="296" font-size="23" fill="#243e69" direction="rtl">زکوٰۃ</text>
+    <path d="M650 335 V385" fill="none" stroke="#64748b" stroke-width="5" marker-end="url(#arr)"/>
+    <rect x="230" y="395" width="840" height="112" rx="22" fill="#fff7e9" stroke="#e7d2a6" stroke-width="3"/>
+    <text x="650" y="440" font-size="31" fill="#76551e" direction="rtl">تربیتی اثرات</text>
+    <text x="650" y="480" font-size="23" fill="#947242" direction="rtl">یادِ الٰہی • تقویٰ • ضبطِ نفس • جواب دہی</text>
+    <path d="M650 507 V556" fill="none" stroke="#64748b" stroke-width="5" marker-end="url(#arr)"/>
+    <rect x="120" y="568" width="1060" height="116" rx="22" fill="#eef6f2" stroke="#a9c9b9" stroke-width="3"/>
+    <text x="650" y="615" font-size="31" fill="#174b38" direction="rtl">کردار اور اخلاق</text>
+    <text x="650" y="657" font-size="23" fill="#42675a" direction="rtl">سچائی • انصاف • امانت • نرمی • حق کی ادائیگی</text>
+    <path d="M650 684 V728" fill="none" stroke="#64748b" stroke-width="5" marker-end="url(#arr)"/>
+    <rect x="120" y="740" width="1060" height="70" rx="20" fill="#18243b"/>
+    <text x="650" y="785" font-size="27" fill="#ffffff" direction="rtl">گھر، پڑوس، کام اور معاشرے میں ذمہ دارانہ عمل</text>
+  </g>
+  <text x="650" y="832" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="16" fill="#526078" direction="rtl">یہ تعلیمی خاکہ ہے؛ عبادت کی قبولیت کا فیصلہ نہیں۔</text>
+</svg>
