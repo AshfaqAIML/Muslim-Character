@@ -57,7 +57,7 @@
 
 ## Social-science and academic review — OPEN
 
-- [ ] Verify NCERT Class XII Psychology Chapter 7, “Social Influence and Group Processes,” Reprint 2026–27, including exact page and section details.
+- [ ] Verify NCERT Class XII Psychology Chapter 7, “Social Influence and Group Processes,” including exact page and section details; resolve the discrepancy between parsed front matter indicating Reprint 2026–27 and the page 128 image footer marked Reprint 2025–26.
 - [ ] Review the National Academies source on group processes and social loafing; verify bibliographic metadata and actual claim scope.
 - [ ] Review the UK Government crowd-behaviour report as an additional source; do not transfer its crowd context uncritically to classroom groups.
 - [ ] Select peer-reviewed or established academic sources on collective action and free-riding.
