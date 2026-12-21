@@ -14,9 +14,9 @@
 
 | جزو | موجودہ حالت | اگلا لازمی مرحلہ |
 |---|---|---|
-| اردو learner manuscript | توسیع شدہ ابتدائی مسودہ committed؛ تقریباً 39,000 حروف اور 470 سے زائد سطور | علمی، تاریخی، دینی، لسانی اور تعلیمی جائزہ |
-| Teacher answer key | 20 model answers؛ learner کے 20 سوالات کے ساتھ ایک بہ ایک مطابقت | استاد اور assessment specialist کی جانچ |
-| Source register | 19 bibliographic leads؛ تمام UNVERIFIED | اصل اشاعت/متن، صفحات اور claim-to-source collation |
+| اردو learner manuscript | توسیع شدہ ابتدائی مسودہ committed؛ 40,380 حروف اور 480 سطور | علمی، تاریخی، دینی، لسانی اور تعلیمی جائزہ |
+| Teacher answer key | 20 model answers؛ 15,389 حروف اور 175 سطور؛ learner کے 20 سوالات کے ساتھ ایک بہ ایک مطابقت | استاد اور assessment specialist کی جانچ |
+| Source register | 19 bibliographic leads؛ 12,043 حروف اور 89 سطور؛ تمام UNVERIFIED | اصل اشاعت/متن، صفحات اور claim-to-source collation |
 | Visual 1 | SVG XML-valid؛ 1400 px پر render اور بصری معائنہ مکمل | browser/platform، RTL، contrast اور screen-reader جانچ |
 | Visual 2 | SVG XML-valid؛ 1400 px پر render اور بصری معائنہ مکمل | browser/platform، RTL، contrast اور screen-reader جانچ |
 | Individual chapter outline | پیداوار کی حالت درج؛ Topic 02/03 duplication نوٹ کیا گیا | نصاب کے مالک سے مطلوبہ Topic 03 کی تصدیق |
