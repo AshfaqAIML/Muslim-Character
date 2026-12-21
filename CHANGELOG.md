@@ -1,3 +1,16 @@
+## 21 December 2026 — D01 Chapter 06: Knowledge, Truth and Moral Responsibility
+
+- Expanded the Urdu-first learner manuscript while preserving the approved three-topic scope: knowledge as trust; today's information ecosystem; and the responsible knowledge habit.
+- Expanded the treatment of Qur'anic research locators 96:1–5, 68:1 and 82:10–12; added 49:6, 4:135 and 17:36 as further verification/justice locators. No Qur'anic or Hadith wording is quoted; all final religious sources remain UNVERIFIED.
+- Distinguished knowledge from information, attention economics from a universal explanation of platforms, post-truth from the claim that objective truth no longer exists, and expert consensus from popularity or disciplinary infallibility.
+- Marked "tribe-truth" as a chapter-created teaching label, not a formal religious or established technical category; distinguished misinformation from deliberate disinformation without inferring intent casually.
+- Expanded expertise, consensus, honest uncertainty, epistemic injustice, source evaluation, citation, privacy, correction of errors and the "I don't know" principle.
+- Expanded the teacher answer key and preliminary source register; added an expanded-draft pending-work checklist and redesigned two accessible, non-depictive SVG visuals.
+- Checked online locators for Qur'an 96:1–5, 68:1 and 49:6, plus contemporary research on epistemology, testimony, social epistemology, the attention market, post-truth, UNESCO media and information literacy, WHO infodemic guidance and the UK House of Commons Library source-evaluation briefing dated 5 May 2026. These are locator/research checks only; all final source entries remain UNVERIFIED pending exact source collation and qualified review.
+- Updated the D01 README, Chapter 06 outline, central course directory and changelog. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review, academic/media-literacy review, Urdu/Arabic proofreading, educational, safeguarding, privacy, accessibility and publication gates remain open. This is an expanded educational first draft, not scholarly approval or publication clearance.
+
+---
+
 ## 21 December 2026 — D01 Chapter 05: The Relationship Between Revelation and Reason
 
 - Expanded the Urdu-first learner manuscript while preserving the approved three-topic structure: two gifts, one Giver; complementary roles of reason and revelation; and the accusation that religion is against reason.
