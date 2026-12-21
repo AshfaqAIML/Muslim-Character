@@ -22,4 +22,8 @@ Non-depictive educational SVG resources for the A01 core textbook.
 - CHAPTER-08-HEART-TO-ACTIONS-DIAGRAM.svg
 - CHAPTER-08-GRATITUDE-WHEEL-ACTIVITY-SHEET.svg
 
+## Chapter 09 — Trust in Allah and Human Responsibility
+- CHAPTER-09-MY-EFFORT-AND-ALLAHS-DECREE.svg
+- CHAPTER-09-WORRY-TO-ACTION-TO-TRUST.svg
+
 All visuals must remain non-depictive of Allah, Prophets, angels or the unseen. They are educational diagrams only. Arabic/Urdu text and RTL layout require visual QA in supported browsers and in final DOCX/PDF rendering. Source and rights details must be entered before publication.
