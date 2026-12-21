@@ -2,7 +2,7 @@
 <title id="title">کیمرہ اوبسکیورا: روشنی اور الٹی تصویر</title>
 <desc id="desc">تعلیمی خاکہ جس میں روشن منظر سے آنے والی دو شعاعیں تاریک ڈبے کے باریک سوراخ پر ایک دوسرے کو عبور کرکے مخالف پردے پر الٹی تصویر بناتی ہیں۔ نیچے محفوظ تجربے کے مراحل اور سورج کی طرف آلہ نہ کرنے کی تنبیہ ہے۔</desc>
 <defs>
-  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#d68a32"/></marker>
+  <marker id="arrowOrange" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#d68a32"/></marker><marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#66b8cf"/></marker>
   <style>
     .urdu{font-family:"Noto Sans Arabic","Noto Naskh Arabic",sans-serif}
     .latin{font-family:Arial,sans-serif}
@@ -36,7 +36,7 @@
 <circle cx="307" cy="417" r="5" fill="#fff" stroke="#173b46" stroke-width="2"/>
 <rect x="996" y="265" width="16" height="268" fill="#f5eed8" stroke="#b3a57c" stroke-width="2"/>
 
-<path d="M222 310 L307 417 L995 505" fill="none" stroke="#d68a32" stroke-width="5" marker-end="url(#arrow)"/>
+<path d="M222 310 L307 417 L995 505" fill="none" stroke="#d68a32" stroke-width="5" marker-end="url(#arrowOrange)"/>
 <path d="M222 532 L307 417 L995 295" fill="none" stroke="#66b8cf" stroke-width="5" marker-end="url(#arrow)"/>
 <path d="M222 310 L307 417" stroke="#f3c47a" stroke-width="2" stroke-dasharray="7 7"/>
 <path d="M222 532 L307 417" stroke="#b0e1ed" stroke-width="2" stroke-dasharray="7 7"/>
@@ -46,10 +46,10 @@
 <path d="M949 460 L963 475 L977 460" fill="none" stroke="#f4e7b8" stroke-width="3"/>
 <text x="656" y="295" text-anchor="middle" class="urdu" font-size="21" fill="#e4ece8">تاریک ڈبے کے اندر</text>
 <text x="656" y="322" text-anchor="middle" class="latin" font-size="16" fill="#b9c9c5">Inside the dark chamber</text>
-<text x="307" y="226" text-anchor="middle" class="urdu label">باریک سوراخ</text>
-<text x="307" y="250" text-anchor="middle" class="latin small">Pinhole aperture</text>
-<text x="1004" y="226" text-anchor="middle" class="urdu label">پردہ</text>
-<text x="1004" y="248" text-anchor="middle" class="latin small">Screen</text>
+<text x="307" y="212" text-anchor="middle" class="urdu label">باریک سوراخ</text>
+<text x="307" y="236" text-anchor="middle" class="latin small">Pinhole aperture</text>
+<text x="1004" y="212" text-anchor="middle" class="urdu label">پردہ</text>
+<text x="1004" y="236" text-anchor="middle" class="latin small">Screen</text>
 <text x="660" y="590" text-anchor="middle" class="urdu" font-size="22" font-weight="700" fill="#173b46">شعاعیں سوراخ پر ایک دوسرے کو عبور کرتی ہیں</text>
 <text x="660" y="619" text-anchor="middle" class="latin sub">Top of the scene appears low; bottom appears high</text>
 
