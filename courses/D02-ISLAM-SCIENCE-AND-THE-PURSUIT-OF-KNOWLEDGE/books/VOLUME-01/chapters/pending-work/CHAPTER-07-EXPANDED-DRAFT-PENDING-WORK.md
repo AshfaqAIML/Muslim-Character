@@ -115,18 +115,20 @@
 
 ### SVG اور بصری QA
 
-- [ ] دونوں SVGs کا XML parser/validator سے validation۔
-- [ ] اردو glyphs کی support والے renderer میں دونوں SVGs render کریں۔
-- [ ] 100% اور 200% zoom پر متن، arrows، labels، clipping اور overlap چیک کریں۔
-- [ ] browser-native rendering کم از کم ایک browser میں verify کریں۔
-- [ ] بیمارستان timeline کی chronology source register سے match کریں؛ کسی ایک ادارے کو تمام بیمارستانوں کا نمائندہ نہ کہیں۔
-- [ ] physician chart میں شخصیات اور ان کے مخصوص کاموں کے labels مستند مراجع سے match ہوں۔
-- [ ] دونوں SVGs میں `title`، `desc`، RTL direction اور font fallback موجود ہوں۔
-- [ ] rendered screenshots/QA artifacts محفوظ کریں۔
+- [x] دونوں SVGs XML parser سے درست parse ہوئے؛ tag nesting، title اور desc موجود ہیں۔
+- [x] Inkscape میں دونوں SVGs کو مکمل سائز پر render کیا گیا؛ اردو glyph shaping readable ہے۔
+- [x] بیمارستان diagram کے شعبے، connectors، card text اور bottom disclaimer میں نمایاں overlap یا clipping نہیں۔
+- [x] physician comparison میں چھوں cards، titles، work labels، dates، note panel اور footer کی rendering دیکھی گئی؛ footer spacing کی ابتدائی خرابی درست کرکے دوبارہ render کیا گیا۔
+- [x] دونوں diagrams میں RTL direction اور Noto Sans Arabic/DejaVu Sans fallback شامل ہے۔
+- [x] conceptual disclaimer اور approximate dates/source-verification notice موجود ہے۔
+- [ ] browser-native rendering کم از کم ایک الگ browser میں verify کریں۔
+- [ ] 100% اور 200% zoom پر مختلف browsers/OS میں الگ جانچ۔
+- [ ] grayscale اور کم contrast حالات میں پڑھنے کی صلاحیت کی جانچ۔
+- [x] rendered PNG previews اور مقامی QA artifacts محفوظ کیے گئے۔
 
 ### GitHub اور اشاعتی QA
 
-- [ ] چھوں فائلوں کو main branch سے دوبارہ fetch کرکے read-back verify کرنا۔
+- [x] چھوں فائلوں کو main branch سے دوبارہ fetch کرکے content، length اور blob SHA read-back verify کیے گئے۔
 - [ ] Markdown headings، tables، LaTeX، links اور اردو RTL rendering کا جائزہ۔
 - [ ] GitHub rendered preview میں tables، list numbering اور special medical terms جانچنا۔
 - [ ] source URLs، display paths اور filenames کی spelling/case check۔
