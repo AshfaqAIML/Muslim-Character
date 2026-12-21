@@ -44,3 +44,8 @@ Separate teacher answer keys and assessment materials for the A01 core textbook.
 ## Chapter 09
 
 - [Teacher answer key](CHAPTER-09-ANSWER-KEY.md) — sample answers, tawakkul teaching guidance and safeguarding-aware assessment rubric.
+
+
+## Chapter 10
+
+- [Teacher answer key](CHAPTER-10-ANSWER-KEY.md) — sample answers, Ihsan teaching guidance, source-literacy and safeguarding-aware assessment rubric.
