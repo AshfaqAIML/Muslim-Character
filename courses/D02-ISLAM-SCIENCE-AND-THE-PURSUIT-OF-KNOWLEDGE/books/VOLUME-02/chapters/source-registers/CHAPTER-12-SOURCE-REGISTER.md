@@ -76,3 +76,55 @@
 - [ ] SVG رسائی، contrast اور alt text کی جانچ
 
 **حتمی حیثیت:** UNVERIFIED — source collation and specialist review pending.
+
+
+
+## Expanded research leads and source metadata
+
+The sources below were discovered or inspected during the expanded-draft pass. Their relevance and bibliographic details have been recorded to guide verification. They do not make the chapter's individual claims verified. **All entries remain UNVERIFIED** until an editor selects the exact edition, checks the relevant passage and records a page or manuscript reference.
+
+| ID | Claim area | Additional source lead | Verification task | Status |
+|---|---|---|---|---|
+| D02-12-S16 | Scientific method as a plural and historically changing set of practices | Stanford Encyclopedia of Philosophy, “Scientific Method,” first published 13 Nov 2015, substantive revision 8 Aug 2026 | Verify current entry sections on observation, experiment, induction, deduction, method pluralism and historical change; record author, access date and exact passages | UNVERIFIED |
+| D02-12-S17 | Aristotle's logic, demonstrative science and empirical observation | Stanford Encyclopedia of Philosophy, “Aristotle,” substantive revision 25 Aug 2020; “Aristotle's Logic,” section on demonstrations | Compare the Posterior Analytics with Aristotle's empirical work; avoid the false contrast that Greek science was only deduction | UNVERIFIED |
+| D02-12-S18 | Francis Bacon and the early modern development of induction | Stanford Encyclopedia of Philosophy, “Francis Bacon” | Verify claims about Novum Organum (1620), methodical observation, induction, the Idols and criticisms of Bacon's method | UNVERIFIED |
+| D02-12-S19 | Ibn al-Haytham's induction, experiment (iʿtibār) and mathematical reasoning | *Complete Dictionary of Scientific Biography*, “Ibn al-Haytham,” online copy at Encyclopedia.com (2008 copyright notice); relevant bibliography to A. I. Sabra and Matthias Schramm | Inspect the exact DSB entry and verify the text it cites, including Fatih MS 3212, fol. 4a; identify author and edition | UNVERIFIED |
+| D02-12-S20 | Experimental study of light and the camera obscura | Dominique Raynaud, *A Critical Edition of Ibn al-Haytham's On the Shape of the Eclipse*, Springer, 2016, DOI 10.1007/978-3-319-47991-0 | Verify the Arabic text, English translation and commentary; avoid describing the treatise as a modern controlled protocol without qualification | UNVERIFIED |
+| D02-12-S21 | Al-Biruni's independent method for estimating Earth's radius | David Pingree, “BĪRŪNĪ, ABŪ RAYḤĀN iv. Geography,” *Encyclopaedia Iranica*, vol. IV, fasc. 3, pp. 279–281; published 15 Dec 1989, updated 26 Apr 2013 | Check references to *Taḥdīd*, *Tafhīm* and *al-Qānūn al-Masʿūdī*; record exact editions, pages, units and Nandana observation context | UNVERIFIED |
+| D02-12-S22 | Reassessment of claimed accuracy in al-Biruni's Earth measurement | “Biruni's Method of Measuring the Earth,” *Geodesy and Cartography* (2019), online article | Verify authors, volume/issue/pages, method reconstruction, instrument assumptions and the article's error analysis; note that the current popular accuracy claim may be overstated | UNVERIFIED |
+| D02-12-S23 | Medieval Islamic ijāzah as authorization and transmission record | Devin J. Stewart, “EJĀZA,” *Encyclopaedia Iranica*, vol. VIII, fasc. 3, pp. 273–275; published 15 Dec 1998, updated 24 Apr 2013 | Verify the historical types of certificate, their chronological development and manuscript-margin examples; distinguish authorization from journal review | UNVERIFIED |
+| D02-12-S24 | Munāẓarah and āدāb al-baḥth as a discipline of disputation | Abdessamad Belhaj, “Ādāb al-baḥth wa-al-munāẓara: The Neglected Art of Disputation in Later Medieval Islam,” *Arabic Sciences and Philosophy* 26(2), 2016, pp. 150–171, DOI 10.1017/S0957423916000059 | Inspect the full article, Shams al-Din al-Samarqandi's role, chronology and the scope of the later medieval discipline | UNVERIFIED |
+| D02-12-S25 | Genealogy of munāẓarah in early Islamic legal debate | Youcef L. Soufi, “The Emergence of Pious Critique: A Genealogy of Munāẓara,” in *The Rise of Critical Islam: 10th–13th Century Legal Debate*, Oxford University Press, 2023, pp. 51–76, DOI 10.1093/oso/9780197685006.003.0003 | Verify the book's account of early usages, legal disputation and the development of formal debate practices | UNVERIFIED |
+| D02-12-S26 | Historical development of scientific peer review | Noah Moxham and Aileen Fyfe, “The Royal Society and the Prehistory of Peer Review, 1665–1965,” *The Historical Journal* 61(4), 2018, pp. 863–889, DOI 10.1017/S0018246X17000334 | Inspect the full accepted or published article; verify the distinction between early editorial consultation, later refereeing and modern peer review terminology | UNVERIFIED |
+| D02-12-S27 | Launch and editorial history of *Philosophical Transactions* | A History of Scientific Journals, University of St Andrews, “History of Philosophical Transactions”; Royal Society journal history resources | Verify Oldenburg's role in 1665, early contents, editorial ownership and the gradual formalisation of refereeing | UNVERIFIED |
+| D02-12-S28 | Al-Biruni's work on density and physical measurement | S. M. Razaullah Ansari, “On the Physical Researches of Al-Biruni,” *Indian Journal of History of Science* 10(2), 1975, pp. 198–217; supplementary overview “Discoveries in Islamic Countries,” hydrostatic balance discussion | Inspect the article and relevant primary text; verify the design of the balance, materials, units and numerical claims | UNVERIFIED |
+
+## Links for the expanded research leads
+
+- Stanford Encyclopedia of Philosophy, “Scientific Method,” substantive revision 8 August 2026: https://plato.stanford.edu/entries/scientific-method/
+- Stanford Encyclopedia of Philosophy, “Aristotle”: https://plato.stanford.edu/entries/aristotle/
+- Stanford Encyclopedia of Philosophy, “Aristotle's Logic”: https://plato.stanford.edu/entries/aristotle-logic/
+- Stanford Encyclopedia of Philosophy, “Francis Bacon”: https://plato.stanford.edu/entries/francis-bacon/
+- *Complete Dictionary of Scientific Biography*, “Ibn al-Haytham,” online copy: https://mathshistory.st-andrews.ac.uk/DSB/Al-Haytham.pdf
+- Dominique Raynaud, *A Critical Edition of Ibn al-Haytham's On the Shape of the Eclipse* (2016): https://doi.org/10.1007/978-3-319-47991-0
+- David Pingree, “BĪRŪNĪ, ABŪ RAYḤĀN iv. Geography,” *Encyclopaedia Iranica*: https://www.iranicaonline.org/articles/biruni-abu-rayhan-index/biruni-abu-rayhan-iv/
+- “Biruni's Method of Measuring the Earth,” *Geodesy and Cartography* (2019): https://geocartography.ru/en/scientific_article/2019_7_57-64
+- Devin J. Stewart, “EJĀZA,” *Encyclopaedia Iranica*: https://www.iranicaonline.org/articles/ejaza/
+- Abdessamad Belhaj, “Ādāb al-baḥth wa-al-munāẓara,” *Arabic Sciences and Philosophy* (2016): https://doi.org/10.1017/S0957423916000059
+- Youcef L. Soufi, “The Emergence of Pious Critique: A Genealogy of Munāẓara” (2023): https://doi.org/10.1093/oso/9780197685006.003.0003
+- Noah Moxham and Aileen Fyfe, “The Royal Society and the Prehistory of Peer Review, 1665–1965” (2018): https://doi.org/10.1017/S0018246X17000334
+- University of St Andrews, “History of Philosophical Transactions”: https://arts.st-andrews.ac.uk/philosophicaltransactions/brief-history-of-phil-trans/
+- S. M. Razaullah Ansari, “On the Physical Researches of Al-Biruni” (1975): bibliographic lead; obtain the journal issue and inspect its pages.
+
+## Updated claims requiring particular care
+
+| Claim | Why caution is required | What must be checked |
+|---|---|---|
+| “Ibn al-Haytham invented the scientific method.” | It converts a historically significant set of contributions into an absolute sole-inventor claim. | Identify his documented method in particular texts and distinguish it from later scientific institutions and practices. |
+| “Al-Biruni measured the Earth with modern accuracy.” | Modern reassessment questions some popular claims; ancient units and reconstructed instrument parameters create uncertainty. | Check original text, unit conversion and current specialist reconstruction. |
+| “Ijāzah was peer review.” | Ijāzah primarily concerns authorization, transmission and scholarly credentials in particular contexts. | Compare the purpose, participants, document and institutional setting with a modern journal review. |
+| “Munāẓarah was peer review.” | Disputation is a practice of structured argument between parties; its setting and goals differ from editorial evaluation. | Distinguish debate, public disputation, manuscript critique and journal publication processes. |
+| “Peer review began fully formed in 1665.” | Early journal editorial practices differed from modern systematic review; refereeing evolved over centuries. | Use Moxham and Fyfe's historical account and Royal Society archival chronology. |
+| “The scientific method has one universal sequence.” | Modern philosophy of science recognises diversity across disciplines and questions the idea of a single fixed method. | Compare the methodological needs of astronomy, mathematics, clinical medicine, geology and laboratory sciences. |
+
+**Verification state:** All existing and newly added source entries remain UNVERIFIED. The web research is an expanded set of leads, not a completed primary-source or scholarly review.
