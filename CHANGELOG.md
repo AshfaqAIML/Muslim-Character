@@ -371,3 +371,14 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Updated the A01 course README and chapter, assessment, review and visual indexes; updated the course directory, course-status tracker and progress dashboard.
 - Chapter 04 remains an initial editorial draft. All source leads are **UNVERIFIED**; qualified Hanafi-Maturidi/Ahl-e-Sunnat Aqeedah review, educational review, Urdu proofreading, accessibility review and publication gates remain open.
 - A01 core textbook progress: **4/10**. The separate YE-01 child edition remains 12/12 and is tracked independently.
+
+
+## 21 December 2026 — A01 Chapters 05–07 initial editorial packages
+
+- Added Urdu-first learner manuscripts, separate teacher answer keys, preliminary source registers and chapter-specific pending-work checklists for A01 Chapters 05, 06 and 07.
+- Added six original, non-depictive SVG learning resources: the Chapter 05 divine-attributes comparison and learning-adab diagram; the Chapter 06 sky-and-sea observation visual and body-map activity; and the Chapter 07 creation-to-purpose flow diagram and amanah/responsibility visual.
+- Updated the A01 course README, chapter, assessment, review and visual indexes; refreshed the course directory, central course-status ledger and architecture tracker.
+- Chapter 05 covers knowledge, power, mercy and wisdom; Chapter 06 covers signs in the universe and within ourselves; Chapter 07 covers worship, intention, amanah, khalifah/responsibility, life before death and the Hereafter, and consistent good deeds.
+- All Qur'anic references remain research locators; no unverified Qur'anic or Hadith wording, numbering or grading is presented as authenticated. Chapter 07 distinguishes general good conduct from prescribed worship and does not allow good intention to justify impermissible means.
+- A01 core textbook progress: **7/10 initial editorial manuscripts**. The separate YE-01 child edition remains 12/12 and is tracked independently.
+- All new source leads remain **UNVERIFIED**. Printed-source collation, qualified Aqeedah/fiqh and subject-matter review, educational, Urdu/Arabic, safeguarding, accessibility and editorial gates remain open. No scholarly approval, fatwa or publication clearance is implied.
