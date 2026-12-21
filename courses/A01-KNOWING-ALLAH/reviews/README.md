@@ -41,3 +41,9 @@ Preliminary chapter-level source registers and review records. All source leads 
 
 - [Preliminary source register](CHAPTER-07-SOURCE-REGISTER.md) — Qur'anic locators, Aqeedah and fiqh checks; all remain UNVERIFIED.
 - [Pending-work checklist](CHAPTER-07-PENDING-WORK.md) — specialist, source, educational, safeguarding and editorial review actions.
+
+
+## Chapter 08
+
+- [Preliminary source register](CHAPTER-08-SOURCE-REGISTER.md) — Qur'anic locators, Hadith research areas and Aqeedah/fiqh checks; all remain UNVERIFIED.
+- [Pending-work checklist](CHAPTER-08-PENDING-WORK.md) — specialist, source, educational, safeguarding and editorial review actions.
