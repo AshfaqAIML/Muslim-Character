@@ -10,6 +10,10 @@
 **Date:** 21 December 2026  
 **Status:** Pre-drafting research and specialist-review dossier only. This is not a learner manuscript, teacher answer key, approved source register, religious ruling, scholarly opinion or publication-ready material.
 
+## Drafting authorisation reconciliation — 21 December 2026
+
+The current D03 course README records the project owner's authorisation to prepare working drafts for **all 17 chapters in syllabus order**. This course-wide decision supersedes any earlier statement in this research dossier that D-06, D-03 or D-04 blocks manuscript drafting. D-03 (proposed volume allocation) and D-04 (proposed parts grouping) remain open curriculum-owner decisions, but do not block working drafts. D-06 specialist review remains mandatory before scholarly/educational approval or publication; it is not a precondition for preparing a clearly labelled working draft. No review, approval, source verification or publication clearance is implied by this authorisation. Chapter-specific source and evidence limitations recorded below still apply.
+
 ---
 
 ## 1. Why this dossier exists
@@ -22,7 +26,7 @@ The chapter's most important editorial risk is presenting the philosophers as ei
 
 A second risk is to read modern Sunni, Hanafi, Ashʿari, Maturidi or South Asian Ahl-e-Sunnat/Barelvi labels backwards into the ninth- and tenth-century lives of these philosophers. The programme's proposed Sunni, Hanafi and traditional South Asian Ahl-e-Sunnat/Barelvi orientation is a governance framework for the educational project; it does not establish the school identity of each historical thinker, nor does it authorise the attribution of later doctrinal categories to them. Any normative assessment must be made explicit, sourced and reviewed by qualified specialists.
 
-This dossier is confined to pre-drafting research and specialist questions. It does not clear the D03 manuscript gate. D-06 still requires qualified philosophy/logic and kalam specialists to review the course blueprint before manuscript writing. D-03 (chapter-to-volume allocation) and D-04 (the proposed two-part grouping) remain curriculum-owner decisions. The Volume II path is a working location only.
+This dossier is confined to pre-drafting research and specialist questions. It does not clear the D03 manuscript gate. D-06 still requires qualified philosophy/logic and kalam specialists to review the course blueprint before scholarly/educational approval or publication. D-03 (chapter-to-volume allocation) and D-04 (the proposed two-part grouping) remain curriculum-owner decisions. The Volume II path is a working location only.
 
 ## 2. Controlling curriculum
 
@@ -436,7 +440,7 @@ Any final visual must be original or properly licensed, non-depictive of Allah, 
 
 - **D-03:** The proposed chapter-to-volume allocation remains a curriculum-owner decision. Chapter 11 is stored in the proposed Volume II path for repository continuity only.
 - **D-04:** The proposed two-part grouping remains a curriculum-owner decision.
-- **D-06:** Qualified philosophy/logic and kalam specialists must review the D03 blueprint before any manuscript writing. This chapter-specific dossier does not satisfy that requirement.
+- **D-06:** Qualified philosophy/logic and kalam specialists must review the D03 blueprint before scholarly/educational approval or publication. This chapter-specific dossier does not satisfy that requirement.
 - **Scholarly orientation:** The proposed Sunni, Hanafi and traditional South Asian Ahl-e-Sunnat/Barelvi working orientation needs explicit advisory-board ratification. Do not imply that this has happened.
 - **Edition lock:** Select exact Arabic primary-text editions and approved translations; identify publisher, editor, date, volume and pages/sections. No page number or edition is to be guessed.
 - **Qur'an/Hadith lock:** Lock the approved Mushaf, Urdu translation and Hadith editions before religious quotation. Chapter-specific selections must pass the central verification workflow.
@@ -482,7 +486,7 @@ Reviewer names, qualifications, institutional affiliations and approval dates mu
 
 Chapter 11 has a research plan and preliminary academic source leads for all its required subtopics. The dossier identifies the principal historical and conceptual contributions of al-Kindi, al-Farabi and Ibn Sina, outlines later reception, records boundary rules for Chapters 06, 08, 10, 12, 13 and 14, and lists issues requiring specialist decisions.
 
-**All 32 research-register entries remain UNVERIFIED.** No printed primary edition has been collated for this dossier, and no Qur'anic or Hadith wording has been selected or quoted. No qualified reviewer has approved this chapter. D-03, D-04 and D-06 remain open. Chapter 11's Volume II location remains provisional. No learner manuscript, teacher answer key or final visual has been created.
+**All 32 research-register entries remain UNVERIFIED.** No printed primary edition has been collated for this dossier, and no Qur'anic or Hadith wording has been selected or quoted. No qualified reviewer has approved this chapter. D-03, D-04 and D-06 remain open. Chapter 11's Volume II location remains provisional. At the date of this research dossier, no learner manuscript, teacher answer key or final visual had been created. The current course-wide authorisation now permits their working-draft production.
 
 **Current D03 progress after this dossier:** 11 of 17 chapters have pre-drafting research/review dossiers; learner manuscripts remain 0 of 17.
 
