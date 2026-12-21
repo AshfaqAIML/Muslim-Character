@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">مشاہدے سے شواہد تک</title><desc id="desc">تعلیمی خاکہ: سوال، مشاہدہ، پیمائش، ڈیٹا، تنقیدی جائزہ اور محتاط نتیجہ؛ ہر مرحلے کے ساتھ حدود اور غیر یقینی کو درج کرنا ضروری ہے۔</desc>
+<defs><style>
+.t{font-family:Arial,'Noto Sans Arabic',sans-serif;fill:#172033}.h{font-size:34px;font-weight:700}.sub{font-size:19px;fill:#475569}.box{fill:#f8fafc;stroke:#334155;stroke-width:2.5;rx:18}.step{font-size:25px;font-weight:700}.small{font-size:18px}.arrow{stroke:#475569;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6" fill="#475569"/></marker></defs>
+<rect width="1200" height="760" fill="#ffffff"/>
+<text x="600" y="58" text-anchor="middle" class="t h">مشاہدے سے شواہد تک</text><text x="600" y="94" text-anchor="middle" class="t sub">ہر قدم پر سوال، طریقہ، ڈیٹا اور حدود واضح رکھیں</text>
+<rect x="60" y="150" width="320" height="150" class="box"/><text x="220" y="195" text-anchor="middle" class="t step">سوال متعین کریں</text><text x="220" y="235" text-anchor="middle" class="t small">دعویٰ کیا ہے؟</text><text x="220" y="265" text-anchor="middle" class="t small">کیا جانچنا ممکن ہے؟</text>
+<rect x="440" y="150" width="320" height="150" class="box"/><text x="600" y="195" text-anchor="middle" class="t step">مشاہدہ درج کریں</text><text x="600" y="235" text-anchor="middle" class="t small">دیکھا کیا؟ تشریح الگ رکھیں</text><text x="600" y="265" text-anchor="middle" class="t small">وقت، حالات، اصل نوٹس</text>
+<rect x="820" y="150" width="320" height="150" class="box"/><text x="980" y="195" text-anchor="middle" class="t step">پیمائش کریں</text><text x="980" y="235" text-anchor="middle" class="t small">آلہ، اکائی، نمونہ</text><text x="980" y="265" text-anchor="middle" class="t small">درستگی اور غیر یقینی</text>
+<path d="M380 225H430M760 225H810" class="arrow" marker-end="url(#a)"/>
+<rect x="820" y="410" width="320" height="150" class="box"/><text x="980" y="455" text-anchor="middle" class="t step">ڈیٹا کا تجزیہ</text><text x="980" y="495" text-anchor="middle" class="t small">متبادل توضیحات</text><text x="980" y="525" text-anchor="middle" class="t small">نمونہ، bias، حدود</text>
+<rect x="440" y="410" width="320" height="150" class="box"/><text x="600" y="455" text-anchor="middle" class="t step">آزادانہ جانچ</text><text x="600" y="495" text-anchor="middle" class="t small">ساتھی کی تنقید</text><text x="600" y="525" text-anchor="middle" class="t small">تکرار اور تصدیق</text>
+<rect x="60" y="410" width="320" height="150" class="box"/><text x="220" y="455" text-anchor="middle" class="t step">محتاط نتیجہ</text><text x="220" y="495" text-anchor="middle" class="t small">تائید، عدم تائید یا</text><text x="220" y="525" text-anchor="middle" class="t small">ناکافی شواہد</text>
+<path d="M980 300V400M820 485H770M440 485H390" class="arrow" marker-end="url(#a)"/>
+<rect x="170" y="630" width="860" height="78" rx="16" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/><text x="600" y="677" text-anchor="middle" class="t step">خام ڈیٹا محفوظ رکھیں • غیر یقینی بتائیں • غلطی ہو تو اصلاح کریں</text>
+</svg>
