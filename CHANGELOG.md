@@ -407,3 +407,15 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Updated the A01 course README and chapter, assessment, review and visual indexes; refreshed the course directory, central course-status ledger and architecture tracker.
 - A01 core textbook progress: **9/10 initial editorial manuscripts**. The separate YE-01 child edition remains **12/12** and is tracked independently.
 - All new source leads remain **UNVERIFIED**. Printed-source collation, exact hadith takhrij, qualified Hanafi-Maturidi/Ahl-e-Sunnat Aqeedah and fiqh review, educational, Urdu/Arabic, safeguarding, accessibility and editorial gates remain open. No scholarly approval, fatwa or publication clearance is implied.
+
+
+## 21 December 2026 — A01 Chapter 10 and first-draft sequence completed
+
+- Added the Urdu-first learner manuscript for **A01 — Chapter 10: Living With Awareness of Allah** (اللہ تعالیٰ کی نگرانی کے شعور کے ساتھ زندگی گزارنا), aligned with the controlling outline.
+- Added a separate teacher answer key, preliminary source register and chapter-specific pending-work checklist.
+- Added two original non-depictive SVG learning resources: the **A01 Ten-Chapter Course Map** and **Seven-Day Awareness Plan**.
+- The manuscript covers the Jibril/Ihsan teaching theme, honesty when alone, selected morning/evening remembrance, pausing before actions, a one-line nightly review, a course recap, one habit to continue and the transition to A02 — Foundations of Iman.
+- No unverified Qur'anic or Hadith wording, Hadith number, grading, adhkar count or devotional virtue is presented as authenticated. Hadith of Jibril and selected morning/evening adhkar remain source-verification tasks.
+- Updated the A01 course README and chapter, assessment, review and visual indexes; refreshed the course directory, central course-status ledger and architecture tracker.
+- A01 core textbook first-draft progress: **10/10 initial editorial manuscripts**. The separate YE-01 child edition remains **12/12** and is tracked independently.
+- All new source leads remain **UNVERIFIED**. Printed-source collation, Hadith takhrij, adhkar authentication, qualified Hanafi-Maturidi/Ahl-e-Sunnat Aqeedah review, educational, Urdu/Arabic, safeguarding, accessibility, editorial and final production gates remain open. No scholarly approval, fatwa or publication clearance is implied.
