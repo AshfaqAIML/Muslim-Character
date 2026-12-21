@@ -79,3 +79,54 @@
 - [ ] SVG title, desc, contrast اور screen-reader جانچ
 
 **حتمی حیثیت:** UNVERIFIED — source collation and specialist review pending.
+
+
+
+## Expanded research leads consulted for the updated manuscript
+
+The following institutional pages and research publications were consulted to update the manuscript. They support particular scientific or institutional statements, but the claims below remain **UNVERIFIED** until the exact passage, scope and final edition/page have been checked by the editor and relevant specialist.
+
+| ID | Claim area | Research lead and bibliographic details | Verification still required | Status |
+|---|---|---|---|---|
+| D02-13-S17 | CMB, early-universe evidence and cosmological parameters | NASA Science, “Big Bang and the Evolution of the Universe,” Physics of the Cosmos; NASA overview pages on the Universe | Verify the specific CMB epoch (~380,000 years), redshift/expansion and inflation wording; distinguish standard model parameters from open questions | UNVERIFIED |
+| D02-13-S18 | Big Bang model, its meaning and the limits of what is directly observed | NASA, “Webb Telescope & The Big Bang — Q&A” | Confirm the explanation that the Big Bang is not an explosion at a central point and that the directly observed CMB comes from a later epoch | UNVERIFIED |
+| D02-13-S19 | Webb observations of very early galaxies and claims that the Big Bang was disproved | NASA, “Webb Science: Galaxies Through Time” | Verify current NASA interpretation and exact wording; distinguish challenges to models of early galaxy formation from rejection of the broader Big Bang framework | UNVERIFIED |
+| D02-13-S20 | Scientific evidence for biological evolution and its place in biology | National Academies of Sciences, Engineering, and Medicine, “Evolution Resources” | Check the Academies' current statement on evidence and scientific consensus; compare the evidence categories with the chapter's simplified Urdu summary | UNVERIFIED |
+| D02-13-S21 | Evolution, scientific theory and teaching boundaries | National Academy of Sciences, *Teaching About Evolution and the Nature of Science* (1998), especially Appendix C and relevant scientific background chapters | Record the exact section and pages; use it as a foundational education source, not as the only or newest biological review | UNVERIFIED |
+| D02-13-S22 | Range of Muslim theological positions on Darwinian evolution | Nidhal Guessoum, “Islamic Theological Views on Darwinian Evolution,” *Oxford Research Encyclopedia of Religion*, published 9 May 2016, DOI 10.1093/acrefore/9780199340378.013.36 | Inspect full article and references; do not treat its typology as exhaustive, a fatwa or a statement of Sunni consensus | UNVERIFIED |
+| D02-13-S23 | Human evolution and the question of religious disbelief in a contemporary Muslim theological debate | Shoaib Ahmed Malik and Elvira Kulieva, “Does Belief in Human Evolution Entail Kufr (Disbelief)? Evaluating the Concerns of a Muslim Theologian,” *Zygon* 55(3) (2020), pp. 638–662, DOI 10.1111/zygo.12620 | Read full argument and its critique of Nuh Ha Mim Keller's arguments; represent it as one academic debate, not a binding religious judgment | UNVERIFIED |
+| D02-13-S24 | Current competing theories of consciousness | Liad Mudrik, Melanie Boly, Stanislas Dehaene, Stephen M. Fleming, Victor Lamme, Anil Seth and Lucia Melloni, “Unpacking the Complexities of Consciousness: Theories and Reflections,” *Neuroscience & Biobehavioral Reviews* 170 (March 2025), article 106053, DOI 10.1016/j.neubiorev.2025.106053 | Inspect the full open-access review; verify the five theories compared and the authors' assessment of continuing disagreement and conceptual differences | UNVERIFIED |
+| D02-13-S25 | 2025 adversarial comparison of two leading consciousness theories | “Adversarial Testing of Global Neuronal Workspace and Integrated Information Theories of Consciousness,” *Nature* 642 (2025), pp. 133–142, DOI 10.1038/s41586-025-08888-1 | Inspect the full article, design, preregistration, results and limitations; explain that neither theory was fully confirmed and that the study did not settle consciousness or metaphysics | UNVERIFIED |
+| D02-13-S26 | Current OIC scientific cooperation and capacity-building programmes | COMSTECH, “COMSTECH in Brief” and official programme/fellowship listings | Check current mandate, programme dates, member-state scope and whether any named fellowship is open; do not promise eligibility or availability | UNVERIFIED |
+| D02-13-S27 | Islamic World Academy of Sciences' institutional role | Islamic World Academy of Sciences, “What is IAS?” | Verify its present advisory, learned-society and scientific-discussion roles from official sources; distinguish those roles from direct university-based laboratory research | UNVERIFIED |
+| D02-13-S28 | KAUST's present research areas and graduate research role | King Abdullah University of Science and Technology, “Research Areas” and official university overview | Confirm current centres, divisions, degree level and research themes at the time any application guidance is published | UNVERIFIED |
+
+### URLs for the expanded research leads
+
+- NASA, “Big Bang and the Evolution of the Universe”: https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/
+- NASA, “Webb Telescope & The Big Bang — Q&A”: https://science.nasa.gov/mission/webb/big-bang-q-and-a/
+- NASA, “Webb Science: Galaxies Through Time”: https://science.nasa.gov/mission/webb/science-overview/science-explainers/webb-science-galaxies-through-time/
+- National Academies, “Evolution Resources”: https://www.nationalacademies.org/evolution-resources
+- National Academy of Sciences, *Teaching About Evolution and the Nature of Science* (1998): https://www.nationalacademies.org/read/5787
+- Nidhal Guessoum, “Islamic Theological Views on Darwinian Evolution”: https://doi.org/10.1093/acrefore/9780199340378.013.36
+- Shoaib Ahmed Malik and Elvira Kulieva, “Does Belief in Human Evolution Entail Kufr?”: https://doi.org/10.1111/zygo.12620
+- Liad Mudrik et al., “Unpacking the Complexities of Consciousness: Theories and Reflections” (2025): https://doi.org/10.1016/j.neubiorev.2025.106053
+- “Adversarial Testing of Global Neuronal Workspace and Integrated Information Theories of Consciousness” (2025): https://doi.org/10.1038/s41586-025-08888-1
+- COMSTECH, “COMSTECH in Brief”: https://comstech.org/comstech-in-brief/
+- Islamic World Academy of Sciences, “What is IAS?”: https://www.iasworld.org/about-us
+- KAUST, “Research Areas”: https://www.kaust.edu.sa/en/research/areas
+
+## Additional editorial safeguards
+
+1. NASA's cosmology pages explain a physical model and observational evidence; do not use them as a source for or against a metaphysical Creator claim.
+2. A scientific theory is not an untested guess; do not confuse the ordinary-language use of “theory” with its scientific meaning.
+3. Keep evolution and abiogenesis distinct. An open question about life's first origin does not erase the body of evidence for biological evolution.
+4. Separate population-level evolutionary change, speciation, common ancestry and human evolution; do not collapse them into one proposition.
+5. The Islamic evolution literature contains a range of scholarly positions. Do not infer a universal Muslim, Sunni, Hanafi or Ahl-e-Sunnat ruling from one academic article.
+6. Do not use the term kufr for any person or group. The chapter is not a fatwa and cannot replace qualified Sunni Hanafi/Ahl-e-Sunnat scholarship.
+7. Neuroscientific correlations and theories of consciousness concern empirical research questions; they do not provide a direct measurement of ruh.
+8. The 2025 consciousness studies compare specific scientific theories; they do not prove or disprove the soul, the afterlife or a metaphysical theory of mind.
+9. Institutional websites establish stated mandates and programme descriptions, not independent proof of research quality or outcomes.
+10. Re-check all programme information and application dates before including any time-sensitive opportunity.
+
+**Verification state:** D02-13-S01 through D02-13-S28 remain UNVERIFIED. The current web research adds updated leads but does not complete source collation, religious review or publication approval.
