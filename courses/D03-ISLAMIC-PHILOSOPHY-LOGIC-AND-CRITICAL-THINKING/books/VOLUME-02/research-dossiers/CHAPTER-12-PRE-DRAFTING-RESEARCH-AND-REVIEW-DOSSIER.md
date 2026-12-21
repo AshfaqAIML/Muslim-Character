@@ -10,6 +10,10 @@
 **Date:** 21 December 2026  
 **Status:** Pre-drafting research and specialist-review dossier only. This is not a learner manuscript, teacher answer key, approved source register, religious ruling, scholarly opinion or publication-ready material.
 
+## Drafting authorisation reconciliation — 21 December 2026
+
+The current D03 course README records the project owner's authorisation to prepare working drafts for **all 17 chapters in syllabus order**. This course-wide decision supersedes any earlier statement in this research dossier that D-06, D-03 or D-04 blocks manuscript drafting. D-03 (proposed volume allocation) and D-04 (proposed parts grouping) remain open curriculum-owner decisions, but do not block working drafts. D-06 specialist review remains mandatory before scholarly/educational approval or publication; it is not a precondition for preparing a clearly labelled working draft. No review, approval, source verification or publication clearance is implied by this authorisation. Chapter-specific source and evidence limitations recorded below still apply.
+
 ---
 
 ## 1. Why this dossier exists
@@ -28,7 +32,7 @@ A third danger is to treat Ibn Rushd's reply as a simple final victory for eithe
 
 The programme's proposed Sunni, Hanafi and traditional South Asian Ahl-e-Sunnat/Barelvi orientation is a governance framework that still requires advisory-board ratification. Al-Ghazali is historically associated with Shafi'i jurisprudence and Ashʿari theology and with a Sufi intellectual and devotional path. He must not be retroactively described as Hanafi or Barelvi to fit the programme's current working orientation. Any normative comparison needs qualified review.
 
-This dossier is limited to pre-drafting research and specialist questions. It does not clear the D03 manuscript gate. D-06 still requires qualified philosophy/logic and kalam specialists to review the course blueprint before manuscript writing. D-03 (chapter-to-volume allocation) and D-04 (the proposed two-part grouping) remain curriculum-owner decisions. The Volume II path is a working location only.
+This dossier is limited to pre-drafting research and specialist questions. It does not clear the D03 manuscript gate. D-06 still requires qualified philosophy/logic and kalam specialists to review the course blueprint before scholarly/educational approval or publication. D-03 (chapter-to-volume allocation) and D-04 (the proposed two-part grouping) remain curriculum-owner decisions. The Volume II path is a working location only.
 
 ## 2. Controlling curriculum
 
@@ -554,7 +558,7 @@ Reviewer names, qualifications, affiliations and approval dates must be provided
 
 Chapter 12 now has a pre-drafting research and specialist-review plan covering al-Ghazali's life and intellectual self-narrative, the integrative structure of the *Ihya*, his study and exposition of philosophy, the method and structure of the *Tahafut*, the causality and bodily-resurrection debates, Ibn Rushd's response, and the historiography of post-Ghazali philosophy.
 
-**All 32 research-register entries remain UNVERIFIED.** The printed Arabic primary texts and translations have not been collated for this dossier. No Qur'anic or Hadith wording has been selected or quoted. No qualified reviewer has approved this chapter. D-03, D-04 and D-06 remain open. Chapter 12's Volume II location remains provisional. No learner manuscript, teacher answer key or final visual has been created.
+**All 32 research-register entries remain UNVERIFIED.** The printed Arabic primary texts and translations have not been collated for this dossier. No Qur'anic or Hadith wording has been selected or quoted. No qualified reviewer has approved this chapter. D-03, D-04 and D-06 remain open. Chapter 12's Volume II location remains provisional. At the date of this research dossier, no learner manuscript, teacher answer key or final visual had been created. The current course-wide authorisation now permits their working-draft production.
 
 **Current D03 progress after this dossier:** 12 of 17 chapters have pre-drafting research/review dossiers; learner manuscripts remain 0 of 17.
 
