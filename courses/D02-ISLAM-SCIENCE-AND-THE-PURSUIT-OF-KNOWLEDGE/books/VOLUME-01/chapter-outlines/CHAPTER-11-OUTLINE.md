@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 11
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Expanded Draft — Review Pending
 
-**Status: Initial five-file editorial package committed — 21 December 2026.** The Urdu-first learner manuscript, teacher answer key, preliminary source register and two original SVG visuals are committed. All source entries remain UNVERIFIED; specialist, scholarly, educational and editorial review gates remain open.
+**Status: Expanded Urdu-first draft package updated — 21 December 2026.** The expanded learner manuscript, teacher answer key, preliminary source register, pending-work tracker and two original SVG visuals are committed. All source entries remain UNVERIFIED; primary-text collation and scholarly, educational, Urdu editorial, accessibility and publication review gates remain open.
 
 ## Chapter Purpose
 
@@ -89,8 +89,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Initial Urdu-first draft committed; review pending
-- Source collation: Preliminary register created; all entries UNVERIFIED
+- Full manuscript: Expanded Urdu-first draft committed; primary-source verification and review pending
+- Source collation: Expanded claim-level register updated; all entries UNVERIFIED pending critical editions and page-level checks
 - Scholarly review: Pending (history of translation, science, manuscripts and qualified Sunni Hanafi/Ahl-e-Sunnat review)
 - Educational review: Pending
 - Editorial review: Pending
