@@ -1,35 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">دعویٰ جانچنے کا طریقہ</title>
-<desc id="desc">اردو سوالی کارڈ جو مذہب اور سائنس سے متعلق مقبول دعوے کو جانچنے کے پانچ مراحل بتاتا ہے: اصل دعویٰ، ماخذ، شواہد، سیاق اور نتیجے کی حدود۔</desc>
-<rect width="1200" height="760" rx="28" fill="#f8f6f1"/>
-<text x="600" y="75" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="39" fill="#173b35">دعویٰ جانچنے کا طریقہ</text>
-<text x="600" y="120" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="22" fill="#52645d">مذہب اور سائنس کے بارے میں ہر مقبول بات کو سوالات سے پرکھیں</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">دعویٰ جانچنے کے پانچ مراحل</title>
+<desc id="desc">اردو رہنما چارٹ کسی مذہبی، سائنسی یا تاریخی دعوے کو واضح کرنے، اصل ماخذ تلاش کرنے، شواہد جانچنے، سیاق سمجھنے اور نتیجے کی حد مقرر کرنے کے پانچ مراحل دکھاتا ہے۔</desc>
+<defs>
+  <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbfaf7"/><stop offset="1" stop-color="#edf1ed"/></linearGradient>
+  <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#1d3029" flood-opacity=".09"/></filter>
+</defs>
+<rect width="1440" height="900" rx="34" fill="url(#bg2)"/>
+<text x="720" y="82" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="45" font-weight="700" fill="#183d35">کسی دعوے کو جانچنے کے پانچ مراحل</text>
+<text x="720" y="130" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="23" fill="#586a62">مذہبی، سائنسی اور تاریخی بات کو اس کے مناسب ماخذ سے پرکھیں</text>
+<g filter="url(#sh)">
+  <rect x="145" y="180" width="1150" height="108" rx="23" fill="#ffffff" stroke="#6b927f" stroke-width="3"/>
+  <rect x="145" y="315" width="1150" height="108" rx="23" fill="#ffffff" stroke="#8981ab" stroke-width="3"/>
+  <rect x="145" y="450" width="1150" height="108" rx="23" fill="#ffffff" stroke="#b18a5d" stroke-width="3"/>
+  <rect x="145" y="585" width="1150" height="108" rx="23" fill="#ffffff" stroke="#6f96a5" stroke-width="3"/>
+  <rect x="145" y="720" width="1150" height="108" rx="23" fill="#e7f0e9" stroke="#557e6b" stroke-width="3"/>
+</g>
 <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif">
-<g>
-<rect x="95" y="165" width="1010" height="82" rx="16" fill="#ffffff" stroke="#729183" stroke-width="3"/>
-<circle cx="155" cy="206" r="27" fill="#173b35"/><text x="155" y="216" text-anchor="middle" font-size="25" fill="#ffffff">۱</text>
-<text x="220" y="202" font-size="27" fill="#173b35">اصل دعویٰ کیا ہے؟</text><text x="220" y="232" font-size="19" fill="#52645d">الفاظ، مفہوم اور دعوے کی حد واضح کریں۔</text>
+  <circle cx="220" cy="234" r=" thirty" fill="#173f35"/>
 </g>
-<g>
-<rect x="95" y="270" width="1010" height="82" rx="16" fill="#ffffff" stroke="#8981ad" stroke-width="3"/>
-<circle cx="155" cy="311" r="27" fill="#454064"/><text x="155" y="321" text-anchor="middle" font-size="25" fill="#ffffff">۲</text>
-<text x="220" y="307" font-size="27" fill="#343052">اصل ماخذ کہاں ہے؟</text><text x="220" y="337" font-size="19" fill="#5b5676">تحقیق، دستاویز، متن یا معتبر حوالہ تلاش کریں۔</text>
+<g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif">
+  <circle cx="220" cy="234" r="32" fill="#173f35"/><text x="220" y="245" text-anchor="middle" font-size="27" fill="#ffffff">۱</text>
+  <text x="295" y="225" font-size="31" font-weight="700" fill="#1e4a3d">دعویٰ واضح کریں</text>
+  <text x="295" y="264" font-size="22" fill="#586f64">اصل بات کو مختصر، مخصوص اور قابلِ جانچ الفاظ میں لکھیں۔</text>
+
+  <circle cx="220" cy="369" r="32" fill="#48416e"/><text x="220" y="380" text-anchor="middle" font-size="27" fill="#ffffff">۲</text>
+  <text x="295" y="360" font-size="31" font-weight="700" fill="#48416e">اصل ماخذ تلاش کریں</text>
+  <text x="295" y="399" font-size="22" fill="#686182">کتاب، آیت، روایت، تحقیق، رپورٹ یا اصل دستاویز کی شناخت کریں۔</text>
+
+  <circle cx="220" cy="504" r="32" fill="#76532f"/><text x="220" y="515" text-anchor="middle" font-size="27" fill="#ffffff">۳</text>
+  <text x="295" y="495" font-size="31" font-weight="700" fill="#76532f">شواہد اور طریقۂ کار جانچیں</text>
+  <text x="295" y="534" font-size="22" fill="#806b53">ماخذ کی صحت، ڈیٹا، پیمائش، دلیل اور تحقیق کی حدود دیکھیں۔</text>
+
+  <circle cx="220" cy="639" r="32" fill="#315e70"/><text x="220" y="650" text-anchor="middle" font-size="27" fill="#ffffff">۴</text>
+  <text x="295" y="630" font-size="31" font-weight="700" fill="#315e70">سیاق سمجھیں</text>
+  <text x="295" y="669" font-size="22" fill="#5b7480">عبارت، واقعہ یا نتیجہ اس کے پس منظر اور مکمل معلومات کے ساتھ پڑھیں۔</text>
+
+  <circle cx="220" cy="774" r="32" fill="#173f35"/><text x="220" y="785" text-anchor="middle" font-size="27" fill="#ffffff">۵</text>
+  <text x="295" y="765" font-size="31" font-weight="700" fill="#173f35">نتیجے کی حد مقرر کریں</text>
+  <text x="295" y="804" font-size="22" fill="#49675a">صرف اتنا کہیں جتنا شواہد ثابت کرتے ہیں؛ غیر یقینی واضح کریں۔</text>
 </g>
-<g>
-<rect x="95" y="375" width="1010" height="82" rx="16" fill="#ffffff" stroke="#aa8052" stroke-width="3"/>
-<circle cx="155" cy="416" r="27" fill="#765432"/><text x="155" y="426" text-anchor="middle" font-size="25" fill="#ffffff">۳</text>
-<text x="220" y="412" font-size="27" fill="#674624">شواہد کتنے مضبوط ہیں؟</text><text x="220" y="442" font-size="19" fill="#826747">طریقۂ کار، تصدیق، تکرار اور ماہرین کا جائزہ دیکھیں۔</text>
-</g>
-<g>
-<rect x="95" y="480" width="1010" height="82" rx="16" fill="#ffffff" stroke="#6e93a3" stroke-width="3"/>
-<circle cx="155" cy="521" r="27" fill="#294b5b"/><text x="155" y="531" text-anchor="middle" font-size="25" fill="#ffffff">۴</text>
-<text x="220" y="517" font-size="27" fill="#294b5b">سیاق کیا ہے؟</text><text x="220" y="547" font-size="19" fill="#617985">آیت، تاریخی واقعہ یا سائنسی نتیجہ اپنے سیاق میں پڑھیں۔</text>
-</g>
-<g>
-<rect x="95" y="585" width="1010" height="82" rx="16" fill="#e4eee8" stroke="#557d6b" stroke-width="3"/>
-<circle cx="155" cy="626" r="27" fill="#173b35"/><text x="155" y="636" text-anchor="middle" font-size="25" fill="#ffffff">۵</text>
-<text x="220" y="622" font-size="27" fill="#173b35">نتیجے کی حد کیا ہے؟</text><text x="220" y="652" font-size="19" fill="#405e52">مفروضے کو حقیقت، یا رائے کو اجماع نہ بنائیں۔</text>
-</g>
-</g>
-<text x="600" y="715" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="17" fill="#52645d">اگر تصدیق نہ ہو تو دعویٰ آگے نہ پھیلائیں؛ مزید تحقیق یا ماہر سے رجوع کریں۔</text>
+<text x="720" y="870" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="20" fill="#596b63">تصدیق نہ ہو تو دعویٰ آگے نہ پھیلائیں؛ مزید تحقیق یا متعلقہ ماہر سے رجوع کریں۔</text>
 </svg>
