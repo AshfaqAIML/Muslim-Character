@@ -58,7 +58,7 @@
 | Prerequisites | A02, D01 and D02 |
 | Primary discipline | Islamic philosophy, logic and intellectual history |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Planned — no manuscript |
+| Current production state | 14/17 pre-drafting research/review dossiers committed; 0/17 manuscripts; D-03, D-04 and D-06 gates remain open |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
