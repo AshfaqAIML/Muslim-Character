@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">میری کوشش اور اللہ تعالیٰ کے حکم سے نتیجہ</title>
+  <desc id="desc">دو کالمی تعلیمی چارٹ: پہلا کالم طالب علم کی ذمہ دارانہ کوشش دکھاتا ہے، دوسرا کالم ان نتائج اور حالات کو دکھاتا ہے جو اس کے مکمل اختیار میں نہیں۔ نیچے یاد دہانی ہے کہ کوشش اور دعا ساتھ ہیں اور نتیجے کی ضمانت نہیں دی جاتی۔</desc>
+  <rect width="1200" height="820" rx="28" fill="#f6f7fb"/>
+  <rect x="34" y="34" width="1132" height="752" rx="24" fill="#ffffff" stroke="#d9dfeb" stroke-width="3"/>
+  <text x="600" y="100" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, Arial, sans-serif" font-size="38" fill="#18243b" direction="rtl">میری کوشش اور اللہ تعالیٰ کے حکم سے نتیجہ</text>
+  <text x="600" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#526078">Effort • Trust • Responsibility</text>
+  <rect x="80" y="185" width="500" height="470" rx="22" fill="#eef6f2" stroke="#a9c9b9" stroke-width="3"/>
+  <rect x="620" y="185" width="500" height="470" rx="22" fill="#eef3fb" stroke="#b5c5e0" stroke-width="3"/>
+  <text x="330" y="235" text-anchor="middle" font-family="Noto Nastaliq Urdu, Arial, sans-serif" font-size="31" fill="#174b38" direction="rtl">میری ذمہ دارانہ کوشش</text>
+  <text x="870" y="235" text-anchor="middle" font-family="Noto Nastaliq Urdu, Arial, sans-serif" font-size="31" fill="#243e69" direction="rtl">میرے مکمل اختیار سے باہر</text>
+  <g font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="25" fill="#203a31" text-anchor="middle">
+    <rect x="125" y="270" width="410" height="66" rx="14" fill="#ffffff" stroke="#c2d8cc"/>
+    <text x="330" y="313" direction="rtl">منصوبہ بنانا اور تیاری کرنا</text>
+    <rect x="125" y="350" width="410" height="66" rx="14" fill="#ffffff" stroke="#c2d8cc"/>
+    <text x="330" y="393" direction="rtl">جائز اسباب اور احتیاط اختیار کرنا</text>
+    <rect x="125" y="430" width="410" height="66" rx="14" fill="#ffffff" stroke="#c2d8cc"/>
+    <text x="330" y="473" direction="rtl">سوال پوچھنا اور مشورہ لینا</text>
+    <rect x="125" y="510" width="410" height="66" rx="14" fill="#ffffff" stroke="#c2d8cc"/>
+    <text x="330" y="553" direction="rtl">دعا کرنا، دیانت اور اصلاح</text>
+  </g>
+  <g font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="24" fill="#2b3d5d" text-anchor="middle">
+    <rect x="665" y="270" width="410" height="66" rx="14" fill="#ffffff" stroke="#c6d2e5"/>
+    <text x="870" y="313" direction="rtl">دوسروں کے فیصلے اور رویے</text>
+    <rect x="665" y="350" width="410" height="66" rx="14" fill="#ffffff" stroke="#c6d2e5"/>
+    <text x="870" y="393" direction="rtl">تمام حالات اور وسائل</text>
+    <rect x="665" y="430" width="410" height="66" rx="14" fill="#ffffff" stroke="#c6d2e5"/>
+    <text x="870" y="473" direction="rtl">ہر واقعے کا فوری نتیجہ</text>
+    <rect x="665" y="510" width="410" height="66" rx="14" fill="#ffffff" stroke="#c6d2e5"/>
+    <text x="870" y="553" direction="rtl">مستقبل کی تمام تفصیلات</text>
+  </g>
+  <rect x="100" y="690" width="1000" height="62" rx="16" fill="#18243b"/>
+  <text x="600" y="730" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="25" fill="#ffffff" direction="rtl">اپنی ذمہ داری پوری کرو، دعا کرو، اور نتیجے کو اپنے مکمل اختیار میں نہ سمجھو۔</text>
+</svg>
