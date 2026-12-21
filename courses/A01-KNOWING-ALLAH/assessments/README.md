@@ -20,3 +20,4 @@ Separate teacher answer keys and assessment materials for the A01 core textbook.
 ## Chapter 04
 
 - [Teacher answer key](CHAPTER-04-ANSWER-KEY.md) — sample answers, name meanings, activity guidance and assessment rubric.
+\n\n## Chapter 05\n\n- [Teacher answer key](CHAPTER-05-ANSWER-KEY.md) — sample answers, teaching notes and Aqeedah review cautions.\n\n## Chapter 06\n\n- [Teacher answer key](CHAPTER-06-ANSWER-KEY.md) — sample answers, journal guidance and science/source-literacy assessment notes.\n
