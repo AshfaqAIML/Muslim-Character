@@ -28,7 +28,7 @@
 - `courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/README.md`
 - `courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md`
 - `courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapter-outlines/CHAPTER-01-OUTLINE.md` through `CHAPTER-09-OUTLINE.md` (9 outline files)
-- Chapter 02 production files: learner manuscript, instructor answer key, preliminary source register, two SVG visuals and chapter README under `books/VOLUME-01/chapters/`
+- Chapters 01–04 learner manuscripts, instructor answer keys and preliminary source registers under `books/VOLUME-01/chapters/`; Chapter 02–04 production READMEs and six original SVG visuals
 - `courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md`
 - `courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-02/chapter-outlines/CHAPTER-01-OUTLINE.md` through `CHAPTER-08-OUTLINE.md` (8 outline files)
 - `progress-status/01-curriculum-architecture/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md` (controlling course identity, chapter titles, source mapping, assessment design, Parts VII, IX and XII)
@@ -59,7 +59,7 @@
 | Prerequisites | A02, D01 and D02 |
 | Primary discipline | Islamic philosophy, logic and intellectual history |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | 14/17 pre-drafting research/review dossiers committed; 2/17 Urdu-first working manuscripts prepared (Chapters 01–02); all 17 chapters authorised for sequential working-draft production; D-03/D-04 structural decisions and D-06 scholarly review remain open but do not block drafting |
+| Current production state | 14/17 pre-drafting research/review dossiers committed; 4/17 Urdu-first working manuscripts prepared (Chapters 01–04); 4 preliminary source registers; 4 instructor answer keys; 6 original SVG visuals (Chapters 02–04); all 17 chapters authorised for sequential working-draft production; D-03/D-04 structural decisions and D-06 scholarly review remain open but do not block drafting |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -167,7 +167,7 @@ This section consolidates all 17 planned chapters in their official order. Chapt
 - Volume assignment: Volume I — Introduction to Reasoning, Logic and Islamic Philosophy (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Introduction to Reasoning, Logic and Islamic Philosophy (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial working draft prepared — unreviewed.
 
 **Educational purpose**
 
@@ -235,9 +235,9 @@ Why it belongs here: the chapter carries its part's purpose — build the tools 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals are specified; 0 committed for Chapter 01. Six visuals are committed for Chapters 02–04.
 - Cross-references to preserve: D04 (Doubt and philosophy).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: learner manuscript — initial working draft created; instructor answer key — present as a preliminary teaching aid; source register — preliminary; full source collation — pending; scholarly review — not started; educational review — not started; editorial review — not started; publication — not started.
 
 ---
 
@@ -250,7 +250,7 @@ Why it belongs here: the chapter carries its part's purpose — build the tools 
 - Volume assignment: Volume I — Introduction to Reasoning, Logic and Islamic Philosophy (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Introduction to Reasoning, Logic and Islamic Philosophy (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial working draft prepared — unreviewed.
 
 **Educational purpose**
 
@@ -323,9 +323,9 @@ Why it belongs here: the chapter carries its part's purpose — build the tools 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals are committed for Chapter 02.
 - Cross-references to preserve: D04 (Doubt and philosophy).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: learner manuscript — initial working draft created; instructor answer key — preliminary; source register — preliminary with UNVERIFIED leads; two SVG visuals and package README — created; scholarly, educational, editorial and publication reviews — not started.
 
 ---
 
@@ -338,7 +338,7 @@ Why it belongs here: the chapter carries its part's purpose — build the tools 
 - Volume assignment: Volume I — Introduction to Reasoning, Logic and Islamic Philosophy (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Introduction to Reasoning, Logic and Islamic Philosophy (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial working draft prepared — unreviewed.
 
 **Educational purpose**
 
@@ -413,9 +413,9 @@ Why it belongs here: the chapter carries its part's purpose — build the tools 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals are committed for Chapter 03.
 - Cross-references to preserve: D04 (Doubt and philosophy).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: learner manuscript — initial working draft created; instructor answer key — preliminary; source register — preliminary with UNVERIFIED leads; two SVG visuals and package README — created; scholarly, educational, editorial and publication reviews — not started.
 
 ---
 
@@ -428,7 +428,7 @@ Why it belongs here: the chapter carries its part's purpose — build the tools 
 - Volume assignment: Volume I — Introduction to Reasoning, Logic and Islamic Philosophy (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Introduction to Reasoning, Logic and Islamic Philosophy (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial working draft prepared — unreviewed.
 
 **Educational purpose**
 
@@ -496,9 +496,9 @@ Why it belongs here: the chapter carries its part's purpose — build the tools 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals are committed for Chapter 04.
 - Cross-references to preserve: D04 (Doubt and philosophy).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: learner manuscript — initial working draft created; instructor answer key — preliminary; source register — preliminary with UNVERIFIED leads; two SVG visuals and package README — created; scholarly, educational, editorial and publication reviews — not started.
 
 ---
 
