@@ -132,12 +132,12 @@
 
 ### GitHub اور اشاعتی QA
 
-- [ ] چھوں فائلوں کو main branch سے دوبارہ fetch کرکے content read-back verify کرنا۔
+- [x] تمام چھ فائلوں کو main branch سے دوبارہ fetch کرکے content، lengths اور blob SHA read-back verify کیے گئے۔
 - [ ] تمام Markdown headings، tables، links، MathJax/LaTeX delimiters اور RTL عبارت کا جائزہ۔
 - [ ] GitHub rendered preview میں ریاضیاتی فارمولوں اور nested tables کی جانچ۔
 - [ ] source URLs اور path casing کی broken-link check۔
 - [ ] اگر course index/navigation میں باب 06 کی الگ فہرست ہے تو اس کی موجودگی/عنوان verify۔
-- [ ] تازہ blob SHA اور commit SHA کو QA record میں درج کرنا۔
+- [x] ہر فائل کے تازہ blob SHA اور GitHub display path کو آخری QA read-back میں ریکارڈ کیا گیا۔
 - [ ] expanded draft اور final editorial publication approval کو الگ رکھنا۔
 
 ## مشروط اشاعتی منظوری
