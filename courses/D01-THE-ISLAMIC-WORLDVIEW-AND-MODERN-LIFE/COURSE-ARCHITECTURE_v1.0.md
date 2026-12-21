@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 14–25
 - **Prerequisites:** A01–A03
 - **Primary discipline:** Islamic worldview and contemporary thought
-- **Course status:** Planned — no manuscript
+- **Course status:** Initial editorial packages for Chapters 01–12 committed; Chapter 01 expanded on 21 December 2026; all scholarly, educational and publication gates remain open
 
 ## Course Description
 
