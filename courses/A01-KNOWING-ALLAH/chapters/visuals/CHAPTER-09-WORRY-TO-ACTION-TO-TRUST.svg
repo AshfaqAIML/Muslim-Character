@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">پریشانی سے عمل اور توکل تک</title>
+  <desc id="desc">ایک مرحلہ وار فلو چارٹ: پریشانی پہچانو، اپنے اختیار اور اختیار سے باہر بات الگ کرو، ایک چھوٹا محفوظ قدم چنو، دعا اور مناسب مدد حاصل کرو، عمل کرو، پھر جائزہ لے کر اگلا قدم طے کرو۔</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#60718d"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="900" rx="28" fill="#f6f7fb"/>
+  <rect x="34" y="34" width="1132" height="832" rx="24" fill="#ffffff" stroke="#d9dfeb" stroke-width="3"/>
+  <text x="600" y="98" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, Arial, sans-serif" font-size="40" fill="#18243b" direction="rtl">پریشانی سے عمل اور توکل تک</text>
+  <text x="600" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#526078">A practical pathway for students</text>
+  <g stroke="#60718d" stroke-width="5" fill="none" marker-end="url(#arrow)">
+    <path d="M600 245 V278"/>
+    <path d="M600 365 V398"/>
+    <path d="M600 485 V518"/>
+    <path d="M600 605 V638"/>
+    <path d="M600 725 V754"/>
+  </g>
+  <g font-family="Noto Naskh Arabic, Arial, sans-serif" text-anchor="middle">
+    <rect x="300" y="170" width="600" height="75" rx="18" fill="#fff3e8" stroke="#e5c4a0" stroke-width="3"/>
+    <text x="600" y="218" font-size="31" fill="#69401f" direction="rtl">1 — پریشانی کو واضح کرو</text>
+    <rect x="300" y="280" width="600" height="85" rx="18" fill="#eef3fb" stroke="#b5c5e0" stroke-width="3"/>
+    <text x="600" y="315" font-size="27" fill="#243e69" direction="rtl">2 — میرے اختیار میں کیا ہے؟</text>
+    <text x="600" y="347" font-size="21" fill="#425675" direction="rtl">اور کیا میرے اختیار سے باہر ہے؟</text>
+    <rect x="300" y="400" width="600" height="85" rx="18" fill="#eef6f2" stroke="#a9c9b9" stroke-width="3"/>
+    <text x="600" y="453" font-size="29" fill="#174b38" direction="rtl">3 — ایک چھوٹا، محفوظ قدم چنو</text>
+    <rect x="300" y="520" width="600" height="85" rx="18" fill="#f1effb" stroke="#c3b8e0" stroke-width="3"/>
+    <text x="600" y="554" font-size="27" fill="#463b70" direction="rtl">4 — دعا کرو اور مناسب مدد لو</text>
+    <text x="600" y="584" font-size="21" fill="#574f7b" direction="rtl">استاد، والدین یا قابلِ اعتماد شخص سے مشورہ</text>
+    <rect x="300" y="640" width="600" height="85" rx="18" fill="#eaf4f8" stroke="#acd0df" stroke-width="3"/>
+    <text x="600" y="693" font-size="29" fill="#1f4f60" direction="rtl">5 — اپنی استطاعت کے مطابق عمل کرو</text>
+    <rect x="250" y="755" width="700" height="75" rx="18" fill="#18243b"/>
+    <text x="600" y="801" font-size="28" fill="#ffffff" direction="rtl">6 — جائزہ لو، سیکھو، اور اگلا قدم طے کرو</text>
+  </g>
+  <text x="600" y="850" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="19" fill="#526078" direction="rtl">دعا اور کوشش ساتھ ہیں؛ یہ راستہ کسی خاص نتیجے کی ضمانت نہیں۔</text>
+</svg>
