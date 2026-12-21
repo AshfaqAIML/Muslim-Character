@@ -2,7 +2,7 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A01
 
-This is the A01 core textbook workspace. Chapters 01–02 now have initial Urdu-first learner manuscripts, separate teacher answer keys and preliminary source registers. The remaining eight core chapters are still outline-only. All new material is an editorial draft pending source collation and qualified review; nothing is approved for publication.
+This is the A01 core textbook workspace. Chapters 01–03 now have initial Urdu-first learner manuscripts, separate teacher answer keys and preliminary source registers. Chapter 03 also has two original visual resources. The remaining seven core chapters are still outline-only. All new material is an editorial draft pending source collation and qualified review; nothing is approved for publication.
 
 ## Documents
 
@@ -15,6 +15,11 @@ This is the A01 core textbook workspace. Chapters 01–02 now have initial Urdu-
 - [Chapter 02 preliminary source register](reviews/CHAPTER-02-SOURCE-REGISTER.md)
 - [Chapter 02 pending-work and review checklist](reviews/CHAPTER-02-PENDING-WORK.md)
 - [Chapter 02 visual resources](chapters/visuals/README.md)
+- [Chapter 03 learner manuscript](chapters/CHAPTER-03-THE-ONENESS-OF-ALLAH-UNDERSTANDING-TAWHEED.md)
+- [Chapter 03 teacher answer key](assessments/CHAPTER-03-ANSWER-KEY.md)
+- [Chapter 03 preliminary source register](reviews/CHAPTER-03-SOURCE-REGISTER.md)
+- [Chapter 03 pending-work and review checklist](reviews/CHAPTER-03-PENDING-WORK.md)
+- [Chapter 03 visual resources](chapters/visuals/README.md)
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
@@ -26,7 +31,7 @@ This is the A01 core textbook workspace. Chapters 01–02 now have initial Urdu-
 - Core textbook: *Knowing Allah: Discovering Our Creator, His Attributes, Mercy and Wisdom*
 - Planned volumes: 1 · Planned chapters: 10
 - Target age: 7–15; introductory adult edition · Prerequisites: None
-- Status: **In progress — Chapters 01–02 initial editorial drafts; review pending**
+- Status: **In progress — Chapters 01–03 initial editorial drafts; review pending**
 
 ## How to write a chapter here
 
