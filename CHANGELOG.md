@@ -1,3 +1,18 @@
+## 21 December 2026 — D01 Chapter 07: Individual and Collective Responsibility
+
+- Expanded the Urdu-first learner manuscript while preserving the approved three-topic scope: individual/collective responsibility; careful enjoining of good; and practical responsibility mapping.
+- Expanded personal accountability with attention to ability, choice, knowledge and circumstance; clarified that personal responsibility does not erase shared duties and collective responsibility does not erase individual duties.
+- Identified the ship parable through the online *Sahih al-Bukhari* 2493 locator; presented it as a lesson about shared consequences, not a licence for private enforcement.
+- Identified the hand/speech/heart narration through the online *Sahih Muslim* 49a locator; explained ability, legitimate authority and harm limits, with a Hanafi commentary research lead referring to *Fath al-Mulhim*.
+- Expanded the definitions and limits of free-riding and social loafing as descriptive social-science concepts, not moral diagnoses of learners.
+- Expanded the conditions of enjoining good: knowledge, ability, legitimate authority, wisdom, safety, privacy and avoiding greater harm; added safeguarding boundaries against vigilantism, coercion and unsafe confrontation.
+- Expanded responsibility circles from self and family to local community, education/work, Ummah and humanity, including a private practical map and rubric.
+- Expanded the teacher answer key and preliminary source register; added a dedicated expanded-draft pending-work checklist and redesigned two accessible non-depictive SVG visuals.
+- Checked online locators for Qur'an 6:164, 53:38–39, 3:104, 3:110, 9:71, 16:125, 4:135, 5:8 and 49:9–13; Hadith locators Bukhari 2493 and Muslim 49a; Hanafi commentary lead concerning *Fath al-Mulhim*; and NCERT 2026–27 / National Academies material on group processes and social loafing. These are online/research checks only; all final sources remain UNVERIFIED pending printed collation and specialist review.
+- Updated the D01 README, Chapter 07 outline, central course directory and changelog. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi fiqh and Hadith review, academic social-science review, Urdu/Arabic proofreading, educational, safeguarding, privacy, accessibility and publication gates remain open. This is an expanded educational first draft, not scholarly approval or publication clearance.
+
+---
+
 ## 21 December 2026 — D01 Chapter 06: Knowledge, Truth and Moral Responsibility
 
 - Expanded the Urdu-first learner manuscript while preserving the approved three-topic scope: knowledge as trust; today's information ecosystem; and the responsible knowledge habit.
