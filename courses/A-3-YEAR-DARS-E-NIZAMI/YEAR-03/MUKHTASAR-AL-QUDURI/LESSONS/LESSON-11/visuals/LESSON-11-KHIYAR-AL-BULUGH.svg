@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Khiyar al-bulugh in the text of Mukhtasar al-Quduri</title>
+  <desc id="desc">A comparison of the two cases stated in the text: contract by the father or grandfather, and contract by another guardian. This is an academic summary only.</desc>
+  <defs><style>
+    .bg{fill:#f5f3ee}.header{fill:#163b3a}.ht{font:700 30px sans-serif;fill:#fff}.hs{font:18px sans-serif;fill:#e8eee9}
+    .card{fill:#fff;stroke:#d7d0c3;stroke-width:2}.green{fill:#eef4f1;stroke:#659184;stroke-width:2}.amber{fill:#fbf2df;stroke:#c89b47;stroke-width:2}
+    .title{font:700 24px sans-serif;fill:#173f3d}.txt{font:18px sans-serif;fill:#435652}.label{font:700 17px sans-serif;fill:#173f3d}.muted{font:15px sans-serif;fill:#66553a}
+    .arrow{stroke:#759389;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  </style></defs>
+  <rect class="bg" width="1200" height="760"/>
+  <rect class="header" x="28" y="26" width="1144" height="108" rx="18"/>
+  <text class="ht" x="600" y="70" text-anchor="middle">خِيارُ البُلُوغ · OPTION UPON PUBERTY</text>
+  <text class="hs" x="600" y="105" text-anchor="middle">The two cases expressly distinguished in the classical text</text>
+  <rect class="card" x="390" y="166" width="420" height="84" rx="14"/>
+  <text class="title" x="600" y="200" text-anchor="middle">Who contracted the marriage?</text>
+  <text class="txt" x="600" y="229" text-anchor="middle">The text distinguishes the guardian's identity</text>
+  <path class="arrow" d="M600 250 V278 H300 V316 M600 278 H900 V316"/>
+  <rect class="green" x="72" y="316" width="456" height="226" rx="16"/>
+  <text class="title" x="300" y="360" text-anchor="middle">الأب أو الجد</text>
+  <text class="label" x="300" y="400" text-anchor="middle">Father or grandfather</text>
+  <text class="txt" x="300" y="446" text-anchor="middle">Text says: no option based solely</text>
+  <text class="txt" x="300" y="474" text-anchor="middle">on reaching puberty.</text>
+  <text class="muted" x="300" y="516" text-anchor="middle">Other legal grounds are not resolved here.</text>
+  <rect class="amber" x="672" y="316" width="456" height="226" rx="16"/>
+  <text class="title" x="900" y="360" text-anchor="middle">غیر الأب والجد</text>
+  <text class="label" x="900" y="400" text-anchor="middle">A guardian other than father / grandfather</text>
+  <text class="txt" x="900" y="446" text-anchor="middle">At puberty, each of the two is given</text>
+  <text class="txt" x="900" y="474" text-anchor="middle">an option: remain or seek dissolution.</text>
+  <text class="muted" x="900" y="516" text-anchor="middle">Conditions and procedure need further study.</text>
+  <path class="arrow" d="M900 542 V578"/>
+  <rect class="card" x="672" y="586" width="456" height="72" rx="12"/>
+  <text class="title" x="900" y="630" text-anchor="middle">إقامہ · استمرار  /  فسخ</text>
+  <rect x="72" y="684" width="1056" height="46" rx="10" fill="#eee8dd"/>
+  <text class="muted" x="600" y="713" text-anchor="middle">Classical-text diagram only — not a modern legal rule or practical instruction concerning children.</text>
+</svg>

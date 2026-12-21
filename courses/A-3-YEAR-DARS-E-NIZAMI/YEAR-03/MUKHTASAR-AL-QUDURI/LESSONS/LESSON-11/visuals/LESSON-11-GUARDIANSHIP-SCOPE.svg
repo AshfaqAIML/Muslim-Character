@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Guardianship topics in Mukhtasar al-Quduri Lesson 11</title>
+  <desc id="desc">A structured map of the historical guardianship topics discussed in Lesson 11, with a note that the diagram is not modern legal guidance.</desc>
+  <defs><style>
+    .bg{fill:#f5f3ee}.panel{fill:#fff;stroke:#d7d0c3;stroke-width:2}.head{fill:#163b3a}.headtxt{font:700 30px sans-serif;fill:#fff}.sub{font:18px sans-serif;fill:#e8eee9}
+    .node{fill:#fff;stroke:#2f6b63;stroke-width:2}.node2{fill:#eef4f1;stroke:#8aa99f;stroke-width:2}.warn{fill:#fbf2df;stroke:#c89b47;stroke-width:2}
+    .t{font:700 22px sans-serif;fill:#173f3d}.s{font:17px sans-serif;fill:#435652}.small{font:15px sans-serif;fill:#66553a}.line{stroke:#77948a;stroke-width:3;fill:none}
+  </style></defs>
+  <rect class="bg" width="1200" height="760"/>
+  <rect class="head" x="28" y="26" width="1144" height="110" rx="18"/>
+  <text class="headtxt" x="600" y="70" text-anchor="middle">LESSON 11 · WILĀYAH (GUARDIANSHIP)</text>
+  <text class="sub" x="600" y="106" text-anchor="middle">Historical topics mapped from Mukhtaṣar al-Qudūrī · Kitāb al-Nikāḥ</text>
+  <rect class="node" x="390" y="168" width="420" height="84" rx="14"/>
+  <text class="t" x="600" y="202" text-anchor="middle">الوليّ · The Guardian</text>
+  <text class="s" x="600" y="230" text-anchor="middle">The text first identifies al-ʿaṣabah</text>
+  <path class="line" d="M600 252 V286 M205 286 H995 M205 286 V318 M600 286 V318 M995 286 V318"/>
+  <rect class="node2" x="48" y="318" width="315" height="132" rx="14"/>
+  <text class="t" x="205" y="356" text-anchor="middle">عصبات</text>
+  <text class="s" x="205" y="389" text-anchor="middle">Aṣabah relatives</text>
+  <text class="s" x="205" y="420" text-anchor="middle">The principal category named</text>
+  <rect class="node2" x="442" y="318" width="315" height="132" rx="14"/>
+  <text class="t" x="600" y="356" text-anchor="middle">غیر عصبات اقارب</text>
+  <text class="s" x="600" y="389" text-anchor="middle">Close non-agnatic relatives</text>
+  <text class="s" x="600" y="420" text-anchor="middle">Abū Ḥanīfah's attributed view</text>
+  <rect class="node2" x="837" y="318" width="315" height="132" rx="14"/>
+  <text class="t" x="995" y="356" text-anchor="middle">قریب ترین ولی کی غیر حاضری</text>
+  <text class="s" x="995" y="389" text-anchor="middle">Extreme / disconnected absence</text>
+  <text class="s" x="995" y="420" text-anchor="middle">A more distant guardian is discussed</text>
+  <path class="line" d="M600 450 V485 M205 450 V485 M995 450 V485 M205 485 H995"/>
+  <rect class="node" x="80" y="510" width="1040" height="102" rx="14"/>
+  <text class="t" x="600" y="550" text-anchor="middle">Historical qualifications in the passage</text>
+  <text class="s" x="600" y="582" text-anchor="middle">Ineligible categories · freedwoman / former emancipator · guardian proximity</text>
+  <rect class="warn" x="80" y="640" width="1040" height="82" rx="12"/>
+  <text class="small" x="600" y="674" text-anchor="middle">ACADEMIC DIAGRAM ONLY — not permission, practical advice, or a statement of current law.</text>
+  <text class="small" x="600" y="700" text-anchor="middle">Modern legal and child-protection requirements must be considered separately.</text>
+</svg>
