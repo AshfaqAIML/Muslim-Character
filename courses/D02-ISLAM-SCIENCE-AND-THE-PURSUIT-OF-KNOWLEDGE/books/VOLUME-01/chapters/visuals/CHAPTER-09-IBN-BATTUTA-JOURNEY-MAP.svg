@@ -7,7 +7,7 @@
     .latin{font-family:Arial,sans-serif}
     .title{font-size:39px;font-weight:700;fill:#fff}
     .subtitle{font-size:21px;fill:#d9e7e3}
-    .heading{font-size:24px;font-weight:700;fill:#183b46}
+    .heading{font-size:21px;font-weight:700;fill:#183b46}
     .date{font-size:19px;font-weight:700;fill:#5d6c69}
     .body{font-size:19px;fill:#405d62}
     .small{font-size:16px;fill:#61777a}
@@ -64,7 +64,7 @@
 <!-- lower row, sequence flows right to left -->
 <rect x="76" y="592" width="276" height="190" rx="18" fill="#e8f1ed" class="card"/>
 <circle cx="112" cy="628" r="22" fill="#2f777a"/><text x="112" y="635" text-anchor="middle" class="latin" font-size="19" font-weight="700" fill="#fff">8</text>
-<text x="214" y="634" text-anchor="middle" class="urdu heading">واپسی، اندلس اور مالی</text>
+<text x="240" y="634" text-anchor="middle" class="urdu heading">واپسی، اندلس اور مالی</text>
 <text x="214" y="668" text-anchor="middle" class="date">1346–1355</text>
 <text x="214" y="711" text-anchor="middle" class="urdu body">مراکش واپسی، بعد کے سفر، تدوین</text>
 <text x="214" y="743" text-anchor="middle" class="latin small">Return · al-Andalus · Mali · Rihla</text>
@@ -85,7 +85,7 @@
 
 <rect x="1018" y="592" width="306" height="190" rx="18" fill="#f2e9e7" class="card"/>
 <circle cx="1054" cy="628" r="22" fill="#a45c50"/><text x="1054" y="635" text-anchor="middle" class="latin" font-size="19" font-weight="700" fill="#fff">5</text>
-<text x="1170" y="634" text-anchor="middle" class="urdu heading">اناطولیہ اور وسطی ایشیا</text>
+<text x="1185" y="634" text-anchor="middle" class="urdu heading" font-size="19">اناطولیہ و وسطی ایشیا</text>
 <text x="1170" y="668" text-anchor="middle" class="date">1330–1333</text>
 <text x="1170" y="711" text-anchor="middle" class="urdu body">اناطولیہ، قِپچاق اور ماوراءالنہر</text>
 <text x="1170" y="743" text-anchor="middle" class="latin small">Anatolia · Golden Horde · Chagatai</text>
