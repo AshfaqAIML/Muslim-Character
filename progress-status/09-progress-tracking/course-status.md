@@ -1,3 +1,19 @@
+### D02 — Chapter 12 initial editorial package — 21 December 2026
+
+## Chapter 12 production record — 21 December 2026
+
+Chapter 12 — *The History of Scientific Method* (سائنسی طریقۂ تحقیق کی تاریخ) — now has an initial five-file Urdu-first editorial package committed under Volume II: learner manuscript, separate teacher answer key, preliminary source and verification register, Method History Timeline SVG, and Research Investment Framework SVG. D02 now has **12/15 initial chapter packages, 12/15 preliminary source registers and 24/30 planned SVG visuals**. Volume I's eleven-chapter initial draft sequence remains complete; Volume II has begun with Chapter 12, while Chapters 13–15 and all review gates remain open.
+
+The manuscript follows the official outline's three topics: (1) the history of method, including Greek deduction and its limitations, Islamic induction/experiment/critique and modern consolidation; (2) specific Islamic methodological contributions through Ibn al-Haytham's optics and experimental work, al-Biruni's measurement and the historical roles of ijazah and munazarah; and (3) method as transferable civilisational capital, with present research priorities and a move from historical pride to current practice.
+
+Historical distinctions are explicit. The chapter describes scientific method as a long, plural and discipline-dependent historical development, not the invention of one person or civilisation. It treats Greek intellectual traditions as diverse, acknowledging logic, mathematical demonstration and observation without reducing them to mere speculation. It describes the Islamic scholarly environment as a setting of translation, textual comparison, critique, measurement, observation and original inquiry. Ibn al-Haytham's *Kitab al-Manazir* is discussed in its historical context, without equating every medieval procedure with a modern controlled laboratory protocol. Al-Biruni's measurements are linked to the importance of units, instruments, procedure and uncertainty; specific numerical claims are not asserted without separate verification.
+
+The manuscript also avoids anachronism: ijazah and munazarah are presented as historically significant forms of scholarly authorization/transmission and reasoned debate, not as equivalents of modern journal peer review. The later development of scientific societies, print, instruments, universities, laboratories and specialist journals is described as gradual and multi-factorial. The visual timeline marks transmission and change rather than a single-origin narrative. The second visual treats research capacity as a combination of education, training, resources, ethics, institutions, critical discussion and collaboration.
+
+No Qur'anic or Hadith wording is quoted, and no specific Hadith is selected. Course-level Qur'anic anchors and Hadith source areas remain research leads only. The preliminary register includes research directions for Aristotle, Euclid, Archimedes, Dimitri Gutas, Ibn al-Haytham, Dominique Raynaud, Elaheh Kheirandish, al-Biruni, S. M. Razaullah Ansari, ijazah, munazarah and the history of peer review. Every entry remains UNVERIFIED; exact original-text passages, selected editions, page references, translation choices, manuscript evidence and claim-to-source collation remain outstanding.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review where religious framing is involved, historians of science, specialist Arabic/Islamic intellectual history, history of optics and measurement, history of education and publishing, Urdu proofreading, educational review, safeguarding, editorial review and SVG accessibility checks remain pending. This is an initial educational draft, not scholarly approval or publication clearance.
+
 ### D02 — Chapter 11 initial editorial package — 21 December 2026
 
 ## Chapter 11 production record — 21 December 2026
