@@ -1,57 +1,101 @@
 # Chapter 08 — Teacher Answer Key
-## Optics, Physics and Natural Philosophy | بصریات، طبیعیات اور فلسفۂ طبیعت
+## بصریات، طبیعیات اور فلسفۂ طبیعت
 
-**Status:** Initial teaching aid. Historical source collation and specialist review pending.
+**دستاویز کی حیثیت:** تدریسی معاون مسودہ۔ اصل متون، منتخب تنقیدی ایڈیشن اور ماہرین کی نظرثانی ابھی باقی ہے۔ اس جواب نامے کو حتمی علمی توثیق نہ سمجھا جائے۔
 
-### Suggested answers
+## جائزہ سوالات کے نمونہ جوابات
 
-1. **Latin name:** Alhazen.
-2. **Kitab al-Manazir:** Light, vision, reflection, refraction, visual perception and aspects of the eye.
-3. **Vision:** Ibn al-Haytham argued against the idea that rays emitted by the eye cause sight. He explained vision through light reaching the eye from external objects. Do not equate his historical account with modern retinal physiology.
-4. **Inverted image:** Light travels approximately in straight lines through the small aperture. Rays from the upper part of the scene reach the lower part of the screen, and vice versa.
-5. **Thabit ibn Qurra:** His *Kitab fi'l-qarastun* discusses the equilibrium of levers and beams, including mathematical conditions for balance.
-6. **Banu Musa:** The brothers supported translation and scientific research and wrote on mathematics, astronomy and mechanics. Their *Book of Ingenious Devices* is a key research lead for mechanical devices.
-7. **Al-Biruni:** Historical studies report measurements and comparisons of the relative densities/specific gravities of metals, gems and other substances, including the use of measuring apparatus and displaced water. Do not claim that every surviving table is directly his or free from transmission problems.
-8. **Latin transmission:** The Latin *De aspectibus/Perspectiva* made Ibn al-Haytham's optics available to medieval Latin scholars; research documents its role in works associated with Bacon, Pecham and Witelo.
-9. **Historical caution:** Scientific knowledge developed through many traditions, translations, critiques and later revisions. A single-inventor story erases predecessors and subsequent scholars.
-10. **One variable:** It helps isolate the effect of that change, making observation and comparison more meaningful.
+**1. بصریات کس چیز کا مطالعہ ہے؟**  
+بصریات روشنی، اس کے سفر، انعکاس، انکسار، آنکھ تک روشنی پہنچنے اور بصری ادراک سے متعلق مظاہر کا مطالعہ ہے۔
 
-### Practical activity — camera obscura
+**2. اخراجی اور داخلی نظریۂ بصارت میں بنیادی فرق کیا ہے؟**  
+اخراجی نظریے کی بعض قدیم صورتوں میں آنکھ سے نکلنے والی شعاعوں کو دیکھنے کے عمل سے جوڑا گیا۔ داخلی نظریے میں بیرونی شے سے آنے والی روشنی یا اس کا اثر آنکھ تک پہنچتا ہے۔ ابن الہیثم نے بیرونی شے سے آنکھ کی طرف آنے والی روشنی کو بنیادی اہمیت دی۔ اسے جدید عصبیات کی مکمل تشریح نہ کہا جائے۔
 
-**Expected observation:** A scene is projected upside down on the screen opposite the pinhole. A very large aperture tends to produce a brighter but less sharply defined image; a very small aperture produces a dimmer image and can improve definition up to practical limits.
+**3. کتاب المناظر کی سات کتابوں کی موضوعاتی تقسیم کیا ہے؟**  
+عمومی تحقیقی تقسیم کے مطابق پہلی تین کتابیں براہِ راست بصارت اور ادراک، اگلی تین انعکاس اور آئینوں، اور ساتویں انکسار سے متعلق ہیں۔ تدریس میں منتخب تنقیدی ایڈیشن کی اصطلاحات اور ابواب سے مطابقت کی تصدیق کی جائے۔
 
-**Explanation:** Light from the top of an object passes through the small opening and reaches the lower part of the screen. Light from the bottom reaches the upper part. This ray-crossing arrangement produces an inverted image.
+**4. انعکاس اور انکسار کی روزمرہ مثالیں؟**  
+آئینے میں عکس انعکاس کی مثال ہے۔ پانی کے گلاس میں رکھا چمچ ٹیڑھا دکھائی دینا انکسار کی مثال ہے۔ طالب علم کی اپنی درست مثال بھی قبول کی جائے۔
 
-**Safety:** An adult makes the hole. Never aim the device at the Sun; never look at the Sun through a pinhole, lens, mirror or optical device. No laser or glass-breaking. Observe the screen, not by looking into the box.
+**5. کیمرہ اوبسکیورا میں تصویر الٹی کیوں بنتی ہے؟**  
+سوراخ سے گزرنے والی شعاعیں ایک دوسرے کو عبور کرتی ہیں۔ منظر کے اوپری حصے سے آنے والی روشنی پردے کے نچلے حصے تک اور نچلے حصے سے آنے والی روشنی پردے کے اوپری حصے تک پہنچتی ہے۔
 
-### Important teaching qualifications
+**6. ابن الہیثم کو کیمرہ اوبسکیورا کا واحد موجد کیوں نہیں کہنا چاہیے؟**  
+تاریک خانے یا سوراخ سے تصویر بننے کے مظاہر کی تاریخ ان سے پہلے کی ہے۔ ابن الہیثم کی دستاویزی اہمیت اس مظہر کے منظم تجرباتی و جیومیٹریائی مطالعے میں ہے، نہ کہ واحد ایجاد کے غیر ثابت دعوے میں۔
 
-- Ibn al-Haytham did not invent the entire modern scientific method. Present his work as a major example of mathematical and experimental reasoning in a longer cross-cultural history.
-- Do not say he invented the camera obscura. The chapter concerns his systematic analysis of image formation and the use of the dark chamber.
-- His account of the eye was historically sophisticated but not identical to modern anatomy and physiology. His acceptance of the crystalline humour as the principal visual organ was later revised.
-- The Latin translation's precise translator and exact date remain topics requiring specialist bibliographic verification. Use “around the turn of the thirteenth century” unless a chosen study supports greater precision.
-- Avoid implying that the Latin West simply copied all optics from one source. Greek, Arabic and Latin traditions interacted.
-- Distinguish reflection from refraction and density from weight. Specific gravity is a dimensionless comparison relative to a reference substance under specified conditions.
-- Thabit ibn Qurra's religious and linguistic identity should be taught carefully; do not conflate all scholars of the Islamic world into a single ethnic or religious category.
-- Do not overstate the precision or modern equivalence of al-Biruni's measurements. Discuss historical units, manuscript transmission, apparatus and methodological limits.
-- Avoid the popular claim that the entire Renaissance was “caused” by one scholar or one translation.
+**7. مشاہدہ اور تجربہ میں کیا فرق ہے؟**  
+مشاہدے میں محقق موجود مظہر کو دیکھ کر معلومات درج کرتا ہے۔ تجربے میں وہ کسی سوال کو جانچنے کے لیے حالات ترتیب دیتا ہے اور کسی عامل میں تبدیلی کے اثرات دیکھتا ہے۔ دونوں میں ریکارڈ، احتیاط اور غلطی کا خیال ضروری ہے۔
 
-### Assessment rubric — historical scientist profile
+**8. ثابت بن قرہ کی کتاب فی القرسطون کس قسم کے مسائل سے متعلق ہے؟**  
+یہ ترازو، بوجھ، اہرَم اور توازن کے ریاضیاتی و میکانی مسائل سے متعلق ہے۔ اصل متن اور جدید تاریخی تحقیق کے مطابق مخصوص قضایا کی مزید تصدیق کی جائے۔
 
-| Criterion | Marks |
+**9. بنو موسیٰ کی کتاب الحیل میں کیا بیان ہے؟**  
+کتاب الحیل میں متعدد میکانی اور آبی آلات، خودکار تدابیر، فواروں اور دوسرے عملی نظاموں کی تفصیلات ملتی ہیں۔ انہیں جدید برقی یا ڈیجیٹل مشینوں کے برابر قرار نہ دیا جائے۔
+
+**10. مخصوص کثافت شناخت میں کیسے مدد دیتی ہے؟**  
+یہ کسی مادّے کی کثافت کو مقررہ حوالہ مادّے، عموماً پانی، سے نسبت دے کر تقابل کا امکان فراہم کرتی ہے۔ مختلف مادّوں کی مخصوص کثافت مختلف ہو سکتی ہے، اس لیے اسے دوسرے خواص کے ساتھ شناخت میں استعمال کیا جا سکتا ہے۔
+
+**11. البیرونی نے زمین کے رداس کا اندازہ کیسے لگایا؟**  
+انہوں نے پہاڑ کی بلندی اور چوٹی سے افق کے زاویۂ جھکاؤ سے متعلق مشاہدات کو جیومیٹری کے ساتھ جوڑا۔ اس سے زمین کے رداس کا تخمینہ لگانے کا طریقہ بنایا۔ پیمائش کی درستگی پر فضائی انکسار، آلات اور زاویوں کی پیمائش کی حدود اثر انداز ہو سکتی ہیں۔
+
+**12. کتاب المناظر کے لاطینی ترجمے کا کردار کیا تھا؟**  
+اس کے لاطینی متن، جو De aspectibus یا Perspectiva کے نام سے معروف ہوا، نے ابن الہیثم کی بصریات کو قرونِ وسطیٰ کے لاطینی اہلِ علم تک پہنچایا۔ راجر بیکن، جان پیچم اور وٹیلو کے کام میں اس روایت کے اثرات کا مطالعہ کیا گیا ہے۔ اثر کی نوعیت ہر مصنف میں یکساں نہیں تھی۔
+
+**13. جدید طبیعیات اور تاریخی طبیعی فلسفہ ایک ہی کیوں نہیں؟**  
+طبیعی فلسفے میں حرکت، زمان، مکان، جسم، سبب اور کائنات کے بارے میں وسیع فلسفیانہ و عقلی سوالات شامل تھے۔ جدید طبیعیات جدید ریاضیاتی نمونوں، تجرباتی پیمائش، آلات اور مخصوص سائنسی طریقوں کے ساتھ ایک مختلف تاریخی و ادارہ جاتی مضمون ہے۔
+
+**14. مخطوطاتی شہادت کیوں اہم ہے؟**  
+مخطوطہ متن کی بقا، نقل، نسبت، زبان، خاکوں اور بعض اوقات تاریخ کے بارے میں براہِ راست شہادت دیتا ہے۔ صرف کسی کتاب کے نام کی فہرست سے اس کے پورے متن یا مصنف کی نسبت کے تمام مسائل حل نہیں ہوتے۔
+
+**15. ایک وقت میں ایک عامل بدلنے سے کیا فائدہ ہے؟**  
+اس سے محقق کو یہ سمجھنے میں مدد ملتی ہے کہ نتیجے میں آنے والی تبدیلی کا تعلق کس عامل سے ہے۔ تمام دوسرے حالات کو ممکن حد تک یکساں رکھا جائے تو تقابل زیادہ واضح ہوتا ہے۔
+
+## کیمرہ اوبسکیورا: متوقع مشاہدہ اور وضاحت
+
+**متوقع نتیجہ:** پردے پر باہر کے منظر کی الٹی تصویر بنے گی۔ روشنی اوپری اور نچلے حصوں سے آ کر سوراخ پر ایک دوسرے کو عبور کرتی ہے۔
+
+**سوراخ کے سائز کا اثر:** سوراخ بڑا کرنے سے تصویر عموماً زیادہ روشن مگر کم واضح ہو سکتی ہے۔ سوراخ بہت چھوٹا کرنے سے تصویر مدھم ہو سکتی ہے، اور ایک حد کے بعد تصویر کی وضاحت پر دوسرے بصری اثرات بھی پڑتے ہیں۔ طلبہ کو یہ نتیجہ پہلے سے لکھوانے کے بجائے اپنے مشاہدے سے اخذ کرنے دیں۔
+
+**کنٹرول متغیرات:** ڈبے کی جگہ، باہر کا منظر، پردے کی جگہ اور کمرے کی روشنی ممکن حد تک مستقل رکھیں۔ ایک وقت میں ایک ہی عامل میں تبدیلی کریں۔
+
+**لازمی حفاظتی حدود:**
+- سوراخ صرف بالغ شخص بنائے۔
+- ڈبہ کبھی سورج کی طرف نہ کریں۔
+- سورج کو کسی سوراخ، عدسے، آئینے یا بصری آلے کے ذریعے نہ دیکھیں۔
+- لیزر، ٹوٹے شیشے یا بجلی کے غیر محفوظ آلات استعمال نہ کریں۔
+- پردے پر بننے والی تصویر کا مشاہدہ کریں؛ ڈبے کے اندر جھانکنے کی ضرورت نہیں۔
+
+## تدریسی حدود اور تاریخی احتیاط
+
+1. ابن الہیثم کو جدید سائنسی طریقے کا واحد موجد نہ کہیں۔ انہیں ریاضیاتی و تجرباتی استدلال کی اہم تاریخی مثال کے طور پر پڑھائیں۔
+2. ابن الہیثم کو کیمرہ اوبسکیورا کا واحد یا قطعی موجد نہ کہیں۔ تاریخی دعویٰ ان کے منظم تجزیے اور تجرباتی مطالعے کے بارے میں ہے۔
+3. ابن الہیثم کا نظریۂ بصارت جدید شبکیہ اور دماغی بصری عمل کے برابر نہیں تھا۔ تاریخی تشریح کو جدید حیاتیات سے الگ رکھیں۔
+4. کتاب المناظر کی سات کتابوں کی تقسیم کیمبرج/واربرگ/تنقیدی علمی حوالوں کے ذریعے پڑھائیں؛ کسی خاص باب کے عنوان کے لیے منتخب ایڈیشن چیک کریں۔
+5. لاطینی ترجمے کے مترجم اور قطعی سال کے بارے میں احتیاط رکھیں۔ جب تک کسی منتخب علمی مطالعے سے مخصوص نسبت ثابت نہ ہو، "تقریباً 1200ء کے آس پاس" یا "بارہویں صدی کے آخر/تیرہویں صدی کے آغاز" جیسی محتاط عبارت استعمال کریں۔
+6. ثابت بن قرہ کی کتاب فی القرسطون میں اہرَم اور توازن کی بحث کو جدید ٹارک فارمولے کے ساتھ براہِ راست ایک ہی چیز نہ کہیں۔ جدید فارمولا تعلیمی وضاحت ہے، اصل تاریخی متن کا متبادل نہیں۔
+7. بنو موسیٰ کی کتاب الحیل کے آلات کو جدید خودکار کمپیوٹر، برقی موٹر یا ڈیجیٹل کنٹرول کے برابر نہ کہیں۔
+8. مخصوص کثافت اور کثافت میں فرق واضح کریں۔ مخصوص کثافت ایک نسبت ہے، جبکہ کثافت کی جدید اکائی ہوتی ہے۔
+9. البیرونی کے زمین کے رداس کے طریقے میں زاویہ ناپنے، پہاڑ کی اونچائی، مقامی زمین اور فضائی انکسار کی ممکنہ غلطیوں کو نظرانداز نہ کریں۔ مشہور عددی درستی کے دعوے کو بغیر تنقیدی حوالہ نہ دہرائیں۔
+10. یہ نہ کہیں کہ نشاۃِ ثانیہ یا جدید سائنس صرف ابن الہیثم کی وجہ سے وجود میں آئی۔ علمی اثرات کثیر لسانی اور کثیر صدیوں پر پھیلے ہوتے ہیں۔
+11. قدیم طبیعی فلسفے کے اندر فلسفہ اور علمِ کلام کی روایتوں کو ایک دوسرے میں ضم نہ کریں۔
+12. کسی قرآنی آیت یا حدیث کو "سائنسی پیش گوئی" قرار دینے سے پہلے مستند متن، تفسیر، حدیثی تخریج اور اہلِ علم کی نظرثانی ضروری ہے۔
+
+## تحقیقی پروفائل کی جانچ فہرست — 10 نمبر
+
+| معیار | نمبر |
 |---|---:|
-| Accurate identity, chronology and context | 2 |
-| Work or contribution described accurately | 2 |
-| Explains evidence, mathematics or experiment | 2 |
-| Distinguishes established evidence from uncertain claims | 2 |
-| Uses two traceable sources and gives a balanced lesson | 2 |
-| **Total** | **10** |
+| شخصیت، تاریخ اور علمی ماحول کی درست شناخت | 2 |
+| اصل تصنیف یا تحقیق کی درست وضاحت | 2 |
+| استعمال شدہ مشاہدے، تجربے یا ریاضی کی وضاحت | 2 |
+| مستند اثر اور غیر یقینی دعوے میں فرق | 2 |
+| دو قابلِ سراغ علمی مآخذ اور متوازن نتیجہ | 2 |
+| **کل** | **10** |
 
-### Discussion prompts
+## مکالماتی سوالات
 
-- Why is a controlled experiment more informative than an uncontrolled observation?
-- What is the difference between a historical contribution and a modern scientific theory?
-- How did translation and collaboration shape scientific development?
-- What are the limits of the camera obscura as an analogy for the human eye?
+- کسی قدیم نظریے کو جدید علم کے معیار سے جانچتے وقت کون سی تاریخی احتیاط ضروری ہے؟
+- کسی سائنسی کتاب کے ترجمے میں مفہوم بدل جانے کا خطرہ کیوں رہتا ہے؟
+- کیا ریاضی کے بغیر طبیعی مشاہدے کو مکمل طور پر سمجھا جا سکتا ہے؟ اپنی دلیل دیں۔
+- ایک محقق کو اپنی پیمائش کی غیر یقینی کے بارے میں کیا بتانا چاہیے؟
 
-**Teacher boundary:** This key is not a scholarly approval, clinical/engineering instruction, fatwa or substitute for specialist review.
+**استاد کے لیے نوٹ:** یہ جواب نامہ علمی منظوری، فتویٰ، جدید انجینئرنگ ہدایات یا کسی ماہر کی نظرثانی کا متبادل نہیں۔
