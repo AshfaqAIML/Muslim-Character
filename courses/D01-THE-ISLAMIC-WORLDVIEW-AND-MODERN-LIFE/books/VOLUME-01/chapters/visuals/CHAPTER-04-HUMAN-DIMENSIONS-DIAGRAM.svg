@@ -1,23 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">Integrated Human Dimensions</title>
-<desc id="desc">An educational diagram showing body, intellect, will and spiritual life as interrelated dimensions of a human being, surrounded by the ideas of responsibility, dignity and context. It does not depict the soul or unseen realities.</desc>
-<rect width="1200" height="760" fill="#f7f5ef"/>
-<text x="600" y="70" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#203047">انسان: مربوط اور کثیرالجہتی وجود</text>
-<text x="600" y="112" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#52616b">The human person: integrated dimensions, not isolated compartments</text>
-<circle cx="600" cy="385" r="120" fill="#203047"/>
-<text x="600" y="376" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#fff">انسان</text>
-<text x="600" y="414" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#fff">Human person</text>
-<g stroke="#72818c" stroke-width="4" fill="none"><path d="M500 320 L350 235"/><path d="M700 320 L850 235"/><path d="M500 450 L350 535"/><path d="M700 450 L850 535"/></g>
-<g font-family="Arial,sans-serif" text-anchor="middle">
-<rect x="150" y="160" width="300" height="145" rx="22" fill="#dce9e6" stroke="#5a8179" stroke-width="3"/>
-<text x="300" y="215" font-size="28" font-weight="700" fill="#203047">جسم</text><text x="300" y="254" font-size="19" fill="#203047">Body · health and needs</text>
-<rect x="750" y="160" width="300" height="145" rx="22" fill="#e6e2f2" stroke="#8176a7" stroke-width="3"/>
-<text x="900" y="215" font-size="28" font-weight="700" fill="#203047">عقل</text><text x="900" y="254" font-size="19" fill="#203047">Intellect · learning and reflection</text>
-<rect x="150" y="465" width="300" height="145" rx="22" fill="#f4e7ce" stroke="#b18a49" stroke-width="3"/>
-<text x="300" y="520" font-size="28" font-weight="700" fill="#203047">ارادہ و اختیار</text><text x="300" y="559" font-size="19" fill="#203047">Will · choice and accountability</text>
-<rect x="750" y="465" width="300" height="145" rx="22" fill="#e8e8df" stroke="#78806b" stroke-width="3"/>
-<text x="900" y="520" font-size="28" font-weight="700" fill="#203047">روحانی پہلو</text><text x="900" y="559" font-size="19" fill="#203047">Spiritual life · faith and purpose</text>
-</g>
-<rect x="265" y="660" width="670" height="58" rx="16" fill="#203047"/>
-<text x="600" y="697" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#fff">Dignity · Responsibility · Human context</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Human Dimensions: An Integrated Learning Map</title>
+  <desc id="desc">A non-literal educational diagram placing the human being at the centre, surrounded by six interacting dimensions: fitrah and spiritual orientation, body and health, reason and learning, will and responsibility, emotion and relationships, and moral development. The diagram does not depict a soul or anatomy.</desc>
+  <rect width="1200" height="820" rx="28" fill="#F6F4EF"/>
+  <text x="600" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#182B3A">Human Nature: An Integrated View</text>
+  <text x="600" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#52616B">A teaching framework — not a literal map of the soul or the body</text>
+
+  <g stroke="#AAB9C2" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M600 400 L310 250"/>
+    <path d="M600 400 L890 250"/>
+    <path d="M600 400 L310 555"/>
+    <path d="M600 400 L890 555"/>
+    <path d="M600 400 L600 220"/>
+    <path d="M600 400 L600 660"/>
+  </g>
+
+  <rect x="390" y="330" width="420" height="140" rx="24" fill="#173B50"/>
+  <text x="600" y="385" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF">The Human Person</text>
+  <text x="600" y="423" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#E5EEF2">Created, honoured and responsible</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="70" y="165" width="330" height="145" rx="18" fill="#E5EEF3" stroke="#6C91A3" stroke-width="2"/>
+    <text x="235" y="212" text-anchor="middle" font-size="25" font-weight="700" fill="#173B50">Fitrah &amp; Orientation</text>
+    <text x="235" y="251" text-anchor="middle" font-size="18" fill="#344955">Innate disposition;</text>
+    <text x="235" y="279" text-anchor="middle" font-size="18" fill="#344955">nurtured through guidance</text>
+
+    <rect x="800" y="165" width="330" height="145" rx="18" fill="#E9EEE6" stroke="#7D9976" stroke-width="2"/>
+    <text x="965" y="212" text-anchor="middle" font-size="25" font-weight="700" fill="#284631">Body &amp; Health</text>
+    <text x="965" y="251" text-anchor="middle" font-size="18" fill="#405448">Needs, safety, rest,</text>
+    <text x="965" y="279" text-anchor="middle" font-size="18" fill="#405448">care and accessibility</text>
+
+    <rect x="70" y="485" width="330" height="145" rx="18" fill="#F5EBDD" stroke="#B68A53" stroke-width="2"/>
+    <text x="235" y="532" text-anchor="middle" font-size="25" font-weight="700" fill="#5C4020">Reason &amp; Learning</text>
+    <text x="235" y="571" text-anchor="middle" font-size="18" fill="#66533F">Reflection, knowledge,</text>
+    <text x="235" y="599" text-anchor="middle" font-size="18" fill="#66533F">questions and judgement</text>
+
+    <rect x="800" y="485" width="330" height="145" rx="18" fill="#F1E8F1" stroke="#9B7F9F" stroke-width="2"/>
+    <text x="965" y="532" text-anchor="middle" font-size="25" font-weight="700" fill="#503B55">Will &amp; Responsibility</text>
+    <text x="965" y="571" text-anchor="middle" font-size="18" fill="#584B5B">Choice within limits;</text>
+    <text x="965" y="599" text-anchor="middle" font-size="18" fill="#584B5B">accountability and context</text>
+
+    <rect x="420" y="145" width="360" height="120" rx="18" fill="#F7E9E6" stroke="#BD8276" stroke-width="2"/>
+    <text x="600" y="190" text-anchor="middle" font-size="24" font-weight="700" fill="#66382F">Ruh &amp; Spiritual Life</text>
+    <text x="600" y="227" text-anchor="middle" font-size="17" fill="#684B45">A dimension treated with epistemic humility</text>
+
+    <rect x="420" y="610" width="360" height="135" rx="18" fill="#E8EDF5" stroke="#7D91B4" stroke-width="2"/>
+    <text x="600" y="658" text-anchor="middle" font-size="24" font-weight="700" fill="#344565">Emotion &amp; Relationships</text>
+    <text x="600" y="696" text-anchor="middle" font-size="18" fill="#495A72">Belonging, care, community</text>
+    <text x="600" y="722" text-anchor="middle" font-size="18" fill="#495A72">and moral development</text>
+  </g>
+
+  <text x="600" y="785" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#52616B">Dimensions overlap and influence one another; none alone defines a person's worth.</text>
 </svg>
