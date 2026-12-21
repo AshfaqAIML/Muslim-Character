@@ -4,7 +4,7 @@
 **Book:** *Living Islam: The Foundations, Structure and Practice of the Muslim Faith*  
 **Urdu working title:** اسلام کی سمجھ: شریعت، فقہ، ایمان اور احسان  
 **Academic level:** Foundation II–Intermediate · Ages 11–19  
-**Status:** 10 / 12 first editorial drafts
+**Status:** 11 / 12 first editorial drafts
 
 | Chapter | Urdu title | Manuscript | Separate answer key | Status |
 |---:|---|---|---|---|
@@ -18,7 +18,7 @@
 | 08 | اہلِ سنت مسلمان فقہی مذاہب کی پیروی کیوں کرتے ہیں؟ | [Chapter 8](./CHAPTER-08-WHY-SUNNI-MUSLIMS-FOLLOW-MADHHABS.md) | [Key](./answer-keys/CHAPTER-08-ANSWER-KEY.md) | First editorial draft |
 | 09 | فقہ حنفی کا تعارف | [Chapter 9](./CHAPTER-09-INTRODUCTION-TO-HANAFI-SCHOOL.md) | [Key](./answer-keys/CHAPTER-09-ANSWER-KEY.md) | First editorial draft |
 | 10 | اجماع، قیاس اور اسلامی فقہی استدلال | [Chapter 10](./CHAPTER-10-IJMA-QIYAS-ISLAMIC-LEGAL-REASONING.md) | [Key](./answer-keys/CHAPTER-10-ANSWER-KEY.md) | First editorial draft |
-| 11 | عبادت، اخلاق اور معاشرتی ذمہ داری | Planned | Planned | Not started |
+| 11 | عبادت، اخلاق اور معاشرتی ذمہ داری | [Chapter 11](./CHAPTER-11-WORSHIP-ETHICS-AND-SOCIAL-RESPONSIBILITY.md) | [Key](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | First editorial draft |
 | 12 | اسلام کو ایک مکمل طرزِ زندگی کے طور پر اپنانا | Planned | Planned | Not started |
 
 ## Chapter production requirements
