@@ -6,7 +6,7 @@
 
 **All 17 chapters are authorised for sequential working-draft production; specialist review and approval remain separate gates.**
 
-The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have research and specialist-review dossiers. Chapters 01–05 now have Urdu-first learner working drafts. Each of Chapters 01–05 has a preliminary source register and instructor answer key; Chapters 02–05 each have two original educational SVG visuals. Chapters 06–17 remain authorised for sequential drafting.
+The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have research and specialist-review dossiers. Chapters 01–06 now have Urdu-first learner working drafts. Each of Chapters 01–06 has a preliminary source register and instructor answer key. Chapters 02–05 each have two original educational SVG visuals. Chapter 06's two proposed visuals remain intentionally deferred until its selected proof, terminology and theological framing receive specialist approval. Chapters 07–17 remain authorised for sequential drafting.
 
 ### Course-wide drafting authorisation
 
@@ -14,7 +14,7 @@ The project owner has authorised the preparation of working drafts for **Chapter
 
 This authorisation removes the production block only. It does **not** mean that the course blueprint or any chapter has passed specialist review, and it does not grant scholarly approval, educational approval, doctrinal authority, clearance for unsupervised teaching or publication permission. D-06 review by qualified philosophy and kalam specialists remains required before scholarly/educational approval or publication. Educational, editorial, safeguarding, Urdu/Arabic and accessibility reviews remain separate.
 
-Chapters 01–05 are **unreviewed working drafts**. The same draft-only status applies to every chapter produced under this authorisation. Religious interpretation, historical framing, terminology and philosophical/theological claims remain subject to qualified review and correction. Qur'an and Hadith passages must not be quoted unless the exact wording, translation, context and edition have been verified and registered.
+Chapters 01–06 are **unreviewed working drafts**. The same draft-only status applies to every chapter produced under this authorisation. Religious interpretation, historical framing, terminology and philosophical/theological claims remain subject to qualified review and correction. Qur'an and Hadith passages must not be quoted unless the exact wording, translation, context and edition have been verified and registered.
 
 Chapter 02's outline contains a duplicated topic entry/numbering issue. This is an editorial issue to log and reconcile against the outline; it is not a course-wide drafting block. Do not reproduce duplicated material in the manuscript merely because it appears twice in the planning file. Record any proposed correction transparently for editorial confirmation.
 
@@ -72,6 +72,11 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - [Chapter 05 — production package README](books/VOLUME-01/chapters/CHAPTER-05-README.md)
 - [Chapter 05 — fallacy field guide](books/VOLUME-01/chapters/visuals/CHAPTER-05-FALLACY-FIELD-GUIDE.svg)
 - [Chapter 05 — media fallacy log](books/VOLUME-01/chapters/visuals/CHAPTER-05-MEDIA-FALLACY-LOG.svg)
+- [Chapter 06 — Metaphysics and the Question of Existence learner working draft](books/VOLUME-01/chapters/CHAPTER-06-METAPHYSICS-AND-EXISTENCE.md)
+- [Chapter 06 instructor answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Chapter 06 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Chapter 06 production package README](books/VOLUME-01/chapters/CHAPTER-06-README.md)
+
 - [Chapter 05 pre-drafting research and review dossier](books/VOLUME-01/research-dossiers/CHAPTER-05-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
 - [Chapter 06 — Metaphysics and the Question of Existence outline](books/VOLUME-01/chapter-outlines/CHAPTER-06-OUTLINE.md)
 - [Chapter 06 pre-drafting research and review dossier](books/VOLUME-01/research-dossiers/CHAPTER-06-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
@@ -98,16 +103,17 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - Planned volumes: 2 · Planned chapters: 17
 - Target age: 17+ · Prerequisites: A02, D01 and D02
 - Primary language: Urdu (Arabic for verified revealed texts; English supplementary)
-- Learner manuscripts: **5 working drafts / 17 authorised** (12 remain to be drafted)
-- Preliminary source registers: **5**
-- Teacher answer keys: **5**
+- Learner manuscripts: **6 working drafts / 17 authorised** (11 remain to be drafted)
+- Preliminary source registers: **6**
+- Teacher answer keys: **6**
 - Chapter 02 educational SVG visuals: **2**
 - Chapter 03 educational SVG visuals: **2**
 - Chapter 04 educational SVG visuals: **2**
 - Chapter 05 educational SVG visuals: **2**
+- Chapter 06 visual assets: **deferred pending specialist approval** (not included in the total)
 - Total educational SVG visuals: **8**
 - Approved manuscripts: **0**
-- Current stage: **5/17 working drafts prepared; all 17 authorised for sequential drafting**. D-03, D-04 and D-06 remain open as structural/review gates**
+- Current stage: **6/17 working drafts prepared; all 17 authorised for sequential drafting**. D-03, D-04 and D-06 remain open as structural/review gates**
 
 ## Chapter commissioning sequence
 
