@@ -2034,3 +2034,28 @@ The package covers Tawheed as the centre, creation and the human trust, worship 
 **Next authorised work:** obtain D-03/D-04 decisions, appoint specialists, resolve the examples selection, and complete D-06 review. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. Scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain separate and open.
 
 **Status:** Pre-drafting preparation only. No scholarly approval or publication clearance is implied.
+
+
+## D03 — Chapter 05 — Valid Arguments and Fallacies
+
+**Current state (21 December 2026):** The Chapter 05 pre-drafting research and specialist-review dossier is committed. Chapters 01–04 also have dossiers. No learner manuscript, teacher answer key or final teaching visuals have been created. Current D03 manuscript progress remains **0/17**.
+
+**Dossier:** [Chapter 05 — Valid Arguments and Fallacies pre-drafting research and review dossier](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/research-dossiers/CHAPTER-05-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md).
+
+**Conceptual guardrails:** Formal fallacies such as affirming the consequent and denying the antecedent are invalid because of their form. Informal fallacy assessment depends on content, relevance, context and purpose. The working catalogue is representative, not exhaustive or universally agreed. Appeals to authority, popularity and emotion are not automatically fallacious; assess competence/relevance, what the popularity claim is meant to establish, and whether emotion is relevant or substitutes for evidence. Slippery-slope arguments require scrutiny of the causal links and probabilities. Ad hominem does not by itself refute a claim, though relevant source credibility or conflicts of interest may be investigated.
+
+**Practical-activity safeguard:** The outline asks learners to collect five fallacies from a week's media. Learners must not force a diagnosis to meet the quota. “Not enough evidence to identify a fallacy” is an acceptable finding. Use dated, contextualised public examples or teacher-selected anonymised examples; do not expose private accounts or defamatory allegations. The learner must reconstruct the argument fairly before naming any defect and respond to the substance without humiliating the speaker.
+
+**Blocking decisions and evidence requirements:**
+- D-03 — curriculum owner must approve, revise or reject the proposed chapter-to-volume allocation.
+- D-04 — curriculum owner must approve, revise or reject the proposed two-part grouping.
+- D-06 — qualified philosophy/logic and kalam specialists must review the D03 blueprint and this chapter's account of reasoning and fallacies before manuscript writing.
+- Review the formal schemas and approve their symbolic/Urdu teaching sequence.
+- Approve a contextualised, representative informal fallacy set and qualifications for authority, popularity, emotion, ad hominem and slippery slope.
+- Confirm approved scholarly orientation and appoint named reviewers.
+- Review the media activity for source/date, context, privacy, non-defamation and neutrality.
+- Lock printed editions and any religious-source editions before quotation. All dossier references remain UNVERIFIED research leads.
+
+**Next authorised work:** obtain D-03/D-04 decisions, appoint specialists and complete D-06 review of the logic/fallacies blueprint. Only after the manuscript gate is explicitly cleared may the learner manuscript and answer key be commissioned. Scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain separate and open.
+
+**Status:** Pre-drafting preparation only. No scholarly approval or publication clearance is implied.
