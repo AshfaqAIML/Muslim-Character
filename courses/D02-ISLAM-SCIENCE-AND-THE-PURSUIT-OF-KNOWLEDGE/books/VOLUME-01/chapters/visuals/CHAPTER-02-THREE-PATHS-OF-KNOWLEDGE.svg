@@ -1,29 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">علم کے تین راستے</title>
-<desc id="desc">اردو خاکہ وحی، عقل اور مشاہدے کے الگ کردار اور ان کے مشترک ذمہ دارانہ استعمال کو دکھاتا ہے۔</desc>
-<rect width="1200" height="760" rx="28" fill="#f7f5ef"/>
-<text x="600" y="72" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="40" fill="#173b35">علم کے تین راستے</text>
-<text x="600" y="116" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="22" fill="#52645d">الگ دائرے، واضح حدود، ذمہ دارانہ فہم</text>
-<g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
-<rect x="55" y="180" width="320" height="245" rx="22" fill="#e4eee8" stroke="#557d6b" stroke-width="4"/>
-<text x="215" y="235" font-size="36" fill="#173b35">وحی</text>
-<text x="215" y="290" font-size="25" fill="#284d45">ہدایت اور اخلاقی سمت</text>
-<text x="215" y="340" font-size="21" fill="#405e52">نص • زبان • سیاق</text>
-<text x="215" y="377" font-size="21" fill="#405e52">تفسیر • معتبر اصول</text>
-<rect x="440" y="180" width="320" height="245" rx="22" fill="#e9e6f2" stroke="#7c75a0" stroke-width="4"/>
-<text x="600" y="235" font-size="36" fill="#343052">عقل</text>
-<text x="600" y="290" font-size="25" fill="#454064">فہم اور استدلال</text>
-<text x="600" y="340" font-size="21" fill="#5b5676">منطق • موازنہ</text>
-<text x="600" y="377" font-size="21" fill="#5b5676">تنقیدی غور • دلیل</text>
-<rect x="825" y="180" width="320" height="245" rx="22" fill="#f4e9dc" stroke="#aa8052" stroke-width="4"/>
-<text x="985" y="235" font-size="36" fill="#674624">مشاہدہ</text>
-<text x="985" y="290" font-size="25" fill="#765432">قدرتی دنیا کا مطالعہ</text>
-<text x="985" y="340" font-size="21" fill="#826747">پیمائش • تجربہ</text>
-<text x="985" y="377" font-size="21" fill="#826747">شواہد • تکرار</text>
-<path d="M215 425 V485 H600 M600 425 V485 M985 425 V485 H600 V525" fill="none" stroke="#7b8b82" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="300" y="525" width="600" height="115" rx="22" fill="#173b35"/>
-<text x="600" y="573" font-size="31" fill="#ffffff">ذمہ دارانہ فہم اور عمل</text>
-<text x="600" y="613" font-size="21" fill="#e6eee9">علمی دیانت • حدود کا اعتراف • انسانوں کی خدمت</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">وحی، عقل اور مشاہدہ — علم کے تین راستے</title>
+<desc id="desc">اردو تعلیمی خاکہ وحی، عقل اور مشاہدے و تجربے کے الگ سوالات، ذرائع اور حدود کو واضح کرتا ہے اور انہیں ذمہ دارانہ فہم سے جوڑتا ہے۔</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f8f5"/><stop offset="1" stop-color="#edf2ef"/></linearGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#1c2c28" flood-opacity=".09"/></filter>
+</defs>
+<rect width="1440" height="900" rx="34" fill="url(#bg)"/>
+<text x="720" y="88" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="46" font-weight="700" fill="#163a34">وحی، عقل اور مشاہدہ</text>
+<text x="720" y="137" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="25" fill="#52655e">الگ دائرے، مختلف طریقے، ذمہ دارانہ فہم</text>
+<g filter="url(#shadow)">
+  <rect x="75" y="205" width="390" height="395" rx="28" fill="#ffffff" stroke="#668c7b" stroke-width="3"/>
+  <rect x="525" y="205" width="390" height="395" rx="28" fill="#ffffff" stroke="#8c83ad" stroke-width="3"/>
+  <rect x="975" y="205" width="390" height="395" rx="28" fill="#ffffff" stroke="#b18a5c" stroke-width="3"/>
 </g>
-<text x="600" y="700" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="18" fill="#52645d">تعلیمی خاکہ؛ تینوں راستوں کو ایک ہی طریقۂ تحقیق قرار نہیں دیتا</text>
+<g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+  <rect x="75" y="205" width="390" height="92" rx="28" fill="#e5f0e9"/>
+  <text x="270" y="267" font-size="41" font-weight="700" fill="#173f35">وحی</text>
+  <text x="270" y="352" font-size="27" font-weight="700" fill="#244f43">بنیادی سوال</text>
+  <text x="270" y="393" font-size="24" fill="#3e5e53">ہدایت، مقصد اور</text>
+  <text x="270" y="429" font-size="24" fill="#3e5e53">دینی ذمہ داری کیا ہے؟</text>
+  <line x1="125" y1="460" x2="415" y2="460" stroke="#d5e3da" stroke-width="2"/>
+  <text x="270" y="506" font-size="23" fill="#365f51">متن • سنت • زبان</text>
+  <text x="270" y="543" font-size="23" fill="#365f51">سیاق • تفسیر • اصول</text>
+  <text x="270" y="576" font-size="18" fill="#687d73">تخصصی دینی رہنمائی درکار</text>
+
+  <rect x="525" y="205" width="390" height="92" rx="28" fill="#eeebf6"/>
+  <text x="720" y="267" font-size="41" font-weight="700" fill="#433a68">عقل</text>
+  <text x="720" y="352" font-size="27" font-weight="700" fill="#4b426f">بنیادی سوال</text>
+  <text x="720" y="393" font-size="24" fill="#5d5680">دلیل اور نتیجے میں</text>
+  <text x="720" y="429" font-size="24" fill="#5d5680">کیا منطقی ربط ہے؟</text>
+  <line x1="575" y1="460" x2="865" y2="460" stroke="#e0dced" stroke-width="2"/>
+  <text x="720" y="506" font-size="23" fill="#5a527f">منطق • موازنہ</text>
+  <text x="720" y="543" font-size="23" fill="#5a527f">استدلال • خود تنقیدی</text>
+  <text x="720" y="576" font-size="18" fill="#77708f">مقدمات اور دلیل کی جانچ</text>
+
+  <rect x="975" y="205" width="390" height="92" rx="28" fill="#f6ecdf"/>
+  <text x="1170" y="267" font-size="41" font-weight="700" fill="#76532f">مشاہدہ و تجربہ</text>
+  <text x="1170" y="352" font-size="27" font-weight="700" fill="#805b35">بنیادی سوال</text>
+  <text x="1170" y="393" font-size="24" fill="#806344">قابلِ مشاہدہ دنیا میں</text>
+  <text x="1170" y="429" font-size="24" fill="#806344">کیا دیکھا اور ناپا گیا؟</text>
+  <line x1="1025" y1="460" x2="1315" y2="460" stroke="#eadac6" stroke-width="2"/>
+  <text x="1170" y="506" font-size="23" fill="#846342">پیمائش • نمونہ</text>
+  <text x="1170" y="543" font-size="23" fill="#846342">تجربہ • شواہد • تکرار</text>
+  <text x="1170" y="576" font-size="18" fill="#8d765c">طریقۂ کار اور حدود واضح</text>
+</g>
+<path d="M270 610 V664 H720 M720 610 V664 M1170 610 V664 H720 V690" fill="none" stroke="#82918a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="250" y="690" width="940" height="125" rx="26" fill="#183e36" filter="url(#shadow)"/>
+<g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" text-anchor="middle">
+  <text x="720" y="747" font-size="35" font-weight="700" fill="#ffffff">ذمہ دارانہ فہم اور عمل</text>
+  <text x="720" y="786" font-size="23" fill="#e1eee7">علمی دیانت • سیاق • حدود کا اعتراف • متعلقہ ماہر سے رجوع</text>
+</g>
+<text x="720" y="866" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="19" fill="#62736b">تعلیمی خاکہ: یہ تینوں ذرائع ایک ہی قسم کے ثبوت یا ایک دوسرے کے متبادل نہیں۔</text>
 </svg>
