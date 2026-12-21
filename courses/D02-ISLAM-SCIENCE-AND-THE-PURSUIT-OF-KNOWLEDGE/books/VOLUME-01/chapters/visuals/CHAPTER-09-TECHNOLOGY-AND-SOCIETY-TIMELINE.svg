@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="850" viewBox="0 0 1300 850" role="img" aria-labelledby="title desc">
+<title id="title">Geography, chemistry and technology timeline</title>
+<desc id="desc">A broad historical timeline placing paper's spread into Baghdad by the late eighth century, the gradual formation of Jabirian alchemical texts in the ninth and later centuries, medieval astrolabe refinement, al-Idrisi's twelfth-century geography, agricultural manuals such as Ibn al-Awwam's late twelfth-century work, and Ibn Battuta's fourteenth-century travels. It emphasizes overlapping traditions rather than a single linear invention sequence.</desc>
+<rect width="1300" height="850" fill="#f6f4ec"/>
+<text x="650" y="58" text-anchor="middle" font-family="sans-serif" font-size="36" font-weight="700" fill="#233849">جغرافیہ، کیمیا اور ٹیکنالوجی: تاریخی جھلک</text>
+<text x="650" y="98" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#5b6d72">An overview of selected developments · not a complete chronology</text>
+<line x1="150" y1="210" x2="1150" y2="210" stroke="#78909a" stroke-width="6" stroke-linecap="round"/>
+<g fill="#fff" stroke="#3f7880" stroke-width="5">
+<circle cx="190" cy="210" r="14"/><circle cx="410" cy="210" r="14"/><circle cx="650" cy="210" r="14"/><circle cx="870" cy="210" r="14"/><circle cx="1110" cy="210" r="14"/>
+</g>
+<g font-family="sans-serif" fill="#233849" text-anchor="middle">
+<text x="190" y="170" font-size="24" font-weight="700">8ویں صدی</text>
+<text x="410" y="170" font-size="24" font-weight="700">9ویں–10ویں</text>
+<text x="650" y="170" font-size="24" font-weight="700">11ویں–12ویں</text>
+<text x="870" y="170" font-size="24" font-weight="700">12ویں صدی</text>
+<text x="1110" y="170" font-size="24" font-weight="700">14ویں صدی</text>
+</g>
+<g font-family="sans-serif">
+<rect x="70" y="270" width="230" height="260" rx="18" fill="#e5efed" stroke="#789b91" stroke-width="2"/>
+<text x="185" y="315" text-anchor="middle" font-size="22" font-weight="700" fill="#23474a">کاغذ سازی</text>
+<text x="185" y="355" text-anchor="middle" font-size="18" fill="#405b61">چین سے وسطی ایشیا</text>
+<text x="185" y="384" text-anchor="middle" font-size="18" fill="#405b61">اور پھر بغداد تک</text>
+<text x="185" y="435" text-anchor="middle" font-size="17" fill="#526a70">اواخر آٹھویں صدی</text>
+<text x="185" y="476" text-anchor="middle" font-size="16" fill="#526a70">تاریخِ پھیلاؤ طویل اور</text>
+<text x="185" y="500" text-anchor="middle" font-size="16" fill="#526a70">کئی رابطوں پر مبنی تھی</text>
+<rect x="330" y="270" width="230" height="260" rx="18" fill="#f1eadb" stroke="#b99e6d" stroke-width="2"/>
+<text x="445" y="315" text-anchor="middle" font-size="22" font-weight="700" fill="#55452d">جابری متون</text>
+<text x="445" y="355" text-anchor="middle" font-size="18" fill="#665942">مادّوں، آلات اور</text>
+<text x="445" y="384" text-anchor="middle" font-size="18" fill="#665942">عملی طریقوں پر بحث</text>
+<text x="445" y="435" text-anchor="middle" font-size="17" fill="#665942">متون: 9ویں اور بعد کے ادوار</text>
+<text x="445" y="476" text-anchor="middle" font-size="16" fill="#665942">مصنفانہ نسبت پر</text>
+<text x="445" y="500" text-anchor="middle" font-size="16" fill="#665942">علمی اختلاف موجود</text>
+<rect x="590" y="270" width="230" height="260" rx="18" fill="#e6edf4" stroke="#8297ad" stroke-width="2"/>
+<text x="705" y="315" text-anchor="middle" font-size="22" font-weight="700" fill="#344d68">اسطرلاب</text>
+<text x="705" y="355" text-anchor="middle" font-size="18" fill="#4c6176">قدیم بنیادوں پر</text>
+<text x="705" y="384" text-anchor="middle" font-size="18" fill="#4c6176">اسلامی دنیا میں ترقی</text>
+<text x="705" y="435" text-anchor="middle" font-size="17" fill="#4c6176">مختلف صدیوں میں</text>
+<text x="705" y="476" text-anchor="middle" font-size="16" fill="#4c6176">وقت، فلکی پیمائش</text>
+<text x="705" y="500" text-anchor="middle" font-size="16" fill="#4c6176">اور سمت کے حسابات</text>
+<rect x="850" y="270" width="230" height="260" rx="18" fill="#eee6ef" stroke="#a38ba6" stroke-width="2"/>
+<text x="965" y="315" text-anchor="middle" font-size="22" font-weight="700" fill="#57465f">الادریسی</text>
+<text x="965" y="355" text-anchor="middle" font-size="18" fill="#65576e">نُزہۃ المشتاق</text>
+<text x="965" y="384" text-anchor="middle" font-size="18" fill="#65576e">متن اور نقشے</text>
+<text x="965" y="435" text-anchor="middle" font-size="17" fill="#65576e">وسطی 12ویں صدی</text>
+<text x="965" y="476" text-anchor="middle" font-size="16" fill="#65576e">علاقائی اور عالمی</text>
+<text x="965" y="500" text-anchor="middle" font-size="16" fill="#65576e">جغرافیائی مواد</text>
+<rect x="1110" y="270" width="120" height="260" rx="18" fill="#e5efed" stroke="#789b91" stroke-width="2"/>
+<text x="1170" y="315" text-anchor="middle" font-size="21" font-weight="700" fill="#23474a">رحلہ</text>
+<text x="1170" y="355" text-anchor="middle" font-size="17" fill="#405b61">ابن بطوطہ</text>
+<text x="1170" y="400" text-anchor="middle" font-size="16" fill="#405b61">14ویں صدی</text>
+<text x="1170" y="458" text-anchor="middle" font-size="15" fill="#526a70">سفر و</text>
+<text x="1170" y="482" text-anchor="middle" font-size="15" fill="#526a70">مشاہدہ</text>
+</g>
+<rect x="70" y="580" width="1160" height="190" rx="20" fill="#ffffff" stroke="#9aa7a2" stroke-width="2"/>
+<text x="650" y="625" text-anchor="middle" font-family="sans-serif" font-size="25" font-weight="700" fill="#233849">ٹیکنالوجی اور معاشرہ</text>
+<g font-family="sans-serif" font-size="19" fill="#526a70" text-anchor="middle">
+<rect x="105" y="660" width="245" height="72" rx="12" fill="#e5efed"/><text x="227" y="705">علمی کتاب اور ریکارڈ</text>
+<rect x="380" y="660" width="245" height="72" rx="12" fill="#f1eadb"/><text x="502" y="705">دھات، شیشہ اور رنگ</text>
+<rect x="655" y="660" width="245" height="72" rx="12" fill="#e6edf4"/><text x="777" y="705">وقت، سفر اور سمت</text>
+<rect x="930" y="660" width="245" height="72" rx="12" fill="#eee6ef"/><text x="1052" y="705">کھیتی اور آبپاشی</text>
+</g>
+<text x="650" y="815" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#667a7d">Selected examples only. Technologies have overlapping, multi-regional histories; dates and attributions require source verification.</text>
+</svg>
