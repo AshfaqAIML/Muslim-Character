@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D01
 
-This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapters 01–11 now have expanded Urdu-first educational drafts and updated teaching packages. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
+This is the D01 course architecture and manuscript workspace. Chapters 01–12 have initial editorial packages. Chapters 01–12 now have expanded Urdu-first educational drafts and updated teaching packages. All manuscripts remain drafts; source collation, scholarly and educational review, editorial checks and publication gates remain open.
 
 ## Documents
 
@@ -16,7 +16,7 @@ This is the D01 course architecture and manuscript workspace. Chapters 01–12 h
 - Core textbook: *The Islamic Worldview: Humanity, Knowledge, Society and the Meaning of Life*
 - Planned volumes: 1 · Planned chapters: 12
 - Target age: 14–25 · Prerequisites: A01–A03
-- Status: **12/12 initial chapter packages committed; Chapters 01–11 expanded; all source and publication review gates remain open**
+- Status: **12/12 initial chapter packages committed; Chapters 01–12 expanded; all source and publication review gates remain open**
 
 ## Chapter production progress
 
@@ -59,17 +59,24 @@ Online Qur'anic and academic locators were checked for discovery only. All final
 
 ### Chapter 12 — Living With an Islamic Worldview Today
 
-**Initial five-file editorial package committed on 21 December 2026.** The package contains an Urdu-first manuscript, separate teacher answer key, preliminary source and verification register, Six-Part Worldview Framework SVG and Contemporary Decision Worksheet SVG. It follows the approved three-topic outline: (1) assemble the six-part framework—reality, purpose, knowledge, responsibility, freedom and identity—and express it in daily and weekly life; (2) work through a contemporary case, respect legitimate scholarly differences and write a reasoned decision; and (3) practise annual worldview review, choose beneficial scholarly companionship and close the course with a clearly identified original Urdu supplication.
+**Expanded Urdu-first educational draft committed on 21 December 2026.** The learner manuscript (44,886 characters) now integrates the six-part D01 teaching synthesis—reality, purpose, knowledge, responsibility, freedom and identity—and explains how the dimensions interact without reducing the framework to a mechanical formula, formal creed or replacement for detailed scholarship.
 
-The case study is explicitly hypothetical and concerns a potentially AI-generated viral claim. It teaches verification, restraint, correction and referral to technical expertise; it does not claim that detection tools can conclusively authenticate all media. The six-part framework is identified as a pedagogical synthesis of the course, not a formal creed formula or direct scriptural quotation. The closing Urdu supplication is original course wording, not a transmitted Qur'anic or Prophetic text.
+The three official topics remain intact: (1) assembling the framework into one sentence and daily, weekly and annual expressions; (2) applying it to a contemporary dilemma, distinguishing verified facts from uncertainty and respecting legitimate scholarly disagreement; and (3) the examined life through annual review, beneficial intellectual companionship and the course's closing supplication. The worked AI/media case remains explicitly hypothetical and teaches responsible verification rather than forensic deepfake identification.
 
-No Qur'anic or Hadith wording is quoted. Course-level Qur'anic locators 2:30, 2:143, 4:135, 16:90, 17:70, 49:13, 51:56 and 67:2 remain UNVERIFIED. Hadith source areas in Sahih al-Bukhari and Sahih Muslim require exact report, edition-specific numbering, wording and commentary verification. Classical works are research directions only, not verified citations. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly review, printed-source collation, specialist Hadith verification, AI/media technical review, Urdu/Arabic proofreading, educational, safeguarding, editorial and accessibility checks remain pending. No scholarly approval or publication clearance is implied.
+The manuscript clarifies the distinction between provenance, file integrity, authenticity of depiction, accuracy of a claim and context. It draws on NIST's overview of synthetic-content transparency, the C2PA Content Credentials explainer, the NeurIPS 2025 AIGIBench study, UNESCO's media and information literacy framework and Stanford's Civic Online Reasoning research. Their dates, tested contexts and limits are recorded; no detector is presented as a final authority. Online research review is not a full technical literature review.
 
-- [Chapter 12 manuscript](books/VOLUME-01/chapters/CHAPTER-12-LIVING-WITH-AN-ISLAMIC-WORLDVIEW-TODAY.md)
-- [Teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
-- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
-- [Six-part worldview framework](books/VOLUME-01/chapters/visuals/CHAPTER-12-SIX-PART-WORLDVIEW-FRAMEWORK.svg)
-- [Contemporary decision worksheet](books/VOLUME-01/chapters/visuals/CHAPTER-12-CONTEMPORARY-DECISION-WORKSHEET.svg)
+The annual worldview review is a private reflective tool—not a measure of faith, piety, mental health or human worth. The closing Urdu supplication is original course wording, not a Qur'anic verse, transmitted Hadith or prescribed formula.
+
+The expanded teacher key is 19,096 characters; the preliminary source and verification register is 20,840 characters; and the dedicated expanded-draft pending-work checklist is 12,204 characters. Two original non-depictive SVGs have been redesigned: the Six-Question Worldview Learning Framework and the Contemporary Decision Analysis and Review Worksheet. Title, description and ARIA metadata are present; browser and print rendering inspection remains pending.
+
+All religious source entries remain UNVERIFIED pending selected printed Mushaf, translation, tafsir, Hadith and classical-edition collation. Qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi scholarly review, technical AI/media review, Urdu/Arabic proofreading, educational, safeguarding, privacy, inclusion, accessibility and editorial checks remain open. No scholarly approval, fatwa, technical forensic report, psychological assessment or publication clearance is implied.
+
+- [Expanded learner manuscript](books/VOLUME-01/chapters/CHAPTER-12-LIVING-WITH-AN-ISLAMIC-WORLDVIEW-TODAY.md)
+- [Expanded teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Expanded preliminary source and verification register](books/VOLUME-01/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Six-question worldview learning framework](books/VOLUME-01/chapters/visuals/CHAPTER-12-SIX-PART-WORLDVIEW-FRAMEWORK.svg)
+- [Contemporary decision analysis worksheet](books/VOLUME-01/chapters/visuals/CHAPTER-12-CONTEMPORARY-DECISION-WORKSHEET.svg)
+- [Expanded-draft pending-work checklist](books/VOLUME-01/chapters/pending-work/CHAPTER-12-EXPANDED-DRAFT-PENDING-WORK.md)
 
 ### Chapter 11 — Identity and the Muslim Ummah
 
