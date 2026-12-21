@@ -11,7 +11,7 @@
 
 ## موجودہ حیثیت
 
-A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ابواب کے منظور شدہ catalogue sequence کے مطابق ابتدائی تعلیمی ڈھانچا تیار کیا گیا ہے۔ ابواب 1–11 کے اردو اداریاتی مسودے، الگ استاد کی جوابی کلیدیں اور اصل غیر تصویری SVG خاکے شامل ہیں۔
+A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ابواب کے منظور شدہ catalogue sequence کے مطابق ابتدائی تعلیمی ڈھانچا تیار کیا گیا ہے۔ ابواب 1–12 کے اردو اداریاتی مسودے، الگ استاد کی جوابی کلیدیں، ابتدائی ماخذی رجسٹر/زیرِ التوا فہرستیں اور اصل غیر تصویری SVG خاکے شامل ہیں۔
 
 یہ پہلا اداریاتی مسودہ ہے، حتمی نصابی یا علمی منظوری نہیں۔ قرآن و حدیث کے آن لائن مقامات ابتدائی طور پر درج ہیں؛ منتخب مطبوعہ مصادر سے مقابلہ، اہلِ علم کی نظرِ ثانی، اردو تدوین اور تعلیمی جائزہ باقی ہیں۔
 
@@ -74,6 +74,12 @@ A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ا�
 - [Chapter 11 pending-work checklist](./reviews/CHAPTER-11-PENDING-WORK.md)
 - [Chapter 11 visual — Worship to Ethics](./assets/A03-CH11-WORSHIP-TO-ETHICS-FLOW.svg)
 - [Chapter 11 visual — Social Duties Checklist](./assets/A03-CH11-SOCIAL-DUTIES-CHECKLIST.svg)
+- [Chapter 12 — اسلام کو ایک مکمل طرزِ زندگی کے طور پر اپنانا](./chapters/CHAPTER-12-LIVING-ISLAM-AS-A-COMPLETE-WAY-OF-LIFE.md)
+- [Chapter 12 teacher answer key](./chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Chapter 12 preliminary source register](./reviews/CHAPTER-12-SOURCE-REGISTER.md)
+- [Chapter 12 pending-work checklist](./reviews/CHAPTER-12-PENDING-WORK.md)
+- [Chapter 12 visual — Complete Way of Life Synthesis](./assets/A03-CH12-COMPLETE-WAY-OF-LIFE-SYNTHESIS.svg)
+- [Chapter 12 visual — Next Learning Journey Map](./assets/A03-CH12-NEXT-LEARNING-JOURNEY-MAP.svg)
 - [Visual asset register](./assets/README.md)
 
 ## Teaching and age adaptation
@@ -107,7 +113,7 @@ A03 کا الگ course workspace قائم کر دیا گیا ہے۔ بارہ ا�
 
 Continue the twelve chapters in the [chapter index](./chapters/README.md) in the same order as the Master Curriculum Catalogue. Each chapter requires a full Urdu manuscript, a separate teacher-facing answer key, chapter-end references and an original non-depictive visual where it improves learning.
 
-**Next chapter:** Chapter 12 — اسلام کو ایک مکمل طرزِ زندگی کے طور پر اپنانا۔
+**Chapter drafting status:** All 12 chapters now have first editorial drafts and separate answer keys. The next production phase is course-level source collation, qualified review, final assessment and production QA; no chapter is marked scholar-approved.
 
 
 ## Architecture documents (planning)
