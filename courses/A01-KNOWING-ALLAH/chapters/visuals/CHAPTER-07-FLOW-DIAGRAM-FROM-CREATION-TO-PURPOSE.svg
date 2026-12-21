@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" role="img" aria-labelledby="title desc">
+  <title id="title">تخلیق سے مقصد تک — ایک تعلیمی خاکہ</title>
+  <desc id="desc">A non-depictive educational flow diagram connecting reflection on creation, knowing Allah, worship, trust and responsibility, ethical action, accountability and the Hereafter. No divine or unseen beings are illustrated.</desc>
+  <rect width="1280" height="900" fill="#f5f7f4"/>
+  <rect x="32" y="28" width="1216" height="844" rx="30" fill="#ffffff" stroke="#cbd8d0" stroke-width="2"/>
+  <text x="640" y="88" text-anchor="middle" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="40" fill="#234c40">تخلیق سے مقصد تک</text>
+  <text x="640" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#596a61">انسانی زندگی کے مقصد اور ذمہ داری کا تعلیمی خاکہ</text>
+  <g font-family="Noto Sans Arabic, sans-serif" text-anchor="middle">
+    <rect x="330" y="170" width="620" height="88" rx="18" fill="#eef4ef" stroke="#c1d3c5" stroke-width="2"/>
+    <text x="640" y="205" font-size="27" fill="#254c40">اللہ تعالیٰ کی تخلیق</text>
+    <text x="640" y="236" font-size="18" fill="#52665a">کائنات اور اپنی ذات میں نشانیوں پر غور</text>
+    <path d="M640 258 V300 M628 288 L640 302 L652 288" stroke="#6a8474" stroke-width="4" fill="none"/>
+    <rect x="330" y="305" width="620" height="88" rx="18" fill="#f2f5ee" stroke="#d2d8c8" stroke-width="2"/>
+    <text x="640" y="340" font-size="27" fill="#45583b">معرفت اور پہچان</text>
+    <text x="640" y="371" font-size="18" fill="#657257">معتبر تعلیم سے اللہ تعالیٰ کو جاننا</text>
+    <path d="M640 393 V435 M628 423 L640 437 L652 423" stroke="#6a8474" stroke-width="4" fill="none"/>
+    <rect x="330" y="440" width="620" height="88" rx="18" fill="#eaf2f1" stroke="#c4d7d2" stroke-width="2"/>
+    <text x="640" y="475" font-size="27" fill="#315650">عبادت اور اطاعت</text>
+    <text x="640" y="506" font-size="18" fill="#54706a">فرائض، دعا، نیت اور اچھا کردار</text>
+    <path d="M640 528 V570 M628 558 L640 572 L652 558" stroke="#6a8474" stroke-width="4" fill="none"/>
+    <rect x="130" y="575" width="1020" height="105" rx="18" fill="#f7f3e9" stroke="#ddd2b8" stroke-width="2"/>
+    <text x="640" y="615" font-size="27" fill="#665637">امانت اور ذمہ داری</text>
+    <text x="640" y="648" font-size="19" fill="#76694d">اپنی ذات • خاندان • علم و مال • معاشرہ • ماحول</text>
+    <path d="M640 680 V720 M628 708 L640 722 L652 708" stroke="#6a8474" stroke-width="4" fill="none"/>
+    <rect x="330" y="725" width="620" height="90" rx="18" fill="#edf3eb" stroke="#cbd8c7" stroke-width="2"/>
+    <text x="640" y="762" font-size="27" fill="#3e5c3b">عمل اور جواب دہی</text>
+    <text x="640" y="793" font-size="18" fill="#5f715a">دنیا میں انتخاب، آخرت میں حساب</text>
+  </g>
+  <text x="640" y="850" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="17" fill="#596a61">یہ تصوراتی تعلیمی خاکہ ہے؛ تفصیلی دینی مفاہیم کی تدریس کے لیے معتبر مصادر سے رجوع کریں۔</text>
+</svg>
