@@ -1,25 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
-<title id="title">One-week freedom journal</title>
-<desc id="desc">A printable seven-day reflection worksheet with columns for a choice, pressure or habit, purpose, impact on others and one improvement. It reminds learners not to record sensitive private information.</desc>
-<rect width="1200" height="820" fill="#f8fafc"/>
-<text x="600" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172554">My One-Week Freedom Journal</text>
-<text x="600" y="98" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#475569">Reflect on choices, purpose, discipline and the rights of others</text>
-<g font-family="Arial,sans-serif" fill="#172554">
-<rect x="45" y="140" width="1110" height="570" rx="12" fill="#fff" stroke="#64748b" stroke-width="2"/>
-<rect x="45" y="140" width="1110" height="70" rx="12" fill="#dbeafe"/>
-<path d="M45 210 H1155 M45 281 H1155 M45 352 H1155 M45 423 H1155 M45 494 H1155 M45 565 H1155 M45 636 H1155" stroke="#94a3b8" stroke-width="2"/>
-<path d="M120 140 V710 M345 140 V710 M565 140 V710 M770 140 V710 M960 140 V710" stroke="#94a3b8" stroke-width="2"/>
-<g font-size="17" font-weight="700" text-anchor="middle">
-<text x="82" y="181">Day</text><text x="232" y="171">My choice</text><text x="232" y="192" font-size="14">What did I decide?</text>
-<text x="455" y="171">Pressure / habit</text><text x="455" y="192" font-size="14">What influenced me?</text>
-<text x="667" y="171">Purpose</text><text x="667" y="192" font-size="14">What mattered?</text>
-<text x="865" y="171">Others</text><text x="865" y="192" font-size="14">Any impact?</text>
-<text x="1057" y="171">Next step</text><text x="1057" y="192" font-size="14">One improvement</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
+<title id="title">Seven-day freedom reflection journal</title>
+<desc id="desc">Printable seven-day worksheet with space for a choice, pressure or habit, purpose, effects on others and one next step. Privacy reminder says personal disclosures are not required and fictional examples are acceptable.</desc>
+<rect width="1400" height="980" fill="#fff"/>
+<text x="700" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#172554">My Seven-Day Freedom Journal</text>
+<text x="700" y="101" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#475569">Choice • Purpose • Self-discipline • Rights of others</text>
+<text x="90" y="150" font-family="Arial,sans-serif" font-size="18" fill="#334155">Name (optional): ______________________________</text><text x="875" y="150" font-family="Arial,sans-serif" font-size="18" fill="#334155">Week beginning: __________________</text>
+<rect x="55" y="185" width="1290" height="650" fill="#fff" stroke="#475569" stroke-width="2.5" rx="12"/><rect x="55" y="185" width="1290" height="92" fill="#e2e8f0" rx="12"/>
+<path d="M55 277 H1345 M55 356 H1345 M55 435 H1345 M55 514 H1345 M55 593 H1345 M55 672 H1345 M55 751 H1345" stroke="#94a3b8" stroke-width="2"/><path d="M140 185 V835 M420 185 V835 M670 185 V835 M930 185 V835 M1160 185 V835" stroke="#94a3b8" stroke-width="2"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#172554">
+<text x="97" y="230" font-size="20" font-weight="700">Day</text><text x="280" y="223" font-size="19" font-weight="700">My choice</text><text x="280" y="250" font-size="15">What did I decide?</text>
+<text x="545" y="223" font-size="19" font-weight="700">Pressure / habit</text><text x="545" y="250" font-size="15">What influenced me?</text>
+<text x="800" y="223" font-size="19" font-weight="700">Purpose</text><text x="800" y="250" font-size="15">What mattered?</text>
+<text x="1045" y="223" font-size="19" font-weight="700">Effect on others</text><text x="1045" y="250" font-size="15">Any rights or needs?</text>
+<text x="1250" y="223" font-size="18" font-weight="700">Next step</text><text x="1250" y="250" font-size="15">One improvement</text>
+<g font-size="22" font-weight="700"><text x="97" y="326">1</text><text x="97" y="405">2</text><text x="97" y="484">3</text><text x="97" y="563">4</text><text x="97" y="642">5</text><text x="97" y="721">6</text><text x="97" y="800">7</text></g>
 </g>
-<g font-size="19" font-weight="700" text-anchor="middle">
-<text x="82" y="253">1</text><text x="82" y="324">2</text><text x="82" y="395">3</text><text x="82" y="466">4</text><text x="82" y="537">5</text><text x="82" y="608">6</text><text x="82" y="679">7</text>
-</g>
-</g>
-<rect x="75" y="735" width="1050" height="55" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-<text x="600" y="769" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#78350f">Keep this private if you wish. Do not record sensitive personal details or information about others.</text>
+<rect x="70" y="863" width="1260" height="78" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="700" y="894" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#78350f">Privacy reminder</text><text x="700" y="921" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#78350f">Do not record sensitive details about yourself or others. Keep the journal private; a fictional example is acceptable.</text>
 </svg>
