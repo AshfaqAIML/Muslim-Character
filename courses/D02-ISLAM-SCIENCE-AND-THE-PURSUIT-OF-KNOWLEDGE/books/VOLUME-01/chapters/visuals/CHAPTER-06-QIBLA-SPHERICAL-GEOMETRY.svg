@@ -1,16 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">قبلہ اور کروی مثلثات</title><desc id="desc">تصوری خاکہ جس میں کرہ ارض پر مقام الف اور مکہ مکرمہ کے مقام ب کو بڑی دائرہ نما قوس سے جوڑا گیا ہے۔ عرض البلد اور طول البلد سے سمت کے حساب کا تصور دکھایا گیا ہے، نقشہ یا فقہی ہدایت نہیں۔</desc>
-<defs><style>.t{font-family:Arial,'Noto Sans Arabic',sans-serif;fill:#172033}.h{font-size:34px;font-weight:700}.sub{font-size:19px;fill:#475569}.lab{font-size:23px;font-weight:700}.small{font-size:18px}.sphere{fill:#f8fafc;stroke:#334155;stroke-width:3}.grid{fill:none;stroke:#94a3b8;stroke-width:2}.route{fill:none;stroke:#0f766e;stroke-width:5;stroke-dasharray:10 7}.pt{fill:#0f766e;stroke:#fff;stroke-width:3}</style></defs>
-<rect width="1200" height="760" fill="#fff"/><text x="600" y="58" text-anchor="middle" class="t h">قبلہ کی سمت: کروی جیومیٹری کا تصور</text><text x="600" y="98" text-anchor="middle" class="t sub">دو جغرافیائی مقامات کے درمیان بڑی دائرہ نما سمت</text>
-<circle cx="405" cy="385" r="235" class="sphere"/>
-<ellipse cx="405" cy="385" rx="235" ry="85" class="grid"/><ellipse cx="405" cy="385" rx="110" ry="235" class="grid"/>
-<path d="M175 385H635M405 150V620" class="grid"/>
-<path d="M290 220 Q405 280 520 220M290 550 Q405 490 520 550" class="grid"/>
-<path d="M255 270 Q390 320 525 510" class="route"/>
-<circle cx="255" cy="270" r="10" class="pt"/><circle cx="525" cy="510" r="10" class="pt"/>
-<text x="210" y="238" class="t lab">مقام الف</text><text x="535" y="535" class="t lab">مکہ مکرمہ</text>
-<rect x="700" y="180" width="430" height="125" rx="16" fill="#f8fafc" stroke="#64748b" stroke-width="2"/><text x="730" y="225" class="t lab">جغرافیائی نقاط</text><text x="730" y="265" class="t small">عرض البلد اور طول البلد</text>
-<rect x="700" y="340" width="430" height="125" rx="16" fill="#f8fafc" stroke="#64748b" stroke-width="2"/><text x="730" y="385" class="t lab">کروی مثلثات</text><text x="730" y="425" class="t small">کرۂ ارض پر سمت اور زاویہ کا حساب</text>
-<rect x="700" y="500" width="430" height="125" rx="16" fill="#f8fafc" stroke="#64748b" stroke-width="2"/><text x="730" y="545" class="t lab">عملی استعمال</text><text x="730" y="585" class="t small">جدول، آلات اور جدید حسابی طریقے</text>
-<text x="600" y="700" text-anchor="middle" class="t sub">یہ تعلیمی خاکہ ہے، پیمانے کے مطابق نقشہ یا نماز کے لیے انفرادی سمت کا آلہ نہیں۔</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="940" viewBox="0 0 1440 940" role="img" aria-labelledby="title desc">
+<title id="title">قبلہ کی سمت اور کروی جیومیٹری</title>
+<desc id="desc">ایک تصوری کرہ جس پر مقام A اور مکہ مکرمہ کو عظیم دائرے کی قوس سے جوڑا گیا ہے۔ مقام A پر مقامی شمال اور ابتدائی سمتی مماس کا تصور دکھایا گیا ہے۔ دائیں جانب جغرافیائی نقاط، کروی مثلثات اور true north و magnetic north کے فرق کی وضاحت ہے۔ یہ پیمانے کے مطابق نقشہ یا انفرادی نماز کے لیے سمت کا آلہ نہیں۔</desc>
+<defs>
+<style>
+.t{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;direction:rtl;unicode-bidi:plaintext;fill:#172033}
+.title{font-size:38px;font-weight:700}.sub{font-size:20px;fill:#475569}
+.sphere{fill:#f8fafc;stroke:#334155;stroke-width:3}
+.grid{fill:none;stroke:#94a3b8;stroke-width:2}
+.arc{fill:none;stroke:#0f766e;stroke-width:7;stroke-linecap:round;stroke-dasharray:13 8}
+.tangent{fill:none;stroke:#b45309;stroke-width:5;stroke-linecap:round}
+.north{fill:none;stroke:#334155;stroke-width:4;stroke-linecap:round}
+.point{fill:#0f766e;stroke:#ffffff;stroke-width:3}
+.panel{fill:#ffffff;stroke:#64748b;stroke-width:2;rx:18}
+.head{font-size:24px;font-weight:700}
+.body{font-size:18px;fill:#475569}
+.note{fill:#e2e8f0;stroke:#64748b;stroke-width:2;rx:16}
+.noteText{font-size:18px;fill:#334155}
+</style>
+<marker id="arrNorth" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#334155"/></marker>
+<marker id="arrTangent" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#b45309"/></marker>
+</defs>
+<rect width="1440" height="940" fill="#f8fafc"/>
+<text class="t title" x="720" y="64" text-anchor="middle">قبلہ کی سمت: کروی جیومیٹری کا تصور</text>
+<text class="t sub" x="720" y="103" text-anchor="middle">دو جغرافیائی مقامات کے درمیان عظیم دائرے اور ابتدائی سمت کا مطالعہ</text>
+
+<!-- Globe -->
+<circle class="sphere" cx="390" cy="460" r="300"/>
+<ellipse class="grid" cx="390" cy="460" rx="300" ry="108"/>
+<ellipse class="grid" cx="390" cy="460" rx="150" ry="300"/>
+<path class="grid" d="M90 460H690M390 160V760"/>
+<path class="grid" d="M150 310Q390 390 630 310M150 610Q390 530 630 610"/>
+<!-- Great circle arc; schematic only -->
+<path class="arc" d="M235 315Q320 285 420 405Q505 500 565 585"/>
+<circle class="point" cx="235" cy="315" r="12"/>
+<circle class="point" cx="565" cy="585" r="12"/>
+<text class="t head" x="182" y="286" text-anchor="middle">مقام A</text>
+<text class="t head" x="600" y="627" text-anchor="middle">مکہ مکرمہ</text>
+<text class="t body" x="413" y="370" text-anchor="middle">عظیم دائرے کی قوس</text>
+
+<!-- North and tangent at A -->
+<path class="north" d="M235 315L235 220" marker-end="url(#arrNorth)"/>
+<text class="t body" x="235" y="197" text-anchor="middle">مقامی شمال</text>
+<path class="tangent" d="M235 315L330 290" marker-end="url(#arrTangent)"/>
+<text class="t body" x="322" y="260" text-anchor="middle">ابتدائی سمت</text>
+
+<!-- Right explanations -->
+<rect class="panel" x="770" y="165" width="600" height="140"/>
+<text class="t head" x="1070" y="210" text-anchor="middle">جغرافیائی نقاط</text>
+<text class="t body" x="1070" y="252" text-anchor="middle">عرض البلد (φ) اور طول البلد (λ)</text>
+<text class="t body" x="1070" y="280" text-anchor="middle">مقام A اور مکہ کے نقاط معلوم ہونا ضروری ہیں</text>
+
+<rect class="panel" x="770" y="335" width="600" height="150"/>
+<text class="t head" x="1070" y="380" text-anchor="middle">کروی مثلثات</text>
+<text class="t body" x="1070" y="422" text-anchor="middle">کرہ کی سطح پر قوسوں اور زاویوں کے تعلقات</text>
+<text class="t body" x="1070" y="452" text-anchor="middle">عظیم دائرہ دو مقامات کو سطح پر جوڑتا ہے</text>
+
+<rect class="panel" x="770" y="515" width="600" height="150"/>
+<text class="t head" x="1070" y="560" text-anchor="middle">ابتدائی bearing</text>
+<text class="t body" x="1070" y="602" text-anchor="middle">مقام A پر قوس کے ساتھ چلنے کی ابتدائی سمت</text>
+<text class="t body" x="1070" y="632" text-anchor="middle">عموماً حقیقی شمال سے گھڑی کی سمت زاویہ</text>
+
+<rect class="panel" x="770" y="695" width="600" height="120"/>
+<text class="t head" x="1070" y="738" text-anchor="middle">شمال کی دو صورتیں</text>
+<text class="t body" x="1070" y="778" text-anchor="middle">True North اور Magnetic North مختلف ہو سکتے ہیں</text>
+
+<rect class="note" x="65" y="835" width="1310" height="70"/>
+<text class="t noteText" x="720" y="864" text-anchor="middle">یہ تصوری خاکہ ہے، پیمانے کے مطابق نقشہ یا انفرادی نماز کے لیے قبلہ کمپاس نہیں۔</text>
+<text class="t noteText" x="720" y="891" text-anchor="middle">حقیقی حساب جغرافیائی نقاط، مقناطیسی انحراف، آلے اور متعلقہ فقہی رہنمائی کے مطابق جانچا جائے۔</text>
 </svg>
