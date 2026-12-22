@@ -1,3 +1,16 @@
+## 22 December 2026 — D04 Chapter 04 initial Urdu-first working package
+
+- Added the approximately 40,371-character, 494-line Urdu-primary learner manuscript for **Chapter 04 — The Origin and Order of the Universe**.
+- Added a separate preliminary instructor answer key, chapter-specific preliminary source register, package README and pending-work checklist.
+- Added two original non-depictive SVG visuals: Origins Evidence Timeline and Fine-tuning Explainer.
+- Covered cosmic expansion, the hot Big Bang model, redshift, CMB, primordial light elements, inflation, large-scale order, fine-tuning and probability cautions, plus Hubble tension and DESI dark-energy analyses as current, model-dependent research examples.
+- Distinguished scientific observations, scientific models and philosophical/theological inferences. The manuscript does not describe Big Bang as an ordinary central explosion or as proof of creation from absolute nothing; it does not present CMB as a view of the Big Bang instant; and it does not invent fine-tuning probability values.
+- No Qur'anic Arabic, translation, Hadith text/number or classical quotation is reproduced. Digital NASA, DESI, ACT, H0DN, National Academies and academic philosophy locators appear in the preliminary source register, but full literature collation and specialist verification remain pending.
+- Updated the Chapter 04 outline, consolidated course outline, Volume I chapter index and book specification, D04 README and architecture, central courses directory, course-status dashboard, central pending-work tracker and changelog.
+- Fetched all seven new package files from GitHub main. Both SVGs passed basic XML structure checks; visual rendering, specialist review, complete source verification and publication approval are not claimed.
+
+---
+
 ## 22 December 2026 — D04 Chapter 03 initial Urdu-first working package
 
 - Added the approximately 37,531-character, 474-line Urdu-primary learner manuscript for **Chapter 03 — The Question of Allah's Existence**.
