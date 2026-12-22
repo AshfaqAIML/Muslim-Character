@@ -2,7 +2,7 @@
 
 **The Digital Muslim: Faith, Identity, Privacy and Responsibility in the Technology Age**
 
-**Status:** First-draft production underway. Chapters 01–14 initial packages committed; Chapter 15 remains outline-only. No chapter is approved.
+**Status:** First-draft production underway. Chapters 01–15 initial packages committed; course-wide review pending. No chapter is approved.
 
 ## Chapter 01 — Technology as a Human Tool
 
@@ -186,6 +186,19 @@
 
 **Production state:** Initial Urdu-first seven-file working package committed. The manuscript covers honest listings, clear contracts, truthful reviews, return/grievance handling, UPI and wallet safety, RBI digital-lending/KFS scope, BNPL debt and riba questions, crypto/VDA risks, FIU-IND's limited AML/CFT role, responsible advertising/data targeting and a private buyer/seller code. It does not give personal financial advice or a product-specific fatwa. All religious source leads remain UNVERIFIED; legal, financial, scholarly, educational, safeguarding, language, visual rendering, accessibility, editorial and publication reviews remain open.
 
+## Chapter 15 — Building a Responsible Digital Life
+
+- [Learner manuscript](CHAPTER-15-BUILDING-A-RESPONSIBLE-DIGITAL-LIFE.md)
+- [Instructor answer key](answer-keys/CHAPTER-15-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-15-SOURCE-REGISTER.md)
+- [Seven-domain framework poster](visuals/CHAPTER-15-SEVEN-DOMAINS-POSTER.svg)
+- [Personal and family digital covenant template](visuals/CHAPTER-15-DIGITAL-COVENANT-TEMPLATE.svg)
+- [Package README](CHAPTER-15-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-15-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-15-OUTLINE.md)
+
+**Production state:** Initial Urdu-first seven-file working package committed. The final chapter synthesises D05 through seven domains—identity, time, speech, privacy, relationships, tools and money—then provides weekly/monthly review, personal and reciprocal family covenant templates, review dates, digital ihsan, beneficial-content sharing and a closing original Urdu personal supplication. C05 Chapter 09 remains the owner of detailed parent-facing online-risk and safeguarding curriculum. Religious source leads remain UNVERIFIED. Course-wide consistency, family/safeguarding, scholarly, educational, Urdu/RTL, rendered-visual, accessibility, editorial and publication reviews remain open.
+
 ## Official chapter sequence
 
 1. Technology as a Human Tool — initial package committed; review pending.
@@ -202,4 +215,4 @@
 12. Copyright, Plagiarism and Digital Ownership — initial package committed; review pending.
 13. Misinformation, Deepfakes and Verification — initial package committed; review pending.
 14. Online Commerce and Digital Finance — initial package committed; review pending.
-15. Building a Responsible Digital Life — outline only.
+15. Building a Responsible Digital Life — initial package committed; course-wide review pending.
