@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Architecture status:** The book specification and 15 chapter outlines remain planning documents. An initial Urdu-first working package for Chapter 01 was committed on 22 December 2026; Chapters 02–15 remain outline-only. No chapter has been approved by qualified scholars, and all religious quotations require source verification before use.
 
 ## Book Identity
 
