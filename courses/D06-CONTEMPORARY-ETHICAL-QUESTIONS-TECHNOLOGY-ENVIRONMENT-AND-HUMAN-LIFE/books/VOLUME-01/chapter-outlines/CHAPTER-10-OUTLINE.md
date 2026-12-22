@@ -9,9 +9,11 @@
 - **Volume:** I
 - **Chapter Number:** 10
 - **Target Learner:** 17+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first working package committed — review pending (22 December 2026)
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-first working package committed on 22 December 2026.** This page remains the controlling outline. The learner manuscript, instructor answer key, preliminary source register, two original SVG visuals, chapter README and pending-work checklist are now present. Nothing in the package has been reviewed or approved by qualified scholars; religious interpretation and source leads remain subject to the repository's verification workflow.
+
+**Package links:** [Learner manuscript](../chapters/CHAPTER-10-GENETICS-AND-EMERGING-BIOTECHNOLOGY.md) · [Instructor answer key](../chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md) · [Source register](../chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md) · [Package README](../chapters/CHAPTER-10-README.md) · [Pending work](../chapters/pending-work/CHAPTER-10-PENDING-WORK.md) · [Visual 1](../chapters/visuals/CHAPTER-10-GENETICS-ETHICS-MAP.svg) · [Visual 2](../chapters/visuals/CHAPTER-10-POSITION-PAPER-GUIDE.svg)
 
 ## Chapter Purpose
 
@@ -87,14 +89,17 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
-## Future Chapter Development
+## Current Development and Review State
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first working draft committed
+- Instructor answer key: Initial separate draft committed
+- Preliminary source collation: Initial register committed; Qur'an, Hadith, classical and Barelvi Hanafi entries remain UNVERIFIED / NEEDS-SCHOLAR-REVIEW
+- Visuals: Two original SVG working diagrams committed
+- Clinical genetics / gene therapy review: Open
+- Indian legal / data protection review: Open
+- Qualified Hanafi / Barelvi Hanafi / Ahl-e-Sunnat scholarly review: Open
+- Educational, disability-inclusion, Urdu/Arabic, safeguarding, accessibility and editorial review: Open
+- Publication: Not approved; no publication claim
 
 ## Editorial Notes
 
