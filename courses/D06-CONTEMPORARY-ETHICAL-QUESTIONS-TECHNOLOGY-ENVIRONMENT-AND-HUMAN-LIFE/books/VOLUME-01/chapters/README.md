@@ -2,7 +2,7 @@
 ## Islamic Ethics and the Challenges of the Twenty-First Century
 
 **Volume:** I of I · **Planned chapters:** 15  
-**Current production state:** Chapters 01–02 have initial Urdu-first working packages; Chapters 03–15 remain outline-only.  
+**Current production state:** Chapters 01–03 have initial Urdu-first working packages; Chapters 04–15 remain outline-only.  
 **Approval state:** No D06 chapter manuscript is approved.
 
 ## Chapter status
@@ -11,7 +11,7 @@
 |---:|---|---|---|---|---:|---|
 | 01 | Introduction to Islamic Ethics | [Learner manuscript](CHAPTER-01-INTRODUCTION-TO-ISLAMIC-ETHICS.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 02 | Human Dignity and the Preservation of Life | [Learner manuscript](CHAPTER-02-HUMAN-DIGNITY-AND-PRESERVATION-OF-LIFE.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 03 | Maqasid al-Shariah | [Outline](../chapter-outlines/CHAPTER-03-OUTLINE.md) | — | — | 0 | Outline only |
+| 03 | Maqasid al-Shariah | [Learner manuscript](CHAPTER-03-MAQASID-AL-SHARIAH.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 04 | Environmental Responsibility | [Outline](../chapter-outlines/CHAPTER-04-OUTLINE.md) | — | — | 0 | Outline only |
 | 05 | Water, Land and Natural Resources | [Outline](../chapter-outlines/CHAPTER-05-OUTLINE.md) | — | — | 0 | Outline only |
 | 06 | Climate Change and Collective Responsibility | [Outline](../chapter-outlines/CHAPTER-06-OUTLINE.md) | — | — | 0 | Outline only |
@@ -24,6 +24,16 @@
 | 13 | Public Health and Community Welfare | [Outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | 0 | Outline only |
 | 14 | New Ethical Questions and Qualified Ijtihad | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
 | 15 | Responsible Decision-Making in Contemporary Society | [Outline](../chapter-outlines/CHAPTER-15-OUTLINE.md) | — | — | 0 | Outline only |
+
+## Chapter 03 package
+
+- [README](CHAPTER-03-README.md)
+- [Pending work](pending-work/CHAPTER-03-PENDING-WORK.md)
+- [Maqasid depth chart](visuals/CHAPTER-03-MAQASID-DEPTH-CHART.svg)
+- [Maqasid analysis worksheet](visuals/CHAPTER-03-ANALYSIS-WORKSHEET.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-03-OUTLINE.md)
+
+The practical activity uses a current bioethics report published 22 December 2026 about a proposed stem-cell clinical-trial framework for autism spectrum disorder. The chapter treats the report as secondary news, distinguishes it from official regulatory documents, and does not infer treatment efficacy or issue a fatwa. All religious and classical-source leads remain UNVERIFIED.
 
 ## Chapter 02 package
 
@@ -43,5 +53,5 @@ The chapter distinguishes the religious prohibition of suicide from the pastoral
 - [Ethics method flowchart](visuals/CHAPTER-01-ETHICS-METHOD-FLOWCHART.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-01-OUTLINE.md)
 
-**First-draft coverage:** 2/15 learner manuscripts, 2/15 instructor answer keys, 2/15 preliminary source registers, 4 original SVG visuals.  
+**First-draft coverage:** 3/15 learner manuscripts, 3/15 instructor answer keys, 3/15 preliminary source registers, 6 original SVG visuals.  
 **Approved manuscripts:** 0. All source verification, specialist scholarly, educational, language, safeguarding, accessibility, editorial and publication gates remain open.
