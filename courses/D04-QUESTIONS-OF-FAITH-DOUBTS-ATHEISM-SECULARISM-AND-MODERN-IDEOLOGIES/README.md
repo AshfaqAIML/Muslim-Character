@@ -40,14 +40,19 @@ The course has 16 individual chapter outlines across two proposed volumes. Befor
 2. **D-03 volume allocation — owner decision:** the proposed 9-chapter / 7-chapter split must be approved, revised or rejected by the curriculum owner.
 3. **D-04 parts grouping — owner decision:** the proposed two-part structure must be approved, revised or rejected by the curriculum owner.
 4. **Source framework:** identify the selected printed Mushaf, Urdu translation, tafsir and Hadith editions/numbering systems before selecting any quotation. All chapter source leads must begin as UNVERIFIED; online snippets are not source verification.
-5. **Sixteen-outline audit:** compare every individual outline against the Master Curriculum Catalogue, course architecture, volume specifications, overlap register, safeguarding policy and assessment framework. Record corrections without silently changing official chapter titles or numbering.
+5. **Sixteen-outline audit — completed 22 December 2026:** see [D04 16-Chapter Outline Audit and Review-Readiness Report](research-dossiers/D04-16-OUTLINE-AUDIT-AND-REVIEW-READINESS.md). Apply the recorded corrections and specialist/owner decisions before commissioning; do not silently change official chapter titles or numbering.
 6. **Pastoral and safeguarding review:** distinguish intellectual questions from involuntary intrusive thoughts, personal distress and lived hardship. Do not diagnose, shame, coerce disclosure or offer religious content as a substitute for professional care.
 
-### Initial audit observations — not yet a full-course audit
+### Full 16-outline audit — 22 December 2026
 
-- Chapter 01 repeats the same content under Topic 02 and Topic 03 (“The questioner's types”). This duplication requires an authorised editorial correction or an explicit decision to retain it; do not silently invent a replacement topic.
-- The Volume I contents page has inconsistent punctuation in chapter titles compared with the catalogue's title conventions. Catalogue titles remain authoritative.
-- The consolidated outline currently presents the volume and parts allocations as proposals, not approvals.
+The complete repository-level audit is recorded in [D04 16-Chapter Outline Audit and Review-Readiness Report](research-dossiers/D04-16-OUTLINE-AUDIT-AND-REVIEW-READINESS.md).
+
+- All 16 outline files were fetched and checked. Chapter identity, numbering, proposed volume mapping and planned-only status are consistent with the catalogue and volume specifications.
+- Chapter 01 repeats Topic 02 verbatim as Topic 03. No replacement has been invented; obtain an authorised editorial/owner decision.
+- All 16 outlines repeat identical course-level Qur'an, Hadith and classical/academic source leads, and identical generic assessment text. These are placeholders, not chapter-specific verified sources or assessment designs.
+- All 16 individual outlines omit a dedicated safeguarding/sensitivity section, despite the central safeguarding policy. Add chapter-specific non-disclosure, age-adaptation and support safeguards before learner-facing development.
+- Material within-course overlaps (Chapters 03–04, 05–06, 08–09 and 11) and missing cross-course links (including D08, A04, D07 and E06) are documented for controlled owner review.
+- No learner manuscript, instructor key, chapter source register or teaching visual has been created. D-03, D-04 and D-06 remain open.
 
 **Production rule:** do not begin Chapter 01 manuscript drafting until the D-06 scholarly gate and required curriculum-owner decisions have documented dispositions. Once cleared, produce one complete chapter package at a time, in official syllabus order, and keep working drafts distinct from reviewed or approved manuscripts.
 
