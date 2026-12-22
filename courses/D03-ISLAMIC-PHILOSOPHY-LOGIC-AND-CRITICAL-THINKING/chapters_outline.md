@@ -1835,3 +1835,10 @@ The Urdu-first draft follows the official three-topic outline: metaethics (reali
 **Review status:** Philosophy of ethics, Plato/Hume, Sunni kalam, Ashʿarī–Māturīdī comparison, Hanafi-Māturīdī qadar/ikhtiyār, Urdu/Arabic, educational, editorial, safeguarding and accessibility reviews remain pending. D-03, D-04 and D-06 remain open.
 
 **Updated production count:** 9/17 learner working drafts; 9 preliminary source registers; 9 instructor answer keys; 8 SVG visuals; 0 approved manuscripts.
+
+
+---
+
+## Production update — Chapter 10 (22 December 2026)
+
+**Chapter 10 — Early Muslim Philosophical Traditions:** initial Urdu-first learner working draft, separate instructor answer key, preliminary source register and package README prepared in the proposed Volume II workspace. All source leads remain UNVERIFIED; no Qur'an or Hadith wording is quoted. The method-comparison visual and early-debates timeline remain deferred under the chapter dossier pending specialist review. D-03 volume placement, D-04 parts grouping, D-06 specialist review and all approval gates remain open. This is a draft-production record only.
