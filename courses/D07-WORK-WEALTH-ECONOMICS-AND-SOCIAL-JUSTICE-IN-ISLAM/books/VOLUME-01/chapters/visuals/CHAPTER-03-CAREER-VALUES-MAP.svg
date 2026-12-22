@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">کیریئر-اقدار نقشہ — Career values map</title>
+<desc id="desc">An Urdu-first decision map connecting community need, personal ability, ethical responsibility and practical realities to a reflective career choice and next step.</desc>
+<rect width="1200" height="760" rx="28" fill="#f5f6fa"/>
+<text x="600" y="72" text-anchor="middle" font-size="38" font-family="Noto Naskh Arabic, serif" fill="#26345a" direction="rtl">کیریئر-اقدار نقشہ</text>
+<text x="600" y="112" text-anchor="middle" font-size="20" fill="#58627c">A thoughtful choice balances service, capability, responsibility and real-life constraints.</text>
+<g stroke="#536ba8" stroke-width="3">
+<rect x="70" y="180" width="450" height="150" rx="24" fill="#e7edff"/><rect x="680" y="180" width="450" height="150" rx="24" fill="#e7f3ee"/>
+<rect x="70" y="380" width="450" height="150" rx="24" fill="#fff0df"/><rect x="680" y="380" width="450" height="150" rx="24" fill="#f1eaff"/>
+</g>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle" fill="#26345a">
+<text x="295" y="235" font-size="31" direction="rtl">معاشرتی ضرورت</text><text x="295" y="278" font-size="19">What real need can be served?</text>
+<text x="905" y="235" font-size="31" direction="rtl">صلاحیت و تربیت</text><text x="905" y="278" font-size="19">What can I learn and do safely?</text>
+<text x="295" y="435" font-size="31" direction="rtl">اخلاقی ذمہ داری</text><text x="295" y="478" font-size="19">Who benefits, and who may be harmed?</text>
+<text x="905" y="435" font-size="31" direction="rtl">حقیقی حالات</text><text x="905" y="478" font-size="19">Cost, access, health, family and location</text>
+</g>
+<path d="M520 255 H590 V555 H680 M680 255 H610 V555 H520 M520 455 H590 V555 M680 455 H610 V555" fill="none" stroke="#536ba8" stroke-width="3" stroke-linecap="round"/>
+<rect x="260" y="585" width="680" height="105" rx="24" fill="#26345a"/>
+<text x="600" y="628" text-anchor="middle" font-size="30" font-family="Noto Naskh Arabic, serif" fill="#ffffff" direction="rtl">سوچ سمجھ کر انتخاب + اگلا قابلِ عمل قدم</text>
+<text x="600" y="660" text-anchor="middle" font-size="18" fill="#e7edff">Reflective choice + one realistic next step</text>
+</svg>
