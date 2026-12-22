@@ -1,3 +1,17 @@
+### D06 — Chapter 06 initial Urdu-first working package — 22 December 2026
+
+**Climate Change and Collective Responsibility (موسمیاتی تبدیلی اور اجتماعی ذمہ داری)** now has an initial seven-file working package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, package README and pending-work checklist.
+
+The chapter follows the controlling three-topic structure: (1) the scientific consensus, measured warming and human contribution, unequal impacts and honest uncertainty; (2) the collective frame, *fard kifayah*, vulnerability in Muslim lands and intergenerational *amanah*; and (3) individual footprint reduction, community adaptation and evidence-led advocacy. The practical assignment is a simple carbon-footprint exercise followed by a reduction experiment in one category; use of private household data is optional and fictional data are permitted.
+
+The manuscript distinguishes IPCC's 2011–2020 estimate from WMO's 2025 annual estimate and states their baselines and periods. It does not attribute any single local weather event solely to climate change. The legal concept of *fard kifayah* is used as a framework for analysis, not as a blanket ruling on climate policies. Qur'anic, Hadith and classical fiqh leads remain UNVERIFIED pending exact-edition collation and qualified scholarly review. No revealed text or Hadith wording is reproduced as an unverified quotation.
+
+Two original SVG working diagrams contain title and descriptive metadata. XML well-formedness, browser rendering, Urdu RTL shaping, contrast, screen-reader usability and mobile scaling require separate verification. Climate-science/local J&K relevance, qualified Sunni Hanafi/Ahl-e-Sunnat fiqh and Hadith, Urdu/Arabic, educational, safeguarding, accessibility, editorial and publication reviews remain OPEN. No fatwa, scholarly approval or publication clearance is claimed.
+
+**D06 first-draft baseline after Chapter 06:** 6/15 learner manuscripts, 6/15 instructor keys, 6/15 preliminary source registers, 12 original SVG working visuals; 0 approved manuscripts.
+
+---
+
 ### D06 — Chapter 05 initial Urdu-first working package — 22 December 2026
 
 **Water, Land and Natural Resources (پانی، زمین اور قدرتی وسائل)** now has an initial seven-file package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, package README and pending-work checklist.
@@ -1101,7 +1115,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | D03 — Islamic Philosophy, Logic and Critical Thinking | 2 | Course architecture, two proposed volume specifications and 17 chapter outlines exist; Chapter 01–14 pre-drafting research/review dossiers committed; no manuscript | 0 / 17 manuscripts | Pre-drafting; D-06 specialist review, D-03/D-04 owner decisions, Chapter 02–03 outline discrepancies and Chapter 06–13 specialist reviews open |
 | D04 — Questions of Faith | 2 | Chapters 01–16 initial Urdu-primary packages committed: 16 learner manuscripts, 16 instructor keys, 16 preliminary source registers and 32 SVGs; all 16 outlines audited | 16 / 16 manuscripts | First-draft set complete; proceed to whole-course owner review of both provisional volumes and D-03/D-04 decisions, followed by D-06 qualified Aqeedah/Kalam, Prophethood/Revelation, Hadith, philosophy of religion, argumentation, comparative-religion, classical-source, education, Urdu/Arabic, pastoral/safeguarding, accessibility, editorial and publication review before release |
 | D05 — Digital Muslim | 1 | Chapter 01 initial Urdu-first package committed; Chapters 02–15 remain outline-only; all source leads UNVERIFIED | 1 / 15 manuscripts | First-draft production underway; source verification, qualified scholarly, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open |
-| D06 — Contemporary Islamic Ethics | 1 | Chapters 01–04 initial Urdu-first seven-file working packages; Chapters 05–15 outline-only; religious and classical source leads UNVERIFIED | 4 / 15 manuscripts | First-draft production underway; scholarly, environmental-science, interdisciplinary, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open |
+| D06 — Contemporary Islamic Ethics | 1 | Chapters 01–06 initial Urdu-first seven-file working packages; Chapters 07–15 outline-only; religious and classical source leads UNVERIFIED | 6 / 15 manuscripts | First-draft production underway; scholarly, environmental-science, interdisciplinary, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open |
 | D07 — Islamic Economics and Wealth | 1 | No manuscript workspace found | 0 / planned | Planned |
 | D08 — Comparative Religion | 1 | No manuscript workspace found | 0 / planned | Planned |
 
