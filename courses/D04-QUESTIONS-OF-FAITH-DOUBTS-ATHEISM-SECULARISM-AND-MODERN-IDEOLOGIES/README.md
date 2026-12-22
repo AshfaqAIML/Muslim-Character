@@ -2,8 +2,8 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D04
 
-This is the D04 course workspace. Initial Urdu-primary working packages for Chapters 01 and 02 have
-been created in Volume I. Chapters 03–16 remain at outline stage. All current
+This is the D04 course workspace. Initial Urdu-primary working packages for Chapters 01–03 have
+been created in Volume I. Chapters 04–16 remain at outline stage. All current
 teaching files are clearly labelled as drafts or preliminary materials; none is yet
 scholarly, educationally or publication-approved.
 
@@ -12,8 +12,8 @@ scholarly, educationally or publication-approved.
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
 
-- [Volume I — Questions About Allah, Revelation and Prophethood](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 01–02 initial packages; Chapters 03–09 outline-only)
-- [Volume I chapter index and Chapters 01–02 packages](books/VOLUME-01/chapters/README.md)
+- [Volume I — Questions About Allah, Revelation and Prophethood](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 01–03 initial packages; Chapters 04–09 outline-only)
+- [Volume I chapter index and Chapters 01–03 packages](books/VOLUME-01/chapters/README.md)
 - [Volume II — Modern Philosophies, Ideologies and Religious Discussion](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (7 chapter outlines)
 - [D04 curriculum-owner decision and correction sheet](research-dossiers/D04-CURRICULUM-OWNER-DECISION-AND-CORRECTION-SHEET.md) — D-03, D-04, D-06, Chapter 01 correction options, safeguards, sources, assessments and course boundaries.
 - [D04 16-Chapter Outline Audit and Review-Readiness Report](research-dossiers/D04-16-OUTLINE-AUDIT-AND-REVIEW-READINESS.md) — full outline audit.
@@ -23,7 +23,7 @@ scholarly, educationally or publication-approved.
 - Core textbook: *Faith Under Question: Understanding Difficult Questions About Islam and Religion*
 - Planned volumes: 2 · Planned chapters: 16
 - Target age: 14–25 · Prerequisites: A01, A02 and D01
-- Status: **Draft-first production underway — Chapters 01–02/16 initial packages committed; review pending**
+- Status: **Draft-first production underway — Chapters 01–03/16 initial packages committed; review pending**
 
 ## Draft-first chapter production workflow — updated 22 December 2026
 
@@ -46,11 +46,11 @@ After the owner review, arrange qualified subject-specialist review (D-06) acros
 ### Current production baseline — 22 December 2026
 
 - Chapter outlines: 16/16 audited.
-- Learner working manuscripts: 2/16 (Chapters 01–02).
-- Instructor answer keys: 2/16 (preliminary).
-- Chapter-specific preliminary source registers: 2/16.
-- Original SVG working assets: 4 (Chapters 01–02).
-- Chapters 03–16: outline-only.
+- Learner working manuscripts: 3/16 (Chapters 01–03).
+- Instructor answer keys: 3/16 (preliminary).
+- Chapter-specific preliminary source registers: 3/16.
+- Original SVG working assets: 6 (Chapters 01–03).
+- Chapters 04–16: outline-only.
 - Approved manuscripts / published chapters: 0.
 
 **Status discipline:** a draft is not a verified, reviewed, approved or published manuscript. Keep all unresolved sources and review items visible until evidence is recorded.
