@@ -2,6 +2,23 @@
 
 The curriculum owner has withdrawn the former D04 pre-drafting restrictions. **All 16 chapter drafts may now be created before the owner reviews the completed volumes and chapters.** The [D04 README](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/README.md), [course architecture](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/COURSE-ARCHITECTURE_v1.0.md), [consolidated chapter outline](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/chapters_outline.md), [decision and correction sheet](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/research-dossiers/D04-CURRICULUM-OWNER-DECISION-AND-CORRECTION-SHEET.md) and [16-outline audit](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/research-dossiers/D04-16-OUTLINE-AUDIT-AND-REVIEW-READINESS.md) have been updated to match.
 
+### D04 — Chapter 15 initial Urdu-primary working package — 22 December 2026
+
+**How to Discuss Difficult Questions Respectfully — مشکل سوالات پر باادب گفتگو کیسے کریں** has an initial Urdu-first package committed in Volume II. The manuscript follows the three official topics: Qur'anic discussion method; dialogue skills; and practising hard conversations.
+
+**Package files**
+- [Learner manuscript](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/CHAPTER-15-HOW-TO-DISCUSS-DIFFICULT-QUESTIONS-RESPECTFULLY.md)
+- [Instructor answer key](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/answer-keys/CHAPTER-15-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/source-registers/CHAPTER-15-SOURCE-REGISTER.md)
+- [Dialogue method flow](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/visuals/CHAPTER-15-DIALOGUE-METHOD-FLOW.svg)
+- [Conversation pause and exit guide](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/visuals/CHAPTER-15-CONVERSATION-PAUSE-AND-EXIT-GUIDE.svg)
+- [Package README](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/CHAPTER-15-README.md)
+- [Pending-work checklist](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/pending-work/CHAPTER-15-PENDING-WORK.md)
+
+The package teaches fair representation (steelmanning), clarification, attentive listening, disagreement mapping, graceful concessions, online privacy, and when to pause, refer or exit. All religious and academic source leads remain UNVERIFIED. The two SVGs are working assets; XML/rendering, RTL typography, contrast and accessibility checks remain open. No religious, educational, safeguarding, editorial or publication approval is implied.
+
+**D04 production baseline after Chapter 15:** 16/16 detailed outlines; 15/16 learner working manuscripts; 15/16 instructor keys; 15/16 preliminary source registers; 30 original SVG working assets; 0 approved manuscripts. Chapter 16 is the only remaining manuscript package. The 9+7 volume split and parts grouping remain provisional. Whole-course owner review, D-03/D-04 decisions, D-06 and all qualified religious, academic, educational, Urdu/Arabic, safeguarding, accessibility, editorial and publication gates remain open.
+
 **Working production sequence**
 1. Draft Chapters 01–09 under Volume I, then Chapters 10–16 under Volume II, in official catalogue order.
 2. Use the proposed 9+7 volume split and two-part grouping as working structures. D-03 and D-04 remain provisional until the owner reviews both completed volumes and all chapters.
