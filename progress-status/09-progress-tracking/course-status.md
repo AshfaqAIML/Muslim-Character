@@ -1,3 +1,19 @@
+### D06 — Chapter 04 initial Urdu-first working package — 22 December 2026
+
+**Environmental Responsibility (ماحولیاتی ذمہ داری)** now has an initial seven-file package committed on `main`: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, package README and pending-work checklist.
+
+The chapter follows its controlling outline: (1) foundations of creation-care through earth-as-prayer-space, amanah, khilafah, the planting narration and mizan; (2) ecological costs of consumption and waste, environmental injustice and intergenerational responsibility; and (3) reduce/reuse/repair, responsible water use and safe community action. The practical assignment is a seven-day household consumption audit followed by three reduction habits and a fourteen-day review.
+
+Source integrity is explicit. The earth-as-mosque narrations are limited to prayer and purification; the planting narration remains subject to selected-edition and Hadith review. For the flowing-river report, the source register records the difference between the Darussalam grade displayed for Sunan Ibn Majah 425 and the hasan assessment attributed to Shaykh Muhammad Awwamah through supporting material. No consensus is claimed. No Qur'anic text, translation or Hadith wording is reproduced. Religious and classical leads remain UNVERIFIED.
+
+UNEP's Global Resources Outlook 2024 and Food Waste Index 2024 and the IPCC 2023 Synthesis Report are used as dated, globally scoped evidence. The manuscript distinguishes report publication dates from the observation year and future projections; it does not present global estimates as local 2026 data. Chapter 05 retains detailed water/resource governance; Chapter 06 retains detailed climate science and collective climate response.
+
+Both SVGs contain title/description metadata and passed basic XML parsing/structure checks. Browser rendering, Urdu RTL shaping, screen-reader and mobile checks remain open. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly and Hadith review, environmental-science, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain OPEN. No approval or publication clearance is claimed.
+
+**D06 first-draft baseline after Chapter 04:** 4/15 learner manuscripts, 4/15 instructor keys, 4/15 preliminary source registers, 8 original SVG working visuals; 0 approved manuscripts.
+
+---
+
 ### D05 — Chapter 15 initial Urdu-first working package — 22 December 2026
 
 **Building a Responsible Digital Life (ایک ذمہ دار ڈیجیٹل زندگی کی تعمیر)** now has an initial seven-file working package committed to main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG working visuals, package README and pending-work checklist.
@@ -1069,7 +1085,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | D03 — Islamic Philosophy, Logic and Critical Thinking | 2 | Course architecture, two proposed volume specifications and 17 chapter outlines exist; Chapter 01–14 pre-drafting research/review dossiers committed; no manuscript | 0 / 17 manuscripts | Pre-drafting; D-06 specialist review, D-03/D-04 owner decisions, Chapter 02–03 outline discrepancies and Chapter 06–13 specialist reviews open |
 | D04 — Questions of Faith | 2 | Chapters 01–16 initial Urdu-primary packages committed: 16 learner manuscripts, 16 instructor keys, 16 preliminary source registers and 32 SVGs; all 16 outlines audited | 16 / 16 manuscripts | First-draft set complete; proceed to whole-course owner review of both provisional volumes and D-03/D-04 decisions, followed by D-06 qualified Aqeedah/Kalam, Prophethood/Revelation, Hadith, philosophy of religion, argumentation, comparative-religion, classical-source, education, Urdu/Arabic, pastoral/safeguarding, accessibility, editorial and publication review before release |
 | D05 — Digital Muslim | 1 | Chapter 01 initial Urdu-first package committed; Chapters 02–15 remain outline-only; all source leads UNVERIFIED | 1 / 15 manuscripts | First-draft production underway; source verification, qualified scholarly, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open |
-| D06 — Contemporary Islamic Ethics | 1 | Chapters 01–03 initial Urdu-first seven-file working packages; Chapters 04–15 outline-only; religious and classical source leads UNVERIFIED | 3 / 15 manuscripts | First-draft production underway; scholarly, medical/biomedical, interdisciplinary, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open |
+| D06 — Contemporary Islamic Ethics | 1 | Chapters 01–04 initial Urdu-first seven-file working packages; Chapters 05–15 outline-only; religious and classical source leads UNVERIFIED | 4 / 15 manuscripts | First-draft production underway; scholarly, environmental-science, interdisciplinary, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open |
 | D07 — Islamic Economics and Wealth | 1 | No manuscript workspace found | 0 / planned | Planned |
 | D08 — Comparative Religion | 1 | No manuscript workspace found | 0 / planned | Planned |
 
