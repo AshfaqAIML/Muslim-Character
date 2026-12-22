@@ -1,3 +1,24 @@
+### D05 — Chapter 05 initial Urdu-first package committed — 22 December 2026
+
+Added **Online Speech, Backbiting and Defamation (آن لائن گفتگو، غیبت اور بہتان)** to the Volume I working manuscript set.
+
+Package files:
+- [Learner manuscript](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/CHAPTER-05-ONLINE-SPEECH-BACKBITING-AND-DEFAMATION.md)
+- [Instructor answer key](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Keyboard tongue laws card](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/visuals/CHAPTER-05-KEYBOARD-TONGUE-LAWS.svg)
+- [Repair checklist](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/visuals/CHAPTER-05-REPAIR-CHECKLIST.svg)
+- [Package README](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/CHAPTER-05-README.md)
+- [Pending-work checklist](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-05-PENDING-WORK.md)
+
+The manuscript distinguishes ghibah, buhtan, rumours, criticism and general legal defamation; it does not treat all screenshots as ghibah and does not require direct private contact where this is unsafe. It includes repair, apology and reputation-restoration guidance without forcing forgiveness or public disclosure.
+
+No Qur'an or Hadith wording is quoted. All religious leads remain UNVERIFIED pending printed-source collation and qualified review. No jurisdiction-specific legal advice is offered.
+
+**Progress:** D05 now has 5/15 initial learner manuscripts, 5/15 instructor keys, 5/15 preliminary source registers and 10 SVG working visuals. All review and publication gates remain open.
+
+---
+
 ### D05 — Chapter 04 initial Urdu-first package committed — 22 December 2026
 
 Added **Time, Attention and Digital Addiction (وقت، توجہ اور ڈیجیٹل لت)** to the Volume I working manuscript set.
