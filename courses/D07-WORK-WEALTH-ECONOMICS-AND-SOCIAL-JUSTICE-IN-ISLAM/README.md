@@ -2,14 +2,12 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D07
 
-This is the D07 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the D07 course architecture workspace. **Chapter 01 has an initial Urdu-first seven-file working package; Chapters 02–14 remain outline-only.** The package is a working draft, not reviewed or approved teaching material. All scholarly, educational, language, safeguarding and publication gates remain open.
 
 ## Documents
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
+- [Volume I chapter package index](books/VOLUME-01/chapters/README.md) — Chapter 01 initial package; Chapters 02–14 outline-only
 - Volume specifications and chapter outlines:
 
 - [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (14 chapter outlines)
@@ -19,7 +17,7 @@ teaching material.
 - Core textbook: *Halal Livelihood: Islamic Economics, Financial Responsibility and Social Justice*
 - Planned volumes: 1 · Planned chapters: 14
 - Target age: 15–25; adult edition · Prerequisites: A03 and B01
-- Status: **Planned — architecture and outlines only**
+- Status: **Chapter 01 initial draft; Chapters 02–14 outline-only; review pending**
 
 ## How to write a chapter here
 
