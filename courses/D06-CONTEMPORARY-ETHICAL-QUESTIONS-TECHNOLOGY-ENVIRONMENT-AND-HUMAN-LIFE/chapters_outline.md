@@ -4,7 +4,7 @@
 
 **School:** School D — Islam and the Modern World · **Planned core textbook:** *Islamic Ethics and the Challenges of the Twenty-First Century* (1 planned volume) · **Planned chapters:** 15 across 1 volume(s)
 
-> **Status:** consolidated planning document — not a manuscript, not scholarly approval, not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
+> **Status:** consolidated planning document — not a manuscript, not scholarly approval, not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting a chapter or reviewing an existing initial working draft.
 
 ---
 
@@ -56,7 +56,7 @@
 | Prerequisites | A03, D01 and D02 |
 | Primary discipline | Contemporary ethics and applied Fiqh |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Planned — no manuscript |
+| Current production state | Chapter 01 initial Urdu-first working package committed; Chapters 02–15 outline-only; review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -152,7 +152,7 @@ This section consolidates all 15 planned chapters in their official order. Chapt
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Foundations of Islamic Ethics (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working draft — review pending (22 December 2026).
 
 **Educational purpose**
 
@@ -221,9 +221,9 @@ Why it belongs here: the chapter carries its part's purpose — introduce ethica
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (Chapter 01's two working visuals are committed; browser and accessibility checks remain open).
 - Cross-references to preserve: D05 (Technology ethics).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial Urdu-first manuscript, instructor key, preliminary source register and two SVG working visuals committed; source verification, scholarly review, educational review, editorial review and publication remain open.
 
 ---
 
@@ -1568,8 +1568,10 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The named contemporary bioethical and environmental sources are not yet assembled. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Planned — no manuscript. Architecture and outlines are planning only; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
+Current production state of this course: Chapter 01 has an initial Urdu-first seven-file working package; Chapters 02–15 remain outline-only. The architecture and outlines remain planning documents, and no scholarly approval or publication status may be claimed for any part of this course.
 
 ---
 
-**End of D06 Consolidated Chapters Outline — Version 1.0 (19 December 2026).**
+**Production note — 22 December 2026:** Chapter 01 initial working package committed; Chapters 02–15 outline-only. This status note does not alter the controlling chapter titles or approve the proposed volume/parts decisions.
+
+**End of D06 Consolidated Chapters Outline — Version 1.0 (19 December 2026; production note added 22 December 2026).**
