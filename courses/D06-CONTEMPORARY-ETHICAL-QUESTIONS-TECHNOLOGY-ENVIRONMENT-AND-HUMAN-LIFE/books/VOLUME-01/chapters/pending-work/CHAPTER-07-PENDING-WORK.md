@@ -6,6 +6,7 @@
 - [ ] Select exact printed Mushaf and approved Urdu translation; collate proposed verses, translation and recognised tafsir.
 - [ ] Verify any Hadith selected for use from exact printed collection and numbering edition; record Arabic, translation, narrator, grading authority, context and commentary.
 - [ ] Obtain qualified Sunni Hanafi/Ahl-e-Sunnat review of treatment-seeking, euthanasia, life-support withdrawal, brain death, CANH, DNR and palliative medication.
+- [ ] Verify the original Arabic and full translation/scope of IIFA Resolution 17 (5/3) (1986); distinguish its death-determination criteria from decisions about withdrawing treatment from a patient who has not been declared dead.
 - [ ] Confirm named specialist reviewer(s) and approved tradition-specific sources; do not infer Barelvi/Hanafi consensus from general Sunni or international materials.
 - [ ] Verify classical Hanafi source passages in exact editions; no guessed page numbers.
 
