@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+<title id="title">تقابلی دلیل اسکورکار — Debate Scorecard</title>
+<desc id="desc">An accessible worksheet comparing one defined argument from al-Ghazali with Ibn Rushd's response. Columns identify proposition, premises, method, reply, unresolved question and source. It awards no points for agreement.</desc>
+<rect width="1400" height="900" fill="#f7f5ef"/>
+<text x="700" y="70" text-anchor="middle" font-family="sans-serif" font-size="38" font-weight="bold" fill="#243447">تقابلی دلیل اسکورکار</text>
+<text x="700" y="112" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#46566a">Al-Ghazali and Ibn Rushd — Argument Comparison</text>
+<rect x="60" y="155" width="1280" height="95" rx="16" fill="#e8edf2" stroke="#62758a" stroke-width="2"/>
+<text x="90" y="195" font-family="sans-serif" font-size="22" font-weight="bold" fill="#243447">منتخب سوال / Question</text>
+<text x="90" y="225" font-family="sans-serif" font-size="18" fill="#243447">ایک متعین مسئلہ لکھیں؛ دونوں متون کے الگ الگ حوالہ جات درج کریں۔</text>
+<g font-family="sans-serif" fill="#243447">
+<rect x="60" y="285" width="400" height="205" rx="14" fill="#fff" stroke="#8a9aaa" stroke-width="2"/>
+<text x="85" y="325" font-size="25" font-weight="bold">امام غزالی</text><text x="85" y="358" font-size="18">Al-Ghazali</text>
+<text x="85" y="402" font-size="19">اصل دعویٰ:</text><line x1="85" y1="430" x2="430" y2="430" stroke="#9aa7b3" stroke-width="2"/>
+<text x="85" y="465" font-size="19">مقدمات / دلیل:</text>
+<rect x="500" y="285" width="400" height="205" rx="14" fill="#fff" stroke="#8a9aaa" stroke-width="2"/>
+<text x="525" y="325" font-size="25" font-weight="bold">ابن رشد</text><text x="525" y="358" font-size="18">Ibn Rushd</text>
+<text x="525" y="402" font-size="19">جواب / اعتراض:</text><line x1="525" y1="430" x2="870" y2="430" stroke="#9aa7b3" stroke-width="2"/>
+<text x="525" y="465" font-size="19">مقدمات / دلیل:</text>
+<rect x="940" y="285" width="400" height="205" rx="14" fill="#eef3ec" stroke="#82957b" stroke-width="2"/>
+<text x="965" y="325" font-size="25" font-weight="bold">طالب علم کا تجزیہ</text><text x="965" y="358" font-size="18">Learner's analysis</text>
+<text x="965" y="402" font-size="19">کیا ثابت ہوا؟</text><line x1="965" y1="430" x2="1310" y2="430" stroke="#9aa7b3" stroke-width="2"/>
+<text x="965" y="465" font-size="19">کیا غیر حل شدہ ہے؟</text>
+</g>
+<rect x="60" y="530" width="1280" height="150" rx="14" fill="#fff" stroke="#8a9aaa" stroke-width="2"/>
+<text x="90" y="570" font-family="sans-serif" font-size="24" font-weight="bold" fill="#243447">جانچ کے اصول / Evaluation criteria</text>
+<g font-family="sans-serif" font-size="20" fill="#243447">
+<text x="95" y="615">• اصل موقف کی درست نمائندگی</text><text x="470" y="615">• مقدمات اور نتیجے کی شناخت</text><text x="870" y="615">• ماخذ کی تصدیق</text>
+<text x="95" y="650">• دلیل اور دعوے میں فرق</text><text x="470" y="650">• اختلاف کی منصفانہ تعبیر</text><text x="870" y="650">• غیر یقینی بات کی نشان دہی</text>
+</g>
+<rect x="60" y="715" width="1280" height="110" rx="14" fill="#f5ece5" stroke="#a37d62" stroke-width="2"/>
+<text x="90" y="760" font-family="sans-serif" font-size="22" font-weight="bold" fill="#563b2c">اہم نوٹ</text>
+<text x="90" y="795" font-family="sans-serif" font-size="19" fill="#563b2c">کسی ایک مفکر سے اتفاق پر نمبر نہیں؛ اسکور صرف علمی صحت، استدلال اور ماخذ شناسی پر ہے۔</text>
+</svg>
