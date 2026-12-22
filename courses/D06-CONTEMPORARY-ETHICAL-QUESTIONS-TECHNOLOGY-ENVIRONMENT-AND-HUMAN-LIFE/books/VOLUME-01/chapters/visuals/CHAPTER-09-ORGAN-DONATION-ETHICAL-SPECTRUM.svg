@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">اعضا کے عطیے کا اخلاقی و فقہی جائزہ — Organ Donation Ethical Spectrum</title>
+  <desc id="desc">اردو تعلیمی چارٹ جو عطیے کی قسم، طبی ضرورت، عطیہ دہندہ کی حفاظت، آزاد رضامندی، قانونی منظوری، جسمانی حرمت اور فقہی جائزے کو الگ الگ مراحل میں دکھاتا ہے۔ یہ فتویٰ یا رضامندی فارم نہیں۔</desc>
+  <rect x="0" y="0" width="1200" height="900" fill="#f5f7fa"/>
+  <rect x="44" y="36" width="1112" height="100" rx="20" fill="#172b4d"/>
+  <text x="600" y="78" text-anchor="middle" font-size="34" font-family="Noto Naskh Arabic, serif" fill="#ffffff" direction="rtl">اعضا کے عطیے کا اخلاقی و فقہی جائزہ</text>
+  <text x="600" y="112" text-anchor="middle" font-size="19" font-family="Arial, sans-serif" fill="#dce7f5">Separate the medical, legal and Shariah questions</text>
+
+  <rect x="390" y="166" width="420" height="76" rx="16" fill="#dce9f5" stroke="#466b91" stroke-width="2"/>
+  <text x="600" y="196" text-anchor="middle" font-size="24" font-family="Noto Naskh Arabic, serif" fill="#17324f" direction="rtl">عطیے کی صورت پہچانیے</text>
+  <text x="600" y="224" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#17324f">Identify the donation type</text>
+
+  <path d="M600 242 V273 M205 273 H995 M205 273 V294 M600 273 V294 M995 273 V294" stroke="#60758c" stroke-width="3" fill="none"/>
+  <rect x="55" y="294" width="300" height="116" rx="16" fill="#e8f3ed" stroke="#3a7657" stroke-width="2"/>
+  <text x="205" y="330" text-anchor="middle" font-size="23" font-family="Noto Naskh Arabic, serif" fill="#1f573b" direction="rtl">زندہ عطیہ</text>
+  <text x="205" y="360" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#1f573b">Living donation</text>
+  <text x="205" y="388" text-anchor="middle" font-size="15" font-family="Noto Naskh Arabic, serif" fill="#1f573b" direction="rtl">خطرہ، اہلیت، رضامندی</text>
+
+  <rect x="450" y="294" width="300" height="116" rx="16" fill="#f1edf8" stroke="#73579a" stroke-width="2"/>
+  <text x="600" y="330" text-anchor="middle" font-size="23" font-family="Noto Naskh Arabic, serif" fill="#4f3971" direction="rtl">وفات کے بعد عطیہ</text>
+  <text x="600" y="360" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#4f3971">Deceased donation</text>
+  <text x="600" y="388" text-anchor="middle" font-size="15" font-family="Noto Naskh Arabic, serif" fill="#4f3971" direction="rtl">موت کی تصدیق، اجازت</text>
+
+  <rect x="845" y="294" width="300" height="116" rx="16" fill="#fff2df" stroke="#a66b26" stroke-width="2"/>
+  <text x="995" y="330" text-anchor="middle" font-size="23" font-family="Noto Naskh Arabic, serif" fill="#754515" direction="rtl">خون / بافت / خلیات</text>
+  <text x="995" y="360" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#754515">Blood / tissue / cells</text>
+  <text x="995" y="388" text-anchor="middle" font-size="15" font-family="Noto Naskh Arabic, serif" fill="#754515" direction="rtl">الگ طبی و فقہی بحث</text>
+
+  <path d="M205 410 V444 H600 V468 M600 410 V468 M995 410 V444 H600" stroke="#60758c" stroke-width="3" fill="none"/>
+  <rect x="90" y="468" width="1020" height="180" rx="20" fill="#ffffff" stroke="#6d8196" stroke-width="2"/>
+  <text x="600" y="505" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#172b4d" direction="rtl">ہر صورت میں بنیادی سوالات</text>
+  <g font-family="Noto Naskh Arabic, serif" font-size="20" fill="#24384f">
+    <rect x="130" y="530" width="440" height="46" rx="10" fill="#edf3f8"/>
+    <text x="350" y="560" text-anchor="middle" direction="rtl">طبی ضرورت اور متوقع فائدہ</text>
+    <rect x="630" y="530" width="440" height="46" rx="10" fill="#edf3f8"/>
+    <text x="850" y="560" text-anchor="middle" direction="rtl">عطیہ دہندہ کا تحفظ اور اختیار</text>
+    <rect x="130" y="588" width="440" height="46" rx="10" fill="#edf3f8"/>
+    <text x="350" y="618" text-anchor="middle" direction="rtl">قانونی منظوری اور غیر تجارتی عمل</text>
+    <rect x="630" y="588" width="440" height="46" rx="10" fill="#edf3f8"/>
+    <text x="850" y="618" text-anchor="middle" direction="rtl">فقہی رہنمائی اور جسم کی حرمت</text>
+  </g>
+
+  <path d="M600 648 V682" stroke="#60758c" stroke-width="3"/>
+  <rect x="155" y="682" width="890" height="104" rx="18" fill="#172b4d"/>
+  <text x="600" y="720" text-anchor="middle" font-size="24" font-family="Noto Naskh Arabic, serif" fill="#ffffff" direction="rtl">فیصلہ باخبر، آزادانہ اور باوقار گفتگو کے بعد</text>
+  <text x="600" y="752" text-anchor="middle" font-size="17" font-family="Arial, sans-serif" fill="#dce7f5">A pledge is not, by itself, every required authorization or a fatwa.</text>
+
+  <text x="600" y="840" text-anchor="middle" font-size="16" font-family="Noto Naskh Arabic, serif" fill="#4a5d72" direction="rtl">تعلیمی خاکہ — یہ طبی منظوری، قانونی فارم یا شرعی فتویٰ نہیں</text>
+</svg>
