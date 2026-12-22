@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Partial editorial working drafts.** Chapters 10–15 now have Urdu-first learner working drafts, separate instructor answer keys and preliminary source registers. Chapters 16–17 remain authorised for sequential working-draft production under the course-wide D03 decision. The Volume II allocation remains provisional pending D-03, and no part of this volume has been reviewed or approved by qualified scholars; religious quotations remain research leads until verified.
+**Status: Partial editorial working drafts.** Chapters 10–16 now have Urdu-first learner working drafts, separate instructor answer keys and preliminary source registers. Chapter 17 remains authorised for sequential working-draft production under the course-wide D03 decision. The Volume II allocation remains provisional pending D-03, and no part of this volume has been reviewed or approved by qualified scholars; religious quotations remain research leads until verified.
 
 ## Book Identity
 
@@ -107,3 +107,8 @@ Chapter 14 — *Islamic Theology and Kalam* — has an initial Urdu-first learne
 ## Production snapshot — Chapter 15 (22 December 2026)
 
 Chapter 15 — *Ibn Arabi and Philosophical Mysticism* — now has an Urdu-first learner working manuscript, separate instructor answer key, preliminary source register, package README and two original non-depictive SVG working visuals. The 32 preliminary source leads remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. The visuals require historical/terminological, Urdu/RTL and accessibility review. Chapter 16 follows in the sequence. Volume II placement remains provisional pending D-03; D-04, D-06 and all separate review and publication gates remain open. No scholarly approval is implied.
+
+
+## Production snapshot — Chapter 16 (22 December 2026)
+
+Chapter 16 — *Shah Waliullah and Later Islamic Thought* — now has an Urdu-first learner working manuscript, separate instructor answer key, preliminary source register, package README and two original non-depictive SVG working visuals. The 26 preliminary source leads remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. The visuals require historical, terminology, Urdu/RTL and accessibility review. Chapter 17 is next in sequence. Volume II placement remains provisional pending D-03; D-04, D-06 and all separate review and publication gates remain open. No scholarly approval is implied.
