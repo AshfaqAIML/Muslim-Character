@@ -110,8 +110,15 @@
 
 ## Chapter 09 — The Qur'an and Historical Questions
 
-| Chapter | Official title | Current state |
-|---:|---|---|
-| 09 | The Qur'an and Historical Questions | Outline only |
+- [Learner manuscript](CHAPTER-09-THE-QURAN-AND-HISTORICAL-QUESTIONS.md)
+- [Instructor answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Manuscript evidence table](visuals/CHAPTER-09-MANUSCRIPT-EVIDENCE-TABLE.svg)
+- [Critique response outline](visuals/CHAPTER-09-CRITIQUE-RESPONSE-OUTLINE.svg)
+- [Package README](CHAPTER-09-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-09-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-09-OUTLINE.md)
+
+**Production state:** Initial Urdu-primary learner working draft and six supporting files committed. Manuscript and source leads remain unverified. Specialist review of Qur'anic manuscripts/qira'at, Sunni Aqeedah/Tafsir, early Islamic history, Late Antiquity, comparative religion, Egyptology, archaeology and geology remains open. Educational, Urdu/Arabic, safeguarding, accessibility, visual rendering and publication checks remain open.
 
 Continue in official catalogue order. Do not mark a draft as verified, reviewed, approved or published without the corresponding evidence and decision record.
