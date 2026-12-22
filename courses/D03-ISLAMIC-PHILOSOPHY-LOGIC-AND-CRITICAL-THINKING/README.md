@@ -6,7 +6,7 @@
 
 **All 17 chapters are authorised for sequential working-draft production; specialist review and approval remain separate gates.**
 
-The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have research and specialist-review dossiers. Chapters 01–08 now have Urdu-first learner working drafts. Each of Chapters 01–08 has a preliminary source register and instructor answer key. Chapters 02–05 each have two original educational SVG visuals. Chapter 06's two proposed visuals remain deferred pending specialist approval; Chapter 07's two visuals remain deferred under its research dossier until positions, terms and examples are approved. Chapter 08's two visuals remain deferred until philosophical, theological and neuroscience reviewers approve their concepts and labels. Chapters 09–17 remain authorised for sequential drafting.
+The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have research and specialist-review dossiers. Chapters 01–09 now have Urdu-first learner working drafts. Each of Chapters 01–09 has a preliminary source register and instructor answer key. Chapters 02–05 each have two original educational SVG visuals. Chapter 06's two proposed visuals remain deferred pending specialist approval; Chapter 07's two visuals remain deferred under its research dossier until positions, terms and examples are approved. Chapter 08's two visuals remain deferred until philosophical, theological and neuroscience reviewers approve their concepts and labels. Chapters 10–17 remain authorised for sequential drafting.
 
 ### Course-wide drafting authorisation
 
@@ -14,7 +14,7 @@ The project owner has authorised the preparation of working drafts for **Chapter
 
 This authorisation removes the production block only. It does **not** mean that the course blueprint or any chapter has passed specialist review, and it does not grant scholarly approval, educational approval, doctrinal authority, clearance for unsupervised teaching or publication permission. D-06 review by qualified philosophy and kalam specialists remains required before scholarly/educational approval or publication. Educational, editorial, safeguarding, Urdu/Arabic and accessibility reviews remain separate.
 
-Chapters 01–08 are **unreviewed working drafts**. The same draft-only status applies to every chapter produced under this authorisation. Religious interpretation, historical framing, terminology and philosophical/theological claims remain subject to qualified review and correction. Qur'an and Hadith passages must not be quoted unless the exact wording, translation, context and edition have been verified and registered.
+Chapters 01–09 are **unreviewed working drafts**. The same draft-only status applies to every chapter produced under this authorisation. Religious interpretation, historical framing, terminology and philosophical/theological claims remain subject to qualified review and correction. Qur'an and Hadith passages must not be quoted unless the exact wording, translation, context and edition have been verified and registered.
 
 Chapter 02's outline contains a duplicated topic entry/numbering issue. This is an editorial issue to log and reconcile against the outline; it is not a course-wide drafting block. Do not reproduce duplicated material in the manuscript merely because it appears twice in the planning file. Record any proposed correction transparently for editorial confirmation.
 
@@ -112,9 +112,9 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - Planned volumes: 2 · Planned chapters: 17
 - Target age: 17+ · Prerequisites: A02, D01 and D02
 - Primary language: Urdu (Arabic for verified revealed texts; English supplementary)
-- Learner manuscripts: **8 working drafts / 17 authorised** (9 remain to be drafted)
-- Preliminary source registers: **8**
-- Teacher answer keys: **8**
+- Learner manuscripts: **9 working drafts / 17 authorised** (8 remain to be drafted)
+- Preliminary source registers: **9**
+- Teacher answer keys: **9**
 - Chapter 02 educational SVG visuals: **2**
 - Chapter 03 educational SVG visuals: **2**
 - Chapter 04 educational SVG visuals: **2**
@@ -123,7 +123,7 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - Chapter 08 visual assets: **deferred pending philosophical, theological and neuroscience review** (not included in the total)
 - Total educational SVG visuals: **8**
 - Approved manuscripts: **0**
-- Current stage: **8/17 working drafts prepared; all 17 authorised for sequential drafting**. D-03, D-04 and D-06 remain open as structural/review gates**
+- Current stage: **9/17 working drafts prepared; all 17 authorised for sequential drafting**. D-03, D-04 and D-06 remain open as structural/review gates**
 
 ## Chapter commissioning sequence
 
@@ -137,3 +137,9 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 8. Keep all draft claims, Qur'an/Hadith references and source leads explicitly marked for verification until checked against the approved editions and reviewed.
 9. Complete scholarly, educational, editorial, Urdu/Arabic, safeguarding and accessibility reviews separately. Only after the required human decisions and evidence are recorded may material be considered for approval or publication.
 
+
+
+- [Chapter 09 — learner working draft](books/VOLUME-01/chapters/CHAPTER-09-ETHICS-AND-MORAL-RESPONSIBILITY.md)
+- [Chapter 09 instructor answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Chapter 09 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Chapter 09 production package README](books/VOLUME-01/chapters/CHAPTER-09-README.md)
