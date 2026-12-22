@@ -1,3 +1,15 @@
+### D06 — Chapter 11 initial Urdu-first working package — 22 December 2026
+
+**Artificial Intelligence and Human Dignity (مصنوعی ذہانت اور انسانی وقار)** now has an initial seven-file Urdu-first working package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, chapter README and pending-work checklist.
+
+The package follows the controlling three-topic outline: (1) algorithmic bias and justice, automation and dignity of work, and a scoped introduction to surveillance; (2) AI as tool rather than moral agent or idol, the human person and soul, and a balanced discussion of transhumanism; and (3) Islamic principles for AI governance and Muslim technologists' responsibilities. The practical application is a draft set of Islamic-AI principles for one real application area.
+
+The manuscript records IIFA Resolution 258 (3/26), published 20 November 2025, within its exact conditions and does not claim that it grants AI legal personality; the Academy recommends further study of that question. The source register also identifies the India AI Governance Guidelines (5 Nov 2025), AIGEG (16 Apr 2026), and the IT Rules SGI amendment G.S.R. 120(E) (10 Feb 2026; effective 20 Feb 2026). Detailed privacy/surveillance analysis is reserved for Chapter 12. Specific Barelvi Hanafi review remains open; Qur'anic, Hadith and classical leads remain UNVERIFIED.
+
+**D06 first-draft baseline after Chapter 11:** 11/15 learner manuscripts, 11/15 instructor keys, 11/15 preliminary source registers, 22 original SVG working visuals; 0 approved manuscripts. AI technical/safety, legal, labour, scholarly, educational, language, safeguarding, accessibility, editorial and publication gates remain OPEN.
+
+---
+
 ### D06 — Chapter 10 initial Urdu-first working package — 22 December 2026
 
 **Genetics and Emerging Biotechnology (جینیات اور جدید حیاتیاتی ٹیکنالوجی)** now has an initial seven-file working package committed to `main`: Urdu learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, chapter README and pending-work checklist.
