@@ -2,7 +2,7 @@
 
 **The Digital Muslim: Faith, Identity, Privacy and Responsibility in the Technology Age**
 
-**Status:** First-draft production underway. Chapters 01–07 initial packages committed; Chapters 08–15 remain outline-only. No chapter is approved.
+**Status:** First-draft production underway. Chapters 01–08 initial packages committed; Chapters 09–15 remain outline-only. No chapter is approved.
 
 ## Chapter 01 — Technology as a Human Tool
 
@@ -94,6 +94,19 @@
 - [Controlling outline](../chapter-outlines/CHAPTER-07-OUTLINE.md)
 
 **Production state:** Initial Urdu-first working package committed. The manuscript covers bullying forms and impact, the target's four-step response, non-retaliation, bystander support, non-diagnostic warning signs, no-punish reporting and school/platform escalation. Sexual imagery involving children must never be copied or circulated. All review and publication gates remain open.
+
+## Chapter 08 — Online Friendships and Relationships
+
+- [Learner manuscript](CHAPTER-08-ONLINE-FRIENDSHIPS-AND-RELATIONSHIPS.md)
+- [Teacher answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Private friendship audit sheet](visuals/CHAPTER-08-FRIENDSHIP-AUDIT-SHEET.svg)
+- [Online relationship boundaries card](visuals/CHAPTER-08-BOUNDARY-RULES-CARD.svg)
+- [Package README](CHAPTER-08-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-08-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-08-OUTLINE.md)
+
+**Production state:** Initial Urdu-first seven-file working package committed. The manuscript covers mutual versus performed closeness, online-only friend safety, gender interaction boundaries, marriage-seeking through transparent and consensual support, parasocial relationships and real community. Parasocial engagement is not described as uniformly harmful. Religious sources remain UNVERIFIED; all human review and publication gates remain open.
 
 ## Official chapter sequence
 
