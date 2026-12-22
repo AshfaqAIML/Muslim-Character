@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">جعلی آواز یا میڈیا کی بنیادی تصدیق</title>
+  <desc id="desc">چار مرحلوں کا حفاظتی کارڈ: رکیں، معلوم نمبر سے الگ رابطہ کریں، دوسرے قابلِ اعتماد ذریعے سے تصدیق کریں، اور تصدیق نہ ہو تو رقم/OTP نہ دیں اور رپورٹ کریں۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fa}.card{fill:#fff;stroke:#9aa9bc;stroke-width:2}.step{fill:#edf3fb;stroke:#6d89ad;stroke-width:2}.alert{fill:#fff0e9;stroke:#c17750;stroke-width:2}.head{font:700 32px sans-serif;fill:#172554}.sub{font:700 24px sans-serif;fill:#1e293b}.body{font:20px sans-serif;fill:#334155}.small{font:17px sans-serif;fill:#64748b}.urdu{font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu",sans-serif}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="900" rx="24"/>
+  <text class="head urdu" x="600" y="60" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">جعلی آواز یا میڈیا کی بنیادی تصدیق</text>
+  <text class="small" x="600" y="95" text-anchor="middle">Do not trust a familiar voice alone — verify through a separate, known channel</text>
+
+  <rect class="step" x="60" y="145" width="1080" height="130" rx="18"/>
+  <circle cx="125" cy="210" r="30" fill="#385f8a"/><text x="125" y="218" text-anchor="middle" fill="#fff" font="700 26px sans-serif">1</text>
+  <text class="sub urdu" x="1085" y="198" text-anchor="end" direction="rtl" unicode-bidi="plaintext">رکیں اور دباؤ کو پہچانیں</text>
+  <text class="body urdu" x="1085" y="240" text-anchor="end" direction="rtl" unicode-bidi="plaintext">فوری رقم، secrecy، خوف یا OTP کا مطالبہ خطرے کی علامت ہے۔</text>
+
+  <rect class="step" x="60" y="305" width="1080" height="130" rx="18"/>
+  <circle cx="125" cy="370" r="30" fill="#385f8a"/><text x="125" y="378" text-anchor="middle" fill="#fff" font="700 26px sans-serif">2</text>
+  <text class="sub urdu" x="1085" y="358" text-anchor="end" direction="rtl" unicode-bidi="plaintext">معلوم نمبر سے واپس رابطہ کریں</text>
+  <text class="body urdu" x="1085" y="400" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کال بند کریں؛ saved/known contact number خود dial کریں۔</text>
+
+  <rect class="step" x="60" y="465" width="1080" height="130" rx="18"/>
+  <circle cx="125" cy="530" r="30" fill="#385f8a"/><text x="125" y="538" text-anchor="middle" fill="#fff" font="700 26px sans-serif">3</text>
+  <text class="sub urdu" x="1085" y="518" text-anchor="end" direction="rtl" unicode-bidi="plaintext">دوسرے ذریعے سے تصدیق کریں</text>
+  <text class="body urdu" x="1085" y="560" text-anchor="end" direction="rtl" unicode-bidi="plaintext">خاندان، دفتر یا متعلقہ ادارے سے الگ طور پر پوچھیں۔</text>
+
+  <rect class="alert" x="60" y="625" width="1080" height="165" rx="18"/>
+  <text class="sub urdu" x="600" y="670" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">تصدیق نہ ہو تو</text>
+  <text class="body urdu" x="1080" y="715" text-anchor="end" direction="rtl" unicode-bidi="plaintext">رقم، OTP، password یا شناختی دستاویز نہ دیں۔</text>
+  <text class="body urdu" x="1080" y="755" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مشکوک link نہ کھولیں؛ trusted person اور مجاز ادارے سے مدد لیں۔</text>
+
+  <text class="small urdu" x="600" y="850" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">یہ ابتدائی حفاظتی کارڈ ہے؛ تصاویر، ویڈیوز اور خبری دعووں کی مکمل جانچ Chapter 13 میں ہے۔</text>
+</svg>
