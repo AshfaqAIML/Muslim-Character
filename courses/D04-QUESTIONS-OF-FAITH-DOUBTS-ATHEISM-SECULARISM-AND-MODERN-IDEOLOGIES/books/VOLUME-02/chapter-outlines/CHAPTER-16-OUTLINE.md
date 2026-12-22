@@ -10,7 +10,7 @@
 - **Chapter Number:** 16
 - **Target Learner:** 14–25
 - **Primary language:** Urdu; Arabic for verified supplication or revealed text; English supplementary
-- **Chapter Status:** Detailed working outline — manuscript development authorised; review pending
+- **Chapter Status:** Initial Urdu-primary learner manuscript and six supporting files committed; source collation and all review gates remain open.
 
 **Status note:** This is the final chapter in the D04 catalogue sequence. It preserves the official purpose, learning objectives and topics. It closes the course with a sustainable learning practice, not with the claim that every question has been solved.
 
@@ -214,10 +214,10 @@ The Master Curriculum Catalogue identifies Imam al-Ghazali, Imam al-Maturidi, Im
 
 ## Future Development and Review Gates
 
-- Full Urdu-primary manuscript: pending.
-- Instructor answer key and reflection rubric: pending.
-- Preliminary source register: pending.
-- Two original educational visuals: pending.
+- Full Urdu-primary manuscript: initial working draft committed; source and scholarly review pending.
+- Instructor answer key and reflection rubric: preliminary resource committed; educational review pending.
+- Preliminary source register: committed; all entries remain UNVERIFIED.
+- Two original non-depictive SVG working visuals: committed; rendering and accessibility checks pending.
 - Printed-source collation and qualified Hanafi/Ahl-e-Sunnat Aqeedah/Hadith review: pending.
 - Educational, pastoral/safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews: pending.
 
