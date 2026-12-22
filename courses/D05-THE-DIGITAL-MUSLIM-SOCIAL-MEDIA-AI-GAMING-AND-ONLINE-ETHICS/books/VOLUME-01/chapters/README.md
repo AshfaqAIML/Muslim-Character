@@ -2,7 +2,7 @@
 
 **The Digital Muslim: Faith, Identity, Privacy and Responsibility in the Technology Age**
 
-**Status:** First-draft production underway. Chapter 01 initial package committed; Chapters 02–15 remain outline-only. No chapter is approved.
+**Status:** First-draft production underway. Chapters 01–02 initial packages committed; Chapters 03–15 remain outline-only. No chapter is approved.
 
 ## Chapter 01 — Technology as a Human Tool
 
@@ -17,10 +17,23 @@
 
 **Production state:** Initial Urdu-first manuscript and six supporting files committed. All source leads remain UNVERIFIED; review and publication gates remain open.
 
+## Chapter 02 — The Muslim and Digital Identity
+
+- [Learner manuscript](CHAPTER-02-THE-MUSLIM-AND-DIGITAL-IDENTITY.md)
+- [Teacher answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Digital identity canvas](visuals/CHAPTER-02-DIGITAL-IDENTITY-CANVAS.svg)
+- [Profile audit checklist](visuals/CHAPTER-02-PROFILE-AUDIT-CHECKLIST.svg)
+- [Package README](CHAPTER-02-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-02-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-02-OUTLINE.md)
+
+**Production state:** Initial Urdu-first learner manuscript and six supporting files committed. The chapter covers the real digital self, anonymity's psychology and a dignified digital identity. All religious leads remain UNVERIFIED; source collation and review gates remain open.
+
 ## Official chapter sequence
 
 1. Technology as a Human Tool — initial package committed; review pending.
-2. The Muslim and Digital Identity — outline only.
+2. The Muslim and Digital Identity — initial package committed; review pending.
 3. Social Media and Public Behaviour — outline only.
 4. Time, Attention and Digital Addiction — outline only.
 5. Online Speech, Backbiting and Defamation — outline only.
