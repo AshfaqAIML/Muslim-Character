@@ -2462,3 +2462,13 @@ All source leads remain UNVERIFIED. The two SVGs are working assets and require 
 
 **D04 production baseline after Chapter 16:** 16/16 detailed outlines; 16/16 learner working manuscripts; 16/16 instructor keys; 16/16 preliminary source registers; 32 original SVG working assets; 0 approved manuscripts. Volume I and Volume II first-draft chapter package sets are complete. The proposed 9+7 volume and two-part structure remain provisional pending whole-course owner review. D-03/D-04 decisions, qualified D-06 specialist review and all other required review and publication gates remain open.
 
+
+
+## D05 Chapter 06 — Privacy, Personal Data and Consent
+
+Initial seven-file Urdu-first working package committed on 22 December 2026. Pending items are tracked in `courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-06-PENDING-WORK.md`.
+
+- Source verification: al-Nur 24:27–29, al-Hujurat 49:12, and any selected Hadith/classical sources.
+- Specialist review: Sunni Hanafi/Ahl-e-Sunnat scholarship, digital privacy/security, India/J&K law if legal details remain, educational/developmental, safeguarding, Urdu/Arabic, accessibility and editorial.
+- Production: render and inspect both SVGs and test RTL typography; maintain the fictional/optional learner activity and no-collection rule for passwords, OTPs, live locations, documents, private chats or sensitive family details.
+- Publication: all review gates remain OPEN; 0 D05 manuscripts approved.
