@@ -1,3 +1,20 @@
+## D07 Chapter 03 — Halal Livelihood and Work
+
+Initial Urdu-first seven-file working package committed on 23 December 2026. All items remain OPEN:
+- [ ] Verify Al-Jumu'ah 62:10, Al-Qasas 28:77, Al-Najm 53:39–41, Al-Mulk 67:15, Al-Nisa 4:29, Al-Mutaffifin 83:1–3 and Al-Baqarah 2:267 against the selected printed Mushaf, Kanz-ul-Iman and relevant Ahl-e-Sunnat tafsir.
+- [ ] Identify the exact report intended by the outline's "finishing-school hadith"; do not guess wording, collection, narrator, number or grading.
+- [ ] Verify selected Bukhari, Muslim and Al-Muwatta reports against exact printed editions; record narrator, book/chapter, numbering, wording, translation and grading.
+- [ ] Obtain qualified Barelvi Hanafi/Ahl-e-Sunnat review of work as worship, maqasid, professional service, labour dignity, harmful work and ihsan.
+- [ ] Collate exact editions and passages from Al-Asl, Kitab al-Kharaj, Al-Hidaya, Bada'i al-Sana'i, Radd al-Muhtar and Hujjat Allah al-Baligha.
+- [ ] Obtain Islamic economics, labour-rights and occupational-safety review; verify India-specific legal claims before adding them.
+- [ ] Review the career-values activity for accessibility, privacy, economic realism and non-coercive guidance.
+- [ ] Complete Urdu/Arabic editing, educational and safeguarding review, RTL layout, privacy, contrast, screen-reader and SVG browser/mobile/print inspection.
+- [ ] Read back all seven chapter files and updated D07 integration/tracker files; verify relative links and SVG structure.
+
+**D07 baseline after Chapter 03:** 3/14 initial learner manuscripts, 3/14 instructor keys, 3/14 preliminary source registers, 6 SVG working visuals; **0 approved manuscripts**. Chapters 04–14 remain outline-only.
+
+---
+
 ## D07 Chapter 02 — The Ethics of Earning
 
 Initial Urdu-first seven-file working package committed on 23 December 2026. All items remain OPEN:
