@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">مریض کے بنیادی حقوق اور طبیب کی ذمہ داریاں</title>
+<desc id="desc">چار بنیادی حقوق: انسانی وقار، باخبر رضامندی، رازداری اور معلومات تک رسائی؛ اور طبیب کی ذمہ داریاں: دیانت، مہارت، عدمِ ضرر اور نگہداشت کا تسلسل۔</desc>
+<rect width="1200" height="820" rx="28" fill="#f5f8fb"/>
+<rect x="40" y="35" width="1120" height="120" rx="22" fill="#18364f"/>
+<text x="1110" y="91" text-anchor="end" font-family="Noto Naskh Arabic, sans-serif" font-size="40" font-weight="700" fill="#fff">مریض کے بنیادی حقوق</text>
+<text x="1110" y="128" text-anchor="end" font-family="sans-serif" font-size="19" fill="#dceaf4">عزت، اختیار اور محفوظ نگہداشت</text>
+<g font-family="Noto Naskh Arabic, sans-serif" text-anchor="end">
+<rect x="625" y="190" width="535" height="190" rx="20" fill="#e5f0f7" stroke="#5c8eae" stroke-width="3"/>
+<text x="1110" y="245" font-size="31" font-weight="700" fill="#18364f">انسانی وقار</text><text x="1110" y="294" font-size="23" fill="#26485f">احترام، عدمِ امتیاز اور نجی تحفظ</text><text x="1110" y="337" font-size="19" fill="#45657a">مریض صرف ایک تشخیص نہیں</text>
+<rect x="40" y="190" width="535" height="190" rx="20" fill="#e8f3eb" stroke="#75a182" stroke-width="3"/>
+<text x="525" y="245" font-size="31" font-weight="700" fill="#245338">باخبر رضامندی</text><text x="525" y="294" font-size="23" fill="#2e5940">معلومات، سوال، آزادی اور اختیار</text><text x="525" y="337" font-size="19" fill="#4d715a">دستخط سے زیادہ سمجھ بوجھ اہم</text>
+<rect x="625" y="410" width="535" height="190" rx="20" fill="#fff1df" stroke="#c38c50" stroke-width="3"/>
+<text x="1110" y="465" font-size="31" font-weight="700" fill="#744716">رازداری</text><text x="1110" y="514" font-size="23" fill="#704e27">ریکارڈ، تشخیص اور ذاتی معلومات کا تحفظ</text><text x="1110" y="557" font-size="19" fill="#8b6740">صرف مجاز اور متعلقہ استعمال</text>
+<rect x="40" y="410" width="535" height="190" rx="20" fill="#eeeafa" stroke="#8e80b4" stroke-width="3"/>
+<text x="525" y="465" font-size="31" font-weight="700" fill="#483a6d">معلومات تک رسائی</text><text x="525" y="514" font-size="23" fill="#554979">علاج، متبادل اور دوسری رائے</text><text x="525" y="557" font-size="19" fill="#6b5c90">اپنی حالت سمجھنے کا حق</text>
+</g>
+<rect x="40" y="635" width="1120" height="135" rx="22" fill="#18364f"/>
+<text x="1110" y="685" text-anchor="end" font-family="Noto Naskh Arabic, sans-serif" font-size="29" font-weight="700" fill="#fff">طبیب کی امانت</text>
+<text x="1110" y="730" text-anchor="end" font-family="Noto Naskh Arabic, sans-serif" font-size="22" fill="#e2edf5">دیانت • مہارت • عدمِ ضرر • رازداری • نگہداشت کا تسلسل</text>
+<text x="600" y="802" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#566b7a">تعلیمی خاکہ — مریض کے حقوق اور مقامی قانون کی تفصیل الگ جانچیں</text>
+</svg>
