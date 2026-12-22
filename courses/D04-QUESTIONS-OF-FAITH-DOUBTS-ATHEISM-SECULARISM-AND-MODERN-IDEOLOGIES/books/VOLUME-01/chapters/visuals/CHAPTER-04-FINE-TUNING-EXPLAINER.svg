@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1700" viewBox="0 0 1500 1700" role="img" aria-labelledby="title desc">
+  <title id="title">Fine-tuning — موزونیت کی دلیل کو کیسے جانچیں</title>
+  <desc id="desc">Urdu infographic explaining the fine-tuning discussion: physical parameters, sensitivity, probability requirements, observer selection, and rival explanatory options such as design, deeper laws, multiverse and brute fact.</desc>
+  <rect width="1500" height="1700" fill="#F5F3ED"/>
+  <rect x="48" y="48" width="1404" height="1604" rx="32" fill="#FFFFFF" stroke="#D6D1C5" stroke-width="3"/>
+  <rect x="48" y="48" width="1404" height="20" rx="10" fill="#71583F"/>
+  <text x="750" y="145" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="64" font-weight="700" fill="#503E2D">Fine-tuning — دلیل کو کیسے جانچیں؟</text>
+  <text x="750" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" letter-spacing="2" fill="#83735E">PARAMETER SENSITIVITY · PROBABILITY · EXPLANATIONS</text>
+
+  <rect x="115" y="270" width="1270" height="245" rx="28" fill="#F1EEE7" stroke="#DED4C4" stroke-width="3"/>
+  <text x="1300" y="335" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="40" font-weight="700" fill="#503E2D">۱ — کیا چیز زیرِ بحث ہے؟</text>
+  <text x="1300" y="405" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" fill="#62523E">طبیعی مستقلات، قوتوں کے تعلقات یا ابتدائی کائناتی حالات۔</text>
+  <text x="1300" y="460" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="26" fill="#77664F">پہلے مخصوص پیرامیٹر اور سائنسی ماڈل واضح کریں۔</text>
+
+  <rect x="115" y="560" width="1270" height="245" rx="28" fill="#EDF1F0" stroke="#C9D7D4" stroke-width="3"/>
+  <text x="1300" y="625" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="40" font-weight="700" fill="#2E4F4B">۲ — حساسیت کیا ہے؟</text>
+  <text x="1300" y="695" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" fill="#3F605B">قدروں میں تبدیلی سے ستاروں، عناصر یا زندگی کے امکان پر اثر۔</text>
+  <text x="1300" y="750" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="26" fill="#5A716C">مثال کی طبیعی بنیاد اور اس کی حد دونوں بیان کریں۔</text>
+
+  <rect x="115" y="850" width="1270" height="295" rx="28" fill="#EEF0F5" stroke="#C9CFDC" stroke-width="3"/>
+  <text x="1300" y="915" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="40" font-weight="700" fill="#354661">۳ — احتمال کا عدد دینے سے پہلے</text>
+  <text x="1300" y="985" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="28" fill="#455773">ممکنہ قدروں کی حد کیا ہے؟</text>
+  <text x="1300" y="1035" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="28" fill="#455773">کیا پیرامیٹرز آزاد ہیں یا باہم مربوط؟</text>
+  <text x="1300" y="1085" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="28" fill="#455773">Probability distribution کس بنیاد پر مقرر ہوئی؟</text>
+  <text x="1300" y="1120" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22" fill="#64728A">تعریف اور مفروضے نہ ہوں تو بڑا یا چھوٹا عدد دلیل نہیں۔</text>
+
+  <text x="750" y="1218" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="39" font-weight="700" fill="#503E2D">۴ — ممکنہ توضیحات کا منصفانہ تقابل</text>
+  <g>
+    <rect x="115" y="1265" width="590" height="140" rx="24" fill="#EAF0EC" stroke="#BFCFC4" stroke-width="2"/>
+    <text x="660" y="1320" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#2D5140">ڈیزائن / ارادی بنیاد</text>
+    <text x="660" y="1365" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#52675B">ذہین توضیح کے حق میں استدلال</text>
+  </g>
+  <g>
+    <rect x="795" y="1265" width="590" height="140" rx="24" fill="#F1EEE7" stroke="#DED4C4" stroke-width="2"/>
+    <text x="1340" y="1320" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#66513A">گہرے طبیعی قوانین</text>
+    <text x="1340" y="1365" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#76654E">ممکنہ بنیادی قانون یا لازم تعلقات</text>
+  </g>
+  <g>
+    <rect x="115" y="1435" width="590" height="140" rx="24" fill="#EEF0F5" stroke="#C9CFDC" stroke-width="2"/>
+    <text x="660" y="1490" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#354661">ملٹی ورس</text>
+    <text x="660" y="1535" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#64728A">متعدد کائناتی حالات کا نظریاتی امکان</text>
+  </g>
+  <g>
+    <rect x="795" y="1435" width="590" height="140" rx="24" fill="#F5ECE8" stroke="#DEC8BB" stroke-width="2"/>
+    <text x="1340" y="1490" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#684A3F">بنیادی حقیقت (Brute fact)</text>
+    <text x="1340" y="1535" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#80665B">مزید توضیح کے بغیر بنیادی شرط</text>
+  </g>
+
+  <rect x="115" y="1600" width="1270" height="42" rx="16" fill="#F1EEE7"/>
+  <text x="750" y="1629" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="21" fill="#655640">یہ تقابل تحقیقی راستے دکھاتا ہے؛ کسی ایک توضیح کو خودکار طور پر ثابت نہیں کرتا۔</text>
+</svg>
