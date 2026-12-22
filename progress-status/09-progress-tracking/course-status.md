@@ -1,3 +1,19 @@
+### D05 — Chapter 13 initial Urdu-first working package — 22 December 2026
+
+**Misinformation, Deepfakes and Verification (غلط معلومات، ڈیپ فیکس اور تصدیق)** now has an initial seven-file Urdu-first package committed to main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG working visuals, package README and pending-work checklist.
+
+The manuscript follows the controlling outline's exact three topics: the misinformation landscape (misinformation/disinformation, emotionally engineered falsehood, confirmation bias and echo chambers); verification discipline (SIFT, lateral reading and image/video verification); and responsible sharing (the course's 49:6 anchor operationalised as verify-or-abstain, corrections and refusal to amplify mob behaviour). The five-message practical exercise is restricted to public, fictional or non-sensitive anonymised examples.
+
+The legal/currentness section records India's Gazette notification G.S.R. 120(E), dated 10 February 2026 and effective 20 February 2026, together with its synthetic-content framework. The MeitY FAQ is clearly treated as explanatory rather than the legal text. The chapter distinguishes the PIB Fact Check Unit's limited Union Government remit from broader cybercrime reporting routes. NIST's synthetic-content transparency report and C2PA materials are used to explain why provenance metadata and detectors are aids rather than definitive proof.
+
+No Qur'anic wording/translation, Hadith wording/number/grading or classical quotation is reproduced. Qur'an 49:6 and other course-level leads remain UNVERIFIED pending selected editions, tafsir and qualified Sunni Hanafi/Ahl-e-Sunnat review. Both SVGs passed basic structural tag checks and include title/description metadata; browser rendering, Urdu RTL shaping, clipping, contrast and accessibility inspection remain pending.
+
+The package preserves safeguarding boundaries: no learner is asked to expose private chats or personal accounts; no non-consensual intimate imagery or child sexual abuse material may be downloaded, stored, shown or forwarded; corrections must not trigger public shaming or mob investigation.
+
+**D05 production baseline after Chapter 13:** 13/15 learner manuscripts; 13/15 instructor keys; 13/15 preliminary source registers; 26 original SVG working visuals; 0 approved manuscripts. Chapters 14–15 remain outline-only. Legal, media-literacy, scholarly, educational, safeguarding, language, editorial, accessibility and publication gates remain OPEN.
+
+---
+
 ### D05 — Chapter 12 initial Urdu-first working package — 22 December 2026
 
 **Copyright, Plagiarism and Digital Ownership (کاپی رائٹ، سرقہ اور ڈیجیٹل ملکیت)** now has an initial seven-file working package committed to main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG working visuals, package README and pending-work checklist.
