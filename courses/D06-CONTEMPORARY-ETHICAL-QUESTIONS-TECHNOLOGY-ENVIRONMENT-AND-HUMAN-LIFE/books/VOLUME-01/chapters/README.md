@@ -2,7 +2,7 @@
 ## Islamic Ethics and the Challenges of the Twenty-First Century
 
 **Volume:** I of I · **Planned chapters:** 15  
-**Current production state:** Chapters 01–05 have initial Urdu-first working packages; Chapters 06–15 remain outline-only.  
+**Current production state:** Chapters 01–06 have initial Urdu-first working packages; Chapters 07–15 remain outline-only.  
 **Approval state:** No D06 chapter manuscript is approved.
 
 ## Chapter status
@@ -14,7 +14,7 @@
 | 03 | Maqasid al-Shariah | [Learner manuscript](CHAPTER-03-MAQASID-AL-SHARIAH.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 04 | Environmental Responsibility | [Learner manuscript](CHAPTER-04-ENVIRONMENTAL-RESPONSIBILITY.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 05 | Water, Land and Natural Resources | [Learner manuscript](CHAPTER-05-WATER-LAND-AND-NATURAL-RESOURCES.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 06 | Climate Change and Collective Responsibility | [Outline](../chapter-outlines/CHAPTER-06-OUTLINE.md) | — | — | 0 | Outline only |
+| 06 | Climate Change and Collective Responsibility | [Learner manuscript](CHAPTER-06-CLIMATE-CHANGE-AND-COLLECTIVE-RESPONSIBILITY.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 07 | Healthcare and Medical Ethics | [Outline](../chapter-outlines/CHAPTER-07-OUTLINE.md) | — | — | 0 | Outline only |
 | 08 | Reproductive Technologies and Family Ethics | [Outline](../chapter-outlines/CHAPTER-08-OUTLINE.md) | — | — | 0 | Outline only |
 | 09 | Organ Donation and Transplantation | [Outline](../chapter-outlines/CHAPTER-09-OUTLINE.md) | — | — | 0 | Outline only |
@@ -24,6 +24,17 @@
 | 13 | Public Health and Community Welfare | [Outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | 0 | Outline only |
 | 14 | New Ethical Questions and Qualified Ijtihad | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
 | 15 | Responsible Decision-Making in Contemporary Society | [Outline](../chapter-outlines/CHAPTER-15-OUTLINE.md) | — | — | 0 | Outline only |
+
+
+## Chapter 06 package
+
+- [Package README](CHAPTER-06-README.md)
+- [Pending work](pending-work/CHAPTER-06-PENDING-WORK.md)
+- [Climate science summary card](visuals/CHAPTER-06-CLIMATE-SCIENCE-SUMMARY-CARD.svg)
+- [Collective response planner](visuals/CHAPTER-06-COLLECTIVE-RESPONSE-PLANNER.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-06-OUTLINE.md)
+
+The chapter distinguishes the global scientific assessment from local attribution and policy choices; it frames *fard kifayah* as a juristic lens requiring qualified application, and includes mitigation, adaptation, intergenerational responsibility and evidence-led advocacy. Religious source leads remain UNVERIFIED.
 
 ## Chapter 05 package
 
@@ -73,5 +84,5 @@ The chapter distinguishes the religious prohibition of suicide from the pastoral
 - [Ethics method flowchart](visuals/CHAPTER-01-ETHICS-METHOD-FLOWCHART.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-01-OUTLINE.md)
 
-**First-draft coverage:** 5/15 learner manuscripts, 5/15 instructor answer keys, 5/15 preliminary source registers, 10 original SVG visuals.  
+**First-draft coverage:** 6/15 learner manuscripts, 6/15 instructor answer keys, 6/15 preliminary source registers, 12 original SVG visuals.  
 **Approved manuscripts:** 0. All source verification, specialist scholarly, educational, language, safeguarding, accessibility, editorial and publication gates remain open.
