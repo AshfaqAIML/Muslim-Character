@@ -1,3 +1,15 @@
+## 22 December 2026 — D05 Chapter 05 package committed
+
+- Added the Urdu-first learner manuscript for **Online Speech, Backbiting and Defamation (آن لائن گفتگو، غیبت اور بہتان)**.
+- Added a separate instructor answer key, preliminary source register, two original bilingual SVG working visuals, package README and pending-work checklist.
+- Covered the absent person's honour, ghibah/buhtan distinctions, rumours and criticism, screenshot purpose, sharing responsibility, pile-ons, public shaming's limits, safe private contact, correction, apology and reputation repair.
+- Explicitly distinguished screenshot preservation for safety/reporting from harmful sharing for mockery or crowd mobilisation.
+- Preserved scope boundaries with B01/B02 and D05 Chapters 03, 04, 06, 07 and 13.
+- No Qur'anic or Hadith wording is quoted. Religious leads remain UNVERIFIED. Contemporary research and UNICEF/eSafety resources are educational/safeguarding context, not religious proof or Indian legal authority.
+- The learner activity is private and optional; fictional cases are accepted. It does not require real incidents, screenshots, accounts or private messages.
+- All scholarly, legal-terminology, educational, digital-safety, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain open.
+- D05 progress after this package: **5/15 learner manuscripts, 5/15 instructor keys, 5/15 preliminary source registers and 10 SVG working visuals**.
+
 ## 22 December 2026 — D05 Chapter 04 package committed
 
 - Added the Urdu-first learner manuscript for **Time, Attention and Digital Addiction (وقت، توجہ اور ڈیجیٹل لت)**.
