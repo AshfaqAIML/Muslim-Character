@@ -238,7 +238,7 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above; both committed as working drafts, with rendering/accessibility review pending.
 - Cross-references to preserve: D03 (Doubt and philosophy).
 - Current production state: manuscript — initial working draft created; source collation — not complete; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
@@ -927,7 +927,7 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: D03 (Doubt and philosophy).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial working package committed; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
 ---
 
@@ -1108,7 +1108,7 @@ Why it belongs here: the chapter carries its part's purpose — understand athei
 - Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
 - Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-primary working package committed; source collation and review gates open.
 
 **Educational purpose**
 
@@ -1191,7 +1191,7 @@ Why it belongs here: the chapter carries its part's purpose — understand athei
 - Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
 - Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Detailed working outline expanded; learner manuscript and package pending.
 
 **Educational purpose**
 
@@ -1274,7 +1274,7 @@ Why it belongs here: the chapter carries its part's purpose — understand athei
 - Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
 - Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Detailed working outline expanded; learner manuscript and package pending.
 
 **Educational purpose**
 
@@ -1357,7 +1357,7 @@ Why it belongs here: the chapter carries its part's purpose — understand athei
 - Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
 - Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Detailed working outline expanded; learner manuscript and package pending.
 
 **Educational purpose**
 
@@ -1441,7 +1441,7 @@ Why it belongs here: the chapter carries its part's purpose — understand athei
 - Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
 - Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (closing chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Detailed working outline expanded; learner manuscript and package pending.
 
 **Educational purpose**
 
