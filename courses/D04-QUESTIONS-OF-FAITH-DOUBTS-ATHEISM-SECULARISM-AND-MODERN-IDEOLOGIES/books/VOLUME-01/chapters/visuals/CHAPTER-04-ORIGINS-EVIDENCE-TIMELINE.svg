@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1700" viewBox="0 0 1500 1700" role="img" aria-labelledby="title desc">
+  <title id="title">کائنات کی تاریخ — اہم مشاہداتی مراحل</title>
+  <desc id="desc">Urdu educational timeline showing the hot early universe, light-element formation, the cosmic microwave background around 380,000 years, first stars and galaxies, later large-scale structure, and the present universe. It distinguishes observations from model-dependent early phases.</desc>
+  <rect width="1500" height="1700" fill="#F5F3ED"/>
+  <rect x="48" y="48" width="1404" height="1604" rx="32" fill="#FFFFFF" stroke="#D6D1C5" stroke-width="3"/>
+  <rect x="48" y="48" width="1404" height="20" rx="10" fill="#264B56"/>
+  <text x="750" y="145" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="64" font-weight="700" fill="#203F49">کائنات کی تاریخ — اہم مراحل</text>
+  <text x="750" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" letter-spacing="2" fill="#64747A">COSMIC HISTORY · AN OBSERVATIONAL AND MODEL-BASED TIMELINE</text>
+  <line x1="290" y1="300" x2="290" y2="1435" stroke="#B7C5C7" stroke-width="8" stroke-linecap="round"/>
+  <g>
+    <circle cx="290" cy="335" r="24" fill="#264B56" stroke="#D9E3E4" stroke-width="8"/>
+    <rect x="365" y="275" width="1030" height="145" rx="24" fill="#EAF0F0" stroke="#C7D5D7" stroke-width="2"/>
+    <text x="1350" y="330" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="37" font-weight="700" fill="#203F49">ابتدائی گرم اور کثیف کائنات</text>
+    <text x="1350" y="380" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#415A61">کائناتی پھیلاؤ اور گرم ابتدائی حالت کا ماڈل؛ انتہائی ابتدائی طبیعیات نامکمل۔</text>
+    <text x="210" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#264B56">01</text>
+  </g>
+  <g>
+    <circle cx="290" cy="535" r="24" fill="#416B78" stroke="#D9E3E4" stroke-width="8"/>
+    <rect x="365" y="460" width="1030" height="160" rx="24" fill="#EFF3F4" stroke="#CDD9DB" stroke-width="2"/>
+    <text x="1350" y="520" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="37" font-weight="700" fill="#2D515C">ابتدائی چند منٹ — ہلکے عناصر</text>
+    <text x="1350" y="570" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#47636A">ہائیڈروجن اور ہیلیم جیسے ہلکے عناصر کے مرکزوں کی تشکیل۔</text>
+    <text x="1350" y="602" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="21" fill="#62747A">Big Bang nucleosynthesis</text>
+    <text x="210" y="550" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#416B78">02</text>
+  </g>
+  <g>
+    <circle cx="290" cy="750" r="24" fill="#587D86" stroke="#D9E3E4" stroke-width="8"/>
+    <rect x="365" y="660" width="1030" height="180" rx="24" fill="#F0F3F2" stroke="#D0D9D5" stroke-width="2"/>
+    <text x="1350" y="720" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="37" font-weight="700" fill="#31545B">تقریباً 380,000 سال — CMB</text>
+    <text x="1350" y="775" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#4D666B">کائنات شفاف ہوئی؛ روشنی نے آزادانہ سفر شروع کیا۔</text>
+    <text x="1350" y="815" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="21" fill="#64777A">یہ قدیم روشنی ہے، Big Bang instant کی تصویر نہیں۔</text>
+    <text x="210" y="765" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#587D86">03</text>
+  </g>
+  <g>
+    <circle cx="290" cy="970" r="24" fill="#7D9290" stroke="#E0E5E1" stroke-width="8"/>
+    <rect x="365" y="885" width="1030" height="170" rx="24" fill="#F1F3EF" stroke="#D8DED4" stroke-width="2"/>
+    <text x="1350" y="945" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="37" font-weight="700" fill="#435B53">پہلے چند سو ملین سال — اولین ستارے</text>
+    <text x="1350" y="1000" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#5B6D62">گیس کے بادل، ستاروں اور ابتدائی کہکشاؤں کی تشکیل۔</text>
+    <text x="210" y="985" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#7D9290">04</text>
+  </g>
+  <g>
+    <circle cx="290" cy="1190" r="24" fill="#A18E70" stroke="#E8E2D7" stroke-width="8"/>
+    <rect x="365" y="1100" width="1030" height="180" rx="24" fill="#F5F1E9" stroke="#E2D8C7" stroke-width="2"/>
+    <text x="1350" y="1160" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="37" font-weight="700" fill="#66553C">اربوں سال — کائناتی ڈھانچے</text>
+    <text x="1350" y="1215" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#766750">کہکشائیں، جھرمٹ اور بڑے پیمانے کے جال دار ڈھانچے۔</text>
+    <text x="210" y="1205" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#A18E70">05</text>
+  </g>
+  <g>
+    <circle cx="290" cy="1415" r="24" fill="#264B56" stroke="#D9E3E4" stroke-width="8"/>
+    <rect x="365" y="1320" width="1030" height="190" rx="24" fill="#EAF0F0" stroke="#C7D5D7" stroke-width="2"/>
+    <text x="1350" y="1385" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="37" font-weight="700" fill="#203F49">آج — تقریباً 13.8 ارب سال</text>
+    <text x="1350" y="1440" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#415A61">پھیلاؤ، ستارے، کہکشائیں، dark matter اور dark energy کے سوالات۔</text>
+    <text x="1350" y="1480" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="21" fill="#62747A">عمر ایک معیاری کائناتی ماڈل کے تحت تخمینہ ہے۔</text>
+    <text x="210" y="1430" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#264B56">06</text>
+  </g>
+  <rect x="120" y="1555" width="1260" height="58" rx="18" fill="#F5F1E9" stroke="#E1D7C6" stroke-width="2"/>
+  <text x="750" y="1593" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#605742">نوٹ: ابتدائی ترین مرحلے ماڈل پر منحصر ہیں؛ ہر مرحلے کا براہِ راست مشاہدہ نہیں۔</text>
+</svg>
