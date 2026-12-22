@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="940" viewBox="0 0 1440 940" role="img" aria-labelledby="title desc">
+<title id="title">Freedom and human responsibility guide</title>
+<desc id="desc">An Urdu-first responsibility guide with six considerations: knowledge, intention, capacity, coercion, circumstances and repair. It warns against issuing quick verdicts without facts.</desc>
+<rect width="1440" height="940" fill="#f7f8fb"/>
+<text x="720" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-size="40" font-weight="700" fill="#17283f">آزادی اور انسانی ذمہ داری</text>
+<text x="720" y="122" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#53647a">کسی عمل کے جائزے میں کون سے پہلو اہم ہوتے ہیں؟</text>
+<g transform="translate(100,190)">
+<rect width="370" height="190" rx="22" fill="#dcecf8" stroke="#2c6491" stroke-width="3"/>
+<text x="185" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#17486d">۱۔ علم</text>
+<text x="330" y="112" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="22" fill="#29465f">کیا شخص کو معلوم تھا</text>
+<text x="330" y="146" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="22" fill="#29465f">کہ وہ کیا کر رہا ہے؟</text>
+</g>
+<g transform="translate(535,190)">
+<rect width="370" height="190" rx="22" fill="#e1f1e8" stroke="#39785f" stroke-width="3"/>
+<text x="185" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#235a42">۲۔ نیت</text>
+<text x="330" y="112" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="22" fill="#315846">کیا عمل جان بوجھ کر</text>
+<text x="330" y="146" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="22" fill="#315846">کیا گیا یا غیر ارادی تھا؟</text>
+</g>
+<g transform="translate(970,190)">
+<rect width="370" height="190" rx="22" fill="#f5e9dc" stroke="#92633c" stroke-width="3"/>
+<text x="185" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#704524">۳۔ قدرت</text>
+<text x="330" y="112" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="22" fill="#63472f">کیا متبادل عمل کی</text>
+<text x="330" y="146" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="22" fill="#63472f">حقیقی صلاحیت تھی؟</text>
+</g>
+<g transform="translate(100,445)">
+<rect width="370" height="190" rx="22" fill="#f1e8f7" stroke="#78518d" stroke-width="3"/>
+<text x="185" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#56386a">۴۔ اکراہ</text>
+<text x="330" y="112" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="22" fill="#56386a">کیا دھمکی یا جبر</text>
+<text x="330" y="146" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="22" fill="#56386a">کا عنصر موجود تھا؟</text>
+</g>
+<g transform="translate(535,445)">
+<rect width="370" height="190" rx="22" fill="#e7edf4" stroke="#526b85" stroke-width="3"/>
+<text x="185" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#324d68">۵۔ حالات</text>
+<text x="330" y="112" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="22" fill="#324d68">کون سی مجبوری یا</text>
+<text x="330" y="146" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="22" fill="#324d68">غیر معمولی صورت تھی؟</text>
+</g>
+<g transform="translate(970,445)">
+<rect width="370" height="190" rx="22" fill="#f6eeee" stroke="#925c5c" stroke-width="3"/>
+<text x="185" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#754343">۶۔ تلافی</text>
+<text x="330" y="112" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="22" fill="#754343">کیا نقصان کی اصلاح</text>
+<text x="330" y="146" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="22" fill="#754343">اور حق کی ادائیگی ممکن ہے؟</text>
+</g>
+<rect x="165" y="720" width="1110" height="132" rx="22" fill="#172c46"/>
+<text x="720" y="765" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#fff">اہم اصول</text>
+<text x="720" y="808" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#e2eaf4">مکمل حقائق معلوم کیے بغیر کسی شخص پر فوری حکم نہ لگائیں۔</text>
+<text x="720" y="838" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#cbd8e7">مخصوص شرعی حکم یا تقدیر و اختیار کی تفصیل کے لیے اہلِ اختصاص سے رجوع کریں۔</text>
+</svg>
