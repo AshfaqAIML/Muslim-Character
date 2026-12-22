@@ -1,3 +1,18 @@
+## 22 December 2026 — D04 Chapter 02 initial Urdu-first working package
+
+- Added the approximately 29,972-character, 460-line Urdu-primary learner manuscript for **Chapter 02 — How to Approach Doubt and Uncertainty**.
+- Added a separate preliminary instructor answer key, chapter-specific preliminary source register, package README and pending-work checklist.
+- Added two original non-depictive SVG working assets: Doubt Anatomy diagram and Emergency Anchors card.
+- Preserved the official chapter number and title and kept the chapter's role distinct from Chapter 01's question-listening/clarification method and Chapter 03's detailed arguments about Allah's existence.
+- Treated intellectual, moral and emotional dimensions as a non-diagnostic teaching framework. The outline's phrase “moral doubts: reluctance to submit” is handled neutrally as ethical tension without presuming motives.
+- Did not attribute “Help me against my doubts” to the Prophet ﷺ or any scholar because no source was supplied. The manuscript uses only an explicitly original illustrative supplication and distinguishes it from transmitted wording.
+- Did not turn “worship minimum” into a new fiqh category or present worship as a guarantee of immediate emotional relief. Specific obligations/concessions remain for qualified Hanafi review.
+- No Qur'anic or Hadith text is quoted in the learner manuscript. Source leads remain UNVERIFIED; scholarly, educational, safeguarding, professional-language, Urdu/Arabic and accessibility reviews remain open.
+- Updated the Volume I chapter index and book specification, Chapter 02 outline status, consolidated outline, D04 README and course architecture, central course directory, live course-status dashboard, central pending-work tracker and changelog.
+- Read all seven new package files back from GitHub. Both SVGs passed basic structure checks; visual rendering and publication review are not claimed.
+
+---
+
 ## 22 December 2026 — D04 Chapter 01 initial Urdu-first working package
 
 - Added the learner manuscript for Chapter 01 — *Why Do People Ask Difficult Questions?* (approximately 30,090 characters; 448 lines), written primarily in Urdu for the 14–25 age range.
