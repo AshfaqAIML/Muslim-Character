@@ -38,7 +38,7 @@ Legend: ✅ complete · 🔶 partial · — not applicable
 | D03 | ✅ | ✅ (2) | ✅ (17) | — | None | OPEN | OPEN | OPEN | OPEN |
 | D04 | ✅ | ✅ (2) | ✅ (16; Ch. 12–16 detailed teaching plans expanded) | 16/16 initial drafts | None | OPEN | OPEN | OPEN | OPEN |
 | D05 | ✅ | ✅ (1) | ✅ (15) | 15/15 initial drafts | None | OPEN | OPEN | OPEN | OPEN |
-| D06 | ✅ | ✅ (1) | ✅ (15) | 4/15 initial drafts | None | OPEN | OPEN | OPEN | OPEN |
+| D06 | ✅ | ✅ (1) | ✅ (15) | 5/15 initial drafts | None | OPEN | OPEN | OPEN | OPEN |
 | D07 | ✅ | ✅ (1) | ✅ (14) | — | None | OPEN | OPEN | OPEN | OPEN |
 | D08 | ✅ | ✅ (1) | ✅ (14) | — | None | OPEN | OPEN | OPEN | OPEN |
 | E01 | ✅ | ✅ (2) | ✅ (14) | — | None | OPEN | OPEN | OPEN | OPEN |
