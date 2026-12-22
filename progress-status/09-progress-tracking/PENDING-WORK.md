@@ -1,3 +1,17 @@
+## D06 Chapter 07 — Healthcare and Medical Ethics
+
+Initial Urdu-first seven-file working package committed on 22 December 2026. The learner manuscript, instructor answer key, preliminary source register, two original SVG visuals, chapter README and pending-work checklist are linked from the D06 Volume I chapter index. The package distinguishes active euthanasia, treatment refusal, narrowly governed withdrawal/withholding and palliative care; the family values statement is not a legal AMD.
+
+- [ ] Complete exact Qur'an/Hadith collation and qualified Hanafi/Ahl-e-Sunnat review; all religious and tradition-specific source leads remain UNVERIFIED.
+- [ ] Obtain clinical, intensive-care and palliative-care review of consent, capacity, treatment refusal, brain death, CANH, DNR and end-of-life terminology.
+- [ ] Obtain Indian legal review of *Harish Rana* (2026), *Common Cause* (2018), the 2023 modifications, current AMD formalities and state/UT implementation of patient-rights guidance.
+- [ ] Confirm that the Advance-Care Values Statement is never represented as a legal directive or authorization for treatment withdrawal.
+- [ ] Complete Urdu/Arabic, educational, safeguarding, accessibility, editorial and publication reviews.
+- [ ] Render both SVGs and final documents; inspect RTL shaping, clipping, contrast, screen-reader order and mobile behaviour.
+- [ ] Read back all seven chapter files and all updated indexes/status records from `main`.
+
+**D06 first-draft coverage after Chapter 07:** 7/15 learner manuscripts, 7/15 instructor keys, 7/15 preliminary source registers, 14 original SVG working visuals; 0 approved manuscripts.
+
 ## D06 Chapter 06 — Climate Change and Collective Responsibility
 
 Initial Urdu-first seven-file working package committed on 22 December 2026. The learner manuscript, instructor answer key, preliminary source register, two original SVG visuals, chapter README and pending-work checklist are linked from the D06 Volume I chapter index. The manuscript distinguishes scientific assessments from local attribution and policy judgements; *fard kifayah* is not treated as an automatic ruling on every climate measure.
