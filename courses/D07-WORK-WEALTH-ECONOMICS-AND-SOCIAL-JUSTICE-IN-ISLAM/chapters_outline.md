@@ -56,7 +56,7 @@
 | Prerequisites | A03 and B01 |
 | Primary discipline | Islamic commercial ethics and social responsibility |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Chapter 01 initial Urdu-first seven-file package committed; Chapters 02–14 outline-only; review pending |
+| Current production state | Chapters 01–02 initial Urdu-first seven-file packages committed; Chapters 03–14 outline-only; review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -234,7 +234,7 @@ Why it belongs here: the chapter carries its part's purpose — establish the di
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Work and Earning in Islam (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 15–25; adult edition.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first seven-file working package committed — review pending (23 December 2026).
 
 **Educational purpose**
 
@@ -304,7 +304,7 @@ Why it belongs here: the chapter carries its part's purpose — establish the di
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: learner manuscript, instructor answer key, preliminary source register, two SVG visuals, package README and pending-work checklist committed; all human review gates remain open.
 
 ---
 
@@ -1483,3 +1483,8 @@ Current production state of this course: Planned — no manuscript. Architecture
 ## D07 production update — Chapter 01 — 23 December 2026
 
 Chapter 01, **Wealth and Ownership in Islam**, now has an initial Urdu-first seven-file working package committed on main. D07 baseline: 1/14 learner manuscripts, 1/14 instructor keys, 1/14 preliminary source registers, 2 original SVG working visuals; **0 approved manuscripts**. Chapters 02–14 remain outline-only. The course's specialist scholarly, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. This production update does not approve the proposed volume allocation (D-03) or parts grouping (D-04).
+
+
+## D07 production update — Chapter 02 — 23 December 2026
+
+Chapter 02, **The Ethics of Earning**, now has an initial Urdu-first seven-file working package committed on main. D07 baseline: 2/14 learner manuscripts, 2/14 instructor keys, 2/14 preliminary source registers and 4 original SVG working visuals; **0 approved manuscripts**. Chapters 03–14 remain outline-only. Religious-source, Barelvi Hanafi/Ahl-e-Sunnat, Islamic commercial jurisprudence, educational, safeguarding, Urdu/Arabic, accessibility and publication reviews remain open. This update does not approve proposed volume allocation D-03 or parts grouping D-04.
