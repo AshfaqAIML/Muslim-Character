@@ -1369,7 +1369,7 @@ The initial Urdu-primary learner manuscript, preliminary instructor key, chapter
 - Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
 - Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
-- Current chapter status: Detailed working outline expanded; learner manuscript and package pending.
+- Current chapter status: Initial Urdu-primary learner manuscript and six supporting files committed; source collation and all review gates remain open.
 
 **Educational purpose**
 
@@ -1453,7 +1453,7 @@ Why it belongs here: the chapter carries its part's purpose — understand athei
 - Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
 - Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (closing chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
-- Current chapter status: Detailed working outline expanded; learner manuscript and package pending.
+- Current chapter status: Initial Urdu-primary learner manuscript and six supporting files committed; source collation and all review gates remain open.
 
 **Educational purpose**
 
