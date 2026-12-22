@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">آن لائن تعلقات کے اصول — Online Relationship Boundaries</title>
+  <desc id="desc">Bilingual Urdu and English educational card showing four principles for online relationships: clear purpose, dignity and modesty, privacy and consent, and trusted support. A note clarifies that family involvement never replaces each person's consent.</desc>
+  <rect width="1200" height="920" rx="28" fill="#f4f7fa"/>
+  <rect x="36" y="36" width="1128" height="848" rx="24" fill="#fff" stroke="#d2dbe5" stroke-width="3"/>
+  <text x="600" y="105" text-anchor="middle" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="46" font-weight="700" fill="#18334b">آن لائن تعلقات کے اصول</text>
+  <text x="600" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#53697e">PURPOSE · DIGNITY · PRIVACY · SUPPORT</text>
+  <g font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" text-anchor="middle">
+    <g transform="translate(95 205)">
+      <rect width="480" height="190" rx="20" fill="#edf4ff" stroke="#8eafd6" stroke-width="3"/>
+      <circle cx="240" cy="48" r="27" fill="#315f91"/>
+      <path d="M227 48h26M240 35v26" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+      <text x="240" y="112" font-size="34" font-weight="700" fill="#193b5c">مقصد واضح رکھیں</text>
+      <text x="240" y="152" font-family="Arial, sans-serif" font-size="22" fill="#385b7e">Keep communication purposeful</text>
+    </g>
+    <g transform="translate(625 205)">
+      <rect width="480" height="190" rx="20" fill="#eef8f3" stroke="#8dbba3" stroke-width="3"/>
+      <circle cx="240" cy="48" r="27" fill="#34785a"/>
+      <path d="M226 49q14-22 28 0q-14 22-28 0" stroke="#fff" stroke-width="4" fill="none"/>
+      <text x="240" y="112" font-size="34" font-weight="700" fill="#174a35">وقار اور حیا</text>
+      <text x="240" y="152" font-family="Arial, sans-serif" font-size="22" fill="#386850">Respect dignity and modesty</text>
+    </g>
+    <g transform="translate(95 430)">
+      <rect width="480" height="190" rx="20" fill="#fff7e9" stroke="#d7b07d" stroke-width="3"/>
+      <circle cx="240" cy="48" r="27" fill="#a96b2c"/>
+      <path d="M230 42v-7a10 10 0 0 1 20 0v7M226 42h28v23h-28z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+      <text x="240" y="112" font-size="34" font-weight="700" fill="#68401c">رازداری اور رضامندی</text>
+      <text x="240" y="152" font-family="Arial, sans-serif" font-size="22" fill="#76522f">Privacy and consent</text>
+    </g>
+    <g transform="translate(625 430)">
+      <rect width="480" height="190" rx="20" fill="#f4f0ff" stroke="#b1a0d4" stroke-width="3"/>
+      <circle cx="240" cy="48" r="27" fill="#6b5599"/>
+      <path d="M240 33v30M225 48h30" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+      <text x="240" y="112" font-size="34" font-weight="700" fill="#443366">قابلِ اعتماد مدد</text>
+      <text x="240" y="152" font-family="Arial, sans-serif" font-size="22" fill="#5c4a78">Trusted support when needed</text>
+    </g>
+  </g>
+  <rect x="90" y="665" width="1020" height="105" rx="18" fill="#fff0f1" stroke="#d5a0a7" stroke-width="2"/>
+  <text x="600" y="708" text-anchor="middle" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="25" font-weight="700" fill="#6e2630">خاندان کی شمولیت رضامندی یا انکار کے حق کا بدل نہیں۔</text>
+  <text x="600" y="746" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#82464c">Family involvement never replaces either person's consent or right to refuse.</text>
+  <text x="600" y="827" text-anchor="middle" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="21" font-weight="700" fill="#31506b">ضروری یا تعلیمی رابطہ باوقار، واضح اور مقصد کے مطابق رہے۔</text>
+  <text x="600" y="861" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#607080">Specific Hanafi rulings require qualified scholarly review</text>
+</svg>
