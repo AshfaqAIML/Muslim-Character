@@ -1,3 +1,14 @@
+### D07 — Chapter 02 initial Urdu-first working package — 23 December 2026
+
+**The Ethics of Earning (کمائی کے اسلامی اخلاق)** now has an initial seven-file package committed on main: learner manuscript, separate instructor answer key, preliminary source register, two original SVG teaching visuals, package README and pending-work checklist. The D07 Volume I chapter index, course README, course architecture, Chapter 02 outline and consolidated outline have been updated.
+
+The chapter preserves the three-topic outline: (1) earning as worship, with conditions of right intention, lawful work/method, valid agreement and fulfilment of rights; (2) a spectrum of clear permissible, clear prohibited and genuinely doubtful matters; and (3) a careful current-income review, realistic correction/transition planning, repentance and restitution where another's right is due. The manuscript distinguishes Hadith reports from sira material about the Prophet's ﷺ trade. It does not shame recipients of help or declare a person's whole income unlawful from an employer's name or an unverified allegation.
+
+No Qur'anic Arabic, translation or Hadith wording is quoted. Qur'anic and Hadith locators are research leads pending selected printed edition, translation and qualified review. Classical Hanafi works, including *Kitab al-Kasb*, are recorded with textual/bibliographic qualifications. Specific restitution or charity treatment is not prescribed universally. No individual employment, investment, banking, tax or income ruling is provided.
+
+**D07 first-draft baseline after Chapter 02:** 2/14 learner manuscripts, 2/14 instructor keys, 2/14 preliminary source registers, 4 original SVG working visuals; **0 approved manuscripts**. Chapters 03–14 remain outline-only. Qualified Barelvi Hanafi/Ahl-e-Sunnat, Islamic commercial jurisprudence, education, safeguarding, Urdu/Arabic, accessibility and publication reviews remain OPEN. No DOCX/PDF was generated.
+
+---
 ### D07 — Chapter 01 initial Urdu-first working package — 23 December 2026
 
 **Wealth and Ownership in Islam (اسلام میں مال اور ملکیت)** now has an initial seven-file package committed on main: learner manuscript, separate instructor answer key, preliminary source register, two original SVG teaching visuals, package README and pending-work checklist. The D07 Volume I chapter index, course README, course architecture, Chapter 01 outline, book specification and consolidated outline have been updated.
@@ -1248,7 +1259,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | D04 — Questions of Faith | 2 | Chapters 01–16 initial Urdu-primary packages committed: 16 learner manuscripts, 16 instructor keys, 16 preliminary source registers and 32 SVGs; all 16 outlines audited | 16 / 16 manuscripts | First-draft set complete; proceed to whole-course owner review of both provisional volumes and D-03/D-04 decisions, followed by D-06 qualified Aqeedah/Kalam, Prophethood/Revelation, Hadith, philosophy of religion, argumentation, comparative-religion, classical-source, education, Urdu/Arabic, pastoral/safeguarding, accessibility, editorial and publication review before release |
 | D05 — Digital Muslim | 1 | Chapter 01 initial Urdu-first package committed; Chapters 02–15 remain outline-only; all source leads UNVERIFIED | 1 / 15 manuscripts | First-draft production underway; source verification, qualified scholarly, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open |
 | D06 — Contemporary Islamic Ethics | 1 | Chapters 01–08 initial Urdu-first seven-file working packages; Chapters 09–15 outline-only; religious and classical source leads UNVERIFIED | 8 / 15 manuscripts | First-draft production underway; scholarly, environmental-science, interdisciplinary, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open |
-| D07 — Islamic Economics and Wealth | 1 | Chapter 01 initial Urdu-first seven-file package; Chapters 02–14 outline-only | 1 / 14 manuscripts | First-draft production started; all reviews pending |
+| D07 — Islamic Economics and Wealth | 1 | Chapters 01–02 initial Urdu-first seven-file packages; Chapters 03–14 outline-only | 2 / 14 manuscripts | First-draft production underway; all reviews pending |
 | D08 — Comparative Religion | 1 | No manuscript workspace found | 0 / planned | Planned |
 
 ### School E — Islamic Civilisation, Leadership and the Future
