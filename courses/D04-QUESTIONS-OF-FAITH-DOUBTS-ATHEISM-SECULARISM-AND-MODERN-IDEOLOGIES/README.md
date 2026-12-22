@@ -14,6 +14,8 @@ teaching material.
 
 - [Volume I — Questions About Allah, Revelation and Prophethood](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (9 chapter outlines)
 - [Volume II — Modern Philosophies, Ideologies and Religious Discussion](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (7 chapter outlines)
+- [D04 curriculum-owner decision and correction sheet](research-dossiers/D04-CURRICULUM-OWNER-DECISION-AND-CORRECTION-SHEET.md) — D-03, D-04, D-06, Chapter 01 correction options, safeguards, sources, assessments and course boundaries.
+- [D04 16-Chapter Outline Audit and Review-Readiness Report](research-dossiers/D04-16-OUTLINE-AUDIT-AND-REVIEW-READINESS.md) — full outline audit.
 
 ## Quick facts
 
