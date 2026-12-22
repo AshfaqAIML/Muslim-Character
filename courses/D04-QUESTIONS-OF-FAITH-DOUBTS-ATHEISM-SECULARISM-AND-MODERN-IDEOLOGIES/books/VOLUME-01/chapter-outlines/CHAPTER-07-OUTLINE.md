@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 7
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial learner working draft and package created — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-primary learner working draft and supporting package created on 22 December 2026; all materials remain unreviewed.** This remains the controlling outline. The manuscript distinguishes life purpose, felt meaning and personal goals; presents suicide/despair statistics with source/year/limitations and a multi-factorial safeguarding approach; cross-references D01 Chapter 03; and compares rival positions without caricature. No exact Qur'anic or Hadith text is quoted.
 
 ## Chapter Purpose
 
@@ -90,11 +90,13 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial Urdu-primary working draft created and GitHub read-back verified
+- Source collation: SEP, psychology, WHO 2026 and NCRB 2024 locators recorded; printed Islamic-source collation incomplete
 - Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Qualified Sunni Aqeedah/Tafsir review: Not started
+- Philosophy of religion review: Not started
+- Mental-health/safeguarding and educational review: Not started
+- Urdu/Arabic editorial review: Not started
 - Publication: Not started
 
 ## Editorial Notes
@@ -103,3 +105,6 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+**Draft treatment notes for whole-course review:** the “humans cannot live purposelessly” wording is interpreted as a claim about the importance of purpose in choices and meaning, not as a literal claim that a person without an explicit purpose statement cannot live. Psychology's meaning-in-life measures are distinguished from metaphysical purpose. Hedonism is not reduced to impulsive indulgence; achievement is not demonised; nihilism is treated as a family of positions rather than a label for all non-religious people. The WHO/NCRB statistics include year and method caveats and do not attribute suicide to lack of faith or purpose. The personal purpose statement is optional/private with a fictional alternative. D01 Chapter 03 is the controlling cross-reference for the fuller Islamic worldview treatment.
