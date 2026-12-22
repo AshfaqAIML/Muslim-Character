@@ -43,11 +43,23 @@
 
 **Production state:** Initial Urdu-primary learner working draft and six supporting package files committed. Source, qualified scholarly/science review, educational/safeguarding, Urdu/Arabic language and visual rendering checks remain open.
 
-## Chapters 04–09
+## Chapter 04 — The Origin and Order of the Universe
+
+- [Learner manuscript](CHAPTER-04-THE-ORIGIN-AND-ORDER-OF-THE-UNIVERSE.md)
+- [Instructor answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Origins evidence timeline](visuals/CHAPTER-04-ORIGINS-EVIDENCE-TIMELINE.svg)
+- [Fine-tuning explainer](visuals/CHAPTER-04-FINE-TUNING-EXPLAINER.svg)
+- [Package README](CHAPTER-04-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-04-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-04-OUTLINE.md)
+
+**Production state:** Initial Urdu-primary learner working draft and six supporting package files committed and read back from GitHub. Scientific source collation, cosmology/physics/philosophy review, religious-source review, educational/safeguarding, Urdu/Arabic language and visual rendering checks remain open.
+
+## Chapters 05–09
 
 | Chapter | Official title | Current state |
 |---:|---|---|
-| 04 | The Origin and Order of the Universe | Outline only |
 | 05 | The Problem of Evil and Suffering | Outline only |
 | 06 | Divine Mercy and Human Hardship | Outline only |
 | 07 | The Purpose of Human Life | Outline only |
