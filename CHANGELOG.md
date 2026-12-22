@@ -1,3 +1,15 @@
+## 22 December 2026 — D05 Chapter 04 package committed
+
+- Added the Urdu-first learner manuscript for **Time, Attention and Digital Addiction (وقت، توجہ اور ڈیجیٹل لت)**.
+- Added a separate instructor answer key, preliminary source register, two original bilingual SVG working visuals, package README and pending-work checklist.
+- Covered attention as trust, health and free time, deep work and worship, the simplified trigger/action/variable-reward loop, screen-time context, problematic-use and diagnostic boundaries, habit discomfort and lapses, environment design, replacement routines and a seven-day experiment.
+- Preserved the B05 cross-reference and boundaries with Chapters 03 and 05 and D06.
+- No Qur'anic or Hadith wording is quoted. Religious leads remain UNVERIFIED. Contemporary WHO and peer-reviewed studies are cited as educational/health context, not religious proof.
+- WHO ICD-11 gaming-disorder criteria are not generalised to ordinary phone or social-media use. The seven-day activity is non-diagnostic and is not presented as treatment.
+- No learner screen-time screenshots, account information, private messages or browsing history are requested. No forced abstinence or public usage leaderboard is used.
+- All scholarly, clinical/developmental, educational, digital-safety, editorial, Urdu/Arabic, safeguarding and publication gates remain open.
+- D05 progress after this package: **4/15 learner manuscripts, 4/15 instructor keys, 4/15 preliminary source registers and 8 SVG working visuals**.
+
 ## 22 December 2026 — D05 Chapter 03 package committed
 
 - Added the Urdu-first learner manuscript for **Social Media and Public Behaviour (سوشل میڈیا اور عوامی طرزِ عمل)**.
