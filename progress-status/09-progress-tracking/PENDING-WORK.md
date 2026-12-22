@@ -1,3 +1,18 @@
+## D06 Chapter 11 — Artificial Intelligence and Human Dignity
+
+Initial Urdu-first seven-file working package committed on 22 December 2026. The package links are in the D06 Volume I chapter index.
+
+- [ ] Obtain qualified Barelvi Hanafi / Ahl-e-Sunnat review of AI as tool, moral agency, taklif, soul, transhumanism, AI legal personality and AI-generated religious content.
+- [ ] Collate IIFA Resolution 258 (3/26) original Arabic and translation; retain its recommendation for further study on legal personality without misreporting it as a final ruling.
+- [ ] Complete exact Qur'an, Hadith and classical-source collation; religious leads remain UNVERIFIED.
+- [ ] Obtain AI technical / safety review of bias, oversight, auditability, transparency, hallucinations, security and relevant real-world applications.
+- [ ] Obtain Indian legal review of India AI Governance Guidelines, AIGEG institutional status and G.S.R. 120(E) IT Rules amendment; verify current DPDP commencement and sector rules.
+- [ ] Verify labour-impact discussion and use ILO statistics only as global estimates unless India-specific evidence is added.
+- [ ] Finish Urdu/Arabic, educational, labour, safeguarding, accessibility, SVG rendering, editorial and publication reviews.
+- [ ] Read back all seven chapter files and updated integration records from `main`.
+
+**D06 first-draft coverage after Chapter 11:** 11/15 learner manuscripts, 11/15 instructor keys, 11/15 preliminary source registers, 22 SVG working visuals; 0 approved manuscripts.
+
 ## D06 Chapter 10 — Genetics and Emerging Biotechnology
 
 Initial Urdu-first seven-file working package committed on 22 December 2026. The package links are in the D06 Volume I chapter index.
