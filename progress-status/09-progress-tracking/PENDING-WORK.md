@@ -2102,7 +2102,7 @@ The package covers Tawheed as the centre, creation and the human trust, worship 
 
 - **Chapter 01 — What Is Philosophy?** Learner working manuscript and preliminary source register exist. The draft remains unreviewed.
 - **Chapter 02 — The Nature of Knowledge:** Urdu-first learner manuscript, preliminary instructor answer key, preliminary source register, two original educational SVGs and chapter package README committed. The draft remains unreviewed.
-- **Chapters 03–16:** Initial Urdu-first learner packages, instructor answer keys, preliminary source registers and chapter READMEs have been prepared in syllabus order. Visuals are present only where the controlling dossier/outline authorises them; Chapters 06–10 visuals remain deferred. All remain unreviewed working drafts.
+- **Chapters 03–17:** Initial Urdu-first learner packages, instructor answer keys, preliminary source registers and chapter READMEs have been prepared in syllabus order. Visuals are present only where the controlling dossier/outline authorises them; Chapters 06–10 visuals remain deferred. All remain unreviewed working drafts.
 
 ### Initial drafting pass complete
 
