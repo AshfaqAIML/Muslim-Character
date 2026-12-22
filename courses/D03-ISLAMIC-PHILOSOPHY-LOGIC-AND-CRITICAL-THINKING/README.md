@@ -112,6 +112,15 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - [Chapter 14 — Islamic Theology and Kalam outline](books/VOLUME-02/chapter-outlines/CHAPTER-14-OUTLINE.md)
 - [Chapter 14 pre-drafting research and specialist-review dossier](books/VOLUME-02/research-dossiers/CHAPTER-14-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
 
+- [Chapter 15 — Ibn Arabi and Philosophical Mysticism outline](books/VOLUME-02/chapter-outlines/CHAPTER-15-OUTLINE.md)
+- [Chapter 15 pre-drafting research and specialist-review dossier](books/VOLUME-02/research-dossiers/CHAPTER-15-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
+- [Chapter 15 learner manuscript](books/VOLUME-02/chapters/CHAPTER-15-IBN-ARABI-AND-PHILOSOPHICAL-MYSTICISM.md)
+- [Chapter 15 instructor answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-15-ANSWER-KEY.md)
+- [Chapter 15 preliminary source register](books/VOLUME-02/chapters/source-registers/CHAPTER-15-SOURCE-REGISTER.md)
+- [Chapter 15 production README](books/VOLUME-02/chapters/CHAPTER-15-README.md)
+- [Chapter 15 reading caution card SVG](books/VOLUME-02/chapters/visuals/CHAPTER-15-READING-CAUTION-CARD.svg)
+- [Chapter 15 scholarly reception frame SVG](books/VOLUME-02/chapters/visuals/CHAPTER-15-SCHOLARLY-RECEPTION-SPECTRUM.svg)
+
 ## Quick facts
 - Chapter 15 educational SVG visuals: **2** (reading caution card; scholarly reception frame)
 - Chapter 15 source leads: **32, all UNVERIFIED**
