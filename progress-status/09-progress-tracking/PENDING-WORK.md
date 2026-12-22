@@ -1,3 +1,21 @@
+
+### D04 — Pre-drafting readiness gate — 22 December 2026
+
+D04 — *Questions of Faith: Doubts, Atheism, Secularism and Modern Ideologies* — has a course architecture, two proposed volume specifications and 16 individual chapter outlines. No learner manuscripts, instructor keys, source registers or educational visuals have been commissioned or committed.
+
+**Blocking decisions and work**
+1. **D-06 specialist review:** obtain qualified Aqeedah, theology and philosophy-of-religion review of the blueprint before manuscript writing. Record reviewer competence, scope, findings and disposition; repository presence or AI review is not scholarly approval.
+2. **D-03:** curriculum owner must approve, revise or reject the proposed chapter-to-volume allocation (9 chapters in Volume I; 7 in Volume II).
+3. **D-04:** curriculum owner must approve, revise or reject the proposed two-part grouping.
+4. Lock the selected printed Mushaf, Urdu translation, tafsir and Hadith editions/numbering before any quotation is selected.
+5. Audit all 16 chapter outlines against the Master Curriculum Catalogue, architecture, volume specifications, overlap register, safeguarding policy and assessment framework.
+6. Complete pastoral-care, educational, Urdu/Arabic terminology, editorial, safeguarding and accessibility planning.
+
+**Initial audit observations (not a full-course audit):** Chapter 01 repeats “The questioner's types” as both Topic 02 and Topic 03. Resolve only through an authorised editorial correction or documented owner decision; do not silently invent a replacement. Volume I contents punctuation also needs reconciliation against the catalogue's official title conventions.
+
+**Production hold:** do not draft Chapter 01 until the D-06 gate and required curriculum-owner decisions have documented dispositions. After clearance, work one complete chapter package at a time in official syllabus order. All future source leads begin as UNVERIFIED; no source is verified by search snippets or AI-generated citations.
+
+---
 ### D03 — Chapter 09 initial Urdu-first package — 22 December 2026
 
 **Ethics and Moral Responsibility — اخلاق اور اخلاقی ذمہ داری** has an initial four-file Urdu-first working package committed on main.
