@@ -77,4 +77,4 @@ This course plans 2 core volumes. The complete volume architecture is documented
 
 ## Volume Boundary Proposal
 
-The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+The chapter-to-volume allocation above is a **provisional working arrangement** (decision D-03) for the first-draft sequence. Use this allocation to organise the initial chapters; the curriculum owner will confirm or revise it during the whole-course review after all 16 draft chapters exist. This working use is not final approval. Volume themes are quoted from the Books & Manuscript Catalogue §2.
