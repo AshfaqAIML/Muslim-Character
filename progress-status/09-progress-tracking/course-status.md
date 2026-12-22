@@ -2195,3 +2195,21 @@ No Qur'anic or Hadith wording is quoted. All source entries remain UNVERIFIED. P
 D01 — *The Islamic Worldview and Modern Life*, Chapter 03 — *Allah, Creation and Human Purpose* — now has an initial five-file Urdu-first package committed: manuscript, separate teacher answer key, preliminary source and verification register, Purpose Chain Diagram SVG and Meaning Comparison Table SVG. Initial draft progress: **3/12 manuscripts, 3/12 answer keys, 3/12 source registers and 6/24 SVG visuals**. The package follows the approved three-topic scope: (1) Tawheed as the centre — Allah as Creator, Owner and Sustainer, intentional creation and the human trust; (2) purpose's structure — worship and knowledge, dunya as an examination analogy and success beyond worldly status; and (3) the meaning question — objective purpose, personal goals and practical daily implications. The practical activity is the purpose-chain exercise: Creator → creation → human → purpose → my week.
 
 No Qur'anic or Hadith wording is quoted. Qur'anic locators 2:30, 2:143, 4:135, 16:90, 17:70, 49:13, 51:56 and 67:2 remain UNVERIFIED research leads. No specific Hadith is used. Classical works are preliminary research leads only. Printed Mushaf/translation and tafsir collation, qualified Sunni Hanafi/Ahl-e-Sunnat review, Urdu/Arabic proofreading, educational, editorial, safeguarding and accessibility reviews remain pending. D-03 and D-04 remain curriculum-owner decisions. No scholarly approval or publication clearance is implied.
+
+
+### D03 — Chapter 12 production state — 22 December 2026
+
+| Measure | Current state |
+|---|---:|
+| Learner working drafts | 12 / 17 |
+| Remaining authorised drafts | 5 |
+| Preliminary source registers | 12 |
+| Instructor answer keys | 12 |
+| Educational SVG assets | 12 (Chapters 02–05, 11 and 12) |
+| Chapter 06–10 visuals | Deferred under their research dossiers pending specialist approval |
+| Chapter 12 visuals | 2 original non-depictive working drafts; historical accuracy/accessibility review pending |
+| Approved manuscripts | 0 |
+| Source leads | All 28 Chapter 12 leads UNVERIFIED |
+| Open gates | D-03, D-04, D-06; scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication review |
+
+Chapter 12 — *Al-Ghazali and Philosophical Criticism* — learner manuscript, instructor key, preliminary source register, README and two SVG working visuals committed. No Qur'anic or Hadith wording is quoted. Volume II allocation remains provisional. Next in sequence: Chapter 13 — *Ibn Rushd and the Debate on Philosophy*.
