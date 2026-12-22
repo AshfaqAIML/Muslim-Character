@@ -30,11 +30,23 @@
 
 **Production state:** Initial Urdu-primary learner working draft and six supporting package files committed. Source, specialist, educational/safeguarding, language and visual rendering reviews remain open.
 
-## Chapters 03–09
+## Chapter 03 — The Question of Allah's Existence
+
+- [Learner manuscript](CHAPTER-03-THE-QUESTION-OF-ALLAHS-EXISTENCE.md)
+- [Instructor answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Arguments map poster](visuals/CHAPTER-03-ARGUMENTS-MAP.svg)
+- [Objection response cards](visuals/CHAPTER-03-OBJECTION-RESPONSE-CARDS.svg)
+- [Package README](CHAPTER-03-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-03-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-03-OUTLINE.md)
+
+**Production state:** Initial Urdu-primary learner working draft and six supporting package files committed. Source, qualified scholarly/science review, educational/safeguarding, Urdu/Arabic language and visual rendering checks remain open.
+
+## Chapters 04–09
 
 | Chapter | Official title | Current state |
 |---:|---|---|
-| 03 | The Question of Allah's Existence | Outline only |
 | 04 | The Origin and Order of the Universe | Outline only |
 | 05 | The Problem of Evil and Suffering | Outline only |
 | 06 | Divine Mercy and Human Hardship | Outline only |
