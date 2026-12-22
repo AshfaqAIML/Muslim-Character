@@ -1,3 +1,18 @@
+## D07 Chapter 01 — Wealth and Ownership in Islam
+
+Initial Urdu-first seven-file working package committed on 23 December 2026. All items remain OPEN:
+- [ ] Verify Al-Hadid 57:7, Al-Qasas 28:76–82, Al-Fajr 89:15–20, Al-Nisa 4:29 and Al-Isra 17:26–27 against the selected printed Mushaf, Kanz-ul-Iman and relevant Ahl-e-Sunnat tafsir.
+- [ ] Obtain qualified Barelvi Hanafi/Ahl-e-Sunnat review of divine ownership, human legal ownership, milk, istikhlaf, the Qarun narrative, wealth as a test and the distinction between Zakat, debt, maintenance and voluntary charity.
+- [ ] Collate exact editions and passages from Al-Hidaya, Bada'i al-Sana'i, Al-Asl, Kitab al-Kharaj, Radd al-Muhtar, Hujjat Allah al-Baligha, Fatawa Razawiyyah and Bahar-e-Shariat; do not invent volume/page references.
+- [ ] Complete any Hadith takhrij only if a narration is added; none is quoted in this draft.
+- [ ] Obtain Islamic commercial ethics/economics specialist review; ensure no individual Zakat, tax, investment, inheritance or property-dispute determination is implied.
+- [ ] Complete educational, Urdu/Arabic, safeguarding, RTL, SVG browser/mobile/print, accessibility, editorial and publication reviews.
+- [ ] Read back the seven package files and all updated D07 integration/tracker records; check README links and SVG structure.
+
+**D07 baseline:** 1/14 initial learner manuscripts, 1/14 instructor keys, 1/14 preliminary source registers, 2 SVG working visuals; **0 approved manuscripts**. Chapters 02–14 remain outline-only.
+
+---
+
 ## D06 Chapter 15 — Responsible Decision-Making in Contemporary Society
 
 Initial Urdu-first seven-file package committed on 22 December 2026. All items remain **OPEN**:
@@ -732,7 +747,7 @@ The package follows the approved three-topic scope: (1) work as worship — unde
 
 **Religious and contextual qualifications:** Qur'anic locators include 62:10, 9:105, 4:29, 17:34, 28:26, 4:58, 3:159, 42:38, 4:135, 5:8, 53:32, 23:8 and 33:35. Hadith locators include Sahih al-Bukhari 2270, 7138, 660 and 33, and Sahih Muslim 1829a. The just-ruler narration is kept distinct from ordinary school, workplace or volunteer leadership; its use is limited to the moral seriousness of justice in authority. No Hadith wording is quoted. All religious locators remain UNVERIFIED pending print-edition collation, Urdu translation and qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi and Hadith review.
 
-**Professional and legal boundaries:** the chapter introduces ethical conduct only. It does not determine the validity of a contract, set a wage rule, interpret local labour law, provide HR advice or settle an employment dispute. Those questions depend on the actual agreement and jurisdiction and require qualified advice. D07 — *Work, Wealth, Economics and Social Justice in Islam* — is a planned intermediate/advanced course with planning documents only; this chapter links to it for future detailed commercial jurisprudence rather than implying D07 teaching content is already available.
+**Professional and legal boundaries:** the chapter introduces ethical conduct only. It does not determine the validity of a contract, set a wage rule, interpret local labour law, provide HR advice or settle an employment dispute. Those questions depend on the actual agreement and jurisdiction and require qualified advice. D07 — *Work, Wealth, Economics and Social Justice in Islam* — is an intermediate/advanced course with its Chapter 01 initial working package now committed; detailed commercial jurisprudence remains subject to review and will be developed in syllabus order.
 
 **Safeguarding and educational boundaries:** examples are age-appropriate and may use fictional school or team scenarios; learners are not asked to reveal employment, salary, family finances or workplace disputes. The charter is a learning worksheet, not a legal contract. Power is framed as limited entrusted responsibility, not unlimited control. All reviews remain pending.
 
