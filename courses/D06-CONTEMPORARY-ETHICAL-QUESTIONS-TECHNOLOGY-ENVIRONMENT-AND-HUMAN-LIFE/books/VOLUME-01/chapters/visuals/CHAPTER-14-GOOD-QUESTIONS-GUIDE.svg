@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">How to ask a qualified scholar a good question</title>
+  <desc id="desc">A practical guide for preparing a clear fatwa question: describe the act, state the purpose and context, identify people and rights affected, give accurate technical facts, separate known facts from assumptions, state the requested school or authority, and protect personal privacy. A warning says not to demand a preferred answer or share confidential information publicly.</desc>
+  <rect width="1200" height="900" fill="#fbfaf7"/>
+  <text x="600" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#1f3045">ASK A GOOD QUESTION</text>
+  <text x="600" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#5a6677">A guide for respectful, useful engagement with qualified scholars</text>
+  <g font-family="Arial, sans-serif" fill="#24364a">
+    <rect x="90" y="145" width="1020" height="78" rx="17" fill="#e8eff8" stroke="#567ba8" stroke-width="2"/>
+    <circle cx="140" cy="184" r="24" fill="#315b88"/><text x="140" y="192" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">1</text>
+    <text x="190" y="177" font-size="24" font-weight="700">DESCRIBE THE ACT PRECISELY</text>
+    <text x="190" y="205" font-size="17">What exactly is happening? Avoid vague labels such as “AI” or “investment”.</text>
+    <rect x="90" y="242" width="1020" height="78" rx="17" fill="#eaf3eb" stroke="#5e8a68" stroke-width="2"/>
+    <circle cx="140" cy="281" r="24" fill="#39704a"/><text x="140" y="289" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">2</text>
+    <text x="190" y="274" font-size="24" font-weight="700">STATE PURPOSE &amp; CONTEXT</text>
+    <text x="190" y="302" font-size="17">Why is it done? In which place, time and circumstances?</text>
+    <rect x="90" y="339" width="1020" height="78" rx="17" fill="#fff1e3" stroke="#bb874d" stroke-width="2"/>
+    <circle cx="140" cy="378" r="24" fill="#8c5d28"/><text x="140" y="386" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">3</text>
+    <text x="190" y="371" font-size="24" font-weight="700">IDENTIFY PEOPLE &amp; RIGHTS</text>
+    <text x="190" y="399" font-size="17">Who is affected? Who owns data, money, property or responsibility?</text>
+    <rect x="90" y="436" width="1020" height="78" rx="17" fill="#f0eafa" stroke="#8a6ba7" stroke-width="2"/>
+    <circle cx="140" cy="475" r="24" fill="#61417c"/><text x="140" y="483" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">4</text>
+    <text x="190" y="468" font-size="24" font-weight="700">PROVIDE ACCURATE EXPERT FACTS</text>
+    <text x="190" y="496" font-size="17">Attach a clear technical/medical/financial explanation where necessary.</text>
+    <rect x="90" y="533" width="1020" height="78" rx="17" fill="#e8f3f3" stroke="#549196" stroke-width="2"/>
+    <circle cx="140" cy="572" r="24" fill="#2f6d70"/><text x="140" y="580" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">5</text>
+    <text x="190" y="565" font-size="24" font-weight="700">SEPARATE FACTS FROM ASSUMPTIONS</text>
+    <text x="190" y="593" font-size="17">Say what is confirmed, uncertain, disputed or not yet known.</text>
+    <rect x="90" y="630" width="1020" height="78" rx="17" fill="#f8e9ec" stroke="#a66472" stroke-width="2"/>
+    <circle cx="140" cy="669" r="24" fill="#813e4d"/><text x="140" y="677" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">6</text>
+    <text x="190" y="662" font-size="24" font-weight="700">IDENTIFY THE GUIDANCE YOU SEEK</text>
+    <text x="190" y="690" font-size="17">Individual or public question? State the madhhab / authority when relevant.</text>
+  </g>
+  <rect x="90" y="740" width="1020" height="112" rx="18" fill="#203950"/>
+  <text x="600" y="780" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">PROTECT PRIVACY &amp; ACCEPT HONEST UNCERTAINTY</text>
+  <text x="600" y="816" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#edf2f7">Do not demand a preferred answer, hide material facts or publish confidential records.</text>
+  <text x="600" y="840" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#edf2f7">A request for more information or further research can be a responsible answer.</text>
+</svg>
