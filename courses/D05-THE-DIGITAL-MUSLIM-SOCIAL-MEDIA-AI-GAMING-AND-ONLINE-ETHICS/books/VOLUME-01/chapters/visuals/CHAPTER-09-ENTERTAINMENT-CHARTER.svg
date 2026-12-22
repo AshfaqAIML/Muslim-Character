@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">میرا گیمنگ اور تفریحی چارٹر</title>
+  <desc id="desc">ایک خالی، قابلِ مطالعہ چارٹر ٹیمپلیٹ جس میں وقت، مواد، خرچ، گفتگو، حفاظت اور متبادل تفریح کے لیے ذاتی اصول لکھنے کی جگہ ہے۔ اسے نجی طور پر مکمل کیا جا سکتا ہے۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fa}.card{fill:#fff;stroke:#94a3b8;stroke-width:2}.head{font:700 31px sans-serif;fill:#172554}.sub{font:700 22px sans-serif;fill:#1e293b}.label{font:20px sans-serif;fill:#334155}.hint{font:17px sans-serif;fill:#64748b}.line{stroke:#cbd5e1;stroke-width:2}.urdu{font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu",sans-serif}
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="900" rx="26"/>
+  <text class="head urdu" x="600" y="58" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">میرا گیمنگ اور تفریحی چارٹر</text>
+  <text class="hint" x="600" y="92" text-anchor="middle">A private planning template — do not include passwords, account IDs or sensitive personal data</text>
+
+  <rect class="card" x="60" y="130" width="520" height="185" rx="16"/>
+  <text class="sub urdu" x="540" y="170" text-anchor="end" direction="rtl" unicode-bidi="plaintext">وقت اور ذمہ داریاں</text>
+  <text class="label urdu" x="540" y="210" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کھیلنے کا مقررہ وقت اور رکنے کا وقت</text>
+  <line class="line" x1="95" y1="244" x2="545" y2="244"/>
+  <line class="line" x1="95" y1="282" x2="545" y2="282"/>
+
+  <rect class="card" x="620" y="130" width="520" height="185" rx="16"/>
+  <text class="sub urdu" x="1100" y="170" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مواد اور عمر کی درجہ بندی</text>
+  <text class="label urdu" x="1100" y="210" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کون سے content descriptors اور فیچرز چیک ہوں گے؟</text>
+  <line class="line" x1="655" y1="244" x2="1105" y2="244"/>
+  <line class="line" x1="655" y1="282" x2="1105" y2="282"/>
+
+  <rect class="card" x="60" y="345" width="520" height="185" rx="16"/>
+  <text class="sub urdu" x="540" y="385" text-anchor="end" direction="rtl" unicode-bidi="plaintext">خرچ اور خریداری</text>
+  <text class="label urdu" x="540" y="425" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اجازت، حد اور paid random rewards کا اصول</text>
+  <line class="line" x1="95" y1="459" x2="545" y2="459"/>
+  <line class="line" x1="95" y1="497" x2="545" y2="497"/>
+
+  <rect class="card" x="620" y="345" width="520" height="185" rx="16"/>
+  <text class="sub urdu" x="1100" y="385" text-anchor="end" direction="rtl" unicode-bidi="plaintext">گفتگو اور رازداری</text>
+  <text class="label urdu" x="1100" y="425" text-anchor="end" direction="rtl" unicode-bidi="plaintext">voice chat، احترام، privacy اور report کا اصول</text>
+  <line class="line" x1="655" y1="459" x2="1105" y2="459"/>
+  <line class="line" x1="655" y1="497" x2="1105" y2="497"/>
+
+  <rect class="card" x="60" y="560" width="520" height="185" rx="16"/>
+  <text class="sub urdu" x="540" y="600" text-anchor="end" direction="rtl" unicode-bidi="plaintext">حفاظت اور مدد</text>
+  <text class="label urdu" x="540" y="640" text-anchor="end" direction="rtl" unicode-bidi="plaintext">دباؤ، دھمکی یا مشکوک link پر محفوظ قدم</text>
+  <line class="line" x1="95" y1="674" x2="545" y2="674"/>
+  <line class="line" x1="95" y1="712" x2="545" y2="712"/>
+
+  <rect class="card" x="620" y="560" width="520" height="185" rx="16"/>
+  <text class="sub urdu" x="1100" y="600" text-anchor="end" direction="rtl" unicode-bidi="plaintext">متبادل تفریح</text>
+  <text class="label urdu" x="1100" y="640" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اس ہفتے کی ایک offline یا خاندانی سرگرمی</text>
+  <line class="line" x1="655" y1="674" x2="1105" y2="674"/>
+  <line class="line" x1="655" y1="712" x2="1105" y2="712"/>
+
+  <rect x="60" y="775" width="1080" height="80" rx="16" fill="#eaf0f8" stroke="#94a3b8" stroke-width="2"/>
+  <text class="label urdu" x="1100" y="810" text-anchor="end" direction="rtl" unicode-bidi="plaintext">میں اس چارٹر کا جائزہ کب لوں گا؟</text>
+  <line class="line" x1="95" y1="833" x2="545" y2="833"/>
+  <text class="hint urdu" x="600" y="885" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ذاتی سرگرمی نجی رکھیں؛ کلاس میں اکاؤنٹ، خرچ یا گھر کے تنازعات ظاہر کرنا لازم نہیں۔</text>
+</svg>
