@@ -2361,3 +2361,24 @@ The manuscript presents capitalism and socialism as diverse economic traditions;
 No party or candidate is endorsed. No Qur'anic Arabic, translated verse, Hadith wording or unverified classical quotation is reproduced. Academic and Islamic-studies research leads remain UNVERIFIED pending full-source and edition collation. Both SVGs passed basic XML/title/description checks; visual rendering and accessibility review remain open.
 
 **D04 production baseline after Chapter 14:** 16/16 detailed outlines; 14/16 learner working drafts; 14/16 instructor keys; 14/16 preliminary source registers; 28 original SVG working assets; 0 approved manuscripts. Chapters 15–16 are the remaining manuscript packages. D-03, D-04, D-06 and all scholarly, educational, safeguarding, language, editorial and publication gates remain open.
+
+
+### D04 — Chapter 16 initial Urdu-primary working package — 22 December 2026
+
+**Intellectual Humility and Lifelong Learning — علمی تواضع اور عمر بھر سیکھنے کا سفر** completes the initial D04 first-draft chapter sequence. The initial package is committed in Volume II.
+
+**Package files**
+- [Learner manuscript](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/CHAPTER-16-INTELLECTUAL-HUMILITY-AND-LIFELONG-LEARNING.md)
+- [Instructor answer key and reflection rubric](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/answer-keys/CHAPTER-16-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/source-registers/CHAPTER-16-SOURCE-REGISTER.md)
+- [Intellectual humility practices card](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/visuals/CHAPTER-16-INTELLECTUAL-HUMILITY-PRACTICES-CARD.svg)
+- [Course reflection template](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/visuals/CHAPTER-16-COURSE-REFLECTION-TEMPLATE.svg)
+- [Package README](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/CHAPTER-16-README.md)
+- [Pending-work checklist](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/pending-work/CHAPTER-16-PENDING-WORK.md)
+
+The learner manuscript covers calibrated confidence, limits of knowledge, appropriate referral, a living question notebook, source literacy, a reading companion, a realistic annual study review and faith seeking understanding. The final portfolio asks for three questions better understood and three still open, with evidence, next steps and a realistic twelve-month commitment. Personal reflections may remain private. No fixed Arabic du'a, Hadith wording, Qur'anic translation or unverified classical quotation is reproduced.
+
+All source leads remain UNVERIFIED. The two SVGs are working assets and require visual rendering, Urdu RTL typography and accessibility checks. Qualified Sunni Hanafi/Ahl-e-Sunnat, classical-source, philosophy/psychology of intellectual humility, educational, pastoral/safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open.
+
+**D04 production baseline after Chapter 16:** 16/16 detailed outlines; 16/16 learner working manuscripts; 16/16 instructor keys; 16/16 preliminary source registers; 32 original SVG working assets; 0 approved manuscripts. Volume I and Volume II first-draft chapter package sets are complete. The proposed 9+7 volume and two-part structure remain provisional pending whole-course owner review. D-03/D-04 decisions, qualified D-06 specialist review and all other required review and publication gates remain open.
+
