@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 14–25
 - **Prerequisites:** A01, A02 and D01
 - **Primary discipline:** Aqeedah, apologetics and comparative intellectual inquiry
-- **Course status:** Planned — no manuscript
+- **Course status:** Draft-first production underway — Chapter 01 initial learner working draft and package committed; review pending
 
 ## Course Description
 
