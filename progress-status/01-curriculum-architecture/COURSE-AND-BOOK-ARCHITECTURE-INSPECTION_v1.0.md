@@ -197,7 +197,7 @@ Volume-count handling: this architecture documents the per-course volume counts 
 | D-03 | Approve the proposed **chapter-to-volume allocations** this architecture produces for the 15 multi-volume courses | The catalogue names volume themes but allocates no chapters; the allocation is a new editorial proposal |
 | D-04 | Approve the proposed **parts/units groupings** per course | New structural proposal on top of the flat chapter lists |
 | D-05 | Confirm the YE-03 → A07 and YE-04 → A02 working crosswalks | Documented as editorial working rules, not board approvals |
-| D-06 | Scholarly review of any Aqeedah/Tafsir/Hadith/Fiqh/Tasawwuf/family-law/history/governance blueprint content before manuscript writing (per Part XII specialist-review list) | Religious approval authority rests with qualified scholars; a coding agent may never declare religious content approved |
+| D-06 | Qualified scholarly review of Aqeedah/Tafsir/Hadith/Fiqh/Tasawwuf/family-law/history/governance content before it is labelled reviewed/approved or published (per Part XII specialist-review list) | Religious approval authority rests with qualified scholars; a coding agent may never declare religious content approved. D04 has a recorded draft-first exception: owner and specialist review after the 16-chapter first-draft set, before approval/publication. Other courses follow their own production rules. |
 
 ---
 
