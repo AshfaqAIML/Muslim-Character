@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" role="img" aria-labelledby="title desc">
+<title id="title">ذاتی اور خاندانی ڈیجیٹل معاہدہ — قابلِ ترمیم نمونہ</title>
+<desc id="desc">A blank Urdu-first family and personal digital covenant template with sections for purpose, shared rules, adults' commitments, children's voice, help pathway, and review date. It warns against forced signatures, humiliation and unsafe disclosure.</desc>
+<defs><style>
+.bg{fill:#f4f3ee}.panel{fill:#fff;stroke:#d2d9dc;stroke-width:2}.accent{fill:#174f60}.ink{fill:#172f3d}.muted{fill:#536a75}.gold{fill:#f2e5c6}.green{fill:#e1eee7}
+.h{font:700 42px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#fff}.sub{font:23px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#e6eff1}
+.urdu{font:700 28px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#172f3d}.body{font:21px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#344e59}.small{font:18px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#536a75}.line{stroke:#8da0a8;stroke-width:2;fill:none}
+</style></defs>
+<rect class="bg" width="1200" height="1600"/><rect class="accent" width="1200" height="205"/>
+<text x="1100" y="80" text-anchor="end" class="h" direction="rtl">ہمارا ڈیجیٹل عہد نامہ</text>
+<text x="1100" y="137" text-anchor="end" class="sub" direction="rtl">باہمی وعدے، محفوظ گفتگو اور وقتاً فوقتاً نظرِ ثانی</text>
+<g transform="translate(65 240)">
+<rect class="panel" width="1070" height="220" rx="20"/>
+<text x="1015" y="55" text-anchor="end" class="urdu" direction="rtl">ہمارا مشترک مقصد</text>
+<text x="1015" y="108" text-anchor="end" class="body" direction="rtl">ہم ٹیکنالوجی کو علم، کام، رابطے، تخلیق اور مناسب تفریح</text>
+<text x="1015" y="148" text-anchor="end" class="body" direction="rtl">کے لیے استعمال کریں گے؛ ایک دوسرے کے وقت، عزت اور رازداری</text>
+<text x="1015" y="188" text-anchor="end" class="body" direction="rtl">کا احترام کریں گے۔</text>
+</g>
+<g transform="translate(65 485)">
+<rect class="panel" width="1070" height="440" rx="20"/>
+<text x="1015" y="55" text-anchor="end" class="urdu" direction="rtl">ہمارے سات اصول — اپنی ضرورت کے مطابق مکمل کریں</text>
+<text x="1015" y="112" text-anchor="end" class="body" direction="rtl">شناخت اور سچائی: __________________________________</text>
+<text x="1015" y="165" text-anchor="end" class="body" direction="rtl">وقت اور وقفہ: _____________________________________</text>
+<text x="1015" y="218" text-anchor="end" class="body" direction="rtl">گفتگو اور احترام: __________________________________</text>
+<text x="1015" y="271" text-anchor="end" class="body" direction="rtl">رازداری اور اجازت: _________________________________</text>
+<text x="1015" y="324" text-anchor="end" class="body" direction="rtl">تعلقات اور مدد: ____________________________________</text>
+<text x="1015" y="377" text-anchor="end" class="body" direction="rtl">آلات اور مواد: _____________________________________</text>
+<text x="1015" y="430" text-anchor="end" class="body" direction="rtl">مال اور خریداری: ___________________________________</text>
+</g>
+<g transform="translate(65 950)">
+<rect class="green" width="510" height="280" rx="20"/>
+<text x="475" y="55" text-anchor="end" class="urdu" direction="rtl">بڑوں کے وعدے</text>
+<text x="475" y="110" text-anchor="end" class="body" direction="rtl">ہم خود بھی اصولوں کی پابندی کریں گے۔</text>
+<text x="475" y="157" text-anchor="end" class="body" direction="rtl">ہم سنیں گے، مدد کریں گے، شرمندہ نہیں کریں گے۔</text>
+<path d="M55 212 H455 M55 248 H455" class="line"/>
+<rect class="gold" x="540" width="530" height="280" rx="20"/>
+<text x="1030" y="55" text-anchor="end" class="urdu" direction="rtl">بچوں/نوجوانوں کی آواز</text>
+<text x="1030" y="110" text-anchor="end" class="body" direction="rtl">ہم اپنی رائے، سوال اور ضرورت بیان کر سکتے ہیں۔</text>
+<text x="1030" y="157" text-anchor="end" class="body" direction="rtl">ہم مسئلہ ہو تو محفوظ مدد طلب کریں گے۔</text>
+<path d="M600 212 H1030 M600 248 H1030" class="line"/>
+</g>
+<g transform="translate(65 1255)">
+<rect class="panel" width="1070" height="250" rx="20"/>
+<text x="1015" y="55" text-anchor="end" class="urdu" direction="rtl">مدد اور نظرِ ثانی</text>
+<text x="1015" y="110" text-anchor="end" class="body" direction="rtl">مسئلہ ہو تو رابطہ کریں: ______________________________</text>
+<text x="1015" y="158" text-anchor="end" class="body" direction="rtl">اگلی نظرِ ثانی کی تاریخ: _____________________________</text>
+<text x="1015" y="207" text-anchor="end" class="small" direction="rtl">دستخط اختیاری اور باہمی رضامندی سے؛ معاہدہ وقت کے ساتھ بدل سکتا ہے۔</text>
+</g>
+<text x="600" y="1550" text-anchor="middle" class="small" direction="rtl">مشترکہ معاہدہ محفوظ نہ ہو تو کسی فرد کو مجبور نہ کریں؛ ذاتی معاہدہ بھی ممکن ہے۔</text>
+</svg>
