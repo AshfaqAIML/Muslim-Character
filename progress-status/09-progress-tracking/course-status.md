@@ -1,3 +1,21 @@
+### D05 — Chapter 04 initial Urdu-first working package — 22 December 2026
+
+**Time, Attention and Digital Addiction (وقت، توجہ اور ڈیجیٹل لت)** now has an initial learner manuscript and six supporting files committed to `main`: separate instructor answer key, preliminary source register, two original bilingual SVG working visuals, package README and pending-work checklist.
+
+The manuscript follows the official topics: attention as trust (health/free time cross-reference B05, deep work and worship); problematic use and its assessment without shame (trigger/action/variable-reward teaching model, screen-time context, clinical diagnostic boundary, habit discomfort and lapses); and a recovery plan (environment design, replacement rituals, supportive accountability and a seven-day experiment).
+
+The chapter avoids equating high screen time with addiction. WHO ICD-11 gaming-disorder criteria are presented as specific and not transferable to all social-media or phone use. WHO's adolescent survey is limited to its stated 11/13/15-year-old survey population in 44 countries/regions. Research findings on short-term restriction are described as mixed. The seven-day exercise is educational self-observation, not diagnosis or treatment.
+
+No Qur'anic or Hadith wording is quoted. Religious source leads remain **UNVERIFIED** pending selected printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat review. Contemporary WHO and peer-reviewed studies are recorded as health/educational context, not religious evidence.
+
+No student is asked to submit screen-time screenshots, account details, passwords, messages or browsing history. No forced abstinence or public ranking is permitted. Learners with significant distress or functional impairment should be directed to a trusted adult and qualified health professional, not diagnosed by teachers.
+
+Clinical/developmental, scholarly, educational, digital-safety, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. No approval or publication clearance is claimed.
+
+**D05 first-draft state: 4/15 learner manuscripts, 4/15 instructor keys, 4/15 preliminary source registers and 8 original SVG working visuals.**
+
+---
+
 ### D05 — Chapter 03 initial Urdu-first working package — 22 December 2026
 
 **Social Media and Public Behaviour (سوشل میڈیا اور عوامی طرزِ عمل)** now has an initial learner manuscript and six supporting files committed on `main`: separate instructor answer key, preliminary source register, two original bilingual SVG working visuals, package README and pending-work checklist.
