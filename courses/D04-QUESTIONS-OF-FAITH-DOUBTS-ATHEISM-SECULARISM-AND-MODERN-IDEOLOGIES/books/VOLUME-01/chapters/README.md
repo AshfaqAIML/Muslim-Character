@@ -56,11 +56,23 @@
 
 **Production state:** Initial Urdu-primary learner working draft and six supporting package files committed and read back from GitHub. Scientific source collation, cosmology/physics/philosophy review, religious-source review, educational/safeguarding, Urdu/Arabic language and visual rendering checks remain open.
 
-## Chapters 05–09
+## Chapter 05 — The Problem of Evil and Suffering
+
+- [Learner manuscript](CHAPTER-05-THE-PROBLEM-OF-EVIL-AND-SUFFERING.md)
+- [Instructor answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Response layers diagram](visuals/CHAPTER-05-RESPONSE-LAYERS-DIAGRAM.svg)
+- [Pastoral presence guide](visuals/CHAPTER-05-PASTORAL-PRESENCE-GUIDE.svg)
+- [Package README](CHAPTER-05-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-05-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-05-OUTLINE.md)
+
+**Production state:** Initial Urdu-primary learner working draft and six supporting package files committed and read back from GitHub. Philosophical, qualified Aqeedah/Tafsir, pastoral, educational/safeguarding, Urdu/Arabic and visual rendering reviews remain open.
+
+## Chapters 06–09
 
 | Chapter | Official title | Current state |
 |---:|---|---|
-| 05 | The Problem of Evil and Suffering | Outline only |
 | 06 | Divine Mercy and Human Hardship | Outline only |
 | 07 | The Purpose of Human Life | Outline only |
 | 08 | Prophethood and Revelation | Outline only |
