@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<rect width="1100" height="620" fill="#fbfaf7"/>
+<text x="550" y="48" text-anchor="middle" font-size="30" font-family="sans-serif" font-weight="bold" fill="#202938">اکراہ اور نشہ — دو الگ فقہی صورتیں</text>
+<rect x="340" y="85" width="420" height="70" rx="14" fill="#243b53"/>
+<text x="550" y="129" text-anchor="middle" font-size="24" fill="#fff" font-family="sans-serif">طلاق کی حالت کا مطالعہ</text>
+<path d="M550 155 V195 M270 195 H830 M270 195 V230 M830 195 V230" stroke="#52606d" stroke-width="3" fill="none"/>
+<rect x="65" y="230" width="410" height="290" rx="18" fill="#d9eaf7" stroke="#486581" stroke-width="2"/>
+<text x="270" y="275" text-anchor="middle" font-size="26" font-weight="bold" fill="#102a43" font-family="sans-serif">اکراہ — المُكرَه</text>
+<text x="270" y="325" text-anchor="middle" font-size="20" fill="#102a43" font-family="sans-serif">جبر / دھمکی کی تحقیق</text>
+<text x="270" y="370" text-anchor="middle" font-size="18" fill="#102a43" font-family="sans-serif">نوعیت • سنگینی • قدرت</text>
+<text x="270" y="410" text-anchor="middle" font-size="18" fill="#102a43" font-family="sans-serif">حنفی متن: وقوع کا حکم</text>
+<text x="270" y="465" text-anchor="middle" font-size="16" fill="#334e68" font-family="sans-serif">عام دباؤ = خودکار اکراہ نہیں</text>
+<rect x="625" y="230" width="410" height="290" rx="18" fill="#fff0d9" stroke="#c58b31" stroke-width="2"/>
+<text x="830" y="275" text-anchor="middle" font-size="26" font-weight="bold" fill="#704214" font-family="sans-serif">نشہ — السَّكران</text>
+<text x="830" y="325" text-anchor="middle" font-size="20" fill="#704214" font-family="sans-serif">کیفیت اور سبب کی تحقیق</text>
+<text x="830" y="370" text-anchor="middle" font-size="18" fill="#704214" font-family="sans-serif">اختیاری نشہ</text>
+<text x="830" y="410" text-anchor="middle" font-size="18" fill="#704214" font-family="sans-serif">غیر اختیاری طبی سبب الگ</text>
+<text x="830" y="465" text-anchor="middle" font-size="16" fill="#704214" font-family="sans-serif">ہر بے خبری = سکران نہیں</text>
+<text x="550" y="565" text-anchor="middle" font-size="18" fill="#243b53" font-family="sans-serif">قدوری کا مختصر حکم؛ شرح میں تفصیل اور اختلاف موجود</text>
+<text x="550" y="595" text-anchor="middle" font-size="15" fill="#52606d" font-family="sans-serif">تعلیمی خاکہ — حقیقی واقعے کا فتویٰ نہیں</text>
+</svg>
