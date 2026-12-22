@@ -5,7 +5,7 @@
 - Deferred the curriculum-owner review of both completed volumes and all chapters, including D-03/D-04 decisions and outline corrections, until after the complete first-draft set.
 - Deferred qualified D-06 specialist review until after the first-draft set and before any manuscript is labelled approved or published. Educational, editorial, source, language, safeguarding and accessibility checks remain required before release.
 - Clarified that source leads may remain UNVERIFIED in drafts; unchecked quotations, Hadith wording/grades, attributions and edition-specific references must not be presented as authenticated.
-- Updated the D04 README, course architecture, both volume specifications, consolidated outline, decision/correction sheet, audit report, central pending-work tracker, course directory and central architecture decision records.
+- Updated the D04 README, course architecture, both volume specifications, consolidated outline, decision/correction sheet, audit report, central pending-work tracker, live course-status dashboard, course directory, central architecture decision records and both outline-generator templates so regeneration will retain the D04 exception.
 - No chapter content or approval status was fabricated by this workflow change. D04 remains at 0/16 learner drafts at the moment drafting was authorised.
 
 ---
