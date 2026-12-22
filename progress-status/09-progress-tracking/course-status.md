@@ -1,3 +1,19 @@
+### D05 — Chapter 06 initial Urdu-first working package — 22 December 2026
+
+**Privacy, Personal Data and Consent (رازداری، ذاتی معلومات اور رضامندی)** now has an initial seven-file Urdu-first package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original bilingual SVG working visuals, package README and pending-work checklist.
+
+The manuscript follows the controlling outline's three topics: privacy as dignity (permission before entering homes, private matters and non-intrusion); personal data's value (data as a valuable resource, tracking, profiling, manipulation risks and children's data); and protection practised (settings, permissions, password hygiene, careful handling of location/documents/family details, consent and a family data agreement).
+
+No Qur'anic or Hadith wording is quoted. Al-Nur 24:27–29 and al-Hujurat 49:12 are research leads only; exact Arabic, selected translation, tafsir/context and qualified Sunni Hanafi/Ahl-e-Sunnat review remain pending. Contemporary privacy and official guidance leads also remain UNVERIFIED. No jurisdiction-specific legal advice or claim is made.
+
+The practical family audit is voluntary and permits a fictional family/device. No learner is asked to reveal passwords, OTPs, live location, identity documents, account handles, private messages or sensitive family information. Reporting harm to a trusted responsible person is not prohibited by privacy.
+
+Qualified scholarly, digital privacy/security, India/J&K legal (if law is retained), educational/developmental, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open. No approval or publication clearance is claimed.
+
+**D05 first-draft state: 6/15 learner manuscripts, 6/15 instructor keys, 6/15 preliminary source registers and 12 original SVG working visuals.**
+
+---
+
 ### D05 — Chapter 05 initial Urdu-first working package — 22 December 2026
 
 **Online Speech, Backbiting and Defamation (آن لائن گفتگو، غیبت اور بہتان)** now has an initial learner manuscript and six supporting files committed to `main`: separate instructor answer key, preliminary source register, two original bilingual SVG working visuals, package README and pending-work checklist.
