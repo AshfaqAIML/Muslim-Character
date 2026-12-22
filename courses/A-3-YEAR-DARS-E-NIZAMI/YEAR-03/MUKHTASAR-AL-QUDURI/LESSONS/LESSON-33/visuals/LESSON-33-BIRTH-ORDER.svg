@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-labelledby="title desc">
+<title id="title">ولادت کی ترتیب اور قضائی/احتیاطی فرق</title><desc id="desc">لڑکا پہلے ہو تو ایک طلاق کا امکان، لڑکی پہلے ہو تو دو طلاقوں کا امکان؛ ترتیب نامعلوم ہونے پر قضائی مقدار ایک اور تنزہ میں دو کا ذکر۔</desc>
+<rect width="1100" height="520" rx="24" fill="#fbfaf7"/>
+<text x="550" y="55" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="30" fill="#24364b">ولادت کی ترتیب نامعلوم ہو</text>
+<rect x="65" y="100" width="440" height="150" rx="18" fill="#edf1f3" stroke="#aebdc5" stroke-width="2"/>
+<rect x="595" y="100" width="440" height="150" rx="18" fill="#edf1f3" stroke="#aebdc5" stroke-width="2"/>
+<text x="285" y="145" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#24364b">لڑکا پہلے</text>
+<text x="285" y="188" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#315c73">ایک طلاق کی شرط</text>
+<text x="285" y="220" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#526170">بعد میں لڑکی؛ عدت کا اختتام</text>
+<text x="815" y="145" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#24364b">لڑکی پہلے</text>
+<text x="815" y="188" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#315c73">دو طلاقوں کی شرط</text>
+<text x="815" y="220" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#526170">بعد میں لڑکا؛ عدت کا اختتام</text>
+<path d="M285 250 L285 300 L550 340 M815 250 L815 300 L550 340" fill="none" stroke="#718895" stroke-width="4" stroke-linecap="round"/>
+<rect x="320" y="340" width="460" height="105" rx="18" fill="#e7ece8" stroke="#a8b9ad" stroke-width="2"/>
+<text x="550" y="380" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#24364b">ترتیب ثابت نہیں</text>
+<text x="550" y="417" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#315c73">قضاء: ایک  |  تنزہ: دو</text>
+<text x="550" y="485" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#526170">کلاسیکی متن کا درسی خلاصہ؛ عملی فتویٰ نہیں</text>
+</svg>
