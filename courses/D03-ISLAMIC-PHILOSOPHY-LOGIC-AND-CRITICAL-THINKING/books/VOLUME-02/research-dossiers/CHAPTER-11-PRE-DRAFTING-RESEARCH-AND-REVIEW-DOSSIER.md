@@ -446,7 +446,7 @@ Any final visual must be original or properly licensed, non-depictive of Allah, 
 - **Qur'an/Hadith lock:** Lock the approved Mushaf, Urdu translation and Hadith editions before religious quotation. Chapter-specific selections must pass the central verification workflow.
 - **Separate approvals:** Scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication approvals remain separate.
 - **No AI self-approval:** An AI agent may prepare research questions and draft records but may not mark a religious source VERIFIED, declare a scholar's approval, close a publication gate or represent a manuscript as approved.
-- **Production state:** No learner manuscript, teacher answer key or final teaching visual may be generated for this chapter while the D06 manuscript gate remains open.
+- **Production state:** The course-wide owner authorisation permits clearly labelled learner working drafts and preliminary assessment support while D-06 remains open. D-06 is still mandatory before scholarly/educational approval or publication. Any SVG created during draft production is a working visual only, not a final teaching asset.
 
 ## 16. Required specialist and editorial appointments
 
@@ -488,11 +488,11 @@ Chapter 11 has a research plan and preliminary academic source leads for all its
 
 **All 32 research-register entries remain UNVERIFIED.** No printed primary edition has been collated for this dossier, and no Qur'anic or Hadith wording has been selected or quoted. No qualified reviewer has approved this chapter. D-03, D-04 and D-06 remain open. Chapter 11's Volume II location remains provisional. At the date of this research dossier, no learner manuscript, teacher answer key or final visual had been created. The current course-wide authorisation now permits their working-draft production.
 
-**Current D03 progress after this dossier:** 11 of 17 chapters have pre-drafting research/review dossiers; learner manuscripts remain 0 of 17.
+**Current D03 progress after this dossier:** 11 of 17 chapters have pre-drafting research/review dossiers; learner working drafts are 11 of 17, including this Chapter 11 package.
 
-**Next chapter in the proposed sequence:** Chapter 12 — Al-Ghazali and the Critique of the Philosophers. Its work must begin as a pre-drafting research and specialist-review dossier only, retain all open gates, and use the exact individual outline as the controlling document.
+**Next chapter in the proposed sequence:** Chapter 12 — Al-Ghazali and the Critique of the Philosophers. Re-open its exact individual outline and research dossier before preparing the next Urdu-first working package; retain all open gates and use the outline as the controlling document.
 
-**Status:** Pre-drafting preparation only. No scholarly, educational, religious, medical, editorial or publication approval is implied.
+**Status:** Chapter 11 initial working package committed on 22 December 2026. No scholarly, educational, religious, medical, editorial or publication approval is implied.
 
 
 ## Production reconciliation — 22 December 2026
