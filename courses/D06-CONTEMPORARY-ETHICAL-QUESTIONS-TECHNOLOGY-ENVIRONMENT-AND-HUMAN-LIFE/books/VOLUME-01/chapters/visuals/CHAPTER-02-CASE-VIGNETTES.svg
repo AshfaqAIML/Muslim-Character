@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" role="img" aria-labelledby="title desc">
+  <title id="title">حرمتِ جان کے تین فرضی واقعات</title>
+  <desc id="desc">تین تعلیمی کارڈ: زخمی مسافر کے لیے محفوظ ہنگامی مدد، حاملہ مریضہ کے لیے طبی حقائق اور اہلِ تخصص سے رجوع، اور گاڑی میں ہر سفر کے دوران سیٹ بیلٹ کا استعمال۔ ہر کارڈ میں بنیادی سوال اور ذمہ دارانہ قدم درج ہے۔</desc>
+  <rect x="20" y="20" width="1060" height="720" rx="26" fill="#ffffff"/>
+  <text x="550" y="76" text-anchor="middle" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="34" fill="#172554" direction="rtl">حرمتِ جان کے تین فرضی واقعات</text>
+  <g font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" direction="rtl">
+    <rect x="55" y="130" width="990" height="165" rx="20" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+    <text x="990" y="170" text-anchor="end" font-size="27" fill="#1e3a8a">۱۔ زخمی مسافر</text>
+    <text x="990" y="214" text-anchor="end" font-size="20" fill="#0f172a">سوال: فوری خطرہ کیا ہے، اور کون سی ہنگامی مدد دستیاب ہے؟</text>
+    <text x="990" y="254" text-anchor="end" font-size="20" fill="#1e40af">قدم: محفوظ امداد طلب کریں؛ مذہبی شناخت کی بنیاد پر انکار نہ کریں۔</text>
+    <rect x="55" y="320" width="990" height="165" rx="20" fill="#fdf2f8" stroke="#be185d" stroke-width="3"/>
+    <text x="990" y="360" text-anchor="end" font-size="27" fill="#9d174d">۲۔ حاملہ مریضہ کی پیچیدہ صورت</text>
+    <text x="990" y="404" text-anchor="end" font-size="20" fill="#0f172a">سوال: مستند طبی حقائق، خطرات اور مریضہ کے حقوق کیا ہیں؟</text>
+    <text x="990" y="444" text-anchor="end" font-size="20" fill="#9d174d">قدم: طبی ٹیم اور اہلِ فقہ سے رجوع؛ غیر مصدقہ آن لائن حکم نہیں۔</text>
+    <rect x="55" y="510" width="990" height="165" rx="20" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+    <text x="990" y="550" text-anchor="end" font-size="27" fill="#14532d">۳۔ مختصر سفر اور سیٹ بیلٹ</text>
+    <text x="990" y="594" text-anchor="end" font-size="20" fill="#0f172a">سوال: کیا مختصر فاصلے سے حادثے کا خطرہ ختم ہو جاتا ہے؟</text>
+    <text x="990" y="634" text-anchor="end" font-size="20" fill="#166534">قدم: سفر شروع ہونے سے پہلے تمام مسافر سیٹ بیلٹ لگائیں۔</text>
+  </g>
+  <text x="550" y="710" text-anchor="middle" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="16" fill="#475569" direction="rtl">یہ فرضی مثالیں ہیں؛ کسی مخصوص طبی یا فقہی فیصلے کی نمائندگی نہیں کرتیں۔</text>
+</svg>
