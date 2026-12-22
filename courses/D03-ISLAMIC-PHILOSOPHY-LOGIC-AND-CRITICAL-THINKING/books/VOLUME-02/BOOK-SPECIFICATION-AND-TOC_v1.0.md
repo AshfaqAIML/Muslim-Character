@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Partial editorial working drafts.** Chapters 10–11 now have Urdu-first learner working drafts, separate instructor answer keys and preliminary source registers. Chapters 12–17 remain authorised for sequential working-draft production under the course-wide D03 decision. The Volume II allocation remains provisional pending D-03, and no part of this volume has been reviewed or approved by qualified scholars; religious quotations remain research leads until verified.
+**Status: Partial editorial working drafts.** Chapters 10–12 now have Urdu-first learner working drafts, separate instructor answer keys and preliminary source registers. Chapters 12–17 remain authorised for sequential working-draft production under the course-wide D03 decision. The Volume II allocation remains provisional pending D-03, and no part of this volume has been reviewed or approved by qualified scholars; religious quotations remain research leads until verified.
 
 ## Book Identity
 
@@ -87,3 +87,8 @@ Chapter 10 — *Early Muslim Philosophical Traditions* — has an initial learne
 ## Production snapshot — 22 December 2026 (Chapter 11)
 
 Chapter 11 — *Al-Kindi, Al-Farabi and Ibn Sina* — has an initial Urdu-first learner manuscript, instructor answer key, preliminary source register, package README and two original non-depictive SVG working visuals. The visuals are not approved teaching assets until their historical accuracy and accessibility are reviewed. All source leads remain UNVERIFIED. No Qur'anic or Hadith wording is quoted. Volume II placement remains provisional pending D-03; D-04 and D-06 remain open. Chapters 12–17 remain to be drafted.
+
+
+## Production snapshot — 22 December 2026 (Chapter 12)
+
+Chapter 12 — *Al-Ghazali and Philosophical Criticism* — now has an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, package README and two original non-depictive SVG working visuals. All source leads remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. The visuals require historical accuracy and accessibility review. Chapters 13–17 remain to be drafted. Volume II placement remains provisional pending D-03; D-04 and D-06 remain open.
