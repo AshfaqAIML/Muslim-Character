@@ -5,18 +5,18 @@
 
 | ID | Source / lead | Planned use | Required verification | Status |
 |---|---|---|---|---|
-| S10-01 | Qur'an 10:99 | Central outline anchor for human belief, divine will and religious plurality | Verify Arabic from selected mushaf; approved Urdu translation; full context; selected tafsir and specialist judgement | NEEDS-SCHOLAR-REVIEW |
-| S10-02 | Qur'an 11:118 | Central outline anchor for human disagreement and communities | Verify Arabic, translation, context and tafsir; review connection to human choice and divine will | NEEDS-SCHOLAR-REVIEW |
-| S10-03 | Qur'an 2:256 | Course-level supporting locator for the topic of religious coercion | Verify selected mushaf, translation, asbab/context as relevant and tafsir; do not quote before collation | NEEDS-SCHOLAR-REVIEW |
-| S10-04 | Qur'an 6:108 | Course-level supporting locator for respectful religious disagreement | Verify Arabic, translation, context and tafsir; qualify its scope | NEEDS-SCHOLAR-REVIEW |
-| S10-05 | Qur'an 16:125 | Course-level supporting locator for invitation and dialogue | Verify Arabic, translation, context and tafsir | NEEDS-SCHOLAR-REVIEW |
+| S10-01 | Qur'an 10:99 | Central outline anchor for human belief, divine will and religious plurality | Verify Arabic from selected mushaf; approved Urdu translation; full context; selected tafsir and specialist judgement | UNVERIFIED |
+| S10-02 | Qur'an 11:118 | Central outline anchor for human disagreement and communities | Verify Arabic, translation, context and tafsir; review connection to human choice and divine will | UNVERIFIED |
+| S10-03 | Qur'an 2:256 | Course-level supporting locator for the topic of religious coercion | Verify selected mushaf, translation, asbab/context as relevant and tafsir; do not quote before collation | UNVERIFIED |
+| S10-04 | Qur'an 6:108 | Course-level supporting locator for respectful religious disagreement | Verify Arabic, translation, context and tafsir; qualify its scope | UNVERIFIED |
+| S10-05 | Qur'an 16:125 | Course-level supporting locator for invitation and dialogue | Verify Arabic, translation, context and tafsir | UNVERIFIED |
 | S10-06 | Pew Research Center, “How the Global Religious Landscape Changed From 2010 to 2020,” 9 June 2025 | Dated global composition estimates and category notes | Online locator checked; archive/download dataset and methodology; check definitions; mark the 2020 reference year prominently | UNVERIFIED |
 | S10-07 | Yunping Tong, Pew Research Center, “Religious Diversity Around the World,” 12 February 2026 | Country-level Religious Diversity Index; 201 countries/territories; broad category limitations | Online locator checked; review full methodology and sortable country dataset; explicitly retain 2020 reference date | UNVERIFIED |
 | S10-08 | David Basinger, “Religious Diversity (Pluralism),” *Stanford Encyclopedia of Philosophy*, Summer 2025 archive | Definitions and philosophical debates around exclusivism, inclusivism, pluralism and epistemic disagreement | Online locator and archival citation checked; review entire entry and its bibliography; do not equate SEP taxonomy with Islamic creed | UNVERIFIED |
 | S10-09 | “Disagreement,” *Stanford Encyclopedia of Philosophy* (substantive revision 29 February 2024) | Epistemology of disagreement and reasons for reconsidering confidence | Confirm author/citation details; inspect relevant sections and bibliography; use only within scope | UNVERIFIED |
-| S10-10 | Imam Abu Mansur al-Maturidi, *Kitab al-Tawhid* | Islamic theology: divine unity, prophecy, human knowledge and responsibility | Curriculum owner/scholar to select edition, editor, publisher, year, exact passages and pages | NEEDS-SCHOLAR-REVIEW |
-| S10-11 | Imam al-Tabari, *Jamiʿ al-Bayan* | Tafsir of 10:99, 11:118 and related passages | Select exact printed edition and volume/page; collate complete context and variant transmitted explanations | NEEDS-SCHOLAR-REVIEW |
-| S10-12 | Imam Fakhr al-Din al-Razi, *Mafatih al-Ghayb* | Tafsir and theological reasoning on the selected verses | Select exact printed edition and passages; specialist review of doctrinal use | NEEDS-SCHOLAR-REVIEW |
+| S10-10 | Imam Abu Mansur al-Maturidi, *Kitab al-Tawhid* | Islamic theology: divine unity, prophecy, human knowledge and responsibility | Curriculum owner/scholar to select edition, editor, publisher, year, exact passages and pages | UNVERIFIED |
+| S10-11 | Imam al-Tabari, *Jamiʿ al-Bayan* | Tafsir of 10:99, 11:118 and related passages | Select exact printed edition and volume/page; collate complete context and variant transmitted explanations | UNVERIFIED |
+| S10-12 | Imam Fakhr al-Din al-Razi, *Mafatih al-Ghayb* | Tafsir and theological reasoning on the selected verses | Select exact printed edition and passages; specialist review of doctrinal use | UNVERIFIED |
 | S10-13 | D03 — Logic, Philosophy and Critical Thinking | Cross-reference for proposition, contradiction, evidence and argument analysis | Confirm exact chapter/lesson IDs in D03 and ensure the material is summarised rather than duplicated | UNVERIFIED |
 | S10-14 | D08 — Comparative Religion | Cross-course boundary for detailed study of individual traditions | Confirm exact D08 ownership and approved lesson/chapter destination before final cross-link | UNVERIFIED |
 
