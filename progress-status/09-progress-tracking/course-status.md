@@ -2213,3 +2213,21 @@ No Qur'anic or Hadith wording is quoted. Qur'anic locators 2:30, 2:143, 4:135, 1
 | Open gates | D-03, D-04, D-06; scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication review |
 
 Chapter 12 — *Al-Ghazali and Philosophical Criticism* — learner manuscript, instructor key, preliminary source register, README and two SVG working visuals committed. No Qur'anic or Hadith wording is quoted. Volume II allocation remains provisional. Next in sequence: Chapter 13 — *Ibn Rushd and the Debate on Philosophy*.
+
+
+### D03 — Chapter 13 production state — 22 December 2026
+
+| Measure | Current state |
+|---|---:|
+| Learner working drafts | 13 / 17 |
+| Remaining authorised drafts | 4 |
+| Preliminary source registers | 13 |
+| Instructor answer keys | 13 |
+| Educational SVG assets | 14 (Chapters 02–05, 11, 12 and 13) |
+| Chapter 06–10 visuals | Deferred under their research dossiers pending specialist approval |
+| Chapter 13 visuals | 2 original non-depictive working drafts; accuracy/accessibility review pending |
+| Approved manuscripts | 0 |
+| Source leads | All 30 Chapter 13 leads UNVERIFIED |
+| Open gates | D-03, D-04, D-06; scholarly, legal, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication review |
+
+Chapter 13 — *Ibn Rushd and the Debate on Philosophy* — learner manuscript, instructor key, preliminary source register, README and two SVG working visuals committed. No Qur'anic or Hadith wording is quoted. Volume II allocation remains provisional. Next in sequence: Chapter 14 — *Islamic Theology and Kalam*.
