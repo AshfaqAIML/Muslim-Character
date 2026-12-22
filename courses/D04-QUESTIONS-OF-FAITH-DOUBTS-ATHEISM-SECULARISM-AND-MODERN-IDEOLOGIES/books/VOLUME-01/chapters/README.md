@@ -17,11 +17,23 @@
 
 **Production state:** Initial learner working draft and six supporting package files committed. Source verification, specialist review, educational/safeguarding review, Urdu/Arabic copy-edit and visual rendering review remain open.
 
-## Chapters 02–09
+## Chapter 02 — How to Approach Doubt and Uncertainty
+
+- [Learner manuscript](CHAPTER-02-HOW-TO-APPROACH-DOUBT-AND-UNCERTAINTY.md)
+- [Instructor answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Doubt Anatomy diagram](visuals/CHAPTER-02-DOUBT-ANATOMY.svg)
+- [Emergency Anchors card](visuals/CHAPTER-02-EMERGENCY-ANCHORS-CARD.svg)
+- [Package README](CHAPTER-02-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-02-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-02-OUTLINE.md)
+
+**Production state:** Initial Urdu-primary learner working draft and six supporting package files committed. Source, specialist, educational/safeguarding, language and visual rendering reviews remain open.
+
+## Chapters 03–09
 
 | Chapter | Official title | Current state |
 |---:|---|---|
-| 02 | How to Approach Doubt and Uncertainty | Outline only |
 | 03 | The Question of Allah's Existence | Outline only |
 | 04 | The Origin and Order of the Universe | Outline only |
 | 05 | The Problem of Evil and Suffering | Outline only |
