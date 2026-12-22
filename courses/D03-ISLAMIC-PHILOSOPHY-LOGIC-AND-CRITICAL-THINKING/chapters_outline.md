@@ -6,7 +6,7 @@
 
 > **Status:** consolidated planning document — not a manuscript, not scholarly approval, not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
 
-> **Production update — 22 December 2026:** Chapters 01–16 now have Urdu-first learner working drafts. There are 16 preliminary source registers and 16 instructor answer keys. The repository contains 20 educational SVG assets (Chapters 02–05 and 11–16); Chapter 06–10 visuals remain deferred under their research dossiers pending specialist decisions. All sixteen learner manuscripts remain unreviewed working drafts.
+> **Production update — 22 December 2026:** Chapters 01–17 now have Urdu-first learner working drafts. There are 17 preliminary source registers and 17 instructor answer keys. The repository contains 22 educational SVG assets (Chapters 02–05 and 11–17); Chapter 06–10 visuals remain deferred under their research dossiers pending specialist decisions. All seventeen learner manuscripts remain unreviewed working drafts.
 
 
 ---
@@ -1537,7 +1537,7 @@ Why it belongs here: the chapter carries its part's purpose — study the philos
 - Volume assignment: Volume II — Classical Debates and Contemporary Philosophical Questions (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Classical Debates and Contemporary Philosophical Questions (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial working draft prepared — unreviewed.
 
 **Educational purpose**
 
@@ -1908,3 +1908,21 @@ The Urdu-first manuscript preserves the three official topics: tasawwuf's intell
 The Urdu-first manuscript follows the three official topics: Shah Waliullah's integrative project; the later Delhi and South Asian synthesis tradition; and the methodological lesson for today. It distinguishes his own work from family successors and later movements, explains the four schools without presenting a fifth school or erasing legal differences, and treats irtifaqat as a historical social thought framework rather than a modern empirical model. The four-dimensional practical synthesis is explicitly labelled an editorial teaching framework. No Qur'anic or Hadith wording is quoted.
 
 **Production count:** 16/17 learner working drafts; 16 preliminary source registers; 16 instructor answer keys; 20 educational SVG assets; 0 approved manuscripts. Chapters 06–10 visuals remain deferred under their dossiers. D-03, D-04, D-06 and all separate review/publication gates remain open. Volume II placement is provisional.
+
+
+---
+
+## Production update — Chapter 17 (22 December 2026)
+
+**Modern Philosophy and Contemporary Muslim Thinkers — فلسفۂ جدید اور معاصر مسلم مفکرین**
+
+- Learner manuscript: \`books/VOLUME-02/chapters/CHAPTER-17-MODERN-PHILOSOPHY-AND-CONTEMPORARY-MUSLIM-THINKERS.md\`
+- Instructor answer key: \`books/VOLUME-02/chapters/answer-keys/CHAPTER-17-ANSWER-KEY.md\`
+- Preliminary source register: \`books/VOLUME-02/chapters/source-registers/CHAPTER-17-SOURCE-REGISTER.md\` — 40 entries, all UNVERIFIED
+- Package README: \`books/VOLUME-02/chapters/CHAPTER-17-README.md\`
+- Modern philosophy map: \`books/VOLUME-02/chapters/visuals/CHAPTER-17-MODERN-PHILOSOPHY-MAP.svg\`
+- Five-work reading plan: \`books/VOLUME-02/chapters/visuals/CHAPTER-17-FIVE-WORK-READING-PLAN.svg\`
+
+The Urdu-first manuscript follows the three official topics: modern philosophy's epistemological, critical and analytic turns; contemporary Muslim thinkers and their different projects; and lifelong philosophical engagement. It distinguishes Nietzsche from later postmodern thinkers, analytic philosophy from logical empiricism, and the different projects of Iqbal, Mawdudi, Fazlur Rahman, Nasr, al-Faruqi, Arkoun, ʿAbduh and Nadwi. It includes the five-work reading plan and discussion-circle adab. No Qur'anic or Hadith wording is quoted.
+
+**Initial D03 drafting pass:** 17/17 learner working drafts; 17 preliminary source registers; 17 instructor answer keys; 22 educational SVG assets; 0 approved manuscripts. Chapters 06–10 visuals remain deferred under their dossiers. D-03, D-04, D-06 and all separate review/publication gates remain open. Volume II placement is provisional.
