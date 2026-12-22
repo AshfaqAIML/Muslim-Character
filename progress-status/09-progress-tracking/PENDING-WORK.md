@@ -2269,3 +2269,18 @@ Committed package under the proposed Volume II workspace:
 - [Volume II chapter index](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/README.md)
 
 **Current D04 baseline after Chapter 10:** 16/16 outlines audited; 10/16 learner working drafts; 10/16 instructor keys; 10/16 preliminary source registers; 20 original SVG working assets; 0 approved manuscripts. Volume I Chapters 01–09 and Volume II Chapter 10 are initial working packages. Chapters 11–16 remain outline-only. All source collation and review gates remain open.
+
+## D04 — Chapter 11 initial working package — 22 December 2026
+
+**Atheism and Philosophical Naturalism — الحاد اور فلسفیانہ طبعیت پسندی** is committed in Volume II.
+
+- [Learner manuscript](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/CHAPTER-11-ATHEISM-AND-PHILOSOPHICAL-NATURALISM.md)
+- [Instructor answer key](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Atheism's strongest cases](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/visuals/CHAPTER-11-ATHEISM-STRONGEST-CASES.svg)
+- [Respectful engagement etiquette](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/visuals/CHAPTER-11-ENGAGEMENT-ETIQUETTE.svg)
+- [Package README](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/CHAPTER-11-README.md)
+- [Pending-work checklist](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/pending-work/CHAPTER-11-PENDING-WORK.md)
+- [Volume II chapter index](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/README.md)
+
+**Current D04 baseline after Chapter 11:** 16/16 outlines audited; 11/16 learner working drafts; 11/16 instructor keys; 11/16 preliminary source registers; 22 original SVG working assets; 0 approved manuscripts. Volume I Chapters 01–09 and Volume II Chapters 10–11 are initial working packages. Chapters 12–16 remain outline-only. All source collation and review gates remain open.
