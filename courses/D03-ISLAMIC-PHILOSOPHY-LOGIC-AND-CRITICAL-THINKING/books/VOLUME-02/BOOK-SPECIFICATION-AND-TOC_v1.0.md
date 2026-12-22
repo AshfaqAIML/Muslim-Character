@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Partial editorial working drafts.** Chapters 10–16 now have Urdu-first learner working drafts, separate instructor answer keys and preliminary source registers. Chapter 17 remains authorised for sequential working-draft production under the course-wide D03 decision. The Volume II allocation remains provisional pending D-03, and no part of this volume has been reviewed or approved by qualified scholars; religious quotations remain research leads until verified.
+**Status: Partial editorial working drafts.** Chapters 10–17 now have Urdu-first learner working drafts, separate instructor answer keys and preliminary source registers. The initial working-draft pass for all 17 D03 chapters is complete. The Volume II allocation remains provisional pending D-03, and no part of this volume has been reviewed or approved by qualified scholars; religious quotations remain research leads until verified.
 
 ## Book Identity
 
@@ -112,3 +112,10 @@ Chapter 15 — *Ibn Arabi and Philosophical Mysticism* — now has an Urdu-first
 ## Production snapshot — Chapter 16 (22 December 2026)
 
 Chapter 16 — *Shah Waliullah and Later Islamic Thought* — now has an Urdu-first learner working manuscript, separate instructor answer key, preliminary source register, package README and two original non-depictive SVG working visuals. The 26 preliminary source leads remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. The visuals require historical, terminology, Urdu/RTL and accessibility review. Chapter 17 is next in sequence. Volume II placement remains provisional pending D-03; D-04, D-06 and all separate review and publication gates remain open. No scholarly approval is implied.
+
+
+## Production snapshot — Chapter 17 (22 December 2026)
+
+Chapter 17 — *Modern Philosophy and Contemporary Muslim Thinkers* — now has an Urdu-first learner working manuscript, separate instructor answer key, preliminary source register, package README and two original non-depictive SVG working visuals. The 40 preliminary source leads remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. The visuals require historical, terminology, Urdu/RTL and accessibility review. This is the final D03 chapter. Volume II placement remains provisional pending D-03; D-04, D-06 and all separate scholarly, educational, language, safeguarding and publication gates remain open. No scholarly approval is implied.
+
+**Initial D03 working-draft pass:** 17/17 learner manuscripts; 17 preliminary source registers; 17 instructor answer keys; 22 educational SVG assets; 0 approved manuscripts. Completion of drafting does not mean review or publication approval.
