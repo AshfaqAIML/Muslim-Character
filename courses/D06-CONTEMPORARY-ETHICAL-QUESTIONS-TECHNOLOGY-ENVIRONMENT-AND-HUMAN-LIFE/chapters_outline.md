@@ -496,7 +496,7 @@ Why it belongs here: the chapter carries its part's purpose — bioethics, medic
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Technology and Human Life (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working draft — review pending (22 December 2026).
 
 **Educational purpose**
 
@@ -566,7 +566,16 @@ Why it belongs here: the chapter carries its part's purpose — bioethics, medic
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: D05 (Technology ethics).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+**Initial package files**
+
+- Learner manuscript: books/VOLUME-01/chapters/CHAPTER-05-WATER-LAND-AND-NATURAL-RESOURCES.md
+- Instructor answer key: books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md
+- Preliminary source register: books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md
+- Resource rights card: books/VOLUME-01/chapters/visuals/CHAPTER-05-RESOURCE-RIGHTS-CARD.svg
+- Home/mosque conservation checklist: books/VOLUME-01/chapters/visuals/CHAPTER-05-HOME-MOSQUE-CONSERVATION-CHECKLIST.svg
+- Package README and pending work: books/VOLUME-01/chapters/CHAPTER-05-README.md and books/VOLUME-01/chapters/pending-work/CHAPTER-05-PENDING-WORK.md
+
+- Current production state: initial Urdu-first manuscript, separate instructor key, preliminary source register, two original SVG visuals, README and pending-work checklist committed on 22 December 2026. All scholarly, legal, environmental, educational, language, editorial and publication gates remain OPEN; 0 manuscripts approved.
 
 ---
 
