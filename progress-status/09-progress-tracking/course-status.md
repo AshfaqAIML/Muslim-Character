@@ -1,3 +1,23 @@
+### D03 — Chapter 10 production state — 22 December 2026
+
+| Measure | Current state |
+|---|---:|
+| Learner working drafts | 10 / 17 |
+| Remaining authorised drafts | 7 |
+| Preliminary source registers | 10 |
+| Instructor answer keys | 10 |
+| Educational SVG assets | 8 (Chapters 02–05) |
+| Chapter 06–10 visuals | Deferred under their research dossiers pending specialist approval |
+| Scholarly/educationally approved manuscripts | 0 |
+
+Chapter 10 — *Early Muslim Philosophical Traditions* — has an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register and package README in the proposed Volume II workspace. The manuscript introduces the multilingual translation movement; falsafa, kalam, traditionalist scholarship and related disciplines; text attribution; early philosophical networks; the diversity of Muʿtazili and Sunni traditions; and the relationship between reason, revelation, method and scholarly adab. It avoids the false binary of “reason-first” versus “revelation-first” and does not duplicate the detailed philosopher profiles reserved for Chapter 11 or the full kalam survey reserved for Chapter 14.
+
+No Qur'anic or Hadith wording is quoted. All preliminary source leads remain UNVERIFIED; no printed source collation is complete. The two proposed visuals remain deferred under the Chapter 10 dossier. Historical, philosophy, kalam, Urdu/Arabic, educational, editorial, safeguarding and accessibility reviews remain open.
+
+D-03 (volume allocation), D-04 (parts grouping) and D-06 (specialist review) remain open. This is a working draft only; no scholarly approval or publication clearance is implied.
+
+---
+
 ### D03 — Chapter 09 production state — 22 December 2026
 
 | Measure | Current state |
