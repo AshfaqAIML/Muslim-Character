@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1200" viewBox="0 0 1400 1200" role="img" aria-labelledby="title desc">
+<title id="title">اللہ کی مطلق ملکیت اور انسان کی شرعی ملکیت</title>
+<desc id="desc">غیر تصویری تعلیمی خاکہ جس میں اللہ تعالیٰ کی مطلق ملکیت اور تخلیق کو اوپر، انسان کی تسلیم شدہ قانونی ملکیت کو اس کے نیچے، اور ملکیت کے ساتھ وابستہ حقوق و ذمہ داریوں کو الگ خانے میں دکھایا گیا ہے۔ خاکہ واضح کرتا ہے کہ انسانی ملکیت نہ تو غیر موجود ہے اور نہ بے قید اختیار۔</desc>
+<defs><style>
+.bg{fill:#f6f7f4}.box{fill:#fff;stroke:#c7d2dc;stroke-width:3}.main{fill:#183b56}.accent{fill:#fff5e9;stroke:#e3bd91;stroke-width:3}
+.h1{font:700 42px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#182a3a}
+.h2{font:700 32px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#183b56}
+.body{font:400 25px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#2d4052}
+.small{font:400 22px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#526477}
+.note{font:700 26px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#8a4d20}
+.white{fill:#fff;font:700 30px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif}
+</style><marker id="arr" markerWidth="12" markerHeight="12" refX="7" refY="4" orient="auto"><path d="M0 0 L0 8 L9 4 z" fill="#53657a"/></marker></defs>
+<rect class="bg" width="1400" height="1200"/>
+<text class="h1" x="700" y="78" text-anchor="middle" direction="rtl">ملکیت کی حقیقت</text>
+<text class="small" x="700" y="125" text-anchor="middle" direction="rtl">دو باتیں ساتھ سمجھیں: اللہ تعالیٰ کی مطلق ملکیت اور انسان کے شرعاً تسلیم شدہ حقوق</text>
+<rect class="main" x="180" y="180" width="1040" height="185" rx="28"/>
+<text class="white" x="700" y="245" text-anchor="middle" direction="rtl">اللہ تعالیٰ مالکِ حقیقی</text>
+<text fill="#fff" x="700" y="302" text-anchor="middle" style="font:400 24px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif" direction="rtl">خالق، رازق اور ہر چیز پر مطلق حاکم؛ کوئی انسانی اختیار اس سے آزاد نہیں</text>
+<path d="M700 370 V438" stroke="#53657a" stroke-width="5" marker-end="url(#arr)"/>
+<rect class="box" x="180" y="455" width="1040" height="220" rx="28"/>
+<text class="h2" x="700" y="515" text-anchor="middle" direction="rtl">انسان کی شرعی و قانونی ملکیت</text>
+<text class="body" x="700" y="575" text-anchor="middle" direction="rtl">جائز طریقے سے حاصل شدہ مال پر تسلیم شدہ حق</text>
+<text class="body" x="700" y="620" text-anchor="middle" direction="rtl">حفاظت، استعمال، منتقلی اور دوسرے حقوق کا مطالبہ</text>
+<path d="M700 682 V750" stroke="#53657a" stroke-width="5" marker-end="url(#arr)"/>
+<rect class="accent" x="90" y="770" width="1220" height="250" rx="28"/>
+<text class="h2" x="700" y="825" text-anchor="middle" direction="rtl">ملکیت کے ساتھ ذمہ داریاں</text>
+<text class="body" x="700" y="885" text-anchor="middle" direction="rtl">جائز حصول • حقوق العباد • معاہدوں کی پابندی • واجب مالی حقوق</text>
+<text class="body" x="700" y="935" text-anchor="middle" direction="rtl">دیانت دارانہ استعمال • فضول خرچی سے بچاؤ • شکر اور عاجزی</text>
+<text class="note" x="700" y="1100" text-anchor="middle" direction="rtl">خلاصہ: انسانی ملکیت حقیقی قانونی حق ہے، مگر بے قید اور مطلق اختیار نہیں۔</text>
+</svg>
