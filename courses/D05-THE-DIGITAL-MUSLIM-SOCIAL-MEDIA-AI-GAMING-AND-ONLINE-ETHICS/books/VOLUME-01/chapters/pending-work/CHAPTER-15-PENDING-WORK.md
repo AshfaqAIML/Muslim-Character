@@ -41,4 +41,4 @@
 - SVGs: two working assets; structural checks only; rendered visual QA pending.
 - Approved manuscript: **No**.
 - Publication clearance: **No**.
-- D05 initial chapter packages: 15/15 once Chapter 15 integrations are committed; approval/review status remains open.
+- D05 initial chapter packages: 15/15 committed; approval/review status remains open.
