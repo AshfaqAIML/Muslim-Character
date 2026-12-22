@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial first-draft production underway.** Chapters 01 and 02 now have initial learner manuscripts, separate instructor keys, preliminary source registers and two SVG working assets each. Chapters 03–09 remain at outline stage. The Chapter 01 package and the volume as a whole have not received scholarly, educational, safeguarding, editorial or publication approval.
+**Status: Initial first-draft production underway.** Chapters 01–03 now have initial learner manuscripts, separate instructor keys, preliminary source registers and two SVG working assets each. Chapters 04–09 remain at outline stage. The Chapter 01 package and the volume as a whole have not received scholarly, educational, safeguarding, editorial or publication approval.
 
 ## Book Identity
 
@@ -43,6 +43,11 @@ Identify philosophical assumptions behind common objections; formulate reasoned 
    - [Learner working draft](chapters/CHAPTER-02-HOW-TO-APPROACH-DOUBT-AND-UNCERTAINTY.md)
    - [Instructor answer key](chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
    - [Preliminary source register](chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+   - [Chapter package index](chapters/README.md)
+3. [The Question of Allah's Existence.](chapter-outlines/CHAPTER-03-OUTLINE.md)
+   - [Learner working draft](chapters/CHAPTER-03-THE-QUESTION-OF-ALLAHS-EXISTENCE.md)
+   - [Instructor answer key](chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+   - [Preliminary source register](chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
    - [Chapter package index](chapters/README.md)
 3. [The Question of Allah's Existence.](chapter-outlines/CHAPTER-03-OUTLINE.md)
 4. [The Origin and Order of the Universe.](chapter-outlines/CHAPTER-04-OUTLINE.md)
