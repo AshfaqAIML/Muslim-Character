@@ -98,3 +98,11 @@ The chapter-to-volume allocation above remains a **provisional editorial proposa
 - Educational SVG assets: **8**, all currently assigned to Chapters 02–05.
 - Chapter 06 and Chapter 07 visual resources are deferred under their respective research dossiers.
 - Manuscripts remain unreviewed working drafts. The volume allocation itself remains provisional under D-03.
+
+
+## Production snapshot — 22 December 2026 (Chapter 08)
+
+- Learner manuscripts prepared: **8/9 chapters allocated provisionally to this volume** (Chapters 01–08).
+- Preliminary source registers: **8**; instructor answer keys: **8**.
+- Educational SVG assets: **8**, all assigned to Chapters 02–05. Chapter 06 and Chapter 07 visuals remain deferred under their dossiers; Chapter 08 visuals are deferred until philosophical, theological and neuroscience reviewers approve concepts and labels.
+- Chapter 08 remains an unreviewed Urdu-first working draft. Its 24 preliminary source leads are UNVERIFIED; no religious text is quoted. The volume allocation remains provisional under D-03.
