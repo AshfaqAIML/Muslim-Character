@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 17+
 - **Prerequisites:** A02, D01 and D02
 - **Primary discipline:** Islamic philosophy, logic and intellectual history
-- **Course status:** Working drafts prepared — Chapters 01–06 of 17; all 17 chapters authorised for sequential drafting
+- **Course status:** Working drafts prepared — Chapters 01–07 of 17; all 17 chapters authorised for sequential drafting
 
 ## Course Description
 
@@ -96,4 +96,14 @@ never declare religious content approved.
 - Instructor answer keys: **6**.
 - Original educational SVG assets: **8** (Chapters 02–05, two each).
 - Chapter 06's two proposed diagrams are deferred until its selected proof, terminology and theological framing receive specialist approval, as required by its research dossier.
+- Approved manuscripts: **0**. D-03, D-04, D-06 and all separate scholarly, educational, editorial, language, safeguarding, accessibility and publication gates remain open.
+
+
+## Production snapshot — 22 December 2026
+
+- Learner working drafts prepared: **7/17** (Chapters 01–07); 10 remain.
+- Preliminary source registers: **7**.
+- Instructor answer keys: **7**.
+- Original educational SVG assets: **8** (Chapters 02–05, two each).
+- Chapter 06's two proposed visuals remain deferred pending specialist approval. Chapter 07's two visuals remain deferred until its historical positions, terminology and examples receive specialist approval under its research dossier.
 - Approved manuscripts: **0**. D-03, D-04, D-06 and all separate scholarly, educational, editorial, language, safeguarding, accessibility and publication gates remain open.
