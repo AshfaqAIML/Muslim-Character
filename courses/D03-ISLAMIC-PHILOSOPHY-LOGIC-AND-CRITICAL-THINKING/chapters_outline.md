@@ -6,7 +6,7 @@
 
 > **Status:** consolidated planning document — not a manuscript, not scholarly approval, not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
 
-> **Production update — 22 December 2026:** Chapters 01–15 now have Urdu-first learner working drafts. There are 15 preliminary source registers and 15 instructor answer keys. The repository contains 18 educational SVG assets (Chapters 02–05 and 11–14); Chapter 06–10 visuals remain deferred under their research dossiers pending specialist decisions. All fifteen learner manuscripts remain unreviewed working drafts.
+> **Production update — 22 December 2026:** Chapters 01–16 now have Urdu-first learner working drafts. There are 16 preliminary source registers and 16 instructor answer keys. The repository contains 20 educational SVG assets (Chapters 02–05 and 11–14); Chapter 06–10 visuals remain deferred under their research dossiers pending specialist decisions. All sixteen learner manuscripts remain unreviewed working drafts.
 
 
 ---
@@ -1454,7 +1454,7 @@ Why it belongs here: the chapter carries its part's purpose — study the philos
 - Volume assignment: Volume II — Classical Debates and Contemporary Philosophical Questions (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Classical Debates and Contemporary Philosophical Questions (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial working draft prepared — unreviewed.
 
 **Educational purpose**
 
@@ -1890,3 +1890,21 @@ The chapter distinguishes Ashʿari and Maturidi traditions without erasing their
 The Urdu-first manuscript preserves the three official topics: tasawwuf's intellectual strand and experiential vocabulary; Ibn ʿArabi's terminology, the contested reception of waḥdat al-wujūd and al-insān al-kāmil; and the range of Sunni scholarly responses. It distinguishes Ibn ʿArabi's own vocabulary from later Akbarian systematisation and does not issue a doctrinal verdict. No Qur'anic or Hadith wording is quoted.
 
 **Production count:** 15/17 learner working drafts; 15 preliminary source registers; 15 instructor answer keys; 18 educational SVG assets; 0 approved manuscripts. Chapters 06–10 visuals remain deferred under their research dossiers. D-03, D-04, D-06 and all separate review/publication gates remain open. Volume II placement is provisional.
+
+
+---
+
+## Production update — Chapter 16 (22 December 2026)
+
+**Shah Waliullah and Later Islamic Thought — شاہ ولی اللہ اور بعد کی اسلامی فکر**
+
+- Learner manuscript: \`books/VOLUME-02/chapters/CHAPTER-16-SHAH-WALI-ALLAH-AND-LATER-ISLAMIC-THOUGHT.md\`
+- Instructor answer key: \`books/VOLUME-02/chapters/answer-keys/CHAPTER-16-ANSWER-KEY.md\`
+- Preliminary source register: \`books/VOLUME-02/chapters/source-registers/CHAPTER-16-SOURCE-REGISTER.md\` — 26 entries, all UNVERIFIED
+- Package README: \`books/VOLUME-02/chapters/CHAPTER-16-README.md\`
+- Four-dimension synthesis diagram: \`books/VOLUME-02/chapters/visuals/CHAPTER-16-FOUR-DIMENSION-SYNTHESIS.svg\`
+- Delhi scholarly network map: \`books/VOLUME-02/chapters/visuals/CHAPTER-16-DELHI-SCHOLARLY-NETWORK.svg\`
+
+The Urdu-first manuscript follows the three official topics: Shah Waliullah's integrative project; the later Delhi and South Asian synthesis tradition; and the methodological lesson for today. It distinguishes his own work from family successors and later movements, explains the four schools without presenting a fifth school or erasing legal differences, and treats irtifaqat as a historical social thought framework rather than a modern empirical model. The four-dimensional practical synthesis is explicitly labelled an editorial teaching framework. No Qur'anic or Hadith wording is quoted.
+
+**Production count:** 16/17 learner working drafts; 16 preliminary source registers; 16 instructor answer keys; 20 educational SVG assets; 0 approved manuscripts. Chapters 06–10 visuals remain deferred under their dossiers. D-03, D-04, D-06 and all separate review/publication gates remain open. Volume II placement is provisional.
