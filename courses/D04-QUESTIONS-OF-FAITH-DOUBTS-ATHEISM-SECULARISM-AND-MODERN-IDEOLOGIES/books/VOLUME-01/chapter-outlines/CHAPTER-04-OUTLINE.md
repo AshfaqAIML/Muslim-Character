@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 4
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial learner working draft and package created — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-primary learner working draft and supporting package created on 22 December 2026; all materials remain unreviewed.** This remains the controlling outline. The draft distinguishes observational cosmology, scientific models and philosophical/theological inference; scientific claims and all source uses remain subject to expert verification.
 
 ## Chapter Purpose
 
@@ -89,11 +89,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial Urdu-primary working draft created and GitHub read-back verified
+- Source collation: Preliminary register created; digital NASA/DESI/ACT/H0DN/academic locators identified; full literature collation incomplete
 - Scholarly review: Not started
+- Scientific/cosmology review: Not started
 - Educational review: Not started
-- Editorial review: Not started
+- Editorial and Urdu/Arabic review: Not started
 - Publication: Not started
 
 ## Editorial Notes
@@ -102,3 +103,6 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+**Draft treatment notes for whole-course review:** Big Bang is not presented as an ordinary explosion or as scientific proof of creation from absolute nothing. CMB is distinguished from the Big Bang instant; primordial nucleosynthesis is distinguished from later stellar element formation; inflation and dark-sector physics remain qualified. Fine-tuning probabilities are not supplied without defensible assumptions. Hubble tension and DESI dark-energy hints are described as active, dataset- and model-dependent findings. No Qur'anic/Hadith wording is quoted, and no modern cosmological model is presented as the definitive meaning of a verse.
