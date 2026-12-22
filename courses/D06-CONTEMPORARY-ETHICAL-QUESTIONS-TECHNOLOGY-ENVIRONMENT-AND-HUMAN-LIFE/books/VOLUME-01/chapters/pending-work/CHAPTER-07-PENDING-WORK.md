@@ -18,7 +18,8 @@
 
 ## Indian legal verification
 - [ ] Re-read the full Supreme Court judgment *Harish Rana v Union of India*, 2026 INSC 222, 11 March 2026, plus the earlier Common Cause 2018 judgment and 2023 modifications.
-- [ ] Have an Indian legal reviewer confirm the current AMD formalities, Medical Board steps, waiting/reconsideration periods, and any later orders or legislation before publication.
+- [ ] Have an Indian legal reviewer confirm the current AMD formalities, Medical Board steps, waiting/reconsideration periods, the narrow threshold for enforceability (terminal illness/PVS or like condition, prolonged treatment and irreversibility), and any later orders or legislation before publication.
+- [ ] Recheck whether Parliament or the Union Government has enacted any comprehensive end-of-life-care legislation after the Supreme Court's 11 March 2026 invitation; do not assume the legislative position without a current check.
 - [ ] Check the MoHFW Patients' Rights Charter's current status and applicability in relevant states/UTs; do not imply uniform enforceability without evidence.
 - [ ] Confirm the Mental Healthcare Act 2017 is described only within its mental-health scope, not as general-health AMD law.
 
