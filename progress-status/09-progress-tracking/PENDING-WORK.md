@@ -1,3 +1,24 @@
+### D05 — Chapter 04 initial Urdu-first package committed — 22 December 2026
+
+Added **Time, Attention and Digital Addiction (وقت، توجہ اور ڈیجیٹل لت)** to the Volume I working manuscript set.
+
+Package files:
+- [Learner manuscript](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/CHAPTER-04-TIME-ATTENTION-AND-DIGITAL-ADDICTION.md)
+- [Instructor answer key](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Attention audit sheet](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/visuals/CHAPTER-04-ATTENTION-AUDIT-SHEET.svg)
+- [Seven-day recovery plan](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/visuals/CHAPTER-04-SEVEN-DAY-RECOVERY-PLAN.svg)
+- [Package README](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/CHAPTER-04-README.md)
+- [Pending-work checklist](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-04-PENDING-WORK.md)
+
+The manuscript covers attention as trust, problematic-use patterns, diagnostic boundaries and a non-diagnostic seven-day experiment. It distinguishes ordinary habit urges from clinical withdrawal and does not equate screen time with a disorder. It records mixed research findings and preserves the distinction between WHO's specific gaming-disorder diagnosis and general phone/social-media use.
+
+No Qur'an or Hadith wording is quoted; religious leads remain UNVERIFIED. Students are not asked to expose device metrics or private account information. No forced abstinence challenge or public leaderboard is used.
+
+**Progress:** D05 now has 4/15 initial learner manuscripts, 4/15 instructor keys, 4/15 preliminary source registers and 8 SVG working visuals. Scholarly, clinical/developmental, educational, safeguarding and publication gates remain open.
+
+---
+
 ### D05 — Chapter 03 initial Urdu-first package committed — 22 December 2026
 
 Added **Social Media and Public Behaviour (سوشل میڈیا اور عوامی طرزِ عمل)** to the Volume I working manuscript set.
