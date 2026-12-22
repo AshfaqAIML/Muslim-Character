@@ -1,3 +1,21 @@
+## D06 Chapter 02 — Human Dignity and the Preservation of Life
+
+Initial Urdu-first seven-file working package committed 22 December 2026. Detailed remaining work is recorded in `courses/D06-CONTEMPORARY-ETHICAL-QUESTIONS-TECHNOLOGY-ENVIRONMENT-AND-HUMAN-LIFE/books/VOLUME-01/chapters/pending-work/CHAPTER-02-PENDING-WORK.md`.
+
+- Verify al-Ma'idah 5:27–32 in the selected Mushaf, Kanz-ul-Iman and tafsir editions; preserve the verse's explicit Children of Israel context.
+- Verify al-Nisa' 4:29, al-Baqarah 2:195 and the necessity passages in al-Baqarah 2:173, al-Ma'idah 5:3, al-An'am 6:145 and al-Nahl 16:115; map each to a precise claim and context.
+- Confirm the distinction between Qur'anic wording about the two sons of Adam and later exegetical names/details Qabil/Habil.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat review of human dignity, non-Muslim life protections, preservation of life, necessity, rukhsa, suicide/self-harm and individual legal/moral capacity.
+- Obtain specialist medical and mental-health review of pregnancy, end-of-life care, suicide/self-harm and help-seeking language; preserve Chapter 07 ownership of detailed medical ethics.
+- Recheck WHO suicide and road-safety pages and Government of India Tele-MANAS 14416 / emergency 112 contacts before publication.
+- Keep all Qur'anic, Hadith and classical-source leads UNVERIFIED until the exact printed editions, translations, tafsir, narration details and qualified reviews are recorded.
+- Render both SVGs and inspect browser appearance, Urdu RTL shaping, contrast, clipping, screen-reader descriptions and mobile scaling.
+- No scholarly, medical, educational, safeguarding or publication approval is granted by this draft commit.
+
+**D06 first-draft coverage after Chapter 02:** 2/15 learner manuscripts, 2/15 instructor keys, 2/15 preliminary source registers, 4 original SVG working visuals; 0 approved manuscripts.
+
+---
+
 ## D06 Chapter 01 — Introduction to Islamic Ethics
 
 Initial Urdu-first seven-file working package committed 22 December 2026. Detailed remaining work is recorded in `courses/D06-CONTEMPORARY-ETHICAL-QUESTIONS-TECHNOLOGY-ENVIRONMENT-AND-HUMAN-LIFE/books/VOLUME-01/chapters/pending-work/CHAPTER-01-PENDING-WORK.md`.
