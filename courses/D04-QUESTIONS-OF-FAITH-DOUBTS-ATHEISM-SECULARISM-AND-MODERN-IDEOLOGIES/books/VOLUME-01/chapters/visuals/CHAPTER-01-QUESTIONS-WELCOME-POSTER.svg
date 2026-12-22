@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+  <title id="title">سوال خوش آمدید — Questions are welcome</title>
+  <desc id="desc">An Urdu educational poster showing five respectful steps for handling a difficult question: listen, clarify, identify the kind of help needed, consult suitable evidence, and agree on a next step.</desc>
+  <rect width="1200" height="1500" fill="#F7F4EC"/>
+  <rect x="52" y="52" width="1096" height="1396" rx="34" fill="#FFFFFF" stroke="#D7D1C2" stroke-width="3"/>
+  <rect x="52" y="52" width="1096" height="22" rx="11" fill="#244B43"/>
+  <text x="600" y="175" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="76" font-weight="700" fill="#173A35">سوال خوش آمدید</text>
+  <text x="600" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" letter-spacing="2" fill="#6D766D">A RESPECTFUL METHOD FOR DIFFICULT QUESTIONS</text>
+  <text x="600" y="310" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="34" fill="#37443F">سوال سننے سے پہلے فیصلہ نہ کریں</text>
+  <line x1="170" y1="360" x2="1030" y2="360" stroke="#D7D1C2" stroke-width="3"/>
+  <g>
+    <rect x="145" y="410" width="910" height="150" rx="24" fill="#E9F0EC" stroke="#B7C9BE" stroke-width="2"/>
+    <circle cx="235" cy="485" r="47" fill="#244B43"/>
+    <text x="235" y="502" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="960" y="475" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="43" font-weight="700" fill="#173A35">توجہ سے سنیں</text>
+    <text x="960" y="520" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="26" fill="#42534B">بات مکمل ہونے دیں؛ نیت کا اندازہ نہ لگائیں۔</text>
+  </g>
+  <path d="M600 565 V600" stroke="#879A8E" stroke-width="5" stroke-linecap="round"/>
+  <path d="M585 587 L600 605 L615 587" fill="none" stroke="#879A8E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="145" y="620" width="910" height="150" rx="24" fill="#F3EFE5" stroke="#D9CBAA" stroke-width="2"/>
+    <circle cx="235" cy="695" r="47" fill="#80663B"/>
+    <text x="235" y="712" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="960" y="685" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="43" font-weight="700" fill="#4A3C27">سوال واضح کریں</text>
+    <text x="960" y="730" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="26" fill="#5E513C">اصل موضوع، دعویٰ اور مشکل لفظ پہچانیں۔</text>
+  </g>
+  <path d="M600 775 V810" stroke="#879A8E" stroke-width="5" stroke-linecap="round"/>
+  <path d="M585 797 L600 815 L615 797" fill="none" stroke="#879A8E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="145" y="830" width="910" height="150" rx="24" fill="#EDF0F5" stroke="#C2CAD9" stroke-width="2"/>
+    <circle cx="235" cy="905" r="47" fill="#445C7D"/>
+    <text x="235" y="922" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="960" y="895" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="43" font-weight="700" fill="#283C5B">ضرورت سمجھیں</text>
+    <text x="960" y="940" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="26" fill="#45536A">معلومات، دلیل، رہنمائی یا مدد؟</text>
+  </g>
+  <path d="M600 985 V1020" stroke="#879A8E" stroke-width="5" stroke-linecap="round"/>
+  <path d="M585 1007 L600 1025 L615 1007" fill="none" stroke="#879A8E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="145" y="1040" width="910" height="150" rx="24" fill="#F6ECE8" stroke="#DCC4B8" stroke-width="2"/>
+    <circle cx="235" cy="1115" r="47" fill="#8A5745"/>
+    <text x="235" y="1132" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="960" y="1105" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="43" font-weight="700" fill="#59382F">مناسب دلیل تلاش کریں</text>
+    <text x="960" y="1150" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="26" fill="#6C5148">ماخذ اور اپنی معلومات کی حد واضح رکھیں۔</text>
+  </g>
+  <path d="M600 1195 V1230" stroke="#879A8E" stroke-width="5" stroke-linecap="round"/>
+  <path d="M585 1217 L600 1235 L615 1217" fill="none" stroke="#879A8E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="145" y="1250" width="910" height="125" rx="24" fill="#E9F0EC" stroke="#B7C9BE" stroke-width="2"/>
+    <circle cx="235" cy="1312" r="42" fill="#244B43"/>
+    <text x="235" y="1328" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF">5</text>
+    <text x="960" y="1308" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="41" font-weight="700" fill="#173A35">اگلا قدم طے کریں</text>
+    <text x="960" y="1348" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#42534B">ضرورت ہو تو اہلِ علم یا متعلقہ ماہر سے رجوع کریں۔</text>
+  </g>
+  <text x="600" y="1412" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" font-weight="700" fill="#244B43">احترام، دیانت اور فہم — ایک ساتھ</text>
+</svg>
