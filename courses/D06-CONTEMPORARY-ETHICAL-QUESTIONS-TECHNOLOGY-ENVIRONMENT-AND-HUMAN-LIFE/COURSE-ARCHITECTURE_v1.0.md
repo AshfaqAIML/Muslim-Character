@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 17+
 - **Prerequisites:** A03, D01 and D02
 - **Primary discipline:** Contemporary ethics and applied Fiqh
-- **Course status:** Architecture and 15 outlines complete; Chapters 01–11 initial working packages committed; no chapter approved
+- **Course status:** Architecture and 15 outlines complete; Chapters 01–12 initial working packages committed; no chapter approved
 
 ## Course Description
 
