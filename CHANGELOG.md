@@ -5,7 +5,7 @@
 - Added two original accessible, non-depictive SVG working assets: Questions Welcome Poster and Question Journal Worksheet.
 - Preserved the official chapter title and number. The supplied outline repeats Topic 02 as Topic 03; the working manuscript provisionally uses “Formulating a question clearly” as Topic 03, following the proposed correction in the D04 owner decision sheet. This remains for owner review after both volumes and all chapters are drafted.
 - The learner manuscript contains no verbatim Qur'anic Arabic, Qur'anic translation, Hadith text or classical quotation. Qur'an 2:260 and 16:125 are research leads only; all source checks and qualified review remain open.
-- Updated the Volume I chapter index and specification, D04 README, central course directory, live course-status dashboard, central pending-work tracker and changelog.
+- Updated the Volume I chapter index and specification, D04 README, D04 course architecture, individual Chapter 01 outline status, consolidated chapters outline, central course directory, live course-status dashboard, central pending-work tracker and changelog.
 - Read all seven new package files back from GitHub. No scholarly approval, source verification, visual rendering inspection or publication clearance is claimed.
 
 ---
