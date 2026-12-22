@@ -1,0 +1,36 @@
+# D05 Volume I — Chapter Package Index
+
+**The Digital Muslim: Faith, Identity, Privacy and Responsibility in the Technology Age**
+
+**Status:** First-draft production underway. Chapter 01 initial package committed; Chapters 02–15 remain outline-only. No chapter is approved.
+
+## Chapter 01 — Technology as a Human Tool
+
+- [Learner manuscript](CHAPTER-01-TECHNOLOGY-AS-A-HUMAN-TOOL.md)
+- [Teacher answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Tool-master diagram](visuals/CHAPTER-01-TOOL-MASTER-DIAGRAM.svg)
+- [Technology audit sheet](visuals/CHAPTER-01-TECHNOLOGY-AUDIT-SHEET.svg)
+- [Package README](CHAPTER-01-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-01-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-01-OUTLINE.md)
+
+**Production state:** Initial Urdu-first manuscript and six supporting files committed. All source leads remain UNVERIFIED; review and publication gates remain open.
+
+## Official chapter sequence
+
+1. Technology as a Human Tool — initial package committed; review pending.
+2. The Muslim and Digital Identity — outline only.
+3. Social Media and Public Behaviour — outline only.
+4. Time, Attention and Digital Addiction — outline only.
+5. Online Speech, Backbiting and Defamation — outline only.
+6. Privacy, Personal Data and Consent — outline only.
+7. Cyberbullying and Digital Harm — outline only.
+8. Online Friendships and Relationships — outline only.
+9. Gaming, Entertainment and Responsible Use — outline only.
+10. Artificial Intelligence and Human Responsibility — outline only.
+11. AI-Generated Content and Intellectual Honesty — outline only.
+12. Copyright, Plagiarism and Digital Ownership — outline only.
+13. Misinformation, Deepfakes and Verification — outline only.
+14. Online Commerce and Digital Finance — outline only.
+15. Building a Responsible Digital Life — outline only.
