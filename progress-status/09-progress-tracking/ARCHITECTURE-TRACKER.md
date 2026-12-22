@@ -1,3 +1,8 @@
+## D06 — Chapter 15 production status — 22 December 2026
+
+**Responsible Decision-Making in Contemporary Society — معاصر معاشرے میں ذمہ دارانہ فیصلہ سازی** now has an initial seven-file Urdu-first working package committed on `main`: learner manuscript, instructor answer key, preliminary source register, two original SVG visuals, package README and pending-work checklist. The Chapter 15 outline, D06 Volume I chapter index, course README, course architecture and consolidated outline have been updated.
+
+**D06 initial package baseline:** 15/15 learner working manuscripts; 15/15 instructor answer keys; 15/15 preliminary source registers; 30 original SVG working visuals; **0 approved manuscripts**. The 15-chapter first-draft sequence is complete, but this does not approve the proposed D03 volume allocation or D04 parts grouping. No scholarly, educational, legal, environmental, language, safeguarding, accessibility or publication approval is implied.
 # Architecture Tracker — Course-and-Book Architecture v1.0
 
 Tracks the **architecture stage** separately from manuscript gates, per the master
