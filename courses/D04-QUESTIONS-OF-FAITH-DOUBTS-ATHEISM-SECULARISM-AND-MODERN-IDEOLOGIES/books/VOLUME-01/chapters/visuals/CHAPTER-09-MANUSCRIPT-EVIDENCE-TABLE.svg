@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">قرآنی مخطوطات کے شواہد — Manuscript Evidence Table</title>
+  <desc id="desc">An educational comparison of the Birmingham Qur'an folios and the Sana'a palimpsest, showing what each can contribute and what it cannot prove by itself.</desc>
+  <rect width="1200" height="760" fill="#f7f4ed"/>
+  <text x="600" y="62" font-family="Noto Sans Arabic, sans-serif" font-size="34" text-anchor="middle" fill="#183b36">قرآنی مخطوطات کے شواہد</text>
+  <text x="600" y="101" font-family="Arial, sans-serif" font-size="21" text-anchor="middle" fill="#52615b">Manuscript Evidence: Contribution and Limits</text>
+  <rect x="70" y="145" width="510" height="470" rx="18" fill="#ffffff" stroke="#9daea5" stroke-width="2"/>
+  <rect x="620" y="145" width="510" height="470" rx="18" fill="#ffffff" stroke="#9daea5" stroke-width="2"/>
+  <text x="325" y="195" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#183b36">Birmingham folios</text>
+  <text x="875" y="195" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#183b36">Ṣanʿāʾ palimpsest</text>
+  <g font-family="Arial, sans-serif" font-size="20" fill="#263a35">
+    <text x="105" y="250">• Two parchment folios</text>
+    <text x="105" y="292">• Parts of surahs 18–20</text>
+    <text x="105" y="334">• Parchment range: 568–645 CE</text>
+    <text x="105" y="376">• 95.4% confidence (institutional FAQ)</text>
+    <text x="105" y="440" font-weight="bold">Can support:</text>
+    <text x="105" y="480">Early written Qur'anic witness</text>
+    <text x="105" y="522">and manuscript-history research.</text>
+    <text x="105" y="570" font-weight="bold">Cannot alone prove:</text>
+    <text x="105" y="602">Exact ink date or complete-text history.</text>
+    <text x="655" y="250">• Lower text erased beneath upper text</text>
+    <text x="655" y="292">• Some lower-text readings differ</text>
+    <text x="655" y="334">• Surah sequence differs in lower layer</text>
+    <text x="655" y="376">• Fragmentary manuscript witness</text>
+    <text x="655" y="440" font-weight="bold">Can support:</text>
+    <text x="655" y="480">Study of early textual plurality and</text>
+    <text x="655" y="522">the history of manuscript transmission.</text>
+    <text x="655" y="570" font-weight="bold">Cannot alone prove:</text>
+    <text x="655" y="602">A universal history from one codex.</text>
+  </g>
+  <rect x="145" y="650" width="910" height="64" rx="12" fill="#e4ece6"/>
+  <text x="600" y="690" font-family="Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#183b36">Evidence must be reported with its method, context and limits.</text>
+</svg>
