@@ -2,7 +2,7 @@
 
 **The Digital Muslim: Faith, Identity, Privacy and Responsibility in the Technology Age**
 
-**Status:** First-draft production underway. Chapters 01–05 initial packages committed; Chapters 06–15 remain outline-only. No chapter is approved.
+**Status:** First-draft production underway. Chapters 01–06 initial packages committed; Chapters 07–15 remain outline-only. No chapter is approved.
 
 ## Chapter 01 — Technology as a Human Tool
 
@@ -68,6 +68,19 @@
 - [Controlling outline](../chapter-outlines/CHAPTER-05-OUTLINE.md)
 
 **Production state:** Initial Urdu-first learner manuscript and six supporting files committed. The chapter covers online speech, ghibah/buhtan distinctions, screenshots, pile-ons and repair. Religious leads remain UNVERIFIED; source collation and review gates remain open.
+
+## Chapter 06 — Privacy, Personal Data and Consent
+
+- [Learner manuscript](CHAPTER-06-PRIVACY-PERSONAL-DATA-AND-CONSENT.md)
+- [Teacher answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Privacy principles card](visuals/CHAPTER-06-PRIVACY-PRINCIPLES-CARD.svg)
+- [Personal data protection checklist](visuals/CHAPTER-06-PROTECTION-CHECKLIST.svg)
+- [Package README](CHAPTER-06-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-06-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-06-OUTLINE.md)
+
+**Production state:** Initial Urdu-first working package committed. The chapter addresses privacy as dignity, personal data and profiling risks, children's data, app permissions, password hygiene, consent and a family data agreement. Religious leads remain UNVERIFIED; legal, scholarly, educational, safeguarding, language, accessibility and editorial reviews remain open.
 
 ## Official chapter sequence
 
