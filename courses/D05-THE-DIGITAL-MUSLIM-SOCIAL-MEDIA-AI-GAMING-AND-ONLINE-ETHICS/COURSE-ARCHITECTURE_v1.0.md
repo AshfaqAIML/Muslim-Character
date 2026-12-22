@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** B01, B02 and B05
 - **Primary discipline:** Digital ethics and contemporary Fiqh
-- **Course status:** First-draft production underway — Chapters 01–03 initial packages committed; review pending
+- **Course status:** First-draft production underway — Chapters 01–04 initial packages committed; review pending
 
 ## Course Description
 
