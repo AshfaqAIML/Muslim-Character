@@ -1,3 +1,19 @@
+## 22 December 2026 — D04 Chapter 08 initial Urdu-first working package
+
+- Added the 41,469-character, 460-line Urdu-primary learner manuscript for **Chapter 08 — Prophethood and Revelation (نبوت اور وحی)**, following the official outline's three topics and five-line practical activity.
+- Added a separate instructor answer key, preliminary chapter source register, package README and chapter-specific pending-work checklist.
+- Added two original non-depictive SVG working assets: **Prophethood Evidence Map** and **Claim Evaluation Checklist**.
+- Distinguished the rational case for revelation from the question of whether a particular revelation claim is true; outlined claim clarity, character, message, signs, historical testimony, predictions and practical fruits without treating any isolated factor as automatically sufficient.
+- Presented the case of Muhammad ﷺ through character, Qur'anic inimitability, predictions, life and mission fruits with appropriate qualification; distinguished Seerah, Hadith verification and modern historical study.
+- Compared selected Biblical-prophecy discussions (Deuteronomy 18, Isaiah 42, John 14–16) by identifying Muslim, Jewish and Christian interpretive differences; no contested interpretation is presented as a universal consensus.
+- Preserved course boundaries: A07 owns detailed Seerah; A04 Qur'anic revelation/textual sciences; A05 Tafsir; D03 specialist logic/kalam; D08 deeper comparative religion.
+- No Qur'anic Arabic, translation, Hadith wording/number/grading, Biblical quotation or classical scholarly quotation is reproduced. Religious-source leads remain UNVERIFIED; printed-source collation and qualified review are still required.
+- All seven package files were fetched back from GitHub main. Both SVGs passed basic XML structure, title and description checks; visual rendering, screen-reader review, scholarly approval and publication clearance are not claimed.
+- Updated the Chapter 08 outline, consolidated D04 outline, Volume I chapter index and specification, D04 README and architecture, central courses directory, central course-status tracker, central pending-work tracker and this changelog.
+- D04 initial working-package progress: **8/16 learner drafts, 8/16 instructor keys, 8/16 preliminary source registers and 16 original SVGs**. Approved manuscripts: **0/16**. Chapter 09 is next.
+
+---
+
 ## 22 December 2026 — D04 Chapter 07 initial Urdu-first working package
 
 - Added the approximately 37,980-character, 493-line Urdu-primary learner manuscript for **Chapter 07 — The Purpose of Human Life**.
