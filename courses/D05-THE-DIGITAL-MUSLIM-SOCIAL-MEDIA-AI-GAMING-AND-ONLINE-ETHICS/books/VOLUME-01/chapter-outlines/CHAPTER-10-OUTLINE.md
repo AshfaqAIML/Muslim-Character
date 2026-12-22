@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 10
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first working package committed — source collation and all review gates pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-first working package committed.** The learner manuscript and six supporting files exist in the working repository. Source collation and all scholarly, AI technical/governance, employment/economic, educational, editorial, safeguarding, accessibility and publication reviews remain open; nothing in this package is approved.
 
 ## Chapter Purpose
 
@@ -89,12 +89,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-first working manuscript committed; review pending
+- Source collation: Preliminary register created; research leads and religious anchors remain UNVERIFIED
+- Scholarly review: Pending qualified Sunni Hanafi/Ahl-e-Sunnat and AI ethics review
+- Educational review: Pending
+- Editorial review: Pending
+- Publication: Not approved; all review gates remain open
 
 ## Editorial Notes
 
