@@ -1,3 +1,21 @@
+## D06 Chapter 12 — Privacy, Surveillance and Consent
+
+Initial Urdu-first seven-file working package committed on 22 December 2026. The package links are in the D06 Volume I chapter index.
+
+- [ ] Verify Qur'an 49:12 and 24:27–29 in the selected printed Mushaf, adopted Urdu translation and tafsir; no exact text is quoted until verified.
+- [ ] Complete Hadith takhrij for any selected report on suspicion, tajassus, permission or privacy; record exact source, numbering edition, chain, wording and grading.
+- [ ] Obtain qualified Barelvi Hanafi / Ahl-e-Sunnat review of privacy, tajassus, family/child safeguarding, legitimate investigation, public interest and digital data. No school-specific ruling is claimed.
+- [ ] Collate exact classical Hanafi source passages and edition/page metadata; do not invent quotations or page numbers.
+- [ ] Obtain Indian legal review of Puttaswamy, Telecommunications Act 2023 section 20(2), G.S.R. 754(E) Rules 2024, IT Act section 69 and applicable later case law.
+- [ ] Recheck DPDP Act G.S.R. 843(E) and Rules G.S.R. 846(E) commencement phases, corrigenda, amendments, Board and Consent Manager implementation before publication. Date snapshot in this draft is 22 Dec 2026: phase 2 started 13 Nov 2026; most substantive provisions are scheduled for 13 May 2027.
+- [ ] Obtain privacy-engineering, cybersecurity, surveillance, human-rights and organisational governance review of tracking, location data, data brokers, retention, deletion, access control and function creep.
+- [ ] Preserve the FTC source's U.S. scope (nine firms) and do not generalise it to all services or the Indian market. Verify current OECD dark-pattern material and selected panopticon editions.
+- [ ] Complete Urdu/Arabic, educational, safeguarding, accessibility, SVG browser/mobile rendering, editorial and publication reviews.
+- [ ] Keep the practical activity private or fictional; never collect passwords, OTPs, private messages, identity documents, live location or account screenshots.
+- [ ] Read back all seven chapter files and each updated integration record from main.
+
+**D06 first-draft coverage after Chapter 12:** 12/15 learner manuscripts, 12/15 instructor keys, 12/15 preliminary source registers, 24 original SVG working visuals; 0 approved manuscripts. All scholarly, legal, technical, educational, language, safeguarding, accessibility, editorial and publication gates remain OPEN.
+
 ## D06 Chapter 11 — Artificial Intelligence and Human Dignity
 
 Initial Urdu-first seven-file working package committed on 22 December 2026. The package links are in the D06 Volume I chapter index.
