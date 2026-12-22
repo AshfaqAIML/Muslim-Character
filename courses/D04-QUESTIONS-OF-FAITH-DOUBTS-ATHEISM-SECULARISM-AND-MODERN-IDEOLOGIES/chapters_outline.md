@@ -58,7 +58,7 @@
 | Prerequisites | A01, A02 and D01 |
 | Primary discipline | Aqeedah, apologetics and comparative intellectual inquiry |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Draft-first production underway — Chapters 01–06 initial learner working drafts and packages created; 6/16 manuscripts; review pending |
+| Current production state | Draft-first production underway — Chapters 01–07 initial learner working drafts and packages created; 7/16 manuscripts; review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -681,7 +681,7 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 - Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
 - Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-primary learner working draft and package created — review pending.
 
 **Educational purpose**
 
@@ -750,11 +750,13 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (two working assets committed for this chapter; rendering/accessibility review remains pending).
 - Cross-references to preserve: D03 (Doubt and philosophy).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — initial working draft created and GitHub read-back verified; source collation — SEP, peer-reviewed psychology, WHO 2026 and NCRB 2024 locators recorded, printed Islamic-source collation incomplete; scholarly review — Not started; qualified Sunni Aqeedah/Tafsir and philosophy of religion review — Not started; mental-health/safeguarding and educational review — Not started; Urdu/Arabic editorial review — Not started; publication — Not started.
 
 ---
+
+**Draft treatment note for whole-course review:** purpose, personal goals and felt meaning are distinguished. The claim that humans cannot live purposelessly is treated as the importance of purpose to human choices, not as a literal inability to live without an explicit written purpose. Hedonism is not reduced to impulsive indulgence; achievement is not demonised; nihilism is treated as a family of positions. Suicide statistics carry source/year/method limitations and are not attributed to lack of faith or purpose. D01 Chapter 03 is the cross-reference for the fuller treatment of Tawheed, creation and human purpose; this D04 chapter focuses on rival accounts and practical implications. The personal purpose statement is optional/private and allows a fictional example.
 
 ### Chapter 08 — Prophethood and Revelation
 
@@ -1683,7 +1685,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The contemporary academic works on atheism, secularism and philosophy of religion named in the catalogue are not yet assembled. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state at this document update: first-draft production is authorised; Chapters 01–06 have initial learner working drafts and packages, with 6/16 learner manuscripts present. Chapters 07–16 remain outline-only. The owner reviews both completed volumes and all chapters after the first-draft set; specialist and release reviews follow. No scholarly approval or publication status is implied by the draft.
+Current production state at this document update: first-draft production is authorised; Chapters 01–07 have initial learner working drafts and packages, with 7/16 learner manuscripts present. Chapters 08–16 remain outline-only. The owner reviews both completed volumes and all chapters after the first-draft set; specialist and release reviews follow. No scholarly approval or publication status is implied by the draft.
 
 ---
 
