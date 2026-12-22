@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
+<title id="title">متنِ تصوف کے مطالعے کا احتیاطی کارڈ — Reading Caution Card</title>
+<desc id="desc">An accessible Urdu-first checklist for reading Ibn Arabi and other Sufi philosophical texts. It asks learners to identify the author, edition, genre, terms, context, commentary and unresolved questions. It is a method card, not a doctrinal verdict.</desc>
+<rect x="0" y="0" width="1400" height="980" rx="34" fill="#f7f5ef"/>
+<rect x="38" y="38" width="1324" height="904" rx="26" fill="#ffffff" stroke="#24364b" stroke-width="3"/>
+<text x="700" y="112" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="42" font-weight="700" fill="#182b40" direction="rtl">متنِ تصوف کا محتاط مطالعہ</text>
+<text x="700" y="158" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#536477">Reading Caution Card · A method, not a verdict</text>
+<rect x="88" y="198" width="1224" height="94" rx="18" fill="#eaf0f5" stroke="#7890a6" stroke-width="2"/>
+<text x="700" y="238" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="27" font-weight="700" fill="#22384d" direction="rtl">پہلے ماخذ، پھر مفہوم، پھر تعبیر</text>
+<text x="700" y="273" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#46596d">Source first · Context second · Interpretation third</text>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" fill="#1d3044">
+<rect x="90" y="328" width="580" height="150" rx="18" fill="#fbfaf7" stroke="#bdc7d0" stroke-width="2"/>
+<circle cx="132" cy="370" r="24" fill="#243e58"/><text x="132" y="379" text-anchor="middle" font-family="Arial" font-size="22" fill="#fff">1</text>
+<text x="620" y="374" text-anchor="end" font-size="28" font-weight="700" direction="rtl">مصنف اور کتاب کی شناخت</text>
+<text x="620" y="419" text-anchor="end" font-size="22" direction="rtl">کیا یہ ابنِ عربی کا اصل متن ہے یا بعد کی شرح؟</text>
+<text x="620" y="451" text-anchor="end" font-family="Arial" font-size="18" fill="#536477">Author · Work · Original text or commentary</text>
+<rect x="730" y="328" width="580" height="150" rx="18" fill="#fbfaf7" stroke="#bdc7d0" stroke-width="2"/>
+<circle cx="772" cy="370" r="24" fill="#243e58"/><text x="772" y="379" text-anchor="middle" font-family="Arial" font-size="22" fill="#fff">2</text>
+<text x="1260" y="374" text-anchor="end" font-size="28" font-weight="700" direction="rtl">ایڈیشن اور مقام</text>
+<text x="1260" y="419" text-anchor="end" font-size="22" direction="rtl">ناشر، محقق، جلد، باب اور صفحہ درج کریں۔</text>
+<text x="1260" y="451" text-anchor="end" font-family="Arial" font-size="18" fill="#536477">Edition · Editor · Volume · Chapter · Page</text>
+<rect x="90" y="505" width="580" height="150" rx="18" fill="#fbfaf7" stroke="#bdc7d0" stroke-width="2"/>
+<circle cx="132" cy="547" r="24" fill="#243e58"/><text x="132" y="556" text-anchor="middle" font-family="Arial" font-size="22" fill="#fff">3</text>
+<text x="620" y="551" text-anchor="end" font-size="28" font-weight="700" direction="rtl">صنف اور اسلوب</text>
+<text x="620" y="596" text-anchor="end" font-size="22" direction="rtl">نثر، شعر، تمثیل یا اصطلاحی بحث؟</text>
+<text x="620" y="628" text-anchor="end" font-family="Arial" font-size="18" fill="#536477">Prose · Poetry · Metaphor · Technical argument</text>
+<rect x="730" y="505" width="580" height="150" rx="18" fill="#fbfaf7" stroke="#bdc7d0" stroke-width="2"/>
+<circle cx="772" cy="547" r="24" fill="#243e58"/><text x="772" y="556" text-anchor="middle" font-family="Arial" font-size="22" fill="#fff">4</text>
+<text x="1260" y="551" text-anchor="end" font-size="28" font-weight="700" direction="rtl">اصطلاح اور ترجمہ</text>
+<text x="1260" y="596" text-anchor="end" font-size="22" direction="rtl">لفظ کا معنی اسی سیاق میں متعین کریں۔</text>
+<text x="1260" y="628" text-anchor="end" font-family="Arial" font-size="18" fill="#536477">Term · Translation choice · Semantic range</text>
+<rect x="90" y="682" width="580" height="150" rx="18" fill="#fbfaf7" stroke="#bdc7d0" stroke-width="2"/>
+<circle cx="132" cy="724" r="24" fill="#243e58"/><text x="132" y="733" text-anchor="middle" font-family="Arial" font-size="22" fill="#fff">5</text>
+<text x="620" y="728" text-anchor="end" font-size="28" font-weight="700" direction="rtl">سیاق اور شرح</text>
+<text x="620" y="773" text-anchor="end" font-size="22" direction="rtl">پورا پیراگراف اور معتبر شرح پڑھیں۔</text>
+<text x="620" y="805" text-anchor="end" font-family="Arial" font-size="18" fill="#536477">Full passage · Historical setting · Commentary</text>
+<rect x="730" y="682" width="580" height="150" rx="18" fill="#fbfaf7" stroke="#bdc7d0" stroke-width="2"/>
+<circle cx="772" cy="724" r="24" fill="#243e58"/><text x="772" y="733" text-anchor="middle" font-family="Arial" font-size="22" fill="#fff">6</text>
+<text x="1260" y="728" text-anchor="end" font-size="28" font-weight="700" direction="rtl">اختلاف اور حدود</text>
+<text x="1260" y="773" text-anchor="end" font-size="22" direction="rtl">کیا معلوم ہے، کیا مختلف فیہ، کیا غیر واضح؟</text>
+<text x="1260" y="805" text-anchor="end" font-family="Arial" font-size="18" fill="#536477">Established · Disputed · Unresolved · Refer to a specialist</text>
+</g>
+<rect x="90" y="860" width="1220" height="52" rx="14" fill="#243e58"/>
+<text x="700" y="895" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="22" font-weight="700" fill="#ffffff" direction="rtl">مشکل عبارت پر جلدی فیصلہ نہ کریں؛ اصل متن اور اہلِ تخصص کی رہنمائی ضروری ہے۔</text>
+</svg>
