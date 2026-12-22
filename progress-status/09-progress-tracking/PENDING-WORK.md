@@ -14,7 +14,11 @@ The curriculum owner has withdrawn the former D04 pre-drafting restrictions. **A
 - Qualified specialists complete D-06 review after the first-draft set and before a manuscript is labelled reviewed/approved or published.
 - Educational, editorial, source, Urdu/Arabic terminology, safeguarding and accessibility reviews remain required before release.
 
-**Current baseline at authorisation:** 16/16 outlines audited; 0/16 learner drafts; 0/16 instructor keys; 0/16 chapter source registers; 0 approved manuscripts. Chapter 01's duplicate Topic 02/03, repeated generic source/assessment blocks, safeguarding omissions in the outline files, and cross-course/chapter overlap findings remain visible corrections—not drafting holds.
+**Current baseline after Chapter 01:** 16/16 outlines audited; 1/16 learner working drafts; 1/16 instructor keys; 1/16 preliminary chapter source registers; 2 SVG working assets; 0 approved manuscripts. Chapter 01's duplicate Topic 02/03 is handled by a provisional Topic 03 editorial repair (“Formulating a question clearly”) in the learner draft, pending the owner's whole-course review. Repeated generic outline source/assessment blocks, safeguarding details and cross-course/chapter overlaps remain visible drafting/review corrections—not drafting holds.
+
+**Chapter 01 package:** [Learner manuscript](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/CHAPTER-01-WHY-DO-PEOPLE-ASK-DIFFICULT-QUESTIONS.md) · [Instructor key](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) · [Source register](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md) · [Chapter index](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/README.md).
+
+**Next D04 chapter:** Chapter 02 — *How to Approach Doubt and Uncertainty.*
 
 ---
 
