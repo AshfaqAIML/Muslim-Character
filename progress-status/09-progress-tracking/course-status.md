@@ -1,3 +1,19 @@
+### D05 — Chapter 15 initial Urdu-first working package — 22 December 2026
+
+**Building a Responsible Digital Life (ایک ذمہ دار ڈیجیٹل زندگی کی تعمیر)** now has an initial seven-file working package committed to main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG working visuals, package README and pending-work checklist.
+
+The manuscript follows the final outline's three topics: the seven-domain framework (identity, time, speech, privacy, relationships, tools and money), its one-sentence rule and weekly/monthly expressions; a written personal and reciprocal family digital covenant with children's input and scheduled review dates; and digital ihsan, beneficial-content sharing as a digital sadaqah habit, and a course-closing du'a. The closing du'a is original Urdu personal wording, not an attributed Qur'anic, Hadith or transmitted formula.
+
+The practical application is the personal and family digital covenant. The manuscript includes a family template in which adults also make commitments, children and young people have a voice, and the review date is recorded. It avoids compulsory joint family participation where that would be unsafe or unavailable; a personal agreement with a trusted adult is an alternative. C05 Chapter 09 remains the owner of detailed parent-facing online-risk, family digital safety and safeguarding instruction.
+
+The external family-media research base includes AAP/HealthyChildren guidance (page updated 20 January 2026), the Australian eSafety Commissioner’s collaborative family-tech agreement resource, and UNICEF India online-safety material. These are educational guidance, not Indian law, a religious proof or one universal household rule. All religious source leads remain UNVERIFIED; no Qur'anic wording/translation, Hadith wording/number/grading or classical quotation is reproduced.
+
+Both SVGs passed basic XML/tag-structure checks and include title/description metadata; browser rendering, Urdu RTL shaping, clipping, contrast and accessibility inspection remain pending.
+
+**D05 first-draft package coverage after Chapter 15:** 15/15 learner manuscripts; 15/15 instructor keys; 15/15 preliminary source registers; 30 original SVG working visuals; 0 approved manuscripts. All 15 chapters are initial working drafts only. Course-wide consistency, curriculum-owner decisions D-03/D-04, scholarly, educational, family/safeguarding, language, editorial, accessibility and publication gates remain OPEN.
+
+---
+
 ### D05 — Chapter 14 initial Urdu-first working package — 22 December 2026
 
 **Online Commerce and Digital Finance (آن لائن تجارت اور ڈیجیٹل مالیات)** now has an initial seven-file Urdu-first package committed to main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG working visuals, package README and pending-work checklist.
