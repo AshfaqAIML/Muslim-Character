@@ -2,7 +2,7 @@
 ## Islamic Ethics and the Challenges of the Twenty-First Century
 
 **Volume:** I of I · **Planned chapters:** 15  
-**Current production state:** Chapters 01–13 have initial Urdu-first working packages; Chapters 14–15 remain outline-only.  
+**Current production state:** Chapters 01–14 have initial Urdu-first working packages; Chapter 15 remains outline-only.  
 **Approval state:** No D06 chapter manuscript is approved.
 
 ## Chapter status
@@ -22,9 +22,19 @@
 | 11 | Artificial Intelligence and Human Dignity | [Learner manuscript](CHAPTER-11-ARTIFICIAL-INTELLIGENCE-AND-HUMAN-DIGNITY.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 12 | Privacy, Surveillance and Consent | [Learner manuscript](CHAPTER-12-PRIVACY-SURVEILLANCE-AND-CONSENT.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 13 | Public Health and Community Welfare | [Learner manuscript](CHAPTER-13-PUBLIC-HEALTH-AND-COMMUNITY-WELFARE.md) | [Answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-13-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 14 | New Ethical Questions and Qualified Ijtihad | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
+| 14 | New Ethical Questions and Qualified Ijtihad | [Learner manuscript](CHAPTER-14-NEW-ETHICAL-QUESTIONS-AND-QUALIFIED-IJTIHAD.md) | [Answer key](answer-keys/CHAPTER-14-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-14-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 15 | Responsible Decision-Making in Contemporary Society | [Outline](../chapter-outlines/CHAPTER-15-OUTLINE.md) | — | — | 0 | Outline only |
 
+
+## Chapter 14 package
+
+- [Package README](CHAPTER-14-README.md)
+- [Pending work](pending-work/CHAPTER-14-PENDING-WORK.md)
+- [Ijtihad process diagram](visuals/CHAPTER-14-IJTIHAD-PROCESS.svg)
+- [Good questions guide](visuals/CHAPTER-14-GOOD-QUESTIONS-GUIDE.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-14-OUTLINE.md)
+
+The chapter explains the path from a new question to a qualified ruling: precise problem formulation, expert fact-finding, juristic classification (taswir/takyif), evidence and usul research, deliberation, a scoped conclusion and later review where facts change. It distinguishes ijtihad, ifta, fatwa, qada, ijma, collective academy resolutions and state law. The worked example traces IIFA Resolution 240 (2/25) through the research inputs, earlier medical-fiqh symposiums, member/expert discussion and 2023 Council session as documented in the published resolution; it does not invent closed deliberations or claim universal ijma. Qualified Barelvi Hanafi review and all publication gates remain open.
 
 ## Chapter 13 package
 
@@ -154,5 +164,5 @@ The chapter distinguishes the religious prohibition of suicide from the pastoral
 - [Ethics method flowchart](visuals/CHAPTER-01-ETHICS-METHOD-FLOWCHART.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-01-OUTLINE.md)
 
-**First-draft coverage:** 13/15 learner manuscripts, 13/15 instructor answer keys, 13/15 preliminary source registers, 26 original SVG visuals.  
+**First-draft coverage:** 14/15 learner manuscripts, 14/15 instructor answer keys, 14/15 preliminary source registers, 28 original SVG visuals.  
 **Approved manuscripts:** 0. All source verification, specialist scholarly, educational, language, safeguarding, accessibility, editorial and publication gates remain open.
