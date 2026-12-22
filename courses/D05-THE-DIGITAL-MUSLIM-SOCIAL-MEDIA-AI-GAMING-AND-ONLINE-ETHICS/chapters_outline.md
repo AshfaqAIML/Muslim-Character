@@ -570,7 +570,7 @@ Why it belongs here: the chapter carries its part's purpose — navigate social 
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Digital Environments (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working package committed — source collation and all review gates pending.
 
 **Educational purpose**
 
@@ -638,9 +638,9 @@ Why it belongs here: the chapter carries its part's purpose — navigate social 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
-- Cross-references to preserve: D06 (Technology ethics).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Two original non-depicting SVG working visuals are committed for Chapter 06: a privacy principles card and a personal data protection checklist.
+- Cross-references to preserve: D06 (broader technology ethics); D05 Chapter 05 (speech and defamation); Chapter 07 (cyberbullying); C05 Chapter 12 (detailed safeguarding).
+- Current production state: initial learner manuscript and six supporting files committed; preliminary source register created with religious leads UNVERIFIED; source collation, qualified scholarly review, digital privacy/security, India/J&K legal review if legal claims are retained, educational, Urdu/Arabic, safeguarding, accessibility, editorial and publication remain OPEN.
 
 ---
 
@@ -653,7 +653,7 @@ Why it belongs here: the chapter carries its part's purpose — navigate social 
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Digital Environments (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first seven-file working package committed — source collation and all review gates pending.
 
 **Educational purpose**
 
@@ -721,9 +721,9 @@ Why it belongs here: the chapter carries its part's purpose — navigate social 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
-- Cross-references to preserve: D06 (Technology ethics).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Two original non-depicting SVG working visuals are committed for Chapter 07: a four-step response card and safe reporting pathways diagram.
+- Cross-references to preserve: D05 Chapter 05 (speech and defamation); Chapter 06 (privacy and personal data); Chapter 08 (online relationships); Chapter 13 (misinformation/deepfakes); C05 Chapter 12 (detailed safeguarding and abuse response); D06 (broader technology ethics).
+- Current production state: initial learner manuscript and six supporting files committed; preliminary source register created with religious leads UNVERIFIED and contemporary locators for review; qualified scholarly, digital-safety, child-safeguarding, India/J&K legal where applicable, educational, Urdu/Arabic, accessibility, editorial and publication gates remain OPEN.
 
 ---
 
