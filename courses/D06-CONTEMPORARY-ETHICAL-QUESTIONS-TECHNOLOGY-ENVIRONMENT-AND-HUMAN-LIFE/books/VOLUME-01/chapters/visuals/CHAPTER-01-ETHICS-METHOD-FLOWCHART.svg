@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1040" role="img" aria-labelledby="title desc">
+  <title id="title">معاصر اخلاقی سوال کا جائزہ لینے کا طریقہ</title>
+  <desc id="desc">ایک عمودی فلوچارٹ جس میں معاصر سوال کو واضح کرنے سے لے کر حقائق کی تحقیق، حقوق کی شناخت، دلائل و مقاصد کے جائزے، ماہرین سے مشورے، اختلاف و غیر یقینی کی وضاحت اور نتیجے کی نظرِ ثانی تک نو مراحل دکھائے گئے ہیں۔</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="20" y="20" width="1060" height="1000" rx="28" fill="#fff"/>
+  <text x="550" y="75" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="34" text-anchor="middle" fill="#172554" direction="rtl">معاصر اخلاقی سوال کا جائزہ</text>
+  <g stroke="#475569" stroke-width="4" fill="none" marker-end="url(#arrow)">
+    <path d="M550 175 L550 205"/>
+    <path d="M550 285 L550 315"/>
+    <path d="M550 395 L550 425"/>
+    <path d="M550 505 L550 535"/>
+    <path d="M550 615 L550 645"/>
+    <path d="M550 725 L550 755"/>
+    <path d="M550 835 L550 855"/>
+    <path d="M550 945 L550 955"/>
+  </g>
+  <g font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" text-anchor="middle" direction="rtl">
+    <rect x="280" y="105" width="540" height="70" rx="16" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+    <text x="550" y="150" font-size="25" fill="#1e3a8a">۱۔ سوال واضح اور محدود کریں</text>
+    <rect x="280" y="215" width="540" height="70" rx="16" fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+    <text x="550" y="260" font-size="25" fill="#0f172a">۲۔ حقائق اور دعووں کی تحقیق</text>
+    <rect x="280" y="325" width="540" height="70" rx="16" fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+    <text x="550" y="370" font-size="25" fill="#0f172a">۳۔ متاثرہ افراد اور حقوق کی شناخت</text>
+    <rect x="280" y="435" width="540" height="70" rx="16" fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+    <text x="550" y="480" font-size="25" fill="#0f172a">۴۔ دلائل اور فقہی اصول جمع کریں</text>
+    <rect x="280" y="545" width="540" height="70" rx="16" fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+    <text x="550" y="590" font-size="25" fill="#0f172a">۵۔ مقاصد، فائدے اور نقصان دیکھیں</text>
+    <rect x="280" y="655" width="540" height="70" rx="16" fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+    <text x="550" y="700" font-size="25" fill="#0f172a">۶۔ عرف، ضرورت اور حالات جانچیں</text>
+    <rect x="280" y="765" width="540" height="70" rx="16" fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+    <text x="550" y="810" font-size="25" fill="#0f172a">۷۔ اہلِ علم اور ماہرین سے رجوع</text>
+    <rect x="280" y="875" width="540" height="70" rx="16" fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+    <text x="550" y="920" font-size="25" fill="#0f172a">۸۔ اختلاف اور غیر یقینی واضح کریں</text>
+    <rect x="280" y="975" width="540" height="45" rx="14" fill="#dcfce7" stroke="#15803d" stroke-width="3"/><text x="550" y="1005" font-size="19" fill="#14532d" text-anchor="middle" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" direction="rtl">۹۔ نتیجہ، حدود اور نظرِ ثانی درج کریں</text>
+  </g>
+</svg>
