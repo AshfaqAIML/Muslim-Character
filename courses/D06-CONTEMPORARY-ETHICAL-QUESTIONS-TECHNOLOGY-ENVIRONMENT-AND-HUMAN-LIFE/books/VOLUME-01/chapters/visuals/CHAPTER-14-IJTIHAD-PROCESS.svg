@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980" role="img" aria-labelledby="title desc">
+  <title id="title">From a new question to a qualified ruling</title>
+  <desc id="desc">A seven-stage process diagram: formulate the question, establish facts with relevant experts, classify the case in fiqh, examine evidence and usul, deliberate and compare views, issue a scoped answer, and review if facts or conditions change. A side note distinguishes the roles of technical experts and jurists.</desc>
+  <rect width="1200" height="980" fill="#f7f9fc"/>
+  <text x="600" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#1b2c42">FROM QUESTION TO QUALIFIED RULING</text>
+  <text x="600" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#526176">A teaching model — actual institutional procedures may differ</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="270" y="140" width="660" height="88" rx="18" fill="#e7eef9" stroke="#5278a6" stroke-width="3"/>
+    <text x="600" y="177" text-anchor="middle" font-size="26" font-weight="700" fill="#234d7a">1. FORMULATE THE QUESTION</text>
+    <text x="600" y="207" text-anchor="middle" font-size="17" fill="#31445c">What exactly is being asked? Individual or community?</text>
+    <path d="M600 228 V253" stroke="#61788f" stroke-width="4" fill="none"/>
+    <path d="M588 244 L600 258 L612 244" stroke="#61788f" stroke-width="4" fill="none"/>
+    <rect x="270" y="260" width="660" height="88" rx="18" fill="#e8f3ed" stroke="#5e9270" stroke-width="3"/>
+    <text x="600" y="297" text-anchor="middle" font-size="26" font-weight="700" fill="#285b3b">2. ESTABLISH THE FACTS</text>
+    <text x="600" y="327" text-anchor="middle" font-size="17" fill="#31445c">Who, what, where, when, purpose, risk and expert evidence</text>
+    <path d="M600 348 V373" stroke="#61788f" stroke-width="4" fill="none"/>
+    <path d="M588 364 L600 378 L612 364" stroke="#61788f" stroke-width="4" fill="none"/>
+    <rect x="270" y="380" width="660" height="88" rx="18" fill="#fff1e3" stroke="#bd854b" stroke-width="3"/>
+    <text x="600" y="417" text-anchor="middle" font-size="26" font-weight="700" fill="#80521f">3. CLASSIFY THE CASE</text>
+    <text x="600" y="447" text-anchor="middle" font-size="17" fill="#31445c">Taswir → Takyif fiqhi: which fiqh category and issue?</text>
+    <path d="M600 468 V493" stroke="#61788f" stroke-width="4" fill="none"/>
+    <path d="M588 484 L600 498 L612 484" stroke="#61788f" stroke-width="4" fill="none"/>
+    <rect x="270" y="500" width="660" height="88" rx="18" fill="#f0eafb" stroke="#8a6aa8" stroke-width="3"/>
+    <text x="600" y="537" text-anchor="middle" font-size="26" font-weight="700" fill="#593979">4. EXAMINE EVIDENCE &amp; USUL</text>
+    <text x="600" y="567" text-anchor="middle" font-size="17" fill="#31445c">Nusus, ijma, qiyas, madhhab, principles, context</text>
+    <path d="M600 588 V613" stroke="#61788f" stroke-width="4" fill="none"/>
+    <path d="M588 604 L600 618 L612 604" stroke="#61788f" stroke-width="4" fill="none"/>
+    <rect x="270" y="620" width="660" height="88" rx="18" fill="#e6f3f4" stroke="#55969b" stroke-width="3"/>
+    <text x="600" y="657" text-anchor="middle" font-size="26" font-weight="700" fill="#23676b">5. DELIBERATE &amp; COMPARE</text>
+    <text x="600" y="687" text-anchor="middle" font-size="17" fill="#31445c">Ask, test, compare views, record uncertainty and limits</text>
+    <path d="M600 708 V733" stroke="#61788f" stroke-width="4" fill="none"/>
+    <path d="M588 724 L600 738 L612 724" stroke="#61788f" stroke-width="4" fill="none"/>
+    <rect x="270" y="740" width="660" height="88" rx="18" fill="#f8e9ec" stroke="#a86673" stroke-width="3"/>
+    <text x="600" y="777" text-anchor="middle" font-size="26" font-weight="700" fill="#7b3745">6. ISSUE A SCOPED ANSWER</text>
+    <text x="600" y="807" text-anchor="middle" font-size="17" fill="#31445c">State conditions, exceptions, audience and authority</text>
+    <path d="M600 828 V853" stroke="#61788f" stroke-width="4" fill="none"/>
+    <path d="M588 844 L600 858 L612 844" stroke="#61788f" stroke-width="4" fill="none"/>
+    <rect x="270" y="860" width="660" height="75" rx="18" fill="#1d3955"/>
+    <text x="600" y="891" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">7. REVIEW WHEN FACTS CHANGE</text>
+    <text x="600" y="917" text-anchor="middle" font-size="16" fill="#e9f0f7">Correction and revision are disciplined, not arbitrary</text>
+  </g>
+  <rect x="38" y="260" width="200" height="448" rx="18" fill="#ffffff" stroke="#9aa8b7" stroke-width="2"/>
+  <text x="138" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#23364c">EXPERTS</text>
+  <text x="138" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#384b60">Explain facts:</text>
+  <text x="138" y="385" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#384b60">medicine</text>
+  <text x="138" y="418" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#384b60">science</text>
+  <text x="138" y="451" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#384b60">technology</text>
+  <text x="138" y="484" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#384b60">economics</text>
+  <text x="138" y="517" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#384b60">law / context</text>
+  <text x="138" y="580" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#526176">They clarify reality;</text>
+  <text x="138" y="608" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#526176">they do not replace</text>
+  <text x="138" y="636" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#526176">juristic reasoning.</text>
+  <path d="M238 485 H260" stroke="#71869a" stroke-width="3" stroke-dasharray="7 6"/>
+  <rect x="960" y="260" width="202" height="448" rx="18" fill="#ffffff" stroke="#9aa8b7" stroke-width="2"/>
+  <text x="1061" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#23364c">JURISTS</text>
+  <text x="1061" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#384b60">Apply:</text>
+  <text x="1061" y="385" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#384b60">Qur'an &amp; Sunnah</text>
+  <text x="1061" y="418" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#384b60">usul al-fiqh</text>
+  <text x="1061" y="451" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#384b60">madhhab</text>
+  <text x="1061" y="484" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#384b60">qiyas / tarjih</text>
+  <text x="1061" y="517" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#384b60">scope / conditions</text>
+  <text x="1061" y="580" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#526176">They derive and</text>
+  <text x="1061" y="608" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#526176">communicate the</text>
+  <text x="1061" y="636" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#526176">fiqh conclusion.</text>
+  <path d="M940 485 H960" stroke="#71869a" stroke-width="3" stroke-dasharray="7 6"/>
+</svg>
