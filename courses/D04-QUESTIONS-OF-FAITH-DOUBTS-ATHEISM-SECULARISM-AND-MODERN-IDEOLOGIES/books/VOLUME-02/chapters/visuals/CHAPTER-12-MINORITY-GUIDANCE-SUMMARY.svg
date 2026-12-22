@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="980" viewBox="0 0 1440 980" role="img" aria-labelledby="title desc">
+  <title id="title">A careful pathway for Muslim minority questions</title>
+  <desc id="desc">An Urdu-first flow diagram showing that minority-life questions require accurate facts, current local law, relevant religious principles, qualified scholars and legal specialists, and a responsible civic response. It warns that the diagram is not a universal fatwa.</desc>
+  <rect width="1440" height="980" fill="#f7f8fb"/>
+  <text x="720" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#17283f">مسلم اقلیتوں کے مسائل: ذمہ دارانہ رہنمائی کا راستہ</text>
+  <text x="720" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#53647a">حقائق، قانون، دینی ذمہ داری اور اہلِ علم — سب کو الگ الگ سمجھیں</text>
+
+  <g transform="translate(390,160)">
+    <rect width="660" height="108" rx="20" fill="#dcecf8" stroke="#2c6491" stroke-width="3"/>
+    <text x="330" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#17486d">۱۔ اصل سوال اور مکمل حقائق</text>
+    <text x="330" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#27425e">کون؟ کہاں؟ کب؟ کس قانون یا معاہدے کے تحت؟</text>
+  </g>
+  <path d="M720 270 L720 316" stroke="#6b7d92" stroke-width="5" fill="none"/>
+  <path d="M708 302 L720 318 L732 302" stroke="#6b7d92" stroke-width="5" fill="none"/>
+
+  <g transform="translate(390,325)">
+    <rect width="660" height="108" rx="20" fill="#e1f1e8" stroke="#39785f" stroke-width="3"/>
+    <text x="330" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#235a42">۲۔ مقامی قانون اور شہری حیثیت</text>
+    <text x="330" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#315846">اصل قانونی متن، متعلقہ دفعات اور تازہ تشریح دیکھیں</text>
+  </g>
+  <path d="M720 435 L720 481" stroke="#6b7d92" stroke-width="5" fill="none"/>
+  <path d="M708 467 L720 483 L732 467" stroke="#6b7d92" stroke-width="5" fill="none"/>
+
+  <g transform="translate(390,490)">
+    <rect width="660" height="108" rx="20" fill="#f5e9dc" stroke="#94633b" stroke-width="3"/>
+    <text x="330" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#704524">۳۔ متعلقہ دینی اصول اور حقوق</text>
+    <text x="330" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#704524">عدل، امانت، عہد، عبادت، دوسروں کے حقوق اور حالات</text>
+  </g>
+
+  <path d="M720 600 L720 642 M720 642 L395 642 L395 680 M720 642 L1045 642 L1045 680" stroke="#6b7d92" stroke-width="4" fill="none"/>
+  <path d="M383 664 L395 682 L407 664" stroke="#6b7d92" stroke-width="4" fill="none"/>
+  <path d="M1033 664 L1045 682 L1057 664" stroke="#6b7d92" stroke-width="4" fill="none"/>
+
+  <g transform="translate(105,690)">
+    <rect width="580" height="126" rx="20" fill="#ffffff" stroke="#2c6491" stroke-width="3"/>
+    <text x="290" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17486d">۴-الف۔ اہلِ علم سے رجوع</text>
+    <text x="290" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#30435b">شرعی سوال، معتبر ماخذ، مکمل صورتِ حال</text>
+    <text x="290" y="109" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#5a6980">ایک جواب کو ہر جگہ خودکار طور پر لاگو نہ کریں</text>
+  </g>
+  <g transform="translate(755,690)">
+    <rect width="580" height="126" rx="20" fill="#ffffff" stroke="#39785f" stroke-width="3"/>
+    <text x="290" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#235a42">۴-ب۔ قانونی ماہر سے رجوع</text>
+    <text x="290" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#30435b">قانونی حق، عدالتی تشریح، قانونی چارہ جوئی</text>
+    <text x="290" y="109" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#5a6980">عام تعلیمی خلاصہ قانونی مشورہ نہیں</text>
+  </g>
+
+  <path d="M395 820 L395 855 L720 855 L720 878 M1045 820 L1045 855 L720 855" stroke="#6b7d92" stroke-width="4" fill="none"/>
+  <path d="M708 862 L720 880 L732 862" stroke="#6b7d92" stroke-width="4" fill="none"/>
+  <rect x="250" y="885" width="940" height="70" rx="18" fill="#172c46"/>
+  <text x="720" y="928" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#ffffff">۵۔ باوقار، قانونی اور ذمہ دارانہ شہری عمل</text>
+</svg>
