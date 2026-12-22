@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="980" viewBox="0 0 1440 980" role="img" aria-labelledby="title desc">
+<title id="title">Modern ideologies comparison matrix</title>
+<desc id="desc">An Urdu-first visual matrix comparing capitalism, socialism, liberalism, nationalism, populism and identity politics by their central questions, possible contributions and risks. The graphic warns that each family contains different strands.</desc>
+<rect width="1440" height="980" fill="#f7f8fb"/>
+<text x="720" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-size="39" font-weight="700" fill="#182b43">جدید نظریات — تقابلی جائزہ</text>
+<text x="720" y="114" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#52647b">ہر نظریے کی مختلف صورتیں ہیں؛ یہ جدول تعارف ہے، مکمل تعریف نہیں۔</text>
+<rect x="65" y="158" width="1310" height="70" rx="16" fill="#172c46"/>
+<text x="1260" y="202" text-anchor="end" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">نظریہ</text>
+<text x="900" y="202" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">مرکزی سوال</text>
+<text x="505" y="202" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">ممکنہ خوبی</text>
+<text x="175" y="202" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">ممکنہ خطرہ</text>
+<g font-family="Arial,sans-serif" font-size="20" fill="#23364d">
+<rect x="65" y="242" width="1310" height="100" rx="14" fill="#eaf1f8"/>
+<text x="1260" y="285" text-anchor="end" font-weight="700">سرمایہ داری</text><text x="900" y="280" text-anchor="middle">ملکیت، بازار اور سرمایہ کاری</text><text x="505" y="280" text-anchor="middle">جدت اور مسابقت</text><text x="175" y="280" text-anchor="middle">استحصال اور اجارہ داری</text>
+<rect x="65" y="352" width="1310" height="100" rx="14" fill="#edf5ef"/>
+<text x="1260" y="395" text-anchor="end" font-weight="700">سوشلزم</text><text x="900" y="390" text-anchor="middle">اجتماعی ملکیت اور تقسیم</text><text x="505" y="390" text-anchor="middle">فلاح اور مزدوروں کے حقوق</text><text x="175" y="390" text-anchor="middle">ریاستی اختیار کا ارتکاز</text>
+<rect x="65" y="462" width="1310" height="100" rx="14" fill="#f7efe7"/>
+<text x="1260" y="505" text-anchor="end" font-weight="700">لبرلزم</text><text x="900" y="500" text-anchor="middle">آزادی، حقوق اور اقتدار کی حد</text><text x="505" y="500" text-anchor="middle">ضمیر اور قانونی تحفظ</text><text x="175" y="500" text-anchor="middle">فرد پر حد سے زیادہ زور</text>
+<rect x="65" y="572" width="1310" height="100" rx="14" fill="#f2edf7"/>
+<text x="1260" y="615" text-anchor="end" font-weight="700">قوم پرستی</text><text x="900" y="610" text-anchor="middle">قوم اور خود مختاری</text><text x="505" y="610" text-anchor="middle">ثقافت اور شہری یکجہتی</text><text x="175" y="610" text-anchor="middle">برتری اور اخراج</text>
+<rect x="65" y="682" width="1310" height="100" rx="14" fill="#f8f3e4"/>
+<text x="1260" y="725" text-anchor="end" font-weight="700">پاپولزم</text><text x="900" y="720" text-anchor="middle">عوام اور اشرافیہ کا دعویٰ</text><text x="505" y="720" text-anchor="middle">نظر انداز مسائل اٹھانا</text><text x="175" y="720" text-anchor="middle">اختلاف کو دشمنی بنانا</text>
+<rect x="65" y="792" width="1310" height="100" rx="14" fill="#f4ecec"/>
+<text x="1260" y="835" text-anchor="end" font-weight="700">شناختی سیاست</text><text x="900" y="830" text-anchor="middle">گروہی تجربہ اور نمائندگی</text><text x="505" y="830" text-anchor="middle">ناانصافی نمایاں کرنا</text><text x="175" y="830" text-anchor="middle">شناخت کو جامد کرنا</text>
+</g>
+<rect x="140" y="915" width="1160" height="48" rx="12" fill="#172c46"/>
+<text x="720" y="946" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fff">اگلا قدم: مخصوص صورت، ثبوت، نتائج اور اسلامی اصول کا جائزہ لیں۔</text>
+</svg>
