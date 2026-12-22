@@ -14,7 +14,7 @@ Both SVGs contain title/description metadata; structural XML checks are pending 
 
 ---
 
-### D06 — Chapter 05 initial Urdu-first working package — 22 December 2026
+### D06 — Chapter 04 initial Urdu-first working package — 22 December 2026
 
 **Environmental Responsibility (ماحولیاتی ذمہ داری)** now has an initial seven-file package committed on `main`: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, package README and pending-work checklist.
 
