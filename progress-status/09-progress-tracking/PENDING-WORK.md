@@ -2253,3 +2253,19 @@ Committed package under the proposed Volume II workspace:
 **Outstanding review work:** collate the selected editions/translations of Descartes, Kant, Nietzsche, Wittgenstein and the selected Muslim thinkers; verify the modern philosophy map's historical relationships; verify all 40 source-register entries; obtain qualified philosophy and contemporary Islamic-thought review; complete Urdu/English terminology, educational, editorial, safeguarding, accessibility and production review. D-03, D-04 and D-06 remain open; Volume II placement is provisional.
 
 **Next D03 phase:** evidence-based source collation and specialist review across all 17 draft packages. No additional chapter is authorised by this status update.
+
+
+## D04 — Chapter 10 initial working package — 22 December 2026
+
+**Religious Diversity and Disagreement — مذہبی تنوع اور اختلاف** is committed in Volume II.
+
+- [Learner manuscript](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/CHAPTER-10-RELIGIOUS-DIVERSITY-AND-DISAGREEMENT.md)
+- [Instructor answer key](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Plurality frame diagram](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/visuals/CHAPTER-10-PLURALITY-FRAME-DIAGRAM.svg)
+- [Verse evidence card](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/visuals/CHAPTER-10-VERSE-EVIDENCE-CARD.svg)
+- [Package README](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/CHAPTER-10-README.md)
+- [Pending-work checklist](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/pending-work/CHAPTER-10-PENDING-WORK.md)
+- [Volume II chapter index](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/README.md)
+
+**Current D04 baseline after Chapter 10:** 16/16 outlines audited; 10/16 learner working drafts; 10/16 instructor keys; 10/16 preliminary source registers; 20 original SVG working assets; 0 approved manuscripts. Volume I Chapters 01–09 and Volume II Chapter 10 are initial working packages. Chapters 11–16 remain outline-only. All source collation and review gates remain open.
