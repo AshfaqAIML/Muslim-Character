@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">ہم آہنگی کا اصول — Ibn Rushd's Harmony Principle</title>
+<desc id="desc">A non-depictive educational card explaining Ibn Rushd's conditional claim that genuine demonstration and true revelation cannot conflict, while warning that not every philosophical opinion is demonstration and interpretation is constrained.</desc>
+<rect width="1200" height="900" fill="#f7f5ef"/>
+<text x="600" y="75" text-anchor="middle" font-family="sans-serif" font-size="38" font-weight="bold" fill="#243447">حق، حق کے خلاف نہیں ہوتا</text>
+<text x="600" y="120" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#46566a">Ibn Rushd's Harmony Principle — a historical philosophical argument</text>
+<rect x="100" y="180" width="430" height="180" rx="20" fill="#e8edf2" stroke="#62758a" stroke-width="3"/>
+<text x="315" y="235" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#243447">حقیقی وحی</text>
+<text x="315" y="280" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#243447">True revelation</text>
+<text x="315" y="320" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#46566a">متن، سیاق اور معتبر فہم</text>
+<rect x="670" y="180" width="430" height="180" rx="20" fill="#e8edf2" stroke="#62758a" stroke-width="3"/>
+<text x="885" y="235" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#243447">صحیح برہان</text>
+<text x="885" y="280" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#243447">Genuine demonstration</text>
+<text x="885" y="320" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#46566a">ثابت مقدمات اور درست استدلال</text>
+<path d="M530 270 H670" stroke="#526d82" stroke-width="5" fill="none"/>
+<path d="M645 252 L670 270 L645 288" stroke="#526d82" stroke-width="5" fill="none"/>
+<text x="600" y="420" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="bold" fill="#243447">ابن رشد کے نزدیک حقیقی تضاد نہیں</text>
+<rect x="100" y="475" width="1000" height="170" rx="18" fill="#fff" stroke="#8a9aaa" stroke-width="2"/>
+<text x="140" y="520" font-family="sans-serif" font-size="24" font-weight="bold" fill="#243447">اگر ظاہری تعارض محسوس ہو تو:</text>
+<g font-family="sans-serif" font-size="20" fill="#243447">
+<text x="150" y="565">1. دلیل کے مقدمات اور نتیجے کو جانچیں۔</text>
+<text x="150" y="600">2. متن کا سیاق، زبان اور ممکنہ معنی دیکھیں۔</text>
+<text x="650" y="565">3. تاویل کے اصول اور اہلیت کا لحاظ رکھیں۔</text>
+<text x="650" y="600">4. اہلِ اختصاص سے رجوع کریں۔</text>
+</g>
+<rect x="100" y="690" width="1000" height="135" rx="18" fill="#f5ece5" stroke="#a37d62" stroke-width="2"/>
+<text x="140" y="735" font-family="sans-serif" font-size="24" font-weight="bold" fill="#563b2c">حدود / Caution</text>
+<text x="140" y="775" font-family="sans-serif" font-size="19" fill="#563b2c">ہر فلسفیانہ رائے برہان نہیں؛ یہ اصول من مانا مفہوم یا ہر فرد کو آزادانہ تاویل کا اختیار نہیں دیتا۔</text>
+</svg>
