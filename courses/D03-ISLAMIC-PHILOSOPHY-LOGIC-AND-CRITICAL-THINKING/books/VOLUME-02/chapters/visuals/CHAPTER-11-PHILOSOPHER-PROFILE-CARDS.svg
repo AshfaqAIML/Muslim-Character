@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900" role="img" aria-labelledby="title desc">
+<title id="title">Three philosopher profile cards</title><desc id="desc">Non-depictive educational comparison of al-Kindi, al-Farabi and Ibn Sina, showing approximate period, intellectual project, signature contribution and a critical question. All profiles are working drafts requiring specialist review.</desc>
+<rect width="1500" height="900" fill="#f5f2eb"/>
+<text x="750" y="78" text-anchor="middle" font-family="sans-serif" font-size="38" font-weight="700" fill="#202b38">تین فلسفی، تین علمی منصوبے</text>
+<text x="750" y="120" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#586474">Al-Kindi · Al-Farabi · Ibn Sina | ابتدائی تعلیمی خاکہ — نظرِ ثانی درکار</text>
+<g font-family="sans-serif">
+<rect x="70" y="180" width="420" height="600" rx="24" fill="#fff" stroke="#b9a98e" stroke-width="3"/>
+<rect x="70" y="180" width="420" height="105" rx="24" fill="#e9dfce"/>
+<text x="280" y="230" text-anchor="middle" font-size="34" font-weight="700" fill="#263647">الکندی</text>
+<text x="280" y="263" text-anchor="middle" font-size="21" fill="#435466">Al-Kindi · تقریباً 9ویں صدی</text>
+<text x="105" y="340" font-size="23" font-weight="700" fill="#263647">علمی منصوبہ</text>
+<text x="105" y="380" font-size="21" fill="#35465a">عربی زبان میں فلسفیانہ</text><text x="105" y="412" font-size="21" fill="#35465a">تصنیف اور فلسفیانہ الٰہیات</text>
+<text x="105" y="480" font-size="23" font-weight="700" fill="#263647">نمایاں خدمت</text>
+<text x="105" y="520" font-size="21" fill="#35465a">سابقہ علمی ورثے سے</text><text x="105" y="552" font-size="21" fill="#35465a">استفادہ اور تنقیدی جستجو</text>
+<text x="105" y="620" font-size="23" font-weight="700" fill="#263647">تنقیدی سوال</text>
+<text x="105" y="660" font-size="19" fill="#35465a">مشہور اصول کا اصل متن،</text><text x="105" y="690" font-size="19" fill="#35465a">ترجمہ اور سیاق کیا ہے؟</text>
+<text x="280" y="745" text-anchor="middle" font-size="16" fill="#8a4d36">سوانحی تاریخیں تقریبی</text>
+<rect x="540" y="180" width="420" height="600" rx="24" fill="#fff" stroke="#8ea5b5" stroke-width="3"/>
+<rect x="540" y="180" width="420" height="105" rx="24" fill="#dce8ec"/>
+<text x="750" y="230" text-anchor="middle" font-size="34" font-weight="700" fill="#263647">الفارابی</text>
+<text x="750" y="263" text-anchor="middle" font-size="21" fill="#435466">Al-Farabi · تقریباً 870–950/951ء</text>
+<text x="575" y="340" font-size="23" font-weight="700" fill="#263647">علمی منصوبہ</text>
+<text x="575" y="380" font-size="21" fill="#35465a">منطق، علوم کی درجہ بندی</text><text x="575" y="412" font-size="21" fill="#35465a">اور سیاسی فلسفہ</text>
+<text x="575" y="480" font-size="23" font-weight="700" fill="#263647">نمایاں خدمت</text>
+<text x="575" y="520" font-size="21" fill="#35465a">منطقی علوم کی تنظیم اور</text><text x="575" y="552" font-size="21" fill="#35465a">شہرِ فاضلہ کا تصور</text>
+<text x="575" y="620" font-size="23" font-weight="700" fill="#263647">تنقیدی سوال</text>
+<text x="575" y="660" font-size="19" fill="#35465a">فلسفیانہ مثالی شہر کو</text><text x="575" y="690" font-size="19" fill="#35465a">آج کے سیاسی نظام سے کیسے الگ رکھیں؟</text>
+<text x="750" y="745" text-anchor="middle" font-size="16" fill="#8a4d36">سوانحی تفصیلات میں اختلاف</text>
+<rect x="1010" y="180" width="420" height="600" rx="24" fill="#fff" stroke="#9da88e" stroke-width="3"/>
+<rect x="1010" y="180" width="420" height="105" rx="24" fill="#e4eadb"/>
+<text x="1220" y="230" text-anchor="middle" font-size="34" font-weight="700" fill="#263647">ابنِ سینا</text>
+<text x="1220" y="263" text-anchor="middle" font-size="21" fill="#435466">Ibn Sina · تقریباً 980–1037ء</text>
+<text x="1045" y="340" font-size="23" font-weight="700" fill="#263647">علمی منصوبہ</text>
+<text x="1045" y="380" font-size="21" fill="#35465a">فلسفہ، نفس، مابعد الطبیعیات</text><text x="1045" y="412" font-size="21" fill="#35465a">اور طب کا مربوط نظام</text>
+<text x="1045" y="480" font-size="23" font-weight="700" fill="#263647">نمایاں خدمت</text>
+<text x="1045" y="520" font-size="21" fill="#35465a">انسانِ معلّق، واجب الوجود،</text><text x="1045" y="552" font-size="21" fill="#35465a">اور قانون فی الطب</text>
+<text x="1045" y="620" font-size="23" font-weight="700" fill="#263647">تنقیدی سوال</text>
+<text x="1045" y="660" font-size="19" fill="#35465a">فکری تجربہ کیا دکھاتا ہے،</text><text x="1045" y="690" font-size="19" fill="#35465a">اور کیا ثابت نہیں کرتا؟</text>
+<text x="1220" y="745" text-anchor="middle" font-size="16" fill="#8a4d36">پیدائش کی تاریخ میں ماخذی فرق</text>
+</g>
+<text x="750" y="850" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#687482">یہ کارڈز علمی تعارف ہیں، تمام نظریات کی توثیق نہیں؛ ماخذی و تخصصی جانچ باقی ہے۔</text>
+</svg>
