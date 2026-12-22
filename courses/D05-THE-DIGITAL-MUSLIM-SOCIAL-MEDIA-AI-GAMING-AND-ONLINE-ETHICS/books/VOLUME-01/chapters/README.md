@@ -2,7 +2,7 @@
 
 **The Digital Muslim: Faith, Identity, Privacy and Responsibility in the Technology Age**
 
-**Status:** First-draft production underway. Chapters 01–03 initial packages committed; Chapters 04–15 remain outline-only. No chapter is approved.
+**Status:** First-draft production underway. Chapters 01–04 initial packages committed; Chapters 05–15 remain outline-only. No chapter is approved.
 
 ## Chapter 01 — Technology as a Human Tool
 
@@ -43,12 +43,25 @@
 
 **Production state:** Initial Urdu-first learner manuscript and six supporting files committed. The chapter covers posting etiquette, the attention economy and beneficial presence. Religious leads remain UNVERIFIED; source collation and review gates remain open.
 
+## Chapter 04 — Time, Attention and Digital Addiction
+
+- [Learner manuscript](CHAPTER-04-TIME-ATTENTION-AND-DIGITAL-ADDICTION.md)
+- [Teacher answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Attention audit sheet](visuals/CHAPTER-04-ATTENTION-AUDIT-SHEET.svg)
+- [Seven-day recovery plan template](visuals/CHAPTER-04-SEVEN-DAY-RECOVERY-PLAN.svg)
+- [Package README](CHAPTER-04-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-04-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-04-OUTLINE.md)
+
+**Production state:** Initial Urdu-first learner manuscript and six supporting files committed. The chapter covers attention, problematic use and a non-diagnostic seven-day recovery experiment. Religious leads remain UNVERIFIED; clinical, scholarly and other review gates remain open.
+
 ## Official chapter sequence
 
 1. Technology as a Human Tool — initial package committed; review pending.
 2. The Muslim and Digital Identity — initial package committed; review pending.
 3. Social Media and Public Behaviour — initial package committed; review pending.
-4. Time, Attention and Digital Addiction — outline only.
+4. Time, Attention and Digital Addiction — initial package committed; review pending.
 5. Online Speech, Backbiting and Defamation — outline only.
 6. Privacy, Personal Data and Consent — outline only.
 7. Cyberbullying and Digital Harm — outline only.
