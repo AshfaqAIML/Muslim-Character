@@ -1,37 +1,23 @@
+### D04 — Draft-first production authorised — 22 December 2026
 
-### D04 — Curriculum-owner decisions and correction sheet — 22 December 2026
+The curriculum owner has withdrawn the former D04 pre-drafting restrictions. **All 16 chapter drafts may now be created before the owner reviews the completed volumes and chapters.** The [D04 README](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/README.md), [course architecture](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/COURSE-ARCHITECTURE_v1.0.md), [consolidated chapter outline](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/chapters_outline.md), [decision and correction sheet](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/research-dossiers/D04-CURRICULUM-OWNER-DECISION-AND-CORRECTION-SHEET.md) and [16-outline audit](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/research-dossiers/D04-16-OUTLINE-AUDIT-AND-REVIEW-READINESS.md) have been updated to match.
 
-The formal [D04 Curriculum-Owner Decision and Correction Sheet](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/research-dossiers/D04-CURRICULUM-OWNER-DECISION-AND-CORRECTION-SHEET.md) has been prepared from the completed 16-outline audit. It is a decision instrument, **not an approval record**.
+**Working production sequence**
+1. Draft Chapters 01–09 under Volume I, then Chapters 10–16 under Volume II, in official catalogue order.
+2. Use the proposed 9+7 volume split and two-part grouping as working structures. D-03 and D-04 remain provisional until the owner reviews both completed volumes and all chapters.
+3. Create a complete package per chapter: Urdu-primary learner manuscript, separate instructor answer key, preliminary chapter-specific source register and planned visuals/README where applicable.
+4. Source leads may remain UNVERIFIED in drafts. Do not fabricate or present unchecked Qur'anic wording, Hadith text, grading, scholarly quotations or edition-specific references as verified. Use visible source-check notes where needed.
+5. Apply central safeguarding and age-appropriateness standards during drafting.
 
-Owner / reviewer actions required:
-1. Record the D-03 decision on the proposed 9+7 chapter-to-volume allocation.
-2. Record the separate D-04 decision on the proposed two-part grouping.
-3. Appoint qualified D-06 reviewers by discipline and record their competence, scope, findings and disposition. The course's stated Sunni Hanafi / Ahl-e-Sunnat orientation must be represented by competent reviewers; no reviewer may be assumed to cover every subject area.
-4. Decide the Chapter 01 Topic 03 correction. A suggested alternative appears in the sheet, clearly marked as not approved.
-5. Disposition the safeguarding, age-adaptation, source-edition, chapter-specific reference, assessment and cross-course-boundary corrections before commissioning.
-6. Do not begin Chapter 01 manuscript drafting until D04's required owner decisions and D-06 gate have documented dispositions.
+**Post-draft review sequence**
+- Curriculum owner reviews the completed volumes and all 16 chapters together, records D-03 and D-04 decisions, and resolves editorial corrections and course boundaries.
+- Qualified specialists complete D-06 review after the first-draft set and before a manuscript is labelled reviewed/approved or published.
+- Educational, editorial, source, Urdu/Arabic terminology, safeguarding and accessibility reviews remain required before release.
 
-No owner or scholar has been named as approving any of these items. All D04 manuscript and approval counts remain unchanged.
-
----
-
-### D04 — Pre-drafting readiness gate — 22 December 2026
-
-D04 — *Questions of Faith: Doubts, Atheism, Secularism and Modern Ideologies* — has a course architecture, two proposed volume specifications and 16 individual chapter outlines. No learner manuscripts, instructor keys, source registers or educational visuals have been commissioned or committed.
-
-**Blocking decisions and work**
-1. **D-06 specialist review:** obtain qualified Aqeedah, theology and philosophy-of-religion review of the blueprint before manuscript writing. Record reviewer competence, scope, findings and disposition; repository presence or AI review is not scholarly approval.
-2. **D-03:** curriculum owner must approve, revise or reject the proposed chapter-to-volume allocation (9 chapters in Volume I; 7 in Volume II).
-3. **D-04:** curriculum owner must approve, revise or reject the proposed two-part grouping.
-4. Lock the selected printed Mushaf, Urdu translation, tafsir and Hadith editions/numbering before any quotation is selected.
-5. **Completed 22 December 2026:** full 16-outline repository audit committed at courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/research-dossiers/D04-16-OUTLINE-AUDIT-AND-REVIEW-READINESS.md. All 16 files exist and metadata/numbering/TOC mapping passes. Findings: Chapter 01 duplicate Topic 02/03; all outlines repeat course-level source placeholders and generic assessment text; all 16 omit a dedicated safeguarding section; chapter/course overlaps need boundary updates.
-6. Complete pastoral-care, educational, Urdu/Arabic terminology, editorial, safeguarding and accessibility planning.
-
-**Full audit disposition:** Chapter 01's Topic 02/03 duplication remains open for an authorised editorial/owner decision. No title or numbering changes are authorised. The full report records chapter-specific boundary, source, assessment and safeguarding actions. The earlier preliminary note about Volume I punctuation has been removed: the full comparison found the official chapter-title sequence consistent with the catalogue and volume tables.
-
-**Production hold:** do not draft Chapter 01 until the D-06 gate and required curriculum-owner decisions have documented dispositions. After clearance, work one complete chapter package at a time in official syllabus order. All future source leads begin as UNVERIFIED; no source is verified by search snippets or AI-generated citations.
+**Current baseline at authorisation:** 16/16 outlines audited; 0/16 learner drafts; 0/16 instructor keys; 0/16 chapter source registers; 0 approved manuscripts. Chapter 01's duplicate Topic 02/03, repeated generic source/assessment blocks, safeguarding omissions in the outline files, and cross-course/chapter overlap findings remain visible corrections—not drafting holds.
 
 ---
+
 ### D03 — Chapter 09 initial Urdu-first package — 22 December 2026
 
 **Ethics and Moral Responsibility — اخلاق اور اخلاقی ذمہ داری** has an initial four-file Urdu-first working package committed on main.
