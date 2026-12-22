@@ -58,7 +58,7 @@
 | Prerequisites | A01, A02 and D01 |
 | Primary discipline | Aqeedah, apologetics and comparative intellectual inquiry |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Draft-first production underway — Chapters 01–03 initial learner working drafts and packages created; 3/16 manuscripts; review pending |
+| Current production state | Draft-first production underway — Chapters 01–04 initial learner working drafts and packages created; 4/16 manuscripts; review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -425,7 +425,7 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 - Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
 - Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-primary learner working draft and package created — review pending.
 
 **Educational purpose**
 
@@ -493,11 +493,13 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (two working assets committed for this chapter; rendering/accessibility review remains pending).
 - Cross-references to preserve: D03 (Doubt and philosophy).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — initial working draft created and GitHub read-back verified; source collation — preliminary register created, full literature collation incomplete; scholarly review — Not started; scientific/cosmology review — Not started; educational/safeguarding and editorial/Urdu-Arabic review — Not started; publication — Not started.
 
 ---
+
+**Draft treatment note for whole-course review:** the learner manuscript distinguishes observational cosmology from philosophical/theological inference; does not present the Big Bang as an ordinary explosion or as proof of creation from absolute nothing; distinguishes the CMB from the Big Bang instant; qualifies inflation, dark-sector physics, Hubble tension and DESI findings; and avoids unsupported fine-tuning probabilities. No Qur'anic or Hadith text is quoted. Scientific and religious interpretations remain subject to specialist verification.
 
 ### Chapter 05 — The Problem of Evil and Suffering
 
@@ -1677,7 +1679,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The contemporary academic works on atheism, secularism and philosophy of religion named in the catalogue are not yet assembled. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state at this document update: first-draft production is authorised; Chapters 01–03 have initial learner working drafts and packages, with 3/16 learner manuscripts present. Chapters 04–16 remain outline-only. The owner reviews both completed volumes and all chapters after the first-draft set; specialist and release reviews follow. No scholarly approval or publication status is implied by the draft.
+Current production state at this document update: first-draft production is authorised; Chapters 01–04 have initial learner working drafts and packages, with 4/16 learner manuscripts present. Chapters 05–16 remain outline-only. The owner reviews both completed volumes and all chapters after the first-draft set; specialist and release reviews follow. No scholarly approval or publication status is implied by the draft.
 
 ---
 
