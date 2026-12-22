@@ -69,13 +69,26 @@
 
 **Production state:** Initial Urdu-primary learner manuscript and six supporting files committed. The chapter fairly presents capitalism, socialism, liberalism, nationalism, populism and identity politics; recognises legitimate concerns while examining possible excesses; sketches Islamic economic and political principles; and gives a self-audit against ideological capture. It does not endorse a party or equate Islam with a modern “-ism”. All source leads remain UNVERIFIED and qualified review is open.
 
+## Chapter 15 — How to Discuss Difficult Questions Respectfully
+
+- [Learner manuscript](CHAPTER-15-HOW-TO-DISCUSS-DIFFICULT-QUESTIONS-RESPECTFULLY.md)
+- [Instructor answer key and dialogue rubric](answer-keys/CHAPTER-15-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-15-SOURCE-REGISTER.md)
+- [Dialogue method flow](visuals/CHAPTER-15-DIALOGUE-METHOD-FLOW.svg)
+- [Conversation pause and exit guide](visuals/CHAPTER-15-CONVERSATION-PAUSE-AND-EXIT-GUIDE.svg)
+- [Package README](CHAPTER-15-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-15-PENDING-WORK.md)
+- [Controlling detailed outline](../chapter-outlines/CHAPTER-15-OUTLINE.md)
+
+**Production state:** Initial Urdu-primary learner draft and six supporting package files committed. The manuscript teaches the Qur'anic discussion-method study references, patient and non-coercive conversation, steelmanning, clarifying questions, active listening, disagreement mapping, graceful concessions, a fictional dialogue, online privacy and safe exit/referral. All source leads remain UNVERIFIED. Qualified religious, academic, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open.
+
 ## Remaining Volume II sequence
 
 | Chapter | Official title | Current state |
 |---:|---|---|
 | 13 | Freedom, Morality and Human Responsibility | Initial working package committed; review pending |
 | 14 | Islam and Modern Ideologies | Initial working package committed; review pending |
-| 15 | How to Discuss Difficult Questions Respectfully | Detailed outline complete; manuscript package pending |
+| 15 | How to Discuss Difficult Questions Respectfully | Initial working package committed; review pending |
 | 16 | Intellectual Humility and Lifelong Learning | Detailed outline complete; manuscript package pending |
 
 Continue in official catalogue order. Do not mark a draft as verified, reviewed, approved or published without the corresponding evidence and decision record.
