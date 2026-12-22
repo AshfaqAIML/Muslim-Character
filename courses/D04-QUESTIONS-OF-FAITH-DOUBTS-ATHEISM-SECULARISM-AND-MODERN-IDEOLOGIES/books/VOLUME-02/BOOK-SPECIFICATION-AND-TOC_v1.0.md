@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial first-draft production underway.** Chapters 10–11 have initial Urdu-primary learner manuscripts, separate instructor keys, preliminary source registers, two SVG working visuals each, package READMEs and pending-work checklists. Chapters 12–16 remain outline-only. No manuscript in this volume has received scholarly, educational, safeguarding, editorial or publication approval.
+**Status: Initial first-draft production underway.** Chapters 10–12 have initial Urdu-primary learner manuscripts, separate instructor keys, preliminary source registers, two SVG working visuals each, package READMEs and pending-work checklists. Chapters 13–16 now have detailed working outlines; their manuscripts remain pending. No manuscript in this volume has received scholarly, educational, safeguarding, editorial or publication approval.
 
 ## Book Identity
 
@@ -15,12 +15,12 @@
 
 ## Current drafting status
 
-- Initial chapter packages: **2/7** (Chapters 10–11).
-- Learner working manuscripts: 2/7.
-- Instructor answer keys: 2/7.
-- Preliminary source registers: 2/7.
-- Original SVG working visuals: 4.
-- Chapters 12–16 remain outline-only.
+- Initial chapter packages: **3/7** (Chapters 10–12).
+- Learner working manuscripts: 3/7.
+- Instructor answer keys: 3/7.
+- Preliminary source registers: 3/7.
+- Original SVG working visuals: 6.
+- Chapters 13–16 have detailed outlines; their manuscript packages remain pending.
 - Approved manuscripts: 0/7.
 
 See the [Volume II chapter index](chapters/README.md) for the package and production state.
@@ -61,6 +61,12 @@ Identify philosophical assumptions behind common objections; formulate reasoned 
    - [Package README](chapters/CHAPTER-11-README.md)
    - [Pending-work checklist](chapters/pending-work/CHAPTER-11-PENDING-WORK.md)
 3. [Secularism and Its Different Meanings.](chapter-outlines/CHAPTER-12-OUTLINE.md)
+   - [Learner working draft](chapters/CHAPTER-12-SECULARISM-AND-ITS-DIFFERENT-MEANINGS.md)
+   - [Instructor answer key](chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+   - [Preliminary source register](chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+   - [Visual resources and package links](chapters/README.md)
+   - [Package README](chapters/CHAPTER-12-README.md)
+   - [Pending-work checklist](chapters/pending-work/CHAPTER-12-PENDING-WORK.md)
 4. [Freedom, Morality and Human Responsibility.](chapter-outlines/CHAPTER-13-OUTLINE.md)
 5. [Islam and Modern Ideologies.](chapter-outlines/CHAPTER-14-OUTLINE.md)
 6. [How to Discuss Difficult Questions Respectfully.](chapter-outlines/CHAPTER-15-OUTLINE.md)
