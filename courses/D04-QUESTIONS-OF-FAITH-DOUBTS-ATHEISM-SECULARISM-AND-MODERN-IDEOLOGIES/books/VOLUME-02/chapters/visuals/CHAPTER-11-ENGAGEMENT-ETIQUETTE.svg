@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">احترام کے ساتھ مکالمہ — Respectful Engagement Etiquette</title>
+<desc id="desc">A seven-step non-depictive etiquette guide: listen, clarify, restate fairly, focus on one claim, use sources, admit uncertainty, and respect the other person's choice to end the discussion.</desc>
+<rect width="1200" height="800" fill="#f7f4ed"/>
+<text x="600" y="62" font-family="Noto Sans Arabic, sans-serif" font-size="36" text-anchor="middle" fill="#193a35">احترام کے ساتھ مکالمہ</text>
+<text x="600" y="104" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#52645c">Seven practical habits for a fair conversation</text>
+<g font-family="Arial, sans-serif">
+<rect x="105" y="145" width="990" height="72" rx="13" fill="#e3ece6" stroke="#8da698" stroke-width="2"/>
+<text x="145" y="190" font-size="24" font-weight="bold" fill="#183b35">1. Listen — let the other person finish.</text>
+<rect x="105" y="235" width="990" height="72" rx="13" fill="#ffffff" stroke="#8da698" stroke-width="2"/>
+<text x="145" y="280" font-size="24" font-weight="bold" fill="#183b35">2. Clarify — ask what key terms mean.</text>
+<rect x="105" y="325" width="990" height="72" rx="13" fill="#e3ece6" stroke="#8da698" stroke-width="2"/>
+<text x="145" y="370" font-size="24" font-weight="bold" fill="#183b35">3. Restate fairly — check that you understood.</text>
+<rect x="105" y="415" width="990" height="72" rx="13" fill="#ffffff" stroke="#8da698" stroke-width="2"/>
+<text x="145" y="460" font-size="24" font-weight="bold" fill="#183b35">4. Focus — discuss one claim at a time.</text>
+<rect x="105" y="505" width="990" height="72" rx="13" fill="#e3ece6" stroke="#8da698" stroke-width="2"/>
+<text x="145" y="550" font-size="24" font-weight="bold" fill="#183b35">5. Use sources — do not invent quotations.</text>
+<rect x="105" y="595" width="990" height="72" rx="13" fill="#ffffff" stroke="#8da698" stroke-width="2"/>
+<text x="145" y="640" font-size="24" font-weight="bold" fill="#183b35">6. Admit uncertainty — say what you do not know.</text>
+<rect x="105" y="685" width="990" height="72" rx="13" fill="#e3ece6" stroke="#8da698" stroke-width="2"/>
+<text x="145" y="730" font-size="24" font-weight="bold" fill="#183b35">7. Respect boundaries — let the conversation end.</text>
+</g>
+</svg>
