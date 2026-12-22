@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1160" viewBox="0 0 1600 1160" role="img" aria-labelledby="title desc">
+<title id="title">پانچ کتابوں کا مطالعہ منصوبہ — Five-Work Reading Plan</title>
+<desc id="desc">An Urdu-first reusable five-book reading plan template listing Descartes, Nietzsche, Wittgenstein, Iqbal and Nasr as a suggested spectrum. Each row has a purpose and space for edition, reading target, key terms, argument notes and next action. The selection is a suggested path, not an exhaustive canon.</desc>
+<rect width="1600" height="1160" rx="34" fill="#f4f5f6"/>
+<rect x="34" y="34" width="1532" height="1092" rx="28" fill="#fff" stroke="#2d4054" stroke-width="3"/>
+<text x="800" y="102" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="42" font-weight="700" fill="#1e3146" direction="rtl">پانچ کتابوں کا مطالعہ منصوبہ</text>
+<text x="800" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#596c7e">Five-Work Reading Plan · A suggested route across different approaches</text>
+<rect x="90" y="178" width="1420" height="70" rx="16" fill="#edf1f4" stroke="#bcc6cf" stroke-width="2"/>
+<text x="800" y="221" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="23" font-weight="700" fill="#283d51" direction="rtl">مقصد: ہر کتاب کے سوال، دلیل، سیاق اور اگلے قدم کو واضح کرنا</text>
+<g font-family="Arial, sans-serif" font-size="17" fill="#53677a" text-anchor="middle">
+<text x="200" y="289">No.</text><text x="505" y="289">Author / Work</text><text x="930" y="289">Why read it?</text><text x="1320" y="289">Progress</text>
+</g>
+<g stroke="#c0c9d1" stroke-width="2">
+<rect x="90" y="308" width="1420" height="128" rx="16" fill="#f7f9fb"/>
+<rect x="90" y="451" width="1420" height="128" rx="16" fill="#fbf8f3"/>
+<rect x="90" y="594" width="1420" height="128" rx="16" fill="#f4f8f4"/>
+<rect x="90" y="737" width="1420" height="128" rx="16" fill="#f7f4f8"/>
+<rect x="90" y="880" width="1420" height="128" rx="16" fill="#f8f5ef"/>
+</g>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" fill="#263b50">
+<text x="200" y="370" text-anchor="middle" font-size="31" font-weight="700">1</text>
+<text x="505" y="352" text-anchor="middle" font-size="24" font-weight="700" direction="rtl">ڈیکارٹ — تأملات</text><text x="505" y="389" text-anchor="middle" font-family="Arial" font-size="17" fill="#5b6f81">Meditations on First Philosophy</text>
+<text x="930" y="352" text-anchor="middle" font-size="21" direction="rtl">یقین اور علمیات کی بنیاد</text><text x="930" y="389" text-anchor="middle" font-family="Arial" font-size="17" fill="#5b6f81">Epistemological foundations</text>
+<text x="1320" y="357" text-anchor="middle" font-size="20" direction="rtl">ایڈیشن: __________</text><text x="1320" y="394" text-anchor="middle" font-size="20" direction="rtl">آغاز: __________</text>
+<text x="200" y="513" text-anchor="middle" font-size="31" font-weight="700">2</text>
+<text x="505" y="495" text-anchor="middle" font-size="24" font-weight="700" direction="rtl">نطشے — اخلاق کا نسب نامہ</text><text x="505" y="532" text-anchor="middle" font-family="Arial" font-size="17" fill="#5b6f81">On the Genealogy of Morality</text>
+<text x="930" y="495" text-anchor="middle" font-size="21" direction="rtl">اقدار کی تاریخی تنقید</text><text x="930" y="532" text-anchor="middle" font-family="Arial" font-size="17" fill="#5b6f81">Genealogy · Moral critique</text>
+<text x="1320" y="500" text-anchor="middle" font-size="20" direction="rtl">ایڈیشن: __________</text><text x="1320" y="537" text-anchor="middle" font-size="20" direction="rtl">آغاز: __________</text>
+<text x="200" y="656" text-anchor="middle" font-size="31" font-weight="700">3</text>
+<text x="505" y="638" text-anchor="middle" font-size="24" font-weight="700" direction="rtl">وٹگنسٹائن — فلسفیانہ تحقیقات</text><text x="505" y="675" text-anchor="middle" font-family="Arial" font-size="17" fill="#5b6f81">Philosophical Investigations</text>
+<text x="930" y="638" text-anchor="middle" font-size="21" direction="rtl">زبان اور معنی کا مطالعہ</text><text x="930" y="675" text-anchor="middle" font-family="Arial" font-size="17" fill="#5b6f81">Language · Use · Meaning</text>
+<text x="1320" y="643" text-anchor="middle" font-size="20" direction="rtl">ایڈیشن: __________</text><text x="1320" y="680" text-anchor="middle" font-size="20" direction="rtl">آغاز: __________</text>
+<text x="200" y="799" text-anchor="middle" font-size="31" font-weight="700">4</text>
+<text x="505" y="781" text-anchor="middle" font-size="24" font-weight="700" direction="rtl">اقبال — تشکیلِ نؤ فکرِ دینی</text><text x="505" y="818" text-anchor="middle" font-family="Arial" font-size="17" fill="#5b6f81">The Reconstruction of Religious Thought in Islam</text>
+<text x="930" y="781" text-anchor="middle" font-size="21" direction="rtl">مذہبی تجربہ، خودی اور اجتہاد</text><text x="930" y="818" text-anchor="middle" font-family="Arial" font-size="17" fill="#5b6f81">Religious experience · Ijtihad</text>
+<text x="1320" y="786" text-anchor="middle" font-size="20" direction="rtl">ایڈیشن: __________</text><text x="1320" y="823" text-anchor="middle" font-size="20" direction="rtl">آغاز: __________</text>
+<text x="200" y="942" text-anchor="middle" font-size="31" font-weight="700">5</text>
+<text x="505" y="924" text-anchor="middle" font-size="24" font-weight="700" direction="rtl">نصر — علم اور مقدس</text><text x="505" y="961" text-anchor="middle" font-family="Arial" font-size="17" fill="#5b6f81">Knowledge and the Sacred</text>
+<text x="930" y="924" text-anchor="middle" font-size="21" direction="rtl">روایت پسند فلسفہ اور جدیدیت</text><text x="930" y="961" text-anchor="middle" font-family="Arial" font-size="17" fill="#5b6f81">Traditionalist philosophy</text>
+<text x="1320" y="929" text-anchor="middle" font-size="20" direction="rtl">ایڈیشن: __________</text><text x="1320" y="966" text-anchor="middle" font-size="20" direction="rtl">آغاز: __________</text>
+</g>
+<rect x="90" y="1030" width="1420" height="64" rx="16" fill="#243e58"/>
+<text x="800" y="1071" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="22" font-weight="700" fill="#fff" direction="rtl">پہلا قدم: ڈیکارٹ کا پہلا تأمل پڑھیں، تین شکوک نوٹ کریں، اور دو سوال لکھیں۔</text>
+</svg>
