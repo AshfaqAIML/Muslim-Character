@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">جینیات کا اخلاقی نقشہ — Genetics Ethics Map</title>
+<desc id="desc">اردو تعلیمی خاکہ جو جینیاتی جانچ، ڈیٹا کی رازداری، علاجی جین ایڈیٹنگ، وراثتی ترمیم، enhancement اور انسانی وقار کے سوالات کو الگ مرحلوں میں دکھاتا ہے۔</desc>
+<rect width="1200" height="900" fill="#f4f7f9"/>
+<rect x="48" y="36" width="1104" height="104" rx="20" fill="#20334a"/>
+<text x="600" y="80" text-anchor="middle" font-size="34" font-family="Noto Naskh Arabic, serif" fill="#ffffff" direction="rtl">جینیات کا اخلاقی نقشہ</text>
+<text x="600" y="112" text-anchor="middle" font-size="18" font-family="Arial, sans-serif" fill="#dbe6f0">From testing to editing — keep the questions distinct</text>
+
+<rect x="385" y="170" width="430" height="82" rx="16" fill="#dceaf4" stroke="#527b9b" stroke-width="2"/>
+<text x="600" y="204" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#1e405b" direction="rtl">جینیاتی علم اور جانچ</text>
+<text x="600" y="232" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#1e405b">Genetic knowledge and testing</text>
+
+<path d="M600 252 V284 M210 284 H990 M210 284 V310 M600 284 V310 M990 284 V310" fill="none" stroke="#70879a" stroke-width="3"/>
+<rect x="55" y="310" width="310" height="146" rx="16" fill="#e4f2e8" stroke="#578364" stroke-width="2"/>
+<text x="210" y="346" text-anchor="middle" font-size="23" font-family="Noto Naskh Arabic, serif" fill="#245b36" direction="rtl">طبی فائدہ</text>
+<text x="210" y="374" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#245b36">Diagnosis · prevention · care</text>
+<text x="210" y="410" text-anchor="middle" font-size="17" font-family="Noto Naskh Arabic, serif" fill="#245b36" direction="rtl">مرض کی شناخت اور علاج</text>
+<text x="210" y="436" text-anchor="middle" font-size="17" font-family="Noto Naskh Arabic, serif" fill="#245b36" direction="rtl">نتیجے کی حدود سمجھنا</text>
+
+<rect x="445" y="310" width="310" height="146" rx="16" fill="#fff0dc" stroke="#a8773e" stroke-width="2"/>
+<text x="600" y="346" text-anchor="middle" font-size="23" font-family="Noto Naskh Arabic, serif" fill="#74481d" direction="rtl">نجی معلومات</text>
+<text x="600" y="374" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#74481d">Privacy · consent · counselling</text>
+<text x="600" y="410" text-anchor="middle" font-size="17" font-family="Noto Naskh Arabic, serif" fill="#74481d" direction="rtl">خاندان پر ممکنہ اثر</text>
+<text x="600" y="436" text-anchor="middle" font-size="17" font-family="Noto Naskh Arabic, serif" fill="#74481d" direction="rtl">امتیاز سے تحفظ</text>
+
+<rect x="835" y="310" width="310" height="146" rx="16" fill="#f2eafa" stroke="#8265a0" stroke-width="2"/>
+<text x="990" y="346" text-anchor="middle" font-size="23" font-family="Noto Naskh Arabic, serif" fill="#553b70" direction="rtl">سماجی اثر</text>
+<text x="990" y="374" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#553b70">Equity · disability dignity</text>
+<text x="990" y="410" text-anchor="middle" font-size="17" font-family="Noto Naskh Arabic, serif" fill="#553b70" direction="rtl">بدنامی اور درجہ بندی سے بچاؤ</text>
+<text x="990" y="436" text-anchor="middle" font-size="17" font-family="Noto Naskh Arabic, serif" fill="#553b70" direction="rtl">انسانی قدر برقرار</text>
+
+<path d="M210 456 V490 H600 M600 456 V490 M990 456 V490 H600 V520" fill="none" stroke="#70879a" stroke-width="3"/>
+<rect x="105" y="520" width="990" height="174" rx="18" fill="#ffffff" stroke="#7b8b99" stroke-width="2"/>
+<text x="600" y="558" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#20334a" direction="rtl">جین ایڈیٹنگ کی تین الگ صورتیں</text>
+<rect x="145" y="580" width="280" height="86" rx="12" fill="#e7f1ed"/>
+<text x="285" y="615" text-anchor="middle" font-size="20" font-family="Noto Naskh Arabic, serif" fill="#255545" direction="rtl">Somatic</text>
+<text x="285" y="646" text-anchor="middle" font-size="16" font-family="Noto Naskh Arabic, serif" fill="#255545" direction="rtl">عموماً غیر وراثتی</text>
+<rect x="460" y="580" width="280" height="86" rx="12" fill="#fff0dc"/>
+<text x="600" y="615" text-anchor="middle" font-size="20" font-family="Noto Naskh Arabic, serif" fill="#74481d" direction="rtl">Germline research</text>
+<text x="600" y="646" text-anchor="middle" font-size="16" font-family="Noto Naskh Arabic, serif" fill="#74481d" direction="rtl">تولیدی خلیات کا مطالعہ</text>
+<rect x="775" y="580" width="280" height="86" rx="12" fill="#f4e8ea"/>
+<text x="915" y="615" text-anchor="middle" font-size="20" font-family="Noto Naskh Arabic, serif" fill="#733f4b" direction="rtl">Heritable</text>
+<text x="915" y="646" text-anchor="middle" font-size="16" font-family="Noto Naskh Arabic, serif" fill="#733f4b" direction="rtl">آئندہ نسل تک اثر</text>
+
+<path d="M600 694 V728" stroke="#70879a" stroke-width="3"/>
+<rect x="145" y="728" width="910" height="104" rx="18" fill="#20334a"/>
+<text x="600" y="769" text-anchor="middle" font-size="24" font-family="Noto Naskh Arabic, serif" fill="#ffffff" direction="rtl">ہر عمل: مقصد، ثبوت، خطرہ، رضامندی، قانون اور فقہ</text>
+<text x="600" y="801" text-anchor="middle" font-size="17" font-family="Arial, sans-serif" fill="#dbe6f0">No single genetic test or editing method answers every ethical question.</text>
+<text x="600" y="872" text-anchor="middle" font-size="16" font-family="Noto Naskh Arabic, serif" fill="#42576c" direction="rtl">تعلیمی خاکہ — طبی تشخیص یا شرعی فتویٰ نہیں</text>
+</svg>
