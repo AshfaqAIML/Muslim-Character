@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Partial editorial working drafts.** Chapters 01–06 have unreviewed learner manuscripts in the proposed Volume I workspace. Each has a preliminary source register and instructor answer key. Chapters 02–05 each have two original SVG visuals. Chapter 06's two proposed visuals are deferred until its selected proof, terminology and theological framing receive specialist approval. Chapters 07–09 remain authorised for sequential drafting. Nothing in this volume has been reviewed or approved by qualified scholars; religious quotations remain unverified until checked against selected editions.
+**Status: Partial editorial working drafts.** Chapters 01–07 have unreviewed learner manuscripts in the proposed Volume I workspace. Each has a preliminary source register and instructor answer key. Chapters 02–05 each have two original SVG visuals. Chapter 06's two proposed visuals remain deferred pending specialist approval; Chapter 07's two visuals remain deferred under its research dossier until positions, terms and examples are approved. Chapters 08–09 remain authorised for sequential drafting. Nothing in this volume has been reviewed or approved by qualified scholars; religious quotations remain unverified until checked against selected editions.
 
 ## Book Identity
 
@@ -87,4 +87,14 @@ The chapter-to-volume allocation above remains a **provisional editorial proposa
 - Instructor answer keys: **6**.
 - Educational SVG assets: **8**, all currently assigned to Chapters 02–05.
 - Chapter 06's two planned visuals remain deferred pending specialist decisions; this is an intentional research-dossier restriction.
+- Manuscripts remain unreviewed working drafts. The volume allocation itself remains provisional under D-03.
+
+
+## Production snapshot — 22 December 2026
+
+- Learner manuscripts prepared: **7/9 chapters allocated provisionally to this volume** (Chapters 01–07).
+- Preliminary source registers: **7**.
+- Instructor answer keys: **7**.
+- Educational SVG assets: **8**, all currently assigned to Chapters 02–05.
+- Chapter 06 and Chapter 07 visual resources are deferred under their respective research dossiers.
 - Manuscripts remain unreviewed working drafts. The volume allocation itself remains provisional under D-03.
