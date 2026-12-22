@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 1
 - **Target Learner:** 15–25; adult edition
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first seven-file working package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-first seven-file working package committed on 23 December 2026; review pending.** This is a working draft, not approved teaching material. Religious quotations may be added only after source verification and human review.
 
 ## Chapter Purpose
 
@@ -89,8 +89,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial Urdu-first draft committed; review pending
+- Source collation: Preliminary source register committed; source verification open
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
