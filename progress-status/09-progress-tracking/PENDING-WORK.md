@@ -2127,3 +2127,23 @@ Pre-drafting research and review dossiers are present for Chapters 01–14. Chap
 - Any additional outline duplication or ambiguity found during later chapter work must be logged and handled without silently changing the approved chapter purpose, title or scope.
 
 **Current production status:** Chapter 02 package committed; **2/17** learner working drafts. Next: Chapter 03. No scholarly, educational, doctrinal or publication approval is implied.
+
+
+---
+
+## D03 — Chapter 11 completed as an initial working package (22 December 2026)
+
+**Chapter 11 — Al-Kindi, Al-Farabi and Ibn Sina — الکندی، الفارابی اور ابنِ سینا**
+
+Committed package under the proposed Volume II workspace:
+- Learner manuscript: `courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-02/chapters/CHAPTER-11-AL-KINDI-AL-FARABI-AND-IBN-SINA.md`
+- Instructor answer key: `.../chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md`
+- Preliminary source register: `.../chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md`
+- Package README: `.../chapters/CHAPTER-11-README.md`
+- Two SVG working visuals: philosopher profile cards and falsafa timeline under `.../chapters/visuals/`.
+
+**Progress:** D03 learner working drafts 11/17; 6 remain. Preliminary source registers 11; instructor answer keys 11; educational SVGs 10 (Chapters 02–05 and 11). Approved manuscripts 0.
+
+**Unresolved:** all 32 classical/secondary register entries and 7 web research leads remain UNVERIFIED. No printed primary editions have been collated. No Qur'anic or Hadith wording is quoted. The two visuals are working drafts pending historical, philosophical and accessibility review. Specialist assignments, Urdu/Arabic proofreading, educational/editorial/safeguarding reviews and publication clearance remain open. D-03, D-04 and D-06 remain open. The proposed Volume II location is provisional.
+
+**Next:** Chapter 12 — Al-Ghazali and the Critique of the Philosophers. Re-read its exact outline and research dossier; maintain the Chapter 11 boundary by reserving detailed *Tahafut al-falasifa* analysis for Chapter 12.
