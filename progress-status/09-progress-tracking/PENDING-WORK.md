@@ -1,3 +1,17 @@
+## D06 Chapter 10 — Genetics and Emerging Biotechnology
+
+Initial Urdu-first seven-file working package committed on 22 December 2026. The package links are in the D06 Volume I chapter index.
+
+- [ ] Obtain qualified Barelvi Hanafi / Ahl-e-Sunnat review of genetic testing, somatic therapy, germline editing, enhancement, fitrah and disability dignity.
+- [ ] Complete exact Qur'an, Hadith and classical-source collation; the religious leads remain UNVERIFIED.
+- [ ] Obtain clinical genetics and gene-therapy review of risk, counselling, genomic uncertainty, CRISPR, somatic/germline distinction and current clinical status.
+- [ ] Obtain Indian legal review of PCPNDT application and current UT implementation, ICMR/DBT/CDSCO pathways and phased DPDP Act/Rules commencement.
+- [ ] Recheck WHO guidance, ICMR guidelines and clinical trial approvals at publication.
+- [ ] Finish Urdu/Arabic, educational, disability-inclusion, safeguarding, accessibility, SVG rendering, editorial and publication reviews.
+- [ ] Read back all seven chapter files and updated integration records from `main`.
+
+**D06 first-draft coverage after Chapter 10:** 10/15 learner manuscripts, 10/15 instructor keys, 10/15 preliminary source registers, 20 SVG working visuals; 0 approved manuscripts.
+
 ## D06 Chapter 09 — Organ Donation and Transplantation
 
 Initial Urdu-first seven-file working package committed on 22 December 2026. The package links are in the D06 Volume I chapter index.
