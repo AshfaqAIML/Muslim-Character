@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">سائبر بُلنگ کے جواب کے چار قدم — Four Steps to Respond</title>
+  <desc id="desc">A bilingual educational response card showing: safely save relevant evidence, block or mute, report through platform or school, and tell a trusted person. It includes a warning not to copy or share sexual imagery involving children.</desc>
+  <rect width="1200" height="900" rx="28" fill="#f4f7fa"/>
+  <rect x="36" y="36" width="1128" height="828" rx="24" fill="#ffffff" stroke="#cfdae5" stroke-width="3"/>
+  <text x="600" y="104" text-anchor="middle" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="48" font-weight="700" fill="#18324b">سائبر بُلنگ کے جواب کے چار قدم</text>
+  <text x="600" y="149" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#52677d">SAVE SAFELY · BLOCK · REPORT · TELL</text>
+  <g font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" text-anchor="middle">
+    <g transform="translate(80 205)">
+      <rect width="500" height="210" rx="22" fill="#edf4ff" stroke="#8eafd6" stroke-width="3"/>
+      <circle cx="250" cy="52" r="30" fill="#315f91"/>
+      <path d="M235 44h30v25h-30zM240 38h20" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+      <text x="250" y="116" font-size="36" font-weight="700" fill="#193b5c">محفوظ ثبوت</text>
+      <text x="250" y="155" font-family="Arial, sans-serif" font-size="24" fill="#385b7e">Save relevant evidence safely</text>
+      <text x="250" y="187" font-size="18" fill="#52677d">ضروری ہو تو؛ آگے نہ پھیلائیں</text>
+    </g>
+    <g transform="translate(620 205)">
+      <rect width="500" height="210" rx="22" fill="#eef8f3" stroke="#8ebba3" stroke-width="3"/>
+      <circle cx="250" cy="52" r="30" fill="#34785a"/>
+      <path d="M239 40v24M261 40v24M239 52h22" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      <text x="250" y="116" font-size="36" font-weight="700" fill="#174a35">بلاک یا میوٹ</text>
+      <text x="250" y="155" font-family="Arial, sans-serif" font-size="24" fill="#3f6954">Block or mute</text>
+      <text x="250" y="187" font-size="18" fill="#52677d">جہاں محفوظ اور مناسب ہو</text>
+    </g>
+    <g transform="translate(80 455)">
+      <rect width="500" height="210" rx="22" fill="#fff5e9" stroke="#d6ad7e" stroke-width="3"/>
+      <circle cx="250" cy="52" r="30" fill="#a96b2c"/>
+      <path d="M238 40h24v25h-24zM244 47h12M244 55h12" stroke="#fff" fill="none" stroke-width="4" stroke-linecap="round"/>
+      <text x="250" y="116" font-size="36" font-weight="700" fill="#68401c">رپورٹ کریں</text>
+      <text x="250" y="155" font-family="Arial, sans-serif" font-size="24" fill="#76522f">Report on platform / at school</text>
+      <text x="250" y="187" font-size="18" fill="#52677d">درست اور محدود معلومات دیں</text>
+    </g>
+    <g transform="translate(620 455)">
+      <rect width="500" height="210" rx="22" fill="#f4f0ff" stroke="#b3a3d4" stroke-width="3"/>
+      <circle cx="250" cy="52" r="30" fill="#6b5599"/>
+      <path d="M250 35v34M233 52h34" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      <text x="250" y="116" font-size="36" font-weight="700" fill="#443366">قابلِ اعتماد شخص کو بتائیں</text>
+      <text x="250" y="155" font-family="Arial, sans-serif" font-size="24" fill="#5c4a78">Tell a trusted person</text>
+      <text x="250" y="187" font-size="18" fill="#52677d">مدد لینے میں دیر نہ کریں</text>
+    </g>
+  </g>
+  <rect x="80" y="712" width="1040" height="105" rx="18" fill="#fff0f0" stroke="#d99ca2" stroke-width="2"/>
+  <text x="600" y="752" text-anchor="middle" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="25" font-weight="700" fill="#7a2932">بچے کی جنسی تصویر کو محفوظ، نقل یا فارورڈ ہرگز نہ کریں۔</text>
+  <text x="600" y="790" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#82464c">Never copy, download, forward or display sexual imagery involving a child.</text>
+  <text x="600" y="842" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#5d7082">If there is immediate danger, seek safety and trusted help first. The four steps are not a rigid order.</text>
+</svg>
