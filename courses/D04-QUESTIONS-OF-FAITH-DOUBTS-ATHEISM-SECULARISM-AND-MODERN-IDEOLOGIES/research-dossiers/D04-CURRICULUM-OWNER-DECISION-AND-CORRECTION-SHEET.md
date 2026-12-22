@@ -12,7 +12,7 @@
 
 This sheet converts the completed repository audit into explicit decisions and corrective actions. It is intended to be completed by the curriculum owner and the appropriately qualified scholarly reviewers.
 
-The Master Curriculum Catalogue v1.0 remains authoritative for the permanent course ID, official title, learner profile and 16 chapter titles. This sheet does not authorise renumbering, retitling, deletion of a chapter, a change in the approved religious orientation, or the release of learner manuscripts.
+The Master Curriculum Catalogue v1.0 remains authoritative for the permanent course ID, official title, learner profile and 16 chapter titles. This sheet does not authorise renumbering, retitling, deletion of a chapter, a change in the approved religious orientation, or final approval/publication. The curriculum owner has separately authorised initial working-draft production before the review actions recorded here are closed.
 
 **Authority boundary**
 
@@ -21,7 +21,7 @@ The Master Curriculum Catalogue v1.0 remains authoritative for the permanent cou
 - **Educational and safeguarding reviewers:** assess age suitability, wellbeing, non-disclosure safeguards, assessment design and learner protection.
 - **Editorial team:** implements only recorded decisions and preserves a decision trail.
 
-The current D04 README requires the D-06 scholarly gate and required curriculum-owner decisions to have documented dispositions before Chapter 01 manuscript drafting. This sheet retains that production hold.
+The former D04 pre-drafting hold was withdrawn by the curriculum owner on 22 December 2026. Draft all 16 chapters using the provisional working volume/part map; this sheet records decisions and reviews to complete after the full first-draft set exists.
 
 ## Decision D-03 — Chapter-to-volume allocation
 
@@ -29,8 +29,8 @@ The current D04 README requires the D-06 scholarly gate and required curriculum-
 
 | Proposed volume | Theme in the existing specification | Chapters allocated | Status |
 |---|---|---:|---|
-| Volume I | Questions About Allah, Revelation and Prophethood | 01–09 | Proposal — not approved |
-| Volume II | Modern Philosophies, Ideologies and Religious Discussion | 10–16 | Proposal — not approved |
+| Volume I | Questions About Allah, Revelation and Prophethood | 01–09 | Provisional working arrangement for initial drafting; confirm/revise during whole-course review |
+| Volume II | Modern Philosophies, Ideologies and Religious Discussion | 10–16 | Provisional working arrangement for initial drafting; confirm/revise during whole-course review |
 
 **Options**
 
@@ -62,8 +62,8 @@ The D04 course architecture currently proposes two parts:
 
 | Proposed part | Proposed title | Proposed chapters | Status |
 |---|---|---:|---|
-| Part I | Questions About Allah, Revelation and Prophethood | 01–09 | Proposal — not approved |
-| Part II | Modern Philosophies, Ideologies and Religious Discussion | 10–16 | Proposal — not approved |
+| Part I | Questions About Allah, Revelation and Prophethood | 01–09 | Provisional working arrangement for initial drafting; confirm/revise during whole-course review |
+| Part II | Modern Philosophies, Ideologies and Religious Discussion | 10–16 | Provisional working arrangement for initial drafting; confirm/revise during whole-course review |
 
 **Options**
 
@@ -88,7 +88,7 @@ The D04 course architecture currently proposes two parts:
 - Date: __________________
 - Evidence / meeting / approval reference: _____________________
 
-D-03 and D-04 are separate decisions. Approval of the volume split does not automatically approve the parts grouping, or vice versa.
+D-03 and D-04 remain separate decisions. Use the provisional map for first drafts; confirm or revise the volume split and parts grouping separately during the whole-course review after all 16 chapter drafts exist.
 
 ## Decision D-06 — Qualified scholarly review
 
@@ -170,7 +170,7 @@ Evidence / approval reference: ______________________________
 
 The phrase “seeker, struggler and rebel” also requires review. Learners should not be labelled or stigmatised by presumed motive. If a typology is retained, explain its limited teaching purpose and avoid treating it as a diagnosis or exhaustive classification of people.
 
-## Required correction plan before manuscript commissioning
+## Corrections and review actions during drafting and whole-course review
 
 The following actions are required to turn the outlines into safe, usable chapter briefs. This list is an implementation plan, not evidence that the changes have been completed.
 
@@ -270,10 +270,10 @@ Complete only after the relevant decisions and reviews have actually occurred.
 | Safeguarding and age adaptation | Pending | Safeguarding and educational reviewers |  |  |
 | Chapter-specific assessments | Pending | Assessment / educational reviewer |  |  |
 
-**Final commissioning decision**
+**Final whole-course review disposition — complete after all 16 chapter drafts exist**
 
-- [ ] Authorise Chapter 01 manuscript commissioning under the approved scope.
-- [ ] Do not authorise commissioning; corrections or reviews remain outstanding.
+- [ ] Confirm the completed draft set may proceed to qualified specialist, educational and editorial review.
+- [ ] Return the completed draft set for specified revisions before the next review stage.
 
 Authorising authority: _____________________________________  
 Date: __________________  
@@ -283,6 +283,17 @@ Conditions: ______________________________________________
 
 ## Current disposition
 
-**No decisions are recorded as approved by this sheet.** D-03, D-04 and D-06 remain open. Chapter 01's duplicated topic remains uncorrected pending owner/editorial disposition. The 16 outlines remain planning documents; no learner manuscript, instructor answer key, chapter-specific source register or educational visual is created by this decision sheet.
+**No final decisions or scholarly approvals are recorded by this sheet.** D-03 and D-04 remain open for the owner's whole-course review, and D-06 remains open for qualified review after the first-draft set. These open items do not block drafting. Chapter 01's duplicated topic remains an editorial correction to resolve during drafting or whole-course review. The 16 outlines remain planning documents; this decision sheet itself does not create learner manuscripts, instructor answer keys, chapter-specific source registers or educational visuals.
 
-The next authorised repository action, once the owner and reviewers return their decisions, is to implement only the approved outline corrections, update the relevant course architecture and overlap records, and record the actual specialist-review evidence before starting the one-chapter-at-a-time production sequence.
+The authorised repository action is to create the complete 16-chapter working-draft set in official order, using the current volume and part map provisionally. After that set exists, implement the owner's recorded corrections, update the course architecture and overlap records, and complete qualified specialist and other review evidence before approval or publication.
+
+
+## Draft-first workflow authorisation — 22 December 2026
+
+The curriculum owner has authorised the initial D04 drafting pass before reviewing all volumes and chapters. The former requirement to close D-03, D-04 and D-06 before Chapter 01 is withdrawn.
+
+**Production sequence:** create 16 Urdu-primary learner manuscripts in official order, with separate instructor keys and preliminary chapter-specific source registers. Use Volume I (01–09), Volume II (10–16) and the two-part map as provisional working structures. Keep every unverified source lead explicitly labelled; do not present unchecked wording, narrations, attributions, grades or citations as authenticated.
+
+**Post-draft sequence:** the curriculum owner reviews both completed volumes and all chapters together, records D-03 and D-04 decisions and editorial corrections, then qualified specialists conduct D-06 review before any manuscript is labelled approved or released. Educational, safeguarding, language, editorial and accessibility checks remain required before release.
+
+This authorisation changes the timing of review, not the standard of evidence or the authority required for final approval.
