@@ -1,3 +1,22 @@
+### D05 — Chapter 03 initial Urdu-first package committed — 22 December 2026
+
+Added **Social Media and Public Behaviour (سوشل میڈیا اور عوامی طرزِ عمل)** to the Volume I working manuscript set.
+
+Package files:
+- [Learner manuscript](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/CHAPTER-03-SOCIAL-MEDIA-AND-PUBLIC-BEHAVIOUR.md)
+- [Instructor answer key](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Posting etiquette card](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/visuals/CHAPTER-03-POSTING-ETIQUETTE-CARD.svg)
+- [Feed curation guide](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/visuals/CHAPTER-03-FEED-CURATION-GUIDE.svg)
+- [Package README](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/CHAPTER-03-README.md)
+- [Pending-work checklist](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-03-PENDING-WORK.md)
+
+The manuscript covers posting etiquette, attention-economy and recommendation-system basics, beneficial presence and a seven-day feed-curation task. It avoids treating one Twitter research audit as universal platform evidence, avoids diagnosing addiction and keeps detailed deepfake/misinformation verification for Chapter 13. No Qur'an or Hadith wording is quoted; religious leads remain UNVERIFIED.
+
+**Progress:** D05 now has 3/15 initial learner manuscripts, 3/15 instructor keys, 3/15 preliminary source registers and 6 SVG working visuals. All human review and publication gates remain open.
+
+---
+
 ### D05 — Chapter 02 initial Urdu-first package committed — 22 December 2026
 
 Added **The Muslim and Digital Identity (مسلمان اور ڈیجیٹل شناخت)** to the Volume I working manuscript set.
