@@ -1,3 +1,21 @@
+## D05 Chapter 09 — Gaming, Entertainment and Responsible Use
+
+Initial seven-file Urdu-first package committed 22 December 2026. Individual tasks are recorded in `courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-09-PENDING-WORK.md`.
+
+- Review WHO ICD-11 gaming disorder wording with a qualified clinical/developmental reviewer; do not diagnose learners.
+- Independently review violent-game evidence and explain the methodological debate without equating game exposure with real-world crime.
+- Verify UK DCMS 2026 loot-box report and 2025 skins-gambling review; preserve UK sample/jurisdiction limits and do not present UK legal position as Indian law.
+- Review ESRB/IARC/Google Play rating examples for Indian/local-market relevance and explain regional rating differences.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat scholarly research on qimar/maysir, gharar, paid random rewards, gacha, prize mechanics, skins wagering, virtual ownership, transfer, resale/cash-out and contract structure; no blanket ruling from feature labels.
+- Verify selected Mushaf, Urdu translation, tafsir, Hadith print editions, numbering and grading before any religious quotation; all current religious leads remain UNVERIFIED.
+- Complete age differentiation for 11–13, 14–17 and 18–25 learners; preserve adult autonomy and child safeguarding.
+- Do not request personal account IDs, passwords, spend histories, private family disputes or distress disclosures. Teachers/peers must not diagnose gaming disorder.
+- Check purchase controls, safe chat, privacy, reporting and support pathways; retain D05 Chapter 07 and central C05 safeguarding boundaries.
+- Render both SVGs in a real browser/document pipeline; inspect Urdu RTL glyphs, clipping, contrast, screen-reader text and mobile scaling.
+- Complete Urdu proofreading, instructor-key traceability, educational, developmental, scholarly, editorial, safeguarding and publication sign-offs.
+
+**Current D05 baseline after Chapter 09:** 9/15 learner manuscripts, 9/15 instructor keys, 9/15 preliminary source registers, 18 SVG working visuals; 0 approved manuscripts. Chapters 10–15 remain outline-only.
+
 ## D05 Chapter 08 — Online Friendships and Relationships
 
 Initial seven-file Urdu-first package committed 22 December 2026. Individual tasks are tracked in `courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-08-PENDING-WORK.md`.
@@ -11,7 +29,7 @@ Initial seven-file Urdu-first package committed 22 December 2026. Individual tas
 - Preserve optional/private activities, distinguish under-18 and adult 18–25 support, and ensure family involvement never replaces free consent.
 - Maintain C05 Chapter 12 as the detailed safeguarding/disclosure boundary.
 
-**Current D05 baseline after Chapter 08:** 8/15 learner manuscripts, 8/15 instructor keys, 8/15 preliminary source registers, 16 SVG working visuals; 0 approved manuscripts. Chapters 09–15 remain outline-only.
+**Current D05 baseline after Chapter 09:** 9/15 learner manuscripts, 9/15 instructor keys, 9/15 preliminary source registers, 18 SVG working visuals; 0 approved manuscripts. Chapters 10–15 remain outline-only.
 
 ## D05 Chapter 07 — Cyberbullying and Digital Harm
 
