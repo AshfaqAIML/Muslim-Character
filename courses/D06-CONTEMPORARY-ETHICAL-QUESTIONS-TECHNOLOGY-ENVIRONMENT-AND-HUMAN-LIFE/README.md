@@ -2,14 +2,15 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D06
 
-This is the D06 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the D06 course and manuscript workspace. The course architecture, volume
+specification and all 15 chapter outlines are present. **Chapter 01 now has an initial
+Urdu-first seven-file working package; Chapters 02–15 remain outline-only.** The Chapter 01
+package is a working draft, not reviewed or approved teaching material.
 
 ## Documents
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
+- [Volume I chapter package index](books/VOLUME-01/chapters/README.md) — Chapter 01 initial package and chapter-by-chapter production status
 - Volume specifications and chapter outlines:
 
 - [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (15 chapter outlines)
@@ -19,7 +20,7 @@ teaching material.
 - Core textbook: *Islamic Ethics and the Challenges of the Twenty-First Century*
 - Planned volumes: 1 · Planned chapters: 15
 - Target age: 17+ · Prerequisites: A03, D01 and D02
-- Status: **Planned — architecture and outlines only**
+- Status: **Architecture and outlines complete; Chapter 01 initial draft; review pending**
 
 ## How to write a chapter here
 
