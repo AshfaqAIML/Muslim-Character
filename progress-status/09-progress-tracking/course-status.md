@@ -1,3 +1,15 @@
+### D07 — Chapter 03 initial Urdu-first working package — 23 December 2026
+
+**Halal Livelihood and Work (حلال روزگار اور کام کا وقار)** now has an initial seven-file package committed on main: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, chapter README and pending-work checklist. The Volume I index, course README, course architecture, Chapter 03 outline, consolidated outline and book specification have been updated.
+
+The manuscript preserves the controlling outline's three topics: (1) dignity of work across professions, including the dignity of unemployed people and unpaid care work; (2) careers serving real community needs, essential services and responsible responses to harmful work; and (3) ihsan, competence, professional responsibility and barakah. The practical career-values map balances social need, personal ability, ethical responsibility and real-world constraints. It does not prescribe one career or issue a personal employment fatwa.
+
+The outline's phrase "finishing-school hadith" is ambiguous and has not been guessed or quoted. Qur'anic and Hadith locators remain unverified research leads. No exact Qur'anic or Hadith wording is quoted. Qualified Barelvi Hanafi/Ahl-e-Sunnat, Islamic economics, labour-rights, occupational-safety, educational, safeguarding, Urdu/Arabic, accessibility and publication reviews remain open.
+
+**D07 baseline after Chapter 03:** 3/14 learner manuscripts, 3/14 instructor keys, 3/14 preliminary source registers, 6 original SVG working visuals; **0 approved manuscripts**. Chapters 04–14 remain outline-only. No DOCX/PDF was generated.
+
+---
+
 ### D07 — Chapter 02 initial Urdu-first working package — 23 December 2026
 
 **The Ethics of Earning (کمائی کے اسلامی اخلاق)** now has an initial seven-file package committed on main: learner manuscript, separate instructor answer key, preliminary source register, two original SVG teaching visuals, package README and pending-work checklist. The D07 Volume I chapter index, course README, course architecture, Chapter 02 outline and consolidated outline have been updated.
