@@ -1,3 +1,18 @@
+## 22 December 2026 — D04 Chapter 14 package committed
+
+- Added the Urdu-primary initial learner working draft for **Chapter 14 — Islam and Modern Ideologies (اسلام اور جدید نظریات)**.
+- Added the separate preliminary instructor answer key, chapter-specific source register, package README, pending-work checklist and two original non-depictive SVG working visuals.
+- Covered capitalism and socialism as diverse economic visions; liberalism and liberty; nationalism, populism and identity politics; and brief orientation to other ideological labels.
+- Assessed possible goods and excesses, then sketched Islamic economic principles (lawful ownership and trade, zakat, waqf, riba and public benefit) and political/ethical principles (justice, trust, consultation, rights and accountability), while preserving the D07/E06 content boundaries.
+- Explained ideological capture, the distinction between policy support and whole-system endorsement, and a self-audit checklist for principled engagement.
+- No political party or candidate is endorsed. No Qur'anic Arabic, translated verse, Hadith wording or unverified classical quotation is reproduced. Research leads remain UNVERIFIED pending full-text/edition collation and specialist review.
+- Read back all seven package files from GitHub main. Both SVGs passed basic checks for SVG/XML, title and description elements; visual rendering, Urdu typography and accessibility inspection remain pending.
+- Updated the Chapter 14 outline, consolidated D04 outline, Volume II chapter index/specification, D04 course README/architecture, root courses directory, central progress trackers and this changelog.
+- D04 first-draft status: **14/16 learner packages, 14/16 instructor answer keys, 14/16 preliminary source registers and 28 SVG working assets**. Chapters 15–16 remain to be drafted. Approved manuscripts: **0/16**.
+- Qualified Sunni Hanafi/Ahl-e-Sunnat fiqh and Islamic economic thought, political theory, economics, political history, educational, Urdu/English terminology, safeguarding, accessibility, editorial and publication reviews remain open. This is not scholarly approval or publication clearance.
+
+---
+
 ## 22 December 2026 — D04 Chapter 13 package committed
 
 - Added the Urdu-primary initial learner working draft for **Chapter 13 — Freedom, Morality and Human Responsibility (آزادی، اخلاق اور انسانی ذمہ داری)**.
