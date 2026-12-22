@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 17+
 - **Prerequisites:** A02, D01 and D02
 - **Primary discipline:** Islamic philosophy, logic and intellectual history
-- **Course status:** Working drafts prepared — Chapters 01–11 of 17; all 17 chapters authorised for sequential drafting
+- **Course status:** Working drafts prepared — Chapters 01–12 of 17; all 17 chapters authorised for sequential drafting
 
 ## Course Description
 
@@ -143,3 +143,12 @@ never declare religious content approved.
 - Educational SVG visuals: **10** (Chapters 02–05: 8; Chapter 11: 2). Chapter 06–10 visual proposals remain deferred under their dossiers pending specialist review.
 - Chapter 11 — *Al-Kindi, Al-Farabi and Ibn Sina* — has an Urdu-first learner working draft, separate instructor answer key, preliminary source register, package README and two non-depictive SVG working visuals. All source leads remain UNVERIFIED; no Qur'an or Hadith wording is quoted. The visuals remain subject to specialist accuracy and accessibility review.
 - Approved manuscripts: **0**. D-03, D-04, D-06 and all separate review/publication gates remain open. Volume II placement is provisional.
+
+
+## Production snapshot — Chapter 12 (22 December 2026)
+
+- D03 learner working drafts: **12/17** (Chapters 01–12); 5 remain.
+- Preliminary source registers: **12**; instructor answer keys: **12**.
+- Educational SVG visuals: **12** (Chapters 02–05: 8; Chapter 11: 2; Chapter 12: 2). Chapter 06–10 visual proposals remain deferred under their dossiers pending specialist review.
+- Chapter 12 — *Al-Ghazali and Philosophical Criticism* — has an Urdu-first learner working draft, separate instructor answer key, preliminary source register, package README and two non-depictive SVG working visuals. All source leads remain UNVERIFIED; no Qur'an or Hadith wording is quoted.
+- Approved manuscripts: **0**. D-03, D-04, D-06 and all separate scholarly, educational, editorial, language, safeguarding, accessibility and publication gates remain open. Volume II placement is provisional.
