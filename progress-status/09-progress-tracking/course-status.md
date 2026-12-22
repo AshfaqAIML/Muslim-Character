@@ -2231,3 +2231,25 @@ Chapter 12 — *Al-Ghazali and Philosophical Criticism* — learner manuscript, 
 | Open gates | D-03, D-04, D-06; scholarly, legal, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication review |
 
 Chapter 13 — *Ibn Rushd and the Debate on Philosophy* — learner manuscript, instructor key, preliminary source register, README and two SVG working visuals committed. No Qur'anic or Hadith wording is quoted. Volume II allocation remains provisional. Next in sequence: Chapter 14 — *Islamic Theology and Kalam*.
+
+
+---
+
+### D03 — Chapter 15 production state — 22 December 2026
+
+| Measure | Current state |
+|---|---:|
+| Learner working drafts | 15 / 17 |
+| Remaining authorised drafts | 2 |
+| Preliminary source registers | 15 |
+| Instructor answer keys | 15 |
+| Educational SVG assets | 18 (Chapters 02–05 and 11–15) |
+| Chapter 06–10 visuals | Deferred under their research dossiers pending specialist decisions |
+| Chapter 15 visuals | 2 original non-depictive working drafts; historical, terminology, Urdu/RTL and accessibility review pending |
+| Source leads | 32; all UNVERIFIED |
+| Approved manuscripts | 0 |
+| Open gates | D-03, D-04, D-06; scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication review |
+
+Chapter 15 — *Ibn Arabi and Philosophical Mysticism* — has an Urdu-first learner manuscript, separate instructor key, preliminary source register, package README, two SVG working visuals and a separate pre-drafting research dossier. The chapter distinguishes Ibn ʿArabi's own language from later Akbarian terminology; explains the contested history of waḥdat al-wujūd; introduces al-insān al-kāmil; and presents selected Sunni defenders, critics and interpreters without issuing a theological verdict. No Qur'anic or Hadith wording is quoted. No printed primary edition has been collated and no named specialist reviewer is recorded.
+
+The package is an initial working draft only. Source collation, Sunni theological and Sufi intellectual-history review, Urdu/Arabic terminology review, educational/editorial/safeguarding/accessibility review and publication clearance remain open. Volume II placement is provisional pending D-03. Next in sequence: Chapter 16 — *Shah Waliullah and Later Islamic Thought*.
