@@ -1,3 +1,21 @@
+## D05 Chapter 14 — Online Commerce and Digital Finance
+
+Initial seven-file Urdu-first working package committed 22 December 2026. Remaining checks are recorded in `courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-14-PENDING-WORK.md`.
+
+- Recheck RBI Digital Lending Directions, 2025, KFS/APR scope, DLA directory and later circulars; confirm which real BNPL structures fall under which regulated-loan rules.
+- Recheck RBI PPI Master Directions (updated 30 September 2026), NPCI/BHIM UPI safety and RBI *BE(A)WARE*; update all payment-scam and reporting guidance close to publication.
+- Recheck Consumer Protection (E-Commerce) Rules, CCPA Dark Patterns Guidelines and National Consumer Helpline routes; obtain Indian consumer-law review.
+- Recheck FIU-IND AML/CFT Guidelines for VDA service providers (8 January 2026 version cited) and the Ministry of Finance Lok Sabha answer dated 30 March 2026; preserve the distinction between FIU reporting registration and regulator approval/endorsement.
+- Obtain India banking/digital-lending and consumer-protection review of product descriptions, borrower disclosures, BNPL contract forms, UPI scams and consumer grievance routes.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat and Islamic-finance review of sale, deferred price, loan, riba, late-payment fees, service fees, gharar, maysir, crypto custody and VDA structures. No product-specific fatwa is implied.
+- Verify Qur'anic, Hadith and classical sources against selected printed editions; all religious leads remain UNVERIFIED.
+- Keep activities fictional and non-disclosive; no actual bank, card, UPI, OTP, PIN, loan, crypto or family-income information.
+- Complete under-18 protection: no real credit/crypto account opening or money movement in class.
+- Render both SVGs and inspect Urdu RTL shaping, clipping, contrast, screen-reader descriptions and mobile layout.
+- Complete financial, legal, scholarly, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication review.
+
+**Current D05 baseline after Chapter 14:** 14/15 learner manuscripts, 14/15 instructor keys, 14/15 preliminary source registers, 28 SVG working visuals; 0 approved manuscripts. Chapter 15 remains outline-only.
+
 ## D05 Chapter 13 — Misinformation, Deepfakes and Verification
 
 Initial seven-file Urdu-first working package committed 22 December 2026. Remaining checks are recorded in `courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-13-PENDING-WORK.md`.
