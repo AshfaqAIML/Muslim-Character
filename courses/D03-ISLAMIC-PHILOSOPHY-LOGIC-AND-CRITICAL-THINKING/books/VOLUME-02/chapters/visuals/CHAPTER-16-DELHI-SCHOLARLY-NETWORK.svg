@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1120" viewBox="0 0 1650 1120" role="img" aria-labelledby="title desc">
+<title id="title">دہلی کا ولی اللّٰہی علمی و خاندانی نیٹ ورک — Delhi Scholarly Network</title>
+<desc id="desc">A cautious historical network diagram showing Shah Abd al-Rahim and the Rahimiyya madrasa; Shah Waliullah; selected sons and grandson; and later South Asian scholarly currents as distinct clusters of reception. Solid lines mark documented family or teaching relations; dotted lines mark later intellectual reception rather than a single direct lineage.</desc>
+<rect width="1650" height="1120" rx="34" fill="#f5f6f7"/>
+<rect x="34" y="34" width="1582" height="1052" rx="28" fill="#fff" stroke="#2b3e52" stroke-width="3"/>
+<text x="825" y="100" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="42" font-weight="700" fill="#1d3044" direction="rtl">دہلی کا ولی اللّٰہی علمی و خاندانی نیٹ ورک</text>
+<text x="825" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#56697c">Selected family, teaching and reception links · Not a complete genealogy</text>
+<rect x="105" y="190" width="1440" height="82" rx="18" fill="#eaf0f4" stroke="#a8b6c3" stroke-width="2"/>
+<text x="825" y="225" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="26" font-weight="700" fill="#24384d" direction="rtl">دہلی، مدرسہ رحیمیہ اور اٹھارہویں صدی کے علمی روابط</text>
+<text x="825" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#56697c">Family relationships, teaching, textual transmission and later reception are different kinds of links.</text>
+<rect x="100" y="335" width="410" height="182" rx="22" fill="#eef3f7" stroke="#6e879e" stroke-width="3"/>
+<text x="305" y="380" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="28" font-weight="700" fill="#20394f" direction="rtl">شاہ عبد الرحیم</text>
+<text x="305" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#506477">d. 1719 · Father and teacher</text>
+<text x="305" y="455" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="22" fill="#20394f" direction="rtl">مدرسہ رحیمیہ، دہلی</text>
+<text x="305" y="486" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#506477">Rahimiyya madrasa</text>
+<rect x="620" y="335" width="410" height="182" rx="22" fill="#243e58" stroke="#182d42" stroke-width="3"/>
+<text x="825" y="380" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="31" font-weight="700" fill="#ffffff" direction="rtl">شاہ ولی اللہ دہلوی</text>
+<text x="825" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#e6edf4">1703–1762</text>
+<text x="825" y="455" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="21" fill="#ffffff" direction="rtl">عالم · محدث · فقیہ · صوفی</text>
+<text x="825" y="486" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#d7e1ea">Scholar · Hadith · Law · Sufi thought</text>
+<rect x="1140" y="335" width="410" height="182" rx="22" fill="#f6f1e7" stroke="#a18b63" stroke-width="3"/>
+<text x="1345" y="380" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="27" font-weight="700" fill="#493d2a" direction="rtl">حجاز کے علمی روابط</text>
+<text x="1345" y="417" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#6b5a3e">1731–1732 · Hajj and study</text>
+<text x="1345" y="455" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="21" fill="#493d2a" direction="rtl">مکہ و مدینہ میں حدیث، فقہ اور تصوف</text>
+<text x="1345" y="486" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#6b5a3e">Learning links across regions</text>
+<path d="M510 426 H620" stroke="#526d83" stroke-width="5" fill="none"/>
+<text x="565" y="407" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#506477">Father / teacher</text>
+<path d="M1030 426 H1140" stroke="#9a845d" stroke-width="4" stroke-dasharray="9 8" fill="none"/>
+<text x="1085" y="407" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#766449">Travel / study</text>
+<text x="825" y="574" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="27" font-weight="700" fill="#20384d" direction="rtl">خاندانی جانشین اور بعد کے علمی حلقے</text>
+<path d="M825 517 V615 M250 615 H1400 M250 615 V660 M650 615 V660 M1050 615 V660 M1400 615 V660" fill="none" stroke="#607589" stroke-width="4"/>
+<rect x="80" y="660" width="340" height="170" rx="20" fill="#edf4ee" stroke="#7d9a83" stroke-width="3"/>
+<text x="250" y="704" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="26" font-weight="700" fill="#294633" direction="rtl">شاہ عبد العزیز</text>
+<text x="250" y="738" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#526d57">1746–1824 · Son</text>
+<text x="250" y="781" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="20" fill="#294633" direction="rtl">تدریس اور علمی رہنمائی</text>
+<rect x="480" y="660" width="340" height="170" rx="20" fill="#edf4ee" stroke="#7d9a83" stroke-width="3"/>
+<text x="650" y="704" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="26" font-weight="700" fill="#294633" direction="rtl">شاہ رفیع الدین</text>
+<text x="650" y="738" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#526d57">1750–1818 · Son</text>
+<text x="650" y="781" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="20" fill="#294633" direction="rtl">اردو ترجمۂ قرآن</text>
+<rect x="880" y="660" width="340" height="170" rx="20" fill="#edf4ee" stroke="#7d9a83" stroke-width="3"/>
+<text x="1050" y="704" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="26" font-weight="700" fill="#294633" direction="rtl">شاہ عبد القادر</text>
+<text x="1050" y="738" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#526d57">1753–1814 · Son</text>
+<text x="1050" y="781" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="20" fill="#294633" direction="rtl">اردو ترجمۂ قرآن</text>
+<rect x="1230" y="660" width="340" height="170" rx="20" fill="#f4edf1" stroke="#9a7589" stroke-width="3"/>
+<text x="1400" y="704" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="26" font-weight="700" fill="#493344" direction="rtl">شاہ اسماعیل شہید</text>
+<text x="1400" y="738" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#73586b">1779–1831 · Grandson</text>
+<text x="1400" y="781" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="20" fill="#493344" direction="rtl">بعد کا اصلاحی کردار</text>
+<path d="M250 830 V865 M650 830 V865 M1050 830 V865 M1400 830 V865" stroke="#8799a8" stroke-width="3" fill="none" stroke-dasharray="7 7"/>
+<rect x="110" y="865" width="1430" height="142" rx="20" fill="#f6f7f8" stroke="#aeb9c3" stroke-width="2"/>
+<text x="825" y="906" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="26" font-weight="700" fill="#273d52" direction="rtl">بعد کے جنوبی ایشیائی علمی رجحانات</text>
+<text x="825" y="944" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="21" fill="#40566a" direction="rtl">مختلف حدیثی، فقہی، صوفی، روایت پسند اور جدیدیت پسند حلقے</text>
+<text x="825" y="977" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#5b6e80">Selective reception and reinterpretation · Not one direct institutional branch</text>
+<path d="M250 830 C250 850 380 850 480 865 M650 830 V865 M1050 830 V865 M1400 830 C1400 850 1270 850 1170 865" fill="none" stroke="#9a7a91" stroke-width="3" stroke-dasharray="8 8"/>
+<text x="825" y="1045" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#657789">Solid line: documented family/teaching relationship · Dotted line: later reception or broad network; exact route requires source verification</text>
+</svg>
