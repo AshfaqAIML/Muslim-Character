@@ -154,6 +154,13 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - [Chapter 11 philosopher profile cards SVG](books/VOLUME-02/chapters/visuals/CHAPTER-11-PHILOSOPHER-PROFILE-CARDS.svg)
 - [Chapter 11 falsafa timeline SVG](books/VOLUME-02/chapters/visuals/CHAPTER-11-FALSAFA-TIMELINE.svg)
 
+- [Chapter 12 — Al-Ghazali and Philosophical Criticism learner working draft](books/VOLUME-02/chapters/CHAPTER-12-AL-GHAZALI-AND-PHILOSOPHICAL-CRITICISM.md)
+- [Chapter 12 instructor answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Chapter 12 preliminary source register](books/VOLUME-02/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Chapter 12 production package README](books/VOLUME-02/chapters/CHAPTER-12-README.md)
+- [Chapter 12 Incoherence debate map SVG](books/VOLUME-02/chapters/visuals/CHAPTER-12-INCOHERENCE-DEBATE-MAP.svg)
+- [Chapter 12 legacy assessment sheet SVG](books/VOLUME-02/chapters/visuals/CHAPTER-12-LEGACY-ASSESSMENT-SHEET.svg)
+
 
 ### Chapter 11 production note — 22 December 2026
 
