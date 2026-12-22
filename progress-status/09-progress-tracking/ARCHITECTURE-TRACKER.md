@@ -38,7 +38,7 @@ Legend: ✅ complete · 🔶 partial · — not applicable
 | D03 | ✅ | ✅ (2) | ✅ (17) | — | None | OPEN | OPEN | OPEN | OPEN |
 | D04 | ✅ | ✅ (2) | ✅ (16; Ch. 12–16 detailed teaching plans expanded) | 16/16 initial drafts | None | OPEN | OPEN | OPEN | OPEN |
 | D05 | ✅ | ✅ (1) | ✅ (15) | 15/15 initial drafts | None | OPEN | OPEN | OPEN | OPEN |
-| D06 | ✅ | ✅ (1) | ✅ (15) | — | None | OPEN | OPEN | OPEN | OPEN |
+| D06 | ✅ | ✅ (1) | ✅ (15) | 1/15 initial draft | None | OPEN | OPEN | OPEN | OPEN |
 | D07 | ✅ | ✅ (1) | ✅ (14) | — | None | OPEN | OPEN | OPEN | OPEN |
 | D08 | ✅ | ✅ (1) | ✅ (14) | — | None | OPEN | OPEN | OPEN | OPEN |
 | E01 | ✅ | ✅ (2) | ✅ (14) | — | None | OPEN | OPEN | OPEN | OPEN |
@@ -50,9 +50,9 @@ Legend: ✅ complete · 🔶 partial · — not applicable
 | E07 | ✅ | ✅ (1) | ✅ (16) | — | None | OPEN | OPEN | OPEN | OPEN |
 
 **Chapter blueprints:** 493 outline files across 35 planned courses (A02's twelve
-chapters already have manuscripts and are reconciled rather than re-outlined). The
-manuscript columns remain OPEN for every course — architecture is preparation, not
-content.
+chapters already have manuscripts and are reconciled rather than re-outlined). Draft
+counts indicate working manuscripts only; all scholarly, educational, editorial and
+publication gates remain OPEN until the responsible human reviewers record decisions.
 
 ## Pathway editions
 
