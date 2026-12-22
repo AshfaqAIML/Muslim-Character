@@ -10,7 +10,7 @@
 - **Chapter Number:** 15
 - **Target Learner:** 14–25
 - **Primary language:** Urdu; English supplementary
-- **Chapter Status:** Detailed working outline — manuscript development authorised; review pending
+- **Chapter Status:** Initial Urdu-primary learner manuscript and supporting package committed; source collation and review pending.
 
 **Status note:** This outline preserves the catalogue title, purpose, objectives and three official topic areas. It teaches conversation skills; it is not a script for pressuring people into a religious conclusion.
 
@@ -220,10 +220,10 @@ The course catalogue's classical scholars may be consulted where their works add
 
 ## Future Development and Review Gates
 
-- Full Urdu-primary manuscript: pending.
-- Instructor answer key and role-play rubric: pending.
-- Preliminary source register: pending.
-- Two original educational visuals: pending.
+- Full Urdu-primary manuscript: initial working draft committed; source and scholarly review pending.
+- Instructor answer key and role-play rubric: preliminary resource committed; educational review pending.
+- Preliminary source register: committed; all entries remain UNVERIFIED.
+- Two original educational SVG working visuals: committed; rendering and accessibility checks pending.
 - Qualified Qur'anic/tafsir and hadith review: pending.
 - Educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews: pending.
 
