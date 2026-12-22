@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+  <title id="title">مصنوعی ذہانت آسان الفاظ میں — AI Explainer</title>
+  <desc id="desc">چار مرحلوں میں AI کا سادہ تعارف: ڈیٹا، تربیت اور pattern learning، input اور output، پھر انسانی جانچ اور فیصلہ۔ اس کے نیچے AI کی حدود دکھائی گئی ہیں۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fa}.card{fill:#fff;stroke:#9aa9bc;stroke-width:2}.step{fill:#edf3fb;stroke:#4f6f9c;stroke-width:2}.warn{fill:#fff1e8;stroke:#c27b50;stroke-width:2}.head{font:700 32px sans-serif;fill:#172554}.sub{font:700 23px sans-serif;fill:#1e293b}.body{font:20px sans-serif;fill:#334155}.small{font:17px sans-serif;fill:#475569}.urdu{font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu",sans-serif}.arrow{stroke:#536b8d;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#536b8d"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="860" rx="24"/>
+  <text class="head urdu" x="600" y="58" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">مصنوعی ذہانت آسان الفاظ میں</text>
+  <text class="small" x="600" y="91" text-anchor="middle">A simplified pattern-learning workflow — not every AI system works the same way</text>
+
+  <rect class="step" x="60" y="145" width="235" height="205" rx="18"/>
+  <text class="sub urdu" x="177" y="190" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ڈیٹا</text>
+  <text class="body urdu" x="177" y="238" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">مثالیں، تصاویر</text>
+  <text class="body urdu" x="177" y="275" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">متن یا اعداد</text>
+  <text class="small" x="177" y="320" text-anchor="middle">Training examples</text>
+
+  <rect class="step" x="355" y="145" width="235" height="205" rx="18"/>
+  <text class="sub urdu" x="472" y="190" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">تربیت اور نمونے</text>
+  <text class="body urdu" x="472" y="238" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ماڈل patterns سیکھتا</text>
+  <text class="body urdu" x="472" y="275" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">اور parameters بدلتا</text>
+  <text class="small" x="472" y="320" text-anchor="middle">Training / learning</text>
+
+  <rect class="step" x="650" y="145" width="235" height="205" rx="18"/>
+  <text class="sub urdu" x="767" y="190" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">Input اور Output</text>
+  <text class="body urdu" x="767" y="238" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نیا سوال یا تصویر</text>
+  <text class="body urdu" x="767" y="275" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ممکنہ جواب/اندازہ</text>
+  <text class="small" x="767" y="320" text-anchor="middle">Inference / generation</text>
+
+  <rect class="step" x="945" y="145" width="195" height="205" rx="18"/>
+  <text class="sub urdu" x="1042" y="190" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">انسانی جانچ</text>
+  <text class="body urdu" x="1042" y="238" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ماخذ چیک</text>
+  <text class="body urdu" x="1042" y="275" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">فیصلہ اور اصلاح</text>
+  <text class="small" x="1042" y="320" text-anchor="middle">Human review</text>
+
+  <path class="arrow" marker-end="url(#arrowhead)" d="M300 245 H345"/>
+  <path class="arrow" marker-end="url(#arrowhead)" d="M595 245 H640"/>
+  <path class="arrow" marker-end="url(#arrowhead)" d="M890 245 H935"/>
+
+  <rect class="warn" x="60" y="405" width="1080" height="155" rx="20"/>
+  <text class="sub urdu" x="600" y="450" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">AI کی حدود</text>
+  <g class="urdu" direction="rtl" unicode-bidi="plaintext">
+    <text class="body" x="1085" y="500" text-anchor="end">غلط یا گھڑا ہوا جواب</text>
+    <text class="body" x="800" y="500" text-anchor="end">نامکمل یا پرانا ڈیٹا</text>
+    <text class="body" x="515" y="500" text-anchor="end">تعصب اور کمزور سیاق</text>
+    <text class="body" x="250" y="500" text-anchor="end">انسانی جواب دہی کا متبادل نہیں</text>
+  </g>
+
+  <rect class="card" x="60" y="615" width="1080" height="170" rx="20"/>
+  <text class="sub urdu" x="600" y="660" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ذمہ دارانہ اصول</text>
+  <text class="body urdu" x="1080" y="710" text-anchor="end" direction="rtl" unicode-bidi="plaintext">AI سے مدد لیں، مگر اہم دعووں کو اصل ماخذ سے جانچیں۔</text>
+  <text class="body urdu" x="1080" y="750" text-anchor="end" direction="rtl" unicode-bidi="plaintext">نتیجے کے استعمال اور انسانی فیصلے کی ذمہ داری برقرار رکھیں۔</text>
+  <text class="small" x="600" y="830" text-anchor="middle">Illustrative learning diagram — model architectures and workflows vary</text>
+</svg>
