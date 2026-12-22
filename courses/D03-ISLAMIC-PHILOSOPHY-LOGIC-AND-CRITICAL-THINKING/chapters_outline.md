@@ -62,7 +62,7 @@
 | Prerequisites | A02, D01 and D02 |
 | Primary discipline | Islamic philosophy, logic and intellectual history |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | 14/17 pre-drafting research/review dossiers committed; 13/17 Urdu-first working manuscripts prepared (Chapters 01–13); 13 preliminary source registers; 13 instructor answer keys; 14 original SVG visuals (Chapters 02–05, 11 and 12); all 17 chapters authorised for sequential working-draft production; D-03/D-04 structural decisions and D-06 scholarly review remain open but do not block drafting |
+| Current production state | 17/17 Urdu-first learner working drafts, 17/17 preliminary source registers and 17/17 instructor answer keys prepared; 22 educational SVG working assets; 0 approved manuscripts. Initial drafting pass complete. Source verification and specialist/educational/editorial/language/safeguarding/accessibility review remain open; D-03, D-04 and D-06 remain unresolved |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -1786,7 +1786,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The reliable editions/translations of the classical philosophical works named in the catalogue are not yet selected. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course as of 22 December 2026: **9/17 Urdu-first working drafts prepared** (Chapters 01–09); Chapters 10–17 are authorised for sequential drafting. The course has 9 preliminary source registers, 9 instructor answer keys and 8 educational SVG visuals. Chapter 06 and Chapter 07 visuals remain deferred under their respective research dossiers; Chapter 08 visuals are deferred pending philosophical, theological and neuroscience review. The two-volume placement and parts grouping remain provisional pending D-03/D-04. D-06 specialist review and all scholarly, educational, editorial, language, safeguarding, accessibility and publication gates remain open. No scholarly approval or publication status may be claimed for any part of this course from the existence of the drafts or planning documents alone.
+Current production state of this course as of 22 December 2026: **17/17 Urdu-first working drafts prepared; 17/17 preliminary source registers; 17/17 instructor answer keys; 22 educational SVG working assets; 0 approved manuscripts.** The initial drafting pass is complete. Chapters 06–10 visuals remain deferred under their respective research dossiers; other existing SVGs also remain working assets pending rendered inspection and specialist/accessibility review. All source registers still require evidence-based collation and review. The two-volume placement and parts grouping remain provisional pending D-03/D-04. D-06 specialist review and all scholarly, educational, editorial, language, safeguarding, accessibility and publication gates remain open. No scholarly approval or publication status may be claimed for any part of this course from the existence of the drafts or planning documents alone.
 
 ---
 
