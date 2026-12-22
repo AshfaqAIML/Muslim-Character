@@ -1,3 +1,17 @@
+## D06 Chapter 09 — Organ Donation and Transplantation
+
+Initial Urdu-first seven-file working package committed on 22 December 2026. The package links are in the D06 Volume I chapter index.
+
+- [ ] Obtain qualified Barelvi Hanafi / Ahl-e-Sunnat review specifically on living and deceased donation, brain-stem death, blood / bone marrow donation and donor pledge.
+- [ ] Complete exact Qur'an, Hadith and classical Hanafi source collation; the relevant religious leads remain UNVERIFIED.
+- [ ] Obtain transplant-specialist review of donor risks, clinical suitability, brain-stem death and follow-up.
+- [ ] Obtain Indian legal review of current THOTA, Rules 2014, later notifications and the UT implementation position for Jammu and Kashmir and Ladakh.
+- [ ] Recheck current NOTTO pledge and next-of-kin consent procedure at publication; keep it distinct from a Shariah ruling.
+- [ ] Finish Urdu/Arabic, educational, safeguarding, accessibility, SVG rendering, editorial and publication reviews.
+- [ ] Read back all seven chapter files and updated integration records from `main`.
+
+**D06 first-draft coverage after Chapter 09:** 9/15 learner manuscripts, 9/15 instructor keys, 9/15 preliminary source registers, 18 SVG working visuals; 0 approved manuscripts.
+
 ## D06 Chapter 08 — Reproductive Technologies and Family Ethics
 
 Initial Urdu-first seven-file working package committed on 22 December 2026. The learner manuscript, instructor answer key, preliminary source register, two original SVG visuals, chapter README and pending-work checklist are linked from the D06 Volume I chapter index. The manuscript distinguishes clinical methods, Indian statutory permission and fiqh; the 2024 surrogacy donor-gamete exception is narrowly conditional.
