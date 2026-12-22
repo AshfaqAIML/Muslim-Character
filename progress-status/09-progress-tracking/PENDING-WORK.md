@@ -1,3 +1,18 @@
+## D05 Chapter 08 — Online Friendships and Relationships
+
+Initial seven-file Urdu-first package committed 22 December 2026. Individual tasks are tracked in `courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-08-PENDING-WORK.md`.
+
+- Verify Surah al-Nur 24:30–31 and any retained Qur'anic anchors against selected Mushaf, Kanz-ul-Iman/approved Urdu translation and tafsir.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat/Barelvi review of gender interaction, the chat/heart metaphor and marriage-seeking boundaries.
+- Verify any Hadith/classical source through selected print editions and the B05 Chapter 05 register before use.
+- Review current UNICEF India/Parenting material and the 2026 JMIR parasocial meta-analysis; record limits and avoid causal or diagnostic claims.
+- Obtain child-safeguarding, digital-safety, India/J&K legal (if legal claims are retained), developmental, psychology/media-literacy, Urdu/Arabic, accessibility and editorial review.
+- Render and inspect both SVGs; test RTL shaping and screen-reader descriptions.
+- Preserve optional/private activities, distinguish under-18 and adult 18–25 support, and ensure family involvement never replaces free consent.
+- Maintain C05 Chapter 12 as the detailed safeguarding/disclosure boundary.
+
+**Current D05 baseline after Chapter 08:** 8/15 learner manuscripts, 8/15 instructor keys, 8/15 preliminary source registers, 16 SVG working visuals; 0 approved manuscripts. Chapters 09–15 remain outline-only.
+
 ## D05 Chapter 07 — Cyberbullying and Digital Harm
 
 Initial seven-file Urdu-first package committed 22 December 2026. Individual open items are recorded in `courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-07-PENDING-WORK.md`.
