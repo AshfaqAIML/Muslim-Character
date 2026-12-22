@@ -2,7 +2,7 @@
 ## Islamic Ethics and the Challenges of the Twenty-First Century
 
 **Volume:** I of I · **Planned chapters:** 15  
-**Current production state:** Chapters 01–03 have initial Urdu-first working packages; Chapters 04–15 remain outline-only.  
+**Current production state:** Chapters 01–04 have initial Urdu-first working packages; Chapters 05–15 remain outline-only.  
 **Approval state:** No D06 chapter manuscript is approved.
 
 ## Chapter status
@@ -12,7 +12,7 @@
 | 01 | Introduction to Islamic Ethics | [Learner manuscript](CHAPTER-01-INTRODUCTION-TO-ISLAMIC-ETHICS.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 02 | Human Dignity and the Preservation of Life | [Learner manuscript](CHAPTER-02-HUMAN-DIGNITY-AND-PRESERVATION-OF-LIFE.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 03 | Maqasid al-Shariah | [Learner manuscript](CHAPTER-03-MAQASID-AL-SHARIAH.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 04 | Environmental Responsibility | [Outline](../chapter-outlines/CHAPTER-04-OUTLINE.md) | — | — | 0 | Outline only |
+| 04 | Environmental Responsibility | [Learner manuscript](CHAPTER-04-ENVIRONMENTAL-RESPONSIBILITY.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 05 | Water, Land and Natural Resources | [Outline](../chapter-outlines/CHAPTER-05-OUTLINE.md) | — | — | 0 | Outline only |
 | 06 | Climate Change and Collective Responsibility | [Outline](../chapter-outlines/CHAPTER-06-OUTLINE.md) | — | — | 0 | Outline only |
 | 07 | Healthcare and Medical Ethics | [Outline](../chapter-outlines/CHAPTER-07-OUTLINE.md) | — | — | 0 | Outline only |
@@ -24,6 +24,16 @@
 | 13 | Public Health and Community Welfare | [Outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | 0 | Outline only |
 | 14 | New Ethical Questions and Qualified Ijtihad | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
 | 15 | Responsible Decision-Making in Contemporary Society | [Outline](../chapter-outlines/CHAPTER-15-OUTLINE.md) | — | — | 0 | Outline only |
+
+## Chapter 04 package
+
+- [Package README](CHAPTER-04-README.md)
+- [Pending work](pending-work/CHAPTER-04-PENDING-WORK.md)
+- [Environmental ethics poster](visuals/CHAPTER-04-ENVIRONMENTAL-ETHICS-POSTER.svg)
+- [Household consumption audit worksheet](visuals/CHAPTER-04-HOUSEHOLD-CONSUMPTION-AUDIT.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-04-OUTLINE.md)
+
+The chapter covers the ethical foundations of environmental responsibility, ecological costs of consumption and waste, environmental injustice, and a practical reduce/reuse/repair household audit. Hadith grading differences for the flowing-river report are explicitly recorded; religious and classical entries remain UNVERIFIED. UNEP and IPCC material is date- and scope-qualified. Detailed resource governance belongs to Chapter 05; detailed climate science and collective action belong to Chapter 06.
 
 ## Chapter 03 package
 
@@ -53,5 +63,5 @@ The chapter distinguishes the religious prohibition of suicide from the pastoral
 - [Ethics method flowchart](visuals/CHAPTER-01-ETHICS-METHOD-FLOWCHART.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-01-OUTLINE.md)
 
-**First-draft coverage:** 3/15 learner manuscripts, 3/15 instructor answer keys, 3/15 preliminary source registers, 6 original SVG visuals.  
+**First-draft coverage:** 4/15 learner manuscripts, 4/15 instructor answer keys, 4/15 preliminary source registers, 8 original SVG visuals.  
 **Approved manuscripts:** 0. All source verification, specialist scholarly, educational, language, safeguarding, accessibility, editorial and publication gates remain open.
