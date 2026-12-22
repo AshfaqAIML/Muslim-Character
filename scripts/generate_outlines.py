@@ -723,12 +723,17 @@ def section_n(cid, e, adapt):
     lines.append("The following remain open. None of them is settled by the existence of this planning document:\n")
     lines.append("| Item | Current state | Required action |")
     lines.append("|---|---|---|")
-    if planned_vols > 1:
-        lines.append(f"| D-03 — chapter-to-volume allocation ({planned_vols} volumes) | Open; the allocation in the volume specifications is an editorial proposal | Curriculum owner to approve, revise or reject the allocation. |")
+    if cid == "D04":
+        lines.append(f"| D-03 — chapter-to-volume allocation ({planned_vols} volumes) | Provisional working arrangement for first-draft production | Use the current volume map for initial drafts; curriculum owner to confirm or revise during whole-course review after all chapter drafts exist. |")
+        lines.append(f"| D-04 — parts/units grouping ({len(a['parts'])} parts) | Provisional working arrangement for first-draft production | Use the current parts map for initial drafts; curriculum owner to confirm or revise during whole-course review after all chapter drafts exist. |")
+        lines.append("| D-06 — qualified scholarly review after the D04 first-draft set | Open; no specialist review yet recorded | Arrange qualified subject-specialist review after all 16 chapter drafts exist and record findings/corrections before any manuscript is labelled reviewed, approved or published. |")
     else:
-        lines.append("| D-03 — chapter-to-volume allocation | Open; the single-volume allocation in the volume specification is an editorial proposal | Curriculum owner to approve, revise or reject the allocation. |")
-    lines.append(f"| D-04 — parts/units grouping ({len(a['parts'])} parts) | Open; the parts grouping is an editorial proposal | Curriculum owner to approve, revise or reject the grouping. |")
-    lines.append("| D-06 — scholarly review of blueprint content before manuscript writing | Open; no scholarly review recorded for this course's subject matter | Obtain the specialist reviews listed in Section G before any manuscript is treated as reviewed. |")
+        if planned_vols > 1:
+            lines.append(f"| D-03 — chapter-to-volume allocation ({planned_vols} volumes) | Open; the allocation in the volume specifications is an editorial proposal | Curriculum owner to approve, revise or reject the allocation. |")
+        else:
+            lines.append("| D-03 — chapter-to-volume allocation | Open; the single-volume allocation in the volume specification is an editorial proposal | Curriculum owner to approve, revise or reject the allocation. |")
+        lines.append(f"| D-04 — parts/units grouping ({len(a['parts'])} parts) | Open; the parts grouping is an editorial proposal | Curriculum owner to approve, revise or reject the grouping. |")
+        lines.append("| D-06 — scholarly review of blueprint content before manuscript writing | Open; no scholarly review recorded for this course's subject matter | Obtain the specialist reviews listed in Section G before any manuscript is treated as reviewed. |")
     lines.append("| Exact printed Mushaf and Urdu translation edition | Not locked in this workspace | Record the selected edition, publisher and printing before any quotation. |")
     lines.append("| Hadith printed editions and numbering systems | Not locked in this workspace | Record the exact editions and numbering used by the reference register. |")
     lines.append("| Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |")
