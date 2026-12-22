@@ -2275,3 +2275,27 @@ The package is an initial working draft only. Source collation, Sunni theologica
 Chapter 16 — *Shah Waliullah and Later Islamic Thought* — has an Urdu-first learner manuscript, separate instructor key, preliminary source register, package README, two SVG working visuals and a separate pre-drafting research dossier. It presents Hujjat Allah al-Baligha as a broad integrative work; discusses legal disagreement, ijtihad/taqlid, the four Sunni schools, irtifaqat, social/economic thought, Delhi family networks, tariqah/Shariah and later modernist/traditionalist appropriations. The four-dimensional synthesis is identified as an editorial learning framework, not a formula attributed verbatim to Waliullah. No Qur'anic or Hadith wording is quoted. No printed primary edition has been collated and no named specialist reviewer is recorded.
 
 The package is an initial working draft only. Primary-source collation, Hanafi/comparative-fiqh review, Sufi and South Asian intellectual-history review, Urdu/Arabic terminology review, educational/editorial/safeguarding/accessibility review and publication clearance remain open. Volume II placement is provisional pending D-03. Next in sequence: Chapter 17 — *Modern Philosophy and Contemporary Muslim Thinkers*.
+
+
+---
+
+### D03 — Chapter 17 production state — 22 December 2026
+
+| Measure | Current state |
+|---|---:|
+| Learner working drafts | 17 / 17 |
+| Remaining initial drafts | 0 |
+| Preliminary source registers | 17 |
+| Instructor answer keys | 17 |
+| Educational SVG assets | 22 (Chapters 02–05 and 11–17) |
+| Chapter 06–10 visuals | Deferred under their research dossiers pending specialist decisions |
+| Chapter 17 visuals | 2 original non-depictive working drafts; historical, terminology, Urdu/RTL and accessibility review pending |
+| Source leads | 40; all UNVERIFIED |
+| Approved manuscripts | 0 |
+| Open gates | D-03, D-04, D-06; scholarly, educational, editorial, Urdu/Arabic/English, safeguarding, accessibility and publication review |
+
+Chapter 17 — *Modern Philosophy and Contemporary Muslim Thinkers* — has an Urdu-first learner manuscript, separate instructor key, preliminary source register, package README, two SVG working visuals and a separate pre-drafting research dossier. The chapter covers the epistemological turn, suspicion/genealogical and postmodern critiques, analytic philosophy, contemporary Muslim intellectual projects and lifelong reading/adab. It distinguishes Nietzsche from later postmodern thinkers, analytic philosophy from logical empiricism, and the different projects of Iqbal, Mawdudi, Fazlur Rahman, Nasr, al-Faruqi, Arkoun, ʿAbduh and Nadwi. The practical activity includes a five-work reading plan and starting the first work. No Qur'anic or Hadith wording is quoted.
+
+All 40 source leads remain UNVERIFIED. The package is an initial working draft only. Primary-source collation, expert philosophical and contemporary Islamic-thought review, Urdu/English terminology review, educational/editorial/safeguarding/accessibility review and publication clearance remain open. Volume II placement is provisional pending D-03. D-03, D-04 and D-06 remain open.
+
+**D03 initial drafting pass: complete — 17/17 working drafts.** This is not scholarly, educational, doctrinal or publication approval. Next phase: evidence-based source collation and specialist review across the course.
