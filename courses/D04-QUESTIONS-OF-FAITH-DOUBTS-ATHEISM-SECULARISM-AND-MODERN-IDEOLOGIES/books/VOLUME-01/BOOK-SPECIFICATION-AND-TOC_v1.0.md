@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial first-draft production underway.** Chapters 01–06 now have initial learner manuscripts, separate instructor keys, preliminary source registers and two SVG working assets each. Chapters 07–09 remain at outline stage. The Chapter 01 package and the volume as a whole have not received scholarly, educational, safeguarding, editorial or publication approval.
+**Status: Initial first-draft production underway.** Chapters 01–07 now have initial learner manuscripts, separate instructor keys, preliminary source registers and two SVG working assets each. Chapters 08–09 remain at outline stage. The Chapter 01 package and the volume as a whole have not received scholarly, educational, safeguarding, editorial or publication approval.
 
 ## Book Identity
 
@@ -65,6 +65,10 @@ Identify philosophical assumptions behind common objections; formulate reasoned 
    - [Preliminary source register](chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
    - [Chapter package index and visual links](chapters/README.md)
 7. [The Purpose of Human Life.](chapter-outlines/CHAPTER-07-OUTLINE.md)
+   - [Learner working draft](chapters/CHAPTER-07-THE-PURPOSE-OF-HUMAN-LIFE.md)
+   - [Instructor answer key](chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+   - [Preliminary source register](chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+   - [Chapter package index and visual links](chapters/README.md)
 8. [Prophethood and Revelation.](chapter-outlines/CHAPTER-08-OUTLINE.md)
 9. [The Qur'an and Historical Questions.](chapter-outlines/CHAPTER-09-OUTLINE.md)
 
