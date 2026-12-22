@@ -2096,7 +2096,7 @@ The package covers Tawheed as the centre, creation and the human trust, worship 
 
 ## D03 — Islamic Philosophy, Logic and Critical Thinking — Current production authority and status (21 December 2026)
 
-**Current state:** **2/17 Urdu-first learner working drafts prepared.** All 17 chapters are authorised for sequential working-draft production under the project owner's course-wide decision recorded in the [D03 course README](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/README.md). This entry supersedes the older D03 Chapter 01–13 commissioning snapshots formerly recorded below this heading; those snapshots are removed from this current tracker because their "blocked" and 0/17 statements are no longer current.
+**Current state (22 December 2026):** **13/17 Urdu-first learner working drafts prepared.** All 17 chapters are authorised for sequential working-draft production under the project owner's course-wide decision recorded in the [D03 course README](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/README.md). This entry supersedes the older D03 Chapter 01–13 commissioning snapshots formerly recorded below this heading; those snapshots are removed from this current tracker because their "blocked" and 0/17 statements are no longer current.
 
 ### Completed working-draft packages
 
@@ -2105,7 +2105,7 @@ The package covers Tawheed as the centre, creation and the human trust, worship 
 
 ### Next chapter
 
-**Chapter 03 — Reason, Revelation and Experience.** Prepare one complete chapter package in syllabus order. Read its individual outline and Chapter 03 research dossier, retain the dossier's specific research cautions and resolve any outline duplication transparently. Do not introduce unsourced doctrinal or clinical claims.
+**Chapter 14 — Islamic Theology and Kalam.** Prepare one complete chapter package in syllabus order. Read its exact individual outline and full research dossier before drafting; preserve the chapter's boundaries and all source, theological and review cautions.
 
 ### Course-wide authority and gates
 
@@ -2156,3 +2156,14 @@ Committed package under the proposed Volume II workspace:
 **Outstanding work:** select and collate Arabic primary editions and approved translations of *al-Munqidh*, *Ihya*, *Maqasid al-falasifa*, *Tahafut al-falasifa* and Ibn Rushd's *Tahafut al-tahafut*; verify the twenty discussions and three severe judgements against the selected edition; review the seventeenth discussion's competing causality interpretations; verify the bodily-resurrection comparison; authenticate any Hadith before future use; appoint and record the required specialists; complete Urdu/Arabic, educational, safeguarding, visual/accessibility and publication reviews. D-03, D-04 and D-06 remain open.
 
 **Next authorised chapter:** D03 Chapter 13 — *Ibn Rushd and the Debate on Philosophy*.
+
+
+### D03 — Chapter 13 completed as an initial working package (22 December 2026)
+
+**Chapter 13 — Ibn Rushd and the Debate on Philosophy — ابن رشد اور فلسفے کے مقام پر بحث** has a six-file working package committed on `main`: learner manuscript, instructor answer key, preliminary source register, README and two SVG working visuals (debate scorecard and harmony principle card). All 30 source leads remain UNVERIFIED. No Qur'anic or Hadith wording is quoted; no printed primary edition has been collated and no named specialist reviewer is recorded.
+
+**Progress:** 13/17 learner working drafts; 4 remain. Preliminary source registers 13; instructor answer keys 13; educational SVG assets 14 (Chapters 02–05, 11, 12 and 13). Approved manuscripts 0.
+
+**Outstanding:** collate *Faṣl al-maqāl*, *Tahāfut al-tahāfut*, *Al-Kashf* and any selected legal/logic texts against approved printed editions and translations; review the three discourse modes, *taʾwīl*, legal framing and reception history with qualified specialists; complete Urdu/Arabic, educational, safeguarding, visual/accessibility and publication reviews. D-03, D-04 and D-06 remain open; Volume II placement remains provisional.
+
+**Next authorised chapter:** D03 Chapter 14 — *Islamic Theology and Kalam*.
