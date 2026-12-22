@@ -29,3 +29,25 @@ teaching material.
 3. Verify every religious source through the approved register before writing.
 4. Follow the textbook template and editorial style guide.
 5. Submit for educational, editorial and scholarly review — no self-approval.
+
+## Current production gate — 22 December 2026
+
+**Status: pre-drafting readiness; no learner manuscript has been commissioned or created.**
+
+The course has 16 individual chapter outlines across two proposed volumes. Before manuscript production begins, the following controls must be completed:
+
+1. **D-06 scholarly gate — blocking:** D04 contains Aqeedah, theology, philosophy of religion, Prophethood, revelation and Qur'anic-history questions. Obtain qualified specialist review of the blueprint and record the reviewers' scope, findings and disposition before drafting. No AI-generated or repository-only review can satisfy this gate.
+2. **D-03 volume allocation — owner decision:** the proposed 9-chapter / 7-chapter split must be approved, revised or rejected by the curriculum owner.
+3. **D-04 parts grouping — owner decision:** the proposed two-part structure must be approved, revised or rejected by the curriculum owner.
+4. **Source framework:** identify the selected printed Mushaf, Urdu translation, tafsir and Hadith editions/numbering systems before selecting any quotation. All chapter source leads must begin as UNVERIFIED; online snippets are not source verification.
+5. **Sixteen-outline audit:** compare every individual outline against the Master Curriculum Catalogue, course architecture, volume specifications, overlap register, safeguarding policy and assessment framework. Record corrections without silently changing official chapter titles or numbering.
+6. **Pastoral and safeguarding review:** distinguish intellectual questions from involuntary intrusive thoughts, personal distress and lived hardship. Do not diagnose, shame, coerce disclosure or offer religious content as a substitute for professional care.
+
+### Initial audit observations — not yet a full-course audit
+
+- Chapter 01 repeats the same content under Topic 02 and Topic 03 (“The questioner's types”). This duplication requires an authorised editorial correction or an explicit decision to retain it; do not silently invent a replacement topic.
+- The Volume I contents page has inconsistent punctuation in chapter titles compared with the catalogue's title conventions. Catalogue titles remain authoritative.
+- The consolidated outline currently presents the volume and parts allocations as proposals, not approvals.
+
+**Production rule:** do not begin Chapter 01 manuscript drafting until the D-06 scholarly gate and required curriculum-owner decisions have documented dispositions. Once cleared, produce one complete chapter package at a time, in official syllabus order, and keep working drafts distinct from reviewed or approved manuscripts.
+
