@@ -2,7 +2,7 @@
 ## Islamic Ethics and the Challenges of the Twenty-First Century
 
 **Volume:** I of I · **Planned chapters:** 15  
-**Current production state:** Chapters 01–10 have initial Urdu-first working packages; Chapters 11–15 remain outline-only.  
+**Current production state:** Chapters 01–11 have initial Urdu-first working packages; Chapters 12–15 remain outline-only.  
 **Approval state:** No D06 chapter manuscript is approved.
 
 ## Chapter status
@@ -19,12 +19,22 @@
 | 08 | Reproductive Technologies and Family Ethics | [Learner manuscript](CHAPTER-08-REPRODUCTIVE-TECHNOLOGIES-AND-FAMILY-ETHICS.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 09 | Organ Donation and Transplantation | [Learner manuscript](CHAPTER-09-ORGAN-DONATION-AND-TRANSPLANTATION.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 10 | Genetics and Emerging Biotechnology | [Learner manuscript](CHAPTER-10-GENETICS-AND-EMERGING-BIOTECHNOLOGY.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 11 | Artificial Intelligence and Human Dignity | [Outline](../chapter-outlines/CHAPTER-11-OUTLINE.md) | — | — | 0 | Outline only |
+| 11 | Artificial Intelligence and Human Dignity | [Learner manuscript](CHAPTER-11-ARTIFICIAL-INTELLIGENCE-AND-HUMAN-DIGNITY.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 12 | Privacy, Surveillance and Consent | [Outline](../chapter-outlines/CHAPTER-12-OUTLINE.md) | — | — | 0 | Outline only |
 | 13 | Public Health and Community Welfare | [Outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | 0 | Outline only |
 | 14 | New Ethical Questions and Qualified Ijtihad | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
 | 15 | Responsible Decision-Making in Contemporary Society | [Outline](../chapter-outlines/CHAPTER-15-OUTLINE.md) | — | — | 0 | Outline only |
 
+
+## Chapter 11 package
+
+- [Package README](CHAPTER-11-README.md)
+- [Pending work](pending-work/CHAPTER-11-PENDING-WORK.md)
+- [AI ethics framework card](visuals/CHAPTER-11-AI-ETHICS-FRAMEWORK.svg)
+- [Believer's AI engagement guide](visuals/CHAPTER-11-BELIEVER-ENGAGEMENT-GUIDE.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-11-OUTLINE.md)
+
+The chapter addresses algorithmic bias and justice, automation and dignity of work, technical autonomy versus moral agency, human dignity and the soul, transhumanism, and a Muslim technologist's responsibilities. It records IIFA Resolution 258 (3/26) as a conditional contemporary fiqh resolution and notes that the question of AI legal personality remains open for further study. India AI Governance Guidelines, AIGEG and the 2026 SGI amendment rules are separately scoped. Specific Barelvi Hanafi, AI technical/safety, labour and current legal reviews remain open; surveillance detail is reserved for Chapter 12.
 
 ## Chapter 10 package
 
@@ -124,5 +134,5 @@ The chapter distinguishes the religious prohibition of suicide from the pastoral
 - [Ethics method flowchart](visuals/CHAPTER-01-ETHICS-METHOD-FLOWCHART.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-01-OUTLINE.md)
 
-**First-draft coverage:** 10/15 learner manuscripts, 10/15 instructor answer keys, 10/15 preliminary source registers, 20 original SVG visuals.  
+**First-draft coverage:** 11/15 learner manuscripts, 11/15 instructor answer keys, 11/15 preliminary source registers, 22 original SVG visuals.  
 **Approved manuscripts:** 0. All source verification, specialist scholarly, educational, language, safeguarding, accessibility, editorial and publication gates remain open.
