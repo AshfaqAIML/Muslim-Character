@@ -6,7 +6,7 @@
 
 **All 17 chapters are authorised for sequential working-draft production; specialist review and approval remain separate gates.**
 
-The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have research and specialist-review dossiers. Chapters 01–09 now have Urdu-first learner working drafts. Each of Chapters 01–09 has a preliminary source register and instructor answer key. Chapters 02–05 each have two original educational SVG visuals. Chapter 06's two proposed visuals remain deferred pending specialist approval; Chapter 07's two visuals remain deferred under its research dossier until positions, terms and examples are approved. Chapter 08's two visuals remain deferred until philosophical, theological and neuroscience reviewers approve their concepts and labels. Chapters 10–17 remain authorised for sequential drafting.
+The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have research and specialist-review dossiers. Chapters 01–10 now have Urdu-first learner working drafts. Each of Chapters 01–10 has a preliminary source register and instructor answer key. Chapter 10's two proposed visuals remain deferred under its research dossier pending specialist review. Chapters 02–05 each have two original educational SVG visuals. Chapter 06's two proposed visuals remain deferred pending specialist approval; Chapter 07's two visuals remain deferred under its research dossier until positions, terms and examples are approved. Chapter 08's two visuals remain deferred until philosophical, theological and neuroscience reviewers approve their concepts and labels. Chapters 10–17 remain authorised for sequential drafting.
 
 ### Course-wide drafting authorisation
 
@@ -112,9 +112,9 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - Planned volumes: 2 · Planned chapters: 17
 - Target age: 17+ · Prerequisites: A02, D01 and D02
 - Primary language: Urdu (Arabic for verified revealed texts; English supplementary)
-- Learner manuscripts: **9 working drafts / 17 authorised** (8 remain to be drafted)
-- Preliminary source registers: **9**
-- Teacher answer keys: **9**
+- Learner manuscripts: **10 working drafts / 17 authorised** (7 remain to be drafted)
+- Preliminary source registers: **10**
+- Teacher answer keys: **10**
 - Chapter 02 educational SVG visuals: **2**
 - Chapter 03 educational SVG visuals: **2**
 - Chapter 04 educational SVG visuals: **2**
@@ -123,7 +123,7 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - Chapter 08 visual assets: **deferred pending philosophical, theological and neuroscience review** (not included in the total)
 - Total educational SVG visuals: **8**
 - Approved manuscripts: **0**
-- Current stage: **9/17 working drafts prepared; all 17 authorised for sequential drafting**. D-03, D-04 and D-06 remain open as structural/review gates**
+- Current stage: **10/17 working drafts prepared; all 17 authorised for sequential drafting**. D-03, D-04 and D-06 remain open as structural/review gates**
 
 ## Chapter commissioning sequence
 
@@ -143,3 +143,7 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - [Chapter 09 instructor answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
 - [Chapter 09 preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
 - [Chapter 09 production package README](books/VOLUME-01/chapters/CHAPTER-09-README.md)
+- [Chapter 10 — Early Muslim Philosophical Traditions learner working draft](books/VOLUME-02/chapters/CHAPTER-10-EARLY-MUSLIM-PHILOSOPHICAL-TRADITIONS.md)
+- [Chapter 10 instructor answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Chapter 10 preliminary source register](books/VOLUME-02/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Chapter 10 production package README](books/VOLUME-02/chapters/CHAPTER-10-README.md)
