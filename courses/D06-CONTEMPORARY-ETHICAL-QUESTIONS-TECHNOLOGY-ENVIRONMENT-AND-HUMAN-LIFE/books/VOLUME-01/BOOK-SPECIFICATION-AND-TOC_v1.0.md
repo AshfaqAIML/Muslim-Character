@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Architecture status:** The book specification and 15 chapter outlines remain planning documents. Initial Urdu-first working packages for Chapters 01–03 were committed on 22 December 2026; Chapters 04–15 remain outline-only. No chapter has been approved by qualified scholars, and all religious quotations require source verification before use.
+**Architecture status:** The book specification and 15 chapter outlines remain planning documents. Initial Urdu-first working packages for Chapters 01–04 were committed on 22 December 2026; Chapters 05–15 remain outline-only. No chapter has been approved by qualified scholars, and all religious quotations require source verification before use.
 
 ## Book Identity
 
