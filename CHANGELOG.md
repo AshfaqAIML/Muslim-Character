@@ -738,3 +738,14 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Updated the A03 README, chapter index, asset register, completion status, consolidated chapters outline, course architecture, central course-status ledger, architecture tracker, main course directory and changelog.
 - A03 first-draft progress: **12/12 manuscripts and 12/12 separate answer keys**, with **14 original non-depictive SVGs**. This completes the first editorial drafting sequence only.
 - Printed-source collation, Hadith edition/numbering checks, qualified Hanafi scholarly review, educational, Urdu, safeguarding, accessibility, cumulative assessment, final production QA and publication gates remain open. No fatwa or publication clearance is implied.
+
+## 22 December 2026 — D04 Chapter 09 initial editorial package
+
+- Added the Urdu-primary learner working manuscript for **D04 — Chapter 09: The Qur'an and Historical Questions**, aligned with the controlling outline's preservation/manuscript evidence, borrowing and chronology critiques, and archaeology/concordism topics.
+- Added a separate instructor answer key, preliminary source register, chapter README and pending-work checklist.
+- Added two original, non-depictive SVG learning resources: the **Manuscript Evidence Table** and **Critique Response Outline**.
+- The manuscript distinguishes faith commitments, historical propositions and scholarly inference; it treats Birmingham folios and the Sana'a palimpsest with stated limits; and it does not claim a definitive identification for Noah's flood site or Pharaoh.
+- No Qur'anic Arabic text, translated verse, Hadith wording or unverified scholarly quotation is reproduced. Source leads remain **UNVERIFIED**; historical and archaeological statements carry explicit verification tasks.
+- Updated the Volume I chapter index, Volume I specification and D04 course README/status from Chapters 01–08 to Chapters 01–09 initial packages.
+- D04 first-draft progress: **9/16 learner manuscripts, 9/16 instructor keys, 9/16 preliminary source registers and 18 original SVG assets**. Chapters 10–16 remain outline-only.
+- Manuscript-source collation, qualified manuscript/qira'at and Sunni Aqeedah/Tafsir review, early Islamic history, Late Antique and comparative-religion review, specialist Egyptology/archaeology/geology review, educational, Urdu/Arabic, safeguarding, accessibility, visual rendering, editorial and publication gates remain open. This is not scholarly approval or publication clearance.
