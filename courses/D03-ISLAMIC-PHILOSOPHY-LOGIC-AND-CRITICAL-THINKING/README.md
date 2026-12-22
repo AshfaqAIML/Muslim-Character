@@ -103,6 +103,12 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - [Chapter 12 pre-drafting research and review dossier](books/VOLUME-02/research-dossiers/CHAPTER-12-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
 - [Chapter 13 — Ibn Rushd and the Debate on Philosophy outline](books/VOLUME-02/chapter-outlines/CHAPTER-13-OUTLINE.md)
 - [Chapter 13 pre-drafting research and review dossier](books/VOLUME-02/research-dossiers/CHAPTER-13-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
+- [Chapter 13 — Ibn Rushd and the Debate on Philosophy learner working draft](books/VOLUME-02/chapters/CHAPTER-13-IBN-RUSHD-AND-THE-DEBATE-ON-PHILOSOPHY.md)
+- [Chapter 13 instructor answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- [Chapter 13 preliminary source register](books/VOLUME-02/chapters/source-registers/CHAPTER-13-SOURCE-REGISTER.md)
+- [Chapter 13 production package README](books/VOLUME-02/chapters/CHAPTER-13-README.md)
+- [Chapter 13 debate scorecard SVG](books/VOLUME-02/chapters/visuals/CHAPTER-13-DEBATE-SCORECARD.svg)
+- [Chapter 13 harmony principle card SVG](books/VOLUME-02/chapters/visuals/CHAPTER-13-HARMONY-PRINCIPLE-CARD.svg)
 - [Chapter 14 — Islamic Theology and Kalam outline](books/VOLUME-02/chapter-outlines/CHAPTER-14-OUTLINE.md)
 - [Chapter 14 pre-drafting research and specialist-review dossier](books/VOLUME-02/research-dossiers/CHAPTER-14-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
 
