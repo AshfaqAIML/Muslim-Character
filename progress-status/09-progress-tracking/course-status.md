@@ -1,3 +1,17 @@
+### D05 — Chapter 07 initial Urdu-first working package — 22 December 2026
+
+**Cyberbullying and Digital Harm (سائبر بُلنگ اور ڈیجیٹل نقصان)** now has an initial seven-file Urdu-first package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original bilingual SVG working visuals, package README and pending-work checklist.
+
+The manuscript follows the controlling outline's three topics: bullying's forms (harassment, exclusion, rumours, digital reach and permanence, and understanding harmful conduct without excusing it); targets and bystanders (save relevant evidence safely, block/mute, report, tell a trusted person, avoid retaliation and support safely); and parents/community (non-diagnostic warning signs, no-punish reporting and school/platform escalation).
+
+The package adopts a strict safeguarding boundary: do not ask learners to disclose actual incidents or private messages; do not investigate, interrogate, confront or mediate abuse allegations; and never download, screenshot, copy, forward or display sexual imagery involving children. A genuine disclosure must follow the institution's current safeguarding protocol and competent-authority pathway, with C05 Chapter 12 retained as the detailed child-protection reference.
+
+Religious references remain research leads only (al-Hujurat 49:11–12 and al-Ahzab 33:70); no Qur'anic or Hadith wording is quoted. UNICEF and UNESCO guidance and the Government of India's cybercrime portal are recorded as preliminary locators, not universal legal directions. India/J&K legal, child-safeguarding, digital-safety, scholarly, educational, Urdu/Arabic, accessibility and editorial review remain open.
+
+**D05 first-draft state: 7/15 learner manuscripts, 7/15 instructor keys, 7/15 preliminary source registers and 14 original SVG working visuals.**
+
+---
+
 ### D05 — Chapter 06 initial Urdu-first working package — 22 December 2026
 
 **Privacy, Personal Data and Consent (رازداری، ذاتی معلومات اور رضامندی)** now has an initial seven-file Urdu-first package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original bilingual SVG working visuals, package README and pending-work checklist.
