@@ -1,3 +1,17 @@
+### D06 — Chapter 07 initial Urdu-first working package — 22 December 2026
+
+**Healthcare and Medical Ethics (صحت اور طبی اخلاقیات)** now has an initial seven-file package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, package README and pending-work checklist.
+
+The chapter follows the controlling three-topic structure: (1) patient dignity, privacy, informed consent, treatment-seeking and the physician as trustee; (2) truthful and compassionate disclosure, patient-selected family involvement and treatment refusal; and (3) euthanasia, life-support treatment and palliative care. The practical application is an Advance-Care Values Statement for family discussion; it is expressly not a legally operative Advance Medical Directive or instruction to withdraw treatment.
+
+The manuscript distinguishes active euthanasia from refusal of treatment, withholding/withdrawing treatment in narrowly defined circumstances and palliative care. The India section uses the MoHFW Patients' Rights Charter with implementation caveats and the Supreme Court's *Harish Rana v Union of India*, 2026 INSC 222, dated 11 March 2026. It does not authorize families to make unilateral withdrawal decisions. International and comparative sources are bounded by their scope; the AMJA recommendations are not represented as a Barelvi/Hanafi fatwa.
+
+Qur'anic, Hadith and specifically Hanafi/Ahl-e-Sunnat source leads remain UNVERIFIED pending exact-edition collation and qualified review. Clinical, palliative-care, Indian legal, Urdu/Arabic, educational, safeguarding, accessibility, editorial and publication reviews remain OPEN. No medical advice, legal opinion, fatwa, scholarly approval or publication clearance is claimed.
+
+**D06 first-draft baseline after Chapter 07:** 7/15 learner manuscripts, 7/15 instructor keys, 7/15 preliminary source registers, 14 original SVG working visuals; 0 approved manuscripts.
+
+---
+
 ### D06 — Chapter 06 initial Urdu-first working package — 22 December 2026
 
 **Climate Change and Collective Responsibility (موسمیاتی تبدیلی اور اجتماعی ذمہ داری)** now has an initial seven-file working package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, package README and pending-work checklist.
@@ -1115,7 +1129,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | D03 — Islamic Philosophy, Logic and Critical Thinking | 2 | Course architecture, two proposed volume specifications and 17 chapter outlines exist; Chapter 01–14 pre-drafting research/review dossiers committed; no manuscript | 0 / 17 manuscripts | Pre-drafting; D-06 specialist review, D-03/D-04 owner decisions, Chapter 02–03 outline discrepancies and Chapter 06–13 specialist reviews open |
 | D04 — Questions of Faith | 2 | Chapters 01–16 initial Urdu-primary packages committed: 16 learner manuscripts, 16 instructor keys, 16 preliminary source registers and 32 SVGs; all 16 outlines audited | 16 / 16 manuscripts | First-draft set complete; proceed to whole-course owner review of both provisional volumes and D-03/D-04 decisions, followed by D-06 qualified Aqeedah/Kalam, Prophethood/Revelation, Hadith, philosophy of religion, argumentation, comparative-religion, classical-source, education, Urdu/Arabic, pastoral/safeguarding, accessibility, editorial and publication review before release |
 | D05 — Digital Muslim | 1 | Chapter 01 initial Urdu-first package committed; Chapters 02–15 remain outline-only; all source leads UNVERIFIED | 1 / 15 manuscripts | First-draft production underway; source verification, qualified scholarly, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open |
-| D06 — Contemporary Islamic Ethics | 1 | Chapters 01–06 initial Urdu-first seven-file working packages; Chapters 07–15 outline-only; religious and classical source leads UNVERIFIED | 6 / 15 manuscripts | First-draft production underway; scholarly, environmental-science, interdisciplinary, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open |
+| D06 — Contemporary Islamic Ethics | 1 | Chapters 01–07 initial Urdu-first seven-file working packages; Chapters 08–15 outline-only; religious and classical source leads UNVERIFIED | 7 / 15 manuscripts | First-draft production underway; scholarly, environmental-science, interdisciplinary, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open |
 | D07 — Islamic Economics and Wealth | 1 | No manuscript workspace found | 0 / planned | Planned |
 | D08 — Comparative Religion | 1 | No manuscript workspace found | 0 / planned | Planned |
 
