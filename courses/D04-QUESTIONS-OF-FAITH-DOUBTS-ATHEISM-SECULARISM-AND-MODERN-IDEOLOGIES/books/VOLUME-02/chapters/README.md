@@ -30,14 +30,26 @@
 
 **Production state:** Initial Urdu-primary learner working draft and six supporting files committed. Source collation and qualified review of philosophy of religion, consciousness, evolutionary epistemology, metaethics, cosmology/physics, Sunni Aqeedah/Kalam, education, Urdu/English terminology, safeguarding, accessibility and publication remain open.
 
+## Chapter 12 — Secularism and Its Different Meanings
+
+- [Learner manuscript](CHAPTER-12-SECULARISM-AND-ITS-DIFFERENT-MEANINGS.md)
+- [Instructor answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Secularism's three senses](visuals/CHAPTER-12-SECULARISM-THREE-SENSES.svg)
+- [Minority guidance summary](visuals/CHAPTER-12-MINORITY-GUIDANCE-SUMMARY.svg)
+- [Package README](CHAPTER-12-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-12-PENDING-WORK.md)
+- [Controlling detailed outline](../chapter-outlines/CHAPTER-12-OUTLINE.md)
+
+**Production state:** Initial Urdu-primary learner working draft and six supporting files committed. The manuscript distinguishes institutional separation, secularisation and exclusionary ideological secularism; assesses each through Islamic principles; and addresses minority citizenship, constitutional rights, civic cooperation and identity. Source collation and qualified Sunni Hanafi/Ahl-e-Sunnat, political philosophy, comparative history, Indian constitutional-law, educational, Urdu/Arabic, safeguarding, accessibility, editorial and publication reviews remain open.
+
 ## Remaining Volume II sequence
 
 | Chapter | Official title | Current state |
 |---:|---|---|
-| 12 | Secularism and Its Different Meanings | Outline only |
-| 13 | Freedom, Morality and Human Responsibility | Outline only |
-| 14 | Islam and Modern Ideologies | Outline only |
-| 15 | How to Discuss Difficult Questions Respectfully | Outline only |
-| 16 | Intellectual Humility and Lifelong Learning | Outline only |
+| 13 | Freedom, Morality and Human Responsibility | Detailed outline complete; manuscript package pending |
+| 14 | Islam and Modern Ideologies | Detailed outline complete; manuscript package pending |
+| 15 | How to Discuss Difficult Questions Respectfully | Detailed outline complete; manuscript package pending |
+| 16 | Intellectual Humility and Lifelong Learning | Detailed outline complete; manuscript package pending |
 
 Continue in official catalogue order. Do not mark a draft as verified, reviewed, approved or published without the corresponding evidence and decision record.
