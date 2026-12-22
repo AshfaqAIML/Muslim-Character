@@ -5,14 +5,14 @@
 
 ## Draft package
 
-- [ ] Urdu-primary learner manuscript created and committed.
-- [ ] Separate preliminary instructor answer key created and committed.
-- [ ] Chapter-specific preliminary source register created and committed.
-- [ ] Two original non-depictive SVG working visuals created.
-- [ ] Chapter README created.
-- [ ] This pending-work checklist created.
-- [ ] All seven files fetched from GitHub main and content checked.
-- [ ] SVGs rendered and visually inspected in browser and print contexts.
+- [x] Urdu-primary learner manuscript created, committed and fetched back from main.
+- [x] Separate preliminary instructor answer key created, committed and fetched back from main.
+- [x] Chapter-specific preliminary source register created, committed and fetched back from main.
+- [x] Two original non-depictive SVG working visuals created, committed and fetched back from main.
+- [x] Chapter README created, committed and fetched back from main.
+- [x] This pending-work checklist created and fetched back from main.
+- [x] All seven files fetched from GitHub main; content, expected titles, Urdu presence and sizes checked.
+- [ ] SVGs rendered and visually inspected in browser and print contexts (basic XML structure passed; visual rendering remains open).
 - [ ] Urdu RTL rendering checked in final DOCX/PDF.
 
 ## Science accuracy and scope
