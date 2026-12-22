@@ -121,6 +121,19 @@
 
 **Production state:** Initial Urdu-first seven-file working package committed. The chapter covers gaming's possible benefits and risks, local age-rating literacy, debated research on virtual violence, loot boxes/chance mechanics as gambling-related concerns, adab inside games and a private entertainment charter. No blanket game/feature fatwa or gaming-disorder diagnosis is made. Religious leads and all human review/publication gates remain open.
 
+## Chapter 10 — Artificial Intelligence and Human Responsibility
+
+- [Learner manuscript](CHAPTER-10-ARTIFICIAL-INTELLIGENCE-AND-HUMAN-RESPONSIBILITY.md)
+- [Teacher answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [AI explainer card](visuals/CHAPTER-10-AI-EXPLAINER-CARD.svg)
+- [Responsible stewardship checklist](visuals/CHAPTER-10-STEWARDSHIP-CHECKLIST.svg)
+- [Package README](CHAPTER-10-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-10-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-10-OUTLINE.md)
+
+**Production state:** Initial Urdu-first seven-file working package committed. The manuscript explains AI pattern-learning, limits and hype; maker/provider/deployer/user responsibility; algorithmic bias; work and wealth disruption; human verification and AI for public service. AI is not treated as a moral decision-maker, and no AI-specific fatwa or job-loss prediction is made. All human review and publication gates remain open.
+
 ## Official chapter sequence
 
 1. Technology as a Human Tool — initial package committed; review pending.
@@ -132,7 +145,7 @@
 7. Cyberbullying and Digital Harm — outline only.
 8. Online Friendships and Relationships — outline only.
 9. Gaming, Entertainment and Responsible Use — initial package committed; review pending.
-10. Artificial Intelligence and Human Responsibility — outline only.
+10. Artificial Intelligence and Human Responsibility — initial package committed; review pending.
 11. AI-Generated Content and Intellectual Honesty — outline only.
 12. Copyright, Plagiarism and Digital Ownership — outline only.
 13. Misinformation, Deepfakes and Verification — outline only.
