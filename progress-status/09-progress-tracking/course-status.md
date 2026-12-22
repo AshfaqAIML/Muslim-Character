@@ -1,3 +1,25 @@
+### D03 — Chapter 08 production state — 22 December 2026
+
+| Measure | Current state |
+|---|---:|
+| Learner working drafts | 8 / 17 |
+| Remaining authorised drafts | 9 |
+| Preliminary source registers | 8 |
+| Instructor answer keys | 8 |
+| Educational SVG assets | 8 (Chapters 02–05) |
+| Chapter 06 visuals | Deferred pending specialist approval |
+| Chapter 07 visuals | Deferred pending specialist approval |
+| Chapter 08 visuals | Deferred pending philosophical, theological and neuroscience approval |
+| Scholarly/educationally approved manuscripts | 0 |
+
+Chapter 08 — *The Soul, Consciousness and Human Nature* — has an Urdu-first learner manuscript, instructor answer key, preliminary source register and package README. The package files were read back from GitHub. The draft distinguishes unity and persistence of the self, Avicenna's flying-man thought experiment, substance dualism, physicalism, functionalism, qualia, the hard problem, the explanatory gap, current consciousness science, source-specific Islamic terminology, nafs descriptions, and soul survival versus bodily resurrection.
+
+No Qur'anic or Hadith wording is quoted. All 24 preliminary source leads remain UNVERIFIED; printed editions are not locked. Both proposed visuals remain deferred under the Chapter 08 research dossier pending specialist approval. Philosophy, kalam, tafsir, neuroscience, Urdu/Arabic, educational, editorial, safeguarding and accessibility reviews remain open.
+
+D-03 (volume allocation), D-04 (parts grouping) and D-06 (specialist review) remain open. This is a working draft only; no scholarly approval or publication clearance is implied.
+
+---
+
 ### D03 — Chapter 07 production state — 22 December 2026
 
 | Measure | Current state |
