@@ -1,3 +1,14 @@
+### D06 — Chapter 15 initial Urdu-first working package — 22 December 2026
+
+**Responsible Decision-Making in Contemporary Society (معاصر معاشرے میں ذمہ دارانہ فیصلہ سازی)** now has an initial seven-file working package committed on `main`: learner manuscript, separate instructor answer key, preliminary source register, two original SVG teaching visuals, chapter README and pending-work checklist.
+
+The chapter follows the controlling three-topic outline: (1) the four-step method—principles, evidence, spectrum of qualified views and deference to the relevant authority—its everyday use and teaching it to others; (2) a full public case study, written source-based reasoning, a bounded conclusion and humility; and (3) ethics as worship, intention, rights and accountability, ending with an original Urdu supplication explicitly labelled as editorially composed rather than Qur'anic or Hadith wording.
+
+The live case is the Great Indian Bustard conservation and renewable-energy transmission dispute in Rajasthan and Gujarat. The manuscript separates the Supreme Court judgment (*M.K. Ranjitsinh*, 2025 INSC 1472, 19 December 2025), official MoEFCC/PIB announcements dated 13 September and 4 October 2026, and a secondary Times of India report dated 18 December 2026. The latter is marked RECHECK-REQUIRED because the post-21 December committee record was not verified. The case is not presented as a fatwa, ijma or Barelvi Hanafi consensus. Qur'anic and classical source leads remain UNVERIFIED; no Qur'anic or Hadith wording is quoted.
+
+**D06 first-draft baseline after Chapter 15:** 15/15 learner manuscripts, 15/15 instructor keys, 15/15 preliminary source registers, 30 original SVG working visuals; 0 approved manuscripts. Qualified Barelvi Hanafi/Ahl-e-Sunnat, environmental science, power-systems engineering, Indian environmental-law, education, safeguarding, Urdu/Arabic, accessibility and publication reviews remain OPEN. No DOCX/PDF was generated.
+
+---
 ### D06 — Chapter 14 initial Urdu-first working package — 22 December 2026
 
 **New Ethical Questions and Qualified Ijtihad (نئے اخلاقی سوالات اور اہلِ اجتہاد کی رہنمائی)** now has an initial seven-file Urdu-first package committed to main: learner manuscript, separate instructor answer key, preliminary source register, two original SVG teaching visuals, chapter README and pending-work checklist.
