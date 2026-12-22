@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">کنایہ میں نیت اور سیاق</title><desc id="desc">کنایہ کے الفاظ میں نیت، دلالت حال، مذاکرہ طلاق، غضب اور قضاء و دیانة کی تعلیمی ترتیب۔</desc>
+<defs><style>
+text{font-family:'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#172033}.h{font-size:32px;font-weight:700}.t{font-size:23px}.s{font-size:19px}.box{fill:#f6f7fb;stroke:#475569;stroke-width:2;rx:16}.gold{fill:#fff2dc;stroke:#a66a16;stroke-width:2;rx:16}.green{fill:#e7f3ed;stroke:#28734d;stroke-width:2;rx:16}.line{stroke:#64748b;stroke-width:3;fill:none}
+</style></defs>
+<rect width="1200" height="820" fill="#fff"/>
+<text x="600" y="60" text-anchor="middle" class="h">کنایہ: نیت اور دلالتِ حال</text>
+<rect x="390" y="100" width="420" height="80" class="box"/>
+<text x="600" y="150" text-anchor="middle" class="t">کنایہ کا لفظ / جملہ</text>
+<path d="M600 180 V220 H300 V260 M600 220 H900 V260" class="line"/>
+<rect x="85" y="260" width="430" height="120" class="green"/>
+<text x="300" y="310" text-anchor="middle" class="h">نیت</text><text x="300" y="350" text-anchor="middle" class="s">بولنے والے کا ارادہ</text>
+<rect x="685" y="260" width="430" height="120" class="gold"/>
+<text x="900" y="310" text-anchor="middle" class="h">دلالتِ حال</text><text x="900" y="350" text-anchor="middle" class="s">ظاہر سیاق اور قرائن</text>
+<path d="M300 380 V430 H600 M900 380 V430 H600 V470" class="line"/>
+<rect x="340" y="470" width="520" height="100" class="box"/>
+<text x="600" y="510" text-anchor="middle" class="t">متن میں سیاق کی مزید تفصیل</text><text x="600" y="545" text-anchor="middle" class="s">مذاکرۂ طلاق • غضب • خصومت</text>
+<path d="M600 570 V615 H300 V650 M600 615 H900 V650" class="line"/>
+<rect x="85" y="650" width="430" height="100" class="gold"/>
+<text x="300" y="690" text-anchor="middle" class="t">قضاءً</text><text x="300" y="725" text-anchor="middle" class="s">ظاہری قضائی حکم</text>
+<rect x="685" y="650" width="430" height="100" class="green"/>
+<text x="900" y="690" text-anchor="middle" class="t">دیانةً</text><text x="900" y="725" text-anchor="middle" class="s">باطنی نیت اور ذمہ داری</text>
+<text x="600" y="790" text-anchor="middle" class="s">یہ چارٹ قدوری کے متن کا تعلیمی خلاصہ ہے، فتویٰ نہیں۔</text>
+</svg>
