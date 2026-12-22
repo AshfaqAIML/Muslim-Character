@@ -35,7 +35,7 @@ Identify philosophical assumptions behind common objections; formulate reasoned 
 | 1 | Questions About Allah, Revelation and Prophethood | Face the core doubts about existence, evil, purpose and revelation honestly. | 1–9 |
 | 2 | Modern Philosophies, Ideologies and Religious Discussion | Understand atheism, secularism and ideologies; learn respectful discussion. | 10–16 |
 
-The parts grouping is a **new editorial proposal** (decision D-04 in the inspection report) awaiting curriculum-owner approval.
+The parts grouping is a **provisional working structure** for first-draft production (decision D-04). Use it to organise the chapters; the curriculum owner will confirm or revise it during the whole-course review after all chapter drafts exist.
 
 ## Volume Architecture
 
@@ -45,7 +45,8 @@ The parts grouping is a **new editorial proposal** (decision D-04 in the inspect
 | 2 | II | Modern Philosophies, Ideologies and Religious Discussion | 7 | chapters 10–16 | [Specification](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
 
 Volume themes are quoted from the Books & Manuscript Catalogue §2; the chapter-to-volume
-allocation is a new editorial proposal (decision D-03).
+allocation is a provisional working arrangement (decision D-03) for the first-draft sequence.
+Use it now; confirm or revise it during the whole-course review after all chapter drafts exist.
 
 ## Source and Reference Requirements
 
@@ -81,9 +82,14 @@ None documented.
 
 Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md](../../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md)
 
-## Review Requirements Before Any Manuscript
+## Review Sequence and Publication Requirements
 
-Philosophy and theological questions (specialist scholarly review required)
+D04 first-draft writing may proceed before D-03, D-04 or D-06 is closed. The owner review
+of both completed volumes and all 16 chapters comes after the first-draft set. Qualified
+specialist review of the theological, philosophical, Prophethood, revelation and Qur'anic-
+history content follows that draft set and must be recorded before any manuscript is labelled
+reviewed/approved or released for publication.
 
-Publication gates: Books & Manuscript Catalogue §8 (nine gates). A coding agent may
-never declare religious content approved.
+The publication gates in the Books & Manuscript Catalogue §8 still apply. A coding agent
+may never declare religious content approved, and a working draft must not be represented
+as a verified or approved religious text.
