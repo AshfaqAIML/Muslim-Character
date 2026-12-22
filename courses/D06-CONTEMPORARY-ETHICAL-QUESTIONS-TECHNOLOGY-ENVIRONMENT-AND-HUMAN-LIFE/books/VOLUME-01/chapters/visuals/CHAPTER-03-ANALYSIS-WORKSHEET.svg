@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 950" role="img" aria-labelledby="title desc">
+  <title id="title">مقاصدی تجزیے کی عملی ورک شیٹ</title>
+  <desc id="desc">ایک مرحلہ وار تعلیمی ورک شیٹ جس میں مسئلہ واضح کرنا، حقائق کی تحقیق، متاثرہ افراد، پانچ مقاصد، درجات، نصوص و اصول، فائدہ و نقصان، ماہرین اور محتاط نتیجہ درج کرنے کے خانے ہیں۔</desc>
+  <rect x="20" y="20" width="1160" height="910" rx="24" fill="#fff"/>
+  <text x="600" y="68" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="34" text-anchor="middle" fill="#172554" direction="rtl">مقاصدی تجزیے کی عملی ورک شیٹ</text>
+  <text x="600" y="104" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="19" text-anchor="middle" fill="#475569" direction="rtl">کسی حکم یا فتویٰ سے پہلے مسئلہ، ثبوت، حقوق اور حدود واضح کریں۔</text>
+  <g font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" direction="rtl">
+    <g fill="#eff6ff" stroke="#1d4ed8" stroke-width="3">
+      <rect x="120" y="135" width="960" height="76" rx="14"/>
+      <rect x="120" y="230" width="960" height="76" rx="14"/>
+      <rect x="120" y="325" width="960" height="76" rx="14"/>
+      <rect x="120" y="420" width="960" height="76" rx="14"/>
+      <rect x="120" y="515" width="960" height="76" rx="14"/>
+      <rect x="120" y="610" width="960" height="76" rx="14"/>
+      <rect x="120" y="705" width="960" height="76" rx="14"/>
+      <rect x="120" y="800" width="960" height="76" rx="14"/>
+    </g>
+    <g fill="#1e3a8a" font-size="25">
+      <text x="1040" y="182" text-anchor="end">۱۔ اصل مسئلہ کیا ہے؟</text>
+      <text x="1040" y="277" text-anchor="end">۲۔ کون سے حقائق ثابت اور غیر یقینی ہیں؟</text>
+      <text x="1040" y="372" text-anchor="end">۳۔ کون متاثر ہوتا ہے؟</text>
+      <text x="1040" y="467" text-anchor="end">۴۔ پانچوں مقاصد میں سے کون متعلق ہے؟</text>
+      <text x="1040" y="562" text-anchor="end">۵۔ ضروریات، حاجیات یا تحسینیات؟</text>
+      <text x="1040" y="657" text-anchor="end">۶۔ نصوص، اصول اور حقوق کی حدود کیا ہیں؟</text>
+      <text x="1040" y="752" text-anchor="end">۷۔ فائدہ، نقصان اور کم ضرر متبادل؟</text>
+      <text x="1040" y="847" text-anchor="end">۸۔ کن ماہرین سے رجوع اور نتیجے کی حد؟</text>
+    </g>
+  </g>
+  <g stroke="#64748b" stroke-width="4" fill="none">
+    <path d="M600 211 L600 226 M600 306 L600 321 M600 401 L600 416 M600 496 L600 511 M600 591 L600 606 M600 686 L600 701 M600 781 L600 796"/>
+  </g>
+  <text x="600" y="908" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="18" text-anchor="middle" fill="#475569" direction="rtl">یہ تجزیاتی مدد ہے، عددی اسکور نہیں اور خودکار فتویٰ بھی نہیں۔</text>
+</svg>
