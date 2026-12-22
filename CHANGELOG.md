@@ -1,3 +1,15 @@
+## 22 December 2026 — D04 Chapter 01 initial Urdu-first working package
+
+- Added the learner manuscript for Chapter 01 — *Why Do People Ask Difficult Questions?* (approximately 30,090 characters; 448 lines), written primarily in Urdu for the 14–25 age range.
+- Added a separate instructor answer key, preliminary chapter-specific source register, package README and chapter pending-work checklist.
+- Added two original accessible, non-depictive SVG working assets: Questions Welcome Poster and Question Journal Worksheet.
+- Preserved the official chapter title and number. The supplied outline repeats Topic 02 as Topic 03; the working manuscript provisionally uses “Formulating a question clearly” as Topic 03, following the proposed correction in the D04 owner decision sheet. This remains for owner review after both volumes and all chapters are drafted.
+- The learner manuscript contains no verbatim Qur'anic Arabic, Qur'anic translation, Hadith text or classical quotation. Qur'an 2:260 and 16:125 are research leads only; all source checks and qualified review remain open.
+- Updated the Volume I chapter index and specification, D04 README, central course directory, live course-status dashboard, central pending-work tracker and changelog.
+- Read all seven new package files back from GitHub. No scholarly approval, source verification, visual rendering inspection or publication clearance is claimed.
+
+---
+
 ## 22 December 2026 — D04 draft-first production authorised
 
 - Withdrawn the former D04 requirement to obtain D-03 volume allocation, D-04 parts grouping and D-06 specialist review before beginning Chapter 01.
