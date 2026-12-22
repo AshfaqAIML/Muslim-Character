@@ -1,3 +1,18 @@
+## 22 December 2026 — D04 Chapter 13 package committed
+
+- Added the Urdu-primary initial learner working draft for **Chapter 13 — Freedom, Morality and Human Responsibility (آزادی، اخلاق اور انسانی ذمہ داری)**.
+- Added the separate preliminary instructor answer key, chapter-specific source register, package README, pending-work checklist and two original non-depictive SVG working visuals.
+- Covered evolutionary accounts of moral tendencies and the difference between causal explanation and moral justification; contractualist and constructivist moral projects; the moral-atheist phenomenon without stereotyping; the is–ought gap; normativity; and the authority for moral reform.
+- Connected the Islamic ethical account to divine knowledge, wisdom and justice, reason and revelation, ethical life as worship, and human responsibility through knowledge, intention, capacity, coercion, circumstances and repair.
+- Kept detailed Euthyphro, Ash'ari/Maturidi and metaethical treatment cross-referenced to D03 Chapter 09; kept the full Qadr treatment with A02/D03 to avoid duplication.
+- No Qur'anic Arabic, translated verse, Hadith wording or unverified classical quotation is reproduced. All research leads remain UNVERIFIED pending full-text/edition collation and specialist review.
+- Read back all seven package files from GitHub main. Both SVGs passed checks for the presence of SVG, title and description elements; visual rendering, Urdu typography and accessibility review remain pending.
+- Updated the Chapter 13 outline, consolidated D04 outline, Volume II chapter index/specification, D04 course README/architecture, root courses directory, central progress trackers and this changelog.
+- D04 first-draft status: **13/16 learner packages, 13/16 instructor answer keys, 13/16 preliminary source registers and 26 SVG working assets**. Chapters 14–16 remain to be drafted. Approved manuscripts: **0/16**.
+- Qualified Sunni Hanafi/Ahl-e-Sunnat Aqeedah/Kalam, metaethics, evolutionary theory, philosophy of religion, educational, Urdu/Arabic, safeguarding, accessibility, editorial and publication reviews remain open. This is not scholarly approval or publication clearance.
+
+---
+
 ## 22 December 2026 — D04 Volume II detailed outlines completed and Chapter 12 package committed
 
 - Expanded the remaining Volume II Chapter 12–16 outlines into detailed teaching plans while preserving the Master Curriculum Catalogue titles, purposes, learning objectives and official three-topic boundaries.
