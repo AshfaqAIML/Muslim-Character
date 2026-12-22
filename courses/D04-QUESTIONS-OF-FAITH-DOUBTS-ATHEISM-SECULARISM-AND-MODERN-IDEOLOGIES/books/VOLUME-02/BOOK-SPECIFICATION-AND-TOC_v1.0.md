@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial first-draft production underway.** Chapters 10–14 have initial Urdu-primary learner manuscripts, separate instructor keys, preliminary source registers, two SVG working visuals each, package READMEs and pending-work checklists. Chapters 15–16 now have detailed working outlines; their manuscripts remain pending. No manuscript in this volume has received scholarly, educational, safeguarding, editorial or publication approval.
+**Status: Initial first-draft production underway.** Chapters 10–15 have initial Urdu-primary learner manuscripts, separate instructor keys, preliminary source registers, two SVG working visuals each, package READMEs and pending-work checklists. Chapter 16 has a detailed working outline; its manuscript remains pending. No manuscript in this volume has received scholarly, educational, safeguarding, editorial or publication approval.
 
 ## Book Identity
 
@@ -15,12 +15,12 @@
 
 ## Current drafting status
 
-- Initial chapter packages: **5/7** (Chapters 10–14).
+- Initial chapter packages: **6/7** (Chapters 10–15).
 - Learner working manuscripts: 5/7.
 - Instructor answer keys: 5/7.
 - Preliminary source registers: 5/7.
-- Original SVG working visuals: 10.
-- Chapters 14–16 have detailed outlines; their manuscript packages remain pending.
+- Original SVG working visuals: 12.
+- Chapter 16 has a detailed outline; its manuscript package remains pending.
 - Approved manuscripts: 0/7.
 
 See the [Volume II chapter index](chapters/README.md) for the package and production state.
