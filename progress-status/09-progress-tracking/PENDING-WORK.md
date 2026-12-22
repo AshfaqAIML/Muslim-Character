@@ -1,3 +1,21 @@
+## D06 Chapter 15 — Responsible Decision-Making in Contemporary Society
+
+Initial Urdu-first seven-file package committed on 22 December 2026. All items remain **OPEN**:
+- [ ] Verify all Qur'anic anchors against the selected printed Mushaf, Kanz-ul-Iman and relevant tafsir; no exact text is quoted yet.
+- [ ] Complete any Hadith takhrij only if a report is added; none is quoted in this version.
+- [ ] Collate exact classical Hanafi / Ahl-e-Sunnat sources and edition/section details; obtain qualified Barelvi Hanafi review of maqasid, maslahah, harm, intention and ethics as worship.
+- [ ] Obtain Indian environmental-law review of *M.K. Ranjitsinh*, 2025 INSC 1472, and verify the scope of the Supreme Court's directions.
+- [ ] Obtain ornithology/ecology and power-systems engineering review of GIB habitat, transmission lines, mitigation and alternatives.
+- [ ] Verify Rajasthan/Gujarat implementation records, including the district meeting reportedly scheduled for 21 December 2026; do not treat the 18 December news story as official proof.
+- [ ] Recheck 13 September and 4 October 2026 PIB updates; distinguish captive-breeding facility totals, wild releases, wild population estimates and habitat targets.
+- [ ] Retrieve and review the scientific studies referenced by the Court before relying on their details.
+- [ ] Complete educational, Urdu/Arabic, RTL, safeguarding, accessibility, SVG rendering, editorial and publication reviews.
+- [ ] Read back all seven chapter files and the updated course/index/tracker records; test README relative links.
+
+**D06 baseline:** 15/15 initial learner manuscripts, 15/15 instructor keys, 15/15 preliminary source registers, 30 original SVG working visuals; **0 approved manuscripts**. Production completion is not scholarly approval or publication release.
+
+---
+
 ## D06 Chapter 14 — New Ethical Questions and Qualified Ijtihad
 
 Initial Urdu-first seven-file working package committed on 22 December 2026. The package links are in the D06 Volume I chapter index.
