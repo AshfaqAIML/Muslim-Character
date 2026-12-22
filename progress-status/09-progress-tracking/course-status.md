@@ -1,3 +1,24 @@
+### D03 — Chapter 11 production state — 22 December 2026
+
+| Measure | Current state |
+|---|---:|
+| Learner working drafts | 11 / 17 |
+| Remaining authorised drafts | 6 |
+| Preliminary source registers | 11 |
+| Instructor answer keys | 11 |
+| Educational SVG assets | 10 (Chapters 02–05 and 11) |
+| Chapter 06–10 visuals | Deferred under their research dossiers pending specialist approval |
+| Chapter 11 visuals | 2 original non-depictive working drafts; accuracy/accessibility review pending |
+| Scholarly/educationally approved manuscripts | 0 |
+
+Chapter 11 — *Al-Kindi, Al-Farabi and Ibn Sina* — has an Urdu-first learner manuscript, separate instructor answer key, preliminary source register, package README and two SVG working visuals. The chapter profiles al-Kindi's Arabic-language philosophical project and intellectual openness; al-Farabi's logic, classification of sciences and virtuous city; and Ibn Sina's suspended/flying man, Necessary Existent and *Canon of Medicine*. It presents later reception through selective appropriation, critique and refinement, with only a brief preview of al-Ghazali and Fakhr al-Din al-Razi to preserve Chapters 12 and 14 boundaries.
+
+No Qur'anic or Hadith wording is quoted. All preliminary source leads remain UNVERIFIED; no printed primary edition has been collated. The SVGs are drafts, not approved teaching assets. Historical, philosophy, logic, kalam, history-of-medicine, Urdu/Arabic, educational, editorial, safeguarding and accessibility reviews remain open.
+
+D-03 (volume allocation), D-04 (parts grouping) and D-06 (specialist review) remain open. The proposed Volume II location is provisional. This is a working draft only; no scholarly approval or publication clearance is implied.
+
+---
+
 ### D03 — Chapter 10 production state — 22 December 2026
 
 | Measure | Current state |
