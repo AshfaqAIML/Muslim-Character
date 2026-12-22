@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1050" viewBox="0 0 1500 1050" role="img" aria-labelledby="title desc">
+<title id="title">شاہ ولی اللہ کے علمی منصوبے کی چار جہتیں — Four-Dimension Synthesis</title>
+<desc id="desc">A four-part Urdu-first educational diagram for Shah Waliullah's intellectual project: scriptural and juristic; intellectual and explanatory; spiritual and ethical; social and public. The four domains are linked without being collapsed into one another. This is an editorial teaching framework, not Shah Waliullah's own four-part taxonomy.</desc>
+<rect width="1500" height="1050" rx="36" fill="#f5f4ef"/>
+<rect x="34" y="34" width="1432" height="982" rx="28" fill="#fff" stroke="#34465a" stroke-width="3"/>
+<text x="750" y="102" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="42" font-weight="700" fill="#1e3146" direction="rtl">شاہ ولی اللہ کے علمی منصوبے کی چار جہتیں</text>
+<text x="750" y="147" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#58697a">Four-Dimension Synthesis · Editorial learning framework</text>
+<rect x="470" y="183" width="560" height="112" rx="22" fill="#243d58"/>
+<text x="750" y="226" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="31" font-weight="700" fill="#fff" direction="rtl">علمی ربط، مگر علمی فرق کے ساتھ</text>
+<text x="750" y="265" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#e6edf3">Connection without collapsing disciplinary boundaries</text>
+<path d="M750 295 V330 M750 330 H375 V372 M750 330 H1125 V372 M750 330 V650" fill="none" stroke="#78899a" stroke-width="4" stroke-linecap="round"/>
+<path d="M375 590 V650 H1125 V590 M375 650 V696 M1125 650 V696" fill="none" stroke="#78899a" stroke-width="4" stroke-linecap="round"/>
+<rect x="85" y="372" width="580" height="218" rx="22" fill="#eef3f7" stroke="#6a849d" stroke-width="3"/>
+<rect x="85" y="372" width="580" height="58" rx="22" fill="#d8e4ee"/>
+<text x="375" y="411" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="29" font-weight="700" fill="#203b55" direction="rtl">نصوصی اور فقہی جہت</text>
+<text x="375" y="465" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="24" fill="#24394d" direction="rtl">قرآن · حدیث · فقہ · اصول</text>
+<text x="375" y="507" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="23" fill="#24394d" direction="rtl">اجتہاد · تقلید · اختلاف</text>
+<text x="375" y="551" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#526578">Sources · Legal method · Juristic diversity</text>
+<rect x="835" y="372" width="580" height="218" rx="22" fill="#f6f1e7" stroke="#9e8861" stroke-width="3"/>
+<rect x="835" y="372" width="580" height="58" rx="22" fill="#ede1c9"/>
+<text x="1125" y="411" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="29" font-weight="700" fill="#4a3d27" direction="rtl">فکری اور توضیحی جہت</text>
+<text x="1125" y="465" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="24" fill="#4a402f" direction="rtl">عقل · حکمت · انسانی فطرت</text>
+<text x="1125" y="507" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="23" fill="#4a402f" direction="rtl">مصلحت · اخلاقی توضیح</text>
+<text x="1125" y="551" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#76694f">Reason · Wisdom · Human welfare · Explanation</text>
+<rect x="85" y="696" width="580" height="218" rx="22" fill="#edf4ee" stroke="#76937c" stroke-width="3"/>
+<rect x="85" y="696" width="580" height="58" rx="22" fill="#dce9de"/>
+<text x="375" y="735" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="29" font-weight="700" fill="#294531" direction="rtl">روحانی اور اخلاقی جہت</text>
+<text x="375" y="789" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="24" fill="#294531" direction="rtl">تصوف · سلوک · طریقت</text>
+<text x="375" y="831" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="23" fill="#294531" direction="rtl">شریعت · ادب · کردار</text>
+<text x="375" y="875" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#4f6b55">Spiritual formation · Law · Ethical character</text>
+<rect x="835" y="696" width="580" height="218" rx="22" fill="#f4edf1" stroke="#9a7589" stroke-width="3"/>
+<rect x="835" y="696" width="580" height="58" rx="22" fill="#eadce4"/>
+<text x="1125" y="735" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="29" font-weight="700" fill="#4a3041" direction="rtl">سماجی اور عوامی جہت</text>
+<text x="1125" y="789" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="24" fill="#4a3041" direction="rtl">خاندان · محنت · پیشے · تجارت</text>
+<text x="1125" y="831" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="23" fill="#4a3041" direction="rtl">تعاون · معاشی نظم · عدل</text>
+<text x="1125" y="875" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#72596b">Family · Work · Exchange · Cooperation · Public justice</text>
+<rect x="130" y="940" width="1240" height="48" rx="14" fill="#f0f1f2" stroke="#b0b7be" stroke-width="2"/>
+<text x="750" y="972" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="19" font-weight="700" fill="#334659" direction="rtl">وضاحت: یہ چار حصے اس باب کا تدریسی خاکہ ہیں؛ شاہ ولی اللہ کی اپنی لفظی چار خانہ بندی نہیں۔</text>
+</svg>
