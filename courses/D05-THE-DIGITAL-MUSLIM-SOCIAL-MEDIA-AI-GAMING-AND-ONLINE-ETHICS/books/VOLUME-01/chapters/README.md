@@ -2,7 +2,7 @@
 
 **The Digital Muslim: Faith, Identity, Privacy and Responsibility in the Technology Age**
 
-**Status:** First-draft production underway. Chapters 01–12 initial packages committed; Chapters 13–15 remain outline-only. No chapter is approved.
+**Status:** First-draft production underway. Chapters 01–13 initial packages committed; Chapters 14–15 remain outline-only. No chapter is approved.
 
 ## Chapter 01 — Technology as a Human Tool
 
@@ -160,6 +160,19 @@
 
 **Production state:** Initial Urdu-first seven-file working package committed. The chapter covers creator rights as amanah, digital ownership and licensing, India's Section 52 exceptions in a narrow educational summary, piracy, plagiarism versus copyright infringement, citation as adab, Creative Commons, open-source contributions and a private media/software audit. No religious wording or fatwa is quoted. Legal and religious sources remain UNVERIFIED; legal, scholarly, educational, safeguarding, Urdu/RTL, rendered-visual, accessibility, editorial and publication review remain open.
 
+## Chapter 13 — Misinformation, Deepfakes and Verification
+
+- [Learner manuscript](CHAPTER-13-MISINFORMATION-DEEPFAKES-AND-VERIFICATION.md)
+- [Instructor answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-13-SOURCE-REGISTER.md)
+- [SIFT method card](visuals/CHAPTER-13-SIFT-METHOD-CARD.svg)
+- [Responsible forwarding protocol](visuals/CHAPTER-13-RESPONSIBLE-FORWARDING-PROTOCOL.svg)
+- [Package README](CHAPTER-13-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-13-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-13-OUTLINE.md)
+
+**Production state:** Initial Urdu-first seven-file working package committed. The chapter covers misinformation versus disinformation, emotional manipulation, confirmation bias and echo chambers, SIFT, lateral reading, image/video context checks, provenance and detector limitations, correction and responsible reporting. India’s 2026 IT Rules amendment is treated as a dated, limited legal overview; MeitY FAQ is not presented as the legal instrument. No religious wording or fatwa is quoted; all religious source leads remain UNVERIFIED. Legal, media-literacy, scholarly, educational, safeguarding, Urdu/RTL, rendered-visual, accessibility, editorial and publication reviews remain open.
+
 ## Official chapter sequence
 
 1. Technology as a Human Tool — initial package committed; review pending.
@@ -174,6 +187,6 @@
 10. Artificial Intelligence and Human Responsibility — initial package committed; review pending.
 11. AI-Generated Content and Intellectual Honesty — initial package committed; review pending.
 12. Copyright, Plagiarism and Digital Ownership — initial package committed; review pending.
-13. Misinformation, Deepfakes and Verification — outline only.
+13. Misinformation, Deepfakes and Verification — initial package committed; review pending.
 14. Online Commerce and Digital Finance — outline only.
 15. Building a Responsible Digital Life — outline only.
