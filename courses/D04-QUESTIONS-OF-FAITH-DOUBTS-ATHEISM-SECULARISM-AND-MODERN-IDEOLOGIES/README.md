@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D04
 
-This is the D04 course workspace. Initial Urdu-primary working packages for Chapters 01–09 are in Volume I; Chapters 10–15 have initial packages in Volume II. Chapter 16 has a detailed teaching outline and remains to be drafted. All current
+This is the D04 course workspace. Initial Urdu-primary working packages for Chapters 01–09 are in Volume I; Chapters 10–16 have initial packages in Volume II. All 16 chapter packages now have initial drafts. All current
 teaching files are clearly labelled as drafts or preliminary materials; none is yet
 scholarly, educationally or publication-approved.
 
@@ -13,8 +13,8 @@ scholarly, educationally or publication-approved.
 
 - [Volume I — Questions About Allah, Revelation and Prophethood](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 01–09 initial packages)
 - [Volume I chapter index and Chapters 01–09 packages](books/VOLUME-01/chapters/README.md)
-- [Volume II — Modern Philosophies, Ideologies and Religious Discussion](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 10–15 initial packages; Chapter 16 detailed outline, manuscript pending)
-- [Volume II chapter index and Chapters 10–15 packages](books/VOLUME-02/chapters/README.md)
+- [Volume II — Modern Philosophies, Ideologies and Religious Discussion](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 10–16 initial packages)
+- [Volume II chapter index and Chapters 10–16 packages](books/VOLUME-02/chapters/README.md)
 - [D04 curriculum-owner decision and correction sheet](research-dossiers/D04-CURRICULUM-OWNER-DECISION-AND-CORRECTION-SHEET.md) — D-03, D-04, D-06, Chapter 01 correction options, safeguards, sources, assessments and course boundaries.
 - [D04 16-Chapter Outline Audit and Review-Readiness Report](research-dossiers/D04-16-OUTLINE-AUDIT-AND-REVIEW-READINESS.md) — full outline audit.
 
@@ -23,7 +23,7 @@ scholarly, educationally or publication-approved.
 - Core textbook: *Faith Under Question: Understanding Difficult Questions About Islam and Religion*
 - Planned volumes: 2 · Planned chapters: 16
 - Target age: 14–25 · Prerequisites: A01, A02 and D01
-- Status: **Draft-first production underway — Chapters 01–15/16 initial packages committed; review pending**
+- Status: **Draft-first production underway — Chapters 01–16/16 initial packages committed; review pending**
 
 ## Draft-first chapter production workflow — updated 22 December 2026
 
@@ -46,11 +46,12 @@ After the owner review, arrange qualified subject-specialist review (D-06) acros
 ### Current production baseline — 22 December 2026
 
 - Chapter outlines: 16/16 audited.
-- Learner working manuscripts: 12/16 (Chapters 01–12).
-- Instructor answer keys: 12/16 (preliminary).
-- Chapter-specific preliminary source registers: 12/16.
-- Original SVG working assets: 24 (Chapters 01–12).
-- Chapters 12–16: detailed outlines complete; Chapter 12 package committed; Chapters 13–16 manuscript packages pending.
+- Learner working manuscripts: 16/16.
+- Instructor answer keys: 16/16 (preliminary).
+- Chapter-specific preliminary source registers: 16/16.
+- Original SVG working assets: 32 (two per chapter).
+- Chapters 01–16: initial learner and supporting packages committed in official sequence.
+- Volume I and Volume II: all first-draft chapter packages present.
 - Approved manuscripts / published chapters: 0.
 
 **Status discipline:** a draft is not a verified, reviewed, approved or published manuscript. Keep all unresolved sources and review items visible until evidence is recorded.
