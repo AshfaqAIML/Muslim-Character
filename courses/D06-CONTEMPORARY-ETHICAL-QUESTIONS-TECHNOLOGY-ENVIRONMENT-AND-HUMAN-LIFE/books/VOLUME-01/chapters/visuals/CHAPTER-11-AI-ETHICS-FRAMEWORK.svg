@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">مصنوعی ذہانت کا اخلاقی فریم ورک — AI Ethics Framework</title>
+<desc id="desc">اردو تعلیمی خاکہ جس میں معاشرتی انصاف، انسانی وقار، اخلاقی فاعلیت اور مومن کی ذمہ دارانہ شرکت کے چار سوالاتی مراحل دکھائے گئے ہیں۔ AI کو آلہ سمجھا گیا ہے؛ انسانی جواب دہی برقرار رہتی ہے۔</desc>
+<rect width="1200" height="900" fill="#f4f7f8"/>
+<rect x="44" y="34" width="1112" height="108" rx="20" fill="#1f3448"/>
+<text x="600" y="80" text-anchor="middle" font-size="35" font-family="Noto Naskh Arabic, serif" fill="#ffffff" direction="rtl">مصنوعی ذہانت کا اخلاقی فریم ورک</text>
+<text x="600" y="113" text-anchor="middle" font-size="18" font-family="Arial, sans-serif" fill="#dce7ef">AI as a tool — human dignity and accountability remain central</text>
+
+<rect x="370" y="174" width="460" height="86" rx="16" fill="#dceaf1" stroke="#557c96" stroke-width="2"/>
+<text x="600" y="210" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#23465f" direction="rtl">AI نظام اور اس کا مقصد</text>
+<text x="600" y="238" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#23465f">What is being built or used — and why?</text>
+
+<path d="M600 260 V292 M200 292 H1000 M200 292 V315 M600 292 V315 M1000 292 V315" fill="none" stroke="#6f8493" stroke-width="3"/>
+<rect x="55" y="315" width="290" height="148" rx="16" fill="#e4f2e8" stroke="#5c8b69" stroke-width="2"/>
+<text x="200" y="354" text-anchor="middle" font-size="24" font-family="Noto Naskh Arabic, serif" fill="#2a5a36" direction="rtl">عدل اور انصاف</text>
+<text x="200" y="384" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#2a5a36">Fairness and justice</text>
+<text x="200" y="420" text-anchor="middle" font-size="17" font-family="Noto Naskh Arabic, serif" fill="#2a5a36" direction="rtl">تعصب؟ کون متاثر؟</text>
+<text x="200" y="445" text-anchor="middle" font-size="16" font-family="Noto Naskh Arabic, serif" fill="#2a5a36" direction="rtl">اپیل اور اصلاح؟</text>
+
+<rect x="455" y="315" width="290" height="148" rx="16" fill="#fff0dc" stroke="#a77a42" stroke-width="2"/>
+<text x="600" y="354" text-anchor="middle" font-size="24" font-family="Noto Naskh Arabic, serif" fill="#754d23" direction="rtl">انسانی وقار</text>
+<text x="600" y="384" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#754d23">Human dignity</text>
+<text x="600" y="420" text-anchor="middle" font-size="17" font-family="Noto Naskh Arabic, serif" fill="#754d23" direction="rtl">اختیار، عزت، کام</text>
+<text x="600" y="445" text-anchor="middle" font-size="16" font-family="Noto Naskh Arabic, serif" fill="#754d23" direction="rtl">انسان محض ڈیٹا نہیں</text>
+
+<rect x="855" y="315" width="290" height="148" rx="16" fill="#eeeaf6" stroke="#8374a2" stroke-width="2"/>
+<text x="1000" y="354" text-anchor="middle" font-size="24" font-family="Noto Naskh Arabic, serif" fill="#56476f" direction="rtl">جواب دہی</text>
+<text x="1000" y="384" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#56476f">Accountability</text>
+<text x="1000" y="420" text-anchor="middle" font-size="17" font-family="Noto Naskh Arabic, serif" fill="#56476f" direction="rtl">ذمہ دار کون؟</text>
+<text x="1000" y="445" text-anchor="middle" font-size="16" font-family="Noto Naskh Arabic, serif" fill="#56476f" direction="rtl">انسانی نگرانی</text>
+
+<path d="M200 463 V493 H600 M600 463 V493 M1000 463 V493 H600" stroke="#6f8493" stroke-width="3" fill="none"/>
+<rect x="100" y="493" width="1000" height="166" rx="18" fill="#ffffff" stroke="#7a8e9c" stroke-width="2"/>
+<text x="600" y="532" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#1f3448" direction="rtl">اسلامی اصول اور عملی safeguards</text>
+<g font-family="Noto Naskh Arabic, serif" font-size="20" fill="#273f52">
+  <rect x="140" y="554" width="430" height="42" rx="9" fill="#eef3f6"/>
+  <text x="355" y="582" text-anchor="middle" direction="rtl">امانت، صدق اور رازداری</text>
+  <rect x="630" y="554" width="430" height="42" rx="9" fill="#eef3f6"/>
+  <text x="845" y="582" text-anchor="middle" direction="rtl">مصلحت اور عدمِ ضرر</text>
+  <rect x="140" y="606" width="430" height="42" rx="9" fill="#eef3f6"/>
+  <text x="355" y="634" text-anchor="middle" direction="rtl">وضاحت، نگرانی اور سکیورٹی</text>
+  <rect x="630" y="606" width="430" height="42" rx="9" fill="#eef3f6"/>
+  <text x="845" y="634" text-anchor="middle" direction="rtl">اپیل، نظرثانی اور تلافی</text>
+</g>
+
+<path d="M600 659 V699" stroke="#6f8493" stroke-width="3"/>
+<rect x="150" y="699" width="900" height="110" rx="18" fill="#1f3448"/>
+<text x="600" y="741" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#ffffff" direction="rtl">AI آلہ ہے — انسانی ذمہ داری برقرار ہے</text>
+<text x="600" y="775" text-anchor="middle" font-size="17" font-family="Arial, sans-serif" fill="#dce7ef">A machine's output does not erase human responsibility.</text>
+<text x="600" y="865" text-anchor="middle" font-size="16" font-family="Noto Naskh Arabic, serif" fill="#4a5e6d" direction="rtl">تعلیمی خاکہ — قانونی منظوری یا شرعی فتویٰ نہیں</text>
+</svg>
