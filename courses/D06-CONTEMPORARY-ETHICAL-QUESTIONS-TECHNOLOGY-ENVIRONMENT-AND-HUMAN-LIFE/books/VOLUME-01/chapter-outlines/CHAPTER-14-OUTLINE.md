@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 14
 - **Target Learner:** 17+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first working package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-first working package committed — review pending (22 December 2026).** A learner manuscript, instructor key, preliminary source register, two SVG working visuals, package README and pending-work checklist now exist. No content is approved by qualified scholars; religious references remain subject to exact-source verification.
 
 ## Chapter Purpose
 
@@ -89,12 +89,20 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial Urdu-first working draft committed; review pending
+- Source collation: Preliminary source register created; exact source verification pending
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
 - Publication: Not started
+
+## Initial working package — 22 December 2026
+
+- Learner manuscript: ../chapters/CHAPTER-14-NEW-ETHICAL-QUESTIONS-AND-QUALIFIED-IJTIHAD.md
+- Instructor answer key: ../chapters/answer-keys/CHAPTER-14-ANSWER-KEY.md
+- Preliminary source register: ../chapters/source-registers/CHAPTER-14-SOURCE-REGISTER.md
+- Visuals: ../chapters/visuals/CHAPTER-14-IJTIHAD-PROCESS.svg and ../chapters/visuals/CHAPTER-14-GOOD-QUESTIONS-GUIDE.svg
+- Package README and pending work: ../chapters/CHAPTER-14-README.md and ../chapters/pending-work/CHAPTER-14-PENDING-WORK.md
 
 ## Editorial Notes
 
