@@ -1,3 +1,16 @@
+## D05 Chapter 07 — Cyberbullying and Digital Harm
+
+Initial seven-file Urdu-first package committed 22 December 2026. Individual open items are recorded in `courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-07-PENDING-WORK.md`.
+
+- Religious source collation and qualified Sunni Hanafi/Ahl-e-Sunnat review of al-Hujurat 49:11–12, al-Ahzab 33:70 and any selected Hadith/classical source.
+- Current UNICEF/UNESCO source-version checks and platform-reporting instructions close to publication.
+- Digital-safety and child-safeguarding review, especially no-punish reporting and the rule against copying/circulating sexual imagery involving children.
+- India/J&K legal review for cybercrime portal scope, age distinctions and local referral pathways.
+- Educational/developmental, Urdu/Arabic, accessibility and editorial review; render and inspect both SVGs.
+- No personal disclosure, screenshots or real account evidence may be required for learner activities.
+
+**Current D05 first-draft baseline after Chapter 07:** 7/15 learner manuscripts, 7/15 instructor keys, 7/15 preliminary source registers, 14 SVG working visuals; 0 approved manuscripts. Chapters 08–15 remain outline-only.
+
 ### D05 — Chapter 05 initial Urdu-first package committed — 22 December 2026
 
 Added **Online Speech, Backbiting and Defamation (آن لائن گفتگو، غیبت اور بہتان)** to the Volume I working manuscript set.
