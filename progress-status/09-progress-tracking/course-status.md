@@ -1,3 +1,15 @@
+### D06 — Chapter 10 initial Urdu-first working package — 22 December 2026
+
+**Genetics and Emerging Biotechnology (جینیات اور جدید حیاتیاتی ٹیکنالوجی)** now has an initial seven-file working package committed to `main`: Urdu learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, chapter README and pending-work checklist.
+
+The package follows the controlling three-topic outline: (1) genetic testing's medical value, privacy/discrimination risks and designer-baby concerns; (2) therapeutic editing, germline/heritable editing and enhancement; and (3) fitrah, human dignity, disability inclusion and responsible use of knowledge. The practical application is a position paper on one genetic technology.
+
+The source register distinguishes WHO genome-editing guidance, ICMR human-genetics ethics guidelines and gene-therapy guidance, Indian PCPNDT and DPDP Rules, UNESCO's human-genome declaration, and IIFA Resolutions 203 (9/21) and 235 (6/24). IIFA resolutions are not represented as a complete Hanafi or Barelvi Hanafi consensus. A specific Barelvi Hanafi review remains open. Qur'anic, Hadith and classical source leads remain UNVERIFIED pending exact-edition collation and qualified review.
+
+**D06 first-draft baseline after Chapter 10:** 10/15 learner manuscripts, 10/15 instructor keys, 10/15 preliminary source registers, 20 original SVG working visuals; 0 approved manuscripts. Clinical genetics, legal, scholarly, educational, disability-inclusion, language, safeguarding, accessibility, editorial and publication gates remain OPEN.
+
+---
+
 ### D06 — Chapter 09 initial Urdu-first working package — 22 December 2026
 
 **Organ Donation and Transplantation (اعضاء کا عطیہ اور پیوند کاری)** now has an initial seven-file working package committed to `main`: Urdu learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, chapter README and pending-work checklist.
