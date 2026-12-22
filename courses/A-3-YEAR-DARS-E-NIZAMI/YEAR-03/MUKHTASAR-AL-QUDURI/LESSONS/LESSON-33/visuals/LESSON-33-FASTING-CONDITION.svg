@@ -1,18 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
-<title id="title">روزے کے ایک دن کی شرط</title><desc id="desc">ایک دن کے روزے کی شرط صبح سے غروب آفتاب تک جاری رہتی ہے اور دن کی تکمیل غروب پر ہوتی ہے۔</desc>
-<rect width="1100" height="420" rx="24" fill="#fbfaf7"/>
-<text x="550" y="55" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="30" fill="#24364b">«إذا صمت يوماً» — ایک دن کی شرط</text>
-<line x1="150" y1="205" x2="950" y2="205" stroke="#49677d" stroke-width="8" stroke-linecap="round"/>
-<circle cx="170" cy="205" r="23" fill="#d69b35"/>
-<circle cx="930" cy="205" r="23" fill="#315c73"/>
-<path d="M170 150 L170 118 M155 132 L185 132" stroke="#d69b35" stroke-width="5" stroke-linecap="round"/>
-<path d="M930 150 L930 118 M915 132 L945 132" stroke="#315c73" stroke-width="5" stroke-linecap="round"/>
-<text x="170" y="270" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#24364b">آغازِ روزہ</text>
-<text x="170" y="305" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#526170">صبح</text>
-<text x="930" y="270" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#24364b">دن کی تکمیل</text>
-<text x="930" y="305" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#526170">غروبِ آفتاب</text>
-<rect x="360" y="155" width="380" height="100" rx="18" fill="#e9eef0" stroke="#b9c8cf"/>
-<text x="550" y="195" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#24364b">فعلِ ممتد</text>
-<text x="550" y="228" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#526170">پورے دن کی مدت</text>
-<text x="550" y="370" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#526170">درسی خاکہ — حقیقی طلاق کے فتویٰ یا قانونی فیصلے کے لیے نہیں</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-labelledby="t d">
+<title id="t">ایک دن کے روزے کی شرط</title><desc id="d">ایک دن کے روزے کی مدت اور غروب آفتاب پر شرط کی تکمیل کا درسی خاکہ۔</desc>
+<rect width="1100" height="430" rx="24" fill="#fbfaf7"/>
+<text x="550" y="55" text-anchor="middle" font-size="30" font-family="Noto Naskh Arabic, serif" fill="#263746">«إذا صمت يوماً» — ایک دن کی شرط</text>
+<rect x="100" y="125" width="900" height="110" rx="18" fill="#e8efe9" stroke="#52715e" stroke-width="2"/>
+<text x="550" y="165" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#263746">روزے کا دن — فعلِ ممتد</text>
+<text x="550" y="205" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#40515c">دن کی روشنی کے دوران روزہ جاری رہتا ہے</text>
+<line x1="130" y1="285" x2="970" y2="285" stroke="#687b86" stroke-width="5" stroke-linecap="round"/>
+<circle cx="130" cy="285" r="11" fill="#52715e"/><circle cx="970" cy="285" r="13" fill="#a46c38"/>
+<text x="130" y="325" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#263746">آغازِ دن</text>
+<text x="970" y="325" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#263746">غروبِ آفتاب</text>
+<path d="M970 245 L970 270" stroke="#a46c38" stroke-width="3"/>
+<rect x="760" y="350" width="210" height="48" rx="12" fill="#f3e8d8" stroke="#a46c38"/>
+<text x="865" y="381" text-anchor="middle" font-size="20" font-family="Noto Naskh Arabic, serif" fill="#69451f">شرط کی تکمیل</text>
+<text x="550" y="410" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#64727a">صرف متنی و شرحی تصور — حقیقی طلاق کا فیصلہ نہیں</text>
 </svg>
