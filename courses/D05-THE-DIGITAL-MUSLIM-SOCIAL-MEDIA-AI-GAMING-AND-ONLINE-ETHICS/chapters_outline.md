@@ -56,7 +56,7 @@
 | Prerequisites | B01, B02 and B05 |
 | Primary discipline | Digital ethics and contemporary Fiqh |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | First-draft production underway — Chapters 01–13 initial packages committed; review pending |
+| Current production state | First-draft production underway — Chapters 01–14 initial packages committed; review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -1234,7 +1234,7 @@ Why it belongs here: the chapter carries its part's purpose — practise online 
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — The Responsible Digital Muslim (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working package committed — review pending.
 
 **Educational purpose**
 
@@ -1568,7 +1568,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The contemporary AI-ethics, privacy and media-literacy research base is not yet assembled. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: First-draft production underway — 13/15 initial Urdu-first learner manuscripts, instructor keys and preliminary source registers are committed; 26 original SVG working visuals are present; 0 manuscripts are approved. Chapters 14–15 remain outline-only. Architecture decisions D-03 and D-04 and specialist-review decision D-06 remain open; no scholarly approval or publication status may be claimed from repository presence alone.
+Current production state of this course: First-draft production underway — 14/15 initial Urdu-first learner manuscripts, instructor keys and preliminary source registers are committed; 28 original SVG working visuals are present; 0 manuscripts are approved. Chapter 15 remains outline-only. Architecture decisions D-03 and D-04 and specialist-review decision D-06 remain open; no scholarly approval or publication status may be claimed from repository presence alone.
 
 ---
 
