@@ -82,13 +82,26 @@
 
 **Production state:** Initial Urdu-primary learner draft and six supporting package files committed. The manuscript teaches the Qur'anic discussion-method study references, patient and non-coercive conversation, steelmanning, clarifying questions, active listening, disagreement mapping, graceful concessions, a fictional dialogue, online privacy and safe exit/referral. All source leads remain UNVERIFIED. Qualified religious, academic, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open.
 
-## Remaining Volume II sequence
+## Chapter 16 — Intellectual Humility and Lifelong Learning
+
+- [Learner manuscript](CHAPTER-16-INTELLECTUAL-HUMILITY-AND-LIFELONG-LEARNING.md)
+- [Instructor answer key and reflection rubric](answer-keys/CHAPTER-16-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-16-SOURCE-REGISTER.md)
+- [Intellectual humility practices card](visuals/CHAPTER-16-INTELLECTUAL-HUMILITY-PRACTICES-CARD.svg)
+- [Three understood / three open questions reflection template](visuals/CHAPTER-16-COURSE-REFLECTION-TEMPLATE.svg)
+- [Package README](CHAPTER-16-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-16-PENDING-WORK.md)
+- [Controlling detailed outline](../chapter-outlines/CHAPTER-16-OUTLINE.md)
+
+**Production state:** Initial Urdu-primary learner manuscript and six supporting files committed. The chapter closes D04 by teaching intellectual humility, evidence-calibrated confidence, appropriate referral, a living question notebook, reading companionship, realistic annual review and faith seeking understanding. The final reflection remains private unless the learner chooses to share. No fixed Arabic supplication or unverified sacred quotation is included. All sources remain UNVERIFIED; qualified religious, academic, educational, pastoral/safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open.
+
+## Volume II chapter sequence
 
 | Chapter | Official title | Current state |
 |---:|---|---|
 | 13 | Freedom, Morality and Human Responsibility | Initial working package committed; review pending |
 | 14 | Islam and Modern Ideologies | Initial working package committed; review pending |
 | 15 | How to Discuss Difficult Questions Respectfully | Initial working package committed; review pending |
-| 16 | Intellectual Humility and Lifelong Learning | Detailed outline complete; manuscript package pending |
+| 16 | Intellectual Humility and Lifelong Learning | Initial working package committed; review pending |
 
-Continue in official catalogue order. Do not mark a draft as verified, reviewed, approved or published without the corresponding evidence and decision record.
+The Volume II first-draft package set is complete. Continue with whole-course owner review, source collation and the required specialist and editorial gates. Do not mark a draft as verified, reviewed, approved or published without the corresponding evidence and decision record.
