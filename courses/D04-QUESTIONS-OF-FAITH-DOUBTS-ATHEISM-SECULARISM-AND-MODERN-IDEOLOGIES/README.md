@@ -24,37 +24,31 @@ teaching material.
 - Target age: 14–25 · Prerequisites: A01, A02 and D01
 - Status: **Planned — architecture and outlines only**
 
-## How to write a chapter here
+## Draft-first chapter production workflow — updated 22 December 2026
 
-1. Read the course architecture for boundaries and the overlap register.
-2. Open the chapter's outline file for purpose, objectives, topics and sources.
-3. Verify every religious source through the approved register before writing.
-4. Follow the textbook template and editorial style guide.
-5. Submit for educational, editorial and scholarly review — no self-approval.
+**Drafting is authorised.** The earlier requirement to obtain D-03, D-04 and D-06 decisions before writing is withdrawn for D04. Do not pause chapter creation for those decisions.
 
-## Current production gate — 22 December 2026
+### Working sequence
 
-**Status: pre-drafting readiness; no learner manuscript has been commissioned or created.**
+1. Draft all 16 chapters in the official catalogue order: Chapters 01–09 using Volume I as the working volume, followed by Chapters 10–16 using Volume II as the working volume.
+2. Use the proposed two-part structure as a practical drafting map. The 9+7 allocation and two-part grouping remain provisional; they are not declared finally approved.
+3. Produce one complete chapter package at a time. Each package should contain the Urdu-primary learner manuscript, a separate instructor answer key, a chapter-specific preliminary source register, the planned educational visuals where applicable, and a chapter README / pending-work note.
+4. Write from the existing outline now. Source leads may remain marked `UNVERIFIED` or `NEEDS-SCHOLAR-REVIEW` in a working draft. Do not invent quotations, references, Hadith wording, grades, page numbers or attributions. Do not present Qur'anic, Hadith or classical-source text as authenticated until the exact text, edition, context and relevant scholarly details have been checked. Use a visible `[SOURCE CHECK REQUIRED]` note where a claim or quotation needs later verification.
+5. Apply age-appropriate language, pastoral care and the central safeguarding policy during drafting. No humiliation, coercion, forced disclosure, unsafe secrecy or substitution of religious instruction for professional care.
 
-The course has 16 individual chapter outlines across two proposed volumes. Before manuscript production begins, the following controls must be completed:
+### Whole-course review after the first-draft set
 
-1. **D-06 scholarly gate — blocking:** D04 contains Aqeedah, theology, philosophy of religion, Prophethood, revelation and Qur'anic-history questions. Obtain qualified specialist review of the blueprint and record the reviewers' scope, findings and disposition before drafting. No AI-generated or repository-only review can satisfy this gate.
-2. **D-03 volume allocation — owner decision:** the proposed 9-chapter / 7-chapter split must be approved, revised or rejected by the curriculum owner.
-3. **D-04 parts grouping — owner decision:** the proposed two-part structure must be approved, revised or rejected by the curriculum owner.
-4. **Source framework:** identify the selected printed Mushaf, Urdu translation, tafsir and Hadith editions/numbering systems before selecting any quotation. All chapter source leads must begin as UNVERIFIED; online snippets are not source verification.
-5. **Sixteen-outline audit — completed 22 December 2026:** see [D04 16-Chapter Outline Audit and Review-Readiness Report](research-dossiers/D04-16-OUTLINE-AUDIT-AND-REVIEW-READINESS.md). Apply the recorded corrections and specialist/owner decisions before commissioning; do not silently change official chapter titles or numbering.
-6. **Pastoral and safeguarding review:** distinguish intellectual questions from involuntary intrusive thoughts, personal distress and lived hardship. Do not diagnose, shame, coerce disclosure or offer religious content as a substitute for professional care.
+Once all 16 chapter packages exist, review both complete volumes and every chapter together. The curriculum owner may then confirm or revise the volume allocation (D-03), parts grouping (D-04), Chapter 01's duplicated topic, chapter boundaries, source plans, assessments and cross-course links. Record each decision and correction in the decision sheet and change log.
 
-### Full 16-outline audit — 22 December 2026
+After the owner review, arrange qualified subject-specialist review (D-06) across Aqeedah, theology, philosophy of religion, Prophethood, revelation, Qur'anic history and the other relevant disciplines. Educational, editorial, Urdu/Arabic terminology, safeguarding and accessibility reviews remain separate. These reviews are required before a manuscript is labelled reviewed/approved or released for publication; they are not prerequisites for creating the first working drafts.
 
-The complete repository-level audit is recorded in [D04 16-Chapter Outline Audit and Review-Readiness Report](research-dossiers/D04-16-OUTLINE-AUDIT-AND-REVIEW-READINESS.md).
+### Current production baseline — 22 December 2026
 
-- All 16 outline files were fetched and checked. Chapter identity, numbering, proposed volume mapping and planned-only status are consistent with the catalogue and volume specifications.
-- Chapter 01 repeats Topic 02 verbatim as Topic 03. No replacement has been invented; obtain an authorised editorial/owner decision.
-- All 16 outlines repeat identical course-level Qur'an, Hadith and classical/academic source leads, and identical generic assessment text. These are placeholders, not chapter-specific verified sources or assessment designs.
-- All 16 individual outlines omit a dedicated safeguarding/sensitivity section, despite the central safeguarding policy. Add chapter-specific non-disclosure, age-adaptation and support safeguards before learner-facing development.
-- Material within-course overlaps (Chapters 03–04, 05–06, 08–09 and 11) and missing cross-course links (including D08, A04, D07 and E06) are documented for controlled owner review.
-- No learner manuscript, instructor key, chapter source register or teaching visual has been created. D-03, D-04 and D-06 remain open.
+- Chapter outlines: 16/16 audited.
+- Learner manuscripts: 0/16 at the time this workflow was updated.
+- Instructor answer keys: 0/16.
+- Chapter-specific source registers: 0/16.
+- Draft visuals: not yet inventoried.
+- Approved manuscripts / published chapters: 0.
 
-**Production rule:** do not begin Chapter 01 manuscript drafting until the D-06 scholarly gate and required curriculum-owner decisions have documented dispositions. Once cleared, produce one complete chapter package at a time, in official syllabus order, and keep working drafts distinct from reviewed or approved manuscripts.
-
+**Status discipline:** a draft is not a verified, reviewed, approved or published manuscript. Keep all unresolved sources and review items visible until evidence is recorded.
