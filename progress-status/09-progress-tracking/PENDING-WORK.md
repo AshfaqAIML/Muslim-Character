@@ -1,4 +1,20 @@
 
+### D04 — Curriculum-owner decisions and correction sheet — 22 December 2026
+
+The formal [D04 Curriculum-Owner Decision and Correction Sheet](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/research-dossiers/D04-CURRICULUM-OWNER-DECISION-AND-CORRECTION-SHEET.md) has been prepared from the completed 16-outline audit. It is a decision instrument, **not an approval record**.
+
+Owner / reviewer actions required:
+1. Record the D-03 decision on the proposed 9+7 chapter-to-volume allocation.
+2. Record the separate D-04 decision on the proposed two-part grouping.
+3. Appoint qualified D-06 reviewers by discipline and record their competence, scope, findings and disposition. The course's stated Sunni Hanafi / Ahl-e-Sunnat orientation must be represented by competent reviewers; no reviewer may be assumed to cover every subject area.
+4. Decide the Chapter 01 Topic 03 correction. A suggested alternative appears in the sheet, clearly marked as not approved.
+5. Disposition the safeguarding, age-adaptation, source-edition, chapter-specific reference, assessment and cross-course-boundary corrections before commissioning.
+6. Do not begin Chapter 01 manuscript drafting until D04's required owner decisions and D-06 gate have documented dispositions.
+
+No owner or scholar has been named as approving any of these items. All D04 manuscript and approval counts remain unchanged.
+
+---
+
 ### D04 — Pre-drafting readiness gate — 22 December 2026
 
 D04 — *Questions of Faith: Doubts, Atheism, Secularism and Modern Ideologies* — has a course architecture, two proposed volume specifications and 16 individual chapter outlines. No learner manuscripts, instructor keys, source registers or educational visuals have been commissioned or committed.
