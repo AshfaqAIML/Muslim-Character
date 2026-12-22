@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="1100" height="650" fill="#fbfaf7"/>
+<text x="550" y="52" text-anchor="middle" font-size="30" font-family="sans-serif" font-weight="bold" fill="#202938">طلاق کی نسبت — بنیادی درجہ بندی</text>
+<rect x="350" y="88" width="400" height="76" rx="14" fill="#243b53"/>
+<text x="550" y="135" text-anchor="middle" font-size="25" fill="white" font-family="sans-serif">نسبت کس کی طرف ہے؟</text>
+<path d="M550 164 V205 M180 205 H920 M180 205 V240 M550 205 V240 M920 205 V240" fill="none" stroke="#52606d" stroke-width="3"/>
+<rect x="40" y="240" width="280" height="150" rx="14" fill="#d9eaf7" stroke="#486581" stroke-width="2"/>
+<text x="180" y="278" text-anchor="middle" font-size="23" font-weight="bold" fill="#102a43" font-family="sans-serif">پوری ذات</text>
+<text x="180" y="320" text-anchor="middle" font-size="19" fill="#102a43" font-family="sans-serif">جملتها</text>
+<text x="180" y="355" text-anchor="middle" font-size="18" fill="#102a43" font-family="sans-serif">أنت طالق</text>
+<rect x="410" y="240" width="280" height="150" rx="14" fill="#e5f5ec" stroke="#3c8d67" stroke-width="2"/>
+<text x="550" y="278" text-anchor="middle" font-size="23" font-weight="bold" fill="#174d35" font-family="sans-serif">جزءِ شائع</text>
+<text x="550" y="320" text-anchor="middle" font-size="19" fill="#174d35" font-family="sans-serif">نصفك / ثلثك</text>
+<text x="550" y="355" text-anchor="middle" font-size="18" fill="#174d35" font-family="sans-serif">غیر منقسم حصہ</text>
+<rect x="780" y="240" width="280" height="150" rx="14" fill="#fff0d9" stroke="#c58b31" stroke-width="2"/>
+<text x="920" y="278" text-anchor="middle" font-size="23" font-weight="bold" fill="#704214" font-family="sans-serif">عضوِ معین</text>
+<text x="920" y="320" text-anchor="middle" font-size="19" fill="#704214" font-family="sans-serif">يدك / رجلك</text>
+<text x="920" y="355" text-anchor="middle" font-size="18" fill="#704214" font-family="sans-serif">مخصوص عضو</text>
+<path d="M180 390 V445 M550 390 V445 M920 390 V445" stroke="#52606d" stroke-width="2.5"/>
+<rect x="40" y="445" width="280" height="105" rx="12" fill="#edf2f7" stroke="#486581"/>
+<text x="180" y="485" text-anchor="middle" font-size="19" fill="#243b53" font-family="sans-serif">متن میں وقوع</text>
+<text x="180" y="518" text-anchor="middle" font-size="17" fill="#243b53" font-family="sans-serif">پوری ذات کی نسبت</text>
+<rect x="410" y="445" width="280" height="105" rx="12" fill="#edf7f1" stroke="#3c8d67"/>
+<text x="550" y="485" text-anchor="middle" font-size="19" fill="#174d35" font-family="sans-serif">متن میں وقوع</text>
+<text x="550" y="518" text-anchor="middle" font-size="17" fill="#174d35" font-family="sans-serif">غیر منقسم حصہ</text>
+<rect x="780" y="445" width="280" height="105" rx="12" fill="#fff7eb" stroke="#c58b31"/>
+<text x="920" y="485" text-anchor="middle" font-size="19" fill="#704214" font-family="sans-serif">متن میں عدمِ وقوع</text>
+<text x="920" y="518" text-anchor="middle" font-size="17" fill="#704214" font-family="sans-serif">ید/رجل کی مثال</text>
+<text x="550" y="610" text-anchor="middle" font-size="16" fill="#52606d" font-family="sans-serif">تعلیمی خاکہ — قدوری کی مخصوص عبارت کا خلاصہ؛ فتویٰ نہیں</text>
+</svg>

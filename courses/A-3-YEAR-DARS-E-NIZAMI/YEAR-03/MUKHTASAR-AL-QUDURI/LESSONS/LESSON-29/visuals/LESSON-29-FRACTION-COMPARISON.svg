@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<rect width="1100" height="560" fill="#fbfaf7"/>
+<text x="550" y="52" text-anchor="middle" font-size="30" font-family="sans-serif" font-weight="bold" fill="#202938">«نصفك» اور «نصف تطليقة» میں فرق</text>
+<rect x="70" y="105" width="430" height="330" rx="18" fill="#e5f5ec" stroke="#3c8d67" stroke-width="3"/>
+<text x="285" y="155" text-anchor="middle" font-size="27" font-weight="bold" fill="#174d35" font-family="sans-serif">نصفك طالق</text>
+<circle cx="285" cy="265" r="65" fill="#fff" stroke="#3c8d67" stroke-width="3"/>
+<path d="M285 200 A65 65 0 0 0 285 330 Z" fill="#73c69b"/>
+<path d="M285 200 V330" stroke="#3c8d67" stroke-width="2"/>
+<text x="285" y="375" text-anchor="middle" font-size="20" fill="#174d35" font-family="sans-serif">ذات کا غیر منقسم نصف</text>
+<text x="285" y="405" text-anchor="middle" font-size="17" fill="#174d35" font-family="sans-serif">جزء شائع کی نسبت</text>
+<rect x="600" y="105" width="430" height="330" rx="18" fill="#d9eaf7" stroke="#486581" stroke-width="3"/>
+<text x="815" y="155" text-anchor="middle" font-size="27" font-weight="bold" fill="#102a43" font-family="sans-serif">نصف تطليقة</text>
+<rect x="700" y="220" width="230" height="70" rx="12" fill="#fff" stroke="#486581" stroke-width="2"/>
+<text x="815" y="265" text-anchor="middle" font-size="22" fill="#102a43" font-family="sans-serif">ایک طلاق</text>
+<path d="M815 290 V325" stroke="#486581" stroke-width="3"/>
+<rect x="700" y="325" width="230" height="65" rx="12" fill="#243b53"/>
+<text x="815" y="366" text-anchor="middle" font-size="21" fill="#fff" font-family="sans-serif">ایک مکمل طلاق شمار</text>
+<text x="550" y="485" text-anchor="middle" font-size="20" fill="#243b53" font-family="sans-serif">لفظ «نصف» مشترک ہے، مگر نسبت کا محل مختلف ہے۔</text>
+<text x="550" y="520" text-anchor="middle" font-size="16" fill="#52606d" font-family="sans-serif">قدوری کے متن کی تدریسی تمثیل — حقیقی معاملے کا فتویٰ نہیں</text>
+</svg>
