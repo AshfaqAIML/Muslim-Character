@@ -1,3 +1,24 @@
+## D06 Chapter 04 — Environmental Responsibility
+
+Initial Urdu-first seven-file working package committed on 22 December 2026. Detailed remaining work is recorded in `courses/D06-CONTEMPORARY-ETHICAL-QUESTIONS-TECHNOLOGY-ENVIRONMENT-AND-HUMAN-LIFE/books/VOLUME-01/chapters/pending-work/CHAPTER-04-PENDING-WORK.md`.
+
+- Verify khilafah, amanah, mizan and the ecological applications of the selected Qur'anic passages in the chosen Mushaf, Kanz-ul-Iman and approved tafsir editions.
+- Verify the earth-as-mosque narrations against printed Sahih Muslim and Sahih al-Bukhari editions; retain the prayer/purity context and avoid claiming that all land becomes a technical masjid.
+- Complete takhrij of the planting narration in the selected Musnad Ahmad edition, including exact chain, text, numbering and grading.
+- Resolve and document the flowing-river narration's grading comparison using printed Sunan Ibn Majah, Musnad Ahmad and Musannaf Ibn Abi Shaybah editions and a qualified Hadith reviewer. Do not state consensus.
+- Select exact printed classical editions only where a chapter claim requires them; record publisher, editor, year, volume and page.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review of the chapter's source interpretation and environmental applications.
+- Obtain environmental-science review of UNEP resource-extraction and food-waste estimates and IPCC vulnerability findings; preserve publication date, observation period, scope and uncertainty.
+- Add local India/Jammu and Kashmir examples only after obtaining credible local data; do not turn global estimates into local measurements.
+- Review the household audit for privacy, accessibility, affordability, safety and non-shaming language; keep hazardous waste outside learner handling.
+- Render both SVGs and inspect Urdu RTL shaping, mobile scaling, contrast, clipping, screen-reader descriptions and reading order.
+- Preserve Chapter 05 ownership of detailed water/land/resource rights and Chapter 06 ownership of detailed climate science and collective response.
+- No scholarly, scientific, legal, educational or publication approval is granted by this draft commit.
+
+**D06 first-draft coverage after Chapter 04:** 4/15 learner manuscripts, 4/15 instructor keys, 4/15 preliminary source registers, 8 original SVG working visuals; 0 approved manuscripts.
+
+---
+
 ## D06 Chapter 03 — Maqasid al-Shariah
 
 Initial Urdu-first seven-file working package committed 22 December 2026. Detailed remaining work is recorded in `courses/D06-CONTEMPORARY-ETHICAL-QUESTIONS-TECHNOLOGY-ENVIRONMENT-AND-HUMAN-LIFE/books/VOLUME-01/chapters/pending-work/CHAPTER-03-PENDING-WORK.md`.
