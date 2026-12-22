@@ -103,6 +103,12 @@
 
 **متوقع جواب:** غیر موجود references حذف؛ صحیح ماخذ تلاش؛ ہر factual claim کا اصل ثبوت verify؛ AI tool کو اصل source نہ لکھیں؛ اگر policy میں disclosure لازم ہے تو درج کریں۔
 
+## عمر کے مطابق تدریس
+
+- **11–13:** teacher/guardian کی نگرانی، آسان مثالیں، ذاتی معلومات upload نہ کرنا، AI کو انسان یا بے خطا ماخذ نہ سمجھنا۔
+- **14–17:** assignment policy، attribution، detector fairness، study skills اور safe media verification۔
+- **18–25:** journal/employer policies، confidential research/work material، disclosure statements، human accountability اور signed declarations۔
+
 ## Assessment Bank
 
 ### علم
