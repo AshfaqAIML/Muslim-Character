@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+  <title id="title">D05 Chapter 03 — Pause Before You Post</title>
+  <desc id="desc">A bilingual six-step posting etiquette card: pause, purpose, truth, rights and dignity, kind wording, and likely effects. Includes the reminder that popularity does not establish truth.</desc>
+  <rect width="1200" height="860" fill="#f3f1e9"/>
+  <rect x="36" y="32" width="1128" height="796" rx="26" fill="#ffffff" stroke="#23453d" stroke-width="3"/>
+  <text x="78" y="92" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#193c35">PAUSE BEFORE YOU POST</text>
+  <text x="78" y="135" font-family="Arial, sans-serif" font-size="23" fill="#52665e">پہلے رکیے، پھر پوسٹ کیجیے</text>
+  <text x="78" y="175" font-family="Arial, sans-serif" font-size="18" fill="#52665e">Six questions for responsible public communication / ذمہ دارانہ آن لائن گفتگو کے چھ سوالات</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="78" y="214" width="500" height="142" rx="18" fill="#edf3ef" stroke="#9db6a5" stroke-width="2"/>
+    <circle cx="125" cy="261" r="27" fill="#23453d"/><text x="125" y="270" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">1</text>
+    <text x="172" y="258" font-size="26" font-weight="700" fill="#193c35">PAUSE / رُکیں</text>
+    <text x="172" y="298" font-size="19" fill="#475b53">Am I acting in haste or anger?</text>
+    <text x="172" y="329" font-size="18" fill="#475b53">کیا میں جلد بازی یا غصے میں ہوں؟</text>
+    <rect x="622" y="214" width="500" height="142" rx="18" fill="#f5f2e8" stroke="#c7b98c" stroke-width="2"/>
+    <circle cx="669" cy="261" r="27" fill="#786438"/><text x="669" y="270" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">2</text>
+    <text x="716" y="258" font-size="26" font-weight="700" fill="#193c35">PURPOSE / مقصد</text>
+    <text x="716" y="298" font-size="19" fill="#475b53">Why do I want to publish this?</text>
+    <text x="716" y="329" font-size="18" fill="#475b53">میں یہ بات کیوں شائع کرنا چاہتا ہوں؟</text>
+    <rect x="78" y="382" width="500" height="142" rx="18" fill="#eef2f7" stroke="#9daec6" stroke-width="2"/>
+    <circle cx="125" cy="429" r="27" fill="#405878"/><text x="125" y="438" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">3</text>
+    <text x="172" y="426" font-size="26" font-weight="700" fill="#193c35">TRUTH / سچائی</text>
+    <text x="172" y="466" font-size="19" fill="#475b53">Have I checked source and context?</text>
+    <text x="172" y="497" font-size="18" fill="#475b53">کیا ماخذ اور سیاق دیکھا ہے؟</text>
+    <rect x="622" y="382" width="500" height="142" rx="18" fill="#f7eeeb" stroke="#c9a69a" stroke-width="2"/>
+    <circle cx="669" cy="429" r="27" fill="#8b4e3d"/><text x="669" y="438" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">4</text>
+    <text x="716" y="426" font-size="26" font-weight="700" fill="#193c35">RIGHTS / حق و حرمت</text>
+    <text x="716" y="466" font-size="19" fill="#475b53">Could someone be harmed?</text>
+    <text x="716" y="497" font-size="18" fill="#475b53">کیا کسی کو نقصان پہنچ سکتا ہے؟</text>
+    <rect x="78" y="550" width="500" height="142" rx="18" fill="#f2f0f7" stroke="#b4a9c8" stroke-width="2"/>
+    <circle cx="125" cy="597" r="27" fill="#63527e"/><text x="125" y="606" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">5</text>
+    <text x="172" y="594" font-size="26" font-weight="700" fill="#193c35">KINDNESS / نرمی</text>
+    <text x="172" y="634" font-size="19" fill="#475b53">Can I say it more respectfully?</text>
+    <text x="172" y="665" font-size="18" fill="#475b53">کیا زیادہ مہذب انداز ممکن ہے؟</text>
+    <rect x="622" y="550" width="500" height="142" rx="18" fill="#edf3ef" stroke="#9db6a5" stroke-width="2"/>
+    <circle cx="669" cy="597" r="27" fill="#23453d"/><text x="669" y="606" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">6</text>
+    <text x="716" y="594" font-size="26" font-weight="700" fill="#193c35">EFFECT / اثر</text>
+    <text x="716" y="634" font-size="19" fill="#475b53">Can I accept its likely effects?</text>
+    <text x="716" y="665" font-size="18" fill="#475b53">کیا میں اس کے ممکنہ اثرات کی ذمہ داری لوں گا؟</text>
+  </g>
+  <rect x="78" y="722" width="1044" height="68" rx="14" fill="#23453d"/>
+  <text x="600" y="765" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">Popularity is not proof of truth / مقبولیت، سچائی کا ثبوت نہیں</text>
+</svg>
