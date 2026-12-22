@@ -2096,7 +2096,7 @@ The package covers Tawheed as the centre, creation and the human trust, worship 
 
 ## D03 — Islamic Philosophy, Logic and Critical Thinking — Current production authority and status (21 December 2026)
 
-**Current state (22 December 2026):** **15/17 Urdu-first learner working drafts prepared.** All 17 chapters are authorised for sequential working-draft production under the project owner's course-wide decision recorded in the [D03 course README](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/README.md). This entry supersedes the older D03 Chapter 01–13 commissioning snapshots formerly recorded below this heading; those snapshots are removed from this current tracker because their "blocked" and 0/17 statements are no longer current.
+**Current state (22 December 2026):** **16/17 Urdu-first learner working drafts prepared.** All 17 chapters are authorised for sequential working-draft production under the project owner's course-wide decision recorded in the [D03 course README](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/README.md). This entry supersedes the older D03 Chapter 01–13 commissioning snapshots formerly recorded below this heading; those snapshots are removed from this current tracker because their "blocked" and 0/17 statements are no longer current.
 
 ### Completed working-draft packages
 
@@ -2105,7 +2105,7 @@ The package covers Tawheed as the centre, creation and the human trust, worship 
 
 ### Next chapter
 
-**Chapter 16 — Shah Waliullah and Later Islamic Thought.** Prepare one complete chapter package in syllabus order. Read its exact individual outline and full research dossier before drafting; preserve its boundaries and source, theological and review cautions.
+**Chapter 17 — Modern Philosophy and Contemporary Muslim Thinkers.** Prepare the final D03 chapter package in syllabus order. Read its exact individual outline and full research dossier before drafting; preserve its boundaries and source, theological and review cautions.
 
 ### Course-wide authority and gates
 
@@ -2119,14 +2119,14 @@ The package covers Tawheed as the centre, creation and the human trust, worship 
 
 ### Research dossier inventory
 
-Pre-drafting research and review dossiers are present for Chapters 01–15. Chapters 15–17 remain authorised for drafting; their research preparation may be completed as needed in the normal sequence. The existence or absence of a dossier does not override the course-wide drafting authorisation or remove chapter-specific accuracy requirements.
+Pre-drafting research and review dossiers are present for Chapters 01–16. Chapter 17 remains authorised for drafting; its research preparation may be completed in the normal sequence. The existence or absence of a dossier does not override the course-wide drafting authorisation or remove chapter-specific accuracy requirements.
 
 ### Known editorial issues
 
 - Chapter 02's controlling outline duplicates Topic 02 as Topic 03. The learner manuscript treats the repeated material once and flags the unresolved curriculum-owner/editorial decision. No replacement topic has been invented.
 - Any additional outline duplication or ambiguity found during later chapter work must be logged and handled without silently changing the approved chapter purpose, title or scope.
 
-**Current production status:** Chapter 15 working package committed; **15/17** learner working drafts. Next: Chapter 16. No scholarly, educational, doctrinal or publication approval is implied.
+**Current production status:** Chapter 16 working package committed; **16/17** learner working drafts. Next: Chapter 17. No scholarly, educational, doctrinal or publication approval is implied.
 
 
 ---
@@ -2180,3 +2180,16 @@ Committed package under the proposed Volume II workspace:
 **Outstanding:** select and collate the approved Arabic editions of *Fuṣūṣ al-ḥikam*, *al-Futūḥāt al-Makkiyya* and any selected commentary/translation; verify the reception-history claims and technical terms against the primary texts; select the exact passage and commentary for the practical exercise; obtain qualified Sunni theological, philosophy and Sufi intellectual-history review; complete Urdu/Arabic, educational, editorial, safeguarding and accessibility reviews. D-03, D-04 and D-06 remain open; Volume II placement is provisional.
 
 **Next authorised chapter:** D03 Chapter 16 — *Shah Waliullah and Later Islamic Thought*.
+
+
+---
+
+## D03 — Chapter 16 initial Urdu-first working package — 22 December 2026
+
+**Shah Waliullah and Later Islamic Thought — شاہ ولی اللہ اور بعد کی اسلامی فکر** has an initial six-file working package committed on \`main\`: learner manuscript, separate instructor answer key, preliminary source register, package README and two original non-depictive SVG working visuals. The pre-drafting research dossier is also committed. All 26 source leads remain UNVERIFIED. No Qur'anic or Hadith wording is quoted. The visuals are working drafts and require historical, terminology, Urdu/RTL and accessibility review.
+
+**Progress:** D03 learner working drafts 16/17; 1 remains. Preliminary source registers 16; instructor answer keys 16; educational SVG assets 20 (Chapters 02–05 and 11–16). Approved manuscripts 0.
+
+**Outstanding:** collate selected editions of *Hujjat Allah al-Baligha*, *Al-Insaf*, *Iqd al-jid*, *Al-Musawwa*/*Al-Musaffa* and selected Sufi/social writings; verify the four-school discussion and irtifaqat stages against primary texts; review the tariqah/Shariah discussion and successor network with qualified specialists; complete Urdu/Arabic, educational, editorial, safeguarding, visual/accessibility and publication review. D-03, D-04 and D-06 remain open; Volume II placement is provisional.
+
+**Next authorised chapter:** D03 Chapter 17 — *Modern Philosophy and Contemporary Muslim Thinkers*.
