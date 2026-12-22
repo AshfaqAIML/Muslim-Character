@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1150" viewBox="0 0 1500 1150" role="img" aria-labelledby="title desc">
+<title id="title">کمائی کے معاملات: جائز، ممنوع اور تحقیق طلب</title>
+<desc id="desc">اردو تعلیمی چارٹ میں تین الگ خانوں میں عمومی مثالیں ہیں: شرائط کے ساتھ واضح جائز کمائی، واضح ممنوع کمائی، اور ایسے غیر واضح معاملات جن میں مکمل حقائق جمع کر کے مستند مفتی سے رجوع کرنا چاہیے۔ آخری خانے میں کسی شعبے یا ملازمت کو محض نام سے حلال یا حرام قرار دینے سے منع کیا گیا ہے۔</desc>
+<defs><style>
+.bg{fill:#f6f7f4}.card{fill:#fff;stroke:#c7d2dc;stroke-width:3}.good{fill:#edf6ef;stroke:#7da98a;stroke-width:3}.bad{fill:#fbefed;stroke:#c7877d;stroke-width:3}.ask{fill:#fff5e8;stroke:#d4ac75;stroke-width:3}
+.title{font:700 42px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#182a3a}
+.sub{font:400 22px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#526477}
+.h{font:700 31px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#183b56}
+.body{font:400 23px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#2d4052}
+.small{font:400 20px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#526477}
+.note{font:700 24px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#8a4d20}
+</style></defs>
+<rect class="bg" width="1500" height="1150"/>
+<text class="title" x="750" y="72" text-anchor="middle" direction="rtl">کمائی کے معاملات کو کیسے سمجھیں؟</text>
+<text class="sub" x="750" y="117" text-anchor="middle" direction="rtl">عمومی تعلیمی رہنمائی — ہر حقیقی معاملے میں اس کی شرائط اور تفصیل دیکھی جاتی ہے</text>
+
+<rect class="good" x="1020" y="180" width="410" height="600" rx="24"/>
+<text class="h" x="1225" y="240" text-anchor="middle" direction="rtl">واضح طور پر جائز</text>
+<text class="body" x="1375" y="315" text-anchor="end" direction="rtl">• درست معاہدے پر جائز خدمت کی اجرت</text>
+<text class="body" x="1375" y="390" text-anchor="end" direction="rtl">• سچائی کے ساتھ خرید و فروخت</text>
+<text class="body" x="1375" y="465" text-anchor="end" direction="rtl">• جائز ہنر یا پیشہ ورانہ خدمت</text>
+<text class="body" x="1375" y="540" text-anchor="end" direction="rtl">• درست شراکت یا پیداوار کا نفع</text>
+<text class="small" x="1375" y="635" text-anchor="end" direction="rtl">ضروری شرط: کام، ذریعہ،</text>
+<text class="small" x="1375" y="675" text-anchor="end" direction="rtl">طریقہ اور حقوق درست ہوں۔</text>
+
+<rect class="bad" x="545" y="180" width="410" height="600" rx="24"/>
+<text class="h" x="750" y="240" text-anchor="middle" direction="rtl">واضح طور پر ممنوع</text>
+<text class="body" x="900" y="315" text-anchor="end" direction="rtl">• چوری، غصب اور خیانت</text>
+<text class="body" x="900" y="390" text-anchor="end" direction="rtl">• دھوکا اور عیب چھپانا</text>
+<text class="body" x="900" y="465" text-anchor="end" direction="rtl">• رشوت اور ناجائز اثراندازی</text>
+<text class="body" x="900" y="540" text-anchor="end" direction="rtl">• ربا اور جوا (فقہی تفصیل کے مطابق)</text>
+<text class="small" x="900" y="635" text-anchor="end" direction="rtl">کسی مخصوص مالی پروڈکٹ یا</text>
+<text class="small" x="900" y="675" text-anchor="end" direction="rtl">معاہدے کا حکم الگ تحقیق چاہتا ہے۔</text>
+
+<rect class="ask" x="70" y="180" width="410" height="600" rx="24"/>
+<text class="h" x="275" y="240" text-anchor="middle" direction="rtl">تحقیق طلب / مشتبہ</text>
+<text class="body" x="425" y="315" text-anchor="end" direction="rtl">• معاہدے کی مبہم شرط</text>
+<text class="body" x="425" y="390" text-anchor="end" direction="rtl">• مخلوط کاروباری سرگرمی</text>
+<text class="body" x="425" y="465" text-anchor="end" direction="rtl">• کام کا غیر واضح تعلق</text>
+<text class="body" x="425" y="540" text-anchor="end" direction="rtl">• معتبر فقہی اختلاف</text>
+<text class="small" x="425" y="635" text-anchor="end" direction="rtl">اصل حقائق جمع کریں؛ مستند مفتی</text>
+<text class="small" x="425" y="675" text-anchor="end" direction="rtl">سے مکمل صورت کے ساتھ پوچھیں۔</text>
+
+<rect class="card" x="70" y="830" width="1360" height="190" rx="22"/>
+<text class="h" x="1360" y="880" text-anchor="end" direction="rtl">درست سوال پوچھنے کا طریقہ</text>
+<text class="body" x="1360" y="935" text-anchor="end" direction="rtl">اصل کام کیا ہے؟ معاہدہ کیا کہتا ہے؟ کس کا حق متاثر ہے؟ کون سی بات ثابت اور کون سی غیر یقینی ہے؟</text>
+<text class="note" x="750" y="1080" text-anchor="middle" direction="rtl">صرف کمپنی کے نام، افواہ یا وسوسے سے کسی شخص کی پوری آمدنی کا حکم نہ لگائیں۔</text>
+</svg>
