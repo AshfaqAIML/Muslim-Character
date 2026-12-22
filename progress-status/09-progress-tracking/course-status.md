@@ -1,3 +1,17 @@
+### D06 — Chapter 12 initial Urdu-first working package — 22 December 2026
+
+**Privacy, Surveillance and Consent (رازداری، نگرانی اور رضامندی)** now has an initial seven-file Urdu-first package committed to main: learner manuscript, separate instructor answer key, preliminary source register, two original SVG teaching visuals, chapter README and pending-work checklist.
+
+The chapter follows the controlling outline: (1) privacy as societal trust, the prohibition of unjustified tajassus as an ethical anchor, private space and the panopticon's possible social cost; (2) security and freedom, state surveillance, commercial data collection and profiling, and function creep; and (3) informed and meaningful consent, choice/withdrawal where possible, and protecting other people's privacy. The practical exercise is a private or fictional app/service consent audit; no learner must disclose personal account information.
+
+The legal section distinguishes the Supreme Court's 24 August 2017 Puttaswamy privacy judgment, Telecommunications Act 2023 section 20(2) and G.S.R. 754(E) Rules 2024, IT Act section 69, and the DPDP Act/Rules staged commencement. On the draft's date (22 December 2026), the limited second phase begins 13 November 2026; most substantive DPDP provisions and Rules are scheduled for 13 May 2027. The chapter does not describe the full framework as already in force. International FTC evidence is clearly limited to the nine U.S. companies covered by its 2024 report; OECD material is treated as policy research, not Indian law.
+
+Qur'anic references 49:12 and 24:27–29 are research anchors only; no exact Arabic or Urdu quotation is reproduced pending selected-Mushaf, translation and tafsir verification. Hadith and classical Hanafi leads remain UNVERIFIED. Specific Barelvi Hanafi / Ahl-e-Sunnat review, Indian legal review, privacy engineering, cybersecurity, educational, safeguarding, Urdu/Arabic, accessibility and publication review remain OPEN.
+
+**D06 first-draft baseline after Chapter 12:** 12/15 learner manuscripts, 12/15 instructor keys, 12/15 preliminary source registers, 24 original SVG working visuals; 0 approved manuscripts. No scholarly, legal or publication approval is implied by the commits.
+
+---
+
 ### D06 — Chapter 11 initial Urdu-first working package — 22 December 2026
 
 **Artificial Intelligence and Human Dignity (مصنوعی ذہانت اور انسانی وقار)** now has an initial seven-file Urdu-first working package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, chapter README and pending-work checklist.
