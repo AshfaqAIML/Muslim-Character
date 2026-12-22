@@ -1,3 +1,14 @@
+## 22 December 2026 — D05 Chapter 03 package committed
+
+- Added the Urdu-first learner manuscript for **Social Media and Public Behaviour (سوشل میڈیا اور عوامی طرزِ عمل)**.
+- Added a separate instructor answer key, preliminary source register, two original bilingual SVG working visuals, package README and pending-work checklist.
+- Covered posting etiquette, source/date/context checks, kindness in comments, the pause-before-post routine, attention-economy incentives, recommendation systems, worship/family boundaries, beneficial content, optional weekly digital breaks and feed curation.
+- Preserved boundaries with Chapter 04 (digital addiction and recovery), Chapter 05 (speech, backbiting and defamation), Chapter 13 (detailed misinformation/deepfakes), B01/B02 and D06.
+- No Qur'anic or Hadith wording is quoted. Qur'an 49:6 remains an UNVERIFIED research lead. A 2025 PNAS Nexus study is cited only for a specific Twitter ranking experiment; UNESCO resources are educational context only.
+- The seven-day feed-curation activity accepts fictional feeds and does not collect account data or private messages. The weekly digital break is optional, not a religious prescription.
+- All scholarly, educational, digital-safety, editorial, Urdu/Arabic, safeguarding and publication gates remain open.
+- D05 progress after this package: **3/15 learner manuscripts, 3/15 instructor keys, 3/15 preliminary source registers and 6 SVG working visuals**.
+
 ## 22 December 2026 — D05 Chapter 02 package committed
 
 - Added the Urdu-first learner manuscript for **The Muslim and Digital Identity (مسلمان اور ڈیجیٹل شناخت)**.
