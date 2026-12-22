@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 2
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial learner working draft and package created — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-primary learner working draft and supporting package created on 22 December 2026; all materials remain unreviewed.** This file remains the controlling Chapter 02 outline. The draft uses neutral language for the moral-question dimension, treats the proposed dua wording as unauthenticated, and avoids creating a new fiqh definition of a worship minimum. These are draft treatments for later owner and specialist review.
 
 ## Chapter Purpose
 
@@ -90,8 +90,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial working draft created; GitHub read-back recorded in the Chapter 02 package checklist
+- Source collation: Not complete; source register preliminary and entries UNVERIFIED
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
@@ -103,3 +103,6 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+**Drafting notes for whole-course review:** The outline's phrase “moral doubts: reluctance to submit” has been taught more neutrally as ethical tension, without presuming the learner's intention. The phrase “Help me against my doubts” has not been attributed to the Prophet ﷺ or any scholar because no source was supplied. “Worship minimum” has not been converted into a new legal category; specific obligations and concessions remain for qualified Hanafi review.
