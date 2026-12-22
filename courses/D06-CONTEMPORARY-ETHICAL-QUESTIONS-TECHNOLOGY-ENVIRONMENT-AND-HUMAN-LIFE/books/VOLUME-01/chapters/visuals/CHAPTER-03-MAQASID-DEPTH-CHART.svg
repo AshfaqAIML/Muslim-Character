@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">مقاصدِ شریعت کے پانچ بنیادی تحفظات اور ان کے درجات</title>
+  <desc id="desc">ایک غیر تمثیلی تعلیمی جدول جس میں پانچ مقاصد یعنی دین، جان، عقل، نسل/خاندان اور مال کو تین مقاصدی درجات یعنی ضروریات، حاجیات اور تحسینیات کے ساتھ رکھا گیا ہے۔ ہر خانے میں مثالیں ابتدائی تعلیمی اشارے ہیں، حتمی فقہی درجہ بندی نہیں۔</desc>
+  <rect x="20" y="20" width="1160" height="860" rx="24" fill="#fff"/>
+  <text x="600" y="68" text-anchor="middle" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="34" fill="#172554" direction="rtl">پانچ بنیادی مقاصد اور مصالح کے تین درجات</text>
+  <text x="600" y="104" text-anchor="middle" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="18" fill="#475569" direction="rtl">یہ تعلیمی نقشہ ہے؛ ہر معاملے کی درجہ بندی حالات اور اہلِ علم کی تحقیق سے ہوتی ہے۔</text>
+  <g font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" direction="rtl" text-anchor="middle">
+    <rect x="810" y="140" width="330" height="70" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+    <text x="975" y="184" font-size="25" fill="#1e3a8a">ضروریات</text>
+    <rect x="450" y="140" width="330" height="70" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+    <text x="615" y="184" font-size="25" fill="#14532d">حاجیات</text>
+    <rect x="90" y="140" width="330" height="70" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+    <text x="255" y="184" font-size="25" fill="#92400e">تحسینیات</text>
+
+    <g fill="#f8fafc" stroke="#64748b" stroke-width="2">
+      <rect x="810" y="230" width="330" height="105" rx="12"/>
+      <rect x="450" y="230" width="330" height="105" rx="12"/>
+      <rect x="90" y="230" width="330" height="105" rx="12"/>
+      <rect x="810" y="345" width="330" height="105" rx="12"/>
+      <rect x="450" y="345" width="330" height="105" rx="12"/>
+      <rect x="90" y="345" width="330" height="105" rx="12"/>
+      <rect x="810" y="460" width="330" height="105" rx="12"/>
+      <rect x="450" y="460" width="330" height="105" rx="12"/>
+      <rect x="90" y="460" width="330" height="105" rx="12"/>
+      <rect x="810" y="575" width="330" height="105" rx="12"/>
+      <rect x="450" y="575" width="330" height="105" rx="12"/>
+      <rect x="90" y="575" width="330" height="105" rx="12"/>
+      <rect x="810" y="690" width="330" height="105" rx="12"/>
+      <rect x="450" y="690" width="330" height="105" rx="12"/>
+      <rect x="90" y="690" width="330" height="105" rx="12"/>
+    </g>
+    <g fill="#0f172a">
+      <text x="975" y="270" font-size="21">دینی زندگی کی بنیاد</text><text x="975" y="302" font-size="17">علم، عبادت، دیانت</text>
+      <text x="615" y="270" font-size="21">دینی تعلیم میں سہولت</text><text x="615" y="302" font-size="17">رسائی اور آسانی</text>
+      <text x="255" y="270" font-size="21">حسنِ اخلاق</text><text x="255" y="302" font-size="17">ادب، احترام، سلیقہ</text>
+
+      <text x="975" y="385" font-size="21">جان اور بنیادی صحت</text><text x="975" y="417" font-size="17">زندگی، حفاظت، علاج</text>
+      <text x="615" y="385" font-size="21">مشقت میں کمی</text><text x="615" y="417" font-size="17">قابلِ رسائی خدمات</text>
+      <text x="255" y="385" font-size="21">آرام و معیار</text><text x="255" y="417" font-size="17">بہتر سہولت اور ماحول</text>
+
+      <text x="975" y="500" font-size="21">عقل و فہم کی بنیاد</text><text x="975" y="532" font-size="17">تعلیم، بنیادی علم</text>
+      <text x="615" y="500" font-size="21">علم تک آسان رسائی</text><text x="615" y="532" font-size="17">لائبریری، معاونت</text>
+      <text x="255" y="500" font-size="21">علمی معیار</text><text x="255" y="532" font-size="17">تحقیق و تنقیدی مطالعہ</text>
+
+      <text x="975" y="615" font-size="21">خاندان و بچوں کے حقوق</text><text x="975" y="647" font-size="17">نگہداشت، تحفظ، نسب</text>
+      <text x="615" y="615" font-size="21">خاندانی مشقت میں کمی</text><text x="615" y="647" font-size="17">مدد اور سہولت</text>
+      <text x="255" y="615" font-size="21">باہمی حسنِ سلوک</text><text x="255" y="647" font-size="17">ادب، احترام، تعاون</text>
+
+      <text x="975" y="730" font-size="21">مالی حقوق کی بنیاد</text><text x="975" y="762" font-size="17">ملکیت، انصاف، تحفظ</text>
+      <text x="615" y="730" font-size="21">مالی تنگی میں کمی</text><text x="615" y="762" font-size="17">مناسب سہولت و رسائی</text>
+      <text x="255" y="730" font-size="21">شفاف معاملات</text><text x="255" y="762" font-size="17">معیار، ترتیب، سہولت</text>
+    </g>
+  </g>
+  <text x="600" y="842" text-anchor="middle" font-family="Noto Sans Arabic, Noto Naskh Arabic, sans-serif" font-size="17" fill="#475569" direction="rtl">مثالیں مشروط ہیں؛ ایک ہی معاملے کے مختلف اجزاء مختلف درجات میں آ سکتے ہیں۔</text>
+</svg>
