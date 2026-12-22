@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 7
 - **Target Learner:** 17+
-- **Chapter Status:** Authorised for Working Draft — Not Yet Started
+- **Chapter Status:** Initial learner working draft prepared — Unreviewed
 
-**Status: Working draft authorised; learner manuscript not yet created for this chapter.** The project owner's D03 course-wide authorisation permits sequential working-draft preparation for Chapters 01–17. This individual outline remains a planning document and has not been reviewed or approved by qualified scholars; religious quotations remain research locators until exact wording, edition, translation and context are verified.
+**Status: Initial Urdu-first learner working draft prepared on 22 December 2026; unreviewed.** The project owner's D03 course-wide authorisation permits sequential working-draft preparation for Chapters 01–17. This individual outline remains the controlling planning document and has not been reviewed or approved by qualified scholars; religious quotations remain research locators until exact wording, edition, translation and context are verified.
 
 ## Chapter Purpose
 
@@ -89,11 +89,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Learner working manuscript: Prepared — unreviewed
+- Instructor answer key: Prepared — unreviewed
+- Preliminary source register: Prepared; all entries UNVERIFIED
+- Printed-source collation: Not started
+- Scholarly and quantum-physics review: Not started
+- Educational, editorial and Urdu/Arabic review: Not started
+- Visual resources: Deferred until historical positions, terminology and examples receive specialist approval under the research dossier
+- Accessibility and RTL review: Not started
 - Publication: Not started
 
 ## Editorial Notes
@@ -102,3 +105,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Production package — 22 December 2026
+
+- [Learner manuscript](../chapters/CHAPTER-07-THE-CONCEPT-OF-CAUSALITY.md)
+- [Instructor answer key](../chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Package README](../chapters/CHAPTER-07-README.md)
+- [Research and review dossier](../research-dossiers/CHAPTER-07-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
+
+**Visual-resource decision:** The two proposed visuals have not been created. The dossier requires the historical positions, terms and examples to be approved before visual development. Source leads remain UNVERIFIED; no Qur'anic or Hadith wording is quoted.
