@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1480" viewBox="0 0 1200 1480" role="img" aria-labelledby="title desc">
+<title id="title">ای کامرس اخلاقیات — قابلِ اعتماد تجارت کا کارڈ</title>
+<desc id="desc">Urdu-first educational card for online sellers and buyers: accurate product description, total price, truthful reviews, clear delivery/return conditions, secure payment and dignified complaint resolution.</desc>
+<defs><style>
+.bg{fill:#f4f3ee}.panel{fill:#fff;stroke:#d2d9dc;stroke-width:2}.accent{fill:#174f60}.ink{fill:#192f3d}.muted{fill:#526a75}.gold{fill:#f3e6c5}.green{fill:#e2efe8}
+.h{font:700 44px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#fff}.sub{font:24px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#e3eff1}
+.urdu{font:700 32px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#192f3d}.body{font:23px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#344f5b}.small{font:19px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#526a75}.en{font:700 18px sans-serif;fill:#174f60}
+</style></defs>
+<rect class="bg" width="1200" height="1480"/><rect class="accent" width="1200" height="225"/>
+<text x="1100" y="86" text-anchor="end" class="h" direction="rtl">قابلِ اعتماد آن لائن تجارت</text>
+<text x="1100" y="145" text-anchor="end" class="sub" direction="rtl">خریدار اور فروخت کنندہ — دونوں کی ذمہ داری</text>
+<text x="90" y="190" class="en">D05 · CHAPTER 14 · E-COMMERCE ETHICS CARD</text>
+<g transform="translate(65 270)"><rect class="panel" width="1070" height="445" rx="24"/>
+<text x="1015" y="62" text-anchor="end" class="urdu" direction="rtl">فروخت کنندہ کی پانچ ذمہ داریاں</text>
+<g transform="translate(65 105)"><circle cx="32" cy="28" r="25" class="accent"/><text x="32" y="36" fill="#fff" font-size="22" font-family="sans-serif" font-weight="700" text-anchor="middle">1</text><text x="930" y="36" class="body" text-anchor="end" direction="rtl">اصل تصویر اور درست تفصیل دیں؛ عیب نہ چھپائیں۔</text></g>
+<g transform="translate(65 170)"><circle cx="32" cy="28" r="25" class="accent"/><text x="32" y="36" fill="#fff" font-size="22" font-family="sans-serif" font-weight="700" text-anchor="middle">2</text><text x="930" y="36" class="body" text-anchor="end" direction="rtl">کل قیمت، فیس، ٹیکس اور ڈیلیوری چارج واضح کریں۔</text></g>
+<g transform="translate(65 235)"><circle cx="32" cy="28" r="25" class="accent"/><text x="32" y="36" fill="#fff" font-size="22" font-family="sans-serif" font-weight="700" text-anchor="middle">3</text><text x="930" y="36" class="body" text-anchor="end" direction="rtl">جعلی ریویو، جھوٹا اسٹاک الرٹ یا گمراہ کن اشتہار نہ بنائیں۔</text></g>
+<g transform="translate(65 300)"><circle cx="32" cy="28" r="25" class="accent"/><text x="32" y="36" fill="#fff" font-size="22" font-family="sans-serif" font-weight="700" text-anchor="middle">4</text><text x="930" y="36" class="body" text-anchor="end" direction="rtl">ڈیلیوری، واپسی، وارنٹی اور شکایت کی شرط بتائیں۔</text></g>
+<g transform="translate(65 365)"><circle cx="32" cy="28" r="25" class="accent"/><text x="32" y="36" fill="#fff" font-size="22" font-family="sans-serif" font-weight="700" text-anchor="middle">5</text><text x="930" y="36" class="body" text-anchor="end" direction="rtl">شکایت سنیں، ذمہ داری لیں اور باوقار حل دیں۔</text></g></g>
+<g transform="translate(65 745)"><rect class="panel" width="1070" height="445" rx="24"/>
+<text x="1015" y="62" text-anchor="end" class="urdu" direction="rtl">خریدار کی پانچ احتیاطیں</text>
+<g transform="translate(65 105)"><circle cx="32" cy="28" r="25" class="gold"/><text x="32" y="36" fill="#192f3d" font-size="22" font-family="sans-serif" font-weight="700" text-anchor="middle">1</text><text x="930" y="36" class="body" text-anchor="end" direction="rtl">فروخت کنندہ، ریویو اور پروڈکٹ کی تفصیل جانچیں۔</text></g>
+<g transform="translate(65 170)"><circle cx="32" cy="28" r="25" class="gold"/><text x="32" y="36" fill="#192f3d" font-size="22" font-family="sans-serif" font-weight="700" text-anchor="middle">2</text><text x="930" y="36" class="body" text-anchor="end" direction="rtl">چیک آؤٹ پر مکمل قیمت اور اضافی سروس دیکھیں۔</text></g>
+<g transform="translate(65 235)"><circle cx="32" cy="28" r="25" class="gold"/><text x="32" y="36" fill="#192f3d" font-size="22" font-family="sans-serif" font-weight="700" text-anchor="middle">3</text><text x="930" y="36" class="body" text-anchor="end" direction="rtl">UPI PIN، OTP، CVV یا پاس ورڈ کسی سے شیئر نہ کریں۔</text></g>
+<g transform="translate(65 300)"><circle cx="32" cy="28" r="25" class="gold"/><text x="32" y="36" fill="#192f3d" font-size="22" font-family="sans-serif" font-weight="700" text-anchor="middle">4</text><text x="930" y="36" class="body" text-anchor="end" direction="rtl">قرض/BNPL کی کل لاگت، قسط اور تاخیر کی شرط پڑھیں۔</text></g>
+<g transform="translate(65 365)"><circle cx="32" cy="28" r="25" class="gold"/><text x="32" y="36" fill="#192f3d" font-size="22" font-family="sans-serif" font-weight="700" text-anchor="middle">5</text><text x="930" y="36" class="body" text-anchor="end" direction="rtl">رسید محفوظ رکھیں اور مسئلہ ہو تو سرکاری راستہ اپنائیں۔</text></g></g>
+<g transform="translate(65 1220)"><rect class="green" width="1070" height="180" rx="22"/>
+<text x="1015" y="60" text-anchor="end" class="urdu" direction="rtl">اسلامی اخلاقی بنیاد</text>
+<text x="1015" y="113" text-anchor="end" class="body" direction="rtl">سچائی · امانت · واضح معاہدہ · عیب کی وضاحت · حق کی ادائیگی</text>
+<text x="1015" y="153" text-anchor="end" class="small" direction="rtl">مالیاتی یا شرعی حکم کے لیے اصل معاہدہ اور مستند اہلِ علم کی رائے ضروری ہے۔</text></g>
+<text x="600" y="1445" text-anchor="middle" class="en">WORKING VISUAL · RTL RENDERING AND ACCESSIBILITY REVIEW REQUIRED</text>
+</svg>
