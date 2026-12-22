@@ -1,3 +1,19 @@
+### D05 — Chapter 05 initial Urdu-first working package — 22 December 2026
+
+**Online Speech, Backbiting and Defamation (آن لائن گفتگو، غیبت اور بہتان)** now has an initial learner manuscript and six supporting files committed to `main`: separate instructor answer key, preliminary source register, two original bilingual SVG working visuals, package README and pending-work checklist.
+
+The manuscript follows the three official topics: keyboard tongue laws (the absent person's honour, distinctions among ghibah/buhtan/rumour/criticism, screenshot purpose and share responsibility); pile-ons and call-outs (correction versus humiliation, public shaming's limits and the private-message-first principle with safety exceptions); and repair properly (stop spread, correct, apologise without excuses and restore reputation).
+
+An important distinction is explicit: a screenshot is not automatically ghibah. Evidence preservation for safety/reporting differs from distribution for mockery or a pile-on. Direct private contact is not required where threats, abuse, child-safety concerns, power imbalance or retaliation risk make it unsafe. The activity is private and optional; fictional cases are accepted.
+
+No Qur'anic or Hadith wording is quoted. Qur'an 49:11–12 and 49:6 remain **UNVERIFIED** research leads. The well-known Sahih Muslim ghibah/buhtan narration is listed as a research lead, pending printed-edition verification and qualified Hanafi commentary. PNAS Nexus (2025), UCL (2021), UNICEF and eSafety sources are recorded as academic/safeguarding context, not religious or Indian legal authority. “Defamation” is used only in a general educational sense; no jurisdiction-specific legal opinion is offered.
+
+Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, legal-terminology review if retained, educational/developmental, digital-safety, Urdu/Arabic, editorial, safeguarding and accessibility reviews remain open. This is not scholarly approval or publication clearance.
+
+**D05 first-draft state: 5/15 learner manuscripts, 5/15 instructor keys, 5/15 preliminary source registers and 10 original SVG working visuals.**
+
+---
+
 ### D05 — Chapter 04 initial Urdu-first working package — 22 December 2026
 
 **Time, Attention and Digital Addiction (وقت، توجہ اور ڈیجیٹل لت)** now has an initial learner manuscript and six supporting files committed to `main`: separate instructor answer key, preliminary source register, two original bilingual SVG working visuals, package README and pending-work checklist.
