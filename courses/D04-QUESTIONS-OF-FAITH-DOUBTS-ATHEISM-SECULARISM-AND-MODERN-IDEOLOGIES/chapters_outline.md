@@ -4,7 +4,7 @@
 
 **School:** School D — Islam and the Modern World · **Planned core textbook:** *Faith Under Question: Understanding Difficult Questions About Islam and Religion* (2 planned volumes) · **Planned chapters:** 16 across 2 volume(s)
 
-> **Status:** consolidated planning document — not a manuscript, not scholarly approval, not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
+> **Status:** consolidated planning document — not a manuscript, not scholarly approval, not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. D04 first-draft production is authorised; D-03, D-04 and D-06 are post-draft review items, not pre-drafting gates. Consult this document, the course architecture, volume specification, individual chapter outline, source framework and pending-work records while drafting.
 
 ---
 
@@ -95,8 +95,8 @@ These outcomes are reproduced without addition. Assessable outcomes measure know
 
 | # | Volume | Theme / working title | Chapters | Chapter range | Specification file | Allocation status |
 |---:|---|---|---:|---|---|---|
-| 1 | I | Questions About Allah, Revelation and Prophethood | 9 | chapters 1–9 | `books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md` | Proposal — decision D-03 open |
-| 2 | II | Modern Philosophies, Ideologies and Religious Discussion | 7 | chapters 10–16 | `books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md` | Proposal — decision D-03 open |
+| 1 | I | Questions About Allah, Revelation and Prophethood | 9 | chapters 1–9 | `books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md` | Provisional working allocation — D-03 to be confirmed or revised during whole-course review |
+| 2 | II | Modern Philosophies, Ideologies and Religious Discussion | 7 | chapters 10–16 | `books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md` | Provisional working allocation — D-03 to be confirmed or revised during whole-course review |
 
 ### Volume I — Questions About Allah, Revelation and Prophethood
 
@@ -105,7 +105,7 @@ These outcomes are reproduced without addition. Assessable outcomes measure know
 - **Chapter allocation:** 9 chapters (chapters 1–9).
 - **Educational purpose and thematic scope:** Questions About Allah, Revelation and Prophethood — as named in the Books & Manuscript Catalogue §2 volume breakdown and implemented by the volume specification.
 - **Specification file:** `books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md`.
-- **Approval status:** volume themes are quoted from the catalogue; the chapter-to-volume allocation is a **new editorial proposal (decision D-03)** awaiting curriculum-owner approval. Do not represent it as approved.
+- **Approval status:** volume themes are quoted from the catalogue; the chapter-to-volume allocation is a **provisional working arrangement (decision D-03)** for first-draft production. Confirm or revise it during whole-course review; do not represent it as finally approved.
 
 ### Volume II — Modern Philosophies, Ideologies and Religious Discussion
 
@@ -114,7 +114,7 @@ These outcomes are reproduced without addition. Assessable outcomes measure know
 - **Chapter allocation:** 7 chapters (chapters 10–16).
 - **Educational purpose and thematic scope:** Modern Philosophies, Ideologies and Religious Discussion — as named in the Books & Manuscript Catalogue §2 volume breakdown and implemented by the volume specification.
 - **Specification file:** `books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md`.
-- **Approval status:** volume themes are quoted from the catalogue; the chapter-to-volume allocation is a **new editorial proposal (decision D-03)** awaiting curriculum-owner approval. Do not represent it as approved.
+- **Approval status:** volume themes are quoted from the catalogue; the chapter-to-volume allocation is a **provisional working arrangement (decision D-03)** for first-draft production. Confirm or revise it during whole-course review; do not represent it as finally approved.
 
 ## E. Complete course structure
 
@@ -125,7 +125,7 @@ The course architecture groups the official chapter sequence into proposed parts
 | 1 | Questions About Allah, Revelation and Prophethood | Face the core doubts about existence, evil, purpose and revelation honestly. | 1–9 |
 | 2 | Modern Philosophies, Ideologies and Religious Discussion | Understand atheism, secularism and ideologies; learn respectful discussion. | 10–16 |
 
-In the current architecture the parts correspond one-to-one with the planned volumes (Part 1 ↔ Volume I, and so on); both layers remain proposals (decisions D-03 and D-04 respectively) and must not be represented as approved.
+In the current architecture the parts correspond one-to-one with the planned volumes (Part 1 ↔ Volume I, and so on). Both layers are provisional working structures (decisions D-03 and D-04) for first-draft production and will be confirmed or revised during the whole-course review; neither is represented as finally approved.
 
 The official chapter numbering is fixed by the Master Curriculum Catalogue and is not changed by the parts proposal. No chapter may be added, removed, renumbered or retitled without a documented curriculum-owner decision.
 
@@ -162,8 +162,8 @@ This section consolidates all 16 planned chapters in their official order. Chapt
 
 - Permanent chapter number: 1.
 - Official chapter title: "Why Do People Ask Difficult Questions?" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
-- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (opening chapter; proposed grouping, decision D-04 open).
+- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
+- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (opening chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
 - Current chapter status: Planned — Outline Only.
 
@@ -250,8 +250,8 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 
 - Permanent chapter number: 2.
 - Official chapter title: "How to Approach Doubt and Uncertainty" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
-- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; proposed grouping, decision D-04 open).
+- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
+- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
 - Current chapter status: Planned — Outline Only.
 
@@ -334,8 +334,8 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 
 - Permanent chapter number: 3.
 - Official chapter title: "The Question of Allah's Existence" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
-- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; proposed grouping, decision D-04 open).
+- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
+- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
 - Current chapter status: Planned — Outline Only.
 
@@ -417,8 +417,8 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 
 - Permanent chapter number: 4.
 - Official chapter title: "The Origin and Order of the Universe" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
-- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; proposed grouping, decision D-04 open).
+- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
+- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
 - Current chapter status: Planned — Outline Only.
 
@@ -500,8 +500,8 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 
 - Permanent chapter number: 5.
 - Official chapter title: "The Problem of Evil and Suffering" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
-- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; proposed grouping, decision D-04 open).
+- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
+- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
 - Current chapter status: Planned — Outline Only.
 
@@ -584,8 +584,8 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 
 - Permanent chapter number: 6.
 - Official chapter title: "Divine Mercy and Human Hardship" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
-- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; proposed grouping, decision D-04 open).
+- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
+- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
 - Current chapter status: Planned — Outline Only.
 
@@ -667,8 +667,8 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 
 - Permanent chapter number: 7.
 - Official chapter title: "The Purpose of Human Life" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
-- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; proposed grouping, decision D-04 open).
+- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
+- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
 - Current chapter status: Planned — Outline Only.
 
@@ -751,8 +751,8 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 
 - Permanent chapter number: 8.
 - Official chapter title: "Prophethood and Revelation" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
-- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; proposed grouping, decision D-04 open).
+- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
+- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
 - Current chapter status: Planned — Outline Only.
 
@@ -834,8 +834,8 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 
 - Permanent chapter number: 9.
 - Official chapter title: "The Qur'an and Historical Questions" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
-- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (closing chapter; proposed grouping, decision D-04 open).
+- Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
+- Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (closing chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
 - Current chapter status: Planned — Outline Only.
 
@@ -919,8 +919,8 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 
 - Permanent chapter number: 10.
 - Official chapter title: "Religious Diversity and Disagreement" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
-- Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (opening chapter; proposed grouping, decision D-04 open).
+- Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
+- Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (opening chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
 - Current chapter status: Planned — Outline Only.
 
@@ -1002,8 +1002,8 @@ Why it belongs here: the chapter carries its part's purpose — understand athei
 
 - Permanent chapter number: 11.
 - Official chapter title: "Atheism and Philosophical Naturalism" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
-- Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (mid-part chapter; proposed grouping, decision D-04 open).
+- Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
+- Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
 - Current chapter status: Planned — Outline Only.
 
@@ -1085,8 +1085,8 @@ Why it belongs here: the chapter carries its part's purpose — understand athei
 
 - Permanent chapter number: 12.
 - Official chapter title: "Secularism and Its Different Meanings" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
-- Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (mid-part chapter; proposed grouping, decision D-04 open).
+- Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
+- Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
 - Current chapter status: Planned — Outline Only.
 
@@ -1168,8 +1168,8 @@ Why it belongs here: the chapter carries its part's purpose — understand athei
 
 - Permanent chapter number: 13.
 - Official chapter title: "Freedom, Morality and Human Responsibility" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
-- Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (mid-part chapter; proposed grouping, decision D-04 open).
+- Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
+- Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
 - Current chapter status: Planned — Outline Only.
 
@@ -1251,8 +1251,8 @@ Why it belongs here: the chapter carries its part's purpose — understand athei
 
 - Permanent chapter number: 14.
 - Official chapter title: "Islam and Modern Ideologies" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
-- Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (mid-part chapter; proposed grouping, decision D-04 open).
+- Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
+- Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
 - Current chapter status: Planned — Outline Only.
 
@@ -1334,8 +1334,8 @@ Why it belongs here: the chapter carries its part's purpose — understand athei
 
 - Permanent chapter number: 15.
 - Official chapter title: "How to Discuss Difficult Questions Respectfully" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
-- Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (mid-part chapter; proposed grouping, decision D-04 open).
+- Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
+- Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
 - Current chapter status: Planned — Outline Only.
 
@@ -1418,8 +1418,8 @@ Why it belongs here: the chapter carries its part's purpose — understand athei
 
 - Permanent chapter number: 16.
 - Official chapter title: "Intellectual Humility and Lifelong Learning" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
-- Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (closing chapter; proposed grouping, decision D-04 open).
+- Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
+- Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (closing chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
 - Current chapter status: Planned — Outline Only.
 
@@ -1504,16 +1504,16 @@ Why it belongs here: the chapter carries its part's purpose — understand athei
 - **Relevant scholars:** Imam al-Ghazali, Imam al-Maturidi, Imam al-Razi, Imam al-Nawawi, Ibn Rushd, Shah Waliullah and carefully selected contemporary scholars of theology and philosophy.
 - **Supplementary reading:** *Al-Munqidh min al-Dalal*, selected portions of *Tahafut al-Falasifa*, *Kitab al-Tawhid* of al-Maturidi and contemporary academic works on atheism, secularism and philosophy of religion.
 
-### Verification requirements before any manuscript use
+### Source-verification requirements for quotations, claims and final approval
 
 - Qur'anic record: surah name/number, ayah, verified Arabic text, translation with translator and edition, tafsir references, context note, reviewer and status.
 - Hadith record: collection, book/chapter, hadith number with numbering edition, narrator, verified Arabic where checked, translation and translator, grading with grading authority, commentary, reviewer and status.
 - Scholarly work record: author, original title, editor/translator, publisher, edition, year, volume, page or section, language, school/tradition and verification status; record limitations rather than guessing page data.
 - Evidence-status labels: `UNVERIFIED`, `NEEDS-SCHOLAR-REVIEW`, `VERIFIED`, `REJECTED`, `RECHECK-REQUIRED`. An AI-generated locator, online snippet or copied citation is not verification.
 
-### Specialist review requirements
+### Specialist review requirements after the first-draft set
 
-- Aqidah and philosophy of religion specialists (Part XII lists philosophy and theological questions).
+- After all 16 working chapter drafts exist, appoint Aqidah and philosophy-of-religion specialists (Part XII lists philosophy and theological questions) and the other relevant reviewers. Record their competence, scope, findings and required revisions before any manuscript is called reviewed/approved or published.
 - Pastoral-care review for the doubt-handling chapters.
 - Educational review for the 14–25 range.
 - Hadith review in full context for every selected report, as the catalogue requires.
@@ -1523,7 +1523,7 @@ Why it belongs here: the chapter carries its part's purpose — understand athei
 
 - Narrations concerning doubt must be selected in their full context, per the catalogue's own Hadith note.
 - Contemporary atheist and secular arguments must be represented from primary or academically reviewed sources.
-- Exact printed editions of the Mushaf, Urdu translation and Hadith collections for this course's quotations have not yet been locked in the workspace; nothing may be quoted until they are.
+- Exact printed editions of the Mushaf, Urdu translation and Hadith collections for this course's quotations have not yet been locked in the workspace. Draft prose may proceed with source leads clearly labelled UNVERIFIED and with [SOURCE CHECK REQUIRED] notes; verbatim revealed text, authenticated Hadith wording, grading and precise edition-specific citations must not be presented as verified until checked.
 
 ## H. Cross-course boundaries
 
@@ -1664,15 +1664,15 @@ The following remain open. None of them is settled by the existence of this plan
 
 | Item | Current state | Required action |
 |---|---|---|
-| D-03 — chapter-to-volume allocation (2 volumes) | Open; the allocation in the volume specifications is an editorial proposal | Curriculum owner to approve, revise or reject the allocation. |
-| D-04 — parts/units grouping (2 parts) | Open; the parts grouping is an editorial proposal | Curriculum owner to approve, revise or reject the grouping. |
-| D-06 — scholarly review of blueprint content before manuscript writing | Open; no scholarly review recorded for this course's subject matter | Obtain the specialist reviews listed in Section G before any manuscript is treated as reviewed. |
+| D-03 — chapter-to-volume allocation (2 volumes) | Open; provisional working allocation used for initial drafts | Curriculum owner to confirm or revise during whole-course review after all 16 drafts exist. |
+| D-04 — parts/units grouping (2 parts) | Open; provisional working grouping used for initial drafts | Curriculum owner to confirm or revise during whole-course review after all 16 drafts exist. |
+| D-06 — specialist review of the completed D04 draft set | Open; no specialist review yet recorded | Arrange the qualified reviewers after all 16 drafts exist; record scope, findings and revisions before any manuscript is labelled reviewed/approved or published. |
 | Exact printed Mushaf and Urdu translation edition | Not locked in this workspace | Record the selected edition, publisher and printing before any quotation. |
 | Hadith printed editions and numbering systems | Not locked in this workspace | Record the exact editions and numbering used by the reference register. |
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The contemporary academic works on atheism, secularism and philosophy of religion named in the catalogue are not yet assembled. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Planned — no manuscript. Architecture and outlines are planning only; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
+Current production state at this document update: first-draft production authorised; 0/16 learner manuscripts exist. Architecture and outlines remain planning documents; no scholarly approval or publication status may be claimed from their existence. The owner reviews the completed two-volume draft set before the specialist and release reviews.
 
 ---
 
