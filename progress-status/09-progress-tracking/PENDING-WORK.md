@@ -1,3 +1,22 @@
+## D06 Chapter 01 — Introduction to Islamic Ethics
+
+Initial Urdu-first seven-file working package committed 22 December 2026. Detailed remaining work is recorded in `courses/D06-CONTEMPORARY-ETHICAL-QUESTIONS-TECHNOLOGY-ENVIRONMENT-AND-HUMAN-LIFE/books/VOLUME-01/chapters/pending-work/CHAPTER-01-PENDING-WORK.md`.
+
+- Select the approved printed Mushaf, Kanz-ul-Iman edition and relevant tafsir editions; map every selected verse to a precise claim and context.
+- Select exact printed editions of al-Muwafaqat, al-Mustasfa, Ibn Nujaym's al-Ashbah wa al-Naza'ir, Hujjat Allah al-Baligha and Ibn Ashur's Maqasid al-Shari'ah al-Islamiyyah; verify publisher, editor, year, volume and page.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat review of the five maqasid protections, legal maxims, fixed/flexible distinction, custom, fatwa and course methodology.
+- Verify that the maqasid are not confused with the five universal legal maxims; verify wording and conditions of الضرر يزال and العادة محكمة in selected Hanafi sources.
+- Keep every religious source lead UNVERIFIED until exact-source and qualified human review are complete; do not insert Qur'anic or Hadith wording, numbering or grading from memory.
+- Review comparative sources (UNESCO bioethics declaration, NCBI Bookshelf overview and Dar al-Ifta pages) for metadata, scope and jurisdiction; do not present them as Islamic primary evidence or Hanafi fatwa.
+- Confirm D06 curriculum-owner decisions D-03 and D-04 on proposed volume and part groupings; no approval is inferred.
+- Complete advanced learner-level, Urdu/Arabic, interdisciplinary, safeguarding and editorial reviews.
+- Render both SVGs; inspect browser appearance, Urdu RTL shaping, contrast, clipping, arrow direction, accessibility and mobile scaling.
+- No scholarly, educational or publication approval is granted by this draft commit.
+
+**D06 first-draft coverage:** 1/15 learner manuscripts, 1/15 instructor keys, 1/15 preliminary source registers, 2 original SVG working visuals; 0 approved manuscripts.
+
+---
+
 ## D05 Chapter 15 — Building a Responsible Digital Life
 
 Initial seven-file Urdu-first working package committed 22 December 2026. Remaining work is recorded in `courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-15-PENDING-WORK.md`.
