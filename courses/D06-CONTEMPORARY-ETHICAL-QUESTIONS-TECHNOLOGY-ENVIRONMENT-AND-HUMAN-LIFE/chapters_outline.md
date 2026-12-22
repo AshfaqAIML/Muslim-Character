@@ -1640,11 +1640,11 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The named contemporary bioethical and environmental sources are not yet assembled. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course (22 December 2026): Chapters 01–08 have initial Urdu-first seven-file working packages; Chapters 09–15 remain outline-only. Review remains pending. The architecture and outlines remain planning documents, and no scholarly approval or publication status may be claimed for any part of this course.
+Historical production snapshot (earlier on 22 December 2026; superseded by the later Chapter 15 update): Chapters 01–08 had initial Urdu-first seven-file working packages. This earlier snapshot is retained only as history; the current baseline is Chapters 01–15 initial packages, with review pending and no scholarly approval.
 
 ---
 
-**Production note — 22 December 2026:** Chapters 01–14 initial working packages committed; Chapter 15 outline-only. This status note does not alter the controlling chapter titles or approve the proposed volume/parts decisions.
+**Historical production note — 22 December 2026 (superseded by the later Chapter 15 update):** Chapters 01–14 initial working packages committed; Chapter 15 was still outline-only at that earlier checkpoint. This note does not alter the controlling chapter titles or approve the proposed volume/parts decisions.
 
 **End of D06 Consolidated Chapters Outline — Version 1.0 (19 December 2026; production note added 22 December 2026).**
 
