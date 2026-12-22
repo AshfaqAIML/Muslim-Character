@@ -6,7 +6,7 @@
 
 > **Status:** consolidated planning document — not a manuscript, not scholarly approval, not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
 
-> **Production update — 22 December 2026:** Chapters 01–14 now have Urdu-first learner working drafts. There are 14 preliminary source registers and 14 instructor answer keys. The repository contains 16 educational SVG assets (Chapters 02–05, 11 and 12); Chapter 06–10 visuals remain deferred under their research dossiers pending specialist decisions. All twelve learner manuscripts remain unreviewed working drafts. All seven learner manuscripts remain unreviewed working drafts.
+> **Production update — 22 December 2026:** Chapters 01–14 now have Urdu-first learner working drafts. There are 14 preliminary source registers and 14 instructor answer keys. The repository contains 16 educational SVG assets (Chapters 02–05 and 11–14); Chapter 06–10 visuals remain deferred under their research dossiers pending specialist decisions. All fourteen learner manuscripts remain unreviewed working drafts.
 
 
 ---
