@@ -10,7 +10,7 @@
 - **Chapter Number:** 13
 - **Target Learner:** 14–25
 - **Primary language:** Urdu; English supplementary, with technical terms explained
-- **Chapter Status:** Detailed working outline — manuscript development authorised; review pending
+- **Chapter Status:** Initial Urdu-primary working package committed; specialist review pending
 
 **Status note:** The official chapter title, purpose, learning objectives and topic boundaries are retained. This detailed outline is a planning document, not a scholarly ruling or an approved account of every philosophical position.
 
@@ -219,10 +219,10 @@ The course-level classical reading list includes Imam al-Ghazali, Imam al-Maturi
 
 ## Future Development and Review Gates
 
-- Full Urdu-primary manuscript: pending.
-- Instructor answer key and debate rubric: pending.
-- Preliminary source register: pending.
-- Two original educational visuals: pending.
+- Full Urdu-primary manuscript: initial working draft committed; source collation and review pending.
+- Instructor answer key and debate rubric: preliminary answer key committed; review pending.
+- Preliminary source register: committed; all entries remain UNVERIFIED.
+- Two original educational SVG working visuals committed; render and accessibility review pending.
 - Printed-source collation and specialist review in metaethics, evolutionary theory, Sunni Aqeedah/Kalam and philosophy of religion: pending.
 - Educational, Urdu/Arabic, safeguarding, accessibility, editorial and publication reviews: pending.
 
