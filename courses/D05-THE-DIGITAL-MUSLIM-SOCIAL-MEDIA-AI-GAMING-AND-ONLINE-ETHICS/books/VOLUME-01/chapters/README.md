@@ -2,7 +2,7 @@
 
 **The Digital Muslim: Faith, Identity, Privacy and Responsibility in the Technology Age**
 
-**Status:** First-draft production underway. Chapters 01–13 initial packages committed; Chapters 14–15 remain outline-only. No chapter is approved.
+**Status:** First-draft production underway. Chapters 01–14 initial packages committed; Chapter 15 remains outline-only. No chapter is approved.
 
 ## Chapter 01 — Technology as a Human Tool
 
@@ -173,6 +173,19 @@
 
 **Production state:** Initial Urdu-first seven-file working package committed. The chapter covers misinformation versus disinformation, emotional manipulation, confirmation bias and echo chambers, SIFT, lateral reading, image/video context checks, provenance and detector limitations, correction and responsible reporting. India’s 2026 IT Rules amendment is treated as a dated, limited legal overview; MeitY FAQ is not presented as the legal instrument. No religious wording or fatwa is quoted; all religious source leads remain UNVERIFIED. Legal, media-literacy, scholarly, educational, safeguarding, Urdu/RTL, rendered-visual, accessibility, editorial and publication reviews remain open.
 
+## Chapter 14 — Online Commerce and Digital Finance
+
+- [Learner manuscript](CHAPTER-14-ONLINE-COMMERCE-AND-DIGITAL-FINANCE.md)
+- [Instructor answer key](answer-keys/CHAPTER-14-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-14-SOURCE-REGISTER.md)
+- [E-commerce ethics card](visuals/CHAPTER-14-ECOMMERCE-ETHICS-CARD.svg)
+- [Digital finance caution list](visuals/CHAPTER-14-DIGITAL-FINANCE-CAUTION-LIST.svg)
+- [Package README](CHAPTER-14-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-14-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-14-OUTLINE.md)
+
+**Production state:** Initial Urdu-first seven-file working package committed. The manuscript covers honest listings, clear contracts, truthful reviews, return/grievance handling, UPI and wallet safety, RBI digital-lending/KFS scope, BNPL debt and riba questions, crypto/VDA risks, FIU-IND's limited AML/CFT role, responsible advertising/data targeting and a private buyer/seller code. It does not give personal financial advice or a product-specific fatwa. All religious source leads remain UNVERIFIED; legal, financial, scholarly, educational, safeguarding, language, visual rendering, accessibility, editorial and publication reviews remain open.
+
 ## Official chapter sequence
 
 1. Technology as a Human Tool — initial package committed; review pending.
@@ -188,5 +201,5 @@
 11. AI-Generated Content and Intellectual Honesty — initial package committed; review pending.
 12. Copyright, Plagiarism and Digital Ownership — initial package committed; review pending.
 13. Misinformation, Deepfakes and Verification — initial package committed; review pending.
-14. Online Commerce and Digital Finance — outline only.
+14. Online Commerce and Digital Finance — initial package committed; review pending.
 15. Building a Responsible Digital Life — outline only.
