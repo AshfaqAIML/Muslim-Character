@@ -10,7 +10,7 @@
 - **Chapter Number:** 12
 - **Target Learner:** 14–25
 - **Primary language:** Urdu; Arabic for verified revealed texts; English supplementary
-- **Chapter Status:** Detailed working outline — manuscript development authorised; review pending
+- **Chapter Status:** Initial Urdu-primary working package committed; qualified review pending
 
 **Status note:** This document expands the official chapter outline without changing its title, purpose, learning objectives or three-topic boundary. It is a drafting plan, not a completed manuscript or an approved scholarly position. The 9+7 volume division remains provisional pending whole-course owner review.
 
@@ -230,7 +230,7 @@ Course-level scholars include Imam al-Ghazali, Imam al-Maturidi, Imam al-Razi, I
 
 ## Future Development and Review Gates
 
-- Full Urdu-primary manuscript: authorised after outline expansion; pending.
+- Full Urdu-primary manuscript: initial working draft committed; source collation and review pending.
 - Preliminary source register: pending.
 - Instructor answer key: pending.
 - Visual assets: pending.
