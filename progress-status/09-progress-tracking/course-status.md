@@ -8,7 +8,7 @@ The chapter deliberately distinguishes public/shared benefit from unrestricted a
 
 The India section records the Water Act 1974, its 2024 amendment, the Environment (Protection) Act 1986, the Forest Rights Act 2006 and National Water Policy 2012 with date, jurisdiction and eligibility caveats. The Forest Rights Act is not generalised to all residents or all common lands. The manuscript distinguishes fiqh analysis, scientific evidence and statutory law, and does not determine any local title or pollution dispute.
 
-Both SVGs contain title/description metadata; structural XML checks are pending the final read-back. Browser rendering, Urdu RTL shaping, screen-reader, contrast and mobile checks remain open. Qualified Sunni Hanafi/Ahl-e-Sunnat fiqh and Hadith review, Indian environmental-law, environmental-science, educational, safety, Urdu/Arabic, accessibility, editorial and publication reviews remain OPEN. No approval or publication clearance is claimed.
+Both SVGs contain title/description metadata and passed basic XML tag-nesting/structure checks after GitHub read-back. Browser rendering, Urdu RTL shaping, screen-reader, contrast and mobile checks remain open. Qualified Sunni Hanafi/Ahl-e-Sunnat fiqh and Hadith review, Indian environmental-law, environmental-science, educational, safety, Urdu/Arabic, accessibility, editorial and publication reviews remain OPEN. No approval or publication clearance is claimed.
 
 **D06 first-draft baseline after Chapter 05:** 5/15 learner manuscripts, 5/15 instructor keys, 5/15 preliminary source registers, 10 original SVG working visuals; 0 approved manuscripts.
 
