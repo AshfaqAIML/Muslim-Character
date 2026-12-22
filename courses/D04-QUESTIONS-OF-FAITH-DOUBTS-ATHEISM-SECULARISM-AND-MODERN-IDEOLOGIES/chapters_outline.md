@@ -58,7 +58,7 @@
 | Prerequisites | A01, A02 and D01 |
 | Primary discipline | Aqeedah, apologetics and comparative intellectual inquiry |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Draft-first production underway — Chapters 01–02 initial learner working drafts and packages created; 2/16 manuscripts; review pending |
+| Current production state | Draft-first production underway — Chapters 01–03 initial learner working drafts and packages created; 3/16 manuscripts; review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -340,7 +340,7 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 - Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
 - Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial learner working draft and package created — review pending.
 
 **Educational purpose**
 
@@ -410,9 +410,11 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: D03 (Doubt and philosophy).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — initial working draft created; source collation — not complete; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
 ---
+
+**Draft treatment for whole-course review:** the manuscript distinguishes contingency/necessity, design/fine-tuning and kalām temporal-beginning arguments; treats consciousness, biological information and moral argument as debated contemporary topics; and does not overstate the Big Bang, multiverse or any fine-tuning probability. Qur'anic and classical-source references remain research leads only.
 
 ### Chapter 04 — The Origin and Order of the Universe
 
@@ -1675,7 +1677,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The contemporary academic works on atheism, secularism and philosophy of religion named in the catalogue are not yet assembled. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state at this document update: first-draft production is authorised; Chapters 01–02 have initial learner working drafts and packages, with 2/16 learner manuscripts present. Chapters 03–16 remain outline-only. The owner reviews both completed volumes and all chapters after the first-draft set; specialist and release reviews follow. No scholarly approval or publication status is implied by the draft.
+Current production state at this document update: first-draft production is authorised; Chapters 01–03 have initial learner working drafts and packages, with 3/16 learner manuscripts present. Chapters 04–16 remain outline-only. The owner reviews both completed volumes and all chapters after the first-draft set; specialist and release reviews follow. No scholarly approval or publication status is implied by the draft.
 
 ---
 
