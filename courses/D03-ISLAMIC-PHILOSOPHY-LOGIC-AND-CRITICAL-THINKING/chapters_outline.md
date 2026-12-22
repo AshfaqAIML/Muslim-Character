@@ -1842,3 +1842,10 @@ The Urdu-first draft follows the official three-topic outline: metaethics (reali
 ## Production update — Chapter 10 (22 December 2026)
 
 **Chapter 10 — Early Muslim Philosophical Traditions:** initial Urdu-first learner working draft, separate instructor answer key, preliminary source register and package README prepared in the proposed Volume II workspace. All source leads remain UNVERIFIED; no Qur'an or Hadith wording is quoted. The method-comparison visual and early-debates timeline remain deferred under the chapter dossier pending specialist review. D-03 volume placement, D-04 parts grouping, D-06 specialist review and all approval gates remain open. This is a draft-production record only.
+
+
+---
+
+## Production update — Chapter 11 (22 December 2026)
+
+**Chapter 11 — Al-Kindi, Al-Farabi and Ibn Sina:** initial Urdu-first learner working draft, separate instructor answer key, preliminary source register, package README and two original non-depictive SVG working visuals prepared in the proposed Volume II workspace. All source leads remain UNVERIFIED; no Qur'an or Hadith wording is quoted. Visuals remain working drafts pending specialist accuracy and accessibility review. D-03 volume placement, D-04 parts grouping, D-06 specialist review and all approval gates remain open. This is a draft-production record only.
