@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">چار مرحلوں پر مشتمل ذمہ دارانہ فیصلہ سازی</title>
+<desc id="desc">اردو تعلیمی خاکہ جس میں اصول، شواہد، علمی آراء کا دائرہ، اور اہلِ تخصص کی طرف رجوع کو اوپر سے نیچے ترتیب میں دکھایا گیا ہے۔ ہر مرحلے کے ساتھ رہنما سوال اور آخر میں نگرانی و نظرِ ثانی کی یاد دہانی ہے۔</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#53657a"/></marker>
+  <style>
+    .bg{fill:#f6f7f4}.ink{fill:#182a3a}.muted{fill:#526477}.card{fill:#fff;stroke:#c7d2dc;stroke-width:3}
+    .num{fill:#183b56}.numtxt{fill:#fff;font:700 28px sans-serif}
+    .head{font:700 42px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#182a3a}
+    .sub{font:400 24px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#526477}
+    .step{font:700 32px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#183b56}
+    .body{font:400 25px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#263746}
+    .question{font:600 23px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#45596c}
+    .foot{font:600 24px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#8a4d20}
+  </style>
+</defs>
+<rect class="bg" width="1200" height="1500"/>
+<text class="head" x="600" y="92" text-anchor="middle" direction="rtl">ذمہ دارانہ فیصلہ سازی</text>
+<text class="sub" x="600" y="138" text-anchor="middle" direction="rtl">چار مرحلے — علم، انصاف اور جواب دہی کے ساتھ</text>
+<rect class="card" x="110" y="190" width="980" height="225" rx="26"/>
+<circle class="num" cx="1010" cy="250" r="34"/><text class="numtxt" x="1010" y="260" text-anchor="middle">1</text>
+<text class="step" x="940" y="260" text-anchor="end" direction="rtl">اصول</text>
+<text class="body" x="980" y="318" text-anchor="end" direction="rtl">حقوق، عدل، امانت، انسانی وقار، مقاصد اور ضرر</text>
+<text class="question" x="980" y="365" text-anchor="end" direction="rtl">رہنما سوال: کن اقدار اور حقوق کا خیال رکھنا ہے؟</text>
+<path d="M600 418 V468" stroke="#53657a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<rect class="card" x="110" y="485" width="980" height="225" rx="26"/>
+<circle class="num" cx="1010" cy="545" r="34"/><text class="numtxt" x="1010" y="555" text-anchor="middle">2</text>
+<text class="step" x="940" y="555" text-anchor="end" direction="rtl">شواہد</text>
+<text class="body" x="980" y="613" text-anchor="end" direction="rtl">اصل ماخذ، تاریخ، سیاق، سائنسی و قانونی معلومات</text>
+<text class="question" x="980" y="660" text-anchor="end" direction="rtl">رہنما سوال: کیا ثابت ہے اور کیا غیر یقینی ہے؟</text>
+<path d="M600 713 V763" stroke="#53657a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<rect class="card" x="110" y="780" width="980" height="225" rx="26"/>
+<circle class="num" cx="1010" cy="840" r="34"/><text class="numtxt" x="1010" y="850" text-anchor="middle">3</text>
+<text class="step" x="940" y="850" text-anchor="end" direction="rtl">علمی آراء کا دائرہ</text>
+<text class="body" x="980" y="908" text-anchor="end" direction="rtl">معتبر اختلاف، فنی متبادل، حدود اور نتائج</text>
+<text class="question" x="980" y="955" text-anchor="end" direction="rtl">رہنما سوال: ماہرین کے درمیان کیا اختلاف ہے؟</text>
+<path d="M600 1008 V1058" stroke="#53657a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<rect class="card" x="110" y="1075" width="980" height="225" rx="26"/>
+<circle class="num" cx="1010" cy="1135" r="34"/><text class="numtxt" x="1010" y="1145" text-anchor="middle">4</text>
+<text class="step" x="940" y="1145" text-anchor="end" direction="rtl">اہلِ تخصص کی طرف رجوع</text>
+<text class="body" x="980" y="1203" text-anchor="end" direction="rtl">مفتی، سائنس دان، انجینئر، قانون دان اور مجاز ادارے</text>
+<text class="question" x="980" y="1250" text-anchor="end" direction="rtl">رہنما سوال: اس سوال کا جواب دینے کا اہل کون ہے؟</text>
+<rect x="110" y="1350" width="980" height="92" rx="20" fill="#fff5e9" stroke="#e3bd91" stroke-width="2"/>
+<text class="foot" x="600" y="1408" text-anchor="middle" direction="rtl">نتیجہ: واضح ماخذ، محدود دعویٰ، نگرانی اور نئی دلیل پر نظرِ ثانی</text>
+</svg>
