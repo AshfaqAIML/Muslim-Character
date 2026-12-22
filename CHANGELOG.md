@@ -749,3 +749,15 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Updated the Volume I chapter index, Volume I specification and D04 course README/status from Chapters 01–08 to Chapters 01–09 initial packages.
 - D04 first-draft progress: **9/16 learner manuscripts, 9/16 instructor keys, 9/16 preliminary source registers and 18 original SVG assets**. Chapters 10–16 remain outline-only.
 - Manuscript-source collation, qualified manuscript/qira'at and Sunni Aqeedah/Tafsir review, early Islamic history, Late Antique and comparative-religion review, specialist Egyptology/archaeology/geology review, educational, Urdu/Arabic, safeguarding, accessibility, visual rendering, editorial and publication gates remain open. This is not scholarly approval or publication clearance.
+
+## 22 December 2026 — D04 Chapter 10 initial editorial package
+
+- Added the Urdu-primary learner manuscript for **D04 — Chapter 10: Religious Diversity and Disagreement** (مذہبی تنوع اور اختلاف), preserving the official Volume II outline and catalogue order.
+- Added a separate instructor answer key, preliminary source register, package README and pending-work checklist.
+- Added two original, non-depictive SVG learning resources: the **Plurality Frame Diagram** and **Verse Evidence Card**.
+- The manuscript follows the three official topics: global diversity and geography of belief; the Islamic frame of one message and many messengers, human transmission and Qur'anic plurality anchors; and the philosophical puzzle of incompatible truth claims, sincerity, evidence and humility.
+- Added dated demographic context from Pew Research Center's 2025 global-composition report and 2026 Religious Diversity Index report. The learner manuscript clearly identifies the underlying reference year as 2020 and does not equate religiously unaffiliated people with atheists.
+- No Qur'anic Arabic text, verse translation, Hadith wording or classical scholarly quotation is reproduced. Qur'anic references are locators only; theological interpretations, printed-source collation and all source leads remain subject to qualified review.
+- Created the Volume II chapter index and updated the Volume II specification, consolidated Chapter 10 outline status, D04 course README, course architecture, root course directory, central course-status tracker, pending-work tracker and architecture tracker.
+- D04 first-draft progress: **10/16 learner manuscripts, 10/16 instructor keys, 10/16 preliminary source registers and 20 original SVG assets**. Chapters 11–16 remain outline-only.
+- Sunni Aqeedah/Tafsir and Islamic theology, philosophy of religion, demographic methodology, comparative religion, educational, Urdu/Arabic, safeguarding, accessibility, editorial and publication reviews remain open. This is not scholarly or publication approval.
