@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1020" viewBox="0 0 1440 1020" role="img" aria-labelledby="title desc">
+<title id="title">Intellectual humility practices card</title>
+<desc id="desc">Urdu-first learning card showing five habits: identify the claim, check the evidence and source, match confidence to evidence, acknowledge uncertainty or seek a specialist, and correct the record when learning changes. Footer distinguishes humility from self-contempt and from doubting every claim.</desc>
+<rect width="1440" height="1020" fill="#f6f8fb"/>
+<text x="720" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#172b45">علمی تواضع کی پانچ عادتیں</text>
+<text x="720" y="121" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#53657c">Intellectual humility — evidence, confidence and correction</text>
+<rect x="105" y="165" width="1230" height="92" rx="20" fill="#172b45"/>
+<text x="720" y="204" text-anchor="middle" font-size="29" font-weight="700" fill="#ffffff">اپنے علم کو درست بنیاد پر پہچانیے</text>
+<text x="720" y="235" text-anchor="middle" font-size="20" fill="#dce7f3">Know what you know, what supports it and what remains open.</text>
+<g font-family="Arial,sans-serif">
+<rect x="175" y="300" width="1090" height="105" rx="18" fill="#e5effa" stroke="#4d78a4" stroke-width="3"/>
+<circle cx="1190" cy="352" r="28" fill="#315f8c"/><text x="1190" y="361" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">1</text>
+<text x="720" y="346" text-anchor="middle" font-size="30" font-weight="700" fill="#172b45">دعویٰ واضح کریں</text>
+<text x="720" y="382" text-anchor="middle" font-size="20" fill="#344b64">What exactly is being claimed?</text>
+<path d="M720 405 V433" stroke="#6d7e92" stroke-width="5" stroke-linecap="round"/>
+<path d="M706 420 L720 438 L734 420" stroke="#6d7e92" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="175" y="445" width="1090" height="105" rx="18" fill="#e7f3eb" stroke="#4b8761" stroke-width="3"/>
+<circle cx="1190" cy="497" r="28" fill="#34744c"/><text x="1190" y="506" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">2</text>
+<text x="720" y="491" text-anchor="middle" font-size="30" font-weight="700" fill="#172b45">ثبوت اور ماخذ جانچیں</text>
+<text x="720" y="527" text-anchor="middle" font-size="20" fill="#344b64">Check the evidence, source, edition and context.</text>
+<path d="M720 550 V578" stroke="#6d7e92" stroke-width="5" stroke-linecap="round"/>
+<path d="M706 565 L720 583 L734 565" stroke="#6d7e92" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="175" y="590" width="1090" height="105" rx="18" fill="#fff0dc" stroke="#b77b32" stroke-width="3"/>
+<circle cx="1190" cy="642" r="28" fill="#9a6424"/><text x="1190" y="651" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">3</text>
+<text x="720" y="636" text-anchor="middle" font-size="30" font-weight="700" fill="#172b45">اعتماد ثبوت کے مطابق رکھیں</text>
+<text x="720" y="672" text-anchor="middle" font-size="20" fill="#344b64">Match confidence to the strength of the evidence.</text>
+<path d="M720 695 V723" stroke="#6d7e92" stroke-width="5" stroke-linecap="round"/>
+<path d="M706 710 L720 728 L734 710" stroke="#6d7e92" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="175" y="735" width="1090" height="105" rx="18" fill="#f0eafa" stroke="#8062a8" stroke-width="3"/>
+<circle cx="1190" cy="787" r="28" fill="#66468e"/><text x="1190" y="796" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">4</text>
+<text x="720" y="781" text-anchor="middle" font-size="30" font-weight="700" fill="#172b45">ضرورت پر “مجھے معلوم نہیں” کہیں</text>
+<text x="720" y="817" text-anchor="middle" font-size="20" fill="#344b64">State uncertainty and ask a qualified person when needed.</text>
+<path d="M720 840 V868" stroke="#6d7e92" stroke-width="5" stroke-linecap="round"/>
+<path d="M706 855 L720 873 L734 855" stroke="#6d7e92" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="175" y="880" width="1090" height="86" rx="18" fill="#e2f2f0" stroke="#39877f" stroke-width="3"/>
+<circle cx="1190" cy="923" r="28" fill="#286e67"/><text x="1190" y="932" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">5</text>
+<text x="720" y="917" text-anchor="middle" font-size="29" font-weight="700" fill="#172b45">نئی معلومات ملیں تو اصلاح کریں</text>
+<text x="720" y="948" text-anchor="middle" font-size="19" fill="#344b64">Correct the record when evidence changes your view.</text>
+<text x="720" y="999" text-anchor="middle" font-size="18" fill="#53657c">تواضع خود کو کمتر سمجھنا نہیں؛ اور ہر بات میں شک کرنا بھی نہیں۔</text>
+</g>
+</svg>
