@@ -1,3 +1,17 @@
+### D06 — Chapter 08 initial Urdu-first working package — 22 December 2026
+
+**Reproductive Technologies and Family Ethics (تولیدی ٹیکنالوجیز اور خاندانی اخلاقیات)** now has an initial seven-file working package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, package README and pending-work checklist.
+
+The chapter follows the controlling three-topic structure: (1) children as a gift, infertility without stigma and lineage as a protected objective; (2) IUI, IVF, ICSI, PGT, third-party gametes and surrogacy; and (3) questions for the couple's clinician and scholar, embryo storage/handling and kafalah with lineage clarity. The practical application is a structured question list for couples before fertility treatment. No student is required to disclose personal infertility or family information.
+
+The manuscript identifies IIFA Resolution No. 16 (4/3), 11–16 October 1986, as a collective contemporary fiqh resolution and does not present it as a specific local Barelvi Hanafi fatwa. Published Hanafi fatwa examples are individually identified and are not described as universal consensus. Qur'anic, Hadith, classical and specific Barelvi Hanafi references remain UNVERIFIED pending exact-edition collation and qualified review.
+
+The India section distinguishes the ART Act 2021 and Surrogacy Act 2021 from the 21 February 2024 limited donor-gamete exception (District Medical Board certification and at least one intending-couple gamete) and the 17 June 2026 administrative registration/renewal amendments. Legal permission is not equated with fiqh permission. Medical, Indian legal, qualified Hanafi/Ahl-e-Sunnat scholarly, reproductive-specialist, Urdu/Arabic, educational, safeguarding, accessibility, editorial and publication reviews remain OPEN. No medical advice, fatwa, legal opinion, scholarly approval or publication clearance is claimed.
+
+**D06 first-draft baseline after Chapter 08:** 8/15 learner manuscripts, 8/15 instructor keys, 8/15 preliminary source registers, 16 original SVG working visuals; 0 approved manuscripts.
+
+---
+
 ### D06 — Chapter 07 initial Urdu-first working package — 22 December 2026
 
 **Healthcare and Medical Ethics (صحت اور طبی اخلاقیات)** now has an initial seven-file package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, package README and pending-work checklist.
@@ -1129,7 +1143,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | D03 — Islamic Philosophy, Logic and Critical Thinking | 2 | Course architecture, two proposed volume specifications and 17 chapter outlines exist; Chapter 01–14 pre-drafting research/review dossiers committed; no manuscript | 0 / 17 manuscripts | Pre-drafting; D-06 specialist review, D-03/D-04 owner decisions, Chapter 02–03 outline discrepancies and Chapter 06–13 specialist reviews open |
 | D04 — Questions of Faith | 2 | Chapters 01–16 initial Urdu-primary packages committed: 16 learner manuscripts, 16 instructor keys, 16 preliminary source registers and 32 SVGs; all 16 outlines audited | 16 / 16 manuscripts | First-draft set complete; proceed to whole-course owner review of both provisional volumes and D-03/D-04 decisions, followed by D-06 qualified Aqeedah/Kalam, Prophethood/Revelation, Hadith, philosophy of religion, argumentation, comparative-religion, classical-source, education, Urdu/Arabic, pastoral/safeguarding, accessibility, editorial and publication review before release |
 | D05 — Digital Muslim | 1 | Chapter 01 initial Urdu-first package committed; Chapters 02–15 remain outline-only; all source leads UNVERIFIED | 1 / 15 manuscripts | First-draft production underway; source verification, qualified scholarly, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open |
-| D06 — Contemporary Islamic Ethics | 1 | Chapters 01–07 initial Urdu-first seven-file working packages; Chapters 08–15 outline-only; religious and classical source leads UNVERIFIED | 7 / 15 manuscripts | First-draft production underway; scholarly, environmental-science, interdisciplinary, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open |
+| D06 — Contemporary Islamic Ethics | 1 | Chapters 01–08 initial Urdu-first seven-file working packages; Chapters 09–15 outline-only; religious and classical source leads UNVERIFIED | 8 / 15 manuscripts | First-draft production underway; scholarly, environmental-science, interdisciplinary, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open |
 | D07 — Islamic Economics and Wealth | 1 | No manuscript workspace found | 0 / planned | Planned |
 | D08 — Comparative Religion | 1 | No manuscript workspace found | 0 / planned | Planned |
 
