@@ -95,11 +95,23 @@
 
 **Production state:** Initial Urdu-primary learner working draft and six supporting package files committed and read back from GitHub. Philosophy of religion, qualified Sunni Aqeedah/Tafsir, mental-health/safeguarding, educational, Urdu/Arabic and visual rendering reviews remain open.
 
-## Chapters 08–09
+## Chapter 08 — Prophethood and Revelation
+
+- [Learner manuscript](CHAPTER-08-PROPHETHOOD-AND-REVELATION.md)
+- [Instructor answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Prophethood evidence map](visuals/CHAPTER-08-PROPHETHOOD-EVIDENCE-MAP.svg)
+- [Claim evaluation checklist](visuals/CHAPTER-08-CLAIM-CHECKLIST.svg)
+- [Package README](CHAPTER-08-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-08-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-08-OUTLINE.md)
+
+**Production state:** Initial Urdu-primary learner working draft and six supporting files committed and read back from GitHub. All religious and comparative source leads remain UNVERIFIED. Qualified Sunni Aqeedah/Kalam, Prophethood/Revelation, comparative-religion/Biblical-studies, historical, educational, Urdu/Arabic, safeguarding, accessibility and publication reviews remain open. The two SVGs passed structural checks only; visual rendering remains pending.
+
+## Chapter 09 — The Qur'an and Historical Questions
 
 | Chapter | Official title | Current state |
 |---:|---|---|
-| 08 | Prophethood and Revelation | Outline only |
 | 09 | The Qur'an and Historical Questions | Outline only |
 
 Continue in official catalogue order. Do not mark a draft as verified, reviewed, approved or published without the corresponding evidence and decision record.
