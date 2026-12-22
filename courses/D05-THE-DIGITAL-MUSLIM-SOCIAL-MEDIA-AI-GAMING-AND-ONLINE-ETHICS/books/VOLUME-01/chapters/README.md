@@ -2,7 +2,7 @@
 
 **The Digital Muslim: Faith, Identity, Privacy and Responsibility in the Technology Age**
 
-**Status:** First-draft production underway. Chapters 01–02 initial packages committed; Chapters 03–15 remain outline-only. No chapter is approved.
+**Status:** First-draft production underway. Chapters 01–03 initial packages committed; Chapters 04–15 remain outline-only. No chapter is approved.
 
 ## Chapter 01 — Technology as a Human Tool
 
@@ -30,11 +30,24 @@
 
 **Production state:** Initial Urdu-first learner manuscript and six supporting files committed. The chapter covers the real digital self, anonymity's psychology and a dignified digital identity. All religious leads remain UNVERIFIED; source collation and review gates remain open.
 
+## Chapter 03 — Social Media and Public Behaviour
+
+- [Learner manuscript](CHAPTER-03-SOCIAL-MEDIA-AND-PUBLIC-BEHAVIOUR.md)
+- [Teacher answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Posting etiquette card](visuals/CHAPTER-03-POSTING-ETIQUETTE-CARD.svg)
+- [Feed curation guide](visuals/CHAPTER-03-FEED-CURATION-GUIDE.svg)
+- [Package README](CHAPTER-03-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-03-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-03-OUTLINE.md)
+
+**Production state:** Initial Urdu-first learner manuscript and six supporting files committed. The chapter covers posting etiquette, the attention economy and beneficial presence. Religious leads remain UNVERIFIED; source collation and review gates remain open.
+
 ## Official chapter sequence
 
 1. Technology as a Human Tool — initial package committed; review pending.
 2. The Muslim and Digital Identity — initial package committed; review pending.
-3. Social Media and Public Behaviour — outline only.
+3. Social Media and Public Behaviour — initial package committed; review pending.
 4. Time, Attention and Digital Addiction — outline only.
 5. Online Speech, Backbiting and Defamation — outline only.
 6. Privacy, Personal Data and Consent — outline only.
