@@ -1,3 +1,31 @@
+### D03 — Chapter 07 initial Urdu-first package — 22 December 2026
+
+Chapter 07 — *The Concept of Causality* (تصورِ علت و معلول) — has an initial four-file Urdu-first working package committed on main: learner manuscript, instructor answer key, preliminary source register and package README. All four package files were read back from GitHub after the course-status updates.
+
+**Package files**
+- [Learner manuscript](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapters/CHAPTER-07-THE-CONCEPT-OF-CAUSALITY.md)
+- [Instructor answer key](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Package README](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapters/CHAPTER-07-README.md)
+- [Controlling outline](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapter-outlines/CHAPTER-07-OUTLINE.md)
+- [Research and review dossier](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/research-dossiers/CHAPTER-07-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
+
+**Outstanding work**
+1. Select the precise Avicennian formulation and collate its primary text and edition.
+2. Collate al-Ghazali's seventeenth discussion in a selected Arabic edition; compare it with relevant passages in other works before generalising his position.
+3. Collate Ibn Rushd's response and have a specialist review the role of natural powers and impediments.
+4. Curriculum owner and specialists must select named “later synthesis positions”; no single synthesis has been presumed in the manuscript.
+5. Verify Hume's *Enquiry* and/or *Treatise* in a selected critical edition; make no claim of direct influence without historical evidence.
+6. Appoint a qualified quantum physicist/foundations specialist to approve the example, interpretation and all statements about probability and indeterminism.
+7. Confirm any theological interpretation of divine agency, creaturely powers, miracles and revelation with qualified scholars. No Qur'anic or Hadith text is quoted and no Hadith report is selected.
+8. Approve Urdu/Arabic terminology and transliteration.
+9. **Do not create the two proposed SVG visuals yet.** The Chapter 07 dossier requires approval of positions, terms and examples before visual development.
+10. Complete specialist, educational, editorial, safeguarding, accessibility and RTL reviews.
+
+**D03 count after Chapter 07:** 7/17 learner working drafts; 7 preliminary source registers; 7 instructor answer keys; 8 original educational SVG assets (Chapters 02–05); 10 chapters remain; 0 approved manuscripts. D-03, D-04 and D-06 remain open. Drafting authorisation is not scholarly or publication approval.
+
+---
+
 ### D03 — Chapter 06 initial Urdu-first package — 22 December 2026
 
 Chapter 06 — *Metaphysics and the Question of Existence* (مابعد الطبیعیات اور وجود کا سوال) — now has a four-file working package committed on main: learner manuscript, separate instructor answer key, preliminary source register and package README. All four package files were read back from GitHub after the course-status updates.
