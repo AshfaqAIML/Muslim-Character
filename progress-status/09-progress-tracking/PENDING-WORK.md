@@ -2297,7 +2297,7 @@ Committed package under the proposed Volume II workspace:
 - [Minority guidance visual](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/visuals/CHAPTER-12-MINORITY-GUIDANCE-SUMMARY.svg)
 - [Package README](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/CHAPTER-12-README.md)
 - [Pending-work checklist](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/pending-work/CHAPTER-12-PENDING-WORK.md)
-- [Controlling detailed outline](courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapter-outlines/CHAPTER-12-OUTLINE.md)
+- [Controlling detailed outline](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapter-outlines/CHAPTER-12-OUTLINE.md)
 
 The manuscript distinguishes state–religion institutional arrangements, secularisation as a varied social process and ideological exclusion of religion from public life. It evaluates the three senses separately through justice, conscience, covenant, public benefit and civic responsibility; contrasts European church–state history with the different institutional history of Muslim societies; and discusses citizenship, dawah, cooperation in recognised good and religious identity without isolation or assimilation. The Indian constitutional section provides a limited introductory summary of Articles 25–30 and is not legal advice.
 
