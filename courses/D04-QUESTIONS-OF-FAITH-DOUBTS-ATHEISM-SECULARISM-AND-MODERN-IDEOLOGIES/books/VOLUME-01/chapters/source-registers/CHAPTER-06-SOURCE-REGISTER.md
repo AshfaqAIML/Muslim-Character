@@ -33,7 +33,7 @@ No Qur'anic Arabic, Qur'anic translation, Hadith text/number, or classical schol
 | C07 | Narrations about hardship, expiation and raised rank require exact source and grading | Sahih al-Bukhari and Sahih Muslim candidate topic areas; exact report not selected | UNVERIFIED | Identify precise report, collection/book/chapter/numbering edition, Arabic, translation, grading and commentary; qualified Hanafi/Ahl-e-Sunnat Hadith review. |
 | C08 | Supplication for difficulty and patience | Qur'anic and Hadith supplication candidates to be selected | UNVERIFIED | Exact text and transmission metadata required; current sample dua is original, not a transmitted report. |
 | C09 | “Hardship as hospital, not torture chamber” is a pedagogical analogy only | Chapter outline wording; pedagogical treatment in learner manuscript | EDITORIAL ADAPTATION | Confirm curriculum-owner approval of caveats; ensure not read as saying pain is treatment or abuse should be endured. |
-| C10 | “Prodrigal pattern” reframed as awakening and return to Allah | Chapter outline; Qur'anic repentance/return sources to be selected | EDITORIAL ADAPTATION; SOURCE UNVERIFIED | Curriculum owner to confirm the neutralized phrase; do not treat a non-Islamic narrative as an Islamic proof. |
+| C10 | “prodigal pattern” reframed as awakening and return to Allah | Chapter outline; Qur'anic repentance/return sources to be selected | EDITORIAL ADAPTATION; SOURCE UNVERIFIED | Curriculum owner to confirm the neutralized phrase; do not treat a non-Islamic narrative as an Islamic proof. |
 
 ## 3. Academic philosophy and theology locators
 
