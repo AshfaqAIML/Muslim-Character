@@ -1,3 +1,19 @@
+### D06 — Chapter 14 initial Urdu-first working package — 22 December 2026
+
+**New Ethical Questions and Qualified Ijtihad (نئے اخلاقی سوالات اور اہلِ اجتہاد کی رہنمائی)** now has an initial seven-file Urdu-first package committed to main: learner manuscript, separate instructor answer key, preliminary source register, two original SVG teaching visuals, chapter README and pending-work checklist.
+
+The package follows the controlling three-topic outline: (1) a new question is formulated precisely, its facts are investigated with relevant experts, its fiqh classification (taswir/takyif) is determined, evidence and usul are researched, and qualified jurists deliberate before issuing a scoped conclusion; (2) fatwa is respected as qualified human religious guidance but not treated as revelation, an automatic state law or a court decree; time/place/person/condition may affect the application of some ijtihadi and custom-based rulings, but not every ruling changes; and (3) learners are taught to ask clear questions, contribute professional knowledge within their expertise and respect the limits of scholarly and legal authority.
+
+The worked institutional example traces the public record of IIFA Resolution 240 (2/25): research papers submitted to the Academy; review of the 16 April 2020 medical-fiqh symposium and the 22 February 2021 COVID-19 vaccine symposium; discussion among members and experts; and adoption at the 25th session in Jeddah, 20–23 February 2023. The chapter uses only what the published preamble and resolution establish; it does not reconstruct undisclosed deliberations, call the resolution ijma, or present it as Indian law or a Barelvi Hanafi fatwa.
+
+The chapter uses the current IIFA Statute to describe that institution's own provisions for collective ijtihad and expert assistance, and Egypt's Dar al-Ifta page as one institutional description of taswir, takyif, deriving a ruling and ifta. Neither is universalised as the only valid method or a Barelvi Hanafi ruling. The Indian legal section reflects the Supreme Court's 7 July 2014 decision in *Vishwa Lochan Madan v. Union of India* (2014 INSC 469): a fatwa is not a court decree or enforceable state law and cannot be coercively imposed; issuing/seeking a fatwa is not itself illegal. Legal review remains open.
+
+Qur'anic references and Hadith leads remain UNVERIFIED pending selected printed-edition collation. Classical Hanafi works require exact edition/page verification. Specific Barelvi Hanafi/Ahl-e-Sunnat and Usul al-Fiqh review, Indian legal review, education, safeguarding, Urdu/Arabic, accessibility and publication review remain OPEN.
+
+**D06 first-draft baseline after Chapter 14:** 14/15 learner manuscripts, 14/15 instructor keys, 14/15 preliminary source registers, 28 original SVG working visuals; 0 approved manuscripts. No scholarly, legal or publication approval is implied by the commits.
+
+---
+
 ### D06 — Chapter 13 initial Urdu-first working package — 22 December 2026
 
 **Public Health and Community Welfare (صحتِ عامہ اور اجتماعی فلاح)** now has an initial seven-file Urdu-first working package committed to main: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, chapter README and pending-work checklist.
