@@ -2,7 +2,17 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: First-draft production underway.** Chapter 01 has an initial Urdu-first package; Chapters 02–15 remain outline-only. No manuscript has scholarly or publication approval.
+
+## Current production status
+
+- Learner manuscripts: 1/15.
+- Teacher answer keys: 1/15.
+- Preliminary source registers: 1/15 (all entries UNVERIFIED).
+- Original SVG working visuals: 2.
+- Approved manuscripts: 0.
+
+[Volume I chapter package index](chapters/README.md).
 
 ## Book Identity
 
