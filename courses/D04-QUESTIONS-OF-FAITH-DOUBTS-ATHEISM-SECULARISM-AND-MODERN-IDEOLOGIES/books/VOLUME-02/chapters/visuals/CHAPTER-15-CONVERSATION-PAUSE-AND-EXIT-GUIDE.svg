@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080" role="img" aria-labelledby="title desc">
+<title id="title">Conversation pause and exit guide</title>
+<desc id="desc">Urdu-first decision guide for continuing, pausing, referring or ending a difficult conversation. It separates good-faith discussion, knowledge gaps, repeated personal attacks and immediate safety concerns. It includes trusted-adult support and online block/report options.</desc>
+<rect width="1440" height="1080" fill="#f7f8fb"/>
+<text x="720" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#172b45">گفتگو کب جاری رکھیں، کب روکیں؟</text>
+<text x="720" y="120" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#53657c">Pause, refer or exit — a safety-first guide</text>
+<rect x="410" y="165" width="620" height="105" rx="22" fill="#172b45"/>
+<text x="720" y="207" text-anchor="middle" font-size="29" font-weight="700" fill="#fff">اپنے آپ سے پوچھیں</text>
+<text x="720" y="241" text-anchor="middle" font-size="20" fill="#dce7f3">Is the conversation respectful, useful and safe?</text>
+<path d="M720 270 V320 M230 320 H1210 M230 320 V355 M555 320 V355 M885 320 V355 M1210 320 V355" fill="none" stroke="#758399" stroke-width="5" stroke-linecap="round"/>
+<g font-family="Arial,sans-serif">
+<rect x="55" y="355" width="350" height="190" rx="20" fill="#e5f2e9" stroke="#4b8761" stroke-width="3"/>
+<text x="230" y="397" text-anchor="middle" font-size="26" font-weight="700" fill="#204a33">خیرخواہ گفتگو</text>
+<text x="230" y="438" text-anchor="middle" font-size="20" fill="#29483a">Good-faith discussion</text>
+<text x="230" y="477" text-anchor="middle" font-size="22" fill="#172b45">سنیں، وضاحت کریں</text>
+<text x="230" y="511" text-anchor="middle" font-size="18" fill="#344b64">Listen and clarify</text>
+<rect x="435" y="355" width="350" height="190" rx="20" fill="#e6effa" stroke="#4e79a6" stroke-width="3"/>
+<text x="610" y="397" text-anchor="middle" font-size="26" font-weight="700" fill="#234b73">علم ناکافی ہے</text>
+<text x="610" y="438" text-anchor="middle" font-size="20" fill="#29486a">Knowledge gap</text>
+<text x="610" y="477" text-anchor="middle" font-size="22" fill="#172b45">توقف کریں، تحقیق کریں</text>
+<text x="610" y="511" text-anchor="middle" font-size="18" fill="#344b64">Pause, research or refer</text>
+<rect x="815" y="355" width="350" height="190" rx="20" fill="#fff0dc" stroke="#b77b32" stroke-width="3"/>
+<text x="990" y="397" text-anchor="middle" font-size="26" font-weight="700" fill="#704719">ذاتی حملے / تکرار</text>
+<text x="990" y="438" text-anchor="middle" font-size="20" fill="#70502c">Personal attacks / circularity</text>
+<text x="990" y="477" text-anchor="middle" font-size="22" fill="#172b45">حد مقرر کریں، ختم کریں</text>
+<text x="990" y="511" text-anchor="middle" font-size="18" fill="#344b64">Set a boundary and end</text>
+<rect x="1195" y="355" width="190" height="190" rx="20" fill="#f9e6e6" stroke="#b14f4f" stroke-width="3"/>
+<text x="1290" y="397" text-anchor="middle" font-size="25" font-weight="700" fill="#7b2929">خطرہ</text>
+<text x="1290" y="438" text-anchor="middle" font-size="19" fill="#7b2929">Threat / abuse</text>
+<text x="1290" y="477" text-anchor="middle" font-size="21" fill="#172b45">حفاظت پہلے</text>
+<text x="1290" y="511" text-anchor="middle" font-size="17" fill="#344b64">Safety first</text>
+<path d="M230 545 V590 M610 545 V590 M990 545 V590 M1290 545 V590" stroke="#758399" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="55" y="590" width="350" height="170" rx="18" fill="#ffffff" stroke="#7e9d87" stroke-width="2"/>
+<text x="230" y="633" text-anchor="middle" font-size="24" font-weight="700" fill="#172b45">جاری رکھنے کی شرط</text>
+<text x="230" y="672" text-anchor="middle" font-size="19" fill="#344b64">دونوں راضی ہوں؛ گفتگو محفوظ ہو</text>
+<text x="230" y="708" text-anchor="middle" font-size="18" fill="#344b64">Continue only by mutual choice</text>
+<rect x="435" y="590" width="350" height="170" rx="18" fill="#ffffff" stroke="#7a96b4" stroke-width="2"/>
+<text x="610" y="633" text-anchor="middle" font-size="24" font-weight="700" fill="#172b45">مناسب اگلا قدم</text>
+<text x="610" y="672" text-anchor="middle" font-size="19" fill="#344b64">معتبر استاد یا ماہر سے رجوع</text>
+<text x="610" y="708" text-anchor="middle" font-size="18" fill="#344b64">Ask a qualified person</text>
+<rect x="815" y="590" width="350" height="170" rx="18" fill="#ffffff" stroke="#b99b6e" stroke-width="2"/>
+<text x="990" y="633" text-anchor="middle" font-size="24" font-weight="700" fill="#172b45">اختتامی جملہ</text>
+<text x="990" y="672" text-anchor="middle" font-size="19" fill="#344b64">“اس انداز میں بات جاری نہیں رکھ سکتا۔”</text>
+<text x="990" y="708" text-anchor="middle" font-size="18" fill="#344b64">Use a calm, clear boundary</text>
+<rect x="1195" y="590" width="190" height="170" rx="18" fill="#ffffff" stroke="#b77b7b" stroke-width="2"/>
+<text x="1290" y="633" text-anchor="middle" font-size="22" font-weight="700" fill="#172b45">مدد حاصل کریں</text>
+<text x="1290" y="672" text-anchor="middle" font-size="18" fill="#344b64">Trusted adult</text>
+<text x="1290" y="708" text-anchor="middle" font-size="17" fill="#344b64">Safe support</text>
+<rect x="110" y="810" width="1220" height="105" rx="18" fill="#172b45"/>
+<text x="720" y="851" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">آن لائن ہراسانی ہو تو</text>
+<text x="720" y="889" text-anchor="middle" font-size="21" fill="#dce7f3">نجی معلومات شائع نہ کریں • مناسب ثبوت محفوظ رکھیں • بلاک / رپورٹ کریں • کسی قابلِ اعتماد بالغ سے مدد لیں</text>
+<rect x="160" y="950" width="1120" height="80" rx="16" fill="#f1e9e9" stroke="#b14f4f" stroke-width="2"/>
+<text x="720" y="982" text-anchor="middle" font-size="24" font-weight="700" fill="#7b2929">دھمکی یا فوری خطرہ: بحث روکیں اور پہلے محفوظ مقام و مدد حاصل کریں۔</text>
+<text x="720" y="1012" text-anchor="middle" font-size="18" fill="#5b3434">A learner is not responsible for investigating or managing danger alone.</text>
+</g>
+</svg>
