@@ -131,7 +131,7 @@ Adults and Educators. Prerequisites per course are recorded in each course archi
 - D-03 — approve the proposed chapter-to-volume allocations for the 15 multi-volume courses
 - D-04 — approve the proposed parts/units groupings per course
 - D-05 — confirm the YE-03 → A07 and YE-04 → A02 working crosswalks
-- D-06 — scholarly review of blueprint content before any manuscript writing (Aqeedah, Tafsir, Hadith, Fiqh, Tasawwuf, family law, history, governance subjects)
+- D-06 — qualified scholarly review of religious content before it is labelled reviewed/approved or published (Aqeedah, Tafsir, Hadith, Fiqh, Tasawwuf, family law, history, governance subjects). **D04 authorised exception (22 December 2026):** its 16 initial working chapters may be drafted first; owner and specialist reviews take place after the complete draft set and before approval/publication. Other courses retain their own recorded production rules.
 
 ## Related Documents
 
