@@ -1,3 +1,30 @@
+### D03 — Chapter 09 initial Urdu-first package — 22 December 2026
+
+**Ethics and Moral Responsibility — اخلاق اور اخلاقی ذمہ داری** has an initial four-file Urdu-first working package committed on main.
+
+**Package files**
+- [Learner manuscript](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapters/CHAPTER-09-ETHICS-AND-MORAL-RESPONSIBILITY.md)
+- [Instructor answer key](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Package README](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapters/CHAPTER-09-README.md)
+- [Controlling outline](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapter-outlines/CHAPTER-09-OUTLINE.md)
+- [Research and review dossier](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/research-dossiers/CHAPTER-09-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
+
+**Outstanding work**
+1. Collate selected printed editions of Plato's *Euthyphro*, Hume's moral-philosophy works, al-Māturīdī's *Kitāb al-Tawḥīd*, selected Ashʿarī primary texts, and the chosen later commentaries.
+2. Appoint qualified reviewers in metaethics, Islamic ethics/kalam, Ashʿarī and Māturīdī theology, Hume, and moral responsibility.
+3. Verify distinctions among moral value, moral knowledge, moral obligation and accountability against named primary sources.
+4. Compare the D03 treatment of qadar, kasb, ikhtiyār and capacity with A02 Chapter 11; record the non-duplicative boundary.
+5. Select and verify any Qur'anic passages against the locked printed Mushaf, Kanz-ul-Iman and approved tafsir. No religious wording is currently quoted.
+6. No Hadith has been selected. Any future report requires full collection, chapter, edition-specific numbering, Arabic wording, translation and grading.
+7. All preliminary source leads remain UNVERIFIED; no primary printed edition has been collated.
+8. Both proposed visuals (Meta-ethics map; Euthyphro answer card) remain deferred until philosophy and kalam specialists approve their conceptual structure, terminology and labels.
+9. Complete Urdu/Arabic terminology, RTL, educational, editorial, safeguarding and accessibility reviews.
+
+The package is a working draft only, not a fatwa, approved theological position or publication clearance. D-03, D-04 and D-06 remain open.
+
+---
+
 ### D03 — Chapter 08 initial Urdu-first package — 22 December 2026
 
 Chapter 08 — *The Soul, Consciousness and Human Nature* (روح، شعور اور انسانی فطرت) — has an initial three-file Urdu-first working package committed on main: learner manuscript, instructor answer key, preliminary source register and package README (four files total).
