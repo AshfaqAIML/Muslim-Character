@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">ماحولیاتی اخلاق — امانت، میزان اور ذمہ دار عمل</title>
+  <desc id="desc">اردو تعلیمی پوسٹر جس میں ماحولیاتی ذمہ داری کے تین حصے دکھائے گئے ہیں: دینی و اخلاقی بنیاد، ماحول کے بحران کی تشخیص، اور عملی طرزِ زندگی۔ نیچے کم استعمال، دوبارہ استعمال اور مرمت کے اصول اور محفوظ اجتماعی خدمت کے نکات درج ہیں۔ یہ ایک تعلیمی خاکہ ہے، فتویٰ یا فقہی چارٹ نہیں۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3f8f4"/>
+      <stop offset="1" stop-color="#e7f0ed"/>
+    </linearGradient>
+    <style>
+      .urdu{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;fill:#163a35}
+      .heading{font-size:48px;font-weight:700}
+      .sub{font-size:25px}
+      .cardhead{font-size:32px;font-weight:700}
+      .body{font-size:25px}
+      .small{font-size:21px}
+      .latin{font-family:Arial,sans-serif;font-size:20px;fill:#365650}
+      .panel{fill:#ffffff;stroke:#b8cec5;stroke-width:3}
+      .line{stroke:#4f8271;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect width="1600" height="1200" rx="36" fill="url(#bg)"/>
+  <rect x="40" y="35" width="1520" height="1130" rx="30" fill="none" stroke="#9ab6aa" stroke-width="3"/>
+  <text class="urdu heading" x="800" y="112" text-anchor="middle" direction="rtl">ماحولیاتی اخلاق</text>
+  <text class="urdu sub" x="800" y="160" text-anchor="middle" direction="rtl">امانت، میزان اور ذمہ دار عمل</text>
+  <text class="latin" x="800" y="194" text-anchor="middle">ENVIRONMENTAL RESPONSIBILITY · LEARNING POSTER</text>
+
+  <rect class="panel" x="70" y="235" width="460" height="350" rx="24"/>
+  <circle cx="300" cy="298" r="34" fill="#d7ebe0" stroke="#4f8271" stroke-width="3"/>
+  <path d="M300 275 C280 292 282 318 300 326 C318 318 320 292 300 275 M300 293 L300 330" class="line"/>
+  <text class="urdu cardhead" x="300" y="382" text-anchor="middle" direction="rtl">بنیادی تصورات</text>
+  <text class="urdu body" x="300" y="438" text-anchor="middle" direction="rtl">امانت — اختیار کے ساتھ جواب دہی</text>
+  <text class="urdu body" x="300" y="484" text-anchor="middle" direction="rtl">خلافت — ذمہ داری، نہ کہ مطلق قبضہ</text>
+  <text class="urdu body" x="300" y="530" text-anchor="middle" direction="rtl">میزان — حد، توازن اور اعتدال</text>
+
+  <rect class="panel" x="570" y="235" width="460" height="350" rx="24"/>
+  <circle cx="800" cy="298" r="34" fill="#f6e8cc" stroke="#b98d42" stroke-width="3"/>
+  <path d="M800 267 L800 325 M775 284 L825 284 M780 284 L765 316 M820 284 L835 316 M750 316 Q765 337 780 316 M820 316 Q835 337 850 316" stroke="#8f6426" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <text class="urdu cardhead" x="800" y="382" text-anchor="middle" direction="rtl">بحران کی تشخیص</text>
+  <text class="urdu body" x="800" y="438" text-anchor="middle" direction="rtl">ضرورت سے زیادہ کھپت اور ضیاع</text>
+  <text class="urdu body" x="800" y="484" text-anchor="middle" direction="rtl">آلودگی اور کمزور فضلہ نظام</text>
+  <text class="urdu body" x="800" y="530" text-anchor="middle" direction="rtl">نقصان کی غیر منصفانہ تقسیم</text>
+
+  <rect class="panel" x="1070" y="235" width="460" height="350" rx="24"/>
+  <circle cx="1300" cy="298" r="34" fill="#dce9f4" stroke="#5a7c9c" stroke-width="3"/>
+  <path d="M1300 267 L1300 328 M1280 290 L1300 270 L1320 290 M1280 310 L1300 330 L1320 310" stroke="#426986" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <text class="urdu cardhead" x="1300" y="382" text-anchor="middle" direction="rtl">عملی اخلاق</text>
+  <text class="urdu body" x="1300" y="438" text-anchor="middle" direction="rtl">ذاتی استعمال کا جائزہ</text>
+  <text class="urdu body" x="1300" y="484" text-anchor="middle" direction="rtl">پانی اور اشیا میں اعتدال</text>
+  <text class="urdu body" x="1300" y="530" text-anchor="middle" direction="rtl">محفوظ اور مسلسل اجتماعی خدمت</text>
+
+  <path d="M530 410 L565 410 M1030 410 L1065 410" class="line"/>
+  <path d="M555 397 L570 410 L555 423 M1055 397 L1070 410 L1055 423" class="line"/>
+
+  <text class="urdu heading" x="800" y="660" text-anchor="middle" direction="rtl">میزان والی زندگی کے تین قدم</text>
+  <rect x="90" y="710" width="440" height="190" rx="22" fill="#e4f0e7" stroke="#81a88f" stroke-width="3"/>
+  <text class="urdu cardhead" x="310" y="773" text-anchor="middle" direction="rtl">کم کرو</text>
+  <text class="latin" x="310" y="808" text-anchor="middle">REDUCE</text>
+  <text class="urdu body" x="310" y="858" text-anchor="middle" direction="rtl">ضرورت سے زیادہ خریداری اور ضیاع گھٹاؤ</text>
+
+  <rect x="580" y="710" width="440" height="190" rx="22" fill="#f5efdc" stroke="#c5ad6d" stroke-width="3"/>
+  <text class="urdu cardhead" x="800" y="773" text-anchor="middle" direction="rtl">دوبارہ استعمال کرو</text>
+  <text class="latin" x="800" y="808" text-anchor="middle">REUSE</text>
+  <text class="urdu body" x="800" y="858" text-anchor="middle" direction="rtl">محفوظ اور قابلِ استعمال چیز کو پھر کام میں لاؤ</text>
+
+  <rect x="1070" y="710" width="440" height="190" rx="22" fill="#e5edf4" stroke="#8ba5bb" stroke-width="3"/>
+  <text class="urdu cardhead" x="1290" y="773" text-anchor="middle" direction="rtl">مرمت کرو</text>
+  <text class="latin" x="1290" y="808" text-anchor="middle">REPAIR</text>
+  <text class="urdu body" x="1290" y="858" text-anchor="middle" direction="rtl">خراب مگر قابلِ اصلاح چیز کی عمر بڑھاؤ</text>
+
+  <rect x="90" y="945" width="1420" height="140" rx="22" fill="#163a35"/>
+  <text x="800" y="998" text-anchor="middle" class="urdu" font-size="31" font-weight="700" fill="#ffffff" direction="rtl">اجتماعی ذمہ داری</text>
+  <text x="800" y="1045" text-anchor="middle" class="urdu" font-size="24" fill="#ffffff" direction="rtl">اجازت کے ساتھ صفائی • موزوں پودے اور مسلسل دیکھ بھال • کارکنوں کا تحفظ • نقصان کے بارے میں مستند شواہد</text>
+  <text x="800" y="1125" text-anchor="middle" class="urdu small" direction="rtl">تعلیمی خاکہ — یہ شرعی فتویٰ، فقہی چارٹ یا مقامی ماحولیاتی تشخیص نہیں۔</text>
+</svg>
