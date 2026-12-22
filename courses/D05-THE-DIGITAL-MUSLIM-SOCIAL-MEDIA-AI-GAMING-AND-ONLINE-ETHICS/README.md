@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D05
 
-This is the D05 course workspace. Chapters 01–14 now have initial Urdu-first manuscripts and supporting package files. Chapter 15 remains outline-only. No manuscript is reviewed, approved or cleared for publication.
+This is the D05 course workspace. All 15 chapters now have initial Urdu-first manuscripts and supporting package files. No manuscript is reviewed, approved or cleared for publication.
 
 ## Documents
 
@@ -10,14 +10,14 @@ This is the D05 course workspace. Chapters 01–14 now have initial Urdu-first m
 - Volume specifications and chapter outlines:
 
 - [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (15 chapters)
-- [Volume I chapter package index](books/VOLUME-01/chapters/README.md) (Chapters 01–14 initial packages)
+- [Volume I chapter package index](books/VOLUME-01/chapters/README.md) (Chapters 01–15 initial packages)
 
 ## Quick facts
 
 - Core textbook: *The Digital Muslim: Faith, Identity, Privacy and Responsibility in the Technology Age*
 - Planned volumes: 1 · Planned chapters: 15
 - Target age: 11–25 · Prerequisites: B01, B02 and B05
-- Status: **First-draft production underway — Chapters 01–14 initial packages committed; review pending**
+- Status: **Initial first-draft package coverage complete — Chapters 01–15 committed; all review gates open**
 
 ## How to write a chapter here
 
