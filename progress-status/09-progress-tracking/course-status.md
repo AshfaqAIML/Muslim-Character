@@ -1,3 +1,21 @@
+### D05 — Chapter 11 initial Urdu-first working package — 22 December 2026
+
+**AI-Generated Content and Intellectual Honesty (مصنوعی ذہانت سے تیار کردہ مواد اور علمی دیانت)** now has an initial seven-file Urdu-first package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG working visuals, package README and pending-work checklist.
+
+The manuscript preserves the controlling outline's three topics: disclosure norms (when AI assistance should be acknowledged, schools/journals/employer policies, and the skill-loss risk of outsourcing learning); deception and deepfakes (fabricated media, voice-cloning scams and a basic authenticity habit); and the trustworthy word (accurate reporting, signing only verified statements, and intellectual honesty in an Islamic ethical frame). The practical application is a personal AI-use disclosure policy for study and work.
+
+Disclosure is deliberately policy-dependent: no universal threshold is asserted for every school, university, journal or workplace. ICMJE and Springer Nature policies are presented as publishing examples, not general law. AI detectors are not described as conclusive proof of misconduct; the Stanford 2023 detector-bias study is clearly scoped to its tested detectors and non-native English sample, while University of Maryland guidance is labelled as that institution's policy. FTC 2023 and FBI December 2025 voice-cloning warnings are identified as U.S. examples, not India-wide prevalence.
+
+The manuscript contains no Qur'anic Arabic/translation, Hadith wording/number/grading or classical quotation. Course-level religious references remain UNVERIFIED. No universal fatwa is issued on AI-assisted authorship or any specific disclosure threshold. Questions about sidq, amanah, attribution, false statements and signed declarations remain for qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review.
+
+Chapter boundaries are preserved: Chapter 10 covers AI capabilities and human responsibility; Chapter 11 covers disclosure, intellectual honesty and voice-cloning awareness; Chapter 12 owns copyright/plagiarism/digital ownership; Chapter 13 owns detailed misinformation/deepfake/SIFT verification. Activities do not require students to disclose private prompts, accounts or personal material.
+
+Both SVGs received structural XML checks only. Browser rendering, Urdu RTL shaping, accessibility, media-literacy, institutional-policy, scholarly, educational, safeguarding, editorial and publication reviews remain OPEN. No approval or publication clearance is claimed.
+
+**D05 first-draft state after Chapter 11: 11/15 learner manuscripts, 11/15 instructor keys, 11/15 preliminary source registers and 22 original SVG working visuals; 0 approved manuscripts.**
+
+---
+
 ### D05 — Chapter 10 initial Urdu-first working package — 22 December 2026
 
 **Artificial Intelligence and Human Responsibility (مصنوعی ذہانت اور انسانی ذمہ داری)** now has an initial seven-file Urdu-first package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG working visuals, package README and pending-work checklist.
