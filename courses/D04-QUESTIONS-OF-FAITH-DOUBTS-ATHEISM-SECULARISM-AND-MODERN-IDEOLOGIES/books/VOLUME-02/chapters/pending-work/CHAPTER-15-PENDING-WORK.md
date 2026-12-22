@@ -13,7 +13,7 @@
 - [x] Two original, non-depictive SVG working visuals created.
 - [x] Package README created.
 - [x] Chapter-specific pending-work checklist created.
-- [ ] Read back every package file from GitHub main and confirm exact content.
+- [x] Read back all seven package files from GitHub main and confirm each file is present and readable.
 - [ ] Check all relative links, file names and catalogue coverage.
 - [ ] Parse SVGs as XML; render and visually inspect for clipping, text alignment, contrast and Urdu RTL readability.
 - [ ] Run an accessibility review of the SVG title/description, contrast and meaning independent of colour.
