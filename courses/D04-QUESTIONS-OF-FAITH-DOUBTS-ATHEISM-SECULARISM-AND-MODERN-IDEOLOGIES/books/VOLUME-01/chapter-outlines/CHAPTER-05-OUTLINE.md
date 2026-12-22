@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 5
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial learner working draft and package created — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-primary learner working draft and supporting package created on 22 December 2026; all materials remain unreviewed.** This remains the controlling outline. The draft distinguishes logical and evidential formulations, explains response layers and their limits, and places pastoral companionship before abstract explanation. No specific suffering is diagnosed as divine punishment or assigned a hidden purpose.
 
 ## Chapter Purpose
 
@@ -90,11 +90,13 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial Urdu-primary working draft created and GitHub read-back verified
+- Source collation: Preliminary SEP/IEP and grief-guidance locators recorded; complete literature and printed Islamic-source collation incomplete
 - Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Qualified Aqeedah/Tafsir review: Not started
+- Philosophy of religion review: Not started
+- Pastoral, educational/safeguarding review: Not started
+- Urdu/Arabic editorial review: Not started
 - Publication: Not started
 
 ## Editorial Notes
@@ -103,3 +105,6 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+**Draft treatment notes for whole-course review:** logical/incompatibility and evidential/probabilistic arguments are kept distinct; defence and theodicy are not conflated. The manuscript fairly presents the severity, distribution and apparently pointless-suffering objection. Free will is not used as a complete account of natural evil; soul-making is not universalised; test language is not used to blame victims; afterlife is not used to excuse injustice. The pastoral section requires listening, consent, practical help and referral where appropriate. No exact Qur'anic or Hadith text is quoted; lament and related passages remain research leads pending selected-edition and Tafsir review.
