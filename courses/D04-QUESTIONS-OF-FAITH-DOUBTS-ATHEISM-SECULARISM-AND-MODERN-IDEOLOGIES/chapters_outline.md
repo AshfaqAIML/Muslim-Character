@@ -767,7 +767,7 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 - Volume assignment: Volume I — Questions About Allah, Revelation and Prophethood (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
 - Part assignment: Part 1 — Questions About Allah, Revelation and Prophethood (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-primary working package committed on 22 December 2026; review pending.
 
 **Educational purpose**
 
@@ -835,11 +835,18 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG working visuals committed: Prophethood Evidence Map and Claim Checklist. Basic SVG structure, title and description checks passed; visual rendering and accessibility inspection remain pending.
 - Cross-references to preserve: D03 (Doubt and philosophy).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: learner manuscript, instructor key, preliminary source register, two SVGs, README and pending-work checklist committed and fetched back from GitHub main; all source leads remain UNVERIFIED; scholarly, educational, comparative-religion, Urdu/Arabic, safeguarding, accessibility, editorial and publication reviews remain open.
 
 ---
+
+
+**Initial package record — 22 December 2026**
+
+**Chapter 08 package:** [Learner manuscript](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/CHAPTER-08-PROPHETHOOD-AND-REVELATION.md) · [Instructor key](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md) · [Source register](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md) · [Prophethood evidence map](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/visuals/CHAPTER-08-PROPHETHOOD-EVIDENCE-MAP.svg) · [Claim checklist](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/visuals/CHAPTER-08-CLAIM-CHECKLIST.svg) · [Package README](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/CHAPTER-08-README.md) · [Pending-work checklist](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/pending-work/CHAPTER-08-PENDING-WORK.md).
+
+Treatment note: reason/revelation, philosophical inference, historical testimony and religious commitments are distinguished. The discussion of the Prophet's ﷺ reputation does not claim that every opponent acknowledged his truthfulness. Qur'anic inimitability is not reduced to a scientific-miracle claim. Deuteronomy 18, Isaiah 42 and John 14–16 are treated as contested interpretive topics, not universally accepted predictions. No religious or Biblical text is quoted. All source leads remain UNVERIFIED; both SVGs have structural checks only, not visual inspection.
 
 ### Chapter 09 — The Qur'an and Historical Questions
 
