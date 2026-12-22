@@ -1,3 +1,21 @@
+## D06 Chapter 03 — Maqasid al-Shariah
+
+Initial Urdu-first seven-file working package committed 22 December 2026. Detailed remaining work is recorded in `courses/D06-CONTEMPORARY-ETHICAL-QUESTIONS-TECHNOLOGY-ENVIRONMENT-AND-HUMAN-LIFE/books/VOLUME-01/chapters/pending-work/CHAPTER-03-PENDING-WORK.md`.
+
+- Select exact printed editions and claim-level passages from al-Muwafaqat, al-Mustasfa, Hujjat Allah al-Baligha, Ibn Ashur's Maqasid al-Shari'ah al-Islamiyyah and Ibn Nujaym's al-Ashbah wa al-Naza'ir; record publisher, editor, year, volume and page.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat review of the five-maqasid framework, terminology, ordering, additional objectives, the three levels of interests and the limits of maqasid reasoning.
+- Ensure maqasid are not treated as separate from or able to override Qur'an, Sunnah and qualified Usul al-Fiqh method; do not turn them into a scorecard or unrestricted licence.
+- Obtain the complete Supreme Court order and Union compliance affidavit for the reported 22 December 2026 ASD stem-cell trial case; distinguish actual orders from news summaries.
+- Recheck current MoHFW protocol, PIB advisory, ICMR human-participant and child-research guidelines, trial approval/registration/start status and any amendments before publication.
+- Obtain medical/biomedical, clinical-research ethics and disability-rights review of the ASD case; avoid deficit-only framing and do not imply clinical efficacy.
+- Keep the five maqasid, their levels and case applications as educational analysis only; no specific treatment recommendation or fatwa.
+- Render both SVGs and inspect browser appearance, Urdu RTL shaping, contrast, clipping, screen-reader descriptions and mobile scaling.
+- No scholarly, medical, educational, or publication approval is granted by this draft commit.
+
+**D06 first-draft coverage after Chapter 03:** 3/15 learner manuscripts, 3/15 instructor keys, 3/15 preliminary source registers, 6 original SVG working visuals; 0 approved manuscripts.
+
+---
+
 ## D06 Chapter 02 — Human Dignity and the Preservation of Life
 
 Initial Urdu-first seven-file working package committed 22 December 2026. Detailed remaining work is recorded in `courses/D06-CONTEMPORARY-ETHICAL-QUESTIONS-TECHNOLOGY-ENVIRONMENT-AND-HUMAN-LIFE/books/VOLUME-01/chapters/pending-work/CHAPTER-02-PENDING-WORK.md`.
