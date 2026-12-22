@@ -1,3 +1,23 @@
+### D03 — Chapter 09 production state — 22 December 2026
+
+| Measure | Current state |
+|---|---:|
+| Learner working drafts | 9 / 17 |
+| Remaining authorised drafts | 8 |
+| Preliminary source registers | 9 |
+| Instructor answer keys | 9 |
+| Educational SVG assets | 8 (Chapters 02–05) |
+| Chapter 06–09 visuals | Deferred under their research dossiers pending specialist approval |
+| Scholarly/educationally approved manuscripts | 0 |
+
+Chapter 09 — *Ethics and Moral Responsibility* — has an Urdu-first learner manuscript, instructor answer key, preliminary source register and package README. The draft covers metaethics, realism, relativism, emotivism, the is/ought problem, evolutionary explanations and debunking arguments, the Euthyphro dilemma, divine command, Ashʿarī–Māturīdī discussions of ḥusn/qubḥ, reason and revelation, qadar, ikhtiyār, intention, knowledge, capacity, coercion, praise/blame and worship. It preserves the A02 Chapter 11 cross-reference.
+
+No Qur'anic or Hadith wording is quoted. All preliminary source leads remain UNVERIFIED; printed editions are not locked. Both proposed visuals remain deferred under the Chapter 09 research dossier. Philosophy, kalam, Ashʿarī–Māturīdī, Hume, Urdu/Arabic, educational, editorial, safeguarding and accessibility reviews remain open.
+
+D-03 (volume allocation), D-04 (parts grouping) and D-06 (specialist review) remain open. This is a working draft only; no scholarly approval or publication clearance is implied.
+
+---
+
 ### D03 — Chapter 08 production state — 22 December 2026
 
 | Measure | Current state |
