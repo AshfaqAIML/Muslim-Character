@@ -9,7 +9,7 @@
 - **Volume:** I
 - **Chapter Number:** 1
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first learner package committed; source collation and all review gates remain open.
 
 **Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
