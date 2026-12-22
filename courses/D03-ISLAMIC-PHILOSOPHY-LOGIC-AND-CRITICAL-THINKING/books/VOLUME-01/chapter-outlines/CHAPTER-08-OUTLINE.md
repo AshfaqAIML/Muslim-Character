@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 8
 - **Target Learner:** 17+
-- **Chapter Status:** Authorised for Working Draft — Not Yet Started
+- **Chapter Status:** Urdu-first working draft prepared — specialist and editorial review pending
 
-**Status: Working draft authorised; learner manuscript not yet created for this chapter.** The project owner's D03 course-wide authorisation permits sequential working-draft preparation for Chapters 01–17. This individual outline remains a planning document and has not been reviewed or approved by qualified scholars; religious quotations remain research locators until exact wording, edition, translation and context are verified.
+**Status: Urdu-first learner working draft, instructor answer key and preliminary source register prepared on 22 December 2026. This material is unreviewed and not approved for publication.** The project owner's D03 course-wide authorisation permits sequential working-draft preparation for Chapters 01–17. This individual outline remains a planning document and has not been reviewed or approved by qualified scholars; religious quotations remain research locators until exact wording, edition, translation and context are verified.
 
 ## Chapter Purpose
 
@@ -89,12 +89,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Working draft prepared — review pending
+- Source collation: Preliminary source register prepared; all leads UNVERIFIED
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
+- Publication: Not approved; all publication gates remain open
 
 ## Editorial Notes
 
@@ -102,3 +102,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Production note — 22 December 2026
+
+The learner manuscript, instructor answer key and preliminary source register are stored in `books/VOLUME-01/chapters/`. Both planned visuals remain deferred under the Chapter 08 research dossier until philosophical, theological and neuroscience reviewers approve the concepts and labels. All source leads remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. This is a working draft only.
