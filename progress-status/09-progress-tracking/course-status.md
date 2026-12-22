@@ -2358,3 +2358,23 @@ The manuscript distinguishes state–religion institutional arrangements, secula
 No Qur'anic Arabic, translation, Hadith wording or named scholarly fatwa is quoted or attributed. Academic and legal leads are recorded, but every source remains UNVERIFIED pending full collation, edition/context checks and qualified review. Both SVGs passed structural checks for XML, title and description elements; visual rendering, typography and accessibility review remain pending.
 
 **D04 production baseline after Chapter 12:** 16/16 outlines audited and expanded for Chapters 12–16; 12/16 learner working drafts; 12/16 preliminary source registers; 12/16 instructor keys; 24 original SVG working assets; 0 approved manuscripts. Volume II now has initial packages for Chapters 10–12; Chapters 13–16 have detailed outlines and await manuscript packages. D-03, D-04 and D-06 and all required review gates remain open.
+
+
+### D04 — Chapter 13 initial Urdu-primary working package — 22 December 2026
+
+**Freedom, Morality and Human Responsibility — آزادی، اخلاق اور انسانی ذمہ داری** is the next initial working package in Volume II.
+
+- [Learner manuscript](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/CHAPTER-13-FREEDOM-MORALITY-AND-HUMAN-RESPONSIBILITY.md)
+- [Instructor answer key](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/source-registers/CHAPTER-13-SOURCE-REGISTER.md)
+- [Moral-grounding map](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/visuals/CHAPTER-13-MORAL-GROUNDING-MAP.svg)
+- [Freedom and responsibility guide](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/visuals/CHAPTER-13-RESPONSIBILITY-GUIDE.svg)
+- [Package README](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/CHAPTER-13-README.md)
+- [Pending-work checklist](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/pending-work/CHAPTER-13-PENDING-WORK.md)
+- [Controlling detailed outline](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapter-outlines/CHAPTER-13-OUTLINE.md)
+
+The learner manuscript distinguishes moral behaviour, moral belief, moral grounding and moral obligation; presents evolutionary, contractualist and constructivist approaches without caricature; acknowledges that non-religious people can live morally serious lives; and examines the is–ought gap, normativity and moral reform. The Islamic section connects divine knowledge, wisdom and justice with reason, revelation, worship, intention and responsibility. Free-choice issues are introduced through knowledge, intention, capacity, coercion, circumstances and repair, while the full Qadr discussion remains with A02 and D03.
+
+The package includes an instructor key, preliminary source register, pending-work checklist, README and two original non-depictive SVG working visuals. No Qur'anic Arabic, translated verse, Hadith wording or unverified classical quotation is reproduced. Academic and Islamic-studies references remain UNVERIFIED pending full-source collation and qualified review. Both SVGs passed basic XML/title/description checks; visual rendering and accessibility review remain open.
+
+**D04 production baseline after Chapter 13:** 16/16 detailed outlines; 13/16 learner working drafts; 13/16 instructor keys; 13/16 preliminary source registers; 26 original SVG working assets; 0 approved manuscripts. Chapters 14–16 are the remaining manuscript packages. D-03, D-04, D-06 and all scholarly, educational, safeguarding, language, editorial and publication gates remain open.
