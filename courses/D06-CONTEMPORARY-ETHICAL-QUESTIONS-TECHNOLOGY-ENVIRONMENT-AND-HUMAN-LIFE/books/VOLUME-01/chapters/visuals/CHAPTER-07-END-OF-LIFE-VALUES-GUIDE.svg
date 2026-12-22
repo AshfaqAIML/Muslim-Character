@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">زندگی کے آخری مرحلے میں ذمہ دارانہ گفتگو</title>
+<desc id="desc">مرحلہ وار گفتگو: مریض کی صلاحیت اور ترجیحات معلوم کریں، طبی فائدہ و خطرہ سمجھیں، مریض یا مجاز نمائندے سے گفتگو کریں، بھارت کے موجودہ قانونی اور طبی حفاظتی مراحل کی تصدیق کریں، اور ہر صورت میں تسکینی نگہداشت جاری رکھیں۔</desc>
+<rect width="1200" height="900" rx="28" fill="#f7f8f5"/>
+<rect x="40" y="35" width="1120" height="115" rx="22" fill="#193b34"/>
+<text x="1110" y="91" text-anchor="end" font-family="Noto Naskh Arabic, sans-serif" font-size="39" font-weight="700" fill="#fff">زندگی کے آخری مرحلے کی گفتگو</text>
+<text x="1110" y="126" text-anchor="end" font-family="sans-serif" font-size="19" fill="#e0eee6">فیصلہ نہیں — محفوظ، باخبر اور باوقار عمل</text>
+<g font-family="Noto Naskh Arabic, sans-serif" text-anchor="middle">
+<rect x="160" y="185" width="880" height="112" rx="18" fill="#e5eff7" stroke="#6f95b2" stroke-width="3"/>
+<text x="600" y="232" font-size="29" font-weight="700" fill="#203f59">مریض کی حالت اور فیصلہ کرنے کی صلاحیت</text>
+<text x="600" y="272" font-size="19" fill="#42627a">مریض کی معلوم ترجیحات، زبان اور رابطے کی ضروریات</text>
+<path d="M600 297 V337" stroke="#527d70" stroke-width="5" stroke-linecap="round"/>
+<path d="M587 326 L600 342 L613 326" fill="none" stroke="#527d70" stroke-width="5" stroke-linecap="round"/>
+<rect x="160" y="345" width="880" height="112" rx="18" fill="#e8f3eb" stroke="#79a287" stroke-width="3"/>
+<text x="600" y="392" font-size="29" font-weight="700" fill="#28543a">طبی فائدہ، خطرہ اور علاج کا مقصد</text>
+<text x="600" y="432" font-size="19" fill="#4c7157">ماہرین کی تشخیص، متبادل اور غیر یقینی پہلو</text>
+<path d="M600 457 V497" stroke="#527d70" stroke-width="5" stroke-linecap="round"/>
+<path d="M587 486 L600 502 L613 486" fill="none" stroke="#527d70" stroke-width="5" stroke-linecap="round"/>
+<rect x="160" y="505" width="880" height="112" rx="18" fill="#fff0df" stroke="#c48f55" stroke-width="3"/>
+<text x="600" y="552" font-size="29" font-weight="700" fill="#754b1b">رضامندی، ترجیحات اور بہترین مفاد</text>
+<text x="600" y="592" font-size="19" fill="#855f32">مریض / مجاز نمائندہ / خاندان کی مشاورت، حسبِ قانون</text>
+<path d="M600 617 V657" stroke="#527d70" stroke-width="5" stroke-linecap="round"/>
+<path d="M587 646 L600 662 L613 646" fill="none" stroke="#527d70" stroke-width="5" stroke-linecap="round"/>
+<rect x="160" y="665" width="880" height="112" rx="18" fill="#eeeafa" stroke="#9282b7" stroke-width="3"/>
+<text x="600" y="712" font-size="29" font-weight="700" fill="#4a3e70">قانونی و طبی حفاظتی مراحل</text>
+<text x="600" y="752" font-size="19" fill="#65588b">بھارت میں تازہ عدالتی ہدایات، طبی بورڈز اور قانونی مشورہ</text>
+</g>
+<rect x="40" y="805" width="1120" height="65" rx="18" fill="#193b34"/>
+<text x="600" y="846" text-anchor="middle" font-family="Noto Naskh Arabic, sans-serif" font-size="25" font-weight="700" fill="#fff">ہر مرحلے پر تسکینی نگہداشت، وقار اور عدمِ ترکِ مریض</text>
+</svg>
