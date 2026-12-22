@@ -493,3 +493,22 @@ Chapter 11 has a research plan and preliminary academic source leads for all its
 **Next chapter in the proposed sequence:** Chapter 12 — Al-Ghazali and the Critique of the Philosophers. Its work must begin as a pre-drafting research and specialist-review dossier only, retain all open gates, and use the exact individual outline as the controlling document.
 
 **Status:** Pre-drafting preparation only. No scholarly, educational, religious, medical, editorial or publication approval is implied.
+
+
+## Production reconciliation — 22 December 2026
+
+The project owner's course-wide authorisation for sequential working drafts (Chapters 01–17) permits this chapter's initial learner manuscript, separate instructor answer key and working visuals to be prepared while D-03, D-04 and D-06 remain open. This explicit course-wide authorisation supersedes the earlier restrictive wording in Sections 15 and 18 that could be read as blocking draft preparation while D-06 is open. It does **not** waive any specialist review, source verification, approval or publication requirement. The package remains a working draft only.
+
+- Learner manuscript: initial Urdu-first working draft prepared; review pending.
+- Instructor answer key: initial formative-assessment support prepared; review pending.
+- Preliminary source register: prepared; all entries remain UNVERIFIED.
+- Visuals: two non-depictive SVG working drafts prepared from the outline's profile-card and timeline concepts; accuracy, licensing and accessibility review pending. They are not final or approved teaching assets.
+- Printed primary-text collation: not completed.
+- No Qur'anic or Hadith wording is quoted.
+- D-03, D-04, D-06 and all separate scholarly, educational, historical, medical-history, Urdu/Arabic, editorial, safeguarding, accessibility and publication gates remain open.
+
+The dossier's source and specialist questions remain controlling. No source entry may be upgraded to VERIFIED by an AI agent; no page number, edition, quotation or reviewer approval may be invented.
+
+**Next authorised chapter:** Chapter 12 — Al-Ghazali and the Critique of the Philosophers. Re-open its exact outline and research dossier before drafting; keep the Chapter 11 reception preview brief and do not duplicate the detailed *Tahafut* analysis assigned to Chapter 12.
+
+**Status:** Draft production recorded; no scholarly, educational, medical, religious, editorial or publication approval implied.
