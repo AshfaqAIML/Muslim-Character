@@ -234,6 +234,14 @@ AI کے جواب کو اپنی آنکھوں سے دیکھے ہوئے واقعے�
 
 اس باب میں کسی مخصوص AI استعمال کا حتمی شرعی حکم نہیں دیا گیا۔ فقہی سوالات، حقوقِ تالیف، معاوضہ، نسبت اور کسی خاص ادارہ جاتی معاہدے کی شرعی حیثیت کے لیے مستند سنی حنفی/Ahl-e-Sunnat عالم سے مکمل تفصیل کے ساتھ رجوع کیا جائے۔ Copyright، plagiarism، fair use اور digital ownership کی تفصیلی بحث D05 Chapter 12 کا موضوع ہے؛ یہاں توجہ اپنی محنت اور بیان کی دیانت پر ہے۔
 
+## عمر اور تعلیمی مرحلے کے لحاظ سے رہنمائی
+
+- **11–13 سال:** AI کو teacher/parent کی رہنمائی اور عمر کے مطابق منظور شدہ tool میں محدود رکھیں۔ بچے کو یہ سمجھائیں کہ AI انسان نہیں اور اس کا جواب خود بخود درست نہیں۔ کسی personal name، تصویر، آواز، مقام، school information یا family document کو upload نہ کروائیں۔ استاد اجازت دے تو صرف کم خطرے والی practice یا explanation استعمال ہو۔
+- **14–17 سال:** طالب علم کو assignment کی AI policy خود پڑھنے اور ضرورت پر استاد سے پوچھنے کی مشق کرائیں۔ AI کی مدد، اصل تحریر اور sources کا فرق واضح رکھیں؛ private prompts یا کسی دوسرے طالب علم کی work/images share نہ کریں۔ detector score کو اکیلا الزام نہ بنایا جائے۔
+- **18–25 سال:** یونیورسٹی، journal، employer یا research ethics policy کے مطابق AI use، disclosure، confidentiality اور attribution کی ذمہ داری لیں۔ unpublished research، client data، interview transcripts یا sensitive documents صرف منظور شدہ محفوظ نظام میں اور اجازت کے مطابق استعمال کریں۔
+
+یہ عمر کے حصے عمومی تدریسی رہنمائی ہیں، ہر ملک کے قانونی consent rules یا ادارے کی مخصوص policy کا بدل نہیں۔ تمام عمر کے learners کے لیے dignity، privacy، fairness اور انسانی جواب دہی برقرار رہتی ہے۔
+
 ## ذاتی AI-use disclosure policy تیار کریں
 
 اپنی پالیسی کو چار حصوں میں لکھیں:
