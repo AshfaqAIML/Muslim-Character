@@ -10,7 +10,7 @@
 - [x] Chapter-specific preliminary source register created.
 - [x] Two original non-depictive SVG working assets created.
 - [x] Chapter README and package links created.
-- [ ] All package files receive fresh GitHub read-back verification.
+- [x] All seven package files fetched from main and checked for expected content and file structure.
 - [ ] SVGs rendered and visually inspected in browser and print contexts.
 - [ ] Urdu RTL and Arabic-script rendering inspected in DOCX/PDF.
 
