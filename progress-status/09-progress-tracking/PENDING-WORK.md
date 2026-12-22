@@ -1,3 +1,29 @@
+### D03 — Chapter 08 initial Urdu-first package — 22 December 2026
+
+Chapter 08 — *The Soul, Consciousness and Human Nature* (روح، شعور اور انسانی فطرت) — has an initial three-file Urdu-first working package committed on main: learner manuscript, instructor answer key, preliminary source register and package README (four files total).
+
+**Package files**
+- [Learner manuscript](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapters/CHAPTER-08-THE-SOUL-CONSCIOUSNESS-AND-HUMAN-NATURE.md)
+- [Instructor answer key](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Package README](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapters/CHAPTER-08-README.md)
+- [Controlling outline](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/chapter-outlines/CHAPTER-08-OUTLINE.md)
+- [Research and review dossier](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/books/VOLUME-01/research-dossiers/CHAPTER-08-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
+
+**Outstanding work**
+1. Lock and collate printed editions of Avicenna's *al-Shifāʾ: Kitāb al-Nafs* and *al-Najāt*, Aristotle's *De Anima*, and al-Ghazali's *Iḥyāʾ* and *Tahāfut* passages.
+2. Obtain qualified specialist reconstruction and review of the flying-man argument, the arguments from universals, and the selected models of personal identity.
+3. Complete philosophy-of-mind and neuroscience review of qualia, explanatory gap, physicalism, functionalism and current consciousness-science claims.
+4. Obtain qualified Sunni kalam and tafsir review of the nafs terminology and bodily resurrection; confirm the approved doctrinal orientation and reviewers.
+5. Lock the selected Mushaf, Kanz-ul-Iman and tafsir editions before any Qur'anic quotation. No Hadith is currently selected.
+6. All 24 source leads remain UNVERIFIED; no printed primary edition has been collated.
+7. Both planned visuals (Soul arguments map; Consciousness problem explainer) are deferred until philosophical, theological and neuroscience reviewers approve the concepts and labels.
+8. Complete Urdu/Arabic terminology, RTL, educational, editorial, safeguarding and accessibility review.
+
+The package is a working draft only. It is not a fatwa, psychological/clinical framework, scholarly approval or publication clearance. D-03, D-04 and D-06 remain open.
+
+---
+
 ### D03 — Chapter 07 initial Urdu-first package — 22 December 2026
 
 Chapter 07 — *The Concept of Causality* (تصورِ علت و معلول) — has an initial four-file Urdu-first working package committed on main: learner manuscript, instructor answer key, preliminary source register and package README. All four package files were read back from GitHub after the course-status updates.
