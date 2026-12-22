@@ -2279,23 +2279,24 @@ The package is an initial working draft only. Primary-source collation, Hanafi/c
 
 ---
 
-### D03 — Chapter 17 production state — 22 December 2026
+### D03 — Initial drafting pass complete; verification phase next — 22 December 2026
 
 | Measure | Current state |
 |---|---:|
 | Learner working drafts | 17 / 17 |
-| Remaining initial drafts | 0 |
-| Preliminary source registers | 17 |
-| Instructor answer keys | 17 |
-| Educational SVG assets | 22 (Chapters 02–05 and 11–17) |
-| Chapter 06–10 visuals | Deferred under their research dossiers pending specialist decisions |
-| Chapter 17 visuals | 2 original non-depictive working drafts; historical, terminology, Urdu/RTL and accessibility review pending |
-| Source leads | 40; all UNVERIFIED |
+| Preliminary source registers | 17 / 17 |
+| Instructor answer keys | 17 / 17 |
+| Educational SVG assets | 22 |
+| Chapters 06–10 visuals | Deferred under their research dossiers pending specialist decisions |
+| Chapter 17 visuals | 2 original non-depictive working drafts; visual inspection and accessibility review pending |
+| Chapter 17 source leads | 40; all UNVERIFIED |
 | Approved manuscripts | 0 |
-| Open gates | D-03, D-04, D-06; scholarly, educational, editorial, Urdu/Arabic/English, safeguarding, accessibility and publication review |
+| Open decisions and gates | D-03, D-04, D-06; primary-source collation; specialist, educational, editorial, language, safeguarding, accessibility and publication review |
 
-Chapter 17 — *Modern Philosophy and Contemporary Muslim Thinkers* — has an Urdu-first learner manuscript, separate instructor key, preliminary source register, package README, two SVG working visuals and a separate pre-drafting research dossier. The chapter covers the epistemological turn, suspicion/genealogical and postmodern critiques, analytic philosophy, contemporary Muslim intellectual projects and lifelong reading/adab. It distinguishes Nietzsche from later postmodern thinkers, analytic philosophy from logical empiricism, and the different projects of Iqbal, Mawdudi, Fazlur Rahman, Nasr, al-Faruqi, Arkoun, ʿAbduh and Nadwi. The practical activity includes a five-work reading plan and starting the first work. No Qur'anic or Hadith wording is quoted.
+The initial Urdu-first working packages for Chapters 01–17 are present. Chapter 17 includes its learner manuscript, separate instructor answer key, preliminary 40-entry source register, production README, pre-drafting research/review dossier and two SVG working visuals. The SVG files have been read back from GitHub; their rendered visual inspection has not been recorded.
 
-All 40 source leads remain UNVERIFIED. The package is an initial working draft only. Primary-source collation, expert philosophical and contemporary Islamic-thought review, Urdu/English terminology review, educational/editorial/safeguarding/accessibility review and publication clearance remain open. Volume II placement is provisional pending D-03. D-03, D-04 and D-06 remain open.
+**Next phase:** reconcile and verify source registers systematically, beginning with Chapter 17 only after its source entries are individually checked against identified editions and the relevant specialist-review scope is agreed. Do not mark any entry VERIFIED on the basis of online snippets, search results, AI-generated locators or repository presence. Record bibliographic collation, textual/context checks, reviewer identity and competence, findings, required revisions and disposition. The remaining Chapter 01–16 registers also require the same evidence-based workflow.
 
-**D03 initial drafting pass: complete — 17/17 working drafts.** This is not scholarly, educational, doctrinal or publication approval. Next phase: evidence-based source collation and specialist review across the course.
+D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions; the two-volume placement and proposed grouping remain provisional. D-06 specialist review remains open. Scholarly, educational, doctrinal, editorial, Urdu/Arabic/English terminology, safeguarding, accessibility and publication gates remain separate and mandatory. **Zero approved manuscripts** is unchanged. No DOCX/PDF rendering or automated test-suite result is claimed.
+
+**D03 initial drafting pass: complete — 17/17 working drafts.** The course now moves to controlled source verification and human specialist review; this is not scholarly, educational, doctrinal or publication approval.
