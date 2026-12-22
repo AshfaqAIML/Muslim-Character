@@ -616,8 +616,10 @@ A reviewer assignment is not an endorsement of the whole course. Record the exac
 
 **Authorised work completed by this file:** official-outline review; metaethical conceptual map; Euthyphro and divine-command research plan; initial Ashʿarī–Māturīdī comparison; is/ought and evolutionary metaethics research; cross-reference review of A02 Chapter 11; responsibility and praise/blame framework; Urdu terminology preparation; practical assessment and visual boundaries; and governance planning.
 
-**Not completed:** printed-source collation; verified Qur'anic or Hadith citations; approved doctrinal exposition; curriculum-owner decisions; D-06 scholarly review; learner manuscript; teacher answer key; final visuals; educational approval; or publication clearance.
+**Not completed at dossier creation:** printed-source collation; verified Qur'anic or Hadith citations; approved doctrinal exposition; curriculum-owner decisions; D-06 scholarly review; learner manuscript; teacher answer key; final visuals; educational approval; or publication clearance.
 
-**Current D03 progress at this update:** Chapters 01–02 learner working drafts; **2/17 learner manuscripts**. Nine research/review dossiers (Chapters 01–09) exist. Chapter 09 remains authorised for sequential drafting; its proposed Volume I placement remains provisional pending D-03.
+**Superseding production note — 22 December 2026:** The course README's later owner authorisation permits one working draft per chapter in syllabus order, Chapters 01–17, while D-03, D-04 and D-06 remain open. This supersedes the older final-checklist line above that appears to make all commissioning gates a precondition for drafting, and supersedes the stale 'Next authorised task: Chapter 10' note. These older statements are retained as historical dossier text, not current production blockers. The authorisation permits clearly labelled working drafts only; it does not waive source limitations, specialist review, or publication gates.
 
-**Next authorised task:** Chapter 10 — *Early Muslim Philosophical Traditions*. Re-open its exact individual outline and all controlling course/review policies. Preserve the distinction between Chapter 09's metaethics and moral responsibility and Chapter 10's historical survey of early Muslim philosophical traditions.
+**Current D03 progress at this update:** Chapters 01–08 learner working drafts; **8/17 learner manuscripts**. Chapter 09 is the next sequential working draft. Its proposed Volume I placement remains provisional pending D-03.
+
+**Next authorised task:** Chapter 10 — *Early Muslim Philosophical Traditions*, after the Chapter 09 working package and tracking records are committed. Re-open its exact individual outline and all controlling course/review policies.
