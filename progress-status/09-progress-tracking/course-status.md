@@ -1,3 +1,19 @@
+### D05 — Chapter 03 initial Urdu-first working package — 22 December 2026
+
+**Social Media and Public Behaviour (سوشل میڈیا اور عوامی طرزِ عمل)** now has an initial learner manuscript and six supporting files committed on `main`: separate instructor answer key, preliminary source register, two original bilingual SVG working visuals, package README and pending-work checklist.
+
+The manuscript follows the approved topics: posting etiquette (source/date/context checks, kind comments and a pause-before-post routine); the attention economy (engagement signals, recommendation systems, outrage amplification and boundaries for worship/family); and beneficial presence (useful content, optional weekly digital break and feed curation).
+
+Scope boundaries are preserved: Chapter 04 owns detailed attention/addiction patterns and recovery; Chapter 05 owns online speech, backbiting, defamation and public repair; Chapter 13 owns detailed misinformation/deepfake verification. B01/B02 provide character and Adab foundations; D06 owns broader technology ethics.
+
+No Qur'anic or Hadith wording is quoted. Qur'an 49:6 remains a research lead pending Mushaf, Kanz-ul-Iman, tafsir and qualified review. No Hadith is selected. A 2025 PNAS Nexus study is used only as a specific Twitter algorithm audit; UNESCO resources support media-literacy context, not religious proof. All religious leads remain **UNVERIFIED**.
+
+The seven-day feed-curation activity permits a fictional feed and private reflection. No passwords, account handles, screenshots, private messages or browsing histories are collected. The weekly digital break is expressly optional and not a prescribed Islamic ritual. Scholarly, educational, digital-safety, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. No approval or publication clearance is claimed.
+
+**D05 first-draft state: 3/15 learner manuscripts, 3/15 instructor keys, 3/15 preliminary source registers and 6 original SVG working visuals.**
+
+---
+
 ### D05 — Chapter 02 initial Urdu-first working package — 22 December 2026
 
 **The Muslim and Digital Identity (مسلمان اور ڈیجیٹل شناخت)** now has an initial learner manuscript and six supporting files committed on `main`: separate instructor answer key, preliminary source register, two original SVG working visuals, package README and pending-work checklist.
