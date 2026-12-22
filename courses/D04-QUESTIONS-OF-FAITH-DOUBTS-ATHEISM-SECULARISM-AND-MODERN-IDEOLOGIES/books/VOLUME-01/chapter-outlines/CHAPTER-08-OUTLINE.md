@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 8
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-primary working package committed — 22 December 2026
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-primary working package committed on 22 December 2026.** The learner manuscript, instructor answer key, preliminary source register, two original SVGs, package README and pending-work checklist are committed on `main` and have been fetched back. No qualified scholar has reviewed or approved the package; all religious-source leads remain UNVERIFIED.
 
 ## Chapter Purpose
 
@@ -89,12 +89,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial Urdu-primary working draft committed; further editing remains open.
+- Source collation: Preliminary register created; Qur'anic, Hadith, classical and comparative-source leads remain UNVERIFIED.
+- Scholarly review: Not started; qualified Aqeedah/Kalam, Prophethood/Revelation and comparative-religion review required.
+- Educational review: Not started.
+- Editorial review: Not started; Urdu/Arabic and accessibility checks remain open.
+- Publication: Not started; no approval or release clearance.
 
 ## Editorial Notes
 
@@ -102,3 +102,9 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+## Initial Package Record — 22 December 2026
+
+**Chapter 08 package:** [Learner manuscript](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/CHAPTER-08-PROPHETHOOD-AND-REVELATION.md) · [Instructor key](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md) · [Source register](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md) · [Prophethood evidence map](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/visuals/CHAPTER-08-PROPHETHOOD-EVIDENCE-MAP.svg) · [Claim checklist](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/visuals/CHAPTER-08-CLAIM-CHECKLIST.svg) · [Package README](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/CHAPTER-08-README.md) · [Pending-work checklist](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-01/chapters/pending-work/CHAPTER-08-PENDING-WORK.md).
+
+The manuscript treats adversarial testimony with qualification, distinguishes historical, philosophical and religious evidence, and does not present contested Biblical interpretations as universal consensus. No Qur'anic, Hadith, Biblical or classical text is quoted. The SVG files passed basic XML/title/description structure checks; visual rendering remains pending. All scholarly, source, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open.
