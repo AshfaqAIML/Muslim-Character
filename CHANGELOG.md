@@ -1,3 +1,17 @@
+## 22 December 2026 — D04 Chapter 06 initial Urdu-first working package
+
+- Added the approximately 28,113-character, 387-line Urdu-primary learner manuscript for **Chapter 06 — Divine Mercy and Human Hardship**.
+- Added a separate preliminary instructor answer key, chapter-specific preliminary source register, package README and pending-work checklist.
+- Added two original, non-depictive SVG working assets: Hardship-benefits Catalogue and Hardship Reflection Journal.
+- Developed the chapter's three outline topics: divine mercy/worldly life, possible hardship-benefit themes, and personal reflection/supplication with patience.
+- Treated Q. 7:156 as a research anchor only. No Qur'anic Arabic, translation, Hadith wording/number or classical quotation is reproduced. Hadith themes about expiation and raised rank remain source-verification tasks.
+- Qualified the “hospital, not torture chamber” metaphor; adapted “prodigal pattern” to “awakening and return to Allah” pending owner review; and made the hardship journal optional, private, non-coercive and open to “no benefit visible” as a valid reflection. The sample dua is original classroom wording, not a transmitted supplication.
+- The preliminary source register identifies SEP, WHO, SAMHSA and peer-reviewed post-traumatic-growth locators while marking religious texts as UNVERIFIED; local pastoral/safeguarding adaptation and qualified review remain pending.
+- Updated the Chapter 06 outline, consolidated course outline, Volume I chapter index and specification, D04 README and architecture, central courses directory, course-status dashboard, central pending-work tracker and changelog.
+- Fetched all seven package files from GitHub main. Both SVGs passed basic XML, title and description structure checks; visual rendering, specialist review, full source verification and publication approval are not claimed.
+
+---
+
 ## 22 December 2026 — D04 Chapter 05 initial Urdu-first working package
 
 - Added the approximately 36,321-character, 481-line Urdu-primary learner manuscript for **Chapter 05 — The Problem of Evil and Suffering**.
