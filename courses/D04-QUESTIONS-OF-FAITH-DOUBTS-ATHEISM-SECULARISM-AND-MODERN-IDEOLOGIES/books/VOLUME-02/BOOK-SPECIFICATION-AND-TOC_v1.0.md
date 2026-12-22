@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial first-draft production underway.** Chapters 10–13 have initial Urdu-primary learner manuscripts, separate instructor keys, preliminary source registers, two SVG working visuals each, package READMEs and pending-work checklists. Chapters 14–16 now have detailed working outlines; their manuscripts remain pending. No manuscript in this volume has received scholarly, educational, safeguarding, editorial or publication approval.
+**Status: Initial first-draft production underway.** Chapters 10–14 have initial Urdu-primary learner manuscripts, separate instructor keys, preliminary source registers, two SVG working visuals each, package READMEs and pending-work checklists. Chapters 15–16 now have detailed working outlines; their manuscripts remain pending. No manuscript in this volume has received scholarly, educational, safeguarding, editorial or publication approval.
 
 ## Book Identity
 
@@ -15,11 +15,11 @@
 
 ## Current drafting status
 
-- Initial chapter packages: **4/7** (Chapters 10–13).
-- Learner working manuscripts: 4/7.
-- Instructor answer keys: 4/7.
-- Preliminary source registers: 4/7.
-- Original SVG working visuals: 8.
+- Initial chapter packages: **5/7** (Chapters 10–14).
+- Learner working manuscripts: 5/7.
+- Instructor answer keys: 5/7.
+- Preliminary source registers: 5/7.
+- Original SVG working visuals: 10.
 - Chapters 14–16 have detailed outlines; their manuscript packages remain pending.
 - Approved manuscripts: 0/7.
 
@@ -75,6 +75,12 @@ Identify philosophical assumptions behind common objections; formulate reasoned 
    - [Package README](chapters/CHAPTER-13-README.md)
    - [Pending-work checklist](chapters/pending-work/CHAPTER-13-PENDING-WORK.md)
 5. [Islam and Modern Ideologies.](chapter-outlines/CHAPTER-14-OUTLINE.md)
+   - [Learner working draft](chapters/CHAPTER-14-ISLAM-AND-MODERN-IDEOLOGIES.md)
+   - [Instructor answer key](chapters/answer-keys/CHAPTER-14-ANSWER-KEY.md)
+   - [Preliminary source register](chapters/source-registers/CHAPTER-14-SOURCE-REGISTER.md)
+   - [Visual resources and package links](chapters/README.md)
+   - [Package README](chapters/CHAPTER-14-README.md)
+   - [Pending-work checklist](chapters/pending-work/CHAPTER-14-PENDING-WORK.md)
 6. [How to Discuss Difficult Questions Respectfully.](chapter-outlines/CHAPTER-15-OUTLINE.md)
 7. [Intellectual Humility and Lifelong Learning.](chapter-outlines/CHAPTER-16-OUTLINE.md)
 
