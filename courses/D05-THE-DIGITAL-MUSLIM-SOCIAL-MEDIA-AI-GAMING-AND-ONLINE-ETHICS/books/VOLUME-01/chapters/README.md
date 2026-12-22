@@ -2,7 +2,7 @@
 
 **The Digital Muslim: Faith, Identity, Privacy and Responsibility in the Technology Age**
 
-**Status:** First-draft production underway. Chapters 01–08 initial packages committed; Chapters 09–15 remain outline-only. No chapter is approved.
+**Status:** First-draft production underway. Chapters 01–12 initial packages committed; Chapters 13–15 remain outline-only. No chapter is approved.
 
 ## Chapter 01 — Technology as a Human Tool
 
@@ -147,6 +147,19 @@
 
 **Production state:** Initial Urdu-first seven-file working package committed. The chapter covers policy-dependent AI disclosure, learning-skill preservation, limitations of AI-detection scores, deepfake/voice-cloning awareness, authentic reporting and verified signatures. It does not claim a universal disclosure rule or treat detector scores as proof. Religious and all human review/publication gates remain open.
 
+## Chapter 12 — Copyright, Plagiarism and Digital Ownership
+
+- [Learner manuscript](CHAPTER-12-COPYRIGHT-PLAGIARISM-AND-DIGITAL-OWNERSHIP.md)
+- [Instructor answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [IP ethics card](visuals/CHAPTER-12-IP-ETHICS-CARD.svg)
+- [Media use audit checklist](visuals/CHAPTER-12-MEDIA-USE-AUDIT-CHECKLIST.svg)
+- [Package README](CHAPTER-12-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-12-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-12-OUTLINE.md)
+
+**Production state:** Initial Urdu-first seven-file working package committed. The chapter covers creator rights as amanah, digital ownership and licensing, India's Section 52 exceptions in a narrow educational summary, piracy, plagiarism versus copyright infringement, citation as adab, Creative Commons, open-source contributions and a private media/software audit. No religious wording or fatwa is quoted. Legal and religious sources remain UNVERIFIED; legal, scholarly, educational, safeguarding, Urdu/RTL, rendered-visual, accessibility, editorial and publication review remain open.
+
 ## Official chapter sequence
 
 1. Technology as a Human Tool — initial package committed; review pending.
@@ -154,13 +167,13 @@
 3. Social Media and Public Behaviour — initial package committed; review pending.
 4. Time, Attention and Digital Addiction — initial package committed; review pending.
 5. Online Speech, Backbiting and Defamation — initial package committed; review pending.
-6. Privacy, Personal Data and Consent — outline only.
-7. Cyberbullying and Digital Harm — outline only.
-8. Online Friendships and Relationships — outline only.
+6. Privacy, Personal Data and Consent — initial package committed; review pending.
+7. Cyberbullying and Digital Harm — initial package committed; review pending.
+8. Online Friendships and Relationships — initial package committed; review pending.
 9. Gaming, Entertainment and Responsible Use — initial package committed; review pending.
 10. Artificial Intelligence and Human Responsibility — initial package committed; review pending.
 11. AI-Generated Content and Intellectual Honesty — initial package committed; review pending.
-12. Copyright, Plagiarism and Digital Ownership — outline only.
+12. Copyright, Plagiarism and Digital Ownership — initial package committed; review pending.
 13. Misinformation, Deepfakes and Verification — outline only.
 14. Online Commerce and Digital Finance — outline only.
 15. Building a Responsible Digital Life — outline only.
