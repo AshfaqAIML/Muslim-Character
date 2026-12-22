@@ -6,7 +6,7 @@
 
 > **Status:** consolidated planning document — not a manuscript, not scholarly approval, not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
 
-> **Production update — 22 December 2026:** Chapters 01–13 now have Urdu-first learner working drafts. There are 13 preliminary source registers and 13 instructor answer keys. The repository contains 14 educational SVG assets (Chapters 02–05, 11 and 12); Chapter 06–10 visuals remain deferred under their research dossiers pending specialist decisions. All twelve learner manuscripts remain unreviewed working drafts. All seven learner manuscripts remain unreviewed working drafts.
+> **Production update — 22 December 2026:** Chapters 01–14 now have Urdu-first learner working drafts. There are 14 preliminary source registers and 14 instructor answer keys. The repository contains 16 educational SVG assets (Chapters 02–05, 11 and 12); Chapter 06–10 visuals remain deferred under their research dossiers pending specialist decisions. All twelve learner manuscripts remain unreviewed working drafts. All seven learner manuscripts remain unreviewed working drafts.
 
 
 ---
@@ -1859,3 +1859,16 @@ Chapter 12 — *Al-Ghazali and Philosophical Criticism* — has an initial Urdu-
 ## Production update — Chapter 13 — 22 December 2026
 
 Chapter 13 — *Ibn Rushd and the Debate on Philosophy* — has an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, package README and two original non-depictive SVG working visuals. The package covers the harmony principle, the legal defence of philosophical inquiry, the distinction among demonstration, dialectic and rhetoric, interpretive limits of *taʾwīl*, Ibn Rushd's response to al-Ghazali and the differentiated reception of his works. All 30 source leads remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. Both visuals require specialist accuracy and accessibility review. Approved manuscripts remain 0; D-03, D-04, D-06 and all separate review gates remain open.
+
+
+## Chapter 14 — Islamic Theology and Kalam
+
+**Status:** Initial Urdu-first learner working draft prepared; not scholarly approved or publication-ready.
+
+- Learner manuscript: [CHAPTER-14-ISLAMIC-THEOLOGY-AND-KALAM.md](books/VOLUME-02/chapters/CHAPTER-14-ISLAMIC-THEOLOGY-AND-KALAM.md)
+- Instructor key: [CHAPTER-14-ANSWER-KEY.md](books/VOLUME-02/chapters/answer-keys/CHAPTER-14-ANSWER-KEY.md)
+- Preliminary source register: [CHAPTER-14-SOURCE-REGISTER.md](books/VOLUME-02/chapters/source-registers/CHAPTER-14-SOURCE-REGISTER.md) — 25 entries, all UNVERIFIED
+- Production README: [CHAPTER-14-README.md](books/VOLUME-02/chapters/CHAPTER-14-README.md)
+- Working visuals: [Kalam schools diagram](books/VOLUME-02/chapters/visuals/CHAPTER-14-KALAM-SCHOOLS-DIAGRAM.svg); [Topics and boundaries](books/VOLUME-02/chapters/visuals/CHAPTER-14-TOPICS-AND-BOUNDARIES.svg)
+
+The chapter distinguishes Ashʿari and Maturidi traditions without erasing their shared ground or treating Hanafi fiqh as identical to Maturidi kalam. It does not quote Qur'an or Hadith. Specialist, educational, Urdu/Arabic, historical and accessibility review remains open. D-03, D-04 and D-06 remain unresolved.
