@@ -6,7 +6,7 @@
 
 **All 17 chapters are authorised for sequential working-draft production; specialist review and approval remain separate gates.**
 
-The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–16 have research and specialist-review dossiers. Chapters 01–16 now have Urdu-first learner working drafts. Each of Chapters 01–16 has a preliminary source register and instructor answer key. Chapter 10's two proposed visuals remain deferred under its research dossier pending specialist review. Chapter 11 has two original, non-depictive SVG working visuals (profile cards and a falsafa timeline), and Chapter 12 has two original, non-depictive SVG working visuals (an Incoherence debate map and a legacy assessment sheet); all await accuracy and accessibility review. Chapters 02–05 each have two original educational SVG visuals. Chapter 06's two proposed visuals remain deferred pending specialist approval; Chapter 07's two visuals remain deferred under its research dossier until positions, terms and examples are approved. Chapter 08's two visuals remain deferred until philosophical, theological and neuroscience reviewers approve their concepts and labels. Chapters 15–17 remain authorised for sequential drafting.
+The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–17 have research and specialist-review dossiers. Chapters 01–17 now have Urdu-first learner working drafts. Each of Chapters 01–17 has a preliminary source register and instructor answer key. Chapter 10's two proposed visuals remain deferred under its research dossier pending specialist review. Chapter 11 has two original, non-depictive SVG working visuals (profile cards and a falsafa timeline), and Chapter 12 has two original, non-depictive SVG working visuals (an Incoherence debate map and a legacy assessment sheet); all await accuracy and accessibility review. Chapters 02–05 each have two original educational SVG visuals. Chapter 06's two proposed visuals remain deferred pending specialist approval; Chapter 07's two visuals remain deferred under its research dossier until positions, terms and examples are approved. Chapter 08's two visuals remain deferred until philosophical, theological and neuroscience reviewers approve their concepts and labels. Chapters 15–17 remain authorised for sequential drafting.
 
 ### Course-wide drafting authorisation
 
@@ -130,7 +130,19 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - [Chapter 16 four-dimension synthesis SVG](books/VOLUME-02/chapters/visuals/CHAPTER-16-FOUR-DIMENSION-SYNTHESIS.svg)
 - [Chapter 16 Delhi scholarly network SVG](books/VOLUME-02/chapters/visuals/CHAPTER-16-DELHI-SCHOLARLY-NETWORK.svg)
 
+- [Chapter 17 — Modern Philosophy and Contemporary Muslim Thinkers outline](books/VOLUME-02/chapter-outlines/CHAPTER-17-OUTLINE.md)
+- [Chapter 17 pre-drafting research and specialist-review dossier](books/VOLUME-02/research-dossiers/CHAPTER-17-PRE-DRAFTING-RESEARCH-AND-REVIEW-DOSSIER.md)
+- [Chapter 17 learner manuscript](books/VOLUME-02/chapters/CHAPTER-17-MODERN-PHILOSOPHY-AND-CONTEMPORARY-MUSLIM-THINKERS.md)
+- [Chapter 17 instructor answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-17-ANSWER-KEY.md)
+- [Chapter 17 preliminary source register](books/VOLUME-02/chapters/source-registers/CHAPTER-17-SOURCE-REGISTER.md)
+- [Chapter 17 production README](books/VOLUME-02/chapters/CHAPTER-17-README.md)
+- [Chapter 17 modern philosophy map SVG](books/VOLUME-02/chapters/visuals/CHAPTER-17-MODERN-PHILOSOPHY-MAP.svg)
+- [Chapter 17 five-work reading plan SVG](books/VOLUME-02/chapters/visuals/CHAPTER-17-FIVE-WORK-READING-PLAN.svg)
+
 ## Quick facts
+
+- Chapter 17 educational SVG visuals: **2** (modern philosophy map; five-work reading plan)
+- Chapter 17 source leads: **40, all UNVERIFIED**
 
 - Chapter 16 educational SVG visuals: **2** (four-dimension synthesis; Delhi scholarly network)
 - Chapter 16 source leads: **26, all UNVERIFIED**
@@ -142,18 +154,18 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - Planned volumes: 2 · Planned chapters: 17
 - Target age: 17+ · Prerequisites: A02, D01 and D02
 - Primary language: Urdu (Arabic for verified revealed texts; English supplementary)
-- Learner manuscripts: **16 working drafts / 17 authorised** (1 remains to be drafted)
-- Preliminary source registers: **16**
-- Teacher answer keys: **16**
+- Learner manuscripts: **17 working drafts / 17 authorised** (all initial drafts prepared)
+- Preliminary source registers: **17**
+- Teacher answer keys: **17**
 - Chapter 02 educational SVG visuals: **2**
 - Chapter 03 educational SVG visuals: **2**
 - Chapter 04 educational SVG visuals: **2**
 - Chapter 05 educational SVG visuals: **2**
 - Chapter 06 and Chapter 07 visual assets: **deferred pending specialist approval** (not included in the total)
 - Chapter 08 visual assets: **deferred pending philosophical, theological and neuroscience review** (not included in the total)
-- Total educational SVG visuals: **20**
+- Total educational SVG visuals: **22**
 - Approved manuscripts: **0**
-- Current stage: **16/17 working drafts prepared; all 17 authorised for sequential drafting**. D-03, D-04 and D-06 remain open as structural/review gates**
+- Current stage: **17/17 working drafts prepared; initial drafting pass complete**. D-03, D-04 and D-06 remain open as structural/review gates**
 
 ## Chapter commissioning sequence
 
