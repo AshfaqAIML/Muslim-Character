@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">مجلس اور تفویض کردہ اختیار</title>
+  <desc id="desc">ایک ہی مجلس میں اختیار باقی رہنے اور مجلس سے اٹھنے یا دوسرے کام میں مشغول ہونے پر اختیار ختم ہونے کا خاکہ۔</desc>
+  <rect width="1200" height="700" fill="#f7f5ef"/>
+  <text x="600" y="62" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="36" fill="#1f2933">مجلس اور اختیار کی مدت</text>
+  <text x="600" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#59636e">مختصر القدوری · مسئلہ 2623–2624</text>
+  <rect x="350" y="150" width="500" height="105" rx="22" fill="#e8edf2" stroke="#63798a" stroke-width="3"/>
+  <text x="600" y="194" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="29" fill="#344957">اختاري نفسك / طلقي نفسك</text>
+  <text x="600" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#344957">اختیار دیا گیا</text>
+  <path d="M600 256 V310 M600 310 H300 V350 M600 310 H900 V350" fill="none" stroke="#77838d" stroke-width="4"/>
+  <path d="M286 336 L300 356 L314 336 M886 336 L900 356 L914 336" fill="none" stroke="#77838d" stroke-width="4"/>
+  <rect x="70" y="370" width="460" height="180" rx="22" fill="#e8efe9" stroke="#56745f" stroke-width="3"/>
+  <text x="300" y="416" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#1d3b2a">اسی مجلس میں باقی</text>
+  <text x="300" y="462" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="24" fill="#1d3b2a">ما دامت في مجلسها ذلك</text>
+  <text x="300" y="505" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#1d3b2a">عورت اسی مجلس میں اختیار استعمال کرے</text>
+  <rect x="670" y="370" width="460" height="180" rx="22" fill="#f3e7e4" stroke="#9a6256" stroke-width="3"/>
+  <text x="900" y="416" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#713d34">اختیار ختم</text>
+  <text x="900" y="462" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="23" fill="#713d34">قامت منه / أخذت في عمل آخر</text>
+  <text x="900" y="505" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#713d34">اٹھنا یا دوسرے کام میں لگ جانا</text>
+  <text x="600" y="630" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#59636e">خاکہ صرف مسائل 2623–2624 کے الفاظ کا تدریسی خلاصہ ہے</text>
+</svg>
