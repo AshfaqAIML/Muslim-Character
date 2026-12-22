@@ -6,7 +6,7 @@
 
 > **Status:** consolidated planning document — not a manuscript, not scholarly approval, not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
 
-> **Production update — 22 December 2026:** Chapters 01–12 now have Urdu-first learner working drafts. There are 12 preliminary source registers and 12 instructor answer keys. The repository contains 12 educational SVG assets (Chapters 02–05, 11 and 12); Chapter 06–10 visuals remain deferred under their research dossiers pending specialist decisions. All twelve learner manuscripts remain unreviewed working drafts. All seven learner manuscripts remain unreviewed working drafts.
+> **Production update — 22 December 2026:** Chapters 01–13 now have Urdu-first learner working drafts. There are 13 preliminary source registers and 13 instructor answer keys. The repository contains 14 educational SVG assets (Chapters 02–05, 11 and 12); Chapter 06–10 visuals remain deferred under their research dossiers pending specialist decisions. All twelve learner manuscripts remain unreviewed working drafts. All seven learner manuscripts remain unreviewed working drafts.
 
 
 ---
@@ -62,7 +62,7 @@
 | Prerequisites | A02, D01 and D02 |
 | Primary discipline | Islamic philosophy, logic and intellectual history |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | 14/17 pre-drafting research/review dossiers committed; 12/17 Urdu-first working manuscripts prepared (Chapters 01–12); 12 preliminary source registers; 12 instructor answer keys; 12 original SVG visuals (Chapters 02–05, 11 and 12); all 17 chapters authorised for sequential working-draft production; D-03/D-04 structural decisions and D-06 scholarly review remain open but do not block drafting |
+| Current production state | 14/17 pre-drafting research/review dossiers committed; 13/17 Urdu-first working manuscripts prepared (Chapters 01–13); 13 preliminary source registers; 13 instructor answer keys; 14 original SVG visuals (Chapters 02–05, 11 and 12); all 17 chapters authorised for sequential working-draft production; D-03/D-04 structural decisions and D-06 scholarly review remain open but do not block drafting |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -1854,3 +1854,8 @@ The Urdu-first draft follows the official three-topic outline: metaethics (reali
 ## Production update — Chapter 12 — 22 December 2026
 
 Chapter 12 — *Al-Ghazali and Philosophical Criticism* — has an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, package README and two original non-depictive SVG working visuals. The package distinguishes the twenty discussions from the three doctrines al-Ghazali judged most severely; treats the seventeenth discussion on causality as a concise case study linked to Chapter 07; introduces Ibn Rushd's response without duplicating Chapter 13; and evaluates the “decline” narrative with regional and disciplinary caution. All 28 register leads remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. Both visuals require historical accuracy and accessibility review. The manuscript is unreviewed and not approved for publication.
+
+
+## Production update — Chapter 13 — 22 December 2026
+
+Chapter 13 — *Ibn Rushd and the Debate on Philosophy* — has an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, package README and two original non-depictive SVG working visuals. The package covers the harmony principle, the legal defence of philosophical inquiry, the distinction among demonstration, dialectic and rhetoric, interpretive limits of *taʾwīl*, Ibn Rushd's response to al-Ghazali and the differentiated reception of his works. All 30 source leads remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. Both visuals require specialist accuracy and accessibility review. Approved manuscripts remain 0; D-03, D-04, D-06 and all separate review gates remain open.
