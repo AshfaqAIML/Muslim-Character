@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">میری AI استعمال کی disclosure policy</title>
+  <desc id="desc">ذاتی AI-use policy کے لیے خالی template: اجازت، استعمال، اعلان، تصدیق، مہارت اور رازداری کے چھ خانے، آخر میں دستخط سے متعلق اصول۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fa}.panel{fill:#fff;stroke:#9aa9bc;stroke-width:2}.field{fill:#edf3fb;stroke:#7892b4;stroke-width:1.5}.head{font:700 32px sans-serif;fill:#172554}.sub{font:700 22px sans-serif;fill:#1e293b}.body{font:19px sans-serif;fill:#334155}.small{font:16px sans-serif;fill:#64748b}.line{stroke:#cbd5e1;stroke-width:2}.urdu{font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu",sans-serif}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="900" rx="24"/>
+  <text class="head urdu" x="600" y="58" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">میری AI استعمال کی پالیسی</text>
+  <text class="small" x="600" y="92" text-anchor="middle">A personal template — adapt it to your school's, journal's or employer's actual policy</text>
+
+  <rect class="field" x="60" y="130" width="520" height="160" rx="16"/>
+  <text class="sub urdu" x="545" y="172" text-anchor="end" direction="rtl" unicode-bidi="plaintext">1۔ اجازت</text>
+  <text class="body urdu" x="545" y="212" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کون سے کام میں AI کی اجازت ہے؟</text>
+  <line class="line" x1="95" y1="246" x2="545" y2="246"/><line class="line" x1="95" y1="270" x2="545" y2="270"/>
+
+  <rect class="field" x="620" y="130" width="520" height="160" rx="16"/>
+  <text class="sub urdu" x="1105" y="172" text-anchor="end" direction="rtl" unicode-bidi="plaintext">2۔ استعمال</text>
+  <text class="body urdu" x="1105" y="212" text-anchor="end" direction="rtl" unicode-bidi="plaintext">AI کس مقصد اور کس حد تک مدد کرے گا؟</text>
+  <line class="line" x1="655" y1="246" x2="1105" y2="246"/><line class="line" x1="655" y1="270" x2="1105" y2="270"/>
+
+  <rect class="field" x="60" y="315" width="520" height="160" rx="16"/>
+  <text class="sub urdu" x="545" y="357" text-anchor="end" direction="rtl" unicode-bidi="plaintext">3۔ اعلان</text>
+  <text class="body urdu" x="545" y="397" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کب اور کہاں disclosure لکھوں گا؟</text>
+  <line class="line" x1="95" y1="431" x2="545" y2="431"/><line class="line" x1="95" y1="455" x2="545" y2="455"/>
+
+  <rect class="field" x="620" y="315" width="520" height="160" rx="16"/>
+  <text class="sub urdu" x="1105" y="357" text-anchor="end" direction="rtl" unicode-bidi="plaintext">4۔ تصدیق</text>
+  <text class="body urdu" x="1105" y="397" text-anchor="end" direction="rtl" unicode-bidi="plaintext">حقائق اور حوالہ جات کیسے verify ہوں گے؟</text>
+  <line class="line" x1="655" y1="431" x2="1105" y2="431"/><line class="line" x1="655" y1="455" x2="1105" y2="455"/>
+
+  <rect class="field" x="60" y="500" width="520" height="160" rx="16"/>
+  <text class="sub urdu" x="545" y="542" text-anchor="end" direction="rtl" unicode-bidi="plaintext">5۔ مہارت</text>
+  <text class="body urdu" x="545" y="582" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اپنی writing اور thinking کیسے جاری رکھوں گا؟</text>
+  <line class="line" x1="95" y1="616" x2="545" y2="616"/><line class="line" x1="95" y1="640" x2="545" y2="640"/>
+
+  <rect class="field" x="620" y="500" width="520" height="160" rx="16"/>
+  <text class="sub urdu" x="1105" y="542" text-anchor="end" direction="rtl" unicode-bidi="plaintext">6۔ رازداری</text>
+  <text class="body urdu" x="1105" y="582" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کون سا data میں upload نہیں کروں گا؟</text>
+  <line class="line" x1="655" y1="616" x2="1105" y2="616"/><line class="line" x1="655" y1="640" x2="1105" y2="640"/>
+
+  <rect class="panel" x="60" y="690" width="1080" height="130" rx="18"/>
+  <text class="sub urdu" x="1105" y="733" text-anchor="end" direction="rtl" unicode-bidi="plaintext">میرا دستخط کا اصول</text>
+  <text class="body urdu" x="1105" y="773" text-anchor="end" direction="rtl" unicode-bidi="plaintext">میں صرف اسی کام کی تصدیق کروں گا جسے میں نے پڑھا اور verify کیا ہو۔</text>
+  <text class="small urdu" x="600" y="858" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">یہ نجی منصوبہ بندی کا ورق ہے؛ اپنے prompts، اکاؤنٹ یا ذاتی کام کو کلاس میں ظاہر کرنا ضروری نہیں۔</text>
+</svg>
