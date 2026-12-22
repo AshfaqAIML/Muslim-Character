@@ -933,6 +933,15 @@ Why it belongs here: the chapter carries its part's purpose — environmental re
 
 **Production package — initial working draft (22 December 2026)**
 
+- Learner manuscript: books/VOLUME-01/chapters/CHAPTER-14-NEW-ETHICAL-QUESTIONS-AND-QUALIFIED-IJTIHAD.md
+- Instructor answer key: books/VOLUME-01/chapters/answer-keys/CHAPTER-14-ANSWER-KEY.md
+- Preliminary source register: books/VOLUME-01/chapters/source-registers/CHAPTER-14-SOURCE-REGISTER.md
+- Package README / pending work: books/VOLUME-01/chapters/CHAPTER-14-README.md / books/VOLUME-01/chapters/pending-work/CHAPTER-14-PENDING-WORK.md
+- Two SVG working visuals: books/VOLUME-01/chapters/visuals/CHAPTER-14-IJTIHAD-PROCESS.svg and CHAPTER-14-GOOD-QUESTIONS-GUIDE.svg
+- Barelvi Hanafi, Usul al-Fiqh, legal, educational, safeguarding, language, accessibility and publication reviews remain open.
+
+**Production package — initial working draft (22 December 2026)**
+
 - Learner manuscript: books/VOLUME-01/chapters/CHAPTER-13-PUBLIC-HEALTH-AND-COMMUNITY-WELFARE.md
 - Instructor answer key: books/VOLUME-01/chapters/answer-keys/CHAPTER-13-ANSWER-KEY.md
 - Preliminary source register: books/VOLUME-01/chapters/source-registers/CHAPTER-13-SOURCE-REGISTER.md
@@ -1297,7 +1306,7 @@ Why it belongs here: the chapter carries its part's purpose — environmental re
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — Environment and Society (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working package committed — review pending (22 December 2026).
 
 **Educational purpose**
 
@@ -1635,6 +1644,6 @@ Current production state of this course (22 December 2026): Chapters 01–08 hav
 
 ---
 
-**Production note — 22 December 2026:** Chapters 01–13 initial working packages committed; Chapters 14–15 outline-only. This status note does not alter the controlling chapter titles or approve the proposed volume/parts decisions.
+**Production note — 22 December 2026:** Chapters 01–14 initial working packages committed; Chapter 15 outline-only. This status note does not alter the controlling chapter titles or approve the proposed volume/parts decisions.
 
 **End of D06 Consolidated Chapters Outline — Version 1.0 (19 December 2026; production note added 22 December 2026).**
