@@ -56,12 +56,25 @@
 
 **Production state:** Initial Urdu-primary learner draft and six supporting files committed. The manuscript fairly presents non-theistic moral projects and the moral-atheist phenomenon; separates evolutionary explanation from moral justification; addresses the is–ought gap, normativity and moral reform; and outlines Islamic moral grounding through divine wisdom, reason, revelation and worship. Human responsibility is introduced without duplicating A02/D03's detailed Qadr content. Source collation and qualified review remain open.
 
+## Chapter 14 — Islam and Modern Ideologies
+
+- [Learner manuscript](CHAPTER-14-ISLAM-AND-MODERN-IDEOLOGIES.md)
+- [Instructor answer key](answer-keys/CHAPTER-14-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-14-SOURCE-REGISTER.md)
+- [Ideology comparison matrix](visuals/CHAPTER-14-IDEOLOGY-COMPARISON-MATRIX.svg)
+- [Ideological capture checklist](visuals/CHAPTER-14-IDEOLOGICAL-CAPTURE-CHECKLIST.svg)
+- [Package README](CHAPTER-14-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-14-PENDING-WORK.md)
+- [Controlling detailed outline](../chapter-outlines/CHAPTER-14-OUTLINE.md)
+
+**Production state:** Initial Urdu-primary learner manuscript and six supporting files committed. The chapter fairly presents capitalism, socialism, liberalism, nationalism, populism and identity politics; recognises legitimate concerns while examining possible excesses; sketches Islamic economic and political principles; and gives a self-audit against ideological capture. It does not endorse a party or equate Islam with a modern “-ism”. All source leads remain UNVERIFIED and qualified review is open.
+
 ## Remaining Volume II sequence
 
 | Chapter | Official title | Current state |
 |---:|---|---|
 | 13 | Freedom, Morality and Human Responsibility | Initial working package committed; review pending |
-| 14 | Islam and Modern Ideologies | Detailed outline complete; manuscript package pending |
+| 14 | Islam and Modern Ideologies | Initial working package committed; review pending |
 | 15 | How to Discuss Difficult Questions Respectfully | Detailed outline complete; manuscript package pending |
 | 16 | Intellectual Humility and Lifelong Learning | Detailed outline complete; manuscript package pending |
 
