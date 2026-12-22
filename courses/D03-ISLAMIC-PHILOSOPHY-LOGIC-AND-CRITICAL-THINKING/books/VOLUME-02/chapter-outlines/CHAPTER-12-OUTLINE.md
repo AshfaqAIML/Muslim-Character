@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 12
 - **Target Learner:** 17+
-- **Chapter Status:** Authorised for Working Draft — Not Yet Started
+- **Chapter Status:** Initial Urdu-first working draft package committed — review pending
 
-**Status: Working draft authorised; learner manuscript not yet created for this chapter.** The project owner's D03 course-wide authorisation permits sequential working-draft preparation for Chapters 01–17. This individual outline remains a planning document and has not been reviewed or approved by qualified scholars; religious quotations remain research locators until exact wording, edition, translation and context are verified.
+**Status: Initial learner manuscript, instructor answer key, preliminary source register, README and two working SVG visuals committed. This outline remains unreviewed and unapproved; source verification and all specialist/review gates remain open.** The project owner's D03 course-wide authorisation permits sequential working-draft preparation for Chapters 01–17. This individual outline remains a planning document and has not been reviewed or approved by qualified scholars; religious quotations remain research locators until exact wording, edition, translation and context are verified.
 
 ## Chapter Purpose
 
