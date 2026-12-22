@@ -1,3 +1,16 @@
+## 22 December 2026 — D04 Chapter 03 initial Urdu-first working package
+
+- Added the approximately 37,531-character, 474-line Urdu-primary learner manuscript for **Chapter 03 — The Question of Allah's Existence**.
+- Added a separate preliminary instructor answer key, chapter-specific preliminary source register, package README and pending-work checklist.
+- Added two original, non-depictive SVG working assets: Arguments Map poster and Objection Response Cards.
+- Developed three important argument families: contingency/necessary existence, design/fine-tuning, and the kalām cosmological argument; then addressed cosmology, consciousness/information, moral arguments and the objections “Who made God?”, multiverse proposals and God-of-the-gaps reasoning.
+- Distinguished Avicenna's possibility/necessity argument from the kalām temporal-beginning argument. The draft does not claim that the Big Bang proves creation from absolute nothing, does not invent fine-tuning probabilities, and does not treat unresolved consciousness or biological information questions as automatic proof.
+- No Qur'anic Arabic, Urdu translation, Hadith text, Hadith number or classical quotation is reproduced. Qur'anic and classical Islamic texts remain research leads; academic and NASA digital locators are listed in the source register, but do not replace printed-source collation or human review.
+- Updated the Volume I chapter index and specification, Chapter 03 outline, consolidated course outline, D04 README and course architecture, central course directory, live course-status dashboard, central pending-work tracker and changelog.
+- Read all seven new package files back from GitHub. Both SVG files passed basic XML structure checks; visual rendering, specialist review, source verification and publication approval are not claimed.
+
+---
+
 ## 22 December 2026 — D04 Chapter 02 initial Urdu-first working package
 
 - Added the approximately 29,972-character, 460-line Urdu-primary learner manuscript for **Chapter 02 — How to Approach Doubt and Uncertainty**.
