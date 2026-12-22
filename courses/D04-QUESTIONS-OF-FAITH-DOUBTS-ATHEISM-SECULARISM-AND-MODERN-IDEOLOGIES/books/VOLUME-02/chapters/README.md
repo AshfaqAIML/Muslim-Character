@@ -17,11 +17,23 @@
 
 **Production state:** Initial Urdu-primary learner working draft and six supporting files committed. Source collation, qualified Sunni theological/Tafsir, philosophy of religion, demographic methodology, comparative-religion, educational, Urdu/Arabic, safeguarding, accessibility, editorial and publication reviews remain open.
 
+## Chapter 11 — Atheism and Philosophical Naturalism
+
+- [Learner manuscript](CHAPTER-11-ATHEISM-AND-PHILOSOPHICAL-NATURALISM.md)
+- [Instructor answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Atheism's strongest cases](visuals/CHAPTER-11-ATHEISM-STRONGEST-CASES.svg)
+- [Respectful engagement etiquette](visuals/CHAPTER-11-ENGAGEMENT-ETIQUETTE.svg)
+- [Package README](CHAPTER-11-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-11-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-11-OUTLINE.md)
+
+**Production state:** Initial Urdu-primary learner working draft and six supporting files committed. Source collation and qualified review of philosophy of religion, consciousness, evolutionary epistemology, metaethics, cosmology/physics, Sunni Aqeedah/Kalam, education, Urdu/English terminology, safeguarding, accessibility and publication remain open.
+
 ## Remaining Volume II sequence
 
 | Chapter | Official title | Current state |
 |---:|---|---|
-| 11 | Atheism and Philosophical Naturalism | Outline only |
 | 12 | Secularism and Its Different Meanings | Outline only |
 | 13 | Freedom, Morality and Human Responsibility | Outline only |
 | 14 | Islam and Modern Ideologies | Outline only |
