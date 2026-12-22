@@ -2102,6 +2102,7 @@ The package covers Tawheed as the centre, creation and the human trust, worship 
 
 - **Chapter 01 — What Is Philosophy?** Learner working manuscript and preliminary source register exist. The draft remains unreviewed.
 - **Chapter 02 — The Nature of Knowledge:** Urdu-first learner manuscript, preliminary instructor answer key, preliminary source register, two original educational SVGs and chapter package README committed. The draft remains unreviewed.
+- **Chapters 03–16:** Initial Urdu-first learner packages, instructor answer keys, preliminary source registers and chapter READMEs have been prepared in syllabus order. Visuals are present only where the controlling dossier/outline authorises them; Chapters 06–10 visuals remain deferred. All remain unreviewed working drafts.
 
 ### Next chapter
 
@@ -2112,7 +2113,7 @@ The package covers Tawheed as the centre, creation and the human trust, worship 
 - **Drafting:** Chapters 01–17 are authorised for working drafts, one chapter at a time.
 - **D-03 — volume allocation:** OPEN; proposed chapter-to-volume placement remains provisional. It does not block drafting.
 - **D-04 — parts/units grouping:** OPEN; proposed grouping remains provisional. It does not block drafting.
-- **D-06 — specialist review:** OPEN; qualified philosophy/logic and kalam specialists must review the blueprint and chapter drafts before scholarly/educational approval or publication. It is not a precondition for working-draft preparation.
+- **D-06 — specialist review:** OPEN; qualified philosophy/logic, kalam, comparative-fiqh and relevant Islamic intellectual-history specialists must review the blueprint and chapter drafts before scholarly/educational approval or publication. It is not a precondition for working-draft preparation.
 - **Other review gates:** source collation against selected printed editions, Urdu/Arabic proofreading, educational, editorial, safeguarding, accessibility and publication review remain separate and open.
 - **Religious text controls:** no Qur'an or Hadith quotation may be added until the exact text, selected edition, translation, context and relevant specialist review are registered. Research locators are not verified quotations.
 - **Approval controls:** no AI agent may declare scholarly or doctrinal approval, and no draft is publication-ready merely because it is committed.
