@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 17+
 - **Prerequisites:** A02, D01 and D02
 - **Primary discipline:** Islamic philosophy, logic and intellectual history
-- **Course status:** Working drafts prepared — Chapters 01–13 of 17; all 17 chapters authorised for sequential drafting
+- **Course status:** Working drafts prepared — Chapters 01–14 of 17; all 17 chapters authorised for sequential drafting
 
 ## Course Description
 
@@ -161,3 +161,12 @@ never declare religious content approved.
 - Educational SVG visuals: **14** (Chapters 02–05: 8; Chapters 11–13: 6). Chapter 06–10 visual proposals remain deferred under their dossiers pending specialist review.
 - Chapter 13 — *Ibn Rushd and the Debate on Philosophy* — has an Urdu-first learner working draft, separate instructor answer key, preliminary source register, package README and two non-depictive SVG working visuals. All 30 source leads remain UNVERIFIED; no Qur'an or Hadith wording is quoted.
 - Approved manuscripts: **0**. D-03, D-04, D-06 and all separate scholarly, legal, educational, editorial, language, safeguarding, accessibility and publication gates remain open. Volume II placement is provisional.
+
+
+## Production snapshot — Chapter 14 (22 December 2026)
+
+- Learner working drafts prepared: **14/17**; 3 remain.
+- Preliminary source registers: **14**; instructor answer keys: **14**.
+- Educational SVG visuals: **16** (Chapters 02–05: 8; Chapters 11–14: 8). Visuals for Chapters 06–10 remain deferred under their dossiers pending specialist decisions.
+- Chapter 14 — *Islamic Theology and Kalam* — has an Urdu-first learner manuscript, separate instructor key, preliminary source register, README and two non-depictive working SVGs. All 25 source leads remain UNVERIFIED; no Qur'an or Hadith wording is quoted.
+- Approved manuscripts: **0**. D-03, D-04, D-06 and all separate review/publication gates remain open. Volume II placement is provisional.
