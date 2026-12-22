@@ -2,24 +2,22 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D05
 
-This is the D05 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the D05 course workspace. Chapter 01 now has an initial Urdu-first manuscript and six supporting package files. Chapters 02–15 remain outline-only. No manuscript is reviewed, approved or cleared for publication.
 
 ## Documents
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
 
-- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (15 chapter outlines)
+- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (15 chapters)
+- [Volume I chapter package index](books/VOLUME-01/chapters/README.md) (Chapter 01 initial package)
 
 ## Quick facts
 
 - Core textbook: *The Digital Muslim: Faith, Identity, Privacy and Responsibility in the Technology Age*
 - Planned volumes: 1 · Planned chapters: 15
 - Target age: 11–25 · Prerequisites: B01, B02 and B05
-- Status: **Planned — architecture and outlines only**
+- Status: **First-draft production underway — Chapter 01 initial package committed; review pending**
 
 ## How to write a chapter here
 
