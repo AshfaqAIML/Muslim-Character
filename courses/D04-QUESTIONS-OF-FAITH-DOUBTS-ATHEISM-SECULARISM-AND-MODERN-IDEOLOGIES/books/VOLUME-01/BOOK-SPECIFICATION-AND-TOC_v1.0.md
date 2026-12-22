@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial first-draft production underway.** Chapters 01–08 now have initial learner manuscripts, separate instructor keys, preliminary source registers and two SVG working assets each. Chapter 09 remains at outline stage. No chapter or the volume as a whole has received scholarly, educational, safeguarding, editorial or publication approval.
+**Status: Initial first-draft production underway.** Chapters 01–09 now have initial learner manuscripts, separate instructor keys, preliminary source registers and two SVG working assets each. No chapter or the volume as a whole has received scholarly, educational, safeguarding, editorial or publication approval.
 
 ## Book Identity
 
@@ -77,6 +77,12 @@ Identify philosophical assumptions behind common objections; formulate reasoned 
    - [Package README](chapters/CHAPTER-08-README.md)
    - [Pending-work checklist](chapters/pending-work/CHAPTER-08-PENDING-WORK.md)
 9. [The Qur'an and Historical Questions.](chapter-outlines/CHAPTER-09-OUTLINE.md)
+   - [Learner working draft](chapters/CHAPTER-09-THE-QURAN-AND-HISTORICAL-QUESTIONS.md)
+   - [Instructor answer key](chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+   - [Preliminary source register](chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+   - [Chapter visual resources and package links](chapters/README.md)
+   - [Package README](chapters/CHAPTER-09-README.md)
+   - [Pending-work checklist](chapters/pending-work/CHAPTER-09-PENDING-WORK.md)
 
 Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 and must not be renumbered or retitled without a curriculum-owner decision.
 
