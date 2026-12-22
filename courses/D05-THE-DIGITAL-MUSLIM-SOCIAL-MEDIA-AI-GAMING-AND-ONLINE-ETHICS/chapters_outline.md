@@ -56,7 +56,7 @@
 | Prerequisites | B01, B02 and B05 |
 | Primary discipline | Digital ethics and contemporary Fiqh |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | First-draft production underway — Chapters 01–06 initial packages committed; review pending |
+| Current production state | First-draft production underway — Chapters 01–07 initial packages committed; review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
