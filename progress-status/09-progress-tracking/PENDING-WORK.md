@@ -1,3 +1,19 @@
+## D05 Chapter 12 — Copyright, Plagiarism and Digital Ownership
+
+Initial seven-file Urdu-first working package committed 22 December 2026. Remaining work is recorded in the chapter checklist at `courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-12-PENDING-WORK.md`.
+
+- Obtain India-based copyright-law review of the current consolidated Copyright Act, 1957, especially Section 52 fair dealing, teacher/pupil reproduction and the separate software provisions; do not generalise educational use into unlimited copying.
+- Verify actual licence terms for all retained examples; distinguish public domain, CC licences, open-source software, freeware and unauthorised copies.
+- Select an institutional citation style and review quotation, paraphrase, code, visual, dataset and self-reuse rules.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat review of creator rights, amanah, consent, compensation, attribution and the “false witness/theft of honour” analogy; no fatwa is implied.
+- Verify every Qur'anic/Hadith/classical source against selected editions. All current religious leads remain UNVERIFIED.
+- Preserve the chapter boundaries: Chapter 11 owns AI disclosure/authorship; Chapter 12 owns copyright/plagiarism/licensing; Chapter 13 owns misinformation/deepfake/SIFT verification.
+- Keep the media/software audit private and non-disclosive. Do not collect passwords, receipts, account histories or admissions of suspected infringement; no public shaming.
+- Render both SVGs and inspect Urdu RTL shaping, clipping, contrast, screen-reader descriptions and mobile scaling.
+- Complete legal, scholarly, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication review.
+
+**Current D05 baseline after Chapter 12:** 12/15 learner manuscripts, 12/15 instructor keys, 12/15 preliminary source registers, 24 SVG working visuals; 0 approved manuscripts. Chapters 13–15 remain outline-only.
+
 ## D05 Chapter 11 — AI-Generated Content and Intellectual Honesty
 
 Initial seven-file Urdu-first package committed 22 December 2026. Individual tasks are recorded in `courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-11-PENDING-WORK.md`.
