@@ -2,14 +2,14 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: First-draft production underway.** Chapters 01–09 have initial Urdu-first packages; Chapters 10–15 remain outline-only. No manuscript has scholarly or publication approval.
+**Status: First-draft production underway.** Chapters 01–10 have initial Urdu-first packages; Chapters 11–15 remain outline-only. No manuscript has scholarly or publication approval.
 
 ## Current production status
 
-- Learner manuscripts: 9/15.
-- Teacher answer keys: 9/15.
-- Preliminary source registers: 9/15 (all religious entries UNVERIFIED).
-- Original SVG working visuals: 18.
+- Learner manuscripts: 10/15.
+- Teacher answer keys: 10/15.
+- Preliminary source registers: 10/15 (all religious entries UNVERIFIED).
+- Original SVG working visuals: 20.
 - Approved manuscripts: 0.
 
 [Volume I chapter package index](chapters/README.md).
