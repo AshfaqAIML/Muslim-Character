@@ -1,3 +1,17 @@
+## D06 Chapter 08 — Reproductive Technologies and Family Ethics
+
+Initial Urdu-first seven-file working package committed on 22 December 2026. The learner manuscript, instructor answer key, preliminary source register, two original SVG visuals, chapter README and pending-work checklist are linked from the D06 Volume I chapter index. The manuscript distinguishes clinical methods, Indian statutory permission and fiqh; the 2024 surrogacy donor-gamete exception is narrowly conditional.
+
+- [ ] Complete exact Qur'an/Hadith collation and qualified Hanafi/Ahl-e-Sunnat review; all religious and local tradition-specific leads remain UNVERIFIED.
+- [ ] Obtain reproductive-medicine/embryology review of IUI, IVF, ICSI, PGT, gamete provenance, embryo transfer and storage.
+- [ ] Obtain Indian legal review of ART and Surrogacy Acts, 2024 donor-gamete exception, 17 June 2026 rule amendments and current clinic/registry requirements.
+- [ ] Confirm that no legal eligibility or individual medical treatment recommendation is implied.
+- [ ] Complete Urdu/Arabic, educational, safeguarding, accessibility, editorial and publication reviews.
+- [ ] Render both SVGs and final documents; inspect RTL shaping, clipping, contrast, screen-reader order and mobile behaviour.
+- [ ] Read back all seven chapter files and all updated indexes/status records from `main`.
+
+**D06 first-draft coverage after Chapter 08:** 8/15 learner manuscripts, 8/15 instructor keys, 8/15 preliminary source registers, 16 original SVG working visuals; 0 approved manuscripts.
+
 ## D06 Chapter 07 — Healthcare and Medical Ethics
 
 Initial Urdu-first seven-file working package committed on 22 December 2026. The learner manuscript, instructor answer key, preliminary source register, two original SVG visuals, chapter README and pending-work checklist are linked from the D06 Volume I chapter index. The package distinguishes active euthanasia, treatment refusal, narrowly governed withdrawal/withholding and palliative care; the family values statement is not a legal AMD.
