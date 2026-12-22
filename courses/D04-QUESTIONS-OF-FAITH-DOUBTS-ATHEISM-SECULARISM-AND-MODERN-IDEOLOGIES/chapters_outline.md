@@ -942,7 +942,7 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 - Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
 - Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (opening chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-primary learner package committed; all source and review gates remain open.
 
 **Educational purpose**
 
@@ -1012,7 +1012,7 @@ Why it belongs here: the chapter carries its part's purpose — understand athei
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: D03 (Doubt and philosophy).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial learner working draft, separate instructor answer key, preliminary source register, two SVG working visuals and package README committed; source collation — pending; scholarly review — pending; educational review — pending; editorial review — pending; publication — not started.
 
 ---
 
