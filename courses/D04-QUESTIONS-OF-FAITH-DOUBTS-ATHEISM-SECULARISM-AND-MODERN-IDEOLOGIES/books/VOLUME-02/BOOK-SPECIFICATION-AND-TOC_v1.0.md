@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial first-draft production underway.** Chapter 10 has an initial Urdu-primary learner manuscript, separate instructor key, preliminary source register, two SVG working visuals, package README and pending-work checklist. Chapters 11–16 remain outline-only. No manuscript in this volume has received scholarly, educational, safeguarding, editorial or publication approval.
+**Status: Initial first-draft production underway.** Chapters 10–11 have initial Urdu-primary learner manuscripts, separate instructor keys, preliminary source registers, two SVG working visuals each, package READMEs and pending-work checklists. Chapters 12–16 remain outline-only. No manuscript in this volume has received scholarly, educational, safeguarding, editorial or publication approval.
 
 ## Book Identity
 
@@ -15,12 +15,12 @@
 
 ## Current drafting status
 
-- Initial chapter packages: **1/7** (Chapter 10).
-- Learner working manuscripts: 1/7.
-- Instructor answer keys: 1/7.
-- Preliminary source registers: 1/7.
-- Original SVG working visuals: 2.
-- Chapters 11–16 remain outline-only.
+- Initial chapter packages: **2/7** (Chapters 10–11).
+- Learner working manuscripts: 2/7.
+- Instructor answer keys: 2/7.
+- Preliminary source registers: 2/7.
+- Original SVG working visuals: 4.
+- Chapters 12–16 remain outline-only.
 - Approved manuscripts: 0/7.
 
 See the [Volume II chapter index](chapters/README.md) for the package and production state.
@@ -54,6 +54,12 @@ Identify philosophical assumptions behind common objections; formulate reasoned 
    - [Package README](chapters/CHAPTER-10-README.md)
    - [Pending-work checklist](chapters/pending-work/CHAPTER-10-PENDING-WORK.md)
 2. [Atheism and Philosophical Naturalism.](chapter-outlines/CHAPTER-11-OUTLINE.md)
+   - [Learner working draft](chapters/CHAPTER-11-ATHEISM-AND-PHILOSOPHICAL-NATURALISM.md)
+   - [Instructor answer key](chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+   - [Preliminary source register](chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+   - [Chapter visual resources and package links](chapters/README.md)
+   - [Package README](chapters/CHAPTER-11-README.md)
+   - [Pending-work checklist](chapters/pending-work/CHAPTER-11-PENDING-WORK.md)
 3. [Secularism and Its Different Meanings.](chapter-outlines/CHAPTER-12-OUTLINE.md)
 4. [Freedom, Morality and Human Responsibility.](chapter-outlines/CHAPTER-13-OUTLINE.md)
 5. [Islam and Modern Ideologies.](chapter-outlines/CHAPTER-14-OUTLINE.md)
