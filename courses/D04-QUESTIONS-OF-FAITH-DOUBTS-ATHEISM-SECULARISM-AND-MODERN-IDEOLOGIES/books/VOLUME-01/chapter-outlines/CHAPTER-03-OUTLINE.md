@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 3
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial learner working draft and package created — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-primary learner working draft and supporting package created on 22 December 2026; all materials remain unreviewed.** This file remains the controlling Chapter 03 outline. The draft distinguishes contingency/necessity, design/fine-tuning and kalām arguments; scientific and philosophical conclusions remain carefully bounded and subject to qualified review.
 
 ## Chapter Purpose
 
@@ -89,8 +89,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial working draft created; GitHub read-back recorded in the Chapter 03 package checklist
+- Source collation: Not complete; source register preliminary; digital academic/science locators found; printed Islamic sources UNVERIFIED
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
@@ -102,3 +102,6 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+**Drafting notes for whole-course review:** the manuscript presents three important argument families but does not claim universal agreement that these are the strongest arguments. It distinguishes Avicenna's contingency/necessity argument from kalām temporal-beginning arguments, avoids treating Big Bang cosmology as proof from absolute nothing, and flags further review of fine-tuning probabilities, consciousness, biological information, moral argument, multiverse claims and the “Who made God?” objection.
