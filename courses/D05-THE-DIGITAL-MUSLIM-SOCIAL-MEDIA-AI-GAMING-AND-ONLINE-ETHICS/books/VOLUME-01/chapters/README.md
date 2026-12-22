@@ -134,6 +134,19 @@
 
 **Production state:** Initial Urdu-first seven-file working package committed. The manuscript explains AI pattern-learning, limits and hype; maker/provider/deployer/user responsibility; algorithmic bias; work and wealth disruption; human verification and AI for public service. AI is not treated as a moral decision-maker, and no AI-specific fatwa or job-loss prediction is made. All human review and publication gates remain open.
 
+## Chapter 11 — AI-Generated Content and Intellectual Honesty
+
+- [Learner manuscript](CHAPTER-11-AI-GENERATED-CONTENT-AND-INTELLECTUAL-HONESTY.md)
+- [Teacher answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [AI disclosure policy template](visuals/CHAPTER-11-AI-DISCLOSURE-POLICY-TEMPLATE.svg)
+- [Authenticity verification habit card](visuals/CHAPTER-11-VERIFICATION-HABIT-CARD.svg)
+- [Package README](CHAPTER-11-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-11-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-11-OUTLINE.md)
+
+**Production state:** Initial Urdu-first seven-file working package committed. The chapter covers policy-dependent AI disclosure, learning-skill preservation, limitations of AI-detection scores, deepfake/voice-cloning awareness, authentic reporting and verified signatures. It does not claim a universal disclosure rule or treat detector scores as proof. Religious and all human review/publication gates remain open.
+
 ## Official chapter sequence
 
 1. Technology as a Human Tool — initial package committed; review pending.
@@ -146,7 +159,7 @@
 8. Online Friendships and Relationships — outline only.
 9. Gaming, Entertainment and Responsible Use — initial package committed; review pending.
 10. Artificial Intelligence and Human Responsibility — initial package committed; review pending.
-11. AI-Generated Content and Intellectual Honesty — outline only.
+11. AI-Generated Content and Intellectual Honesty — initial package committed; review pending.
 12. Copyright, Plagiarism and Digital Ownership — outline only.
 13. Misinformation, Deepfakes and Verification — outline only.
 14. Online Commerce and Digital Finance — outline only.
