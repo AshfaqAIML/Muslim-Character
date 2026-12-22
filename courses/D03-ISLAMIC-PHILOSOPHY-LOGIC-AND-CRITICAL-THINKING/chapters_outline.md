@@ -6,7 +6,7 @@
 
 > **Status:** consolidated planning document — not a manuscript, not scholarly approval, not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
 
-> **Production update — 22 December 2026:** Chapters 01–06 now have Urdu-first learner working drafts. There are 6 preliminary source registers and 6 instructor answer keys. The repository contains 8 educational SVG assets (Chapters 02–05); Chapter 06's two proposed visuals are deferred under its research dossier until the selected proof, terminology and theological treatment are approved by specialists. All six learner manuscripts remain unreviewed working drafts.
+> **Production update — 22 December 2026:** Chapters 01–07 now have Urdu-first learner working drafts. There are 7 preliminary source registers and 7 instructor answer keys. The repository contains 8 educational SVG assets (Chapters 02–05); Chapter 06 and Chapter 07 visuals remain deferred under their research dossiers pending specialist decisions. All seven learner manuscripts remain unreviewed working drafts.
 
 
 ---
@@ -690,7 +690,7 @@ Why it belongs here: the chapter carries its part's purpose — build the tools 
 - Volume assignment: Volume I — Introduction to Reasoning, Logic and Islamic Philosophy (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Introduction to Reasoning, Logic and Islamic Philosophy (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial learner working draft prepared — unreviewed.
 
 **Educational purpose**
 
@@ -760,9 +760,19 @@ Why it belongs here: the chapter carries its part's purpose — build the tools 
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: D04 (Doubt and philosophy).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: learner manuscript and instructor answer key prepared — unreviewed; preliminary source register prepared with all entries UNVERIFIED; printed-source collation and all specialist/educational/editorial reviews not started; visuals deferred pending specialist approval; publication not approved.
 
 ---
+
+
+**Production package — 22 December 2026**
+
+- Learner manuscript: [CHAPTER-07-THE-CONCEPT-OF-CAUSALITY.md](books/VOLUME-01/chapters/CHAPTER-07-THE-CONCEPT-OF-CAUSALITY.md)
+- Instructor answer key: [CHAPTER-07-ANSWER-KEY.md](books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- Preliminary source register: [CHAPTER-07-SOURCE-REGISTER.md](books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- Package README: [CHAPTER-07-README.md](books/VOLUME-01/chapters/CHAPTER-07-README.md)
+- Visual status: both proposed visuals deferred under the research dossier pending specialist approval.
+- All materials remain unreviewed; source register has zero verified citations.
 
 ### Chapter 08 — The Soul, Consciousness and Human Nature
 
@@ -1776,7 +1786,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The reliable editions/translations of the classical philosophical works named in the catalogue are not yet selected. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course as of 22 December 2026: **6/17 Urdu-first working drafts prepared** (Chapters 01–06); Chapters 07–17 are authorised for sequential drafting. The course has 6 preliminary source registers, 6 instructor answer keys and 8 educational SVG visuals. Chapter 06 visuals remain deferred until the proof, terminology and theological treatment receive specialist approval. The two-volume placement and parts grouping remain provisional pending D-03/D-04. D-06 specialist review and all scholarly, educational, editorial, language, safeguarding, accessibility and publication gates remain open. No scholarly approval or publication status may be claimed for any part of this course from the existence of the drafts or planning documents alone.
+Current production state of this course as of 22 December 2026: **7/17 Urdu-first working drafts prepared** (Chapters 01–07); Chapters 08–17 are authorised for sequential drafting. The course has 7 preliminary source registers, 7 instructor answer keys and 8 educational SVG visuals. Chapter 06 and Chapter 07 visuals remain deferred under their respective research dossiers pending specialist decisions. The two-volume placement and parts grouping remain provisional pending D-03/D-04. D-06 specialist review and all scholarly, educational, editorial, language, safeguarding, accessibility and publication gates remain open. No scholarly approval or publication status may be claimed for any part of this course from the existence of the drafts or planning documents alone.
 
 ---
 
