@@ -40,6 +40,10 @@ The practical task is to draft a personal AI-use disclosure policy for study and
 - No personal prompts, accounts, private drafts or family circumstances need to be disclosed in class.
 - No Qur'anic Arabic/translation, Hadith wording/number/grading or classical quotation is included; religious leads remain UNVERIFIED.
 
+## Age and safeguarding coverage
+
+The learner manuscript now distinguishes 11–13, 14–17 and 18–25 learners. The activities remain non-disclosive: no personal prompts, account history, private drafts or family circumstances are required.
+
 ## Production and review state
 
 Both original non-depictive SVGs include titles, descriptions and Urdu labels. Structural XML/SVG validation is required at commit; it does not replace rendering, RTL shaping, accessibility review or human approval.
