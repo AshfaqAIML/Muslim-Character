@@ -1,3 +1,16 @@
+## 22 December 2026 — D04 Chapter 05 initial Urdu-first working package
+
+- Added the approximately 36,321-character, 481-line Urdu-primary learner manuscript for **Chapter 05 — The Problem of Evil and Suffering**.
+- Added a separate preliminary instructor answer key, chapter-specific preliminary source register, package README and pending-work/safeguarding checklist.
+- Added two original, non-depictive SVG working visuals: Response Layers Diagram and Pastoral Presence Guide.
+- Distinguished the logical/incompatibility problem of evil from the evidential/probabilistic problem; separated defence from theodicy; presented the strongest critic's concern about severity, distribution and apparently pointless suffering; and explained the limits of free-will, natural-law, soul-making, trial, divine-wisdom and afterlife responses.
+- Added a practical listening and support sequence. The draft does not diagnose an individual's suffering as punishment, claim every hardship makes a person stronger, pressure a grieving person to accept an explanation, or use religious instruction as a substitute for medical, mental-health, legal, safeguarding or emergency care.
+- No Qur'anic Arabic, translation, Hadith wording/number or classical quotation is reproduced. SEP/IEP and government/health-service pastoral guidance locators and Qur'anic/classical research leads are recorded in the preliminary register; complete literature collation and qualified review remain pending.
+- Updated the Chapter 05 outline, consolidated course outline, Volume I chapter index and specification, D04 README and course architecture, central courses directory, course-status dashboard, central pending-work tracker and changelog.
+- Fetched all seven package files from GitHub main. Both SVGs passed basic XML, title and description structure checks; visual rendering, specialist review, local safeguarding/referral review, source verification and publication approval are not claimed.
+
+---
+
 ## 22 December 2026 — D04 Chapter 04 initial Urdu-first working package
 
 - Added the approximately 40,371-character, 494-line Urdu-primary learner manuscript for **Chapter 04 — The Origin and Order of the Universe**.
