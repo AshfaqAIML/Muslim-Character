@@ -69,11 +69,23 @@
 
 **Production state:** Initial Urdu-primary learner working draft and six supporting package files committed and read back from GitHub. Philosophical, qualified Aqeedah/Tafsir, pastoral, educational/safeguarding, Urdu/Arabic and visual rendering reviews remain open.
 
-## Chapters 06–09
+## Chapter 06 — Divine Mercy and Human Hardship
+
+- [Learner manuscript](CHAPTER-06-DIVINE-MERCY-AND-HUMAN-HARDSHIP.md)
+- [Instructor answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Hardship-benefits catalogue](visuals/CHAPTER-06-HARDSHIP-BENEFITS-CATALOGUE.svg)
+- [Hardship reflection journal](visuals/CHAPTER-06-HARDSHIP-REFLECTION-JOURNAL.svg)
+- [Package README](CHAPTER-06-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-06-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-06-OUTLINE.md)
+
+**Production state:** Initial Urdu-primary learner working draft and six supporting package files committed and read back from GitHub. Qualified Sunni Aqeedah/Tafsir and Hadith, philosophical, pastoral, educational/safeguarding, Urdu/Arabic and visual rendering reviews remain open.
+
+## Chapters 07–09
 
 | Chapter | Official title | Current state |
 |---:|---|---|
-| 06 | Divine Mercy and Human Hardship | Outline only |
 | 07 | The Purpose of Human Life | Outline only |
 | 08 | Prophethood and Revelation | Outline only |
 | 09 | The Qur'an and Historical Questions | Outline only |
