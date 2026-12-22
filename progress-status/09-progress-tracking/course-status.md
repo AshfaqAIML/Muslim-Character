@@ -2300,3 +2300,22 @@ The initial Urdu-first working packages for Chapters 01–17 are present. Chapte
 D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions; the two-volume placement and proposed grouping remain provisional. D-06 specialist review remains open. Scholarly, educational, doctrinal, editorial, Urdu/Arabic/English terminology, safeguarding, accessibility and publication gates remain separate and mandatory. **Zero approved manuscripts** is unchanged. No DOCX/PDF rendering or automated test-suite result is claimed.
 
 **D03 initial drafting pass: complete — 17/17 working drafts.** The course now moves to controlled source verification and human specialist review; this is not scholarly, educational, doctrinal or publication approval.
+
+### D04 — Chapter 10 production state — 22 December 2026
+
+| Measure | Current state |
+|---|---:|
+| Learner working drafts | 10 / 16 |
+| Remaining authorised drafts | 6 |
+| Preliminary source registers | 10 |
+| Instructor answer keys | 10 |
+| Educational SVG assets | 20 (Chapters 01–10) |
+| Volume I | Chapters 01–09 initial working packages |
+| Volume II | Chapter 10 initial working package; Chapters 11–16 outline-only |
+| Scholarly/educationally approved manuscripts | 0 |
+
+Chapter 10 — *Religious Diversity and Disagreement* — has an initial Urdu-primary learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG visuals. The manuscript includes a dated demographic snapshot from Pew Research Center reports published in 2025 and 2026 (with a 2020 data reference year), explains the limitations of broad religious-affiliation categories, distinguishes descriptive diversity from philosophical pluralism, and develops the Islamic frame around one message, many messengers, human transmission and Qur'anic locators 10:99 and 11:118.
+
+No Qur'anic Arabic or translated verse, Hadith wording or classical quotation is reproduced. Source leads remain UNVERIFIED or NEEDS-SCHOLAR-REVIEW. The two SVGs are working files; rendering, Urdu typography, contrast and accessibility inspection remain pending. Qualified Sunni Aqeedah/Tafsir, Islamic theology, philosophy of religion, demography, comparative-religion, educational, Urdu/Arabic, safeguarding, editorial and accessibility reviews remain open.
+
+D-03 (volume allocation), D-04 (parts grouping) and D-06 (specialist review) remain open. This is an initial working draft only; no scholarly approval or publication clearance is implied.
