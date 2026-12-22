@@ -1,3 +1,17 @@
+## D06 Chapter 06 — Climate Change and Collective Responsibility
+
+Initial Urdu-first seven-file working package committed on 22 December 2026. The learner manuscript, instructor answer key, preliminary source register, two original SVG visuals, chapter README and pending-work checklist are linked from the D06 Volume I chapter index. The manuscript distinguishes scientific assessments from local attribution and policy judgements; *fard kifayah* is not treated as an automatic ruling on every climate measure.
+
+- [ ] Complete exact Mushaf/translation collation and Hadith/classical-source verification; all religious leads remain UNVERIFIED.
+- [ ] Obtain qualified Sunni Hanafi/Ahl-e-Sunnat fiqh and Hadith review, particularly on *fard kifayah* and collective duties.
+- [ ] Obtain climate-science review and add any India/Jammu & Kashmir case study only from official local data.
+- [ ] Verify any numerical carbon-footprint calculation and emission factors.
+- [ ] Complete Urdu/Arabic, educational, safeguarding, accessibility, editorial and publication reviews.
+- [ ] Render both SVGs and final documents; inspect RTL shaping, clipping, contrast, screen-reader order and mobile behaviour.
+- [ ] Read back all seven chapter files and all updated indexes/status records from `main`.
+
+**D06 first-draft coverage after Chapter 06:** 6/15 learner manuscripts, 6/15 instructor keys, 6/15 preliminary source registers, 12 original SVG working visuals; 0 approved manuscripts.
+
 ## D06 Chapter 05 — Water, Land and Natural Resources
 
 Initial Urdu-first seven-file package committed on 22 December 2026. Detailed remaining work is recorded in the Chapter 05 pending-work checklist in the D06 course workspace.
