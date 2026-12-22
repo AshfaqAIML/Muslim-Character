@@ -2472,3 +2472,8 @@ Initial seven-file Urdu-first working package committed on 22 December 2026. Pen
 - Specialist review: Sunni Hanafi/Ahl-e-Sunnat scholarship, digital privacy/security, India/J&K law if legal details remain, educational/developmental, safeguarding, Urdu/Arabic, accessibility and editorial.
 - Production: render and inspect both SVGs and test RTL typography; maintain the fictional/optional learner activity and no-collection rule for passwords, OTPs, live locations, documents, private chats or sensitive family details.
 - Publication: all review gates remain OPEN; 0 D05 manuscripts approved.
+
+
+## Current D05 baseline — 22 December 2026
+
+After Chapter 06, D05 has 6/15 initial learner manuscripts, 6/15 instructor keys, 6/15 preliminary source registers and 12 original SVG working visuals. None is approved. Chapters 07–15 remain outline-only.
