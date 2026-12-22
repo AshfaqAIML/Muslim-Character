@@ -2096,7 +2096,7 @@ The package covers Tawheed as the centre, creation and the human trust, worship 
 
 ## D03 — Islamic Philosophy, Logic and Critical Thinking — Current production authority and status (21 December 2026)
 
-**Current state (22 December 2026):** **16/17 Urdu-first learner working drafts prepared.** All 17 chapters are authorised for sequential working-draft production under the project owner's course-wide decision recorded in the [D03 course README](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/README.md). This entry supersedes the older D03 Chapter 01–13 commissioning snapshots formerly recorded below this heading; those snapshots are removed from this current tracker because their "blocked" and 0/17 statements are no longer current.
+**Current state (22 December 2026):** **17/17 Urdu-first learner working drafts prepared.** All 17 chapters are authorised for sequential working-draft production under the project owner's course-wide decision recorded in the [D03 course README](../../courses/D03-ISLAMIC-PHILOSOPHY-LOGIC-AND-CRITICAL-THINKING/README.md). This entry supersedes the older D03 Chapter 01–13 commissioning snapshots formerly recorded below this heading; those snapshots are removed from this current tracker because their "blocked" and 0/17 statements are no longer current.
 
 ### Completed working-draft packages
 
@@ -2104,9 +2104,9 @@ The package covers Tawheed as the centre, creation and the human trust, worship 
 - **Chapter 02 — The Nature of Knowledge:** Urdu-first learner manuscript, preliminary instructor answer key, preliminary source register, two original educational SVGs and chapter package README committed. The draft remains unreviewed.
 - **Chapters 03–16:** Initial Urdu-first learner packages, instructor answer keys, preliminary source registers and chapter READMEs have been prepared in syllabus order. Visuals are present only where the controlling dossier/outline authorises them; Chapters 06–10 visuals remain deferred. All remain unreviewed working drafts.
 
-### Next chapter
+### Initial drafting pass complete
 
-**Chapter 17 — Modern Philosophy and Contemporary Muslim Thinkers.** Prepare the final D03 chapter package in syllabus order. Read its exact individual outline and full research dossier before drafting; preserve its boundaries and source, theological and review cautions.
+**Chapter 17 — Modern Philosophy and Contemporary Muslim Thinkers** is now prepared as the final D03 working package. No D03 learner chapter remains to be drafted in the initial syllabus pass. The next work is source collation, specialist review, educational/editorial review, and resolution of the course-wide governance gates—not an uncommissioned new chapter.
 
 ### Course-wide authority and gates
 
@@ -2120,14 +2120,14 @@ The package covers Tawheed as the centre, creation and the human trust, worship 
 
 ### Research dossier inventory
 
-Pre-drafting research and review dossiers are present for Chapters 01–16. Chapter 17 remains authorised for drafting; its research preparation may be completed in the normal sequence. The existence or absence of a dossier does not override the course-wide drafting authorisation or remove chapter-specific accuracy requirements.
+Pre-drafting research and review dossiers are present for Chapters 01–17. All 17 chapters have an initial working-draft package; the research dossiers remain planning documents and do not imply source verification or scholarly approval. The existence or absence of a dossier does not override the course-wide drafting authorisation or remove chapter-specific accuracy requirements.
 
 ### Known editorial issues
 
 - Chapter 02's controlling outline duplicates Topic 02 as Topic 03. The learner manuscript treats the repeated material once and flags the unresolved curriculum-owner/editorial decision. No replacement topic has been invented.
 - Any additional outline duplication or ambiguity found during later chapter work must be logged and handled without silently changing the approved chapter purpose, title or scope.
 
-**Current production status:** Chapter 16 working package committed; **16/17** learner working drafts. Next: Chapter 17. No scholarly, educational, doctrinal or publication approval is implied.
+**Current production status:** Chapter 17 working package committed; **17/17** learner working drafts. Initial D03 drafting pass complete. No scholarly, educational, doctrinal or publication approval is implied.
 
 
 ---
@@ -2194,3 +2194,16 @@ Committed package under the proposed Volume II workspace:
 **Outstanding:** collate selected editions of *Hujjat Allah al-Baligha*, *Al-Insaf*, *Iqd al-jid*, *Al-Musawwa*/*Al-Musaffa* and selected Sufi/social writings; verify the four-school discussion and irtifaqat stages against primary texts; review the tariqah/Shariah discussion and successor network with qualified specialists; complete Urdu/Arabic, educational, editorial, safeguarding, visual/accessibility and publication review. D-03, D-04 and D-06 remain open; Volume II placement is provisional.
 
 **Next authorised chapter:** D03 Chapter 17 — *Modern Philosophy and Contemporary Muslim Thinkers*.
+
+
+---
+
+## D03 — Chapter 17 initial Urdu-first working package — 22 December 2026
+
+**Modern Philosophy and Contemporary Muslim Thinkers — فلسفۂ جدید اور معاصر مسلم مفکرین** has an initial six-file working package committed on \`main\`: learner manuscript, separate instructor answer key, preliminary source register, package README and two original non-depictive SVG working visuals. The pre-drafting research dossier is also committed. All 40 source leads remain UNVERIFIED. No Qur'anic or Hadith wording is quoted. The visuals are working drafts and require historical, terminology, Urdu/RTL and accessibility review.
+
+**Progress:** D03 learner working drafts 17/17; no remaining initial drafts. Preliminary source registers 17; instructor answer keys 17; educational SVG assets 22 (Chapters 02–05 and 11–17). Approved manuscripts 0.
+
+**Outstanding review work:** collate the selected editions/translations of Descartes, Kant, Nietzsche, Wittgenstein and the selected Muslim thinkers; verify the modern philosophy map's historical relationships; verify all 40 source-register entries; obtain qualified philosophy and contemporary Islamic-thought review; complete Urdu/English terminology, educational, editorial, safeguarding, accessibility and production review. D-03, D-04 and D-06 remain open; Volume II placement is provisional.
+
+**Next D03 phase:** evidence-based source collation and specialist review across all 17 draft packages. No additional chapter is authorised by this status update.
