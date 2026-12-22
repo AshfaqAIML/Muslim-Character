@@ -1,3 +1,21 @@
+### D05 — Chapter 09 initial Urdu-first working package — 22 December 2026
+
+**Gaming, Entertainment and Responsible Use (گیمنگ، تفریح اور ذمہ دارانہ استعمال)** now has an initial seven-file Urdu-first package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG working visuals, package README and pending-work checklist.
+
+The manuscript follows the controlling outline's exact three-topic structure: gaming's possible benefits and risks (skill, social play, strategy, joy; time, rage, content, spending; age-rating checks); in-game ethics (a balanced account of debated virtual-violence evidence, loot boxes and chance mechanics as gambling-related concerns, and adab in avatar/online conduct); and the entertainment diet (scheduled play rather than automatic default, alternative lawful/beneficial entertainment, and appropriate family play). The practical activity is a private gaming/entertainment charter covering time, content, spend and conduct/privacy boundaries.
+
+Research qualifications are preserved. WHO's ICD-11 gaming-disorder criteria are not a classroom diagnostic tool. Evidence on violent games and aggression is described as debated, with APA task-force conclusions and later critical meta-analyses represented as separate perspectives; no claim is made that gaming causes real-world crime. The 4 December 2026 UK loot-box protection report and 2025 skins-gambling evidence review are jurisdiction-labelled and not presented as India-wide prevalence or Indian law. ESRB/IARC examples are treated as rating literacy rather than universal ratings.
+
+The manuscript contains no Qur'anic Arabic/translation, Hadith wording/number/grading or classical quotation. Course-level Qur'anic/Hadith anchors remain UNVERIFIED. Loot boxes, paid random rewards, gacha, skins wagering, qimar/maysir, gharar and virtual-asset transactions remain questions for qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review; no general game/feature fatwa is issued.
+
+No learner is asked to disclose real account details, passwords, spending histories, private family disputes or distress. Teachers must not diagnose gaming disorder. Chapter 04 retains the detailed attention/time treatment; Chapter 07 retains cyberbullying response; Chapter 08 retains online relationship treatment; safeguarding and reporting follow the central institutional policy.
+
+Both SVGs received structural XML checks only. Browser rendering, Urdu RTL shaping, accessibility, clinical/developmental, educational, scholarly, safeguarding, editorial and publication reviews remain OPEN. No approval or publication clearance is claimed.
+
+**D05 first-draft state after Chapter 09: 9/15 learner manuscripts, 9/15 instructor keys, 9/15 preliminary source registers and 18 original SVG working visuals; 0 approved manuscripts.**
+
+---
+
 ### D05 — Chapter 08 initial Urdu-first working package — 22 December 2026
 
 **Online Friendships and Relationships (آن لائن دوستیاں اور تعلقات)** now has an initial seven-file Urdu-first package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original bilingual SVG working visuals, package README and pending-work checklist.
