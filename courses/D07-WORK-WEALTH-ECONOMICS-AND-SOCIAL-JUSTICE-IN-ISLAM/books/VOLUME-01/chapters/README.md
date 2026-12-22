@@ -2,7 +2,7 @@
 ## Halal Livelihood: Islamic Economics, Financial Responsibility and Social Justice
 
 **Volume:** I of I · **Planned chapters:** 14  
-**Current production state:** Chapters 01–02 have initial Urdu-first seven-file working packages; Chapters 03–14 remain outline-only.  
+**Current production state:** Chapters 01–03 have initial Urdu-first seven-file working packages; Chapters 04–14 remain outline-only.  
 **Approval state:** No D07 manuscript has been approved.
 
 ## Chapter status
@@ -11,7 +11,7 @@
 |---:|---|---|---|---|---:|---|
 | 01 | Wealth and Ownership in Islam | [Learner manuscript](CHAPTER-01-WEALTH-AND-OWNERSHIP-IN-ISLAM.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 02 | The Ethics of Earning | [Learner manuscript](CHAPTER-02-THE-ETHICS-OF-EARNING.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 03 | Halal Livelihood and Work | [Outline](../chapter-outlines/CHAPTER-03-OUTLINE.md) | — | — | 0 | Outline only |
+| 03 | Halal Livelihood and Work | [Learner manuscript](CHAPTER-03-HALAL-LIVELIHOOD-AND-WORK.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 04 | Trade, Contracts and Trust | [Outline](../chapter-outlines/CHAPTER-04-OUTLINE.md) | — | — | 0 | Outline only |
 | 05 | Riba and Its Jurisprudential Understanding | [Outline](../chapter-outlines/CHAPTER-05-OUTLINE.md) | — | — | 0 | Outline only |
 | 06 | Debt, Loans and Repayment | [Outline](../chapter-outlines/CHAPTER-06-OUTLINE.md) | — | — | 0 | Outline only |
@@ -23,6 +23,16 @@
 | 12 | Modern Banking and Financial Products | [Outline](../chapter-outlines/CHAPTER-12-OUTLINE.md) | — | — | 0 | Outline only |
 | 13 | Entrepreneurship and Economic Contribution | [Outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | 0 | Outline only |
 | 14 | Poverty, Inequality and Social Justice | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
+
+## Chapter 03 package
+
+- [Package README](CHAPTER-03-README.md)
+- [Pending work](pending-work/CHAPTER-03-PENDING-WORK.md)
+- [Work dignity gallery](visuals/CHAPTER-03-WORK-DIGNITY-GALLERY.svg)
+- [Career values map](visuals/CHAPTER-03-CAREER-VALUES-MAP.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-03-OUTLINE.md)
+
+The chapter addresses the dignity of work, community-serving careers, essential services, responsible responses to harmful work and ihsan in professional practice. It recognises unemployment and unpaid care work without stigma. The ambiguous outline phrase about a finishing-school hadith is flagged for clarification; no exact religious wording is quoted. All sources and specialist reviews remain open.
 
 ## Chapter 02 package
 
@@ -46,4 +56,4 @@ The chapter introduces wealth as both a divine bounty and a test; studies the Qu
 
 The chapter deliberately does not calculate individual Zakat, determine a tax or inheritance liability, advise on investments, resolve a property dispute or give a financial/legal fatwa. Exact Qur'anic text, selected translation and classical Hanafi citations remain unverified; no Qur'anic or Hadith wording is quoted. Qualified Barelvi Hanafi/Ahl-e-Sunnat and Islamic commercial jurisprudence review remains open.
 
-**D07 first-draft baseline after Chapter 02:** 2/14 learner manuscripts, 2/14 instructor keys, 2/14 preliminary source registers, 4 original SVG working visuals; 0 approved manuscripts.
+**D07 first-draft baseline after Chapter 03:** 3/14 learner manuscripts, 3/14 instructor keys, 3/14 preliminary source registers, 6 original SVG working visuals; 0 approved manuscripts.
