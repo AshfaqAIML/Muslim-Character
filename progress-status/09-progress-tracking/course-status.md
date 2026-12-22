@@ -1,4 +1,20 @@
-### D06 — Chapter 04 initial Urdu-first working package — 22 December 2026
+### D06 — Chapter 05 initial Urdu-first working package — 22 December 2026
+
+**Water, Land and Natural Resources (پانی، زمین اور قدرتی وسائل)** now has an initial seven-file package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, package README and pending-work checklist.
+
+The manuscript follows the controlling three-topic outline: (1) water's public/shared-right dimension in fiqh, land and commons, minerals and energy as public-interest questions; (2) the harm-removal principle, pollution, rights of neighbours and affected communities, and the relevant water-conservation narration; and (3) shared neighbourhood spaces, water/energy conservation and responsible policy engagement. The practical application is the resource-justice checklist for home and mosque.
+
+The chapter deliberately distinguishes public/shared benefit from unrestricted access or blanket ownership. Sunan Abi Dawud 3477 is recorded with the Al-Albani grading shown by Sunnah.com, while exact printed-edition verification and Hanafi interpretation remain open. The no-harm report is handled through multiple source routes; the weak display for Ibn Majah 2340 is distinguished from other scholars' assessments reported in a Hanafi HadithAnswers response. The Ottoman Hanafi Majalla is a historical legal-code lead, not current Indian law. All Qur'anic, Hadith and classical entries remain UNVERIFIED.
+
+The India section records the Water Act 1974, its 2024 amendment, the Environment (Protection) Act 1986, the Forest Rights Act 2006 and National Water Policy 2012 with date, jurisdiction and eligibility caveats. The Forest Rights Act is not generalised to all residents or all common lands. The manuscript distinguishes fiqh analysis, scientific evidence and statutory law, and does not determine any local title or pollution dispute.
+
+Both SVGs contain title/description metadata; structural XML checks are pending the final read-back. Browser rendering, Urdu RTL shaping, screen-reader, contrast and mobile checks remain open. Qualified Sunni Hanafi/Ahl-e-Sunnat fiqh and Hadith review, Indian environmental-law, environmental-science, educational, safety, Urdu/Arabic, accessibility, editorial and publication reviews remain OPEN. No approval or publication clearance is claimed.
+
+**D06 first-draft baseline after Chapter 05:** 5/15 learner manuscripts, 5/15 instructor keys, 5/15 preliminary source registers, 10 original SVG working visuals; 0 approved manuscripts.
+
+---
+
+### D06 — Chapter 05 initial Urdu-first working package — 22 December 2026
 
 **Environmental Responsibility (ماحولیاتی ذمہ داری)** now has an initial seven-file package committed on `main`: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, package README and pending-work checklist.
 
