@@ -2319,3 +2319,22 @@ Chapter 10 — *Religious Diversity and Disagreement* — has an initial Urdu-pr
 No Qur'anic Arabic or translated verse, Hadith wording or classical quotation is reproduced. Source leads remain UNVERIFIED or NEEDS-SCHOLAR-REVIEW. The two SVGs are working files; rendering, Urdu typography, contrast and accessibility inspection remain pending. Qualified Sunni Aqeedah/Tafsir, Islamic theology, philosophy of religion, demography, comparative-religion, educational, Urdu/Arabic, safeguarding, editorial and accessibility reviews remain open.
 
 D-03 (volume allocation), D-04 (parts grouping) and D-06 (specialist review) remain open. This is an initial working draft only; no scholarly approval or publication clearance is implied.
+
+### D04 — Chapter 11 production state — 22 December 2026
+
+| Measure | Current state |
+|---|---:|
+| Learner working drafts | 11 / 16 |
+| Remaining authorised drafts | 5 |
+| Preliminary source registers | 11 |
+| Instructor answer keys | 11 |
+| Educational SVG assets | 22 (Chapters 01–11) |
+| Volume I | Chapters 01–09 initial working packages |
+| Volume II | Chapters 10–11 initial working packages; Chapters 12–16 outline-only |
+| Scholarly/educationally approved manuscripts | 0 |
+
+Chapter 11 — *Atheism and Philosophical Naturalism* — has an initial Urdu-first learner manuscript of approximately 7,800 words, a separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG visuals. It covers definitions of atheism/agnosticism/naturalism, evidentialist arguments, the problem of evil with a Chapter 05 cross-reference, Hume/Mackie/Rowe/Draper/Oppy, consciousness, the argument from reason and the evolutionary argument against naturalism, moral naturalism and realism, cosmological/fine-tuning debates, respectful engagement, testimony and the required interview-or-study activity.
+
+No Qur'anic Arabic, translated verse or Hadith wording is quoted. The academic and classical source leads remain UNVERIFIED pending complete collation. The SVGs passed structural checks for XML, title and description elements; visual rendering, Urdu typography, contrast and accessibility inspection remain pending. Specialist philosophy-of-religion, consciousness, evolutionary-epistemology, metaethics, cosmology/physics, Sunni Aqeedah/Kalam, educational, Urdu/English terminology, safeguarding, editorial and accessibility reviews remain open.
+
+D-03 (volume allocation), D-04 (parts grouping) and D-06 (specialist review) remain open. This is an initial working draft only; no scholarly approval or publication clearance is implied.
