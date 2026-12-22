@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial first-draft production underway.** Chapter 10 has an initial Urdu-primary learner manuscript, separate instructor key, preliminary source register, two SVG working visuals, package README and pending-work checklist. Chapters 11–16 remain outline-only. No manuscript in this volume has received scholarly, educational, safeguarding, editorial or publication approval.
 
 ## Book Identity
 
@@ -12,6 +12,18 @@
 - **Volume:** II of 2 — Modern Philosophies, Ideologies and Religious Discussion
 - **Planned chapters:** 7 (chapters 10–16 of the course outline)
 - **Primary language:** Urdu (Arabic for revealed texts; English supplementary)
+
+## Current drafting status
+
+- Initial chapter packages: **1/7** (Chapter 10).
+- Learner working manuscripts: 1/7.
+- Instructor answer keys: 1/7.
+- Preliminary source registers: 1/7.
+- Original SVG working visuals: 2.
+- Chapters 11–16 remain outline-only.
+- Approved manuscripts: 0/7.
+
+See the [Volume II chapter index](chapters/README.md) for the package and production state.
 
 ## Purpose and Scope
 
@@ -35,6 +47,12 @@ Identify philosophical assumptions behind common objections; formulate reasoned 
 ## Proposed Table of Contents
 
 1. [Religious Diversity and Disagreement.](chapter-outlines/CHAPTER-10-OUTLINE.md)
+   - [Learner working draft](chapters/CHAPTER-10-RELIGIOUS-DIVERSITY-AND-DISAGREEMENT.md)
+   - [Instructor answer key](chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+   - [Preliminary source register](chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+   - [Chapter visual resources and package links](chapters/README.md)
+   - [Package README](chapters/CHAPTER-10-README.md)
+   - [Pending-work checklist](chapters/pending-work/CHAPTER-10-PENDING-WORK.md)
 2. [Atheism and Philosophical Naturalism.](chapter-outlines/CHAPTER-11-OUTLINE.md)
 3. [Secularism and Its Different Meanings.](chapter-outlines/CHAPTER-12-OUTLINE.md)
 4. [Freedom, Morality and Human Responsibility.](chapter-outlines/CHAPTER-13-OUTLINE.md)
