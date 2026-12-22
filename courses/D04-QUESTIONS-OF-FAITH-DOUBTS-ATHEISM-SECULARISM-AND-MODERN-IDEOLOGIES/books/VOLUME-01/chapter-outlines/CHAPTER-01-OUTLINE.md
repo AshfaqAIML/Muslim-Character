@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 1
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial learner working draft and package created — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-primary learner working draft and supporting package created on 22 December 2026; all materials remain unreviewed.** This file remains the controlling Chapter 01 outline. The learner draft provisionally resolves the duplicated Topic 03 with “Formulating a question clearly”; the curriculum owner will confirm or revise this during whole-course review. No scholarly or publication approval is implied.
 
 ## Chapter Purpose
 
@@ -95,8 +95,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial working draft created; read-back verification recorded in the Chapter 01 package README
+- Source collation: Not complete; source register preliminary and entries UNVERIFIED
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
