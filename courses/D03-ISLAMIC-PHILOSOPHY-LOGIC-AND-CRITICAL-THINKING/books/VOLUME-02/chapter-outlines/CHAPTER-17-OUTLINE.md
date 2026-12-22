@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 17
 - **Target Learner:** 17+
-- **Chapter Status:** Authorised for Working Draft — Not Yet Started
+- **Chapter Status:** Initial Working Draft Prepared — Unreviewed
 
-**Status: Working draft authorised; learner manuscript not yet created for this chapter.** The project owner's D03 course-wide authorisation permits sequential working-draft preparation for Chapters 01–17. This individual outline remains a planning document and has not been reviewed or approved by qualified scholars; religious quotations remain research locators until exact wording, edition, translation and context are verified.
+**Status: Initial working draft and supporting package prepared; not scholarly approved or publication-ready.** The project owner's D03 course-wide authorisation permits sequential working-draft preparation for Chapters 01–17. This individual outline remains the controlling planning document and has not been reviewed or approved by qualified scholars; religious quotations remain research locators until exact wording, edition, translation and context are verified.
 
 ## Chapter Purpose
 
@@ -89,9 +89,9 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
+- Full manuscript: Initial Urdu-first working draft prepared; unreviewed
+- Source collation: Preliminary register prepared; all 40 entries UNVERIFIED
+- Scholarly review: Not started; qualified review required
 - Educational review: Not started
 - Editorial review: Not started
 - Publication: Not started
@@ -102,3 +102,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Production record — 22 December 2026
+
+The learner manuscript, separate instructor answer key, preliminary source register (40 UNVERIFIED leads), package README and two requested non-depictive SVG working visuals have been committed in the proposed Volume II workspace. No Qur'anic or Hadith wording is quoted. The package remains an initial working draft only; D-03, D-04, D-06 and all separate scholarly, educational, language, safeguarding, accessibility and publication gates remain open.
