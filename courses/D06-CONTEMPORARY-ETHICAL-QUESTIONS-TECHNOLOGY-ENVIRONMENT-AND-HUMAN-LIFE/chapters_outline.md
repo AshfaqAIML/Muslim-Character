@@ -56,7 +56,7 @@
 | Prerequisites | A03, D01 and D02 |
 | Primary discipline | Contemporary ethics and applied Fiqh |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Chapters 01–09 initial Urdu-first working packages committed; Chapters 10–15 outline-only; review pending |
+| Current production state | Chapters 01–10 initial Urdu-first working packages committed; Chapters 11–15 outline-only; review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -929,7 +929,16 @@ Why it belongs here: the chapter carries its part's purpose — environmental re
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — Environment and Society (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working package committed — review pending (22 December 2026).
+
+**Production package**
+
+- Learner manuscript: `books/VOLUME-01/chapters/CHAPTER-10-GENETICS-AND-EMERGING-BIOTECHNOLOGY.md`
+- Instructor answer key: `books/VOLUME-01/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md`
+- Preliminary source register: `books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md`
+- Package README and pending work: `books/VOLUME-01/chapters/CHAPTER-10-README.md`, `books/VOLUME-01/chapters/pending-work/CHAPTER-10-PENDING-WORK.md`
+- Two SVG working visuals: `books/VOLUME-01/chapters/visuals/CHAPTER-10-GENETICS-ETHICS-MAP.svg` and `books/VOLUME-01/chapters/visuals/CHAPTER-10-POSITION-PAPER-GUIDE.svg`
+- Status: initial working draft only; clinical genetics, Indian legal/data protection, Hanafi/Barelvi Hanafi, Urdu/Arabic, educational/disability inclusion, safeguarding, accessibility and publication reviews remain open.
 
 **Educational purpose**
 
@@ -1599,6 +1608,6 @@ Current production state of this course (22 December 2026): Chapters 01–08 hav
 
 ---
 
-**Production note — 22 December 2026:** Chapters 01–09 initial working packages committed; Chapters 10–15 outline-only. This status note does not alter the controlling chapter titles or approve the proposed volume/parts decisions.
+**Production note — 22 December 2026:** Chapters 01–10 initial working packages committed; Chapters 11–15 outline-only. This status note does not alter the controlling chapter titles or approve the proposed volume/parts decisions.
 
 **End of D06 Consolidated Chapters Outline — Version 1.0 (19 December 2026; production note added 22 December 2026).**
