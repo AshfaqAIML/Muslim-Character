@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1600" viewBox="0 0 1500 1600" role="img" aria-labelledby="title desc">
+<title id="title">اپنا مقصدی بیان — رہنما خاکہ</title>
+<desc id="desc">Urdu purpose-statement worksheet. Five connected steps: core direction, knowing and learning, service and trust, ethical values, and one realistic action for the coming week. A final review checks time, rights, health, practical evidence and flexibility. The activity is private and optional; a fictional example is allowed and spiritual worth is not graded.</desc>
+<rect width="1500" height="1600" fill="#F4F3EE"/>
+<rect x="42" y="42" width="1416" height="1516" rx="32" fill="#FFFFFF" stroke="#D7D5CE" stroke-width="3"/>
+<rect x="42" y="42" width="1416" height="18" rx="9" fill="#496352"/>
+<text x="750" y="130" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="60" font-weight="700" fill="#314D3B">اپنا مقصدی بیان</text>
+<text x="750" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" letter-spacing="2" fill="#78857B">A FLEXIBLE PERSONAL PURPOSE STATEMENT · PRIVATE &amp; OPTIONAL</text>
+<rect x="115" y="235" width="1270" height="120" rx="22" fill="#EEF2EE" stroke="#CCD8CE" stroke-width="2"/>
+<text x="1310" y="285" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="30" font-weight="700" fill="#3C5945">یہ فارمولا نہیں، سوچنے کا رہنما خاکہ ہے</text>
+<text x="1310" y="326" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22" fill="#607263">آپ اسے اپنے حالات کے مطابق بدل سکتے ہیں؛ ذاتی تفصیل استاد کو دینا لازم نہیں۔</text>
+
+<g>
+<rect x="115" y="415" width="1270" height="150" rx="22" fill="#EAF0EB" stroke="#C7D6CA" stroke-width="2"/>
+<circle cx="1300" cy="460" r="25" fill="#4A6A53"/>
+<text x="1250" y="471" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="32" font-weight="700" fill="#385541">۱ — بنیادی رخ</text>
+<text x="1300" y="520" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="24" fill="#5D7060">میں اپنی زندگی کو کس بنیادی مقصد اور بندگی کی سمت میں منظم کرنا چاہتا/چاہتی ہوں؟</text>
+</g>
+<path d="M750 565 L750 605" stroke="#B6C5B9" stroke-width="5" stroke-linecap="round"/>
+<g>
+<rect x="115" y="605" width="1270" height="150" rx="22" fill="#EEF1F4" stroke="#D0D8E0" stroke-width="2"/>
+<circle cx="1300" cy="650" r="25" fill="#657789"/>
+<text x="1250" y="661" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="32" font-weight="700" fill="#43586B">۲ — معرفت اور علم</text>
+<text x="1300" y="710" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="24" fill="#657486">میں کیا سیکھوں گا/گی؟ اپنے علم کو کس درست مقصد کے لیے استعمال کروں گا/گی؟</text>
+</g>
+<path d="M750 755 L750 795" stroke="#B6C5B9" stroke-width="5" stroke-linecap="round"/>
+<g>
+<rect x="115" y="795" width="1270" height="150" rx="22" fill="#F3F0E8" stroke="#DED6C7" stroke-width="2"/>
+<circle cx="1300" cy="840" r="25" fill="#8A7959"/>
+<text x="1250" y="851" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="32" font-weight="700" fill="#68583B">۳ — خدمت اور امانت</text>
+<text x="1300" y="900" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="24" fill="#7C6D52">میرے کن حقوق، تعلقات، صلاحیتوں یا ذمہ داریوں میں بہتری ضروری ہے؟</text>
+</g>
+<path d="M750 945 L750 985" stroke="#B6C5B9" stroke-width="5" stroke-linecap="round"/>
+<g>
+<rect x="115" y="985" width="1270" height="150" rx="22" fill="#F1EEF4" stroke="#D9D4E0" stroke-width="2"/>
+<circle cx="1300" cy="1030" r="25" fill="#766F8A"/>
+<text x="1250" y="1041" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="32" font-weight="700" fill="#5C5570">۴ — اخلاقی معیار</text>
+<text x="1300" y="1090" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="24" fill="#716A82">کون سی اقدار میرے فیصلوں کی رہنمائی کریں گی؟ دیانت، عدل، رحم یا امانت؟</text>
+</g>
+<path d="M750 1135 L750 1175" stroke="#B6C5B9" stroke-width="5" stroke-linecap="round"/>
+<g>
+<rect x="115" y="1175" width="1270" height="150" rx="22" fill="#EAF0EB" stroke="#C7D6CA" stroke-width="2"/>
+<circle cx="1300" cy="1220" r="25" fill="#4A6A53"/>
+<text x="1250" y="1231" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="32" font-weight="700" fill="#385541">۵ — اس ہفتے کا قدم</text>
+<text x="1300" y="1280" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="24" fill="#5D7060">ایک چھوٹا، واضح اور حقیقت پسندانہ کام کیا ہوگا؟ اس کا ثبوت کیا ہوگا؟</text>
+</g>
+
+<rect x="115" y="1370" width="1270" height="130" rx="22" fill="#F7EEE8" stroke="#E2D1C6" stroke-width="2"/>
+<text x="1310" y="1420" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="28" font-weight="700" fill="#795744">جائزے کی یاد دہانی</text>
+<text x="1310" y="1465" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22" fill="#8A6C5B">کیا میرا منصوبہ حقوق، صحت، آرام اور حالات کا لحاظ کرتا ہے؟ کیا میں ضرورت پر اس میں تبدیلی کرسکتا/سکتی ہوں؟</text>
+</svg>
