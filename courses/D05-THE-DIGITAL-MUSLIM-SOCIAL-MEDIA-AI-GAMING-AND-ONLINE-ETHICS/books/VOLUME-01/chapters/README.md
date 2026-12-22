@@ -108,6 +108,19 @@
 
 **Production state:** Initial Urdu-first seven-file working package committed. The manuscript covers mutual versus performed closeness, online-only friend safety, gender interaction boundaries, marriage-seeking through transparent and consensual support, parasocial relationships and real community. Parasocial engagement is not described as uniformly harmful. Religious sources remain UNVERIFIED; all human review and publication gates remain open.
 
+## Chapter 09 — Gaming, Entertainment and Responsible Use
+
+- [Learner manuscript](CHAPTER-09-GAMING-ENTERTAINMENT-AND-RESPONSIBLE-USE.md)
+- [Teacher answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Gaming ledger visual](visuals/CHAPTER-09-GAMING-LEDGER.svg)
+- [Entertainment charter template](visuals/CHAPTER-09-ENTERTAINMENT-CHARTER.svg)
+- [Package README](CHAPTER-09-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-09-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-09-OUTLINE.md)
+
+**Production state:** Initial Urdu-first seven-file working package committed. The chapter covers gaming's possible benefits and risks, local age-rating literacy, debated research on virtual violence, loot boxes/chance mechanics as gambling-related concerns, adab inside games and a private entertainment charter. No blanket game/feature fatwa or gaming-disorder diagnosis is made. Religious leads and all human review/publication gates remain open.
+
 ## Official chapter sequence
 
 1. Technology as a Human Tool — initial package committed; review pending.
@@ -118,7 +131,7 @@
 6. Privacy, Personal Data and Consent — outline only.
 7. Cyberbullying and Digital Harm — outline only.
 8. Online Friendships and Relationships — outline only.
-9. Gaming, Entertainment and Responsible Use — outline only.
+9. Gaming, Entertainment and Responsible Use — initial package committed; review pending.
 10. Artificial Intelligence and Human Responsibility — outline only.
 11. AI-Generated Content and Intellectual Honesty — outline only.
 12. Copyright, Plagiarism and Digital Ownership — outline only.
