@@ -32,7 +32,7 @@ The two outline key questions are addressed: how Islam explains religious divers
 - “Religiously unaffiliated” is not equated with “atheist.”
 - Descriptive diversity is distinguished from philosophical/theological pluralism.
 - Divine will, human responsibility, original revelation and historical transmission remain subject to qualified Sunni scholarly review.
-- All Qur'anic and scholarly source leads remain NEEDS-SCHOLAR-REVIEW or UNVERIFIED; academic web locators are not treated as printed-source collation.
+- All Qur'anic and scholarly source leads remain UNVERIFIED; academic web locators are not treated as printed-source collation.
 
 ## Review status
 
