@@ -818,3 +818,17 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Updated the individual Chapter 11 outline status, consolidated Chapter 11 section, Volume II specification and chapter index, D04 course README and architecture, root course directory, central course-status and pending-work trackers, architecture tracker and changelog.
 - D04 first-draft progress: **11/16 learner manuscripts, 11/16 instructor keys, 11/16 preliminary source registers and 22 original SVG assets**. Chapters 12–16 remain outline-only.
 - Philosophy of religion, Sunni Aqeedah/Kalam, consciousness, evolutionary epistemology, metaethics, cosmology/physics, educational, Urdu/English terminology, safeguarding, accessibility, editorial and publication reviews remain open. This is not scholarly approval or publication clearance.
+
+
+## 22 December 2026 — D04 Chapter 15 initial editorial package
+
+- Added the Urdu-primary learner manuscript for **D04 — Chapter 15: How to Discuss Difficult Questions Respectfully** (مشکل سوالات پر باادب گفتگو کیسے کریں), following the official outline and catalogue order.
+- Added a separate instructor answer key with suggested answers, facilitation guidance and an eight-dimension formative dialogue rubric.
+- Added a preliminary source register covering Qur'anic locator references, Islamic ethics of disagreement, philosophical argumentation, listening skills and online safeguarding. All entries remain **UNVERIFIED** pending full source collation and qualified review.
+- Added two original, non-depictive SVG working visuals: **Dialogue Method Flow** and **Conversation Pause and Exit Guide**.
+- The learner manuscript covers the broad Qur'anic discussion-method themes associated with 16:125 and 29:46 without reproducing unverified Arabic or translated text; it teaches patience, boundaries, steelmanning, clarifying questions, active/reflective listening, disagreement types, claim mapping, graceful concessions, a fictional dialogue, online privacy and safe exit/referral.
+- The role-play uses fictional, low-risk scenarios. It does not require disclosure of personal doubts or distress and must not grade religious sincerity, identity or acceptance of a conclusion.
+- No Hadith wording or unverified classical quotation is included. Qur'anic references remain locators only pending selected-mushaf, translation and tafsir verification.
+- Updated the individual Chapter 15 outline status, consolidated Chapter 15 section, Volume II chapter index and specification, D04 README and course architecture, root courses index, central course-status and pending-work trackers, architecture tracker and changelog.
+- D04 first-draft progress: **15/16 learner manuscripts, 15/16 instructor keys, 15/16 preliminary source registers and 30 original SVG working assets**. Chapter 16 is the sole remaining chapter package; all 16 detailed outlines are ready. Approved manuscripts: **0**.
+- Qualified Sunni Hanafi/Ahl-e-Sunnat Aqeedah/tafsir and Islamic ethics, argumentation/communication, educational, Urdu/Arabic, safeguarding, accessibility, editorial, owner and publication reviews remain open. The SVGs are working assets and still require visual rendering and accessibility inspection. This is not scholarly approval or publication clearance.
