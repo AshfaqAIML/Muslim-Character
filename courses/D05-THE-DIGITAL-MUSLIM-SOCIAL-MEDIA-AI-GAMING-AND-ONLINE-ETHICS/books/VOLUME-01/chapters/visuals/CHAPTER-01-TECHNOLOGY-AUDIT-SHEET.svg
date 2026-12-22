@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1050" viewBox="0 0 1400 1050" role="img" aria-labelledby="title desc">
+<title id="title">Technology audit worksheet</title>
+<desc id="desc">Printable Urdu-first worksheet for auditing one technology. It has spaces for the selected tool, purpose, benefits, possible harms, affected rights, a balanced decision, one practical change and a review date. It explicitly says not to include passwords or private account data.</desc>
+<rect width="1400" height="1050" fill="#f7f8fb"/>
+<text x="700" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#172b45">میری ٹیکنالوجی کا جائزہ</text>
+<text x="700" y="116" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#53657c">A practical audit — purpose, benefits, harms and one change</text>
+<g font-family="Arial,sans-serif">
+<rect x="80" y="155" width="1240" height="115" rx="16" fill="#e5effa" stroke="#4d78a4" stroke-width="2"/>
+<text x="1260" y="195" text-anchor="end" font-size="25" font-weight="700" fill="#172b45">منتخب ٹیکنالوجی اور میرا مقصد</text>
+<text x="1260" y="232" text-anchor="end" font-size="18" fill="#53657c">Which tool did I choose, and why do I use it?</text>
+<path d="M120 246 H1260" stroke="#9db0c5" stroke-width="2"/>
+<rect x="80" y="290" width="600" height="205" rx="16" fill="#e7f3eb" stroke="#4b8761" stroke-width="2"/>
+<text x="620" y="335" text-anchor="end" font-size="27" font-weight="700" fill="#204a33">حقیقی فائدے</text>
+<text x="620" y="371" text-anchor="end" font-size="18" fill="#53657c">What useful purpose does it serve?</text>
+<path d="M120 410 H620 M120 448 H620 M120 480 H620" stroke="#a6c1ae" stroke-width="2"/>
+<rect x="720" y="290" width="600" height="205" rx="16" fill="#fff0dc" stroke="#b77b32" stroke-width="2"/>
+<text x="1260" y="335" text-anchor="end" font-size="27" font-weight="700" fill="#704719">ممکنہ نقصانات</text>
+<text x="1260" y="371" text-anchor="end" font-size="18" fill="#53657c">What risks or costs should I consider?</text>
+<path d="M760 410 H1260 M760 448 H1260 M760 480 H1260" stroke="#d5b98f" stroke-width="2"/>
+<rect x="80" y="515" width="1240" height="125" rx="16" fill="#f0eafa" stroke="#8062a8" stroke-width="2"/>
+<text x="1260" y="558" text-anchor="end" font-size="25" font-weight="700" fill="#4e376e">حقوق، وقت اور دوسرے افراد پر اثر</text>
+<text x="1260" y="595" text-anchor="end" font-size="18" fill="#53657c">Does it affect privacy, consent, dignity, time or relationships?</text>
+<path d="M120 615 H1260" stroke="#b7a8c9" stroke-width="2"/>
+<rect x="80" y="660" width="1240" height="110" rx="16" fill="#e2f2f0" stroke="#39877f" stroke-width="2"/>
+<text x="1260" y="703" text-anchor="end" font-size="25" font-weight="700" fill="#225c56">میرا متوازن فیصلہ</text>
+<text x="1260" y="740" text-anchor="end" font-size="18" fill="#53657c">Keep, change, limit, verify or seek advice?</text>
+<path d="M120 748 H1260" stroke="#9bc3bd" stroke-width="2"/>
+<rect x="80" y="790" width="800" height="130" rx="16" fill="#e5effa" stroke="#4d78a4" stroke-width="2"/>
+<text x="820" y="835" text-anchor="end" font-size="25" font-weight="700" fill="#172b45">ایک چھوٹی قابلِ عمل تبدیلی</text>
+<text x="820" y="872" text-anchor="end" font-size="18" fill="#53657c">One practical change I will try</text>
+<path d="M120 900 H820" stroke="#9db0c5" stroke-width="2"/>
+<rect x="920" y="790" width="400" height="130" rx="16" fill="#e7f3eb" stroke="#4b8761" stroke-width="2"/>
+<text x="1260" y="835" text-anchor="end" font-size="25" font-weight="700" fill="#204a33">جائزے کی تاریخ</text>
+<text x="1260" y="872" text-anchor="end" font-size="18" fill="#53657c">When will I review the change?</text>
+<path d="M960 900 H1260" stroke="#a6c1ae" stroke-width="2"/>
+<rect x="80" y="945" width="1240" height="65" rx="14" fill="#172b45"/>
+<text x="700" y="985" text-anchor="middle" font-size="21" fill="#fff">پاس ورڈ، نجی پیغام، اکاؤنٹ کی تفصیل یا شناختی معلومات یہاں نہ لکھیں۔</text>
+</g>
+</svg>
