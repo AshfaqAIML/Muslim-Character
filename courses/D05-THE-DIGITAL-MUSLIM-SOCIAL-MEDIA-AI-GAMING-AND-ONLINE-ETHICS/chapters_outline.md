@@ -819,7 +819,7 @@ Why it belongs here: the chapter carries its part's purpose — navigate social 
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Digital Environments (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working package committed — source collation and all review gates pending.
 
 **Educational purpose**
 
@@ -887,9 +887,9 @@ Why it belongs here: the chapter carries its part's purpose — navigate social 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (2 original SVG working visuals committed for this chapter; browser rendering and accessibility review pending).
 - Cross-references to preserve: D06 (Technology ethics).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial Urdu-first learner manuscript, answer key, preliminary source register, two SVG visuals, package README and pending-work checklist committed; source collation and scholarly, clinical/developmental, educational, editorial, safeguarding, accessibility and publication gates remain OPEN.
 
 ---
 
