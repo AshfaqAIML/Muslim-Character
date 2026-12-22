@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920" role="img" aria-labelledby="title desc">
+  <title id="title">Secularism: three different senses</title>
+  <desc id="desc">An Urdu-first three-column comparison of institutional separation, social secularisation and ideological exclusion, with diagnostic questions and a reminder not to confuse them.</desc>
+  <rect width="1440" height="920" fill="#f6f7fb"/>
+  <text x="720" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#152238">سیکولرزم کے تین مختلف مفاہیم</text>
+  <text x="720" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#46566d">ایک لفظ — تین الگ سوالات</text>
+  <g transform="translate(70,180)">
+    <rect x="0" y="0" width="400" height="570" rx="24" fill="#ffffff" stroke="#2c6491" stroke-width="4"/>
+    <rect x="0" y="0" width="400" height="115" rx="24" fill="#dcecf8"/>
+    <text x="200" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#17486d">۱۔ ادارہ جاتی انتظام</text>
+    <text x="200" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#17486d">Institutional arrangement</text>
+    <text x="350" y="170" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="25" fill="#1f2e42">ریاست اور مذہبی اداروں کے</text>
+    <text x="350" y="208" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="25" fill="#1f2e42">اختیارات کیسے تقسیم ہیں؟</text>
+    <line x1="38" y1="250" x2="362" y2="250" stroke="#d4dce6" stroke-width="2"/>
+    <text x="350" y="305" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="22" fill="#2e4058">• علیحدگی</text>
+    <text x="350" y="348" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="22" fill="#2e4058">• غیر جانب داری</text>
+    <text x="350" y="391" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="22" fill="#2e4058">• سہولت / رعایت</text>
+    <text x="350" y="434" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="22" fill="#2e4058">• سرکاری مذہب</text>
+    <text x="350" y="477" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="22" fill="#2e4058">• اخراجی پابندیاں</text>
+    <rect x="26" y="505" width="348" height="42" rx="12" fill="#e9f3fa"/>
+    <text x="200" y="534" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#17486d">ریاستی اداروں کا سوال</text>
+  </g>
+  <g transform="translate(520,180)">
+    <rect x="0" y="0" width="400" height="570" rx="24" fill="#ffffff" stroke="#39785f" stroke-width="4"/>
+    <rect x="0" y="0" width="400" height="115" rx="24" fill="#dff1e7"/>
+    <text x="200" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#235a42">۲۔ سماجی عمل</text>
+    <text x="200" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#235a42">Secularisation</text>
+    <text x="350" y="170" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="25" fill="#1f2e42">معاشرے میں مذہب کا کردار</text>
+    <text x="350" y="208" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="25" fill="#1f2e42">وقت کے ساتھ کیسے بدل رہا ہے؟</text>
+    <line x1="38" y1="250" x2="362" y2="250" stroke="#d4dce6" stroke-width="2"/>
+    <text x="350" y="305" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="22" fill="#2e4058">• ادارہ جاتی تخصص</text>
+    <text x="350" y="348" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="22" fill="#2e4058">• عقیدے / عمل میں کمی</text>
+    <text x="350" y="391" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="22" fill="#2e4058">• نجی زندگی تک محدودیت</text>
+    <text x="350" y="434" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="22" fill="#2e4058">• ہر معاشرہ الگ</text>
+    <text x="350" y="477" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="22" fill="#2e4058">• تحقیق اور اعداد ضروری</text>
+    <rect x="26" y="505" width="348" height="42" rx="12" fill="#eaf5ee"/>
+    <text x="200" y="534" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#235a42">معاشرتی تبدیلی کا سوال</text>
+  </g>
+  <g transform="translate(970,180)">
+    <rect x="0" y="0" width="400" height="570" rx="24" fill="#ffffff" stroke="#94633b" stroke-width="4"/>
+    <rect x="0" y="0" width="400" height="115" rx="24" fill="#f5e9dc"/>
+    <text x="200" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#704524">۳۔ نظریاتی موقف</text>
+    <text x="200" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#704524">Ideological position</text>
+    <text x="350" y="170" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="25" fill="#1f2e42">کیا مذہب یا خدا کے ذکر کو</text>
+    <text x="350" y="208" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="25" fill="#1f2e42">عوامی زندگی سے خارج کرنا ہے؟</text>
+    <line x1="38" y1="250" x2="362" y2="250" stroke="#d4dce6" stroke-width="2"/>
+    <text x="350" y="305" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="22" fill="#2e4058">• عوامی دلائل کی حد</text>
+    <text x="350" y="348" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="22" fill="#2e4058">• شہریوں کی شرکت</text>
+    <text x="350" y="391" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="22" fill="#2e4058">• ضمیر اور مساوات</text>
+    <text x="350" y="434" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="22" fill="#2e4058">• جبر اور اخراج کا فرق</text>
+    <text x="350" y="477" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="22" fill="#2e4058">• دلائل اور نتائج کا جائزہ</text>
+    <rect x="26" y="505" width="348" height="42" rx="12" fill="#fbf1e8"/>
+    <text x="200" y="534" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#704524">عوامی زندگی کا سوال</text>
+  </g>
+  <rect x="125" y="790" width="1190" height="82" rx="20" fill="#172c46"/>
+  <text x="720" y="826" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">یاد رکھیں: پہلے مفہوم واضح کریں، پھر دلیل اور عملی اثرات کا جائزہ لیں۔</text>
+  <text x="720" y="856" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#d8e2ef">تینوں مفاہیم میں تعلق ہو سکتا ہے، مگر یہ ایک دوسرے کے مترادف نہیں۔</text>
+</svg>
