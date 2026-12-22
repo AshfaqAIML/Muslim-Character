@@ -1,3 +1,24 @@
+## D06 Chapter 13 — Public Health and Community Welfare
+
+Initial Urdu-first seven-file working package committed on 22 December 2026. The package links are in the D06 Volume I chapter index.
+
+- [ ] Verify Qur'an 2:195, 4:29, 5:32 and 17:70 in the selected printed Mushaf, adopted Urdu translation and tafsir; preserve the Children of Israel context for 5:32.
+- [ ] Collate Sahih al-Bukhari 5728, Sahih Muslim 2218a–d and Muslim 2586a–d from the selected printed editions; record exact chains, narrators, wording, numbering, translation and commentary.
+- [ ] Complete takhrij for the no-harm report (Ibn Majah 2340/2341 and supporting routes), preserving the grading differences recorded in the preliminary register.
+- [ ] Obtain qualified Barelvi Hanafi / Ahl-e-Sunnat review of ta'un, epidemic analogy, quarantine/isolation, vaccination, public authority, mosque measures and communal responsibility. No school-specific consensus is claimed.
+- [ ] Collate classical Hanafi passages and exact edition metadata only where a claim requires them; obtain specialist review of the IIFA 2021/2023 COVID-19 resolutions.
+- [ ] Obtain infectious-disease / public-health review of disease terminology, quarantine vs isolation, risk-based measures and community response.
+- [ ] Obtain vaccinology/immunology review of benefits, risks, contraindications, AEFI and causality; verify MoHFW AEFI 2024 guidance and current reporting channels.
+- [ ] Recheck WHO COVID-19 fact sheet dated 16 Dec 2026 against current MoHFW/NCDC/local advice; do not convert COVID-specific recommendations into universal rules.
+- [ ] Refresh the National Immunization Schedule beyond the 2024 Routine Immunization Manual and verify current vaccine products, age groups and local implementation.
+- [ ] Obtain Indian public-health legal review of Epidemic Diseases Act 1897 as amended in 2020, current rules/orders, local state/UT application and later cases.
+- [ ] Recheck NBTC voluntary blood donation guidance and NOTTO/THOTA procedures; ensure only licensed blood centres assess donor eligibility and no learner is pressured to donate.
+- [ ] Keep organ donation detail with D06 Chapter 09; keep patient rights/medical consent with Chapter 07 and daily online misinformation conduct with D05.
+- [ ] Complete Urdu/Arabic, medical, legal, educational, safeguarding, privacy, accessibility, SVG browser/mobile/print and publication reviews.
+- [ ] Read back all seven chapter files and every updated integration record from main.
+
+**D06 first-draft coverage after Chapter 13:** 13/15 learner manuscripts, 13/15 instructor keys, 13/15 preliminary source registers, 26 SVG working visuals; 0 approved manuscripts. All formal review gates remain OPEN.
+
 ## D06 Chapter 12 — Privacy, Surveillance and Consent
 
 Initial Urdu-first seven-file working package committed on 22 December 2026. The package links are in the D06 Volume I chapter index.
