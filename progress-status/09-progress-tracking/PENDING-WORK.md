@@ -1,3 +1,20 @@
+## D05 Chapter 13 — Misinformation, Deepfakes and Verification
+
+Initial seven-file Urdu-first working package committed 22 December 2026. Remaining checks are recorded in `courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-13-PENDING-WORK.md`.
+
+- Recheck the Gazette notification G.S.R. 120(E), dated 10 February 2026 and effective 20 February 2026, plus the current consolidated IT Rules, 2021; obtain Indian cyber-law review of SGI scope, exclusions and intermediary/SSMI obligations.
+- Recheck the latest MeitY FAQ, which is explanatory and may evolve; do not cite it as the legal instrument.
+- Preserve the PIB Fact Check Unit's Union Government-only remit; recheck current National Cyber Crime Reporting Portal processes and local safety pathways before publication.
+- Review SIFT's original article and attribution; validate lateral-reading and reverse-image/keyframe instructions on current tools.
+- Recheck NIST AI 100-4 and C2PA specifications/FAQs; retain limitations around provenance, missing metadata, false positives/negatives and content truth.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat review of Qur'an 49:6 and any selected Hadith/classical sources; all religious leads remain UNVERIFIED.
+- Preserve the five-message activity as public, fictional or anonymised non-sensitive only. No private chats, account details or peer accusations.
+- Never download, store, display, copy or forward non-consensual intimate imagery or child sexual abuse material; follow safeguarding and competent reporting channels.
+- Render both SVGs and inspect Urdu RTL shaping, clipping, contrast, screen-reader descriptions and mobile layout.
+- Complete media-literacy, technical, legal, scholarly, educational, safeguarding, language, accessibility, editorial and publication review.
+
+**Current D05 baseline after Chapter 13:** 13/15 learner manuscripts, 13/15 instructor keys, 13/15 preliminary source registers, 26 SVG working visuals; 0 approved manuscripts. Chapters 14–15 remain outline-only.
+
 ## D05 Chapter 12 — Copyright, Plagiarism and Digital Ownership
 
 Initial seven-file Urdu-first working package committed 22 December 2026. Remaining work is recorded in the chapter checklist at `courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-12-PENDING-WORK.md`.
