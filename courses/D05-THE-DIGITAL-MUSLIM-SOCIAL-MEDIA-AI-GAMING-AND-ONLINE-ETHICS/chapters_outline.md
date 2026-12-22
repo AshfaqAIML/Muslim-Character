@@ -56,7 +56,7 @@
 | Prerequisites | B01, B02 and B05 |
 | Primary discipline | Digital ethics and contemporary Fiqh |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | First-draft production underway — Chapters 01–07 initial packages committed; review pending |
+| Current production state | First-draft production underway — Chapters 01–08 initial packages committed; review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -736,7 +736,7 @@ Why it belongs here: the chapter carries its part's purpose — navigate social 
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Digital Environments (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first seven-file working package committed — source collation and all review gates pending.
 
 **Educational purpose**
 
@@ -804,9 +804,9 @@ Why it belongs here: the chapter carries its part's purpose — navigate social 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
-- Cross-references to preserve: D06 (Technology ethics).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Two original non-depicting SVG working visuals are committed for Chapter 08: a private friendship audit sheet and an online relationship boundaries card.
+- Cross-references to preserve: B05 Chapter 05 (friendship and peer pressure); D05 Chapter 06 (privacy and consent); Chapter 07 (cyberbullying); Chapter 09 (gaming); C05 Chapters 09 and 12 (digital risks and detailed safeguarding); D06 (broader technology ethics).
+- Current production state: initial learner manuscript and six supporting files committed; preliminary source register created with religious leads UNVERIFIED and contemporary locators identified for review; qualified Sunni Hanafi/Ahl-e-Sunnat, India/J&K legal if legal details are retained, digital-safety, child-safeguarding, psychology/media-literacy, educational, Urdu/Arabic, accessibility, editorial and publication gates remain OPEN.
 
 ---
 
