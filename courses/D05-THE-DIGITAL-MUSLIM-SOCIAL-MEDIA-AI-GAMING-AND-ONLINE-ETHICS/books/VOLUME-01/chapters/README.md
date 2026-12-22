@@ -2,7 +2,7 @@
 
 **The Digital Muslim: Faith, Identity, Privacy and Responsibility in the Technology Age**
 
-**Status:** First-draft production underway. Chapters 01–06 initial packages committed; Chapters 07–15 remain outline-only. No chapter is approved.
+**Status:** First-draft production underway. Chapters 01–07 initial packages committed; Chapters 08–15 remain outline-only. No chapter is approved.
 
 ## Chapter 01 — Technology as a Human Tool
 
@@ -81,6 +81,19 @@
 - [Controlling outline](../chapter-outlines/CHAPTER-06-OUTLINE.md)
 
 **Production state:** Initial Urdu-first working package committed. The chapter addresses privacy as dignity, personal data and profiling risks, children's data, app permissions, password hygiene, consent and a family data agreement. Religious leads remain UNVERIFIED; legal, scholarly, educational, safeguarding, language, accessibility and editorial reviews remain open.
+
+## Chapter 07 — Cyberbullying and Digital Harm
+
+- [Learner manuscript](CHAPTER-07-CYBERBULLYING-AND-DIGITAL-HARM.md)
+- [Teacher answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Four-step response card](visuals/CHAPTER-07-FOUR-STEP-RESPONSE-CARD.svg)
+- [Safe reporting pathways](visuals/CHAPTER-07-SAFE-REPORTING-PATHWAYS.svg)
+- [Package README](CHAPTER-07-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-07-PENDING-WORK.md)
+- [Controlling outline](../chapter-outlines/CHAPTER-07-OUTLINE.md)
+
+**Production state:** Initial Urdu-first working package committed. The manuscript covers bullying forms and impact, the target's four-step response, non-retaliation, bystander support, non-diagnostic warning signs, no-punish reporting and school/platform escalation. Sexual imagery involving children must never be copied or circulated. All review and publication gates remain open.
 
 ## Official chapter sequence
 
