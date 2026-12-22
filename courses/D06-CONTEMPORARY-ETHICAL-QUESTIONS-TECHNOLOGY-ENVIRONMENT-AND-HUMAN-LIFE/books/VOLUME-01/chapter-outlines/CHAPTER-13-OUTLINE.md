@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 13
 - **Target Learner:** 17+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first working package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-first working package committed — review pending (22 December 2026).** A learner manuscript, instructor answer key, preliminary source register, two SVG working visuals, package README and pending-work checklist now exist. Nothing on this page or in the package has been approved by qualified scholars; religious references remain subject to exact-source verification.
 
 ## Chapter Purpose
 
@@ -89,12 +89,20 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial Urdu-first working draft committed; review pending
+- Source collation: Preliminary source register created; exact source verification pending
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
 - Publication: Not started
+
+## Initial working package — 22 December 2026
+
+- Learner manuscript: ../chapters/CHAPTER-13-PUBLIC-HEALTH-AND-COMMUNITY-WELFARE.md
+- Instructor answer key: ../chapters/answer-keys/CHAPTER-13-ANSWER-KEY.md
+- Preliminary source register: ../chapters/source-registers/CHAPTER-13-SOURCE-REGISTER.md
+- Visuals: ../chapters/visuals/CHAPTER-13-PUBLIC-HEALTH-ETHICS-CARD.svg and ../chapters/visuals/CHAPTER-13-COMMUNITY-SERVICE-IDEAS.svg
+- Package README and pending work: ../chapters/CHAPTER-13-README.md and ../chapters/pending-work/CHAPTER-13-PENDING-WORK.md
 
 ## Editorial Notes
 
