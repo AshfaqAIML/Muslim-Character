@@ -235,7 +235,7 @@ These levels interact, but one does not automatically solve the others.
 ### 6.1 The Rahimiyya and the family of scholars
 
 The Rahimiyya madrasa in Delhi, founded and led by Shah Abd al-Rahim, shaped Waliullah's formation. His sons and descendants carried on the family's teaching and scholarly work. Major figures include:
-- **Shah Abd al-Aziz (1746–1824):** son and major successor in Delhi teaching; his writings and authority influenced later scholars.
+- **Shah Abd al-Aziz (1746–1823/24, dates vary by source):** son and major successor in Delhi teaching; his writings and authority influenced later scholars.
 - **Shah Rafi al-Din (1750–1818):** son, scholar and translator of the Qur'an into Urdu.
 - **Shah Abd al-Qadir (1753–1814):** son, scholar and translator of the Qur'an into Urdu.
 - **Shah Muhammad Ishaq (d. 1846):** grandson and Hadith scholar, associated with the later transmission of the family's scholarly network; verify chronology and migration details against reliable biography.
