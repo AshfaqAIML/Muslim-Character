@@ -51,7 +51,7 @@ The manuscript references THOTA 1994, its 2011 amendment, the 2014 Rules, NOTTO 
 
 ## Visual status
 
-Two original non-depictive SVG visuals are included with title and descriptive metadata. They are educational diagrams, not legal consent forms. Basic XML well-formedness and tag-structure checks are required at commit time; browser rendering, Urdu RTL shaping, font fallback, contrast, screen-reader order, clipping and mobile scaling remain pending.
+Two original non-depictive SVG visuals are included with title and descriptive metadata. They are educational diagrams, not legal consent forms. Basic opening/closing SVG tag-balance checks passed on GitHub read-back; this is not a full XML validation. Browser rendering, Urdu RTL shaping, font fallback, contrast, screen-reader order, clipping and mobile scaling remain pending.
 
 ## Production and review status
 
