@@ -1,3 +1,15 @@
+## 22 December 2026 — D04 draft-first production authorised
+
+- Withdrawn the former D04 requirement to obtain D-03 volume allocation, D-04 parts grouping and D-06 specialist review before beginning Chapter 01.
+- Authorised initial drafting of all 16 chapters in official order, using the proposed Volume I (01–09), Volume II (10–16) and two-part grouping as provisional working structures.
+- Deferred the curriculum-owner review of both completed volumes and all chapters, including D-03/D-04 decisions and outline corrections, until after the complete first-draft set.
+- Deferred qualified D-06 specialist review until after the first-draft set and before any manuscript is labelled approved or published. Educational, editorial, source, language, safeguarding and accessibility checks remain required before release.
+- Clarified that source leads may remain UNVERIFIED in drafts; unchecked quotations, Hadith wording/grades, attributions and edition-specific references must not be presented as authenticated.
+- Updated the D04 README, course architecture, both volume specifications, consolidated outline, decision/correction sheet, audit report, central pending-work tracker, course directory and central architecture decision records.
+- No chapter content or approval status was fabricated by this workflow change. D04 remains at 0/16 learner drafts at the moment drafting was authorised.
+
+---
+
 ## 21 December 2026 — D02 Volume I Chapter 01: Knowledge in the Islamic Worldview
 
 - Expanded the Urdu-first learner manuscript to 43,121 characters while preserving the official three-topic structure: the Qur'anic mandate for knowledge; types and methods of knowledge; and the etiquette of seeking and teaching.
