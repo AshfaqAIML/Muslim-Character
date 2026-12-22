@@ -1,3 +1,14 @@
+## 22 December 2026 — D05 Chapter 02 package committed
+
+- Added the Urdu-first learner manuscript for **The Muslim and Digital Identity (مسلمان اور ڈیجیٹل شناخت)**.
+- Added a separate instructor answer key, preliminary source register, two original bilingual SVG working visuals, package README and pending-work checklist.
+- Covered the real digital self, profile and accountability, digital footprint, anonymity's psychology, constructive and harmful pseudonymity, online/offline ethical consistency, identity statement and wise self-disclosure.
+- Preserved boundaries with B02 Adab, B05 Muslim identity, D05 Chapters 03, 05, 06 and 08, and D06 broader technology ethics.
+- No Qur'anic or Hadith wording is quoted. Religious leads remain UNVERIFIED. Suler's 2004 study and official eSafety/UNICEF resources are used only as preliminary academic/safeguarding context.
+- Profile activities accept fictional cases and require no passwords, account handles, screenshots, private messages, browsing history or personal disclosures.
+- All review and publication gates remain open; no scholarly approval or publication clearance is implied.
+- D05 progress after this package: **2/15 learner manuscripts, 2/15 instructor keys, 2/15 preliminary source registers and 4 SVG working visuals**.
+
 ## 22 December 2026 — D04 Chapter 14 package committed
 
 - Added the Urdu-primary initial learner working draft for **Chapter 14 — Islam and Modern Ideologies (اسلام اور جدید نظریات)**.
