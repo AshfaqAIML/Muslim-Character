@@ -1,3 +1,21 @@
+### D05 — Chapter 10 initial Urdu-first working package — 22 December 2026
+
+**Artificial Intelligence and Human Responsibility (مصنوعی ذہانت اور انسانی ذمہ داری)** now has an initial seven-file Urdu-first package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG working visuals, package README and pending-work checklist.
+
+The manuscript follows the controlling outline's three topics: AI pattern-learning and its limits (including hype versus reality, confabulation and over-reliance); ethical questions in Islam's moral frame (maker/provider/deployer/user roles, algorithmic bias and justice, work and wealth disruption); and responsible stewardship (using AI without surrendering judgment, verification cross-reference to D01, and service-oriented opportunities for the Ummah). The practical activity is a low-risk AI task with source checks and an error log.
+
+The treatment distinguishes model output from human understanding and moral/legal accountability without claiming to settle all philosophical debates about machine consciousness. Responsibility is discussed across the lifecycle and according to each actor's role; no blanket rule assigns every harm to only one actor. The 2026 ILO briefs are used cautiously: exposure indicators are not job-loss forecasts, and evidence on productivity, displacement, younger workers and job quality remains context-dependent. UNESCO, NIST, UNICEF and IndiaAI sources are each labelled by purpose and jurisdiction; no guidance document is misrepresented as a universal statute.
+
+The manuscript contains no Qur'anic Arabic/translation, Hadith wording/number/grading or classical quotation. Course-level Qur'anic and Hadith anchors remain UNVERIFIED; no AI-specific fatwa is issued. Islamic ethical values are used at a general educational level, with application to particular cases reserved for qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review.
+
+Activities avoid personal accounts, prompts, private files and sensitive data. Child-centred safeguards and age-appropriate supervision are retained; AI chatbots are not presented as human teachers, friends or professionals. Chapter boundaries preserve D01 source verification, D05 Chapter 06 privacy, Chapters 11–13 for generated content/copyright/misinformation and D06 for broader technology ethics.
+
+Both SVGs have structural XML checks only. Browser rendering, Urdu RTL shaping, accessibility, AI technical/governance, employment/economic, scholarly, educational, safeguarding, editorial and publication reviews remain OPEN. No approval or publication clearance is claimed.
+
+**D05 first-draft state after Chapter 10: 10/15 learner manuscripts, 10/15 instructor keys, 10/15 preliminary source registers and 20 original SVG working visuals; 0 approved manuscripts.**
+
+---
+
 ### D05 — Chapter 09 initial Urdu-first working package — 22 December 2026
 
 **Gaming, Entertainment and Responsible Use (گیمنگ، تفریح اور ذمہ دارانہ استعمال)** now has an initial seven-file Urdu-first package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG working visuals, package README and pending-work checklist.
