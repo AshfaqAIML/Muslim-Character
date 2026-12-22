@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">D05 Chapter 05 — Repair Checklist</title>
+  <desc id="desc">A bilingual six-step repair guide: stop further spread, check facts, correct the claim, apologize without excuses, restore the audience's understanding and respect the affected person's boundaries. A safety note says direct contact may not be appropriate where there is risk or abuse.</desc>
+  <rect width="1200" height="920" fill="#f3f1e9"/>
+  <rect x="36" y="32" width="1128" height="856" rx="26" fill="#ffffff" stroke="#25463d" stroke-width="3"/>
+  <text x="78" y="96" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#193c35">REPAIR THE HARM</text>
+  <text x="78" y="139" font-family="Arial, sans-serif" font-size="23" fill="#52665e">نقصان کی اصلاح — responsibility without humiliation</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="78" y="184" width="1044" height="82" rx="14" fill="#edf3ef" stroke="#9db6a5" stroke-width="2"/>
+    <circle cx="126" cy="225" r="26" fill="#25463d"/><text x="126" y="234" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">1</text>
+    <text x="180" y="218" font-size="24" font-weight="700" fill="#193c35">STOP FURTHER SPREAD / مزید پھیلاؤ روکیں</text>
+    <text x="180" y="247" font-size="18" fill="#475b53">Remove or stop forwarding harmful material where appropriate.</text>
+    <rect x="78" y="284" width="1044" height="82" rx="14" fill="#f5f2e8" stroke="#c7b98c" stroke-width="2"/>
+    <circle cx="126" cy="325" r="26" fill="#786438"/><text x="126" y="334" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">2</text>
+    <text x="180" y="318" font-size="24" font-weight="700" fill="#193c35">CHECK THE FACTS / حقیقت جانچیں</text>
+    <text x="180" y="347" font-size="18" fill="#475b53">Separate what is known from what was assumed.</text>
+    <rect x="78" y="384" width="1044" height="82" rx="14" fill="#eef2f7" stroke="#a4b2c8" stroke-width="2"/>
+    <circle cx="126" cy="425" r="26" fill="#405878"/><text x="126" y="434" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">3</text>
+    <text x="180" y="418" font-size="24" font-weight="700" fill="#193c35">CORRECT / تصحیح کریں</text>
+    <text x="180" y="447" font-size="18" fill="#475b53">Reach the relevant audience without repeating private details.</text>
+    <rect x="78" y="484" width="1044" height="82" rx="14" fill="#f2f0f7" stroke="#b4a9c8" stroke-width="2"/>
+    <circle cx="126" cy="525" r="26" fill="#63527e"/><text x="126" y="534" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">4</text>
+    <text x="180" y="518" font-size="24" font-weight="700" fill="#193c35">APOLOGIZE / معذرت کریں</text>
+    <text x="180" y="547" font-size="18" fill="#475b53">Take responsibility; do not add excuses or demand forgiveness.</text>
+    <rect x="78" y="584" width="1044" height="82" rx="14" fill="#f8eee8" stroke="#c9a08d" stroke-width="2"/>
+    <circle cx="126" cy="625" r="26" fill="#8a4c3b"/><text x="126" y="634" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">5</text>
+    <text x="180" y="618" font-size="24" font-weight="700" fill="#193c35">RESTORE / ساکھ بحال کریں</text>
+    <text x="180" y="647" font-size="18" fill="#475b53">Correct the record where the false claim reached people.</text>
+    <rect x="78" y="684" width="1044" height="82" rx="14" fill="#edf3ef" stroke="#9db6a5" stroke-width="2"/>
+    <circle cx="126" cy="725" r="26" fill="#25463d"/><text x="126" y="734" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">6</text>
+    <text x="180" y="718" font-size="24" font-weight="700" fill="#193c35">RESPECT BOUNDARIES / حدود کا احترام</text>
+    <text x="180" y="747" font-size="18" fill="#475b53">Let the affected person choose whether and when to respond.</text>
+  </g>
+  <rect x="78" y="786" width="1044" height="70" rx="14" fill="#25463d"/>
+  <text x="600" y="817" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Direct contact may be unsafe where there is abuse, threats or a power imbalance.</text>
+  <text x="600" y="842" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#ffffff">خطرے یا بدسلوکی کی صورت میں محفوظ مدد کا راستہ اختیار کریں۔</text>
+</svg>
