@@ -1,3 +1,22 @@
+## D06 Chapter 14 — New Ethical Questions and Qualified Ijtihad
+
+Initial Urdu-first seven-file working package committed on 22 December 2026. The package links are in the D06 Volume I chapter index.
+
+- [ ] Verify Qur'an 16:43, 21:7, 4:59, 17:36 and 39:18 in the selected printed Mushaf, adopted Urdu translation and tafsir; preserve the full context.
+- [ ] If using the judge-ijtihad report from Bukhari/Muslim in a future revision, verify exact wording, narrator, chain, numbering edition, grading and commentary; do not generalise a report about qada to every ifta question.
+- [ ] Obtain qualified Barelvi Hanafi / Ahl-e-Sunnat review of ijtihad levels, mufti qualification, ifta, taqlid, madhhab-following, collective ijtihad, ijma, qiyas, tarjih, urf and context.
+- [ ] Collate exact printed sources and page/section details from al-Shatibi's al-Muwafaqat, al-Ghazali's al-Mustasfa, Shah Waliullah's Hujjat Allah al-Baligha, Ibn Ashur's Maqasid al-Shariah al-Islamiyyah and relevant Hanafi usul works.
+- [ ] Confirm no source or example from Egypt's Dar al-Ifta, IIFA/OIC, academic literature or another Islamic school is represented as a specific Barelvi Hanafi fatwa.
+- [ ] Recheck the current IIFA Statute and the full text/background material for Resolution 240 (2/25); distinguish published process inputs from undisclosed deliberations.
+- [ ] Review Ahmed Gad Makhlouf's full 2020 Oxford Journal article before expanding claims about the debated authority/probative value of collective ijtihad.
+- [ ] Obtain Indian legal review of *Vishwa Lochan Madan v. Union of India* (2014 INSC 469), the full judgment and subsequent relevant case law; keep the non-enforceability proposition narrow and accurate.
+- [ ] Ensure the chapter distinguishes fatwa, academy resolution, ijma, court judgment, statute, mediation and institutional policy.
+- [ ] Complete education, safeguarding, Urdu/Arabic, accessibility, RTL, SVG rendering, editorial and publication reviews.
+- [ ] Keep practical activities limited to public, non-personal rulings; do not solicit private fatwas, family disputes or confidential records.
+- [ ] Read back all seven chapter files and every updated integration record from main; verify all relative links.
+
+**D06 first-draft coverage after Chapter 14:** 14/15 learner manuscripts, 14/15 instructor keys, 14/15 preliminary source registers, 28 original SVG working visuals; 0 approved manuscripts. All formal review gates remain OPEN.
+
 ## D06 Chapter 13 — Public Health and Community Welfare
 
 Initial Urdu-first seven-file working package committed on 22 December 2026. The package links are in the D06 Volume I chapter index.
