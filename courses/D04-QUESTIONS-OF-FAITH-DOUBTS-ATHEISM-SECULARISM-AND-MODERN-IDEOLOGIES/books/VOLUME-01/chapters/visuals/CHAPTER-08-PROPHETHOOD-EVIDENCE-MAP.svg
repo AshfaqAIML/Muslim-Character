@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">نبوت کے دعوے کی جانچ — Evidence map</title>
+<desc id="svgDesc">An accessible Urdu-first diagram showing six distinct evidence streams for evaluating a prophetic claim: clarity of claim, character, message, signs, historical testimony, and predictions or practical fruits. It warns that no single stream should be exaggerated as a standalone proof.</desc>
+<defs><style>
+.bg{fill:#f7f6f1}.ink{fill:#172b3a}.muted{fill:#536574}.head{font:700 30px sans-serif}.sub{font:22px sans-serif}.card{fill:#fff;stroke:#8b9aa5;stroke-width:2}.cardhead{font:700 24px sans-serif;fill:#19384a}.body{font:20px sans-serif;fill:#314b5c}.foot{font:19px sans-serif;fill:#314b5c}.accent{fill:#dbe9e4;stroke:#486d62;stroke-width:2}.warn{fill:#f3e8d4;stroke:#9b7c44;stroke-width:2}
+</style></defs>
+<rect class="bg" x="0" y="0" width="1200" height="800" rx="24"/>
+<text class="head ink" x="600" y="62" text-anchor="middle" direction="rtl">نبوت کے دعوے کی جانچ</text>
+<text class="sub muted" x="600" y="100" text-anchor="middle">A structured evidence map · تعلیمی خاکہ، حتمی کلامی تعریف نہیں</text>
+<rect class="accent" x="340" y="132" width="520" height="88" rx="18"/>
+<text class="cardhead" x="600" y="168" text-anchor="middle" direction="rtl">اصل دعویٰ واضح کریں</text>
+<text class="body" x="600" y="198" text-anchor="middle">دعویٰ، اصطلاح، سیاق اور مطلوبہ نتیجہ</text>
+<path d="M600 220 V248 M190 248 H1010 M190 248 V278 M600 248 V278 M1010 248 V278" fill="none" stroke="#667b88" stroke-width="3"/>
+<rect class="card" x="55" y="278" width="350" height="145" rx="16"/>
+<text class="cardhead" x="230" y="316" text-anchor="middle" direction="rtl">کردار اور سچائی</text>
+<text class="body" x="230" y="354" text-anchor="middle" direction="rtl">قول و فعل کی مطابقت</text><text class="body" x="230" y="384" text-anchor="middle" direction="rtl">امانت، عدل اور دیانت</text>
+<rect class="card" x="425" y="278" width="350" height="145" rx="16"/>
+<text class="cardhead" x="600" y="316" text-anchor="middle" direction="rtl">پیغام اور مضمون</text>
+<text class="body" x="600" y="354" text-anchor="middle" direction="rtl">وضاحت اور داخلی ہم آہنگی</text><text class="body" x="600" y="384" text-anchor="middle" direction="rtl">اخلاقی اور دینی رہنمائی</text>
+<rect class="card" x="795" y="278" width="350" height="145" rx="16"/>
+<text class="cardhead" x="970" y="316" text-anchor="middle" direction="rtl">نشانی اور معجزہ</text>
+<text class="body" x="970" y="354" text-anchor="middle" direction="rtl">واقعے کی حقیقت اور خبر</text><text class="body" x="970" y="384" text-anchor="middle" direction="rtl">متبادل توضیحات کی جانچ</text>
+<path d="M230 423 V455 H970 V478 M600 423 V478 M970 423 V455" fill="none" stroke="#667b88" stroke-width="3"/>
+<rect class="card" x="55" y="478" width="350" height="145" rx="16"/>
+<text class="cardhead" x="230" y="516" text-anchor="middle" direction="rtl">تاریخی شہادت</text>
+<text class="body" x="230" y="554" text-anchor="middle" direction="rtl">ماخذ، زمانہ اور گواہ</text><text class="body" x="230" y="584" text-anchor="middle" direction="rtl">روایت اور ترسیل کی جانچ</text>
+<rect class="card" x="425" y="478" width="350" height="145" rx="16"/>
+<text class="cardhead" x="600" y="516" text-anchor="middle" direction="rtl">پیش گوئی اور خبر</text>
+<text class="body" x="600" y="554" text-anchor="middle" direction="rtl">واقعے سے پہلے کا متن</text><text class="body" x="600" y="584" text-anchor="middle" direction="rtl">وضاحت، تاریخ اور تعبیر</text>
+<rect class="card" x="795" y="478" width="350" height="145" rx="16"/>
+<text class="cardhead" x="970" y="516" text-anchor="middle" direction="rtl">عملی ثمرات</text>
+<text class="body" x="970" y="554" text-anchor="middle" direction="rtl">اخلاقی اثر اور ذمہ داری</text><text class="body" x="970" y="584" text-anchor="middle" direction="rtl">مقبولیت اکیلی دلیل نہیں</text>
+<path d="M230 623 V652 H970 V623 M600 652 V672" fill="none" stroke="#667b88" stroke-width="3"/>
+<rect class="warn" x="170" y="672" width="860" height="92" rx="18"/>
+<text class="cardhead" x="600" y="710" text-anchor="middle" direction="rtl">مجموعی جانچ — کسی ایک نکتے کو بڑھا چڑھا کر پیش نہ کریں</text>
+<text class="foot" x="600" y="742" text-anchor="middle" direction="rtl">اصل ماخذ دیکھیں؛ اختلاف اور غیر یقینی کو واضح لکھیں۔</text>
+</svg>
