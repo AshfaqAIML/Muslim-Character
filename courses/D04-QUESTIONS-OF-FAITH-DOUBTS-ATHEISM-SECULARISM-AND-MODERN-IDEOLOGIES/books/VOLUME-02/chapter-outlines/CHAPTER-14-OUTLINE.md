@@ -10,7 +10,7 @@
 - **Chapter Number:** 14
 - **Target Learner:** 14–25
 - **Primary language:** Urdu; essential English terms explained at first use
-- **Chapter Status:** Detailed working outline — manuscript development authorised; review pending
+- **Chapter Status:** Initial Urdu-primary working package committed; specialist review pending
 
 **Status note:** This outline preserves the catalogue title and the three official topic areas. It is an educational framework for comparison, not a party-political position or a complete treatment of economics, constitutional law or political theory.
 
@@ -250,10 +250,10 @@ Use the classical scholars listed in the Master Curriculum Catalogue only where 
 
 ## Future Development and Review Gates
 
-- Full Urdu-primary manuscript: pending.
-- Instructor answer key and assessment rubric: pending.
-- Preliminary source register: pending.
-- Two original educational visuals: pending.
+- Full Urdu-primary manuscript: initial working draft committed; source collation and review pending.
+- Instructor answer key and assessment rubric: preliminary answer key committed; review pending.
+- Preliminary source register: committed; all entries remain UNVERIFIED.
+- Two original educational SVG working visuals committed; rendering and accessibility review pending.
 - Political theory, economic history, Islamic economic thought, Sunni fiqh/Aqeedah and contemporary policy review: pending.
 - Educational, Urdu/Arabic, safeguarding, accessibility, editorial and publication reviews: pending.
 
