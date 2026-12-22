@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">D05 Chapter 05 — Keyboard Tongue Laws</title>
+  <desc id="desc">A bilingual learning card showing five checks before sharing speech about another person: truth, necessity, audience, dignity and impact. A footer distinguishes ghibah from false accusation and states that this visual is an educational reminder, not a fatwa.</desc>
+  <rect width="1200" height="900" fill="#f3f1e9"/>
+  <rect x="36" y="32" width="1128" height="836" rx="26" fill="#ffffff" stroke="#25463d" stroke-width="3"/>
+  <text x="78" y="94" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#193c35">KEYBOARD TONGUE LAWS</text>
+  <text x="78" y="137" font-family="Arial, sans-serif" font-size="23" fill="#52665e">کی بورڈ پر زبان کے آداب</text>
+  <text x="78" y="178" font-family="Arial, sans-serif" font-size="19" fill="#52665e">Before you mention, screenshot or share something about someone else:</text>
+  <text x="78" y="208" font-family="Arial, sans-serif" font-size="18" fill="#52665e">کسی کے بارے میں بات، اسکرین شاٹ یا شیئر کرنے سے پہلے یہ سوالات دیکھیں:</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="78" y="246" width="1044" height="96" rx="15" fill="#edf3ef" stroke="#9db6a5" stroke-width="2"/>
+    <circle cx="132" cy="294" r="28" fill="#25463d"/><text x="132" y="303" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">1</text>
+    <text x="188" y="286" font-size="25" font-weight="700" fill="#193c35">TRUTH / سچائی</text>
+    <text x="188" y="319" font-size="19" fill="#475b53">Is it accurate, complete and in context? / کیا بات درست اور مکمل ہے؟</text>
+    <rect x="78" y="360" width="1044" height="96" rx="15" fill="#f5f2e8" stroke="#c7b98c" stroke-width="2"/>
+    <circle cx="132" cy="408" r="28" fill="#786438"/><text x="132" y="417" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">2</text>
+    <text x="188" y="400" font-size="25" font-weight="700" fill="#193c35">NECESSITY / ضرورت</text>
+    <text x="188" y="433" font-size="19" fill="#475b53">Does it need to be shared at all? / کیا اسے بتانا واقعی ضروری ہے؟</text>
+    <rect x="78" y="474" width="1044" height="96" rx="15" fill="#eef2f7" stroke="#a4b2c8" stroke-width="2"/>
+    <circle cx="132" cy="522" r="28" fill="#405878"/><text x="132" y="531" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">3</text>
+    <text x="188" y="514" font-size="25" font-weight="700" fill="#193c35">AUDIENCE / سامع</text>
+    <text x="188" y="547" font-size="19" fill="#475b53">Who truly needs to know? / کس کو جاننے کی واقعی ضرورت ہے؟</text>
+    <rect x="78" y="588" width="1044" height="96" rx="15" fill="#f2f0f7" stroke="#b4a9c8" stroke-width="2"/>
+    <circle cx="132" cy="636" r="28" fill="#63527e"/><text x="132" y="645" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">4</text>
+    <text x="188" y="628" font-size="25" font-weight="700" fill="#193c35">DIGNITY / عزت</text>
+    <text x="188" y="661" font-size="19" fill="#475b53">Am I exposing private or humiliating details? / کیا نجی بات ظاہر ہو رہی ہے؟</text>
+    <rect x="78" y="702" width="1044" height="96" rx="15" fill="#f8eee8" stroke="#c9a08d" stroke-width="2"/>
+    <circle cx="132" cy="750" r="28" fill="#8a4c3b"/><text x="132" y="759" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">5</text>
+    <text x="188" y="742" font-size="25" font-weight="700" fill="#193c35">IMPACT / اثر</text>
+    <text x="188" y="775" font-size="19" fill="#475b53">Could this create avoidable harm? / کیا غیر ضروری نقصان ہو سکتا ہے؟</text>
+  </g>
+  <text x="600" y="838" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#193c35">Ghibah and false accusation are not the same. This is an educational reminder, not a fatwa.</text>
+</svg>
