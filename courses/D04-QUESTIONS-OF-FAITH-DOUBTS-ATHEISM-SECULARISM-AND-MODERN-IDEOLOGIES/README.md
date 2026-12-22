@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D04
 
-This is the D04 course workspace. Initial Urdu-primary working packages for Chapters 01–09 are in Volume I; Chapters 10–12 have initial packages in Volume II. Chapters 12–16 now have detailed teaching outlines; Chapters 13–16 remain to be drafted. All current
+This is the D04 course workspace. Initial Urdu-primary working packages for Chapters 01–09 are in Volume I; Chapters 10–13 have initial packages in Volume II. Chapters 14–16 have detailed teaching outlines and remain to be drafted. All current
 teaching files are clearly labelled as drafts or preliminary materials; none is yet
 scholarly, educationally or publication-approved.
 
@@ -13,8 +13,8 @@ scholarly, educationally or publication-approved.
 
 - [Volume I — Questions About Allah, Revelation and Prophethood](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 01–09 initial packages)
 - [Volume I chapter index and Chapters 01–09 packages](books/VOLUME-01/chapters/README.md)
-- [Volume II — Modern Philosophies, Ideologies and Religious Discussion](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 10–12 initial packages; Chapters 13–16 detailed outlines, manuscripts pending)
-- [Volume II chapter index and Chapters 10–11 packages](books/VOLUME-02/chapters/README.md)
+- [Volume II — Modern Philosophies, Ideologies and Religious Discussion](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 10–13 initial packages; Chapters 14–16 detailed outlines, manuscripts pending)
+- [Volume II chapter index and Chapters 10–13 packages](books/VOLUME-02/chapters/README.md)
 - [D04 curriculum-owner decision and correction sheet](research-dossiers/D04-CURRICULUM-OWNER-DECISION-AND-CORRECTION-SHEET.md) — D-03, D-04, D-06, Chapter 01 correction options, safeguards, sources, assessments and course boundaries.
 - [D04 16-Chapter Outline Audit and Review-Readiness Report](research-dossiers/D04-16-OUTLINE-AUDIT-AND-REVIEW-READINESS.md) — full outline audit.
 
@@ -23,7 +23,7 @@ scholarly, educationally or publication-approved.
 - Core textbook: *Faith Under Question: Understanding Difficult Questions About Islam and Religion*
 - Planned volumes: 2 · Planned chapters: 16
 - Target age: 14–25 · Prerequisites: A01, A02 and D01
-- Status: **Draft-first production underway — Chapters 01–12/16 initial packages committed; review pending**
+- Status: **Draft-first production underway — Chapters 01–13/16 initial packages committed; review pending**
 
 ## Draft-first chapter production workflow — updated 22 December 2026
 
