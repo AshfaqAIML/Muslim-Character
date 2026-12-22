@@ -2147,3 +2147,12 @@ Committed package under the proposed Volume II workspace:
 **Unresolved:** all 32 classical/secondary register entries and 7 web research leads remain UNVERIFIED. No printed primary editions have been collated. No Qur'anic or Hadith wording is quoted. The two visuals are working drafts pending historical, philosophical and accessibility review. Specialist assignments, Urdu/Arabic proofreading, educational/editorial/safeguarding reviews and publication clearance remain open. D-03, D-04 and D-06 remain open. The proposed Volume II location is provisional.
 
 **Next:** Chapter 12 — Al-Ghazali and the Critique of the Philosophers. Re-read its exact outline and research dossier; maintain the Chapter 11 boundary by reserving detailed *Tahafut al-falasifa* analysis for Chapter 12.
+
+
+### D03 — Chapter 12 initial Urdu-first package — 22 December 2026
+
+**Al-Ghazali and Philosophical Criticism — امام غزالی اور فلسفیانہ تنقید** has an initial six-file working package committed on main: learner manuscript, separate instructor answer key, preliminary source register, package README, Incoherence debate map SVG and legacy assessment sheet SVG. All 28 source leads remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. The two visuals require historical accuracy and accessibility review. No scholarly, educational, religious or publication approval is implied.
+
+**Outstanding work:** select and collate Arabic primary editions and approved translations of *al-Munqidh*, *Ihya*, *Maqasid al-falasifa*, *Tahafut al-falasifa* and Ibn Rushd's *Tahafut al-tahafut*; verify the twenty discussions and three severe judgements against the selected edition; review the seventeenth discussion's competing causality interpretations; verify the bodily-resurrection comparison; authenticate any Hadith before future use; appoint and record the required specialists; complete Urdu/Arabic, educational, safeguarding, visual/accessibility and publication reviews. D-03, D-04 and D-06 remain open.
+
+**Next authorised chapter:** D03 Chapter 13 — *Ibn Rushd and the Debate on Philosophy*.
