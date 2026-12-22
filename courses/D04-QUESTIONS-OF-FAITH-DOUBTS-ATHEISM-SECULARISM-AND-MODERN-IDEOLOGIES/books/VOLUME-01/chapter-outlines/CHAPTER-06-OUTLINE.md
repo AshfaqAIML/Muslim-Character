@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 6
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial learner working draft and package created — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-primary learner working draft and supporting package created on 22 December 2026; all materials remain unreviewed.** This remains the controlling outline. The draft presents mercy as a theological basis for hope, return and compassion without claiming to know the hidden purpose of a particular hardship. Personal reflection is optional and does not require a positive “gift” narrative.
 
 ## Chapter Purpose
 
@@ -89,11 +89,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial Urdu-primary working draft created and GitHub read-back verified
+- Source collation: Preliminary SEP/WHO/SAMHSA and post-traumatic-growth research locators recorded; complete literature and printed Islamic-source collation incomplete
 - Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Qualified Aqeedah/Tafsir and Hadith review: Not started
+- Philosophical and pastoral/educational/safeguarding review: Not started
+- Urdu/Arabic editorial review: Not started
 - Publication: Not started
 
 ## Editorial Notes
@@ -102,3 +103,6 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+**Draft treatment notes for whole-course review:** the outline's “hospital, not torture chamber” phrase is treated as a teaching metaphor with explicit limits; pain is not described as treatment, nor is abuse something to endure. “Prodrigal pattern” is adapted to “awakening and return to Allah” pending curriculum-owner review. The “hardship gift-story” is optional and private, permits fictional cases and accepts “no benefit visible” as valid. Claims about raised rank and expiation are source-verification tasks; no Hadith wording, number or individual outcome is asserted. The sample dua is original classroom wording, not transmitted.
