@@ -56,7 +56,7 @@
 | Prerequisites | A03, D01 and D02 |
 | Primary discipline | Contemporary ethics and applied Fiqh |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Chapters 01–12 initial Urdu-first working packages committed; Chapters 13–15 outline-only; review pending |
+| Current production state | Chapters 01–15 initial Urdu-first working packages committed; scholarly, educational, language, safeguarding and publication review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -1389,7 +1389,7 @@ Why it belongs here: the chapter carries its part's purpose — environmental re
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — Environment and Society (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first seven-file working package committed (22 December 2026); review pending.
 
 **Educational purpose**
 
@@ -1459,7 +1459,7 @@ Why it belongs here: the chapter carries its part's purpose — environmental re
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: D05 (Technology ethics).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: learner manuscript, instructor answer key, preliminary source register, two SVG visuals, package README and pending-work checklist committed; source verification and all human review gates remain open.
 
 ---
 
@@ -1647,3 +1647,8 @@ Current production state of this course (22 December 2026): Chapters 01–08 hav
 **Production note — 22 December 2026:** Chapters 01–14 initial working packages committed; Chapter 15 outline-only. This status note does not alter the controlling chapter titles or approve the proposed volume/parts decisions.
 
 **End of D06 Consolidated Chapters Outline — Version 1.0 (19 December 2026; production note added 22 December 2026).**
+
+
+## D06 production update — Chapter 15 — 22 December 2026
+
+Chapter 15 now has an initial Urdu-first seven-file working package committed to main. Chapters 01–15 have initial packages: 15 learner manuscripts, 15 instructor keys, 15 preliminary source registers and 30 original SVG working visuals. **Approved manuscripts: 0.** All scholarly, educational, legal/environmental, Urdu/Arabic, safeguarding, accessibility, editorial and publication gates remain open. Older dated status statements in this consolidated planning document are historical snapshots and do not override the current chapter index or progress tracker.
