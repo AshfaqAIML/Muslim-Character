@@ -671,7 +671,7 @@ Why it belongs here: the chapter carries its part's purpose — bioethics, medic
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Technology and Human Life (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working package committed — clinical, legal, scholarly, educational and publication review pending (22 December 2026).
 
 **Educational purpose**
 
