@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">ڈیجیٹل مالیات — ادائیگی، قرض اور کرپٹو کی احتیاطی فہرست</title>
+<desc id="desc">Urdu-first caution card for identifying payment versus credit, protecting UPI credentials, reading KFS and APR for covered loans, assessing BNPL contracts, and understanding FIU registration is not government investment approval.</desc>
+<defs><style>
+.bg{fill:#f4f3ee}.panel{fill:#fff;stroke:#d2d9dc;stroke-width:2}.accent{fill:#174f60}.ink{fill:#192f3d}.muted{fill:#526a75}.gold{fill:#f3e6c5}.red{fill:#f5e2de}.green{fill:#e2efe8}
+.h{font:700 42px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#fff}.sub{font:24px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#e3eff1}
+.urdu{font:700 30px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#192f3d}.body{font:22px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#344f5b}.small{font:19px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#526a75}
+</style></defs>
+<rect class="bg" width="1200" height="1500"/><rect class="accent" width="1200" height="210"/>
+<text x="1100" y="82" text-anchor="end" class="h" direction="rtl">ڈیجیٹل مالیات — پہلے سمجھیں</text>
+<text x="1100" y="140" text-anchor="end" class="sub" direction="rtl">ادائیگی، قرض اور سرمایہ کاری ایک ہی چیز نہیں</text>
+<g transform="translate(65 250)"><rect class="panel" width="1070" height="250" rx="22"/>
+<text x="1015" y="58" text-anchor="end" class="urdu" direction="rtl">پہلا سوال: رقم جا رہی ہے یا قرض لیا جا رہا ہے؟</text>
+<text x="1015" y="115" text-anchor="end" class="body" direction="rtl">UPI / ڈیبٹ / والٹ: ادائیگی کا ذریعہ ہو سکتا ہے۔</text>
+<text x="1015" y="160" text-anchor="end" class="body" direction="rtl">کریڈٹ / BNPL: معاہدے کے تحت ادھار یا قرض بھی ہو سکتا ہے۔</text>
+<text x="1015" y="211" text-anchor="end" class="small" direction="rtl">پروڈکٹ کا نام نہیں، اصل معاہدہ اور فیس پڑھیں۔</text></g>
+<g transform="translate(65 530)"><rect class="red" width="1070" height="270" rx="22"/>
+<text x="1015" y="60" text-anchor="end" class="urdu" direction="rtl">UPI حفاظتی اصول</text>
+<text x="1015" y="120" text-anchor="end" class="body" direction="rtl">رقم وصول کرنے کے لیے UPI PIN نہ ڈالیں۔</text>
+<text x="1015" y="166" text-anchor="end" class="body" direction="rtl">رقم وصول کرنے کے لیے QR کوڈ اسکین نہ کریں۔</text>
+<text x="1015" y="212" text-anchor="end" class="body" direction="rtl">OTP، PIN، CVV یا پاس ورڈ کسی سے شیئر نہ کریں۔</text>
+<text x="1015" y="250" text-anchor="end" class="small" direction="rtl">نام اور رقم تصدیق کریں؛ مشتبہ Collect Request رد کریں۔</text></g>
+<g transform="translate(65 830)"><rect class="gold" width="1070" height="270" rx="22"/>
+<text x="1015" y="60" text-anchor="end" class="urdu" direction="rtl">قرض یا BNPL ہو تو</text>
+<text x="1015" y="120" text-anchor="end" class="body" direction="rtl">اصل قرض دہندہ، KFS، APR، تمام فیس اور ادائیگی کی تاریخ دیکھیں۔</text>
+<text x="1015" y="168" text-anchor="end" class="body" direction="rtl">تاخیر، جرمانہ، قبل از وقت ادائیگی اور منسوخی کی شرط پڑھیں۔</text>
+<text x="1015" y="216" text-anchor="end" class="small" direction="rtl">ہر BNPL ایک جیسا معاہدہ نہیں؛ شرعی حکم بھی اصل ساخت پر منحصر ہے۔</text></g>
+<g transform="translate(65 1130)"><rect class="green" width="1070" height="260" rx="22"/>
+<text x="1015" y="60" text-anchor="end" class="urdu" direction="rtl">کرپٹو / VDA کے بارے میں</text>
+<text x="1015" y="120" text-anchor="end" class="body" direction="rtl">قیمت، فراڈ، custody، قانونی اور ٹیکس کے خطرات سمجھیں۔</text>
+<text x="1015" y="168" text-anchor="end" class="body" direction="rtl">FIU-IND رجسٹریشن، RBI/SEBI سرمایہ کاری منظوری نہیں۔</text>
+<text x="1015" y="218" text-anchor="end" class="small" direction="rtl">کسی یقینی منافع، فوری دولت یا دباؤ والے وعدے سے محتاط رہیں۔</text></g>
+<text x="600" y="1440" text-anchor="middle" fill="#526a75" font-family="sans-serif" font-size="18" font-weight="700">WORKING VISUAL · NOT PERSONAL FINANCIAL OR SHARIA ADVICE</text>
+</svg>
