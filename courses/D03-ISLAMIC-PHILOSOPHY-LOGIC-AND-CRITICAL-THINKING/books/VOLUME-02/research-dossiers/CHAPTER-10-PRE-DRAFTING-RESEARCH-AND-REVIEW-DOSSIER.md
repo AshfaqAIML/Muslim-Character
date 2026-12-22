@@ -590,3 +590,19 @@ A reviewer assignment is not an endorsement of the whole course. Record the exac
 **Current D03 progress at this update:** Chapters 01–02 learner working drafts; **2/17 learner manuscripts**. Ten research/review dossiers (Chapters 01–10) exist. Chapter 10 remains authorised for sequential drafting; its proposed Volume II placement remains provisional pending D-03.
 
 **Next authorised task:** Chapter 11 — *Al-Kindi, Al-Farabi and Ibn Sina*. Re-open its exact individual outline and all controlling course/review policies. Use Chapter 10 as the historical and methodological context; do not repeat its translation-movement overview or treat its provisional case-study list as an approved biography source register.
+
+
+## Production reconciliation — 22 December 2026
+
+The project owner's course-wide authorisation for sequential working drafts has now been exercised for Chapter 10. An initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register and package README have been prepared and committed in the proposed Volume II workspace. This production update supersedes the earlier “Not completed” status for the learner manuscript and answer key in Section 17; it does not supersede any source, specialist-review, visual, curriculum-owner or publication requirement in this dossier.
+
+- Learner manuscript: initial working draft prepared; scholarly, historical, educational and editorial review pending.
+- Instructor answer key: initial formative-assessment support prepared; review pending.
+- Preliminary source register: prepared; every entry remains UNVERIFIED.
+- Visuals: both proposed visuals remain deferred pending specialist review; no SVG is authorised as final by this update.
+- Primary-source collation: not completed.
+- D-03 and D-04: remain open curriculum-owner decisions.
+- D-06 and all separate review/approval gates: remain open.
+- Publication: not approved.
+
+**Next authorised task:** Chapter 11 — *Al-Kindi, Al-Farabi and Ibn Sina*. Re-open its exact outline and research dossier. Use Chapter 10 as the historical/methodological context and avoid repeating its translation-movement overview.
