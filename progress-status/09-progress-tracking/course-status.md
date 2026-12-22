@@ -1,3 +1,19 @@
+### D06 — Chapter 13 initial Urdu-first working package — 22 December 2026
+
+**Public Health and Community Welfare (صحتِ عامہ اور اجتماعی فلاح)** now has an initial seven-file Urdu-first working package committed to main: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, chapter README and pending-work checklist.
+
+The chapter follows the controlling three-topic outline: (1) communal health as amanah; harm prevention; plague narrations, quarantine and care for vulnerable people; (2) pandemic fiqh, vaccination evidence and adverse-event honesty, temporary congregation measures in the COVID-19 context, and context-sensitive mask/distance/ventilation ethics; and (3) community health literacy, safe voluntary blood-donation awareness, NOTTO information and health misinformation. The practical project is participation in one supervised community-health initiative; learners are not asked to donate blood, pledge organs or reveal medical data.
+
+The religious discussion names Bukhari 5728 and Muslim 2218a–d for the plague movement guidance and Muslim 2586 for mutual mercy, while leaving selected printed-edition collation open. The no-harm report, including Ibn Majah 2340/2341, is recorded with grading differences rather than presented as universally authenticated. IIFA's 2021 COVID-19 vaccine symposium and 2023 Resolution 240 are treated as dated collective OIC fiqh positions, not a universal ruling on future vaccines or a specific Barelvi Hanafi fatwa. No exact Qur'anic or Hadith wording is quoted pending selected-Mushaf/translation/printed-edition verification.
+
+The medical section distinguishes AEFI (a medical event after immunisation) from proven vaccine causality, refers to MoHFW AEFI and Routine Immunization guidance (both 2024), and date-stamps WHO COVID-19 guidance to 16 December 2026. India-specific sources include the Epidemic Diseases Act 1897 (as amended in 2020), NBTC voluntary blood donation guidance (2024) and the official NOTTO information page. These are not individual medical or legal advice; current clinical/legal status must be refreshed before publication.
+
+The package preserves boundaries: D06 Chapter 07 owns patient rights and clinical medical ethics; Chapter 09 owns detailed organ donation; D05 owns everyday personal online conduct. Qualified Barelvi Hanafi/Ahl-e-Sunnat, Hadith, medical, vaccine safety, public-health legal, educational, safeguarding, Urdu/Arabic, accessibility and publication reviews remain OPEN.
+
+**D06 first-draft baseline after Chapter 13:** 13/15 learner manuscripts, 13/15 instructor keys, 13/15 preliminary source registers, 26 original SVG working visuals; 0 approved manuscripts. No scholarly, medical, legal or publication approval is implied by the commits.
+
+---
+
 ### D06 — Chapter 12 initial Urdu-first working package — 22 December 2026
 
 **Privacy, Surveillance and Consent (رازداری، نگرانی اور رضامندی)** now has an initial seven-file Urdu-first package committed to main: learner manuscript, separate instructor answer key, preliminary source register, two original SVG teaching visuals, chapter README and pending-work checklist.
