@@ -1,3 +1,18 @@
+## 22 December 2026 — D04 Volume II detailed outlines completed and Chapter 12 package committed
+
+- Expanded the remaining Volume II Chapter 12–16 outlines into detailed teaching plans while preserving the Master Curriculum Catalogue titles, purposes, learning objectives and official three-topic boundaries.
+- Added lesson-level subtopic coverage, essential questions, key terms, learning checkpoints, practical tasks, assessment plans, cross-course boundaries, research plans and specialist-review safeguards to each outline.
+- Added the Urdu-primary initial manuscript for **Chapter 12 — Secularism and Its Different Meanings (سیکولرزم اور اس کے مختلف مفاہیم)**, a separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working visuals.
+- Distinguished institutional separation, secularisation and ideological secularism; included a cautious comparative treatment of European church–state contexts and Muslim institutional history; addressed minority guidance, citizenship, lawful civic participation, dawah, shared public benefit and identity without isolation or assimilation.
+- Included an introductory summary of Indian constitutional Articles 25–30. This is not legal advice; current consolidated law and relevant case law require specialist review.
+- No Qur'anic Arabic, translated verse, Hadith wording or named scholarly fatwa is quoted or attributed. Academic and official legal source leads are recorded, but all remain UNVERIFIED pending full-source collation and specialist review.
+- All seven Chapter 12 package files were read back from GitHub main. Both SVGs passed basic XML structure, title and description checks; visual rendering, Urdu typography, contrast and accessibility inspection remain pending.
+- Updated the individual Chapter 12 outline status, Volume II chapter index and specification, D04 course README and architecture, root courses directory, central course-status tracker, pending-work tracker, architecture tracker and this changelog.
+- D04 first-draft progress: **12/16 learner manuscripts, 12/16 instructor keys, 12/16 preliminary source registers and 24 original SVG working assets**. Chapters 13–16 now have detailed outlines and are next in official order. Approved manuscripts: **0/16**.
+- Qualified Sunni Hanafi/Ahl-e-Sunnat Aqeedah/fiqh, political philosophy, comparative history, Indian constitutional-law, educational, Urdu/Arabic, safeguarding, accessibility, editorial and publication reviews remain open. This work is not scholarly approval or publication clearance.
+
+---
+
 ## 22 December 2026 — D04 Chapter 08 initial Urdu-first working package
 
 - Added the 41,469-character, 460-line Urdu-primary learner manuscript for **Chapter 08 — Prophethood and Revelation (نبوت اور وحی)**, following the official outline's three topics and five-line practical activity.
