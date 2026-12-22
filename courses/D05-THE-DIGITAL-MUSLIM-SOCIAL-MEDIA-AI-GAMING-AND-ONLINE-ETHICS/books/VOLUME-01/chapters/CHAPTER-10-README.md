@@ -11,7 +11,7 @@
 - [Instructor answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md)
 - [Preliminary source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md)
 - [AI explainer card](visuals/CHAPTER-10-AI-EXPLAINER-CARD.svg)
-- [Responsible stewardship checklist](visuals/CHAPTER-10-STEWARDship-CHECKLIST.svg)
+- [Responsible stewardship checklist](visuals/CHAPTER-10-STEWARDSHIP-CHECKLIST.svg)
 - [Pending-work checklist](pending-work/CHAPTER-10-PENDING-WORK.md)
 - [Controlling outline](../chapter-outlines/CHAPTER-10-OUTLINE.md)
 
