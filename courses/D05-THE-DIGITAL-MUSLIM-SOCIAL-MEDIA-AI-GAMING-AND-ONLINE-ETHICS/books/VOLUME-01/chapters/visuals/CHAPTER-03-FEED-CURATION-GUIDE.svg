@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">D05 Chapter 03 — Feed Curation Guide</title>
+  <desc id="desc">A bilingual guide for reviewing a social-media feed. Three columns distinguish follow for benefit, pause and check uncertain content, and reduce or unfollow harmful or unhelpful content. A weekly optional digital break and a note that this is not a religious obligation are shown at the bottom.</desc>
+  <rect width="1200" height="900" fill="#f3f1e9"/>
+  <rect x="36" y="32" width="1128" height="836" rx="26" fill="#ffffff" stroke="#23453d" stroke-width="3"/>
+  <text x="78" y="96" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#193c35">CURATE YOUR FEED</text>
+  <text x="78" y="138" font-family="Arial, sans-serif" font-size="23" fill="#52665e">اپنی فیڈ کی اصلاح کیجیے</text>
+  <text x="78" y="179" font-family="Arial, sans-serif" font-size="18" fill="#52665e">Choose what helps you learn, act fairly and use attention wisely.</text>
+  <text x="78" y="208" font-family="Arial, sans-serif" font-size="18" fill="#52665e">ایسا مواد منتخب کریں جو علم، انصاف اور توجہ کے بہتر استعمال میں مدد دے۔</text>
+  <rect x="78" y="250" width="320" height="400" rx="20" fill="#edf3ef" stroke="#91ad9a" stroke-width="2"/>
+  <text x="238" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#193c35">FOLLOW / فالو کریں</text>
+  <text x="112" y="356" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#315545">Look for:</text>
+  <g font-family="Arial, sans-serif" font-size="19" fill="#475b53">
+    <text x="112" y="396">• Reliable learning</text>
+    <text x="112" y="432">• Useful skills</text>
+    <text x="112" y="468">• Respectful discussion</text>
+    <text x="112" y="504">• Helpful community work</text>
+    <text x="112" y="552" font-size="18">علم، ہنر، باادب گفتگو</text>
+    <text x="112" y="582" font-size="18">اور مفید خدمت</text>
+  </g>
+  <rect x="440" y="250" width="320" height="400" rx="20" fill="#f5f2e8" stroke="#c7b98c" stroke-width="2"/>
+  <text x="600" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#193c35">PAUSE / رُکیں</text>
+  <text x="474" y="356" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#786438">Check when:</text>
+  <g font-family="Arial, sans-serif" font-size="19" fill="#475b53">
+    <text x="474" y="396">• Source is unclear</text>
+    <text x="474" y="432">• Date may be old</text>
+    <text x="474" y="468">• Context is missing</text>
+    <text x="474" y="504">• Emotions run high</text>
+    <text x="474" y="552" font-size="18">ماخذ، تاریخ اور سیاق</text>
+    <text x="474" y="582" font-size="18">دوبارہ جانچیں</text>
+  </g>
+  <rect x="802" y="250" width="320" height="400" rx="20" fill="#f7eeeb" stroke="#c9a69a" stroke-width="2"/>
+  <text x="962" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#193c35">REDUCE / کم کریں</text>
+  <text x="836" y="356" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#8b4e3d">Consider reducing:</text>
+  <g font-family="Arial, sans-serif" font-size="19" fill="#475b53">
+    <text x="836" y="396">• Repeated humiliation</text>
+    <text x="836" y="432">• Empty provocation</text>
+    <text x="836" y="468">• Unhelpful noise</text>
+    <text x="836" y="504">• Content that drains focus</text>
+    <text x="836" y="552" font-size="18">تضحیک، اشتعال اور</text>
+    <text x="836" y="582" font-size="18">غیر مفید مصروفیت</text>
+  </g>
+  <rect x="78" y="686" width="1044" height="112" rx="18" fill="#23453d"/>
+  <text x="600" y="729" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#ffffff">OPTIONAL WEEKLY DIGITAL BREAK</text>
+  <text x="600" y="766" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#ffffff">اختیاری ہفتہ وار ڈیجیٹل وقفہ — choose a time that fits your responsibilities.</text>
+  <text x="600" y="832" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#52665e">An educational activity, not a prescribed Islamic ritual or religious ruling.</text>
+</svg>
