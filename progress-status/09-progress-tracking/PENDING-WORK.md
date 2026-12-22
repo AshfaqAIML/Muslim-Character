@@ -8,10 +8,10 @@ D04 — *Questions of Faith: Doubts, Atheism, Secularism and Modern Ideologies* 
 2. **D-03:** curriculum owner must approve, revise or reject the proposed chapter-to-volume allocation (9 chapters in Volume I; 7 in Volume II).
 3. **D-04:** curriculum owner must approve, revise or reject the proposed two-part grouping.
 4. Lock the selected printed Mushaf, Urdu translation, tafsir and Hadith editions/numbering before any quotation is selected.
-5. Audit all 16 chapter outlines against the Master Curriculum Catalogue, architecture, volume specifications, overlap register, safeguarding policy and assessment framework.
+5. **Completed 22 December 2026:** full 16-outline repository audit committed at courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/research-dossiers/D04-16-OUTLINE-AUDIT-AND-REVIEW-READINESS.md. All 16 files exist and metadata/numbering/TOC mapping passes. Findings: Chapter 01 duplicate Topic 02/03; all outlines repeat course-level source placeholders and generic assessment text; all 16 omit a dedicated safeguarding section; chapter/course overlaps need boundary updates.
 6. Complete pastoral-care, educational, Urdu/Arabic terminology, editorial, safeguarding and accessibility planning.
 
-**Initial audit observations (not a full-course audit):** Chapter 01 repeats “The questioner's types” as both Topic 02 and Topic 03. Resolve only through an authorised editorial correction or documented owner decision; do not silently invent a replacement. Volume I contents punctuation also needs reconciliation against the catalogue's official title conventions.
+**Full audit disposition:** Chapter 01's Topic 02/03 duplication remains open for an authorised editorial/owner decision. No title or numbering changes are authorised. The full report records chapter-specific boundary, source, assessment and safeguarding actions. The earlier preliminary note about Volume I punctuation has been removed: the full comparison found the official chapter-title sequence consistent with the catalogue and volume tables.
 
 **Production hold:** do not draft Chapter 01 until the D-06 gate and required curriculum-owner decisions have documented dispositions. After clearance, work one complete chapter package at a time in official syllabus order. All future source leads begin as UNVERIFIED; no source is verified by search snippets or AI-generated citations.
 
