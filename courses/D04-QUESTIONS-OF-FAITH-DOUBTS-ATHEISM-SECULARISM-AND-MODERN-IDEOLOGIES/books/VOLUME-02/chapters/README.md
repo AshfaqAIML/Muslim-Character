@@ -43,11 +43,24 @@
 
 **Production state:** Initial Urdu-primary learner working draft and six supporting files committed. The manuscript distinguishes institutional separation, secularisation and exclusionary ideological secularism; assesses each through Islamic principles; and addresses minority citizenship, constitutional rights, civic cooperation and identity. Source collation and qualified Sunni Hanafi/Ahl-e-Sunnat, political philosophy, comparative history, Indian constitutional-law, educational, Urdu/Arabic, safeguarding, accessibility, editorial and publication reviews remain open.
 
+## Chapter 13 — Freedom, Morality and Human Responsibility
+
+- [Learner manuscript](CHAPTER-13-FREEDOM-MORALITY-AND-HUMAN-RESPONSIBILITY.md)
+- [Instructor answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-13-SOURCE-REGISTER.md)
+- [Moral-grounding map](visuals/CHAPTER-13-MORAL-GROUNDING-MAP.svg)
+- [Freedom and responsibility guide](visuals/CHAPTER-13-RESPONSIBILITY-GUIDE.svg)
+- [Package README](CHAPTER-13-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-13-PENDING-WORK.md)
+- [Controlling detailed outline](../chapter-outlines/CHAPTER-13-OUTLINE.md)
+
+**Production state:** Initial Urdu-primary learner draft and six supporting files committed. The manuscript fairly presents non-theistic moral projects and the moral-atheist phenomenon; separates evolutionary explanation from moral justification; addresses the is–ought gap, normativity and moral reform; and outlines Islamic moral grounding through divine wisdom, reason, revelation and worship. Human responsibility is introduced without duplicating A02/D03's detailed Qadr content. Source collation and qualified review remain open.
+
 ## Remaining Volume II sequence
 
 | Chapter | Official title | Current state |
 |---:|---|---|
-| 13 | Freedom, Morality and Human Responsibility | Detailed outline complete; manuscript package pending |
+| 13 | Freedom, Morality and Human Responsibility | Initial working package committed; review pending |
 | 14 | Islam and Modern Ideologies | Detailed outline complete; manuscript package pending |
 | 15 | How to Discuss Difficult Questions Respectfully | Detailed outline complete; manuscript package pending |
 | 16 | Intellectual Humility and Lifelong Learning | Detailed outline complete; manuscript package pending |
