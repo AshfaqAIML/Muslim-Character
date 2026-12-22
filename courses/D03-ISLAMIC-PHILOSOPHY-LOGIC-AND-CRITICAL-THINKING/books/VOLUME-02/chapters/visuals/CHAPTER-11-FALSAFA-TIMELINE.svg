@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" role="img" aria-labelledby="title desc">
+<title id="title">Falsafa historical timeline</title><desc id="desc">A non-linear timeline showing the broad periods of al-Kindi, al-Farabi, Ibn Sina and later reception. Periods overlap and are approximate. The timeline distinguishes individual lifetimes from later intellectual reception.</desc>
+<rect width="1600" height="1050" fill="#f7f4ee"/>
+<text x="800" y="75" text-anchor="middle" font-family="sans-serif" font-size="38" font-weight="700" fill="#253447">فلسفہ کی تاریخی زمانی جھلک</text>
+<text x="800" y="118" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#596879">ترجمہ، فلسفہ، طب، منطق اور بعد کی تنقید — ایک دوسرے سے جڑے ہوئے علمی عمل</text>
+<line x1="160" y1="300" x2="1440" y2="300" stroke="#5d6d7e" stroke-width="5"/>
+<g font-family="sans-serif" fill="#27384a">
+<circle cx="290" cy="300" r="16" fill="#9c7652"/>
+<line x1="290" y1="300" x2="290" y2="390" stroke="#9c7652" stroke-width="3"/>
+<rect x="120" y="390" width="340" height="220" rx="20" fill="#fff" stroke="#b99b7a" stroke-width="3"/>
+<text x="290" y="435" text-anchor="middle" font-size="26" font-weight="700">نویں صدی</text>
+<text x="150" y="480" font-size="21">الکندی کا علمی ماحول</text>
+<text x="150" y="520" font-size="19">عربی فلسفیانہ تصنیف،</text>
+<text x="150" y="550" font-size="19">ترجمہ و سرپرستی کے حلقے</text>
+<text x="150" y="585" font-size="16" fill="#8b563d">تقریبی تاریخی مرحلہ</text>
+<circle cx="690" cy="300" r="16" fill="#6e91a4"/>
+<line x1="690" y1="300" x2="690" y2="390" stroke="#6e91a4" stroke-width="3"/>
+<rect x="520" y="390" width="340" height="220" rx="20" fill="#fff" stroke="#8eaab8" stroke-width="3"/>
+<text x="690" y="435" text-anchor="middle" font-size="26" font-weight="700">دسویں صدی</text>
+<text x="550" y="480" font-size="21">الفارابی کا علمی کام</text>
+<text x="550" y="520" font-size="19">منطق، علوم کی ترتیب،</text>
+<text x="550" y="550" font-size="19">شہرِ فاضلہ اور سیاسی فکر</text>
+<text x="550" y="585" font-size="16" fill="#8b563d">تقریبی تاریخی مرحلہ</text>
+<circle cx="1090" cy="300" r="16" fill="#82936c"/>
+<line x1="1090" y1="300" x2="1090" y2="390" stroke="#82936c" stroke-width="3"/>
+<rect x="920" y="390" width="340" height="220" rx="20" fill="#fff" stroke="#a0ad8d" stroke-width="3"/>
+<text x="1090" y="435" text-anchor="middle" font-size="26" font-weight="700">دسویں تا گیارہویں صدی</text>
+<text x="950" y="480" font-size="21">ابنِ سینا کا نظام</text>
+<text x="950" y="520" font-size="19">نفس، مابعد الطبیعیات،</text>
+<text x="950" y="550" font-size="19">طب اور فلسفیانہ علوم</text>
+<text x="950" y="585" font-size="16" fill="#8b563d">تقریبی تاریخی مرحلہ</text>
+<circle cx="1450" cy="300" r="16" fill="#a27d87"/>
+<line x1="1450" y1="300" x2="1450" y2="390" stroke="#a27d87" stroke-width="3"/>
+<rect x="1290" y="390" width="270" height="220" rx="20" fill="#fff" stroke="#b99aa2" stroke-width="3"/>
+<text x="1425" y="435" text-anchor="middle" font-size="25" font-weight="700">گیارہویں صدی کے بعد</text>
+<text x="1315" y="480" font-size="20">تنقید، شرح،</text>
+<text x="1315" y="520" font-size="19">انتخابی قبولیت اور</text>
+<text x="1315" y="550" font-size="19">نئے علمی مباحث</text>
+<text x="1315" y="585" font-size="16" fill="#8b563d">ایک جاری روایت</text>
+</g>
+<rect x="120" y="700" width="1360" height="240" rx="24" fill="#e9e4d9" stroke="#c6bba7" stroke-width="2"/>
+<text x="800" y="755" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#27384a">تاریخی مطالعے کے تین اصول</text>
+<g font-family="sans-serif" fill="#35465a" font-size="22">
+<text x="250" y="820">• شخصیات کے ادوار ایک دوسرے سے جڑے ہیں؛ یہ سادہ ترقی کی سیڑھی نہیں۔</text>
+<text x="250" y="865">• ترجمہ، شرح، تصنیف، طب، منطق اور کلام کے علمی روابط مختلف مراکز میں جاری رہے۔</text>
+<text x="250" y="910">• بعد کی تنقید سے فلسفہ ختم نہیں ہوا؛ افکار کی قبولیت، اصلاح اور رد جاری رہے۔</text>
+</g>
+<text x="800" y="1000" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#687482">Timeline schematic; dates and attributions are approximate and require specialist source verification.</text>
+</svg>
