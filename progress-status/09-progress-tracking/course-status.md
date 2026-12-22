@@ -1,3 +1,17 @@
+### D05 — Chapter 12 initial Urdu-first working package — 22 December 2026
+
+**Copyright, Plagiarism and Digital Ownership (کاپی رائٹ، سرقہ اور ڈیجیٹل ملکیت)** now has an initial seven-file working package committed to main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG working visuals, package README and pending-work checklist.
+
+The manuscript follows the controlling outline's three topics: creators' rights as amanah and digital permission/ownership; piracy, plagiarism and citation as adab; and honouring creators through payment where due, accurate attribution and open-source contributions under their licences. The practical task is a private audit of software and media use, with a non-shaming regularisation pathway.
+
+Legal research is scoped carefully. India's Copyright Act, 1957, Section 52 is described through the specific fair-dealing and teacher/pupil provisions and separate software clauses; the chapter does not say that every educational copy or public upload is automatically permitted. WIPO, Creative Commons, the Open Source Initiative and Oxford's plagiarism guidance are preliminary external leads, not legal advice or universal institutional rules. The distinction between plagiarism and copyright infringement is made explicit.
+
+No Qur'anic wording, Urdu translation, Hadith wording/number/grading or classical quotation is reproduced. All religious leads remain UNVERIFIED; Indian legal interpretation, classical-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat review remain open. Both SVGs received basic tag-structure checks and include title/description metadata; browser rendering, RTL shaping, contrast and accessibility inspection remain pending.
+
+**D05 production baseline after Chapter 12:** 12/15 learner manuscripts; 12/15 instructor keys; 12/15 preliminary source registers; 24 original SVG working visuals; 0 approved manuscripts. Chapters 13–15 remain outline-only. Legal, scholarly, educational, safeguarding, language, editorial, accessibility and publication gates remain OPEN.
+
+---
+
 ### D05 — Chapter 11 initial Urdu-first working package — 22 December 2026
 
 **AI-Generated Content and Intellectual Honesty (مصنوعی ذہانت سے تیار کردہ مواد اور علمی دیانت)** now has an initial seven-file Urdu-first package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG working visuals, package README and pending-work checklist.
