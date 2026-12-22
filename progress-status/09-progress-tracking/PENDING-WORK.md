@@ -1,3 +1,20 @@
+## D07 Chapter 02 — The Ethics of Earning
+
+Initial Urdu-first seven-file working package committed on 23 December 2026. All items remain OPEN:
+- [ ] Verify Al-Mu'minun 23:51, Al-Baqarah 2:172, 2:188 and 2:275–279, Al-Nisa 4:29, Al-Jumu'ah 62:10 and Al-Mutaffifin 83:1–3 against the selected printed Mushaf, Kanz-ul-Iman and approved Ahl-e-Sunnat tafsir.
+- [ ] Check Sahih al-Bukhari 2072, 1429 and 52, and Sahih Muslim 1015 against the selected printed editions; record numbering, narrators, Urdu translation and qualified interpretation.
+- [ ] Collate the exact Ibn Ishaq/Ibn Hisham sira passage concerning Khadijah's trade and preserve its status as sira/history, not Hadith.
+- [ ] Verify *Kitab al-Kasb* Arabic edition and consider the modern scholarship on the received text's attribution and composite layers; do not attribute every passage without review.
+- [ ] Obtain qualified Barelvi Hanafi/Ahl-e-Sunnat review of earning as worship, lawful morsel, doubtful matters, riba, gambling, employer/employee roles, repentance and restitution.
+- [ ] Collate exact editions of *Al-Mabsut*, *Al-Hidaya*, *Bada'i al-Sana'i*, *Radd al-Muhtar*, *Kitab al-Kharaj*, *Fatawa Razawiyyah* and *Bahar-e-Shariat*; no guessed page references.
+- [ ] Review income audit, restitution versus charity, transition planning and mixed/doubtful cases so no one-size-fits-all ruling is implied.
+- [ ] Complete educational, Urdu/Arabic, safeguarding, privacy, RTL, SVG browser/mobile/print, accessibility, editorial and publication reviews.
+- [ ] Read back all seven chapter files and every updated D07 integration/tracker file; check README links and SVG structure.
+
+**D07 baseline:** 2/14 initial learner manuscripts, 2/14 instructor keys, 2/14 preliminary source registers, 4 SVG working visuals; **0 approved manuscripts**. Chapters 03–14 remain outline-only.
+
+---
+
 ## D07 Chapter 01 — Wealth and Ownership in Islam
 
 Initial Urdu-first seven-file working package committed on 23 December 2026. All items remain OPEN:
