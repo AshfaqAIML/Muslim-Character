@@ -1786,7 +1786,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The reliable editions/translations of the classical philosophical works named in the catalogue are not yet selected. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course as of 22 December 2026: **8/17 Urdu-first working drafts prepared** (Chapters 01–08); Chapters 09–17 are authorised for sequential drafting. The course has 8 preliminary source registers, 8 instructor answer keys and 8 educational SVG visuals. Chapter 06 and Chapter 07 visuals remain deferred under their respective research dossiers; Chapter 08 visuals are deferred pending philosophical, theological and neuroscience review. The two-volume placement and parts grouping remain provisional pending D-03/D-04. D-06 specialist review and all scholarly, educational, editorial, language, safeguarding, accessibility and publication gates remain open. No scholarly approval or publication status may be claimed for any part of this course from the existence of the drafts or planning documents alone.
+Current production state of this course as of 22 December 2026: **9/17 Urdu-first working drafts prepared** (Chapters 01–09); Chapters 10–17 are authorised for sequential drafting. The course has 9 preliminary source registers, 9 instructor answer keys and 8 educational SVG visuals. Chapter 06 and Chapter 07 visuals remain deferred under their respective research dossiers; Chapter 08 visuals are deferred pending philosophical, theological and neuroscience review. The two-volume placement and parts grouping remain provisional pending D-03/D-04. D-06 specialist review and all scholarly, educational, editorial, language, safeguarding, accessibility and publication gates remain open. No scholarly approval or publication status may be claimed for any part of this course from the existence of the drafts or planning documents alone.
 
 ---
 
@@ -1813,3 +1813,25 @@ The Urdu-first working draft covers self-unity and personal identity; Avicenna's
 **Review status:** Philosophy of mind, Avicennian philosophy, Sunni kalam, tafsir, neuroscience, Urdu/Arabic, educational, editorial, safeguarding and accessibility reviews remain pending. D-03, D-04 and D-06 remain open.
 
 **Updated production count:** 8/17 learner working drafts; 8 preliminary source registers; 8 instructor answer keys; 8 SVG visuals; 0 approved manuscripts.
+
+
+---
+
+## Chapter 09 — production update (22 December 2026)
+
+**Ethics and Moral Responsibility — اخلاق اور اخلاقی ذمہ داری**
+
+- Learner manuscript: `books/VOLUME-01/chapters/CHAPTER-09-ETHICS-AND-MORAL-RESPONSIBILITY.md`
+- Instructor answer key: `books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md`
+- Preliminary source register: `books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md`
+- Package README: `books/VOLUME-01/chapters/CHAPTER-09-README.md`
+
+The Urdu-first draft follows the official three-topic outline: metaethics (realism, relativism, emotivism, is/ought and evolution); divine command and the Euthyphro dilemma (including Ashʿarī–Māturīdī ethical discussions); and moral responsibility (qadar, ikhtiyār, intention, knowledge, capacity, coercion, praise/blame and worship). It distinguishes moral ontology, epistemology, obligation and moral language, and preserves the A02 Chapter 11 cross-reference.
+
+**Evidence status:** All preliminary source leads are UNVERIFIED. No Qur'anic or Hadith wording is quoted; printed editions and specialist collation remain outstanding.
+
+**Visual decision:** Both planned visuals (Meta-ethics map; Euthyphro answer card) are deferred pending specialist approval, as required by the dossier.
+
+**Review status:** Philosophy of ethics, Plato/Hume, Sunni kalam, Ashʿarī–Māturīdī comparison, Hanafi-Māturīdī qadar/ikhtiyār, Urdu/Arabic, educational, editorial, safeguarding and accessibility reviews remain pending. D-03, D-04 and D-06 remain open.
+
+**Updated production count:** 9/17 learner working drafts; 9 preliminary source registers; 9 instructor answer keys; 8 SVG visuals; 0 approved manuscripts.
