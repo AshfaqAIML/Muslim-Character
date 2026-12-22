@@ -1,3 +1,22 @@
+### D05 — Chapter 02 initial Urdu-first package committed — 22 December 2026
+
+Added **The Muslim and Digital Identity (مسلمان اور ڈیجیٹل شناخت)** to the Volume I working manuscript set.
+
+Package files:
+- [Learner manuscript](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/CHAPTER-02-THE-MUSLIM-AND-DIGITAL-IDENTITY.md)
+- [Instructor answer key](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Digital identity canvas](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/visuals/CHAPTER-02-DIGITAL-IDENTITY-CANVAS.svg)
+- [Profile audit checklist](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/visuals/CHAPTER-02-PROFILE-AUDIT-CHECKLIST.svg)
+- [Package README](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/CHAPTER-02-README.md)
+- [Pending-work checklist](../../courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-02-PENDING-WORK.md)
+
+Scope preserved: online identity and accountability; anonymity's psychology; a dignified identity and wise self-disclosure. The practical profile audit permits fictional cases and does not collect private account data. No Qur'an or Hadith text is quoted; all religious leads remain UNVERIFIED. Academic and official online-safety sources are recorded as preliminary context only.
+
+**Progress:** D05 now has 2/15 initial learner manuscripts, 2/15 instructor keys, 2/15 preliminary source registers and 4 SVG working visuals. Source collation, scholarly/educational/safeguarding/accessibility reviews and publication gates remain open.
+
+---
+
 ### D04 — Draft-first production authorised — 22 December 2026
 
 The curriculum owner has withdrawn the former D04 pre-drafting restrictions. **All 16 chapter drafts may now be created before the owner reviews the completed volumes and chapters.** The [D04 README](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/README.md), [course architecture](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/COURSE-ARCHITECTURE_v1.0.md), [consolidated chapter outline](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/chapters_outline.md), [decision and correction sheet](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/research-dossiers/D04-CURRICULUM-OWNER-DECISION-AND-CORRECTION-SHEET.md) and [16-outline audit](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/research-dossiers/D04-16-OUTLINE-AUDIT-AND-REVIEW-READINESS.md) have been updated to match.
