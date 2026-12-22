@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" role="img" aria-labelledby="title desc">
+<title id="title">ابنِ عربی کے افکار کی علمی پذیرائی — Scholarly Reception Frame</title>
+<desc id="desc">A non-ranking historical map of selected transmission, criticism, defence and later reinterpretation around Ibn Arabi. Names are placed by period and the frame explicitly warns that positions are not binary and require verification in each scholar's own texts.</desc>
+<rect width="1600" height="1040" rx="34" fill="#f5f6f7"/>
+<rect x="36" y="36" width="1528" height="968" rx="26" fill="#ffffff" stroke="#27394c" stroke-width="3"/>
+<text x="800" y="105" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="42" font-weight="700" fill="#1d3044" direction="rtl">ابنِ عربی کے افکار کی علمی پذیرائی</text>
+<text x="800" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#526477">Selected reception history · Not a ranking and not a binary verdict</text>
+<rect x="110" y="184" width="1380" height="88" rx="18" fill="#eaf0f5" stroke="#9aaab9" stroke-width="2"/>
+<text x="800" y="220" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="26" font-weight="700" fill="#24384e" direction="rtl">ہر نام کے ساتھ مخصوص متن، زمانہ اور موقف کی حد دیکھیں</text>
+<text x="800" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#506174">Defence of a person ≠ endorsement of every formulation · Criticism of a claim ≠ rejection of all Sufism</text>
+<line x1="150" y1="340" x2="1450" y2="340" stroke="#73869a" stroke-width="6" stroke-linecap="round"/>
+<g fill="#243e58">
+<circle cx="260" cy="340" r="15"/><circle cx="570" cy="340" r="15"/><circle cx="900" cy="340" r="15"/><circle cx="1210" cy="340" r="15"/>
+</g>
+<g font-family="Arial, sans-serif" font-size="20" fill="#34495e" text-anchor="middle">
+<text x="260" y="315">12th–13th c.</text><text x="570" y="315">13th–14th c.</text><text x="900" y="315">15th–16th c.</text><text x="1210" y="315">16th–18th c.</text>
+</g>
+<rect x="90" y="390" width="310" height="250" rx="18" fill="#f8fafb" stroke="#b7c2cc" stroke-width="2"/>
+<rect x="90" y="390" width="310" height="48" rx="18" fill="#e3eaf0"/>
+<text x="245" y="423" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="23" font-weight="700" fill="#1d3044" direction="rtl">ابتدائی متن اور انتقال</text>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" fill="#22384d" text-anchor="middle">
+<text x="245" y="482" font-size="26" font-weight="700" direction="rtl">ابنِ عربی</text><text x="245" y="511" font-family="Arial" font-size="18">1165–1240</text>
+<text x="245" y="555" font-size="23" font-weight="700" direction="rtl">صدرالدین قونوی</text><text x="245" y="584" font-family="Arial" font-size="18">d. 1274 · Early interpreter</text>
+</g>
+<rect x="425" y="390" width="310" height="250" rx="18" fill="#f8fafb" stroke="#b7c2cc" stroke-width="2"/>
+<rect x="425" y="390" width="310" height="48" rx="18" fill="#f0e8dc"/>
+<text x="580" y="423" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="23" font-weight="700" fill="#453b2f" direction="rtl">منتخب تنقیدی مباحث</text>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" fill="#3d3328" text-anchor="middle">
+<text x="580" y="482" font-size="25" font-weight="700" direction="rtl">ابن تیمیہ</text><text x="580" y="511" font-family="Arial" font-size="18">1263–1328 · Critic</text>
+<text x="580" y="555" font-size="25" font-weight="700" direction="rtl">علاء الدولہ سمنانی</text><text x="580" y="584" font-family="Arial" font-size="18">d. 1336 · Critic / alternative account</text>
+</g>
+<rect x="760" y="390" width="350" height="250" rx="18" fill="#f8fafb" stroke="#b7c2cc" stroke-width="2"/>
+<rect x="760" y="390" width="350" height="48" rx="18" fill="#e8efe8"/>
+<text x="935" y="423" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="23" font-weight="700" fill="#2f4435" direction="rtl">مختلف علمی ردِعمل</text>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" fill="#263e2d" text-anchor="middle">
+<text x="935" y="475" font-size="24" font-weight="700" direction="rtl">عبدالرحمن جامی</text><text x="935" y="502" font-family="Arial" font-size="17">d. 1492 · Later interpreter</text>
+<text x="935" y="538" font-size="24" font-weight="700" direction="rtl">برہان الدین بقاعی</text><text x="935" y="563" font-family="Arial" font-size="17">d. 1480 · Critic</text>
+<text x="935" y="601" font-size="24" font-weight="700" direction="rtl">امام سیوطی</text><text x="935" y="624" font-family="Arial" font-size="17">d. 1505 · Defender with cautions</text>
+</g>
+<rect x="1135" y="390" width="375" height="250" rx="18" fill="#f8fafb" stroke="#b7c2cc" stroke-width="2"/>
+<rect x="1135" y="390" width="375" height="48" rx="18" fill="#e9e7f2"/>
+<text x="1322" y="423" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="23" font-weight="700" fill="#39344d" direction="rtl">بعد کی تعبیرات</text>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" fill="#332f48" text-anchor="middle">
+<text x="1322" y="475" font-size="24" font-weight="700" direction="rtl">شیخ شعرانی</text><text x="1322" y="502" font-family="Arial" font-size="17">d. 1565 · Defender / interpreter</text>
+<text x="1322" y="538" font-size="24" font-weight="700" direction="rtl">احمد سرہندی</text><text x="1322" y="563" font-family="Arial" font-size="17">1564–1624 · Later alternative account</text>
+<text x="1322" y="601" font-size="24" font-weight="700" direction="rtl">عبدالغنی نابلسی</text><text x="1322" y="624" font-family="Arial" font-size="17">d. 1731 · Later Hanafi defender</text>
+</g>
+<rect x="110" y="690" width="1380" height="128" rx="18" fill="#fbfaf7" stroke="#c7c5bb" stroke-width="2"/>
+<text x="800" y="733" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="28" font-weight="700" fill="#24384e" direction="rtl">یہ نقشہ علمی تاریخ کا تعارف ہے، کسی عالم کی درجہ بندی نہیں</text>
+<text x="800" y="774" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#526477">Each position must be tied to a specific work, passage, historical setting and verified edition.</text>
+<text x="800" y="851" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="22" fill="#34495e" direction="rtl">اصطلاح وحدت الوجود کے معنی مختلف ادوار اور مصنفین کے ہاں یکساں نہیں رہے۔</text>
+<text x="800" y="892" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#647487">Working educational frame · Specialist accuracy, Urdu/RTL and accessibility review required</text>
+</svg>
