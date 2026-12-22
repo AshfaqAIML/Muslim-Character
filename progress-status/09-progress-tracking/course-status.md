@@ -1,3 +1,21 @@
+### D05 — Chapter 14 initial Urdu-first working package — 22 December 2026
+
+**Online Commerce and Digital Finance (آن لائن تجارت اور ڈیجیٹل مالیات)** now has an initial seven-file Urdu-first package committed to main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG working visuals, package README and pending-work checklist.
+
+The manuscript follows the controlling outline's three topics: e-commerce ethics (honest listings, clear contracts, truthful reviews and return/grievance handling); digital finance products (online payments, UPI, wallets/PPI, digital lending, BNPL and crypto/VDA risks); and the trustworthy trader (merchant honesty, grievance handling and truthful advertising/data targeting). The practical assignment is a trustworthy buyer/seller code for online transactions.
+
+Current India research is date- and scope-qualified. The package records RBI Digital Lending Directions, 2025; the RBI KFS circular dated 15 April 2024; the RBI PPI Master Directions updated 30 September 2026; the Consumer Protection (E-Commerce) Rules, 2020; CCPA Dark Patterns Guidelines, 2023; NPCI/BHIM UPI safety; and FIU-IND VDA AML/CFT guidance updated 8 January 2026. The Ministry of Finance's Lok Sabha answer of 30 March 2026 is used to clarify that FIU-IND registration is an AML/CFT reporting obligation, not RBI/SEBI investment approval or government endorsement.
+
+BNPL is treated as a range of contract structures, not one uniform product. The manuscript flags debt accumulation and riba questions while declining a product-specific halal/haram ruling without the full contract and qualified Sunni Hanafi/Ahl-e-Sunnat review. Crypto risks include volatility, speculation, custody, scams and regulatory/tax complexity; no asset or exchange is promoted.
+
+No Qur'anic wording/translation, Hadith wording/number/grading or classical quotation is reproduced. Religious anchors remain UNVERIFIED. Both SVGs passed basic structural tag checks and have title/description metadata; browser rendering, Urdu RTL shaping, contrast, clipping and accessibility inspection remain pending.
+
+The activities use fictional examples and do not require learners to disclose bank details, PIN, OTP, debt, credit history, personal budget or family income. No under-18 learner is asked to open credit/crypto accounts or make real-money transactions.
+
+**D05 production baseline after Chapter 14:** 14/15 learner manuscripts; 14/15 instructor keys; 14/15 preliminary source registers; 28 original SVG working visuals; 0 approved manuscripts. Chapter 15 remains outline-only. Legal, financial, scholarly, educational, safeguarding, language, editorial, accessibility and publication gates remain OPEN.
+
+---
+
 ### D05 — Chapter 13 initial Urdu-first working package — 22 December 2026
 
 **Misinformation, Deepfakes and Verification (غلط معلومات، ڈیپ فیکس اور تصدیق)** now has an initial seven-file Urdu-first package committed to main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG working visuals, package README and pending-work checklist.
