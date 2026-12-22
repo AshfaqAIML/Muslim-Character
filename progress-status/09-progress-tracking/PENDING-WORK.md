@@ -1,3 +1,21 @@
+## D05 Chapter 15 — Building a Responsible Digital Life
+
+Initial seven-file Urdu-first working package committed 22 December 2026. Remaining work is recorded in `courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-15-PENDING-WORK.md`.
+
+- Run a complete cross-chapter consistency review of all 15 D05 learner manuscripts, instructor keys, outlines and source registers; verify the seven-domain synthesis against current chapter content.
+- Confirm chapter IDs, titles, sequence, index links and seven-file packages. Preserve the Master Curriculum Catalogue titles.
+- Obtain curriculum-owner decisions on D05 architecture decisions D-03 and D-04 and record the approved volume/parts structure.
+- Review the reciprocal family covenant, children's input, developmental differences, adult role-modelling, review dates and safe individual-plan alternative.
+- Preserve C05 Chapter 09 ownership of detailed parent-facing digital-risk, family safety and safeguarding instruction; D05 Chapter 15 owns final-course synthesis and the general covenant template.
+- Ensure no forced signatures, secret surveillance, humiliation, unsafe joint participation, personal data disclosure or private account inspection.
+- Review AAP/HealthyChildren (last updated 20 January 2026), eSafety Commissioner and UNICEF India materials close to publication; keep their jurisdiction and date limitations explicit.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat review of course-level Qur'anic/Hadith anchors, digital ihsan and digital sadaqah framing; all religious source leads remain UNVERIFIED.
+- Verify any selected Hadith or classical sources through exact printed editions, narration details, numbering/grading and qualified reviewers. The original Urdu closing dua is not attributed to a transmitted source.
+- Render both SVGs and inspect Urdu RTL shaping, clipping, contrast, screen-reader descriptions, font fallback and mobile layout.
+- Complete course-wide academic, scholarly, educational, family/youth, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews; no chapter is self-approved.
+
+**D05 first-draft package coverage after Chapter 15:** 15/15 learner manuscripts, 15/15 instructor keys, 15/15 preliminary source registers, 30 SVG working visuals; 0 approved manuscripts. All chapters remain initial drafts pending review.
+
 ## D05 Chapter 14 — Online Commerce and Digital Finance
 
 Initial seven-file Urdu-first working package committed 22 December 2026. Remaining checks are recorded in `courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-14-PENDING-WORK.md`.
