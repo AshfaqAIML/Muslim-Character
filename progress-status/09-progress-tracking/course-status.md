@@ -2378,3 +2378,23 @@ The learner manuscript distinguishes moral behaviour, moral belief, moral ground
 The package includes an instructor key, preliminary source register, pending-work checklist, README and two original non-depictive SVG working visuals. No Qur'anic Arabic, translated verse, Hadith wording or unverified classical quotation is reproduced. Academic and Islamic-studies references remain UNVERIFIED pending full-source collation and qualified review. Both SVGs passed basic XML/title/description checks; visual rendering and accessibility review remain open.
 
 **D04 production baseline after Chapter 13:** 16/16 detailed outlines; 13/16 learner working drafts; 13/16 instructor keys; 13/16 preliminary source registers; 26 original SVG working assets; 0 approved manuscripts. Chapters 14–16 are the remaining manuscript packages. D-03, D-04, D-06 and all scholarly, educational, safeguarding, language, editorial and publication gates remain open.
+
+
+### D04 — Chapter 14 initial Urdu-primary working package — 22 December 2026
+
+**Islam and Modern Ideologies — اسلام اور جدید نظریات** is now drafted as an initial learner package in Volume II.
+
+- [Learner manuscript](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/CHAPTER-14-ISLAM-AND-MODERN-IDEOLOGIES.md)
+- [Instructor answer key](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/answer-keys/CHAPTER-14-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/source-registers/CHAPTER-14-SOURCE-REGISTER.md)
+- [Ideology comparison matrix](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/visuals/CHAPTER-14-IDEOLOGY-COMPARISON-MATRIX.svg)
+- [Ideological capture checklist](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/visuals/CHAPTER-14-IDEOLOGICAL-CAPTURE-CHECKLIST.svg)
+- [Package README](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/CHAPTER-14-README.md)
+- [Pending-work checklist](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/pending-work/CHAPTER-14-PENDING-WORK.md)
+- [Controlling detailed outline](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapter-outlines/CHAPTER-14-OUTLINE.md)
+
+The manuscript presents capitalism and socialism as diverse economic traditions; explains liberalism's liberty core; distinguishes civic and ethnic nationalism; introduces populism and identity politics; and gives a brief orientation to other ideological families. It acknowledges possible contributions and examines excesses without treating any ideology or its adherents as a single uniform group. The Islamic section sketches lawful ownership and trade, zakat, waqf, riba, justice, trust, consultation, public welfare and accountability, while preserving D07/E06 boundaries and avoiding the claim that Islam is identical to capitalism or socialism. The final part covers ideological capture and a self-audit for principled engagement.
+
+No party or candidate is endorsed. No Qur'anic Arabic, translated verse, Hadith wording or unverified classical quotation is reproduced. Academic and Islamic-studies research leads remain UNVERIFIED pending full-source and edition collation. Both SVGs passed basic XML/title/description checks; visual rendering and accessibility review remain open.
+
+**D04 production baseline after Chapter 14:** 16/16 detailed outlines; 14/16 learner working drafts; 14/16 instructor keys; 14/16 preliminary source registers; 28 original SVG working assets; 0 approved manuscripts. Chapters 15–16 are the remaining manuscript packages. D-03, D-04, D-06 and all scholarly, educational, safeguarding, language, editorial and publication gates remain open.
