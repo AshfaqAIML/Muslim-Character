@@ -2,17 +2,18 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D04
 
-This is the D04 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the D04 course workspace. The first Urdu-primary Chapter 01 working package has
+been created in Volume I. The remaining chapters are still at outline stage. All current
+teaching files are clearly labelled as drafts or preliminary materials; none is yet
+scholarly, educationally or publication-approved.
 
 ## Documents
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
 
-- [Volume I — Questions About Allah, Revelation and Prophethood](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (9 chapter outlines)
+- [Volume I — Questions About Allah, Revelation and Prophethood](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapter 01 initial package; Chapters 02–09 outline-only)
+- [Volume I chapter index and Chapter 01 package](books/VOLUME-01/chapters/README.md)
 - [Volume II — Modern Philosophies, Ideologies and Religious Discussion](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (7 chapter outlines)
 - [D04 curriculum-owner decision and correction sheet](research-dossiers/D04-CURRICULUM-OWNER-DECISION-AND-CORRECTION-SHEET.md) — D-03, D-04, D-06, Chapter 01 correction options, safeguards, sources, assessments and course boundaries.
 - [D04 16-Chapter Outline Audit and Review-Readiness Report](research-dossiers/D04-16-OUTLINE-AUDIT-AND-REVIEW-READINESS.md) — full outline audit.
@@ -22,7 +23,7 @@ teaching material.
 - Core textbook: *Faith Under Question: Understanding Difficult Questions About Islam and Religion*
 - Planned volumes: 2 · Planned chapters: 16
 - Target age: 14–25 · Prerequisites: A01, A02 and D01
-- Status: **Planned — architecture and outlines only**
+- Status: **Draft-first production underway — Chapter 01/16 initial package committed; review pending**
 
 ## Draft-first chapter production workflow — updated 22 December 2026
 
@@ -45,10 +46,11 @@ After the owner review, arrange qualified subject-specialist review (D-06) acros
 ### Current production baseline — 22 December 2026
 
 - Chapter outlines: 16/16 audited.
-- Learner manuscripts: 0/16 at the time this workflow was updated.
-- Instructor answer keys: 0/16.
-- Chapter-specific source registers: 0/16.
-- Draft visuals: not yet inventoried.
+- Learner working manuscripts: 1/16 (Chapter 01).
+- Instructor answer keys: 1/16 (preliminary).
+- Chapter-specific preliminary source registers: 1/16.
+- Original SVG working assets: 2 (Chapter 01).
+- Chapters 02–16: outline-only.
 - Approved manuscripts / published chapters: 0.
 
 **Status discipline:** a draft is not a verified, reviewed, approved or published manuscript. Keep all unresolved sources and review items visible until evidence is recorded.
