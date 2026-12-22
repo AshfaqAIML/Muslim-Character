@@ -1,3 +1,14 @@
+### D07 — Chapter 01 initial Urdu-first working package — 23 December 2026
+
+**Wealth and Ownership in Islam (اسلام میں مال اور ملکیت)** now has an initial seven-file package committed on main: learner manuscript, separate instructor answer key, preliminary source register, two original SVG teaching visuals, package README and pending-work checklist. The D07 Volume I chapter index, course README, course architecture, Chapter 01 outline, book specification and consolidated outline have been updated.
+
+The manuscript covers wealth as both bounty and test; Qarun's Qur'anic narrative; abundance and scarcity as different tests; Allah's ultimate ownership and the human being's legally recognised property rights; lawful acquisition and use; gratitude, contentment, moderation, rights attached to wealth and humility. It deliberately distinguishes Allah's absolute ownership from human legal ownership under fiqh: it neither denies private property nor presents it as unrestricted. The practical activity is private or fictional and does not require disclosure of actual income, assets or debts.
+
+No Qur'anic Arabic, Qur'anic translation or Hadith wording is quoted. Qur'anic locators and classical Hanafi/Ahl-e-Sunnat works remain UNVERIFIED pending selected print edition collation and qualified review. No individual Zakat calculation, tax/investment advice, inheritance distribution, property dispute ruling or financial/legal determination is provided. Qualified Barelvi Hanafi/Ahl-e-Sunnat and Islamic commercial jurisprudence, educational, safeguarding, Urdu/Arabic, RTL, accessibility and publication reviews remain OPEN.
+
+**D07 first-draft baseline after Chapter 01:** 1/14 learner manuscripts, 1/14 instructor keys, 1/14 preliminary source registers, 2 original SVG working visuals; 0 approved manuscripts. Chapters 02–14 remain outline-only. No DOCX or PDF was generated.
+
+---
 ### D06 — Chapter 15 initial Urdu-first working package — 22 December 2026
 
 **Responsible Decision-Making in Contemporary Society (معاصر معاشرے میں ذمہ دارانہ فیصلہ سازی)** now has an initial seven-file working package committed on `main`: learner manuscript, separate instructor answer key, preliminary source register, two original SVG teaching visuals, chapter README and pending-work checklist.
@@ -1237,7 +1248,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | D04 — Questions of Faith | 2 | Chapters 01–16 initial Urdu-primary packages committed: 16 learner manuscripts, 16 instructor keys, 16 preliminary source registers and 32 SVGs; all 16 outlines audited | 16 / 16 manuscripts | First-draft set complete; proceed to whole-course owner review of both provisional volumes and D-03/D-04 decisions, followed by D-06 qualified Aqeedah/Kalam, Prophethood/Revelation, Hadith, philosophy of religion, argumentation, comparative-religion, classical-source, education, Urdu/Arabic, pastoral/safeguarding, accessibility, editorial and publication review before release |
 | D05 — Digital Muslim | 1 | Chapter 01 initial Urdu-first package committed; Chapters 02–15 remain outline-only; all source leads UNVERIFIED | 1 / 15 manuscripts | First-draft production underway; source verification, qualified scholarly, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open |
 | D06 — Contemporary Islamic Ethics | 1 | Chapters 01–08 initial Urdu-first seven-file working packages; Chapters 09–15 outline-only; religious and classical source leads UNVERIFIED | 8 / 15 manuscripts | First-draft production underway; scholarly, environmental-science, interdisciplinary, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open |
-| D07 — Islamic Economics and Wealth | 1 | No manuscript workspace found | 0 / planned | Planned |
+| D07 — Islamic Economics and Wealth | 1 | Chapter 01 initial Urdu-first seven-file package; Chapters 02–14 outline-only | 1 / 14 manuscripts | First-draft production started; all reviews pending |
 | D08 — Comparative Religion | 1 | No manuscript workspace found | 0 / planned | Planned |
 
 ### School E — Islamic Civilisation, Leadership and the Future
