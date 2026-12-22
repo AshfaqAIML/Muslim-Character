@@ -2,7 +2,7 @@
 ## Islamic Ethics and the Challenges of the Twenty-First Century
 
 **Volume:** I of I · **Planned chapters:** 15  
-**Current production state:** Chapters 01–09 have initial Urdu-first working packages; Chapters 10–15 remain outline-only.  
+**Current production state:** Chapters 01–10 have initial Urdu-first working packages; Chapters 11–15 remain outline-only.  
 **Approval state:** No D06 chapter manuscript is approved.
 
 ## Chapter status
@@ -18,13 +18,23 @@
 | 07 | Healthcare and Medical Ethics | [Learner manuscript](CHAPTER-07-HEALTHCARE-AND-MEDICAL-ETHICS.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 08 | Reproductive Technologies and Family Ethics | [Learner manuscript](CHAPTER-08-REPRODUCTIVE-TECHNOLOGIES-AND-FAMILY-ETHICS.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 09 | Organ Donation and Transplantation | [Learner manuscript](CHAPTER-09-ORGAN-DONATION-AND-TRANSPLANTATION.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 10 | Genetics and Emerging Biotechnology | [Outline](../chapter-outlines/CHAPTER-10-OUTLINE.md) | — | — | 0 | Outline only |
+| 10 | Genetics and Emerging Biotechnology | [Learner manuscript](CHAPTER-10-GENETICS-AND-EMERGING-BIOTECHNOLOGY.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 11 | Artificial Intelligence and Human Dignity | [Outline](../chapter-outlines/CHAPTER-11-OUTLINE.md) | — | — | 0 | Outline only |
 | 12 | Privacy, Surveillance and Consent | [Outline](../chapter-outlines/CHAPTER-12-OUTLINE.md) | — | — | 0 | Outline only |
 | 13 | Public Health and Community Welfare | [Outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | 0 | Outline only |
 | 14 | New Ethical Questions and Qualified Ijtihad | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
 | 15 | Responsible Decision-Making in Contemporary Society | [Outline](../chapter-outlines/CHAPTER-15-OUTLINE.md) | — | — | 0 | Outline only |
 
+
+## Chapter 10 package
+
+- [Package README](CHAPTER-10-README.md)
+- [Pending work](pending-work/CHAPTER-10-PENDING-WORK.md)
+- [Genetics ethics map](visuals/CHAPTER-10-GENETICS-ETHICS-MAP.svg)
+- [Position paper guide](visuals/CHAPTER-10-POSITION-PAPER-GUIDE.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-10-OUTLINE.md)
+
+The chapter distinguishes diagnostic and predictive genetic testing, somatic and heritable editing, treatment and enhancement, and scientific evidence from ethical and legal judgement. It incorporates ICMR human-genetics and gene-therapy guidance, PCPNDT Act safeguards (including the 2019 J&K Reorganisation schedule adaptation), DPDP Rules' phased commencement, WHO genome-editing governance and IIFA resolutions 203 (9/21) and 235 (6/24). Specific Barelvi Hanafi review, clinical genetics and current legal review remain open.
 
 ## Chapter 09 package
 
@@ -114,5 +124,5 @@ The chapter distinguishes the religious prohibition of suicide from the pastoral
 - [Ethics method flowchart](visuals/CHAPTER-01-ETHICS-METHOD-FLOWCHART.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-01-OUTLINE.md)
 
-**First-draft coverage:** 9/15 learner manuscripts, 9/15 instructor answer keys, 9/15 preliminary source registers, 18 original SVG visuals.  
+**First-draft coverage:** 10/15 learner manuscripts, 10/15 instructor answer keys, 10/15 preliminary source registers, 20 original SVG visuals.  
 **Approved manuscripts:** 0. All source verification, specialist scholarly, educational, language, safeguarding, accessibility, editorial and publication gates remain open.
