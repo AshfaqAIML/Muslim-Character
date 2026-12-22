@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">اسلامی تنوع کا فریم — Plurality Frame Diagram</title>
+<desc id="desc">A non-depictive five-stage flow diagram: one divine source of guidance, many messengers, human reception and transmission, diverse historical communities, and a present-day response based on evidence, humility and justice. Qur'an 10:99 and 11:118 are listed as source locators for review, not quoted texts.</desc>
+<rect width="1200" height="780" fill="#f7f4ed"/>
+<text x="600" y="58" font-family="Noto Sans Arabic, sans-serif" font-size="35" text-anchor="middle" fill="#173b35">اسلامی تنوع کا فریم</text>
+<text x="600" y="98" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#4f625a">A learning map: revelation, history, diversity and response</text>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<rect x="180" y="140" width="840" height="90" rx="16" fill="#e1ebe4" stroke="#8ea79a" stroke-width="2"/>
+<text x="600" y="178" font-size="25" font-weight="bold" fill="#173b35">1 — ہدایت کا الٰہی سرچشمہ</text>
+<text x="600" y="210" font-size="19" fill="#34433d">Islamic belief: guidance is from Allah</text>
+<path d="M600 232 L600 265" stroke="#72877d" stroke-width="4"/><path d="M589 255 L600 270 L611 255" fill="none" stroke="#72877d" stroke-width="4"/>
+<rect x="180" y="277" width="840" height="90" rx="16" fill="#ffffff" stroke="#8ea79a" stroke-width="2"/>
+<text x="600" y="315" font-size="25" font-weight="bold" fill="#173b35">2 — بہت سے رسول</text>
+<text x="600" y="347" font-size="19" fill="#34433d">One foundational call; different peoples and historical settings</text>
+<path d="M600 369 L600 402" stroke="#72877d" stroke-width="4"/><path d="M589 392 L600 407 L611 392" fill="none" stroke="#72877d" stroke-width="4"/>
+<rect x="180" y="414" width="840" height="90" rx="16" fill="#e1ebe4" stroke="#8ea79a" stroke-width="2"/>
+<text x="600" y="452" font-size="25" font-weight="bold" fill="#173b35">3 — انسانی وصول اور ترسیل</text>
+<text x="600" y="484" font-size="19" fill="#34433d">Learning • memory • writing • interpretation • institutions</text>
+<path d="M600 506 L600 539" stroke="#72877d" stroke-width="4"/><path d="M589 529 L600 544 L611 529" fill="none" stroke="#72877d" stroke-width="4"/>
+<rect x="180" y="551" width="840" height="90" rx="16" fill="#ffffff" stroke="#8ea79a" stroke-width="2"/>
+<text x="600" y="589" font-size="25" font-weight="bold" fill="#173b35">4 — تاریخی جماعتیں اور مذہبی تنوع</text>
+<text x="600" y="621" font-size="19" fill="#34433d">Shared themes, internal differences and distinct truth claims</text>
+<path d="M600 643 L600 676" stroke="#72877d" stroke-width="4"/><path d="M589 666 L600 681 L611 666" fill="none" stroke="#72877d" stroke-width="4"/>
+<rect x="180" y="688" width="840" height="70" rx="16" fill="#e1ebe4" stroke="#8ea79a" stroke-width="2"/>
+<text x="600" y="719" font-size="22" font-weight="bold" fill="#173b35">5 — آج کا جواب: دلیل، عاجزی، انصاف اور احترام</text>
+<text x="600" y="745" font-size="16" fill="#34433d">Study anchors: Qur'an 10:99 and 11:118 (context and tafsir review required)</text>
+</g>
+</svg>
