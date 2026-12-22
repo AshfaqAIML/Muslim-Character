@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Meaningful consent: a seven-question privacy audit</title>
+  <desc id="desc">A printable worksheet with seven questions about data collected, purpose, necessity, sharing, retention, choice and withdrawal, and risk. It includes a reminder not to share passwords or private personal information.</desc>
+  <rect width="1200" height="900" fill="#fbfaf6"/>
+  <text x="600" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="35" font-weight="700" fill="#203149">MEANINGFUL CONSENT AUDIT</text>
+  <text x="600" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#4c5a6d">Use for one app, website or a fictional service</text>
+  <rect x="72" y="132" width="1056" height="72" rx="15" fill="#e9eef5" stroke="#627b99" stroke-width="2"/>
+  <text x="100" y="176" font-family="Arial, sans-serif" font-size="20" fill="#203149">Service / example: ___________________________________________</text>
+  <g font-family="Arial, sans-serif" fill="#203149">
+    <g>
+      <circle cx="120" cy="270" r="24" fill="#244b72"/><text x="120" y="278" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">1</text>
+      <text x="165" y="262" font-size="23" font-weight="700">WHAT DATA IS COLLECTED?</text>
+      <text x="165" y="293" font-size="17" fill="#56657a">Location, contacts, camera, microphone, activity, purchases, or other?</text>
+      <line x1="165" y1="316" x2="1080" y2="316" stroke="#bbc4ce" stroke-width="2"/>
+    </g>
+    <g>
+      <circle cx="120" cy="365" r="24" fill="#244b72"/><text x="120" y="373" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">2</text>
+      <text x="165" y="357" font-size="23" font-weight="700">WHY IS EACH ITEM NEEDED?</text>
+      <text x="165" y="388" font-size="17" fill="#56657a">Is the purpose specific, understandable and connected to the service?</text>
+      <line x1="165" y1="411" x2="1080" y2="411" stroke="#bbc4ce" stroke-width="2"/>
+    </g>
+    <g>
+      <circle cx="120" cy="460" r="24" fill="#244b72"/><text x="120" y="468" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">3</text>
+      <text x="165" y="452" font-size="23" font-weight="700">IS IT NECESSARY OR OPTIONAL?</text>
+      <text x="165" y="483" font-size="17" fill="#56657a">Can the core service work with less data or without this permission?</text>
+      <line x1="165" y1="506" x2="1080" y2="506" stroke="#bbc4ce" stroke-width="2"/>
+    </g>
+    <g>
+      <circle cx="120" cy="555" r="24" fill="#244b72"/><text x="120" y="563" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">4</text>
+      <text x="165" y="547" font-size="23" font-weight="700">WHO ELSE MAY RECEIVE IT?</text>
+      <text x="165" y="578" font-size="17" fill="#56657a">Partners, advertisers, service providers, public authorities, or others?</text>
+      <line x1="165" y1="601" x2="1080" y2="601" stroke="#bbc4ce" stroke-width="2"/>
+    </g>
+    <g>
+      <circle cx="120" cy="650" r="24" fill="#244b72"/><text x="120" y="658" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">5</text>
+      <text x="165" y="642" font-size="23" font-weight="700">HOW LONG IS IT RETAINED?</text>
+      <text x="165" y="673" font-size="17" fill="#56657a">Is there a deletion period, and can you find the deletion process?</text>
+      <line x1="165" y1="696" x2="1080" y2="696" stroke="#bbc4ce" stroke-width="2"/>
+    </g>
+    <g>
+      <circle cx="120" cy="745" r="24" fill="#244b72"/><text x="120" y="753" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">6</text>
+      <text x="165" y="737" font-size="23" font-weight="700">CAN YOU CHOOSE AND WITHDRAW?</text>
+      <text x="165" y="768" font-size="17" fill="#56657a">Are “accept” and “decline” clear? Is withdrawal realistically accessible?</text>
+    </g>
+  </g>
+  <rect x="72" y="800" width="1056" height="68" rx="14" fill="#fff0df" stroke="#a86d2b" stroke-width="2"/>
+  <text x="100" y="829" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#704515">7. WHAT IS THE MAIN RISK OR NEXT SAFE STEP?</text>
+  <text x="100" y="854" font-family="Arial, sans-serif" font-size="16" fill="#704515">Do not submit passwords, OTPs, account screenshots, private chats, identity documents or live location.</text>
+</svg>
