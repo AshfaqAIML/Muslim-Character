@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Ideological capture self-audit checklist</title>
+<desc id="desc">An Urdu-first self-audit diagram with eight questions to test whether a preferred ideology is controlling a learner's interpretation of Islam: full evidence, consistent standards, principles versus preferences, no perfect party, fair opposition, specialist knowledge, no misuse of religion, and willingness to revise.</desc>
+<rect width="1440" height="900" fill="#f7f8fb"/>
+<text x="720" y="74" text-anchor="middle" font-family="Arial,sans-serif" font-size="40" font-weight="700" fill="#17283f">نظریاتی گرفت سے بچاؤ — خود احتسابی</text>
+<text x="720" y="118" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#53647a">اپنے موقف کو بھی اسی معیار پر پرکھیں جس پر مخالف کو پرکھتے ہیں۔</text>
+<g font-family="Arial,sans-serif" font-size="24" fill="#24364c">
+<rect x="100" y="170" width="600" height="118" rx="18" fill="#e5eff8" stroke="#416b91" stroke-width="2"/>
+<circle cx="155" cy="228" r="27" fill="#416b91"/><text x="155" y="237" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">۱</text>
+<text x="650" y="218" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کیا میں مکمل دلیل اور</text><text x="650" y="253" text-anchor="end" direction="rtl" unicode-bidi="plaintext">تمام متعلقہ شواہد دیکھتا ہوں؟</text>
+<rect x="740" y="170" width="600" height="118" rx="18" fill="#eaf3eb" stroke="#47775a" stroke-width="2"/>
+<circle cx="795" cy="228" r="27" fill="#47775a"/><text x="795" y="237" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">۲</text>
+<text x="1290" y="218" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کیا میں اپنے اتحادی اور مخالف</text><text x="1290" y="253" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کے لیے یکساں معیار رکھتا ہوں؟</text>
+<rect x="100" y="312" width="600" height="118" rx="18" fill="#f5eee5" stroke="#9a7146" stroke-width="2"/>
+<circle cx="155" cy="370" r="27" fill="#9a7146"/><text x="155" y="379" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">۳</text>
+<text x="650" y="360" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کیا میں دینی اصول اور اپنی</text><text x="650" y="395" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ذاتی پالیسی پسند الگ رکھتا ہوں؟</text>
+<rect x="740" y="312" width="600" height="118" rx="18" fill="#f0eafa" stroke="#775b94" stroke-width="2"/>
+<circle cx="795" cy="370" r="27" fill="#775b94"/><text x="795" y="379" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">۴</text>
+<text x="1290" y="360" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کیا میں کسی جماعت یا رہنما کو</text><text x="1290" y="395" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اسلام کا کامل نمونہ سمجھتا ہوں؟</text>
+<rect x="100" y="454" width="600" height="118" rx="18" fill="#e8f1f3" stroke="#4f7b83" stroke-width="2"/>
+<circle cx="155" cy="512" r="27" fill="#4f7b83"/><text x="155" y="521" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">۵</text>
+<text x="650" y="502" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کیا میں مخالف کی مضبوط دلیل</text><text x="650" y="537" text-anchor="end" direction="rtl" unicode-bidi="plaintext">منصفانہ انداز میں بیان کر سکتا ہوں؟</text>
+<rect x="740" y="454" width="600" height="118" rx="18" fill="#f7eaea" stroke="#a05d5d" stroke-width="2"/>
+<circle cx="795" cy="512" r="27" fill="#a05d5d"/><text x="795" y="521" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">۶</text>
+<text x="1290" y="502" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کیا اس سوال کے لیے کسی ماہر</text><text x="1290" y="537" text-anchor="end" direction="rtl" unicode-bidi="plaintext">یا مستند علمی ماخذ کی ضرورت ہے؟</text>
+<rect x="100" y="596" width="600" height="118" rx="18" fill="#edf0f7" stroke="#5b6b91" stroke-width="2"/>
+<circle cx="155" cy="654" r="27" fill="#5b6b91"/><text x="155" y="663" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">۷</text>
+<text x="650" y="644" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کیا میں مذہبی زبان کو ظلم یا</text><text x="650" y="679" text-anchor="end" direction="rtl" unicode-bidi="plaintext">بدعنوانی کے جواز کے لیے استعمال کرتا ہوں؟</text>
+<rect x="740" y="596" width="600" height="118" rx="18" fill="#f7f1e3" stroke="#a58a48" stroke-width="2"/>
+<circle cx="795" cy="654" r="27" fill="#a58a48"/><text x="795" y="663" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">۸</text>
+<text x="1290" y="644" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کیا نئے ثبوت پر اپنی رائے</text><text x="1290" y="679" text-anchor="end" direction="rtl" unicode-bidi="plaintext">بدلنے کے لیے تیار ہوں؟</text>
+</g>
+<rect x="150" y="770" width="1140" height="82" rx="18" fill="#172c46"/>
+<text x="720" y="805" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#fff">علمی وفاداری — سچائی، عدل، دلیل اور اصلاح</text>
+<text x="720" y="835" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#d8e2ef">نظریہ دلیل کا موضوع ہے؛ ایمان اور شناخت پر ذاتی حملے کا نہیں۔</text>
+</svg>
