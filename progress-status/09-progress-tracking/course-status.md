@@ -1,3 +1,24 @@
+### D03 — Chapter 07 production state — 22 December 2026
+
+| Measure | Current state |
+|---|---:|
+| Learner working drafts | 7 / 17 |
+| Remaining authorised drafts | 10 |
+| Preliminary source registers | 7 |
+| Instructor answer keys | 7 |
+| Educational SVG assets | 8 (Chapters 02–05) |
+| Chapter 06 visuals | Deferred pending specialist approval |
+| Chapter 07 visuals | Deferred pending specialist approval |
+| Scholarly/educationally approved manuscripts | 0 |
+
+Chapter 07 — *The Concept of Causality* — has an initial Urdu-first learner manuscript, instructor answer key, preliminary source register and package README. All remain unreviewed. Its two proposed visuals were intentionally not created because the controlling research dossier requires the historical positions, terms and examples to receive specialist approval before visual development.
+
+The chapter distinguishes the causality debate in Islamic philosophy and kalam, al-Ghazali's challenge, Averroes' response, Hume's later comparative question and modern quantum interpretations. It does not claim direct influence between al-Ghazali and Hume, does not infer theology from quantum physics, and quotes no Qur'an or Hadith wording. All source leads remain UNVERIFIED.
+
+D-03 (volume allocation), D-04 (parts grouping) and D-06 (specialist review) remain open. Educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain separate and mandatory.
+
+---
+
 ### D03 — Chapter 06 production state — 22 December 2026
 
 | Measure | Current state |
