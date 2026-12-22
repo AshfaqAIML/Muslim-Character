@@ -2,7 +2,7 @@
 ## Islamic Ethics and the Challenges of the Twenty-First Century
 
 **Volume:** I of I · **Planned chapters:** 15  
-**Current production state:** Chapters 01–08 have initial Urdu-first working packages; Chapters 09–15 remain outline-only.  
+**Current production state:** Chapters 01–09 have initial Urdu-first working packages; Chapters 10–15 remain outline-only.  
 **Approval state:** No D06 chapter manuscript is approved.
 
 ## Chapter status
@@ -17,7 +17,7 @@
 | 06 | Climate Change and Collective Responsibility | [Learner manuscript](CHAPTER-06-CLIMATE-CHANGE-AND-COLLECTIVE-RESPONSIBILITY.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 07 | Healthcare and Medical Ethics | [Learner manuscript](CHAPTER-07-HEALTHCARE-AND-MEDICAL-ETHICS.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 08 | Reproductive Technologies and Family Ethics | [Learner manuscript](CHAPTER-08-REPRODUCTIVE-TECHNOLOGIES-AND-FAMILY-ETHICS.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 09 | Organ Donation and Transplantation | [Outline](../chapter-outlines/CHAPTER-09-OUTLINE.md) | — | — | 0 | Outline only |
+| 09 | Organ Donation and Transplantation | [Learner manuscript](CHAPTER-09-ORGAN-DONATION-AND-TRANSPLANTATION.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 10 | Genetics and Emerging Biotechnology | [Outline](../chapter-outlines/CHAPTER-10-OUTLINE.md) | — | — | 0 | Outline only |
 | 11 | Artificial Intelligence and Human Dignity | [Outline](../chapter-outlines/CHAPTER-11-OUTLINE.md) | — | — | 0 | Outline only |
 | 12 | Privacy, Surveillance and Consent | [Outline](../chapter-outlines/CHAPTER-12-OUTLINE.md) | — | — | 0 | Outline only |
@@ -25,6 +25,16 @@
 | 14 | New Ethical Questions and Qualified Ijtihad | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
 | 15 | Responsible Decision-Making in Contemporary Society | [Outline](../chapter-outlines/CHAPTER-15-OUTLINE.md) | — | — | 0 | Outline only |
 
+
+## Chapter 09 package
+
+- [Package README](CHAPTER-09-README.md)
+- [Pending work](pending-work/CHAPTER-09-PENDING-WORK.md)
+- [Organ donation ethical spectrum](visuals/CHAPTER-09-ORGAN-DONATION-ETHICAL-SPECTRUM.svg)
+- [Family donor-wish discussion record](visuals/CHAPTER-09-FAMILY-DONOR-WISH-RECORD.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-09-OUTLINE.md)
+
+The chapter distinguishes living donation, deceased donation, organ/tissue donation and blood or regenerating cell donation; it compares IIFA's conditional-permission resolution with restrictive and more limited subcontinental positions without claiming Hanafi/Barelvi consensus. Indian THOTA/NOTTO procedures, brain-stem death certification and the difference between a donor pledge and next-of-kin consent are explained separately from fiqh. Medical, legal and specific Barelvi Hanafi review remain open.
 
 ## Chapter 08 package
 
@@ -104,5 +114,5 @@ The chapter distinguishes the religious prohibition of suicide from the pastoral
 - [Ethics method flowchart](visuals/CHAPTER-01-ETHICS-METHOD-FLOWCHART.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-01-OUTLINE.md)
 
-**First-draft coverage:** 8/15 learner manuscripts, 8/15 instructor answer keys, 8/15 preliminary source registers, 16 original SVG visuals.  
+**First-draft coverage:** 9/15 learner manuscripts, 9/15 instructor answer keys, 9/15 preliminary source registers, 18 original SVG visuals.  
 **Approved manuscripts:** 0. All source verification, specialist scholarly, educational, language, safeguarding, accessibility, editorial and publication gates remain open.
