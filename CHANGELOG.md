@@ -1,3 +1,17 @@
+## 22 December 2026 — D04 Chapter 07 initial Urdu-first working package
+
+- Added the approximately 37,980-character, 493-line Urdu-primary learner manuscript for **Chapter 07 — The Purpose of Human Life**.
+- Added a separate preliminary instructor answer key, chapter-specific preliminary source register, package README and pending-work checklist.
+- Added two original non-depictive SVG working assets: Purpose Comparison Table and Purpose Statement Guide.
+- Distinguished the philosophical question of life's purpose from an individual's felt sense of meaning and from personal goals; treated hedonism, achievement-centred living and nihilism as diverse positions and avoided caricaturing non-religious people.
+- Developed the Islamic answer around worship as comprehensive servitude, knowing Allah, serving creation/fulfilling trust and hope in the Hereafter/Paradise, with an explicit cross-reference to D01 Chapter 03 to avoid duplicating its wider worldview treatment.
+- Included sensitive population-level suicide/despair context from the WHO 2026 fact sheet/Q&A and NCRB's 2024 India report, with year, scope and reporting limitations. The chapter does not attribute suicide to one factor, weak faith or lack of purpose, and it directs immediate risk to locally approved safeguarding and qualified support.
+- No Qur'anic Arabic, translation, Hadith wording/number or classical quotation is reproduced. SEP, peer-reviewed psychology, WHO and NCRB locators are recorded; religious source leads remain UNVERIFIED.
+- Updated the Chapter 07 outline, consolidated course outline, Volume I chapter index and specification, D04 README and architecture, central courses directory, course-status dashboard, central pending-work tracker and changelog.
+- Fetched all seven package files from GitHub main. Both SVGs passed basic XML, title and description structure checks; visual rendering, specialist review, local referral adaptation, printed-source verification and publication approval are not claimed.
+
+---
+
 ## 22 December 2026 — D04 Chapter 06 initial Urdu-first working package
 
 - Added the approximately 28,113-character, 387-line Urdu-primary learner manuscript for **Chapter 06 — Divine Mercy and Human Hardship**.
