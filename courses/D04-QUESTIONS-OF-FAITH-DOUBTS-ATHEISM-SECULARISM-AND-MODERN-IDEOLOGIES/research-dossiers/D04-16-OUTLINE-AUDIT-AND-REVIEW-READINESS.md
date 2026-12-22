@@ -42,7 +42,7 @@ Each of the 16 outline files was fetched from main. The review compared metadata
 
 ## High-priority findings and post-draft review actions
 
-### P0 — Curriculum and specialist gates
+### P0 — Structural decisions and specialist review
 
 **D-03 — Volume allocation:** The 9+7 chapter-to-volume split remains provisional. Use it for initial drafting; the curriculum owner will confirm or revise it during the whole-course review after all 16 chapters exist.
 
@@ -79,8 +79,8 @@ Required additions during the authorised outline revision:
 
 A programmatic comparison found that the **Qur'anic References, Hadith References, and Classical and Academic Sources sections are textually identical across all 16 outlines**. The outlines correctly identify these as course-level leads and state that chapter-specific evidence must later be selected and verified. They do not, however, constitute chapter-specific bibliographies or verified references.
 
-Before any manuscript:
-1. Establish the selected printed Mushaf, Urdu translation, tafsir editions and publication metadata. Record the publisher, editor/translator, edition/printing and the exact text consulted.
+During drafting and before source-backed approval/publication:
+1. Identify the intended printed Mushaf, Urdu translation and tafsir editions, and add the available publication details to the chapter source register. This bibliographic work may proceed alongside draft writing; the exact text must be collated before any quotation is presented as verified.
 2. Select Hadith reports only where they genuinely serve the chapter. Record the original collection, edition-specific numbering, book/chapter, wording, relevant variant, grading authority and context. Do not assume a single numbering scheme across editions.
 3. Create a chapter-specific source register for each chapter. Mark every lead UNVERIFIED until the evidence and relevant specialist review have been checked.
 4. Give primary sources and recognised commentaries priority. For academic claims, include identifiable authors, works, editions or stable bibliographic details, relevant pages/sections, and the limits of the evidence.
