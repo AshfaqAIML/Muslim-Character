@@ -670,7 +670,7 @@ Why it belongs here: the chapter carries its part's purpose — face the core do
 
 ---
 
-**Draft treatment note for whole-course review:** Q. 7:156 is treated as a Qur'anic research lead, not quoted or interpreted without the selected Mushaf/translation/tafsir verification. The “hospital, not torture chamber” metaphor is qualified so that pain is not described as treatment and abuse is not normalised. “Prodrigal pattern” is adapted to “awakening and return to Allah” pending owner review. Claims about raised rank and expiation require exact Hadith and qualified review; no individual outcome is asserted. The “gift journal” is optional, private, supports fictional examples and accepts that no benefit may be visible. The illustrative Urdu dua is original classroom wording, not transmitted.
+**Draft treatment note for whole-course review:** Q. 7:156 is treated as a Qur'anic research lead, not quoted or interpreted without the selected Mushaf/translation/tafsir verification. The “hospital, not torture chamber” metaphor is qualified so that pain is not described as treatment and abuse is not normalised. “prodigal pattern” is adapted to “awakening and return to Allah” pending owner review. Claims about raised rank and expiation require exact Hadith and qualified review; no individual outcome is asserted. The “gift journal” is optional, private, supports fictional examples and accepts that no benefit may be visible. The illustrative Urdu dua is original classroom wording, not transmitted.
 
 ### Chapter 07 — The Purpose of Human Life
 
