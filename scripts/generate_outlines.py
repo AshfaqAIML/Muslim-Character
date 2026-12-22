@@ -538,13 +538,19 @@ def section_g(cid, e, adapt):
     lines.append(f"- **Relevant scholars:** {end_sentence(a['scholars'])}")
     lines.append(f"- **Supplementary reading:** {end_sentence(a['supplementary'])}")
     lines.append("")
-    lines.append("### Verification requirements before any manuscript use\n")
+    if cid == "D04":
+        lines.append("### Source-record requirements for quotations and verification\n")
+        lines.append("- D04 working drafts may use chapter source leads labelled \`UNVERIFIED\` and mark later checks explicitly; source-status labels do not block drafting. Verbatim quotations and authentication claims still require collation.")
+    else:
+        lines.append("### Verification requirements before any manuscript use\n")
     lines.append("- Qur'anic record: surah name/number, ayah, verified Arabic text, translation with translator and edition, tafsir references, context note, reviewer and status.")
     lines.append("- Hadith record: collection, book/chapter, hadith number with numbering edition, narrator, verified Arabic where checked, translation and translator, grading with grading authority, commentary, reviewer and status.")
     lines.append("- Scholarly work record: author, original title, editor/translator, publisher, edition, year, volume, page or section, language, school/tradition and verification status; record limitations rather than guessing page data.")
     lines.append("- Evidence-status labels: `UNVERIFIED`, `NEEDS-SCHOLAR-REVIEW`, `VERIFIED`, `REJECTED`, `RECHECK-REQUIRED`. An AI-generated locator, online snippet or copied citation is not verification.")
     lines.append("")
     lines.append("### Specialist review requirements\n")
+    if cid == "D04":
+        lines.append("- For D04, arrange qualified subject-specialist review after all 16 first working drafts exist and before any manuscript is labelled reviewed, approved or published.")
     for r in adapt["specialist_reviews"]:
         lines.append(f"- {r}")
     lines.append("- Scholarly approval and educational approval are separate gates; a reviewer approves only within their competence; no agent may self-certify religious approval.")
