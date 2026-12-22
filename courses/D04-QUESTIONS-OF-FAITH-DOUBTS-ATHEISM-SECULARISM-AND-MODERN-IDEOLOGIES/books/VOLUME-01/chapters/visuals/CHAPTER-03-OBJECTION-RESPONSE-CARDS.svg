@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1500" viewBox="0 0 1400 1500" role="img" aria-labelledby="title desc">
+  <title id="title">مشہور اعتراضات — سوال کو دلیل سے جانچیں</title>
+  <desc id="desc">Urdu educational cards for three objections to arguments about God's existence: Who made God, the multiverse, and God of the gaps. Each card gives a fair question and a careful response route.</desc>
+  <rect width="1400" height="1500" fill="#F6F4EE"/>
+  <rect x="52" y="48" width="1296" height="1404" rx="34" fill="#FFFFFF" stroke="#D9D2C4" stroke-width="3"/>
+  <rect x="52" y="48" width="1296" height="20" rx="10" fill="#465D7D"/>
+  <text x="700" y="150" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="64" font-weight="700" fill="#293E5D">مشہور اعتراضات — منصفانہ جائزہ</text>
+  <text x="700" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" letter-spacing="2" fill="#697789">OBJECTION · CATEGORY · RESPONSE ROUTE</text>
+
+  <g>
+    <rect x="105" y="275" width="1190" height="330" rx="28" fill="#EEF0F5" stroke="#C4CAD8" stroke-width="3"/>
+    <text x="1225" y="350" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="45" font-weight="700" fill="#293E5D">اعتراض ۱ — خدا کو کس نے بنایا؟</text>
+    <text x="1225" y="415" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" fill="#3B4B60">پہلے دلیل کا اصل مقدمہ معلوم کریں۔</text>
+    <line x1="165" y1="450" x2="1225" y2="450" stroke="#C4CAD8" stroke-width="2"/>
+    <text x="1225" y="500" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#293E5D">اگر دعویٰ “ہر موجود چیز کی علت ہے” ہو تو اعتراض مضبوط ہے۔</text>
+    <text x="1225" y="545" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#293E5D">اگر مقدمہ آغاز پذیر یا محتاج چیزوں کے بارے میں ہے تو اسی محدود مقدمے کو جانچیں۔</text>
+    <text x="1225" y="580" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22" fill="#59677A">جواب میں غیر محتاج بنیاد کا استدلال بھی ثابت کرنا ہوگا۔</text>
+  </g>
+
+  <g>
+    <rect x="105" y="660" width="1190" height="330" rx="28" fill="#EAF0EC" stroke="#B7C9BE" stroke-width="3"/>
+    <text x="1225" y="735" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="45" font-weight="700" fill="#173A35">اعتراض ۲ — کیا ملٹی ورس کافی توضیح ہے؟</text>
+    <text x="1225" y="800" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" fill="#334940">متعدد کائناتوں کے نظریاتی ماڈلز موجود ہیں۔</text>
+    <line x1="165" y1="835" x2="1225" y2="835" stroke="#B7C9BE" stroke-width="2"/>
+    <text x="1225" y="885" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#173A35">ان کی بنیاد، جانچ، مشاہداتی تصدیق اور احتمالات الگ الگ دیکھیں۔</text>
+    <text x="1225" y="930" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#173A35">نہ اسے ثابت شدہ حقیقت کہیں، نہ نعرے سے رد کریں۔</text>
+    <text x="1225" y="965" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22" fill="#53645A">ملٹی ورس اور ڈیزائن کے دلائل کے درمیان بحث جاری ہے۔</text>
+  </g>
+
+  <g>
+    <rect x="105" y="1045" width="1190" height="330" rx="28" fill="#F5ECE8" stroke="#DCC5B9" stroke-width="3"/>
+    <text x="1225" y="1120" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="45" font-weight="700" fill="#593A31">اعتراض ۳ — God of the gaps</text>
+    <text x="1225" y="1185" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="29" fill="#684F46">کیا لاعلمی کو خدا کا فوری ثبوت بنایا جارہا ہے؟</text>
+    <line x1="165" y1="1220" x2="1225" y2="1220" stroke="#DCC5B9" stroke-width="2"/>
+    <text x="1225" y="1270" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#593A31">نامعلوم سائنسی عمل کو بلا دلیل براہِ راست مداخلت نہ کہیں۔</text>
+    <text x="1225" y="1315" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#593A31">مثبت فلسفیانہ مقدمات اور آخری توضیح کا سوال الگ رکھیں۔</text>
+    <text x="1225" y="1350" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22" fill="#765C52">جہاں علم نہ ہو، وہاں لاعلمی تسلیم کریں۔</text>
+  </g>
+  <text x="700" y="1420" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" font-weight="700" fill="#465D7D">مخالف موقف کو اس کی مضبوط ترین صورت میں سمجھیں۔</text>
+</svg>
