@@ -2,7 +2,7 @@
 ## Islamic Ethics and the Challenges of the Twenty-First Century
 
 **Volume:** I of I · **Planned chapters:** 15  
-**Current production state:** Chapters 01–14 have initial Urdu-first working packages; Chapter 15 remains outline-only.  
+**Current production state:** Chapters 01–15 have initial Urdu-first working packages; all scholarly, educational, language, safeguarding and publication reviews remain open.  
 **Approval state:** No D06 chapter manuscript is approved.
 
 ## Chapter status
@@ -23,8 +23,20 @@
 | 12 | Privacy, Surveillance and Consent | [Learner manuscript](CHAPTER-12-PRIVACY-SURVEILLANCE-AND-CONSENT.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 13 | Public Health and Community Welfare | [Learner manuscript](CHAPTER-13-PUBLIC-HEALTH-AND-COMMUNITY-WELFARE.md) | [Answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-13-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 14 | New Ethical Questions and Qualified Ijtihad | [Learner manuscript](CHAPTER-14-NEW-ETHICAL-QUESTIONS-AND-QUALIFIED-IJTIHAD.md) | [Answer key](answer-keys/CHAPTER-14-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-14-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 15 | Responsible Decision-Making in Contemporary Society | [Outline](../chapter-outlines/CHAPTER-15-OUTLINE.md) | — | — | 0 | Outline only |
+| 15 | Responsible Decision-Making in Contemporary Society | [Learner manuscript](CHAPTER-15-RESPONSIBLE-DECISION-MAKING-IN-CONTEMPORARY-SOCIETY.md) | [Answer key](answer-keys/CHAPTER-15-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-15-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 
+
+## Chapter 15 package
+
+- [Package README](CHAPTER-15-README.md)
+- [Pending work](pending-work/CHAPTER-15-PENDING-WORK.md)
+- [Four-step ethical decision framework](visuals/CHAPTER-15-FOUR-STEP-ETHICAL-DECISION-FRAMEWORK.svg)
+- [Great Indian Bustard case worksheet](visuals/CHAPTER-15-GREAT-INDIAN-BUSTARD-CASE-WORKSHEET.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-15-OUTLINE.md)
+
+The closing chapter assembles the four-step method—principles, evidence, the spectrum of qualified views and deference to the appropriate authority—and applies it to the Great Indian Bustard conservation and renewable-energy transmission dispute. It separates the Supreme Court judgment, government announcements, a dated secondary news report and unresolved implementation questions. The final section connects everyday ethical conduct, intention and accountability with worship without grading personal piety. Religious source leads remain unverified; no Qur'anic or Hadith wording is quoted. Qualified Barelvi Hanafi/Ahl-e-Sunnat, environmental science, power-systems, Indian legal, educational, safeguarding, Urdu/Arabic, accessibility and publication reviews remain open.
+
+**D06 initial package baseline after Chapter 15:** 15/15 learner manuscripts, 15/15 instructor keys, 15/15 preliminary source registers, 30 original SVG working visuals; 0 approved manuscripts.
 
 ## Chapter 14 package
 
