@@ -6,7 +6,7 @@
 
 **All 17 chapters are authorised for sequential working-draft production; specialist review and approval remain separate gates.**
 
-The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have research and specialist-review dossiers. Chapters 01–12 now have Urdu-first learner working drafts. Each of Chapters 01–12 has a preliminary source register and instructor answer key. Chapter 10's two proposed visuals remain deferred under its research dossier pending specialist review. Chapter 11 has two original, non-depictive SVG working visuals (profile cards and a falsafa timeline), and Chapter 12 has two original, non-depictive SVG working visuals (an Incoherence debate map and a legacy assessment sheet); all await accuracy and accessibility review. Chapters 02–05 each have two original educational SVG visuals. Chapter 06's two proposed visuals remain deferred pending specialist approval; Chapter 07's two visuals remain deferred under its research dossier until positions, terms and examples are approved. Chapter 08's two visuals remain deferred until philosophical, theological and neuroscience reviewers approve their concepts and labels. Chapters 13–17 remain authorised for sequential drafting.
+The workspace contains the course architecture, two proposed volume specifications, 17 individual chapter outlines and the consolidated course outline. Chapters 01–14 have research and specialist-review dossiers. Chapters 01–12 now have Urdu-first learner working drafts. Each of Chapters 01–12 has a preliminary source register and instructor answer key. Chapter 10's two proposed visuals remain deferred under its research dossier pending specialist review. Chapter 11 has two original, non-depictive SVG working visuals (profile cards and a falsafa timeline), and Chapter 12 has two original, non-depictive SVG working visuals (an Incoherence debate map and a legacy assessment sheet); all await accuracy and accessibility review. Chapters 02–05 each have two original educational SVG visuals. Chapter 06's two proposed visuals remain deferred pending specialist approval; Chapter 07's two visuals remain deferred under its research dossier until positions, terms and examples are approved. Chapter 08's two visuals remain deferred until philosophical, theological and neuroscience reviewers approve their concepts and labels. Chapters 14–17 remain authorised for sequential drafting.
 
 ### Course-wide drafting authorisation
 
@@ -112,18 +112,18 @@ No AI agent may mark these gates approved. A curriculum owner records structural
 - Planned volumes: 2 · Planned chapters: 17
 - Target age: 17+ · Prerequisites: A02, D01 and D02
 - Primary language: Urdu (Arabic for verified revealed texts; English supplementary)
-- Learner manuscripts: **12 working drafts / 17 authorised** (5 remain to be drafted)
-- Preliminary source registers: **12**
-- Teacher answer keys: **12**
+- Learner manuscripts: **13 working drafts / 17 authorised** (4 remain to be drafted)
+- Preliminary source registers: **13**
+- Teacher answer keys: **13**
 - Chapter 02 educational SVG visuals: **2**
 - Chapter 03 educational SVG visuals: **2**
 - Chapter 04 educational SVG visuals: **2**
 - Chapter 05 educational SVG visuals: **2**
 - Chapter 06 and Chapter 07 visual assets: **deferred pending specialist approval** (not included in the total)
 - Chapter 08 visual assets: **deferred pending philosophical, theological and neuroscience review** (not included in the total)
-- Total educational SVG visuals: **12**
+- Total educational SVG visuals: **14**
 - Approved manuscripts: **0**
-- Current stage: **12/17 working drafts prepared; all 17 authorised for sequential drafting**. D-03, D-04 and D-06 remain open as structural/review gates**
+- Current stage: **13/17 working drafts prepared; all 17 authorised for sequential drafting**. D-03, D-04 and D-06 remain open as structural/review gates**
 
 ## Chapter commissioning sequence
 
@@ -171,3 +171,8 @@ Chapter 11 has an initial Urdu-first learner manuscript, separate instructor ans
 
 Chapter 12 — *Al-Ghazali and Philosophical Criticism* — has an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, package README and two original non-depictive SVG working visuals. All 28 preliminary source leads remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. The two visuals require historical accuracy and accessibility review. The distinction between the twenty discussions and three severe doctrinal judgements is explicitly preserved; historical takfir is not a learner activity. The detailed causality treatment remains assigned to Chapter 07, Ibn Rushd's wider project to Chapter 13, and the full kalam survey to Chapter 14. No scholarly, educational or publication approval is implied.
 
+
+
+### Chapter 13 production note — 22 December 2026
+
+Chapter 13 — *Ibn Rushd and the Debate on Philosophy* — has an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, package README and two original non-depictive SVG working visuals. All 30 source leads remain UNVERIFIED; no Qur'anic or Hadith wording is quoted. The visuals require historical accuracy and accessibility review. D-03, D-04, D-06 and all separate scholarly, legal, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. Volume II placement remains provisional.
