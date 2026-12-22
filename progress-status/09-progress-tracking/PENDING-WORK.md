@@ -1,3 +1,26 @@
+## D06 Chapter 05 — Water, Land and Natural Resources
+
+Initial Urdu-first seven-file package committed on 22 December 2026. Detailed remaining work is recorded in the Chapter 05 pending-work checklist in the D06 course workspace.
+
+- Verify Qur'anic passages in the selected Mushaf, Kanz-ul-Iman edition and approved tafsir; map each passage to an exact claim.
+- Verify Sunan Abi Dawud 3477 in a selected printed edition, including its chain, narrator, wording, grading and Hanafi interpretation.
+- Collate the multiple routes for the no-harm report and preserve the difference between individual chain grades and assessments of the narration through supporting routes.
+- Verify the precise water categories, common resources, river/well access, stored water, irrigation and possession rules in selected Hanafi printed works.
+- Obtain edition and translation metadata for the Ottoman Hanafi Majalla, al-Hidayah and Ibn Nujaym's al-Ashbah wa al-Naza'ir; confirm article/section/page references.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review of public water rights, land/commons, minerals and energy, pollution, neighbour rights and contemporary applications.
+- Obtain Indian environmental-law review of the Water Act 1974, 2024 amendment, J&K/Ladakh applicability, Environment (Protection) Act and any local complaint process used.
+- Verify Forest Rights Act eligibility and geographic applicability before using a local case; do not generalise community rights.
+- Recheck National Water Policy 2012 and any later policy development close to publication.
+- Obtain environmental-science review for any local water-quality, groundwater, land, mining or energy claim. Distinguish suspicion, measurement, causation and legal violation.
+- Review the home/mosque checklist for privacy, safety, non-shaming language and accessibility; learners must not trespass, handle hazardous materials or confront alleged polluters.
+- Render both SVGs and inspect Urdu RTL, mobile scaling, font fallback, contrast, clipping and screen-reader descriptions.
+- Preserve Chapter 04 ownership of general environmental ethics and Chapter 06 ownership of detailed climate science and collective climate response.
+- No religious, legal, environmental, educational or publication approval is granted by the draft commit.
+
+**D06 first-draft coverage after Chapter 05:** 5/15 learner manuscripts, 5/15 instructor keys, 5/15 preliminary source registers, 10 original SVG working visuals; 0 approved manuscripts.
+
+---
+
 ## D06 Chapter 04 — Environmental Responsibility
 
 Initial Urdu-first seven-file working package committed on 22 December 2026. Detailed remaining work is recorded in `courses/D06-CONTEMPORARY-ETHICAL-QUESTIONS-TECHNOLOGY-ENVIRONMENT-AND-HUMAN-LIFE/books/VOLUME-01/chapters/pending-work/CHAPTER-04-PENDING-WORK.md`.
