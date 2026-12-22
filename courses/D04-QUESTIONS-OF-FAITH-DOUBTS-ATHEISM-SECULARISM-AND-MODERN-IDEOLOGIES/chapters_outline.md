@@ -1191,7 +1191,7 @@ Why it belongs here: the chapter carries its part's purpose — understand athei
 - Volume assignment: Volume II — Modern Philosophies, Ideologies and Religious Discussion (chapter-to-volume allocation is the provisional working map under D-03; confirm during whole-course review).
 - Part assignment: Part 2 — Modern Philosophies, Ideologies and Religious Discussion (mid-part chapter; provisional working grouping under D-04; confirm during whole-course review).
 - Target learner: 14–25.
-- Current chapter status: Detailed working outline expanded; learner manuscript and package pending.
+- Current chapter status: Initial Urdu-primary working package committed; source collation and qualified review pending.
 
 **Educational purpose**
 
@@ -1265,6 +1265,10 @@ Why it belongs here: the chapter carries its part's purpose — understand athei
 
 ---
 
+
+**Production update — 22 December 2026**
+
+The initial Urdu-primary learner manuscript, preliminary instructor key, preliminary source register, package README, pending-work checklist and two SVG working visuals are committed under Volume II chapters. All sources remain UNVERIFIED; all scholarly, educational, safeguarding, language, accessibility, editorial and publication review gates remain open. The chapter does not reproduce unverified religious quotations.
 ### Chapter 14 — Islam and Modern Ideologies
 
 **Chapter identity**
