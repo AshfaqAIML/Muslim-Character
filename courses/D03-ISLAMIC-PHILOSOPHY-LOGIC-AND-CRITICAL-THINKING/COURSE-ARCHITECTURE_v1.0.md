@@ -107,3 +107,12 @@ never declare religious content approved.
 - Original educational SVG assets: **8** (Chapters 02–05, two each).
 - Chapter 06's two proposed visuals remain deferred pending specialist approval. Chapter 07's two visuals remain deferred until its historical positions, terminology and examples receive specialist approval under its research dossier.
 - Approved manuscripts: **0**. D-03, D-04, D-06 and all separate scholarly, educational, editorial, language, safeguarding, accessibility and publication gates remain open.
+
+
+## Production snapshot — 22 December 2026
+
+- D03 learner working drafts: **8/17** (Chapters 01–08); 9 remain.
+- Preliminary source registers: **8**; instructor answer keys: **8**.
+- Educational SVG visuals: **8** (Chapters 02–05 only). Chapter 06 and 07 visuals remain deferred under their dossiers; Chapter 08 visuals are deferred pending philosophical, theological and neuroscience review.
+- Chapter 08 is an Urdu-first working draft only. Its source leads remain UNVERIFIED; no Qur'an or Hadith wording is quoted. Specialist, neuroscience, educational, editorial, Urdu/Arabic, safeguarding and accessibility reviews remain open.
+- D-03, D-04 and D-06 remain open; no manuscript is approved for publication.
