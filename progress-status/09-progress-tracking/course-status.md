@@ -1,3 +1,17 @@
+### D05 — Chapter 02 initial Urdu-first working package — 22 December 2026
+
+**The Muslim and Digital Identity (مسلمان اور ڈیجیٹل شناخت)** now has an initial learner manuscript and six supporting files committed on `main`: separate instructor answer key, preliminary source register, two original SVG working visuals, package README and pending-work checklist.
+
+The manuscript follows the three official topics: the real digital self (profile, accountability and digital footprint); anonymity's psychology (online disinhibition, constructive pseudonymity and harmful concealment); and a dignified identity (ethical continuity, identity statement and wise self-disclosure). It preserves the boundaries with B02 (Adab), B05 (wider Muslim identity), D05 Chapters 03, 05, 06 and 08, and D06 (broader technology ethics).
+
+No Qur'anic or Hadith wording is quoted. Qur'anic passages remain research leads; no chapter-specific Hadith has been selected. John Suler's online-disinhibition paper and official digital-safety guidance are preliminary academic/safeguarding context, not religious proof. Religious source leads remain **UNVERIFIED** pending selected printed-source collation and qualified review.
+
+The practical activity accepts fictional profiles and private reflection; no learner is asked to disclose passwords, account handles, screenshots, private messages, browsing history or sensitive personal details. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, developmental/educational, digital-safety, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. This is not scholarly approval or publication clearance.
+
+**D05 first-draft state: 2/15 learner manuscripts, 2/15 instructor keys, 2/15 preliminary source registers and 4 original SVG working visuals.**
+
+---
+
 ### D03 — Chapter 11 production state — 22 December 2026
 
 | Measure | Current state |
