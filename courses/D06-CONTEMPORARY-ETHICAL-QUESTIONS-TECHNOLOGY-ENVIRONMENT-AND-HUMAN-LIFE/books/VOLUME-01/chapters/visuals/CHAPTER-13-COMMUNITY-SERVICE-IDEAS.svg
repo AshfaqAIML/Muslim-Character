@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Community health service ideas</title>
+  <desc id="desc">Six safe community service ideas: health literacy, voluntary blood donation awareness, clean water and sanitation, support for older or vulnerable people, trusted health information checks, and access assistance through authorised services. A footer lists volunteer safety boundaries.</desc>
+  <rect width="1200" height="900" fill="#fbfaf7"/>
+  <text x="600" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#1e2d40">COMMUNITY HEALTH SERVICE IDEAS</text>
+  <text x="600" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#5a6573">Choose one activity and work with a qualified or authorised partner</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="65" y="150" width="510" height="175" rx="20" fill="#e8f0fb" stroke="#4775a8" stroke-width="3"/>
+    <text x="100" y="195" font-size="27" font-weight="700" fill="#234c7b">1. HEALTH LITERACY</text>
+    <text x="100" y="238" font-size="19" fill="#29384b">Create simple, verified information</text>
+    <text x="100" y="270" font-size="19" fill="#29384b">with a PHC / trained health worker.</text>
+    <rect x="625" y="150" width="510" height="175" rx="20" fill="#eaf4eb" stroke="#5b8c66" stroke-width="3"/>
+    <text x="660" y="195" font-size="27" font-weight="700" fill="#2d6138">2. BLOOD DONATION AWARENESS</text>
+    <text x="660" y="238" font-size="19" fill="#29384b">Coordinate with a licensed blood centre.</text>
+    <text x="660" y="270" font-size="19" fill="#29384b">Keep participation voluntary and screened.</text>
+    <rect x="65" y="360" width="510" height="175" rx="20" fill="#fff1e2" stroke="#bb813f" stroke-width="3"/>
+    <text x="100" y="405" font-size="27" font-weight="700" fill="#81511f">3. CLEAN WATER &amp; SANITATION</text>
+    <text x="100" y="448" font-size="19" fill="#29384b">Support a safe community clean-up</text>
+    <text x="100" y="480" font-size="19" fill="#29384b">or verified water-safety campaign.</text>
+    <rect x="625" y="360" width="510" height="175" rx="20" fill="#f2eafa" stroke="#8d6ba9" stroke-width="3"/>
+    <text x="660" y="405" font-size="27" font-weight="700" fill="#5a3976">4. SUPPORT VULNERABLE PEOPLE</text>
+    <text x="660" y="448" font-size="19" fill="#29384b">Offer agreed practical help or access</text>
+    <text x="660" y="480" font-size="19" fill="#29384b">support without exposing private details.</text>
+    <rect x="65" y="570" width="510" height="175" rx="20" fill="#e8f4f4" stroke="#549194" stroke-width="3"/>
+    <text x="100" y="615" font-size="27" font-weight="700" fill="#25676b">5. CHECK HEALTH CLAIMS</text>
+    <text x="100" y="658" font-size="19" fill="#29384b">Teach source, date and evidence checks</text>
+    <text x="100" y="690" font-size="19" fill="#29384b">before sharing a health message.</text>
+    <rect x="625" y="570" width="510" height="175" rx="20" fill="#f8eaec" stroke="#a55f6d" stroke-width="3"/>
+    <text x="660" y="615" font-size="27" font-weight="700" fill="#753342">6. HELP PEOPLE REACH SERVICES</text>
+    <text x="660" y="658" font-size="19" fill="#29384b">With consent, connect people to</text>
+    <text x="660" y="690" font-size="19" fill="#29384b">authorised local health services.</text>
+  </g>
+  <rect x="65" y="785" width="1070" height="80" rx="16" fill="#20384f"/>
+  <text x="600" y="818" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">VOLUNTEER SAFETY BOUNDARIES</text>
+  <text x="600" y="847" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#eaf0f6">Do not diagnose, prescribe, collect patient records, pressure donors or publish identifiable health details.</text>
+</svg>
