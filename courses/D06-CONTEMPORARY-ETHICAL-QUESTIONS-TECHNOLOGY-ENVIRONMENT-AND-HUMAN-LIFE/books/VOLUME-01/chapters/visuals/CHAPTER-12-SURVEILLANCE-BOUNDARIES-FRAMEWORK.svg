@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Surveillance boundaries: a framework for ethical review</title>
+  <desc id="desc">An educational diagram comparing state and commercial surveillance, followed by eight review questions: legal authority, legitimate purpose, necessity, proportionality, limited scope, time and retention, security and oversight, and remedy.</desc>
+  <rect width="1200" height="900" fill="#f7f8fb"/>
+  <text x="600" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#18243a">SURVEILLANCE: PURPOSE, POWER &amp; LIMITS</text>
+  <text x="600" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#43516a">An educational review map — not legal advice or a compliance certificate</text>
+  <rect x="55" y="135" width="520" height="220" rx="22" fill="#e7eefb" stroke="#456da8" stroke-width="3"/>
+  <text x="315" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#173c70">STATE SURVEILLANCE</text>
+  <text x="90" y="224" font-family="Arial, sans-serif" font-size="20" fill="#203149">• Public safety / law enforcement aims</text>
+  <text x="90" y="264" font-family="Arial, sans-serif" font-size="20" fill="#203149">• Statutory authority and due process</text>
+  <text x="90" y="304" font-family="Arial, sans-serif" font-size="20" fill="#203149">• Rights, oversight and remedies</text>
+  <rect x="625" y="135" width="520" height="220" rx="22" fill="#f2eaf8" stroke="#8662a7" stroke-width="3"/>
+  <text x="885" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#54316f">COMMERCIAL DATA USE</text>
+  <text x="660" y="224" font-family="Arial, sans-serif" font-size="20" fill="#32263d">• Service delivery / advertising</text>
+  <text x="660" y="264" font-family="Arial, sans-serif" font-size="20" fill="#32263d">• Profiling, sharing and retention</text>
+  <text x="660" y="304" font-family="Arial, sans-serif" font-size="20" fill="#32263d">• Real choice, transparency, withdrawal</text>
+  <path d="M315 355 V395 H600" stroke="#52627b" stroke-width="4" fill="none"/>
+  <path d="M885 355 V395 H600" stroke="#52627b" stroke-width="4" fill="none"/>
+  <path d="M600 395 V430" stroke="#52627b" stroke-width="4" fill="none"/>
+  <rect x="190" y="430" width="820" height="104" rx="20" fill="#17324f"/>
+  <text x="600" y="473" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">THE COMMON ETHICAL QUESTION</text>
+  <text x="600" y="508" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#eaf0f8">Is this data collection justified, limited, secure and accountable?</text>
+  <text x="600" y="585" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#18243a">EIGHT QUESTIONS BEFORE ACCEPTING SURVEILLANCE</text>
+  <g font-family="Arial, sans-serif" font-size="19" fill="#203149">
+    <rect x="65" y="620" width="520" height="58" rx="13" fill="#ffffff" stroke="#8b9ab0" stroke-width="2"/>
+    <text x="90" y="656">1. Legal authority — who may authorise it?</text>
+    <rect x="615" y="620" width="520" height="58" rx="13" fill="#ffffff" stroke="#8b9ab0" stroke-width="2"/>
+    <text x="640" y="656">2. Legitimate purpose — what harm is addressed?</text>
+    <rect x="65" y="692" width="520" height="58" rx="13" fill="#ffffff" stroke="#8b9ab0" stroke-width="2"/>
+    <text x="90" y="728">3. Necessity — is a less intrusive method possible?</text>
+    <rect x="615" y="692" width="520" height="58" rx="13" fill="#ffffff" stroke="#8b9ab0" stroke-width="2"/>
+    <text x="640" y="728">4. Proportionality — is the intrusion justified?</text>
+    <rect x="65" y="764" width="520" height="58" rx="13" fill="#ffffff" stroke="#8b9ab0" stroke-width="2"/>
+    <text x="90" y="800">5. Scope — which people, places and data?</text>
+    <rect x="615" y="764" width="520" height="58" rx="13" fill="#ffffff" stroke="#8b9ab0" stroke-width="2"/>
+    <text x="640" y="800">6. Time — when is the record deleted?</text>
+  </g>
+  <text x="600" y="862" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#43516a">Also ask: Who secures and audits access? Where can an affected person seek remedy?</text>
+</svg>
