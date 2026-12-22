@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial first-draft production underway.** Chapter 01 now has an initial learner manuscript, separate instructor key, preliminary source register and two SVG working assets. Chapters 02–09 remain at outline stage. The Chapter 01 package and the volume as a whole have not received scholarly, educational, safeguarding, editorial or publication approval.
 
 ## Book Identity
 
@@ -34,7 +34,11 @@ Identify philosophical assumptions behind common objections; formulate reasoned 
 
 ## Proposed Table of Contents
 
-1. [Why Do People Ask Difficult Questions?](chapter-outlines/CHAPTER-01-OUTLINE.md)
+1. [Why Do People Ask Difficult Questions?](chapter-outlines/CHAPTER-01-OUTLINE.md) — outline
+   - [Learner working draft](chapters/CHAPTER-01-WHY-DO-PEOPLE-ASK-DIFFICULT-QUESTIONS.md)
+   - [Instructor answer key](chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+   - [Preliminary source register](chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+   - [Chapter package index](chapters/README.md)
 2. [How to Approach Doubt and Uncertainty.](chapter-outlines/CHAPTER-02-OUTLINE.md)
 3. [The Question of Allah's Existence.](chapter-outlines/CHAPTER-03-OUTLINE.md)
 4. [The Origin and Order of the Universe.](chapter-outlines/CHAPTER-04-OUTLINE.md)
