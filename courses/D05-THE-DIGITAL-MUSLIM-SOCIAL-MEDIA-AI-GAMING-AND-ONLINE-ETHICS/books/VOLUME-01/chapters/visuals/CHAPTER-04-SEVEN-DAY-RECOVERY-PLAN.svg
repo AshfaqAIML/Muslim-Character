@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">D05 Chapter 04 — Seven-Day Attention Recovery Plan</title>
+  <desc id="desc">A bilingual seven-day planning template. It asks learners to choose one modest goal, identify a trigger, add one environmental adjustment, select a replacement action and review the result without shame. It states this is not a diagnosis or treatment.</desc>
+  <rect width="1200" height="920" fill="#f3f1e9"/>
+  <rect x="36" y="32" width="1128" height="856" rx="26" fill="#ffffff" stroke="#26453c" stroke-width="3"/>
+  <text x="78" y="95" font-family="Arial, sans-serif" font-size="35" font-weight="700" fill="#193c35">SEVEN-DAY ATTENTION EXPERIMENT</text>
+  <text x="78" y="138" font-family="Arial, sans-serif" font-size="22" fill="#52665e">سات دن کا توجہ بحالی تجربہ — small, safe, personal</text>
+  <rect x="78" y="171" width="1044" height="104" rx="15" fill="#f8eee8" stroke="#c9a08d" stroke-width="2"/>
+  <text x="106" y="209" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#7b4735">NOT A DIAGNOSIS OR TREATMENT / نہ تشخیص، نہ علاج</text>
+  <text x="106" y="242" font-family="Arial, sans-serif" font-size="18" fill="#604a41">No personal account data or screenshots are required. Keep your notes private.</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="78" y="300" width="500" height="128" rx="16" fill="#edf3ef" stroke="#a2b7a8" stroke-width="2"/>
+    <text x="106" y="343" font-size="23" font-weight="700" fill="#193c35">1. ONE GOAL / ایک ہدف</text>
+    <text x="106" y="382" font-size="18" fill="#475b53">Choose one modest, realistic change.</text>
+    <text x="106" y="410" font-size="18" fill="#475b53">ایک چھوٹی اور قابلِ عمل تبدیلی چنیں۔</text>
+    <rect x="622" y="300" width="500" height="128" rx="16" fill="#f5f2e8" stroke="#c7b98c" stroke-width="2"/>
+    <text x="650" y="343" font-size="23" font-weight="700" fill="#193c35">2. TRIGGER / محرک</text>
+    <text x="650" y="382" font-size="18" fill="#475b53">Notice the time, place or feeling.</text>
+    <text x="650" y="410" font-size="18" fill="#475b53">وقت، جگہ یا احساس پہچانیں۔</text>
+    <rect x="78" y="448" width="500" height="128" rx="16" fill="#eef2f7" stroke="#a4b2c8" stroke-width="2"/>
+    <text x="106" y="491" font-size="23" font-weight="700" fill="#193c35">3. ENVIRONMENT / ماحول</text>
+    <text x="106" y="530" font-size="18" fill="#475b53">Add one helpful boundary or friction.</text>
+    <text x="106" y="558" font-size="18" fill="#475b53">ایک مفید حد یا مناسب رکاوٹ رکھیں۔</text>
+    <rect x="622" y="448" width="500" height="128" rx="16" fill="#f2f0f7" stroke="#b4a9c8" stroke-width="2"/>
+    <text x="650" y="491" font-size="23" font-weight="700" fill="#193c35">4. REPLACEMENT / متبادل</text>
+    <text x="650" y="530" font-size="18" fill="#475b53">Choose a safe alternative action.</text>
+    <text x="650" y="558" font-size="18" fill="#475b53">ایک محفوظ متبادل عمل منتخب کریں۔</text>
+  </g>
+  <text x="78" y="621" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#193c35">DAILY CHECK-IN / روزانہ مختصر جائزہ</text>
+  <g font-family="Arial, sans-serif" font-size="19" fill="#475b53">
+    <rect x="78" y="646" width="1044" height="42" rx="8" fill="#edf3ef"/>
+    <text x="104" y="674">Day 1</text><text x="266" y="674">Day 2</text><text x="428" y="674">Day 3</text><text x="590" y="674">Day 4</text><text x="752" y="674">Day 5</text><text x="914" y="674">Day 6</text><text x="1052" y="674">Day 7</text>
+    <path d="M78 708 H1122 M78 738 H1122 M78 768 H1122" stroke="#c9d4cc" stroke-width="2"/>
+    <text x="104" y="732" font-size="15">Tried? / کوشش؟</text>
+    <text x="104" y="762" font-size="15">Helpful? / فائدہ؟</text>
+  </g>
+  <rect x="78" y="790" width="1044" height="70" rx="15" fill="#26453c"/>
+  <text x="600" y="821" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">A lapse is information — not a verdict about you.</text>
+  <text x="600" y="847" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#ffffff">لغزش سیکھنے کا موقع ہے، آپ کی شخصیت کا فیصلہ نہیں۔</text>
+</svg>
