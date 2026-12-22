@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">غداً اور طلوع فجر</title>
+  <desc id="desc">آنے والے دن کی نسبت کو طلوع فجر کی حد سے جوڑنے والا زمانی خاکہ۔</desc>
+  <rect width="1200" height="700" fill="#f7f5ef"/>
+  <text x="600" y="65" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="36" fill="#1f2933">غداً — طلوعِ فجر کی حد</text>
+  <text x="600" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#59636e">Lesson 35 · Issue 2622</text>
+  <rect x="90" y="180" width="300" height="145" rx="24" fill="#e8edf2" stroke="#63798a" stroke-width="3"/>
+  <text x="240" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#334957">آج</text>
+  <text x="240" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#526776">موجودہ دن</text>
+  <path d="M410 250 H785" stroke="#77838d" stroke-width="5"/>
+  <path d="M760 235 L790 250 L760 265" fill="none" stroke="#77838d" stroke-width="5"/>
+  <rect x="810" y="180" width="300" height="145" rx="24" fill="#f3eadc" stroke="#a4773f" stroke-width="3"/>
+  <text x="960" y="235" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="30" fill="#68451e">غداً</text>
+  <text x="960" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#68451e">آنے والا دن</text>
+  <line x1="960" y1="328" x2="960" y2="395" stroke="#a4773f" stroke-width="5"/>
+  <path d="M944 380 L960 402 L976 380" fill="none" stroke="#a4773f" stroke-width="5"/>
+  <rect x="690" y="420" width="540" height="135" rx="24" fill="#e8efe9" stroke="#56745f" stroke-width="3"/>
+  <text x="960" y="470" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="31" fill="#1d3b2a">بطلوع الفجر</text>
+  <text x="960" y="515" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#1d3b2a">متن میں بیان کردہ وقت</text>
+  <rect x="90" y="420" width="500" height="135" rx="24" fill="#eef1f4" stroke="#697987" stroke-width="2"/>
+  <text x="340" y="466" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#344451">عبارت کی قرأت</text>
+  <text x="340" y="508" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="27" fill="#344451">أنت طالق غداً</text>
+  <text x="600" y="630" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#59636e">خاکہ صرف «غداً» اور «بطلوع الفجر» کے متنی تعلق کو دکھاتا ہے</text>
+</svg>

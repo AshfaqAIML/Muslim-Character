@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">مکان کی نسبت اور دخول کی شرط</title>
+  <desc id="desc">مختصر القدوری کی دو مکانی مثالوں کا فوری نتیجہ اور مکہ میں داخل ہونے کی شرط کا الگ راستہ۔</desc>
+  <rect width="1200" height="700" fill="#f7f5ef"/>
+  <text x="600" y="62" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="34" fill="#1f2933">مکان کا ذکر اور دخول کی شرط</text>
+  <text x="600" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#59636e">Lesson 35 · Mukhtasar al-Quduri · Issues 2619–2621</text>
+  <rect x="70" y="155" width="500" height="190" rx="24" fill="#e8efe9" stroke="#56745f" stroke-width="3"/>
+  <text x="320" y="205" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="30" fill="#1d3b2a">أنت طالق بمكة</text>
+  <text x="320" y="249" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="25" fill="#1d3b2a">أنت طالق في الدار</text>
+  <line x1="320" y1="270" x2="320" y2="294" stroke="#56745f" stroke-width="3"/>
+  <text x="320" y="323" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#1d3b2a">مکان کی نسبت · فوری حکم</text>
+  <rect x="630" y="155" width="500" height="190" rx="24" fill="#f3eadc" stroke="#a4773f" stroke-width="3"/>
+  <text x="880" y="220" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="30" fill="#68451e">أنت طالق إذا دخلت مكة</text>
+  <text x="880" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#68451e">دخول کی شرط موجود ہے</text>
+  <path d="M880 350 V410" stroke="#a4773f" stroke-width="5" fill="none"/>
+  <path d="M866 396 L880 414 L894 396" stroke="#a4773f" stroke-width="5" fill="none"/>
+  <rect x="690" y="430" width="380" height="100" rx="20" fill="#fffaf2" stroke="#a4773f" stroke-width="2"/>
+  <text x="880" y="470" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="25" fill="#68451e">حتى تدخل مكة</text>
+  <text x="880" y="505" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#68451e">شرط پورا ہونے تک وقوع نہیں</text>
+  <rect x="70" y="430" width="500" height="100" rx="20" fill="#eef1f4" stroke="#697987" stroke-width="2"/>
+  <text x="320" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#344451">اہم فرق</text>
+  <text x="320" y="505" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#344451">جگہ کا نام ≠ داخل ہونے کی شرط</text>
+  <text x="600" y="625" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#59636e">تعلیمی خاکہ — کلاسیکی متن کی عبارت کا خلاصہ، فتویٰ نہیں</text>
+</svg>
