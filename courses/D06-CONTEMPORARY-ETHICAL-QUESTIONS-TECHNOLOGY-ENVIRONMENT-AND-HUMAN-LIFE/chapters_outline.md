@@ -236,7 +236,7 @@ Why it belongs here: the chapter carries its part's purpose — introduce ethica
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Foundations of Islamic Ethics (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working draft — review pending (22 December 2026).
 
 **Educational purpose**
 
@@ -304,9 +304,9 @@ Why it belongs here: the chapter carries its part's purpose — introduce ethica
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (Chapter 02's two working visuals are committed; browser and accessibility checks remain open).
 - Cross-references to preserve: D05 (Technology ethics).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial Urdu-first manuscript, instructor key, preliminary source register and two SVG working visuals committed; source verification, scholarly, medical, educational, editorial and publication reviews remain open.
 
 ---
 
@@ -1568,10 +1568,10 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The named contemporary bioethical and environmental sources are not yet assembled. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Chapter 01 has an initial Urdu-first seven-file working package; Chapters 02–15 remain outline-only. The architecture and outlines remain planning documents, and no scholarly approval or publication status may be claimed for any part of this course.
+Current production state of this course: Chapters 01–02 have initial Urdu-first seven-file working packages; Chapters 03–15 remain outline-only. The architecture and outlines remain planning documents, and no scholarly approval or publication status may be claimed for any part of this course.
 
 ---
 
-**Production note — 22 December 2026:** Chapter 01 initial working package committed; Chapters 02–15 outline-only. This status note does not alter the controlling chapter titles or approve the proposed volume/parts decisions.
+**Production note — 22 December 2026:** Chapters 01–02 initial working packages committed; Chapters 03–15 outline-only. This status note does not alter the controlling chapter titles or approve the proposed volume/parts decisions.
 
 **End of D06 Consolidated Chapters Outline — Version 1.0 (19 December 2026; production note added 22 December 2026).**
