@@ -2,7 +2,7 @@
 ## Islamic Ethics and the Challenges of the Twenty-First Century
 
 **Volume:** I of I · **Planned chapters:** 15  
-**Current production state:** Chapters 01–06 have initial Urdu-first working packages; Chapters 07–15 remain outline-only.  
+**Current production state:** Chapters 01–07 have initial Urdu-first working packages; Chapters 08–15 remain outline-only.  
 **Approval state:** No D06 chapter manuscript is approved.
 
 ## Chapter status
@@ -15,7 +15,7 @@
 | 04 | Environmental Responsibility | [Learner manuscript](CHAPTER-04-ENVIRONMENTAL-RESPONSIBILITY.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 05 | Water, Land and Natural Resources | [Learner manuscript](CHAPTER-05-WATER-LAND-AND-NATURAL-RESOURCES.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 06 | Climate Change and Collective Responsibility | [Learner manuscript](CHAPTER-06-CLIMATE-CHANGE-AND-COLLECTIVE-RESPONSIBILITY.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 07 | Healthcare and Medical Ethics | [Outline](../chapter-outlines/CHAPTER-07-OUTLINE.md) | — | — | 0 | Outline only |
+| 07 | Healthcare and Medical Ethics | [Learner manuscript](CHAPTER-07-HEALTHCARE-AND-MEDICAL-ETHICS.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 08 | Reproductive Technologies and Family Ethics | [Outline](../chapter-outlines/CHAPTER-08-OUTLINE.md) | — | — | 0 | Outline only |
 | 09 | Organ Donation and Transplantation | [Outline](../chapter-outlines/CHAPTER-09-OUTLINE.md) | — | — | 0 | Outline only |
 | 10 | Genetics and Emerging Biotechnology | [Outline](../chapter-outlines/CHAPTER-10-OUTLINE.md) | — | — | 0 | Outline only |
@@ -25,6 +25,16 @@
 | 14 | New Ethical Questions and Qualified Ijtihad | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
 | 15 | Responsible Decision-Making in Contemporary Society | [Outline](../chapter-outlines/CHAPTER-15-OUTLINE.md) | — | — | 0 | Outline only |
 
+
+## Chapter 07 package
+
+- [Package README](CHAPTER-07-README.md)
+- [Pending work](pending-work/CHAPTER-07-PENDING-WORK.md)
+- [Patient rights card](visuals/CHAPTER-07-PATIENT-RIGHTS-CARD.svg)
+- [End-of-life values guide](visuals/CHAPTER-07-END-OF-LIFE-VALUES-GUIDE.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-07-OUTLINE.md)
+
+The chapter covers patient rights, privacy, informed consent, physician ethics, truthful communication, treatment refusal and end-of-life questions. It distinguishes euthanasia from treatment withdrawal and palliative care, and records the Indian Supreme Court's 11 March 2026 *Harish Rana* decision with legal caveats. Religious source leads remain UNVERIFIED.
 
 ## Chapter 06 package
 
@@ -84,5 +94,5 @@ The chapter distinguishes the religious prohibition of suicide from the pastoral
 - [Ethics method flowchart](visuals/CHAPTER-01-ETHICS-METHOD-FLOWCHART.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-01-OUTLINE.md)
 
-**First-draft coverage:** 6/15 learner manuscripts, 6/15 instructor answer keys, 6/15 preliminary source registers, 12 original SVG visuals.  
+**First-draft coverage:** 7/15 learner manuscripts, 7/15 instructor answer keys, 7/15 preliminary source registers, 14 original SVG visuals.  
 **Approved manuscripts:** 0. All source verification, specialist scholarly, educational, language, safeguarding, accessibility, editorial and publication gates remain open.
