@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Public health ethics: a community decision framework</title>
+  <desc id="desc">Six connected checks for community health decisions: evidence, preventing harm, necessity and proportionality, equity and access, clear communication and privacy, and review and accountability.</desc>
+  <rect width="1200" height="900" fill="#f7f9fc"/>
+  <text x="600" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#18283e">PUBLIC HEALTH ETHICS</text>
+  <text x="600" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#526176">A community decision framework — not a clinical protocol</text>
+  <rect x="95" y="150" width="1010" height="115" rx="22" fill="#173c5e"/>
+  <text x="600" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#fff">COMMON AIM</text>
+  <text x="600" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#eaf2f8">Protect health and dignity while keeping decisions fair and accountable</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="70" y="335" width="325" height="150" rx="18" fill="#e7effb" stroke="#4b77a9" stroke-width="3"/>
+    <text x="232" y="380" font-size="25" font-weight="700" fill="#1d4774">1. EVIDENCE</text>
+    <text x="232" y="420" font-size="18" fill="#2c3d54">What is known?</text>
+    <text x="232" y="450" font-size="18" fill="#2c3d54">How current and reliable?</text>
+    <rect x="438" y="335" width="325" height="150" rx="18" fill="#eaf4ec" stroke="#548967" stroke-width="3"/>
+    <text x="600" y="380" font-size="25" font-weight="700" fill="#285a3b">2. PREVENT HARM</text>
+    <text x="600" y="420" font-size="18" fill="#2c3d54">Who may be affected?</text>
+    <text x="600" y="450" font-size="18" fill="#2c3d54">How can risk be reduced?</text>
+    <rect x="805" y="335" width="325" height="150" rx="18" fill="#fff1e2" stroke="#bd8140" stroke-width="3"/>
+    <text x="967" y="380" font-size="25" font-weight="700" fill="#81501c">3. PROPORTION</text>
+    <text x="967" y="420" font-size="18" fill="#2c3d54">Is the measure necessary?</text>
+    <text x="967" y="450" font-size="18" fill="#2c3d54">Is its scope/time limited?</text>
+    <rect x="70" y="535" width="325" height="150" rx="18" fill="#f1eaf8" stroke="#8b69a5" stroke-width="3"/>
+    <text x="232" y="580" font-size="25" font-weight="700" fill="#583678">4. EQUITY</text>
+    <text x="232" y="620" font-size="18" fill="#2c3d54">Who cannot access help?</text>
+    <text x="232" y="650" font-size="18" fill="#2c3d54">Who needs extra support?</text>
+    <rect x="438" y="535" width="325" height="150" rx="18" fill="#e7f4f5" stroke="#4d9296" stroke-width="3"/>
+    <text x="600" y="580" font-size="25" font-weight="700" fill="#22666a">5. COMMUNICATE</text>
+    <text x="600" y="620" font-size="18" fill="#2c3d54">Use clear local language</text>
+    <text x="600" y="650" font-size="18" fill="#2c3d54">Respect privacy and consent</text>
+    <rect x="805" y="535" width="325" height="150" rx="18" fill="#f8e9ec" stroke="#a65c6b" stroke-width="3"/>
+    <text x="967" y="580" font-size="25" font-weight="700" fill="#773243">6. REVIEW</text>
+    <text x="967" y="620" font-size="18" fill="#2c3d54">Who is accountable?</text>
+    <text x="967" y="650" font-size="18" fill="#2c3d54">When is it reviewed?</text>
+  </g>
+  <path d="M232 265 V305 H600 V335 M600 265 V335 M967 265 V305 H600" fill="none" stroke="#60758b" stroke-width="3"/>
+  <path d="M232 485 V515 M600 485 V515 M967 485 V515" fill="none" stroke="#60758b" stroke-width="3"/>
+  <rect x="95" y="735" width="1010" height="95" rx="18" fill="#18364e"/>
+  <text x="600" y="775" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">GOOD PUBLIC HEALTH IS NOT ONLY ABOUT CONTROL</text>
+  <text x="600" y="808" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#eaf2f8">It also provides support, access, trust, dignity and ways to appeal or improve.</text>
+</svg>
