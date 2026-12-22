@@ -1,3 +1,15 @@
+### D06 — Chapter 09 initial Urdu-first working package — 22 December 2026
+
+**Organ Donation and Transplantation (اعضاء کا عطیہ اور پیوند کاری)** now has an initial seven-file working package committed to `main`: Urdu learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, chapter README and pending-work checklist.
+
+The manuscript follows the controlling three-topic outline: (1) life-saving value, dignity of human remains and necessity; (2) conditional-permission and restrictive scholarly positions, including the limited treatment of living donation; and (3) family discussion, recorded wishes, donor pledge status, blood and bone-marrow / blood-forming cell donation. It distinguishes medical suitability, Indian law and fiqh. It explains THOTA/NOTTO procedures, brain-stem death certification, and the distinction between a donor pledge and the next-of-kin consent described in NOTTO guidance.
+
+IIFA Resolution 26 (1/4), Islamic Fiqh Academy (India)'s 1989 seminar text, and selected individual Hanafi fatwas are separately scoped; none is presented as a universal Hanafi or Barelvi Hanafi consensus. Specific Barelvi Hanafi review remains open. Qur'anic, Hadith and classical sources remain UNVERIFIED pending exact-edition collation.
+
+**D06 first-draft baseline after Chapter 09:** 9/15 learner manuscripts, 9/15 instructor keys, 9/15 preliminary source registers, 18 original SVG working visuals; 0 approved manuscripts. Medical, legal, scholarly, educational, language, safeguarding, accessibility, editorial and publication gates remain OPEN.
+
+---
+
 ### D06 — Chapter 08 initial Urdu-first working package — 22 December 2026
 
 **Reproductive Technologies and Family Ethics (تولیدی ٹیکنالوجیز اور خاندانی اخلاقیات)** now has an initial seven-file working package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, package README and pending-work checklist.
