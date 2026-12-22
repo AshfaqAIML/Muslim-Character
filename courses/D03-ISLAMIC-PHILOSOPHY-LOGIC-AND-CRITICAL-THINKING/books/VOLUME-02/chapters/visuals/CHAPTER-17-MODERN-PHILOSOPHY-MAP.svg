@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1180" viewBox="0 0 1700 1180" role="img" aria-labelledby="title desc">
+<title id="title">فلسفۂ جدید کے منتخب رجحانات — Modern Philosophy Map</title>
+<desc id="desc">A non-linear Urdu-first map of selected modern philosophical strands: epistemological debates from Descartes through empiricism and Kant; genealogical and critical approaches from Nietzsche to later postmodern debates; and analytic philosophy from Frege, Russell, Moore and Wittgenstein into diverse later areas. The map explicitly notes that this is a selective teaching map, not a complete world history of philosophy.</desc>
+<rect width="1700" height="1180" rx="34" fill="#f4f5f6"/>
+<rect x="34" y="34" width="1632" height="1112" rx="28" fill="#fff" stroke="#2e4155" stroke-width="3"/>
+<text x="850" y="100" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="43" font-weight="700" fill="#1e3146" direction="rtl">فلسفۂ جدید کے منتخب رجحانات</text>
+<text x="850" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#586b7e">Modern Philosophy Map · A selective, non-linear teaching map</text>
+<rect x="110" y="181" width="1480" height="72" rx="18" fill="#edf1f4" stroke="#bdc7cf" stroke-width="2"/>
+<text x="850" y="225" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="24" font-weight="700" fill="#263a4e" direction="rtl">یہ نقشہ چند منتخب یورپی مباحث دکھاتا ہے؛ فلسفے کی مکمل عالمی تاریخ نہیں۔</text>
+<text x="850" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#5d6c7b">Approximate historical placement; lines indicate teaching relationships, not a single inevitable progression.</text>
+<g font-family="Arial, sans-serif" font-size="18" fill="#506174" text-anchor="middle">
+<text x="270" y="340">1600–1700</text><text x="635" y="340">1700–1800</text><text x="1010" y="340">1800–1900</text><text x="1400" y="340">1900 onward</text>
+</g>
+<line x1="145" y1="360" x2="1555" y2="360" stroke="#9aa8b4" stroke-width="3"/>
+<g stroke="#9aa8b4" stroke-width="2">
+<line x1="270" y1="351" x2="270" y2="370"/><line x1="635" y1="351" x2="635" y2="370"/><line x1="1010" y1="351" x2="1010" y2="370"/><line x1="1400" y1="351" x2="1400" y2="370"/>
+</g>
+<rect x="95" y="395" width="1510" height="216" rx="22" fill="#edf3f8" stroke="#718ba3" stroke-width="3"/>
+<rect x="95" y="395" width="1510" height="54" rx="22" fill="#dce7f0"/>
+<text x="850" y="431" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="28" font-weight="700" fill="#203a54" direction="rtl">علمیات کا رخ — علم، یقین اور ادراک کی حدود</text>
+<g>
+<rect x="150" y="478" width="300" height="100" rx="16" fill="#fff" stroke="#8da1b4" stroke-width="2"/>
+<text x="300" y="518" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="24" font-weight="700" fill="#24394f" direction="rtl">ڈیکارٹ</text>
+<text x="300" y="551" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#566a7d">Methodical doubt · Cogito</text>
+<rect x="500" y="478" width="300" height="100" rx="16" fill="#fff" stroke="#8da1b4" stroke-width="2"/>
+<text x="650" y="518" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="24" font-weight="700" fill="#24394f" direction="rtl">لاک، برکلے، ہیوم</text>
+<text x="650" y="551" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#566a7d">Experience · Induction · Causation</text>
+<rect x="850" y="478" width="300" height="100" rx="16" fill="#fff" stroke="#8da1b4" stroke-width="2"/>
+<text x="1000" y="518" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="24" font-weight="700" fill="#24394f" direction="rtl">کانٹ</text>
+<text x="1000" y="551" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#566a7d">Conditions and limits of experience</text>
+<rect x="1200" y="478" width="340" height="100" rx="16" fill="#fff" stroke="#8da1b4" stroke-width="2"/>
+<text x="1370" y="518" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="23" font-weight="700" fill="#24394f" direction="rtl">بعد کی علمیات</text>
+<text x="1370" y="551" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#566a7d">Knowledge · Mind · Science · Limits</text>
+<path d="M450 528 H500 M800 528 H850 M1150 528 H1200" fill="none" stroke="#718ba3" stroke-width="4" stroke-linecap="round"/>
+</g>
+<rect x="95" y="640" width="1510" height="216" rx="22" fill="#f6f0e8" stroke="#a38c69" stroke-width="3"/>
+<rect x="95" y="640" width="1510" height="54" rx="22" fill="#eee3d2"/>
+<text x="850" y="676" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="28" font-weight="700" fill="#4c3e2b" direction="rtl">تنقیدی اور نسب نامۂ فکر کا رخ — اقدار، زبان، تاریخ اور طاقت</text>
+<rect x="150" y="723" width="300" height="100" rx="16" fill="#fff" stroke="#b6a384" stroke-width="2"/>
+<text x="300" y="763" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="24" font-weight="700" fill="#4c3e2b" direction="rtl">نطشے</text>
+<text x="300" y="796" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#78684f">19th c. · Genealogy · Values</text>
+<rect x="500" y="723" width="300" height="100" rx="16" fill="#fff" stroke="#b6a384" stroke-width="2"/>
+<text x="650" y="763" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="24" font-weight="700" fill="#4c3e2b" direction="rtl">فوکو</text>
+<text x="650" y="796" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#78684f">History · Institutions · Power</text>
+<rect x="850" y="723" width="300" height="100" rx="16" fill="#fff" stroke="#b6a384" stroke-width="2"/>
+<text x="1000" y="763" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="24" font-weight="700" fill="#4c3e2b" direction="rtl">دریدا</text>
+<text x="1000" y="796" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#78684f">Deconstruction · Text</text>
+<rect x="1200" y="723" width="340" height="100" rx="16" fill="#fff" stroke="#b6a384" stroke-width="2"/>
+<text x="1370" y="763" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="23" font-weight="700" fill="#4c3e2b" direction="rtl">لیوتار اور مابعد جدید مباحث</text>
+<text x="1370" y="796" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#78684f">Knowledge · Metanarratives · Plurality</text>
+<path d="M450 773 H500 M800 773 H850 M1150 773 H1200" fill="none" stroke="#a38c69" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 8"/>
+<rect x="95" y="885" width="1510" height="180" rx="22" fill="#edf4ee" stroke="#7a967d" stroke-width="3"/>
+<rect x="95" y="885" width="1510" height="54" rx="22" fill="#dfeadf"/>
+<text x="850" y="921" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="28" font-weight="700" fill="#2c4931" direction="rtl">تحلیلی فلسفہ — منطق، زبان، معنی اور تصورات</text>
+<rect x="150" y="965" width="300" height="78" rx="16" fill="#fff" stroke="#97ae9a" stroke-width="2"/>
+<text x="300" y="997" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="22" font-weight="700" fill="#2f4a34" direction="rtl">فریگے، رسل، مور</text>
+<text x="300" y="1024" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5c7561">Logic · Meaning · Analysis</text>
+<rect x="500" y="965" width="300" height="78" rx="16" fill="#fff" stroke="#97ae9a" stroke-width="2"/>
+<text x="650" y="997" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="22" font-weight="700" fill="#2f4a34" direction="rtl">وٹگنسٹائن</text>
+<text x="650" y="1024" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5c7561">Language · Use · Practice</text>
+<rect x="850" y="965" width="300" height="78" rx="16" fill="#fff" stroke="#97ae9a" stroke-width="2"/>
+<text x="1000" y="997" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="22" font-weight="700" fill="#2f4a34" direction="rtl">منطقی تجربیت</text>
+<text x="1000" y="1024" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5c7561">Specific 20th-century movement</text>
+<rect x="1200" y="965" width="340" height="78" rx="16" fill="#fff" stroke="#97ae9a" stroke-width="2"/>
+<text x="1370" y="997" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="22" font-weight="700" fill="#2f4a34" direction="rtl">بعد کی تحلیلی مباحث</text>
+<text x="1370" y="1024" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5c7561">Ethics · Mind · Metaphysics · Religion</text>
+<path d="M450 1004 H500 M800 1004 H850 M1150 1004 H1200" fill="none" stroke="#7a967d" stroke-width="4" stroke-linecap="round"/>
+<text x="850" y="1100" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="20" fill="#34495c" direction="rtl">نوٹ: نطشے مابعد جدید مفکر نہیں؛ وہ بعد کے بعض تنقیدی مباحث کا اہم پیش رو ہے۔</text>
+</svg>
