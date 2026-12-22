@@ -56,7 +56,7 @@
 | Prerequisites | B01, B02 and B05 |
 | Primary discipline | Digital ethics and contemporary Fiqh |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | First-draft production underway — Chapters 01–03 initial packages committed; review pending |
+| Current production state | First-draft production underway — Chapters 01–04 initial packages committed; review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -404,7 +404,7 @@ Why it belongs here: the chapter carries its part's purpose — establish the di
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Digital Environments (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working package committed — source collation and all review gates pending.
 
 **Educational purpose**
 
@@ -472,9 +472,9 @@ Why it belongs here: the chapter carries its part's purpose — navigate social 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
-- Cross-references to preserve: D06 (Technology ethics).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Two original non-depicting SVG working visuals are committed for Chapter 04; eight working SVG visuals now exist across Chapters 01–04.
+- Cross-references to preserve: B05 (health, free time and wider youth purpose); D05 Chapter 03 (attention-economy introduction); Chapter 05 (online speech and harm boundaries); D06 (broader technology ethics).
+- Current production state: initial Urdu-first manuscript and six supporting files committed; preliminary source register created with religious leads UNVERIFIED; source collation, scholarly and clinical/developmental review, educational review, editorial review, safeguarding, accessibility and publication remain OPEN.
 
 ---
 
