@@ -1786,8 +1786,30 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The reliable editions/translations of the classical philosophical works named in the catalogue are not yet selected. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course as of 22 December 2026: **7/17 Urdu-first working drafts prepared** (Chapters 01–07); Chapters 08–17 are authorised for sequential drafting. The course has 7 preliminary source registers, 7 instructor answer keys and 8 educational SVG visuals. Chapter 06 and Chapter 07 visuals remain deferred under their respective research dossiers pending specialist decisions. The two-volume placement and parts grouping remain provisional pending D-03/D-04. D-06 specialist review and all scholarly, educational, editorial, language, safeguarding, accessibility and publication gates remain open. No scholarly approval or publication status may be claimed for any part of this course from the existence of the drafts or planning documents alone.
+Current production state of this course as of 22 December 2026: **8/17 Urdu-first working drafts prepared** (Chapters 01–08); Chapters 09–17 are authorised for sequential drafting. The course has 8 preliminary source registers, 8 instructor answer keys and 8 educational SVG visuals. Chapter 06 and Chapter 07 visuals remain deferred under their respective research dossiers; Chapter 08 visuals are deferred pending philosophical, theological and neuroscience review. The two-volume placement and parts grouping remain provisional pending D-03/D-04. D-06 specialist review and all scholarly, educational, editorial, language, safeguarding, accessibility and publication gates remain open. No scholarly approval or publication status may be claimed for any part of this course from the existence of the drafts or planning documents alone.
 
 ---
 
 **End of D03 Consolidated Chapters Outline — Version 1.0 (19 December 2026).**
+
+
+---
+
+## Chapter 08 — production update (22 December 2026)
+
+**The Soul, Consciousness and Human Nature — روح، شعور اور انسانی فطرت**
+
+- Learner manuscript: `books/VOLUME-01/chapters/CHAPTER-08-THE-SOUL-CONSCIOUSNESS-AND-HUMAN-NATURE.md`
+- Instructor answer key: `books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md`
+- Preliminary source register: `books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md`
+- Package README: `books/VOLUME-01/chapters/CHAPTER-08-README.md`
+
+The Urdu-first working draft covers self-unity and personal identity; Avicenna's flying-man thought experiment; substance dualism, physicalism and functionalism; qualia, the hard problem and explanatory gap; consciousness science; body-soul integration; source-specific uses of nafs, rūḥ, qalb and ʿaql; the Qur'anic descriptions of the nafs; and the distinction between soul survival, personal identity and bodily resurrection.
+
+**Evidence status:** 24 preliminary source leads remain UNVERIFIED. No Qur'anic or Hadith wording is quoted. No primary printed edition has been locked. The manuscript is not scholarly, educational or publication approved.
+
+**Visual decision:** Both planned visuals (Soul arguments map; Consciousness problem explainer) are deferred until philosophical, theological and neuroscience reviewers approve their concepts and labels. This follows the Chapter 08 research dossier.
+
+**Review status:** Philosophy of mind, Avicennian philosophy, Sunni kalam, tafsir, neuroscience, Urdu/Arabic, educational, editorial, safeguarding and accessibility reviews remain pending. D-03, D-04 and D-06 remain open.
+
+**Updated production count:** 8/17 learner working drafts; 8 preliminary source registers; 8 instructor answer keys; 8 SVG visuals; 0 approved manuscripts.
