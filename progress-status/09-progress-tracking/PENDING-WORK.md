@@ -2284,3 +2284,23 @@ Committed package under the proposed Volume II workspace:
 - [Volume II chapter index](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/README.md)
 
 **Current D04 baseline after Chapter 11:** 16/16 outlines audited; 11/16 learner working drafts; 11/16 instructor keys; 11/16 preliminary source registers; 22 original SVG working assets; 0 approved manuscripts. Volume I Chapters 01–09 and Volume II Chapters 10–11 are initial working packages. Chapters 12–16 remain outline-only. All source collation and review gates remain open.
+
+
+### D04 — Chapter 12 initial Urdu-primary working package — 22 December 2026
+
+**Secularism and Its Different Meanings — سیکولرزم اور اس کے مختلف مفاہیم** has been drafted in the proposed Volume II workspace.
+
+- [Learner manuscript](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/CHAPTER-12-SECULARISM-AND-ITS-DIFFERENT-MEANINGS.md)
+- [Instructor answer key](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Secularism's three senses visual](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/visuals/CHAPTER-12-SECULARISM-THREE-SENSES.svg)
+- [Minority guidance visual](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/visuals/CHAPTER-12-MINORITY-GUIDANCE-SUMMARY.svg)
+- [Package README](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/CHAPTER-12-README.md)
+- [Pending-work checklist](../../courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapters/pending-work/CHAPTER-12-PENDING-WORK.md)
+- [Controlling detailed outline](courses/D04-QUESTIONS-OF-FAITH-DOUBTS-ATHEISM-SECULARISM-AND-MODERN-IDEOLOGIES/books/VOLUME-02/chapter-outlines/CHAPTER-12-OUTLINE.md)
+
+The manuscript distinguishes state–religion institutional arrangements, secularisation as a varied social process and ideological exclusion of religion from public life. It evaluates the three senses separately through justice, conscience, covenant, public benefit and civic responsibility; contrasts European church–state history with the different institutional history of Muslim societies; and discusses citizenship, dawah, cooperation in recognised good and religious identity without isolation or assimilation. The Indian constitutional section provides a limited introductory summary of Articles 25–30 and is not legal advice.
+
+No Qur'anic Arabic, translation, Hadith wording or named scholarly fatwa is quoted or attributed. Academic and legal leads are recorded, but every source remains UNVERIFIED pending full collation, edition/context checks and qualified review. Both SVGs passed structural checks for XML, title and description elements; visual rendering, typography and accessibility review remain pending.
+
+**D04 production baseline after Chapter 12:** 16/16 outlines audited and expanded for Chapters 12–16; 12/16 learner working drafts; 12/16 preliminary source registers; 12/16 instructor keys; 24 original SVG working assets; 0 approved manuscripts. Volume II now has initial packages for Chapters 10–12; Chapters 13–16 have detailed outlines and await manuscript packages. D-03, D-04 and D-06 and all required review gates remain open.
