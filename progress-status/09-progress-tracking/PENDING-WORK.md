@@ -1,3 +1,21 @@
+## D05 Chapter 10 — Artificial Intelligence and Human Responsibility
+
+Initial seven-file Urdu-first package committed 22 December 2026. Individual tasks are recorded in `courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-10-PENDING-WORK.md`.
+
+- Review UNESCO Recommendation and NIST AI 600-1 in full; preserve scope and context.
+- Verify the issuer, version, provenance and legal status of IndiaAI Responsible AI framework material; do not call a policy/guidance document enacted law without evidence.
+- Review UNICEF AI and Children Guidance v3 for child-centred safeguards.
+- Review ILO 17 April and 1 June 2026 briefs in full; treat exposure indicators as possible-change signals, not job-loss forecasts; preserve country/sample limits.
+- Keep consciousness/understanding claims philosophically qualified; preserve the practical distinction between AI output and human moral/legal accountability.
+- Review algorithmic bias examples and fairness-audit language with AI governance and local education experts.
+- Obtain qualified Sunni Hanafi/Ahl-e-Sunnat review of amanah, adl, accountability, privacy, harm and other ethical principles in concrete AI use; all religious anchors remain UNVERIFIED.
+- Test age-appropriate examples and child safety; do not ask learners to upload personal data or private prompts.
+- Review error-log exercise for a school-approved low-risk tool and provide a no-tool alternative where required.
+- Render both SVGs and inspect Urdu RTL shaping, mixed-direction text, clipping, contrast, screen-reader descriptions and mobile layout.
+- Complete AI technical/governance, privacy, fairness, employment/economic, educational, safeguarding, Urdu/accessibility, scholarly and editorial sign-offs.
+
+**Current D05 baseline after Chapter 10:** 10/15 learner manuscripts, 10/15 instructor keys, 10/15 preliminary source registers, 20 SVG working visuals; 0 approved manuscripts. Chapters 11–15 remain outline-only.
+
 ## D05 Chapter 09 — Gaming, Entertainment and Responsible Use
 
 Initial seven-file Urdu-first package committed 22 December 2026. Individual tasks are recorded in `courses/D05-THE-DIGITAL-MUSLIM-SOCIAL-MEDIA-AI-GAMING-AND-ONLINE-ETHICS/books/VOLUME-01/chapters/pending-work/CHAPTER-09-PENDING-WORK.md`.
@@ -14,7 +32,7 @@ Initial seven-file Urdu-first package committed 22 December 2026. Individual tas
 - Render both SVGs in a real browser/document pipeline; inspect Urdu RTL glyphs, clipping, contrast, screen-reader text and mobile scaling.
 - Complete Urdu proofreading, instructor-key traceability, educational, developmental, scholarly, editorial, safeguarding and publication sign-offs.
 
-**Current D05 baseline after Chapter 09:** 9/15 learner manuscripts, 9/15 instructor keys, 9/15 preliminary source registers, 18 SVG working visuals; 0 approved manuscripts. Chapters 10–15 remain outline-only.
+**Current D05 baseline after Chapter 10:** 10/15 learner manuscripts, 10/15 instructor keys, 10/15 preliminary source registers, 20 SVG working visuals; 0 approved manuscripts. Chapters 11–15 remain outline-only.
 
 ## D05 Chapter 08 — Online Friendships and Relationships
 
