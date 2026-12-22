@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1400 560" role="img" aria-labelledby="title desc">
+<title id="title">مرکب شرط کی زمانی ترتیب</title>
+<desc id="desc">شرط باندھنے، بائن جدائی، عدت مکمل ہونے، پہلے جزو کے وقوع، نئے نکاح اور دوسرے جزو کے وقوع کی ترتیب دکھائی گئی ہے۔</desc>
+<rect width="1400" height="560" fill="#fbfaf6"/>
+<text x="700" y="58" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#183b31">شرط کے آغاز سے تکمیل تک</text>
+<text x="700" y="96" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#52645c">ملک کی حیثیت ہر مرحلے پر الگ دیکھی جاتی ہے</text>
+<line x1="105" y1="270" x2="1295" y2="270" stroke="#8a9b91" stroke-width="5" stroke-linecap="round"/>
+<g font-family="sans-serif" text-anchor="middle">
+<g fill="#e8f1eb" stroke="#557d67" stroke-width="2">
+<circle cx="145" cy="270" r="19"/><circle cx="360" cy="270" r="19"/><circle cx="575" cy="270" r="19"/><circle cx="790" cy="270" r="19"/><circle cx="1005" cy="270" r="19"/><circle cx="1220" cy="270" r="19"/>
+</g>
+<g font-size="19" font-weight="700" fill="#183b31">
+<text x="145" y="165">آغاز</text><text x="360" y="165">جدائی</text><text x="575" y="165">عدت مکمل</text><text x="790" y="165">پہلا جزو</text><text x="1005" y="165">نیا نکاح</text><text x="1220" y="165">دوسرا جزو</text>
+</g>
+<g font-size="16" fill="#34423b">
+<text x="145" y="205">شرط باندھی</text><text x="360" y="205">بائن طلاق</text><text x="575" y="205">سابق ملک ختم</text><text x="790" y="205">ابو عمرو سے گفتگو</text><text x="1005" y="205">ملک دوبارہ قائم</text><text x="1220" y="205">ابو یوسف سے گفتگو</text>
+</g>
+<g font-size="17" font-weight="700">
+<text x="145" y="330" fill="#285b3c">ملک موجود</text>
+<text x="360" y="330" fill="#9a5a35">جدائی</text>
+<text x="575" y="330" fill="#9a5a35">ملک نہیں</text>
+<text x="790" y="330" fill="#9a5a35">ملک نہیں</text>
+<text x="1005" y="330" fill="#285b3c">ملک موجود</text>
+<text x="1220" y="330" fill="#285b3c">شرط مکمل</text>
+</g>
+</g>
+<rect x="85" y="390" width="1230" height="92" rx="16" fill="#edf0eb" stroke="#bdc8bf"/>
+<text x="700" y="427" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#183b31">شرحی نکتہ</text>
+<text x="700" y="460" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#34423b">تعلیق کے وقت ملک — درمیانی مدت میں شرط کا بقا — شرط مکمل ہونے پر ملک</text>
+<text x="700" y="525" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#69756e">یہ خاکہ الہدایہ میں بیان کردہ ایک مخصوص اختلافی مثال کی تدریسی ترتیب ہے۔</text>
+</svg>

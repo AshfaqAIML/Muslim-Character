@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">چار صورتیں: ملک اور مرکب شرط</title>
+<desc id="desc">چار خانوں میں مرکب شرط کے پہلے اور دوسرے جزو کے نکاح کے ملک میں یا ملک سے باہر واقع ہونے کی صورتیں۔ چوتھی صورت اختلافی ہے۔</desc>
+<rect width="1200" height="760" fill="#fbfaf6"/>
+<text x="600" y="58" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#183b31">مرکب شرط: چار ممکنہ صورتیں</text>
+<text x="600" y="96" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#52645c">پہلا جزو اور دوسرا جزو کس وقت نکاح کے ملک میں واقع ہوئے؟</text>
+<g font-family="sans-serif">
+<rect x="70" y="145" width="510" height="230" rx="18" fill="#e8f1eb" stroke="#557d67" stroke-width="2"/>
+<text x="325" y="190" text-anchor="middle" font-size="23" font-weight="700" fill="#183b31">صورت اول</text>
+<text x="325" y="238" text-anchor="middle" font-size="22" fill="#183b31">پہلا جزو: ملک میں</text>
+<text x="325" y="274" text-anchor="middle" font-size="22" fill="#183b31">دوسرا جزو: ملک میں</text>
+<text x="325" y="333" text-anchor="middle" font-size="23" font-weight="700" fill="#285b3c">شرط مکمل — طلاق واقع</text>
+<rect x="620" y="145" width="510" height="230" rx="18" fill="#f0f0ed" stroke="#8b918b" stroke-width="2"/>
+<text x="875" y="190" text-anchor="middle" font-size="23" font-weight="700" fill="#34423b">صورت دوم</text>
+<text x="875" y="238" text-anchor="middle" font-size="22" fill="#34423b">پہلا جزو: ملک سے باہر</text>
+<text x="875" y="274" text-anchor="middle" font-size="22" fill="#34423b">دوسرا جزو: ملک سے باہر</text>
+<text x="875" y="333" text-anchor="middle" font-size="23" font-weight="700" fill="#59645e">طلاق واقع نہیں</text>
+<rect x="70" y="415" width="510" height="230" rx="18" fill="#f0f0ed" stroke="#8b918b" stroke-width="2"/>
+<text x="325" y="460" text-anchor="middle" font-size="23" font-weight="700" fill="#34423b">صورت سوم</text>
+<text x="325" y="508" text-anchor="middle" font-size="22" fill="#34423b">پہلا جزو: ملک میں</text>
+<text x="325" y="544" text-anchor="middle" font-size="22" fill="#34423b">دوسرا جزو: ملک سے باہر</text>
+<text x="325" y="603" text-anchor="middle" font-size="23" font-weight="700" fill="#59645e">طلاق واقع نہیں</text>
+<rect x="620" y="415" width="510" height="230" rx="18" fill="#f8edda" stroke="#b28a43" stroke-width="3"/>
+<text x="875" y="460" text-anchor="middle" font-size="23" font-weight="700" fill="#684b1d">صورت چہارم — محل اختلاف</text>
+<text x="875" y="508" text-anchor="middle" font-size="22" fill="#684b1d">پہلا جزو: ملک سے باہر</text>
+<text x="875" y="544" text-anchor="middle" font-size="22" fill="#684b1d">دوسرا جزو: نئے نکاح میں</text>
+<text x="875" y="591" text-anchor="middle" font-size="20" font-weight="700" fill="#684b1d">ابو حنیفہ و ابو یوسف: وقوع</text>
+<text x="875" y="620" text-anchor="middle" font-size="20" font-weight="700" fill="#684b1d">زفر: عدمِ وقوع</text>
+</g>
+<text x="600" y="710" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#69756e">تعلیمی خاکہ — حقیقی طلاق کے فیصلے کے لیے استعمال نہ کریں</text>
+</svg>
