@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">وحی اور نبوت کے دعوے کی ماخذی جانچ</title>
+<desc id="svgDesc">Urdu-first checklist for evaluating claims across traditions. It asks what is claimed, which source records it, the source date and language, the witnesses, the message, the alleged sign or prediction, alternative readings, and whether the same standard is applied to one's own beliefs.</desc>
+<defs><style>
+.bg{fill:#f5f7f8}.panel{fill:#fff;stroke:#8798a2;stroke-width:2}.title{font:700 30px sans-serif;fill:#193243}.head{font:700 23px sans-serif;fill:#24485b}.body{font:20px sans-serif;fill:#314b5c}.small{font:18px sans-serif;fill:#536b78}.tick{fill:none;stroke:#426a5b;stroke-width:3}
+</style></defs>
+<rect class="bg" width="1200" height="800" rx="24"/>
+<text class="title" x="600" y="62" text-anchor="middle" direction="rtl">وحی اور نبوت کے دعوے کی ماخذی جانچ</text>
+<text class="small" x="600" y="100" text-anchor="middle">Apply the same standards — اپنے اور دوسروں کے دعووں پر یکساں معیار</text>
+<rect class="panel" x="70" y="132" width="510" height="132" rx="16"/><path class="tick" d="M102 174 l12 12 l24 -28"/>
+<text class="head" x="530" y="176" text-anchor="end" direction="rtl">دعویٰ کیا ہے؟</text><text class="body" x="530" y="218" text-anchor="end" direction="rtl">نبوت، وحی، الہام یا روحانی تجربہ؟</text>
+<rect class="panel" x="620" y="132" width="510" height="132" rx="16"/><path class="tick" d="M652 174 l12 12 l24 -28"/>
+<text class="head" x="1080" y="176" text-anchor="end" direction="rtl">اصل ماخذ کون سا ہے؟</text><text class="body" x="1080" y="218" text-anchor="end" direction="rtl">متن، راوی، دستاویز یا بعد کی روایت؟</text>
+<rect class="panel" x="70" y="292" width="510" height="132" rx="16"/><path class="tick" d="M102 334 l12 12 l24 -28"/>
+<text class="head" x="530" y="336" text-anchor="end" direction="rtl">ماخذ کب اور کس زبان میں ہے؟</text><text class="body" x="530" y="378" text-anchor="end" direction="rtl">تاریخ، اصل زبان، ترجمہ اور ترسیل</text>
+<rect class="panel" x="620" y="292" width="510" height="132" rx="16"/><path class="tick" d="M652 334 l12 12 l24 -28"/>
+<text class="head" x="1080" y="336" text-anchor="end" direction="rtl">گواہ اور روایت کتنے معتبر ہیں؟</text><text class="body" x="1080" y="378" text-anchor="end" direction="rtl">قربت، آزادی، سند اور متن</text>
+<rect class="panel" x="70" y="452" width="510" height="132" rx="16"/><path class="tick" d="M102 494 l12 12 l24 -28"/>
+<text class="head" x="530" y="496" text-anchor="end" direction="rtl">پیغام اور تعبیر کیا ہے؟</text><text class="body" x="530" y="538" text-anchor="end" direction="rtl">سیاق، اخلاقی مضمون اور متبادل رائے</text>
+<rect class="panel" x="620" y="452" width="510" height="132" rx="16"/><path class="tick" d="M652 494 l12 12 l24 -28"/>
+<text class="head" x="1080" y="496" text-anchor="end" direction="rtl">نشانی یا پیش گوئی جانچی گئی؟</text><text class="body" x="1080" y="538" text-anchor="end" direction="rtl">وقت، اصل الفاظ اور دوسری توضیحات</text>
+<rect x="150" y="620" width="900" height="130" rx="18" fill="#e4eee9" stroke="#567a6a" stroke-width="2"/>
+<text class="head" x="600" y="662" text-anchor="middle" direction="rtl">آخری خود احتسابی</text>
+<text class="body" x="600" y="700" text-anchor="middle" direction="rtl">کیا میں اپنے دعوے پر بھی یہی معیار لاگو کررہا ہوں؟</text>
+<text class="small" x="600" y="730" text-anchor="middle" direction="rtl">احترام کا مطلب اتفاق نہیں؛ دیانت کا مطلب ہر دعوے کی یکساں تحقیق ہے۔</text>
+</svg>
