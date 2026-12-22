@@ -1,3 +1,21 @@
+### D05 — Chapter 08 initial Urdu-first working package — 22 December 2026
+
+**Online Friendships and Relationships (آن لائن دوستیاں اور تعلقات)** now has an initial seven-file Urdu-first package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original bilingual SVG working visuals, package README and pending-work checklist.
+
+The manuscript follows the controlling outline's three topics: online friendship evaluation (real versus performed closeness, the lift/drain test linked to B05 Chapter 05, and safety for online-only friends); Islamic boundaries (purposeful and respectful communication, modesty and limits online as offline, and serious marriage-seeking with appropriate family/trusted-adult involvement without replacing either party's consent); and parasocial traps (influencers as apparent intimates, loneliness and one-sided bonds, and the value of reciprocal community).
+
+A key research qualification is preserved: parasocial bonds are not described as automatically harmful. A 2026 systematic review/meta-analysis in JMIR Mental Health included 17 studies and 52 effect sizes and reported associations with both positive and negative outcomes; it does not establish causation for an individual or justify diagnosis. UNICEF India online-safety guidance is recorded as a current child-focused source locator.
+
+The manuscript contains no Qur'anic Arabic/translation, Hadith wording/number/grading or classical quotation. Surah al-Nur 24:30–31 and other possible anchors remain research leads pending selected Mushaf, translation, tafsir and qualified Sunni Hanafi/Ahl-e-Sunnat review. Specific gender-interaction, marriage, wali/guardian and legal-age questions remain open for qualified scholarly and India/J&K legal review.
+
+No learner is asked to disclose actual relationships, account handles, screenshots, chats or family circumstances. Family involvement in marriage enquiries is not presented as forced consent. Detailed grooming/abuse response remains with C05 Chapter 12 and the current institutional safeguarding procedure.
+
+Psychology/media-literacy, child-safeguarding, digital-safety, educational/developmental, Urdu/Arabic, accessibility, editorial and publication reviews remain OPEN. No approval or publication clearance is claimed.
+
+**D05 first-draft state: 8/15 learner manuscripts, 8/15 instructor keys, 8/15 preliminary source registers and 16 original SVG working visuals.**
+
+---
+
 ### D05 — Chapter 07 initial Urdu-first working package — 22 December 2026
 
 **Cyberbullying and Digital Harm (سائبر بُلنگ اور ڈیجیٹل نقصان)** now has an initial seven-file Urdu-first package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, two original bilingual SVG working visuals, package README and pending-work checklist.
