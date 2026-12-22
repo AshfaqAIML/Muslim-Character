@@ -6,7 +6,7 @@
 
 > **Status:** consolidated planning document — not a manuscript, not scholarly approval, not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
 
-> **Production update — 22 December 2026:** Chapters 01–14 now have Urdu-first learner working drafts. There are 14 preliminary source registers and 14 instructor answer keys. The repository contains 16 educational SVG assets (Chapters 02–05 and 11–14); Chapter 06–10 visuals remain deferred under their research dossiers pending specialist decisions. All fourteen learner manuscripts remain unreviewed working drafts.
+> **Production update — 22 December 2026:** Chapters 01–15 now have Urdu-first learner working drafts. There are 15 preliminary source registers and 15 instructor answer keys. The repository contains 18 educational SVG assets (Chapters 02–05 and 11–14); Chapter 06–10 visuals remain deferred under their research dossiers pending specialist decisions. All fifteen learner manuscripts remain unreviewed working drafts.
 
 
 ---
@@ -1371,7 +1371,7 @@ Why it belongs here: the chapter carries its part's purpose — study the philos
 - Volume assignment: Volume II — Classical Debates and Contemporary Philosophical Questions (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Classical Debates and Contemporary Philosophical Questions (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial working draft prepared — unreviewed.
 
 **Educational purpose**
 
@@ -1441,7 +1441,7 @@ Why it belongs here: the chapter carries its part's purpose — study the philos
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: D04 (Doubt and philosophy).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: Urdu-first learner manuscript, separate instructor key, preliminary source register, package README and two SVG working visuals committed; source collation remains pending; scholarly, educational, editorial, language, safeguarding, accessibility and publication review remain open.
 
 ---
 
@@ -1872,3 +1872,21 @@ Chapter 13 — *Ibn Rushd and the Debate on Philosophy* — has an initial Urdu-
 - Working visuals: [Kalam schools diagram](books/VOLUME-02/chapters/visuals/CHAPTER-14-KALAM-SCHOOLS-DIAGRAM.svg); [Topics and boundaries](books/VOLUME-02/chapters/visuals/CHAPTER-14-TOPICS-AND-BOUNDARIES.svg)
 
 The chapter distinguishes Ashʿari and Maturidi traditions without erasing their shared ground or treating Hanafi fiqh as identical to Maturidi kalam. It does not quote Qur'an or Hadith. Specialist, educational, Urdu/Arabic, historical and accessibility review remains open. D-03, D-04 and D-06 remain unresolved.
+
+
+---
+
+## Production update — Chapter 15 (22 December 2026)
+
+**Ibn Arabi and Philosophical Mysticism — ابنِ عربی اور فلسفیانہ تصوف**
+
+- Learner manuscript: \`books/VOLUME-02/chapters/CHAPTER-15-IBN-ARABI-AND-PHILOSOPHICAL-MYSTICISM.md\`
+- Instructor answer key: \`books/VOLUME-02/chapters/answer-keys/CHAPTER-15-ANSWER-KEY.md\`
+- Preliminary source register: \`books/VOLUME-02/chapters/source-registers/CHAPTER-15-SOURCE-REGISTER.md\` — 32 entries, all UNVERIFIED
+- Package README: \`books/VOLUME-02/chapters/CHAPTER-15-README.md\`
+- Reading caution card: \`books/VOLUME-02/chapters/visuals/CHAPTER-15-READING-CAUTION-CARD.svg\`
+- Scholarly reception frame: \`books/VOLUME-02/chapters/visuals/CHAPTER-15-SCHOLARLY-RECEPTION-SPECTRUM.svg\`
+
+The Urdu-first manuscript preserves the three official topics: tasawwuf's intellectual strand and experiential vocabulary; Ibn ʿArabi's terminology, the contested reception of waḥdat al-wujūd and al-insān al-kāmil; and the range of Sunni scholarly responses. It distinguishes Ibn ʿArabi's own vocabulary from later Akbarian systematisation and does not issue a doctrinal verdict. No Qur'anic or Hadith wording is quoted.
+
+**Production count:** 15/17 learner working drafts; 15 preliminary source registers; 15 instructor answer keys; 18 educational SVG assets; 0 approved manuscripts. Chapters 06–10 visuals remain deferred under their research dossiers. D-03, D-04, D-06 and all separate review/publication gates remain open. Volume II placement is provisional.
