@@ -761,3 +761,15 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Created the Volume II chapter index and updated the Volume II specification, consolidated Chapter 10 outline status, D04 course README, course architecture, root course directory, central course-status tracker, pending-work tracker and architecture tracker.
 - D04 first-draft progress: **10/16 learner manuscripts, 10/16 instructor keys, 10/16 preliminary source registers and 20 original SVG assets**. Chapters 11–16 remain outline-only.
 - Sunni Aqeedah/Tafsir and Islamic theology, philosophy of religion, demographic methodology, comparative religion, educational, Urdu/Arabic, safeguarding, accessibility, editorial and publication reviews remain open. This is not scholarly or publication approval.
+
+## 22 December 2026 — D04 Chapter 11 initial editorial package
+
+- Added the Urdu-primary learner manuscript for **D04 — Chapter 11: Atheism and Philosophical Naturalism** (الحاد اور فلسفیانہ طبعیت پسندی), preserving the official Volume II outline and catalogue order.
+- Added a separate instructor answer key, preliminary source register, package README and chapter-specific pending-work checklist.
+- Added two original, non-depictive SVG working visuals: **Atheism's Strongest Cases** and **Respectful Engagement Etiquette**.
+- The manuscript covers atheism/agnosticism/naturalism distinctions; the evidentialist insufficient-evidence case; logical/evidential problem-of-evil distinctions with a Chapter 05 boundary; fair presentation of Hume, Mackie, Rowe, Draper and Oppy; consciousness; Plantinga's evolutionary argument against naturalism and responses; moral naturalism/realism; cosmological and fine-tuning debates; testimony; and respectful engagement.
+- It does not equate atheism with moral relativism, present evolution as a rejection of reason, or claim that neuroscience has settled consciousness. No Qur'anic Arabic, translated verse or Hadith wording is quoted.
+- Academic and classical source leads remain **UNVERIFIED** pending full collation and specialist review. The two SVGs passed structural checks for XML, title and description elements; visual rendering, Urdu typography and accessibility inspection remain open.
+- Updated the individual Chapter 11 outline status, consolidated Chapter 11 section, Volume II specification and chapter index, D04 course README and architecture, root course directory, central course-status and pending-work trackers, architecture tracker and changelog.
+- D04 first-draft progress: **11/16 learner manuscripts, 11/16 instructor keys, 11/16 preliminary source registers and 22 original SVG assets**. Chapters 12–16 remain outline-only.
+- Philosophy of religion, Sunni Aqeedah/Kalam, consciousness, evolutionary epistemology, metaethics, cosmology/physics, educational, Urdu/English terminology, safeguarding, accessibility, editorial and publication reviews remain open. This is not scholarly approval or publication clearance.
