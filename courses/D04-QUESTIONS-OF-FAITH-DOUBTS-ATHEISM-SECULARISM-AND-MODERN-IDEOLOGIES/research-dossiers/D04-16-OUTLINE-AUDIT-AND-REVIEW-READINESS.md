@@ -12,9 +12,9 @@
 
 All 16 individual chapter outline files are present and readable. Their course IDs, chapter numbers, volume labels, target age, official titles and planned-only status are internally consistent with the current catalogue and proposed volume tables. The split is 9 chapters in Volume I and 7 chapters in Volume II.
 
-D04 is **not ready for learner-manuscript commissioning**. The audit identifies one definite duplicated topic in Chapter 01; several material chapter-boundary overlaps; incomplete cross-course overlap mapping; repeated course-level source placeholders where chapter-specific source plans are required; a generic assessment block repeated unchanged in every outline; and a significant omission of the repository's safeguarding requirements from all 16 individual outline files.
+At the time of the original audit, the findings below were treated as prerequisites to learner-manuscript commissioning. The curriculum owner has since authorised draft-first production on 22 December 2026. The Chapter 01 duplicate, chapter-boundary overlaps, cross-course mapping, chapter-specific source plans, assessment design and safeguarding details are now tracked as drafting corrections and whole-course review items, not as reasons to suspend the first-draft pass.
 
-The course-level architecture and volume placement remain proposals. D-03 (volume allocation), D-04 (parts grouping), and D-06 (qualified specialist review) remain open. No manuscript, answer key, chapter source register or teaching visual is recorded as produced for D04.
+The course-level architecture and volume placement remain provisional working arrangements. D-03 (volume allocation) and D-04 (parts grouping) remain open for the curriculum owner's whole-course review after all chapter drafts exist; D-06 specialist review follows the first-draft set and precedes approval/publication. At the time of this audit, no manuscript, answer key, chapter source register or teaching visual had been produced for D04.
 
 ## Audit method and coverage
 
@@ -40,17 +40,17 @@ Each of the 16 outline files was fetched from main. The review compared metadata
 6. **Chapter structure:** Each outline contains a purpose, learning objectives, topic/subtopic structure, key questions, practical application, religious-source leads, visual-resource proposals, assessment plan and editorial notes.
 7. **Official chapter sequence:** The chapter headings and volume TOC entries follow the 16-title sequence in the Master Curriculum Catalogue. The 9+7 volume allocation is nevertheless still a proposal, not an approved decision.
 
-## Blocking and high-priority findings
+## High-priority findings and post-draft review actions
 
 ### P0 — Curriculum and specialist gates
 
-**D-03 — Volume allocation:** The 9+7 chapter-to-volume split is explicitly a new editorial proposal in both volume specifications. The curriculum owner must approve, revise or reject it.
+**D-03 — Volume allocation:** The 9+7 chapter-to-volume split remains provisional. Use it for initial drafting; the curriculum owner will confirm or revise it during the whole-course review after all 16 chapters exist.
 
-**D-04 — Parts grouping:** The two-part course structure is explicitly a proposal. The curriculum owner must approve, revise or reject it.
+**D-04 — Parts grouping:** The two-part structure remains provisional. Use it for initial drafting; the curriculum owner will confirm or revise it during the whole-course review after all 16 chapters exist.
 
-**D-06 — Qualified specialist review:** The course includes Aqeedah, theology, philosophy of religion, arguments about Allah's existence, Prophethood, revelation, Qur'anic history, atheism, moral philosophy and modern ideologies. Qualified reviewers must be appointed for the relevant disciplines; their competence, scope, findings and dispositions must be recorded. A coding agent, repository audit or AI-generated answer cannot satisfy this gate.
+**D-06 — Qualified specialist review:** The course includes Aqeedah, theology, philosophy of religion, arguments about Allah's existence, Prophethood, revelation, Qur'anic history, atheism, moral philosophy and modern ideologies. After the 16 initial chapter drafts exist, qualified reviewers must be appointed for the relevant disciplines; their competence, scope, findings and dispositions must be recorded before approval/publication. A coding agent, repository audit or AI-generated answer cannot satisfy this review.
 
-No learner manuscript should be commissioned until these gates have documented dispositions. This hold is specific to D04's existing production rule and does not imply that an AI-created draft could substitute for specialist review.
+The former pre-drafting hold is withdrawn by the curriculum owner. Initial working manuscripts may now be created before these decisions and reviews are closed. This does not allow an AI-created draft to substitute for specialist review or permit a draft to be labelled approved.
 
 ### P1 — Definite outline defect
 
@@ -103,7 +103,7 @@ The master overlap register currently records D04–D03 only. The outline audit 
 - **A04 — Qur'anic sciences:** Chapter 09 should use the appropriate preservation and historical evidence while linking to A04 for detailed Ulum al-Qur'an rather than duplicating it.
 - **D07 and E06:** Chapter 14's economic and political ideology survey should remain introductory. Detailed Islamic economic and commercial treatment belongs with D07; governance, institutions and public responsibility belong with E06.
 - **A01:** Chapter 05's theological treatment of divine wisdom should cross-reference A01 for the established treatment of Allah's names and attributes, without attempting to re-teach the core course.
-- **Within D04:** Chapters 03–04, 05–06, 08–09 and 11 overlap substantially and need explicit “owned here / referenced here” boundaries before drafting.
+- **Within D04:** Chapters 03–04, 05–06, 08–09 and 11 overlap substantially and need explicit “owned here / referenced here” boundaries. Drafts may proceed using the proposed boundaries; confirm them during whole-course review.
 
 ## Chapter-by-chapter findings
 
@@ -136,7 +136,7 @@ The master overlap register currently records D04–D03 only. The outline audit 
 6. Replace the identical assessment placeholder with chapter-specific outcomes, tasks, criteria and a mapping to the course-level assessment design.
 7. Rewrite vague objectives into assessable outcomes using observable verbs such as identify, distinguish, compare, reconstruct, evaluate and support with evidence.
 8. Plan age-specific versions for the 14–17 and 18–24/25 groups, preserving the Urdu-first policy and using reviewed Arabic quotations with Urdu translation where necessary.
-9. Only create teaching visuals after the underlying claims, terminology and source framing have been reviewed. Every visual must be original or properly licensed, attributed and accessibility-checked.
+9. Draft teaching visuals alongside the chapters where they materially help. Keep source-dependent claims provisional, then finalise captions, terminology, attribution, licensing and accessibility during review. Every visual must be original or properly licensed and accessibility-checked.
 
 ## Readiness disposition
 
@@ -146,17 +146,22 @@ The master overlap register currently records D04–D03 only. The outline audit 
 | Official titles, numbering and proposed TOCs | **Pass with allocation caveat** | Owner disposition for D-03; preserve catalogue titles. |
 | Chapter 01 duplicate | **Open — editorial/owner decision** | Written correction approval or explicit decision to retain. |
 | Cross-course and within-course boundaries | **Open** | Owner-approved overlap register updates and chapter boundary statements. |
-| D-04 parts grouping | **Open — owner decision** | Approve, revise or reject the two-part grouping. |
-| D-03 volume allocation | **Open — owner decision** | Approve, revise or reject the 9+7 split. |
-| D-06 qualified specialist review | **Open — blocking** | Named, qualified reviewers, defined scope, written findings and disposition. |
+| D-04 parts grouping | **Open — post-draft owner review** | Confirm or revise the working two-part grouping after all 16 drafts exist. |
+| D-03 volume allocation | **Open — post-draft owner review** | Confirm or revise the working 9+7 split after all 16 drafts exist. |
+| D-06 qualified specialist review | **Open — after first-draft set; before approval/publication** | Named, qualified reviewers, defined scope, written findings, required corrections and disposition. |
 | Printed source editions and chapter registers | **Open — blocking for quotations** | Selected editions, complete references and actual evidence checks. |
 | Safeguarding and age adaptation | **Open** | Chapter-level safeguards, teen/young-adult adaptations and qualified review. |
 | Chapter-specific assessment | **Open** | Outcomes, tasks, criteria, weightings and non-disclosure alternatives. |
-| Learner manuscripts / answer keys / visual assets | **Not started** | One authorised chapter package at a time after the commissioning gates. |
+| Learner manuscripts / answer keys / visual assets | **Not started at audit time; drafting now authorised** | Create one complete chapter package at a time in official syllabus order. |
 | Scholarly, educational, editorial, Urdu/Arabic, accessibility and publication approval | **Not started** | Separate evidence for every required review gate. |
 
 ## Explicit limitations
 
 This audit verifies repository structure and outline text only. It does not authenticate any Qur'anic or Hadith reference, verify historical or scientific claims, settle theological questions, approve curriculum allocation, or replace a qualified reviewer. No printed edition was physically collated as part of this task. No manuscript, instructor answer key, source register or SVG was created. No DOCX/PDF rendering, accessibility test, visual inspection or chapter-production test is claimed.
 
-**Overall disposition: outline inventory and editorial audit complete; D04 manuscript commissioning remains on hold pending D-03, D-04, D-06 and the listed safeguarding/source/assessment corrections.**
+**Overall disposition (updated 22 December 2026): outline inventory and editorial audit complete; first-draft production is authorised. D-03, D-04, D-06 and the listed safeguarding/source/assessment corrections remain open for drafting and whole-course review. No manuscript may be called approved or published until the relevant evidence and review records are complete.**
+
+
+## Workflow amendment — 22 December 2026
+
+The curriculum owner has withdrawn the former pre-drafting hold. The audit remains a record of structural and quality findings, but its earlier commissioning disposition is superseded. D04 may now complete all 16 first working chapter packages using the provisional 9+7 volume map. The owner reviews both volumes and all chapters after the first-draft pass; qualified specialist and other release reviews follow before any final approval or publication.
