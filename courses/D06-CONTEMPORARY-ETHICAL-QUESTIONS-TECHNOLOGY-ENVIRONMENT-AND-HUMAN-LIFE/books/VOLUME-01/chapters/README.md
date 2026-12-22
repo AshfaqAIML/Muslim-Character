@@ -2,7 +2,7 @@
 ## Islamic Ethics and the Challenges of the Twenty-First Century
 
 **Volume:** I of I · **Planned chapters:** 15  
-**Current production state:** Chapters 01–12 have initial Urdu-first working packages; Chapters 13–15 remain outline-only.  
+**Current production state:** Chapters 01–13 have initial Urdu-first working packages; Chapters 14–15 remain outline-only.  
 **Approval state:** No D06 chapter manuscript is approved.
 
 ## Chapter status
@@ -21,10 +21,20 @@
 | 10 | Genetics and Emerging Biotechnology | [Learner manuscript](CHAPTER-10-GENETICS-AND-EMERGING-BIOTECHNOLOGY.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 11 | Artificial Intelligence and Human Dignity | [Learner manuscript](CHAPTER-11-ARTIFICIAL-INTELLIGENCE-AND-HUMAN-DIGNITY.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 12 | Privacy, Surveillance and Consent | [Learner manuscript](CHAPTER-12-PRIVACY-SURVEILLANCE-AND-CONSENT.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 13 | Public Health and Community Welfare | [Outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | 0 | Outline only |
+| 13 | Public Health and Community Welfare | [Learner manuscript](CHAPTER-13-PUBLIC-HEALTH-AND-COMMUNITY-WELFARE.md) | [Answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-13-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 14 | New Ethical Questions and Qualified Ijtihad | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
 | 15 | Responsible Decision-Making in Contemporary Society | [Outline](../chapter-outlines/CHAPTER-15-OUTLINE.md) | — | — | 0 | Outline only |
 
+
+## Chapter 13 package
+
+- [Package README](CHAPTER-13-README.md)
+- [Pending work](pending-work/CHAPTER-13-PENDING-WORK.md)
+- [Public health ethics card](visuals/CHAPTER-13-PUBLIC-HEALTH-ETHICS-CARD.svg)
+- [Community service ideas list](visuals/CHAPTER-13-COMMUNITY-SERVICE-IDEAS.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-13-OUTLINE.md)
+
+The chapter presents health as communal amanah; explains plague reports and the ethical roots/limits of quarantine; distinguishes quarantine from isolation; explores vaccine evidence, AEFI and the dated IIFA COVID-19 positions; and examines temporary mosque precautions, risk-based masks/ventilation, community health literacy, voluntary blood donation, NOTTO information and health misinformation. It deliberately preserves grading differences for the no-harm report and does not claim a Barelvi Hanafi consensus. Practical participation is through a supervised community initiative without patient-data collection or pressure to donate.
 
 ## Chapter 12 package
 
@@ -144,5 +154,5 @@ The chapter distinguishes the religious prohibition of suicide from the pastoral
 - [Ethics method flowchart](visuals/CHAPTER-01-ETHICS-METHOD-FLOWCHART.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-01-OUTLINE.md)
 
-**First-draft coverage:** 12/15 learner manuscripts, 12/15 instructor answer keys, 12/15 preliminary source registers, 24 original SVG visuals.  
+**First-draft coverage:** 13/15 learner manuscripts, 13/15 instructor answer keys, 13/15 preliminary source registers, 26 original SVG visuals.  
 **Approved manuscripts:** 0. All source verification, specialist scholarly, educational, language, safeguarding, accessibility, editorial and publication gates remain open.
