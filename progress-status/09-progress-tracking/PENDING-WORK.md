@@ -1,3 +1,25 @@
+## D07 Chapter 10 — Business Ethics and Consumer Rights
+
+Initial Urdu-first seven-file working package committed on 23 December 2026. All source, scholarly, legal, educational and production items remain OPEN. The chapter is an educational introduction, not a fatwa, statutory legal opinion or business certification.
+
+- [ ] Verify Al-Baqarah 2:188, Al-Nisa 4:29, Al-Isra 17:35, Al-Mutaffifin 83:1–3 and Al-Shu'ara 26:181–183 against the selected Mushaf, Kanz-ul-Iman translation and recognised Ahl-e-Sunnat tafsir.
+- [ ] Collate Sahih Muslim 102, Sahih al-Bukhari 2079 and 2076, Sahih Muslim 1516 and 1605b against selected printed editions; record narrator, book/chapter, numbering, Arabic wording, Urdu translation and commentary.
+- [ ] Obtain qualified Barelvi Hanafi/Ahl-e-Sunnat review of seller disclosure, defects, options, najsh, ihtikar, price conduct, market oversight and dispute settlement.
+- [ ] Review the Prophetic market-inspection episode and the history of later hisbah institutions; do not present all historical forms as identical.
+- [ ] Obtain India/J&K legal review of Consumer Protection Act 2019, S.O. 3912(E), current e-commerce rules/amendments, CCPA advertising and dark-pattern guidelines and local Consumer Commission procedure.
+- [ ] Reconfirm J&K applicability chronology, current adaptation orders, applicable rules, limitation periods, filing requirements and any e-Jagriti changes before giving procedural instructions.
+- [ ] Recheck National Consumer Helpline 1915 / 1800 11 4000, service hours and available channels immediately before publication.
+- [ ] Keep statutory consumer rights separate from Qur'anic/Hadith language and juristic deductions.
+- [ ] Complete educational review of children-targeted advertising, digital choice architecture, fair complaints and consumer/seller reciprocal responsibilities.
+- [ ] Proofread Urdu terminology, Arabic names and English technical terms; preserve distinctions between najsh, ihtikar, hisbah, consumer rights and legal redress.
+- [ ] Parse both SVGs as XML; verify title, description, aria-labelledby and balanced tags; render and inspect browser, mobile, print, RTL, contrast and screen-reader behaviour.
+- [ ] Read back all seven package files and updated integration records; verify relative links, outline fidelity, status counts and SVG structure.
+- [ ] Generate DOCX/PDF only through the established workflow; inspect Urdu/Arabic RTL layout before treating production as complete.
+
+**D07 baseline after Chapter 10:** 10/14 initial learner manuscripts, 10/14 instructor keys, 10/14 preliminary source registers and 20 original SVG working visuals; **0 approved manuscripts**. Chapters 11–14 remain outline-only. No DOCX/PDF was generated for Chapter 10.
+
+---
+
 ## D07 Chapter 09 — Inheritance and Family Wealth
 
 Initial Urdu-first seven-file working package committed on 23 December 2026. All scholarly, legal, educational and production items remain OPEN. The chapter is an educational introduction, not a fatwa, personal inheritance calculation or legal will.
