@@ -1,3 +1,17 @@
+### D07 — Chapter 13 initial Urdu-first working package — 23 December 2026
+
+**Entrepreneurship and Economic Contribution (کاروبار، کاروباری جدت اور امت کی معاشی ترقی)** now has an initial seven-file working package on main: Urdu-first learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-first SVG visuals, package README and chapter-specific pending-work checklist. The Chapter 13 outline, Volume I package index, D07 course README and architecture, book specification, consolidated outline, central courses index, master architecture, progress dashboard, course-status ledger, architecture tracker, pending-work ledger and changelog have been updated.
+
+The manuscript preserves all three controlling topics: (1) entrepreneurial spirit through honest trade, tawakkul, risk awareness and barakah rather than pure growth; (2) a halal startup path with a distinction among own funds, grants, debt, Musharakah, Mudarabah and asset/leasing arrangements, plus scaling, exit and responsible failure recovery; and (3) economic contribution through networks, mentorship, decent employment and needs-oriented sectors. It contains the outline's fictional halal-financing plan exercise. It does not issue a ruling on any particular product or funding arrangement.
+
+The preliminary source register identifies Qur'anic locators, Jami` at-Tirmidhi 1209 with an explicit online grading discrepancy, Sahih al-Bukhari 2048 as a historical trading example, classical Hanafi source leads, AAOIFI/IFSB research portals, academic entrepreneurship research and India/J&K MSME / Startup India research leads. No exact Qur'anic or Hadith wording is quoted. Scheme details and current availability remain time-sensitive and require rechecking; a public programme or support label is not a Shariah certification.
+
+Qualified Barelvi Hanafi/Ahl-e-Sunnat commercial jurisprudence, Qur'an/tafsir and Hadith, classical-source, Islamic-finance contract, India/J&K legal and accounting, educational, safeguarding, Urdu, accessibility, visual-rendering, editorial and publication reviews remain OPEN. No DOCX/PDF was generated; no manuscript has been approved.
+
+**D07 progress after Chapter 13:** 13/14 learner manuscripts, 13/14 instructor keys, 13/14 preliminary source registers and 26 original SVG working visuals; **0 approved manuscripts**. Chapter 14 remains outline-only.
+
+---
+
 ### D07 — Chapter 12 initial Urdu-first working package — 23 December 2026
 
 **Modern Banking and Financial Products (جدید بینکاری اور مالی مصنوعات)** now has an initial seven-file working package on main: Urdu-first learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-first SVG visuals, package README and chapter-specific pending-work checklist. The Chapter 12 outline, Volume I package index, D07 course README and architecture, book specification, consolidated outline, central course directory, master architecture, progress dashboard, architecture tracker, pending-work ledger and changelog have been updated.
