@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1250" viewBox="0 0 1600 1250" role="img" aria-labelledby="title desc">
+  <title id="title">Schematic map of Mughal expansion in South Asia</title>
+  <desc id="desc">A not-to-scale schematic map showing key places associated with Mughal rule and campaigns: Kabul, Kandahar, Lahore, Kashmir, Delhi, Agra, Fatehpur Sikri, Ajmer, Gujarat, Sindh, Bengal, Burhanpur, Bijapur and Golconda. Dashed arrows separate Babur's initial north Indian conquest, Akbar's expansion and the later Mughal extension into the Deccan. The diagram does not depict exact borders or imply uniform control.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.head{font:700 36px sans-serif;fill:#172a3a}.sub{font:18px sans-serif;fill:#52636b}
+      .sea{fill:#e8f0f2;stroke:#c2d1d5;stroke-width:1.5}.land{fill:#f2eee4;stroke:#c8bca9;stroke-width:3}
+      .north{fill:#e3ebdf;stroke:#8ba28e;stroke-width:1.7}.west{fill:#e8edf3;stroke:#91a7ba;stroke-width:1.7}
+      .east{fill:#f4ead7;stroke:#b39b6f;stroke-width:1.7}.south{fill:#e9e5f0;stroke:#9e91b4;stroke-width:1.7}
+      .city{fill:#9b5843;stroke:#fff;stroke-width:3}.capital{fill:#304e71;stroke:#fff;stroke-width:4}
+      .label{font:700 19px sans-serif;fill:#203443}.small{font:16px sans-serif;fill:#344955}.tiny{font:14px sans-serif;fill:#52636b}
+      .rBabur{stroke:#4b7091;stroke-width:4;stroke-dasharray:10 7;fill:none;marker-end:url(#arrB)}
+      .rAkbar{stroke:#9a7944;stroke-width:4;stroke-dasharray:10 7;fill:none;marker-end:url(#arrA)}
+      .rLate{stroke:#81719b;stroke-width:4;stroke-dasharray:10 7;fill:none;marker-end:url(#arrL)}
+    </style>
+    <marker id="arrB" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#4b7091"/></marker>
+    <marker id="arrA" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#9a7944"/></marker>
+    <marker id="arrL" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#81719b"/></marker>
+  </defs>
+  <rect width="1600" height="1250" class="bg"/>
+  <text x="70" y="66" class="head">مغل سلطنت کا پھیلاؤ — جنوبی ایشیا کا علاقائی خاکہ</text>
+  <text x="70" y="106" class="sub">Mughal expansion · schematic, not to scale · phases of conquest and consolidation</text>
+
+  <rect x="85" y="145" width="1120" height="970" rx="22" class="sea"/>
+  <!-- Broad landmass: deliberately schematic -->
+  <path d="M385 205 L570 170 L775 180 L940 210 L1080 270 L1125 370 L1080 480 L1045 600 L980 740 L920 865 L850 1030 L780 1090 L715 1030 L665 920 L610 830 L520 760 L425 690 L340 570 L300 450 L315 335 Z" class="land"/>
+  <!-- broad regional zones, not political boundaries -->
+  <path d="M355 225 L560 190 L770 200 L935 225 L1040 285 L1005 415 L855 470 L690 450 L520 420 L380 385 Z" class="north"/>
+  <path d="M320 360 L520 420 L620 545 L550 705 L400 650 L315 520 Z" class="west"/>
+  <path d="M855 445 L1060 365 L1100 465 L1035 625 L915 690 L820 610 Z" class="east"/>
+  <path d="M555 690 L720 670 L915 695 L850 1015 L780 1065 L710 970 L630 820 Z" class="south"/>
+
+  <text x="690" y="250" class="label">شمال مغربی میدان · North-west</text>
+  <text x="410" y="530" class="label">سندھ / گجرات</text>
+  <text x="940" y="530" class="label">بنگال</text>
+  <text x="720" y="855" class="label">دکن · Deccan</text>
+  <text x="720" y="885" class="tiny">Later campaigns and changing control</text>
+
+  <!-- Capitals / centres and locations -->
+  <circle cx="330" cy="275" r="9" class="city"/><text x="345" y="267" class="label">قندھار</text><text x="345" y="288" class="tiny">Kandahar</text>
+  <circle cx="440" cy="235" r="9" class="city"/><text x="455" y="228" class="label">کابل</text><text x="455" y="249" class="tiny">Kabul</text>
+  <circle cx="610" cy="285" r="9" class="city"/><text x="625" y="278" class="label">کشمیر</text><text x="625" y="299" class="tiny">Kashmir region</text>
+  <circle cx="530" cy="365" r="9" class="city"/><text x="545" y="358" class="label">لاہور</text><text x="545" y="379" class="tiny">Lahore</text>
+  <circle cx="655" cy="455" r="11" class="capital"/><text x="672" y="448" class="label">دہلی</text><text x="672" y="469" class="tiny">Delhi</text>
+  <circle cx="725" cy="515" r="11" class="capital"/><text x="742" y="508" class="label">آگرہ</text><text x="742" y="529" class="tiny">Agra</text>
+  <circle cx="700" cy="557" r="8" class="city"/><text x="715" y="554" class="label">فتح پور سیکری</text><text x="715" y="575" class="tiny">Fatehpur Sikri</text>
+  <circle cx="565" cy="540" r="8" class="city"/><text x="580" y="535" class="label">اجمیر</text><text x="580" y="556" class="tiny">Ajmer</text>
+  <circle cx="430" cy="665" r="8" class="city"/><text x="445" y="658" class="label">احمد آباد</text><text x="445" y="679" class="tiny">Ahmedabad / Gujarat</text>
+  <circle cx="360" cy="585" r="8" class="city"/><text x="375" y="578" class="label">ٹھٹھہ</text><text x="375" y="599" class="tiny">Thatta / Sindh</text>
+  <circle cx="995" cy="555" r="8" class="city"/><text x="1010" y="548" class="label">بنگال</text><text x="1010" y="569" class="tiny">Bengal region</text>
+  <circle cx="720" cy="700" r="8" class="city"/><text x="735" y="694" class="label">برہان پور</text><text x="735" y="715" class="tiny">Burhanpur</text>
+  <circle cx="745" cy="835" r="8" class="city"/><text x="760" y="829" class="label">بیجاپور</text><text x="760" y="850" class="tiny">Bijapur</text>
+  <circle cx="870" cy="790" r="8" class="city"/><text x="885" y="784" class="label">گولکنڈہ</text><text x="885" y="805" class="tiny">Golconda / Hyderabad region</text>
+
+  <!-- Routes/sequence arrows -->
+  <path d="M440 240 C495 290 560 335 640 440" class="rBabur"/>
+  <path d="M655 455 C690 475 710 492 725 515" class="rBabur"/>
+  <path d="M725 515 C665 485 615 465 530 365" class="rAkbar"/>
+  <path d="M700 557 C610 575 520 600 430 665" class="rAkbar"/>
+  <path d="M700 557 C815 560 890 558 990 555" class="rAkbar"/>
+  <path d="M700 557 C680 445 640 360 610 285" class="rAkbar"/>
+  <path d="M725 515 C730 590 725 640 720 700" class="rLate"/>
+  <path d="M720 700 C760 740 760 790 745 835" class="rLate"/>
+  <path d="M720 700 C790 720 830 750 870 790" class="rLate"/>
+
+  <!-- Legend panel -->
+  <rect x="1240" y="160" width="300" height="565" rx="18" fill="#edf1f2" stroke="#c3ced0" stroke-width="1.5"/>
+  <text x="1270" y="207" class="head" style="font-size:25px">اہم مراحل</text>
+  <line x1="1275" y1="250" x2="1355" y2="250" class="rBabur"/>
+  <text x="1370" y="246" class="small">بابر · 1526–30</text>
+  <text x="1270" y="280" class="tiny">ابتدائی شمالی ہندوستانی فتوحات</text>
+  <line x1="1275" y1="330" x2="1355" y2="330" class="rAkbar"/>
+  <text x="1370" y="326" class="small">اکبر · 1556–1605</text>
+  <text x="1270" y="360" class="tiny">گجرات، بنگال، کشمیر اور دیگر توسیع</text>
+  <line x1="1275" y1="410" x2="1355" y2="410" class="rLate"/>
+  <text x="1370" y="406" class="small">بعد کے ادوار</text>
+  <text x="1270" y="440" class="tiny">شاہجہاں و اورنگزیب؛ دکن کی مہمات</text>
+  <circle cx="1290" cy="490" r="9" class="capital"/>
+  <text x="1320" y="496" class="small">اہم شاہی مرکز</text>
+  <circle cx="1290" cy="535" r="8" class="city"/>
+  <text x="1320" y="541" class="small">شہر / علاقائی مرکز</text>
+  <text x="1270" y="600" class="tiny">تاریخی احتیاط</text>
+  <text x="1270" y="628" class="tiny">حدود نہیں دکھائی گئیں؛</text>
+  <text x="1270" y="653" class="tiny">راستے اور وسعتیں تقریبی ہیں۔</text>
+  <text x="1270" y="681" class="tiny">کسی شہر کی موجودگی ہر دور میں</text>
+  <text x="1270" y="706" class="tiny">یکساں مغل کنٹرول ثابت نہیں کرتی۔</text>
+
+  <rect x="120" y="1145" width="1420" height="68" rx="14" fill="#edf1f2"/>
+  <text x="155" y="1180" class="small">Schematic teaching map only. It shows selected cities and broad phases, not exact provincial borders, territorial claims or a single-date empire.</text>
+</svg>
