@@ -26,13 +26,13 @@
 ## Chapter 01 package
 
 - [Learner manuscript](chapters/CHAPTER-01-WHAT-IS-THE-STUDY-OF-RELIGION.md)
-- [Instructor answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md)
-- [Preliminary source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Instructor answer key](../answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Preliminary source register](../source-registers/CHAPTER-01-SOURCE-REGISTER.md)
 - [Chapter README](chapters/CHAPTER-01-README.md)
-- [Pending-work checklist](pending-work/CHAPTER-01-PENDING-WORK.md)
-- [Approaches to the study of religion — SVG](visuals/CHAPTER-01-APPROACHES-TO-RELIGION.svg)
-- [Fair study charter — SVG](visuals/CHAPTER-01-FAIR-STUDY-CHARTER.svg)
-- [Controlling Chapter 01 outline](chapter-outlines/CHAPTER-01-OUTLINE.md)
+- [Pending-work checklist](../pending-work/CHAPTER-01-PENDING-WORK.md)
+- [Approaches to the study of religion — SVG](../visuals/CHAPTER-01-APPROACHES-TO-RELIGION.svg)
+- [Fair study charter — SVG](../visuals/CHAPTER-01-FAIR-STUDY-CHARTER.svg)
+- [Controlling Chapter 01 outline](../chapter-outlines/CHAPTER-01-OUTLINE.md)
 
 ## Editorial and review status
 
