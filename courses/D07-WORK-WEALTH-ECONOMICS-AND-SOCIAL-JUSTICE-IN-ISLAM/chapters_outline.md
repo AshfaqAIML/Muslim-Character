@@ -56,7 +56,7 @@
 | Prerequisites | A03 and B01 |
 | Primary discipline | Islamic commercial ethics and social responsibility |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Chapters 01–05 initial Urdu-first seven-file packages committed; Chapters 06–14 outline-only; review pending |
+| Current production state | Chapters 01–09 initial Urdu-first seven-file packages committed; Chapters 10–14 outline-only; review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -302,7 +302,7 @@ Why it belongs here: the chapter carries its part's purpose — establish the di
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals committed: Inheritance Shares Overview and Estate Settlement Sequence.
 - Chapter sequence boundaries: Chapter 04 covers general trade/contract ethics; Chapter 06 covers debt, repayment and debtor rights in depth; Chapter 12 covers modern banking and financial products in depth. This chapter introduces riba principles and contract-first product screening without duplicating those later topics.
 - Current production state: learner manuscript, instructor answer key, preliminary source register, two SVG visuals, package README and pending-work checklist committed; all human review gates remain open.
 
@@ -816,7 +816,7 @@ Why it belongs here: the chapter carries its part's purpose — zakat, sadaqah, 
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Wealth and Finance (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 15–25; adult edition.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first seven-file working package committed 23 December 2026; review pending.
 
 **Educational purpose**
 
@@ -885,8 +885,8 @@ Why it belongs here: the chapter carries its part's purpose — zakat, sadaqah, 
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
-- Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Working editorial boundaries: Chapter 08 owns voluntary sadaqah and waqf; this chapter owns inheritance, wasiyyah and family-estate preparation. Chapter 06 owns debt and repayment; this chapter addresses debts only as estate liabilities before distribution. It does not provide personal inheritance calculations or replace local legal advice.
+- Current production state: initial Urdu-first manuscript, separate instructor answer key, preliminary source register, two SVGs, README and pending-work checklist committed; printed-source and qualified Hanafi/local legal review open; scholarly, educational, editorial and publication gates remain open.
 
 ---
 
