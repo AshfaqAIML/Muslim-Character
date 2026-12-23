@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+  <title id="title">وقف کا بنیادی ڈھانچہ — Waqf Explainer Diagram</title>
+  <desc id="desc">An accessible Urdu-first educational diagram explains a waqf as a dedicated asset whose corpus is held for a stated purpose while its income or benefits serve specified beneficiaries. It identifies the founder, asset, waqf deed, trustee, income, beneficiaries and oversight. A final caution panel states that legal and Hanafi fiqh details vary and must be reviewed before establishing or donating to a waqf.</desc>
+  <rect width="1400" height="1000" rx="28" fill="#f5f3ed"/>
+  <rect x="40" y="32" width="1320" height="132" rx="24" fill="#203f39"/>
+  <text x="1300" y="96" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="54" fill="#ffffff">وقف کا بنیادی ڈھانچہ</text>
+  <text x="1300" y="137" text-anchor="end" font-family="Arial, sans-serif" font-size="22" fill="#dce9e4">WAQF · DEDICATED ASSET · BENEFIT · TRUSTED ADMINISTRATION</text>
+
+  <rect x="60" y="205" width="410" height="140" rx="20" fill="#ffffff" stroke="#b9cfc5" stroke-width="3"/>
+  <text x="435" y="252" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="34" fill="#203f39">واقف</text>
+  <text x="435" y="300" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="23" fill="#496159">اثاثہ مخصوص کرنے والا</text>
+
+  <rect x="495" y="205" width="410" height="140" rx="20" fill="#ffffff" stroke="#b9cfc5" stroke-width="3"/>
+  <text x="870" y="252" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="34" fill="#203f39">اصل اثاثہ</text>
+  <text x="870" y="300" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="23" fill="#496159">زمین، عمارت، رقم یا جائز مال</text>
+
+  <rect x="930" y="205" width="410" height="140" rx="20" fill="#ffffff" stroke="#b9cfc5" stroke-width="3"/>
+  <text x="1305" y="252" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="34" fill="#203f39">وقف نامہ</text>
+  <text x="1305" y="300" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="23" fill="#496159">مقصد، شرائط اور مستحقین</text>
+
+  <g stroke="#567a6d" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M265 345 V405 H700"/>
+    <path d="M700 345 V405"/>
+    <path d="M1135 345 V405 H700"/>
+    <path d="M700 405 V447"/>
+  </g>
+  <path d="M683 430 L700 450 L717 430" fill="none" stroke="#567a6d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="190" y="465" width="1020" height="150" rx="24" fill="#e2eee8" stroke="#9bb9aa" stroke-width="3"/>
+  <text x="1165" y="520" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="42" fill="#203f39">اصل محفوظ، فائدہ جاری</text>
+  <text x="1165" y="575" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="27" fill="#38594e">وقف کا اثاثہ مقررہ مقصد کے لیے مخصوص؛ اس کی آمدنی یا منفعت طے شدہ شرائط کے مطابق</text>
+
+  <g stroke="#567a6d" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M700 615 V655"/>
+  </g>
+  <path d="M683 639 L700 658 L717 639" fill="none" stroke="#567a6d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="60" y="680" width="600" height="150" rx="22" fill="#ffffff" stroke="#c8d5cd" stroke-width="3"/>
+  <text x="620" y="733" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="35" fill="#203f39">متولی اور نگرانی</text>
+  <text x="620" y="780" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="24" fill="#496159">حفاظت، حساب، مرمت، آڈٹ اور جواب دہی</text>
+
+  <rect x="740" y="680" width="600" height="150" rx="22" fill="#ffffff" stroke="#c8d5cd" stroke-width="3"/>
+  <text x="1300" y="733" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="35" fill="#203f39">مستحقین اور خدمات</text>
+  <text x="1300" y="780" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="24" fill="#496159">تعلیم، صحت، پانی یا وقف نامے کا مقررہ مقصد</text>
+
+  <path d="M700 658 V680" stroke="#567a6d" stroke-width="6"/>
+  <rect x="60" y="870" width="1280" height="90" rx="18" fill="#f1e8d7" stroke="#d5c49f" stroke-width="2"/>
+  <text x="1300" y="910" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="25" fill="#5c4925">تنبیہ: وقف کی شرعی، مالی اور قانونی ساخت مختلف ہو سکتی ہے۔ اصل وقف قائم کرنے سے پہلے مستند حنفی عالم اور متعلقہ قانونی ماہر سے رجوع کریں۔</text>
+  <text x="1300" y="942" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="20" fill="#725d35">یہ تعلیمی خاکہ ہے؛ مکمل وقف نامہ یا ادارے کی منظوری نہیں۔</text>
+</svg>
