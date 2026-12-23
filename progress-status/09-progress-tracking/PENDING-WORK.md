@@ -1,3 +1,24 @@
+## D08 — Chapter 04 pending verification and review — 23 December 2026
+
+- [ ] Assign a Jewish-studies specialist and Jewish community reviewers from more than one stream where available.
+- [ ] Verify the historical account of ancient Israelite traditions, Second Temple Judaism, 70 CE, diaspora and the gradual development of Rabbinic Judaism against full academic sources.
+- [ ] Check the distinction between Jewish religious streams and regional/cultural identities.
+- [ ] Verify the Tanakh, Torah, Mishnah, Gemara and Talmud descriptions with qualified Jewish-studies reviewers.
+- [ ] Cross-check Shabbat, kashrut and synagogue descriptions with sources from more than one Jewish stream.
+- [ ] Check all Chapter 04 Qur'anic locators against the selected printed Mushaf, Urdu translation and approved tafsir.
+- [ ] Review the use and distinction of Bani Isra'il, Yahud and Ahl al-Kitab with a qualified tafsir scholar.
+- [ ] Have the shared-prophets and differing-transmissions section checked for accurate and appropriately limited claims.
+- [ ] Obtain specialist review of the antisemitism section, historical terminology and classroom safeguarding.
+- [ ] Verify full-text and page-level references for Cambridge University Press chapters, My Jewish Learning articles, Chabad institutional sources and museum resources.
+- [ ] Complete educational review, Urdu copy-editing, safeguarding, SVG browser/RTL/print and screen-reader reviews.
+- [ ] Integrate the package into the website/CMS and run the actual project tests; record evidence.
+- [ ] Obtain curriculum-owner decisions D-03 and D-04.
+- [ ] No source may be marked VERIFIED and no manuscript may be marked approved without documented human reviewer evidence.
+
+**Current D08 status:** Chapters 01–04 have initial seven-file working packages; 4/14 learner manuscripts, 4/14 instructor keys, 4/14 preliminary source registers, 8 SVG working assets and 0 approved manuscripts. Chapter 05 is next. No DOCX/PDF was generated.
+
+---
+
 ## D08 — Chapter 03 pending verification and review — 23 December 2026
 
 - [ ] Complete selected printed Mushaf, Urdu translation and tafsir collation for all Chapter 03 Qur'anic locators.
@@ -11,7 +32,7 @@
 - [ ] Obtain curriculum-owner decisions D-03 and D-04.
 - [ ] No source may be marked VERIFIED and no manuscript may be marked approved without documented human reviewer evidence.
 
-**Current D08 status:** Chapters 01–03 have initial seven-file working packages; 3/14 manuscripts, 3/14 instructor keys, 3/14 preliminary source registers, 6 SVG working assets and 0 approved manuscripts. Chapter 04 is next. No DOCX/PDF was generated.
+**Current D08 status:** Chapters 01–04 have initial seven-file working packages; 4/14 manuscripts, 4/14 instructor keys, 4/14 preliminary source registers, 8 SVG working assets and 0 approved manuscripts. Chapter 05 is next. No DOCX/PDF was generated.
 
 ---
 
