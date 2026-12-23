@@ -4,7 +4,7 @@
 **Course:** D08 — Comparative Religion and Respectful Dialogue  
 **Volume:** I of 1 (proposed allocation; decision D-03 remains open)  
 **Planned chapters:** 14  
-**Status:** Chapters 01–08 have initial Urdu-first seven-file working packages; Chapters 09–14 remain outline-only. All review gates remain open.
+**Status:** Chapters 01–09 have initial Urdu-first seven-file working packages; Chapters 10–14 remain outline-only. All review gates remain open.
 
 | # | Chapter | Learner manuscript | Package status |
 |---:|---|---|---|
@@ -16,7 +16,7 @@
 | 06 | Hindu Traditions: Diversity and Major Schools | [Manuscript](CHAPTER-06-HINDU-TRADITIONS-DIVERSITY-AND-MAJOR-SCHOOLS.md) | Initial seven-file package committed; review pending |
 | 07 | Buddhism: History and Core Teachings | [Manuscript](CHAPTER-07-BUDDHISM-HISTORY-AND-CORE-TEACHINGS.md) | Initial seven-file package committed; review pending |
 | 08 | Other Religious and Philosophical Traditions | [Manuscript](CHAPTER-08-OTHER-RELIGIOUS-AND-PHILOSOPHICAL-TRADITIONS.md) | Initial seven-file package committed; review pending |
-| 09 | Prophets in the Qur'an and Earlier Revelations | Outline only | Planned |
+| 09 | Prophets in the Qur'an and Earlier Revelations | [Manuscript](CHAPTER-09-PROPHETS-IN-QURAN-AND-EARLIER-REVELATIONS.md) | Initial seven-file package committed; review pending |
 | 10 | Religious Plurality and Islamic Theology | Outline only | Planned |
 | 11 | Religious Freedom and Human Dignity | Outline only | Planned |
 | 12 | Dialogue, Debate and Respectful Disagreement | Outline only | Planned |
@@ -115,5 +115,16 @@
 
 The first drafts are not scholarly-approved or publication-ready. Qur'anic references in the source registers remain research leads pending the selected printed Mushaf, translation and tafsir review. No Hadith quotation is used in Chapters 01–08. Academic source locators and book references require bibliographic and page-level collation. Comparative-religion specialist review, qualified Islamic scholarly review, educational review, Urdu copy-edit, safeguarding, accessibility and publication gates remain open.
 
-**Next chapter in sequence:** Chapter 09 — *Prophets in the Qur'an and Earlier Revelations*.
+**Next chapter in sequence:** Chapter 10 — *Religious Plurality and Islamic Theology*.
 
+
+## Chapter 09 package
+
+- [Learner manuscript](CHAPTER-09-PROPHETS-IN-QURAN-AND-EARLIER-REVELATIONS.md)
+- [Instructor answer key](../answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](../source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Chapter README](CHAPTER-09-README.md)
+- [Pending-work checklist](../pending-work/CHAPTER-09-PENDING-WORK.md)
+- [Prophetic continuity — SVG](../visuals/CHAPTER-09-PROPHETIC-CONTINUITY.svg)
+- [Common word card — SVG](../visuals/CHAPTER-09-COMMON-WORD-CARD.svg)
+- [Controlling Chapter 09 outline](../chapter-outlines/CHAPTER-09-OUTLINE.md)
