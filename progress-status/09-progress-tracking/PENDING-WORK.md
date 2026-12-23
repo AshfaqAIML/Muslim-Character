@@ -1,3 +1,27 @@
+## D08 — Chapter 14 pending verification and review — 23 December 2026
+
+- [ ] Select and record the controlling printed Mushaf, Urdu translation, publisher, edition and printing; obtain qualified South Asian Ahl-e-Sunnat/Hanafi review of all Qur'anic locators and any additional passages selected.
+- [ ] Have a qualified Hadith/sira reviewer verify any proposed report, narration, historical episode or quotation in the exact printed edition; no numbers, grading or wording from memory.
+- [ ] Obtain qualified Hanafi fiqh and Islamic legal-history review of the violence, war-law, women/family and jurisprudential distinctions.
+- [ ] Review the Oxford gender/Islam law sources with an Islamic gender-studies specialist and appropriately diverse Muslim women's perspectives; distinguish legal texts, fiqh, custom, statute and lived outcomes.
+- [ ] Obtain independent data-editing review of all violence/conflict claims. If numeric data are added, record exact dataset release, definitions, period, denominator, source, missing values and limitations; do not infer religious motive from national demographics or rankings.
+- [ ] Inspect Firestone and Mekky's full works and counterarguments before summarising their historical/legal theses.
+- [ ] Review the Cambridge sira scholarship and John Tolan's reception history in full context; distinguish source history, confessional belief and academic historical method.
+- [ ] Obtain human-rights review of the distinction between religious criticism, discrimination, hatred and incitement; ensure no claim that all criticism is hate speech.
+- [ ] Safeguarding review: no compelled student disclosure, family testimony or traumatic role-play; no threats, retaliation, harassment, doxxing or unsafe confrontation.
+- [ ] Proofread Urdu, transliteration and English glosses; complete Urdu/Arabic RTL review.
+- [ ] Complete both SVGs' accessibility review (contrast, reading order, scalable text, screen-reader names); render in browser and print; inspect desktop/mobile.
+- [ ] Confirm the closing Urdu du'a is labelled an authored classroom supplication, not Hadith or transmitted Sunnah wording.
+- [ ] Produce DOCX/PDF with the approved pipeline and inspect every page, if required by production policy.
+- [ ] Integrate the course into the live website/CMS and test navigation, responsive behaviour, RTL display and accessibility.
+- [ ] Run actual repository/project tests and record evidence; none are claimed in this package.
+- [ ] Obtain curriculum-owner decisions D-03 and D-04; complete course-level D-06 review, appoint named reviewers and obtain all formal approval gates.
+- [ ] Conduct a full D08 cross-chapter consistency, source and duplication audit before publication.
+
+**Current D08 status:** first-draft sequence complete — 14/14 learner manuscripts, 14/14 instructor keys, 14/14 preliminary source registers, 28 SVG working assets and 0 approved manuscripts. All fourteen chapters have initial packages; none remains outline-only. No DOCX/PDF has been generated for Chapter 14. There is no next chapter in D08.
+
+---
+
 ## D08 — Chapter 13 pending verification and review — 23 December 2026
 
 - [ ] Select and record the controlling printed Mushaf, Urdu translation, publisher, edition and printing; obtain qualified South Asian Ahl-e-Sunnat/Hanafi review of 3:64; 5:2–8; 2:256; 49:13 and 60:8, including context and tafsir.
