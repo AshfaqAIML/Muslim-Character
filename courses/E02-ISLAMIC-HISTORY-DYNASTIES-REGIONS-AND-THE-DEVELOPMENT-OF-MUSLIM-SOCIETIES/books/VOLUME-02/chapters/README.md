@@ -27,4 +27,4 @@
 
 All scholarly, educational, language, safeguarding, accessibility, production and publication reviews remain open. D-03 volume allocation and D-04 parts grouping are not represented as approved. Chapter packages are working drafts until all publication gates are satisfied.
 
-**Next in sequence:** Chapter 10 — The Ottoman State and Its Institutions.
+**Volume II drafting pass:** 6/6 initial packages committed. **Next course chapter:** Chapter 12 — Trade, Travel and Knowledge Networks (Volume III).
