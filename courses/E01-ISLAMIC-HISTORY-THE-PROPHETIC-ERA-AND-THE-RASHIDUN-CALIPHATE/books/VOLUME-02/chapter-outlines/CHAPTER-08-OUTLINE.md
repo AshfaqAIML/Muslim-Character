@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 8
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first seven-file working package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Controlling outline retained; initial seven-file Urdu-first working package committed.** Nothing on this page or in the package has been reviewed or approved by qualified scholars; all religious and historical sources remain research leads pending verification.
 
 ## Chapter Purpose
 
@@ -102,3 +102,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Production note — 23 December 2026
+
+The initial seven-file working package is committed. It preserves the outline's succession, challenges and governance topics. The source register distinguishes the Zakat dispute from the wider Ridda narratives and distinguishes the Abu Bakr-era collection of sheets from Uthman's later standardisation. All entries remain UNVERIFIED; specialist, educational, language, safeguarding, accessibility and publication reviews remain open.
