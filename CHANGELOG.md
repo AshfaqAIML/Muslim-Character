@@ -1,3 +1,16 @@
+## 23 December 2026 — D07 Chapter 06 initial Urdu-first package
+
+- Added the Urdu-first learner manuscript for **Debt, Loans and Repayment (قرض، ادھار اور ادائیگی)**.
+- Added a separate instructor answer key, preliminary source register, package README, pending-work checklist and two original, accessible Urdu-labelled SVG visuals: **Debt Rules Card** and **Repayment Planner**.
+- Preserved the three outline topics: debt's seriousness, repayment intention and creditor mercy; qard hasan, Qur'anic documentation of deferred debt and voluntary forgiveness; and responsible debt management, including honest debt-to-income calculation and careful evaluation of debt counselling/consolidation.
+- Distinguished qard hasan from sadaqah, and a debtor who is able but delays from a person in genuine financial hardship. The practical exercise uses fictional amounts only and does not collect private family or bank information.
+- Checked digital locators for Qur'an 2:280 and 2:282; Sahih al-Bukhari 2387, 2397, 2393 and 2400; and Sahih Muslim 1563a. No exact Qur'anic or Hadith wording is quoted. Printed-source collation and qualified interpretation remain OPEN.
+- Updated the Chapter 06 outline status, Volume I index, D07 course README and architecture, book specification, consolidated outline, central course directory, master architecture, progress dashboard and trackers.
+- D07 initial-draft progress: **6/14 learner manuscripts, 6/14 instructor keys, 6/14 preliminary source registers and 12 original SVG working visuals**. Chapters 07–14 remain outline-only. Approved manuscripts: **0/14**.
+- Qualified Barelvi Hanafi/Ahl-e-Sunnat, Hadith, Islamic finance, India-specific legal/financial, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open. No personal financial advice or legal conclusion is provided. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D07 Chapter 05 initial Urdu-first package
 
 - Added the Urdu-first learner manuscript for **Riba and Its Jurisprudential Understanding (ربا اور اس کی فقہی تشریح)**.
