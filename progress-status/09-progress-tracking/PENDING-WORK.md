@@ -1,3 +1,23 @@
+## D07 Chapter 08 — Sadaqah, Waqf and Social Welfare
+
+Initial Urdu-first seven-file working package committed on 23 December 2026. All items remain OPEN:
+- [ ] Verify Al-Baqarah 2:261–264, 2:271, 2:274 and Aal-e-Imran 3:92 against the selected printed Mushaf, Kanz-ul-Iman and recognised Ahl-e-Sunnat tafsir; record Urdu translation, translator and context.
+- [ ] Compare Sahih Muslim 1631; Sahih al-Bukhari 2737, 1426 and 1461; Sunan Abi Dawud 1677; and Jami at-Tirmidhi 614 against selected printed editions; record exact numbering, narrator, Arabic wording, Urdu translation, grading authority and commentary.
+- [ ] Obtain specialist Hadith review of Tirmidhi 614; retain the Imam al-Tirmidhi Hasan Gharib statement along with the narrator weakness and route concerns recorded in the source register.
+- [ ] Obtain qualified Barelvi Hanafi/Ahl-e-Sunnat review of waqf definition, eligible property, waqif conditions, ownership, mutawalli powers, beneficiaries, repair/replacement, cash waqf, investment, rent, substitution and termination.
+- [ ] Collate exact classical Hanafi editions/passages from Al-Hidayah, Bada'i al-Sana'i, Radd al-Muhtar, Al-Fatawa al-Hindiyyah, Al-Asl and other suitable works; do not invent publisher, edition, volume or page data.
+- [ ] Read the full historical studies cited in the source register and confirm specific examples of schools, hospitals, employment, water provision and Ottoman cash waqfs before treating them as fully reviewed.
+- [ ] Obtain Islamic finance review of current cash-waqf structures, investment risk, capital preservation, inflation, liquidity, governance, audit, administrative fees and conflicts of interest.
+- [ ] Obtain local legal review of waqf deed, property title, registration, trustee duties, taxation and reporting in the relevant jurisdiction.
+- [ ] Ensure the giving portfolio does not prescribe a universal percentage, encourage borrowing for voluntary giving or weaken family/dependent rights.
+- [ ] Complete educational, Urdu/Arabic, privacy and safeguarding review; do not ask learners to disclose actual income, family donations, bank details or recipient identities.
+- [ ] Inspect both SVGs in browser, mobile and print layouts; complete contrast, screen-reader and Urdu RTL checks.
+- [ ] Read back all seven package files and updated integration records; verify relative links and SVG XML/title/description/aria-labelledby/tag balance.
+
+**D07 baseline after Chapter 08:** 8/14 initial learner manuscripts, 8/14 instructor keys, 8/14 preliminary source registers, 16 original SVG working visuals; **0 approved manuscripts**. Chapters 09–14 remain outline-only. No DOCX/PDF was generated.
+
+---
+
 ## D07 Chapter 07 — Zakat and Wealth Redistribution
 
 Initial Urdu-first seven-file working package committed on 23 December 2026. All items remain OPEN:
