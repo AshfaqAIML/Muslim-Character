@@ -76,4 +76,4 @@ All source-register entries remain **UNVERIFIED**. Full Arabic Hadith collation 
 - Browser rendering, Urdu/RTL and print/accessibility inspection: pending.
 - D-03 volume allocation and D-04 parts grouping remain curriculum-owner decisions.
 
-**Next in sequence:** Chapter 14 — Historical Sources and the Study of Early Islam.
+**Course sequence:** Chapter 14 is the final E01 chapter. The initial seven-file working package phase for Chapters 01–14 is complete; the course now enters source collation, specialist review and publication preparation.
