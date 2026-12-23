@@ -1,3 +1,16 @@
+## 23 December 2026 — D08 Chapter 08 initial Urdu-first package
+
+- Added **Other Religious and Philosophical Traditions (دیگر مذہبی اور فلسفیانہ روایتیں)** as an initial Urdu-first learner manuscript, with a separate instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG source visuals: **Traditions Survey** and **Consistent Comparison Frame**.
+- Followed the Chapter 08 outline: Sikhism; Confucian, Daoist and Chinese folk traditions; Indigenous and oral traditions; secular humanism; atheist and agnostic positions; new religious movements and awareness of cult terminology; and a consistent comparison method.
+- Distinguished Sikhism as a separate tradition; avoided forcing a strict philosophy/religion split onto Confucian and Daoist traditions; treated Indigenous traditions as diverse and community-specific; described oral tradition as a valid mode of transmission; distinguished humanism, secularism, atheism and agnosticism; and avoided equating newness/minority status with danger.
+- Cross-referenced detailed atheist and secularism arguments to D04. Qur'anic references remain research locators; no direct Qur'anic or Hadith quotation is included. Qur'an 29:46 is preserved in its Ahl al-Kitab context, not used to classify the communities surveyed.
+- Source leads include Cambridge/Stanford Sikh Studies, Stanford on Confucius and atheism/agnosticism, Oxford Bibliographies on Daoism, Pew Research Center on China, Yale/Oxford/UNESCO on Indigenous/oral traditions, Humanists International and SAGE/Wiley sociology-of-religion scholarship. All remain **UNVERIFIED** pending full-text and qualified human review.
+- Updated the Chapter 08 outline status, Volume I chapter index, D08 README, course architecture, book specification, consolidated chapters outline, central course directory, master architecture, architecture tracker, course-status dashboard, pending-work tracker and changelog.
+- D08 first-draft progress: **8/14 learner manuscripts, 8/14 instructor keys, 8/14 preliminary source registers and 16 SVG working visuals**. Approved manuscripts: **0/14**. Chapters 09–14 remain outline-only. Next: Chapter 09 — *Prophets in the Qur'an and Earlier Revelations*.
+- Sikh/Confucian/Daoist/Indigenous/community review, qualified Islamic scholarly review, source verification, education, Urdu/RTL, safeguarding, SVG browser/print/accessibility, platform integration, testing and publication gates remain OPEN. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D08 Chapter 07 initial Urdu-first package
 
 - Added the Urdu-first learner manuscript **Buddhism: History and Core Teachings (بدھ مت: تاریخ اور بنیادی تعلیمات)**, following the controlling Chapter 07 outline.
