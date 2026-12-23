@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 930" role="img" aria-labelledby="title desc">
+ <title id="title">A source-critical workflow for student research</title>
+ <desc id="desc">A non-depictive step-by-step flowchart for students: define a research question, identify the claim, classify sources, establish dates and provenance, analyse chain and text where relevant, compare accounts, check dependence and material evidence, state a proportionate conclusion and cite sources transparently.</desc>
+ <defs><style>
+ .bg{fill:#fbfaf7}.h{font:700 31px sans-serif;fill:#1f2d36}.s{font:16px sans-serif;fill:#52616b}
+ .c{fill:#fff;stroke:#92a3aa;stroke-width:2}.t{font:700 19px sans-serif;fill:#234653}
+ .b{font:15px sans-serif;fill:#3d4c57}.f{font:13px sans-serif;fill:#64737a}
+ .l{stroke:#82969c;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+ </style></defs>
+ <rect class="bg" width="1320" height="930" rx="20"/>
+ <text class="h" x="60" y="62">ماخذی تنقید کا تحقیقی طریقۂ کار</text>
+ <text class="s" x="60" y="96">From a question to a proportionate, checkable historical conclusion</text>
+
+ <rect class="c" x="390" y="135" width="540" height="90" rx="16"/>
+ <text class="t" x="435" y="174">1 — تحقیقی سوال محدود کریں</text>
+ <text class="b" x="435" y="204">ایک واضح دعویٰ، ایک قابلِ جواب سوال</text>
+ <path class="l" d="M660 225 V258"/>
+
+ <rect class="c" x="390" y="258" width="540" height="90" rx="16"/>
+ <text class="t" x="435" y="297">2 — مصادر کی شناخت</text>
+ <text class="b" x="435" y="327">حدیث، سیرت، تاریخ، دستاویز، مادی شہادت</text>
+ <path class="l" d="M660 348 V381"/>
+
+ <rect class="c" x="390" y="381" width="540" height="90" rx="16"/>
+ <text class="t" x="435" y="420">3 — تاریخ، مصنف اور نقل کا راستہ</text>
+ <text class="b" x="435" y="450">واقعہ ≠ تصنیف ≠ نسخہ ≠ ترجمہ</text>
+ <path class="l" d="M660 471 V504"/>
+
+ <rect class="c" x="390" y="504" width="540" height="90" rx="16"/>
+ <text class="t" x="435" y="543">4 — سند اور متن / مواد کا تجزیہ</text>
+ <text class="b" x="435" y="573">Variants، provenance، سیاق اور مقصد</text>
+ <path class="l" d="M660 594 V627"/>
+
+ <rect class="c" x="390" y="627" width="540" height="90" rx="16"/>
+ <text class="t" x="435" y="666">5 — روایتوں کا تقابل</text>
+ <text class="b" x="435" y="696">کیا مصادر آزاد ہیں یا مشترک ماخذ رکھتے ہیں؟</text>
+ <path class="l" d="M660 717 V750"/>
+
+ <rect class="c" x="390" y="750" width="540" height="90" rx="16"/>
+ <text class="t" x="435" y="789">6 — نتیجہ ثبوت کے مطابق</text>
+ <text class="b" x="435" y="819">مضبوط، غالب امکان، ممکن، متنازع یا غیر متعین</text>
+
+ <rect x="55" y="270" width="260" height="240" rx="15" fill="#eef1f1" stroke="#aab5b9"/>
+ <text class="t" x="82" y="312">ہر مرحلے پر پوچھیں</text>
+ <text class="b" x="82" y="352">مصنف کون؟</text>
+ <text class="b" x="82" y="384">خبر کا واسطہ کیا؟</text>
+ <text class="b" x="82" y="416">اصل زبان/نسخہ؟</text>
+ <text class="b" x="82" y="448">مقصد اور حدود؟</text>
+ <text class="f" x="82" y="482">No automatic verdicts</text>
+
+ <rect x="1005" y="270" width="260" height="240" rx="15" fill="#eef1f1" stroke="#aab5b9"/>
+ <text class="t" x="1032" y="312">ممنوعہ شارٹ کٹس</text>
+ <text class="b" x="1032" y="352">ایک کتاب = مکمل ثبوت</text>
+ <text class="b" x="1032" y="384">خاموشی = عدمِ وجود</text>
+ <text class="b" x="1032" y="416">مستشرق = ایک رائے</text>
+ <text class="b" x="1032" y="448">قدیم = غیر جانب دار</text>
+ <text class="f" x="1032" y="482">Avoid overclaiming</text>
+
+ <rect x="85" y="865" width="1150" height="42" rx="12" fill="#eef1f1" stroke="#aab5b9"/>
+ <text class="t" x="115" y="894">7 — حوالہ مکمل کریں، حدود بتائیں، اپنی غیر یقینی واضح کریں</text>
+</svg>
