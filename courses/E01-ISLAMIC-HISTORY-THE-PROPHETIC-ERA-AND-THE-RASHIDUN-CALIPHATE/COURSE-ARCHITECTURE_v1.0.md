@@ -92,7 +92,7 @@ never declare religious content approved.
 
 ## Current production note — 23 December 2026
 
-Initial Urdu-first working packages are committed for Chapters 01–11. The course has 11/14 learner manuscripts, 11/14 instructor keys, 11/14 preliminary source registers and 22 SVG working visuals; 0 manuscripts are approved. All source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions.
+Initial Urdu-first working packages are committed for Chapters 01–12. The course has 12/14 learner manuscripts, 12/14 instructor keys, 12/14 preliminary source registers and 24 SVG working visuals; 0 manuscripts are approved. All source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions.
 
 
 ## Chapter 03 boundary note — 23 December 2026
@@ -142,3 +142,8 @@ The E01 manuscripts from Chapter 11 onward follow [EDITORIAL-DEPTH-STANDARD.md](
 ## Chapter 11 boundary note — 23 December 2026
 
 E01 Chapter 11 examines Ali's accession after Uthman's assassination, qisas and contested legitimacy, the Battle of the Camel, Kufa as Ali's political centre, Siffin, the arbitration agreement, the emergence of the Khawarij, Ali's letters with transmission cautions, his martyrdom and the adab of the Companions' disputes. It distinguishes hadith from historical reports, the agreement from popularised arbitration anecdotes, and the early Khawarij from later groups and modern Ibadi Muslims. Chapter 12 owns the broader political and social synthesis and the transition under Hasan. All Chapter 11 source entries remain UNVERIFIED.
+
+
+## Chapter 12 boundary note — 23 December 2026
+
+E01 Chapter 12 synthesises the political and social developments of the approximately thirty-year early community period: differing succession methods, shura and bay'ah, governors, garrison towns, diwan, bayt al-mal, early adjudication, Zakat and public finance, ummah and tribal identity, non-Arab entrants and later mawali distinctions, early welfare responsibilities and governance lessons. It does not equate early institutions with modern parliaments, ministries or welfare states, and it distinguishes Rashidun practice from later Umayyad/Abbasid institutional developments. All Chapter 12 source entries remain UNVERIFIED.
