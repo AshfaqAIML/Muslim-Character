@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 14–25
 - **Prerequisites:** E01
 - **Primary discipline:** Islamic political and social history
-- **Course status:** Initial drafting underway — Chapters 01–06 of 15 have initial expanded seven-file working packages; 0 approved manuscripts
+- **Course status:** Initial drafting underway — Chapters 01–07 of 15 have initial expanded seven-file working packages; 0 approved manuscripts
 
 ## Course Description
 
@@ -118,6 +118,10 @@ E02 Chapter 05 — *Muslim Spain and Al-Andalus* — covers the 711 conquest and
 
 E02 Chapter 06 — *North African Muslim Societies* — studies the gradual Islamisation of the Maghrib and Amazigh participation, early Idrisid, Rustamid and Aghlabid states, Fatimid/Zirid/Hammadid transitions, the Almoravid and Almohad movements, and the post-Almohad Hafsid, Marinid and Zayyanid states. It distinguishes Islamisation from Arabisation and local religious identity from political allegiance. It studies ribat, zawiya, madrasa and mosque institutions as historically distinct and locally variable; treats the professional muwaqqit as a later and unevenly documented office; and follows gold, salt, caravan towns, Hajj and scholarship across the Sahara. Ghana/Wagadu, Mali and Songhai are placed in distinct chronological periods. Full Andalusi history remains in Chapter 05; full Fatimid/Ayyubid political history belongs to Chapter 07. All Chapter 06 source entries remain UNVERIFIED.
 
+## Chapter 07 boundary note — 23 December 2026
+
+E02 Chapter 07 — *The Fatimid and Ayyubid Periods* — studies the Isma'ili da'wa and Fatimid state from its North African beginning in 909, Egypt's conquest in 969, Cairo's foundation and al-Azhar's Fatimid mosque/learning role, the 1005 Dar al-'Ilm, Nile agriculture and Mediterranean/Red Sea trade, and the Fatimid caliphate's end in 1171. It then follows Saladin's rise from the Egyptian vizierate, the Ayyubid reorganisation of Egypt and Syria, Hattin and Jerusalem in 1187, the Third Crusade and Treaty of Jaffa in 1192, and the Ayyubid family-confederation through the transition to Mamluk power. It distinguishes Fustat from Cairo, 909 from 969, al-Azhar's Fatimid origins from its later Sunni history, and the 1250 Egyptian transition from the later loss of Syrian Ayyubid centres by 1260. It treats Sunni/Shi'i dynamics without sectarian caricature and includes trade, science, war and ordinary social life. Full Maghribi history remains in Chapter 06; the detailed Mamluk system belongs to Chapter 08. All Chapter 07 source entries remain UNVERIFIED.
+
 ## Current E02 production note — 23 December 2026
 
-Chapters 01–06 have initial expanded seven-file Urdu-first working packages committed: 6/15 learner manuscripts, 6/15 instructor answer keys, 6/15 preliminary source registers and 12 SVG working visuals. Volume I initial drafting pass is complete (3/3); Volume II has 3/6 packages. No manuscripts are approved. All source and review gates remain open. DOCX/PDF, website integration, final browser/RTL/accessibility inspection and publication approval have not been completed. D-03 and D-04 remain curriculum-owner decisions.
+Chapters 01–07 have initial expanded seven-file Urdu-first working packages committed: 7/15 learner manuscripts, 7/15 instructor answer keys, 7/15 preliminary source registers and 14 SVG working visuals. Volume I initial drafting pass is complete (3/3); Volume II has 4/6 packages. No manuscripts are approved. All source and review gates remain open. DOCX/PDF, website integration, final browser/RTL/accessibility inspection and publication approval have not been completed. D-03 and D-04 remain curriculum-owner decisions.
