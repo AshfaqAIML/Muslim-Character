@@ -1,3 +1,13 @@
+### D08 — Chapter 01 initial Urdu-first working package — 23 December 2026
+
+**What Is the Study of Religion? (مذہب کا مطالعہ کیا ہے؟)** has an initial seven-file working package committed on `main`: learner manuscript, separate instructor answer key, preliminary source register, two original non-depictive SVG visuals, chapter README and chapter-specific pending-work checklist. The chapter follows the controlling outline's three topics: approaches and vocabulary; the distinction among study, evaluation and practice; and a fair method built on credible self-description, primary sources, context, steelman representation and symmetrical comparison.
+
+The chapter is an introductory methodological chapter. It distinguishes religious studies, comparative religion, comparative theology and Islamic theology; examines insider/outsider perspectives and internal diversity; and makes clear that understanding a faith is not endorsing it. Qur'anic passages 16:125, 29:46, 49:13, 5:8 and 60:8 are listed only as research leads. No Arabic Qur'anic text, translation quotation or Hadith wording is reproduced. Academic sources are registered as preliminary leads, not final printed-edition citations.
+
+**D08 first-draft progress:** 1/14 learner manuscripts, 1/14 instructor keys, 1/14 preliminary source registers and 2 original SVG working visuals; **0 approved manuscripts**. Chapter 02 — *Approaching Other Faiths Responsibly* — is next. Chapters 02–14 remain outline-only. The proposed single-volume allocation (D-03) and three-part grouping (D-04) remain subject to curriculum-owner approval.
+
+Source collation; qualified South Asian Ahl-e-Sunnat/Islamic scholarly review; comparative-religion specialist review; educational and Urdu editorial review; Qur'anic printed-edition/tafsir checks; safeguarding; SVG rendering, RTL and screen-reader accessibility; website/CMS integration; DOCX/PDF production and publication gates remain OPEN. No DOCX/PDF was generated.
+
 ### D07 — Chapter 14 initial Urdu-first working package — 23 December 2026
 
 **Poverty, Inequality and Social Justice (غربت، معاشی نابرابری اور سماجی انصاف)** now has an initial seven-file working package on main: Urdu-first learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-first SVG visuals, package README and chapter-specific pending-work checklist. The controlling Chapter 14 outline, Volume I package index, D07 course README and architecture, book specification, consolidated outline, central courses index, master architecture, progress dashboard, course-status ledger, architecture tracker, pending-work ledger and changelog have been updated.
