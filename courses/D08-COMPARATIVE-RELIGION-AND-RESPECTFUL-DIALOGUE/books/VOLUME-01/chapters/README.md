@@ -4,7 +4,7 @@
 **Course:** D08 — Comparative Religion and Respectful Dialogue  
 **Volume:** I of 1 (proposed allocation; decision D-03 remains open)  
 **Planned chapters:** 14  
-**Status:** Chapters 01–07 have initial Urdu-first seven-file working packages; Chapters 08–14 remain outline-only. All review gates remain open.
+**Status:** Chapters 01–08 have initial Urdu-first seven-file working packages; Chapters 09–14 remain outline-only. All review gates remain open.
 
 | # | Chapter | Learner manuscript | Package status |
 |---:|---|---|---|
@@ -15,7 +15,7 @@
 | 05 | Christianity: History, Scriptures and Beliefs | [Manuscript](CHAPTER-05-CHRISTIANITY-HISTORY-SCRIPTURES-AND-BELIEFS.md) | Initial seven-file package committed; review pending |
 | 06 | Hindu Traditions: Diversity and Major Schools | [Manuscript](CHAPTER-06-HINDU-TRADITIONS-DIVERSITY-AND-MAJOR-SCHOOLS.md) | Initial seven-file package committed; review pending |
 | 07 | Buddhism: History and Core Teachings | [Manuscript](CHAPTER-07-BUDDHISM-HISTORY-AND-CORE-TEACHINGS.md) | Initial seven-file package committed; review pending |
-| 08 | Other Religious and Philosophical Traditions | Outline only | Planned |
+| 08 | Other Religious and Philosophical Traditions | [Manuscript](CHAPTER-08-OTHER-RELIGIOUS-AND-PHILOSOPHICAL-TRADITIONS.md) | Initial seven-file package committed; review pending |
 | 09 | Prophets in the Qur'an and Earlier Revelations | Outline only | Planned |
 | 10 | Religious Plurality and Islamic Theology | Outline only | Planned |
 | 11 | Religious Freedom and Human Dignity | Outline only | Planned |
@@ -100,9 +100,20 @@
 - [Goals comparison — SVG](../visuals/CHAPTER-07-GOALS-COMPARISON.svg)
 - [Controlling Chapter 07 outline](../chapter-outlines/CHAPTER-07-OUTLINE.md)
 
+## Chapter 08 package
+
+- [Learner manuscript](CHAPTER-08-OTHER-RELIGIOUS-AND-PHILOSOPHICAL-TRADITIONS.md)
+- [Instructor answer key](../answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](../source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Chapter README](CHAPTER-08-README.md)
+- [Pending-work checklist](../pending-work/CHAPTER-08-PENDING-WORK.md)
+- [Traditions survey — SVG](../visuals/CHAPTER-08-TRADITIONS-SURVEY.svg)
+- [Consistent comparison frame — SVG](../visuals/CHAPTER-08-COMPARISON-FRAME.svg)
+- [Controlling Chapter 08 outline](../chapter-outlines/CHAPTER-08-OUTLINE.md)
+
 ## Editorial and review status
 
-The first drafts are not scholarly-approved or publication-ready. Qur'anic references in the source registers remain research leads pending the selected printed Mushaf, translation and tafsir review. No Hadith quotation is used in Chapters 01–07. Academic source locators and book references require bibliographic and page-level collation. Comparative-religion specialist review, qualified Islamic scholarly review, educational review, Urdu copy-edit, safeguarding, accessibility and publication gates remain open.
+The first drafts are not scholarly-approved or publication-ready. Qur'anic references in the source registers remain research leads pending the selected printed Mushaf, translation and tafsir review. No Hadith quotation is used in Chapters 01–08. Academic source locators and book references require bibliographic and page-level collation. Comparative-religion specialist review, qualified Islamic scholarly review, educational review, Urdu copy-edit, safeguarding, accessibility and publication gates remain open.
 
-**Next chapter in sequence:** Chapter 08 — *Other Religious and Philosophical Traditions*.
+**Next chapter in sequence:** Chapter 09 — *Prophets in the Qur'an and Earlier Revelations*.
 
