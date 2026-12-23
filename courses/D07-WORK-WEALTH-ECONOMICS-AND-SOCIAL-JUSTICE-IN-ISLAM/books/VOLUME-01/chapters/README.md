@@ -2,7 +2,7 @@
 ## Halal Livelihood: Islamic Economics, Financial Responsibility and Social Justice
 
 **Volume:** I of I · **Planned chapters:** 14  
-**Current production state:** Chapters 01–10 have initial Urdu-first seven-file working packages; Chapters 11–14 remain outline-only.  
+**Current production state:** Chapters 01–12 have initial Urdu-first seven-file working packages; Chapters 13–14 remain outline-only.  
 **Approval state:** No D07 manuscript has been approved.
 
 ## Chapter status
