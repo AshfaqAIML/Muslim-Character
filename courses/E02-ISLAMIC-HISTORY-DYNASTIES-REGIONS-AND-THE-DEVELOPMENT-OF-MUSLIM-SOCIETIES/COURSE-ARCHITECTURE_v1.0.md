@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 14–25
 - **Prerequisites:** E01
 - **Primary discipline:** Islamic political and social history
-- **Course status:** Initial drafting underway — Chapters 01–11 of 15 have initial expanded seven-file working packages; 0 approved manuscripts
+- **Course status:** Initial drafting underway — Chapters 01–12 of 15 have initial expanded seven-file working packages; 0 approved manuscripts
 
 ## Course Description
 
@@ -128,7 +128,7 @@ E02 Chapter 08 — *The Mamluk World* — studies the Egyptian and Syrian Mamluk
 
 ## Current E02 production note — 23 December 2026
 
-Chapters 01–11 have initial expanded seven-file Urdu-first working packages committed: 11/15 learner manuscripts, 11/15 instructor answer keys, 11/15 preliminary source registers and 22 SVG working visuals. Volume I initial drafting pass is complete (3/3); Volume II is 6/6; Volume III is 2/6. No manuscripts are approved. All source and review gates remain open. DOCX/PDF, website integration, final browser/RTL/accessibility inspection and publication approval have not been completed. D-03 and D-04 remain curriculum-owner decisions.
+Chapters 01–12 have initial expanded seven-file Urdu-first working packages committed: 12/15 learner manuscripts, 12/15 instructor answer keys, 12/15 preliminary source registers and 24 SVG working visuals. Volume I initial drafting pass is complete (3/3); Volume II is 6/6; Volume III is 3/6. No manuscripts are approved. All source and review gates remain open. DOCX/PDF, website integration, final browser/RTL/accessibility inspection and publication approval have not been completed. Chapter 13 — Education and Religious Scholarship — is next. D-03 and D-04 remain curriculum-owner decisions.
 
 
 ## Chapter 09 boundary note — 23 December 2026
@@ -144,3 +144,8 @@ E02 Chapter 10 — *The Ottoman State and Its Institutions* — studies the Otto
 ## Chapter 11 boundary note — 23 December 2026
 
 E02 Chapter 11 — *The Safavid and Mughal Periods* — studies the Safaviyya order's transformation into the Safavid state, Shah Ismail I and the gradual, regionally uneven adoption of Twelver Shi'ism; Qizilbash politics, the Ottoman-Safavid rivalry, Shah Abbas I, Isfahan, silk and the arts; and the Safavid crisis culminating in Isfahan's fall in 1722 and Nader Shah's accession in 1736. It follows Babur, Humayun and Akbar's imperial formation, mansabdari, jagir, zamindars and agrarian revenues, sulh-i kull and Persianate/Indo-Islamic cultural exchange, then considers Jahangir, Shah Jahan, Aurangzeb and post-1707 pressures. It distinguishes state confessionalisation from instant mass conversion, jagir from land ownership, Din-i Ilahi from a mass religion, and later Mughal regional change from immediate imperial collapse. All Chapter 11 source entries remain UNVERIFIED.
+
+
+## Chapter 12 boundary note — 23 December 2026
+
+E02 Chapter 12 — *Trade, Travel and Knowledge Networks* — studies the material and intellectual connections among Muslim societies through Central Asian caravan routes, silk/spice exchange, Indian Ocean monsoon sailing, trans-Saharan trade, Hajj routes and infrastructure, travellers and their Rihla, merchants' correspondence and documentary archives, ijazah/samāʿ/qirāʾah/isnād, book copying and trade, waqf libraries, and scholarly question-and-answer correspondence. The chapter treats networks as changing and multi-communal, not as a single centrally controlled system; it distinguishes travel writing from documentary sources and the surviving Cairo Geniza archive from a complete record of all merchants. It does not claim that trade was the sole cause of Islam's spread. Chapter 13 owns the fuller institutional history of education and religious scholarship; Chapter 12 treats ijazah, libraries and book circulation only as network mechanisms. All Chapter 12 source entries remain UNVERIFIED. The seven-file working package is committed; specialist, regional, manuscript, Urdu/Arabic, educational, safeguarding, accessibility and publication reviews remain open. No DOCX/PDF or website integration is claimed.
