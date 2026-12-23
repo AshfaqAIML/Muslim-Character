@@ -99,6 +99,7 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 ## Editorial Notes
 
 - Islamic economics and finance (specialist scholarly review required)
+- Working editorial boundaries: Chapter 05 owns the detailed riba framework; this chapter develops repayment intention, qard hasan, debt documentation, creditor/debtor responsibilities and debt management without repeating the riba analysis. Chapter 04 owns general trade and contract ethics; this chapter limits documentation discussion to debts. Chapter 07 owns zakat calculation and distribution. Chapter 12 owns the detailed survey of modern banking and financial products.
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
