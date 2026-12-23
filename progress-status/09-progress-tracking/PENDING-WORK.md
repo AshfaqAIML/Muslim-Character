@@ -1,3 +1,25 @@
+## D08 — Chapter 12 pending verification and review — 23 December 2026
+
+- [ ] Select and record the controlling printed Mushaf, Urdu translation, publisher, edition and printing; obtain qualified South Asian Ahl-e-Sunnat/Hanafi review of the listed Qur'anic locators and their tafsir context.
+- [ ] Decide whether any Hadith is necessary. If included, verify exact Arabic wording, narrator, collection, book/chapter, edition-specific number, grading and commentary with a qualified Hadith reviewer.
+- [ ] Collate the exact classical Islamic works, printed editions and passages before adding any quotation or page reference.
+- [ ] Inspect full academic and contemporary dialogue sources, not search snippets; confirm author, date, context, publication data and scope.
+- [ ] Obtain local Muslim, Jewish, Christian and other relevant community review of visit etiquette, terminology and the distinction between self-description and external analysis.
+- [ ] Independently review the Israel–Palestine subsection for precise identity distinctions, Palestinian dignity, antisemitism, anti-Muslim hatred, non-dehumanising language, factual neutrality and participant safety.
+- [ ] Review the door-to-door section for respectful tone, non-stereotyping, right to decline, and sensible personal safety.
+- [ ] Review the mixed-faith family section for cultural sensitivity and safeguarding; keep all legal and Hanafi fiqh determinations outside this chapter.
+- [ ] Complete educational review of the chapter's objectives, teaching activities, assessment and 16–25 learner suitability.
+- [ ] Proofread Urdu and English terminology; complete Urdu/Arabic RTL layout and transliteration checks.
+- [ ] Run accessibility review for both SVGs (contrast, reading order, scalable text, accessible names); render in browser and print and inspect desktop/mobile layouts.
+- [ ] Produce DOCX/PDF with the approved pipeline and inspect every page, if required by production policy.
+- [ ] Integrate the chapter into the live website/CMS and test navigation, responsive behaviour, RTL display and accessibility.
+- [ ] Run actual repository/project tests and record evidence; none are claimed in this package.
+- [ ] Obtain curriculum-owner decisions D-03 and D-04, assign named reviewers and complete all formal approval gates before publication.
+
+**Current D08 status:** Chapters 01–12 have initial seven-file working packages; 12/14 learner manuscripts, 12/14 instructor keys, 12/14 preliminary source registers, 24 SVG working assets and 0 approved manuscripts. Chapters 13–14 remain outline-only. Chapter 13 is next. No DOCX/PDF has been generated for Chapter 12.
+
+---
+
 ## D08 — Chapter 11 pending verification and review — 23 December 2026
 
 - [ ] Select the controlling Mushaf and approved Urdu translation; obtain qualified South Asian Ahl-e-Sunnat/Hanafi review of 2:256 and related tafsir.
