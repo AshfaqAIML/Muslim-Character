@@ -1,3 +1,17 @@
+## 23 December 2026 — D08 Chapter 11 initial Urdu-first package
+
+- Added **Religious Freedom and Human Dignity (مذہبی آزادی اور انسانی وقار)** as an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals: **Freedom Foundations Card** and **Position Paper Guide**.
+- Followed the controlling Chapter 11 outline: Qur'an 2:256 and its context; prophetic treaties; historical fiqh of dhimmi and musta'min; classical apostasy and blasphemy rulings with modern contextual debates; and the ethic of religious freedom as both minority and majority, including the golden-rule hadith locator.
+- Presented classical apostasy law honestly without flattening school differences or claiming it was only treason; represented modern Muslim debate as disputed rather than consensus. Blasphemy is treated through historical legal categories, contemporary expression debates, non-violence and rule of law. Explicitly rejects private punishment and mob action.
+- Distinguished historical dhimma protections from their unequal legal status and from modern citizenship. Discussed the Constitution of Medina and Hudaybiyyah with source-critical caveats. Added an illustrative India constitutional case study on Articles 25–28, explicitly not legal advice.
+- Source leads include the ICCPR, UN Human Rights Committee General Comments 22 and 34, official Constitution of India, Abdullah and Hassan Saeed, Anver M. Emon, Michael Lecker, Saïd Amir Arjomand and Isabel Fierro. All remain **UNVERIFIED** until full-source and qualified human review.
+- No Qur'anic or Hadith wording is reproduced. Qur'anic and hadith passages remain research locators pending selected printed editions, translation, tafsir/sharh and legal review.
+- Updated Chapter 11 outline status, Volume I chapter index, D08 README and architecture, book specification, consolidated outline, central courses directory, master architecture, architecture tracker, course-status dashboard, central pending-work ledger and changelog.
+- D08 first-draft progress: **11/14 learner manuscripts, 11/14 instructor keys, 11/14 preliminary source registers and 22 SVG working visuals**. Approved manuscripts: **0/14**. Chapters 12–14 remain outline-only. Next: Chapter 12 — *Dialogue, Debate and Respectful Disagreement*.
+- Qualified South Asian Ahl-e-Sunnat/Hanafi tafsir and fiqh, Islamic legal history, cross-madhhab, apostasy/blasphemy, human-rights, Indian constitutional, educational, Urdu/RTL, safeguarding, accessibility, website integration, testing and publication gates remain OPEN. No DOCX/PDF generated.
+
+---
+
 ## 23 December 2026 — D08 Chapter 10 initial Urdu-first package
 
 - Added **Religious Plurality and Islamic Theology (مذہبی تعدد اور اسلامی عقیدہ)** as an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals: **Plurality Frame** and **Dawah Charter**.
