@@ -1,3 +1,33 @@
+## E02 Chapter 13 — Education and Religious Scholarship
+
+Initial expanded seven-file Urdu-first working package committed to `main` on 23 December 2026. All source-register records remain UNVERIFIED; no scholarly approval or publication clearance is implied.
+
+- [ ] Verify exact primary editions and claim-specific locators for Nizam al-Mulk, Ibn al-Jawzi, al-Subki, Ibn Asakir and relevant Seljuk/Nizamiyya sources.
+- [ ] Verify Baghdad Nizamiyya foundation, inauguration and later condition separately; distinguish the development of madrasas from Nizam al-Mulk's particular role in their patronage.
+- [ ] Inspect original waqf documents, Ottoman vakfiye, mülazemet defters, qadiasker registers, Mughal farmans and local court records; record exact archive IDs, dates, translations and locators.
+- [ ] Verify Ottoman madrasa levels, ilmiye career structure, teacher appointments and mülazemet by century and institution; avoid presenting a modern examination/degree analogy as fact.
+- [ ] Collate Francis Robinson's comparative chapter and the source records behind its Ottoman-Safavid-Mughal curriculum comparison.
+- [ ] Verify the Farangi Mahal family history, Mulla Qutb al-Din and Mulla Nizam al-Din Sihalwi, early Dars-i Nizami lists and the evidence for its teaching method.
+- [ ] Compare the early Farangi Mahal curriculum with later Dars-i Nizami versions; do not describe it as a fixed, universal South Asian syllabus.
+- [ ] Verify Shah Wali Allah and Madrasa Rahimiyya's educational priorities from selected writings, biographies and institutional records; preserve the distinction from Farangi Mahal.
+- [ ] Verify the nineteenth-century standardization of class levels, timetables and examinations from primary documents and specialist scholarship.
+- [ ] Distinguish mufti, qadi and teacher in each regional/legal context; verify the authority and consequences of fatwas and judicial judgments.
+- [ ] Review the ulama's relationships with rulers and local society through named, specific examples; do not describe all scholars as either state servants or fully independent.
+- [ ] Examine the legal conditions, income, mutawalli and implementation of selected waqf; assess its role as partial support, not complete autonomy.
+- [ ] Verify named examples of women's scholarly participation from biographies, ijazat and manuscripts; avoid unsupported generalizations.
+- [ ] Trace selected manuscripts, teachers, pupils and institutions across political change; distinguish institutional survival from the survival of a text or teaching lineage.
+- [ ] Commission Seljuk/Nizamiyya, Ottoman, Mughal, South Asian madrasa/Dars-i Nizami, Islamic legal-history, waqf and manuscript specialists.
+- [ ] Complete Urdu proofreading, Arabic transliteration review and right-to-left layout checks.
+- [ ] Check the answer key against all 30 questions and six activities, including acceptable alternatives and marking criteria.
+- [ ] Validate and visually inspect both SVGs in browsers and print; test Urdu shaping, grayscale contrast, screen-reader descriptions and reading order.
+- [ ] Produce learner and instructor DOCX/PDF through the approved pipeline and visually inspect each rendered page.
+- [ ] Integrate into website/CMS only after editorial and scholarly approvals; run content, route, accessibility and responsive tests.
+- [ ] Complete all publication gates and record named human reviewers, date, scope and decision; no AI agent may self-approve.
+
+**E02 baseline after Chapter 13:** 13/15 learner manuscripts, 13/15 instructor keys, 13/15 preliminary source registers, 26 SVG working visuals and 0 approved manuscripts. Volume I: 3/3; Volume II: 6/6; Volume III: 4/6. Chapters 14–15 remain outline-only. No DOCX/PDF or website integration was produced for Chapter 13. **Next:** E02 Chapter 14 — *Political Change, Conflict and Historical Interpretation*.
+
+---
+
 ## E02 Chapter 12 — Trade, Travel and Knowledge Networks
 
 Initial expanded seven-file Urdu-first working package committed to `main` on 23 December 2026. All source-register records remain UNVERIFIED; no scholarly approval or publication clearance is implied.
