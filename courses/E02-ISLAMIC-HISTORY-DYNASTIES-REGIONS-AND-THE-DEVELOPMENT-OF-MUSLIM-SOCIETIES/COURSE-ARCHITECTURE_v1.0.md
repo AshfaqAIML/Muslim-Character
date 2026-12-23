@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 14–25
 - **Prerequisites:** E01
 - **Primary discipline:** Islamic political and social history
-- **Course status:** Initial drafting underway — Chapters 01–12 of 15 have initial expanded seven-file working packages; 0 approved manuscripts
+- **Course status:** Initial drafting underway — Chapters 01–14 of 15 have initial expanded seven-file working packages; 0 approved manuscripts
 
 ## Course Description
 
@@ -154,3 +154,8 @@ E02 Chapter 12 — *Trade, Travel and Knowledge Networks* — studies the materi
 ## Chapter 13 boundary note — 23 December 2026
 
 E02 Chapter 13 — *Education and Religious Scholarship* — studies the gradual development of educational institutions from mosque circles and maktabs to endowed madrasas; the Nizamiyya and its relationship to earlier institutions; Ottoman madrasa curricula and the ilmiye/mülazemet career field; Mughal and South Asian educational patronage; Farangi Mahal and the historically changing Dars-i Nizami; Madrasa Rahimiyya and Shah Wali Allah's distinct educational emphasis; the different work of mufti, qadi and teacher; waqf as partial institutional support rather than a guarantee of complete autonomy; and scholarly continuity through books, teachers, students and institutions after dynastic change. It does not claim that Nizam al-Mulk invented the madrasa, that all Ottoman/Safavid/Mughal schools shared one curriculum, or that Dars-i Nizami was a fixed syllabus identical across all South Asian madrasas. Chapter 12 owns the fuller transregional account of routes, book trade and knowledge-network mechanisms; Chapter 14 owns broader political change and conflict. All Chapter 13 source entries remain UNVERIFIED. The seven-file working package is committed; historical, Ottoman, Mughal, South Asian, legal, waqf, manuscript, Urdu/Arabic, educational, safeguarding, accessibility and publication reviews remain open. No DOCX/PDF or website/CMS integration is claimed.
+
+
+## Chapter 14 boundary note — 23 December 2026
+
+E02 Chapter 14 — *Political Change, Conflict and Historical Interpretation* — studies the Crusades, Mongol invasions and intra-Muslim political conflicts through their distinct regional contexts; war and diplomacy; civilian and societal effects; and the historiographical debates surrounding decline, Eurocentric and global-history lenses. It develops source criticism across Arabic, Persian, Latin, Greek, Syriac and modern scholarship, and a fair-judgment method that distinguishes context from excuse and avoids collective blame. Chapter 10 owns the detailed Ottoman state and institutional survey; Chapter 11 owns the Safavid and Mughal political narratives; Chapter 12 owns trade and knowledge networks; Chapter 13 owns educational institutions and religious scholarship; Chapter 15 owns modern imperial and colonial transformation. All Chapter 14 source entries remain UNVERIFIED. The seven-file working package is committed; Crusades, Mongol/Ilkhanid, Mamluk, historiography, Ibn Khaldun, Urdu/Arabic, educational, safeguarding, accessibility and publication reviews remain open. No DOCX/PDF or website/CMS integration is claimed.
