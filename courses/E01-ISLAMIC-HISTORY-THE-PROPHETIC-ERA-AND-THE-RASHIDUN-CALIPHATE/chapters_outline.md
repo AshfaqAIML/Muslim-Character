@@ -330,7 +330,7 @@ Why it belongs here: the chapter carries its part's purpose — arabia, the miss
 - Volume assignment: Volume I — The Prophetic Community (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — The Prophetic Community (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first seven-file working package committed — review pending.
 
 **Educational purpose**
 
