@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">ترکہ سنبھالنے اور تقسیم کی تیاری — Estate Settlement Sequence</title>
+  <desc id="desc">اردو مرحلہ وار رہنما: ملکیت کی تصدیق، تجہیز و تکفین کے مناسب اخراجات، قرض و واجبات، وصیت کی شرعی و قانونی جانچ، وارثوں کی شناخت، علم الفرائض کے ماہر سے حساب، اور ہر ادائیگی کا دستاویزی ریکارڈ۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f7f3"/><stop offset="1" stop-color="#e7eee8"/></linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#173b35"/><stop offset="1" stop-color="#356b5b"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#668176"/></marker>
+    <style>
+      .urdu{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic','Arial',sans-serif;fill:#18352f}
+      .latin{font-family:Arial,sans-serif;fill:#526a60}
+      .title{font-size:34px;font-weight:700;fill:#fff}
+      .sub{font-size:18px;fill:#e5eee8}
+      .step{fill:#fff;stroke:#b8c9bd;stroke-width:2}
+      .num{font-family:Arial,sans-serif;font-weight:700;font-size:24px;fill:#fff}
+      .head{font-size:25px;font-weight:700}
+      .detail{font-size:18px}
+      .arrow{fill:none;stroke:#668176;stroke-width:3;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="900" rx="28" fill="url(#bg)"/>
+  <rect x="35" y="30" width="1130" height="115" rx="22" fill="url(#top)"/>
+  <text x="1100" y="82" text-anchor="end" class="urdu title">ترکہ سنبھالنے اور تقسیم کی تیاری</text>
+  <text x="1100" y="118" text-anchor="end" class="latin sub">ESTATE READINESS · DOCUMENTS, RIGHTS AND REVIEW</text>
+
+  <g>
+    <rect x="110" y="180" width="980" height="78" rx="16" class="step"/>
+    <circle cx="165" cy="219" r="25" fill="#245747"/><text x="165" y="227" text-anchor="middle" class="num">1</text>
+    <text x="1035" y="214" text-anchor="end" class="urdu head">ملکیت اور مشترکہ حصوں کی تصدیق</text>
+    <text x="1035" y="242" text-anchor="end" class="latin detail">Confirm ownership; separate co-owned and entrusted property</text>
+    <path d="M600 258 V278" class="arrow"/>
+
+    <rect x="110" y="282" width="980" height="78" rx="16" class="step"/>
+    <circle cx="165" cy="321" r="25" fill="#245747"/><text x="165" y="329" text-anchor="middle" class="num">2</text>
+    <text x="1035" y="316" text-anchor="end" class="urdu head">مناسب تجہیز و تکفین کے اخراجات</text>
+    <text x="1035" y="344" text-anchor="end" class="latin detail">Record necessary and reasonable funeral expenses</text>
+    <path d="M600 360 V380" class="arrow"/>
+
+    <rect x="110" y="384" width="980" height="78" rx="16" class="step"/>
+    <circle cx="165" cy="423" r="25" fill="#245747"/><text x="165" y="431" text-anchor="middle" class="num">3</text>
+    <text x="1035" y="418" text-anchor="end" class="urdu head">قرض، مہر اور دیگر ثابت واجبات</text>
+    <text x="1035" y="446" text-anchor="end" class="latin detail">Verify debts, deferred mahr and other established claims</text>
+    <path d="M600 462 V482" class="arrow"/>
+
+    <rect x="110" y="486" width="980" height="78" rx="16" fill="#f7f0e4" stroke="#d7c49f" stroke-width="2"/>
+    <circle cx="165" cy="525" r="25" fill="#8b6532"/><text x="165" y="533" text-anchor="middle" class="num">4</text>
+    <text x="1035" y="520" text-anchor="end" class="urdu head">وصیت کی شرعی اور قانونی جانچ</text>
+    <text x="1035" y="548" text-anchor="end" class="latin detail">Check the one-third limit, beneficiary status and local law</text>
+    <path d="M600 564 V584" class="arrow"/>
+
+    <rect x="110" y="588" width="980" height="78" rx="16" class="step"/>
+    <circle cx="165" cy="627" r="25" fill="#245747"/><text x="165" y="635" text-anchor="middle" class="num">5</text>
+    <text x="1035" y="622" text-anchor="end" class="urdu head">تمام ممکنہ وارثوں کی شناخت</text>
+    <text x="1035" y="650" text-anchor="end" class="latin detail">Prepare a complete family tree at the date of death</text>
+    <path d="M600 666 V686" class="arrow"/>
+
+    <rect x="110" y="690" width="980" height="78" rx="16" fill="#e8edf4" stroke="#b3c1d4" stroke-width="2"/>
+    <circle cx="165" cy="729" r="25" fill="#3d5577"/><text x="165" y="737" text-anchor="middle" class="num">6</text>
+    <text x="1035" y="724" text-anchor="end" class="urdu head">ماہرِ علم الفرائض سے حساب اور تصدیق</text>
+    <text x="1035" y="752" text-anchor="end" class="latin detail">Qualified Hanafi fara'id review; never guess the shares</text>
+  </g>
+
+  <rect x="110" y="795" width="980" height="70" rx="15" fill="#173b35"/>
+  <text x="1035" y="825" text-anchor="end" class="urdu" style="font-size:21px;fill:#fff">7۔ ادائیگی، رضامندی اور ریکارڈ کو محفوظ رکھیں</text>
+  <text x="1035" y="850" text-anchor="end" class="latin detail" style="fill:#e5eee8">Document each transfer; protect heirs' privacy and legal rights</text>
+</svg>
