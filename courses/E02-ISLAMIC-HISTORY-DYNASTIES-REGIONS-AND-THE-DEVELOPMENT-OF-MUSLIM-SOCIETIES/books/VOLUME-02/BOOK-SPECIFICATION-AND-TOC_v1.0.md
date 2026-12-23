@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Chapter 04 has an initial expanded seven-file Urdu-first working package committed; Chapters 05–09 remain outline-only.** No manuscript has been approved by qualified scholars; all source entries remain UNVERIFIED.
 
 ## Book Identity
 
@@ -75,3 +75,7 @@ This course plans 3 core volumes. The complete volume architecture is documented
 ## Volume Boundary Proposal
 
 The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+
+## Current production status — 23 December 2026
+
+Volume II has **1/6** initial chapter packages committed: Chapter 04 — *The Development of Regional Muslim Dynasties*. Chapters 05–09 remain outline-only. Across E02 this is **4/15** learner manuscripts, 4/15 instructor answer keys, 4/15 preliminary source registers and 8 SVG working visuals. All sources remain UNVERIFIED; 0 manuscripts are approved. DOCX/PDF, website integration, specialist review and publication gates remain outstanding. D-03 and D-04 remain subject to curriculum-owner decisions.
