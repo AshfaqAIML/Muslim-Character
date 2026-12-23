@@ -82,4 +82,4 @@ Specialist intellectual-history, manuscript, medical-history, astronomy, educati
 - Browser rendering, print, RTL and accessibility inspection: pending.
 - D-03 volume allocation and D-04 parts grouping remain curriculum-owner decisions.
 
-**Next in sequence:** E02 Chapter 04 — Al-Andalus: Umayyad Spain and Its Society (verify exact official title in Volume II's controlling outline before drafting).
+**Next in sequence:** Chapter 04 — The Development of Regional Muslim Dynasties (Volume II).
