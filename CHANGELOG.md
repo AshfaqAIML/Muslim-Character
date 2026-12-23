@@ -1,3 +1,18 @@
+## 23 December 2026 — D08 Chapter 06 initial Urdu-first package
+
+- Added the Urdu-first learner manuscript **Hindu Traditions: Diversity and Major Schools (ہندو روایتیں: تنوع اور بڑے فکری مکاتب)**, following the controlling Chapter 06 outline.
+- Added a separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working visuals: **Hindu Traditions Conceptual Map** and **Engagement Frame Card**.
+- Covered the traditions as a diverse family; Vedas, Upanishads, epics, Puranas, Agamas and bhakti; Vaishnava, Shaiva and Shakta traditions; deity concepts and puja; six classical darshanas; karma, bhakti and jnana yoga; dharma, karma, samsara and moksha; and Islamic tawhid and respectful dialogue.
+- The six darshanas are identified as a later doxographical classification, not six schools founded simultaneously. Astika/nastika is not equated simplistically with theism/atheism.
+- The caste section distinguishes varna from jati, discusses untouchability and social exclusion honestly, and includes Phule, Savitribai Phule, Narayana Guru and Ambedkar as reform/anti-caste figures. Article 17 is noted as prohibiting untouchability; the legal prohibition is not represented as proof that discrimination has disappeared.
+- Hindu community statements are attributed to their specific organisations and not treated as universal Hindu consensus. Qur'anic passages are used only as Islamic ethical/theological research locators, not as academic descriptions of Hindu traditions; verse 29:46 is kept within its Ahl al-Kitab scope. No Sanskrit scripture quotation, Arabic Qur'anic wording, verbatim Urdu Qur'an translation or Hadith quotation is reproduced.
+- All source register entries remain **UNVERIFIED** pending full-text, edition, context, legal-currentness and qualified human review.
+- Updated the Chapter 06 outline status, Volume I chapter index, D08 README and course architecture, Volume I specification, consolidated outline, central courses directory, master architecture, architecture tracker, course-status dashboard, central pending-work tracker and changelog.
+- D08 first-draft progress: **6/14 learner manuscripts, 6/14 instructor keys, 6/14 preliminary source registers and 12 original SVG working visuals**. Approved manuscripts: **0/14**. Chapters 07–14 remain outline-only. Next: Chapter 07 — *Buddhism: History and Core Teachings*.
+- Hindu studies and tradition-specific review, Indian philosophy, caste/Dalit studies, qualified South Asian Ahl-e-Sunnat/Hanafi tafsir, comparative-religion, educational/Urdu editorial review, safeguarding, SVG browser/RTL/print/accessibility, platform integration, testing and publication gates remain OPEN. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D08 Chapter 05 initial Urdu-first package
 
 - Added the Urdu-first learner manuscript **Christianity: History, Scriptures and Beliefs (مسیحیت: تاریخ، صحائف اور عقائد)**, following the controlling Chapter 05 outline.
