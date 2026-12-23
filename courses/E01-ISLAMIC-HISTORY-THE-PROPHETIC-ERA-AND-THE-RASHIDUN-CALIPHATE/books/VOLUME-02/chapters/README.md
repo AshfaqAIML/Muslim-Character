@@ -16,14 +16,14 @@
 | 11 | [Ali ibn Abi Talib and the Challenges of Early Governance](CHAPTER-11-ALI-IBN-ABI-TALIB-AND-THE-CHALLENGES-OF-EARLY-GOVERNANCE.md) | Expanded Urdu-first seven-file working package committed; review pending |
 | 12 | [The Political and Social Developments of the Early Community](CHAPTER-12-POLITICAL-AND-SOCIAL-DEVELOPMENTS-OF-THE-EARLY-COMMUNITY.md) | Expanded Urdu-first seven-file working package committed; review pending |
 | 13 | [The Ahl al-Bayt and the Sahabah](CHAPTER-13-AHL-AL-BAYT-AND-THE-SAHABAH.md) | Expanded Urdu-first seven-file working package committed; review pending |
-| 14 | [Historical Sources and the Study of Early Islam](../chapter-outlines/CHAPTER-14-OUTLINE.md) | Outline only |
+| 14 | [Historical Sources and the Study of Early Islam](CHAPTER-14-HISTORICAL-SOURCES-AND-STUDY-OF-EARLY-ISLAM.md) | Expanded Urdu-first seven-file working package committed; review pending |
 
 ## Volume progress
 
-- Learner manuscripts: **6/7**
-- Instructor answer keys: **6/7**
-- Preliminary source registers: **6/7**
-- Original SVG working visuals: **12**
+- Learner manuscripts: **7/7**
+- Instructor answer keys: **7/7**
+- Preliminary source registers: **7/7**
+- Original SVG working visuals: **14**
 - Approved manuscripts: **0/7**
 
 All scholarly, educational, language, safeguarding, accessibility, production and publication reviews remain open. D-03 volume allocation and D-04 parts grouping are not represented as approved. Chapter packages are working drafts until the repository's full publication gates are satisfied.
