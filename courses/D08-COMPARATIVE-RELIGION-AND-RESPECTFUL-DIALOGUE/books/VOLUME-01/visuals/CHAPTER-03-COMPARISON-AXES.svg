@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1100" viewBox="0 0 1440 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Five Comparison Axes — D08 Chapter 03</title>
+  <desc id="desc">An Urdu-first comparison framework with five equal horizontal bands: God or ultimate reality, revelation and religious authority, human condition, salvation or final destiny, and community. Each band includes a question to ask consistently of each tradition. The diagram is a research worksheet, not a claim that all traditions share identical concepts.</desc>
+  <defs><style>
+    .bg{fill:#f7f5ef}.head{font:700 42px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#173b36}
+    .sub{font:24px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#3f5551}
+    .num{font:700 30px sans-serif;fill:#fff}.axis{font:700 30px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#183b35}
+    .en{font:20px sans-serif;fill:#58716b}.body{font:23px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#253b37}
+    .small{font:18px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#53645f}
+    .card{fill:#fff;stroke:#d5ddd7;stroke-width:2}.accent{fill:#dce9e1}
+  </style></defs>
+  <rect class="bg" width="1440" height="1100"/>
+  <text class="head" x="1360" y="78" text-anchor="end" direction="rtl">تقابل کے پانچ مستقل محور</text>
+  <text class="sub" x="1360" y="122" text-anchor="end" direction="rtl">ہر روایت کے بارے میں ایک ہی نوعیت کے سوالات پوچھیں</text>
+  <rect class="accent" x="70" y="160" width="1300" height="70" rx="16"/>
+  <text class="body" x="1325" y="203" text-anchor="end" direction="rtl">قاعدہ: پہلے روایت کو اس کے اپنے معتبر مآخذ سے سمجھیں، پھر مماثلت اور اختلاف کا جائزہ لیں۔</text>
+  <g><rect class="card" x="70" y="260" width="1300" height="130" rx="18"/><circle cx="130" cy="325" r="34" fill="#315f51"/><text class="num" x="130" y="336" text-anchor="middle">1</text><text class="axis" x="1320" y="310" text-anchor="end" direction="rtl">خدا یا حقیقتِ مطلقہ</text><text class="en" x="1320" y="340" text-anchor="end">God / Ultimate Reality</text><text class="body" x="1320" y="372" text-anchor="end" direction="rtl">خدا یا آخری حقیقت کا تصور کیا ہے؟ صفات، وحدت اور عبادت کو کیسے سمجھا جاتا ہے؟</text></g>
+  <g><rect class="card" x="70" y="415" width="1300" height="130" rx="18"/><circle cx="130" cy="480" r="34" fill="#526f61"/><text class="num" x="130" y="491" text-anchor="middle">2</text><text class="axis" x="1320" y="465" text-anchor="end" direction="rtl">وحی، کتاب اور مذہبی اختیار</text><text class="en" x="1320" y="495" text-anchor="end">Revelation / Scripture / Authority</text><text class="body" x="1320" y="527" text-anchor="end" direction="rtl">ہدایت کے مآخذ کیا ہیں، اور متن یا روایت کی تشریح کون کرتا ہے؟</text></g>
+  <g><rect class="card" x="70" y="570" width="1300" height="130" rx="18"/><circle cx="130" cy="635" r="34" fill="#718777"/><text class="num" x="130" y="646" text-anchor="middle">3</text><text class="axis" x="1320" y="620" text-anchor="end" direction="rtl">انسانی حالت اور اخلاقی مسئلہ</text><text class="en" x="1320" y="650" text-anchor="end">Human Condition</text><text class="body" x="1320" y="682" text-anchor="end" direction="rtl">انسان، اخلاقی ذمہ داری، خطا، دکھ اور اصلاح کو کیسے سمجھا جاتا ہے؟</text></g>
+  <g><rect class="card" x="70" y="725" width="1300" height="130" rx="18"/><circle cx="130" cy="790" r="34" fill="#8b8065"/><text class="num" x="130" y="801" text-anchor="middle">4</text><text class="axis" x="1320" y="775" text-anchor="end" direction="rtl">نجات، فلاح اور آخری انجام</text><text class="en" x="1320" y="805" text-anchor="end">Salvation / Final Destiny</text><text class="body" x="1320" y="837" text-anchor="end" direction="rtl">انسانی مسئلے کا حل یا آخری مقصد کیا ہے؟ کیا اصطلاحات واقعی ایک جیسی ہیں؟</text></g>
+  <g><rect class="card" x="70" y="880" width="1300" height="130" rx="18"/><circle cx="130" cy="945" r="34" fill="#9a6d55"/><text class="num" x="130" y="956" text-anchor="middle">5</text><text class="axis" x="1320" y="930" text-anchor="end" direction="rtl">جماعت، عبادت اور اجتماعی زندگی</text><text class="en" x="1320" y="960" text-anchor="end">Community / Ritual / Society</text><text class="body" x="1320" y="992" text-anchor="end" direction="rtl">عبادت، جماعت، خاندان، ادارے اور اجتماعی ذمہ داری کا تعلق کیا ہے؟</text></g>
+  <text class="small" x="720" y="1060" text-anchor="middle" direction="rtl">یہ پانچ محور ایک منصفانہ تحقیقی خاکہ ہیں؛ ہر روایت کے اپنے الفاظ اور داخلی تنوع کو برقرار رکھیں۔</text>
+</svg>
