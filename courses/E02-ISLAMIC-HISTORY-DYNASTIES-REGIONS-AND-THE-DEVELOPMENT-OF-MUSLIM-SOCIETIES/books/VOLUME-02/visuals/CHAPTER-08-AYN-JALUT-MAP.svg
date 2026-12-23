@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="map-title map-desc">
+  <title id="map-title">Egypt and the southern Levant: regional orientation for Ayn Jalut | مصر اور جنوبی بلادِ شام: عین جالوت کا علاقائی نقشہ</title>
+  <desc id="map-desc">A schematic, not-to-scale orientation map of the eastern Mediterranean region. It identifies Cairo in Egypt, Gaza, the approximate Ayn Jalut area in the southern Levant, Damascus and Aleppo in Syria, and the Mediterranean Sea. It shows the geographic relationship between Egypt and Syria but does not plot an exact battlefield coordinate, medieval border or troop route.</desc>
+  <defs>
+    <style>
+      .sea{fill:#dcebf3}.land{fill:#eee6d7;stroke:#9e907b;stroke-width:3}.region{fill:#e4eadf;stroke:#8b9b88;stroke-width:2}.title{font:700 31px sans-serif;fill:#1c3044}.subtitle{font:21px sans-serif;fill:#33495e}.label{font:700 21px sans-serif;fill:#20374c}.ur{font:22px sans-serif;fill:#20374c}.small{font:17px sans-serif;fill:#475b6c}.city{fill:#344e68;stroke:#fff;stroke-width:3}.battle{fill:#a94f35;stroke:#fff;stroke-width:4}.divider{stroke:#99a7b0;stroke-width:2;stroke-dasharray:7 7}.key{font:18px sans-serif;fill:#34495e}
+    </style>
+  </defs>
+  <rect width="1200" height="850" fill="#f6f3ec"/>
+  <rect x="0" y="0" width="1200" height="850" fill="#f6f3ec"/>
+  <text class="title" x="600" y="48" text-anchor="middle">Egypt and the Southern Levant — Regional Orientation</text>
+  <text class="ur" x="600" y="83" text-anchor="middle" direction="rtl">مصر اور جنوبی بلادِ شام — عین جالوت کا علاقائی محلِ وقوع</text>
+  <text class="small" x="600" y="112" text-anchor="middle">13th-century context · schematic geography · not to scale · no medieval borders plotted</text>
+
+  <path class="sea" d="M0 140 H360 C345 190 380 225 340 270 C310 315 356 350 325 400 C300 450 342 500 320 550 C290 620 340 680 322 850 H0 Z"/>
+  <text class="subtitle" x="128" y="470" text-anchor="middle">Mediterranean Sea</text>
+  <text class="ur" x="128" y="505" text-anchor="middle" direction="rtl">بحیرۂ روم</text>
+
+  <path class="land" d="M360 140 C425 175 475 150 525 170 C595 190 640 155 705 175 C765 195 810 165 860 185 C940 210 1020 180 1200 205 L1200 850 H322 C340 760 300 690 322 620 C345 550 300 495 325 430 C345 370 305 325 340 270 C375 225 330 185 360 140 Z"/>
+  <path class="region" d="M415 530 C470 500 560 510 620 550 C662 588 640 675 615 750 L380 750 C395 675 380 595 415 530 Z"/>
+  <path class="region" d="M610 220 C690 195 790 220 850 265 C905 310 870 385 825 430 C760 445 680 410 625 370 C585 325 575 270 610 220 Z"/>
+  <path class="divider" d="M560 180 C590 310 590 430 570 540"/>
+  <path class="divider" d="M620 430 C720 460 820 470 910 430"/>
+
+  <text class="label" x="480" y="630" text-anchor="middle">Egypt</text>
+  <text class="ur" x="480" y="660" text-anchor="middle" direction="rtl">مصر</text>
+  <text class="label" x="745" y="300" text-anchor="middle">Syria</text>
+  <text class="ur" x="745" y="330" text-anchor="middle" direction="rtl">شام</text>
+  <text class="small" x="700" y="390" text-anchor="middle">Southern Levant and Syrian interior</text>
+
+  <circle class="city" cx="515" cy="600" r="10"/>
+  <text class="label" x="535" y="592">Cairo</text>
+  <text class="ur" x="535" y="619" direction="rtl">قاہرہ</text>
+
+  <circle class="city" cx="520" cy="430" r="10"/>
+  <text class="label" x="540" y="425">Gaza</text>
+  <text class="ur" x="540" y="451" direction="rtl">غزہ</text>
+
+  <circle class="battle" cx="680" cy="395" r="13"/>
+  <circle cx="680" cy="395" r="23" fill="none" stroke="#a94f35" stroke-width="2" stroke-dasharray="4 5"/>
+  <text class="label" x="705" y="382">Ayn Jalut area</text>
+  <text class="ur" x="705" y="410" direction="rtl">عین جالوت کا علاقہ</text>
+  <text class="small" x="705" y="435">Approximate regional location</text>
+
+  <circle class="city" cx="820" cy="350" r="10"/>
+  <text class="label" x="840" y="345">Damascus</text>
+  <text class="ur" x="840" y="372" direction="rtl">دمشق</text>
+
+  <circle class="city" cx="925" cy="220" r="10"/>
+  <text class="label" x="945" y="215">Aleppo</text>
+  <text class="ur" x="945" y="242" direction="rtl">حلب</text>
+
+  <path d="M515 600 Q500 510 520 430" fill="none" stroke="#4d6b87" stroke-width="3" stroke-dasharray="8 7"/>
+  <text class="small" x="430" y="520" text-anchor="middle">Egypt–Levant connection</text>
+
+  <rect x="55" y="710" width="1090" height="100" rx="16" fill="#fff" stroke="#bdc7cc" stroke-width="2"/>
+  <circle class="city" cx="90" cy="750" r="9"/><text class="key" x="110" y="756">City / region label</text>
+  <circle class="battle" cx="355" cy="750" r="11"/><text class="key" x="377" y="756">Battle region marker</text>
+  <path d="M615 750 H690" stroke="#4d6b87" stroke-width="3" stroke-dasharray="8 7"/><text class="key" x="705" y="756">Schematic regional connection</text>
+  <text class="small" x="600" y="790" text-anchor="middle">The marker is an approximate orientation only; exact battlefield coordinates, routes and political frontiers require specialist map verification.</text>
+  <text class="small" x="600" y="838" text-anchor="middle">Educational map for the 1260 context — do not use as a precise historical boundary or route map.</text>
+</svg>
