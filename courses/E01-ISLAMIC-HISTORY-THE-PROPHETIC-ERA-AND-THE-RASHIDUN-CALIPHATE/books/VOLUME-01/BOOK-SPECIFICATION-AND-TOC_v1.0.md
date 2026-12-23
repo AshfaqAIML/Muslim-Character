@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned book architecture; Chapters 01–04 have initial working packages.** Nothing in this book has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Planned book architecture; Chapters 01–05 have initial working packages.** Nothing in this book has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
@@ -80,4 +80,4 @@ The chapter-to-volume allocation above is a **new editorial proposal** (decision
 
 ## Current production status — 23 December 2026
 
-Chapters 01 — *Arabia Before Islam* —, 02 — *The Prophetic Mission and the First Muslims* —, 03 — *The Makkah Period* — and 04 — *The Hijrah and the Madinah Community* — each have an initial seven-file Urdu-first working package committed: learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two SVG working visuals. This is **4/7 Volume I packages** and **4/14 course packages**. Chapters 05–07 remain outline-only. All source entries are UNVERIFIED, and 0 manuscripts are approved. The proposed chapter-to-volume allocation remains subject to D-03 curriculum-owner decision.
+Chapters 01 — *Arabia Before Islam* —, 02 — *The Prophetic Mission and the First Muslims* —, 03 — *The Makkah Period* —, 04 — *The Hijrah and the Madinah Community* — and 05 — *The Constitution and Social Organisation of Madinah* — each have an initial seven-file Urdu-first working package committed: learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two SVG working visuals. This is **5/7 Volume I packages** and **5/14 course packages**. Chapters 06–07 remain outline-only. All source entries are UNVERIFIED, and 0 manuscripts are approved. The proposed chapter-to-volume allocation remains subject to D-03 curriculum-owner decision.
