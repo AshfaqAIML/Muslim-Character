@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Chapters 04–08 have initial expanded seven-file Urdu-first working packages committed; Chapter 09 remains outline-only.** No manuscript has been approved by qualified scholars; all source entries remain UNVERIFIED.
+**Status: Chapters 04–09 have initial expanded seven-file Urdu-first working packages committed. All source and review gates remain open.** No manuscript has been approved by qualified scholars; all source entries remain UNVERIFIED.
 
 ## Book Identity
 
@@ -78,4 +78,4 @@ The chapter-to-volume allocation above is a **new editorial proposal** (decision
 
 ## Current production status — 23 December 2026
 
-Volume II has **5/6** initial chapter packages committed: Chapter 04 — *The Development of Regional Muslim Dynasties*, Chapter 05 — *Muslim Spain and Al-Andalus*, Chapter 06 — *North African Muslim Societies*, Chapter 07 — *The Fatimid and Ayyubid Periods* and Chapter 08 — *The Mamluk World*. Chapter 09 remains outline-only. Across E02 this is **8/15** learner manuscripts, 8/15 instructor answer keys, 8/15 preliminary source registers and 16 SVG working visuals. All sources remain UNVERIFIED; 0 manuscripts are approved. DOCX/PDF, website integration, specialist review and publication gates remain outstanding. D-03 and D-04 remain subject to curriculum-owner decisions.
+Volume II has **6/6** initial chapter packages committed: Chapters 04–09, including Chapter 09 — *The Seljuks and Other Regional Powers*. Across E02 this is **9/15** learner manuscripts, 9/15 instructor answer keys, 9/15 preliminary source registers and 18 SVG working visuals. All sources remain UNVERIFIED; 0 manuscripts are approved. DOCX/PDF, website integration, specialist review and publication gates remain outstanding. D-03 and D-04 remain subject to curriculum-owner decisions. DOCX/PDF, website integration, specialist review and publication gates remain outstanding. D-03 and D-04 remain subject to curriculum-owner decisions.
