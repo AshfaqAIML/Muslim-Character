@@ -1,3 +1,17 @@
+### D07 — Chapter 14 initial Urdu-first working package — 23 December 2026
+
+**Poverty, Inequality and Social Justice (غربت، معاشی نابرابری اور سماجی انصاف)** now has an initial seven-file working package on main: Urdu-first learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-first SVG visuals, package README and chapter-specific pending-work checklist. The controlling Chapter 14 outline, Volume I package index, D07 course README and architecture, book specification, consolidated outline, central courses index, master architecture, progress dashboard, course-status ledger, architecture tracker, pending-work ledger and changelog have been updated.
+
+The manuscript follows all three outline topics: (1) absolute, relative and multidimensional poverty; structural, household, health and disaster-related causes; and the dignity and privacy of people facing hardship; (2) the complementary roles and boundaries of zakat, sadaqah, waqf, qard hasan, historical bayt al-mal and modern social protection, with empowerment that does not coerce every person into self-employment; and (3) personal generosity planning, community institutions and respectful advocacy for fair systems. It includes the specified practical activity: volunteering with or studying an anti-poverty organisation.
+
+The preliminary register identifies Qur'anic locators, Sahih al-Bukhari 1479 and 1469 as research leads with explicit contextual cautions, classical Hanafi research leads, World Bank/UNDP/ILO poverty research portals and official India NSAP/NFSA sources. No exact Qur'anic or Hadith wording is reproduced. Modern public-benefit schemes are treated as jurisdiction-specific government programmes, not as fiqh rules or substitutes for zakat. The two SVGs are original educational diagrams.
+
+Qualified Barelvi Hanafi/Ahl-e-Sunnat fiqh, Qur'an/tafsir and Hadith, classical-source, Islamic social-finance, poverty measurement and social-policy, India/J&K legal and scheme, educational, safeguarding, Urdu, accessibility, visual-rendering, editorial and publication reviews remain OPEN. No DOCX/PDF was generated; no manuscript has been approved.
+
+**D07 first-draft sequence:** 14/14 learner manuscripts, 14/14 instructor keys, 14/14 preliminary source registers and 28 original SVG working visuals; **0 approved manuscripts**. The initial chapter-drafting sequence is complete, but scholarly, educational, legal, accessibility, editorial and publication review remains outstanding.
+
+---
+
 ### D07 — Chapter 13 initial Urdu-first working package — 23 December 2026
 
 **Entrepreneurship and Economic Contribution (کاروبار، کاروباری جدت اور امت کی معاشی ترقی)** now has an initial seven-file working package on main: Urdu-first learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-first SVG visuals, package README and chapter-specific pending-work checklist. The Chapter 13 outline, Volume I package index, D07 course README and architecture, book specification, consolidated outline, central courses index, master architecture, progress dashboard, course-status ledger, architecture tracker, pending-work ledger and changelog have been updated.
