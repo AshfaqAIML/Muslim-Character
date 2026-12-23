@@ -1,3 +1,17 @@
+## 23 December 2026 — D07 Chapter 10 initial Urdu-first package
+
+- Added the Urdu-first learner manuscript for **Business Ethics and Consumer Rights (کاروباری اخلاق اور صارفین کے حقوق)**, following all three topics in the controlling Chapter 10 outline.
+- Added a separate instructor answer key, preliminary source register, package README, chapter-specific pending-work checklist and two original accessible Urdu-labelled SVG visuals: **Market Ethics Poster** and **Consumer Rights Card**.
+- Covered mutual consent, truthful description and material defects, accurate measures, the Prophetic market-inspection precedent, najsh, ihtikar with juristic caution, consumer information/safety/redress, truthful advertising/endorsement, buyer responsibilities, market ihsan, sulh and ethical-business support.
+- Distinguished the Prophetic food-heap inspection episode from later organised hisbah institutions. Ordinary competition and routine business inventory are not labelled prohibited.
+- Added a bounded India/J&K consumer-law example: Consumer Protection Act 2019, e-commerce rules, misleading-advertisement and dark-pattern guidance, CCPA/Consumer Commissions and National Consumer Helpline. Recorded S.O. 3912(E) and the Act's 20 July 2020 commencement; legal procedures and future updates remain for qualified review. Statutory consumer rights are not presented as Qur'anic terminology.
+- Checked digital locators for Qur'an 2:188, 4:29, 17:35, 83:1–3 and 26:181–183; Sahih Muslim 102, 1516 and 1605b; Sahih al-Bukhari 2079 and 2076; official India consumer-law documents; and one academic hisbah study. No exact Qur'anic or Hadith wording is quoted. Printed-source, specialist fiqh and local legal review remain OPEN.
+- Updated the individual Chapter 10 outline, Volume I package index, D07 course README and architecture, book specification, consolidated outline, central course directory, master architecture, progress dashboard, course-status ledger, architecture tracker, pending-work ledger and changelog.
+- D07 initial-draft progress: **10/14 learner manuscripts, 10/14 instructor keys, 10/14 preliminary source registers and 20 original SVG working visuals**. Chapters 11–14 remain outline-only. Approved manuscripts: **0/14**.
+- Qualified Barelvi Hanafi/Ahl-e-Sunnat commercial-jurisprudence, Qur'an/tafsir, Hadith, hisbah-history, India/J&K consumer-law, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain OPEN. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D07 Chapter 09 initial Urdu-first package
 
 - Added the Urdu-first learner manuscript for **Inheritance and Family Wealth (وراثت اور خاندانی مال)**, following all three topics in the controlling Chapter 09 outline.
