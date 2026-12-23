@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Consistent Comparison Frame — Chapter 08</title>
+  <desc id="desc">A five-step comparison framework: historical setting, sources and authority, reality and worldview, human purpose and ethics, and community and diversity. It separates tradition self-description, academic analysis, and Islamic evaluation.</desc>
+  <rect x="18" y="18" width="1164" height="864" rx="28" fill="#fbfbf8" stroke="#26364b" stroke-width="3"/>
+  <text x="600" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#182338">A FAIR COMPARISON FRAME</text>
+  <text x="600" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#40516a">Ask comparable questions without forcing identical answers</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="90" y="160" width="1020" height="92" rx="16" fill="#e8f1fb" stroke="#45627d" stroke-width="2"/>
+    <text x="130" y="199" font-size="24" font-weight="700" fill="#182338">01 — Historical setting</text>
+    <text x="130" y="230" font-size="19" fill="#26364b">Where, when and within which social conditions did this tradition take shape?</text>
+    <rect x="90" y="272" width="1020" height="92" rx="16" fill="#edf4e9" stroke="#4f6c4b" stroke-width="2"/>
+    <text x="130" y="311" font-size="24" font-weight="700" fill="#182338">02 — Sources and authority</text>
+    <text x="130" y="342" font-size="19" fill="#26364b">Texts, teachers, oral memory, institutions or individual reasoning — what applies?</text>
+    <rect x="90" y="384" width="1020" height="92" rx="16" fill="#fff2e5" stroke="#91643b" stroke-width="2"/>
+    <text x="130" y="423" font-size="24" font-weight="700" fill="#182338">03 — Reality and worldview</text>
+    <text x="130" y="454" font-size="19" fill="#26364b">How are God, cosmos, nature, sacred reality or non-belief understood?</text>
+    <rect x="90" y="496" width="1020" height="92" rx="16" fill="#f0eafb" stroke="#67528a" stroke-width="2"/>
+    <text x="130" y="535" font-size="24" font-weight="700" fill="#182338">04 — Human purpose, ethics and practice</text>
+    <text x="130" y="566" font-size="19" fill="#26364b">What values, duties, aims, rituals or forms of civic action matter?</text>
+    <rect x="90" y="608" width="1020" height="92" rx="16" fill="#eaf1f1" stroke="#526c70" stroke-width="2"/>
+    <text x="130" y="647" font-size="24" font-weight="700" fill="#182338">05 — Community and internal diversity</text>
+    <text x="130" y="678" font-size="19" fill="#26364b">Who belongs, how is knowledge shared, and what differences exist within?</text>
+  </g>
+  <rect x="90" y="735" width="320" height="88" rx="14" fill="#fff" stroke="#26364b" stroke-width="2"/>
+  <text x="250" y="771" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#182338">Self-description</text>
+  <text x="250" y="800" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#40516a">What adherents say</text>
+  <rect x="440" y="735" width="320" height="88" rx="14" fill="#fff" stroke="#26364b" stroke-width="2"/>
+  <text x="600" y="771" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#182338">Academic analysis</text>
+  <text x="600" y="800" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#40516a">What research argues</text>
+  <rect x="790" y="735" width="320" height="88" rx="14" fill="#fff" stroke="#26364b" stroke-width="2"/>
+  <text x="950" y="771" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#182338">Islamic evaluation</text>
+  <text x="950" y="800" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#40516a">What Islamic sources assess</text>
+  <text x="600" y="856" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#40516a">Keep the three levels distinct. Record “varies” or “not applicable” when needed.</text>
+</svg>
