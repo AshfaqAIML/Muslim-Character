@@ -1,3 +1,17 @@
+## 23 December 2026 — D07 Chapter 12 initial Urdu-first package
+
+- Added the learner manuscript for **Modern Banking and Financial Products (جدید بینکاری اور مالی مصنوعات)**, following all three controlling outline topics: modern banking and money creation; Islamic finance products and the form-versus-substance debate; and informed decisions on current/savings accounts, home finance, pensions and investments.
+- Added a separate instructor answer key, preliminary source register, package README, pending-work checklist and two original Urdu-first SVG visuals: **Banking and Money-Creation Diagram** and **Financial Product Screening Checklist**.
+- Explained commercial-bank credit/deposit creation with a loan-asset and matching deposit-liability example; identified capital, liquidity, settlement, regulation, demand and risk constraints; and avoided presenting the simple reserve-multiplier model as the complete modern mechanism.
+- Distinguished the economic mechanism of money creation from the fiqh classification of the relevant contract. Introduced Murabaha, Ijarah, Musharakah and Sukuk with ownership, possession, risk, sequence and profit questions; no named institution or financial product is certified.
+- Covered current account, savings/term deposits, home finance, NPS and investment screening. DICGC's ₹5 lakh cover and PFRDA's NPS asset classes are explicitly India-specific examples and are flagged for rechecking before publication.
+- Checked digital locators for Al-Baqarah 2:275–279, Al-Nisa 4:29 and Sahih Muslim 1587c; IIFA Resolutions 86, 222, 136, 137 and 178; AAOIFI Shariah Standard 8; IFSB guidance; Bank of England money-creation explainer and Quarterly Bulletin; RBI June 2026 Financial Stability Report; and official DICGC, PFRDA and SEBI guidance. No exact Qur'anic or Hadith wording is reproduced.
+- Updated the Chapter 12 outline, Volume I package index, D07 course README and architecture, book specification, consolidated outline, central course directory, master architecture, progress dashboard, course-status ledger, architecture tracker, pending-work ledger and changelog.
+- D07 initial-draft progress: **12/14 learner manuscripts, 12/14 instructor keys, 12/14 preliminary source registers and 24 original SVG working visuals**. Chapters 13–14 remain outline-only. Approved manuscripts: **0/14**.
+- Qualified Barelvi Hanafi/Ahl-e-Sunnat financial-jurisprudence, Qur'an/tafsir, Hadith, Islamic-finance product, classical-source, banking/economics, India/J&K regulatory/legal, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain OPEN. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D07 Chapter 11 initial Urdu-first package
 
 - Added the learner manuscript for **Employment and Professional Responsibility (ملازمت اور پیشہ ورانہ ذمہ داری)** with all three controlling outline topics: mutual employer/employee duties; workplace justice, wage-gap analysis, harassment/safety and whistleblowing; and professional amanah in time, information, influence, conflicts of interest and barakah.
