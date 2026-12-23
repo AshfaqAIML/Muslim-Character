@@ -91,7 +91,7 @@
 
 ## Visual and technical validation — not started
 
-- [ ] Validate both SVGs as XML with one root, balanced elements, a title, a description and correct `aria-labelledby` references.
+- [x] Validate both SVGs as XML with one root, balanced elements, a title, a description and correct `aria-labelledby` references (structural checks passed; browser/print/screen-reader review remains below).
 - [ ] Inspect both SVGs in a browser at normal and enlarged size.
 - [ ] Verify Urdu text shaping, right-to-left order and font fallback across supported browsers.
 - [ ] Check contrast, line styles, labels and meaning without relying on colour alone.
