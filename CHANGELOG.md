@@ -1,3 +1,16 @@
+## 23 December 2026 — D07 Chapter 13 initial Urdu-first package
+
+- Added the Urdu-first learner manuscript for **Entrepreneurship and Economic Contribution (کاروبار، کاروباری جدت اور امت کی معاشی ترقی)**, preserving the controlling Chapter 13 outline and all three required topic areas.
+- Added a separate instructor answer key, preliminary source register, package README, pending-work checklist and two original Urdu-first SVG working visuals: **Entrepreneurial Journey Map** and **Halal Funding Sources Checklist**.
+- Covered honest trade, tawakkul with practical risk management, barakah beyond growth metrics, a careful distinction among own resources, grants, debt, Musharakah, Mudarabah and asset/leasing structures, responsible scaling and exit, failure recovery, business networks, mentorship, employment and community-serving sectors.
+- Included the specified fictional halal-financing plan activity. No learner is asked to disclose personal assets, bank details, family wealth or debt. No actual business product or contract is certified.
+- The preliminary Hadith register records the displayed grading discrepancy for Jami` at-Tirmidhi 1209 rather than treating the report as uncontroversially authentic; Sahih al-Bukhari 2048 is used as a bounded historical example of a Companion trading. No exact Qur'anic or Hadith wording is quoted.
+- Updated the Chapter 13 outline status, Volume I package index, D07 course README and architecture, book specification, consolidated outline, central courses index, master architecture, progress dashboard, course-status ledger, architecture tracker, pending-work ledger and changelog.
+- D07 initial-draft progress: **13/14 learner manuscripts, 13/14 instructor keys, 13/14 preliminary source registers and 26 original SVG working visuals**. Chapter 14 remains outline-only. Approved manuscripts: **0/14**.
+- Qualified Barelvi Hanafi/Ahl-e-Sunnat commercial jurisprudence, Qur'an/tafsir, Hadith and classical-source review; Islamic-finance contract review; India/J&K business-law and scheme verification; education, safeguarding, Urdu, accessibility/rendering, editorial and publication gates remain OPEN. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D07 Chapter 12 initial Urdu-first package
 
 - Added the learner manuscript for **Modern Banking and Financial Products (جدید بینکاری اور مالی مصنوعات)**, following all three controlling outline topics: modern banking and money creation; Islamic finance products and the form-versus-substance debate; and informed decisions on current/savings accounts, home finance, pensions and investments.
