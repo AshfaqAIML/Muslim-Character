@@ -33,6 +33,7 @@ The practical application is to participate in or organise one interfaith dialog
 - All source leads remain **UNVERIFIED** pending printed-source collation and qualified human review.
 - The Israel–Palestine discussion distinguishes Jewish identity, Israeli citizens/state/government, Palestinian people and political or armed organisations; it rejects collective blame, dehumanisation and compelled personal disclosure.
 - Doorstep conversations include the right to decline and basic personal-safety boundaries.
+- D04 owns the deeper study of difficult questions and intellectual objections; this chapter applies dialogue skills to interfaith practice without duplicating that specialist work.
 - Mixed-faith family content is about communication and safety, not rulings on marriage, divorce, custody, inheritance or legal status. Refer detailed Hanafi fiqh to A08 and legal questions to qualified local professionals.
 - The chapter does not replace counselling, safeguarding processes or specialist religious guidance.
 
