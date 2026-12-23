@@ -78,4 +78,4 @@ All source-register entries remain **UNVERIFIED**. Exact Arabic editions, Hadith
 - Browser rendering, Urdu/RTL and print/accessibility inspection: pending.
 - D-03 volume allocation and D-04 parts grouping remain curriculum-owner decisions.
 
-**Next in sequence:** Chapter 12 — The Political and Social Developments of the Early Community.
+**Next in sequence:** Chapter 13 — The Ahl al-Bayt and the Sahabah.
