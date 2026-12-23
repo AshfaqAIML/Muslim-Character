@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Conflict chronology and changing political context</title>
+<desc id="desc">A schematic timeline of selected Crusades and Mongol-era events. The events overlap and do not form one continuous war or a complete history.</desc>
+<rect width="1200" height="760" fill="#fbfaf7"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#172554">Conflict, diplomacy and political change</text>
+<text x="600" y="94" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#475569">Selected chronology · CE dates · schematic, not to scale</text>
+<line x1="100" y1="370" x2="1100" y2="370" stroke="#334155" stroke-width="5"/>
+<g font-family="Arial,sans-serif" fill="#172554" text-anchor="middle">
+<g><circle cx="150" cy="370" r="12" fill="#2563eb"/><line x1="150" y1="355" x2="150" y2="245" stroke="#2563eb" stroke-width="3"/><text x="150" y="205" font-size="24" font-weight="700">1095</text><text x="150" y="233" font-size="17">Crusade call</text></g>
+<g><circle cx="330" cy="370" r="12" fill="#2563eb"/><line x1="330" y1="385" x2="330" y2="490" stroke="#2563eb" stroke-width="3"/><text x="330" y="525" font-size="24" font-weight="700">1099</text><text x="330" y="553" font-size="17">Jerusalem captured</text></g>
+<g><circle cx="510" cy="370" r="12" fill="#2563eb"/><line x1="510" y1="355" x2="510" y2="245" stroke="#2563eb" stroke-width="3"/><text x="510" y="205" font-size="24" font-weight="700">1187</text><text x="510" y="233" font-size="17">Hattin / Jerusalem</text></g>
+<g><circle cx="690" cy="370" r="12" fill="#2563eb"/><line x1="690" y1="385" x2="690" y2="490" stroke="#2563eb" stroke-width="3"/><text x="690" y="525" font-size="24" font-weight="700">1258</text><text x="690" y="553" font-size="17">Baghdad captured</text></g>
+<g><circle cx="870" cy="370" r="12" fill="#0f766e"/><line x1="870" y1="355" x2="870" y2="245" stroke="#0f766e" stroke-width="3"/><text x="870" y="205" font-size="24" font-weight="700">1260</text><text x="870" y="233" font-size="17">Ayn Jalut</text></g>
+<g><circle cx="1050" cy="370" r="12" fill="#2563eb"/><line x1="1050" y1="385" x2="1050" y2="490" stroke="#2563eb" stroke-width="3"/><text x="1050" y="525" font-size="24" font-weight="700">1291</text><text x="1050" y="553" font-size="17">Acre falls</text></g>
+</g>
+<rect x="85" y="620" width="1030" height="82" rx="16" fill="#e8edf2" stroke="#64748b" stroke-width="2"/>
+<text x="600" y="654" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#243447">Interpretive caution</text>
+<text x="600" y="682" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#334155">Chronology alone does not explain causes, local alliances, civilian experience or regional differences.</text>
+</svg>
