@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 5
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Expanded seven-file working package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Expanded Urdu-first seven-file working package committed on 23 December 2026.** The package is a working draft only, not scholarly-approved or publication-ready. All source-register entries remain UNVERIFIED.
 
 ## Chapter Purpose
 
@@ -87,13 +87,24 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
+## Current Package Links
+
+- [Learner manuscript](../chapters/CHAPTER-05-MUSLIM-SPAIN-AND-AL-ANDALUS.md)
+- [Instructor answer key](../answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](../source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Chapter README](../chapters/CHAPTER-05-README.md)
+- [Pending-work checklist](../pending-work/CHAPTER-05-PENDING-WORK.md)
+- [Al-Andalus timeline — SVG](../visuals/CHAPTER-05-AL-ANDALUS-TIMELINE.svg)
+- [Convivencia record and tensions — SVG](../visuals/CHAPTER-05-CONVIVENCIA-RECORD-AND-TENSIONS.svg)
+
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Full manuscript: Expanded working draft committed
+- Preliminary source register: Committed; all entries UNVERIFIED
+- Full source collation: Pending
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial and Urdu/Arabic review: Pending
 - Publication: Not started
 
 ## Editorial Notes
