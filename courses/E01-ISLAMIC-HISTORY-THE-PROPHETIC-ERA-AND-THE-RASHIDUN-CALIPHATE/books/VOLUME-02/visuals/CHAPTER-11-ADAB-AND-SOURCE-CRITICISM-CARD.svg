@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">Adab and source criticism for the first fitnah</title>
+  <desc id="desc">A non-depictive teaching card with six principles: distinguish event from report, identify source and chain, compare versions, do not infer motives without evidence, preserve respect for the Companions, and do not weaponise early history against present-day communities.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.head{font:700 30px sans-serif;fill:#202b35}.sub{font:16px sans-serif;fill:#526170}
+      .card{fill:#fff;stroke:#93a5ad;stroke-width:2}.title{font:700 18px sans-serif;fill:#234653}
+      .body{font:15px sans-serif;fill:#3d4c57}.foot{font:14px sans-serif;fill:#66757d}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="780" rx="20"/>
+  <text class="head" x="58" y="62">اختلافاتِ صحابہ کے مطالعے کے آداب</text>
+  <text class="sub" x="58" y="94">Six rules for responsible historical inquiry</text>
+
+  <g>
+    <rect class="card" x="55" y="145" width="520" height="150" rx="15"/>
+    <text class="title" x="85" y="185">1 — واقعہ اور روایت الگ رکھیں</text>
+    <text class="body" x="85" y="220">جو ہوا، جو راوی نے بیان کیا اور جو مؤرخ نے</text>
+    <text class="body" x="85" y="246">سمجھا — ان تینوں کو ایک نہ بنائیں۔</text>
+
+    <rect class="card" x="625" y="145" width="520" height="150" rx="15"/>
+    <text class="title" x="655" y="185">2 — ماخذ اور سند پہچانیں</text>
+    <text class="body" x="655" y="220">کتاب، مؤلف، راوی، سند، متن اور تاریخی</text>
+    <text class="body" x="655" y="246">فاصلہ معلوم کیے بغیر قطعی دعویٰ نہ کریں۔</text>
+
+    <rect class="card" x="55" y="325" width="520" height="150" rx="15"/>
+    <text class="title" x="85" y="365">3 — مختلف روایتوں کا تقابل کریں</text>
+    <text class="body" x="85" y="400">متن، ترتیب اور مقصد کے فرق کو درج کریں؛</text>
+    <text class="body" x="85" y="426">مختلف بیانات کو زبردستی ایک نہ کریں۔</text>
+
+    <rect class="card" x="625" y="325" width="520" height="150" rx="15"/>
+    <text class="title" x="655" y="365">4 — نیت کے بارے میں احتیاط</text>
+    <text class="body" x="655" y="400">ثبوت کے بغیر کسی شخصیت کو غدار، منافق،</text>
+    <text class="body" x="655" y="426">یا کسی جرم کا ذمہ دار قرار نہ دیں۔</text>
+
+    <rect class="card" x="55" y="505" width="520" height="150" rx="15"/>
+    <text class="title" x="85" y="545">5 — صحابہؓ کا ادب برقرار رکھیں</text>
+    <text class="body" x="85" y="580">تاریخ کی تحقیق کیجیے مگر طعن، تحقیر،</text>
+    <text class="body" x="85" y="606">تکفیر اور غیر ثابت شدہ الزام سے بچیں۔</text>
+
+    <rect class="card" x="625" y="505" width="520" height="150" rx="15"/>
+    <text class="title" x="655" y="545">6 — حال پر فرقہ وارانہ اطلاق نہ کریں</text>
+    <text class="body" x="655" y="580">قدیم ناموں سے آج کی جماعتوں کو بدنام</text>
+    <text class="body" x="655" y="606">نہ کریں؛ ہر دور کا سیاق الگ ہے۔</text>
+  </g>
+
+  <rect x="80" y="690" width="1040" height="55" rx="12" fill="#eef1f1" stroke="#aab5b9"/>
+  <text class="foot" x="112" y="724">ماخذ واضح ہو تو واضح بات؛ اختلاف ہو تو اختلاف؛ ثبوت نہ ہو تو علمی توقف۔</text>
+</svg>
