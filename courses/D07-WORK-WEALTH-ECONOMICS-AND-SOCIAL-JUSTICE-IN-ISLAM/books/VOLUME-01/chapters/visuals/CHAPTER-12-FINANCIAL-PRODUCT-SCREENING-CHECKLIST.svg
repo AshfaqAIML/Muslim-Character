@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">مالی مصنوع کی جانچ فہرست — Financial product screening checklist</title>
+<desc id="desc">An Urdu-first checklist worksheet for reviewing a financial product: contract type, return source, asset ownership, risk allocation, fees, Shariah supervision, legal protection and unresolved questions. It is educational and does not certify products.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5f7f4"/><stop offset="1" stop-color="#e8efec"/></linearGradient>
+  <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1d4656"/><stop offset="1" stop-color="#55715f"/></linearGradient>
+  <style>
+    .u{font-family:"Noto Naskh Arabic","Noto Sans Arabic","Arial",sans-serif;direction:rtl;unicode-bidi:plaintext}
+    .e{font-family:Arial,sans-serif}
+    .h{font-size:42px;font-weight:700;fill:#fff}
+    .sub{font-size:21px;fill:#e3ece5}
+    .title{font-size:26px;font-weight:700;fill:#1c4657}
+    .desc{font-size:18px;fill:#536b70}
+    .label{font-size:21px;font-weight:700;fill:#254c5a}
+    .line{stroke:#9eb2ae;stroke-width:2;stroke-dasharray:5 5}
+    .num{font-size:19px;font-weight:700;fill:#fff;font-family:Arial,sans-serif}
+  </style>
+</defs>
+<rect width="1600" height="1100" fill="url(#bg)"/>
+<rect x="42" y="34" width="1516" height="150" rx="28" fill="url(#head)"/>
+<text x="800" y="98" text-anchor="middle" class="h u">مالی مصنوع کی جانچ فہرست</text>
+<text x="800" y="142" text-anchor="middle" class="sub e">FINANCIAL PRODUCT SCREENING CHECKLIST</text>
+<text x="800" y="169" text-anchor="middle" class="sub u">نام نہیں، معاہدہ، ملکیت، نفع اور خطرہ جانچیں</text>
+
+<rect x="70" y="215" width="1460" height="90" rx="18" fill="#fff" stroke="#b7c7c1" stroke-width="2"/>
+<text x="1480" y="255" text-anchor="end" class="label u">مصنوع / ادارہ:</text>
+<line x1="180" y1="282" x2="1450" y2="282" class="line"/>
+
+<g>
+  <rect x="70" y="335" width="710" height="170" rx="18" fill="#fff" stroke="#9bb9c0" stroke-width="2"/>
+  <circle cx="120" cy="380" r="19" fill="#285d6e"/><text x="120" y="387" text-anchor="middle" class="num">1</text>
+  <text x="730" y="387" text-anchor="end" class="title u">معاہدہ کیا ہے؟</text>
+  <text x="730" y="422" text-anchor="end" class="desc u">قرض • ڈپازٹ • بیع • اجارہ • شراکت • فنڈ یونٹ</text>
+  <line x1="100" y1="460" x2="730" y2="460" class="line"/>
+  <line x1="100" y1="484" x2="730" y2="484" class="line"/>
+
+  <rect x="820" y="335" width="710" height="170" rx="18" fill="#fff" stroke="#b8b08e" stroke-width="2"/>
+  <circle cx="870" cy="380" r="19" fill="#7a6334"/><text x="870" y="387" text-anchor="middle" class="num">2</text>
+  <text x="1480" y="387" text-anchor="end" class="title u">نفع کہاں سے آتا ہے؟</text>
+  <text x="1480" y="422" text-anchor="end" class="desc u">سود • فروخت کا منافع • کرایہ • شراکت کا منافع</text>
+  <line x1="850" y1="460" x2="1480" y2="460" class="line"/>
+  <line x1="850" y1="484" x2="1480" y2="484" class="line"/>
+
+  <rect x="70" y="525" width="710" height="170" rx="18" fill="#fff" stroke="#9bb9c0" stroke-width="2"/>
+  <circle cx="120" cy="570" r="19" fill="#285d6e"/><text x="120" y="577" text-anchor="middle" class="num">3</text>
+  <text x="730" y="577" text-anchor="end" class="title u">اثاثے کا مالک کون ہے؟</text>
+  <text x="730" y="612" text-anchor="end" class="desc u">خریداری • قبضہ • ملکیت • قانونی دستاویز</text>
+  <line x1="100" y1="650" x2="730" y2="650" class="line"/>
+  <line x1="100" y1="674" x2="730" y2="674" class="line"/>
+
+  <rect x="820" y="525" width="710" height="170" rx="18" fill="#fff" stroke="#b8b08e" stroke-width="2"/>
+  <circle cx="870" cy="570" r="19" fill="#7a6334"/><text x="870" y="577" text-anchor="middle" class="num">4</text>
+  <text x="1480" y="577" text-anchor="end" class="title u">نقصان کس پر ہے؟</text>
+  <text x="1480" y="612" text-anchor="end" class="desc u">ملکیتی خطرہ • مرمت • نادہندگی • سرمایہ کا نقصان</text>
+  <line x1="850" y1="650" x2="1480" y2="650" class="line"/>
+  <line x1="850" y1="674" x2="1480" y2="674" class="line"/>
+
+  <rect x="70" y="715" width="710" height="170" rx="18" fill="#fff" stroke="#9bb9c0" stroke-width="2"/>
+  <circle cx="120" cy="760" r="19" fill="#285d6e"/><text x="120" y="767" text-anchor="middle" class="num">5</text>
+  <text x="730" y="767" text-anchor="end" class="title u">شرعی نگرانی اور آڈٹ</text>
+  <text x="730" y="802" text-anchor="end" class="desc u">شرعی بورڈ • شفاف رپورٹ • مسلسل جائزہ</text>
+  <line x1="100" y1="840" x2="730" y2="840" class="line"/>
+  <line x1="100" y1="864" x2="730" y2="864" class="line"/>
+
+  <rect x="820" y="715" width="710" height="170" rx="18" fill="#fff" stroke="#b8b08e" stroke-width="2"/>
+  <circle cx="870" cy="760" r="19" fill="#7a6334"/><text x="870" y="767" text-anchor="middle" class="num">6</text>
+  <text x="1480" y="767" text-anchor="end" class="title u">قانونی تحفظ اور لاگت</text>
+  <text x="1480" y="802" text-anchor="end" class="desc u">ریگولیٹر • فیس • ٹیکس • لیکویڈیٹی • شکایت</text>
+  <line x1="850" y1="840" x2="1480" y2="840" class="line"/>
+  <line x1="850" y1="864" x2="1480" y2="864" class="line"/>
+</g>
+
+<rect x="70" y="910" width="1460" height="125" rx="20" fill="#1d4656"/>
+<text x="800" y="955" text-anchor="middle" class="title u" style="fill:#fff">کون سے سوالات ابھی باقی ہیں؟</text>
+<line x1="120" y1="990" x2="1480" y2="990" stroke="#b8c9c4" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="800" y="1070" text-anchor="middle" class="desc u">تعلیمی چیک لسٹ — کسی مصنوع کی خودکار شرعی تصدیق یا مالی مشورہ نہیں۔</text>
+</svg>
