@@ -100,4 +100,4 @@ Modern research leads include Neguin Yavari on Nizam al-Mulk; George Makdisi on 
 
 ## Next chapter
 
-**E02 Chapter 14 — Political Change, Conflict and Historical Interpretation.** Chapter 13 has a short account of the changing relationship between scholars, institutions and rulers; Chapter 14 owns the broader historical interpretation of political change and conflict.
+**E02 Chapter 15 — The Transformation of Muslim Empires in the Modern Era.** Chapter 14 now owns the broader comparative account of political conflict and historical interpretation; Chapter 15 owns the modern imperial and colonial transformation.
