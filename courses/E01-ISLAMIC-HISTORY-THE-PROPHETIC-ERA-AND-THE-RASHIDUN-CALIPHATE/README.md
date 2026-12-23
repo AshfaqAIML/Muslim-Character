@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E01
 
-This is the E01 course and manuscript workspace. Initial Urdu-first working packages are committed for Chapters 01–07: **Arabia Before Islam**, **The Prophetic Mission and the First Muslims**, **The Makkah Period**, **The Hijrah and the Madinah Community**, **The Constitution and Social Organisation of Madinah**, **Major Events During the Prophetic Period**, and **The Farewell Pilgrimage and Prophetic Legacy**. Chapters 08–14 remain at outline stage. No chapter has been approved or released as final teaching material.
+This is the E01 course and manuscript workspace. Initial Urdu-first working packages are committed for Chapters 01–07: **Arabia Before Islam**, **The Prophetic Mission and the First Muslims**, **The Makkah Period**, **The Hijrah and the Madinah Community**, **The Constitution and Social Organisation of Madinah**, **Major Events During the Prophetic Period**, and **The Farewell Pilgrimage and Prophetic Legacy**. Chapter 08 — **Abu Bakr al-Siddiq and Early Leadership** — now has an initial seven-file Urdu-first working package; Chapters 09–14 remain at outline stage. No chapter has been approved or released as final teaching material.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the E01 course and manuscript workspace. Initial Urdu-first working pack
 - Core textbook: *The Making of the Muslim Ummah: From Revelation to the Rashidun Era*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 11–25 · Prerequisites: A07
-- Status: **Initial drafting underway — Chapters 01–07 of 14 have seven-file working packages; 0 approved manuscripts**
+- Status: **Initial drafting underway — Chapters 01–08 of 14 have seven-file working packages; 0 approved manuscripts**
 
 ## How to write a chapter here
 
@@ -30,11 +30,11 @@ This is the E01 course and manuscript workspace. Initial Urdu-first working pack
 
 ## Current production position — 23 December 2026
 
-- **Course progress:** 7/14 learner working manuscripts, 7/14 instructor answer keys, 7/14 preliminary source registers and 14 original SVG working visuals.
+- **Course progress:** 8/14 learner working manuscripts, 8/14 instructor answer keys, 8/14 preliminary source registers and 16 original SVG working visuals.
 - **Volume I:** 7/7 initial chapter packages; Volume I's initial package phase is complete.
 - **Volume II:** Chapters 08–14 remain outline-only.
 - **Review:** All sources remain UNVERIFIED; scholarly, educational, Urdu/Arabic, safeguarding, accessibility, production and publication gates remain open.
-- **Next chapter:** Chapter 08 — *Abu Bakr al-Siddiq and Early Leadership*.
+- **Next chapter:** Chapter 09 — *Umar ibn al-Khattab and Administrative Development*.
 - **Governance:** The proposed chapter-to-volume allocation (D-03) and proposed parts grouping (D-04) remain curriculum-owner decisions.
 
 ## Chapter 02 production note — 23 December 2026
@@ -62,3 +62,8 @@ This is the E01 course and manuscript workspace. Initial Urdu-first working pack
 ## Chapter 07 production note — 23 December 2026
 
 *The Farewell Pilgrimage and Prophetic Legacy — حجۃ الوداع اور نبوی میراث* now has an initial seven-file Urdu-first working package. It covers the Farewell Hajj, reported address themes, the distinct Muslim 1218a and Muwatta Malik Book/Sunnah transmission forms, the final illness and prayer leadership, the Monday passing and reported age, Abu Bakr's public address, Saqifah and the Prophetic legacy. The chapter does not merge distinct sermon reports or present the succession process as a modern election. All source entries remain UNVERIFIED; specialist, educational, language, safeguarding, accessibility and publication gates remain open.
+
+
+## Chapter 08 production note — 23 December 2026
+
+*Abu Bakr al-Siddiq and Early Leadership — ابوبکر صدیق رضی اللہ عنہ اور ابتدائی قیادت* now has an initial seven-file Urdu-first working package in Volume II. It covers the Saqifah deliberation, early pledge, the varied movements classified as Ridda, the Zakat dispute in Bukhari 1399–1400, the collection of Qur'anic material in Bukhari 4986, Abu Bakr's consultative leadership and the nomination of Umar. It distinguishes the Abu Bakr-era suhuf from Uthman's later codices and treats Ridda as a varied historical category rather than one uniform event. All sources remain UNVERIFIED; specialist and publication gates remain open.
