@@ -1,3 +1,23 @@
+## D07 Chapter 07 — Zakat and Wealth Redistribution
+
+Initial Urdu-first seven-file working package committed on 23 December 2026. All items remain OPEN:
+- [ ] Verify At-Tawbah 9:60, At-Tawbah 9:103 and Al-Baqarah 2:262–264 against the selected printed Mushaf, Kanz-ul-Iman and recognised Ahl-e-Sunnat tafsir; preserve context and Urdu translation.
+- [ ] Compare Sahih al-Bukhari 1395, 1447 and 1454 against selected printed editions; record narrator, chapter, numbering edition, Arabic wording, Urdu translation, grading and commentary.
+- [ ] Obtain qualified Barelvi Hanafi/Ahl-e-Sunnat review of nisab, haul, jewellery, cash, trade goods, receivables, liabilities, long-term debts, ownership and mixed categories.
+- [ ] Verify the silver weight standard and current method for valuing currency/trade-goods nisab with an authorised Da'wat-e-Islami Dar al-Ifta source; no dated INR threshold may be published without a dated price source and confirmed metal standard.
+- [ ] Confirm the scope of 2.5%/one-fortieth and prevent applying it indiscriminately to agricultural produce, livestock or other categories with distinct rules.
+- [ ] Collate exact classical Hanafi editions/passages from Mukhtasar al-Quduri, Al-Hidayah, Bada'i al-Sana'i, Radd al-Muhtar, Al-Fatawa al-Hindiyyah, Al-Asl and Maraqi al-Falah; do not invent page data.
+- [ ] Obtain qualified review of the eight zakat categories and contemporary applications, including institutional projects and recipient ownership/possession requirements.
+- [ ] Verify local distribution preference and exceptions from printed Hanafi works; distinguish a general preference from an absolute restriction.
+- [ ] Review worksheet assumptions involving long-term liabilities, receivables, joint ownership, jewellery and business assets.
+- [ ] Complete educational, Urdu/Arabic, privacy and safeguarding review; never ask learners to disclose real family wealth or bank details.
+- [ ] Inspect both SVGs in browser, mobile and print layouts; complete contrast, screen-reader and RTL checks.
+- [ ] Read back all seven chapter files and updated integration records; verify relative links and SVG XML/title/description/aria-labelledby/tag balance.
+
+**D07 baseline after Chapter 07:** 7/14 initial learner manuscripts, 7/14 instructor keys, 7/14 preliminary source registers, 14 original SVG working visuals; **0 approved manuscripts**. Chapters 08–14 remain outline-only. No DOCX/PDF was generated.
+
+---
+
 ## D07 Chapter 06 — Debt, Loans and Repayment
 
 Initial Urdu-first seven-file working package committed on 23 December 2026. All items remain OPEN:
