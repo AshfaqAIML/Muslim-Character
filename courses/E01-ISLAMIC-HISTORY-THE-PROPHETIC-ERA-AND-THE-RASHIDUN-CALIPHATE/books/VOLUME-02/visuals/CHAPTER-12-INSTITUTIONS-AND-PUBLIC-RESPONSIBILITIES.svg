@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 850" role="img" aria-labelledby="title desc">
+  <title id="title">Institutions and public responsibilities in the early community</title>
+  <desc id="desc">A non-depictive concept map showing leadership and consultation, provincial administration, registers and stipends, public treasury, judicial responsibilities, zakat and broader community welfare. Each is labelled as an early or evolving institution, not a modern ministry.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.head{font:700 30px sans-serif;fill:#202b35}.sub{font:16px sans-serif;fill:#526170}
+      .card{fill:#fff;stroke:#93a5ad;stroke-width:2}.title{font:700 18px sans-serif;fill:#234653}
+      .body{font:15px sans-serif;fill:#3d4c57}.foot{font:13px sans-serif;fill:#68767d}
+      .line{stroke:#8a999f;stroke-width:2.5}
+    </style>
+  </defs>
+  <rect class="bg" width="1240" height="850" rx="20"/>
+  <text class="head" x="60" y="62">ابتدائی ادارے اور اجتماعی ذمہ داریاں</text>
+  <text class="sub" x="60" y="94">Concept map · institutions changed by region and over time</text>
+
+  <rect class="card" x="430" y="130" width="380" height="100" rx="15"/>
+  <text class="title" x="465" y="170">خلافت، بیعت اور شوریٰ</text>
+  <text class="body" x="465" y="202">سیاسی قیادت · مشاورت · اجتماعی قبولیت</text>
+
+  <line class="line" x1="620" y1="230" x2="620" y2="275"/>
+  <line class="line" x1="170" y1="275" x2="1070" y2="275"/>
+  <line class="line" x1="170" y1="275" x2="170" y2="310"/>
+  <line class="line" x1="470" y1="275" x2="470" y2="310"/>
+  <line class="line" x1="770" y1="275" x2="770" y2="310"/>
+  <line class="line" x1="1070" y1="275" x2="1070" y2="310"/>
+
+  <rect class="card" x="55" y="310" width="230" height="150" rx="14"/>
+  <text class="title" x="80" y="350">صوبائی نظم</text>
+  <text class="body" x="80" y="385">والی · عامل · فوجی قیادت</text>
+  <text class="foot" x="80" y="430">اختیارات مختلف علاقوں میں مختلف</text>
+
+  <rect class="card" x="355" y="310" width="230" height="150" rx="14"/>
+  <text class="title" x="380" y="350">دیوان</text>
+  <text class="body" x="380" y="385">رجسٹر · وظائف · اہلِ خدمت</text>
+  <text class="foot" x="380" y="430">ابتدائی اندراجی نظام</text>
+
+  <rect class="card" x="655" y="310" width="230" height="150" rx="14"/>
+  <text class="title" x="680" y="350">بیت المال</text>
+  <text class="body" x="680" y="385">عوامی مالی وسائل · حساب</text>
+  <text class="foot" x="680" y="430">جدید مرکزی بینک نہیں</text>
+
+  <rect class="card" x="955" y="310" width="230" height="150" rx="14"/>
+  <text class="title" x="980" y="350">قضا</text>
+  <text class="body" x="980" y="385">تنازعات · فیصلے · انصاف</text>
+  <text class="foot" x="980" y="430">عدالتی ادارہ بتدریج منظم ہوا</text>
+
+  <line class="line" x1="470" y1="460" x2="470" y2="510"/>
+  <line class="line" x1="770" y1="460" x2="770" y2="510"/>
+
+  <rect class="card" x="250" y="510" width="340" height="155" rx="14"/>
+  <text class="title" x="280" y="552">مالی وسائل کی الگ اقسام</text>
+  <text class="body" x="280" y="589">زکوٰۃ · خراج · جزیہ · فَے</text>
+  <text class="body" x="280" y="617">غنیمت · خمس</text>
+  <text class="foot" x="280" y="648">شرعی احکام اور مصارف الگ الگ</text>
+
+  <rect class="card" x="650" y="510" width="340" height="155" rx="14"/>
+  <text class="title" x="680" y="552">ابتدائی فلاحی ذمہ داریاں</text>
+  <text class="body" x="680" y="589">مستحقین · فوجی وظائف · اجتماعی ضرورتیں</text>
+  <text class="body" x="680" y="617">امانت · نگرانی · جواب دہی</text>
+  <text class="foot" x="680" y="648">جدید welfare state کی مکمل صورت نہیں</text>
+
+  <rect x="110" y="710" width="1020" height="85" rx="14" fill="#eef1f1" stroke="#aab5b9" stroke-width="1.5"/>
+  <text class="title" x="145" y="747">تاریخی اصول</text>
+  <text class="body" x="145" y="777">یہ ادارے ایک ہی وقت میں مکمل نہیں ہوئے؛ صوبوں اور ادوار کے مطابق ان کی صورت بدلتی رہی۔</text>
+</svg>
