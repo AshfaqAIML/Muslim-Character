@@ -59,7 +59,7 @@ No specific Hadith or classical quotation is reproduced in the current learner m
 
 ## Chapter boundary and cross-reference controls
 
-- Chapter 04 owns detailed adab al-ikhtilaf and intra-Muslim disagreement; this chapter teaches practical interfaith interaction and refers learners back to D04 where required.
+- D04 — Questions of Faith, Doubts, Atheism, Secularism and Modern Ideologies — owns the deeper treatment of difficult questions and intellectual objections; this chapter applies practical dialogue skills in interfaith encounters and cross-refers to D04 without duplicating its specialist material.
 - Chapter 11 owns the deeper treatment of religious freedom, historical fiqh, apostasy, blasphemy and human dignity. Chapter 12 must not re-litigate those issues.
 - A08 owns detailed Hanafi fiqh, including legal questions concerning marriage and family status. Chapter 12 must not issue rulings on marriage, divorce, custody or inheritance.
 - This chapter teaches safe, respectful conversation; it is not a substitute for counselling, safeguarding procedures, legal advice or qualified religious guidance.
