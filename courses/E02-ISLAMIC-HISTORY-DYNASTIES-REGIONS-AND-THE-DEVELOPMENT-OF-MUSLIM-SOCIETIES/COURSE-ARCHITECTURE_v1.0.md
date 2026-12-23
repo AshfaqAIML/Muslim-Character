@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 14–25
 - **Prerequisites:** E01
 - **Primary discipline:** Islamic political and social history
-- **Course status:** Initial drafting underway — Chapters 01–09 of 15 have initial expanded seven-file working packages; 0 approved manuscripts
+- **Course status:** Initial drafting underway — Chapters 01–10 of 15 have initial expanded seven-file working packages; 0 approved manuscripts
 
 ## Course Description
 
@@ -128,9 +128,14 @@ E02 Chapter 08 — *The Mamluk World* — studies the Egyptian and Syrian Mamluk
 
 ## Current E02 production note — 23 December 2026
 
-Chapters 01–08 have initial expanded seven-file Urdu-first working packages committed: 8/15 learner manuscripts, 8/15 instructor answer keys, 8/15 preliminary source registers and 16 SVG working visuals. Volume I initial drafting pass is complete (3/3); Volume II has 5/6 packages. No manuscripts are approved. All source and review gates remain open. DOCX/PDF, website integration, final browser/RTL/accessibility inspection and publication approval have not been completed. D-03 and D-04 remain curriculum-owner decisions.
+Chapters 01–10 have initial expanded seven-file Urdu-first working packages committed: 10/15 learner manuscripts, 10/15 instructor answer keys, 10/15 preliminary source registers and 20 SVG working visuals. Volume I initial drafting pass is complete (3/3); Volume II is 6/6; Volume III is 1/6. No manuscripts are approved. All source and review gates remain open. DOCX/PDF, website integration, final browser/RTL/accessibility inspection and publication approval have not been completed. D-03 and D-04 remain curriculum-owner decisions.
 
 
 ## Chapter 09 boundary note — 23 December 2026
 
 E02 Chapter 09 — *The Seljuks and Other Regional Powers* — studies the Oghuz/Seljuk political setting, Dandanaqan, Tughril Beg's Baghdad entry, the caliph/sultan distinction, Alp Arslan and Manzikert, Malik-Shah, Nizam al-Mulk and the Nizamiyya network, the debated “Sunni revival” framing, and the later Khwarazmshah, Ghurid and Qara Khitai powers. It distinguishes the political centre from regional branches, court language from everyday multilingualism, and elite history from local social experience. The Nizamiyya did not invent madrasa education; Manzikert did not immediately transfer all Anatolia; Otrar is not treated as the sole cause of the Mongol–Khwarazmshah war. E03 owns the full South Asian political narrative; E04 owns the broad civilisation survey. All Chapter 09 source entries remain UNVERIFIED.
+
+
+## Chapter 10 boundary note — 23 December 2026
+
+E02 Chapter 10 — *The Ottoman State and Its Institutions* — studies the Ottoman beylik's emergence in northwest Anatolia, the debated ghazi-frontier interpretation, Bursa and Balkan expansion, the 1453 conquest of Constantinople and its human consequences, and classical imperial expansion. It explains devshirme as coercive recruitment, distinguishes kapikulu from the Janissary corps, treats timar as assigned revenue rights tied to service, and examines the interaction of Hanafi jurisprudence, Shariah, qadi practice and sultanic kanun. It distinguishes the 1517 Mamluk conquest and later Ottoman caliphal claims from the unsupported story of a formal Abbasid transfer, treats 1774 as a diplomatic turning point requiring treaty-level interpretation, and separates the 1922 end of the sultanate, the 1923 republic and the 1924 end of the caliphate. All Chapter 10 source entries remain UNVERIFIED.
