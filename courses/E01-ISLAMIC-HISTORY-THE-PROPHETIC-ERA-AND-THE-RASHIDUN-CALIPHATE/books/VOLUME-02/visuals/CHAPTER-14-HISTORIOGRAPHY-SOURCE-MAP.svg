@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 920" role="img" aria-labelledby="title desc">
+ <title id="title">A map of source families for early Islamic history</title>
+ <desc id="desc">A non-depictive educational map placing the Qur'an, Hadith, sira and maghazi, biographies and chronicles, non-Muslim texts, papyri, coins, inscriptions, manuscripts and archaeology as distinct source families. It shows that each source type answers different questions and should be compared rather than treated as a single hierarchy.</desc>
+ <defs><style>
+ .bg{fill:#fbfaf7}.h{font:700 31px sans-serif;fill:#1f2d36}.s{font:16px sans-serif;fill:#52616b}
+ .c{fill:#fff;stroke:#92a3aa;stroke-width:2}.t{font:700 20px sans-serif;fill:#234653}
+ .b{font:15px sans-serif;fill:#3d4c57}.f{font:13px sans-serif;fill:#64737a}
+ .l{stroke:#94a5aa;stroke-width:2.5;stroke-linecap:round;fill:none}
+ </style></defs>
+ <rect class="bg" width="1320" height="920" rx="20"/>
+ <text class="h" x="60" y="62">ابتدائی اسلامی تاریخ کے مصادر</text>
+ <text class="s" x="60" y="96">Source families · each has a different purpose, survival pattern and evidential range</text>
+
+ <rect class="c" x="460" y="135" width="400" height="104" rx="16"/>
+ <text class="t" x="500" y="177">تاریخی سوال / Research question</text>
+ <text class="b" x="500" y="210">کیا معلوم کرنا ہے؟ کس دعوے کی جانچ ہے؟</text>
+
+ <path class="l" d="M660 239 V274 M200 274 H1120 M200 274 V307 M500 274 V307 M820 274 V307 M1120 274 V307"/>
+ <rect class="c" x="55" y="307" width="290" height="215" rx="15"/>
+ <text class="t" x="82" y="348">قرآن مجید</text>
+ <text class="b" x="82" y="386">دینی متن، سیاق، ہدایت</text>
+ <text class="b" x="82" y="416">تاریخی حوالہ جات</text>
+ <text class="f" x="82" y="485">Continuous annals نہیں</text>
+
+ <rect class="c" x="375" y="307" width="290" height="215" rx="15"/>
+ <text class="t" x="402" y="348">حدیث</text>
+ <text class="b" x="402" y="386">سند + متن</text>
+ <text class="b" x="402" y="416">روایت، قول، فعل، واقعہ</text>
+ <text class="f" x="402" y="485">Genre and grading matter</text>
+
+ <rect class="c" x="695" y="307" width="290" height="215" rx="15"/>
+ <text class="t" x="722" y="348">سیرت و مغازی</text>
+ <text class="b" x="722" y="386">حیات، مہمات، معاہدات</text>
+ <text class="b" x="722" y="416">روایتی و زمانی بیانیہ</text>
+ <text class="f" x="722" y="485">Recensions / compilation</text>
+
+ <rect class="c" x="1015" y="307" width="250" height="215" rx="15"/>
+ <text class="t" x="1042" y="348">تواریخ و طبقات</text>
+ <text class="b" x="1042" y="386">سال بہ سال</text>
+ <text class="b" x="1042" y="416">سوانح، نسب، فتوحات</text>
+ <text class="f" x="1042" y="485">Later layers and sources</text>
+
+ <path class="l" d="M660 522 V563 M205 563 H1115 M205 563 V594 M510 563 V594 M815 563 V594 M1115 563 V594"/>
+ <rect class="c" x="55" y="594" width="300" height="190" rx="15"/>
+ <text class="t" x="82" y="636">خارجی متون</text>
+ <text class="b" x="82" y="674">سریانی، یونانی، ارمنی، قبطی</text>
+ <text class="b" x="82" y="704">مقامی و مذہبی زاویے</text>
+ <text class="f" x="82" y="754">Date, purpose, polemic</text>
+
+ <rect class="c" x="375" y="594" width="300" height="190" rx="15"/>
+ <text class="t" x="402" y="636">دستاویزات</text>
+ <text class="b" x="402" y="674">پاپائرس، خطوط، رسیدیں</text>
+ <text class="b" x="402" y="704">انتظام، ٹیکس، مراسلت</text>
+ <text class="f" x="402" y="754">Local / transaction-specific</text>
+
+ <rect class="c" x="695" y="594" width="300" height="190" rx="15"/>
+ <text class="t" x="722" y="636">مادی شواہد</text>
+ <text class="b" x="722" y="674">سکے، کتبے، عمارتیں</text>
+ <text class="b" x="722" y="704">آثارِ قدیمہ، مقام</text>
+ <text class="f" x="722" y="754">Material context and dating</text>
+
+ <rect class="c" x="1015" y="594" width="250" height="190" rx="15"/>
+ <text class="t" x="1042" y="636">مخطوطات</text>
+ <text class="b" x="1042" y="674">خط، نسخہ، حاشیہ</text>
+ <text class="b" x="1042" y="704">متن اور تدوین</text>
+ <text class="f" x="1042" y="754">Manuscript ≠ event date</text>
+
+ <rect x="75" y="825" width="1170" height="62" rx="14" fill="#eef1f1" stroke="#aab5b9"/>
+ <text class="t" x="105" y="864">نتیجہ: تقابل + ماخذی انحصار کی جانچ + محدود دعویٰ + واضح غیر یقینی</text>
+</svg>
