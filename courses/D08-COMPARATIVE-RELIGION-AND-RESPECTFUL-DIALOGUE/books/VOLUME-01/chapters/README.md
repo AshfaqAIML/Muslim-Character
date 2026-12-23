@@ -114,7 +114,7 @@
 
 ## Editorial and review status
 
-The first drafts are not scholarly-approved or publication-ready. Qur'anic references in the source registers remain research leads pending the selected printed Mushaf, translation and tafsir review. No Hadith quotation is used in Chapters 01–12. Academic source locators and book references require bibliographic and page-level collation. Comparative-religion specialist review, qualified Islamic scholarly review, educational review, Urdu copy-edit, safeguarding, accessibility and publication gates remain open.
+The first drafts are not scholarly-approved or publication-ready. Qur'anic references in the source registers remain research leads pending the selected printed Mushaf, translation and tafsir review. No Hadith quotation is used in Chapters 01–13. Academic source locators and book references require bibliographic and page-level collation. Comparative-religion specialist review, qualified Islamic scholarly review, educational review, Urdu copy-edit, safeguarding, accessibility and publication gates remain open.
 
 **Next chapter in sequence:** Chapter 14 — *Responding to Misrepresentations of Islam*.
 
