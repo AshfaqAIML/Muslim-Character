@@ -76,7 +76,7 @@ None documented.
 
 | This course | Other course | Shared topic | Difference in purpose | Recommended treatment |
 |---|---|---|---|---|
-| — | — | No registered overlaps | — | — |
+| D07 | A08 | Zakat as a worship obligation, calculation and wealth redistribution | D07 Chapter 07 owns the wider economic, social and ethical dimensions; A08 Chapter 10 owns detailed practical Hanafi fiqh: nisab, haul, asset calculation, liabilities, recipients and distribution | D07 refers technical individual rulings to A08 Chapter 10 and does not replace its detailed Hanafi treatment |
 
 Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md](../../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md)
 
