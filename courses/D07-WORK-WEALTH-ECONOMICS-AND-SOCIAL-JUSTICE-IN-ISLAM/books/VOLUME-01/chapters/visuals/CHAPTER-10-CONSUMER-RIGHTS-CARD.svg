@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">صارف کے حقوق اور ذمہ داریاں — Consumer Rights and Responsibilities</title>
+  <desc id="desc">Urdu-first consumer rights card with four rights: accurate information, safety, choice and being heard/redress; and four responsibilities: check terms, pay fairly, keep evidence and complain truthfully.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5f7f3"/><stop offset="1" stop-color="#e8eef4"/></linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#173b35"/><stop offset="1" stop-color="#375f79"/></linearGradient>
+    <style>
+      .urdu{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic','Arial',sans-serif;fill:#19364b}
+      .latin{font-family:Arial,sans-serif;fill:#526b7a}
+      .title{font-size:35px;font-weight:700;fill:#fff}
+      .sub{font-size:18px;fill:#e4edf3}
+      .panel{fill:#fff;stroke:#b8c9d4;stroke-width:2}
+      .head{font-size:28px;font-weight:700}
+      .label{font-size:24px;font-weight:700}
+      .detail{font-size:19px}
+      .badge{font-family:Arial,sans-serif;font-size:19px;font-weight:700;fill:#fff}
+    </style>
+  </defs>
+  <rect width="1200" height="900" rx="28" fill="url(#bg)"/>
+  <rect x="35" y="30" width="1130" height="120" rx="22" fill="url(#top)"/>
+  <text x="1100" y="82" text-anchor="end" class="urdu title">صارف کے حقوق اور ذمہ داریاں</text>
+  <text x="1100" y="118" text-anchor="end" class="latin sub">CONSUMER RIGHTS · INFORMED CHOICE AND FAIR CONDUCT</text>
+
+  <rect x="625" y="185" width="510" height="85" rx="18" fill="#dfece5" stroke="#a9c5b4" stroke-width="2"/>
+  <text x="1090" y="239" text-anchor="end" class="urdu head">صارف کے حقوق</text>
+  <text x="660" y="239" class="latin detail">YOUR RIGHTS</text>
+
+  <g>
+    <rect x="625" y="290" width="510" height="105" rx="16" class="panel"/>
+    <circle cx="1084" cy="325" r="19" fill="#2c6953"/><text x="1084" y="332" text-anchor="middle" class="badge">1</text>
+    <text x="1035" y="333" text-anchor="end" class="urdu label">درست معلومات</text>
+    <text x="1035" y="370" text-anchor="end" class="latin detail">Quality · quantity · price · terms</text>
+
+    <rect x="625" y="410" width="510" height="105" rx="16" class="panel"/>
+    <circle cx="1084" cy="445" r="19" fill="#2c6953"/><text x="1084" y="452" text-anchor="middle" class="badge">2</text>
+    <text x="1035" y="453" text-anchor="end" class="urdu label">حفاظت</text>
+    <text x="1035" y="490" text-anchor="end" class="latin detail">Protection from unsafe goods/services</text>
+
+    <rect x="625" y="530" width="510" height="105" rx="16" class="panel"/>
+    <circle cx="1084" cy="565" r="19" fill="#2c6953"/><text x="1084" y="572" text-anchor="middle" class="badge">3</text>
+    <text x="1035" y="573" text-anchor="end" class="urdu label">آزادانہ انتخاب</text>
+    <text x="1035" y="610" text-anchor="end" class="latin detail">Fair options · no deceptive pressure</text>
+
+    <rect x="625" y="650" width="510" height="105" rx="16" class="panel"/>
+    <circle cx="1084" cy="685" r="19" fill="#2c6953"/><text x="1084" y="692" text-anchor="middle" class="badge">4</text>
+    <text x="1035" y="693" text-anchor="end" class="urdu label">سماعت اور ازالہ</text>
+    <text x="1035" y="730" text-anchor="end" class="latin detail">Complaint · fair remedy</text>
+  </g>
+
+  <rect x="65" y="185" width="510" height="85" rx="18" fill="#e7ebf4" stroke="#b5c1d8" stroke-width="2"/>
+  <text x="530" y="239" text-anchor="end" class="urdu head">صارف کی ذمہ داریاں</text>
+  <text x="100" y="239" class="latin detail">YOUR RESPONSIBILITIES</text>
+
+  <g>
+    <rect x="65" y="290" width="510" height="105" rx="16" class="panel"/>
+    <circle cx="524" cy="325" r="19" fill="#405c82"/><text x="524" y="332" text-anchor="middle" class="badge">1</text>
+    <text x="475" y="333" text-anchor="end" class="urdu label">شرائط پڑھیں</text>
+    <text x="475" y="370" text-anchor="end" class="latin detail">Check information and safety</text>
+
+    <rect x="65" y="410" width="510" height="105" rx="16" class="panel"/>
+    <circle cx="524" cy="445" r="19" fill="#405c82"/><text x="524" y="452" text-anchor="middle" class="badge">2</text>
+    <text x="475" y="453" text-anchor="end" class="urdu label">منصفانہ ادائیگی</text>
+    <text x="475" y="490" text-anchor="end" class="latin detail">Keep the agreed payment</text>
+
+    <rect x="65" y="530" width="510" height="105" rx="16" class="panel"/>
+    <circle cx="524" cy="565" r="19" fill="#405c82"/><text x="524" y="572" text-anchor="middle" class="badge">3</text>
+    <text x="475" y="573" text-anchor="end" class="urdu label">ثبوت محفوظ رکھیں</text>
+    <text x="475" y="610" text-anchor="end" class="latin detail">Keep receipt and records</text>
+
+    <rect x="65" y="650" width="510" height="105" rx="16" class="panel"/>
+    <circle cx="524" cy="685" r="19" fill="#405c82"/><text x="524" y="692" text-anchor="middle" class="badge">4</text>
+    <text x="475" y="693" text-anchor="end" class="urdu label">سچی شکایت</text>
+    <text x="475" y="730" text-anchor="end" class="latin detail">State facts · avoid false claims</text>
+  </g>
+
+  <rect x="65" y="790" width="1070" height="70" rx="16" fill="#173b35"/>
+  <text x="1060" y="834" text-anchor="end" class="urdu" style="font-size:24px;fill:#fff">حقوق اور ذمہ داریاں، دونوں بازار کے اعتماد کو مضبوط کرتے ہیں۔</text>
+</svg>
