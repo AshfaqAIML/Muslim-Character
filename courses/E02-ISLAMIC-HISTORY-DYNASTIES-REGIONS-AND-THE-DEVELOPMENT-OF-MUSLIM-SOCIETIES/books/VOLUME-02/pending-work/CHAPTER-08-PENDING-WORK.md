@@ -85,7 +85,7 @@
 - [x] Pending-work checklist committed and read back.
 - [x] Two SVG files committed; SVG tag nesting, title, description and aria-labelledby checks passed. Browser, print and assistive-technology checks remain open.
 - [x] Seven package files read back from GitHub; content, paths and structural status checked.
-- [x] Chapter outline, Volume II index/specification, Chapter 07 handover, E02 README/architecture/consolidated outline, courses directory and global course-status row updated; read-back check remains recorded below.
+- [x] Chapter outline, Volume II index/specification, Chapter 07 handover, E02 README/architecture/consolidated outline, courses directory and global course-status row updated and read back; progress counts reconciled.
 - [ ] Specialist scholarly, educational, language, safeguarding and accessibility reviews completed.
 - [ ] DOCX/PDF produced and inspected.
 - [ ] Website/CMS integration performed and verified, if required.
