@@ -240,9 +240,9 @@ An expanded seven-file Urdu-first working package is committed: learner manuscri
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (both working SVGs committed; structural checks completed, browser/print/accessibility inspection pending).
+- Two original non-depicting SVG visuals as specified above (both Chapter 01 SVGs committed; structural checks completed, browser/print/accessibility inspection pending).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: expanded learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two SVGs committed; source collation — pending (all entries UNVERIFIED); scholarly review — pending; educational review — pending; editorial and Urdu/Arabic review — pending; publication — not started.
+- Current production state: Chapter 01 learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two original SVGs are committed; all source entries remain UNVERIFIED; scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication reviews remain open.
 
 ---
 
