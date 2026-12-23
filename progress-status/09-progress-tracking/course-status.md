@@ -3169,11 +3169,11 @@ No party or candidate is endorsed. No Qur'anic Arabic, translated verse, Hadith 
 
 **Chapter 02 — The Prophetic Mission and the First Muslims — نبوی مشن اور اولین مسلمان** now also has an initial seven-file Urdu-first working package committed on `main`, with its learner manuscript, instructor key, preliminary source register, README, pending-work checklist and two original SVG visuals. It cross-references A07's first-revelation chapter and focuses on community formation, varied social positions, early learning methods and invitation.
 
-**E01 progress after Chapter 04:** 4/14 learner manuscripts; 4/14 instructor keys; 4/14 preliminary source registers; 8 original SVG working visuals; **0 approved manuscripts**. Volume I has 4/7 initial packages; Chapters 05–07 remain outline-only and all seven Volume II chapter manuscripts remain outline-only.
+**E01 progress after Chapter 05:** 5/14 learner manuscripts; 5/14 instructor keys; 5/14 preliminary source registers; 10 original SVG working visuals; **0 approved manuscripts**. Volume I has 5/7 initial packages; Chapters 06–07 remain outline-only and all seven Volume II chapter manuscripts remain outline-only.
 
 All references remain UNVERIFIED. Full source and edition collation, early Islamic history and sira specialist review, Hadith/Qur'an review, women's history, Urdu/Arabic proofreading, educational and safeguarding review, SVG rendering/accessibility, production and publication gates remain OPEN. D-03 volume placement and D-04 parts grouping remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
 
-**Next E01 chapter:** Chapter 05 — *The Constitution and Social Organisation of Madinah*.
+**Next E01 chapter:** Chapter 06 — *Major Events During the Prophetic Period*.
 
 
 ## E01 — Chapter 03 initial working package — 23 December 2026
@@ -3200,3 +3200,16 @@ Source distinctions are explicit: Bukhari 3905 includes an earlier Abu Bakr/Abys
 All source entries remain UNVERIFIED. Printed-source collation, Seerah/Hadith/Qur'an/tafsir review, Sahifah philology, Madinah market and social history, qualified Sunni Hanafi/Ahl-e-Sunnat review, Urdu/Arabic proofreading, educational and safeguarding review, SVG rendering/accessibility, production and publication gates remain OPEN. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
 
 **Next E01 chapter:** Chapter 05 — *The Constitution and Social Organisation of Madinah*.
+
+
+## E01 — Chapter 05 initial working package — 23 December 2026
+
+**The Constitution and Social Organisation of Madinah — میثاقِ مدینہ اور مدنی معاشرے کی تنظیم** now has an initial seven-file Urdu-first working package committed on `main`: learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals. The manuscript examines the mosque, learning circles and Ahl al-Suffah, early adjudication, market inspection and the later hisbah office, the transmitted Sahifah/Kitab, the identity of its participants, and the separate Qaynuqa, Nadir and Qurayza conflict narratives.
+
+The manuscript uses modern institutional labels cautiously: the mosque is not called a modern parliament or full court complex; the Suffah is not described as a university; Prophetic adjudication is distinguished from later qadi institutions; and early market oversight is distinguished from later institutional hisbah. The Sahifah's unity, recensions and signatory identities are presented as debated. Lecker's view that the major Jewish tribes had separate arrangements is identified as a scholarly interpretation, not consensus. The three historical episodes are treated separately, with no casualty totals, graphic details or generalisations about Jews as a people.
+
+**E01 progress:** 5/14 learner manuscripts; 5/14 instructor keys; 5/14 preliminary source registers; 10 original SVG working visuals; **0 approved manuscripts**. Volume I has 5/7 initial packages; Chapters 06–07 remain outline-only and all seven Volume II chapter manuscripts remain outline-only.
+
+All source entries remain UNVERIFIED. Printed-source collation, Sahifah Arabic philology, Seerah/Hadith/Qur'an/tafsir review, Ahl al-Suffah/education history, early adjudication and qadi legal history, market supervision/hisbah chronology, qualified Sunni Hanafi/Ahl-e-Sunnat review, Urdu/Arabic proofreading, educational and safeguarding review, SVG rendering/accessibility, production and publication gates remain OPEN. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
+
+**Next E01 chapter:** Chapter 06 — *Major Events During the Prophetic Period*.
