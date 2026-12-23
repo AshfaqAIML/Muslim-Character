@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Justice, public finance and succession framework</title>
+  <desc id="desc">A non-depictive learning framework connecting justice, accountable revenue and public welfare, careful review of officials, and the six-person succession shura. It cautions against treating early institutions as modern departments.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.head{font:700 30px sans-serif;fill:#202b35}.sub{font:16px sans-serif;fill:#526170}
+      .card{fill:#fff;stroke:#9aaab1;stroke-width:2}.title{font:700 21px sans-serif;fill:#234653}
+      .body{font:15px sans-serif;fill:#3d4c57}.foot{font:14px sans-serif;fill:#65737c}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="22"/>
+  <text class="head" x="60" y="62">عدل، مالی امانت اور جانشینی</text>
+  <text class="sub" x="60" y="94">Leadership principles in context · evidence and later interpretation must be distinguished</text>
+
+  <g>
+    <rect class="card" x="60" y="145" width="330" height="190" rx="16"/>
+    <text class="title" x="85" y="188">عدل</text>
+    <text class="body" x="85" y="228">مساوات، حق دار کو حق،</text>
+    <text class="body" x="85" y="254">اور ظلم سے بچاؤ۔</text>
+    <text class="foot" x="85" y="305">Qur'an 4:58 · 5:8</text>
+
+    <rect class="card" x="435" y="145" width="330" height="190" rx="16"/>
+    <text class="title" x="460" y="188">مالی جواب دہی</text>
+    <text class="body" x="460" y="228">محصول کی منصفانہ مقدار،</text>
+    <text class="body" x="460" y="254">اہلکاروں کی نگرانی۔</text>
+    <text class="foot" x="460" y="305">Bukhari 3700 · Sawad land tax</text>
+
+    <rect class="card" x="810" y="145" width="330" height="190" rx="16"/>
+    <text class="title" x="835" y="188">سادگی اور امانت</text>
+    <text class="body" x="835" y="228">عوامی مال کو ذاتی فائدہ</text>
+    <text class="body" x="835" y="254">نہ سمجھنا۔</text>
+    <text class="foot" x="835" y="305">Accountability in office</text>
+
+    <rect class="card" x="245" y="390" width="330" height="190" rx="16"/>
+    <text class="title" x="270" y="433">مشاورت</text>
+    <text class="body" x="270" y="473">اہلِ رائے سے گفتگو،</text>
+    <text class="body" x="270" y="499">اختلاف اور ذمہ داری۔</text>
+    <text class="foot" x="270" y="550">Consultation and deliberation</text>
+
+    <rect class="card" x="625" y="390" width="330" height="190" rx="16"/>
+    <text class="title" x="650" y="433">جانشینی کی شوریٰ</text>
+    <text class="body" x="650" y="473">مخصوص تاریخی انتظام،</text>
+    <text class="body" x="650" y="499">جدید پارلیمان نہیں۔</text>
+    <text class="foot" x="650" y="550">Six-member succession council</text>
+  </g>
+  <rect x="60" y="625" width="1080" height="66" rx="14" fill="#eef1f1" stroke="#aab5b9" stroke-width="1.5"/>
+  <text class="sub" x="85" y="665">Teaching principle: good administration needs justice, records, qualified officials, oversight and correction — with historical limits clearly stated.</text>
+</svg>
