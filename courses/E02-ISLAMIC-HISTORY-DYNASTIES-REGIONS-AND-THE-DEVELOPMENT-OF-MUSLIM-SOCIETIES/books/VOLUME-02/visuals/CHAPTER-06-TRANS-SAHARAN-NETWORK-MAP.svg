@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
+  <title id="title">صحارا کے پار شمالی افریقہ اور مغربی افریقہ کے تجارتی و علمی روابط</title>
+  <desc id="desc">ایک غیر پیمائشی اور تصوری نقشہ جو شمالی افریقہ کے ساحلی و شہری مراکز، سِجلماسا، تغازہ، اؤلاتہ، اوداغوست، ٹمبکٹو، گاؤ اور جِنّے کو عمومی رابطوں کے ذریعے دکھاتا ہے۔ مختلف تیر سونے، نمک، کپڑے، دھات، کتابوں، تاجروں، حج اور علمی سفر کے راستوں کی مثالیں دکھاتے ہیں۔ راستے تاریخ اور موسم کے مطابق بدلتے تھے؛ یہ جدید سڑکوں یا قطعی جغرافیائی پیمائش کا نقشہ نہیں ہے۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f5ee"/><stop offset="1" stop-color="#e7edf0"/>
+    </linearGradient>
+    <marker id="goldArrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#a77a32"/></marker>
+    <marker id="blueArrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#3f7189"/></marker>
+    <marker id="greenArrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#527d62"/></marker>
+  </defs>
+  <rect width="1400" height="980" fill="url(#bg)"/>
+  <text x="700" y="54" text-anchor="middle" font-size="34" font-family="Noto Naskh Arabic, serif" fill="#233d51">صحارا کے پار: تجارتی اور علمی رابطے</text>
+  <text x="700" y="88" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#617589">North Africa • Saharan caravan corridors • Western Sudan / Sahel</text>
+
+  <rect x="60" y="125" width="1280" height="180" rx="22" fill="#dce9ef" stroke="#91aebb" stroke-width="2"/>
+  <text x="120" y="160" font-size="20" font-family="Noto Naskh Arabic, serif" fill="#34566a">شمالی افریقہ / بحیرۂ روم کا کنارہ</text>
+  <g fill="#fff" stroke="#466b80" stroke-width="3">
+    <circle cx="210" cy="225" r="11"/><circle cx="425" cy="240" r="11"/><circle cx="690" cy="215" r="11"/><circle cx="1030" cy="240" r="11"/><circle cx="1215" cy="210" r="11"/>
+  </g>
+  <g font-size="17" fill="#2d4f63" font-family="Noto Naskh Arabic, serif">
+    <text x="210" y="204" text-anchor="middle">قیروان</text><text x="425" y="219" text-anchor="middle">تلمسان</text>
+    <text x="690" y="194" text-anchor="middle">فاس</text><text x="1030" y="219" text-anchor="middle">مراکش</text><text x="1215" y="189" text-anchor="middle">طرابلس</text>
+  </g>
+  <rect x="60" y="340" width="1280" height="360" rx="22" fill="#eadfc9" stroke="#c7b58d" stroke-width="2"/>
+  <text x="120" y="378" font-size="20" font-family="Noto Naskh Arabic, serif" fill="#725e3a">صحارا: راستے، پہاڑ، نخلستان اور پانی کے مقامات</text>
+  <path d="M100 450 Q260 410 420 465 T760 450 T1080 470 T1310 430" stroke="#d0b986" stroke-width="2" fill="none" stroke-dasharray="7 10"/>
+  <path d="M90 595 Q260 540 445 610 T800 590 T1110 615 T1325 565" stroke="#d0b986" stroke-width="2" fill="none" stroke-dasharray="7 10"/>
+  <g fill="#fff" stroke="#6f865a" stroke-width="3">
+    <circle cx="690" cy="430" r="11"/><circle cx="805" cy="515" r="11"/><circle cx="455" cy="560" r="11"/><circle cx="1035" cy="520" r="11"/>
+  </g>
+  <g font-size="17" fill="#5b6f4a" font-family="Noto Naskh Arabic, serif">
+    <text x="690" y="409" text-anchor="middle">نخلستان / پانی</text><text x="805" y="494" text-anchor="middle">پہاڑی درّہ</text>
+    <text x="455" y="539" text-anchor="middle">کنواں / قیام گاہ</text><text x="1035" y="499" text-anchor="middle">موسمی راستہ</text>
+  </g>
+
+  <g stroke="#a77a32" stroke-width="5" fill="none" marker-end="url(#goldArrow)">
+    <path d="M690 226 Q640 340 620 420 Q590 500 470 555 Q400 625 340 760"/>
+    <path d="M1030 247 Q900 350 805 515 Q760 610 705 760"/>
+  </g>
+  <g stroke="#3f7189" stroke-width="5" fill="none" marker-end="url(#blueArrow)">
+    <path d="M342 755 Q410 655 455 560 Q500 475 620 420 Q680 330 690 226"/>
+    <path d="M705 755 Q740 630 805 515 Q880 405 1030 247"/>
+  </g>
+  <g stroke="#527d62" stroke-width="4" fill="none" marker-end="url(#greenArrow)" stroke-dasharray="12 8">
+    <path d="M690 226 Q600 325 620 420 Q700 510 805 515 Q900 600 1000 760"/>
+    <path d="M1215 210 Q1120 350 1035 520 Q1035 640 1000 760"/>
+  </g>
+
+  <g fill="#fff" stroke="#8b7042" stroke-width="3">
+    <circle cx="690" cy="226" r="10"/><circle cx="620" cy="420" r="10"/><circle cx="805" cy="515" r="10"/>
+    <circle cx="455" cy="560" r="10"/><circle cx="340" cy="760" r="10"/><circle cx="705" cy="760" r="10"/><circle cx="1000" cy="760" r="10"/>
+  </g>
+  <g font-size="17" fill="#604c2f" font-family="Noto Naskh Arabic, serif">
+    <text x="690" y="251" text-anchor="middle">سِجلماسا</text><text x="620" y="397" text-anchor="middle">تغازہ</text>
+    <text x="805" y="492" text-anchor="middle">اؤلاتہ</text><text x="455" y="585" text-anchor="middle">اوداغوست</text>
+  </g>
+
+  <rect x="60" y="730" width="1280" height="170" rx="22" fill="#dfe9df" stroke="#99b39b" stroke-width="2"/>
+  <text x="120" y="765" font-size="20" font-family="Noto Naskh Arabic, serif" fill="#3c6548">مغربی سوڈان / نائجر کا خطہ</text>
+  <g fill="#fff" stroke="#527d62" stroke-width="3">
+    <circle cx="340" cy="820" r="11"/><circle cx="705" cy="820" r="11"/><circle cx="1000" cy="820" r="11"/>
+  </g>
+  <g font-size="17" fill="#3e6249" font-family="Noto Naskh Arabic, serif">
+    <text x="340" y="850" text-anchor="middle">اوداغوست / غانا کے بازار</text>
+    <text x="705" y="850" text-anchor="middle">ٹمبکٹو / مالی</text>
+    <text x="1000" y="850" text-anchor="middle">گاؤ اور جِنّے</text>
+  </g>
+
+  <rect x="80" y="915" width="1240" height="42" rx="14" fill="#263f53"/>
+  <line x1="125" y1="936" x2="195" y2="936" stroke="#d3a64f" stroke-width="5"/><text x="208" y="942" font-size="14" fill="#fff">سونا / جنوب سے شمال</text>
+  <line x1="455" y1="936" x2="525" y2="936" stroke="#74abc1" stroke-width="5"/><text x="538" y="942" font-size="14" fill="#fff">نمک / شمالی صحرائی مراکز سے جنوب</text>
+  <line x1="895" y1="936" x2="965" y2="936" stroke="#8cb99a" stroke-width="4" stroke-dasharray="10 7"/><text x="978" y="942" font-size="14" fill="#fff">حج، علم اور سفر کے رابطے</text>
+  <text x="700" y="694" text-anchor="middle" font-size="14" fill="#806a43">یہ نقشہ تصوری ہے، پیمانے کے مطابق نہیں؛ قافلوں کے راستے موسم، سیاست، پانی اور منڈیوں کے ساتھ بدلتے رہے۔</text>
+</svg>
