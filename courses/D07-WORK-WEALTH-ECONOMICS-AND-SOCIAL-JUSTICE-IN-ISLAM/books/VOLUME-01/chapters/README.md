@@ -2,7 +2,7 @@
 ## Halal Livelihood: Islamic Economics, Financial Responsibility and Social Justice
 
 **Volume:** I of I · **Planned chapters:** 14  
-**Current production state:** Chapters 01–09 have initial Urdu-first seven-file working packages; Chapters 10–14 remain outline-only.  
+**Current production state:** Chapters 01–10 have initial Urdu-first seven-file working packages; Chapters 11–14 remain outline-only.  
 **Approval state:** No D07 manuscript has been approved.
 
 ## Chapter status
@@ -18,11 +18,21 @@
 | 07 | Zakat and Wealth Redistribution | [Learner manuscript](CHAPTER-07-ZAKAT-AND-WEALTH-REDISTRIBUTION.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 08 | Sadaqah, Waqf and Social Welfare | [Learner manuscript](CHAPTER-08-SADAQAH-WAQF-AND-SOCIAL-WELFARE.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 09 | Inheritance and Family Wealth | [Learner manuscript](CHAPTER-09-INHERITANCE-AND-FAMILY-WEALTH.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 10 | Business Ethics and Consumer Rights | [Outline](../chapter-outlines/CHAPTER-10-OUTLINE.md) | — | — | 0 | Outline only |
+| 10 | Business Ethics and Consumer Rights | [Learner manuscript](CHAPTER-10-BUSINESS-ETHICS-AND-CONSUMER-RIGHTS.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 11 | Employment and Professional Responsibility | [Outline](../chapter-outlines/CHAPTER-11-OUTLINE.md) | — | — | 0 | Outline only |
 | 12 | Modern Banking and Financial Products | [Outline](../chapter-outlines/CHAPTER-12-OUTLINE.md) | — | — | 0 | Outline only |
 | 13 | Entrepreneurship and Economic Contribution | [Outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | 0 | Outline only |
 | 14 | Poverty, Inequality and Social Justice | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
+
+## Chapter 10 package
+
+- [Package README](CHAPTER-10-README.md)
+- [Pending work](pending-work/CHAPTER-10-PENDING-WORK.md)
+- [Market ethics poster](visuals/CHAPTER-10-MARKET-ETHICS-POSTER.svg)
+- [Consumer rights card](visuals/CHAPTER-10-CONSUMER-RIGHTS-CARD.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-10-OUTLINE.md)
+
+The chapter follows the outline's market-ethics, consumer-rights and market-ihsan topics. It introduces mutual consent, honest disclosure, accurate measures, the Prophetic market-inspection precedent, najsh and ihtikar with juristic caution; explains information, safety, redress, fair advertising and consumer responsibility; and applies kindness, sulh and ethical-business support. Indian statutory consumer rights are clearly labelled as a jurisdiction-specific legal example, not a Qur'anic text. All sources and legal procedures remain subject to qualified review.
 
 ## Chapter 09 package
 
@@ -114,4 +124,4 @@ The chapter teaches the ethics of earning, distinguishes clear permissible, proh
 
 The chapter introduces wealth as a divine bounty and test; distinguishes divine ownership from human ownership as a legally recognised right; and connects wealth to lawful acquisition, obligations, gratitude, moderation and humility. The practical activity is private or fictional; no learner must disclose real income or assets.
 
-**D07 first-draft baseline after Chapter 09:** 9/14 learner manuscripts, 9/14 instructor keys, 9/14 preliminary source registers, 18 original SVG working visuals; 0 approved manuscripts. Chapters 10–14 remain outline-only. No DOCX/PDF was generated for Chapter 09.
+**D07 first-draft baseline after Chapter 10:** 10/14 learner manuscripts, 10/14 instructor keys, 10/14 preliminary source registers, 20 original SVG working visuals; 0 approved manuscripts. Chapters 11–14 remain outline-only. No DOCX/PDF was generated for Chapter 10.
