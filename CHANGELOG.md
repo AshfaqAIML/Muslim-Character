@@ -1,3 +1,16 @@
+## 23 December 2026 — D07 Chapter 09 initial Urdu-first package
+
+- Added the Urdu-first learner manuscript for **Inheritance and Family Wealth (وراثت اور خاندانی مال)**, following all three topics in the controlling Chapter 09 outline.
+- Added a separate instructor answer key, preliminary source register, package README, chapter-specific pending-work checklist and two original accessible Urdu-labelled SVG working visuals: **Inheritance Shares Overview** and **Estate Settlement Sequence**.
+- Covered inheritance's purposes; the rights of male and female heirs; fixed shares, asabah and hajb; wasiyyah and its one-third limit; the no-bequest-to-heir principle; estate liabilities; records and fara'id-literate family consultation.
+- Explicitly avoided the oversimplification that every male heir always receives twice every female heir; the 2:1 rule is contextual. No real family shares were calculated, no personal fatwa was given, and no legal will template was supplied.
+- Checked digital locators for Al-Nisa 4:2, 4:7, 4:10–12 and 4:176; Sahih al-Bukhari 2742 and 6732; Sahih Muslim 1628a; Sunan Abi Dawud 2870; and Jami at-Tirmidhi 2120. Classical Hanafi works and contemporary Hanafi answers remain research leads pending exact printed-edition collation and qualified review. No exact Qur'anic or Hadith wording is quoted.
+- Updated the individual Chapter 09 outline, Volume I package index, D07 course README and architecture, book specification, consolidated outline, central course directory, master architecture, progress dashboard, course-status tracker, architecture tracker, pending-work ledger and changelog.
+- D07 initial-draft progress: **9/14 learner manuscripts, 9/14 instructor keys, 9/14 preliminary source registers and 18 original SVG working visuals**. Chapters 10–14 remain outline-only. Approved manuscripts: **0/14**.
+- Qualified Barelvi Hanafi/Ahl-e-Sunnat fara'id and wasiyyah, Hadith, Qur'an/tafsir, classical-source, local legal/succession, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain OPEN. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D07 Chapter 08 initial Urdu-first package
 
 - Added the Urdu-first learner manuscript for **Sadaqah, Waqf and Social Welfare (صدقہ، وقف اور سماجی بہبود)**.
