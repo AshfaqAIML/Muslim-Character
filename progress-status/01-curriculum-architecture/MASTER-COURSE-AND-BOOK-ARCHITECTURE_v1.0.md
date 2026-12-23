@@ -140,3 +140,8 @@ Adults and Educators. Prerequisites per course are recorded in each course archi
 - [QA report (Stage G)](../05-assessment-and-quality-assurance/COURSE-AND-BOOK-ARCHITECTURE-QA_v1.0.md)
 - [Architecture tracker (Stage H)](../09-progress-tracking/ARCHITECTURE-TRACKER.md)
 - [Books & Manuscript Catalogue](../02-books-and-learning-content/books/README.md)
+
+
+### E02 Chapter 09 — The Seljuks and Other Regional Powers (23 December 2026)
+
+The seven-file Urdu-first working package is committed under Volume II. It follows the outline's three topics: Great Seljuks and Nizamiyya institutions; Khwarazmshahs, Ghurids and Qara Khitai; Turkic political/military roles and Persianate culture. The README records the chapter boundaries and historical controls. Two original SVGs cover the eastern powers timeline and the Nizamiyya learning network. All source leads remain UNVERIFIED; scholarly, educational, editorial, RTL, visual, website and publication gates remain open. Chapter 10 — *The Ottoman State and Its Institutions* — is next in sequence. D-03/D-04 remain open.
