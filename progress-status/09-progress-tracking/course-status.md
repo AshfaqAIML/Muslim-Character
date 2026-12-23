@@ -1,3 +1,15 @@
+### D07 — Chapter 09 initial Urdu-first working package — 23 December 2026
+
+**Inheritance and Family Wealth (وراثت اور خاندانی مال)** now has an initial seven-file working package on main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG visuals, package README and chapter-specific pending-work checklist. The Chapter 09 outline, Volume I index, D07 course README and architecture, book specification, consolidated chapters outline, central course directory, master architecture, progress dashboard and trackers have been updated.
+
+The manuscript follows the controlling outline's three topics: (1) inheritance's purposes, fairness across family members and protection of dependents; (2) fixed shares, asabah/hajb, one-third wasiyyah, the no-bequest-to-heir principle and the need to account for estate liabilities; and (3) will and estate preparation, assets/liabilities records, family discussion and referral to a fara'id specialist. It explicitly rejects the misconception that every male heir always receives twice every female heir. It does not calculate a real family's shares or supply a ready-to-sign legal will. Practical records use fictional data or blank checklists and do not request real family finances.
+
+Digital locators were checked for Al-Nisa 4:2, 4:7, 4:10–12 and 4:176; Sahih al-Bukhari 2742 and 6732; Sahih Muslim 1628a; Sunan Abi Dawud 2870; and Jami at-Tirmidhi 2120. Classical Hanafi sources and contemporary Hanafi answers are recorded as research leads only. No exact Qur'anic Arabic or Hadith wording is quoted. All source records remain UNVERIFIED for publication pending printed-source collation, qualified Hanafi/Hadith review and local legal analysis. No personal fatwa or statutory conclusion is supplied.
+
+**D07 baseline after Chapter 09:** 9/14 learner manuscripts, 9/14 instructor keys, 9/14 preliminary source registers, 18 original SVG working visuals; **0 approved manuscripts**. Chapters 10–14 remain outline-only. No DOCX/PDF was generated. Qualified Barelvi Hanafi/Ahl-e-Sunnat fara'id and wasiyyah review, Hadith and tafsir review, classical-source collation, local legal, educational, Urdu/Arabic, safeguarding, accessibility, editorial and publication gates remain open.
+
+---
+
 ### D07 — Chapter 08 initial Urdu-first working package — 23 December 2026
 
 **Sadaqah, Waqf and Social Welfare (صدقہ، وقف اور سماجی بہبود)** now has an initial seven-file working package on main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG visuals, package README and pending-work checklist. The Chapter 08 outline, Volume I index, D07 course README and architecture, book specification, consolidated chapters outline, central course directory and master architecture have been updated.
