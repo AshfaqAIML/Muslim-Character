@@ -255,7 +255,7 @@ An expanded seven-file Urdu-first working package is committed: learner manuscri
 - Volume assignment: Volume I — Umayyads and Abbasids (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Umayyads and Abbasids (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Expanded seven-file Urdu-first working package committed; review pending.
 
 **Educational purpose**
 
@@ -657,9 +657,9 @@ Why it belongs here: the chapter carries its part's purpose — al-andalus, nort
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (both Chapter 10 SVGs are committed; structural checks passed, browser/print/accessibility inspection pending).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — Initial expanded seven-file working package committed; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
 ---
 
@@ -1592,8 +1592,8 @@ The following remain open. None of them is settled by the existence of this plan
 | The academic regional histories and classical chronicle editions are not yet selected. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 | No pathway edition is currently mapped to this course in its architecture. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Chapters 01–07 have initial expanded seven-file Urdu-first working packages committed; Chapters 08–15 remain outline-only. Volume I initial drafting pass: 3/3 chapter packages; Volume II: 4/6. E02 progress: 7/15 learner manuscripts, 7/15 instructor answer keys, 7/15 preliminary source registers and 14 SVG working visuals; 0 approved manuscripts. All source collation and scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. No part of this course is approved for publication. The next chapter in sequence is Chapter 08 — The Mamluk World (Volume II).
+Current production state of this course: Chapters 01–10 have initial expanded seven-file Urdu-first working packages committed; Chapters 11–15 remain outline-only. Volume I initial drafting pass: 3/3 chapter packages; Volume II: 6/6; Volume III: 1/6. E02 progress: 10/15 learner manuscripts, 10/15 instructor answer keys, 10/15 preliminary source registers and 20 SVG working visuals; 0 approved manuscripts. All source collation and scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. No part of this course is approved for publication. The next chapter in sequence is Chapter 11 — The Safavid and Mughal Periods (Volume III).
 
 ---
 
-**End of E02 Consolidated Chapters Outline — Version 1.0 (19 December 2026).**
+**End of E02 Consolidated Chapters Outline — Version 1.1 (23 December 2026).**
