@@ -98,4 +98,4 @@ Specialist review is required for Seljuk political history, medieval Central Asi
 - Website/CMS integration: not performed.
 - D-03 volume allocation and D-04 parts grouping remain open curriculum-owner decisions.
 
-**Next in sequence:** Chapter 10 — The Ottoman State and Its Institutions.
+**Next completed package:** Chapter 10 — The Ottoman State and Its Institutions. **Next in sequence:** Chapter 11 — The Safavid and Mughal Periods.
