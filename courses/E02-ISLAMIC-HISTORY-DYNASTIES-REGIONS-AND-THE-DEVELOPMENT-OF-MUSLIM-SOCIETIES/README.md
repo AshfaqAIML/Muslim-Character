@@ -12,14 +12,14 @@ This is the E02 course and manuscript workspace. Chapters 01–13 — *The Umayy
 
 - [Volume I — Umayyads and Abbasids](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 01–03 initial packages; Volume I drafting pass complete)
 - [Volume II — Regional Muslim Civilisations](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 04–09 initial packages; initial drafting pass complete)
-- [Volume III — Ottoman, Safavid and Mughal Developments](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 10–13 initial seven-file packages; Chapters 14–15 outline-stage)
+- [Volume III — Ottoman, Safavid and Mughal Developments](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 10–14 initial seven-file packages; Chapter 15 outline-stage)
 
 ## Quick facts
 
 - Core textbook: *The Muslim World Through History: Dynasties, Societies and Intellectual Movements*
 - Planned volumes: 3 · Planned chapters: 15
 - Target age: 14–25 · Prerequisites: E01
-- Status: **Initial drafting underway — Chapters 01–13 of 15 have seven-file working packages; 0 approved manuscripts**
+- Status: **Initial drafting underway — Chapters 01–14 of 15 have seven-file working packages; 0 approved manuscripts**
 
 ## How to write a chapter here
 
@@ -32,10 +32,10 @@ This is the E02 course and manuscript workspace. Chapters 01–13 — *The Umayy
 
 ## Current production position — 23 December 2026
 
-- **Course progress:** 13/15 learner manuscripts, 13/15 instructor answer keys, 13/15 preliminary source registers and 26 original SVG working visuals.
+- **Course progress:** 14/15 learner manuscripts, 14/15 instructor answer keys, 14/15 preliminary source registers and 28 original SVG working visuals.
 - **Volume I:** 3/3 initial chapter packages; initial drafting pass complete.
 - **Volume II:** 6/6 initial chapter packages; initial drafting pass complete.
-- **Volume III:** 4/6 initial packages committed (Chapters 10–13); Chapters 14–15 outline-only.
-- **Review:** All Chapter 01–13 source entries remain UNVERIFIED; specialist, educational, Urdu/Arabic, safeguarding, accessibility, production and publication gates remain open.
-- **Next chapter:** Chapter 14 — *Political Change, Conflict and Historical Interpretation* (Volume III).
+- **Volume III:** 5/6 initial packages committed (Chapters 10–14); Chapter 15 outline-only.
+- **Review:** All Chapter 01–14 source entries remain UNVERIFIED; specialist, educational, Urdu/Arabic, safeguarding, accessibility, production and publication gates remain open.
+- **Next chapter:** Chapter 15 — *The Transformation of Muslim Empires in the Modern Era* (Volume III).
 - **Governance:** Proposed chapter-to-volume allocation (D-03) and proposed parts grouping (D-04) remain curriculum-owner decisions.
