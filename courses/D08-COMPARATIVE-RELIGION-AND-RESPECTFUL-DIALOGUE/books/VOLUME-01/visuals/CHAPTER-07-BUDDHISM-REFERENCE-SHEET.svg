@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1180" viewBox="0 0 1440 1180" role="img" aria-labelledby="title desc">
+  <title id="title">Buddhism Reference Sheet — D08 Chapter 07</title>
+  <desc id="desc">An Urdu-first non-depictive overview of Buddhism: historical setting, the Four Noble Truths, the Eightfold Path, the three broad Buddhist traditions, meditation and community life. No religious figure is depicted. The visual is an introductory guide rather than an exhaustive map.</desc>
+  <defs><style>
+    .bg{fill:#f6f5ef}.head{font:700 42px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#393247}
+    .sub{font:22px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#62596d}
+    .card{fill:#fff;stroke:#d9d3df;stroke-width:2}
+    .band{fill:#ebe6f0}.green{fill:#e9eee7}.gold{fill:#f2eee4}
+    .label{font:700 27px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#3c3348}
+    .body{font:21px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#34313e}
+    .small{font:18px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#5f5868}
+    .en{font:16px sans-serif;fill:#766f80}
+    .num{fill:#68577b}.ntext{font:700 24px sans-serif;fill:#fff}
+  </style></defs>
+  <rect class="bg" width="1440" height="1180"/>
+  <text class="head" x="1360" y="76" text-anchor="end" direction="rtl">بدھ مت: ایک صفحے کا حوالہ نامہ</text>
+  <text class="sub" x="1360" y="118" text-anchor="end" direction="rtl">تاریخ، بنیادی تعلیمات، بڑے مکاتب اور مذہبی زندگی کا ابتدائی خاکہ</text>
+  <rect class="band" x="70" y="155" width="1300" height="110" rx="18"/>
+  <text class="label" x="1325" y="198" text-anchor="end" direction="rtl">تاریخی آغاز</text>
+  <text class="body" x="1325" y="242" text-anchor="end" direction="rtl">سدھارتھ گوتم / شاکیمنی بدھ • شمال مشرقی برصغیر • تاریخوں میں علمی اختلاف</text>
+
+  <g>
+    <rect class="card" x="70" y="300" width="630" height="275" rx="18"/>
+    <circle class="num" cx="120" cy="350" r="28"/><text class="ntext" x="120" y="359" text-anchor="middle">1</text>
+    <text class="label" x="660" y="357" text-anchor="end" direction="rtl">چار ارفع حقائق</text>
+    <text class="en" x="660" y="385" text-anchor="end">Four Noble Truths</text>
+    <text class="body" x="660" y="435" text-anchor="end" direction="rtl">دکھ / عدمِ اطمینان</text>
+    <text class="body" x="660" y="476" text-anchor="end" direction="rtl">اسباب: خواہش، نفرت، جہالت</text>
+    <text class="body" x="660" y="517" text-anchor="end" direction="rtl">خاتمے کا امکان • راستہ: آٹھ گنا راہ</text>
+  </g>
+  <g>
+    <rect class="card" x="740" y="300" width="630" height="275" rx="18"/>
+    <circle class="num" cx="790" cy="350" r="28"/><text class="ntext" x="790" y="359" text-anchor="middle">2</text>
+    <text class="label" x="1330" y="357" text-anchor="end" direction="rtl">آٹھ گنا راستہ</text>
+    <text class="en" x="1330" y="385" text-anchor="end">Noble Eightfold Path</text>
+    <text class="body" x="1330" y="435" text-anchor="end" direction="rtl">درست فہم • نیت • گفتار • عمل</text>
+    <text class="body" x="1330" y="476" text-anchor="end" direction="rtl">درست معاش • کوشش • آگاہی • یکسوئی</text>
+    <text class="small" x="1330" y="525" text-anchor="end" direction="rtl">حکمت، اخلاق اور ذہنی تربیت کا مربوط راستہ</text>
+  </g>
+  <rect class="green" x="70" y="605" width="1300" height="205" rx="18"/>
+  <text class="label" x="1325" y="650" text-anchor="end" direction="rtl">بنیادی تصورات</text>
+  <g>
+    <rect class="card" x="1030" y="682" width="290" height="100" rx="14"/>
+    <text class="label" x="1290" y="724" text-anchor="end" direction="rtl">انِچّا</text>
+    <text class="small" x="1290" y="760" text-anchor="end" direction="rtl">عدمِ ثبات</text>
+  </g>
+  <g>
+    <rect class="card" x="715" y="682" width="290" height="100" rx="14"/>
+    <text class="label" x="975" y="724" text-anchor="end" direction="rtl">انَاتا</text>
+    <text class="small" x="975" y="760" text-anchor="end" direction="rtl">مستقل نفس کی نفی</text>
+  </g>
+  <g>
+    <rect class="card" x="400" y="682" width="290" height="100" rx="14"/>
+    <text class="label" x="660" y="724" text-anchor="end" direction="rtl">کرم / سنسار</text>
+    <text class="small" x="660" y="760" text-anchor="end" direction="rtl">عمل، نتائج، دوبارہ جنم</text>
+  </g>
+  <g>
+    <rect class="card" x="85" y="682" width="290" height="100" rx="14"/>
+    <text class="label" x="345" y="724" text-anchor="end" direction="rtl">نروان</text>
+    <text class="small" x="345" y="760" text-anchor="end" direction="rtl">اسبابِ دکھ سے آزادی</text>
+  </g>
+
+  <text class="label" x="1325" y="865" text-anchor="end" direction="rtl">بڑے بدھ مت خاندان</text>
+  <g>
+    <rect class="card" x="70" y="890" width="405" height="140" rx="18"/>
+    <text class="label" x="445" y="935" text-anchor="end" direction="rtl">تھیرواد</text>
+    <text class="body" x="445" y="980" text-anchor="end" direction="rtl">پالی کینن • راہبانہ نظم</text>
+    <text class="small" x="445" y="1010" text-anchor="end" direction="rtl">سری لنکا، جنوب مشرقی ایشیا</text>
+  </g>
+  <g>
+    <rect class="card" x="515" y="890" width="405" height="140" rx="18"/>
+    <text class="label" x="890" y="935" text-anchor="end" direction="rtl">مہایان</text>
+    <text class="body" x="890" y="980" text-anchor="end" direction="rtl">بودھی ستو • کرونہ • حکمت</text>
+    <text class="small" x="890" y="1010" text-anchor="end" direction="rtl">چین، کوریا، جاپان، ویتنام وغیرہ</text>
+  </g>
+  <g>
+    <rect class="card" x="960" y="890" width="410" height="140" rx="18"/>
+    <text class="label" x="1340" y="935" text-anchor="end" direction="rtl">وجریانہ</text>
+    <text class="body" x="1340" y="980" text-anchor="end" direction="rtl">تنتر • منتر • منڈل • استاد</text>
+    <text class="small" x="1340" y="1010" text-anchor="end" direction="rtl">تبت اور ہمالیائی خطے وغیرہ</text>
+  </g>
+
+  <rect class="gold" x="70" y="1055" width="1300" height="95" rx="18"/>
+  <text class="label" x="1325" y="1094" text-anchor="end" direction="rtl">مذہبی زندگی اور تقابلی احتیاط</text>
+  <text class="small" x="1325" y="1130" text-anchor="end" direction="rtl">مراقبہ • اخلاقی تربیت • سنگھ • گھریلو پیروکار؛ نروان کو جنت کے برابر نہ کہیں۔</text>
+</svg>
