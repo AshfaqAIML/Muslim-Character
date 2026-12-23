@@ -18,6 +18,8 @@
 
 **Required Qur'an collation fields still open:** selected printed Mushaf; Arabic orthography; Urdu translation text and edition; recognised Ahl-e-Sunnat tafsir; context; chapter paraphrase; reviewer and date.
 
+| Q4 | Qur'an, Al-Hashr 59:7 | A related principle against wealth remaining in a narrow circle; the immediate context is the distribution of fay' | https://quran.com/al-hashr/7 | UNVERIFIED — digital locator checked; printed Mushaf, Kanz-ul-Iman, tafsir and careful contextual review pending; not a direct zakat calculation or recipient-category proof |
+
 ## B. Hadith references
 
 | ID | Collection and reference | Subject shown by digital locator | Intended use | Digital locator | Evidence status |
