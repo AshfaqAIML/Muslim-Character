@@ -15,15 +15,15 @@
 | 10 | [Uthman ibn Affan and the Expansion of the Muslim World](CHAPTER-10-UTHMAN-IBN-AFFAN-AND-THE-EXPANSION-OF-THE-MUSLIM-WORLD.md) | Initial Urdu-first seven-file working package committed; review pending |
 | 11 | [Ali ibn Abi Talib and the Challenges of Early Governance](CHAPTER-11-ALI-IBN-ABI-TALIB-AND-THE-CHALLENGES-OF-EARLY-GOVERNANCE.md) | Expanded Urdu-first seven-file working package committed; review pending |
 | 12 | [The Political and Social Developments of the Early Community](CHAPTER-12-POLITICAL-AND-SOCIAL-DEVELOPMENTS-OF-THE-EARLY-COMMUNITY.md) | Expanded Urdu-first seven-file working package committed; review pending |
-| 13 | [The Ahl al-Bayt and the Sahabah](../chapter-outlines/CHAPTER-13-OUTLINE.md) | Outline only |
+| 13 | [The Ahl al-Bayt and the Sahabah](CHAPTER-13-AHL-AL-BAYT-AND-THE-SAHABAH.md) | Expanded Urdu-first seven-file working package committed; review pending |
 | 14 | [Historical Sources and the Study of Early Islam](../chapter-outlines/CHAPTER-14-OUTLINE.md) | Outline only |
 
 ## Volume progress
 
-- Learner manuscripts: **5/7**
-- Instructor answer keys: **5/7**
-- Preliminary source registers: **5/7**
-- Original SVG working visuals: **10**
+- Learner manuscripts: **6/7**
+- Instructor answer keys: **6/7**
+- Preliminary source registers: **6/7**
+- Original SVG working visuals: **12**
 - Approved manuscripts: **0/7**
 
 All scholarly, educational, language, safeguarding, accessibility, production and publication reviews remain open. D-03 volume allocation and D-04 parts grouping are not represented as approved. Chapter packages are working drafts until the repository's full publication gates are satisfied.
