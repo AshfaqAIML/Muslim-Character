@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 14–25
 - **Prerequisites:** E01
 - **Primary discipline:** Islamic political and social history
-- **Course status:** Initial drafting underway — Chapter 01 of 15 has an initial seven-file working package; 0 approved manuscripts
+- **Course status:** Initial drafting underway — Chapters 01–03 of 15 have initial expanded seven-file working packages; 0 approved manuscripts
 
 ## Course Description
 
@@ -98,6 +98,14 @@ All E02 chapters follow [EDITORIAL-DEPTH-STANDARD.md](EDITORIAL-DEPTH-STANDARD.m
 
 E02 Chapter 01 covers the Damascus Umayyad caliphate from 661 to 750: the settlement after Ali and Hasan, Mu'awiya's rule, Karbala, dynastic succession, the second civil war, Sufyanid and Marwanid phases, expansion across distinct regions, administrative Arabisation and coinage, the Damascus Great Mosque, opposition and the dynasty's legacy. It distinguishes Arabisation from Islamisation, the Umayyad caliphate from the later Andalusi Umayyad polity, and geographic reach from uniform territorial control. Chapter 02 owns the Abbasid Revolution; Chapter 05 owns detailed al-Andalus history. All Chapter 01 source entries remain UNVERIFIED.
 
+## Chapter 02 boundary note — 23 December 2026
+
+E02 Chapter 02 — *The Abbasid Revolution* — studies the Khurasani da'wa networks, revolutionary coalition, the 747–750 transfer of power, early Abbasid consolidation, the end of Umayyad rule and its political memory, Baghdad's foundation, Persian/Sasanian and local administrative continuity, the context-dependent mawali question, and the revolution's uneven outcomes. It distinguishes military victory from administrative control, political inclusion from complete social equality, and historical reports from Hadith. Chapter 03 owns the detailed scholarly, book, translation, hospital and astronomy history of Abbasid Baghdad. All Chapter 02 source entries remain UNVERIFIED.
+
+## Chapter 03 boundary note — 23 December 2026
+
+E02 Chapter 03 — *Abbasid Baghdad and Intellectual Institutions* — studies Baghdad's libraries, paper and book trade, mosque teaching circles, later madrasa development, bimaristan and observatory sectors, cross-language translation networks, translators and patrons, and the route from translation to original research. It treats Bayt al-Hikma's precise institutional character as debated; distinguishes early mosque instruction from the 11th-century Nizamiyya and 13th-century Mustansiriyya; qualifies retrospective evidence for early hospitals; and distinguishes al-Ma'mun's observation programmes from a permanent observatory attached to Bayt al-Hikma. It leaves the broader civilisation survey to E04 and regional dynastic histories to Volume II. All Chapter 03 source entries remain UNVERIFIED.
+
 ## Current E02 production note — 23 December 2026
 
-Chapter 01 has an initial expanded seven-file Urdu-first working package committed: 1/15 learner manuscripts, 1/15 instructor answer keys, 1/15 preliminary source registers and 2 SVG working visuals. No manuscripts are approved. All source and review gates remain open. D-03 and D-04 remain curriculum-owner decisions.
+Chapters 01–03 have initial expanded seven-file Urdu-first working packages committed: 3/15 learner manuscripts, 3/15 instructor answer keys, 3/15 preliminary source registers and 6 SVG working visuals. Volume I initial drafting pass is complete (3/3 chapter packages). No manuscripts are approved. All source and review gates remain open. DOCX/PDF, website integration, final browser/RTL/accessibility inspection and publication approval have not been completed. D-03 and D-04 remain curriculum-owner decisions.
