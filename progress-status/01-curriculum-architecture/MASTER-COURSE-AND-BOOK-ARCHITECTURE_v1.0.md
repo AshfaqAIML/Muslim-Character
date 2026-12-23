@@ -98,6 +98,7 @@ Planned-edition specifications (honest "no manuscript yet" documents):
 |---|---|---|---|---|
 | A01 | A02 | Allah, Tawheed and belief | A01 develops love and knowledge of Allah; A02 systematises the six articles of Iman | A01 owns the Creator's names/attributes devotional treatment; A02 owns the creedal structure; cross-reference between them |
 | A03 | A08 | Five pillars and worship | A03 explains the conceptual map of Islam; A08 teaches Hanafi legal practice | A03 keeps the overview chapter; A08 owns all rulings; A03 links forward to A08 |
+| D07 | A08 | Zakat as worship, calculation and distribution | D07 owns zakat's wider economic, social and ethical dimensions; A08 Chapter 10 owns detailed practical Hanafi fiqh of nisab, haul, asset calculation, liabilities, recipients and local distribution | D07 links technical calculations and individual rulings to A08 Chapter 10; it must not present a duplicate or substitute fatwa |
 | A03 | B04 | Worship and its meaning | A03 maps the dimensions of religion; B04 deepens khushu' and devotion | B04 owns the spiritual interior of worship; A03 summarises with cross-reference |
 | A04 | A05 | The Qur'an | A04 covers revelation and sciences; A05 teaches thematic Tafsir | A04 owns preservation, structure and recitation; A05 owns meaning and themes |
 | A05 | A04 | Qur'anic sciences vocabulary | A05 applies Tafsir method; A04 defines the sciences | A05 reviews briefly and links back to A04's definitions |
