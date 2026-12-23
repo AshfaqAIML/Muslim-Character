@@ -61,4 +61,4 @@ All source-register entries remain **UNVERIFIED**. Exact edition collation, Hadi
 - Browser rendering, Urdu/RTL and print/accessibility inspection: pending.
 - D-03 volume allocation and D-04 parts grouping remain curriculum-owner decisions.
 
-**Next in sequence:** Chapter 09 — *Umar ibn al-Khattab and Administrative Development*.
+**Next in sequence:** Chapter 10 — *Uthman ibn Affan and the Expansion of the Muslim World*.
