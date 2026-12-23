@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">تجارتی اور سفری روابط کا خاکہ — Trade and travel networks</title>
+  <desc id="desc">A schematic, not-to-scale diagram showing Central Asian caravan routes, trans-Saharan exchange, Indian Ocean monsoon connections and Hajj routes as overlapping but distinct historical networks. It is a conceptual teaching map, not a precise geographic map.</desc>
+  <defs>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1,1 L10,6 L1,11" fill="none" stroke="#334155" stroke-width="1.8"/></marker>
+    <marker id="seaArr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1,1 L10,6 L1,11" fill="none" stroke="#0f766e" stroke-width="1.8"/></marker>
+    <style>
+      .bg{fill:#f8fafc}.panel{fill:#fff;stroke:#cbd5e1;stroke-width:2}.land{fill:none;stroke:#475569;stroke-width:4;stroke-linecap:round;marker-end:url(#arr)}.sea{fill:none;stroke:#0f766e;stroke-width:4;stroke-linecap:round;stroke-dasharray:10 8;marker-end:url(#seaArr)}.hajj{fill:none;stroke:#b45309;stroke-width:4;stroke-linecap:round;stroke-dasharray:3 8;marker-end:url(#arr)}.node{fill:#e2e8f0;stroke:#334155;stroke-width:2}.port{fill:#ccfbf1;stroke:#0f766e;stroke-width:2}.sahara{fill:#fef3c7;stroke:#b45309;stroke-width:2}.holy{fill:#ffedd5;stroke:#c2410c;stroke-width:2}.head{font:700 30px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#0f172a}.sub{font:500 18px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#475569}.label{font:600 21px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#0f172a}.small{font:500 16px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#334155}.legend{font:600 17px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#0f172a}
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1400" height="900" rx="24"/>
+  <text class="head" x="1350" y="58" text-anchor="end" direction="rtl">تجارتی اور سفری روابط — ایک تصوری خاکہ</text>
+  <text class="sub" x="1350" y="92" text-anchor="end" direction="rtl">راستے باہم مربوط تھے، مگر ہر خطے اور ہر دور میں یکساں نہیں تھے</text>
+  <rect class="panel" x="45" y="125" width="1310" height="650" rx="24"/>
+  <text class="label" x="1320" y="170" text-anchor="end" direction="rtl">وسطی ایشیا کے زمینی قافلے</text>
+  <path class="land" d="M170 275 C320 245 390 245 520 275 S780 310 930 260 S1150 230 1250 255"/>
+  <rect class="node" x="100" y="235" width="170" height="78" rx="16"/><text class="label" x="185" y="266" text-anchor="middle" direction="rtl">ایران / خراسان</text><text class="small" x="185" y="293" text-anchor="middle">Iran / Khurasan</text>
+  <rect class="node" x="365" y="235" width="170" height="78" rx="16"/><text class="label" x="450" y="266" text-anchor="middle" direction="rtl">مرو اور نیشاپور</text><text class="small" x="450" y="293" text-anchor="middle">Merv / Nishapur</text>
+  <rect class="node" x="650" y="235" width="185" height="78" rx="16"/><text class="label" x="742" y="266" text-anchor="middle" direction="rtl">بخارا / سمرقند</text><text class="small" x="742" y="293" text-anchor="middle">Bukhara / Samarkand</text>
+  <rect class="node" x="1010" y="235" width="190" height="78" rx="16"/><text class="label" x="1105" y="266" text-anchor="middle" direction="rtl">کاشغر سے آگے</text><text class="small" x="1105" y="293" text-anchor="middle">Kashgar / Eastward routes</text>
+  <text class="small" x="1320" y="345" text-anchor="end" direction="rtl">کئی شاخیں، درمیانی بازار، بدلتے سیاسی و موسمی حالات</text>
+  <line x1="80" y1="380" x2="1320" y2="380" stroke="#e2e8f0" stroke-width="2"/>
+  <text class="label" x="1320" y="430" text-anchor="end" direction="rtl">صحارا کے پار شمالی اور مغربی افریقہ کے روابط</text>
+  <path class="land" d="M190 535 C360 500 500 510 640 535 S900 560 1040 520"/>
+  <rect class="sahara" x="110" y="492" width="180" height="86" rx="16"/><text class="label" x="200" y="525" text-anchor="middle" direction="rtl">سجلماسه</text><text class="small" x="200" y="552" text-anchor="middle">Sijilmasa</text>
+  <rect class="sahara" x="450" y="492" width="180" height="86" rx="16"/><text class="label" x="540" y="525" text-anchor="middle" direction="rtl">نخلستانی مراکز</text><text class="small" x="540" y="552" text-anchor="middle">Oases / caravan stops</text>
+  <rect class="sahara" x="790" y="492" width="180" height="86" rx="16"/><text class="label" x="880" y="525" text-anchor="middle" direction="rtl">ساحل کے بازار</text><text class="small" x="880" y="552" text-anchor="middle">Sahel market towns</text>
+  <rect class="sahara" x="1110" y="492" width="180" height="86" rx="16"/><text class="label" x="1200" y="525" text-anchor="middle" direction="rtl">گاؤ / نائجر</text><text class="small" x="1200" y="552" text-anchor="middle">Gao / Niger region</text>
+  <text class="small" x="1320" y="610" text-anchor="end" direction="rtl">سونا، نمک، کپڑا، دھاتیں اور مقامی منڈیوں کے باہمی تعلقات</text>
+  <line x1="80" y1="635" x2="1320" y2="635" stroke="#e2e8f0" stroke-width="2"/>
+  <text class="label" x="1320" y="680" text-anchor="end" direction="rtl">بحرِ ہند کے سمندری روابط اور حج کے راستے</text>
+  <path class="sea" d="M250 730 C400 660 510 680 650 720 S900 755 1050 700 S1190 680 1280 715"/>
+  <rect class="port" x="110" y="690" width="170" height="74" rx="16"/><text class="label" x="195" y="719" text-anchor="middle" direction="rtl">مشرقی افریقہ</text><text class="small" x="195" y="746" text-anchor="middle">East Africa</text>
+  <rect class="port" x="430" y="690" width="170" height="74" rx="16"/><text class="label" x="515" y="719" text-anchor="middle" direction="rtl">اڈن / عربستان</text><text class="small" x="515" y="746" text-anchor="middle">Aden / Arabia</text>
+  <rect class="port" x="760" y="690" width="170" height="74" rx="16"/><text class="label" x="845" y="719" text-anchor="middle" direction="rtl">گجرات / مالابار</text><text class="small" x="845" y="746" text-anchor="middle">Gujarat / Malabar</text>
+  <rect class="port" x="1080" y="690" width="210" height="74" rx="16"/><text class="label" x="1185" y="719" text-anchor="middle" direction="rtl">جنوب مشرقی ایشیا</text><text class="small" x="1185" y="746" text-anchor="middle">Southeast Asia</text>
+  <path class="hajj" d="M330 208 C340 330 470 382 560 470 S730 580 850 640"/>
+  <rect class="holy" x="285" y="135" width="160" height="62" rx="14"/><text class="label" x="365" y="173" text-anchor="middle" direction="rtl">کوفہ</text>
+  <rect class="holy" x="760" y="575" width="190" height="62" rx="14"/><text class="label" x="855" y="613" text-anchor="middle" direction="rtl">مکہ / مدینہ</text>
+  <text class="small" x="70" y="815" direction="rtl">علامتیں:</text>
+  <line x1="160" y1="810" x2="240" y2="810" class="land"/><text class="legend" x="255" y="817" direction="rtl">زمینی قافلے</text>
+  <line x1="455" y1="810" x2="535" y2="810" class="sea"/><text class="legend" x="550" y="817" direction="rtl">سمندری نیٹ ورک</text>
+  <line x1="790" y1="810" x2="870" y2="810" class="hajj"/><text class="legend" x="885" y="817" direction="rtl">حج کا راستہ</text>
+  <text class="small" x="1320" y="865" text-anchor="end" direction="rtl">نوٹ: خاکہ صرف تعلیمی تصور ہے؛ جغرافیائی پیمانہ، سرحدیں اور ہر دور کے عین راستے ظاہر نہیں کرتا۔</text>
+</svg>
