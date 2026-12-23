@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Farewell Hajj: themes in the transmitted address</title>
+  <desc id="desc">A non-depictive educational poster summarising themes reported in Sahih Muslim 1218a: sanctity of life and property, ending pre-Islamic blood claims, abolition of usury, family responsibilities, holding to the Book of Allah, and the witness that the message was delivered. It is not a verbatim composite sermon.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.head{font:700 30px sans-serif;fill:#202b35}.sub{font:16px sans-serif;fill:#526170}
+      .card{fill:#fff;stroke:#9aaab1;stroke-width:2}.title{font:700 21px sans-serif;fill:#234653}
+      .body{font:15px sans-serif;fill:#3d4c57}.foot{font:14px sans-serif;fill:#65737c}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="22"/>
+  <text class="head" x="60" y="62">حجۃ الوداع: خطاب کے بنیادی مضامین</text>
+  <text class="sub" x="60" y="94">Themes reported in Sahih Muslim 1218a · teaching summary, not a verbatim composite</text>
+
+  <g>
+    <rect class="card" x="60" y="145" width="330" height="180" rx="16"/>
+    <text class="title" x="85" y="188">جان اور مال کی حرمت</text>
+    <text class="body" x="85" y="228">انسانی جان اور مال کو ناحق</text>
+    <text class="body" x="85" y="254">نقصان سے محفوظ رکھنا۔</text>
+    <text class="foot" x="85" y="296">Sanctity of life and property</text>
+
+    <rect class="card" x="435" y="145" width="330" height="180" rx="16"/>
+    <text class="title" x="460" y="188">جاہلی خون کے دعوے</text>
+    <text class="body" x="460" y="228">قبائلی انتقام اور پرانے</text>
+    <text class="body" x="460" y="254">خون کے بدلے ختم کرنا۔</text>
+    <text class="foot" x="460" y="296">Ending pre-Islamic blood claims</text>
+
+    <rect class="card" x="810" y="145" width="330" height="180" rx="16"/>
+    <text class="title" x="835" y="188">سود کا خاتمہ</text>
+    <text class="body" x="835" y="228">جاہلی سودی معاملات سے</text>
+    <text class="body" x="835" y="254">دست برداری کا اعلان۔</text>
+    <text class="foot" x="835" y="296">Abolition of pre-Islamic usury</text>
+
+    <rect class="card" x="60" y="370" width="330" height="180" rx="16"/>
+    <text class="title" x="85" y="413">خاندانی ذمہ داریاں</text>
+    <text class="body" x="85" y="453">ازدواجی حقوق، ذمہ داری</text>
+    <text class="body" x="85" y="479">اور اللہ کے سامنے جواب دہی۔</text>
+    <text class="foot" x="85" y="521">Rights and responsibilities</text>
+
+    <rect class="card" x="435" y="370" width="330" height="180" rx="16"/>
+    <text class="title" x="460" y="413">کتاب اللہ کی رہنمائی</text>
+    <text class="body" x="460" y="453">روایت کے اصل الفاظ اور</text>
+    <text class="body" x="460" y="479">سیاق کے مطابق ہدایت۔</text>
+    <text class="foot" x="460" y="521">Book of Allah in Muslim 1218a</text>
+
+    <rect class="card" x="810" y="370" width="330" height="180" rx="16"/>
+    <text class="title" x="835" y="413">رسالت کی گواہی</text>
+    <text class="body" x="835" y="453">حاضرین کی گواہی کہ</text>
+    <text class="body" x="835" y="479">پیغام پہنچا دیا گیا۔</text>
+    <text class="foot" x="835" y="521">Witness to delivery of the message</text>
+  </g>
+  <rect x="60" y="595" width="1080" height="92" rx="14" fill="#eef1f1" stroke="#aab5b9" stroke-width="1.5"/>
+  <text class="title" x="85" y="632">اہم ماخذی نوٹ</text>
+  <text class="body" x="85" y="662">یہ پوسٹر صحیح مسلم 1218a کے مضامین کا خلاصہ ہے؛ مختلف روایات کو ایک لفظی خطبہ نہیں بنایا گیا۔</text>
+</svg>
