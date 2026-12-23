@@ -294,7 +294,7 @@ Why it belongs here: the chapter carries its part's purpose — introduce religi
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG working visuals committed for Chapter 14: Misrepresentation Response Cards and Witness Checklist; browser/print rendering and accessibility review remain open.
 - Cross-references to preserve: none recorded in this course's architecture.
 - Current production state: initial Urdu-first manuscript package committed; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
@@ -1066,7 +1066,7 @@ Why it belongs here: the chapter carries its part's purpose — practise respect
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — Dialogue and Coexistence (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 16–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first seven-file working package committed; source collation and review pending.
 
 **Educational purpose**
 
@@ -1219,7 +1219,7 @@ Why it belongs here: the chapter carries its part's purpose — practise respect
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial Urdu-first seven-file working package committed; all source leads UNVERIFIED; scholarly, educational, editorial, Urdu/RTL, safeguarding, accessibility and publication review pending.
 
 ---
 
@@ -1476,7 +1476,7 @@ The following remain open. None of them is settled by the existence of this plan
 | The academic comparative-religion references are not yet assembled. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 | No pathway edition is currently mapped to this course in its architecture. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Chapters 01–13 each have an initial seven-file working package (learner manuscript, instructor key, preliminary source register, two SVGs, chapter README and pending-work checklist); Chapter 14 remains outline-only. Thirteen learner manuscripts, thirteen instructor keys, thirteen preliminary source registers and twenty-six SVG working visuals are committed; approved manuscripts: 0/14. These are initial editorial drafts, not scholarly approval or publication clearance. Source collation, qualified comparative-religion and Islamic scholarly review, education, safeguarding, Urdu/Arabic, accessibility, editorial and publication gates remain open.
+Current production state of this course: Chapters 01–14 each have an initial seven-file working package (learner manuscript, instructor key, preliminary source register, two SVGs, chapter README and pending-work checklist). Fourteen learner manuscripts, fourteen instructor keys, fourteen preliminary source registers and twenty-eight SVG working visuals are committed; approved manuscripts: 0/14. The first-draft sequence is complete; all source collation, qualified comparative-religion and Islamic scholarly review, education, safeguarding, Urdu/Arabic, accessibility, editorial and publication gates remain open. These are initial editorial drafts, not scholarly approval or publication clearance. Source collation, qualified comparative-religion and Islamic scholarly review, education, safeguarding, Urdu/Arabic, accessibility, editorial and publication gates remain open.
 
 ---
 
