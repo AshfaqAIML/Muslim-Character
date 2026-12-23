@@ -56,7 +56,7 @@
 | Prerequisites | A02, D01 and D04 |
 | Primary discipline | Comparative religion and interfaith studies |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Chapters 01–04 initial working packages committed (4/14); Chapters 05–14 outline-only; review pending |
+| Current production state | Chapters 01–05 initial working packages committed (5/14); Chapters 06–14 outline-only; review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -479,11 +479,13 @@ Why it belongs here: the chapter carries its part's purpose — introduce religi
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Foundations of Religious Diversity (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 16–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first seven-file working package committed — review pending.
 
 **Educational purpose**
 
 Study Christianity: history, scriptures and beliefs.
+
+**Current production status (23 December 2026):** The initial Urdu-first seven-file package is committed on main: learner manuscript, instructor answer key, preliminary source register, two original SVG working visuals, chapter README and chapter-specific pending-work checklist. Source and human-review gates remain open.
 Follows Chapter 4 ("Judaism: History and Foundational Traditions"); closes Part 1 — Foundations of Religious Diversity; Part 2 — Islam and Other Traditions then opens with Chapter 6 ("Hindu Traditions: Diversity and Major Schools").
 Why it belongs here: the chapter carries its part's purpose — introduce religious diversity, the islamic basis for dialogue and a survey of faiths — within the course's discipline (Comparative religion and interfaith studies).
 
@@ -549,7 +551,7 @@ Why it belongs here: the chapter carries its part's purpose — introduce religi
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial manuscript package committed; preliminary Christian, academic and Qur'anic source leads registered; full-source collation and qualified Christian theology, church-community, Islamic tafsir, historical, educational and editorial review pending; publication not started.
 
 ---
 
@@ -1470,7 +1472,7 @@ The following remain open. None of them is settled by the existence of this plan
 | The academic comparative-religion references are not yet assembled. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 | No pathway edition is currently mapped to this course in its architecture. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Chapters 01–04 each have an initial seven-file working package (learner manuscript, instructor key, preliminary source register, two SVGs, chapter README and pending-work checklist); Chapters 05–14 remain outline-only. Four learner manuscripts, four instructor keys, four preliminary source registers and eight SVG working visuals are committed; approved manuscripts: 0/14. This is an initial editorial draft, not scholarly approval or publication clearance. Source collation, qualified comparative-religion and Islamic scholarly review, education, safeguarding, Urdu/Arabic, accessibility, editorial and publication gates remain open.
+Current production state of this course: Chapters 01–05 each have an initial seven-file working package (learner manuscript, instructor key, preliminary source register, two SVGs, chapter README and pending-work checklist); Chapters 06–14 remain outline-only. Five learner manuscripts, five instructor keys, five preliminary source registers and ten SVG working visuals are committed; approved manuscripts: 0/14. This is an initial editorial draft, not scholarly approval or publication clearance. Source collation, qualified comparative-religion and Islamic scholarly review, education, safeguarding, Urdu/Arabic, accessibility, editorial and publication gates remain open.
 
 ---
 
