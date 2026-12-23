@@ -1,3 +1,34 @@
+## E02 Chapter 12 — Trade, Travel and Knowledge Networks
+
+Initial expanded seven-file Urdu-first working package committed to `main` on 23 December 2026. All source-register records remain UNVERIFIED; no scholarly approval or publication clearance is implied.
+
+- [ ] Verify the exact printed/critical editions, translations and claim-specific pages/sections for Ibn Khordadbeh, Ibn Rustah, al-Maqdisi, al-Bakri, al-Masudi, Ibn Fadlan, Ibn Jubayr and Ibn Battuta.
+- [ ] Verify the itinerary and source-specific observations in Ibn Jubayr's Rihla; distinguish direct observation, hearsay, devotional commentary and literary convention.
+- [ ] Verify Ibn Battuta's route chronology, the period and circumstances of return, and the role of Ibn Juzayy in compiling the Rihla; note variants between editions and translations.
+- [ ] For Cairo Geniza material, record the exact shelfmark/document ID, original image, language, transcription, translator, edition and claim-specific locator. The archive's surviving Jewish merchant records must not be treated as a complete record of all merchants.
+- [ ] Verify individual examples of ijazah, samāʿ and qirāʾah using exact manuscripts, shelfmarks, folios, dates, hands and provenance. Record what the permission did and did not authorise.
+- [ ] Verify the historical meaning and practice of isnād by discipline and period. Do not equate a historical ijazah with a modern university degree or automatic evidence of expertise.
+- [ ] Select and inspect dated waqf deeds, library catalogues, manuscript colophons, ownership marks and marginalia; record access terms and the intended beneficiaries of each institution.
+- [ ] Verify the roles of warrāqūn, scribes, binders, booksellers and patrons using dated evidence; avoid treating all cities and centuries alike.
+- [ ] Verify the seasonal monsoon explanation with maritime-history specialists and period-specific route evidence; avoid presenting a single rigid wind calendar.
+- [ ] Verify Silk Road corridors by time and region; do not depict them as one permanent road or imply a single merchant carried goods end-to-end.
+- [ ] Confirm route and port-specific evidence for the Persian Gulf, Red Sea, East Africa, Gujarat, Malabar, Sri Lanka, Bengal and Southeast Asia; record changes over time.
+- [ ] Verify trans-Saharan routes, market towns, gold/salt exchange and local African political economies with written and archaeological sources. Treat Arabic textual coverage and archaeological sampling as partial.
+- [ ] Review the material history of Hajj routes. For Darb Zubaydah, verify water facilities, caravanserais, building phases, repairs, inscriptions and patronage; the UNESCO Tentative List nomination is not a final World Heritage inscription.
+- [ ] Review trade's human costs and unequal participation, including enslavement, coercion, taxation, debt, gender/class differences and unequal access. Preserve human dignity and historical specificity.
+- [ ] Verify claims about women's participation in scholarly networks from named biographical and manuscript evidence; do not make general claims without reviewed examples.
+- [ ] Commission specialist review from historians of the Indian Ocean, Central Asia, trans-Saharan Africa, Hajj routes/archaeology, manuscripts/ijazah and relevant regional communities.
+- [ ] Complete Urdu language and Arabic transliteration proofreading; review right-to-left text and table rendering.
+- [ ] Check the instructor answer key against all 30 questions and six learning activities; confirm acceptable alternative answers and scoring guidance.
+- [ ] Validate the two SVGs in a browser, inspect mobile/desktop scale and print output, check grayscale contrast and test assistive naming/reading order with a screen reader.
+- [ ] Produce learner and instructor DOCX/PDF editions using the approved pipeline; inspect every rendered page and compare PDF output to DOCX source.
+- [ ] Integrate the chapter into the website/CMS only after editorial and content approval; run route, content, accessibility and responsive tests after integration.
+- [ ] Complete all required publication gates with named human reviewers, dated decisions and recorded scope. No AI agent may self-approve.
+
+**E02 baseline after Chapter 12:** 12/15 learner manuscripts, 12/15 instructor keys, 12/15 preliminary source registers, 24 SVG working visuals and 0 approved manuscripts. Volume I: 3/3; Volume II: 6/6; Volume III: 3/6. Chapters 13–15 remain outline-only. No DOCX/PDF or website integration was produced for Chapter 12. **Next:** E02 Chapter 13 — *Education and Religious Scholarship*.
+
+---
+
 ## D08 — Chapter 14 pending verification and review — 23 December 2026
 
 - [ ] Select and record the controlling printed Mushaf, Urdu translation, publisher, edition and printing; obtain qualified South Asian Ahl-e-Sunnat/Hanafi review of all Qur'anic locators and any additional passages selected.
