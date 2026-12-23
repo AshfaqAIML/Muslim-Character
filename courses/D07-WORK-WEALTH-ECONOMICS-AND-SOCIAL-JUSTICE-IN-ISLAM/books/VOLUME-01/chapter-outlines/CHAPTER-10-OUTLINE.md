@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 10
 - **Target Learner:** 15–25; adult edition
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first seven-file working package committed 23 December 2026; review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-first seven-file working package committed on 23 December 2026; review pending.** This is an editorial working draft, not a fatwa, legal opinion, business certification or approved teaching material. Digital Qur'an, Hadith and Indian legal locators have been checked preliminarily; selected printed-source collation, qualified Hanafi commercial jurisprudence review, current legal review and all other publication gates remain open.
 
 ## Chapter Purpose
 
@@ -89,8 +89,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial Urdu-first working draft committed; review pending
+- Source collation: Preliminary source register committed; printed-source verification open
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
@@ -98,7 +98,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Editorial Notes
 
-- Islamic economics and finance (specialist scholarly review required)
+- Islamic economics and finance; qualified Hanafi/Ahl-e-Sunnat review of sales, defects, najsh, ihtikar and market conduct; India/J&K consumer-law review required.
+- Working chapter boundaries: Chapter 04 owns general trade and contract formation; Chapter 05 owns the deeper riba framework; Chapter 09 owns inheritance and family estate; Chapter 11 owns employment relations; Chapter 12 owns modern banking and financial products. This chapter focuses on market conduct, consumer information/safety/redress, advertising and market ihsan. Modern statutory consumer rights must not be presented as direct Qur'anic terminology.
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
