@@ -1,3 +1,26 @@
+## D08 — Chapter 13 pending verification and review — 23 December 2026
+
+- [ ] Select and record the controlling printed Mushaf, Urdu translation, publisher, edition and printing; obtain qualified South Asian Ahl-e-Sunnat/Hanafi review of 3:64; 5:2–8; 2:256; 49:13 and 60:8, including context and tafsir.
+- [ ] Verify the meaning and use of بِرّ and تقویٰ in the selected tafsir; confirm that 3:64 is not framed as theological sameness.
+- [ ] Decide whether any Hadith is necessary. If included, verify exact Arabic wording, narrator, collection, book/chapter, edition-specific number, grading and commentary with a qualified Hadith reviewer.
+- [ ] Obtain Islamic history/sira and academic historiography review of Hilf al-Fudul; collate the primary reports separately and review Ella Landau-Tasseron's modern study without treating it as an original source.
+- [ ] Verify the full UNHCR FBO Guidance Note, UNEP Faith for Earth material, UN General Assembly A/RES/80/259, and the authoritative humanitarian Code of Conduct; distinguish aims from demonstrated local outcomes.
+- [ ] Obtain comparative-religion and diverse local community review of cooperation, religious identity and theological boundaries.
+- [ ] Have an experienced humanitarian practitioner review the needs-based, impartial, non-discriminatory, no-coercion, safeguarding and accountability principles.
+- [ ] Review the family/child section for local safeguarding expectations; keep family-law and detailed Hanafi fiqh rulings outside this chapter.
+- [ ] Verify any proposed service project before asking learners to join: institutional identity, permissions, safety, funding, supervision, data protection and complaint mechanism.
+- [ ] Complete educational review of 16–25 suitability, objectives, practical task, class simulations and assessments.
+- [ ] Proofread Urdu, transliteration and English glosses; complete Urdu/Arabic RTL layout review.
+- [ ] Complete SVG accessibility (contrast, reading order, scalable type and screen-reader names); render both visuals in browser and print and inspect desktop/mobile formats.
+- [ ] Produce DOCX/PDF with the approved pipeline and inspect every page, if required by production policy.
+- [ ] Integrate into live website/CMS and test navigation, responsive behaviour, RTL display and accessibility.
+- [ ] Run actual repository/project tests and record evidence; none are claimed in this package.
+- [ ] Resolve curriculum-owner decisions D-03 and D-04, assign qualified reviewers and complete all approval gates before publication.
+
+**Current D08 status:** Chapters 01–13 have initial seven-file working packages; 13/14 learner manuscripts, 13/14 instructor keys, 13/14 preliminary source registers, 26 SVG working assets and 0 approved manuscripts. Chapter 14 is next and remains outline-only. No DOCX/PDF has been generated for Chapter 13.
+
+---
+
 ## D08 — Chapter 12 pending verification and review — 23 December 2026
 
 - [ ] Select and record the controlling printed Mushaf, Urdu translation, publisher, edition and printing; obtain qualified South Asian Ahl-e-Sunnat/Hanafi review of the listed Qur'anic locators and their tafsir context.
