@@ -1,3 +1,15 @@
+## 23 December 2026 — D08 Chapter 12 initial Urdu-first package
+
+- Added **Dialogue, Debate and Respectful Disagreement (مکالمہ، مباحثہ اور اختلاف کے مہذب آداب)** as an Urdu-first learner manuscript, separate instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals: **Dialogue Etiquette Card** and **Panel Preparation Sheet**.
+- Followed the controlling Chapter 12 outline: dialogue disciplines (listening first, accurate summary, steelmanning, honest difference and respectful closure); practical skills (mosque/church/temple visit etiquette, panel manners and open questions); and hot-button moments (careful Israel–Palestine conversation, graceful response to a door-to-door religious invitation, and mixed-faith family tensions).
+- The manuscript distinguishes understanding from agreement, includes host-led visit protocols, consent, source checking, fair representation and safe exits. It separates Jewish identity, Israeli citizens/state/government, Palestinian people and political/armed organisations; rejects collective blame and dehumanisation; and avoids compelled personal disclosure. Doorstep material preserves the right to decline. Family content is communication and safeguarding guidance, not family-law or fiqh rulings.
+- No Qur'anic Arabic or translated verse, Hadith wording/number/grading or unverified classical quotation is reproduced. All source leads remain **UNVERIFIED**. The source register identifies course-level Qur'anic locators and contemporary research leads from UNESCO, Harvard Pluralism Project, Inter Faith Network for the UK, Church of Ireland, Essential Partners, the Jerusalem Declaration on Antisemitism and ADL.
+- Updated the Chapter 12 outline status, Volume I chapter index, D08 README and architecture, book specification, consolidated outline, central courses directory, master architecture, architecture tracker, course-status dashboard, central pending-work ledger and changelog.
+- D08 first-draft progress: **12/14 learner manuscripts, 12/14 instructor keys, 12/14 preliminary source registers and 24 SVG working visuals**. Approved manuscripts: **0/14**. Chapters 13–14 remain outline-only. Next: Chapter 13 — *Interfaith Cooperation and Shared Human Concerns*.
+- Qualified South Asian Ahl-e-Sunnat/Hanafi tafsir and ethics, Hadith (if any narrations are later added), comparative-religion and local community, Israel–Palestine dialogue, family/safeguarding, educational, Urdu/RTL, SVG browser/print/accessibility, website integration, actual project tests and publication gates remain OPEN. No DOCX/PDF generated. This is an initial editorial draft, not scholarly, legal or publication approval.
+
+---
+
 ## 23 December 2026 — D08 Chapter 11 initial Urdu-first package
 
 - Added **Religious Freedom and Human Dignity (مذہبی آزادی اور انسانی وقار)** as an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals: **Freedom Foundations Card** and **Position Paper Guide**.
