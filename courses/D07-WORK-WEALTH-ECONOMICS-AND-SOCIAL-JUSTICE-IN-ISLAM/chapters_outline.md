@@ -303,7 +303,7 @@ Why it belongs here: the chapter carries its part's purpose — establish the di
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
-- Cross-references to preserve: none recorded in this course's architecture.
+- Chapter sequence boundaries: Chapter 04 covers general trade/contract ethics; Chapter 06 covers debt, repayment and debtor rights in depth; Chapter 12 covers modern banking and financial products in depth. This chapter introduces riba principles and contract-first product screening without duplicating those later topics.
 - Current production state: learner manuscript, instructor answer key, preliminary source register, two SVG visuals, package README and pending-work checklist committed; all human review gates remain open.
 
 ---
@@ -551,7 +551,7 @@ Why it belongs here: the chapter carries its part's purpose — zakat, sadaqah, 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals committed: Riba Categories Card and Modern Finance Reality-check (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals committed: Riba Categories Card and Modern Finance Reality-check.
 - Cross-references to preserve: none recorded in this course's architecture.
 - Current production state: initial Urdu-first manuscript, separate instructor key, preliminary source register, two SVGs, README and pending-work checklist committed; printed-source verification and all qualified human review/publication gates remain open.
 
