@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 15–25; adult edition
 - **Prerequisites:** A03 and B01
 - **Primary discipline:** Islamic commercial ethics and social responsibility
-- **Course status:** Chapters 01–06 initial Urdu-first seven-file working packages committed; Chapters 07–14 outline-only; no manuscript approved
+- **Course status:** Chapters 01–07 initial Urdu-first seven-file working packages committed; Chapters 08–14 outline-only; no manuscript approved
 
 ## Course Description
 
