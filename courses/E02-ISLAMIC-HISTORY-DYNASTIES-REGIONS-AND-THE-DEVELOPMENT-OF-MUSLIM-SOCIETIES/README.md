@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E02
 
-This is the E02 course and manuscript workspace. Chapters 01–13 — *The Umayyad Period*, *The Abbasid Revolution*, *Abbasid Baghdad and Intellectual Institutions*, *The Development of Regional Muslim Dynasties*, *Muslim Spain and Al-Andalus*, *North African Muslim Societies*, *The Fatimid and Ayyubid Periods*, *The Mamluk World*, *The Seljuks and Other Regional Powers*, *The Ottoman State and Its Institutions*, *The Safavid and Mughal Periods*, *Trade, Travel and Knowledge Networks* and *Education and Religious Scholarship* — now have initial expanded seven-file Urdu-first working packages committed. Chapters 14–15 remain at outline stage. No chapter has been approved or released as final teaching material.
+This is the E02 course and manuscript workspace. Chapters 01–14 — *The Umayyad Period*, *The Abbasid Revolution*, *Abbasid Baghdad and Intellectual Institutions*, *The Development of Regional Muslim Dynasties*, *Muslim Spain and Al-Andalus*, *North African Muslim Societies*, *The Fatimid and Ayyubid Periods*, *The Mamluk World*, *The Seljuks and Other Regional Powers*, *The Ottoman State and Its Institutions*, *The Safavid and Mughal Periods*, *Trade, Travel and Knowledge Networks* and *Education and Religious Scholarship* — now have initial expanded seven-file Urdu-first working packages committed. Chapter 15 remains at outline stage. No chapter has been approved or released as final teaching material.
 
 ## Documents
 
