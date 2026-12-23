@@ -3169,11 +3169,11 @@ No party or candidate is endorsed. No Qur'anic Arabic, translated verse, Hadith 
 
 **Chapter 02 — The Prophetic Mission and the First Muslims — نبوی مشن اور اولین مسلمان** now also has an initial seven-file Urdu-first working package committed on `main`, with its learner manuscript, instructor key, preliminary source register, README, pending-work checklist and two original SVG visuals. It cross-references A07's first-revelation chapter and focuses on community formation, varied social positions, early learning methods and invitation.
 
-**E01 progress after Chapter 03:** 3/14 learner manuscripts; 3/14 instructor keys; 3/14 preliminary source registers; 6 original SVG working visuals; **0 approved manuscripts**. Volume I has 3/7 initial packages; Chapters 04–07 remain outline-only and all seven Volume II chapter manuscripts remain outline-only.
+**E01 progress after Chapter 04:** 4/14 learner manuscripts; 4/14 instructor keys; 4/14 preliminary source registers; 8 original SVG working visuals; **0 approved manuscripts**. Volume I has 4/7 initial packages; Chapters 05–07 remain outline-only and all seven Volume II chapter manuscripts remain outline-only.
 
 All references remain UNVERIFIED. Full source and edition collation, early Islamic history and sira specialist review, Hadith/Qur'an review, women's history, Urdu/Arabic proofreading, educational and safeguarding review, SVG rendering/accessibility, production and publication gates remain OPEN. D-03 volume placement and D-04 parts grouping remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
 
-**Next E01 chapter:** Chapter 04 — *The Hijrah and the Madinah Community*.
+**Next E01 chapter:** Chapter 05 — *The Constitution and Social Organisation of Madinah*.
 
 
 ## E01 — Chapter 03 initial working package — 23 December 2026
@@ -3187,3 +3187,16 @@ The manuscript does not present the boycott as an unquestioned, fully documented
 All sources remain UNVERIFIED. Printed-source collation, Seerah/Hadith/Qur'an/tafsir review, early Islamic history and Aksumite specialist review, Qur'anic literary/chronological review, Urdu/Arabic proofreading, education and safeguarding review, SVG rendering/accessibility, production and publication gates remain OPEN. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
 
 **Next E01 chapter:** Chapter 04 — *The Hijrah and the Madinah Community*.
+
+
+## E01 — Chapter 04 initial working package — 23 December 2026
+
+**The Hijrah and the Madinah Community — ہجرتِ مدینہ اور نئی اسلامی جماعت کی تشکیل** now has an initial seven-file Urdu-first working package committed on `main`: learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals. The manuscript follows the controlling outline and covers Aqabah/Hijrah transition (cross-referenced to A07), Quba and Madinah arrival, the mosque as community centre, the transmitted Sahifah/Kitab, market ethics, Muhajirun-Ansar economic integration and state-building lessons.
+
+Source distinctions are explicit: Bukhari 3905 includes an earlier Abu Bakr/Abyssinia episode as well as the later Madinah Hijrah; Bukhari 3932 is used for the Banu Amr ibn Awf stay and the later mosque construction in Madinah, not as a complete Quba mosque account; Bukhari 3780 supports the brotherhood and Qaynuqa' market story, not a claim that the Prophet founded that market. The Sahifah is presented as a transmitted text with disputed unity, stages, wording and signatory identities. No exact treaty clause or market charter is quoted.
+
+**E01 progress:** 4/14 learner manuscripts; 4/14 instructor keys; 4/14 preliminary source registers; 8 original SVG working visuals; **0 approved manuscripts**. Volume I has 4/7 initial packages; Chapters 05–07 remain outline-only and all seven Volume II chapter manuscripts remain outline-only.
+
+All source entries remain UNVERIFIED. Printed-source collation, Seerah/Hadith/Qur'an/tafsir review, Sahifah philology, Madinah market and social history, qualified Sunni Hanafi/Ahl-e-Sunnat review, Urdu/Arabic proofreading, educational and safeguarding review, SVG rendering/accessibility, production and publication gates remain OPEN. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
+
+**Next E01 chapter:** Chapter 05 — *The Constitution and Social Organisation of Madinah*.
