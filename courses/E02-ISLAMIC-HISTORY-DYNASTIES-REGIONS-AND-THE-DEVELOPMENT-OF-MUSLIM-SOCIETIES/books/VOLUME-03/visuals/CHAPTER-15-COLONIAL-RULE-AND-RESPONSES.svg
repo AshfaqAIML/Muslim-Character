@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">Colonial rule and local responses</title>
+<desc id="desc">A conceptual matrix comparing forms of external imperial control with varied local responses. It is an analytical guide, not a map or exhaustive list of regions.</desc>
+<rect width="1200" height="820" fill="#fbfaf7"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#172554">Colonial rule and local responses</text>
+<text x="600" y="88" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#475569">Conceptual framework · forms overlap and vary by time and place</text>
+<rect x="70" y="135" width="500" height="560" rx="18" fill="#eef2ff" stroke="#64748b" stroke-width="2"/>
+<rect x="630" y="135" width="500" height="560" rx="18" fill="#ecfdf5" stroke="#64748b" stroke-width="2"/>
+<text x="320" y="180" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#1e3a8a">External control</text>
+<text x="880" y="180" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#065f46">Local responses</text>
+<g font-family="Arial,sans-serif" fill="#1e293b">
+<rect x="105" y="215" width="430" height="78" rx="12" fill="#fff" stroke="#94a3b8"/><text x="125" y="246" font-size="20" font-weight="700">Direct colonial rule</text><text x="125" y="273" font-size="16">External administration and military authority</text>
+<rect x="105" y="310" width="430" height="78" rx="12" fill="#fff" stroke="#94a3b8"/><text x="125" y="341" font-size="20" font-weight="700">Company rule</text><text x="125" y="368" font-size="16">Commercial organisation with fiscal/political power</text>
+<rect x="105" y="405" width="430" height="78" rx="12" fill="#fff" stroke="#94a3b8"/><text x="125" y="436" font-size="20" font-weight="700">Protectorate / indirect rule</text><text x="125" y="463" font-size="16">Local ruler retained under unequal constraints</text>
+<rect x="105" y="500" width="430" height="78" rx="12" fill="#fff" stroke="#94a3b8"/><text x="125" y="531" font-size="20" font-weight="700">Settler colonialism</text><text x="125" y="558" font-size="16">Land, settlement and political exclusion</text>
+<rect x="105" y="595" width="430" height="70" rx="12" fill="#fff" stroke="#94a3b8"/><text x="125" y="625" font-size="20" font-weight="700">Financial / commercial dominance</text><text x="125" y="650" font-size="16">Debt, trade and resource control</text>
+<rect x="665" y="215" width="430" height="78" rx="12" fill="#fff" stroke="#94a3b8"/><text x="685" y="246" font-size="20" font-weight="700">Armed resistance</text><text x="685" y="273" font-size="16">Military struggle; risks and civilian costs</text>
+<rect x="665" y="310" width="430" height="78" rx="12" fill="#fff" stroke="#94a3b8"/><text x="685" y="341" font-size="20" font-weight="700">Diplomacy and legal action</text><text x="685" y="368" font-size="16">Negotiation, petitions and treaty strategy</text>
+<rect x="665" y="405" width="430" height="78" rx="12" fill="#fff" stroke="#94a3b8"/><text x="685" y="436" font-size="20" font-weight="700">Reform and education</text><text x="685" y="463" font-size="16">Institutions, scholarship, print and curricula</text>
+<rect x="665" y="500" width="430" height="78" rx="12" fill="#fff" stroke="#94a3b8"/><text x="685" y="531" font-size="20" font-weight="700">Accommodation / cooperation</text><text x="685" y="558" font-size="16">Negotiated survival under unequal power</text>
+<rect x="665" y="595" width="430" height="70" rx="12" fill="#fff" stroke="#94a3b8"/><text x="685" y="625" font-size="20" font-weight="700">Cultural and social adaptation</text><text x="685" y="650" font-size="16">Language, associations and local institutions</text>
+</g>
+<path d="M575 415 L625 415" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+<path d="M610 400 L625 415 L610 430" fill="none" stroke="#475569" stroke-width="4"/>
+<text x="600" y="735" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#243447">Historical caution</text>
+<text x="600" y="765" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#334155">Responses can overlap; choices were shaped by unequal power and local circumstances.</text>
+</svg>
