@@ -1,3 +1,16 @@
+## 23 December 2026 — D08 Chapter 03 initial Urdu-first package
+
+- Added the Urdu-first learner manuscript **Islam: Central Beliefs and Practices (اسلام: بنیادی عقائد اور اعمال)** following the controlling Chapter 03 outline.
+- Added a separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG visuals: **Five Comparison Axes** and **Islam Reference Sheet**.
+- The manuscript covers Tawheed, Risalah and Akhirah as three teaching anchors while distinguishing them from the common Sunni six-article summary; the Five Pillars; Shariah, fiqh and usul al-fiqh; fitrah; the unity of the prophetic message; and the Islamic doctrine of finality of prophethood.
+- Established consistent comparison axes for God/ultimate reality, revelation and authority, human condition, salvation/final destiny and community. The manuscript flags that English categories do not map identically onto every tradition.
+- No Arabic Qur'anic wording, verbatim Urdu translation, Hadith wording or Hadith numbering is reproduced. Qur'anic passages and classical works remain research locators. Cambridge University Press, Oxford Bibliographies and an institutional introduction are listed as unverified supplementary leads; no source has been marked VERIFIED.
+- Updated the Chapter 03 outline status, Volume I chapter index, D08 README and course architecture, Volume I specification, consolidated outline, central courses directory, master architecture, architecture tracker, course-status dashboard, central pending-work ledger and changelog.
+- D08 first-draft progress: **3/14 learner manuscripts, 3/14 instructor keys, 3/14 preliminary source registers and 6 original SVG working visuals**. Approved manuscripts: **0/14**. Chapters 04–14 remain outline-only.
+- D-03 (one-volume allocation) and D-04 (three-part grouping) remain curriculum-owner decisions. Qualified South Asian Ahl-e-Sunnat/Hanafi creed, Qur'an/tafsir and fiqh review; comparative-religion specialist review; educational, Urdu editorial, safeguarding, SVG/RTL/accessibility, platform integration and publication gates remain OPEN. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D08 Chapter 02 initial Urdu-first package
 
 - Added the Urdu-first learner manuscript **Approaching Other Faiths Responsibly (دوسرے مذاہب کے ساتھ ذمہ دارانہ رویہ)**, following the controlling Chapter 02 outline and its three required topic areas.
