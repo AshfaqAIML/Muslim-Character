@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 820" role="img" aria-labelledby="title desc">
+  <title id="title">The balanced way: love Ahl al-Bayt and honour the Sahabah</title>
+  <desc id="desc">A non-depictive conceptual framework showing that love of the Prophet's family and respect for the Companions are complementary duties. It distinguishes respect from infallibility, historical study from insult, and source criticism from sectarian weaponisation.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.head{font:700 31px sans-serif;fill:#202b35}.sub{font:16px sans-serif;fill:#526170}
+      .card{fill:#fff;stroke:#93a5ad;stroke-width:2}.title{font:700 20px sans-serif;fill:#234653}
+      .body{font:15px sans-serif;fill:#3d4c57}.foot{font:13px sans-serif;fill:#68767d}
+      .line{stroke:#82939a;stroke-width:3;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect class="bg" width="1240" height="820" rx="20"/>
+  <text class="head" x="60" y="65">اہلِ سنت کا معتدل منہج</text>
+  <text class="sub" x="60" y="98">Two complementary duties · one disciplined method of speaking</text>
+
+  <rect class="card" x="75" y="155" width="470" height="235" rx="18"/>
+  <text class="title" x="110" y="202">اہلِ بیت سے محبت</text>
+  <text class="body" x="110" y="247">حقوق اور نسب کا احترام</text>
+  <text class="body" x="110" y="278">فضائل اور علمی خدمات کا اعتراف</text>
+  <text class="body" x="110" y="309">ازواجِ مطہرات اور اہلِ کساء کا ادب</text>
+  <text class="foot" x="110" y="356">Qur'an 33:6, 33:33 · Muslim 2424/2408</text>
+
+  <rect class="card" x="695" y="155" width="470" height="235" rx="18"/>
+  <text class="title" x="730" y="202">صحابۂ کرام کا احترام</text>
+  <text class="body" x="730" y="247">ایمان، ہجرت اور نصرت کا اعتراف</text>
+  <text class="body" x="730" y="278">علم، روایت اور اجتماعی خدمات</text>
+  <text class="body" x="730" y="309">طعن، سبّ اور تکفیر سے اجتناب</text>
+  <text class="foot" x="730" y="356">Qur'an 9:100, 48:18 · Bukhari 3673</text>
+
+  <line class="line" x1="310" y1="390" x2="310" y2="440"/>
+  <line class="line" x1="930" y1="390" x2="930" y2="440"/>
+  <line class="line" x1="310" y1="440" x2="930" y2="440"/>
+  <line class="line" x1="620" y1="440" x2="620" y2="480"/>
+
+  <rect class="card" x="250" y="480" width="740" height="135" rx="18"/>
+  <text class="title" x="292" y="527">ایک ہی علمی و اخلاقی طریقہ</text>
+  <text class="body" x="292" y="562">محبت + عدل + ماخذی تحقیق + ادب</text>
+  <text class="foot" x="292" y="592">Aqidah al-Tahawiyyah · Hadith context · reliable historical scholarship</text>
+
+  <rect x="85" y="660" width="1070" height="100" rx="16" fill="#eef1f1" stroke="#aab5b9" stroke-width="1.5"/>
+  <text class="title" x="120" y="700">فرق برقرار رکھیں</text>
+  <text class="body" x="120" y="733">عدالت ≠ عصمت · تحقیق ≠ بے ادبی · اختلاف ≠ تکفیر · محبت ≠ غلو</text>
+  <text class="foot" x="85" y="795">Non-depictive teaching framework · no person or community is targeted</text>
+</svg>
