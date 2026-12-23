@@ -4,7 +4,7 @@ Initial Urdu-first seven-file working package committed on 23 December 2026. All
 
 - [ ] Verify Al-Baqarah 2:188, Al-Nisa 4:29, Al-Isra 17:35, Al-Mutaffifin 83:1–3 and Al-Shu'ara 26:181–183 against the selected Mushaf, Kanz-ul-Iman translation and recognised Ahl-e-Sunnat tafsir.
 - [ ] Collate Sahih Muslim 102, Sahih al-Bukhari 2079 and 2076, Sahih Muslim 1516 and 1605b against selected printed editions; record narrator, book/chapter, numbering, Arabic wording, Urdu translation and commentary.
-- [ ] Obtain qualified Barelvi Hanafi/Ahl-e-Sunnat review of seller disclosure, defects, options, najsh, ihtikar, price conduct, market oversight and dispute settlement.
+- [ ] Obtain qualified Barelvi Hanafi/Ahl-e-Sunnat review of seller disclosure, defects, options, najsh, ihtikar, cornering/collusion, price conduct, market oversight and dispute settlement.
 - [ ] Review the Prophetic market-inspection episode and the history of later hisbah institutions; do not present all historical forms as identical.
 - [ ] Obtain India/J&K legal review of Consumer Protection Act 2019, S.O. 3912(E), current e-commerce rules/amendments, CCPA advertising and dark-pattern guidelines and local Consumer Commission procedure.
 - [ ] Reconfirm J&K applicability chronology, current adaptation orders, applicable rules, limitation periods, filing requirements and any e-Jagriti changes before giving procedural instructions.
