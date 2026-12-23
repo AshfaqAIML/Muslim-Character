@@ -1,3 +1,16 @@
+## 23 December 2026 — D07 Chapter 14 initial Urdu-first package and first-draft sequence completion
+
+- Added the Urdu-first learner manuscript for **Poverty, Inequality and Social Justice (غربت، معاشی نابرابری اور سماجی انصاف)**, preserving the controlling Chapter 14 outline and all three required topic areas.
+- Added a separate instructor answer key, preliminary source register, package README, pending-work checklist and two original Urdu-first SVG visuals: **Poverty Causes Map** and **Anti-Poverty Toolkit Diagram**.
+- Covered absolute, relative and multidimensional poverty; structural, disaster-related, health and household causes; human dignity and privacy; zakat, sadaqah, waqf, qard hasan, historic bayt al-mal and modern social protection; empowerment without coercion; personal generosity planning; community institutions; and respectful advocacy.
+- Included the specified practical application: volunteer with an anti-poverty organisation or study its model. The learner activity does not ask for beneficiary identities, photographs, medical information, debts or family finances.
+- Registered Qur'anic locators including 9:60, 2:273, 17:26–27, 59:7, 2:177 and 90:12–16; Sahih al-Bukhari 1479 and 1469 with contextual cautions; classical Hanafi research leads; World Bank/UNDP/ILO research portals; and official India NSAP/NFSA sources. No exact Qur'anic or Hadith wording is reproduced. Historical bayt al-mal is not equated with a single modern government agency; public programmes are not presented as religious rulings.
+- Updated the Chapter 14 outline, Volume I package index, D07 course README and architecture, book specification, consolidated outline, central courses index, master architecture, course-status ledger, architecture tracker, central pending-work ledger and changelog.
+- D07 initial-draft progress: **14/14 learner manuscripts, 14/14 instructor keys, 14/14 preliminary source registers and 28 original SVG working visuals**. The initial first-draft chapter sequence is complete. Approved manuscripts: **0/14**.
+- Qualified Barelvi Hanafi/Ahl-e-Sunnat fiqh, Qur'an/tafsir, Hadith and classical-source review; Islamic social-finance, poverty measurement and social-policy review; India/J&K legal and scheme verification; education, safeguarding, Urdu, accessibility/rendering, editorial and publication gates remain OPEN. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D07 Chapter 13 initial Urdu-first package
 
 - Added the Urdu-first learner manuscript for **Entrepreneurship and Economic Contribution (کاروبار، کاروباری جدت اور امت کی معاشی ترقی)**, preserving the controlling Chapter 13 outline and all three required topic areas.
