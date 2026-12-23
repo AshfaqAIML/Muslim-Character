@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 850" role="img" aria-labelledby="title desc">
+ <title id="title">Umayyad balance sheet template</title>
+ <desc id="desc">A non-depictive student worksheet with three analysis columns: achievements, failures and long-term legacy. Each column asks students to record evidence, source type, limitations and confidence rather than write a one-sided verdict.</desc>
+ <defs><style>
+ .bg{fill:#fbfaf7}.h{font:700 31px sans-serif;fill:#1f2d36}.s{font:16px sans-serif;fill:#52616b}
+ .c{fill:#fff;stroke:#8fa2a8;stroke-width:2}.t{font:700 21px sans-serif;fill:#234653}
+ .b{font:15px sans-serif;fill:#3d4c57}.f{font:13px sans-serif;fill:#65747b}
+ .line{stroke:#b7c0c3;stroke-width:1.5}
+ </style></defs>
+ <rect class="bg" width="1320" height="850" rx="20"/>
+ <text class="h" x="60" y="64">اموی توازن نامہ — تاریخی جائزے کا ورک شیٹ</text>
+ <text class="s" x="60" y="98">Do not write a verdict first. Compare claims with evidence and state the limits.</text>
+
+ <rect class="c" x="55" y="145" width="390" height="525" rx="16"/>
+ <text class="t" x="88" y="190">کامیابیاں</text>
+ <text class="b" x="88" y="230">مثلاً انتظام، سکّہ، تعمیر، وسعت</text>
+ <line class="line" x1="88" y1="275" x2="410" y2="275"/>
+ <text class="b" x="88" y="310">دعویٰ:</text>
+ <line class="line" x1="88" y1="355" x2="410" y2="355"/>
+ <text class="b" x="88" y="390">ماخذ / نوعیت:</text>
+ <line class="line" x1="88" y1="435" x2="410" y2="435"/>
+ <text class="b" x="88" y="470">ثبوت کیا دکھاتا ہے؟</text>
+ <line class="line" x1="88" y1="515" x2="410" y2="515"/>
+ <text class="b" x="88" y="550">حدود / غیر یقینی:</text>
+ <line class="line" x1="88" y1="595" x2="410" y2="595"/>
+ <text class="f" x="88" y="640">Evidence before praise</text>
+
+ <rect class="c" x="465" y="145" width="390" height="525" rx="16"/>
+ <text class="t" x="498" y="190">ناکامیاں / تنقید</text>
+ <text class="b" x="498" y="230">مثلاً جبر، جانشینی، ناہمواری</text>
+ <line class="line" x1="498" y1="275" x2="820" y2="275"/>
+ <text class="b" x="498" y="310">دعویٰ:</text>
+ <line class="line" x1="498" y1="355" x2="820" y2="355"/>
+ <text class="b" x="498" y="390">ماخذ / نوعیت:</text>
+ <line class="line" x1="498" y1="435" x2="820" y2="435"/>
+ <text class="b" x="498" y="470">ثبوت کیا دکھاتا ہے؟</text>
+ <line class="line" x1="498" y1="515" x2="820" y2="515"/>
+ <text class="b" x="498" y="550">حدود / غیر یقینی:</text>
+ <line class="line" x1="498" y1="595" x2="820" y2="595"/>
+ <text class="f" x="498" y="640">Evidence before blame</text>
+
+ <rect class="c" x="875" y="145" width="390" height="525" rx="16"/>
+ <text class="t" x="908" y="190">طویل مدتی ورثہ</text>
+ <text class="b" x="908" y="230">مثلاً عربی، شہری مراکز، فنِ تعمیر</text>
+ <line class="line" x1="908" y1="275" x2="1230" y2="275"/>
+ <text class="b" x="908" y="310">دعویٰ:</text>
+ <line class="line" x1="908" y1="355" x2="1230" y2="355"/>
+ <text class="b" x="908" y="390">ماخذ / نوعیت:</text>
+ <line class="line" x1="908" y1="435" x2="1230" y2="435"/>
+ <text class="b" x="908" y="470">ثبوت کیا دکھاتا ہے؟</text>
+ <line class="line" x1="908" y1="515" x2="1230" y2="515"/>
+ <text class="b" x="908" y="550">حدود / غیر یقینی:</text>
+ <line class="line" x1="908" y1="595" x2="1230" y2="595"/>
+ <text class="f" x="908" y="640">Evidence before legacy claims</text>
+
+ <rect x="80" y="710" width="1160" height="90" rx="15" fill="#eef1f1" stroke="#aab5b9"/>
+ <text class="t" x="115" y="750">حتمی نتیجہ</text>
+ <text class="b" x="115" y="782">کون سے دعوے مضبوط ہیں؟ کون سے متنازع؟ کیا ابھی غیر متعین ہے؟</text>
+ <text class="f" x="80" y="828">A balanced historical assessment is not a 50/50 verdict; it is a conclusion proportional to evidence.</text>
+</svg>
