@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+<title id="title">ربا کی دو معروف فقہی اقسام — Two widely taught categories of riba</title>
+<desc id="desc">A non-depictive Urdu-first educational comparison of riba al-nasi'ah, involving prohibited increase associated with delay in relevant contracts, and riba al-fadl, involving prohibited excess in exchanges of specified ribawi commodities under juristic conditions. A note says the diagram is an introductory map, not a full Hanafi ruling.</desc>
+<rect width="1400" height="900" rx="32" fill="#f4f2ec"/>
+<text x="700" y="78" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="43" fill="#233a35" direction="rtl">ربا کی دو معروف فقہی اقسام</text>
+<text x="700" y="124" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#58645f">An introductory map of two commonly taught categories</text>
+<rect x="70" y="190" width="600" height="480" rx="26" fill="#e9eff8" stroke="#4e6f9f" stroke-width="4"/>
+<rect x="730" y="190" width="600" height="480" rx="26" fill="#f8eadf" stroke="#ad704c" stroke-width="4"/>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle">
+<text x="370" y="258" font-size="38" fill="#263e60" direction="rtl">ربا النسیئہ</text>
+<text x="370" y="300" font-size="22" fill="#52627b">Riba al-Nasi'ah</text>
+<text x="370" y="380" font-size="28" fill="#263e60" direction="rtl">قرض یا متعلقہ تبادلے میں</text>
+<text x="370" y="425" font-size="28" fill="#263e60" direction="rtl">تاخیر کے ساتھ ممنوع اضافہ</text>
+<text x="370" y="495" font-size="20" fill="#52627b">Illustrative loan example:</text>
+<text x="370" y="545" font-size="28" fill="#263e60">Principal → Principal + stipulated excess</text>
+<text x="1030" y="258" font-size="38" fill="#70452e" direction="rtl">ربا الفضل</text>
+<text x="1030" y="300" font-size="22" fill="#80614c">Riba al-Fadl</text>
+<text x="1030" y="380" font-size="28" fill="#70452e" direction="rtl">مخصوص ربوی اجناس کے تبادلے میں</text>
+<text x="1030" y="425" font-size="28" fill="#70452e" direction="rtl">شرائط کے خلاف ممنوع زیادتی</text>
+<text x="1030" y="495" font-size="20" fill="#80614c">Illustrative same-genus exchange:</text>
+<text x="1030" y="545" font-size="28" fill="#70452e">Same ribawi genus → unequal exchange</text>
+</g>
+<rect x="180" y="720" width="1040" height="105" rx="22" fill="#233a35"/>
+<text x="700" y="764" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="27" fill="#ffffff" direction="rtl">یہ ابتدائی تعلیمی نقشہ ہے، مکمل فقہی فتویٰ نہیں</text>
+<text x="700" y="798" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#e7eee9">Contract type, genus, measure, timing and juristic analysis matter.</text>
+<text x="700" y="865" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#58645f">Based on the research leads in the chapter source register; qualified Hanafi review remains open.</text>
+</svg>
