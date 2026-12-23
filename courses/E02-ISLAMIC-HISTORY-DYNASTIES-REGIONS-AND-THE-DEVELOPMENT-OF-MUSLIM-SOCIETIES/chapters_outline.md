@@ -323,9 +323,9 @@ Why it belongs here: the chapter carries its part's purpose — the first dynast
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (both working SVGs committed; structural checks completed, browser/print/accessibility inspection pending).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: expanded learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two SVGs committed; source collation — pending (all entries UNVERIFIED); scholarly review — pending; educational review — pending; editorial and Urdu/Arabic review — pending; publication — not started.
 
 ---
 
@@ -423,7 +423,7 @@ Why it belongs here: the chapter carries its part's purpose — the first dynast
 - Volume assignment: Volume II — Regional Muslim Civilisations (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Regional Muslim Civilisations (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Expanded seven-file working package committed on 23 December 2026; review pending.
 
 **Educational purpose**
 
@@ -1582,7 +1582,7 @@ The following remain open. None of them is settled by the existence of this plan
 | The academic regional histories and classical chronicle editions are not yet selected. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 | No pathway edition is currently mapped to this course in its architecture. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Chapters 01–03 have initial expanded seven-file Urdu-first working packages committed; Chapters 04–15 remain outline-only. Volume I initial drafting pass: 3/3 chapter packages. E02 progress: 3/15 learner manuscripts, 3/15 instructor answer keys, 3/15 preliminary source registers and 6 SVG working visuals; 0 approved manuscripts. All source collation and scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. No part of this course is approved for publication. The next chapter in sequence is Chapter 04 — The Development of Regional Muslim Dynasties (Volume II).
+Current production state of this course: Chapters 01–04 have initial expanded seven-file Urdu-first working packages committed; Chapters 05–15 remain outline-only. Volume I initial drafting pass: 3/3 chapter packages; Volume II: 1/6. E02 progress: 4/15 learner manuscripts, 4/15 instructor answer keys, 4/15 preliminary source registers and 8 SVG working visuals; 0 approved manuscripts. All source collation and scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. No part of this course is approved for publication. The next chapter in sequence is Chapter 05 — Muslim Spain and Al-Andalus (Volume II).
 
 ---
 
