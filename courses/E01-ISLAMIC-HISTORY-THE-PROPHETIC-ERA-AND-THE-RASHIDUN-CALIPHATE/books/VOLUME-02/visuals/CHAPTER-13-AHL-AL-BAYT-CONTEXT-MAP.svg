@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 860" role="img" aria-labelledby="title desc">
+  <title id="title">Contextual meanings of Ahl al-Bayt</title>
+  <desc id="desc">A non-depictive educational diagram comparing three textual contexts: the Prophet's wives in the passage of Surah al-Ahzab, the four family members included with the Prophet in Sahih Muslim 2424, and the lineage groups named by Zayd ibn Arqam in Sahih Muslim 2408 for the legal context of charity. It explains that these categories overlap but are not identical in every context.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.head{font:700 31px sans-serif;fill:#202b35}.sub{font:16px sans-serif;fill:#526170}
+      .card{fill:#fff;stroke:#93a5ad;stroke-width:2}.title{font:700 20px sans-serif;fill:#234653}
+      .body{font:15px sans-serif;fill:#3d4c57}.foot{font:13px sans-serif;fill:#68767d}
+    </style>
+  </defs>
+  <rect class="bg" width="1240" height="860" rx="20"/>
+  <text class="head" x="60" y="65">اہلِ بیت — مختلف نصوص، مختلف سیاق</text>
+  <text class="sub" x="60" y="98">Context map · not a complete family tree or a sectarian boundary chart</text>
+
+  <rect class="card" x="55" y="150" width="355" height="365" rx="17"/>
+  <text class="title" x="85" y="195">قرآنی گھریلو سیاق</text>
+  <text class="body" x="85" y="238">سورۂ احزاب 33:28–34</text>
+  <text class="body" x="85" y="282">ازواجِ مطہرات سے خطاب،</text>
+  <text class="body" x="85" y="310">عبادت، اطاعت اور گھرانے</text>
+  <text class="body" x="85" y="338">کی ذمہ داریاں۔</text>
+  <text class="body" x="85" y="394">33:6 — امہات المؤمنین</text>
+  <text class="foot" x="85" y="467">Wives / Mothers of the Believers</text>
+
+  <rect class="card" x="442" y="150" width="355" height="365" rx="17"/>
+  <text class="title" x="472" y="195">حدیثِ کساء</text>
+  <text class="body" x="472" y="238">صحیح مسلم 2424</text>
+  <text class="body" x="472" y="282">رسول اللہ ﷺ کے ساتھ</text>
+  <text class="body" x="472" y="310">حضرت علی، فاطمہ، حسن</text>
+  <text class="body" x="472" y="338">اور حسین رضی اللہ عنہم</text>
+  <text class="body" x="472" y="394">آیتِ تطہیر کی تلاوت</text>
+  <text class="foot" x="472" y="467">Ahl al-Kisa · special inclusion</text>
+
+  <rect class="card" x="829" y="150" width="355" height="365" rx="17"/>
+  <text class="title" x="859" y="195">نسبی/قانونی سیاق</text>
+  <text class="body" x="859" y="238">صحیح مسلم 2408c–d</text>
+  <text class="body" x="859" y="282">زید بن ارقمؓ کی وضاحت:</text>
+  <text class="body" x="859" y="310">آلِ علی، آلِ عقیل، آلِ جعفر</text>
+  <text class="body" x="859" y="338">اور آلِ عباس — صدقہ کے</text>
+  <text class="body" x="859" y="366">خاص قانونی حکم کے سیاق میں۔</text>
+  <text class="foot" x="859" y="467">Lineage / sadaqah category</text>
+
+  <rect x="85" y="570" width="1070" height="205" rx="17" fill="#eef1f1" stroke="#aab5b9" stroke-width="1.5"/>
+  <text class="title" x="120" y="615">علمی نتیجہ</text>
+  <text class="body" x="120" y="660">یہ سیاق ایک دوسرے سے متعلق اور بعض افراد کے اعتبار سے باہم شامل ہیں، مگر ہر نص کا اپنا سوال ہے۔</text>
+  <text class="body" x="120" y="696">ازواجِ مطہرات کا مقام، اہلِ کساء کی خصوصی فضیلت اور صدقہ سے متعلق نسبی خاندان</text>
+  <text class="body" x="120" y="732">کو ایک دوسرے کی نفی یا تحقیر کے لیے استعمال نہیں کرنا چاہیے۔</text>
+  <text class="foot" x="85" y="823">Non-depictive diagram · Qur'an 33:6, 28–34 · Sahih Muslim 2424 and 2408c–d</text>
+</svg>
