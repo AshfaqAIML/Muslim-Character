@@ -1,0 +1,29 @@
+# Volume II — The Rashidun Caliphate and Early Institutions
+# جلد دوم — خلافتِ راشدہ اور ابتدائی ادارے
+
+**Course:** E01 — Islamic History: The Prophetic Era and the Rashidun Caliphate  
+**Textbook:** *The Making of the Muslim Ummah: From Revelation to the Rashidun Era*  
+**Volume:** II of II · **Planned chapters:** 7  
+**Status:** Initial drafting begun · proposed volume allocation D-03 remains open.
+
+## Chapter index
+
+| Chapter | Official title | Current package status |
+|---:|---|---|
+| 08 | [Abu Bakr al-Siddiq and Early Leadership](CHAPTER-08-ABU-BAKR-AL-SIDDIQ-AND-EARLY-LEADERSHIP.md) | Initial Urdu-first seven-file working package committed; review pending |
+| 09 | [Umar ibn al-Khattab and Administrative Development](../chapter-outlines/CHAPTER-09-OUTLINE.md) | Outline only |
+| 10 | [Uthman ibn Affan and the Expansion of the Muslim World](../chapter-outlines/CHAPTER-10-OUTLINE.md) | Outline only |
+| 11 | [Ali ibn Abi Talib and the Challenges of Early Governance](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Outline only |
+| 12 | [The Political and Social Developments of the Early Community](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Outline only |
+| 13 | [The Ahl al-Bayt and the Sahabah](../chapter-outlines/CHAPTER-13-OUTLINE.md) | Outline only |
+| 14 | [Historical Sources and the Study of Early Islam](../chapter-outlines/CHAPTER-14-OUTLINE.md) | Outline only |
+
+## Volume progress
+
+- Learner manuscripts: **1/7**
+- Instructor answer keys: **1/7**
+- Preliminary source registers: **1/7**
+- Original SVG working visuals: **2**
+- Approved manuscripts: **0/7**
+
+All scholarly, educational, language, safeguarding, accessibility, production and publication reviews remain open. D-03 volume allocation and D-04 parts grouping are not represented as approved. Chapter packages are working drafts until the repository's full publication gates are satisfied.
