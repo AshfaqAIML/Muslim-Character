@@ -4,7 +4,7 @@
 **Course:** D08 — Comparative Religion and Respectful Dialogue  
 **Volume:** I of 1 (proposed allocation; decision D-03 remains open)  
 **Planned chapters:** 14  
-**Status:** Chapters 01–06 have initial Urdu-first seven-file working packages; Chapters 07–14 remain outline-only. All review gates remain open.
+**Status:** Chapters 01–07 have initial Urdu-first seven-file working packages; Chapters 08–14 remain outline-only. All review gates remain open.
 
 | # | Chapter | Learner manuscript | Package status |
 |---:|---|---|---|
@@ -14,7 +14,7 @@
 | 04 | Judaism: History and Foundational Traditions | [Manuscript](CHAPTER-04-JUDAISM-HISTORY-AND-FOUNDATIONAL-TRADITIONS.md) | Initial seven-file package committed; review pending |
 | 05 | Christianity: History, Scriptures and Beliefs | [Manuscript](CHAPTER-05-CHRISTIANITY-HISTORY-SCRIPTURES-AND-BELIEFS.md) | Initial seven-file package committed; review pending |
 | 06 | Hindu Traditions: Diversity and Major Schools | [Manuscript](CHAPTER-06-HINDU-TRADITIONS-DIVERSITY-AND-MAJOR-SCHOOLS.md) | Initial seven-file package committed; review pending |
-| 07 | Buddhism: History and Core Teachings | Outline only | Planned |
+| 07 | Buddhism: History and Core Teachings | [Manuscript](CHAPTER-07-BUDDHISM-HISTORY-AND-CORE-TEACHINGS.md) | Initial seven-file package committed; review pending |
 | 08 | Other Religious and Philosophical Traditions | Outline only | Planned |
 | 09 | Prophets in the Qur'an and Earlier Revelations | Outline only | Planned |
 | 10 | Religious Plurality and Islamic Theology | Outline only | Planned |
@@ -89,9 +89,20 @@
 - [Engagement frame card — SVG](../visuals/CHAPTER-06-ENGAGEMENT-FRAME-CARD.svg)
 - [Controlling Chapter 06 outline](../chapter-outlines/CHAPTER-06-OUTLINE.md)
 
+## Chapter 07 package
+
+- [Learner manuscript](CHAPTER-07-BUDDHISM-HISTORY-AND-CORE-TEACHINGS.md)
+- [Instructor answer key](../answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](../source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Chapter README](CHAPTER-07-README.md)
+- [Pending-work checklist](../pending-work/CHAPTER-07-PENDING-WORK.md)
+- [Buddhism reference sheet — SVG](../visuals/CHAPTER-07-BUDDHISM-REFERENCE-SHEET.svg)
+- [Goals comparison — SVG](../visuals/CHAPTER-07-GOALS-COMPARISON.svg)
+- [Controlling Chapter 07 outline](../chapter-outlines/CHAPTER-07-OUTLINE.md)
+
 ## Editorial and review status
 
-The first drafts are not scholarly-approved or publication-ready. Qur'anic references in the source registers remain research leads pending the selected printed Mushaf, translation and tafsir review. No Hadith quotation is used in Chapters 01–06. Academic source locators and book references require bibliographic and page-level collation. Comparative-religion specialist review, qualified Islamic scholarly review, educational review, Urdu copy-edit, safeguarding, accessibility and publication gates remain open.
+The first drafts are not scholarly-approved or publication-ready. Qur'anic references in the source registers remain research leads pending the selected printed Mushaf, translation and tafsir review. No Hadith quotation is used in Chapters 01–07. Academic source locators and book references require bibliographic and page-level collation. Comparative-religion specialist review, qualified Islamic scholarly review, educational review, Urdu copy-edit, safeguarding, accessibility and publication gates remain open.
 
-**Next chapter in sequence:** Chapter 07 — *Buddhism: History and Core Teachings*.
+**Next chapter in sequence:** Chapter 08 — *Other Religious and Philosophical Traditions*.
 
