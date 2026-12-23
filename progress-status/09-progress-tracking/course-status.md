@@ -1,3 +1,15 @@
+### E02 — Chapter 12 initial Urdu-first working package — 23 December 2026
+
+**Trade, Travel and Knowledge Networks (تجارت، سفر اور علمی روابط)** now has an initial expanded seven-file Urdu-first working package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, chapter README, chapter-specific pending-work checklist and two original SVG working visuals. It follows the controlling outline's three strands: trade routes (Silk/Spice corridors, Indian Ocean monsoon sailing, and Hajj routes as infrastructure); travellers (Ibn Battuta, Ibn Jubayr, and merchants' letters/documents); and knowledge-network mechanics (ijazah, book trade/waqf libraries, and question-and-answer correspondence).
+
+The manuscript includes Central Asian caravan links, Indian Ocean port networks, trans-Saharan routes, Hajj water/waystation infrastructure, critical reading of Rihla literature, Cairo Geniza merchant records, manuscript circulation and the distinctions among ijazah, samāʿ, qirāʾah and isnād. It includes a chronology, glossary, six activities and 30 review questions. The two original SVGs cover trade-route networks and book/ijazah circulation; structural checks passed, but browser, print and screen-reader inspection remain pending.
+
+The preliminary source register maps claims to classical texts, merchant documents, manuscript records, archaeological evidence and modern scholarship. **All source entries remain UNVERIFIED.** Historical, maritime, regional African/Asian, manuscript/ijazah, Islamic scholarly, educational, Urdu/Arabic, safeguarding, accessibility, editorial and publication reviews remain OPEN. No scholarly approval is implied. No DOCX/PDF production or website/CMS integration has been performed.
+
+**E02 progress after Chapter 12:** 12/15 learner manuscripts, 12/15 instructor answer keys, 12/15 preliminary source registers and 24 original SVG working visuals; **0 approved manuscripts**. Volume I is 3/3, Volume II is 6/6, Volume III is 3/6. Chapters 13–15 remain outline-only. **Next chapter:** Chapter 13 — *Education and Religious Scholarship*.
+
+---
+
 ### D08 — Chapter 14 initial Urdu-first working package — 23 December 2026
 
 **Responding to Misrepresentations of Islam (اسلام کے بارے میں غلط بیانیوں کا باوقار جواب)** has an initial seven-file Urdu-first working package committed on main: learner manuscript, separate instructor answer key, preliminary source register, two original non-depictive SVG working visuals, chapter README and chapter-specific pending-work checklist. The package follows the controlling outline: (1) cataloguing misrepresentations about violence, women's oppression and defamatory claims about the Prophet ﷺ; (2) calm, evidence-based responses, context and knowing when not to debate; and (3) good character as da'wah, neighbourhood witness and the course's closing du'a.
