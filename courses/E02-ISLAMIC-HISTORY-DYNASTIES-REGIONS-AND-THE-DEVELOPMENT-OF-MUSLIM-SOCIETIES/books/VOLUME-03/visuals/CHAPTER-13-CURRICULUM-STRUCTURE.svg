@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">نصاب کے موضوعات اور علمی تربیت — Curriculum subjects and scholarly formation</title>
+  <desc id="desc">A schematic illustration of subject clusters historically found in varying madrasa curricula: transmitted sciences, rational sciences, language and textual tools, and teaching methods. It is not a fixed or universally applicable Dars-i Nizami syllabus; curricula differed by institution, period, teacher and student.</desc>
+  <defs>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1,1 L10,6 L1,11" fill="none" stroke="#334155" stroke-width="2"/></marker>
+    <style>
+      .bg{fill:#f8fafc}.panel{fill:#fff;stroke:#cbd5e1;stroke-width:2}.blue{fill:#dbeafe;stroke:#1d4ed8;stroke-width:2}.green{fill:#dcfce7;stroke:#15803d;stroke-width:2}.gold{fill:#fef3c7;stroke:#a16207;stroke-width:2}.purple{fill:#f3e8ff;stroke:#7e22ce;stroke-width:2}.line{fill:none;stroke:#334155;stroke-width:3.5;marker-end:url(#arr)}.head{font:700 31px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#0f172a}.sub{font:500 18px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#475569}.label{font:700 22px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#0f172a}.small{font:500 17px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#334155}.note{font:600 18px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#7c2d12}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="900" rx="24"/>
+  <text class="head" x="1350" y="58" text-anchor="end" direction="rtl">نصاب کے موضوعات اور علمی تربیت</text>
+  <text class="sub" x="1350" y="94" text-anchor="end" direction="rtl">تاریخی تدریسی خاکہ — کوئی ایک جامد یا ہر مدرسے پر لازم فہرست نہیں</text>
+  <rect class="panel" x="45" y="125" width="1310" height="645" rx="22"/>
+  <rect class="blue" x="90" y="180" width="545" height="210" rx="20"/>
+  <text class="label" x="362" y="222" text-anchor="middle" direction="rtl">منقولات / علومِ نقلیہ</text>
+  <text class="small" x="362" y="262" text-anchor="middle" direction="rtl">قرآن و تفسیر • حدیث • فقہ</text>
+  <text class="small" x="362" y="297" text-anchor="middle" direction="rtl">اصولِ فقہ • روایت و متون</text>
+  <text class="small" x="362" y="344" text-anchor="middle" direction="rtl">نصوص، روایت، تشریح اور فقہی استدلال</text>
+  <rect class="green" x="765" y="180" width="545" height="210" rx="20"/>
+  <text class="label" x="1037" y="222" text-anchor="middle" direction="rtl">معقولات / علومِ عقلیہ</text>
+  <text class="small" x="1037" y="262" text-anchor="middle" direction="rtl">منطق • فلسفہ • کلام</text>
+  <text class="small" x="1037" y="297" text-anchor="middle" direction="rtl">ریاضی • بعض ادوار میں ہیئت و طب</text>
+  <text class="small" x="1037" y="344" text-anchor="middle" direction="rtl">دلیل، تعریف، قیاس اور استدلال</text>
+  <rect class="gold" x="280" y="420" width="840" height="130" rx="20"/>
+  <text class="label" x="700" y="463" text-anchor="middle" direction="rtl">زبان اور متنی اوزار</text>
+  <text class="small" x="700" y="501" text-anchor="middle" direction="rtl">عربی نحو و صرف • بلاغت • ادب • شرح و حاشیہ</text>
+  <text class="small" x="700" y="529" text-anchor="middle" direction="rtl">عبارت فہمی، اصطلاحات اور علمی تحریر</text>
+  <path class="line" d="M362 390 L520 420"/>
+  <path class="line" d="M1037 390 L880 420"/>
+  <rect class="purple" x="110" y="590" width="1180" height="125" rx="20"/>
+  <text class="label" x="700" y="633" text-anchor="middle" direction="rtl">تدریسی عمل اور علمی مہارت</text>
+  <text class="small" x="700" y="671" text-anchor="middle" direction="rtl">استاد کا درس • طالب علم کی قراءت • سوال و جواب • مناظرہ • تکرار • تحریری مشق</text>
+  <text class="small" x="700" y="699" text-anchor="middle" direction="rtl">فہم و استدلال • ماخذی احتیاط • علمی امانت • عملی تطبیق</text>
+  <path class="line" d="M700 550 L700 585"/>
+  <rect x="100" y="795" width="1200" height="60" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+  <text class="note" x="700" y="832" text-anchor="middle" direction="rtl">احتیاط: یہ موضوعاتی مثال ہے؛ ہر ادارے، دور، استاد اور شاگرد کے نصاب و ترتیب میں فرق تھا۔ درسِ نظامی کی تاریخی و موجودہ صورتیں بھی ایک جیسی نہیں۔</text>
+</svg>
