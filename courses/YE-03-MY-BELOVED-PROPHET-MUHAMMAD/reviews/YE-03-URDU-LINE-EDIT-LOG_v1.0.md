@@ -324,7 +324,7 @@ The eight comprehension questions, six true/false statements and gratitude/coope
 | 02 | Complete | Updated timeline sequence; checked in final pass | COMPLETE |
 | 03 | Complete | Checked and aligned; rechecked in final pass | COMPLETE |
 | 04 | Complete | Checked and aligned; rechecked in final pass | COMPLETE |
-| 05 | Complete | Checked; no key edit needed | OPEN |
+| 05 | Complete | Revised and aligned in final pass | COMPLETE |
 | 06 | Complete | Checked; no key edit needed | OPEN |
 | 07 | Complete | Checked; no key edit needed | OPEN |
 | 08 | Complete | Checked; no key edit needed | OPEN |
@@ -333,6 +333,29 @@ The eight comprehension questions, six true/false statements and gratitude/coope
 | 11 | Complete | Definition aligned | OPEN |
 | 12 | Complete | Checked; no key edit needed | OPEN |
 
-**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The second-pass cross-chapter consistency review is recorded. The detailed sentence-level proofread is complete for Chapters 1–4 (4/12); Chapters 5–12 remain open for that final pass. All separate answer keys were checked, with targeted wording/sequence adjustments made where needed. Assessment review, age-suitability, safeguarding and printed-source collation remain open.
+**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The second-pass cross-chapter consistency review is recorded. The detailed sentence-level proofread is complete for Chapters 1–5 (5/12); Chapters 6–12 remain open for that final pass. All separate answer keys were checked, with targeted wording/sequence adjustments made where needed. Assessment review, age-suitability, safeguarding and printed-source collation remain open.
 
 **Do not mark the book fully proofread, academically verified, or publication-ready on the basis of this initial pass.**
+
+
+## Chapter 5 — sentence-level proofread
+
+**Files:**
+- `chapters/CHAPTER-05-CAVE-HIRA-FIRST-REVELATION.md`
+- `chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md`
+
+### Final-pass corrections
+
+1. Named جبلِ نور in the opening location sentence so the child can connect غارِ حرا with the mountain shown in the chapter's visual reference.
+2. Rephrased the description of the Prophet's ﷺ visits to the cave as several nights of worship, avoiding the vague phrase “کچھ دن” and keeping the wording close to the cited report.
+3. Refined the definition of وحی to make the sentence grammatically direct and easier for a young reader.
+4. Replaced “چند مرتبہ” with “تین مرتبہ” for the repeated encounter, matching the count in the cited Sahih al-Bukhari 3 report.
+5. Clarified the relationship between Khadijah رضي الله عنها and Waraqah ibn Nawfal as cousins, following the wording of the cited report.
+6. Updated the corresponding answers for the cave's location, the time spent there and Waraqah's relationship in the separate answer key.
+7. Re-read the Arabic verses, child-friendly meaning label, Qur'anic references, activity, visual note and source caveats. No Qur'anic text, translation attribution, date, age or new dialogue was introduced.
+
+### Alignment check
+
+All nine comprehension questions, six true/false statements, the activity and the teacher guidance were checked against the revised manuscript. The separate answer key remains aligned.
+
+**Proofread status:** CHAPTER 5 — DETAILED LANGUAGE PASS COMPLETE. Printed-source collation, Arabic/translation comparison and qualified Seerah/Hadith review remain separate open tasks.
