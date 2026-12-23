@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">قرض کے بنیادی اصول — Debt Rules Card</title>
+  <desc id="desc">An accessible Urdu-first learning card showing three stages of responsible borrowing: assess need and repayment intention, document the amount and due date fairly, and repay on time or communicate honestly when genuine hardship occurs. A separate panel explains creditor mercy and respite for an insolvent debtor.</desc>
+  <rect width="1200" height="900" rx="30" fill="#f6f4ee"/>
+  <rect x="40" y="35" width="1120" height="130" rx="24" fill="#183b36"/>
+  <text x="1080" y="93" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="48" fill="#ffffff">قرض کے بنیادی اصول</text>
+  <text x="1080" y="137" text-anchor="end" font-family="Arial, sans-serif" font-size="22" fill="#dbe9e3">DEBT: RIGHTS, RESPONSIBILITY AND MERCY</text>
+
+  <g font-family="Noto Naskh Arabic, Amiri, serif" text-anchor="end">
+    <rect x="70" y="210" width="1060" height="145" rx="22" fill="#ffffff" stroke="#c8d6ce" stroke-width="3"/>
+    <circle cx="1040" cy="282" r="43" fill="#d9e9df"/>
+    <text x="1040" y="297" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#183b36">1</text>
+    <text x="965" y="265" font-size="36" fill="#183b36">ضرورت اور نیت</text>
+    <text x="965" y="313" font-size="24" fill="#344b45">ضرورت جانچیں، استطاعت دیکھیں، ادائیگی کا ارادہ رکھیں۔</text>
+
+    <rect x="70" y="385" width="1060" height="145" rx="22" fill="#ffffff" stroke="#c8d6ce" stroke-width="3"/>
+    <circle cx="1040" cy="457" r="43" fill="#d9e9df"/>
+    <text x="1040" y="472" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#183b36">2</text>
+    <text x="965" y="440" font-size="36" fill="#183b36">واضح تحریر</text>
+    <text x="965" y="488" font-size="24" fill="#344b45">رقم، مدت، تاریخ اور ادائیگی کا طریقہ صاف لکھیں۔</text>
+
+    <rect x="70" y="560" width="1060" height="145" rx="22" fill="#ffffff" stroke="#c8d6ce" stroke-width="3"/>
+    <circle cx="1040" cy="632" r="43" fill="#d9e9df"/>
+    <text x="1040" y="647" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#183b36">3</text>
+    <text x="965" y="615" font-size="36" fill="#183b36">ادائیگی اور رابطہ</text>
+    <text x="965" y="663" font-size="24" fill="#344b45">وقت پر ادا کریں؛ حقیقی مشکل ہو تو بروقت سچ بتائیں۔</text>
+
+    <rect x="70" y="745" width="1060" height="110" rx="22" fill="#e7efe9" stroke="#9eb9aa" stroke-width="2"/>
+    <text x="1080" y="790" font-size="32" fill="#183b36">قرض خواہ کے لیے بھی اصول</text>
+    <text x="1080" y="830" font-size="23" fill="#344b45">تنگ دست مقروض کو مہلت اور عزت دیں؛ تحقیر اور ناجائز دباؤ سے بچیں۔</text>
+  </g>
+</svg>
