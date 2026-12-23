@@ -1,3 +1,16 @@
+## 23 December 2026 — D08 Chapter 10 initial Urdu-first package
+
+- Added **Religious Plurality and Islamic Theology (مذہبی تعدد اور اسلامی عقیدہ)** as an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals: **Plurality Frame** and **Dawah Charter**.
+- Followed the controlling Chapter 10 outline: revelation and prophetic guidance in the human religious record; salvation questions concerning Ahl al-Fatrah, sincere non-Muslims and divine judgment; and da'wah as a loving duty joined with confidence, humility and ethical conduct.
+- Distinguished sociological/historical diversity, civic coexistence, epistemic plurality, theological pluralism and soteriology. Presented differing scholarly approaches to the unreached without claiming consensus or pronouncing on individual fates. Kept Islamic doctrinal commitments clear while separating theological judgment from worldly justice and respectful relations.
+- Source leads include Mohammad Hassan Khalil's Oxford University Press books on the fate of others, Sherman A. Jackson's study of al-Ghazali's *Faysal al-Tafriqa*, Joseph E. B. Lumbard's 2017 article, Tim Winter's chapter in *Between Heaven and Hell*, and classical works of al-Ghazali, al-Maturidi, al-Tabari, al-Qurtubi and Shah Wali Allah. All sources remain **UNVERIFIED** pending full-text, edition, passage and qualified human review.
+- No Qur'anic or Hadith wording is reproduced. Qur'anic passages are research locators pending a selected Mushaf, Urdu translation and tafsir review.
+- Updated the Chapter 10 outline, Volume I index, D08 course README and architecture, book specification, consolidated outline, central courses directory, master architecture, architecture tracker, course-status dashboard, central pending-work ledger and changelog. Reconciled the missing Chapter 09 entries in central status records.
+- D08 first-draft progress: **10/14 learner manuscripts, 10/14 instructor keys, 10/14 preliminary source registers and 20 SVG working visuals**. Approved manuscripts: **0/14**. Chapters 11–14 remain outline-only. Next: Chapter 11 — *Religious Freedom and Human Dignity*.
+- Qualified South Asian Ahl-e-Sunnat/Hanafi and Maturidi/creed review, specialist Ahl al-Fatrah/salvation review, comparative theology, education, Urdu/RTL, safeguarding, SVG browser/print/accessibility, website integration, testing and publication gates remain OPEN. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D08 Chapter 09 initial Urdu-first package
 
 - Added **Prophets in the Qur'an and Earlier Revelations (انبیاء علیہم السلام قرآن اور سابقہ آسمانی کتابوں میں)** as an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals: **Prophetic Continuity** and **Common Word**.
