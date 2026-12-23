@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="850" viewBox="0 0 1300 850" role="img" aria-labelledby="title desc">
+  <title id="title">Themes of Makkan revelation</title>
+  <desc id="desc">An educational chart of broad themes in Makkan revelation: Tawheed, the Hereafter and accountability, consolation and steadfastness, moral responsibility, and literary expression. Each theme points to example surahs as research locators only; classification and translation require verification, and not every Makkan surah follows every stylistic tendency.</desc>
+  <defs>
+    <style>
+      .head{font:700 32px Arial,sans-serif;fill:#172238}
+      .sub{font:17px Arial,sans-serif;fill:#475569}
+      .title{font:700 22px Arial,sans-serif;fill:#172238}
+      .body{font:16px Arial,sans-serif;fill:#263449}
+      .small{font:14px Arial,sans-serif;fill:#334155}
+      .card{stroke:#334155;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1300" height="850" fill="#F8FAFC"/>
+  <text x="60" y="60" class="head">Broad themes of Makkan revelation</text>
+  <text x="60" y="94" class="sub">Study themes in context · references below are research locators, not quoted translations</text>
+
+  <rect x="55" y="145" width="565" height="220" rx="22" fill="#DBEAFE" class="card"/>
+  <text x="88" y="190" class="title">01 · Tawheed</text>
+  <text x="88" y="232" class="body">• Worship belongs to Allah alone</text>
+  <text x="88" y="264" class="body">• Creation, power, knowledge and mercy</text>
+  <text x="88" y="312" class="small">Research locator: Surah al-Ikhlas 112; al-An'am 6</text>
+
+  <rect x="680" y="145" width="565" height="220" rx="22" fill="#EDE9FE" class="card"/>
+  <text x="713" y="190" class="title">02 · The Hereafter</text>
+  <text x="713" y="232" class="body">• Resurrection and judgement</text>
+  <text x="713" y="264" class="body">• Accountability and consequences</text>
+  <text x="713" y="312" class="small">Research locators: 75 · 78 · 81 · 82 · 99 · 101</text>
+
+  <rect x="55" y="405" width="565" height="220" rx="22" fill="#D1FAE5" class="card"/>
+  <text x="88" y="450" class="title">03 · Consolation and steadfastness</text>
+  <text x="88" y="492" class="body">• Reassurance and hope in hardship</text>
+  <text x="88" y="524" class="body">• Responsibility with trust and patience</text>
+  <text x="88" y="572" class="small">Research locators: al-Duha 93 · al-Sharh 94</text>
+
+  <rect x="680" y="405" width="565" height="220" rx="22" fill="#FEF3C7" class="card"/>
+  <text x="713" y="450" class="title">04 · Moral responsibility</text>
+  <text x="713" y="492" class="body">• Justice, care and human accountability</text>
+  <text x="713" y="524" class="body">• Lessons from earlier messengers and peoples</text>
+  <text x="713" y="572" class="small">Research locators: selected passages in 29 · 2 · 3</text>
+
+  <rect x="55" y="665" width="1190" height="110" rx="20" fill="#FCE7F3" class="card"/>
+  <text x="88" y="708" class="title">05 · Literary and rhetorical expression</text>
+  <text x="88" y="744" class="body">Concise expression · oaths and emphasis · vivid imagery · rhetorical questions · repetition · cadence · parables</text>
+
+  <text x="60" y="815" class="small">These are broad tendencies, not universal rules. Makki/Madani classification and individual verse chronology can be disputed.</text>
+</svg>
