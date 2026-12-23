@@ -1,3 +1,17 @@
+## 23 December 2026 — D08 Chapter 04 initial Urdu-first package
+
+- Added the Urdu-first learner manuscript **Judaism: History and Foundational Traditions (یہودیت: تاریخ اور بنیادی روایتیں)**, following the controlling Chapter 04 outline.
+- Added a separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working visuals: **Judaism Reference Sheet** and **Judaism History Timeline**.
+- Covered Jewish history from ancient Israelite traditions through the Second Temple period, the gradual development of Rabbinic Judaism, diaspora communities, modern religious streams and cultural identities; explained covenant, Torah, Tanakh, Mishnah, Gemara, Talmud, Shabbat, kashrut and synagogue.
+- The manuscript distinguishes Jewish peoplehood and cultural identities from religious denominations, and Jewish religion from modern state politics. It distinguishes Bani Isra'il, Yahud and Ahl al-Kitab in Qur'anic usage and presents Jewish and Islamic traditions' shared figures without claiming identical textual transmissions.
+- Antisemitism is explicitly condemned and carefully distinguished from evidence-based criticism of a specific state or policy. No Arabic Qur'anic wording, verbatim Urdu translation, Hadith text or Jewish scripture quotation is reproduced.
+- The preliminary source register includes Jewish-authored/community education sources, Cambridge University Press historical chapters, Jewish Museum Berlin, US Holocaust Memorial Museum and a peer-reviewed study of Jews in the Qur'an. All references remain UNVERIFIED pending full-text, edition and human review.
+- Updated the Chapter 04 outline status, Volume I chapter index, D08 README and course architecture, Volume I specification, consolidated outline, central courses directory, master architecture, architecture tracker, course-status dashboard, central pending-work ledger and changelog.
+- D08 first-draft progress: **4/14 learner manuscripts, 4/14 instructor keys, 4/14 preliminary source registers and 8 original SVG working visuals**. Approved manuscripts: **0/14**. Chapters 05–14 remain outline-only.
+- Qualified Jewish-studies and Jewish community review, South Asian Ahl-e-Sunnat/Hanafi Qur'an/tafsir review, comparative-religion and antisemitism education review, educational/Urdu editorial, safeguarding, SVG rendering/RTL/accessibility, platform integration and publication gates remain OPEN. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D08 Chapter 03 initial Urdu-first package
 
 - Added the Urdu-first learner manuscript **Islam: Central Beliefs and Practices (اسلام: بنیادی عقائد اور اعمال)** following the controlling Chapter 03 outline.
