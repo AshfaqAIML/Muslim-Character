@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img" aria-labelledby="title desc">
+  <title id="title">Prophetic Continuity — Chapter 09</title>
+  <desc id="desc">A non-depictive educational diagram of prophetic continuity in Islamic belief, showing a sequence from Adam through selected prophets to Muhammad, peace be upon them. The diagram is illustrative, not a complete chronology or family tree.</desc>
+  <rect x="18" y="18" width="1364" height="784" rx="28" fill="#f7f8fb" stroke="#283449" stroke-width="3"/>
+  <text x="700" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#182338">PROPHETIC CONTINUITY</text>
+  <text x="700" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#40516a">An illustrative learning map in Islamic belief — not a complete chronology</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="92" y="210" width="230" height="105" rx="18" fill="#e8f1fb" stroke="#45627d" stroke-width="2"/>
+    <text x="207" y="253" font-size="27" font-weight="700" fill="#182338">Adam</text>
+    <text x="207" y="285" font-size="20" fill="#40516a">آدم علیہ السلام</text>
+    <path d="M322 263 H375" stroke="#526c70" stroke-width="4" fill="none"/>
+    <path d="M363 251 L375 263 L363 275" stroke="#526c70" stroke-width="4" fill="none"/>
+    <rect x="382" y="210" width="230" height="105" rx="18" fill="#edf4e9" stroke="#4f6c4b" stroke-width="2"/>
+    <text x="497" y="253" font-size="27" font-weight="700" fill="#182338">Nuh</text>
+    <text x="497" y="285" font-size="20" fill="#40516a">نوح علیہ السلام</text>
+    <path d="M612 263 H665" stroke="#526c70" stroke-width="4" fill="none"/>
+    <path d="M653 251 L665 263 L653 275" stroke="#526c70" stroke-width="4" fill="none"/>
+    <rect x="672" y="210" width="230" height="105" rx="18" fill="#fff2e5" stroke="#91643b" stroke-width="2"/>
+    <text x="787" y="253" font-size="27" font-weight="700" fill="#182338">Ibrahim</text>
+    <text x="787" y="285" font-size="20" fill="#40516a">ابراہیم علیہ السلام</text>
+    <path d="M902 263 H955" stroke="#526c70" stroke-width="4" fill="none"/>
+    <path d="M943 251 L955 263 L943 275" stroke="#526c70" stroke-width="4" fill="none"/>
+    <rect x="962" y="210" width="230" height="105" rx="18" fill="#f0eafb" stroke="#67528a" stroke-width="2"/>
+    <text x="1077" y="253" font-size="27" font-weight="700" fill="#182338">Musa</text>
+    <text x="1077" y="285" font-size="20" fill="#40516a">موسیٰ علیہ السلام</text>
+    <path d="M700 315 V385" stroke="#526c70" stroke-width="4" fill="none"/>
+    <path d="M688 373 L700 385 L712 373" stroke="#526c70" stroke-width="4" fill="none"/>
+    <rect x="420" y="395" width="560" height="105" rx="18" fill="#eaf1f1" stroke="#526c70" stroke-width="2"/>
+    <text x="700" y="438" font-size="29" font-weight="700" fill="#182338">Isa and Muhammad ﷺ</text>
+    <text x="700" y="472" font-size="21" fill="#40516a">عیسیٰ علیہ السلام · محمد مصطفیٰ ﷺ</text>
+  </g>
+  <rect x="100" y="555" width="1200" height="155" rx="18" fill="#fff" stroke="#283449" stroke-width="2"/>
+  <text x="140" y="602" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#182338">Shared prophetic call in Islamic teaching</text>
+  <text x="140" y="648" font-family="Arial, sans-serif" font-size="21" fill="#26364b">Worship of Allah · truthfulness · justice · moral responsibility · accountability</text>
+  <text x="140" y="682" font-family="Arial, sans-serif" font-size="18" fill="#40516a">The sequence is illustrative only; it does not assert a complete timeline, family tree or equal detail in every scripture.</text>
+</svg>
