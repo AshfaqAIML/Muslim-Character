@@ -4,8 +4,8 @@
 **Course:** D08 — Comparative Religion and Respectful Dialogue  
 **Volume:** I of 1 (proposed allocation; decision D-03 remains open)  
 **Planned chapters:** 14  
-**Status:** Chapters 01–13 have initial Urdu-first seven-file working packages; Chapter 14 remains outline-only. All review gates remain open.
-**Current package count:** 13/14 learner manuscripts, instructor keys and preliminary source registers; 26 SVG working visuals; 0 approved manuscripts.
+**Status:** All 14 chapters have initial Urdu-first seven-file working packages. The first-draft sequence is complete; all review gates remain open.
+**Current package count:** 14/14 learner manuscripts, instructor keys and preliminary source registers; 28 SVG working visuals; 0 approved manuscripts.
 
 | # | Chapter | Learner manuscript | Package status |
 |---:|---|---|---|
@@ -22,7 +22,7 @@
 | 11 | Religious Freedom and Human Dignity | [Manuscript](CHAPTER-11-RELIGIOUS-FREEDOM-AND-HUMAN-DIGNITY.md) | Initial seven-file package committed; review pending |
 | 12 | Dialogue, Debate and Respectful Disagreement | [Manuscript](CHAPTER-12-DIALOGUE-DEBATE-AND-RESPECTFUL-DISAGREEMENT.md) | Initial seven-file package committed; review pending |
 | 13 | Interfaith Cooperation and Shared Human Concerns | [Manuscript](CHAPTER-13-INTERFAITH-COOPERATION-AND-SHARED-HUMAN-CONCERNS.md) | Initial seven-file package committed; review pending |
-| 14 | Responding to Misrepresentations of Islam | Outline only | Planned |
+| 14 | Responding to Misrepresentations of Islam | [Manuscript](CHAPTER-14-RESPONDING-TO-MISREPRESENTATIONS-OF-ISLAM.md) | Initial seven-file package committed; review pending |
 
 ## Chapter 01 package
 
@@ -116,7 +116,7 @@
 
 The first drafts are not scholarly-approved or publication-ready. Qur'anic references in the source registers remain research leads pending the selected printed Mushaf, translation and tafsir review. No Hadith quotation is used in Chapters 01–13. Academic source locators and book references require bibliographic and page-level collation. Comparative-religion specialist review, qualified Islamic scholarly review, educational review, Urdu copy-edit, safeguarding, accessibility and publication gates remain open.
 
-**Next chapter in sequence:** Chapter 14 — *Responding to Misrepresentations of Islam*.
+**D08 first-draft sequence:** Complete — Chapters 01–14 have initial seven-file working packages. No next chapter remains.
 
 
 ## Chapter 09 package
@@ -173,3 +173,14 @@ The first drafts are not scholarly-approved or publication-ready. Qur'anic refer
 - [Cooperation map — SVG](../visuals/CHAPTER-13-COOPERATION-MAP.svg)
 - [Limits charter — SVG](../visuals/CHAPTER-13-LIMITS-CHARTER.svg)
 - [Controlling Chapter 13 outline](../chapter-outlines/CHAPTER-13-OUTLINE.md)
+
+## Chapter 14 package
+
+- [Learner manuscript](CHAPTER-14-RESPONDING-TO-MISREPRESENTATIONS-OF-ISLAM.md)
+- [Instructor answer key](../answer-keys/CHAPTER-14-ANSWER-KEY.md)
+- [Preliminary source register](../source-registers/CHAPTER-14-SOURCE-REGISTER.md)
+- [Chapter README](CHAPTER-14-README.md)
+- [Pending-work checklist](../pending-work/CHAPTER-14-PENDING-WORK.md)
+- [Misrepresentation response cards — SVG](../visuals/CHAPTER-14-MISREPRESENTATION-RESPONSE-CARDS.svg)
+- [Witness checklist — SVG](../visuals/CHAPTER-14-WITNESS-CHECKLIST.svg)
+- [Controlling Chapter 14 outline](../chapter-outlines/CHAPTER-14-OUTLINE.md)
