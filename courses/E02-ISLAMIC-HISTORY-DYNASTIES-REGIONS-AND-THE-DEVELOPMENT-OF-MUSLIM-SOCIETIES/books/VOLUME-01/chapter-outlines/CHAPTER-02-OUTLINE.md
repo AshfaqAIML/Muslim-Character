@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 2
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Expanded working package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Expanded manuscript package committed on 23 December 2026.** The seven-file package is a working draft only. No qualified scholar has approved it; all source-register entries remain UNVERIFIED. No DOCX/PDF or website integration has been completed.
 
 ## Chapter Purpose
 
@@ -87,13 +87,24 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
+## Current Package Links
+
+- [Learner manuscript](../chapters/CHAPTER-02-ABBASID-REVOLUTION.md)
+- [Instructor answer key](../answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](../source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Chapter README](../chapters/CHAPTER-02-README.md)
+- [Pending-work checklist](../pending-work/CHAPTER-02-PENDING-WORK.md)
+- [Revolution regions and sequence — SVG](../visuals/CHAPTER-02-ABBASID-REVOLUTION-REGIONS-AND-SEQUENCE.svg)
+- [Baghdad Round City schematic — SVG](../visuals/CHAPTER-02-BAGHDAD-ROUND-CITY-SCHEMATIC.svg)
+
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Full manuscript: Expanded working draft committed
+- Source register: Preliminary mapping committed; all entries UNVERIFIED
+- Full source collation: Pending
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial and Urdu/Arabic review: Pending
 - Publication: Not started
 
 ## Editorial Notes
