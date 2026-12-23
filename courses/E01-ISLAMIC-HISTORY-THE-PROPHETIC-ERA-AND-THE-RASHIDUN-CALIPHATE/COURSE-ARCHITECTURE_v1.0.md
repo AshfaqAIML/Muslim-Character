@@ -92,7 +92,7 @@ never declare religious content approved.
 
 ## Current production note — 23 December 2026
 
-Initial Urdu-first working packages are committed for Chapters 01–05. The course has 5/14 learner manuscripts, 5/14 instructor keys, 5/14 preliminary source registers and 10 SVG working visuals; 0 manuscripts are approved. All source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions.
+Initial Urdu-first working packages are committed for Chapters 01–07. The course has 7/14 learner manuscripts, 7/14 instructor keys, 7/14 preliminary source registers and 14 SVG working visuals; 0 manuscripts are approved. All source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions.
 
 
 ## Chapter 03 boundary note — 23 December 2026
@@ -113,3 +113,8 @@ E01 Chapter 05 deepens the social and institutional analysis introduced in Chapt
 ## Chapter 06 boundary note — 23 December 2026
 
 E01 Chapter 06 surveys the chronology of major Madinan events and extracts carefully qualified lessons about patience, consultation, treaty observance, diplomacy and responsible collective action. It uses broad dates and keeps exact event details subject to source collation. E01 Chapter 05 retains the detailed treaty/social organisation and Banu Qaynuqa, Nadir and Qurayza source-critical analysis. E01 Chapter 07 retains the Farewell Pilgrimage, final days and Prophetic legacy. All Chapter 06 sources remain UNVERIFIED.
+
+
+## Chapter 07 boundary note — 23 December 2026
+
+E01 Chapter 07 concludes Volume I with the Farewell Hajj, transmitted farewell addresses, the final illness and death, the initial succession process, and the scripture/community/ethical dimensions of the Prophetic legacy. It distinguishes the wording of Sahih Muslim 1218a from the separate Muwatta Malik balagh concerning the Book and Sunnah. The detailed Rashidun caliphate history begins in Chapter 08. All Chapter 07 source entries remain UNVERIFIED.
