@@ -56,7 +56,7 @@
 | Prerequisites | A02, D01 and D04 |
 | Primary discipline | Comparative religion and interfaith studies |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Chapters 01–06 initial working packages committed (6/14); Chapters 07–14 outline-only; review pending |
+| Current production state | Chapters 01–07 initial working packages committed (7/14); Chapters 08–14 outline-only; review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -649,11 +649,13 @@ Why it belongs here: the chapter carries its part's purpose — compare islam wi
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Islam and Other Traditions (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 16–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first seven-file working package committed — review pending.
 
 **Educational purpose**
 
 Study Buddhism's history and core teachings.
+
+**Current production status (23 December 2026):** Initial Urdu-first seven-file working package committed on main: learner manuscript, instructor answer key, preliminary source register, two original SVG working visuals, chapter README and pending-work checklist. The source register is preliminary; no source has been marked VERIFIED by a human reviewer. Specialist and publication review remains pending.
 Follows Chapter 6 ("Hindu Traditions: Diversity and Major Schools"); prepares the ground for Chapter 8 ("Other Religious and Philosophical Traditions").
 Why it belongs here: the chapter carries its part's purpose — compare islam with judaism, christianity, hinduism, buddhism and new movements — within the course's discipline (Comparative religion and interfaith studies).
 
@@ -717,9 +719,9 @@ Why it belongs here: the chapter carries its part's purpose — compare islam wi
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (both committed as working assets; browser, Urdu RTL, print and screen-reader checks pending).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial learner manuscript, instructor key, source register, README, pending-work checklist and two SVG working visuals committed; source collation and Buddhist Studies, tradition-specific monastic/community, South Asian history, Navayāna, Islamic tafsir, comparative-religion, educational and editorial reviews pending; publication not started.
 
 ---
 
@@ -1474,7 +1476,7 @@ The following remain open. None of them is settled by the existence of this plan
 | The academic comparative-religion references are not yet assembled. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 | No pathway edition is currently mapped to this course in its architecture. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Chapters 01–06 each have an initial seven-file working package (learner manuscript, instructor key, preliminary source register, two SVGs, chapter README and pending-work checklist); Chapters 07–14 remain outline-only. Six learner manuscripts, six instructor keys, six preliminary source registers and twelve SVG working visuals are committed; approved manuscripts: 0/14. This is an initial editorial draft, not scholarly approval or publication clearance. Source collation, qualified comparative-religion and Islamic scholarly review, education, safeguarding, Urdu/Arabic, accessibility, editorial and publication gates remain open.
+Current production state of this course: Chapters 01–07 each have an initial seven-file working package (learner manuscript, instructor key, preliminary source register, two SVGs, chapter README and pending-work checklist); Chapters 08–14 remain outline-only. Seven learner manuscripts, seven instructor keys, seven preliminary source registers and fourteen SVG working visuals are committed; approved manuscripts: 0/14. This is an initial editorial draft, not scholarly approval or publication clearance. Source collation, qualified comparative-religion and Islamic scholarly review, education, safeguarding, Urdu/Arabic, accessibility, editorial and publication gates remain open.
 
 ---
 
