@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned architecture; Chapters 08–12 have initial seven-file working packages.** Chapters 13–14 remain outline-only. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Planned architecture; Chapters 08–13 have initial seven-file working packages.** Chapter 14 remains outline-only. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
@@ -80,4 +80,4 @@ The chapter-to-volume allocation above is a **new editorial proposal** (decision
 
 ## Current production status — 23 December 2026
 
-Chapters 08–12 each have an initial seven-file Urdu-first working package committed: Chapter 08 — *Abu Bakr al-Siddiq and Early Leadership*; Chapter 09 — *Umar ibn al-Khattab and Administrative Development*; Chapter 10 — *Uthman ibn Affan and the Expansion of the Muslim World*; Chapter 11 — *Ali ibn Abi Talib and the Challenges of Early Governance*; and Chapter 12 — *The Political and Social Developments of the Early Community*. Chapters 11 and 12 follow the course-wide expanded editorial depth standard. This is **5/7 Volume II packages** and **12/14 course packages**. Chapters 13–14 remain outline-only. All source entries are UNVERIFIED; 0 manuscripts are approved. DOCX/PDF production, website integration, specialist review and publication gates remain outstanding. The proposed chapter-to-volume allocation remains subject to D-03 curriculum-owner decision.
+Chapters 08–13 each have an initial seven-file Urdu-first working package committed. Chapters 11–13 follow the course-wide expanded editorial depth standard. This is **6/7 Volume II packages** and **13/14 course packages**. Chapter 14 remains outline-only. All source entries are UNVERIFIED; 0 manuscripts are approved. DOCX/PDF production, website integration, specialist review and publication gates remain outstanding. The proposed chapter-to-volume allocation remains subject to D-03 curriculum-owner decision.
