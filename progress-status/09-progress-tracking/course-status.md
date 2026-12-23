@@ -3169,8 +3169,21 @@ No party or candidate is endorsed. No Qur'anic Arabic, translated verse, Hadith 
 
 **Chapter 02 — The Prophetic Mission and the First Muslims — نبوی مشن اور اولین مسلمان** now also has an initial seven-file Urdu-first working package committed on `main`, with its learner manuscript, instructor key, preliminary source register, README, pending-work checklist and two original SVG visuals. It cross-references A07's first-revelation chapter and focuses on community formation, varied social positions, early learning methods and invitation.
 
-**E01 progress:** 2/14 learner manuscripts; 2/14 instructor keys; 2/14 preliminary source registers; 4 original SVG working visuals; **0 approved manuscripts**. Volume I has 2/7 initial packages; Chapters 03–07 remain outline-only and all seven Volume II chapter manuscripts remain outline-only.
+**E01 progress after Chapter 03:** 3/14 learner manuscripts; 3/14 instructor keys; 3/14 preliminary source registers; 6 original SVG working visuals; **0 approved manuscripts**. Volume I has 3/7 initial packages; Chapters 04–07 remain outline-only and all seven Volume II chapter manuscripts remain outline-only.
 
 All references remain UNVERIFIED. Full source and edition collation, early Islamic history and sira specialist review, Hadith/Qur'an review, women's history, Urdu/Arabic proofreading, educational and safeguarding review, SVG rendering/accessibility, production and publication gates remain OPEN. D-03 volume placement and D-04 parts grouping remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
 
-**Next E01 chapter:** Chapter 03 — *The Makkah Period*.
+**Next E01 chapter:** Chapter 04 — *The Hijrah and the Madinah Community*.
+
+
+## E01 — Chapter 03 initial working package — 23 December 2026
+
+**The Makkah Period — مکی دور** now has an initial seven-file Urdu-first working package committed on `main`: learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals. The package covers the boycott and Year of Sorrow, martyrs of the Makkan years, the Abyssinia migrations, themes and literary features of Makkan revelation, patience and character formation. It preserves the A07 boundary: A07 Chapter 06 owns detailed persecution and martyr biographies; A07 Chapter 07 owns the detailed Abyssinia migration narrative.
+
+The manuscript does not present the boycott as an unquestioned, fully documented physical siege. It notes that the traditional migration account and the specific Negus court-weeping narrative are separate historical questions, and it records modern disagreement between Hylén (2024) and Reynolds (2026). Makki/Madani classification is explained with its methodological limits. No Qur'anic Arabic, Urdu translation, Hadith wording, historical speech or poem is quoted.
+
+**E01 progress:** 3/14 learner manuscripts; 3/14 instructor keys; 3/14 preliminary source registers; 6 original SVG working visuals; **0 approved manuscripts**. Volume I has 3/7 initial packages; Chapters 04–07 remain outline-only and all seven Volume II chapter manuscripts remain outline-only.
+
+All sources remain UNVERIFIED. Printed-source collation, Seerah/Hadith/Qur'an/tafsir review, early Islamic history and Aksumite specialist review, Qur'anic literary/chronological review, Urdu/Arabic proofreading, education and safeguarding review, SVG rendering/accessibility, production and publication gates remain OPEN. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
+
+**Next E01 chapter:** Chapter 04 — *The Hijrah and the Madinah Community*.
