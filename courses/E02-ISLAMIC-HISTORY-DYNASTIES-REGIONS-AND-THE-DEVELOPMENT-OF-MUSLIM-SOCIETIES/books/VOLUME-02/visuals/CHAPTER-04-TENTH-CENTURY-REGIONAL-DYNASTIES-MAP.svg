@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 900" role="img" aria-labelledby="title desc">
+  <title id="title">دسویں صدی کی علاقائی مسلم سلطنتیں: ایک زمانی و جغرافیائی جھلک</title>
+  <desc id="desc">ایک غیر پیمائشی علاقائی خاکہ جس میں دسویں صدی کے مختلف اوقات میں عباسی بغداد، سامانی بخارا و ماوراء النہر، ابھرتی غزنوی غزنی، ادریسی مغربِ اقصیٰ، فاطمی افریقیہ، اخشیدی مصر اور اموی قرطبہ دکھائے گئے ہیں۔ اغلبی 800 تا 909 اور طولونی 868 تا 905 کو الگ سابقہ ادوار کے طور پر دکھایا گیا ہے، نہ کہ دسویں صدی کے مستقل ہم عصر حکمرانوں کے طور پر۔ یہ جدید سرحدوں یا درست پیمانے کا نقشہ نہیں۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8f5ee"/>
+      <stop offset="1" stop-color="#e9eff2"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#587184"/>
+    </marker>
+  </defs>
+  <rect width="1300" height="900" fill="url(#bg)"/>
+  <text x="650" y="54" text-anchor="middle" font-size="32" font-family="Noto Naskh Arabic, serif" fill="#1f354a">دسویں صدی کی علاقائی مسلم سلطنتیں</text>
+  <text x="650" y="87" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#627386">A changing 10th-century snapshot · schematic, not to scale · not modern borders</text>
+
+  <rect x="65" y="140" width="1170" height="590" rx="26" fill="#ffffff" stroke="#c5d0d8" stroke-width="2"/>
+  <text x="650" y="176" text-anchor="middle" font-size="19" font-family="Noto Naskh Arabic, serif" fill="#39546a">مختلف علاقائی مراکز — ایک ہی سلطنت نہیں</text>
+
+  <rect x="105" y="225" width="290" height="115" rx="17" fill="#eee4d8" stroke="#a98558" stroke-width="3"/>
+  <text x="250" y="263" text-anchor="middle" font-size="26" font-family="Noto Naskh Arabic, serif" fill="#624629">مغربِ اقصیٰ</text>
+  <text x="250" y="294" text-anchor="middle" font-size="17" fill="#765d3c">ادریسی خاندان</text>
+  <text x="250" y="319" text-anchor="middle" font-size="14" fill="#765d3c">789–تقریباً 974ء</text>
+
+  <rect x="105" y="390" width="290" height="115" rx="17" fill="#e6e5ef" stroke="#9285ae" stroke-width="3"/>
+  <text x="250" y="428" text-anchor="middle" font-size="26" font-family="Noto Naskh Arabic, serif" fill="#4c4269">افریقیہ</text>
+  <text x="250" y="459" text-anchor="middle" font-size="17" fill="#645a7d">فاطمی اقتدار</text>
+  <text x="250" y="484" text-anchor="middle" font-size="14" fill="#645a7d">909ء کے بعد؛ 969ء میں مصر</text>
+
+  <rect x="445" y="225" width="290" height="115" rx="17" fill="#e1ebed" stroke="#789da4" stroke-width="3"/>
+  <text x="590" y="263" text-anchor="middle" font-size="26" font-family="Noto Naskh Arabic, serif" fill="#31535b">بغداد / عراق</text>
+  <text x="590" y="294" text-anchor="middle" font-size="17" fill="#4b6c73">عباسی خلافت</text>
+  <text x="590" y="319" text-anchor="middle" font-size="14" fill="#4b6c73">منصب برقرار؛ عملی اختیار بدلتا رہا</text>
+
+  <rect x="445" y="390" width="290" height="115" rx="17" fill="#f0e5df" stroke="#ba8c7a" stroke-width="3"/>
+  <text x="590" y="428" text-anchor="middle" font-size="26" font-family="Noto Naskh Arabic, serif" fill="#6a3e32">مصر</text>
+  <text x="590" y="459" text-anchor="middle" font-size="17" fill="#83594d">اخشیدی خاندان</text>
+  <text x="590" y="484" text-anchor="middle" font-size="14" fill="#83594d">935–969ء</text>
+
+  <rect x="785" y="225" width="390" height="115" rx="17" fill="#e4ebdc" stroke="#90a477" stroke-width="3"/>
+  <text x="980" y="263" text-anchor="middle" font-size="26" font-family="Noto Naskh Arabic, serif" fill="#435b30">ماوراء النہر / بخارا</text>
+  <text x="980" y="294" text-anchor="middle" font-size="17" fill="#5d7549">سامانی خاندان</text>
+  <text x="980" y="319" text-anchor="middle" font-size="14" fill="#5d7549">9ویں صدی سے؛ 999ء کے بعد زوال</text>
+
+  <rect x="785" y="390" width="390" height="115" rx="17" fill="#e9e2f0" stroke="#9d88b4" stroke-width="3"/>
+  <text x="980" y="428" text-anchor="middle" font-size="26" font-family="Noto Naskh Arabic, serif" fill="#59446f">غزنی / مشرقی خراسان</text>
+  <text x="980" y="459" text-anchor="middle" font-size="17" fill="#735c87">ابھرتی غزنوی طاقت</text>
+  <text x="980" y="484" text-anchor="middle" font-size="14" fill="#735c87">الپتگین 961ء؛ سبکتگین 977ء</text>
+
+  <rect x="105" y="555" width="290" height="115" rx="17" fill="#e5e9f1" stroke="#8395b6" stroke-width="3"/>
+  <text x="250" y="593" text-anchor="middle" font-size="26" font-family="Noto Naskh Arabic, serif" fill="#3d4e70">قرطبہ / اندلس</text>
+  <text x="250" y="624" text-anchor="middle" font-size="17" fill="#536687">اموی خلافت</text>
+  <text x="250" y="649" text-anchor="middle" font-size="14" fill="#536687">929ء سے؛ تفصیل باب 05 میں</text>
+
+  <rect x="445" y="555" width="730" height="115" rx="17" fill="#faf7f0" stroke="#c9bda8" stroke-width="2"/>
+  <text x="810" y="590" text-anchor="middle" font-size="21" font-family="Noto Naskh Arabic, serif" fill="#55472f">نویں صدی کے سابقہ ادوار — دسویں صدی میں ختم</text>
+  <text x="810" y="623" text-anchor="middle" font-size="17" fill="#725f43">اغلبی امارت: 800–909ء</text>
+  <text x="810" y="650" text-anchor="middle" font-size="17" fill="#725f43">طولونی مصر: 868–905ء</text>
+
+  <path d="M395 282 C415 282 425 282 445 282 M735 282 C755 282 765 282 785 282 M590 340 L590 390 M980 340 L980 390 M395 445 C415 445 425 445 445 445 M735 445 C755 445 765 445 785 445" stroke="#587184" stroke-width="2.5" stroke-dasharray="8 7" fill="none" marker-end="url(#arr)"/>
+  <text x="650" y="705" text-anchor="middle" font-size="15" fill="#607588">ڈیش والی لکیریں صرف علاقائی قربت/سیاق دکھاتی ہیں؛ سیاسی اتحاد یا براہ راست حکومتی کنٹرول نہیں۔</text>
+
+  <rect x="75" y="775" width="1150" height="75" rx="14" fill="#fff" stroke="#c5d0d8"/>
+  <text x="650" y="806" text-anchor="middle" font-size="18" font-family="Noto Naskh Arabic, serif" fill="#344d61">اہم احتیاط: 900ء، 950ء اور 999ء کے نقشے مختلف ہوں گے۔ تاریخ کے بغیر سرحدی نقشہ گمراہ کر سکتا ہے۔</text>
+  <text x="650" y="832" text-anchor="middle" font-size="13" fill="#617487">Source basis: preliminary register C04-01–16, M04-01–23; all entries remain UNVERIFIED pending collation.</text>
+</svg>
