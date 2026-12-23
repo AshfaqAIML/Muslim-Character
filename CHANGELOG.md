@@ -1257,3 +1257,6 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Updated the Chapter 03 controlling outline, consolidated E01 outline, Volume I chapter index and book specification, course README and architecture, central course directory, progress dashboard, architecture tracker, pending-work ledger and changelog.
 - All source collation, Seerah/Hadith/Qur'an/tafsir, specialist historical, educational, Urdu/Arabic, safeguarding, accessibility, production and publication review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
 - E01 progress: 3/14 learner manuscripts, 3/14 instructor keys, 3/14 preliminary source registers, 6 SVG working visuals, 0 approved manuscripts. Next: Chapter 04 — *The Hijrah and the Madinah Community*.
+
+
+- Editorial source terminology correction for E01 Chapter 03: the learner manuscript now uses the usual early-source clan wording **Banū Hāshim and Banū al-Muṭṭalib**. The preliminary register records the variant wording in Riaz (2024) and leaves the exact Arabic-edition check open.
