@@ -84,4 +84,4 @@ Specialist Central Asian, Maghribi, Egyptian, numismatic, legal-history and pilg
 - Browser rendering, print, RTL and accessibility inspection: pending.
 - D-03 volume allocation and D-04 parts grouping remain curriculum-owner decisions.
 
-**Next in sequence:** Chapter 05 — Muslim Spain and Al-Andalus.
+**Next in sequence:** Chapter 06 — North African Muslim Societies.
