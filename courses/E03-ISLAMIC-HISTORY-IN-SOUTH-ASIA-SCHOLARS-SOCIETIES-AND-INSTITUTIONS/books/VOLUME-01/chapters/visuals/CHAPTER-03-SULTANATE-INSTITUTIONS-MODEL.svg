@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">سلطنتِ دہلی کے اداروں کا خاکہ — Sultanate institutions</title>
+<desc id="desc">A conceptual diagram linking the Sultan and central offices to provincial muqtis, revenue, army, local institutions, markets and agricultural production. It shows relationships, not a uniform blueprint for every reign.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#536174"/></marker></defs>
+<rect width="1200" height="820" fill="#f8f6f0"/>
+<text x="600" y="58" text-anchor="middle" font-size="34" font-family="sans-serif" fill="#17243a">سلطنتی ادارے اور ان کے روابط</text>
+<text x="600" y="96" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#536174">Conceptual model — arrangements changed across reigns and regions</text>
+<g font-family="sans-serif" text-anchor="middle">
+<rect x="450" y="135" width="300" height="90" rx="18" fill="#e5eaf2" stroke="#425d7a" stroke-width="3"/>
+<text x="600" y="173" font-size="25" fill="#17243a">سلطان / مرکزی اقتدار</text><text x="600" y="203" font-size="16" fill="#34445b">حکمرانی، تقرری، فوجی فیصلے</text>
+<rect x="70" y="300" width="240" height="110" rx="16" fill="#e7eee5" stroke="#567b63" stroke-width="3"/>
+<text x="190" y="342" font-size="23" fill="#17243a">دیوانِ وزارت</text><text x="190" y="372" font-size="17" fill="#34445b">مالیات اور خزانہ</text>
+<rect x="350" y="300" width="240" height="110" rx="16" fill="#f2e8d8" stroke="#9a7446" stroke-width="3"/>
+<text x="470" y="342" font-size="23" fill="#17243a">دیوانِ عرض</text><text x="470" y="372" font-size="17" fill="#34445b">فوجی انتظام و ریکارڈ</text>
+<rect x="630" y="300" width="240" height="110" rx="16" fill="#eee5f2" stroke="#80628f" stroke-width="3"/>
+<text x="750" y="342" font-size="23" fill="#17243a">دیوانِ انشا</text><text x="750" y="372" font-size="17" fill="#34445b">شاہی مراسلت و فرمان</text>
+<rect x="910" y="300" width="220" height="110" rx="16" fill="#f3e3df" stroke="#a15b50" stroke-width="3"/>
+<text x="1020" y="342" font-size="23" fill="#17243a">قضا و دیگر شعبے</text><text x="1020" y="372" font-size="17" fill="#34445b">عدالتی/انتظامی امور</text>
+<rect x="390" y="520" width="420" height="115" rx="18" fill="#e4edf0" stroke="#477787" stroke-width="3"/>
+<text x="600" y="563" font-size="25" fill="#17243a">مختی / اقطاع دار</text><text x="600" y="594" font-size="18" fill="#34445b">مقررہ علاقے میں محصول اور فوجی ذمہ داریاں</text>
+<rect x="70" y="690" width="300" height="85" rx="16" fill="#f1e5d8" stroke="#8b623e" stroke-width="3"/>
+<text x="220" y="724" font-size="22" fill="#17243a">زرعی پیداوار و کسان</text><text x="220" y="751" font-size="16" fill="#34445b">محصول کی بنیادی بنیاد</text>
+<rect x="450" y="690" width="300" height="85" rx="16" fill="#e7eee5" stroke="#567b63" stroke-width="3"/>
+<text x="600" y="724" font-size="22" fill="#17243a">فوج اور قلعے</text><text x="600" y="751" font-size="16" fill="#34445b">دفاع، مہمات، رسد</text>
+<rect x="830" y="690" width="300" height="85" rx="16" fill="#eee5f2" stroke="#80628f" stroke-width="3"/>
+<text x="980" y="724" font-size="22" fill="#17243a">بازار و شہری مراکز</text><text x="980" y="751" font-size="16" fill="#34445b">تجارت، کاریگر، خدمات</text>
+</g>
+<g stroke="#536174" stroke-width="3" fill="none" marker-end="url(#arrow)">
+<path d="M520 225 L190 292"/><path d="M570 225 L470 292"/><path d="M630 225 L750 292"/><path d="M680 225 L1020 292"/>
+<path d="M190 410 L430 520"/><path d="M470 410 L520 520"/><path d="M750 410 L760 520"/><path d="M1020 410 L780 520"/>
+<path d="M480 635 L260 690"/><path d="M600 635 L600 680"/><path d="M720 635 L940 690"/>
+</g>
+<text x="600" y="800" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#536174">یہ تدریسی خاکہ ہے؛ کسی ایک سلطان کے دور کا مکمل آئینی نقشہ نہیں۔</text>
+</svg>
