@@ -9,18 +9,18 @@ This is the D08 course architecture workspace. **Chapters 01–03 have initial U
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
 
-- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (14 chapter outlines) · [Volume I chapter index](books/VOLUME-01/chapters/README.md) (Chapters 01–04 initial packages)
+- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (14 chapter outlines) · [Volume I chapter index](books/VOLUME-01/chapters/README.md) (Chapters 01–05 initial packages)
 
 ## Quick facts
 
 - Core textbook: *Understanding Religious Diversity: Islam, Other Faiths and Responsible Dialogue*
 - Planned volumes: 1 · Planned chapters: 14
 - Target age: 16–25 · Prerequisites: A02, D01 and D04
-- Status: **Initial drafting — Chapter 04/14 packages committed; review pending**
+- Status: **Initial drafting — Chapter 05/14 packages committed; review pending**
 
 ## Current production status
 
-Chapters 01–04 each have an initial seven-file working package: [Chapter 01 — What Is the Study of Religion?](books/VOLUME-01/chapters/CHAPTER-01-WHAT-IS-THE-STUDY-OF-RELIGION.md), [Chapter 02 — Approaching Other Faiths Responsibly](books/VOLUME-01/chapters/CHAPTER-02-APPROACHING-OTHER-FAITHS-RESPONSIBLY.md), and [Chapter 03 — Islam: Central Beliefs and Practices](books/VOLUME-01/chapters/CHAPTER-03-ISLAM-CENTRAL-BELIEFS-AND-PRACTICES.md) and [Chapter 04 — Judaism: History and Foundational Traditions](books/VOLUME-01/chapters/CHAPTER-04-JUDAISM-HISTORY-AND-FOUNDATIONAL-TRADITIONS.md). All four source registers remain preliminary; no source has been marked VERIFIED by an appointed human reviewer. The proposed one-volume allocation (D-03) and proposed three-part grouping (D-04) remain subject to curriculum-owner approval.
+Chapters 01–05 each have an initial seven-file working package: [Chapter 01 — What Is the Study of Religion?](books/VOLUME-01/chapters/CHAPTER-01-WHAT-IS-THE-STUDY-OF-RELIGION.md), [Chapter 02 — Approaching Other Faiths Responsibly](books/VOLUME-01/chapters/CHAPTER-02-APPROACHING-OTHER-FAITHS-RESPONSIBLY.md), [Chapter 03 — Islam: Central Beliefs and Practices](books/VOLUME-01/chapters/CHAPTER-03-ISLAM-CENTRAL-BELIEFS-AND-PRACTICES.md), [Chapter 04 — Judaism: History and Foundational Traditions](books/VOLUME-01/chapters/CHAPTER-04-JUDAISM-HISTORY-AND-FOUNDATIONAL-TRADITIONS.md), and [Chapter 05 — Christianity: History, Scriptures and Beliefs](books/VOLUME-01/chapters/CHAPTER-05-CHRISTIANITY-HISTORY-SCRIPTURES-AND-BELIEFS.md). All five source registers remain preliminary; no source has been marked VERIFIED by an appointed human reviewer. The proposed one-volume allocation (D-03) and proposed three-part grouping (D-04) remain subject to curriculum-owner approval.
 
 ## How to write a chapter here
 
@@ -31,4 +31,4 @@ Chapters 01–04 each have an initial seven-file working package: [Chapter 01 �
 5. Submit for educational, editorial and scholarly review — no self-approval.
 
 
-**Next chapter in sequence:** Chapter 05 — *Christianity: History, Scriptures and Beliefs*.
+**Next chapter in sequence:** Chapter 06 — *Hindu Traditions: Diversity and Major Schools*.
