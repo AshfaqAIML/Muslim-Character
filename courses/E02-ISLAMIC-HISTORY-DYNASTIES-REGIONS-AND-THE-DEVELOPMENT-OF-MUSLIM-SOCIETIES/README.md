@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E02
 
-This is the E02 course and manuscript workspace. Chapter 01 — *The Umayyad Period* — now has an initial expanded seven-file Urdu-first working package committed. Chapters 02–15 remain at outline stage. No chapter has been approved or released as final teaching material.
+This is the E02 course and manuscript workspace. Chapters 01–02 — *The Umayyad Period* and *The Abbasid Revolution* — now have initial expanded seven-file Urdu-first working packages committed. Chapters 03–15 remain at outline stage. No chapter has been approved or released as final teaching material.
 
 ## Documents
 
@@ -10,7 +10,7 @@ This is the E02 course and manuscript workspace. Chapter 01 — *The Umayyad Per
 - [Editorial depth standard](EDITORIAL-DEPTH-STANDARD.md) — expanded historical manuscript requirements for Chapters 01–15
 - Volume specifications and chapter outlines:
 
-- [Volume I — Umayyads and Abbasids](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapter 01 initial package; Chapters 02–03 outline-only)
+- [Volume I — Umayyads and Abbasids](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 01–02 initial packages; Chapter 03 outline-only)
 - [Volume II — Regional Muslim Civilisations](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (6 chapter outlines)
 - [Volume III — Ottoman, Safavid and Mughal Developments](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (6 chapter outlines)
 
@@ -19,7 +19,7 @@ This is the E02 course and manuscript workspace. Chapter 01 — *The Umayyad Per
 - Core textbook: *The Muslim World Through History: Dynasties, Societies and Intellectual Movements*
 - Planned volumes: 3 · Planned chapters: 15
 - Target age: 14–25 · Prerequisites: E01
-- Status: **Initial drafting underway — Chapter 01 of 15 has a seven-file working package; 0 approved manuscripts**
+- Status: **Initial drafting underway — Chapters 01–02 of 15 have seven-file working packages; 0 approved manuscripts**
 
 ## How to write a chapter here
 
@@ -32,9 +32,9 @@ This is the E02 course and manuscript workspace. Chapter 01 — *The Umayyad Per
 
 ## Current production position — 23 December 2026
 
-- **Course progress:** 1/15 learner manuscripts, 1/15 instructor answer keys, 1/15 preliminary source registers and 2 original SVG working visuals.
-- **Volume I:** 1/3 initial chapter packages; Chapters 02–03 remain outline-only.
+- **Course progress:** 2/15 learner manuscripts, 2/15 instructor answer keys, 2/15 preliminary source registers and 4 original SVG working visuals.
+- **Volume I:** 2/3 initial chapter packages; Chapter 03 remains outline-only.
 - **Volumes II–III:** outline-only; no chapter manuscript packages yet.
-- **Review:** All Chapter 01 source entries remain UNVERIFIED; specialist, educational, Urdu/Arabic, safeguarding, accessibility, production and publication gates remain open.
-- **Next chapter:** Chapter 02 — *The Abbasid Revolution*.
+- **Review:** All Chapter 01–02 source entries remain UNVERIFIED; specialist, educational, Urdu/Arabic, safeguarding, accessibility, production and publication gates remain open.
+- **Next chapter:** Chapter 03 — *Abbasid Baghdad and Intellectual Institutions*.
 - **Governance:** Proposed chapter-to-volume allocation (D-03) and proposed parts grouping (D-04) remain curriculum-owner decisions.
