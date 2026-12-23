@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+  <title id="title">عباسی بغداد کے علمی ادارے اور علم کا نیٹ ورک</title>
+  <desc id="desc">ایک غیر پیمائشی نیٹ ورک خاکہ جس میں بغداد کے کتب خانے، کتابی بازار اور ورّاق، مساجد کے درس، نجی مجالس، مترجم حلقے، شفاخانے اور فلکیاتی مشاہدات کو علم کی پیداوار و ترسیل کے ایک دوسرے سے جڑے حصوں کے طور پر دکھایا گیا ہے۔ بیرونی علمی روابط حران، سمرقند، دمشق، بصرہ اور دیگر علاقوں تک جاتے ہیں۔ مخصوص عمارتوں کے درست تاریخی مقامات کی نشاندہی مقصود نہیں۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8f5ee"/>
+      <stop offset="1" stop-color="#e8eef1"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#45657a"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="850" fill="url(#bg)"/>
+  <text x="600" y="55" text-anchor="middle" font-size="32" font-family="Noto Naskh Arabic, serif" fill="#1f3247">عباسی بغداد: علمی ادارے اور علم کا نیٹ ورک</text>
+  <text x="600" y="88" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#607184">Knowledge network, not a precise city map or a single institutional campus</text>
+
+  <rect x="370" y="130" width="460" height="600" rx="26" fill="#e4e9e7" stroke="#9eaaa6" stroke-width="3"/>
+  <text x="600" y="164" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#243f42">بغداد — مربوط علمی ماحول</text>
+  <text x="600" y="190" text-anchor="middle" font-size="14" fill="#52686a">Baghdad as a hub, not the only centre</text>
+
+  <rect x="430" y="220" width="340" height="82" rx="15" fill="#fff" stroke="#8274a6" stroke-width="3"/>
+  <text x="600" y="252" text-anchor="middle" font-size="23" font-family="Noto Naskh Arabic, serif" fill="#43355e">کتب خانے اور بیت الحکمہ</text>
+  <text x="600" y="279" text-anchor="middle" font-size="14" fill="#685d81">Libraries and courtly book collections</text>
+
+  <rect x="420" y="350" width="160" height="94" rx="14" fill="#fff" stroke="#4c8690" stroke-width="3"/>
+  <text x="500" y="384" text-anchor="middle" font-size="21" font-family="Noto Naskh Arabic, serif" fill="#26545a">مسجدی درس</text>
+  <text x="500" y="412" text-anchor="middle" font-size="13" fill="#476e72">Mosque circles</text>
+
+  <rect x="620" y="350" width="160" height="94" rx="14" fill="#fff" stroke="#4c8690" stroke-width="3"/>
+  <text x="700" y="384" text-anchor="middle" font-size="21" font-family="Noto Naskh Arabic, serif" fill="#26545a">ورّاق اور بازار</text>
+  <text x="700" y="412" text-anchor="middle" font-size="13" fill="#476e72">Scribes and book trade</text>
+
+  <rect x="420" y="500" width="160" height="94" rx="14" fill="#fff" stroke="#b08b4f" stroke-width="3"/>
+  <text x="500" y="534" text-anchor="middle" font-size="21" font-family="Noto Naskh Arabic, serif" fill="#654a20">شفاخانہ</text>
+  <text x="500" y="562" text-anchor="middle" font-size="13" fill="#80683d">Bimaristan / medicine</text>
+
+  <rect x="620" y="500" width="160" height="94" rx="14" fill="#fff" stroke="#b08b4f" stroke-width="3"/>
+  <text x="700" y="534" text-anchor="middle" font-size="21" font-family="Noto Naskh Arabic, serif" fill="#654a20">رصدی سرگرمی</text>
+  <text x="700" y="562" text-anchor="middle" font-size="13" fill="#80683d">Astronomical observation</text>
+
+  <rect x="470" y="635" width="260" height="66" rx="14" fill="#fff" stroke="#7c9b78" stroke-width="3"/>
+  <text x="600" y="663" text-anchor="middle" font-size="22" font-family="Noto Naskh Arabic, serif" fill="#345633">مترجمین اور علمی حلقے</text>
+  <text x="600" y="687" text-anchor="middle" font-size="13" fill="#577455">Translators, patrons and scholars</text>
+
+  <path d="M600 302 L500 350 M600 302 L700 350 M500 444 L500 500 M700 444 L700 500 M500 444 L555 635 M700 444 L645 635 M500 594 L555 635 M700 594 L645 635" stroke="#45657a" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+
+  <rect x="55" y="240" width="240" height="95" rx="16" fill="#f2e9db" stroke="#b69b77" stroke-width="2"/>
+  <text x="175" y="278" text-anchor="middle" font-size="22" font-family="Noto Naskh Arabic, serif" fill="#59452d">سمرقند</text>
+  <text x="175" y="306" text-anchor="middle" font-size="14" fill="#725b3c">Paper and book materials</text>
+
+  <rect x="55" y="415" width="240" height="95" rx="16" fill="#e8e3ef" stroke="#9e91b5" stroke-width="2"/>
+  <text x="175" y="453" text-anchor="middle" font-size="22" font-family="Noto Naskh Arabic, serif" fill="#4e4368">حرّان</text>
+  <text x="175" y="481" text-anchor="middle" font-size="14" fill="#6d6283">Scholars and language networks</text>
+
+  <rect x="905" y="240" width="240" height="95" rx="16" fill="#e5edf2" stroke="#8ea9ba" stroke-width="2"/>
+  <text x="1025" y="278" text-anchor="middle" font-size="22" font-family="Noto Naskh Arabic, serif" fill="#355469">بصرہ</text>
+  <text x="1025" y="306" text-anchor="middle" font-size="14" fill="#526e7e">Medicine, language and learning</text>
+
+  <rect x="905" y="415" width="240" height="95" rx="16" fill="#f0e4e2" stroke="#c39a91" stroke-width="2"/>
+  <text x="1025" y="453" text-anchor="middle" font-size="22" font-family="Noto Naskh Arabic, serif" fill="#663c35">دمشق</text>
+  <text x="1025" y="481" text-anchor="middle" font-size="14" fill="#81584f">Astronomical observations</text>
+
+  <rect x="905" y="590" width="240" height="95" rx="16" fill="#e8ece0" stroke="#9eaa84" stroke-width="2"/>
+  <text x="1025" y="628" text-anchor="middle" font-size="22" font-family="Noto Naskh Arabic, serif" fill="#465b2f">دیگر مراکز</text>
+  <text x="1025" y="656" text-anchor="middle" font-size="14" fill="#64764f">Regional scholarly networks</text>
+
+  <path d="M295 286 C335 286 340 260 430 260 M295 462 C345 462 360 395 420 395 M770 260 C840 260 850 286 905 286 M780 545 C835 545 845 462 905 462 M780 655 C840 655 850 638 905 638" stroke="#78909e" stroke-width="3" stroke-dasharray="8 7" fill="none" marker-end="url(#arrow)"/>
+
+  <rect x="80" y="765" width="1040" height="54" rx="13" fill="#fff" stroke="#c3cdd2"/>
+  <text x="600" y="798" text-anchor="middle" font-size="17" font-family="Noto Naskh Arabic, serif" fill="#344c5b">اہم احتیاط: یہ باہمی روابط کا تعلیمی خاکہ ہے؛ تاریخی عمارتوں کے اصل مقامات یا تمام سرگرمیوں کی یکساں تاریخ نہیں۔</text>
+</svg>
