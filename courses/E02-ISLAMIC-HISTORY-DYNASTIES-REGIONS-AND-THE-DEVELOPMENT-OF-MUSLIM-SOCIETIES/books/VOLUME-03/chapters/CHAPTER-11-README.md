@@ -100,4 +100,4 @@ Specialist review is required in Safavid Iran, Twelver Shi'ism, Qizilbash histor
 - Website/CMS integration: not performed.
 - D-03 volume allocation and D-04 parts grouping remain open curriculum-owner decisions.
 
-**Next in sequence:** Chapter 12 — Trade, Travel and Knowledge Networks.
+**Next in sequence:** Chapter 13 — Education and Religious Scholarship.
