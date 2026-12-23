@@ -1,3 +1,22 @@
+## D08 — Chapter 11 pending verification and review — 23 December 2026
+
+- [ ] Select the controlling Mushaf and approved Urdu translation; obtain qualified South Asian Ahl-e-Sunnat/Hanafi review of 2:256 and related tafsir.
+- [ ] Verify the reports on the background of 2:256; do not assert one sabab al-nuzul as exclusive without source review.
+- [ ] Verify Sahih al-Bukhari 13 and Sahih Muslim 45a/45b in the selected printed hadith edition; record Arabic variants, numbering and commentary.
+- [ ] Obtain Hanafi fiqh review of apostasy passages in *al-Hidayah* and its commentaries; compare with Ibn Rushd and other schools without flattening differences.
+- [ ] Commission Islamic legal-history review of the relationship among apostasy, belief change, political rebellion, warfare and state authority.
+- [ ] Review classical blasphemy/sabb terminology and school-specific rulings; ensure all historical claims are limited to their sources and periods.
+- [ ] Review dhimmi and musta'min with classical Hanafi sources and a historian; describe both protection and unequal legal status.
+- [ ] Source-critically review the Constitution of Medina and Hudaybiyyah material.
+- [ ] Read Saeed, Emon, Lecker, Arjomand and Fierro in full; record exact pages, limitations and reviewer details.
+- [ ] Verify ICCPR Articles 18–20, General Comments 22 and 34, and current official India Constitution Articles 25–28; obtain Indian legal review.
+- [ ] Complete educational, Urdu/RTL, safeguarding, legal, SVG browser/print/accessibility and publication review.
+- [ ] Produce DOCX/PDF, integrate the website/CMS, run actual tests and obtain formal approval before marking approved.
+
+**Current D08 status:** Chapters 01–11 have initial seven-file working packages; 11/14 learner manuscripts, 11/14 instructor keys, 11/14 preliminary source registers, 22 SVG working assets and 0 approved manuscripts. Chapter 12 is next. No DOCX/PDF generated.
+
+---
+
 ## D08 — Chapter 10 pending verification and review — 23 December 2026
 
 - [ ] Select the approved Mushaf, Urdu translation, publisher, edition and printing; have a qualified South Asian Ahl-e-Sunnat/Hanafi scholar verify the relevant verses and tafsir.
