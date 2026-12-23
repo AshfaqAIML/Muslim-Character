@@ -44,7 +44,7 @@ The Urdu-first manuscript develops:
 - [Preliminary source register](../source-registers/CHAPTER-14-SOURCE-REGISTER.md)
 - [Chapter README](CHAPTER-14-README.md)
 - [Pending-work checklist](../pending-work/CHAPTER-14-PENDING-WORK.md)
-- [Conflict and chronology framework — SVG](../visuals/CHAPTER-14-CONFLICT-CHRONOLOGY.svg)
+- [Debates summary table — SVG](../visuals/CHAPTER-14-DEBATES-SUMMARY.svg)
 - [Historian's evidence and judgment framework — SVG](../visuals/CHAPTER-14-HISTORIAN-METHOD.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-14-OUTLINE.md)
 
