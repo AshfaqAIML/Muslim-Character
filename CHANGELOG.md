@@ -1,3 +1,17 @@
+## 23 December 2026 — D07 Chapter 07 initial Urdu-first package
+
+- Added the Urdu-first learner manuscript for **Zakat and Wealth Redistribution (زکوٰۃ اور دولت کی منصفانہ تقسیم)**.
+- Added a separate instructor answer key, preliminary source register, package README, pending-work checklist and two original accessible Urdu-labelled SVG visuals: **Zakat Role Diagram** and **Annual Zakat Worksheet**.
+- Preserved the three outline topics: zakat as worship/right and wealth circulation; nisab, haul, rates, the eight Qur'anic categories and local distribution with exceptions; and giving without reminders or harm, anonymity where suitable and family zakat education.
+- Limited the 2.5% explanation to relevant cash, precious-metal and trade-wealth cases; distinguished agricultural produce and livestock as having separate rules. No current INR nisab value is asserted.
+- The annual calculation is explicitly fictional; no learner is required to disclose actual family wealth, jewellery, accounts or debts. The chapter does not certify a recipient, financial institution, charity or project.
+- Checked digital locators for Qur'an 9:60, 9:103 and 2:262–264; Sahih al-Bukhari 1395, 1447 and 1454; and selected Hanafi/Ahl-e-Sunnat fatwa research leads. The first page of the cited Da'wat-e-Islami Dar al-Ifta PDF was inspected. No exact Qur'anic or Hadith wording is quoted. Printed-source collation and qualified interpretation remain OPEN.
+- Updated the Chapter 07 outline, Volume I index, D07 course README and architecture, book specification, consolidated outline, central course directory, master architecture, progress dashboard and trackers.
+- D07 initial-draft progress: **7/14 learner manuscripts, 7/14 instructor keys, 7/14 preliminary source registers and 14 original SVG working visuals**. Chapters 08–14 remain outline-only. Approved manuscripts: **0/14**.
+- Qualified Barelvi Hanafi/Ahl-e-Sunnat, Qur'an/tafsir, Hadith, zakat calculation, Islamic accounting, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open. No personal zakat calculation or institution has been certified. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D07 Chapter 06 initial Urdu-first package
 
 - Added the Urdu-first learner manuscript for **Debt, Loans and Repayment (قرض، ادھار اور ادائیگی)**.
