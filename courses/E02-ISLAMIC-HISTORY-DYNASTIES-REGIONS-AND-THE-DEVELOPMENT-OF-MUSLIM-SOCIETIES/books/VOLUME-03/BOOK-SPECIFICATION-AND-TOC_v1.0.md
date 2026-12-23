@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapter 10 has an expanded seven-file Urdu-first working package; Chapters 11–15 remain outline-only.** No manuscript has been approved by qualified scholars; all source leads remain UNVERIFIED.
+**Status: Initial drafting underway — Chapters 10–11 have expanded seven-file Urdu-first working packages; Chapters 12–15 remain outline-only.** No manuscript has been approved by qualified scholars; all source leads remain UNVERIFIED.
 
 ## Book Identity
 
@@ -79,4 +79,4 @@ The chapter-to-volume allocation above is a **new editorial proposal** (decision
 
 ## Current production status — 23 December 2026
 
-Volume III has **1/6** initial seven-file working packages committed: Chapter 10 — *The Ottoman State and Its Institutions*. Chapters 11–15 remain outline-only. Across E02 this is **10/15** learner manuscripts, **10/15** instructor answer keys, **10/15** preliminary source registers and **20** original SVG working visuals. All Chapter 10 source leads remain UNVERIFIED; **0/15** manuscripts are approved. DOCX/PDF production, website integration, specialist review and publication gates remain outstanding. D-03 chapter-to-volume allocation and D-04 parts grouping remain curriculum-owner decisions.
+Volume III has **2/6** initial seven-file working packages committed: Chapter 10 — *The Ottoman State and Its Institutions* and Chapter 11 — *The Safavid and Mughal Periods*. Chapters 12–15 remain outline-only. Across E02 this is **11/15** learner manuscripts, **11/15** instructor answer keys, **11/15** preliminary source registers and **22** original SVG working visuals. All Chapter 10–11 source leads remain UNVERIFIED; **0/15** manuscripts are approved. DOCX/PDF production, website integration, specialist review and publication gates remain outstanding. D-03 chapter-to-volume allocation and D-04 parts grouping remain curriculum-owner decisions.
