@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">Freedom Foundations — Chapter 11</title>
+  <desc id="desc">A non-depictive bilingual education card showing four foundations of religious freedom: no compulsion and conscience, covenants and protection, fair legal process, and equal ethical responsibility as minority and majority. It cautions that historical fiqh and modern citizenship law are distinct.</desc>
+  <rect x="18" y="18" width="1364" height="864" rx="28" fill="#f7f8fb" stroke="#283449" stroke-width="3"/>
+  <text x="700" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#182338">RELIGIOUS FREEDOM — FOUNDATIONS</text>
+  <text x="700" y="126" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#40516a">مذہبی آزادی کی بنیادیں</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="82" y="190" width="590" height="215" rx="20" fill="#e8f1fb" stroke="#45627d" stroke-width="2"/>
+    <text x="125" y="242" font-size="28" font-weight="700" fill="#182338">01 — Freedom of conscience</text>
+    <text x="125" y="292" font-size="23" fill="#26364b">آزادیٔ ضمیر</text>
+    <text x="125" y="344" font-size="20" fill="#40516a">No coercion in accepting faith</text>
+    <text x="125" y="376" font-size="18" fill="#40516a">Qur'an 2:256 — verify context and tafsir</text>
+    <rect x="728" y="190" width="590" height="215" rx="20" fill="#edf4e9" stroke="#4f6c4b" stroke-width="2"/>
+    <text x="771" y="242" font-size="28" font-weight="700" fill="#182338">02 — Covenants and protection</text>
+    <text x="771" y="292" font-size="23" fill="#26364b">عہد اور حفاظت</text>
+    <text x="771" y="344" font-size="20" fill="#40516a">Promises, safe conduct and peace</text>
+    <text x="771" y="376" font-size="18" fill="#40516a">Treaties require source-critical history</text>
+    <rect x="82" y="445" width="590" height="215" rx="20" fill="#fff2e5" stroke="#91643b" stroke-width="2"/>
+    <text x="125" y="497" font-size="28" font-weight="700" fill="#182338">03 — Justice and due process</text>
+    <text x="125" y="547" font-size="23" fill="#26364b">عدل اور قانونی طریقۂ کار</text>
+    <text x="125" y="599" font-size="20" fill="#40516a">No private punishment or mob action</text>
+    <text x="125" y="631" font-size="18" fill="#40516a">Evidence, authority and accountability</text>
+    <rect x="728" y="445" width="590" height="215" rx="20" fill="#f0eafb" stroke="#67528a" stroke-width="2"/>
+    <text x="771" y="497" font-size="28" font-weight="700" fill="#182338">04 — Equal ethical responsibility</text>
+    <text x="771" y="547" font-size="23" fill="#26364b">اقلیت ہو یا اکثریت</text>
+    <text x="771" y="599" font-size="20" fill="#40516a">Protect worship, safety and dignity</text>
+    <text x="771" y="631" font-size="18" fill="#40516a">Claim rights; safeguard others' rights</text>
+  </g>
+  <rect x="82" y="710" width="1236" height="110" rx="18" fill="#fff" stroke="#283449" stroke-width="2"/>
+  <text x="125" y="758" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#182338">Key distinction — اہم فرق</text>
+  <text x="125" y="795" font-family="Arial, sans-serif" font-size="19" fill="#40516a">Historical fiqh, modern constitutional law and individual moral judgment are related but not identical.</text>
+</svg>
