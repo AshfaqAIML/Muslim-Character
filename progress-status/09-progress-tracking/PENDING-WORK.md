@@ -1,3 +1,29 @@
+## D08 — Chapter 07 pending verification and review — 23 December 2026
+
+- [ ] Assign a qualified Buddhist Studies specialist to review early Buddhism, the Four Noble Truths, anattā, karma, rebirth and nirvana.
+- [ ] Obtain Theravāda monastic review of Pāli terminology, canon, sangha and practices.
+- [ ] Obtain Mahāyāna specialist/community review of bodhisattva, śūnyatā and school distinctions.
+- [ ] Obtain Vajrayāna/Tibetan Buddhist specialist review of tantric tradition descriptions and teacher/student relationships.
+- [ ] Select the approved Pāli Canon edition and named translations for SN 56.11, SN 22.59 and any other suttas used; record exact publisher, edition, translator, page/section and context.
+- [ ] Review five aggregates, anattā, karma, rebirth and nibbāna with Buddhist practitioners and philosophers; do not make one school's interpretation universal.
+- [ ] Verify the Buddha's chronology and distinguish traditional Buddhist dates from modern historical estimates.
+- [ ] Read full texts and record exact page references for Wright, Tribe, Sen, Fogelin and Wijayaratna.
+- [ ] Review Ashoka, Gandhāra, Kashmir, Nepal, Bengal, Sri Lanka, and the decline/revival narrative with a South Asian Buddhist historian; avoid single-cause or anti-community polemics.
+- [ ] Obtain community-informed review of the Navayāna/Ambedkar section and contemporary diversity within Ambedkarite Buddhism.
+- [ ] Lock the selected Mushaf, Urdu translation, publisher, edition, printing and tafsir.
+- [ ] Have a qualified South Asian Ahl-e-Sunnat/Hanafi scholar review 2:256, 5:8, 16:125, 49:13 and 60:8 in context, and the chapter's wording on tawḥīd, rūḥ/nafs and akhirah.
+- [ ] Preserve the Ahl al-Kitāb context of 29:46; do not classify Buddhists through that verse.
+- [ ] Verify that nibbāna is not equated with Jannah and anattā is not equated with Islamic rūḥ/nafs.
+- [ ] Complete comparative-religion, Urdu, educational, safeguarding and accessibility reviews.
+- [ ] Render both SVGs in a browser and inspect Urdu shaping, RTL, contrast, grayscale/print and screen-reader output; the current check is source-level only.
+- [ ] Complete platform/CMS integration and run actual project tests with evidence.
+- [ ] Obtain curriculum-owner decisions D-03 and D-04.
+- [ ] Keep all sources UNVERIFIED until an appropriate reviewer records the exact edition, claim, context, limitations, date and decision.
+
+**Current D08 status:** Chapters 01–07 have initial seven-file working packages; 7/14 learner manuscripts, 7/14 instructor keys, 7/14 preliminary source registers, 14 SVG working assets and 0 approved manuscripts. Chapter 08 — *Other Religious and Philosophical Traditions* — is next. No DOCX/PDF was generated.
+
+---
+
 ## D08 — Chapter 06 pending verification and review — 23 December 2026
 
 - [ ] Assign a Hindu studies specialist to review the diversity, textual sources, terminology and major traditions.
