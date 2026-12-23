@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+<title id="title">معاہدے کی شفافیت — Contract clarity card</title>
+<desc id="desc">A bilingual, non-depictive learning card showing seven questions for understanding a fair agreement: parties, subject, price, quantity and quality, delivery, conditions, and complaint route.</desc>
+<rect width="1400" height="900" rx="30" fill="#f4f5f2"/>
+<text x="700" y="78" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="43" fill="#173d36" direction="rtl">معاہدہ کرنے سے پہلے سات سوال</text>
+<text x="700" y="124" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#52625d">Seven questions for a clear and trustworthy agreement</text>
+<g stroke="#477b68" stroke-width="3">
+<rect x="75" y="185" width="570" height="135" rx="20" fill="#e3eee8"/>
+<rect x="755" y="185" width="570" height="135" rx="20" fill="#e3eee8"/>
+<rect x="75" y="355" width="570" height="135" rx="20" fill="#e9f0f7"/>
+<rect x="755" y="355" width="570" height="135" rx="20" fill="#e9f0f7"/>
+<rect x="75" y="525" width="570" height="135" rx="20" fill="#fff0df"/>
+<rect x="755" y="525" width="570" height="135" rx="20" fill="#fff0df"/>
+<rect x="415" y="695" width="570" height="135" rx="20" fill="#173d36"/>
+</g>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle" fill="#173d36">
+<text x="360" y="240" font-size="34" direction="rtl">فریق کون ہیں؟</text><text x="360" y="280" font-size="20">Who is entering the agreement?</text>
+<text x="1040" y="240" font-size="34" direction="rtl">معاملہ کس چیز کا ہے؟</text><text x="1040" y="280" font-size="20">What is being supplied or done?</text>
+<text x="360" y="410" font-size="34" direction="rtl">کل قیمت کیا ہے؟</text><text x="360" y="450" font-size="20">What is the full price and extra cost?</text>
+<text x="1040" y="410" font-size="34" direction="rtl">مقدار اور معیار کیا ہیں؟</text><text x="1040" y="450" font-size="20">What quantity and quality are promised?</text>
+<text x="360" y="580" font-size="34" direction="rtl">کب اور کیسے ملے گا؟</text><text x="360" y="620" font-size="20">When and how will delivery happen?</text>
+<text x="1040" y="580" font-size="34" direction="rtl">اہم شرائط کیا ہیں؟</text><text x="1040" y="620" font-size="20">What are warranty, return and cancellation terms?</text>
+<text x="700" y="750" font-size="34" fill="#ffffff" direction="rtl">اختلاف ہو تو رابطہ کہاں کریں؟</text><text x="700" y="790" font-size="20" fill="#e3eee8">How can a question or complaint be resolved?</text>
+</g>
+<text x="700" y="870" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#52625d">Educational transparency checklist — not a complete legal or Hanafi validity test.</text>
+</svg>
