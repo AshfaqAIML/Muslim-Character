@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">Religious Plurality — Four Distinct Questions</title>
+  <desc id="desc">A non-depictive educational diagram separating sociological diversity, civic coexistence, epistemic plurality and theological or salvific pluralism, with a lower panel noting that Islamic creed, fair treatment and the final judgment of individuals must not be conflated.</desc>
+  <rect x="18" y="18" width="1364" height="864" rx="28" fill="#f7f8fb" stroke="#283449" stroke-width="3"/>
+  <text x="700" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#182338">RELIGIOUS PLURALITY — FOUR QUESTIONS</text>
+  <text x="700" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#40516a">Do not treat the presence of difference as proof that all doctrines are identical</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="85" y="180" width="585" height="205" rx="20" fill="#e8f1fb" stroke="#45627d" stroke-width="2"/>
+    <text x="125" y="228" font-size="27" font-weight="700" fill="#182338">01 — Social / historical</text>
+    <text x="125" y="273" font-size="21" fill="#26364b">What religious communities exist?</text>
+    <text x="125" y="313" font-size="18" fill="#40516a">A description of the human world</text>
+    <rect x="730" y="180" width="585" height="205" rx="20" fill="#edf4e9" stroke="#4f6c4b" stroke-width="2"/>
+    <text x="770" y="228" font-size="27" font-weight="700" fill="#182338">02 — Civic / social</text>
+    <text x="770" y="273" font-size="21" fill="#26364b">How do people live together justly?</text>
+    <text x="770" y="313" font-size="18" fill="#40516a">Rights, duties, law and cooperation</text>
+    <rect x="85" y="420" width="585" height="205" rx="20" fill="#fff2e5" stroke="#91643b" stroke-width="2"/>
+    <text x="125" y="468" font-size="27" font-weight="700" fill="#182338">03 — Epistemic</text>
+    <text x="125" y="513" font-size="21" fill="#26364b">How are truth, knowledge and proof understood?</text>
+    <text x="125" y="553" font-size="18" fill="#40516a">Sources, methods and interpretations</text>
+    <rect x="730" y="420" width="585" height="205" rx="20" fill="#f0eafb" stroke="#67528a" stroke-width="2"/>
+    <text x="770" y="468" font-size="27" font-weight="700" fill="#182338">04 — Theological / salvific</text>
+    <text x="770" y="513" font-size="21" fill="#26364b">What is true, and how is salvation understood?</text>
+    <text x="770" y="553" font-size="18" fill="#40516a">A distinct question in theology and philosophy</text>
+  </g>
+  <rect x="85" y="675" width="1230" height="145" rx="20" fill="#fff" stroke="#283449" stroke-width="2"/>
+  <text x="125" y="720" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#182338">Islamic study keeps three responsibilities together:</text>
+  <text x="125" y="761" font-family="Arial, sans-serif" font-size="20" fill="#26364b">Clarity about tawhid · justice and good conduct toward people · humility about each individual's final judgment</text>
+  <text x="125" y="793" font-family="Arial, sans-serif" font-size="17" fill="#40516a">The diagram is a teaching framework, not a ruling on the salvation of any person or community.</text>
+</svg>
