@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="880" viewBox="0 0 1300 880" role="img" aria-labelledby="title desc">
+  <title id="title">Foundations of the Madinah community after Hijrah</title>
+  <desc id="desc">A non-depictive infographic showing distinct but connected parts of community formation: Aqabah pledges, Hijrah and arrival, Quba, the Prophet's Mosque in Madinah, Muhajirun-Ansar support and market activity, and the Sahifah or covenant framework. It notes that the Quba mosque and the Prophet's Mosque are distinct sites and that economic and treaty details require source collation.</desc>
+  <defs>
+    <style>
+      .head{font:700 32px Arial,sans-serif;fill:#172238}
+      .sub{font:17px Arial,sans-serif;fill:#475569}
+      .title{font:700 21px Arial,sans-serif;fill:#172238}
+      .body{font:16px Arial,sans-serif;fill:#263449}
+      .small{font:14px Arial,sans-serif;fill:#334155}
+      .card{stroke:#334155;stroke-width:2}
+      .line{stroke:#64748B;stroke-width:3}
+    </style>
+  </defs>
+  <rect width="1300" height="880" fill="#F8FAFC"/>
+  <text x="60" y="58" class="head">مدینہ کی اجتماعی تشکیل — community foundations</text>
+  <text x="60" y="92" class="sub">Institutions and relationships after the Hijrah · schematic teaching graphic</text>
+
+  <rect x="80" y="145" width="320" height="155" rx="22" fill="#DBEAFE" class="card"/>
+  <text x="110" y="187" class="title">عقبہ کے عہد</text>
+  <text x="110" y="226" class="body">Yathrib support and pledges</text>
+  <text x="110" y="264" class="small">Detailed reports: A07</text>
+
+  <rect x="490" y="145" width="320" height="155" rx="22" fill="#EDE9FE" class="card"/>
+  <text x="520" y="187" class="title">ہجرت اور آمد</text>
+  <text x="520" y="226" class="body">Move to the new community</text>
+  <text x="520" y="264" class="small">Travel narrative: A07</text>
+
+  <rect x="900" y="145" width="320" height="155" rx="22" fill="#D1FAE5" class="card"/>
+  <text x="930" y="187" class="title">قبا</text>
+  <text x="930" y="226" class="body">Initial stay near Madinah</text>
+  <text x="930" y="264" class="small">Quba mosque is a separate site</text>
+
+  <line x1="400" y1="220" x2="490" y2="220" class="line"/>
+  <line x1="810" y1="220" x2="900" y2="220" class="line"/>
+
+  <rect x="80" y="375" width="520" height="180" rx="22" fill="#FEF3C7" class="card"/>
+  <text x="112" y="420" class="title">مسجدِ نبوی</text>
+  <text x="112" y="460" class="body">Worship · learning · gathering · consultation</text>
+  <text x="112" y="505" class="small">Bukhari 3932: Banu Najjar land and mosque construction</text>
+
+  <rect x="700" y="375" width="520" height="180" rx="22" fill="#FCE7F3" class="card"/>
+  <text x="732" y="420" class="title">مواخات اور معاشی تعاون</text>
+  <text x="732" y="460" class="body">Ansari support · market access · migrant initiative</text>
+  <text x="732" y="505" class="small">Bukhari 3780: Sa'd and Abd al-Rahman</text>
+
+  <rect x="80" y="620" width="1140" height="150" rx="22" fill="#E2E8F0" class="card"/>
+  <text x="112" y="664" class="title">صحیفہ / عہد — covenant framework</text>
+  <text x="112" y="704" class="body">Community · mutual duties · security · inter-group agreements · dispute responsibilities</text>
+  <text x="112" y="744" class="small">Transmitted text; unity, stages and group identities remain debated. Not a modern state constitution.</text>
+
+  <rect x="80" y="800" width="1140" height="48" rx="13" fill="#FFF7ED" stroke="#9A3412" stroke-width="2"/>
+  <text x="105" y="831" class="small">The sequence is a learning framework, not a claim that every institution arose on one exact day.</text>
+</svg>
