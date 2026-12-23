@@ -2,30 +2,44 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E03
 
-This is the E03 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the E03 course architecture and manuscript workspace. **Chapter 01 now has an initial Urdu-first editorial package.** The remaining chapters are represented by planning documents and outlines; no scholarly approval or publication release is implied.
 
 ## Documents
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
-- Volume specifications and chapter outlines:
+- [Consolidated chapter outlines](chapters_outline.md)
+- [Volume I — Early Muslim History and the Sultanate/Mughal Periods](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (4 planned chapters)
+- [Volume II — Scholarship, Colonial Transformation and Modern South Asia](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (10 planned chapters)
+- [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 
-- [Volume I — Early Muslim History and the Sultanate/Mughal Periods](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (4 chapter outlines)
-- [Volume II — Scholarship, Colonial Transformation and Modern South Asia](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (10 chapter outlines)
+## Chapter 01 — Early Muslim Contacts With South Asia
+
+- [Urdu-first learner manuscript](books/VOLUME-01/chapters/CHAPTER-01-EARLY-MUSLIM-CONTACTS-WITH-SOUTH-ASIA.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Chapter production README](books/VOLUME-01/chapters/CHAPTER-01-README.md)
+- [Pending-work and review checklist](books/VOLUME-01/chapters/pending-work/CHAPTER-01-PENDING-WORK.md)
+- [Early contact regions and evidence visual](books/VOLUME-01/chapters/visuals/CHAPTER-01-EARLY-CONTACT-REGIONS-AND-EVIDENCE.svg)
+- [Political presence and social Islamisation visual](books/VOLUME-01/chapters/visuals/CHAPTER-01-POLITICAL-PRESENCE-AND-SOCIAL-ISLAMISATION.svg)
+
+**Chapter 01 status:** Initial editorial package committed. All source-register entries remain UNVERIFIED. Historical specialist review, source collation, Urdu proofreading, educational/accessibility review and all publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
 
 ## Quick facts
 
 - Core textbook: *Islam in South Asia: Intellectual Heritage, Society and Historical Transformation*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 14–25 · Prerequisites: E01; E02 recommended
-- Status: **Planned — architecture and outlines only**
+- Course status: **Initial manuscript package begun; 1/14 chapters has an initial working package; 0 approved manuscripts.**
 
-## How to write a chapter here
+## Governance and open decisions
 
-1. Read the course architecture for boundaries and the overlap register.
-2. Open the chapter's outline file for purpose, objectives, topics and sources.
-3. Verify every religious source through the approved register before writing.
-4. Follow the textbook template and editorial style guide.
-5. Submit for educational, editorial and scholarly review — no self-approval.
+The proposed chapter-to-volume allocation (D-03) and parts grouping (D-04) remain curriculum-owner decisions. Chapter 01's current Volume I placement follows the existing working outline only and does not approve that allocation. D-06 specialist review and all scholarly, educational, editorial and publication gates remain open.
+
+## How to continue
+
+1. Read the course architecture and consolidated outline.
+2. Read the exact individual chapter outline before drafting.
+3. Verify every historical source through the chapter register; do not promote discovery leads to VERIFIED without collation.
+4. Follow the editorial style guide and source-verification policy.
+5. Submit for educational, editorial and specialist scholarly review — no self-approval.
+6. Generate DOCX/PDF or integrate with the LMS only through the established production workflow after the relevant checks.
