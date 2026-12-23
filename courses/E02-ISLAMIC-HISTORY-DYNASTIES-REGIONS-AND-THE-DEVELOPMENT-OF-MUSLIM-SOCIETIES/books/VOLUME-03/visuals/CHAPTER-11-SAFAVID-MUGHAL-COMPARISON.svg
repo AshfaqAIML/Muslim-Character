@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1240" viewBox="0 0 1600 1240" role="img" aria-labelledby="title desc">
+  <title id="title">Safavid and Mughal states compared</title>
+  <desc id="desc">A bilingual comparison table showing Safavid and Mughal dynastic origins, state religion, military and administrative structures, revenue systems, geography, languages and arts, and historical pressures. A shared-pattern panel notes agrarian revenue, dynastic rule, military organisation and Persianate court culture. The comparison is a teaching model, not a claim that either empire was uniform over time.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.heading{font:700 36px sans-serif;fill:#172a3a}.sub{font:18px sans-serif;fill:#53636b}
+      .saf{fill:#e7edf4;stroke:#456987;stroke-width:2}.mug{fill:#f2eadc;stroke:#92713e;stroke-width:2}
+      .label{fill:#e9eee9;stroke:#6b816f;stroke-width:2}.shared{fill:#edf1f2;stroke:#8a999f;stroke-width:1.5}
+      .headS{font:700 25px sans-serif;fill:#25445e}.headM{font:700 25px sans-serif;fill:#725526}
+      .headL{font:700 21px sans-serif;fill:#304c3a}.en{font:17px sans-serif;fill:#263943}.ur{font:20px sans-serif;fill:#172a3a}
+      .tiny{font:15px sans-serif;fill:#53636b}.line{stroke:#c7d0d1;stroke-width:1.4}
+    </style>
+  </defs>
+  <rect width="1600" height="1240" class="bg"/>
+  <text x="70" y="68" class="heading">صفوی اور مغل سلطنتیں — تقابلی مطالعہ</text>
+  <text x="70" y="108" class="sub">Safavid and Mughal statecraft · comparative teaching model · periods and regions varied</text>
+
+  <rect x="70" y="145" width="340" height="82" rx="14" class="label"/>
+  <text x="240" y="180" text-anchor="middle" class="headL">تقابل کا پہلو</text>
+  <text x="240" y="207" text-anchor="middle" class="en">Dimension</text>
+  <rect x="430" y="145" width="520" height="82" rx="14" class="saf"/>
+  <text x="690" y="182" text-anchor="middle" class="headS">صفوی سلطنت · Safavid Empire</text>
+  <text x="690" y="207" text-anchor="middle" class="tiny">1501–1722 (Safavid rule continued in claims to 1736)</text>
+  <rect x="970" y="145" width="560" height="82" rx="14" class="mug"/>
+  <text x="1250" y="182" text-anchor="middle" class="headM">مغل سلطنت · Mughal Empire</text>
+  <text x="1250" y="207" text-anchor="middle" class="tiny">Established 1526 · central power changed over time</text>
+
+  <!-- Row 1 -->
+  <rect x="70" y="245" width="340" height="112" rx="12" class="label"/>
+  <text x="240" y="286" text-anchor="middle" class="headL">آغاز اور سیاسی نسبت</text>
+  <text x="240" y="317" text-anchor="middle" class="en">Origins and dynasty</text>
+  <rect x="430" y="245" width="520" height="112" rx="12" class="saf"/>
+  <text x="455" y="282" class="ur">اردبیل کے صوفی صفویہ سلسلے سے شاہی اقتدار</text>
+  <text x="455" y="316" class="en">Shah Ismail I; Qizilbash coalition; Tabriz, 1501</text>
+  <rect x="970" y="245" width="560" height="112" rx="12" class="mug"/>
+  <text x="995" y="282" class="ur">وسطی ایشیا کے تیموری خاندان سے ہندوستان میں سلطنت</text>
+  <text x="995" y="316" class="en">Babur; Timurid legacy; Panipat, 1526</text>
+
+  <!-- Row 2 -->
+  <rect x="70" y="369" width="340" height="112" rx="12" class="label"/>
+  <text x="240" y="410" text-anchor="middle" class="headL">مذہب اور ریاست</text>
+  <text x="240" y="441" text-anchor="middle" class="en">Religion and state</text>
+  <rect x="430" y="369" width="520" height="112" rx="12" class="saf"/>
+  <text x="455" y="406" class="ur">اثنا عشری تشیع سرکاری شناخت کا اہم ستون</text>
+  <text x="455" y="440" class="en">Confessional policy, scholars and religious institutions</text>
+  <rect x="970" y="369" width="560" height="112" rx="12" class="mug"/>
+  <text x="995" y="406" class="ur">سنی شاہی خاندان؛ متنوع رعایا اور بدلتی حکمران پالیسیاں</text>
+  <text x="995" y="440" class="en">Akbar's sulh-i kull; later policies differed by ruler</text>
+
+  <!-- Row 3 -->
+  <rect x="70" y="493" width="340" height="112" rx="12" class="label"/>
+  <text x="240" y="534" text-anchor="middle" class="headL">فوجی بنیاد</text>
+  <text x="240" y="565" text-anchor="middle" class="en">Military foundations</text>
+  <rect x="430" y="493" width="520" height="112" rx="12" class="saf"/>
+  <text x="455" y="530" class="ur">قزلباش قبائل؛ شاہی غلام دستے؛ بندوق و توپ</text>
+  <text x="455" y="564" class="en">Qizilbash chiefs; ghulams; firearms and artillery</text>
+  <rect x="970" y="493" width="560" height="112" rx="12" class="mug"/>
+  <text x="995" y="530" class="ur">منصب داروں کے سوار؛ توپ خانہ؛ مقامی اتحادی</text>
+  <text x="995" y="564" class="en">Mansabdars; cavalry contingents; artillery; regional allies</text>
+
+  <!-- Row 4 -->
+  <rect x="70" y="617" width="340" height="112" rx="12" class="label"/>
+  <text x="240" y="658" text-anchor="middle" class="headL">انتظام اور محصول</text>
+  <text x="240" y="689" text-anchor="middle" class="en">Administration and revenue</text>
+  <rect x="430" y="617" width="520" height="112" rx="12" class="saf"/>
+  <text x="455" y="654" class="ur">شاہی مرکز، امرا، دفتری اہلکار، زرعی محصول</text>
+  <text x="455" y="688" class="en">Court and provincial officials; agrarian taxes; silk revenue</text>
+  <rect x="970" y="617" width="560" height="112" rx="12" class="mug"/>
+  <text x="995" y="654" class="ur">منصب داری، جاگیر، زمیندار اور زرعی محصول</text>
+  <text x="995" y="688" class="en">Mansab, jagir assignments, zamindars and revenue records</text>
+
+  <!-- Row 5 -->
+  <rect x="70" y="741" width="340" height="112" rx="12" class="label"/>
+  <text x="240" y="782" text-anchor="middle" class="headL">جغرافیہ اور معیشت</text>
+  <text x="240" y="813" text-anchor="middle" class="en">Geography and economy</text>
+  <rect x="430" y="741" width="520" height="112" rx="12" class="saf"/>
+  <text x="455" y="778" class="ur">ایرانی سطح مرتفع، ریشم، قفقاز، خلیج فارس</text>
+  <text x="455" y="812" class="en">Plateau, silk, Caucasus and Persian Gulf connections</text>
+  <rect x="970" y="741" width="560" height="112" rx="12" class="mug"/>
+  <text x="995" y="778" class="ur">گنگا و جمنا کے میدان، بنگال، گجرات، دکن</text>
+  <text x="995" y="812" class="en">Large agrarian base; cities, textiles and Indian Ocean trade</text>
+
+  <!-- Row 6 -->
+  <rect x="70" y="865" width="340" height="112" rx="12" class="label"/>
+  <text x="240" y="906" text-anchor="middle" class="headL">زبان اور فنون</text>
+  <text x="240" y="937" text-anchor="middle" class="en">Languages and arts</text>
+  <rect x="430" y="865" width="520" height="112" rx="12" class="saf"/>
+  <text x="455" y="902" class="ur">فارسی، آذری ترکی، خطاطی، قالین اور مصوری</text>
+  <text x="455" y="936" class="en">Isfahan; manuscripts; silk textiles; tilework</text>
+  <rect x="970" y="865" width="560" height="112" rx="12" class="mug"/>
+  <text x="995" y="902" class="ur">فارسی، ہندوی، سنسکرت؛ مصوری، باغ اور عمارت</text>
+  <text x="995" y="936" class="en">Persianate court culture; translation; Mughal architecture</text>
+
+  <rect x="70" y="995" width="1460" height="120" rx="16" class="shared"/>
+  <text x="105" y="1036" class="headL">مشترک خصوصیات · Shared patterns</text>
+  <text x="105" y="1074" class="en">Dynastic rule · agrarian revenue · military service · court patronage · Persianate literary culture · diplomacy and regional diversity</text>
+  <text x="105" y="1102" class="tiny">This comparison is not a fixed description of every ruler or province. Co-operation, hierarchy, coercion and local variation existed in both empires.</text>
+  <text x="800" y="1180" text-anchor="middle" class="tiny">Historical teaching visual · dates and institutions require chapter-specific source verification before publication.</text>
+</svg>
