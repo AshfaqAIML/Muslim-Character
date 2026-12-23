@@ -566,7 +566,7 @@ Why it belongs here: the chapter carries its part's purpose — zakat, sadaqah, 
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Wealth and Finance (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 15–25; adult edition.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first seven-file working package committed 23 December 2026; review pending.
 
 **Educational purpose**
 
@@ -635,8 +635,8 @@ Why it belongs here: the chapter carries its part's purpose — zakat, sadaqah, 
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
-- Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Working editorial boundaries: Chapter 05 owns the detailed riba framework; this chapter develops repayment intention, qard hasan, documentation, creditor/debtor responsibilities and debt management. Chapter 04 owns general trade and contract ethics; this chapter limits contract discussion to documenting debt. Chapter 07 owns zakat calculation and distribution. Chapter 12 owns the in-depth treatment of modern banking products.
+- Current production state: manuscript — Initial Urdu-first draft committed; source collation — Preliminary register committed, printed-source verification open; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
 ---
 
