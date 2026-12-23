@@ -1,5 +1,5 @@
 # D08 Chapter 02 — Pending Work and Verification
-## Approaching Other Faiths Responsibly.
+## Approaching Other Faiths Responsibly
 
 **Status:** Initial seven-file Urdu-first working package — review pending  
 **Last updated:** 23 December 2026
