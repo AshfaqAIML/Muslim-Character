@@ -1592,8 +1592,13 @@ The following remain open. None of them is settled by the existence of this plan
 | The academic regional histories and classical chronicle editions are not yet selected. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 | No pathway edition is currently mapped to this course in its architecture. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Chapters 01–11 have initial expanded seven-file Urdu-first working packages committed; Chapters 12–15 remain outline-only. Volume I initial drafting pass: 3/3 chapter packages; Volume II: 6/6; Volume III: 2/6. E02 progress: 11/15 learner manuscripts, 11/15 instructor answer keys, 11/15 preliminary source registers and 22 SVG working visuals; 0 approved manuscripts. All source collation and scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. No part of this course is approved for publication. The next chapter in sequence is Chapter 12 — Trade, Travel and Knowledge Networks (Volume III).
+Current production state of this course: Chapters 01–12 have initial expanded seven-file Urdu-first working packages committed; Chapters 13–15 remain outline-only. Volume I initial drafting pass: 3/3 chapter packages; Volume II: 6/6; Volume III: 3/6. E02 progress: 12/15 learner manuscripts, 12/15 instructor answer keys, 12/15 preliminary source registers and 24 SVG working visuals; 0 approved manuscripts. Chapter 12's seven-file package is committed; all its source leads remain UNVERIFIED. All source collation and scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. No part of this course is approved for publication. The next chapter in sequence is Chapter 13 — Education and Religious Scholarship (Volume III).
 
 ---
 
 **End of E02 Consolidated Chapters Outline — Version 1.2 (23 December 2026).**
+
+
+### Chapter 12 production record — 23 December 2026
+
+The initial expanded seven-file Urdu-first package for *Trade, Travel and Knowledge Networks* is committed under Volume III. The manuscript covers all three official topic groups and preserves the practical task of tracing a scholar or merchant through three regions. All source entries remain UNVERIFIED; academic, regional, manuscript, Urdu/Arabic, educational, accessibility, safeguarding and publication review remain open. Two SVGs passed structural tag/title/description checks; browser, print and assistive-technology inspection remains pending. DOCX/PDF production and website/CMS integration have not been completed.
