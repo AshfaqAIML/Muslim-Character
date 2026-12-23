@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 13
 - **Target Learner:** 11–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Expanded Urdu-first seven-file working package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Controlling outline retained; expanded seven-file Urdu-first working package committed.** Nothing on this page or in the package has been reviewed or approved by qualified scholars; all religious and historical sources remain UNVERIFIED.
 
 ## Chapter Purpose
 
@@ -102,3 +102,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Production note — 23 December 2026
+
+An expanded seven-file Urdu-first working package is committed. The manuscript develops the outline's three topics in depth: Ahl al-Bayt identity, honour and scholarship; the Sahabah's definition, ranks and varied services; and the Ahl-e-Sunnat balanced way against sectarian weaponisation. It compares Qur'an 33:6 and 33:28–34 with Sahih Muslim 2424 and 2408c–d, distinguishes the ten promised Paradise from the full community of Companions, and explains the difference between 'adalah al-Sahabah and infallibility. The package follows [EDITORIAL-DEPTH-STANDARD.md](../../EDITORIAL-DEPTH-STANDARD.md). All source entries remain UNVERIFIED; specialist, educational, language, safeguarding, accessibility and publication reviews remain open.
