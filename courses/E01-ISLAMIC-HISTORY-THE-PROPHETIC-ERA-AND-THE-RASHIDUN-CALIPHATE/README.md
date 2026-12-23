@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E01
 
-This is the E01 course and manuscript workspace. Initial Urdu-first working packages are committed for Chapters 01–07: **Arabia Before Islam**, **The Prophetic Mission and the First Muslims**, **The Makkah Period**, **The Hijrah and the Madinah Community**, **The Constitution and Social Organisation of Madinah**, **Major Events During the Prophetic Period**, and **The Farewell Pilgrimage and Prophetic Legacy**. Chapter 08 — **Abu Bakr al-Siddiq and Early Leadership** — now has an initial seven-file Urdu-first working package; Chapters 09–14 remain at outline stage. No chapter has been approved or released as final teaching material.
+This is the E01 course and manuscript workspace. Initial Urdu-first working packages are committed for Chapters 01–07: **Arabia Before Islam**, **The Prophetic Mission and the First Muslims**, **The Makkah Period**, **The Hijrah and the Madinah Community**, **The Constitution and Social Organisation of Madinah**, **Major Events During the Prophetic Period**, and **The Farewell Pilgrimage and Prophetic Legacy**. Chapters 08–09 now have initial seven-file Urdu-first working packages: **Abu Bakr al-Siddiq and Early Leadership** and **Umar ibn al-Khattab and Administrative Development**; Chapters 10–14 remain at outline stage. No chapter has been approved or released as final teaching material.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the E01 course and manuscript workspace. Initial Urdu-first working pack
 - Core textbook: *The Making of the Muslim Ummah: From Revelation to the Rashidun Era*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 11–25 · Prerequisites: A07
-- Status: **Initial drafting underway — Chapters 01–08 of 14 have seven-file working packages; 0 approved manuscripts**
+- Status: **Initial drafting underway — Chapters 01–09 of 14 have seven-file working packages; 0 approved manuscripts**
 
 ## How to write a chapter here
 
@@ -30,11 +30,11 @@ This is the E01 course and manuscript workspace. Initial Urdu-first working pack
 
 ## Current production position — 23 December 2026
 
-- **Course progress:** 8/14 learner working manuscripts, 8/14 instructor answer keys, 8/14 preliminary source registers and 16 original SVG working visuals.
+- **Course progress:** 9/14 learner working manuscripts, 9/14 instructor answer keys, 9/14 preliminary source registers and 18 original SVG working visuals.
 - **Volume I:** 7/7 initial chapter packages; Volume I's initial package phase is complete.
 - **Volume II:** Chapters 08–14 remain outline-only.
 - **Review:** All sources remain UNVERIFIED; scholarly, educational, Urdu/Arabic, safeguarding, accessibility, production and publication gates remain open.
-- **Next chapter:** Chapter 09 — *Umar ibn al-Khattab and Administrative Development*.
+- **Next chapter:** Chapter 10 — *Uthman ibn Affan and the Expansion of the Muslim World*.
 - **Governance:** The proposed chapter-to-volume allocation (D-03) and proposed parts grouping (D-04) remain curriculum-owner decisions.
 
 ## Chapter 02 production note — 23 December 2026
@@ -67,3 +67,8 @@ This is the E01 course and manuscript workspace. Initial Urdu-first working pack
 ## Chapter 08 production note — 23 December 2026
 
 *Abu Bakr al-Siddiq and Early Leadership — ابوبکر صدیق رضی اللہ عنہ اور ابتدائی قیادت* now has an initial seven-file Urdu-first working package in Volume II. It covers the Saqifah deliberation, early pledge, the varied movements classified as Ridda, the Zakat dispute in Bukhari 1399–1400, the collection of Qur'anic material in Bukhari 4986, Abu Bakr's consultative leadership and the nomination of Umar. It distinguishes the Abu Bakr-era suhuf from Uthman's later codices and treats Ridda as a varied historical category rather than one uniform event. All sources remain UNVERIFIED; specialist and publication gates remain open.
+
+
+## Chapter 09 production note — 23 December 2026
+
+*Umar ibn al-Khattab and Administrative Development — حضرت عمر بن خطاب رضی اللہ عنہ اور انتظامی ارتقاء* now has an initial seven-file Urdu-first working package in Volume II. It covers the campaigns and political changes in Syria and Iraq, the contested reports of Jerusalem's capitulation, diwan registers and stipends, bayt al-mal and fiscal categories, the Hijri calendar, provincial administration, early judicial responsibilities, justice, austerity and the succession shura. It distinguishes early institutions from later developed departments and avoids treating the early judiciary as a fully independent modern branch. All source entries remain UNVERIFIED; specialist and publication gates remain open.
