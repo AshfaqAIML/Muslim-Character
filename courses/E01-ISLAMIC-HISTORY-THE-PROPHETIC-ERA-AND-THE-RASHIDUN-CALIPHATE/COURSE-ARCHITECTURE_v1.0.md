@@ -92,7 +92,7 @@ never declare religious content approved.
 
 ## Current production note — 23 December 2026
 
-Initial Urdu-first working packages are committed for Chapters 01–13. The course has 13/14 learner manuscripts, 13/14 instructor keys, 13/14 preliminary source registers and 26 SVG working visuals; 0 manuscripts are approved. All source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions.
+Initial Urdu-first working packages are committed for Chapters 01–14. The course has 14/14 learner manuscripts, 14/14 instructor keys, 14/14 preliminary source registers and 28 SVG working visuals; 0 manuscripts are approved. All source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions.
 
 
 ## Chapter 03 boundary note — 23 December 2026
@@ -152,3 +152,12 @@ E01 Chapter 12 synthesises the political and social developments of the approxim
 ## Chapter 13 boundary note — 23 December 2026
 
 E01 Chapter 13 covers the contextual meaning and honour of Ahl al-Bayt, the Qur'anic and Hadith evidence, the scholarly services of key family members, the Sahabah's definition and varied ranks, the ten promised Paradise and the early forerunners, and the Ahl-e-Sunnat/Hanafi adab of loving the family and honouring the Companions. It distinguishes the wives' household context, the Ahl al-Kisa report and the lineage category in the legal charity report; it also distinguishes the technical 'adalah of Companions from infallibility and avoids presenting Twelver, Ismaili and Zaydi doctrines as one. All Chapter 13 source entries remain UNVERIFIED.
+
+
+## Chapter 14 boundary note — 23 December 2026
+
+E01 Chapter 14 completes the course with a substantive study of early Islamic source genres and historiography: Qur'an, Hadith, sira/maghazi, tabaqat, chronicles, oral/written transmission, isnad and matn, source dependence, dating, modern Orientalist scholarship, non-Muslim sources and material/documentary evidence. It distinguishes event, compilation, recension, manuscript and translation dates; explains the layered use of al-Tabari; and teaches students to write proportionate research conclusions. The *Doctrina Iacobi* dating and Sebeos attribution remain matters for source-critical treatment. All Chapter 14 source-register entries remain UNVERIFIED.
+
+## Course package phase complete — 23 December 2026
+
+All 14 E01 chapters now have initial seven-file Urdu-first working packages committed. This is completion of the initial drafting/package phase only. No manuscript is approved, and specialist historical/religious review, source collation, educational review, Urdu/Arabic proofreading, safeguarding, accessibility, DOCX/PDF production, LMS/CMS integration and publication gates remain outstanding. D-03 and D-04 remain curriculum-owner decisions.
