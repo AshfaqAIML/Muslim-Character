@@ -32,7 +32,7 @@
 - [Annual zakat worksheet](visuals/CHAPTER-07-ANNUAL-ZAKAT-WORKSHEET.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-07-OUTLINE.md)
 
-The chapter presents zakat as worship and a due right; explains nisab, haul and the limited scope of the 2.5% rate; identifies the eight Qur'anic categories; and teaches local priority with qualified exceptions, dignity, privacy and family education. For detailed practical Hanafi rulings on calculation and recipient eligibility, see [A08 Chapter 10 — Zakat and Financial Responsibility](../../../../../../A08-HANAFI-FIQH-WORSHIP-AND-EVERYDAY-MUSLIM-PRACTICE/books/VOLUME-02/chapters/CHAPTER-10-ZAKAT-AND-FINANCIAL-RESPONSIBILITY.md). The worksheet uses fictional data and is not a personal calculator. Digital source leads include Qur'an 9:60, 9:103 and 2:262–264; Sahih al-Bukhari 1395, 1447 and 1454; and selected Hanafi/Ahl-e-Sunnat fatwa research. Printed collation and specialist review remain open.
+The chapter presents zakat as worship and a due right; explains nisab, haul and the limited scope of the 2.5% rate; identifies the eight Qur'anic categories; and teaches local priority with qualified exceptions, dignity, privacy and family education. For detailed practical Hanafi rulings on calculation and recipient eligibility, see [A08 Chapter 10 — Zakat and Financial Responsibility](../../../../A08-HANAFI-FIQH-WORSHIP-AND-EVERYDAY-MUSLIM-PRACTICE/books/VOLUME-02/chapters/CHAPTER-10-ZAKAT-AND-FINANCIAL-RESPONSIBILITY.md). The worksheet uses fictional data and is not a personal calculator. Digital source leads include Qur'an 9:60, 9:103 and 2:262–264; Sahih al-Bukhari 1395, 1447 and 1454; and selected Hanafi/Ahl-e-Sunnat fatwa research. Printed collation and specialist review remain open.
 
 ## Chapter 06 package
 
