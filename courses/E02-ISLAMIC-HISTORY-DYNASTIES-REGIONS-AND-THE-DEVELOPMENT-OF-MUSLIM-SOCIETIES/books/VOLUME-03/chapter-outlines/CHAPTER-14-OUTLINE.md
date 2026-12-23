@@ -91,7 +91,7 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 - Full manuscript: Initial expanded Urdu-first draft committed
 - Seven-file package: Committed to main; GitHub read-back completed
-- Source collation: Not started; all source leads UNVERIFIED
+- Source collation: Pending; all register entries UNVERIFIED; all source leads UNVERIFIED
 - Scholarly review: Pending
 - Educational review: Pending
 - Editorial review: Pending
@@ -108,3 +108,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 ## Chapter 14 production record — 23 December 2026
 
 The expanded Urdu-first seven-file working package is committed under Volume III. The learner manuscript develops the three controlling themes: conflicts in context; historiographical debates over decline, Eurocentric and global-history lenses; and fair historical judgment. It includes the Crusades, Mongol and Ilkhanid history, Baghdad 1258, Mamluk resistance and intra-Muslim political conflicts, with source criticism, chronology, glossary, six activities and 30 review questions. All source-register entries remain UNVERIFIED. Specialist, Urdu/Arabic, educational, safeguarding, accessibility and publication reviews remain open. DOCX/PDF production and website/CMS integration have not been performed.
+
+
+## Production record — 23 December 2026
+
+The initial expanded seven-file Urdu-first working package is committed under Volume III. It covers the Crusades, Mongol expansion and Baghdad 1258, internal Muslim political conflicts, civilian consequences, decline paradigms, Eurocentrism and global history, Ibn Khaldun's historical method, source criticism and fair judgement. The manuscript includes a chronology, glossary, six activities and 30 review questions. All source-register entries remain UNVERIFIED. Specialist historical, Urdu/Arabic, educational, safeguarding, accessibility, browser/print and publication reviews remain open. DOCX/PDF production and website/CMS integration have not been performed. D-03 and D-04 remain curriculum-owner decisions.
