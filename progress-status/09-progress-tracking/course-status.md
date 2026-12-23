@@ -1,3 +1,17 @@
+### D08 — Chapter 03 initial Urdu-first working package — 23 December 2026
+
+**Islam: Central Beliefs and Practices (اسلام: بنیادی عقائد اور اعمال)** has an initial seven-file working package committed on `main`: Urdu-first learner manuscript, separate instructor answer key, preliminary source register, two original non-depictive SVG working visuals, chapter README and chapter-specific pending-work checklist. The chapter follows its controlling outline's three areas: Tawheed/Risalah/Akhirah, the Five Pillars and Shariah; Islam's self-understanding of fitrah, the common prophetic message and finality of prophethood; and five consistent comparison axes (God/ultimate reality, revelation and authority, human condition, salvation/final destiny, community).
+
+The manuscript distinguishes the three pedagogical anchors from the common Sunni six-article summary; explains the Five Pillars without treating them as the whole of Islamic teaching; distinguishes Shariah, fiqh and usul al-fiqh; and carefully attributes fitrah, prophetic continuity and finality claims as Islamic self-understanding. It notes that “salvation” and “God” are not universal categories that can automatically be mapped onto every religious tradition. The practical assignment is an Islam reference sheet for later comparisons.
+
+No Arabic Qur'anic wording, verbatim Urdu translation, Hadith text, Hadith number or unverified scholarly quotation is reproduced. Qur'anic citations and classical works remain preliminary research locators. The source register identifies Cambridge University Press, Oxford Bibliographies and an institutional introduction as research leads; none has been marked VERIFIED. Printed Mushaf/translation/tafsir collation, selected Hanafi creed/fiqh references and qualified reviewer decisions remain outstanding.
+
+**D08 first-draft progress:** 3/14 learner manuscripts, 3/14 instructor keys, 3/14 preliminary source registers and 6 original SVG working visuals; **0 approved manuscripts**. Chapter 04 — *Judaism: History and Foundational Traditions* — is next. Chapters 04–14 remain outline-only. The proposed one-volume allocation (D-03) and three-part grouping (D-04) remain subject to curriculum-owner approval.
+
+Source collation; qualified South Asian Ahl-e-Sunnat/Hanafi creed, Qur'an/tafsir and fiqh review; comparative-religion specialist review; educational and Urdu editorial review; safeguarding; SVG rendering, RTL and screen-reader accessibility; website/CMS integration; DOCX/PDF production and publication gates remain OPEN. No DOCX/PDF was generated. This is not scholarly approval or publication clearance.
+
+---
+
 ### D08 — Chapter 02 initial Urdu-first working package — 23 December 2026
 
 **Approaching Other Faiths Responsibly (دوسرے مذاہب کے ساتھ ذمہ دارانہ رویہ)** has an initial seven-file working package committed on `main`: learner manuscript, separate instructor answer key, preliminary source register, two original non-depictive SVG visuals, chapter README and chapter-specific pending-work checklist. The chapter preserves the controlling outline's three topic areas: Islamic ethics of approach (including Qur'an 6:108), respect and honesty together, and avoiding straw-manning, unclear doctrinal blending and unresearched apologetic repetition.
