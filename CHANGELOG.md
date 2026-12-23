@@ -1,3 +1,17 @@
+## 23 December 2026 — D07 Chapter 05 initial Urdu-first package
+
+- Added the Urdu-first learner manuscript for **Riba and Its Jurisprudential Understanding (ربا اور اس کی فقہی تشریح)**.
+- Added a separate instructor answer key, preliminary source register, package README, pending-work checklist and two original, non-depictive SVG visuals: **Riba Categories Card** and **Modern Finance Reality-check**.
+- Preserved the outline's three topics: Qur'anic prohibition, riba al-fadl/nasi'ah and the six-commodities reports; economic and ethical reasoning about debt, justice and money; and current applications to loans, credit cards, conventional mortgages and proposed Islamic finance alternatives.
+- Distinguished legal cause from wisdom and stated that the two-type map is an introductory framework, not an exhaustive taxonomy in every classical source.
+- Checked digital locators for Qur'an 2:275–280, 3:130 and 4:161; Sahih Muslim 1587c and 1598; Sahih al-Bukhari 2174; and IIFA Resolutions 10 (10/2), 108 (2/12), 139 (5/15) and 136 (2/15). No exact Qur'anic or Hadith wording is quoted. Printed-source collation and qualified interpretation remain OPEN.
+- The IIFA resolutions are treated as research references, not as automatic certification of any current bank, credit card, mortgage or Islamic finance product. A real contract must be reviewed with all its terms and actual implementation.
+- Updated the Chapter 05 outline, Volume I index, D07 course README and architecture, book specification, consolidated outline, central course directory, master architecture, progress dashboard and trackers.
+- D07 initial-draft progress: **5/14 learner manuscripts, 5/14 instructor keys, 5/14 preliminary source registers and 10 original SVG working visuals**. Chapters 06–14 remain outline-only. Approved manuscripts: **0/14**.
+- Qualified Barelvi Hanafi/Ahl-e-Sunnat, Islamic commercial jurisprudence, Islamic economics/finance, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open. No personal financial fatwa, product certification or publication clearance is implied. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D07 Chapter 04 initial Urdu-first package
 
 - Added the Urdu-first learner manuscript for **Trade, Contracts and Trust (تجارت، معاہدات اور امانت)**.
