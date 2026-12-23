@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+  <title id="title">سیاسی تنوع کے اندر مشترک روابط: حج، قانون، زبان اور علما</title>
+  <desc id="desc">ایک تعلیمی نیٹ ورک خاکہ جس میں مختلف علاقائی سیاسی مراکز کو چار ربطی راستوں سے جوڑا گیا ہے: حج و سفر، فقہ و قانونی مباحث، عربی اور فارسی زبانیں، اور علما و کتابوں کے نیٹ ورک۔ یہ مشترک روابط سیاسی اتحاد، یکساں سرحدوں یا تمام افراد کی مساوی رسائی کا ثبوت نہیں۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8f5ee"/>
+      <stop offset="1" stop-color="#e8eff2"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#49657a"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="850" fill="url(#bg)"/>
+  <text x="600" y="55" text-anchor="middle" font-size="32" font-family="Noto Naskh Arabic, serif" fill="#20374c">ایک تہذیب، کئی ریاستیں: مشترک روابط</text>
+  <text x="600" y="88" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#637487">Connective networks across political plurality — not a single government</text>
+
+  <rect x="55" y="165" width="245" height="115" rx="18" fill="#eee4d8" stroke="#b49168" stroke-width="3"/>
+  <text x="177" y="204" text-anchor="middle" font-size="23" font-family="Noto Naskh Arabic, serif" fill="#654a2f">مغرب</text>
+  <text x="177" y="235" text-anchor="middle" font-size="15" fill="#806849">ادریسی و بعد کے مراکز</text>
+  <text x="177" y="259" text-anchor="middle" font-size="13" fill="#806849">فاس / مغربِ اقصیٰ</text>
+
+  <rect x="55" y="350" width="245" height="115" rx="18" fill="#e5e9f0" stroke="#879ab6" stroke-width="3"/>
+  <text x="177" y="389" text-anchor="middle" font-size="23" font-family="Noto Naskh Arabic, serif" fill="#3e5273">افریقیہ</text>
+  <text x="177" y="420" text-anchor="middle" font-size="15" fill="#5c6e8b">قیروان اور ساحلی مراکز</text>
+  <text x="177" y="444" text-anchor="middle" font-size="13" fill="#5c6e8b">اغلبی / فاطمی ادوار</text>
+
+  <rect x="55" y="535" width="245" height="115" rx="18" fill="#f0e5df" stroke="#bf9180" stroke-width="3"/>
+  <text x="177" y="574" text-anchor="middle" font-size="23" font-family="Noto Naskh Arabic, serif" fill="#6b4036">مصر</text>
+  <text x="177" y="605" text-anchor="middle" font-size="15" fill="#875b50">فسطاط اور نیل کا خطہ</text>
+  <text x="177" y="629" text-anchor="middle" font-size="13" fill="#875b50">طولونی / اخشیدی ادوار</text>
+
+  <rect x="900" y="165" width="245" height="115" rx="18" fill="#e5eddf" stroke="#97a980" stroke-width="3"/>
+  <text x="1022" y="204" text-anchor="middle" font-size="23" font-family="Noto Naskh Arabic, serif" fill="#435b33">مشرق</text>
+  <text x="1022" y="235" text-anchor="middle" font-size="15" fill="#5d764d">بخارا / سمرقند</text>
+  <text x="1022" y="259" text-anchor="middle" font-size="13" fill="#5d764d">سامانی و غزنوی حلقے</text>
+
+  <rect x="900" y="350" width="245" height="115" rx="18" fill="#e9e3f0" stroke="#a18eb6" stroke-width="3"/>
+  <text x="1022" y="389" text-anchor="middle" font-size="23" font-family="Noto Naskh Arabic, serif" fill="#55446b">عراق</text>
+  <text x="1022" y="420" text-anchor="middle" font-size="15" fill="#75648a">بغداد اور عباسی مرکز</text>
+  <text x="1022" y="444" text-anchor="middle" font-size="13" fill="#75648a">خلافتی منصب و علمی روایت</text>
+
+  <rect x="900" y="535" width="245" height="115" rx="18" fill="#f1eadb" stroke="#bba579" stroke-width="3"/>
+  <text x="1022" y="574" text-anchor="middle" font-size="23" font-family="Noto Naskh Arabic, serif" fill="#64512d">حجاز</text>
+  <text x="1022" y="605" text-anchor="middle" font-size="15" fill="#826b40">مکہ اور مدینہ</text>
+  <text x="1022" y="629" text-anchor="middle" font-size="13" fill="#826b40">حج، زیارت اور علمی سفر</text>
+
+  <rect x="375" y="140" width="450" height="120" rx="18" fill="#fff" stroke="#4e8391" stroke-width="3"/>
+  <text x="600" y="181" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#2c5962">حج اور سفر</text>
+  <text x="600" y="213" text-anchor="middle" font-size="16" fill="#4d7078">قافلے، خبر، تجارت، ملاقات اور مشترک عبادت</text>
+  <text x="600" y="239" text-anchor="middle" font-size="13" fill="#67838a">رابطہ؛ سیاسی سرحدوں کا خاتمہ نہیں</text>
+
+  <rect x="375" y="315" width="450" height="120" rx="18" fill="#fff" stroke="#9b7b4a" stroke-width="3"/>
+  <text x="600" y="356" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#624b27">فقہ اور قانون</text>
+  <text x="600" y="388" text-anchor="middle" font-size="16" fill="#7a623c">علما، مکاتبِ فقہ، قضا اور علمی مباحث</text>
+  <text x="600" y="414" text-anchor="middle" font-size="13" fill="#8b764e">مشترک سوالات؛ مقامی اختلاف بھی موجود</text>
+
+  <rect x="375" y="490" width="450" height="120" rx="18" fill="#fff" stroke="#8b82a8" stroke-width="3"/>
+  <text x="600" y="531" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#514766">زبان اور کتاب</text>
+  <text x="600" y="563" text-anchor="middle" font-size="16" fill="#6d6384">عربی علمی رابطہ؛ فارسی ادب؛ مقامی زبانیں</text>
+  <text x="600" y="589" text-anchor="middle" font-size="13" fill="#817996">تحریری زبان، ادبی زبان اور روزمرہ بولی الگ</text>
+
+  <rect x="375" y="665" width="450" height="110" rx="18" fill="#fff" stroke="#78956d" stroke-width="3"/>
+  <text x="600" y="704" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#405c36">علما اور علمی نیٹ ورک</text>
+  <text x="600" y="735" text-anchor="middle" font-size="16" fill="#5f7656">رحلہ، استاد و شاگرد، کتابوں کی نقل اور بحث</text>
+  <text x="600" y="758" text-anchor="middle" font-size="13" fill="#75896d">علمی سفر کے راستے ہر حاجی کے سفر جیسے نہیں</text>
+
+  <path d="M300 220 C340 220 345 200 375 200 M300 405 C345 405 350 375 375 375 M300 590 C340 590 350 550 375 550 M825 200 C860 200 865 220 900 220 M825 375 C860 375 865 405 900 405 M825 550 C860 550 865 590 900 590" stroke="#49657a" stroke-width="2.7" fill="none" stroke-dasharray="7 7" marker-end="url(#arr)"/>
+  <path d="M600 260 L600 315 M600 435 L600 490 M600 610 L600 665" stroke="#49657a" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+
+  <rect x="65" y="795" width="1070" height="38" rx="10" fill="#273f53"/>
+  <text x="600" y="821" text-anchor="middle" font-size="15" font-family="Noto Naskh Arabic, serif" fill="#fff">مشترک روابط سیاسی اتحاد، یکساں قانون یا تمام لوگوں کی برابر رسائی کا ثبوت نہیں۔</text>
+</svg>
