@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 12
 - **Target Learner:** 15–25; adult edition
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first seven-file working package committed — review pending (23 December 2026)
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-first seven-file working package committed (23 December 2026); not approved.** The learner manuscript, instructor key, preliminary source register, two SVG visuals, package README and pending-work checklist exist. Nothing on this page or in the package has been reviewed or approved by qualified scholars; source verification and all review gates remain open.
 
 ## Chapter Purpose
 
@@ -89,12 +89,20 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial Urdu-first working draft committed; review pending
+- Source collation: Preliminary digital locators and institutional standards checked; print-source and product-document verification pending
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
 - Publication: Not started
+
+
+## Editorial boundaries for this chapter
+
+- Chapter 05 owns the detailed riba definition, categories and jurisprudential framework; Chapter 12 applies those foundations to modern banking and products without restating the entire treatment.
+- Chapter 06 owns debt, repayment, qard hasan and personal debt-management; Chapter 12 examines the wider banking and product structure.
+- Chapter 11 owns employment and professional responsibility.
+- Chapter 12 does not certify named banks, mortgages, pensions, investment funds or sukuk; it teaches product-document screening and referral to qualified specialists.
 
 ## Editorial Notes
 
