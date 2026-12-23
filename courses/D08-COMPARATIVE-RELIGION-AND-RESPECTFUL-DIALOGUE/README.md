@@ -2,7 +2,7 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D08
 
-This is the D08 course architecture workspace. **Chapter 01 has an initial Urdu-first working package (1/14).** Chapters 02–14 remain outline-only. The package is an editorial draft, not reviewed or approved teaching material. Source verification and all scholarly, educational, editorial, safeguarding, accessibility and publication gates remain open.
+This is the D08 course architecture workspace. **Chapters 01–03 have initial Urdu-first seven-file working packages (3/14).** Chapters 04–14 remain outline-only. The package is an editorial draft, not reviewed or approved teaching material. Source verification and all scholarly, educational, editorial, safeguarding, accessibility and publication gates remain open.
 
 ## Documents
 
@@ -16,11 +16,11 @@ This is the D08 course architecture workspace. **Chapter 01 has an initial Urdu-
 - Core textbook: *Understanding Religious Diversity: Islam, Other Faiths and Responsible Dialogue*
 - Planned volumes: 1 · Planned chapters: 14
 - Target age: 16–25 · Prerequisites: A02, D01 and D04
-- Status: **Initial drafting — Chapter 02/14 packages committed; review pending**
+- Status: **Initial drafting — Chapter 03/14 packages committed; review pending**
 
 ## Current production status
 
-Chapter 01 — [What Is the Study of Religion?](books/VOLUME-01/chapters/CHAPTER-01-WHAT-IS-THE-STUDY-OF-RELIGION.md) — and Chapter 02 — [Approaching Other Faiths Responsibly](books/VOLUME-01/chapters/CHAPTER-02-APPROACHING-OTHER-FAITHS-RESPONSIBLY.md) — have initial seven-file working packages each. Both source registers remain preliminary; no source has been marked VERIFIED by an appointed human reviewer. The proposed one-volume allocation (D-03) and proposed three-part grouping (D-04) remain subject to curriculum-owner approval.
+Chapters 01–03 each have an initial seven-file working package: [Chapter 01 — What Is the Study of Religion?](books/VOLUME-01/chapters/CHAPTER-01-WHAT-IS-THE-STUDY-OF-RELIGION.md), [Chapter 02 — Approaching Other Faiths Responsibly](books/VOLUME-01/chapters/CHAPTER-02-APPROACHING-OTHER-FAITHS-RESPONSIBLY.md), and [Chapter 03 — Islam: Central Beliefs and Practices](books/VOLUME-01/chapters/CHAPTER-03-ISLAM-CENTRAL-BELIEFS-AND-PRACTICES.md). All three source registers remain preliminary; no source has been marked VERIFIED by an appointed human reviewer. The proposed one-volume allocation (D-03) and proposed three-part grouping (D-04) remain subject to curriculum-owner approval.
 
 ## How to write a chapter here
 
