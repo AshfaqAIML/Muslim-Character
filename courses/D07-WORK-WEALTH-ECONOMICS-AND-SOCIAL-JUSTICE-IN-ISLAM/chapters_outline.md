@@ -634,7 +634,7 @@ Why it belongs here: the chapter carries its part's purpose — zakat, sadaqah, 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 2 committed for this chapter as initial working visuals).
 - Working editorial boundaries: Chapter 05 owns the detailed riba framework; this chapter develops repayment intention, qard hasan, documentation, creditor/debtor responsibilities and debt management. Chapter 04 owns general trade and contract ethics; this chapter limits contract discussion to documenting debt. Chapter 07 owns zakat calculation and distribution. Chapter 12 owns the in-depth treatment of modern banking products.
 - Current production state: manuscript — Initial Urdu-first draft committed; source collation — Preliminary register committed, printed-source verification open; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
