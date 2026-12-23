@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Arabian society before Islam: diversity and social structures</title>
+  <desc id="desc">An educational infographic showing pastoral, semi-settled, oasis and agricultural, and urban and coastal ways of life, alongside kinship, alliances, sanctuary, markets, poetry, hospitality, inequalities and the need to read sources critically. It does not imply that every community shared the same customs.</desc>
+  <defs>
+    <style>
+      .heading{font:700 30px Arial,sans-serif;fill:#172238}
+      .sub{font:16px Arial,sans-serif;fill:#475569}
+      .label{font:700 21px Arial,sans-serif;fill:#172238}
+      .body{font:16px Arial,sans-serif;fill:#263449}
+      .small{font:14px Arial,sans-serif;fill:#334155}
+      .box{stroke:#334155;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1200" height="820" fill="#F8FAFC"/>
+  <text x="54" y="58" class="heading">Arabian society before Islam</text>
+  <text x="54" y="88" class="sub">Different places, livelihoods and social arrangements — not one uniform society</text>
+
+  <rect x="55" y="140" width="530" height="210" rx="22" fill="#DBEAFE" class="box"/>
+  <text x="85" y="182" class="label">Pastoral and mobile groups</text>
+  <text x="85" y="220" class="body">• Livestock and seasonal grazing</text>
+  <text x="85" y="250" class="body">• Mobility shaped by water and pasture</text>
+  <text x="85" y="280" class="body">• Kinship, protection and alliances</text>
+  <text x="85" y="320" class="small">One form of life, not the whole Arabian population</text>
+
+  <rect x="615" y="140" width="530" height="210" rx="22" fill="#EDE9FE" class="box"/>
+  <text x="645" y="182" class="label">Semi-settled communities</text>
+  <text x="645" y="220" class="body">• Seasonal movement and longer stays</text>
+  <text x="645" y="250" class="body">• Links between pasture, oasis and town</text>
+  <text x="645" y="280" class="body">• Flexible economic and family networks</text>
+  <text x="645" y="320" class="small">Patterns differed by region and circumstance</text>
+
+  <rect x="55" y="380" width="530" height="190" rx="22" fill="#D1FAE5" class="box"/>
+  <text x="85" y="422" class="label">Oasis and farming settlements</text>
+  <text x="85" y="460" class="body">• Wells, date palms, gardens and fields</text>
+  <text x="85" y="490" class="body">• Irrigation and local exchange</text>
+  <text x="85" y="520" class="body">• Stable villages and oasis networks</text>
+
+  <rect x="615" y="380" width="530" height="190" rx="22" fill="#FEF3C7" class="box"/>
+  <text x="645" y="422" class="label">Urban and coastal centres</text>
+  <text x="645" y="460" class="body">• Markets, sanctuary and specialist craft</text>
+  <text x="645" y="490" class="body">• Trade, travel and maritime connections</text>
+  <text x="645" y="520" class="body">• Diverse populations and institutions</text>
+
+  <rect x="55" y="600" width="1090" height="150" rx="22" fill="#F1F5F9" class="box"/>
+  <text x="85" y="640" class="label">Social bonds, strengths and harms</text>
+  <text x="85" y="675" class="body">Kinship · pacts · protection · hospitality · generosity · poetry · trade</text>
+  <text x="85" y="706" class="body">Also: feud · exclusion · slavery · inequality · abuse of power · vulnerable people</text>
+  <text x="85" y="735" class="small">Practices varied. Do not generalise from one report; compare inscriptions, archaeology and written sources.</text>
+</svg>
