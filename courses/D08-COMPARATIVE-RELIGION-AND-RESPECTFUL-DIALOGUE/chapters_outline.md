@@ -900,7 +900,7 @@ Why it belongs here: the chapter carries its part's purpose — compare islam wi
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Islam and Other Traditions (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 16–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first seven-file working package committed; source collation and review pending.
 
 **Educational purpose**
 
@@ -1476,7 +1476,7 @@ The following remain open. None of them is settled by the existence of this plan
 | The academic comparative-religion references are not yet assembled. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 | No pathway edition is currently mapped to this course in its architecture. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Chapters 01–12 each have an initial seven-file working package (learner manuscript, instructor key, preliminary source register, two SVGs, chapter README and pending-work checklist); Chapters 13–14 remain outline-only. Twelve learner manuscripts, twelve instructor keys, twelve preliminary source registers and twenty-four SVG working visuals are committed; approved manuscripts: 0/14. These are initial editorial drafts, not scholarly approval or publication clearance. Source collation, qualified comparative-religion and Islamic scholarly review, education, safeguarding, Urdu/Arabic, accessibility, editorial and publication gates remain open.
+Current production state of this course: Chapters 01–13 each have an initial seven-file working package (learner manuscript, instructor key, preliminary source register, two SVGs, chapter README and pending-work checklist); Chapter 14 remains outline-only. Thirteen learner manuscripts, thirteen instructor keys, thirteen preliminary source registers and twenty-six SVG working visuals are committed; approved manuscripts: 0/14. These are initial editorial drafts, not scholarly approval or publication clearance. Source collation, qualified comparative-religion and Islamic scholarly review, education, safeguarding, Urdu/Arabic, accessibility, editorial and publication gates remain open.
 
 ---
 
