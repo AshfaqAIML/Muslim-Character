@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned architecture; Chapters 08–09 have initial seven-file working packages.** Chapters 10–14 remain outline-only. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Planned architecture; Chapters 08–10 have initial seven-file working packages.** Chapters 11–14 remain outline-only. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
@@ -80,4 +80,4 @@ The chapter-to-volume allocation above is a **new editorial proposal** (decision
 
 ## Current production status — 23 December 2026
 
-Chapters 08 — *Abu Bakr al-Siddiq and Early Leadership* — and 09 — *Umar ibn al-Khattab and Administrative Development* — each have an initial seven-file Urdu-first working package committed: learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two SVG working visuals. This is **2/7 Volume II packages** and **9/14 course packages**. Chapters 10–14 remain outline-only. All source entries are UNVERIFIED; 0 manuscripts are approved. DOCX/PDF production, website integration, specialist review and publication gates remain outstanding. The proposed chapter-to-volume allocation remains subject to D-03 curriculum-owner decision.
+Chapters 08 — *Abu Bakr al-Siddiq and Early Leadership*, 09 — *Umar ibn al-Khattab and Administrative Development*, and 10 — *Uthman ibn Affan and the Expansion of the Muslim World* each have an initial seven-file Urdu-first working package committed: learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two SVG working visuals. This is **3/7 Volume II packages** and **10/14 course packages**. Chapters 11–14 remain outline-only. All source entries are UNVERIFIED; 0 manuscripts are approved. DOCX/PDF production, website integration, specialist review and publication gates remain outstanding. The proposed chapter-to-volume allocation remains subject to D-03 curriculum-owner decision.
