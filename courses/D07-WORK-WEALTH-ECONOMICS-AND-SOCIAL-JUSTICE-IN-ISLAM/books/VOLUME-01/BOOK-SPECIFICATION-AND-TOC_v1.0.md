@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial Urdu-first working packages for Chapters 01–05 committed on 23 December 2026; Chapters 06–14 remain outline-only.** All five packages are unapproved working drafts. No chapter on this page has been approved by qualified scholars; religious quotations may be added only after source verification and human review.
+**Status: Initial Urdu-first working packages for Chapters 01–06 committed on 23 December 2026; Chapters 07–14 remain outline-only.** All six packages are unapproved working drafts. No chapter on this page has been approved by qualified scholars; religious quotations may be added only after source verification and human review.
 
 ## Book Identity
 
