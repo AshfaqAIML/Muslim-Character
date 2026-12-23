@@ -1610,7 +1610,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 
 | Course | Planned volumes | Workspace / current content | Draft progress | Current stage |
 |---|---:|---|---:|---|
-| E01 — Prophetic Era and Rashidun | 2 | No dedicated parent-course manuscript found; GM-06 is a pathway book | 0 / planned | Planned |
+| E01 — Prophetic Era and Rashidun | 2 | Chapter 01 — Arabia Before Islam: initial Urdu-first seven-file package committed; GM-06 remains a separate pathway book | 1 / 14 learner manuscripts; 0 approved | Initial drafting underway; all review gates open |
 | E02 — Islamic Dynasties and Societies | 3 | No manuscript workspace found | 0 / planned | Planned |
 | E03 — South Asian Islamic History | 2 | No manuscript workspace found | 0 / planned | Planned |
 | E04 — Islamic Civilisation | 3 | No manuscript workspace found | 0 / planned | Planned |
@@ -3161,3 +3161,14 @@ The manuscript presents capitalism and socialism as diverse economic traditions;
 No party or candidate is endorsed. No Qur'anic Arabic, translated verse, Hadith wording or unverified classical quotation is reproduced. Academic and Islamic-studies research leads remain UNVERIFIED pending full-source and edition collation. Both SVGs passed basic XML/title/description checks; visual rendering and accessibility review remain open.
 
 **D04 production baseline after Chapter 14:** 16/16 detailed outlines; 14/16 learner working drafts; 14/16 instructor keys; 14/16 preliminary source registers; 28 original SVG working assets; 0 approved manuscripts. Chapters 15–16 are the remaining manuscript packages. D-03, D-04, D-06 and all scholarly, educational, safeguarding, language, editorial and publication gates remain open.
+
+
+## E01 — Chapter 01 initial working package — 23 December 2026
+
+**Arabia Before Islam — اسلام سے پہلے عرب** now has an initial seven-file Urdu-first working package committed on `main`: learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals. The package follows the controlling Chapter 01 outline and keeps the A07 boundary: detailed Prophetic biography remains with A07, while E01 treats the regional, political, social and religious context.
+
+**E01 progress:** 1/14 learner manuscripts; 1/14 instructor keys; 1/14 preliminary source registers; 2 original SVG working visuals; **0 approved manuscripts**. Volume I has 1/7 initial packages; Chapters 02–07 remain outline-only and all seven Volume II chapter manuscripts remain outline-only.
+
+All references remain UNVERIFIED. Full source and edition collation, early Islamic/Late Antique and South Arabian specialist review, Arabian epigraphy/language review, qualified Sunni Hanafi/Ahl-e-Sunnat review, Urdu/Arabic proofreading, educational and safeguarding review, map geography validation, SVG rendering/accessibility, production and publication gates remain OPEN. D-03 volume placement and D-04 parts grouping remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
+
+**Next E01 chapter:** Chapter 02 — *The Prophetic Mission and the First Muslims*.
