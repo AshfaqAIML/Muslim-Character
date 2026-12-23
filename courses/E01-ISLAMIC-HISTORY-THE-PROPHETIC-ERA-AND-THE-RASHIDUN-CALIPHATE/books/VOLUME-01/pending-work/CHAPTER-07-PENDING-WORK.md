@@ -42,7 +42,9 @@
 - [ ] Compare Saqifah reports in Ibn Hisham, Ibn Sa'd, al-Tabari and al-Baladhuri; record report chains and variant wording.
 - [ ] Separate the initial gathering, consultation, first pledge and subsequent wider pledge stages.
 - [ ] Review the Sunni interpretation of Abu Bakr's prayer leadership, status and pledge with a qualified Sunni Hanafi/Ahl-e-Sunnat scholar.
-- [ ] Select exact editions and translations of al-Kulayni's *al-Kafi*, Kitab al-Hujjah, and al-Mufid's *al-Irshad* for the Imami succession perspective; record precise chapters, reports and pages.\n- [ ] Compare those primary Imami sources with the selected Sunni Hadith and classical commentaries; identify each tradition's own interpretive framework.\n- [ ] Review the presentation of major alternative Muslim interpretations with qualified scholars and neutral academic sources; do not caricature or flatten differences.
+- [ ] Select exact editions and translations of al-Kulayni's *al-Kafi*, Kitab al-Hujjah, and al-Mufid's *al-Irshad* for the Imami succession perspective; record precise chapters, reports and pages.
+- [ ] Compare those primary Imami sources with the selected Sunni Hadith and classical commentaries; identify each tradition's own interpretive framework.
+- [ ] Review the presentation of major alternative Muslim interpretations with qualified scholars and neutral academic sources; do not caricature or flatten differences.
 - [ ] Do not claim the Saqifah event was a modern election, parliament or written constitutional procedure.
 - [ ] Do not insert disputed details about later pledges or individuals unless they are essential and sourced in the selected editions.
 - [ ] Preserve the boundary with E01 Volume II; do not turn Chapter 07 into a full account of the Ridda wars or caliphate administration.
