@@ -1,3 +1,17 @@
+## 23 December 2026 — D07 Chapter 04 initial Urdu-first package
+
+- Added the Urdu-first learner manuscript for **Trade, Contracts and Trust (تجارت، معاہدات اور امانت)**.
+- Added a separate instructor answer key, preliminary source register, package README, pending-work checklist and two original, non-depictive SVG visuals: **Contract Ethics Card** and **Trader's Code Template**.
+- Preserved the controlling outline's three topics: contract ethics (offer/acceptance and clear terms, careful treatment of gharar, material defect disclosure and informed consent); modern contracting (online terms, employment-contract clarity, subscription and auto-renewal transparency); and the trader's code (truthful marketing, accurate measures/descriptions and grievance handling).
+- Preserved cross-course boundaries with C01 consent, D05 digital conduct, D07 Chapter 05 riba, Chapter 10 market ethics/consumer rights and Chapter 11 detailed employment responsibilities.
+- Checked online locator details for Qur'an 5:1, 4:29, 2:282 and 83:1–3; Sahih Muslim 1532a and 102; and Sahih al-Bukhari 2076. No exact Qur'anic or Hadith wording is quoted. Printed-edition collation and qualified scholarly review remain OPEN.
+- Recorded the India Consumer Protection Act 2019 and E-Commerce Rules 2020 only as legal research leads; current amendments, applicability and consolidated text require qualified legal review before any statutory claim is taught.
+- Updated the Chapter 04 outline, Volume I chapter index, D07 course README and architecture, book specification, consolidated chapters outline, central course directory, master architecture and progress trackers.
+- D07 initial-draft progress: **4/14 learner manuscripts, 4/14 instructor keys, 4/14 preliminary source registers and 8 original SVG working visuals**. Chapters 05–14 remain outline-only. Approved manuscripts: **0/14**.
+- Qualified Barelvi Hanafi/Ahl-e-Sunnat, Islamic commercial jurisprudence, digital-commerce, India-specific consumer-law, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open. This is not scholarly approval or publication clearance. No DOCX/PDF was generated.
+
+---
+
 ## 22 December 2026 — D05 Chapter 05 package committed
 
 - Added the Urdu-first learner manuscript for **Online Speech, Backbiting and Defamation (آن لائن گفتگو، غیبت اور بہتان)**.
