@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">مدرسہ اور علمی اداروں کا تاریخی ارتقا — Madrasa and scholarly institutions over time</title>
+  <desc id="desc">A schematic timeline showing early mosque circles and maktabs, Nizamiyya endowments, distinct Ottoman and Mughal educational institutions, the eighteenth-century Farangi Mahal and Dars-i Nizami, and later South Asian curriculum adaptations. The branches show regional variation rather than a single universal sequence.</desc>
+  <defs>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1,1 L10,6 L1,11" fill="none" stroke="#334155" stroke-width="2"/></marker>
+    <style>
+      .bg{fill:#f8fafc}.panel{fill:#fff;stroke:#cbd5e1;stroke-width:2}.era{fill:#e0f2fe;stroke:#0369a1;stroke-width:2}.sel{fill:#fef3c7;stroke:#a16207;stroke-width:2}.oth{fill:#dcfce7;stroke:#15803d;stroke-width:2}.south{fill:#f3e8ff;stroke:#7e22ce;stroke-width:2}.line{fill:none;stroke:#334155;stroke-width:4;marker-end:url(#arr)}.branch{fill:none;stroke:#64748b;stroke-width:3;stroke-dasharray:8 7}.head{font:700 31px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#0f172a}.sub{font:500 18px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#475569}.label{font:700 22px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#0f172a}.small{font:500 16px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#334155}.note{font:600 18px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#7c2d12}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="900" rx="24"/>
+  <text class="head" x="1350" y="58" text-anchor="end" direction="rtl">مدرسہ اور علمی اداروں کا تاریخی ارتقا</text>
+  <text class="sub" x="1350" y="94" text-anchor="end" direction="rtl">مختلف خطوں میں تعلیم کے مراکز بدلتے رہے؛ یہ ایک عالمی اور لازمی یک خطی سلسلہ نہیں</text>
+  <rect class="panel" x="45" y="125" width="1310" height="665" rx="22"/>
+  <text class="label" x="1320" y="170" text-anchor="end" direction="rtl">ابتدائی اور قرونِ وسطیٰ کے تعلیمی مراکز</text>
+  <rect class="era" x="90" y="210" width="250" height="145" rx="18"/>
+  <text class="label" x="215" y="250" text-anchor="middle" direction="rtl">مسجد، مکتب اور حلقۂ درس</text>
+  <text class="small" x="215" y="282" text-anchor="middle" direction="rtl">ابتدائی تعلیم، قراءت، فقہ، زبان</text>
+  <text class="small" x="215" y="314" text-anchor="middle" direction="rtl">اساتذہ کی نجی مجالس بھی</text>
+  <path class="line" d="M340 280 L440 280"/>
+  <rect class="sel" x="445" y="210" width="260" height="145" rx="18"/>
+  <text class="label" x="575" y="250" text-anchor="middle" direction="rtl">نظامیہ مدارس</text>
+  <text class="small" x="575" y="282" text-anchor="middle" direction="rtl">گیارہویں صدی کا سلجوقی دور</text>
+  <text class="small" x="575" y="314" text-anchor="middle" direction="rtl">وقف، فقہی تعلیم، سرپرستی</text>
+  <path class="line" d="M705 280 L785 280"/>
+  <rect class="era" x="790" y="210" width="240" height="145" rx="18"/>
+  <text class="label" x="910" y="250" text-anchor="middle" direction="rtl">علاقائی مدرسے</text>
+  <text class="small" x="910" y="282" text-anchor="middle" direction="rtl">شہر اور زمانے کے مطابق</text>
+  <text class="small" x="910" y="314" text-anchor="middle" direction="rtl">متعدد نصاب اور سرپرست</text>
+  <path class="branch" d="M910 355 L910 420 M910 420 L360 420 M910 420 L1200 420"/>
+  <rect class="oth" x="110" y="455" width="400" height="140" rx="18"/>
+  <text class="label" x="310" y="496" text-anchor="middle" direction="rtl">عثمانی مدارس اور علمیہ</text>
+  <text class="small" x="310" y="529" text-anchor="middle" direction="rtl">چودھویں تا سولہویں صدی اور بعد</text>
+  <text class="small" x="310" y="561" text-anchor="middle" direction="rtl">درجات، مدرسین، قاضی، ملازمت</text>
+  <rect class="oth" x="535" y="455" width="330" height="140" rx="18"/>
+  <text class="label" x="700" y="496" text-anchor="middle" direction="rtl">صفوی علمی مراکز</text>
+  <text class="small" x="700" y="529" text-anchor="middle" direction="rtl">ایران میں علاقائی ادارے</text>
+  <text class="small" x="700" y="561" text-anchor="middle" direction="rtl">فقہ، کلام، فلسفہ اور دیگر علوم</text>
+  <rect class="south" x="890" y="455" width="390" height="140" rx="18"/>
+  <text class="label" x="1085" y="496" text-anchor="middle" direction="rtl">مغل ہندوستان کے مراکز</text>
+  <text class="small" x="1085" y="529" text-anchor="middle" direction="rtl">شاہی، مقامی، خاندانی اور وقف</text>
+  <text class="small" x="1085" y="561" text-anchor="middle" direction="rtl">ایک مرکزی یکساں نصاب نہیں</text>
+  <path class="branch" d="M1085 595 L1085 645"/>
+  <rect class="south" x="780" y="650" width="500" height="100" rx="18"/>
+  <text class="label" x="1030" y="689" text-anchor="middle" direction="rtl">فرنگی محل اور درسِ نظامی</text>
+  <text class="small" x="1030" y="720" text-anchor="middle" direction="rtl">اٹھارہویں صدی: نصاب اور تدریسی منہج کی تنظیم</text>
+  <path class="branch" d="M780 700 L520 700"/>
+  <rect class="era" x="110" y="650" width="400" height="100" rx="18"/>
+  <text class="label" x="310" y="689" text-anchor="middle" direction="rtl">بعد کے جنوبی ایشیائی نصاب</text>
+  <text class="small" x="310" y="720" text-anchor="middle" direction="rtl">انیسویں صدی کے بعد: مختلف ادارہ جاتی صورتیں</text>
+  <rect x="85" y="805" width="1230" height="55" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+  <text class="note" x="700" y="840" text-anchor="middle" direction="rtl">احتیاط: ترتیب صرف تاریخی جھلک ہے؛ عثمانی، صفوی، مغل اور جنوبی ایشیائی نظام ایک دوسرے کی عین نقل نہیں تھے۔</text>
+</svg>
