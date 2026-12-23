@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">ابتدائی مسلم روابط: خطے اور شواہد</title>
+<desc id="desc">ایک غیر پیمائشی تعلیمی خاکہ جو جنوبی عرب، خلیج فارس، مکران، سندھ، گجرات اور مالابار کو سمندری رابطوں کے تناظر میں دکھاتا ہے۔ ساتھ میں تاریخی شواہد کی اقسام درج ہیں۔</desc>
+<rect width="1200" height="760" fill="#f7f5ef"/>
+<text x="600" y="54" text-anchor="middle" font-size="30" font-family="sans-serif" font-weight="bold" fill="#17324d">ابتدائی مسلم روابط: خطے اور شواہد</text>
+<text x="600" y="88" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#4a5968">تعلیمی خاکہ — جغرافیائی پیمانہ اور قطعی تاریخی راستے مراد نہیں</text>
+<rect x="65" y="125" width="1070" height="390" rx="24" fill="#e5f0f3" stroke="#9db9c4" stroke-width="2"/>
+<text x="600" y="160" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#356477">بحرِ عرب اور بحرِ ہند کے سمندری رابطے</text>
+<g fill="#fff" stroke="#426779" stroke-width="2">
+<rect x="105" y="210" width="205" height="76" rx="14"/><rect x="380" y="210" width="190" height="76" rx="14"/>
+<rect x="675" y="210" width="170" height="76" rx="14"/><rect x="930" y="210" width="160" height="76" rx="14"/>
+<rect x="245" y="380" width="190" height="76" rx="14"/><rect x="720" y="380" width="190" height="76" rx="14"/>
+</g>
+<g font-family="sans-serif" font-size="22" text-anchor="middle" fill="#17324d">
+<text x="207" y="256">جنوبی عرب</text><text x="475" y="256">خلیجِ فارس</text>
+<text x="760" y="256">مکران</text><text x="1010" y="256">سندھ</text>
+<text x="340" y="426">گجرات / کونکن</text><text x="815" y="426">مالابار</text>
+</g>
+<g fill="none" stroke="#a45b31" stroke-width="4" stroke-dasharray="10 9">
+<path d="M310 248 C350 180 385 180 380 248"/><path d="M570 248 C620 300 650 300 675 248"/>
+<path d="M845 248 C900 300 925 300 930 248"/><path d="M760 286 C690 340 570 390 435 418"/>
+<path d="M760 286 C800 320 810 340 815 380"/>
+</g>
+<text x="600" y="490" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#6b4b39">نقطہ دار خطوط صرف عمومی رابطے کی علامت ہیں؛ کسی مخصوص جہاز یا لشکر کا راستہ نہیں</text>
+<rect x="65" y="545" width="1070" height="165" rx="20" fill="#fff" stroke="#b8b5aa" stroke-width="2"/>
+<text x="600" y="582" text-anchor="middle" font-size="23" font-family="sans-serif" font-weight="bold" fill="#17324d">تاریخی دعووں کو پرکھنے کے لیے شواہد</text>
+<g font-family="sans-serif" font-size="18" text-anchor="middle" fill="#243b53">
+<text x="190" y="632">تحریری متون</text><text x="395" y="632">کتبے</text><text x="600" y="632">سکے</text><text x="805" y="632">آثارِ قدیمہ</text><text x="1010" y="632">زبانی روایات</text>
+</g>
+<g stroke="#8a9aa6" stroke-width="2"><path d="M190 645 v25 M395 645 v25 M600 645 v25 M805 645 v25 M1010 645 v25"/></g>
+<text x="600" y="690" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#52616b">ہر ماخذ کا زمانہ، مصنف، مقصد اور حدود الگ سے جانچیں</text>
+</svg>
