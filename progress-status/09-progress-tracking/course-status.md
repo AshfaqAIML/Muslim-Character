@@ -1,3 +1,15 @@
+### D07 — Chapter 04 initial Urdu-first working package — 23 December 2026
+
+**Trade, Contracts and Trust (تجارت، معاہدات اور امانت)** now has an initial seven-file working package on main: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, package README and pending-work checklist. The controlling Chapter 04 outline, Volume I index, D07 course README and architecture, book specification and consolidated outline have been updated.
+
+The manuscript follows all three outline topics: (1) contract ethics through clarity of offer/acceptance and terms, careful treatment of gharar, disclosure of material defects and informed consent; (2) modern contracting through online terms, employment-contract clarity and subscription/auto-renewal transparency; and (3) the trader's code through truthful marketing, accurate measures and descriptions, and fair grievance handling. The contract checklist is explicitly educational, not an exhaustive Hanafi validity test. Cross-course boundaries with C01, D05 and D07 Chapters 05, 10 and 11 are preserved.
+
+Online Qur'an and Hadith locators were checked and recorded, including Qur'an 5:1, 4:29, 2:282, 83:1–3; Sahih Muslim 1532a and 102; and Sahih al-Bukhari 2076. No exact Qur'anic or Hadith wording is quoted. Printed Mushaf/Kanz-ul-Iman/tafsir collation, printed Hadith editions, qualified Hanafi interpretation and Indian consumer-law review remain open. The chapter does not decide the validity of a specific digital click, auto-renewal, employment term or refund.
+
+**D07 baseline after Chapter 04:** 4/14 learner manuscripts, 4/14 instructor keys, 4/14 preliminary source registers, 8 original SVG working visuals; **0 approved manuscripts**. Chapters 05–14 remain outline-only. No DOCX/PDF was generated.
+
+---
+
 ### D07 — Chapter 03 initial Urdu-first working package — 23 December 2026
 
 **Halal Livelihood and Work (حلال روزگار اور کام کا وقار)** now has an initial seven-file package committed on main: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, chapter README and pending-work checklist. The Volume I index, course README, course architecture, Chapter 03 outline, consolidated outline and book specification have been updated.
