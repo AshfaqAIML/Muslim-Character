@@ -1,3 +1,20 @@
+## D08 — Chapter 03 pending verification and review — 23 December 2026
+
+- [ ] Complete selected printed Mushaf, Urdu translation and tafsir collation for all Chapter 03 Qur'anic locators.
+- [ ] Select and check South Asian Ahl-e-Sunnat/Hanafi creed and fiqh references for the six articles of faith, Five Pillars, fitrah and Shariah/fiqh discussion.
+- [ ] Verify the classical tafsir editions and relevant passages for 2:136, 2:285, 30:30 and 33:40.
+- [ ] Review the fitrah discussion, prophetic continuity, finality of prophethood and theological terminology with qualified scholars.
+- [ ] Review the five comparison axes and “salvation” translation limits with a comparative-religion specialist.
+- [ ] Obtain the full Cambridge and Oxford academic sources; record exact page/section citations before any final bibliographic claim.
+- [ ] Complete educational, Urdu copy-editing, safeguarding, accessibility, SVG browser/RTL/print and screen-reader reviews.
+- [ ] Integrate the package into the website/CMS and run the actual project tests; record evidence.
+- [ ] Obtain curriculum-owner decisions D-03 and D-04.
+- [ ] No source may be marked VERIFIED and no manuscript may be marked approved without documented human reviewer evidence.
+
+**Current D08 status:** Chapters 01–03 have initial seven-file working packages; 3/14 manuscripts, 3/14 instructor keys, 3/14 preliminary source registers, 6 SVG working assets and 0 approved manuscripts. Chapter 04 is next. No DOCX/PDF was generated.
+
+---
+
 ## D08 Chapter 02 — Approaching Other Faiths Responsibly
 
 **Initial seven-file Urdu-first package committed 23 December 2026.** This is an editorial working draft, not source-verified, scholarly-approved or publication-ready.
