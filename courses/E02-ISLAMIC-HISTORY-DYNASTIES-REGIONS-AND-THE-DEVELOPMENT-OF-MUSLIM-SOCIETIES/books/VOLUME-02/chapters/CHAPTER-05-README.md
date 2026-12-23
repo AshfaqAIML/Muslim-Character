@@ -85,4 +85,4 @@ Specialist al-Andalus, medieval Iberian, legal, Jewish/Christian/Morisco social-
 - Browser rendering, print, RTL and accessibility inspection: pending.
 - D-03 volume allocation and D-04 parts grouping remain curriculum-owner decisions.
 
-**Next in sequence:** Chapter 06 — North African Muslim Societies.
+**Next in sequence:** Chapter 07 — The Fatimid and Ayyubid Periods.
