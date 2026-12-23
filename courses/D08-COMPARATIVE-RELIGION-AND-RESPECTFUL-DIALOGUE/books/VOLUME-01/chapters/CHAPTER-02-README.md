@@ -1,4 +1,4 @@
-# D08 Chapter 02 — Approaching Other Faiths Responsibly.
+# D08 Chapter 02 — Approaching Other Faiths Responsibly
 
 **Course:** D08 — Comparative Religion and Respectful Dialogue  
 **Book:** *Understanding Religious Diversity: Islam, Other Faiths and Responsible Dialogue*  
