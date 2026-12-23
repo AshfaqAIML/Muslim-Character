@@ -1,3 +1,17 @@
+## 23 December 2026 — D08 Chapter 05 initial Urdu-first package
+
+- Added the Urdu-first learner manuscript **Christianity: History, Scriptures and Beliefs (مسیحیت: تاریخ، صحائف اور عقائد)**, following the controlling Chapter 05 outline.
+- Added a separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working visuals: **Christianity Reference Sheet** and **Agreements and Differences**.
+- Covered early Christianity and the councils of Nicaea, Constantinople, Ephesus and Chalcedon; East–West divergence; Catholic, Eastern Orthodox, Oriental Orthodox and Protestant families; the Nicene Trinity and Incarnation; Bible canon differences; baptism, Eucharist and church life.
+- The manuscript describes the Nicene Trinity according to Christian self-understanding as one God in three persons, not three gods. It treats 1054 as a symbolic date in a longer process and distinguishes Oriental Orthodox churches from Eastern Orthodox churches.
+- The Islamic section explains the high honour of Isa and Maryam, the Islamic rejection of divinity and Trinity claims, and the Qur'anic discussion of crucifixion/raising. It explicitly avoids presenting Qur'an 5:116 as a literal definition of the Nicene Trinity and does not add speculative substitute identities as established fact.
+- No Arabic Qur'anic wording, verbatim Urdu translation, Hadith text or Christian scripture quotation is reproduced. The source register includes Christian institutional self-descriptions, academic theology and history, Bible-society material, Qur'anic/tafsir locators and academic studies of Jesus in Islam. All entries remain UNVERIFIED pending full-text, edition, context and human review.
+- Updated the Chapter 05 outline status, Volume I chapter index, D08 README and course architecture, Volume I specification, consolidated outline, central courses directory, master architecture, architecture tracker, course-status dashboard, central pending-work ledger and changelog.
+- D08 first-draft progress: **5/14 learner manuscripts, 5/14 instructor keys, 5/14 preliminary source registers and 10 original SVG working visuals**. Approved manuscripts: **0/14**. Chapters 06–14 remain outline-only.
+- Qualified South Asian Ahl-e-Sunnat/Hanafi Qur'an/tafsir review, Christian theology and church-community review, history, comparative-religion and educational/Urdu editorial review, safeguarding, SVG rendering/RTL/accessibility, platform integration and publication gates remain OPEN. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D08 Chapter 04 initial Urdu-first package
 
 - Added the Urdu-first learner manuscript **Judaism: History and Foundational Traditions (یہودیت: تاریخ اور بنیادی روایتیں)**, following the controlling Chapter 04 outline.
