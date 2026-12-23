@@ -5,6 +5,7 @@
 **Volume:** I of 1 (proposed allocation; decision D-03 remains open)  
 **Planned chapters:** 14  
 **Status:** Chapters 01–12 have initial Urdu-first seven-file working packages; Chapters 13–14 remain outline-only. All review gates remain open.
+**Current package count:** 12/14 learner manuscripts, instructor keys and preliminary source registers; 24 SVG working visuals; 0 approved manuscripts.
 
 | # | Chapter | Learner manuscript | Package status |
 |---:|---|---|---|
