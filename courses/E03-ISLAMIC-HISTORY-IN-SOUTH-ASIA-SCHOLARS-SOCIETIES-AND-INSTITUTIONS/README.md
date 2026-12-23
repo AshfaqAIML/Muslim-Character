@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E03
 
-This is the E03 course architecture and manuscript workspace. **Chapter 01 now has an initial Urdu-first editorial package.** The remaining chapters are represented by planning documents and outlines; no scholarly approval or publication release is implied.
+This is the E03 course architecture and manuscript workspace. **Chapters 01 and 02 now have initial Urdu-first editorial packages.** The remaining chapters are represented by planning documents and outlines; no scholarly approval or publication release is implied.
 
 ## Documents
 
@@ -24,12 +24,24 @@ This is the E03 course architecture and manuscript workspace. **Chapter 01 now h
 
 **Chapter 01 status:** Initial editorial package committed. All source-register entries remain UNVERIFIED. Historical specialist review, source collation, Urdu proofreading, educational/accessibility review and all publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
 
+## Chapter 02 — Trade, Travel and Religious Networks
+
+- [Urdu-first learner manuscript](books/VOLUME-01/chapters/CHAPTER-02-TRADE-TRAVEL-AND-RELIGIOUS-NETWORKS.md)
+- [Separate teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Chapter production README](books/VOLUME-01/chapters/CHAPTER-02-README.md)
+- [Pending-work and review checklist](books/VOLUME-01/chapters/pending-work/CHAPTER-02-PENDING-WORK.md)
+- [Merchant and pilgrimage corridors visual](books/VOLUME-01/chapters/visuals/CHAPTER-02-MERCHANT-AND-PILGRIMAGE-CORRIDORS.svg)
+- [Khanqah and network model visual](books/VOLUME-01/chapters/visuals/CHAPTER-02-KHANQAH-AND-NETWORK-MODEL.svg)
+
+**Chapter 02 status:** Initial editorial package committed. All source-register entries remain UNVERIFIED. Historical source collation, specialist review, Urdu proofreading, educational/accessibility review and publication gates remain open.
+
 ## Quick facts
 
 - Core textbook: *Islam in South Asia: Intellectual Heritage, Society and Historical Transformation*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 14–25 · Prerequisites: E01; E02 recommended
-- Course status: **Initial manuscript package begun; 1/14 chapters has an initial working package; 0 approved manuscripts.**
+- Course status: **Initial manuscript packages begun; 2/14 chapters have initial working packages; 0 approved manuscripts.**
 
 ## Governance and open decisions
 
