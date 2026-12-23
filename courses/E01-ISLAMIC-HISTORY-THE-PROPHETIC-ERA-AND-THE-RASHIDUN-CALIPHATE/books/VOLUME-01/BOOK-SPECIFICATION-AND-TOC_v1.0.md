@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Planned book architecture; Chapter 01 has an initial working package.** Nothing in this book has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
@@ -76,3 +76,8 @@ This course plans 2 core volumes. The complete volume architecture is documented
 ## Volume Boundary Proposal
 
 The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+
+
+## Current production status — 23 December 2026
+
+Chapter 01 — *Arabia Before Islam* — has an initial seven-file Urdu-first working package committed: learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two SVG working visuals. This is **1/7 Volume I packages** and **1/14 course packages**. Chapters 02–07 remain outline-only. All source entries are UNVERIFIED, and 0 manuscripts are approved. The proposed chapter-to-volume allocation remains subject to D-03 curriculum-owner decision.
