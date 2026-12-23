@@ -58,7 +58,7 @@
 | Prerequisites | A07 |
 | Primary discipline | Early Islamic history |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Planned — no manuscript |
+| Current production state | Chapter 01 initial working package committed; 13 chapter packages remain planned |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -164,7 +164,7 @@ This section consolidates all 14 planned chapters in their official order. Chapt
 - Volume assignment: Volume I — The Prophetic Community (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — The Prophetic Community (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working package committed — review pending.
 
 **Educational purpose**
 
