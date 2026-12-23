@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">پیشہ ورانہ امانت کا عہد — Professional Amanah Pledge</title>
+  <desc id="desc">An Urdu-first printable worksheet with spaces to identify a role, protect time, information and authority, declare conflicts of interest, report concerns responsibly, and sign a professional conduct pledge.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfaf5"/><stop offset="1" stop-color="#f1f4f4"/></linearGradient>
+    <style>
+      .urdu{font-family:"Noto Naskh Arabic","Noto Sans Arabic","Arial",sans-serif;direction:rtl;unicode-bidi:plaintext}
+      .en{font-family:Arial,sans-serif}
+      .head{font-size:46px;font-weight:700;fill:#fff}
+      .sub{font-size:23px;fill:#e7edf1}
+      .section{font-size:30px;font-weight:700;fill:#173b57}
+      .hint{font-size:20px;fill:#526878}
+      .label{font-size:24px;font-weight:700;fill:#244b60}
+      .line{stroke:#9aaeb8;stroke-width:2;stroke-dasharray:5 5}
+      .pledge{font-size:27px;font-weight:700;fill:#173b57}
+      .small{font-size:18px;fill:#536775}
+    </style>
+  </defs>
+  <rect width="1600" height="1100" fill="url(#paper)"/>
+  <rect x="42" y="34" width="1516" height="165" rx="28" fill="#173b57"/>
+  <text x="800" y="105" text-anchor="middle" class="head urdu">پیشہ ورانہ امانت کا عہد</text>
+  <text x="800" y="150" text-anchor="middle" class="sub en">PROFESSIONAL AMANAH PLEDGE</text>
+  <text x="800" y="180" text-anchor="middle" class="sub urdu">اپنے کردار، وقت، معلومات اور اختیار کو ذمہ داری سے استعمال کریں</text>
+
+  <rect x="64" y="224" width="1472" height="110" rx="18" fill="#fff" stroke="#c3d0d5" stroke-width="2"/>
+  <text x="1480" y="270" text-anchor="end" class="label urdu">میرا کردار / My role</text>
+  <line x1="115" y1="302" x2="1460" y2="302" class="line"/>
+
+  <text x="1480" y="392" text-anchor="end" class="section urdu">میں کن امانتوں کی حفاظت کروں گا / گی؟</text>
+  <text x="1480" y="425" text-anchor="end" class="hint en">WHAT WILL I PROTECT?</text>
+
+  <rect x="64" y="450" width="470" height="205" rx="18" fill="#fff" stroke="#9eb9c5" stroke-width="2"/>
+  <rect x="565" y="450" width="470" height="205" rx="18" fill="#fff" stroke="#b6b39c" stroke-width="2"/>
+  <rect x="1066" y="450" width="470" height="205" rx="18" fill="#fff" stroke="#a6bcae" stroke-width="2"/>
+  <text x="500" y="505" text-anchor="end" class="section urdu">وقت</text>
+  <text x="500" y="536" text-anchor="end" class="hint en">TIME</text>
+  <text x="1000" y="505" text-anchor="end" class="section urdu">معلومات</text>
+  <text x="1000" y="536" text-anchor="end" class="hint en">INFORMATION</text>
+  <text x="1500" y="505" text-anchor="end" class="section urdu">اختیار اور وسائل</text>
+  <text x="1500" y="536" text-anchor="end" class="hint en">AUTHORITY & RESOURCES</text>
+  <line x1="95" y1="590" x2="500" y2="590" class="line"/><line x1="95" y1="625" x2="500" y2="625" class="line"/>
+  <line x1="596" y1="590" x2="1000" y2="590" class="line"/><line x1="596" y1="625" x2="1000" y2="625" class="line"/>
+  <line x1="1097" y1="590" x2="1500" y2="590" class="line"/><line x1="1097" y1="625" x2="1500" y2="625" class="line"/>
+
+  <rect x="64" y="684" width="710" height="150" rx="18" fill="#fff" stroke="#c3d0d5" stroke-width="2"/>
+  <rect x="826" y="684" width="710" height="150" rx="18" fill="#fff" stroke="#c3d0d5" stroke-width="2"/>
+  <text x="730" y="730" text-anchor="end" class="label urdu">مفادات کا ٹکراؤ ہو تو میرا قدم</text>
+  <text x="730" y="758" text-anchor="end" class="small en">CONFLICT OF INTEREST — DISCLOSE & STEP ASIDE IF NEEDED</text>
+  <line x1="95" y1="795" x2="730" y2="795" class="line"/>
+  <text x="1490" y="730" text-anchor="end" class="label urdu">غلطی یا خطرہ دیکھوں تو مناسب راستہ</text>
+  <text x="1490" y="758" text-anchor="end" class="small en">REPORTING — FACTS, PRIVACY, PROPORTION</text>
+  <line x1="856" y1="795" x2="1490" y2="795" class="line"/>
+
+  <rect x="64" y="865" width="1472" height="155" rx="20" fill="#e5eef0" stroke="#87a5b2" stroke-width="2"/>
+  <text x="800" y="914" text-anchor="middle" class="pledge urdu">میرا عہد</text>
+  <text x="800" y="955" text-anchor="middle" class="label urdu">میں دیانت سے کام، حقوق کی حفاظت، درست معلومات اور ذمہ دارانہ جواب دہی اختیار کروں گا / گی۔</text>
+  <text x="800" y="987" text-anchor="middle" class="small en">I will work honestly, protect rights and information, and act accountably.</text>
+
+  <text x="1480" y="1065" text-anchor="end" class="label urdu">نام / دستخط (اختیاری):</text>
+  <line x1="860" y1="1070" x2="1300" y2="1070" class="line"/>
+  <text x="700" y="1065" text-anchor="end" class="label urdu">تاریخ:</text>
+  <line x1="300" y1="1070" x2="600" y2="1070" class="line"/>
+</svg>
