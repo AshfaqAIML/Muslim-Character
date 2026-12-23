@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Collection of the Qur'an from Abu Bakr to Hafsa</title>
+  <desc id="desc">A non-depictive process diagram from the Yamama context and Umar's proposal, to Abu Bakr's decision, Zayd ibn Thabit's collation from written material and memorisation, and custody of the collected sheets by Abu Bakr, Umar and Hafsa. Uthman's later standardisation is marked as a separate Chapter 10 stage.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.head{font:700 30px sans-serif;fill:#202b35}.sub{font:16px sans-serif;fill:#526170}
+      .card{fill:#fff;stroke:#9aaab1;stroke-width:2}.title{font:700 19px sans-serif;fill:#234653}
+      .body{font:15px sans-serif;fill:#3d4c57}.foot{font:14px sans-serif;fill:#65737c}
+      .line{stroke:#72838b;stroke-width:3;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="22"/>
+  <text class="head" x="60" y="62">جمعِ قرآن: حضرت ابوبکرؓ سے حضرت حفصہؓ تک</text>
+  <text class="sub" x="60" y="94">A simplified representation of the report in Sahih al-Bukhari 4986</text>
+
+  <g>
+    <rect class="card" x="60" y="150" width="245" height="150" rx="14"/>
+    <text class="title" x="82" y="190">یمامہ کا پس منظر</text>
+    <text class="body" x="82" y="228">قُرّاء کی اموات کے بعد</text>
+    <text class="body" x="82" y="253">تحفظ کی فکر۔</text>
+
+    <line class="line" x1="305" y1="225" x2="345" y2="225"/>
+    <rect class="card" x="345" y="150" width="245" height="150" rx="14"/>
+    <text class="title" x="367" y="190">حضرت عمرؓ کی تجویز</text>
+    <text class="body" x="367" y="228">قرآن کے مواد کو ایک</text>
+    <text class="body" x="367" y="253">مجموعے میں جمع کرنا۔</text>
+
+    <line class="line" x1="590" y1="225" x2="630" y2="225"/>
+    <rect class="card" x="630" y="150" width="245" height="150" rx="14"/>
+    <text class="title" x="652" y="190">حضرت ابوبکرؓ کا فیصلہ</text>
+    <text class="body" x="652" y="228">مشاورت اور غور کے</text>
+    <text class="body" x="652" y="253">بعد ذمہ داری دینا۔</text>
+
+    <line class="line" x1="875" y1="225" x2="915" y2="225"/>
+    <rect class="card" x="915" y="150" width="225" height="150" rx="14"/>
+    <text class="title" x="937" y="190">زید بن ثابتؓ</text>
+    <text class="body" x="937" y="228">تحریری مواد اور</text>
+    <text class="body" x="937" y="253">حفاظِ قرآن سے جمع۔</text>
+  </g>
+
+  <text class="title" x="60" y="380">صحف کی حفاظت اور منتقلی</text>
+  <line class="line" x1="170" y1="465" x2="1030" y2="465"/>
+  <g>
+    <rect class="card" x="70" y="420" width="260" height="100" rx="14"/>
+    <text class="title" x="200" y="460" text-anchor="middle">حضرت ابوبکرؓ</text>
+    <text class="foot" x="200" y="490" text-anchor="middle">First custody</text>
+    <rect class="card" x="470" y="420" width="260" height="100" rx="14"/>
+    <text class="title" x="600" y="460" text-anchor="middle">حضرت عمرؓ</text>
+    <text class="foot" x="600" y="490" text-anchor="middle">Then held by Umar</text>
+    <rect class="card" x="870" y="420" width="260" height="100" rx="14"/>
+    <text class="title" x="1000" y="460" text-anchor="middle">حضرت حفصہؓ</text>
+    <text class="foot" x="1000" y="490" text-anchor="middle">Then Hafsa</text>
+  </g>
+  <line class="line" x1="330" y1="470" x2="470" y2="470"/>
+  <line class="line" x1="730" y1="470" x2="870" y2="470"/>
+
+  <rect x="190" y="585" width="820" height="90" rx="16" fill="#eef1f1" stroke="#aab5b9" stroke-width="1.5"/>
+  <text class="title" x="600" y="620" text-anchor="middle">الگ بعد کا مرحلہ: حضرت عثمانؓ کے دور میں مصاحف کی نقل</text>
+  <text class="foot" x="600" y="650" text-anchor="middle">Chapter 10 · Bukhari 4987 · not the same operation as the Abu Bakr-era suhuf</text>
+</svg>
