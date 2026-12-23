@@ -1,3 +1,21 @@
+## D07 Chapter 04 — Trade, Contracts and Trust
+
+Initial Urdu-first seven-file working package committed on 23 December 2026. All items remain OPEN:
+- [ ] Verify Al-Ma'idah 5:1, Al-Nisa 4:29, Al-Baqarah 2:282 and Al-Mutaffifin 83:1–3 against the selected printed Mushaf, Kanz-ul-Iman and Ahl-e-Sunnat tafsir; confirm each claim's context.
+- [ ] Compare Sahih Muslim 1532a, Sahih Muslim 102 and Sahih al-Bukhari 2076 against selected printed editions; record narrator, book/chapter, numbering, Arabic wording, Urdu translation and commentary.
+- [ ] Obtain qualified Barelvi Hanafi/Ahl-e-Sunnat review of ijab/qabul, rida, gharar, defect disclosure, khiyar al-ayb, contractual conditions and electronic contracting.
+- [ ] Collate exact passages/editions from Al-Hidaya, Bada'i al-Sana'i, Radd al-Muhtar, Al-Asl, Kitab al-Kharaj and Hujjat Allah al-Baligha; do not invent edition or page data.
+- [ ] Select peer-reviewed research on online contract design, dark patterns, subscriptions and consumer comprehension.
+- [ ] Obtain qualified India-specific consumer-law review of the Consumer Protection Act 2019, E-Commerce Rules 2020, all later amendments/instruments and current applicability before making statutory claims.
+- [ ] Review digital-commerce and Islamic economics discussion; ensure the chapter distinguishes ethical guidance, fiqh ruling and statutory law.
+- [ ] Check cross-course boundaries with C01, D05, D07 Chapters 05, 10 and 11.
+- [ ] Complete educational, Urdu/Arabic, safeguarding, privacy, RTL, contrast, accessibility and browser/mobile/print SVG review.
+- [ ] Read back all seven package files and updated D07 integration/tracker files; verify every relative link and SVG structure.
+
+**D07 baseline after Chapter 04:** 4/14 initial learner manuscripts, 4/14 instructor keys, 4/14 preliminary source registers, 8 original SVG working visuals; **0 approved manuscripts**. Chapters 05–14 remain outline-only.
+
+---
+
 ## D07 Chapter 03 — Halal Livelihood and Work
 
 Initial Urdu-first seven-file working package committed on 23 December 2026. All items remain OPEN:
