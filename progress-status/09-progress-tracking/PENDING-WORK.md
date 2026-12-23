@@ -1,3 +1,25 @@
+## D08 — Chapter 06 pending verification and review — 23 December 2026
+
+- [ ] Assign a Hindu studies specialist to review the diversity, textual sources, terminology and major traditions.
+- [ ] Obtain tradition-specific review from Vaishnava, Shaiva and Shakta scholars/community representatives; do not rely on one organisation as universal.
+- [ ] Verify Shruti/Smriti, Vedas, Upanishads, epics, Puranas, Agamas and bhakti streams using exact primary editions and academic sources.
+- [ ] Review the six darshanas and astika/nastika with an Indian philosophy specialist; retain the qualification that the sixfold grouping is a later doxographical classification and that astika is not simply “theist”.
+- [ ] Review yoga paths and Vedanta school summaries with specialists.
+- [ ] Assign a caste/Dalit studies reviewer to check varna/jati, untouchability, regional history, colonial administrative effects, Phule, Savitribai Phule, Narayana Guru and Ambedkar.
+- [ ] Check the latest official consolidated Constitution and current legal texts; Article 17's prohibition must not be presented as proof that discrimination has ended.
+- [ ] Review HAF and ISKCON statements as specific community/organisational self-descriptions, not universal Hindu consensus.
+- [ ] Lock the selected Mushaf, Urdu translation, publisher, edition, printing and tafsir references.
+- [ ] Review 2:256, 5:8, 16:125, 29:46, 49:13 and 60:8 in context with a qualified South Asian Ahl-e-Sunnat/Hanafi scholar; keep 29:46's Ahl al-Kitab audience intact and do not present it as a direct classification of Hindu communities.
+- [ ] Complete comparative-religion, Urdu, educational, safeguarding and accessibility reviews.
+- [ ] Render the two SVGs in browser and inspect Urdu shaping, RTL, contrast, grayscale/print and screen-reader semantics; the current check is source-level only.
+- [ ] Complete platform/CMS integration and run actual project tests with evidence before marking any production gate complete.
+- [ ] Obtain curriculum-owner decisions D-03 and D-04.
+- [ ] Keep all source records UNVERIFIED until an appropriate reviewer records exact edition, claim, context, limitations, date and decision.
+
+**Current D08 status:** Chapters 01–06 have initial seven-file working packages; 6/14 learner manuscripts, 6/14 instructor keys, 6/14 preliminary source registers, 12 SVG working assets and 0 approved manuscripts. Chapter 07 — *Buddhism: History and Core Teachings* — is next. No DOCX/PDF was generated.
+
+---
+
 ## D08 — Chapter 05 pending verification and review — 23 December 2026
 
 - [ ] Assign a Christian theology specialist to review the Trinity, Incarnation, Christology, creeds and sacramental descriptions.
