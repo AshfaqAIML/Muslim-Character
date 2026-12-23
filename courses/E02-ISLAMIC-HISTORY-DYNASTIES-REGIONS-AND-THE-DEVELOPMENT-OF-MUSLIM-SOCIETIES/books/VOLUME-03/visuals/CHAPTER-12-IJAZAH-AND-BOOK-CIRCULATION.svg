@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">اجازہ، کتاب اور علمی رابطے کا خاکہ — Ijazah and book circulation</title>
+  <desc id="desc">A conceptual diagram showing how a text can move through teaching, listening, reading, copying, ijazah, correspondence and waqf libraries. The diagram states that a certificate authorises a defined form of transmission and does not by itself prove universal mastery.</desc>
+  <defs>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1,1 L10,6 L1,11" fill="none" stroke="#334155" stroke-width="1.8"/></marker>
+    <marker id="goldArr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1,1 L10,6 L1,11" fill="none" stroke="#a16207" stroke-width="1.8"/></marker>
+    <style>
+      .bg{fill:#f8fafc}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.teacher{fill:#dbeafe;stroke:#1d4ed8;stroke-width:2}.student{fill:#dcfce7;stroke:#15803d;stroke-width:2}.library{fill:#fef3c7;stroke:#a16207;stroke-width:2}.book{fill:#f3e8ff;stroke:#7e22ce;stroke-width:2}.link{fill:none;stroke:#334155;stroke-width:4;marker-end:url(#arr)}.lic{fill:none;stroke:#a16207;stroke-width:4;stroke-dasharray:8 7;marker-end:url(#goldArr)}.head{font:700 30px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#0f172a}.sub{font:500 18px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#475569}.label{font:700 23px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#0f172a}.small{font:500 17px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#334155}.note{font:600 18px 'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;fill:#7c2d12}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="900" rx="24"/>
+  <text class="head" x="1350" y="60" text-anchor="end" direction="rtl">اجازہ، کتاب اور علمی رابطے — ایک تصوری خاکہ</text>
+  <text class="sub" x="1350" y="95" text-anchor="end" direction="rtl">علم کی ترسیل استاد، متن، مطالعے، نقل، اجازت اور اداروں کے باہمی عمل سے ہوتی تھی</text>
+  <rect class="card" x="50" y="130" width="1300" height="650" rx="24"/>
+  <rect class="teacher" x="1030" y="205" width="240" height="125" rx="18"/>
+  <text class="label" x="1150" y="250" text-anchor="middle" direction="rtl">استاد / شیخ</text>
+  <text class="small" x="1150" y="285" text-anchor="middle" direction="rtl">متن پڑھاتا یا سناتا ہے</text>
+  <rect class="book" x="585" y="205" width="240" height="125" rx="18"/>
+  <text class="label" x="705" y="250" text-anchor="middle" direction="rtl">کتاب / مخطوطہ</text>
+  <text class="small" x="705" y="285" text-anchor="middle" direction="rtl">متن، نسخہ اور حواشی</text>
+  <rect class="student" x="180" y="205" width="240" height="125" rx="18"/>
+  <text class="label" x="300" y="250" text-anchor="middle" direction="rtl">طالبِ علم</text>
+  <text class="small" x="300" y="285" text-anchor="middle" direction="rtl">سماع، قراءت، مطالعہ</text>
+  <path class="link" d="M1030 265 L835 265"/>
+  <text class="small" x="930" y="235" text-anchor="middle" direction="rtl">درس / تعلیم</text>
+  <path class="link" d="M585 265 L420 265"/>
+  <text class="small" x="500" y="235" text-anchor="middle" direction="rtl">پڑھنا / سننا</text>
+  <path class="lic" d="M1110 335 C1060 440 560 445 420 335"/>
+  <text class="small" x="760" y="410" text-anchor="middle" direction="rtl">اجازہ / اسناد — مخصوص روایت یا متن کی اجازت</text>
+  <rect class="library" x="920" y="520" width="300" height="130" rx="18"/>
+  <text class="label" x="1070" y="565" text-anchor="middle" direction="rtl">وقف کتب خانہ</text>
+  <text class="small" x="1070" y="600" text-anchor="middle" direction="rtl">وقف کی شرائط کے مطابق رسائی</text>
+  <rect class="book" x="550" y="520" width="250" height="130" rx="18"/>
+  <text class="label" x="675" y="565" text-anchor="middle" direction="rtl">ورّاق / کاتب</text>
+  <text class="small" x="675" y="600" text-anchor="middle" direction="rtl">نقل، تصحیح، جلد اور فروخت</text>
+  <rect class="student" x="180" y="520" width="240" height="130" rx="18"/>
+  <text class="label" x="300" y="565" text-anchor="middle" direction="rtl">دوسرا علمی حلقہ</text>
+  <text class="small" x="300" y="600" text-anchor="middle" direction="rtl">نئے طلبہ اور اساتذہ</text>
+  <path class="link" d="M920 585 L800 585"/>
+  <text class="small" x="860" y="555" text-anchor="middle" direction="rtl">کتاب کا ذخیرہ</text>
+  <path class="link" d="M550 585 L420 585"/>
+  <text class="small" x="485" y="555" text-anchor="middle" direction="rtl">ادھار / نقل</text>
+  <path class="link" d="M300 520 C300 440 300 400 300 335"/>
+  <text class="small" x="385" y="440" text-anchor="start" direction="rtl">تعلیم آگے بڑھتی ہے</text>
+  <path class="lic" d="M1030 330 C980 485 820 480 675 520"/>
+  <text class="small" x="895" y="470" text-anchor="middle" direction="rtl">مخطوطے پر نوٹ / اجازت</text>
+  <rect x="110" y="700" width="1180" height="55" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+  <text class="note" x="700" y="735" text-anchor="middle" direction="rtl">اہم احتیاط: اجازہ کا دائرہ مخصوص ہو سکتا ہے؛ یہ ہر علم میں مہارت یا جدید ڈگری کا خودکار ثبوت نہیں۔</text>
+  <text class="small" x="1320" y="835" text-anchor="end" direction="rtl">نوٹ: خاکہ ایک عمومی ماڈل ہے؛ علمی طریقے اور ادارے وقت، علاقے اور علم کے شعبے کے مطابق مختلف ہوتے تھے۔</text>
+</svg>
