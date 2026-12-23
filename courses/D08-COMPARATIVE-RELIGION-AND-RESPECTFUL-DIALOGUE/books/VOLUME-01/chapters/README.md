@@ -4,7 +4,7 @@
 **Course:** D08 — Comparative Religion and Respectful Dialogue  
 **Volume:** I of 1 (proposed allocation; decision D-03 remains open)  
 **Planned chapters:** 14  
-**Status:** Chapters 01–09 have initial Urdu-first seven-file working packages; Chapters 10–14 remain outline-only. All review gates remain open.
+**Status:** Chapters 01–10 have initial Urdu-first seven-file working packages; Chapters 11–14 remain outline-only. All review gates remain open.
 
 | # | Chapter | Learner manuscript | Package status |
 |---:|---|---|---|
@@ -17,7 +17,7 @@
 | 07 | Buddhism: History and Core Teachings | [Manuscript](CHAPTER-07-BUDDHISM-HISTORY-AND-CORE-TEACHINGS.md) | Initial seven-file package committed; review pending |
 | 08 | Other Religious and Philosophical Traditions | [Manuscript](CHAPTER-08-OTHER-RELIGIOUS-AND-PHILOSOPHICAL-TRADITIONS.md) | Initial seven-file package committed; review pending |
 | 09 | Prophets in the Qur'an and Earlier Revelations | [Manuscript](CHAPTER-09-PROPHETS-IN-QURAN-AND-EARLIER-REVELATIONS.md) | Initial seven-file package committed; review pending |
-| 10 | Religious Plurality and Islamic Theology | Outline only | Planned |
+| 10 | Religious Plurality and Islamic Theology | [Manuscript](CHAPTER-10-RELIGIOUS-PLURALITY-AND-ISLAMIC-THEOLOGY.md) | Initial seven-file package committed; review pending |
 | 11 | Religious Freedom and Human Dignity | Outline only | Planned |
 | 12 | Dialogue, Debate and Respectful Disagreement | Outline only | Planned |
 | 13 | Interfaith Cooperation and Shared Human Concerns | Outline only | Planned |
@@ -113,9 +113,9 @@
 
 ## Editorial and review status
 
-The first drafts are not scholarly-approved or publication-ready. Qur'anic references in the source registers remain research leads pending the selected printed Mushaf, translation and tafsir review. No Hadith quotation is used in Chapters 01–08. Academic source locators and book references require bibliographic and page-level collation. Comparative-religion specialist review, qualified Islamic scholarly review, educational review, Urdu copy-edit, safeguarding, accessibility and publication gates remain open.
+The first drafts are not scholarly-approved or publication-ready. Qur'anic references in the source registers remain research leads pending the selected printed Mushaf, translation and tafsir review. No Hadith quotation is used in Chapters 01–10. Academic source locators and book references require bibliographic and page-level collation. Comparative-religion specialist review, qualified Islamic scholarly review, educational review, Urdu copy-edit, safeguarding, accessibility and publication gates remain open.
 
-**Next chapter in sequence:** Chapter 10 — *Religious Plurality and Islamic Theology*.
+**Next chapter in sequence:** Chapter 11 — *Religious Freedom and Human Dignity*.
 
 
 ## Chapter 09 package
@@ -128,3 +128,14 @@ The first drafts are not scholarly-approved or publication-ready. Qur'anic refer
 - [Prophetic continuity — SVG](../visuals/CHAPTER-09-PROPHETIC-CONTINUITY.svg)
 - [Common word card — SVG](../visuals/CHAPTER-09-COMMON-WORD-CARD.svg)
 - [Controlling Chapter 09 outline](../chapter-outlines/CHAPTER-09-OUTLINE.md)
+
+## Chapter 10 package
+
+- [Learner manuscript](CHAPTER-10-RELIGIOUS-PLURALITY-AND-ISLAMIC-THEOLOGY.md)
+- [Instructor answer key](../answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](../source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Chapter README](CHAPTER-10-README.md)
+- [Pending-work checklist](../pending-work/CHAPTER-10-PENDING-WORK.md)
+- [Religious plurality frame — SVG](../visuals/CHAPTER-10-PLURALITY-FRAME.svg)
+- [Dawah charter — SVG](../visuals/CHAPTER-10-DAWAH-CHARTER.svg)
+- [Controlling Chapter 10 outline](../chapter-outlines/CHAPTER-10-OUTLINE.md)
