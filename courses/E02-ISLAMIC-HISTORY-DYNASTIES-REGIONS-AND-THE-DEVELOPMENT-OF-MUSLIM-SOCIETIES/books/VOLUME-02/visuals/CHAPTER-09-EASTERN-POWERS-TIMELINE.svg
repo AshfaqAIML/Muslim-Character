@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="980" viewBox="0 0 1500 980" role="img" aria-labelledby="title desc">
+  <title id="title">Eastern powers timeline, tenth to thirteenth centuries</title>
+  <desc id="desc">A schematic chronological timeline showing the Great Seljuks, Qara Khitai, Ghurids and Khwarazmshahs. The bars indicate broad periods of political prominence, not exact or continuous territorial control.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.heading{font:700 34px sans-serif;fill:#172a3a}.sub{font:18px sans-serif;fill:#52616b}
+      .axis{stroke:#697984;stroke-width:2}.grid{stroke:#d7dfe2;stroke-width:1}
+      .label{font:700 23px sans-serif;fill:#203443}.small{font:16px sans-serif;fill:#344955}
+      .event{font:16px sans-serif;fill:#172a3a}.note{font:15px sans-serif;fill:#52616b}
+      .sel{fill:#426b91}.qk{fill:#8a7045}.gh{fill:#567b67}.kh{fill:#8b5b69}
+      .dot{fill:#172a3a;stroke:#fbfaf7;stroke-width:3}
+    </style>
+  </defs>
+  <rect class="bg" width="1500" height="980"/>
+  <text x="70" y="70" class="heading">مشرقی طاقتوں کا زمانی خاکہ</text>
+  <text x="70" y="108" class="sub">Eastern Powers · approximate periods of political prominence, c. 1000–1231 CE</text>
+  <text x="70" y="158" class="note">Bars are schematic, not territorial maps or claims of uninterrupted central control.</text>
+  <line x1="330" y1="220" x2="1370" y2="220" class="axis"/>
+  <line x1="330" y1="214" x2="330" y2="820" class="grid"/><text x="330" y="202" text-anchor="middle" class="small">1000</text><line x1="424.54545454545456" y1="214" x2="424.54545454545456" y2="820" class="grid"/><text x="424.54545454545456" y="202" text-anchor="middle" class="small">1020</text><line x1="519.0909090909091" y1="214" x2="519.0909090909091" y2="820" class="grid"/><text x="519.0909090909091" y="202" text-anchor="middle" class="small">1040</text><line x1="613.6363636363636" y1="214" x2="613.6363636363636" y2="820" class="grid"/><text x="613.6363636363636" y="202" text-anchor="middle" class="small">1060</text><line x1="708.1818181818182" y1="214" x2="708.1818181818182" y2="820" class="grid"/><text x="708.1818181818182" y="202" text-anchor="middle" class="small">1080</text><line x1="802.7272727272727" y1="214" x2="802.7272727272727" y2="820" class="grid"/><text x="802.7272727272727" y="202" text-anchor="middle" class="small">1100</text><line x1="897.2727272727273" y1="214" x2="897.2727272727273" y2="820" class="grid"/><text x="897.2727272727273" y="202" text-anchor="middle" class="small">1120</text><line x1="991.8181818181818" y1="214" x2="991.8181818181818" y2="820" class="grid"/><text x="991.8181818181818" y="202" text-anchor="middle" class="small">1140</text><line x1="1086.3636363636365" y1="214" x2="1086.3636363636365" y2="820" class="grid"/><text x="1086.3636363636365" y="202" text-anchor="middle" class="small">1160</text><line x1="1180.909090909091" y1="214" x2="1180.909090909091" y2="820" class="grid"/><text x="1180.909090909091" y="202" text-anchor="middle" class="small">1180</text><line x1="1275.4545454545455" y1="214" x2="1275.4545454545455" y2="820" class="grid"/><text x="1275.4545454545455" y="202" text-anchor="middle" class="small">1200</text><line x1="1370" y1="214" x2="1370" y2="820" class="grid"/><text x="1370" y="202" text-anchor="middle" class="small">1220</text>
+  <text x="70" y="300" class="label">عظیم سلجوقی</text><text x="70" y="332" class="small">Great Seljuks</text>
+  <rect x="520" y="270" width="720" height="76" rx="12" class="sel"/>
+  <text x="880" y="315" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">Rise, imperial centre and regionalisation · 1040–mid-12th c.</text>
+  <circle cx="520" cy="308" r="9" class="dot"/><text x="520" y="258" text-anchor="middle" class="event">1040 Dandanaqan</text>
+  <circle cx="590" cy="308" r="9" class="dot"/><text x="590" y="372" text-anchor="middle" class="event">1055 Baghdad</text>
+  <circle cx="665" cy="308" r="9" class="dot"/><text x="665" y="258" text-anchor="middle" class="event">1071 Manzikert</text>
+  <circle cx="765" cy="308" r="9" class="dot"/><text x="765" y="372" text-anchor="middle" class="event">1092 succession crisis</text>
+
+  <text x="70" y="470" class="label">قراختائی</text><text x="70" y="502" class="small">Qara Khitai / Western Liao</text>
+  <rect x="1000" y="440" width="330" height="76" rx="12" class="qk"/>
+  <text x="1165" y="485" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">c. 1124–1218</text>
+  <circle cx="1000" cy="478" r="9" class="dot"/><text x="1000" y="428" text-anchor="middle" class="event">1141 Qatwan</text>
+  <circle cx="1320" cy="478" r="9" class="dot"/><text x="1320" y="542" text-anchor="middle" class="event">1218 transition</text>
+
+  <text x="70" y="640" class="label">غوری</text><text x="70" y="672" class="small">Ghurids</text>
+  <rect x="980" y="610" width="280" height="76" rx="12" class="gh"/>
+  <text x="1120" y="655" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">c. 1140s–early 13th c.</text>
+  <circle cx="1230" cy="648" r="9" class="dot"/><text x="1230" y="600" text-anchor="middle" class="event">1192 Tarain</text>
+  <circle cx="1260" cy="648" r="9" class="dot"/><text x="1260" y="712" text-anchor="middle" class="event">1206 succession change</text>
+
+  <text x="70" y="800" class="label">خوارزم شاہی</text><text x="70" y="832" class="small">Khwarazmshahs</text>
+  <rect x="920" y="770" width="430" height="76" rx="12" class="kh"/>
+  <text x="1135" y="815" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">c. 1077–1231 (rising power later)</text>
+  <circle cx="1290" cy="808" r="9" class="dot"/><text x="1290" y="760" text-anchor="middle" class="event">1219 Mongol campaigns</text>
+  <circle cx="1350" cy="808" r="9" class="dot"/><text x="1350" y="870" text-anchor="middle" class="event">1231 Jalal al-Din dies</text>
+
+  <rect x="70" y="900" width="1360" height="48" rx="10" fill="#edf1f2"/>
+  <text x="92" y="930" class="note">Interpretive note: overlaps represent interaction, rivalry and different regional chronologies; they do not imply equal power or a single succession chain.</text>
+</svg>
