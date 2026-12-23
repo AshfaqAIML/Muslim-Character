@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** A07
 - **Primary discipline:** Early Islamic history
-- **Course status:** Initial drafting underway — Chapters 01–06 have working packages; 0 approved
+- **Course status:** Initial seven-file package phase complete — Chapters 01–14 have working packages; 0 approved
 
 ## Course Description
 
