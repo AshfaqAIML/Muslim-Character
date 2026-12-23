@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">The first Muslim community: a social diversity roster</title>
+  <desc id="desc">A non-depictive educational roster grouping examples from the earliest Muslim community by social context: Khadija and women; Abu Bakr and connected free merchants; Ali and young household members; Zayd as a freedman; Bilal as an enslaved vulnerable person; and the Yasir family. The graphic is illustrative, not a complete list or a ranking of conversion order.</desc>
+  <defs>
+    <style>
+      .heading{font:700 30px Arial,sans-serif;fill:#172238}
+      .sub{font:16px Arial,sans-serif;fill:#475569}
+      .label{font:700 20px Arial,sans-serif;fill:#172238}
+      .body{font:16px Arial,sans-serif;fill:#263449}
+      .small{font:14px Arial,sans-serif;fill:#334155}
+      .card{stroke:#334155;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1200" height="900" fill="#F8FAFC"/>
+  <text x="54" y="56" class="heading">The first Muslim community — diverse social settings</text>
+  <text x="54" y="88" class="sub">Illustrative profiles · not a complete roster · not a conversion-order ranking</text>
+
+  <rect x="55" y="140" width="520" height="185" rx="22" fill="#FCE7F3" class="card"/>
+  <text x="85" y="183" class="label">Women and household support</text>
+  <text x="85" y="224" class="body">Khadija bint Khuwaylid</text>
+  <text x="85" y="254" class="body">Sumayya · Asma · other early women</text>
+  <text x="85" y="292" class="small">Faith, counsel, agency and communal service</text>
+
+  <rect x="625" y="140" width="520" height="185" rx="22" fill="#DBEAFE" class="card"/>
+  <text x="655" y="183" class="label">Free men with social networks</text>
+  <text x="655" y="224" class="body">Abu Bakr · Uthman · other Quraysh</text>
+  <text x="655" y="254" class="body">Merchants, kinship and clan connections</text>
+  <text x="655" y="292" class="small">Resources and networks could support invitation</text>
+
+  <rect x="55" y="365" width="520" height="185" rx="22" fill="#EDE9FE" class="card"/>
+  <text x="85" y="408" class="label">Young and household members</text>
+  <text x="85" y="449" class="body">Ali ibn Abi Talib</text>
+  <text x="85" y="479" class="body">Young people in close family networks</text>
+  <text x="85" y="517" class="small">Age and dependence shaped social position</text>
+
+  <rect x="625" y="365" width="520" height="185" rx="22" fill="#D1FAE5" class="card"/>
+  <text x="655" y="408" class="label">Freed people and close companions</text>
+  <text x="655" y="449" class="body">Zayd ibn Harithah</text>
+  <text x="655" y="479" class="body">Freed status and household association</text>
+  <text x="655" y="517" class="small">Distinguish former status from later legal position</text>
+
+  <rect x="55" y="590" width="520" height="185" rx="22" fill="#FEF3C7" class="card"/>
+  <text x="85" y="633" class="label">Enslaved and vulnerable people</text>
+  <text x="85" y="674" class="body">Bilal ibn Rabah</text>
+  <text x="85" y="704" class="body">Others with limited clan protection</text>
+  <text x="85" y="742" class="small">Social protection and risk were unequal</text>
+
+  <rect x="625" y="590" width="520" height="185" rx="22" fill="#E2E8F0" class="card"/>
+  <text x="655" y="633" class="label">Families under pressure</text>
+  <text x="655" y="674" class="body">Yasir · Sumayya · Ammar</text>
+  <text x="655" y="704" class="body">A family remembered for severe trials</text>
+  <text x="655" y="742" class="small">Check each biography and report separately</text>
+
+  <text x="55" y="830" class="small">Early lists differ. “First” may mean first woman, youth, household member, freedman or free adult; no single ranking is assumed.</text>
+  <text x="55" y="858" class="small">No portraits, dramatic scenes or invented speech. Names and social descriptions require source collation.</text>
+</svg>
