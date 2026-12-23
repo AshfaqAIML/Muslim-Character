@@ -1,3 +1,17 @@
+### D07 — Chapter 07 initial Urdu-first working package — 23 December 2026
+
+**Zakat and Wealth Redistribution (زکوٰۃ اور دولت کی منصفانہ تقسیم)** now has an initial seven-file working package on main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG visuals, package README and pending-work checklist. The Chapter 07 outline, Volume I index, D07 course README and architecture, book specification, consolidated chapters outline, central course directory and master architecture have been updated.
+
+The manuscript preserves the outline's three topics: (1) zakat as worship and a due right, purification and circulation of wealth; (2) nisab, haul, rates, the eight Qur'anic recipient categories and local distribution with carefully described exceptions; and (3) giving without reminders or harm, privacy, and family zakat education. The annual worksheet includes a fictional calculation example and does not ask learners to disclose real family wealth.
+
+Digital locators were checked for Qur'an 9:60, 9:103 and 2:262–264; Sahih al-Bukhari 1395, 1447 and 1454; and specific Hanafi/Ahl-e-Sunnat research leads on silver nisab and local distribution. The first page of the cited Da'wat-e-Islami Dar al-Ifta PDF was inspected. No exact Qur'anic or Hadith wording is quoted. Printed Mushaf/Kanz-ul-Iman/tafsir and Hadith collation, classical Hanafi passages, qualified interpretation and modern asset/accounting review remain open.
+
+The 2.5% explanation is limited to relevant cash, precious-metal and trade-wealth cases; it is not presented as a blanket rate for crops, livestock or every asset category. The source register avoids fixing an undated INR nisab amount. Contemporary institutional use, recipient ownership/possession, distribution to other locations and the eligibility of individuals/projects require qualified review.
+
+**D07 baseline after Chapter 07:** 7/14 learner manuscripts, 7/14 instructor keys, 7/14 preliminary source registers, 14 original SVG working visuals; **0 approved manuscripts**. Chapters 08–14 remain outline-only. No DOCX/PDF was generated.
+
+---
+
 ### D07 — Chapter 06 initial Urdu-first working package — 23 December 2026
 
 **Debt, Loans and Repayment (قرض، ادھار اور ادائیگی)** now has an initial seven-file working package on main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG visuals, package README and pending-work checklist. The Chapter 06 outline, Volume I package index, D07 course README and architecture, book specification, consolidated chapters outline, central course directory and master architecture have been updated.
