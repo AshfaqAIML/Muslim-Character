@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="930" viewBox="0 0 1360 930" role="img" aria-labelledby="title desc">
+  <title id="title">Madinah community institutions and practices</title>
+  <desc id="desc">A non-depictive concept map of early Madinan community institutions and practices: the Prophet's Mosque as worship, teaching, assembly and guidance centre; learning circles and the Suffah; adjudication and consultation; market inspection; and covenant arrangements. Caution labels distinguish early practices from later formal offices such as qadi courts and the muhtasib. Not a modern government organogram.</desc>
+  <defs>
+    <style>
+      .head{font:700 32px Arial,sans-serif;fill:#172238}
+      .sub{font:17px Arial,sans-serif;fill:#475569}
+      .title{font:700 22px Arial,sans-serif;fill:#172238}
+      .body{font:16px Arial,sans-serif;fill:#263449}
+      .small{font:14px Arial,sans-serif;fill:#334155}
+      .card{stroke:#334155;stroke-width:2}
+      .line{stroke:#64748B;stroke-width:3}
+    </style>
+  </defs>
+  <rect width="1360" height="930" fill="#F8FAFC"/>
+  <text x="58" y="58" class="head">مدینہ کے ادارے اور اجتماعی عمل</text>
+  <text x="58" y="91" class="sub">A historical concept map — not a modern state or ministry organogram</text>
+
+  <rect x="390" y="130" width="580" height="165" rx="24" fill="#DBEAFE" class="card"/>
+  <text x="430" y="176" class="title">مسجدِ نبوی — مشترک مرکز</text>
+  <text x="430" y="216" class="body">عبادت · تعلیم · اجتماع · مشاورت · رہنمائی</text>
+  <text x="430" y="257" class="small">ایک جگہ میں کئی کام؛ جدید پارلیمان یا عدالتی کمپلیکس نہیں</text>
+
+  <line x1="680" y1="295" x2="680" y2="350" class="line"/>
+
+  <rect x="55" y="350" width="385" height="175" rx="22" fill="#EDE9FE" class="card"/>
+  <text x="85" y="395" class="title">تعلیم کے حلقے</text>
+  <text x="85" y="435" class="body">مجلس · حلقہ · تلاوت · سوال و جواب</text>
+  <text x="85" y="478" class="small">جدید اسکول/یونیورسٹی کے برابر نہیں</text>
+
+  <rect x="487" y="350" width="385" height="175" rx="22" fill="#D1FAE5" class="card"/>
+  <text x="517" y="395" class="title">اہلِ صفّہ</text>
+  <text x="517" y="435" class="body">رہائش/مدد · عبادت · علم</text>
+  <text x="517" y="478" class="small">مکمل رسمی ادارہ ہونے کی حیثیت زیرِ بحث</text>
+
+  <rect x="919" y="350" width="385" height="175" rx="22" fill="#FEF3C7" class="card"/>
+  <text x="949" y="395" class="title">فیصلہ اور مشاورت</text>
+  <text x="949" y="435" class="body">ثالثی · رہنمائی · اجتماعی رائے</text>
+  <text x="949" y="478" class="small">بعد کے قاضی/عدالت کے نظام سے الگ مرحلہ</text>
+
+  <line x1="680" y1="525" x2="680" y2="570" class="line"/>
+
+  <rect x="55" y="570" width="600" height="175" rx="22" fill="#FCE7F3" class="card"/>
+  <text x="85" y="615" class="title">بازار کی نگرانی</text>
+  <text x="85" y="655" class="body">شفاف لین دین · معیار · ناپ تول · دھوکے سے بچاؤ</text>
+  <text x="85" y="699" class="small">ابتدائی نگرانی اور بعد کے محتسب کے دفتر میں فرق</text>
+
+  <rect x="705" y="570" width="599" height="175" rx="22" fill="#E2E8F0" class="card"/>
+  <text x="735" y="615" class="title">عہد و معاہدات</text>
+  <text x="735" y="655" class="body">گروہی تعلق · امن · ذمہ داری · باہمی تعاون</text>
+  <text x="735" y="699" class="small">ہر گروہ کو ایک ہی صحیفے کا فریق نہ سمجھیں</text>
+
+  <rect x="55" y="790" width="1249" height="90" rx="18" fill="#FFF7ED" stroke="#9A3412" stroke-width="2"/>
+  <text x="85" y="828" class="body">تاریخی احتیاط: مسجد کے کام، صُفّہ، ثالثی، بازار کی نگرانی اور معاہدات</text>
+  <text x="85" y="858" class="body">کو بعد کے مکمل اداروں یا جدید ریاستی محکموں کے ساتھ لفظ بہ لفظ برابر نہ کریں۔</text>
+</svg>
