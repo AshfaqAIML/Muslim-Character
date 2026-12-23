@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 14–25
 - **Prerequisites:** E01
 - **Primary discipline:** Islamic political and social history
-- **Course status:** Planned — no manuscript
+- **Course status:** Initial drafting underway — Chapter 01 of 15 has an initial seven-file working package; 0 approved manuscripts
 
 ## Course Description
 
@@ -88,3 +88,16 @@ Historical disputes and Islamic history (specialist scholarly review required)
 
 Publication gates: Books & Manuscript Catalogue §8 (nine gates). A coding agent may
 never declare religious content approved.
+
+
+## E02 editorial depth standard — 23 December 2026
+
+All E02 chapters follow [EDITORIAL-DEPTH-STANDARD.md](EDITORIAL-DEPTH-STANDARD.md). The standard requires substantive Urdu-first textbook treatment with chronology, actors, regional context, causes and consequences, source criticism, balanced analysis, glossary, learning activities, developed assessment, seven separate package files and read-back verification. It does not represent scholarly approval.
+
+## Chapter 01 boundary note — 23 December 2026
+
+E02 Chapter 01 covers the Damascus Umayyad caliphate from 661 to 750: the settlement after Ali and Hasan, Mu'awiya's rule, Karbala, dynastic succession, the second civil war, Sufyanid and Marwanid phases, expansion across distinct regions, administrative Arabisation and coinage, the Damascus Great Mosque, opposition and the dynasty's legacy. It distinguishes Arabisation from Islamisation, the Umayyad caliphate from the later Andalusi Umayyad polity, and geographic reach from uniform territorial control. Chapter 02 owns the Abbasid Revolution; Chapter 05 owns detailed al-Andalus history. All Chapter 01 source entries remain UNVERIFIED.
+
+## Current E02 production note — 23 December 2026
+
+Chapter 01 has an initial expanded seven-file Urdu-first working package committed: 1/15 learner manuscripts, 1/15 instructor answer keys, 1/15 preliminary source registers and 2 SVG working visuals. No manuscripts are approved. All source and review gates remain open. D-03 and D-04 remain curriculum-owner decisions.
