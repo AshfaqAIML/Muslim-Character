@@ -95,4 +95,4 @@ Specialist review is required in early Ottoman and Byzantine history, Balkan his
 - Website/CMS integration: not performed.
 - D-03 volume allocation and D-04 parts grouping remain open curriculum-owner decisions.
 
-**Next in sequence:** Chapter 11 — The Safavid and Mughal Periods.
+**Next completed package:** Chapter 11 — The Safavid and Mughal Periods. **Next in sequence:** Chapter 12 — Trade, Travel and Knowledge Networks.
