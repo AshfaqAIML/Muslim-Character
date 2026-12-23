@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+  <title id="title">ذاتی خیرات کا متوازن منصوبہ — Giving Portfolio Template</title>
+  <desc id="desc">An accessible Urdu-first planning worksheet with three giving categories: emergency relief, regular ongoing help, and long-term strategic or waqf support. It provides blank spaces for purpose, affordable amount, recipient verification and review date, and a bottom check for essential family needs, obligations, privacy and institutional accountability. The template is educational and does not prescribe a donation amount.</desc>
+  <rect width="1400" height="1000" rx="28" fill="#f6f4ee"/>
+  <rect x="40" y="32" width="1320" height="130" rx="24" fill="#263f62"/>
+  <text x="1300" y="95" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="52" fill="#ffffff">ذاتی خیرات کا متوازن منصوبہ</text>
+  <text x="1300" y="136" text-anchor="end" font-family="Arial, sans-serif" font-size="22" fill="#dce7f4">PERSONAL GIVING PORTFOLIO · PLAN WITH CARE AND DIGNITY</text>
+
+  <g font-family="Noto Naskh Arabic, Amiri, serif" text-anchor="end">
+    <rect x="60" y="205" width="400" height="340" rx="22" fill="#ffffff" stroke="#c8d4e0" stroke-width="3"/>
+    <rect x="60" y="205" width="400" height="86" rx="22" fill="#e5edf5"/>
+    <text x="425" y="260" font-size="35" fill="#263f62">ہنگامی مدد</text>
+    <text x="425" y="340" font-size="23" fill="#41576e">فوری ضرورت، آفت یا علاج</text>
+    <text x="425" y="405" font-size="22" fill="#596b7d">مقصد: __________________</text>
+    <text x="425" y="455" font-size="22" fill="#596b7d">قابلِ برداشت رقم: __________</text>
+    <text x="425" y="505" font-size="22" fill="#596b7d">تحقیق/جائزہ: ______________</text>
+
+    <rect x="500" y="205" width="400" height="340" rx="22" fill="#ffffff" stroke="#c8d4e0" stroke-width="3"/>
+    <rect x="500" y="205" width="400" height="86" rx="22" fill="#e5edf5"/>
+    <text x="865" y="260" font-size="35" fill="#263f62">باقاعدہ مدد</text>
+    <text x="865" y="340" font-size="23" fill="#41576e">تعلیم، خوراک یا مسلسل معاونت</text>
+    <text x="865" y="405" font-size="22" fill="#596b7d">مقصد: __________________</text>
+    <text x="865" y="455" font-size="22" fill="#596b7d">قابلِ برداشت رقم: __________</text>
+    <text x="865" y="505" font-size="22" fill="#596b7d">جائزے کی تاریخ: ____________</text>
+
+    <rect x="940" y="205" width="400" height="340" rx="22" fill="#ffffff" stroke="#c8d4e0" stroke-width="3"/>
+    <rect x="940" y="205" width="400" height="86" rx="22" fill="#e5edf5"/>
+    <text x="1305" y="260" font-size="35" fill="#263f62">طویل مدتی / وقف</text>
+    <text x="1305" y="340" font-size="23" fill="#41576e">پانی، علم، صحت یا پائیدار خدمت</text>
+    <text x="1305" y="405" font-size="22" fill="#596b7d">مقصد: __________________</text>
+    <text x="1305" y="455" font-size="22" fill="#596b7d">قابلِ برداشت رقم: __________</text>
+    <text x="1305" y="505" font-size="22" fill="#596b7d">وقف نامہ/آڈٹ: _____________</text>
+  </g>
+
+  <text x="1300" y="620" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="34" fill="#263f62">فیصلے سے پہلے چار جانچ</text>
+  <rect x="60" y="650" width="1280" height="230" rx="22" fill="#ffffff" stroke="#c8d4e0" stroke-width="3"/>
+  <g font-family="Noto Naskh Arabic, Amiri, serif" text-anchor="end" font-size="27" fill="#354b65">
+    <text x="1290" y="708">□ گھر کی بنیادی ضروریات اور واجب ذمہ داریاں محفوظ ہیں؟</text>
+    <text x="1290" y="760">□ عطیہ اپنی استطاعت کے مطابق ہے، قرض یا دباؤ سے نہیں؟</text>
+    <text x="1290" y="812">□ مستحق کی عزت، رازداری اور اختیار محفوظ ہیں؟</text>
+    <text x="1290" y="864">□ ادارے کا مقصد، حساب اور جواب دہی واضح ہے؟</text>
+  </g>
+
+  <rect x="60" y="910" width="1280" height="62" rx="16" fill="#f1e8d7" stroke="#d5c49f" stroke-width="2"/>
+  <text x="1300" y="950" text-anchor="end" font-family="Noto Naskh Arabic, Amiri, serif" font-size="23" fill="#5c4925">یہ تعلیمی ٹیمپلیٹ ہے؛ کوئی مقررہ فیصد یا عطیہ لازم نہیں۔ فرضی اعداد استعمال کیے جا سکتے ہیں۔</text>
+</svg>
