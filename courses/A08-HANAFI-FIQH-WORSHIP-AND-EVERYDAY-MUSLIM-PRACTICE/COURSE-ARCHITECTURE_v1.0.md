@@ -82,6 +82,7 @@ None documented.
 | This course | Other course | Shared topic | Difference in purpose | Recommended treatment |
 |---|---|---|---|---|
 | A03 | A08 | Five pillars and worship | A03 explains the conceptual map of Islam; A08 teaches Hanafi legal practice | A03 keeps the overview chapter; A08 owns all rulings; A03 links forward to A08 |
+| A08 | D07 | Zakat as worship, calculation and distribution | A08 Chapter 10 teaches detailed Hanafi rulings; D07 Chapter 07 studies the wider economic, social and ethical dimensions of zakat | A08 retains detailed practical fiqh; D07 is supplementary socioeconomic context, not a ruling source |
 
 Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md](../../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md)
 
