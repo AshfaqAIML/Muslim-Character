@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** A07
 - **Primary discipline:** Early Islamic history
-- **Course status:** Initial drafting underway — Chapters 01–05 have working packages; 0 approved
+- **Course status:** Initial drafting underway — Chapters 01–06 have working packages; 0 approved
 
 ## Course Description
 
@@ -108,3 +108,8 @@ E01 Chapter 04 provides a community-history and institutional overview of the Hi
 ## Chapter 05 boundary note — 23 December 2026
 
 E01 Chapter 05 deepens the social and institutional analysis introduced in Chapter 04: the mosque, learning settings, Ahl al-Suffah, adjudication, market supervision, Sahifah/Kitab participant identities and separate treaty/conflict narratives. It distinguishes early practices from later formal institutions and treats modern citizenship language as a comparison with limits. The detailed Madinan Seerah account remains in A07 Chapter 10; the detailed battle chronology remains in A07 Chapter 11 and E01 Chapter 06. No exact Sahifah clause is reproduced, and all sources remain UNVERIFIED.
+
+
+## Chapter 06 boundary note — 23 December 2026
+
+E01 Chapter 06 surveys the chronology of major Madinan events and extracts carefully qualified lessons about patience, consultation, treaty observance, diplomacy and responsible collective action. It uses broad dates and keeps exact event details subject to source collation. E01 Chapter 05 retains the detailed treaty/social organisation and Banu Qaynuqa, Nadir and Qurayza source-critical analysis. E01 Chapter 07 retains the Farewell Pilgrimage, final days and Prophetic legacy. All Chapter 06 sources remain UNVERIFIED.
