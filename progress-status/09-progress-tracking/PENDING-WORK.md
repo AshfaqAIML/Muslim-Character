@@ -1,3 +1,32 @@
+## D08 — Chapter 10 pending verification and review — 23 December 2026
+
+- [ ] Select the approved Mushaf, Urdu translation, publisher, edition and printing; have a qualified South Asian Ahl-e-Sunnat/Hanafi scholar verify the relevant verses and tafsir.
+- [ ] Review 2:62, 5:69, 3:19 and 3:85 together; document classical interpretations, context, and the limits of any modern inclusive reading.
+- [ ] Verify the relationship among warning, establishment of proof and accountability in 6:131, 17:15 and 28:59.
+- [ ] Select and inspect primary Arabic editions of al-Ghazali, al-Maturidi, al-Tabari, al-Qurtubi and Shah Wali Allah; record exact volume, chapter and page only after inspection.
+- [ ] Commission specialist review of Ahl al-Fatrah and people who did not receive a sound message; accurately distinguish non-receipt, distorted reception and the disputed test-after-death reports.
+- [ ] Read Khalil's *Islam and the Fate of Others* and selected chapters in *Between Heaven and Hell*, Jackson's study of *Faysal al-Tafriqa*, Lumbard's article and Winter's chapter in full; treat each as a scholarly lead, not consensus.
+- [ ] Have a specialist distinguish Ash'ari, Maturidi, Hanafi and other Sunni attributions; do not label a position “the Hanafi view” without primary evidence.
+- [ ] Complete comparative theology, educational, Urdu/RTL, da'wah-ethics and safeguarding review.
+- [ ] Browser-render both SVGs; inspect fonts, clipping, contrast, grayscale/print and accessibility.
+- [ ] Integrate into the website/CMS, run actual application tests, and obtain all release approvals before declaring approved.
+
+**Current D08 status:** Chapters 01–10 have initial seven-file working packages; 10/14 learner manuscripts, 10/14 instructor keys, 10/14 preliminary source registers, 20 SVG working assets and 0 approved manuscripts. Chapter 11 is next. No DOCX/PDF has been generated.
+
+---
+
+## D08 — Chapter 09 pending verification and review — 23 December 2026
+
+- [ ] Select the controlling Mushaf and Urdu translation, then have qualified South Asian Ahl-e-Sunnat/Hanafi review the selected verses and tafsir.
+- [ ] Obtain Jewish Studies, Christian Biblical Studies and Hebrew Bible/New Testament textual-history review.
+- [ ] Verify all Tanakh and Bible editions/canons, translations and comparison loci at exact book/chapter/verse/page.
+- [ ] Review al-Tabari, al-Qurtubi and a controlling Hanafi/Maturidi tafsir for prophetic continuity, *muhaymin*, *muṣaddiq* and *taḥrīf*.
+- [ ] Have a specialist check the distinctions among revealed Injil, the New Testament and the four canonical Gospels.
+- [ ] Keep all source entries UNVERIFIED until full-source inspection, exact reference recording and human review.
+- [ ] Complete educational, Urdu/RTL, safeguarding, accessibility, website integration, testing and formal publication gates.
+
+---
+
 ## D08 — Chapter 08 pending verification and review — 23 December 2026
 
 - [ ] Assign a Sikh Studies scholar and Sikh community reviewer; verify the Punjab context, Guru Nanak and the ten Gurus, Guru Granth Sahib, Khalsa, gurdwara, langar and seva.
