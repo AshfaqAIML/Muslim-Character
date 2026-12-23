@@ -18,7 +18,7 @@ The manuscript preserves the three outline topics: (1) Qur'anic prohibition, rib
 
 ## Scope and safeguards
 
-The chapter's two-category map is an introductory teaching framework, not a claim that every classical book uses one identical taxonomy. It distinguishes ethical wisdom from the legal cause. It does not issue a personal ruling about a person's bank account, mortgage, credit card, employer or financial need, nor certify an institution or product. The actual contract and implementation must be reviewed by a qualified Barelvi Hanafi/Ahl-e-Sunnat scholar. The practical activity uses fictional products and must not collect real financial records.
+The chapter's two-category map is an introductory teaching framework, not a claim that every classical book uses one identical taxonomy. It distinguishes ethical wisdom from the legal cause. It does not issue a personal ruling about a person's bank account, mortgage, credit card, employer or financial need, nor certify an institution or product. Chapter 04 covers general trade and contract ethics; Chapter 06 develops debt, repayment and debtor rights; Chapter 12 covers modern banking and financial products in greater breadth. This chapter focuses on the riba framework and a contract-first introductory review, without replacing those chapters. The actual contract and implementation must be reviewed by a qualified Barelvi Hanafi/Ahl-e-Sunnat scholar. The practical activity uses fictional products and must not collect real financial records.
 
 ## Source position
 
