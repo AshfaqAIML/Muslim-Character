@@ -168,7 +168,7 @@ This section consolidates all 15 planned chapters in their official order. Chapt
 - Volume assignment: Volume I — Umayyads and Abbasids (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Umayyads and Abbasids (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Expanded Urdu-first seven-file working package committed — review pending.
 
 **Educational purpose**
 
@@ -230,6 +230,10 @@ Why it belongs here: the chapter carries its part's purpose — the first dynast
 - Visual 1: **Umayyad map** — an original, non-depictive educational visual. It should communicate the chapter's core content (The transition; Achievements and expansion; Assessment fairly) in an accessible diagrammatic form, with Urdu labels and descriptive alt-text.
 - Visual 2: **Balance sheet template** — an original, non-depictive educational visual. It should communicate the chapter's core content (The transition; Achievements and expansion; Assessment fairly) in an accessible diagrammatic form, with Urdu labels and descriptive alt-text.
 - All visuals must be non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; accessibility-checked (alt-text, contrast, no meaning carried by colour alone).
+
+**Chapter 01 production note — 23 December 2026**
+
+An expanded seven-file Urdu-first working package is committed: learner manuscript, separate teacher answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals. The package follows the E02 editorial depth standard. All source entries remain UNVERIFIED; specialist, educational, language, safeguarding, accessibility and publication reviews remain open.
 
 **Chapter production requirements**
 
@@ -1578,7 +1582,7 @@ The following remain open. None of them is settled by the existence of this plan
 | The academic regional histories and classical chronicle editions are not yet selected. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 | No pathway edition is currently mapped to this course in its architecture. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Planned — no manuscript. Architecture and outlines are planning only; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
+Current production state of this course: Chapter 01 has an initial expanded seven-file Urdu-first working package committed; Chapters 02–15 remain outline-only. E02 progress: 1/15 learner manuscripts, 1/15 instructor answer keys, 1/15 preliminary source registers and 2 SVG working visuals; 0 approved manuscripts. All source collation and scholarly, educational, editorial, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. No part of this course is approved for publication.
 
 ---
 
