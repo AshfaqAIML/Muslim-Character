@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
+  <title id="title">مصر میں فاطمی سے ایوبی انتقال: زمانی خاکہ</title>
+  <desc id="desc">909ء میں افریقیہ میں فاطمی خلافت کے قیام سے 1260ء تک کا غیرپیمائشی زمانی خاکہ۔ اس میں مصر کی 969ء فتح، قاہرہ اور ازہر، دارالعلم، 1171ء میں فاطمی خلافت کا خاتمہ، صلاح الدین کی حکومت، حطین اور بیت المقدس کی واپسی، 1192ء کا یافا معاہدہ، اور مصر و شام میں ایوبی اقتدار کے مختلف اختتامی مراحل دکھائے گئے ہیں۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f5ef"/><stop offset="1" stop-color="#e8eef2"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#526d82"/>
+    </marker>
+  </defs>
+  <rect width="1400" height="980" fill="url(#bg)"/>
+  <text x="700" y="54" text-anchor="middle" font-size="34" font-family="Noto Naskh Arabic, serif" fill="#20394e">فاطمی سے ایوبی انتقال: مصر اور شام</text>
+  <text x="700" y="88" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#617589">A regional chronology · dates are CE unless noted · territorial control changed over time</text>
+
+  <rect x="60" y="130" width="1280" height="260" rx="22" fill="#e5e8f0" stroke="#a2aabd" stroke-width="2"/>
+  <text x="105" y="169" font-size="22" font-family="Noto Naskh Arabic, serif" fill="#4c536d">فاطمی مرحلہ</text>
+  <line x1="145" y1="220" x2="1265" y2="220" stroke="#7f759c" stroke-width="5" marker-end="url(#arrow)"/>
+  <g fill="#fff" stroke="#7f759c" stroke-width="3">
+    <circle cx="180" cy="220" r="11"/><circle cx="405" cy="220" r="11"/><circle cx="590" cy="220" r="11"/>
+    <circle cx="770" cy="220" r="11"/><circle cx="980" cy="220" r="11"/><circle cx="1190" cy="220" r="11"/>
+  </g>
+  <g font-family="Noto Naskh Arabic, serif" text-anchor="middle">
+    <text x="180" y="202" font-size="20" fill="#574c76">909ء</text>
+    <text x="405" y="202" font-size="20" fill="#574c76">969ء</text>
+    <text x="590" y="202" font-size="20" fill="#574c76">970–972ء</text>
+    <text x="770" y="202" font-size="20" fill="#574c76">973ء</text>
+    <text x="980" y="202" font-size="20" fill="#574c76">1005ء</text>
+    <text x="1190" y="202" font-size="20" fill="#574c76">1171ء</text>
+  </g>
+  <g font-size="15" fill="#555e75" text-anchor="middle">
+    <text x="180" y="259">افریقیہ میں</text><text x="180" y="281">خلافت کا قیام</text>
+    <text x="405" y="259">مصر پر قبضہ؛</text><text x="405" y="281">قاہرہ کی بنیاد</text>
+    <text x="590" y="259">ازہر کی تعمیر</text><text x="590" y="281">اور افتتاح</text>
+    <text x="770" y="259">المعز کا دربار</text><text x="770" y="281">قاہرہ منتقل</text>
+    <text x="980" y="259">دارالعلم /</text><text x="980" y="281">دارالحکمہ</text>
+    <text x="1190" y="259">فاطمی خلافت</text><text x="1190" y="281">کا خاتمہ</text>
+  </g>
+  <text x="700" y="345" text-anchor="middle" font-size="16" fill="#6c6682">اہم فرق: 909ء شمالی افریقہ میں خلافت؛ 969ء مصر اور قاہرہ؛ 1171ء مصر میں خلافت کا خاتمہ</text>
+
+  <rect x="60" y="425" width="1280" height="270" rx="22" fill="#e1ece6" stroke="#87a995" stroke-width="2"/>
+  <text x="105" y="465" font-size="22" font-family="Noto Naskh Arabic, serif" fill="#3e604e">ایوبی اور صلیبی دور</text>
+  <line x1="145" y1="520" x2="1265" y2="520" stroke="#608d76" stroke-width="5" marker-end="url(#arrow)"/>
+  <g fill="#fff" stroke="#608d76" stroke-width="3">
+    <circle cx="190" cy="520" r="11"/><circle cx="400" cy="520" r="11"/><circle cx="620" cy="520" r="11"/>
+    <circle cx="825" cy="520" r="11"/><circle cx="1030" cy="520" r="11"/><circle cx="1220" cy="520" r="11"/>
+  </g>
+  <g font-family="Noto Naskh Arabic, serif" text-anchor="middle">
+    <text x="190" y="502" font-size="20" fill="#3e6c55">1169ء</text>
+    <text x="400" y="502" font-size="20" fill="#3e6c55">1174ء</text>
+    <text x="620" y="502" font-size="20" fill="#3e6c55">1187ء</text>
+    <text x="825" y="502" font-size="20" fill="#3e6c55">1192ء</text>
+    <text x="1030" y="502" font-size="20" fill="#3e6c55">1193ء</text>
+    <text x="1220" y="502" font-size="20" fill="#3e6c55">1250/1260ء</text>
+  </g>
+  <g font-size="15" fill="#506f5e" text-anchor="middle">
+    <text x="190" y="559">صلاح الدین</text><text x="190" y="581">وزیرِ مصر</text>
+    <text x="400" y="559">نورالدین کی وفات؛</text><text x="400" y="581">شام میں توسیع</text>
+    <text x="620" y="559">حطین؛ بیت المقدس</text><text x="620" y="581">ایوبی اقتدار میں</text>
+    <text x="825" y="559">یافا کا معاہدہ؛</text><text x="825" y="581">جنگ بندی</text>
+    <text x="1030" y="559">صلاح الدین کی وفات؛</text><text x="1030" y="581">خاندانی وفاق</text>
+    <text x="1220" y="559">مصر 1250؛ شام</text><text x="1220" y="581">میں 1260 تک تبدیلی</text>
+  </g>
+  <text x="700" y="650" text-anchor="middle" font-size="16" fill="#557564">جنگ اور سفارت ساتھ ساتھ چلتے رہے؛ ایوبی ریاست کئی خاندانی شہزادہ داریوں پر مشتمل تھی۔</text>
+
+  <rect x="60" y="730" width="1280" height="185" rx="22" fill="#fff" stroke="#c7d0d8" stroke-width="2"/>
+  <text x="700" y="770" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#283f53">تاریخی مطالعے کے چار اصول</text>
+  <line x1="380" y1="790" x2="380" y2="890" stroke="#d6dde2" stroke-width="2"/>
+  <line x1="700" y1="790" x2="700" y2="890" stroke="#d6dde2" stroke-width="2"/>
+  <line x1="1020" y1="790" x2="1020" y2="890" stroke="#d6dde2" stroke-width="2"/>
+  <g font-family="Noto Naskh Arabic, serif" text-anchor="middle" fill="#41596b">
+    <text x="220" y="815" font-size="19">قاہرہ / فسطاط</text><text x="220" y="846" font-size="14">دو الگ شہری تاریخیں</text>
+    <text x="540" y="815" font-size="19">ازہر</text><text x="540" y="846" font-size="14">فاطمی آغاز؛ بعد کی سنی روایت</text>
+    <text x="860" y="815" font-size="19">1171ء</text><text x="860" y="846" font-size="14">خلافت کا خاتمہ؛ معاشرہ فوراً نہیں بدلا</text>
+    <text x="1180" y="815" font-size="19">1250 / 1260ء</text><text x="1180" y="846" font-size="14">مصر اور شام کے الگ مراحل</text>
+  </g>
+  <text x="700" y="938" text-anchor="middle" font-size="13" fill="#637589">Source basis: Chapter 07 preliminary register C07-01–C07-18, L07-01–L07-12 and M07-01–M07-34; all entries remain UNVERIFIED pending collation.</text>
+</svg>
