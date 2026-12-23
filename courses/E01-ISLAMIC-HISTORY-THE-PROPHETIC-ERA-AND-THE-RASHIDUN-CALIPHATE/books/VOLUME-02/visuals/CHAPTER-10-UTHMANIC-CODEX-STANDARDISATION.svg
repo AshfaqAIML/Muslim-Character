@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Uthmanic codex standardisation</title>
+  <desc id="desc">A non-depictive process diagram showing the report in Sahih al-Bukhari 4987: regional recitation concern, request for Hafsa's suhuf, the four-person copying committee, return of the original suhuf and distribution of copies. It distinguishes this from Abu Bakr's earlier collection and notes that rasm and qira'at are not identical.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.head{font:700 30px sans-serif;fill:#202b35}.sub{font:16px sans-serif;fill:#526170}
+      .card{fill:#fff;stroke:#9aaab1;stroke-width:2}.title{font:700 19px sans-serif;fill:#234653}
+      .body{font:15px sans-serif;fill:#3d4c57}.foot{font:14px sans-serif;fill:#65737c}
+      .line{stroke:#72838b;stroke-width:3;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="22"/>
+  <text class="head" x="60" y="62">مصحفِ عثمانی کی معیاری نقل</text>
+  <text class="sub" x="60" y="94">Simplified sequence from Sahih al-Bukhari 4987 · non-depictive</text>
+
+  <g>
+    <rect class="card" x="55" y="150" width="245" height="150" rx="14"/>
+    <text class="title" x="77" y="190">قراءت کا اختلاف</text>
+    <text class="body" x="77" y="228">حذیفہؓ کی تشویش</text>
+    <text class="foot" x="77" y="270">Regional recitation concerns</text>
+
+    <line class="line" x1="300" y1="225" x2="325" y2="225"/>
+    <rect class="card" x="325" y="150" width="245" height="150" rx="14"/>
+    <text class="title" x="347" y="190">صحف کی درخواست</text>
+    <text class="body" x="347" y="228">حفصہؓ سے محفوظ صحف</text>
+    <text class="foot" x="347" y="270">Request and temporary transfer</text>
+
+    <line class="line" x1="570" y1="225" x2="595" y2="225"/>
+    <rect class="card" x="595" y="150" width="245" height="150" rx="14"/>
+    <text class="title" x="617" y="190">چار رکنی کمیٹی</text>
+    <text class="body" x="617" y="228">زیدؓ اور تین قریشی اراکین</text>
+    <text class="foot" x="617" y="270">Copying committee</text>
+
+    <line class="line" x1="840" y1="225" x2="865" y2="225"/>
+    <rect class="card" x="865" y="150" width="280" height="150" rx="14"/>
+    <text class="title" x="887" y="190">مصاحف کی نقلیں</text>
+    <text class="body" x="887" y="228">صحف واپس؛ نسخے مراکز کو</text>
+    <text class="foot" x="887" y="270">Copies sent to regions</text>
+  </g>
+
+  <rect class="card" x="85" y="380" width="475" height="155" rx="16"/>
+  <text class="title" x="115" y="420">پہلا مرحلہ — حضرت ابوبکرؓ</text>
+  <text class="body" x="115" y="460">متفرق تحریری اور محفوظ قرآنی مواد کو</text>
+  <text class="body" x="115" y="486">صحف کی صورت میں جمع کرنا۔</text>
+  <text class="foot" x="115" y="516">Bukhari 4986 · earlier collection</text>
+
+  <rect class="card" x="640" y="380" width="475" height="155" rx="16"/>
+  <text class="title" x="670" y="420">دوسرا مرحلہ — حضرت عثمانؓ</text>
+  <text class="body" x="670" y="460">محفوظ صحف سے معیاری مصاحف کی نقل</text>
+  <text class="body" x="670" y="486">اور مختلف علاقوں میں ارسال۔</text>
+  <text class="foot" x="670" y="516">Bukhari 4987 · standardisation/distribution</text>
+
+  <rect x="85" y="590" width="1030" height="95" rx="14" fill="#eef1f1" stroke="#aab5b9" stroke-width="1.5"/>
+  <text class="title" x="115" y="625">اہم فرق</text>
+  <text class="body" x="115" y="655">رسم = بنیادی تحریری ساخت؛ قراءت = مستند تلاوت کے منقول طریقے۔ رسم کی وحدت کا مطلب تمام قراءتوں کا خاتمہ نہیں۔</text>
+</svg>
