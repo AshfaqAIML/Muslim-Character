@@ -62,4 +62,4 @@ All source-register entries remain **UNVERIFIED**. Exact edition collation, Hadi
 - Browser rendering, Urdu/RTL and print/accessibility inspection: pending.
 - D-03 volume allocation and D-04 parts grouping remain curriculum-owner decisions.
 
-**Next in sequence:** Chapter 11 — Ali ibn Abi Talib and the Challenges of Early Governance.
+**Next in sequence:** Chapter 12 — The Political and Social Developments of the Early Community.
