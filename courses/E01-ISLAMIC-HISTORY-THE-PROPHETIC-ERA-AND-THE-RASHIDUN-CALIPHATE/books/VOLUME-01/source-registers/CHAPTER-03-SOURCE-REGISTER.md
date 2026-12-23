@@ -20,6 +20,9 @@
 
 No entry in this register is currently above **UNVERIFIED**.
 
+
+**Name/lineage terminology note:** The usual early-source wording for the two clans is Banū Hāshim and Banū al-Muṭṭalib. Rafia Riaz's 2024 article uses “Banī ʿAbd al-Muṭṭalib” in parts of its abstract/discussion. The exact Arabic wording in the selected primary editions must be checked before final publication; do not silently treat the two forms as interchangeable.
+
 ## A. Qur'anic research locators
 
 | ID | Locator | Intended use | Verification task | Status |
