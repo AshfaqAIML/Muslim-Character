@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 1
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Expanded Urdu-first seven-file working package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Controlling outline retained; expanded seven-file Urdu-first working package committed.** Nothing on this page or in the package has been reviewed or approved by qualified scholars; all source entries remain UNVERIFIED.
 
 ## Chapter Purpose
 
@@ -89,8 +89,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Expanded working draft committed
+- Source collation: Open — all entries UNVERIFIED
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
@@ -102,3 +102,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Production note — 23 December 2026
+
+An expanded seven-file Urdu-first working package is committed. It develops all three outline topics: the post-Ali settlement and Mu'awiya's rule; Karbala narrated with dignity and source criticism; the hereditary turn; Umayyad expansion; Arabisation and coinage; the Damascus Great Mosque; pious and political opposition; named failings; and the period's legacy beyond dynastic politics. It follows [EDITORIAL-DEPTH-STANDARD.md](../../../EDITORIAL-DEPTH-STANDARD.md). All source entries remain UNVERIFIED; specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication reviews remain open.
