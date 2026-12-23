@@ -1,3 +1,17 @@
+### D07 — Chapter 12 initial Urdu-first working package — 23 December 2026
+
+**Modern Banking and Financial Products (جدید بینکاری اور مالی مصنوعات)** now has an initial seven-file working package on main: Urdu-first learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-first SVG visuals, package README and chapter-specific pending-work checklist. The Chapter 12 outline, Volume I package index, D07 course README and architecture, book specification, consolidated outline, central course directory, master architecture, progress dashboard, architecture tracker, pending-work ledger and changelog have been updated.
+
+The manuscript follows all three controlling outline topics: (1) fractional-reserve banking as an introductory concept, contemporary commercial-bank credit/deposit creation, settlement and prudential constraints, and the interest economy; (2) Murabaha, Ijarah, Musharakah and Sukuk, form-versus-substance, ownership/possession/risk, Shariah governance and institutional due diligence; and (3) current accounts, savings/term deposits, home finance, pension and investment screening, with a personal finance question list. The manuscript explicitly distinguishes the economic mechanism of money creation from the fiqh assessment of a particular financial contract and does not teach the simple reserve multiplier as the complete contemporary model.
+
+Digital locators were checked for Al-Baqarah 2:275–279, Al-Nisa 4:29 and Sahih Muslim 1587c; IIFA resolutions on bank deposits/current-account benefits, diminishing Musharakah and Sukuk; AAOIFI and IFSB standards; Bank of England money-creation material; the RBI June 2026 Financial Stability Report; and official DICGC, PFRDA and SEBI material. India's DICGC deposit-insurance cover and NPS asset classes are jurisdiction-specific examples requiring fresh verification before publication. No bank, mortgage, pension, investment or Sukuk is certified. No exact Qur'anic or Hadith wording is reproduced.
+
+Printed-source collation, qualified Barelvi Hanafi/Ahl-e-Sunnat financial-jurisprudence review, banking/economics review, current India banking/pension/legal review, product-document scrutiny, educational/safeguarding review, Urdu proofreading, SVG rendering and publication approval remain OPEN. No DOCX/PDF was generated.
+
+**D07 progress after Chapter 12:** 12/14 learner manuscripts, 12/14 instructor keys, 12/14 preliminary source registers and 24 original SVG working visuals; **0 approved manuscripts**. Chapters 13–14 remain outline-only.
+
+---
+
 ### D07 — Chapter 11 initial Urdu-first working package — 23 December 2026
 
 **Employment and Professional Responsibility (ملازمت اور پیشہ ورانہ ذمہ داری)** now has an initial seven-file working package on main: Urdu-first learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-first SVG visuals, package README and chapter-specific pending-work checklist. The Chapter 11 outline, Volume I package index, D07 course README and architecture, book specification, consolidated outline, central course directory, master architecture, progress dashboard, architecture tracker, pending-work ledger and changelog have been updated.
