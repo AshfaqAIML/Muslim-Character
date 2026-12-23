@@ -69,7 +69,7 @@
 ## Package and repository checks — after commit
 
 - [ ] Fetch all seven files from GitHub main and compare with the intended content.
-- [ ] Validate both SVG files as XML; verify one root SVG, balanced elements, title, desc and aria-labelledby references.
+- [ ] Validate the debates summary and historian's code-card SVGs as XML; verify one root SVG, balanced elements, title, desc and aria-labelledby references.
 - [ ] Update Chapter 14 outline status and production gates.
 - [ ] Update Volume III chapter index and book specification.
 - [ ] Update E02 README and course architecture.
