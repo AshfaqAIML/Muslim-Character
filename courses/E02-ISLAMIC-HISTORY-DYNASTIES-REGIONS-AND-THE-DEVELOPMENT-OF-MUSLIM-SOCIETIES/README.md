@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E02
 
-This is the E02 course and manuscript workspace. Chapters 01–11 — *The Umayyad Period*, *The Abbasid Revolution*, *Abbasid Baghdad and Intellectual Institutions*, *The Development of Regional Muslim Dynasties*, *Muslim Spain and Al-Andalus*, *North African Muslim Societies*, *The Fatimid and Ayyubid Periods*, *The Mamluk World*, *The Seljuks and Other Regional Powers*, *The Ottoman State and Its Institutions* and *The Safavid and Mughal Periods* — now have initial expanded seven-file Urdu-first working packages committed. Chapters 12–15 remain at outline stage. No chapter has been approved or released as final teaching material.
+This is the E02 course and manuscript workspace. Chapters 01–12 — *The Umayyad Period*, *The Abbasid Revolution*, *Abbasid Baghdad and Intellectual Institutions*, *The Development of Regional Muslim Dynasties*, *Muslim Spain and Al-Andalus*, *North African Muslim Societies*, *The Fatimid and Ayyubid Periods*, *The Mamluk World*, *The Seljuks and Other Regional Powers*, *The Ottoman State and Its Institutions*, *The Safavid and Mughal Periods* and *Trade, Travel and Knowledge Networks* — now have initial expanded seven-file Urdu-first working packages committed. Chapters 13–15 remain at outline stage. No chapter has been approved or released as final teaching material.
 
 ## Documents
 
@@ -12,14 +12,14 @@ This is the E02 course and manuscript workspace. Chapters 01–11 — *The Umayy
 
 - [Volume I — Umayyads and Abbasids](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 01–03 initial packages; Volume I drafting pass complete)
 - [Volume II — Regional Muslim Civilisations](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 04–09 initial packages; initial drafting pass complete)
-- [Volume III — Ottoman, Safavid and Mughal Developments](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 10–11 initial seven-file packages; Chapters 12–15 outline-stage)
+- [Volume III — Ottoman, Safavid and Mughal Developments](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 10–12 initial seven-file packages; Chapters 13–15 outline-stage)
 
 ## Quick facts
 
 - Core textbook: *The Muslim World Through History: Dynasties, Societies and Intellectual Movements*
 - Planned volumes: 3 · Planned chapters: 15
 - Target age: 14–25 · Prerequisites: E01
-- Status: **Initial drafting underway — Chapters 01–11 of 15 have seven-file working packages; 0 approved manuscripts**
+- Status: **Initial drafting underway — Chapters 01–12 of 15 have seven-file working packages; 0 approved manuscripts**
 
 ## How to write a chapter here
 
@@ -32,10 +32,10 @@ This is the E02 course and manuscript workspace. Chapters 01–11 — *The Umayy
 
 ## Current production position — 23 December 2026
 
-- **Course progress:** 11/15 learner manuscripts, 11/15 instructor answer keys, 11/15 preliminary source registers and 22 original SVG working visuals.
+- **Course progress:** 12/15 learner manuscripts, 12/15 instructor answer keys, 12/15 preliminary source registers and 24 original SVG working visuals.
 - **Volume I:** 3/3 initial chapter packages; initial drafting pass complete.
 - **Volume II:** 6/6 initial chapter packages; initial drafting pass complete.
-- **Volume III:** 2/6 initial packages committed (Chapters 10–11); Chapters 12–15 outline-only.
-- **Review:** All Chapter 01–11 source entries remain UNVERIFIED; specialist, educational, Urdu/Arabic, safeguarding, accessibility, production and publication gates remain open.
-- **Next chapter:** Chapter 12 — *Trade, Travel and Knowledge Networks* (Volume III).
+- **Volume III:** 3/6 initial packages committed (Chapters 10–12); Chapters 13–15 outline-only.
+- **Review:** All Chapter 01–12 source entries remain UNVERIFIED; specialist, educational, Urdu/Arabic, safeguarding, accessibility, production and publication gates remain open.
+- **Next chapter:** Chapter 13 — *Education and Religious Scholarship* (Volume III).
 - **Governance:** Proposed chapter-to-volume allocation (D-03) and proposed parts grouping (D-04) remain curriculum-owner decisions.
