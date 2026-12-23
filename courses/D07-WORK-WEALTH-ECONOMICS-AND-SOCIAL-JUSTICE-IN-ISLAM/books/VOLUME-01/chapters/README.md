@@ -2,7 +2,7 @@
 ## Halal Livelihood: Islamic Economics, Financial Responsibility and Social Justice
 
 **Volume:** I of I · **Planned chapters:** 14  
-**Current production state:** Chapters 01–05 have initial Urdu-first seven-file working packages; Chapters 06–14 remain outline-only.  
+**Current production state:** Chapters 01–06 have initial Urdu-first seven-file working packages; Chapters 07–14 remain outline-only.  
 **Approval state:** No D07 manuscript has been approved.
 
 ## Chapter status
@@ -13,9 +13,8 @@
 | 02 | The Ethics of Earning | [Learner manuscript](CHAPTER-02-THE-ETHICS-OF-EARNING.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 03 | Halal Livelihood and Work | [Learner manuscript](CHAPTER-03-HALAL-LIVELIHOOD-AND-WORK.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 04 | Trade, Contracts and Trust | [Learner manuscript](CHAPTER-04-TRADE-CONTRACTS-AND-TRUST.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 04 | Trade, Contracts and Trust | [Outline](../chapter-outlines/CHAPTER-04-OUTLINE.md) | — | — | 0 | Outline only |
-| 05 | Riba and Its Jurisprudential Understanding | [Outline](../chapter-outlines/CHAPTER-05-OUTLINE.md) | — | — | 0 | Outline only |
-| 06 | Debt, Loans and Repayment | [Outline](../chapter-outlines/CHAPTER-06-OUTLINE.md) | — | — | 0 | Outline only |
+| 05 | Riba and Its Jurisprudential Understanding | [Learner manuscript](CHAPTER-05-RIBA-AND-ITS-JURISPRUDENTIAL-UNDERSTANDING.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
+| 06 | Debt, Loans and Repayment | [Learner manuscript](CHAPTER-06-DEBT-LOANS-AND-REPAYMENT.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 07 | Zakat and Wealth Redistribution | [Outline](../chapter-outlines/CHAPTER-07-OUTLINE.md) | — | — | 0 | Outline only |
 | 08 | Sadaqah, Waqf and Social Welfare | [Outline](../chapter-outlines/CHAPTER-08-OUTLINE.md) | — | — | 0 | Outline only |
 | 09 | Inheritance and Family Wealth | [Outline](../chapter-outlines/CHAPTER-09-OUTLINE.md) | — | — | 0 | Outline only |
@@ -25,6 +24,16 @@
 | 13 | Entrepreneurship and Economic Contribution | [Outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | 0 | Outline only |
 | 14 | Poverty, Inequality and Social Justice | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
 
+## Chapter 06 package
+
+- [Package README](CHAPTER-06-README.md)
+- [Pending work](pending-work/CHAPTER-06-PENDING-WORK.md)
+- [Debt rules card](visuals/CHAPTER-06-DEBT-RULES-CARD.svg)
+- [Repayment planner](visuals/CHAPTER-06-REPAYMENT-PLANNER.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-06-OUTLINE.md)
+
+The chapter follows the outline's three subjects: debt's seriousness and repayment intention; qard hasan, debt documentation under Qur'an 2:282 and voluntary forgiveness; and responsible debt management, including an honest repayment-to-income calculation and careful assessment of counselling or consolidation. The learner activity accepts fictional data and does not request real family or bank information. Digital source locators are preliminary; printed collation and specialist review remain open.
+
 ## Chapter 05 package
 
 - [Package README](CHAPTER-05-README.md)
@@ -33,7 +42,7 @@
 - [Modern finance reality-check](visuals/CHAPTER-05-MODERN-FINANCE-REALITY-CHECK.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-05-OUTLINE.md)
 
-The chapter introduces riba al-nasi'ah and riba al-fadl, the Qur'anic prohibition and six-commodities reports; discusses justice, credit and the functions of money; and provides a contract-first review of loans, credit cards, mortgages and Islamic finance alternatives. It does not certify a product or issue a personal financial fatwa. Printed-source collation and qualified Barelvi Hanafi/Ahl-e-Sunnat review remain open.
+The chapter introduces riba al-nasi'ah and riba al-fadl, the Qur'anic prohibition and six-commodities reports; discusses justice, credit and the functions of money; and provides a contract-first review of loans, credit cards, mortgages and Islamic finance alternatives. It does not certify a product or issue a personal financial fatwa. Chapter 06 develops debt, repayment, documentation and debtor/creditor responsibilities; Chapter 12 covers modern banking and financial products in depth.
 
 ## Chapter 04 package
 
@@ -43,7 +52,7 @@ The chapter introduces riba al-nasi'ah and riba al-fadl, the Qur'anic prohibitio
 - [Trader's code template](visuals/CHAPTER-04-TRADERS-CODE-TEMPLATE.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-04-OUTLINE.md)
 
-The chapter teaches clear and understandable agreements, the ethical handling of gharar, material defect disclosure and informed consent; it applies transparency to online terms, employment-contract clarity and auto-renewals; and develops a practical trader's code for truthful marketing, accurate measures and fair grievance handling. The agreement checklist is educational, not an exhaustive Hanafi validity test. Digital source locators are recorded; printed-source, legal and qualified scholarly reviews remain open.
+The chapter teaches clear and understandable agreements, the ethical handling of gharar, material defect disclosure and informed consent; it applies transparency to online terms, employment-contract clarity and auto-renewals; and develops a practical trader's code for truthful marketing, accurate measures and fair grievance handling. The agreement checklist is educational, not an exhaustive Hanafi validity test.
 
 ## Chapter 03 package
 
@@ -53,7 +62,7 @@ The chapter teaches clear and understandable agreements, the ethical handling of
 - [Career values map](visuals/CHAPTER-03-CAREER-VALUES-MAP.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-03-OUTLINE.md)
 
-The chapter addresses the dignity of work, community-serving careers, essential services, responsible responses to harmful work and ihsan in professional practice. It recognises unemployment and unpaid care work without stigma. The ambiguous outline phrase about a finishing-school hadith is flagged for clarification; no exact religious wording is quoted. All sources and specialist reviews remain open.
+The chapter addresses the dignity of work, community-serving careers, essential services, responsible responses to harmful work and ihsan in professional practice. It recognises unemployment and unpaid care work without stigma. The ambiguous outline phrase about a finishing-school hadith is flagged for clarification; no exact religious wording is quoted.
 
 ## Chapter 02 package
 
@@ -63,7 +72,7 @@ The chapter addresses the dignity of work, community-serving careers, essential 
 - [Halal income audit sheet](visuals/CHAPTER-02-HALAL-INCOME-AUDIT-SHEET.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-02-OUTLINE.md)
 
-The chapter teaches the ethics of earning: when lawful work and earning can become worship; how to distinguish clear permissible, clear prohibited and genuinely doubtful cases; and how to conduct a careful income review, correction/transition plan, repentance and restitution where another's right is due. It keeps sira material about the Prophet's ﷺ trade separate from Hadith, uses Hadith locators only as research leads, and does not provide a personal employment, bank-product or income ruling. Qur'anic and classical references remain unverified; no Qur'anic or Hadith wording is quoted. All specialist and publication reviews remain open.
+The chapter teaches the ethics of earning, distinguishes clear permissible, prohibited and doubtful cases, and develops an income-review and correction plan. Religious wording and classical references remain subject to review.
 
 ## Chapter 01 package
 
@@ -73,8 +82,6 @@ The chapter teaches the ethics of earning: when lawful work and earning can beco
 - [Wealth stewardship statement guide](visuals/CHAPTER-01-WEALTH-STEWARDSHIP-STATEMENT-GUIDE.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-01-OUTLINE.md)
 
-The chapter introduces wealth as both a divine bounty and a test; studies the Qur'anic account of Qarun without adding unverified narrative details; and distinguishes Allah's ultimate ownership from human ownership as a real, legally recognised right under fiqh. It explains that human property rights are protected but not unlimited, and connects wealth to lawful acquisition, obligations, gratitude, contentment, moderation and humility. The practical activity is a private or fictional wealth-stewardship statement; no learner must disclose real income, assets or debts.
+The chapter introduces wealth as a divine bounty and test; distinguishes divine ownership from human ownership as a legally recognised right; and connects wealth to lawful acquisition, obligations, gratitude, moderation and humility. The practical activity is private or fictional; no learner must disclose real income or assets.
 
-The chapter deliberately does not calculate individual Zakat, determine a tax or inheritance liability, advise on investments, resolve a property dispute or give a financial/legal fatwa. Exact Qur'anic text, selected translation and classical Hanafi citations remain unverified; no Qur'anic or Hadith wording is quoted. Qualified Barelvi Hanafi/Ahl-e-Sunnat and Islamic commercial jurisprudence review remains open.
-
-**D07 first-draft baseline after Chapter 05:** 5/14 learner manuscripts, 5/14 instructor keys, 5/14 preliminary source registers, 10 original SVG working visuals; 0 approved manuscripts.
+**D07 first-draft baseline after Chapter 06:** 6/14 learner manuscripts, 6/14 instructor keys, 6/14 preliminary source registers, 12 original SVG working visuals; 0 approved manuscripts.
