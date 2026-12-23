@@ -2,26 +2,23 @@
 
 **School D — Islam and the Modern World** · Permanent course ID D08
 
-This is the D08 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the D08 course architecture workspace. **Chapter 01 has an initial Urdu-first working package (1/14).** Chapters 02–14 remain outline-only. The package is an editorial draft, not reviewed or approved teaching material. Source verification and all scholarly, educational, editorial, safeguarding, accessibility and publication gates remain open.
 
 ## Documents
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
 
-- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (14 chapter outlines)
+- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (14 chapter outlines) · [Volume I chapter index](books/VOLUME-01/chapters/README.md) (Chapter 01 initial package)
 
 ## Quick facts
 
 - Core textbook: *Understanding Religious Diversity: Islam, Other Faiths and Responsible Dialogue*
 - Planned volumes: 1 · Planned chapters: 14
 - Target age: 16–25 · Prerequisites: A02, D01 and D04
-- Status: **Planned — architecture and outlines only**
+- Status: **Initial drafting — Chapter 01/14 package committed; review pending**
 
-## How to write a chapter here
+## Current production status\n\nChapter 01 — [What Is the Study of Religion?](books/VOLUME-01/chapters/CHAPTER-01-WHAT-IS-THE-STUDY-OF-RELIGION.md) has an initial seven-file working package: learner manuscript, instructor answer key, preliminary source register, two SVG visuals, chapter README and pending-work checklist. The source register is preliminary; no source has been marked VERIFIED. The proposed one-volume allocation (D-03) and proposed three-part grouping (D-04) remain subject to curriculum-owner approval.\n\n## How to write a chapter here
 
 1. Read the course architecture for boundaries and the overlap register.
 2. Open the chapter's outline file for purpose, objectives, topics and sources.
