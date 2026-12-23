@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** A07
 - **Primary discipline:** Early Islamic history
-- **Course status:** Initial drafting underway — Chapters 01–02 have working packages; 0 approved
+- **Course status:** Initial drafting underway — Chapters 01–03 have working packages; 0 approved
 
 ## Course Description
 
@@ -92,4 +92,9 @@ never declare religious content approved.
 
 ## Current production note — 23 December 2026
 
-Initial Urdu-first working packages are committed for Chapters 01–02. The course has 2/14 learner manuscripts, 2/14 instructor keys, 2/14 preliminary source registers and 4 SVG working visuals; 0 manuscripts are approved. All source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions.
+Initial Urdu-first working packages are committed for Chapters 01–03. The course has 3/14 learner manuscripts, 3/14 instructor keys, 3/14 preliminary source registers and 6 SVG working visuals; 0 manuscripts are approved. All source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions.
+
+
+## Chapter 03 boundary note — 23 December 2026
+
+E01 Chapter 03 presents a course-level synthesis of the Makkan period. A07 Chapter 06 retains detailed individual persecution and martyr biographies; A07 Chapter 07 retains the detailed Abyssinia migration narrative. E01 records historical debates about the boycott and the Negus court reports without presenting one modern position as consensus.
