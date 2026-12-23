@@ -11,6 +11,7 @@
 - [ ] Identify the selected Ibn Hisham/Ibn Ishaq edition and collate the full boycott account; record exact wording, edition, pages and source variants.
 - [ ] Compare the relevant accounts in al-Tabari, Ibn Sa'd, Musa ibn 'Uqba and material attributed to 'Urwa ibn al-Zubayr; record chains, transmission and variants.
 - [ ] Inspect Rafia Riaz's 2024 study in full; verify its cited early texts and present its conclusion as an argument rather than a settled consensus.
+- [ ] Verify the exact Arabic clan names in the selected primary editions: the usual early-source wording is Banū Hāshim and Banū al-Muṭṭalib; note the differing “Banū ʿAbd al-Muṭṭalib” wording in Riaz (2024) and do not treat the labels as interchangeable without genealogical/source review.
 - [ ] Verify the nature, participants, location, duration and termination of the boycott; distinguish economic/social restrictions from a fully enclosed physical siege.
 - [ ] Check the common 616–619 and three-year dating in selected sources; preserve the uncertainty where chronology differs.
 - [ ] Verify the biographies and martyrdom traditions concerning Sumayya, Yasir and other named early believers; no dramatic scene or dialogue without a source.
