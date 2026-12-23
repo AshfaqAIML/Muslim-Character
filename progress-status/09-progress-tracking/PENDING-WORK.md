@@ -1,3 +1,31 @@
+## D08 — Chapter 08 pending verification and review — 23 December 2026
+
+- [ ] Assign a Sikh Studies scholar and Sikh community reviewer; verify the Punjab context, Guru Nanak and the ten Gurus, Guru Granth Sahib, Khalsa, gurdwara, langar and seva.
+- [ ] Obtain and verify the controlling Punjabi Sikh Rehat Maryada text and the exact translation/edition; check the five-kakar and Khalsa wording if retained in later revisions.
+- [ ] Read the full Cambridge chapter by Torkel Brekke and the Stanford Encyclopedia Sikh Philosophy entry; check full bibliographic details, page-level claims and appropriate community self-description.
+- [ ] Assign a Confucian Studies specialist to review Confucius, the Analects, ren, li, xiao, yi, junzi and tian; select and verify named primary-text translations.
+- [ ] Assign a Daoist Studies specialist to review Dao, wu wei, Daodejing, Zhuangzi, organised religious Daoism, ritual lineages and the philosophy/religion distinction.
+- [ ] Verify the scope and methodology of Pew's China report; add regionally specific sources before generalising beyond China or to diaspora communities.
+- [ ] Replace broad Indigenous overviews with community-authored sources for any named people/case study; obtain consent and follow local protocols for sacred/restricted knowledge, images and recordings.
+- [ ] Review the Indigenous/oral tradition section with Indigenous scholars and relevant community representatives; check the colonial history and insider perspective.
+- [ ] Review secular humanism with academic philosophy and movement self-description; do not treat Humanists International as a universal authority for all humanists.
+- [ ] Verify the philosophical distinctions among atheism, agnosticism, non-religion and secularism, including their differing ordinary and specialist meanings.
+- [ ] Confirm D04 references chapters 11–12 for detailed atheism and secularism arguments; avoid duplicating D04 content.
+- [ ] Assign a sociology-of-religion specialist to review the NRM/cult section and verify the full SAGE and Wiley source entries, editors, editions and pages.
+- [ ] Have a safeguarding reviewer check the examples of coercive control; do not present them as a diagnostic checklist or proof against any particular group.
+- [ ] Select the approved Mushaf, Urdu translation, publisher, edition and printing; have a qualified South Asian Ahl-e-Sunnat/Hanafi scholar review 2:256, 3:64, 5:8, 16:125, 49:13, 60:8 and their tafsir/context.
+- [ ] Preserve Qur'an 29:46 in its Ahl al-Kitab context; do not apply it as a classification of Sikh, Confucian, Daoist, Indigenous or non-religious communities.
+- [ ] Keep all sources UNVERIFIED until an appropriate human reviewer records exact edition, claim, page/section, context, limitations, date and decision.
+- [ ] Complete comparative-religion, scholarly, educational, editorial, Urdu language, safeguarding and accessibility reviews.
+- [ ] Render both SVGs in a browser and inspect text, accessibility semantics, contrast, grayscale/print and screen-reader output; source-level checks alone do not complete this gate.
+- [ ] Test Urdu shaping and right-to-left flow in the final DOCX and PDF; none has been generated yet.
+- [ ] Integrate the chapter in the website/CMS, run actual repository and application tests, and record evidence.
+- [ ] Obtain curriculum-owner decisions D-03 (volume allocation) and D-04 (parts grouping); obtain formal release approval only after all publication gates pass.
+
+**Current D08 status:** Chapters 01–08 have initial seven-file working packages; 8/14 learner manuscripts, 8/14 instructor keys, 8/14 preliminary source registers, 16 SVG working assets and 0 approved manuscripts. Chapter 09 is next. No DOCX/PDF was generated.
+
+---
+
 ## D08 — Chapter 07 pending verification and review — 23 December 2026
 
 - [ ] Assign a qualified Buddhist Studies specialist to review early Buddhism, the Four Noble Truths, anattā, karma, rebirth and nirvana.
