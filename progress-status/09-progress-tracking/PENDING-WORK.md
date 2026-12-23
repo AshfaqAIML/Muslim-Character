@@ -3555,3 +3555,30 @@ Initial seven-file Urdu-first working package committed on `main`. The chapter c
 
 **Progress after Chapter 04:** 4/14 learner manuscripts, 4/14 instructor keys, 4/14 preliminary source registers, 8 SVG working visuals, 0 approved manuscripts. Volume I is 4/7. D-03 and D-04 remain open.
 **Next:** E01 Chapter 05 — *The Constitution and Social Organisation of Madinah*.
+
+
+## E01 — Chapter 05: The Constitution and Social Organisation of Madinah — 23 December 2026
+
+Initial seven-file Urdu-first working package committed on `main`. The chapter covers the Prophet's Mosque and its functions, early teaching circles, Ahl al-Suffah, adjudication, market oversight and the later hisbah office, the Sahifah/Kitab text and its participants, the three distinct Qaynuqa/Nadir/Qurayza narratives, and source-critical lessons. All source entries remain UNVERIFIED.
+
+- [ ] Collate the Kitab/Sahifah in selected Ibn Hisham and Abu 'Ubayd Arabic printed editions; record exact text, editor, page, variants and clause divisions.
+- [ ] Inspect Michael Lecker's 2024 monograph, his 1997 article on separate treaties, and R. B. Serjeant's 1978 multi-document analysis; preserve differences as scholarly positions rather than consensus.
+- [ ] Verify exactly which participants/groups are named in each selected recension. Do not claim all Jewish residents or all major Jewish tribes signed one identical document.
+- [ ] Verify Bukhari 6246 for Ahl al-Suffah and inspect specialist education history; do not claim a formal university or fixed institutional curriculum without evidence.
+- [ ] Collate mosque functions from separate reports and distinguish the early mosque's multifunctional use from a modern parliament or complete court complex.
+- [ ] Review primary reports and legal-history research for Prophetic adjudication versus the later qadi institution and formal courts.
+- [ ] Verify Sahih Muslim 102; distinguish market inspection by the Prophet ﷺ, reported early market supervisors, and the later institutional development of hisbah/muhtasib.
+- [ ] Verify chronology and titles such as sahib al-suq/amil al-suq and muhtasib; do not retroject the later institutional office into the Prophet's period wholesale.
+- [ ] Collate the Banu Qaynuqa narrative in Ibn Ishaq/Ibn Hisham and other sources; compare chronology and the alleged market incident without presenting it as the uncontested cause.
+- [ ] Collate the Banu Nadir reports and Qur'an 59:2–5 with selected classical tafsir; verify the treaty context, chronology and variants.
+- [ ] Verify Bukhari 4121 and compare the Banu Qurayza accounts in early sources; inspect Görke/Schoeler, Kirazli and Arafat, and record their arguments as distinct positions.
+- [ ] Do not include casualty totals, graphic detail or invented dialogue. Do not generalise any historical episode to all Jews, all non-Muslims or modern communities.
+- [ ] Verify Q05-01 to Q05-08 in the selected Mushaf, Kanz-ul-Iman and approved Hanafi tafsir; record full bibliographic and contextual metadata.
+- [ ] Obtain specialist Seerah/Hadith, Arabic philology, legal history, early education, market/history and qualified Sunni Hanafi/Ahl-e-Sunnat review.
+- [ ] Complete Urdu/Arabic proofreading and educational review for the 11–25 target group.
+- [ ] Review safeguarding of the conflict and modern-minority comparative activity; no learner should be asked to disclose identity or personal experience.
+- [ ] Validate/render both SVGs; inspect source XML, terminology, labels, contrast, accessibility, print sizing and Urdu/RTL.
+- [ ] Complete all nine publication gates. No DOCX/PDF or website integration has been produced or approved.
+
+**Progress after Chapter 05:** 5/14 learner manuscripts, 5/14 instructor keys, 5/14 preliminary source registers, 10 SVG working visuals, 0 approved manuscripts. Volume I is 5/7. D-03 and D-04 remain open.
+**Next:** E01 Chapter 06 — *Major Events During the Prophetic Period*.
