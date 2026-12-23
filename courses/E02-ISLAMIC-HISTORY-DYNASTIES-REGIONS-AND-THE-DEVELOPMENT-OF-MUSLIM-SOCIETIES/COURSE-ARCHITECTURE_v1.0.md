@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 14–25
 - **Prerequisites:** E01
 - **Primary discipline:** Islamic political and social history
-- **Course status:** Initial drafting underway — Chapters 01–07 of 15 have initial expanded seven-file working packages; 0 approved manuscripts
+- **Course status:** Initial drafting underway — Chapters 01–08 of 15 have initial expanded seven-file working packages; 0 approved manuscripts
 
 ## Course Description
 
@@ -122,6 +122,10 @@ E02 Chapter 06 — *North African Muslim Societies* — studies the gradual Isla
 
 E02 Chapter 07 — *The Fatimid and Ayyubid Periods* — studies the Isma'ili da'wa and Fatimid state from its North African beginning in 909, Egypt's conquest in 969, Cairo's foundation and al-Azhar's Fatimid mosque/learning role, the 1005 Dar al-'Ilm, Nile agriculture and Mediterranean/Red Sea trade, and the Fatimid caliphate's end in 1171. It then follows Saladin's rise from the Egyptian vizierate, the Ayyubid reorganisation of Egypt and Syria, Hattin and Jerusalem in 1187, the Third Crusade and Treaty of Jaffa in 1192, and the Ayyubid family-confederation through the transition to Mamluk power. It distinguishes Fustat from Cairo, 909 from 969, al-Azhar's Fatimid origins from its later Sunni history, and the 1250 Egyptian transition from the later loss of Syrian Ayyubid centres by 1260. It treats Sunni/Shi'i dynamics without sectarian caricature and includes trade, science, war and ordinary social life. Full Maghribi history remains in Chapter 06; the detailed Mamluk system belongs to Chapter 08. All Chapter 07 source entries remain UNVERIFIED.
 
+## Chapter 08 boundary note — 23 December 2026
+
+E02 Chapter 08 — *The Mamluk World* — studies the Egyptian and Syrian Mamluk Sultanate and its military-household institution, coercive recruitment and training, manumission, Bahri and Burji political lines, iqta and the system's strengths and dilemmas. It places ʿAyn Jālūt (1260) within the continuing Mamluk–Ilkhanid conflict, distinguishes Tripoli (1289) and Acre (1291) from other Latin/Crusader centres, and treats the Islamisation of different Mongol ruling houses as diverse political processes rather than a single event. It studies Mamluk Cairo's madrasa–maristan and waqf complexes, Ibn Hajar's scholarly world, chancery practice and historiography. It distinguishes the coercive basis of military slavery from later legal manumission, military victory from the end of conflict, and elite court sources from wider social experience. Chapter 07 owns the Ayyubid-to-Mamluk transition; Chapter 09 owns the Great Seljuks, Khwarazmshahs, Ghurids, Qara Khitai and the wider Turkic contribution. All Chapter 08 source entries remain UNVERIFIED.
+
 ## Current E02 production note — 23 December 2026
 
-Chapters 01–07 have initial expanded seven-file Urdu-first working packages committed: 7/15 learner manuscripts, 7/15 instructor answer keys, 7/15 preliminary source registers and 14 SVG working visuals. Volume I initial drafting pass is complete (3/3); Volume II has 4/6 packages. No manuscripts are approved. All source and review gates remain open. DOCX/PDF, website integration, final browser/RTL/accessibility inspection and publication approval have not been completed. D-03 and D-04 remain curriculum-owner decisions.
+Chapters 01–08 have initial expanded seven-file Urdu-first working packages committed: 8/15 learner manuscripts, 8/15 instructor answer keys, 8/15 preliminary source registers and 16 SVG working visuals. Volume I initial drafting pass is complete (3/3); Volume II has 5/6 packages. No manuscripts are approved. All source and review gates remain open. DOCX/PDF, website integration, final browser/RTL/accessibility inspection and publication approval have not been completed. D-03 and D-04 remain curriculum-owner decisions.
