@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 900" role="img" aria-labelledby="title desc">
+ <title id="title">Schematic regions of Umayyad expansion</title>
+ <desc id="desc">A deliberately schematic, non-scale diagram of the Umayyad political world across different phases, showing the Syrian centre, North Africa, Iberia, Egypt and the eastern regions through Iran, Khorasan, Central Asia and Sindh. It warns that the areas were reached at different times and were not under uniform control simultaneously.</desc>
+ <defs><style>
+ .bg{fill:#fbfaf7}.h{font:700 31px sans-serif;fill:#1f2d36}.s{font:16px sans-serif;fill:#52616b}
+ .c{fill:#fff;stroke:#8fa2a8;stroke-width:2}.t{font:700 21px sans-serif;fill:#234653}
+ .b{font:16px sans-serif;fill:#3d4c57}.f{font:13px sans-serif;fill:#65747b}
+ .arr{stroke:#748991;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+ </style></defs>
+ <rect class="bg" width="1320" height="900" rx="20"/>
+ <text class="h" x="60" y="64">عہدِ اموی — مختلف مراحل میں پھیلتا ہوا سیاسی دائرہ</text>
+ <text class="s" x="60" y="98">Schematic only · not a map of fixed borders or uniform administrative control</text>
+
+ <rect class="c" x="500" y="145" width="320" height="118" rx="16"/>
+ <text class="t" x="540" y="190">شام / دمشق</text>
+ <text class="b" x="540" y="224">مرکزی سیاسی و فوجی مرکز</text>
+
+ <path class="arr" d="M500 204 C410 204 350 230 280 290"/>
+ <path class="arr" d="M820 204 C900 204 960 235 1030 290"/>
+ <path class="arr" d="M640 263 V330"/>
+ <path class="arr" d="M570 263 C540 390 520 500 500 610"/>
+ <path class="arr" d="M750 263 C800 390 845 490 880 610"/>
+
+ <rect class="c" x="65" y="290" width="350" height="155" rx="16"/>
+ <text class="t" x="100" y="335">مغربی خطہ</text>
+ <text class="b" x="100" y="375">مصر · شمالی افریقہ · قیروان</text>
+ <text class="b" x="100" y="407">اندلس / آئبیریا — 711ء کے بعد</text>
+
+ <rect class="c" x="905" y="290" width="350" height="155" rx="16"/>
+ <text class="t" x="940" y="335">مشرقی خطہ</text>
+ <text class="b" x="940" y="375">ایران · خراسان · ماوراء النہر</text>
+ <text class="b" x="940" y="407">سندھ — 711ء کے بعد</text>
+
+ <rect class="c" x="485" y="330" width="350" height="145" rx="16"/>
+ <text class="t" x="520" y="375">مرکزی صوبے</text>
+ <text class="b" x="520" y="415">حجاز · عراق · جزیرہ</text>
+ <text class="f" x="520" y="448">الگ مقامی اور فوجی حالات</text>
+
+ <rect class="c" x="265" y="610" width="360" height="150" rx="16"/>
+ <text class="t" x="300" y="655">مغربی سرحد</text>
+ <text class="b" x="300" y="695">اطلس، بحیرہ روم اور آبنائے</text>
+ <text class="b" x="300" y="725">فوجی مہمات اور علاقائی معاہدے</text>
+
+ <rect class="c" x="700" y="610" width="360" height="150" rx="16"/>
+ <text class="t" x="735" y="655">مشرقی سرحد</text>
+ <text class="b" x="735" y="695">وسطی ایشیا اور دریائے سندھ</text>
+ <text class="b" x="735" y="725">مہمات، مقامی اقتدار اور تبدیلی</text>
+
+ <rect x="80" y="800" width="1160" height="62" rx="14" fill="#eef1f1" stroke="#aab5b9"/>
+ <text class="t" x="112" y="840">یاد رکھیں: جغرافیائی وسعت ≠ ہر خطے میں یکساں، مستقل اور مکمل حکمرانی</text>
+</svg>
