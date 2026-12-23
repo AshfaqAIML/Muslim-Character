@@ -1,3 +1,21 @@
+## D07 Chapter 05 — Riba and Its Jurisprudential Understanding
+
+Initial Urdu-first seven-file working package committed on 23 December 2026. All items remain OPEN:
+- [ ] Verify Al-Baqarah 2:275–280, Al-Imran 3:130 and Al-Nisa 4:161 against the selected printed Mushaf, Kanz-ul-Iman and relevant Ahl-e-Sunnat tafsir; preserve the contextual and non-restrictive reading of 3:130.
+- [ ] Compare Sahih Muslim 1587c, Sahih Muslim 1598 and Sahih al-Bukhari 2174 against selected printed editions; record narrator, Arabic wording, numbering, Urdu translation, grading authority and commentary.
+- [ ] Obtain qualified Barelvi Hanafi/Ahl-e-Sunnat review of riba al-fadl/nasi'ah, legal causes, loan increments, six-commodities reports, contemporary currency and modern financial products.
+- [ ] Collate exact editions/passages from Al-Hidaya, Bada'i al-Sana'i, Radd al-Muhtar, Al-Fatawa al-Hindiyyah, Al-Asl, Kitab al-Kharaj and Hujjat Allah al-Baligha; do not invent volume/page details.
+- [ ] Collate full IIFA Resolutions 10 (10/2), 108 (2/12), 139 (5/15) and 136 (2/15), with exact dates, scope, clauses and translations.
+- [ ] Obtain Islamic economics/finance review of interest-bearing loans, credit-card fee/default clauses, mortgages, murabahah, ijarah, mudarabah, musharakah and diminishing musharakah.
+- [ ] Ensure the discussion of money's functions does not imply it has only one function or confuse economic analysis with a juristic legal cause.
+- [ ] Review all product examples to prevent personal fatwa, financial advice or certification of named institutions/products; no actual learner financial data is to be collected.
+- [ ] Complete educational, Urdu/Arabic, safeguarding, privacy, RTL, contrast, accessibility, browser/mobile/print SVG and publication checks.
+- [ ] Read back all seven chapter files and updated D07 integration/tracker files; verify every relative link and SVG structure.
+
+**D07 baseline after Chapter 05:** 5/14 initial learner manuscripts, 5/14 instructor keys, 5/14 preliminary source registers, 10 original SVG working visuals; **0 approved manuscripts**. Chapters 06–14 remain outline-only.
+
+---
+
 ## D07 Chapter 04 — Trade, Contracts and Trust
 
 Initial Urdu-first seven-file working package committed on 23 December 2026. All items remain OPEN:
