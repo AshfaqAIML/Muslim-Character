@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E01
 
-This is the E01 course and manuscript workspace. Initial Urdu-first working packages are committed for Chapters 01–07: **Arabia Before Islam**, **The Prophetic Mission and the First Muslims**, **The Makkah Period**, **The Hijrah and the Madinah Community**, **The Constitution and Social Organisation of Madinah**, **Major Events During the Prophetic Period**, and **The Farewell Pilgrimage and Prophetic Legacy**. Chapters 08–09 now have initial seven-file Urdu-first working packages: **Abu Bakr al-Siddiq and Early Leadership** and **Umar ibn al-Khattab and Administrative Development**; Chapters 10–14 remain at outline stage. No chapter has been approved or released as final teaching material.
+This is the E01 course and manuscript workspace. Initial Urdu-first working packages are committed for Chapters 01–07: **Arabia Before Islam**, **The Prophetic Mission and the First Muslims**, **The Makkah Period**, **The Hijrah and the Madinah Community**, **The Constitution and Social Organisation of Madinah**, **Major Events During the Prophetic Period**, and **The Farewell Pilgrimage and Prophetic Legacy**. Chapters 08–10 now have initial seven-file Urdu-first working packages: **Abu Bakr al-Siddiq and Early Leadership**, **Umar ibn al-Khattab and Administrative Development**, and **Uthman ibn Affan and the Expansion of the Muslim World**; Chapters 11–14 remain at outline stage. No chapter has been approved or released as final teaching material.
 
 ## Documents
 
@@ -10,14 +10,14 @@ This is the E01 course and manuscript workspace. Initial Urdu-first working pack
 - Volume specifications and chapter outlines:
 
 - [Volume I — The Prophetic Community](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 01–07 initial packages) · [Volume I chapter index](books/VOLUME-01/chapters/README.md)
-- [Volume II — The Rashidun Caliphate and Early Institutions](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapter 08 working package; Chapters 09–14 outline-only) · [Volume II chapter index](books/VOLUME-02/chapters/README.md)
+- [Volume II — The Rashidun Caliphate and Early Institutions](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 08–10 initial packages; Chapters 11–14 outline-only) · [Volume II chapter index](books/VOLUME-02/chapters/README.md)
 
 ## Quick facts
 
 - Core textbook: *The Making of the Muslim Ummah: From Revelation to the Rashidun Era*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 11–25 · Prerequisites: A07
-- Status: **Initial drafting underway — Chapters 01–09 of 14 have seven-file working packages; 0 approved manuscripts**
+- Status: **Initial drafting underway — Chapters 01–10 of 14 have seven-file working packages; 0 approved manuscripts**
 
 ## How to write a chapter here
 
@@ -30,11 +30,11 @@ This is the E01 course and manuscript workspace. Initial Urdu-first working pack
 
 ## Current production position — 23 December 2026
 
-- **Course progress:** 9/14 learner working manuscripts, 9/14 instructor answer keys, 9/14 preliminary source registers and 18 original SVG working visuals.
+- **Course progress:** 10/14 learner working manuscripts, 10/14 instructor answer keys, 10/14 preliminary source registers and 20 original SVG working visuals.
 - **Volume I:** 7/7 initial chapter packages; Volume I's initial package phase is complete.
 - **Volume II:** Chapters 08–14 remain outline-only.
 - **Review:** All sources remain UNVERIFIED; scholarly, educational, Urdu/Arabic, safeguarding, accessibility, production and publication gates remain open.
-- **Next chapter:** Chapter 10 — *Uthman ibn Affan and the Expansion of the Muslim World*.
+- **Next chapter:** Chapter 11 — *Ali ibn Abi Talib and the Challenges of Early Governance*.
 - **Governance:** The proposed chapter-to-volume allocation (D-03) and proposed parts grouping (D-04) remain curriculum-owner decisions.
 
 ## Chapter 02 production note — 23 December 2026
@@ -72,3 +72,8 @@ This is the E01 course and manuscript workspace. Initial Urdu-first working pack
 ## Chapter 09 production note — 23 December 2026
 
 *Umar ibn al-Khattab and Administrative Development — حضرت عمر بن خطاب رضی اللہ عنہ اور انتظامی ارتقاء* now has an initial seven-file Urdu-first working package in Volume II. It covers the campaigns and political changes in Syria and Iraq, the contested reports of Jerusalem's capitulation, diwan registers and stipends, bayt al-mal and fiscal categories, the Hijri calendar, provincial administration, early judicial responsibilities, justice, austerity and the succession shura. It distinguishes early institutions from later developed departments and avoids treating the early judiciary as a fully independent modern branch. All source entries remain UNVERIFIED; specialist and publication gates remain open.
+
+
+## Chapter 10 production note — 23 December 2026
+
+*Uthman ibn Affan and the Expansion of the Muslim World — حضرت عثمان بن عفان رضی اللہ عنہ اور اسلامی دنیا کی توسیع* now has an initial seven-file Urdu-first working package in Volume II. It covers the Ifriqiya, Armenia/Azerbaijan and Cyprus campaigns, naval development and Dhat al-Sawari; the Uthmanic codex committee and the distribution of copies; and provincial grievances, the siege and Uthman's martyrdom. It distinguishes Abu Bakr's earlier suhuf collection from Uthman's standardisation, and distinguishes the rasm from qira'at. The first fitnah is treated as a contested historical question with differing reports, not as a single-cause or sectarian story. All source entries remain UNVERIFIED; specialist and publication gates remain open.
