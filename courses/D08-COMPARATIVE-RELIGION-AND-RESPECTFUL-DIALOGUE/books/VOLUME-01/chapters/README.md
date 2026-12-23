@@ -4,13 +4,13 @@
 **Course:** D08 — Comparative Religion and Respectful Dialogue  
 **Volume:** I of 1 (proposed allocation; decision D-03 remains open)  
 **Planned chapters:** 14  
-**Status:** Chapters 01–02 have initial Urdu-first working packages; Chapters 03–14 remain outline-only. All review gates remain open.
+**Status:** Chapters 01–03 have initial Urdu-first seven-file working packages; Chapters 04–14 remain outline-only. All review gates remain open.
 
 | # | Chapter | Learner manuscript | Package status |
 |---:|---|---|---|
 | 01 | What Is the Study of Religion? | [Manuscript](CHAPTER-01-WHAT-IS-THE-STUDY-OF-RELIGION.md) | Initial seven-file package committed; review pending |
 | 02 | Approaching Other Faiths Responsibly | [Manuscript](CHAPTER-02-APPROACHING-OTHER-FAITHS-RESPONSIBLY.md) | Initial seven-file package committed; review pending |
-| 03 | Islam: Central Beliefs and Practices | Outline only | Planned |
+| 03 | Islam: Central Beliefs and Practices | [Manuscript](CHAPTER-03-ISLAM-CENTRAL-BELIEFS-AND-PRACTICES.md) | Initial seven-file package committed; review pending |
 | 04 | Judaism: History and Foundational Traditions | Outline only | Planned |
 | 05 | Christianity: History, Scriptures and Beliefs | Outline only | Planned |
 | 06 | Hindu Traditions: Diversity and Major Schools | Outline only | Planned |
@@ -45,9 +45,20 @@
 - [Three mistakes to avoid — SVG](../visuals/CHAPTER-02-THREE-MISTAKES-TO-AVOID.svg)
 - [Controlling Chapter 02 outline](../chapter-outlines/CHAPTER-02-OUTLINE.md)
 
+## Chapter 03 package
+
+- [Learner manuscript](CHAPTER-03-ISLAM-CENTRAL-BELIEFS-AND-PRACTICES.md)
+- [Instructor answer key](../answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source register](../source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Chapter README](CHAPTER-03-README.md)
+- [Pending-work checklist](../pending-work/CHAPTER-03-PENDING-WORK.md)
+- [Five comparison axes — SVG](../visuals/CHAPTER-03-COMPARISON-AXES.svg)
+- [Islam reference sheet — SVG](../visuals/CHAPTER-03-ISLAM-REFERENCE-SHEET.svg)
+- [Controlling Chapter 03 outline](../chapter-outlines/CHAPTER-03-OUTLINE.md)
+
 ## Editorial and review status
 
-The first draft is not scholarly-approved or publication-ready. Qur'anic references in the source register remain research leads pending the selected printed Mushaf, translation and tafsir review. No Hadith quotation is used in Chapters 01–02. Academic source locators and book references require bibliographic and page-level collation. Comparative-religion specialist review, qualified Islamic scholarly review, educational review, Urdu copy-edit, safeguarding, accessibility and publication gates remain open.
+The first drafts are not scholarly-approved or publication-ready. Qur'anic references in the source registers remain research leads pending the selected printed Mushaf, translation and tafsir review. No Hadith quotation is used in Chapters 01–03. Academic source locators and book references require bibliographic and page-level collation. Comparative-religion specialist review, qualified Islamic scholarly review, educational review, Urdu copy-edit, safeguarding, accessibility and publication gates remain open.
 
-**Next chapter in sequence:** Chapter 03 — *Islam: Central Beliefs and Practices*.
+**Next chapter in sequence:** Chapter 04 — *Judaism: History and Foundational Traditions*.
 
