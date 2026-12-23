@@ -1,3 +1,25 @@
+## D08 Chapter 01 — What Is the Study of Religion?
+
+**Initial seven-file Urdu-first package committed 23 December 2026.** Status is an editorial working draft only; the chapter is not source-verified, scholarly-approved or publication-ready.
+
+- [ ] Confirm D-03: curriculum owner approves, revises or rejects the proposed one-volume chapter allocation.
+- [ ] Confirm D-04: curriculum owner approves, revises or rejects the proposed three-part grouping.
+- [ ] Read back the learner manuscript, instructor key, preliminary source register, README, pending-work record and both SVGs from GitHub; check links and content.
+- [ ] Lock the approved printed Mushaf, Kanz-ul-Iman Urdu translation edition and relevant tafsir editions.
+- [ ] Verify Qur'an 16:125, 29:46, 49:13, 5:8 and 60:8 in exact context; do not mark online locators as print-verified.
+- [ ] Obtain and collate the relevant printed/authorised editions of Francis X. Clooney and Brian Hebblethwaite; verify exact pages and quotations.
+- [ ] Add a recognised disciplinary introduction and specialist reading on the insider/outsider distinction and phenomenology.
+- [ ] Obtain qualified South Asian Ahl-e-Sunnat review of the Islamic framing and comparative-religion specialist review of the disciplinary definitions.
+- [ ] Complete educational review, Urdu proofread, terminology check and copy-edit.
+- [ ] Verify fair representation, internal diversity, symmetric standards, source attribution and the boundary between description and theological evaluation.
+- [ ] Render both SVGs and inspect Urdu shaping, mixed-direction text, scaling, contrast, screen-reader labels and alt text.
+- [ ] Integrate only after relevant editorial gates; run actual platform tests and verify read-back.
+- [ ] Generate individual learner/instructor DOCX and PDF editions only after final review and formatting approval; independently inspect rendered pages.
+- [ ] Update the D08 course status, chapter index, README, master architecture, architecture tracker and changelog after each completed gate.
+- [ ] Continue in order with Chapter 02 — *Approaching Other Faiths Responsibly* — without skipping or renaming catalogue titles.
+
+**D08 baseline:** 1/14 initial learner manuscripts, 1/14 instructor keys, 1/14 preliminary source registers, 2 original SVG working assets, 0 approved manuscripts. Chapters 02–14 remain outline-only. No DOCX/PDF generated.
+
 ## D07 Chapter 14 — Poverty, Inequality and Social Justice
 
 Initial Urdu-first seven-file working package committed on 23 December 2026. All specialist, scholarly, legal, social-policy, educational, safeguarding, language, accessibility and publication items remain OPEN.
