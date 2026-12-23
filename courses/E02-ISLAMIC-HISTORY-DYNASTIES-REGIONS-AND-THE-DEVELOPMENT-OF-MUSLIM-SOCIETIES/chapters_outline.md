@@ -755,7 +755,7 @@ Why it belongs here: the chapter carries its part's purpose — al-andalus, nort
 - Volume assignment: Volume II — Regional Muslim Civilisations (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Regional Muslim Civilisations (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Expanded seven-file Urdu-first working package committed; all review pending.
 
 **Educational purpose**
 
@@ -787,7 +787,7 @@ Why it belongs here: the chapter carries its part's purpose — al-andalus, nort
 - What was the mamluk system?
 - Why did Ayn Jalut matter so much?
 
-**Practical application (verbatim from the outline).** Present the Mamluk century: system, defence, splendour.
+**Practical application (verbatim from the outline).** Present the Mamluk century: system, defence, splendour. The phrase is taught as an era, not a literal one-hundred-year interval; the sultanate's conventional span is approximately 1250–1517.
 
 **Evidence and sources**
 
@@ -812,6 +812,14 @@ Why it belongs here: the chapter carries its part's purpose — al-andalus, nort
 - A source-check activity where suitable (identify what a reference says and what it does not establish).
 - Weightings follow the Master Curriculum Catalogue Part XII recommended distribution; do not invent new weightings.
 
+**Chapter boundaries and editorial controls**
+
+- Chapter 07 owns the Fatimid/Ayyubid periods and the transition to Mamluk power; this chapter owns the detailed Mamluk institution and Mamluk state.
+- Chapter 09 owns the Great Seljuks, Khwarazmshahs, Ghurids, Qara Khitai and the wider Turkic contribution. Mongol successor polities are included here only to explain Mamluk defence and the Islamisation of Mongol ruling houses.
+- Recruitment is described as coercive enslavement; training and legal manumission do not erase its human cost.
+- ʿAyn Jālūt is a major regional turning point, not the end of the Mongol Empire or Mamluk–Ilkhanid conflict.
+- Latin/Crusader military centres are distinguished from the full civilian populations of their cities; conquest and its human consequences are treated explicitly.
+
 **Visual resources**
 
 - Visual 1: **Mamluk system diagram** — an original, non-depictive educational visual. It should communicate the chapter's core content (The mamluk system; Islamdom's defenders; Mamluk Cairo) in an accessible diagrammatic form, with Urdu labels and descriptive alt-text.
@@ -825,7 +833,9 @@ Why it belongs here: the chapter carries its part's purpose — al-andalus, nort
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: learner manuscript, answer key, preliminary source register, README, pending-work checklist and two SVGs committed; source collation — pending (all entries UNVERIFIED); scholarly review — pending; educational review — pending; editorial and Urdu/Arabic review — pending; visual rendering/accessibility — pending; publication — not started.
+
+**Committed package:** [Learner manuscript](books/VOLUME-02/chapters/CHAPTER-08-THE-MAMLUK-WORLD.md) · [Answer key](books/VOLUME-02/answer-keys/CHAPTER-08-ANSWER-KEY.md) · [Source register](books/VOLUME-02/source-registers/CHAPTER-08-SOURCE-REGISTER.md) · [README](books/VOLUME-02/chapters/CHAPTER-08-README.md) · [Pending work](books/VOLUME-02/pending-work/CHAPTER-08-PENDING-WORK.md) · [Mamluk system diagram](books/VOLUME-02/visuals/CHAPTER-08-MAMLUK-SYSTEM-DIAGRAM.svg) · [Ayn Jalut map](books/VOLUME-02/visuals/CHAPTER-08-AYN-JALUT-MAP.svg).
 
 ---
 
