@@ -10,7 +10,7 @@ This is the E01 course and manuscript workspace. Initial Urdu-first working pack
 - Volume specifications and chapter outlines:
 
 - [Volume I — The Prophetic Community](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 01–07 initial packages) · [Volume I chapter index](books/VOLUME-01/chapters/README.md)
-- [Volume II — The Rashidun Caliphate and Early Institutions](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (7 chapter outlines)
+- [Volume II — The Rashidun Caliphate and Early Institutions](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapter 08 working package; Chapters 09–14 outline-only) · [Volume II chapter index](books/VOLUME-02/chapters/README.md)
 
 ## Quick facts
 
