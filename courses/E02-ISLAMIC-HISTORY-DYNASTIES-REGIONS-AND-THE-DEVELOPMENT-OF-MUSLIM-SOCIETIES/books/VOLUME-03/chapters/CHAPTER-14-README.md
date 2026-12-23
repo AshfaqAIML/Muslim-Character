@@ -48,6 +48,10 @@ The Urdu-first manuscript develops:
 - [Historian's evidence and judgment framework — SVG](../visuals/CHAPTER-14-HISTORIAN-METHOD.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-14-OUTLINE.md)
 
+## Handover to Chapter 15
+
+Chapter 15 — *The Transformation of Muslim Empires in the Modern Era* — is the final E02 chapter. Its expanded Urdu-first seven-file working package is committed. E02's initial seven-file drafting pass is complete at 15/15 packages, 30 SVGs and 0 approved manuscripts. Source collation, specialist review and publication gates remain open.
+
 ## Relationship to adjacent chapters and courses
 
 - **E02 Chapter 10 — The Ottoman State and Its Institutions** owns the detailed Ottoman state and institutional overview. Chapter 14 uses Ottoman examples only where they illuminate a historiographical method; it does not repeat the institutional survey.
