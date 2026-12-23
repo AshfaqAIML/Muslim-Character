@@ -1,0 +1,29 @@
+# Volume I — The Prophetic Community
+# جلد اوّل — نبوی معاشرہ
+
+**Course:** E01 — Islamic History: The Prophetic Era and the Rashidun Caliphate  
+**Textbook:** *The Making of the Muslim Ummah: From Revelation to the Rashidun Era*  
+**Volume:** I of II · **Planned chapters:** 7  
+**Status:** Initial drafting underway · proposed volume allocation D-03 remains open.
+
+## Chapter index
+
+| Chapter | Official title | Current package status |
+|---:|---|---|
+| 01 | [Arabia Before Islam](CHAPTER-01-ARABIA-BEFORE-ISLAM.md) | Initial Urdu-first seven-file working package committed; review pending |
+| 02 | [The Prophetic Mission and the First Muslims](../chapter-outlines/CHAPTER-02-OUTLINE.md) | Outline only |
+| 03 | [The Makkah Period](../chapter-outlines/CHAPTER-03-OUTLINE.md) | Outline only |
+| 04 | [The Hijrah and the Madinah Community](../chapter-outlines/CHAPTER-04-OUTLINE.md) | Outline only |
+| 05 | [The Constitution and Social Organisation of Madinah](../chapter-outlines/CHAPTER-05-OUTLINE.md) | Outline only |
+| 06 | [Major Events During the Prophetic Period](../chapter-outlines/CHAPTER-06-OUTLINE.md) | Outline only |
+| 07 | [The Farewell Pilgrimage and Prophetic Legacy](../chapter-outlines/CHAPTER-07-OUTLINE.md) | Outline only |
+
+## Volume progress
+
+- Learner manuscripts: **1/7**
+- Instructor answer keys: **1/7**
+- Preliminary source registers: **1/7**
+- Original SVG working visuals: **2**
+- Approved manuscripts: **0/7**
+
+All scholarly, educational, language, safeguarding, accessibility, production and publication reviews remain open. D-03 volume allocation and D-04 parts grouping are not represented as approved. Chapter packages are working drafts until the repository's full publication gates are satisfied.
