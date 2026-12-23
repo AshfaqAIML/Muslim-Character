@@ -31,7 +31,7 @@ The two outline key questions and the annual zakat worksheet plus teaching-one-f
 - Local recipients are prioritised as a general Hanafi guidance, with exceptions for greater need and eligible relatives; this is not presented as an absolute ban on transfers.
 - Individual ownership is emphasised; a family's assets are not automatically one person's assets.
 - The annual worksheet uses fictional values and requires no learner or family to disclose actual wealth, jewellery, accounts or debts.
-- Chapters 06, 08 and 12 have their own boundaries: debt obligations; voluntary sadaqah/waqf; and modern banking/financial products respectively.
+- Chapter 06 owns debt and repayment; Chapter 08 owns voluntary sadaqah/waqf; Chapter 12 owns modern banking/financial products. **A08 Chapter 10 — Zakat and Financial Responsibility** owns the detailed practical Hanafi fiqh of nisab, haul, calculation, liabilities and recipient eligibility; D07 is the wider economic/social treatment.
 
 ## Source position
 
