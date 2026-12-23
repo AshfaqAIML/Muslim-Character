@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">Summary of historical interpretation debates</title>
+<desc id="desc">A comparison table showing questions raised by decline narratives, critical approaches, Eurocentric history and global history, with reminders to test claims against evidence and regional context.</desc>
+<rect width="1200" height="820" fill="#fbfaf7"/>
+<text x="600" y="58" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#172554">Historical interpretation: debates at a glance</text>
+<text x="600" y="96" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#475569">A comparison framework, not a verdict on any one empire</text>
+<rect x="70" y="145" width="1060" height="88" rx="14" fill="#e2e8f0"/>
+<text x="600" y="180" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#0f172a">First ask: what is said to have declined?</text>
+<text x="600" y="211" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#334155">Political control · fiscal capacity · urban life · learning · trade · social welfare</text>
+<g font-family="sans-serif">
+<rect x="70" y="275" width="500" height="190" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="320" y="315" text-anchor="middle" font-size="23" font-weight="bold" fill="#1e3a8a">Decline narrative</text>
+<text x="105" y="355" font-size="18" fill="#1e293b">• Searches for institutional weakness</text>
+<text x="105" y="390" font-size="18" fill="#1e293b">• May identify real crises and losses</text>
+<text x="105" y="425" font-size="18" fill="#1e293b">• Risk: one cause or one curve for all</text>
+<rect x="630" y="275" width="500" height="190" rx="16" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="880" y="315" text-anchor="middle" font-size="23" font-weight="bold" fill="#134e4a">Critical approaches</text>
+<text x="665" y="355" font-size="18" fill="#1e293b">• Ask: which region, period and domain?</text>
+<text x="665" y="390" font-size="18" fill="#1e293b">• Compare local and material evidence</text>
+<text x="665" y="425" font-size="18" fill="#1e293b">• Risk: denying genuine decline</text>
+<rect x="70" y="500" width="500" height="190" rx="16" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="320" y="540" text-anchor="middle" font-size="23" font-weight="bold" fill="#78350f">Eurocentric lens</text>
+<text x="105" y="580" font-size="18" fill="#1e293b">• Treats European experience as norm</text>
+<text x="105" y="615" font-size="18" fill="#1e293b">• Can hide other societies' agency</text>
+<text x="105" y="650" font-size="18" fill="#1e293b">• Risk: one-way progress story</text>
+<rect x="630" y="500" width="500" height="190" rx="16" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="880" y="540" text-anchor="middle" font-size="23" font-weight="bold" fill="#4c1d95">Global-history lens</text>
+<text x="665" y="580" font-size="18" fill="#1e293b">• Studies connections and local agency</text>
+<text x="665" y="615" font-size="18" fill="#1e293b">• Compares routes, people and ideas</text>
+<text x="665" y="650" font-size="18" fill="#1e293b">• Risk: losing local differences</text>
+</g>
+<text x="600" y="755" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#0f172a">نتیجہ: ہر تعبیر کو شواہد، پیمانے اور علاقائی سیاق سے جانچیں۔</text>
+</svg>
