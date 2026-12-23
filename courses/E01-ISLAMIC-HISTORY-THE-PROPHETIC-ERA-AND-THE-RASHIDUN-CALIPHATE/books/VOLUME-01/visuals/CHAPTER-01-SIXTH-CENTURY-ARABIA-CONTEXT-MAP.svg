@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Sixth-century Arabia: a schematic regional context map</title>
+  <desc id="desc">A non-scale relationship diagram showing the Eastern Roman and Sasanian imperial spheres north of Arabia, Ghassanid and Lakhmid frontier networks, the Arabian Peninsula including Hijaz and Yemen, and Aksum across the Red Sea. Arrows represent broad historical connections, not fixed borders or precise routes.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M1 1 L10 6 L1 11" fill="none" stroke="#5B6472" stroke-width="1.8"/>
+    </marker>
+    <style>
+      .heading{font:700 30px Arial,sans-serif;fill:#172238}
+      .sub{font:16px Arial,sans-serif;fill:#475569}
+      .label{font:700 21px Arial,sans-serif;fill:#172238}
+      .small{font:16px Arial,sans-serif;fill:#243247}
+      .tiny{font:14px Arial,sans-serif;fill:#334155}
+      .region{stroke:#334155;stroke-width:2}
+      .link{fill:none;stroke:#5B6472;stroke-width:3;stroke-dasharray:9 7;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="820" fill="#F8FAFC"/>
+  <text x="54" y="58" class="heading">Sixth-century Arabia — regional context</text>
+  <text x="54" y="88" class="sub">A schematic orientation diagram · not to scale · political ties changed over time</text>
+
+  <rect x="55" y="145" width="315" height="150" rx="22" fill="#DBEAFE" class="region"/>
+  <text x="82" y="185" class="label">Eastern Roman / Byzantine</text>
+  <text x="82" y="215" class="small">Imperial sphere</text>
+  <text x="82" y="247" class="tiny">Constantinople · Syria · eastern</text>
+  <text x="82" y="268" class="tiny">Mediterranean provinces</text>
+
+  <rect x="825" y="145" width="315" height="150" rx="22" fill="#FDE7C7" class="region"/>
+  <text x="852" y="185" class="label">Sasanian Iran</text>
+  <text x="852" y="215" class="small">Imperial sphere</text>
+  <text x="852" y="247" class="tiny">Mesopotamia · Iraq · Iranian</text>
+  <text x="852" y="268" class="tiny">plateau</text>
+
+  <rect x="120" y="345" width="255" height="110" rx="18" fill="#E0E7FF" class="region"/>
+  <text x="145" y="385" class="label">Ghassanid / Jafnid</text>
+  <text x="145" y="415" class="small">North-western frontier links</text>
+
+  <rect x="825" y="345" width="255" height="110" rx="18" fill="#FEF3C7" class="region"/>
+  <text x="850" y="385" class="label">Lakhmid / Nasrid</text>
+  <text x="850" y="415" class="small">Al-Hira · north-eastern links</text>
+
+  <path d="M370 220 C435 250 455 290 470 340" class="link"/>
+  <path d="M825 220 C765 250 745 290 730 340" class="link"/>
+  <path d="M375 400 C430 420 440 445 470 470" class="link"/>
+  <path d="M825 400 C770 420 760 445 730 470" class="link"/>
+
+  <path d="M420 470 L780 470 L835 555 L765 680 L455 680 L380 570 Z" fill="#E8EEDC" class="region"/>
+  <text x="540" y="535" class="label">Arabian Peninsula</text>
+  <text x="480" y="570" class="small">Hijaz · Makkah · Yathrib · Najd</text>
+  <text x="505" y="600" class="small">Local communities and varied societies</text>
+
+  <rect x="500" y="625" width="220" height="65" rx="14" fill="#D1FAE5" stroke="#334155" stroke-width="2"/>
+  <text x="535" y="652" class="label">Yemen / Himyar</text>
+  <text x="535" y="675" class="tiny">Southern Arabia</text>
+
+  <rect x="80" y="560" width="230" height="112" rx="18" fill="#FCE7F3" class="region"/>
+  <text x="110" y="600" class="label">Aksum / Habasha</text>
+  <text x="110" y="630" class="small">Across the Red Sea</text>
+  <text x="110" y="653" class="tiny">Regional intervention in Yemen</text>
+
+  <path d="M310 615 C375 625 420 635 500 650" class="link"/>
+  <text x="330" y="603" class="tiny">Red Sea connections</text>
+
+  <text x="55" y="735" class="small">Context only: arrows show broad connections/influence, not an exact campaign, border or caravan route.</text>
+  <text x="55" y="768" class="tiny">Source basis for future review: Fisher (ed.), Arabs and Empires before Islam; Lecker, “Pre-Islamic Arabia”; Marsham, “The Seventh-century ‘World Crisis’”; Tobi, “Ḥimyar, kingdom of”.</text>
+</svg>
