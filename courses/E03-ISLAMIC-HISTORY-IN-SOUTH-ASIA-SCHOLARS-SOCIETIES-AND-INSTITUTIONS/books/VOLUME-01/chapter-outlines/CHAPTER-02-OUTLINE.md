@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 2
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package committed; review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status:** An initial detailed Urdu-first learner manuscript, separate answer key, preliminary source register, chapter README, pending-work checklist and two original SVG visuals are committed. Historical source collation and all review gates remain open. All source-register entries are UNVERIFIED; no scholarly approval or publication release is implied.
 
 ## Chapter Purpose
 
@@ -74,8 +74,8 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 ## Visual Resources
 
-- Orders map
-- Khanqah diagram
+- [Merchant and pilgrimage corridors](../chapters/visuals/CHAPTER-02-MERCHANT-AND-PILGRIMAGE-CORRIDORS.svg)
+- [Khanqah and network model](../chapters/visuals/CHAPTER-02-KHANQAH-AND-NETWORK-MODEL.svg)
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
@@ -87,13 +87,17 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
-## Future Chapter Development
+## Production Package
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Learner manuscript: Committed — initial detailed Urdu-first draft
+- Separate answer key: Committed — initial draft
+- Preliminary source register: Committed — all entries UNVERIFIED
+- Chapter README and pending-work checklist: Committed
+- Two original SVG visuals: Committed — structural checks pending read-back
+- Historical source collation: Not started
 - Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Educational and Urdu editorial review: Not started
+- Accessibility/final RTL layout: Not started
 - Publication: Not started
 
 ## Editorial Notes
@@ -102,3 +106,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Package Links
+
+- [Learner manuscript](../chapters/CHAPTER-02-TRADE-TRAVEL-AND-RELIGIOUS-NETWORKS.md)
+- [Separate answer key](../chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Pending-work checklist](../chapters/pending-work/CHAPTER-02-PENDING-WORK.md)
+- [Chapter README](../chapters/CHAPTER-02-README.md)
+
+**Editorial note:** Volume I placement follows the current working outline. Course-level decision D-03 remains open; D-04 parts grouping remains provisional.
