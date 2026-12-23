@@ -9,9 +9,9 @@
 - **Volume:** III
 - **Chapter Number:** 14
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Expanded Urdu-first seven-file working package committed; review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Expanded Urdu-first seven-file working package committed.** The manuscript and package remain working drafts; nothing on this page or in the package has been reviewed or approved by qualified scholars. All source-register entries remain UNVERIFIED.
 
 ## Chapter Purpose
 
@@ -89,12 +89,13 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial expanded Urdu-first draft committed
+- Seven-file package: Committed to main; GitHub read-back completed
+- Source collation: Not started; all source leads UNVERIFIED
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
+- Publication: Not approved / not started
 
 ## Editorial Notes
 
@@ -102,3 +103,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Chapter 14 production record — 23 December 2026
+
+The expanded Urdu-first seven-file working package is committed under Volume III. The learner manuscript develops the three controlling themes: conflicts in context; historiographical debates over decline, Eurocentric and global-history lenses; and fair historical judgment. It includes the Crusades, Mongol and Ilkhanid history, Baghdad 1258, Mamluk resistance and intra-Muslim political conflicts, with source criticism, chronology, glossary, six activities and 30 review questions. All source-register entries remain UNVERIFIED. Specialist, Urdu/Arabic, educational, safeguarding, accessibility and publication reviews remain open. DOCX/PDF production and website/CMS integration have not been performed.
