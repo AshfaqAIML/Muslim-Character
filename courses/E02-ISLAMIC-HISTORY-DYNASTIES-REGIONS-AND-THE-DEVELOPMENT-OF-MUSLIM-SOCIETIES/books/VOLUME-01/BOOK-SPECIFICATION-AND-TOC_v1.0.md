@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Chapter 01 has an initial expanded seven-file Urdu-first working package; Chapters 02–03 remain outline-only.** Nothing on this page or in the package has been reviewed or approved by qualified scholars; all sources remain UNVERIFIED.
 
 ## Book Identity
 
@@ -72,3 +72,8 @@ This course plans 3 core volumes. The complete volume architecture is documented
 ## Volume Boundary Proposal
 
 The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+
+
+## Current production status — 23 December 2026
+
+Volume I has **1/3** initial chapter packages committed: Chapter 01 — *The Umayyad Period*. Chapters 02–03 remain outline-only. Across E02 this is **1/15** learner manuscripts, 1/15 instructor answer keys, 1/15 preliminary source registers and 2 SVG working visuals. All source entries are UNVERIFIED; 0 manuscripts are approved. DOCX/PDF, website integration, specialist review and publication gates remain outstanding. D-03 and D-04 remain subject to curriculum-owner decisions.
