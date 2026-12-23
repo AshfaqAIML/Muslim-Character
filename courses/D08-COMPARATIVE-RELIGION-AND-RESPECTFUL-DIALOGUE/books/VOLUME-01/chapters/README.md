@@ -4,7 +4,7 @@
 **Course:** D08 — Comparative Religion and Respectful Dialogue  
 **Volume:** I of 1 (proposed allocation; decision D-03 remains open)  
 **Planned chapters:** 14  
-**Status:** Chapters 01–10 have initial Urdu-first seven-file working packages; Chapters 12–14 remain outline-only. All review gates remain open.
+**Status:** Chapters 01–12 have initial Urdu-first seven-file working packages; Chapters 13–14 remain outline-only. All review gates remain open.
 
 | # | Chapter | Learner manuscript | Package status |
 |---:|---|---|---|
@@ -19,7 +19,7 @@
 | 09 | Prophets in the Qur'an and Earlier Revelations | [Manuscript](CHAPTER-09-PROPHETS-IN-QURAN-AND-EARLIER-REVELATIONS.md) | Initial seven-file package committed; review pending |
 | 10 | Religious Plurality and Islamic Theology | [Manuscript](CHAPTER-10-RELIGIOUS-PLURALITY-AND-ISLAMIC-THEOLOGY.md) | Initial seven-file package committed; review pending |
 | 11 | Religious Freedom and Human Dignity | [Manuscript](CHAPTER-11-RELIGIOUS-FREEDOM-AND-HUMAN-DIGNITY.md) | Initial seven-file package committed; review pending |
-| 12 | Dialogue, Debate and Respectful Disagreement | Outline only | Planned |
+| 12 | Dialogue, Debate and Respectful Disagreement | [Manuscript](CHAPTER-12-DIALOGUE-DEBATE-AND-RESPECTFUL-DISAGREEMENT.md) | Initial seven-file package committed; review pending |
 | 13 | Interfaith Cooperation and Shared Human Concerns | Outline only | Planned |
 | 14 | Responding to Misrepresentations of Islam | Outline only | Planned |
 
@@ -113,9 +113,9 @@
 
 ## Editorial and review status
 
-The first drafts are not scholarly-approved or publication-ready. Qur'anic references in the source registers remain research leads pending the selected printed Mushaf, translation and tafsir review. No Hadith quotation is used in Chapters 01–11. Academic source locators and book references require bibliographic and page-level collation. Comparative-religion specialist review, qualified Islamic scholarly review, educational review, Urdu copy-edit, safeguarding, accessibility and publication gates remain open.
+The first drafts are not scholarly-approved or publication-ready. Qur'anic references in the source registers remain research leads pending the selected printed Mushaf, translation and tafsir review. No Hadith quotation is used in Chapters 01–12. Academic source locators and book references require bibliographic and page-level collation. Comparative-religion specialist review, qualified Islamic scholarly review, educational review, Urdu copy-edit, safeguarding, accessibility and publication gates remain open.
 
-**Next chapter in sequence:** Chapter 12 — *Dialogue, Debate and Respectful Disagreement*.
+**Next chapter in sequence:** Chapter 13 — *Interfaith Cooperation and Shared Human Concerns*.
 
 
 ## Chapter 09 package
