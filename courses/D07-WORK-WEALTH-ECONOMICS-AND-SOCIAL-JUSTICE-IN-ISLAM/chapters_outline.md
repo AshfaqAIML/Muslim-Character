@@ -56,7 +56,7 @@
 | Prerequisites | A03 and B01 |
 | Primary discipline | Islamic commercial ethics and social responsibility |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Chapters 01–04 initial Urdu-first seven-file packages committed; Chapters 05–14 outline-only; review pending |
+| Current production state | Chapters 01–05 initial Urdu-first seven-file packages committed; Chapters 06–14 outline-only; review pending |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -483,7 +483,7 @@ Why it belongs here: the chapter carries its part's purpose — establish the di
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Wealth and Finance (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 15–25; adult edition.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first seven-file working package committed 23 December 2026; review pending.
 
 **Educational purpose**
 
@@ -551,9 +551,9 @@ Why it belongs here: the chapter carries its part's purpose — zakat, sadaqah, 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals committed: Riba Categories Card and Modern Finance Reality-check (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial Urdu-first manuscript, separate instructor key, preliminary source register, two SVGs, README and pending-work checklist committed; printed-source verification and all qualified human review/publication gates remain open.
 
 ---
 
