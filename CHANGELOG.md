@@ -1260,3 +1260,13 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 
 
 - Editorial source terminology correction for E01 Chapter 03: the learner manuscript now uses the usual early-source clan wording **Banū Hāshim and Banū al-Muṭṭalib**. The preliminary register records the variant wording in Riaz (2024) and leaves the exact Arabic-edition check open.
+
+
+## E01 — Chapter 04 initial working package — 23 December 2026
+
+- Added **The Hijrah and the Madinah Community — ہجرتِ مدینہ اور نئی اسلامی جماعت کی تشکیل** as an initial Urdu-first seven-file working package in Volume I: learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals.
+- The chapter covers Aqabah/Hijrah transition (cross-reference A07), Quba and Madinah arrival, the Prophet's Mosque as a community centre, Sahifah/Kitab themes, the Qaynuqa' market, general trade ethics, Muhajirun-Ansar economic cooperation and state-building lessons.
+- Preserved source distinctions: Bukhari 3905's earlier Abyssinia episode vs. later Madinah Hijrah; Bukhari 3932's stay among Banu Amr ibn Awf and mosque construction; Bukhari 3780's brotherhood/Qaynuqa' market narrative vs. any unsupported market-founding claim. The Sahifah is presented as a transmitted text with open questions on unity, stages, wording and signatory identity. No verbatim clause or market charter is reproduced.
+- Updated the Chapter 04 outline, consolidated E01 outline, Volume I chapter index and book specification, E01 README and course architecture, central course directory, progress dashboard, architecture tracker, pending-work ledger and changelog.
+- All Hadith/Qur'an, Seerah, Sahifah philology, social/economic history, specialist, educational, Urdu/Arabic, safeguarding, accessibility, production and publication review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
+- E01 progress: 4/14 learner manuscripts, 4/14 instructor keys, 4/14 preliminary source registers, 8 SVG working visuals, 0 approved manuscripts. Next: Chapter 05 — *The Constitution and Social Organisation of Madinah*.
