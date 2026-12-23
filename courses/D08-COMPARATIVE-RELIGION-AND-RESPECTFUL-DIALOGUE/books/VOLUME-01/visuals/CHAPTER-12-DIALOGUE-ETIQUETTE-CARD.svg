@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Dialogue Etiquette Card — مکالمے کے آداب</title>
+  <desc id="desc">A non-depictive five-step Urdu-first diagram: listen, summarise, confirm, state the difference honestly, and close respectfully. A footer distinguishes understanding from agreement.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5f2e9"/><stop offset="1" stop-color="#e8eff0"/></linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#123b44"/><stop offset="1" stop-color="#265d62"/></linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#123b44" flood-opacity=".10"/></filter>
+  </defs>
+  <rect width="1200" height="900" rx="34" fill="url(#bg)"/>
+  <rect x="36" y="36" width="1128" height="180" rx="28" fill="url(#head)"/>
+  <text x="1088" y="104" text-anchor="end" fill="#fff" font-size="38" font-weight="700" font-family="Noto Naskh Arabic, serif" direction="rtl">مکالمے کے پانچ بنیادی آداب</text>
+  <text x="1088" y="158" text-anchor="end" fill="#dce9e5" font-size="24" font-family="Arial, sans-serif">A practical guide to respectful disagreement</text>
+  <g filter="url(#shadow)">
+    <rect x="70" y="278" width="500" height="190" rx="24" fill="#fff" stroke="#c7d6d2" stroke-width="2"/>
+    <rect x="630" y="278" width="500" height="190" rx="24" fill="#fff" stroke="#c7d6d2" stroke-width="2"/>
+    <rect x="70" y="500" width="500" height="190" rx="24" fill="#fff" stroke="#c7d6d2" stroke-width="2"/>
+    <rect x="630" y="500" width="500" height="190" rx="24" fill="#fff" stroke="#c7d6d2" stroke-width="2"/>
+    <rect x="350" y="720" width="500" height="125" rx="24" fill="#fff" stroke="#c7d6d2" stroke-width="2"/>
+  </g>
+  <g fill="#1f5960" font-family="Arial, sans-serif" font-size="20" font-weight="700">
+    <circle cx="115" cy="324" r="24" fill="#1f5960"/><text x="115" y="331" text-anchor="middle" fill="#fff">1</text>
+    <circle cx="675" cy="324" r="24" fill="#1f5960"/><text x="675" y="331" text-anchor="middle" fill="#fff">2</text>
+    <circle cx="115" cy="546" r="24" fill="#1f5960"/><text x="115" y="553" text-anchor="middle" fill="#fff">3</text>
+    <circle cx="675" cy="546" r="24" fill="#1f5960"/><text x="675" y="553" text-anchor="middle" fill="#fff">4</text>
+    <circle cx="395" cy="758" r="24" fill="#1f5960"/><text x="395" y="765" text-anchor="middle" fill="#fff">5</text>
+  </g>
+  <g fill="#173c43" font-family="Noto Naskh Arabic, serif" text-anchor="end" direction="rtl">
+    <text x="520" y="350" font-size="32" font-weight="700">پہلے پوری بات سنیں</text>
+    <text x="520" y="397" font-size="22" fill="#51666a">بات مکمل ہونے دیں؛ فوری جواب نہ دیں۔</text>
+    <text x="1080" y="350" font-size="32" font-weight="700">منصفانہ خلاصہ کریں</text>
+    <text x="1080" y="397" font-size="22" fill="#51666a">اپنے الفاظ میں اصل موقف بیان کریں۔</text>
+    <text x="520" y="572" font-size="32" font-weight="700">درست ہونے کی تصدیق لیں</text>
+    <text x="520" y="619" font-size="22" fill="#51666a">پوچھیں: کیا میں نے آپ کو درست سمجھا؟</text>
+    <text x="1080" y="572" font-size="32" font-weight="700">اختلاف صاف بیان کریں</text>
+    <text x="1080" y="619" font-size="22" fill="#51666a">دلیل دیں؛ تحقیر یا بگاڑ نہ کریں۔</text>
+    <text x="800" y="774" font-size="30" font-weight="700">عزت کے ساتھ اختتام کریں</text>
+    <text x="800" y="813" font-size="20" fill="#51666a">اتفاق لازم نہیں؛ احترام لازم ہے۔</text>
+  </g>
+  <path d="M570 373 H615 M600 363 L615 373 L600 383 M880 468 V490 M870 480 L880 490 L890 480 M630 595 H585 M600 585 L585 595 L600 605 M350 690 V710 M340 700 L350 710 L360 700" fill="none" stroke="#6d9290" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="600" y="875" text-anchor="middle" fill="#35575b" font-size="18" font-family="Arial, sans-serif">سمجھنا، متفق ہونا نہیں — Understanding does not require agreement</text>
+</svg>
