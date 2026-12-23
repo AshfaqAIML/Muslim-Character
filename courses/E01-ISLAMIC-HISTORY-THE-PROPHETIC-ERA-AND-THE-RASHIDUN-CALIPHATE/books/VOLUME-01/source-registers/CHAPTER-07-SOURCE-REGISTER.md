@@ -88,7 +88,7 @@ No entry below is currently above **UNVERIFIED**.
 | Monday of death and age 63 | H07-07, H07-08, C07-02, C07-08 |
 | Abu Bakr's public address and Qur'an 3:144 | Q07-02, H07-09 |
 | Saqifah, consultation and bay'ah | H07-10, C07-03, C07-04, M07-01 |
-| Sunni account of Abu Bakr's caliphate and alternative Muslim readings | H07-04, H07-05, H07-10, C07-06, M07-01 |
+| Sunni account of Abu Bakr's caliphate and alternative Muslim readings | H07-04, H07-05, H07-10, C07-06, C07-09, C07-10, M07-01, M07-06 |
 | Transmission and development of the Prophetic legacy | Q07-01, Q07-03, Q07-04, C07-01, C07-06, M07-03, M07-04 |
 
 ## F. Mandatory source-critical distinctions
