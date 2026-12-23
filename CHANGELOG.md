@@ -1,3 +1,15 @@
+## 23 December 2026 — D08 Chapter 02 initial Urdu-first package
+
+- Added the Urdu-first learner manuscript **Approaching Other Faiths Responsibly (دوسرے مذاہب کے ساتھ ذمہ دارانہ رویہ)**, following the controlling Chapter 02 outline and its three required topic areas.
+- Added a separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG visuals: **Ethics of Approach** and **Three Mistakes to Avoid**.
+- The chapter explains the relationship among respect for persons, honest theological disagreement and source-based representation. It covers Qur'an 6:108, 16:125, 5:8, 29:46 and 60:8 as research leads, and differentiates insult from reasoned critique, social cooperation from doctrinal blending, and fair argument from straw-manning.
+- No Arabic Qur'anic wording, verbatim Urdu translation or Hadith text is reproduced. The source register records online Al-Qurtubi, Qur'anic text/translation, Harvard Divinity School religious-literacy material and comparative theology leads as preliminary. Printed Mushaf/translation/tafsir checks, academic print editions and specialist review remain open.
+- Updated the Chapter 02 outline status, Volume I chapter index, D08 README and course architecture, Volume I specification, consolidated outline, central courses directory, master architecture, architecture tracker, course-status dashboard, central pending-work ledger and changelog.
+- D08 first-draft progress: **2/14 learner manuscripts, 2/14 instructor keys, 2/14 preliminary source registers and 4 original SVG working visuals**. Approved manuscripts: **0/14**. Chapters 03–14 remain outline-only.
+- D-03 (one-volume allocation) and D-04 (three-part grouping) remain curriculum-owner decisions. Qualified South Asian Ahl-e-Sunnat and comparative-religion specialist review, Qur'anic printed-edition/tafsir verification, education, Urdu editorial, safeguarding, SVG rendering/RTL/accessibility, platform integration and publication gates remain OPEN. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D08 Chapter 01 initial Urdu-first package
 
 - Began D08 — *Comparative Religion and Respectful Dialogue* — in its canonical course workspace. The course already contained its 14 chapter outlines; no learner manuscript existed before this package.
