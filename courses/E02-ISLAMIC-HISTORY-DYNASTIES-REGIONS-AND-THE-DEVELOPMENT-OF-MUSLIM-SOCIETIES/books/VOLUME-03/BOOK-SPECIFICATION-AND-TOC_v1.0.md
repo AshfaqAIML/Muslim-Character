@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 10–13 have expanded seven-file Urdu-first working packages; Chapters 14–15 remain outline-only.** No manuscript has been approved by qualified scholars; all source leads remain UNVERIFIED.
+**Status: Initial drafting underway — Chapters 10–14 have expanded seven-file Urdu-first working packages; Chapter 15 remains outline-only.** No manuscript has been approved by qualified scholars; all source leads remain UNVERIFIED.
 
 ## Book Identity
 
@@ -79,4 +79,4 @@ The chapter-to-volume allocation above is a **new editorial proposal** (decision
 
 ## Current production status — 23 December 2026
 
-Volume III has **4/6** initial seven-file working packages committed: Chapter 10 — *The Ottoman State and Its Institutions*, Chapter 11 — *The Safavid and Mughal Periods*, Chapter 12 — *Trade, Travel and Knowledge Networks* and Chapter 13 — *Education and Religious Scholarship*. Chapters 14–15 remain outline-only. Across E02 this is **13/15** learner manuscripts, **13/15** instructor answer keys, **13/15** preliminary source registers and **26** original SVG working visuals. All Chapter 01–13 source leads remain UNVERIFIED; **0/15** manuscripts are approved. DOCX/PDF production, website integration, specialist review and publication gates remain outstanding. The next chapter is Chapter 14 — *Political Change, Conflict and Historical Interpretation*. D-03 chapter-to-volume allocation and D-04 parts grouping remain curriculum-owner decisions.
+Volume III has **5/6** initial seven-file working packages committed: Chapters 10–14. Chapter 15 remains outline-only. Across E02 this is **14/15** learner manuscripts, **14/15** instructor answer keys, **14/15** preliminary source registers and **28** original SVG working visuals. All Chapter 01–14 source leads remain UNVERIFIED; **0/15** manuscripts are approved. DOCX/PDF production, website integration, specialist review and publication gates remain outstanding. The next chapter is Chapter 15 — *The Transformation of Muslim Empires in the Modern Era*. D-03 chapter-to-volume allocation and D-04 parts grouping remain curriculum-owner decisions.
