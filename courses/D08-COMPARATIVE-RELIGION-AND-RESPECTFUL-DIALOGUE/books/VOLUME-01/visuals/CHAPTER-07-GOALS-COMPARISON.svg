@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1120" viewBox="0 0 1500 1120" role="img" aria-labelledby="title desc">
+  <title id="title">Buddhist Goal and Islamic Akhirah: Comparison — D08 Chapter 07</title>
+  <desc id="desc">A non-depictive Urdu-first comparison of Buddhist nirvana and the Islamic akhirah across the human condition, self, ethical action, death and ultimate goal. It emphasises that the terms are not equivalents and that Buddhist schools have differing interpretations.</desc>
+  <defs><style>
+    .bg{fill:#f6f5ef}.head{font:700 40px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#303c47}
+    .sub{font:21px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#596777}
+    .hcell{fill:#e8eaf0}.c1{fill:#fff}.c2{fill:#f0eee7}
+    .line{stroke:#d3d8df;stroke-width:2}
+    .label{font:700 24px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#303c48}
+    .body{font:20px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#37414c}
+    .small{font:17px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#5d6873}
+    .warning{fill:#f1eade;stroke:#ddd0b8;stroke-width:2}
+  </style></defs>
+  <rect class="bg" width="1500" height="1120"/>
+  <text class="head" x="1435" y="72" text-anchor="end" direction="rtl">بدھ مت کا نروان اور اسلام کی آخرت: ایک تقابل</text>
+  <text class="sub" x="1435" y="114" text-anchor="end" direction="rtl">مماثلت تلاش کرتے ہوئے بنیادی اعتقادی فرق کو محفوظ رکھیں</text>
+
+  <rect class="hcell" x="60" y="155" width="1380" height="90" rx="14"/>
+  <text class="label" x="1385" y="208" text-anchor="end" direction="rtl">موضوع</text>
+  <text class="label" x="920" y="208" text-anchor="middle" direction="rtl">بدھ مت: عمومی فریم</text>
+  <text class="label" x="390" y="208" text-anchor="middle" direction="rtl">اسلامی عقیدہ</text>
+
+  <g>
+    <rect class="c1" x="60" y="260" width="1380" height="140" rx="14" stroke="#d3d8df" stroke-width="2"/>
+    <text class="label" x="1385" y="308" text-anchor="end" direction="rtl">بنیادی انسانی مسئلہ</text>
+    <text class="body" x="920" y="318" text-anchor="middle" direction="rtl">دکھ، عدم اطمینان، خواہش، نفرت اور جہالت</text>
+    <text class="body" x="390" y="318" text-anchor="middle" direction="rtl">بندگی، آزمائش، گناہ، ہدایت اور جواب دہی</text>
+    <text class="small" x="750" y="370" text-anchor="middle" direction="rtl">دونوں انسانی اخلاقی زندگی اور ذمہ داری پر گفتگو کرتے ہیں، مگر تشخیص مختلف ہے۔</text>
+  </g>
+  <g>
+    <rect class="c2" x="60" y="420" width="1380" height="140" rx="14" stroke="#d3d8df" stroke-width="2"/>
+    <text class="label" x="1385" y="468" text-anchor="end" direction="rtl">خودی / نفس</text>
+    <text class="body" x="920" y="478" text-anchor="middle" direction="rtl">انَاتا: مستقل، خودمختار نفس/ذات کی نفی</text>
+    <text class="body" x="390" y="478" text-anchor="middle" direction="rtl">مخلوق انسان؛ روح/نفس اور اخلاقی ذمہ داری</text>
+    <text class="small" x="750" y="530" text-anchor="middle" direction="rtl">انَاتا کو “انسان موجود ہی نہیں” کہنا درست نہیں؛ اسلامی تصور بھی الگ ہے۔</text>
+  </g>
+  <g>
+    <rect class="c1" x="60" y="580" width="1380" height="140" rx="14" stroke="#d3d8df" stroke-width="2"/>
+    <text class="label" x="1385" y="628" text-anchor="end" direction="rtl">عمل اور اخلاق</text>
+    <text class="body" x="920" y="638" text-anchor="middle" direction="rtl">ارادہ، کرم، اخلاقی ضبط اور ذہنی تربیت</text>
+    <text class="body" x="390" y="638" text-anchor="middle" direction="rtl">نیت، عمل، احکامِ الٰہی اور حساب</text>
+    <text class="small" x="750" y="690" text-anchor="middle" direction="rtl">بعض اخلاقی موضوعات میں گفتگو ممکن؛ مذہبی بنیادیں ایک جیسی نہیں۔</text>
+  </g>
+  <g>
+    <rect class="c2" x="60" y="740" width="1380" height="140" rx="14" stroke="#d3d8df" stroke-width="2"/>
+    <text class="label" x="1385" y="788" text-anchor="end" direction="rtl">موت کے بعد</text>
+    <text class="body" x="920" y="798" text-anchor="middle" direction="rtl">سنسار: دوبارہ جنم کا چکر؛ مکاتب میں تعبیرات مختلف</text>
+    <text class="body" x="390" y="798" text-anchor="middle" direction="rtl">موت، برزخ، قیامت اور دوبارہ اٹھایا جانا</text>
+    <text class="small" x="750" y="850" text-anchor="middle" direction="rtl">دوبارہ جنم اور قیامت دو مختلف تصورات ہیں۔</text>
+  </g>
+  <g>
+    <rect class="c1" x="60" y="900" width="1380" height="140" rx="14" stroke="#d3d8df" stroke-width="2"/>
+    <text class="label" x="1385" y="948" text-anchor="end" direction="rtl">آخری مقصد</text>
+    <text class="body" x="920" y="958" text-anchor="middle" direction="rtl">نروان/بیداری: لالچ، نفرت، جہالت اور دکھ کے اسباب کا خاتمہ</text>
+    <text class="body" x="390" y="958" text-anchor="middle" direction="rtl">اللہ کی رضا، مغفرت، حساب اور جنت/جہنم</text>
+    <text class="small" x="750" y="1010" text-anchor="middle" direction="rtl">نروان کو جنت یا اللہ تعالیٰ کی رضا کے برابر قرار نہ دیں۔</text>
+  </g>
+  <rect class="warning" x="60" y="1060" width="1380" height="48" rx="14"/>
+  <text class="small" x="750" y="1092" text-anchor="middle" direction="rtl">یہ عمومی تقابل ہے؛ بدھ مت کے مکاتب اور اسلامی علم الکلام میں مزید تفصیلات و اختلافات موجود ہیں۔</text>
+</svg>
