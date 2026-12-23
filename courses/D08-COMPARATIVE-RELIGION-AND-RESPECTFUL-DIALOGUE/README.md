@@ -18,7 +18,11 @@ This is the D08 course architecture workspace. **Chapter 01 has an initial Urdu-
 - Target age: 16–25 · Prerequisites: A02, D01 and D04
 - Status: **Initial drafting — Chapter 01/14 package committed; review pending**
 
-## Current production status\n\nChapter 01 — [What Is the Study of Religion?](books/VOLUME-01/chapters/CHAPTER-01-WHAT-IS-THE-STUDY-OF-RELIGION.md) has an initial seven-file working package: learner manuscript, instructor answer key, preliminary source register, two SVG visuals, chapter README and pending-work checklist. The source register is preliminary; no source has been marked VERIFIED. The proposed one-volume allocation (D-03) and proposed three-part grouping (D-04) remain subject to curriculum-owner approval.\n\n## How to write a chapter here
+## Current production status
+
+Chapter 01 — [What Is the Study of Religion?](books/VOLUME-01/chapters/CHAPTER-01-WHAT-IS-THE-STUDY-OF-RELIGION.md) has an initial seven-file working package: learner manuscript, instructor answer key, preliminary source register, two SVG visuals, chapter README and pending-work checklist. The source register is preliminary; no source has been marked VERIFIED. The proposed one-volume allocation (D-03) and proposed three-part grouping (D-04) remain subject to curriculum-owner approval.
+
+## How to write a chapter here
 
 1. Read the course architecture for boundaries and the overlap register.
 2. Open the chapter's outline file for purpose, objectives, topics and sources.
