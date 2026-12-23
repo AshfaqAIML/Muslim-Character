@@ -99,6 +99,7 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 ## Editorial Notes
 
 - Islamic economics and finance (specialist scholarly review required)
+- Working editorial boundaries: Chapter 07 owns obligatory zakat and its recipients; this chapter treats voluntary sadaqah and waqf. Chapter 09 owns inheritance and wasiyyah; do not frame waqf as a way to disregard debts or heirs. Chapter 06 owns debt and repayment; do not encourage borrowing to donate or neglecting dependents.
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
