@@ -1,5 +1,5 @@
 # Chapter 02 — Instructor Answer Key
-## Approaching Other Faiths Responsibly. — دوسرے مذاہب کے ساتھ ذمہ دارانہ رویہ
+## Approaching Other Faiths Responsibly — دوسرے مذاہب کے ساتھ ذمہ دارانہ رویہ
 
 **Course:** D08 — Comparative Religion and Respectful Dialogue  
 **Book:** *Understanding Religious Diversity: Islam, Other Faiths and Responsible Dialogue*  
