@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Expansion, navy and fitnah source map</title>
+  <desc id="desc">A non-depictive source map grouping Uthman-era topics into expansion, maritime activity and internal political crisis. It does not map battle movements or assign collective blame; each regional report requires separate source checking.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.head{font:700 30px sans-serif;fill:#202b35}.sub{font:16px sans-serif;fill:#526170}
+      .card{fill:#fff;stroke:#9aaab1;stroke-width:2}.title{font:700 21px sans-serif;fill:#234653}
+      .body{font:15px sans-serif;fill:#3d4c57}.foot{font:14px sans-serif;fill:#65737c}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="22"/>
+  <text class="head" x="60" y="62">توسیع، بحری قوت اور فتنۂ اولیٰ</text>
+  <text class="sub" x="60" y="94">Three connected but distinct research areas · sources and claims must be evaluated separately</text>
+
+  <rect class="card" x="60" y="150" width="330" height="330" rx="18"/>
+  <text class="title" x="88" y="195">علاقائی توسیع</text>
+  <text class="body" x="88" y="240">افریقیہ</text>
+  <text class="body" x="88" y="270">آرمینیا اور آذربائیجان</text>
+  <text class="body" x="88" y="300">سرحدی معاہدات اور مقامی نظم</text>
+  <text class="foot" x="88" y="445">Al-Tabari · al-Baladhuri</text>
+
+  <rect class="card" x="435" y="150" width="330" height="330" rx="18"/>
+  <text class="title" x="463" y="195">بحری سرگرمیاں</text>
+  <text class="body" x="463" y="240">قبرص کی مہمات</text>
+  <text class="body" x="463" y="270">شامی اور مصری بحری تعاون</text>
+  <text class="body" x="463" y="300">ذات الصواری</text>
+  <text class="foot" x="463" y="445">Dates and treaty terms vary</text>
+
+  <rect class="card" x="810" y="150" width="330" height="330" rx="18"/>
+  <text class="title" x="838" y="195">صوبائی کشیدگی</text>
+  <text class="body" x="838" y="240">گورنروں اور انتظام پر شکایات</text>
+  <text class="body" x="838" y="270">مالی و سیاسی مطالبات</text>
+  <text class="body" x="838" y="300">مدینہ میں محاصرہ اور شہادت</text>
+  <text class="foot" x="838" y="445">Reports differ; no collective blame</text>
+
+  <rect x="85" y="545" width="1030" height="135" rx="16" fill="#eef1f1" stroke="#aab5b9" stroke-width="1.5"/>
+  <text class="title" x="115" y="585">ماخذی اصول</text>
+  <text class="body" x="115" y="620">شکایت، روایت، مؤرخ کا تجزیہ اور مسلکی تعبیر الگ رکھیں۔ ایک خط، ایک گورنر یا ایک گروہ کو</text>
+  <text class="body" x="115" y="648">تمام بحران کا واحد سبب قرار نہ دیں؛ ہر دعوے کو اس کے اپنے ماخذ سے جانچیں۔</text>
+</svg>
