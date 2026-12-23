@@ -89,8 +89,8 @@ Modern research leads include Neguin Yavari on Nizam al-Mulk; George Makdisi on 
 ## Production and verification status
 
 - Seven separate package files: committed individually to `main`.
-- GitHub read-back: pending final verification of all seven files after the final package write.
-- SVG XML and accessible naming: structural validation to be completed after read-back; browser, print and assistive-technology review remain separate gates.
+- GitHub read-back: all seven package files fetched from `main` and verified.
+- SVG XML/tag structure, title, description and accessible-name references: structural checks passed for both visuals; browser rendering, print inspection and assistive-technology review remain separate gates.
 - Urdu language, Arabic transliteration and right-to-left review: pending.
 - Ottoman, Seljuk, Mughal, South Asian madrasa, Islamic legal-history, waqf and manuscript/ijazah specialist review: pending.
 - Educational, safeguarding and accessibility review: pending.
