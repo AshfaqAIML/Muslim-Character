@@ -1,3 +1,25 @@
+## D08 — Chapter 05 pending verification and review — 23 December 2026
+
+- [ ] Assign a Christian theology specialist to review the Trinity, Incarnation, Christology, creeds and sacramental descriptions.
+- [ ] Obtain Catholic, Eastern Orthodox, Oriental Orthodox and representative Protestant community review; do not rely on only one denominational source.
+- [ ] Verify the historical accounts of Nicaea 325, Constantinople 381, Ephesus 431 and Chalcedon 451 against full academic sources.
+- [ ] Verify the history of East–West separation and the Filioque dispute; do not present 1054 as a one-day division.
+- [ ] Verify the Reformation chronology and its varied national and denominational settings.
+- [ ] Cross-check Protestant, Catholic, Greek Orthodox and other Orthodox Old Testament canons and counting conventions.
+- [ ] Review baptism, Eucharist/Communion, Catholic seven sacraments and Orthodox mysteries with church-specific sources.
+- [ ] Check all Chapter 05 Qur'anic locators against the selected printed Mushaf, Urdu translation and approved tafsir.
+- [ ] Review 3:42–55, 4:157–172, 5:72–75, 5:110–120 and 19:16–36 with a qualified South Asian Ahl-e-Sunnat/Hanafi scholar.
+- [ ] Review the distinction between Qur'anic passages 4:171, 5:73 and 5:116; ensure that 5:116 is not described as a literal definition of the Nicene Trinity.
+- [ ] Review the crucifixion/raising section; do not add speculative substitute narratives or names as established fact.
+- [ ] Complete comparative-religion, educational, Urdu copy-editing, safeguarding, SVG browser/RTL/print and screen-reader reviews.
+- [ ] Integrate the package into the website/CMS and run the actual project tests; record evidence.
+- [ ] Obtain curriculum-owner decisions D-03 and D-04.
+- [ ] No source may be marked VERIFIED and no manuscript may be marked approved without documented human reviewer evidence.
+
+**Current D08 status:** Chapters 01–05 have initial seven-file working packages; 5/14 learner manuscripts, 5/14 instructor keys, 5/14 preliminary source registers, 10 SVG working assets and 0 approved manuscripts. Chapter 06 is next. No DOCX/PDF was generated.
+
+---
+
 ## D08 — Chapter 04 pending verification and review — 23 December 2026
 
 - [ ] Assign a Jewish-studies specialist and Jewish community reviewers from more than one stream where available.
