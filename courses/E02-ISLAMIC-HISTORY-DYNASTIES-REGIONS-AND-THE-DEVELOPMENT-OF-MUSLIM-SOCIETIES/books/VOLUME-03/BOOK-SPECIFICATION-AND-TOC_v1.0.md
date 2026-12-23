@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial drafting underway — Chapters 10–14 have expanded seven-file Urdu-first working packages; Chapter 15 remains outline-only.** No manuscript has been approved by qualified scholars; all source leads remain UNVERIFIED.
+**Status: Initial seven-file drafting pass complete — Chapters 10–15 have expanded Urdu-first working packages.** No manuscript has been approved by qualified scholars; all source leads remain UNVERIFIED.
 
 ## Book Identity
 
@@ -79,4 +79,4 @@ The chapter-to-volume allocation above is a **new editorial proposal** (decision
 
 ## Current production status — 23 December 2026
 
-Volume III has **5/6** initial seven-file working packages committed: Chapters 10–14. Chapter 15 remains outline-only. Across E02 this is **14/15** learner manuscripts, **14/15** instructor answer keys, **14/15** preliminary source registers and **28** original SVG working visuals. All Chapter 01–14 source leads remain UNVERIFIED; **0/15** manuscripts are approved. DOCX/PDF production, website integration, specialist review and publication gates remain outstanding. The next chapter is Chapter 15 — *The Transformation of Muslim Empires in the Modern Era*. D-03 chapter-to-volume allocation and D-04 parts grouping remain curriculum-owner decisions.
+Volume III has **6/6** initial seven-file working packages committed: Chapters 10–15. Across E02 this is **15/15** learner manuscripts, **15/15** instructor answer keys, **15/15** preliminary source registers and **30** original SVG working visuals. All Chapter 01–15 source leads remain UNVERIFIED; **0/15** manuscripts are approved. DOCX/PDF production, website integration, specialist review and publication gates remain outstanding. The initial seven-file drafting sequence is complete. D-03 chapter-to-volume allocation and D-04 parts grouping remain curriculum-owner decisions.
