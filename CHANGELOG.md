@@ -1,3 +1,17 @@
+## 23 December 2026 — D07 Chapter 11 initial Urdu-first package
+
+- Added the learner manuscript for **Employment and Professional Responsibility (ملازمت اور پیشہ ورانہ ذمہ داری)** with all three controlling outline topics: mutual employer/employee duties; workplace justice, wage-gap analysis, harassment/safety and whistleblowing; and professional amanah in time, information, influence, conflicts of interest and barakah.
+- Added a separate instructor answer key, preliminary source register, package README, pending-work checklist and two original Urdu-first SVG visuals: **Mutual Duties Table** and **Professional Amanah Pledge Template**.
+- Treated “pay the worker before the sweat dries” as Sunan Ibn Majah 2443 and recorded the grading disagreement; did not call it unanimously authentic. Used Sahih al-Bukhari 2270 as the stronger direct evidence on withholding a worker's due wage. Muslim 1661a is contextualised as a historical slavery report and not conflated with modern employment.
+- Distinguished justified wage variation from discriminatory treatment or wage theft; framed harassment prevention and whistleblowing with safety, fair process, confidentiality, proportionality and non-retaliation.
+- Included carefully scoped India references to the POSH Act 2013 and the official 2026 parliamentary status report on Labour Codes; local/state/UT rules and legal procedures remain for specialist review.
+- Checked digital locators for Qur'an 4:58, 4:135, 16:90 and 28:26; Sahih al-Bukhari 2270; Sahih Muslim 1661a; Sunan Ibn Majah 2443 and its grading discussions; the 2013 POSH law; and the 6 August 2026 Rajya Sabha Labour Codes answer. No exact Qur'anic or Hadith wording is reproduced in the learner manuscript.
+- Updated the Chapter 11 outline, Volume I package index, D07 course README and architecture, book specification, consolidated outline, central course directory, master architecture, progress dashboard, course-status ledger, architecture tracker, pending-work ledger and changelog.
+- D07 initial-draft progress: **11/14 learner manuscripts, 11/14 instructor keys, 11/14 preliminary source registers and 22 original SVG working visuals**. Chapters 12–14 remain outline-only. Approved manuscripts: **0/14**.
+- Qualified Barelvi Hanafi/Ahl-e-Sunnat, Qur'an/tafsir, Hadith, classical-source, labour/employment, India/J&K POSH and Labour Codes, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain OPEN. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D07 Chapter 10 initial Urdu-first package
 
 - Added the Urdu-first learner manuscript for **Business Ethics and Consumer Rights (کاروباری اخلاق اور صارفین کے حقوق)**, following all three topics in the controlling Chapter 10 outline.
