@@ -1246,3 +1246,14 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Updated the controlling outline, consolidated course outline, Volume I specification/index, E01 README and course architecture, central course directory, progress dashboard, architecture tracker, pending-work ledger and changelog.
 - All Hadith/Qur'an, historical, specialist, educational, Urdu/Arabic, safeguarding, accessibility, production and publication review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
 - E01 progress: 2/14 learner manuscripts, 2/14 instructor keys, 2/14 preliminary source registers, 4 SVG working visuals, 0 approved manuscripts. Next: Chapter 03 — *The Makkah Period*.
+
+
+## E01 — Chapter 03 initial working package — 23 December 2026
+
+- Added **The Makkah Period — مکی دور** as an initial Urdu-first seven-file working package in Volume I: learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals.
+- The chapter covers the boycott and Year of Sorrow, Makkan martyrs, Abyssinia migrations, Tawheed and the Hereafter, consolation and literary features of Makkan revelation, and patience/character formation.
+- Preserved the A07 boundary: A07 Chapter 06 owns detailed persecution and martyr biographies; A07 Chapter 07 owns the detailed Abyssinia migration narrative.
+- The manuscript records modern debate on the boycott reconstruction and different scholarly views on the Abyssinia migration and Negus court scene (Hylén 2024; Reynolds 2026). Makki/Madani classification and literary features are presented with caveats. All source leads remain **UNVERIFIED**.
+- Updated the Chapter 03 controlling outline, consolidated E01 outline, Volume I chapter index and book specification, course README and architecture, central course directory, progress dashboard, architecture tracker, pending-work ledger and changelog.
+- All source collation, Seerah/Hadith/Qur'an/tafsir, specialist historical, educational, Urdu/Arabic, safeguarding, accessibility, production and publication review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
+- E01 progress: 3/14 learner manuscripts, 3/14 instructor keys, 3/14 preliminary source registers, 6 SVG working visuals, 0 approved manuscripts. Next: Chapter 04 — *The Hijrah and the Madinah Community*.
