@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">بازار کے اخلاقی اصول — Ethical Market Principles</title>
+  <desc id="desc">Urdu-first poster showing six ethical market principles: mutual consent, truthful information, full measure, no deception or artificial bidding, fair oversight, and respectful dispute handling.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5f7f3"/><stop offset="1" stop-color="#e8efe9"/></linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#173b35"/><stop offset="1" stop-color="#356a58"/></linearGradient>
+    <style>
+      .urdu{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic','Arial',sans-serif;fill:#18352f}
+      .latin{font-family:Arial,sans-serif;fill:#526960}
+      .main{font-size:36px;font-weight:700;fill:#fff}
+      .sub{font-size:18px;fill:#e5eee8}
+      .card{fill:#fff;stroke:#b7c9bf;stroke-width:2}
+      .head2{font-size:26px;font-weight:700}
+      .body{font-size:19px}
+      .number{font-family:Arial,sans-serif;font-size:24px;font-weight:700;fill:#fff}
+    </style>
+  </defs>
+  <rect width="1200" height="900" rx="28" fill="url(#bg)"/>
+  <rect x="35" y="30" width="1130" height="125" rx="22" fill="url(#head)"/>
+  <text x="1100" y="85" text-anchor="end" class="urdu main">بازار کے اخلاقی اصول</text>
+  <text x="1100" y="123" text-anchor="end" class="latin sub">ETHICAL MARKET · TRUST, TRANSPARENCY AND FAIRNESS</text>
+
+  <g>
+    <rect x="630" y="195" width="500" height="170" rx="20" class="card"/>
+    <circle cx="1080" cy="235" r="24" fill="#2d6654"/><text x="1080" y="243" text-anchor="middle" class="number">1</text>
+    <text x="1030" y="248" text-anchor="end" class="urdu head2">باہمی رضامندی</text>
+    <text x="1030" y="293" text-anchor="end" class="urdu body">شرائط واضح ہوں، فیصلہ آزادانہ ہو</text>
+    <text x="1030" y="330" text-anchor="end" class="latin body">Clear terms · informed agreement</text>
+
+    <rect x="70" y="195" width="500" height="170" rx="20" class="card"/>
+    <circle cx="520" cy="235" r="24" fill="#2d6654"/><text x="520" y="243" text-anchor="middle" class="number">2</text>
+    <text x="470" y="248" text-anchor="end" class="urdu head2">سچائی اور معلومات</text>
+    <text x="470" y="293" text-anchor="end" class="urdu body">قیمت، معیار اور عیب ظاہر کریں</text>
+    <text x="470" y="330" text-anchor="end" class="latin body">Truthful description · disclose defects</text>
+
+    <rect x="630" y="390" width="500" height="170" rx="20" class="card"/>
+    <circle cx="1080" cy="430" r="24" fill="#2d6654"/><text x="1080" y="438" text-anchor="middle" class="number">3</text>
+    <text x="1030" y="443" text-anchor="end" class="urdu head2">پورا ناپ اور درست وزن</text>
+    <text x="1030" y="488" text-anchor="end" class="urdu body">مقدار اور معیار میں کمی نہ ہو</text>
+    <text x="1030" y="525" text-anchor="end" class="latin body">Full measure · accurate quantity</text>
+
+    <rect x="70" y="390" width="500" height="170" rx="20" class="card"/>
+    <circle cx="520" cy="430" r="24" fill="#2d6654"/><text x="520" y="438" text-anchor="middle" class="number">4</text>
+    <text x="470" y="443" text-anchor="end" class="urdu head2">دھوکا اور نجش نہیں</text>
+    <text x="470" y="488" text-anchor="end" class="urdu body">جعلی بولی، عیب چھپانا اور فریب ممنوع</text>
+    <text x="470" y="525" text-anchor="end" class="latin body">No deception · no artificial bidding</text>
+
+    <rect x="630" y="585" width="500" height="170" rx="20" class="card"/>
+    <circle cx="1080" cy="625" r="24" fill="#2d6654"/><text x="1080" y="633" text-anchor="middle" class="number">5</text>
+    <text x="1030" y="638" text-anchor="end" class="urdu head2">منصفانہ نگرانی</text>
+    <text x="1030" y="683" text-anchor="end" class="urdu body">حفاظت، معیار اور شکایت کا نظام</text>
+    <text x="1030" y="720" text-anchor="end" class="latin body">Fair oversight · safety and redress</text>
+
+    <rect x="70" y="585" width="500" height="170" rx="20" class="card"/>
+    <circle cx="520" cy="625" r="24" fill="#2d6654"/><text x="520" y="633" text-anchor="middle" class="number">6</text>
+    <text x="470" y="638" text-anchor="end" class="urdu head2">نرمی اور صلح</text>
+    <text x="470" y="683" text-anchor="end" class="urdu body">احترام سے گفتگو اور منصفانہ حل</text>
+    <text x="470" y="720" text-anchor="end" class="latin body">Kindness · fair dispute resolution</text>
+  </g>
+
+  <rect x="70" y="790" width="1060" height="70" rx="16" fill="#173b35"/>
+  <text x="1060" y="834" text-anchor="end" class="urdu" style="font-size:25px;fill:#fff">بازار کا اعتماد، ہر فریق کی امانت سے قائم ہوتا ہے۔</text>
+</svg>
