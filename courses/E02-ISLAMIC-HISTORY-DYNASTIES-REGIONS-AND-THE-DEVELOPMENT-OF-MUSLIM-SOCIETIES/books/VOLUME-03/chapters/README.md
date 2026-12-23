@@ -12,19 +12,19 @@
 |---:|---|---|
 | 10 | [The Ottoman State and Its Institutions](CHAPTER-10-THE-OTTOMAN-STATE-AND-ITS-INSTITUTIONS.md) | Expanded Urdu-first seven-file working package committed; review pending |
 | 11 | [The Safavid and Mughal Periods](CHAPTER-11-THE-SAFAVID-AND-MUGHAL-PERIODS.md) | Expanded Urdu-first seven-file working package committed; review pending |
-| 12 | [Trade, Travel and Knowledge Networks](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Outline only |
+| 12 | [Trade, Travel and Knowledge Networks](CHAPTER-12-TRADE-TRAVEL-AND-KNOWLEDGE-NETWORKS.md) | Expanded Urdu-first seven-file working package committed; review pending |
 | 13 | [Education and Religious Scholarship](../chapter-outlines/CHAPTER-13-OUTLINE.md) | Outline only |
 | 14 | [Political Change, Conflict and Historical Interpretation](../chapter-outlines/CHAPTER-14-OUTLINE.md) | Outline only |
 | 15 | [The Transformation of Muslim Empires in the Modern Era](../chapter-outlines/CHAPTER-15-OUTLINE.md) | Outline only |
 
 ## Volume progress
 
-- Learner manuscripts: **2/6**
-- Instructor answer keys: **2/6**
-- Preliminary source registers: **2/6**
-- Original SVG working visuals: **4**
+- Learner manuscripts: **3/6**
+- Instructor answer keys: **3/6**
+- Preliminary source registers: **3/6**
+- Original SVG working visuals: **6**
 - Approved manuscripts: **0/6**
 
 All scholarly, educational, language, safeguarding, accessibility, production and publication reviews remain open. D-03 volume allocation and D-04 parts grouping are not represented as approved. Chapter packages are working drafts until all publication gates are satisfied.
 
-**Next in sequence:** Chapter 12 — Trade, Travel and Knowledge Networks.
+**Next in sequence:** Chapter 13 — Education and Religious Scholarship.
