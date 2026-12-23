@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Strategy lessons from the Prophetic period</title>
+  <desc id="desc">A non-depictive learning framework connecting major Madinan events with patience, consultation, order, diplomacy, treaty observance, responsible use of force and invitation through teaching and relationships.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.head{font:700 30px sans-serif;fill:#202b35}.sub{font:16px sans-serif;fill:#526170}
+      .card{fill:#fff;stroke:#9aaab1;stroke-width:2}.title{font:700 21px sans-serif;fill:#234653}
+      .body{font:15px sans-serif;fill:#3d4c57}.foot{font:14px sans-serif;fill:#65737c}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="22"/>
+  <text class="head" x="60" y="62">حکمتِ عملی کے اسباق</text>
+  <text class="sub" x="60" y="94">Strategy lessons · each principle must be read in its event-specific context</text>
+  <g>
+    <rect class="card" x="60" y="145" width="330" height="190" rx="16"/>
+    <text class="title" x="85" y="185">صبر اور ثابت قدمی</text>
+    <text class="body" x="85" y="225">آزمائش میں جذباتی ردِعمل کے بجائے</text>
+    <text class="body" x="85" y="251">ثابت قدمی، تیاری اور اصلاح۔</text>
+    <text class="foot" x="85" y="305">Examples: Uhud · Trench · Tabuk</text>
+
+    <rect class="card" x="435" y="145" width="330" height="190" rx="16"/>
+    <text class="title" x="460" y="185">مشاورت اور نظم</text>
+    <text class="body" x="460" y="225">مشورہ، ذمہ داریوں کی وضاحت اور</text>
+    <text class="body" x="460" y="251">اجتماعی ہدایت کی پابندی۔</text>
+    <text class="foot" x="460" y="305">Examples: Uhud · Trench</text>
+
+    <rect class="card" x="810" y="145" width="330" height="190" rx="16"/>
+    <text class="title" x="835" y="185">سفارت اور معاہدہ</text>
+    <text class="body" x="835" y="225">مذاکرات، وعدے کی پاسداری اور</text>
+    <text class="body" x="835" y="251">دور رس نتائج کو دیکھنا۔</text>
+    <text class="foot" x="835" y="305">Example: Hudaybiyyah</text>
+
+    <rect class="card" x="60" y="385" width="330" height="190" rx="16"/>
+    <text class="title" x="85" y="425">قوت کے استعمال میں حدود</text>
+    <text class="body" x="85" y="465">دفاعی ضرورت، عدل، رحم اور</text>
+    <text class="body" x="85" y="491">انتقام سے گریز۔</text>
+    <text class="foot" x="85" y="545">Context: distinct events, not one rule</text>
+
+    <rect class="card" x="435" y="385" width="330" height="190" rx="16"/>
+    <text class="title" x="460" y="425">دعوت، تعلیم اور تعلقات</text>
+    <text class="body" x="460" y="465">وفود سے ملاقات، تعلیم، اخلاق اور</text>
+    <text class="body" x="460" y="491">قبائلی حالات کو سمجھنا۔</text>
+    <text class="foot" x="460" y="545">Examples: Delegations · late Madinah</text>
+
+    <rect class="card" x="810" y="385" width="330" height="190" rx="16"/>
+    <text class="title" x="835" y="425">ماخذی دیانت</text>
+    <text class="body" x="835" y="465">روایت، قرآنی سیاق اور جدید تحقیق</text>
+    <text class="body" x="835" y="491">کو ایک درجے کا نہ سمجھیں۔</text>
+    <text class="foot" x="835" y="545">Method: verify before concluding</text>
+  </g>
+  <text class="sub" x="60" y="640">Caution: historical lessons do not justify hostility toward present-day communities or automatic application to modern conflicts.</text>
+</svg>
