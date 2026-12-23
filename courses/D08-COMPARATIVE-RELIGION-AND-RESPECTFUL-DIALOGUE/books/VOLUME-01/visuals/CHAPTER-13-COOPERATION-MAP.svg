@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Cooperation Map — تعاون کا نقشہ</title>
+  <desc id="desc">A non-depictive radial Urdu-first diagram. At the centre is a shared ethical purpose with transparent partners. Six connected service arenas surround it: poverty, environment, family support, peacebuilding, religious liberty and disaster relief. A footer states that each partner retains its identity and conscience.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f4ec"/><stop offset="1" stop-color="#e6efed"/></linearGradient>
+    <linearGradient id="central" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#153d47"/><stop offset="1" stop-color="#326c69"/></linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#173c42" flood-opacity=".12"/></filter>
+  </defs>
+  <rect width="1400" height="1000" rx="34" fill="url(#background)"/>
+  <rect x="40" y="36" width="1320" height="130" rx="28" fill="#183f48"/>
+  <text x="1300" y="94" text-anchor="end" fill="#ffffff" font-size="42" font-weight="700" font-family="Noto Naskh Arabic, serif" direction="rtl">مشترکہ انسانی ضرورت، مشترکہ خدمت</text>
+  <text x="1300" y="135" text-anchor="end" fill="#d5e5df" font-size="22" font-family="Arial, sans-serif">A map of practical cooperation across faith communities</text>
+  <g stroke="#87aaa2" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M700 500 L340 300"/><path d="M700 500 L1060 300"/>
+    <path d="M700 500 L280 540"/><path d="M700 500 L1120 540"/>
+    <path d="M700 500 L420 790"/><path d="M700 500 L980 790"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="505" y="390" width="390" height="220" rx="34" fill="url(#central)"/>
+    <rect x="80" y="215" width="420" height="170" rx="25" fill="#ffffff" stroke="#c9d9d2" stroke-width="2"/>
+    <rect x="900" y="215" width="420" height="170" rx="25" fill="#ffffff" stroke="#c9d9d2" stroke-width="2"/>
+    <rect x="70" y="455" width="420" height="170" rx="25" fill="#ffffff" stroke="#c9d9d2" stroke-width="2"/>
+    <rect x="910" y="455" width="420" height="170" rx="25" fill="#ffffff" stroke="#c9d9d2" stroke-width="2"/>
+    <rect x="170" y="710" width="440" height="170" rx="25" fill="#ffffff" stroke="#c9d9d2" stroke-width="2"/>
+    <rect x="790" y="710" width="440" height="170" rx="25" fill="#ffffff" stroke="#c9d9d2" stroke-width="2"/>
+  </g>
+  <g font-family="Noto Naskh Arabic, serif" text-anchor="end" direction="rtl">
+    <text x="850" y="462" fill="#ffffff" font-size="34" font-weight="700">مشترکہ اخلاقی مقصد</text>
+    <text x="850" y="508" fill="#e2f0eb" font-size="23">واضح ضرورت • واضح کردار</text>
+    <text x="850" y="550" fill="#e2f0eb" font-size="23">شفاف ادارے • جواب دہی</text>
+    <text x="850" y="584" fill="#c6e0d7" font-size="18">ہر شریک اپنی شناخت برقرار رکھتا ہے</text>
+
+    <text x="455" y="273" fill="#20464b" font-size="31" font-weight="700">غربت اور بنیادی ضروریات</text>
+    <text x="455" y="322" fill="#58706d" font-size="22">خوراک، تعلیم، پانی، علاج</text>
+
+    <text x="1275" y="273" fill="#20464b" font-size="31" font-weight="700">ماحول اور وسائل</text>
+    <text x="1275" y="322" fill="#58706d" font-size="22">صفائی، درخت، پانی کا تحفظ</text>
+
+    <text x="445" y="513" fill="#20464b" font-size="31" font-weight="700">خاندان اور کمزور افراد</text>
+    <text x="445" y="562" fill="#58706d" font-size="22">بچوں کی حفاظت، بزرگ، رسائی</text>
+
+    <text x="1280" y="513" fill="#20464b" font-size="31" font-weight="700">امن سازی</text>
+    <text x="1280" y="562" fill="#58706d" font-size="22">اعتماد، مصالحت، تنازع کی روک تھام</text>
+
+    <text x="565" y="767" fill="#20464b" font-size="31" font-weight="700">مذہبی آزادی کا تحفظ</text>
+    <text x="565" y="816" fill="#58706d" font-size="22">سب کے لیے انصاف اور سلامتی</text>
+
+    <text x="1180" y="767" fill="#20464b" font-size="31" font-weight="700">آفات میں مشترکہ امداد</text>
+    <text x="1180" y="816" fill="#58706d" font-size="22">ضرورت کی بنیاد پر، بلا امتیاز</text>
+  </g>
+  <rect x="180" y="915" width="1040" height="52" rx="18" fill="#d4e5dc"/>
+  <text x="700" y="950" text-anchor="middle" fill="#244a4b" font-size="22" font-family="Noto Naskh Arabic, serif" direction="rtl">تعاون کی بنیاد: نیکی، انصاف، شفافیت اور عدمِ جبر — عقائد ضم کرنا نہیں۔</text>
+</svg>
