@@ -1611,7 +1611,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | Course | Planned volumes | Workspace / current content | Draft progress | Current stage |
 |---|---:|---|---:|---|
 | E01 — Prophetic Era and Rashidun | 2 | Chapter 01 — Arabia Before Islam: initial Urdu-first seven-file package committed; GM-06 remains a separate pathway book | 1 / 14 learner manuscripts; 0 approved | Initial drafting underway; all review gates open |
-| E02 — Islamic Dynasties and Societies | 3 | Chapters 01–06 — The Umayyad Period, The Abbasid Revolution, Abbasid Baghdad and Intellectual Institutions, The Development of Regional Muslim Dynasties, Muslim Spain and Al-Andalus, and North African Muslim Societies: initial expanded seven-file Urdu-first packages committed; Chapters 07–15 outline-only | 6 / 15 learner manuscripts; 0 approved | Volume I initial drafting pass complete; Volume II 3/6; all source and review gates open |
+| E02 — Islamic Dynasties and Societies | 3 | Chapters 01–07 — The Umayyad Period, The Abbasid Revolution, Abbasid Baghdad and Intellectual Institutions, The Development of Regional Muslim Dynasties, Muslim Spain and Al-Andalus, North African Muslim Societies, and The Fatimid and Ayyubid Periods: initial expanded seven-file Urdu-first packages committed; Chapters 08–15 outline-only | 7 / 15 learner manuscripts; 0 approved | Volume I initial drafting pass complete; Volume II 4/6; all source and review gates open |
 | E03 — South Asian Islamic History | 2 | No manuscript workspace found | 0 / planned | Planned |
 | E04 — Islamic Civilisation | 3 | No manuscript workspace found | 0 / planned | Planned |
 | E05 — Muslim Scholars and Intellectual Heritage | 3 | No manuscript workspace found | 0 / planned | Planned |
