@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1120" viewBox="0 0 1440 1120" role="img" aria-labelledby="title desc">
+  <title id="title">Respectful Engagement Frame — D08 Chapter 06</title>
+  <desc id="desc">An Urdu-first non-depictive dialogue guide. Four sequential steps ask learners to identify the specific Hindu tradition, use insider and academic sources, state Islamic tawhid clearly without caricature, and treat neighbours and classmates with justice and respect. A note preserves the specific audience of Quran 29:46.</desc>
+  <defs><style>
+    .bg{fill:#f6f5ef}.head{font:700 42px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#303e42}
+    .sub{font:22px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#5b6965}
+    .card{fill:#fff;stroke:#d5dcd6;stroke-width:2}
+    .num{fill:#596e66}.ntext{font:700 26px sans-serif;fill:#fff}
+    .label{font:700 28px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#32453f}
+    .body{font:21px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#35413d}
+    .small{font:18px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#58645f}
+    .band{fill:#e8eee8;stroke:#cbd8ce;stroke-width:2}
+    .warn{fill:#f2eee4;stroke:#ddd2b9;stroke-width:2}
+    .line{stroke:#84978d;stroke-width:3;fill:none;stroke-linecap:round}
+  </style></defs>
+  <rect class="bg" width="1440" height="1120"/>
+  <text class="head" x="1360" y="76" text-anchor="end" direction="rtl">مکالمے اور تقابل کا فریم</text>
+  <text class="sub" x="1360" y="118" text-anchor="end" direction="rtl">ہندو دوست، پڑوسی یا ساتھی سے گفتگو کے چار ذمہ دار مراحل</text>
+
+  <path class="line" d="M720 215 V255 M720 450 V490 M720 685 V725"/>
+  <g>
+    <rect class="card" x="110" y="160" width="1220" height="225" rx="22"/>
+    <circle class="num" cx="1250" cy="210" r="34"/><text class="ntext" x="1250" y="219" text-anchor="middle">1</text>
+    <text class="label" x="1185" y="225" text-anchor="end" direction="rtl">مخصوص روایت کو پہچانیں</text>
+    <text class="body" x="1185" y="276" text-anchor="end" direction="rtl">پوچھیں: آپ کس مذہبی روایت، مندر، گرو یا خاندان سے وابستہ ہیں؟</text>
+    <text class="body" x="1185" y="319" text-anchor="end" direction="rtl">ویشنو، شَیو، شاکت، ویدانت یا مقامی روایتوں کو ایک نام میں نہ سمیٹیں۔</text>
+    <text class="small" x="1185" y="355" text-anchor="end" direction="rtl">کسی ایک شخص کو تمام ہندوؤں کا نمائندہ نہ بنائیں۔</text>
+  </g>
+
+  <g>
+    <rect class="card" x="110" y="420" width="1220" height="225" rx="22"/>
+    <circle class="num" cx="1250" cy="470" r="34"/><text class="ntext" x="1250" y="479" text-anchor="middle">2</text>
+    <text class="label" x="1185" y="485" text-anchor="end" direction="rtl">ماخذ سے درست فہم حاصل کریں</text>
+    <text class="body" x="1185" y="536" text-anchor="end" direction="rtl">اندرونی/روایتی ماخذ اور علمی تاریخی ماخذ دونوں دیکھیں۔</text>
+    <text class="body" x="1185" y="579" text-anchor="end" direction="rtl">ہر دعوے کے ساتھ روایت، دور، مصنف اور ماخذ کی نوعیت لکھیں۔</text>
+    <text class="small" x="1185" y="615" text-anchor="end" direction="rtl">نامکمل علم کو تسلیم کریں؛ اندازے کو حقیقت نہ کہیں۔</text>
+  </g>
+
+  <g>
+    <rect class="card" x="110" y="680" width="1220" height="225" rx="22"/>
+    <circle class="num" cx="1250" cy="730" r="34"/><text class="ntext" x="1250" y="739" text-anchor="middle">3</text>
+    <text class="label" x="1185" y="745" text-anchor="end" direction="rtl">اسلامی موقف واضح کریں</text>
+    <text class="body" x="1185" y="796" text-anchor="end" direction="rtl">توحید: عبادت صرف اللہ تعالیٰ کے لیے؛ کسی مخلوق کو شریک نہ ماننا۔</text>
+    <text class="body" x="1185" y="839" text-anchor="end" direction="rtl">اختلاف کو چھپائے بغیر، دوسرے عقیدے کی غلط تصویر بنائے بغیر بیان کریں۔</text>
+    <text class="small" x="1185" y="875" text-anchor="end" direction="rtl">دونوں روایتوں کی اصطلاحات کو ایک دوسرے کا مترادف نہ بنائیں۔</text>
+  </g>
+
+  <g>
+    <rect class="band" x="110" y="940" width="1220" height="100" rx="18"/>
+    <text class="label" x="1185" y="982" text-anchor="end" direction="rtl">احترام اور انصاف کو قائم رکھیں</text>
+    <text class="body" x="1185" y="1017" text-anchor="end" direction="rtl">انسان کی عزت، عدل، پڑوسی کا حق اور پُرامن تعاون — اختلاف کے باوجود۔</text>
+  </g>
+
+  <rect class="warn" x="110" y="1055" width="1220" height="48" rx="14"/>
+  <text class="small" x="720" y="1087" text-anchor="middle" direction="rtl">قرآن 29:46 اہلِ کتاب کے بارے میں ہے؛ اسے ہندوؤں کی مذہبی درجہ بندی کا براہِ راست بیان نہ کہیں۔</text>
+</svg>
