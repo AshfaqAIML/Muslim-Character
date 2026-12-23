@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">انسدادِ غربت کا مجموعی نظام — Anti-Poverty Toolkit</title>
+<desc id="desc">مجموعی نظام کے چھ اجزاء: زکوٰۃ بطور واجب عبادت اور مخصوص مصارف، صدقہ بطور رضاکارانہ مدد، وقف بطور طویل مدتی اجتماعی اثاثہ، قرضِ حسن بطور قابلِ واپسی معاونت، ریاستی سماجی تحفظ، اور برادری کے ادارے و بااختیار معاشی شرکت۔ فوری امداد، مستقل تحفظ اور طویل مدتی سہولتیں ایک دوسرے کی تکمیل کرتے ہیں۔</desc>
+<defs>
+<style>
+.bg{fill:#f6f5ef}.box{fill:#fff;stroke:#29465d;stroke-width:3}.navy{fill:#18364f}.navyText{fill:#fff;font-family:Arial,sans-serif}.text{fill:#172b3a;font-family:Arial,sans-serif}.title{font-size:42px;font-weight:700}.sub{font-size:22px}.head{font-size:27px;font-weight:700}.body{font-size:21px}.small{font-size:17px}.line{stroke:#496779;stroke-width:4;fill:none}
+</style>
+</defs>
+<rect class="bg" width="1600" height="1120"/>
+<text x="800" y="65" text-anchor="middle" class="text title">انسدادِ غربت کا مجموعی نظام</text>
+<text x="800" y="106" text-anchor="middle" class="text sub">The Anti-Poverty Toolkit · مختلف ذرائع، مختلف ذمہ داریاں</text>
+
+<rect x="515" y="145" width="570" height="125" rx="20" class="navy"/>
+<text x="800" y="193" text-anchor="middle" class="navyText head">انسانی ضرورت اور وقار مرکز میں</text>
+<text x="800" y="235" text-anchor="middle" class="navyText body">مدد، حق، تحفظ اور بااختیار شرکت</text>
+
+<path class="line" d="M800 270 V320 M800 320 H275 V350 M800 320 H800 V350 M800 320 H1325 V350"/>
+
+<rect x="65" y="350" width="420" height="200" rx="18" class="box"/>
+<text x="275" y="395" text-anchor="middle" class="text head">زکوٰۃ</text>
+<text x="275" y="438" text-anchor="middle" class="text body">واجب مالی عبادت</text>
+<text x="275" y="478" text-anchor="middle" class="text body">مخصوص شرعی مصارف</text>
+<text x="275" y="520" text-anchor="middle" class="text small">تفصیلی شرائط: باب 07</text>
+
+<rect x="590" y="350" width="420" height="200" rx="18" class="box"/>
+<text x="800" y="395" text-anchor="middle" class="text head">صدقہ</text>
+<text x="800" y="438" text-anchor="middle" class="text body">رضاکارانہ مالی یا غیر مالی خیر</text>
+<text x="800" y="478" text-anchor="middle" class="text body">فوری اور متنوع مدد</text>
+<text x="800" y="520" text-anchor="middle" class="text small">تفصیلی بحث: باب 08</text>
+
+<rect x="1115" y="350" width="420" height="200" rx="18" class="box"/>
+<text x="1325" y="395" text-anchor="middle" class="text head">وقف</text>
+<text x="1325" y="438" text-anchor="middle" class="text body">طویل مدتی اجتماعی اثاثہ</text>
+<text x="1325" y="478" text-anchor="middle" class="text body">تعلیم، پانی، صحت اور خدمت</text>
+<text x="1325" y="520" text-anchor="middle" class="text small">تفصیلی بحث: باب 08</text>
+
+<path class="line" d="M800 550 V595 H275 V625 M800 595 V625 M800 595 H1325 V625"/>
+
+<rect x="65" y="625" width="420" height="200" rx="18" class="box"/>
+<text x="275" y="670" text-anchor="middle" class="text head">قرضِ حسن</text>
+<text x="275" y="713" text-anchor="middle" class="text body">بلا مشروط قرض خواہ نفع</text>
+<text x="275" y="753" text-anchor="middle" class="text body">اصل رقم کی واپسی کا معاملہ</text>
+<text x="275" y="795" text-anchor="middle" class="text small">تفصیلی بحث: باب 06</text>
+
+<rect x="590" y="625" width="420" height="200" rx="18" class="box"/>
+<text x="800" y="670" text-anchor="middle" class="text head">ریاستی سماجی تحفظ</text>
+<text x="800" y="713" text-anchor="middle" class="text body">بنیادی خدمات اور تحفظ</text>
+<text x="800" y="753" text-anchor="middle" class="text body">قانون، صحت، خوراک، پنشن</text>
+<text x="800" y="795" text-anchor="middle" class="text small">قواعد ملک اور وقت کے مطابق</text>
+
+<rect x="1115" y="625" width="420" height="200" rx="18" class="box"/>
+<text x="1325" y="670" text-anchor="middle" class="text head">برادری اور ادارے</text>
+<text x="1325" y="713" text-anchor="middle" class="text body">تربیت، رہنمائی، مقامی تعاون</text>
+<text x="1325" y="753" text-anchor="middle" class="text body">شکایت، شفافیت، شمولیت</text>
+<text x="1325" y="795" text-anchor="middle" class="text small">متاثرہ افراد کی آواز شامل کریں</text>
+
+<path class="line" d="M275 825 V875 H800 M800 825 V875 M1325 825 V875 H800 V900"/>
+
+<rect x="300" y="900" width="1000" height="135" rx="22" class="navy"/>
+<text x="800" y="950" text-anchor="middle" class="navyText head">ضرورت کے مطابق مربوط مدد</text>
+<text x="800" y="992" text-anchor="middle" class="navyText body">ہنگامی امداد + مستقل تحفظ + طویل مدتی مواقع</text>
+<text x="800" y="1018" text-anchor="middle" class="navyText small">ہر ذریعے کی شرعی، قانونی اور انتظامی حدود الگ رہتی ہیں</text>
+
+<text x="800" y="1080" text-anchor="middle" class="text small">کسی سماجی مقصد کی خوبی زکوٰۃ کی مخصوص شرائط کو ختم نہیں کرتی۔</text>
+</svg>
