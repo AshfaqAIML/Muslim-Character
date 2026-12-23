@@ -12,7 +12,7 @@
 | Q-03 | Al-Nisa 4:161 | Historical reference to taking riba and consuming wealth unjustly in its textual context. Do not detach it from its surrounding passage. | DIGITAL LOCATOR CHECKED; print/translation/tafsir collation required. |
 
 Digital locator pages:
-- Q-01: https://quran.com/en/al-baqarah/275-279
+- Q-01: https://quran.com/en/al-baqarah/275-280
 - Q-02: https://quran.com/ali-imran/130
 - Q-03: https://quran.com/an-nisa/161
 
