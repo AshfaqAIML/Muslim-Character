@@ -1,3 +1,29 @@
+## D07 Chapter 14 — Poverty, Inequality and Social Justice
+
+Initial Urdu-first seven-file working package committed on 23 December 2026. All specialist, scholarly, legal, social-policy, educational, safeguarding, language, accessibility and publication items remain OPEN.
+
+- [ ] Verify Al-Tawbah 9:60, Al-Baqarah 2:273 and 2:177, Al-Isra 17:26–27, Al-Hashr 59:7 and Al-Balad 90:12–16 against selected printed Mushaf, Kanz-ul-Iman and recognised Ahl-e-Sunnat tafsir.
+- [ ] Confirm Al-Hashr 59:7 is explained within its specific fay' context; do not use it as a stand-alone modern tax rule.
+- [ ] Collate Sahih al-Bukhari 1479 and 1469 from selected printed editions and recognised commentaries; do not use the reports to stigmatise people seeking assistance.
+- [ ] Collate classical Hanafi passages on zakat, sadaqah, waqf, qard hasan and public finance; record exact publisher, edition, editor, volume, page and bab.
+- [ ] Obtain qualified Barelvi Hanafi/Ahl-e-Sunnat review of zakat eligibility, tamlik, institutional distribution, waqf, qard hasan and the line between religious obligation and public policy.
+- [ ] Cross-check the detailed treatment against D07 Chapters 06, 07 and 08; do not duplicate debt, zakat, sadaqah or waqf rulings.
+- [ ] Obtain poverty-measurement review of absolute, relative and multidimensional poverty using dated World Bank and UNDP methods; state geography, year and methodology for any statistic.
+- [ ] Obtain social-policy review of structural exclusion, illness, disability, disaster, caregiving, employment and social-protection examples.
+- [ ] Recheck current NSAP components, eligibility, amounts, coverage and state/UT implementation via official sources.
+- [ ] Recheck current NFSA and public-distribution entitlements and implementation before any operational statement.
+- [ ] Do not use a monetary poverty line as a religious or Hanafi zakat-eligibility test.
+- [ ] Ensure case studies do not blame all people in poverty, disclose their identities or reduce need to moral character.
+- [ ] Ensure any field activity requires safe supervision, consent and safeguarding; no student collects beneficiary names, addresses, photographs, medical details, debts or household finances.
+- [ ] Confirm the institution-assessment framework covers dignity, privacy, transparency, complaints, safeguarding, beneficiary participation and credible outcome reporting.
+- [ ] Proofread Urdu and transliteration; inspect both SVGs in browser, mobile and print for RTL shaping, contrast, text fitting and screen-reader support.
+- [ ] Read back all seven package files and confirm links, outline fidelity and status counts.
+- [ ] Generate DOCX/PDF only through the established production workflow, if authorised; render and inspect every Urdu/Arabic page before considering production complete.
+
+**D07 baseline after Chapter 14:** 14/14 learner drafts, 14/14 instructor keys, 14/14 preliminary source registers, 28 SVG working assets and 0 approved manuscripts. The first-draft sequence is complete; all review and publication gates remain open. No DOCX/PDF generated.
+
+---
+
 ## D07 Chapter 13 — Entrepreneurship and Economic Contribution
 
 Initial Urdu-first seven-file working package committed on 23 December 2026. All scholarly, legal, financial, educational, language, accessibility and publication items remain OPEN.
