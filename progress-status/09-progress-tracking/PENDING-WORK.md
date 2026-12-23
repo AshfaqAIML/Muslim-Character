@@ -1,3 +1,26 @@
+## D07 Chapter 13 — Entrepreneurship and Economic Contribution
+
+Initial Urdu-first seven-file working package committed on 23 December 2026. All scholarly, legal, financial, educational, language, accessibility and publication items remain OPEN.
+
+- [ ] Verify Al-Nisa 4:29, Al-Qasas 28:77 and Al-Isra 17:26–27 against selected printed Mushaf, Kanz-ul-Iman and recognised Ahl-e-Sunnat tafsir.
+- [ ] Reconcile Jami` at-Tirmidhi 1209's grading discrepancy through selected print editions and qualified takhrij; the digital page attributes Hasan to al-Tirmidhi but displays a separate Da'if grade.
+- [ ] Collate Sahih al-Bukhari 2048 and its recognised commentary in the selected printed edition.
+- [ ] Collate exact classical Hanafi passages on trade, partnership, Mudarabah, agency, guarantees, liability and profit allocation; record publisher, edition, editor, volume, page and bab.
+- [ ] Obtain qualified Barelvi Hanafi/Ahl-e-Sunnat review of all financial-jurisprudence statements, including Musharakah, Mudarabah, guarantees and risk allocation.
+- [ ] Obtain Islamic-finance contract review of any sample structure, including capital, ownership, actual cash flows, management, profit, loss, guarantees and exit.
+- [ ] Recheck current MSME/PMEGP and CGTMSE official guidelines, eligibility, financial terms, lender role and application windows.
+- [ ] Recheck current Jammu and Kashmir Startup Policy, JKEDI role, eligibility, seed-funding process and availability; do not describe a closed or historic scheme as open.
+- [ ] Obtain India/J&K legal, tax, accounting and sector-specific review before publication.
+- [ ] Review the fictional business plan for partner, supplier, customer and worker rights, truthful disclosure, privacy, liabilities and failure planning.
+- [ ] Ensure job creation is described as potential community benefit and is not automatically classified as sadaqah jariyah.
+- [ ] Proofread Urdu and transliteration; inspect both SVGs in browser, mobile and print for RTL shaping, contrast, text fitting and screen-reader support.
+- [ ] Verify all seven package files and update any broken links before publication.
+- [ ] Generate DOCX/PDF only through the established production workflow, then render and inspect every Urdu/Arabic page.
+
+**D07 baseline after Chapter 13:** 13/14 learner drafts, 13/14 instructor keys, 13/14 preliminary source registers, 26 SVG working assets and 0 approved manuscripts. Chapter 14 remains outline-only. No DOCX/PDF generated.
+
+---
+
 ## D07 Chapter 12 — Modern Banking and Financial Products
 
 Initial Urdu-first seven-file working package committed on 23 December 2026. All religious-source, specialist, banking, legal, product, educational, safeguarding, language, accessibility, editorial and publication items remain OPEN.
