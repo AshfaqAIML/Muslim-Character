@@ -1,3 +1,16 @@
+## 23 December 2026 — D07 Chapter 08 initial Urdu-first package
+
+- Added the Urdu-first learner manuscript for **Sadaqah, Waqf and Social Welfare (صدقہ، وقف اور سماجی بہبود)**.
+- Added a separate instructor answer key, preliminary source register, package README, pending-work checklist and two original accessible Urdu-labelled SVG visuals: **Waqf Explainer Diagram** and **Giving Portfolio Template**.
+- Preserved the three outline topics: sadaqah's reward and ongoing benefit, giving within one's means and the etiquette of giving; waqf's corpus/benefit structure and historical role in education, healthcare and water provision; and a balanced giving portfolio with emergency, regular and strategic/waqf elements.
+- Distinguished sadaqah jariyah from waqf alone. Recorded the grading caveat for Jami at-Tirmidhi 614 rather than presenting it as unqualified proof. The portfolio does not prescribe a donation percentage or require disclosure of real family finances.
+- Checked digital locators for Al-Baqarah 2:261–264, 2:271 and 2:274; Aal-e-Imran 3:92; Sahih Muslim 1631; Sahih al-Bukhari 2737, 1426 and 1461; Sunan Abi Dawud 1677; and Jami at-Tirmidhi 614. Identified academic research leads for waqf history and cash waqf. No exact Qur'anic or Hadith wording is quoted. Printed-source, full-text and specialist review remain OPEN.
+- Updated the Chapter 08 outline, Volume I index, D07 course README and architecture, book specification, consolidated outline, central course directory, master architecture, progress dashboard and trackers.
+- D07 initial-draft progress: **8/14 learner manuscripts, 8/14 instructor keys, 8/14 preliminary source registers and 16 original SVG working visuals**. Chapters 09–14 remain outline-only. Approved manuscripts: **0/14**.
+- Qualified Barelvi Hanafi/Ahl-e-Sunnat, Hadith, Qur'an/tafsir, waqf-history, Islamic finance, local legal, educational, safeguarding, Urdu/Arabic, accessibility, editorial and publication reviews remain open. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D07 Chapter 07 initial Urdu-first package
 
 - Added the Urdu-first learner manuscript for **Zakat and Wealth Redistribution (زکوٰۃ اور دولت کی منصفانہ تقسیم)**.
