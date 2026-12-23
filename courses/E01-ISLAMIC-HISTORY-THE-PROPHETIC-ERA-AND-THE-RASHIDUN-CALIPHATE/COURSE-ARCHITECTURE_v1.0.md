@@ -92,7 +92,7 @@ never declare religious content approved.
 
 ## Current production note — 23 December 2026
 
-Initial Urdu-first working packages are committed for Chapters 01–07. The course has 7/14 learner manuscripts, 7/14 instructor keys, 7/14 preliminary source registers and 14 SVG working visuals; 0 manuscripts are approved. All source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions.
+Initial Urdu-first working packages are committed for Chapters 01–08. The course has 8/14 learner manuscripts, 8/14 instructor keys, 8/14 preliminary source registers and 16 SVG working visuals; 0 manuscripts are approved. All source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions.
 
 
 ## Chapter 03 boundary note — 23 December 2026
@@ -118,3 +118,8 @@ E01 Chapter 06 surveys the chronology of major Madinan events and extracts caref
 ## Chapter 07 boundary note — 23 December 2026
 
 E01 Chapter 07 concludes Volume I with the Farewell Hajj, transmitted farewell addresses, the final illness and death, the initial succession process, and the scripture/community/ethical dimensions of the Prophetic legacy. It distinguishes the wording of Sahih Muslim 1218a from the separate Muwatta Malik balagh concerning the Book and Sunnah. The detailed Rashidun caliphate history begins in Chapter 08. All Chapter 07 source entries remain UNVERIFIED.
+
+
+## Chapter 08 boundary note — 23 December 2026
+
+E01 Chapter 08 begins the proposed Volume II sequence with Abu Bakr's succession, early leadership, the varied conflicts grouped under the Ridda label, the Zakat dispute and the collection of the Qur'anic sheets. It distinguishes the Abu Bakr-era suhuf from Uthman's later standardisation, which belongs to Chapter 10. Chapter 09 retains Umar's administrative development. All Chapter 08 source entries remain UNVERIFIED.
