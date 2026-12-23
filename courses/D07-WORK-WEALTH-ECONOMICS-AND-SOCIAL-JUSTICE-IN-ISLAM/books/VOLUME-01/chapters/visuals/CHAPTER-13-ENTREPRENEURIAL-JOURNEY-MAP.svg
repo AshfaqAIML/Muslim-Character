@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">کاروباری سفر کا نقشہ — Entrepreneurial Journey Map</title>
+<desc id="desc">مرحلہ وار نقشہ: حقیقی ضرورت سمجھنا، جائز حل بنانا، وسائل اور معاہدہ واضح کرنا، چھوٹے پیمانے پر آزمائش، معیار اور حقوق کے ساتھ ترقی، اور ناکامی کی صورت میں واجبات ادا کر کے دوبارہ جائزہ لینا۔</desc>
+<defs><style>
+.bg{fill:#f7f5ef}.panel{fill:#fff;stroke:#334155;stroke-width:3}.main{fill:#17324d}.mainText{fill:#fff}.text{fill:#172b3a;font-family:Arial,sans-serif}.title{font-size:42px;font-weight:700}.subtitle{font-size:23px}.step{font-size:29px;font-weight:700}.body{font-size:22px}.small{font-size:18px}.line{stroke:#35556e;stroke-width:5;fill:none}.soft{fill:#e8f0f4;stroke:#35556e;stroke-width:2}.warn{fill:#fff1da;stroke:#9a5b00;stroke-width:3}
+</style><marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#35556e"/></marker></defs>
+<rect class="bg" width="1600" height="1100"/>
+<text x="800" y="76" text-anchor="middle" class="text title">کاروباری سفر کا نقشہ</text>
+<text x="800" y="118" text-anchor="middle" class="text subtitle">Entrepreneurial Journey · دیانت، تدبیر، توکل اور خدمت</text>
+<rect x="500" y="155" width="600" height="125" rx="18" class="main"/>
+<text x="800" y="202" text-anchor="middle" class="mainText step">۱ — حقیقی ضرورت پہچانیں</text><text x="800" y="241" text-anchor="middle" class="mainText body">صارف، مسئلہ اور مقامی حالات کو سمجھیں</text>
+<path class="line" marker-end="url(#arrow)" d="M800 280 V325"/>
+<rect x="500" y="335" width="600" height="125" rx="18" class="panel"/>
+<text x="800" y="383" text-anchor="middle" class="text step">۲ — جائز حل تیار کریں</text><text x="800" y="422" text-anchor="middle" class="text body">مصنوعہ یا خدمت، معیار، لاگت اور فائدہ واضح کریں</text>
+<path class="line" marker-end="url(#arrow)" d="M800 460 V505"/>
+<rect x="500" y="515" width="600" height="145" rx="18" class="panel"/>
+<text x="800" y="565" text-anchor="middle" class="text step">۳ — وسائل اور معاہدہ طے کریں</text><text x="800" y="606" text-anchor="middle" class="text body">اپنے وسائل، شراکت یا مناسب جائز مالی راستہ</text><text x="800" y="637" text-anchor="middle" class="text small">حقیقی شرائط کی اہلِ علم اور ماہر سے جانچ</text>
+<path class="line" marker-end="url(#arrow)" d="M800 660 V705"/>
+<rect x="500" y="715" width="600" height="125" rx="18" class="soft"/>
+<text x="800" y="764" text-anchor="middle" class="text step">۴ — محدود پیمانے پر آزمائیں</text><text x="800" y="803" text-anchor="middle" class="text body">نتائج، شکایات، اخراجات اور خطرات نوٹ کریں</text>
+<path class="line" marker-end="url(#arrow)" d="M800 840 V885"/>
+<rect x="500" y="895" width="600" height="125" rx="18" class="main"/>
+<text x="800" y="944" text-anchor="middle" class="mainText step">۵ — ذمہ داری کے ساتھ ترقی کریں</text><text x="800" y="983" text-anchor="middle" class="mainText body">معیار، حقوق، شفاف حساب اور معاشرتی فائدہ</text>
+<rect x="65" y="345" width="330" height="220" rx="18" class="warn"/>
+<text x="230" y="393" text-anchor="middle" class="text step">اگر ناکامی ہو</text><text x="230" y="438" text-anchor="middle" class="text body">نقصان کا جائزہ</text><text x="230" y="475" text-anchor="middle" class="text body">حقوق اور واجبات ادا</text><text x="230" y="512" text-anchor="middle" class="text body">سیکھ کر دوبارہ منصوبہ</text>
+<path class="line" marker-end="url(#arrow)" d="M500 405 H420 V455 H395"/>
+<rect x="1205" y="345" width="330" height="220" rx="18" class="soft"/>
+<text x="1370" y="393" text-anchor="middle" class="text step">ہر مرحلے پر</text><text x="1370" y="438" text-anchor="middle" class="text body">دیانت اور امانت</text><text x="1370" y="475" text-anchor="middle" class="text body">توکل کے ساتھ تدبیر</text><text x="1370" y="512" text-anchor="middle" class="text body">لوگوں کے حقوق</text>
+<path class="line" d="M1100 575 H1160 V455 H1205"/>
+<text x="800" y="1065" text-anchor="middle" class="text small">تعلیمی خاکہ؛ ہر معاہدے اور کاروبار کی شرعی و قانونی حیثیت الگ جانچ طلب ہے۔</text>
+</svg>
