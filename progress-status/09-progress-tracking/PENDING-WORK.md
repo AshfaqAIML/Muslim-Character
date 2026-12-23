@@ -1,3 +1,25 @@
+## D08 Chapter 02 — Approaching Other Faiths Responsibly
+
+**Initial seven-file Urdu-first package committed 23 December 2026.** This is an editorial working draft, not source-verified, scholarly-approved or publication-ready.
+
+- [ ] Read back all seven package files from GitHub and check contents and relative links.
+- [ ] Verify Qur'an 6:108 against the selected printed Mushaf and exact Kanz-ul-Iman edition.
+- [ ] Compare the 6:108 interpretation in the approved Khazain-ul-Irfan edition and printed editions of al-Qurtubi, al-Tabari and Ibn Kathir.
+- [ ] Verify Qur'an 16:125, 5:8, 29:46 and 60:8 with complete context and tafsir.
+- [ ] Obtain qualified South Asian Ahl-e-Sunnat review of the Islamic framing and scope of the 6:108 discussion.
+- [ ] Obtain comparative-religion specialist review of respect, internal diversity, fair representation, syncretism and apologetic method.
+- [ ] Verify Harvard Divinity School religious-literacy page attribution; collate Clooney and Hebblethwaite book/edition/page details if retained in the final book.
+- [ ] Complete Urdu proofreading, educational review and copy-edit.
+- [ ] Confirm no wording confuses personal respect with doctrinal endorsement, or reasoned critique with insult.
+- [ ] Confirm the chapter does not treat common social action as proof of doctrinal agreement.
+- [ ] Render both SVGs and inspect Urdu shaping, mixed-direction text, scaling, contrast and screen-reader labels.
+- [ ] Complete website/CMS integration and actual project tests after review gates.
+- [ ] Generate individual DOCX/PDF editions only after approved content and formatting; inspect rendered pages.
+- [ ] Update all D08 progress and changelog records after each completed gate.
+- [ ] Continue in order with Chapter 03 — *Islam: Central Beliefs and Practices*.
+
+**D08 baseline:** 2/14 initial learner manuscripts, 2/14 instructor keys, 2/14 preliminary source registers, 4 original SVG working assets and 0 approved manuscripts. Chapters 03–14 remain outline-only. No DOCX/PDF generated.
+
 ## D08 Chapter 01 — What Is the Study of Religion?
 
 **Initial seven-file Urdu-first package committed 23 December 2026.** Status is an editorial working draft only; the chapter is not source-verified, scholarly-approved or publication-ready.
