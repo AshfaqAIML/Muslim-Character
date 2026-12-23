@@ -740,9 +740,9 @@ Why it belongs here: the chapter carries its part's purpose — al-andalus, nort
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (both working SVGs committed; structural checks completed, browser/print/accessibility inspection pending).
 - Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: expanded learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two SVGs committed; source collation — pending (all entries UNVERIFIED); scholarly review — pending; educational review — pending; editorial and Urdu/Arabic review — pending; publication — not started.
 
 ---
 
