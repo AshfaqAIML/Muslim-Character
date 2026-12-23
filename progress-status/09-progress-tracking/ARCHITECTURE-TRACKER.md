@@ -7,7 +7,7 @@
 
 Tracks the **architecture stage** separately from manuscript gates, per the master
 prompt's rule: never merge architecture and manuscript progress into one misleading
-percentage. Last updated: 22 December 2026.
+percentage. Last updated: 23 December 2026.
 
 **A07 consolidated outline reference:** `courses/A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/course_outline_document.md` — all sixteen chapter outlines and course-level requirements consolidated; this does not change the architecture tracker status (manuscript remains not started).
 
@@ -46,7 +46,7 @@ Legend: ✅ complete · 🔶 partial · — not applicable
 | D06 | ✅ | ✅ (1) | ✅ (15) | 14/15 initial drafts | None | OPEN | OPEN | OPEN | OPEN |
 | D07 | ✅ | ✅ (1) | ✅ (14) | 14/14 initial drafts | 28 SVG working assets | OPEN | OPEN | OPEN | OPEN |
 | D08 | ✅ | ✅ (1) | ✅ (14) | 14/14 initial drafts | 28 SVG working assets | OPEN | OPEN | OPEN | OPEN |
-| E01 | ✅ | ✅ (2) | ✅ (14) | — | None | OPEN | OPEN | OPEN | OPEN |
+| E01 | ✅ | ✅ (2) | ✅ (14) | 1/14 initial drafts | 2 SVG working visuals | OPEN | OPEN | OPEN | OPEN |
 | E02 | ✅ | ✅ (3) | ✅ (15) | — | None | OPEN | OPEN | OPEN | OPEN |
 | E03 | ✅ | ✅ (2) | ✅ (14) | — | None | OPEN | OPEN | OPEN | OPEN |
 | E04 | ✅ | ✅ (3) | ✅ (18) | — | None | OPEN | OPEN | OPEN | OPEN |
