@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E02
 
-This is the E02 course and manuscript workspace. Chapters 01–06 — *The Umayyad Period*, *The Abbasid Revolution*, *Abbasid Baghdad and Intellectual Institutions*, *The Development of Regional Muslim Dynasties*, *Muslim Spain and Al-Andalus* and *North African Muslim Societies* — now have initial expanded seven-file Urdu-first working packages committed. Chapters 07–15 remain at outline stage. No chapter has been approved or released as final teaching material.
+This is the E02 course and manuscript workspace. Chapters 01–07 — *The Umayyad Period*, *The Abbasid Revolution*, *Abbasid Baghdad and Intellectual Institutions*, *The Development of Regional Muslim Dynasties*, *Muslim Spain and Al-Andalus*, *North African Muslim Societies* and *The Fatimid and Ayyubid Periods* — now have initial expanded seven-file Urdu-first working packages committed. Chapters 08–15 remain at outline stage. No chapter has been approved or released as final teaching material.
 
 ## Documents
 
@@ -11,7 +11,7 @@ This is the E02 course and manuscript workspace. Chapters 01–06 — *The Umayy
 - Volume specifications and chapter outlines:
 
 - [Volume I — Umayyads and Abbasids](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 01–03 initial packages; Volume I drafting pass complete)
-- [Volume II — Regional Muslim Civilisations](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 04–06 initial packages; Chapters 07–09 outline-only)
+- [Volume II — Regional Muslim Civilisations](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 04–07 initial packages; Chapters 08–09 outline-only)
 - [Volume III — Ottoman, Safavid and Mughal Developments](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (6 chapter outlines)
 
 ## Quick facts
@@ -19,7 +19,7 @@ This is the E02 course and manuscript workspace. Chapters 01–06 — *The Umayy
 - Core textbook: *The Muslim World Through History: Dynasties, Societies and Intellectual Movements*
 - Planned volumes: 3 · Planned chapters: 15
 - Target age: 14–25 · Prerequisites: E01
-- Status: **Initial drafting underway — Chapters 01–06 of 15 have seven-file working packages; 0 approved manuscripts**
+- Status: **Initial drafting underway — Chapters 01–07 of 15 have seven-file working packages; 0 approved manuscripts**
 
 ## How to write a chapter here
 
@@ -32,10 +32,10 @@ This is the E02 course and manuscript workspace. Chapters 01–06 — *The Umayy
 
 ## Current production position — 23 December 2026
 
-- **Course progress:** 6/15 learner manuscripts, 6/15 instructor answer keys, 6/15 preliminary source registers and 12 original SVG working visuals.
+- **Course progress:** 7/15 learner manuscripts, 7/15 instructor answer keys, 7/15 preliminary source registers and 14 original SVG working visuals.
 - **Volume I:** 3/3 initial chapter packages; initial drafting pass complete.
-- **Volume II:** 3/6 initial chapter packages; Chapters 07–09 outline-only.
+- **Volume II:** 4/6 initial chapter packages; Chapters 08–09 outline-only.
 - **Volume III:** outline-only; no chapter manuscript packages yet.
-- **Review:** All Chapter 01–06 source entries remain UNVERIFIED; specialist, educational, Urdu/Arabic, safeguarding, accessibility, production and publication gates remain open.
-- **Next chapter:** Chapter 07 — *The Fatimid and Ayyubid Periods* (Volume II).
+- **Review:** All Chapter 01–07 source entries remain UNVERIFIED; specialist, educational, Urdu/Arabic, safeguarding, accessibility, production and publication gates remain open.
+- **Next chapter:** Chapter 08 — *The Mamluk World* (Volume II).
 - **Governance:** Proposed chapter-to-volume allocation (D-03) and proposed parts grouping (D-04) remain curriculum-owner decisions.
