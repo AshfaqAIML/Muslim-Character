@@ -3489,3 +3489,22 @@ Initial seven-file Urdu-first working package committed on `main`. The source re
 
 **Progress:** 1/14 E01 learner manuscripts, 1/14 answer keys, 1/14 preliminary source registers, 2 SVG working visuals, 0 approved. D-03 and D-04 remain open.
 **Next:** E01 Chapter 02 — *The Prophetic Mission and the First Muslims*.
+
+
+## E01 — Chapter 02: The Prophetic Mission and the First Muslims — 23 December 2026
+
+Initial seven-file Urdu-first working package committed on `main`. The package cross-references A07 Chapter 04 for the detailed first revelation and gives E01 its own social/community-formation lens. All source leads remain UNVERIFIED.
+
+- [ ] Verify Q02-01 to Q02-07 against the selected printed Mushaf, Kanz-ul-Iman and relevant tafsir.
+- [ ] Verify the selected Sahih al-Bukhari reports in chosen Arabic/Urdu editions; record exact numbering edition, narrator, text, translation, context and reviewer.
+- [ ] Collate Ibn Ishaq/Ibn Hisham, Ibn Sa'd and al-Tabari reports on earliest converts, women's participation, vulnerable believers and Dar al-Arqam; record exact edition, chain/report variants and pages.
+- [ ] Compare different meanings of “first” and preserve disagreements in the relative order of Abu Bakr, Ali and Zayd rather than making an unsupported single ranking.
+- [ ] Verify Dar al-Arqam's location, purpose, attendance and chronology as separate historical claims; inspect M02-02 in full.
+- [ ] Obtain early Islamic/sira and women's-history specialist review, along with qualified Sunni Hanafi/Ahl-e-Sunnat and Hadith review.
+- [ ] Complete Urdu/Arabic proofreading and age-suitability review for learners aged 11–25.
+- [ ] Check persecution language, learner safeguarding and the distinction between historical non-retaliation and modern help-seeking.
+- [ ] Validate and render both SVGs; inspect visual accuracy, XML, RTL/font fallback, accessibility, contrast and print sizes.
+- [ ] Complete all nine publication gates. No DOCX/PDF or website integration has been produced or approved.
+
+**Progress after Chapter 02:** 2/14 learner manuscripts, 2/14 instructor keys, 2/14 preliminary source registers, 4 SVG working visuals, 0 approved manuscripts. Volume I is 2/7. D-03 and D-04 remain open.
+**Next:** E01 Chapter 03 — *The Makkah Period*.
