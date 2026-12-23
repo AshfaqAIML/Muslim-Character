@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">عباسی انقلاب: خراسان سے عراق تک سیاسی اور فوجی پیش قدمی</title>
+  <desc id="desc">ایک غیر پیمائشی علاقائی خاکہ جو مرو اور خراسان سے مغرب کی جانب عباسی تحریک کے پھیلاؤ، عراق اور کوفہ میں عباسی خلافت کے اعلان، 750ء میں دریائے زاب کے قریب اموی شکست، اور 762ء میں بغداد کے قیام کو زمانی ترتیب میں دکھاتا ہے۔ یہ جدید سرحدوں یا یکساں حکومتی کنٹرول کا نقشہ نہیں۔</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#354a68"/>
+    </marker>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f7f4ec"/>
+      <stop offset="1" stop-color="#e9eef3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <text x="600" y="58" text-anchor="middle" font-size="32" font-family="Noto Naskh Arabic, serif" fill="#17283d">عباسی انقلاب: خطہ، پیش قدمی اور زمانی ترتیب</text>
+  <text x="600" y="91" text-anchor="middle" font-size="17" font-family="Arial, sans-serif" fill="#536277">Khurasan to Iraq · schematic, not to scale · 747–762 CE</text>
+
+  <path d="M160 260 Q280 170 410 240 T665 260 T980 250" fill="none" stroke="#a6b5c2" stroke-width="2" stroke-dasharray="7 7"/>
+  <path d="M230 430 Q390 355 520 430 T825 430 T1060 420" fill="none" stroke="#a6b5c2" stroke-width="2" stroke-dasharray="7 7"/>
+  <path d="M700 170 Q760 265 725 355 T780 560" fill="none" stroke="#9db3b5" stroke-width="20" opacity=".35"/>
+  <text x="790" y="360" font-size="16" fill="#49676d" font-family="Arial, sans-serif">دجلہ و فرات کا خطہ</text>
+
+  <rect x="70" y="160" width="300" height="440" rx="22" fill="#e8e1d4" stroke="#b7a98d" stroke-width="2"/>
+  <text x="220" y="196" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#4a3b2c">خراسان</text>
+  <text x="220" y="223" text-anchor="middle" font-size="15" fill="#695c4c">متنوع مشرقی صوبہ</text>
+  <circle cx="220" cy="330" r="48" fill="#fff" stroke="#a47736" stroke-width="4"/>
+  <text x="220" y="337" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#3d3429">مرو</text>
+  <text x="220" y="407" text-anchor="middle" font-size="17" fill="#5c5144">747ء: کھلی بغاوت</text>
+  <text x="220" y="441" text-anchor="middle" font-size="14" fill="#5c5144">دعوتی نیٹ ورک، فوجی اتحاد</text>
+  <text x="220" y="480" text-anchor="middle" font-size="14" fill="#5c5144">عرب و غیر عرب گروہ</text>
+  <text x="220" y="519" text-anchor="middle" font-size="13" fill="#5c5144">سرحدیں اور کنٹرول یکساں نہیں</text>
+
+  <rect x="430" y="160" width="300" height="440" rx="22" fill="#e2e9e9" stroke="#8ba8a7" stroke-width="2"/>
+  <text x="580" y="196" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#24464a">عراق</text>
+  <circle cx="580" cy="330" r="48" fill="#fff" stroke="#42727a" stroke-width="4"/>
+  <text x="580" y="338" text-anchor="middle" font-size="24" font-family="Noto Naskh Arabic, serif" fill="#24464a">کوفہ</text>
+  <text x="580" y="407" text-anchor="middle" font-size="17" fill="#355b60">749ء: خلافت کا اعلان</text>
+  <text x="580" y="441" text-anchor="middle" font-size="14" fill="#355b60">ابو العباس کی بیعت</text>
+  <circle cx="580" cy="520" r="35" fill="#fff" stroke="#a47736" stroke-width="3"/>
+  <text x="580" y="526" text-anchor="middle" font-size="19" font-family="Noto Naskh Arabic, serif" fill="#3d3429">بغداد</text>
+  <text x="580" y="576" text-anchor="middle" font-size="14" fill="#355b60">762ء: منصور کا نیا مرکز</text>
+
+  <rect x="790" y="160" width="340" height="440" rx="22" fill="#efe2df" stroke="#c79b8c" stroke-width="2"/>
+  <text x="960" y="196" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#5a3028">شام اور بالائی عراق</text>
+  <circle cx="960" cy="330" r="48" fill="#fff" stroke="#a84c3d" stroke-width="4"/>
+  <text x="960" y="337" text-anchor="middle" font-size="24" font-family="Noto Naskh Arabic, serif" fill="#5a3028">زاب</text>
+  <text x="960" y="407" text-anchor="middle" font-size="17" fill="#6d4037">750ء: اموی شکست</text>
+  <text x="960" y="441" text-anchor="middle" font-size="14" fill="#6d4037">مروان ثانی کا اقتدار ختم</text>
+  <text x="960" y="490" text-anchor="middle" font-size="14" fill="#6d4037">علاقائی تبدیلی بتدریج</text>
+  <text x="960" y="529" text-anchor="middle" font-size="13" fill="#6d4037">ہر مقام پر ایک وقت میں یکساں</text>
+  <text x="960" y="552" text-anchor="middle" font-size="13" fill="#6d4037">انتظامی قبضہ مراد نہیں</text>
+
+  <path d="M272 330 C360 285 435 285 532 330" stroke="#354a68" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M632 330 C735 285 825 285 912 330" stroke="#354a68" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+  <text x="405" y="272" text-anchor="middle" font-size="16" fill="#354a68">مغربی پیش قدمی</text>
+  <text x="770" y="272" text-anchor="middle" font-size="16" fill="#354a68">فوجی فیصلہ</text>
+
+  <rect x="90" y="640" width="1020" height="72" rx="14" fill="#fff" stroke="#c5ced6"/>
+  <text x="600" y="670" text-anchor="middle" font-size="16" font-family="Noto Naskh Arabic, serif" fill="#25374b">اہم احتیاط: یہ سیاسی و فوجی ترتیب کا تعلیمی خاکہ ہے، جدید نقشہ یا قطعی سرحدی نقشہ نہیں۔</text>
+  <text x="600" y="695" text-anchor="middle" font-size="13" fill="#526275">Source basis: preliminary register C02-01–04, M02-01–02; all entries remain UNVERIFIED pending collation.</text>
+</svg>
