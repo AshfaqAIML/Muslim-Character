@@ -1,3 +1,15 @@
+### D07 — Chapter 05 initial Urdu-first working package — 23 December 2026
+
+**Riba and Its Jurisprudential Understanding (ربا اور اس کی فقہی تشریح)** now has an initial seven-file working package on main: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, package README and pending-work checklist. The controlling Chapter 05 outline, Volume I index, D07 course README and architecture, book specification and consolidated outline have been updated.
+
+The manuscript follows the three outline topics: (1) the Qur'anic prohibition, riba al-fadl and riba al-nasi'ah, and the six-commodities exchange reports; (2) exploitation of need, money's economic functions and careful separation of legal cause from wisdom; and (3) modern loans, credit cards, conventional mortgages and contract-first evaluation of Islamic finance alternatives. It makes clear that the two-type map is an introductory teaching framework and not an exhaustive taxonomy in every classical work. No personal financial fatwa or product certification is provided.
+
+Digital Qur'an, Hadith and IIFA institutional locators were checked and recorded: Qur'an 2:275–280, 3:130 and 4:161; Sahih Muslim 1587c and 1598; Sahih al-Bukhari 2174; IIFA Resolutions 10 (10/2), 108 (2/12), 139 (5/15) and 136 (2/15). No exact Qur'anic or Hadith wording is quoted. Printed Mushaf/Kanz-ul-Iman/tafsir and Hadith collation, classical Hanafi editions, qualified scholarly interpretation and Islamic-finance specialist review remain open.
+
+**D07 baseline after Chapter 05:** 5/14 learner manuscripts, 5/14 instructor keys, 5/14 preliminary source registers, 10 original SVG working visuals; **0 approved manuscripts**. Chapters 06–14 remain outline-only. No DOCX/PDF was generated.
+
+---
+
 ### D07 — Chapter 04 initial Urdu-first working package — 23 December 2026
 
 **Trade, Contracts and Trust (تجارت، معاہدات اور امانت)** now has an initial seven-file working package on main: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, package README and pending-work checklist. The controlling Chapter 04 outline, Volume I index, D07 course README and architecture, book specification and consolidated outline have been updated.
