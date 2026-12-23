@@ -3469,3 +3469,23 @@ Initial seven-file Urdu-first working package committed on 22 December 2026. Pen
 ## Current D05 baseline — 22 December 2026
 
 After Chapter 06, D05 has 6/15 initial learner manuscripts, 6/15 instructor keys, 6/15 preliminary source registers and 12 original SVG working visuals. None is approved. Chapters 07–15 remain outline-only.
+
+
+## E01 — Chapter 01: Arabia Before Islam — 23 December 2026
+
+Initial seven-file Urdu-first working package committed on `main`. The source register is preliminary; every entry remains UNVERIFIED.
+
+- [ ] Collate Qur'an locators Q01-01 to Q01-05 against the selected printed Mushaf, Kanz-ul-Iman edition and relevant tafsir; record edition, printing, page/section and reviewer.
+- [ ] Verify early historical reports individually in the selected printed editions of Ibn Ishaq/Ibn Hisham, Ibn Sa'd, al-Tabari and al-Baladhuri; document transmission, variants and report-level limitations.
+- [ ] Inspect the full academic sources and bibliographies listed in the Chapter 01 source register; confirm all metadata and exact page/section references.
+- [ ] Obtain Early Islamic/Late Antique, South Arabian/Himyar, Arabian epigraphy/language and trade-history specialist review; specifically review Yemen chronology, frontier networks, Makkah trade debate, religious diversity and language/script distinction.
+- [ ] Obtain qualified Sunni Hanafi/South Asian Ahl-e-Sunnat review of religious framing, hanif terminology, Qur'anic locators and the Ibrahim–Ismail lineage tradition.
+- [ ] Verify all gender/slavery/female-infanticide wording; do not generalise social practice or prevalence from limited reports.
+- [ ] Complete Urdu/Arabic proofreading, age-suitability and educational review; align assessment and map activity with Chapter 01 outcomes.
+- [ ] Complete safeguarding review; no learner may be required to disclose personal or family experiences.
+- [ ] Validate SVG geography and XML; render both visuals and inspect typography, contrast, RTL compatibility, screen-reader descriptions and print scaling.
+- [ ] Complete all nine publication gates, including source, scholarly, educational, language, safeguarding, answer-key, illustration/accessibility and release approval.
+- [ ] Retain the A07/E01 boundary: A07 owns detailed Prophetic biography; E01 owns broader community and regional history.
+
+**Progress:** 1/14 E01 learner manuscripts, 1/14 answer keys, 1/14 preliminary source registers, 2 SVG working visuals, 0 approved. D-03 and D-04 remain open.
+**Next:** E01 Chapter 02 — *The Prophetic Mission and the First Muslims*.
