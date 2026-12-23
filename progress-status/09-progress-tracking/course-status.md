@@ -1,3 +1,15 @@
+### D07 — Chapter 11 initial Urdu-first working package — 23 December 2026
+
+**Employment and Professional Responsibility (ملازمت اور پیشہ ورانہ ذمہ داری)** now has an initial seven-file working package on main: Urdu-first learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-first SVG visuals, package README and chapter-specific pending-work checklist. The Chapter 11 outline, Volume I package index, D07 course README and architecture, book specification, consolidated outline, central course directory, master architecture, progress dashboard, architecture tracker, pending-work ledger and changelog have been updated.
+
+The manuscript follows all controlling outline topics: (1) employer/employee mutual duties, clear job terms, fair and timely wage, rest, respect, honest work and resource care; (2) wage-gap fairness, harassment/safety, and evidence-based whistleblowing; and (3) professional amanah in time, information and influence, conflict-of-interest disclosure, and a personal dua for barakah. The famous “wage before the sweat dries” report is identified as Sunan Ibn Majah 2443 with grading disagreement. Sahih al-Bukhari 2270 is used as the stronger direct locator for withholding a worker's due wage. Muslim 1661a is carefully contextualised in its historical slavery setting.
+
+The chapter does not treat every pay difference as injustice, does not instruct indiscriminate public disclosure, and does not ask learners to disclose real salaries, employer names or private complaints. India's 2013 POSH Act and the 2025–26 Labour Codes status are explicitly jurisdiction-scoped examples; current India/J&K legal review remains open. Qur'anic and Hadith locators have been checked digitally, but printed-source collation, grading review, classical Hanafi research, specialist scholarly review, educational/safeguarding review, Urdu proofreading, SVG rendering and publication approval remain OPEN. No DOCX/PDF was generated.
+
+**D07 progress after Chapter 11:** 11/14 learner manuscripts, 11/14 instructor keys, 11/14 preliminary source registers and 22 original SVG working visuals; **0 approved manuscripts**. Chapters 12–14 remain outline-only.
+
+---
+
 ### D07 — Chapter 10 initial Urdu-first working package — 23 December 2026
 
 **Business Ethics and Consumer Rights (کاروباری اخلاق اور صارفین کے حقوق)** now has an initial seven-file working package on main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG visuals, package README and chapter-specific pending-work checklist. The Chapter 10 outline, Volume I index, D07 course README and architecture, book specification, consolidated chapters outline, central course directory, master architecture, progress dashboard and trackers have been updated.
