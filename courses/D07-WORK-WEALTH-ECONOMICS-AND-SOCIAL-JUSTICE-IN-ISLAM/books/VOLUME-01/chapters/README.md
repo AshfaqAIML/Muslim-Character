@@ -19,10 +19,20 @@
 | 08 | Sadaqah, Waqf and Social Welfare | [Learner manuscript](CHAPTER-08-SADAQAH-WAQF-AND-SOCIAL-WELFARE.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 09 | Inheritance and Family Wealth | [Learner manuscript](CHAPTER-09-INHERITANCE-AND-FAMILY-WEALTH.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 10 | Business Ethics and Consumer Rights | [Learner manuscript](CHAPTER-10-BUSINESS-ETHICS-AND-CONSUMER-RIGHTS.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 11 | Employment and Professional Responsibility | [Outline](../chapter-outlines/CHAPTER-11-OUTLINE.md) | — | — | 0 | Outline only |
+| 11 | Employment and Professional Responsibility | [Learner manuscript](CHAPTER-11-EMPLOYMENT-AND-PROFESSIONAL-RESPONSIBILITY.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 12 | Modern Banking and Financial Products | [Outline](../chapter-outlines/CHAPTER-12-OUTLINE.md) | — | — | 0 | Outline only |
 | 13 | Entrepreneurship and Economic Contribution | [Outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | 0 | Outline only |
 | 14 | Poverty, Inequality and Social Justice | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
+
+## Chapter 11 package
+
+- [Package README](CHAPTER-11-README.md)
+- [Pending work](pending-work/CHAPTER-11-PENDING-WORK.md)
+- [Mutual duties table](visuals/CHAPTER-11-MUTUAL-DUTIES-TABLE.svg)
+- [Professional amanah pledge template](visuals/CHAPTER-11-AMANAH-PLEDGE-TEMPLATE.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-11-OUTLINE.md)
+
+The chapter explains employer and employee mutual duties, wage clarity and payment, capability and trust, workplace pay fairness, harassment prevention and safe reporting, whistleblowing, professional time/data/authority as amanah, and conflict-of-interest disclosure. The Ibn Majah 2443 report is presented with grading disagreement; Bukhari 2270 is the stronger direct wage-withholding reference. India legal examples are expressly jurisdiction-scoped. All source, specialist, educational, legal and production reviews remain open.
 
 ## Chapter 10 package
 
