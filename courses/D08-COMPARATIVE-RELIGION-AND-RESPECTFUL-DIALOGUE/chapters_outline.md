@@ -309,7 +309,7 @@ Why it belongs here: the chapter carries its part's purpose — introduce religi
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Foundations of Religious Diversity (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 16–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first seven-file working package committed — review pending.
 
 **Educational purpose**
 
