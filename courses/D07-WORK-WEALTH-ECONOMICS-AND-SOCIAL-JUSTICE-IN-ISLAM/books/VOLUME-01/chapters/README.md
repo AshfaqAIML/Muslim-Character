@@ -2,7 +2,8 @@
 ## Halal Livelihood: Islamic Economics, Financial Responsibility and Social Justice
 
 **Volume:** I of I · **Planned chapters:** 14  
-**Current production state:** Chapters 01–13 have initial Urdu-first seven-file working packages; Chapter 14 remains outline-only.  
+**Current production state:** Chapters 01–14 have initial Urdu-first seven-file working packages.  
+**Approval state:** No D07 manuscript has been approved.  
 **Approval state:** No D07 manuscript has been approved.
 
 ## Chapter status
@@ -22,7 +23,17 @@
 | 11 | Employment and Professional Responsibility | [Learner manuscript](CHAPTER-11-EMPLOYMENT-AND-PROFESSIONAL-RESPONSIBILITY.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 12 | Modern Banking and Financial Products | [Learner manuscript](CHAPTER-12-MODERN-BANKING-AND-FINANCIAL-PRODUCTS.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 13 | Entrepreneurship and Economic Contribution | [Learner manuscript](CHAPTER-13-ENTREPRENEURSHIP-AND-ECONOMIC-CONTRIBUTION.md) | [Answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-13-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 14 | Poverty, Inequality and Social Justice | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
+| 14 | Poverty, Inequality and Social Justice | [Learner manuscript](CHAPTER-14-POVERTY-INEQUALITY-AND-SOCIAL-JUSTICE.md) | [Answer key](answer-keys/CHAPTER-14-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-14-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
+
+## Chapter 14 package
+
+- [Package README](CHAPTER-14-README.md)
+- [Pending work](pending-work/CHAPTER-14-PENDING-WORK.md)
+- [Poverty causes map](visuals/CHAPTER-14-POVERTY-CAUSES-MAP.svg)
+- [Anti-poverty toolkit diagram](visuals/CHAPTER-14-ANTI-POVERTY-TOOLKIT-DIAGRAM.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-14-OUTLINE.md)
+
+The package covers absolute, relative and multidimensional poverty; dignity and privacy; the complementary roles and boundaries of zakat, sadaqah, waqf, qard hasan, public social protection and community institutions; empowerment without coercion; and respectful advocacy. It includes the practical activity of studying an anti-poverty organisation. Detailed Hanafi zakat, waqf/sadaqah and debt rulings remain in Chapters 07, 08 and 06 respectively. All source and review gates remain open.
 
 ## Chapter 13 package
 
