@@ -46,7 +46,7 @@ Legend: ✅ complete · 🔶 partial · — not applicable
 | D06 | ✅ | ✅ (1) | ✅ (15) | 14/15 initial drafts | None | OPEN | OPEN | OPEN | OPEN |
 | D07 | ✅ | ✅ (1) | ✅ (14) | 14/14 initial drafts | 28 SVG working assets | OPEN | OPEN | OPEN | OPEN |
 | D08 | ✅ | ✅ (1) | ✅ (14) | 14/14 initial drafts | 28 SVG working assets | OPEN | OPEN | OPEN | OPEN |
-| E01 | ✅ | ✅ (2) | ✅ (14) | 2/14 initial drafts | 4 SVG working visuals | OPEN | OPEN | OPEN | OPEN |
+| E01 | ✅ | ✅ (2) | ✅ (14) | 3/14 initial drafts | 6 SVG working visuals | OPEN | OPEN | OPEN | OPEN |
 | E02 | ✅ | ✅ (3) | ✅ (15) | — | None | OPEN | OPEN | OPEN | OPEN |
 | E03 | ✅ | ✅ (2) | ✅ (14) | — | None | OPEN | OPEN | OPEN | OPEN |
 | E04 | ✅ | ✅ (3) | ✅ (18) | — | None | OPEN | OPEN | OPEN | OPEN |
