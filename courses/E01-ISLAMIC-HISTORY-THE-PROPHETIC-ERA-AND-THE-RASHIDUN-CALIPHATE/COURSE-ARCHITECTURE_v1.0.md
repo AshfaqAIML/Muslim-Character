@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 11–25
 - **Prerequisites:** A07
 - **Primary discipline:** Early Islamic history
-- **Course status:** Planned — no manuscript
+- **Course status:** Initial drafting underway — Chapters 01–02 have working packages; 0 approved
 
 ## Course Description
 
@@ -88,3 +88,8 @@ Historical disputes and Islamic history (specialist scholarly review required)
 
 Publication gates: Books & Manuscript Catalogue §8 (nine gates). A coding agent may
 never declare religious content approved.
+
+
+## Current production note — 23 December 2026
+
+Initial Urdu-first working packages are committed for Chapters 01–02. The course has 2/14 learner manuscripts, 2/14 instructor keys, 2/14 preliminary source registers and 4 SVG working visuals; 0 manuscripts are approved. All source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions.
