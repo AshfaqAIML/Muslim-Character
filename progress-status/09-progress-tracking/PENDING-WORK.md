@@ -1,3 +1,22 @@
+## D07 Chapter 06 — Debt, Loans and Repayment
+
+Initial Urdu-first seven-file working package committed on 23 December 2026. All items remain OPEN:
+- [ ] Verify Al-Baqarah 2:280 and 2:282 against the selected printed Mushaf, Kanz-ul-Iman and relevant Ahl-e-Sunnat tafsir; confirm the precise context and Urdu rendering.
+- [ ] Compare Sahih al-Bukhari 2387, 2397, 2393 and 2400 and Sahih Muslim 1563a against selected printed editions; record narrator, book/chapter, numbering edition, exact Arabic wording, Urdu translation, grading authority and commentary.
+- [ ] Obtain qualified Barelvi Hanafi/Ahl-e-Sunnat review of qard, qard hasan, repayment of equivalent, stipulated benefit, voluntary improvement in repayment, debt remission, guarantee, collateral and the scope of debt documentation.
+- [ ] Collate exact editions and passages from Al-Hidayah, Bada'i al-Sana'i, Radd al-Muhtar, Al-Fatawa al-Hindiyyah and Al-Asl; do not invent publisher, edition, volume or page details.
+- [ ] Obtain Islamic-finance specialist review of debt consolidation, restructuring and differences among qard, deferred sale price, lease liabilities and guarantees.
+- [ ] Obtain India-specific legal/financial review before making claims about enforceability, insolvency, regulated debt counselling, collection practices, credit reporting or digital records.
+- [ ] Keep the debt-to-income ratio descriptive; do not imply a universal safe threshold or provide personal financial recommendations.
+- [ ] Ensure hardship examples do not frame illness, unstable income, disability, caregiving or emergencies as moral failure.
+- [ ] Complete educational, Urdu/Arabic, privacy and safeguarding review; no student should be asked to disclose real family debt, income, bank details or financial conflict.
+- [ ] Inspect both SVGs in browser, mobile and print layouts; complete contrast, screen-reader and Urdu RTL checks.
+- [ ] Read back all seven package files and updated integration records; verify relative links and SVG XML/title/description/aria-labelledby/tag balance.
+
+**D07 baseline after Chapter 06:** 6/14 initial learner manuscripts, 6/14 instructor keys, 6/14 preliminary source registers, 12 original SVG working visuals; **0 approved manuscripts**. Chapters 07–14 remain outline-only. No DOCX/PDF was generated.
+
+---
+
 ## D07 Chapter 05 — Riba and Its Jurisprudential Understanding
 
 Initial Urdu-first seven-file working package committed on 23 December 2026. All items remain OPEN:
