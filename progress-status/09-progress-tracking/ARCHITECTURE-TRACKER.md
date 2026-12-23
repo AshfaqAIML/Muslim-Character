@@ -44,7 +44,7 @@ Legend: ✅ complete · 🔶 partial · — not applicable
 | D04 | ✅ | ✅ (2) | ✅ (16; Ch. 12–16 detailed teaching plans expanded) | 16/16 initial drafts | None | OPEN | OPEN | OPEN | OPEN |
 | D05 | ✅ | ✅ (1) | ✅ (15) | 15/15 initial drafts | None | OPEN | OPEN | OPEN | OPEN |
 | D06 | ✅ | ✅ (1) | ✅ (15) | 14/15 initial drafts | None | OPEN | OPEN | OPEN | OPEN |
-| D07 | ✅ | ✅ (1) | ✅ (14) | 6/14 initial drafts | 12 SVG working assets | OPEN | OPEN | OPEN | OPEN |
+| D07 | ✅ | ✅ (1) | ✅ (14) | 7/14 initial drafts | 14 SVG working assets | OPEN | OPEN | OPEN | OPEN |
 | D08 | ✅ | ✅ (1) | ✅ (14) | — | None | OPEN | OPEN | OPEN | OPEN |
 | E01 | ✅ | ✅ (2) | ✅ (14) | — | None | OPEN | OPEN | OPEN | OPEN |
 | E02 | ✅ | ✅ (3) | ✅ (15) | — | None | OPEN | OPEN | OPEN | OPEN |
