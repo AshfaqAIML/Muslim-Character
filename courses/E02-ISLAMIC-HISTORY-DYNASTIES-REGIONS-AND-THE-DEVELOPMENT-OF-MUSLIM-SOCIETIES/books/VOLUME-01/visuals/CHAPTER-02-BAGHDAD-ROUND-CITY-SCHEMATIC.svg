@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" role="img" aria-labelledby="title desc">
+  <title id="title">بغداد کا ابتدائی مدور شہر: ایک تدریسی خاکہ</title>
+  <desc id="desc">منصور کے دور میں 762ء میں قائم ہونے والے بغداد کے ابتدائی مدور مرکزی منصوبے کا غیر پیمائشی تعلیمی خاکہ۔ مرکز میں محل اور جامع مسجد، اس کے گرد انتظامی و فوجی حلقہ، اور چار سمتوں میں کوفہ، بصرہ، خراسان اور شام کے دروازے دکھائے گئے ہیں۔ یہ آثارِ قدیمہ کا درست پیمانے والا نقشہ نہیں۔</desc>
+  <defs>
+    <radialGradient id="paper">
+      <stop offset="0" stop-color="#fbfaf6"/>
+      <stop offset="1" stop-color="#e8edf0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1000" height="900" fill="url(#paper)"/>
+  <text x="500" y="56" text-anchor="middle" font-size="31" font-family="Noto Naskh Arabic, serif" fill="#182d42">بغداد کا ابتدائی مدور شہر</text>
+  <text x="500" y="88" text-anchor="middle" font-size="17" font-family="Arial, sans-serif" fill="#5d6a77">Madinat al-Salam · founded 762 CE · schematic, not to scale</text>
+
+  <circle cx="500" cy="455" r="300" fill="#efe7d7" stroke="#8a7655" stroke-width="18"/>
+  <circle cx="500" cy="455" r="246" fill="#dce7e6" stroke="#688886" stroke-width="3"/>
+  <circle cx="500" cy="455" r="174" fill="#f7f1e6" stroke="#ad956c" stroke-width="3"/>
+  <circle cx="500" cy="455" r="100" fill="#e4d7bd" stroke="#816a49" stroke-width="4"/>
+
+  <path d="M500 155 L500 245 M500 665 L500 755 M200 455 L300 455 M700 455 L800 455" stroke="#8a7655" stroke-width="20" stroke-linecap="round"/>
+  <path d="M500 155 L500 245 M500 665 L500 755 M200 455 L300 455 M700 455 L800 455" stroke="#f7f1e6" stroke-width="9" stroke-linecap="round"/>
+
+  <rect x="437" y="392" width="126" height="65" rx="10" fill="#fff" stroke="#6e5437" stroke-width="3"/>
+  <text x="500" y="419" text-anchor="middle" font-size="21" font-family="Noto Naskh Arabic, serif" fill="#45351f">محلِ خلیفہ</text>
+  <text x="500" y="442" text-anchor="middle" font-size="13" fill="#69563d">Palace</text>
+
+  <rect x="437" y="470" width="126" height="58" rx="10" fill="#fff" stroke="#527578" stroke-width="3"/>
+  <text x="500" y="495" text-anchor="middle" font-size="20" font-family="Noto Naskh Arabic, serif" fill="#284b50">جامع مسجد</text>
+  <text x="500" y="516" text-anchor="middle" font-size="12" fill="#46686b">Congregational mosque</text>
+
+  <text x="500" y="300" text-anchor="middle" font-size="20" font-family="Noto Naskh Arabic, serif" fill="#315b5b">انتظامی اور دفتری حلقہ</text>
+  <text x="500" y="322" text-anchor="middle" font-size="13" fill="#56716f">Administrative precinct</text>
+  <text x="500" y="605" text-anchor="middle" font-size="19" font-family="Noto Naskh Arabic, serif" fill="#725a36">فوجی اور خدمتی حصے</text>
+  <text x="500" y="627" text-anchor="middle" font-size="13" fill="#7a684a">Military and service areas</text>
+  <text x="500" y="710" text-anchor="middle" font-size="15" fill="#5d6a77">شہر کی بیرونی دیوار اور داخلی راستے</text>
+
+  <rect x="418" y="126" width="164" height="55" rx="12" fill="#fff" stroke="#8a7655" stroke-width="2"/>
+  <text x="500" y="151" text-anchor="middle" font-size="19" font-family="Noto Naskh Arabic, serif" fill="#45351f">باب خراسان</text>
+  <text x="500" y="170" text-anchor="middle" font-size="12" fill="#69563d">Khurasan Gate</text>
+
+  <rect x="418" y="738" width="164" height="55" rx="12" fill="#fff" stroke="#8a7655" stroke-width="2"/>
+  <text x="500" y="763" text-anchor="middle" font-size="19" font-family="Noto Naskh Arabic, serif" fill="#45351f">باب بصرہ</text>
+  <text x="500" y="782" text-anchor="middle" font-size="12" fill="#69563d">Basra Gate</text>
+
+  <rect x="94" y="427" width="164" height="55" rx="12" fill="#fff" stroke="#8a7655" stroke-width="2"/>
+  <text x="176" y="452" text-anchor="middle" font-size="19" font-family="Noto Naskh Arabic, serif" fill="#45351f">باب کوفہ</text>
+  <text x="176" y="471" text-anchor="middle" font-size="12" fill="#69563d">Kufa Gate</text>
+
+  <rect x="742" y="427" width="164" height="55" rx="12" fill="#fff" stroke="#8a7655" stroke-width="2"/>
+  <text x="824" y="452" text-anchor="middle" font-size="19" font-family="Noto Naskh Arabic, serif" fill="#45351f">باب شام</text>
+  <text x="824" y="471" text-anchor="middle" font-size="12" fill="#69563d">Syria Gate</text>
+
+  <path d="M500 112 L500 125 M500 795 L500 814 M80 455 L93 455 M907 455 L920 455" stroke="#354a68" stroke-width="2"/>
+  <text x="500" y="839" text-anchor="middle" font-size="16" font-family="Noto Naskh Arabic, serif" fill="#263b50">یہ نقشہ ابتدائی مرکزی منصوبے کا تعلیمی نمونہ ہے، مکمل تاریخی شہر کا نقشہ نہیں۔</text>
+  <text x="500" y="866" text-anchor="middle" font-size="13" fill="#5d6a77">Gate placement and geometry are schematic; verify against the selected archaeological and textual study.</text>
+</svg>
