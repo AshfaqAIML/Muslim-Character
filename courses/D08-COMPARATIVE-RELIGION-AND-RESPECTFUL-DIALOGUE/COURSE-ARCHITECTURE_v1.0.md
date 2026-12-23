@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 16–25
 - **Prerequisites:** A02, D01 and D04
 - **Primary discipline:** Comparative religion and interfaith studies
-- **Course status:** Chapters 01–12 initial Urdu-first packages committed (12/14); Chapters 13–14 outline-only; review pending
+- **Course status:** Chapters 01–13 initial Urdu-first packages committed (13/14); Chapter 14 outline-only; review pending
 
 ## Course Description
 
