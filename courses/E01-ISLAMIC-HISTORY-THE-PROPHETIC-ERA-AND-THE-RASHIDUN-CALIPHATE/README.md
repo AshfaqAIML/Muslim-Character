@@ -2,14 +2,14 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E01
 
-This is the E01 course and manuscript workspace. Initial Urdu-first working packages are committed for Chapters 01–06: **Arabia Before Islam**, **The Prophetic Mission and the First Muslims**, **The Makkah Period**, **The Hijrah and the Madinah Community**, **The Constitution and Social Organisation of Madinah**, and **Major Events During the Prophetic Period**. Chapters 07–14 remain at outline stage. No chapter has been approved or released as final teaching material.
+This is the E01 course and manuscript workspace. Initial Urdu-first working packages are committed for Chapters 01–07: **Arabia Before Islam**, **The Prophetic Mission and the First Muslims**, **The Makkah Period**, **The Hijrah and the Madinah Community**, **The Constitution and Social Organisation of Madinah**, **Major Events During the Prophetic Period**, and **The Farewell Pilgrimage and Prophetic Legacy**. Chapters 08–14 remain at outline stage. No chapter has been approved or released as final teaching material.
 
 ## Documents
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
 
-- [Volume I — The Prophetic Community](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 01–06 initial packages; Chapter 07 outline-only) · [Volume I chapter index](books/VOLUME-01/chapters/README.md)
+- [Volume I — The Prophetic Community](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapters 01–07 initial packages) · [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 - [Volume II — The Rashidun Caliphate and Early Institutions](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (7 chapter outlines)
 
 ## Quick facts
@@ -17,7 +17,7 @@ This is the E01 course and manuscript workspace. Initial Urdu-first working pack
 - Core textbook: *The Making of the Muslim Ummah: From Revelation to the Rashidun Era*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 11–25 · Prerequisites: A07
-- Status: **Initial drafting underway — Chapters 01–06 of 14 have seven-file working packages; 0 approved manuscripts**
+- Status: **Initial drafting underway — Chapters 01–07 of 14 have seven-file working packages; 0 approved manuscripts**
 
 ## How to write a chapter here
 
@@ -30,11 +30,11 @@ This is the E01 course and manuscript workspace. Initial Urdu-first working pack
 
 ## Current production position — 23 December 2026
 
-- **Course progress:** 6/14 learner working manuscripts, 6/14 instructor answer keys, 6/14 preliminary source registers and 12 original SVG working visuals.
-- **Volume I:** 6/7 initial chapter packages; Chapter 07 remains outline-only.
+- **Course progress:** 7/14 learner working manuscripts, 7/14 instructor answer keys, 7/14 preliminary source registers and 14 original SVG working visuals.
+- **Volume I:** 7/7 initial chapter packages; Volume I's initial package phase is complete.
 - **Volume II:** Chapters 08–14 remain outline-only.
 - **Review:** All sources remain UNVERIFIED; scholarly, educational, Urdu/Arabic, safeguarding, accessibility, production and publication gates remain open.
-- **Next chapter:** Chapter 07 — *The Farewell Pilgrimage and Prophetic Legacy*.
+- **Next chapter:** Chapter 08 — *Abu Bakr al-Siddiq and Early Leadership*.
 - **Governance:** The proposed chapter-to-volume allocation (D-03) and proposed parts grouping (D-04) remain curriculum-owner decisions.
 
 ## Chapter 02 production note — 23 December 2026
@@ -57,3 +57,8 @@ This is the E01 course and manuscript workspace. Initial Urdu-first working pack
 ## Chapter 06 production note — 23 December 2026
 
 *Major Events During the Prophetic Period — عہدِ نبوی کے اہم واقعات* now has an initial seven-file Urdu-first working package. It follows the approved outline's three units: Badr, Uhud, Khandaq and Hudaybiyyah in sequence; later Madinan events including Khaybar, Fath Makkah, Hunayn, Ta'if, Tabuk and tribal delegations; and strategy lessons on patience, consultation, order, diplomacy and treaty observance. The manuscript uses broad chronology, distinguishes Qur'anic context from later Seerah detail, does not present Tabuk as a pitched battle, and preserves the boundary with Chapter 07's Farewell Pilgrimage. All source entries remain UNVERIFIED; all specialist and publication gates remain open.
+
+
+## Chapter 07 production note — 23 December 2026
+
+*The Farewell Pilgrimage and Prophetic Legacy — حجۃ الوداع اور نبوی میراث* now has an initial seven-file Urdu-first working package. It covers the Farewell Hajj, reported address themes, the distinct Muslim 1218a and Muwatta Malik Book/Sunnah transmission forms, the final illness and prayer leadership, the Monday passing and reported age, Abu Bakr's public address, Saqifah and the Prophetic legacy. The chapter does not merge distinct sermon reports or present the succession process as a modern election. All source entries remain UNVERIFIED; specialist, educational, language, safeguarding, accessibility and publication gates remain open.
