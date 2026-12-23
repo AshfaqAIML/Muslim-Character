@@ -6,12 +6,12 @@
 - **Course Title:** Islamic History in South Asia: Scholars, Societies and Institutions
 - **School:** School E — Islamic Civilisation, Leadership and the Future
 - **Book Title:** Islam in South Asia: Intellectual Heritage, Society and Historical Transformation
-- **Volume:** I
+- **Volume:** I (proposed allocation; decision D-03 remains open)
 - **Chapter Number:** 1
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package committed; review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status:** An initial learner manuscript, separate answer key, preliminary source register, chapter README, pending-work checklist and two original SVG working visuals are committed. This is not scholarly approval or publication clearance. All source-register entries remain UNVERIFIED.
 
 ## Chapter Purpose
 
@@ -74,8 +74,8 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 ## Visual Resources
 
-- Contact map
-- Evidence types table
+- Contact map — [working visual](../chapters/visuals/CHAPTER-01-EARLY-CONTACT-REGIONS-AND-EVIDENCE.svg)
+- Evidence types table — integrated into the learner manuscript and visual package.
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
@@ -87,13 +87,25 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
-## Future Chapter Development
+## Production package
 
-- Full manuscript: Not started
-- Source collation: Not started
+- [Learner manuscript](../chapters/CHAPTER-01-EARLY-MUSLIM-CONTACTS-WITH-SOUTH-ASIA.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Pending-work checklist](../chapters/pending-work/CHAPTER-01-PENDING-WORK.md)
+- [Second visual — political presence and social Islamisation](../chapters/visuals/CHAPTER-01-POLITICAL-PRESENCE-AND-SOCIAL-ISLAMISATION.svg)
+- [Production README](../chapters/CHAPTER-01-README.md)
+
+## Future Chapter Development and Review
+
+- Initial learner manuscript: Committed — first editorial draft
+- Separate answer key: Committed — first draft
+- Preliminary source register: Committed — all entries UNVERIFIED
+- Historical source collation: Not started
 - Scholarly review: Not started
 - Educational review: Not started
-- Editorial review: Not started
+- Editorial/Urdu review: Not started
+- Accessibility and final RTL layout: Not started
 - Publication: Not started
 
 ## Editorial Notes
@@ -102,3 +114,4 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+- The Volume I placement is provisional under D-03; D-04's parts grouping also remains open.
