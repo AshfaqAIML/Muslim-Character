@@ -718,6 +718,7 @@ Why it belongs here: the chapter carries its part's purpose — zakat, sadaqah, 
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals committed for this chapter: Zakat Role Diagram and Annual Zakat Worksheet.
+- A08 — Hanafi Fiqh: Worship and Everyday Muslim Practice, Chapter 10 — Zakat and Financial Responsibility — the detailed practical Hanafi fiqh reference for nisab, haul, asset calculations, liabilities and recipient eligibility. D07 focuses on the wider socioeconomic and ethical dimensions and does not replace A08's rulings.
 - Working editorial boundaries: Chapter 06 owns debt obligations and repayment; Chapter 07 discusses debt only where the Qur'anic recipient category of ghārimīn and calculation questions require it. Chapter 08 owns voluntary sadaqah, waqf and social welfare; Chapter 07 focuses on obligatory zakat. Chapter 09 owns inheritance and family-wealth division. Chapter 12 owns detailed modern banking products.
 - Current production state: manuscript — Initial Urdu-first draft committed; source collation — Preliminary register committed, printed-source verification open; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
