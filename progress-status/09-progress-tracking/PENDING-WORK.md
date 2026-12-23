@@ -3533,3 +3533,25 @@ Initial seven-file Urdu-first working package committed on `main`. It covers the
 
 **Progress after Chapter 03:** 3/14 learner manuscripts, 3/14 instructor keys, 3/14 preliminary source registers, 6 SVG working visuals, 0 approved manuscripts. Volume I is 3/7. D-03 and D-04 remain open.
 **Next:** E01 Chapter 04 — *The Hijrah and the Madinah Community*.
+
+
+## E01 — Chapter 04: The Hijrah and the Madinah Community — 23 December 2026
+
+Initial seven-file Urdu-first working package committed on `main`. The chapter covers the Aqabah/Hijrah transition (cross-reference A07), Quba and Madinah arrival, the mosque, Sahifah/Kitab themes, Madinah markets, market ethics, Muhajirun-Ansar economic cooperation and state-building lessons. All source entries remain UNVERIFIED.
+
+- [ ] Verify Bukhari 3905 in the selected print edition, preserving the distinction between Abu Bakr's earlier Abyssinia episode and the later Madinah Hijrah.
+- [ ] Verify Bukhari 3932's arrival and mosque details; separately collate the Quba mosque history in the selected Seerah/Hadith editions.
+- [ ] Verify Bukhari 3780 and related numbering variants for Sa'd ibn al-Rabi, Abd al-Rahman ibn Awf and the Qaynuqa' market story.
+- [ ] Verify Bukhari 2079 and Qur'an 4:29 / 83:1–3 as general trade ethics, not a Madinah market founding charter.
+- [ ] Collate the Sahifah/Kitab in Ibn Hisham/Ibn Ishaq and Abu 'Ubayd, *Kitab al-Amwal*, with exact Arabic text, recension, edition and page locators.
+- [ ] Inspect Michael Lecker's 2024 monograph, Lecker's Oxford Bibliography, and R. B. Serjeant's 1978 article; retain the disagreement over unity/stages/textual variants and group identities.
+- [ ] Verify each claimed signatory group. Do not say all Jewish tribes/residents were parties to one identical text.
+- [ ] Inspect Lecker's market-history chapter and its cited Ibn Shabba/Samhudi sources; distinguish older markets from later market developments.
+- [ ] Obtain specialist Seerah/Hadith, Sahifah philology, Madinah social/economic history and qualified Sunni Hanafi/Ahl-e-Sunnat review.
+- [ ] Complete Urdu/Arabic proofreading and educational review for ages 11–25.
+- [ ] Review safeguarding and ensure no learner must disclose household finances, migration experience, ethnicity or religious identity.
+- [ ] Validate/render both SVGs; inspect source XML, theme accuracy, Quba/Masjid an-Nabawi distinction, Urdu/RTL, contrast, accessibility and print size.
+- [ ] Complete all nine publication gates. No DOCX/PDF or website integration has been produced or approved.
+
+**Progress after Chapter 04:** 4/14 learner manuscripts, 4/14 instructor keys, 4/14 preliminary source registers, 8 SVG working visuals, 0 approved manuscripts. Volume I is 4/7. D-03 and D-04 remain open.
+**Next:** E01 Chapter 05 — *The Constitution and Social Organisation of Madinah*.
