@@ -1,3 +1,15 @@
+## 23 December 2026 — D08 Chapter 09 initial Urdu-first package
+
+- Added **Prophets in the Qur'an and Earlier Revelations (انبیاء علیہم السلام قرآن اور سابقہ آسمانی کتابوں میں)** as an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals: **Prophetic Continuity** and **Common Word**.
+- Followed the controlling Chapter 09 outline: prophetic continuity; shared and divergent narratives concerning Ibrahim, Musa and Isa; the Qur'an's confirmation and *muhaymin* claims; precise discussion of *taḥrīf*; and Aal-e-Imran 3:64.
+- Distinguished Islamic belief, Jewish and Christian scriptural/self-descriptive traditions, and modern historical/textual research. Clarified the distinction between the Islamic concept of the revealed Injil and the four canonical Gospels in the Christian New Testament. Avoided blanket allegations against all Jews or Christians.
+- No Qur'anic, Biblical or Hadith wording is reproduced. Qur'anic passages are research locators pending a selected Mushaf, Urdu translation and tafsir checks. All source-register entries remain **UNVERIFIED**.
+- Updated the Chapter 09 outline status, Volume I chapter index, D08 README, course architecture, book specification and changelog.
+- D08 first-draft progress: **9/14 learner manuscripts, 9/14 instructor keys, 9/14 preliminary source registers and 18 SVG working visuals**. Approved manuscripts: **0/14**. Chapters 10–14 remain outline-only. Next: Chapter 10 — *Religious Plurality and Islamic Theology*.
+- Qualified South Asian Ahl-e-Sunnat/Hanafi tafsir and creed review, Jewish Studies, Christian Biblical Studies, Hebrew Bible/New Testament textual-history, comparative-religion, educational, Urdu/RTL, safeguarding, SVG rendering/accessibility, website integration, testing and publication gates remain OPEN. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D08 Chapter 08 initial Urdu-first package
 
 - Added **Other Religious and Philosophical Traditions (دیگر مذہبی اور فلسفیانہ روایتیں)** as an initial Urdu-first learner manuscript, with a separate instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG source visuals: **Traditions Survey** and **Consistent Comparison Frame**.
