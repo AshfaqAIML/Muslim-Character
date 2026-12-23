@@ -76,7 +76,7 @@ The following are research leads, not completed citations. No edition, publisher
 - **Primary law:** Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013; Gazette of India, 23 April 2013.
 - **Government-hosted copy:** https://dfe.gov.in/uploads/documents/1-sexual-harassment-at-workplace-act.pdf
 - **Government information:** https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245908&lang=1&reg=1
-- **Use:** A bounded example of a statutory prevention and redressal framework for women at workplaces. Government information describes the Internal Committee for workplaces with more than ten workers and Local Committee mechanisms in specified cases.
+- **Use:** A bounded example of a statutory prevention and redressal framework for women at workplaces. The Act establishes an Internal Committee under section 4 and a Local Complaints Committee under section 6 for establishments where the Internal Committee has not been constituted because there are fewer than ten workers, or where the complaint is against the employer. Confirm current amendments/rules and the exact forum for a case before publication.
 - **Caution:** This is a specific Indian statute with a defined legal scope; it is not a complete law for every form of workplace bullying or the rights of every gender. Verify amendments, rules, coverage, limitation periods and local procedures before publication.
 
 ### Labour Codes — current status note
