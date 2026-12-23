@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 6
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Expanded seven-file working package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Expanded Urdu-first seven-file working package committed on 23 December 2026.** The package is a working draft only, not scholarly-approved or publication-ready. All source-register entries remain UNVERIFIED.
 
 ## Chapter Purpose
 
@@ -87,13 +87,24 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
+## Current Package Links
+
+- [Learner manuscript](../chapters/CHAPTER-06-NORTH-AFRICAN-MUSLIM-SOCIETIES.md)
+- [Instructor answer key](../answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](../source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Chapter README](../chapters/CHAPTER-06-README.md)
+- [Pending-work checklist](../pending-work/CHAPTER-06-PENDING-WORK.md)
+- [Trans-Saharan network map — SVG](../visuals/CHAPTER-06-TRANS-SAHARAN-NETWORK-MAP.svg)
+- [North African institutions gallery — SVG](../visuals/CHAPTER-06-INSTITUTIONS-GALLERY.svg)
+
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Full manuscript: Expanded working draft committed
+- Preliminary source register: Committed; all entries UNVERIFIED
+- Full source collation: Pending
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial and Urdu/Arabic review: Pending
 - Publication: Not started
 
 ## Editorial Notes
