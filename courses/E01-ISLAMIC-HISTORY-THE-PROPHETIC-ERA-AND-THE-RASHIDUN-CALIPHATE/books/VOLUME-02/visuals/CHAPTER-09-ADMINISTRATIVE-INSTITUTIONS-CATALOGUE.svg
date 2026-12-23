@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Umar's administrative institutions catalogue</title>
+  <desc id="desc">A non-depictive teaching poster showing the diwan registers and stipends, bayt al-mal and fiscal categories, Hijri calendar, provincial governance and early judicial duties. It distinguishes early forms from later developed institutions.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.head{font:700 30px sans-serif;fill:#202b35}.sub{font:16px sans-serif;fill:#526170}
+      .card{fill:#fff;stroke:#9aaab1;stroke-width:2}.title{font:700 21px sans-serif;fill:#234653}
+      .body{font:15px sans-serif;fill:#3d4c57}.foot{font:14px sans-serif;fill:#65737c}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="22"/>
+  <text class="head" x="60" y="62">حضرت عمرؓ کے دور کے انتظامی ادارے</text>
+  <text class="sub" x="60" y="94">Institutional overview · early forms and later development must be distinguished</text>
+
+  <g>
+    <rect class="card" x="60" y="145" width="330" height="190" rx="16"/>
+    <text class="title" x="85" y="188">دیوان اور عطاء</text>
+    <text class="body" x="85" y="228">ناموں کے اندراج، فوجی</text>
+    <text class="body" x="85" y="254">وظائف اور ادائیگیوں کا نظم۔</text>
+    <text class="foot" x="85" y="305">Registers and stipends</text>
+
+    <rect class="card" x="435" y="145" width="330" height="190" rx="16"/>
+    <text class="title" x="460" y="188">بیت المال اور مالیات</text>
+    <text class="body" x="460" y="228">اجتماعی آمدنی، زمین،</text>
+    <text class="body" x="460" y="254">محصول اور مستحقین۔</text>
+    <text class="foot" x="460" y="305">Public resources and revenue</text>
+
+    <rect class="card" x="810" y="145" width="330" height="190" rx="16"/>
+    <text class="title" x="835" y="188">تقویمِ ہجری</text>
+    <text class="body" x="835" y="228">خطوط، معاہدات اور سرکاری</text>
+    <text class="body" x="835" y="254">تاریخ نویسی کا مشترک معیار۔</text>
+    <text class="foot" x="835" y="305">Calendar standardisation</text>
+
+    <rect class="card" x="245" y="390" width="330" height="190" rx="16"/>
+    <text class="title" x="270" y="433">صوبائی حکومت</text>
+    <text class="body" x="270" y="473">گورنر، اہلکار، مقامی</text>
+    <text class="body" x="270" y="499">مالی اور انتظامی کام۔</text>
+    <text class="foot" x="270" y="550">Provincial administration</text>
+
+    <rect class="card" x="625" y="390" width="330" height="190" rx="16"/>
+    <text class="title" x="650" y="433">قضا اور تنازعات</text>
+    <text class="body" x="650" y="473">ابتدائی عدالتی ذمہ داریاں؛</text>
+    <text class="body" x="650" y="499">بعد میں تخصصی ارتقاء۔</text>
+    <text class="foot" x="650" y="550">Early dispute settlement</text>
+  </g>
+  <rect x="60" y="625" width="1080" height="66" rx="14" fill="#eef1f1" stroke="#aab5b9" stroke-width="1.5"/>
+  <text class="sub" x="85" y="665">Historical caution: none of these early arrangements should be equated without qualification with a modern ministry, pension state or independent judiciary.</text>
+</svg>
