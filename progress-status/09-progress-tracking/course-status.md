@@ -3165,10 +3165,12 @@ No party or candidate is endorsed. No Qur'anic Arabic, translated verse, Hadith 
 
 ## E01 — Chapter 01 initial working package — 23 December 2026
 
-**Arabia Before Islam — اسلام سے پہلے عرب** now has an initial seven-file Urdu-first working package committed on `main`: learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals. The package follows the controlling Chapter 01 outline and keeps the A07 boundary: detailed Prophetic biography remains with A07, while E01 treats the regional, political, social and religious context.
+**Chapter 01 — Arabia Before Islam — اسلام سے پہلے عرب** has an initial seven-file Urdu-first working package committed on `main`: learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two original SVG working visuals. The package follows the controlling outline and preserves the A07 boundary.
 
-**E01 progress:** 1/14 learner manuscripts; 1/14 instructor keys; 1/14 preliminary source registers; 2 original SVG working visuals; **0 approved manuscripts**. Volume I has 1/7 initial packages; Chapters 02–07 remain outline-only and all seven Volume II chapter manuscripts remain outline-only.
+**Chapter 02 — The Prophetic Mission and the First Muslims — نبوی مشن اور اولین مسلمان** now also has an initial seven-file Urdu-first working package committed on `main`, with its learner manuscript, instructor key, preliminary source register, README, pending-work checklist and two original SVG visuals. It cross-references A07's first-revelation chapter and focuses on community formation, varied social positions, early learning methods and invitation.
 
-All references remain UNVERIFIED. Full source and edition collation, early Islamic/Late Antique and South Arabian specialist review, Arabian epigraphy/language review, qualified Sunni Hanafi/Ahl-e-Sunnat review, Urdu/Arabic proofreading, educational and safeguarding review, map geography validation, SVG rendering/accessibility, production and publication gates remain OPEN. D-03 volume placement and D-04 parts grouping remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
+**E01 progress:** 2/14 learner manuscripts; 2/14 instructor keys; 2/14 preliminary source registers; 4 original SVG working visuals; **0 approved manuscripts**. Volume I has 2/7 initial packages; Chapters 03–07 remain outline-only and all seven Volume II chapter manuscripts remain outline-only.
 
-**Next E01 chapter:** Chapter 02 — *The Prophetic Mission and the First Muslims*.
+All references remain UNVERIFIED. Full source and edition collation, early Islamic history and sira specialist review, Hadith/Qur'an review, women's history, Urdu/Arabic proofreading, educational and safeguarding review, SVG rendering/accessibility, production and publication gates remain OPEN. D-03 volume placement and D-04 parts grouping remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
+
+**Next E01 chapter:** Chapter 03 — *The Makkah Period*.
