@@ -1,3 +1,25 @@
+## D07 Chapter 11 — Employment and Professional Responsibility
+
+Initial Urdu-first seven-file working package committed on 23 December 2026. All religious-source, specialist, employment-law, educational, safeguarding, language, accessibility, editorial and publication items remain OPEN.
+
+- [ ] Verify Al-Nisa 4:58, Al-Nisa 4:135, Al-Nahl 16:90 and Al-Qasas 28:26 against the selected Mushaf, Kanz-ul-Iman translation and recognised Ahl-e-Sunnat tafsir.
+- [ ] Collate Sahih al-Bukhari 2270 and Sahih Muslim 1661a against selected print editions; preserve Muslim 1661a's historical slavery context and do not equate it with modern employment.
+- [ ] Complete takhrij of Sunan Ibn Majah 2443 and retain the grading disagreement in the learner material; obtain qualified Barelvi Hanafi/Ahl-e-Sunnat Hadith review.
+- [ ] Collate classical Hanafi ijara passages from Al-Hidayah, Bada'i al-Sana'i, Radd al-Muhtar, Al-Fatawa al-Hindiyyah and Al-Asl with exact printed-edition details.
+- [ ] Obtain employment/industrial-relations review of contracts, wages, deductions, hours, rest, safety, grievance and termination.
+- [ ] Recheck the four Indian Labour Codes, 21 November 2025 commencement, 8 May 2026 Central Rules, UT/state rules, transitional provisions and latest amendments before publication.
+- [ ] Recheck the POSH Act 2013 and current rules, coverage, Internal/Local Committee procedures and time limits; keep its specific women-focused legal scope distinct from the chapter's broader ethical treatment of harassment.
+- [ ] Review wage-gap reasoning so neither every wage difference nor every employer decision is automatically labelled just or unjust.
+- [ ] Review harassment and whistleblowing pedagogy for immediate safety, fair investigation, confidentiality, non-retaliation, evidence quality and safe external channels where appropriate.
+- [ ] Proofread Urdu, Arabic names and technical terms; verify the personal dua is not attributed to the Prophet ﷺ.
+- [ ] Parse both SVGs as XML; verify title, description, aria-labelledby and balanced tags; render browser, mobile, print, RTL, contrast and screen-reader layouts.
+- [ ] Read back all seven files and the course/outline/tracker integrations; verify all counts and relative links.
+- [ ] Generate DOCX/PDF only through the established workflow, then inspect the Urdu/Arabic RTL rendering.
+ 
+**D07 baseline after Chapter 11:** 11/14 learner drafts, 11/14 instructor keys, 11/14 preliminary source registers, 22 SVG working assets and 0 approved manuscripts. Chapters 12–14 remain outline-only. No DOCX/PDF was generated.
+
+---
+
 ## D07 Chapter 10 — Business Ethics and Consumer Rights
 
 Initial Urdu-first seven-file working package committed on 23 December 2026. All source, scholarly, legal, educational and production items remain OPEN. The chapter is an educational introduction, not a fatwa, statutory legal opinion or business certification.
