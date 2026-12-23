@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Madinan period events timeline</title>
+  <desc id="desc">A non-depictive timeline showing broad Hijri chronology of major events from Badr to Tabuk and the delegations, with the Farewell Pilgrimage marked as the next chapter.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.head{font:700 30px sans-serif;fill:#202b35}.sub{font:16px sans-serif;fill:#526170}
+      .line{stroke:#687b88;stroke-width:5;stroke-linecap:round}.node{fill:#fff;stroke:#345b68;stroke-width:4}
+      .year{font:700 19px sans-serif;fill:#234653}.event{font:700 18px sans-serif;fill:#202b35}
+      .note{font:14px sans-serif;fill:#526170}.next{fill:#f0f2f2;stroke:#8b969c;stroke-width:2;stroke-dasharray:7 5}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="22"/>
+  <text class="head" x="60" y="62">عہدِ نبوی کے نمایاں واقعات</text>
+  <text class="sub" x="60" y="94">Major events during the Madinan period · broad chronology, not exact day-level dating</text>
+  <line class="line" x1="105" y1="180" x2="1090" y2="180"/>
+  <g>
+    <circle class="node" cx="140" cy="180" r="13"/><text class="year" x="140" y="145" text-anchor="middle">2 AH</text>
+    <text class="event" x="140" y="225" text-anchor="middle">بدر</text><text class="note" x="140" y="250" text-anchor="middle">Badr</text>
+    <circle class="node" cx="285" cy="180" r="13"/><text class="year" x="285" y="145" text-anchor="middle">3 AH</text>
+    <text class="event" x="285" y="225" text-anchor="middle">اُحد</text><text class="note" x="285" y="250" text-anchor="middle">Uhud</text>
+    <circle class="node" cx="430" cy="180" r="13"/><text class="year" x="430" y="145" text-anchor="middle">5 AH</text>
+    <text class="event" x="430" y="225" text-anchor="middle">خندق / احزاب</text><text class="note" x="430" y="250" text-anchor="middle">Trench / Confederates</text>
+    <circle class="node" cx="575" cy="180" r="13"/><text class="year" x="575" y="145" text-anchor="middle">6 AH</text>
+    <text class="event" x="575" y="225" text-anchor="middle">حدیبیہ</text><text class="note" x="575" y="250" text-anchor="middle">Hudaybiyyah</text>
+    <circle class="node" cx="720" cy="180" r="13"/><text class="year" x="720" y="145" text-anchor="middle">7 AH</text>
+    <text class="event" x="720" y="225" text-anchor="middle">خیبر / عمرۃ القضاء</text><text class="note" x="720" y="250" text-anchor="middle">Khaybar / 'Umrat al-Qada'</text>
+    <circle class="node" cx="865" cy="180" r="13"/><text class="year" x="865" y="145" text-anchor="middle">8 AH</text>
+    <text class="event" x="865" y="225" text-anchor="middle">فتح مکہ / حنین</text><text class="note" x="865" y="250" text-anchor="middle">Makkah / Hunayn / Ta'if</text>
+    <circle class="node" cx="1010" cy="180" r="13"/><text class="year" x="1010" y="145" text-anchor="middle">9 AH</text>
+    <text class="event" x="1010" y="225" text-anchor="middle">تبوک / وفود</text><text class="note" x="1010" y="250" text-anchor="middle">Tabuk / delegations</text>
+  </g>
+  <rect class="next" x="300" y="360" width="600" height="150" rx="18"/>
+  <text class="year" x="600" y="405" text-anchor="middle">10 AH · NEXT CHAPTER</text>
+  <text class="head" x="600" y="450" text-anchor="middle">حجۃ الوداع</text>
+  <text class="sub" x="600" y="480" text-anchor="middle">The Farewell Pilgrimage — Chapter 07</text>
+  <text class="note" x="60" y="585">Reading note:</text>
+  <text class="sub" x="60" y="615">Dates show the commonly used broad Hijri sequence. Exact months/days and disputed event details require source collation.</text>
+  <text class="sub" x="60" y="645">This is a teaching overview, not a scale timeline and not a substitute for the chapter's source register.</text>
+</svg>
