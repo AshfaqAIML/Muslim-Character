@@ -20,9 +20,19 @@
 | 09 | Inheritance and Family Wealth | [Learner manuscript](CHAPTER-09-INHERITANCE-AND-FAMILY-WEALTH.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 10 | Business Ethics and Consumer Rights | [Learner manuscript](CHAPTER-10-BUSINESS-ETHICS-AND-CONSUMER-RIGHTS.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 11 | Employment and Professional Responsibility | [Learner manuscript](CHAPTER-11-EMPLOYMENT-AND-PROFESSIONAL-RESPONSIBILITY.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 12 | Modern Banking and Financial Products | [Outline](../chapter-outlines/CHAPTER-12-OUTLINE.md) | — | — | 0 | Outline only |
+| 12 | Modern Banking and Financial Products | [Learner manuscript](CHAPTER-12-MODERN-BANKING-AND-FINANCIAL-PRODUCTS.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 13 | Entrepreneurship and Economic Contribution | [Outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | 0 | Outline only |
 | 14 | Poverty, Inequality and Social Justice | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
+
+## Chapter 12 package
+
+- [Package README](CHAPTER-12-README.md)
+- [Pending work](pending-work/CHAPTER-12-PENDING-WORK.md)
+- [Banking and money-creation diagram](visuals/CHAPTER-12-BANKING-AND-MONEY-CREATION-DIAGRAM.svg)
+- [Financial product screening checklist](visuals/CHAPTER-12-FINANCIAL-PRODUCT-SCREENING-CHECKLIST.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-12-OUTLINE.md)
+
+The chapter explains modern bank credit/deposit creation with constraints and avoids presenting a simple reserve multiplier as the complete model. It distinguishes money creation from riba classification; introduces Murabaha, Ijarah, Musharakah and Sukuk; and examines form/substance, account and home-finance questions, pensions and investment screening. IIFA, AAOIFI, IFSB and India-specific regulatory research leads are registered. All religious-source, specialist, legal, product, educational and production reviews remain open.
 
 ## Chapter 11 package
 
