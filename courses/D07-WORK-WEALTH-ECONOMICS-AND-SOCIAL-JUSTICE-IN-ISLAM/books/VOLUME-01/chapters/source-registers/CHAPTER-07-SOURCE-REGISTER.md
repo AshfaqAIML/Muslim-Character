@@ -15,10 +15,9 @@
 | Q1 | Qur'an, At-Tawbah 9:60 | The eight categories of zakat expenditure | https://quran.com/en/at-tawbah/60 | UNVERIFIED — digital locator checked; printed Mushaf, Kanz-ul-Iman, tafsir and Hanafi application pending |
 | Q2 | Qur'an, At-Tawbah 9:103 | Purification/tazkiyah dimension of obligatory giving | https://quran.com/at-tawbah/103 | UNVERIFIED — digital locator checked; printed Mushaf, Kanz-ul-Iman and tafsir context pending |
 | Q3 | Qur'an, Al-Baqarah 2:262–264 | Giving without reminders, injury or showmanship | https://quran.com/2%3A262-2%3A264 | UNVERIFIED — digital locator checked; printed Mushaf, Kanz-ul-Iman and tafsir context pending |
+| Q4 | Qur'an, Al-Hashr 59:7 | A related principle against wealth remaining in a narrow circle; the immediate context is the distribution of fay' | https://quran.com/al-hashr/7 | UNVERIFIED — digital locator checked; printed Mushaf, Kanz-ul-Iman, tafsir and careful contextual review pending; not a direct zakat calculation or recipient-category proof |
 
 **Required Qur'an collation fields still open:** selected printed Mushaf; Arabic orthography; Urdu translation text and edition; recognised Ahl-e-Sunnat tafsir; context; chapter paraphrase; reviewer and date.
-
-| Q4 | Qur'an, Al-Hashr 59:7 | A related principle against wealth remaining in a narrow circle; the immediate context is the distribution of fay' | https://quran.com/al-hashr/7 | UNVERIFIED — digital locator checked; printed Mushaf, Kanz-ul-Iman, tafsir and careful contextual review pending; not a direct zakat calculation or recipient-category proof |
 
 ## B. Hadith references
 
