@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 8
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Expanded seven-file Urdu-first working package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Expanded seven-file Urdu-first working package committed — review pending.** This is a working draft, not a scholarly-approved manuscript. All source leads remain UNVERIFIED, and no publication gate is complete.
 
 ## Chapter Purpose
 
@@ -89,11 +89,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Full manuscript: Expanded working draft committed
+- Instructor answer key: Committed
+- Preliminary source register: Committed; all leads UNVERIFIED
+- Two original SVG visuals: Committed; structural validation only
+- Source collation: Pending
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial and Urdu/Arabic review: Pending
 - Publication: Not started
 
 ## Editorial Notes
@@ -102,3 +105,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Package and production record
+
+- [Learner manuscript](../chapters/CHAPTER-08-THE-MAMLUK-WORLD.md)
+- [Instructor answer key](../answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](../source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Chapter README](../chapters/CHAPTER-08-README.md)
+- [Pending-work checklist](../pending-work/CHAPTER-08-PENDING-WORK.md)
+- [Mamluk system diagram](../visuals/CHAPTER-08-MAMLUK-SYSTEM-DIAGRAM.svg)
+- [Ayn Jalut map](../visuals/CHAPTER-08-AYN-JALUT-MAP.svg)
+
+All seven package files are working drafts. Source verification, specialist and educational review, Urdu/Arabic proofreading, rendering, accessibility, DOCX/PDF, CMS integration and publication remain open.
