@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">دوسرے مذاہب کے بارے میں ذمہ دارانہ رویہ — Ethics of Approach</title>
+  <desc id="desc">اردو اور انگریزی میں چار بنیادی ستون: انسان کا احترام، عقیدے کی درست نمائندگی، سچائی کے ساتھ اختلاف، اور عدل و حکمت کے ساتھ گفتگو۔ احترام کو عقیدے کی توثیق سے الگ دکھایا گیا ہے۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f8f7f3}.panel{fill:#fff;stroke:#9aa6b2;stroke-width:2}.head{fill:#20334a}
+      .h{font-family:"Noto Sans Arabic","Noto Naskh Arabic",sans-serif;font-size:30px;font-weight:700;fill:#fff}
+      .en{font-family:Arial,sans-serif;font-size:18px;fill:#fff}
+      .body{font-family:"Noto Sans Arabic","Noto Naskh Arabic",sans-serif;font-size:25px;fill:#203040}
+      .small{font-family:"Noto Sans Arabic","Noto Naskh Arabic",sans-serif;font-size:19px;fill:#43566a}
+      .note{fill:#e8eef3;stroke:#9aa6b2;stroke-width:1.5}
+      .tag{fill:#315b68}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="760"/>
+  <text x="600" y="57" text-anchor="middle" class="body" font-size="34" font-weight="700">ذمہ دارانہ رویے کے چار ستون</text>
+  <text x="600" y="88" text-anchor="middle" class="small">Four pillars for approaching other faiths responsibly</text>
+
+  <rect x="55" y="132" width="520" height="220" rx="18" class="panel"/>
+  <path d="M73 132h484a18 18 0 0 1 18 18v56H55v-56a18 18 0 0 1 18-18z" class="head"/>
+  <text x="315" y="171" text-anchor="middle" class="h">انسان کا احترام</text>
+  <text x="315" y="197" text-anchor="middle" class="en">Respect the person</text>
+  <text x="315" y="248" text-anchor="middle" class="body">عزت، حقوق اور وقار محفوظ رکھیں</text>
+  <text x="315" y="289" text-anchor="middle" class="small">No mockery · No humiliation · No coercion</text>
+  <text x="315" y="322" text-anchor="middle" class="small">شخصی احترام ≠ عقیدے کی توثیق</text>
+
+  <rect x="625" y="132" width="520" height="220" rx="18" class="panel"/>
+  <path d="M643 132h484a18 18 0 0 1 18 18v56H625v-56a18 18 0 0 1 18-18z" class="head"/>
+  <text x="885" y="171" text-anchor="middle" class="h">درست نمائندگی</text>
+  <text x="885" y="197" text-anchor="middle" class="en">Represent accurately</text>
+  <text x="885" y="248" text-anchor="middle" class="body">اصل ماخذ اور معتبر خود توضیح دیکھیں</text>
+  <text x="885" y="289" text-anchor="middle" class="small">Context · Internal diversity · Source integrity</text>
+  <text x="885" y="322" text-anchor="middle" class="small">ایک فرد پوری روایت نہیں</text>
+
+  <rect x="55" y="395" width="520" height="220" rx="18" class="panel"/>
+  <path d="M73 395h484a18 18 0 0 1 18 18v56H55v-56a18 18 0 0 1 18-18z" fill="#315b68"/>
+  <text x="315" y="434" text-anchor="middle" class="h">سچائی کے ساتھ اختلاف</text>
+  <text x="315" y="460" text-anchor="middle" class="en">Disagree honestly</text>
+  <text x="315" y="511" text-anchor="middle" class="body">اپنا اسلامی موقف واضح رکھیں</text>
+  <text x="315" y="552" text-anchor="middle" class="small">No flattery · No caricature · Clear claims</text>
+  <text x="315" y="585" text-anchor="middle" class="small">اختلاف ≠ تحقیر</text>
+
+  <rect x="625" y="395" width="520" height="220" rx="18" class="panel"/>
+  <path d="M643 395h484a18 18 0 0 1 18 18v56H625v-56a18 18 0 0 1 18-18z" fill="#6a4d70"/>
+  <text x="885" y="434" text-anchor="middle" class="h">عدل اور حکمت</text>
+  <text x="885" y="460" text-anchor="middle" class="en">Justice and wisdom</text>
+  <text x="885" y="511" text-anchor="middle" class="body">ماخذ، سیاق اور گفتگو کا نتیجہ دیکھیں</text>
+  <text x="885" y="552" text-anchor="middle" class="small">Fair standards · Wise timing · Good manner</text>
+  <text x="885" y="585" text-anchor="middle" class="small">اپنے اور دوسرے دونوں کے لیے ایک معیار</text>
+
+  <rect x="120" y="659" width="960" height="68" rx="14" class="note"/>
+  <text x="600" y="689" text-anchor="middle" class="body" font-weight="700">احترام کے ساتھ حق بات واضح کی جا سکتی ہے۔</text>
+  <text x="600" y="714" text-anchor="middle" class="small">Respect people; examine claims; keep the disagreement honest.</text>
+</svg>
