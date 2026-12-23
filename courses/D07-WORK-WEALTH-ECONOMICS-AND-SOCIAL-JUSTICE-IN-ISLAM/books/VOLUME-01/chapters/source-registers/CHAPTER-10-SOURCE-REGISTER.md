@@ -88,6 +88,7 @@ Caution: the study of hisbah history must distinguish (a) the Prophetic market-i
 | Truthful description of sale and qualities | H2 | Disclosure principle | Specific defect rights/contract consequences require fiqh |
 | Leniency in sale and payment collection | H3 | Ethical courtesy | Not a substitute for court process |
 | Artificial bidding is prohibited | H4 | Najsh context | Not a ban on normal competition |
+| Cornering/collusion can distort consent and fair access | Q1–Q2 as broad ethical principles; specialist market/competition-law literature required | Ethical application of prohibitions on wrongful wealth and deceptive dealing; no single Quran/Hadith citation uses every modern competition-law label | Exact legal/fiqh classification depends on conduct, market and jurisdiction; obtain specialist review |
 | Hoarding report | H5 | Ethical/juristic concern about ihtikar | Goods, scarcity, intention and legal application require specialist interpretation |
 | Modern consumer rights include information, safety, redress and awareness in India | L1–L3 | Statutory definition and enforcement institutions | Applies within legal scope, amendments and procedural rules |
 | Covered e-commerce transactions have special rules | L4 | Indian e-commerce regulatory framework | Must check current amendments and exceptions |
