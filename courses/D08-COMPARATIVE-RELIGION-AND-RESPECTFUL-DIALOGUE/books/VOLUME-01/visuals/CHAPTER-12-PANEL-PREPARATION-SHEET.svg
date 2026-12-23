@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Panel Preparation Sheet — پینل کی تیاری</title>
+  <desc id="desc">An accessible non-depictive Urdu-first panel checklist arranged in six numbered boxes: purpose, ground rules, evidence, time and roles, safety and access, and respectful close.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5f3ec"/><stop offset="1" stop-color="#e8eeec"/></linearGradient>
+    <linearGradient id="banner" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#25434b"/><stop offset="1" stop-color="#536d63"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="34" fill="url(#paper)"/>
+  <rect x="38" y="38" width="1124" height="150" rx="26" fill="url(#banner)"/>
+  <text x="1090" y="101" text-anchor="end" fill="#fff" font-size="38" font-weight="700" font-family="Noto Naskh Arabic, serif" direction="rtl">پینل اور مکالماتی نشست کی تیاری</text>
+  <text x="1090" y="148" text-anchor="end" fill="#e3e9e2" font-size="23" font-family="Arial, sans-serif">Before • During • After</text>
+  <g stroke="#c5d2cc" stroke-width="2" fill="#fff">
+    <rect x="60" y="230" width="520" height="170" rx="22"/>
+    <rect x="620" y="230" width="520" height="170" rx="22"/>
+    <rect x="60" y="425" width="520" height="170" rx="22"/>
+    <rect x="620" y="425" width="520" height="170" rx="22"/>
+    <rect x="60" y="620" width="520" height="170" rx="22"/>
+    <rect x="620" y="620" width="520" height="170" rx="22"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">
+    <circle cx="103" cy="270" r="24" fill="#315f5a"/><text x="103" y="277" fill="#fff">1</text>
+    <circle cx="663" cy="270" r="24" fill="#315f5a"/><text x="663" y="277" fill="#fff">2</text>
+    <circle cx="103" cy="465" r="24" fill="#315f5a"/><text x="103" y="472" fill="#fff">3</text>
+    <circle cx="663" cy="465" r="24" fill="#315f5a"/><text x="663" y="472" fill="#fff">4</text>
+    <circle cx="103" cy="660" r="24" fill="#315f5a"/><text x="103" y="667" fill="#fff">5</text>
+    <circle cx="663" cy="660" r="24" fill="#315f5a"/><text x="663" y="667" fill="#fff">6</text>
+  </g>
+  <g font-family="Noto Naskh Arabic, serif" fill="#213d40" text-anchor="end" direction="rtl">
+    <text x="530" y="283" font-size="29" font-weight="700">مقصد طے کریں</text>
+    <text x="530" y="326" font-size="21">ہم کیا سمجھنا یا حل کرنا چاہتے ہیں؟</text>
+    <text x="530" y="363" font-size="21" fill="#55706c">مباحثہ، مکالمہ یا معلوماتی نشست؟</text>
+    <text x="1090" y="283" font-size="29" font-weight="700">قواعد واضح کریں</text>
+    <text x="1090" y="326" font-size="21">باری، احترام، سوال اور رازداری۔</text>
+    <text x="1090" y="363" font-size="21" fill="#55706c">ذاتی حملہ اور اجتماعی الزام نہیں۔</text>
+    <text x="530" y="478" font-size="29" font-weight="700">ماخذ جانچیں</text>
+    <text x="530" y="521" font-size="21">دعویٰ، تاریخ، سیاق اور اصل حوالہ۔</text>
+    <text x="530" y="558" font-size="21" fill="#55706c">غیر مصدقہ پوسٹ کو ثبوت نہ کہیں۔</text>
+    <text x="1090" y="478" font-size="29" font-weight="700">وقت اور کردار بانٹیں</text>
+    <text x="1090" y="521" font-size="21">مقرر، سوال کنندہ اور سہولت کار۔</text>
+    <text x="1090" y="558" font-size="21" fill="#55706c">مختصر جواب؛ نامعلوم بات تسلیم کریں۔</text>
+    <text x="530" y="673" font-size="29" font-weight="700">حفاظت اور رسائی</text>
+    <text x="530" y="716" font-size="21">وقفہ، رخصت، معذوری کی رسائی۔</text>
+    <text x="530" y="753" font-size="21" fill="#55706c">کسی کو ذاتی صدمہ ظاہر نہ کروائیں۔</text>
+    <text x="1090" y="673" font-size="29" font-weight="700">باوقار اختتام</text>
+    <text x="1090" y="716" font-size="21">خلاصہ، باقی اختلاف اور اگلا قدم۔</text>
+    <text x="1090" y="753" font-size="21" fill="#55706c">شکریہ؛ نجی گفتگو کی اجازت پوچھیں۔</text>
+  </g>
+  <rect x="190" y="815" width="820" height="50" rx="16" fill="#dce8e1"/>
+  <text x="600" y="848" text-anchor="middle" fill="#284c4c" font-family="Noto Naskh Arabic, serif" font-size="22" direction="rtl">قاعدہ: اختلاف کی اجازت ہے؛ تحقیر، جبر اور اجتماعی الزام کی نہیں۔</text>
+</svg>
