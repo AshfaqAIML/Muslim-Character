@@ -1236,3 +1236,13 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - The chapter distinguishes regional Arabian societies and imperial frontier relationships, preserves the scholarly debate around Meccan trade, and distinguishes religious tradition, historical narrative, epigraphy and modern academic research.
 - All source entries remain **UNVERIFIED**; full-source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility, production and publication review remain open. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
 - E01 first-draft progress: 1/14 learner manuscripts, 1/14 answer keys, 1/14 preliminary source registers, 2 SVG working visuals, 0 approved manuscripts. Next: Chapter 02 — *The Prophetic Mission and the First Muslims*.
+
+
+## E01 — Chapter 02 initial working package — 23 December 2026
+
+- Added **The Prophetic Mission and the First Muslims — نبوی مشن اور اولین مسلمان** as an initial Urdu-first seven-file working package in Volume I: learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals.
+- The chapter cross-references A07 Chapter 04 for the detailed first-revelation narrative and focuses on early invitation, Dar al-Arqam, the social diversity of the first believers, women's roles, community learning and early methods.
+- The relative conversion order of Abu Bakr, Ali and Zayd is not presented as a single undisputed chronology; source differences remain visible. All source entries are **UNVERIFIED**.
+- Updated the controlling outline, consolidated course outline, Volume I specification/index, E01 README and course architecture, central course directory, progress dashboard, architecture tracker, pending-work ledger and changelog.
+- All Hadith/Qur'an, historical, specialist, educational, Urdu/Arabic, safeguarding, accessibility, production and publication review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
+- E01 progress: 2/14 learner manuscripts, 2/14 instructor keys, 2/14 preliminary source registers, 4 SVG working visuals, 0 approved manuscripts. Next: Chapter 03 — *The Makkah Period*.
