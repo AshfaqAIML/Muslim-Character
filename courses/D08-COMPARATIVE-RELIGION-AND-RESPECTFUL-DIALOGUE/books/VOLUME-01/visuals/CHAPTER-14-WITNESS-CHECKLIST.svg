@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Witness Checklist — اچھے گواہ کی عملی فہرست</title>
+  <desc id="desc">A non-depictive Urdu-first checklist of six everyday practices representing good character: honesty, fairness, keeping promises, protecting neighbours' rights, serving without coercion, and correcting mistakes. A final band includes safe and humble public conduct.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f4ec"/><stop offset="1" stop-color="#e6eeea"/></linearGradient>
+    <linearGradient id="banner2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#183e48"/><stop offset="1" stop-color="#526d60"/></linearGradient>
+  </defs>
+  <rect width="1400" height="1000" rx="34" fill="url(#bg2)"/>
+  <rect x="38" y="36" width="1324" height="150" rx="28" fill="url(#banner2)"/>
+  <text x="1300" y="100" text-anchor="end" fill="#ffffff" font-size="42" font-weight="700" font-family="Noto Naskh Arabic, serif" direction="rtl">اچھے گواہ کی عملی فہرست</text>
+  <text x="1300" y="145" text-anchor="end" fill="#dbe8e1" font-size="23" font-family="Arial, sans-serif">Good representation is practiced in everyday life</text>
+  <g stroke="#c7d6cf" stroke-width="2" fill="#ffffff">
+    <rect x="70" y="230" width="600" height="145" rx="22"/>
+    <rect x="730" y="230" width="600" height="145" rx="22"/>
+    <rect x="70" y="400" width="600" height="145" rx="22"/>
+    <rect x="730" y="400" width="600" height="145" rx="22"/>
+    <rect x="70" y="570" width="600" height="145" rx="22"/>
+    <rect x="730" y="570" width="600" height="145" rx="22"/>
+  </g>
+  <g fill="none" stroke="#2d655d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M105 288 l12 12 l23 -27"/><path d="M765 288 l12 12 l23 -27"/>
+    <path d="M105 458 l12 12 l23 -27"/><path d="M765 458 l12 12 l23 -27"/>
+    <path d="M105 628 l12 12 l23 -27"/><path d="M765 628 l12 12 l23 -27"/>
+  </g>
+  <g font-family="Noto Naskh Arabic, serif" fill="#234449" text-anchor="end" direction="rtl">
+    <text x="630" y="288" font-size="31" font-weight="700">سچائی اور امانت</text>
+    <text x="630" y="333" font-size="22" fill="#5b706d">خبر اور وعدے میں دیانت اختیار کریں۔</text>
+    <text x="1290" y="288" font-size="31" font-weight="700">عدل اور انصاف</text>
+    <text x="1290" y="333" font-size="22" fill="#5b706d">اختلاف میں بھی دوسرے کا حق ادا کریں۔</text>
+
+    <text x="630" y="458" font-size="31" font-weight="700">وعدے کی پابندی</text>
+    <text x="630" y="503" font-size="22" fill="#5b706d">وقت، کام اور ذمہ داری پوری کریں۔</text>
+    <text x="1290" y="458" font-size="31" font-weight="700">پڑوسی کے حقوق</text>
+    <text x="1290" y="503" font-size="22" fill="#5b706d">صفائی، راستے اور احترام کا خیال رکھیں۔</text>
+
+    <text x="630" y="628" font-size="31" font-weight="700">بلا جبر خدمت</text>
+    <text x="630" y="673" font-size="22" fill="#5b706d">مدد کو مذہبی یا سیاسی شرط نہ بنائیں۔</text>
+    <text x="1290" y="628" font-size="31" font-weight="700">غلطی کی اصلاح</text>
+    <text x="1290" y="673" font-size="22" fill="#5b706d">غلطی مانیں اور نقصان کی تلافی کریں۔</text>
+  </g>
+  <rect x="115" y="770" width="1170" height="150" rx="26" fill="#d7e6dd"/>
+  <text x="700" y="824" text-anchor="middle" fill="#24494a" font-size="29" font-weight="700" font-family="Noto Naskh Arabic, serif" direction="rtl">بات میں نرمی • دعوے میں ثبوت • عمل میں بھروسہ</text>
+  <text x="700" y="875" text-anchor="middle" fill="#47635f" font-size="22" font-family="Noto Naskh Arabic, serif" direction="rtl">اپنی شناخت واضح رکھیں، مگر کسی پر مسلط نہ کریں۔</text>
+</svg>
