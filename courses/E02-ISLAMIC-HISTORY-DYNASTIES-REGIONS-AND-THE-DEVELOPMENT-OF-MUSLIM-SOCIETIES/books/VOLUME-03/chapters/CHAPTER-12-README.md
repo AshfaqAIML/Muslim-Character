@@ -96,4 +96,4 @@ The preliminary register includes candidate primary materials such as Ibn Khorda
 
 ## Next chapter
 
-**E02 Chapter 13 — Education and Religious Scholarship.** Chapter 12's treatment of ijazah, waqf libraries and book circulation is a concise network-mechanics account; Chapter 13 must own the full institutional and intellectual history without repeating this chapter's trade-route survey.
+**E02 Chapter 14 — Political Change, Conflict and Historical Interpretation.** Chapter 12's treatment of ijazah, waqf libraries and book circulation is a concise network-mechanics account; Chapter 13 must own the full institutional and intellectual history without repeating this chapter's trade-route survey.
