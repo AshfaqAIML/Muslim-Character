@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+  <title id="title">Early invitation and community learning methods</title>
+  <desc id="desc">A non-depictive flowchart of early methods: trusted personal contact, small gathering and teaching circles, learning and remembering the Qur'an, character and trust, gradual public proclamation, and perseverance with community support. A note warns that the exact chronology and Dar al-Arqam details require source verification.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M1 1 L10 6 L1 11" fill="none" stroke="#475569" stroke-width="2"/>
+    </marker>
+    <style>
+      .heading{font:700 30px Arial,sans-serif;fill:#172238}
+      .sub{font:16px Arial,sans-serif;fill:#475569}
+      .label{font:700 20px Arial,sans-serif;fill:#172238}
+      .body{font:16px Arial,sans-serif;fill:#263449}
+      .small{font:14px Arial,sans-serif;fill:#334155}
+      .card{stroke:#334155;stroke-width:2}
+      .arrow{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="860" fill="#F8FAFC"/>
+  <text x="54" y="58" class="heading">Early invitation and community learning methods</text>
+  <text x="54" y="90" class="sub">A teaching framework — not a fixed day-by-day chronology</text>
+
+  <rect x="80" y="145" width="470" height="130" rx="20" fill="#DBEAFE" class="card"/>
+  <text x="112" y="188" class="label">01 · Trusted personal contact</text>
+  <text x="112" y="226" class="body">Family, friends and known relationships</text>
+  <path d="M550 210 L650 210" class="arrow"/>
+
+  <rect x="650" y="145" width="470" height="130" rx="20" fill="#EDE9FE" class="card"/>
+  <text x="682" y="188" class="label">02 · Small learning circles</text>
+  <text x="682" y="226" class="body">Homes and the Dar al-Arqam tradition</text>
+
+  <path d="M885 275 L885 340" class="arrow"/>
+  <rect x="650" y="350" width="470" height="130" rx="20" fill="#D1FAE5" class="card"/>
+  <text x="682" y="393" class="label">03 · Learning and remembrance</text>
+  <text x="682" y="431" class="body">Qur'an, faith, worship and practice</text>
+
+  <path d="M650 415 L550 415" class="arrow"/>
+  <rect x="80" y="350" width="470" height="130" rx="20" fill="#FEF3C7" class="card"/>
+  <text x="112" y="393" class="label">04 · Character and trust</text>
+  <text x="112" y="431" class="body">Truthfulness, care, justice and integrity</text>
+
+  <path d="M315 480 L315 545" class="arrow"/>
+  <rect x="80" y="555" width="470" height="130" rx="20" fill="#FCE7F3" class="card"/>
+  <text x="112" y="598" class="label">05 · Wider proclamation</text>
+  <text x="112" y="636" class="body">Public message and growing response</text>
+
+  <path d="M550 620 L650 620" class="arrow"/>
+  <rect x="650" y="555" width="470" height="130" rx="20" fill="#E2E8F0" class="card"/>
+  <text x="682" y="598" class="label">06 · Perseverance and support</text>
+  <text x="682" y="636" class="body">Patience, cooperation and non-retaliation</text>
+
+  <rect x="80" y="730" width="1040" height="78" rx="16" fill="#FFF7ED" stroke="#9A3412" stroke-width="2"/>
+  <text x="108" y="761" class="body">Historical caution: phases overlap in the sources; the exact duration and every meeting detail are not settled.</text>
+  <text x="108" y="789" class="small">Patience does not justify modern abuse or prevent a person from seeking safe help.</text>
+</svg>
