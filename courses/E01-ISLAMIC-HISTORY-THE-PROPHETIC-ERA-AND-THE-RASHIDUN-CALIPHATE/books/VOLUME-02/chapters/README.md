@@ -13,17 +13,17 @@
 | 08 | [Abu Bakr al-Siddiq and Early Leadership](CHAPTER-08-ABU-BAKR-AL-SIDDIQ-AND-EARLY-LEADERSHIP.md) | Initial Urdu-first seven-file working package committed; review pending |
 | 09 | [Umar ibn al-Khattab and Administrative Development](CHAPTER-09-UMAR-IBN-AL-KHATTAB-AND-ADMINISTRATIVE-DEVELOPMENT.md) | Initial Urdu-first seven-file working package committed; review pending |
 | 10 | [Uthman ibn Affan and the Expansion of the Muslim World](CHAPTER-10-UTHMAN-IBN-AFFAN-AND-THE-EXPANSION-OF-THE-MUSLIM-WORLD.md) | Initial Urdu-first seven-file working package committed; review pending |
-| 11 | [Ali ibn Abi Talib and the Challenges of Early Governance](../chapter-outlines/CHAPTER-11-OUTLINE.md) | Outline only |
+| 11 | [Ali ibn Abi Talib and the Challenges of Early Governance](CHAPTER-11-ALI-IBN-ABI-TALIB-AND-THE-CHALLENGES-OF-EARLY-GOVERNANCE.md) | Expanded Urdu-first seven-file working package committed; review pending |
 | 12 | [The Political and Social Developments of the Early Community](../chapter-outlines/CHAPTER-12-OUTLINE.md) | Outline only |
 | 13 | [The Ahl al-Bayt and the Sahabah](../chapter-outlines/CHAPTER-13-OUTLINE.md) | Outline only |
 | 14 | [Historical Sources and the Study of Early Islam](../chapter-outlines/CHAPTER-14-OUTLINE.md) | Outline only |
 
 ## Volume progress
 
-- Learner manuscripts: **3/7**
-- Instructor answer keys: **3/7**
-- Preliminary source registers: **3/7**
-- Original SVG working visuals: **6**
+- Learner manuscripts: **4/7**
+- Instructor answer keys: **4/7**
+- Preliminary source registers: **4/7**
+- Original SVG working visuals: **8**
 - Approved manuscripts: **0/7**
 
 All scholarly, educational, language, safeguarding, accessibility, production and publication reviews remain open. D-03 volume allocation and D-04 parts grouping are not represented as approved. Chapter packages are working drafts until the repository's full publication gates are satisfied.
