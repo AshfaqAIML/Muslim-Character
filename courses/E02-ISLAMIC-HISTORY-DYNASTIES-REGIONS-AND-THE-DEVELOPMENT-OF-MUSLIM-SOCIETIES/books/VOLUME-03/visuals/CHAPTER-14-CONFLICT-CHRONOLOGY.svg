@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Conflict chronology and changing political context</title>
+<desc id="desc">An educational timeline showing selected Crusades and Mongol-era events from 1095 to 1291, with a note that events overlap and do not represent a single continuous war.</desc>
+<rect width="1200" height="760" fill="#fbfaf7"/>
+<text x="600" y="58" text-anchor="middle" font-size="30" font-family="sans-serif" fill="#172554">Conflict, diplomacy and political change</text>
+<text x="600" y="94" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#475569">Selected chronology · dates are CE · schematic, not to scale</text>
+<line x1="110" y1="365" x2="1090" y2="365" stroke="#334155" stroke-width="5"/>
+<g font-family="sans-serif" fill="#172554" text-anchor="middle">
+<g><circle cx="150" cy="365" r="12" fill="#2563eb"/><line x1="150" y1="350" x2="150" y2="245" stroke="#2563eb" stroke-width="3"/><text x="150" y="205" font-size="23" font-weight="bold">1095</text><text x="150" y="233" font-size="17">Crusade call</text></g>
+<g><circle cx="315" cy="365" r="12" fill="#2563eb"/><line x1="315" y1="380" x2="315" y2="485" stroke="#2563eb" stroke-width="3"/><text x="315" y="525" font-size="23" font-weight="bold">1099</text><text x="315" y="553" font-size="17">Jerusalem taken</text></g>
+<g><circle cx="480" cy="365" r="12" fill="#2563eb"/><line x1="480" y1="350" x2="480" y2="245" stroke="#2563eb" stroke-width="3"/><text x="480" y="205" font-size="23" font-weight="bold">1187</text><text x="480" y="233" font-size="17">Hattin / Jerusalem</text></g>
+<g><circle cx="645" cy="365" r="12" fill="#0f766e"/><line x1="645" y1="380" x2="645" y2="485" stroke="#0f766e" stroke-width="3"/><text x="645" y="525" font-size="23" font-weight="bold">1206</text><text x="645" y="553" font-size="17">Mongol polity</text></g>
+<g><circle cx="810" cy="365" r="12" fill="#0f766e"/><line x1="810" y1="350" x2="810" y2="245" stroke="#0f766e" stroke-width="3"/><text x="810" y="205" font-size="23" font-weight="bold">1258</text><text x="810" y="233" font-size="17">Baghdad captured</text></g>
+<g><circle cx="975" cy="365" r="12" fill="#0f766e"/><line x1="975" y1="380" x2="975" y2="485" stroke="#0f766e" stroke-width="3"/><text x="975" y="525" font-size="23" font-weight="bold">1260</text><text x="975" y="553" font-size="17">Ayn Jalut</text></g>
+<g><circle cx="1090" cy="365" r="12" fill="#2563eb"/><line x1="1090" y1="350" x2="1090" y2="245" stroke="#2563eb" stroke-width="3"/><text x="1090" y="205" font-size="23" font-weight="bold">1291</text><text x="1090" y="233" font-size="17">Acre falls</text></g>
+</g>
+<rect x="100" y="620" width="1000" height="82" rx="14" fill="#e2e8f0"/>
+<text x="600" y="652" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#0f172a">اہم نوٹ: یہ واقعات مختلف سیاسی سلسلوں سے تعلق رکھتے ہیں۔</text>
+<text x="600" y="680" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155">Timeline does not imply one continuous conflict or uniform control across regions.</text>
+</svg>
