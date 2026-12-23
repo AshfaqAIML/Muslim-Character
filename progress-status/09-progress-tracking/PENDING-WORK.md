@@ -3508,3 +3508,28 @@ Initial seven-file Urdu-first working package committed on `main`. The package c
 
 **Progress after Chapter 02:** 2/14 learner manuscripts, 2/14 instructor keys, 2/14 preliminary source registers, 4 SVG working visuals, 0 approved manuscripts. Volume I is 2/7. D-03 and D-04 remain open.
 **Next:** E01 Chapter 03 — *The Makkah Period*.
+
+
+## E01 — Chapter 03: The Makkah Period — 23 December 2026
+
+Initial seven-file Urdu-first working package committed on `main`. It covers the boycott, Year of Sorrow, martyr traditions, Abyssinia migration, Makkan revelation themes, literary form and patience. The detailed individual persecution biographies remain with A07 Chapter 06; the detailed Abyssinia narrative remains with A07 Chapter 07. All source leads remain UNVERIFIED.
+
+- [ ] Verify Q03-01 to Q03-08 against the selected printed Mushaf, Kanz-ul-Iman and recognised tafsir; record complete context and edition.
+- [ ] Collate the boycott accounts in the selected printed editions of Ibn Hisham/Ibn Ishaq, al-Tabari, Ibn Sa'd and other early source layers; compare the forms of social/economic restrictions, gathering in Shi'b, possible relocation and physical confinement.
+- [ ] Inspect Rafia Riaz (2024) in full and verify the primary reports she compares; treat her reconstruction as a scholarly argument, not consensus.
+- [ ] Verify the traditional three-year/616–619 dating and the participants and terms of the boycott; preserve approximate dates and disputed logistics.
+- [ ] Verify the “Year of Sorrow” designation and the chronology of Khadija's and Abu Talib's deaths; separate Abu Talib's historical role in clan protection from later theological discussions.
+- [ ] Collate the reports on Sumayya, Yasir, Ammar and Bilal individually; distinguish martyrdom from survival and avoid unverified dramatic details.
+- [ ] Check any selected Bukhari report about Bilal and Abu Bakr in the chosen printed edition; do not use a numbering locator alone.
+- [ ] Compare early material on the first and later Abyssinia migrations, names, numbers and dates; record list variants.
+- [ ] Inspect Hylén (2024) and Reynolds (2026) in full; record their different positions, methods and limitations. Do not represent either as universal consensus.
+- [ ] Obtain specialist Ethiopian/Aksumite review of the Negus title, royal identity, geography and Christian context.
+- [ ] Verify the Qur'anic classification and tafsir for all selected Makkan surah/verse locators; review verse-level and surah-level classification differences.
+- [ ] Obtain Qur'anic studies review of literary style, internal chronology, themes and the limits of stylistic dating; inspect Neuwirth (2006), Sinai (2020) and selected Hanafi/Urdu material.
+- [ ] Complete qualified Seerah/Hadith, Qur'an/tafsir, Sunni Hanafi/Ahl-e-Sunnat, historical, Urdu/Arabic and educational review.
+- [ ] Review age-appropriate treatment of hunger, persecution and martyrdom; no sensational reenactment or compulsory personal disclosure.
+- [ ] Validate both SVGs, verify timeline dates and labels, render in browsers and inspect Urdu/RTL, contrast, accessibility and print size.
+- [ ] Complete all nine publication gates. No DOCX/PDF or website/CMS integration has been produced or approved.
+
+**Progress after Chapter 03:** 3/14 learner manuscripts, 3/14 instructor keys, 3/14 preliminary source registers, 6 SVG working visuals, 0 approved manuscripts. Volume I is 3/7. D-03 and D-04 remain open.
+**Next:** E01 Chapter 04 — *The Hijrah and the Madinah Community*.
