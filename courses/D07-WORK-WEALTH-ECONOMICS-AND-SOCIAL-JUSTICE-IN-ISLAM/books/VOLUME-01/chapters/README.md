@@ -2,7 +2,7 @@
 ## Halal Livelihood: Islamic Economics, Financial Responsibility and Social Justice
 
 **Volume:** I of I · **Planned chapters:** 14  
-**Current production state:** Chapters 01–12 have initial Urdu-first seven-file working packages; Chapters 13–14 remain outline-only.  
+**Current production state:** Chapters 01–13 have initial Urdu-first seven-file working packages; Chapter 14 remains outline-only.  
 **Approval state:** No D07 manuscript has been approved.
 
 ## Chapter status
@@ -21,8 +21,18 @@
 | 10 | Business Ethics and Consumer Rights | [Learner manuscript](CHAPTER-10-BUSINESS-ETHICS-AND-CONSUMER-RIGHTS.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 11 | Employment and Professional Responsibility | [Learner manuscript](CHAPTER-11-EMPLOYMENT-AND-PROFESSIONAL-RESPONSIBILITY.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 12 | Modern Banking and Financial Products | [Learner manuscript](CHAPTER-12-MODERN-BANKING-AND-FINANCIAL-PRODUCTS.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 13 | Entrepreneurship and Economic Contribution | [Outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | 0 | Outline only |
+| 13 | Entrepreneurship and Economic Contribution | [Learner manuscript](CHAPTER-13-ENTREPRENEURSHIP-AND-ECONOMIC-CONTRIBUTION.md) | [Answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-13-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 14 | Poverty, Inequality and Social Justice | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
+
+## Chapter 13 package
+
+- [Package README](CHAPTER-13-README.md)
+- [Pending work](pending-work/CHAPTER-13-PENDING-WORK.md)
+- [Entrepreneurial journey map](visuals/CHAPTER-13-ENTREPRENEURIAL-JOURNEY-MAP.svg)
+- [Halal funding sources checklist](visuals/CHAPTER-13-HALAL-FUNDING-SOURCES-CHECKLIST.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-13-OUTLINE.md)
+
+The package follows the controlling outline's three topics: entrepreneurial spirit and tawakkul; halal startup funding, scaling, exit and responsible recovery; and Ummah-serving enterprise, networks, mentorship and employment. It uses a fictional halal-financing plan exercise. The Tirmidhi 1209 grading discrepancy is explicitly registered rather than treated as settled. All scholarly, legal, finance, language, educational and accessibility reviews remain open.
 
 ## Chapter 12 package
 
