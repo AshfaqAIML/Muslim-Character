@@ -82,10 +82,10 @@
 - [x] Instructor answer key committed on main.
 - [x] Preliminary source register committed on main.
 - [x] Chapter README committed on main.
-- [ ] Pending-work checklist commit/read-back complete.
-- [ ] Two SVG files committed and structurally validated.
-- [ ] Seven files read back from GitHub and checked.
-- [ ] Metadata and progress files updated and read back.
+- [x] Pending-work checklist committed and read back.
+- [x] Two SVG files committed; SVG tag nesting, title, description and aria-labelledby checks passed. Browser, print and assistive-technology checks remain open.
+- [x] Seven package files read back from GitHub; content, paths and structural status checked.
+- [x] Chapter outline, Volume II index/specification, Chapter 07 handover, E02 README/architecture/consolidated outline, courses directory and global course-status row updated; read-back check remains recorded below.
 - [ ] Specialist scholarly, educational, language, safeguarding and accessibility reviews completed.
 - [ ] DOCX/PDF produced and inspected.
 - [ ] Website/CMS integration performed and verified, if required.
