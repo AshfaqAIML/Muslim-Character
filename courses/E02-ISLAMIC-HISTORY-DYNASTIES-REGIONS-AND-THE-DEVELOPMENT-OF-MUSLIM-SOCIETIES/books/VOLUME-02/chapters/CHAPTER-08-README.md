@@ -94,4 +94,4 @@ Specialist review remains required for Mamluk military and institutional history
 - Browser rendering, print, right-to-left typography and accessibility inspection: pending.
 - D-03 volume allocation and D-04 parts grouping remain curriculum-owner decisions.
 
-**Next in sequence:** Chapter 09 — The Seljuks and Other Regional Powers.
+**Next completed package:** Chapter 09 — The Seljuks and Other Regional Powers. **Next in sequence:** Chapter 10 — The Ottoman State and Its Institutions.
