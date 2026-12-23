@@ -86,4 +86,4 @@ Specialist review is required for Amazigh and Maghribi history, early Islamisati
 - Browser rendering, print, RTL and accessibility inspection: pending.
 - D-03 volume allocation and D-04 parts grouping remain curriculum-owner decisions.
 
-**Next in sequence:** Chapter 07 — The Fatimid and Ayyubid Periods.
+**Next in sequence:** Chapter 08 — The Mamluk World.
