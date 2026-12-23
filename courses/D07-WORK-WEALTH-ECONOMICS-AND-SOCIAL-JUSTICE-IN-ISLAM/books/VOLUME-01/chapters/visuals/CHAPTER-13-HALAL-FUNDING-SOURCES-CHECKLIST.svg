@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" role="img" aria-labelledby="title desc">
+<title id="title">حلال کاروباری سرمایہ — Funding Sources Checklist</title>
+<desc id="desc">کاروباری سرمایہ کے عمومی راستوں کی جانچ: اپنے وسائل، عطیہ یا گرانٹ، مشارکہ، مضاربت، اثاثہ خرید یا اجارہ۔ ہر راستے میں اصل معاہدہ، ملکیت، نفع، نقصان، ضمانت، ادائیگی اور قانونی شرائط دیکھنا ضروری ہے۔ قرض کو شراکت یا گرانٹ کے برابر نہ سمجھیں۔</desc>
+<defs><style>
+.bg{fill:#f5f6f8}.card{fill:#fff;stroke:#29465d;stroke-width:3}.head{fill:#18364f}.headText{fill:#fff;font-family:Arial,sans-serif}.txt{fill:#172b3a;font-family:Arial,sans-serif}.title{font-size:42px;font-weight:700}.sub{font-size:22px}.h{font-size:27px;font-weight:700}.b{font-size:21px}.small{font-size:18px}.note{fill:#fff0d6;stroke:#9a5b00;stroke-width:3}
+</style></defs>
+<rect class="bg" width="1600" height="1050"/>
+<text x="800" y="70" text-anchor="middle" class="txt title">کاروبار کے لیے سرمایہ: کیا جانچنا ہے؟</text>
+<text x="800" y="112" text-anchor="middle" class="txt sub">Funding Sources · نام نہیں، اصل معاہدہ اور عملی صورت دیکھیں</text>
+<g transform="translate(90 165)"><rect width="440" height="220" rx="18" class="card"/><rect width="440" height="60" rx="18" class="head"/><text x="220" y="40" text-anchor="middle" class="headText h">اپنے وسائل</text><text x="24" y="105" class="txt b">• ذاتی سرمایہ یا موجودہ وسائل</text><text x="24" y="145" class="txt b">• اخراجات اور ہنگامی ضرورت الگ</text><text x="24" y="185" class="txt b">• ذاتی و کاروباری حساب واضح</text></g>
+<g transform="translate(580 165)"><rect width="440" height="220" rx="18" class="card"/><rect width="440" height="60" rx="18" class="head"/><text x="220" y="40" text-anchor="middle" class="headText h">عطیہ یا گرانٹ</text><text x="24" y="105" class="txt b">• واپسی کی شرائط پڑھیں</text><text x="24" y="145" class="txt b">• اہلیت اور استعمال کی پابندیاں</text><text x="24" y="185" class="txt b">• “گرانٹ” کا نام کافی نہیں</text></g>
+<g transform="translate(1070 165)"><rect width="440" height="220" rx="18" class="card"/><rect width="440" height="60" rx="18" class="head"/><text x="220" y="40" text-anchor="middle" class="headText h">مشارکہ</text><text x="24" y="105" class="txt b">• شریکوں کا سرمایہ اور کردار</text><text x="24" y="145" class="txt b">• نفع و نقصان کے قواعد</text><text x="24" y="185" class="txt b">• تحریری شراکت اور حسابات</text></g>
+<g transform="translate(90 435)"><rect width="440" height="220" rx="18" class="card"/><rect width="440" height="60" rx="18" class="head"/><text x="220" y="40" text-anchor="middle" class="headText h">مضاربت</text><text x="24" y="105" class="txt b">• سرمایہ اور انتظام کے فریق</text><text x="24" y="145" class="txt b">• طے شدہ نفع کا تناسب</text><text x="24" y="185" class="txt b">• نقصان، کوتاہی اور ضمانت</text></g>
+<g transform="translate(580 435)"><rect width="440" height="220" rx="18" class="card"/><rect width="440" height="60" rx="18" class="head"/><text x="220" y="40" text-anchor="middle" class="headText h">اثاثہ خرید یا اجارہ</text><text x="24" y="105" class="txt b">• اصل اثاثہ اور ملکیت</text><text x="24" y="145" class="txt b">• قبضہ، استعمال اور مرمت</text><text x="24" y="185" class="txt b">• نقصان اور معاہدے کی ترتیب</text></g>
+<g transform="translate(1070 435)"><rect width="440" height="220" rx="18" class="note"/><text x="220" y="48" text-anchor="middle" class="txt h">قرض کی الگ جانچ</text><text x="24" y="105" class="txt b">• اصل رقم اور واپسی کی شرائط</text><text x="24" y="145" class="txt b">• اضافی مشروط ادائیگیوں کی جانچ</text><text x="24" y="185" class="txt b">• قرض کو شراکت نہ کہیں</text></g>
+<rect x="120" y="725" width="1360" height="220" rx="20" class="head"/>
+<text x="800" y="775" text-anchor="middle" class="headText h">ہر معاہدے سے پہلے آٹھ سوال</text>
+<text x="190" y="830" class="headText b">۱۔ اصل معاہدہ کیا ہے؟</text><text x="190" y="880" class="headText b">۲۔ سرمایہ یا اثاثہ کس کی ملکیت ہے؟</text>
+<text x="800" y="830" class="headText b">۳۔ نفع کیسے طے ہے؟</text><text x="800" y="880" class="headText b">۴۔ نقصان کس اصول سے تقسیم ہوگا؟</text>
+<text x="1250" y="830" class="headText b">۵۔ ضمانت کس چیز کی ہے؟</text><text x="1250" y="880" class="headText b">۶۔ ادائیگی/اخراج کی شرط؟</text>
+<text x="800" y="920" text-anchor="middle" class="headText small">۷۔ قانونی ذمہ داریاں؟   ۸۔ مستند حنفی عالم اور متعلقہ ماہر سے نظرثانی؟</text>
+<text x="800" y="1005" text-anchor="middle" class="txt small">تعلیمی فہرست؛ کسی سرمایہ کاری، قرض یا مالی ادارے کی شرعی توثیق نہیں۔</text>
+</svg>
