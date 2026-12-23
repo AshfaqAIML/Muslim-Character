@@ -899,7 +899,7 @@ Why it belongs here: the chapter carries its part's purpose — zakat, sadaqah, 
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — Economic Justice and Social Responsibility (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 15–25; adult edition.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first seven-file working package committed 23 December 2026; review pending.
 
 **Educational purpose**
 
@@ -967,9 +967,9 @@ Why it belongs here: the chapter carries its part's purpose — riba, justice, p
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
-- Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Two original non-depicting SVG visuals committed: Market Ethics Poster and Consumer Rights Card.
+- Working editorial boundaries: Chapter 04 owns general trade and contract formation; Chapter 05 owns the deeper riba framework; Chapter 09 owns inheritance and family estate; Chapter 11 owns employer/employee relations; Chapter 12 owns modern banking and financial products. This chapter focuses on market conduct, consumer information/safety/redress, advertising and market ihsan. Indian consumer-protection law is a jurisdiction-specific example, not a religious text.
+- Current production state: initial Urdu-first manuscript, separate instructor answer key, preliminary source register, two SVGs, README and pending-work checklist committed; printed-source and qualified Hanafi/legal review open; scholarly, educational, editorial and publication gates remain open.
 
 ---
 
