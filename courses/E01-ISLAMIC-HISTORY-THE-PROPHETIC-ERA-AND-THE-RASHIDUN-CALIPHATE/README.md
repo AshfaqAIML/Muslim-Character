@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E01
 
-This is the E01 course and manuscript workspace. Initial Urdu-first working packages are now committed for Chapter 01 — **Arabia Before Islam** — Chapter 02 — **The Prophetic Mission and the First Muslims** — and Chapter 03 — **The Makkah Period**. Chapters 04–14 remain at outline stage. No chapter has been approved or released as final teaching material.
+This is the E01 course and manuscript workspace. Initial Urdu-first working packages are committed for Chapter 01 — **Arabia Before Islam**, Chapter 02 — **The Prophetic Mission and the First Muslims**, and Chapter 03 — **The Makkah Period**. Chapters 04–14 remain at outline stage. No chapter has been approved or released as final teaching material.
 
 ## Documents
 
