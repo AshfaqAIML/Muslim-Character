@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 14–25
 - **Prerequisites:** E01
 - **Primary discipline:** Islamic political and social history
-- **Course status:** Initial drafting underway — Chapters 01–05 of 15 have initial expanded seven-file working packages; 0 approved manuscripts
+- **Course status:** Initial drafting underway — Chapters 01–06 of 15 have initial expanded seven-file working packages; 0 approved manuscripts
 
 ## Course Description
 
@@ -114,6 +114,10 @@ E02 Chapter 04 — *The Development of Regional Muslim Dynasties* — studies th
 
 E02 Chapter 05 — *Muslim Spain and Al-Andalus* — covers the 711 conquest and early Umayyad provincial rule, Abd al-Rahman I's amirate (756), the Cordoban caliphate (929–1031), taifa courts, Almoravid and Almohad intervention, Nasrid Granada (c. 1238–1492), and the changing social relations among Muslim, Christian and Jewish communities. It treats *convivencia* as a debated modern analytical term, not a claim of uninterrupted tolerance or equal legal status. It distinguishes the 1492 fall of Granada from the continued presence of Mudéjars and later Moriscos, the 1492 Jewish expulsion, forced conversions in 1502 and 1525–1526, and Morisco expulsions in 1609–1614. It leaves fuller North African social history to Chapter 06 and Fatimid/Ayyubid history to Chapter 07. All Chapter 05 source entries remain UNVERIFIED.
 
+## Chapter 06 boundary note — 23 December 2026
+
+E02 Chapter 06 — *North African Muslim Societies* — studies the gradual Islamisation of the Maghrib and Amazigh participation, early Idrisid, Rustamid and Aghlabid states, Fatimid/Zirid/Hammadid transitions, the Almoravid and Almohad movements, and the post-Almohad Hafsid, Marinid and Zayyanid states. It distinguishes Islamisation from Arabisation and local religious identity from political allegiance. It studies ribat, zawiya, madrasa and mosque institutions as historically distinct and locally variable; treats the professional muwaqqit as a later and unevenly documented office; and follows gold, salt, caravan towns, Hajj and scholarship across the Sahara. Ghana/Wagadu, Mali and Songhai are placed in distinct chronological periods. Full Andalusi history remains in Chapter 05; full Fatimid/Ayyubid political history belongs to Chapter 07. All Chapter 06 source entries remain UNVERIFIED.
+
 ## Current E02 production note — 23 December 2026
 
-Chapters 01–05 have initial expanded seven-file Urdu-first working packages committed: 5/15 learner manuscripts, 5/15 instructor answer keys, 5/15 preliminary source registers and 10 SVG working visuals. Volume I initial drafting pass is complete (3/3); Volume II has 2/6 packages. No manuscripts are approved. All source and review gates remain open. DOCX/PDF, website integration, final browser/RTL/accessibility inspection and publication approval have not been completed. D-03 and D-04 remain curriculum-owner decisions.
+Chapters 01–06 have initial expanded seven-file Urdu-first working packages committed: 6/15 learner manuscripts, 6/15 instructor answer keys, 6/15 preliminary source registers and 12 SVG working visuals. Volume I initial drafting pass is complete (3/3); Volume II has 3/6 packages. No manuscripts are approved. All source and review gates remain open. DOCX/PDF, website integration, final browser/RTL/accessibility inspection and publication approval have not been completed. D-03 and D-04 remain curriculum-owner decisions.
