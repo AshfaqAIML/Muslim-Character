@@ -1,3 +1,17 @@
+## 23 December 2026 — D08 Chapter 01 initial Urdu-first package
+
+- Began D08 — *Comparative Religion and Respectful Dialogue* — in its canonical course workspace. The course already contained its 14 chapter outlines; no learner manuscript existed before this package.
+- Added the Urdu-first learner manuscript **What Is the Study of Religion? (مذہب کا مطالعہ کیا ہے؟)**, following the existing outline without changing the chapter title or scope.
+- Added a separate instructor answer key with response guidance, classroom activities, common misconceptions, safeguards and a 100-point rubric.
+- Added a preliminary source register for Qur'anic research leads (16:125, 29:46, 49:13, 5:8 and 60:8), Harvard Divinity School religious-literacy resources, Francis X. Clooney and Brian Hebblethwaite. Online locators are not described as printed-edition verification. No Hadith quotation is used.
+- Added two original, non-depictive SVG working visuals: **Approaches to the Study of Religion** and **Fair Study Charter**.
+- Added chapter README, chapter-specific pending-work checklist and the Volume I chapter index. Updated the Chapter 01 outline, D08 course README and architecture, Volume I specification, consolidated chapter outline, central courses directory, master architecture, architecture tracker, course-status dashboard and central pending-work ledger.
+- The chapter distinguishes religious studies, comparative religion, comparative theology, Islamic theology and religious practice; examines insider/outsider perspectives, internal diversity and context; and teaches fair self-description, primary-source use, steelman representation and symmetrical comparison. It does not imply that understanding a faith is endorsing it or that all doctrines are identical.
+- D08 first-draft progress: **1/14 learner manuscripts, 1/14 instructor keys, 1/14 preliminary source registers and 2 original SVG working visuals**. Approved manuscripts: **0/14**. Chapters 02–14 remain outline-only.
+- D-03 (one-volume allocation) and D-04 (three-part grouping) remain curriculum-owner decisions. Qur'anic printed-edition and tafsir checks, academic printed-edition collation, qualified South Asian Ahl-e-Sunnat and comparative-religion specialist review, education, Urdu editorial, safeguarding, accessibility, platform integration and publication gates remain OPEN. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D07 Chapter 14 initial Urdu-first package and first-draft sequence completion
 
 - Added the Urdu-first learner manuscript for **Poverty, Inequality and Social Justice (غربت، معاشی نابرابری اور سماجی انصاف)**, preserving the controlling Chapter 14 outline and all three required topic areas.
