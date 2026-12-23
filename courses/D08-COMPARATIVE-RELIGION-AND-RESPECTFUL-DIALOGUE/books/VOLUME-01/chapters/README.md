@@ -150,3 +150,14 @@ The first drafts are not scholarly-approved or publication-ready. Qur'anic refer
 - [Freedom foundations card — SVG](../visuals/CHAPTER-11-FREEDOM-FOUNDATIONS-CARD.svg)
 - [Position paper guide — SVG](../visuals/CHAPTER-11-POSITION-PAPER-GUIDE.svg)
 - [Controlling Chapter 11 outline](../chapter-outlines/CHAPTER-11-OUTLINE.md)
+
+## Chapter 12 package
+
+- [Learner manuscript](CHAPTER-12-DIALOGUE-DEBATE-AND-RESPECTFUL-DISAGREEMENT.md)
+- [Instructor answer key](../answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](../source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- [Chapter README](CHAPTER-12-README.md)
+- [Pending-work checklist](../pending-work/CHAPTER-12-PENDING-WORK.md)
+- [Dialogue etiquette card — SVG](../visuals/CHAPTER-12-DIALOGUE-ETIQUETTE-CARD.svg)
+- [Panel preparation sheet — SVG](../visuals/CHAPTER-12-PANEL-PREPARATION-SHEET.svg)
+- [Controlling Chapter 12 outline](../chapter-outlines/CHAPTER-12-OUTLINE.md)
