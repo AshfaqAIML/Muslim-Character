@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 900" role="img" aria-labelledby="title desc">
+  <title id="title">Thirty-year political and social timeline</title>
+  <desc id="desc">A non-depictive timeline from the Prophet's passing in 11 AH through the settlement in 41 AH. It marks the different succession methods, administrative expansion, the codex standardisation, the internal conflicts and Hasan's settlement. It is a high-level synthesis, not a complete chronology.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.head{font:700 31px sans-serif;fill:#202b35}.sub{font:16px sans-serif;fill:#526170}
+      .card{fill:#fff;stroke:#93a5ad;stroke-width:2}.title{font:700 19px sans-serif;fill:#234653}
+      .body{font:15px sans-serif;fill:#3d4c57}.small{font:13px sans-serif;fill:#68767d}
+      .line{stroke:#71838b;stroke-width:4;stroke-linecap:round}.node{fill:#71838b}
+    </style>
+  </defs>
+  <rect class="bg" width="1240" height="900" rx="20"/>
+  <text class="head" x="60" y="62">خلافتِ راشدہ — تقریباً تیس سال کا سیاسی ارتقاء</text>
+  <text class="sub" x="60" y="95">11–41 AH · Broad chronology · not a complete list of events</text>
+
+  <line class="line" x1="92" y1="155" x2="92" y2="755"/>
+  <g>
+    <circle class="node" cx="92" cy="175" r="10"/>
+    <rect class="card" x="135" y="135" width="1035" height="90" rx="14"/>
+    <text class="title" x="165" y="171">11 AH / 632 CE — وصالِ نبوی ﷺ اور قیادت کا سوال</text>
+    <text class="body" x="165" y="200">حضرت ابوبکرؓ کی بیعت؛ نبوی اتھارٹی کے بعد سیاسی نظم کی نئی صورت۔</text>
+
+    <circle class="node" cx="92" cy="275" r="10"/>
+    <rect class="card" x="135" y="235" width="1035" height="90" rx="14"/>
+    <text class="title" x="165" y="271">11–13 AH — حضرت ابوبکرؓ</text>
+    <text class="body" x="165" y="300">ابتدائی اتحاد، زکوٰۃ اور قبائلی وفاداری کے بحران؛ جمعِ قرآن کے صحف۔</text>
+
+    <circle class="node" cx="92" cy="375" r="10"/>
+    <rect class="card" x="135" y="335" width="1035" height="90" rx="14"/>
+    <text class="title" x="165" y="371">13–23 AH — حضرت عمرؓ</text>
+    <text class="body" x="165" y="400">فتوحات، فوجی مراکز، دیوان و وظائف، مالی و صوبائی انتظام کا پھیلاؤ۔</text>
+
+    <circle class="node" cx="92" cy="475" r="10"/>
+    <rect class="card" x="135" y="435" width="1035" height="90" rx="14"/>
+    <text class="title" x="165" y="471">23–35 AH — حضرت عثمانؓ</text>
+    <text class="body" x="165" y="500">مصحفِ عثمانی، بحری و علاقائی توسیع؛ آخری دور میں صوبائی بحران۔</text>
+
+    <circle class="node" cx="92" cy="575" r="10"/>
+    <rect class="card" x="135" y="535" width="1035" height="90" rx="14"/>
+    <text class="title" x="165" y="571">35–40 AH — حضرت علیؓ</text>
+    <text class="body" x="165" y="600">بیعت، جمل، صفین، تحکیم، خوارج اور داخلی حکمرانی کے چیلنجز۔</text>
+
+    <circle class="node" cx="92" cy="675" r="10"/>
+    <rect class="card" x="135" y="635" width="1035" height="90" rx="14"/>
+    <text class="title" x="165" y="671">40–41 AH — حضرت حسنؓ کا مختصر دور</text>
+    <text class="body" x="165" y="700">صلح کے ذریعے بڑے سیاسی تصادم کو روکنے اور اجتماع کی کوشش۔</text>
+
+    <circle class="node" cx="92" cy="775" r="10"/>
+    <rect class="card" x="135" y="735" width="1035" height="100" rx="14"/>
+    <text class="title" x="165" y="772">41 AH / 661 CE — عام الجماعة</text>
+    <text class="body" x="165" y="802">روایتی تیس سالہ دور کی تکمیل کے ساتھ نئی اموی سیاسی صورت کی طرف انتقال۔</text>
+  </g>
+  <text class="small" x="60" y="872">تاریخیں عمومی ہیں؛ ہر خلافت کی اصل مدت اور عیسوی تطبیق کے لیے منتخب مصادر کی تصدیق کریں۔</text>
+</svg>
