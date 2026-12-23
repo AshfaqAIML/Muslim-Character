@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial drafting underway — Chapter 10 has an expanded seven-file Urdu-first working package; Chapters 11–15 remain outline-only.** No manuscript has been approved by qualified scholars; all source leads remain UNVERIFIED.
 
 ## Book Identity
 
@@ -75,3 +75,8 @@ This course plans 3 core volumes. The complete volume architecture is documented
 ## Volume Boundary Proposal
 
 The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+
+
+## Current production status — 23 December 2026
+
+Volume III has **1/6** initial seven-file working packages committed: Chapter 10 — *The Ottoman State and Its Institutions*. Chapters 11–15 remain outline-only. Across E02 this is **10/15** learner manuscripts, **10/15** instructor answer keys, **10/15** preliminary source registers and **20** original SVG working visuals. All Chapter 10 source leads remain UNVERIFIED; **0/15** manuscripts are approved. DOCX/PDF production, website integration, specialist review and publication gates remain outstanding. D-03 chapter-to-volume allocation and D-04 parts grouping remain curriculum-owner decisions.
