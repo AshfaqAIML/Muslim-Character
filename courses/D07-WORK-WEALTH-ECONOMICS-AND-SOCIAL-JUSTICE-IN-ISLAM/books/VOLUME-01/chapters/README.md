@@ -2,7 +2,7 @@
 ## Halal Livelihood: Islamic Economics, Financial Responsibility and Social Justice
 
 **Volume:** I of I · **Planned chapters:** 14  
-**Current production state:** Chapters 01–07 have initial Urdu-first seven-file working packages; Chapters 08–14 remain outline-only.  
+**Current production state:** Chapters 01–08 have initial Urdu-first seven-file working packages; Chapters 09–14 remain outline-only.  
 **Approval state:** No D07 manuscript has been approved.
 
 ## Chapter status
@@ -16,13 +16,23 @@
 | 05 | Riba and Its Jurisprudential Understanding | [Learner manuscript](CHAPTER-05-RIBA-AND-ITS-JURISPRUDENTIAL-UNDERSTANDING.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 06 | Debt, Loans and Repayment | [Learner manuscript](CHAPTER-06-DEBT-LOANS-AND-REPAYMENT.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 07 | Zakat and Wealth Redistribution | [Learner manuscript](CHAPTER-07-ZAKAT-AND-WEALTH-REDISTRIBUTION.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 08 | Sadaqah, Waqf and Social Welfare | [Outline](../chapter-outlines/CHAPTER-08-OUTLINE.md) | — | — | 0 | Outline only |
+| 08 | Sadaqah, Waqf and Social Welfare | [Learner manuscript](CHAPTER-08-SADAQAH-WAQF-AND-SOCIAL-WELFARE.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 09 | Inheritance and Family Wealth | [Outline](../chapter-outlines/CHAPTER-09-OUTLINE.md) | — | — | 0 | Outline only |
 | 10 | Business Ethics and Consumer Rights | [Outline](../chapter-outlines/CHAPTER-10-OUTLINE.md) | — | — | 0 | Outline only |
 | 11 | Employment and Professional Responsibility | [Outline](../chapter-outlines/CHAPTER-11-OUTLINE.md) | — | — | 0 | Outline only |
 | 12 | Modern Banking and Financial Products | [Outline](../chapter-outlines/CHAPTER-12-OUTLINE.md) | — | — | 0 | Outline only |
 | 13 | Entrepreneurship and Economic Contribution | [Outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | 0 | Outline only |
 | 14 | Poverty, Inequality and Social Justice | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
+
+## Chapter 08 package
+
+- [Package README](CHAPTER-08-README.md)
+- [Pending work](pending-work/CHAPTER-08-PENDING-WORK.md)
+- [Waqf explainer diagram](visuals/CHAPTER-08-WAQF-EXPLAINER-DIAGRAM.svg)
+- [Giving portfolio template](visuals/CHAPTER-08-GIVING-PORTFOLIO-TEMPLATE.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-08-OUTLINE.md)
+
+The chapter distinguishes voluntary sadaqah from obligatory zakat, explains sadaqah jariyah without reducing it to waqf alone, and introduces waqf as a dedicated asset with specified benefits and administration. It surveys historical roles in education, healthcare and water provision and treats cash waqf cautiously. The giving portfolio balances emergency, regular and long-term support without prescribing a donation percentage or asking learners to disclose actual finances. Historical evidence and Hadith grading caveats are recorded in the preliminary source register; specialist review remains open.
 
 ## Chapter 07 package
 
