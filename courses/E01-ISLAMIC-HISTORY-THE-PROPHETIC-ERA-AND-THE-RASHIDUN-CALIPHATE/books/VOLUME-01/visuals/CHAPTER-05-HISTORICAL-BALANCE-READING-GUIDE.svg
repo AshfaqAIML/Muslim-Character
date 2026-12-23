@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="930" viewBox="0 0 1360 930" role="img" aria-labelledby="title desc">
+  <title id="title">A balanced method for reading Madinah's treaty and conflict narratives</title>
+  <desc id="desc">A source-critical guide asking learners to separate the transmitted treaty text, early Seerah and Hadith reports, classical commentary, modern scholarship and their own ethical interpretation. A second panel reminds learners that Banu Qaynuqa, Banu Nadir and Banu Qurayza are distinct historical episodes, sources vary, and no event should be generalised to all Jews or modern communities. No violent imagery or casualty figures are shown.</desc>
+  <defs>
+    <style>
+      .head{font:700 31px Arial,sans-serif;fill:#172238}
+      .sub{font:17px Arial,sans-serif;fill:#475569}
+      .title{font:700 21px Arial,sans-serif;fill:#172238}
+      .body{font:16px Arial,sans-serif;fill:#263449}
+      .small{font:14px Arial,sans-serif;fill:#334155}
+      .card{stroke:#334155;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1360" height="930" fill="#F8FAFC"/>
+  <text x="58" y="58" class="head">تاریخی توازن: معاہدہ اور تنازع کیسے پڑھیں؟</text>
+  <text x="58" y="91" class="sub">A source-critical method — neither romanticised nor weaponised</text>
+
+  <rect x="60" y="135" width="390" height="190" rx="22" fill="#DBEAFE" class="card"/>
+  <text x="92" y="180" class="title">01 · اصل متن</text>
+  <text x="92" y="220" class="body">صحیفہ / کتاب کے محفوظ نسخے</text>
+  <text x="92" y="261" class="small">عربی عبارت، نسخہ، ترتیب اور فریق</text>
+  <text x="92" y="291" class="small">کیا چیز متن میں واقعی موجود ہے؟</text>
+
+  <rect x="485" y="135" width="390" height="190" rx="22" fill="#EDE9FE" class="card"/>
+  <text x="517" y="180" class="title">02 · ابتدائی روایت</text>
+  <text x="517" y="220" class="body">حدیث · سیرت · مغازی</text>
+  <text x="517" y="261" class="small">راوی، سند، تاریخ اور دوسری روایت</text>
+  <text x="517" y="291" class="small">کیا تفصیل کس ماخذ سے آئی؟</text>
+
+  <rect x="910" y="135" width="390" height="190" rx="22" fill="#D1FAE5" class="card"/>
+  <text x="942" y="180" class="title">03 · بعد کی تشریح</text>
+  <text x="942" y="220" class="body">شرح · تفسیر · تاریخ</text>
+  <text x="942" y="261" class="small">مصنف کا زمانہ اور علمی مقصد</text>
+  <text x="942" y="291" class="small">کیا تشریح متن سے الگ ہے؟</text>
+
+  <rect x="270" y="365" width="820" height="145" rx="22" fill="#FEF3C7" class="card"/>
+  <text x="305" y="410" class="title">04 · جدید تحقیق</text>
+  <text x="305" y="450" class="body">مختلف محققین کے دلائل، اختلاف اور ماخذی حدود کا تقابل</text>
+  <text x="305" y="485" class="small">ایک مصنف کی رائے کو خودکار طور پر اجماع یا قطعی حقیقت نہ سمجھیں۔</text>
+
+  <rect x="60" y="555" width="1240" height="220" rx="22" fill="#FCE7F3" class="card"/>
+  <text x="92" y="600" class="title">الگ الگ تاریخی واقعات — ایک ہی عمومی دعویٰ نہیں</text>
+  <rect x="92" y="628" width="350" height="105" rx="16" fill="#FFF" stroke="#64748B" stroke-width="2"/>
+  <text x="118" y="666" class="title">بنو قینقاع</text>
+  <text x="118" y="704" class="small">روایتیں اور تاریخ مختلف</text>
+  <rect x="505" y="628" width="350" height="105" rx="16" fill="#FFF" stroke="#64748B" stroke-width="2"/>
+  <text x="531" y="666" class="title">بنو نضیر</text>
+  <text x="531" y="704" class="small">الگ معاہداتی و سیاسی سیاق</text>
+  <rect x="918" y="628" width="350" height="105" rx="16" fill="#FFF" stroke="#64748B" stroke-width="2"/>
+  <text x="944" y="666" class="title">بنو قریظہ</text>
+  <text x="944" y="704" class="small">خندق کے بعد کی روایتیں</text>
+
+  <rect x="60" y="815" width="1240" height="75" rx="18" fill="#FFF7ED" stroke="#9A3412" stroke-width="2"/>
+  <text x="92" y="845" class="body">کسی ایک واقعے کو تمام یہودیوں، تمام غیر مسلموں یا کسی جدید برادری پر عمومی فیصلہ نہ بنائیں۔</text>
+  <text x="92" y="873" class="small">شواہد بیان کریں؛ اختلاف چھپائیں نہیں؛ غیر ثابت تعداد یا مکالمہ نہ گھڑیں۔</text>
+</svg>
