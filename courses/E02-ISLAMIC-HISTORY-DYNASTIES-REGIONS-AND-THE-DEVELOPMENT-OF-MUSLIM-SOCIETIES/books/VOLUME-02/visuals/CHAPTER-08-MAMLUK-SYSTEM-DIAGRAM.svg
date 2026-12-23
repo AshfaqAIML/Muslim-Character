@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">The Mamluk military household and political system | مملوک فوجی گھرانہ اور سیاسی نظام</title>
+  <desc id="svg-desc">An educational flow diagram. It shows coercive recruitment into a military household, training, possible formal manumission, military service and possible advancement into the amirate, with patronage networks connecting the stages. A separate lower band identifies structural strengths and dilemmas. The diagram is schematic and does not claim one uniform process for every Mamluk.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#425b78"/></marker>
+    <style>
+      .bg{fill:#f5f2ea}.panel{fill:#fff;stroke:#b8c2cc;stroke-width:2}.accent{fill:#e5edf5;stroke:#526e8c;stroke-width:2}.warn{fill:#f6e8df;stroke:#a55a43;stroke-width:2}.good{fill:#e8f0e8;stroke:#59775d;stroke-width:2}.title{font:700 30px sans-serif;fill:#18283a}.sub{font:22px sans-serif;fill:#33485f}.head{font:700 23px sans-serif;fill:#21354b}.body{font:19px sans-serif;fill:#27394c}.ur{font:22px sans-serif;fill:#21354b}.small{font:16px sans-serif;fill:#495b6c}.line{stroke:#425b78;stroke-width:3;fill:none;marker-end:url(#arrow)}.softline{stroke:#9b6e56;stroke-width:2;stroke-dasharray:7 7;fill:none}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="820"/>
+  <text class="title" x="600" y="52" text-anchor="middle">The Mamluk Military Household and Political System</text>
+  <text class="ur" x="600" y="88" text-anchor="middle" direction="rtl">مملوک فوجی گھرانہ اور سیاسی نظام</text>
+  <text class="small" x="600" y="119" text-anchor="middle">A simplified institutional model — practices differed by period, household and individual</text>
+
+  <rect class="warn" x="55" y="175" width="205" height="150" rx="18"/>
+  <text class="head" x="157" y="214" text-anchor="middle">1 · Recruitment</text>
+  <text class="ur" x="157" y="249" text-anchor="middle" direction="rtl">غلامی کی حالت میں</text>
+  <text class="ur" x="157" y="277" text-anchor="middle" direction="rtl">بھرتی</text>
+  <text class="small" x="157" y="305" text-anchor="middle">Coercive entry</text>
+
+  <rect class="accent" x="330" y="175" width="205" height="150" rx="18"/>
+  <text class="head" x="432" y="214" text-anchor="middle">2 · Household</text>
+  <text class="ur" x="432" y="249" text-anchor="middle" direction="rtl">فوجی گھرانہ</text>
+  <text class="body" x="432" y="281" text-anchor="middle">Patronage / care</text>
+  <text class="body" x="432" y="306" text-anchor="middle">and dependency</text>
+
+  <rect class="accent" x="605" y="175" width="205" height="150" rx="18"/>
+  <text class="head" x="707" y="214" text-anchor="middle">3 · Formation</text>
+  <text class="ur" x="707" y="249" text-anchor="middle" direction="rtl">تعلیم اور تربیت</text>
+  <text class="body" x="707" y="281" text-anchor="middle">Language, religion,</text>
+  <text class="body" x="707" y="306" text-anchor="middle">horsemanship, arms</text>
+
+  <rect class="good" x="880" y="175" width="260" height="150" rx="18"/>
+  <text class="head" x="1010" y="214" text-anchor="middle">4 · Manumission</text>
+  <text class="ur" x="1010" y="249" text-anchor="middle" direction="rtl">ممکنہ قانونی آزادی</text>
+  <text class="body" x="1010" y="281" text-anchor="middle">Often preceded</text>
+  <text class="body" x="1010" y="306" text-anchor="middle">formal service</text>
+
+  <path class="line" d="M260 250 H320"/>
+  <path class="line" d="M535 250 H595"/>
+  <path class="line" d="M810 250 H870"/>
+
+  <rect class="panel" x="190" y="405" width="310" height="140" rx="18"/>
+  <text class="head" x="345" y="445" text-anchor="middle">5 · Military service</text>
+  <text class="ur" x="345" y="480" text-anchor="middle" direction="rtl">فوجی خدمت اور منصب</text>
+  <text class="body" x="345" y="512" text-anchor="middle">Salary, command, duty</text>
+
+  <rect class="panel" x="700" y="405" width="310" height="140" rx="18"/>
+  <text class="head" x="855" y="445" text-anchor="middle">6 · Possible advancement</text>
+  <text class="ur" x="855" y="480" text-anchor="middle" direction="rtl">امارت اور سیاسی اختیار</text>
+  <text class="body" x="855" y="512" text-anchor="middle">Amirate · iqta rights · court</text>
+
+  <path class="line" d="M1010 325 V365 H345 V395"/>
+  <path class="line" d="M500 475 H690"/>
+
+  <path class="softline" d="M430 330 V365 H855 V395"/>
+  <text class="small" x="640" y="354" text-anchor="middle">Patron–client and factional ties can persist across stages</text>
+
+  <rect class="warn" x="55" y="620" width="510" height="145" rx="18"/>
+  <text class="head" x="310" y="659" text-anchor="middle">Structural dilemmas</text>
+  <text class="ur" x="310" y="693" text-anchor="middle" direction="rtl">غلامی کی بنیاد · اشرافی طاقت کا ارتکاز</text>
+  <text class="body" x="310" y="725" text-anchor="middle">Factional rivalry · succession instability</text>
+  <text class="body" x="310" y="749" text-anchor="middle">Fiscal pressure · restricted political participation</text>
+
+  <rect class="good" x="635" y="620" width="510" height="145" rx="18"/>
+  <text class="head" x="890" y="659" text-anchor="middle">Institutional capacities</text>
+  <text class="ur" x="890" y="693" text-anchor="middle" direction="rtl">منظم تربیت · فوجی مہارت · انتظامی تجربہ</text>
+  <text class="body" x="890" y="725" text-anchor="middle">Household cohesion · professional command</text>
+  <text class="body" x="890" y="749" text-anchor="middle">Routes to elite office for a limited group</text>
+
+  <text class="small" x="600" y="798" text-anchor="middle">Formal manumission did not erase the coercion of enslavement. The process was neither universal nor identical in every period.</text>
+</svg>
