@@ -92,7 +92,7 @@ never declare religious content approved.
 
 ## Current production note — 23 December 2026
 
-Initial Urdu-first working packages are committed for Chapters 01–12. The course has 12/14 learner manuscripts, 12/14 instructor keys, 12/14 preliminary source registers and 24 SVG working visuals; 0 manuscripts are approved. All source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions.
+Initial Urdu-first working packages are committed for Chapters 01–13. The course has 13/14 learner manuscripts, 13/14 instructor keys, 13/14 preliminary source registers and 26 SVG working visuals; 0 manuscripts are approved. All source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions.
 
 
 ## Chapter 03 boundary note — 23 December 2026
@@ -147,3 +147,8 @@ E01 Chapter 11 examines Ali's accession after Uthman's assassination, qisas and 
 ## Chapter 12 boundary note — 23 December 2026
 
 E01 Chapter 12 synthesises the political and social developments of the approximately thirty-year early community period: differing succession methods, shura and bay'ah, governors, garrison towns, diwan, bayt al-mal, early adjudication, Zakat and public finance, ummah and tribal identity, non-Arab entrants and later mawali distinctions, early welfare responsibilities and governance lessons. It does not equate early institutions with modern parliaments, ministries or welfare states, and it distinguishes Rashidun practice from later Umayyad/Abbasid institutional developments. All Chapter 12 source entries remain UNVERIFIED.
+
+
+## Chapter 13 boundary note — 23 December 2026
+
+E01 Chapter 13 covers the contextual meaning and honour of Ahl al-Bayt, the Qur'anic and Hadith evidence, the scholarly services of key family members, the Sahabah's definition and varied ranks, the ten promised Paradise and the early forerunners, and the Ahl-e-Sunnat/Hanafi adab of loving the family and honouring the Companions. It distinguishes the wives' household context, the Ahl al-Kisa report and the lineage category in the legal charity report; it also distinguishes the technical 'adalah of Companions from infallibility and avoids presenting Twelver, Ismaili and Zaydi doctrines as one. All Chapter 13 source entries remain UNVERIFIED.
