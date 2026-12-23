@@ -99,6 +99,7 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 ## Editorial Notes
 
 - Islamic economics and finance (specialist scholarly review required)
+- A08 cross-course reference: A08 Chapter 10 — Zakat and Financial Responsibility owns the detailed practical Hanafi fiqh, calculation and recipient-eligibility treatment; D07 Chapter 07 addresses the wider socioeconomic and ethical dimensions.
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
