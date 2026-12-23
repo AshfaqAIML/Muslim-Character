@@ -1,3 +1,17 @@
+### D07 — Chapter 10 initial Urdu-first working package — 23 December 2026
+
+**Business Ethics and Consumer Rights (کاروباری اخلاق اور صارفین کے حقوق)** now has an initial seven-file working package on main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG visuals, package README and chapter-specific pending-work checklist. The Chapter 10 outline, Volume I index, D07 course README and architecture, book specification, consolidated chapters outline, central course directory, master architecture, progress dashboard and trackers have been updated.
+
+The manuscript follows all three controlling outline topics: (1) market ethics through mutual consent, truthful disclosure, correct measure, no deception/artificial bidding, cautious treatment of ihtikar and fair oversight, including the Prophetic food-heap inspection report; (2) consumer information, safety and redress, customer responsibilities and honest advertising/endorsement; and (3) market ihsan through courteous buying/selling, sulh and responsible support for ethical businesses. It distinguishes the Prophetic episode from later organised hisbah institutions and avoids treating ordinary competition or inventory as automatically prohibited.
+
+A jurisdiction-specific India legal section summarises the Consumer Protection Act 2019, consumer commissions/CCPA, e-commerce rules and advertising/dark-pattern guidance. It records the Jammu and Kashmir application chronology through S.O. 3912(E) and the 20 July 2020 commencement, but does not give legal deadlines, monetary thresholds, personal advice or a guarantee of remedy. National Consumer Helpline details are marked for rechecking before publication. Statutory rights are not presented as Qur'anic or Hadith terms.
+
+Digital locators were checked for Al-Baqarah 2:188, Al-Nisa 4:29, Al-Isra 17:35, Al-Mutaffifin 83:1–3 and Al-Shu'ara 26:181–183; Sahih Muslim 102, 1516 and 1605b; and Sahih al-Bukhari 2079 and 2076. The preliminary register also identifies the academic hisbah study and official Indian legal texts. No exact Qur'anic Arabic or Hadith matn is quoted. Selected printed-source collation, qualified Hanafi/Hadith review, full academic review and current India/J&K legal verification remain OPEN.
+
+**D07 baseline after Chapter 10:** 10/14 learner manuscripts, 10/14 instructor keys, 10/14 preliminary source registers, 20 original SVG working visuals; **0 approved manuscripts**. Chapters 11–14 remain outline-only. No DOCX/PDF was generated. Qualified Barelvi Hanafi/Ahl-e-Sunnat commercial-jurisprudence, Qur'an/tafsir, Hadith, hisbah-history, India/J&K legal, educational, Urdu/Arabic, safeguarding, accessibility, editorial and publication gates remain open.
+
+---
+
 ### D07 — Chapter 09 initial Urdu-first working package — 23 December 2026
 
 **Inheritance and Family Wealth (وراثت اور خاندانی مال)** now has an initial seven-file working package on main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG visuals, package README and chapter-specific pending-work checklist. The Chapter 09 outline, Volume I index, D07 course README and architecture, book specification, consolidated chapters outline, central course directory, master architecture, progress dashboard and trackers have been updated.
