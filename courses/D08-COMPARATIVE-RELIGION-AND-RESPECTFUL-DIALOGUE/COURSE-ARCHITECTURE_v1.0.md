@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 16–25
 - **Prerequisites:** A02, D01 and D04
 - **Primary discipline:** Comparative religion and interfaith studies
-- **Course status:** Planned — no manuscript
+- **Course status:** Chapter 01 initial Urdu-first package committed (1/14); Chapters 02–14 outline-only; review pending
 
 ## Course Description
 
@@ -80,7 +80,7 @@ None documented.
 
 Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md](../../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md)
 
-## Review Requirements Before Any Manuscript
+## Review Requirements Before Review, Approval or Publication
 
 Educational, editorial and safeguarding review required; specialist scholarly review recommended for the subject matter.
 
