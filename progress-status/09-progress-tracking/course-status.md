@@ -1,3 +1,27 @@
+### D08 — Chapter 10 initial Urdu-first working package — 23 December 2026
+
+**Religious Plurality and Islamic Theology (مذہبی تعدد اور اسلامی عقیدہ)** has an initial seven-file Urdu-first working package committed on main: learner manuscript, separate instructor answer key, preliminary source register, two original non-depictive SVG working visuals, chapter README and chapter-specific pending-work checklist. The package follows the controlling outline: the theological frame for religious plurality; salvific questions concerning Ahl al-Fatrah and those who did not receive a sound presentation of the message; and da'wah as a loving, truthful duty held together with humility.
+
+The manuscript distinguishes historical/sociological diversity, civic coexistence, epistemic plurality and theological/salvific pluralism. It presents the Islamic claim about tawhid and final revelation without equating social respect with doctrinal equivalence. The discussion of the unreached message distinguishes non-receipt, distorted reception and the question of establishing proof; it outlines differing scholarly positions without presenting any one as unanimous. It separates doctrinal evaluation from the final fate of an individual, which belongs to Allah's complete knowledge, justice and mercy. Da'wah is framed through truth, wisdom, good conduct and non-coercion; it is distinguished from political conquest and coercive pressure.
+
+The preliminary source register includes Mohammad Hassan Khalil's Oxford University Press studies of non-Muslim salvation, Sherman A. Jackson's study of al-Ghazali's *Faysal al-Tafriqa*, Joseph E. B. Lumbard's article on Qur'anic plurality, Tim Winter's chapter on Islamic theology and pluralism, and classical leads to al-Ghazali, al-Maturidi, al-Tabari, al-Qurtubi and Shah Wali Allah. All entries remain **UNVERIFIED** until complete-source, edition, passage and qualified human review.
+
+**D08 first-draft progress:** 10/14 learner manuscripts, 10/14 instructor keys, 10/14 preliminary source registers and 20 SVG working visuals; **0 approved manuscripts**. Chapter 11 — *Religious Freedom and Human Dignity* — is next. Chapters 11–14 remain outline-only. D-03 (volume allocation) and D-04 (three-part grouping) remain subject to curriculum-owner approval.
+
+Qualified South Asian Ahl-e-Sunnat/Hanafi and Maturidi/creed review; specialist review of Ahl al-Fatrah and salvation debates; comparative theology and philosophy of religion; educational and Urdu/RTL review; da'wah ethics and safeguarding; SVG browser rendering, contrast, print and accessibility; website/CMS integration; actual project tests; and publication gates remain OPEN. No DOCX/PDF was generated. This is an initial editorial draft, not scholarly approval or publication clearance.
+
+---
+
+### D08 — Chapter 09 initial Urdu-first working package — 23 December 2026
+
+**Prophets in the Qur'an and Earlier Revelations (انبیاء علیہم السلام قرآن اور سابقہ آسمانی کتابوں میں)** has an initial seven-file Urdu-first working package committed on main: learner manuscript, separate instructor answer key, preliminary source register, two original non-depictive SVG working visuals, chapter README and chapter-specific pending-work checklist. It follows the controlling outline: prophetic continuity; shared and divergent accounts of Ibrahim, Musa and Isa; the Qur'an's confirmation and *muhaymin* claims; careful treatment of *taḥrīf*; and the invitation to a common word.
+
+The chapter separates Islamic belief, Jewish and Christian scriptural/self-descriptive traditions, and modern historical/textual research. It distinguishes the Islamic concept of the revealed Injil from the four canonical Gospels in the Christian New Testament, and avoids blanket allegations against all Jews or Christians. No Qur'anic, Biblical or Hadith wording is reproduced. All Qur'anic passages remain research locators, and every source-register entry is **UNVERIFIED**.
+
+**D08 first-draft progress after Chapter 09:** 9/14 learner manuscripts, 9/14 instructor keys, 9/14 preliminary source registers and 18 SVG working visuals; **0 approved manuscripts**. Chapter 10 was next at that point. No DOCX/PDF was generated; all review and publication gates remain open.
+
+---
+
 ### D08 — Chapter 08 initial Urdu-first working package — 23 December 2026
 
 **Other Religious and Philosophical Traditions (دیگر مذہبی اور فلسفیانہ روایتیں)** has an initial seven-file Urdu-first working package committed on main: learner manuscript, separate instructor answer key, preliminary source register, two original non-depictive SVG source visuals, chapter README and chapter-specific pending-work checklist. The draft follows the controlling outline's three strands: (1) Sikhism; Confucian, Daoist and Chinese folk traditions; Indigenous and oral traditions; (2) secular humanism, atheist and agnostic positions with detailed philosophical argument analysis cross-referenced to D04, and new religious movements/cult terminology; and (3) an even comparison method that keeps each tradition's self-description, academic analysis and Islamic theological evaluation distinct.
