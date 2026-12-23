@@ -11,7 +11,7 @@
 - **Target Learner:** 15–25; adult edition
 - **Chapter Status:** Initial Urdu-first seven-file working package committed 23 December 2026; review pending
 
-**Status: Initial Urdu-first seven-file working package committed on 23 December 2026; review pending.** This is a working draft, not approved teaching material. Religious quotations are paraphrased only after digital locator discovery; printed-source collation and qualified human review remain open.
+**Status: Initial Urdu-first seven-file working package committed on 23 December 2026; review pending.** This is a working draft, not approved teaching material. No exact religious quotation is reproduced; digital source locators have been checked preliminarily, while printed-source collation and qualified human review remain open.
 
 ## Chapter Purpose
 
