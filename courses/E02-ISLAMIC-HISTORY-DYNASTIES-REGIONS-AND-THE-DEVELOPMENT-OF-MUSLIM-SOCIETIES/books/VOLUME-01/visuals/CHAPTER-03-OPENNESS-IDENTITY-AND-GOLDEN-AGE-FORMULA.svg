@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 820" role="img" aria-labelledby="title desc">
+  <title id="title">علمی عروج کے اصول: کھلا پن، شناخت اور تنقیدی تحقیق</title>
+  <desc id="desc">ایک جدید تدریسی ماڈل جو علمی عروج کے لیے بیرونی علم سے استفادہ، اپنی زبان و شناخت، مہارت، مالی و ادارہ جاتی سرپرستی، علمی نظرثانی، تجربہ و تنقید اور کتابی گردش کو جوڑتا ہے۔ یہ عباسی دور کا تاریخی نعرہ یا کسی ایک ادارے کا سرکاری فارمولا نہیں۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8f5ef"/>
+      <stop offset="1" stop-color="#e9eef2"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="11" markerHeight="11" refX="9" refY="4" orient="auto">
+      <path d="M0 0 L9 4 L0 8 Z" fill="#425c70"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="820" fill="url(#bg)"/>
+  <text x="550" y="54" text-anchor="middle" font-size="31" font-family="Noto Naskh Arabic, serif" fill="#1d3348">علمی عروج کے اسباق</text>
+  <text x="550" y="85" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#657486">A modern teaching model inspired by historical patterns — not an Abbasid slogan</text>
+
+  <rect x="95" y="135" width="420" height="150" rx="22" fill="#e4ecf0" stroke="#7c9aaa" stroke-width="3"/>
+  <text x="305" y="178" text-anchor="middle" font-size="26" font-family="Noto Naskh Arabic, serif" fill="#294d60">کھلا پن</text>
+  <text x="305" y="214" text-anchor="middle" font-size="17" fill="#36596a">دوسری زبانوں اور علمی روایتوں سے</text>
+  <text x="305" y="241" text-anchor="middle" font-size="17" fill="#36596a">سیکھنا، ترجمہ اور مکالمہ</text>
+
+  <rect x="585" y="135" width="420" height="150" rx="22" fill="#eee7db" stroke="#b69a70" stroke-width="3"/>
+  <text x="795" y="178" text-anchor="middle" font-size="26" font-family="Noto Naskh Arabic, serif" fill="#604a29">شناخت اور تنقید</text>
+  <text x="795" y="214" text-anchor="middle" font-size="17" fill="#765f3c">اپنی زبان و روایت کو سمجھنا</text>
+  <text x="795" y="241" text-anchor="middle" font-size="17" fill="#765f3c">اور ہر دعوے کو دلیل سے جانچنا</text>
+
+  <path d="M515 210 L585 210" stroke="#425c70" stroke-width="4" fill="none" marker-end="url(#arr)"/>
+  <path d="M585 250 L515 250" stroke="#425c70" stroke-width="4" fill="none" marker-end="url(#arr)"/>
+
+  <rect x="240" y="345" width="620" height="92" rx="18" fill="#fff" stroke="#80969e" stroke-width="3"/>
+  <text x="550" y="381" text-anchor="middle" font-size="23" font-family="Noto Naskh Arabic, serif" fill="#294653">علمی عمل کا سلسلہ</text>
+  <text x="550" y="411" text-anchor="middle" font-size="16" fill="#526a75">حصولِ متن → ترجمہ → نظرثانی → شرح → تنقید / تجربہ → نئی تحقیق</text>
+
+  <path d="M305 285 C305 315 390 315 420 345 M795 285 C795 315 710 315 680 345" stroke="#425c70" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+
+  <rect x="85" y="500" width="280" height="130" rx="18" fill="#e5eddc" stroke="#91a97d" stroke-width="3"/>
+  <text x="225" y="540" text-anchor="middle" font-size="22" font-family="Noto Naskh Arabic, serif" fill="#405d32">مہارت اور میرٹ</text>
+  <text x="225" y="574" text-anchor="middle" font-size="15" fill="#5b734a">زبان، مضمون، استاد و شاگرد</text>
+  <text x="225" y="599" text-anchor="middle" font-size="15" fill="#5b734a">اور قابلِ جانچ معیار</text>
+
+  <rect x="410" y="500" width="280" height="130" rx="18" fill="#e8e3ef" stroke="#a398bc" stroke-width="3"/>
+  <text x="550" y="540" text-anchor="middle" font-size="22" font-family="Noto Naskh Arabic, serif" fill="#4c4268">سرپرستی اور وسائل</text>
+  <text x="550" y="574" text-anchor="middle" font-size="15" fill="#675c80">وقت، کتاب، آلات اور وظائف</text>
+  <text x="550" y="599" text-anchor="middle" font-size="15" fill="#675c80">مگر علمی خودمختاری کے ساتھ</text>
+
+  <rect x="735" y="500" width="280" height="130" rx="18" fill="#f2e3e0" stroke="#c3988f" stroke-width="3"/>
+  <text x="875" y="540" text-anchor="middle" font-size="22" font-family="Noto Naskh Arabic, serif" fill="#633d34">ادارے اور رسائی</text>
+  <text x="875" y="574" text-anchor="middle" font-size="15" fill="#80564d">کتب خانے، درس، شفاخانے</text>
+  <text x="875" y="599" text-anchor="middle" font-size="15" fill="#80564d">اور علم کی ترسیل</text>
+
+  <path d="M550 437 L225 500 M550 437 L550 500 M550 437 L875 500" stroke="#425c70" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+
+  <rect x="205" y="680" width="690" height="76" rx="20" fill="#263f52"/>
+  <text x="550" y="711" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#fff">پائیدار علمی عروج</text>
+  <text x="550" y="738" text-anchor="middle" font-size="16" fill="#e4edf1">علم محفوظ بھی ہو، جانچا بھی جائے، اور نئی تحقیق میں آگے بھی بڑھے</text>
+  <path d="M225 630 L410 680 M550 630 L550 680 M875 630 L690 680" stroke="#425c70" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+
+  <text x="550" y="792" text-anchor="middle" font-size="13" fill="#657486">تعلیمی ماڈل: تاریخ سے اخذ کردہ اصولی تعبیر؛ اسے عباسی دور کا لفظی نعرہ یا متفقہ فارمولا نہ سمجھیں۔</text>
+</svg>
