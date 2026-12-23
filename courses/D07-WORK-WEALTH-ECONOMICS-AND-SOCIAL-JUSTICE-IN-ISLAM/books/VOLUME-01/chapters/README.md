@@ -2,7 +2,7 @@
 ## Halal Livelihood: Islamic Economics, Financial Responsibility and Social Justice
 
 **Volume:** I of I · **Planned chapters:** 14  
-**Current production state:** Chapters 01–06 have initial Urdu-first seven-file working packages; Chapters 07–14 remain outline-only.  
+**Current production state:** Chapters 01–07 have initial Urdu-first seven-file working packages; Chapters 08–14 remain outline-only.  
 **Approval state:** No D07 manuscript has been approved.
 
 ## Chapter status
@@ -15,7 +15,7 @@
 | 04 | Trade, Contracts and Trust | [Learner manuscript](CHAPTER-04-TRADE-CONTRACTS-AND-TRUST.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 05 | Riba and Its Jurisprudential Understanding | [Learner manuscript](CHAPTER-05-RIBA-AND-ITS-JURISPRUDENTIAL-UNDERSTANDING.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 06 | Debt, Loans and Repayment | [Learner manuscript](CHAPTER-06-DEBT-LOANS-AND-REPAYMENT.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
-| 07 | Zakat and Wealth Redistribution | [Outline](../chapter-outlines/CHAPTER-07-OUTLINE.md) | — | — | 0 | Outline only |
+| 07 | Zakat and Wealth Redistribution | [Learner manuscript](CHAPTER-07-ZAKAT-AND-WEALTH-REDISTRIBUTION.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | 2 | Initial draft; review open |
 | 08 | Sadaqah, Waqf and Social Welfare | [Outline](../chapter-outlines/CHAPTER-08-OUTLINE.md) | — | — | 0 | Outline only |
 | 09 | Inheritance and Family Wealth | [Outline](../chapter-outlines/CHAPTER-09-OUTLINE.md) | — | — | 0 | Outline only |
 | 10 | Business Ethics and Consumer Rights | [Outline](../chapter-outlines/CHAPTER-10-OUTLINE.md) | — | — | 0 | Outline only |
@@ -23,6 +23,16 @@
 | 12 | Modern Banking and Financial Products | [Outline](../chapter-outlines/CHAPTER-12-OUTLINE.md) | — | — | 0 | Outline only |
 | 13 | Entrepreneurship and Economic Contribution | [Outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | 0 | Outline only |
 | 14 | Poverty, Inequality and Social Justice | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
+
+## Chapter 07 package
+
+- [Package README](CHAPTER-07-README.md)
+- [Pending work](pending-work/CHAPTER-07-PENDING-WORK.md)
+- [Zakat role diagram](visuals/CHAPTER-07-ZAKAT-ROLE-DIAGRAM.svg)
+- [Annual zakat worksheet](visuals/CHAPTER-07-ANNUAL-ZAKAT-WORKSHEET.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-07-OUTLINE.md)
+
+The chapter presents zakat as worship and a due right; explains nisab, haul and the limited scope of the 2.5% rate; identifies the eight Qur'anic categories; and teaches local priority with qualified exceptions, dignity, privacy and family education. The worksheet uses fictional data and is not a personal calculator. Digital source leads include Qur'an 9:60, 9:103 and 2:262–264; Sahih al-Bukhari 1395, 1447 and 1454; and selected Hanafi/Ahl-e-Sunnat fatwa research. Printed collation and specialist review remain open.
 
 ## Chapter 06 package
 
@@ -32,7 +42,7 @@
 - [Repayment planner](visuals/CHAPTER-06-REPAYMENT-PLANNER.svg)
 - [Controlling outline](../chapter-outlines/CHAPTER-06-OUTLINE.md)
 
-The chapter follows the outline's three subjects: debt's seriousness and repayment intention; qard hasan, debt documentation under Qur'an 2:282 and voluntary forgiveness; and responsible debt management, including an honest repayment-to-income calculation and careful assessment of counselling or consolidation. The learner activity accepts fictional data and does not request real family or bank information. Digital source locators are preliminary; printed collation and specialist review remain open.
+The chapter follows the outline's three subjects: debt's seriousness and repayment intention; qard hasan, debt documentation under Qur'an 2:282 and voluntary forgiveness; and responsible debt management, including an honest repayment-to-income calculation and careful assessment of counselling or consolidation. The learner activity accepts fictional data and does not request real family or bank information.
 
 ## Chapter 05 package
 
@@ -84,4 +94,4 @@ The chapter teaches the ethics of earning, distinguishes clear permissible, proh
 
 The chapter introduces wealth as a divine bounty and test; distinguishes divine ownership from human ownership as a legally recognised right; and connects wealth to lawful acquisition, obligations, gratitude, moderation and humility. The practical activity is private or fictional; no learner must disclose real income or assets.
 
-**D07 first-draft baseline after Chapter 06:** 6/14 learner manuscripts, 6/14 instructor keys, 6/14 preliminary source registers, 12 original SVG working visuals; 0 approved manuscripts.
+**D07 first-draft baseline after Chapter 07:** 7/14 learner manuscripts, 7/14 instructor keys, 7/14 preliminary source registers, 14 original SVG working visuals; 0 approved manuscripts.
