@@ -2,7 +2,7 @@
 ## Halal Livelihood: Islamic Economics, Financial Responsibility and Social Justice
 
 **Volume:** I of I · **Planned chapters:** 14  
-**Current production state:** Chapters 01–04 have initial Urdu-first seven-file working packages; Chapters 05–14 remain outline-only.  
+**Current production state:** Chapters 01–05 have initial Urdu-first seven-file working packages; Chapters 06–14 remain outline-only.  
 **Approval state:** No D07 manuscript has been approved.
 
 ## Chapter status
@@ -24,6 +24,16 @@
 | 12 | Modern Banking and Financial Products | [Outline](../chapter-outlines/CHAPTER-12-OUTLINE.md) | — | — | 0 | Outline only |
 | 13 | Entrepreneurship and Economic Contribution | [Outline](../chapter-outlines/CHAPTER-13-OUTLINE.md) | — | — | 0 | Outline only |
 | 14 | Poverty, Inequality and Social Justice | [Outline](../chapter-outlines/CHAPTER-14-OUTLINE.md) | — | — | 0 | Outline only |
+
+## Chapter 05 package
+
+- [Package README](CHAPTER-05-README.md)
+- [Pending work](pending-work/CHAPTER-05-PENDING-WORK.md)
+- [Riba categories card](visuals/CHAPTER-05-RIBA-CATEGORIES-CARD.svg)
+- [Modern finance reality-check](visuals/CHAPTER-05-MODERN-FINANCE-REALITY-CHECK.svg)
+- [Controlling outline](../chapter-outlines/CHAPTER-05-OUTLINE.md)
+
+The chapter introduces riba al-nasi'ah and riba al-fadl, the Qur'anic prohibition and six-commodities reports; discusses justice, credit and the functions of money; and provides a contract-first review of loans, credit cards, mortgages and Islamic finance alternatives. It does not certify a product or issue a personal financial fatwa. Printed-source collation and qualified Barelvi Hanafi/Ahl-e-Sunnat review remain open.
 
 ## Chapter 04 package
 
@@ -67,4 +77,4 @@ The chapter introduces wealth as both a divine bounty and a test; studies the Qu
 
 The chapter deliberately does not calculate individual Zakat, determine a tax or inheritance liability, advise on investments, resolve a property dispute or give a financial/legal fatwa. Exact Qur'anic text, selected translation and classical Hanafi citations remain unverified; no Qur'anic or Hadith wording is quoted. Qualified Barelvi Hanafi/Ahl-e-Sunnat and Islamic commercial jurisprudence review remains open.
 
-**D07 first-draft baseline after Chapter 04:** 4/14 learner manuscripts, 4/14 instructor keys, 4/14 preliminary source registers, 8 original SVG working visuals; 0 approved manuscripts.
+**D07 first-draft baseline after Chapter 05:** 5/14 learner manuscripts, 5/14 instructor keys, 5/14 preliminary source registers, 10 original SVG working visuals; 0 approved manuscripts.
