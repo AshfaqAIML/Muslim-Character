@@ -35,7 +35,7 @@ The two outline key questions and the annual zakat worksheet plus teaching-one-f
 
 ## Source position
 
-The preliminary register records digital locators for Qur'an 9:60, 9:103 and 2:262–264; Sahih al-Bukhari 1395, 1447 and 1454; and selected Hanafi/Ahl-e-Sunnat research leads on silver nisab and local distribution. The first page of the cited Da'wat-e-Islami Dar al-Ifta PDF was inspected. No exact Qur'anic or Hadith wording is quoted in the learner manuscript. Printed Mushaf/Kanz-ul-Iman/tafsir and Hadith collation, classical Hanafi source research and qualified Barelvi Hanafi/Ahl-e-Sunnat review remain open.
+The preliminary register records digital locators for Qur'an 9:60, 9:103, Al-Hashr 59:7 (in its fay' context) and 2:262–264; Sahih al-Bukhari 1395, 1447 and 1454; and selected Hanafi/Ahl-e-Sunnat research leads on silver nisab and local distribution. The first page of the cited Da'wat-e-Islami Dar al-Ifta PDF was inspected. No exact Qur'anic or Hadith wording is quoted in the learner manuscript. Printed Mushaf/Kanz-ul-Iman/tafsir and Hadith collation, classical Hanafi source research and qualified Barelvi Hanafi/Ahl-e-Sunnat review remain open.
 
 ## Visuals
 
