@@ -1,3 +1,15 @@
+### D07 — Chapter 08 initial Urdu-first working package — 23 December 2026
+
+**Sadaqah, Waqf and Social Welfare (صدقہ، وقف اور سماجی بہبود)** now has an initial seven-file working package on main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG visuals, package README and pending-work checklist. The Chapter 08 outline, Volume I index, D07 course README and architecture, book specification, consolidated chapters outline, central course directory and master architecture have been updated.
+
+The manuscript preserves all three outline topics: (1) sadaqah's reward and continuing benefit, giving according to means and the etiquette of private/public giving; (2) waqf's corpus-and-benefit structure, historical roles in education, healthcare and water provision, and careful assessment of cash waqf; and (3) an emergency/regular/strategic giving portfolio, budget planning and voluntary family discussion. The activity uses fictional or private figures and does not request actual household income or donations.
+
+Digital locators were checked for Al-Baqarah 2:261–264, 2:271 and 2:274; Aal-e-Imran 3:92; Sahih Muslim 1631; Sahih al-Bukhari 2737, 1426 and 1461; Sunan Abi Dawud 1677; and Jami at-Tirmidhi 614. The Tirmidhi 614 grading caveat is retained. Historical research leads were identified for waqf in education, healthcare, employment, water provision and Ottoman cash-waqf practice. No exact Qur'anic or Hadith wording is quoted. Printed-source collation, full-text historical review and qualified Hanafi, Hadith, financial and legal review remain open.
+
+**D07 baseline after Chapter 08:** 8/14 learner manuscripts, 8/14 instructor keys, 8/14 preliminary source registers, 16 original SVG working visuals; **0 approved manuscripts**. Chapters 09–14 remain outline-only. No DOCX/PDF was generated.
+
+---
+
 ### D07 — Chapter 07 initial Urdu-first working package — 23 December 2026
 
 **Zakat and Wealth Redistribution (زکوٰۃ اور دولت کی منصفانہ تقسیم)** now has an initial seven-file working package on main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG visuals, package README and pending-work checklist. The Chapter 07 outline, Volume I index, D07 course README and architecture, book specification, consolidated chapters outline, central course directory and master architecture have been updated.
