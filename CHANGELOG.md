@@ -1227,3 +1227,12 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Corrected and updated the individual Chapter 16 outline status, consolidated outline section, Volume II chapter index and book specification, D04 README and course architecture, root course index, central course-status and pending-work trackers, architecture tracker and changelog.
 - **D04 first-draft production is now complete:** 16/16 learner manuscripts, 16/16 instructor keys, 16/16 preliminary source registers and 32 original SVG working assets. Volume II packages: 7/7. Approved manuscripts: **0**.
 - The 9+7 volume allocation and parts grouping remain provisional. Whole-course owner review, D-03/D-04 decisions, qualified D-06 Sunni Hanafi/Ahl-e-Sunnat Aqeedah/Kalam and relevant specialist reviews, source collation, education, pastoral/safeguarding, Urdu/Arabic, accessibility, editorial and publication gates remain open. This is not scholarly approval or publication clearance.
+
+
+## E01 — Chapter 01 initial working package — 23 December 2026
+
+- Added **Arabia Before Islam — اسلام سے پہلے عرب** as an initial Urdu-first seven-file working package in Volume I: learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals.
+- Updated the Chapter 01 controlling outline, E01 consolidated outline, course README, Volume I specification and chapter index, central course directory, course-status dashboard, architecture tracker and pending-work ledger.
+- The chapter distinguishes regional Arabian societies and imperial frontier relationships, preserves the scholarly debate around Meccan trade, and distinguishes religious tradition, historical narrative, epigraphy and modern academic research.
+- All source entries remain **UNVERIFIED**; full-source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility, production and publication review remain open. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
+- E01 first-draft progress: 1/14 learner manuscripts, 1/14 answer keys, 1/14 preliminary source registers, 2 SVG working visuals, 0 approved manuscripts. Next: Chapter 02 — *The Prophetic Mission and the First Muslims*.
