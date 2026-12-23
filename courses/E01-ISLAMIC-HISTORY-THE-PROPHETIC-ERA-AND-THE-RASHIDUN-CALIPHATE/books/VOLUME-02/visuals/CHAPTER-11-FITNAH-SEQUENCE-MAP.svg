@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">First Fitnah chronology and sequence</title>
+  <desc id="desc">A non-depictive timeline showing the distinct stages from Uthman's death and Ali's accession through the Battle of the Camel, the move of the governing centre to Kufa, Siffin, arbitration, the emergence of the Khawarij, Nahrawan and Ali's death. Dates are broad and require source comparison.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.head{font:700 30px sans-serif;fill:#202b35}.sub{font:16px sans-serif;fill:#526170}
+      .card{fill:#fff;stroke:#93a5ad;stroke-width:2}.title{font:700 19px sans-serif;fill:#234653}
+      .body{font:15px sans-serif;fill:#3d4c57}.small{font:13px sans-serif;fill:#66757d}
+      .line{stroke:#71838b;stroke-width:4;stroke-linecap:round}
+      .node{fill:#71838b}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="820" rx="20"/>
+  <text class="head" x="58" y="62">فتنۂ اولیٰ — الگ مراحل اور عمومی ترتیب</text>
+  <text class="sub" x="58" y="94">Non-depictive teaching timeline · dates and detailed narratives need source collation</text>
+
+  <line class="line" x1="105" y1="190" x2="105" y2="700"/>
+  <g>
+    <circle class="node" cx="105" cy="205" r="10"/>
+    <rect class="card" x="145" y="155" width="925" height="95" rx="13"/>
+    <text class="title" x="175" y="190">35 AH / 656 CE — شہادتِ عثمانؓ اور بیعتِ علیؓ</text>
+    <text class="body" x="175" y="222">خلافت، قصاص، امن و امان اور صوبائی اختیار کے سوالات ایک ساتھ سامنے آتے ہیں۔</text>
+
+    <circle class="node" cx="105" cy="300" r="10"/>
+    <rect class="card" x="145" y="265" width="925" height="95" rx="13"/>
+    <text class="title" x="175" y="300">36 AH / 656 CE — جنگِ جمل</text>
+    <text class="body" x="175" y="332">بصرہ کا بحران؛ مذاکرات اور جنگ کے آغاز کے بارے میں مختلف روایتیں۔</text>
+
+    <circle class="node" cx="105" cy="395" r="10"/>
+    <rect class="card" x="145" y="375" width="925" height="75" rx="13"/>
+    <text class="title" x="175" y="410">36 AH — کوفہ حکومتی مرکز بنا</text>
+    <text class="body" x="175" y="435">کوفہ پہلے سے قائم فوجی شہر تھا؛ علیؓ نے اسے اپنے مرکز کے طور پر اختیار کیا۔</text>
+
+    <circle class="node" cx="105" cy="490" r="10"/>
+    <rect class="card" x="145" y="465" width="925" height="95" rx="13"/>
+    <text class="title" x="175" y="500">37 AH / 657 CE — جنگِ صفین</text>
+    <text class="body" x="175" y="532">شام و عراق کے تصادم کے بعد تحکیم/ثالثی کا معاہدہ سامنے آتا ہے۔</text>
+
+    <circle class="node" cx="105" cy="590" r="10"/>
+    <rect class="card" x="145" y="575" width="925" height="95" rx="13"/>
+    <text class="title" x="175" y="610">37–38 AH — خوارج کا ابتدائی خروج</text>
+    <text class="body" x="175" y="642">تحکیم پر اختلاف؛ حروراء اور پھر نہروان سے منسوب ابتدائی گروہ۔</text>
+
+    <circle class="node" cx="105" cy="700" r="10"/>
+    <rect class="card" x="145" y="685" width="925" height="85" rx="13"/>
+    <text class="title" x="175" y="720">38 AH / 658 CE — نہروان · 40 AH / 661 CE — شہادتِ علیؓ</text>
+    <text class="body" x="175" y="750">دو الگ واقعات؛ آخرکار خلافتِ علی کا اختتام اور نئی صلح/قیادت کا مرحلہ۔</text>
+  </g>
+  <text class="small" x="58" y="795">یہ ترتیب تاریخی خلاصہ ہے، کسی ایک قدیم روایت کے تمام جزئیات کا متفق علیہ متن نہیں۔</text>
+</svg>
