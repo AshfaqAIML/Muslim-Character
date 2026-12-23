@@ -82,5 +82,5 @@
 
 The first drafts are not scholarly-approved or publication-ready. Qur'anic references in the source registers remain research leads pending the selected printed Mushaf, translation and tafsir review. No Hadith quotation is used in Chapters 01–05. Academic source locators and book references require bibliographic and page-level collation. Comparative-religion specialist review, qualified Islamic scholarly review, educational review, Urdu copy-edit, safeguarding, accessibility and publication gates remain open.
 
-**Next chapter in sequence:** Chapter 05 — *Christianity: History, Scriptures and Beliefs*.
+**Next chapter in sequence:** Chapter 06 — *Hindu Traditions: Diversity and Major Schools*.
 
