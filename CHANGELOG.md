@@ -1,3 +1,17 @@
+## 23 December 2026 — D08 Chapter 07 initial Urdu-first package
+
+- Added the Urdu-first learner manuscript **Buddhism: History and Core Teachings (بدھ مت: تاریخ اور بنیادی تعلیمات)**, following the controlling Chapter 07 outline.
+- Added a separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working visuals: **Buddhism Reference Sheet** and **Goals Comparison**.
+- Covered the Buddha's historical setting and chronology debates, early sangha, Ashoka, South Asian history, Theravāda, Mahāyāna and Vajrayāna, Four Noble Truths, Eightfold Path, anattā, karma, rebirth, nibbāna, meditation, monastic and lay life, and Islamic comparison.
+- The manuscript does not state a precise Buddha chronology as settled fact. It treats the decline of Indian Buddhism as a long, multi-causal and regionally varied process. It distinguishes anattā from nihilism and nibbāna from Jannah/Islamic akhirah.
+- Qur'anic passages are used as Islamic ethical/theological research locators, not as historical sources on Buddhism. Qur'an 29:46 is kept within its Ahl al-Kitāb context and is not used to classify Buddhists. No Pāli/Sanskrit/Tibetan scripture quotation, Arabic Qur'anic wording, verbatim Urdu translation or Hadith wording is reproduced.
+- The source register includes Pāli text locators, Buddhist community/monastic leads, Oxford/Cambridge academic works, Stanford and IEP articles, South Asian history and recent Navayāna/Ambedkarite studies. All references remain **UNVERIFIED** pending full-text, edition, translation and qualified human review.
+- Updated the Chapter 07 outline status, Volume I chapter index, D08 README and course architecture, Volume I specification, consolidated outline, central courses directory, master architecture, architecture tracker, course-status dashboard, central pending-work tracker and changelog.
+- D08 first-draft progress: **7/14 learner manuscripts, 7/14 instructor keys, 7/14 preliminary source registers and 14 original SVG working visuals**. Approved manuscripts: **0/14**. Chapters 08–14 remain outline-only. Next: Chapter 08 — *Other Religious and Philosophical Traditions*.
+- Buddhist Studies and tradition-specific monastic/community review, South Asian history and Navayāna review, qualified South Asian Ahl-e-Sunnat/Hanafi tafsir, comparative-religion, educational/Urdu editorial review, safeguarding, SVG browser/RTL/print/accessibility, platform integration, testing and publication gates remain OPEN. No DOCX/PDF was generated.
+
+---
+
 ## 23 December 2026 — D08 Chapter 06 initial Urdu-first package
 
 - Added the Urdu-first learner manuscript **Hindu Traditions: Diversity and Major Schools (ہندو روایتیں: تنوع اور بڑے فکری مکاتب)**, following the controlling Chapter 06 outline.
