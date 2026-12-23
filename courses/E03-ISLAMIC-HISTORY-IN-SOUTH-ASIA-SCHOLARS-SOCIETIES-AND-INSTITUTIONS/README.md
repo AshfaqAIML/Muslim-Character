@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E03
 
-This is the E03 course architecture and manuscript workspace. **Chapters 01 and 02 now have initial Urdu-first editorial packages.** The remaining chapters are represented by planning documents and outlines; no scholarly approval or publication release is implied.
+This is the E03 course architecture and manuscript workspace. **Chapters 01–03 now have initial Urdu-first editorial packages.** The remaining chapters are represented by planning documents and outlines; no scholarly approval or publication release is implied.
 
 ## Documents
 
@@ -36,12 +36,24 @@ This is the E03 course architecture and manuscript workspace. **Chapters 01 and 
 
 **Chapter 02 status:** Initial editorial package committed. All source-register entries remain UNVERIFIED. Historical source collation, specialist review, Urdu proofreading, educational/accessibility review and publication gates remain open.
 
+## Chapter 03 — The Delhi Sultanate
+
+- [Urdu-first learner manuscript](books/VOLUME-01/chapters/CHAPTER-03-THE-DELHI-SULTANATE.md)
+- [Separate instructor answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md) — all entries UNVERIFIED
+- [Chapter production README](books/VOLUME-01/chapters/CHAPTER-03-README.md)
+- [Pending-work and review checklist](books/VOLUME-01/chapters/pending-work/CHAPTER-03-PENDING-WORK.md)
+- [Dynastic timeline visual](books/VOLUME-01/chapters/visuals/CHAPTER-03-DYNASTIC-TIMELINE.svg)
+- [Sultanate institutions model visual](books/VOLUME-01/chapters/visuals/CHAPTER-03-SULTANATE-INSTITUTIONS-MODEL.svg)
+
+**Chapter 03 status:** Initial detailed Urdu-first package committed. All source-register entries remain UNVERIFIED. Historical specialist review, source collation, Urdu proofreading, educational/accessibility review and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
+
 ## Quick facts
 
 - Core textbook: *Islam in South Asia: Intellectual Heritage, Society and Historical Transformation*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 14–25 · Prerequisites: E01; E02 recommended
-- Course status: **Initial manuscript packages begun; 2/14 chapters have initial working packages; 0 approved manuscripts.**
+- Course status: **Initial manuscript packages begun; 3/14 chapters have initial working packages; 0 approved manuscripts.**
 
 ## Governance and open decisions
 
