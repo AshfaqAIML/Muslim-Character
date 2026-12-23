@@ -386,7 +386,7 @@ Why it belongs here: the chapter carries its part's purpose — establish the di
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
-- Chapter sequence boundaries: Chapter 04 covers general trade and contract ethics; Chapter 06 develops debt, repayment and debtor rights; Chapter 12 covers modern banking and financial products in greater depth. This chapter introduces riba principles without duplicating those later topics.
+- Cross-references to preserve: none recorded in this course's architecture.
 - Current production state: learner manuscript, instructor answer key, preliminary source register, two SVG visuals, package README and pending-work checklist committed; all human review gates remain open.
 
 ---
@@ -552,7 +552,7 @@ Why it belongs here: the chapter carries its part's purpose — zakat, sadaqah, 
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals committed: Riba Categories Card and Modern Finance Reality-check.
-- Cross-references to preserve: none recorded in this course's architecture.
+- Chapter sequence boundaries: Chapter 04 covers general trade and contract ethics; Chapter 06 develops debt, repayment and debtor rights; Chapter 12 covers modern banking and financial products in greater depth. This chapter introduces riba principles without duplicating those later topics.
 - Current production state: initial Urdu-first manuscript, separate instructor key, preliminary source register, two SVGs, README and pending-work checklist committed; printed-source verification and all qualified human review/publication gates remain open.
 
 ---
