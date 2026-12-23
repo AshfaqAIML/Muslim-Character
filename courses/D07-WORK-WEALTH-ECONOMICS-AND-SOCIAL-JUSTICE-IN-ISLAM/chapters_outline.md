@@ -649,7 +649,7 @@ Why it belongs here: the chapter carries its part's purpose — zakat, sadaqah, 
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Wealth and Finance (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 15–25; adult edition.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first seven-file working package committed 23 December 2026; review pending.
 
 **Educational purpose**
 
@@ -717,9 +717,9 @@ Why it belongs here: the chapter carries its part's purpose — zakat, sadaqah, 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
-- Cross-references to preserve: none recorded in this course's architecture.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Two original non-depicting SVG visuals committed for this chapter: Zakat Role Diagram and Annual Zakat Worksheet.
+- Working editorial boundaries: Chapter 06 owns debt obligations and repayment; Chapter 07 discusses debt only where the Qur'anic recipient category of ghārimīn and calculation questions require it. Chapter 08 owns voluntary sadaqah, waqf and social welfare; Chapter 07 focuses on obligatory zakat. Chapter 09 owns inheritance and family-wealth division. Chapter 12 owns detailed modern banking products.
+- Current production state: manuscript — Initial Urdu-first draft committed; source collation — Preliminary register committed, printed-source verification open; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
 ---
 
