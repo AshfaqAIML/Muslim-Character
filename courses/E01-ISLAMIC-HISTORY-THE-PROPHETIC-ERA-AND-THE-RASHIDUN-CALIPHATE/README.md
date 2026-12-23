@@ -2,17 +2,14 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E01
 
-This is the E01 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the E01 course and manuscript workspace. The first initial Urdu-first working package is now committed for Chapter 01 — **Arabia Before Islam**. Chapters 02–14 remain at outline stage. No chapter has been approved or released as final teaching material.
 
 ## Documents
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
 
-- [Volume I — The Prophetic Community](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (7 chapter outlines)
+- [Volume I — The Prophetic Community](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (Chapter 01 initial package; Chapters 02–07 outline-only) · [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 - [Volume II — The Rashidun Caliphate and Early Institutions](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (7 chapter outlines)
 
 ## Quick facts
@@ -20,7 +17,7 @@ teaching material.
 - Core textbook: *The Making of the Muslim Ummah: From Revelation to the Rashidun Era*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 11–25 · Prerequisites: A07
-- Status: **Planned — architecture and outlines only**
+- Status: **Initial drafting underway — Chapter 01 of 14 has a seven-file working package; 0 approved manuscripts**
 
 ## How to write a chapter here
 
@@ -29,3 +26,13 @@ teaching material.
 3. Verify every religious source through the approved register before writing.
 4. Follow the textbook template and editorial style guide.
 5. Submit for educational, editorial and scholarly review — no self-approval.
+
+
+## Current production position — 23 December 2026
+
+- **Course progress:** 1/14 learner working manuscripts, 1/14 instructor answer keys, 1/14 preliminary source registers and 2 original SVG working visuals.
+- **Volume I:** 1/7 initial chapter packages; Chapters 02–07 remain outline-only.
+- **Volume II:** Chapters 08–14 remain outline-only.
+- **Review:** All sources remain UNVERIFIED; scholarly, educational, Urdu/Arabic, safeguarding, accessibility, production and publication gates remain open.
+- **Next chapter:** Chapter 02 — *The Prophetic Mission and the First Muslims*.
+- **Governance:** The proposed chapter-to-volume allocation (D-03) and proposed parts grouping (D-04) remain curriculum-owner decisions.
