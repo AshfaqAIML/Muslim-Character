@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">مذہب کے مطالعے کے مختلف زاویے — Approaches to the Study of Religion</title>
+  <desc id="desc">اردو اور انگریزی میں تعلیمی خاکہ: مذہبی مطالعات، الٰہیات، تقابلی الٰہیات اور مذہبی عمل کے مختلف سوالات، طریقے اور مقاصد دکھائے گئے ہیں۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f8f7f3}.panel{fill:#fff;stroke:#9aa6b2;stroke-width:2}.head{fill:#20334a}.head2{fill:#315b68}.head3{fill:#6a4d70}.head4{fill:#7a643a}
+      .h{font-family:"Noto Sans Arabic","Noto Naskh Arabic",sans-serif;font-size:27px;font-weight:700;fill:#fff}
+      .en{font-family:Arial,sans-serif;font-size:18px;fill:#fff}
+      .body{font-family:"Noto Sans Arabic","Noto Naskh Arabic",sans-serif;font-size:23px;fill:#203040}
+      .small{font-family:"Noto Sans Arabic","Noto Naskh Arabic",sans-serif;font-size:18px;fill:#36495c}
+      .note{fill:#e9eef2;stroke:#9aa6b2;stroke-width:1.5}
+      .line{stroke:#607487;stroke-width:3;fill:none}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="760"/>
+  <text x="600" y="54" text-anchor="middle" class="body" font-size="32" font-weight="700">مذہب کے مطالعے کے مختلف زاویے</text>
+  <text x="600" y="84" text-anchor="middle" class="small">Different but related approaches — each asks a different kind of question</text>
+
+  <rect x="55" y="125" width="520" height="215" rx="18" class="panel"/>
+  <path d="M73 125h484a18 18 0 0 1 18 18v54H55v-54a18 18 0 0 1 18-18z" class="head"/>
+  <text x="315" y="163" text-anchor="middle" class="h">مذہبی مطالعات</text>
+  <text x="315" y="188" text-anchor="middle" class="en">Religious Studies</text>
+  <text x="315" y="232" text-anchor="middle" class="body">روایت کو تاریخ، معاشرت، متون اور اعمال کے ذریعے سمجھنا</text>
+  <text x="315" y="270" text-anchor="middle" class="small">سوال: لوگ کیا مانتے، کرتے اور بیان کرتے ہیں؟</text>
+  <text x="315" y="303" text-anchor="middle" class="small">Study · context · evidence · diversity</text>
+
+  <rect x="625" y="125" width="520" height="215" rx="18" class="panel"/>
+  <path d="M643 125h484a18 18 0 0 1 18 18v54H625v-54a18 18 0 0 1 18-18z" class="head2"/>
+  <text x="885" y="163" text-anchor="middle" class="h">الٰہیات / علمِ عقائد</text>
+  <text x="885" y="188" text-anchor="middle" class="en">Theology</text>
+  <text x="885" y="232" text-anchor="middle" class="body">اپنی مذہبی روایت کے اندر عقائد پر علمی غوروفکر</text>
+  <text x="885" y="270" text-anchor="middle" class="small">سوال: ہماری روایت دینی حقیقت کو کیسے سمجھتی ہے؟</text>
+  <text x="885" y="303" text-anchor="middle" class="small">Commitment · interpretation · doctrine</text>
+
+  <rect x="55" y="385" width="520" height="215" rx="18" class="panel"/>
+  <path d="M73 385h484a18 18 0 0 1 18 18v54H55v-54a18 18 0 0 1 18-18z" class="head3"/>
+  <text x="315" y="423" text-anchor="middle" class="h">تقابلی مذہبیات</text>
+  <text x="315" y="448" text-anchor="middle" class="en">Comparative Religion</text>
+  <text x="315" y="492" text-anchor="middle" class="body">دو یا زیادہ روایتوں کا منظم اور منصفانہ موازنہ</text>
+  <text x="315" y="530" text-anchor="middle" class="small">سوال: مماثلت اور اختلاف کس معیار پر ہے؟</text>
+  <text x="315" y="563" text-anchor="middle" class="small">Comparison · symmetry · clear scope</text>
+
+  <rect x="625" y="385" width="520" height="215" rx="18" class="panel"/>
+  <path d="M643 385h484a18 18 0 0 1 18 18v54H625v-54a18 18 0 0 1 18-18z" class="head4"/>
+  <text x="885" y="423" text-anchor="middle" class="h">تقابلی الٰہیات</text>
+  <text x="885" y="448" text-anchor="middle" class="en">Comparative Theology</text>
+  <text x="885" y="492" text-anchor="middle" class="body">اپنی وابستگی کے اندر رہ کر دوسری روایتوں سے سیکھنا</text>
+  <text x="885" y="530" text-anchor="middle" class="small">سوال: دوسری روایت کا مطالعہ میرے دینی سوالات کو کیسے روشن کرتا ہے؟</text>
+  <text x="885" y="563" text-anchor="middle" class="small">Tradition-engaged learning · reflection</text>
+
+  <rect x="150" y="646" width="900" height="75" rx="14" class="note"/>
+  <text x="600" y="678" text-anchor="middle" class="body" font-weight="700">یہ زاویے متعلق ہیں، مگر ایک دوسرے کے متبادل نہیں۔</text>
+  <text x="600" y="706" text-anchor="middle" class="small">Name the question, method and standpoint before presenting a conclusion.</text>
+</svg>
