@@ -92,7 +92,7 @@ never declare religious content approved.
 
 ## Current production note — 23 December 2026
 
-Initial Urdu-first working packages are committed for Chapters 01–09. The course has 9/14 learner manuscripts, 9/14 instructor keys, 9/14 preliminary source registers and 18 SVG working visuals; 0 manuscripts are approved. All source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions.
+Initial Urdu-first working packages are committed for Chapters 01–10. The course has 10/14 learner manuscripts, 10/14 instructor keys, 10/14 preliminary source registers and 20 SVG working visuals; 0 manuscripts are approved. All source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions.
 
 
 ## Chapter 03 boundary note — 23 December 2026
@@ -128,3 +128,8 @@ E01 Chapter 08 begins the proposed Volume II sequence with Abu Bakr's succession
 ## Chapter 09 boundary note — 23 December 2026
 
 E01 Chapter 09 examines the expansion-era context in Syria and Iraq, Jerusalem's capitulation reports, and the development of the diwan, stipends, bayt al-mal, the Hijri calendar, provincial governance and early judicial responsibilities under Umar. It distinguishes early administrative forms from later Umayyad/Abbasid institutions and preserves the boundary with Chapter 10's Uthman-era codex standardisation and expansion. All Chapter 09 source entries remain UNVERIFIED.
+
+
+## Chapter 10 boundary note — 23 December 2026
+
+E01 Chapter 10 covers Uthman's era of regional expansion and naval development, the standardisation and distribution of official codices, and the late-reign provincial crisis. It distinguishes the Abu Bakr-era collection of suhuf from the Uthmanic copying/distribution, and separates the rasm from the transmitted qira'at. It treats the first fitnah through source criticism and preserves Chapter 11's detailed account of Ali's caliphate and the later conflicts. All Chapter 10 source entries remain UNVERIFIED.
