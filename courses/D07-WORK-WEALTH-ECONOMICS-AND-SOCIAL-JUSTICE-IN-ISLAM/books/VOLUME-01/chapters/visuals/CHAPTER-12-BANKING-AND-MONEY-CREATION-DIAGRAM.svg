@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">بینک قرض اور ڈپازٹ کی تخلیق — Bank credit and deposit creation</title>
+<desc id="desc">An Urdu-first educational flow diagram explaining that a commercial bank records a loan asset and matching customer deposit liability when it grants a loan, while showing capital, liquidity, regulation and settlement as constraints. It distinguishes deposits from real wealth and includes the central bank's policy role.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef4f8"/><stop offset="1" stop-color="#e8eff0"/></linearGradient>
+  <linearGradient id="top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#183e5b"/><stop offset="1" stop-color="#2e6670"/></linearGradient>
+  <style>
+    .u{font-family:"Noto Naskh Arabic","Noto Sans Arabic","Arial",sans-serif;direction:rtl;unicode-bidi:plaintext}
+    .e{font-family:Arial,sans-serif}
+    .h{font-size:42px;font-weight:700;fill:#fff}
+    .sub{font-size:21px;fill:#e1edf2}
+    .head{font-size:27px;font-weight:700;fill:#fff}
+    .body{font-size:23px;font-weight:700;fill:#18374d}
+    .small{font-size:18px;fill:#536879}
+    .n{font-size:22px;font-weight:700;fill:#fff;font-family:Arial,sans-serif}
+  </style>
+</defs>
+<rect width="1600" height="1100" fill="url(#bg)"/>
+<rect x="42" y="35" width="1516" height="160" rx="28" fill="url(#top)"/>
+<text x="800" y="102" text-anchor="middle" class="h u">بینک قرض دے تو ڈپازٹ کیسے بنتا ہے؟</text>
+<text x="800" y="145" text-anchor="middle" class="sub e">HOW BANK LENDING CREATES DEPOSIT MONEY</text>
+<text x="800" y="176" text-anchor="middle" class="sub u">قرض کی تخلیق، ڈپازٹ، تصفیہ اور پابندیاں</text>
+
+<rect x="75" y="245" width="650" height="135" rx="20" fill="#245b70"/>
+<text x="400" y="296" text-anchor="middle" class="head u">مرحلہ 1 — بینک قرض منظور کرتا ہے</text>
+<text x="400" y="334" text-anchor="middle" class="sub u">کاروبار یا فرد کو 10 لاکھ روپے کا قرض</text>
+<text x="400" y="362" text-anchor="middle" class="sub e">BANK APPROVES A LOAN</text>
+
+<rect x="875" y="245" width="650" height="135" rx="20" fill="#78623a"/>
+<text x="1200" y="296" text-anchor="middle" class="head u">مرحلہ 2 — اکاؤنٹ میں ڈپازٹ</text>
+<text x="1200" y="334" text-anchor="middle" class="sub u">قرض لینے والے کے اکاؤنٹ میں 10 لاکھ درج</text>
+<text x="1200" y="362" text-anchor="middle" class="sub e">MATCHING DEPOSIT IS CREDITED</text>
+
+<path d="M 725 312 L 845 312" stroke="#35576b" stroke-width="7" fill="none"/>
+<path d="M 830 294 L 852 312 L 830 330" stroke="#35576b" stroke-width="7" fill="none"/>
+<text x="800" y="285" text-anchor="middle" class="small e">CREDIT</text>
+
+<rect x="100" y="435" width="650" height="225" rx="22" fill="#fff" stroke="#8eb0bf" stroke-width="3"/>
+<text x="425" y="482" text-anchor="middle" class="body u">بینک کے حسابات میں</text>
+<text x="425" y="520" text-anchor="middle" class="small e">BANK BALANCE SHEET</text>
+<line x1="145" y1="542" x2="705" y2="542" stroke="#d4e0e5" stroke-width="2"/>
+<text x="690" y="584" text-anchor="end" class="body u">اثاثہ: قرض کی وصولی کا حق +10 لاکھ</text>
+<text x="690" y="623" text-anchor="end" class="small u">بینک کو مستقبل میں رقم واپس ملنی ہے</text>
+
+<rect x="850" y="435" width="650" height="225" rx="22" fill="#fff" stroke="#b9a77e" stroke-width="3"/>
+<text x="1175" y="482" text-anchor="middle" class="body u">بینک کے حسابات میں</text>
+<text x="1175" y="520" text-anchor="middle" class="small e">BANK BALANCE SHEET</text>
+<line x1="895" y1="542" x2="1455" y2="542" stroke="#e3ddce" stroke-width="2"/>
+<text x="1440" y="584" text-anchor="end" class="body u">واجبات: صارف کا ڈپازٹ +10 لاکھ</text>
+<text x="1440" y="623" text-anchor="end" class="small u">بینک معاہدے کے مطابق رقم واپس کرے گا</text>
+
+<rect x="100" y="710" width="1400" height="140" rx="22" fill="#183e5b"/>
+<text x="800" y="758" text-anchor="middle" class="head u">قرض لامحدود نہیں ہوتا</text>
+<text x="800" y="801" text-anchor="middle" class="sub u">سرمایہ • لیکویڈیٹی • ریزرو • ضابطے • قرض کی طلب • کریڈٹ رسک • مرکزی بینک کی پالیسی</text>
+<text x="800" y="830" text-anchor="middle" class="sub e">CAPITAL · LIQUIDITY · RESERVES · REGULATION · DEMAND · CREDIT RISK</text>
+
+<rect x="100" y="885" width="650" height="120" rx="20" fill="#dce9e8" stroke="#79a49d" stroke-width="2"/>
+<text x="425" y="930" text-anchor="middle" class="body u">ڈپازٹ رقم ہے، حقیقی دولت نہیں</text>
+<text x="425" y="967" text-anchor="middle" class="small u">قرض کے ساتھ ادائیگی کی ذمہ داری بھی پیدا ہوتی ہے</text>
+
+<rect x="850" y="885" width="650" height="120" rx="20" fill="#eee8d9" stroke="#b5a477" stroke-width="2"/>
+<text x="1175" y="930" text-anchor="middle" class="body u">مرکزی بینک کا کردار</text>
+<text x="1175" y="967" text-anchor="middle" class="small u">مانیٹری پالیسی، تصفیہ اور نگرانی کے ضابطے</text>
+
+<text x="800" y="1060" text-anchor="middle" class="small u">نوٹ: تعلیمی خاکہ؛ ہر ملک کے قانونی اور مرکزی بینکاری قواعد مختلف ہو سکتے ہیں۔</text>
+</svg>
