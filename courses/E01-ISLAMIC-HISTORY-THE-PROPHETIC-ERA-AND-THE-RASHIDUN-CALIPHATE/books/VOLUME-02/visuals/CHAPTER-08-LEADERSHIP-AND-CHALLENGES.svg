@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Abu Bakr's early leadership and challenges</title>
+  <desc id="desc">A non-depictive teaching framework showing the first pledge and early leadership, varied Ridda challenges, the Zakat dispute, the first collection of Qur'anic sheets, and the consultative succession to Umar. It does not depict persons or battle scenes.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}.head{font:700 30px sans-serif;fill:#202b35}.sub{font:16px sans-serif;fill:#526170}
+      .card{fill:#fff;stroke:#9aaab1;stroke-width:2}.title{font:700 21px sans-serif;fill:#234653}
+      .body{font:15px sans-serif;fill:#3d4c57}.foot{font:14px sans-serif;fill:#65737c}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="22"/>
+  <text class="head" x="60" y="62">خلافتِ صدیقی: قیادت اور ابتدائی چیلنجز</text>
+  <text class="sub" x="60" y="94">Early caliphate · non-depictive overview · each event requires its own source</text>
+  <g>
+    <rect class="card" x="60" y="145" width="330" height="190" rx="16"/>
+    <text class="title" x="85" y="188">سقیفہ اور بیعت</text>
+    <text class="body" x="85" y="228">مشاورت، ابتدائی عہد اور</text>
+    <text class="body" x="85" y="254">بعد کی وسیع تر بیعت۔</text>
+    <text class="foot" x="85" y="305">Succession and community order</text>
+
+    <rect class="card" x="435" y="145" width="330" height="190" rx="16"/>
+    <text class="title" x="460" y="188">متنوع رِدّہ تحریکیں</text>
+    <text class="body" x="460" y="228">سیاسی وفاداری، قبائلی تعلق،</text>
+    <text class="body" x="460" y="254">زکوٰۃ اور دعوائے نبوت۔</text>
+    <text class="foot" x="460" y="305">Different regions and causes</text>
+
+    <rect class="card" x="810" y="145" width="330" height="190" rx="16"/>
+    <text class="title" x="835" y="188">زکوٰۃ کا مسئلہ</text>
+    <text class="body" x="835" y="228">فرض مالی حق، دلیل اور</text>
+    <text class="body" x="835" y="254">صحابہ کی مشاورت۔</text>
+    <text class="foot" x="835" y="305">Bukhari 1399–1400</text>
+
+    <rect class="card" x="245" y="390" width="330" height="190" rx="16"/>
+    <text class="title" x="270" y="433">جمعِ قرآن</text>
+    <text class="body" x="270" y="473">ابوبکرؓ، عمرؓ اور زید بن ثابتؓ</text>
+    <text class="body" x="270" y="499">کے ذریعے صحف کی ترتیب۔</text>
+    <text class="foot" x="270" y="550">Bukhari 4986 · suhuf collection</text>
+
+    <rect class="card" x="625" y="390" width="330" height="190" rx="16"/>
+    <text class="title" x="650" y="433">مشاورت اور جانشینی</text>
+    <text class="body" x="650" y="473">حضرت عمرؓ کے بارے میں</text>
+    <text class="body" x="650" y="499">مشورہ، نامزدگی اور بیعت۔</text>
+    <text class="foot" x="650" y="550">Consultation and transition</text>
+  </g>
+  <rect x="60" y="625" width="1080" height="66" rx="14" fill="#eef1f1" stroke="#aab5b9" stroke-width="1.5"/>
+  <text class="sub" x="85" y="665">Method: distinguish primary reports, later historical narratives and modern interpretations; do not generalise all Ridda groups.</text>
+</svg>
