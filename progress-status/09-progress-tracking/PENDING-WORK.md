@@ -1,3 +1,28 @@
+## D07 Chapter 12 — Modern Banking and Financial Products
+
+Initial Urdu-first seven-file working package committed on 23 December 2026. All religious-source, specialist, banking, legal, product, educational, safeguarding, language, accessibility, editorial and publication items remain OPEN.
+
+- [ ] Verify Al-Baqarah 2:275–279 and Al-Nisa 4:29 against the selected Mushaf, Kanz-ul-Iman translation and recognised Ahl-e-Sunnat tafsir.
+- [ ] Compare Sahih Muslim 1587c against selected print editions and recognised commentary; keep detailed ribawi-exchange fiqh with Chapter 05.
+- [ ] Obtain qualified Barelvi Hanafi/Ahl-e-Sunnat review of IIFA Resolutions 86, 222, 136, 137 and 178, with full Arabic and exact scope.
+- [ ] Obtain specialist review of current AAOIFI Murabaha/Ijarah/Musharakah/Sukuk standards, current versions, local adoption and product-specific contracts.
+- [ ] Collate classical Hanafi sources on sale, ownership, possession, currency exchange, ijara and partnership from selected print editions; record exact volume/page/publisher/editor.
+- [ ] Have a banking/economics specialist review the modern credit/deposit creation explanation, fractional-reserve caveat, settlement process, and distinction between CRR and SLR.
+- [ ] Recheck the latest RBI Financial Stability Report, current CRR/SLR rules, capital/liquidity requirements and relevant banking notifications; no static current rates.
+- [ ] Review Murabaha asset purchase/possession sequence, Ijarah ownership and major maintenance, Musharakah profit/loss allocation, diminishing partnership buyouts, and Sukuk ownership/guarantees/tradability.
+- [ ] Recheck DICGC cover limit and same-right/same-capacity aggregation; recheck PFRDA/NPS asset classes, fees, rules and disclosures; check current SEBI fund information and investor-risk material.
+- [ ] Obtain India/J&K legal and tax review before treating regulatory or pension descriptions as current legal guidance.
+- [ ] Ensure product screening separates legal authorisation, deposit insurance, institutional soundness and Shariah compliance; no named institution/product may be certified.
+- [ ] Complete educational review of investment risk, liquidity, fees, home-finance questions and the fictional product scenarios; do not request real bank statements or account numbers.
+- [ ] Proofread Urdu, Arabic names, transliteration and technical terms.
+- [ ] Parse both SVGs as XML; verify title, description, aria-labelledby and balanced tags; render browser, mobile, print, RTL, contrast and screen-reader layouts.
+- [ ] Read back all seven files, outline and integration records; verify links and progress counts.
+- [ ] Generate DOCX/PDF only through the established workflow, followed by Urdu/Arabic RTL inspection.
+ 
+**D07 baseline after Chapter 12:** 12/14 learner drafts, 12/14 instructor keys, 12/14 preliminary source registers, 24 SVG working assets and 0 approved manuscripts. Chapters 13–14 remain outline-only. No DOCX/PDF was generated.
+
+---
+
 ## D07 Chapter 11 — Employment and Professional Responsibility
 
 Initial Urdu-first seven-file working package committed on 23 December 2026. All religious-source, specialist, employment-law, educational, safeguarding, language, accessibility, editorial and publication items remain OPEN.
