@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 14–25
 - **Prerequisites:** E01
 - **Primary discipline:** Islamic political and social history
-- **Course status:** Initial drafting underway — Chapters 01–03 of 15 have initial expanded seven-file working packages; 0 approved manuscripts
+- **Course status:** Initial drafting underway — Chapters 01–04 of 15 have initial expanded seven-file working packages; 0 approved manuscripts
 
 ## Course Description
 
@@ -106,6 +106,10 @@ E02 Chapter 02 — *The Abbasid Revolution* — studies the Khurasani da'wa netw
 
 E02 Chapter 03 — *Abbasid Baghdad and Intellectual Institutions* — studies Baghdad's libraries, paper and book trade, mosque teaching circles, later madrasa development, bimaristan and observatory sectors, cross-language translation networks, translators and patrons, and the route from translation to original research. It treats Bayt al-Hikma's precise institutional character as debated; distinguishes early mosque instruction from the 11th-century Nizamiyya and 13th-century Mustansiriyya; qualifies retrospective evidence for early hospitals; and distinguishes al-Ma'mun's observation programmes from a permanent observatory attached to Bayt al-Hikma. It leaves the broader civilisation survey to E04 and regional dynastic histories to Volume II. All Chapter 03 source entries remain UNVERIFIED.
 
+## Chapter 04 boundary note — 23 December 2026
+
+E02 Chapter 04 — *The Development of Regional Muslim Dynasties* — studies the gradual growth of regional autonomy within the Abbasid political sphere, with the Samanids and emerging Ghaznavids in the east, Aghlabids and Idrisids in the Maghrib, and Tulunid and Ikhshidid governments in Egypt. It distinguishes formal caliphal affiliation from direct administrative control and keeps 9th-century predecessor dynasties separate from the 10th-century snapshot. It introduces Hajj, legal schools, Arabic and New Persian, and transregional scholarly mobility as connective networks without implying political unity. Detailed Andalusi history belongs to Chapter 05; full North African social history to Chapter 06; Fatimid/Ayyubid history to Chapter 07. All Chapter 04 source entries remain UNVERIFIED.
+
 ## Current E02 production note — 23 December 2026
 
-Chapters 01–03 have initial expanded seven-file Urdu-first working packages committed: 3/15 learner manuscripts, 3/15 instructor answer keys, 3/15 preliminary source registers and 6 SVG working visuals. Volume I initial drafting pass is complete (3/3 chapter packages). No manuscripts are approved. All source and review gates remain open. DOCX/PDF, website integration, final browser/RTL/accessibility inspection and publication approval have not been completed. D-03 and D-04 remain curriculum-owner decisions.
+Chapters 01–04 have initial expanded seven-file Urdu-first working packages committed: 4/15 learner manuscripts, 4/15 instructor answer keys, 4/15 preliminary source registers and 8 SVG working visuals. Volume I initial drafting pass is complete (3/3); Volume II has its first package (1/6). No manuscripts are approved. All source and review gates remain open. DOCX/PDF, website integration, final browser/RTL/accessibility inspection and publication approval have not been completed. D-03 and D-04 remain curriculum-owner decisions.
