@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840" role="img" aria-labelledby="title desc">
+  <title id="title">Traditions Survey — Chapter 08</title>
+  <desc id="desc">A non-depictive educational survey showing Sikh tradition, East Asian traditions, Indigenous and oral traditions, and non-religious lifeways, with a reminder that each contains internal diversity.</desc>
+  <rect x="18" y="18" width="1164" height="804" rx="28" fill="#f7f8fb" stroke="#283449" stroke-width="3"/>
+  <text x="600" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#182338">OTHER TRADITIONS — CHAPTER 08</text>
+  <text x="600" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#40516a">A survey map, not a complete taxonomy</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="60" y="160" width="510" height="245" rx="18" fill="#e8f1fb" stroke="#45627d" stroke-width="2"/>
+    <text x="90" y="205" font-size="28" font-weight="700" fill="#182338">Sikh tradition</text>
+    <text x="90" y="250" font-size="21" fill="#26364b">• Guru Nanak and the Gurus</text>
+    <text x="90" y="288" font-size="21" fill="#26364b">• Guru Granth Sahib</text>
+    <text x="90" y="326" font-size="21" fill="#26364b">• Gurdwara, langar and seva</text>
+    <text x="90" y="370" font-size="18" fill="#40516a">Distinct tradition rooted in Punjab</text>
+    <rect x="630" y="160" width="510" height="245" rx="18" fill="#edf4e9" stroke="#4f6c4b" stroke-width="2"/>
+    <text x="660" y="205" font-size="28" font-weight="700" fill="#182338">East Asian traditions</text>
+    <text x="660" y="250" font-size="21" fill="#26364b">• Confucian thought and ritual</text>
+    <text x="660" y="288" font-size="21" fill="#26364b">• Daoist texts and communities</text>
+    <text x="660" y="326" font-size="21" fill="#26364b">• Chinese popular religious practices</text>
+    <text x="660" y="370" font-size="18" fill="#40516a">Historical interaction; not one system</text>
+    <rect x="60" y="445" width="510" height="245" rx="18" fill="#fff2e5" stroke="#91643b" stroke-width="2"/>
+    <text x="90" y="490" font-size="28" font-weight="700" fill="#182338">Indigenous and oral traditions</text>
+    <text x="90" y="535" font-size="21" fill="#26364b">• Community-specific knowledge</text>
+    <text x="90" y="573" font-size="21" fill="#26364b">• Land, language and memory</text>
+    <text x="90" y="611" font-size="21" fill="#26364b">• Songs, stories, rites and place</text>
+    <text x="90" y="655" font-size="18" fill="#40516a">Thousands of distinct living traditions</text>
+    <rect x="630" y="445" width="510" height="245" rx="18" fill="#f0eafb" stroke="#67528a" stroke-width="2"/>
+    <text x="660" y="490" font-size="28" font-weight="700" fill="#182338">Non-religious lifeways</text>
+    <text x="660" y="535" font-size="21" fill="#26364b">• Secular humanism</text>
+    <text x="660" y="573" font-size="21" fill="#26364b">• Atheist and agnostic positions</text>
+    <text x="660" y="611" font-size="21" fill="#26364b">• New religious movement awareness</text>
+    <text x="660" y="655" font-size="18" fill="#40516a">Distinct concepts; terms are not synonyms</text>
+  </g>
+  <rect x="100" y="725" width="1000" height="62" rx="12" fill="#fff" stroke="#283449" stroke-width="2"/>
+  <text x="600" y="763" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#182338">Do not generalise: listen to each tradition's own sources and communities.</text>
+</svg>
