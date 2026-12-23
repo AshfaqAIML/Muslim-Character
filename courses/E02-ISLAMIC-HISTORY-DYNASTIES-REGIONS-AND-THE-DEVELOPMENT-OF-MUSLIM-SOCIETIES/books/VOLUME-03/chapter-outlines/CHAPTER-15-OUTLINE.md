@@ -9,9 +9,9 @@
 - **Volume:** III
 - **Chapter Number:** 15
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Expanded Urdu-first seven-file working package committed; review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Expanded Urdu-first seven-file working package committed.** The learner manuscript, instructor answer key, preliminary source register, chapter README, pending-work checklist and two original SVG working visuals are committed. All source leads remain UNVERIFIED; no scholarly, educational or publication approval is claimed.
 
 ## Chapter Purpose
 
@@ -89,12 +89,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial expanded Urdu-first draft committed
+- Source collation: Pending; all register entries UNVERIFIED
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
+- Publication: Not approved; all publication gates open
 
 ## Editorial Notes
 
@@ -102,3 +102,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Production record — 23 December 2026
+
+The initial expanded seven-file Urdu-first working package is committed under Volume III. It preserves the official three-topic outline: eighteenth-century military-fiscal crises and reform movements; colonialism's reshaping, including the French invasion of Egypt and British, French, Dutch and Russian expansion; and transition lessons on what changed and what survived. The manuscript includes a chronology, glossary, six learning activities, 30 review questions and a source-based transition essay. All source-register entries remain UNVERIFIED. Specialist regional, historical, Urdu/Arabic, educational, safeguarding, accessibility and publication reviews remain open. DOCX/PDF production and website/CMS integration have not been performed. D-03 and D-04 remain curriculum-owner decisions.
