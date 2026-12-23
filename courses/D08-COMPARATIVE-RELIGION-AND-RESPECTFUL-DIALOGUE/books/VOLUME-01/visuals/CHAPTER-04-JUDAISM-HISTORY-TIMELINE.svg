@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180" role="img" aria-labelledby="title desc">
+  <title id="title">Judaism Historical Timeline — D08 Chapter 04</title>
+  <desc id="desc">An Urdu-first historical timeline showing broad periods in the development of Jewish tradition: ancient Israelite traditions; First Temple and Babylonian exile; Persian restoration and Second Temple Judaism; diaspora communities before and after 70 CE; the gradual development of Rabbinic Judaism and Mishnah and Talmud; medieval and early modern regional Jewish communities; modern religious movements and the Holocaust era. This is a simplified teaching timeline, not a complete chronology.</desc>
+  <defs><style>
+    .bg{fill:#f7f5ef}.head{font:700 44px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#24384b}
+    .sub{font:22px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#4b5b69}
+    .title{font:700 27px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#24384b}
+    .body{font:21px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#2a3b46}
+    .date{font:700 21px sans-serif;fill:#fff}.small{font:18px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#566471}
+    .card{fill:#fff;stroke:#d7dce1;stroke-width:2}.axis{stroke:#9aabb6;stroke-width:8;stroke-linecap:round}
+    .dot{fill:#49677d;stroke:#f7f5ef;stroke-width:5}.pill{fill:#49677d}
+  </style></defs>
+  <rect class="bg" width="1600" height="1180"/>
+  <text class="head" x="1510" y="76" text-anchor="end" direction="rtl">یہودی تاریخ: ایک تدریسی زمانی خاکہ</text>
+  <text class="sub" x="1510" y="120" text-anchor="end" direction="rtl">تاریخی تبدیلیاں بتدریج ہوئیں؛ ڈائاسپورا 70 عیسوی سے پہلے بھی موجود تھی۔</text>
+  <line class="axis" x1="155" y1="210" x2="155" y2="1030"/>
+  <g>
+    <circle class="dot" cx="155" cy="245" r="19"/><rect class="pill" x="210" y="210" width="310" height="68" rx="16"/><text class="date" x="365" y="253" text-anchor="middle">قدیم دور</text>
+    <rect class="card" x="550" y="195" width="960" height="100" rx="18"/><text class="title" x="1460" y="238" text-anchor="end" direction="rtl">قدیم اسرائیلی روایتیں</text><text class="body" x="1460" y="275" text-anchor="end" direction="rtl">آبائی روایات، قبائل، عبادت، صحائف اور اجتماعی یادداشت کے تاریخی و مذہبی مراحل۔</text>
+  </g>
+  <g>
+    <circle class="dot" cx="155" cy="385" r="19"/><rect class="pill" x="210" y="350" width="310" height="68" rx="16"/><text class="date" x="365" y="393" text-anchor="middle">قدیم سلطنتیں</text>
+    <rect class="card" x="550" y="335" width="960" height="100" rx="18"/><text class="title" x="1460" y="378" text-anchor="end" direction="rtl">ہیکلِ اوّل، بابل اور جلاوطنی</text><text class="body" x="1460" y="415" text-anchor="end" direction="rtl">یروشلم کی عبادت گاہ، سلطنتی تبدیلیاں، جلاوطنی اور مختلف علاقوں میں یہودی جماعتیں۔</text>
+  </g>
+  <g>
+    <circle class="dot" cx="155" cy="525" r="19"/><rect class="pill" x="210" y="490" width="310" height="68" rx="16"/><text class="date" x="365" y="533" text-anchor="middle">فارسی تا رومی دور</text>
+    <rect class="card" x="550" y="475" width="960" height="100" rx="18"/><text class="title" x="1460" y="518" text-anchor="end" direction="rtl">ہیکلِ ثانی اور مختلف یہودی جماعتیں</text><text class="body" x="1460" y="555" text-anchor="end" direction="rtl">واپسی، ہیکل کی تعمیر، متنوع مذہبی مکاتب اور ڈائاسپورا کے پہلے سے موجود مراکز۔</text>
+  </g>
+  <g>
+    <circle class="dot" cx="155" cy="665" r="19"/><rect class="pill" x="210" y="630" width="310" height="68" rx="16"/><text class="date" x="365" y="673" text-anchor="middle">70 عیسوی</text>
+    <rect class="card" x="550" y="615" width="960" height="100" rx="18"/><text class="title" x="1460" y="658" text-anchor="end" direction="rtl">یروشلم کے دوسرے ہیکل کی تباہی</text><text class="body" x="1460" y="695" text-anchor="end" direction="rtl">عبادت، قیادت اور جماعتی زندگی میں بڑی تبدیلی؛ کنیسہ اور ربانی تعلیم کی اہمیت بتدریج بڑھی۔</text>
+  </g>
+  <g>
+    <circle class="dot" cx="155" cy="805" r="19"/><rect class="pill" x="210" y="770" width="310" height="68" rx="16"/><text class="date" x="365" y="813" text-anchor="middle">تقریباً 200–600ء</text>
+    <rect class="card" x="550" y="755" width="960" height="100" rx="18"/><text class="title" x="1460" y="798" text-anchor="end" direction="rtl">ربانی روایت، مشناہ اور تلمود</text><text class="body" x="1460" y="835" text-anchor="end" direction="rtl">فلسطین اور بابل کے علمی مراکز میں طویل تدوینی و تفسیری عمل؛ یہودیت کی متعدد صورتیں باقی رہیں۔</text>
+  </g>
+  <g>
+    <circle class="dot" cx="155" cy="945" r="19"/><rect class="pill" x="210" y="910" width="310" height="68" rx="16"/><text class="date" x="365" y="953" text-anchor="middle">قرونِ وسطیٰ تا جدید دور</text>
+    <rect class="card" x="550" y="895" width="960" height="100" rx="18"/><text class="title" x="1460" y="938" text-anchor="end" direction="rtl">مختلف خطوں میں یہودی زندگی</text><text class="body" x="1460" y="975" text-anchor="end" direction="rtl">مشرقِ وسطیٰ، شمالی افریقہ، یورپ اور دیگر خطوں میں الگ ثقافتی تجربات، ہجرت اور مذہبی مکاتب۔</text>
+  </g>
+  <g>
+    <circle class="dot" cx="155" cy="1085" r="19"/><rect class="pill" x="210" y="1050" width="310" height="68" rx="16"/><text class="date" x="365" y="1093" text-anchor="middle">انیسویں تا بیسویں صدی</text>
+    <rect class="card" x="550" y="1035" width="960" height="100" rx="18"/><text class="title" x="1460" y="1078" text-anchor="end" direction="rtl">جدید دھارے اور سام دشمنی</text><text class="body" x="1460" y="1115" text-anchor="end" direction="rtl">مذہبی اصلاحی تحریکیں، جدید قومیتیں، ہولوکاسٹ اور جنگِ عظیم دوم کے بعد کی یہودی دنیا۔</text>
+  </g>
+  <text class="small" x="800" y="1165" text-anchor="middle" direction="rtl">یہ زمانی خاکہ اختصاری ہے؛ ہر مرحلے میں مختلف علاقائی اور مذہبی جماعتیں بیک وقت موجود تھیں۔</text>
+</svg>
