@@ -92,7 +92,7 @@ never declare religious content approved.
 
 ## Current production note — 23 December 2026
 
-Initial Urdu-first working packages are committed for Chapters 01–10. The course has 10/14 learner manuscripts, 10/14 instructor keys, 10/14 preliminary source registers and 20 SVG working visuals; 0 manuscripts are approved. All source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions.
+Initial Urdu-first working packages are committed for Chapters 01–11. The course has 11/14 learner manuscripts, 11/14 instructor keys, 11/14 preliminary source registers and 22 SVG working visuals; 0 manuscripts are approved. All source collation and specialist, educational, Urdu/Arabic, safeguarding, accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions.
 
 
 ## Chapter 03 boundary note — 23 December 2026
@@ -133,3 +133,12 @@ E01 Chapter 09 examines the expansion-era context in Syria and Iraq, Jerusalem's
 ## Chapter 10 boundary note — 23 December 2026
 
 E01 Chapter 10 covers Uthman's era of regional expansion and naval development, the standardisation and distribution of official codices, and the late-reign provincial crisis. It distinguishes the Abu Bakr-era collection of suhuf from the Uthmanic copying/distribution, and separates the rasm from the transmitted qira'at. It treats the first fitnah through source criticism and preserves Chapter 11's detailed account of Ali's caliphate and the later conflicts. All Chapter 10 source entries remain UNVERIFIED.
+
+
+## Editorial depth standard — 23 December 2026
+
+The E01 manuscripts from Chapter 11 onward follow [EDITORIAL-DEPTH-STANDARD.md](EDITORIAL-DEPTH-STANDARD.md). Chapters are to be substantive textbook chapters rather than compressed summaries: include context, chronology, actors, causes/consequences, source criticism, analysis, glossary, learning activities and developed assessment. A normal chapter targets approximately 4,500–6,500 Urdu words where appropriate, without padding. The standard does not retroactively mean earlier chapters have been expanded or approved.
+
+## Chapter 11 boundary note — 23 December 2026
+
+E01 Chapter 11 examines Ali's accession after Uthman's assassination, qisas and contested legitimacy, the Battle of the Camel, Kufa as Ali's political centre, Siffin, the arbitration agreement, the emergence of the Khawarij, Ali's letters with transmission cautions, his martyrdom and the adab of the Companions' disputes. It distinguishes hadith from historical reports, the agreement from popularised arbitration anecdotes, and the early Khawarij from later groups and modern Ibadi Muslims. Chapter 12 owns the broader political and social synthesis and the transition under Hasan. All Chapter 11 source entries remain UNVERIFIED.
