@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 14–25
 - **Prerequisites:** E01
 - **Primary discipline:** Islamic political and social history
-- **Course status:** Initial drafting underway — Chapters 01–10 of 15 have initial expanded seven-file working packages; 0 approved manuscripts
+- **Course status:** Initial drafting underway — Chapters 01–11 of 15 have initial expanded seven-file working packages; 0 approved manuscripts
 
 ## Course Description
 
@@ -128,7 +128,7 @@ E02 Chapter 08 — *The Mamluk World* — studies the Egyptian and Syrian Mamluk
 
 ## Current E02 production note — 23 December 2026
 
-Chapters 01–10 have initial expanded seven-file Urdu-first working packages committed: 10/15 learner manuscripts, 10/15 instructor answer keys, 10/15 preliminary source registers and 20 SVG working visuals. Volume I initial drafting pass is complete (3/3); Volume II is 6/6; Volume III is 1/6. No manuscripts are approved. All source and review gates remain open. DOCX/PDF, website integration, final browser/RTL/accessibility inspection and publication approval have not been completed. D-03 and D-04 remain curriculum-owner decisions.
+Chapters 01–11 have initial expanded seven-file Urdu-first working packages committed: 11/15 learner manuscripts, 11/15 instructor answer keys, 11/15 preliminary source registers and 22 SVG working visuals. Volume I initial drafting pass is complete (3/3); Volume II is 6/6; Volume III is 2/6. No manuscripts are approved. All source and review gates remain open. DOCX/PDF, website integration, final browser/RTL/accessibility inspection and publication approval have not been completed. D-03 and D-04 remain curriculum-owner decisions.
 
 
 ## Chapter 09 boundary note — 23 December 2026
@@ -139,3 +139,8 @@ E02 Chapter 09 — *The Seljuks and Other Regional Powers* — studies the Oghuz
 ## Chapter 10 boundary note — 23 December 2026
 
 E02 Chapter 10 — *The Ottoman State and Its Institutions* — studies the Ottoman beylik's emergence in northwest Anatolia, the debated ghazi-frontier interpretation, Bursa and Balkan expansion, the 1453 conquest of Constantinople and its human consequences, and classical imperial expansion. It explains devshirme as coercive recruitment, distinguishes kapikulu from the Janissary corps, treats timar as assigned revenue rights tied to service, and examines the interaction of Hanafi jurisprudence, Shariah, qadi practice and sultanic kanun. It distinguishes the 1517 Mamluk conquest and later Ottoman caliphal claims from the unsupported story of a formal Abbasid transfer, treats 1774 as a diplomatic turning point requiring treaty-level interpretation, and separates the 1922 end of the sultanate, the 1923 republic and the 1924 end of the caliphate. All Chapter 10 source entries remain UNVERIFIED.
+
+
+## Chapter 11 boundary note — 23 December 2026
+
+E02 Chapter 11 — *The Safavid and Mughal Periods* — studies the Safaviyya order's transformation into the Safavid state, Shah Ismail I and the gradual, regionally uneven adoption of Twelver Shi'ism; Qizilbash politics, the Ottoman-Safavid rivalry, Shah Abbas I, Isfahan, silk and the arts; and the Safavid crisis culminating in Isfahan's fall in 1722 and Nader Shah's accession in 1736. It follows Babur, Humayun and Akbar's imperial formation, mansabdari, jagir, zamindars and agrarian revenues, sulh-i kull and Persianate/Indo-Islamic cultural exchange, then considers Jahangir, Shah Jahan, Aurangzeb and post-1707 pressures. It distinguishes state confessionalisation from instant mass conversion, jagir from land ownership, Din-i Ilahi from a mass religion, and later Mughal regional change from immediate imperial collapse. All Chapter 11 source entries remain UNVERIFIED.
