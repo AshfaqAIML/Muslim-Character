@@ -1,3 +1,16 @@
+## 23 December 2026 — D08 Chapter 13 initial Urdu-first package
+
+- Added **Interfaith Cooperation and Shared Human Concerns (بین المذاہب تعاون اور مشترکہ انسانی مسائل)** as an Urdu-first learner manuscript, separate instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals: **Cooperation Map** and **Limits Charter**.
+- Followed the controlling Chapter 13 outline: cooperation grounded in the common-word invitation (3:64), birr/taqwa (5:2–8) and the historical Hilf al-Fudul precedent; practical arenas of poverty, environment, family, peacebuilding, mutual defence of religious liberty and disaster relief; and coalitions without theological merger, with transparent identity and no proselytising pressure.
+- Kept the common-word invitation within its Islamic tawhid context; it is not presented as theological sameness. Hilf al-Fudul is treated as a historical report with source-critical caveats and a limited ethical lesson, not as a blanket endorsement of every modern alliance.
+- The manuscript sets humanitarian safeguards: needs-based and non-discriminatory aid, no worship or conversion conditions, transparent roles and finances, safety, privacy, accountability and a right to exit. Family material is safeguarding and ethical-cooperation guidance only, not detailed Hanafi fiqh or legal advice.
+- Source leads include Qur'anic locators, Ma'ariful Qur'an (5:2), Ella Landau-Tasseron, “Alliances among the Arabs” (2005), UNHCR's guidance on faith-based organisations (2023), UNEP Faith for Earth, UN General Assembly resolution A/RES/80/259 (2026) and humanitarian principles/code-of-conduct leads. All source entries remain **UNVERIFIED**.
+- Updated Chapter 13 outline status, Volume I chapter index, D08 README and architecture, book specification, consolidated outline, central courses directory, master architecture, architecture tracker, course-status dashboard, central pending-work ledger and changelog.
+- D08 first-draft progress: **13/14 learner manuscripts, 13/14 instructor keys, 13/14 preliminary source registers and 26 SVG working visuals**. Approved manuscripts: **0/14**. Chapter 14 remains outline-only. Next: Chapter 14 — *Responding to Misrepresentations of Islam*.
+- Qualified South Asian Ahl-e-Sunnat/Hanafi Qur'an/tafsir, Hadith (if later added), Islamic historiography/sira, comparative-religion and local community, humanitarian, environmental/development, family/safeguarding, educational, Urdu/RTL, SVG browser/print/accessibility, website integration, actual project tests and publication gates remain OPEN. No DOCX/PDF generated. This is an initial editorial draft, not scholarly, humanitarian or publication approval.
+
+---
+
 ## 23 December 2026 — D08 Chapter 12 initial Urdu-first package
 
 - Added **Dialogue, Debate and Respectful Disagreement (مکالمہ، مباحثہ اور اختلاف کے مہذب آداب)** as an Urdu-first learner manuscript, separate instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals: **Dialogue Etiquette Card** and **Panel Preparation Sheet**.
