@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Chapter 01 initial Urdu-first draft package committed (1/14).** Chapters 02–14 remain outline-only. Nothing on this page or in the current manuscript package has been reviewed or approved by qualified scholars; religious quotations remain research leads until exact sources are verified.
+**Status: Chapters 01–02 initial Urdu-first draft packages committed (2/14).** Chapters 03–14 remain outline-only. Nothing on this page or in the current manuscript package has been reviewed or approved by qualified scholars; religious quotations remain research leads until exact sources are verified.
 
 ## Book Identity
 
