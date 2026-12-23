@@ -9,9 +9,9 @@
 - **Volume:** III
 - **Chapter Number:** 13
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial expanded seven-file Urdu-first working package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial expanded seven-file Urdu-first working package committed — 23 December 2026.** The package contains a learner manuscript, separate instructor answer key, preliminary source register, chapter README, pending-work checklist and two original SVG working visuals. This is an editorial working draft only: no scholarly approval or publication clearance is implied. All source-register entries remain UNVERIFIED.
 
 ## Chapter Purpose
 
@@ -89,8 +89,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial expanded Urdu-first working draft committed; editorial review pending
+- Source collation: Not started; all source leads UNVERIFIED
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
@@ -102,3 +102,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Production note — 23 December 2026
+
+The seven-file Chapter 13 working package is committed to `main`. The learner manuscript covers all three official topics, with chronology, glossary, six learning activities and 30 review questions. Two original SVGs have been committed; structural checks and read-back are pending. Browser, print and assistive-technology checks remain separate gates. DOCX/PDF production and website/CMS integration have not been performed. Specialist medieval, Ottoman, Mughal, South Asian, Islamic legal-history, waqf, manuscript, Urdu/Arabic, educational, safeguarding, accessibility and publication reviews remain open. All source entries are UNVERIFIED; no scholarly approval is recorded.
