@@ -31,7 +31,7 @@ Both outline key questions and the practical ethical-business support pledge are
 - Chapter 05 owns the deeper riba/financial-contract framework; Chapter 12 owns modern banking and financial products.
 - Chapter 09 owns inheritance and family estate; Chapter 11 owns employer/employee relations and professional responsibility.
 - The Prophetic food-heap episode is taught as a market-inspection and defect-disclosure precedent. Later organised hisbah institutions developed in different historical settings; the chapter does not claim a single uniform institution in every era.
-- Najsh is described as artificial bidding and ihtikar as a context-dependent juristic discussion around harmful hoarding in conditions of need/scarcity. Ordinary competition or normal business inventory is not automatically labelled prohibited.
+- Najsh is described as artificial bidding; ihtikar as a context-dependent juristic discussion around harmful hoarding in conditions of need/scarcity; cornering and collusion as ethical/market risks that require specific fact and legal analysis. Ordinary competition, large scale or normal business inventory is not automatically labelled prohibited.
 - Modern consumer rights are described as contemporary statutory concepts and ethical applications, not direct Qur'anic terminology.
 - India's Consumer Protection Act 2019 and e-commerce/advertising guidance are an explicitly jurisdiction-specific example. They are not presented as the law of every country or as a religious text.
 - The India/J&K note preserves the relevant chronology: S.O. 3912(E) of 30 October 2019 and the 20 July 2020 commencement; local procedural details still need legal verification.
