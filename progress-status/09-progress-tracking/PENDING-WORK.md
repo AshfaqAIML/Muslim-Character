@@ -1,3 +1,25 @@
+## D07 Chapter 09 — Inheritance and Family Wealth
+
+Initial Urdu-first seven-file working package committed on 23 December 2026. All scholarly, legal, educational and production items remain OPEN. The chapter is an educational introduction, not a fatwa, personal inheritance calculation or legal will.
+
+- [ ] Verify Al-Nisa 4:2, 4:7, 4:10–12 and 4:176 against the selected printed Mushaf, Kanz-ul-Iman translation and recognised Ahl-e-Sunnat tafsir; record edition, translator, context and reviewer.
+- [ ] Compare Sahih al-Bukhari 2742 and 6732 and Sahih Muslim 1628a against selected printed editions; record book/chapter, numbering, Arabic wording, translation, context and commentary.
+- [ ] Obtain specialist Hadith verification of Sunan Abi Dawud 2870 and Jami at-Tirmidhi 2120, including narrator/chain, grading authority and variant numbering.
+- [ ] Obtain qualified Barelvi Hanafi/Ahl-e-Sunnat review of fixed shares, asabah, hajb, eligible heirs, one-third wasiyyah, no-bequest-to-heir rule and the precise effect of post-death consent.
+- [ ] Collate exact classical Hanafi passages from al-Hidayah, Bada'i al-Sana'i and Radd al-Muhtar; do not invent editions, publishers, volumes or pages.
+- [ ] Verify the legal ordering and scope of reasonable funeral expenses, debt, deferred mahr, valid bequest and distribution; review partnership, co-ownership, secured assets, disputed debt, lifetime hibah and guardianship separately.
+- [ ] Obtain local legal review before any jurisdiction-specific claim about succession, probate, will execution, registration, property title or executor authority.
+- [ ] Ensure the manuscript's 2:1 explanation remains conditional to its Qur'anic context and is never stated as a universal male/female rule.
+- [ ] Ensure the practical activity uses only fictional data or blank checklists; no student may be asked to disclose real property, bank details, family debt, wills or disputes.
+- [ ] Complete Urdu/Arabic proofreading and specialist educational, privacy, safeguarding and editorial reviews.
+- [ ] Parse both SVGs as XML; check title, description, aria-labelledby and tag balance; render and inspect browser, mobile, print, Urdu RTL, contrast and screen-reader behaviour.
+- [ ] Read back all seven package files and integration records from GitHub main; verify relative links, outline fidelity, matching status/counts and SVG structure.
+- [ ] Generate DOCX/PDF only through the established production workflow; render and inspect Urdu/Arabic RTL pages before marking production complete.
+
+**D07 baseline after Chapter 09:** 9/14 initial learner manuscripts, 9/14 instructor keys, 9/14 preliminary source registers and 18 original SVG working visuals; **0 approved manuscripts**. Chapters 10–14 remain outline-only. No DOCX/PDF was generated for Chapter 09.
+
+---
+
 ## D07 Chapter 08 — Sadaqah, Waqf and Social Welfare
 
 Initial Urdu-first seven-file working package committed on 23 December 2026. All items remain OPEN:
