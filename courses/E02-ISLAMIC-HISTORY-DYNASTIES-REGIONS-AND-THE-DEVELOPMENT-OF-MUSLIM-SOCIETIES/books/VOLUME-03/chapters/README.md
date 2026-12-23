@@ -15,16 +15,16 @@
 | 12 | [Trade, Travel and Knowledge Networks](CHAPTER-12-TRADE-TRAVEL-AND-KNOWLEDGE-NETWORKS.md) | Expanded Urdu-first seven-file working package committed; review pending |
 | 13 | [Education and Religious Scholarship](CHAPTER-13-EDUCATION-AND-RELIGIOUS-SCHOLARSHIP.md) | Expanded Urdu-first seven-file working package committed; review pending |
 | 14 | [Political Change, Conflict and Historical Interpretation](CHAPTER-14-POLITICAL-CHANGE-CONFLICT-AND-HISTORICAL-INTERPRETATION.md) | Expanded Urdu-first seven-file working package committed; review pending |
-| 15 | [The Transformation of Muslim Empires in the Modern Era](../chapter-outlines/CHAPTER-15-OUTLINE.md) | Outline only |
+| 15 | [The Transformation of Muslim Empires in the Modern Era](CHAPTER-15-THE-TRANSFORMATION-OF-MUSLIM-EMPIRES-IN-THE-MODERN-ERA.md) | Expanded Urdu-first seven-file working package committed; review pending |
 
 ## Volume progress
 
-- Learner manuscripts: **5/6**
-- Instructor answer keys: **5/6**
-- Preliminary source registers: **5/6**
-- Original SVG working visuals: **10**
+- Learner manuscripts: **6/6**
+- Instructor answer keys: **6/6**
+- Preliminary source registers: **6/6**
+- Original SVG working visuals: **12**
 - Approved manuscripts: **0/6**
 
 All scholarly, educational, language, safeguarding, accessibility, production and publication reviews remain open. D-03 volume allocation and D-04 parts grouping are not represented as approved. Chapter packages are working drafts until all publication gates are satisfied.
 
-**Next in sequence:** Chapter 15 — The Transformation of Muslim Empires in the Modern Era.
+**Initial drafting sequence complete:** Chapter 15 is the final chapter in Volume III and E02. Source collation, specialist review and publication work remain outstanding.
