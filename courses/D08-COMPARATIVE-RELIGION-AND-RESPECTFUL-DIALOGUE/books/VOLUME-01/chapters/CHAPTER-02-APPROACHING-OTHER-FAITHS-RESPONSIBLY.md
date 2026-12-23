@@ -1,4 +1,4 @@
-# Chapter 02 — Approaching Other Faiths Responsibly.
+# Chapter 02 — Approaching Other Faiths Responsibly
 ## دوسرے مذاہب کے ساتھ ذمہ دارانہ رویہ
 
 **Course:** D08 — Comparative Religion and Respectful Dialogue  
