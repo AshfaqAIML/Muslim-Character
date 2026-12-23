@@ -86,4 +86,6 @@ Specialist review remains required for Fatimid/Isma'ili history, Egypt's fiscal 
 - Browser rendering, print, RTL and accessibility inspection: pending.
 - D-03 volume allocation and D-04 parts grouping remain curriculum-owner decisions.
 
-**Next in sequence:** Chapter 08 — The Mamluk World.
+**Chapter 08 handover:** The Mamluk World now has its seven-file working package committed; all source and review gates remain open.
+
+**Next in sequence:** Chapter 09 — The Seljuks and Other Regional Powers.
