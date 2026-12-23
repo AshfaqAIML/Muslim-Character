@@ -1,3 +1,15 @@
+### D07 — Chapter 06 initial Urdu-first working package — 23 December 2026
+
+**Debt, Loans and Repayment (قرض، ادھار اور ادائیگی)** now has an initial seven-file working package on main: learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-labelled SVG visuals, package README and pending-work checklist. The Chapter 06 outline, Volume I package index, D07 course README and architecture, book specification, consolidated chapters outline, central course directory and master architecture have been updated.
+
+The manuscript follows all three outline topics: (1) debt's seriousness, repayment intention, the rights of both parties and the distinction between an able debtor who delays and a person in genuine hardship; (2) qard hasan, its difference from sadaqah, debt documentation under Qur'an 2:282 and voluntary remission; and (3) responsible debt management through honest income/instalment assessment, practical responses to problem debt and careful evaluation of counselling or consolidation. The exercise uses fictional debt figures only; no learner is asked to disclose real financial details.
+
+Digital locators were checked for Qur'an 2:280 and 2:282; Sahih al-Bukhari 2387, 2397, 2393 and 2400; and Sahih Muslim 1563a. No exact Qur'anic or Hadith wording is quoted. Printed Mushaf/Kanz-ul-Iman/tafsir and Hadith-edition collation, classical Hanafi references, qualified scholarly interpretation, Islamic finance and India-specific legal/financial review remain open.
+
+**D07 baseline after Chapter 06:** 6/14 learner manuscripts, 6/14 instructor keys, 6/14 preliminary source registers, 12 original SVG working visuals; **0 approved manuscripts**. Chapters 07–14 remain outline-only. No DOCX/PDF was generated.
+
+---
+
 ### D07 — Chapter 05 initial Urdu-first working package — 23 December 2026
 
 **Riba and Its Jurisprudential Understanding (ربا اور اس کی فقہی تشریح)** now has an initial seven-file working package on main: learner manuscript, separate instructor answer key, preliminary source register, two original SVG visuals, package README and pending-work checklist. The controlling Chapter 05 outline, Volume I index, D07 course README and architecture, book specification and consolidated outline have been updated.
