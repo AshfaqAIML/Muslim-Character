@@ -260,3 +260,13 @@
 
 **اگلا باب:** Chapter 10 — Uthman ibn Affan and the Expansion of the Muslim World  
 **کورس کی حد:** اگلے باب میں حضرت عثمان غنی رضی اللہ عنہ کے دور، مصاحف کی معیاری نقل، بحری و علاقائی توسیع اور ان کے عہد کے سیاسی و انتظامی چیلنجز کا مطالعہ ہوگا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Administrative Institutions Catalogue](../visuals/CHAPTER-09-ADMINISTRATIVE-INSTITUTIONS-CATALOGUE.svg)
+
+*بصری معاونت: Administrative Institutions Catalogue۔*
+
+![Diagram: Justice Finance Shura Framework](../visuals/CHAPTER-09-JUSTICE-FINANCE-SHURA-FRAMEWORK.svg)
+
+*بصری معاونت: Justice Finance Shura Framework۔*

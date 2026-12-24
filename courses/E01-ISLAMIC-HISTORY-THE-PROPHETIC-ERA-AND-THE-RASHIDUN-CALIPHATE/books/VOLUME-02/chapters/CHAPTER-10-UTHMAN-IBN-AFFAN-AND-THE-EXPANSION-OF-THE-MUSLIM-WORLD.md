@@ -269,3 +269,13 @@ Nicolai Sinai نے قرآن کے حرفی ڈھانچے کے استقرار کے 
 
 **اگلا باب:** Chapter 11 — Ali ibn Abi Talib and the Challenges of Early Governance  
 **کورس کی حد:** اگلے باب میں حضرت علی رضی اللہ عنہ کی خلافت، بیعت، داخلی بحران، جنگِ جمل، صفین، تحکیم اور خوارج کے ظہور کے تاریخی و ماخذی پہلو زیرِ مطالعہ آئیں گے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Expansion Navy Fitnah Source Map](../visuals/CHAPTER-10-EXPANSION-NAVY-FITNAH-SOURCE-MAP.svg)
+
+*بصری معاونت: Expansion Navy Fitnah Source Map۔*
+
+![Diagram: Uthmanic Codex Standardisation](../visuals/CHAPTER-10-UTHMANIC-CODEX-STANDARDISATION.svg)
+
+*بصری معاونت: Uthmanic Codex Standardisation۔*

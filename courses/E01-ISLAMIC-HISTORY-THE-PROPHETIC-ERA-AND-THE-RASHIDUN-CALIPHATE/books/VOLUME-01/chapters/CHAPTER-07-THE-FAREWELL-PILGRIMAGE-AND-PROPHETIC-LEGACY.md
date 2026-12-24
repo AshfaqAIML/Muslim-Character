@@ -226,3 +226,13 @@
 
 **اگلا حصہ:** E01 Part 02 — *The Rashidun Caliphate and Early Institutions*  
 **کورس کی حد:** اس باب کے بعد اگلے ابواب خلفائے راشدین، ابتدائی حکومت، اہلِ بیت، صحابۂ کرام اور اسلامی اداروں کی تاریخ کا مطالعہ کریں گے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Farewell Charter Poster](../visuals/CHAPTER-07-FAREWELL-CHARTER-POSTER.svg)
+
+*بصری معاونت: Farewell Charter Poster۔*
+
+![Diagram: Prophetic Legacy Transition Map](../visuals/CHAPTER-07-PROPHETIC-LEGACY-TRANSITION-MAP.svg)
+
+*بصری معاونت: Prophetic Legacy Transition Map۔*

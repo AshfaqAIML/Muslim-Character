@@ -241,3 +241,13 @@
 
 **اگلا باب:** Chapter 09 — *Umar ibn al-Khattab and Administrative Development*  
 **کورس کی حد:** اگلے باب میں حضرت عمر رضی اللہ عنہ کے دور، انتظامی ارتقاء، عدل، مالی نظم، بیت المال، قضا اور وسیع ہوتے ہوئے اسلامی معاشرے کے اداروں کا مطالعہ ہوگا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Collection Of Quran Flow](../visuals/CHAPTER-08-COLLECTION-OF-QURAN-FLOW.svg)
+
+*بصری معاونت: Collection Of Quran Flow۔*
+
+![Diagram: Leadership And Challenges](../visuals/CHAPTER-08-LEADERSHIP-AND-CHALLENGES.svg)
+
+*بصری معاونت: Leadership And Challenges۔*

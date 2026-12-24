@@ -232,3 +232,13 @@
 
 **اگلا باب:** Chapter 07 — *The Farewell Pilgrimage and Prophetic Legacy*  
 **کورس کی حد:** Chapter 07 میں حجۃ الوداع، خطبۂ حجۃ الوداع کی روایتوں، آخری ایامِ نبوی ﷺ اور نبوی میراث کا تفصیلی مطالعہ ہوگا۔ Chapter 06 یہاں ان واقعات کی زمانی تمہید اور بڑے مدنی واقعات کی حکمتِ عملی پر مرکوز ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Madinan Events Timeline](../visuals/CHAPTER-06-MADINAN-EVENTS-TIMELINE.svg)
+
+*بصری معاونت: Madinan Events Timeline۔*
+
+![Diagram: Strategy Lessons Framework](../visuals/CHAPTER-06-STRATEGY-LESSONS-FRAMEWORK.svg)
+
+*بصری معاونت: Strategy Lessons Framework۔*
