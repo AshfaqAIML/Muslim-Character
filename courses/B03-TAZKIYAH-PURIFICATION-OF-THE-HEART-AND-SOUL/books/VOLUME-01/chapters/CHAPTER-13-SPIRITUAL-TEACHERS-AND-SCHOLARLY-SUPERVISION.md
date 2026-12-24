@@ -223,3 +223,13 @@
 
 ---
 **Review status:** Initial editorial draft only. No specific spiritual lineage, ijazah, chain, biographical episode, quotation, Qur'anic wording/translation, Hadith wording, number, grading, printed edition or page number is asserted as verified. Source collation and qualified Sunni-Hanafi/Barelvi Tasawwuf, Aqidah, Hadith, fiqh, historical, educational, Urdu/Arabic, accessibility and safeguarding reviews remain pending.
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Guide Evaluation Checklist](visuals/CHAPTER-13-GUIDE-EVALUATION-CHECKLIST.svg)
+
+*بصری معاونت: Guide Evaluation Checklist۔*
+
+![Diagram: Unsafe Group Warning Signs](visuals/CHAPTER-13-UNSAFE-GROUP-WARNING-SIGNS.svg)
+
+*بصری معاونت: Unsafe Group Warning Signs۔*

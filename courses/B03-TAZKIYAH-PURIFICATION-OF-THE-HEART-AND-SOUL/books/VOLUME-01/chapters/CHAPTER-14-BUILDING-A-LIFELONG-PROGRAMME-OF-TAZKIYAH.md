@@ -258,3 +258,13 @@
 
 ---
 **Review status:** Initial editorial draft only. Qur'anic locators, Hadith references, selected daily adhkar, final dua, classical works and scholar attributions remain source leads. No unverified Arabic wording, translation, prescribed count, timing, virtue, Hadith number, grading, printed edition, page number or scholar quotation is asserted. Qualified Sunni-Hanafi/Barelvi Tazkiyah, Hadith, tafsir, fiqh, historical, educational, Urdu/Arabic, accessibility and safeguarding reviews remain pending.
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: B03 Course Synthesis Map](visuals/CHAPTER-14-B03-COURSE-SYNTHESIS-MAP.svg)
+
+*بصری معاونت: B03 Course Synthesis Map۔*
+
+![Diagram: Personal Tazkiyah Programme Planner](visuals/CHAPTER-14-PERSONAL-TAZKIYAH-PROGRAMME-PLANNER.svg)
+
+*بصری معاونت: Personal Tazkiyah Programme Planner۔*

@@ -238,3 +238,13 @@
 
 ---
 **Review status:** Initial editorial draft only. Qur'anic locators, Hadith of Jibril, scholar definitions and historical terminology remain source leads. Exact Arabic quotations, translations, Hadith numbering, chains, grading, printed editions, page numbers and scholar quotations have not been asserted. Qualified Sunni-Hanafi/Barelvi Tasawwuf, Aqidah, Hadith, tafsir, fiqh, historical, Urdu/Arabic, educational, accessibility and safeguarding reviews remain pending.
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Shariah Tasawwuf Unity Diagram](visuals/CHAPTER-12-SHARIAH-TASAWWUF-UNITY-DIAGRAM.svg)
+
+*بصری معاونت: Shariah Tasawwuf Unity Diagram۔*
+
+![Diagram: Spiritual Guidance Boundary Checklist](visuals/CHAPTER-12-SPIRITUAL-GUIDANCE-BOUNDARY-CHECKLIST.svg)
+
+*بصری معاونت: Spiritual Guidance Boundary Checklist۔*

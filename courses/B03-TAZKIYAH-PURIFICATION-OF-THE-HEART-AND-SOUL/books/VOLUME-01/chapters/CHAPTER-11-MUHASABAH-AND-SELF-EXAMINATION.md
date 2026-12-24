@@ -202,3 +202,13 @@
 
 ---
 **Review status:** Initial editorial draft. No unverified Arabic quotation, Qur'anic text/translation, Hadith wording, Companion attribution, chain, number, grading, printed edition, page number or scholar quotation is asserted. Source collation and qualified Sunni-Hanafi/Barelvi Tazkiyah, Hadith, tafsir, fiqh, historical, educational, Urdu/Arabic, accessibility and safeguarding reviews remain pending.
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Muhasabah Notebook Guide](visuals/CHAPTER-11-MUHASABAH-NOTEBOOK-GUIDE.svg)
+
+*بصری معاونت: Muhasabah Notebook Guide۔*
+
+![Diagram: Review Question Card](visuals/CHAPTER-11-REVIEW-QUESTION-CARD.svg)
+
+*بصری معاونت: Review Question Card۔*
