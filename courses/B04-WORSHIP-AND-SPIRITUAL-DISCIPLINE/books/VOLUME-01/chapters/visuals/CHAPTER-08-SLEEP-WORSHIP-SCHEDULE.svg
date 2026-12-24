@@ -12,34 +12,34 @@
   <text x="700" y="120" text-anchor="middle" class="sub muted" direction="rtl">اپنے حالات کے مطابق بنائیں؛ یہ مقررہ شرعی شیڈول نہیں</text>
 
   <rect x="70" y="165" width="600" height="170" rx="22" class="panel"/>
-  <text x="620" y="210" text-anchor="end" class="head ink" direction="rtl">دن کی ذمہ داریاں</text>
-  <text x="620" y="255" text-anchor="end" class="body muted" direction="rtl">تعلیم / کام: __________________</text>
-  <text x="620" y="295" text-anchor="end" class="body muted" direction="rtl">گھر اور دیگر حقوق: ____________</text>
+  <text x="620" y="210" text-anchor="start" class="head ink" direction="rtl">دن کی ذمہ داریاں</text>
+  <text x="620" y="255" text-anchor="start" class="body muted" direction="rtl">تعلیم / کام: __________________</text>
+  <text x="620" y="295" text-anchor="start" class="body muted" direction="rtl">گھر اور دیگر حقوق: ____________</text>
 
   <rect x="730" y="165" width="600" height="170" rx="22" class="soft"/>
-  <text x="1280" y="210" text-anchor="end" class="head ink" direction="rtl">نیند کا مناسب وقت</text>
-  <text x="1280" y="255" text-anchor="end" class="body muted" direction="rtl">سونے کا وقت: ________________</text>
-  <text x="1280" y="295" text-anchor="end" class="body muted" direction="rtl">اٹھنے کا وقت: ________________</text>
+  <text x="1280" y="210" text-anchor="start" class="head ink" direction="rtl">نیند کا مناسب وقت</text>
+  <text x="1280" y="255" text-anchor="start" class="body muted" direction="rtl">سونے کا وقت: ________________</text>
+  <text x="1280" y="295" text-anchor="start" class="body muted" direction="rtl">اٹھنے کا وقت: ________________</text>
 
   <rect x="70" y="375" width="1260" height="160" rx="22" class="night"/>
-  <text x="1280" y="425" text-anchor="end" class="head ink" direction="rtl">رات کا معمول</text>
-  <text x="1280" y="470" text-anchor="end" class="body muted" direction="rtl">عشاء اور حنفی وتر: اپنی فقہی تعلیم کے مطابق</text>
-  <text x="1280" y="510" text-anchor="end" class="body muted" direction="rtl">اختیاری نفل: صرف اس وقت جب نیند اور صحت محفوظ ہوں</text>
+  <text x="1280" y="425" text-anchor="start" class="head ink" direction="rtl">رات کا معمول</text>
+  <text x="1280" y="470" text-anchor="start" class="body muted" direction="rtl">عشاء اور حنفی وتر: اپنی فقہی تعلیم کے مطابق</text>
+  <text x="1280" y="510" text-anchor="start" class="body muted" direction="rtl">اختیاری نفل: صرف اس وقت جب نیند اور صحت محفوظ ہوں</text>
 
   <rect x="70" y="575" width="600" height="170" rx="22" class="panel"/>
-  <text x="620" y="620" text-anchor="end" class="head ink" direction="rtl">منتخب اختیاری رات</text>
-  <text x="620" y="665" text-anchor="end" class="body muted" direction="rtl">دن / رات: ____________________</text>
-  <text x="620" y="705" text-anchor="end" class="body muted" direction="rtl">دو رکعت نفل؟ ________________</text>
+  <text x="620" y="620" text-anchor="start" class="head ink" direction="rtl">منتخب اختیاری رات</text>
+  <text x="620" y="665" text-anchor="start" class="body muted" direction="rtl">دن / رات: ____________________</text>
+  <text x="620" y="705" text-anchor="start" class="body muted" direction="rtl">دو رکعت نفل؟ ________________</text>
 
   <rect x="730" y="575" width="600" height="170" rx="22" class="panel"/>
-  <text x="1280" y="620" text-anchor="end" class="head ink" direction="rtl">فجر اور اگلے دن کی حفاظت</text>
-  <text x="1280" y="665" text-anchor="end" class="body muted" direction="rtl">فجر کے لیے تیاری: _____________</text>
-  <text x="1280" y="705" text-anchor="end" class="body muted" direction="rtl">نیند پوری رہی؟ ______________</text>
+  <text x="1280" y="620" text-anchor="start" class="head ink" direction="rtl">فجر اور اگلے دن کی حفاظت</text>
+  <text x="1280" y="665" text-anchor="start" class="body muted" direction="rtl">فجر کے لیے تیاری: _____________</text>
+  <text x="1280" y="705" text-anchor="start" class="body muted" direction="rtl">نیند پوری رہی؟ ______________</text>
 
   <rect x="70" y="785" width="1260" height="170" rx="22" class="soft"/>
-  <text x="1280" y="835" text-anchor="end" class="head ink" direction="rtl">ہفتہ وار جائزہ</text>
-  <text x="1280" y="880" text-anchor="end" class="body muted" direction="rtl">کیا معمول صحت اور ذمہ داریوں کے ساتھ مناسب رہا؟ ______________</text>
-  <text x="1280" y="920" text-anchor="end" class="body muted" direction="rtl">کیا تبدیلی یا وقفہ درکار ہے؟ ________________________________</text>
+  <text x="1280" y="835" text-anchor="start" class="head ink" direction="rtl">ہفتہ وار جائزہ</text>
+  <text x="1280" y="880" text-anchor="start" class="body muted" direction="rtl">کیا معمول صحت اور ذمہ داریوں کے ساتھ مناسب رہا؟ ______________</text>
+  <text x="1280" y="920" text-anchor="start" class="body muted" direction="rtl">کیا تبدیلی یا وقفہ درکار ہے؟ ________________________________</text>
 
   <text x="700" y="1000" text-anchor="middle" class="tiny muted" direction="rtl">کوئی بھی نوٹ نجی اور اختیاری ہے؛ استاد اسے جمع یا گریڈ نہیں کرے گا۔</text>
 </svg>
