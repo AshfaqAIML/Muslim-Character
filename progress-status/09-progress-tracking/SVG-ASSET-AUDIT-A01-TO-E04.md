@@ -10,14 +10,14 @@
 
 The existing SVG artwork was retained in its course, volume, or chapter asset folders. The source SVG files were not pasted into Markdown as XML, moved, or duplicated. Where an existing SVG was not displayed by its learner-facing chapter manuscript, a relative Markdown image reference, descriptive alt text, and a short Urdu caption were added. Where a manuscript already displayed its matching SVG, it was left unchanged.
 
-The repository inventory now contains **846 SVG files** in the 33 parent-course folders in this scope. This is 19 more than the prior 827-file inventory: one new A01 diagram, twelve A02 chapter maps, and six D03 chapter maps. Two D02 files are course-wide diagrams without chapter numbers; the other inventory entries are chapter-associated files. The course table below records the current file inventory and whether the existing artwork is now displayed in the corresponding learner manuscripts.
+The repository inventory now contains **859 SVG files** in the 33 parent-course folders in this scope. This is 32 more than the prior 827-file inventory: one new A01 diagram, twelve A02 chapter maps, six D03 chapter maps, and thirteen A04 outline-stage diagrams. Two D02 files are course-wide diagrams without chapter numbers; A04's new assets are explicitly planning-stage visuals embedded in chapter outlines, while the other inventory entries are chapter-associated assets. The course table distinguishes learner-manuscript coverage from outline-stage planning coverage.
 
 | Course | SVG files | Chapter coverage / audit result |
 |---|---:|---|
 | A01 | 19 | Chapters 01–10 linked; a new Chapter 01 concept map has been embedded. |
 | A02 | 12 | One new chapter-specific study map embedded in each of the 12 learner drafts. |
 | A03 | 14 | Existing artwork linked in all 12 learner chapters. |
-| A04 | 0 | No learner chapter manuscripts and no SVG artwork found in this workspace. |
+| A04 | 13 | One planning-stage diagram embedded in each of the 13 chapter outlines; learner manuscripts do not yet exist. |
 | A05 | 26 | 13 chapters; existing references already present. |
 | A06 | 28 | 14 chapters; existing references retained and missing references added. |
 | A07 | 32 | 16 chapters covered. |
@@ -60,20 +60,22 @@ They are displayed in [D02 — Visual Resource Guide](../../courses/D02-ISLAM-SC
 
 This audit is an embedding and inventory pass, not a claim that every course now has a complete visual curriculum.
 
-1. **A04:** complete and verify the learner chapter manuscripts before creating chapter-specific diagrams. The current workspace has no learner manuscripts to attach visuals to.
+1. **A04:** complete and verify the 13 learner chapter manuscripts, then carry the outline-stage visual assets and references into the corresponding learner chapters. The current workspace still has no learner manuscripts.
 
-A01 Chapter 01, all 12 A02 learner chapters, and D03 Chapters 01 and 06–10 now have chapter-specific SVGs embedded in their Markdown manuscripts.
+A01 Chapter 01, all 12 A02 learner chapters, and D03 Chapters 01 and 06–10 have chapter-specific SVGs embedded in learner-facing Markdown. A04 has 13 useful planning diagrams embedded in its chapter outlines, but this does **not** count as completed learner-manuscript integration.
 
-The A04 item is a content-production dependency, not a broken image link. No placeholder SVGs were added to disguise the gap.
+The remaining A04 item is manuscript production and review, not missing visual planning or a broken image link. No placeholder teaching chapters were created.
 
 ## Technical and editorial status
 
 - New Markdown links use relative paths to the existing SVG files.
 - Alt text and Urdu captions identify the diagram's subject.
 - Chapter content, answer keys, source registers, and package READMEs were not rewritten merely to add an image.
-- The current 846-file inventory reflects 19 newly created SVG assets across A01, A02 and D03, in addition to the earlier linked artwork.
-- Each of the six D03 Markdown files and SVG assets was fetched again from GitHub after commit; all six relative links, tree paths and SVG title/description elements passed read-back checks.
-- A01 Chapter 01 and all 12 A02 chapters were also committed with their image references; A02's 12 relative links and asset paths passed read-back verification.
+- The current 859-file inventory reflects 32 newly created SVG assets across A01, A02, A04 and D03, in addition to the earlier artwork.
+- Each of the 13 A04 chapter outlines was fetched again from GitHub; every outline contains the expected relative image reference and planning-stage label, and all 13 SVG asset paths exist in the repository tree.
+- The six D03 learner Markdown files and their SVG assets passed relative-link and asset read-back checks.
+- A01 Chapter 01 and all 12 A02 chapters were committed with image references; A02's 12 relative links and asset paths passed read-back verification.
+- A04 outline diagrams deliberately use text-based, non-depictive layouts. They do not depict Allah, Prophets, angels or unseen realities, and do not reproduce Qur'anic verses or hadith quotations.
 - Repository tree and GitHub file updates were used to map and commit the changes. **A full browser/print rendering review of all SVGs has not been performed.** In particular, viewBox scaling, Urdu/Arabic shaping, contrast, screen-reader output, and print legibility still need visual QA.
 - The existence of an image or a working Markdown path does not establish historical, scientific, religious, legal, or educational accuracy. Source checks and all scholarly, pedagogical, accessibility, editorial, and publication approval gates remain separate.
 
