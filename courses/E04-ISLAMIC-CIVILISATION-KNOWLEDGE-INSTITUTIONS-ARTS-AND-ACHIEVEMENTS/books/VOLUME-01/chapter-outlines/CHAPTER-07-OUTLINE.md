@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 7
 - **Target Learner:** 13–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial three-part, twelve-lesson Urdu-first working package committed; source collation and review remain OPEN
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial working manuscript package committed.** All 32 source-register leads remain UNVERIFIED; nothing on this page or in the package has been reviewed or approved by qualified scholars. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Chapter Purpose
 
@@ -70,7 +70,7 @@ Chapter-specific reports must carry collection, book/chapter, number, wording an
 
 Course-level scholars and reading from the Master Curriculum Catalogue: Al-Khwarizmi, Ibn al-Haytham, Al-Biruni, Al-Razi, Ibn Sina, Al-Jazari, Al-Tusi, Al-Idrisi, Fatima al-Fihri (with historically careful treatment of her biography) and other documented contributors.; .
 
-The manuscript writer must verify editions and page numbers against printed sources before citation. Internet quotations alone do not qualify.
+The working manuscript includes a preliminary 32-entry research register. The writer/reviewer must verify editions and page numbers against printed sources before citation. Internet quotations alone do not qualify.
 
 ## Visual Resources
 
@@ -89,12 +89,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Initial learner manuscript package: Committed (three Parts, twelve lessons and expanded reading edition)
+- Source collation: OPEN — all 32 leads UNVERIFIED
+- Scholarly review: OPEN
+- Educational review: OPEN
+- Editorial review: OPEN
+- Publication: OPEN
 
 ## Editorial Notes
 
