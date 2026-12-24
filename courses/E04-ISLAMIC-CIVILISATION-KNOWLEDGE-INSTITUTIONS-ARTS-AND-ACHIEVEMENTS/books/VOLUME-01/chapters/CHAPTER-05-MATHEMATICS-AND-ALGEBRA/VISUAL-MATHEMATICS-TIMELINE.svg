@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">ریاضی اور الجبر کی منتخب تاریخی ٹائم لائن</title>
+<desc id="desc">منتخب ریاضیاتی شخصیات اور کاموں کا تدریسی خاکہ: الخوارزمی، الاقلیدسی، لاطینی الگورتھم متون، ابوالوفاء اور الکاشی۔ تاریخیں صدی یا تقریباً دور کی صورت میں ہیں، قطعی زندگی کی تاریخیں نہیں۔</desc>
+<rect width="1200" height="780" fill="#f8fafc"/>
+<text x="600" y="55" text-anchor="middle" font-family="sans-serif" font-size="32" fill="#17253b">ریاضی اور الجبر: منتخب تاریخی مراحل</text>
+<text x="600" y="88" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#5b687e">مختلف روایتوں کے باہمی تبادلے کی ایک مختصر تعلیمی ٹائم لائن</text>
+<path d="M120 390 H1080" stroke="#7186a4" stroke-width="6" stroke-linecap="round"/>
+<g stroke="#7186a4" stroke-width="4" fill="#ffffff">
+<circle cx="180" cy="390" r="15"/><circle cx="390" cy="390" r="15"/><circle cx="600" cy="390" r="15"/><circle cx="810" cy="390" r="15"/><circle cx="1020" cy="390" r="15"/>
+</g>
+<g font-family="sans-serif" fill="#17253b" text-anchor="middle">
+<rect x="75" y="165" width="210" height="160" rx="15" fill="#e8eef6" stroke="#9aabc2"/>
+<text x="180" y="205" font-size="23">نویں صدی</text><text x="180" y="245" font-size="20">الخوارزمی</text><text x="180" y="276" font-size="16">الجبر کی منظم کتاب</text><text x="180" y="300" font-size="15">اور حسابی متون</text>
+<rect x="285" y="465" width="210" height="155" rx="15" fill="#edf3f8" stroke="#9aabc2"/>
+<text x="390" y="505" font-size="23">دسویں صدی</text><text x="390" y="545" font-size="20">الاقلیدسی</text><text x="390" y="576" font-size="16">ہندوستانی حساب</text><text x="390" y="600" font-size="15">اور اعشاری طریقے</text>
+<rect x="495" y="165" width="210" height="160" rx="15" fill="#e8eef6" stroke="#9aabc2"/>
+<text x="600" y="205" font-size="23">بارہویں صدی</text><text x="600" y="245" font-size="20">لاطینی متون</text><text x="600" y="276" font-size="16">حسابی قواعد اور</text><text x="600" y="300" font-size="15">الجبر کے تراجم/adaptations</text>
+<rect x="705" y="465" width="210" height="155" rx="15" fill="#edf3f8" stroke="#9aabc2"/>
+<text x="810" y="505" font-size="23">دسویں صدی</text><text x="810" y="545" font-size="20">ابوالوفاء</text><text x="810" y="576" font-size="16">مثلثیات اور قبلہ</text><text x="810" y="600" font-size="15">کے حسابی طریقے</text>
+<rect x="915" y="165" width="210" height="160" rx="15" fill="#e8eef6" stroke="#9aabc2"/>
+<text x="1020" y="205" font-size="23">پندرھویں صدی</text><text x="1020" y="245" font-size="20">الکاشی</text><text x="1020" y="276" font-size="16">اعشاری کسرات،</text><text x="1020" y="300" font-size="15">دقت اور مفتاح الحساب</text>
+</g>
+<text x="600" y="690" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#34445d">یہ منتخب مثالیں ہیں؛ ہندو، یونانی، بابلی، فارسی، عربی اور لاطینی علمی روایتیں ان سے کہیں وسیع ہیں۔</text>
+<text x="600" y="724" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#68778d">اشخاص کی زندگی کی تاریخیں اور کتابوں کی نسبتیں اصل علمی مصادر سے verify کرنا ضروری ہے۔</text>
+</svg>
