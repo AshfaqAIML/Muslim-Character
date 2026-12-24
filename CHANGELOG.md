@@ -1293,3 +1293,17 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Updated the E06 Chapter 02 outline status, Volume I chapter index, E06 course README and architecture, book specification, course directory, progress dashboard, course-status ledger, central pending-work ledger and changelog.
 - E06 first-draft repository progress: **1/16 learner manuscripts, 1/16 instructor keys, 1/16 preliminary source registers and 2 SVG working assets; 0 approved manuscripts.** Chapter 01 handoff materials are not counted because they were not found committed in the master repository.
 - Printed-source collation, Hadith/tafsir/Islamic governance specialist review, education, Urdu/Arabic, safeguarding, SVG rendering/accessibility, editorial and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
+
+
+## 25 December 2026 — E06 Chapter 03 initial Urdu-first working package
+
+- Added **Justice and Fairness — عدل اور انصاف** as the second E06 learner manuscript package in syllabus order.
+- Added the separate instructor answer key, preliminary source register, two original SVG working visuals, chapter README and chapter-specific pending-work checklist.
+- Covered justice as a principle of revelation and governance; justice as a right and duty rather than a ruler's personal gift; just and unjust authority; justice in family, classroom and workplace; and a practical justice audit.
+- Used Qur'anic locators for al-Hadid 57:25, al-Nisa 4:135 and 4:58, al-Ma'idah 5:8, al-Nahl 16:90 and al-Hujurat 49:9. No unverified Arabic or translated wording is quoted.
+- Recorded Sahih al-Bukhari 660, 2447 and 2587, Sahih Muslim 1827, 2579 and 1623 (related routes) as preliminary locator leads; all remain UNVERIFIED pending printed-source collation and qualified review.
+- Treated the letter attributed to Umar ibn al-Khattab to Abu Musa al-Ash'ari as a historical research lead, not a direct quotation. The outline's “dawn prayer” imagery remains unresolved and is not represented as a Hadith; Sahih Muslim 1827 is listed independently.
+- Kept the child-gift narration within its specific gift context; did not present it as a comprehensive ruling on inheritance, maintenance or every family finance issue. Marital legal applications are flagged for qualified fiqh review.
+- Updated the Chapter 03 outline status, Volume I chapter index, E06 course README and architecture, book specification, course directory, progress dashboard, course-status ledger, central pending-work ledger and changelog.
+- E06 first-draft repository progress: **2/16 learner manuscripts, 2/16 instructor keys, 2/16 preliminary source registers and 4 SVG working assets; 0 approved manuscripts.** Chapter 01 handoff materials are not counted because they were not found committed in the master repository.
+- Printed-source collation, Hadith/tafsir/history/Islamic governance and Hanafi fiqh review, education, Urdu/Arabic, safeguarding, SVG rendering/accessibility, editorial and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.

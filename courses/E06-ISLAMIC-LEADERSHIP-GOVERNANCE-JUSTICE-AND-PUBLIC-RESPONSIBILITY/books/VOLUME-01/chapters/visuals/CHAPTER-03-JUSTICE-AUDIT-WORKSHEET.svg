@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180" role="img" aria-labelledby="sheetTitle sheetDesc">
+  <title id="sheetTitle">عدل آڈٹ — عملی جائزے کی ورک شیٹ</title>
+  <desc id="sheetDesc">ایک خالی ورک شیٹ جس کے سات مراحل ہیں: دائرہ، حق دار، معیار، غیر جانب داری، سماعت، داد رسی اور اصلاح۔ ہر مرحلے کے سامنے ثبوت یا اگلا قدم لکھنے کی جگہ ہے۔ اسے کسی غیر حساس تعلیمی یا ادارہ جاتی مثال کے ساتھ استعمال کیا جا سکتا ہے۔</desc>
+  <rect width="1600" height="1180" fill="#f7f5ef"/>
+  <rect x="46" y="38" width="1508" height="1104" rx="24" fill="#fffefa" stroke="#d5d0c5" stroke-width="3"/>
+  <text x="800" y="110" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="54" font-weight="700" fill="#20343b" direction="rtl" unicode-bidi="plaintext">عدل آڈٹ</text>
+  <text x="800" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#59696d">A practical review of one small circle you influence</text>
+  <text x="1450" y="212" text-anchor="end" font-family="Noto Naskh Arabic, serif" font-size="24" fill="#2f444a" direction="rtl" unicode-bidi="plaintext">منتخب دائرہ / عمل: ___________________________________________</text>
+  <rect x="88" y="256" width="1424" height="72" rx="12" fill="#203f49"/>
+  <text x="1280" y="303" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="25" font-weight="700" fill="#ffffff" direction="rtl" unicode-bidi="plaintext">مرحلہ</text>
+  <text x="850" y="303" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="25" font-weight="700" fill="#ffffff" direction="rtl" unicode-bidi="plaintext">میرا جائزہ / ثبوت</text>
+  <text x="300" y="303" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="25" font-weight="700" fill="#ffffff" direction="rtl" unicode-bidi="plaintext">اگلا قدم</text>
+  <g stroke="#c9c5bb" stroke-width="2">
+    <rect x="88" y="328" width="1424" height="94" fill="#f4f3ed"/>
+    <rect x="88" y="422" width="1424" height="94" fill="#ffffff"/>
+    <rect x="88" y="516" width="1424" height="94" fill="#f4f3ed"/>
+    <rect x="88" y="610" width="1424" height="94" fill="#ffffff"/>
+    <rect x="88" y="704" width="1424" height="94" fill="#f4f3ed"/>
+    <rect x="88" y="798" width="1424" height="94" fill="#ffffff"/>
+    <rect x="88" y="892" width="1424" height="94" fill="#f4f3ed"/>
+    <path d="M550 328 V986 M1100 328 V986" fill="none"/>
+  </g>
+  <g font-family="Noto Naskh Arabic, serif" font-size="27" fill="#293f45" direction="rtl" unicode-bidi="plaintext">
+    <text x="1280" y="387" text-anchor="middle">1. دائرہ</text>
+    <text x="1280" y="481" text-anchor="middle">2. حق دار</text>
+    <text x="1280" y="575" text-anchor="middle">3. معیار</text>
+    <text x="1280" y="669" text-anchor="middle">4. غیر جانب داری</text>
+    <text x="1280" y="763" text-anchor="middle">5. سماعت</text>
+    <text x="1280" y="857" text-anchor="middle">6. داد رسی</text>
+    <text x="1280" y="951" text-anchor="middle">7. اصلاح</text>
+  </g>
+  <g stroke="#d0ccc2" stroke-width="2" stroke-dasharray="7 6">
+    <path d="M575 374 H1075 M575 400 H1075 M575 468 H1075 M575 494 H1075 M575 562 H1075 M575 588 H1075 M575 656 H1075 M575 682 H1075 M575 750 H1075 M575 776 H1075 M575 844 H1075 M575 870 H1075 M575 938 H1075 M575 964 H1075"/>
+    <path d="M1125 374 H1490 M1125 400 H1490 M1125 468 H1490 M1125 494 H1490 M1125 562 H1490 M1125 588 H1490 M1125 656 H1490 M1125 682 H1490 M1125 750 H1490 M1125 776 H1490 M1125 844 H1490 M1125 870 H1490 M1125 938 H1490 M1125 964 H1490"/>
+  </g>
+  <rect x="88" y="1020" width="1424" height="82" rx="14" fill="#e8eee9" stroke="#b9c8bd" stroke-width="2"/>
+  <text x="1450" y="1067" text-anchor="end" font-family="Noto Naskh Arabic, serif" font-size="24" fill="#263e34" direction="rtl" unicode-bidi="plaintext">ایک قابلِ پیمائش اصلاح منتخب کریں؛ نجی شکایت یا حساس معلومات درج کرنا ضروری نہیں۔</text>
+</svg>

@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial Urdu-first working draft exists for Chapter 02; the book remains in progress.** Chapter 02 has a learner manuscript, separate instructor key, preliminary source register, two SVG working assets, README and pending-work checklist. Other chapters remain at their documented planning stages. Nothing on this page or in the chapter package has been approved by qualified scholars; religious references require printed-source collation and human review.
+**Status: Initial Urdu-first working drafts exist for Chapters 02 and 03; the book remains in progress.** Each chapter has a learner manuscript, separate instructor key, preliminary source register, two SVG working assets, README and pending-work checklist. Other chapters remain at their documented planning stages. Nothing on this page or in either chapter package has been approved by qualified scholars; religious references require printed-source collation and human review.
 
 ## Book Identity
 

@@ -18,10 +18,11 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 17+ · Prerequisites: A03, B01, D01 and E01
 - Language: Urdu-first; Arabic source text only after verification; limited English support
-- Current first-draft repository count: 1/16 learner manuscripts; 0 approved manuscripts
+- Current first-draft repository count: 2/16 learner manuscripts; 0 approved manuscripts
 - Chapter 02 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
+- Chapter 03 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 01: previously reported as prepared in the conversation handoff, but no committed package was found in the master-branch read-back; it is not included in repository counts until integrated and verified.
-- Status: **In progress — initial Chapter 02 working package; all source and review gates remain open**
+- Status: **In progress — initial Chapter 02 and Chapter 03 working packages; all source and review gates remain open**
 
 ## Writing and review rules
 
@@ -39,4 +40,14 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - Islamic governance specialist review remains open.
 - Educational, Urdu/Arabic, safeguarding, SVG accessibility and production review remain open.
 - D-03 volume allocation and D-04 parts grouping remain curriculum-owner decisions.
+- DOCX/PDF and website/CMS integration have not been performed.
+
+
+## Chapter 03 review state
+
+- All Qur'an, Hadith and historical-source entries remain UNVERIFIED.
+- Printed-source collation, Hadith numbering, tafsir and specialist review remain open.
+- The Umar letter is a historical source lead only; no direct quotation is included.
+- The “dawn prayer” outline wording remains unresolved and is not attributed to a Hadith.
+- Educational, Urdu/Arabic, safeguarding, SVG rendering/accessibility and production review remain open.
 - DOCX/PDF and website/CMS integration have not been performed.

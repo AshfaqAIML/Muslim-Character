@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">عدل کا معیار — حق، غیر جانب داری اور جواب دہی</title>
+  <desc id="svgDesc">ایک غیر تصویری تعلیمی پوسٹر۔ مرکزی خانے میں عدل ہے۔ اس کے گرد تین عملی اصول ہیں: حق اور دلیل، غیر جانب داری، اور سماعت و اصلاح۔ نچلے حصے میں ایک مختصر سوالی معیار دیا گیا ہے: کیا فیصلہ درست معیار اور قابلِ وضاحت طریقے سے ہوا؟</desc>
+  <rect width="1600" height="900" fill="#f5f4ef"/>
+  <rect x="48" y="42" width="1504" height="816" rx="28" fill="#fffefa" stroke="#d4d0c6" stroke-width="3"/>
+  <text x="800" y="118" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="58" font-weight="700" fill="#20343b" direction="rtl" unicode-bidi="plaintext">عدل کا معیار</text>
+  <text x="800" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#53656b">Justice is tested by evidence, impartiality and fair process</text>
+  <rect x="575" y="215" width="450" height="122" rx="24" fill="#203f49"/>
+  <text x="800" y="292" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="62" font-weight="700" fill="#ffffff" direction="rtl" unicode-bidi="plaintext">عدل</text>
+  <path d="M800 338 V388 M280 388 H1320 M280 388 V420 M800 388 V420 M1320 388 V420" fill="none" stroke="#8b9997" stroke-width="5" stroke-linecap="round"/>
+  <rect x="100" y="420" width="360" height="268" rx="22" fill="#e7efeb" stroke="#9cb8ab" stroke-width="3"/>
+  <rect x="620" y="420" width="360" height="268" rx="22" fill="#f4eddd" stroke="#c8b17e" stroke-width="3"/>
+  <rect x="1140" y="420" width="360" height="268" rx="22" fill="#e9edf5" stroke="#aab7d0" stroke-width="3"/>
+  <circle cx="280" cy="472" r="25" fill="#35685c"/>
+  <circle cx="800" cy="472" r="25" fill="#8b6b33"/>
+  <circle cx="1320" cy="472" r="25" fill="#4b608d"/>
+  <text x="280" y="481" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">1</text>
+  <text x="800" y="481" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">2</text>
+  <text x="1320" y="481" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">3</text>
+  <text x="280" y="542" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="38" font-weight="700" fill="#24473e" direction="rtl" unicode-bidi="plaintext">حق اور دلیل</text>
+  <text x="280" y="583" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="23" fill="#2d463e" direction="rtl" unicode-bidi="plaintext">ثبوت کیا ہے؟</text>
+  <text x="280" y="621" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="23" fill="#2d463e" direction="rtl" unicode-bidi="plaintext">کس کا حق متاثر ہے؟</text>
+  <text x="280" y="660" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#496157">Evidence before judgment</text>
+  <text x="800" y="542" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="38" font-weight="700" fill="#6e5427" direction="rtl" unicode-bidi="plaintext">غیر جانب داری</text>
+  <text x="800" y="583" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="23" fill="#514329" direction="rtl" unicode-bidi="plaintext">کیا معیار سب پر لاگو ہے؟</text>
+  <text x="800" y="621" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="23" fill="#514329" direction="rtl" unicode-bidi="plaintext">کیا تعلق یا دشمنی اثر انداز ہے؟</text>
+  <text x="800" y="660" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#665536">No favour or prejudice</text>
+  <text x="1320" y="542" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="38" font-weight="700" fill="#3c4f78" direction="rtl" unicode-bidi="plaintext">سماعت اور اصلاح</text>
+  <text x="1320" y="583" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="23" fill="#35425f" direction="rtl" unicode-bidi="plaintext">کیا بات سننے کا موقع ملا؟</text>
+  <text x="1320" y="621" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="23" fill="#35425f" direction="rtl" unicode-bidi="plaintext">غلطی ہو تو اصلاح کیسے ہوگی؟</text>
+  <text x="1320" y="660" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#566582">Fair process and remedy</text>
+  <rect x="160" y="735" width="1280" height="86" rx="18" fill="#203f49"/>
+  <text x="800" y="790" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="31" font-weight="700" fill="#ffffff" direction="rtl" unicode-bidi="plaintext">کیا فیصلہ درست معیار اور قابلِ وضاحت طریقے سے ہوا؟</text>
+</svg>

@@ -11,7 +11,7 @@
 |---:|---|---|---|---|
 | 01 | What Is Leadership? | Prior handoff reports a prepared local package; not found in current master-branch read-back | Not yet integrated | Not yet integrated |
 | 02 | Leadership as Amanah | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-02-LEADERSHIP-AS-AMANAH.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) |
-| 03 | Justice and Fairness | Outline only | — | — |
+| 03 | Justice and Fairness | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-03-JUSTICE-AND-FAIRNESS.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) |
 | 04 | Shura and Consultation | Outline only | — | — |
 | 05 | Accountability and Public Trust | Outline only | — | — |
 | 06 | The Prophetic Model of Leadership | Outline only | — | — |
@@ -47,4 +47,29 @@ Two outline leads remain unresolved and are not taught as established reports: �
 - Chapter 01: not included in current repository draft count until its previously reported package is integrated and read back.
 - Approved manuscripts: 0.
 - Source-register entries marked VERIFIED: 0.
+- DOCX/PDF and website/CMS integration: not performed.
+
+
+## Chapter 03 deliverables
+
+- Learner manuscript: CHAPTER-03-JUSTICE-AND-FAIRNESS.md
+- Instructor answer key: answer-keys/CHAPTER-03-ANSWER-KEY.md
+- Preliminary source register: source-registers/CHAPTER-03-SOURCE-REGISTER.md
+- Visuals: visuals/CHAPTER-03-JUSTICE-PRINCIPLES-POSTER.svg and visuals/CHAPTER-03-JUSTICE-AUDIT-WORKSHEET.svg
+- Package README: CHAPTER-03-README.md
+- Pending-work checklist: pending-work/CHAPTER-03-PENDING-WORK.md
+
+## Chapter 03 scope controls
+
+Chapter 03 develops justice as a governance and personal ethical principle. It preserves the distinction between justice and ihsan, between equal treatment and fair treatment, and between hearing a complaint and establishing a claim through evidence. It treats Qur'an 57:25, 4:135, 5:8, 16:90 and 49:9 as contextual source leads. It discusses the just ruler reports, oppression warnings and the specific narration on gifts among children.
+
+The letter attributed to Umar ibn al-Khattab to Abu Musa al-Ash'ari is recorded as a historical source lead, not quoted until the text and its transmission are collated. The outline's “dawn prayer” phrase remains unresolved and is not treated as a Hadith. Sahih Muslim 1827 is recorded separately as a traceable report on just decision-makers; it is not conflated with the unresolved phrase.
+
+## Chapter 03 production state
+
+- Learner manuscript: initial Urdu-first working draft committed.
+- Instructor key: initial draft committed.
+- Preliminary source register: committed; all entries UNVERIFIED.
+- Original SVG working visuals: 2.
+- Approved manuscripts: 0.
 - DOCX/PDF and website/CMS integration: not performed.

@@ -3798,3 +3798,20 @@ Initial Urdu-first working package committed on 24 December 2026. Package files 
 **Current gate state:** All Qur'an/Hadith and classical-source entries remain UNVERIFIED. Printed Mushaf, translation, tafsir, Hadith edition, numbering, wording and grading checks remain open. Qualified Islamic governance/Hadith/tafsir review, educational review, Urdu/Arabic proofreading, safeguarding review, SVG browser/mobile/print/accessibility checks and publication review remain open. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed. Approved manuscripts: 0.
 
 **Repository reconciliation:** The previous handoff reports that Chapter 01 was prepared, but no Chapter 01 manuscript package was found in the current master-branch read-back. It is not included in E06's repository draft count until its files are integrated and verified.
+
+
+---
+
+## E06 — Chapter 03: Justice and Fairness
+
+Initial Urdu-first working package committed on 25 December 2026.
+
+- Learner manuscript: CHAPTER-03-JUSTICE-AND-FAIRNESS.md
+- Separate instructor answer key: answer-keys/CHAPTER-03-ANSWER-KEY.md
+- Preliminary source register: source-registers/CHAPTER-03-SOURCE-REGISTER.md
+- Original SVG working assets: JUSTICE-PRINCIPLES-POSTER and JUSTICE-AUDIT-WORKSHEET
+- Chapter README and chapter-specific pending-work checklist
+
+**Scope and source cautions:** The manuscript develops justice through Qur'an 57:25, 4:135, 5:8, 16:90 and 49:9, plus Hadith locator leads for the just ruler, just decision-makers, oppression and a specific child-gift case. All sources remain UNVERIFIED pending printed-source collation. No Arabic or translated religious quotation is reproduced. The letter attributed to Umar ibn al-Khattab to Abu Musa al-Ash'ari is a historical source lead only; no direct quote is included. The outline phrase “dawn prayer's imagery of the just ruler's gathering” remains unresolved and is not presented as a Hadith. Sahih Muslim 1827 is a separate, traceable locator and is not conflated with that phrase. The child-gift report is not treated as a complete ruling on inheritance, maintenance or all family financial questions.
+
+**Current gate state:** Qur'an/Hadith printed-source collation, tafsir/Hadith/history of Islamic judiciary specialist review, relevant Hanafi fiqh review of family applications, educational review, Urdu/Arabic proofreading, safeguarding review, SVG browser/mobile/print/accessibility checks and publication review remain OPEN. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed. Approved manuscripts: 0.
