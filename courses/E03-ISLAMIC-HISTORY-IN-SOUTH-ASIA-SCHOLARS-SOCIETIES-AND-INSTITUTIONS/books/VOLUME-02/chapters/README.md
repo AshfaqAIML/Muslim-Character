@@ -3,7 +3,7 @@
 
 **Course:** E03 — Islamic History in South Asia: Scholars, Societies and Institutions  
 **Volume:** II (proposed allocation; D-03 remains open)  
-**Status:** 4/10 initial chapter packages committed; 0 approved manuscripts.
+**Status:** 5/10 initial chapter packages committed; 0 approved manuscripts.
 
 ## Chapter 05 — Muslim Educational and Intellectual Institutions
 
@@ -53,6 +53,19 @@
 - [Renewal pattern card](visuals/CHAPTER-08-RENEWAL-PATTERN-CARD.svg)
 
 **Status:** Initial detailed Urdu-first editorial package committed. Historical, Hanafi, Hadith, Sufi and translation-history specialist review, primary-source collation, Urdu proofreading, educational/accessibility review and publication approval remain open. No DOCX/PDF production or LMS integration is claimed.
+
+
+## Chapter 09 — The Colonial Period and Changing Institutions
+
+- [Learner manuscript](CHAPTER-09-THE-COLONIAL-PERIOD-AND-CHANGING-INSTITUTIONS.md)
+- [Instructor answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) — all 30 entries UNVERIFIED
+- [Production README](CHAPTER-09-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-09-PENDING-WORK.md)
+- [Colonial transformation map](visuals/CHAPTER-09-COLONIAL-TRANSFORMATION-MAP.svg)
+- [Institutional change matrix](visuals/CHAPTER-09-INSTITUTIONAL-CHANGE-MATRIX.svg)
+
+**Status:** Initial detailed Urdu-first editorial package committed. All 30 source-register entries remain UNVERIFIED. Historical and colonial legal-history specialist review, exact source collation, Urdu proofreading, educational/accessibility review and publication approval remain open. No DOCX/PDF production or LMS integration is claimed.
 
 ## Remaining chapters
 
