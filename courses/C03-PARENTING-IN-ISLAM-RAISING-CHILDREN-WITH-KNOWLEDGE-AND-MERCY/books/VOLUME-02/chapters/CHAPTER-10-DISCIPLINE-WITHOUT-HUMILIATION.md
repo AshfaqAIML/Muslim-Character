@@ -397,6 +397,18 @@
 
 اپنے گھر کے کسی ایک عام تربیتی مسئلے کو منتخب کریں، مگر بچے کی شناخت، ذاتی راز یا حساس واقعہ ظاہر نہ کریں۔ اس مسئلے کے لیے ایک واضح یاددہانی، ایک متعلقہ اور محفوظ نتیجہ، اور والدین کے لیے ایک reset قدم لکھیں۔ پھر سوچیں کہ اگر والدین سے غلطی ہو تو تعلق کی مرمت کیسے ہوگی۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Discipline Ladder Poster](visuals/CHAPTER-10-DISCIPLINE-LADDER-POSTER.svg)
+
+*بصری معاونت: Discipline Ladder Poster۔*
+
+![Diagram: Nonviolent Alternatives Cards](visuals/CHAPTER-10-NONVIOLENT-ALTERNATIVES-CARDS.svg)
+
+*بصری معاونت: Nonviolent Alternatives Cards۔*
+
 ## ماخذی حیثیت اور انسانی جائزے
 
 قرآنی research leads: آل عمران 3:134 (غصہ ضبط کرنا اور معاف کرنا)، الشوریٰ 42:37 (غصے کے وقت معاف کرنے کا وصف)، التحریم 66:6 (اپنے آپ اور اہلِ خانہ کی ذمہ داری)، الإسراء 17:23–24 (والدین کے ساتھ حسنِ سلوک)۔ منتخب مطبوعہ Mushaf، Kanz-ul-Iman/منظور شدہ ترجمہ، تفسیر، سیاق اور claim-fit کی تحقیق باقی ہے؛ کوئی عربی متن یہاں نقل نہیں کیا گیا۔

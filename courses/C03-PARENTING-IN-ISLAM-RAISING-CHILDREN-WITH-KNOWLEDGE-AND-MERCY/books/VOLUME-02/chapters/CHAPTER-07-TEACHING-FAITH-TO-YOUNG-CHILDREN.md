@@ -300,6 +300,18 @@ C03 outline میں YE-02 — *The Beautiful Stories of the Prophets* سے ربط
 
 کسی ایسے سوال کا انتخاب کریں جو بچہ اکثر پوچھ سکتا ہے، مثلاً “اللہ تعالیٰ نے ہمیں کیوں بنایا؟” یا “ہم نماز کیوں پڑھتے ہیں؟” پہلے ایک سادہ جواب لکھیں۔ پھر دیکھیں کہ اس جواب میں کوئی غیرمحقق عقیدتی دعویٰ، اپنی طرف سے گھڑی ہوئی تفصیل یا غیرضروری خوف تو شامل نہیں۔ جہاں ماہر کی ضرورت ہو وہاں سوال کو نوٹ کر لیں۔ اپنی ذاتی یا خاندانی حساس معلومات ظاہر کرنا ضروری نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Faith Teaching Sequence Card](visuals/CHAPTER-07-FAITH-TEACHING-SEQUENCE-CARD.svg)
+
+*بصری معاونت: Faith Teaching Sequence Card۔*
+
+![Diagram: Question Notebook Guide](visuals/CHAPTER-07-QUESTION-NOTEBOOK-GUIDE.svg)
+
+*بصری معاونت: Question Notebook Guide۔*
+
 ## ماخذی حیثیت اور انسانی جائزے
 
 قرآنی research leads: لقمان 31:13–19، الانبیاء 21:107، البقرہ 2:25، الکہف 18:107 اور البروج 85:14۔ ان کے عربی متن، منتخب مطبوعہ مصحف، Kanz-ul-Iman/منظور شدہ اردو ترجمے، تفسیر، سیاق اور زیرِ تعلیم دعوے کی مطابقت کی جانچ باقی ہے۔
