@@ -180,3 +180,13 @@
 ---
 
 **ادارتی، فقہی اور قانونی حیثیت:** یہ ابتدائی تعلیمی مسودہ ہے۔ تمام دینی و تاریخی اندراجات UNVERIFIED ہیں؛ قانونی حوالوں کو موجودہ سرکاری متن سے دوبارہ جانچنا ہوگا۔ اشاعت سے پہلے اہلِ سنت حنفی/بریلوی مفتی یا مفتیہ، سیرت/حدیث و تاریخ کے ماہر، ہندوستانی workplace-law ماہر، تعلیمی و safeguarding ماہر، اردو/عربی پروف ریڈر، مدیر اور accessibility reviewer کی جانچ ضروری ہے۔ یہ ذاتی فتویٰ، قانونی مشورہ یا ادارہ جاتی safeguarding procedure نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Career Family Seasons Planner](visuals/CHAPTER-10-CAREER-FAMILY-SEASONS-PLANNER.svg)
+
+*بصری معاونت: Career Family Seasons Planner۔*
+
+![Diagram: Work Conditions Card](visuals/CHAPTER-10-WORK-CONDITIONS-CARD.svg)
+
+*بصری معاونت: Work Conditions Card۔*

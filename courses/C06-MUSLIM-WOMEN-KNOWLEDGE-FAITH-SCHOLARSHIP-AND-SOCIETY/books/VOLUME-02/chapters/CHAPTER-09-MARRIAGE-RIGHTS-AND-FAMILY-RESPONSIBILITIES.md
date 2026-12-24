@@ -182,3 +182,13 @@
 ---
 
 **ادارتی اور علمی حیثیت:** یہ ابتدائی تعلیمی مسودہ ہے۔ تمام حوالہ جاتی اندراجات UNVERIFIED ہیں۔ اشاعت سے پہلے اہلِ سنت حنفی/بریلوی مفتی یا مفتیہ، متعلقہ حدیث و تفسیر کے ماہر، تعلیمی و حفاظتی ماہر، اردو پروف ریڈر، مدیر اور accessibility reviewer کی جانچ ضروری ہے۔ یہ ذاتی فتویٰ، قانونی مشورہ یا ادارہ جاتی safeguarding procedure نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Cultural Correction Guide](visuals/CHAPTER-09-CULTURAL-CORRECTION-GUIDE.svg)
+
+*بصری معاونت: Cultural Correction Guide۔*
+
+![Diagram: Womens Rights Summary Card](visuals/CHAPTER-09-WOMENS-RIGHTS-SUMMARY-CARD.svg)
+
+*بصری معاونت: Womens Rights Summary Card۔*

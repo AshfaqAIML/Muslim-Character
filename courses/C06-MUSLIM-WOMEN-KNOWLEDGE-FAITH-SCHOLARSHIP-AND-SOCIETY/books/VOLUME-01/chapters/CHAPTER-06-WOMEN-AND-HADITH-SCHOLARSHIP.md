@@ -160,3 +160,13 @@
 ## حوالہ جاتی اور ادارتی نوٹ
 
 یہ مسودہ ابتدائی ہے۔ کوئی حدیثی نمبر، عربی متن، اردو ترجمہ، صفحہ نمبر یا جرح و تعدیل کا قول مطبوعہ نسخے سے مکمل collation کے بغیر حتمی حوالہ نہیں۔ تمام entries الگ source register میں UNVERIFIED ہوں گی، سوائے اشاعتی metadata کے جس کی شناخت ڈیجیٹل ناشر/کتابیاتی ریکارڈ سے ہوئی ہو؛ metadata سے مذہبی یا تاریخی دعویٰ خود بخود VERIFIED نہیں ہوتا۔ اہلِ سنت حنفی/اہلِ سنت و جماعت کے مستند عالم، ماہرِ حدیث، مخطوطات/اسلامی تاریخ کے محقق، اردو و عربی پروف ریڈر، تعلیمی، safeguarding، accessibility اور editorial reviewers کی جانچ باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Hadith Transmission Chain](visuals/CHAPTER-06-HADITH-TRANSMISSION-CHAIN.svg)
+
+*بصری معاونت: Hadith Transmission Chain۔*
+
+![Diagram: Ijazah Certificate Research Guide](visuals/CHAPTER-06-IJAZAH-CERTIFICATE-RESEARCH-GUIDE.svg)
+
+*بصری معاونت: Ijazah Certificate Research Guide۔*
