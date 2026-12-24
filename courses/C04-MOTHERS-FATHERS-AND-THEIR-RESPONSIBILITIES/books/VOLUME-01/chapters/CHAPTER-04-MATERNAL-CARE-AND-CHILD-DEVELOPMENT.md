@@ -245,6 +245,18 @@ WHO کی 2025 کی Kangaroo Mother Care رہنمائی قبل از وقت یا �
 
 کسی فرضی خاندان کے لیے ایسا معاونتی منصوبہ بنائیں جس میں ماں کے آرام، طبی follow-up، بچے کی نگہداشت، رضاعت یا متبادل خوراک کے متعلق مستند رہنمائی، اور خاندان کے دوسرے افراد کی ذمہ داریاں واضح ہوں۔ کسی حقیقی خاتون کی ذاتی طبی یا خاندانی معلومات جمع کرنا ضروری نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Maternal Journey Map](visuals/CHAPTER-04-MATERNAL-JOURNEY-MAP.svg)
+
+*بصری معاونت: Maternal Journey Map۔*
+
+![Diagram: Postnatal Support Plan Template](visuals/CHAPTER-04-POSTNATAL-SUPPORT-PLAN-TEMPLATE.svg)
+
+*بصری معاونت: Postnatal Support Plan Template۔*
+
 ## حوالہ جاتی نوٹ
 
 - قرآن 31:14 اور 46:15 — حمل کی مشقت اور والدین کے بارے میں تحقیقی مقامات؛ منتخب مصحف، ترجمہ و تفسیر سے collation باقی ہے۔

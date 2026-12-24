@@ -229,6 +229,18 @@ C03 Chapter 11 اس مہارت کو عمر کے مطابق تفصیل سے پڑ�
 
 کسی فرضی یا ذاتی طور پر محفوظ صورتِ حال میں ایک ایسا رویہ لکھیں جسے باپ اگلے دو ہفتوں میں بہتر بنا سکتا ہے: سننا، انفرادی وقت، بچے کی دلچسپی میں شرکت، bedtime routine یا غصے کے بعد اصلاح۔ کسی حقیقی خاندانی تنازع یا صدمے کی تفصیل دینا ضروری نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Bedtime Ritual Card](visuals/CHAPTER-05-BEDTIME-RITUAL-CARD.svg)
+
+*بصری معاونت: Bedtime Ritual Card۔*
+
+![Diagram: Father Presence Ladder](visuals/CHAPTER-05-FATHER-PRESENCE-LADDER.svg)
+
+*بصری معاونت: Father Presence Ladder۔*
+
 ## حوالہ جاتی نوٹ
 
 - صحیح بخاری 5997 — حضرت حسن بن علی رضی اللہ عنہما کو بوسہ دینے اور بچوں پر رحم کے بارے میں روایت؛ آن لائن locator، منتخب مطبوعہ نسخے کی collation باقی۔

@@ -191,6 +191,18 @@ C03 — *Parenting in Islam: Raising Children With Knowledge and Mercy* — بچ
 
 اپنے تجربے یا کسی فرضی مثال کی مدد سے ایک ایسا رویہ لکھیں جس سے والدین بچے کی عزت اور اپنی ذمہ داری کو بہتر طور پر ادا کر سکتے ہیں۔ ذاتی خاندانی واقعات، تنازعات یا حساس معلومات بتانا ضروری نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Amanah Responsibility Map](visuals/CHAPTER-01-AMANAH-RESPONSIBILITY-MAP.svg)
+
+*بصری معاونت: Amanah Responsibility Map۔*
+
+![Diagram: Parental Commitment Template](visuals/CHAPTER-01-PARENTAL-COMMITMENT-TEMPLATE.svg)
+
+*بصری معاونت: Parental Commitment Template۔*
+
 ## حوالہ جاتی نوٹ
 
 - قرآنی حوالہ جات 2:233، 17:23–24، 31:14، 46:15، 25:74 اور 4:36 کو صرف تحقیق کے لیے درج کیا گیا ہے۔ ان سے کوئی لفظی اقتباس یا فقہی نتیجہ اس ابتدائی مسودے میں اخذ نہیں کیا گیا۔

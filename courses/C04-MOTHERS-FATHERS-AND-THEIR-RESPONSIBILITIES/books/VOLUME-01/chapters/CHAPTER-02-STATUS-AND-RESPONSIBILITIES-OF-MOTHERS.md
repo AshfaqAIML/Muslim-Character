@@ -197,6 +197,18 @@ C04 کے اس باب کا زاویہ ماں کی حیثیت، ذمہ داری، 
 
 کسی حقیقی یا فرضی خاندان کے لیے ایک ایسی عملی مدد منتخب کریں جو ماں کی اپنی خواہش کے مطابق ہو اور اس کے بوجھ کو کم کرے۔ ذاتی خاندانی تنازع، حمل، ولادت، بیماری، بانجھ پن یا کسی حساس تجربے کی تفصیل ظاہر کرنا ضروری نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Mother Support Checklist](visuals/CHAPTER-02-MOTHER-SUPPORT-CHECKLIST.svg)
+
+*بصری معاونت: Mother Support Checklist۔*
+
+![Diagram: Mothers Honour Card](visuals/CHAPTER-02-MOTHERS-HONOUR-CARD.svg)
+
+*بصری معاونت: Mothers Honour Card۔*
+
 ## حوالہ جاتی و نظرثانی نوٹ
 
 - صحیح بخاری 5971 اور صحیح مسلم 2548a–b: حسنِ صحبت میں ماں کے تین مرتبہ ذکر کی روایت کے آن لائن locator؛ منتخب مطبوعہ نسخے، اردو ترجمے اور سیاق کی collation باقی ہے۔

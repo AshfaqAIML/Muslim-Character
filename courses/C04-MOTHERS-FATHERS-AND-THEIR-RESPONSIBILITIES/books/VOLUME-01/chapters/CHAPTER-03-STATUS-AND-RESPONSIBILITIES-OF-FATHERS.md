@@ -242,6 +242,18 @@ UNDP اور Sambodhi کی اکتوبر 2026 کی شہری نگہداشت سے م
 
 کسی فرضی یا حقیقی خاندانی صورتِ حال میں ایک ایسا قدم لکھیں جس سے باپ بچے کی زندگی میں زیادہ بامعنی اور محفوظ طور پر شریک ہو سکے۔ ذاتی خاندانی تنازع، والدین کی علیحدگی، تشدد یا کسی حساس واقعے کی تفصیل بتانا ضروری نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Father Duties Triangle](visuals/CHAPTER-03-FATHER-DUTIES-TRIANGLE.svg)
+
+*بصری معاونت: Father Duties Triangle۔*
+
+![Diagram: Father Engagement Calendar](visuals/CHAPTER-03-FATHER-ENGAGEMENT-CALENDAR.svg)
+
+*بصری معاونت: Father Engagement Calendar۔*
+
 ## حوالہ جاتی و نظرثانی نوٹ
 
 - صحیح بخاری 7138 اور صحیح مسلم 1829a: ہر ذمہ دار نگہبان کی جواب دہی سے متعلق روایت کے آن لائن locators؛ منتخب مطبوعہ نسخہ، عربی متن، ترجمہ، طرق اور شرح کی collation باقی ہے۔
