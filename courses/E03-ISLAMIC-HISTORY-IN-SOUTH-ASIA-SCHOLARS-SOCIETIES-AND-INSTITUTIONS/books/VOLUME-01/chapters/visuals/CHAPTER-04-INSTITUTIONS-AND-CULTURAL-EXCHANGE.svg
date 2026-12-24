@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="850" viewBox="0 0 1300 850" role="img" aria-labelledby="title desc">
+<title id="title">مغلیہ ادارے اور ثقافتی تبادلہ — Institutions and cultural exchange</title>
+<desc id="desc">Conceptual diagram linking the emperor, mansabdars, jagir revenue, zamindars, provincial administration, military, Persian chancery, regional languages, workshops, architecture and religious communities. The relationships varied across regions and reigns.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#536174"/></marker></defs>
+<rect width="1300" height="850" fill="#f8f6f0"/>
+<text x="650" y="58" text-anchor="middle" font-size="34" font-family="sans-serif" fill="#17243a">مغلیہ ادارے اور ثقافتی روابط</text>
+<text x="650" y="96" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#536174">Conceptual model — not a uniform administrative chart</text>
+<g font-family="sans-serif" text-anchor="middle">
+<rect x="500" y="130" width="300" height="90" rx="18" fill="#e5eaf2" stroke="#425d7a" stroke-width="3"/>
+<text x="650" y="169" font-size="25" fill="#17243a">بادشاہ / مرکزی دربار</text><text x="650" y="198" font-size="16" fill="#34445b">منصب، فرمان، سرپرستی، فوجی فیصلے</text>
+<rect x="70" y="300" width="250" height="110" rx="16" fill="#e1ebf2" stroke="#426b8a" stroke-width="3"/>
+<text x="195" y="342" font-size="23" fill="#17243a">منصب دار</text><text x="195" y="373" font-size="17" fill="#34445b">ذات و سوار؛ خدمت</text>
+<rect x="370" y="300" width="250" height="110" rx="16" fill="#f1e5d8" stroke="#8b623e" stroke-width="3"/>
+<text x="495" y="342" font-size="23" fill="#17243a">جاگیر</text><text x="495" y="373" font-size="17" fill="#34445b">محصولی حق؛ نجی ملکیت نہیں</text>
+<rect x="680" y="300" width="250" height="110" rx="16" fill="#e7eee5" stroke="#567b63" stroke-width="3"/>
+<text x="805" y="342" font-size="23" fill="#17243a">زمیندار و مقامی قوتیں</text><text x="805" y="373" font-size="17" fill="#34445b">مقامی حقوق و محصول</text>
+<rect x="980" y="300" width="250" height="110" rx="16" fill="#eee5f2" stroke="#80628f" stroke-width="3"/>
+<text x="1105" y="342" font-size="23" fill="#17243a">صوبائی انتظام</text><text x="1105" y="373" font-size="17" fill="#34445b">گورنر، دیوان، قاضی</text>
+<rect x="70" y="535" width="250" height="110" rx="16" fill="#f3e3df" stroke="#a15b50" stroke-width="3"/>
+<text x="195" y="577" font-size="23" fill="#17243a">فوج و رسد</text><text x="195" y="608" font-size="17" fill="#34445b">سپاہ، توپ خانہ، قلعے</text>
+<rect x="370" y="535" width="250" height="110" rx="16" fill="#e7eee5" stroke="#567b63" stroke-width="3"/>
+<text x="495" y="577" font-size="23" fill="#17243a">فارسی دفتر</text><text x="495" y="608" font-size="17" fill="#34445b">فرمان، ریکارڈ، تاریخ</text>
+<rect x="680" y="535" width="250" height="110" rx="16" fill="#f2e8d8" stroke="#9a7446" stroke-width="3"/>
+<text x="805" y="577" font-size="23" fill="#17243a">کارگاہیں و فنون</text><text x="805" y="608" font-size="17" fill="#34445b">مصوری، کتابت، تعمیر</text>
+<rect x="980" y="535" width="250" height="110" rx="16" fill="#e4edf0" stroke="#477787" stroke-width="3"/>
+<text x="1105" y="577" font-size="23" fill="#17243a">مذہبی و لسانی گروہ</text><text x="1105" y="608" font-size="17" fill="#34445b">تعاون، سرپرستی، اختلاف</text>
+</g>
+<g stroke="#536174" stroke-width="3" fill="none" marker-end="url(#arrow)">
+<path d="M540 220 L195 292"/><path d="M600 220 L495 292"/><path d="M700 220 L805 292"/><path d="M760 220 L1105 292"/>
+<path d="M195 410 L195 525"/><path d="M495 410 L495 525"/><path d="M805 410 L805 525"/><path d="M1105 410 L1105 525"/>
+<path d="M320 590 L360 590"/><path d="M620 590 L670 590"/><path d="M930 590 L970 590"/>
+</g>
+<text x="650" y="710" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#536174">ریاست کو مقامی واسطہ داروں، پیداوار، محصول، فوج اور سرپرستی کے باہمی روابط سے سمجھیں۔</text>
+<text x="650" y="748" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#536174">مختلف ادوار اور صوبوں میں ان اداروں کے اختیارات اور اثرات بدلتے رہے۔</text>
+<text x="650" y="790" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#536174">E03 · Chapter 04 · Educational conceptual diagram</text>
+</svg>
