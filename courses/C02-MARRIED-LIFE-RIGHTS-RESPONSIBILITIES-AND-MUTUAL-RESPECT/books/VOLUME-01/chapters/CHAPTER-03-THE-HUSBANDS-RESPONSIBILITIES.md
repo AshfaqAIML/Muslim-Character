@@ -206,6 +206,18 @@
 8. رسول اللہ ﷺ کے گھریلو خدمت کے اسوہ سے کیا اخلاقی سبق اخذ کیا جا سکتا ہے، اور اس سے کون سا فقہی نتیجہ بغیر تحقیق اخذ نہیں کرنا چاہیے؟
 9. شوہر کی ذمہ داریوں کے چارٹر میں تین قابلِ عمل وعدے کیسے منتخب کیے جائیں؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Husband Responsibility Charter](visuals/CHAPTER-03-HUSBAND-RESPONSIBILITY-CHARTER.svg)
+
+*بصری معاونت: Husband Responsibility Charter۔*
+
+![Diagram: Qiwamah Responsibility Explainer](visuals/CHAPTER-03-QIWAMAH-RESPONSIBILITY-EXPLAINER.svg)
+
+*بصری معاونت: Qiwamah Responsibility Explainer۔*
+
 ## ماخذ اور علمی احتیاط
 
 درج ذیل حوالہ جات ابتدائی تحقیقی leads ہیں، publication-verified citations نہیں:

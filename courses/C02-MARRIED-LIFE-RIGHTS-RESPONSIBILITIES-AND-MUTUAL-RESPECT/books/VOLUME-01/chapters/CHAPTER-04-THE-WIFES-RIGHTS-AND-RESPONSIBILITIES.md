@@ -153,6 +153,18 @@
 9. C06 سے خواتین کی علمی میراث کے مطالعے کو کیسے مربوط کیا جا سکتا ہے؟
 10. بیوی کے حقوق کے چارٹر میں کون سے چھ بنیادی شعبے شامل ہوں گے؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Honour Roll Of Muslim Women](visuals/CHAPTER-04-HONOUR-ROLL-OF-MUSLIM-WOMEN.svg)
+
+*بصری معاونت: Honour Roll Of Muslim Women۔*
+
+![Diagram: Wifes Rights Card](visuals/CHAPTER-04-WIFES-RIGHTS-CARD.svg)
+
+*بصری معاونت: Wifes Rights Card۔*
+
 ## ماخذ اور علمی احتیاط
 
 یہ فہرست ابتدائی تحقیقی leads ہے، publication-verified حوالہ جاتی فہرست نہیں:

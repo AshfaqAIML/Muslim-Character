@@ -190,6 +190,18 @@
 5. سورۃ الروم 30:21 میں سکون، مودّت اور رحمت کے ذکر کو اس باب کے موضوع سے کیسے جوڑا گیا ہے؟
 6. “کلکم راعٍ” والی حدیث سے ذمہ داری اور جواب دہی کے بارے میں کیا سبق ملتا ہے، اور اس سے کون سے غیر ثابت نتائج اخذ نہیں کرنے چاہئیں؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Marriage Maintenance Calendar](visuals/CHAPTER-01-MARRIAGE-MAINTENANCE-CALENDAR.svg)
+
+*بصری معاونت: Marriage Maintenance Calendar۔*
+
+![Diagram: Trust Ledger Card](visuals/CHAPTER-01-TRUST-LEDGER-CARD.svg)
+
+*بصری معاونت: Trust Ledger Card۔*
+
 ## ماخذ اور علمی احتیاط
 
 اس باب کے لیے درج ذیل مراجع ابتدائی تحقیقی شناخت کے طور پر درج ہیں:

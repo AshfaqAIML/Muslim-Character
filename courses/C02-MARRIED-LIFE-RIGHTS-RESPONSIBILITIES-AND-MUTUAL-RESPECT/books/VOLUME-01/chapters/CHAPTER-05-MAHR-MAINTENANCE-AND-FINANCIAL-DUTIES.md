@@ -122,6 +122,18 @@
 4. ذاتی، مشترکہ اور ہنگامی فنڈ کے مقاصد الگ رکھنے سے کیا فائدہ ہے؟
 5. زکوٰۃ کے حساب میں اہلِ علم سے رجوع کیوں ضروری ہے؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Household Finance Map](visuals/CHAPTER-05-HOUSEHOLD-FINANCE-MAP.svg)
+
+*بصری معاونت: Household Finance Map۔*
+
+![Diagram: Monthly Budget Worksheet](visuals/CHAPTER-05-MONTHLY-BUDGET-WORKSHEET.svg)
+
+*بصری معاونت: Monthly Budget Worksheet۔*
+
 ## حوالہ جاتی احتیاط
 
 اس مسودے میں آیات یا احادیث کے الفاظ بطور مستند اقتباس نقل نہیں کیے گئے۔ قرآنی مقامات، حدیثی ابواب اور حنفی فقہی کتب کو صرف ابتدائی تحقیق کے لیے ماخذ رجسٹر میں درج کیا جائے گا۔ تمام حوالہ جات **UNVERIFIED** ہیں، جب تک منتخب مطبوعہ نسخے، عبارت، سیاق، ترجمہ اور اہلِ علم کی جانچ مکمل نہ ہو۔ یہ باب نہ فتویٰ ہے نہ قانونی مشورہ۔

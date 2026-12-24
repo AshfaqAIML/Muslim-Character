@@ -197,6 +197,18 @@
 6. جامع ترمذی 3895 کے اخلاقی سبق کو گھر کے روزمرہ رویّوں میں کیسے دیکھا جا سکتا ہے؟
 7. کسی فرضی صورت میں حق طلبی اور اضافی خدمت کے درمیان فرق واضح کریں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Mutual Rights Table](visuals/CHAPTER-02-MUTUAL-RIGHTS-TABLE.svg)
+
+*بصری معاونت: Mutual Rights Table۔*
+
+![Diagram: Service Pledge Card](visuals/CHAPTER-02-SERVICE-PLEDGE-CARD.svg)
+
+*بصری معاونت: Service Pledge Card۔*
+
 ## ماخذ اور علمی احتیاط
 
 اس باب کے لیے درج ذیل مراجع ابتدائی تحقیقی شناخت کے طور پر درج ہیں:
