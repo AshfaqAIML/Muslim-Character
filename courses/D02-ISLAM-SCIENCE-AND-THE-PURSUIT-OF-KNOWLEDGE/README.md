@@ -7,6 +7,7 @@ This D02 workspace contains the course architecture, volume specifications and c
 ## Documents
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
+- [Course-wide visual resource guide](VISUAL-RESOURCE-GUIDE.md) — two course-level SVGs not assigned to a single chapter
 - Volume specifications and chapter outlines:
 
 - [Volume I — Islamic Knowledge and the History of Science](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (11 chapter outlines)
