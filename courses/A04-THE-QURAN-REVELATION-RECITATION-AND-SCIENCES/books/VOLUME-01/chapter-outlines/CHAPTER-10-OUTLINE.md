@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 10
 - **Target Learner:** 10–18
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** First Draft — Learner manuscript, answer key and source register prepared; review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: FIRST DRAFT.** Chapter 10 now has a learner manuscript, separate teacher answer key and preliminary source register. Printed-source collation, specialist scholarly review, educational review, language review and publication approval remain pending. No part of this chapter is represented as scholar-approved.
 
 ## Chapter Purpose
 
@@ -77,13 +77,13 @@ The manuscript writer must verify editions and page numbers against printed sour
 - Translation-tafsir-tadabbur ladder diagram
 - Tadabbur worksheet template
 
-### Planning-stage visual preview
+### Visual resource preview and learner integration
 
 ![ترجمہ، تفسیر اور تدبر کے فرق اور ذمہ دارانہ تدبر کی مطالعاتی ورک شیٹ](visuals/CHAPTER-10-TRANSLATION-TAFSIR-TADABBUR.svg)
 
-*منصوبہ جاتی بصری خاکہ: ترجمہ، تفسیر اور تدبر کے الگ کردار اور تدبر کا محتاط مطالعہ طریقہ۔*
+*موجودہ بصری اثاثہ learner manuscript میں بھی شامل کیا گیا ہے؛ rendering اور accessibility QA ابھی باقی ہے۔*
 
-> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+> **نظرِ ثانی کی حیثیت:** یہی SVG learner manuscript میں relative Markdown image link کے ذریعے شامل ہے۔ اس کی اصل rendering، اردو RTL، متن کے overflow، print اور accessibility کی بصری جانچ ابھی مکمل نہیں؛ اسے approved visual نہ سمجھا جائے۔
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
@@ -95,14 +95,20 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
+## Chapter 10 package
+
+- [Learner manuscript](../chapters/CHAPTER-10-TRANSLATION-TAFSIR-AND-TADABBUR.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](../reviews/CHAPTER-10-SOURCE-REGISTER_v1.0.md)
+
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: First learner draft prepared
+- Source collation: Preliminary source register prepared; printed-source collation pending
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
