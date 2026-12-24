@@ -182,3 +182,13 @@
 - **India laws:** Muslim Personal Law (Shariat) Application Act, 1937, s.2; Dissolution of Muslim Marriages Act, 1939, ss.2,5; Muslim Women (Protection of Rights on Divorce) Act, 1986, ss.3–5; Muslim Women (Protection of Rights on Marriage) Act, 2019, ss.2–7; Family Courts Act, 1984, ss.7–8; Bharatiya Nagarik Suraksha Sanhita, 2023, s.144. Current amendments, central/UT adaptations, commencement notifications and procedure require lawyer review.
 - **Case law research:** *Shamim Ara v. State of U.P.* (Supreme Court, 2002) on talaq and reasonable cause/reconciliation; *Danial Latifi v. Union of India* (Supreme Court, 2001) on fair provision under the 1986 Act; *Mohd. Abdul Samad v. State of Telangana* (Supreme Court, 2024) on the former CrPC s.125 remedy. The current BNSS transition and subsequent cases must be verified before practical advice. Kerala/Telangana High Court khula decisions are jurisdiction-specific and must not be generalised as binding J&K law.
 - **All religious sources remain UNVERIFIED.** Complete exact-source collation, specialist Sunni Hanafi/Ahl-e-Sunnat review, current Jammu & Kashmir family-law review, legal, educational, safeguarding, Urdu/Arabic, editorial and accessibility reviews remain open. No scholarly or publication approval is implied.
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Dignity Rules Card](visuals/CHAPTER-12-DIGNITY-RULES-CARD.svg)
+
+*بصری معاونت: Dignity Rules Card۔*
+
+![Diagram: Divorce Process Map](visuals/CHAPTER-12-DIVORCE-PROCESS-MAP.svg)
+
+*بصری معاونت: Divorce Process Map۔*

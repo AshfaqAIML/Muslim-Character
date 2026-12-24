@@ -271,3 +271,13 @@ Co-parenting سے مراد علیحدہ رہنے والے والدین کا بچ
 - **Clinical guidance:** American Academy of Pediatrics, “Supporting Children, Adolescents, and Families Experiencing Separation and Divorce: Clinical Report,” *Pediatrics* (2026). Current report is a research lead for child-centred co-parenting, developmentally appropriate participation, routine and avoiding loyalty conflicts. Verify full issue details, recommendations, evidence and applicability to Indian contexts before adoption.
 - **Indian legal context:** *Yashita Sahu v. State of Rajasthan*, Supreme Court of India, Criminal Appeal No.127/2020, judgment 20 January 2020. The judgment discusses child welfare as paramount in custody matters and considers the facts of an international custody dispute. It is not a parenting-plan template or a guarantee of equal/shared custody.
 - **All religious sources remain UNVERIFIED.** Specialist Sunni Hanafi/Ahl-e-Sunnat, child safeguarding, current Indian/J&K legal, clinical/psychological, educational, Urdu/Arabic, editorial and accessibility reviews remain open. No scholarly, legal or publication approval is implied.
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Blended Family Guide](visuals/CHAPTER-13-BLENDED-FAMILY-GUIDE.svg)
+
+*بصری معاونت: Blended Family Guide۔*
+
+![Diagram: Recovery Path Diagram](visuals/CHAPTER-13-RECOVERY-PATH-DIAGRAM.svg)
+
+*بصری معاونت: Recovery Path Diagram۔*

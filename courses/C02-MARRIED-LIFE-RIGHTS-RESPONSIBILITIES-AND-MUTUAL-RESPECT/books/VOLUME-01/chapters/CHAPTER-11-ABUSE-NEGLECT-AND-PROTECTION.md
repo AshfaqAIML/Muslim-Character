@@ -209,3 +209,13 @@ One Stop Centre (OSC) تشدد سے متاثرہ خواتین کو ایک جگہ
 - **India law:** Protection of Women from Domestic Violence Act, 2005 (Act 43 of 2005), especially Sections 1–3, 4–10, 12 and 17–23. The current India Code text notes that the Jammu and Kashmir exclusion was removed with effect from 31 October 2019. This is a general legal summary; amendments, rules, local implementation and the facts of any case require current qualified legal review.
 - **Government support:** Ministry of Women and Child Development Women Helpline 181 and One Stop Centre pages; Srinagar District Administration helpline page; J&K e-Nyaya Sarathi OSC directory; National Commission for Women helpline 14490; NALSA women's assistance/legal aid page; J&K ERSS-112 public information.
 - **All religious source entries remain UNVERIFIED.** All legal resources must be periodically rechecked. Specialist Sunni Hanafi/Ahl-e-Sunnat, Hadith, tafsir, safeguarding, domestic-abuse, legal, clinical/psychological, educational, Urdu/Arabic, editorial and accessibility reviews remain open. No scholar, clinical or publication approval is implied.
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Abuse Signs Poster](visuals/CHAPTER-11-ABUSE-SIGNS-POSTER.svg)
+
+*بصری معاونت: Abuse Signs Poster۔*
+
+![Diagram: Help Network Card](visuals/CHAPTER-11-HELP-NETWORK-CARD.svg)
+
+*بصری معاونت: Help Network Card۔*
