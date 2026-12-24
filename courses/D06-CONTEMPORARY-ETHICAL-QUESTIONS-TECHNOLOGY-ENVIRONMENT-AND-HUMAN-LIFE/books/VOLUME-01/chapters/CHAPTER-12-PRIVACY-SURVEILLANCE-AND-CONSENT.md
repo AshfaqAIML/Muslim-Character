@@ -268,3 +268,13 @@ State surveillance and commercial data collection raise different questions. A s
 Meaningful consent must be informed, specific, freely given, understandable and realistically reversible where applicable. A click does not legitimise unlawful, excessive or insecure processing; nor is consent the only possible legal basis in every situation. India's DPDP Act and Rules have phased commencement dates: as of 22 December 2026, the major substantive provisions are scheduled for 13 May 2027, while a limited second phase began on 13 November 2026. The legal position must be rechecked before publication.
 
 The practical activity asks learners to audit a service's consent choices without submitting private information, passwords, OTPs, screenshots or personal account details.
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Consent Audit Sheet](visuals/CHAPTER-12-CONSENT-AUDIT-SHEET.svg)
+
+*بصری معاونت: Consent Audit Sheet۔*
+
+![Diagram: Surveillance Boundaries Framework](visuals/CHAPTER-12-SURVEILLANCE-BOUNDARIES-FRAMEWORK.svg)
+
+*بصری معاونت: Surveillance Boundaries Framework۔*

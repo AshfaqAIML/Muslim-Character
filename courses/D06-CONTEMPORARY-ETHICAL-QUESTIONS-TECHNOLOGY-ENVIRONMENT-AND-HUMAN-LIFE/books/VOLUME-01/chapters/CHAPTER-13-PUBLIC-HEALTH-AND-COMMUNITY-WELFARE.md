@@ -352,3 +352,13 @@ The plague narration in Sahih al-Bukhari 5728 and Sahih Muslim 2218 provides a P
 Vaccines must be assessed product by product and context by context. Clinical evidence, likely benefit, known risks, adverse-event reporting, individual health circumstances and public-health guidance are relevant. An adverse event following immunization (AEFI) does not, by itself, prove that a vaccine caused the event. The International Islamic Fiqh Academy's COVID-19 vaccine and pandemic positions are specific collective rulings from that period; they should not be presented as an automatic ruling on every vaccine or as a Barelvi Hanafi fatwa.
 
 The chapter also discusses temporary mosque precautions during serious outbreaks, context-sensitive use of masks and ventilation, community health literacy, voluntary safe blood donation, NOTTO organ-donation information, and how to check health claims before sharing them. Learners complete one supervised community-health initiative without collecting patients' private data or giving medical advice.
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Community Service Ideas](visuals/CHAPTER-13-COMMUNITY-SERVICE-IDEAS.svg)
+
+*بصری معاونت: Community Service Ideas۔*
+
+![Diagram: Public Health Ethics Card](visuals/CHAPTER-13-PUBLIC-HEALTH-ETHICS-CARD.svg)
+
+*بصری معاونت: Public Health Ethics Card۔*

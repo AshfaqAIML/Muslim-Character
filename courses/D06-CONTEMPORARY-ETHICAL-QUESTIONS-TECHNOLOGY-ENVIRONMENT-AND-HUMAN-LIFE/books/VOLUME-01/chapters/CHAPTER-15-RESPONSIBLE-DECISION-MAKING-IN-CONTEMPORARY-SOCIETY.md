@@ -357,3 +357,13 @@
 ## اختیاری ذاتی غوروفکر
 
 خاموشی سے سوچیں: میری روزمرہ زندگی کا کون سا ایک فیصلہ ایسا ہے جس میں مجھے ماخذ بہتر جانچنا، کسی دوسرے کا حق زیادہ واضح طور پر دیکھنا یا اہلِ تخصص سے رجوع کرنا چاہیے؟ اسے جماعت میں بیان کرنا لازم نہیں اور اس پر کسی کی دینداری کا نمبر نہیں دیا جائے گا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Four Step Ethical Decision Framework](visuals/CHAPTER-15-FOUR-STEP-ETHICAL-DECISION-FRAMEWORK.svg)
+
+*بصری معاونت: Four Step Ethical Decision Framework۔*
+
+![Diagram: Great Indian Bustard Case Worksheet](visuals/CHAPTER-15-GREAT-INDIAN-BUSTARD-CASE-WORKSHEET.svg)
+
+*بصری معاونت: Great Indian Bustard Case Worksheet۔*

@@ -363,3 +363,13 @@ Ijtihad is qualified juristic reasoning; ifta is the act of giving a fatwa. A mu
 A fatwa is scholarly religious guidance, not revelation, a court decree or automatically a state law. In India, the Supreme Court's 2014 decision in *Vishwa Lochan Madan v. Union of India* held that a fatwa has no force of law and cannot be coercively enforced; issuing or seeking religious guidance is not itself illegal. The religious significance of consulting qualified scholarship is distinct from civil enforceability.
 
 The worked example traces IIFA Resolution 240 (2/25) on COVID-19 through submitted research papers, earlier medical-fiqh symposia, expert/member discussion and the Council's 2023 session. This documents one institutional process; it is not presented as universal ijma, Indian legislation, or a Barelvi Hanafi fatwa.
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Good Questions Guide](visuals/CHAPTER-14-GOOD-QUESTIONS-GUIDE.svg)
+
+*بصری معاونت: Good Questions Guide۔*
+
+![Diagram: Ijtihad Process](visuals/CHAPTER-14-IJTIHAD-PROCESS.svg)
+
+*بصری معاونت: Ijtihad Process۔*
