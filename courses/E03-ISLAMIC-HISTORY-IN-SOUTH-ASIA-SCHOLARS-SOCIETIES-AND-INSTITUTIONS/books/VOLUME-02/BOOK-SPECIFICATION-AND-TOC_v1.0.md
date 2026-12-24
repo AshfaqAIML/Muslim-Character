@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Proposed volume specification — architecture with chapter manuscripts in development.** Working packages are now available for multiple chapters, including expanded Chapter 11 and Chapter 12 manuscripts. The volume as a whole remains unapproved; no item on this page implies qualified scholarly approval or publication release.
 
 ## Book Identity
 
@@ -46,6 +46,13 @@ Identify major periods in South Asian Muslim history; explain scholarly and inst
 10. [Historical Memory, Identity and Contemporary Debates.](chapter-outlines/CHAPTER-14-OUTLINE.md)
 
 Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 and must not be renumbered or retitled without a curriculum-owner decision.
+
+## Current working-manuscript status
+
+- Chapter 11: expanded Urdu-first standalone book, twelve lessons, source review pending.
+- Chapter 12: expanded Urdu-first standalone book, twelve lessons, source review pending.
+- Other chapter package status is recorded in the [Volume II chapter index](chapters/README.md).
+- The proposed volume boundary remains subject to curriculum-owner decision D-03.
 
 ## Source and Reference Requirements
 
