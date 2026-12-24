@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Volume architecture proposal — not approved (D-03 remains open).** Chapter 08 has an initial Urdu-first working package; Chapters 09–12 remain outline-only. No manuscript in this volume has scholarly approval, and no volume publication is authorised. Any religious quotations require independent verification during manuscript development.
 
 ## Book Identity
 
@@ -33,6 +33,8 @@ The volume's teaching boundaries are set by the course architecture's parts and 
 Identify significant Muslim intellectual contributions; explain major institutions; distinguish documented achievements from exaggerated claims; understand how scholars and institutions interacted across regions.
 
 ## Proposed Table of Contents
+
+[Volume II chapters index and current production state](chapters/README.md). Chapter 08 has an initial working package; Chapters 09–12 remain outline-only.
 
 1. [Optics and Physics.](chapter-outlines/CHAPTER-08-OUTLINE.md)
 2. [Chemistry and Material Sciences.](chapter-outlines/CHAPTER-09-OUTLINE.md)
