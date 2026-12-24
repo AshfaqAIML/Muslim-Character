@@ -21,20 +21,20 @@
     <circle cx="700" cy="326" r="34" fill="#2d615e"/><text x="700" y="334" fill="#ffffff">2</text>
     <circle cx="1140" cy="326" r="34" fill="#2d615e"/><text x="1140" y="334" fill="#ffffff">3</text>
   </g>
-  <g font-family="Noto Naskh Arabic, serif" fill="#24464a" text-anchor="middle" direction="rtl">
-    <text x="260" y="420" font-size="34" font-weight="700">دعویٰ پہچانیں</text>
+  <g font-family="Noto Naskh Arabic, serif" fill="#24464a" text-anchor="start" direction="rtl">
+    <text x="260" y="420" text-anchor="middle" font-size="34" font-weight="700">دعویٰ پہچانیں</text>
     <text x="400" y="493" font-size="24">کیا یہ غلط بیانی ہے؟</text>
     <text x="400" y="539" font-size="24">جائز تنقید ہے؟</text>
     <text x="400" y="585" font-size="24">یا نفرت انگیز اشتعال؟</text>
     <text x="400" y="684" font-size="20" fill="#5b706e">اصل الفاظ اور موضوع واضح کریں۔</text>
 
-    <text x="700" y="420" font-size="34" font-weight="700">سیاق اور ثبوت دیکھیں</text>
+    <text x="700" y="420" text-anchor="middle" font-size="34" font-weight="700">سیاق اور ثبوت دیکھیں</text>
     <text x="840" y="493" font-size="24">اصل ماخذ اور تاریخ</text>
     <text x="840" y="539" font-size="24">مکمل متن اور تعریف</text>
     <text x="840" y="585" font-size="24">دلیل اور اس کی حد</text>
     <text x="840" y="684" font-size="20" fill="#5b706e">جو درست ہے اسے تسلیم کریں۔</text>
 
-    <text x="1140" y="420" font-size="34" font-weight="700">جواب دیں یا رک جائیں</text>
+    <text x="1140" y="420" text-anchor="middle" font-size="34" font-weight="700">جواب دیں یا رک جائیں</text>
     <text x="1280" y="493" font-size="24">مختصر اور باوقار جواب</text>
     <text x="1280" y="539" font-size="24">ماہر سے رجوع</text>
     <text x="1280" y="585" font-size="24">ضرورت پر محفوظ انخلا</text>
