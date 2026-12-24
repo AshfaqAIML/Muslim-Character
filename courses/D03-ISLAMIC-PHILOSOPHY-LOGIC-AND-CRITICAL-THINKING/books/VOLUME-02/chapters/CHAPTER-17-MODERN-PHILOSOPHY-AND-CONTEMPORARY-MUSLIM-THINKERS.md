@@ -507,3 +507,13 @@
 **حیثیت:** ابتدائی اردو اوّل ورکنگ ڈرافٹ؛ غیر منظور شدہ۔  
 **کھلے مراحل:** اصل اور ترجمہ شدہ متون کے منتخب ایڈیشن کی تعیین، فلسفیانہ و فکری تاریخ کی specialist review، معاصر مسلم مفکرین کے موقف کی اصل متون سے جانچ، اردو/انگریزی اصطلاحی proofreading، تعلیمی و اداراتی جائزہ، safeguarding، accessibility/RTL اور اشاعتی منظوری۔  
 **دائرۂ کار:** D03 کا آخری باب؛ یہ باب کورس کے پہلے ابواب میں سیکھی گئی منطق، علمیات، فلسفہ اور ماخذی تحقیق کو مسلسل مطالعے میں استعمال کرنے کی دعوت دیتا ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Five Work Reading Plan](visuals/CHAPTER-17-FIVE-WORK-READING-PLAN.svg)
+
+*بصری معاونت: Five Work Reading Plan۔*
+
+![Diagram: Modern Philosophy Map](visuals/CHAPTER-17-MODERN-PHILOSOPHY-MAP.svg)
+
+*بصری معاونت: Modern Philosophy Map۔*
