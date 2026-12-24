@@ -12,9 +12,9 @@
 | کام | تعداد | حیثیت |
 |---|---:|---|
 | منصوبہ بند ابواب | 13 | مقررہ TOC کے مطابق |
-| تفصیلی learner manuscripts | 7 / 13 | باب 01 تا 07 کے پہلے مسودے موجود |
-| الگ teacher answer keys | 7 / 13 | باب 01 تا 07 کی الگ کلیدیں موجود |
-| باب وار source registers | 7 / 13 | باب 01 تا 07 کے ابتدائی رجسٹر موجود |
+| تفصیلی learner manuscripts | 8 / 13 | باب 01 تا 08 کے پہلے مسودے موجود |
+| الگ teacher answer keys | 8 / 13 | باب 01 تا 08 کی الگ کلیدیں موجود |
+| باب وار source registers | 8 / 13 | باب 01 تا 08 کے ابتدائی رجسٹر موجود |
 | منتخب مطبوعہ مصحف سے تطبیق | 0 / 13 | ایڈیشن لاک باقی |
 | کنز الایمان کی طباعتی تطبیق | 0 / 13 | مخصوص ایڈیشن درج ہونا باقی |
 | تخصصی علمی جائزہ | 0 / 13 | نامزد reviewer اور تحریری فیصلہ درکار |
@@ -76,13 +76,20 @@
 - [Source register](books/VOLUME-01/reviews/CHAPTER-07-SOURCE-REGISTER_v1.0.md)
 - [Planning-stage visual](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-07-PRESERVATION-AND-COMPILATION.svg)
 
+### باب 08 — قراءات کا تعارف: روایت، اصول اور معروف قراء
+
+- [Learner manuscript](books/VOLUME-01/chapters/CHAPTER-08-INTRODUCTION-TO-QIRAAT.md)
+- [Separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Source register](books/VOLUME-01/reviews/CHAPTER-08-SOURCE-REGISTER_v1.0.md)
+- [Planning-stage visual](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-08-QIRAAT-MAP-AUTHENTICITY.svg)
+
 ## اگلا باب
 
-**باب 08 — Introduction to Qira'at / قراءات کا تعارف**
+**باب 09 — Tajwid and Correct Recitation / تجوید اور درست تلاوت**
 
-مقررہ outline: [CHAPTER-08-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-08-OUTLINE.md)
+مقررہ outline: [CHAPTER-09-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-09-OUTLINE.md)
 
-باب 08 میں قراءات کے تعارف، روایت و طریق، قبولیت کے اصول اور رسمِ مصحف سے تعلق کو الگ موضوع کے طور پر پڑھایا جائے۔
+باب 09 میں مخارج، صفات، مد، غنہ، ادغام، اظہار، وقف اور درست ادائیگی کے بنیادی قواعد کو تدریجی انداز میں پڑھایا جائے۔
 
 ## کھلے کام
 
@@ -98,6 +105,7 @@
 - [ ] باب 05 میں آیات کی گنتی، سورتوں کی ترتیب کے اقوال، حنفی بسم اللہ موقف، حروفِ مقطعات اور مصحف کی وقف/تقسیم علامات کو منتخب مطبوعہ مصادر اور اہلِ تخصص سے verify کریں۔
 - [ ] باب 06 میں موضوعاتی حوالہ جات، آیات کے مکمل سیاق، نمائندہ موضوعات اور موضوعاتی مطالعے/تفسیر کے فرق کو منتخب تفاسیر اور اہلِ تخصص سے verify کریں۔
 - [ ] باب 07 کے بخاری 4986، 4987، 4997 اور 4998؛ آخری عرضہ؛ جمعِ صدیقی و عثمانی عمل؛ ابتدائی مخطوطات؛ ریڈیوکاربن کی حدود؛ صنعا 1 اور عثمانی رسم کی جدید تحقیق کو منتخب مطبوعہ مصادر اور اہلِ تخصص سے verify کریں۔
+- [ ] باب 08 میں قراءاتِ سبع و عشرہ، تمام ائمہ و راویوں کی نسبت، احرف و قراءات کے فرق، ابن الجزری کے اصول، سند و تواتر کی بحث، شاذ قراءت اور حفص/ورش/قالون/دُوری کے علاقائی تعارف کو منتخب مطبوعہ قرائی متون اور ماہرِ قراءات سے verify کریں۔
 
 ## حیثیت کے قواعد
 
@@ -108,4 +116,4 @@
 - **EDUCATIONAL REVIEW:** عمر، فہم، سرگرمیوں اور تدریسی نتائج کی جانچ مکمل ہوئی ہے۔
 - **APPROVED FOR PUBLICATION:** تمام مقررہ اشاعتی gates مکمل اور منظوری ریکارڈ کی گئی ہے۔
 
-ابھی ابواب 01–07 صرف **FIRST DRAFT** ہیں؛ باقی تمام gates کھلے ہیں۔
+ابھی ابواب 01–08 صرف **FIRST DRAFT** ہیں؛ باقی تمام gates کھلے ہیں۔
