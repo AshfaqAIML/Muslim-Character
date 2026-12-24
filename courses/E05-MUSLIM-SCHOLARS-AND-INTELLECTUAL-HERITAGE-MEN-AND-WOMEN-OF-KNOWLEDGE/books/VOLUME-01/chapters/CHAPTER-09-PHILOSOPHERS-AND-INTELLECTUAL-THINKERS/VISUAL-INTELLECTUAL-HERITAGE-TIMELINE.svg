@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">اسلامی فکری ورثہ: شخصیات اور علمی مراکز</title>
+<desc id="desc">ایک زمانی نقشہ جس میں الکندی، الفارابی، ابن سینا، الغزالی، ابن رشد، البیرونی، ابن خلدون اور مراغہ و سمرقند کے رصدگاہی مراکز کو ان کے ادوار کے ساتھ دکھایا گیا ہے۔</desc>
+<rect x="0" y="0" width="1200" height="900" fill="#f8fafc"/>
+<text x="600" y="58" font-size="34" font-family="Noto Naskh Arabic, serif" text-anchor="middle" fill="#172554">اسلامی فکری ورثہ</text>
+<text x="600" y="92" font-size="18" font-family="Arial, sans-serif" text-anchor="middle" fill="#475569">Intellectual traditions, people and research centres</text>
+<line x1="105" y1="160" x2="105" y2="790" stroke="#64748b" stroke-width="5"/>
+<g font-family="Arial, Noto Naskh Arabic, sans-serif">
+<circle cx="105" cy="190" r="13" fill="#1d4ed8"/>
+<rect x="145" y="135" width="950" height="110" rx="18" fill="#e0e7ff" stroke="#64748b"/>
+<text x="175" y="175" font-size="23" font-weight="700" fill="#1e3a8a">9th century · Translation and early falsafa</text>
+<text x="175" y="213" font-size="22" fill="#1e293b">الکندی · بغداد کے علمی حلقے · فلسفہ، ریاضی، بصریات</text>
+<circle cx="105" cy="315" r="13" fill="#1d4ed8"/>
+<rect x="145" y="260" width="950" height="110" rx="18" fill="#dbeafe" stroke="#64748b"/>
+<text x="175" y="300" font-size="23" font-weight="700" fill="#1e3a8a">10th century · Logic, politics and systematic philosophy</text>
+<text x="175" y="338" font-size="22" fill="#1e293b">الفارابی · البیرونی · منطق، سیاست، فلکیات اور تقابلی مطالعہ</text>
+<circle cx="105" cy="440" r="13" fill="#1d4ed8"/>
+<rect x="145" y="385" width="950" height="110" rx="18" fill="#e0f2fe" stroke="#64748b"/>
+<text x="175" y="425" font-size="23" font-weight="700" fill="#075985">11th century · Avicennian system and critical debate</text>
+<text x="175" y="463" font-size="22" fill="#1e293b">ابن سینا · الغزالی · وجود، طب، منطق اور فلسفیانہ تنقید</text>
+<circle cx="105" cy="565" r="13" fill="#1d4ed8"/>
+<rect x="145" y="510" width="950" height="110" rx="18" fill="#dcfce7" stroke="#64748b"/>
+<text x="175" y="550" font-size="23" font-weight="700" fill="#166534">12th–13th centuries · Andalusian debate and Maragha</text>
+<text x="175" y="588" font-size="22" fill="#1e293b">ابن رشد · نصیرالدین طوسی · مراغہ کی رصدگاہ اور ریاضیاتی فلکیات</text>
+<circle cx="105" cy="690" r="13" fill="#1d4ed8"/>
+<rect x="145" y="635" width="950" height="110" rx="18" fill="#fef3c7" stroke="#64748b"/>
+<text x="175" y="675" font-size="23" font-weight="700" fill="#92400e">14th–15th centuries · Social theory and Samarkand</text>
+<text x="175" y="713" font-size="22" fill="#1e293b">ابن خلدون · الغ بیگ · علم العمران، رصد، حساب اور زیجِ سلطانی</text>
+</g>
+<text x="600" y="820" font-size="18" text-anchor="middle" font-family="Arial, sans-serif" fill="#475569">Illustrative overview · dates are approximate and traditions overlap</text>
+</svg>

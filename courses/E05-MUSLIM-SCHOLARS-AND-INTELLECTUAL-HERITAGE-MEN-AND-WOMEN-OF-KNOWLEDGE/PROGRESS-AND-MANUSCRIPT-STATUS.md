@@ -2,16 +2,16 @@
 
 **Course:** Muslim Scholars and Intellectual Heritage: Men and Women of Knowledge  
 **As of:** 25 December 2026  
-**Status:** Eight working chapter packages generated; no chapter approved.
+**Status:** Nine working chapter packages generated; no chapter approved.
 
 ## Chapter frontier
 
 | Volume | Course chapters | Working packages | Approved manuscripts |
 |---|---:|---:|---:|
-| I — Classical Sunni Scholars and Schools | 1–10 | 8 / 10 | 0 |
+| I — Classical Sunni Scholars and Schools | 1–10 | 9 / 10 | 0 |
 | II — Women Scholars and Islamic Educational Heritage | 11–13 | 0 / 3 | 0 |
 | III — South Asian Scholars, Spiritual Traditions and Modern Scholarship | 14–19 | 0 / 6 | 0 |
-| **Total** | **1–19** | **8 / 19** | **0 / 19** |
+| **Total** | **1–19** | **9 / 19** | **0 / 19** |
 
 ## Generated packages
 
@@ -62,10 +62,16 @@
 - Pending-work checklist; two original non-depictive SVGs embedded as relative links in the expanded reading edition.
 - Historical cautions: al-Shafi'i's *Risala* is presented as a central early systematic text while the single-founder narrative is qualified; Hanafi juristic and mutakallimun usul methods are treated as broad tendencies with overlap; comparative works, school references, fatwas, court judgments and state codes are distinguished; the *Mecelle* is described as a bounded Hanafi-based codification rather than the whole of Islamic law; minority fiqh includes both proponents and critics.
 
+### Chapter 09 — Philosophers and Intellectual Thinkers
+- 12 Urdu-first lessons; 43,115-character expanded reading edition; book plan; instructor guide and separate answer key.
+- Preliminary source register: 30 entries; all UNVERIFIED.
+- Pending-work checklist; two original SVGs linked from the expanded reading edition.
+- Historical cautions: philosophy, kalam, fiqh and tasawwuf are not collapsed into one category; al-Ghazali's critique is not presented as the end of philosophy or science; Ibn Rushd is not anachronistically described as a modern secular thinker; al-Biruni's comparative inquiry and Ibn Khaldun's science of civilization are treated with historical limits; observatory work is presented as collaborative and multi-generational.
+
 ## Open gates
 
 All selected editions/page references, hadith matn/isnad/grading review, kalam/aqida/usul/fiqh specialist review, early Islamic history specialist review, manuscript/textual-history checks, South Asian scholarly-history review, educational pilot, Urdu proofreading, safeguarding review, SVG visual QA, DOCX/PDF production, LMS/CMS integration and publication approval remain open. These are first working drafts only.
 
 ## Continuation rule
 
-Before producing Chapter 09, re-read the live course architecture, Volume I book specification, Chapter 09 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.
+Before producing Chapter 10, re-read the live course architecture, Volume I book specification, Chapter 09 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.

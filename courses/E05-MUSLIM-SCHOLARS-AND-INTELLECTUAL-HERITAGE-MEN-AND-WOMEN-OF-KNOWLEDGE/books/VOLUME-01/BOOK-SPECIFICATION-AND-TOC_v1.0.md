@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Eight working chapter packages generated (Chapters 01–08); review and publication gates remain open.** Nothing on this page or in the manuscripts has been reviewed or approved by qualified scholars.
+**Status: Nine working chapter packages generated (Chapters 01–09); review and publication gates remain open.** Nothing on this page or in the manuscripts has been reviewed or approved by qualified scholars.
 
 ## Book Identity
 
@@ -45,9 +45,10 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 
 ## Manuscript production status
 
-- Chapters 01–08: working packages generated (12 lessons and supporting files per chapter).
+- Chapters 01–09: working packages generated (12 lessons and supporting files per chapter).
 - Chapter 08 adds a 46k-character Urdu-first reading edition, instructor guide, 30-entry preliminary source register and two SVG assets linked from the reading edition.
-- Chapters 09–10: outlines only; manuscripts not generated.
+- Chapter 09 adds a 43,115-character Urdu-first reading edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVG assets linked from the reading edition.
+- Chapter 10: outline only; manuscript not generated.
 - No generated package is approved or publication-ready. See [E05 progress](../../PROGRESS-AND-MANUSCRIPT-STATUS.md).
 
 ## Source and Reference Requirements

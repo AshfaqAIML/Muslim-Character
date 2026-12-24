@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13–25
 - **Prerequisites:** A06, E01 and E02
 - **Primary discipline:** Islamic intellectual history and biographies
-- **Course status:** First working manuscript packages generated for Chapters 01–08; scholarly, educational, language and publication reviews remain pending
+- **Course status:** First working manuscript packages generated for Chapters 01–09; scholarly, educational, language and publication reviews remain pending
 
 ## Course Description
 
@@ -81,7 +81,8 @@ Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.
 
 - Chapters 01–07: working packages generated (12 lessons and supporting files per chapter).
 - Chapter 08 — Islamic Jurists and Legal Methodology: working package generated (12 lessons, 46k-character reading edition, instructor guide, 30-entry preliminary source register, pending-work checklist and two SVGs embedded in the reading edition).
-- Chapters 09–19: planning outlines only; not generated.
+- Chapter 09 — Philosophers and Intellectual Thinkers: working package generated (12 Urdu-first lessons, 43,115-character expanded edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVGs linked in the reading edition).
+- Chapters 10–19: planning outlines only; not generated.
 - No chapter is approved or publication-ready. See [PROGRESS-AND-MANUSCRIPT-STATUS.md](PROGRESS-AND-MANUSCRIPT-STATUS.md).
 
 ## Review Requirements Before Any Manuscript
