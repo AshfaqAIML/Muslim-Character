@@ -278,6 +278,18 @@
 
 ---
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Aisha Scholar Profile](visuals/CHAPTER-04-AISHA-SCHOLAR-PROFILE.svg)
+
+*بصری معاونت: Aisha Scholar Profile۔*
+
+![Diagram: Women Companions Gallery](visuals/CHAPTER-04-WOMEN-COMPANIONS-GALLERY.svg)
+
+*بصری معاونت: Women Companions Gallery۔*
+
 ## حوالہ جاتی احتیاط اور علمی حیثیت
 
 حضرت خدیجہ رضی اللہ عنہا کے اولین ایمان اور حمایت کا تعارف ابن ہشام کی *السيرة النبوية* کے متعلقہ مقام سے ہے؛ اسے سیرت کی روایت کے طور پر ہی منسوب کیا جائے گا۔ صحیح بخاری 3818 اور 3820 ان کے فضائل اور رسول اللہ ﷺ کی طرف سے ان کی قدر دانی کے روایتی مراجع ہیں۔

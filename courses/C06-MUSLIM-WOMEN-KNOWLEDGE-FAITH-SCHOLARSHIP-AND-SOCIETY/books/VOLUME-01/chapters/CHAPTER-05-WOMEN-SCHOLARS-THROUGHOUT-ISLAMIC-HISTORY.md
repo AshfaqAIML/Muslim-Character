@@ -279,6 +279,18 @@ Asma Sayeed کی تحقیق خاص طور پر اس بات پر زور دیتی 
 
 ---
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Research Starter Bibliography](visuals/CHAPTER-05-RESEARCH-STARTER-BIBLIOGRAPHY.svg)
+
+*بصری معاونت: Research Starter Bibliography۔*
+
+![Diagram: Women Scholars Timeline](visuals/CHAPTER-05-WOMEN-SCHOLARS-TIMELINE.svg)
+
+*بصری معاونت: Women Scholars Timeline۔*
+
 ## حوالہ جاتی احتیاط اور علمی حیثیت
 
 اس مسودے میں زینب بنت الکمال کے لیے امام ذہبی کے *معجم الشيوخ الكبير*، ابن حجر کے *الدرر الكامنة* اور مملوک دور کی خواتین کی حدیثی روایت پر جدید تحقیق کو بنیاد بنایا گیا ہے۔ ان کے متعلق اجازتوں اور طلبہ کے ریکارڈ کو منتخب مطبوعہ نسخے سے دوبارہ ملانا ہوگا۔

@@ -317,6 +317,18 @@
 
 ---
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Learning Right Timeline](visuals/CHAPTER-03-LEARNING-RIGHT-TIMELINE.svg)
+
+*بصری معاونت: Learning Right Timeline۔*
+
+![Diagram: Study Options Resource List](visuals/CHAPTER-03-STUDY-OPTIONS-RESOURCE-LIST.svg)
+
+*بصری معاونت: Study Options Resource List۔*
+
 ## حوالہ جاتی احتیاط اور علمی حیثیت
 
 صحیح بخاری 101 اور 130 کے آن لائن مقامات شناخت کیے گئے ہیں؛ صحیح مسلم 313a اور متعلقہ طرق بھی تحقیق کے لیے درج ہیں۔ منتخب مطبوعہ نسخوں، عربی متن، سند، کتاب و باب، اردو ترجمہ اور شروح سے مکمل collation ابھی باقی ہے۔ صحیح بخاری کے کتاب العلم میں حضرت عائشہ رضی اللہ عنہا کے قول کو حدیثِ نبوی کے بجائے ان کے قول کے طور پر الگ شناخت کیا جائے گا۔

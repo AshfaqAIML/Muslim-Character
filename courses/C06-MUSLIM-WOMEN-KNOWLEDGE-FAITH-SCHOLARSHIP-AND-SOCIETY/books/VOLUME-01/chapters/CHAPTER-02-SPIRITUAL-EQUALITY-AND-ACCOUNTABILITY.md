@@ -313,6 +313,18 @@
 
 ---
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Equality Texts Card](visuals/CHAPTER-02-EQUALITY-TEXTS-CARD.svg)
+
+*بصری معاونت: Equality Texts Card۔*
+
+![Diagram: Hard Questions Notebook](visuals/CHAPTER-02-HARD-QUESTIONS-NOTEBOOK.svg)
+
+*بصری معاونت: Hard Questions Notebook۔*
+
 ## حوالہ جاتی احتیاط اور علمی حیثیت
 
 اس ابتدائی مسودے میں آیات کے مکمل عربی متن یا کنزالایمان کے لفظ بہ لفظ ترجمے کو حتمی طور پر نقل نہیں کیا گیا۔ قرآنی حوالہ جات کو منتخب مطبوعہ مصحف، کنزالایمان کے مقررہ نسخے، خزائن العرفان اور متعلقہ معتبر تفاسیر سے ملانا باقی ہے۔

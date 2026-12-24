@@ -280,6 +280,18 @@
 
 ---
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Context Reading Guide](visuals/CHAPTER-01-CONTEXT-READING-GUIDE.svg)
+
+*بصری معاونت: Context Reading Guide۔*
+
+![Diagram: Quranic Texts Reference Set](visuals/CHAPTER-01-QURANIC-TEXTS-REFERENCE-SET.svg)
+
+*بصری معاونت: Quranic Texts Reference Set۔*
+
 ## حوالہ جاتی احتیاط اور علمی حیثیت
 
 اس ابتدائی مسودے میں قرآنی آیات کے مکمل عربی متن یا کنزالایمان کے لفظ بہ لفظ ترجمے کو حتمی طور پر نقل نہیں کیا گیا۔ حوالہ جات تحقیقی مقامات ہیں، جنہیں منتخب مطبوعہ مصحف، امام احمد رضا خان کے کنزالایمان کے مقررہ نسخے، خزائن العرفان، متعلقہ معتبر تفاسیر اور اہلِ سنت حنفی/اہلِ سنت و جماعت کے اہلِ علم سے ملایا جانا باقی ہے۔
