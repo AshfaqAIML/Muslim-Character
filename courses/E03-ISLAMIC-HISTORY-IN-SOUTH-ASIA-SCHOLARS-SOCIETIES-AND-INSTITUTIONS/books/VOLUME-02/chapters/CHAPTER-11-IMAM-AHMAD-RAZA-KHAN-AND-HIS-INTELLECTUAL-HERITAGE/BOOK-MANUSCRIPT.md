@@ -3,6 +3,8 @@
 
 **E03 — Chapter 11 | Urdu-first academic learning book | Ages 14–25**
 
+> **Expanded reading edition:** The continuous Urdu-first extended text is maintained in [EXPANDED-URDU-FIRST-READING-EDITION.md](EXPANDED-URDU-FIRST-READING-EDITION.md). The twelve expanded lesson files provide standalone lesson-level readings.
+
 > **علمی و تحقیقی نوٹ:** یہ کتاب تاریخی و علمی مطالعہ ہے، فتویٰ یا مناظرہ نامہ نہیں۔ امام احمد رضا خان کے اپنے اقوال، بعد کے پیروکاروں کی روایت، ادارہ جاتی یادداشت اور جدید علمی تحقیق کو الگ الگ درجوں میں سمجھا جائے گا۔ جہاں اصل مطبوعہ ماخذ یا صفحہ دستیاب نہیں، وہاں دعویٰ غیر مصدقہ رہے گا۔ کسی فرد یا جماعت کے ایمان کا فیصلہ اس کتاب کا مقصد نہیں۔
 
 ## کتاب کا تعارف: ایک عالم کو اس کے زمانے میں سمجھنا
