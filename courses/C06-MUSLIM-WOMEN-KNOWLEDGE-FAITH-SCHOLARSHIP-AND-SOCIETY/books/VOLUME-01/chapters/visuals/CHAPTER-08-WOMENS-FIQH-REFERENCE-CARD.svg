@@ -9,31 +9,31 @@
 <text x="800" y="78" class="ink title" text-anchor="middle" direction="rtl">خواتین کے اہم فقہی مسائل</text>
 <text x="800" y="120" class="ink subtitle muted" text-anchor="middle">Women's Worship, Purification and Fiqh — Introductory Hanafi Reference</text>
 <rect x="95" y="175" width="680" height="330" rx="25" class="panel"/>
-<text x="720" y="230" class="ink head" text-anchor="end" direction="rtl">حیض، نماز اور روزہ</text>
-<text x="720" y="286" class="ink body" text-anchor="end" direction="rtl">• حیض میں فرض نماز ادا نہیں کی جاتی</text>
-<text x="720" y="333" class="ink body" text-anchor="end" direction="rtl">• ان نمازوں کی قضا نہیں</text>
-<text x="720" y="380" class="ink body" text-anchor="end" direction="rtl">• رمضان کے روزوں کی قضا لازم ہے</text>
-<text x="720" y="427" class="ink body" text-anchor="end" direction="rtl">• طہر ثابت ہونے کے بعد غسل</text>
-<text x="720" y="476" class="ink small muted" text-anchor="end" direction="rtl">پیچیدہ خون یا عادت کے مسائل مفتیہ سے پوچھیں</text>
+<text x="720" y="230" class="ink head" text-anchor="start" direction="rtl">حیض، نماز اور روزہ</text>
+<text x="720" y="286" class="ink body" text-anchor="start" direction="rtl">• حیض میں فرض نماز ادا نہیں کی جاتی</text>
+<text x="720" y="333" class="ink body" text-anchor="start" direction="rtl">• ان نمازوں کی قضا نہیں</text>
+<text x="720" y="380" class="ink body" text-anchor="start" direction="rtl">• رمضان کے روزوں کی قضا لازم ہے</text>
+<text x="720" y="427" class="ink body" text-anchor="start" direction="rtl">• طہر ثابت ہونے کے بعد غسل</text>
+<text x="720" y="476" class="ink small muted" text-anchor="start" direction="rtl">پیچیدہ خون یا عادت کے مسائل مفتیہ سے پوچھیں</text>
 <rect x="825" y="175" width="680" height="330" rx="25" class="panel"/>
-<text x="1450" y="230" class="ink head" text-anchor="end" direction="rtl">قرآن، ذکر اور دعا</text>
-<text x="1450" y="286" class="ink body" text-anchor="end" direction="rtl">• تلاوت اور مصحف چھونے کے احکام الگ ہیں</text>
-<text x="1450" y="333" class="ink body" text-anchor="end" direction="rtl">• ذکر، درود اور دعا کی گنجائش</text>
-<text x="1450" y="380" class="ink body" text-anchor="end" direction="rtl">• قرآن سننا، خود تلاوت کرنا نہیں</text>
-<text x="1450" y="427" class="ink body" text-anchor="end" direction="rtl">• ڈیجیٹل اسکرین/ترجمہ کے سوالات الگ پوچھیں</text>
-<text x="1450" y="476" class="ink small muted" text-anchor="end" direction="rtl">معلمہ اور خاص صورتوں کے الگ احکام ہو سکتے ہیں</text>
+<text x="1450" y="230" class="ink head" text-anchor="start" direction="rtl">قرآن، ذکر اور دعا</text>
+<text x="1450" y="286" class="ink body" text-anchor="start" direction="rtl">• تلاوت اور مصحف چھونے کے احکام الگ ہیں</text>
+<text x="1450" y="333" class="ink body" text-anchor="start" direction="rtl">• ذکر، درود اور دعا کی گنجائش</text>
+<text x="1450" y="380" class="ink body" text-anchor="start" direction="rtl">• قرآن سننا، خود تلاوت کرنا نہیں</text>
+<text x="1450" y="427" class="ink body" text-anchor="start" direction="rtl">• ڈیجیٹل اسکرین/ترجمہ کے سوالات الگ پوچھیں</text>
+<text x="1450" y="476" class="ink small muted" text-anchor="start" direction="rtl">معلمہ اور خاص صورتوں کے الگ احکام ہو سکتے ہیں</text>
 <rect x="95" y="545" width="680" height="310" rx="25" class="panel"/>
-<text x="720" y="600" class="ink head" text-anchor="end" direction="rtl">مسجد، جماعت اور تراویح</text>
-<text x="720" y="656" class="ink body" text-anchor="end" direction="rtl">• مسجد کی نماز اور دینی درس الگ سوال ہیں</text>
-<text x="720" y="703" class="ink body" text-anchor="end" direction="rtl">• حنفی رہنمائی میں گھر کی نماز افضل</text>
-<text x="720" y="750" class="ink body" text-anchor="end" direction="rtl">• تراویح ادا کریں؛ جماعتی صورت مفتی سے پوچھیں</text>
-<text x="720" y="800" class="ink small muted" text-anchor="end" direction="rtl">مقام، صف بندی اور انتظام کی تفصیل اہم ہے</text>
+<text x="720" y="600" class="ink head" text-anchor="start" direction="rtl">مسجد، جماعت اور تراویح</text>
+<text x="720" y="656" class="ink body" text-anchor="start" direction="rtl">• مسجد کی نماز اور دینی درس الگ سوال ہیں</text>
+<text x="720" y="703" class="ink body" text-anchor="start" direction="rtl">• حنفی رہنمائی میں گھر کی نماز افضل</text>
+<text x="720" y="750" class="ink body" text-anchor="start" direction="rtl">• تراویح ادا کریں؛ جماعتی صورت مفتی سے پوچھیں</text>
+<text x="720" y="800" class="ink small muted" text-anchor="start" direction="rtl">مقام، صف بندی اور انتظام کی تفصیل اہم ہے</text>
 <rect x="825" y="545" width="680" height="310" rx="25" class="panel"/>
-<text x="1450" y="600" class="ink head" text-anchor="end" direction="rtl">احرام اور حج</text>
-<text x="1450" y="656" class="ink body" text-anchor="end" direction="rtl">• حیض احرام کو خود بخود ختم نہیں کرتا</text>
-<text x="1450" y="703" class="ink body" text-anchor="end" direction="rtl">• دیگر مناسک ادا؛ طواف الگ مسئلہ</text>
-<text x="1450" y="750" class="ink body" text-anchor="end" direction="rtl">• طوافِ زیارت باقی ہو تو فوری مفتی سے رابطہ</text>
-<text x="1450" y="800" class="ink small muted" text-anchor="end" direction="rtl">طوافِ وداع اور طوافِ زیارت کو خلط نہ کریں</text>
+<text x="1450" y="600" class="ink head" text-anchor="start" direction="rtl">احرام اور حج</text>
+<text x="1450" y="656" class="ink body" text-anchor="start" direction="rtl">• حیض احرام کو خود بخود ختم نہیں کرتا</text>
+<text x="1450" y="703" class="ink body" text-anchor="start" direction="rtl">• دیگر مناسک ادا؛ طواف الگ مسئلہ</text>
+<text x="1450" y="750" class="ink body" text-anchor="start" direction="rtl">• طوافِ زیارت باقی ہو تو فوری مفتی سے رابطہ</text>
+<text x="1450" y="800" class="ink small muted" text-anchor="start" direction="rtl">طوافِ وداع اور طوافِ زیارت کو خلط نہ کریں</text>
 <rect x="95" y="895" width="1410" height="120" rx="22" class="rose"/>
 <text x="800" y="940" class="ink head" text-anchor="middle" direction="rtl">اہم تنبیہ</text>
 <text x="800" y="980" class="ink body" text-anchor="middle" direction="rtl">یہ ابتدائی تعلیمی خلاصہ ہے، ذاتی فتویٰ نہیں۔ حیض، استحاضہ، قضا یا حج کے پیچیدہ مسئلے میں مستند حنفی مفتیہ/مفتی سے رجوع کریں۔</text>
