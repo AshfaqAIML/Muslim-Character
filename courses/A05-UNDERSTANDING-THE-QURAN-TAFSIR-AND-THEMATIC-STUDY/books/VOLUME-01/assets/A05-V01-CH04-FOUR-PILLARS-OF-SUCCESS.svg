@@ -9,7 +9,7 @@
 <rect width="1400" height="900" rx="28" fill="url(#bg)"/>
 <text x="700" y="86" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="42" font-weight="700" fill="#183d35" direction="rtl">سورۃ العصر: کامیابی کے چار ستون</text>
 <text x="700" y="132" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="22" fill="#53675f" direction="rtl">تین آیات کا تعلیمی خلاصہ — مکمل تفسیر یا ترجمہ نہیں</text>
-<rect x="120" y="192" width="1160" height="102" rx="20" fill="#203f38" filter="url(#shadow)"/>
+<rect x="120" y="192" width="1160" height="102" rx="20" fill="#203f38"/>
 <text x="700" y="232" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="26" fill="#f6f4eb" direction="rtl">مرکزی سوال: گزرنے والے وقت میں انسان خسارے سے کیسے نکلے؟</text>
 <text x="700" y="270" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="20" fill="#d3e4d9" direction="rtl">ایمان اور عمل کے ساتھ حق اور صبر میں باہمی تعاون</text>
 <g>
