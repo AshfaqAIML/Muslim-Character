@@ -2,16 +2,16 @@
 
 **Course:** Muslim Scholars and Intellectual Heritage: Men and Women of Knowledge  
 **As of:** 25 December 2026  
-**Status:** Nine working chapter packages generated; no chapter approved.
+**Status:** Ten working chapter packages generated; no chapter approved.
 
 ## Chapter frontier
 
 | Volume | Course chapters | Working packages | Approved manuscripts |
 |---|---:|---:|---:|
-| I — Classical Sunni Scholars and Schools | 1–10 | 9 / 10 | 0 |
+| I — Classical Sunni Scholars and Schools | 1–10 | 10 / 10 | 0 |
 | II — Women Scholars and Islamic Educational Heritage | 11–13 | 0 / 3 | 0 |
 | III — South Asian Scholars, Spiritual Traditions and Modern Scholarship | 14–19 | 0 / 6 | 0 |
-| **Total** | **1–19** | **9 / 19** | **0 / 19** |
+| **Total** | **1–19** | **10 / 19** | **0 / 19** |
 
 ## Generated packages
 
@@ -68,10 +68,16 @@
 - Pending-work checklist; two original SVGs linked from the expanded reading edition.
 - Historical cautions: philosophy, kalam, fiqh and tasawwuf are not collapsed into one category; al-Ghazali's critique is not presented as the end of philosophy or science; Ibn Rushd is not anachronistically described as a modern secular thinker; al-Biruni's comparative inquiry and Ibn Khaldun's science of civilization are treated with historical limits; observatory work is presented as collaborative and multi-generational.
 
+### Chapter 10 — Sufi Scholars and Spiritual Authorities
+- 12 Urdu-first lessons; 40,435-character expanded reading edition; book plan; instructor guide and separate answer key.
+- Preliminary source register: 30 entries; all UNVERIFIED.
+- Pending-work checklist; two original SVGs linked from the expanded reading edition.
+- Historical cautions: early Sufi circles are distinguished from later organised tariqa institutions; law and Sufism are not treated as timeless opposing camps; jurist-Sufi scholars are identified with their distinct legal affiliations; manuals, letters and hagiographies are treated as different textual genres; saint biographies and karamat reports are source-critically discussed; spiritual authority is not made a license for coercion or abuse.
+
 ## Open gates
 
 All selected editions/page references, hadith matn/isnad/grading review, kalam/aqida/usul/fiqh specialist review, early Islamic history specialist review, manuscript/textual-history checks, South Asian scholarly-history review, educational pilot, Urdu proofreading, safeguarding review, SVG visual QA, DOCX/PDF production, LMS/CMS integration and publication approval remain open. These are first working drafts only.
 
 ## Continuation rule
 
-Before producing Chapter 10, re-read the live course architecture, Volume I book specification, Chapter 09 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.
+Before producing Chapter 11, re-read the live course architecture, Volume I book specification, Chapter 09 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.

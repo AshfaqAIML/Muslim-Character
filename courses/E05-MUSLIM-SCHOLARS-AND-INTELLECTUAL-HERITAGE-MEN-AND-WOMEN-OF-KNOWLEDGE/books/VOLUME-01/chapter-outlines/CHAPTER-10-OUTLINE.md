@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 10
 - **Target Learner:** 13–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Working manuscript package generated — review gates open
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial working manuscript package generated.** Twelve Urdu-first lessons, the expanded reading edition and supporting materials are present in the chapter folder. This is not a reviewed or approved manuscript. All source-register entries remain UNVERIFIED; scholarly, educational, editorial, safeguarding and publication gates remain open.
 
 ## Chapter Purpose
 
@@ -89,7 +89,7 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
+- Full manuscript: Initial working package generated; review and further editorial work pending
 - Source collation: Not started
 - Scholarly review: Not started
 - Educational review: Not started

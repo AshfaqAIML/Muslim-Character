@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">روحانی تربیت کی علمی اور اخلاقی guardrails</title>
+<desc id="desc">روحانی رہنمائی کے مطالعے میں علم، عبادت، اخلاق و امانت، جواب دہی اور انسانی تحفظ کے سوالات دکھانے والی فہرست۔</desc>
+<rect width="1200" height="900" fill="#f8fafc"/>
+<text x="600" y="62" font-size="34" text-anchor="middle" font-family="Noto Naskh Arabic, serif" fill="#172554">روحانی تربیت کی guardrails</text>
+<text x="600" y="100" font-size="18" text-anchor="middle" font-family="Arial, sans-serif" fill="#475569">Questions for responsible study of spiritual authority</text>
+<g font-family="Arial, Noto Naskh Arabic, sans-serif">
+<rect x="110" y="150" width="980" height="110" rx="18" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="175" cy="205" r="25" fill="#1d4ed8"/>
+<path d="M163 205 l9 9 17 -21" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="225" y="194" font-size="24" font-weight="700" fill="#1e3a8a">علم اور مستند رہنمائی</text>
+<text x="225" y="228" font-size="19" fill="#1e293b">کیا دعویٰ علم، اصل متن اور معتبر استاد سے مربوط ہے؟</text>
+<rect x="110" y="290" width="980" height="110" rx="18" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+<circle cx="175" cy="345" r="25" fill="#0284c7"/>
+<path d="M163 345 l9 9 17 -21" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="225" y="334" font-size="24" font-weight="700" fill="#075985">عبادت اور شرعی ذمہ داری</text>
+<text x="225" y="368" font-size="19" fill="#1e293b">کیا تربیت بنیادی دینی ذمہ داریوں کو نظرانداز تو نہیں کرتی؟</text>
+<rect x="110" y="430" width="980" height="110" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<circle cx="175" cy="485" r="25" fill="#16a34a"/>
+<path d="M163 485 l9 9 17 -21" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="225" y="474" font-size="24" font-weight="700" fill="#166534">اخلاق، امانت اور عاجزی</text>
+<text x="225" y="508" font-size="19" fill="#1e293b">کیا رہنما دیانت، عدل، خدمت اور جواب دہی کا مظاہرہ کرتا ہے؟</text>
+<rect x="110" y="570" width="980" height="110" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<circle cx="175" cy="625" r="25" fill="#d97706"/>
+<path d="M163 625 l9 9 17 -21" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="225" y="614" font-size="24" font-weight="700" fill="#92400e">سوال اور آزادانہ جواب دہی</text>
+<text x="225" y="648" font-size="19" fill="#1e293b">کیا شاگرد کو سوال، مشورہ اور اختلاف کا مناسب حق حاصل ہے؟</text>
+<rect x="110" y="710" width="980" height="110" rx="18" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<circle cx="175" cy="765" r="25" fill="#dc2626"/>
+<path d="M164 754 l22 22 M186 754 l-22 22" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<text x="225" y="754" font-size="24" font-weight="700" fill="#991b1b">حفاظت اور انسانی وقار</text>
+<text x="225" y="788" font-size="19" fill="#1e293b">کیا جبر، استحصال، ضرر یا غیر قانونی حکم سے بچاؤ موجود ہے؟</text>
+</g>
+<text x="600" y="865" font-size="17" text-anchor="middle" font-family="Arial, sans-serif" fill="#475569">Educational checklist only — not a fatwa or substitute for professional safeguarding support.</text>
+</svg>
