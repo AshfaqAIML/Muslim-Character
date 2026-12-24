@@ -2,24 +2,31 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A04
 
-This is the A04 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This workspace began as a planning-only course architecture. **The first learner manuscript is now drafted:** Volume I, Chapter 01, with a separate answer key and chapter source register. The remaining twelve chapters are still outline-only. The new chapter is an editorial draft, not scholarly approval or publication-ready material.
 
 ## Documents
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
 
-- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (13 chapter outlines)
+- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (13 planned chapters)  
+- [Volume I chapter index](books/VOLUME-01/chapters/README.md) — manuscripts, separate answer keys and source registers  
+- [A04 completion status](A04-COMPLETION-STATUS_v1.0.md) — chapter-by-chapter production and review gates
 
 ## Quick facts
 
 - Core textbook: *The Qur'an: Its Revelation, Preservation, Structure and Sciences*
 - Planned volumes: 1 · Planned chapters: 13
 - Target age: 10–18 · Prerequisites: Ability to read or receive guided support in Arabic
-- Status: **Planned — architecture and outlines only**
+- Status: **First manuscript draft started — 1 / 13 chapters drafted; review gates open**
+
+## Current manuscript
+
+- [Chapter 01 — What Is the Qur'an?](books/VOLUME-01/chapters/CHAPTER-01-WHAT-IS-THE-QURAN.md)
+- [Separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Chapter 01 source register](books/VOLUME-01/reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md)
+
+**Status:** First editorial draft. Printed-source collation, specialist scholarly review, educational review, proofreading and publication approval remain pending.
 
 ## How to write a chapter here
 
