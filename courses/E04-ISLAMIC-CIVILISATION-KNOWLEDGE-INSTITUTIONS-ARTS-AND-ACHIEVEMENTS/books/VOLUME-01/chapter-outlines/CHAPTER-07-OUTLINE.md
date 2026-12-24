@@ -11,7 +11,7 @@
 - **Target Learner:** 13–25
 - **Chapter Status:** Initial three-part, twelve-lesson Urdu-first working package committed; source collation and review remain OPEN
 
-**Status: Initial working manuscript package committed.** All 32 source-register leads remain UNVERIFIED; nothing on this page or in the package has been reviewed or approved by qualified scholars. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial working manuscript package committed.** All 32 source-register leads remain UNVERIFIED; nothing on this page or in the package has been reviewed or approved by qualified scholars. Religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Chapter Purpose
 
