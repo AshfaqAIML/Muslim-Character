@@ -29,7 +29,7 @@ This is the E05 course workspace. First working manuscript packages exist for Ch
 
 - [Chapter 09 — Philosophers and Intellectual Thinkers](books/VOLUME-01/chapters/CHAPTER-09-PHILOSOPHERS-AND-INTELLECTUAL-THINKERS/README.md) — 12 Urdu-first lessons, 43k-character expanded reading edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVG references. All review gates remain open.
 
-- [Chapter 10 — Sufi Scholars and Spiritual Authorities](books/VOLUME-01/chapters/CHAPTER-10-SUFI-SCHOLARS-AND-SPIRITUAL-AUTHORITIES/README.md) — 12 Urdu-first lessons, expanded reading edition (71,084 bytes on GitHub; character count not verified), instructor guide, separate answer key, 30-entry preliminary source register and two SVG references. Review gates remain open.
+- [Chapter 10 — Sufi Scholars and Spiritual Authorities](books/VOLUME-01/chapters/CHAPTER-10-SUFI-SCHOLARS-AND-SPIRITUAL-AUTHORITIES/README.md) — 12 Urdu-first lessons, 40,435-character expanded reading edition (71,084 UTF-8 bytes; counted from the live file), instructor guide, separate answer key, 30-entry preliminary source register and two SVG references. Review gates remain open.
 
 ## How to write a chapter here
 1. Read the course architecture for boundaries and the overlap register.
