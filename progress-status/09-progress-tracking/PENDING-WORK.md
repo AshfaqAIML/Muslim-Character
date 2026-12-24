@@ -1,3 +1,11 @@
+# E04 — Chapter 05 initial working book package — 24 December 2026
+
+The Urdu-first package on *Mathematics and Algebra* contains three Parts and twelve lessons on the history of mathematics, al-Khwarizmi and his algebra treatise, rhetorical algebra, completing the square, algebra's practical applications, Hindu-Arabic numerals and zero, algorithms and Latin transmission, al-Kashi and decimal fractions, trigonometry, prayer-time/qibla/calendrical calculation, faraid arithmetic and the ethical use of mathematics. It avoids crediting al-Khwarizmi with inventing zero, avoids calling al-Kashi the inventor of decimal fractions, distinguishes modern symbolic notation from historical rhetorical algebra, and keeps the inheritance exercise explicitly hypothetical and non-fatwa. Two SVG source assets are committed; render checks remain pending. All 26 source-register entries are UNVERIFIED.
+
+**E04 progress after Chapter 05:** 5/18 learner working manuscripts; 5/18 instructor guides/answer keys; 5/18 preliminary source registers; 10 SVG source assets; **0 approved manuscripts**. Chapters 06–18 remain outline-only. No DOCX/PDF or LMS integration is claimed.
+
+---
+
 # E04 — Chapter 04 initial working book package — 24 December 2026
 
 The Urdu-first package on *Libraries and Centres of Learning* contains three Parts and twelve lessons on the historical library as an institution; the evidence for Bayt al-Hikma; Córdoba and al-Hakam II; Fatimid Cairo and Dar al-Ilm; waqf and private collections; mosque libraries, madrasas and learning circles; hospitals; observatories and instrument workshops; papermaking; urban learning clusters; and the madrasa/European university and ijazah/degree comparisons. It treats collection-size figures as claims requiring source review, distinguishes institutions by time and place, and avoids assuming direct institutional equivalence or transfer. Two SVG source assets are committed; render checks remain pending. All 24 source-register entries are UNVERIFIED.
