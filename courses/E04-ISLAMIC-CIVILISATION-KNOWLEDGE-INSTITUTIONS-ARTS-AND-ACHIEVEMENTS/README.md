@@ -263,3 +263,18 @@ This chapter covers the historical development of mathematics and algebra, al-Kh
 
 **Package:** Twelve individual Urdu-first lessons in three Parts, an expanded reading edition, separate instructor guide and answer key, preliminary 36-entry source register, pending-work checklist and two original SVG source visuals. All source entries remain UNVERIFIED; browser/print/RTL/accessibility QA and all scholarly and publication gates remain open. No DOCX/PDF or LMS/CMS integration is claimed.
 
+## Chapter 15 — Commerce and International Trade
+
+**تجارت اور بین الاقوامی تبادلہ**
+
+- [Standalone chapter package](books/VOLUME-03/chapters/CHAPTER-15-COMMERCE-AND-INTERNATIONAL-TRADE/README.md)
+- [Expanded Urdu-first reading edition](books/VOLUME-03/chapters/CHAPTER-15-COMMERCE-AND-INTERNATIONAL-TRADE/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Book plan and detailed contents](books/VOLUME-03/chapters/CHAPTER-15-COMMERCE-AND-INTERNATIONAL-TRADE/BOOK-PLAN-AND-TOC.md)
+- [Instructor guide and answer key](books/VOLUME-03/chapters/CHAPTER-15-COMMERCE-AND-INTERNATIONAL-TRADE/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-03/chapters/CHAPTER-15-COMMERCE-AND-INTERNATIONAL-TRADE/SOURCE-REGISTER.md) — 36 entries, all UNVERIFIED
+- [Pending-work checklist](books/VOLUME-03/chapters/CHAPTER-15-COMMERCE-AND-INTERNATIONAL-TRADE/PENDING-WORK.md)
+- [Trade routes network map](books/VOLUME-03/chapters/CHAPTER-15-COMMERCE-AND-INTERNATIONAL-TRADE/VISUAL-TRADE-ROUTES-NETWORK-MAP.svg)
+- [Commercial instruments and bazaar diagram](books/VOLUME-03/chapters/CHAPTER-15-COMMERCE-AND-INTERNATIONAL-TRADE/VISUAL-COMMERCIAL-INSTRUMENTS-AND-BAZAAR.svg)
+
+**Package:** Twelve individual Urdu-first lessons in three Parts, expanded reading edition, separate instructor guide and answer key, preliminary 36-entry source register, pending-work checklist and two original SVG source visuals. All source entries remain UNVERIFIED; browser/print/RTL/accessibility QA and all scholarly/publication gates remain open. No DOCX/PDF or LMS/CMS integration is claimed.
+

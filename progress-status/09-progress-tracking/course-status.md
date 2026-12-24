@@ -1,3 +1,15 @@
+### E04 — Chapter 15 initial Urdu-first working package — 24 December 2026
+
+**Commerce and International Trade (تجارت اور بین الاقوامی تبادلہ)** now has an initial twenty-file Urdu-first working package committed to `main`: twelve individual lessons in three Parts, expanded reading edition, book plan/TOC, separate instructor guide and answer key, preliminary 36-entry source register, README, pending-work checklist and two original SVG source visuals.
+
+The chapter follows the controlling outline: (1) merchant networks — Karimi merchants, Indian Ocean and Silk Road routes, merchant families and letters; (2) commercial instruments — ṣakk, suftaja, qirāḍ/muḍāraba, credit, exchange and risk; and (3) bazaar institutions — souq, craft associations, hisba, waqf-funded shops and caravanserais. It treats the Karimi organisation as historically debated; does not claim that ṣakk was identical to the modern bank cheque or that qirāḍ directly invented venture capital; distinguishes legal theory from actual merchant practice; and preserves D07's detailed market-ethics/fiqh boundary. No direct Qur'anic or Hadith quotations are included. All 36 source leads remain UNVERIFIED pending exact edition/document collation and qualified review.
+
+Two original non-depictive SVG visuals are committed and embedded in the expanded reading edition. Browser rendering, Urdu shaping/RTL, responsive/mobile, print and assistive/accessibility QA remain pending. Indian Ocean trade, Karimi history, medieval Islamic commercial law, documentary Geniza studies, market supervision, waqf, economic history, educational, Urdu/editorial and publication gates remain OPEN. No DOCX/PDF production or LMS/CMS integration is claimed.
+
+**E04 progress after Chapter 15:** 15/18 learner manuscripts, 15/18 instructor guides, 15/18 preliminary source registers and 30 SVG source assets; **0 approved manuscripts**. Volume I: 7/7, Volume II: 5/5, Volume III: 3/6. Chapters 16–18 remain outline-only. D-03 and D-04 remain open. **Next:** Chapter 16 — *Educational Institutions and Scholarship*.
+
+---
+
 ### E04 — Chapter 14 initial Urdu-first working package — 24 December 2026
 
 **Literature, Poetry and Philosophy (ادب، شاعری اور فلسفہ)** now has an initial twenty-file Urdu-first working package committed to `main`: twelve individual lessons in three Parts, expanded reading edition, book plan/TOC, separate instructor guide and answer key, preliminary 36-entry source register, README, pending-work checklist and two original SVG source visuals.

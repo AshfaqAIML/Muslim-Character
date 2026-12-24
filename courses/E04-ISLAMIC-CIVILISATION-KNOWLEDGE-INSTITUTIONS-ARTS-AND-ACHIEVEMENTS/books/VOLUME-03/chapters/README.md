@@ -4,7 +4,7 @@
 **Course:** E04 — Islamic Civilisation: Knowledge, Institutions, Arts and Achievements  
 **Volume:** III of III — proposed allocation, decision D-03 pending  
 **Part:** 3 — proposed grouping, decision D-04 pending  
-**Status:** Chapters 13–14 have initial 20-file Urdu-first working packages; Chapters 15–18 remain outline-only. No chapter in this volume has scholarly or publication approval.
+**Status:** Chapters 13–15 have initial 20-file Urdu-first working packages; Chapters 16–18 remain outline-only. No chapter in this volume has scholarly or publication approval.
 
 ## Chapter 13 — Calligraphy and Islamic Art
 **خطاطی اور اسلامی فنون**
@@ -36,8 +36,22 @@
 **Package:** Twelve individual Urdu-first lessons in three Parts, an expanded reading edition, separate instructor guide and answer key, preliminary 36-entry source register, pending-work checklist and two original SVG source visuals. All source entries remain UNVERIFIED; browser/print/RTL/accessibility QA and all scholarly and publication gates remain open. No DOCX/PDF or LMS/CMS integration is claimed.
 
 
+
 ## Chapter 15 — Commerce and International Trade
-[Official outline](../chapter-outlines/CHAPTER-15-OUTLINE.md) · Outline only.
+
+**تجارت اور بین الاقوامی تبادلہ**
+
+- [Standalone chapter package](CHAPTER-15-COMMERCE-AND-INTERNATIONAL-TRADE/README.md)
+- [Expanded Urdu-first reading edition](CHAPTER-15-COMMERCE-AND-INTERNATIONAL-TRADE/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Book plan and detailed contents](CHAPTER-15-COMMERCE-AND-INTERNATIONAL-TRADE/BOOK-PLAN-AND-TOC.md)
+- [Instructor guide and answer key](CHAPTER-15-COMMERCE-AND-INTERNATIONAL-TRADE/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](CHAPTER-15-COMMERCE-AND-INTERNATIONAL-TRADE/SOURCE-REGISTER.md) — 36 entries, all UNVERIFIED
+- [Pending-work checklist](CHAPTER-15-COMMERCE-AND-INTERNATIONAL-TRADE/PENDING-WORK.md)
+- [Trade routes network map](CHAPTER-15-COMMERCE-AND-INTERNATIONAL-TRADE/VISUAL-TRADE-ROUTES-NETWORK-MAP.svg)
+- [Commercial instruments and bazaar diagram](CHAPTER-15-COMMERCE-AND-INTERNATIONAL-TRADE/VISUAL-COMMERCIAL-INSTRUMENTS-AND-BAZAAR.svg)
+
+**Package:** Twelve individual Urdu-first lessons in three Parts, expanded reading edition, separate instructor guide and answer key, preliminary 36-entry source register, pending-work checklist and two original SVG source visuals. All source entries remain UNVERIFIED; browser/print/RTL/accessibility QA and all scholarly/publication gates remain open. No DOCX/PDF or LMS/CMS integration is claimed.
+
 
 ## Chapter 16 — Educational Institutions and Scholarship
 [Official outline](../chapter-outlines/CHAPTER-16-OUTLINE.md) · Outline only.
@@ -50,11 +64,11 @@
 
 ## Volume III status
 
-- Initial packages: 2/6 (Chapters 13–14).
-- Learner manuscripts: 2/6.
-- Instructor guides: 2/6.
-- Preliminary source registers: 2/6; Chapter 13 (32) and Chapter 14 (36) entries all UNVERIFIED.
-- Original SVG assets: 4.
+- Initial packages: 3/6 (Chapters 13–15).
+- Learner manuscripts: 3/6.
+- Instructor guides: 3/6.
+- Preliminary source registers: 3/6; Chapter 13 (32), Chapter 14 (36) and Chapter 15 (36) entries all UNVERIFIED.
+- Original SVG assets: 6.
 - Approved manuscripts: 0/6.
 - D-03 volume allocation and D-04 Parts grouping remain proposals pending curriculum-owner decisions.
 - Specialist scholarly review, Urdu/Arabic, educational, editorial, safeguarding, SVG browser/print/accessibility, DOCX/PDF, LMS/CMS and publication gates remain OPEN.

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">تجارتی مالی آلات اور بازار کا ادارہ جاتی خاکہ</title>
+<desc id="desc">صَکّ، سُفتَجَہ، قِراض یا مضاربت، صرافی، سوق، حسبہ اور وقف کے عمومی تاریخی کردار کا تقابلی خاکہ؛ ہر اصطلاح کی مقامی اور زمانی صورت مختلف ہو سکتی ہے۔</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f8fa"/><stop offset="1" stop-color="#e9eff3"/></linearGradient>
+ <style>
+ .rtl{font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu","Arial",sans-serif;direction:rtl;unicode-bidi:plaintext}
+ .title{font-size:42px;font-weight:700;fill:#18364b}
+ .sub{font-size:21px;fill:#4a6370}
+ .head{font-size:26px;font-weight:700;fill:#fff}
+ .body{font-size:19px;fill:#f6f8fa}
+ .dark{font-size:19px;fill:#334e5b}
+ .small{font-size:16px;fill:#526875}
+ .card{stroke-width:3}
+ </style>
+</defs>
+<rect width="1600" height="1100" fill="url(#bg)"/>
+<text x="800" y="72" text-anchor="middle" class="rtl title">تجارتی مالی آلات اور بازار کے ادارے</text>
+<text x="800" y="112" text-anchor="middle" class="rtl sub">تاریخی افعال کا تقابل — جدید اداروں کے عین برابر نہیں</text>
+
+<rect x="70" y="170" width="690" height="210" rx="24" fill="#24566b" stroke="#173f54" class="card"/>
+<text x="415" y="220" text-anchor="middle" class="rtl head">صَکّ — ادائیگی/مالی اقرار</text>
+<text x="415" y="270" text-anchor="middle" class="rtl body">تحریری حکم یا مالی حق کی دستاویز</text>
+<text x="415" y="315" text-anchor="middle" class="rtl body">متن، فریق، رقم اور قبولیت کا سیاق اہم</text>
+<text x="415" y="350" text-anchor="middle" class="rtl small" style="fill:#e1eaf0">ہر صَکّ جدید بینک چیک نہیں</text>
+
+<rect x="840" y="170" width="690" height="210" rx="24" fill="#755333" stroke="#563b25" class="card"/>
+<text x="1185" y="220" text-anchor="middle" class="rtl head">سُفتَجَہ — دور دراز ادائیگی</text>
+<text x="1185" y="270" text-anchor="middle" class="rtl body">ایک مقام پر رقم، دوسرے مقام پر وصولی</text>
+<text x="1185" y="315" text-anchor="middle" class="rtl body">نمائندے، صراف یا بااعتماد نیٹ ورک</text>
+<text x="1185" y="350" text-anchor="middle" class="rtl small" style="fill:#f1e8de">جدید letter of credit سے عین یکساں نہیں</text>
+
+<rect x="70" y="425" width="690" height="210" rx="24" fill="#2f6a58" stroke="#214b3d" class="card"/>
+<text x="415" y="475" text-anchor="middle" class="rtl head">قِراض / مُضاربت — شراکت</text>
+<text x="415" y="525" text-anchor="middle" class="rtl body">ربّ المال: سرمایہ · عامل: تجارت/محنت</text>
+<text x="415" y="570" text-anchor="middle" class="rtl body">نفع: طے شدہ تناسب · خسارہ: معاہدہ/فقہ کے مطابق</text>
+<text x="415" y="605" text-anchor="middle" class="rtl small" style="fill:#dfeee7">تعدی اور تقصیر کی جانچ ضروری</text>
+
+<rect x="840" y="425" width="690" height="210" rx="24" fill="#655384" stroke="#493969" class="card"/>
+<text x="1185" y="475" text-anchor="middle" class="rtl head">صرافی اور حساب</text>
+<text x="1185" y="525" text-anchor="middle" class="rtl body">سکے کا وزن، دھات، قدر اور زرِ مبادلہ</text>
+<text x="1185" y="570" text-anchor="middle" class="rtl body">رسید، قرض نامہ، کھاتہ اور شہرت</text>
+<text x="1185" y="605" text-anchor="middle" class="rtl small" style="fill:#eee8f4">قانونی صورت اور بازار کا عرف مختلف ہو سکتا ہے</text>
+
+<rect x="70" y="680" width="440" height="210" rx="24" fill="#386f84" stroke="#285267" class="card"/>
+<text x="290" y="730" text-anchor="middle" class="rtl head">سوق / بازار</text>
+<text x="290" y="780" text-anchor="middle" class="rtl body">دکان · گودام · دلال · کاریگر</text>
+<text x="290" y="825" text-anchor="middle" class="rtl body">خریدار، فروخت کنندہ اور خدمت</text>
+<text x="290" y="860" text-anchor="middle" class="rtl small" style="fill:#e5f0f4">مقامی اور متغیر تنظیم</text>
+
+<rect x="580" y="680" width="440" height="210" rx="24" fill="#8a6238" stroke="#644522" class="card"/>
+<text x="800" y="730" text-anchor="middle" class="rtl head">حسبہ / محتسب</text>
+<text x="800" y="780" text-anchor="middle" class="rtl body">وزن، پیمائش، معیار اور نظم</text>
+<text x="800" y="825" text-anchor="middle" class="rtl body">ادارہ جاتی فرائض زمانے کے ساتھ بدلے</text>
+<text x="800" y="860" text-anchor="middle" class="rtl small" style="fill:#f4eadc">جدید regulator کا عین برابر نہیں</text>
+
+<rect x="1090" y="680" width="440" height="210" rx="24" fill="#445e73" stroke="#2d465a" class="card"/>
+<text x="1310" y="730" text-anchor="middle" class="rtl head">وقف اور تجارتی عمارت</text>
+<text x="1310" y="780" text-anchor="middle" class="rtl body">دکانیں · سرائے · کرایہ · آمدنی</text>
+<text x="1310" y="825" text-anchor="middle" class="rtl body">تعلیم، عبادت یا عوامی خدمت کی مدد</text>
+<text x="1310" y="860" text-anchor="middle" class="rtl small" style="fill:#e0e9ef">وقف نامہ اور انتظامی ریکارڈ دیکھیں</text>
+
+<rect x="260" y="940" width="1080" height="105" rx="18" fill="#fff" stroke="#aabac2" stroke-width="2"/>
+<text x="800" y="980" text-anchor="middle" class="rtl" style="font-family:'Noto Naskh Arabic','Arial',sans-serif;font-size:24px;font-weight:700;fill:#1d4357">تاریخی مماثلت، براہِ راست ایجاد یا نقل کا ثبوت نہیں</text>
+<text x="800" y="1018" text-anchor="middle" class="rtl small">ہر آلے یا ادارے کو اس کے اصل متن، قانونی ذمہ داری، زمانے اور مقامی عمل سے سمجھیں</text>
+</svg>

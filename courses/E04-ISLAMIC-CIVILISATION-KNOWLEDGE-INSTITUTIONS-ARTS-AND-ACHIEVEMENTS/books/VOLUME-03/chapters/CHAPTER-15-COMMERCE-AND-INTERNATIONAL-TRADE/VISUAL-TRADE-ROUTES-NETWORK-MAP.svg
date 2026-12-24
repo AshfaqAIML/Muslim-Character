@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">تجارتی راستوں کا نیٹ ورک — E04 باب 15</title>
+<desc id="desc">بحرِ ہند، ہندوستانی ساحل، عدن، بحیرۂ احمر، مصر، بحیرۂ روم اور وسطی ایشیا کی زمینی راہداریوں کے باہمی تجارتی رابطوں کا schematic diagram؛ یہ ہر دور کا قطعی جغرافیائی نقشہ نہیں۔</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f7fb"/><stop offset="1" stop-color="#e4edf2"/></linearGradient>
+ <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#57798a"/></marker>
+ <style>
+ .rtl{font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu","Arial",sans-serif;direction:rtl;unicode-bidi:plaintext}
+ .title{font-size:42px;font-weight:700;fill:#18364b}
+ .sub{font-size:21px;fill:#476270}
+ .head{font-size:28px;font-weight:700;fill:#fff}
+ .body{font-size:20px;fill:#f4f7fa}
+ .small{font-size:17px;fill:#3d5968}
+ .card{stroke-width:3}
+ .route{stroke:#57798a;stroke-width:5;fill:none;marker-end:url(#arr)}
+ .dash{stroke:#7b8790;stroke-width:4;stroke-dasharray:10 9;fill:none;marker-end:url(#arr)}
+ </style>
+</defs>
+<rect width="1600" height="1000" fill="url(#bg)"/>
+<text x="800" y="70" text-anchor="middle" class="rtl title">تجارتی راستوں کا نیٹ ورک</text>
+<text x="800" y="108" text-anchor="middle" class="rtl sub">بحرِ ہند، بحیرۂ احمر، زمینی راہداریاں اور بحیرۂ روم — تعلیمی خاکہ</text>
+
+<rect x="70" y="175" width="420" height="190" rx="24" fill="#24576c" stroke="#183f53" class="card"/>
+<text x="280" y="225" text-anchor="middle" class="rtl head">وسطی ایشیا</text>
+<text x="280" y="270" text-anchor="middle" class="rtl body">سمرقند · بخارا · مرو</text>
+<text x="280" y="310" text-anchor="middle" class="rtl body">قافلے · کاروان سرائے</text>
+
+<rect x="590" y="175" width="420" height="190" rx="24" fill="#755031" stroke="#573b25" class="card"/>
+<text x="800" y="225" text-anchor="middle" class="rtl head">ایران اور عراق</text>
+<text x="800" y="270" text-anchor="middle" class="rtl body">تبریز · بغداد · بصرہ</text>
+<text x="800" y="310" text-anchor="middle" class="rtl body">زمینی و دریائی روابط</text>
+
+<rect x="1110" y="175" width="420" height="190" rx="24" fill="#52658b" stroke="#384b71" class="card"/>
+<text x="1320" y="225" text-anchor="middle" class="rtl head">مصر اور بحیرۂ روم</text>
+<text x="1320" y="270" text-anchor="middle" class="rtl body">قاہرہ · فسطاط · اسکندریہ</text>
+<text x="1320" y="310" text-anchor="middle" class="rtl body">گودام · صرافی · تقسیم</text>
+
+<rect x="70" y="570" width="420" height="190" rx="24" fill="#2f6a58" stroke="#214a3d" class="card"/>
+<text x="280" y="620" text-anchor="middle" class="rtl head">ہندوستانی ساحل</text>
+<text x="280" y="665" text-anchor="middle" class="rtl body">گجرات · کونکن · مالابار</text>
+<text x="280" y="705" text-anchor="middle" class="rtl body">کپڑا · مصالحہ · چاول</text>
+
+<rect x="590" y="570" width="420" height="190" rx="24" fill="#3d6d7c" stroke="#294e5b" class="card"/>
+<text x="800" y="620" text-anchor="middle" class="rtl head">عدن اور یمن</text>
+<text x="800" y="665" text-anchor="middle" class="rtl body">عدن · بحیرۂ احمر کا دروازہ</text>
+<text x="800" y="705" text-anchor="middle" class="rtl body">مصالحہ · بندرگاہ · تاجر</text>
+
+<rect x="1110" y="570" width="420" height="190" rx="24" fill="#655384" stroke="#473765" class="card"/>
+<text x="1320" y="620" text-anchor="middle" class="rtl head">مشرقی افریقہ</text>
+<text x="1320" y="665" text-anchor="middle" class="rtl body">ساحلی شہر اور جزائر</text>
+<text x="1320" y="705" text-anchor="middle" class="rtl body">سونا · ہاتھی دانت · کپڑا</text>
+
+<path d="M490 265 C535 265 545 265 590 265" class="route"/>
+<path d="M1010 265 C1050 265 1070 265 1110 265" class="route"/>
+<path d="M490 665 C535 665 545 665 590 665" class="route"/>
+<path d="M1010 665 C1050 665 1070 665 1110 665" class="route"/>
+<path d="M280 365 C280 450 280 485 280 570" class="dash"/>
+<path d="M800 365 C800 455 800 485 800 570" class="route"/>
+<path d="M1320 365 C1320 450 1320 485 1320 570" class="dash"/>
+<path d="M490 330 C620 430 910 440 1110 330" class="dash"/>
+<path d="M490 610 C640 500 900 500 1110 610" class="dash"/>
+
+<rect x="390" y="835" width="820" height="100" rx="18" fill="#fff" stroke="#a6b8c2" stroke-width="2"/>
+<text x="800" y="875" text-anchor="middle" class="rtl" style="font-family:'Noto Naskh Arabic','Arial',sans-serif;font-size:24px;font-weight:700;fill:#1b4256">راستے زمانے کے ساتھ بدلتے رہے</text>
+<text x="800" y="912" text-anchor="middle" class="rtl small">قافلہ، جہاز، موسم، محصول، سیاسی تحفظ اور مقامی تاجر ہر سفر پر اثر انداز ہوتے تھے</text>
+</svg>
