@@ -1,8 +1,16 @@
+# E04 — Chapter 06 initial working book package — 24 December 2026
+
+The Urdu-first working package on *Astronomy and Observatories* contains three Parts and twelve lessons covering astronomy as an observational and mathematical discipline; Abbasid-era observational activity; astronomers and scholarly communities; observatories as research institutions; Maragha and Nasir al-Din al-Tusi; measuring instruments and instrument makers; Ulugh Beg's Samarqand observatory; zij tables; astrolabes; quadrants and celestial instruments; astronomy in timekeeping and religious practice; and the historical relationship between astronomy and astrology. It preserves distinctions among different instruments and observatories and treats Jantar Mantar as a South Asian astronomical institution rather than an Islamic observatory. Two original SVG source assets are committed; rendering and accessibility checks remain pending. All 32 source-register entries are UNVERIFIED.
+
+**E04 progress after Chapter 06:** 6/18 learner working manuscripts; 6/18 instructor guides/answer keys; 6/18 preliminary source registers; 12 SVG source assets; **0 approved manuscripts**. Volume I: 6/7 initial working packages. Chapters 07–18 remain outline-only. Historical, technical, specialist, Urdu, educational, SVG, production and publication gates remain open. No DOCX/PDF or LMS integration is claimed.
+
+---
+
 # E04 — Chapter 05 initial working book package — 24 December 2026
 
 The Urdu-first package on *Mathematics and Algebra* contains three Parts and twelve lessons on the history of mathematics, al-Khwarizmi and his algebra treatise, rhetorical algebra, completing the square, algebra's practical applications, Hindu-Arabic numerals and zero, algorithms and Latin transmission, al-Kashi and decimal fractions, trigonometry, prayer-time/qibla/calendrical calculation, faraid arithmetic and the ethical use of mathematics. It avoids crediting al-Khwarizmi with inventing zero, avoids calling al-Kashi the inventor of decimal fractions, distinguishes modern symbolic notation from historical rhetorical algebra, and keeps the inheritance exercise explicitly hypothetical and non-fatwa. Two SVG source assets are committed; render checks remain pending. All 26 source-register entries are UNVERIFIED.
 
-**E04 progress after Chapter 05:** 5/18 learner working manuscripts; 5/18 instructor guides/answer keys; 5/18 preliminary source registers; 10 SVG source assets; **0 approved manuscripts**. Chapters 06–18 remain outline-only. No DOCX/PDF or LMS integration is claimed.
+**E04 progress after Chapter 06:** 6/18 learner working manuscripts; 6/18 instructor guides/answer keys; 6/18 preliminary source registers; 12 SVG source assets; **0 approved manuscripts**. Volume I: 6/7 initial working packages. Chapters 07–18 remain outline-only. No DOCX/PDF or LMS integration is claimed.
 
 ---
 
