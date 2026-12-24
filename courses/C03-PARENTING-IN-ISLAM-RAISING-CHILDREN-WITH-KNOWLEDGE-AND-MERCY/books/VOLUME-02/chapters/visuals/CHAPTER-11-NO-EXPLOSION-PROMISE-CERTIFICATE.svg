@@ -8,21 +8,21 @@
   <text x="600" y="190" text-anchor="middle" direction="rtl" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="25" fill="#718080">پہلے سنوں گا / سنوں گی، پھر سمجھ کر جواب دوں گا / دوں گی</text>
   <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" direction="rtl" fill="#40565a">
     <circle cx="1010" cy="280" r="18" fill="#d7e5dc" stroke="#80998b" stroke-width="2"/><path d="M1000 280 l8 8 l15 -18" fill="none" stroke="#567564" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="945" y="290" text-anchor="end" font-size="29">میں تمہاری پوری بات سنوں گا / سنوں گی۔</text>
+    <text x="945" y="290" text-anchor="start" font-size="29">میں تمہاری پوری بات سنوں گا / سنوں گی۔</text>
     <circle cx="1010" cy="370" r="18" fill="#d7e5dc" stroke="#80998b" stroke-width="2"/><path d="M1000 370 l8 8 l15 -18" fill="none" stroke="#567564" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="945" y="380" text-anchor="end" font-size="29">میں چیخنے، مذاق اور تذلیل سے بچوں گا / بچوں گی۔</text>
+    <text x="945" y="380" text-anchor="start" font-size="29">میں چیخنے، مذاق اور تذلیل سے بچوں گا / بچوں گی۔</text>
     <circle cx="1010" cy="460" r="18" fill="#d7e5dc" stroke="#80998b" stroke-width="2"/><path d="M1000 460 l8 8 l15 -18" fill="none" stroke="#567564" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="945" y="470" text-anchor="end" font-size="29">میں فیصلہ کرنے سے پہلے بات سمجھنے کی کوشش کروں گا / گی۔</text>
+    <text x="945" y="470" text-anchor="start" font-size="29">میں فیصلہ کرنے سے پہلے بات سمجھنے کی کوشش کروں گا / گی۔</text>
     <circle cx="1010" cy="550" r="18" fill="#d7e5dc" stroke="#80998b" stroke-width="2"/><path d="M1000 550 l8 8 l15 -18" fill="none" stroke="#567564" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="945" y="560" text-anchor="end" font-size="29">خطرے میں پہلے حفاظت اور مدد کو ترجیح دوں گا / دوں گی۔</text>
+    <text x="945" y="560" text-anchor="start" font-size="29">خطرے میں پہلے حفاظت اور مدد کو ترجیح دوں گا / دوں گی۔</text>
     <circle cx="1010" cy="640" r="18" fill="#d7e5dc" stroke="#80998b" stroke-width="2"/><path d="M1000 640 l8 8 l15 -18" fill="none" stroke="#567564" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="945" y="650" text-anchor="end" font-size="29">اپنی غلطی پر ذمہ داری قبول کر کے اصلاح کروں گا / گی۔</text>
+    <text x="945" y="650" text-anchor="start" font-size="29">اپنی غلطی پر ذمہ داری قبول کر کے اصلاح کروں گا / گی۔</text>
   </g>
   <rect x="125" y="690" width="950" height="75" rx="16" fill="#f5eee0" stroke="#d8c49e" stroke-width="2"/>
   <text x="600" y="720" text-anchor="middle" direction="rtl" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="21" fill="#675b49">یہ مطلق راز داری یا ہر عمل کی منظوری کا وعدہ نہیں۔</text>
   <text x="600" y="750" text-anchor="middle" direction="rtl" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="20" fill="#675b49">حفاظت اور مناسب مدد ہمیشہ مقدم ہیں۔</text>
-  <text x="920" y="805" text-anchor="end" direction="rtl" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="22" fill="#4f6267">والد / والدہ کے دستخط:</text>
+  <text x="920" y="805" text-anchor="start" direction="rtl" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="22" fill="#4f6267">والد / والدہ کے دستخط:</text>
   <line x1="280" y1="812" x2="690" y2="812" stroke="#9a9a8c" stroke-width="2"/>
-  <text x="220" y="805" text-anchor="end" direction="rtl" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="22" fill="#4f6267">تاریخ:</text>
+  <text x="220" y="805" text-anchor="start" direction="rtl" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif" font-size="22" fill="#4f6267">تاریخ:</text>
   <line x1="105" y1="812" x2="190" y2="812" stroke="#9a9a8c" stroke-width="2"/>
 </svg>
