@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E03
 
-This is the E03 course architecture and manuscript workspace. **Chapters 01–11 now have initial Urdu-first editorial packages.** Chapters 01–04 are in Volume I's working allocation; Chapters 05–10 are the first six packages in Volume II's working allocation. No scholarly approval or publication release is implied.
+This is the E03 course architecture and manuscript workspace. **Chapters 01–14 now have initial Urdu-first working packages.** Chapters 01–04 are in Volume I's working allocation; Chapters 05–10 are the first six packages in Volume II's working allocation. No scholarly approval or publication release is implied.
 
 ## Documents
 
@@ -183,12 +183,27 @@ Chapter 13 is developed as a three-part Urdu-first standalone book with twelve l
 
 **Status:** Expanded three-part, twelve-lesson learner manuscript committed. All sources remain UNVERIFIED; specialist, Urdu, visual/accessibility, DOCX/PDF, LMS and publication reviews remain open.
 
+## Chapter 14 — Historical Memory, Identity and Contemporary Debates
+
+Chapter 14 closes E03 with a three-part, twelve-lesson Urdu-first standalone book on memory sites, contemporary identity debates and responsible historical memory.
+
+- [Book README](books/VOLUME-02/chapters/CHAPTER-14-HISTORICAL-MEMORY-IDENTITY-AND-CONTEMPORARY-DEBATES/README.md)
+- [Book plan and detailed table of contents](books/VOLUME-02/chapters/CHAPTER-14-HISTORICAL-MEMORY-IDENTITY-AND-CONTEMPORARY-DEBATES/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition](books/VOLUME-02/chapters/CHAPTER-14-HISTORICAL-MEMORY-IDENTITY-AND-CONTEMPORARY-DEBATES/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Source register](books/VOLUME-02/chapters/CHAPTER-14-HISTORICAL-MEMORY-IDENTITY-AND-CONTEMPORARY-DEBATES/SOURCE-REGISTER.md)
+- [Instructor guide and answer key](books/VOLUME-02/chapters/CHAPTER-14-HISTORICAL-MEMORY-IDENTITY-AND-CONTEMPORARY-DEBATES/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Pending work](books/VOLUME-02/chapters/CHAPTER-14-HISTORICAL-MEMORY-IDENTITY-AND-CONTEMPORARY-DEBATES/PENDING-WORK.md)
+- [Memory-sites regional research map](books/VOLUME-02/chapters/CHAPTER-14-HISTORICAL-MEMORY-IDENTITY-AND-CONTEMPORARY-DEBATES/VISUAL-MEMORY-SITES-REGIONAL-RESEARCH-MAP.svg)
+- [Responsible-memory charter template](books/VOLUME-02/chapters/CHAPTER-14-HISTORICAL-MEMORY-IDENTITY-AND-CONTEMPORARY-DEBATES/VISUAL-RESPONSIBLE-MEMORY-CHARTER-TEMPLATE.svg)
+
+**Status:** Initial working package committed. All source-register entries remain UNVERIFIED; specialist, Urdu/Arabic, educational, safeguarding, SVG inspection, DOCX/PDF, LMS and publication reviews remain open. No scholarly approval is implied.
+
 ## Quick facts
 
 - Core textbook: *Islam in South Asia: Intellectual Heritage, Society and Historical Transformation*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 14–25 · Prerequisites: E01; E02 recommended
-- Course status: **Initial manuscript packages begun; 13/14 chapters have initial working packages; 0 approved manuscripts.**
+- Course status: **Initial manuscript packages begun; 14/14 chapters have initial working packages; 0 approved manuscripts.**
 
 ## Governance and open decisions
 
