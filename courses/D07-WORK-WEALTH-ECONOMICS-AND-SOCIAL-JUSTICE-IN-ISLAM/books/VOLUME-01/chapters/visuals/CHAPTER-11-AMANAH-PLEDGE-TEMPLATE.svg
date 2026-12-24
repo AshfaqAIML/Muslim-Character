@@ -45,7 +45,7 @@
   <rect x="64" y="684" width="710" height="150" rx="18" fill="#fff" stroke="#c3d0d5" stroke-width="2"/>
   <rect x="826" y="684" width="710" height="150" rx="18" fill="#fff" stroke="#c3d0d5" stroke-width="2"/>
   <text x="730" y="730" text-anchor="end" class="label urdu">مفادات کا ٹکراؤ ہو تو میرا قدم</text>
-  <text x="730" y="758" text-anchor="end" class="small en">CONFLICT OF INTEREST — DISCLOSE & STEP ASIDE IF NEEDED</text>
+  <text x="730" y="758" text-anchor="end" class="small en">CONFLICT OF INTEREST — DISCLOSE &amp; STEP ASIDE IF NEEDED</text>
   <line x1="95" y1="795" x2="730" y2="795" class="line"/>
   <text x="1490" y="730" text-anchor="end" class="label urdu">غلطی یا خطرہ دیکھوں تو مناسب راستہ</text>
   <text x="1490" y="758" text-anchor="end" class="small en">REPORTING — FACTS, PRIVACY, PROPORTION</text>
