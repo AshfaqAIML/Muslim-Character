@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Volume architecture proposal — not approved (D-03 remains open).** Chapter 08 has an initial Urdu-first working package; Chapters 09–12 remain outline-only. No manuscript in this volume has scholarly approval, and no volume publication is authorised. Any religious quotations require independent verification during manuscript development.
+**Status: Volume architecture proposal — not approved (D-03 remains open).** Chapters 08–09 have initial Urdu-first working packages; Chapters 10–12 remain outline-only. No manuscript in this volume has scholarly approval, and no volume publication is authorised. Any religious quotations require independent verification during manuscript development.
 
 ## Book Identity
 
@@ -34,7 +34,7 @@ Identify significant Muslim intellectual contributions; explain major institutio
 
 ## Proposed Table of Contents
 
-[Volume II chapters index and current production state](chapters/README.md). Chapter 08 has an initial working package; Chapters 09–12 remain outline-only.
+[Volume II chapters index and current production state](chapters/README.md). Chapters 08–09 have initial working packages; Chapters 10–12 remain outline-only.
 
 1. [Optics and Physics.](chapter-outlines/CHAPTER-08-OUTLINE.md)
 2. [Chemistry and Material Sciences.](chapter-outlines/CHAPTER-09-OUTLINE.md)
