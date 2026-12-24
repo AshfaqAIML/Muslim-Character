@@ -11,8 +11,8 @@
 <text x="800" y="180" class="ink title" text-anchor="middle" direction="rtl">اجازت نامہ اور سماع کی تحریری شہادت</text>
 <text x="800" y="225" class="ink body" text-anchor="middle">Research guide to historical transmission documents</text>
 <line x1="220" y1="265" x2="1380" y2="265" class="rule"/>
-<text x="1280" y="325" class="ink head" text-anchor="end" direction="rtl">تحقیق کے لیے بنیادی خانے</text>
-<g class="ink body" text-anchor="end" direction="rtl">
+<text x="1280" y="325" class="ink head" text-anchor="start" direction="rtl">تحقیق کے لیے بنیادی خانے</text>
+<g class="ink body" text-anchor="start" direction="rtl">
 <text x="1290" y="395">اجازت دینے والے استاد کا نام</text>
 <text x="1290" y="455">اجازت حاصل کرنے والے شاگرد / سامعین</text>
 <text x="1290" y="515">کتاب یا مرویات کا واضح عنوان</text>
