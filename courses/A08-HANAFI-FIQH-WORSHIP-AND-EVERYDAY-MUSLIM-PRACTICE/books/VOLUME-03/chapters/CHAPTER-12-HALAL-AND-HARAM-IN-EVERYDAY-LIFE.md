@@ -267,3 +267,13 @@
 6. احادیث کی اصل عبارت، سند، مجموعہ، کتاب/باب، منتخب ایڈیشن نمبر، جلد/صفحہ اور محدث کی تحقیق۔
 7. متعلقہ حنفی مطبوعہ مصادر کے اصل ایڈیشنز اور صفحہ وار locators۔
 8. ماہرِ فقہِ حنفی، معاصر مالی/غذائی معاملات کے ماہر، عربی و اردو پروف ریڈر اور تعلیمی ماہر کی تحریری نظرثانی۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Doubtful Matter Inquiry Spectrum](visuals/CHAPTER-12-DOUBTFUL-MATTER-INQUIRY-SPECTRUM.svg)
+
+*بصری معاونت: Doubtful Matter Inquiry Spectrum۔*
+
+![Diagram: Household Halal Audit](visuals/CHAPTER-12-HOUSEHOLD-HALAL-AUDIT.svg)
+
+*بصری معاونت: Household Halal Audit۔*

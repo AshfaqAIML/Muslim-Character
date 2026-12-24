@@ -130,3 +130,13 @@
 ## تدریسی و فقہی احتیاط
 
 یہ باب تعارفی ہے، تقابلی فتویٰ نہیں۔ کسی مذہب کی طرف موقف، دلیل یا قول منسوب کرنے سے پہلے اصل مطبوعہ مصادر اور معتبر شروح کی تحقیق لازم ہے۔ خاص طور پر رفع الیدین، بسم اللہ کی قراءت اور قصرِ سفر کے تفصیلی دلائل و شروط پر ماہرینِ فقہِ حنفی اور دیگر متعلقہ مذاہب کے اہلِ علم سے نظرثانی کرائی جائے۔ غیر مصدقہ اقوال، مناظرانہ زبان اور کسی امام کی نیت کے بارے میں دعوے شامل نہ کیے جائیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Adab Of Difference Card](visuals/CHAPTER-14-ADAB-OF-DIFFERENCE-CARD.svg)
+
+*بصری معاونت: Adab Of Difference Card۔*
+
+![Diagram: Difference Examples Table](visuals/CHAPTER-14-DIFFERENCE-EXAMPLES-TABLE.svg)
+
+*بصری معاونت: Difference Examples Table۔*

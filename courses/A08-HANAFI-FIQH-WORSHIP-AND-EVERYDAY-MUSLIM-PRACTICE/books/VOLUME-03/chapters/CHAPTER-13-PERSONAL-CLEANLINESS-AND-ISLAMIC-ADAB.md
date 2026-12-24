@@ -111,3 +111,13 @@
 ## تدریسی و فقہی احتیاط
 
 اس باب میں فقہی درجوں، غسلِ جمعہ، لباس و ستر، خوشبو، زیبائش، فطرت کے اعمال اور بیت الخلا کے آداب کی تفصیلات کو حتمی قانونی حکم کے طور پر پیش نہیں کیا گیا۔ ان کی عبارت، درجہ اور اطلاق اصل مطبوعہ حنفی مصادر اور معتبر حدیثی نسخوں سے مقابلے کے بعد ماہرِ فقہِ حنفی سے منظور کرائے جائیں۔ یہ تعلیمی مسودہ ہے، انفرادی فتویٰ نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Clean Home Checklist](visuals/CHAPTER-13-CLEAN-HOME-CHECKLIST.svg)
+
+*بصری معاونت: Clean Home Checklist۔*
+
+![Diagram: Prophetic Hygiene Card](visuals/CHAPTER-13-PROPHETIC-HYGIENE-CARD.svg)
+
+*بصری معاونت: Prophetic Hygiene Card۔*

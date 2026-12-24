@@ -175,3 +175,13 @@
 ## تدریسی و فقہی احتیاط
 
 یہ باب سوال پوچھنے اور معتبر رہنمائی تک پہنچنے کی تعلیمی تربیت ہے، خود افتاء کی اجازت نہیں۔ کسی بھی شخصی مسئلے کا جواب مکمل حالات کے ساتھ اہلِ اہلیت مفتی سے لیا جائے۔ کتابوں، تراجم، اداروں اور آن لائن مواد کی نسبت اور علمی حیثیت کی تصدیق لازم ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Course Practice Synthesis Map](visuals/CHAPTER-15-COURSE-PRACTICE-SYNTHESIS-MAP.svg)
+
+*بصری معاونت: Course Practice Synthesis Map۔*
+
+![Diagram: Fiqh Question Workflow](visuals/CHAPTER-15-FIQH-QUESTION-WORKFLOW.svg)
+
+*بصری معاونت: Fiqh Question Workflow۔*

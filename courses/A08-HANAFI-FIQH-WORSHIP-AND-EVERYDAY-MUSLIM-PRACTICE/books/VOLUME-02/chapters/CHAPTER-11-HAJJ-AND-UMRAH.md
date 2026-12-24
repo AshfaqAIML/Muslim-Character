@@ -225,3 +225,13 @@
 8. مدینہ منورہ کی زیارت اور مسجد نبوی کے آداب سے متعلق روایات کی صحت اور حنفی تشریح۔
 9. منتخب مطبوعہ ایڈیشنز اور صفحہ وار تحقیق؛ کسی ویب صفحے کو مطبوعہ نسخے کا بدل نہ سمجھا جائے۔
 10. ماہرِ فقہِ حنفی، حدیثی محقق، عربی/اردو پروف ریڈر اور تعلیمی ماہر کی تحریری نظرثانی۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Hajj Stations Map](visuals/CHAPTER-11-HAJJ-STATIONS-MAP.svg)
+
+*بصری معاونت: Hajj Stations Map۔*
+
+![Diagram: Rites Order Card](visuals/CHAPTER-11-RITES-ORDER-CARD.svg)
+
+*بصری معاونت: Rites Order Card۔*
