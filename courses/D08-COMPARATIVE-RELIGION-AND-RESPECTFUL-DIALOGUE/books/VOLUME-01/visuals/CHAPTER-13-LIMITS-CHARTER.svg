@@ -30,7 +30,7 @@
     <circle cx="112" cy="786" r="25" fill="#315e5a"/><text x="112" y="793" fill="#fff">7</text>
     <circle cx="767" cy="786" r="25" fill="#315e5a"/><text x="767" y="793" fill="#fff">8</text>
   </g>
-  <g font-family="Noto Naskh Arabic, serif" fill="#234347" text-anchor="end" direction="rtl">
+  <g font-family="Noto Naskh Arabic, serif" fill="#234347" text-anchor="start" direction="rtl">
     <text x="630" y="292" font-size="30" font-weight="700">مشترکہ مقصد واضح ہو</text>
     <text x="630" y="335" font-size="21" fill="#5b706b">حقیقی ضرورت، محدود دائرہ، قابلِ جانچ نتیجہ</text>
     <text x="1285" y="292" font-size="30" font-weight="700">حدود پہلے طے ہوں</text>

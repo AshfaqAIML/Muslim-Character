@@ -23,7 +23,7 @@
     <path d="M105 458 l12 12 l23 -27"/><path d="M765 458 l12 12 l23 -27"/>
     <path d="M105 628 l12 12 l23 -27"/><path d="M765 628 l12 12 l23 -27"/>
   </g>
-  <g font-family="Noto Naskh Arabic, serif" fill="#234449" text-anchor="end" direction="rtl">
+  <g font-family="Noto Naskh Arabic, serif" fill="#234449" text-anchor="start" direction="rtl">
     <text x="630" y="288" font-size="31" font-weight="700">سچائی اور امانت</text>
     <text x="630" y="333" font-size="22" fill="#5b706d">خبر اور وعدے میں دیانت اختیار کریں۔</text>
     <text x="1290" y="288" font-size="31" font-weight="700">عدل اور انصاف</text>

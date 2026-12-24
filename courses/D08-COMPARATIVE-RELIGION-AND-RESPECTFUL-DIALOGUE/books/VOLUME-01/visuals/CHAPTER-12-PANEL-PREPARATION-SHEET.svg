@@ -26,7 +26,7 @@
     <circle cx="103" cy="660" r="24" fill="#315f5a"/><text x="103" y="667" fill="#fff">5</text>
     <circle cx="663" cy="660" r="24" fill="#315f5a"/><text x="663" y="667" fill="#fff">6</text>
   </g>
-  <g font-family="Noto Naskh Arabic, serif" fill="#213d40" text-anchor="end" direction="rtl">
+  <g font-family="Noto Naskh Arabic, serif" fill="#213d40" text-anchor="start" direction="rtl">
     <text x="530" y="283" font-size="29" font-weight="700">مقصد طے کریں</text>
     <text x="530" y="326" font-size="21">ہم کیا سمجھنا یا حل کرنا چاہتے ہیں؟</text>
     <text x="530" y="363" font-size="21" fill="#55706c">مباحثہ، مکالمہ یا معلوماتی نشست؟</text>
