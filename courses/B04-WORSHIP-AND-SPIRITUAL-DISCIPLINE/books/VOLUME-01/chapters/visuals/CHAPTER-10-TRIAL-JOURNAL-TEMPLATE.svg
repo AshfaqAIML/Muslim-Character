@@ -19,23 +19,23 @@
   <text x="600" y="145" text-anchor="middle" class="sub" direction="rtl">اختیاری نوٹ — ذاتی حالات بتانا یا جمع کرانا ضروری نہیں</text>
 
   <rect x="100" y="180" width="1000" height="112" rx="17" fill="#fff" stroke="#cfdccf" stroke-width="2"/>
-  <text x="1040" y="219" text-anchor="end" class="th" direction="rtl">اس وقت مجھے کس مدد یا تحفظ کی ضرورت ہے؟</text>
-  <text x="1040" y="260" text-anchor="end" class="sm" direction="rtl">صرف اتنا لکھیں جتنا آپ محفوظ اور مناسب سمجھتے ہیں۔</text>
+  <text x="1040" y="219" text-anchor="start" class="th" direction="rtl">اس وقت مجھے کس مدد یا تحفظ کی ضرورت ہے؟</text>
+  <text x="1040" y="260" text-anchor="start" class="sm" direction="rtl">صرف اتنا لکھیں جتنا آپ محفوظ اور مناسب سمجھتے ہیں۔</text>
   <line x1="160" y1="276" x2="1040" y2="276" stroke="#c4d0c2" stroke-width="2"/>
 
   <rect x="100" y="316" width="1000" height="112" rx="17" fill="#fff" stroke="#cfdccf" stroke-width="2"/>
-  <text x="1040" y="355" text-anchor="end" class="th" direction="rtl">کون سی بات میرے اختیار میں ہے؟</text>
-  <text x="1040" y="396" text-anchor="end" class="sm" direction="rtl">ایک چھوٹا، محفوظ اور حقیقت پسندانہ قدم چنیں۔</text>
+  <text x="1040" y="355" text-anchor="start" class="th" direction="rtl">کون سی بات میرے اختیار میں ہے؟</text>
+  <text x="1040" y="396" text-anchor="start" class="sm" direction="rtl">ایک چھوٹا، محفوظ اور حقیقت پسندانہ قدم چنیں۔</text>
   <line x1="160" y1="412" x2="1040" y2="412" stroke="#c4d0c2" stroke-width="2"/>
 
   <rect x="100" y="452" width="1000" height="112" rx="17" fill="#fff" stroke="#cfdccf" stroke-width="2"/>
-  <text x="1040" y="491" text-anchor="end" class="th" direction="rtl">میں کن قابلِ اعتماد لوگوں سے رابطہ کر سکتا/سکتی ہوں؟</text>
-  <text x="1040" y="532" text-anchor="end" class="sm" direction="rtl">ضرورت کے مطابق خاندان، استاد، ڈاکٹر یا متعلقہ ماہر۔</text>
+  <text x="1040" y="491" text-anchor="start" class="th" direction="rtl">میں کن قابلِ اعتماد لوگوں سے رابطہ کر سکتا/سکتی ہوں؟</text>
+  <text x="1040" y="532" text-anchor="start" class="sm" direction="rtl">ضرورت کے مطابق خاندان، استاد، ڈاکٹر یا متعلقہ ماہر۔</text>
   <line x1="160" y1="548" x2="1040" y2="548" stroke="#c4d0c2" stroke-width="2"/>
 
   <rect x="100" y="588" width="1000" height="112" rx="17" fill="#fff" stroke="#cfdccf" stroke-width="2"/>
-  <text x="1040" y="627" text-anchor="end" class="th" direction="rtl">میں اللہ تعالیٰ سے کیا دعا یا مدد طلب کرنا چاہتا/چاہتی ہوں؟</text>
-  <text x="1040" y="668" text-anchor="end" class="sm" direction="rtl">اپنے الفاظ میں لکھنا بھی ممکن ہے؛ کوئی مقررہ تعداد لازم نہیں۔</text>
+  <text x="1040" y="627" text-anchor="start" class="th" direction="rtl">میں اللہ تعالیٰ سے کیا دعا یا مدد طلب کرنا چاہتا/چاہتی ہوں؟</text>
+  <text x="1040" y="668" text-anchor="start" class="sm" direction="rtl">اپنے الفاظ میں لکھنا بھی ممکن ہے؛ کوئی مقررہ تعداد لازم نہیں۔</text>
   <line x1="160" y1="684" x2="1040" y2="684" stroke="#c4d0c2" stroke-width="2"/>
 
   <rect x="100" y="724" width="1000" height="90" rx="17" fill="#183b36"/>
