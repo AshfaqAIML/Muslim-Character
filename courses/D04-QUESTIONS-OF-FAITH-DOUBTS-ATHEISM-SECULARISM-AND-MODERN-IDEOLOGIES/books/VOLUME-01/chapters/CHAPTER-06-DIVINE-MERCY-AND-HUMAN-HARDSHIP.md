@@ -384,3 +384,13 @@ Post-traumatic growth کی نفسیاتی اصطلاح بھی اسی لیے اح
 ---
 
 **ماخذی حیثیت:** اس working draft میں کوئی قرآنی عربی متن، قرآنی ترجمہ، حدیث کا متن، حدیث نمبر یا کلاسیکی عالم کا لفظی اقتباس نقل نہیں کیا گیا۔ آیت 7:156 اور دیگر ممکنہ قرآنی مقامات، مصیبت اور اجر/کفارے سے متعلق حدیثی موضوعات، اور کلاسیکی اسلامی مصادر کو preliminary source register میں research leads کے طور پر درج کیا گیا ہے۔ ان کی exact edition، سیاق، تشریح اور اہلِ سنت حنفی/Ahl-e-Sunnat scholarly review ابھی باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Hardship Benefits Catalogue](visuals/CHAPTER-06-HARDSHIP-BENEFITS-CATALOGUE.svg)
+
+*بصری معاونت: Hardship Benefits Catalogue۔*
+
+![Diagram: Hardship Reflection Journal](visuals/CHAPTER-06-HARDSHIP-REFLECTION-JOURNAL.svg)
+
+*بصری معاونت: Hardship Reflection Journal۔*

@@ -298,3 +298,13 @@ Concordism سے مراد یہ کوشش ہے کہ مذہبی متن کے ہر ب�
 - Aziz Al-Azmeh, “Preliminaries to the Use of the Qur'an as an Historical Source,” in *Arabs and Islam in Late Antiquity* (Cambridge University Press, online 2025). **[SOURCE CHECK REQUIRED]**
 
 **ماخذی اصول:** کسی کتاب یا مضمون کی فہرست میں موجودگی کا مطلب یہ نہیں کہ اس کے ہر نتیجے سے اتفاق کیا گیا ہے۔ ہر ماخذ کو اس کے طریقۂ تحقیق، شواہد اور حدود کے ساتھ پڑھا جائے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Critique Response Outline](visuals/CHAPTER-09-CRITIQUE-RESPONSE-OUTLINE.svg)
+
+*بصری معاونت: Critique Response Outline۔*
+
+![Diagram: Manuscript Evidence Table](visuals/CHAPTER-09-MANUSCRIPT-EVIDENCE-TABLE.svg)
+
+*بصری معاونت: Manuscript Evidence Table۔*

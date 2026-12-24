@@ -490,3 +490,13 @@ Outline میں “The Islamic answer's testable fruits” کی اصطلاح اس
 ---
 
 **ماخذی حیثیت:** اس working draft میں کوئی قرآنی عربی متن، قرآنی ترجمہ، حدیث کا متن، حدیث نمبر یا کلاسیکی عالم کا لفظی اقتباس نقل نہیں کیا گیا۔ قرآنی حوالوں، خصوصاً 51:56، 2:30، 11:61، 67:2 اور آخرت/جنت سے متعلق دیگر ممکنہ آیات کو preliminary source register میں تحقیقی leads کے طور پر درج کیا گیا ہے۔ WHO اور NCRB کے اعداد کو ان کے اپنے سال اور طریقۂ شمار کے ساتھ بیان کیا گیا ہے۔ مذہبی مصادر، فلسفیانہ تعبیرات، ذہنی صحت کی رہنمائی اور تمام ترجموں کی انسانی ماہرین سے جانچ اشاعت سے پہلے ضروری ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Purpose Comparison Table](visuals/CHAPTER-07-PURPOSE-COMPARISON-TABLE.svg)
+
+*بصری معاونت: Purpose Comparison Table۔*
+
+![Diagram: Purpose Statement Guide](visuals/CHAPTER-07-PURPOSE-STATEMENT-GUIDE.svg)
+
+*بصری معاونت: Purpose Statement Guide۔*

@@ -439,3 +439,13 @@ Pew Research Center کی 12 فروری 2026 کی رپورٹ *Religious Diversity
 - D03 — Logic, Philosophy and Critical Thinking: دعویٰ، دلیل، مقدمہ، نتیجہ اور اختلاف کے تجزیے کے لیے متعلقہ اسباق سے رجوع کیا جائے۔
 
 **ماخذی احتیاط:** ویب رپورٹ کا لنک مل جانا مطبوعہ یا ماہرین کی حتمی جانچ کے برابر نہیں۔ اعداد، درجہ بندی، مذہبی تعبیر اور قرآنی استدلال کو الگ الگ جانچنا ہوگا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Plurality Frame Diagram](visuals/CHAPTER-10-PLURALITY-FRAME-DIAGRAM.svg)
+
+*بصری معاونت: Plurality Frame Diagram۔*
+
+![Diagram: Verse Evidence Card](visuals/CHAPTER-10-VERSE-EVIDENCE-CARD.svg)
+
+*بصری معاونت: Verse Evidence Card۔*
