@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E03
 
-This is the E03 course architecture and manuscript workspace. **Chapters 01–04 now have initial Urdu-first editorial packages.** The remaining chapters are represented by planning documents and outlines; no scholarly approval or publication release is implied.
+This is the E03 course architecture and manuscript workspace. **Chapters 01–05 now have initial Urdu-first editorial packages.** Chapters 01–04 are in Volume I's working allocation; Chapter 05 is the first package in Volume II's working allocation. No scholarly approval or publication release is implied.
 
 ## Documents
 
@@ -60,12 +60,12 @@ This is the E03 course architecture and manuscript workspace. **Chapters 01–04
 
 **Chapter 04 status:** Initial detailed Urdu-first package committed. All source-register entries remain UNVERIFIED. Historical specialist review, source collation, Urdu proofreading, educational/accessibility review and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
 
-## Quick facts
+## Chapter 05 — Muslim Educational and Intellectual Institutions\n\n- [Urdu-first learner manuscript](books/VOLUME-02/chapters/CHAPTER-05-MUSLIM-EDUCATIONAL-AND-INTELLECTUAL-INSTITUTIONS.md)\n- [Separate instructor answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)\n- [Preliminary source register](books/VOLUME-02/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md) — all entries UNVERIFIED\n- [Chapter production README](books/VOLUME-02/chapters/CHAPTER-05-README.md)\n- [Pending-work and review checklist](books/VOLUME-02/chapters/pending-work/CHAPTER-05-PENDING-WORK.md)\n- [Madrasa institutional ecosystem visual](books/VOLUME-02/chapters/visuals/CHAPTER-05-MADRASA-INSTITUTIONAL-ECOSYSTEM.svg)\n- [Knowledge transmission network visual](books/VOLUME-02/chapters/visuals/CHAPTER-05-KNOWLEDGE-TRANSMISSION-NETWORK.svg)\n\n**Chapter 05 status:** Initial detailed Urdu-first package committed. Source collation, specialist review, Urdu proofreading, educational/accessibility review and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.\n\n## Quick facts
 
 - Core textbook: *Islam in South Asia: Intellectual Heritage, Society and Historical Transformation*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 14–25 · Prerequisites: E01; E02 recommended
-- Course status: **Initial manuscript packages begun; 4/14 chapters have initial working packages; 0 approved manuscripts.**
+- Course status: **Initial manuscript packages begun; 5/14 chapters have initial working packages; 0 approved manuscripts.**
 
 ## Governance and open decisions
 
