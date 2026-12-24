@@ -1,9 +1,30 @@
 # Lesson 10 — Madrasas, Scholarly Networks and Organisations
+# سبق 10 — مدارس، علمی نیٹ ورک اور اشاعتی ادارے
 
-A scholarly movement spreads through teachers, students, places of learning, publishers, donors, readers and local organisers. Ahmad Raza's influence should be studied through the network around him, not a single institution or a list of famous titles.
+**E03 · Chapter 11 · Part IV · expanded Urdu-first lesson**
 
-Madrasa Manzar-e Islam in Bareilly is an important institution associated with the Ahl-e Sunnat scholarly network. Its founding date, founders, curriculum, teachers, finances and early development must be checked against institutional records and independent research. Do not assume every later institution was administratively controlled by Bareilly.
+### علم صرف فرد سے منتقل نہیں ہوتا
 
-The Dar al-Ifta and written answers connected distant questioners with a scholar. Printing presses and publishers circulated treatises, fatwas, poetry and rebuttals beyond face-to-face teaching. Voluntary associations and oral debates created public spaces. Networks could reinforce identity while also containing internal differences and generational tensions.
+کسی عالم کا اثر صرف اس کی کتابوں سے نہیں پھیلتا۔ استاد، شاگرد، مدرسہ، دارالافتاء، ناشر، مطبع، کتب فروش، رسالہ، انجمن، خط و کتابت اور عوامی اجتماع بھی علمی روایت کو آگے بڑھاتے ہیں۔ کسی تحریک یا علمی نیٹ ورک کو سمجھنے کے لیے ان تمام ذرائع کا مطالعہ ضروری ہے۔
 
-Institutional history should record founding date and evidence; founders, managers and teachers as distinct roles; curriculum changes; funding; publications; formal versus informal relationships; and continuity, closure or transformation.
+بریلی کا مدرسہ منظرِ اسلام احمد رضا خان سے وابستہ اہلِ سنت علمی نیٹ ورک کے مطالعے میں اہم ہے۔ اس کے قیام، بانیان، انتظام، نصاب، اساتذہ، مالیات اور ابتدائی ترقی کے بارے میں قطعی معلومات کے لیے مدرسے کے پرانے رجسٹر، اشتہارات، نصابی دستاویزات، معاصر مطبوعات اور آزاد علمی تحقیق کی ضرورت ہے۔ کسی ادارے کے موجودہ تعارف کو اس کی پوری تاریخی زندگی کا مکمل ثبوت نہیں سمجھنا چاہیے۔ [P13، S02]
+
+### مدرسہ، دارالافتاء اور مطبع
+
+مدرسہ بنیادی طور پر تعلیم و تربیت کا ادارہ ہوتا ہے، جبکہ دارالافتاء سوالات کے جوابات اور فقہی رہنمائی کا مرکز ہو سکتا ہے۔ ایک ہی مقام پر دونوں کام ہو سکتے ہیں، لیکن ان کے مقاصد مختلف ہیں۔ مطبع اور ناشر کتابوں، رسائل اور فتاویٰ کو وسیع حلقے تک پہنچاتے ہیں۔ اشاعت سے کسی تحریر کی رسائی بڑھتی ہے، مگر اس کی اشاعت کا سال اور اصل تحریر کا سال ایک ہونا ضروری نہیں۔
+
+### نیٹ ورک کی پیمائش
+
+کسی علمی نیٹ ورک کا نقشہ بناتے وقت درج کریں: استاد اور شاگرد کا تعلق؛ ادارے کی رسمی حیثیت؛ خط و کتابت؛ کتابوں کی اشاعت؛ مالی تعاون؛ سفر اور ملاقات؛ مشترک اجتماعات؛ اور بعد کے زمانے میں تعلق کی نوعیت۔ ہر تعلق کو ایک ہی رنگ یا ایک ہی ادارہ جاتی زنجیر نہ سمجھیں۔ کبھی تعلق علمی ہوتا ہے، کبھی روحانی، کبھی اشاعتی، کبھی مالی اور کبھی محض ذاتی۔
+
+### تنظیم اور اختلاف
+
+کسی تحریک میں اندرونی اختلاف، نسلوں کی تبدیلی، قیادت کی منتقلی، علاقائی ترجیحات اور ادارہ جاتی رقابت بھی ہو سکتی ہے۔ ان اختلافات کا ذکر کسی روایت کی توہین نہیں؛ یہ سماجی تاریخ کا حصہ ہیں۔ اسی طرح کسی ادارے کا ایک ہی مسلک سے تعلق ہونا اس بات کا ثبوت نہیں کہ وہ کسی مرکزی ادارے کی انتظامی شاخ ہے۔
+
+### اس سبق کا خلاصہ
+
+احمد رضا خان کے اثر کو سمجھنے کے لیے مدارس، دارالافتاء، مطابع، ناشرین، شاگردوں اور مقامی تنظیموں کے الگ الگ کردار کو دیکھنا ضروری ہے۔ علمی، روحانی اور انتظامی تعلقات کو ایک ہی اصطلاح میں ضم نہیں کرنا چاہیے۔ [S02، S03، P13–P15]
+
+**تحقیقی سرگرمی:** ایک ادارے کا ادارہ جاتی نقشہ بنائیں۔ ہر تعلق کے ساتھ ماخذ اور تعلق کی نوعیت لکھیں؛ غیر ثابت شدہ روابط کو نقطہ دار لکیر سے دکھائیں اور “غیر مصدقہ” لکھیں۔
+
+---
