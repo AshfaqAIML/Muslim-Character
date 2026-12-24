@@ -41,7 +41,7 @@
 | 33 | Murat Çizakça, *A History of Philanthropic Foundations: The Islamic World from the Seventh Century to the Present* (Boğaziçi University Press, 2000) | وقف، آمدنی اور رفاہی ادارے | UNVERIFIED |
 | 34 | Amy Singer, *Constructing Ottoman Beneficence: An Imperial Soup Kitchen in Jerusalem* (SUNY Press, 2002) | وقف، شہری خدمات اور عثمانی مالی انتظام | UNVERIFIED |
 | 35 | Yaacov Lev, *The Administration of Justice in Medieval Egypt: From the 7th to the 12th Century* (Edinburgh University Press, 2020) | بازار، قاضی، انتظام اور شہری ادارے | UNVERIFIED |
-| 36 | Stephen F. Dale, studies of Mughal/Ottoman/Safavid imperial commercial and urban institutions; article bibliography to be collated | بازار، سلطنتی سرپرستی اور تجارتی تعمیرات | UNVERIFIED |
+| 36 | Abraham L. Udovitch, “At the Origins of the Western Commenda: Islam, Israel, Byzantium?” *Speculum* 37, no. 2 (1962), pp. 198–207, DOI: [10.2307/2849948](https://doi.org/10.2307/2849948) | قِراض، commenda اور باہمی ادارہ جاتی تقابل | UNVERIFIED |
 
 ## ہر اندراج کے لیے درکار تصدیق
 
