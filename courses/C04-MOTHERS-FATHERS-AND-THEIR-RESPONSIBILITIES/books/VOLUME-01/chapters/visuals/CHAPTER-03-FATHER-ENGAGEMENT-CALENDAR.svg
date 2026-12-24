@@ -10,32 +10,32 @@
     <rect x="105" y="210" width="1230" height="145" rx="18" fill="#e8f0f2" stroke="#446577" stroke-width="2.5"/>
     <circle cx="1260" cy="255" r="25" fill="#446577"/>
     <text x="1260" y="264" text-anchor="middle" font-family="sans-serif" font-size="25" font-weight="700" fill="#ffffff">1</text>
-    <text x="1205" y="265" text-anchor="end" font-size="28" font-weight="700" fill="#173447">پہلا ہفتہ</text>
-    <text x="1205" y="310" text-anchor="end" font-size="21" fill="#324c5a">کھیل، چہل قدمی یا بچے کی پسند کی سرگرمی</text>
+    <text x="1205" y="265" text-anchor="start" font-size="28" font-weight="700" fill="#173447">پہلا ہفتہ</text>
+    <text x="1205" y="310" text-anchor="start" font-size="21" fill="#324c5a">کھیل، چہل قدمی یا بچے کی پسند کی سرگرمی</text>
     <text x="240" y="265" text-anchor="middle" font-size="23" fill="#324c5a">وقت: ______</text>
     <text x="240" y="310" text-anchor="middle" font-size="19" fill="#49606d">دلچسپی اور اعتماد</text>
 
     <rect x="105" y="380" width="1230" height="145" rx="18" fill="#edf1e8" stroke="#58704f" stroke-width="2.5"/>
     <circle cx="1260" cy="425" r="25" fill="#58704f"/>
     <text x="1260" y="434" text-anchor="middle" font-family="sans-serif" font-size="25" font-weight="700" fill="#ffffff">2</text>
-    <text x="1205" y="435" text-anchor="end" font-size="28" font-weight="700" fill="#243d2a">دوسرا ہفتہ</text>
-    <text x="1205" y="480" text-anchor="end" font-size="21" fill="#40553f">کھانا، گھر کا کام یا کوئی عملی ہنر</text>
+    <text x="1205" y="435" text-anchor="start" font-size="28" font-weight="700" fill="#243d2a">دوسرا ہفتہ</text>
+    <text x="1205" y="480" text-anchor="start" font-size="21" fill="#40553f">کھانا، گھر کا کام یا کوئی عملی ہنر</text>
     <text x="240" y="435" text-anchor="middle" font-size="23" fill="#40553f">وقت: ______</text>
     <text x="240" y="480" text-anchor="middle" font-size="19" fill="#58704f">تعاون اور ذمہ داری</text>
 
     <rect x="105" y="550" width="1230" height="145" rx="18" fill="#f5eee3" stroke="#927044" stroke-width="2.5"/>
     <circle cx="1260" cy="595" r="25" fill="#927044"/>
     <text x="1260" y="604" text-anchor="middle" font-family="sans-serif" font-size="25" font-weight="700" fill="#ffffff">3</text>
-    <text x="1205" y="605" text-anchor="end" font-size="28" font-weight="700" fill="#594321">تیسرا ہفتہ</text>
-    <text x="1205" y="650" text-anchor="end" font-size="21" fill="#66543c">مطالعہ، گفتگو یا بچے کی تعلیمی دلچسپی</text>
+    <text x="1205" y="605" text-anchor="start" font-size="28" font-weight="700" fill="#594321">تیسرا ہفتہ</text>
+    <text x="1205" y="650" text-anchor="start" font-size="21" fill="#66543c">مطالعہ، گفتگو یا بچے کی تعلیمی دلچسپی</text>
     <text x="240" y="605" text-anchor="middle" font-size="23" fill="#66543c">وقت: ______</text>
     <text x="240" y="650" text-anchor="middle" font-size="19" fill="#927044">سننا اور رہنمائی</text>
 
     <rect x="105" y="720" width="1230" height="145" rx="18" fill="#eeeaf4" stroke="#6a5c82" stroke-width="2.5"/>
     <circle cx="1260" cy="765" r="25" fill="#6a5c82"/>
     <text x="1260" y="774" text-anchor="middle" font-family="sans-serif" font-size="25" font-weight="700" fill="#ffffff">4</text>
-    <text x="1205" y="775" text-anchor="end" font-size="28" font-weight="700" fill="#3d3350">چوتھا ہفتہ</text>
-    <text x="1205" y="820" text-anchor="end" font-size="21" fill="#504965">مشترکہ سرگرمی اور آئندہ ماہ کی گفتگو</text>
+    <text x="1205" y="775" text-anchor="start" font-size="28" font-weight="700" fill="#3d3350">چوتھا ہفتہ</text>
+    <text x="1205" y="820" text-anchor="start" font-size="21" fill="#504965">مشترکہ سرگرمی اور آئندہ ماہ کی گفتگو</text>
     <text x="240" y="775" text-anchor="middle" font-size="23" fill="#504965">وقت: ______</text>
     <text x="240" y="820" text-anchor="middle" font-size="19" fill="#6a5c82">اعتماد اور جائزہ</text>
   </g>
