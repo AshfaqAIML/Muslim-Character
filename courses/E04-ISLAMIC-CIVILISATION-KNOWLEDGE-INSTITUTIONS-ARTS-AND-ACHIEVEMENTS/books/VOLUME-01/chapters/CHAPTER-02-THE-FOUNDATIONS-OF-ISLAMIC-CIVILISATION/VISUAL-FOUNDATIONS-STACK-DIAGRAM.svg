@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">اسلامی تہذیب کی بنیادوں کا تدریجی خاکہ</title>
+<desc id="desc">پانچ باہم جڑی بنیادیں: قرآن و سنت کی دینی و اخلاقی رہنمائی، مدینہ کی ابتدائی جماعت، پہلے سے موجود علمی و ادارہ جاتی ورثہ، جانچ و امتزاج کا طریقہ، اور وقت کے ساتھ تشکیل پانے والے ادارے و ہنر۔ خاکہ کسی خطی یا یکساں ترقی کا دعویٰ نہیں کرتا۔</desc>
+<defs><style>
+.bg{fill:#f7f5f0}.panel{stroke:#66717e;stroke-width:2}.t{font:700 25px sans-serif;fill:#233345}.s{font:17px sans-serif;fill:#485766}.label{font:700 20px sans-serif;fill:#17334d}.arrow{stroke:#7a6545;stroke-width:3;fill:none;stroke-dasharray:8 7}
+</style></defs>
+<rect width="1200" height="900" class="bg"/>
+<text x="60" y="62" class="t" style="font-size:32px">Foundations of Islamic Civilisation / اسلامی تہذیب کی بنیادیں</text>
+<text x="60" y="98" class="s">Layered historical formation · not a rigid ladder or one-way process</text>
+<rect x="90" y="140" width="1020" height="125" rx="22" fill="#dce9f3" class="panel"/>
+<text x="130" y="188" class="label">1. قرآن و سنت — دینی اور اخلاقی رہنمائی</text>
+<text x="130" y="228" class="s">Revelation · worship · ethics · justice · responsibility</text>
+<path d="M600 265 L600 300" class="arrow"/>
+<rect x="90" y="300" width="1020" height="125" rx="22" fill="#e7eee1" class="panel"/>
+<text x="130" y="348" class="label">2. مدینہ — ابتدائی جماعت اور اجتماعی نظم</text>
+<text x="130" y="388" class="s">Community · learning · mutual support · agreements · leadership</text>
+<path d="M600 425 L600 460" class="arrow"/>
+<rect x="90" y="460" width="1020" height="125" rx="22" fill="#f4e8da" class="panel"/>
+<text x="130" y="508" class="label">3. پہلے سے موجود ورثہ — علم، زبان، ادارے اور ہنر</text>
+<text x="130" y="548" class="s">Late antique societies · local knowledge · administrators · artisans</text>
+<path d="M600 585 L600 620" class="arrow"/>
+<rect x="90" y="620" width="1020" height="125" rx="22" fill="#ebe4f4" class="panel"/>
+<text x="130" y="668" class="label">4. جانچ، اختیار اور اصلاح — علمی و اخلاقی امتزاج</text>
+<text x="130" y="708" class="s">Evaluate claims · adapt to context · test · improve · review</text>
+<path d="M600 745 L600 780" class="arrow"/>
+<rect x="90" y="780" width="1020" height="90" rx="22" fill="#dfeee9" class="panel"/>
+<text x="130" y="822" class="label">5. وقت کے ساتھ تشکیل پانے والے ادارے، علوم اور ہنر</text>
+<text x="130" y="852" class="s">Courts · diwans · waqf · learning · crafts · regional renewal</text>
+</svg>
