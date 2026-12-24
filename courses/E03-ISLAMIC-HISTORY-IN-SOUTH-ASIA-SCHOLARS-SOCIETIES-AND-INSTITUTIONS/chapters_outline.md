@@ -4,7 +4,7 @@
 
 **School:** School E — Islamic Civilisation, Leadership and the Future · **Planned core textbook:** *Islam in South Asia: Intellectual Heritage, Society and Historical Transformation* (2 planned volumes) · **Planned chapters:** 14 across 2 volume(s)
 
-> **Status:** consolidated course outline and planning reference — not a manuscript, not scholarly approval, not a publication release. Chapter-level working packages now exist for Chapters 01–13; this does not imply source verification or approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
+> **Status:** consolidated course outline and planning reference — not a manuscript, not scholarly approval, not a publication release. Chapter-level working packages now exist for Chapters 01–14; this does not imply source verification or approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
 
 ---
 
@@ -20,7 +20,7 @@
 | Document version | 1.2 |
 | Preparation date | 24 December 2026 |
 | Document status | Consolidated planning document. It is not a manuscript, not scholarly approval, and not a publication release. |
-| Repository branch / source state | `main` — Chapter 13 package and status reconciliation updated 24 December 2026 |
+| Repository branch / source state | `main` — Chapter 14 package and status reconciliation updated 24 December 2026 |
 
 **Exact source documents consulted for this consolidation**
 
@@ -1236,7 +1236,7 @@ Why it belongs here: the chapter carries its part's purpose — institutions, su
 - Volume assignment: Volume II — Scholarship, Colonial Transformation and Modern South Asia (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Scholarship, Colonial Transformation and Modern South Asia (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working package committed — review pending.
 
 **Educational purpose**
 
@@ -1304,9 +1304,9 @@ Why it belongs here: the chapter carries its part's purpose — institutions, su
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 2 original SVG source visuals committed; render/accessibility checks pending).
 - Cross-references to preserve: E05 (South Asian scholarship); forward link to E05 — Muslim Scholars and Intellectual Heritage.
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: continuous Urdu-first reading edition and twelve lessons — committed; instructor guide, preliminary source register and pending-work checklist — committed; all source leads UNVERIFIED; source collation, scholarly review, educational review, editorial/Urdu review, SVG rendering and accessibility, DOCX/PDF, LMS integration and publication — OPEN / not completed.
 
 ---
 
