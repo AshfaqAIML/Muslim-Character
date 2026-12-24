@@ -293,6 +293,18 @@
 
 ---
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Body Signals Map](visuals/CHAPTER-01-BODY-SIGNALS-MAP.svg)
+
+*بصری معاونت: Body Signals Map۔*
+
+![Diagram: Emotion Triangle Diagram](visuals/CHAPTER-01-EMOTION-TRIANGLE-DIAGRAM.svg)
+
+*بصری معاونت: Emotion Triangle Diagram۔*
+
 ## ماخذی نوٹ
 
 **قرآنی مقامات:** البقرہ 2:286؛ آل عمران 3:139؛ یوسف 12:84–87؛ طٰہٰ 20:67؛ الزمر 39:53؛ فصلت 41:34؛ الشرح 94:5–6۔ یہ تحقیقاتی مقامات ہیں، تصدیق شدہ اقتباسات نہیں۔ خاص طور پر یعقوب علیہ السلام کے غم کا سیاق، موسیٰ علیہ السلام کے خوف کا سیاق، اور ہر آیت کی تفسیر منتخب مطبوعہ مصحف، منظور شدہ اردو ترجمے اور اہلِ تفسیر سے جانچنا باقی ہے۔

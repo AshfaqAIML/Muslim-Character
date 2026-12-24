@@ -347,6 +347,18 @@
 
 ---
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Control Circle Worksheet](visuals/CHAPTER-04-CONTROL-CIRCLE-WORKSHEET.svg)
+
+*بصری معاونت: Control Circle Worksheet۔*
+
+![Diagram: Fear Sorting Table](visuals/CHAPTER-04-FEAR-SORTING-TABLE.svg)
+
+*بصری معاونت: Fear Sorting Table۔*
+
 ## حوالہ جاتی اور نظرِ ثانی کا نوٹ
 
 اس ابتدائی مسودے میں درج آیات، احادیث اور نفسیاتی/تعلیمی ذرائع تحقیق کے لیے ہیں۔ قرآنی متن، منظور شدہ اردو ترجمہ، تفسیری سیاق، حدیث کے اصل الفاظ، مطبوعہ ایڈیشن، کتاب و باب، نمبرنگ اور ترجمہ کو مکمل طور پر جانچنا باقی ہے۔ آن لائن صفحہ منتخب مطبوعہ نسخے اور اہلِ علم کی منظوری کا متبادل نہیں۔

@@ -353,6 +353,18 @@
 
 ---
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Anger Protocol Poster](visuals/CHAPTER-03-ANGER-PROTOCOL-POSTER.svg)
+
+*بصری معاونت: Anger Protocol Poster۔*
+
+![Diagram: Repair Checklist](visuals/CHAPTER-03-REPAIR-CHECKLIST.svg)
+
+*بصری معاونت: Repair Checklist۔*
+
 ## حوالہ جاتی اور نظرِ ثانی کا نوٹ
 
 اس ابتدائی مسودے میں درج قرآنی اور حدیث کے locators تحقیق کے لیے ہیں؛ انہیں منتخب مطبوعہ مصحف، منظور شدہ اردو ترجمہ، اصل حدیث ایڈیشن، کتاب و باب، روایت کے الفاظ، نمبرنگ اور درجہ بندی سے ملانا باقی ہے۔ آن لائن صفحہ مطبوعہ نسخے کی جانچ یا اہلِ علم کی منظوری کا متبادل نہیں۔

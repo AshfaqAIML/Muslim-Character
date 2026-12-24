@@ -192,6 +192,18 @@
 
 ---
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Mourning Path Map](visuals/CHAPTER-05-MOURNING-PATH-MAP.svg)
+
+*بصری معاونت: Mourning Path Map۔*
+
+![Diagram: Support Presence Guide](visuals/CHAPTER-05-SUPPORT-PRESENCE-GUIDE.svg)
+
+*بصری معاونت: Support Presence Guide۔*
+
 ## حوالہ جاتی نوٹ
 
 یہ ابتدائی manuscript ہے، اشاعت کے لیے منظور شدہ متن نہیں۔ بنیادی تحقیقی leads میں قرآن 2:155–157، 12:84–87؛ صحیح بخاری 1303؛ صحیح مسلم 926a–b، 1630–1631 شامل ہیں۔ تمام حوالوں کی exact printed edition، کتاب/باب، numbering، عربی متن، منتخب اردو ترجمہ، تفسیر/شرح اور intended use کی اہلِ علم سے جانچ باقی ہے۔ Source register میں تمام اندراجات UNVERIFIED ہیں۔ انٹرنیٹ صفحات تحقیقی سراغ ہیں، مطبوعہ ایڈیشن کی تصدیق کا بدل نہیں۔
