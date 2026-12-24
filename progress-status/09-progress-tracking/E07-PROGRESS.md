@@ -110,7 +110,7 @@
 ### Chapter 08 — Poverty Reduction and Social Welfare
 
 - **Status:** Initial Urdu-first editorial working package; no scholarly, financial/fiqh, legal, development, educational or publication approval.
-- **Commit:** pending final commit SHA.
+- **Commit:** [69cf5956449099cff0ed67f2db5c96f5cd073f74](https://github.com/AshfaqAIML/Muslim-Character/commit/69cf5956449099cff0ed67f2db5c96f5cd073f74).
 - **Learner manuscript:** [Chapter 08](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-08-POVERTY-REDUCTION-AND-SOCIAL-WELFARE.md)
 - **Package README:** [Chapter 08 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-08-README.md)
 - **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
