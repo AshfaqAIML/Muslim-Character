@@ -4,7 +4,7 @@
 **کورس:** A04 — The Qur'an: Revelation, Recitation and Sciences  
 **جلد:** I of 1 · منصوبہ بند ابواب: 13  
 **زبان:** اردو اول؛ اصل قرآنی عربی؛ معاون انگریزی  
-**حیثیت:** پہلا باب مسودہ مرحلے میں؛ باقی ابواب کی تحریر شروع ہونا باقی ہے۔
+**حیثیت:** ابواب 01–03 کے learner manuscripts، الگ جوابی کلیدیں اور source registers کے پہلے drafts موجود؛ review gates کھلے ہیں۔
 
 ## باب وار فہرست
 
@@ -12,7 +12,7 @@
 |---|---|---|---|---|---|
 | 01 | قرآنِ کریم کیا ہے؟ | [مسودہ](CHAPTER-01-WHAT-IS-THE-QURAN.md) | [جوابی کلید](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [ماخذی رجسٹر](../reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md) | پہلا اداریاتی مسودہ؛ جائزے باقی |
 | 02 | آغازِ وحی | [مسودہ](CHAPTER-02-THE-BEGINNING-OF-REVELATION.md) | [جوابی کلید](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [ماخذی رجسٹر](../reviews/CHAPTER-02-SOURCE-REGISTER_v1.0.md) | پہلا اداریاتی مسودہ؛ جائزے باقی |
-| 03 | [رسول اللہ ﷺ اور نزولِ وحی](../chapter-outlines/CHAPTER-03-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
+| 03 | رسول اللہ ﷺ اور نزولِ وحی | [مسودہ](CHAPTER-03-PROPHET-MUHAMMAD-AND-THE-REVELATION.md) | [جوابی کلید](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [ماخذی رجسٹر](../reviews/CHAPTER-03-SOURCE-REGISTER_v1.0.md) | پہلا اداریاتی مسودہ؛ جائزے باقی |
 | 04 | [مکی اور مدنی وحی](../chapter-outlines/CHAPTER-04-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
 | 05 | [قرآن کی ترتیب و ساخت](../chapter-outlines/CHAPTER-05-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
 | 06 | [سورتیں، آیات اور بڑے موضوعات](../chapter-outlines/CHAPTER-06-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
@@ -24,7 +24,7 @@
 | 12 | [علوم القرآن کا تعارف](../chapter-outlines/CHAPTER-12-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
 | 13 | [قرآن کا ادب اور روزمرہ تعلق](../chapter-outlines/CHAPTER-13-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
 
-## باب اوّل اور دوم کے وسائل
+## ابواب 01–03 کے وسائل
 
 ### باب 01 — قرآنِ کریم کیا ہے؟
 - [Learner manuscript](CHAPTER-01-WHAT-IS-THE-QURAN.md)
@@ -38,11 +38,17 @@
 - [ماخذی رجسٹر](../reviews/CHAPTER-02-SOURCE-REGISTER_v1.0.md)
 - [Planning-stage visual](../chapter-outlines/visuals/CHAPTER-02-FIRST-REVELATION-TIMELINE.svg)
 
+### باب 03 — رسول اللہ ﷺ اور نزولِ وحی
+- [Learner manuscript](CHAPTER-03-PROPHET-MUHAMMAD-AND-THE-REVELATION.md)
+- [جوابی کلید](answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [ماخذی رجسٹر](../reviews/CHAPTER-03-SOURCE-REGISTER_v1.0.md)
+- [Planning-stage visual](../chapter-outlines/visuals/CHAPTER-03-REVELATION-AND-TEACHING-FLOW.svg)
+
 ## ترقی کی موجودہ حالت
 
-- learner manuscripts: 2 / 13
-- الگ جوابی کلیدیں: 2 / 13
-- ماخذی رجسٹر: 2 / 13
+- learner manuscripts: 3 / 13
+- الگ جوابی کلیدیں: 3 / 13
+- ماخذی رجسٹر: 3 / 13
 - مطبوعہ ماخذ سے مکمل تطبیق: 0 / 13
 - تخصصی علمی جائزہ: 0 / 13
 - تعلیمی پائلٹ اور جائزہ: 0 / 13
