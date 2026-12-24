@@ -7,9 +7,9 @@
       .rtl{font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu","Arial",sans-serif;direction:rtl;unicode-bidi:plaintext}
       .title{font-size:42px;font-weight:700;fill:#1b3d52}
       .sub{font-size:21px;fill:#4c6472}
-      .head{font-size:25px;font-weight:700;fill:#244a5f}
-      .body{font-size:19px;fill:#314b59}
-      .small{font-size:17px;fill:#526976}
+      .head{font-size:23px;font-weight:700;fill:#244a5f}
+      .body{font-size:18px;fill:#314b59}
+      .small{font-size:16px;fill:#526976}
       .box{fill:#fff;stroke:#9eb0ba;stroke-width:2}
       .line{stroke:#b8c6cd;stroke-width:2}
     </style>
@@ -19,50 +19,50 @@
   <text x="800" y="113" text-anchor="middle" class="rtl sub">اصل متن، ترجمہ، صنف، ادبی صنعت اور تاریخی سیاق کو الگ الگ درج کریں</text>
 
   <rect x="80" y="155" width="1440" height="110" rx="18" class="box"/>
-  <text x="1450" y="194" text-anchor="end" class="rtl head">نظم کی شناخت</text>
-  <text x="1450" y="235" text-anchor="end" class="rtl body">شاعر: __________________  زبان: __________  عنوان/ابتدائی الفاظ: __________________  صنف: __________</text>
+  <text x="1450" y="194" text-anchor="start" class="rtl head">نظم کی شناخت</text>
+  <text x="1450" y="235" text-anchor="start" class="rtl body">شاعر: __________________  زبان: __________  عنوان/ابتدائی الفاظ: __________________  صنف: __________</text>
 
   <rect x="80" y="295" width="690" height="185" rx="18" class="box"/>
-  <text x="725" y="337" text-anchor="end" class="rtl head">مرحلہ 1 — اصل متن اور edition</text>
-  <text x="725" y="377" text-anchor="end" class="rtl body">مدیر / مرتب: ______________________________</text>
-  <text x="725" y="414" text-anchor="end" class="rtl body">ناشر، سال، جلد یا صفحہ: __________________</text>
-  <text x="725" y="451" text-anchor="end" class="rtl body">اصل نسخہ / معتبر ڈیجیٹل ریکارڈ: __________</text>
+  <text x="725" y="337" text-anchor="start" class="rtl head">مرحلہ 1 — اصل متن اور edition</text>
+  <text x="725" y="377" text-anchor="start" class="rtl body">مدیر / مرتب: ______________________________</text>
+  <text x="725" y="414" text-anchor="start" class="rtl body">ناشر، سال، جلد یا صفحہ: __________________</text>
+  <text x="725" y="451" text-anchor="start" class="rtl body">اصل نسخہ / معتبر ڈیجیٹل ریکارڈ: __________</text>
 
   <rect x="830" y="295" width="690" height="185" rx="18" class="box"/>
-  <text x="1475" y="337" text-anchor="end" class="rtl head">مرحلہ 2 — مشکل الفاظ اور محاورہ</text>
-  <text x="1475" y="377" text-anchor="end" class="rtl body">لفظ / محاورہ: ______________________________</text>
-  <text x="1475" y="414" text-anchor="end" class="rtl body">لغت یا شرح: _______________________________</text>
-  <text x="1475" y="451" text-anchor="end" class="rtl body">سیاق میں ممکنہ معنی: _______________________</text>
+  <text x="1475" y="337" text-anchor="start" class="rtl head">مرحلہ 2 — مشکل الفاظ اور محاورہ</text>
+  <text x="1475" y="377" text-anchor="start" class="rtl body">لفظ / محاورہ: ______________________________</text>
+  <text x="1475" y="414" text-anchor="start" class="rtl body">لغت یا شرح: _______________________________</text>
+  <text x="1475" y="451" text-anchor="start" class="rtl body">سیاق میں ممکنہ معنی: _______________________</text>
 
   <rect x="80" y="510" width="690" height="185" rx="18" class="box"/>
-  <text x="725" y="552" text-anchor="end" class="rtl head">مرحلہ 3 — صنف اور ساخت</text>
-  <text x="725" y="592" text-anchor="end" class="rtl body">غزل / قصیدہ / مثنوی / رباعی / دوسری صنف؟</text>
-  <text x="725" y="629" text-anchor="end" class="rtl body">وزن، قافیہ، ردیف یا بیانیہ ساخت: __________</text>
-  <text x="725" y="666" text-anchor="end" class="rtl body">متن میں اس کی مثال: _______________________</text>
+  <text x="725" y="552" text-anchor="start" class="rtl head">مرحلہ 3 — صنف اور ساخت</text>
+  <text x="725" y="592" text-anchor="start" class="rtl body">غزل / قصیدہ / مثنوی / رباعی / دوسری صنف؟</text>
+  <text x="725" y="629" text-anchor="start" class="rtl body">وزن، قافیہ، ردیف یا بیانیہ ساخت: __________</text>
+  <text x="725" y="666" text-anchor="start" class="rtl body">متن میں اس کی مثال: _______________________</text>
 
   <rect x="830" y="510" width="690" height="185" rx="18" class="box"/>
-  <text x="1475" y="552" text-anchor="end" class="rtl head">مرحلہ 4 — ترجمہ اور معنی</text>
-  <text x="1475" y="592" text-anchor="end" class="rtl body">مترجم / edition: ___________________________</text>
-  <text x="1475" y="629" text-anchor="end" class="rtl body">لفظی ترجمہ: _______________________________</text>
-  <text x="1475" y="666" text-anchor="end" class="rtl body">رواں ترجمہ اور معنی کا فرق: ______________</text>
+  <text x="1475" y="552" text-anchor="start" class="rtl head">مرحلہ 4 — ترجمہ اور معنی</text>
+  <text x="1475" y="592" text-anchor="start" class="rtl body">مترجم / edition: ___________________________</text>
+  <text x="1475" y="629" text-anchor="start" class="rtl body">لفظی ترجمہ: _______________________________</text>
+  <text x="1475" y="666" text-anchor="start" class="rtl body">رواں ترجمہ اور معنی کا فرق: ______________</text>
 
   <rect x="80" y="725" width="450" height="210" rx="18" class="box"/>
-  <text x="485" y="767" text-anchor="end" class="rtl head">مرحلہ 5 — ادبی صنعت</text>
-  <text x="485" y="807" text-anchor="end" class="rtl body">استعارہ / تشبیہ: __________________</text>
-  <text x="485" y="844" text-anchor="end" class="rtl body">تلمیح / تکرار: ____________________</text>
-  <text x="485" y="881" text-anchor="end" class="rtl body">متن سے دلیل: _____________________</text>
+  <text x="485" y="767" text-anchor="start" class="rtl head">مرحلہ 5 — ادبی صنعت</text>
+  <text x="485" y="807" text-anchor="start" class="rtl body">استعارہ / تشبیہ: __________________</text>
+  <text x="485" y="844" text-anchor="start" class="rtl body">تلمیح / تکرار: ____________________</text>
+  <text x="485" y="881" text-anchor="start" class="rtl body">متن سے دلیل: _____________________</text>
 
   <rect x="575" y="725" width="450" height="210" rx="18" class="box"/>
-  <text x="980" y="767" text-anchor="end" class="rtl head">مرحلہ 6 — تاریخی سیاق</text>
-  <text x="980" y="807" text-anchor="end" class="rtl body">زمانہ / مقام: _____________________</text>
-  <text x="980" y="844" text-anchor="end" class="rtl body">سامعین / سرپرستی: ________________</text>
-  <text x="980" y="881" text-anchor="end" class="rtl body">غیر یقینی بات: ____________________</text>
+  <text x="980" y="767" text-anchor="start" class="rtl head">مرحلہ 6 — تاریخی سیاق</text>
+  <text x="980" y="807" text-anchor="start" class="rtl body">زمانہ / مقام: _____________________</text>
+  <text x="980" y="844" text-anchor="start" class="rtl body">سامعین / سرپرستی: ________________</text>
+  <text x="980" y="881" text-anchor="start" class="rtl body">غیر یقینی بات: ____________________</text>
 
   <rect x="1070" y="725" width="450" height="210" rx="18" class="box"/>
-  <text x="1475" y="767" text-anchor="end" class="rtl head">مرحلہ 7 — اپنی شرح</text>
-  <text x="1475" y="807" text-anchor="end" class="rtl body">مرکزی مفہوم: _____________________</text>
-  <text x="1475" y="844" text-anchor="end" class="rtl body">متبادل قرأت: _____________________</text>
-  <text x="1475" y="881" text-anchor="end" class="rtl body">مزید تحقیق کا سوال: ______________</text>
+  <text x="1475" y="767" text-anchor="start" class="rtl head">مرحلہ 7 — اپنی شرح</text>
+  <text x="1475" y="807" text-anchor="start" class="rtl body">مرکزی مفہوم: _____________________</text>
+  <text x="1475" y="844" text-anchor="start" class="rtl body">متبادل قرأت: _____________________</text>
+  <text x="1475" y="881" text-anchor="start" class="rtl body">مزید تحقیق کا سوال: ______________</text>
 
   <text x="800" y="988" text-anchor="middle" class="rtl small">یاد رکھیں: متن، ترجمہ، شارح کی تعبیر اور اپنی رائے الگ درج کریں۔ غیر مصدقہ شعر یا نسبت نقل نہ کریں۔</text>
   <text x="800" y="1025" text-anchor="middle" class="rtl small">حفظ یا زبانی پیش کش طالب علم کی رضامندی اور مناسب سہولت کے مطابق ہو؛ متبادل تحریری شرح قبول کی جا سکتی ہے۔</text>
