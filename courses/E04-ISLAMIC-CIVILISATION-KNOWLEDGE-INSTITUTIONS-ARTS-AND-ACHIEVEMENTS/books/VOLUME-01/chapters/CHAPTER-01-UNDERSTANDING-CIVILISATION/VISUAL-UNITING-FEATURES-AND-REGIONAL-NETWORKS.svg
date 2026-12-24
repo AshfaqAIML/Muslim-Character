@@ -2,7 +2,7 @@
 <title id="title">اسلامی تہذیب کے مشترک روابط اور علاقائی تنوع</title>
 <desc id="desc">ایک تصوراتی نقشہ جس میں عربی علمی و دینی متون، فارسی ادبی و انتظامی نیٹ ورک، علاقائی زبانیں، حج و سفر، فقہی مکاتب اور ادب کی تہیں مختلف خطوں کو جوڑتی ہیں۔ یہ درست جغرافیائی نقشہ نہیں اور کسی ایک زبان یا ادارے کو واحد مرکز نہیں دکھاتا۔</desc>
 <defs><style>
-.bg{fill:#f7f5f0}.box{stroke:#5b6470;stroke-width:2}.main{fill:#18334d}.txt{font:700 24px sans-serif;fill:#253240}.small{font:17px sans-serif;fill:#46515d}.white{font:700 25px sans-serif;fill:#fff}.arrow{stroke:#7b6541;stroke-width:3;fill:none;stroke-dasharray:8 7}
+.bg{fill:#f7f5f0}.box{stroke:#5b6470;stroke-width:2}.main{fill:#18334d}.txt{font:700 24px Inter, 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', sans-serif;fill:#253240}.small{font:17px Inter, 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', sans-serif;fill:#46515d}.white{font:700 25px Inter, 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', sans-serif;fill:#fff}.arrow{stroke:#7b6541;stroke-width:3;fill:none;stroke-dasharray:8 7}
 </style></defs>
 <rect width="1200" height="850" class="bg"/>
 <text x="60" y="60" class="txt">Uniting Features and Regional Networks</text>
@@ -32,8 +32,10 @@
 <text x="475" y="714" class="small">Plural methods and local practices</text>
 <rect x="830" y="570" width="310" height="145" rx="20" fill="#f4efd9" class="box"/>
 <text x="860" y="615" class="txt">ادب</text>
-<text x="860" y="655" class="small">Ethics · conduct · learning · letters</text>
-<text x="860" y="684" class="small">Multiple meanings across time</text>
+<text x="860" y="650" class="small">Ethics · conduct · learning</text>
+<text x="860" y="674" class="small">and letters</text>
+<text x="860" y="699" class="small">Multiple meanings across time</text>
 <path d="M370 230 L470 350 M600 275 L600 350 M830 230 L730 350 M370 640 L470 500 M600 600 L600 500 M830 640 L730 500" class="arrow"/>
-<text x="60" y="795" class="small">Routes are conceptual, not mapped geography. Common links did not remove local languages, social differences or legal plurality.</text>
+<text x="600" y="780" text-anchor="middle" class="small">Routes are conceptual, not mapped geography.</text>
+<text x="600" y="805" text-anchor="middle" class="small">Common links did not remove local languages, social differences or legal plurality.</text>
 </svg>

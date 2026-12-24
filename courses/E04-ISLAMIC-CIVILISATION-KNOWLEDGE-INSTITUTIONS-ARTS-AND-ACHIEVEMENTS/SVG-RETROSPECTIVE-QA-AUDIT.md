@@ -80,7 +80,6 @@ These are source-level wrapping fixes, not visual approvals. They still require 
 
 Check these against their actual panel geometry first:
 
-- Chapter 01 — Uniting Features and Regional Networks (128 characters).
 - Chapter 09 — Material Technologies Map (121 characters).
 - Chapter 12 — Architecture Styles Map (113 characters).
 - Chapter 16 — Education Ladder and Learning Spaces (107 characters).
@@ -89,6 +88,19 @@ Check these against their actual panel geometry first:
 - Chapter 07 — Canon Five Books (101 characters).
 
 Prioritisation is based on text length and layout context, not a claim that every item in this list has already been observed overflowing.
+
+## Batch 02 — Chapter 01 layout retrofit
+
+Two Chapter 01 SVGs were revised after a native-canvas static render check:
+
+1. `books/VOLUME-01/chapters/CHAPTER-01-UNDERSTANDING-CIVILISATION/VISUAL-UNITING-FEATURES-AND-REGIONAL-NETWORKS.svg`
+   - The lower-right card label “Ethics · conduct · learning · letters” exceeded the card's available width. It is now intentionally split over two lines, with the following descriptor moved down to preserve spacing.
+   - The long conceptual-routes footer is split into two centred lines.
+   - The text CSS now names Inter and Noto Arabic/Urdu fallback families before generic sans-serif.
+2. `books/VOLUME-01/chapters/CHAPTER-01-UNDERSTANDING-CIVILISATION/VISUAL-WHOLE-CIVILISATION-FRAMEWORK.svg`
+   - The text CSS now names Inter and Noto Arabic/Urdu fallback families before generic sans-serif.
+
+The source edits are committed, but they do not constitute typography sign-off. The available local rasteriser did not provide reliable Urdu shaping across every glyph, so RTL font approval remains pending. At a 390 px viewport the complete poster-style layouts scale down substantially; mobile readability must be assessed in the actual platform and may require a zoomable or horizontally scrollable presentation rather than further shrinking the SVG.
 
 ## Remaining visual approval gates
 
@@ -99,4 +111,4 @@ Prioritisation is based on text length and layout context, not a claim that ever
 - Verify the diagrams remain legible in their expanded chapter Markdown and PDF exports.
 - Capture visual evidence and mark assets individually only after rendered inspection.
 
-**Current QA status:** source inventory complete (36/36); source-level wrapping retrofit 2/36; rendered visual approval 0/36. The course-wide SVG set is not marked publication-ready.
+**Current QA status:** source inventory complete (36/36); source-level wrapping retrofit 4/36; rendered visual approval 0/36. The course-wide SVG set is not marked publication-ready.

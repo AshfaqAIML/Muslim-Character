@@ -2,7 +2,7 @@
 <title id="title">جامع تہذیبی فریم ورک — چھ باہم مربوط تہیں</title>
 <desc id="desc">مرکز میں تہذیب، اس کے گرد چھ تہیں: ایمان و اخلاق، زبان و علم، ادارے و نظم، مادی زندگی و ماحول، فن و اظہار، اور رابطے و تبدیلی۔ ہر تہہ دوسری تہوں سے دو طرفہ ربط رکھتی ہے۔</desc>
 <defs><style>
-.bg{fill:#f6f4ef}.core{fill:#17324d;stroke:#0f2538;stroke-width:3}.layer{stroke:#54606e;stroke-width:2}.t{font:700 23px sans-serif;fill:#1d2732}.c{font:700 30px sans-serif;fill:#fff}.s{font:16px sans-serif;fill:#4d5661}.link{stroke:#64748b;stroke-width:3;fill:none;stroke-dasharray:7 7}
+.bg{fill:#f6f4ef}.core{fill:#17324d;stroke:#0f2538;stroke-width:3}.layer{stroke:#54606e;stroke-width:2}.t{font:700 23px Inter, 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', sans-serif;fill:#1d2732}.c{font:700 30px Inter, 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', sans-serif;fill:#fff}.s{font:16px Inter, 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', sans-serif;fill:#4d5661}.link{stroke:#64748b;stroke-width:3;fill:none;stroke-dasharray:7 7}
 </style></defs>
 <rect width="1200" height="900" class="bg"/>
 <text x="60" y="62" class="c" fill="#17324d" style="fill:#17324d">Whole-Civilisation Framework / جامع تہذیبی خاکہ</text>
