@@ -282,6 +282,18 @@
 
 اس باب میں ہم نے اللہ تعالیٰ کی چار صفات — علم، قدرت، رحمت اور حکمت — کا ابتدائی مطالعہ کیا۔ اگلے باب میں ہم کائنات اور اپنے اندر اللہ تعالیٰ کی نشانیوں پر غور کریں گے۔ صفات کا عقیدہ ہمیں تخلیق کو دیکھنے، اس کے نظم پر غور کرنے اور اپنی محدود سمجھ کے ساتھ عاجزی اختیار کرنے کی بنیاد فراہم کرتا ہے۔ نشانیوں کا مطالعہ اللہ تعالیٰ کی ذات یا صفات کی کوئی جسمانی تصویر بنانے کا ذریعہ نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![تعلیمی خاکہ: Adab When Learning About Attributes Diagram](visuals/CHAPTER-05-ADAB-WHEN-LEARNING-ABOUT-ATTRIBUTES-DIAGRAM.svg)
+
+*بصری معاونت: Adab When Learning About Attributes Diagram۔*
+
+![تعلیمی خاکہ: Divine Attributes And Human Qualities Comparison](visuals/CHAPTER-05-DIVINE-ATTRIBUTES-AND-HUMAN-QUALITIES-COMPARISON.svg)
+
+*بصری معاونت: Divine Attributes And Human Qualities Comparison۔*
+
 ## ماخذی اور علمی حیثیت
 
 - تمام قرآنی مقامات تحقیقی locators ہیں؛ عربی متن، کنز الایمان، تفسیر، سیاق اور مطبوعہ حوالہ کی تصدیق باقی ہے۔

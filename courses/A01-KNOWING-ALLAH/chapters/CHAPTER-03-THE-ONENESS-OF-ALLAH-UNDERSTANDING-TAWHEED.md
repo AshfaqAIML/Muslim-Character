@@ -565,6 +565,18 @@
 
 **نوٹ:** کسی روایت کو محض مشہور ہونے کی وجہ سے صحیح یا ثابت نہیں کہا گیا۔ ریا کے بارے میں روایات کی تخریج، الفاظ اور درجہ میں تحقیق کے بغیر حتمی دعویٰ نہیں کیا جائے گا۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![تعلیمی خاکہ: Shahadah Calligraphy Card](visuals/CHAPTER-03-SHAHADAH-CALLIGRAPHY-CARD.svg)
+
+*بصری معاونت: Shahadah Calligraphy Card۔*
+
+![تعلیمی خاکہ: Three Dimensions Of Tawheed](visuals/CHAPTER-03-THREE-DIMENSIONS-OF-TAWHEED.svg)
+
+*بصری معاونت: Three Dimensions Of Tawheed۔*
+
 ### کلاسیکی علمی مراجع
 
 | ID | عالم / کتاب | مجوزہ تحقیقی استعمال | مطلوبہ تفصیل | حیثیت |

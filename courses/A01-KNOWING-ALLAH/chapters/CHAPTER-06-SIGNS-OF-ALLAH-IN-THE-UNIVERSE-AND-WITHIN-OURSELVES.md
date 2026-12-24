@@ -234,6 +234,18 @@
 
 اس باب میں ہم نے کائنات اور اپنی ذات میں نشانیوں پر غور کیا۔ اگلے باب میں سوال ہوگا: **انسان کیوں پیدا کیے گئے؟** وہاں ہم انسانی زندگی کے مقصد، عبادت، ذمہ داری اور اچھے اعمال کے موضوعات کا مطالعہ کریں گے۔ اس باب کے مشاہدات اگلے باب کے لیے پس منظر فراہم کرتے ہیں، مگر کسی ایک قدرتی منظر سے انسانی مقصد کی مکمل تفصیل اخذ نہیں کی جائے گی؛ اس کے لیے وحی اور معتبر علمی تشریح کی طرف رجوع ہوگا۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![تعلیمی خاکہ: Signs In Sky And Sea Annotated Illustration](visuals/CHAPTER-06-SIGNS-IN-SKY-AND-SEA-ANNOTATED-ILLUSTRATION.svg)
+
+*بصری معاونت: Signs In Sky And Sea Annotated Illustration۔*
+
+![تعلیمی خاکہ: Signs Within Ourselves Body Map Activity](visuals/CHAPTER-06-SIGNS-WITHIN-OURSELVES-BODY-MAP-ACTIVITY.svg)
+
+*بصری معاونت: Signs Within Ourselves Body Map Activity۔*
+
 ## ماخذی اور علمی حیثیت
 
 - تمام قرآنی مقامات تحقیقی locators ہیں؛ عربی متن، کنز الایمان، تفسیر، سیاق اور مطبوعہ حوالہ کی تصدیق باقی ہے۔
