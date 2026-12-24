@@ -69,18 +69,30 @@
 **Package:** Twelve individual Urdu-first lessons in three Parts, expanded reading edition with both SVGs embedded, separate instructor guide and answer key, preliminary 36-entry source register and pending-work checklist. All source entries remain UNVERIFIED; browser/print/RTL/accessibility QA and all scholarly/publication gates remain open. No DOCX/PDF or LMS/CMS integration is claimed.
 
 ## Chapter 17 — Knowledge Exchange With Other Civilisations
-[Official outline](../chapter-outlines/CHAPTER-17-OUTLINE.md) · Outline only.
+
+**دوسری تہذیبوں کے ساتھ علمی تبادلہ**
+
+- [Standalone chapter package](CHAPTER-17-KNOWLEDGE-EXCHANGE-WITH-OTHER-CIVILISATIONS/README.md)
+- [Expanded Urdu-first reading edition](CHAPTER-17-KNOWLEDGE-EXCHANGE-WITH-OTHER-CIVILISATIONS/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Book plan and detailed contents](CHAPTER-17-KNOWLEDGE-EXCHANGE-WITH-OTHER-CIVILISATIONS/BOOK-PLAN-AND-TOC.md)
+- [Instructor guide and answer key](CHAPTER-17-KNOWLEDGE-EXCHANGE-WITH-OTHER-CIVILISATIONS/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](CHAPTER-17-KNOWLEDGE-EXCHANGE-WITH-OTHER-CIVILISATIONS/SOURCE-REGISTER.md) — 36 entries, all UNVERIFIED
+- [Pending-work checklist](CHAPTER-17-KNOWLEDGE-EXCHANGE-WITH-OTHER-CIVILISATIONS/PENDING-WORK.md)
+- [Knowledge-exchange contact zones SVG](CHAPTER-17-KNOWLEDGE-EXCHANGE-WITH-OTHER-CIVILISATIONS/VISUAL-KNOWLEDGE-EXCHANGE-CONTACT-ZONES.svg)
+- [Exchange ledger template SVG](CHAPTER-17-KNOWLEDGE-EXCHANGE-WITH-OTHER-CIVILISATIONS/VISUAL-EXCHANGE-LEDGER-TEMPLATE.svg)
+
+**Package:** Twelve individual Urdu-first lessons in three Parts, expanded reading edition with both SVGs embedded, separate instructor guide and answer key, preliminary 36-entry source register and pending-work checklist. All source entries remain UNVERIFIED; browser/print/RTL/accessibility QA and all scholarly/publication gates remain open. No DOCX/PDF or LMS/CMS integration is claimed.
 
 ## Chapter 18 — The Legacy of Islamic Civilisation
 [Official outline](../chapter-outlines/CHAPTER-18-OUTLINE.md) · Outline only.
 
 ## Volume III status
 
-- Initial packages: 4/6 (Chapters 13–16).
-- Learner manuscripts: 4/6.
-- Instructor guides: 4/6.
-- Preliminary source registers: 4/6; Chapter 13 (32), Chapter 14 (36), Chapter 15 (36) and Chapter 16 (36) entries all UNVERIFIED.
-- Original SVG source assets: 8.
+- Initial packages: 5/6 (Chapters 13–17).
+- Learner manuscripts: 5/6.
+- Instructor guides: 5/6.
+- Preliminary source registers: 5/6; Chapter 13 (32), Chapter 14 (36), Chapter 15 (36), Chapter 16 (36) and Chapter 17 (36) entries all UNVERIFIED.
+- Original SVG source assets: 10.
 - Approved manuscripts: 0/6.
 - D-03 volume allocation and D-04 Parts grouping remain proposals pending curriculum-owner decisions.
 - Specialist scholarly review, Urdu/Arabic, educational, editorial, safeguarding, SVG browser/print/accessibility, DOCX/PDF, LMS/CMS and publication gates remain OPEN.
