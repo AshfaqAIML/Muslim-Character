@@ -187,3 +187,13 @@
 **کلاسیکی/علمی مطالعے کے رہنما:** بدائع الصنائع، الہدایہ، رد المحتار اور متعلقہ سنی حنفی/اہلِ سنت علمی مباحث؛ جدید خاندانی تشدد اور safeguarding پر مستند تحقیقی مواد۔ مصنف، ایڈیشن، جلد اور صفحہ کی تصدیق کے بغیر کوئی مخصوص عبارت منسوب نہ کی جائے۔
 
 **حتمی حالت:** ابتدائی تعلیمی مسودہ؛ تمام مذہبی ماخذ **UNVERIFIED** یا **NEEDS-SCHOLAR-REVIEW** ہیں؛ حفاظتی، مقامی قانونی، طبی/نفسیاتی، تعلیمی، اردو/عربی، تدوینی اور accessibility جائزے باقی ہیں۔ یہ فتویٰ، طبی یا قانونی مشورہ، تشخیص یا ہنگامی منصوبے کا متبادل نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Abuse Warning Signs Card](visuals/CHAPTER-12-ABUSE-WARNING-SIGNS-CARD.svg)
+
+*بصری معاونت: Abuse Warning Signs Card۔*
+
+![Diagram: Safety Resources List](visuals/CHAPTER-12-SAFETY-RESOURCES-LIST.svg)
+
+*بصری معاونت: Safety Resources List۔*
