@@ -12,9 +12,9 @@
 | کام | تعداد | حیثیت |
 |---|---:|---|
 | منصوبہ بند ابواب | 13 | مقررہ TOC کے مطابق |
-| تفصیلی learner manuscripts | 5 / 13 | باب 01 تا 05 کے پہلے مسودے موجود |
-| الگ teacher answer keys | 5 / 13 | باب 01 تا 05 کی الگ کلیدیں موجود |
-| باب وار source registers | 5 / 13 | باب 01 تا 05 کے ابتدائی رجسٹر موجود |
+| تفصیلی learner manuscripts | 6 / 13 | باب 01 تا 06 کے پہلے مسودے موجود |
+| الگ teacher answer keys | 6 / 13 | باب 01 تا 06 کی الگ کلیدیں موجود |
+| باب وار source registers | 6 / 13 | باب 01 تا 06 کے ابتدائی رجسٹر موجود |
 | منتخب مطبوعہ مصحف سے تطبیق | 0 / 13 | ایڈیشن لاک باقی |
 | کنز الایمان کی طباعتی تطبیق | 0 / 13 | مخصوص ایڈیشن درج ہونا باقی |
 | تخصصی علمی جائزہ | 0 / 13 | نامزد reviewer اور تحریری فیصلہ درکار |
@@ -60,13 +60,20 @@
 - [Source register](books/VOLUME-01/reviews/CHAPTER-05-SOURCE-REGISTER_v1.0.md)
 - [Planning-stage visual](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-05-MUSHAF-STRUCTURE-REFERENCE.svg)
 
+### باب 06 — سورتیں، آیات اور قرآن کے بڑے موضوعات: ایک موضوعاتی نقشہ
+
+- [Learner manuscript](books/VOLUME-01/chapters/CHAPTER-06-SURAHS-AYAHS-AND-MAJOR-THEMES.md)
+- [Separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Source register](books/VOLUME-01/reviews/CHAPTER-06-SOURCE-REGISTER_v1.0.md)
+- [Planning-stage visual](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-06-SURAH-AYAH-THEMES-MAP.svg)
+
 ## اگلا باب
 
-**باب 06 — Surahs, Ayahs and Major Themes / سورتیں، آیات اور بڑے موضوعات**
+**باب 07 — The Compilation and Preservation of the Qur'an / قرآن کی تدوین اور حفاظت**
 
-مقررہ outline: [CHAPTER-06-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-06-OUTLINE.md)
+مقررہ outline: [CHAPTER-07-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-07-OUTLINE.md)
 
-باب 06 میں مصحف کی ساخت اور سورت/آیت کی اصطلاحات دوبارہ تفصیل سے نہ دہرائی جائیں؛ توجہ قرآن کے بڑے موضوعات، ان کے منتخب مقامات اور موضوعاتی مطالعے کے نقشے پر رکھی جائے۔
+باب 07 میں موضوعاتی نقشہ اور عمومی قرآنی مضامین دوبارہ تفصیل سے نہ دہرائے جائیں؛ توجہ نزول کے بعد قرآن کے حفظ، کتابت، جمع، مصاحف، تواتر اور حفاظت کے تاریخی و علمی پہلوؤں پر رکھی جائے۔
 
 ## کھلے کام
 
@@ -80,6 +87,7 @@
 - [ ] باب 03 کے قرآنی و حدیثی حوالہ جات، بخاری/مسلم نمبرنگ، مسند احمد 23482 کی سند و grading اور سنت کی اصولی وضاحت کی جانچ مکمل کریں۔
 - [ ] باب 04 کی مکی/مدنی تعریف، چھ منتخب سورتوں کی درجہ بندی، آیت وار استثناؤں، سورۃ المدثر 74:31 کے متعلقہ اقوال اور تدریجی نزول کے حوالوں کی مطبوعہ مصادر سے جانچ مکمل کریں۔
 - [ ] باب 05 میں آیات کی گنتی، سورتوں کی ترتیب کے اقوال، حنفی بسم اللہ موقف، حروفِ مقطعات اور مصحف کی وقف/تقسیم علامات کو منتخب مطبوعہ مصادر اور اہلِ تخصص سے verify کریں۔
+- [ ] باب 06 میں موضوعاتی حوالہ جات، آیات کے مکمل سیاق، نمائندہ موضوعات اور موضوعاتی مطالعے/تفسیر کے فرق کو منتخب تفاسیر اور اہلِ تخصص سے verify کریں۔
 
 ## حیثیت کے قواعد
 
@@ -90,4 +98,4 @@
 - **EDUCATIONAL REVIEW:** عمر، فہم، سرگرمیوں اور تدریسی نتائج کی جانچ مکمل ہوئی ہے۔
 - **APPROVED FOR PUBLICATION:** تمام مقررہ اشاعتی gates مکمل اور منظوری ریکارڈ کی گئی ہے۔
 
-ابھی ابواب 01–05 صرف **FIRST DRAFT** ہیں؛ باقی تمام gates کھلے ہیں۔
+ابھی ابواب 01–06 صرف **FIRST DRAFT** ہیں؛ باقی تمام gates کھلے ہیں۔
