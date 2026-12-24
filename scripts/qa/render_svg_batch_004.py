@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render final C01-C07 visual verification after full-size source review; no auto-approval."""
+"""Render C01-C07 final QA after C06 fiqh flowchart layout correction; never auto-approve."""
 from __future__ import annotations
 
 import json
