@@ -251,3 +251,13 @@
 ## ماخذی حالت اور اگلے جائزے
 
 قرآنی اور حدیثی حوالوں کو تحقیقی شناختی مقامات کے طور پر درج کیا گیا ہے؛ منتخب مطبوعہ مصحف، ترجمہ، تفسیر، حدیث کے مطبوعہ نسخے، numbering، شرح اور اہلِ علم کے جائزے باقی ہیں۔ “گود سے گور تک” کے قول کو حدیث قرار نہیں دیا گیا؛ اس نسبت پر علمی جواب source register میں الگ درج ہے۔ تمام register entries **UNVERIFIED** ہیں۔ پانچ سالہ تعلیمی منصوبہ، صحت/فٹنس کی غیر طبی رہنمائی، legacy project، صدقۂ جاریہ، حفاظتی حدود، اردو پروف ریڈنگ اور SVG accessibility کی جانچ باقی ہے۔ کوئی علمی، طبی، قانونی، تعلیمی یا اشاعتی منظوری implied نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Five Year Growth Plan Template](visuals/CHAPTER-13-FIVE-YEAR-GROWTH-PLAN-TEMPLATE.svg)
+
+*بصری معاونت: Five Year Growth Plan Template۔*
+
+![Diagram: Legacy Project Starter](visuals/CHAPTER-13-LEGACY-PROJECT-STARTER.svg)
+
+*بصری معاونت: Legacy Project Starter۔*

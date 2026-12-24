@@ -309,3 +309,13 @@ Indian Red Cross Society کی J&K شاخ اپنی سرگرمیوں میں emerge
 ## ماخذی حالت اور اگلے جائزے
 
 اس مسودے میں قرآنی اور حدیثی حوالوں کو تحقیق کے لیے شناختی مقامات کے طور پر درج کیا گیا ہے، تصدیق شدہ عربی متن یا حتمی ترجمے کے طور پر نہیں۔ متعلقہ entries source register میں **UNVERIFIED** ہیں۔ منتخب مطبوعہ مصحف، منظور شدہ اردو ترجمہ، تفاسیر، حدیث کے مطبوعہ نسخے اور numbering، حنفی/اہلِ سنت اہلِ علم کی تشریح، تربیتی و حفاظتی مراجع، اردو پروف ریڈنگ اور SVG accessibility کی جانچ باقی ہے۔ اس باب کو علمی یا اشاعتی منظوری حاصل نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Brotherhood Rights Card](visuals/CHAPTER-11-BROTHERHOOD-RIGHTS-CARD.svg)
+
+*بصری معاونت: Brotherhood Rights Card۔*
+
+![Diagram: Circle Starter Guide](visuals/CHAPTER-11-CIRCLE-STARTER-GUIDE.svg)
+
+*بصری معاونت: Circle Starter Guide۔*

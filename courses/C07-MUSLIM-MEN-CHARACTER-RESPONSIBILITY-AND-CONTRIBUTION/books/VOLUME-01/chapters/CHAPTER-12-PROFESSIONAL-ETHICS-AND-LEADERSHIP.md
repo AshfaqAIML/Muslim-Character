@@ -260,3 +260,13 @@
 ## ماخذی حالت اور اگلے جائزے
 
 قرآنی اور حدیثی حوالوں کو تحقیقی شناختی مقامات کے طور پر درج کیا گیا ہے؛ ان کے عربی متن، ترجمے یا تفصیلی شرح کو اس مسودے میں لفظ بہ لفظ نقل نہیں کیا گیا۔ تمام source-register entries **UNVERIFIED** ہیں۔ منتخب مطبوعہ مصحف اور اردو ترجمہ، تفاسیر، حدیث کے مطبوعہ نسخے اور numbering، حنفی/اہلِ سنت اہلِ علم کی تشریح، D07 کے ساتھ حدبندی، تعلیمی و پیشہ ورانہ جائزہ، اردو پروف ریڈنگ اور SVG accessibility کی جانچ باقی ہے۔ کوئی قانونی، فقہی، تعلیمی یا اشاعتی منظوری implied نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Leadership Tests Card](visuals/CHAPTER-12-LEADERSHIP-TESTS-CARD.svg)
+
+*بصری معاونت: Leadership Tests Card۔*
+
+![Diagram: Professional Ethics Charter Template](visuals/CHAPTER-12-PROFESSIONAL-ETHICS-CHARTER-TEMPLATE.svg)
+
+*بصری معاونت: Professional Ethics Charter Template۔*
