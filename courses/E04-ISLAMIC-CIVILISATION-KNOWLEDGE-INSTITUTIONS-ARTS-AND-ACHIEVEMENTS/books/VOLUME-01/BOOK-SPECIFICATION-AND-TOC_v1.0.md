@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Chapters 01–07 have initial Urdu-first working packages committed; Chapters 08 remain outline-only.** No chapter has scholarly or publication approval. All source and review gates remain open.
+**Status: All seven Volume I chapters have initial Urdu-first working packages committed; 0 approved manuscripts.** No chapter has scholarly or publication approval. All source and review gates remain open.
 
 ## Book Identity
 
@@ -47,7 +47,7 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 ## Current working-manuscript status
 
 - Chapter 01 — *Understanding Civilisation*: initial three-part, twelve-lesson Urdu-first package committed; source and review gates pending. See [Volume I chapter index](chapters/README.md).
-- Chapters 01–07 — initial working packages committed; Chapters 08 — outline-only.
+- Chapters 01–07 — initial working packages committed; all seven Volume I chapters have an initial package.
 - Volume I: 7/7 initial working packages; 0 approved manuscripts.
 
 This status records working drafts only. It does not imply curriculum-owner approval of the proposed volume boundary or parts grouping.
