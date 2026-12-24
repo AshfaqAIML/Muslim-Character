@@ -8,38 +8,38 @@
 </defs>
 <rect width="1200" height="1500" rx="40" fill="url(#bg)"/>
 <rect x="36" y="36" width="1128" height="210" rx="30" fill="url(#hdr)"/>
-<text x="1100" y="112" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="48" font-weight="700" fill="#FFFFFF" text-anchor="end" direction="rtl" unicode-bidi="plaintext">خودمختاری کی تدریجی منتقلی</text>
-<text x="1100" y="174" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="28" fill="#DCEAF0" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ساتھ سیکھنے سے خود ذمہ داری تک — ضرورت پر مشورہ ہمیشہ دستیاب</text>
-<g filter="url(#shadow)" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
+<text x="1100" y="112" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="48" font-weight="700" fill="#FFFFFF" text-anchor="start" direction="rtl" unicode-bidi="plaintext">خودمختاری کی تدریجی منتقلی</text>
+<text x="1100" y="174" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="28" fill="#DCEAF0" text-anchor="start" direction="rtl" unicode-bidi="plaintext">ساتھ سیکھنے سے خود ذمہ داری تک — ضرورت پر مشورہ ہمیشہ دستیاب</text>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
  <rect x="70" y="315" width="1060" height="260" rx="28" fill="#FFFFFF"/>
  <rect x="70" y="315" width="22" height="260" rx="10" fill="#4F8A82"/>
  <circle cx="1020" cy="390" r="44" fill="#DCEBE6"/>
  <text x="1020" y="406" font-size="40" font-weight="700" fill="#285D55" text-anchor="middle">۱</text>
- <text x="930" y="389" font-size="34" font-weight="700" fill="#183B56" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ساتھ مل کر سیکھیں</text>
- <text x="930" y="437" font-size="25" fill="#425866" text-anchor="end" direction="rtl" unicode-bidi="plaintext">والدین طریقہ دکھاتے ہیں؛ نوجوان سوال کرتا اور مشق کرتا ہے۔</text>
+ <text x="930" y="389" font-size="34" font-weight="700" fill="#183B56" text-anchor="start" direction="rtl" unicode-bidi="plaintext">ساتھ مل کر سیکھیں</text>
+ <text x="930" y="437" font-size="25" fill="#425866" text-anchor="start" direction="rtl" unicode-bidi="plaintext">والدین طریقہ دکھاتے ہیں؛ نوجوان سوال کرتا اور مشق کرتا ہے۔</text>
  <rect x="155" y="472" width="775" height="70" rx="16" fill="#EEF5F3"/>
- <text x="900" y="518" font-size="24" fill="#355C56" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مثال: بجٹ پہلی بار ساتھ بنانا، سادہ کھانا پکانا۔</text>
+ <text x="900" y="518" font-size="24" fill="#355C56" text-anchor="start" direction="rtl" unicode-bidi="plaintext">مثال: بجٹ پہلی بار ساتھ بنانا، سادہ کھانا پکانا۔</text>
  <rect x="70" y="615" width="1060" height="260" rx="28" fill="#FFFFFF"/>
  <rect x="70" y="615" width="22" height="260" rx="10" fill="#648BB0"/>
  <circle cx="1020" cy="690" r="44" fill="#E1EAF3"/>
  <text x="1020" y="706" font-size="40" font-weight="700" fill="#315E83" text-anchor="middle">۲</text>
- <text x="930" y="689" font-size="34" font-weight="700" fill="#183B56" text-anchor="end" direction="rtl" unicode-bidi="plaintext">رہنمائی میں خود کریں</text>
- <text x="930" y="737" font-size="25" fill="#425866" text-anchor="end" direction="rtl" unicode-bidi="plaintext">نوجوان خود کام کرتا ہے؛ ضرورت پر والدین مدد یا جانچ کرتے ہیں۔</text>
+ <text x="930" y="689" font-size="34" font-weight="700" fill="#183B56" text-anchor="start" direction="rtl" unicode-bidi="plaintext">رہنمائی میں خود کریں</text>
+ <text x="930" y="737" font-size="25" fill="#425866" text-anchor="start" direction="rtl" unicode-bidi="plaintext">نوجوان خود کام کرتا ہے؛ ضرورت پر والدین مدد یا جانچ کرتے ہیں۔</text>
  <rect x="155" y="772" width="775" height="70" rx="16" fill="#EFF4F8"/>
- <text x="900" y="818" font-size="24" fill="#35536B" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مثال: اپنا لباس دھونا، درخواست کا فارم تیار کرنا۔</text>
+ <text x="900" y="818" font-size="24" fill="#35536B" text-anchor="start" direction="rtl" unicode-bidi="plaintext">مثال: اپنا لباس دھونا، درخواست کا فارم تیار کرنا۔</text>
  <rect x="70" y="915" width="1060" height="260" rx="28" fill="#FFFFFF"/>
  <rect x="70" y="915" width="22" height="260" rx="10" fill="#9A8451"/>
  <circle cx="1020" cy="990" r="44" fill="#F0E9D7"/>
  <text x="1020" y="1006" font-size="40" font-weight="700" fill="#756037" text-anchor="middle">۳</text>
- <text x="930" y="989" font-size="34" font-weight="700" fill="#183B56" text-anchor="end" direction="rtl" unicode-bidi="plaintext">خود ذمہ داری سنبھالیں</text>
- <text x="930" y="1037" font-size="25" fill="#425866" text-anchor="end" direction="rtl" unicode-bidi="plaintext">نوجوان معمول کا کام خود سنبھالتا ہے اور ضرورت پر مشورہ لیتا ہے۔</text>
+ <text x="930" y="989" font-size="34" font-weight="700" fill="#183B56" text-anchor="start" direction="rtl" unicode-bidi="plaintext">خود ذمہ داری سنبھالیں</text>
+ <text x="930" y="1037" font-size="25" fill="#425866" text-anchor="start" direction="rtl" unicode-bidi="plaintext">نوجوان معمول کا کام خود سنبھالتا ہے اور ضرورت پر مشورہ لیتا ہے۔</text>
  <rect x="155" y="1072" width="775" height="70" rx="16" fill="#F6F2E8"/>
- <text x="900" y="1118" font-size="24" fill="#665A3C" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مثال: ماہانہ اخراجات دیکھنا، اپنی تقرری یاد رکھنا۔</text>
+ <text x="900" y="1118" font-size="24" fill="#665A3C" text-anchor="start" direction="rtl" unicode-bidi="plaintext">مثال: ماہانہ اخراجات دیکھنا، اپنی تقرری یاد رکھنا۔</text>
 </g>
 <path d="M600 1188 V1243" stroke="#426D77" stroke-width="8" stroke-linecap="round"/>
 <path d="M578 1223 L600 1248 L622 1223" fill="none" stroke="#426D77" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="70" y="1260" width="1060" height="180" rx="24" fill="#FFF5DF" stroke="#B48B43" stroke-width="3"/>
-<text x="1080" y="1312" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="29" font-weight="700" fill="#694E20" text-anchor="end" direction="rtl" unicode-bidi="plaintext">رفتار ہر فرد کے مطابق بدلتی ہے</text>
-<text x="1080" y="1358" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="23" fill="#624F2F" text-anchor="end" direction="rtl" unicode-bidi="plaintext">نئی مشکل یا ضرورت میں مدد دوبارہ بڑھ سکتی ہے؛ یہ ناکامی نہیں۔</text>
-<text x="1080" y="1402" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="23" fill="#624F2F" text-anchor="end" direction="rtl" unicode-bidi="plaintext">گھر چھوڑنا بالغ ہونے کی شرط نہیں؛ والدین مشورے کے لیے دستیاب رہیں۔</text>
+<text x="1080" y="1312" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="29" font-weight="700" fill="#694E20" text-anchor="start" direction="rtl" unicode-bidi="plaintext">رفتار ہر فرد کے مطابق بدلتی ہے</text>
+<text x="1080" y="1358" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="23" fill="#624F2F" text-anchor="start" direction="rtl" unicode-bidi="plaintext">نئی مشکل یا ضرورت میں مدد دوبارہ بڑھ سکتی ہے؛ یہ ناکامی نہیں۔</text>
+<text x="1080" y="1402" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="23" fill="#624F2F" text-anchor="start" direction="rtl" unicode-bidi="plaintext">گھر چھوڑنا بالغ ہونے کی شرط نہیں؛ والدین مشورے کے لیے دستیاب رہیں۔</text>
 </svg>
