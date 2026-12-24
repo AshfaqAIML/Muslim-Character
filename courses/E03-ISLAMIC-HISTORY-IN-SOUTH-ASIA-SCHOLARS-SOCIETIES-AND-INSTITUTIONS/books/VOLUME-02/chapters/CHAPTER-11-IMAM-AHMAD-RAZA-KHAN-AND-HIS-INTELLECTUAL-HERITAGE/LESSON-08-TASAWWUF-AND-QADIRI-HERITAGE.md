@@ -1,11 +1,38 @@
 # Lesson 08 — Tasawwuf, Qadiri Affiliation and Spiritual Discipline
+# سبق 08 — تصوف، قادری نسبت اور روحانی تربیت
 
-Tasawwuf is a broad tradition of spiritual formation concerned with purification, sincerity, remembrance, moral discipline and the relationship between outward practice and inward character. It developed through many teachers, orders, texts and regional institutions.
+**E03 · Chapter 11 · Part III · expanded Urdu-first lesson**
 
-Biographies describe Ahmad Raza's spiritual relationship with Shah Aal-e-Rasul Marehravi and an affiliation with the Qadiri tradition. Exact wording, dates, authorisation and chain must be checked against reliable biographical sources and documentary evidence. Bay'a, ijazat, khilafat and sajjada-nishini refer to different relationships or responsibilities.
+### تصوف کا بنیادی مفہوم
 
-A spiritual affiliation does not replace legal scholarship. Nor does it prove that every practice associated with every shrine was endorsed. Each practice needs its own evidence and context.
+تصوف اسلامی علمی اور روحانی روایت کا ایک وسیع میدان ہے جس میں تزکیۂ نفس، اخلاص، ذکر، اخلاقی تربیت، عبادت، استاد سے اصلاح اور باطنی و ظاہری عمل کے تعلق پر گفتگو ہوتی ہے۔ تصوف کی تاریخ میں مختلف مشائخ، سلاسل، خانقاہوں، تحریروں اور علاقائی اداروں نے کردار ادا کیا ہے۔ اس لیے تصوف کو کسی ایک ادارے یا ایک رسم تک محدود نہیں کیا جا سکتا۔
 
-Reports of dreams, extraordinary events or miracles may be important to devotional memory, but the textbook must identify their source, date and genre. Never invent details or present unverified accounts as established fact.
+احمد رضا خان کی سوانح میں شاہ آلِ رسول مارہروی سے روحانی تعلق اور سلسلۂ قادریہ سے نسبت کا ذکر ملتا ہے۔ ان تفصیلات کی قطعی تاریخی صورت معلوم کرنے کے لیے متعین سوانحی ایڈیشن، اجازت نامہ، سلسلہ نسب یا متعلقہ اصل دستاویز کا مطالعہ ضروری ہے۔ یہاں کسی غیر مصدقہ تاریخ یا الفاظ کو قطعی صورت میں درج نہیں کیا گیا۔ [S01، S08، P15]
 
-**Questions:** What is the relationship between fiqh and Tasawwuf? Define bay'a, ijazat, khilafat and sajjada-nishini. What evidence verifies a spiritual authorisation?
+### روحانی اصطلاحات کا فرق
+
+**بیعت:** کسی شیخ یا مربی کے ہاتھ پر اصلاح و تربیت کے عہد یا تعلق کا اظہار؛ اس کی صورت اور دائرہ مختلف روایات میں مختلف ہو سکتا ہے۔
+
+**اجازت:** کسی خاص عمل، متن، روایت یا تدریس سے متعلق اجازت۔ اجازت کا دائرہ اصل دستاویز کے الفاظ سے معلوم ہوگا۔
+
+**خلافت:** کسی شیخ کی طرف سے کسی شاگرد کو مخصوص روحانی یا تعلیمی ذمہ داری دینے کا عنوان۔ اس کے مفہوم میں روایت کے لحاظ سے فرق ہو سکتا ہے۔
+
+**سجادہ نشینی:** کسی خانقاہ یا روحانی مرکز کی قیادت یا منصب سے متعلق اصطلاح۔ یہ ہر جگہ ایک ہی نوعیت کی انتظامی یا روحانی ذمہ داری نہیں ہوتی۔
+
+ان اصطلاحات کو باہم خلط ملط نہیں کرنا چاہیے۔ کسی ایک نسبت سے ہر مقامی عمل کی تائید ثابت نہیں ہوتی؛ ہر عمل اور ہر دعوے کی اپنی دلیل اور تاریخی صورت دیکھی جائے۔
+
+### فقہ اور تصوف کا تعلق
+
+فقہ ظاہری اعمال اور شرعی احکام کے علمی مطالعے سے متعلق ہے؛ تصوف نیت، اخلاق، تزکیہ اور روحانی تربیت پر زور دیتا ہے۔ اسلامی علمی روایت میں بہت سے علما نے ان دونوں پہلوؤں کو ایک دوسرے سے مربوط سمجھا۔ لیکن کسی عالم کی صوفیانہ نسبت اس کے تمام فقہی یا سماجی افکار کو خود بخود ثابت نہیں کرتی، اور نہ کسی خاص خانقاہ سے منسوب ہر عمل کو اس عالم کا اپنا عمل قرار دیا جا سکتا ہے۔
+
+### خواب، کرامت اور سوانحی روایت
+
+سوانح میں خواب، کرامات یا غیر معمولی واقعات کا ذکر مل سکتا ہے۔ ان کا مطالعہ دو پہلوؤں سے کیا جا سکتا ہے: ایک، یہ روایت کسی جماعت کی روحانی یادداشت میں کیا مقام رکھتی ہے؛ دوسرا، اس واقعے کی تاریخی شہادت کیا ہے؟ اگر واقعہ بعد کے سوانحی بیان میں موجود ہو تو اسے اسی حیثیت سے لکھیں۔ غیر مصدقہ واقعے کو معاصر دستاویز کا درجہ نہ دیں۔
+
+### اس سبق کا خلاصہ
+
+روحانی نسبت، اجازت، خلافت اور خانقاہی منصب کے معانی الگ الگ ہیں۔ احمد رضا خان کی قادری نسبت کا مطالعہ معتبر سوانح اور اصل دستاویزات سے ہونا چاہیے۔ تصوف کو اخلاقی تربیت، علمی روایت اور تاریخی اداروں کے ساتھ سمجھنا زیادہ مفید ہے۔
+
+**تحقیقی سرگرمی:** ایک روحانی اصطلاح منتخب کریں اور اس کی تعریف دو معتبر علمی ماخذوں سے موازنہ کریں۔ پھر بتائیں کہ کسی خاص تاریخی دعوے کو ثابت کرنے کے لیے کون سی دستاویز درکار ہوگی۔
+
+---
