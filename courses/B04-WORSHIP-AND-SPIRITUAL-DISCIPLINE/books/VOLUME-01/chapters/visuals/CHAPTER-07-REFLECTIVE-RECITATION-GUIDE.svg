@@ -13,38 +13,38 @@
 
   <rect x="180" y="165" width="1040" height="125" rx="24" class="card"/>
   <circle cx="260" cy="228" r="34" class="accent"/><text x="260" y="239" text-anchor="middle" class="num">1</text>
-  <text x="1120" y="215" text-anchor="end" class="head ink" direction="rtl">درست متن سے تلاوت</text>
-  <text x="1120" y="253" text-anchor="end" class="body muted" direction="rtl">معتبر مصحف سے پڑھیں؛ تلفظ میں دشواری ہو تو استاد سے مدد لیں۔</text>
+  <text x="1120" y="215" text-anchor="start" class="head ink" direction="rtl">درست متن سے تلاوت</text>
+  <text x="1120" y="253" text-anchor="start" class="body muted" direction="rtl">معتبر مصحف سے پڑھیں؛ تلفظ میں دشواری ہو تو استاد سے مدد لیں۔</text>
 
   <path class="line" d="M700 290 V325"/>
   <rect x="180" y="325" width="1040" height="125" rx="24" class="card"/>
   <circle cx="260" cy="388" r="34" class="accent"/><text x="260" y="399" text-anchor="middle" class="num">2</text>
-  <text x="1120" y="375" text-anchor="end" class="head ink" direction="rtl">منظور شدہ ترجمہ</text>
-  <text x="1120" y="413" text-anchor="end" class="body muted" direction="rtl">ترجمہ پڑھیں اور یاد رکھیں کہ یہ عربی متن کا بدل نہیں۔</text>
+  <text x="1120" y="375" text-anchor="start" class="head ink" direction="rtl">منظور شدہ ترجمہ</text>
+  <text x="1120" y="413" text-anchor="start" class="body muted" direction="rtl">ترجمہ پڑھیں اور یاد رکھیں کہ یہ عربی متن کا بدل نہیں۔</text>
 
   <path class="line" d="M700 450 V485"/>
   <rect x="180" y="485" width="1040" height="125" rx="24" class="card"/>
   <circle cx="260" cy="548" r="34" class="accent"/><text x="260" y="559" text-anchor="middle" class="num">3</text>
-  <text x="1120" y="535" text-anchor="end" class="head ink" direction="rtl">سیاق اور تفسیر</text>
-  <text x="1120" y="573" text-anchor="end" class="body muted" direction="rtl">آس پاس کی آیات دیکھیں؛ مشکل معنی کے لیے معتبر تفسیر لیں۔</text>
+  <text x="1120" y="535" text-anchor="start" class="head ink" direction="rtl">سیاق اور تفسیر</text>
+  <text x="1120" y="573" text-anchor="start" class="body muted" direction="rtl">آس پاس کی آیات دیکھیں؛ مشکل معنی کے لیے معتبر تفسیر لیں۔</text>
 
   <path class="line" d="M700 610 V645"/>
   <rect x="180" y="645" width="1040" height="125" rx="24" class="card"/>
   <circle cx="260" cy="708" r="34" class="accent"/><text x="260" y="719" text-anchor="middle" class="num">4</text>
-  <text x="1120" y="695" text-anchor="end" class="head ink" direction="rtl">غور و فکر کا سوال</text>
-  <text x="1120" y="733" text-anchor="end" class="body muted" direction="rtl">آیت کا بنیادی پیغام کیا ہے؟ یہ کس ذمہ داری کی یاد دلاتی ہے؟</text>
+  <text x="1120" y="695" text-anchor="start" class="head ink" direction="rtl">غور و فکر کا سوال</text>
+  <text x="1120" y="733" text-anchor="start" class="body muted" direction="rtl">آیت کا بنیادی پیغام کیا ہے؟ یہ کس ذمہ داری کی یاد دلاتی ہے؟</text>
 
   <path class="line" d="M700 770 V805"/>
   <rect x="180" y="805" width="1040" height="125" rx="24" class="card"/>
   <circle cx="260" cy="868" r="34" class="accent"/><text x="260" y="879" text-anchor="middle" class="num">5</text>
-  <text x="1120" y="855" text-anchor="end" class="head ink" direction="rtl">ایک مناسب عملی قدم</text>
-  <text x="1120" y="893" text-anchor="end" class="body muted" direction="rtl">واضح ہدایت کے مطابق چھوٹا، جائز اور حقیقت پسندانہ عمل چنیں۔</text>
+  <text x="1120" y="855" text-anchor="start" class="head ink" direction="rtl">ایک مناسب عملی قدم</text>
+  <text x="1120" y="893" text-anchor="start" class="body muted" direction="rtl">واضح ہدایت کے مطابق چھوٹا، جائز اور حقیقت پسندانہ عمل چنیں۔</text>
 
   <path class="line" d="M700 930 V965"/>
   <rect x="180" y="965" width="1040" height="125" rx="24" class="accent"/>
   <circle cx="260" cy="1028" r="34" fill="#fff" stroke="#779488" stroke-width="2"/><text x="260" y="1039" text-anchor="middle" class="num">6</text>
-  <text x="1120" y="1015" text-anchor="end" class="head ink" direction="rtl">ضرورت پر اہلِ علم سے سوال</text>
-  <text x="1120" y="1053" text-anchor="end" class="body muted" direction="rtl">ذاتی خیال کو قطعی تفسیر یا شرعی حکم نہ بنائیں۔</text>
+  <text x="1120" y="1015" text-anchor="start" class="head ink" direction="rtl">ضرورت پر اہلِ علم سے سوال</text>
+  <text x="1120" y="1053" text-anchor="start" class="body muted" direction="rtl">ذاتی خیال کو قطعی تفسیر یا شرعی حکم نہ بنائیں۔</text>
 
   <text x="700" y="1150" text-anchor="middle" class="subtitle muted" direction="rtl">تدبر ذاتی غور ہے؛ معتبر تفسیر اور اہلِ علم کی رہنمائی اپنی جگہ ضروری ہے۔</text>
 </svg>
