@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 5
 - **Target Learner:** 10–18
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** First learner manuscript drafted — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Chapter outline retained; first learner manuscript now drafted.** The separate manuscript, answer key and source register are linked below. No chapter has been reviewed or approved by qualified scholars.
 
 ## Chapter Purpose
 
@@ -83,7 +83,7 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 *منصوبہ جاتی بصری خاکہ: مصحف کی بنیادی ساخت اور سورت کے بارے میں معلومات درج کرنے کا نمونہ۔*
 
-> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+> **منصوبہ جاتی حیثیت:** یہ بصری اثاثہ اصل میں chapter outline کے لیے تیار کیا گیا تھا۔ اسے learner manuscript میں planning-stage visual کے طور پر link کیا گیا ہے؛ اس کے متن، flow، RTL layout اور visual clarity کی الگ جانچ ابھی باقی ہے۔
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
@@ -97,12 +97,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: First Urdu-first learner draft created — [open Chapter 05 manuscript](../chapters/CHAPTER-05-THE-ORGANISATION-OF-THE-QURAN.md)
+- Separate answer key: First draft created — [open answer key](../chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- Source register: Initial register created — [open source register](../reviews/CHAPTER-05-SOURCE-REGISTER_v1.0.md)
+- Source collation: Pending — selected printed Mushaf, verse-count convention and classical editions not yet locked
+- Scholarly review: Pending — specialists in Qur'anic studies, Qira'at and Hanafi fiqh required
+- Educational review: Pending — learner pilot required
+- Editorial and language review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
