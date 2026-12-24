@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 14
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first working package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-first working book package committed on main — review pending.** The package includes a continuous three-part reading edition, twelve individual lessons, plan, instructor guide, preliminary source register, pending-work checklist and two original SVG source visuals. No scholarly approval or publication release is implied.
 
 ## Chapter Purpose
 
@@ -89,12 +89,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
+- Learner manuscript: Initial working edition committed
+- Twelve individual lessons: Committed
+- Preliminary source register: Committed; all entries UNVERIFIED
 - Source collation: Not started
 - Scholarly review: Not started
 - Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Editorial and Urdu review: Not started
+- Visual source files: Two committed; XML/render/accessibility checks pending
+- DOCX/PDF and LMS production: Not started
+- Publication: Not approved
 
 ## Editorial Notes
 
