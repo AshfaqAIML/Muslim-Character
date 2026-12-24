@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">جانچو، اختیار کرو، بہتر بناؤ — علمی امتزاج کا طریقہ</title>
+<desc id="desc">چار مرحلوں پر مشتمل تعلیمی کارڈ: ماخذ اور دعوے کی جانچ، مقامی حالات اور مقصد کا جائزہ، مناسب صورت میں اختیار، اور شواہد سے بہتری۔ یہ کتابی تدریسی ماڈل ہے، کسی تاریخی شخصیت کا لفظی فارمولا نہیں۔</desc>
+<defs><style>
+.bg{fill:#f7f5f0}.card{fill:#fff;stroke:#5b6874;stroke-width:2}.head{font:700 31px sans-serif;fill:#1d344c}.step{font:700 27px sans-serif;fill:#17324d}.body{font:18px sans-serif;fill:#3e4a57}.foot{font:15px sans-serif;fill:#5a6570}.num{font:700 34px sans-serif;fill:#fff}
+</style></defs>
+<rect width="1200" height="850" class="bg"/>
+<text x="60" y="62" class="head">Assess · Adopt · Improve / جانچو · اختیار کرو · بہتر بناؤ</text>
+<text x="60" y="98" class="foot">A teaching model for responsible knowledge synthesis — not a verbatim historical formula</text>
+<rect x="60" y="145" width="1080" height="145" rx="22" class="card"/>
+<circle cx="125" cy="215" r="39" fill="#315879"/><text x="125" y="227" text-anchor="middle" class="num">1</text>
+<text x="195" y="198" class="step">جانچو — Check the source and the claim</text>
+<text x="195" y="238" class="body">مصنف، زمانہ، زبان، مقصد، ثبوت اور دعوے کی حد معلوم کرو۔</text>
+<text x="195" y="268" class="foot">Who produced it? What does the evidence actually establish?</text>
+<rect x="60" y="320" width="1080" height="145" rx="22" class="card"/>
+<circle cx="125" cy="390" r="39" fill="#80643b"/><text x="125" y="402" text-anchor="middle" class="num">2</text>
+<text x="195" y="373" class="step">سیاق سمجھو — Understand purpose and context</text>
+<text x="195" y="413" class="body">مقامی ضرورت، آب و ہوا، وسائل، اخلاقی اثر اور صارف کو دیکھو۔</text>
+<text x="195" y="443" class="foot">A method useful in one place may fail elsewhere.</text>
+<rect x="60" y="495" width="1080" height="145" rx="22" class="card"/>
+<circle cx="125" cy="565" r="39" fill="#47755e"/><text x="125" y="577" text-anchor="middle" class="num">3</text>
+<text x="195" y="548" class="step">اختیار کرو — Adopt appropriately</text>
+<text x="195" y="588" class="body">قابلِ اعتماد اور موزوں حصے کو واضح مقصد اور ذمہ داری کے ساتھ اپناؤ۔</text>
+<text x="195" y="618" class="foot">Selection is not blind imitation; it requires judgement.</text>
+<rect x="60" y="670" width="1080" height="145" rx="22" class="card"/>
+<circle cx="125" cy="740" r="39" fill="#805b76"/><text x="125" y="752" text-anchor="middle" class="num">4</text>
+<text x="195" y="723" class="step">بہتر بناؤ — Improve and document</text>
+<text x="195" y="763" class="body">نئے شواہد، تجربے اور تنقید سے اصلاح کرو؛ تبدیلی کا ریکارڈ رکھو۔</text>
+<text x="195" y="793" class="foot">Credit prior knowledge and state what remains uncertain.</text>
+</svg>
