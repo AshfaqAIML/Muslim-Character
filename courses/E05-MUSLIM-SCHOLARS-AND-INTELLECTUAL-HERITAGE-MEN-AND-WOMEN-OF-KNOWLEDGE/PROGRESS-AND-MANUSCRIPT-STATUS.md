@@ -2,16 +2,16 @@
 
 **Course:** Muslim Scholars and Intellectual Heritage: Men and Women of Knowledge  
 **As of:** 25 December 2026  
-**Status:** Eleven working chapter packages generated; no chapter approved.
+**Status:** Twelve working chapter packages generated; no chapter approved.
 
 ## Chapter frontier
 
 | Volume | Course chapters | Working packages | Approved manuscripts |
 |---|---:|---:|---:|
 | I — Classical Sunni Scholars and Schools | 1–10 | 10 / 10 | 0 |
-| II — Women Scholars and Islamic Educational Heritage | 11–13 | 1 / 3 | 0 |
+| II — Women Scholars and Islamic Educational Heritage | 11–13 | 2 / 3 | 0 |
 | III — South Asian Scholars, Spiritual Traditions and Modern Scholarship | 14–19 | 0 / 6 | 0 |
-| **Total** | **1–19** | **11 / 19** | **0 / 19** |
+| **Total** | **1–19** | **12 / 19** | **0 / 19** |
 
 ## Generated packages
 
@@ -82,10 +82,17 @@
 - Pending-work checklist; two original SVGs embedded as relative links in the expanded reading edition.
 - Historical cautions: counts from Sayeed, Nadwi and the 2025 study are not additive and measure different groups/corpora; Sayeed's 112 women not listed in *Taqrib* are not 112 female Companions; only nine in that group were identified as Companions; distinguish transmission from legal testimony; describe changes over generations without claiming either total absence or uninterrupted equal participation.
 
+### Chapter 12 — Women Hadith Scholars
+- 12 Urdu-first lessons; 13,737-character expanded reading edition; book plan; instructor guide; separate answer key.
+- Preliminary source register: 30 entries; all UNVERIFIED (S05/S30 are duplicate records for one reference work and must be consolidated).
+- Two original SVG learning diagrams: scholarly-network research map and blank ijaza-document reading guide; source structure checked, browser RTL/mobile QA pending.
+- Scope: classical women hadith scholars, teaching circles, transmission methods, ijaza documents and biographical source criticism; not a repeat of Chapter 11's early transmitter counts.
+- No chapter approval is claimed. Source collation, specialist review, Urdu proofreading, visual QA, document production and publication gates remain open.
+
 ## Open gates
 
 All selected editions/page references, hadith matn/isnad/grading review, kalam/aqida/usul/fiqh specialist review, early Islamic history specialist review, manuscript/textual-history checks, South Asian scholarly-history review, educational pilot, Urdu proofreading, safeguarding review, SVG visual QA, DOCX/PDF production, LMS/CMS integration and publication approval remain open. These are first working drafts only.
 
 ## Continuation rule
 
-Before producing Chapter 12, re-read the live course architecture, Volume II book specification, Chapter 12 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.
+Before producing Chapter 13, re-read the live course architecture, Volume II book specification, Chapter 13 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.
