@@ -846,3 +846,13 @@ sin(	heta)=rac{	ext{مقابل ضلع}}{	ext{وتر}}
 ## اشاعتی حیثیت
 
 یہ ابتدائی اردو-اول ورکنگ مسودہ ہے، منظور شدہ کتاب نہیں۔ source register کے تمام اندراجات UNVERIFIED ہیں۔ الخوارزمی کی کتاب کے منتخب critical editions، ہندوستانی حساب کے متون، الاقلیدسی، الکاشی، مثلثیات اور قبلہ کے علمی مطالعات کی page-level collation، فرائض کی Hanafi specialist review، اردو proof-reading، تعلیمی جائزہ، SVG XML/render/accessibility review، DOCX/PDF تیاری، LMS integration اور curriculum-owner publication approval باقی ہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![ریاضی کے ذریعے وراثتی مسئلے کو سمجھنے کی مشقی ورک شیٹ](VISUAL-INHERITANCE-PROBLEM-WORKSHEET.svg)
+
+*ریاضی کے ذریعے وراثتی مسئلے کو سمجھنے کی مشقی ورک شیٹ۔*
+
+![ریاضی کے تاریخی ارتقا کی منتخب زمانی ترتیب](VISUAL-MATHEMATICS-TIMELINE.svg)
+
+*ریاضی کے تاریخی ارتقا کی منتخب زمانی ترتیب۔*
