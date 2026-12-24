@@ -238,6 +238,18 @@
 - دھمکی، تشدد، جبر، استحصال یا خوف کی علامت کو محض communication gap نہ کہیں۔ ادارے کے حفاظتی طریقہ کار پر عمل کریں؛ خود تفتیش یا غیر محفوظ ثالثی نہ کریں۔
 - یہ باب ازدواجی مشاورت، نفسیاتی علاج، قانونی مشورے یا ہنگامی مدد کا متبادل نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Expectation Alignment Worksheet](visuals/CHAPTER-07-EXPECTATION-ALIGNMENT-WORKSHEET.svg)
+
+*بصری معاونت: Expectation Alignment Worksheet۔*
+
+![Diagram: Weekly Check In Agenda](visuals/CHAPTER-07-WEEKLY-CHECK-IN-AGENDA.svg)
+
+*بصری معاونت: Weekly Check In Agenda۔*
+
 ## حوالہ جاتی حیثیت
 
 اس باب کے تمام قرآنی، حدیثی اور فقہی اندراجات ابتدائی تحقیقی رہنما ہیں۔ وہ **UNVERIFIED** ہیں، جب تک منتخب مطبوعہ مصادر، اصل عبارت، ترجمہ، سیاق، متعلقہ شرح اور اہلِ علم کی جانچ درج نہ ہو۔ کسی غیر مصدقہ روایت یا صفحہ نمبر کو تدریس میں مستند حوالہ بنا کر استعمال نہ کیا جائے۔

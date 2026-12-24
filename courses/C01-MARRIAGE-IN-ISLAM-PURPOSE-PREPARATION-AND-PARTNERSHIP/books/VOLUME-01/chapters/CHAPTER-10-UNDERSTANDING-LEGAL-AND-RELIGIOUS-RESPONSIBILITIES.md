@@ -193,6 +193,18 @@
 6. نکاح نامے پر دستخط سے پہلے کن امور کو جانچنا چاہیے؟
 7. کسی حساس شناختی دستاویز کو غیر محفوظ جگہ پر شیئر کرنے کے کیا خطرات ہیں؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Marriage Documents And Protection Checklist](visuals/CHAPTER-10-MARRIAGE-DOCUMENTS-AND-PROTECTION-CHECKLIST.svg)
+
+*بصری معاونت: Marriage Documents And Protection Checklist۔*
+
+![Diagram: Mutual Rights And Responsibilities](visuals/CHAPTER-10-MUTUAL-RIGHTS-AND-RESPONSIBILITIES.svg)
+
+*بصری معاونت: Mutual Rights And Responsibilities۔*
+
 ## ماخذی اور ادارتی نوٹ
 
 قرآنی حوالہ جات اور کلاسیکی فقہی کتب تحقیق کے لیے درج ہیں؛ کوئی غیر مصدقہ عربی متن، ترجمہ، حدیث یا صفحہ نمبر بطور مستند اقتباس پیش نہیں کیا گیا۔ قانونی مثالوں کے لیے India Code، جموں و کشمیر حکومت کے سروس پورٹل اور سرکاری SOP کی نشاندہی کی گئی ہے۔ J&K Muslim Marriages Registration Act, 1981 کے دستیاب متن میں نفاذ کے لیے الگ Gazette notification کی شرط اور “yet to be enforced” کا حاشیہ موجود ہے؛ اس کی موجودہ حیثیت پر حتمی دعویٰ مقامی قانونی reviewer کے بغیر نہ کیا جائے۔

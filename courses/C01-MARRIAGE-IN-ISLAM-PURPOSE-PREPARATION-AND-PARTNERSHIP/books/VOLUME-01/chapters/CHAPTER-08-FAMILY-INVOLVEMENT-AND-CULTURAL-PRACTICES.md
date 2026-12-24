@@ -182,6 +182,18 @@
 - اگر طالب علم خوف، دھمکی یا تشدد ظاہر کرے تو ادارے کے safeguarding طریقہ کار پر عمل کریں؛ خود تفتیش یا غیر محفوظ خاندانی ثالثی نہ کریں۔
 - یہ باب قانونی مشورے، نفسیاتی علاج یا ہنگامی حفاظتی مدد کا متبادل نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Family Boundary Map](visuals/CHAPTER-08-FAMILY-BOUNDARY-MAP.svg)
+
+*بصری معاونت: Family Boundary Map۔*
+
+![Diagram: Wedding Culture Audit Checklist](visuals/CHAPTER-08-WEDDING-CULTURE-AUDIT-CHECKLIST.svg)
+
+*بصری معاونت: Wedding Culture Audit Checklist۔*
+
 ## حوالہ جاتی حیثیت
 
 اس باب کے تمام قرآنی، حدیثی اور فقہی اندراجات ابتدائی تحقیقی رہنما ہیں۔ وہ **UNVERIFIED** ہیں، جب تک منتخب مطبوعہ مصادر، اصل عبارت، ترجمہ، سیاق، متعلقہ شرح اور اہلِ علم کی جانچ درج نہ ہو۔ کوئی غیر مصدقہ روایت، صفحہ نمبر یا فقہی حکم مستند حوالہ بنا کر استعمال نہ کیا جائے۔

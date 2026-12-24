@@ -227,6 +227,18 @@
 6. تحریری نوٹس اور باہمی اتفاق میں کیا فرق ہے؟
 7. دینی، قانونی، طبی اور نفسیاتی مشورے کے لیے متعلقہ اہل افراد سے رجوع کیوں ضروری ہے؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Conversation Outcome Guide](visuals/CHAPTER-09-CONVERSATION-OUTCOME-GUIDE.svg)
+
+*بصری معاونت: Conversation Outcome Guide۔*
+
+![Diagram: Premarital Conversation Checklist](visuals/CHAPTER-09-PREMARITAL-CONVERSATION-CHECKLIST.svg)
+
+*بصری معاونت: Premarital Conversation Checklist۔*
+
 ## ماخذی اور ادارتی نوٹ
 
 اس باب کے ساتھ منسلک ماخذی رجسٹر میں قرآنی، حدیثی، فقہی اور جدید تعلیمی مواد صرف تحقیق کے لیے درج ہے۔ تمام اندراجات **UNVERIFIED** ہیں۔ کسی آیت، حدیث، فقہی حکم، قانونی تقاضے یا ماہرین کے اتفاق کا دعویٰ اس وقت تک شائع نہ کیا جائے جب تک اصل ماخذ، درست سیاق، ترجمہ/ایڈیشن اور متعلقہ اہل reviewer سے تصدیق نہ ہو۔ اس باب میں کسی حدیث کا لفظی اقتباس یا نمبر بطور مصدقہ پیش نہیں کیا گیا۔

@@ -170,6 +170,18 @@
 | بجٹ | آمدنی اور اخراجات کی منصوبہ بندی |
 | ہنگامی فنڈ | غیر متوقع ضروری اخراجات کے لیے محفوظ رقم |
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Mahr Explainer Card](visuals/CHAPTER-06-MAHR-EXPLAINER-CARD.svg)
+
+*بصری معاونت: Mahr Explainer Card۔*
+
+![Diagram: Wedding And First Year Budget Template](visuals/CHAPTER-06-WEDDING-AND-FIRST-YEAR-BUDGET-TEMPLATE.svg)
+
+*بصری معاونت: Wedding And First Year Budget Template۔*
+
 ## حوالہ جاتی حیثیت اور نظرثانی
 
 قرآنی حوالے اور احادیث اس مسودے میں براہِ راست متن کے طور پر نقل نہیں کیے گئے۔ مہر، نفقہ، ذاتی ملکیت، سادہ شادی اور مالی ذمہ داریوں کے متعلق آیات، روایات اور حنفی فقہی تفصیلات کو منتخب مطبوعہ مصادر سے جانچنا باقی ہے۔ تمام ماخذی اندراجات **UNVERIFIED** ہیں۔
