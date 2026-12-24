@@ -8,7 +8,15 @@
 | 01 | Early Muslim Contacts With South Asia | [Manuscript](./CHAPTER-01-EARLY-MUSLIM-CONTACTS-WITH-SOUTH-ASIA.md) | [Answer key](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | Initial Urdu-first editorial package; source collation and review pending |
 | 02 | Trade, Travel and Religious Networks | [Manuscript](./CHAPTER-02-TRADE-TRAVEL-AND-RELIGIOUS-NETWORKS.md) | [Answer key](./answer-keys/CHAPTER-02-ANSWER-KEY.md) | Initial Urdu-first editorial package; source collation and review pending |
 | 03 | The Delhi Sultanate | [Manuscript](./CHAPTER-03-THE-DELHI-SULTANATE.md) | [Answer key](./answer-keys/CHAPTER-03-ANSWER-KEY.md) | Initial detailed Urdu-first package; source collation and review pending |
-| 04 | The Mughal Empire | Outline only | — | Planned |
+| 04 | The Mughal Empire | [Manuscript](./CHAPTER-04-THE-MUGHAL-EMPIRE.md) | [Answer key](./answer-keys/CHAPTER-04-ANSWER-KEY.md) | Initial detailed Urdu-first package; source collation and review pending |
+
+## Chapter 04 supporting files
+
+- [Preliminary source register](./source-registers/CHAPTER-04-SOURCE-REGISTER.md) — all entries UNVERIFIED
+- [Production README](./CHAPTER-04-README.md)
+- [Pending-work checklist](./pending-work/CHAPTER-04-PENDING-WORK.md)
+- [Mughal dynastic timeline (SVG)](./visuals/CHAPTER-04-MUGHAL-DYNASTIC-TIMELINE.svg)
+- [Institutions and cultural exchange (SVG)](./visuals/CHAPTER-04-INSTITUTIONS-AND-CULTURAL-EXCHANGE.svg)
 
 ## Chapter 01 supporting files
 
@@ -34,4 +42,4 @@
 - [Merchant and pilgrimage corridors (SVG)](./visuals/CHAPTER-02-MERCHANT-AND-PILGRIMAGE-CORRIDORS.svg)
 - [Khanqah and network model (SVG)](./visuals/CHAPTER-02-KHANQAH-AND-NETWORK-MODEL.svg)
 
-**Volume status:** 3/4 initial learner packages. 0 approved manuscripts. D-03 and D-04 remain open.
+**Volume status:** 4/4 initial learner packages. 0 approved manuscripts. D-03 and D-04 remain open.
