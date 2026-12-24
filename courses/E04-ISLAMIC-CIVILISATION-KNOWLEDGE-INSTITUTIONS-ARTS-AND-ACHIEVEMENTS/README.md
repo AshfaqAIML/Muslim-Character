@@ -22,7 +22,7 @@ This is the E04 course architecture and manuscript workspace. **Chapters 01–02
 - [Pending-work checklist](books/VOLUME-01/chapters/CHAPTER-01-UNDERSTANDING-CIVILISATION/PENDING-WORK.md)
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 
-**Progress:** 1/18 learner working manuscripts, 1/18 instructor answer keys, 1/18 preliminary source registers, 2 SVG source assets; 0 approved manuscripts. Source collation, specialist and educational review, Urdu proofing, SVG inspection, DOCX/PDF, LMS and publication gates remain open.
+**Progress:** 2/18 learner working manuscripts, 2/18 instructor answer keys, 2/18 preliminary source registers, 4 SVG source assets; 0 approved manuscripts. Source collation, specialist and educational review, Urdu proofing, SVG inspection, DOCX/PDF, LMS and publication gates remain open.
 
 ## Chapter 02 — The Foundations of Islamic Civilisation
 
