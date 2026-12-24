@@ -9,35 +9,51 @@
   <g font-family="Noto Naskh Arabic, Arial, sans-serif">
     <rect x="90" y="180" width="530" height="290" rx="20" fill="#eef6f2" stroke="#a9c9b9" stroke-width="3"/>
     <text x="355" y="227" text-anchor="middle" font-size="31" fill="#174b38" direction="rtl">گھر اور خاندان</text>
-    <g font-size="23" fill="#264b3b">
-      <text x="570" y="280" text-anchor="end" direction="rtl">☐ احترام سے بات کرنا</text>
-      <text x="570" y="330" text-anchor="end" direction="rtl">☐ مناسب گھر کے کام میں مدد</text>
-      <text x="570" y="380" text-anchor="end" direction="rtl">☐ امانت اور وعدے کا خیال</text>
-      <text x="570" y="430" text-anchor="end" direction="rtl">☐ غلطی پر اصلاح کی کوشش</text>
+    <g font-size="20" fill="#264b3b">
+      <rect x="586" y="263" width="18" height="18" rx="3" fill="#ffffff" stroke="#6e9c86" stroke-width="2"/>
+      <rect x="586" y="313" width="18" height="18" rx="3" fill="#ffffff" stroke="#6e9c86" stroke-width="2"/>
+      <rect x="586" y="363" width="18" height="18" rx="3" fill="#ffffff" stroke="#6e9c86" stroke-width="2"/>
+      <rect x="586" y="413" width="18" height="18" rx="3" fill="#ffffff" stroke="#6e9c86" stroke-width="2"/>
+      <text x="350" y="280" text-anchor="middle" direction="rtl">احترام سے بات کرنا</text>
+      <text x="350" y="330" text-anchor="middle" direction="rtl">مناسب گھر کے کام میں مدد</text>
+      <text x="350" y="380" text-anchor="middle" direction="rtl">امانت اور وعدے کا خیال</text>
+      <text x="350" y="430" text-anchor="middle" direction="rtl">غلطی پر اصلاح کی کوشش</text>
     </g>
     <rect x="680" y="180" width="530" height="290" rx="20" fill="#eef3fb" stroke="#b5c5e0" stroke-width="3"/>
     <text x="945" y="227" text-anchor="middle" font-size="31" fill="#243e69" direction="rtl">پڑوسی اور کمیونٹی</text>
-    <g font-size="23" fill="#2b3d5d">
-      <text x="1160" y="280" text-anchor="end" direction="rtl">☐ بلاوجہ تکلیف نہ دینا</text>
-      <text x="1160" y="330" text-anchor="end" direction="rtl">☐ مشترکہ جگہ کا خیال</text>
-      <text x="1160" y="380" text-anchor="end" direction="rtl">☐ ضرورت پر مناسب مدد</text>
-      <text x="1160" y="430" text-anchor="end" direction="rtl">☐ عزت اور رازداری کا احترام</text>
+    <g font-size="20" fill="#2b3d5d">
+      <rect x="1176" y="263" width="18" height="18" rx="3" fill="#ffffff" stroke="#8298c2" stroke-width="2"/>
+      <rect x="1176" y="313" width="18" height="18" rx="3" fill="#ffffff" stroke="#8298c2" stroke-width="2"/>
+      <rect x="1176" y="363" width="18" height="18" rx="3" fill="#ffffff" stroke="#8298c2" stroke-width="2"/>
+      <rect x="1176" y="413" width="18" height="18" rx="3" fill="#ffffff" stroke="#8298c2" stroke-width="2"/>
+      <text x="940" y="280" text-anchor="middle" direction="rtl">بلاوجہ تکلیف نہ دینا</text>
+      <text x="940" y="330" text-anchor="middle" direction="rtl">مشترکہ جگہ کا خیال</text>
+      <text x="940" y="380" text-anchor="middle" direction="rtl">ضرورت پر مناسب مدد</text>
+      <text x="940" y="430" text-anchor="middle" direction="rtl">عزت اور رازداری کا احترام</text>
     </g>
     <rect x="90" y="510" width="530" height="290" rx="20" fill="#fff7e9" stroke="#e7d2a6" stroke-width="3"/>
     <text x="355" y="557" text-anchor="middle" font-size="31" fill="#76551e" direction="rtl">تجارت اور کام</text>
-    <g font-size="23" fill="#76551e">
-      <text x="570" y="610" text-anchor="end" direction="rtl">☐ قیمت اور معیار درست بتانا</text>
-      <text x="570" y="660" text-anchor="end" direction="rtl">☐ عیب نہ چھپانا</text>
-      <text x="570" y="710" text-anchor="end" direction="rtl">☐ وعدہ اور وقت پورا کرنا</text>
-      <text x="570" y="760" text-anchor="end" direction="rtl">☐ دوسرے کا کام اپنے نام نہ کرنا</text>
+    <g font-size="20" fill="#76551e">
+      <rect x="586" y="593" width="18" height="18" rx="3" fill="#ffffff" stroke="#d0b26f" stroke-width="2"/>
+      <rect x="586" y="643" width="18" height="18" rx="3" fill="#ffffff" stroke="#d0b26f" stroke-width="2"/>
+      <rect x="586" y="693" width="18" height="18" rx="3" fill="#ffffff" stroke="#d0b26f" stroke-width="2"/>
+      <rect x="586" y="743" width="18" height="18" rx="3" fill="#ffffff" stroke="#d0b26f" stroke-width="2"/>
+      <text x="350" y="610" text-anchor="middle" direction="rtl">قیمت اور معیار درست بتانا</text>
+      <text x="350" y="660" text-anchor="middle" direction="rtl">عیب نہ چھپانا</text>
+      <text x="350" y="710" text-anchor="middle" direction="rtl">وعدہ اور وقت پورا کرنا</text>
+      <text x="350" y="760" text-anchor="middle" direction="rtl">دوسرے کا کام اپنے نام نہ کرنا</text>
     </g>
     <rect x="680" y="510" width="530" height="290" rx="20" fill="#f1effb" stroke="#c3b8e0" stroke-width="3"/>
     <text x="945" y="557" text-anchor="middle" font-size="31" fill="#463b70" direction="rtl">ضرورت مند اور کمزور افراد</text>
-    <g font-size="23" fill="#51477a">
-      <text x="1160" y="610" text-anchor="end" direction="rtl">☐ استطاعت کے مطابق مدد</text>
-      <text x="1160" y="660" text-anchor="end" direction="rtl">☐ عزتِ نفس محفوظ رکھنا</text>
-      <text x="1160" y="710" text-anchor="end" direction="rtl">☐ ذاتی معلومات نہ پھیلانا</text>
-      <text x="1160" y="760" text-anchor="end" direction="rtl">☐ محفوظ مدد تک رہنمائی</text>
+    <g font-size="20" fill="#51477a">
+      <rect x="1176" y="593" width="18" height="18" rx="3" fill="#ffffff" stroke="#a89bcf" stroke-width="2"/>
+      <rect x="1176" y="643" width="18" height="18" rx="3" fill="#ffffff" stroke="#a89bcf" stroke-width="2"/>
+      <rect x="1176" y="693" width="18" height="18" rx="3" fill="#ffffff" stroke="#a89bcf" stroke-width="2"/>
+      <rect x="1176" y="743" width="18" height="18" rx="3" fill="#ffffff" stroke="#a89bcf" stroke-width="2"/>
+      <text x="940" y="610" text-anchor="middle" direction="rtl">استطاعت کے مطابق مدد</text>
+      <text x="940" y="660" text-anchor="middle" direction="rtl">عزتِ نفس محفوظ رکھنا</text>
+      <text x="940" y="710" text-anchor="middle" direction="rtl">ذاتی معلومات نہ پھیلانا</text>
+      <text x="940" y="760" text-anchor="middle" direction="rtl">محفوظ مدد تک رہنمائی</text>
     </g>
   </g>
   <rect x="100" y="830" width="1100" height="58" rx="14" fill="#18243b"/>
