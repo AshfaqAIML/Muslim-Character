@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">چار ائمہ کا زمانی اور علمی خاکہ</title>
+<desc id="desc">چار ائمہ کے ہجری اور عیسوی ادوار، بنیادی علمی شہروں اور چند معروف استاد شاگرد روابط کا تعارفی خاکہ۔</desc>
+<rect width="1200" height="760" rx="28" fill="#f7f5ef"/>
+<text x="600" y="62" text-anchor="middle" font-size="34" font-family="Noto Nastaliq Urdu, serif" fill="#17233b" direction="rtl">چار ائمہ: زمانہ، شہر اور علمی روابط</text>
+<text x="600" y="105" text-anchor="middle" font-size="18" font-family="Arial, sans-serif" fill="#596579">Chronology is approximate where early biographical reports differ</text>
+<line x1="130" y1="170" x2="1070" y2="170" stroke="#718096" stroke-width="5" stroke-linecap="round"/>
+<g font-family="Noto Nastaliq Urdu, serif" text-anchor="middle" direction="rtl">
+<circle cx="180" cy="170" r="13" fill="#2563eb"/><circle cx="455" cy="170" r="13" fill="#0f766e"/><circle cx="730" cy="170" r="13" fill="#7c3aed"/><circle cx="1005" cy="170" r="13" fill="#b45309"/>
+<rect x="55" y="220" width="250" height="270" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="180" y="267" font-size="28" fill="#1e3a8a">امام ابو حنیفہؒ</text>
+<text x="180" y="315" font-size="22" fill="#334155">80–150ھ</text>
+<text x="180" y="352" font-size="22" fill="#334155">699–767ء</text>
+<text x="180" y="402" font-size="24" fill="#0f766e">کوفہ</text>
+<text x="180" y="442" font-size="18" fill="#475569">فقہی حلقہ، قیاس اور</text>
+<text x="180" y="470" font-size="18" fill="#475569">شاگردوں کی تدوین</text>
+<rect x="330" y="220" width="250" height="270" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="455" y="267" font-size="28" fill="#115e59">امام مالکؒ</text>
+<text x="455" y="315" font-size="22" fill="#334155">تقریباً 93–179ھ</text>
+<text x="455" y="352" font-size="22" fill="#334155">تقریباً 711–795ء</text>
+<text x="455" y="402" font-size="24" fill="#0f766e">مدینہ</text>
+<text x="455" y="442" font-size="18" fill="#475569">الموطأ اور عملِ</text>
+<text x="455" y="470" font-size="18" fill="#475569">اہلِ مدینہ</text>
+<rect x="605" y="220" width="250" height="270" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="730" y="267" font-size="28" fill="#5b21b6">امام شافعیؒ</text>
+<text x="730" y="315" font-size="22" fill="#334155">150–204ھ</text>
+<text x="730" y="352" font-size="22" fill="#334155">767–820ء</text>
+<text x="730" y="402" font-size="21" fill="#0f766e">مکہ · مدینہ · بغداد · مصر</text>
+<text x="730" y="442" font-size="18" fill="#475569">الرسالہ اور اصولی</text>
+<text x="730" y="470" font-size="18" fill="#475569">استدلال</text>
+<rect x="880" y="220" width="250" height="270" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="1005" y="267" font-size="28" fill="#92400e">امام احمدؒ</text>
+<text x="1005" y="315" font-size="22" fill="#334155">164–241ھ</text>
+<text x="1005" y="352" font-size="22" fill="#334155">780–855ء</text>
+<text x="1005" y="402" font-size="24" fill="#0f766e">بغداد اور اسفار</text>
+<text x="1005" y="442" font-size="18" fill="#475569">حدیث، مسند اور</text>
+<text x="1005" y="470" font-size="18" fill="#475569">حنبلی روایت</text>
+</g>
+<rect x="90" y="550" width="1020" height="150" rx="20" fill="#e8edf4" stroke="#cbd5e1"/>
+<text x="600" y="590" text-anchor="middle" font-size="25" font-family="Noto Nastaliq Urdu, serif" fill="#1e293b" direction="rtl">چند معروف علمی روابط — مکمل نسب نامہ نہیں</text>
+<g font-family="Noto Nastaliq Urdu, serif" font-size="21" fill="#334155" text-anchor="middle" direction="rtl">
+<text x="290" y="642">شافعیؒ نے مالکؒ سے علم حاصل کیا</text>
+<text x="600" y="642">شافعیؒ نے محمد الشیبانی سے بھی استفادہ کیا</text>
+<text x="910" y="642">احمدؒ کے علمی روابط میں شافعیؒ شامل تھے</text>
+</g>
+<text x="600" y="735" text-anchor="middle" font-size="15" font-family="Arial, sans-serif" fill="#64748b">Educational schematic · not to scale · verify all biographies against selected sources</text>
+</svg>

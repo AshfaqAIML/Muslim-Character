@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13–25
 - **Prerequisites:** A06, E01 and E02
 - **Primary discipline:** Islamic intellectual history and biographies
-- **Course status:** First working manuscript packages generated for Chapters 01–02; scholarly, educational, language and publication reviews remain pending
+- **Course status:** First working manuscript packages generated for Chapters 01–03; scholarly, educational, language and publication reviews remain pending
 
 ## Course Description
 
@@ -86,7 +86,7 @@ Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.
 
 - Chapter 01 — The Concept of Islamic Scholarship: first working package generated (12 lessons, expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
 - Chapter 02 — The Transmission of Knowledge in Early Islam: first working package generated (12 lessons, expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
-- Chapters 03–19: planning outlines only; not generated.
+- Chapter 03 — The Four Sunni Imams: working package generated (12 lessons, 51k-character expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).\n- Chapters 04–19: planning outlines only; not generated.
 - No chapter is approved or publication-ready. See [PROGRESS-AND-MANUSCRIPT-STATUS.md](PROGRESS-AND-MANUSCRIPT-STATUS.md).
 
 ## Review Requirements Before Any Manuscript

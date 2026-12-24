@@ -2,16 +2,16 @@
 
 **Course:** Muslim Scholars and Intellectual Heritage: Men and Women of Knowledge  
 **As of:** 24 December 2026  
-**Status:** Two working chapter packages generated; no chapter approved.
+**Status:** Three working chapter packages generated; no chapter approved.
 
 ## Chapter frontier
 
 | Volume | Course chapters | Working packages | Approved manuscripts |
 |---|---:|---:|---:|
-| I — Classical Sunni Scholars and Schools | 1–10 | 2 / 10 | 0 |
+| I — Classical Sunni Scholars and Schools | 1–10 | 3 / 10 | 0 |
 | II — Women Scholars and Islamic Educational Heritage | 11–13 | 0 / 3 | 0 |
 | III — South Asian Scholars, Spiritual Traditions and Modern Scholarship | 14–19 | 0 / 6 | 0 |
-| **Total** | **1–19** | **2 / 19** | **0 / 19** |
+| **Total** | **1–19** | **3 / 19** | **0 / 19** |
 
 ## Generated packages
 
@@ -26,10 +26,16 @@
 - Pending-work checklist; two original non-depictive SVGs.
 - Historical cautions: oral/aural and written practices coexisted; regional circles remained connected; the isnad's increasing scrutiny is not assigned a single invention date; Ibn Sirin's fitnah report is not over-interpreted.
 
+### Chapter 03 — The Four Sunni Imams
+- 12 Urdu-first lessons; 51k-character expanded reading edition; book plan; instructor guide and answer key.
+- Preliminary source register: 38 entries; all UNVERIFIED.
+- Pending-work checklist; two original non-depictive SVGs embedded as links in the expanded reading edition.
+- Historical cautions: distinguish each Imam from the later formation of the madhhab; avoid simplistic reason-versus-hadith labels; treat attributed mutual-praise quotations as unverified until their original source and transmission are checked.
+
 ## Open gates
 
 All selected editions/page references, hadith matn/isnad/grading review, early Islamic history specialist review, manuscript/textual-history checks, educational pilot, Urdu proofreading, safeguarding review, SVG visual QA, DOCX/PDF production, LMS/CMS integration and publication approval remain open. These are first working drafts only.
 
 ## Continuation rule
 
-Before producing Chapter 03, re-read the live course architecture, Volume I book specification, Chapter 03 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.
+Before producing Chapter 04, re-read the live course architecture, Volume I book specification, Chapter 03 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.

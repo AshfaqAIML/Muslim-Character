@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">چار فقہی مناہج کا تقابلی خاکہ</title>
+<desc id="desc">حنفی، مالکی، شافعی اور حنبلی روایات کے ابتدائی علمی ماحول اور نمایاں قانونی مباحث کا محتاط تعارفی تقابل۔</desc>
+<rect width="1200" height="760" rx="28" fill="#f7f5ef"/>
+<text x="600" y="62" text-anchor="middle" font-size="34" font-family="Noto Nastaliq Urdu, serif" fill="#17233b" direction="rtl">چار فقہی مناہج — تعارفی تقابل</text>
+<text x="600" y="105" text-anchor="middle" font-size="18" font-family="Arial, sans-serif" fill="#596579">A teaching overview, not a complete usul al-fiqh classification</text>
+<g font-family="Noto Nastaliq Urdu, serif" direction="rtl" text-anchor="middle">
+<rect x="55" y="150" width="520" height="245" rx="22" fill="#ffffff" stroke="#bfdbfe" stroke-width="3"/>
+<text x="315" y="198" font-size="30" fill="#1d4ed8">حنفی روایت</text>
+<text x="315" y="246" font-size="23" fill="#0f172a">ابتدائی ماحول: کوفہ</text>
+<text x="315" y="290" font-size="21" fill="#334155">نصوص اور آثار کی فہم</text>
+<text x="315" y="325" font-size="21" fill="#334155">قیاس اور استحسان کے مباحث</text>
+<text x="315" y="360" font-size="18" fill="#64748b">شاگردوں نے اقوال کو مرتب کیا</text>
+<rect x="625" y="150" width="520" height="245" rx="22" fill="#ffffff" stroke="#99f6e4" stroke-width="3"/>
+<text x="885" y="198" font-size="30" fill="#0f766e">مالکی روایت</text>
+<text x="885" y="246" font-size="23" fill="#0f172a">ابتدائی ماحول: مدینہ</text>
+<text x="885" y="290" font-size="21" fill="#334155">حدیث اور آثار</text>
+<text x="885" y="325" font-size="21" fill="#334155">عملِ اہلِ مدینہ</text>
+<text x="885" y="360" font-size="18" fill="#64748b">الموطأ اور بعد کی روایتیں</text>
+<rect x="55" y="430" width="520" height="245" rx="22" fill="#ffffff" stroke="#ddd6fe" stroke-width="3"/>
+<text x="315" y="478" font-size="30" fill="#6d28d9">شافعی روایت</text>
+<text x="315" y="526" font-size="23" fill="#0f172a">مکہ · مدینہ · عراق · مصر</text>
+<text x="315" y="570" font-size="21" fill="#334155">قرآن و سنت کے تعلق پر بحث</text>
+<text x="315" y="605" font-size="21" fill="#334155">بیان، اجماع اور منضبط قیاس</text>
+<text x="315" y="640" font-size="18" fill="#64748b">الرسالہ کی اصولی اہمیت</text>
+<rect x="625" y="430" width="520" height="245" rx="22" fill="#ffffff" stroke="#fed7aa" stroke-width="3"/>
+<text x="885" y="478" font-size="30" fill="#b45309">حنبلی روایت</text>
+<text x="885" y="526" font-size="23" fill="#0f172a">ابتدائی ماحول: بغداد</text>
+<text x="885" y="570" font-size="21" fill="#334155">قرآن، سنت اور آثارِ صحابہ</text>
+<text x="885" y="605" font-size="21" fill="#334155">روایت اور استدلال کی حدود</text>
+<text x="885" y="640" font-size="18" fill="#64748b">شاگردوں سے تدریجی تدوین</text>
+</g>
+<text x="600" y="715" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#64748b">Internal diversity and later development exist within every school</text>
+</svg>
