@@ -37,3 +37,16 @@
 کوئی قرآنی عبارت یا حدیث بطورِ لفظی اقتباس اس مسودے میں شامل نہیں۔ کوئی مناقبی واقعہ تاریخی طور پر ثابت قرار نہیں دیا گیا۔ تمام source register entries `UNVERIFIED` ہیں۔
 
 **موجودہ فیصلہ:** تحریری working package تیار؛ review gates کھلے ہیں۔
+
+
+## Retrospective static audit — 25 December 2026
+- [x] Reconcile live directory inventory: 21 files (12 lessons, 7 supporting Markdown files, 2 SVGs).
+- [x] Count expanded edition from live UTF-8 content: 40,435 Unicode code points / 71,084 bytes.
+- [x] Standardise explicit lesson-purpose sections across all 12 standalone lessons.
+- [x] Check all 12 source-note sections, expanded-edition lesson headings and both relative SVG links.
+- [x] Check basic SVG source structure and accessibility metadata.
+- [ ] Consolidate duplicate records S04/S05/S18 and complete vague citation S27.
+- [ ] Complete browser-rendered Urdu RTL, card fit, clipping, mobile and print QA.
+- [ ] Complete selected-edition/page verification and specialist review described above.
+
+Audit record: [RETROSPECTIVE-QA-REPORT.md](RETROSPECTIVE-QA-REPORT.md). Static checks do not constitute visual, scholarly, safeguarding or publication approval.
