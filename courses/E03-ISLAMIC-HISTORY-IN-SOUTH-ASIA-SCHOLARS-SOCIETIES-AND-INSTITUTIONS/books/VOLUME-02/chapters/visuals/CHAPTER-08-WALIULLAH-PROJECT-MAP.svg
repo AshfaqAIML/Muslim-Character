@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">Shah Waliullah's Life, Scholarship and Later Networks</title>
+<desc id="desc">A bilingual historical and conceptual map. It shows Shah Waliullah's Delhi education at the Rahimiyya under his father Shah Abd al-Rahim, his 1731 pilgrimage and study in Medina, his major works and the four learning dimensions used in the chapter. A lower family and later-influence network distinguishes sons, grandson Shah Ismail, Shah Abdul Aziz, and the later Sayyid Ahmad Barelvi movement. Solid arrows mark family or documented teaching relations; dotted arrows mark qualified later intellectual or historical influence. The chart warns that it is a teaching map, not a complete genealogy or direct line of descent to all South Asian movements.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1d34"/><stop offset="1" stop-color="#203d5a"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c68c3c"/><stop offset="1" stop-color="#f2d99f"/></linearGradient>
+ <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#000" flood-opacity=".2"/></filter>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#d4a24e"/></marker>
+ <marker id="dotted" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#8ab0c4"/></marker>
+</defs>
+<rect width="1600" height="1120" rx="30" fill="url(#bg)"/>
+<circle cx="1450" cy="90" r="190" fill="#547b99" opacity=".14"/>
+<text x="75" y="76" fill="#f7e6c4" font-family="Noto Naskh Arabic, Georgia, serif" font-size="40" font-weight="700">شاہ ولی اللہ: زندگی، علمی منصوبہ اور بعد کے روابط</text>
+<text x="78" y="121" fill="#c8d7e4" font-family="Arial, sans-serif" font-size="20" letter-spacing="1.5">LIFE, WORKS AND LATER NETWORKS · APPROXIMATE DATES</text>
+<g filter="url(#shadow)">
+ <rect x="75" y="170" width="430" height="235" rx="22" fill="#f5efe4"/>
+ <rect x="585" y="170" width="430" height="235" rx="22" fill="#f5efe4"/>
+ <rect x="1095" y="170" width="430" height="235" rx="22" fill="#f5efe4"/>
+</g>
+<g font-family="Arial, Noto Naskh Arabic, sans-serif">
+ <text x="110" y="215" fill="#9b6c27" font-size="23" font-weight="700">DELHI · RAHIMIYYA</text>
+ <text x="110" y="259" fill="#18364e" font-size="23" font-weight="700">1703–1731</text>
+ <text x="110" y="302" fill="#233d53" font-family="Noto Naskh Arabic, Georgia, serif" font-size="25">دہلی میں تعلیم و تدریس</text>
+ <text x="110" y="344" fill="#4b5f70" font-size="19">Father and teacher: Shah Abd al-Rahim</text>
+ <text x="110" y="376" fill="#4b5f70" font-size="19">Rahimiyya madrasa · early teaching</text>
+ <text x="620" y="215" fill="#9b6c27" font-size="23" font-weight="700">HIJAZ · MECCA &amp; MEDINA</text>
+ <text x="620" y="259" fill="#18364e" font-size="23" font-weight="700">1731–1732</text>
+ <text x="620" y="302" fill="#233d53" font-family="Noto Naskh Arabic, Georgia, serif" font-size="25">حج اور حدیثی مطالعہ</text>
+ <text x="620" y="344" fill="#4b5f70" font-size="19">Pilgrimage and extended study in Medina</text>
+ <text x="620" y="376" fill="#4b5f70" font-size="19">Hadith · fiqh · spiritual learning</text>
+ <text x="1130" y="215" fill="#9b6c27" font-size="23" font-weight="700">DELHI · WRITING &amp; TEACHING</text>
+ <text x="1130" y="259" fill="#18364e" font-size="23" font-weight="700">1732–1762</text>
+ <text x="1130" y="302" fill="#233d53" font-family="Noto Naskh Arabic, Georgia, serif" font-size="25">تصنیف اور علمی قیادت</text>
+ <text x="1130" y="344" fill="#4b5f70" font-size="19">Teaching · writing · Sufi leadership</text>
+ <text x="1130" y="376" fill="#4b5f70" font-size="19">Died in 1762</text>
+</g>
+<g fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow)">
+ <path d="M510 285 H565"/><path d="M1020 285 H1075"/>
+</g>
+<rect x="75" y="455" width="1450" height="245" rx="24" fill="#193550" stroke="#63839a" stroke-width="2"/>
+<text x="115" y="502" fill="#f5d99a" font-family="Arial, sans-serif" font-size="23" font-weight="700">THE INTELLECTUAL PROJECT · علمی منصوبہ</text>
+<g filter="url(#shadow)">
+ <rect x="110" y="540" width="300" height="120" rx="18" fill="#f8f2e7"/>
+ <rect x="455" y="540" width="300" height="120" rx="18" fill="#f8f2e7"/>
+ <rect x="800" y="540" width="300" height="120" rx="18" fill="#f8f2e7"/>
+ <rect x="1145" y="540" width="340" height="120" rx="18" fill="#f8f2e7"/>
+</g>
+<g font-family="Arial, Noto Naskh Arabic, sans-serif" text-anchor="middle">
+ <text x="260" y="579" fill="#9a6a25" font-size="19" font-weight="700">QUR'AN &amp; HADITH</text>
+ <text x="260" y="620" fill="#1d3a52" font-family="Noto Naskh Arabic, Georgia, serif" font-size="25">قرآن و حدیث</text>
+ <text x="605" y="579" fill="#9a6a25" font-size="19" font-weight="700">FIQH &amp; IJTIHAD</text>
+ <text x="605" y="620" fill="#1d3a52" font-family="Noto Naskh Arabic, Georgia, serif" font-size="25">فقہ و اجتہاد</text>
+ <text x="950" y="579" fill="#9a6a25" font-size="19" font-weight="700">TASAWWUF &amp; ETHICS</text>
+ <text x="950" y="620" fill="#1d3a52" font-family="Noto Naskh Arabic, Georgia, serif" font-size="25">تصوف و اخلاق</text>
+ <text x="1315" y="579" fill="#9a6a25" font-size="19" font-weight="700">TEACHING &amp; SOCIETY</text>
+ <text x="1315" y="620" fill="#1d3a52" font-family="Noto Naskh Arabic, Georgia, serif" font-size="25">تعلیم و معاشرت</text>
+</g>
+<text x="115" y="682" fill="#dce8ef" font-family="Arial, sans-serif" font-size="16">Teaching framework: four connected dimensions; not a verbatim four-part classification from Waliullah.</text>
+<text x="78" y="757" fill="#f5d99a" font-family="Arial, sans-serif" font-size="23" font-weight="700">FAMILY, STUDENTS AND LATER NETWORKS · خاندان، شاگرد اور بعد کے روابط</text>
+<g filter="url(#shadow)">
+ <rect x="78" y="795" width="280" height="105" rx="18" fill="#f5efe4"/>
+ <rect x="430" y="795" width="285" height="105" rx="18" fill="#f5efe4"/>
+ <rect x="785" y="795" width="300" height="105" rx="18" fill="#f5efe4"/>
+ <rect x="1150" y="795" width="370" height="105" rx="18" fill="#f5efe4"/>
+</g>
+<g font-family="Arial, Noto Naskh Arabic, sans-serif" text-anchor="middle">
+ <text x="218" y="834" fill="#93651f" font-size="19" font-weight="700">SHAH ABD AL-RAHIM</text>
+ <text x="218" y="870" fill="#1d3a52" font-size="20">Father / teacher</text>
+ <text x="572" y="834" fill="#93651f" font-size="19" font-weight="700">SHAH WALIULLAH</text>
+ <text x="572" y="870" fill="#1d3a52" font-size="20">Scholar / son</text>
+ <text x="935" y="834" fill="#93651f" font-size="19" font-weight="700">SONS &amp; FAMILY</text>
+ <text x="935" y="870" fill="#1d3a52" font-size="18">Abdul Aziz · Rafi al-Din · Abdul Qadir</text>
+ <text x="1335" y="834" fill="#93651f" font-size="19" font-weight="700">LATER NETWORKS</text>
+ <text x="1335" y="870" fill="#1d3a52" font-size="18">Shah Ismail · Sayyid Ahmad Barelvi</text>
+</g>
+<g fill="none" stroke="#d4a24e" stroke-width="5" marker-end="url(#arrow)">
+ <path d="M360 845 H417"/>
+ <path d="M718 845 H770"/>
+</g>
+<g fill="none" stroke="#87b0c4" stroke-width="5" stroke-dasharray="12 10" marker-end="url(#dotted)">
+ <path d="M1090 845 H1135"/>
+</g>
+<rect x="78" y="930" width="1442" height="135" rx="20" fill="#203f5b" stroke="#68859b" stroke-width="2"/>
+<text x="112" y="970" fill="#f2d69a" font-family="Arial, sans-serif" font-size="20" font-weight="700">HOW TO READ THE LINKS</text>
+<path d="M115 1007 H215" stroke="#d4a24e" stroke-width="5" marker-end="url(#arrow)"/>
+<text x="235" y="1014" fill="#eaf1f5" font-family="Arial, sans-serif" font-size="17">Documented family / teaching relation</text>
+<path d="M680 1007 H780" stroke="#87b0c4" stroke-width="5" stroke-dasharray="12 10" marker-end="url(#dotted)"/>
+<text x="800" y="1014" fill="#eaf1f5" font-family="Arial, sans-serif" font-size="17">Qualified later influence / historical link</text>
+<text x="112" y="1046" fill="#c9d9e4" font-family="Noto Naskh Arabic, Georgia, serif" font-size="18">یہ نقشہ مکمل شجرہ یا تمام تحریکوں کی براہِ راست نسبت نہیں دکھاتا؛ روابط کی نوعیت الگ الگ ہے۔</text>
+<text x="1510" y="1100" text-anchor="end" fill="#9fb3c3" font-family="Arial, sans-serif" font-size="15">E03 · Chapter 08 · Original educational visual · simplified chronology</text>
+</svg>
