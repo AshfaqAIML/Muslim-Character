@@ -15,7 +15,7 @@
 | 04 | Shura and Consultation | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-04-SHURA-AND-CONSULTATION.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) |
 | 05 | Accountability and Public Trust | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-05-ACCOUNTABILITY-AND-PUBLIC-TRUST.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) |
 | 06 | The Prophetic Model of Leadership | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-06-THE-PROPHETIC-MODEL-OF-LEADERSHIP.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) |
-| 07 | Leadership of the Rashidun Caliphs | Outline only | — | — |
+| 07 | Leadership of the Rashidun Caliphs | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-07-LEADERSHIP-OF-THE-RASHIDUN-CALIPHS.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) |
 | 08 | Administration and Public Institutions | Outline only | — | — |
 | 09 | Justice and Legal Responsibilities | Outline only | — | — |
 | 10 | Financial Accountability and Public Resources | Outline only | — | — |
@@ -150,3 +150,32 @@ Qur'anic references 3:159, 21:107, 33:21 and 48:1–3 are locators only. No unve
 - DOCX/PDF and website/CMS integration: not performed.
 
 **E06 repository first-draft count after Chapter 06:** 5/16 learner manuscripts; 5/16 instructor keys; 5/16 preliminary source registers; 10 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until its earlier handoff package is integrated and read back from main.
+
+
+## Chapter 07 deliverables
+
+- Learner manuscript: CHAPTER-07-LEADERSHIP-OF-THE-RASHIDUN-CALIPHS.md
+- Instructor answer key: answer-keys/CHAPTER-07-ANSWER-KEY.md
+- Preliminary source register: source-registers/CHAPTER-07-SOURCE-REGISTER.md
+- Visuals: visuals/CHAPTER-07-FOUR-LEADERSHIP-GIFTS-DIAGRAM.svg and visuals/CHAPTER-07-FOUR-CALIPHS-LEADERSHIP-MATRIX.svg
+- Package README: CHAPTER-07-README.md
+- Pending-work checklist: pending-work/CHAPTER-07-PENDING-WORK.md
+
+## Chapter 07 scope controls
+
+Chapter 07 follows the controlling outline: Abu Bakr's crisis steadiness and communal continuity; Umar's institution-building and developing administrative systems; Uthman's resource/administrative consolidation and the separate process of codex copying and distribution; and Ali's knowledge, justice and leadership amid internal political conflict.
+
+The four "gifts" (crisis, construction, standardisation and conviction) are a retrospective educational framework, not a pre-designed succession programme, a complete biography or a claim that each caliph possessed only one distinctive quality. Different succession processes are described as historically distinct. Sunni and Shi'i understandings of succession are identified respectfully without polemic.
+
+Qur'anic references 42:38, 4:58 and 4:135 are locators only. Bukhari 1399–1400, Bukhari 4986 and Bukhari 4987 remain separate preliminary locators. The first collection report and the later copying/distribution report are not merged. The dīwān is described as an evolving institution, not a one-time creation equivalent to a modern ministry. All source entries remain UNVERIFIED.
+
+## Chapter 07 production state
+
+- Learner manuscript: initial Urdu-first working draft committed.
+- Instructor key: initial draft committed.
+- Preliminary source register: committed; all entries UNVERIFIED.
+- Original SVG working visuals: 2; both embedded in the learner manuscript.
+- Approved manuscripts: 0.
+- DOCX/PDF and website/CMS integration: not performed.
+
+**E06 repository first-draft count after Chapter 07:** 6/16 learner manuscripts; 6/16 instructor keys; 6/16 preliminary source registers; 12 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until its earlier handoff package is integrated and read back from main.

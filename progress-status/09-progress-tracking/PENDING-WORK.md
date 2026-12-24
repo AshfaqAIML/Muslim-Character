@@ -3873,3 +3873,21 @@ Initial Urdu-first seven-file working package committed on 25 December 2026.
 **Review and production gates still open:** Selected printed Mushaf, translator and tafsir collation; printed Hadith editions, numbering and commentary; Badr and Conquest sīrah recension/source collation; qualified Sunni Hanafi/Ahl-e-Sunnat, Hadith, sīrah and Islamic governance review; educational review; Urdu proofreading; safeguarding/privacy; SVG browser RTL/mobile/print/accessibility checks; editorial review and publication approval. No DOCX/PDF or website/CMS integration has been performed.
 
 **E06 repository baseline after Chapter 06:** 5/16 learner manuscripts; 5/16 instructor keys; 5/16 preliminary source registers; 10 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until its previously reported handoff package is integrated and read back from main. D-03 and D-04 remain curriculum-owner decisions.
+
+## E06 — Chapter 07: Leadership of the Rashidun Caliphs
+
+Initial Urdu-first seven-file working package committed on 25 December 2026.
+
+**Package files**
+- Learner manuscript: [Leadership of the Rashidun Caliphs](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-07-LEADERSHIP-OF-THE-RASHIDUN-CALIPHS.md)
+- Instructor answer key: [Chapter 07 answer key](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- Preliminary source register: [Chapter 07 source register](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- SVGs: [Four leadership gifts diagram](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-07-FOUR-LEADERSHIP-GIFTS-DIAGRAM.svg) and [four caliphs leadership matrix](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-07-FOUR-CALIPHS-LEADERSHIP-MATRIX.svg).
+- Package README: [Chapter 07 README](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-07-README.md)
+- Chapter pending-work checklist: [Chapter 07 pending work](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-07-PENDING-WORK.md)
+
+**Content and evidence cautions:** The four "gifts" are a retrospective learning framework, not a claim that the caliphs designed a four-stage succession process or that each possessed only one quality. Succession accounts and the Sunni/Shi'i traditions are described respectfully. Bukhari 1399–1400 (zakat dispute), Bukhari 4986 (collection report) and Bukhari 4987 (later copying/distribution of codices) are separate preliminary locators. Dīwān is treated as an evolving administrative institution, not a modern ministry. Early political disputes are not used to judge historical parties' intentions. All source-register entries remain UNVERIFIED.
+
+**Review and production gates still open:** Selected Mushaf, Urdu translator and tafsir collation; printed Hadith edition, numbering, routes and commentary; Saqifah, Ridda, dīwān, codex, Uthman and Ali-era historical source collation; qualified Sunni Hanafi/Ahl-e-Sunnat, Hadith, early Islamic history, Qur'anic manuscript and Islamic governance review; educational review; Urdu proofreading; safeguarding/classroom discussion; SVG browser RTL/mobile/print/accessibility checks; editorial and publication approval. No DOCX/PDF or website/CMS integration has been performed.
+
+**E06 repository baseline after Chapter 07:** 6/16 learner manuscripts; 6/16 instructor keys; 6/16 preliminary source registers; 12 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until its earlier handoff package is integrated and read back from main. D-03 and D-04 remain curriculum-owner decisions.

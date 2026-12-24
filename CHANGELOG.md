@@ -1,3 +1,16 @@
+## 25 December 2026 — E06 Chapter 07 initial Urdu-first working package
+
+- Added **Leadership of the Rashidun Caliphs (خلفائے راشدین کی قیادت)** as an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working assets: **Four Leadership Gifts Diagram** and **Four Caliphs Leadership Matrix**. Both SVGs are stored under `visuals/` and embedded in the learner manuscript with relative paths, descriptive alt text and captions.
+- Followed the controlling outline: Abu Bakr's crisis steadiness and communal continuity; Umar's institution-building and administrative development; Uthman's resource/administrative consolidation and the separate process of codex copying and distribution; Ali's knowledge, justice and principled leadership during internal political conflict.
+- Kept Bukhari 1399–1400 (zakat dispute), Bukhari 4986 (collection of Qur'anic material) and Bukhari 4987 (later copying/distribution of codices) as separate preliminary locators. The manuscript distinguishes the two Qur'an-related stages and avoids extending the zakat report to every modern tax or political dispute.
+- Used Qur'anic locators 42:38, 4:58 and 4:135 without reproducing unverified Arabic or translated text. Treated dīwān as a developing administrative institution, not a one-time creation or modern ministry equivalent.
+- Explicitly framed the four "gifts" (crisis, construction, standardisation and conviction) as a retrospective educational matrix—not a pre-designed succession system, complete biography or claim that each caliph possessed only one quality. Different succession processes and Sunni/Shi'i understandings are identified respectfully and without polemic.
+- Updated the Chapter 07 outline, Volume I chapter index, E06 README and architecture, book specification, consolidated chapters outline, root courses directory, central course-status dashboard, architecture tracker, pending-work ledger and changelog.
+- **E06 repository first-draft count after Chapter 07:** 6/16 learner manuscripts, 6/16 instructor keys, 6/16 preliminary source registers and 12 SVG working assets; approved manuscripts: **0**. Chapter 01 remains unintegrated and excluded from the count.
+- Qualified Sunni Hanafi/Ahl-e-Sunnat Qur'an/tafsir, Hadith/takhrij, early Islamic history, Qur'anic manuscript studies and Islamic governance specialist review, educational review, Urdu proofreading, safeguarding/classroom discussion, SVG browser RTL/mobile/print/accessibility review, editorial and publication gates remain OPEN. No DOCX/PDF or website/CMS integration is claimed. This is an initial working draft, not scholarly approval.
+
+---
+
 ## 25 December 2026 — E06 Chapter 06 initial Urdu-first working package
 
 - Added **The Prophetic Model of Leadership (نبوی طرزِ قیادت)** as an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working assets: **Prophetic Leadership Principles Map** and **Crisis Decision Review Card**. Both SVGs are stored under `visuals/` and embedded in the learner manuscript with relative paths, descriptive alt text and captions.

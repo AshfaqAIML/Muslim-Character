@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">خلفائے راشدین کے چار قیادتی زاویے</title>
+  <desc id="desc">چار غیر تصویری کارڈ جن میں حضرت ابو بکر کے لیے بحران میں ثبات، حضرت عمر کے لیے ادارہ سازی، حضرت عثمان کے لیے مصاحف کا معیار، اور حضرت علی کے لیے علم و اصولی استقامت کے تعلیمی زاویے درج ہیں۔</desc>
+  <rect x="18" y="18" width="1164" height="864" rx="28" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <text x="600" y="78" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="36" font-weight="700" fill="#172554">چار خلفاء — چار نمایاں تعلیمی زاویے</text>
+  <text x="600" y="120" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="21" fill="#475569">یہ مکمل سوانح یا درجہ بندی نہیں؛ ایک تقابلی learning framework ہے</text>
+
+  <rect x="70" y="170" width="510" height="280" rx="24" fill="#e0f2fe" stroke="#0369a1" stroke-width="4"/>
+  <text x="325" y="230" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="31" font-weight="700" fill="#0c4a6e">حضرت ابو بکر صدیقؓ</text>
+  <text x="325" y="295" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="34" font-weight="700" fill="#075985">ثباتِ بحران</text>
+  <text x="325" y="350" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="22" fill="#0c4a6e">جماعتی تسلسل</text>
+  <text x="325" y="385" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="22" fill="#0c4a6e">بنیادی ذمہ داریوں کی حفاظت</text>
+
+  <rect x="620" y="170" width="510" height="280" rx="24" fill="#ecfccb" stroke="#4d7c0f" stroke-width="4"/>
+  <text x="875" y="230" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="31" font-weight="700" fill="#365314">حضرت عمر فاروقؓ</text>
+  <text x="875" y="295" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="34" font-weight="700" fill="#3f6212">ادارہ سازی</text>
+  <text x="875" y="350" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="22" fill="#3f6212">دیوان اور رجسٹر</text>
+  <text x="875" y="385" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="22" fill="#3f6212">ذمہ داری اور مالی نظم</text>
+
+  <rect x="70" y="490" width="510" height="280" rx="24" fill="#ede9fe" stroke="#6d28d9" stroke-width="4"/>
+  <text x="325" y="550" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="31" font-weight="700" fill="#4c1d95">حضرت عثمان غنیؓ</text>
+  <text x="325" y="615" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="34" font-weight="700" fill="#5b21b6">معیار و تنظیم</text>
+  <text x="325" y="670" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="22" fill="#5b21b6">مصاحف کی نقل و اشاعت</text>
+  <text x="325" y="705" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="22" fill="#5b21b6">مشترک تحریری معیار</text>
+
+  <rect x="620" y="490" width="510" height="280" rx="24" fill="#ffedd5" stroke="#c2410c" stroke-width="4"/>
+  <text x="875" y="550" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="31" font-weight="700" fill="#7c2d12">حضرت علی المرتضیٰؓ</text>
+  <text x="875" y="615" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="34" font-weight="700" fill="#9a3412">علم و اصول</text>
+  <text x="875" y="670" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="22" fill="#9a3412">عدل اور علمی رہنمائی</text>
+  <text x="875" y="705" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="22" fill="#9a3412">اختلاف میں اصولی استقامت</text>
+
+  <text x="600" y="835" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="19" fill="#334155">چاروں میں یہ اوصاف باہم موجود ہو سکتے ہیں؛ ہر کارڈ صرف ایک تدریسی توجہ ہے۔</text>
+</svg>

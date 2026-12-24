@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E06
 
-This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–06 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
+This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–07 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
 
 ## Documents
 
@@ -18,12 +18,13 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 17+ · Prerequisites: A03, B01, D01 and E01
 - Language: Urdu-first; Arabic source text only after verification; limited English support
-- Current first-draft repository count: 5/16 learner manuscripts; 0 approved manuscripts
+- Current first-draft repository count: 6/16 learner manuscripts; 0 approved manuscripts
 - Chapter 02 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 03 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 04 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
 - Chapter 05 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
 - Chapter 06 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
+- Chapter 07 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
 - Chapter 01: previously reported as prepared in the conversation handoff, but no committed package was found in the master-branch read-back; it is not included in repository counts until integrated and verified.
 - Status: **In progress — initial Chapter 02–05 working packages; all source and review gates remain open**
 
@@ -82,4 +83,17 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - Qur'anic locators 3:159, 21:107, 33:21 and 48:1–3 are not quoted; selected printed Mushaf, Urdu translation and tafsir collation remain open.
 - All source-register entries remain UNVERIFIED. Hadith/takhrij, sīrah, Qur'an/tafsir and Islamic governance specialist review remain open.
 - Educational, Urdu proofreading, safeguarding/privacy, SVG browser RTL/mobile/print/accessibility and publication review remain open.
+- DOCX/PDF and website/CMS integration have not been performed.
+
+
+## Chapter 07 review state
+
+- The four "gifts" are a teaching matrix, not a claim of a deliberately designed succession sequence or a complete summary of any caliph.
+- Saqifah and the succession process are treated as historical subjects with differences among early accounts and modern interpretations.
+- Bukhari 1399–1400 (zakat dispute), Bukhari 4986 (collection report), and Bukhari 4987 (later codex copying/distribution report) are separate preliminary locators.
+- Dīwān and stipend systems are described as developing administrative institutions; a one-decree origin story and modern ministry equivalence are avoided.
+- The Sunni and Shi'i understandings of succession are identified respectfully, without polemic.
+- All source-register entries remain UNVERIFIED. Selected Mushaf, translation, tafsir, printed Hadith, early historical and academic source collation remain open.
+- Qualified Qur'an/tafsir, Hadith/takhrij, early Islamic history, manuscript studies and Islamic governance review remain open.
+- Educational, Urdu proofreading, safeguarding/classroom discussion, SVG browser RTL/mobile/print/accessibility and publication review remain open.
 - DOCX/PDF and website/CMS integration have not been performed.

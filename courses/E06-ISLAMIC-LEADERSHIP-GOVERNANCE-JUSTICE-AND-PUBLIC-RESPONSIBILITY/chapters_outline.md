@@ -652,7 +652,7 @@ Why it belongs here: the chapter carries its part's purpose — rule of law, pub
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Institutions of Good Governance (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working draft; seven-file package committed on main.
 
 **Educational purpose**
 
@@ -723,7 +723,7 @@ Why it belongs here: the chapter carries its part's purpose — rule of law, pub
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: E07 (Leadership and the future).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: learner manuscript, instructor answer key, preliminary source register, README, pending-work checklist and two SVGs committed; both SVGs embedded in learner manuscript. All source entries UNVERIFIED. Printed source collation — OPEN; scholarly review — OPEN; educational review — OPEN; Urdu/editorial review — OPEN; safeguarding — OPEN; SVG browser/RTL/mobile/print/accessibility review — OPEN; DOCX/PDF — not produced; website/CMS integration — not performed; publication — not approved.
 
 ---
 
