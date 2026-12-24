@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">کتب خانے کے لیے نمونہ کیٹلاگ ریکارڈ</title>
+<desc id="desc">ایک غیر تاریخی نمونہ کیٹلاگ کارڈ جس میں عنوان، مصنف، موضوع، مخطوطہ شناخت، وقف، رسائی کی شرط اور حفاظت کی حالت کے خانے دکھائے گئے ہیں۔</desc>
+<rect width="1200" height="760" fill="#f7f8fb"/>
+<text x="600" y="58" text-anchor="middle" font-family="sans-serif" font-size="32" fill="#1c2940">کتب خانے کا نمونہ کیٹلاگ</text>
+<text x="600" y="92" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#58667d">یہ تعلیمی مثال ہے، کسی حقیقی تاریخی مخطوطے کا ریکارڈ نہیں۔</text>
+<rect x="80" y="140" width="1040" height="490" rx="20" fill="#ffffff" stroke="#7a8ca9" stroke-width="2"/>
+<rect x="80" y="140" width="1040" height="62" rx="20" fill="#e7eef6"/>
+<text x="115" y="180" font-family="sans-serif" font-size="23" font-weight="bold" fill="#1c2940">نمونہ ریکارڈ — MS-0001</text>
+<g font-family="sans-serif" fill="#1c2940" font-size="20">
+<text x="120" y="250">عنوان / Title</text><text x="455" y="250">علمی موضوع پر مخطوطہ — فرضی مثال</text>
+<text x="120" y="310">مصنف / Attribution</text><text x="455" y="310">نامعلوم — نسبت کی تصدیق باقی</text>
+<text x="120" y="370">زبان / Script</text><text x="455" y="370">عربی — نمونہ اندراج</text>
+<text x="120" y="430">موضوع / Subject</text><text x="455" y="430">طب، تاریخ یا ادب — انتخاب درج کریں</text>
+<text x="120" y="490">ملکیت / وقف</text><text x="455" y="490">وقف نامہ یا سابقہ مالک کا حوالہ درج کریں</text>
+<text x="120" y="550">رسائی / Access</text><text x="455" y="550">مطالعہ، نقل یا محدود رسائی کی شرط واضح کریں</text>
+</g>
+<g stroke="#d4dce7" stroke-width="2"><path d="M110 270 H1090 M110 330 H1090 M110 390 H1090 M110 450 H1090 M110 510 H1090"/></g>
+<rect x="115" y="575" width="970" height="35" rx="8" fill="#eef2f7"/>
+<text x="135" y="599" font-family="sans-serif" font-size="16" fill="#3b4c65">تحفظ: shelfmark، physical condition، cataloguer، date checked، source اور uncertainty درج کریں۔</text>
+</svg>
