@@ -8,7 +8,7 @@
 </defs>
 <rect width="1600" height="1250" rx="40" fill="url(#bg)"/>
 <rect x="45" y="40" width="1510" height="190" rx="30" fill="url(#head)"/>
-<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl" unicode-bidi="plaintext" text-anchor="end">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl" unicode-bidi="plaintext" text-anchor="start">
  <text x="1490" y="116" font-size="48" font-weight="700" fill="#FFFFFF">اسلامی تاریخ میں خواتین علماء</text>
  <text x="1490" y="174" font-size="28" fill="#E3ECE6">منتخب علمی ادوار اور تین شخصیات — مکمل فہرست نہیں</text>
 </g>
@@ -16,50 +16,50 @@
 <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl" unicode-bidi="plaintext" filter="url(#shadow)">
  <circle cx="300" cy="380" r="25" fill="#B68C55" stroke="#FFFFFF" stroke-width="7"/>
  <rect x="95" y="280" width="410" height="340" rx="24" fill="#FFFFFF"/>
- <text x="475" y="337" text-anchor="end" font-size="28" font-weight="700" fill="#795B30">ابتدائی ادوار</text>
- <text x="475" y="390" text-anchor="end" font-size="21" fill="#5F665F">صحابیات اور تابعیات</text>
- <text x="475" y="435" text-anchor="end" font-size="20" fill="#6C776F">خاندانی و مقامی حلقے، روایت</text>
- <text x="475" y="478" text-anchor="end" font-size="20" fill="#6C776F">اور علم کی منتقلی</text>
- <text x="475" y="555" text-anchor="end" font-size="17" fill="#8A806F">سائےد کی تاریخی ترتیب</text>
+ <text x="475" y="337" text-anchor="start" font-size="28" font-weight="700" fill="#795B30">ابتدائی ادوار</text>
+ <text x="475" y="390" text-anchor="start" font-size="21" fill="#5F665F">صحابیات اور تابعیات</text>
+ <text x="475" y="435" text-anchor="start" font-size="20" fill="#6C776F">خاندانی و مقامی حلقے، روایت</text>
+ <text x="475" y="478" text-anchor="start" font-size="20" fill="#6C776F">اور علم کی منتقلی</text>
+ <text x="475" y="555" text-anchor="start" font-size="17" fill="#8A806F">سائےد کی تاریخی ترتیب</text>
 
  <circle cx="800" cy="380" r="25" fill="#668C7A" stroke="#FFFFFF" stroke-width="7"/>
  <rect x="590" y="280" width="420" height="340" rx="24" fill="#FFFFFF"/>
- <text x="980" y="337" text-anchor="end" font-size="28" font-weight="700" fill="#416A55">چوتھی صدی ہجری کے بعد</text>
- <text x="980" y="390" text-anchor="end" font-size="21" fill="#5C6C61">خواتین محدثات کی دوبارہ نمایاں موجودگی</text>
- <text x="980" y="435" text-anchor="end" font-size="20" fill="#6B796F">کتبِ حدیث کی تدوین، تحریری نقل</text>
- <text x="980" y="478" text-anchor="end" font-size="20" fill="#6B796F">اور علمی خاندانوں کے روابط</text>
- <text x="980" y="555" text-anchor="end" font-size="17" fill="#869187">خطی خاکہ؛ تمام علوم کی پیمائش نہیں</text>
+ <text x="980" y="337" text-anchor="start" font-size="28" font-weight="700" fill="#416A55">چوتھی صدی ہجری کے بعد</text>
+ <text x="980" y="390" text-anchor="start" font-size="21" fill="#5C6C61">خواتین محدثات کی دوبارہ نمایاں موجودگی</text>
+ <text x="980" y="435" text-anchor="start" font-size="20" fill="#6B796F">کتبِ حدیث کی تدوین، تحریری نقل</text>
+ <text x="980" y="478" text-anchor="start" font-size="20" fill="#6B796F">اور علمی خاندانوں کے روابط</text>
+ <text x="980" y="555" text-anchor="start" font-size="17" fill="#869187">خطی خاکہ؛ تمام علوم کی پیمائش نہیں</text>
 
  <circle cx="1300" cy="380" r="25" fill="#73829B" stroke="#FFFFFF" stroke-width="7"/>
  <rect x="1090" y="280" width="420" height="340" rx="24" fill="#FFFFFF"/>
- <text x="1480" y="337" text-anchor="end" font-size="28" font-weight="700" fill="#4F6282">مملوک و اواخرِ قرونِ وسطیٰ</text>
- <text x="1480" y="390" text-anchor="end" font-size="21" fill="#5F6879">سماع، اجازت، تصنیف اور سفر</text>
- <text x="1480" y="435" text-anchor="end" font-size="20" fill="#6F7888">شہر، گھر اور علمی مراکز</text>
- <text x="1480" y="478" text-anchor="end" font-size="20" fill="#6F7888">مختلف شکلوں میں فعال</text>
- <text x="1480" y="555" text-anchor="end" font-size="17" fill="#8B93A0">علاقائی فرق محفوظ رکھیں</text>
+ <text x="1480" y="337" text-anchor="start" font-size="28" font-weight="700" fill="#4F6282">مملوک و اواخرِ قرونِ وسطیٰ</text>
+ <text x="1480" y="390" text-anchor="start" font-size="21" fill="#5F6879">سماع، اجازت، تصنیف اور سفر</text>
+ <text x="1480" y="435" text-anchor="start" font-size="20" fill="#6F7888">شہر، گھر اور علمی مراکز</text>
+ <text x="1480" y="478" text-anchor="start" font-size="20" fill="#6F7888">مختلف شکلوں میں فعال</text>
+ <text x="1480" y="555" text-anchor="start" font-size="17" fill="#8B93A0">علاقائی فرق محفوظ رکھیں</text>
 </g>
 <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl" unicode-bidi="plaintext" filter="url(#shadow)">
  <rect x="95" y="690" width="450" height="340" rx="25" fill="#FFFFFF"/>
  <rect x="95" y="690" width="450" height="18" rx="9" fill="#71899A"/>
- <text x="510" y="770" text-anchor="end" font-size="33" font-weight="700" fill="#486679">زینب بنت الکمال</text>
- <text x="510" y="825" text-anchor="end" font-size="23" fill="#5C6F7A">وفات: 740ھ / 1339ء</text>
- <text x="510" y="880" text-anchor="end" font-size="22" fill="#5F6C72">حدیث، سماع، اجازت اور تدریس</text>
- <text x="510" y="950" text-anchor="end" font-size="18" fill="#7D8B91">ذہبی؛ ابن حجر؛ جدید مملوک تحقیق</text>
+ <text x="510" y="770" text-anchor="start" font-size="33" font-weight="700" fill="#486679">زینب بنت الکمال</text>
+ <text x="510" y="825" text-anchor="start" font-size="23" fill="#5C6F7A">وفات: 740ھ / 1339ء</text>
+ <text x="510" y="880" text-anchor="start" font-size="22" fill="#5F6C72">حدیث، سماع، اجازت اور تدریس</text>
+ <text x="510" y="950" text-anchor="start" font-size="18" fill="#7D8B91">ذہبی؛ ابن حجر؛ جدید مملوک تحقیق</text>
 
  <rect x="575" y="690" width="450" height="340" rx="25" fill="#FFFFFF"/>
  <rect x="575" y="690" width="450" height="18" rx="9" fill="#A17D4F"/>
- <text x="990" y="770" text-anchor="end" font-size="33" font-weight="700" fill="#7C5D35">فاطمہ السمرقندی</text>
- <text x="990" y="825" text-anchor="end" font-size="23" fill="#76674F">چھٹی صدی ہجری کا علمی ماحول</text>
- <text x="990" y="880" text-anchor="end" font-size="22" fill="#6D6457">حنفی فقہ، تحفة الفقهاء اور فتویٰ</text>
- <text x="990" y="950" text-anchor="end" font-size="18" fill="#8A7C6B">طبقاتِ حنفیہ؛ ایرانیکا</text>
+ <text x="990" y="770" text-anchor="start" font-size="33" font-weight="700" fill="#7C5D35">فاطمہ السمرقندی</text>
+ <text x="990" y="825" text-anchor="start" font-size="23" fill="#76674F">چھٹی صدی ہجری کا علمی ماحول</text>
+ <text x="990" y="880" text-anchor="start" font-size="22" fill="#6D6457">حنفی فقہ، تحفة الفقهاء اور فتویٰ</text>
+ <text x="990" y="950" text-anchor="start" font-size="18" fill="#8A7C6B">طبقاتِ حنفیہ؛ ایرانیکا</text>
 
  <rect x="1055" y="690" width="450" height="340" rx="25" fill="#FFFFFF"/>
  <rect x="1055" y="690" width="450" height="18" rx="9" fill="#7B7193"/>
- <text x="1470" y="770" text-anchor="end" font-size="33" font-weight="700" fill="#625777">عائشہ الباعونیہ</text>
- <text x="1470" y="825" text-anchor="end" font-size="23" fill="#6E657E">وفات: 923ھ / 1517ء</text>
- <text x="1470" y="880" text-anchor="end" font-size="22" fill="#6E657E">تصوف، عربی نثر و شاعری</text>
- <text x="1470" y="950" text-anchor="end" font-size="18" fill="#89819A">Homerin؛ Oxford Bibliographies</text>
+ <text x="1470" y="770" text-anchor="start" font-size="33" font-weight="700" fill="#625777">عائشہ الباعونیہ</text>
+ <text x="1470" y="825" text-anchor="start" font-size="23" fill="#6E657E">وفات: 923ھ / 1517ء</text>
+ <text x="1470" y="880" text-anchor="start" font-size="22" fill="#6E657E">تصوف، عربی نثر و شاعری</text>
+ <text x="1470" y="950" text-anchor="start" font-size="18" fill="#89819A">Homerin؛ Oxford Bibliographies</text>
 </g>
 <rect x="95" y="1080" width="1410" height="105" rx="20" fill="#F4EFE2" stroke="#B79A60" stroke-width="2"/>
-<text x="1465" y="1145" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22" fill="#71592F" text-anchor="end" direction="rtl" unicode-bidi="plaintext">یہ زمانی خاکہ چند دستاویزی مثالیں دکھاتا ہے؛ خواتین کی مکمل تاریخ یا ہر دور کے مساوی مواقع کا دعویٰ نہیں۔</text>
+<text x="1465" y="1145" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22" fill="#71592F" text-anchor="start" direction="rtl" unicode-bidi="plaintext">یہ زمانی خاکہ چند دستاویزی مثالیں دکھاتا ہے؛ خواتین کی مکمل تاریخ یا ہر دور کے مساوی مواقع کا دعویٰ نہیں۔</text>
 </svg>
