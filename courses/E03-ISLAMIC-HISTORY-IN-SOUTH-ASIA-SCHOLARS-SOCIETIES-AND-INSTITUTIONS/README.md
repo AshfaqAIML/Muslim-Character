@@ -153,12 +153,27 @@ Chapter 11 is developed as a standalone five-part Urdu-first book with twelve ex
 
 **Status:** Initial five-part, twelve-lesson book committed. Source verification and scholarly, educational, language, production and publication gates remain open.
 
+## Chapter 12 — Reform, Education and Social Change
+
+Chapter 12 is developed as a three-part Urdu-first standalone book with twelve detailed lessons on educational movements, Urdu print and publishing, and Muslim women's education.
+
+- [Standalone book README](books/VOLUME-02/chapters/CHAPTER-12-REFORM-EDUCATION-AND-SOCIAL-CHANGE/README.md)
+- [Book plan and detailed table of contents](books/VOLUME-02/chapters/CHAPTER-12-REFORM-EDUCATION-AND-SOCIAL-CHANGE/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition](books/VOLUME-02/chapters/CHAPTER-12-REFORM-EDUCATION-AND-SOCIAL-CHANGE/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Source register](books/VOLUME-02/chapters/CHAPTER-12-REFORM-EDUCATION-AND-SOCIAL-CHANGE/SOURCE-REGISTER.md)
+- [Instructor guide](books/VOLUME-02/chapters/CHAPTER-12-REFORM-EDUCATION-AND-SOCIAL-CHANGE/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Pending work](books/VOLUME-02/chapters/CHAPTER-12-REFORM-EDUCATION-AND-SOCIAL-CHANGE/PENDING-WORK.md)
+- [Educational spectrum visual](books/VOLUME-02/chapters/CHAPTER-12-REFORM-EDUCATION-AND-SOCIAL-CHANGE/VISUAL-EDUCATIONAL-SPECTRUM.svg)
+- [Publishing and education timeline](books/VOLUME-02/chapters/CHAPTER-12-REFORM-EDUCATION-AND-SOCIAL-CHANGE/VISUAL-PUBLISHING-AND-EDUCATION-TIMELINE.svg)
+
+**Status:** Expanded three-part, twelve-lesson learner manuscript committed. All sources remain UNVERIFIED; specialist review, Urdu proofreading, SVG validation/inspection, DOCX/PDF production, LMS integration and publication approval remain open.
+
 ## Quick facts
 
 - Core textbook: *Islam in South Asia: Intellectual Heritage, Society and Historical Transformation*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 14–25 · Prerequisites: E01; E02 recommended
-- Course status: **Initial manuscript packages begun; 11/14 chapters have initial working packages; 0 approved manuscripts.**
+- Course status: **Initial manuscript packages begun; 12/14 chapters have initial working packages; 0 approved manuscripts.**
 
 ## Governance and open decisions
 
