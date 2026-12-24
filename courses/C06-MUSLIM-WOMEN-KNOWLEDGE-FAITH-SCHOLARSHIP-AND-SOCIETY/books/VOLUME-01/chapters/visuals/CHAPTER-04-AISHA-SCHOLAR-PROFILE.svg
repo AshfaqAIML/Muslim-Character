@@ -17,7 +17,7 @@
 <text x="700" y="372" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="34" font-weight="700" fill="#2F535C" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ام المؤمنین حضرت عائشہ</text>
 <text x="700" y="420" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#5F7478" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">علم کی طرف رجوع اور علم کی منتقلی</text>
 <path d="M700 460 V515 M220 515 H1180 M220 515 V575 M550 515 V575 M850 515 V575 M1180 515 V575" fill="none" stroke="#9BAFB0" stroke-width="5" stroke-linecap="round"/>
-<g filter="url(#shadow)" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
  <rect x="70" y="575" width="300" height="300" rx="22" fill="#FFFFFF"/>
  <text x="340" y="635" font-size="27" font-weight="700" fill="#456A58" text-anchor="start" direction="rtl" unicode-bidi="plaintext">صحابہ کا رجوع</text>
  <text x="340" y="690" font-size="22" fill="#52645A" text-anchor="start" direction="rtl" unicode-bidi="plaintext">ابو موسیٰ اشعری</text>
