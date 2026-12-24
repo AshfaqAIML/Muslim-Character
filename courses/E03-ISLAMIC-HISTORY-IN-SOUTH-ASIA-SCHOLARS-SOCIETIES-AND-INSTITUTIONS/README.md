@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E03
 
-This is the E03 course architecture and manuscript workspace. **Chapters 01–07 now have initial Urdu-first editorial packages.** Chapters 01–04 are in Volume I's working allocation; Chapters 05–07 are the first three packages in Volume II's working allocation. No scholarly approval or publication release is implied.
+This is the E03 course architecture and manuscript workspace. **Chapters 01–08 now have initial Urdu-first editorial packages.** Chapters 01–04 are in Volume I's working allocation; Chapters 05–08 are the first four packages in Volume II's working allocation. No scholarly approval or publication release is implied.
 
 ## Documents
 
@@ -97,12 +97,25 @@ This is the E03 course architecture and manuscript workspace. **Chapters 01–07
 
 **Chapter 07 status:** Initial detailed Urdu-first package committed. All source-register entries remain UNVERIFIED. Historical/Hanafi fiqh specialist review, printed-source collation, Urdu proofreading, educational/accessibility review and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
 
+## Chapter 08 — Shah Waliullah and Intellectual Renewal
+
+- [Urdu-first learner manuscript](books/VOLUME-02/chapters/CHAPTER-08-SHAH-WALIULLAH-AND-INTELLECTUAL-RENEWAL.md)
+- [Separate instructor answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-02/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md) — all 23 entries UNVERIFIED
+- [Chapter production README](books/VOLUME-02/chapters/CHAPTER-08-README.md)
+- [Pending-work and review checklist](books/VOLUME-02/chapters/pending-work/CHAPTER-08-PENDING-WORK.md)
+- [Waliullah project map](books/VOLUME-02/chapters/visuals/CHAPTER-08-WALIULLAH-PROJECT-MAP.svg)
+- [Renewal pattern card](books/VOLUME-02/chapters/visuals/CHAPTER-08-RENEWAL-PATTERN-CARD.svg)
+
+**Chapter 08 status:** Initial detailed Urdu-first package committed. All source-register entries remain UNVERIFIED. Historical, Hanafi, Hadith, Sufi and translation-history specialist review, primary-source collation, Urdu proofreading, educational/accessibility review and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
+
+
 ## Quick facts
 
 - Core textbook: *Islam in South Asia: Intellectual Heritage, Society and Historical Transformation*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 14–25 · Prerequisites: E01; E02 recommended
-- Course status: **Initial manuscript packages begun; 7/14 chapters have initial working packages; 0 approved manuscripts.**
+- Course status: **Initial manuscript packages begun; 8/14 chapters have initial working packages; 0 approved manuscripts.**
 
 ## Governance and open decisions
 
