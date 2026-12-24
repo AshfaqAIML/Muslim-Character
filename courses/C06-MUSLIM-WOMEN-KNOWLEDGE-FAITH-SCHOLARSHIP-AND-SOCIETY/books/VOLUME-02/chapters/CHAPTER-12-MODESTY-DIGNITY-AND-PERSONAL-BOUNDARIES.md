@@ -194,3 +194,13 @@
 موجودہ ہندوستانی قانونی آگاہی میں POSH Act, 2013، SHe-Box، Bharatiya Nyaya Sanhita, 2023، National Cyber Crime Reporting Portal اور سرکاری ہیلپ لائنز کے ڈیجیٹل مقامات شامل ہیں۔ قانون کی موجودہ عبارت، دائرۂ اختیار، مقامی نفاذ اور عملی طریقۂ کار کی قانونی جانچ اشاعت اور کسی حقیقی معاملے میں دوبارہ ضروری ہے۔
 
 تمام دینی، تفسیری، حدیثی اور فقہی ماخذ رجسٹر میں **UNVERIFIED** ہیں۔ Urdu/Arabic proofreading، منتخب مطبوعہ نسخوں کی تحقیق، اہلِ سنت حنفی scholarly review، legal verification، educational، safeguarding، editorial اور SVG accessibility reviews باقی ہیں۔ اسے فتویٰ، قانونی مشورہ یا اشاعت کے لیے منظور شدہ مواد نہ سمجھا جائے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Modesty Charter Template](visuals/CHAPTER-12-MODESTY-CHARTER-TEMPLATE.svg)
+
+*بصری معاونت: Modesty Charter Template۔*
+
+![Diagram: Modesty Verses Study Card](visuals/CHAPTER-12-MODESTY-VERSES-STUDY-CARD.svg)
+
+*بصری معاونت: Modesty Verses Study Card۔*

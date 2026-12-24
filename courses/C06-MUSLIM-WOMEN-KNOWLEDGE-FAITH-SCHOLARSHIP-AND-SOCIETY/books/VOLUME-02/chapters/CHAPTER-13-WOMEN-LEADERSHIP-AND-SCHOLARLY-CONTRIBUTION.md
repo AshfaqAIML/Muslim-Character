@@ -222,3 +222,13 @@
 فاطمہ السمرقندی، شُہدہ الکاتبة، عائشہ الباعونیہ، رضیہ سلطانہ اور شجر الدر سے متعلق تمام سوانحی تفصیلات منتخب کلاسیکی/جدید ماخذ سے تصدیق کے بعد ہی اشاعت میں قطعی انداز سے پیش کی جائیں۔ فارس والی روایت کی فقہی تعبیر، قضا اور افتاء کے دائرے، جدید ریاستی منصب اور اہلِ سنت حنفی/اہلِ سنت بریلوی موقف کے لیے مستند متخصصین کی تحریری نظرثانی ضروری ہے۔
 
 تمام دینی، حدیثی، فقہی اور تاریخی ماخذ رجسٹر میں **UNVERIFIED** ہیں۔ منتخب مطبوعہ نسخوں کی تحقیق، qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review، اردو/عربی پروف ریڈنگ، تعلیمی، safeguarding، اداریاتی اور accessibility reviews باقی ہیں۔ اسے فتویٰ یا اشاعت کے لیے منظور شدہ مواد نہ سمجھا جائے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Fair Answer Framework](visuals/CHAPTER-13-FAIR-ANSWER-FRAMEWORK.svg)
+
+*بصری معاونت: Fair Answer Framework۔*
+
+![Diagram: Leadership Record Gallery](visuals/CHAPTER-13-LEADERSHIP-RECORD-GALLERY.svg)
+
+*بصری معاونت: Leadership Record Gallery۔*

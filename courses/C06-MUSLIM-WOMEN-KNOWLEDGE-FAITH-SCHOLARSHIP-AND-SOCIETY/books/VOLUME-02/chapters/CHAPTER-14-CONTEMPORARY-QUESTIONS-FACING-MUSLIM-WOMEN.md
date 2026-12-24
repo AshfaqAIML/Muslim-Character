@@ -275,3 +275,13 @@ FAQ کو اشاعت سے پہلے دینی، تعلیمی، قانونی/حفا�
 معاصر feminism/Islam مباحث کے لیے جدید علمی مضامین صرف تحقیقی پس منظر ہیں؛ ان سے فقہی consensus اخذ نہیں کیا گیا۔ بھارت کے آئین، Tele-MANAS، Women Helpline، NALSA، Child Helpline اور Emergency Response کے سرکاری صفحات ڈیجیٹل research leads ہیں۔ خدمات کے نمبرز، مقامی دستیابی، قواعد اور دائرۂ اختیار اشاعت کے وقت دوبارہ سرکاری ذرائع سے جانچے جائیں۔ یہ باب ذاتی قانونی، طبی، نفسیاتی یا فقہی مشورہ نہیں۔
 
 تمام دینی، فقہی، academic اور referral entries preliminary register میں **UNVERIFIED** رہیں گی، جب تک منتخب اصل ماخذ، موجودہ سرکاری صفحہ یا متعلقہ ماہر انسانی reviewer کے ذریعے جانچ اور تاریخ درج نہ ہو۔ اہلِ سنت حنفی scholarly review، Urdu/Arabic proofread، educational, safeguarding, legal-resource, editorial and accessibility reviews باقی ہیں۔ D-03 اور D-04 curriculum-owner decisions ہیں۔ یہ مسودہ اشاعت یا فتویٰ کے لیے منظور شدہ نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Contemporary Questions Map](visuals/CHAPTER-14-CONTEMPORARY-QUESTIONS-MAP.svg)
+
+*بصری معاونت: Contemporary Questions Map۔*
+
+![Diagram: Faq Curation Template](visuals/CHAPTER-14-FAQ-CURATION-TEMPLATE.svg)
+
+*بصری معاونت: Faq Curation Template۔*
