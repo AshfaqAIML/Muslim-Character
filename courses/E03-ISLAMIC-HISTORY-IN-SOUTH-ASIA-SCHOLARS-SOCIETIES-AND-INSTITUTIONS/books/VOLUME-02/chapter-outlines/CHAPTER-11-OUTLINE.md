@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 11
 - **Target Learner:** 14–25
-- **Chapter Status:** Expanded standalone book manuscript committed — review pending
+- **Chapter Status:** Expanded multi-page Urdu-first reading edition and twelve expanded lessons committed — review pending
 
-**Status: Expanded standalone book manuscript committed.** The fixed Chapter 11 title and objectives are retained; the internal structure expands the three official topics into five parts and twelve lessons. This remains an initial draft, not scholarly approval or publication release.
+**Status: Expanded Urdu-first reading edition committed.** The fixed Chapter 11 title and objectives are retained; the internal structure expands the three official topics into five parts and twelve detailed lessons. This remains a teaching draft, not scholarly approval or publication release.
 
 ## Chapter Purpose
 
@@ -85,6 +85,7 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - [Book README](../chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/README.md)
 - [Book plan and detailed table of contents](../chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/BOOK-PLAN-AND-TOC.md)
 - [Complete five-part, twelve-lesson learner manuscript](../chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/BOOK-MANUSCRIPT.md)
+- [Expanded Urdu-first reading edition — twelve detailed lessons, chronology, glossary and research activities](../chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/EXPANDED-URDU-FIRST-READING-EDITION.md)
 - [Source and verification register](../chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/SOURCE-REGISTER.md)
 - [Instructor guide and answer key](../chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
 - [Pending work](../chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/PENDING-WORK.md)
@@ -101,7 +102,7 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Initial expanded five-part, twelve-lesson book manuscript committed; review pending
+- Full manuscript: Expanded Urdu-first multi-page reading edition and twelve individual lesson files committed; review pending
 - Source collation: Preliminary register created; all entries UNVERIFIED
 - Scholarly review: Pending
 - Educational review: Pending
@@ -110,7 +111,7 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Current Status
 
-Initial standalone book package committed. Primary-source collation, historical/Hanafi and Ahl-e Sunnat theological review, Urdu proofreading, educational moderation, RTL production, DOCX/PDF, LMS integration and publication approval remain pending.
+Expanded standalone reading edition committed. Primary-source collation, historical/Hanafi and Ahl-e Sunnat theological review, Urdu proofreading, educational moderation, RTL production, DOCX/PDF, LMS integration and publication approval remain pending.
 
 ## Editorial Notes
 
