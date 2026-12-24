@@ -59,7 +59,7 @@
 ### Chapter 04 — Education and Human Development
 
 - **Status:** Initial Urdu-first editorial working package; follows the controlling outline's three topics.
-- **Commit:** [08950690bb7f6fe5e03596922a4893af1b3e5570](https://github.com/AshfaqAIML/Muslim-Character/commit/08950690bb7f6fe5e03596922a4893af1b3e5570)
+- **Commit:** [d4bd0269ac1a3c85a509389a2f302b6fc787f070](https://github.com/AshfaqAIML/Muslim-Character/commit/d4bd0269ac1a3c85a509389a2f302b6fc787f070)
 - **Learner manuscript:** [Chapter 04](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-04-EDUCATION-AND-HUMAN-DEVELOPMENT.md)
 - **Package README:** [Chapter 04 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-04-README.md)
 - **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
