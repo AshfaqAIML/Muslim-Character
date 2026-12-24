@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: First working manuscript package generated (Chapter 11 of 3).** No chapter has been reviewed or approved by qualified scholars. Chapter-specific sources remain unverified; religious quotations have not been included pending source collation.
 
 ## Book Identity
 
@@ -39,6 +39,12 @@ Identify prominent scholars and their disciplines; explain the development of sc
 3. [Women Jurists, Teachers and Educators.](chapter-outlines/CHAPTER-13-OUTLINE.md)
 
 Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 and must not be renumbered or retitled without a curriculum-owner decision.
+
+## Manuscript production status
+
+- Chapter 11 — Women Companions and Early Knowledge Transmitters: working package generated (12 Urdu-first lessons, 35,448-character expanded edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVGs linked in the reading edition).
+- Chapters 12–13: outlines only; manuscripts not generated.
+- No chapter is approved or publication-ready. Review gates remain open.
 
 ## Source and Reference Requirements
 

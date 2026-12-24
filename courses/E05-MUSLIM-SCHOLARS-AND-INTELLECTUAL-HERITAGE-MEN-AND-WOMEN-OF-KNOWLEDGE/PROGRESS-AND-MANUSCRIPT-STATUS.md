@@ -2,16 +2,16 @@
 
 **Course:** Muslim Scholars and Intellectual Heritage: Men and Women of Knowledge  
 **As of:** 25 December 2026  
-**Status:** Ten working chapter packages generated; no chapter approved.
+**Status:** Eleven working chapter packages generated; no chapter approved.
 
 ## Chapter frontier
 
 | Volume | Course chapters | Working packages | Approved manuscripts |
 |---|---:|---:|---:|
 | I — Classical Sunni Scholars and Schools | 1–10 | 10 / 10 | 0 |
-| II — Women Scholars and Islamic Educational Heritage | 11–13 | 0 / 3 | 0 |
+| II — Women Scholars and Islamic Educational Heritage | 11–13 | 1 / 3 | 0 |
 | III — South Asian Scholars, Spiritual Traditions and Modern Scholarship | 14–19 | 0 / 6 | 0 |
-| **Total** | **1–19** | **10 / 19** | **0 / 19** |
+| **Total** | **1–19** | **11 / 19** | **0 / 19** |
 
 ## Generated packages
 
@@ -74,10 +74,16 @@
 - Pending-work checklist; two original SVGs linked from the expanded reading edition.
 - Historical cautions: early Sufi circles are distinguished from later organised tariqa institutions; law and Sufism are not treated as timeless opposing camps; jurist-Sufi scholars are identified with their distinct legal affiliations; manuals, letters and hagiographies are treated as different textual genres; saint biographies and karamat reports are source-critically discussed; spiritual authority is not made a license for coercion or abuse.
 
+### Chapter 11 — Women Companions and Early Knowledge Transmitters
+- 12 Urdu-first lessons; 35,448-character expanded reading edition; book plan; instructor guide and separate answer key.
+- Preliminary source register: 30 entries; all UNVERIFIED.
+- Pending-work checklist; two original SVGs embedded as relative links in the expanded reading edition.
+- Historical cautions: counts from Sayeed, Nadwi and the 2025 study are not additive and measure different groups/corpora; Sayeed's 112 women not listed in *Taqrib* are not 112 female Companions; only nine in that group were identified as Companions; distinguish transmission from legal testimony; describe changes over generations without claiming either total absence or uninterrupted equal participation.
+
 ## Open gates
 
 All selected editions/page references, hadith matn/isnad/grading review, kalam/aqida/usul/fiqh specialist review, early Islamic history specialist review, manuscript/textual-history checks, South Asian scholarly-history review, educational pilot, Urdu proofreading, safeguarding review, SVG visual QA, DOCX/PDF production, LMS/CMS integration and publication approval remain open. These are first working drafts only.
 
 ## Continuation rule
 
-Before producing Chapter 11, re-read the live course architecture, Volume I book specification, Chapter 09 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.
+Before producing Chapter 12, re-read the live course architecture, Volume II book specification, Chapter 12 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.
