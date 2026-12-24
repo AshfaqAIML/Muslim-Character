@@ -291,3 +291,13 @@
 - **اصلاح:** غلطی کے اثر کو درست کرنے اور آئندہ نقصان کم کرنے کے عملی اقدامات۔
 - **Resilience / لچکدار ثابت قدمی:** مشکل یا تبدیلی کے بعد مدد، وسائل اور مناسب طریقوں سے دوبارہ سنبھلنے کی صلاحیت؛ اس کا مطلب تکلیف چھپانا نہیں۔
 - **Generational transfer:** اقدار، زبان، علم اور روایات کا ایک نسل سے دوسری نسل تک منتقل ہونا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Family Culture Canvas](visuals/CHAPTER-12-FAMILY-CULTURE-CANVAS.svg)
+
+*بصری معاونت: Family Culture Canvas۔*
+
+![Diagram: Family Rituals Calendar](visuals/CHAPTER-12-FAMILY-RITUALS-CALENDAR.svg)
+
+*بصری معاونت: Family Rituals Calendar۔*

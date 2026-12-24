@@ -277,3 +277,13 @@ Talqin سے مراد آخری وقت میں کسی مسلمان کو کلمۂ ت
 - **نمازِ جنازہ:** مسلمان میت کے لیے مخصوص دعائیہ نماز؛ اس کے احکام اہلِ علم سے سیکھے جائیں۔
 - **Palliative care:** سنگین بیماری میں تکلیف کم کرنے اور مریض و خاندان کے معیارِ زندگی کو بہتر بنانے والی پیشہ ورانہ نگہداشت۔
 - **Elder abuse:** بزرگ کے ساتھ جسمانی، جذباتی یا مالی بدسلوکی، استحصال یا غفلت۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Elder Care Plan Template](visuals/CHAPTER-11-ELDER-CARE-PLAN-TEMPLATE.svg)
+
+*بصری معاونت: Elder Care Plan Template۔*
+
+![Diagram: Final Season Checklist](visuals/CHAPTER-11-FINAL-SEASON-CHECKLIST.svg)
+
+*بصری معاونت: Final Season Checklist۔*
