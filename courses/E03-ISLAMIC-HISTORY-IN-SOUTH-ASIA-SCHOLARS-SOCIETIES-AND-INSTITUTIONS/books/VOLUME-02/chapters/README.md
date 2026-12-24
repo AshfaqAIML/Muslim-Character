@@ -3,7 +3,7 @@
 
 **Course:** E03 — Islamic History in South Asia: Scholars, Societies and Institutions  
 **Volume:** II (proposed allocation; D-03 remains open)  
-**Status:** 3/10 initial chapter packages committed; 0 approved manuscripts.
+**Status:** 4/10 initial chapter packages committed; 0 approved manuscripts.
 
 ## Chapter 05 — Muslim Educational and Intellectual Institutions
 
@@ -42,9 +42,21 @@
 **Status:** Initial detailed Urdu-first editorial package committed. Historical/Hanafi fiqh specialist review, printed-source collation, Urdu proofreading, educational/accessibility review and publication approval remain open. No DOCX/PDF production or LMS integration is claimed.
 
 
+## Chapter 08 — Shah Waliullah and Intellectual Renewal
+
+- [Learner manuscript](CHAPTER-08-SHAH-WALIULLAH-AND-INTELLECTUAL-RENEWAL.md)
+- [Instructor answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) — all 23 entries UNVERIFIED
+- [Production README](CHAPTER-08-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-08-PENDING-WORK.md)
+- [Waliullah project map](visuals/CHAPTER-08-WALIULLAH-PROJECT-MAP.svg)
+- [Renewal pattern card](visuals/CHAPTER-08-RENEWAL-PATTERN-CARD.svg)
+
+**Status:** Initial detailed Urdu-first editorial package committed. Historical, Hanafi, Hadith, Sufi and translation-history specialist review, primary-source collation, Urdu proofreading, educational/accessibility review and publication approval remain open. No DOCX/PDF production or LMS integration is claimed.
+
 ## Remaining chapters
 
-Chapters 08–14 remain at their existing planning/outline stage. Their titles and sequence must be taken from the Volume II book specification and individual outlines; do not infer or renumber them.
+Chapters 09–14 remain at their existing planning/outline stage. Their titles and sequence must be taken from the Volume II book specification and individual outlines; do not infer or renumber them.
 
 ## Governance
 
