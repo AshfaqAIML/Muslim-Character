@@ -14,28 +14,28 @@
   <g font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" direction="rtl">
     <rect x="110" y="220" width="1180" height="102" rx="18" fill="#eff6ff" stroke="#93c5fd" stroke-width="3"/>
     <circle cx="1230" cy="271" r="30" fill="#1d4ed8"/><text x="1230" y="282" text-anchor="middle" font-size="30" fill="#fff">۱</text>
-    <text x="1165" y="260" text-anchor="end" font-size="31" font-weight="700" fill="#1e3a8a">توجہ دیں</text>
-    <text x="1165" y="298" text-anchor="end" font-size="23" fill="#1e40af">مناسب ہو تو دوسری مصروفیات ایک طرف رکھیں۔</text>
+    <text x="1165" y="260" text-anchor="start" font-size="31" font-weight="700" fill="#1e3a8a">توجہ دیں</text>
+    <text x="1165" y="298" text-anchor="start" font-size="23" fill="#1e40af">مناسب ہو تو دوسری مصروفیات ایک طرف رکھیں۔</text>
     <rect x="110" y="345" width="1180" height="102" rx="18" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="3"/>
     <circle cx="1230" cy="396" r="30" fill="#047857"/><text x="1230" y="407" text-anchor="middle" font-size="30" fill="#fff">۲</text>
-    <text x="1165" y="385" text-anchor="end" font-size="31" font-weight="700" fill="#065f46">بات مکمل ہونے دیں</text>
-    <text x="1165" y="423" text-anchor="end" font-size="23" fill="#064e3b">درمیان میں جواب تیار کرنے کے بجائے پہلے سمجھیں۔</text>
+    <text x="1165" y="385" text-anchor="start" font-size="31" font-weight="700" fill="#065f46">بات مکمل ہونے دیں</text>
+    <text x="1165" y="423" text-anchor="start" font-size="23" fill="#064e3b">درمیان میں جواب تیار کرنے کے بجائے پہلے سمجھیں۔</text>
     <rect x="110" y="470" width="1180" height="102" rx="18" fill="#fff7ed" stroke="#fdba74" stroke-width="3"/>
     <circle cx="1230" cy="521" r="30" fill="#c2410c"/><text x="1230" y="532" text-anchor="middle" font-size="30" fill="#fff">۳</text>
-    <text x="1165" y="510" text-anchor="end" font-size="31" font-weight="700" fill="#9a3412">وضاحت مانگیں</text>
-    <text x="1165" y="548" text-anchor="end" font-size="23" fill="#7c2d12">پوچھیں: کیا آپ اس بات کی مزید وضاحت کریں گے؟</text>
+    <text x="1165" y="510" text-anchor="start" font-size="31" font-weight="700" fill="#9a3412">وضاحت مانگیں</text>
+    <text x="1165" y="548" text-anchor="start" font-size="23" fill="#7c2d12">پوچھیں: کیا آپ اس بات کی مزید وضاحت کریں گے؟</text>
     <rect x="110" y="595" width="1180" height="102" rx="18" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="3"/>
     <circle cx="1230" cy="646" r="30" fill="#6d28d9"/><text x="1230" y="657" text-anchor="middle" font-size="30" fill="#fff">۴</text>
-    <text x="1165" y="635" text-anchor="end" font-size="31" font-weight="700" fill="#5b21b6">مفہوم دہرا کر تصدیق کریں</text>
-    <text x="1165" y="673" text-anchor="end" font-size="23" fill="#4c1d95">کہیں: میری سمجھ کے مطابق… کیا میں نے درست سمجھا؟</text>
+    <text x="1165" y="635" text-anchor="start" font-size="31" font-weight="700" fill="#5b21b6">مفہوم دہرا کر تصدیق کریں</text>
+    <text x="1165" y="673" text-anchor="start" font-size="23" fill="#4c1d95">کہیں: میری سمجھ کے مطابق… کیا میں نے درست سمجھا؟</text>
     <rect x="110" y="720" width="1180" height="102" rx="18" fill="#fdf2f8" stroke="#f9a8d4" stroke-width="3"/>
     <circle cx="1230" cy="771" r="30" fill="#be185d"/><text x="1230" y="782" text-anchor="middle" font-size="30" fill="#fff">۵</text>
-    <text x="1165" y="760" text-anchor="end" font-size="31" font-weight="700" fill="#9d174d">مشورے سے پہلے اجازت لیں</text>
-    <text x="1165" y="798" text-anchor="end" font-size="23" fill="#831843">پوچھیں: کیا آپ تجویز چاہتے ہیں یا صرف چاہتے ہیں کہ میں سنوں؟</text>
+    <text x="1165" y="760" text-anchor="start" font-size="31" font-weight="700" fill="#9d174d">مشورے سے پہلے اجازت لیں</text>
+    <text x="1165" y="798" text-anchor="start" font-size="23" fill="#831843">پوچھیں: کیا آپ تجویز چاہتے ہیں یا صرف چاہتے ہیں کہ میں سنوں؟</text>
     <rect x="110" y="845" width="1180" height="85" rx="18" fill="#fefce8" stroke="#fde047" stroke-width="3"/>
     <circle cx="1230" cy="887" r="30" fill="#a16207"/><text x="1230" y="898" text-anchor="middle" font-size="30" fill="#fff">۶</text>
-    <text x="1165" y="878" text-anchor="end" font-size="29" font-weight="700" fill="#854d0e">مناسب وقت پر پیروی کریں</text>
-    <text x="1165" y="912" text-anchor="end" font-size="21" fill="#713f12">پوچھیں: کیا پچھلی بات کے بعد کوئی نئی صورت بنی؟</text>
+    <text x="1165" y="878" text-anchor="start" font-size="29" font-weight="700" fill="#854d0e">مناسب وقت پر پیروی کریں</text>
+    <text x="1165" y="912" text-anchor="start" font-size="21" fill="#713f12">پوچھیں: کیا پچھلی بات کے بعد کوئی نئی صورت بنی؟</text>
   </g>
   <text x="700" y="958" text-anchor="middle" direction="rtl" font-family="Noto Naskh Arabic, Noto Nastaliq Urdu, serif" font-size="20" fill="#991b1b">حفاظت پہلے: دھمکی، تشدد یا خوف کی صورت میں گفتگو روکیں اور محفوظ مدد حاصل کریں۔</text>
 </svg>
