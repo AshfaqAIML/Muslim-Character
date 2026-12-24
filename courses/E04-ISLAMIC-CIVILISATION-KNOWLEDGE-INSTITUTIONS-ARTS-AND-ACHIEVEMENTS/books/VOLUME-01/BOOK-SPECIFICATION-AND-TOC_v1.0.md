@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Chapters 01–04 have initial Urdu-first working packages committed; Chapters 05–07 remain outline-only.** No chapter has scholarly or publication approval. All source and review gates remain open.
+**Status: Chapters 01–05 have initial Urdu-first working packages committed; Chapters 06–07 remain outline-only.** No chapter has scholarly or publication approval. All source and review gates remain open.
 
 ## Book Identity
 
@@ -47,8 +47,8 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 ## Current working-manuscript status
 
 - Chapter 01 — *Understanding Civilisation*: initial three-part, twelve-lesson Urdu-first package committed; source and review gates pending. See [Volume I chapter index](chapters/README.md).
-- Chapters 01–04 — initial working packages committed; Chapters 05–07 — outline-only.
-- Volume I: 4/7 initial working packages; 0 approved manuscripts.
+- Chapters 01–05 — initial working packages committed; Chapters 06–07 — outline-only.
+- Volume I: 5/7 initial working packages; 0 approved manuscripts.
 
 This status records working drafts only. It does not imply curriculum-owner approval of the proposed volume boundary or parts grouping.
 
@@ -67,7 +67,8 @@ Every chapter manuscript must verify its own sources through the approved regist
 - Chapter 02 — *The Foundations of Islamic Civilisation*: initial three-part, twelve-lesson Urdu-first package committed.
 - Chapter 03 — *The Translation Movement*: initial three-part, twelve-lesson Urdu-first package committed; source and review gates pending.
 - Chapter 04 — *Libraries and Centres of Learning*: initial three-part, twelve-lesson Urdu-first package committed; source and review gates pending.
-- Chapters 05–07: outline-only; no learner manuscript packages committed.
+- Chapter 05 — *Mathematics and Algebra*: initial three-part, twelve-lesson Urdu-first package committed; source and review gates pending.
+- Chapters 06–07: outline-only; no learner manuscript packages committed.
 - Volume I: 4/7 initial working packages; 0 approved manuscripts.
 
 All source collation and review gates remain open. These working drafts do not approve the proposed Volume I allocation (D-03) or Part 1 grouping (D-04).
