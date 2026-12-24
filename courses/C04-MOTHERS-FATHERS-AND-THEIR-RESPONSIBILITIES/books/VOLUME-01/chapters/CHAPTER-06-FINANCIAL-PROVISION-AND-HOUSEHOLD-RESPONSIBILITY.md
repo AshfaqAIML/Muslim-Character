@@ -250,3 +250,13 @@ C04 Chapter 03 باپ کی عمومی ذمہ داریوں میں کفالت کا
 - مالی منصوبہ بندی، بیمہ اور سرمایہ کاری کے لیے SEBI، RBI اور IRDAI کے سرکاری تعلیمی/ضابطہ جاتی مراجع درج ہیں؛ یہ اسلامی شرعی دلیل یا انفرادی مالی مشورہ نہیں۔
 - وصیت کے لیے Indian Succession Act, 1925, Section 58 اور J&K Muslim Personal Law (Shariat) Application Act, 2007 متعلقہ قانونی تحقیق کے مقامات ہیں؛ موجودہ اطلاق اور فردی نتیجہ ماہرِ قانون سے جانچنا ضروری ہے۔
 - تمام دینی حوالہ جات UNVERIFIED ہیں؛ اہلِ سنت حنفی/اہلِ سنت بریلوی فقہاء، حدیثی محقق، مقامی جموں و کشمیر family/succession lawyer، تعلیم/مالی خواندگی کے ماہر، safeguarding reviewer، اردو/عربی proofreader، editor اور SVG accessibility reviewer کی جانچ باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Family Financial Architecture Checklist](visuals/CHAPTER-06-FAMILY-FINANCIAL-ARCHITECTURE-CHECKLIST.svg)
+
+*بصری معاونت: Family Financial Architecture Checklist۔*
+
+![Diagram: Will Planning Starter](visuals/CHAPTER-06-WILL-PLANNING-STARTER.svg)
+
+*بصری معاونت: Will Planning Starter۔*

@@ -270,3 +270,13 @@ Co-parenting سے مراد بچے کی پرورش میں دو الگ گھروں 
 - **Respite:** نگہداشت کرنے والے کے لیے عارضی آرام یا متبادل معاونت، تاکہ وہ مسلسل تھکن سے محفوظ رہے۔
 - **Legal Services Authority:** بھارت میں قانونی معاونت فراہم کرنے والا مجاز ادارہ، جیسے District Legal Services Authority یا State Legal Services Authority۔
 - **Safeguarding:** بچے کو بدسلوکی، استحصال، نظراندازی اور دیگر نقصان سے محفوظ رکھنے کے منظم اقدامات۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Co Parenting Charter](visuals/CHAPTER-10-CO-PARENTING-CHARTER.svg)
+
+*بصری معاونت: Co Parenting Charter۔*
+
+![Diagram: Single Parent Support Map](visuals/CHAPTER-10-SINGLE-PARENT-SUPPORT-MAP.svg)
+
+*بصری معاونت: Single Parent Support Map۔*

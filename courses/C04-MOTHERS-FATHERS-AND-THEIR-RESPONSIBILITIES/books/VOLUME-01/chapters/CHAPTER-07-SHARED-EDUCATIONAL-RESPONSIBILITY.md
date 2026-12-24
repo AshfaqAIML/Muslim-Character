@@ -250,3 +250,13 @@ Sahih Muslim 2699a میں مسجد میں جمع ہو کر قرآن پڑھنے �
 - دونوں SVG visuals کا XML، contrast، screen-reader labels اور accessibility review۔
 
 **یہ ابتدائی تعلیمی مسودہ ہے، دینی فتویٰ، قانونی رائے، نفسیاتی تشخیص، اسکول کی توثیق، scholarly approval یا اشاعتی منظوری نہیں۔**
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Family Halaqah Guide](visuals/CHAPTER-07-FAMILY-HALAQAH-GUIDE.svg)
+
+*بصری معاونت: Family Halaqah Guide۔*
+
+![Diagram: Teaching Roles Matrix](visuals/CHAPTER-07-TEACHING-ROLES-MATRIX.svg)
+
+*بصری معاونت: Teaching Roles Matrix۔*

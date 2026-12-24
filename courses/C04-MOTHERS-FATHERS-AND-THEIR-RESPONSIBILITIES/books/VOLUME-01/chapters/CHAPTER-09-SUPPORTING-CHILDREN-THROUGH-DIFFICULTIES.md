@@ -274,3 +274,13 @@ Bullying اسکول، محلے، کھیل کے میدان یا آن لائن ج�
 - **پیشہ ورانہ مدد:** متعلقہ تربیت، اہلیت اور ضابطہ جاتی دائرہ رکھنے والے فرد یا ادارے کی مدد۔
 - **رازداری:** ذاتی معلومات کو غیر ضروری لوگوں سے محفوظ رکھنا؛ حفاظت یا قانونی ذمہ داری کی صورت میں اس کی حدود ہوسکتی ہیں۔
 - **Safeguarding:** بچے کو بدسلوکی، استحصال، نظراندازی اور دیگر نقصان سے محفوظ رکھنے کے منظم اقدامات۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Bullying Response Protocol](visuals/CHAPTER-09-BULLYING-RESPONSE-PROTOCOL.svg)
+
+*بصری معاونت: Bullying Response Protocol۔*
+
+![Diagram: Support Ladder](visuals/CHAPTER-09-SUPPORT-LADDER.svg)
+
+*بصری معاونت: Support Ladder۔*

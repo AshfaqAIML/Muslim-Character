@@ -298,3 +298,13 @@
 - اردو، عربی، RTL، ادارتی پروف ریڈنگ اور دونوں SVG visuals کی accessibility جانچ۔
 
 **یہ ابتدائی تعلیمی مسودہ ہے؛ دینی فتویٰ، قانونی رائے، طبی/نفسیاتی مشورہ، safeguarding approval، scholarly approval یا اشاعتی منظوری نہیں۔**
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Family Meeting Agenda](visuals/CHAPTER-08-FAMILY-MEETING-AGENDA.svg)
+
+*بصری معاونت: Family Meeting Agenda۔*
+
+![Diagram: Shura Circle Diagram](visuals/CHAPTER-08-SHURA-CIRCLE-DIAGRAM.svg)
+
+*بصری معاونت: Shura Circle Diagram۔*
