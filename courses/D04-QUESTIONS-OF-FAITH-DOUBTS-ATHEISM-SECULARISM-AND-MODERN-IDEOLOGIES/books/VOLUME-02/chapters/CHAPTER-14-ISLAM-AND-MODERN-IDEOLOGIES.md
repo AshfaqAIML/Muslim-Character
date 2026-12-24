@@ -847,3 +847,13 @@ D07 کے معاشی و سماجی مطالعے اور E06 کے عوامی و ا�
 کورس کے قرآنی اور حدیثی حوالوں کو صرف تحقیقی سراغ سمجھا جائے۔ کسی آیت یا حدیث کا متن یا ترجمہ شامل کرنے سے پہلے منتخب مصحف، مستند ترجمہ، اصل حدیثی مجموعہ، متن، سیاق، روایت نمبر اور درجہ کی تصدیق ضروری ہوگی۔
 
 **یہ ابتدائی اردو اوّلین تدریسی مسودہ ہے۔ سیاسی فلسفہ، معاشیات، اسلامی معاشی فکر، فقہ، تاریخ، اردو اصطلاحات، تعلیم، حفاظتِ طلبہ، تدوین اور اشاعت کی تمام جانچ باقی ہے۔**
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Ideological Capture Checklist](visuals/CHAPTER-14-IDEOLOGICAL-CAPTURE-CHECKLIST.svg)
+
+*بصری معاونت: Ideological Capture Checklist۔*
+
+![Diagram: Ideology Comparison Matrix](visuals/CHAPTER-14-IDEOLOGY-COMPARISON-MATRIX.svg)
+
+*بصری معاونت: Ideology Comparison Matrix۔*

@@ -544,3 +544,13 @@
 - D03 — Logic and Philosophy: use the approved D03 lessons for formal argument structure and critical-thinking methods; do not duplicate the full logic curriculum.
 
 **ماخذی اصول:** ہر فلسفیانہ دعوے کو اس کے اصل مصنف، متن اور سیاق کے ساتھ پڑھا جائے۔ مخالف کے بارے میں ثانوی خلاصہ، سوشل میڈیا پوسٹ یا مصنوعی ذہانت کے تیار کردہ اقتباس کو اصل دلیل کا متبادل نہ سمجھو۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Atheism Strongest Cases](visuals/CHAPTER-11-ATHEISM-STRONGEST-CASES.svg)
+
+*بصری معاونت: Atheism Strongest Cases۔*
+
+![Diagram: Engagement Etiquette](visuals/CHAPTER-11-ENGAGEMENT-ETIQUETTE.svg)
+
+*بصری معاونت: Engagement Etiquette۔*

@@ -585,3 +585,13 @@
 قرآنی حوالوں کی فہرست اس کورس کے مجموعی نصاب میں دی گئی ہے، مگر اس مسودے میں آیات کا متن یا ترجمہ نقل نہیں کیا گیا۔ کسی بھی آیت یا حدیث کو آئندہ شامل کرنے سے پہلے مصدقہ مصحف/ترجمہ، اصل حدیث مجموعہ، مکمل عبارت، باب، نمبر، درجہ اور سیاق کی جانچ ضروری ہو گی۔
 
 **یہ ابتدائی تعلیمی مسودہ ہے؛ اس کی علمی، فقہی، قانونی، تعلیمی، لسانی، حفاظتی اور اشاعتی جانچ باقی ہے۔**
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Minority Guidance Summary](visuals/CHAPTER-12-MINORITY-GUIDANCE-SUMMARY.svg)
+
+*بصری معاونت: Minority Guidance Summary۔*
+
+![Diagram: Secularism Three Senses](visuals/CHAPTER-12-SECULARISM-THREE-SENSES.svg)
+
+*بصری معاونت: Secularism Three Senses۔*

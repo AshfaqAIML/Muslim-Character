@@ -451,3 +451,13 @@
 - فعال سماعت اور آن لائن حفاظت کے لیے یونیورسٹی، UNICEF اور متعلقہ سرکاری تعلیمی رہنمائی — ان سے عمومی مہارت اور حفاظت کے اصول اخذ کیے جائیں، نہ کہ دینی حکم۔
 
 **ماخذی احتیاط:** اس مسودے میں کوئی حدیث، غیر مصدقہ عربی عبارت، ترجمۂ آیت یا کلاسیکی عالم کا لفظی اقتباس شامل نہیں۔ تمام حوالہ جاتی اندراجات ابھی UNVERIFIED ہیں۔ یہ باب ابتدائی تعلیمی مسودہ ہے، شرعی فتویٰ، طبی مشاورت یا اشاعت کے لیے منظور شدہ متن نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Conversation Pause And Exit Guide](visuals/CHAPTER-15-CONVERSATION-PAUSE-AND-EXIT-GUIDE.svg)
+
+*بصری معاونت: Conversation Pause And Exit Guide۔*
+
+![Diagram: Dialogue Method Flow](visuals/CHAPTER-15-DIALOGUE-METHOD-FLOW.svg)
+
+*بصری معاونت: Dialogue Method Flow۔*
