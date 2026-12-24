@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">جامع تہذیبی فریم ورک — چھ باہم مربوط تہیں</title>
+<desc id="desc">مرکز میں تہذیب، اس کے گرد چھ تہیں: ایمان و اخلاق، زبان و علم، ادارے و نظم، مادی زندگی و ماحول، فن و اظہار، اور رابطے و تبدیلی۔ ہر تہہ دوسری تہوں سے دو طرفہ ربط رکھتی ہے۔</desc>
+<defs><style>
+.bg{fill:#f6f4ef}.core{fill:#17324d;stroke:#0f2538;stroke-width:3}.layer{stroke:#54606e;stroke-width:2}.t{font:700 23px sans-serif;fill:#1d2732}.c{font:700 30px sans-serif;fill:#fff}.s{font:16px sans-serif;fill:#4d5661}.link{stroke:#64748b;stroke-width:3;fill:none;stroke-dasharray:7 7}
+</style></defs>
+<rect width="1200" height="900" class="bg"/>
+<text x="60" y="62" class="c" fill="#17324d" style="fill:#17324d">Whole-Civilisation Framework / جامع تہذیبی خاکہ</text>
+<text x="60" y="96" class="s">Conceptual model · not a universal ranking or rigid checklist</text>
+<path d="M600 430 L330 250 M600 430 L870 250 M600 430 L950 440 M600 430 L850 680 M600 430 L350 680 M600 430 L230 440" class="link"/>
+<rect x="435" y="350" width="330" height="160" rx="28" class="core"/>
+<text x="600" y="412" text-anchor="middle" class="c">تہذیب</text>
+<text x="600" y="453" text-anchor="middle" class="c" style="font-size:20px">Civilisation as a living system</text>
+<rect x="75" y="160" width="420" height="180" rx="22" fill="#e1ecf4" class="layer"/>
+<text x="110" y="205" class="t">1. ایمان، فکر اور اخلاق</text>
+<text x="110" y="245" class="s">Belief · values · religious learning</text>
+<text x="110" y="278" class="s">Ethics · service · responsibility</text>
+<rect x="705" y="160" width="420" height="180" rx="22" fill="#f5e8da" class="layer"/>
+<text x="740" y="205" class="t">2. زبان اور علم</text>
+<text x="740" y="245" class="s">Arabic · Persian · regional languages</text>
+<text x="740" y="278" class="s">Books · translation · teaching · inquiry</text>
+<rect x="800" y="365" width="330" height="180" rx="22" fill="#e9e4f4" class="layer"/>
+<text x="830" y="410" class="t">3. ادارے اور نظم</text>
+<text x="830" y="450" class="s">Mosque · school · hospital · court</text>
+<text x="830" y="483" class="s">Waqf · market · civic governance</text>
+<rect x="705" y="590" width="420" height="180" rx="22" fill="#e2efe6" class="layer"/>
+<text x="740" y="635" class="t">4. مادی زندگی اور ماحول</text>
+<text x="740" y="675" class="s">Water · food · housing · tools</text>
+<text x="740" y="708" class="s">Labour · transport · climate · resources</text>
+<rect x="75" y="590" width="420" height="180" rx="22" fill="#f2e5e7" class="layer"/>
+<text x="110" y="635" class="t">5. فن اور اظہار</text>
+<text x="110" y="675" class="s">Architecture · calligraphy · literature</text>
+<text x="110" y="708" class="s">Craft · poetry · aesthetics · memory</text>
+<rect x="70" y="365" width="330" height="180" rx="22" fill="#f4efd9" class="layer"/>
+<text x="100" y="410" class="t">6. رابطے اور تبدیلی</text>
+<text x="100" y="450" class="s">Hajj · travel · trade · migration</text>
+<text x="100" y="483" class="s">Translation · diplomacy · adaptation</text>
+<text x="60" y="835" class="s">The layers overlap. Each historical case may connect several layers; use evidence to show how.</text>
+</svg>
