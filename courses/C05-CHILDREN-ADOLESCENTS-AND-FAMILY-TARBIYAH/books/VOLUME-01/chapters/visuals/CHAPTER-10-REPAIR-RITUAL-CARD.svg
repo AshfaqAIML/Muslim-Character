@@ -13,7 +13,7 @@
 <rect x="70" y="275" width="1060" height="94" rx="20" fill="#FFF4D9" stroke="#B38A3E" stroke-width="3"/>
 <text x="1080" y="315" fill="#674B1F" font-size="25" font-weight="700" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">یہ اختیاری خاندانی معمول ہے، مقررہ عبادت یا شرعی طریقہ نہیں۔</text>
 <text x="1080" y="348" fill="#674B1F" font-size="20" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">ہر شخص اپنی رفتار، رازداری اور حدود کے ساتھ شریک ہوسکتا ہے۔</text>
-<g filter="url(#sh2)" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
  <rect x="70" y="405" width="1060" height="128" rx="22" fill="#FFFFFF"/>
  <circle cx="1050" cy="469" r="37" fill="#DCEBE4"/><text x="1050" y="483" font-size="34" font-weight="700" fill="#285C47" text-anchor="middle">۱</text>
  <text x="970" y="455" font-size="31" font-weight="700" fill="#204A46" text-anchor="start" direction="rtl" unicode-bidi="plaintext">امن اور مناسب وقفہ</text>
