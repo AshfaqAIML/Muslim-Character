@@ -558,3 +558,13 @@
 ### اہم ماخذی احتیاط
 
 یہ باب قرآن و حدیث کے عربی متن، مطبوعہ اردو ترجمے یا کسی عالم کے براہِ راست قول کو نقل نہیں کرتا۔ تمام دینی حوالہ جات UNVERIFIED ہیں۔ فقہی درجہ بندی کے لیے اہلِ سنت حنفی/Ahl-e-Sunnat/Barelvi اہلِ علم کی نظرثانی، حدیثی روایتوں کے لیے specialist takhrij، اور علمی/تاریخی مباحث کے لیے متعلقہ academic review باقی ہے۔ اس مسودے کو فتویٰ، منظور شدہ مذہبی نصاب یا اشاعت کی منظوری نہ سمجھا جائے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Knowledge Tree Diagram](visuals/CHAPTER-01-KNOWLEDGE-TREE-DIAGRAM.svg)
+
+*بصری معاونت: Knowledge Tree Diagram۔*
+
+![Diagram: Personal Knowledge Plan Template](visuals/CHAPTER-01-PERSONAL-KNOWLEDGE-PLAN-TEMPLATE.svg)
+
+*بصری معاونت: Personal Knowledge Plan Template۔*

@@ -999,3 +999,13 @@ Pilot Study کے ڈیٹا کو اصل مطالعے کے ڈیٹا کے ساتھ �
 فلسفۂ سائنس اور طریقۂ تحقیق کے حصے Stanford Encyclopedia of Philosophy کے “Scientific Method” (substantive revision: 8 August 2026)، National Academies کی *Reproducibility and Replicability in Science* (2019)، اور NOAA Science Council کی research design and planning رہنمائی کی بنیاد پر ابتدائی طور پر مرتب کیے گئے ہیں۔ تحقیقی دیانت کے لیے US Office of Research Integrity اور National Academies کی حالیہ ذمہ دارانہ تحقیق سے متعلق رہنمائی دیکھی گئی ہے۔ بھارت میں biomedical اور health research involving human participants کے لیے ICMR کے قومی اخلاقی رہنما اصول اور تازہ متعلقہ سرکاری ہدایات کی جانچ source register میں درج ہے۔
 
 مسلم علمی تاریخ کے شخصیات سے متعلق دعوے عمومی اور محتاط رکھے گئے ہیں؛ ہر مخصوص کارنامہ، تاریخ اور نسبت کو اصل یا معتبر علمی ماخذ سے تصدیق کرنا باقی ہے۔ یہ باب ماہرِ تحقیق، فلسفۂ سائنس، تاریخِ سائنس، اہلِ سنت حنفی دینی عالم، اردو/عربی مدیر، تعلیمی ماہر اور safeguarding/accessibility جائزے کا محتاج ہے۔ اسے کسی طبی، قانونی، فقہی یا تخصصی تحقیقی تربیت کا متبادل نہ سمجھا جائے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Enquiry Design Worksheet](visuals/CHAPTER-04-ENQUIRY-DESIGN-WORKSHEET.svg)
+
+*بصری معاونت: Enquiry Design Worksheet۔*
+
+![Diagram: Scientific Method Cycle](visuals/CHAPTER-04-SCIENTIFIC-METHOD-CYCLE.svg)
+
+*بصری معاونت: Scientific Method Cycle۔*

@@ -886,3 +886,13 @@
 وحی و عقل کے تعلق، علمِ کلام، منطق، اصولِ فقہ، فلسفۂ سائنس اور تاریخِ سائنس کے مباحث کے لیے ماخذ رجسٹر میں درج علمی مواد کی جانچ اور اہلِ سنت حنفی/Ahl-e-Sunnat علمی نظرثانی باقی ہے۔ گیلیلیو کے مقدمے اور مسلم علمی تاریخ سے متعلق تمام مخصوص تاریخی دعووں کو اصل دستاویزات اور معتبر جدید تحقیق سے الگ طور پر جانچنا ہوگا۔
 
 یہ مسودہ تدریسی استعمال سے پہلے دینی، تاریخی، سائنسی، لسانی، تعلیمی، safeguarding اور accessibility نظرثانی کا محتاج ہے۔ اسے فتویٰ، تفسیر، طبی مشورے یا کسی شعبے کے ماہر کی رائے کا متبادل نہ سمجھا جائے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Claim Check Myth Buster](visuals/CHAPTER-02-CLAIM-CHECK-MYTH-BUSTER.svg)
+
+*بصری معاونت: Claim Check Myth Buster۔*
+
+![Diagram: Three Paths Of Knowledge](visuals/CHAPTER-02-THREE-PATHS-OF-KNOWLEDGE.svg)
+
+*بصری معاونت: Three Paths Of Knowledge۔*

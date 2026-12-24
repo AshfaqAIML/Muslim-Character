@@ -779,3 +779,13 @@ AI ماڈل کی accuracy ایک اہم پیمانہ ہے، لیکن واحد ا
 فلسفۂ سائنس سے متعلق اس باب کے اہم دعوے Stanford Encyclopedia of Philosophy کے “Scientific Method” اور “Theory and Observation in Science” کے اندراجات، نیز National Academies of Sciences, Engineering, and Medicine کی رپورٹ *Reproducibility and Replicability in Science* (2019) کی روشنی میں ابتدائی طور پر مرتب کیے گئے ہیں۔ ان ماخذوں کی مکمل تفصیل اور استعمال کی حدود source register میں درج ہیں۔ Scientism کے بارے میں Internet Encyclopedia of Philosophy کے اندراج کو اصطلاح کے متنازع اور مختلف استعمالات کی وضاحت کے لیے شامل کیا گیا ہے۔
 
 یہ باب فلسفۂ سائنس، سائنس پرستی، طریقۂ تحقیق یا اسلامی علمیات کے تمام اختلافات کا حتمی فیصلہ نہیں۔ کسی مخصوص فلسفیانہ یا مذہبی موقف کو قطعی قرار دینے سے پہلے متعلقہ ماہرین سے رجوع کیا جائے۔ قرآنی رہنما مقامات اور سائنسی مثالوں کے لیے ماہرین کی نظرثانی، اردو/عربی پروف ریڈنگ، تعلیمی سطح، safeguarding اور accessibility جانچ باقی ہے۔ اسے فتویٰ، طبی مشورے یا کسی تخصصی شعبے کے مکمل نصاب کا متبادل نہ سمجھا جائے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Domains Of Knowledge](visuals/CHAPTER-03-DOMAINS-OF-KNOWLEDGE.svg)
+
+*بصری معاونت: Domains Of Knowledge۔*
+
+![Diagram: Science Vs Scientism Card](visuals/CHAPTER-03-SCIENCE-VS-SCIENTISM-CARD.svg)
+
+*بصری معاونت: Science Vs Scientism Card۔*
