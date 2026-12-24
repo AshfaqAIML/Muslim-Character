@@ -3,7 +3,7 @@
 
 **Course:** E03 — Islamic History in South Asia: Scholars, Societies and Institutions  
 **Volume:** II (proposed allocation; D-03 remains open)  
-**Status:** 2/10 initial chapter packages committed; 0 approved manuscripts.
+**Status:** 3/10 initial chapter packages committed; 0 approved manuscripts.
 
 ## Chapter 05 — Muslim Educational and Intellectual Institutions
 
@@ -19,7 +19,7 @@
 
 ## Remaining chapters
 
-Chapters 06–14 remain at their existing planning/outline stage. Their titles and sequence must be taken from the Volume II book specification and individual outlines; do not infer or renumber them.
+Chapters 08–14 remain at their existing planning/outline stage. Their titles and sequence must be taken from the Volume II book specification and individual outlines; do not infer or renumber them.
 
 ## Governance
 
@@ -39,6 +39,19 @@ Chapters 06–14 remain at their existing planning/outline stage. Their titles a
 - [Sufi master research profile](visuals/CHAPTER-06-SUFI-MASTER-RESEARCH-PROFILE.svg)
 
 **Status:** Initial Urdu-first editorial package committed. Source collation, specialist Tasawwuf/historical review, Urdu proofreading, educational/accessibility review and publication approval remain open.
+
+## Chapter 07 — The Development of Hanafi Scholarship in South Asia
+
+- [Learner manuscript](CHAPTER-07-THE-DEVELOPMENT-OF-HANAFI-SCHOLARSHIP-IN-SOUTH-ASIA.md)
+- [Instructor answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) — all 20 entries UNVERIFIED
+- [Production README](CHAPTER-07-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-07-PENDING-WORK.md)
+- [Fiqh growth timeline](visuals/CHAPTER-07-FIQH-GROWTH-TIMELINE.svg)
+- [Fatwa anatomy card](visuals/CHAPTER-07-FATWA-ANATOMY-CARD.svg)
+
+**Status:** Initial detailed Urdu-first editorial package committed. Historical/Hanafi fiqh specialist review, printed-source collation, Urdu proofreading, educational/accessibility review and publication approval remain open. No DOCX/PDF production or LMS integration is claimed.
+
 
 ## Remaining chapters
 
