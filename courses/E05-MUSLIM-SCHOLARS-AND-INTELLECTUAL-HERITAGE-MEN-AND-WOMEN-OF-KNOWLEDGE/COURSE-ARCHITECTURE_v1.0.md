@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13–25
 - **Prerequisites:** A06, E01 and E02
 - **Primary discipline:** Islamic intellectual history and biographies
-- **Course status:** First working manuscript packages generated for Chapters 01–11; scholarly, educational, language and publication reviews remain pending
+- **Course status:** First working manuscript packages generated for Chapters 01–12; scholarly, educational, language and publication reviews remain pending
 
 ## Course Description
 
@@ -84,7 +84,8 @@ Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.
 - Chapter 09 — Philosophers and Intellectual Thinkers: working package generated (12 Urdu-first lessons, 43,115-character expanded edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVGs linked in the reading edition).
 - Chapter 10 — Sufi Scholars and Spiritual Authorities: working package generated (12 Urdu-first lessons, 40,435-character expanded edition (71,084 UTF-8 bytes; counted from the live file), instructor guide, separate answer key, 30-entry preliminary source register and two SVGs linked in the reading edition).
 - Chapter 11 — Women Companions and Early Knowledge Transmitters: working package generated (12 Urdu-first lessons, 35,448-character expanded edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVGs linked in the reading edition).
-- Chapters 12–19: planning outlines only; not generated.
+- Chapter 12 — Women Hadith Scholars: working package generated (12 Urdu-first lessons, 13,737-character expanded reading edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVG diagrams linked in the reading edition).
+- Chapters 13–19: planning outlines only; not generated.
 - No chapter is approved or publication-ready. See [PROGRESS-AND-MANUSCRIPT-STATUS.md](PROGRESS-AND-MANUSCRIPT-STATUS.md).
 
 ## Review Requirements Before Any Manuscript
