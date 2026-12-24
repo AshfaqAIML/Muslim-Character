@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1120" viewBox="0 0 1680 1120" role="img" aria-labelledby="title desc">
+<title id="title">اصولِ فقہ کی تاریخی ترتیب اور اہم متون</title>
+<desc id="desc">ابتدائی فقہی روایت سے امام شافعی کی الرسالہ، حنفی اور متکلمین کے اصولی مناہج، تقابلی فقہ، متاخر فقہی synthesis، عثمانی مجلّہ اور معاصر فقہی اکیڈمیوں تک تاریخی نقشہ۔</desc>
+<rect width="1680" height="1120" rx="30" fill="#f7f6f1"/>
+<text x="840" y="64" text-anchor="middle" font-size="40" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" fill="#14243a" direction="rtl">اصولِ فقہ کی تاریخی ترتیب اور اہم متون</text>
+<text x="840" y="108" text-anchor="middle" font-size="18" font-family="Arial, sans-serif" fill="#64748b">An indicative map of literary and institutional developments — not a single linear origin story</text>
+<g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl">
+<rect x="110" y="155" width="1460" height="110" rx="20" fill="#e8efff" stroke="#9ab4e4" stroke-width="3"/>
+<text x="840" y="202" font-size="30" fill="#1e3a8a">ابتدائی فقہی روایت</text>
+<text x="840" y="240" font-size="20" fill="#334155">علاقائی علمی حلقے · نصوص و آثار · قیاس · قانونی مسائل · مکاتب کی تدریجی تشکیل</text>
+<rect x="110" y="325" width="430" height="160" rx="22" fill="#eaf6ef" stroke="#a5d2b6" stroke-width="3"/>
+<text x="325" y="375" font-size="28" fill="#166534">الرسالہ</text>
+<text x="325" y="420" font-size="22" fill="#334155">امام شافعیؒ</text>
+<text x="325" y="455" font-size="18" fill="#64748b">نصوص · بیان · قیاس · خبر</text>
+<rect x="625" y="325" width="430" height="160" rx="22" fill="#fff1df" stroke="#eac38b" stroke-width="3"/>
+<text x="840" y="375" font-size="28" fill="#92400e">حنفی اصولی ادب</text>
+<text x="840" y="420" font-size="22" fill="#334155">جصاص · دبوسی · بزدوی · سرخسی</text>
+<text x="840" y="455" font-size="18" fill="#64748b">فروع · قانونی استدلال · اصول</text>
+<rect x="1140" y="325" width="430" height="160" rx="22" fill="#f0ebff" stroke="#c4b4ec" stroke-width="3"/>
+<text x="1355" y="375" font-size="28" fill="#5b21b6">متکلمین کا اصولی منہج</text>
+<text x="1355" y="420" font-size="22" fill="#334155">باقلانی · جوینی · غزالی · آمدی</text>
+<text x="1355" y="455" font-size="18" fill="#64748b">تعریف · دلیل · اعتراض · جواب</text>
+<rect x="110" y="555" width="430" height="160" rx="22" fill="#edf5f7" stroke="#a7c8d1" stroke-width="3"/>
+<text x="325" y="605" font-size="28" fill="#164e63">تقابلی فقہ</text>
+<text x="325" y="650" font-size="22" fill="#334155">ابن رشد · نووی · ابن قدامہ</text>
+<text x="325" y="685" font-size="18" fill="#64748b">مذاہب · دلائل · اختلاف کے اسباب</text>
+<rect x="625" y="555" width="430" height="160" rx="22" fill="#faeaf0" stroke="#e5b2c3" stroke-width="3"/>
+<text x="840" y="605" font-size="28" fill="#9d174d">متاخر فقہی synthesis</text>
+<text x="840" y="650" font-size="22" fill="#334155">ابن عابدین · رد المحتار</text>
+<text x="840" y="685" font-size="18" fill="#64748b">ترجیح · عرف · فتویٰ · حواشی</text>
+<rect x="1140" y="555" width="430" height="160" rx="22" fill="#fff7e6" stroke="#e7ca83" stroke-width="3"/>
+<text x="1355" y="605" font-size="28" fill="#92400e">قانونی تدوین</text>
+<text x="1355" y="650" font-size="22" fill="#334155">عثمانی مجلّہ · 19ویں صدی</text>
+<text x="1355" y="685" font-size="18" fill="#64748b">فقہی مواد · ریاستی دفعات</text>
+<rect x="110" y="790" width="705" height="150" rx="22" fill="#e8edf1" stroke="#acbac7" stroke-width="3"/>
+<text x="462" y="840" font-size="29" fill="#243b53">معاصر فقہی اکیڈمیاں</text>
+<text x="462" y="885" font-size="21" fill="#334155">اجتماعی اجتہاد · کثیر التخصصی مشاورت · قراردادیں</text>
+<text x="462" y="918" font-size="17" fill="#64748b">IIFA / OIC اور دیگر فقہی ادارے</text>
+<rect x="865" y="790" width="705" height="150" rx="22" fill="#eaf6ef" stroke="#a5d2b6" stroke-width="3"/>
+<text x="1217" y="840" font-size="29" fill="#166534">معاصر فقہی مسائل</text>
+<text x="1217" y="885" font-size="21" fill="#334155">اقلیتی معاشرے · مالیات · طب · ٹیکنالوجی · قانون</text>
+<text x="1217" y="918" font-size="17" fill="#64748b">فقہ الاقلیات، معاصر ijtihad اور علمی تنقید</text>
+</g>
+<g fill="none" stroke="#7c8da1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M840 265 V295 H325 V325"/>
+<path d="M840 265 V295 H840 V325"/>
+<path d="M840 265 V295 H1355 V325"/>
+<path d="M325 485 V520"/>
+<path d="M840 485 V520 H325 V555"/>
+<path d="M840 485 V555"/>
+<path d="M1355 485 V520 H1355 V555"/>
+<path d="M840 715 V755 H462 V790"/>
+<path d="M1355 715 V755 H1217 V790"/>
+</g>
+<text x="840" y="1005" text-anchor="middle" font-size="18" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" fill="#334155" direction="rtl">یہ timeline مختلف علمی متون اور اداروں کے روابط دکھاتی ہے؛ اصولِ فقہ ایک فرد یا ایک لمحے کی ایجاد نہیں۔</text>
+<text x="840" y="1050" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#64748b">Dates and attributions require confirmation against selected primary editions and historical scholarship.</text>
+</svg>

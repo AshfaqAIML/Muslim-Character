@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1260" viewBox="0 0 1700 1260" role="img" aria-labelledby="title desc">
+<title id="title">فقہی مناہج اور حوالہ جاتی تصانیف کا تقابلی نقشہ</title>
+<desc id="desc">اصولی متون، تقابلی فقہ، مدرسہ جاتی مراجع، حواشی، ریاستی codification اور معاصر فقہی اکیڈمیوں کے فرق اور مثالیں۔</desc>
+<rect width="1700" height="1260" rx="30" fill="#f8f7f2"/>
+<text x="850" y="64" text-anchor="middle" font-size="39" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" fill="#14243a" direction="rtl">فقہی مناہج اور حوالہ جاتی تصانیف</text>
+<text x="850" y="108" text-anchor="middle" font-size="18" font-family="Arial, sans-serif" fill="#64748b">Different genres have different purposes, authority and audiences</text>
+<g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl">
+<rect x="90" y="155" width="1520" height="65" rx="14" fill="#223a57"/>
+<text x="850" y="198" font-size="28" fill="#ffffff">علمی صنف، مثال اور بنیادی سوال</text>
+<rect x="90" y="245" width="1520" height="155" rx="18" fill="#e8efff" stroke="#9ab4e4" stroke-width="3"/>
+<text x="850" y="290" font-size="29" fill="#1e3a8a">اصولی متن — احکام کیسے اخذ ہوتے ہیں؟</text>
+<text x="850" y="335" font-size="21" fill="#334155">الرسالہ · تقويم الأدلة · كنز الوصول · المستصفى · الإحكام</text>
+<text x="850" y="372" font-size="18" fill="#64748b">مصادر، دلالت، قیاس، اجماع، استنباط اور مجتہد کی اہلیت</text>
+<rect x="90" y="435" width="1520" height="155" rx="18" fill="#eaf6ef" stroke="#a5d2b6" stroke-width="3"/>
+<text x="850" y="480" font-size="29" fill="#166534">تقابلی فقہ — علما کیوں مختلف ہوئے؟</text>
+<text x="850" y="525" font-size="21" fill="#334155">بدایۃ المجتہد · المغني · المجموع</text>
+<text x="850" y="562" font-size="18" fill="#64748b">اقوال · دلائل · اختلاف کی وجہ · ترجیح</text>
+<rect x="90" y="625" width="1520" height="155" rx="18" fill="#fff1df" stroke="#eac38b" stroke-width="3"/>
+<text x="850" y="670" font-size="29" fill="#92400e">مدرسہ جاتی مرجع اور شرح/حاشیہ</text>
+<text x="850" y="715" font-size="21" fill="#334155">منهاج الطالبين · رد المحتار · شروح و حواشی</text>
+<text x="850" y="752" font-size="18" fill="#64748b">مکتب کے اندر تفصیل · ترجیح · عرف · فتویٰ کی روایت</text>
+<rect x="90" y="815" width="710" height="160" rx="18" fill="#f0ebff" stroke="#c4b4ec" stroke-width="3"/>
+<text x="445" y="860" font-size="29" fill="#5b21b6">ریاستی قانون / Codification</text>
+<text x="445" y="905" font-size="21" fill="#334155">عثمانی مجلّہ · منتخب قانونی دفعات</text>
+<text x="445" y="944" font-size="18" fill="#64748b">ریاستی اختیار · عدالت · انتظامی نفاذ</text>
+<rect x="900" y="815" width="710" height="160" rx="18" fill="#faeaf0" stroke="#e5b2c3" stroke-width="3"/>
+<text x="1255" y="860" font-size="29" fill="#9d174d">فقہی اکیڈمی / اجتماعی اجتہاد</text>
+<text x="1255" y="905" font-size="21" fill="#334155">IIFA · متخصصین کی مشترکہ تحقیق</text>
+<text x="1255" y="944" font-size="18" fill="#64748b">قرار داد · مشاورت · جدید مسئلہ شناسی</text>
+<rect x="90" y="1010" width="1520" height="155" rx="18" fill="#edf2f5" stroke="#b9c8d3" stroke-width="3"/>
+<text x="850" y="1055" font-size="29" fill="#243b53">محقق کے لیے سوالات</text>
+<text x="850" y="1100" font-size="20" fill="#334155">یہ کتاب کیا صنف ہے؟ مصنف یا ادارہ کون؟ مخاطب اور دائرہ کیا؟</text>
+<text x="850" y="1140" font-size="20" fill="#334155">اصل edition اور صفحہ کہاں؟ متن، شرح، فتویٰ اور قانون میں کیا فرق؟</text>
+</g>
+<text x="850" y="1215" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#64748b">A juristic book, fatwa, court judgment, statutory code and academy resolution are not interchangeable.</text>
+</svg>

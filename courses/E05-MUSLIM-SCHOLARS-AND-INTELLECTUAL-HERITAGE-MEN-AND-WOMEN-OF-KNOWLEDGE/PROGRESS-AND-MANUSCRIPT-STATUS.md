@@ -2,16 +2,16 @@
 
 **Course:** Muslim Scholars and Intellectual Heritage: Men and Women of Knowledge  
 **As of:** 25 December 2026  
-**Status:** Seven working chapter packages generated; no chapter approved.
+**Status:** Eight working chapter packages generated; no chapter approved.
 
 ## Chapter frontier
 
 | Volume | Course chapters | Working packages | Approved manuscripts |
 |---|---:|---:|---:|
-| I — Classical Sunni Scholars and Schools | 1–10 | 7 / 10 | 0 |
+| I — Classical Sunni Scholars and Schools | 1–10 | 8 / 10 | 0 |
 | II — Women Scholars and Islamic Educational Heritage | 11–13 | 0 / 3 | 0 |
 | III — South Asian Scholars, Spiritual Traditions and Modern Scholarship | 14–19 | 0 / 6 | 0 |
-| **Total** | **1–19** | **7 / 19** | **0 / 19** |
+| **Total** | **1–19** | **8 / 19** | **0 / 19** |
 
 ## Generated packages
 
@@ -56,10 +56,16 @@
 - Pending-work checklist; two original non-depictive SVGs embedded as relative links in the expanded reading edition.
 - Historical cautions: Ash'ari and Maturidi schools are presented as related but distinct Sunni kalam traditions; al-Tahawi's creed is treated in its earlier chronological context; Umar al-Nasafi is distinguished from Abu al-Mu'in al-Nasafi; text, commentary and marginal gloss are separated; attributes are discussed with terminological care; Athari/scripturalist approaches are acknowledged without polemical ranking; modern apologetics is distinguished from academic theology.
 
+### Chapter 08 — Islamic Jurists and Legal Methodology
+- 12 Urdu-first lessons; 46k-character expanded reading edition; book plan; instructor guide and answer key.
+- Preliminary source register: 30 entries; all UNVERIFIED.
+- Pending-work checklist; two original non-depictive SVGs embedded as relative links in the expanded reading edition.
+- Historical cautions: al-Shafi'i's *Risala* is presented as a central early systematic text while the single-founder narrative is qualified; Hanafi juristic and mutakallimun usul methods are treated as broad tendencies with overlap; comparative works, school references, fatwas, court judgments and state codes are distinguished; the *Mecelle* is described as a bounded Hanafi-based codification rather than the whole of Islamic law; minority fiqh includes both proponents and critics.
+
 ## Open gates
 
-All selected editions/page references, hadith matn/isnad/grading review, kalam and aqida specialist review, early Islamic history specialist review, manuscript/textual-history checks, South Asian scholarly-history review, educational pilot, Urdu proofreading, safeguarding review, SVG visual QA, DOCX/PDF production, LMS/CMS integration and publication approval remain open. These are first working drafts only.
+All selected editions/page references, hadith matn/isnad/grading review, kalam/aqida/usul/fiqh specialist review, early Islamic history specialist review, manuscript/textual-history checks, South Asian scholarly-history review, educational pilot, Urdu proofreading, safeguarding review, SVG visual QA, DOCX/PDF production, LMS/CMS integration and publication approval remain open. These are first working drafts only.
 
 ## Continuation rule
 
-Before producing Chapter 08, re-read the live course architecture, Volume I book specification, Chapter 08 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.
+Before producing Chapter 09, re-read the live course architecture, Volume I book specification, Chapter 09 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.

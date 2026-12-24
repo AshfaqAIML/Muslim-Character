@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13–25
 - **Prerequisites:** A06, E01 and E02
 - **Primary discipline:** Islamic intellectual history and biographies
-- **Course status:** First working manuscript packages generated for Chapters 01–07; scholarly, educational, language and publication reviews remain pending
+- **Course status:** First working manuscript packages generated for Chapters 01–08; scholarly, educational, language and publication reviews remain pending
 
 ## Course Description
 
@@ -79,14 +79,9 @@ Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.
 
 ## Manuscript production status
 
-- Chapter 01 — The Concept of Islamic Scholarship: working package generated (12 lessons and supporting files).
-- Chapter 02 — The Transmission of Knowledge in Early Islam: working package generated (12 lessons and supporting files).
-- Chapter 03 — The Four Sunni Imams: working package generated (12 lessons and supporting files).
-- Chapter 04 — Foundational Hanafi Scholars: working package generated (12 lessons and supporting files).
-- Chapter 05 — The Development of Tafsir Scholarship: working package generated (12 lessons, 54k reading edition and supporting files).
-- Chapter 06 — The Development of Hadith Scholarship: working package generated (12 lessons, 56k reading edition and supporting files).
-- Chapter 07 — Major Sunni Theologians: working package generated (12 lessons, 50k reading edition, instructor guide, 34-entry preliminary source register, pending-work checklist and two SVGs).
-- Chapters 08–19: planning outlines only; not generated.
+- Chapters 01–07: working packages generated (12 lessons and supporting files per chapter).
+- Chapter 08 — Islamic Jurists and Legal Methodology: working package generated (12 lessons, 46k-character reading edition, instructor guide, 30-entry preliminary source register, pending-work checklist and two SVGs embedded in the reading edition).
+- Chapters 09–19: planning outlines only; not generated.
 - No chapter is approved or publication-ready. See [PROGRESS-AND-MANUSCRIPT-STATUS.md](PROGRESS-AND-MANUSCRIPT-STATUS.md).
 
 ## Review Requirements Before Any Manuscript
