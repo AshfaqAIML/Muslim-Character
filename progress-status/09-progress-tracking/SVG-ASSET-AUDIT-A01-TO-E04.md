@@ -207,3 +207,56 @@ These are corrections to source SVGs, not screenshot annotations. Representative
 ## Standard for future chapters
 
 Every future learner chapter should keep its SVG source as a separate file, embed it in the chapter Markdown with a relative path, provide useful alt text and a caption, and record factual/source and rendering review status. Do not mark a visual as approved merely because it exists or renders.
+
+
+## Batch 004 — C01–C07 (186 SVG assets)
+
+**Scope and inventory**
+
+| Course | Expected SVGs | Found and rendered |
+|---|---:|---:|
+| C01 | 24 | 24 |
+| C02 | 26 | 26 |
+| C03 | 34 | 34 |
+| C04 | 24 | 24 |
+| C05 | 24 | 24 |
+| C06 | 28 | 28 |
+| C07 | 26 | 26 |
+| **Total** | **186** | **186** |
+
+The strict total and per-course inventory check passed. The final renderer manifest reports **186 successful Inkscape renders, 0 failed renders, 0 invalid XML files, 0 missing viewBoxes, 0 missing SVG titles, 0 missing SVG descriptions, 0 script elements and 0 foreignObject elements**. All renders were generated at 1200-pixel width. The renderer generated **47 contact sheets**.
+
+**First-pass defect and correction**
+
+The first pass rendered 185/186 files. The sole XML failure was C02 Volume 01 Chapter 10, `CHAPTER-10-MEDIATION-PATHWAY-DIAGRAM.svg`, where a raw ampersand in the English phrase “Abuse, Neglect & Protection” made the XML invalid. The ampersand was escaped as `&amp;` in the source SVG, commit [C02 mediation diagram XML repair](https://github.com/AshfaqAIML/Muslim-Character/commit/5bb0092f5b86ed495194aa748d105294d844db15). The final run subsequently rendered this diagram successfully.
+
+**Source-level visual corrections**
+
+The contact-sheet and full-size review exposed source defects that a successful XML parse alone could not detect. Corrections were made in the SVG source files:
+
+- **C03:** corrected Urdu right-to-left text anchoring in the safety teaching cards, monthly parenting meeting agenda, parenting covenant, life-skills checklist and no-explosion promise certificate.
+- **C04:** corrected RTL text placement in parental commitment, mother-support, father-engagement, father-presence, family halaqah, family-meeting and will-planning assets. Additional full-size review corrected the Bedtime Ritual Card and Postnatal Support Plan Template. The Father Presence Ladder captions were shortened, repositioned and reduced in size so they fit within the stepped panels.
+- **C05:** removed group-level shadow filters that caused Inkscape to omit card contents in the Teen Storm Guide, Handover Timeline, Life Skills Checklist, Response Protocol Card and Signs Poster Parent. Corrected RTL labels in affected assets. The Repair Ritual Card used a separate filter ID (`sh2`); that group filter was also removed so its six central steps render.
+- **C06:** corrected RTL placement in the context guide, equality and hard-questions cards, learning-right timeline, Aisha profile, women-companions gallery, research and scholar timelines, education/mentorship materials, fiqh references and related resources. Removed Inkscape-breaking group shadow filters from ten affected C06 diagrams, including the Context Reading Guide, Quranic Texts Reference Set, Equality Texts Card, Hard Questions Notebook, Research Starter Bibliography, Women Scholars Timeline, Aisha Scholar Profile, Women Companions Gallery and Study Options Resource List. The Reliable Fiqh Question Channels flowchart was then reworked at source: title/body text zones were moved and resized to keep headings clear of numbered markers and connector arrows.
+- **C07:** corrected RTL alignment in the Listening Drills Sheet, Anger Map, Change Path Checklist, Circle Starter Guide, Professional Ethics Charter, Leadership Tests Card, Five-Year Growth Plan, Respect Code and Bystander Intervention Scripts. The Legacy Project Starter worksheet received a separate full-size RTL alignment correction.
+
+These are source SVG edits, not annotations to rendered screenshots. Representative source commits include:
+- [C04 Bedtime Ritual Card RTL correction](https://github.com/AshfaqAIML/Muslim-Character/commit/f5f79f73bd5429e590f7b9cbd65382efa7416110)
+- [C04 Postnatal Support Plan Template RTL correction](https://github.com/AshfaqAIML/Muslim-Character/commit/2916eb52efd8d045189ee5d37056f5ffa91d8119)
+- [C04 Father Presence Ladder caption fit](https://github.com/AshfaqAIML/Muslim-Character/commit/0b36219a914fa1a8fd8cbb58efd90e38ff45a8db)
+- [C05 Repair Ritual Card content restoration](https://github.com/AshfaqAIML/Muslim-Character/commit/8e8088fb67ef0637c8de1b68f9c8cb3a924f3840)
+- [C06 Context Reading Guide filter correction](https://github.com/AshfaqAIML/Muslim-Character/commit/fe93cdbd2f36578d31aa12f62dbcdaaab5949c04)
+- [C06 Quranic Text Reference Set filter correction](https://github.com/AshfaqAIML/Muslim-Character/commit/1f91552d3e623186e1dab228ad4177a25ead89f5)
+- [C06 Reliable Fiqh Question Channels layout correction](https://github.com/AshfaqAIML/Muslim-Character/commit/9ac3454f439181724022cabe0f77d2196eff5c69)
+- [C07 Legacy Project Starter RTL correction](https://github.com/AshfaqAIML/Muslim-Character/commit/b7e52d59d922afaa2cb5a348e5757d568c0bc5b7)
+- [C07 Bystander Intervention Scripts RTL correction](https://github.com/AshfaqAIML/Muslim-Character/commit/38811d6735b021193c91044128866106e69ab47e)
+
+**Final post-review rendering and verification — 24 December 2026**
+
+The final GitHub Actions run [51627734364](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51627734364) completed successfully against source revision `08e8f3ce85d6d86f47ec2f39d6a23d019fe3d51e`. The final manifest confirms the complete **186/186** C01–C07 inventory and all structural/render metrics listed above. It generated artifact `svg-visual-qa-batch-004` (artifact ID `17784572591`), containing the manifest, report, 186 PNG renders and 47 contact sheets.
+
+All 47 contact sheets were reviewed during the final visual-review sequence. Full-size reinspection of corrected assets confirmed the C02 Mediation Pathway Diagram; C04 Bedtime Ritual Card, Postnatal Support Plan Template and Father Presence Ladder; C05 Repair Ritual Card; C06 Context Reading Guide, Quranic Texts Reference Set and Reliable Fiqh Question Channels; and C07 Bystander Intervention Scripts and Legacy Project Starter. The final C06 flowchart render shows the numbered markers, headings and arrows separated; the final C04 bedtime captions remain inside their cards.
+
+**Batch 004 status:** the C01–C07 SVG set passes the strict inventory, XML-structure and Inkscape-render checks. The contact-sheet review has been completed and the confirmed visual defects above were corrected and rerendered. This does **not** mean every SVG received a separate full-size expert inspection. Browser rendering, responsive/mobile behaviour, print output, dedicated contrast and screen-reader checks, fallback-font behaviour, factual accuracy, religious/scholarly/source review and pedagogical approval remain separate quality gates.
+
+**Workflow maintenance:** the Batch 004 workflow was returned to a narrow push trigger on changes to `scripts/qa/render_svg_batch_004.py`, in addition to manual dispatch, so routine SVG edits do not launch an unnecessary full-batch render.
