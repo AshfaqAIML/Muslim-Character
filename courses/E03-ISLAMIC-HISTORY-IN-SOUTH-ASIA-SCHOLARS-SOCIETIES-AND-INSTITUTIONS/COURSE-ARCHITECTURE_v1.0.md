@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 14–25
 - **Prerequisites:** E01; E02 recommended
 - **Primary discipline:** South Asian Islamic history
-- **Course status:** Architecture remains a planning proposal; initial working chapter manuscript packages are in development (Chapters 01–13; 0 approved)
+- **Course status:** Architecture remains a planning proposal; initial working chapter manuscript packages are in development (Chapters 01–14; 0 approved)
 
 ## Course Description
 
