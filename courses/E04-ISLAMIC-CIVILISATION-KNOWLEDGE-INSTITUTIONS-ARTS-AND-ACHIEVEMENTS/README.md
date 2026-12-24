@@ -33,7 +33,7 @@ This is the E04 course architecture and manuscript workspace. **Chapters 01–02
 - [Pending-work checklist](books/VOLUME-01/chapters/CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/PENDING-WORK.md)
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 
-**Progress:** 2/18 learner working manuscripts, 2/18 instructor answer keys, 2/18 preliminary source registers, 4 SVG source assets; 0 approved manuscripts. All verification, review and publication gates remain open.
+**Progress:** 3/18 learner working manuscripts, 3/18 instructor answer keys, 3/18 preliminary source registers, 6 SVG source assets; 0 approved manuscripts. All verification, review and publication gates remain open.
 
 
 ## Chapter 03 — The Translation Movement
