@@ -9,7 +9,7 @@
 .purdu{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:24px;font-weight:700;fill:#192e45}
 .item{fill:#f8fafc;stroke:#d1dce8;stroke-width:1.5}.tag{font-family:Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:.45px;fill:#52728e}
 .urduhead{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:19px;font-weight:700;fill:#20384f}
-.detail{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:15px;fill:#34485c}
+.detail{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:13px;fill:#34485c}
 .day{fill:#f8fafc;stroke:#9eb2c7;stroke-width:1.5}.daytxt{font-family:Arial,sans-serif;font-size:20px;font-weight:700;fill:#315c82}
 .footnote{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:16px;fill:#4a5d72}
 .footer{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:16px;fill:#667386}
