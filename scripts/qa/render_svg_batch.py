@@ -36,7 +36,7 @@ def main() -> int:
                 "script_count": tags.count("script"),
                 "foreign_object_count": tags.count("foreignobject"),
                 "embedded_image_count": tags.count("image"),
-                "rtl_chars": bool(re.search(r"[\\u0600-\\u06FF]", path.read_text(encoding="utf-8"))),
+                "rtl_chars": bool(re.search(r"[\u0600-\u06FF]", path.read_text(encoding="utf-8"))),
             })
             if not rec["viewBox"]:
                 rec.setdefault("warnings", []).append("missing viewBox")
@@ -126,7 +126,7 @@ def main() -> int:
             lines.append(f'- `{rec["path"]}`: render={rec["render"]}; ' + (", ".join(warnings) if warnings else rec.get("error", "")))
     if not any(r.get("warnings") or r["render"] == "failed" for r in records):
         lines.append("- No structural warnings or render failures recorded.")
-    (OUT / "report.md").write_text("\\n".join(lines) + "\\n", encoding="utf-8")
+    (OUT / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(json.dumps({k:v for k,v in summary.items() if k not in ("records","render_errors")}, ensure_ascii=False))
     return 1 if render_errors else 0
 
