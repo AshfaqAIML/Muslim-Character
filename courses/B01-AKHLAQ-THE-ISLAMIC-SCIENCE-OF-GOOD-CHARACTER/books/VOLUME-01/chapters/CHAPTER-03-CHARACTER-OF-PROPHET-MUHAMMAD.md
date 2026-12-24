@@ -226,3 +226,13 @@
 - **حفاظتی و اشاعتی منظوری:** مطلوب۔
 
 **اگلا باب:** باب 04 — سچائی اور امانت داری۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Prophetic Character Themes](visuals/CHAPTER-03-PROPHETIC-CHARACTER-THEMES.svg)
+
+*بصری معاونت: Prophetic Character Themes۔*
+
+![Diagram: Seerah Source Research Method](visuals/CHAPTER-03-SEERAH-SOURCE-RESEARCH-METHOD.svg)
+
+*بصری معاونت: Seerah Source Research Method۔*

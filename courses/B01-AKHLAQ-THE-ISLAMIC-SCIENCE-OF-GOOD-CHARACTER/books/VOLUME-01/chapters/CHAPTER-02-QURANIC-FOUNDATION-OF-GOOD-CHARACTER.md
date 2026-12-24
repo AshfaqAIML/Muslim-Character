@@ -217,3 +217,13 @@
 - **حفاظتی و اشاعتی منظوری:** مطلوب۔
 
 **اگلا باب:** باب 03 — رسول اللہ ﷺ کا کردار۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Quranic Guidance To Character](visuals/CHAPTER-02-QURANIC-GUIDANCE-TO-CHARACTER.svg)
+
+*بصری معاونت: Quranic Guidance To Character۔*
+
+![Diagram: Quranic Virtues Overview](visuals/CHAPTER-02-QURANIC-VIRTUES-OVERVIEW.svg)
+
+*بصری معاونت: Quranic Virtues Overview۔*

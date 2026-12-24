@@ -167,6 +167,18 @@
 5. تعلیم، صحت اور تعلقات میں صبر و شکر کی دو دو مثالیں دیں۔
 6. اگر کسی طالب علم کو مسلسل ہراساں کیا جائے تو اسے کس طرح مدد دی جانی چاہیے؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Sabr Shukr Balance](visuals/CHAPTER-05-SABR-SHUKR-BALANCE.svg)
+
+*بصری معاونت: Sabr Shukr Balance۔*
+
+![Diagram: Seven Day Reflection](visuals/CHAPTER-05-SEVEN-DAY-REFLECTION.svg)
+
+*بصری معاونت: Seven Day Reflection۔*
+
 ## ماخذی اور نظرثانی کی حالت
 
 قرآنی مقامات تحقیقی رہنمائی کے لیے درج ہیں، اقتباس نہیں۔ حدیثی روایات شامل کرنے سے پہلے اصل مطبوعہ مصادر، مکمل تخریج اور معتبر حکم درکار ہے۔ تمام دینی تعبیرات، ترجمہ، عمر کے مطابق تدریس، زبان، رسائی اور safeguarding کی نظرثانی باقی ہے۔

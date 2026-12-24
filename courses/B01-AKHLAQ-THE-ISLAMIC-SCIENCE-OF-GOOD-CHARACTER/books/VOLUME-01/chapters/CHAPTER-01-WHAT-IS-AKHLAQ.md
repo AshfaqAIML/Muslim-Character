@@ -186,3 +186,13 @@
 - **حفاظتی و اشاعتی منظوری:** مطلوب۔
 
 **اگلا باب:** باب 02 — قرآنِ کریم میں حسنِ اخلاق کی بنیاد۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Character Formation Diagram](visuals/CHAPTER-01-CHARACTER-FORMATION-DIAGRAM.svg)
+
+*بصری معاونت: Character Formation Diagram۔*
+
+![Diagram: Temperament Habit Character Comparison](visuals/CHAPTER-01-TEMPERAMENT-HABIT-CHARACTER-COMPARISON.svg)
+
+*بصری معاونت: Temperament Habit Character Comparison۔*
