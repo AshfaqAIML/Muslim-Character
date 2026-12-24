@@ -159,7 +159,7 @@ This chapter covers the historical development of mathematics and algebra, al-Kh
 - Core textbook: *The Islamic Civilisation: Knowledge, Discoveries, Institutions and Human Contributions*
 - Planned volumes: 3 · Planned chapters: 18
 - Target age: 13–25 · Prerequisites: D02 and E01
-- Status: **Initial working packages for Chapters 01–02; remaining chapters at outline stage**
+- Status: **Initial working packages for Chapters 01–07; Chapters 08–18 remain at outline stage**
 
 ## How to write a chapter here
 
