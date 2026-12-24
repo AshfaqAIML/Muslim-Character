@@ -86,13 +86,14 @@
 - [Standalone book README](CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/README.md)
 - [Five-part book plan and detailed TOC](CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/BOOK-PLAN-AND-TOC.md)
 - [Complete learner manuscript — five parts, twelve lessons](CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/BOOK-MANUSCRIPT.md)
+- [Expanded Urdu-first reading edition — all twelve detailed lessons](CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/EXPANDED-URDU-FIRST-READING-EDITION.md)
 - [Source register](CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/SOURCE-REGISTER.md)
 - [Instructor guide and answer key](CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
 - [Pending-work checklist](CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/PENDING-WORK.md)
 - [Corpus map](CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/VISUAL-CORPUS-MAP.svg)
 - [Legacy ecosystem visual](CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/VISUAL-LEGACY-ECOSYSTEM.svg)
 
-**Status:** Expanded five-part, twelve-lesson Urdu-first book manuscript committed. All source entries remain UNVERIFIED; specialist review, Urdu proofreading, educational review, DOCX/PDF production, LMS integration and publication approval remain open.
+**Status:** Expanded five-part book, continuous Urdu-first reading edition and twelve individual expanded lessons committed. All source entries remain UNVERIFIED; specialist review, Urdu proofreading, educational review, DOCX/PDF production, LMS integration and publication approval remain open.
 
 ## Remaining chapters
 
