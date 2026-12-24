@@ -3,7 +3,7 @@
 <title id="title">معتبر فقہی سوال کے ذرائع — Reliable Fiqh Question Channels</title>
 <desc id="desc">An Urdu-first flowchart for identifying a fiqh question, choosing a qualified Hanafi female scholar or recognised Darul Ifta, sharing only relevant private details, checking the scope and evidence of an answer, and recording it in a private fiqh notebook. It also directs medical concerns to healthcare professionals.</desc>
 <defs><style>
-.bg{fill:#f5f6f2}.box{fill:#ffffff;stroke:#2c4654;stroke-width:3}.step{fill:#e8eff2;stroke:#385767;stroke-width:2}.warm{fill:#f4ecd9;stroke:#80632f;stroke-width:2}.alert{fill:#f5e8e5;stroke:#874d43;stroke-width:2}.ink{fill:#192b37;font-family:Arial,sans-serif}.title{font-size:48px;font-weight:700}.sub{font-size:24px}.head{font-size:25px;font-weight:700}.body{font-size:20px}.small{font-size:19px}.muted{fill:#53636b}.line{stroke:#2c4654;stroke-width:4;fill:none}
+.bg{fill:#f5f6f2}.box{fill:#ffffff;stroke:#2c4654;stroke-width:3}.step{fill:#e8eff2;stroke:#385767;stroke-width:2}.warm{fill:#f4ecd9;stroke:#80632f;stroke-width:2}.alert{fill:#f5e8e5;stroke:#874d43;stroke-width:2}.ink{fill:#192b37;font-family:Arial,sans-serif}.title{font-size:48px;font-weight:700}.sub{font-size:24px}.head{font-size:22px;font-weight:700}.body{font-size:20px}.small{font-size:19px}.muted{fill:#53636b}.line{stroke:#2c4654;stroke-width:4;fill:none}
 </style><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#2c4654"/></marker></defs>
 <rect class="bg" width="1600" height="1100"/>
 <text x="800" y="78" class="ink title" text-anchor="middle" direction="rtl">معتبر فقہی سوال کے ذرائع</text>
