@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E04
 
-This is the E04 course architecture and manuscript workspace. **Chapters 01–06 now have initial Urdu-first working packages**; Chapters 07–18 remain at outline stage. The package is a working draft only: it has not been source-verified, reviewed or approved for publication.
+This is the E04 course architecture and manuscript workspace. **Chapters 01–07 now have initial Urdu-first working packages**; Chapters 08–18 remain at outline stage. The package is a working draft only: it has not been source-verified, reviewed or approved for publication.
 
 ## Documents
 
@@ -22,7 +22,7 @@ This is the E04 course architecture and manuscript workspace. **Chapters 01–06
 - [Pending-work checklist](books/VOLUME-01/chapters/CHAPTER-01-UNDERSTANDING-CIVILISATION/PENDING-WORK.md)
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 
-**Progress:** 6/18 learner working manuscripts, 6/18 instructor answer keys, 6/18 preliminary source registers, 12 SVG source assets; 0 approved manuscripts. Source collation, specialist and educational review, Urdu proofing, SVG inspection, DOCX/PDF, LMS and publication gates remain open.
+**Progress:** 7/18 learner working manuscripts, 7/18 instructor answer keys, 7/18 preliminary source registers, 14 SVG source assets; 0 approved manuscripts. Source collation, specialist and educational review, Urdu proofing, SVG inspection, DOCX/PDF, LMS and publication gates remain open.
 
 ## Chapter 02 — The Foundations of Islamic Civilisation
 
@@ -33,7 +33,7 @@ This is the E04 course architecture and manuscript workspace. **Chapters 01–06
 - [Pending-work checklist](books/VOLUME-01/chapters/CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/PENDING-WORK.md)
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 
-**Progress:** 6/18 learner working manuscripts, 6/18 instructor answer keys, 6/18 preliminary source registers, 12 SVG source assets; 0 approved manuscripts. All verification, review and publication gates remain open.
+**Progress:** 7/18 learner working manuscripts, 7/18 instructor answer keys, 7/18 preliminary source registers, 14 SVG source assets; 0 approved manuscripts. All verification, review and publication gates remain open.
 
 
 ## Chapter 03 — The Translation Movement
@@ -140,6 +140,19 @@ This chapter covers the historical development of mathematics and algebra, al-Kh
 - [Astrolabe anatomy diagram](books/VOLUME-01/chapters/CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/VISUAL-ASTROLABE-ANATOMY.svg)
 
 **Status:** Three-part, twelve-lesson initial Urdu-first working package committed. All source leads remain UNVERIFIED; historical astronomy, instrument, technical, specialist, educational, Urdu, accessibility and publication reviews remain open. No DOCX/PDF or LMS integration is claimed.
+
+## Chapter 07 — Medicine and Hospitals
+
+- [Standalone chapter README](CHAPTER-07-MEDICINE-AND-HOSPITALS/README.md)
+- [Book plan and detailed contents](CHAPTER-07-MEDICINE-AND-HOSPITALS/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition — three Parts, twelve lessons](CHAPTER-07-MEDICINE-AND-HOSPITALS/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Instructor guide and answer key](CHAPTER-07-MEDICINE-AND-HOSPITALS/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source and verification register](CHAPTER-07-MEDICINE-AND-HOSPITALS/SOURCE-REGISTER.md) — all 32 entries UNVERIFIED
+- [Pending-work checklist](CHAPTER-07-MEDICINE-AND-HOSPITALS/PENDING-WORK.md)
+- [Bimaristan model SVG](CHAPTER-07-MEDICINE-AND-HOSPITALS/VISUAL-BIMARISTAN-MODEL.svg)
+- [Canon five-book structure SVG](CHAPTER-07-MEDICINE-AND-HOSPITALS/VISUAL-CANON-FIVE-BOOKS.svg)
+
+**Status:** Three-part, twelve-lesson initial Urdu-first working package committed. All 32 source leads remain UNVERIFIED; history-of-medicine, hospital, manuscript, pharmacology, technical, educational, Urdu, accessibility and publication reviews remain open. No DOCX/PDF or LMS integration is claimed.
 
 ## Quick facts
 
