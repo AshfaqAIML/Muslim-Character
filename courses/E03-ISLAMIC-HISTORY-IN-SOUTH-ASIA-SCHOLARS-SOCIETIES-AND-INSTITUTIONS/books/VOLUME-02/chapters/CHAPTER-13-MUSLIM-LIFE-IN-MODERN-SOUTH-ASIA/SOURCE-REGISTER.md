@@ -34,7 +34,7 @@
 | S01 | Haimanti Roy, *Partitioned Lives: Migrants, Refugees, Citizens in India and Pakistan, 1947–65*, Oxford University Press, 2013, https://doi.org/10.1093/acprof:oso/9780198081777.001.0001 | Bengal Partition, citizenship, refugee policy and long-term migration | UNVERIFIED |
 | S02 | Yasmin Khan, *The Great Partition: The Making of India and Pakistan*, Yale University Press, 2007 (later editions to be checked) | Political chronology and ordinary lives | UNVERIFIED |
 | S03 | *From the Ashes of 1947: Reimagining Punjab*, Cambridge University Press, 2017, chapter “Partitioned Lands, Partitioned Histories,” https://doi.org/10.1017/9781108552325.003 | Human cost, Punjab migration and historiographical debates | UNVERIFIED |
-| S04 | Indian Independence Act 1947 and Radcliffe award research; original statutory and boundary documents | Legal and boundary chronology | UNVERIFIED |
+| S04 | Joya Chatterji, *Bengal Divided: Hindu Communalism and Partition, 1932–1947*, Cambridge University Press, 1994 | Bengal Partition, communal politics and regional context | UNVERIFIED |
 | S05 | Willem van Schendel, *A History of Bangladesh*, Cambridge University Press (edition/year to be fixed) | Bengal, East Pakistan and Bangladesh | UNVERIFIED |
 | S06 | Urvashi Butalia, *The Other Side of Silence: Voices from the Partition of India*, Duke University Press, 2000 | Women's, family and oral histories | UNVERIFIED |
 | S07 | Ritu Menon and Kamla Bhasin, *Borders & Boundaries: Women in India's Partition*, Kali for Women, 1998 | Gendered experiences and recovery narratives | UNVERIFIED |
@@ -46,7 +46,7 @@
 | S13 | Willem van Schendel, *A History of Bangladesh*, Cambridge University Press, especially chronology and language movement chapters | Bangladesh political and social chronology | UNVERIFIED |
 | S14 | UK National Archives, “The Independence of Bangladesh in 1971,” https://www.nationalarchives.gov.uk/education/teaching-resources/independence-of-bangladesh/ | Archival documents on language, political crisis and independence | UNVERIFIED |
 | S15 | Banglapedia, “Constitutional Development,” https://en.banglapedia.org/index.php?title=Constitutional_Development | Proclamation of independence and constitutional development | UNVERIFIED |
-| S16 | UK National Archives, “The Independence of Bangladesh in 1971” and original FCO/DO files identified in the teaching resource | British archival perspective and limitations | UNVERIFIED |
+| S16 | Richard Sisson and Leo E. Rose, *War and Secession: Pakistan, India, and the Creation of Bangladesh*, University of California Press, 1990 | Comparative political and diplomatic history of 1971 | UNVERIFIED |
 | S17 | Government of Bangladesh, Laws of Bangladesh, Constitution of the People’s Republic of Bangladesh, https://bdlaws.minlaw.gov.bd/act-details-367.html | Official constitutional text and amendment status | UNVERIFIED |
 | S18 | Government of Bangladesh, Laws of Bangladesh, constitutional provisions on secularism and state religion, https://bdlaws.minlaw.gov.bd/act-367/section-24560.html and https://bdlaws.minlaw.gov.bd/act-367/section-24549.html | Compare Articles 12 and 2A in current amended text | UNVERIFIED |
 | S19 | Taylor C. Sherman, *Muslim Belonging in Secular India: Negotiating Citizenship in Postcolonial Hyderabad*, Cambridge University Press, 2015 | Citizenship and regional case study after Partition | UNVERIFIED |
