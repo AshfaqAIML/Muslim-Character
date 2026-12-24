@@ -31,9 +31,8 @@
 
 **Status:** Three-part, twelve-lesson working package committed; all 32 source leads UNVERIFIED; source collation, scholarly, educational, editorial, Urdu/Arabic, accessibility and publication gates OPEN. No DOCX/PDF or LMS integration is claimed.
 
-## Planned chapters
+## Remaining planned chapters
 
-- Chapter 09 — Chemistry and Material Sciences: initial Urdu-first working package committed.
 - Chapter 10 — Geography, Cartography and Exploration: outline-only.
 - Chapter 11 — Agriculture and Engineering: outline-only.
 - Chapter 12 — Architecture and Urban Development: outline-only.
