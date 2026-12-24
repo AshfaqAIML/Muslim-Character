@@ -1,3 +1,15 @@
+# E03 — Chapter 13 initial working book package — 24 December 2026
+
+**Muslim Life in Modern South Asia (جدید جنوبی ایشیا میں مسلمانوں کی زندگی)** now has an initial multi-file Urdu-first working package committed on `main`: continuous learner reading edition, twelve individual lesson readings, book plan, instructor guide and answer key, preliminary source register, chapter README, pending-work checklist and two original SVG working visuals.
+
+The package follows the controlling outline's three themes: (1) Partition's chronology, human cost and two-way migration; (2) the distinct trajectories of Pakistan, Bangladesh and Muslims in India; and (3) South Asian diaspora migration, transnational families and new-generation identity. It includes a regional timeline, state comparison, glossary, source-method guidance and a sensitive Partition-study capstone. It avoids graphic detail, does not present a single casualty estimate as definitive, and does not require students to disclose family trauma or migration status.
+
+All source-register entries remain **UNVERIFIED**. Primary-document collation, Partition and regional specialist review, constitutional/legal review, diaspora/migration review, Urdu proofreading, educational and safeguarding review, SVG rendering/inspection, accessibility, DOCX/PDF production, LMS integration and publication gates remain OPEN. No scholarly or publication approval is implied.
+
+**E03 progress after Chapter 13:** 13/14 learner manuscripts; 13/14 instructor guides/answer keys; 13/14 preliminary source registers; 6 SVG working assets (Chapters 11–13); **0 approved manuscripts**. Chapter 14 — *Historical Memory, Identity and Contemporary Debates* — remains outline-only. No DOCX/PDF has been produced for Chapter 13.
+
+---
+
 ## E02 Chapter 13 — Education and Religious Scholarship
 
 Initial expanded seven-file Urdu-first working package committed to `main` on 23 December 2026. All source-register records remain UNVERIFIED; no scholarly approval or publication clearance is implied.
