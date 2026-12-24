@@ -9,48 +9,48 @@
   <text x="750" y="165" font-size="25" fill="#59665F">بچے کی بھلائی، عزت، حفاظت اور والدین کا باہمی تعاون</text>
  </g>
  <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl">
-  <text x="1360" y="235" font-size="25" font-weight="700" fill="#203B35" text-anchor="end">والدین / سرپرستوں کے نام:</text>
+  <text x="1360" y="235" font-size="25" font-weight="700" fill="#203B35" text-anchor="start">والدین / سرپرستوں کے نام:</text>
   <line x1="160" y1="245" x2="1160" y2="245" stroke="#AEB8B1" stroke-width="2"/>
-  <text x="1360" y="295" font-size="23" font-weight="700" fill="#203B35" text-anchor="end">تاریخ:</text>
+  <text x="1360" y="295" font-size="23" font-weight="700" fill="#203B35" text-anchor="start">تاریخ:</text>
   <line x1="900" y1="305" x2="1160" y2="305" stroke="#AEB8B1" stroke-width="2"/>
 
   <rect x="90" y="345" width="1320" height="200" rx="22" fill="#EAF1ED" stroke="#66877A" stroke-width="3"/>
-  <text x="1360" y="395" font-size="30" font-weight="700" fill="#203B35" text-anchor="end">۱۔ ہمارا مشترکہ مقصد</text>
-  <text x="1360" y="440" font-size="22" fill="#40554C" text-anchor="end">ہم اپنے بچے کے لیے کون سی بھلائی، حفاظت اور تربیت چاہتے ہیں؟</text>
+  <text x="1360" y="395" font-size="30" font-weight="700" fill="#203B35" text-anchor="start">۱۔ ہمارا مشترکہ مقصد</text>
+  <text x="1360" y="440" font-size="22" fill="#40554C" text-anchor="start">ہم اپنے بچے کے لیے کون سی بھلائی، حفاظت اور تربیت چاہتے ہیں؟</text>
   <line x1="160" y1="485" x2="1230" y2="485" stroke="#AEB8B1" stroke-width="2"/>
   <line x1="160" y1="525" x2="1230" y2="525" stroke="#AEB8B1" stroke-width="2"/>
 
   <rect x="90" y="570" width="1320" height="230" rx="22" fill="#F5EFE5" stroke="#B28B56" stroke-width="3"/>
-  <text x="1360" y="620" font-size="30" font-weight="700" fill="#57452F" text-anchor="end">۲۔ ہماری بنیادی اقدار</text>
-  <text x="1360" y="665" font-size="22" fill="#5C4D3D" text-anchor="end">مثلاً عزت، سچائی، رحم، انصاف، حفاظت اور ذمہ داری</text>
-  <text x="1360" y="715" font-size="21" fill="#5C4D3D" text-anchor="end">قدر ۱:</text><line x1="160" y1="720" x2="1180" y2="720" stroke="#BBAE9B" stroke-width="2"/>
-  <text x="1360" y="760" font-size="21" fill="#5C4D3D" text-anchor="end">قدر ۲:</text><line x1="160" y1="765" x2="1180" y2="765" stroke="#BBAE9B" stroke-width="2"/>
+  <text x="1360" y="620" font-size="30" font-weight="700" fill="#57452F" text-anchor="start">۲۔ ہماری بنیادی اقدار</text>
+  <text x="1360" y="665" font-size="22" fill="#5C4D3D" text-anchor="start">مثلاً عزت، سچائی، رحم، انصاف، حفاظت اور ذمہ داری</text>
+  <text x="1360" y="715" font-size="21" fill="#5C4D3D" text-anchor="start">قدر ۱:</text><line x1="160" y1="720" x2="1180" y2="720" stroke="#BBAE9B" stroke-width="2"/>
+  <text x="1360" y="760" font-size="21" fill="#5C4D3D" text-anchor="start">قدر ۲:</text><line x1="160" y1="765" x2="1180" y2="765" stroke="#BBAE9B" stroke-width="2"/>
 
   <rect x="90" y="825" width="1320" height="225" rx="22" fill="#EEF0F7" stroke="#7A82A8" stroke-width="3"/>
-  <text x="1360" y="875" font-size="30" font-weight="700" fill="#303956" text-anchor="end">۳۔ ہمارے چند واضح قواعد</text>
-  <text x="1360" y="920" font-size="22" fill="#414A67" text-anchor="end">قاعدے کی وجہ اور مناسب لچک بھی درج کریں۔</text>
-  <text x="1360" y="970" font-size="21" fill="#414A67" text-anchor="end">قاعدہ ۱:</text><line x1="160" y1="975" x2="1180" y2="975" stroke="#AEB3C8" stroke-width="2"/>
-  <text x="1360" y="1015" font-size="21" fill="#414A67" text-anchor="end">قاعدہ ۲:</text><line x1="160" y1="1020" x2="1180" y2="1020" stroke="#AEB3C8" stroke-width="2"/>
+  <text x="1360" y="875" font-size="30" font-weight="700" fill="#303956" text-anchor="start">۳۔ ہمارے چند واضح قواعد</text>
+  <text x="1360" y="920" font-size="22" fill="#414A67" text-anchor="start">قاعدے کی وجہ اور مناسب لچک بھی درج کریں۔</text>
+  <text x="1360" y="970" font-size="21" fill="#414A67" text-anchor="start">قاعدہ ۱:</text><line x1="160" y1="975" x2="1180" y2="975" stroke="#AEB3C8" stroke-width="2"/>
+  <text x="1360" y="1015" font-size="21" fill="#414A67" text-anchor="start">قاعدہ ۲:</text><line x1="160" y1="1020" x2="1180" y2="1020" stroke="#AEB3C8" stroke-width="2"/>
 
   <rect x="90" y="1075" width="1320" height="210" rx="22" fill="#F3EBF0" stroke="#A47B92" stroke-width="3"/>
-  <text x="1360" y="1125" font-size="30" font-weight="700" fill="#563E4E" text-anchor="end">۴۔ ہماری الگ الگ ذمہ داریاں</text>
-  <text x="1360" y="1170" font-size="22" fill="#624D5A" text-anchor="end">والدین / سرپرست ۱:</text><line x1="160" y1="1180" x2="1180" y2="1180" stroke="#BCA7B3" stroke-width="2"/>
-  <text x="1360" y="1230" font-size="22" fill="#624D5A" text-anchor="end">والدین / سرپرست ۲:</text><line x1="160" y1="1240" x2="1180" y2="1240" stroke="#BCA7B3" stroke-width="2"/>
+  <text x="1360" y="1125" font-size="30" font-weight="700" fill="#563E4E" text-anchor="start">۴۔ ہماری الگ الگ ذمہ داریاں</text>
+  <text x="1360" y="1170" font-size="22" fill="#624D5A" text-anchor="start">والدین / سرپرست ۱:</text><line x1="160" y1="1180" x2="1180" y2="1180" stroke="#BCA7B3" stroke-width="2"/>
+  <text x="1360" y="1230" font-size="22" fill="#624D5A" text-anchor="start">والدین / سرپرست ۲:</text><line x1="160" y1="1240" x2="1180" y2="1240" stroke="#BCA7B3" stroke-width="2"/>
 
   <rect x="90" y="1310" width="1320" height="220" rx="22" fill="#F0F1EA" stroke="#89936F" stroke-width="3"/>
-  <text x="1360" y="1360" font-size="30" font-weight="700" fill="#465033" text-anchor="end">۵۔ اختلاف اور خاندانی حدود</text>
-  <text x="1360" y="1405" font-size="22" fill="#566047" text-anchor="end">معمول کے اختلاف پر نجی گفتگو، وقفہ اور دوبارہ بات کا طریقہ:</text>
+  <text x="1360" y="1360" font-size="30" font-weight="700" fill="#465033" text-anchor="start">۵۔ اختلاف اور خاندانی حدود</text>
+  <text x="1360" y="1405" font-size="22" fill="#566047" text-anchor="start">معمول کے اختلاف پر نجی گفتگو، وقفہ اور دوبارہ بات کا طریقہ:</text>
   <line x1="160" y1="1450" x2="1230" y2="1450" stroke="#B3B9A2" stroke-width="2"/>
-  <text x="1360" y="1495" font-size="22" fill="#566047" text-anchor="end">بڑوں/رشتہ داروں کے ساتھ ہماری باعزت حد:</text>
+  <text x="1360" y="1495" font-size="22" fill="#566047" text-anchor="start">بڑوں/رشتہ داروں کے ساتھ ہماری باعزت حد:</text>
   <line x1="160" y1="1510" x2="1230" y2="1510" stroke="#B3B9A2" stroke-width="2"/>
 
   <rect x="90" y="1555" width="1320" height="135" rx="22" fill="#203B35"/>
-  <text x="1360" y="1605" font-size="29" font-weight="700" fill="#FFFFFF" text-anchor="end">حفاظت کا عہد</text>
-  <text x="1360" y="1650" font-size="21" fill="#EAF1ED" text-anchor="end">ہم خطرے، جبر یا بدسلوکی کو نہیں چھپائیں گے؛ پہلے بچے کو محفوظ کریں گے اور مناسب مدد لیں گے۔</text>
+  <text x="1360" y="1605" font-size="29" font-weight="700" fill="#FFFFFF" text-anchor="start">حفاظت کا عہد</text>
+  <text x="1360" y="1650" font-size="21" fill="#EAF1ED" text-anchor="start">ہم خطرے، جبر یا بدسلوکی کو نہیں چھپائیں گے؛ پہلے بچے کو محفوظ کریں گے اور مناسب مدد لیں گے۔</text>
 
-  <text x="1360" y="1740" font-size="24" font-weight="700" fill="#203B35" text-anchor="end">اگلا ماہانہ جائزہ:</text>
+  <text x="1360" y="1740" font-size="24" font-weight="700" fill="#203B35" text-anchor="start">اگلا ماہانہ جائزہ:</text>
   <line x1="660" y1="1750" x2="1160" y2="1750" stroke="#AEB8B1" stroke-width="2"/>
-  <text x="1360" y="1800" font-size="20" fill="#40554C" text-anchor="end">یہ تعلیمی worksheet ہے، قانونی معاہدہ یا شرعی عقد نہیں۔ مشترکہ ملاقات غیرمحفوظ حالات میں لازم نہیں۔</text>
+  <text x="1360" y="1800" font-size="20" fill="#40554C" text-anchor="start">یہ تعلیمی worksheet ہے، قانونی معاہدہ یا شرعی عقد نہیں۔ مشترکہ ملاقات غیرمحفوظ حالات میں لازم نہیں۔</text>
  </g>
  <text x="750" y="1838" font-family="Arial, sans-serif" font-size="17" fill="#68736D" text-anchor="middle">C03 — Chapter 16 | والدین کی باہمی شراکت</text>
 </svg>
