@@ -4,7 +4,7 @@
 
 **School:** School E — Islamic Civilisation, Leadership and the Future · **Planned core textbook:** *The Islamic Civilisation: Knowledge, Discoveries, Institutions and Human Contributions* (3 planned volumes) · **Planned chapters:** 18 across 3 volume(s)
 
-> **Status:** consolidated planning reference. Chapters 01–05 now have initial Urdu-first working packages; Chapters 06–18 remain outline-only. This file itself is not a manuscript, not scholarly approval, and not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
+> **Status:** consolidated planning reference. Chapters 01–06 now have initial Urdu-first working packages; Chapters 07–18 remain outline-only. This file itself is not a manuscript, not scholarly approval, and not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
 
 ---
 
@@ -20,7 +20,7 @@
 | Document version | 1.1 |
 | Preparation date | 24 December 2026 |
 | Document status | Consolidated planning document. It is not a manuscript, not scholarly approval, and not a publication release. |
-| Repository branch / source state | `main` — Chapter 01 working package committed 24 December 2026 |
+| Repository branch / source state | `main` — Chapter 06 working package committed 24 December 2026 |
 
 **Exact source documents consulted for this consolidation**
 
@@ -60,7 +60,7 @@
 | Prerequisites | D02 and E01 |
 | Primary discipline | History of Islamic civilisation |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Planned — no manuscript |
+| Current production state | Chapters 01–06 have initial working packages; 0 approved manuscripts |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -591,81 +591,45 @@ Why it belongs here: the chapter carries its part's purpose — civilisation, tr
 **Chapter identity**
 
 - Permanent chapter number: 6.
-- Official chapter title: "Astronomy and Observatories" (verbatim from the Master Curriculum Catalogue; the trailing period in catalogue list style is not part of the title).
-- Volume assignment: Volume I — Science, Mathematics and Medicine (chapter-to-volume allocation is a proposal, decision D-03 open).
-- Part assignment: Part 1 — Science, Mathematics and Medicine (mid-part chapter; proposed grouping, decision D-04 open).
+- Official chapter title: "Astronomy and Observatories".
+- Volume assignment: Volume I — Science, Mathematics and Medicine (proposed; D-03 remains open).
+- Part assignment: Part 1 — Science, Mathematics and Medicine (proposed; D-04 remains open).
 - Target learner: 13–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial three-part, twelve-lesson Urdu-first working package committed; review and verification remain OPEN.
 
-**Educational purpose**
+**Package contents**
 
-Study astronomy and the observatories.
-Follows Chapter 5 ("Mathematics and Algebra"); prepares the ground for Chapter 7 ("Medicine and Hospitals").
-Why it belongs here: the chapter carries its part's purpose — civilisation, translation, libraries and the scientific achievements — within the course's discipline (History of Islamic civilisation).
+- [Standalone chapter README](books/VOLUME-01/chapters/CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/README.md)
+- [Book plan and contents](books/VOLUME-01/chapters/CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition](books/VOLUME-01/chapters/CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Instructor guide and answer key](books/VOLUME-01/chapters/CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source and verification register](books/VOLUME-01/chapters/CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/SOURCE-REGISTER.md) — all 32 leads UNVERIFIED.
+- [Pending-work checklist](books/VOLUME-01/chapters/CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/PENDING-WORK.md)
+- [Observatory network map SVG](books/VOLUME-01/chapters/CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/VISUAL-OBSERVATORY-NETWORK-MAP.svg)
+- [Astrolabe anatomy SVG](books/VOLUME-01/chapters/CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/VISUAL-ASTROLABE-ANATOMY.svg)
 
-**Detailed content structure (topics and subtopics, verbatim from the chapter outline)**
+**Individual lessons**
 
-*Topic 01 — The observatory*
-- Maragha and Samarkand's great observatories
-- The instrument workshops: the astrolabe family
-- The royal patrons and the research teams
+1. فلکیات کا تعارف — فلکیات، تقویمی حساب اور مشاہدہ۔
+2. عباسی مشاہدات اور ترجمہ — المأمون اور علمی سرگرمیاں۔
+3. فلکیات دانوں کی علمی برادری — البتانی، الصوفی، ابن یونس اور البیرونی۔
+4. رصدگاہ بطور ادارہ — عملہ، آلات، سرپرستی اور تحقیقی چکر۔
+5. مراغہ اور طوسی — اجتماعی تحقیق اور زیج ایلخانی۔
+6. مراغہ کے آلات — کاریگری اور پیمائش کی دقت۔
+7. سمرقند اور الغ بیگ — زیج سلطانی اور مشاہداتی ٹیم۔
+8. زیج — جدولوں کی ساخت، epoch اور استعمال۔
+9. اسطرلاب — اجزا، اصول اور حدود۔
+10. ربع، فلکی کرہ اور دوسرے آلات۔
+11. فلکیات، عبادت اور روزمرہ زندگی۔
+12. فلکیات و نجوم — تاریخی تعلق، مختلف دعوے اور علمی اخلاق۔
 
-*Topic 02 — Instruments and tables*
-- The zij star tables' precision
-- The astrolabe's uses: prayer times, qiblah, travel
-- The celestial globe's craftsmanship
+**Evidence and review status**
 
-*Topic 03 — Astronomy and astrology*
-- The scholars' separation of the two
-- The astrological practice's juristic debate
-- The observatory's purpose: the Creator's order
+The chapter distinguishes historical observational astronomy from astrological inference without pretending that the two were always institutionally separate. It distinguishes the Maragha and Samarqand observatories by period and context; treats astrolabes, quadrants, globes and armillary spheres as distinct instrument families; and separates astronomical calculation from religious-legal rulings. It also places Jai Singh II's Jantar Mantar within South Asian astronomy rather than labelling it an Islamic observatory.
 
-**Key concepts and required definitions.** The central concepts of this chapter are: "The observatory"; "Instruments and tables"; "Astronomy and astrology". Each religious or technical term named in the topics and subtopics above must be defined in standard readable Urdu at first use, with consistent Arabic transliteration and, where needed, a brief English gloss explained on first use.
+All 32 preliminary source-register leads remain UNVERIFIED. Historical astronomy, instruments, mathematical astronomy, specialist Hanafi review of religious-practice references, Urdu, educational, SVG rendering/accessibility and publication checks remain OPEN. No DOCX/PDF, LMS integration or publication approval is claimed.
 
-**Key questions the chapter must address (verbatim from the outline)**
-
-- What was the observatory's research model?
-- How did scholars separate astronomy from astrology?
-
-**Practical application (verbatim from the outline).** Use an astrolabe app or model to compute the prayer times; explain the astronomy.
-
-**Evidence and sources**
-
-- Qur'anic anchor areas (course-level leads, not verified chapter citations): 16:78; 17:70; 20:114; 35:28; 39:9; 58:11; 96:1–5.
-- Hadith source areas (course-level leads): Sahih al-Bukhari, Kitab al-Ilm; Sahih Muslim, Kitab al-Fada'il and verified reports on knowledge and education. Historical contributions require historical rather than Hadith evidence.
-- Classical and academic leads: 
-- These are **source leads, not verified citations**. Before any quotation: select the exact passage, verify against the chosen printed Mushaf and Urdu translation (for the Qur'an), record collection, book/chapter, number, wording and grading (for Hadith), and register the item in the chapter's preliminary source register with an honest evidence-status label. No quotation, hadith number, grading, edition or page reference may be supplied from memory or invented.
-
-**Teaching method**
-
-- Teach through the topic sequence above: introduce the key questions, define terms, explain with verified evidence and context, apply, clarify misunderstandings, summarise and assess.
-- Examples must suit the target learner (13–25); use realistic school, home, work or community scenarios and label any fictional scenario as a composite.
-- Age-appropriate learning activity: the practical application above is the chapter's applied activity; where it involves personal reflection it remains optional and private.
-- Reflection prompts: reuse the key questions above for private reflection or guided discussion; questions must invite thought, never shame.
-
-**Assessment**
-
-- Knowledge questions based on the chapter's key terms and facts.
-- Understanding questions based on the key questions above.
-- Application questions based on the practical application above.
-- One optional reflection prompt connecting the chapter to the learner's life (private; never graded for sincerity).
-- A source-check activity where suitable (identify what a reference says and what it does not establish).
-- Weightings follow the Master Curriculum Catalogue Part XII recommended distribution; do not invent new weightings.
-
-**Visual resources**
-
-- Visual 1: **Observatory map** — an original, non-depictive educational visual. It should communicate the chapter's core content (The observatory; Instruments and tables; Astronomy and astrology) in an accessible diagrammatic form, with Urdu labels and descriptive alt-text.
-- Visual 2: **Astrolabe explainer** — an original, non-depictive educational visual. It should communicate the chapter's core content (The observatory; Instruments and tables; Astronomy and astrology) in an accessible diagrammatic form, with Urdu labels and descriptive alt-text.
-- All visuals must be non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; accessibility-checked (alt-text, contrast, no meaning carried by colour alone).
-
-**Chapter production requirements**
-
-- Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
-- Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
-- Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
-- Cross-references to preserve: D02 (Science in Muslim civilisation).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+**E04 progress after Chapter 06:** 6/18 learner working manuscripts; 6/18 instructor guides/answer keys; 6/18 preliminary source registers; 12 SVG source assets; **0 approved manuscripts**. Volume I: 6/7 initial working packages. Chapters 07–18 remain outline-only. D-03 and D-04 remain curriculum-owner decisions.
 
 ---
 
