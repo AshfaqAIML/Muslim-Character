@@ -20,7 +20,7 @@
   <rect x="65" y="145" width="500" height="435" rx="24" class="panel"/>
   <text x="315" y="195" text-anchor="middle" class="cardtitle" direction="rtl">عورت کے اہم حقوق</text>
   <path d="M110 218 H520" class="line"/>
-  <g text-anchor="end" direction="rtl" class="item">
+  <g text-anchor="start" direction="rtl" class="item">
     <text x="505" y="270">نکاح میں عزت اور رضامندی</text>
     <text x="505" y="326">مہر اور نفقے کے شرعی اصول</text>
     <text x="505" y="382">تعلیم اور فرض عبادت</text>
@@ -37,7 +37,7 @@
   <rect x="635" y="145" width="500" height="435" rx="24" class="panel"/>
   <text x="885" y="195" text-anchor="middle" class="cardtitle" direction="rtl">خاندان کی مشترکہ ذمہ داریاں</text>
   <path d="M680 218 H1090" class="line"/>
-  <g text-anchor="end" direction="rtl" class="item">
+  <g text-anchor="start" direction="rtl" class="item">
     <text x="1075" y="270">مشاورت اور باہمی احترام</text>
     <text x="1075" y="326">بچوں کی حفاظت اور تربیت</text>
     <text x="1075" y="382">گھر کے کاموں میں تعاون</text>
