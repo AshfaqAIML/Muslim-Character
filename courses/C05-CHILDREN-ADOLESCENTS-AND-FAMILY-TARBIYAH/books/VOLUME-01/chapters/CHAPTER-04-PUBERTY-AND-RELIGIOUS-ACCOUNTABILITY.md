@@ -342,3 +342,13 @@
 - **جذباتی نظم (Emotional regulation):** اپنے جذبات کو پہچاننے، سمجھنے اور مناسب طریقے سے ظاہر کرنے کی بتدریج مہارت۔
 - **تولیدی نشوونما (Reproductive development):** جسمانی نظام کی نشوونما جو بلوغت کے دوران آگے بڑھتی ہے۔
 - **Milestone:** نشوونما یا تربیت کا ایک اہم مرحلہ؛ اسے کسی شخص کی قدر یا مستقبل کا قطعی فیصلہ نہ سمجھا جائے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Milestone Conversation Scripts](visuals/CHAPTER-04-MILESTONE-CONVERSATION-SCRIPTS.svg)
+
+*بصری معاونت: Milestone Conversation Scripts۔*
+
+![Diagram: Puberty Guide For Parents](visuals/CHAPTER-04-PUBERTY-GUIDE-FOR-PARENTS.svg)
+
+*بصری معاونت: Puberty Guide For Parents۔*

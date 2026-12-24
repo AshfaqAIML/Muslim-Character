@@ -308,3 +308,13 @@ Partner کا مطلب یہ نہیں کہ والدین کا رشتہ یا نصی�
 - **Consultant:** تربیتی استعارہ؛ بالغ فرد نوجوان کو سن کر مشورہ، معلومات اور نتائج پر غور کرنے میں مدد دیتا ہے۔
 - **Partner:** تربیتی استعارہ؛ بالغ اولاد کے ساتھ باہمی احترام اور ذمہ دارانہ شراکت کا انداز۔
 - **Milestone:** نشوونما کے کسی شعبے میں عام طور پر دیکھی جانے والی مہارت یا پیش رفت؛ تشخیص یا قطعی deadline نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Development Timeline](visuals/CHAPTER-02-DEVELOPMENT-TIMELINE.svg)
+
+*بصری معاونت: Development Timeline۔*
+
+![Diagram: Style Shift Planner](visuals/CHAPTER-02-STYLE-SHIFT-PLANNER.svg)
+
+*بصری معاونت: Style Shift Planner۔*

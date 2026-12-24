@@ -339,3 +339,13 @@
 - **تلافی (Amends/Repair):** نقصان کے اثر کو مناسب طریقے سے درست کرنے میں حصہ لینا۔
 - **بحالی (Recovery):** غلطی کے بعد سمجھ، مدد، تلافی، دوبارہ کوشش اور بہتر منصوبہ۔
 - **Parentification:** بچے پر والدین یا بالغ فرد کی بنیادی جذباتی، مالی یا نگہداشت کی ذمہ داری ڈال دینا؛ یہ ذمہ داری کی تدریس سے مختلف ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Age Chore Matrix](visuals/CHAPTER-03-AGE-CHORE-MATRIX.svg)
+
+*بصری معاونت: Age Chore Matrix۔*
+
+![Diagram: Responsibility Ladder](visuals/CHAPTER-03-RESPONSIBILITY-LADDER.svg)
+
+*بصری معاونت: Responsibility Ladder۔*

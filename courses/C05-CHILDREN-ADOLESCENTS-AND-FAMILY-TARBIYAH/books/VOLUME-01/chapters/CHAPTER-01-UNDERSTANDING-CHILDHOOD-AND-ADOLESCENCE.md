@@ -281,3 +281,13 @@ C05 میں دو طرح کے علمی سوالات ملتے ہیں:
 - **تعلق (Relationship):** ایسا باہمی رشتہ جس میں احترام، سننے، اعتماد اور مناسب حفاظت کی گنجائش ہو۔
 - **Responsive caregiving:** بچے کے اشاروں، ضروریات اور درخواستوں کو دیکھ کر مناسب جواب دینا۔
 - **Developmental education:** عمر اور نشوونما کی معلومات کو تعلیم اور رہنمائی کی مناسبت کے لیے استعمال کرنا؛ طبی تشخیص کا متبادل نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Philosophy Template](visuals/CHAPTER-01-PHILOSOPHY-TEMPLATE.svg)
+
+*بصری معاونت: Philosophy Template۔*
+
+![Diagram: Tarbiyah Path Diagram](visuals/CHAPTER-01-TARBIYAH-PATH-DIAGRAM.svg)
+
+*بصری معاونت: Tarbiyah Path Diagram۔*

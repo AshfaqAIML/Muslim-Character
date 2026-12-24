@@ -394,3 +394,13 @@
 - **Deodorant:** جسمانی بو کم کرنے کے لیے استعمال ہونے والی مصنوعات؛ یہ نہانے یا صاف لباس کا بدل نہیں۔
 - **وسوسہ (Waswasah):** بے بنیاد یا بار بار آنے والا شک جو غیر ضروری تکرار پیدا کرے؛ اس کے لیے معتبر دینی اور ضرورت کے مطابق طبی مدد حاصل کی جاسکتی ہے۔
 - **Same-gender guidance:** جہاں مناسب اور دستیاب ہو ہم جنس قابلِ اعتماد رہنما سے نجی سوال کرنے کی سہولت۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Personal Hygiene Checklist](visuals/CHAPTER-05-PERSONAL-HYGIENE-CHECKLIST.svg)
+
+*بصری معاونت: Personal Hygiene Checklist۔*
+
+![Diagram: Puberty Taharah Card](visuals/CHAPTER-05-PUBERTY-TAHARAH-CARD.svg)
+
+*بصری معاونت: Puberty Taharah Card۔*
