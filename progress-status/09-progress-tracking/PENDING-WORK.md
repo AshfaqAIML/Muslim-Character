@@ -1,3 +1,9 @@
+# E04 — Chapter 03 initial working book package — 24 December 2026
+
+The Urdu-first package on *The Translation Movement* contains three Parts and twelve lessons covering the multilingual background, Abbasid patrons and Bayt al-Hikma debate, translator communities, Hunayn's method, the Bukhtishu family, the economics and quality control of translation, Arabic scientific language and a modern knowledge-transfer programme. It avoids presenting Bayt al-Hikma as the sole translation centre and distinguishes the Bukhtishu family's medical and patronage roles from the translator role. Two SVG source assets are committed; render checks remain pending. All 20 source-register entries are UNVERIFIED.
+
+**E04 progress after Chapter 03:** 3/18 learner working manuscripts; 3/18 instructor guides/answer keys; 3/18 preliminary source registers; 6 SVG source assets; **0 approved manuscripts**. Chapters 04–18 remain outline-only. No DOCX/PDF or LMS integration is claimed.
+
 # E04 — Chapter 02 initial working book package — 24 December 2026
 
 **The Foundations of Islamic Civilisation (اسلامی تہذیب کی بنیادیں)** now has an initial three-part, twelve-lesson Urdu-first working package committed on `main`: continuous reading edition, twelve individual lesson readings, detailed book plan, instructor guide and answer key, preliminary source register, chapter README, pending-work checklist and two original SVG source visuals.
