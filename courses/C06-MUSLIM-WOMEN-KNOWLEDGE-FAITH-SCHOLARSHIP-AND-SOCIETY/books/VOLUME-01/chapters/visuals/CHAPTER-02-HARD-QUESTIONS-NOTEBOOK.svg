@@ -8,7 +8,7 @@
 </defs>
 <rect width="1400" height="1700" rx="40" fill="url(#bg)"/>
 <rect x="40" y="40" width="1320" height="230" rx="30" fill="url(#head)"/>
-<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="start" direction="rtl" unicode-bidi="plaintext">
  <text x="1290" y="120" font-size="47" font-weight="700" fill="#FFFFFF">مشکل دینی سوالات کی تحقیقی نوٹ بک</text>
  <text x="1290" y="180" font-size="29" fill="#E2EBEF">سوشل میڈیا کے مختصر جواب کے بجائے معتبر تحقیق</text>
  <text x="1290" y="222" font-size="20" fill="#D5E2E7">سوال • نص • سیاق • تفسیر • فقہ • اہلِ علم</text>
@@ -16,31 +16,31 @@
 <g filter="url(#shadow)" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
  <rect x="80" y="315" width="1240" height="155" rx="22" fill="#FFFFFF"/>
  <circle cx="1230" cy="392" r="36" fill="#DDE9EE"/><text x="1230" y="405" font-size="32" font-weight="700" text-anchor="middle" fill="#31566A">۱</text>
- <text x="1150" y="375" font-size="30" font-weight="700" fill="#2B4B5D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">سوال کی نوعیت پہچانیں</text>
- <text x="1150" y="420" font-size="21" fill="#53666F" text-anchor="end" direction="rtl" unicode-bidi="plaintext">عقیدہ، تفسیر، حدیث، عبادت، فقہ یا جدید سماجی مسئلہ؟</text>
+ <text x="1150" y="375" font-size="30" font-weight="700" fill="#2B4B5D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">سوال کی نوعیت پہچانیں</text>
+ <text x="1150" y="420" font-size="21" fill="#53666F" text-anchor="start" direction="rtl" unicode-bidi="plaintext">عقیدہ، تفسیر، حدیث، عبادت، فقہ یا جدید سماجی مسئلہ؟</text>
  <rect x="80" y="495" width="1240" height="155" rx="22" fill="#FFFFFF"/>
  <circle cx="1230" cy="572" r="36" fill="#E6E2EF"/><text x="1230" y="585" font-size="32" font-weight="700" text-anchor="middle" fill="#65577C">۲</text>
- <text x="1150" y="555" font-size="30" font-weight="700" fill="#2B4B5D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اصل نص اور صحیح حوالہ تلاش کریں</text>
- <text x="1150" y="600" font-size="21" fill="#53666F" text-anchor="end" direction="rtl" unicode-bidi="plaintext">آیت، حدیث کی کتاب، باب، راوی اور اصل الفاظ معلوم کریں۔</text>
+ <text x="1150" y="555" font-size="30" font-weight="700" fill="#2B4B5D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">اصل نص اور صحیح حوالہ تلاش کریں</text>
+ <text x="1150" y="600" font-size="21" fill="#53666F" text-anchor="start" direction="rtl" unicode-bidi="plaintext">آیت، حدیث کی کتاب، باب، راوی اور اصل الفاظ معلوم کریں۔</text>
  <rect x="80" y="675" width="1240" height="155" rx="22" fill="#FFFFFF"/>
  <circle cx="1230" cy="752" r="36" fill="#F0E8D9"/><text x="1230" y="765" font-size="32" font-weight="700" text-anchor="middle" fill="#80643A">۳</text>
- <text x="1150" y="735" font-size="30" font-weight="700" fill="#2B4B5D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">پورا سیاق پڑھیں</text>
- <text x="1150" y="780" font-size="21" fill="#53666F" text-anchor="end" direction="rtl" unicode-bidi="plaintext">پہلے اور بعد کا مضمون، مخاطب، موقع اور موضوع دیکھیں۔</text>
+ <text x="1150" y="735" font-size="30" font-weight="700" fill="#2B4B5D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">پورا سیاق پڑھیں</text>
+ <text x="1150" y="780" font-size="21" fill="#53666F" text-anchor="start" direction="rtl" unicode-bidi="plaintext">پہلے اور بعد کا مضمون، مخاطب، موقع اور موضوع دیکھیں۔</text>
  <rect x="80" y="855" width="1240" height="155" rx="22" fill="#FFFFFF"/>
  <circle cx="1230" cy="932" r="36" fill="#E5EBDD"/><text x="1230" y="945" font-size="32" font-weight="700" text-anchor="middle" fill="#5F754D">۴</text>
- <text x="1150" y="915" font-size="30" font-weight="700" fill="#2B4B5D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">معتبر تفسیر اور شرح دیکھیں</text>
- <text x="1150" y="960" font-size="21" fill="#53666F" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مترجم، مفسر، محدث اور شارح کی شناخت اور علمی مقام دیکھیں۔</text>
+ <text x="1150" y="915" font-size="30" font-weight="700" fill="#2B4B5D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">معتبر تفسیر اور شرح دیکھیں</text>
+ <text x="1150" y="960" font-size="21" fill="#53666F" text-anchor="start" direction="rtl" unicode-bidi="plaintext">مترجم، مفسر، محدث اور شارح کی شناخت اور علمی مقام دیکھیں۔</text>
  <rect x="80" y="1035" width="1240" height="155" rx="22" fill="#FFFFFF"/>
  <circle cx="1230" cy="1112" r="36" fill="#F0E2E0"/><text x="1230" y="1125" font-size="32" font-weight="700" text-anchor="middle" fill="#8A4D48">۵</text>
- <text x="1150" y="1095" font-size="30" font-weight="700" fill="#2B4B5D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">متعلقہ حنفی فقہی باب تلاش کریں</text>
- <text x="1150" y="1140" font-size="21" fill="#53666F" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ایک آیت سے ہر قانونی صورت کا غیر محدود فیصلہ نہ بنائیں۔</text>
+ <text x="1150" y="1095" font-size="30" font-weight="700" fill="#2B4B5D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">متعلقہ حنفی فقہی باب تلاش کریں</text>
+ <text x="1150" y="1140" font-size="21" fill="#53666F" text-anchor="start" direction="rtl" unicode-bidi="plaintext">ایک آیت سے ہر قانونی صورت کا غیر محدود فیصلہ نہ بنائیں۔</text>
  <rect x="80" y="1215" width="1240" height="155" rx="22" fill="#FFFFFF"/>
  <circle cx="1230" cy="1292" r="36" fill="#E7E1EB"/><text x="1230" y="1305" font-size="32" font-weight="700" text-anchor="middle" fill="#6B547E">۶</text>
- <text x="1150" y="1275" font-size="30" font-weight="700" fill="#2B4B5D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اہلِ علم سے مکمل سوال کریں</text>
- <text x="1150" y="1320" font-size="21" fill="#53666F" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ضروری حالات بتائیں؛ ذاتی معلومات غیر محفوظ جگہ پر نہ ڈالیں۔</text>
+ <text x="1150" y="1275" font-size="30" font-weight="700" fill="#2B4B5D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">اہلِ علم سے مکمل سوال کریں</text>
+ <text x="1150" y="1320" font-size="21" fill="#53666F" text-anchor="start" direction="rtl" unicode-bidi="plaintext">ضروری حالات بتائیں؛ ذاتی معلومات غیر محفوظ جگہ پر نہ ڈالیں۔</text>
 </g>
 <rect x="80" y="1415" width="1240" height="205" rx="24" fill="#F7F0E2" stroke="#B89B62" stroke-width="3"/>
-<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="start" direction="rtl" unicode-bidi="plaintext">
  <text x="1260" y="1475" font-size="28" font-weight="700" fill="#75572B">دو خاص احتیاطیں</text>
  <text x="1260" y="1525" font-size="21" fill="#5F5038">البقرہ 2:282 — قرض کی دستاویز کا سیاق؛ ہر نوع کی شہادت کا مکمل قانون نہیں۔</text>
  <text x="1260" y="1570" font-size="21" fill="#5F5038">ابن ماجہ 224 — اس خاص سند کی grading پر گفتگو موجود ہے؛ بلا اختلاف صحیح نہ کہیں۔</text>
