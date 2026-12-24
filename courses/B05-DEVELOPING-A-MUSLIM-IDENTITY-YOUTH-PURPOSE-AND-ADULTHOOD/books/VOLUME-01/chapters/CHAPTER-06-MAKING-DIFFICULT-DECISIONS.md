@@ -305,6 +305,18 @@
 7. کیا استخارہ کے بعد خواب آنا لازمی ہے؟ وضاحت کریں۔
 8. استخارہ کے بعد انسان کی ذمہ داری اور توکل کا تعلق کیا ہے؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Decision Framework Flowchart](visuals/CHAPTER-06-DECISION-FRAMEWORK-FLOWCHART.svg)
+
+*بصری معاونت: Decision Framework Flowchart۔*
+
+![Diagram: Istikhara Guide Card](visuals/CHAPTER-06-ISTIKHARA-GUIDE-CARD.svg)
+
+*بصری معاونت: Istikhara Guide Card۔*
+
 ## ماخذی اور علمی نوٹ
 
 اس مسودے میں قرآنی اور حدیثی حوالہ نمبر تحقیق کے رہنما ہیں۔ عربی عبارت یا لفظ بہ لفظ اردو ترجمہ شامل نہیں کیا گیا۔ منتخب مطبوعہ قرآن، منظور شدہ اردو ترجمہ، تفسیر، حدیث ایڈیشن، نمبرنگ، فقہی جزئیات اور اہلِ علم کی شرح کی باقاعدہ جانچ باقی ہے۔ تمام اندراجات ابتدائی ماخذی رجسٹر میں UNVERIFIED ہیں۔

@@ -276,6 +276,18 @@ mentor ایسا قابلِ اعتماد، مناسب علم یا تجربہ رک
 
 ان جوابات کو جمع کرنا یا عوامی طور پر پڑھوانا ضروری نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Independence Ladder](visuals/CHAPTER-10-INDEPENDENCE-LADDER.svg)
+
+*بصری معاونت: Independence Ladder۔*
+
+![Diagram: Personal Ledger Template](visuals/CHAPTER-10-PERSONAL-LEDGER-TEMPLATE.svg)
+
+*بصری معاونت: Personal Ledger Template۔*
+
 ## ماخذی نوٹ اور علمی احتیاط
 
 اس باب میں درج قرآنی اور حدیثی حوالوں کو ابتدائی تحقیقی مقامات سمجھا جائے۔ آن لائن حوالہ کسی منتخب مطبوعہ نسخے، ترجمے یا تفسیر کی جانچ کا بدل نہیں۔ قرآن کے لیے منتخب مصحف، منظور شدہ اردو ترجمہ اور متعلقہ تفسیر کے نسخے کی تفصیل درج کرنا باقی ہے۔ حدیث کے لیے مجموعہ، کتاب، باب، مطبوعہ نمبر، راوی، الفاظ، ترجمہ، grading authority اور اہلِ علم کی نظرثانی درج کرنا باقی ہے۔
