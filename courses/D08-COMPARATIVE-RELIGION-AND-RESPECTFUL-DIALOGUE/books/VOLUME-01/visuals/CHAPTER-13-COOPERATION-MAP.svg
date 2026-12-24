@@ -9,7 +9,7 @@
   </defs>
   <rect width="1400" height="1000" rx="34" fill="url(#background)"/>
   <rect x="40" y="36" width="1320" height="130" rx="28" fill="#183f48"/>
-  <text x="1300" y="94" text-anchor="end" fill="#ffffff" font-size="42" font-weight="700" font-family="Noto Naskh Arabic, serif" direction="rtl">مشترکہ انسانی ضرورت، مشترکہ خدمت</text>
+  <text x="1300" y="94" text-anchor="start" fill="#ffffff" font-size="42" font-weight="700" font-family="Noto Naskh Arabic, serif" direction="rtl">مشترکہ انسانی ضرورت، مشترکہ خدمت</text>
   <text x="1300" y="135" text-anchor="end" fill="#d5e5df" font-size="22" font-family="Arial, sans-serif">A map of practical cooperation across faith communities</text>
   <g stroke="#87aaa2" stroke-width="6" fill="none" stroke-linecap="round">
     <path d="M700 500 L340 300"/><path d="M700 500 L1060 300"/>

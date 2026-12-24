@@ -12,44 +12,44 @@
     <rect x="120" y="340" width="960" height="150" rx="20" fill="#EDF0F5" stroke="#C2CAD9" stroke-width="2"/>
     <circle cx="1010" cy="383" r="27" fill="#445C7D"/>
     <text x="1010" y="394" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">1</text>
-    <text x="955" y="395" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-size="34" font-weight="700" fill="#283C5B">میرا اصل سوال کیا ہے؟</text>
+    <text x="955" y="395" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-size="34" font-weight="700" fill="#283C5B">میرا اصل سوال کیا ہے؟</text>
     <line x1="165" y1="448" x2="950" y2="448" stroke="#AEB9C9" stroke-width="2" stroke-dasharray="8 8"/>
   </g>
   <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
     <rect x="120" y="515" width="960" height="150" rx="20" fill="#E9F0EC" stroke="#B7C9BE" stroke-width="2"/>
     <circle cx="1010" cy="558" r="27" fill="#244B43"/>
     <text x="1010" y="569" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">2</text>
-    <text x="955" y="570" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-size="34" font-weight="700" fill="#173A35">یہ کس موضوع سے متعلق ہے؟</text>
-    <text x="955" y="620" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-size="24" fill="#42534B">عقیدہ، اخلاق، تاریخ، عبادت، خبر، یا کوئی اور موضوع؟</text>
+    <text x="955" y="570" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-size="34" font-weight="700" fill="#173A35">یہ کس موضوع سے متعلق ہے؟</text>
+    <text x="955" y="620" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-size="24" fill="#42534B">عقیدہ، اخلاق، تاریخ، عبادت، خبر، یا کوئی اور موضوع؟</text>
     <line x1="165" y1="640" x2="950" y2="640" stroke="#B7C9BE" stroke-width="2" stroke-dasharray="8 8"/>
   </g>
   <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
     <rect x="120" y="690" width="960" height="150" rx="20" fill="#F3EFE5" stroke="#D9CBAA" stroke-width="2"/>
     <circle cx="1010" cy="733" r="27" fill="#80663B"/>
     <text x="1010" y="744" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">3</text>
-    <text x="955" y="745" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-size="34" font-weight="700" fill="#4A3C27">کون سا لفظ واضح کرنا ہے؟</text>
+    <text x="955" y="745" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-size="34" font-weight="700" fill="#4A3C27">کون سا لفظ واضح کرنا ہے؟</text>
     <line x1="165" y1="798" x2="950" y2="798" stroke="#D9CBAA" stroke-width="2" stroke-dasharray="8 8"/>
   </g>
   <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
     <rect x="120" y="865" width="960" height="150" rx="20" fill="#F6ECE8" stroke="#DCC4B8" stroke-width="2"/>
     <circle cx="1010" cy="908" r="27" fill="#8A5745"/>
     <text x="1010" y="919" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">4</text>
-    <text x="955" y="920" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-size="34" font-weight="700" fill="#59382F">دعویٰ اور مفروضہ کیا ہے؟</text>
+    <text x="955" y="920" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-size="34" font-weight="700" fill="#59382F">دعویٰ اور مفروضہ کیا ہے؟</text>
     <line x1="165" y1="973" x2="950" y2="973" stroke="#DCC4B8" stroke-width="2" stroke-dasharray="8 8"/>
   </g>
   <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
     <rect x="120" y="1040" width="960" height="150" rx="20" fill="#EDF0F5" stroke="#C2CAD9" stroke-width="2"/>
     <circle cx="1010" cy="1083" r="27" fill="#445C7D"/>
     <text x="1010" y="1094" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">5</text>
-    <text x="955" y="1095" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-size="34" font-weight="700" fill="#283C5B">کس قسم کی دلیل یا مدد چاہیے؟</text>
-    <text x="955" y="1145" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-size="24" fill="#45536A">ماخذ، استاد، عالم، یا متعلقہ ماہر؟</text>
+    <text x="955" y="1095" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-size="34" font-weight="700" fill="#283C5B">کس قسم کی دلیل یا مدد چاہیے؟</text>
+    <text x="955" y="1145" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-size="24" fill="#45536A">ماخذ، استاد، عالم، یا متعلقہ ماہر؟</text>
     <line x1="165" y1="1165" x2="950" y2="1165" stroke="#C2CAD9" stroke-width="2" stroke-dasharray="8 8"/>
   </g>
   <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
     <rect x="120" y="1215" width="960" height="150" rx="20" fill="#E9F0EC" stroke="#B7C9BE" stroke-width="2"/>
     <circle cx="1010" cy="1258" r="27" fill="#244B43"/>
     <text x="1010" y="1269" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">6</text>
-    <text x="955" y="1270" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-size="34" font-weight="700" fill="#173A35">میرا اگلا ذمہ دارانہ قدم کیا ہے؟</text>
+    <text x="955" y="1270" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-size="34" font-weight="700" fill="#173A35">میرا اگلا ذمہ دارانہ قدم کیا ہے؟</text>
     <line x1="165" y1="1338" x2="950" y2="1338" stroke="#B7C9BE" stroke-width="2" stroke-dasharray="8 8"/>
   </g>
   <text x="600" y="1415" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="24" fill="#445C7D">آپ فرضی مثال بھی استعمال کرسکتے ہیں؛ یہ ورق نجی رکھا جاسکتا ہے۔</text>

@@ -33,45 +33,45 @@
 
   <g>
     <circle cx="126" cy="403" r="21" fill="#24556a"/><text x="126" y="411" text-anchor="middle" class="num">1</text>
-    <text x="720" y="412" text-anchor="end" class="item urdu">اجرت اور شرائط واضح رکھنا</text>
-    <text x="720" y="441" text-anchor="end" class="desc urdu">کام شروع ہونے سے پہلے تنخواہ اور ادائیگی کی وضاحت</text>
+    <text x="720" y="412" text-anchor="start" class="item urdu">اجرت اور شرائط واضح رکھنا</text>
+    <text x="720" y="441" text-anchor="start" class="desc urdu">کام شروع ہونے سے پہلے تنخواہ اور ادائیگی کی وضاحت</text>
     <line x1="100" y1="465" x2="750" y2="465" stroke="#e1e8ec" stroke-width="2"/>
     <circle cx="126" cy="507" r="21" fill="#24556a"/><text x="126" y="515" text-anchor="middle" class="num">2</text>
-    <text x="720" y="516" text-anchor="end" class="item urdu">طے شدہ اجرت بروقت ادا کرنا</text>
-    <text x="720" y="545" text-anchor="end" class="desc urdu">غیر ضروری تاخیر، ناجائز کٹوتی اور اجرت روکنے سے بچنا</text>
+    <text x="720" y="516" text-anchor="start" class="item urdu">طے شدہ اجرت بروقت ادا کرنا</text>
+    <text x="720" y="545" text-anchor="start" class="desc urdu">غیر ضروری تاخیر، ناجائز کٹوتی اور اجرت روکنے سے بچنا</text>
     <line x1="100" y1="569" x2="750" y2="569" stroke="#e1e8ec" stroke-width="2"/>
     <circle cx="126" cy="611" r="21" fill="#24556a"/><text x="126" y="619" text-anchor="middle" class="num">3</text>
-    <text x="720" y="620" text-anchor="end" class="item urdu">محفوظ ماحول اور ضروری وسائل</text>
-    <text x="720" y="649" text-anchor="end" class="desc urdu">تربیت، آلات، حفاظتی انتظام اور مناسب آرام</text>
+    <text x="720" y="620" text-anchor="start" class="item urdu">محفوظ ماحول اور ضروری وسائل</text>
+    <text x="720" y="649" text-anchor="start" class="desc urdu">تربیت، آلات، حفاظتی انتظام اور مناسب آرام</text>
     <line x1="100" y1="673" x2="750" y2="673" stroke="#e1e8ec" stroke-width="2"/>
     <circle cx="126" cy="715" r="21" fill="#24556a"/><text x="126" y="723" text-anchor="middle" class="num">4</text>
-    <text x="720" y="724" text-anchor="end" class="item urdu">عزت اور منصفانہ شکایت کا نظام</text>
-    <text x="720" y="753" text-anchor="end" class="desc urdu">ہراسانی کی روک تھام، رازداری اور انتقام سے تحفظ</text>
+    <text x="720" y="724" text-anchor="start" class="item urdu">عزت اور منصفانہ شکایت کا نظام</text>
+    <text x="720" y="753" text-anchor="start" class="desc urdu">ہراسانی کی روک تھام، رازداری اور انتقام سے تحفظ</text>
     <line x1="100" y1="777" x2="750" y2="777" stroke="#e1e8ec" stroke-width="2"/>
     <circle cx="126" cy="819" r="21" fill="#24556a"/><text x="126" y="827" text-anchor="middle" class="num">5</text>
-    <text x="720" y="828" text-anchor="end" class="item urdu">معلومات اور حقوق کی حفاظت</text>
-    <text x="720" y="857" text-anchor="end" class="desc urdu">شفاف ریکارڈ، غیر امتیازی رویہ اور جواب دہی</text>
+    <text x="720" y="828" text-anchor="start" class="item urdu">معلومات اور حقوق کی حفاظت</text>
+    <text x="720" y="857" text-anchor="start" class="desc urdu">شفاف ریکارڈ، غیر امتیازی رویہ اور جواب دہی</text>
   </g>
   <g>
     <circle cx="876" cy="403" r="21" fill="#745d32"/><text x="876" y="411" text-anchor="middle" class="num">1</text>
-    <text x="1470" y="412" text-anchor="end" class="item urdu">دیانت اور قابلیت سے کام</text>
-    <text x="1470" y="441" text-anchor="end" class="desc urdu">حقیقی مہارت بتانا، معیار پورا کرنا اور غلطی درست کرنا</text>
+    <text x="1470" y="412" text-anchor="start" class="item urdu">دیانت اور قابلیت سے کام</text>
+    <text x="1470" y="441" text-anchor="start" class="desc urdu">حقیقی مہارت بتانا، معیار پورا کرنا اور غلطی درست کرنا</text>
     <line x1="850" y1="465" x2="1500" y2="465" stroke="#e7e2d7" stroke-width="2"/>
     <circle cx="876" cy="507" r="21" fill="#745d32"/><text x="876" y="515" text-anchor="middle" class="num">2</text>
-    <text x="1470" y="516" text-anchor="end" class="item urdu">وقت اور حاضری میں سچائی</text>
-    <text x="1470" y="545" text-anchor="end" class="desc urdu">طے شدہ ذمہ داری نبھانا اور تاخیر کی اطلاع دینا</text>
+    <text x="1470" y="516" text-anchor="start" class="item urdu">وقت اور حاضری میں سچائی</text>
+    <text x="1470" y="545" text-anchor="start" class="desc urdu">طے شدہ ذمہ داری نبھانا اور تاخیر کی اطلاع دینا</text>
     <line x1="850" y1="569" x2="1500" y2="569" stroke="#e7e2d7" stroke-width="2"/>
     <circle cx="876" cy="611" r="21" fill="#745d32"/><text x="876" y="619" text-anchor="middle" class="num">3</text>
-    <text x="1470" y="620" text-anchor="end" class="item urdu">وسائل اور معلومات کی حفاظت</text>
-    <text x="1470" y="649" text-anchor="end" class="desc urdu">آلات، ڈیٹا اور راز کا صرف مجاز استعمال</text>
+    <text x="1470" y="620" text-anchor="start" class="item urdu">وسائل اور معلومات کی حفاظت</text>
+    <text x="1470" y="649" text-anchor="start" class="desc urdu">آلات، ڈیٹا اور راز کا صرف مجاز استعمال</text>
     <line x1="850" y1="673" x2="1500" y2="673" stroke="#e7e2d7" stroke-width="2"/>
     <circle cx="876" cy="715" r="21" fill="#745d32"/><text x="876" y="723" text-anchor="middle" class="num">4</text>
-    <text x="1470" y="724" text-anchor="end" class="item urdu">قانونی ہدایات اور جائز وفاداری</text>
-    <text x="1470" y="753" text-anchor="end" class="desc urdu">غلط، غیر محفوظ یا غیر قانونی حکم میں شریک نہ ہونا</text>
+    <text x="1470" y="724" text-anchor="start" class="item urdu">قانونی ہدایات اور جائز وفاداری</text>
+    <text x="1470" y="753" text-anchor="start" class="desc urdu">غلط، غیر محفوظ یا غیر قانونی حکم میں شریک نہ ہونا</text>
     <line x1="850" y1="777" x2="1500" y2="777" stroke="#e7e2d7" stroke-width="2"/>
     <circle cx="876" cy="819" r="21" fill="#745d32"/><text x="876" y="827" text-anchor="middle" class="num">5</text>
-    <text x="1470" y="828" text-anchor="end" class="item urdu">مسئلہ ذمہ داری سے رپورٹ کرنا</text>
-    <text x="1470" y="857" text-anchor="end" class="desc urdu">ثبوت، رازداری، مناسب چینل اور تناسب کا خیال</text>
+    <text x="1470" y="828" text-anchor="start" class="item urdu">مسئلہ ذمہ داری سے رپورٹ کرنا</text>
+    <text x="1470" y="857" text-anchor="start" class="desc urdu">ثبوت، رازداری، مناسب چینل اور تناسب کا خیال</text>
   </g>
 
   <rect x="70" y="930" width="1460" height="115" rx="24" fill="#173b57"/>

@@ -12,43 +12,43 @@
     .col1{fill:#f0edf3}.col2{fill:#edf2eb}.co{fill:#eee8d9}
   </style></defs>
   <rect class="bg" width="1600" height="1160"/>
-  <text class="head" x="1520" y="70" text-anchor="end" direction="rtl">مسیحیت اور اسلام: اتفاق اور اختلاف</text>
-  <text class="sub" x="1520" y="112" text-anchor="end" direction="rtl">پہلے دونوں روایتوں کی اپنی تعبیر درست بیان کریں، پھر فرق واضح کریں</text>
+  <text class="head" x="1520" y="70" text-anchor="start" direction="rtl">مسیحیت اور اسلام: اتفاق اور اختلاف</text>
+  <text class="sub" x="1520" y="112" text-anchor="start" direction="rtl">پہلے دونوں روایتوں کی اپنی تعبیر درست بیان کریں، پھر فرق واضح کریں</text>
   <rect class="headcell" x="60" y="150" width="1480" height="90" rx="14"/>
-  <text class="label" x="1500" y="205" text-anchor="end" direction="rtl">موضوع</text>
+  <text class="label" x="1500" y="205" text-anchor="start" direction="rtl">موضوع</text>
   <text class="label" x="1030" y="205" text-anchor="middle" direction="rtl">مرکزی مسیحی خود فہمی</text>
   <text class="label" x="535" y="205" text-anchor="middle" direction="rtl">اسلامی عقیدہ</text>
   <g>
     <rect class="cc col1" x="60" y="260" width="1480" height="145" rx="14"/>
-    <text class="label" x="1500" y="310" text-anchor="end" direction="rtl">خدا</text>
+    <text class="label" x="1500" y="310" text-anchor="start" direction="rtl">خدا</text>
     <text class="body" x="1030" y="325" text-anchor="middle" direction="rtl">ایک خدا؛ نیقیائی روایت میں باپ، بیٹا، روح القدس تین اقانیم</text>
     <text class="body" x="535" y="325" text-anchor="middle" direction="rtl">اللہ تعالیٰ یکتا؛ کسی اقنوم یا شریک کو قبول نہیں</text>
     <text class="small" x="800" y="380" text-anchor="middle" direction="rtl">اختلاف: تثلیثی الٰہیات اور توحید</text>
   </g>
   <g>
     <rect class="cc" x="60" y="425" width="1480" height="145" rx="14"/>
-    <text class="label" x="1500" y="475" text-anchor="end" direction="rtl">حضرت عیسیٰ</text>
+    <text class="label" x="1500" y="475" text-anchor="start" direction="rtl">حضرت عیسیٰ</text>
     <text class="body" x="1030" y="490" text-anchor="middle" direction="rtl">مسیح؛ تجسد اور نجات کی مرکزی شخصیت؛ الٰہی و انسانی حیثیت</text>
     <text class="body" x="535" y="490" text-anchor="middle" direction="rtl">مسیح اور رسول؛ معجزانہ ولادت؛ خدا یا ابنِ خدا نہیں</text>
     <text class="small" x="800" y="545" text-anchor="middle" direction="rtl">اختلاف: الوہیت، تجسد، صلیب اور قیامت</text>
   </g>
   <g>
     <rect class="cc col1" x="60" y="590" width="1480" height="130" rx="14"/>
-    <text class="label" x="1500" y="640" text-anchor="end" direction="rtl">مریم</text>
+    <text class="label" x="1500" y="640" text-anchor="start" direction="rtl">مریم</text>
     <text class="body" x="1030" y="655" text-anchor="middle" direction="rtl">مریم کا خاص مقام؛ تعظیم کے طریقے کلیسیاؤں میں مختلف</text>
     <text class="body" x="535" y="655" text-anchor="middle" direction="rtl">مریم برگزیدہ اور پاکیزہ؛ قرآن میں بلند مقام</text>
     <text class="small" x="800" y="700" text-anchor="middle" direction="rtl">مشترک: احترام؛ مختلف مذہبی تعبیرات</text>
   </g>
   <g>
     <rect class="cc" x="60" y="740" width="1480" height="145" rx="14"/>
-    <text class="label" x="1500" y="790" text-anchor="end" direction="rtl">صحائف</text>
+    <text class="label" x="1500" y="790" text-anchor="start" direction="rtl">صحائف</text>
     <text class="body" x="1030" y="805" text-anchor="middle" direction="rtl">بائبل: عہدِ قدیم و عہدِ جدید؛ کلیسیائی کینن میں کچھ فرق</text>
     <text class="body" x="535" y="805" text-anchor="middle" direction="rtl">قرآن، سابقہ وحی پر ایمان؛ انجیل کا اسلامی تصور</text>
     <text class="small" x="800" y="860" text-anchor="middle" direction="rtl">فرق: متن، کینن، وحی اور تشریح</text>
   </g>
   <g>
     <rect class="cc col1" x="60" y="905" width="1480" height="145" rx="14"/>
-    <text class="label" x="1500" y="955" text-anchor="end" direction="rtl">عبادت اور جماعت</text>
+    <text class="label" x="1500" y="955" text-anchor="start" direction="rtl">عبادت اور جماعت</text>
     <text class="body" x="1030" y="970" text-anchor="middle" direction="rtl">بپتسمہ، یوخرست، دعا، کلیسیا اور ساکرامنٹس</text>
     <text class="body" x="535" y="970" text-anchor="middle" direction="rtl">نماز، روزہ، زکوٰۃ، حج، مسجد اور امت</text>
     <text class="small" x="800" y="1025" text-anchor="middle" direction="rtl">مشترک اخلاقی موضوعات: دعا، خیرات، عدل اور خدمت</text>

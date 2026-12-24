@@ -8,54 +8,54 @@
 .urdu{font:700 30px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#172f3d}.body{font:22px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#344e59}.small{font:18px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#536a75}.en{font:700 18px sans-serif;fill:#174f60}.num{font:700 23px sans-serif;fill:#fff}
 </style></defs>
 <rect class="bg" width="1200" height="1550"/><rect class="accent" width="1200" height="210"/>
-<text x="1100" y="82" text-anchor="end" class="h" direction="rtl">ذمہ دار ڈیجیٹل زندگی کے سات دائرے</text>
-<text x="1100" y="140" text-anchor="end" class="sub" direction="rtl">پورے D05 کورس کا عملی خلاصہ</text>
+<text x="1100" y="82" text-anchor="start" class="h" direction="rtl">ذمہ دار ڈیجیٹل زندگی کے سات دائرے</text>
+<text x="1100" y="140" text-anchor="start" class="sub" direction="rtl">پورے D05 کورس کا عملی خلاصہ</text>
 <text x="90" y="180" class="en">D05 · CHAPTER 15 · THE SEVEN DOMAINS</text>
 
 <g transform="translate(65 245)">
 <rect class="panel" width="1070" height="950" rx="25"/>
 <g transform="translate(40 35)">
 <circle cx="40" cy="40" r="29" class="accent"/><text x="40" y="48" text-anchor="middle" class="num">1</text>
-<text x="980" y="35" text-anchor="end" class="urdu" direction="rtl">شناخت — میں آن لائن کون ہوں؟</text>
-<text x="980" y="76" text-anchor="end" class="small" direction="rtl">سچائی، وقار، پروفائل اور خودنمائی کی ذمہ داری۔</text>
+<text x="980" y="35" text-anchor="start" class="urdu" direction="rtl">شناخت — میں آن لائن کون ہوں؟</text>
+<text x="980" y="76" text-anchor="start" class="small" direction="rtl">سچائی، وقار، پروفائل اور خودنمائی کی ذمہ داری۔</text>
 </g>
 <g transform="translate(40 165)">
 <circle cx="40" cy="40" r="29" class="accent"/><text x="40" y="48" text-anchor="middle" class="num">2</text>
-<text x="980" y="35" text-anchor="end" class="urdu" direction="rtl">وقت — توجہ اور توازن</text>
-<text x="980" y="76" text-anchor="end" class="small" direction="rtl">نیند، تعلیم، کام، عبادت، آرام اور وقفہ۔</text>
+<text x="980" y="35" text-anchor="start" class="urdu" direction="rtl">وقت — توجہ اور توازن</text>
+<text x="980" y="76" text-anchor="start" class="small" direction="rtl">نیند، تعلیم، کام، عبادت، آرام اور وقفہ۔</text>
 </g>
 <g transform="translate(40 295)">
 <circle cx="40" cy="40" r="29" class="accent"/><text x="40" y="48" text-anchor="middle" class="num">3</text>
-<text x="980" y="35" text-anchor="end" class="urdu" direction="rtl">گفتگو — زبان بھی امانت</text>
-<text x="980" y="76" text-anchor="end" class="small" direction="rtl">سچ، احترام، تصدیق اور غلطی کی اصلاح۔</text>
+<text x="980" y="35" text-anchor="start" class="urdu" direction="rtl">گفتگو — زبان بھی امانت</text>
+<text x="980" y="76" text-anchor="start" class="small" direction="rtl">سچ، احترام، تصدیق اور غلطی کی اصلاح۔</text>
 </g>
 <g transform="translate(40 425)">
 <circle cx="40" cy="40" r="29" class="accent"/><text x="40" y="48" text-anchor="middle" class="num">4</text>
-<text x="980" y="35" text-anchor="end" class="urdu" direction="rtl">رازداری — اپنی اور دوسروں کی حفاظت</text>
-<text x="980" y="76" text-anchor="end" class="small" direction="rtl">معلومات، اجازت، مقام، تصاویر اور اکاؤنٹس۔</text>
+<text x="980" y="35" text-anchor="start" class="urdu" direction="rtl">رازداری — اپنی اور دوسروں کی حفاظت</text>
+<text x="980" y="76" text-anchor="start" class="small" direction="rtl">معلومات، اجازت، مقام، تصاویر اور اکاؤنٹس۔</text>
 </g>
 <g transform="translate(40 555)">
 <circle cx="40" cy="40" r="29" class="accent"/><text x="40" y="48" text-anchor="middle" class="num">5</text>
-<text x="980" y="35" text-anchor="end" class="urdu" direction="rtl">تعلقات — احترام اور حقیقی رابطہ</text>
-<text x="980" y="76" text-anchor="end" class="small" direction="rtl">رضامندی، حدود، دوستی اور خاندانی موجودگی۔</text>
+<text x="980" y="35" text-anchor="start" class="urdu" direction="rtl">تعلقات — احترام اور حقیقی رابطہ</text>
+<text x="980" y="76" text-anchor="start" class="small" direction="rtl">رضامندی، حدود، دوستی اور خاندانی موجودگی۔</text>
 </g>
 <g transform="translate(40 685)">
 <circle cx="40" cy="40" r="29" class="accent"/><text x="40" y="48" text-anchor="middle" class="num">6</text>
-<text x="980" y="35" text-anchor="end" class="urdu" direction="rtl">آلات — ٹیکنالوجی ایک وسیلہ ہے</text>
-<text x="980" y="76" text-anchor="end" class="small" direction="rtl">ایپس، AI، کھیل، ملکیت اور معلومات کی جانچ۔</text>
+<text x="980" y="35" text-anchor="start" class="urdu" direction="rtl">آلات — ٹیکنالوجی ایک وسیلہ ہے</text>
+<text x="980" y="76" text-anchor="start" class="small" direction="rtl">ایپس، AI، کھیل، ملکیت اور معلومات کی جانچ۔</text>
 </g>
 <g transform="translate(40 815)">
 <circle cx="40" cy="40" r="29" class="accent"/><text x="40" y="48" text-anchor="middle" class="num">7</text>
-<text x="980" y="35" text-anchor="end" class="urdu" direction="rtl">مال — ڈیجیٹل مالی دیانت</text>
-<text x="980" y="76" text-anchor="end" class="small" direction="rtl">خریداری، ادائیگی، قرض، فیس اور معاہدہ۔</text>
+<text x="980" y="35" text-anchor="start" class="urdu" direction="rtl">مال — ڈیجیٹل مالی دیانت</text>
+<text x="980" y="76" text-anchor="start" class="small" direction="rtl">خریداری، ادائیگی، قرض، فیس اور معاہدہ۔</text>
 </g>
 </g>
 <g transform="translate(65 1230)">
 <rect class="green" width="1070" height="240" rx="24"/>
-<text x="1015" y="60" text-anchor="end" class="urdu" direction="rtl">ایک جملے کا اصول</text>
-<text x="1015" y="118" text-anchor="end" class="body" direction="rtl">شناخت سچی، وقت متوازن، گفتگو مہذب، رازداری محفوظ،</text>
-<text x="1015" y="160" text-anchor="end" class="body" direction="rtl">تعلقات باعزت، آلات بامقصد، اور مالی معاملات دیانت دارانہ۔</text>
-<text x="1015" y="208" text-anchor="end" class="small" direction="rtl">میرے ذریعے خیر بڑھے، نقصان نہیں۔</text>
+<text x="1015" y="60" text-anchor="start" class="urdu" direction="rtl">ایک جملے کا اصول</text>
+<text x="1015" y="118" text-anchor="start" class="body" direction="rtl">شناخت سچی، وقت متوازن، گفتگو مہذب، رازداری محفوظ،</text>
+<text x="1015" y="160" text-anchor="start" class="body" direction="rtl">تعلقات باعزت، آلات بامقصد، اور مالی معاملات دیانت دارانہ۔</text>
+<text x="1015" y="208" text-anchor="start" class="small" direction="rtl">میرے ذریعے خیر بڑھے، نقصان نہیں۔</text>
 </g>
 <text x="600" y="1525" text-anchor="middle" class="en">WORKING VISUAL · RTL RENDERING, ACCESSIBILITY AND MOBILE REVIEW REQUIRED</text>
 </svg>

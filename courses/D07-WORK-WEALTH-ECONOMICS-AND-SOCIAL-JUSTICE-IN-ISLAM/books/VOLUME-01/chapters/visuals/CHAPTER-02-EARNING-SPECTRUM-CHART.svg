@@ -16,33 +16,33 @@
 
 <rect class="good" x="1020" y="180" width="410" height="600" rx="24"/>
 <text class="h" x="1225" y="240" text-anchor="middle" direction="rtl">واضح طور پر جائز</text>
-<text class="body" x="1375" y="315" text-anchor="end" direction="rtl">• درست معاہدے پر جائز خدمت کی اجرت</text>
-<text class="body" x="1375" y="390" text-anchor="end" direction="rtl">• سچائی کے ساتھ خرید و فروخت</text>
-<text class="body" x="1375" y="465" text-anchor="end" direction="rtl">• جائز ہنر یا پیشہ ورانہ خدمت</text>
-<text class="body" x="1375" y="540" text-anchor="end" direction="rtl">• درست شراکت یا پیداوار کا نفع</text>
-<text class="small" x="1375" y="635" text-anchor="end" direction="rtl">ضروری شرط: کام، ذریعہ،</text>
-<text class="small" x="1375" y="675" text-anchor="end" direction="rtl">طریقہ اور حقوق درست ہوں۔</text>
+<text class="body" x="1375" y="315" text-anchor="start" direction="rtl">• درست معاہدے پر جائز خدمت کی اجرت</text>
+<text class="body" x="1375" y="390" text-anchor="start" direction="rtl">• سچائی کے ساتھ خرید و فروخت</text>
+<text class="body" x="1375" y="465" text-anchor="start" direction="rtl">• جائز ہنر یا پیشہ ورانہ خدمت</text>
+<text class="body" x="1375" y="540" text-anchor="start" direction="rtl">• درست شراکت یا پیداوار کا نفع</text>
+<text class="small" x="1375" y="635" text-anchor="start" direction="rtl">ضروری شرط: کام، ذریعہ،</text>
+<text class="small" x="1375" y="675" text-anchor="start" direction="rtl">طریقہ اور حقوق درست ہوں۔</text>
 
 <rect class="bad" x="545" y="180" width="410" height="600" rx="24"/>
 <text class="h" x="750" y="240" text-anchor="middle" direction="rtl">واضح طور پر ممنوع</text>
-<text class="body" x="900" y="315" text-anchor="end" direction="rtl">• چوری، غصب اور خیانت</text>
-<text class="body" x="900" y="390" text-anchor="end" direction="rtl">• دھوکا اور عیب چھپانا</text>
-<text class="body" x="900" y="465" text-anchor="end" direction="rtl">• رشوت اور ناجائز اثراندازی</text>
-<text class="body" x="900" y="540" text-anchor="end" direction="rtl">• ربا اور جوا (فقہی تفصیل کے مطابق)</text>
-<text class="small" x="900" y="635" text-anchor="end" direction="rtl">کسی مخصوص مالی پروڈکٹ یا</text>
-<text class="small" x="900" y="675" text-anchor="end" direction="rtl">معاہدے کا حکم الگ تحقیق چاہتا ہے۔</text>
+<text class="body" x="900" y="315" text-anchor="start" direction="rtl">• چوری، غصب اور خیانت</text>
+<text class="body" x="900" y="390" text-anchor="start" direction="rtl">• دھوکا اور عیب چھپانا</text>
+<text class="body" x="900" y="465" text-anchor="start" direction="rtl">• رشوت اور ناجائز اثراندازی</text>
+<text class="body" x="900" y="540" text-anchor="start" direction="rtl">• ربا اور جوا (فقہی تفصیل کے مطابق)</text>
+<text class="small" x="900" y="635" text-anchor="start" direction="rtl">کسی مخصوص مالی پروڈکٹ یا</text>
+<text class="small" x="900" y="675" text-anchor="start" direction="rtl">معاہدے کا حکم الگ تحقیق چاہتا ہے۔</text>
 
 <rect class="ask" x="70" y="180" width="410" height="600" rx="24"/>
 <text class="h" x="275" y="240" text-anchor="middle" direction="rtl">تحقیق طلب / مشتبہ</text>
-<text class="body" x="425" y="315" text-anchor="end" direction="rtl">• معاہدے کی مبہم شرط</text>
-<text class="body" x="425" y="390" text-anchor="end" direction="rtl">• مخلوط کاروباری سرگرمی</text>
-<text class="body" x="425" y="465" text-anchor="end" direction="rtl">• کام کا غیر واضح تعلق</text>
-<text class="body" x="425" y="540" text-anchor="end" direction="rtl">• معتبر فقہی اختلاف</text>
-<text class="small" x="425" y="635" text-anchor="end" direction="rtl">اصل حقائق جمع کریں؛ مستند مفتی</text>
-<text class="small" x="425" y="675" text-anchor="end" direction="rtl">سے مکمل صورت کے ساتھ پوچھیں۔</text>
+<text class="body" x="425" y="315" text-anchor="start" direction="rtl">• معاہدے کی مبہم شرط</text>
+<text class="body" x="425" y="390" text-anchor="start" direction="rtl">• مخلوط کاروباری سرگرمی</text>
+<text class="body" x="425" y="465" text-anchor="start" direction="rtl">• کام کا غیر واضح تعلق</text>
+<text class="body" x="425" y="540" text-anchor="start" direction="rtl">• معتبر فقہی اختلاف</text>
+<text class="small" x="425" y="635" text-anchor="start" direction="rtl">اصل حقائق جمع کریں؛ مستند مفتی</text>
+<text class="small" x="425" y="675" text-anchor="start" direction="rtl">سے مکمل صورت کے ساتھ پوچھیں۔</text>
 
 <rect class="card" x="70" y="830" width="1360" height="190" rx="22"/>
-<text class="h" x="1360" y="880" text-anchor="end" direction="rtl">درست سوال پوچھنے کا طریقہ</text>
-<text class="body" x="1360" y="935" text-anchor="end" direction="rtl">اصل کام کیا ہے؟ معاہدہ کیا کہتا ہے؟ کس کا حق متاثر ہے؟ کون سی بات ثابت اور کون سی غیر یقینی ہے؟</text>
+<text class="h" x="1360" y="880" text-anchor="start" direction="rtl">درست سوال پوچھنے کا طریقہ</text>
+<text class="body" x="1360" y="935" text-anchor="start" direction="rtl">اصل کام کیا ہے؟ معاہدہ کیا کہتا ہے؟ کس کا حق متاثر ہے؟ کون سی بات ثابت اور کون سی غیر یقینی ہے؟</text>
 <text class="note" x="750" y="1080" text-anchor="middle" direction="rtl">صرف کمپنی کے نام، افواہ یا وسوسے سے کسی شخص کی پوری آمدنی کا حکم نہ لگائیں۔</text>
 </svg>

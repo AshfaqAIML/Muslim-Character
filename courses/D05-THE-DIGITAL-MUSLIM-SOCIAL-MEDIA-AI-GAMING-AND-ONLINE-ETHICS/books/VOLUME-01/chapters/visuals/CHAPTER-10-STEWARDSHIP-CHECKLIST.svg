@@ -14,43 +14,43 @@
   <g>
     <rect class="item" x="60" y="145" width="520" height="135" rx="18"/>
     <circle cx="105" cy="190" r="24" fill="#355b83"/><text x="105" y="198" text-anchor="middle" font="700 22px sans-serif" fill="#fff">1</text>
-    <text class="sub urdu" x="535" y="188" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مقصد واضح کریں</text>
-    <text class="body urdu" x="535" y="235" text-anchor="end" direction="rtl" unicode-bidi="plaintext">میں AI سے کون سا کام لینا چاہتا ہوں؟</text>
+    <text class="sub urdu" x="535" y="188" text-anchor="start" direction="rtl" unicode-bidi="plaintext">مقصد واضح کریں</text>
+    <text class="body urdu" x="535" y="235" text-anchor="start" direction="rtl" unicode-bidi="plaintext">میں AI سے کون سا کام لینا چاہتا ہوں؟</text>
 
     <rect class="item" x="620" y="145" width="520" height="135" rx="18"/>
     <circle cx="665" cy="190" r="24" fill="#355b83"/><text x="665" y="198" text-anchor="middle" font="700 22px sans-serif" fill="#fff">2</text>
-    <text class="sub urdu" x="1095" y="188" text-anchor="end" direction="rtl" unicode-bidi="plaintext">خطرہ جانچیں</text>
-    <text class="body urdu" x="1095" y="235" text-anchor="end" direction="rtl" unicode-bidi="plaintext">غلطی سے کس کو اور کتنا نقصان ہوگا؟</text>
+    <text class="sub urdu" x="1095" y="188" text-anchor="start" direction="rtl" unicode-bidi="plaintext">خطرہ جانچیں</text>
+    <text class="body urdu" x="1095" y="235" text-anchor="start" direction="rtl" unicode-bidi="plaintext">غلطی سے کس کو اور کتنا نقصان ہوگا؟</text>
 
     <rect class="item" x="60" y="310" width="520" height="135" rx="18"/>
     <circle cx="105" cy="355" r="24" fill="#355b83"/><text x="105" y="363" text-anchor="middle" font="700 22px sans-serif" fill="#fff">3</text>
-    <text class="sub urdu" x="535" y="353" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ڈیٹا محدود رکھیں</text>
-    <text class="body urdu" x="535" y="400" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ذاتی اور خفیہ معلومات upload نہ کریں۔</text>
+    <text class="sub urdu" x="535" y="353" text-anchor="start" direction="rtl" unicode-bidi="plaintext">ڈیٹا محدود رکھیں</text>
+    <text class="body urdu" x="535" y="400" text-anchor="start" direction="rtl" unicode-bidi="plaintext">ذاتی اور خفیہ معلومات upload نہ کریں۔</text>
 
     <rect class="item" x="620" y="310" width="520" height="135" rx="18"/>
     <circle cx="665" cy="355" r="24" fill="#355b83"/><text x="665" y="363" text-anchor="middle" font="700 22px sans-serif" fill="#fff">4</text>
-    <text class="sub urdu" x="1095" y="353" text-anchor="end" direction="rtl" unicode-bidi="plaintext">حدود سمجھیں</text>
-    <text class="body urdu" x="1095" y="400" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کیا نظام اس کام کے لیے موزوں اور تازہ ہے؟</text>
+    <text class="sub urdu" x="1095" y="353" text-anchor="start" direction="rtl" unicode-bidi="plaintext">حدود سمجھیں</text>
+    <text class="body urdu" x="1095" y="400" text-anchor="start" direction="rtl" unicode-bidi="plaintext">کیا نظام اس کام کے لیے موزوں اور تازہ ہے؟</text>
 
     <rect class="item" x="60" y="475" width="520" height="135" rx="18"/>
     <circle cx="105" cy="520" r="24" fill="#355b83"/><text x="105" y="528" text-anchor="middle" font="700 22px sans-serif" fill="#fff">5</text>
-    <text class="sub urdu" x="535" y="518" text-anchor="end" direction="rtl" unicode-bidi="plaintext">نتیجہ verify کریں</text>
-    <text class="body urdu" x="535" y="565" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اصل ماخذ، تاریخ اور سیاق چیک کریں۔</text>
+    <text class="sub urdu" x="535" y="518" text-anchor="start" direction="rtl" unicode-bidi="plaintext">نتیجہ verify کریں</text>
+    <text class="body urdu" x="535" y="565" text-anchor="start" direction="rtl" unicode-bidi="plaintext">اصل ماخذ، تاریخ اور سیاق چیک کریں۔</text>
 
     <rect class="item" x="620" y="475" width="520" height="135" rx="18"/>
     <circle cx="665" cy="520" r="24" fill="#355b83"/><text x="665" y="528" text-anchor="middle" font="700 22px sans-serif" fill="#fff">6</text>
-    <text class="sub urdu" x="1095" y="518" text-anchor="end" direction="rtl" unicode-bidi="plaintext">انسانی فیصلہ برقرار رکھیں</text>
-    <text class="body urdu" x="1095" y="565" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اہم معاملے میں اہلِ اختیار سے review لیں۔</text>
+    <text class="sub urdu" x="1095" y="518" text-anchor="start" direction="rtl" unicode-bidi="plaintext">انسانی فیصلہ برقرار رکھیں</text>
+    <text class="body urdu" x="1095" y="565" text-anchor="start" direction="rtl" unicode-bidi="plaintext">اہم معاملے میں اہلِ اختیار سے review لیں۔</text>
 
     <rect class="item" x="60" y="640" width="520" height="135" rx="18"/>
     <circle cx="105" cy="685" r="24" fill="#355b83"/><text x="105" y="693" text-anchor="middle" font="700 22px sans-serif" fill="#fff">7</text>
-    <text class="sub urdu" x="535" y="683" text-anchor="end" direction="rtl" unicode-bidi="plaintext">شفاف رہیں</text>
-    <text class="body urdu" x="535" y="730" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ضرورت کے مطابق AI کی مدد ظاہر کریں۔</text>
+    <text class="sub urdu" x="535" y="683" text-anchor="start" direction="rtl" unicode-bidi="plaintext">شفاف رہیں</text>
+    <text class="body urdu" x="535" y="730" text-anchor="start" direction="rtl" unicode-bidi="plaintext">ضرورت کے مطابق AI کی مدد ظاہر کریں۔</text>
 
     <rect class="item" x="620" y="640" width="520" height="135" rx="18"/>
     <circle cx="665" cy="685" r="24" fill="#355b83"/><text x="665" y="693" text-anchor="middle" font="700 22px sans-serif" fill="#fff">8</text>
-    <text class="sub urdu" x="1095" y="683" text-anchor="end" direction="rtl" unicode-bidi="plaintext">غلطی درست کریں</text>
-    <text class="body urdu" x="1095" y="730" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مسئلہ log کریں اور مناسب اصلاح کریں۔</text>
+    <text class="sub urdu" x="1095" y="683" text-anchor="start" direction="rtl" unicode-bidi="plaintext">غلطی درست کریں</text>
+    <text class="body urdu" x="1095" y="730" text-anchor="start" direction="rtl" unicode-bidi="plaintext">مسئلہ log کریں اور مناسب اصلاح کریں۔</text>
   </g>
 
   <rect class="panel" x="60" y="810" width="1080" height="65" rx="16"/>

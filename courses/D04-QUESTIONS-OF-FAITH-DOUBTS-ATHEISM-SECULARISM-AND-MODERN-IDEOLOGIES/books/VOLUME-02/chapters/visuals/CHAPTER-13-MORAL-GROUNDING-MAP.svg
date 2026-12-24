@@ -10,12 +10,12 @@
 <rect width="395" height="112" rx="24" fill="#dff1e7"/>
 <text x="197" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#235a42">۱۔ ارتقائی توضیح</text>
 <text x="197" y="82" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#235a42">Evolutionary accounts</text>
-<text x="345" y="170" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="24" fill="#24364c">رویے کیسے تشکیل پائے؟</text>
+<text x="345" y="170" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="24" fill="#24364c">رویے کیسے تشکیل پائے؟</text>
 <line x1="35" y1="195" x2="360" y2="195" stroke="#d5e0d9" stroke-width="2"/>
-<text x="345" y="250" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#2f4b3c">• تعاون اور ہمدردی</text>
-<text x="345" y="295" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#2f4b3c">• باہمی اعتماد</text>
-<text x="345" y="340" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#2f4b3c">• گروہی رجحانات</text>
-<text x="345" y="385" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#2f4b3c">• ارتقائی تنقیدی سوال</text>
+<text x="345" y="250" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#2f4b3c">• تعاون اور ہمدردی</text>
+<text x="345" y="295" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#2f4b3c">• باہمی اعتماد</text>
+<text x="345" y="340" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#2f4b3c">• گروہی رجحانات</text>
+<text x="345" y="385" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#2f4b3c">• ارتقائی تنقیدی سوال</text>
 <rect x="25" y="435" width="345" height="90" rx="14" fill="#edf6f0"/>
 <text x="197" y="472" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#235a42">اہم حد</text>
 <text x="197" y="504" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#315846">وجہ، جواز نہیں ہوتی</text>
@@ -25,12 +25,12 @@
 <rect width="395" height="112" rx="24" fill="#dcecf8"/>
 <text x="197" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17486d">۲۔ معاہدہ / تعمیر</text>
 <text x="197" y="82" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#17486d">Contractualism / Constructivism</text>
-<text x="345" y="170" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="24" fill="#24364c">اصول کیسے جائز ہوں؟</text>
+<text x="345" y="170" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="24" fill="#24364c">اصول کیسے جائز ہوں؟</text>
 <line x1="35" y1="195" x2="360" y2="195" stroke="#d5dfe8" stroke-width="2"/>
-<text x="345" y="250" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#29465f">• باہمی جواز</text>
-<text x="345" y="295" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#29465f">• انصاف اور احترام</text>
-<text x="345" y="340" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#29465f">• عقلی طریقۂ کار</text>
-<text x="345" y="385" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#29465f">• معقول رد کا سوال</text>
+<text x="345" y="250" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#29465f">• باہمی جواز</text>
+<text x="345" y="295" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#29465f">• انصاف اور احترام</text>
+<text x="345" y="340" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#29465f">• عقلی طریقۂ کار</text>
+<text x="345" y="385" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#29465f">• معقول رد کا سوال</text>
 <rect x="25" y="435" width="345" height="90" rx="14" fill="#edf4fa"/>
 <text x="197" y="472" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#17486d">اہم حد</text>
 <text x="197" y="504" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#29465f">طریقے کی بنیاد کیا ہے؟</text>
@@ -40,12 +40,12 @@
 <rect width="395" height="112" rx="24" fill="#f5e9dc"/>
 <text x="197" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#704524">۳۔ اسلامی بنیاد</text>
 <text x="197" y="82" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#704524">Islamic moral grounding</text>
-<text x="345" y="170" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="24" fill="#24364c">حقیقی معیار کیا ہے؟</text>
+<text x="345" y="170" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="24" fill="#24364c">حقیقی معیار کیا ہے؟</text>
 <line x1="35" y1="195" x2="360" y2="195" stroke="#e8ddd1" stroke-width="2"/>
-<text x="345" y="250" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#63472f">• اللہ کی حکمت و عدل</text>
-<text x="345" y="295" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#63472f">• عقل اور وحی</text>
-<text x="345" y="340" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#63472f">• نیت اور جواب دہی</text>
-<text x="345" y="385" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#63472f">• اخلاق بطور عبادت</text>
+<text x="345" y="250" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#63472f">• اللہ کی حکمت و عدل</text>
+<text x="345" y="295" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#63472f">• عقل اور وحی</text>
+<text x="345" y="340" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#63472f">• نیت اور جواب دہی</text>
+<text x="345" y="385" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,sans-serif" font-size="21" fill="#63472f">• اخلاق بطور عبادت</text>
 <rect x="25" y="435" width="345" height="90" rx="14" fill="#faf2e9"/>
 <text x="197" y="472" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#704524">اہم حد</text>
 <text x="197" y="504" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#63472f">حکمت، فہم اور اطلاق</text>

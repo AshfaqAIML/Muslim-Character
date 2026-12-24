@@ -8,7 +8,7 @@
   </defs>
   <rect width="1200" height="900" rx="34" fill="url(#paper)"/>
   <rect x="38" y="38" width="1124" height="150" rx="26" fill="url(#banner)"/>
-  <text x="1090" y="101" text-anchor="end" fill="#fff" font-size="38" font-weight="700" font-family="Noto Naskh Arabic, serif" direction="rtl">پینل اور مکالماتی نشست کی تیاری</text>
+  <text x="1090" y="101" text-anchor="start" fill="#fff" font-size="38" font-weight="700" font-family="Noto Naskh Arabic, serif" direction="rtl">پینل اور مکالماتی نشست کی تیاری</text>
   <text x="1090" y="148" text-anchor="end" fill="#e3e9e2" font-size="23" font-family="Arial, sans-serif">Before • During • After</text>
   <g stroke="#c5d2cc" stroke-width="2" fill="#fff">
     <rect x="60" y="230" width="520" height="170" rx="22"/>

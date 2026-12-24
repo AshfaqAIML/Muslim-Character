@@ -8,34 +8,34 @@
 .urdu{font:700 30px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#182e3b}.body{font:22px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#344e5a}.small{font:19px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#536874}.num{font:700 24px sans-serif;fill:#fff}
 </style></defs>
 <rect class="bg" width="1200" height="1500"/><rect class="accent" width="1200" height="205"/>
-<text x="1100" y="82" text-anchor="end" class="h" direction="rtl">فارورڈ کرنے سے پہلے رکیں</text>
-<text x="1100" y="140" text-anchor="end" class="sub" direction="rtl">ذمہ دارانہ شیئرنگ اور محفوظ رپورٹنگ</text>
+<text x="1100" y="82" text-anchor="start" class="h" direction="rtl">فارورڈ کرنے سے پہلے رکیں</text>
+<text x="1100" y="140" text-anchor="start" class="sub" direction="rtl">ذمہ دارانہ شیئرنگ اور محفوظ رپورٹنگ</text>
 <text x="90" y="180" fill="#e4eff1" font-family="sans-serif" font-size="18" font-weight="700">D05 · CHAPTER 13 · FORWARDING PROTOCOL</text>
 <g transform="translate(65 245)">
 <rect class="panel" width="1070" height="625" rx="24"/>
-<text x="1015" y="58" class="urdu" text-anchor="end" direction="rtl">شیئر کرنے سے پہلے چھ سوال</text>
-<g transform="translate(60 100)"><circle cx="32" cy="25" r="24" class="accent"/><text x="32" y="33" class="num" text-anchor="middle">1</text><text x="930" y="32" class="body" text-anchor="end" direction="rtl">دعویٰ کیا ہے؟ ایک جملے میں واضح کریں۔</text></g>
-<g transform="translate(60 180)"><circle cx="32" cy="25" r="24" class="accent"/><text x="32" y="33" class="num" text-anchor="middle">2</text><text x="930" y="32" class="body" text-anchor="end" direction="rtl">اصل ماخذ، تاریخ اور مقام کیا ہیں؟</text></g>
-<g transform="translate(60 260)"><circle cx="32" cy="25" r="24" class="accent"/><text x="32" y="33" class="num" text-anchor="middle">3</text><text x="930" y="32" class="body" text-anchor="end" direction="rtl">کیا آزاد معتبر ذرائع اس کی تصدیق کرتے ہیں؟</text></g>
-<g transform="translate(60 340)"><circle cx="32" cy="25" r="24" class="accent"/><text x="32" y="33" class="num" text-anchor="middle">4</text><text x="930" y="32" class="body" text-anchor="end" direction="rtl">کیا تصویر/ویڈیو مکمل سیاق میں ہے؟</text></g>
-<g transform="translate(60 420)"><circle cx="32" cy="25" r="24" class="accent"/><text x="32" y="33" class="num" text-anchor="middle">5</text><text x="930" y="32" class="body" text-anchor="end" direction="rtl">کیا شیئر کرنے سے کسی کی عزت یا حفاظت متاثر ہوگی؟</text></g>
-<g transform="translate(60 500)"><circle cx="32" cy="25" r="24" class="accent"/><text x="32" y="33" class="num" text-anchor="middle">6</text><text x="930" y="32" class="body" text-anchor="end" direction="rtl">شواہد ناکافی ہیں؟ رکیں اور غیر مصدقہ کہیں۔</text></g>
+<text x="1015" y="58" class="urdu" text-anchor="start" direction="rtl">شیئر کرنے سے پہلے چھ سوال</text>
+<g transform="translate(60 100)"><circle cx="32" cy="25" r="24" class="accent"/><text x="32" y="33" class="num" text-anchor="middle">1</text><text x="930" y="32" class="body" text-anchor="start" direction="rtl">دعویٰ کیا ہے؟ ایک جملے میں واضح کریں۔</text></g>
+<g transform="translate(60 180)"><circle cx="32" cy="25" r="24" class="accent"/><text x="32" y="33" class="num" text-anchor="middle">2</text><text x="930" y="32" class="body" text-anchor="start" direction="rtl">اصل ماخذ، تاریخ اور مقام کیا ہیں؟</text></g>
+<g transform="translate(60 260)"><circle cx="32" cy="25" r="24" class="accent"/><text x="32" y="33" class="num" text-anchor="middle">3</text><text x="930" y="32" class="body" text-anchor="start" direction="rtl">کیا آزاد معتبر ذرائع اس کی تصدیق کرتے ہیں؟</text></g>
+<g transform="translate(60 340)"><circle cx="32" cy="25" r="24" class="accent"/><text x="32" y="33" class="num" text-anchor="middle">4</text><text x="930" y="32" class="body" text-anchor="start" direction="rtl">کیا تصویر/ویڈیو مکمل سیاق میں ہے؟</text></g>
+<g transform="translate(60 420)"><circle cx="32" cy="25" r="24" class="accent"/><text x="32" y="33" class="num" text-anchor="middle">5</text><text x="930" y="32" class="body" text-anchor="start" direction="rtl">کیا شیئر کرنے سے کسی کی عزت یا حفاظت متاثر ہوگی؟</text></g>
+<g transform="translate(60 500)"><circle cx="32" cy="25" r="24" class="accent"/><text x="32" y="33" class="num" text-anchor="middle">6</text><text x="930" y="32" class="body" text-anchor="start" direction="rtl">شواہد ناکافی ہیں؟ رکیں اور غیر مصدقہ کہیں۔</text></g>
 </g>
 <g transform="translate(65 900)">
 <rect class="green" width="510" height="220" rx="22"/>
-<text x="475" y="55" class="urdu" text-anchor="end" direction="rtl">غلطی معلوم ہو جائے</text>
-<text x="475" y="112" class="body" text-anchor="end" direction="rtl">اسی جگہ واضح تصحیح کریں۔</text>
-<text x="475" y="158" class="small" text-anchor="end" direction="rtl">درست ماخذ دیں؛ جھوٹا مواد دوبارہ نہ پھیلائیں۔</text>
+<text x="475" y="55" class="urdu" text-anchor="start" direction="rtl">غلطی معلوم ہو جائے</text>
+<text x="475" y="112" class="body" text-anchor="start" direction="rtl">اسی جگہ واضح تصحیح کریں۔</text>
+<text x="475" y="158" class="small" text-anchor="start" direction="rtl">درست ماخذ دیں؛ جھوٹا مواد دوبارہ نہ پھیلائیں۔</text>
 <rect class="gold" x="540" width="530" height="220" rx="22"/>
-<text x="1030" y="55" class="urdu" text-anchor="end" direction="rtl">ہجوم کا میگا فون نہ بنیں</text>
-<text x="1030" y="112" class="body" text-anchor="end" direction="rtl">نام، پتہ یا نجی معلومات عام نہ کریں۔</text>
-<text x="1030" y="158" class="small" text-anchor="end" direction="rtl">الزام، دھمکی یا انتقام میں شریک نہ ہوں۔</text>
+<text x="1030" y="55" class="urdu" text-anchor="start" direction="rtl">ہجوم کا میگا فون نہ بنیں</text>
+<text x="1030" y="112" class="body" text-anchor="start" direction="rtl">نام، پتہ یا نجی معلومات عام نہ کریں۔</text>
+<text x="1030" y="158" class="small" text-anchor="start" direction="rtl">الزام، دھمکی یا انتقام میں شریک نہ ہوں۔</text>
 </g>
 <g transform="translate(65 1150)">
 <rect class="red" width="1070" height="250" rx="22"/>
-<text x="1025" y="58" class="urdu" text-anchor="end" direction="rtl">حساس/نجی یا بچوں سے متعلق نقصان دہ مواد؟</text>
-<text x="1025" y="115" class="body" text-anchor="end" direction="rtl">ڈاؤن لوڈ، اسکرین شاٹ، محفوظ یا فارورڈ نہ کریں۔</text>
-<text x="1025" y="163" class="body" text-anchor="end" direction="rtl">پلیٹ فارم پر رپورٹ کریں؛ بچے کے لیے قابلِ اعتماد بالغ/ذمہ دار ادارے سے مدد لیں۔</text>
-<text x="1025" y="210" class="small" text-anchor="end" direction="rtl">فوری خطرے میں مقامی پولیس یا ہنگامی مدد سے رجوع کریں۔</text>
+<text x="1025" y="58" class="urdu" text-anchor="start" direction="rtl">حساس/نجی یا بچوں سے متعلق نقصان دہ مواد؟</text>
+<text x="1025" y="115" class="body" text-anchor="start" direction="rtl">ڈاؤن لوڈ، اسکرین شاٹ، محفوظ یا فارورڈ نہ کریں۔</text>
+<text x="1025" y="163" class="body" text-anchor="start" direction="rtl">پلیٹ فارم پر رپورٹ کریں؛ بچے کے لیے قابلِ اعتماد بالغ/ذمہ دار ادارے سے مدد لیں۔</text>
+<text x="1025" y="210" class="small" text-anchor="start" direction="rtl">فوری خطرے میں مقامی پولیس یا ہنگامی مدد سے رجوع کریں۔</text>
 </g>
 </svg>

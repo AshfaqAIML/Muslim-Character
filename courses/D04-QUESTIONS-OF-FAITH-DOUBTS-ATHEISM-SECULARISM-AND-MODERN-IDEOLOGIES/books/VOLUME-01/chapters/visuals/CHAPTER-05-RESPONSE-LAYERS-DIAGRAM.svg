@@ -9,17 +9,17 @@
 <text x="750" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" letter-spacing="2" fill="#68797A">THE PROBLEM OF EVIL · DISTINCT EXPLANATORY LAYERS</text>
 
 <rect x="125" y="245" width="1250" height="155" rx="26" fill="#F6ECE8" stroke="#DDC6BC" stroke-width="3"/>
-<text x="1280" y="300" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="37" font-weight="700" fill="#744B3E">بنیادی سوال</text>
-<text x="1280" y="350" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#735F57">کامل قدرت، علم اور رحمت کے ساتھ دنیا میں شر اور تکلیف کیوں موجود ہے؟</text>
+<text x="1280" y="300" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="37" font-weight="700" fill="#744B3E">بنیادی سوال</text>
+<text x="1280" y="350" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#735F57">کامل قدرت، علم اور رحمت کے ساتھ دنیا میں شر اور تکلیف کیوں موجود ہے؟</text>
 
 <path d="M750 400 L750 445 M750 445 L350 445 L350 485 M750 445 L1150 445 L1150 485" fill="none" stroke="#9BA8A5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="125" y="485" width="610" height="165" rx="24" fill="#EEF1F0" stroke="#C9D5D2" stroke-width="2"/>
-<text x="700" y="535" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="34" font-weight="700" fill="#315057">اخلاقی شر</text>
-<text x="700" y="585" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#50676A">ظلم، تشدد، دھوکا، استحصال</text>
-<text x="700" y="622" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="20" fill="#647779">MORAL EVIL</text>
+<text x="700" y="535" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="34" font-weight="700" fill="#315057">اخلاقی شر</text>
+<text x="700" y="585" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#50676A">ظلم، تشدد، دھوکا، استحصال</text>
+<text x="700" y="622" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial, sans-serif" font-size="20" fill="#647779">MORAL EVIL</text>
 <rect x="765" y="485" width="610" height="165" rx="24" fill="#F2F0E9" stroke="#D9D2C1" stroke-width="2"/>
-<text x="1340" y="535" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="34" font-weight="700" fill="#66553E">قدرتی تکلیف</text>
-<text x="1340" y="585" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#74674F">زلزلہ، بیماری، طوفان، جسمانی درد</text>
+<text x="1340" y="535" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="34" font-weight="700" fill="#66553E">قدرتی تکلیف</text>
+<text x="1340" y="585" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#74674F">زلزلہ، بیماری، طوفان، جسمانی درد</text>
 <text x="1340" y="622" text-anchor="end" direction="ltr" font-family="Arial, sans-serif" font-size="20" fill="#887C65">NATURAL SUFFERING</text>
 
 <path d="M750 650 L750 690" stroke="#9BA8A5" stroke-width="5" stroke-linecap="round"/>
@@ -27,38 +27,38 @@
 
 <g>
 <rect x="125" y="780" width="610" height="150" rx="22" fill="#EAF0EF" stroke="#C7D6D3" stroke-width="2"/>
-<text x="700" y="830" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#315057">۱ — انسانی اختیار</text>
-<text x="700" y="880" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#52686A">ارادی افعال اور اخلاقی جواب دہی</text>
+<text x="700" y="830" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#315057">۱ — انسانی اختیار</text>
+<text x="700" y="880" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#52686A">ارادی افعال اور اخلاقی جواب دہی</text>
 </g>
 <g>
 <rect x="765" y="780" width="610" height="150" rx="22" fill="#F1EEE6" stroke="#D9D2C1" stroke-width="2"/>
-<text x="1340" y="830" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#66553E">۲ — قدرتی قوانین</text>
-<text x="1340" y="880" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#74674F">ایک باقاعدہ دنیا کے نتائج اور خطرات</text>
+<text x="1340" y="830" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#66553E">۲ — قدرتی قوانین</text>
+<text x="1340" y="880" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#74674F">ایک باقاعدہ دنیا کے نتائج اور خطرات</text>
 </g>
 <g>
 <rect x="125" y="955" width="610" height="150" rx="22" fill="#EDF0F5" stroke="#CFD4E0" stroke-width="2"/>
-<text x="700" y="1005" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#3C4C68">۳ — آزمائش اور ذمہ داری</text>
-<text x="700" y="1055" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#5A6880">صبر، شکر، عدل اور خدمت کے مواقع</text>
+<text x="700" y="1005" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#3C4C68">۳ — آزمائش اور ذمہ داری</text>
+<text x="700" y="1055" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#5A6880">صبر، شکر، عدل اور خدمت کے مواقع</text>
 </g>
 <g>
 <rect x="765" y="955" width="610" height="150" rx="22" fill="#F5EEE9" stroke="#DECFC3" stroke-width="2"/>
-<text x="1340" y="1005" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#705044">۴ — کردار سازی کا امکان</text>
-<text x="1340" y="1055" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#856D61">بعض حالات میں اخلاقی پختگی</text>
+<text x="1340" y="1005" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#705044">۴ — کردار سازی کا امکان</text>
+<text x="1340" y="1055" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#856D61">بعض حالات میں اخلاقی پختگی</text>
 </g>
 <g>
 <rect x="125" y="1130" width="610" height="150" rx="22" fill="#EFF1E9" stroke="#D3DAC4" stroke-width="2"/>
-<text x="700" y="1180" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#4D5B3E">۵ — حکمت اور محدود علم</text>
-<text x="700" y="1230" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#667354">انسان ہر سبب اور نتیجہ نہیں جانتا</text>
+<text x="700" y="1180" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#4D5B3E">۵ — حکمت اور محدود علم</text>
+<text x="700" y="1230" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#667354">انسان ہر سبب اور نتیجہ نہیں جانتا</text>
 </g>
 <g>
 <rect x="765" y="1130" width="610" height="150" rx="22" fill="#EAF0EF" stroke="#C7D6D3" stroke-width="2"/>
-<text x="1340" y="1180" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#315057">۶ — آخرت میں عدل</text>
-<text x="1340" y="1230" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#52686A">آخری حساب اور حقوق کی تلافی</text>
+<text x="1340" y="1180" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#315057">۶ — آخرت میں عدل</text>
+<text x="1340" y="1230" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#52686A">آخری حساب اور حقوق کی تلافی</text>
 </g>
 <path d="M750 1280 L750 1320" stroke="#9BA8A5" stroke-width="5" stroke-linecap="round"/>
 <rect x="125" y="1320" width="1250" height="145" rx="24" fill="#EAF1ED" stroke="#C5D5CB" stroke-width="2"/>
-<text x="1295" y="1375" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="34" font-weight="700" fill="#315340">عملی ذمہ داری — ہمدردی اور مدد</text>
-<text x="1295" y="1425" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#506B5C">سنیں، ظلم روکیں، علاج اور تحفظ میں مدد دیں، ضرورت پر ماہر سے رجوع کریں۔</text>
+<text x="1295" y="1375" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="34" font-weight="700" fill="#315340">عملی ذمہ داری — ہمدردی اور مدد</text>
+<text x="1295" y="1425" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#506B5C">سنیں، ظلم روکیں، علاج اور تحفظ میں مدد دیں، ضرورت پر ماہر سے رجوع کریں۔</text>
 
 <rect x="125" y="1500" width="1250" height="65" rx="18" fill="#F6ECE8" stroke="#DDC6BC" stroke-width="2"/>
 <text x="750" y="1542" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="24" font-weight="700" fill="#744B3E">اہم: کوئی ایک تہہ ہر فرد کی ہر تکلیف کی یقینی وجہ نہیں بتاتی۔</text>

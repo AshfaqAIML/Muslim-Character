@@ -8,7 +8,7 @@
   </defs>
   <rect width="1400" height="1000" rx="34" fill="url(#bg2)"/>
   <rect x="38" y="36" width="1324" height="150" rx="28" fill="url(#banner2)"/>
-  <text x="1300" y="100" text-anchor="end" fill="#ffffff" font-size="42" font-weight="700" font-family="Noto Naskh Arabic, serif" direction="rtl">اچھے گواہ کی عملی فہرست</text>
+  <text x="1300" y="100" text-anchor="start" fill="#ffffff" font-size="42" font-weight="700" font-family="Noto Naskh Arabic, serif" direction="rtl">اچھے گواہ کی عملی فہرست</text>
   <text x="1300" y="145" text-anchor="end" fill="#dbe8e1" font-size="23" font-family="Arial, sans-serif">Good representation is practiced in everyday life</text>
   <g stroke="#c7d6cf" stroke-width="2" fill="#ffffff">
     <rect x="70" y="230" width="600" height="145" rx="22"/>

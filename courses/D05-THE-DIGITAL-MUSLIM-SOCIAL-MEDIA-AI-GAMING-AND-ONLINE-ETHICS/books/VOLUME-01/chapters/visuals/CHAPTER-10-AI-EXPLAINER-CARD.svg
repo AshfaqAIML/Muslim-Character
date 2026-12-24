@@ -43,15 +43,15 @@
   <rect class="warn" x="60" y="405" width="1080" height="155" rx="20"/>
   <text class="sub urdu" x="600" y="450" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">AI کی حدود</text>
   <g class="urdu" direction="rtl" unicode-bidi="plaintext">
-    <text class="body" x="1085" y="500" text-anchor="end">غلط یا گھڑا ہوا جواب</text>
-    <text class="body" x="800" y="500" text-anchor="end">نامکمل یا پرانا ڈیٹا</text>
-    <text class="body" x="515" y="500" text-anchor="end">تعصب اور کمزور سیاق</text>
-    <text class="body" x="250" y="500" text-anchor="end">انسانی جواب دہی کا متبادل نہیں</text>
+    <text class="body" x="1085" y="500" text-anchor="start">غلط یا گھڑا ہوا جواب</text>
+    <text class="body" x="800" y="500" text-anchor="start">نامکمل یا پرانا ڈیٹا</text>
+    <text class="body" x="515" y="500" text-anchor="start">تعصب اور کمزور سیاق</text>
+    <text class="body" x="250" y="500" text-anchor="start">انسانی جواب دہی کا متبادل نہیں</text>
   </g>
 
   <rect class="card" x="60" y="615" width="1080" height="170" rx="20"/>
   <text class="sub urdu" x="600" y="660" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ذمہ دارانہ اصول</text>
-  <text class="body urdu" x="1080" y="710" text-anchor="end" direction="rtl" unicode-bidi="plaintext">AI سے مدد لیں، مگر اہم دعووں کو اصل ماخذ سے جانچیں۔</text>
-  <text class="body urdu" x="1080" y="750" text-anchor="end" direction="rtl" unicode-bidi="plaintext">نتیجے کے استعمال اور انسانی فیصلے کی ذمہ داری برقرار رکھیں۔</text>
+  <text class="body urdu" x="1080" y="710" text-anchor="start" direction="rtl" unicode-bidi="plaintext">AI سے مدد لیں، مگر اہم دعووں کو اصل ماخذ سے جانچیں۔</text>
+  <text class="body urdu" x="1080" y="750" text-anchor="start" direction="rtl" unicode-bidi="plaintext">نتیجے کے استعمال اور انسانی فیصلے کی ذمہ داری برقرار رکھیں۔</text>
   <text class="small" x="600" y="830" text-anchor="middle">Illustrative learning diagram — model architectures and workflows vary</text>
 </svg>

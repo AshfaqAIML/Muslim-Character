@@ -9,54 +9,54 @@
 <text x="750" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" letter-spacing="2" fill="#728079">POSSIBLE RESPONSES · NOT GUARANTEED OUTCOMES</text>
 
 <rect x="125" y="245" width="1250" height="130" rx="24" fill="#F2EEE6" stroke="#DDD4C2" stroke-width="2"/>
-<text x="1300" y="295" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="32" font-weight="700" fill="#66563B">مشکل میں انسان کی ضروریات پہلے</text>
-<text x="1300" y="340" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#746A55">حفاظت، علاج، مدد، انصاف اور وقت — ہر مثبت معنی سے پہلے اہم ہوسکتے ہیں۔</text>
+<text x="1300" y="295" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="32" font-weight="700" fill="#66563B">مشکل میں انسان کی ضروریات پہلے</text>
+<text x="1300" y="340" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#746A55">حفاظت، علاج، مدد، انصاف اور وقت — ہر مثبت معنی سے پہلے اہم ہوسکتے ہیں۔</text>
 
 <path d="M750 375 L750 425" stroke="#B1BDB6" stroke-width="5" stroke-linecap="round"/>
 <g>
 <rect x="125" y="425" width="610" height="170" rx="24" fill="#EAF0EC" stroke="#C6D5CA" stroke-width="2"/>
 <circle cx="665" cy="470" r="24" fill="#567563"/>
-<text x="620" y="482" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#355442">۱ — بیداری اور رجوع</text>
-<text x="665" y="535" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#587061">دعا، خود احتسابی، توبہ اور ترجیحات پر غور۔</text>
-<text x="665" y="568" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="18" fill="#728176">کسی دوسرے کی مصیبت کو سزا نہ کہیں۔</text>
+<text x="620" y="482" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#355442">۱ — بیداری اور رجوع</text>
+<text x="665" y="535" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#587061">دعا، خود احتسابی، توبہ اور ترجیحات پر غور۔</text>
+<text x="665" y="568" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="18" fill="#728176">کسی دوسرے کی مصیبت کو سزا نہ کہیں۔</text>
 </g>
 <g>
 <rect x="765" y="425" width="610" height="170" rx="24" fill="#EEF1F0" stroke="#CDD7D4" stroke-width="2"/>
 <circle cx="1305" cy="470" r="24" fill="#647C78"/>
-<text x="1260" y="482" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#3E5751">۲ — ہمدردی اور خدمت</text>
-<text x="1305" y="535" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#5C716C">دوسروں کی ضرورت سمجھنا اور عملی مدد کرنا۔</text>
-<text x="1305" y="568" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="18" fill="#74817A">یہ ممکن ہے؛ ہر شخص میں لازمی نہیں۔</text>
+<text x="1260" y="482" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#3E5751">۲ — ہمدردی اور خدمت</text>
+<text x="1305" y="535" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#5C716C">دوسروں کی ضرورت سمجھنا اور عملی مدد کرنا۔</text>
+<text x="1305" y="568" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="18" fill="#74817A">یہ ممکن ہے؛ ہر شخص میں لازمی نہیں۔</text>
 </g>
 
 <g>
 <rect x="125" y="625" width="610" height="170" rx="24" fill="#EEF0F5" stroke="#CED3E0" stroke-width="2"/>
 <circle cx="665" cy="670" r="24" fill="#6B7691"/>
-<text x="620" y="682" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#414F6A">۳ — سیکھنا اور نئی ترجیحات</text>
-<text x="665" y="735" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#5D6880">بعض تجربات میں نیا راستہ یا مفید سبق سامنے آتا ہے۔</text>
-<text x="665" y="768" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="18" fill="#778198">نتیجہ وقت کے ساتھ بھی واضح ہوسکتا ہے، یا نہ ہو۔</text>
+<text x="620" y="682" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#414F6A">۳ — سیکھنا اور نئی ترجیحات</text>
+<text x="665" y="735" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#5D6880">بعض تجربات میں نیا راستہ یا مفید سبق سامنے آتا ہے۔</text>
+<text x="665" y="768" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="18" fill="#778198">نتیجہ وقت کے ساتھ بھی واضح ہوسکتا ہے، یا نہ ہو۔</text>
 </g>
 <g>
 <rect x="765" y="625" width="610" height="170" rx="24" fill="#F5F0E8" stroke="#E1D5C3" stroke-width="2"/>
 <circle cx="1305" cy="670" r="24" fill="#9A805B"/>
-<text x="1260" y="682" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#6B5436">۴ — مدد قبول کرنا</text>
-<text x="1305" y="735" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#76674F">خاندان، دوست، طبی ماہر یا کمیونٹی کا سہارا۔</text>
-<text x="1305" y="768" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="18" fill="#8A7B64">مدد مانگنا کمزوری نہیں۔</text>
+<text x="1260" y="682" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#6B5436">۴ — مدد قبول کرنا</text>
+<text x="1305" y="735" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#76674F">خاندان، دوست، طبی ماہر یا کمیونٹی کا سہارا۔</text>
+<text x="1305" y="768" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="18" fill="#8A7B64">مدد مانگنا کمزوری نہیں۔</text>
 </g>
 
 <g>
 <rect x="125" y="825" width="1250" height="175" rx="24" fill="#EAF0EC" stroke="#C6D5CA" stroke-width="2"/>
-<text x="1300" y="880" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="34" font-weight="700" fill="#355442">۵ — اللہ تعالیٰ کی رحمت سے امید</text>
-<text x="1300" y="935" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#587061">دعا، رجوع، صبر اور بہتر عمل کی طرف متوجہ رہنا۔</text>
-<text x="1300" y="972" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="18" fill="#728176">امید کا مطلب فوری ظاہری نتیجے کی ضمانت نہیں۔</text>
+<text x="1300" y="880" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="34" font-weight="700" fill="#355442">۵ — اللہ تعالیٰ کی رحمت سے امید</text>
+<text x="1300" y="935" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#587061">دعا، رجوع، صبر اور بہتر عمل کی طرف متوجہ رہنا۔</text>
+<text x="1300" y="972" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="18" fill="#728176">امید کا مطلب فوری ظاہری نتیجے کی ضمانت نہیں۔</text>
 </g>
 
 <rect x="125" y="1040" width="1250" height="390" rx="26" fill="#F8EEEA" stroke="#E3CDC3" stroke-width="2"/>
-<text x="1300" y="1105" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="38" font-weight="700" fill="#754D42">ضروری احتیاط</text>
-<text x="1300" y="1170" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#795E55">• ہر مشکل فائدہ نہیں دیتی۔</text>
-<text x="1300" y="1225" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#795E55">• کسی کو اپنی تکلیف “تحفہ” کہنے پر مجبور نہ کریں۔</text>
-<text x="1300" y="1280" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#795E55">• علاج، حفاظت، انصاف اور عملی مدد ضروری رہتے ہیں۔</text>
-<text x="1300" y="1335" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#795E55">• “مجھے ابھی کوئی فائدہ دکھائی نہیں دیتا” بھی درست جواب ہے۔</text>
-<text x="1300" y="1385" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="21" fill="#8A7168">یہ نقشہ ممکنہ انسانی ردِعمل دکھاتا ہے، ہر واقعے کی پوشیدہ وجہ نہیں۔</text>
+<text x="1300" y="1105" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="38" font-weight="700" fill="#754D42">ضروری احتیاط</text>
+<text x="1300" y="1170" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#795E55">• ہر مشکل فائدہ نہیں دیتی۔</text>
+<text x="1300" y="1225" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#795E55">• کسی کو اپنی تکلیف “تحفہ” کہنے پر مجبور نہ کریں۔</text>
+<text x="1300" y="1280" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#795E55">• علاج، حفاظت، انصاف اور عملی مدد ضروری رہتے ہیں۔</text>
+<text x="1300" y="1335" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#795E55">• “مجھے ابھی کوئی فائدہ دکھائی نہیں دیتا” بھی درست جواب ہے۔</text>
+<text x="1300" y="1385" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="21" fill="#8A7168">یہ نقشہ ممکنہ انسانی ردِعمل دکھاتا ہے، ہر واقعے کی پوشیدہ وجہ نہیں۔</text>
 
 <rect x="125" y="1475" width="1250" height="80" rx="20" fill="#344F47"/>
 <text x="750" y="1525" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">رحمت پر امید، حقیقت کا اعتراف اور درست اقدام — تینوں ساتھ ہوسکتے ہیں۔</text>

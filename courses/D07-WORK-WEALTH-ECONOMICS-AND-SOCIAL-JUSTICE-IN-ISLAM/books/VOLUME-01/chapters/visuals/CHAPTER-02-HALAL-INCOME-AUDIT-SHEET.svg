@@ -15,31 +15,31 @@
 <text class="title" x="750" y="75" text-anchor="middle" direction="rtl">حلال آمدنی کا ابتدائی جائزہ</text>
 <text class="sub" x="750" y="120" text-anchor="middle" direction="rtl">اسے فرضی یا عمومی مثال پر مکمل کریں — اصل مالی تفصیلات دینا ضروری نہیں</text>
 <rect class="card" x="70" y="165" width="1360" height="145" rx="20"/>
-<text class="h" x="1360" y="215" text-anchor="end" direction="rtl">آمدنی کا ذریعہ</text>
-<text class="body" x="1360" y="260" text-anchor="end" direction="rtl">یہ آمدنی کس کام، خدمت، تجارت یا معاہدے سے حاصل ہوتی ہے؟</text>
+<text class="h" x="1360" y="215" text-anchor="start" direction="rtl">آمدنی کا ذریعہ</text>
+<text class="body" x="1360" y="260" text-anchor="start" direction="rtl">یہ آمدنی کس کام، خدمت، تجارت یا معاہدے سے حاصل ہوتی ہے؟</text>
 <path class="line" d="M160 285 H1340"/>
 <rect class="card" x="70" y="330" width="1360" height="145" rx="20"/>
-<text class="h" x="1360" y="380" text-anchor="end" direction="rtl">اصل کام اور ذمہ داریاں</text>
-<text class="body" x="1360" y="425" text-anchor="end" direction="rtl">میں حقیقتاً کون سا کام کرتا ہوں؟ میری ذمہ داری کس چیز سے براہِ راست متعلق ہے؟</text>
+<text class="h" x="1360" y="380" text-anchor="start" direction="rtl">اصل کام اور ذمہ داریاں</text>
+<text class="body" x="1360" y="425" text-anchor="start" direction="rtl">میں حقیقتاً کون سا کام کرتا ہوں؟ میری ذمہ داری کس چیز سے براہِ راست متعلق ہے؟</text>
 <path class="line" d="M160 450 H1340"/>
 <rect class="card" x="70" y="495" width="1360" height="145" rx="20"/>
-<text class="h" x="1360" y="545" text-anchor="end" direction="rtl">معاہدہ اور ادائیگی</text>
-<text class="body" x="1360" y="590" text-anchor="end" direction="rtl">کام، وقت، اجرت، شرطیں اور ادائیگی کا طریقہ واضح ہیں؟</text>
+<text class="h" x="1360" y="545" text-anchor="start" direction="rtl">معاہدہ اور ادائیگی</text>
+<text class="body" x="1360" y="590" text-anchor="start" direction="rtl">کام، وقت، اجرت، شرطیں اور ادائیگی کا طریقہ واضح ہیں؟</text>
 <path class="line" d="M160 615 H1340"/>
 <rect class="card" x="70" y="660" width="1360" height="145" rx="20"/>
-<text class="h" x="1360" y="710" text-anchor="end" direction="rtl">دیانت اور حقوق</text>
-<text class="body" x="1360" y="755" text-anchor="end" direction="rtl">کیا کسی کی اجرت، رقم، امانت، وقت یا حق میرے ذمے باقی ہے؟</text>
+<text class="h" x="1360" y="710" text-anchor="start" direction="rtl">دیانت اور حقوق</text>
+<text class="body" x="1360" y="755" text-anchor="start" direction="rtl">کیا کسی کی اجرت، رقم، امانت، وقت یا حق میرے ذمے باقی ہے؟</text>
 <path class="line" d="M160 780 H1340"/>
 <rect class="card" x="70" y="825" width="1360" height="145" rx="20"/>
-<text class="h" x="1360" y="875" text-anchor="end" direction="rtl">ممکنہ شرعی سوال</text>
-<text class="body" x="1360" y="920" text-anchor="end" direction="rtl">کیا ربا، جوا، دھوکا، رشوت یا کوئی حقیقی غیر واضح شرط سامنے آتی ہے؟</text>
+<text class="h" x="1360" y="875" text-anchor="start" direction="rtl">ممکنہ شرعی سوال</text>
+<text class="body" x="1360" y="920" text-anchor="start" direction="rtl">کیا ربا، جوا، دھوکا، رشوت یا کوئی حقیقی غیر واضح شرط سامنے آتی ہے؟</text>
 <path class="line" d="M160 945 H1340"/>
 <rect class="card" x="70" y="990" width="1360" height="145" rx="20"/>
-<text class="h" x="1360" y="1040" text-anchor="end" direction="rtl">کس سے رجوع ضروری ہے؟</text>
-<text class="body" x="1360" y="1085" text-anchor="end" direction="rtl">کیا مکمل معاہدہ اور حقائق کسی مستند مفتی یا متعلقہ ماہر کو دکھانے چاہییں؟</text>
+<text class="h" x="1360" y="1040" text-anchor="start" direction="rtl">کس سے رجوع ضروری ہے؟</text>
+<text class="body" x="1360" y="1085" text-anchor="start" direction="rtl">کیا مکمل معاہدہ اور حقائق کسی مستند مفتی یا متعلقہ ماہر کو دکھانے چاہییں؟</text>
 <rect class="card" x="70" y="1155" width="1360" height="145" rx="20"/>
-<text class="h" x="1360" y="1205" text-anchor="end" direction="rtl">ایک اصلاحی قدم</text>
-<text class="body" x="1360" y="1250" text-anchor="end" direction="rtl">کون سا محفوظ، محدود اور قابلِ عمل قدم میں اٹھاؤں گا؟</text>
+<text class="h" x="1360" y="1205" text-anchor="start" direction="rtl">ایک اصلاحی قدم</text>
+<text class="body" x="1360" y="1250" text-anchor="start" direction="rtl">کون سا محفوظ، محدود اور قابلِ عمل قدم میں اٹھاؤں گا؟</text>
 <rect x="70" y="1330" width="1360" height="80" rx="18" fill="#fff5e8" stroke="#d4ac75" stroke-width="2"/>
 <text class="note" x="750" y="1380" text-anchor="middle" direction="rtl">یہ تعلیمی آڈٹ ہے، فتویٰ یا قانونی/مالی آڈٹ نہیں۔</text>
 </svg>

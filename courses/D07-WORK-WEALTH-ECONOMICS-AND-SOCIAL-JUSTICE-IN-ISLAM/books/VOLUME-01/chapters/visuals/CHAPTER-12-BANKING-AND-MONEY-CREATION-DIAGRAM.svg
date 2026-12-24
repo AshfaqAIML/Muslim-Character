@@ -39,15 +39,15 @@
 <text x="425" y="482" text-anchor="middle" class="body u">بینک کے حسابات میں</text>
 <text x="425" y="520" text-anchor="middle" class="small e">BANK BALANCE SHEET</text>
 <line x1="145" y1="542" x2="705" y2="542" stroke="#d4e0e5" stroke-width="2"/>
-<text x="690" y="584" text-anchor="end" class="body u">اثاثہ: قرض کی وصولی کا حق +10 لاکھ</text>
-<text x="690" y="623" text-anchor="end" class="small u">بینک کو مستقبل میں رقم واپس ملنی ہے</text>
+<text x="690" y="584" text-anchor="start" class="body u">اثاثہ: قرض کی وصولی کا حق +10 لاکھ</text>
+<text x="690" y="623" text-anchor="start" class="small u">بینک کو مستقبل میں رقم واپس ملنی ہے</text>
 
 <rect x="850" y="435" width="650" height="225" rx="22" fill="#fff" stroke="#b9a77e" stroke-width="3"/>
 <text x="1175" y="482" text-anchor="middle" class="body u">بینک کے حسابات میں</text>
 <text x="1175" y="520" text-anchor="middle" class="small e">BANK BALANCE SHEET</text>
 <line x1="895" y1="542" x2="1455" y2="542" stroke="#e3ddce" stroke-width="2"/>
-<text x="1440" y="584" text-anchor="end" class="body u">واجبات: صارف کا ڈپازٹ +10 لاکھ</text>
-<text x="1440" y="623" text-anchor="end" class="small u">بینک معاہدے کے مطابق رقم واپس کرے گا</text>
+<text x="1440" y="584" text-anchor="start" class="body u">واجبات: صارف کا ڈپازٹ +10 لاکھ</text>
+<text x="1440" y="623" text-anchor="start" class="small u">بینک معاہدے کے مطابق رقم واپس کرے گا</text>
 
 <rect x="100" y="710" width="1400" height="140" rx="22" fill="#183e5b"/>
 <text x="800" y="758" text-anchor="middle" class="head u">قرض لامحدود نہیں ہوتا</text>

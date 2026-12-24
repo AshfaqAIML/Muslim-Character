@@ -12,23 +12,23 @@
     .n{font:700 22px sans-serif;fill:#fff}.en{font:18px sans-serif;fill:#60746d}
   </style></defs>
   <rect class="bg" width="1440" height="1200"/>
-  <text class="head" x="1360" y="76" text-anchor="end" direction="rtl">اسلام کا ایک صفحے کا حوالہ نامہ</text>
-  <text class="sub" x="1360" y="116" text-anchor="end" direction="rtl">بنیادی عقائد، ارکان، شریعت اور تقابلی مطالعے کے لیے ابتدائی خاکہ</text>
-  <rect class="soft" x="70" y="145" width="1300" height="72" rx="16"/><text class="label" x="1320" y="190" text-anchor="end" direction="rtl">تین تعلیمی ستون</text>
-  <g><rect class="card" x="70" y="240" width="410" height="145" rx="18"/><text class="label" x="275" y="285" text-anchor="middle" direction="rtl">توحید</text><text class="en" x="275" y="315" text-anchor="middle">Tawheed</text><text class="body" x="440" y="350" text-anchor="end" direction="rtl">اللہ تعالیٰ کی وحدانیت اور اسی کے لیے عبادت۔</text>
-  <rect class="card" x="515" y="240" width="410" height="145" rx="18"/><text class="label" x="720" y="285" text-anchor="middle" direction="rtl">رسالت</text><text class="en" x="720" y="315" text-anchor="middle">Risalah</text><text class="body" x="885" y="350" text-anchor="end" direction="rtl">انبیاء و رسل کے ذریعے الٰہی ہدایت۔</text>
-  <rect class="card" x="960" y="240" width="410" height="145" rx="18"/><text class="label" x="1165" y="285" text-anchor="middle" direction="rtl">آخرت</text><text class="en" x="1165" y="315" text-anchor="middle">Akhirah</text><text class="body" x="1335" y="350" text-anchor="end" direction="rtl">موت کے بعد جواب دہی اور آخری انجام۔</text></g>
-  <rect class="soft" x="70" y="415" width="1300" height="65" rx="16"/><text class="label" x="1320" y="458" text-anchor="end" direction="rtl">معروف سنی تعلیمی خلاصہ: ایمان کے چھ اجزاء</text>
+  <text class="head" x="1360" y="76" text-anchor="start" direction="rtl">اسلام کا ایک صفحے کا حوالہ نامہ</text>
+  <text class="sub" x="1360" y="116" text-anchor="start" direction="rtl">بنیادی عقائد، ارکان، شریعت اور تقابلی مطالعے کے لیے ابتدائی خاکہ</text>
+  <rect class="soft" x="70" y="145" width="1300" height="72" rx="16"/><text class="label" x="1320" y="190" text-anchor="start" direction="rtl">تین تعلیمی ستون</text>
+  <g><rect class="card" x="70" y="240" width="410" height="145" rx="18"/><text class="label" x="275" y="285" text-anchor="middle" direction="rtl">توحید</text><text class="en" x="275" y="315" text-anchor="middle">Tawheed</text><text class="body" x="440" y="350" text-anchor="start" direction="rtl">اللہ تعالیٰ کی وحدانیت اور اسی کے لیے عبادت۔</text>
+  <rect class="card" x="515" y="240" width="410" height="145" rx="18"/><text class="label" x="720" y="285" text-anchor="middle" direction="rtl">رسالت</text><text class="en" x="720" y="315" text-anchor="middle">Risalah</text><text class="body" x="885" y="350" text-anchor="start" direction="rtl">انبیاء و رسل کے ذریعے الٰہی ہدایت۔</text>
+  <rect class="card" x="960" y="240" width="410" height="145" rx="18"/><text class="label" x="1165" y="285" text-anchor="middle" direction="rtl">آخرت</text><text class="en" x="1165" y="315" text-anchor="middle">Akhirah</text><text class="body" x="1335" y="350" text-anchor="start" direction="rtl">موت کے بعد جواب دہی اور آخری انجام۔</text></g>
+  <rect class="soft" x="70" y="415" width="1300" height="65" rx="16"/><text class="label" x="1320" y="458" text-anchor="start" direction="rtl">معروف سنی تعلیمی خلاصہ: ایمان کے چھ اجزاء</text>
   <g>
-    <rect class="pill" x="70" y="505" width="405" height="76" rx="14"/><circle class="dark" cx="105" cy="543" r="22"/><text class="n" x="105" y="551" text-anchor="middle">1</text><text class="body" x="445" y="552" text-anchor="end" direction="rtl">اللہ تعالیٰ پر ایمان</text>
-    <rect class="pill" x="517" y="505" width="405" height="76" rx="14"/><circle class="dark" cx="552" cy="543" r="22"/><text class="n" x="552" y="551" text-anchor="middle">2</text><text class="body" x="892" y="552" text-anchor="end" direction="rtl">فرشتوں پر ایمان</text>
-    <rect class="pill" x="965" y="505" width="405" height="76" rx="14"/><circle class="dark" cx="1000" cy="543" r="22"/><text class="n" x="1000" y="551" text-anchor="middle">3</text><text class="body" x="1340" y="552" text-anchor="end" direction="rtl">آسمانی کتابوں پر ایمان</text>
-    <rect class="pill" x="70" y="595" width="405" height="76" rx="14"/><circle class="dark" cx="105" cy="633" r="22"/><text class="n" x="105" y="641" text-anchor="middle">4</text><text class="body" x="445" y="642" text-anchor="end" direction="rtl">رسولوں پر ایمان</text>
-    <rect class="pill" x="517" y="595" width="405" height="76" rx="14"/><circle class="dark" cx="552" cy="633" r="22"/><text class="n" x="552" y="641" text-anchor="middle">5</text><text class="body" x="892" y="642" text-anchor="end" direction="rtl">آخرت پر ایمان</text>
-    <rect class="pill" x="965" y="595" width="405" height="76" rx="14"/><circle class="dark" cx="1000" cy="633" r="22"/><text class="n" x="1000" y="641" text-anchor="middle">6</text><text class="body" x="1340" y="642" text-anchor="end" direction="rtl">تقدیر پر ایمان</text>
+    <rect class="pill" x="70" y="505" width="405" height="76" rx="14"/><circle class="dark" cx="105" cy="543" r="22"/><text class="n" x="105" y="551" text-anchor="middle">1</text><text class="body" x="445" y="552" text-anchor="start" direction="rtl">اللہ تعالیٰ پر ایمان</text>
+    <rect class="pill" x="517" y="505" width="405" height="76" rx="14"/><circle class="dark" cx="552" cy="543" r="22"/><text class="n" x="552" y="551" text-anchor="middle">2</text><text class="body" x="892" y="552" text-anchor="start" direction="rtl">فرشتوں پر ایمان</text>
+    <rect class="pill" x="965" y="505" width="405" height="76" rx="14"/><circle class="dark" cx="1000" cy="543" r="22"/><text class="n" x="1000" y="551" text-anchor="middle">3</text><text class="body" x="1340" y="552" text-anchor="start" direction="rtl">آسمانی کتابوں پر ایمان</text>
+    <rect class="pill" x="70" y="595" width="405" height="76" rx="14"/><circle class="dark" cx="105" cy="633" r="22"/><text class="n" x="105" y="641" text-anchor="middle">4</text><text class="body" x="445" y="642" text-anchor="start" direction="rtl">رسولوں پر ایمان</text>
+    <rect class="pill" x="517" y="595" width="405" height="76" rx="14"/><circle class="dark" cx="552" cy="633" r="22"/><text class="n" x="552" y="641" text-anchor="middle">5</text><text class="body" x="892" y="642" text-anchor="start" direction="rtl">آخرت پر ایمان</text>
+    <rect class="pill" x="965" y="595" width="405" height="76" rx="14"/><circle class="dark" cx="1000" cy="633" r="22"/><text class="n" x="1000" y="641" text-anchor="middle">6</text><text class="body" x="1340" y="642" text-anchor="start" direction="rtl">تقدیر پر ایمان</text>
   </g>
-  <text class="small" x="1360" y="703" text-anchor="end" direction="rtl">تین تعلیمی ستون مکمل فہرست نہیں؛ چھ اجزاء عام سنی تعلیمی خلاصہ ہیں۔</text>
-  <rect class="soft" x="70" y="730" width="1300" height="65" rx="16"/><text class="label" x="1320" y="773" text-anchor="end" direction="rtl">اسلام کے پانچ ارکان</text>
+  <text class="small" x="1360" y="703" text-anchor="start" direction="rtl">تین تعلیمی ستون مکمل فہرست نہیں؛ چھ اجزاء عام سنی تعلیمی خلاصہ ہیں۔</text>
+  <rect class="soft" x="70" y="730" width="1300" height="65" rx="16"/><text class="label" x="1320" y="773" text-anchor="start" direction="rtl">اسلام کے پانچ ارکان</text>
   <g>
     <rect class="card" x="70" y="815" width="245" height="95" rx="14"/><text class="body" x="192" y="855" text-anchor="middle" direction="rtl">شہادت</text><text class="en" x="192" y="885" text-anchor="middle">Shahada</text>
     <rect class="card" x="335" y="815" width="245" height="95" rx="14"/><text class="body" x="457" y="855" text-anchor="middle" direction="rtl">نماز</text><text class="en" x="457" y="885" text-anchor="middle">Salah</text>
@@ -36,8 +36,8 @@
     <rect class="card" x="865" y="815" width="245" height="95" rx="14"/><text class="body" x="987" y="855" text-anchor="middle" direction="rtl">رمضان کے روزے</text><text class="en" x="987" y="885" text-anchor="middle">Sawm</text>
     <rect class="card" x="1130" y="815" width="240" height="95" rx="14"/><text class="body" x="1250" y="855" text-anchor="middle" direction="rtl">حج</text><text class="en" x="1250" y="885" text-anchor="middle">Hajj</text>
   </g>
-  <rect class="soft" x="70" y="935" width="1300" height="60" rx="16"/><text class="label" x="1320" y="976" text-anchor="end" direction="rtl">شریعت، فقہ اور اصولِ فقہ</text>
-  <text class="body" x="1320" y="1035" text-anchor="end" direction="rtl">شریعت: الٰہی ہدایت کا وسیع راستہ • فقہ: عملی احکام کا انسانی علمی فہم • اصولِ فقہ: استدلال کے علمی قواعد</text>
+  <rect class="soft" x="70" y="935" width="1300" height="60" rx="16"/><text class="label" x="1320" y="976" text-anchor="start" direction="rtl">شریعت، فقہ اور اصولِ فقہ</text>
+  <text class="body" x="1320" y="1035" text-anchor="start" direction="rtl">شریعت: الٰہی ہدایت کا وسیع راستہ • فقہ: عملی احکام کا انسانی علمی فہم • اصولِ فقہ: استدلال کے علمی قواعد</text>
   <text class="small" x="720" y="1082" text-anchor="middle" direction="rtl">تقابلی محور: خدا • وحی و اختیار • انسانی حالت • نجات / آخری انجام • جماعت</text>
   <text class="small" x="720" y="1132" text-anchor="middle" direction="rtl">یہ تعلیمی خلاصہ ہے، مکمل علمِ عقائد یا فقہی رہنما نہیں۔ تفصیلات کے لیے منتخب معتبر مآخذ اور اہلِ علم سے رجوع کریں۔</text>
 </svg>

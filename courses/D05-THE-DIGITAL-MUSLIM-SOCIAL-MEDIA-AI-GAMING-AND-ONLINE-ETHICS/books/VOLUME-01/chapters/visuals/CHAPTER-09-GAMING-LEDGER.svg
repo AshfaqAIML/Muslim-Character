@@ -13,18 +13,18 @@
 
   <rect class="good" x="60" y="130" width="510" height="330" rx="20"/>
   <text class="sub urdu" x="315" y="177" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ممکنہ فوائد</text>
-  <text class="body urdu" x="520" y="225" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مہارت اور مسئلہ حل کرنا</text>
-  <text class="body urdu" x="520" y="275" text-anchor="end" direction="rtl" unicode-bidi="plaintext">حکمتِ عملی اور منصوبہ بندی</text>
-  <text class="body urdu" x="520" y="325" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ٹیم ورک اور سماجی تعاون</text>
-  <text class="body urdu" x="520" y="375" text-anchor="end" direction="rtl" unicode-bidi="plaintext">تخلیق اور خوشی</text>
+  <text class="body urdu" x="520" y="225" text-anchor="start" direction="rtl" unicode-bidi="plaintext">مہارت اور مسئلہ حل کرنا</text>
+  <text class="body urdu" x="520" y="275" text-anchor="start" direction="rtl" unicode-bidi="plaintext">حکمتِ عملی اور منصوبہ بندی</text>
+  <text class="body urdu" x="520" y="325" text-anchor="start" direction="rtl" unicode-bidi="plaintext">ٹیم ورک اور سماجی تعاون</text>
+  <text class="body urdu" x="520" y="375" text-anchor="start" direction="rtl" unicode-bidi="plaintext">تخلیق اور خوشی</text>
   <text class="small urdu" x="315" y="425" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">فائدہ گیم اور استعمال کے طریقے پر منحصر ہے</text>
 
   <rect class="risk" x="630" y="130" width="510" height="330" rx="20"/>
   <text class="sub urdu" x="885" y="177" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ممکنہ خطرات</text>
-  <text class="body urdu" x="1090" y="225" text-anchor="end" direction="rtl" unicode-bidi="plaintext">وقت اور نیند متاثر ہونا</text>
-  <text class="body urdu" x="1090" y="275" text-anchor="end" direction="rtl" unicode-bidi="plaintext">غصہ اور بدزبانی</text>
-  <text class="body urdu" x="1090" y="325" text-anchor="end" direction="rtl" unicode-bidi="plaintext">نامناسب مواد یا غیر محفوظ چیٹ</text>
-  <text class="body urdu" x="1090" y="375" text-anchor="end" direction="rtl" unicode-bidi="plaintext">خرچ، random rewards اور betting</text>
+  <text class="body urdu" x="1090" y="225" text-anchor="start" direction="rtl" unicode-bidi="plaintext">وقت اور نیند متاثر ہونا</text>
+  <text class="body urdu" x="1090" y="275" text-anchor="start" direction="rtl" unicode-bidi="plaintext">غصہ اور بدزبانی</text>
+  <text class="body urdu" x="1090" y="325" text-anchor="start" direction="rtl" unicode-bidi="plaintext">نامناسب مواد یا غیر محفوظ چیٹ</text>
+  <text class="body urdu" x="1090" y="375" text-anchor="start" direction="rtl" unicode-bidi="plaintext">خرچ، random rewards اور betting</text>
   <text class="small urdu" x="885" y="425" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">خطرے کو پہچان کر حد اور مدد طے کریں</text>
 
   <line class="rule" x1="600" y1="145" x2="600" y2="440"/>
@@ -32,10 +32,10 @@
   <rect class="panel" x="60" y="500" width="1080" height="250" rx="20"/>
   <text class="sub urdu" x="600" y="545" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">کھیل منتخب کرنے سے پہلے چار سوال</text>
   <g class="urdu" direction="rtl" unicode-bidi="plaintext">
-    <text class="body" x="1080" y="600" text-anchor="end">1۔ عمر کی درجہ بندی اور مواد کی وضاحت کیا بتاتی ہے؟</text>
-    <text class="body" x="1080" y="650" text-anchor="end">2۔ آن لائن چیٹ، مقام اور خریداری کے فیچر کون سے ہیں؟</text>
-    <text class="body" x="1080" y="700" text-anchor="end">3۔ وقت اور خرچ کی حد پہلے سے کیسے مقرر ہوگی؟</text>
-    <text class="body" x="1080" y="735" text-anchor="end">4۔ کیا متبادل تفریح بھی میرے معمول میں شامل ہے؟</text>
+    <text class="body" x="1080" y="600" text-anchor="start">1۔ عمر کی درجہ بندی اور مواد کی وضاحت کیا بتاتی ہے؟</text>
+    <text class="body" x="1080" y="650" text-anchor="start">2۔ آن لائن چیٹ، مقام اور خریداری کے فیچر کون سے ہیں؟</text>
+    <text class="body" x="1080" y="700" text-anchor="start">3۔ وقت اور خرچ کی حد پہلے سے کیسے مقرر ہوگی؟</text>
+    <text class="body" x="1080" y="735" text-anchor="start">4۔ کیا متبادل تفریح بھی میرے معمول میں شامل ہے؟</text>
   </g>
   <text class="small urdu" x="600" y="785" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">یہ چارٹ فیصلہ سازی کا آلہ ہے، کسی گیم کے شرعی حکم کا فتویٰ نہیں۔</text>
 </svg>

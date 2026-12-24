@@ -16,8 +16,8 @@
     .line{stroke:#9b8da6;stroke-width:3;fill:none;stroke-linecap:round}
   </style></defs>
   <rect class="bg" width="1440" height="1200"/>
-  <text class="head" x="1360" y="72" text-anchor="end" direction="rtl">ہندو روایتوں کا تصوری نقشہ</text>
-  <text class="sub" x="1360" y="114" text-anchor="end" direction="rtl">متون، عبادتی خاندان، فلسفہ، یوگ اور سماجی تاریخ — ایک تعارفی خاکہ</text>
+  <text class="head" x="1360" y="72" text-anchor="start" direction="rtl">ہندو روایتوں کا تصوری نقشہ</text>
+  <text class="sub" x="1360" y="114" text-anchor="start" direction="rtl">متون، عبادتی خاندان، فلسفہ، یوگ اور سماجی تاریخ — ایک تعارفی خاکہ</text>
 
   <rect class="root" x="390" y="150" width="660" height="112" rx="22"/>
   <text class="label" x="720" y="197" text-anchor="middle" direction="rtl">ہندو روایتیں</text>
@@ -27,76 +27,76 @@
 
   <g>
     <rect class="node" x="35" y="336" width="270" height="242" rx="18"/>
-    <text class="label" x="285" y="382" text-anchor="end" direction="rtl">متنی مآخذ</text>
+    <text class="label" x="285" y="382" text-anchor="start" direction="rtl">متنی مآخذ</text>
     <text class="en" x="285" y="409" text-anchor="end">Texts and Sources</text>
-    <text class="body" x="285" y="455" text-anchor="end" direction="rtl">شروتی: چار وید، اُپنشد</text>
-    <text class="body" x="285" y="494" text-anchor="end" direction="rtl">سمرتی: رامائن، مہابھارت</text>
-    <text class="body" x="285" y="533" text-anchor="end" direction="rtl">گیتا، پُران، آگم، علاقائی ادب</text>
+    <text class="body" x="285" y="455" text-anchor="start" direction="rtl">شروتی: چار وید، اُپنشد</text>
+    <text class="body" x="285" y="494" text-anchor="start" direction="rtl">سمرتی: رامائن، مہابھارت</text>
+    <text class="body" x="285" y="533" text-anchor="start" direction="rtl">گیتا، پُران، آگم، علاقائی ادب</text>
   </g>
   <g>
     <rect class="node" x="345" y="336" width="270" height="242" rx="18"/>
-    <text class="label" x="595" y="382" text-anchor="end" direction="rtl">عبادتی خاندان</text>
+    <text class="label" x="595" y="382" text-anchor="start" direction="rtl">عبادتی خاندان</text>
     <text class="en" x="595" y="409" text-anchor="end">Devotional Streams</text>
-    <text class="body" x="595" y="455" text-anchor="end" direction="rtl">ویشنو: وشنو، رام، کرشن</text>
-    <text class="body" x="595" y="494" text-anchor="end" direction="rtl">شَیو: شیو اور شَیو روایتیں</text>
-    <text class="body" x="595" y="533" text-anchor="end" direction="rtl">شاکت: دیوی/شکتی؛ دیگر مکاتب</text>
+    <text class="body" x="595" y="455" text-anchor="start" direction="rtl">ویشنو: وشنو، رام، کرشن</text>
+    <text class="body" x="595" y="494" text-anchor="start" direction="rtl">شَیو: شیو اور شَیو روایتیں</text>
+    <text class="body" x="595" y="533" text-anchor="start" direction="rtl">شاکت: دیوی/شکتی؛ دیگر مکاتب</text>
   </g>
   <g>
     <rect class="node" x="655" y="336" width="270" height="242" rx="18"/>
-    <text class="label" x="905" y="382" text-anchor="end" direction="rtl">چھ درشن</text>
+    <text class="label" x="905" y="382" text-anchor="start" direction="rtl">چھ درشن</text>
     <text class="en" x="905" y="409" text-anchor="end">Classical Schools</text>
-    <text class="body" x="905" y="455" text-anchor="end" direction="rtl">نیائے • ویشیشیک</text>
-    <text class="body" x="905" y="494" text-anchor="end" direction="rtl">سانکھیا • یوگ • میمانسا</text>
-    <text class="body" x="905" y="533" text-anchor="end" direction="rtl">ویدانت: ادوَیت، وِشِشٹ ادوَیت، دوَیت</text>
+    <text class="body" x="905" y="455" text-anchor="start" direction="rtl">نیائے • ویشیشیک</text>
+    <text class="body" x="905" y="494" text-anchor="start" direction="rtl">سانکھیا • یوگ • میمانسا</text>
+    <text class="body" x="905" y="533" text-anchor="start" direction="rtl">ویدانت: ادوَیت، وِشِشٹ ادوَیت، دوَیت</text>
   </g>
   <g>
     <rect class="node" x="965" y="336" width="270" height="242" rx="18"/>
-    <text class="label" x="1215" y="382" text-anchor="end" direction="rtl">یوگ کے راستے</text>
+    <text class="label" x="1215" y="382" text-anchor="start" direction="rtl">یوگ کے راستے</text>
     <text class="en" x="1215" y="409" text-anchor="end">Paths of Yoga</text>
-    <text class="body" x="1215" y="455" text-anchor="end" direction="rtl">کرم: ذمہ دار عمل</text>
-    <text class="body" x="1215" y="494" text-anchor="end" direction="rtl">بھکتی: عقیدت و محبت</text>
-    <text class="body" x="1215" y="533" text-anchor="end" direction="rtl">گیان: علم؛ دھیان: مراقبہ</text>
+    <text class="body" x="1215" y="455" text-anchor="start" direction="rtl">کرم: ذمہ دار عمل</text>
+    <text class="body" x="1215" y="494" text-anchor="start" direction="rtl">بھکتی: عقیدت و محبت</text>
+    <text class="body" x="1215" y="533" text-anchor="start" direction="rtl">گیان: علم؛ دھیان: مراقبہ</text>
   </g>
   <g>
     <rect class="soft" x="1275" y="336" width="130" height="242" rx="18"/>
-    <text class="label" x="1390" y="382" text-anchor="end" direction="rtl">عمل</text>
+    <text class="label" x="1390" y="382" text-anchor="start" direction="rtl">عمل</text>
     <text class="en" x="1390" y="409" text-anchor="end">Practice</text>
-    <text class="small" x="1390" y="455" text-anchor="end" direction="rtl">پوجا</text>
-    <text class="small" x="1390" y="490" text-anchor="end" direction="rtl">مندر</text>
-    <text class="small" x="1390" y="525" text-anchor="end" direction="rtl">تہوار</text>
+    <text class="small" x="1390" y="455" text-anchor="start" direction="rtl">پوجا</text>
+    <text class="small" x="1390" y="490" text-anchor="start" direction="rtl">مندر</text>
+    <text class="small" x="1390" y="525" text-anchor="start" direction="rtl">تہوار</text>
   </g>
 
   <path class="line" d="M720 578 V625"/>
   <rect class="green" x="70" y="625" width="1300" height="210" rx="20"/>
-  <text class="label" x="1325" y="672" text-anchor="end" direction="rtl">بار بار آنے والے تصورات — مگر تعبیرات میں فرق</text>
+  <text class="label" x="1325" y="672" text-anchor="start" direction="rtl">بار بار آنے والے تصورات — مگر تعبیرات میں فرق</text>
   <g>
     <rect class="node" x="1030" y="705" width="290" height="96" rx="14"/>
-    <text class="label" x="1290" y="745" text-anchor="end" direction="rtl">دھرم</text>
-    <text class="small" x="1290" y="779" text-anchor="end" direction="rtl">ذمہ داری، نظم، درست عمل</text>
+    <text class="label" x="1290" y="745" text-anchor="start" direction="rtl">دھرم</text>
+    <text class="small" x="1290" y="779" text-anchor="start" direction="rtl">ذمہ داری، نظم، درست عمل</text>
   </g>
   <g>
     <rect class="node" x="715" y="705" width="290" height="96" rx="14"/>
-    <text class="label" x="975" y="745" text-anchor="end" direction="rtl">کرم</text>
-    <text class="small" x="975" y="779" text-anchor="end" direction="rtl">عمل اور نتائج</text>
+    <text class="label" x="975" y="745" text-anchor="start" direction="rtl">کرم</text>
+    <text class="small" x="975" y="779" text-anchor="start" direction="rtl">عمل اور نتائج</text>
   </g>
   <g>
     <rect class="node" x="400" y="705" width="290" height="96" rx="14"/>
-    <text class="label" x="660" y="745" text-anchor="end" direction="rtl">سنسار</text>
-    <text class="small" x="660" y="779" text-anchor="end" direction="rtl">جنم و موت کا چکر</text>
+    <text class="label" x="660" y="745" text-anchor="start" direction="rtl">سنسار</text>
+    <text class="small" x="660" y="779" text-anchor="start" direction="rtl">جنم و موت کا چکر</text>
   </g>
   <g>
     <rect class="node" x="85" y="705" width="290" height="96" rx="14"/>
-    <text class="label" x="345" y="745" text-anchor="end" direction="rtl">موکش</text>
-    <text class="small" x="345" y="779" text-anchor="end" direction="rtl">نجات یا آزادی</text>
+    <text class="label" x="345" y="745" text-anchor="start" direction="rtl">موکش</text>
+    <text class="small" x="345" y="779" text-anchor="start" direction="rtl">نجات یا آزادی</text>
   </g>
 
   <path class="line" d="M720 835 V875"/>
   <rect class="soft" x="70" y="875" width="1300" height="170" rx="20"/>
-  <text class="label" x="1325" y="922" text-anchor="end" direction="rtl">سماجی تاریخ اور اصلاح</text>
-  <text class="body" x="1325" y="967" text-anchor="end" direction="rtl">ورن اور جاتی کے فرق • امتیاز اور اچھوت پن کی تاریخ • بھکتی اور سماجی اصلاحی آوازیں</text>
-  <text class="body" x="1325" y="1009" text-anchor="end" direction="rtl">پھولے اور ساوتری بائی • نارائن گرو • امبیڈکر • آئینِ ہند کا آرٹیکل 17</text>
+  <text class="label" x="1325" y="922" text-anchor="start" direction="rtl">سماجی تاریخ اور اصلاح</text>
+  <text class="body" x="1325" y="967" text-anchor="start" direction="rtl">ورن اور جاتی کے فرق • امتیاز اور اچھوت پن کی تاریخ • بھکتی اور سماجی اصلاحی آوازیں</text>
+  <text class="body" x="1325" y="1009" text-anchor="start" direction="rtl">پھولے اور ساوتری بائی • نارائن گرو • امبیڈکر • آئینِ ہند کا آرٹیکل 17</text>
 
   <rect class="root" x="70" y="1070" width="1300" height="88" rx="18"/>
-  <text class="label" x="1325" y="1110" text-anchor="end" direction="rtl">مطالعے کی احتیاط</text>
-  <text class="small" x="1325" y="1142" text-anchor="end" direction="rtl">یہ تصوراتی نقشہ ہے، مکمل فہرست نہیں؛ ہر دعوے کو مخصوص روایت اور ماخذ سے جوڑیں۔</text>
+  <text class="label" x="1325" y="1110" text-anchor="start" direction="rtl">مطالعے کی احتیاط</text>
+  <text class="small" x="1325" y="1142" text-anchor="start" direction="rtl">یہ تصوراتی نقشہ ہے، مکمل فہرست نہیں؛ ہر دعوے کو مخصوص روایت اور ماخذ سے جوڑیں۔</text>
 </svg>

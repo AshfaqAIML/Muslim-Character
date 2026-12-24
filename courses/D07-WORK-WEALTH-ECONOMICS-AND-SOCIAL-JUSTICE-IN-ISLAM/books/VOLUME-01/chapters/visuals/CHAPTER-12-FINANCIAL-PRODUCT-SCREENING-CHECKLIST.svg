@@ -23,49 +23,49 @@
 <text x="800" y="169" text-anchor="middle" class="sub u">نام نہیں، معاہدہ، ملکیت، نفع اور خطرہ جانچیں</text>
 
 <rect x="70" y="215" width="1460" height="90" rx="18" fill="#fff" stroke="#b7c7c1" stroke-width="2"/>
-<text x="1480" y="255" text-anchor="end" class="label u">مصنوع / ادارہ:</text>
+<text x="1480" y="255" text-anchor="start" class="label u">مصنوع / ادارہ:</text>
 <line x1="180" y1="282" x2="1450" y2="282" class="line"/>
 
 <g>
   <rect x="70" y="335" width="710" height="170" rx="18" fill="#fff" stroke="#9bb9c0" stroke-width="2"/>
   <circle cx="120" cy="380" r="19" fill="#285d6e"/><text x="120" y="387" text-anchor="middle" class="num">1</text>
-  <text x="730" y="387" text-anchor="end" class="title u">معاہدہ کیا ہے؟</text>
-  <text x="730" y="422" text-anchor="end" class="desc u">قرض • ڈپازٹ • بیع • اجارہ • شراکت • فنڈ یونٹ</text>
+  <text x="730" y="387" text-anchor="start" class="title u">معاہدہ کیا ہے؟</text>
+  <text x="730" y="422" text-anchor="start" class="desc u">قرض • ڈپازٹ • بیع • اجارہ • شراکت • فنڈ یونٹ</text>
   <line x1="100" y1="460" x2="730" y2="460" class="line"/>
   <line x1="100" y1="484" x2="730" y2="484" class="line"/>
 
   <rect x="820" y="335" width="710" height="170" rx="18" fill="#fff" stroke="#b8b08e" stroke-width="2"/>
   <circle cx="870" cy="380" r="19" fill="#7a6334"/><text x="870" y="387" text-anchor="middle" class="num">2</text>
-  <text x="1480" y="387" text-anchor="end" class="title u">نفع کہاں سے آتا ہے؟</text>
-  <text x="1480" y="422" text-anchor="end" class="desc u">سود • فروخت کا منافع • کرایہ • شراکت کا منافع</text>
+  <text x="1480" y="387" text-anchor="start" class="title u">نفع کہاں سے آتا ہے؟</text>
+  <text x="1480" y="422" text-anchor="start" class="desc u">سود • فروخت کا منافع • کرایہ • شراکت کا منافع</text>
   <line x1="850" y1="460" x2="1480" y2="460" class="line"/>
   <line x1="850" y1="484" x2="1480" y2="484" class="line"/>
 
   <rect x="70" y="525" width="710" height="170" rx="18" fill="#fff" stroke="#9bb9c0" stroke-width="2"/>
   <circle cx="120" cy="570" r="19" fill="#285d6e"/><text x="120" y="577" text-anchor="middle" class="num">3</text>
-  <text x="730" y="577" text-anchor="end" class="title u">اثاثے کا مالک کون ہے؟</text>
-  <text x="730" y="612" text-anchor="end" class="desc u">خریداری • قبضہ • ملکیت • قانونی دستاویز</text>
+  <text x="730" y="577" text-anchor="start" class="title u">اثاثے کا مالک کون ہے؟</text>
+  <text x="730" y="612" text-anchor="start" class="desc u">خریداری • قبضہ • ملکیت • قانونی دستاویز</text>
   <line x1="100" y1="650" x2="730" y2="650" class="line"/>
   <line x1="100" y1="674" x2="730" y2="674" class="line"/>
 
   <rect x="820" y="525" width="710" height="170" rx="18" fill="#fff" stroke="#b8b08e" stroke-width="2"/>
   <circle cx="870" cy="570" r="19" fill="#7a6334"/><text x="870" y="577" text-anchor="middle" class="num">4</text>
-  <text x="1480" y="577" text-anchor="end" class="title u">نقصان کس پر ہے؟</text>
-  <text x="1480" y="612" text-anchor="end" class="desc u">ملکیتی خطرہ • مرمت • نادہندگی • سرمایہ کا نقصان</text>
+  <text x="1480" y="577" text-anchor="start" class="title u">نقصان کس پر ہے؟</text>
+  <text x="1480" y="612" text-anchor="start" class="desc u">ملکیتی خطرہ • مرمت • نادہندگی • سرمایہ کا نقصان</text>
   <line x1="850" y1="650" x2="1480" y2="650" class="line"/>
   <line x1="850" y1="674" x2="1480" y2="674" class="line"/>
 
   <rect x="70" y="715" width="710" height="170" rx="18" fill="#fff" stroke="#9bb9c0" stroke-width="2"/>
   <circle cx="120" cy="760" r="19" fill="#285d6e"/><text x="120" y="767" text-anchor="middle" class="num">5</text>
-  <text x="730" y="767" text-anchor="end" class="title u">شرعی نگرانی اور آڈٹ</text>
-  <text x="730" y="802" text-anchor="end" class="desc u">شرعی بورڈ • شفاف رپورٹ • مسلسل جائزہ</text>
+  <text x="730" y="767" text-anchor="start" class="title u">شرعی نگرانی اور آڈٹ</text>
+  <text x="730" y="802" text-anchor="start" class="desc u">شرعی بورڈ • شفاف رپورٹ • مسلسل جائزہ</text>
   <line x1="100" y1="840" x2="730" y2="840" class="line"/>
   <line x1="100" y1="864" x2="730" y2="864" class="line"/>
 
   <rect x="820" y="715" width="710" height="170" rx="18" fill="#fff" stroke="#b8b08e" stroke-width="2"/>
   <circle cx="870" cy="760" r="19" fill="#7a6334"/><text x="870" y="767" text-anchor="middle" class="num">6</text>
-  <text x="1480" y="767" text-anchor="end" class="title u">قانونی تحفظ اور لاگت</text>
-  <text x="1480" y="802" text-anchor="end" class="desc u">ریگولیٹر • فیس • ٹیکس • لیکویڈیٹی • شکایت</text>
+  <text x="1480" y="767" text-anchor="start" class="title u">قانونی تحفظ اور لاگت</text>
+  <text x="1480" y="802" text-anchor="start" class="desc u">ریگولیٹر • فیس • ٹیکس • لیکویڈیٹی • شکایت</text>
   <line x1="850" y1="840" x2="1480" y2="840" class="line"/>
   <line x1="850" y1="864" x2="1480" y2="864" class="line"/>
 </g>

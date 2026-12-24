@@ -8,33 +8,33 @@
 .urdu{font:700 34px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#182e3b}.body{font:24px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#344e5a}.small{font:20px 'Noto Naskh Arabic','Noto Sans Arabic',sans-serif;fill:#536874}.en{font:700 21px sans-serif;fill:#174f60}.num{font:700 28px sans-serif;fill:#fff}
 </style></defs>
 <rect class="bg" width="1200" height="1450"/><rect class="accent" width="1200" height="220"/>
-<text x="1100" y="83" text-anchor="end" class="h" direction="rtl">خبر کی تصدیق کے چار قدم</text>
-<text x="1100" y="140" text-anchor="end" class="sub" direction="rtl">SIFT — پہلے رکیں، پھر شواہد تلاش کریں</text>
+<text x="1100" y="83" text-anchor="start" class="h" direction="rtl">خبر کی تصدیق کے چار قدم</text>
+<text x="1100" y="140" text-anchor="start" class="sub" direction="rtl">SIFT — پہلے رکیں، پھر شواہد تلاش کریں</text>
 <text x="95" y="185" class="en">D05 · CHAPTER 13 · SIFT METHOD CARD</text>
 <g transform="translate(65 265)">
 <rect class="panel" width="1070" height="230" rx="24"/>
 <circle cx="100" cy="110" r="55" class="accent"/><text x="100" y="121" class="num" text-anchor="middle">S</text>
-<text x="980" y="78" class="urdu" text-anchor="end" direction="rtl">Stop — رکیں</text>
-<text x="980" y="130" class="body" text-anchor="end" direction="rtl">غصے، خوف یا جلد بازی میں آگے نہ بھیجیں۔</text>
-<text x="980" y="175" class="small" text-anchor="end" direction="rtl">اصل دعویٰ، تاریخ اور مقام واضح کریں۔</text></g>
+<text x="980" y="78" class="urdu" text-anchor="start" direction="rtl">Stop — رکیں</text>
+<text x="980" y="130" class="body" text-anchor="start" direction="rtl">غصے، خوف یا جلد بازی میں آگے نہ بھیجیں۔</text>
+<text x="980" y="175" class="small" text-anchor="start" direction="rtl">اصل دعویٰ، تاریخ اور مقام واضح کریں۔</text></g>
 <g transform="translate(65 530)">
 <rect class="panel" width="1070" height="230" rx="24"/>
 <circle cx="100" cy="110" r="55" class="accent"/><text x="100" y="121" class="num" text-anchor="middle">I</text>
-<text x="980" y="78" class="urdu" text-anchor="end" direction="rtl">Investigate the Source — ماخذ جانچیں</text>
-<text x="980" y="130" class="body" text-anchor="end" direction="rtl">کس نے شائع کیا؟ مصنف، ادارہ اور ریکارڈ دیکھیں۔</text>
-<text x="980" y="175" class="small" text-anchor="end" direction="rtl">لوگو، فالوورز یا مشہور نام اکیلے ثبوت نہیں۔</text></g>
+<text x="980" y="78" class="urdu" text-anchor="start" direction="rtl">Investigate the Source — ماخذ جانچیں</text>
+<text x="980" y="130" class="body" text-anchor="start" direction="rtl">کس نے شائع کیا؟ مصنف، ادارہ اور ریکارڈ دیکھیں۔</text>
+<text x="980" y="175" class="small" text-anchor="start" direction="rtl">لوگو، فالوورز یا مشہور نام اکیلے ثبوت نہیں۔</text></g>
 <g transform="translate(65 795)">
 <rect class="panel" width="1070" height="230" rx="24"/>
 <circle cx="100" cy="110" r="55" class="accent"/><text x="100" y="121" class="num" text-anchor="middle">F</text>
-<text x="980" y="78" class="urdu" text-anchor="end" direction="rtl">Find Better Coverage — بہتر شواہد تلاش کریں</text>
-<text x="980" y="130" class="body" text-anchor="end" direction="rtl">آزاد معتبر ذرائع اور اصل دستاویز دیکھیں۔</text>
-<text x="980" y="175" class="small" text-anchor="end" direction="rtl">ایک ہی پوسٹ کی نقل، آزاد تصدیق نہیں۔</text></g>
+<text x="980" y="78" class="urdu" text-anchor="start" direction="rtl">Find Better Coverage — بہتر شواہد تلاش کریں</text>
+<text x="980" y="130" class="body" text-anchor="start" direction="rtl">آزاد معتبر ذرائع اور اصل دستاویز دیکھیں۔</text>
+<text x="980" y="175" class="small" text-anchor="start" direction="rtl">ایک ہی پوسٹ کی نقل، آزاد تصدیق نہیں۔</text></g>
 <g transform="translate(65 1060)">
 <rect class="panel" width="1070" height="230" rx="24"/>
 <circle cx="100" cy="110" r="55" class="accent"/><text x="100" y="121" class="num" text-anchor="middle">T</text>
-<text x="980" y="78" class="urdu" text-anchor="end" direction="rtl">Trace — اصل سیاق تک واپس جائیں</text>
-<text x="980" y="130" class="body" text-anchor="end" direction="rtl">مکمل بیان، اصل تصویر، تاریخ اور مقام تلاش کریں۔</text>
-<text x="980" y="175" class="small" text-anchor="end" direction="rtl">کلپ اصلی ہو سکتا ہے، مگر عنوان یا سیاق غلط ہو سکتا ہے۔</text></g>
+<text x="980" y="78" class="urdu" text-anchor="start" direction="rtl">Trace — اصل سیاق تک واپس جائیں</text>
+<text x="980" y="130" class="body" text-anchor="start" direction="rtl">مکمل بیان، اصل تصویر، تاریخ اور مقام تلاش کریں۔</text>
+<text x="980" y="175" class="small" text-anchor="start" direction="rtl">کلپ اصلی ہو سکتا ہے، مگر عنوان یا سیاق غلط ہو سکتا ہے۔</text></g>
 <g transform="translate(65 1320)"><rect class="gold" width="1070" height="85" rx="18"/>
-<text x="1030" y="54" text-anchor="end" class="urdu" direction="rtl">تصدیق نہ ہو؟ شیئر کرنے سے رک جائیں۔ “غیر مصدقہ” کہنا بھی دیانت ہے۔</text></g>
+<text x="1030" y="54" text-anchor="start" class="urdu" direction="rtl">تصدیق نہ ہو؟ شیئر کرنے سے رک جائیں۔ “غیر مصدقہ” کہنا بھی دیانت ہے۔</text></g>
 </svg>

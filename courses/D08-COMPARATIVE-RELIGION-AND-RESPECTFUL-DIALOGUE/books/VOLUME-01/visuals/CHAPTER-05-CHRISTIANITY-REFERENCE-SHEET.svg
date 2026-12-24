@@ -12,41 +12,41 @@
     .band{fill:#ebe5ef}.soft{fill:#eef0ea}.dot{fill:#68557b}.n{font:700 24px sans-serif;fill:#fff}
   </style></defs>
   <rect class="bg" width="1440" height="1160"/>
-  <text class="head" x="1360" y="76" text-anchor="end" direction="rtl">مسیحیت کا ایک صفحے کا حوالہ نامہ</text>
-  <text class="sub" x="1360" y="118" text-anchor="end" direction="rtl">تاریخ، کلیسیائی خاندان، عقائد، بائبل اور عبادت کا ابتدائی خاکہ</text>
+  <text class="head" x="1360" y="76" text-anchor="start" direction="rtl">مسیحیت کا ایک صفحے کا حوالہ نامہ</text>
+  <text class="sub" x="1360" y="118" text-anchor="start" direction="rtl">تاریخ، کلیسیائی خاندان، عقائد، بائبل اور عبادت کا ابتدائی خاکہ</text>
   <rect class="band" x="70" y="150" width="1300" height="76" rx="16"/>
-  <text class="label" x="1320" y="199" text-anchor="end" direction="rtl">تاریخی خاکہ</text>
-  <text class="body" x="1320" y="262" text-anchor="end" direction="rtl">پہلی صدی کی ابتدائی جماعتیں • قدیم مجالس • مشرقی/مغربی دوری • اصلاحِ مذہب • عالمی کلیسیائیں</text>
+  <text class="label" x="1320" y="199" text-anchor="start" direction="rtl">تاریخی خاکہ</text>
+  <text class="body" x="1320" y="262" text-anchor="start" direction="rtl">پہلی صدی کی ابتدائی جماعتیں • قدیم مجالس • مشرقی/مغربی دوری • اصلاحِ مذہب • عالمی کلیسیائیں</text>
   <g>
     <rect class="card" x="70" y="300" width="1300" height="150" rx="18"/>
     <circle class="dot" cx="125" cy="365" r="34"/><text class="n" x="125" y="374" text-anchor="middle">1</text>
-    <text class="label" x="1320" y="350" text-anchor="end" direction="rtl">کلیسیائی خاندان</text>
+    <text class="label" x="1320" y="350" text-anchor="start" direction="rtl">کلیسیائی خاندان</text>
     <text class="en" x="1320" y="378" text-anchor="end">Church Families</text>
-    <text class="body" x="1320" y="420" text-anchor="end" direction="rtl">کیتھولک • مشرقی آرتھوڈوکس • اورینٹل آرتھوڈوکس • پروٹسٹنٹ</text>
+    <text class="body" x="1320" y="420" text-anchor="start" direction="rtl">کیتھولک • مشرقی آرتھوڈوکس • اورینٹل آرتھوڈوکس • پروٹسٹنٹ</text>
   </g>
   <g>
     <rect class="card" x="70" y="475" width="1300" height="150" rx="18"/>
     <circle class="dot" cx="125" cy="540" r="34"/><text class="n" x="125" y="549" text-anchor="middle">2</text>
-    <text class="label" x="1320" y="525" text-anchor="end" direction="rtl">بنیادی عقائد</text>
+    <text class="label" x="1320" y="525" text-anchor="start" direction="rtl">بنیادی عقائد</text>
     <text class="en" x="1320" y="553" text-anchor="end">Central Beliefs</text>
-    <text class="body" x="1320" y="595" text-anchor="end" direction="rtl">نیقیائی تثلیث • تجسد • صلیب • قیامت • نجات • کلیسیا</text>
+    <text class="body" x="1320" y="595" text-anchor="start" direction="rtl">نیقیائی تثلیث • تجسد • صلیب • قیامت • نجات • کلیسیا</text>
   </g>
   <g>
     <rect class="card" x="70" y="650" width="1300" height="150" rx="18"/>
     <circle class="dot" cx="125" cy="715" r="34"/><text class="n" x="125" y="724" text-anchor="middle">3</text>
-    <text class="label" x="1320" y="700" text-anchor="end" direction="rtl">مقدس صحائف</text>
+    <text class="label" x="1320" y="700" text-anchor="start" direction="rtl">مقدس صحائف</text>
     <text class="en" x="1320" y="728" text-anchor="end">Bible / Scripture</text>
-    <text class="body" x="1320" y="770" text-anchor="end" direction="rtl">عہدِ قدیم + عہدِ جدید؛ عہدِ قدیم کے کینن میں روایتوں کے مابین فرق</text>
+    <text class="body" x="1320" y="770" text-anchor="start" direction="rtl">عہدِ قدیم + عہدِ جدید؛ عہدِ قدیم کے کینن میں روایتوں کے مابین فرق</text>
   </g>
   <g>
     <rect class="card" x="70" y="825" width="1300" height="150" rx="18"/>
     <circle class="dot" cx="125" cy="890" r="34"/><text class="n" x="125" y="899" text-anchor="middle">4</text>
-    <text class="label" x="1320" y="875" text-anchor="end" direction="rtl">عبادت اور مقدس اعمال</text>
+    <text class="label" x="1320" y="875" text-anchor="start" direction="rtl">عبادت اور مقدس اعمال</text>
     <text class="en" x="1320" y="903" text-anchor="end">Worship / Sacraments</text>
-    <text class="body" x="1320" y="945" text-anchor="end" direction="rtl">بپتسمہ • یوخرست/عشائے ربانی • دعا • بائبل قرأت • کلیسیائی اجتماع</text>
+    <text class="body" x="1320" y="945" text-anchor="start" direction="rtl">بپتسمہ • یوخرست/عشائے ربانی • دعا • بائبل قرأت • کلیسیائی اجتماع</text>
   </g>
   <rect class="soft" x="70" y="1000" width="1300" height="95" rx="18"/>
-  <text class="label" x="1320" y="1040" text-anchor="end" direction="rtl">تقابلی احتیاط</text>
-  <text class="body" x="1320" y="1080" text-anchor="end" direction="rtl">پہلے ہر کلیسیا کی خود فہمی سمجھیں؛ پھر اسلامی عقیدہ اور مشترک انسانی موضوعات بیان کریں۔</text>
+  <text class="label" x="1320" y="1040" text-anchor="start" direction="rtl">تقابلی احتیاط</text>
+  <text class="body" x="1320" y="1080" text-anchor="start" direction="rtl">پہلے ہر کلیسیا کی خود فہمی سمجھیں؛ پھر اسلامی عقیدہ اور مشترک انسانی موضوعات بیان کریں۔</text>
   <text class="small" x="720" y="1135" text-anchor="middle" direction="rtl">یہ تعارفی خاکہ ہے؛ کسی ایک کلیسیائی ماخذ کو پوری مسیحیت کا نمائندہ نہ سمجھیں۔</text>
 </svg>

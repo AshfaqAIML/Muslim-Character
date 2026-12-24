@@ -9,25 +9,25 @@
 
 <g font-family="Noto Naskh Arabic, serif">
   <rect x="70" y="175" width="500" height="110" rx="15" fill="#e6eee7" stroke="#708b76" stroke-width="2"/>
-  <text x="530" y="215" font-size="24" text-anchor="end" fill="#2d5338" direction="rtl">ٹیکنالوجی کی تعریف</text>
-  <text x="530" y="251" font-size="18" text-anchor="end" fill="#405b47" direction="rtl">یہ کیا کرتی ہے؟ کس خلیے پر اثر انداز ہوتی ہے؟</text>
+  <text x="530" y="215" font-size="24" text-anchor="start" fill="#2d5338" direction="rtl">ٹیکنالوجی کی تعریف</text>
+  <text x="530" y="251" font-size="18" text-anchor="start" fill="#405b47" direction="rtl">یہ کیا کرتی ہے؟ کس خلیے پر اثر انداز ہوتی ہے؟</text>
   <rect x="630" y="175" width="500" height="110" rx="15" fill="#e8edf4" stroke="#7288a3" stroke-width="2"/>
-  <text x="1090" y="215" font-size="24" text-anchor="end" fill="#2e496a" direction="rtl">طبی فائدہ اور ثبوت</text>
-  <text x="1090" y="251" font-size="18" text-anchor="end" fill="#435a74" direction="rtl">کون سا مرض؟ شواہد کتنے مضبوط ہیں؟</text>
+  <text x="1090" y="215" font-size="24" text-anchor="start" fill="#2e496a" direction="rtl">طبی فائدہ اور ثبوت</text>
+  <text x="1090" y="251" font-size="18" text-anchor="start" fill="#435a74" direction="rtl">کون سا مرض؟ شواہد کتنے مضبوط ہیں؟</text>
 
   <rect x="70" y="315" width="500" height="110" rx="15" fill="#f5ebdd" stroke="#b18a5b" stroke-width="2"/>
-  <text x="530" y="355" font-size="24" text-anchor="end" fill="#754e27" direction="rtl">خطرات اور غیر یقینی</text>
-  <text x="530" y="391" font-size="18" text-anchor="end" fill="#795c39" direction="rtl">جسمانی، نفسیاتی، خاندانی اور آئندہ نسل</text>
+  <text x="530" y="355" font-size="24" text-anchor="start" fill="#754e27" direction="rtl">خطرات اور غیر یقینی</text>
+  <text x="530" y="391" font-size="18" text-anchor="start" fill="#795c39" direction="rtl">جسمانی، نفسیاتی، خاندانی اور آئندہ نسل</text>
   <rect x="630" y="315" width="500" height="110" rx="15" fill="#f1e7ef" stroke="#98758e" stroke-width="2"/>
-  <text x="1090" y="355" font-size="24" text-anchor="end" fill="#69475f" direction="rtl">رضامندی اور رازداری</text>
-  <text x="1090" y="391" font-size="18" text-anchor="end" fill="#72576a" direction="rtl">کس کی اجازت؟ ڈیٹا کہاں محفوظ ہو گا؟</text>
+  <text x="1090" y="355" font-size="24" text-anchor="start" fill="#69475f" direction="rtl">رضامندی اور رازداری</text>
+  <text x="1090" y="391" font-size="18" text-anchor="start" fill="#72576a" direction="rtl">کس کی اجازت؟ ڈیٹا کہاں محفوظ ہو گا؟</text>
 
   <rect x="70" y="455" width="500" height="110" rx="15" fill="#e3f0ee" stroke="#6b958f" stroke-width="2"/>
-  <text x="530" y="495" font-size="24" text-anchor="end" fill="#285c55" direction="rtl">قانون اور ضابطہ</text>
-  <text x="530" y="531" font-size="18" text-anchor="end" fill="#3d6e67" direction="rtl">بھارت کے موجودہ قوانین اور تحقیقی منظوری</text>
+  <text x="530" y="495" font-size="24" text-anchor="start" fill="#285c55" direction="rtl">قانون اور ضابطہ</text>
+  <text x="530" y="531" font-size="18" text-anchor="start" fill="#3d6e67" direction="rtl">بھارت کے موجودہ قوانین اور تحقیقی منظوری</text>
   <rect x="630" y="455" width="500" height="110" rx="15" fill="#eeeaf6" stroke="#897ba9" stroke-width="2"/>
-  <text x="1090" y="495" font-size="24" text-anchor="end" fill="#53456e" direction="rtl">فقہی و اخلاقی ماخذ</text>
-  <text x="1090" y="531" font-size="18" text-anchor="end" fill="#62567c" direction="rtl">دلیل، اختلاف، سیاق اور حدود</text>
+  <text x="1090" y="495" font-size="24" text-anchor="start" fill="#53456e" direction="rtl">فقہی و اخلاقی ماخذ</text>
+  <text x="1090" y="531" font-size="18" text-anchor="start" fill="#62567c" direction="rtl">دلیل، اختلاف، سیاق اور حدود</text>
 
   <path d="M320 285 V300 M880 285 V300 M320 425 V440 M880 425 V440 M320 565 V580 M880 565 V580" stroke="#829087" stroke-width="2"/>
   <rect x="145" y="600" width="910" height="104" rx="18" fill="#293c35"/>

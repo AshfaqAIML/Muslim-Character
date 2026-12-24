@@ -8,7 +8,7 @@
   </defs>
   <rect width="1400" height="1000" rx="34" fill="url(#page)"/>
   <rect x="38" y="36" width="1324" height="150" rx="28" fill="url(#header)"/>
-  <text x="1300" y="100" text-anchor="end" fill="#ffffff" font-size="42" font-weight="700" font-family="Noto Naskh Arabic, serif" direction="rtl">اتحاد کی دیانت دارانہ حدود</text>
+  <text x="1300" y="100" text-anchor="start" fill="#ffffff" font-size="42" font-weight="700" font-family="Noto Naskh Arabic, serif" direction="rtl">اتحاد کی دیانت دارانہ حدود</text>
   <text x="1300" y="146" text-anchor="end" fill="#e1e9df" font-size="22" font-family="Arial, sans-serif">A charter for cooperation without theological merger</text>
   <g stroke="#c7d5ce" stroke-width="2" fill="#ffffff">
     <rect x="65" y="230" width="615" height="145" rx="22"/>

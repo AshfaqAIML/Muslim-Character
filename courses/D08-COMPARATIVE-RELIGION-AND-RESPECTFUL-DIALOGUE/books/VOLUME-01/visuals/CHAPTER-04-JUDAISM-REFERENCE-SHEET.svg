@@ -12,45 +12,45 @@
     .band{fill:#e6edf1}.soft{fill:#edf1ea}.n{font:700 25px sans-serif;fill:#fff}
   </style></defs>
   <rect class="bg" width="1440" height="1180"/>
-  <text class="head" x="1360" y="75" text-anchor="end" direction="rtl">یہودیت کا ایک صفحے کا حوالہ نامہ</text>
-  <text class="sub" x="1360" y="118" text-anchor="end" direction="rtl">مذہب، تاریخ، صحائف، عبادت اور یہودی اجتماعی تنوع کا ابتدائی خاکہ</text>
+  <text class="head" x="1360" y="75" text-anchor="start" direction="rtl">یہودیت کا ایک صفحے کا حوالہ نامہ</text>
+  <text class="sub" x="1360" y="118" text-anchor="start" direction="rtl">مذہب، تاریخ، صحائف، عبادت اور یہودی اجتماعی تنوع کا ابتدائی خاکہ</text>
   <rect class="band" x="70" y="150" width="1300" height="78" rx="16"/>
-  <text class="label" x="1320" y="198" text-anchor="end" direction="rtl">بنیادی خود فہمی</text>
-  <text class="body" x="1320" y="262" text-anchor="end" direction="rtl">توحید • تورات • عہد • مذہبی ذمہ داری • جماعتی و تاریخی وابستگی</text>
+  <text class="label" x="1320" y="198" text-anchor="start" direction="rtl">بنیادی خود فہمی</text>
+  <text class="body" x="1320" y="262" text-anchor="start" direction="rtl">توحید • تورات • عہد • مذہبی ذمہ داری • جماعتی و تاریخی وابستگی</text>
   <g>
     <rect class="card" x="70" y="300" width="1300" height="165" rx="18"/>
     <circle cx="125" cy="365" r="34" fill="#46637a"/><text class="n" x="125" y="374" text-anchor="middle">1</text>
-    <text class="label" x="1320" y="350" text-anchor="end" direction="rtl">صحائف — تناخ</text>
+    <text class="label" x="1320" y="350" text-anchor="start" direction="rtl">صحائف — تناخ</text>
     <text class="en" x="1320" y="378" text-anchor="end">Tanakh</text>
-    <text class="body" x="1320" y="420" text-anchor="end" direction="rtl">تورات: پانچ کتابیں • نبییم: انبیاء • کتوویم: تحریریں</text>
+    <text class="body" x="1320" y="420" text-anchor="start" direction="rtl">تورات: پانچ کتابیں • نبییم: انبیاء • کتوویم: تحریریں</text>
   </g>
   <g>
     <rect class="card" x="70" y="490" width="1300" height="150" rx="18"/>
     <circle cx="125" cy="555" r="34" fill="#5f776c"/><text class="n" x="125" y="564" text-anchor="middle">2</text>
-    <text class="label" x="1320" y="540" text-anchor="end" direction="rtl">ربانی متون</text>
+    <text class="label" x="1320" y="540" text-anchor="start" direction="rtl">ربانی متون</text>
     <text class="en" x="1320" y="568" text-anchor="end">Rabbinic Literature</text>
-    <text class="body" x="1320" y="612" text-anchor="end" direction="rtl">مشناہ + گمارا = تلمود؛ متعدد آراء اور مباحث محفوظ ہیں۔</text>
+    <text class="body" x="1320" y="612" text-anchor="start" direction="rtl">مشناہ + گمارا = تلمود؛ متعدد آراء اور مباحث محفوظ ہیں۔</text>
   </g>
   <g>
     <rect class="card" x="70" y="665" width="1300" height="155" rx="18"/>
     <circle cx="125" cy="730" r="34" fill="#8b8065"/><text class="n" x="125" y="739" text-anchor="middle">3</text>
-    <text class="label" x="1320" y="715" text-anchor="end" direction="rtl">مذہبی اعمال</text>
+    <text class="label" x="1320" y="715" text-anchor="start" direction="rtl">مذہبی اعمال</text>
     <text class="en" x="1320" y="743" text-anchor="end">Practices</text>
-    <text class="body" x="1320" y="785" text-anchor="end" direction="rtl">شبات • کاشروت • کنیسہ • دعا • تورات کی تلاوت • تعلیم</text>
+    <text class="body" x="1320" y="785" text-anchor="start" direction="rtl">شبات • کاشروت • کنیسہ • دعا • تورات کی تلاوت • تعلیم</text>
   </g>
   <g>
     <rect class="card" x="70" y="845" width="1300" height="145" rx="18"/>
     <circle cx="125" cy="910" r="34" fill="#826c7c"/><text class="n" x="125" y="919" text-anchor="middle">4</text>
-    <text class="label" x="1320" y="895" text-anchor="end" direction="rtl">مذہبی دھارے</text>
+    <text class="label" x="1320" y="895" text-anchor="start" direction="rtl">مذہبی دھارے</text>
     <text class="en" x="1320" y="923" text-anchor="end">Religious Streams</text>
-    <text class="body" x="1320" y="965" text-anchor="end" direction="rtl">آرتھوڈوکس • کنزرویٹو/مسورتی • ریفارم • ری کنسٹرکشنسٹ • دیگر</text>
+    <text class="body" x="1320" y="965" text-anchor="start" direction="rtl">آرتھوڈوکس • کنزرویٹو/مسورتی • ریفارم • ری کنسٹرکشنسٹ • دیگر</text>
   </g>
   <g>
     <rect class="card" x="70" y="1015" width="1300" height="110" rx="18"/>
     <circle cx="125" cy="1070" r="34" fill="#9a7058"/><text class="n" x="125" y="1079" text-anchor="middle">5</text>
-    <text class="label" x="1320" y="1060" text-anchor="end" direction="rtl">ثقافتی و علاقائی تاریخیں</text>
+    <text class="label" x="1320" y="1060" text-anchor="start" direction="rtl">ثقافتی و علاقائی تاریخیں</text>
     <text class="en" x="1320" y="1088" text-anchor="end">Regional / Cultural Histories</text>
-    <text class="body" x="1320" y="1115" text-anchor="end" direction="rtl">اشکنازی • سفاردی • مزراحی • ایتھوپیائی — یہ فرقے نہیں ہیں</text>
+    <text class="body" x="1320" y="1115" text-anchor="start" direction="rtl">اشکنازی • سفاردی • مزراحی • ایتھوپیائی — یہ فرقے نہیں ہیں</text>
   </g>
   <text class="small" x="720" y="1155" text-anchor="middle" direction="rtl">یہ خاکہ تعارفی ہے؛ کسی ایک جماعت یا فرد کو تمام یہودیوں کا نمائندہ نہ سمجھیں۔</text>
 </svg>

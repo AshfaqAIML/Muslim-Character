@@ -8,41 +8,41 @@
   <text x="600" y="112" text-anchor="middle" font-size="18" font-family="Arial, sans-serif" fill="#dcebe4">Optional family discussion worksheet — not a consent form</text>
 
   <g font-family="Noto Naskh Arabic, serif" fill="#24382f">
-    <text x="1080" y="190" font-size="22" text-anchor="end" direction="rtl">گفتگو کی تاریخ:</text>
+    <text x="1080" y="190" font-size="22" text-anchor="start" direction="rtl">گفتگو کی تاریخ:</text>
     <line x1="690" y1="198" x2="1035" y2="198" stroke="#71867d" stroke-width="2"/>
-    <text x="570" y="190" font-size="22" text-anchor="end" direction="rtl">فرضی خاندان / کیس:</text>
+    <text x="570" y="190" font-size="22" text-anchor="start" direction="rtl">فرضی خاندان / کیس:</text>
     <line x1="125" y1="198" x2="530" y2="198" stroke="#71867d" stroke-width="2"/>
   </g>
 
   <rect x="70" y="230" width="1060" height="170" rx="16" fill="#ffffff" stroke="#789087" stroke-width="2"/>
-  <text x="1080" y="270" font-size="24" text-anchor="end" font-family="Noto Naskh Arabic, serif" fill="#203b35" direction="rtl">ہم کس موضوع پر بات کر رہے ہیں؟</text>
+  <text x="1080" y="270" font-size="24" text-anchor="start" font-family="Noto Naskh Arabic, serif" fill="#203b35" direction="rtl">ہم کس موضوع پر بات کر رہے ہیں؟</text>
   <g font-family="Noto Naskh Arabic, serif" font-size="20" fill="#344c43">
-    <text x="1030" y="315" text-anchor="end" direction="rtl">☐ زندہ عطیہ</text>
-    <text x="690" y="315" text-anchor="end" direction="rtl">☐ وفات کے بعد عطیہ</text>
-    <text x="350" y="315" text-anchor="end" direction="rtl">☐ خون / بافت / خلیات</text>
-    <text x="1030" y="360" text-anchor="end" direction="rtl">☐ ابھی صرف معلومات درکار ہیں</text>
-    <text x="690" y="360" text-anchor="end" direction="rtl">☐ فیصلہ مؤخر ہے</text>
-    <text x="350" y="360" text-anchor="end" direction="rtl">☐ مزید سوالات باقی ہیں</text>
+    <text x="1030" y="315" text-anchor="start" direction="rtl">☐ زندہ عطیہ</text>
+    <text x="690" y="315" text-anchor="start" direction="rtl">☐ وفات کے بعد عطیہ</text>
+    <text x="350" y="315" text-anchor="start" direction="rtl">☐ خون / بافت / خلیات</text>
+    <text x="1030" y="360" text-anchor="start" direction="rtl">☐ ابھی صرف معلومات درکار ہیں</text>
+    <text x="690" y="360" text-anchor="start" direction="rtl">☐ فیصلہ مؤخر ہے</text>
+    <text x="350" y="360" text-anchor="start" direction="rtl">☐ مزید سوالات باقی ہیں</text>
   </g>
 
   <rect x="70" y="425" width="510" height="205" rx="16" fill="#eaf2ee" stroke="#668579" stroke-width="2"/>
-  <text x="540" y="465" text-anchor="end" font-size="24" font-family="Noto Naskh Arabic, serif" fill="#203b35" direction="rtl">طبی و قانونی معلومات</text>
+  <text x="540" y="465" text-anchor="start" font-size="24" font-family="Noto Naskh Arabic, serif" fill="#203b35" direction="rtl">طبی و قانونی معلومات</text>
   <g font-family="Noto Naskh Arabic, serif" font-size="18" fill="#344c43">
-    <text x="540" y="505" text-anchor="end" direction="rtl">□ کیا مرکز رجسٹرڈ ہے؟</text>
-    <text x="540" y="545" text-anchor="end" direction="rtl">□ کیا طبی خطرات سمجھائے گئے؟</text>
-    <text x="540" y="585" text-anchor="end" direction="rtl">□ کیا قانونی اجازت کا طریقہ واضح ہے؟</text>
+    <text x="540" y="505" text-anchor="start" direction="rtl">□ کیا مرکز رجسٹرڈ ہے؟</text>
+    <text x="540" y="545" text-anchor="start" direction="rtl">□ کیا طبی خطرات سمجھائے گئے؟</text>
+    <text x="540" y="585" text-anchor="start" direction="rtl">□ کیا قانونی اجازت کا طریقہ واضح ہے؟</text>
   </g>
 
   <rect x="620" y="425" width="510" height="205" rx="16" fill="#eef0f8" stroke="#7d82a0" stroke-width="2"/>
-  <text x="1080" y="465" text-anchor="end" font-size="24" font-family="Noto Naskh Arabic, serif" fill="#343c65" direction="rtl">فقہی سوالات</text>
+  <text x="1080" y="465" text-anchor="start" font-size="24" font-family="Noto Naskh Arabic, serif" fill="#343c65" direction="rtl">فقہی سوالات</text>
   <g font-family="Noto Naskh Arabic, serif" font-size="18" fill="#424a70">
-    <text x="1080" y="505" text-anchor="end" direction="rtl">□ عضو اور عطیہ کی صورت کیا ہے؟</text>
-    <text x="1080" y="545" text-anchor="end" direction="rtl">□ خطرہ اور ضرورت کیا ہے؟</text>
-    <text x="1080" y="585" text-anchor="end" direction="rtl">□ معتبر مفتی سے کیا پوچھنا ہے؟</text>
+    <text x="1080" y="505" text-anchor="start" direction="rtl">□ عضو اور عطیہ کی صورت کیا ہے؟</text>
+    <text x="1080" y="545" text-anchor="start" direction="rtl">□ خطرہ اور ضرورت کیا ہے؟</text>
+    <text x="1080" y="585" text-anchor="start" direction="rtl">□ معتبر مفتی سے کیا پوچھنا ہے؟</text>
   </g>
 
   <rect x="70" y="655" width="1060" height="150" rx="16" fill="#ffffff" stroke="#789087" stroke-width="2"/>
-  <text x="1080" y="695" text-anchor="end" font-size="24" font-family="Noto Naskh Arabic, serif" fill="#203b35" direction="rtl">گفتگو کا نتیجہ / اگلا قدم (اختیاری)</text>
+  <text x="1080" y="695" text-anchor="start" font-size="24" font-family="Noto Naskh Arabic, serif" fill="#203b35" direction="rtl">گفتگو کا نتیجہ / اگلا قدم (اختیاری)</text>
   <line x1="115" y1="740" x2="1080" y2="740" stroke="#b1beb8" stroke-width="2"/>
   <line x1="115" y1="780" x2="1080" y2="780" stroke="#b1beb8" stroke-width="2"/>
 

@@ -15,41 +15,41 @@
     .line{stroke:#84978d;stroke-width:3;fill:none;stroke-linecap:round}
   </style></defs>
   <rect class="bg" width="1440" height="1120"/>
-  <text class="head" x="1360" y="76" text-anchor="end" direction="rtl">مکالمے اور تقابل کا فریم</text>
-  <text class="sub" x="1360" y="118" text-anchor="end" direction="rtl">ہندو دوست، پڑوسی یا ساتھی سے گفتگو کے چار ذمہ دار مراحل</text>
+  <text class="head" x="1360" y="76" text-anchor="start" direction="rtl">مکالمے اور تقابل کا فریم</text>
+  <text class="sub" x="1360" y="118" text-anchor="start" direction="rtl">ہندو دوست، پڑوسی یا ساتھی سے گفتگو کے چار ذمہ دار مراحل</text>
 
   <path class="line" d="M720 215 V255 M720 450 V490 M720 685 V725"/>
   <g>
     <rect class="card" x="110" y="160" width="1220" height="225" rx="22"/>
     <circle class="num" cx="1250" cy="210" r="34"/><text class="ntext" x="1250" y="219" text-anchor="middle">1</text>
-    <text class="label" x="1185" y="225" text-anchor="end" direction="rtl">مخصوص روایت کو پہچانیں</text>
-    <text class="body" x="1185" y="276" text-anchor="end" direction="rtl">پوچھیں: آپ کس مذہبی روایت، مندر، گرو یا خاندان سے وابستہ ہیں؟</text>
-    <text class="body" x="1185" y="319" text-anchor="end" direction="rtl">ویشنو، شَیو، شاکت، ویدانت یا مقامی روایتوں کو ایک نام میں نہ سمیٹیں۔</text>
-    <text class="small" x="1185" y="355" text-anchor="end" direction="rtl">کسی ایک شخص کو تمام ہندوؤں کا نمائندہ نہ بنائیں۔</text>
+    <text class="label" x="1185" y="225" text-anchor="start" direction="rtl">مخصوص روایت کو پہچانیں</text>
+    <text class="body" x="1185" y="276" text-anchor="start" direction="rtl">پوچھیں: آپ کس مذہبی روایت، مندر، گرو یا خاندان سے وابستہ ہیں؟</text>
+    <text class="body" x="1185" y="319" text-anchor="start" direction="rtl">ویشنو، شَیو، شاکت، ویدانت یا مقامی روایتوں کو ایک نام میں نہ سمیٹیں۔</text>
+    <text class="small" x="1185" y="355" text-anchor="start" direction="rtl">کسی ایک شخص کو تمام ہندوؤں کا نمائندہ نہ بنائیں۔</text>
   </g>
 
   <g>
     <rect class="card" x="110" y="420" width="1220" height="225" rx="22"/>
     <circle class="num" cx="1250" cy="470" r="34"/><text class="ntext" x="1250" y="479" text-anchor="middle">2</text>
-    <text class="label" x="1185" y="485" text-anchor="end" direction="rtl">ماخذ سے درست فہم حاصل کریں</text>
-    <text class="body" x="1185" y="536" text-anchor="end" direction="rtl">اندرونی/روایتی ماخذ اور علمی تاریخی ماخذ دونوں دیکھیں۔</text>
-    <text class="body" x="1185" y="579" text-anchor="end" direction="rtl">ہر دعوے کے ساتھ روایت، دور، مصنف اور ماخذ کی نوعیت لکھیں۔</text>
-    <text class="small" x="1185" y="615" text-anchor="end" direction="rtl">نامکمل علم کو تسلیم کریں؛ اندازے کو حقیقت نہ کہیں۔</text>
+    <text class="label" x="1185" y="485" text-anchor="start" direction="rtl">ماخذ سے درست فہم حاصل کریں</text>
+    <text class="body" x="1185" y="536" text-anchor="start" direction="rtl">اندرونی/روایتی ماخذ اور علمی تاریخی ماخذ دونوں دیکھیں۔</text>
+    <text class="body" x="1185" y="579" text-anchor="start" direction="rtl">ہر دعوے کے ساتھ روایت، دور، مصنف اور ماخذ کی نوعیت لکھیں۔</text>
+    <text class="small" x="1185" y="615" text-anchor="start" direction="rtl">نامکمل علم کو تسلیم کریں؛ اندازے کو حقیقت نہ کہیں۔</text>
   </g>
 
   <g>
     <rect class="card" x="110" y="680" width="1220" height="225" rx="22"/>
     <circle class="num" cx="1250" cy="730" r="34"/><text class="ntext" x="1250" y="739" text-anchor="middle">3</text>
-    <text class="label" x="1185" y="745" text-anchor="end" direction="rtl">اسلامی موقف واضح کریں</text>
-    <text class="body" x="1185" y="796" text-anchor="end" direction="rtl">توحید: عبادت صرف اللہ تعالیٰ کے لیے؛ کسی مخلوق کو شریک نہ ماننا۔</text>
-    <text class="body" x="1185" y="839" text-anchor="end" direction="rtl">اختلاف کو چھپائے بغیر، دوسرے عقیدے کی غلط تصویر بنائے بغیر بیان کریں۔</text>
-    <text class="small" x="1185" y="875" text-anchor="end" direction="rtl">دونوں روایتوں کی اصطلاحات کو ایک دوسرے کا مترادف نہ بنائیں۔</text>
+    <text class="label" x="1185" y="745" text-anchor="start" direction="rtl">اسلامی موقف واضح کریں</text>
+    <text class="body" x="1185" y="796" text-anchor="start" direction="rtl">توحید: عبادت صرف اللہ تعالیٰ کے لیے؛ کسی مخلوق کو شریک نہ ماننا۔</text>
+    <text class="body" x="1185" y="839" text-anchor="start" direction="rtl">اختلاف کو چھپائے بغیر، دوسرے عقیدے کی غلط تصویر بنائے بغیر بیان کریں۔</text>
+    <text class="small" x="1185" y="875" text-anchor="start" direction="rtl">دونوں روایتوں کی اصطلاحات کو ایک دوسرے کا مترادف نہ بنائیں۔</text>
   </g>
 
   <g>
     <rect class="band" x="110" y="940" width="1220" height="100" rx="18"/>
-    <text class="label" x="1185" y="982" text-anchor="end" direction="rtl">احترام اور انصاف کو قائم رکھیں</text>
-    <text class="body" x="1185" y="1017" text-anchor="end" direction="rtl">انسان کی عزت، عدل، پڑوسی کا حق اور پُرامن تعاون — اختلاف کے باوجود۔</text>
+    <text class="label" x="1185" y="982" text-anchor="start" direction="rtl">احترام اور انصاف کو قائم رکھیں</text>
+    <text class="body" x="1185" y="1017" text-anchor="start" direction="rtl">انسان کی عزت، عدل، پڑوسی کا حق اور پُرامن تعاون — اختلاف کے باوجود۔</text>
   </g>
 
   <rect class="warn" x="110" y="1055" width="1220" height="48" rx="14"/>

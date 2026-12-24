@@ -12,36 +12,36 @@
     <rect x="135" y="365" width="930" height="155" rx="25" fill="#EDF0F5" stroke="#C2CAD9" stroke-width="3"/>
     <circle cx="230" cy="442" r="48" fill="#445C7D"/>
     <text x="230" y="459" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF">1</text>
-    <text x="980" y="435" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="43" font-weight="700" fill="#283C5B">وقفہ لیں</text>
-    <text x="980" y="485" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#45536A">ہر پوسٹ یا خیال کا جواب فوراً تلاش نہ کریں۔</text>
+    <text x="980" y="435" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="43" font-weight="700" fill="#283C5B">وقفہ لیں</text>
+    <text x="980" y="485" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#45536A">ہر پوسٹ یا خیال کا جواب فوراً تلاش نہ کریں۔</text>
   </g>
   <g>
     <rect x="135" y="555" width="930" height="155" rx="25" fill="#E9F0EC" stroke="#B7C9BE" stroke-width="3"/>
     <circle cx="230" cy="632" r="48" fill="#244B43"/>
     <text x="230" y="649" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF">2</text>
-    <text x="980" y="625" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="43" font-weight="700" fill="#173A35">اپنی فوری ضرورت دیکھیں</text>
-    <text x="980" y="675" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#42534B">آرام، کھانا، نیند اور محفوظ جگہ کا خیال کریں۔</text>
+    <text x="980" y="625" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="43" font-weight="700" fill="#173A35">اپنی فوری ضرورت دیکھیں</text>
+    <text x="980" y="675" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#42534B">آرام، کھانا، نیند اور محفوظ جگہ کا خیال کریں۔</text>
   </g>
   <g>
     <rect x="135" y="745" width="930" height="155" rx="25" fill="#F3EFE5" stroke="#D9CBAA" stroke-width="3"/>
     <circle cx="230" cy="822" r="48" fill="#80663B"/>
     <text x="230" y="839" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF">3</text>
-    <text x="980" y="815" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="43" font-weight="700" fill="#4A3C27">ایک سوال لکھیں</text>
-    <text x="980" y="865" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#5E513C">اصل نکتہ منتخب کریں؛ باقی سوالات بعد کے لیے رکھیں۔</text>
+    <text x="980" y="815" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="43" font-weight="700" fill="#4A3C27">ایک سوال لکھیں</text>
+    <text x="980" y="865" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#5E513C">اصل نکتہ منتخب کریں؛ باقی سوالات بعد کے لیے رکھیں۔</text>
   </g>
   <g>
     <rect x="135" y="935" width="930" height="155" rx="25" fill="#F6ECE8" stroke="#DCC4B8" stroke-width="3"/>
     <circle cx="230" cy="1012" r="48" fill="#8A5745"/>
     <text x="230" y="1029" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF">4</text>
-    <text x="980" y="1005" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="41" font-weight="700" fill="#59382F">مناسب شخص سے رابطہ کریں</text>
-    <text x="980" y="1055" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#6C5148">عالم، استاد، قابلِ اعتماد بالغ یا متعلقہ ماہر۔</text>
+    <text x="980" y="1005" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="41" font-weight="700" fill="#59382F">مناسب شخص سے رابطہ کریں</text>
+    <text x="980" y="1055" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#6C5148">عالم، استاد، قابلِ اعتماد بالغ یا متعلقہ ماہر۔</text>
   </g>
   <g>
     <rect x="135" y="1125" width="930" height="155" rx="25" fill="#EDF0F5" stroke="#C2CAD9" stroke-width="3"/>
     <circle cx="230" cy="1202" r="48" fill="#445C7D"/>
     <text x="230" y="1219" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF">5</text>
-    <text x="980" y="1195" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="43" font-weight="700" fill="#283C5B">ایک اگلا قدم طے کریں</text>
-    <text x="980" y="1245" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#45536A">محدود تحقیق، مناسب مدد یا محفوظ وقفہ۔</text>
+    <text x="980" y="1195" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="43" font-weight="700" fill="#283C5B">ایک اگلا قدم طے کریں</text>
+    <text x="980" y="1245" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" fill="#45536A">محدود تحقیق، مناسب مدد یا محفوظ وقفہ۔</text>
   </g>
   <rect x="135" y="1320" width="930" height="70" rx="20" fill="#F3EFE5"/>
   <text x="600" y="1365" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="27" font-weight="700" fill="#4A3C27">یہ کارڈ علاج یا فوری سکون کی ضمانت نہیں؛ خطرہ ہو تو فوری مناسب مدد لیں۔</text>
