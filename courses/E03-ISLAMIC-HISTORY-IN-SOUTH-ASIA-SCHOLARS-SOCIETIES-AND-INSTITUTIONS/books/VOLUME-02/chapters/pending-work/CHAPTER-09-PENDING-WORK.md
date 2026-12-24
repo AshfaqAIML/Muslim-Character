@@ -116,8 +116,8 @@
 
 ## Visual and accessibility review
 
-- [ ] Parse both SVG files as valid XML.
-- [ ] Render both SVGs and inspect layout, contrast, connector direction and text clipping.
+- [x] Parse both SVG files as valid XML with Python ElementTree.
+- [x] Render both SVGs with Inkscape and inspect layout, contrast, connector direction and text clipping; both rendered successfully and were visually inspected.
 - [ ] Confirm the timeline does not imply a single uncontested start date for Company rule.
 - [ ] Confirm the institutional matrix shows regional variation and no false universal outcome.
 - [ ] Check classroom/projector scale and Urdu/RTL legibility.
@@ -142,4 +142,4 @@
 
 ## Present status
 
-Initial package drafted. Seven package files and three updated repository documents require GitHub read-back. All 30 source-register entries remain UNVERIFIED. XML parser validation and SVG rendering are not yet performed. Scholarly, legal, historical, Urdu, educational, accessibility, production, LMS and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
+Initial package drafted. All seven package files and all three updated repository documents were fetched back from GitHub successfully. The source register contains 30 entries and all 30 remain UNVERIFIED. All 30 source-register entries remain UNVERIFIED. Both SVGs passed XML parsing and Inkscape rendering; visual inspection completed. Historical, legal, educational, Urdu, accessibility, production, LMS and publication gates remain open. Scholarly, legal, historical, Urdu, educational, accessibility, production, LMS and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
