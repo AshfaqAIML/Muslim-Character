@@ -123,7 +123,7 @@
 ### Chapter 09 — Environmental Responsibility
 
 - **Status:** Initial Urdu-first editorial working package; no religious, scientific, technical, legal, educational or publication approval.
-- **Commit:** PENDING-COMMIT-SHA
+- **Commit:** 4fa528cb20f4fffa9389af128ec31561677e7479
 - **Learner manuscript:** [Chapter 09](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-09-ENVIRONMENTAL-RESPONSIBILITY.md)
 - **Package README:** [Chapter 09 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-09-README.md)
 - **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
