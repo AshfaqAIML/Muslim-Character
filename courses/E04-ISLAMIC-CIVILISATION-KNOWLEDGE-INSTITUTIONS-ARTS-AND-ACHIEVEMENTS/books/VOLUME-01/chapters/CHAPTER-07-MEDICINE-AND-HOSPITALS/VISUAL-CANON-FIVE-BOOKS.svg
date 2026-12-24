@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1060" viewBox="0 0 1400 1060" role="img" aria-labelledby="title desc">
+<title id="title">القانون فی الطب کی پانچ کتابیں</title>
+<desc id="desc">ابن سینا کے القانون کی پانچ کتابوں کو ترتیب سے دکھایا گیا ہے: عمومی طبی اصول، سادہ ادویہ، مخصوص اعضا کی بیماریاں، عمومی امراض، اور مرکب ادویہ۔</desc>
+<rect width="1400" height="1060" fill="#fbf8f1"/>
+<text x="700" y="60" text-anchor="middle" font-size="36" fill="#20304a">القانون فی الطب — پانچ کتابوں کی ساخت</text>
+<text x="700" y="100" text-anchor="middle" font-size="19" fill="#465">ابن سینا کی طبی encyclopaedia کی موضوعاتی ترتیب</text>
+<rect x="350" y="140" width="700" height="115" rx="20" fill="#d9e3eb" stroke="#4d6a82" stroke-width="3"/>
+<text x="700" y="188" text-anchor="middle" font-size="30" fill="#20304a">کتاب اوّل — کلیاتِ طب</text><text x="700" y="224" text-anchor="middle" font-size="20" fill="#465">عمومی اصول، صحت، مرض اور علاج</text>
+<path d="M700 255 L700 300" stroke="#536b8a" stroke-width="5"/>
+<rect x="350" y="300" width="700" height="115" rx="20" fill="#e9dfc9" stroke="#92794d" stroke-width="3"/>
+<text x="700" y="348" text-anchor="middle" font-size="30" fill="#20304a">کتاب دوم — ادویہ مفردہ</text><text x="700" y="384" text-anchor="middle" font-size="20" fill="#465">بنیادی/سادہ ادویہ اور ان کے خواص</text>
+<path d="M700 415 L700 460" stroke="#536b8a" stroke-width="5"/>
+<rect x="350" y="460" width="700" height="115" rx="20" fill="#dce8d8" stroke="#6e8868" stroke-width="3"/>
+<text x="700" y="508" text-anchor="middle" font-size="30" fill="#20304a">کتاب سوم — امراضِ اعضا</text><text x="700" y="544" text-anchor="middle" font-size="20" fill="#465">مخصوص اعضا کی بیماریاں اور علاج</text>
+<path d="M700 575 L700 620" stroke="#536b8a" stroke-width="5"/>
+<rect x="350" y="620" width="700" height="115" rx="20" fill="#ead9d6" stroke="#956d67" stroke-width="3"/>
+<text x="700" y="668" text-anchor="middle" font-size="30" fill="#20304a">کتاب چہارم — امراضِ عامہ</text><text x="700" y="704" text-anchor="middle" font-size="20" fill="#465">عمومی کیفیات، بخار اور زہر وغیرہ</text>
+<path d="M700 735 L700 780" stroke="#536b8a" stroke-width="5"/>
+<rect x="350" y="780" width="700" height="115" rx="20" fill="#e5deed" stroke="#827394" stroke-width="3"/>
+<text x="700" y="828" text-anchor="middle" font-size="30" fill="#20304a">کتاب پنجم — ادویہ مرکبہ</text><text x="700" y="864" text-anchor="middle" font-size="20" fill="#465">مرکب نسخے اور ادویہ کی ترکیب</text>
+<rect x="120" y="930" width="1160" height="85" rx="14" fill="#fff" stroke="#b7aa90" stroke-width="2"/>
+<text x="700" y="970" text-anchor="middle" font-size="18" fill="#455">مختلف مخطوطات میں کتابیں جدا جلدوں یا مجموعوں کی صورت میں مل سکتی ہیں؛ خاکہ موضوعاتی ترتیب دکھاتا ہے۔</text>
+<text x="700" y="997" text-anchor="middle" font-size="17" fill="#455">یہ تاریخی ساخت کا خاکہ ہے، موجودہ طبی نصاب یا علاج کی ہدایت نہیں۔</text>
+</svg>
