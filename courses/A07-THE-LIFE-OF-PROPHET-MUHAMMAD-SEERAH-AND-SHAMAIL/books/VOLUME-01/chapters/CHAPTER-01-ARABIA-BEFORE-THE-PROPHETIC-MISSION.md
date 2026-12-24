@@ -175,6 +175,18 @@
 ### غور و فکر
 کسی معاشرے میں اچھی روایات اور غلط رسمیں بیک وقت موجود ہو سکتی ہیں۔ اس باب سے آپ نے تاریخ کو انصاف، تحقیق اور توازن کے ساتھ پڑھنے کے بارے میں کیا سیکھا؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Arabia Regional Orientation](../visuals/CHAPTER-01-ARABIA-REGIONAL-ORIENTATION.svg)
+
+*بصری معاونت: Arabia Regional Orientation۔*
+
+![Diagram: Tribal Society And Trade Diagram](../../../visuals/CHAPTER-01-TRIBAL-SOCIETY-AND-TRADE-DIAGRAM.svg)
+
+*بصری معاونت: Tribal Society And Trade Diagram۔*
+
 ## حوالہ جاتی بنیاد اور اشاعتی نوٹ
 
 ### قرآنی مقامات
