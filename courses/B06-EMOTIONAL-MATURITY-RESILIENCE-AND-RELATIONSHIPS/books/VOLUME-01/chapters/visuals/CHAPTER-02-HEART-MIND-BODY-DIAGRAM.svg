@@ -15,27 +15,27 @@
   </defs>
   <rect class="bg" width="1200" height="1500"/>
   <rect class="navy" width="1200" height="190"/>
-  <text class="head" x="1125" y="84" text-anchor="end" direction="rtl">قلب، عقل اور جسم</text>
-  <text class="sub" x="1125" y="137" text-anchor="end" direction="rtl">اندرونی رخ، غور و فکر اور عملی اظہار کا باہمی تعلق</text>
+  <text class="head" x="1125" y="84" text-anchor="start" direction="rtl">قلب، عقل اور جسم</text>
+  <text class="sub" x="1125" y="137" text-anchor="start" direction="rtl">اندرونی رخ، غور و فکر اور عملی اظہار کا باہمی تعلق</text>
 
   <rect class="card" x="90" y="240" width="1020" height="260" rx="28"/>
-  <text class="label" x="1060" y="300" text-anchor="end" direction="rtl">قلب — اخلاقی رخ اور نیت</text>
-  <text class="body" x="1060" y="365" text-anchor="end" direction="rtl">میں کس نیت اور ترجیح کے ساتھ عمل کرنا چاہتا ہوں؟</text>
-  <text class="small" x="1060" y="425" text-anchor="end" direction="rtl">سچائی • انصاف • خیرخواہی • ذمہ داری</text>
+  <text class="label" x="1060" y="300" text-anchor="start" direction="rtl">قلب — اخلاقی رخ اور نیت</text>
+  <text class="body" x="1060" y="365" text-anchor="start" direction="rtl">میں کس نیت اور ترجیح کے ساتھ عمل کرنا چاہتا ہوں؟</text>
+  <text class="small" x="1060" y="425" text-anchor="start" direction="rtl">سچائی • انصاف • خیرخواہی • ذمہ داری</text>
   <path class="line" d="M600 500 L600 565"/>
   <path class="line" d="M580 545 L600 565 L620 545"/>
 
   <rect class="card" x="90" y="590" width="1020" height="260" rx="28"/>
-  <text class="label" x="1060" y="650" text-anchor="end" direction="rtl">عقل — غور و فکر اور جانچ</text>
-  <text class="body" x="1060" y="715" text-anchor="end" direction="rtl">حقیقت کیا ہے؟ کون سی معلومات اور متبادل موجود ہیں؟</text>
-  <text class="small" x="1060" y="775" text-anchor="end" direction="rtl">معلومات • دلیل • نتیجہ • مشورہ</text>
+  <text class="label" x="1060" y="650" text-anchor="start" direction="rtl">عقل — غور و فکر اور جانچ</text>
+  <text class="body" x="1060" y="715" text-anchor="start" direction="rtl">حقیقت کیا ہے؟ کون سی معلومات اور متبادل موجود ہیں؟</text>
+  <text class="small" x="1060" y="775" text-anchor="start" direction="rtl">معلومات • دلیل • نتیجہ • مشورہ</text>
   <path class="line" d="M600 850 L600 915"/>
   <path class="line" d="M580 895 L600 915 L620 895"/>
 
   <rect class="card" x="90" y="940" width="1020" height="260" rx="28"/>
-  <text class="label" x="1060" y="1000" text-anchor="end" direction="rtl">جسم — عمل اور جسمانی تجربہ</text>
-  <text class="body" x="1060" y="1065" text-anchor="end" direction="rtl">میں اپنے الفاظ، آواز، حرکات اور کام کو کیسے استعمال کروں؟</text>
-  <text class="small" x="1060" y="1125" text-anchor="end" direction="rtl">گفتگو • حرکت • آرام • صحت کی ضرورت</text>
+  <text class="label" x="1060" y="1000" text-anchor="start" direction="rtl">جسم — عمل اور جسمانی تجربہ</text>
+  <text class="body" x="1060" y="1065" text-anchor="start" direction="rtl">میں اپنے الفاظ، آواز، حرکات اور کام کو کیسے استعمال کروں؟</text>
+  <text class="small" x="1060" y="1125" text-anchor="start" direction="rtl">گفتگو • حرکت • آرام • صحت کی ضرورت</text>
 
   <path class="line" d="M150 1225 C110 1185 110 535 150 500"/>
   <path class="line" d="M170 520 L150 500 L130 520"/>
@@ -43,7 +43,7 @@
   <path class="line" d="M1030 870 L1050 850 L1070 870"/>
 
   <rect class="soft" x="90" y="1260" width="1020" height="180" rx="26"/>
-  <text class="label" x="1060" y="1315" text-anchor="end" direction="rtl">اہم وضاحت</text>
-  <text class="small" x="1060" y="1365" text-anchor="end" direction="rtl">یہ ایک سادہ تعلیمی خاکہ ہے؛ طبی تشریح یا ہر عالم کا متفقہ نظریہ نہیں۔</text>
-  <text class="small" x="1060" y="1410" text-anchor="end" direction="rtl">تینوں پہلو ایک دوسرے پر اثر انداز ہو سکتے ہیں۔</text>
+  <text class="label" x="1060" y="1315" text-anchor="start" direction="rtl">اہم وضاحت</text>
+  <text class="small" x="1060" y="1365" text-anchor="start" direction="rtl">یہ ایک سادہ تعلیمی خاکہ ہے؛ طبی تشریح یا ہر عالم کا متفقہ نظریہ نہیں۔</text>
+  <text class="small" x="1060" y="1410" text-anchor="start" direction="rtl">تینوں پہلو ایک دوسرے پر اثر انداز ہو سکتے ہیں۔</text>
 </svg>
