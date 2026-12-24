@@ -10,7 +10,7 @@
 
 The existing SVG artwork was retained in its course, volume, or chapter asset folders. The source SVG files were not pasted into Markdown as XML, moved, or duplicated. Where an existing SVG was not displayed by its learner-facing chapter manuscript, a relative Markdown image reference, descriptive alt text, and a short Urdu caption were added. Where a manuscript already displayed its matching SVG, it was left unchanged.
 
-The repository inventory contains **821 SVG files** in the 33 parent-course folders in this scope. Two D02 files are course-wide diagrams without chapter numbers; the other inventory entries are chapter-associated files. The course table below records the current file inventory and whether the existing artwork is now displayed in the corresponding learner manuscripts.
+The repository inventory contains **827 SVG files** in the 33 parent-course folders in this scope. Two D02 files are course-wide diagrams without chapter numbers; the other inventory entries are chapter-associated files. The course table below records the current file inventory and whether the existing artwork is now displayed in the corresponding learner manuscripts.
 
 | Course | SVG files | Chapter coverage / audit result |
 |---|---:|---|
