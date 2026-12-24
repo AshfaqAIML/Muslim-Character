@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E05
 
-This is the E05 course workspace. First working manuscript packages exist for Chapters 01–11; the remaining 8 chapters remain at the outline stage. No chapter has been approved or published as final teaching material.
+This is the E05 course workspace. First working manuscript packages exist for Chapters 01–12; the remaining 7 chapters remain at the outline stage. No chapter has been approved or published as final teaching material.
 
 ## Documents
 - [Manuscript production progress](PROGRESS-AND-MANUSCRIPT-STATUS.md)
@@ -15,7 +15,7 @@ This is the E05 course workspace. First working manuscript packages exist for Ch
 - Core textbook: *The Builders of Muslim Knowledge: Scholars, Educators, Thinkers and Spiritual Authorities*
 - Planned volumes: 3 · Planned chapters: 19
 - Target age: 13–25 · Prerequisites: A06, E01 and E02
-- Status: **Initial manuscript packages generated — Chapters 01–11 of 19; review gates open**
+- Status: **Initial manuscript packages generated — Chapters 01–12 of 19; review gates open**
 
 ## Generated working chapters
 - [Chapter 01 — The Concept of Islamic Scholarship](books/VOLUME-01/chapters/CHAPTER-01-THE-CONCEPT-OF-ISLAMIC-SCHOLARSHIP/README.md)
@@ -32,6 +32,8 @@ This is the E05 course workspace. First working manuscript packages exist for Ch
 - [Chapter 10 — Sufi Scholars and Spiritual Authorities](books/VOLUME-01/chapters/CHAPTER-10-SUFI-SCHOLARS-AND-SPIRITUAL-AUTHORITIES/README.md) — 12 Urdu-first lessons, 40,435-character expanded reading edition (71,084 UTF-8 bytes; counted from the live file), instructor guide, separate answer key, 30-entry preliminary source register and two SVG references. Review gates remain open.
 
 - [Chapter 11 — Women Companions and Early Knowledge Transmitters](books/VOLUME-02/chapters/CHAPTER-11-WOMEN-COMPANIONS-AND-EARLY-KNOWLEDGE-TRANSMITTERS/README.md) — 12 Urdu-first lessons, 35k-character expanded reading edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVG references. Review gates remain open.
+
+- [Chapter 12 — Women Hadith Scholars](books/VOLUME-02/chapters/CHAPTER-12-WOMEN-HADITH-SCHOLARS/README.md) — 12 Urdu-first lessons, 13,737-character expanded reading edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVG diagrams. All review gates remain open.
 
 ## How to write a chapter here
 1. Read the course architecture for boundaries and the overlap register.
