@@ -18,26 +18,26 @@
   <path class="line" d="M700 300 V345"/>
   <rect x="160" y="345" width="1080" height="130" rx="22" class="card"/>
   <circle cx="250" cy="410" r="32" class="soft"/><text x="250" y="420" text-anchor="middle" class="num">1</text>
-  <text x="1125" y="395" text-anchor="end" class="head ink" direction="rtl">اپنے حالات کا جائزہ</text>
-  <text x="1125" y="435" text-anchor="end" class="body muted" direction="rtl">کیا آج مناسب نیند اور فجر کا وقت محفوظ ہے؟</text>
+  <text x="1125" y="395" text-anchor="start" class="head ink" direction="rtl">اپنے حالات کا جائزہ</text>
+  <text x="1125" y="435" text-anchor="start" class="body muted" direction="rtl">کیا آج مناسب نیند اور فجر کا وقت محفوظ ہے؟</text>
 
   <path class="line" d="M700 475 V520"/>
   <rect x="160" y="520" width="1080" height="130" rx="22" class="card"/>
   <circle cx="250" cy="585" r="32" class="soft"/><text x="250" y="595" text-anchor="middle" class="num">2</text>
-  <text x="1125" y="570" text-anchor="end" class="head ink" direction="rtl">اختیاری طور پر دو رکعت نفل</text>
-  <text x="1125" y="610" text-anchor="end" class="body muted" direction="rtl">قابلِ عمل رات منتخب کریں؛ یہ کوئی لازمی ہدف نہیں۔</text>
+  <text x="1125" y="570" text-anchor="start" class="head ink" direction="rtl">اختیاری طور پر دو رکعت نفل</text>
+  <text x="1125" y="610" text-anchor="start" class="body muted" direction="rtl">قابلِ عمل رات منتخب کریں؛ یہ کوئی لازمی ہدف نہیں۔</text>
 
   <path class="line" d="M700 650 V695"/>
   <rect x="160" y="695" width="1080" height="130" rx="22" class="card"/>
   <circle cx="250" cy="760" r="32" class="soft"/><text x="250" y="770" text-anchor="middle" class="num">3</text>
-  <text x="1125" y="745" text-anchor="end" class="head ink" direction="rtl">حنفی وتر کو الگ رکھیں</text>
-  <text x="1125" y="785" text-anchor="end" class="body muted" direction="rtl">وتر حنفی فقہ میں واجب اور تین رکعت ہے؛ تفصیل A08 میں۔</text>
+  <text x="1125" y="745" text-anchor="start" class="head ink" direction="rtl">حنفی وتر کو الگ رکھیں</text>
+  <text x="1125" y="785" text-anchor="start" class="body muted" direction="rtl">وتر حنفی فقہ میں واجب اور تین رکعت ہے؛ تفصیل A08 میں۔</text>
 
   <path class="line" d="M700 825 V870"/>
   <rect x="160" y="870" width="1080" height="130" rx="22" class="warn"/>
   <circle cx="250" cy="935" r="32" fill="#fff" stroke="#c89b58" stroke-width="2"/><text x="250" y="945" text-anchor="middle" class="num">4</text>
-  <text x="1125" y="920" text-anchor="end" class="head ink" direction="rtl">ضرر یا تھکن ہو تو معمول بدلیں</text>
-  <text x="1125" y="960" text-anchor="end" class="body muted" direction="rtl">نیند، صحت یا فرض ذمہ داری متاثر ہو تو رک جائیں یا آرام کریں۔</text>
+  <text x="1125" y="920" text-anchor="start" class="head ink" direction="rtl">ضرر یا تھکن ہو تو معمول بدلیں</text>
+  <text x="1125" y="960" text-anchor="start" class="body muted" direction="rtl">نیند، صحت یا فرض ذمہ داری متاثر ہو تو رک جائیں یا آرام کریں۔</text>
 
   <text x="700" y="1065" text-anchor="middle" class="sub muted" direction="rtl">نجی تجربہ اختیاری ہے؛ کسی کو جگانے یا ریکارڈ جمع کرانے پر مجبور نہ کریں۔</text>
 </svg>
