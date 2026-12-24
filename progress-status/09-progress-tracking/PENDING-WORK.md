@@ -3835,3 +3835,23 @@ Initial Urdu-first working package committed on 25 December 2026.
 **Current gates:** Qur'an and Hadith print collation, Hadith takhrij, sīrah recension/history review, tafsir/classical fiqh review, specialist governance review, educational review, Urdu proofreading, safeguarding/privacy review, SVG browser RTL/mobile/print/accessibility inspection, DOCX/PDF generation, website/CMS integration and publication review remain OPEN. The two SVG files are embedded inline in the learner manuscript; visual approval has not been claimed.
 
 **E06 repository baseline after Chapter 04:** 3/16 learner manuscripts; 3/16 instructor keys; 3/16 preliminary source registers; 6 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until its earlier handoff package is integrated and read back. D-03 and D-04 curriculum-owner decisions remain open.
+
+
+### E06 — Chapter 05 initial Urdu-first working package — 25 December 2026
+
+**Accountability and Public Trust — جواب دہی اور عوامی اعتماد** has an initial learner manuscript, separate instructor answer key, preliminary source register, two original SVGs, package README and pending-work checklist committed on main.
+
+**Package files**
+- [Learner manuscript](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-05-ACCOUNTABILITY-AND-PUBLIC-TRUST.md)
+- [Instructor answer key](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Accountability chain SVG](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-05-ACCOUNTABILITY-CHAIN.svg)
+- [Accountability charter worksheet SVG](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-05-ACCOUNTABILITY-CHARTER-WORKSHEET.svg)
+- [Package README](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-05-README.md)
+- [Pending-work checklist](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-05-PENDING-WORK.md)
+
+**Scope and source cautions:** Qur'an 4:58, 4:59 and 9:105 are source leads only. The hadith leads are separately registered: Sahih al-Bukhari 893, Sahih Muslim 1829a, Sahih Muslim 55a and Sahih al-Bukhari 7174; all remain UNVERIFIED pending printed-source collation. Historical discussion separates the Bayt al-mal/diwan, qadi courts, mazalim and hisba. Umar's administrative-record claims are treated as leads, not as a verified modern transparency system. Qadi records and public sittings are not generalized across all periods. Contemporary whistleblowing and audit practices are presented as modern organizational design subject to local law and review.
+
+**Current gates:** Qur'an/Hadith printed-source collation, Umar-era primary-source research, qadi/mazalim/hisba historiography, Hanafi/Ahl-e-Sunnat and governance review, contemporary whistleblowing/privacy/employment/audit-law review, educational and Urdu review, safeguarding, SVG browser RTL/mobile/print/accessibility inspection, DOCX/PDF generation, website/CMS integration and publication review remain OPEN. Both SVGs are embedded inline in the learner manuscript; visual approval has not been claimed.
+
+**E06 repository baseline after Chapter 05:** 4/16 learner manuscripts; 4/16 instructor keys; 4/16 preliminary source registers; 8 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until its earlier handoff package is integrated and read back. D-03 and D-04 curriculum-owner decisions remain open.

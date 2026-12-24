@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E06
 
-This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–04 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
+This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–05 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
 
 ## Documents
 
@@ -18,12 +18,13 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 17+ · Prerequisites: A03, B01, D01 and E01
 - Language: Urdu-first; Arabic source text only after verification; limited English support
-- Current first-draft repository count: 3/16 learner manuscripts; 0 approved manuscripts
+- Current first-draft repository count: 4/16 learner manuscripts; 0 approved manuscripts
 - Chapter 02 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 03 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 04 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
+- Chapter 05 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
 - Chapter 01: previously reported as prepared in the conversation handoff, but no committed package was found in the master-branch read-back; it is not included in repository counts until integrated and verified.
-- Status: **In progress — initial Chapter 02–04 working packages; all source and review gates remain open**
+- Status: **In progress — initial Chapter 02–05 working packages; all source and review gates remain open**
 
 ## Writing and review rules
 
@@ -59,5 +60,14 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - All Qur'an, Hadith, sīrah and classical-source entries remain UNVERIFIED.
 - Print-source collation, Hadith takhrij/numbering, sīrah recension checks, tafsir and specialist review remain open.
 - Family consultation is limited to the specific 2:233 weaning context; detailed family fiqh remains in C04.
+- Educational, Urdu proofreading, safeguarding/privacy, SVG browser RTL/mobile/print/accessibility and production review remain open.
+- DOCX/PDF and website/CMS integration have not been performed.
+
+
+## Chapter 05 review state
+
+- All Qur'an, Hadith and historical-institution entries remain UNVERIFIED.
+- Print-source collation, Hadith numbering/takhrij, tafsir, Umar-era administrative history and qadi/mazalim/hisba historiography review remain open.
+- Contemporary whistleblowing, employment, audit and privacy-law applications require jurisdiction-specific review.
 - Educational, Urdu proofreading, safeguarding/privacy, SVG browser RTL/mobile/print/accessibility and production review remain open.
 - DOCX/PDF and website/CMS integration have not been performed.

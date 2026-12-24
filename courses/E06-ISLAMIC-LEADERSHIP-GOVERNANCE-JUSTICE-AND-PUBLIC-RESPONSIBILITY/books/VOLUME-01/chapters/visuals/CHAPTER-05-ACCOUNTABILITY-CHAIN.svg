@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+<title id="title">جواب دہی کی زنجیر</title>
+<desc id="desc" lang="ur">یہ تعلیمی خاکہ قیادت، اہلکاروں، آزاد نگرانی اور عوامی رائے/شکایت کے درمیان جواب دہی دکھاتا ہے۔ ہر مرحلے میں ریکارڈ، رپورٹنگ، جانچ اور اصلاح شامل ہیں۔</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f8fb"/><stop offset="1" stop-color="#e8eef4"/></linearGradient>
+ <linearGradient id="main" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#183b56"/><stop offset="1" stop-color="#245d70"/></linearGradient>
+ <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3z" fill="#60798c"/></marker>
+ <style>
+ .title{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:40px;font-weight:700;fill:#17364b}
+ .sub{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:19px;fill:#526a7b}
+ .head{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:25px;font-weight:700;fill:#17364b}
+ .body{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:18px;fill:#425a6b}
+ .rtl{direction:rtl;unicode-bidi:plaintext;text-anchor:middle}
+ .card{fill:#fff;stroke:#bfd0dc;stroke-width:2}
+ .line{fill:none;stroke:#60798c;stroke-width:4;marker-end:url(#arr)}
+ </style>
+</defs>
+<rect width="1200" height="920" rx="28" fill="url(#bg)"/>
+<text x="600" y="76" class="title rtl">جواب دہی کی زنجیر</text>
+<text x="600" y="115" class="sub rtl">اختیار → ریکارڈ → نگرانی → شکایت → اصلاح</text>
+
+<rect x="90" y="170" width="440" height="155" rx="22" class="card"/>
+<text x="310" y="218" class="head rtl">اعلیٰ قیادت</text>
+<text x="310" y="258" class="body rtl">پالیسی، اختیار، وسائل اور تقرری</text>
+<text x="310" y="292" class="body rtl">کارکردگی اور نتائج کی جواب دہی</text>
+
+<rect x="670" y="170" width="440" height="155" rx="22" class="card"/>
+<text x="890" y="218" class="head rtl">اہلکار اور شعبے</text>
+<text x="890" y="258" class="body rtl">روزمرہ خدمت، فیصلے اور ریکارڈ</text>
+<text x="890" y="292" class="body rtl">اخراجات اور عمل کی وضاحت</text>
+
+<path d="M530 248 L650 248" class="line"/>
+<path d="M890 325 L890 390 L600 390" fill="none" stroke="#60798c" stroke-width="4"/>
+<path d="M310 325 L310 390 L600 390" fill="none" stroke="#60798c" stroke-width="4"/>
+<path d="M600 390 L600 445" class="line"/>
+
+<rect x="330" y="465" width="540" height="150" rx="26" fill="url(#main)"/>
+<text x="600" y="514" class="head rtl" style="fill:#fff">آزاد نگرانی</text>
+<text x="600" y="554" class="body rtl" style="fill:#e9f1f5">آڈٹ • جائزہ • مفادات کا ٹکراؤ</text>
+<text x="600" y="587" class="body rtl" style="fill:#e9f1f5">ثبوت، منصفانہ سماعت اور اصلاح</text>
+
+<path d="M600 615 L600 675" class="line"/>
+<rect x="90" y="698" width="440" height="145" rx="22" class="card"/>
+<text x="310" y="746" class="head rtl">عوام اور مستفید افراد</text>
+<text x="310" y="785" class="body rtl">سوال، feedback اور محفوظ شکایت</text>
+<text x="310" y="818" class="body rtl">حقوق اور ادارہ جاتی رائے</text>
+<rect x="670" y="698" width="440" height="145" rx="22" class="card"/>
+<text x="890" y="746" class="head rtl">اصلاح اور واپسی</text>
+<text x="890" y="785" class="body rtl">ذمہ دار، آخری تاریخ اور ثبوت</text>
+<text x="890" y="818" class="body rtl">اگلا رپورٹنگ/آڈٹ دور</text>
+<path d="M530 772 L650 772" class="line"/>
+<path d="M890 698 L890 660 L1030 660 L1030 390 L895 390" fill="none" stroke="#60798c" stroke-width="3" stroke-dasharray="9 8"/>
+<text x="1010" y="636" class="body rtl">واپسی</text>
+</svg>

@@ -13,7 +13,7 @@
 | 02 | Leadership as Amanah | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-02-LEADERSHIP-AS-AMANAH.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) |
 | 03 | Justice and Fairness | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-03-JUSTICE-AND-FAIRNESS.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) |
 | 04 | Shura and Consultation | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-04-SHURA-AND-CONSULTATION.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) |
-| 05 | Accountability and Public Trust | Outline only | — | — |
+| 05 | Accountability and Public Trust | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-05-ACCOUNTABILITY-AND-PUBLIC-TRUST.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) |
 | 06 | The Prophetic Model of Leadership | Outline only | — | — |
 | 07 | Leadership of the Rashidun Caliphs | Outline only | — | — |
 | 08 | Administration and Public Institutions | Outline only | — | — |
@@ -91,6 +91,31 @@ Chapter 04 introduces shura as an ethical and practical consultation method. It 
 The chapter does not equate shura with mandatory majority voting in every matter, nor claim that one modern constitutional structure is prescribed by the chapter's Qur'anic references. Family-law detail remains with C04. All sources remain UNVERIFIED pending print collation and specialist review.
 
 ## Chapter 04 production state
+
+- Learner manuscript: initial Urdu-first working draft committed.
+- Instructor key: initial draft committed.
+- Preliminary source register: committed; all entries UNVERIFIED.
+- Original SVG working visuals: 2; both embedded in the learner manuscript.
+- Approved manuscripts: 0.
+- DOCX/PDF and website/CMS integration: not performed.
+
+
+## Chapter 05 deliverables
+
+- Learner manuscript: CHAPTER-05-ACCOUNTABILITY-AND-PUBLIC-TRUST.md
+- Instructor answer key: answer-keys/CHAPTER-05-ANSWER-KEY.md
+- Preliminary source register: source-registers/CHAPTER-05-SOURCE-REGISTER.md
+- Visuals: visuals/CHAPTER-05-ACCOUNTABILITY-CHAIN.svg and visuals/CHAPTER-05-ACCOUNTABILITY-CHARTER-WORKSHEET.svg
+- Package README: CHAPTER-05-README.md
+- Pending-work checklist: pending-work/CHAPTER-05-PENDING-WORK.md
+
+## Chapter 05 scope controls
+
+Chapter 05 develops accountability as an ethical and institutional responsibility chain. It uses Qur'anic leads 4:58, 4:59 and 9:105, and separately registers Sahih al-Bukhari 893, Sahih Muslim 1829a, Sahih Muslim 55a and Sahih al-Bukhari 7174. The reports are not merged, and all remain UNVERIFIED pending printed collation.
+
+Historical discussion distinguishes Bayt al-mal/diwan, qadi courts, mazalim and hisba. Umar's administrative records remain historical leads pending primary-source collation. The chapter does not equate early court records or mazalim with modern transparency, appellate courts, ombuds offices or independent audits. Modern whistleblowing and audit practices are presented as contemporary organizational design, subject to local law and review.
+
+## Chapter 05 production state
 
 - Learner manuscript: initial Urdu-first working draft committed.
 - Instructor key: initial draft committed.

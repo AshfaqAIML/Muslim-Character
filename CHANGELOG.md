@@ -1,3 +1,15 @@
+## 25 December 2026 — E06 Chapter 05 initial Urdu-first working package
+
+- Added **Accountability and Public Trust (جواب دہی اور عوامی اعتماد)** as a learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working visuals: **Accountability Chain** and **Organisational Accountability Charter Worksheet**. Both SVGs are stored under `visuals/` and embedded inline at relevant teaching points in the learner manuscript.
+- Followed the controlling outline: responsibility chain (ruler, officials and people), hadith leads on entrusted responsibility, counsel and gifts taken by officials; historical discussion of the Bayt al-mal/diwan, qadi proceedings and records, mazalim and hisba; and present-day reporting/audit cycles, lawful whistleblowing channels and responsible resignation/hand-over.
+- Kept separate report locators for Sahih al-Bukhari 893, Sahih Muslim 1829a, Sahih Muslim 55a and Sahih al-Bukhari 7174. All religious-source entries remain **UNVERIFIED** pending printed-source collation and qualified human review.
+- Distinguished historical financial registers and public-treasury administration from modern open-budget, freedom-of-information and independent-audit systems. Distinguished qadi courts, mazalim and hisba; did not generalize Ottoman court-register evidence to all early periods. Umar-era asset-inventory and public-hearing reports remain historical leads pending primary-source collation.
+- Updated the Chapter 05 outline status, Volume I chapter index, E06 README and architecture, book specification, consolidated outline, central courses directory, master architecture, architecture tracker, course-status dashboard, central pending-work ledger and changelog.
+- **E06 repository first-draft count after this package:** 4/16 learner manuscripts, 4/16 instructor keys, 4/16 preliminary source registers and 8 SVG working visuals; approved manuscripts: **0**. Chapter 01 remains unintegrated from the earlier handoff and is excluded from the count.
+- Qualified Hanafi/Ahl-e-Sunnat Qur'an/tafsir and fiqh, Hadith/takhrij, early Islamic administrative history, qadi/mazalim/hisba, contemporary whistleblowing/privacy/employment/audit-law, educational, Urdu/Arabic, safeguarding, SVG browser RTL/mobile/print/accessibility and publication reviews remain OPEN. No DOCX/PDF or website/CMS integration is claimed. This is an initial working draft, not scholarly approval.
+
+---
+
 ## 25 December 2026 — E06 Chapter 04 initial Urdu-first working package
 
 - Added **Shura and Consultation (شوریٰ اور مشاورت)** as a learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working visuals: **Shura Consultation Circle** and **Session Agenda Worksheet**. Both SVGs are stored under `visuals/` and embedded inline at the relevant points in the learner manuscript.

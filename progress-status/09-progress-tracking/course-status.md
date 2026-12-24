@@ -1729,7 +1729,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | E03 — South Asian Islamic History | 2 | Chapters 01–14 have initial working manuscript packages | 14 / 14 learner manuscripts; 0 approved | Initial working packages complete; all source-verification, scholarly, educational, editorial, Urdu/Arabic, accessibility and publication gates remain OPEN |
 | E04 — Islamic Civilisation | 3 | Chapters 01–12 initial Urdu-first working packages; Chapters 13–18 outline-only | 12 / 18 learner manuscripts; 0 approved | Initial drafting; all source-verification, scholarly, educational, editorial, language, accessibility and publication gates remain OPEN |
 | E05 — Muslim Scholars and Intellectual Heritage | 3 | No manuscript workspace found | 0 / planned | Planned |
-| E06 — Islamic Leadership and Governance | 1 | Chapters 02–04 initial Urdu-first working packages committed; Chapter 01 handoff package not integrated into master branch | 3 / 16 learner drafts; 0 approved | In progress |
+| E06 — Islamic Leadership and Governance | 1 | Chapters 02–05 initial Urdu-first working packages committed; Chapter 01 handoff package not integrated into master branch | 4 / 16 learner drafts; 0 approved | In progress |
 | E07 — Building the Muslim Future | 1 | No manuscript workspace found | 0 / planned | Planned |
 
 **Course-ID rule:** Parent-course IDs remain the permanent IDs from the Master Curriculum Catalogue. Pathway books such as YE-01, YE-03 and GM-06 are separate editions/products mapped to parent courses; they are not additional parent-course IDs.

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1420" viewBox="0 0 1000 1420" role="img" aria-labelledby="title desc">
+<title id="title">تنظیمی جواب دہی کا چارٹر — ورک شیٹ</title>
+<desc id="desc" lang="ur">قابلِ طباعت ورک شیٹ جس میں مقصد، اختیارات، مالی ریکارڈ، رپورٹنگ، آڈٹ، تحائف، شکایت، آزاد تحقیق اور اصلاح درج کی جا سکتی ہے۔</desc>
+<defs><style>
+.h{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:36px;font-weight:700;fill:#17364b}
+.sub{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:18px;fill:#526a7b}
+.lab{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:23px;font-weight:700;fill:#17364b}
+.hint{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:16px;fill:#718493}
+.num{font-family:Arial,sans-serif;font-size:17px;font-weight:700;fill:#fff}
+.card{fill:#fff;stroke:#c5d2dc;stroke-width:2}
+.rule{stroke:#d7e0e7;stroke-width:2}
+.rtl{direction:rtl;unicode-bidi:plaintext;text-anchor:end}
+</style></defs>
+<rect width="1000" height="1420" rx="26" fill="#f4f7fa"/>
+<text x="500" y="68" class="h" direction="rtl" unicode-bidi="plaintext" text-anchor="middle">تنظیمی جواب دہی کا چارٹر — ورک شیٹ</text>
+<text x="500" y="105" class="sub" direction="rtl" unicode-bidi="plaintext" text-anchor="middle">ذمہ داری، رپورٹنگ، نگرانی اور اصلاح پہلے سے واضح کریں</text>
+
+<rect x="55" y="140" width="890" height="90" rx="16" class="card"/>
+<text x="900" y="176" class="lab rtl">تنظیم کا نام اور بنیادی مقصد</text><line x1="85" y1="204" x2="900" y2="204" class="rule"/>
+<rect x="55" y="248" width="890" height="125" rx="16" class="card"/>
+<circle cx="90" cy="282" r="20" fill="#245d70"/><text x="90" y="288" class="num" text-anchor="middle">1</text>
+<text x="900" y="294" class="lab rtl">منصب، اختیار اور حد</text><text x="900" y="329" class="hint rtl">کس کو کیا منظوری دینے کا حق ہے؟</text><line x1="85" y1="348" x2="900" y2="348" class="rule"/>
+<rect x="55" y="390" width="890" height="125" rx="16" class="card"/>
+<circle cx="90" cy="424" r="20" fill="#245d70"/><text x="90" y="430" class="num" text-anchor="middle">2</text>
+<text x="900" y="436" class="lab rtl">مالی اور عملی ریکارڈ</text><text x="900" y="471" class="hint rtl">رسید، منظوری، خدمت اور فیصلے کا ثبوت</text><line x1="85" y1="490" x2="900" y2="490" class="rule"/>
+<rect x="55" y="532" width="890" height="125" rx="16" class="card"/>
+<circle cx="90" cy="566" r="20" fill="#245d70"/><text x="90" y="572" class="num" text-anchor="middle">3</text>
+<text x="900" y="578" class="lab rtl">رپورٹنگ کا دورانیہ اور وصول کنندہ</text><text x="900" y="613" class="hint rtl">ماہانہ، سہ ماہی یا سالانہ رپورٹ کس کو؟</text><line x1="85" y1="632" x2="900" y2="632" class="rule"/>
+<rect x="55" y="674" width="890" height="125" rx="16" class="card"/>
+<circle cx="90" cy="708" r="20" fill="#b36b37"/><text x="90" y="714" class="num" text-anchor="middle">4</text>
+<text x="900" y="720" class="lab rtl">آڈٹ اور آزاد جائزہ</text><text x="900" y="755" class="hint rtl">کون جانچ کرے گا؟ مفادات کا ٹکراؤ کیسے روکا جائے؟</text><line x1="85" y1="774" x2="900" y2="774" class="rule"/>
+<rect x="55" y="816" width="890" height="125" rx="16" class="card"/>
+<circle cx="90" cy="850" r="20" fill="#b36b37"/><text x="90" y="856" class="num" text-anchor="middle">5</text>
+<text x="900" y="862" class="lab rtl">تحائف اور مفادات کا ٹکراؤ</text><text x="900" y="897" class="hint rtl">اظہار، پابندی اور علیحدگی کا اصول</text><line x1="85" y1="916" x2="900" y2="916" class="rule"/>
+<rect x="55" y="958" width="890" height="125" rx="16" class="card"/>
+<circle cx="90" cy="992" r="20" fill="#b36b37"/><text x="90" y="998" class="num" text-anchor="middle">6</text>
+<text x="900" y="1004" class="lab rtl">شکایت اور محفوظ اطلاع</text><text x="900" y="1039" class="hint rtl">سربراہ کے خلاف شکایت کا متبادل راستہ؟</text><line x1="85" y1="1058" x2="900" y2="1058" class="rule"/>
+<rect x="55" y="1100" width="890" height="125" rx="16" class="card"/>
+<circle cx="90" cy="1134" r="20" fill="#2f765d"/><text x="90" y="1140" class="num" text-anchor="middle">7</text>
+<text x="900" y="1146" class="lab rtl">تحقیق، رازداری اور منصفانہ سماعت</text><text x="900" y="1181" class="hint rtl">ثبوت، جواب کا حق اور عدمِ انتقام</text><line x1="85" y1="1200" x2="900" y2="1200" class="rule"/>
+<rect x="55" y="1242" width="890" height="125" rx="16" class="card"/>
+<circle cx="90" cy="1276" r="20" fill="#2f765d"/><text x="90" y="1282" class="num" text-anchor="middle">8</text>
+<text x="900" y="1288" class="lab rtl">اصلاح، ذمہ دار اور تکمیل کا ثبوت</text><text x="900" y="1323" class="hint rtl">آخری تاریخ اور اگلی جانچ کا دن</text><line x1="85" y1="1342" x2="900" y2="1342" class="rule"/>
+</svg>
