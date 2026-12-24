@@ -82,7 +82,7 @@ Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.
 - Chapters 01–07: working packages generated (12 lessons and supporting files per chapter).
 - Chapter 08 — Islamic Jurists and Legal Methodology: working package generated (12 lessons, 46k-character reading edition, instructor guide, 30-entry preliminary source register, pending-work checklist and two SVGs embedded in the reading edition).
 - Chapter 09 — Philosophers and Intellectual Thinkers: working package generated (12 Urdu-first lessons, 43,115-character expanded edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVGs linked in the reading edition).
-- Chapter 10 — Sufi Scholars and Spiritual Authorities: working package generated (12 Urdu-first lessons, 71,084-byte expanded edition (GitHub file size; character count not verified), instructor guide, separate answer key, 30-entry preliminary source register and two SVGs linked in the reading edition).
+- Chapter 10 — Sufi Scholars and Spiritual Authorities: working package generated (12 Urdu-first lessons, 40,435-character expanded edition (71,084 UTF-8 bytes; counted from the live file), instructor guide, separate answer key, 30-entry preliminary source register and two SVGs linked in the reading edition).
 - Chapters 11–19: planning outlines only; not generated.
 - No chapter is approved or publication-ready. See [PROGRESS-AND-MANUSCRIPT-STATUS.md](PROGRESS-AND-MANUSCRIPT-STATUS.md).
 
