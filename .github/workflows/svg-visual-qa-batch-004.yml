@@ -3,8 +3,6 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths:
-      - "scripts/qa/render_svg_batch_004.py"
 permissions:
   contents: read
 jobs:
