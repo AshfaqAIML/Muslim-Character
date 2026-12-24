@@ -1,11 +1,38 @@
 # Lesson 04 — The Making of a Mufti and Jurist
+# سبق 04 — مفتی، فقیہ اور مصنف کا علمی کردار
 
-A mufti answers questions of Islamic law through disciplined scholarship. A faqih works within jurisprudential reasoning. A teacher transmits knowledge; a commentator explains a text; a polemicist argues against a position. One scholar may perform several roles, but the roles should not be collapsed.
+**E03 · Chapter 11 · Part II · expanded Urdu-first lesson**
 
-Ahmad Raza's fatwa activity connected him to questions arising from everyday life: worship, trade, family relations, ritual practice, social custom, public institutions and disputed expressions. A fatwa therefore provides evidence about legal reasoning and the concerns of people who approached the scholar.
+### مفتی کا منصب
 
-A fatwa is not automatically a court judgment, universal consensus or a description of what every Muslim actually did. It is an answer framed in response to a question and its stated circumstances. Recover the question, answer, date (if known), edition and legal context before quoting.
+مفتی وہ اہلِ علم ہے جو کسی سوال کے حالات کو سمجھ کر فقہی روایت اور اصول کی روشنی میں جواب دیتا ہے۔ فقیہ فقہی دلائل، اصول، اقوال اور تطبیق کے علوم سے واقف ہوتا ہے۔ مدرس علم منتقل کرتا ہے؛ شارح کسی متن کی وضاحت کرتا ہے؛ محقق ماخذ اور دلائل کی تحقیق کرتا ہے؛ اور مناظر کسی خاص موقف کے جواب میں دلائل پیش کر سکتا ہے۔ ایک شخص یہ کئی کام انجام دے سکتا ہے، مگر ہر کام کی نوعیت الگ رہتی ہے۔
 
-The social history of a fatwa includes the questioner, route by which the question reached the scholar, language used, local custom and later circulation. A printed compilation may preserve an answer while omitting parts of original correspondence. Absence from a printed edition does not prove an event never occurred.
+احمد رضا خان کے علمی کام میں افتا اہم حیثیت رکھتا ہے۔ فتاویٰ کے ذریعے مختلف علاقوں سے سوالات پہنچتے تھے اور ان کے جواب تحریری صورت میں محفوظ ہوئے۔ اس عمل سے صرف فقہی استدلال ہی نہیں بلکہ سوال پوچھنے والوں کی روزمرہ فکری اور سماجی مشکلات کا بھی پتا چل سکتا ہے۔ [S01، S05]
 
-**Questions:** How do mufti, faqih, teacher and author differ? Why is a fatwa not a court judgment? What can fatwas reveal about social history?
+### فتویٰ کیا ثابت کرتا ہے اور کیا نہیں؟
+
+فتویٰ کسی متعین سوال کے جواب میں دیا جاتا ہے۔ اس میں سوال کرنے والے کے بیان کردہ حالات اہم ہوتے ہیں۔ اگر سوال میں کوئی واقعہ غلط یا نامکمل بیان ہوا ہو تو جواب کا اطلاق بھی اسی بیان کے مطابق ہوگا۔ اس لیے فتویٰ پڑھتے وقت سوال اور جواب دونوں ضروری ہیں۔
+
+فتویٰ بذاتِ خود عدالتی فیصلہ نہیں، نہ پوری امت کے اجماع کا خودکار ثبوت، اور نہ کسی شہر کے تمام لوگوں کے عمل کا سروے۔ یہ ایک عالم کی علمی رائے اور اس کے استدلال کا ماخذ ہے۔ مؤرخ اس سے یہ جان سکتا ہے کہ ایک عالم کے سامنے کس نوعیت کے سوالات آتے تھے، کن مسائل پر رہنمائی دی جاتی تھی اور کن فقہی مراجع سے استدلال کیا جاتا تھا۔
+
+### سوال کے سماجی پس منظر کو پڑھنا
+
+سوال کا موضوع، زبان، مخاطب، مقامی رسم، کاروباری صورت، خاندانی مسئلہ یا نئی ٹیکنالوجی یہ بتا سکتی ہے کہ لوگ کس نوعیت کی رہنمائی چاہتے تھے۔ مگر سوالات کی تعداد کو پوری آبادی کی رائے سمجھنا درست نہیں۔ جو لوگ خط لکھ سکتے تھے، جنہیں عالم تک رسائی حاصل تھی یا جن کے سوالات محفوظ ہو گئے، وہ پورے معاشرے کی نمائندگی لازماً نہیں کرتے۔
+
+### ایک فتویٰ پڑھنے کے سات مراحل
+
+1. سوال کا پورا متن پڑھیں اور حالات نوٹ کریں۔
+2. جواب کا خلاصہ اپنے الفاظ میں لکھیں۔
+3. نتیجے اور دلیل کو الگ رکھیں۔
+4. قرآن، حدیث، فقہی کتاب یا سابقہ فتویٰ کے حوالہ جات درج کریں۔
+5. ہر حوالہ کے اصل متن اور ایڈیشن کی تصدیق کریں۔
+6. یہ دیکھیں کہ جواب کسی خاص زمانے یا شرط سے متعلق ہے یا عمومی اصول بیان کرتا ہے۔
+7. کسی پیچیدہ فقہی تعبیر کو اہلِ افتا سے جانچوائیں۔
+
+### اس سبق کا خلاصہ
+
+فتویٰ ایک علمی اور سماجی ماخذ ہے۔ اسے مکمل سیاق، سوال، جواب، مراجع اور ایڈیشن کے ساتھ پڑھنے سے ہی اس کی درست تاریخی اور فقہی حیثیت سمجھی جا سکتی ہے۔
+
+**تحقیقی سرگرمی:** کسی مستند مطبوعہ مجموعے سے ایک فتویٰ منتخب کریں۔ ایک صفحے پر سوال، جواب، دلائل، مراجع، تاریخ اور غیر حل شدہ سوالات الگ الگ درج کریں۔
+
+---
