@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E05
 
-This is the E05 course workspace. A first working manuscript package exists for Chapter 01; the remaining 18 chapters remain at the outline stage. No chapter has been approved or published as final teaching material.
+This is the E05 course workspace. First working manuscript packages exist for Chapters 01 and 02; the remaining 17 chapters remain at the outline stage. No chapter has been approved or published as final teaching material.
 
 ## Documents
 
@@ -20,7 +20,11 @@ This is the E05 course workspace. A first working manuscript package exists for 
 - Core textbook: *The Builders of Muslim Knowledge: Scholars, Educators, Thinkers and Spiritual Authorities*
 - Planned volumes: 3 · Planned chapters: 19
 - Target age: 13–25 · Prerequisites: A06, E01 and E02
-- Status: **Initial manuscript package generated — Chapter 01 of 19; review gates open**
+- Status: **Initial manuscript packages generated — Chapters 01–02 of 19; review gates open**
+
+## Generated working chapters
+
+- [Chapter 02 — The Transmission of Knowledge in Early Islam](books/VOLUME-01/chapters/CHAPTER-02-THE-TRANSMISSION-OF-KNOWLEDGE-IN-EARLY-ISLAM/README.md) — 12 Urdu-first lessons, expanded reading edition, instructor guide, 43-entry preliminary source register and two SVGs; review gates remain open.
 
 ## First generated chapter
 

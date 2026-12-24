@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Two working chapter packages generated (Chapters 01–02); review and publication gates remain open.** Nothing on this page or in the manuscripts has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
@@ -46,6 +46,13 @@ Identify prominent scholars and their disciplines; explain the development of sc
 10. [Sufi Scholars and Spiritual Authorities.](chapter-outlines/CHAPTER-10-OUTLINE.md)
 
 Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 and must not be renumbered or retitled without a curriculum-owner decision.
+
+## Manuscript production status
+
+- Chapter 01 — The Concept of Islamic Scholarship: working package generated (12 lessons and supporting files).
+- Chapter 02 — The Transmission of Knowledge in Early Islam: working package generated (12 lessons and supporting files).
+- Chapters 03–10: outlines only; manuscripts not generated.
+- Neither working package is approved or publication-ready. See [E05 progress](../../PROGRESS-AND-MANUSCRIPT-STATUS.md).
 
 ## Source and Reference Requirements
 

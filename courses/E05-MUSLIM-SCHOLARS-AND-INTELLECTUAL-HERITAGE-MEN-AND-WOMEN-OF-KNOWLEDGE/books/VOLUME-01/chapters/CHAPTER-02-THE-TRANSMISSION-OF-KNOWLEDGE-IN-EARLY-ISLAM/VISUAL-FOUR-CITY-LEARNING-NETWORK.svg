@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">ابتدائی علمی مراکز: چار شہروں کا نیٹ ورک</title>
+<desc id="desc">مدینہ، مکہ، کوفہ اور بصرہ کو باہم مربوط دکھانے والا تصوری خاکہ۔ ہر شہر کے ساتھ چند نمایاں صحابہ یا تابعین کی مثالیں دی گئی ہیں۔ تیر اور فاصلے جغرافیائی پیمانے پر نہیں ہیں؛ یہ مکمل فہرست یا کسی ایک فقہی مذہب کی ابتدا کا نقشہ نہیں۔</desc>
+<defs>
+<style>
+.bg{fill:#f7f5ef}.title{font:700 42px Inter,'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#173449}
+.h{font:700 30px Inter,'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#1e4055}
+.u{font:24px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#24475b}
+.s{font:18px Inter,'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#4d6471}
+.card{stroke:#567589;stroke-width:3;fill:#fff}.line{stroke:#728a98;stroke-width:5;fill:none;stroke-dasharray:10 9}
+</style>
+</defs>
+<rect class="bg" width="1600" height="1100"/>
+<text class="title" x="800" y="65" text-anchor="middle">ابتدائی علمی مراکز — ایک مربوط نیٹ ورک</text>
+<text class="s" x="800" y="110" text-anchor="middle">Schematic relationships · not a geographical map or a complete list</text>
+
+<path class="line" d="M800 290 C550 360 430 430 400 570"/>
+<path class="line" d="M800 290 C1030 360 1180 430 1200 570"/>
+<path class="line" d="M400 730 C530 850 640 865 800 875"/>
+<path class="line" d="M1200 730 C1070 850 960 865 800 875"/>
+<path class="line" d="M430 650 C700 540 900 540 1170 650"/>
+<path class="line" d="M430 670 C700 800 900 800 1170 670"/>
+
+<rect class="card" x="500" y="165" width="600" height="170" rx="28"/>
+<text class="h" x="800" y="218" text-anchor="middle">مدینہ — نبوی جماعت کا اہم مرکز</text>
+<text class="u" x="800" y="265" text-anchor="middle">عائشہؓ · زید بن ثابتؓ · ابن عمرؓ</text>
+<text class="s" x="800" y="305" text-anchor="middle">صحابہ کے حلقے، فقہ اور روایت</text>
+
+<rect class="card" x="130" y="535" width="540" height="205" rx="28"/>
+<text class="h" x="400" y="590" text-anchor="middle">مکہ — حرم اور حج کا شہر</text>
+<text class="u" x="400" y="640" text-anchor="middle">ابن عباسؓ · مجاہد · عطاء</text>
+<text class="s" x="400" y="695" text-anchor="middle">تفسیر، سوال اور بین العلاقائی ملاقاتیں</text>
+
+<rect class="card" x="930" y="535" width="540" height="205" rx="28"/>
+<text class="h" x="1200" y="590" text-anchor="middle">کوفہ — عراقی علمی حلقہ</text>
+<text class="u" x="1200" y="640" text-anchor="middle">ابن مسعودؓ · علیؓ · علقمہ</text>
+<text class="s" x="1200" y="695" text-anchor="middle">روایت، فقہی سوال اور اجتہاد</text>
+
+<rect class="card" x="530" y="835" width="540" height="190" rx="28"/>
+<text class="h" x="800" y="890" text-anchor="middle">بصرہ — متنوع بصری حلقے</text>
+<text class="u" x="800" y="940" text-anchor="middle">انسؓ · ابو موسیٰؓ · حسن بصری</text>
+<text class="s" x="800" y="985" text-anchor="middle">حدیث، فقہ، وعظ اور علمی مکالمہ</text>
+
+<text class="s" x="800" y="1065" text-anchor="middle">حج، سفر، تجارت اور استاد شاگرد روابط نے شہروں کو ایک دوسرے سے جوڑا۔</text>
+</svg>

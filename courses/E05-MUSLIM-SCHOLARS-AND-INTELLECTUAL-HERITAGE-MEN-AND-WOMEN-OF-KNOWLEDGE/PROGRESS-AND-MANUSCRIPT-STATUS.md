@@ -2,30 +2,34 @@
 
 **Course:** Muslim Scholars and Intellectual Heritage: Men and Women of Knowledge  
 **As of:** 24 December 2026  
-**Status:** First working manuscript package generated; no chapter approved.
+**Status:** Two working chapter packages generated; no chapter approved.
 
 ## Chapter frontier
 
 | Volume | Course chapters | Working packages | Approved manuscripts |
 |---|---:|---:|---:|
-| I — Classical Sunni Scholars and Schools | 1–10 | 1 / 10 | 0 |
+| I — Classical Sunni Scholars and Schools | 1–10 | 2 / 10 | 0 |
 | II — Women Scholars and Islamic Educational Heritage | 11–13 | 0 / 3 | 0 |
 | III — South Asian Scholars, Spiritual Traditions and Modern Scholarship | 14–19 | 0 / 6 | 0 |
-| **Total** | **1–19** | **1 / 19** | **0 / 19** |
+| **Total** | **1–19** | **2 / 19** | **0 / 19** |
 
-## Generated package
-- **Chapter 01 — The Concept of Islamic Scholarship**
-- 12 Urdu-first lesson manuscripts.
-- Expanded reading edition containing all 12 lessons and two SVG references.
-- Book plan and detailed contents.
-- Instructor guide and answer key.
-- Preliminary source register with 31 entries.
-- Pending-work and publication-gate checklist.
-- Two original non-depictive SVGs.
-- Chapter README and course README/architecture updates.
+## Generated packages
+
+### Chapter 01 — The Concept of Islamic Scholarship
+- 12 Urdu-first lessons; expanded reading edition; book plan; instructor guide and answer key.
+- Preliminary source register: 31 entries.
+- Pending-work checklist; two original non-depictive SVGs.
+
+### Chapter 02 — The Transmission of Knowledge in Early Islam
+- 12 Urdu-first lessons; expanded reading edition; book plan; instructor guide and answer key.
+- Preliminary source register: 43 entries.
+- Pending-work checklist; two original non-depictive SVGs.
+- Historical cautions: oral/aural and written practices coexisted; regional circles remained connected; the isnad's increasing scrutiny is not assigned a single invention date; Ibn Sirin's fitnah report is not over-interpreted.
 
 ## Open gates
-All religious source collation, selected editions/page references, hadith sanad and grading review, specialist historical review, educational pilot, Urdu proofreading, safeguarding review, SVG visual QA, DOCX/PDF production, LMS/CMS integration and publication approval remain open. The package is a working draft only.
+
+All selected editions/page references, hadith matn/isnad/grading review, early Islamic history specialist review, manuscript/textual-history checks, educational pilot, Urdu proofreading, safeguarding review, SVG visual QA, DOCX/PDF production, LMS/CMS integration and publication approval remain open. These are first working drafts only.
 
 ## Continuation rule
-Before producing Chapter 02, re-read the live E05 course architecture, Volume I book specification, Chapter 02 outline, this progress file and the latest repository tree. Do not regenerate Chapter 01 or mark this working package approved.
+
+Before producing Chapter 03, re-read the live course architecture, Volume I book specification, Chapter 03 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.

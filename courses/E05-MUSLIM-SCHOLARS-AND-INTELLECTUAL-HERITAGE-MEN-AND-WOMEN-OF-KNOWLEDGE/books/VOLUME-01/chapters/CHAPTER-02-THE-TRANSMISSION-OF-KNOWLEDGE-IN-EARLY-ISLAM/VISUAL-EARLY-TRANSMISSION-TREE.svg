@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1150" viewBox="0 0 1600 1150" role="img" aria-labelledby="title desc">
+<title id="title">عہدِ اسلامِ اوّل میں علم کی ترسیل</title>
+<desc id="desc">غیر تصویری خاکہ جس میں عہدِ نبوی کی مجالس اور عملی تعلیم سے صحابہ کے حلقوں، تابعین کے علاقائی علمی مراکز، اور بعد کے تحریری مجموعوں و سندی تحقیق تک تدریجی اور غیر یک رخی ترسیل دکھائی گئی ہے۔ یہ کسی مخصوص حدیث کی سند نہیں۔</desc>
+<defs>
+<style>
+.bg{fill:#f7f5ef}.title{font:700 42px Inter,'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#173449}
+.h{font:700 28px Inter,'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#1e4055}
+.u{font:24px 'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#24475b}
+.s{font:18px Inter,'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#4d6471}
+.card{stroke:#567589;stroke-width:2.5;fill:#fff}.blue{fill:#e5eef4}.green{fill:#e8f0e6}.gold{fill:#f5eedf}.rose{fill:#f2e7e8}
+.line{stroke:#6b8290;stroke-width:4;fill:none}.dash{stroke-dasharray:9 8}
+</style>
+<marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#6b8290"/></marker>
+</defs>
+<rect class="bg" width="1600" height="1150"/>
+<text class="title" x="800" y="62" text-anchor="middle">ابتدائی اسلامی علم کی ترسیل</text>
+<text class="s" x="800" y="103" text-anchor="middle">Transmission through teaching, memory, writing, travel and verification</text>
+
+<rect class="card blue" x="160" y="145" width="1280" height="150" rx="26"/>
+<text class="h" x="800" y="195" text-anchor="middle">عہدِ نبوی — تعلیم، مجلس اور عملی رہنمائی</text>
+<text class="u" x="800" y="240" text-anchor="middle">سوال و جواب · قرآن کی تعلیم · مشاہدہ · عمل · یادداشت · تحریر</text>
+<path class="line" marker-end="url(#arrow)" d="M800 295 V350"/>
+
+<rect class="card green" x="160" y="360" width="1280" height="145" rx="26"/>
+<text class="h" x="800" y="410" text-anchor="middle">صحابہ — مسجدی حلقے، گھریلو مجالس اور تدریس</text>
+<text class="u" x="800" y="455" text-anchor="middle">مدینہ · مکہ · سفر کے مقامات · دوسرے آباد شہر</text>
+<path class="line" marker-end="url(#arrow)" d="M800 505 V555"/>
+
+<rect class="card gold" x="85" y="565" width="330" height="190" rx="22"/>
+<text class="h" x="250" y="615" text-anchor="middle">مدینہ</text>
+<text class="u" x="250" y="658" text-anchor="middle">عائشہؓ · ابن عمرؓ</text>
+<text class="s" x="250" y="705" text-anchor="middle">اہلِ مدینہ کے حلقے</text>
+
+<rect class="card gold" x="465" y="565" width="300" height="190" rx="22"/>
+<text class="h" x="615" y="615" text-anchor="middle">مکہ</text>
+<text class="u" x="615" y="658" text-anchor="middle">ابن عباسؓ</text>
+<text class="s" x="615" y="705" text-anchor="middle">حرم اور حج کے روابط</text>
+
+<rect class="card gold" x="835" y="565" width="300" height="190" rx="22"/>
+<text class="h" x="985" y="615" text-anchor="middle">کوفہ</text>
+<text class="u" x="985" y="658" text-anchor="middle">ابن مسعودؓ · علیؓ</text>
+<text class="s" x="985" y="705" text-anchor="middle">عراقی علمی روایت</text>
+
+<rect class="card gold" x="1185" y="565" width="330" height="190" rx="22"/>
+<text class="h" x="1350" y="615" text-anchor="middle">بصرہ</text>
+<text class="u" x="1350" y="658" text-anchor="middle">انسؓ · ابو موسیٰؓ</text>
+<text class="s" x="1350" y="705" text-anchor="middle">بصری علمی حلقے</text>
+
+<path class="line dash" d="M250 755 C250 810 500 815 800 845"/>
+<path class="line dash" d="M615 755 C615 800 700 815 800 845"/>
+<path class="line dash" d="M985 755 C985 800 900 815 800 845"/>
+<path class="line dash" d="M1350 755 C1350 810 1100 815 800 845"/>
+
+<rect class="card rose" x="160" y="850" width="1280" height="145" rx="26"/>
+<text class="h" x="800" y="900" text-anchor="middle">تابعین اور ان کے شاگرد — تدریس، سفر اور متن کی جانچ</text>
+<text class="u" x="800" y="945" text-anchor="middle">سماع · قرأت · املا · حفظ · نوٹس · روایت کے دوسرے طرق</text>
+<path class="line" marker-end="url(#arrow)" d="M800 995 V1030"/>
+
+<rect class="card blue" x="260" y="1035" width="1080" height="86" rx="20"/>
+<text class="h" x="800" y="1074" text-anchor="middle">بعد کی تدوین اور تنقید</text>
+<text class="s" x="800" y="1103" text-anchor="middle">کتابی مجموعے · اسناد · راویوں کا تعارف · متن کا تقابل</text>
+</svg>
