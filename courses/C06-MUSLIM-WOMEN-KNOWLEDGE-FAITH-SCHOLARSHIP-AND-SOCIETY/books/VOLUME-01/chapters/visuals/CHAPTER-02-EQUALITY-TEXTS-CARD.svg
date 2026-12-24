@@ -8,7 +8,7 @@
 </defs>
 <rect width="1400" height="1600" rx="40" fill="url(#bg)"/>
 <rect x="40" y="40" width="1320" height="220" rx="30" fill="url(#head)"/>
-<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="start" direction="rtl" unicode-bidi="plaintext">
  <text x="1290" y="120" font-size="48" font-weight="700" fill="#FFFFFF">ایمان، عمل اور اجر</text>
  <text x="1290" y="180" font-size="31" fill="#E3EEE6">مرد اور عورت کی روحانی جواب دہی</text>
  <text x="1290" y="224" font-size="21" fill="#D4E4D9">قرآنی حوالہ، مکمل سیاق اور محدود نتیجہ</text>
@@ -16,30 +16,30 @@
 <g filter="url(#shadow)" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
  <rect x="70" y="315" width="1260" height="235" rx="25" fill="#FFFFFF"/>
  <rect x="70" y="315" width="1260" height="12" rx="6" fill="#4A7962"/>
- <text x="1270" y="382" font-size="35" font-weight="700" fill="#254B3E" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اوصافِ ایمان اور نیکی</text>
+ <text x="1270" y="382" font-size="35" font-weight="700" fill="#254B3E" text-anchor="start" direction="rtl" unicode-bidi="plaintext">اوصافِ ایمان اور نیکی</text>
  <text x="1270" y="435" font-size="29" font-weight="700" fill="#54745E" text-anchor="end">الاحزاب 33:35</text>
- <text x="1270" y="488" font-size="24" fill="#42594D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مسلمان، مؤمن، صابر، صادق، صدقہ دینے والے، روزہ دار، پاک دامن اور ذکر کرنے والے — مرد اور عورت دونوں</text>
- <text x="1270" y="525" font-size="20" fill="#69766D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">وعدہ: مغفرت اور اجرِ عظیم</text>
+ <text x="1270" y="488" font-size="24" fill="#42594D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">مسلمان، مؤمن، صابر، صادق، صدقہ دینے والے، روزہ دار، پاک دامن اور ذکر کرنے والے — مرد اور عورت دونوں</text>
+ <text x="1270" y="525" font-size="20" fill="#69766D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">وعدہ: مغفرت اور اجرِ عظیم</text>
  <rect x="70" y="585" width="600" height="255" rx="24" fill="#FFFFFF"/>
  <rect x="70" y="585" width="600" height="12" rx="6" fill="#8B7452"/>
- <text x="620" y="655" font-size="31" font-weight="700" fill="#254B3E" text-anchor="end" direction="rtl" unicode-bidi="plaintext">نیک عمل اور ایمان</text>
+ <text x="620" y="655" font-size="31" font-weight="700" fill="#254B3E" text-anchor="start" direction="rtl" unicode-bidi="plaintext">نیک عمل اور ایمان</text>
  <text x="620" y="705" font-size="27" font-weight="700" fill="#806644" text-anchor="end">النساء 4:124</text>
- <text x="620" y="758" font-size="22" fill="#42594D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مرد ہو یا عورت؛ ایمان کے ساتھ نیک عمل</text>
- <text x="620" y="800" font-size="20" fill="#69766D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اجر میں ناانصافی نہیں</text>
+ <text x="620" y="758" font-size="22" fill="#42594D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">مرد ہو یا عورت؛ ایمان کے ساتھ نیک عمل</text>
+ <text x="620" y="800" font-size="20" fill="#69766D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">اجر میں ناانصافی نہیں</text>
  <rect x="730" y="585" width="600" height="255" rx="24" fill="#FFFFFF"/>
  <rect x="730" y="585" width="600" height="12" rx="6" fill="#647D9A"/>
- <text x="1280" y="655" font-size="31" font-weight="700" fill="#254B3E" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مؤمن عورتوں کا عہد</text>
+ <text x="1280" y="655" font-size="31" font-weight="700" fill="#254B3E" text-anchor="start" direction="rtl" unicode-bidi="plaintext">مؤمن عورتوں کا عہد</text>
  <text x="1280" y="705" font-size="27" font-weight="700" fill="#526D8C" text-anchor="end">الممتحنہ 60:12</text>
- <text x="1280" y="758" font-size="22" fill="#42594D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ایمان اور اخلاقی پابندیوں کا اپنا اقرار</text>
- <text x="1280" y="800" font-size="20" fill="#69766D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">عہد کا سیاق اور شرائط محفوظ رکھیں</text>
+ <text x="1280" y="758" font-size="22" fill="#42594D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">ایمان اور اخلاقی پابندیوں کا اپنا اقرار</text>
+ <text x="1280" y="800" font-size="20" fill="#69766D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">عہد کا سیاق اور شرائط محفوظ رکھیں</text>
  <rect x="70" y="875" width="1260" height="220" rx="25" fill="#FFFFFF"/>
  <rect x="70" y="875" width="1260" height="12" rx="6" fill="#9A6D84"/>
- <text x="1270" y="946" font-size="33" font-weight="700" fill="#254B3E" text-anchor="end" direction="rtl" unicode-bidi="plaintext">نیکی میں باہمی تعاون</text>
+ <text x="1270" y="946" font-size="33" font-weight="700" fill="#254B3E" text-anchor="start" direction="rtl" unicode-bidi="plaintext">نیکی میں باہمی تعاون</text>
  <text x="1270" y="997" font-size="27" font-weight="700" fill="#875D75" text-anchor="end">التوبہ 9:71</text>
- <text x="1270" y="1045" font-size="23" fill="#42594D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مؤمن مرد اور مؤمن عورتیں خیر کے کام میں ایک دوسرے کے مددگار ہیں</text>
+ <text x="1270" y="1045" font-size="23" fill="#42594D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">مؤمن مرد اور مؤمن عورتیں خیر کے کام میں ایک دوسرے کے مددگار ہیں</text>
 </g>
 <rect x="70" y="1130" width="1260" height="350" rx="28" fill="#F7F0E1" stroke="#B79B65" stroke-width="3"/>
-<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="start" direction="rtl" unicode-bidi="plaintext">
  <text x="1270" y="1198" font-size="34" font-weight="700" fill="#75572C">اس باب کا بنیادی اصول</text>
  <text x="1270" y="1260" font-size="26" fill="#5B4B32">عورت اور مرد دونوں اپنے ایمان اور عمل کے بارے میں اللہ تعالیٰ کے حضور جواب دہ ہیں۔</text>
  <text x="1270" y="1320" font-size="26" fill="#5B4B32">رخصت یا مخصوص فقہی حکم کسی کی روحانی کم تری نہیں۔</text>
