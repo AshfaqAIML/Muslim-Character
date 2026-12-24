@@ -9,7 +9,7 @@
 <rect width="1500" height="1050" rx="28" fill="url(#bg)"/>
 <text x="750" y="72" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="42" font-weight="700" fill="#1f473d" direction="rtl">سورۃ الحجرات: معاشرتی زندگی کے پانچ اصول</text>
 <text x="750" y="116" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="21" fill="#5a7167" direction="rtl">آیات 49:1–13 کا تعلیمی خاکہ — لفظی ترجمہ نہیں</text>
-<g filter="url(#shadow)">
+<g>
  <rect x="145" y="160" width="1210" height="115" rx="22" fill="#244c42"/>
  <rect x="145" y="310" width="1210" height="115" rx="22" fill="url(#green)"/>
  <rect x="145" y="460" width="1210" height="115" rx="22" fill="url(#green)"/>
