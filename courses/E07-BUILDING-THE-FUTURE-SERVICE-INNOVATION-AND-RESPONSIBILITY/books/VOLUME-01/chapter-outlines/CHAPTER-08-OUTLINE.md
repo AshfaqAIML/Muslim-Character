@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 8
 - **Target Learner:** 16–30
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial working package — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-first editorial package committed 25 December 2026.** This remains an unapproved working draft. Religious, historical, financial and development research sources remain UNVERIFIED pending appropriate human review; all scholarly and publication gates remain open.
 
 ## Chapter Purpose
 
@@ -89,11 +89,15 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Initial learner manuscript and support package: Committed 25 December 2026; editorial draft only
+- Source collation: Not started; all register entries UNVERIFIED
+- Qualified Hanafi/Ahl-e-Sunnat and Hadith review: Not started
+- Financial, waqf and microfinance contract review: Not started
+- Development and humanitarian programme review: Not started
+- Educational, safeguarding and Urdu review: Not started
+- Visual/browser/print/accessibility QA: Not started
+- DOCX/PDF production and page QA: Not started
+- LMS/CMS integration: Not started
 - Publication: Not started
 
 ## Editorial Notes

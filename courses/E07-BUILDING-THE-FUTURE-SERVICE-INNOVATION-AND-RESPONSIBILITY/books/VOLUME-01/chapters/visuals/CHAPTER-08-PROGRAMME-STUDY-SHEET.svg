@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">غربت میں کمی کے پروگرام کا مطالعہ شیٹ</title>
+  <desc id="desc">پروگرام کے تجزیے کا خانہ وار شیٹ: مقصد، ہدفی گروہ، اہلیت، خدمات، مالی ذرائع، شرکت، نتائج، خطرات اور ایک مجوزہ بہتری۔</desc>
+  <defs>
+    <style>
+      .head{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:29px;font-weight:700;fill:#0f172a}
+      .sub{font-family:"Noto Sans",sans-serif;font-size:15px;fill:#475569}
+      .label{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:20px;font-weight:700;fill:#0f172a}
+      .small{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:16px;fill:#334155}
+      .card{fill:#f8fafc;stroke:#64748b;stroke-width:1.8;rx:16}
+      .accent{fill:#ecfeff;stroke:#0f766e;stroke-width:2;rx:16}
+      .num{fill:#0f766e}
+      .ntext{font-family:"Noto Sans",sans-serif;font-size:17px;font-weight:700;fill:#ffffff}
+    </style>
+  </defs>
+  <rect width="1200" height="900" fill="#ffffff"/>
+  <text x="600" y="52" text-anchor="middle" class="head" direction="rtl">غربت میں کمی کے پروگرام کا مطالعہ</text>
+  <text x="600" y="82" text-anchor="middle" class="sub">Programme review worksheet · use public or authorised information only</text>
+
+  <g>
+    <rect x="45" y="120" width="350" height="138" class="card"/>
+    <circle cx="78" cy="153" r="19" class="num"/><text x="78" y="159" text-anchor="middle" class="ntext">1</text>
+    <text x="360" y="158" text-anchor="end" class="label" direction="rtl">مقصد اور مسئلہ</text>
+    <text x="70" y="199" class="small" direction="rtl">کون سا مسئلہ حل کرنا ہے؟</text>
+    <text x="70" y="230" class="sub">Purpose and evidence</text>
+
+    <rect x="425" y="120" width="350" height="138" class="card"/>
+    <circle cx="458" cy="153" r="19" class="num"/><text x="458" y="159" text-anchor="middle" class="ntext">2</text>
+    <text x="740" y="158" text-anchor="end" class="label" direction="rtl">ہدفی گروہ</text>
+    <text x="450" y="199" class="small" direction="rtl">کون فائدہ اٹھائے گا؟</text>
+    <text x="450" y="230" class="sub">Target group and access</text>
+
+    <rect x="805" y="120" width="350" height="138" class="card"/>
+    <circle cx="838" cy="153" r="19" class="num"/><text x="838" y="159" text-anchor="middle" class="ntext">3</text>
+    <text x="1120" y="158" text-anchor="end" class="label" direction="rtl">اہلیت اور انتخاب</text>
+    <text x="830" y="199" class="small" direction="rtl">اصول اور اپیل کا راستہ</text>
+    <text x="830" y="230" class="sub">Eligibility and review</text>
+  </g>
+
+  <g>
+    <rect x="45" y="285" width="350" height="138" class="card"/>
+    <circle cx="78" cy="318" r="19" class="num"/><text x="78" y="324" text-anchor="middle" class="ntext">4</text>
+    <text x="360" y="323" text-anchor="end" class="label" direction="rtl">خدمات اور راستہ</text>
+    <text x="70" y="364" class="small" direction="rtl">امداد، تعلیم، ہنر یا تحفظ</text>
+    <text x="70" y="395" class="sub">Programme components</text>
+
+    <rect x="425" y="285" width="350" height="138" class="card"/>
+    <circle cx="458" cy="318" r="19" class="num"/><text x="458" y="324" text-anchor="middle" class="ntext">5</text>
+    <text x="740" y="323" text-anchor="end" class="label" direction="rtl">مالی ذرائع</text>
+    <text x="450" y="364" class="small" direction="rtl">زکوٰۃ، وقف، بجٹ یا عطیہ؟</text>
+    <text x="450" y="395" class="sub">Funding and restrictions</text>
+
+    <rect x="805" y="285" width="350" height="138" class="card"/>
+    <circle cx="838" cy="318" r="19" class="num"/><text x="838" y="324" text-anchor="middle" class="ntext">6</text>
+    <text x="1120" y="323" text-anchor="end" class="label" direction="rtl">لوگوں کی آواز</text>
+    <text x="830" y="364" class="small" direction="rtl">رائے، شکایت اور شرکت</text>
+    <text x="830" y="395" class="sub">Participant voice</text>
+  </g>
+
+  <g>
+    <rect x="45" y="450" width="350" height="138" class="card"/>
+    <circle cx="78" cy="483" r="19" class="num"/><text x="78" y="489" text-anchor="middle" class="ntext">7</text>
+    <text x="360" y="488" text-anchor="end" class="label" direction="rtl">نتائج اور ثبوت</text>
+    <text x="70" y="529" class="small" direction="rtl">کیا بدلا؟ کس ثبوت سے؟</text>
+    <text x="70" y="560" class="sub">Outcomes and evidence</text>
+
+    <rect x="425" y="450" width="350" height="138" class="card"/>
+    <circle cx="458" cy="483" r="19" class="num"/><text x="458" y="489" text-anchor="middle" class="ntext">8</text>
+    <text x="740" y="488" text-anchor="end" class="label" direction="rtl">خطرات اور حدود</text>
+    <text x="450" y="529" class="small" direction="rtl">کیا معلوم نہیں یا نقصان کا خطرہ؟</text>
+    <text x="450" y="560" class="sub">Risks and evidence gaps</text>
+
+    <rect x="805" y="450" width="350" height="138" class="accent"/>
+    <circle cx="838" cy="483" r="19" class="num"/><text x="838" y="489" text-anchor="middle" class="ntext">9</text>
+    <text x="1120" y="488" text-anchor="end" class="label" direction="rtl">ایک بہتری</text>
+    <text x="830" y="529" class="small" direction="rtl">محدود، ممکن اور قابلِ جانچ</text>
+    <text x="830" y="560" class="sub">One evidence-based improvement</text>
+  </g>
+
+  <rect x="150" y="635" width="900" height="150" class="accent"/>
+  <text x="1015" y="678" text-anchor="end" class="label" direction="rtl">معلوم، نامعلوم اور تجویز الگ رکھیں</text>
+  <text x="1015" y="718" text-anchor="end" class="small" direction="rtl">معلوم: معتبر ماخذ سے ثابت · نامعلوم: مزید تحقیق درکار</text>
+  <text x="1015" y="750" text-anchor="end" class="small" direction="rtl">تجویز: کیا بدلے گا، کس کے لیے، اور کیسے جانچا جائے گا؟</text>
+  <text x="600" y="835" text-anchor="middle" class="sub">نجی مستفید فائلیں استعمال نہ کریں · یہ مطالعہ شیٹ ہے، ادارہ جاتی منظوری نہیں</text>
+  <text x="600" y="870" text-anchor="middle" class="sub">Use only public reports or documents you are authorised to study</text>
+</svg>

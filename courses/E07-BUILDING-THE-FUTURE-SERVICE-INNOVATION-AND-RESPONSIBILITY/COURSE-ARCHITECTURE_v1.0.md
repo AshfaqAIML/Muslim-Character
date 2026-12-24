@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 16–30
 - **Prerequisites:** School A foundations, B01, D01, D02 and E06
 - **Primary discipline:** Leadership, social development and applied ethics
-- **Course status:** Initial Urdu-first editorial draft packages for Chapters 01–07; all review gates open; 9 outlines remain
+- **Course status:** Initial Urdu-first editorial draft packages for Chapters 01–08; all review gates open; 8 outlines remain
 
 ## Course Description
 
@@ -97,3 +97,8 @@ An initial Urdu-first editorial package for Social Entrepreneurship is committed
 ## Chapter 07 production note — 25 December 2026
 
 An initial Urdu-first package for Ethical Technology and Innovation is committed. It follows the three-topic outline and preserves the D05 and D06 links. The maqasid-informed screen is presented as a set of introductory questions, not a fatwa or automatic ruling. The chapter includes privacy and dignity, dual-use risk, technology selection, accessibility and data minimisation. Modern standards are listed as research leads in the source register and remain UNVERIFIED pending human review. No legal compliance, cybersecurity certification, medical validation or accessibility conformance is claimed. All scholarly, technical, educational, safeguarding, language and publication gates remain open.
+
+
+## Chapter 08 production note — 25 December 2026
+
+An initial Urdu-first package for Poverty Reduction and Social Welfare is committed. It follows the three-topic outline: zakat institution governance, cash/development waqf and carefully bounded microfinance; livelihoods, skills, education and a flexible relief-to-resilience pathway; and dignity, participant voice and ihsan in delivery. The manuscript does not issue zakat, waqf or financial-product rulings. Detailed personal Hanafi zakat fiqh is cross-referenced to A08 Chapter 10; detailed commercial fiqh to D07. Modern institutional and academic sources remain UNVERIFIED until full review. All scholarly, financial/fiqh, legal, development, humanitarian, educational, safeguarding, language and publication gates remain open.

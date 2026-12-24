@@ -3,23 +3,23 @@
 
 **Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
-**Current frontier:** Chapter 07 — Ethical Technology and Innovation  
-**Next chapter in syllabus order:** Chapter 08 — Poverty Reduction and Social Welfare
+**Current frontier:** Chapter 08 — Poverty Reduction and Social Welfare  
+**Next chapter in syllabus order:** Chapter 09 — Environmental Responsibility
 
 ## Production status
 
 | Deliverable | Current count | Status |
 |---|---:|---|
 | Official chapter outlines | 16/16 | Preserved; syllabus order unchanged |
-| Initial learner manuscript packages | 7/16 | Chapters 01–07 committed |
-| Separate instructor answer keys | 7/16 | Chapters 01–07 committed |
-| Preliminary source registers | 7/16 | All entries UNVERIFIED |
-| Standalone SVG source assets | 14 | Two per drafted chapter |
+| Initial learner manuscript packages | 8/16 | Chapters 01–08 committed |
+| Separate instructor answer keys | 8/16 | Chapters 01–08 committed |
+| Preliminary source registers | 8/16 | All entries UNVERIFIED |
+| Standalone SVG source assets | 16 | Two per drafted chapter |
 | Approved manuscripts | 0/16 | No approval claimed |
 | DOCX/PDF learner editions | 0 | Not produced |
 | DOCX/PDF instructor editions | 0 | Not produced |
-| Browser/print/assistive visual QA | 0/7 chapters | Pending |
-| Learning-platform integration | 0/7 chapters | Not claimed |
+| Browser/print/assistive visual QA | 0/8 chapters | Pending |
+| Learning-platform integration | 0/8 chapters | Not claimed |
 
 ## Chapter frontier
 
@@ -107,7 +107,19 @@
 - **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-07-PENDING-WORK.md)
 - **Review:** All source-register entries UNVERIFIED. No fatwa, legal compliance, cybersecurity certification, medical validation or accessibility conformance is claimed. Scholarly, technical, privacy/legal, educational, safeguarding, Urdu, visual/accessibility, DOCX/PDF and LMS/CMS gates remain open.
 
-### Chapters 08–16
+### Chapter 08 — Poverty Reduction and Social Welfare
+
+- **Status:** Initial Urdu-first editorial working package; no scholarly, financial/fiqh, legal, development, educational or publication approval.
+- **Commit:** pending final commit SHA.
+- **Learner manuscript:** [Chapter 08](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-08-POVERTY-REDUCTION-AND-SOCIAL-WELFARE.md)
+- **Package README:** [Chapter 08 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-08-README.md)
+- **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- **Visuals:** [Poverty-reduction toolkit map](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-08-POVERTY-REDUCTION-TOOLKIT-MAP.svg) · [Programme study sheet](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-08-PROGRAMME-STUDY-SHEET.svg)
+- **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-08-PENDING-WORK.md)
+- **Review:** All source-register entries UNVERIFIED. No zakat/waqf fund use, financial contract, microfinance product or programme outcome is approved. Scholarly, financial/fiqh, legal, development, humanitarian, educational, safeguarding, Urdu, visual/accessibility, DOCX/PDF and LMS/CMS gates remain open.
+
+### Chapters 09–16
 
 Outline-only. Generate one complete chapter package at a time, in syllabus order, after reading its controlling outline and the current course architecture.
 

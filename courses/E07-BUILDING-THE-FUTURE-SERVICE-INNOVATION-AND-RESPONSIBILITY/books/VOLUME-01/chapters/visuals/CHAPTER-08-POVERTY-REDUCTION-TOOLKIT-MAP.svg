@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+  <title id="title">غربت میں کمی کے اوزار اور امداد سے مضبوطی تک کا راستہ</title>
+  <desc id="desc">چار مربوط مرحلے دکھانے والا تعلیمی نقشہ: فوری امداد، استحکام، بحالی و ذریعہ معاش، اور طویل مدتی مضبوطی و تیاری۔ زکوٰۃ، وقف اور مالی سہولتوں کو الگ فنڈ اور الگ شرعی حدود کے ساتھ دکھایا گیا ہے۔</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L9,3 L0,6 Z" fill="#334155"/>
+    </marker>
+    <style>
+      .head{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:29px;font-weight:700;fill:#0f172a}
+      .urdu{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:22px;fill:#0f172a}
+      .small{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:17px;fill:#334155}
+      .latin{font-family:"Noto Sans",sans-serif;font-size:15px;fill:#475569}
+      .card{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}
+      .focus{fill:#ecfeff;stroke:#0f766e;stroke-width:2.7;rx:20}
+      .line{stroke:#334155;stroke-width:3;fill:none;marker-end:url(#arrow)}
+      .note{fill:#fff7ed;stroke:#9a3412;stroke-width:1.8;rx:16}
+    </style>
+  </defs>
+  <rect width="1200" height="790" fill="#ffffff"/>
+  <text x="600" y="53" text-anchor="middle" class="head" direction="rtl">غربت میں کمی: مختلف اوزار، ایک مربوط راستہ</text>
+  <text x="600" y="84" text-anchor="middle" class="latin">A flexible pathway from immediate relief to longer-term resilience</text>
+
+  <rect x="45" y="120" width="255" height="175" class="focus"/>
+  <text x="172" y="158" text-anchor="middle" class="urdu" direction="rtl">1 — فوری امداد</text>
+  <text x="172" y="195" text-anchor="middle" class="small" direction="rtl">خوراک، پانی، پناہ،</text>
+  <text x="172" y="225" text-anchor="middle" class="small" direction="rtl">ضروری صحت و تحفظ</text>
+  <text x="172" y="265" text-anchor="middle" class="latin">Relief · immediate needs</text>
+
+  <rect x="345" y="120" width="255" height="175" class="card"/>
+  <text x="472" y="158" text-anchor="middle" class="urdu" direction="rtl">2 — استحکام</text>
+  <text x="472" y="195" text-anchor="middle" class="small" direction="rtl">خدمات کی بحالی،</text>
+  <text x="472" y="225" text-anchor="middle" class="small" direction="rtl">دستاویزات، تعلیم، رابطہ</text>
+  <text x="472" y="265" text-anchor="middle" class="latin">Stabilisation · continuity</text>
+
+  <rect x="645" y="120" width="255" height="175" class="card"/>
+  <text x="772" y="158" text-anchor="middle" class="urdu" direction="rtl">3 — بحالی و ذریعۂ معاش</text>
+  <text x="772" y="195" text-anchor="middle" class="small" direction="rtl">ہنر، آلات، کام، بازار،</text>
+  <text x="772" y="225" text-anchor="middle" class="small" direction="rtl">مناسب مالی مدد و رہنمائی</text>
+  <text x="772" y="265" text-anchor="middle" class="latin">Recovery · livelihoods</text>
+
+  <rect x="945" y="120" width="210" height="175" class="focus"/>
+  <text x="1050" y="158" text-anchor="middle" class="urdu" direction="rtl">4 — مضبوطی</text>
+  <text x="1050" y="195" text-anchor="middle" class="small" direction="rtl">بچت، تیاری، سماجی</text>
+  <text x="1050" y="225" text-anchor="middle" class="small" direction="rtl">تحفظ اور مقامی صلاحیت</text>
+  <text x="1050" y="265" text-anchor="middle" class="latin">Resilience · preparedness</text>
+
+  <path d="M302 205 L337 205" class="line"/>
+  <path d="M602 205 L637 205" class="line"/>
+  <path d="M902 205 L937 205" class="line"/>
+
+  <rect x="60" y="350" width="1080" height="135" class="card"/>
+  <text x="1100" y="390" text-anchor="end" class="urdu" direction="rtl">مختلف ادارہ جاتی اور مالی اوزار — ہر ایک کی اپنی شرط اور نگرانی</text>
+  <text x="1100" y="430" text-anchor="end" class="small" direction="rtl">زکوٰۃ کا منظم ادارہ · وقف کے اثاثے و آمدنی · مناسب مالی سہولت · تعلیم و ہنر · سماجی تحفظ</text>
+  <text x="1100" y="463" text-anchor="end" class="latin">Keep zakat, waqf, grants, donations and commercial funds distinct</text>
+
+  <rect x="60" y="525" width="510" height="135" class="note"/>
+  <text x="535" y="568" text-anchor="end" class="urdu" direction="rtl">عزت، آواز اور انتخاب</text>
+  <text x="535" y="607" text-anchor="end" class="small" direction="rtl">رازداری، رضامندی، شکایت اور شرکت</text>
+  <text x="535" y="638" text-anchor="end" class="latin">Dignity · privacy · participation</text>
+
+  <rect x="630" y="525" width="510" height="135" class="note"/>
+  <text x="1105" y="568" text-anchor="end" class="urdu" direction="rtl">جوابدہی اور سیکھنا</text>
+  <text x="1105" y="607" text-anchor="end" class="small" direction="rtl">درستگی، نتائج، خطرات اور اصلاح</text>
+  <text x="1105" y="638" text-anchor="end" class="latin">Quality · evidence · accountability</text>
+
+  <text x="600" y="718" text-anchor="middle" class="small" direction="rtl">بحران دوبارہ آ سکتا ہے؛ لوگ ضرورت کے مطابق کسی بھی مرحلے پر واپس جا سکتے ہیں۔</text>
+  <text x="600" y="755" text-anchor="middle" class="latin">Flexible pathway — not a compulsory linear ladder and not a substitute for specialist review</text>
+</svg>

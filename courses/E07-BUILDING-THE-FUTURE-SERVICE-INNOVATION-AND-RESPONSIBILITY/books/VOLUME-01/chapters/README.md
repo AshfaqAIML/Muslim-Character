@@ -2,7 +2,7 @@
 ## Building the Muslim Future: Service, Innovation, Knowledge and Human Development
 
 **Volume status:** One planned core volume · 16 official chapters · D-03 volume allocation remains an owner decision.  
-**Production status:** Chapters 01–07 have initial Urdu-first working packages; Chapters 08–16 remain outline-only. **Approved manuscripts: 0.**
+**Production status:** Chapters 01–08 have initial Urdu-first working packages; Chapters 09–16 remain outline-only. **Approved manuscripts: 0.**
 
 ## Chapter 01 — What Does It Mean to Build the Future?
 
@@ -95,11 +95,23 @@
 
 **Chapter status:** Initial Urdu-first editorial draft; scholarly, technical, privacy/legal, accessibility, educational, safeguarding and publication review remain open.
 
-## Chapters 08–16 — Outline-only
+## Chapter 08 — Poverty Reduction and Social Welfare
+
+- [Chapter package README](CHAPTER-08-README.md)
+- [Learner manuscript](CHAPTER-08-POVERTY-REDUCTION-AND-SOCIAL-WELFARE.md)
+- [Instructor answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Poverty-reduction toolkit map SVG](visuals/CHAPTER-08-POVERTY-REDUCTION-TOOLKIT-MAP.svg)
+- [Programme study sheet SVG](visuals/CHAPTER-08-PROGRAMME-STUDY-SHEET.svg)
+- [Pending-work checklist](pending-work/CHAPTER-08-PENDING-WORK.md)
+- [Controlling chapter outline](../chapter-outlines/CHAPTER-08-OUTLINE.md)
+
+**Chapter status:** Initial Urdu-first editorial draft; scholarly, financial/fiqh, legal, development, educational, safeguarding, language, visual and publication reviews remain open.
+
+## Chapters 09–16 — Outline-only
 
 | Chapter | Official title | Status |
 |---:|---|---|
-| 08 | Poverty Reduction and Social Welfare | Outline only |
 | 09 | Environmental Responsibility | Outline only |
 | 10 | Community Institutions and Voluntary Service | Outline only |
 | 11 | Research and Evidence-Based Decision-Making | Outline only |

@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial editorial drafts for Chapters 01–07.** The remaining 9 chapters are outline-only. Nothing on this page or in the draft packages has been reviewed or approved by qualified scholars; religious references remain research leads pending verification.
+**Status: Initial editorial drafts for Chapters 01–08.** The remaining 8 chapters are outline-only. Nothing on this page or in the draft packages has been reviewed or approved by qualified scholars; religious references remain research leads pending verification.
 
 ## Book Identity
 
@@ -95,3 +95,8 @@ Chapter 06 has an initial Urdu-first working package: learner manuscript, separa
 ## Production note — Chapter 07 (25 December 2026)
 
 Chapter 07 has an initial Urdu-first working package: learner manuscript, separate instructor answer key, preliminary source register, two original SVGs embedded in Markdown, package README and pending-work checklist. It follows the outline's technology-for-good, ethics-screen and responsible-building strands. All references remain UNVERIFIED; no religious, legal, cybersecurity or accessibility approval is claimed. Review and production gates remain open. D-03 and D-04 remain owner decisions.
+
+
+## Production note — Chapter 08 (25 December 2026)
+
+Chapter 08 has an initial Urdu-first working package: learner manuscript, separate instructor key, preliminary source register, two original SVGs embedded in Markdown, package README and pending-work checklist. It follows the outline's toolkit, empowerment and excellence strands. All references remain UNVERIFIED; no zakat/waqf use, financial contract, or programme is approved. Review and production gates remain open. D-03 and D-04 remain owner decisions.
