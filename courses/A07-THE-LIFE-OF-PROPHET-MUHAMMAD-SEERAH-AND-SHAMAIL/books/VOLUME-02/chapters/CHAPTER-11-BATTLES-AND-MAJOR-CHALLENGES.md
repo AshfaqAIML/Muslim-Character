@@ -185,6 +185,18 @@
 - اجتماعی نظم اور مشاورت کو روزمرہ زندگی میں کیسے اپنایا جا سکتا ہے؟
 - اختلاف یا تنازع کے وقت عہد، انصاف اور انسانی وقار کی حفاظت کیسے کی جا سکتی ہے؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Battles Timeline](visuals/CHAPTER-11-BATTLES-TIMELINE.svg)
+
+*بصری معاونت: Battles Timeline۔*
+
+![Diagram: Rules Of Engagement Card](visuals/CHAPTER-11-RULES-OF-ENGAGEMENT-CARD.svg)
+
+*بصری معاونت: Rules Of Engagement Card۔*
+
 ## استاد کے لیے ماخذی رہنمائی
 
 ### قرآنِ مجید
