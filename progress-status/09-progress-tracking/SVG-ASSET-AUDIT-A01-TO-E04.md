@@ -260,3 +260,59 @@ All 47 contact sheets were reviewed during the final visual-review sequence. Ful
 **Batch 004 status:** the C01–C07 SVG set passes the strict inventory, XML-structure and Inkscape-render checks. The contact-sheet review has been completed and the confirmed visual defects above were corrected and rerendered. This does **not** mean every SVG received a separate full-size expert inspection. Browser rendering, responsive/mobile behaviour, print output, dedicated contrast and screen-reader checks, fallback-font behaviour, factual accuracy, religious/scholarly/source review and pedagogical approval remain separate quality gates.
 
 **Workflow maintenance:** the Batch 004 workflow was returned to a narrow push trigger on changes to `scripts/qa/render_svg_batch_004.py`, in addition to manual dispatch, so routine SVG edits do not launch an unnecessary full-batch render.
+
+
+## Batch 005 — D01–D08
+
+**Scope and strict inventory**
+
+| Course | Expected SVGs | Found |
+|---|---:|---:|
+| D01 — The Islamic Worldview and Modern Life | 24 | 24 |
+| D02 — Islam, Science and the Pursuit of Knowledge | 32 | 32 |
+| D03 — Islamic Philosophy, Logic and Critical Thinking | 28 | 28 |
+| D04 — Questions of Faith, Doubts, Atheism, Secularism and Modern Ideologies | 32 | 32 |
+| D05 — The Digital Muslim: Social Media, AI, Gaming and Online Ethics | 30 | 30 |
+| D06 — Contemporary Ethical Questions: Technology, Environment and Human Life | 30 | 30 |
+| D07 — Work, Wealth, Economics and Social Justice in Islam | 28 | 28 |
+| D08 — Comparative Religion and Respectful Dialogue | 28 | 28 |
+| **Total** | **232** | **232** |
+
+The strict total and per-course inventory check passed. The Batch 005 renderer is `scripts/qa/render_svg_batch_005.py`; the workflow is `.github/workflows/svg-visual-qa-batch-005.yml`. The workflow uses Inkscape and Noto Arabic/Urdu fonts, emits 1200 px PNG renders, 58 four-up contact sheets, a JSON manifest and a Markdown report. Its push trigger is deliberately limited to changes to the renderer script, alongside manual dispatch.
+
+**First-pass findings and source corrections**
+
+The first pass discovered all 232 expected assets and rendered 229. Three malformed XML files were isolated and fixed:
+- D02 Chapter 08 — Ibn al-Haytham Profile: inserted the missing closing `</g>` for the research-process group ([source fix](https://github.com/AshfaqAIML/Muslim-Character/commit/f37638428b8f3180b87e1eac25c03842613cbb13)).
+- D06 Chapter 05 — Home Mosque Conservation Checklist: escaped the raw ampersand in the English heading ([source fix](https://github.com/AshfaqAIML/Muslim-Character/commit/ba557addc15c11f638934c42dbac95b86f580d90)).
+- D07 Chapter 11 — Amanah Pledge Template: escaped both raw ampersands in English labels ([final source fix](https://github.com/AshfaqAIML/Muslim-Character/commit/da957f84a144d155e2a90140584bb06452e97ec5)).
+
+Contact-sheet and full-size inspection revealed Urdu RTL alignment errors in D04–D08. In 64 SVG assets, RTL text using an `end` anchor was changed to the appropriate `start` anchor while preserving center-aligned and Latin-only text. Five D08 assets also had inherited RTL anchors on parent `<g>` elements; these were corrected as a follow-up. Representative grouped source commits:
+- [RTL text-anchor corrections across D04–D08](https://github.com/AshfaqAIML/Muslim-Character/commit/0df7b8a308d117367675f16e8d8338bdcefa4a34)
+- [Inherited D08 group-anchor corrections](https://github.com/AshfaqAIML/Muslim-Character/commit/e246c79d269838ef588ab73e5ef6267b82cef6cb)
+
+Inkscape also failed to display card rectangles contained in group-level shadow filters in three D08 assets. The unsupported group filter references were removed while retaining the underlying shapes:
+- D08 Chapter 12 — Dialogue Etiquette Card
+- D08 Chapter 13 — Cooperation Map
+- D08 Chapter 14 — Misrepresentation Response Cards
+
+The misrepresentation-response layout needed one further refinement: card body text was right-aligned within each panel while the three card headings remained centered. [D08 filter corrections](https://github.com/AshfaqAIML/Muslim-Character/commit/8c06c55abe8bd604e680861f98fd66795d804985) · [D08 response-card text alignment](https://github.com/AshfaqAIML/Muslim-Character/commit/71ee76adb05d8f18496eba267562fd58b9827a82).
+
+**Final post-review rendering — 24 December 2026**
+
+The final GitHub Actions run [51648874788](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51648874788) completed successfully against source revision `9976b17754a0c001b1ba6ed30620401abd89977a`. Its manifest confirms:
+
+- Files discovered: **232 / 232**
+- Per-course inventory: **all eight counts match**
+- Inkscape renders successful: **232**
+- Render failures: **0**
+- Invalid XML: **0**
+- Missing viewBox / title / description: **0 / 0 / 0**
+- Script elements / foreignObject elements: **0 / 0**
+- Contact sheets generated: **58**
+
+The final artifact is `svg-visual-qa-batch-005` (artifact ID `17793429526`), containing the 232 PNG renders, 58 contact sheets, manifest and report.
+
+All 58 contact sheets were reviewed during the visual-review sequence. Final full-size checks after the source fixes included the D04 Pastoral Presence Guide and Moral Grounding Map; D07 Mutual Duties in Employment; and the corrected D08 Cooperation Map, Limits Charter, Dialogue Etiquette Card, Panel Preparation Sheet, Witness Checklist and Misrepresentation Response Cards. The final D08 response-card render confirms that its three columns remain separated and the Urdu text fits within each card.
+
+**Batch 005 status:** D01–D08 passes the strict inventory, XML-structure and Inkscape-render checks. The reviewed contact sheets and targeted full-size inspections found and resolved the visual defects recorded above. This does **not** mean every SVG received a separate full-size expert inspection. Browser rendering, responsive/mobile behaviour, print output, dedicated contrast and screen-reader checks, fallback-font behaviour, factual accuracy, religious/scholarly/source review and pedagogical approval remain separate quality gates.
