@@ -11,7 +11,7 @@
 | باب | عنوان | learner manuscript | الگ جوابی کلید | ماخذی رجسٹر | حالت |
 |---|---|---|---|---|---|
 | 01 | قرآنِ کریم کیا ہے؟ | [مسودہ](CHAPTER-01-WHAT-IS-THE-QURAN.md) | [جوابی کلید](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [ماخذی رجسٹر](../reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md) | پہلا اداریاتی مسودہ؛ جائزے باقی |
-| 02 | [آغازِ وحی](../chapter-outlines/CHAPTER-02-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
+| 02 | آغازِ وحی | [مسودہ](CHAPTER-02-THE-BEGINNING-OF-REVELATION.md) | [جوابی کلید](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [ماخذی رجسٹر](../reviews/CHAPTER-02-SOURCE-REGISTER_v1.0.md) | پہلا اداریاتی مسودہ؛ جائزے باقی |
 | 03 | [رسول اللہ ﷺ اور نزولِ وحی](../chapter-outlines/CHAPTER-03-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
 | 04 | [مکی اور مدنی وحی](../chapter-outlines/CHAPTER-04-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
 | 05 | [قرآن کی ترتیب و ساخت](../chapter-outlines/CHAPTER-05-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
@@ -24,18 +24,25 @@
 | 12 | [علوم القرآن کا تعارف](../chapter-outlines/CHAPTER-12-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
 | 13 | [قرآن کا ادب اور روزمرہ تعلق](../chapter-outlines/CHAPTER-13-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
 
-## باب اوّل کے وسائل
+## باب اوّل اور دوم کے وسائل
 
-- [باب اوّل کا learner manuscript](CHAPTER-01-WHAT-IS-THE-QURAN.md)
-- [باب اوّل کی جوابی کلید](answer-keys/CHAPTER-01-ANSWER-KEY.md)
-- [باب اوّل کا ماخذی رجسٹر](../reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md)
-- [باب اوّل کا planning-stage بصری خاکہ](../chapter-outlines/visuals/CHAPTER-01-REVELATION-AND-QURAN-HADITH-DISTINCTION.svg)
+### باب 01 — قرآنِ کریم کیا ہے؟
+- [Learner manuscript](CHAPTER-01-WHAT-IS-THE-QURAN.md)
+- [جوابی کلید](answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [ماخذی رجسٹر](../reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md)
+- [Planning-stage visual](../chapter-outlines/visuals/CHAPTER-01-REVELATION-AND-QURAN-HADITH-DISTINCTION.svg)
+
+### باب 02 — آغازِ وحی
+- [Learner manuscript](CHAPTER-02-THE-BEGINNING-OF-REVELATION.md)
+- [جوابی کلید](answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [ماخذی رجسٹر](../reviews/CHAPTER-02-SOURCE-REGISTER_v1.0.md)
+- [Planning-stage visual](../chapter-outlines/visuals/CHAPTER-02-FIRST-REVELATION-TIMELINE.svg)
 
 ## ترقی کی موجودہ حالت
 
-- learner manuscripts: 1 / 13
-- الگ جوابی کلیدیں: 1 / 13
-- ماخذی رجسٹر: 1 / 13
+- learner manuscripts: 2 / 13
+- الگ جوابی کلیدیں: 2 / 13
+- ماخذی رجسٹر: 2 / 13
 - مطبوعہ ماخذ سے مکمل تطبیق: 0 / 13
 - تخصصی علمی جائزہ: 0 / 13
 - تعلیمی پائلٹ اور جائزہ: 0 / 13
