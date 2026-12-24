@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 4
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial detailed Urdu-first package prepared; scholarly and publication review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial manuscript package prepared.** The learner manuscript, instructor key, preliminary source register, README, pending-work checklist and two SVG drafts are linked below. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Chapter Purpose
 
@@ -90,8 +90,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Initial detailed Urdu-first draft prepared; specialist review pending
+- Source collation: Discovery leads recorded; all entries UNVERIFIED
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
@@ -103,3 +103,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Initial package links — 24 December 2026
+
+- [Learner manuscript](../chapters/CHAPTER-04-THE-MUGHAL-EMPIRE.md)
+- [Instructor answer key](../chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](../chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md) — all entries UNVERIFIED
+- [Chapter README](../chapters/CHAPTER-04-README.md)
+- [Pending-work checklist](../chapters/pending-work/CHAPTER-04-PENDING-WORK.md)
+- [Mughal dynastic timeline SVG](../chapters/visuals/CHAPTER-04-MUGHAL-DYNASTIC-TIMELINE.svg)
+- [Institutions and cultural exchange SVG](../chapters/visuals/CHAPTER-04-INSTITUTIONS-AND-CULTURAL-EXCHANGE.svg)
+
+**Status note:** Initial package only. No source is marked VERIFIED; scholarly review, educational review, editorial approval and publication remain open.
