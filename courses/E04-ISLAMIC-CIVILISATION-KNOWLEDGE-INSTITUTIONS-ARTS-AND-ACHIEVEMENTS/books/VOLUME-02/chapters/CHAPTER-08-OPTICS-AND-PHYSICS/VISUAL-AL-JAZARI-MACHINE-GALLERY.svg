@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">الجزری کے میکانی آلات: تدریسی خاکہ</title>
+<desc id="desc">تین تدریسی خانوں میں پانی کی گھڑی، پانی سے چلنے والا خودکار آلہ، اور پانی اٹھانے یا حرکت منتقل کرنے والے نظام کو input، mechanism، control اور output کے عمومی مراحل سے سمجھایا گیا ہے۔ یہ کسی خاص تاریخی آلے کی عین تعمیراتی نقل نہیں۔</desc>
+<defs>
+ <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f7f8"/><stop offset="1" stop-color="#e8eee9"/></linearGradient>
+ <marker id="arr2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#486b73"/></marker>
+</defs>
+<rect width="1200" height="760" rx="28" fill="url(#bg2)"/>
+<text x="600" y="60" font-family="Noto Naskh Arabic, Noto Sans Arabic, DejaVu Sans, sans-serif" font-size="34" font-weight="700" fill="#1a3440" text-anchor="middle">الجزری کے آلات: توانائی، حرکت اور ترتیب</text>
+<text x="600" y="96" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#617781" text-anchor="middle">Three teaching schematics · not exact reconstructions of individual manuscript devices</text>
+<g fill="#fff" stroke="#69818a" stroke-width="2">
+ <rect x="42" y="145" width="350" height="480" rx="20"/>
+ <rect x="425" y="145" width="350" height="480" rx="20"/>
+ <rect x="808" y="145" width="350" height="480" rx="20"/>
+</g>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, DejaVu Sans, sans-serif" text-anchor="middle" fill="#1c3b47">
+ <text x="217" y="190" font-size="25" font-weight="700">پانی کی گھڑی</text>
+ <text x="600" y="190" font-size="25" font-weight="700">خودکار آلہ</text>
+ <text x="983" y="190" font-size="25" font-weight="700">پانی اٹھانے کا نظام</text>
+</g>
+<!-- Water clock -->
+<g stroke="#3a6772" stroke-width="4" fill="none">
+ <path d="M150 250 H284 L267 365 H168 Z"/>
+ <path d="M160 280 H274" stroke-dasharray="8 6"/>
+ <path d="M217 365 V413"/>
+ <circle cx="217" cy="435" r="30" fill="#e2eff2"/>
+ <path d="M217 435 L240 421"/>
+ <path d="M217 405 V386"/>
+ <path d="M217 465 V506"/>
+</g>
+<path d="M170 290 Q217 310 264 290" stroke="#5a9aab" stroke-width="6" fill="none"/>
+<g fill="#355d68" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle">
+ <text x="217" y="532">Water flow / float</text><text x="217" y="555">Float moves → linkage</text><text x="217" y="578">→ time display</text>
+</g>
+<!-- Automaton -->
+<g stroke="#3a6772" stroke-width="4" fill="none">
+ <path d="M515 260 H685 L669 337 H531 Z"/>
+ <path d="M535 290 Q600 315 665 290" stroke="#5a9aab" stroke-width="6"/>
+ <circle cx="600" cy="383" r="28" fill="#f2e8d1"/>
+ <path d="M600 411 V485"/>
+ <path d="M600 430 L556 463 L556 495"/>
+ <path d="M600 430 L644 463 L644 495"/>
+ <rect x="548" y="495" width="104" height="18" rx="5" fill="#e7eef0"/>
+ <path d="M600 355 V332"/>
+ <path d="M600 332 L625 312" stroke="#9b6d38"/>
+</g>
+<g fill="#355d68" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle">
+ <text x="600" y="548">Water / falling weight</text><text x="600" y="571">→ linkage → repeated movement</text><text x="600" y="594">→ figure / sound / display</text>
+</g>
+<!-- Water lifting -->
+<g stroke="#3a6772" stroke-width="4" fill="none">
+ <rect x="875" y="420" width="220" height="96" rx="10" fill="#e4f1f3"/>
+ <path d="M885 455 Q985 476 1085 455" stroke="#5a9aab" stroke-width="6"/>
+ <circle cx="985" cy="290" r="48" fill="#f6edda"/>
+ <path d="M985 242 V338 M937 290 H1033"/>
+ <path d="M985 338 L1032 380 L1060 420" />
+ <path d="M932 290 L890 330 L890 420" />
+ <path d="M985 338 V420"/>
+</g>
+<g fill="#355d68" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle">
+ <text x="983" y="548">Human / water energy</text><text x="983" y="571">→ wheel / lever / linkage</text><text x="983" y="594">→ water raised or redirected</text>
+</g>
+<rect x="82" y="665" width="1036" height="62" rx="14" fill="#fff" stroke="#adbdc4" stroke-width="1.5"/>
+<text x="600" y="704" font-family="Noto Naskh Arabic, Noto Sans Arabic, DejaVu Sans, sans-serif" font-size="20" fill="#365762" text-anchor="middle">مطالعہ کے چار سوال: توانائی کہاں سے آئی؟ حرکت کیسے منتقل ہوئی؟ کنٹرول کیسے ہوا؟ نتیجہ کیا نکلا؟</text>
+</svg>
