@@ -11,7 +11,7 @@
   <rect x="38" y="36" width="1324" height="156" rx="28" fill="url(#top)"/>
   <text x="1300" y="100" text-anchor="start" fill="#ffffff" font-size="42" font-weight="700" font-family="Noto Naskh Arabic, serif" direction="rtl">غلط بیانی کا باوقار جواب</text>
   <text x="1300" y="148" text-anchor="end" fill="#dce9e5" font-size="23" font-family="Arial, sans-serif">A calm response begins with classification, not reaction</text>
-  <g filter="url(#shadow)">
+  <g>
     <rect x="70" y="260" width="380" height="560" rx="28" fill="#ffffff" stroke="#c9d8d2" stroke-width="2"/>
     <rect x="510" y="260" width="380" height="560" rx="28" fill="#ffffff" stroke="#c9d8d2" stroke-width="2"/>
     <rect x="950" y="260" width="380" height="560" rx="28" fill="#ffffff" stroke="#c9d8d2" stroke-width="2"/>

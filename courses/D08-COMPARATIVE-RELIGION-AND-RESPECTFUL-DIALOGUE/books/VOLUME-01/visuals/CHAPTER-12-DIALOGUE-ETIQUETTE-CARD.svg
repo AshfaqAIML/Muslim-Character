@@ -11,7 +11,7 @@
   <rect x="36" y="36" width="1128" height="180" rx="28" fill="url(#head)"/>
   <text x="1088" y="104" text-anchor="start" fill="#fff" font-size="38" font-weight="700" font-family="Noto Naskh Arabic, serif" direction="rtl">مکالمے کے پانچ بنیادی آداب</text>
   <text x="1088" y="158" text-anchor="end" fill="#dce9e5" font-size="24" font-family="Arial, sans-serif">A practical guide to respectful disagreement</text>
-  <g filter="url(#shadow)">
+  <g>
     <rect x="70" y="278" width="500" height="190" rx="24" fill="#fff" stroke="#c7d6d2" stroke-width="2"/>
     <rect x="630" y="278" width="500" height="190" rx="24" fill="#fff" stroke="#c7d6d2" stroke-width="2"/>
     <rect x="70" y="500" width="500" height="190" rx="24" fill="#fff" stroke="#c7d6d2" stroke-width="2"/>

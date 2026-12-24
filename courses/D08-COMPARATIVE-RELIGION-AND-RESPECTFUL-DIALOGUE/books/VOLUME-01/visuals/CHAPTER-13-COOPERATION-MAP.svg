@@ -16,7 +16,7 @@
     <path d="M700 500 L280 540"/><path d="M700 500 L1120 540"/>
     <path d="M700 500 L420 790"/><path d="M700 500 L980 790"/>
   </g>
-  <g filter="url(#shadow)">
+  <g>
     <rect x="505" y="390" width="390" height="220" rx="34" fill="url(#central)"/>
     <rect x="80" y="215" width="420" height="170" rx="25" fill="#ffffff" stroke="#c9d9d2" stroke-width="2"/>
     <rect x="900" y="215" width="420" height="170" rx="25" fill="#ffffff" stroke="#c9d9d2" stroke-width="2"/>
