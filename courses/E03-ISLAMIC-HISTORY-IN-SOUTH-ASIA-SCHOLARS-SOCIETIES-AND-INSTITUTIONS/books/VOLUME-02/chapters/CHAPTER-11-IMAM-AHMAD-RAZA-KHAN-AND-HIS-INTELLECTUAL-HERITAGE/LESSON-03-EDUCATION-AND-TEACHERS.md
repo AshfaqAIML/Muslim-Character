@@ -1,11 +1,38 @@
 # Lesson 03 — Teachers, Curriculum and Scholarly Formation
+# سبق 03 — اساتذہ، نصاب اور علمی تربیت
 
-Traditional South Asian education involved reading with teachers, mastering Arabic grammar and morphology, Persian and Urdu, logic and rhetoric, jurisprudence and legal theory, and engaging with tafsir, Hadith and theology. The exact curriculum varied by teacher, institution, family and period. Do not project a later standardised madrasa syllabus backwards onto an individual student's life.
+**E03 · Chapter 11 · Part I · expanded Urdu-first lesson**
 
-Ahmad Raza's education is usually described as rooted in his father's instruction and Bareilly's scholarly environment. His formation should be mapped through named teachers, reliable biographies, recorded permissions and the works he demonstrably used. A list of famous books without evidence is not a verified curriculum.
+### روایتی درس گاہ کا علمی ڈھانچہ
 
-Evidence may include teacher biographies, ijazat, citations in the scholar's own writings, marginalia, commentaries, correspondence and the technical vocabulary of his works. Each kind of evidence has limitations. A later biography may preserve a genuine memory but still require corroboration.
+جنوبی ایشیا کے روایتی دینی نصاب میں عربی صرف و نحو، لغت، فارسی و اردو، منطق، بلاغت، فقہ، اصولِ فقہ، تفسیر، حدیث، علمِ کلام اور دیگر علوم کی تعلیم مختلف ترتیبوں میں دی جاتی تھی۔ ہر استاد اور ادارے کا نصاب یکساں نہیں تھا۔ کسی ایک معروف مدرسے کے بعد کے نصاب کو بلا دلیل کسی انفرادی عالم کے بچپن پر منطبق نہیں کیا جا سکتا۔
 
-Hajj journeys can be relevant to the study of scholarly networks. Claims about meetings, authorisations or debates must be tied to specific records. Travel creates opportunities for exchange; it does not prove every later story about a meeting.
+درس و تدریس کی ایک اہم صورت یہ تھی کہ طالب علم استاد کے سامنے متن پڑھتا، عبارت کی تشریح سنتا، سوالات کرتا اور علمی اصطلاحات کی عملی مشق کرتا۔ کتاب کا نام معلوم ہونا اس بات کا ثبوت نہیں کہ طالب علم نے اسے مکمل پڑھا؛ اور کسی فن میں مہارت کا دعویٰ اس وقت زیادہ مضبوط ہوتا ہے جب اس فن کی اصطلاحات، حوالہ جات اور استدلال اس کی اپنی تحریروں میں واضح ہوں۔
 
-**Questions:** Which disciplines formed a traditional scholar? How can a curriculum be reconstructed? What is the evidentiary value of an ijazat, biography or citation?
+### استاد، اجازت اور علمی نسبت
+
+استاد کا نام، اجازت، سند، شاگردی اور علمی رابطہ الگ الگ شواہد ہیں۔ اجازت نامہ یہ بتا سکتا ہے کہ کسی استاد نے ایک طالب علم کو کسی متن یا فن کی روایت یا تدریس کی اجازت دی۔ لیکن اجازت کے الفاظ، دائرہ، تاریخ اور اصل دستاویز دیکھے بغیر اس کے معنی میں اضافہ نہیں کرنا چاہیے۔ ہر اجازت کو ہر فن کی جامع سند سمجھ لینا غلط ہو سکتا ہے۔
+
+احمد رضا خان کی تعلیم کے بارے میں تحقیق کرتے وقت معتبر سوانح، والد کی علمی تحریریں، اساتذہ کے نام، اصل اجازت نامے، ان کے اپنے حوالہ جات اور معاصر خطوط کو دیکھا جانا چاہیے۔ سفرِ حج کے دوران کسی عالم سے ملاقات یا علمی اجازت کے دعوے کو بھی اسی طرح مخصوص ماخذ سے ثابت کرنا ضروری ہے۔
+
+### خود مطالعہ اور علمی مہارت
+
+ایک بالغ عالم کا علمی کام اس کے مطالعے، یادداشت، استادوں سے استفادے، بحث، تصنیف اور افتا کے مجموعی عمل سے بنتا ہے۔ صرف اساتذہ کی فہرست سے علمی مہارت کی مکمل تصویر نہیں بنتی۔ اس کے لیے یہ دیکھنا ضروری ہے کہ مصنف کسی مسئلے میں کس ماخذ سے استدلال کرتا ہے، عبارت کو کیسے سمجھتا ہے، اختلافی اقوال کو کیسے ترتیب دیتا ہے اور اپنی رائے کے لیے کیا دلیل پیش کرتا ہے۔
+
+### علمی تشکیل کا ریکارڈ بنانے کا نمونہ
+
+| پہلو | مطلوبہ ثبوت | احتیاط |
+|---|---|---|
+| استاد | معتبر سوانح یا اصل اجازت | صرف مشہور نام کافی نہیں |
+| نصاب | تدریسی ریکارڈ یا قابلِ اعتماد بیان | بعد کا نصاب پیچھے منطبق نہ کریں |
+| مطالعہ | تصانیف میں واضح حوالہ یا حاشیہ | حوالہ کا ہونا مکمل مطالعے کا خودکار ثبوت نہیں |
+| سفر و ملاقات | تاریخ، نام اور معاصر ریکارڈ | سفر سے ہر ملاقات ثابت نہیں ہوتی |
+| مہارت | اصل تحریر اور استدلال | مبالغہ آمیز لقب تحقیقی دلیل نہیں |
+
+### اس سبق کا خلاصہ
+
+علمی تربیت کا مطالعہ کتابوں کے نام گنوانے سے آگے بڑھتا ہے۔ اس میں استاد، متن، اجازت، مطالعہ، مشق اور اصل تصنیف سب شامل ہیں۔ یہی طریقہ ایک طالب علم کو علمی روایت کا محققانہ مطالعہ سکھاتا ہے۔
+
+**تحقیقی سرگرمی:** احمد رضا خان کی کسی ایک تصنیف میں حوالہ دیے گئے تین علما یا متون تلاش کریں۔ ہر حوالہ کے سامنے اصل ماخذ، نقل کی نوعیت اور استدلال میں اس کے کام کی وضاحت کریں۔
+
+---
