@@ -12,9 +12,9 @@
 | کام | تعداد | حیثیت |
 |---|---:|---|
 | منصوبہ بند ابواب | 13 | مقررہ TOC کے مطابق |
-| تفصیلی learner manuscripts | 4 / 13 | باب 01، 02، 03 اور 04 کے پہلے مسودے موجود |
-| الگ teacher answer keys | 4 / 13 | باب 01، 02، 03 اور 04 کی الگ کلیدیں موجود |
-| باب وار source registers | 4 / 13 | باب 01، 02، 03 اور 04 کے ابتدائی رجسٹر موجود |
+| تفصیلی learner manuscripts | 5 / 13 | باب 01 تا 05 کے پہلے مسودے موجود |
+| الگ teacher answer keys | 5 / 13 | باب 01 تا 05 کی الگ کلیدیں موجود |
+| باب وار source registers | 5 / 13 | باب 01 تا 05 کے ابتدائی رجسٹر موجود |
 | منتخب مطبوعہ مصحف سے تطبیق | 0 / 13 | ایڈیشن لاک باقی |
 | کنز الایمان کی طباعتی تطبیق | 0 / 13 | مخصوص ایڈیشن درج ہونا باقی |
 | تخصصی علمی جائزہ | 0 / 13 | نامزد reviewer اور تحریری فیصلہ درکار |
@@ -53,13 +53,20 @@
 - [Source register](books/VOLUME-01/reviews/CHAPTER-04-SOURCE-REGISTER_v1.0.md)
 - [Planning-stage visual](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-04-MAKKI-MADANI-CLASSIFICATION.svg)
 
+### باب 05 — قرآن کی ترتیب و ساخت: سورت، آیت اور مصحف کا مطالعہ
+
+- [Learner manuscript](books/VOLUME-01/chapters/CHAPTER-05-THE-ORGANISATION-OF-THE-QURAN.md)
+- [Separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Source register](books/VOLUME-01/reviews/CHAPTER-05-SOURCE-REGISTER_v1.0.md)
+- [Planning-stage visual](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-05-MUSHAF-STRUCTURE-REFERENCE.svg)
+
 ## اگلا باب
 
-**باب 05 — The Organisation of the Qur'an / قرآن کی ترتیب و ساخت**
+**باب 06 — Surahs, Ayahs and Major Themes / سورتیں، آیات اور بڑے موضوعات**
 
-مقررہ outline: [CHAPTER-05-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-05-OUTLINE.md)
+مقررہ outline: [CHAPTER-06-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-06-OUTLINE.md)
 
-باب 05 میں مکی و مدنی کی درجہ بندی کی تفصیل دوبارہ نہ دہرائی جائے؛ توجہ قرآن کی موجودہ ترتیب، سورت اور آیت کی ساخت، مصحف کی ترتیب اور متعلقہ بنیادی اصطلاحات پر رکھی جائے۔
+باب 06 میں مصحف کی ساخت اور سورت/آیت کی اصطلاحات دوبارہ تفصیل سے نہ دہرائی جائیں؛ توجہ قرآن کے بڑے موضوعات، ان کے منتخب مقامات اور موضوعاتی مطالعے کے نقشے پر رکھی جائے۔
 
 ## کھلے کام
 
@@ -72,6 +79,7 @@
 - [ ] باب 02 کے مطبوعہ ماخذ، حدیثی نمبرنگ، وقفۂ وحی کی زمانی تطبیق اور متعلقہ علمی دعووں کی جانچ مکمل کریں۔
 - [ ] باب 03 کے قرآنی و حدیثی حوالہ جات، بخاری/مسلم نمبرنگ، مسند احمد 23482 کی سند و grading اور سنت کی اصولی وضاحت کی جانچ مکمل کریں۔
 - [ ] باب 04 کی مکی/مدنی تعریف، چھ منتخب سورتوں کی درجہ بندی، آیت وار استثناؤں، سورۃ المدثر 74:31 کے متعلقہ اقوال اور تدریجی نزول کے حوالوں کی مطبوعہ مصادر سے جانچ مکمل کریں۔
+- [ ] باب 05 میں آیات کی گنتی، سورتوں کی ترتیب کے اقوال، حنفی بسم اللہ موقف، حروفِ مقطعات اور مصحف کی وقف/تقسیم علامات کو منتخب مطبوعہ مصادر اور اہلِ تخصص سے verify کریں۔
 
 ## حیثیت کے قواعد
 
@@ -82,4 +90,4 @@
 - **EDUCATIONAL REVIEW:** عمر، فہم، سرگرمیوں اور تدریسی نتائج کی جانچ مکمل ہوئی ہے۔
 - **APPROVED FOR PUBLICATION:** تمام مقررہ اشاعتی gates مکمل اور منظوری ریکارڈ کی گئی ہے۔
 
-ابھی ابواب 01–04 صرف **FIRST DRAFT** ہیں؛ باقی تمام gates کھلے ہیں۔
+ابھی ابواب 01–05 صرف **FIRST DRAFT** ہیں؛ باقی تمام gates کھلے ہیں۔
