@@ -67,6 +67,13 @@
 - [Source register](books/VOLUME-01/reviews/CHAPTER-06-SOURCE-REGISTER_v1.0.md)
 - [Planning-stage visual](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-06-SURAH-AYAH-THEMES-MAP.svg)
 
+### باب 06 — سورتیں، آیات اور قرآن کے بڑے موضوعات: ایک موضوعاتی نقشہ
+
+- [Learner manuscript](books/VOLUME-01/chapters/CHAPTER-06-SURAHS-AYAHS-AND-MAJOR-THEMES.md)
+- [Separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Source register](books/VOLUME-01/reviews/CHAPTER-06-SOURCE-REGISTER_v1.0.md)
+- [Planning-stage visual](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-06-SURAH-AYAH-THEMES-MAP.svg)
+
 ## اگلا باب
 
 **باب 07 — The Compilation and Preservation of the Qur'an / قرآن کی تدوین اور حفاظت**
