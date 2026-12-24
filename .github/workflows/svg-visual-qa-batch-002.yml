@@ -26,6 +26,7 @@ jobs:
       - name: Render SVG batch and create contact sheets
         run: python3 scripts/qa/render_svg_batch_002.py
       - name: Upload full renders, contact sheets and manifest
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: svg-visual-qa-batch-002
