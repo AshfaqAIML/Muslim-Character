@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1000" viewBox="0 0 1500 1000" role="img" aria-labelledby="title desc">
+<title id="title">A fair method for presenting theological and historical disagreement</title>
+<desc id="desc">A six-step Urdu-first-compatible teaching guide: identify a precise question, read each tradition's own sources, define terms and context, state the strongest fair argument, compare shared foundations and real differences, and mark uncertainty or seek specialist review. A final ethics strip instructs learners to critique claims rather than insult people or judge personal faith.</desc>
+<defs><style>
+.h{font:700 35px sans-serif;fill:#0f172a}.sub{font:20px sans-serif;fill:#475569}
+.n{font:700 24px sans-serif;fill:#fff}.step{font:700 21px sans-serif;fill:#0f172a}
+.txt{font:18px sans-serif;fill:#1e293b}.small{font:16px sans-serif;fill:#334155}
+.blue{fill:#eff6ff;stroke:#2563eb;stroke-width:2.5;rx:18}
+.green{fill:#f0fdf4;stroke:#15803d;stroke-width:2.5;rx:18}
+.amber{fill:#fffbeb;stroke:#d97706;stroke-width:2.5;rx:18}
+.purple{fill:#faf5ff;stroke:#7e22ce;stroke-width:2.5;rx:18}
+.arrow{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#arr)}
+</style>
+<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#475569"/></marker>
+</defs>
+<rect width="1500" height="1000" fill="#fff"/>
+<text x="750" y="58" text-anchor="middle" class="h">A Fair Method for Presenting Disagreement</text>
+<text x="750" y="92" text-anchor="middle" class="sub">A practical research sequence for comparing scholarly traditions</text>
+
+<rect x="90" y="145" width="620" height="160" class="blue"/>
+<circle cx="145" cy="197" r="31" fill="#2563eb"/><text x="145" y="206" text-anchor="middle" class="n">1</text>
+<text x="200" y="190" class="step">Choose one precise question</text>
+<text x="200" y="230" class="txt">Avoid vague claims about an entire community.</text>
+<text x="200" y="264" class="small">Name the practice, belief, scholar, time and place.</text>
+
+<rect x="790" y="145" width="620" height="160" class="green"/>
+<circle cx="845" cy="197" r="31" fill="#15803d"/><text x="845" y="206" text-anchor="middle" class="n">2</text>
+<text x="900" y="190" class="step">Read each side's own source</text>
+<text x="900" y="230" class="txt">Use primary texts from both traditions.</text>
+<text x="900" y="264" class="small">Record author, edition, translator and page.</text>
+
+<path d="M710 225 H775" class="arrow"/>
+
+<rect x="790" y="365" width="620" height="160" class="amber"/>
+<circle cx="845" cy="417" r="31" fill="#d97706"/><text x="845" y="426" text-anchor="middle" class="n">3</text>
+<text x="900" y="410" class="step">Define terms and context</text>
+<text x="900" y="450" class="txt">Explain technical words and historical setting.</text>
+<text x="900" y="484" class="small">Separate quotation, translation and interpretation.</text>
+
+<path d="M1100 305 V350" class="arrow"/>
+
+<rect x="90" y="365" width="620" height="160" class="purple"/>
+<circle cx="145" cy="417" r="31" fill="#7e22ce"/><text x="145" y="426" text-anchor="middle" class="n">4</text>
+<text x="200" y="410" class="step">State the strongest fair argument</text>
+<text x="200" y="450" class="txt">Represent each position as its scholars would.</text>
+<text x="200" y="484" class="small">Do not use a strawman or isolated polemical line.</text>
+
+<path d="M790 445 H725" class="arrow"/>
+
+<rect x="90" y="585" width="620" height="160" class="green"/>
+<circle cx="145" cy="637" r="31" fill="#15803d"/><text x="145" y="646" text-anchor="middle" class="n">5</text>
+<text x="200" y="630" class="step">Compare common ground and difference</text>
+<text x="200" y="670" class="txt">Show shared foundations before contested points.</text>
+<text x="200" y="704" class="small">Explain precisely where interpretations diverge.</text>
+
+<rect x="790" y="585" width="620" height="160" class="blue"/>
+<circle cx="845" cy="637" r="31" fill="#2563eb"/><text x="845" y="646" text-anchor="middle" class="n">6</text>
+<text x="900" y="630" class="step">Mark uncertainty and seek review</text>
+<text x="900" y="670" class="txt">Separate established facts from contested readings.</text>
+<text x="900" y="704" class="small">Refer difficult theological questions to qualified scholars.</text>
+
+<path d="M710 665 H775" class="arrow"/>
+
+<rect x="90" y="805" width="1320" height="125" rx="18" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="750" y="847" text-anchor="middle" class="step">Ethical boundary</text>
+<text x="750" y="885" text-anchor="middle" class="txt">Critique claims and evidence — do not insult people, assign hidden motives or judge personal faith.</text>
+<text x="750" y="912" text-anchor="middle" class="small">When the source is unclear, write “further research required” rather than guessing.</text>
+<text x="750" y="970" text-anchor="middle" class="small">Educational guide • Use with the D08 Chapter 12 framework for practical dialogue skills</text>
+</svg>
