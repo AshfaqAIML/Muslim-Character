@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render C01-C07 after residual C06 filter and C07 RTL fixes; never auto-approve artwork."""
+"""Render final C01-C07 visual verification after full-size source review; no auto-approval."""
 from __future__ import annotations
 
 import json
