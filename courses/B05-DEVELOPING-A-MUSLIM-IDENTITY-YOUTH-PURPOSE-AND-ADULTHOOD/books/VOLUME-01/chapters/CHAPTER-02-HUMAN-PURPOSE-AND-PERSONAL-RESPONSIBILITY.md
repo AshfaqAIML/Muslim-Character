@@ -271,6 +271,18 @@
 4. ذاتی مشن اور ہدف میں کیا فرق ہے؟
 5. ذمہ داری اور اختیار کو تقدیر اور اپنے اختیار سے باہر حالات کے ساتھ کیسے سمجھنا چاہیے؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Goals Worksheet](visuals/CHAPTER-02-GOALS-WORKSHEET.svg)
+
+*بصری معاونت: Goals Worksheet۔*
+
+![Diagram: Purpose To Mission Ladder](visuals/CHAPTER-02-PURPOSE-TO-MISSION-LADDER.svg)
+
+*بصری معاونت: Purpose To Mission Ladder۔*
+
 ## ماخذ اور حوالہ جاتی رہنما
 
 اس مسودے میں دینی حوالے تحقیقی رہنما ہیں، حتمی مطبوعہ حوالہ نہیں۔ تمام اندراجات کی تفصیل الگ باب کے ماخذ رجسٹر میں ہے:

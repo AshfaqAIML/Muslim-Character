@@ -236,6 +236,18 @@
 4. مسجد، مقامی کمیونٹی اور عالمی امت کے تعلق میں توازن کیسے رکھا جا سکتا ہے؟
 5. کسی مناسب کمیونٹی خدمت کا انتخاب کرتے وقت کن باتوں کا خیال رکھنا چاہیے؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Service Placement Worksheet](visuals/CHAPTER-03-SERVICE-PLACEMENT-WORKSHEET.svg)
+
+*بصری معاونت: Service Placement Worksheet۔*
+
+![Diagram: Ummah Body Diagram](visuals/CHAPTER-03-UMMAH-BODY-DIAGRAM.svg)
+
+*بصری معاونت: Ummah Body Diagram۔*
+
 ## ماخذ اور حوالہ جاتی رہنما
 
 اس مسودے کے دینی حوالے تحقیقی رہنما ہیں، حتمی مطبوعہ حوالہ نہیں۔ تمام تفصیل الگ باب کے ماخذ رجسٹر میں درج ہے:

@@ -346,6 +346,18 @@
 6. وفاداری اور غلط کام میں شریک ہونے میں کیا فرق ہے؟
 7. تنہائی پسند وقت اور تنہائی کے ناخوشگوار احساس میں کیا فرق ہے؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Friendship Audit Sheet](visuals/CHAPTER-05-FRIENDSHIP-AUDIT-SHEET.svg)
+
+*بصری معاونت: Friendship Audit Sheet۔*
+
+![Diagram: Refusal Scripts Card](visuals/CHAPTER-05-REFUSAL-SCRIPTS-CARD.svg)
+
+*بصری معاونت: Refusal Scripts Card۔*
+
 ## ماخذی اور علمی نوٹ
 
 اس مسودے میں قرآنی اور حدیثی حوالہ نمبر تحقیق کے رہنما ہیں۔ عربی عبارت یا لفظ بہ لفظ اردو ترجمہ شامل نہیں کیا گیا۔ منتخب مطبوعہ قرآن، منظور شدہ اردو ترجمہ، تفسیر، حدیث ایڈیشن، نمبرنگ اور اہلِ علم کی شرح کی باقاعدہ جانچ باقی ہے۔ تمام اندراجات ابتدائی ماخذی رجسٹر میں UNVERIFIED ہیں۔

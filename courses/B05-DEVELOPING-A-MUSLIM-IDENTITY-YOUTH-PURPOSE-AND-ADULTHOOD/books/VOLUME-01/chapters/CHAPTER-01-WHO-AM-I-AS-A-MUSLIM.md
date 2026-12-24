@@ -210,6 +210,18 @@
 4. ثقافت اور دینی اصول میں ممکنہ اختلاف کی صورت میں طالب علم کو کیا کرنا چاہیے؟
 5. ذاتی شناختی بیان کو زندہ دستاویز کیوں کہا گیا ہے؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Identity Layers Diagram](visuals/CHAPTER-01-IDENTITY-LAYERS-DIAGRAM.svg)
+
+*بصری معاونت: Identity Layers Diagram۔*
+
+![Diagram: Identity Statement Template](visuals/CHAPTER-01-IDENTITY-STATEMENT-TEMPLATE.svg)
+
+*بصری معاونت: Identity Statement Template۔*
+
 ## ماخذ اور حوالہ جاتی رہنما
 
 اس مسودے کے دینی اور علمی حوالے تحقیقی رہنما ہیں، حتمی مطبوعہ حوالہ نہیں۔ تمام اندراجات کی تفصیل الگ باب کے ماخذ رجسٹر میں ہے:

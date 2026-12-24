@@ -303,6 +303,18 @@
 6. صحیح بخاری 6162 سے تعریف کے ادب کے بارے میں کون سا محتاط سبق لیا جا سکتا ہے؟
 7. ایک ایسی صورتِ حال بیان کریں جس میں عاجزی کے ساتھ اپنی حد واضح کرنا ضروری ہو۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Confidence Foundations Diagram](visuals/CHAPTER-04-CONFIDENCE-FOUNDATIONS-DIAGRAM.svg)
+
+*بصری معاونت: Confidence Foundations Diagram۔*
+
+![Diagram: Praise Criticism Response Card](visuals/CHAPTER-04-PRAISE-CRITICISM-RESPONSE-CARD.svg)
+
+*بصری معاونت: Praise Criticism Response Card۔*
+
 ## ماخذی اور علمی نوٹ
 
 اس مسودے میں قرآنی آیات اور احادیث کے حوالہ نمبر صرف تحقیقی رہنما کے طور پر درج ہیں۔ منتخب مطبوعہ قرآن، اردو ترجمہ، تفسیر، حدیث ایڈیشن، نمبرنگ، الفاظ اور متعلقہ شرح کی باقاعدہ جانچ ابھی باقی ہے۔ اس لیے کسی عربی عبارت یا لفظ بہ لفظ ترجمے کو حتمی نہیں کہا گیا۔ تمام اندراجات ابتدائی ماخذی رجسٹر میں UNVERIFIED ہیں۔
