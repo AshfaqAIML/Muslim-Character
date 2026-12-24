@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13–25
 - **Prerequisites:** A06, E01 and E02
 - **Primary discipline:** Islamic intellectual history and biographies
-- **Course status:** First working manuscript packages generated for Chapters 01–06; scholarly, educational, language and publication reviews remain pending
+- **Course status:** First working manuscript packages generated for Chapters 01–07; scholarly, educational, language and publication reviews remain pending
 
 ## Course Description
 
@@ -36,7 +36,7 @@ Identify prominent scholars and their disciplines; explain the development of sc
 | 2 | Women Scholars and Islamic Educational Heritage | Women companions, hadith scholars and jurist-educators. | 11–13 |
 | 3 | South Asian Scholars, Spiritual Traditions and Modern Scholarship | Shah Waliullah, Imam Rabbani, Imam Ahmad Raza Khan, institutions and contemporary responsibility. | 14–19 |
 
-The parts grouping is a **new editorial proposal** (decision D-04 in the inspection report) awaiting curriculum-owner approval.
+The parts grouping is an editorial proposal pending curriculum-owner approval.
 
 ## Volume Architecture
 
@@ -55,8 +55,7 @@ The chapter-to-volume allocation is an editorial proposal pending curriculum-own
 - **Relevant scholars:** Abu Hanifa, Abu Yusuf, Muhammad al-Shaybani, Malik, al-Shafi'i, Ahmad ibn Hanbal, al-Ghazali, al-Nawawi, Ibn Hajar, al-Dhahabi, al-Maturidi, al-Ash'ari, Shah Waliullah, Ahmad Sirhindi and Ahmad Raza Khan.
 - **Supplementary reading:** *Siyar A'lam al-Nubala*, *Al-Isabah*, *Al-Daw al-Lami*, *Al-Jawahir al-Mudiyya*, *Al-Muhaddithat* and Asma Sayeed's *Women and the Transmission of Religious Knowledge in Islam*.
 
-These are course-level anchors. Every chapter must register its own verified sources
-before review. **No religious quotation may be invented, and no weak or fabricated narration may be used.**
+Every chapter must register its own sources before review. No religious quotation may be invented, and no weak or fabricated narration may be used.
 
 ## Assessment Design
 
@@ -80,13 +79,14 @@ Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.
 
 ## Manuscript production status
 
-- Chapter 01 — The Concept of Islamic Scholarship: first working package generated (12 lessons, expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
-- Chapter 02 — The Transmission of Knowledge in Early Islam: first working package generated (12 lessons, expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
-- Chapter 03 — The Four Sunni Imams: working package generated (12 lessons, expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
-- Chapter 04 — Foundational Hanafi Scholars: working package generated (12 lessons, expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
-- Chapter 05 — The Development of Tafsir Scholarship: working package generated (12 lessons, 54k-character expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
-- Chapter 06 — The Development of Hadith Scholarship: working package generated (12 lessons, 56k-character expanded reading edition, instructor guide, 30-entry preliminary source register, pending-work checklist and two SVGs).
-- Chapters 07–19: planning outlines only; not generated.
+- Chapter 01 — The Concept of Islamic Scholarship: working package generated (12 lessons and supporting files).
+- Chapter 02 — The Transmission of Knowledge in Early Islam: working package generated (12 lessons and supporting files).
+- Chapter 03 — The Four Sunni Imams: working package generated (12 lessons and supporting files).
+- Chapter 04 — Foundational Hanafi Scholars: working package generated (12 lessons and supporting files).
+- Chapter 05 — The Development of Tafsir Scholarship: working package generated (12 lessons, 54k reading edition and supporting files).
+- Chapter 06 — The Development of Hadith Scholarship: working package generated (12 lessons, 56k reading edition and supporting files).
+- Chapter 07 — Major Sunni Theologians: working package generated (12 lessons, 50k reading edition, instructor guide, 34-entry preliminary source register, pending-work checklist and two SVGs).
+- Chapters 08–19: planning outlines only; not generated.
 - No chapter is approved or publication-ready. See [PROGRESS-AND-MANUSCRIPT-STATUS.md](PROGRESS-AND-MANUSCRIPT-STATUS.md).
 
 ## Review Requirements Before Any Manuscript

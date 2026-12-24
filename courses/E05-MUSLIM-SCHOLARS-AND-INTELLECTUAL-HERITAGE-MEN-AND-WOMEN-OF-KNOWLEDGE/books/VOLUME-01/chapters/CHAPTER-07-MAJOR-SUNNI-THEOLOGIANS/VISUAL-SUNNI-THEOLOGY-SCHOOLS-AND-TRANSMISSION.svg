@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1100" viewBox="0 0 1680 1100" role="img" aria-labelledby="title desc">
+<title id="title">اہلِ سنت کے کلامی مکاتب اور علمی روابط</title>
+<desc id="desc">ابتدائی حنفی عقائدی روایت، اشعری اور ماتریدی کلامی مکاتب، ان کے بڑے علما، اور دیگر اثری و حدیثی سنی رجحانات کے باہمی تعلق کا غیر درجہ بند تاریخی خاکہ۔</desc>
+<rect width="1680" height="1100" rx="30" fill="#f7f6f1"/>
+<text x="840" y="66" text-anchor="middle" font-size="40" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" fill="#14243a" direction="rtl">اہلِ سنت کے کلامی مکاتب اور علمی روابط</text>
+<text x="840" y="110" text-anchor="middle" font-size="18" font-family="Arial, sans-serif" fill="#64748b">A historical study map — not a ranking, a closed taxonomy, or a single lineage</text>
+<g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl">
+<rect x="110" y="160" width="1460" height="130" rx="24" fill="#e9eff8" stroke="#a9bedc" stroke-width="3"/>
+<text x="840" y="208" font-size="31" fill="#1e3a8a">ابتدائی اسلامی عقائدی مباحث</text>
+<text x="840" y="252" font-size="21" fill="#334155">قرآن و حدیث · صحابہ و تابعین کی روایت · عقل و نقل · ابتدائی حنفی، حدیثی اور دیگر علمی حلقے</text>
+<rect x="110" y="365" width="450" height="200" rx="24" fill="#eaf6ef" stroke="#a5d2b6" stroke-width="3"/>
+<text x="335" y="415" font-size="31" fill="#166534">اشعری کلام</text>
+<text x="335" y="460" font-size="22" fill="#334155">ابو الحسن اشعری</text>
+<text x="335" y="500" font-size="19" fill="#334155">ابن فورک · اسفرائینی · باقلانی</text>
+<text x="335" y="535" font-size="19" fill="#334155">جوینی · غزالی · رازی</text>
+<rect x="615" y="365" width="450" height="200" rx="24" fill="#fff1df" stroke="#eac38b" stroke-width="3"/>
+<text x="840" y="415" font-size="31" fill="#92400e">ماتریدی کلام</text>
+<text x="840" y="460" font-size="22" fill="#334155">ابو منصور ماتریدی</text>
+<text x="840" y="500" font-size="19" fill="#334155">ابو المعین نسفی · بزدوی</text>
+<text x="840" y="535" font-size="19" fill="#334155">عمر نسفی · متاخرین حنفی علما</text>
+<rect x="1120" y="365" width="450" height="200" rx="24" fill="#f0ebff" stroke="#c4b4ec" stroke-width="3"/>
+<text x="1345" y="415" font-size="31" fill="#5b21b6">اثری / حدیثی رجحانات</text>
+<text x="1345" y="460" font-size="22" fill="#334155">اہلِ حدیث · حنبلی · اثری علما</text>
+<text x="1345" y="500" font-size="19" fill="#334155">نصوص، آثار اور روایت پر زور</text>
+<text x="1345" y="535" font-size="17" fill="#64748b">متعدد ادوار اور داخلی تنوع</text>
+<rect x="110" y="680" width="1460" height="170" rx="24" fill="#e8edf1" stroke="#acbac7" stroke-width="3"/>
+<text x="840" y="730" font-size="29" fill="#243b53">مشترک بنیادی موضوعات</text>
+<text x="840" y="775" font-size="21" fill="#334155">توحید · نبوت · وحی · آخرت · ایمان · انسانی اختیار · صفاتِ الٰہی</text>
+<text x="840" y="815" font-size="18" fill="#475569">مشترک بنیادوں کے باوجود استدلال اور بعض تفصیلات میں تاریخی اختلافات موجود ہیں</text>
+<rect x="110" y="920" width="1460" height="110" rx="24" fill="#fff7e6" stroke="#e7ca83" stroke-width="3"/>
+<text x="840" y="965" font-size="25" fill="#92400e">مطالعے کا اصول</text>
+<text x="840" y="1005" font-size="19" fill="#334155">ہر عالم اور ہر قول کو اس کے اصل متن، زمانے، فقہی/کلامی نسبت اور بعد کی شرح کے ساتھ سمجھیں۔</text>
+</g>
+<g fill="none" stroke="#7c8da1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M840 290 V325 H335 V365"/>
+<path d="M840 290 V365"/>
+<path d="M840 290 V325 H1345 V365"/>
+<path d="M335 565 C335 625 840 625 840 680"/>
+<path d="M840 565 V680"/>
+<path d="M1345 565 C1345 625 840 625 840 680"/>
+<path d="M840 850 V920"/>
+</g>
+<text x="840" y="1070" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#64748b">The diagram shows broad historical relationships; it does not represent all Sunni theological approaches.</text>
+</svg>

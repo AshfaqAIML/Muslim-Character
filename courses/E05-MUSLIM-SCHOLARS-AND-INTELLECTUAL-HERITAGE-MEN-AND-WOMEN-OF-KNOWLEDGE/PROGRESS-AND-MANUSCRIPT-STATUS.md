@@ -2,16 +2,16 @@
 
 **Course:** Muslim Scholars and Intellectual Heritage: Men and Women of Knowledge  
 **As of:** 25 December 2026  
-**Status:** Six working chapter packages generated; no chapter approved.
+**Status:** Seven working chapter packages generated; no chapter approved.
 
 ## Chapter frontier
 
 | Volume | Course chapters | Working packages | Approved manuscripts |
 |---|---:|---:|---:|
-| I — Classical Sunni Scholars and Schools | 1–10 | 6 / 10 | 0 |
+| I — Classical Sunni Scholars and Schools | 1–10 | 7 / 10 | 0 |
 | II — Women Scholars and Islamic Educational Heritage | 11–13 | 0 / 3 | 0 |
 | III — South Asian Scholars, Spiritual Traditions and Modern Scholarship | 14–19 | 0 / 6 | 0 |
-| **Total** | **1–19** | **6 / 19** | **0 / 19** |
+| **Total** | **1–19** | **7 / 19** | **0 / 19** |
 
 ## Generated packages
 
@@ -50,10 +50,16 @@
 - Pending-work checklist; two original non-depictive SVGs embedded as relative links in the expanded reading edition.
 - Historical cautions: oral and written transmission are treated as coexisting practices; kuttub al-sittah are described as a received canon rather than the whole hadith corpus; narrations in Sunan/Jami collections are not assigned a single automatic grade; the huffaz are not reduced to a universal numeric threshold; South Asian hadith scholarship is presented as diverse transregional networks; digital catalog records and AI outputs are not substitutes for primary-source verification.
 
+### Chapter 07 — Major Sunni Theologians
+- 12 Urdu-first lessons; 50k-character expanded reading edition; book plan; instructor guide and answer key.
+- Preliminary source register: 34 entries; all UNVERIFIED.
+- Pending-work checklist; two original non-depictive SVGs embedded as relative links in the expanded reading edition.
+- Historical cautions: Ash'ari and Maturidi schools are presented as related but distinct Sunni kalam traditions; al-Tahawi's creed is treated in its earlier chronological context; Umar al-Nasafi is distinguished from Abu al-Mu'in al-Nasafi; text, commentary and marginal gloss are separated; attributes are discussed with terminological care; Athari/scripturalist approaches are acknowledged without polemical ranking; modern apologetics is distinguished from academic theology.
+
 ## Open gates
 
-All selected editions/page references, hadith matn/isnad/grading review, early Islamic history specialist review, manuscript/textual-history checks, South Asian scholarly-history review, educational pilot, Urdu proofreading, safeguarding review, SVG visual QA, DOCX/PDF production, LMS/CMS integration and publication approval remain open. These are first working drafts only.
+All selected editions/page references, hadith matn/isnad/grading review, kalam and aqida specialist review, early Islamic history specialist review, manuscript/textual-history checks, South Asian scholarly-history review, educational pilot, Urdu proofreading, safeguarding review, SVG visual QA, DOCX/PDF production, LMS/CMS integration and publication approval remain open. These are first working drafts only.
 
 ## Continuation rule
 
-Before producing Chapter 07, re-read the live course architecture, Volume I book specification, Chapter 07 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.
+Before producing Chapter 08, re-read the live course architecture, Volume I book specification, Chapter 08 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.

@@ -2,21 +2,20 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E05
 
-This is the E05 course workspace. First working manuscript packages exist for Chapters 01–06; the remaining 13 chapters remain at the outline stage. No chapter has been approved or published as final teaching material.
+This is the E05 course workspace. First working manuscript packages exist for Chapters 01–07; the remaining 12 chapters remain at the outline stage. No chapter has been approved or published as final teaching material.
 
 ## Documents
 - [Manuscript production progress](PROGRESS-AND-MANUSCRIPT-STATUS.md)
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
-- Volume specifications and chapter outlines:
-  - [Volume I — Classical Sunni Scholars and Schools](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (10 chapter outlines)
-  - [Volume II — Women Scholars and Islamic Educational Heritage](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (3 chapter outlines)
-  - [Volume III — South Asian Scholars, Spiritual Traditions and Modern Scholarship](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (6 chapter outlines)
+- [Volume I — Classical Sunni Scholars and Schools](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md)
+- [Volume II — Women Scholars and Islamic Educational Heritage](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md)
+- [Volume III — South Asian Scholars, Spiritual Traditions and Modern Scholarship](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md)
 
 ## Quick facts
 - Core textbook: *The Builders of Muslim Knowledge: Scholars, Educators, Thinkers and Spiritual Authorities*
 - Planned volumes: 3 · Planned chapters: 19
 - Target age: 13–25 · Prerequisites: A06, E01 and E02
-- Status: **Initial manuscript packages generated — Chapters 01–06 of 19; review gates open**
+- Status: **Initial manuscript packages generated — Chapters 01–07 of 19; review gates open**
 
 ## Generated working chapters
 - [Chapter 01 — The Concept of Islamic Scholarship](books/VOLUME-01/chapters/CHAPTER-01-THE-CONCEPT-OF-ISLAMIC-SCHOLARSHIP/README.md)
@@ -24,7 +23,8 @@ This is the E05 course workspace. First working manuscript packages exist for Ch
 - [Chapter 03 — The Four Sunni Imams](books/VOLUME-01/chapters/CHAPTER-03-THE-FOUR-SUNNI-IMAMS/README.md)
 - [Chapter 04 — Foundational Hanafi Scholars](books/VOLUME-01/chapters/CHAPTER-04-FOUNDATIONAL-HANAFI-SCHOLARS/README.md)
 - [Chapter 05 — The Development of Tafsir Scholarship](books/VOLUME-01/chapters/CHAPTER-05-THE-DEVELOPMENT-OF-TAFSIR-SCHOLARSHIP/README.md)
-- [Chapter 06 — The Development of Hadith Scholarship](books/VOLUME-01/chapters/CHAPTER-06-THE-DEVELOPMENT-OF-HADITH-SCHOLARSHIP/README.md) — 12 Urdu-first lessons, 56k-character expanded reading edition, instructor guide, 30-entry preliminary source register and two embedded SVG references. Review gates remain open.
+- [Chapter 06 — The Development of Hadith Scholarship](books/VOLUME-01/chapters/CHAPTER-06-THE-DEVELOPMENT-OF-HADITH-SCHOLARSHIP/README.md)
+- [Chapter 07 — Major Sunni Theologians](books/VOLUME-01/chapters/CHAPTER-07-MAJOR-SUNNI-THEOLOGIANS/README.md) — 12 Urdu-first lessons, 50k-character expanded reading edition, instructor guide, 34-entry preliminary source register and two embedded SVG references. Review gates remain open.
 
 ## How to write a chapter here
 1. Read the course architecture for boundaries and the overlap register.

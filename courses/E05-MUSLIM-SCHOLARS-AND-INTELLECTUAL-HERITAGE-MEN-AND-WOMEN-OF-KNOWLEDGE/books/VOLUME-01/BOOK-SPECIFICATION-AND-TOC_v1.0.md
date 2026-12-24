@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Six working chapter packages generated (Chapters 01–06); review and publication gates remain open.** Nothing on this page or in the manuscripts has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Seven working chapter packages generated (Chapters 01–07); review and publication gates remain open.** Nothing on this page or in the manuscripts has been reviewed or approved by qualified scholars.
 
 ## Book Identity
 
@@ -15,7 +15,7 @@
 
 ## Purpose and Scope
 
-This volume implements the E05 course within School E — Islamic Civilisation, Leadership and the Future. The course purpose is to provide a systematic study of the development of Islamic scholarly traditions through biographies, intellectual contributions, books, educational networks, methodology and scholarly reception.
+This volume implements the E05 course within School E — Islamic Civilisation, Leadership and the Future. It provides a systematic study of Islamic scholarly traditions through biographies, intellectual contributions, books, educational networks, methodology and scholarly reception.
 
 ## Learner Profile
 
@@ -45,15 +45,15 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 
 ## Manuscript production status
 
-- Chapters 01–06: working packages generated (12 lessons and supporting files per chapter).
-- Chapter 06 adds a 56k-character Urdu-first reading edition, instructor guide, 30-entry preliminary source register and two SVG assets linked from the reading edition.
-- Chapters 07–10: outlines only; manuscripts not generated.
+- Chapters 01–07: working packages generated (12 lessons and supporting files per chapter).
+- Chapter 07 adds a 50k-character Urdu-first reading edition, instructor guide, 34-entry preliminary source register and two SVG assets linked from the reading edition.
+- Chapters 08–10: outlines only; manuscripts not generated.
 - No generated package is approved or publication-ready. See [E05 progress](../../PROGRESS-AND-MANUSCRIPT-STATUS.md).
 
 ## Source and Reference Requirements
 
 - **Qur'anic anchors (course level):** 9:122; 16:43; 35:28; 39:9; 58:11; 96:1–5.
-- **Hadith source areas (course level):** Sahih al-Bukhari and Muslim, Kitab al-Ilm and Fada'il-related chapters; relevant verified narrations concerning the transmission of knowledge and the responsibilities of scholars.
+- **Hadith source areas (course level):** Sahih al-Bukhari and Muslim, Kitab al-Ilm and Fada'il-related chapters; relevant verified narrations concerning the transmission of knowledge and responsibilities of scholars.
 - **Relevant scholars:** Abu Hanifa, Abu Yusuf, Muhammad al-Shaybani, Malik, al-Shafi'i, Ahmad ibn Hanbal, al-Ghazali, al-Nawawi, Ibn Hajar, al-Dhahabi, al-Maturidi, al-Ash'ari, Shah Waliullah, Ahmad Sirhindi and Ahmad Raza Khan.
 - **Supplementary reading:** *Siyar A'lam al-Nubala*, *Al-Isabah*, *Al-Daw al-Lami*, *Al-Jawahir al-Mudiyya*, *Al-Muhaddithat* and Asma Sayeed's *Women and the Transmission of Religious Knowledge in Islam*.
 
@@ -75,4 +75,4 @@ This course plans 3 core volumes. The complete volume architecture is documented
 
 ## Volume Boundary Proposal
 
-The chapter-to-volume allocation is an editorial proposal requiring curriculum-owner approval. Volume themes are quoted from the Books & Manuscript Catalogue.
+The chapter-to-volume allocation is an editorial proposal requiring curriculum-owner approval.
