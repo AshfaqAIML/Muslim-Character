@@ -12,6 +12,9 @@ The existing SVG artwork was retained in its course, volume, or chapter asset fo
 
 The repository inventory now contains **859 SVG files** in the 33 parent-course folders in this scope. This is 32 more than the prior 827-file inventory: one new A01 diagram, twelve A02 chapter maps, six D03 chapter maps, and thirteen A04 outline-stage diagrams. Two D02 files are course-wide diagrams without chapter numbers; A04's new assets are explicitly planning-stage visuals embedded in chapter outlines, while the other inventory entries are chapter-associated assets. The course table distinguishes learner-manuscript coverage from outline-stage planning coverage.
 
+
+**Scope reconciliation — 24 December 2026:** The recursive Git tree contains 958 SVG files repository-wide. Exactly 859 are in the 33 parent-course folders covered by this A01–E04 audit; the other 99 are outside this audit's defined course scope and must not be added to the 859 course-scoped total.
+
 | Course | SVG files | Chapter coverage / audit result |
 |---|---:|---|
 | A01 | 19 | Chapters 01–10 linked; a new Chapter 01 concept map has been embedded. |
@@ -75,6 +78,33 @@ The remaining A04 item is manuscript production and review, not missing visual p
 - GitHub read-back checks passed on all 13 A04 diagrams and all six new D03 diagrams. A04 detail lines are limited to 62 Unicode code points per line; D03 detail lines are limited to 35. A01/A02/D03/A04 files checked in this pass contain SVG title/description metadata and no scripts, embedded images, or foreign objects.
 
 **Scope limit:** This is representative raster QA plus static checks, not a complete render inspection of all 859 SVGs. A full browser, responsive-size and print review—including contrast, accessibility tooling, fallback-font behaviour and every diagram's legibility—remains outstanding.
+
+
+## Batch 001 — A01–A04 full rendering and visual review — 24 December 2026
+
+**Scope:** 58 SVG assets across A01 (19), A02 (12), A03 (14) and A04 (13).
+
+- All 58 assets were exported by Inkscape to 1200-pixel-wide PNGs on the first full pass; all 58 rendered successfully.
+- The machine report recorded 0 invalid XML files, 0 missing viewBoxes, 0 missing SVG titles, 0 missing SVG descriptions, 0 script elements and 0 foreignObject elements.
+- Fifteen four-up contact sheets were generated and visually reviewed. The contact-sheet review covered all 58 assets; targeted full-size renders were then inspected for the A03 diagrams that needed correction.
+- No new visible overflow or clipping issue was identified in the A01, A02 or A04 contact sheets. Urdu/Arabic shaping was visible in the inspected Noto-font renders. This is not a claim of browser or fallback-font equivalence.
+
+### Confirmed defects corrected
+
+| Asset | Observed defect | Correction and retest |
+|---|---|---|
+| A03 Chapter 08 — Four Sunni Madhhabs | Header/footer spacing was tight, and the explanatory line sat too close to the lower note panel. | Reduced header type, adjusted title/subtitle baselines, increased the gap above the note panel and moved its contents down. The corrected 1200-pixel render was inspected. |
+| A03 Chapter 09 — Hanafi School Historical Development | The connector path crossed or crowded the Urdu explanatory sentence. | Moved the explanatory sentence below the main flow, gave the connector a dedicated empty band, and increased the viewBox height. The exact latest SVG source was rendered locally with Inkscape at 1200 × 960 and visually inspected. |
+| A03 Chapter 11 — Social Duties Checklist | Four RTL checklist descriptions extended beyond their card boundaries. | Repositioned descriptions within the four panels, reduced the list type size slightly and separated checkbox outlines from the text. The corrected 1200-pixel render was inspected. |
+
+The exact source corrections are committed on main:
+- [A03 Chapter 11 checklist correction](https://github.com/AshfaqAIML/Muslim-Character/commit/4c1f89ca9e727d054c48aedb25d14e36485c140f)
+- [A03 Chapter 08 spacing correction](https://github.com/AshfaqAIML/Muslim-Character/commit/2a9718e297608ed05ef03ac22f446bd786c91c04)
+- [A03 Chapter 09 connector and note separation](https://github.com/AshfaqAIML/Muslim-Character/commit/c5ce10e69eba13e31e08c13cb4752ccaed3d5531)
+
+A reusable Inkscape batch renderer and GitHub Actions workflow were added at scripts/qa/render_svg_batch.py and .github/workflows/svg-visual-qa-batch-001.yml. The uploaded QA artifact contains full PNG renders, contact sheets and a per-file manifest.
+
+**Review boundary:** The contact sheets were reviewed for all 58 assets, but this was not a full-size, element-by-element expert review of every diagram. Browser rendering, mobile/responsive sizes, print legibility, contrast testing with dedicated accessibility tools, screen-reader output, fallback-font behaviour and factual/source review remain separate pending gates. A render pass does not constitute scholarly, pedagogical or publication approval.
 
 ## Technical and editorial status
 
