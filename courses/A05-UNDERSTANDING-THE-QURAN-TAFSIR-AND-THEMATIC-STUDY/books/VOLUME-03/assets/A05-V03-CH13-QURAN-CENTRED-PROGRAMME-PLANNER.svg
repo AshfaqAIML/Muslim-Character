@@ -10,29 +10,29 @@
 <g font-family="serif" direction="rtl">
 <rect x="62" y="232" width="338" height="270" rx="18" fill="#f2f6f1" stroke="#839b89" stroke-width="2"/>
 <text x="231" y="274" text-anchor="middle" font-size="29" font-weight="700" fill="#263d34">روزانہ</text>
-<text x="370" y="322" text-anchor="end" font-size="20" fill="#283b32">تلاوت کا وقت:</text>
+<text x="370" y="322" text-anchor="start" font-size="20" fill="#283b32">تلاوت کا وقت:</text>
 <line x1="105" y1="332" x2="358" y2="332" stroke="#9aa99d" stroke-width="2"/>
-<text x="370" y="380" text-anchor="end" font-size="20" fill="#283b32">منتخب مقدار:</text>
+<text x="370" y="380" text-anchor="start" font-size="20" fill="#283b32">منتخب مقدار:</text>
 <line x1="105" y1="390" x2="358" y2="390" stroke="#9aa99d" stroke-width="2"/>
-<text x="370" y="438" text-anchor="end" font-size="20" fill="#283b32">مراجَعہ / اصلاح:</text>
+<text x="370" y="438" text-anchor="start" font-size="20" fill="#283b32">مراجَعہ / اصلاح:</text>
 <line x1="105" y1="448" x2="358" y2="448" stroke="#9aa99d" stroke-width="2"/>
 <text x="231" y="482" text-anchor="middle" font-size="15" fill="#59665e">استاد سے درکار مدد نوٹ کریں</text>
 <rect x="431" y="232" width="338" height="270" rx="18" fill="#f4f2f8" stroke="#9484a8" stroke-width="2"/>
 <text x="600" y="274" text-anchor="middle" font-size="29" font-weight="700" fill="#3d3152">ہفتہ وار</text>
-<text x="738" y="322" text-anchor="end" font-size="20" fill="#3d3152">منتخب سورت / آیات:</text>
+<text x="738" y="322" text-anchor="start" font-size="20" fill="#3d3152">منتخب سورت / آیات:</text>
 <line x1="474" y1="332" x2="726" y2="332" stroke="#a59ab4" stroke-width="2"/>
-<text x="738" y="380" text-anchor="end" font-size="20" fill="#3d3152">تفسیر کا ماخذ:</text>
+<text x="738" y="380" text-anchor="start" font-size="20" fill="#3d3152">تفسیر کا ماخذ:</text>
 <line x1="474" y1="390" x2="726" y2="390" stroke="#a59ab4" stroke-width="2"/>
-<text x="738" y="438" text-anchor="end" font-size="20" fill="#3d3152">ایک عملی سبق:</text>
+<text x="738" y="438" text-anchor="start" font-size="20" fill="#3d3152">ایک عملی سبق:</text>
 <line x1="474" y1="448" x2="726" y2="448" stroke="#a59ab4" stroke-width="2"/>
 <text x="600" y="482" text-anchor="middle" font-size="15" fill="#655c71">سیاق، تفسیر اور ذاتی غوروفکر الگ رکھیں</text>
 <rect x="800" y="232" width="338" height="270" rx="18" fill="#fbf4e8" stroke="#c7a36c" stroke-width="2"/>
 <text x="969" y="274" text-anchor="middle" font-size="29" font-weight="700" fill="#5b4325">ماہانہ</text>
-<text x="1106" y="322" text-anchor="end" font-size="20" fill="#5b4325">تدبر کا موضوع:</text>
+<text x="1106" y="322" text-anchor="start" font-size="20" fill="#5b4325">تدبر کا موضوع:</text>
 <line x1="843" y1="332" x2="1094" y2="332" stroke="#c5aa80" stroke-width="2"/>
-<text x="1106" y="380" text-anchor="end" font-size="20" fill="#5b4325">سوال / رہنمائی:</text>
+<text x="1106" y="380" text-anchor="start" font-size="20" fill="#5b4325">سوال / رہنمائی:</text>
 <line x1="843" y1="390" x2="1094" y2="390" stroke="#c5aa80" stroke-width="2"/>
-<text x="1106" y="438" text-anchor="end" font-size="20" fill="#5b4325">اگلا قدم:</text>
+<text x="1106" y="438" text-anchor="start" font-size="20" fill="#5b4325">اگلا قدم:</text>
 <line x1="843" y1="448" x2="1094" y2="448" stroke="#c5aa80" stroke-width="2"/>
 <text x="969" y="482" text-anchor="middle" font-size="15" fill="#746044">اہم سوالات استاد سے دریافت کریں</text>
 </g>
@@ -54,9 +54,9 @@
 <rect x="62" y="710" width="1076" height="130" rx="18" fill="#263d34"/>
 <text x="600" y="752" text-anchor="middle" font-size="25" font-family="serif" font-weight="700" fill="#fff" direction="rtl">ہفتہ وار خود احتسابی</text>
 <g font-family="serif" font-size="18" fill="#fff" direction="rtl">
-<text x="1090" y="790" text-anchor="end">کیا میرا معمول حقیقت پسندانہ رہا؟</text>
-<text x="730" y="790" text-anchor="end">کون سی اصلاح یا مدد درکار ہے؟</text>
-<text x="370" y="790" text-anchor="end">میں نے کون سا عمل بہتر کیا؟</text>
+<text x="1090" y="790" text-anchor="start">کیا میرا معمول حقیقت پسندانہ رہا؟</text>
+<text x="730" y="790" text-anchor="start">کون سی اصلاح یا مدد درکار ہے؟</text>
+<text x="370" y="790" text-anchor="start">میں نے کون سا عمل بہتر کیا؟</text>
 </g>
 <text x="600" y="868" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#59665e">A05 · باب 13 — یہ تعلیمی سانچہ حالات کے مطابق تبدیل کیا جا سکتا ہے۔</text>
 </svg>
