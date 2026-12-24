@@ -12,33 +12,33 @@
   <text x="700" y="120" text-anchor="middle" class="sub muted" direction="rtl">اپنے وقت، ذمہ داریوں اور استعداد کے مطابق آسان معمول</text>
 
   <rect x="70" y="165" width="610" height="175" rx="22" class="panel"/>
-  <text x="625" y="215" text-anchor="end" class="head ink" direction="rtl">صبح کا مختصر مطالعہ</text>
-  <text x="625" y="263" text-anchor="end" class="body muted" direction="rtl">وقت: اپنی سہولت کے مطابق</text>
-  <text x="625" y="305" text-anchor="end" class="body muted" direction="rtl">منتخب حصہ: ____________</text>
+  <text x="625" y="215" text-anchor="start" class="head ink" direction="rtl">صبح کا مختصر مطالعہ</text>
+  <text x="625" y="263" text-anchor="start" class="body muted" direction="rtl">وقت: اپنی سہولت کے مطابق</text>
+  <text x="625" y="305" text-anchor="start" class="body muted" direction="rtl">منتخب حصہ: ____________</text>
 
   <rect x="720" y="165" width="610" height="175" rx="22" class="panel"/>
-  <text x="1275" y="215" text-anchor="end" class="head ink" direction="rtl">شام کا جائزہ</text>
-  <text x="1275" y="263" text-anchor="end" class="body muted" direction="rtl">آج کیا پڑھا یا سمجھا؟</text>
-  <text x="1275" y="305" text-anchor="end" class="body muted" direction="rtl">باقی سوال: ____________</text>
+  <text x="1275" y="215" text-anchor="start" class="head ink" direction="rtl">شام کا جائزہ</text>
+  <text x="1275" y="263" text-anchor="start" class="body muted" direction="rtl">آج کیا پڑھا یا سمجھا؟</text>
+  <text x="1275" y="305" text-anchor="start" class="body muted" direction="rtl">باقی سوال: ____________</text>
 
   <rect x="70" y="375" width="610" height="175" rx="22" class="panel"/>
-  <text x="625" y="425" text-anchor="end" class="head ink" direction="rtl">حفظ اور دہرائی</text>
-  <text x="625" y="473" text-anchor="end" class="body muted" direction="rtl">اپنی رفتار سے یاد کیا ہوا حصہ دہرائیں۔</text>
-  <text x="625" y="515" text-anchor="end" class="body muted" direction="rtl">مدد درکار ہو تو استاد سے پوچھیں۔</text>
+  <text x="625" y="425" text-anchor="start" class="head ink" direction="rtl">حفظ اور دہرائی</text>
+  <text x="625" y="473" text-anchor="start" class="body muted" direction="rtl">اپنی رفتار سے یاد کیا ہوا حصہ دہرائیں۔</text>
+  <text x="625" y="515" text-anchor="start" class="body muted" direction="rtl">مدد درکار ہو تو استاد سے پوچھیں۔</text>
 
   <rect x="720" y="375" width="610" height="175" rx="22" class="panel"/>
-  <text x="1275" y="425" text-anchor="end" class="head ink" direction="rtl">ماہانہ سورت کا مطالعہ</text>
-  <text x="1275" y="473" text-anchor="end" class="body muted" direction="rtl">سورت / منتخب حصہ: ____________</text>
-  <text x="1275" y="515" text-anchor="end" class="body muted" direction="rtl">ترجمہ اور معتبر تفسیر کے ساتھ</text>
+  <text x="1275" y="425" text-anchor="start" class="head ink" direction="rtl">ماہانہ سورت کا مطالعہ</text>
+  <text x="1275" y="473" text-anchor="start" class="body muted" direction="rtl">سورت / منتخب حصہ: ____________</text>
+  <text x="1275" y="515" text-anchor="start" class="body muted" direction="rtl">ترجمہ اور معتبر تفسیر کے ساتھ</text>
 
   <rect x="70" y="585" width="1260" height="260" rx="22" class="panel"/>
-  <text x="1275" y="635" text-anchor="end" class="head ink" direction="rtl">ہفتہ وار نرم جائزہ</text>
-  <text x="1275" y="685" text-anchor="end" class="body muted" direction="rtl">کون سا وقت حقیقت پسندانہ رہا؟ ______________________________</text>
-  <text x="1275" y="735" text-anchor="end" class="body muted" direction="rtl">کون سا سوال استاد یا معتبر تفسیر سے پوچھنا ہے؟ ________________</text>
-  <text x="1275" y="785" text-anchor="end" class="body muted" direction="rtl">اگلے ہفتے کس چیز میں تبدیلی مناسب ہوگی؟ ____________________</text>
+  <text x="1275" y="635" text-anchor="start" class="head ink" direction="rtl">ہفتہ وار نرم جائزہ</text>
+  <text x="1275" y="685" text-anchor="start" class="body muted" direction="rtl">کون سا وقت حقیقت پسندانہ رہا؟ ______________________________</text>
+  <text x="1275" y="735" text-anchor="start" class="body muted" direction="rtl">کون سا سوال استاد یا معتبر تفسیر سے پوچھنا ہے؟ ________________</text>
+  <text x="1275" y="785" text-anchor="start" class="body muted" direction="rtl">اگلے ہفتے کس چیز میں تبدیلی مناسب ہوگی؟ ____________________</text>
 
   <rect x="70" y="885" width="1260" height="135" rx="22" class="soft"/>
-  <text x="1275" y="930" text-anchor="end" class="head ink" direction="rtl">تین ہفتے کی اختیاری تعلیمی مشق</text>
-  <text x="1275" y="970" text-anchor="end" class="body muted" direction="rtl">روزانہ پانچ آیات پڑھنے کی تجویز؛ مقدار کم یا معمول تبدیل کیا جا سکتا ہے۔</text>
-  <text x="1275" y="1005" text-anchor="end" class="tiny muted" direction="rtl">یہ شرعی طور پر مقررہ تعداد نہیں۔ ذاتی نوٹس نجی ہیں؛ جمع کرانا ضروری نہیں۔</text>
+  <text x="1275" y="930" text-anchor="start" class="head ink" direction="rtl">تین ہفتے کی اختیاری تعلیمی مشق</text>
+  <text x="1275" y="970" text-anchor="start" class="body muted" direction="rtl">روزانہ پانچ آیات پڑھنے کی تجویز؛ مقدار کم یا معمول تبدیل کیا جا سکتا ہے۔</text>
+  <text x="1275" y="1005" text-anchor="start" class="tiny muted" direction="rtl">یہ شرعی طور پر مقررہ تعداد نہیں۔ ذاتی نوٹس نجی ہیں؛ جمع کرانا ضروری نہیں۔</text>
 </svg>
