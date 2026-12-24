@@ -8,51 +8,51 @@
 </defs>
 <rect width="1200" height="1550" rx="38" fill="url(#bg)"/>
 <rect x="36" y="36" width="1128" height="205" rx="30" fill="url(#head)"/>
-<text x="1095" y="112" font-size="46" font-weight="700" text-anchor="end" fill="#FFFFFF" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">بچوں کے تحفظ کے ممکنہ اشارے</text>
-<text x="1095" y="170" font-size="28" text-anchor="end" fill="#DCEAF0" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">والدین، سرپرستوں اور تربیت کاروں کے لیے</text>
-<text x="1095" y="209" font-size="20" text-anchor="end" fill="#DCEAF0" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">اشارے دیکھیں، بچے کو سنیں، خود تشخیص یا تفتیش نہ کریں۔</text>
-<g filter="url(#shadow)" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
+<text x="1095" y="112" font-size="46" font-weight="700" text-anchor="start" fill="#FFFFFF" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">بچوں کے تحفظ کے ممکنہ اشارے</text>
+<text x="1095" y="170" font-size="28" text-anchor="start" fill="#DCEAF0" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">والدین، سرپرستوں اور تربیت کاروں کے لیے</text>
+<text x="1095" y="209" font-size="20" text-anchor="start" fill="#DCEAF0" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">اشارے دیکھیں، بچے کو سنیں، خود تشخیص یا تفتیش نہ کریں۔</text>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
  <rect x="65" y="285" width="1070" height="190" rx="24" fill="#FFFFFF"/>
  <rect x="65" y="285" width="18" height="190" rx="9" fill="#6488A5"/>
- <text x="1070" y="332" font-size="30" font-weight="700" fill="#234963" text-anchor="end" direction="rtl" unicode-bidi="plaintext">جسمانی یا صحت سے متعلق تبدیلیاں</text>
- <g fill="#435968" font-size="22" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+ <text x="1070" y="332" font-size="30" font-weight="700" fill="#234963" text-anchor="start" direction="rtl" unicode-bidi="plaintext">جسمانی یا صحت سے متعلق تبدیلیاں</text>
+ <g fill="#435968" font-size="22" text-anchor="start" direction="rtl" unicode-bidi="plaintext">
   <text x="1060" y="378">• بار بار ایسی چوٹ جس کی وضاحت واضح نہ ہو۔</text>
   <text x="1060" y="414">• کسی شخص یا جگہ سے غیر معمولی خوف۔</text>
   <text x="1060" y="450">• درد یا صحت کی شکایت جس کے لیے مناسب طبی مدد ضروری ہو۔</text>
  </g>
  <rect x="65" y="495" width="1070" height="190" rx="24" fill="#FFFFFF"/>
  <rect x="65" y="495" width="18" height="190" rx="9" fill="#8A729C"/>
- <text x="1070" y="542" font-size="30" font-weight="700" fill="#5A426D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">جذباتی یا رویّاتی تبدیلیاں</text>
- <g fill="#4C5961" font-size="22" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+ <text x="1070" y="542" font-size="30" font-weight="700" fill="#5A426D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">جذباتی یا رویّاتی تبدیلیاں</text>
+ <g fill="#4C5961" font-size="22" text-anchor="start" direction="rtl" unicode-bidi="plaintext">
   <text x="1060" y="588">• اچانک اور مسلسل خوف، اداسی یا الگ تھلگ رہنا۔</text>
   <text x="1060" y="624">• نیند، بھوک، تعلیم یا روزمرہ معمول میں نمایاں تبدیلی۔</text>
   <text x="1060" y="660">• کسی فرد یا سرگرمی سے غیر معمولی بے چینی۔</text>
  </g>
  <rect x="65" y="705" width="1070" height="190" rx="24" fill="#FFFFFF"/>
  <rect x="65" y="705" width="18" height="190" rx="9" fill="#A88B55"/>
- <text x="1070" y="752" font-size="30" font-weight="700" fill="#765A2B" text-anchor="end" direction="rtl" unicode-bidi="plaintext">تحفے، راز اور تعلقات</text>
- <g fill="#4C5961" font-size="22" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+ <text x="1070" y="752" font-size="30" font-weight="700" fill="#765A2B" text-anchor="start" direction="rtl" unicode-bidi="plaintext">تحفے، راز اور تعلقات</text>
+ <g fill="#4C5961" font-size="22" text-anchor="start" direction="rtl" unicode-bidi="plaintext">
   <text x="1060" y="798">• بلا وضاحت تحفے یا رقم، اور اسے چھپانے کا دباؤ۔</text>
   <text x="1060" y="834">• کسی بالغ کا غیر معمولی خصوصی رابطہ یا تنہائی پر اصرار۔</text>
   <text x="1060" y="870">• دوستوں یا محفوظ بڑوں سے دور کرنے کی کوشش۔</text>
  </g>
  <rect x="65" y="915" width="1070" height="190" rx="24" fill="#FFFFFF"/>
  <rect x="65" y="915" width="18" height="190" rx="9" fill="#5C8C7B"/>
- <text x="1070" y="962" font-size="30" font-weight="700" fill="#2F6755" text-anchor="end" direction="rtl" unicode-bidi="plaintext">آن لائن خطرے کے اشارے</text>
- <g fill="#4C5961" font-size="22" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+ <text x="1070" y="962" font-size="30" font-weight="700" fill="#2F6755" text-anchor="start" direction="rtl" unicode-bidi="plaintext">آن لائن خطرے کے اشارے</text>
+ <g fill="#4C5961" font-size="22" text-anchor="start" direction="rtl" unicode-bidi="plaintext">
   <text x="1060" y="1008">• نجی رابطہ، خفیہ گفتگو یا پلیٹ فارم بدلنے کا دباؤ۔</text>
   <text x="1060" y="1044">• نجی معلومات، تصویر، مقام یا ملاقات کا مطالبہ۔</text>
   <text x="1060" y="1080">• دھمکی، بلیک میل یا “کسی کو نہ بتاؤ” کا اصرار۔</text>
  </g>
 </g>
 <rect x="65" y="1135" width="1070" height="178" rx="24" fill="#FFF4DC" stroke="#B58C43" stroke-width="3"/>
-<text x="1080" y="1184" font-size="30" font-weight="700" fill="#704F1F" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">ضروری احتیاط</text>
-<g fill="#694F2E" font-size="23" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<text x="1080" y="1184" font-size="30" font-weight="700" fill="#704F1F" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">ضروری احتیاط</text>
+<g fill="#694F2E" font-size="23" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">
  <text x="1080" y="1230">کوئی ایک اشارہ بدسلوکی کا ثبوت نہیں؛ دوسری وجوہات بھی ہوسکتی ہیں۔</text>
  <text x="1080" y="1270">اشارہ نہ ہونا بھی یہ ثابت نہیں کرتا کہ بچہ محفوظ ہے۔</text>
 </g>
 <rect x="65" y="1340" width="1070" height="150" rx="24" fill="#E5F0EA" stroke="#5F8A72" stroke-width="3"/>
-<text x="1080" y="1390" font-size="29" font-weight="700" fill="#2E6046" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">اگلا محفوظ قدم</text>
-<text x="1080" y="1435" font-size="23" fill="#3E5B49" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">بچے کو پرسکون انداز میں سنیں، الزام نہ دیں، خود تفتیش نہ کریں۔</text>
-<text x="1080" y="1470" font-size="23" fill="#3E5B49" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">فوری خطرہ: 112  •  Child Helpline: 1098  •  متعلقہ مجاز ادارے سے رابطہ</text>
+<text x="1080" y="1390" font-size="29" font-weight="700" fill="#2E6046" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">اگلا محفوظ قدم</text>
+<text x="1080" y="1435" font-size="23" fill="#3E5B49" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">بچے کو پرسکون انداز میں سنیں، الزام نہ دیں، خود تفتیش نہ کریں۔</text>
+<text x="1080" y="1470" font-size="23" fill="#3E5B49" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">فوری خطرہ: 112  •  Child Helpline: 1098  •  متعلقہ مجاز ادارے سے رابطہ</text>
 </svg>
