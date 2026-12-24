@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900" role="img" aria-labelledby="title desc">
+<title id="title">حنفی علمی نیٹ ورک: کوفہ سے وسطی اور جنوبی ایشیا تک</title>
+<desc id="desc">چار تاریخی خطوں اور ان کے درمیان علمی روابط کا تعارفی خاکہ۔ تیر براہ راست استاد شاگرد نسب نامہ نہیں بلکہ مختلف قسم کے علمی، کتابی اور ادارہ جاتی اثر دکھاتے ہیں۔</desc>
+<rect width="1500" height="900" rx="28" fill="#f7f5ef"/>
+<text x="750" y="64" font-size="38" text-anchor="middle" font-family="Noto Nastaliq Urdu, serif" fill="#17233b" direction="rtl">حنفی فقہ کے علمی مراکز اور تاریخی روابط</text>
+<text x="750" y="105" font-size="19" text-anchor="middle" font-family="Arial, sans-serif" fill="#64748b">A network map of texts, scholars and institutions — not a single linear chain</text>
+<g font-family="Noto Nastaliq Urdu, serif" direction="rtl" text-anchor="middle">
+<rect x="65" y="175" width="300" height="255" rx="24" fill="#e8efff" stroke="#9bb8ef" stroke-width="3"/>
+<text x="215" y="220" font-size="29" fill="#1e3a8a">ابتدائی عراق</text>
+<text x="215" y="270" font-size="24" fill="#1e293b">کوفہ · بغداد</text>
+<text x="215" y="320" font-size="21" fill="#334155">ابو حنیفہؒ</text>
+<text x="215" y="355" font-size="19" fill="#334155">ابو یوسفؒ · امام محمدؒ</text>
+<text x="215" y="390" font-size="18" fill="#475569">زفرؒ · قدوریؒ</text>
+<rect x="425" y="175" width="440" height="255" rx="24" fill="#e9f7f1" stroke="#9dd7c1" stroke-width="3"/>
+<text x="645" y="220" font-size="29" fill="#065f46">وسطی ایشیا / ماوراء النہر</text>
+<text x="645" y="270" font-size="23" fill="#1e293b">بلخ · مرو · بخارا · سمرقند</text>
+<text x="645" y="320" font-size="20" fill="#334155">سرخسیؒ · کاسانیؒ</text>
+<text x="645" y="355" font-size="20" fill="#334155">مرغینانیؒ · نسفیؒ</text>
+<text x="645" y="390" font-size="18" fill="#475569">علاقائی فقہی آراء اور شرحی ادب</text>
+<rect x="925" y="175" width="490" height="255" rx="24" fill="#fff1df" stroke="#eac38b" stroke-width="3"/>
+<text x="1170" y="220" font-size="29" fill="#92400e">جنوبی ایشیا</text>
+<text x="1170" y="270" font-size="23" fill="#1e293b">غزنی · لاہور · دہلی · برصغیر کے مدارس</text>
+<text x="1170" y="320" font-size="20" fill="#334155">سلطنتِ دہلی · مغلیہ دور</text>
+<text x="1170" y="355" font-size="20" fill="#334155">التاتارخانیہ · العالمگیریہ</text>
+<text x="1170" y="390" font-size="18" fill="#475569">مقامی فقہاء، قاضی اور تدریسی ادارے</text>
+<rect x="425" y="555" width="440" height="190" rx="24" fill="#f1ebff" stroke="#c5b4ef" stroke-width="3"/>
+<text x="645" y="600" font-size="27" fill="#5b21b6">بعد کی عثمانی و شامی روایت</text>
+<text x="645" y="650" font-size="22" fill="#1e293b">ابن عابدینؒ · دمشق</text>
+<text x="645" y="690" font-size="19" fill="#475569">رد المحتار · افتاء اور حاشیہ</text>
+</g>
+<g fill="none" stroke="#64748b" stroke-width="5" stroke-linecap="round">
+<path d="M365 300 C390 300 395 300 425 300"/>
+<path d="M865 300 C890 300 900 300 925 300"/>
+<path d="M645 430 C645 485 645 500 645 555"/>
+<path d="M365 385 C395 510 420 590 425 630" stroke-dasharray="12 12"/>
+</g>
+<g font-family="Arial, sans-serif" font-size="16" fill="#475569">
+<text x="395" y="277" text-anchor="middle">texts / students</text>
+<text x="895" y="277" text-anchor="middle">scholarly &amp; institutional</text>
+<text x="665" y="505" text-anchor="start">later legal literature</text>
+</g>
+<rect x="65" y="790" width="1350" height="65" rx="16" fill="#e8edf4" stroke="#cbd5e1"/>
+<text x="740" y="832" text-anchor="middle" font-size="20" font-family="Noto Nastaliq Urdu, serif" fill="#334155" direction="rtl">نوٹ: ہر تیر کی نوعیت الگ ہے؛ کسی غیر ثابت براہِ راست استاد شاگرد تعلق کا دعویٰ نہیں کیا گیا۔</text>
+</svg>

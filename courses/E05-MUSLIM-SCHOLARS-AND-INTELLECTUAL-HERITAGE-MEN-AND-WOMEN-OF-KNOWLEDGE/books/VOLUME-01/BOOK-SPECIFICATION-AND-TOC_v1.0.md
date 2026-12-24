@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Three working chapter packages generated (Chapters 01–03); review and publication gates remain open.** Nothing on this page or in the manuscripts has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Four working chapter packages generated (Chapters 01–04); review and publication gates remain open.** Nothing on this page or in the manuscripts has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
@@ -52,8 +52,9 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 - Chapter 01 — The Concept of Islamic Scholarship: working package generated (12 lessons and supporting files).
 - Chapter 02 — The Transmission of Knowledge in Early Islam: working package generated (12 lessons and supporting files).
 - Chapter 03 — The Four Sunni Imams: working package generated (12 lessons, expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
-- Chapters 04–10: outlines only; manuscripts not generated.
-- Neither working package is approved or publication-ready. See [E05 progress](../../PROGRESS-AND-MANUSCRIPT-STATUS.md).
+- Chapter 04 — Foundational Hanafi Scholars: working package generated (12 lessons, expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
+- Chapters 05–10: outlines only; manuscripts not generated.
+- No generated package is approved or publication-ready. See [E05 progress](../../PROGRESS-AND-MANUSCRIPT-STATUS.md).
 
 ## Source and Reference Requirements
 
