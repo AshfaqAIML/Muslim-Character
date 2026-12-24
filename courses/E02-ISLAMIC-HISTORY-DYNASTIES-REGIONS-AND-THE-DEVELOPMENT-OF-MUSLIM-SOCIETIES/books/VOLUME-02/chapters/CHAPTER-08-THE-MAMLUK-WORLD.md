@@ -371,3 +371,13 @@
 
 ---
 **مسودے کی حیثیت:** ابتدائی تدریسی مسودہ؛ تمام تاریخی دعووں کی ماخذی جانچ، عربی و اردو اصطلاحات کی پروف ریڈنگ، ماہرین کی علمی نظرثانی، تعلیمی و رسائی جانچ اور اشاعتی منظوری باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Ayn Jalut Map](../visuals/CHAPTER-08-AYN-JALUT-MAP.svg)
+
+*بصری معاونت: Ayn Jalut Map۔*
+
+![Diagram: Mamluk System Diagram](../visuals/CHAPTER-08-MAMLUK-SYSTEM-DIAGRAM.svg)
+
+*بصری معاونت: Mamluk System Diagram۔*

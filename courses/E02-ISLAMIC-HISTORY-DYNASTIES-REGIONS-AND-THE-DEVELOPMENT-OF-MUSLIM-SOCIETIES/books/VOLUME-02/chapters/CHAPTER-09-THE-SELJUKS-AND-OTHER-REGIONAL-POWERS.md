@@ -332,3 +332,13 @@
 ## اختتامی سوال
 
 جب کسی سلطنت کا سیاسی مرکز کمزور ہو جائے تو اس کے ادارے، زبان، علمی روایت اور معاشرتی اثرات کس طرح دوسری حکومتوں میں جاری رہ سکتے ہیں؟ اپنے جواب میں سلجوقیوں، خوارزم شاہیوں اور غوریوں میں سے کم از کم دو مثالیں دیں اور اپنے دعووں کے لیے ماخذی ثبوت کی نوعیت واضح کریں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Eastern Powers Timeline](../visuals/CHAPTER-09-EASTERN-POWERS-TIMELINE.svg)
+
+*بصری معاونت: Eastern Powers Timeline۔*
+
+![Diagram: Nizamiyya Network Diagram](../visuals/CHAPTER-09-NIZAMIYYA-NETWORK-DIAGRAM.svg)
+
+*بصری معاونت: Nizamiyya Network Diagram۔*

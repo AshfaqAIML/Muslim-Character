@@ -402,3 +402,13 @@
 ## اختتامی سوال
 
 کیا کسی بڑی سلطنت کی پائیداری صرف فوجی قوت سے ممکن ہے، یا مالیات، قانون، مقامی ادارے، مذہبی قیادت اور رعایا کے ساتھ تعلقات بھی اس کے لیے اتنے ہی اہم ہیں؟ عثمانی تاریخ سے کم از کم تین ادارہ جاتی مثالیں دے کر جواب دیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Ottoman Institutional System](../visuals/CHAPTER-10-OTTOMAN-INSTITUTIONAL-SYSTEM.svg)
+
+*بصری معاونت: Ottoman Institutional System۔*
+
+![Diagram: Ottoman Rise Map](../visuals/CHAPTER-10-OTTOMAN-RISE-MAP.svg)
+
+*بصری معاونت: Ottoman Rise Map۔*

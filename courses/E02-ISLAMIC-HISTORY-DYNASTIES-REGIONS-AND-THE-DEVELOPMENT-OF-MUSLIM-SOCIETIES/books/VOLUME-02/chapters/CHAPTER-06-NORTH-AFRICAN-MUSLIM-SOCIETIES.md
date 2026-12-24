@@ -475,3 +475,13 @@
 ان سوالات کے جواب کے لیے عربی تواریخ، جغرافیہ، فقہی متون، مسافرنامے، سونے اور نمک کی تجارت کے آثار، سکے، کتبے، آثارِ قدیمہ، مخطوطات اور جدید افریقی تاریخ کی تحقیق کو ساتھ پڑھنا ہوگا۔ قدیم مصنفین کے بیان کو براہِ راست چشم دید شہادت نہ سمجھیں جب تک ان کی زمانی حیثیت اور مخبری کا راستہ واضح نہ ہو۔ ابن بطوطہ جیسے مسافر کا بیان بھی ایک فرد کا مشاہدہ ہے؛ اسے پورے معاشرے کی نمائندگی نہیں سمجھنا چاہیے۔ تمام تفصیلی حوالہ جات الگ ماخذ رجسٹر میں درج ہیں اور منتخب ایڈیشنز و اصل متون کی انسانی جانچ تک UNVERIFIED رہیں گے۔
 
 **باب کا اختتام — Chapter 06 complete as a working manuscript; not scholarly-approved or publication-ready.**
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Institutions Gallery](../visuals/CHAPTER-06-INSTITUTIONS-GALLERY.svg)
+
+*بصری معاونت: Institutions Gallery۔*
+
+![Diagram: Trans Saharan Network Map](../visuals/CHAPTER-06-TRANS-SAHARAN-NETWORK-MAP.svg)
+
+*بصری معاونت: Trans Saharan Network Map۔*

@@ -459,3 +459,13 @@
 ان سوالات کے جواب کے لیے اسماعیلی متون، سنی و شیعی تواریخ، لاطینی اور عربی صلیبی ماخذ، جنیزہ دستاویزات، وقف نامے، سکے، کتبے، شہری آثار اور جدید علمی مطالعات کا تقابل ضروری ہے۔ ہر ماخذ کا زمانہ، مصنف، سامعین، مذہبی و سیاسی پس منظر اور متن کی ترسیل الگ درج کی جائے۔ کسی تاریخی روایت کو حدیث نہ سمجھا جائے؛ کسی جدید خلاصے کو اصل ماخذ کا متبادل نہ بنایا جائے؛ اور کسی ایک شہر یا دربار کی مثال سے پوری آبادی کے حالات اخذ نہ کیے جائیں۔
 
 **باب کا اختتام — Chapter 07 complete as a working manuscript; not scholarly-approved or publication-ready.**
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Crusades Context And Diplomacy Map](../visuals/CHAPTER-07-CRUSADES-CONTEXT-AND-DIPLOMACY-MAP.svg)
+
+*بصری معاونت: Crusades Context And Diplomacy Map۔*
+
+![Diagram: Egypt Fatimid Ayyubid Timeline](../visuals/CHAPTER-07-EGYPT-FATIMID-AYYUBID-TIMELINE.svg)
+
+*بصری معاونت: Egypt Fatimid Ayyubid Timeline۔*
