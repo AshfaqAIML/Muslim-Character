@@ -3,23 +3,23 @@
 
 **Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
-**Current frontier:** Chapter 06 — Social Entrepreneurship  
-**Next chapter in syllabus order:** Chapter 07 — Ethical Technology and Innovation
+**Current frontier:** Chapter 07 — Ethical Technology and Innovation  
+**Next chapter in syllabus order:** Chapter 08 — Poverty Reduction and Social Welfare
 
 ## Production status
 
 | Deliverable | Current count | Status |
 |---|---:|---|
 | Official chapter outlines | 16/16 | Preserved; syllabus order unchanged |
-| Initial learner manuscript packages | 6/16 | Chapters 01–06 committed |
-| Separate instructor answer keys | 6/16 | Chapters 01–06 committed |
-| Preliminary source registers | 6/16 | All entries UNVERIFIED |
-| Standalone SVG source assets | 12 | Two per drafted chapter |
+| Initial learner manuscript packages | 7/16 | Chapters 01–07 committed |
+| Separate instructor answer keys | 7/16 | Chapters 01–07 committed |
+| Preliminary source registers | 7/16 | All entries UNVERIFIED |
+| Standalone SVG source assets | 14 | Two per drafted chapter |
 | Approved manuscripts | 0/16 | No approval claimed |
 | DOCX/PDF learner editions | 0 | Not produced |
 | DOCX/PDF instructor editions | 0 | Not produced |
-| Browser/print/assistive visual QA | 0/6 chapters | Pending |
-| Learning-platform integration | 0/6 chapters | Not claimed |
+| Browser/print/assistive visual QA | 0/7 chapters | Pending |
+| Learning-platform integration | 0/7 chapters | Not claimed |
 
 ## Chapter frontier
 
@@ -95,7 +95,19 @@
 - **Read-back:** All 15 package, index, outline, architecture and tracker files were fetched from main. The two SVGs have title/description elements and balanced opening/closing tag counts; both relative Markdown image references resolve to committed files. This is structural checking, not XML parser, browser render, print or assistive-technology approval.
 - **Review:** All source-register entries remain UNVERIFIED. No waqf, zakat, financial contract, organisational form or Shariah ruling is approved. Scholarly, legal/financial, educational, safeguarding, Urdu, visual/accessibility, DOCX/PDF and LMS/CMS gates remain open.
 
-### Chapters 07–16
+### Chapter 07 — Ethical Technology and Innovation
+
+- **Status:** Initial Urdu-first editorial working package; no scholarly, technical, privacy/legal, educational or publication approval.
+- **Commit:** pending final commit SHA.
+- **Learner manuscript:** [Chapter 07](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-07-ETHICAL-TECHNOLOGY-AND-INNOVATION.md)
+- **Package README:** [Chapter 07 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-07-README.md)
+- **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- **Visuals:** [Tech-for-good map](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-07-TECH-FOR-GOOD-MAP.svg) · [Ethics-screen checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-07-ETHICS-SCREEN-CHECKLIST.svg)
+- **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-07-PENDING-WORK.md)
+- **Review:** All source-register entries UNVERIFIED. No fatwa, legal compliance, cybersecurity certification, medical validation or accessibility conformance is claimed. Scholarly, technical, privacy/legal, educational, safeguarding, Urdu, visual/accessibility, DOCX/PDF and LMS/CMS gates remain open.
+
+### Chapters 08–16
 
 Outline-only. Generate one complete chapter package at a time, in syllabus order, after reading its controlling outline and the current course architecture.
 

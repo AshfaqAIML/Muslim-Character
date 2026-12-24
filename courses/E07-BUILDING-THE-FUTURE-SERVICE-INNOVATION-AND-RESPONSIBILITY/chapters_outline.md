@@ -56,7 +56,7 @@
 | Prerequisites | School A foundations, B01, D01, D02 and E06 |
 | Primary discipline | Leadership, social development and applied ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Initial Urdu-first draft packages for Chapters 01–06; Chapters 07–16 outline-only; 0 approved manuscripts |
+| Current production state | Initial Urdu-first draft packages for Chapters 01–07; Chapters 08–16 outline-only; 0 approved manuscripts |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -1661,3 +1661,8 @@ Current production state of this course: initial Urdu-first editorial draft pack
 ### E07 Chapter 06 — Social Entrepreneurship (25 December 2026)
 
 Chapter 06 now has an initial Urdu-first editorial working package in the canonical repository. It follows the controlling three-topic outline: (1) the social-enterprise model, including waqf and cooperative institutions as distinct comparative reference points, mission protection and specialist Shariah review; (2) earned revenue, built-in impact measurement and a fair balance between funders and people served; and (3) a written Theory of Change, one-page venture canvas and mentor/specialist review. The learner manuscript links directly to two standalone SVGs. Separate instructor key, preliminary source register, chapter README and pending-work checklist are included. Chapter 05 remains the needs-assessment chapter; Chapter 06 begins with the design of a response to an evidenced need. All research leads remain UNVERIFIED; no legal, financial or religious ruling is issued. Scholarly, educational, legal/financial, safeguarding, Urdu, SVG RTL/browser/print/accessibility, DOCX/PDF and LMS/CMS gates remain open. E07 now has 6/16 initial packages, 12 SVG source assets and 0 approved manuscripts; Chapter 07 — Ethical Technology and Innovation — is next. D-03 and D-04 remain open.
+
+
+### E07 Chapter 07 — Ethical Technology and Innovation (25 December 2026)
+
+Chapter 07 now has an initial Urdu-first editorial working package. It follows the controlling outline's three topics: identifying social problems where technology can help and building multidisciplinary Muslim technologist networks; open-source contribution as a possible route to shared benefit (with D05 cross-reference and no automatic religious ruling); and an ethics screen covering maqasid-informed questions, privacy, dignity and dual-use risk. The final topic applies that screen to responsible technology selection, accessibility/inclusion and minimal data use, with a practical E07 project checklist. The manuscript embeds two standalone SVGs. The package also includes a separate instructor key, preliminary source register, README and pending-work checklist. Modern research locators include UNESCO AI ethics guidance, NIST AI risk frameworks, W3C WCAG 2.2, OSI licensing guidance, OWASP LLM security and UNICEF AI-and-children guidance; all are marked UNVERIFIED pending human source collation and review. No legal, cybersecurity, accessibility or Shariah approval is claimed. Scholarly, technical, privacy/legal, educational, safeguarding, Urdu, visual RTL/browser/print/accessibility, DOCX/PDF and LMS/CMS gates remain open. E07 now has 7/16 initial packages, 14 SVG source assets and 0 approved manuscripts; Chapter 08 — Poverty Reduction and Social Welfare — is next. D-03/D-04 remain open.

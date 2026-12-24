@@ -90,3 +90,8 @@ The chapter-to-volume allocation above is a **new editorial proposal** (decision
 ## Production note — Chapter 06 (25 December 2026)
 
 Chapter 06 has an initial Urdu-first working package: learner manuscript, separate instructor answer key, preliminary source register, two original SVGs embedded in the Markdown, package README and pending-work checklist. The manuscript addresses the official outline's model, revenue-plus-impact and venture-plan strands. All source leads remain UNVERIFIED, and all scholarly, legal/financial, educational, safeguarding, language, visual, accessibility, DOCX/PDF, LMS/CMS and publication gates remain open. D-03 and D-04 remain owner decisions.
+
+
+## Production note — Chapter 07 (25 December 2026)
+
+Chapter 07 has an initial Urdu-first working package: learner manuscript, separate instructor answer key, preliminary source register, two original SVGs embedded in Markdown, package README and pending-work checklist. It follows the outline's technology-for-good, ethics-screen and responsible-building strands. All references remain UNVERIFIED; no religious, legal, cybersecurity or accessibility approval is claimed. Review and production gates remain open. D-03 and D-04 remain owner decisions.

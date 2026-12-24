@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E07
 
-This is the E07 course architecture workspace. Initial Urdu-first editorial draft packages now exist for Chapters 01–06; Chapters 07–16 remain outline-only. These drafts are not scholarly, educational or publication-approved teaching material.
+This is the E07 course architecture workspace. Initial Urdu-first editorial draft packages now exist for Chapters 01–07; Chapters 08–16 remain outline-only. These drafts are not scholarly, educational or publication-approved teaching material.
 
 ## Documents
 
@@ -10,14 +10,14 @@ This is the E07 course architecture workspace. Initial Urdu-first editorial draf
 - [E07 progress tracker](../../progress-status/09-progress-tracking/E07-PROGRESS.md) — chapter frontier, package counts and open review gates
 - Volume specifications and chapter outlines:
 
-- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (16 official chapters; initial working drafts for Chapters 01–06)
+- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (16 official chapters; initial working drafts for Chapters 01–07)
 
 ## Quick facts
 
 - Core textbook: *Building the Muslim Future: Service, Innovation, Knowledge and Human Development*
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 16–30 · Prerequisites: School A foundations, B01, D01, D02 and E06
-- Status: **Chapters 01–06 drafted for review; 10 outlines remain; no approved manuscripts**
+- Status: **Chapters 01–07 drafted for review; 9 outlines remain; no approved manuscripts**
 
 ## How to write a chapter here
 
@@ -31,3 +31,8 @@ This is the E07 course architecture workspace. Initial Urdu-first editorial draf
 ## Latest chapter package
 
 - [Chapter 06 — Social Entrepreneurship](books/VOLUME-01/chapters/CHAPTER-06-README.md) — learner manuscript, separate instructor key, preliminary source register, two embedded SVG assets and pending-work checklist. All review gates remain open.
+
+
+## Latest chapter package
+
+- [Chapter 07 — Ethical Technology and Innovation](books/VOLUME-01/chapters/CHAPTER-07-README.md) — Urdu-first manuscript, instructor key, preliminary source register, two embedded SVG assets and review checklist. All review gates remain open.

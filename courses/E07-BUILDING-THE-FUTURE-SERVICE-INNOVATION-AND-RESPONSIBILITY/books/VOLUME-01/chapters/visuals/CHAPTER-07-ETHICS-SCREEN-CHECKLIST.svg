@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img" aria-labelledby="title desc">
+  <title id="title">اخلاقی ٹیکنالوجی اسکرین</title>
+  <desc id="desc">آٹھ جانچ خانوں پر مشتمل تعلیمی فہرست: مقصد و ضرورت، مقاصدِ شریعت، رازداری، عزت و رضامندی، دوہرا استعمال، رسائی و شمولیت، انسانی نگرانی، اور فیصلہ و جواب دہی۔</desc>
+  <defs>
+    <style>
+      .head{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:30px;font-weight:700;fill:#0f172a}
+      .sub{font-family:"Noto Sans",sans-serif;font-size:16px;fill:#475569}
+      .label{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:21px;font-weight:700;fill:#0f172a}
+      .small{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:16px;fill:#334155}
+      .card{fill:#f8fafc;stroke:#64748b;stroke-width:1.8;rx:16}
+      .num{fill:#0f766e}
+      .ntext{font-family:"Noto Sans",sans-serif;font-size:18px;font-weight:700;fill:#ffffff}
+      .note{fill:#ecfeff;stroke:#0f766e;stroke-width:2;rx:18}
+    </style>
+  </defs>
+  <rect width="1200" height="880" fill="#ffffff"/>
+  <text x="600" y="55" text-anchor="middle" class="head" direction="rtl">نئی ٹیکنالوجی کی اخلاقی اسکرین</text>
+  <text x="600" y="86" text-anchor="middle" class="sub">A practical review before building, adopting or deploying</text>
+
+  <g>
+    <rect x="45" y="125" width="350" height="138" class="card"/>
+    <circle cx="78" cy="160" r="19" class="num"/><text x="78" y="166" text-anchor="middle" class="ntext">1</text>
+    <text x="360" y="165" text-anchor="end" class="label" direction="rtl">مقصد اور ضرورت</text>
+    <text x="70" y="207" class="small" direction="rtl">کیا مسئلہ اور فائدہ ثابت ہے؟</text>
+    <text x="70" y="237" class="sub">Purpose and evidence</text>
+
+    <rect x="425" y="125" width="350" height="138" class="card"/>
+    <circle cx="458" cy="160" r="19" class="num"/><text x="458" y="166" text-anchor="middle" class="ntext">2</text>
+    <text x="740" y="165" text-anchor="end" class="label" direction="rtl">مقاصدِ شریعت کے سوالات</text>
+    <text x="450" y="207" class="small" direction="rtl">فائدہ، نقصان اور تناسب</text>
+    <text x="450" y="237" class="sub">Maqasid-informed reflection</text>
+
+    <rect x="805" y="125" width="350" height="138" class="card"/>
+    <circle cx="838" cy="160" r="19" class="num"/><text x="838" y="166" text-anchor="middle" class="ntext">3</text>
+    <text x="1120" y="165" text-anchor="end" class="label" direction="rtl">رازداری اور معلومات</text>
+    <text x="830" y="207" class="small" direction="rtl">ضرورت، اطلاع، حفاظت اور مدت</text>
+    <text x="830" y="237" class="sub">Privacy and data minimisation</text>
+  </g>
+
+  <g>
+    <rect x="45" y="295" width="350" height="138" class="card"/>
+    <circle cx="78" cy="330" r="19" class="num"/><text x="78" y="336" text-anchor="middle" class="ntext">4</text>
+    <text x="360" y="335" text-anchor="end" class="label" direction="rtl">عزت اور رضامندی</text>
+    <text x="70" y="377" class="small" direction="rtl">اختیار، شفافیت اور شکایت</text>
+    <text x="70" y="407" class="sub">Dignity and consent</text>
+
+    <rect x="425" y="295" width="350" height="138" class="card"/>
+    <circle cx="458" cy="330" r="19" class="num"/><text x="458" y="336" text-anchor="middle" class="ntext">5</text>
+    <text x="740" y="335" text-anchor="end" class="label" direction="rtl">دوہرا استعمال</text>
+    <text x="450" y="377" class="small" direction="rtl">غلط استعمال اور نقصان کی شدت</text>
+    <text x="450" y="407" class="sub">Dual-use risk</text>
+
+    <rect x="805" y="295" width="350" height="138" class="card"/>
+    <circle cx="838" cy="330" r="19" class="num"/><text x="838" y="336" text-anchor="middle" class="ntext">6</text>
+    <text x="1120" y="335" text-anchor="end" class="label" direction="rtl">رسائی اور شمولیت</text>
+    <text x="830" y="377" class="small" direction="rtl">معذوری، زبان اور آلات</text>
+    <text x="830" y="407" class="sub">Accessibility and inclusion</text>
+  </g>
+
+  <g>
+    <rect x="235" y="465" width="350" height="138" class="card"/>
+    <circle cx="268" cy="500" r="19" class="num"/><text x="268" y="506" text-anchor="middle" class="ntext">7</text>
+    <text x="550" y="505" text-anchor="end" class="label" direction="rtl">انسانی نگرانی</text>
+    <text x="260" y="547" class="small" direction="rtl">اصلاح، روکنے اور جواب دہی کا اختیار</text>
+    <text x="260" y="577" class="sub">Human oversight</text>
+
+    <rect x="615" y="465" width="350" height="138" class="card"/>
+    <circle cx="648" cy="500" r="19" class="num"/><text x="648" y="506" text-anchor="middle" class="ntext">8</text>
+    <text x="930" y="505" text-anchor="end" class="label" direction="rtl">فیصلہ اور نظرثانی</text>
+    <text x="640" y="547" class="small" direction="rtl">آگے بڑھیں، محدود کریں یا روکیں</text>
+    <text x="640" y="577" class="sub">Decision and review</text>
+  </g>
+
+  <rect x="210" y="645" width="780" height="145" class="note"/>
+  <text x="600" y="692" text-anchor="middle" class="label" direction="rtl">غیر حل شدہ خطرہ ہو تو تعیناتی روکیں</text>
+  <text x="600" y="733" text-anchor="middle" class="small" direction="rtl">اہلِ علم، متاثرہ افراد اور متعلقہ ماہرین کی رائے حاصل کریں</text>
+  <text x="600" y="767" text-anchor="middle" class="sub">A screening aid — not a fatwa, legal approval or security certification</text>
+
+  <text x="600" y="845" text-anchor="middle" class="sub">مقاصدِ شریعت کا ذکر ابتدائی تعلیمی سوالات کے طور پر ہے، خودکار شرعی فیصلہ نہیں</text>
+</svg>
