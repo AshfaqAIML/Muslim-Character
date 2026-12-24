@@ -657,6 +657,19 @@ All 32 preliminary source-register leads remain UNVERIFIED. Historical astronomy
 - Target learner: 13–25.
 - Current chapter status: Initial three-part, twelve-lesson Urdu-first working package committed; source collation and review remain OPEN.
 
+**Working package**
+
+- [Standalone chapter package](books/VOLUME-01/chapters/CHAPTER-07-MEDICINE-AND-HOSPITALS/README.md)
+- [Book plan and detailed contents](books/VOLUME-01/chapters/CHAPTER-07-MEDICINE-AND-HOSPITALS/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition](books/VOLUME-01/chapters/CHAPTER-07-MEDICINE-AND-HOSPITALS/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Instructor guide and answer key](books/VOLUME-01/chapters/CHAPTER-07-MEDICINE-AND-HOSPITALS/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/CHAPTER-07-MEDICINE-AND-HOSPITALS/SOURCE-REGISTER.md) — 32 entries, all UNVERIFIED
+- [Pending-work checklist](books/VOLUME-01/chapters/CHAPTER-07-MEDICINE-AND-HOSPITALS/PENDING-WORK.md)
+- [Bimaristan model SVG](books/VOLUME-01/chapters/CHAPTER-07-MEDICINE-AND-HOSPITALS/VISUAL-BIMARISTAN-MODEL.svg)
+- [Canon five-book structure SVG](books/VOLUME-01/chapters/CHAPTER-07-MEDICINE-AND-HOSPITALS/VISUAL-CANON-FIVE-BOOKS.svg)
+
+**Status:** All 32 source leads remain UNVERIFIED. History-of-medicine, hospital, manuscript, pharmacology, technical, specialist, educational, Urdu, SVG/accessibility and publication reviews remain OPEN. No DOCX/PDF or LMS integration is claimed.
+
 **Educational purpose**
 
 Study medicine and the hospitals.
@@ -725,7 +738,7 @@ Why it belongs here: the chapter carries its part's purpose — civilisation, tr
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: D02 (Science in Muslim civilisation).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial learner package committed; source collation — OPEN; scholarly review — OPEN; educational review — OPEN; editorial review — OPEN; publication — OPEN.
 
 ---
 
