@@ -1,3 +1,9 @@
+### E04 — Chapter 12 initial Urdu-first working package — 24 December 2026
+
+**Architecture and Urban Development (فنِ تعمیر اور شہری ترقی)** now has an initial twenty-file Urdu-first package committed to `main`: twelve lessons, expanded reading edition, book plan/TOC, separate instructor guide and answer key, preliminary 32-entry source register, chapter README, pending-work checklist and two original SVG visuals. The manuscript treats regional mosque styles as interacting traditions rather than a single progression; the “urban quartet” as an analytical model rather than a universal blueprint; courtyard climate effects as context-dependent; and waqf as an institution with both benefits and management limits.
+
+All 32 source leads remain UNVERIFIED; exact editions, plans, inscriptions, archival deeds and conservation records require human verification. Two original SVGs are committed; browser rendering and assistive/accessibility QA remain pending. Scholarly, architectural, urban-history, epigraphy, waqf, conservation, climate-design, educational, Urdu/Arabic, editorial and publication gates remain OPEN. No DOCX/PDF or LMS integration is claimed.
+
 ### E04 — Chapter 11 initial Urdu-first working package — 24 December 2026
 
 **Agriculture and Engineering (زراعت اور انجینئرنگ)** now has an initial twenty-file Urdu-first working package: twelve lesson Markdown files, expanded reading edition, book plan/TOC, instructor guide and answer key, preliminary 32-entry source register, chapter README, pending-work checklist and two original SVG source assets. It follows the outline's three themes: crop exchange/agronomy/garden water; qanat, dams, canals, bridges and caravanserais; and city amenities including water clocks, fountains, hammams and public lighting.
@@ -6,7 +12,7 @@ The manuscript treats the Watson agricultural-revolution thesis as debated, dist
 
 All 32 source leads remain UNVERIFIED; exact editions, manuscripts, pages/folios, archaeological contexts and objects require human verification. Two original SVGs are committed; browser rendering and assistive/accessibility QA remain pending. Scholarly, agricultural-history, agronomy, hydraulic-archaeology, civil-engineering, hammam, urban-history, educational, Urdu/Arabic, editorial and publication gates remain OPEN. No DOCX/PDF or LMS integration is claimed.
 
-**E04 progress after Chapter 11:** 11/18 learner manuscripts, 11/18 instructor guides, 11/18 preliminary source registers and 22 SVG source assets; **0 approved manuscripts**. Volume I is 7/7, Volume II is 4/5, and Volume III is 0/6. Chapters 12–18 remain outline-only. **Next chapter:** Chapter 12 — *Architecture and Urban Development*.
+**E04 progress after Chapter 12:** 12/18 learner manuscripts, 12/18 instructor guides, 12/18 preliminary source registers and 24 SVG source assets; **0 approved manuscripts**. Volume I is 7/7, Volume II is 5/5, and Volume III is 0/6. Chapters 13–18 remain outline-only. Architecture, urban-history, epigraphy, waqf, conservation, climate-design, educational, Urdu/Arabic, accessibility and publication gates remain OPEN. No DOCX/PDF or LMS integration is claimed. **Next E04 chapter:** Chapter 13 — *Calligraphy and Islamic Art*.
 
 ---
 ### E02 — Chapter 13 initial Urdu-first working package — 23 December 2026
@@ -1648,7 +1654,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | E01 — Prophetic Era and Rashidun | 2 | Chapter 01 — Arabia Before Islam: initial Urdu-first seven-file package committed; GM-06 remains a separate pathway book | 1 / 14 learner manuscripts; 0 approved | Initial drafting underway; all review gates open |
 | E02 — Islamic Dynasties and Societies | 3 | Chapters 01–08 — The Umayyad Period, The Abbasid Revolution, Abbasid Baghdad and Intellectual Institutions, The Development of Regional Muslim Dynasties, Muslim Spain and Al-Andalus, North African Muslim Societies, The Fatimid and Ayyubid Periods, and The Mamluk World: initial expanded seven-file Urdu-first packages committed; Chapters 09–15 outline-only | 8 / 15 learner manuscripts; 0 approved | Volume I initial drafting pass complete; Volume II 5/6; all source and review gates open |
 | E03 — South Asian Islamic History | 2 | Chapters 01–14 have initial working manuscript packages | 14 / 14 learner manuscripts; 0 approved | Initial working packages complete; all source-verification, scholarly, educational, editorial, Urdu/Arabic, accessibility and publication gates remain OPEN |
-| E04 — Islamic Civilisation | 3 | Chapters 01–10 initial Urdu-first working packages; Chapters 11–18 outline-only | 10 / 18 learner manuscripts; 0 approved | Initial drafting; all source-verification, scholarly, educational, editorial, language, accessibility and publication gates remain OPEN |
+| E04 — Islamic Civilisation | 3 | Chapters 01–12 initial Urdu-first working packages; Chapters 13–18 outline-only | 12 / 18 learner manuscripts; 0 approved | Initial drafting; all source-verification, scholarly, educational, editorial, language, accessibility and publication gates remain OPEN |
 | E05 — Muslim Scholars and Intellectual Heritage | 3 | No manuscript workspace found | 0 / planned | Planned |
 | E06 — Islamic Leadership and Governance | 1 | No manuscript workspace found | 0 / planned | Planned |
 | E07 — Building the Muslim Future | 1 | No manuscript workspace found | 0 / planned | Planned |

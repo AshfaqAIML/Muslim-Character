@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">تاریخی عمارت کے تجزیے کے لیے رہنما</title>
+<desc id="desc">ایک non-depictive analytical worksheet جو monument analysis کو آٹھ سوالوں میں تقسیم کرتا ہے: شناخت و تاریخ، مقام، plan/section، ساخت و مواد، آرائش و inscription، patronage/waqf، users and urban context، اور later changes/conservation. آخری حصے میں evidence and uncertainty درج کرنے کی یاد دہانی ہے۔</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3z" fill="#315b73"/></marker><style>
+.bg{fill:#f8f6f0}.box{fill:#fff;stroke:#315b73;stroke-width:2}.num{fill:#dbe9e6;stroke:#315b73;stroke-width:2}.h{font:700 22px sans-serif;fill:#17394a}.t{font:17px sans-serif;fill:#263e47}.s{font:14px sans-serif;fill:#50636b}.arrow{stroke:#315b73;stroke-width:3;fill:none;marker-end:url(#arrow)}.warn{fill:#fff0d6;stroke:#a37836;stroke-width:2}
+</style></defs>
+<rect class="bg" width="1200" height="900" rx="18"/>
+<text class="h" x="50" y="55" style="font-size:31px">Monument Analysis Guide — تاریخی عمارت کیسے پڑھیں؟</text>
+<text class="s" x="50" y="85">یہ رہنما کسی خاص عمارت کا نقشہ نہیں؛ یہ evidence-based تحقیق کا framework ہے۔</text>
+<g>
+<rect class="box" x="70" y="130" width="490" height="125" rx="12"/><circle class="num" cx="110" cy="170" r="25"/><text class="h" x="102" y="178">1</text><text class="h" x="150" y="170">شناخت اور تاریخ</text><text class="t" x="150" y="201">نام، مقام، تاریخ، patron، function، later use</text><text class="s" x="150" y="229">نسبت یا تاریخ کو source کے بغیر یقینی نہ کہیں۔</text>
+<rect class="box" x="640" y="130" width="490" height="125" rx="12"/><circle class="num" cx="680" cy="170" r="25"/><text class="h" x="672" y="178">2</text><text class="h" x="720" y="170">مقام اور شہری context</text><text class="t" x="720" y="201">گلی، بازار، محلہ، قلعہ، باغ، راستے اور ادارے</text><text class="s" x="720" y="229">آج کے ماحول کو اصل تاریخی ماحول نہ سمجھیں۔</text>
+<path class="arrow" d="M560 192 H630"/>
+<rect class="box" x="70" y="295" width="490" height="125" rx="12"/><circle class="num" cx="110" cy="335" r="25"/><text class="h" x="102" y="343">3</text><text class="h" x="150" y="335">Plan، section اور elevation</text><text class="t" x="150" y="366">دروازہ، صحن، hall، محور، گنبد، محراب، کمرے</text><text class="s" x="150" y="394">scale، شمال اور plan کی provenance درج کریں۔</text>
+<rect class="box" x="640" y="295" width="490" height="125" rx="12"/><circle class="num" cx="680" cy="335" r="25"/><text class="h" x="672" y="343">4</text><text class="h" x="720" y="335">ساخت اور مواد</text><text class="t" x="720" y="366">پتھر، اینٹ، لکڑی، tile، stucco، گنبد، ستون</text><text class="s" x="720" y="394">اصل تعمیر، مرمت اور reuse کے مراحل الگ رکھیں۔</text>
+<path class="arrow" d="M560 357 H630"/>
+<rect class="box" x="70" y="460" width="490" height="125" rx="12"/><circle class="num" cx="110" cy="500" r="25"/><text class="h" x="102" y="508">5</text><text class="h" x="150" y="500">آرائش اور inscriptions</text><text class="t" x="150" y="531">خطاطی، متن، جیومیٹری، نباتاتی نقش، مقرنس</text><text class="s" x="150" y="559">عبارت پڑھیں، ترجمہ اور تاریخ verify کریں۔</text>
+<rect class="box" x="640" y="460" width="490" height="125" rx="12"/><circle class="num" cx="680" cy="500" r="25"/><text class="h" x="672" y="508">6</text><text class="h" x="720" y="500">سرپرستی اور مالیات</text><text class="t" x="720" y="531">حکمران، واقف، وقف نامہ، rent، کاریگر، وسائل</text><text class="s" x="720" y="559">خاص وقف یا patronage کے لیے دستاویز درکار ہے۔</text>
+<path class="arrow" d="M560 522 H630"/>
+<rect class="box" x="70" y="625" width="490" height="125" rx="12"/><circle class="num" cx="110" cy="665" r="25"/><text class="h" x="102" y="673">7</text><text class="h" x="150" y="665">صارفین اور استعمال</text><text class="t" x="150" y="696">عبادت، تعلیم، رہائش، تجارت، عوامی رسائی</text><text class="s" x="150" y="724">کون آیا؟ کب؟ کس کو داخلہ یا فائدہ ملا؟</text>
+<rect class="box" x="640" y="625" width="490" height="125" rx="12"/><circle class="num" cx="680" cy="665" r="25"/><text class="h" x="672" y="673">8</text><text class="h" x="720" y="665">تبدیلی اور conservation</text><text class="t" x="720" y="696">بعد کی تعمیر، استعمال میں تبدیلی، مرمت، خطرات</text><text class="s" x="720" y="724">موجودہ حالت کو اصل حالت نہ سمجھیں۔</text>
+<path class="arrow" d="M560 687 H630"/>
+</g>
+<rect class="warn" x="70" y="790" width="1060" height="72" rx="12"/>
+<text class="h" x="95" y="823">Evidence discipline</text><text class="t" x="95" y="849">ہر دعوے کے ساتھ source، date، location اور uncertainty درج کریں؛ جو معلوم نہیں اسے “نامعلوم” لکھیں۔</text>
+</svg>

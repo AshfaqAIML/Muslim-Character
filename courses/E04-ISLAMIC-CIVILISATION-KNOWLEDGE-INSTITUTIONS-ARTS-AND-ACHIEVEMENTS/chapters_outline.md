@@ -4,7 +4,7 @@
 
 **School:** School E — Islamic Civilisation, Leadership and the Future · **Planned core textbook:** *The Islamic Civilisation: Knowledge, Discoveries, Institutions and Human Contributions* (3 planned volumes) · **Planned chapters:** 18 across 3 volume(s)
 
-> **Status:** consolidated planning reference. Chapters 01–11 now have initial Urdu-first working packages; Chapters 12–18 remain outline-only. This file itself is not a manuscript, not scholarly approval, and not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
+> **Status:** consolidated planning reference. Chapters 01–12 now have initial Urdu-first working packages; Chapters 13–18 remain outline-only. This file itself is not a manuscript, not scholarly approval, and not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
 
 ---
 
@@ -17,10 +17,10 @@
 | School | School E — Islamic Civilisation, Leadership and the Future |
 | Planned core textbook | *The Islamic Civilisation: Knowledge, Discoveries, Institutions and Human Contributions* (3 planned volumes) |
 | Document name | `chapters_outline.md` (consolidated chapters outline) |
-| Document version | 1.5 |
+| Document version | 1.6 |
 | Preparation date | 24 December 2026 |
 | Document status | Consolidated planning document. It is not a manuscript, not scholarly approval, and not a publication release. |
-| Repository branch / source state | `main` — Chapter 11 working package committed 24 December 2026 |
+| Repository branch / source state | `main` — Chapter 12 working package committed 24 December 2026 |
 
 **Exact source documents consulted for this consolidation**
 
@@ -1135,7 +1135,7 @@ Why it belongs here: the chapter carries its part's purpose — optics, chemistr
 - Volume assignment: Volume II — Engineering, Technology and Institutions (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Engineering, Technology and Institutions (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 13–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working package committed; review pending.
 
 **Educational purpose**
 
@@ -1203,11 +1203,22 @@ Why it belongs here: the chapter carries its part's purpose — optics, chemistr
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals committed; browser rendering and accessibility checks pending.
 - Cross-references to preserve: D02 (Science in Muslim civilisation).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial three-part, twelve-lesson learner package and expanded edition — committed; instructor guide — committed; 32-entry preliminary source register — committed (all UNVERIFIED); two SVG source assets — committed; source collation, scholarly, educational, editorial/Urdu, accessibility, DOCX/PDF, LMS and publication gates remain OPEN.
 
 ---
+
+
+**Package contents and current state (24 December 2026)**
+
+- Learner manuscript: three Parts, twelve Urdu-first lessons and expanded reading edition — committed.
+- Instructor guide and answer key — committed.
+- Preliminary source register — 32 leads, all UNVERIFIED.
+- Two original SVG visuals — committed; render/accessibility QA pending.
+- Cross-references: Chapter 11 owns hammam utilities/engineering and public water; Chapter 10 owns geography/travel routes; Chapter 13 owns calligraphy as an art discipline.
+- The chapter treats regional mosque forms as parallel and interacting traditions, and the mosque–bazaar–madrasa–hammam grouping as an analytical model rather than a universal city plan.
+- Specialist architecture, urban history, epigraphy, waqf, conservation, climate-design, educational, Urdu/Arabic, accessibility and publication reviews remain OPEN.
 
 ### Volume III chapters (Arts, Architecture, Literature and Global Knowledge Exchange)
 

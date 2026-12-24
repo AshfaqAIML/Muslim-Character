@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">اسلامی معماری کے علاقائی رجحانات کا تقابلی خاکہ</title>
+<desc id="desc">غیر پیمائشی اور غیر حتمی تعلیمی خاکہ جس میں ابتدائی ستون دار hypostyle مسجد، ایرانی و وسطی ایشیائی ایوانی ترتیب، عثمانی مرکزی گنبد، مغربی اسلامی/اندلسی مسجدی hall، اور مغلیہ باغی مقبرہ دکھائے گئے ہیں۔ یہ طرز ایک دوسرے کے بعد آنے والی واحد عالمی timeline نہیں؛ خطے اور زمانے میں overlap اور باہمی اثر موجود ہے۔</desc>
+<defs><style>
+.bg{fill:#f7f5ef}.card{fill:#fff;stroke:#315b73;stroke-width:2}.head{font:700 24px sans-serif;fill:#17394a}.t{font:17px sans-serif;fill:#263e47}.s{font:14px sans-serif;fill:#51636c}.warn{fill:#fff0d6;stroke:#a37836;stroke-width:2}.line{stroke:#315b73;stroke-width:3;fill:none}.pill{fill:#e7f0ed;stroke:#315b73;stroke-width:1.5}
+</style></defs>
+<rect class="bg" width="1200" height="820" rx="18"/>
+<text class="head" x="48" y="55" style="font-size:31px">علاقائی مسجدی و شاہی معماری: ایک تقابلی مطالعہ</text>
+<text class="s" x="48" y="85">Schematic / not to scale — علاقائی رجحانات، نہ کہ سخت حدود یا ایک سیدھی ارتقائی timeline</text>
+<rect class="card" x="48" y="125" width="340" height="220" rx="14"/>
+<text class="head" x="72" y="164">ستون دار Hypostyle Hall</text>
+<g stroke="#8b6845" stroke-width="7"><line x1="100" y1="205" x2="100" y2="282"/><line x1="150" y1="205" x2="150" y2="282"/><line x1="200" y1="205" x2="200" y2="282"/><line x1="250" y1="205" x2="250" y2="282"/><line x1="300" y1="205" x2="300" y2="282"/></g>
+<path d="M82 204 L320 204 M82 190 L320 190" stroke="#315b73" stroke-width="4" fill="none"/>
+<text class="t" x="72" y="315">متعدد ستون، bay کی تکرار،</text><text class="t" x="72" y="336">کھلا صحن یا prayer hall</text>
+
+<rect class="card" x="430" y="125" width="340" height="220" rx="14"/>
+<text class="head" x="454" y="164">ایرانی/وسطی ایشیائی ایوانی صورت</text>
+<path d="M480 284 L480 215 Q600 155 720 215 L720 284 Z" fill="#e5eee9" stroke="#315b73" stroke-width="3"/>
+<path d="M520 284 L520 225 Q600 185 680 225 L680 284" fill="none" stroke="#8b6845" stroke-width="4"/>
+<rect class="pill" x="535" y="235" width="130" height="49" rx="6"/>
+<text class="t" x="454" y="315">ایوان، صحن، گنبدی/چار ایوانی</text><text class="t" x="454" y="336">تنظیم؛ خطہ اور عمارت کے مطابق</text>
+
+<rect class="card" x="812" y="125" width="340" height="220" rx="14"/>
+<text class="head" x="836" y="164">عثمانی مرکزی گنبد</text>
+<path d="M850 284 L850 230 Q980 115 1110 230 L1110 284" fill="#e5eee9" stroke="#315b73" stroke-width="3"/>
+<path d="M850 230 Q980 115 1110 230" stroke="#8b6845" stroke-width="5" fill="none"/>
+<line x1="895" y1="225" x2="895" y2="284" stroke="#8b6845" stroke-width="9"/><line x1="1065" y1="225" x2="1065" y2="284" stroke="#8b6845" stroke-width="9"/>
+<text class="t" x="836" y="315">مرکزی dome، supports،</text><text class="t" x="836" y="336">روشنی اور külliye کا امکان</text>
+
+<rect class="card" x="48" y="380" width="520" height="220" rx="14"/>
+<text class="head" x="72" y="420">مغربی اسلامی / اندلسی hypostyle</text>
+<g stroke="#8b6845" stroke-width="6"><line x1="100" y1="465" x2="100" y2="545"/><line x1="155" y1="465" x2="155" y2="545"/><line x1="210" y1="465" x2="210" y2="545"/><line x1="265" y1="465" x2="265" y2="545"/><line x1="320" y1="465" x2="320" y2="545"/></g>
+<path d="M80 465 Q100 435 120 465 M135 465 Q155 435 175 465 M190 465 Q210 435 230 465 M245 465 Q265 435 285 465 M300 465 Q320 435 340 465" stroke="#315b73" stroke-width="3" fill="none"/>
+<text class="t" x="365" y="484">محرابی/دوہری</text><text class="t" x="365" y="508">محرابی قطاریں،</text><text class="t" x="365" y="532">مقامی material</text><text class="t" x="72" y="575">مثال: قرطبہ؛ reused columns اور بعد کی توسیعات</text>
+
+<rect class="card" x="632" y="380" width="520" height="220" rx="14"/>
+<text class="head" x="656" y="420">مغلیہ باغی مقبرہ</text>
+<rect x="680" y="468" width="170" height="88" fill="#e8f0ed" stroke="#315b73" stroke-width="3"/>
+<rect x="725" y="443" width="80" height="35" fill="#e8f0ed" stroke="#315b73" stroke-width="3"/>
+<path d="M725 443 Q765 400 805 443" stroke="#8b6845" stroke-width="4" fill="#e7f0ed"/>
+<path d="M656 510 H875 M765 430 V575" stroke="#287fa6" stroke-width="3" stroke-dasharray="6 5"/>
+<text class="t" x="895" y="480">چار باغ، بلند</text><text class="t" x="895" y="504">چبوترہ، گنبد،</text><text class="t" x="895" y="528">مقامی craft</text><text class="t" x="656" y="580">مثالیں: ہمایوں کا مقبرہ، تاج محل</text>
+
+<rect class="warn" x="48" y="640" width="1104" height="120" rx="14"/>
+<text class="head" x="74" y="680">اہم تاریخی احتیاط</text>
+<text class="t" x="74" y="711">یہ forms مختلف صدیوں اور خطوں میں overlap کرتے ہیں۔ hypostyle سے dome تک کوئی واحد، لازمی عالمی progression نہیں۔</text>
+<text class="s" x="74" y="739">ہر monument کا plan، section، material، patronage، craft، function اور urban context الگ verify کریں۔</text>
+</svg>

@@ -3,7 +3,7 @@
 
 **Volume:** II — Engineering, Technology and Institutions  
 **Course:** E04 — Islamic Civilisation: Knowledge, Institutions, Arts and Achievements  
-**Status:** Chapters 08–11 have initial Urdu-first working packages. Chapter 12 remains outline-only. The proposed volume allocation (D-03) is not yet approved.
+**Status:** Chapters 08–12 have initial Urdu-first working packages. All five Volume II chapters have initial manuscripts; 0 approved. The proposed volume allocation (D-03) is not yet approved.
 
 ## Chapter 08 — Optics and Physics
 
@@ -57,7 +57,20 @@
 
 **Status:** Three-part, twelve-lesson working package; all source leads UNVERIFIED; scholarly, educational, editorial, Urdu/Arabic, accessibility and publication gates OPEN. No DOCX/PDF or LMS integration is claimed.
 
-## Remaining planned chapters
 
-- Chapter 12 — Architecture and Urban Development: outline-only.
-- Chapter 12 — Architecture and Urban Development: outline-only.
+## Chapter 12 — Architecture and Urban Development
+
+- [Standalone chapter README](CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/README.md)
+- [Book plan and detailed contents](CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition](CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Instructor guide and answer key](CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/SOURCE-REGISTER.md) — all 32 entries UNVERIFIED
+- [Pending-work checklist](CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/PENDING-WORK.md)
+- [Architecture styles map](CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/VISUAL-ARCHITECTURE-STYLES-MAP.svg)
+- [Monument analysis guide](CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/VISUAL-MONUMENT-ANALYSIS-GUIDE.svg)
+
+**Status:** Three-part, twelve-lesson working package committed; all source leads UNVERIFIED; specialist, educational, editorial, Urdu/Arabic, accessibility and publication gates OPEN. No DOCX/PDF or LMS integration is claimed.
+
+## Volume II initial working package status
+
+Chapters 08–12 each have an initial Urdu-first working package. This records drafting progress only; proposed Volume II allocation D-03 remains unapproved and no manuscript has scholarly or publication approval.

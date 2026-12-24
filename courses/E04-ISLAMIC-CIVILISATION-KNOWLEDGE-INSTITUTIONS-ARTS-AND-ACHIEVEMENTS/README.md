@@ -22,7 +22,7 @@ This is the E04 course architecture and manuscript workspace. **Chapters 01–10
 - [Pending-work checklist](books/VOLUME-01/chapters/CHAPTER-01-UNDERSTANDING-CIVILISATION/PENDING-WORK.md)
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 
-**Progress:** 11/18 learner working manuscripts, 11/18 instructor answer keys, 11/18 preliminary source registers, 22 SVG source assets; 0 approved manuscripts. Source collation, specialist and educational review, Urdu proofing, SVG inspection, DOCX/PDF, LMS and publication gates remain open.
+**Progress:** 12/18 learner working manuscripts, 12/18 instructor answer keys, 12/18 preliminary source registers, 24 SVG source assets; 0 approved manuscripts. Source collation, specialist and educational review, Urdu proofing, SVG inspection, DOCX/PDF, LMS and publication gates remain open.
 
 ## Chapter 02 — The Foundations of Islamic Civilisation
 
@@ -218,5 +218,19 @@ This chapter covers the historical development of mathematics and algebra, al-Kh
 - [Pending-work checklist](books/VOLUME-02/chapters/CHAPTER-11-AGRICULTURE-AND-ENGINEERING/PENDING-WORK.md)
 - [Agricultural exchange schematic](books/VOLUME-02/chapters/CHAPTER-11-AGRICULTURE-AND-ENGINEERING/VISUAL-AGRICULTURAL-EXCHANGE-MAP.svg)
 - [Engineering systems diagram](books/VOLUME-02/chapters/CHAPTER-11-AGRICULTURE-AND-ENGINEERING/VISUAL-ENGINEERING-SYSTEMS.svg)
+
+**Status:** Initial three-part, twelve-lesson Urdu-first working package; all source leads UNVERIFIED; specialist, educational, editorial, Urdu/Arabic, SVG rendering/accessibility and publication gates remain OPEN. No DOCX/PDF or LMS integration is claimed.
+
+
+## Chapter 12 — Architecture and Urban Development
+
+- [Standalone chapter package](books/VOLUME-02/chapters/CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/README.md)
+- [Book plan and detailed contents](books/VOLUME-02/chapters/CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition](books/VOLUME-02/chapters/CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Instructor guide and answer key](books/VOLUME-02/chapters/CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-02/chapters/CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/SOURCE-REGISTER.md) — all 32 entries UNVERIFIED
+- [Pending-work checklist](books/VOLUME-02/chapters/CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/PENDING-WORK.md)
+- [Architecture styles map](books/VOLUME-02/chapters/CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/VISUAL-ARCHITECTURE-STYLES-MAP.svg)
+- [Monument analysis guide](books/VOLUME-02/chapters/CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/VISUAL-MONUMENT-ANALYSIS-GUIDE.svg)
 
 **Status:** Initial three-part, twelve-lesson Urdu-first working package; all source leads UNVERIFIED; specialist, educational, editorial, Urdu/Arabic, SVG rendering/accessibility and publication gates remain OPEN. No DOCX/PDF or LMS integration is claimed.

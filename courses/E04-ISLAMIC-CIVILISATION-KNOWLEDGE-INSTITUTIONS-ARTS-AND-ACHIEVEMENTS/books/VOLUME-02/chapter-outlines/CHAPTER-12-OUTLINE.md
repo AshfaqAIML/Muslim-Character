@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 12
 - **Target Learner:** 13–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial three-part, twelve-lesson Urdu-first working package committed; source collation and review OPEN
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial working manuscript package committed.** The learner package contains three Parts and twelve Urdu-first lessons, an expanded reading edition, instructor guide, preliminary 32-entry source register and two original SVG source files. All source-register leads remain UNVERIFIED; nothing in the package has been reviewed or approved by qualified scholars.
 
 ## Chapter Purpose
 
@@ -66,11 +66,19 @@ Course-level source areas from the Master Curriculum Catalogue: Sahih al-Bukhari
 
 Chapter-specific reports must carry collection, book/chapter, number, wording and grading, entered through the approved Prompt 2 register before manuscript approval. Weak or fabricated reports must not be used.
 
-## Classical and Academic Sources
+## Initial Chapter-Specific Academic Source Leads
 
-Course-level scholars and reading from the Master Curriculum Catalogue: Al-Khwarizmi, Ibn al-Haytham, Al-Biruni, Al-Razi, Ibn Sina, Al-Jazari, Al-Tusi, Al-Idrisi, Fatima al-Fihri (with historically careful treatment of her biography) and other documented contributors.; .
+- Robert Hillenbrand, *Islamic Architecture: Form, Function and Meaning*.
+- Oleg Grabar, *The Formation of Islamic Art*.
+- K. A. C. Creswell, *Early Muslim Architecture*.
+- D. Fairchild Ruggles, *Islamic Gardens and Landscapes*.
+- Marcus Milwright, *An Introduction to Islamic Archaeology*, chapter on towns, cities and palaces.
+- Janet L. Abu-Lughod, “The Islamic City—Historic Myth, Islamic Essence, and Contemporary Relevance.”
+- Stephen F. Dale, studies of Ottoman, Safavid and Mughal imperial ensembles and waqf.
+- UNESCO documentation for Fez, Selimiye, Humayun’s Tomb and the Taj Mahal.
+- Scholarly work on muqarnas, courtyard houses, architectural inscriptions and waqf urbanism.
 
-The manuscript writer must verify editions and page numbers against printed sources before citation. Internet quotations alone do not qualify.
+These are research leads, not verified citations. Exact editions, pages, inscription readings, building plans and archival records must be verified before citation. Internet quotations alone do not qualify.
 
 ## Visual Resources
 
@@ -89,16 +97,30 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Initial learner manuscript: Committed — three Parts, twelve Urdu-first lessons and expanded reading edition
+- Instructor guide and answer key: Committed — working draft
+- Preliminary source register: Committed — 32 entries, all UNVERIFIED
+- Two original SVG source assets: Committed — browser rendering/accessibility QA pending
+- Source collation: OPEN
+- Scholarly review: OPEN
+- Educational review: OPEN
+- Editorial/Urdu/Arabic review: OPEN
+- Visual/accessibility review: OPEN
+- DOCX/PDF and LMS integration: NOT COMPLETED
+- Publication: NOT APPROVED
+
+## Package Location
+
+`books/VOLUME-02/chapters/CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/`
 
 ## Editorial Notes
 
 - Educational, editorial and safeguarding review required; specialist scholarly review recommended for the subject matter.
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
+- Chapter 11 owns the engineering of qanats, water distribution, hammam operations and public utilities; Chapter 12 treats hammam location/function and urban relationships, not its hydraulic or thermal engineering.
+- Chapter 10 owns geography, travel and route history; Chapter 12's maps are building plans and urban morphology aids.
+- Chapter 13 owns calligraphy as an art form; Chapter 12 treats inscriptions as architectural and historical evidence.
+- The mosque–bazaar–madrasa–hammam quartet is an analytical model, not a universal city blueprint; the manuscript incorporates scholarship that critiques a single fixed “Islamic city” type.
+- Courtyard-house climate benefits are described as context-dependent, not automatic across all climates and building types.
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
