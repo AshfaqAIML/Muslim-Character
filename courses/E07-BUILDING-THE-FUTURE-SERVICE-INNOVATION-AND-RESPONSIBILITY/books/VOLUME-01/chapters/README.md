@@ -1,0 +1,40 @@
+# E07 — Volume I Chapters
+## Building the Muslim Future: Service, Innovation, Knowledge and Human Development
+
+**Volume status:** One planned core volume · 16 official chapters · D-03 volume allocation remains an owner decision.  
+**Production status:** Chapter 01 has an initial Urdu-first seven-file working package; 15 chapters remain outline-only. **Approved manuscripts: 0.**
+
+## Chapter 01 — What Does It Mean to Build the Future?
+
+- [Chapter package README](CHAPTER-01-README.md)
+- [Learner manuscript](CHAPTER-01-WHAT-DOES-IT-MEAN-TO-BUILD-THE-FUTURE.md)
+- [Instructor answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Building duty poster SVG](visuals/CHAPTER-01-BUILDING-DUTY-POSTER.svg)
+- [Project charter template SVG](visuals/CHAPTER-01-PROJECT-CHARTER-TEMPLATE.svg)
+- [Pending-work checklist](pending-work/CHAPTER-01-PENDING-WORK.md)
+- [Controlling chapter outline](../chapter-outlines/CHAPTER-01-OUTLINE.md)
+
+**Chapter status:** First editorial draft; all source, scholarly, educational, safeguarding, language, accessibility and publication reviews remain open.
+
+## Chapters 02–16 — Outline-only
+
+| Chapter | Official title | Status |
+|---:|---|---|
+| 02 | The Muslim Responsibility Towards Humanity | Outline only |
+| 03 | Knowledge, Research and Innovation | Outline only |
+| 04 | Education and Human Development | Outline only |
+| 05 | Identifying Community Needs | Outline only |
+| 06 | Social Entrepreneurship | Outline only |
+| 07 | Ethical Technology and Innovation | Outline only |
+| 08 | Poverty Reduction and Social Welfare | Outline only |
+| 09 | Environmental Responsibility | Outline only |
+| 10 | Community Institutions and Voluntary Service | Outline only |
+| 11 | Research and Evidence-Based Decision-Making | Outline only |
+| 12 | Youth Leadership and Mentorship | Outline only |
+| 13 | Collaboration Across Communities | Outline only |
+| 14 | Building Sustainable Projects | Outline only |
+| 15 | Evaluating Social Impact | Outline only |
+| 16 | The Responsibilities of the Next Muslim Generation | Outline only |
+
+The official chapter numbers and titles remain controlled by the Master Curriculum Catalogue v1.0. The three-Part grouping and Volume I allocation remain the D-04 and D-03 proposals respectively; this index does not approve either.

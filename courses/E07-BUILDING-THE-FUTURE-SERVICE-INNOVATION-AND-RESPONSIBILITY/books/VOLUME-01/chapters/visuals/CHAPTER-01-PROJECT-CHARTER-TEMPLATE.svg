@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1400" viewBox="0 0 1400 1400" role="img" aria-labelledby="title desc">
+<title id="title">میرا تعمیراتی منصوبہ — Project Charter Template</title>
+<desc id="desc">Urdu-first blank project charter with eight panels for need, beneficiaries, purpose, innovation, roles and resources, risks, success measures, and review or stopping conditions.</desc>
+<defs><style>
+.bg{fill:#f7f5ef}.top{fill:#18354b}.p{fill:#fff;stroke:#637384;stroke-width:2.5}
+.t{font:700 42px 'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;fill:#fff}
+.h{font:700 27px 'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;fill:#18354b}
+.s{font:19px 'Noto Naskh Arabic',sans-serif;fill:#4a5968}.write{stroke:#b7c1c8;stroke-width:2;stroke-dasharray:7 6}
+</style></defs>
+<rect class="bg" width="1400" height="1400"/>
+<rect class="top" x="38" y="35" width="1324" height="145" rx="26"/>
+<text class="t" x="700" y="120" text-anchor="middle" direction="rtl">میرا تعمیراتی منصوبہ</text>
+<g>
+<rect class="p" x="55" y="220" width="625" height="230" rx="20"/><text class="h" x="365" y="280" text-anchor="middle" direction="rtl">1 — ضرورت کیا ہے؟</text><text class="s" x="365" y="320" text-anchor="middle" direction="rtl">مسئلہ، مشاہدہ یا ثبوت لکھیں</text><path class="write" d="M95 375 H640 M95 415 H640"/>
+<rect class="p" x="720" y="220" width="625" height="230" rx="20"/><text class="h" x="1030" y="280" text-anchor="middle" direction="rtl">2 — کس کے لیے؟</text><text class="s" x="1030" y="320" text-anchor="middle" direction="rtl">متعلقہ افراد، رائے اور اجازت</text><path class="write" d="M760 375 H1305 M760 415 H1305"/>
+<rect class="p" x="55" y="485" width="625" height="230" rx="20"/><text class="h" x="365" y="545" text-anchor="middle" direction="rtl">3 — مقصد اور خدمت</text><text class="s" x="365" y="585" text-anchor="middle" direction="rtl">کون سی محدود بہتری مطلوب ہے؟</text><path class="write" d="M95 640 H640 M95 680 H640"/>
+<rect class="p" x="720" y="485" width="625" height="230" rx="20"/><text class="h" x="1030" y="545" text-anchor="middle" direction="rtl">4 — جدت یا بہتر طریقہ</text><text class="s" x="1030" y="585" text-anchor="middle" direction="rtl">حل، متبادل اور وجہ</text><path class="write" d="M760 640 H1305 M760 680 H1305"/>
+<rect class="p" x="55" y="750" width="625" height="230" rx="20"/><text class="h" x="365" y="810" text-anchor="middle" direction="rtl">5 — افراد، وقت اور وسائل</text><text class="s" x="365" y="850" text-anchor="middle" direction="rtl">ذمہ داریاں، مہارت، خرچ اور مدت</text><path class="write" d="M95 905 H640 M95 945 H640"/>
+<rect class="p" x="720" y="750" width="625" height="230" rx="20"/><text class="h" x="1030" y="810" text-anchor="middle" direction="rtl">6 — خطرات اور حفاظت</text><text class="s" x="1030" y="850" text-anchor="middle" direction="rtl">اجازت، رازداری، نقصان اور نگرانی</text><path class="write" d="M760 905 H1305 M760 945 H1305"/>
+<rect class="p" x="55" y="1015" width="625" height="230" rx="20"/><text class="h" x="365" y="1075" text-anchor="middle" direction="rtl">7 — کامیابی کا پیمانہ</text><text class="s" x="365" y="1115" text-anchor="middle" direction="rtl">کون سا ثبوت بہتری دکھائے گا؟</text><path class="write" d="M95 1170 H640 M95 1210 H640"/>
+<rect class="p" x="720" y="1015" width="625" height="230" rx="20"/><text class="h" x="1030" y="1075" text-anchor="middle" direction="rtl">8 — جائزہ، اصلاح یا اختتام</text><text class="s" x="1030" y="1115" text-anchor="middle" direction="rtl">کب منصوبہ بدلے گا یا رکے گا؟</text><path class="write" d="M760 1170 H1305 M760 1210 H1305"/>
+</g>
+<text class="s" x="700" y="1320" text-anchor="middle" direction="rtl">صرف ضروری معلومات جمع کریں؛ نجی معلومات اجازت کے بغیر درج نہ کریں۔</text>
+</svg>
