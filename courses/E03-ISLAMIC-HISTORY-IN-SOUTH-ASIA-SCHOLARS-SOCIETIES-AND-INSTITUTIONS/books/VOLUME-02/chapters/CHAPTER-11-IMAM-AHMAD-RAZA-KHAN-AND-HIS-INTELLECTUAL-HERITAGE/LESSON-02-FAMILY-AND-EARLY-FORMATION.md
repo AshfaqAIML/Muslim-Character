@@ -1,11 +1,39 @@
 # Lesson 02 — Family, Childhood and Early Intellectual Formation
+# سبق 02 — خاندان، بچپن اور ابتدائی علمی تشکیل
 
-Ahmad Raza Khan was born in Bareilly in 1856 and died in 1921. The exact date, calendar conversion and spelling should be taken from a declared biographical edition and compared with independent scholarship. His father, Naqi Ali Khan, was a scholar and an important early influence. Family learning gave him access to religious books, teachers, languages and a scholarly environment.
+**E03 · Chapter 11 · Part I · expanded Urdu-first lesson**
 
-Intellectual formation is rarely the work of an isolated prodigy. It develops through family, instruction, reading, practice, language, social networks and opportunities to teach or answer questions. A historian therefore investigates the household, the father's scholarly work, the local learned community and the educational practices of the period.
+### خاندان علمی ماحول کے طور پر
 
-Biographies sometimes recount extraordinary childhood achievements. Such narratives can be important evidence for how a community remembers a revered scholar, but the researcher must distinguish contemporary documentation, later recollection, devotional anecdote and independently corroborated fact.
+احمد رضا خان کے والد مولانا نقی علی خان عالم تھے۔ خاندانی علمی ماحول نے احمد رضا خان کو ابتدائی تعلیم، کتابوں، زبانوں اور اہلِ علم سے تعلق کا موقع فراہم کیا۔ مگر کسی عالم کی تشکیل کو صرف خاندان یا غیر معمولی ذہانت کا نتیجہ قرار دینا کافی نہیں۔ تعلیم، مطالعہ، استاد کی نگرانی، مسلسل مشق، علمی گفتگو، سوالات کے جواب اور معاشرتی روابط بھی شخصیت کی علمی تشکیل میں حصہ لیتے ہیں۔
 
-For each anecdote ask: who recorded it, when, how close was the writer to the event, is there independent confirmation, and what role does the story play in the biography? Respectful source criticism does not require dismissing devotional memory; it gives each source its proper evidentiary status.
+خاندان کے علمی اثر کا مطالعہ کرتے ہوئے یہ سوالات اہم ہیں: والد کی اپنی تصانیف کیا تھیں؟ گھر میں کون سی زبانیں استعمال ہوتی تھیں؟ طلبہ اور علما گھر آتے تھے یا نہیں؟ ابتدائی تعلیم کس استاد نے دی؟ کون سی کتابیں پڑھائی گئیں؟ ان سوالات کے جواب کے لیے سوانح، اصل تصانیف، خطوط، اجازت نامے اور معاصر ریکارڈ کی ضرورت ہے۔
 
-**Questions:** How did family learning shape the scholar? What separates a biographical fact from a devotional anecdote? Why should uncertainty be recorded?
+### تاریخ اور حکایت میں فرق
+
+بزرگ علما کی سوانح میں بچپن کے غیر معمولی واقعات، تیز فہمی، حافظے، عبادت یا روحانی تجربات کے قصے مل سکتے ہیں۔ ایسی روایات کو فوراً رد کرنا بھی درست علمی طریقہ نہیں اور بغیر تحقیق قطعی تاریخی حقیقت قرار دینا بھی درست نہیں۔ کسی روایت کی حیثیت جاننے کے لیے یہ معلوم کرنا چاہیے کہ اسے کس نے بیان کیا، کب تحریر کیا، واقعے کے وقت راوی موجود تھا یا نہیں، روایت کی تائید کس دوسرے ماخذ سے ہوتی ہے اور سوانح میں اس حکایت کا مقصد کیا ہے۔
+
+مثلاً اگر کسی بعد کے سوانح نگار نے بچپن کے کسی واقعے کو نقل کیا ہے تو وہ واقعہ اس سوانح نگار کے زمانے کی مذہبی یادداشت کا ثبوت ضرور ہو سکتا ہے۔ لیکن اس سے یہ لازم نہیں آتا کہ وہ واقعہ اسی تفصیل کے ساتھ معاصر طور پر دستاویزی بھی ہے۔ دونوں باتیں الگ الگ لکھی جانی چاہئیں۔
+
+### خاندانی نسبت اور علمی ورثہ
+
+علمی خاندان کا فائدہ صرف کتابوں تک رسائی نہیں ہوتا۔ خاندان میں زبان، علمی گفتگو، دینی ذوق، مطالعے کی عادت اور استاد شاگرد کے آداب منتقل ہو سکتے ہیں۔ اس کے باوجود خاندانی نسبت بذاتِ خود کسی شخص کی ہر علمی رائے کو ثابت نہیں کرتی۔ ہر تصنیف، فتویٰ اور علمی موقف کو اس کے اپنے دلائل اور سیاق سے جانچنا چاہیے۔
+
+### سوانحی تحقیق کا طریقہ
+
+ایک محقق تین کالموں کا جدول بنائے:
+
+| دعویٰ | دستیاب ماخذ | موجودہ حیثیت |
+|---|---|---|
+| پیدائش اور وفات کی تاریخ | متعین سوانحی ایڈیشن اور آزاد تحقیق | ایڈیشن کے ساتھ تصدیق درکار |
+| والد کا علمی کردار | والد کی تصانیف، سوانح اور حوالہ جات | ماخذی مقابلہ درکار |
+| بچپن کا غیر معمولی واقعہ | بعد کی سوانح یا روایت | روایت کے طور پر درج؛ آزاد تائید درکار |
+| ابتدائی نصاب | اساتذہ، اجازت، تصانیف میں حوالہ جات | مکمل فہرست کے بغیر غیر قطعی |
+
+### اس سبق کا خلاصہ
+
+خاندان علمی تشکیل کا اہم حصہ ہے، لیکن سوانح نگاری میں خاندان، تعلیم، استاد، مطالعہ اور بعد کی یادداشت الگ الگ پہلو ہیں۔ تحقیق کا مقصد عقیدت کو کم کرنا نہیں بلکہ ہر دعوے کو اس کی صحیح ماخذی حیثیت دینا ہے۔ [S01، P10–P12]
+
+**تحقیقی سرگرمی:** کسی ایک سوانحی حکایت کو منتخب کریں۔ اس کا مصنف، زمانۂ تحریر، ماخذ اور آزاد تائید معلوم کریں۔ اگر آزاد تائید نہ ملے تو اسے “بعد کی سوانحی روایت” کے طور پر لکھیں۔
+
+---
