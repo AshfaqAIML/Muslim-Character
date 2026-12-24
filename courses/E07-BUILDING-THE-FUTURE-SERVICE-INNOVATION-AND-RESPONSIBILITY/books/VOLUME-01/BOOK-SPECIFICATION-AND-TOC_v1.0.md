@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial editorial drafts for Chapters 01–02.** The remaining 14 chapters are outline-only. Nothing on this page or in the draft packages has been reviewed or approved by qualified scholars; religious references remain research leads pending verification.
+**Status: Initial editorial drafts for Chapters 01–03.** The remaining 13 chapters are outline-only. Nothing on this page or in the draft packages has been reviewed or approved by qualified scholars; religious references remain research leads pending verification.
 
 ## Book Identity
 

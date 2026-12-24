@@ -1,25 +1,25 @@
 # E07 — Course Progress Tracker
 ## Building the Future: Service, Innovation and Responsibility
 
-**Last updated:** 24 December 2026  
+**Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
-**Current frontier:** Chapter 02 — The Muslim Responsibility Towards Humanity  
-**Next chapter in syllabus order:** Chapter 03 — Knowledge, Research and Innovation
+**Current frontier:** Chapter 03 — Knowledge, Research and Innovation  
+**Next chapter in syllabus order:** Chapter 04 — Education and Human Development
 
 ## Production status
 
 | Deliverable | Current count | Status |
 |---|---:|---|
 | Official chapter outlines | 16/16 | Preserved; syllabus order unchanged |
-| Initial learner manuscript packages | 2/16 | Chapters 01–02 committed |
-| Separate instructor answer keys | 2/16 | Chapters 01–02 committed |
-| Preliminary source registers | 2/16 | All entries UNVERIFIED |
-| Standalone SVG source assets | 4 | Two per drafted chapter |
+| Initial learner manuscript packages | 3/16 | Chapters 01–03 committed |
+| Separate instructor answer keys | 3/16 | Chapters 01–03 committed |
+| Preliminary source registers | 3/16 | All entries UNVERIFIED |
+| Standalone SVG source assets | 6 | Two per drafted chapter |
 | Approved manuscripts | 0/16 | No approval claimed |
 | DOCX/PDF learner editions | 0 | Not produced |
 | DOCX/PDF instructor editions | 0 | Not produced |
-| Browser/print/assistive visual QA | 0/2 chapters | Pending |
-| Learning-platform integration | 0/2 chapters | Not claimed |
+| Browser/print/assistive visual QA | 0/3 chapters | Pending |
+| Learning-platform integration | 0/3 chapters | Not claimed |
 
 ## Chapter frontier
 
@@ -43,7 +43,19 @@
 - **Read-back:** All 10 chapter/package/index/outline files were fetched from main after the commit. Both SVG tag structures were checked for balanced elements. The learner Markdown contains both relative image references. This was not a visual render or browser approval.
 - **Review:** All religious source entries remain UNVERIFIED. Historical claims are framed as research categories, not verified case studies. DOCX/PDF and platform integration are not claimed.
 
-### Chapters 03–16
+### Chapter 03 — Knowledge, Research and Innovation
+
+- **Status:** Initial Urdu-first editorial working package; follows the controlling outline's three topics.
+- **Commit:** To be recorded after this package commit.
+- **Learner manuscript:** [Chapter 03](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-03-KNOWLEDGE-RESEARCH-AND-INNOVATION.md)
+- **Package README:** [Chapter 03 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-03-README.md)
+- **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- **Visuals:** [Innovation ethics gate](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-03-INNOVATION-ETHICS-GATE.svg) · [Small-study design canvas](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-03-SMALL-STUDY-DESIGN-CANVAS.svg)
+- **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-03-PENDING-WORK.md)
+- **Review:** Source verification, qualified fiqh/Hadith review, modern research-methods review, educational/safeguarding/Urdu proofing and visual/accessibility QA remain open. No DOCX/PDF or platform integration is claimed.
+
+### Chapters 04–16
 
 Outline-only. Generate one complete chapter package at a time, in syllabus order, after reading its controlling outline and the current course architecture.
 

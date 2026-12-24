@@ -2,7 +2,7 @@
 ## Building the Muslim Future: Service, Innovation, Knowledge and Human Development
 
 **Volume status:** One planned core volume · 16 official chapters · D-03 volume allocation remains an owner decision.  
-**Production status:** Chapters 01–02 have initial Urdu-first working packages; Chapters 03–16 remain outline-only. **Approved manuscripts: 0.**
+**Production status:** Chapters 01–03 have initial Urdu-first working packages; Chapters 04–16 remain outline-only. **Approved manuscripts: 0.**
 
 ## Chapter 01 — What Does It Mean to Build the Future?
 
@@ -30,12 +30,25 @@
 
 **Chapter status:** First Urdu-first editorial draft; all source, scholarly, educational, safeguarding, language, accessibility and publication reviews remain open.
 
-## Chapters 03–16 — Outline-only
+## Chapter 03 — Knowledge, Research and Innovation
+
+- [Chapter package README](CHAPTER-03-README.md)
+- [Learner manuscript](CHAPTER-03-KNOWLEDGE-RESEARCH-AND-INNOVATION.md)
+- [Instructor answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Innovation ethics gate SVG](visuals/CHAPTER-03-INNOVATION-ETHICS-GATE.svg)
+- [Small-study design canvas SVG](visuals/CHAPTER-03-SMALL-STUDY-DESIGN-CANVAS.svg)
+- [Pending-work checklist](pending-work/CHAPTER-03-PENDING-WORK.md)
+- [Controlling chapter outline](../chapter-outlines/CHAPTER-03-OUTLINE.md)
+
+**Chapter status:** Initial Urdu-first editorial draft; source, scholarly, educational, safeguarding, language, visual, accessibility and publication reviews remain open.
+
+## Chapters 04–16 — Outline-only
 
 | Chapter | Official title | Status |
 |---:|---|---|
-| 02 | The Muslim Responsibility Towards Humanity | Outline only |
-| 03 | Knowledge, Research and Innovation | Outline only |
+| 02 | The Muslim Responsibility Towards Humanity | Initial draft package |
+| 03 | Knowledge, Research and Innovation | Initial draft package |
 | 04 | Education and Human Development | Outline only |
 | 05 | Identifying Community Needs | Outline only |
 | 06 | Social Entrepreneurship | Outline only |

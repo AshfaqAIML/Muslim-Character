@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1250" viewBox="0 0 1600 1250" role="img" aria-labelledby="title desc">
+  <title id="title">چھوٹے تحقیقی مطالعے کی منصوبہ بندی</title>
+  <desc id="desc">آٹھ خانوں کا تحقیقی کینوس: سوال، دائرہ، موجودہ ماخذ، طریقہ، اخلاق و رضامندی، تجزیہ، حدود اور رپورٹ و اگلا قدم۔ ہر خانے میں لکھنے کے لیے خالی جگہ ہے۔</desc>
+  <rect width="1600" height="1250" fill="#F8FAFC"/>
+  <text x="800" y="78" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="48" font-weight="700" fill="#172554" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">چھوٹے تحقیقی مطالعے کا کینوس</text>
+  <text x="800" y="132" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#475569" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">سوال واضح کریں، طریقہ منتخب کریں، اخلاق اور حدود پہلے لکھیں</text>
+  <g stroke-width="3" fill="#FFFFFF">
+    <rect x="90" y="190" width="690" height="210" rx="22" stroke="#2563EB"/>
+    <rect x="820" y="190" width="690" height="210" rx="22" stroke="#0F766E"/>
+    <rect x="90" y="435" width="690" height="210" rx="22" stroke="#7C3AED"/>
+    <rect x="820" y="435" width="690" height="210" rx="22" stroke="#B45309"/>
+    <rect x="90" y="680" width="690" height="210" rx="22" stroke="#BE185D"/>
+    <rect x="820" y="680" width="690" height="210" rx="22" stroke="#15803D"/>
+    <rect x="90" y="925" width="690" height="210" rx="22" stroke="#475569"/>
+    <rect x="820" y="925" width="690" height="210" rx="22" stroke="#1D4ED8"/>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="33" font-weight="700" fill="#0F172A" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+    <text x="435" y="250">1 — تحقیقی سوال</text>
+    <text x="1165" y="250">2 — دائرہ اور مدت</text>
+    <text x="435" y="495">3 — موجودہ ماخذ</text>
+    <text x="1165" y="495">4 — طریقۂ تحقیق</text>
+    <text x="435" y="740">5 — اخلاق اور رضامندی</text>
+    <text x="1165" y="740">6 — تجزیہ</text>
+    <text x="435" y="985">7 — حدود</text>
+    <text x="1165" y="985">8 — رپورٹ اور اگلا قدم</text>
+  </g>
+  <g font-family="Noto Sans Arabic, Arial, sans-serif" font-size="21" fill="#475569" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+    <text x="435" y="292">کیا جاننا ہے؟ سوال قابلِ جواب ہے؟</text>
+    <text x="1165" y="292">کس جگہ، گروہ یا موضوع تک؟</text>
+    <text x="435" y="537">تین ماخذ اور ان کی نوعیت لکھیں۔</text>
+    <text x="1165" y="537">مشاہدہ، دستاویز، سوالنامہ یا گفتگو؟</text>
+    <text x="435" y="782">اجازت، رازداری، حفاظت اور انکار کا حق؟</text>
+    <text x="1165" y="782">معلومات کو کیسے سمجھیں اور موازنہ کریں گے؟</text>
+    <text x="435" y="1027">کیا نتیجہ ثابت نہیں کر سکے گا؟</text>
+    <text x="1165" y="1027">نتیجہ کس کو دیں گے؟ اگلا سوال کیا ہے؟</text>
+  </g>
+  <g stroke="#CBD5E1" stroke-width="2" fill="none">
+    <path d="M150 330 H720 M150 365 H720 M880 330 H1450 M880 365 H1450"/>
+    <path d="M150 575 H720 M150 610 H720 M880 575 H1450 M880 610 H1450"/>
+    <path d="M150 820 H720 M150 855 H720 M880 820 H1450 M880 855 H1450"/>
+    <path d="M150 1065 H720 M150 1100 H720 M880 1065 H1450 M880 1100 H1450"/>
+  </g>
+  <rect x="90" y="1160" width="1420" height="60" rx="16" fill="#172554"/>
+  <text x="800" y="1199" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">حساس معلومات نہ لیں؛ چھوٹے مطالعے سے بڑے معاشرتی دعوے ثابت نہ کریں۔</text>
+</svg>

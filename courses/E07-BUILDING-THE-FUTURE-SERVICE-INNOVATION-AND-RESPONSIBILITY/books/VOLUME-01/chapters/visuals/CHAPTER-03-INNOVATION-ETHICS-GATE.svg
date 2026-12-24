@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1150" viewBox="0 0 1600 1150" role="img" aria-labelledby="title desc">
+  <title id="title">جدت کی اخلاقی جانچ کے پانچ سوالات</title>
+  <desc id="desc">پانچ مرحلوں والا عمودی راستہ: مقصد، ذریعہ اور عمل، دینی و فقہی دائرہ، اثرات اور نقصان، جواب دہی۔ ہر مرحلے میں سوالات ہیں۔ واضح خطرے کی صورت میں کام روک کر جائزہ اور متعلقہ ماہر سے رجوع کریں۔</desc>
+  <defs>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#475569"/></marker>
+  </defs>
+  <rect width="1600" height="1150" fill="#F8FAFC"/>
+  <text x="800" y="75" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="48" font-weight="700" fill="#172554" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نئی جدت کو کیسے جانچیں؟</text>
+  <text x="800" y="126" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="24" fill="#475569" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">یہ ابتدائی اخلاقی جانچ ہے، فتویٰ نہیں</text>
+  <g stroke-width="3">
+    <rect x="250" y="170" width="1100" height="145" rx="24" fill="#DBEAFE" stroke="#1D4ED8"/>
+    <rect x="250" y="350" width="1100" height="145" rx="24" fill="#DCFCE7" stroke="#15803D"/>
+    <rect x="250" y="530" width="1100" height="145" rx="24" fill="#FEF3C7" stroke="#B45309"/>
+    <rect x="250" y="710" width="1100" height="145" rx="24" fill="#FCE7F3" stroke="#BE185D"/>
+    <rect x="250" y="890" width="1100" height="145" rx="24" fill="#E0E7FF" stroke="#4338CA"/>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="36" font-weight="700" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+    <text x="800" y="224" fill="#1E3A8A">1 — مقصد</text>
+    <text x="800" y="404" fill="#14532D">2 — ذریعہ اور عمل</text>
+    <text x="800" y="584" fill="#78350F">3 — دینی و فقہی دائرہ</text>
+    <text x="800" y="764" fill="#9D174D">4 — اثرات اور نقصان</text>
+    <text x="800" y="944" fill="#312E81">5 — جواب دہی</text>
+  </g>
+  <g font-family="Noto Sans Arabic, Arial, sans-serif" font-size="23" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+    <text x="800" y="270" fill="#1E3A8A">کون سی حقیقی ضرورت پوری ہوگی؟ مقصد جائز اور واضح ہے؟</text>
+    <text x="800" y="450" fill="#14532D">کیا طریقہ دیانت دار، محفوظ اور مجاز ہے؟</text>
+    <text x="800" y="630" fill="#78350F">کیا عبادت یا شرعی حکم متاثر ہوتا ہے؟ اہلِ علم سے پوچھیں۔</text>
+    <text x="800" y="810" fill="#9D174D">کس کو فائدہ یا نقصان ہوگا؟ حقوق اور رازداری محفوظ ہیں؟</text>
+    <text x="800" y="990" fill="#312E81">غلطی، شکایت یا نقصان کی صورت میں کون اصلاح کرے گا؟</text>
+  </g>
+  <g stroke="#475569" stroke-width="5" fill="none" marker-end="url(#arr)">
+    <path d="M800 316 V344"/><path d="M800 496 V524"/><path d="M800 676 V704"/><path d="M800 856 V884"/>
+  </g>
+  <rect x="250" y="1060" width="1100" height="62" rx="16" fill="#172554"/>
+  <text x="800" y="1100" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">خطرہ یا شرعی ابہام ہو تو کام روکیں، تحقیق کریں اور متعلقہ ماہر سے رجوع کریں۔</text>
+</svg>
