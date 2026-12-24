@@ -1,11 +1,30 @@
 # Lesson 07 — Aqida, Kalam and Sunni Intellectual Engagements
+# سبق 07 — عقیدہ، علمِ کلام اور علمی اختلاف
 
-Ahmad Raza's theological writing belongs to a wider South Asian Sunni intellectual environment. It engaged questions of creed, Prophetic status, religious language, scholarly authority and contested statements. Establish what a text says, what question it addresses, which authorities it cites and how it was received.
+**E03 · Chapter 11 · Part III · expanded Urdu-first lesson**
 
-Kalam is disciplined theological reasoning. It may use textual evidence, linguistic analysis, logical argument and inherited doctrinal formulations. A theological treatise is not the same genre as a legal fatwa, poem or biographical anecdote.
+### علمِ کلام کا تعارف
 
-Husam al-Haramayn is an important and controversial text. Study its historical setting: the statements under discussion, scholars addressed, attestations, original text, replies and subsequent reception. Do not reproduce a polemical conclusion as the textbook's own voice. Detailed analysis of accusations of unbelief requires qualified theological review and careful attribution.
+علمِ کلام عقائد کے منظم علمی مطالعے اور ان کے استدلالی بیان سے متعلق ہے۔ اس میں نصوص، زبان، عقل، منطق اور سابقہ علمی تعبیرات سے مدد لی جا سکتی ہے۔ کلامی رسالہ، فقہی فتویٰ، سوانحی روایت اور نعتیہ شعر ایک ہی صنف نہیں ہیں۔ ہر صنف کے سوالات اور ثبوت کے معیار الگ ہوتے ہیں۔
 
-Distinguish an author's exact statement, an opponent's paraphrase, an editor's explanation, later community interpretation and a historian's analysis. These are separate layers.
+احمد رضا خان کی کلامی تحریروں میں عقائد، مقامِ رسول ﷺ، دینی زبان، علم، اختیار اور بعض متنازع عبارات کے معانی زیرِ بحث آتے ہیں۔ ان تحریروں کو پڑھتے وقت پہلے اصل سوال یا واقعہ معلوم کرنا چاہیے، پھر اصل عبارت، حوالہ جات، مصنف کا استدلال اور بعد کی تعبیرات دیکھنی چاہئیں۔
 
-**Questions:** What is kalam? Why read controversial treatises with the texts they address? How can takfir be studied historically without issuing a verdict?
+### حسام الحرمین اور متنازع متون
+
+حسام الحرمین ایک اہم اور متنازع متن ہے۔ اس کا مطالعہ صرف کسی مخالف یا حامی کے مختصر اقتباس سے نہیں ہونا چاہیے۔ اصل متن، مخاطب علما، زیرِ بحث عبارات، مصنف کے دلائل، تائیدی تحریروں، جوابات اور بعد کی علمی و سماجی قبولیت کو الگ الگ دیکھنا ضروری ہے۔
+
+کسی عبارت کے بارے میں حکم لگانے سے پہلے یہ جاننا لازم ہے کہ عبارت اصل ہے یا کسی دوسرے نے نقل کی، اس کا سیاق کیا ہے، اس میں استعمال ہونے والی اصطلاح کا متعین معنی کیا ہے، اور اس کی تعبیر پر اہلِ علم نے کیا بحث کی ہے۔ تکفیر کے مسائل عام درسی سرگرمی یا طالب علم کے ذاتی فیصلے کا موضوع نہیں۔ اس قسم کے موضوعات میں اہلِ سنت کے مستند اور اہل ماہرین کی نگرانی ضروری ہے۔
+
+### اختلاف کو تاریخ کے طور پر پڑھنا
+
+علمی اختلاف کا مطالعہ اس بات سے شروع ہوتا ہے کہ فریقین کس مسئلے پر متفق تھے اور اصل اختلاف کہاں تھا۔ کسی ایک گروہ کے مصنف کی عبارت کو دوسرے پورے گروہ کی اجتماعی سوچ قرار دینا درست نہیں۔ اسی طرح ایک عالم کے موقف کو اس کے ہر پیروکار کے ہر زمانے کے عمل پر منطبق نہیں کیا جا سکتا۔
+
+ایک متوازن محقق یہ سوال کرتا ہے: اصل عبارت کس نے لکھی؟ کب لکھی؟ کس کے جواب میں لکھی؟ مخاطب متن دستیاب ہے؟ جواب یا رد بھی موجود ہے؟ بعد کے مؤرخ نے اس بحث کو کس طرح بیان کیا؟ کیا کسی جدید تحقیق نے اصل دستاویزات کا موازنہ کیا؟
+
+### اس سبق کا خلاصہ
+
+علمی اختلاف کو سمجھنے کے لیے اصل عبارت، مکمل سیاق، اصطلاحات، مخاطب اور بعد کی قبولیت کا مطالعہ ضروری ہے۔ اس درسی کتاب کا مقصد تاریخی فہم ہے، کسی فرد یا جماعت کے ایمان کا فیصلہ کرنا نہیں۔ [P04، P07، S01، S02]
+
+**تحقیقی سرگرمی:** کسی متنازع رسالے کے بارے میں تین مختلف قسم کے ماخذ تلاش کریں: اصل متن، بعد کی سوانح یا جماعتی روایت، اور جدید علمی تحقیق۔ ان تینوں کے سوال اور مقصد میں فرق لکھیں۔
+
+---
