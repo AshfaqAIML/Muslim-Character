@@ -3,7 +3,7 @@
 
 **Course:** E04 — Islamic Civilisation: Knowledge, Institutions, Arts and Achievements  
 **Volume:** I of 3 — proposed allocation (D-03 remains open)  
-**Status:** Chapters 01–05 have initial Urdu-first working packages; Chapters 06–07 remain at outline stage; 0 approved manuscripts.
+**Status:** Chapters 01–06 have initial Urdu-first working packages; Chapter 07 remains at outline stage; 0 approved manuscripts.
 
 ## Chapter 01 — Understanding Civilisation
 
@@ -158,9 +158,39 @@ This chapter covers the historical development of mathematics and algebra, al-Kh
 
 **Status:** Twelve lesson readings, continuous Urdu-first edition, instructor guide, 26-entry preliminary source register, pending checklist and two SVG source files committed. All source entries remain UNVERIFIED; mathematics, history-of-science, Hanafi faraid, educational, Urdu, accessibility and publication reviews remain open. No DOCX/PDF or LMS integration is claimed.
 
+## Chapter 06 — Astronomy and Observatories
+
+This chapter covers observational astronomy, research institutions, the Maragha and Samarqand observatories, scholarly teams, instruments, zij tables, astrolabe technology, timekeeping and the historical distinction between astronomy and astrology.
+
+- [Standalone chapter README](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/README.md)
+- [Book plan and detailed contents](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition — three Parts, twelve lessons](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Preliminary source and verification register](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/SOURCE-REGISTER.md) — all 32 entries UNVERIFIED
+- [Instructor guide and answer key](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Pending-work checklist](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/PENDING-WORK.md)
+- [Observatory network map](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/VISUAL-OBSERVATORY-NETWORK-MAP.svg)
+- [Astrolabe anatomy diagram](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/VISUAL-ASTROLABE-ANATOMY.svg)
+
+### Individual lessons
+
+1. [Introduction to Astronomy](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/LESSON-01-INTRODUCTION-TO-ASTRONOMY.md)
+2. [Abbasid Observations and Translation](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/LESSON-02-ABBASID-OBSERVATIONS-AND-TRANSLATION.md)
+3. [Astronomers and Scholarly Communities](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/LESSON-03-ASTRONOMERS-AND-SCHOLARLY-COMMUNITIES.md)
+4. [Observatory as Institution](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/LESSON-04-OBSERVATORY-AS-INSTITUTION.md)
+5. [The Maragha Observatory and al-Tusi](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/LESSON-05-MARAGHA-OBSERVATORY-AND-TUSI.md)
+6. [Maragha Instruments and Measurement](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/LESSON-06-MARAGHA-INSTRUMENTS-AND-MEASUREMENT.md)
+7. [The Samarqand Observatory and Ulugh Beg](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/LESSON-07-SAMARKAND-OBSERVATORY-AND-ULUGH-BEG.md)
+8. [Zij and Astronomical Tables](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/LESSON-08-ZIJ-ASTRONOMICAL-TABLES.md)
+9. [Astrolabe: Anatomy and Use](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/LESSON-09-ASTROLABE-ANATOMY-AND-USE.md)
+10. [Quadrants, Globes and Instruments](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/LESSON-10-QUADRANTS-GLOBES-AND-INSTRUMENTS.md)
+11. [Astronomy and Daily Life](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/LESSON-11-ASTRONOMY-AND-DAILY-LIFE.md)
+12. [Astronomy, Astrology and Ethics](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/LESSON-12-ASTRONOMY-ASTROLOGY-AND-ETHICS.md)
+
+**Status:** Twelve individual Urdu-first lesson readings, continuous edition, instructor guide, 32-entry preliminary source register, pending checklist and two SVG source files committed. All source entries remain UNVERIFIED; historical, technical, specialist, educational, Urdu, accessibility and publication reviews remain open. No DOCX/PDF or LMS integration is claimed.
+
 ## Remaining Chapter Outlines
 
-- [Chapter 06 — Astronomy and Observatories](../chapter-outlines/CHAPTER-06-OUTLINE.md) — outline only
+- [Chapter 06 — Astronomy and Observatories](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/README.md) — initial three-part, twelve-lesson working package; see also [outline](../../chapter-outlines/CHAPTER-06-OUTLINE.md)
 - [Chapter 07 — Medicine and Hospitals](../chapter-outlines/CHAPTER-07-OUTLINE.md) — outline only
 
 ## Governance
