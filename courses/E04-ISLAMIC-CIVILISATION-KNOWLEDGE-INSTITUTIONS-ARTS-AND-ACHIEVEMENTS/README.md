@@ -2,10 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E04
 
-This is the E04 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the E04 course architecture and manuscript workspace. **Chapter 01 now has an initial Urdu-first working package**; Chapters 02–18 remain at outline stage. The package is a working draft only: it has not been source-verified, reviewed or approved for publication.
 
 ## Documents
 
@@ -15,6 +12,17 @@ teaching material.
 - [Volume I — Science, Mathematics and Medicine](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (7 chapter outlines)
 - [Volume II — Engineering, Technology and Institutions](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (5 chapter outlines)
 - [Volume III — Arts, Architecture, Literature and Global Knowledge Exchange](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (6 chapter outlines)
+
+## Chapter 01 — Understanding Civilisation
+
+- [Standalone book package](books/VOLUME-01/chapters/CHAPTER-01-UNDERSTANDING-CIVILISATION/README.md)
+- [Expanded Urdu-first reading edition](books/VOLUME-01/chapters/CHAPTER-01-UNDERSTANDING-CIVILISATION/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Instructor guide and answer key](books/VOLUME-01/chapters/CHAPTER-01-UNDERSTANDING-CIVILISATION/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/CHAPTER-01-UNDERSTANDING-CIVILISATION/SOURCE-REGISTER.md) — all entries UNVERIFIED
+- [Pending-work checklist](books/VOLUME-01/chapters/CHAPTER-01-UNDERSTANDING-CIVILISATION/PENDING-WORK.md)
+- [Volume I chapter index](books/VOLUME-01/chapters/README.md)
+
+**Progress:** 1/18 learner working manuscripts, 1/18 instructor answer keys, 1/18 preliminary source registers, 2 SVG source assets; 0 approved manuscripts. Source collation, specialist and educational review, Urdu proofing, SVG inspection, DOCX/PDF, LMS and publication gates remain open.
 
 ## Quick facts
 
