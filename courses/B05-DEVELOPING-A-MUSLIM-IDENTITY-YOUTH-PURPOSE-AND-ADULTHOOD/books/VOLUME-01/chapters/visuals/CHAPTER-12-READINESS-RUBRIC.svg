@@ -16,46 +16,46 @@
   </defs>
   <rect class="bg" width="1200" height="1500"/>
   <rect class="accent" x="0" y="0" width="1200" height="190"/>
-  <text class="heading" x="1140" y="82" text-anchor="end" direction="rtl">ذمہ دارانہ زندگی کی تیاری</text>
-  <text class="sub" x="1140" y="132" text-anchor="end" direction="rtl">پانچ میدان، ایک متوازن اور قابلِ نظرثانی منصوبہ</text>
+  <text class="heading" x="1140" y="82" text-anchor="start" direction="rtl">ذمہ دارانہ زندگی کی تیاری</text>
+  <text class="sub" x="1140" y="132" text-anchor="start" direction="rtl">پانچ میدان، ایک متوازن اور قابلِ نظرثانی منصوبہ</text>
 
   <g>
     <rect class="card" x="80" y="235" width="1040" height="190" rx="24"/>
     <circle cx="1050" cy="330" r="38" fill="#315f83"/><text class="number" x="1050" y="339" text-anchor="middle">1</text>
-    <text class="name" x="975" y="292" text-anchor="end" direction="rtl">ایمان اور دینی شعور</text>
-    <text class="body" x="975" y="342" text-anchor="end" direction="rtl">بنیادی علم حاصل کرنا، معتبر رہنمائی لینا، اور اپنے عمل کا جائزہ لینا۔</text>
-    <text class="small" x="975" y="385" text-anchor="end" direction="rtl">سوال: دینی سوال میں درست رہنمائی کہاں سے حاصل کروں گا؟</text>
+    <text class="name" x="975" y="292" text-anchor="start" direction="rtl">ایمان اور دینی شعور</text>
+    <text class="body" x="975" y="342" text-anchor="start" direction="rtl">بنیادی علم حاصل کرنا، معتبر رہنمائی لینا، اور اپنے عمل کا جائزہ لینا۔</text>
+    <text class="small" x="975" y="385" text-anchor="start" direction="rtl">سوال: دینی سوال میں درست رہنمائی کہاں سے حاصل کروں گا؟</text>
   </g>
   <g>
     <rect class="card" x="80" y="450" width="1040" height="190" rx="24"/>
     <circle cx="1050" cy="545" r="38" fill="#315f83"/><text class="number" x="1050" y="554" text-anchor="middle">2</text>
-    <text class="name" x="975" y="507" text-anchor="end" direction="rtl">علم اور فہم</text>
-    <text class="body" x="975" y="557" text-anchor="end" direction="rtl">تعلیم جاری رکھنا، سوال کرنا، معلومات کی تصدیق کرنا، اور اپنی حد پہچاننا۔</text>
-    <text class="small" x="975" y="600" text-anchor="end" direction="rtl">سوال: اگلا مفید علم یا مہارت کیا ہے؟</text>
+    <text class="name" x="975" y="507" text-anchor="start" direction="rtl">علم اور فہم</text>
+    <text class="body" x="975" y="557" text-anchor="start" direction="rtl">تعلیم جاری رکھنا، سوال کرنا، معلومات کی تصدیق کرنا، اور اپنی حد پہچاننا۔</text>
+    <text class="small" x="975" y="600" text-anchor="start" direction="rtl">سوال: اگلا مفید علم یا مہارت کیا ہے؟</text>
   </g>
   <g>
     <rect class="card" x="80" y="665" width="1040" height="190" rx="24"/>
     <circle cx="1050" cy="760" r="38" fill="#315f83"/><text class="number" x="1050" y="769" text-anchor="middle">3</text>
-    <text class="name" x="975" y="722" text-anchor="end" direction="rtl">کردار اور تعلقات</text>
-    <text class="body" x="975" y="772" text-anchor="end" direction="rtl">سچائی، امانت، وعدے، انصاف، عزت، اور غلطی کی اصلاح۔</text>
-    <text class="small" x="975" y="815" text-anchor="end" direction="rtl">سوال: میں تعلقات میں کون سا حق بہتر ادا کر سکتا ہوں؟</text>
+    <text class="name" x="975" y="722" text-anchor="start" direction="rtl">کردار اور تعلقات</text>
+    <text class="body" x="975" y="772" text-anchor="start" direction="rtl">سچائی، امانت، وعدے، انصاف، عزت، اور غلطی کی اصلاح۔</text>
+    <text class="small" x="975" y="815" text-anchor="start" direction="rtl">سوال: میں تعلقات میں کون سا حق بہتر ادا کر سکتا ہوں؟</text>
   </g>
   <g>
     <rect class="card" x="80" y="880" width="1040" height="190" rx="24"/>
     <circle cx="1050" cy="975" r="38" fill="#315f83"/><text class="number" x="1050" y="984" text-anchor="middle">4</text>
-    <text class="name" x="975" y="937" text-anchor="end" direction="rtl">عملی مہارتیں</text>
-    <text class="body" x="975" y="987" text-anchor="end" direction="rtl">وقت، گفتگو، مالی نظم، مسئلہ حل کرنا، اور مناسب پیشہ ورانہ مہارت۔</text>
-    <text class="small" x="975" y="1030" text-anchor="end" direction="rtl">سوال: کون سی ایک مہارت اگلے تین ماہ میں سیکھوں گا؟</text>
+    <text class="name" x="975" y="937" text-anchor="start" direction="rtl">عملی مہارتیں</text>
+    <text class="body" x="975" y="987" text-anchor="start" direction="rtl">وقت، گفتگو، مالی نظم، مسئلہ حل کرنا، اور مناسب پیشہ ورانہ مہارت۔</text>
+    <text class="small" x="975" y="1030" text-anchor="start" direction="rtl">سوال: کون سی ایک مہارت اگلے تین ماہ میں سیکھوں گا؟</text>
   </g>
   <g>
     <rect class="card" x="80" y="1095" width="1040" height="190" rx="24"/>
     <circle cx="1050" cy="1190" r="38" fill="#315f83"/><text class="number" x="1050" y="1199" text-anchor="middle">5</text>
-    <text class="name" x="975" y="1152" text-anchor="end" direction="rtl">خدمت اور معاشرتی حصہ داری</text>
-    <text class="body" x="975" y="1202" text-anchor="end" direction="rtl">محفوظ، باعزت اور مفید کام میں اپنی استطاعت کے مطابق حصہ لینا۔</text>
-    <text class="small" x="975" y="1245" text-anchor="end" direction="rtl">سوال: میں اپنے گھر یا معاشرے کے لیے کیا مفید کام کر سکتا ہوں؟</text>
+    <text class="name" x="975" y="1152" text-anchor="start" direction="rtl">خدمت اور معاشرتی حصہ داری</text>
+    <text class="body" x="975" y="1202" text-anchor="start" direction="rtl">محفوظ، باعزت اور مفید کام میں اپنی استطاعت کے مطابق حصہ لینا۔</text>
+    <text class="small" x="975" y="1245" text-anchor="start" direction="rtl">سوال: میں اپنے گھر یا معاشرے کے لیے کیا مفید کام کر سکتا ہوں؟</text>
   </g>
   <rect class="soft" x="80" y="1320" width="1040" height="115" rx="20"/>
-  <text class="name" x="1080" y="1365" text-anchor="end" direction="rtl">اپنا اگلا قدم منتخب کریں</text>
-  <text class="small" x="1080" y="1405" text-anchor="end" direction="rtl">ایک ترجیح لکھیں • مناسب مدد پہچانیں • جائزے کی تاریخ طے کریں</text>
+  <text class="name" x="1080" y="1365" text-anchor="start" direction="rtl">اپنا اگلا قدم منتخب کریں</text>
+  <text class="small" x="1080" y="1405" text-anchor="start" direction="rtl">ایک ترجیح لکھیں • مناسب مدد پہچانیں • جائزے کی تاریخ طے کریں</text>
   <text class="small" x="600" y="1470" text-anchor="middle" direction="rtl">یہ رہنمائی کا خاکہ ہے، ایمان کی درجہ بندی، کامیابی کا امتحان یا قانونی سند نہیں۔</text>
 </svg>
