@@ -168,12 +168,27 @@ Chapter 12 is developed as a three-part Urdu-first standalone book with twelve d
 
 **Status:** Expanded three-part, twelve-lesson learner manuscript committed. All sources remain UNVERIFIED; specialist review, Urdu proofreading, SVG validation/inspection, DOCX/PDF production, LMS integration and publication approval remain open.
 
+## Chapter 13 — Muslim Life in Modern South Asia
+
+Chapter 13 is developed as a three-part Urdu-first standalone book with twelve lessons on Partition, post-1947 state trajectories and South Asian Muslim diaspora life.
+
+- [Standalone book README](books/VOLUME-02/chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/README.md)
+- [Book plan and detailed table of contents](books/VOLUME-02/chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition](books/VOLUME-02/chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Source register](books/VOLUME-02/chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/SOURCE-REGISTER.md)
+- [Instructor guide](books/VOLUME-02/chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Pending work](books/VOLUME-02/chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/PENDING-WORK.md)
+- [Partition and migration schematic](books/VOLUME-02/chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/VISUAL-PARTITION-AND-MIGRATION-SCHEMATIC.svg)
+- [Three-states comparison](books/VOLUME-02/chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/VISUAL-THREE-STATES-COMPARISON.svg)
+
+**Status:** Expanded three-part, twelve-lesson learner manuscript committed. All sources remain UNVERIFIED; specialist, Urdu, visual/accessibility, DOCX/PDF, LMS and publication reviews remain open.
+
 ## Quick facts
 
 - Core textbook: *Islam in South Asia: Intellectual Heritage, Society and Historical Transformation*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 14–25 · Prerequisites: E01; E02 recommended
-- Course status: **Initial manuscript packages begun; 12/14 chapters have initial working packages; 0 approved manuscripts.**
+- Course status: **Initial manuscript packages begun; 13/14 chapters have initial working packages; 0 approved manuscripts.**
 
 ## Governance and open decisions
 
