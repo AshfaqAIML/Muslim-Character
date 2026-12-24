@@ -8,8 +8,8 @@
 </defs>
 <rect width="1200" height="1500" rx="40" fill="url(#bg)"/>
 <rect x="36" y="36" width="1128" height="210" rx="30" fill="url(#head)"/>
-<text x="1100" y="112" fill="#FFFFFF" font-size="46" font-weight="700" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">نوجوانی کا جذباتی طوفان</text>
-<text x="1100" y="173" fill="#D8E8EF" font-size="29" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">والدین کے لیے پانچ نرم اور عملی قدم</text>
+<text x="1100" y="112" fill="#FFFFFF" font-size="46" font-weight="700" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">نوجوانی کا جذباتی طوفان</text>
+<text x="1100" y="173" fill="#D8E8EF" font-size="29" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">والدین کے لیے پانچ نرم اور عملی قدم</text>
 <g transform="translate(80 275)">
   <path d="M85 78 C65 50 89 17 122 22 C138 -4 183 2 190 34 C226 28 247 58 230 84 C219 104 199 107 178 107 H112 C94 107 85 96 85 78Z" fill="#D8E5EC" stroke="#7896A7" stroke-width="5"/>
   <path d="M123 122 L111 149 M171 122 L159 149 M219 122 L207 149" stroke="#7394A5" stroke-width="8" stroke-linecap="round"/>
@@ -17,32 +17,32 @@
   <path d="M408 60 L430 79 L408 98" fill="none" stroke="#4A7884" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="500" cy="79" r="42" fill="#E9D7A9"/>
   <path d="M479 81 Q500 60 521 81 M486 96 Q500 105 514 96" fill="none" stroke="#7A6334" stroke-width="5" stroke-linecap="round"/>
-  <text x="1000" y="70" fill="#36596A" font-size="25" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">ہر کیفیت ایک جیسی نہیں؛ پہلے سمجھیں، پھر جواب دیں</text>
+  <text x="1000" y="70" fill="#36596A" font-size="25" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Arial, sans-serif">ہر کیفیت ایک جیسی نہیں؛ پہلے سمجھیں، پھر جواب دیں</text>
 </g>
-<g filter="url(#shadow)" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
   <rect x="70" y="455" width="1060" height="142" rx="24" fill="#FFFFFF"/>
   <circle cx="1045" cy="526" r="37" fill="#DDEBE9"/><text x="1045" y="540" font-size="36" font-weight="700" fill="#235D58" text-anchor="middle">۱</text>
-  <text x="970" y="505" font-size="32" font-weight="700" fill="#183B56" text-anchor="end" direction="rtl" unicode-bidi="plaintext">دیکھیں، مگر لیبل نہ لگائیں</text>
-  <text x="970" y="552" font-size="24" fill="#425866" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مزاج، نیند، دباؤ اور حالات میں تبدیلی کو غور سے دیکھیں؛ فوراً ضد یا بیماری نہ کہیں۔</text>
+  <text x="970" y="505" font-size="32" font-weight="700" fill="#183B56" text-anchor="start" direction="rtl" unicode-bidi="plaintext">دیکھیں، مگر لیبل نہ لگائیں</text>
+  <text x="970" y="552" font-size="24" fill="#425866" text-anchor="start" direction="rtl" unicode-bidi="plaintext">مزاج، نیند، دباؤ اور حالات میں تبدیلی کو غور سے دیکھیں؛ فوراً ضد یا بیماری نہ کہیں۔</text>
   <rect x="70" y="620" width="1060" height="142" rx="24" fill="#FFFFFF"/>
   <circle cx="1045" cy="691" r="37" fill="#E9E2F1"/><text x="1045" y="705" font-size="36" font-weight="700" fill="#59436F" text-anchor="middle">۲</text>
-  <text x="970" y="670" font-size="32" font-weight="700" fill="#183B56" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اپنا ردِعمل روکیں</text>
-  <text x="970" y="717" font-size="24" fill="#425866" text-anchor="end" direction="rtl" unicode-bidi="plaintext">چند سانسیں لیں؛ ضرورت ہو تو وقفہ مانگیں اور واپسی کا وقت طے کریں۔</text>
+  <text x="970" y="670" font-size="32" font-weight="700" fill="#183B56" text-anchor="start" direction="rtl" unicode-bidi="plaintext">اپنا ردِعمل روکیں</text>
+  <text x="970" y="717" font-size="24" fill="#425866" text-anchor="start" direction="rtl" unicode-bidi="plaintext">چند سانسیں لیں؛ ضرورت ہو تو وقفہ مانگیں اور واپسی کا وقت طے کریں۔</text>
   <rect x="70" y="785" width="1060" height="142" rx="24" fill="#FFFFFF"/>
   <circle cx="1045" cy="856" r="37" fill="#F5E8D2"/><text x="1045" y="870" font-size="36" font-weight="700" fill="#8B5E2A" text-anchor="middle">۳</text>
-  <text x="970" y="835" font-size="32" font-weight="700" fill="#183B56" text-anchor="end" direction="rtl" unicode-bidi="plaintext">پوری بات سنیں</text>
-  <text x="970" y="882" font-size="24" fill="#425866" text-anchor="end" direction="rtl" unicode-bidi="plaintext">درمیان میں فیصلہ نہ سنائیں؛ پوچھیں: “کیا میں نے تمہاری بات صحیح سمجھی؟”</text>
+  <text x="970" y="835" font-size="32" font-weight="700" fill="#183B56" text-anchor="start" direction="rtl" unicode-bidi="plaintext">پوری بات سنیں</text>
+  <text x="970" y="882" font-size="24" fill="#425866" text-anchor="start" direction="rtl" unicode-bidi="plaintext">درمیان میں فیصلہ نہ سنائیں؛ پوچھیں: “کیا میں نے تمہاری بات صحیح سمجھی؟”</text>
   <rect x="70" y="950" width="1060" height="142" rx="24" fill="#FFFFFF"/>
   <circle cx="1045" cy="1021" r="37" fill="#DCEAF3"/><text x="1045" y="1035" font-size="36" font-weight="700" fill="#265E7E" text-anchor="middle">۴</text>
-  <text x="970" y="1000" font-size="32" font-weight="700" fill="#183B56" text-anchor="end" direction="rtl" unicode-bidi="plaintext">پوچھیں، کس مدد کی ضرورت ہے؟</text>
-  <text x="970" y="1047" font-size="24" fill="#425866" text-anchor="end" direction="rtl" unicode-bidi="plaintext">“صرف سنوں، سوال پوچھوں یا حل سوچنے میں مدد دوں؟”</text>
+  <text x="970" y="1000" font-size="32" font-weight="700" fill="#183B56" text-anchor="start" direction="rtl" unicode-bidi="plaintext">پوچھیں، کس مدد کی ضرورت ہے؟</text>
+  <text x="970" y="1047" font-size="24" fill="#425866" text-anchor="start" direction="rtl" unicode-bidi="plaintext">“صرف سنوں، سوال پوچھوں یا حل سوچنے میں مدد دوں؟”</text>
   <rect x="70" y="1115" width="1060" height="142" rx="24" fill="#FFFFFF"/>
   <circle cx="1045" cy="1186" r="37" fill="#E3EBD9"/><text x="1045" y="1200" font-size="36" font-weight="700" fill="#45643A" text-anchor="middle">۵</text>
-  <text x="970" y="1165" font-size="32" font-weight="700" fill="#183B56" text-anchor="end" direction="rtl" unicode-bidi="plaintext">واپس رابطہ قائم کریں</text>
-  <text x="970" y="1212" font-size="24" fill="#425866" text-anchor="end" direction="rtl" unicode-bidi="plaintext">وقفے کے بعد وعدہ پورا کریں؛ ایک چھوٹا اگلا قدم مل کر طے کریں۔</text>
+  <text x="970" y="1165" font-size="32" font-weight="700" fill="#183B56" text-anchor="start" direction="rtl" unicode-bidi="plaintext">واپس رابطہ قائم کریں</text>
+  <text x="970" y="1212" font-size="24" fill="#425866" text-anchor="start" direction="rtl" unicode-bidi="plaintext">وقفے کے بعد وعدہ پورا کریں؛ ایک چھوٹا اگلا قدم مل کر طے کریں۔</text>
 </g>
 <rect x="70" y="1290" width="1060" height="145" rx="24" fill="#FFF2E8" stroke="#BC7442" stroke-width="3"/>
-<text x="1075" y="1340" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="27" font-weight="700" fill="#7C3F22" text-anchor="end" direction="rtl" unicode-bidi="plaintext">حفاظتی یاددہانی</text>
-<text x="1075" y="1385" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="23" fill="#603F32" text-anchor="end" direction="rtl" unicode-bidi="plaintext">خود کو نقصان، خودکشی، بدسلوکی یا فوری خطرے میں انتظار نہ کریں؛ محفوظ مدد حاصل کریں۔</text>
-<text x="1075" y="1418" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="19" fill="#603F32" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مسلسل پریشانی یا روزمرہ زندگی متاثر ہونے پر اہلِ ذہنی صحت سے رابطہ کریں۔</text>
+<text x="1075" y="1340" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="27" font-weight="700" fill="#7C3F22" text-anchor="start" direction="rtl" unicode-bidi="plaintext">حفاظتی یاددہانی</text>
+<text x="1075" y="1385" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="23" fill="#603F32" text-anchor="start" direction="rtl" unicode-bidi="plaintext">خود کو نقصان، خودکشی، بدسلوکی یا فوری خطرے میں انتظار نہ کریں؛ محفوظ مدد حاصل کریں۔</text>
+<text x="1075" y="1418" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="19" fill="#603F32" text-anchor="start" direction="rtl" unicode-bidi="plaintext">مسلسل پریشانی یا روزمرہ زندگی متاثر ہونے پر اہلِ ذہنی صحت سے رابطہ کریں۔</text>
 </svg>
