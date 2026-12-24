@@ -257,3 +257,13 @@ Influencers کبھی اپنے روزمرہ معمولات، گھر، جذبات�
 اس مسودے میں قرآن یا حدیث کا کوئی عربی متن، لفظی ترجمہ، حدیث نمبر، درجہ یا کسی عالم کا براہِ راست اقتباس شامل نہیں۔ سورۃ النور 24:30–31 اور نکاح/خاندان سے متعلق ممکنہ قرآنی مقامات صرف تحقیقی رہنما ہیں۔ ان کے منتخب مصحف، ترجمہ، تفسیر، فقہی حدود اور عمر کے مطابق اطلاق کی جانچ باقی ہے۔
 
 Parasocial تعلقات کے بارے میں 2026 کے ایک systematic review/meta-analysis کا خلاصہ احتیاط کے ساتھ استعمال کیا گیا ہے؛ یہ فرد کی تشخیص، سبب و نتیجہ یا ہر ثقافت/عمر پر یکساں اطلاق ثابت نہیں کرتا۔ تمام دینی ماخذ UNVERIFIED ہیں؛ قانونی، scholarly، educational/developmental، safeguarding، Urdu/Arabic، accessibility اور editorial review باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Boundary Rules Card](visuals/CHAPTER-08-BOUNDARY-RULES-CARD.svg)
+
+*بصری معاونت: Boundary Rules Card۔*
+
+![Diagram: Friendship Audit Sheet](visuals/CHAPTER-08-FRIENDSHIP-AUDIT-SHEET.svg)
+
+*بصری معاونت: Friendship Audit Sheet۔*

@@ -339,3 +339,13 @@ AI کا استعمال اس وقت زیادہ مفید ہے جب وہ انسان
 ---
 
 **نظرِ ثانی کی حالت:** کوئی قرآنی آیت، حدیث، ترجمہ یا کلاسیکی عبارت بطور براہِ راست اقتباس شامل نہیں۔ اسلامی اخلاق کے فریم کو عمومی اصولوں کی سطح پر رکھا گیا ہے؛ فقہی اطلاق اور تمام ماخذی و انسانی جائزے باقی ہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Ai Explainer Card](visuals/CHAPTER-10-AI-EXPLAINER-CARD.svg)
+
+*بصری معاونت: Ai Explainer Card۔*
+
+![Diagram: Stewardship Checklist](visuals/CHAPTER-10-STEWARDSHIP-CHECKLIST.svg)
+
+*بصری معاونت: Stewardship Checklist۔*

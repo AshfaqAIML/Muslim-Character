@@ -285,3 +285,13 @@ Age rating یا عمر کی درجہ بندی اس بات کا اشارہ دیت
 ---
 
 **نظرِ ثانی کی حالت:** تمام دینی حوالہ جات تحقیقی رہنما ہیں، براہِ راست اقتباس نہیں۔ فقہی، نفسیاتی، تعلیمی، عمر کے لحاظ سے موزونیت، اردو/عربی، رسائی، SVG rendering اور اشاعتی منظوری ابھی باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Entertainment Charter](visuals/CHAPTER-09-ENTERTAINMENT-CHARTER.svg)
+
+*بصری معاونت: Entertainment Charter۔*
+
+![Diagram: Gaming Ledger](visuals/CHAPTER-09-GAMING-LEDGER.svg)
+
+*بصری معاونت: Gaming Ledger۔*

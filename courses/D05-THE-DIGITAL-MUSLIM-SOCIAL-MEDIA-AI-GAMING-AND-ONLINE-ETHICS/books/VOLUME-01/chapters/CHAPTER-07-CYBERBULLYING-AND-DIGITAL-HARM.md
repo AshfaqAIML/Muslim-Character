@@ -283,3 +283,13 @@
 اس مسودے میں قرآن یا حدیث کا کوئی عربی متن، لفظی ترجمہ، حدیث نمبر، درجہ یا کسی عالم کا براہِ راست اقتباس شامل نہیں۔ سورۃ الحجرات 49:11–12، سورۃ الاحزاب 33:70 اور دیگر course-level references صرف تحقیقی رہنما ہیں۔
 
 UNICEF، UNESCO اور بھارت کے سرکاری cybercrime portal کے رہنما مواد کو ماخذی رجسٹر میں درج کیا گیا ہے۔ ان کے منتخب حصوں، موجودہ رسائی، مقامی قانونی اطلاق، ادارہ جاتی reporting اور safeguarding procedure کی نظرِ ثانی باقی ہے۔ تمام دینی حوالہ جات UNVERIFIED ہیں؛ یہ ابتدائی مسودہ کسی دینی، قانونی، طبی یا اشاعتی منظوری کا دعویٰ نہیں کرتا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Four Step Response Card](visuals/CHAPTER-07-FOUR-STEP-RESPONSE-CARD.svg)
+
+*بصری معاونت: Four Step Response Card۔*
+
+![Diagram: Safe Reporting Pathways](visuals/CHAPTER-07-SAFE-REPORTING-PATHWAYS.svg)
+
+*بصری معاونت: Safe Reporting Pathways۔*
