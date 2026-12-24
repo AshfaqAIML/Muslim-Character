@@ -24,7 +24,7 @@
 | C12-04 | کلاسیکی | شاہ ولی اللہ، *الفوز الكبير* | اصولِ تفسیر | عنوان شناخت؛ متعلقہ باب/صفحات باقی |
 | C12-05 | کلاسیکی | ابن الجزری، *النشر* | قراءات کے ماہرین کے لیے cross-reference | عنوان شناخت؛ تفصیل اس باب میں نہیں |
 | M12-01 | جدید تعارفی | Yousef Wahb، Yaqeen Institute | علوم القرآن کا تاریخی و علمی نقشہ | 2022، 11 دسمبر 2026 کو update؛ آن لائن متن دیکھا |
-| M12-02 | جدید تعارفی | Justin Parrott، Yaqeen Institute | نسخ کی تعریفوں اور اختلاف کی ابتدائی وضاحت | 2023، 30 جولائی 2024 update؛ آن لائن متن دیکھا |
+| M12-02 | جدید تعارفی | Yaqeen Institute، page credit: Anonymous Guest Author | نسخ کی تعریفوں اور اختلاف کی ابتدائی وضاحت | 2023، 30 جولائی 2024 update؛ آن لائن متن دیکھا |
 | M12-03 | ادارہ جاتی علمی | Jurnal Qiraat | قراءات، تجوید، رسم، علوم القرآن کے موضوعات | journal scope page checked |
 | M12-04 | فقہی/تفسیری تعارف | Shaykh Anas al-Musa، SeekersGuidance | محکم و متشابہ کی اصطلاحی پیچیدگی | 21 جولائی 2024؛ آن لائن جواب دیکھا |
 | M12-05 | جدید تعارفی | Omar Abdl-Haleem، Al-Jumuah | علوم القرآن کی دو سطحی اصطلاحی تعریف | آن لائن مضمون دیکھا |
@@ -152,9 +152,9 @@ https://yaqeeninstitute.org/read/paper/an-introduction-to-ulum-al-quran-the-fiel
 
 **جانچ کی حد:** آن لائن مضمون کا متعلقہ متن دیکھا گیا؛ کسی عبارت کو لفظاً نقل نہیں کیا گیا۔ اس مضمون کے تمام تاریخی/اصولی دعووں کو اہلِ تفسیر کی منظوری نہیں سمجھا جائے؛ منتخب کلاسیکی مصادر سے مزید collation اور منہج کی جانچ باقی ہے۔
 
-### M12-02 — Justin Parrott, “Abrogated Rulings in the Qur’an: Discerning their Divine Wisdom”
+### M12-02 — Yaqeen Institute, “Abrogated Rulings in the Qur’an: Discerning their Divine Wisdom”
 
-**ادارہ:** Yaqeen Institute۔  
+**ادارہ:** Yaqeen Institute؛ صفحے کے metadata میں مصنف “Anonymous Guest Author” درج ہے۔  
 **اشاعت:** 27 December 2023؛ صفحے کے مطابق 30 July 2024 کو updated۔  
 **آن لائن صفحہ:**  
 https://yaqeeninstitute.ca/read/paper/abrogated-rulings-in-the-quran-discerning-their-divine-wisdom
