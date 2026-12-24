@@ -302,6 +302,18 @@
 
 یہ الفاظ صرف ایک لمحے یا ایک تجربے کی وضاحت کرتے ہیں۔ یہ کسی مستقل شناخت، ایمان کے درجے یا اللہ تعالیٰ کے نزدیک مقام کا پیمانہ نہیں۔ آپ چاہیں تو یہ نوٹس نہ لکھیں؛ صرف ایک عملی قدم ذہن میں رکھنا بھی کافی ہے۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Practice Audit Sheet](visuals/CHAPTER-01-PRACTICE-AUDIT-SHEET.svg)
+
+*بصری معاونت: Practice Audit Sheet۔*
+
+![Diagram: Worship Tree Diagram](visuals/CHAPTER-01-WORSHIP-TREE-DIAGRAM.svg)
+
+*بصری معاونت: Worship Tree Diagram۔*
+
 ## ماخذی مطالعہ اور مزید رہنمائی
 
 ### قرآنی مطالعے کے مقامات

@@ -261,6 +261,18 @@ B04 کے منظور شدہ باب کے خاکے میں ایک حدیثِ قدس�
 
 اس جائزے کو نمبر، فیصد یا درجہ نہ دیں، اور کسی کو اسے دکھانے پر مجبور نہ کریں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Fasting Training Pyramid](visuals/CHAPTER-04-FASTING-TRAINING-PYRAMID.svg)
+
+*بصری معاونت: Fasting Training Pyramid۔*
+
+![Diagram: Voluntary Fasts Calendar](visuals/CHAPTER-04-VOLUNTARY-FASTS-CALENDAR.svg)
+
+*بصری معاونت: Voluntary Fasts Calendar۔*
+
 ## ماخذی رہنمائی اور تحقیق کی حالت
 
 باب کا بنیادی قرآنی حوالہ سورۂ البقرہ 2:183 ہے، جسے 2:184–187 کے سیاق میں پڑھنا ضروری ہے۔ حدیثی تحقیق کے لیے روزے کی خصوصی نسبت اور اجر سے متعلق صحیح بخاری و صحیح مسلم کے ڈیجیٹل locators، زبان اور عمل کی حفاظت سے متعلق ایک روایت، اور نفلی روزوں کے لیے پیر/جمعرات اور ایامِ بیض کے حوالہ جاتی مقامات درج کیے گئے ہیں۔
