@@ -2,7 +2,7 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A04
 
-This workspace began as a planning-only course architecture. **The first eight learner manuscripts are now drafted:** Volume I, Chapters 01–08, each with a separate answer key and chapter source register. The remaining five chapters are still outline-only. The new chapter is an editorial draft, not scholarly approval or publication-ready material.
+This workspace began as a planning-only course architecture. **The first nine learner manuscripts are now drafted:** Volume I, Chapters 01–09, each with a separate answer key and chapter source register. The remaining four chapters are still outline-only. The new chapter is an editorial draft, not scholarly approval or publication-ready material.
 
 ## Documents
 
