@@ -20,14 +20,16 @@
 ## حضرت عمر رضی اللہ عنہ اور اسلامی انتظامی تاریخ
 - [ ] U-01 بیت المال، دیوان، سرکاری تنخواہوں، علاقائی خزانے اور حسابی ریکارڈ سے متعلق کلاسیکی عربی مآخذ شناخت کریں۔
 - [ ] Abu Yusuf، Kitab al-Kharaj؛ Abu Ubayd، Kitab al-Amwal؛ al-Baladhuri اور دوسرے متعلقہ مآخذ کے درست ابواب/متن/edition collate کریں۔
-- [ ] حضرت عمر رضی اللہ عنہ کے اہلکاروں کے اثاثوں کے ریکارڈ، غیر معمولی اضافے کی جانچ اور عوامی شکایات کی سماعت کے ہر واقعے کی الگ source-critical تحقیق کریں۔
+- [ ] حضرت عمر رضی اللہ عنہ کے اہلکاروں کے اثاثوں کے ریکارڈ، غیر معمولی اضافے کی جانچ، تقرری کے عہد/شرائط اور عوامی شکایات کی سماعت کے ہر واقعے کی الگ source-critical تحقیق کریں۔
+- [ ] “officials' oath” کے لیے کسی ایک universal text کا دعویٰ نہ کریں؛ ہر منسوب wording کو اصل عربی ماخذ اور edition سے verify کریں۔
 - [ ] Adil Rasheed، Political Islam (2024)، p. 66 کے administrative account کو secondary lead کے طور پر استعمال کریں؛ underlying references کی اصل ماخذ سے جانچ کریں۔
 - [ ] عبدالاعزیز الدوری، Early Islamic Institutions کی منتخب edition، publisher، year اور متعلقہ صفحات درج کریں۔
 - [ ] کسی تاریخی مالی ریکارڈ کو جدید public information law، کھلے بجٹ یا آزاد audit کا مساوی نہ کہیں۔
 
 ## قاضی، مظالم اور حسبہ
 - [ ] U-02 Mohammad Fadel، “al-Qadi,” Oxford Handbook of Islamic Law (2016)، pp. 301–326 کے مکمل chapter اور bibliography کا مطالعہ کریں۔
-- [ ] قاضی کی مجلس، گواہی، تحریری ریکارڈ، محفوظ archives اور عوامی رسائی کو الگ موضوعات کے طور پر دیکھیں۔
+- [ ] قاضی کی مجلس، public sittings، فریقین کی سماعت، گواہی، تحریری ریکارڈ، محفوظ archives اور عوامی رسائی کو الگ موضوعات کے طور پر دیکھیں۔
+- [ ] اس بات کی تصدیق کریں کہ منتخب تاریخی زمانے میں کون سی سماعت عام تھی اور کون سی معلومات محدود؛ پورے ابتدائی دور کے لیے عمومی دعویٰ نہ کریں۔
 - [ ] U-03 Mathieu Tillier، “The Mazalim in Historiography,” Oxford Handbook of Islamic Law (2015)، pp. 357–380 کے مکمل متن اور cited primary sources کی جانچ کریں۔
 - [ ] U-04 عباسی دور کے مظالم اور قاضی سے متعلق chapter کی مکمل bibliographic details اور underlying sources collate کریں۔
 - [ ] U-05 حسبہ/محتسب کی مخصوص فاطمی مثال کو دیگر ادوار سے عمومی نہ کریں؛ مکمل article metadata، methods اور primary sources چیک کریں۔
