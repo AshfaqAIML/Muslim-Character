@@ -18,7 +18,7 @@ This workspace began as a planning-only course architecture. **The first eight l
 - Core textbook: *The Qur'an: Its Revelation, Preservation, Structure and Sciences*
 - Planned volumes: 1 · Planned chapters: 13
 - Target age: 10–18 · Prerequisites: Ability to read or receive guided support in Arabic
-- Status: **First manuscript draft started — 8 / 13 chapters drafted; review gates open**
+- Status: **First manuscript draft started — 9 / 13 chapters drafted; review gates open**
 
 ## Current manuscript
 
@@ -48,6 +48,10 @@ This workspace began as a planning-only course architecture. **The first eight l
 - [Chapter 08 — Introduction to Qira'at](books/VOLUME-01/chapters/CHAPTER-08-INTRODUCTION-TO-QIRAAT.md)
 - [Chapter 08 separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
 - [Chapter 08 source register](books/VOLUME-01/reviews/CHAPTER-08-SOURCE-REGISTER_v1.0.md)
+
+- [Chapter 09 — Tajwid and Correct Recitation](books/VOLUME-01/chapters/CHAPTER-09-TAJWID-AND-CORRECT-RECITATION.md)
+- [Chapter 09 separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Chapter 09 source register](books/VOLUME-01/reviews/CHAPTER-09-SOURCE-REGISTER_v1.0.md)
 
 **Status:** First editorial draft. Printed-source collation, specialist scholarly review, educational review, proofreading and publication approval remain pending.
 
