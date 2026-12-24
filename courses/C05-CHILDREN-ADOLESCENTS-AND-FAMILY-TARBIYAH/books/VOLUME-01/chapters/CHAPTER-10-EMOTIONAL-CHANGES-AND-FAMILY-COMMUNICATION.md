@@ -297,3 +297,13 @@
 - شناخت اور خود احترامی کا تفصیلی موضوع C05 Chapter 08؛ ڈیجیٹل واقعات کی حفاظت Chapter 09؛ اور بدسلوکی، disclosure، تحفظ اور reporting کا تفصیلی طریقہ Chapter 12 کے دائرے میں ہے۔
 - تعلیمی، developmental/psychological، clinical referral، safeguarding، Urdu/Arabic، scholarly، editorial اور SVG accessibility reviews ابھی باقی ہیں۔
 - کسی مذہبی، طبی، قانونی یا اشاعتی منظوری کا دعویٰ نہیں کیا جاتا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Repair Ritual Card](visuals/CHAPTER-10-REPAIR-RITUAL-CARD.svg)
+
+*بصری معاونت: Repair Ritual Card۔*
+
+![Diagram: Teen Storm Guide](visuals/CHAPTER-10-TEEN-STORM-GUIDE.svg)
+
+*بصری معاونت: Teen Storm Guide۔*

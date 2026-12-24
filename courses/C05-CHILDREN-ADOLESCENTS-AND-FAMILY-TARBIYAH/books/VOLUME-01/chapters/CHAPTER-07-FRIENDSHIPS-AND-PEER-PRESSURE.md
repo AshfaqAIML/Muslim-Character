@@ -244,3 +244,13 @@ UNICEF India کی والدین کے لیے رہنمائی نوجوانوں کو 
 - **میزبانی (Hosting):** گھر یا محفوظ جگہ پر دوستوں کی عزت و حفاظت کے ساتھ ملاقات کا انتظام۔
 - **نشہ آور اشیا (Substances):** ایسی اشیا جو دماغ یا جسم پر اثر ڈالیں اور صحت/قانونی خطرات پیدا کرسکتی ہوں؛ اس باب میں ان کے استعمال کی ہدایات نہیں دی جاتیں۔
 - **Professional support:** تربیت یافتہ counselor، clinician یا علاج/بحالی کی مناسب خدمت سے مدد۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Open Door Agreement](visuals/CHAPTER-07-OPEN-DOOR-AGREEMENT.svg)
+
+*بصری معاونت: Open Door Agreement۔*
+
+![Diagram: Pressure Scenario Cards](visuals/CHAPTER-07-PRESSURE-SCENARIO-CARDS.svg)
+
+*بصری معاونت: Pressure Scenario Cards۔*

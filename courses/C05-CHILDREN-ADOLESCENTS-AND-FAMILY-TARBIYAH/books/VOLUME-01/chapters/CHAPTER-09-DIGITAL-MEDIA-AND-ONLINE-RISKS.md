@@ -313,3 +313,13 @@ Attention economy اور digital addiction کی تفصیلی بحث D05 کے Cha
 - **Disinformation:** جان بوجھ کر پھیلائی گئی گمراہ کن معلومات۔
 - **Pause-before-share:** کسی خبر، تصویر یا پیغام کو آگے بھیجنے سے پہلے توقف اور تصدیق کی عادت۔
 - **Digital rest period / Screen-free time:** غیر ضروری اسکرین استعمال سے طے شدہ وقفہ؛ اس سے کوئی خاص شرعی عبادت مراد نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Digital Risk Map](visuals/CHAPTER-09-DIGITAL-RISK-MAP.svg)
+
+*بصری معاونت: Digital Risk Map۔*
+
+![Diagram: Family Media Agreement](visuals/CHAPTER-09-FAMILY-MEDIA-AGREEMENT.svg)
+
+*بصری معاونت: Family Media Agreement۔*

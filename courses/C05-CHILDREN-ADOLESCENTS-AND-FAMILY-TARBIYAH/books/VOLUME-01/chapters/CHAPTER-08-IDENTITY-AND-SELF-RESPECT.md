@@ -271,3 +271,13 @@ Strengths Discovery Sheet استعمال کریں۔ نوجوان:
 - **رول ماڈل (Role model):** ایسا شخص جس کے کسی قابلِ قدر عمل، کردار یا خدمت سے سیکھا جاسکے؛ کوئی انسان بے خطا نہیں۔
 - **حوصلہ افزائی (Encouragement):** حقیقی کوشش، پیش رفت، کردار یا ذمہ داری کو واضح انداز میں سراہنا۔
 - **Strengths-and-identity session:** والدین اور نوجوان کی باہمی گفتگو جس میں شناخت، اقدار، دلچسپیوں اور صلاحیتوں پر رضاکارانہ غور کیا جائے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Identity Worlds Diagram](visuals/CHAPTER-08-IDENTITY-WORLDS-DIAGRAM.svg)
+
+*بصری معاونت: Identity Worlds Diagram۔*
+
+![Diagram: Strengths Discovery Sheet](visuals/CHAPTER-08-STRENGTHS-DISCOVERY-SHEET.svg)
+
+*بصری معاونت: Strengths Discovery Sheet۔*

@@ -219,3 +219,13 @@
 - **محفوظ بالغ (Safe adult):** ایسا ذمہ دار بالغ جو بچے کی بات سن سکے، اسے الزام نہ دے اور ضروری مدد تک پہنچائے۔
 - **Disclosure:** کسی مشکل، نقصان یا بدسلوکی کے بارے میں قابلِ اعتماد شخص کو بتانا۔
 - **Same-gender guidance:** جہاں مناسب ہو ہم جنس قابلِ اعتماد اور اہل رہنما سے حساس سوال کرنے کی سہولت۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Haya Dignity Card](visuals/CHAPTER-06-HAYA-DIGNITY-CARD.svg)
+
+*بصری معاونت: Haya Dignity Card۔*
+
+![Diagram: Privacy Protocol List](visuals/CHAPTER-06-PRIVACY-PROTOCOL-LIST.svg)
+
+*بصری معاونت: Privacy Protocol List۔*
