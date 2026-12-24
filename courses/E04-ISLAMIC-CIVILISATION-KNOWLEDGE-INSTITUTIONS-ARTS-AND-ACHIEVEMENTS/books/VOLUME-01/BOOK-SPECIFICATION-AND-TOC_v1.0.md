@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Chapter 01 has an initial Urdu-first working package committed; Chapters 02–07 remain outline-only.** No chapter has scholarly or publication approval. All source and review gates remain open.
 
 ## Book Identity
 
@@ -43,6 +43,14 @@ Identify significant Muslim intellectual contributions; explain major institutio
 7. [Medicine and Hospitals.](chapter-outlines/CHAPTER-07-OUTLINE.md)
 
 Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 and must not be renumbered or retitled without a curriculum-owner decision.
+
+## Current working-manuscript status
+
+- Chapter 01 — *Understanding Civilisation*: initial three-part, twelve-lesson Urdu-first package committed; source and review gates pending. See [Volume I chapter index](chapters/README.md).
+- Chapters 02–07: outline-only; no learner manuscript packages committed.
+- Volume I: 1/7 initial working packages; 0 approved manuscripts.
+
+This status records working drafts only. It does not imply curriculum-owner approval of the proposed volume boundary or parts grouping.
 
 ## Source and Reference Requirements
 
