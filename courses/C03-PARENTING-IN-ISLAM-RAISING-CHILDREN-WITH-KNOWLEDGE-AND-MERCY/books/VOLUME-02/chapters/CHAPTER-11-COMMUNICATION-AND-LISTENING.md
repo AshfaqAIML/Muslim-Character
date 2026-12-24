@@ -404,3 +404,13 @@
 - **Accessibility:** دونوں SVGs کے screen-reader titles/descriptions شامل؛ visual contrast، scalable rendering اور reader QA باقی۔
 - **ادارتی منظوری:** باقی۔
 - **اشاعت:** منظور نہیں؛ کوئی publication approval implied نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Listening Skills Card](visuals/CHAPTER-11-LISTENING-SKILLS-CARD.svg)
+
+*بصری معاونت: Listening Skills Card۔*
+
+![Diagram: No Explosion Promise Certificate](visuals/CHAPTER-11-NO-EXPLOSION-PROMISE-CERTIFICATE.svg)
+
+*بصری معاونت: No Explosion Promise Certificate۔*

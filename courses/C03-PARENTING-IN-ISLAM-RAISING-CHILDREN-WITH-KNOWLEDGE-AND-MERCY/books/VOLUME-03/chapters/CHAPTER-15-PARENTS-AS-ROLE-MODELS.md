@@ -283,3 +283,13 @@
 - **اشاعتی منظوری:** نہیں دی گئی۔
 
 یہ ابتدائی مسودہ ہے، ماہرین کی منظوری یا اشاعت کے لیے تیار نسخہ نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Model Audit Sheet](visuals/CHAPTER-15-MODEL-AUDIT-SHEET.svg)
+
+*بصری معاونت: Model Audit Sheet۔*
+
+![Diagram: Repair Conversation Guide](visuals/CHAPTER-15-REPAIR-CONVERSATION-GUIDE.svg)
+
+*بصری معاونت: Repair Conversation Guide۔*

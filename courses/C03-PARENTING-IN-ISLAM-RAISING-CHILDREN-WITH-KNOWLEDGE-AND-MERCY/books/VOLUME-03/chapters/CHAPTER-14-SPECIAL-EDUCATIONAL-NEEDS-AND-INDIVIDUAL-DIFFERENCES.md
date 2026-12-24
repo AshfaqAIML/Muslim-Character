@@ -326,3 +326,13 @@ Respite کا مطلب بچے کو غیرمحفوظ فرد کے حوالے کرن
 - **اشاعتی منظوری:** نہیں دی گئی۔
 
 یہ ابتدائی مسودہ ہے، ماہرین کی منظوری یا اشاعت کے لیے تیار نسخہ نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Sibling Care Checklist](visuals/CHAPTER-14-SIBLING-CARE-CHECKLIST.svg)
+
+*بصری معاونت: Sibling Care Checklist۔*
+
+![Diagram: Special Needs Support Map](visuals/CHAPTER-14-SPECIAL-NEEDS-SUPPORT-MAP.svg)
+
+*بصری معاونت: Special Needs Support Map۔*

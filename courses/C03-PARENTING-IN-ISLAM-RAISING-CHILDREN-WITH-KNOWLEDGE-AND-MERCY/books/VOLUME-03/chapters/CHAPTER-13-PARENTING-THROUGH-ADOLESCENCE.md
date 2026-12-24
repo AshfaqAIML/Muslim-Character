@@ -279,3 +279,13 @@
 - **اشاعتی منظوری:** نہیں دی گئی۔
 
 یہ ابتدائی مسودہ ہے، ماہرین کی منظوری یا اشاعت کے لیے تیار نسخہ نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Teen World Guide](visuals/CHAPTER-13-TEEN-WORLD-GUIDE.svg)
+
+*بصری معاونت: Teen World Guide۔*
+
+![Diagram: Written Family Agreement Template](visuals/CHAPTER-13-WRITTEN-FAMILY-AGREEMENT-TEMPLATE.svg)
+
+*بصری معاونت: Written Family Agreement Template۔*

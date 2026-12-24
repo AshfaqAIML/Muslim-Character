@@ -432,3 +432,13 @@ WHO کی drowning prevention اور road-safety guidance، UNICEF کی online ch
 - **Accessibility:** SVG screen-reader titles/descriptions شامل؛ contrast، scalable rendering اور reader QA باقی۔
 - **ادارتی منظوری:** باقی۔
 - **اشاعت:** منظور نہیں؛ کوئی scholarly, clinical, legal یا publication approval implied نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Safe Adults List Template](visuals/CHAPTER-12-SAFE-ADULTS-LIST-TEMPLATE.svg)
+
+*بصری معاونت: Safe Adults List Template۔*
+
+![Diagram: Safety Teaching Cards](visuals/CHAPTER-12-SAFETY-TEACHING-CARDS.svg)
+
+*بصری معاونت: Safety Teaching Cards۔*
