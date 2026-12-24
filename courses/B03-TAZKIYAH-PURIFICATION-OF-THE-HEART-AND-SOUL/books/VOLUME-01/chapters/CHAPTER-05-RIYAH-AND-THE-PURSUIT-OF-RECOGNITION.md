@@ -189,6 +189,18 @@
 | نیت کی تجدید | اپنے ارادے کو دوبارہ درست کرنا |
 | پوشیدہ نیکی | ایسا اچھا کام جسے بلا ضرورت لوگوں کے سامنے نہ لایا جائے |
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Anonymity Challenge Card](visuals/CHAPTER-05-ANONYMITY-CHALLENGE-CARD.svg)
+
+*بصری معاونت: Anonymity Challenge Card۔*
+
+![Diagram: Riyah Reflection Checklist](visuals/CHAPTER-05-RIYAH-REFLECTION-CHECKLIST.svg)
+
+*بصری معاونت: Riyah Reflection Checklist۔*
+
 ## مزید مطالعہ اور حوالہ جاتی حد
 
 اس باب کے لیے قرآن مجید کے ممکنہ موضوعاتی مقامات میں البقرۃ 2:264، النساء 4:142، الماعون 107:4–6 اور الکہف 18:110 شامل ہیں۔ یہ فی الحال تحقیقی مقامات ہیں، لفظی اقتباس یا ترجمہ نہیں۔ منتخب مصحف، کنزالایمان کے متعین مطبوعہ نسخے اور متعلقہ تفاسیر سے آیت، سیاق، ترجمہ اور تشریح کی تصدیق لازم ہے۔

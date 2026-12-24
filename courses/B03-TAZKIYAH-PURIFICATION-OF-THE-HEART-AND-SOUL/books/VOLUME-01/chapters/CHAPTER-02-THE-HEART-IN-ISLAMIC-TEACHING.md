@@ -185,6 +185,18 @@
 - کون سی معتبر تفسیر اور کون سا سیاق دیکھا جائے گا؟
 - آیت کس محدود دعوے کی تائید کرتی ہے، اور کن دعووں کو ثابت نہیں کرتی؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Heart States Diagram](visuals/CHAPTER-02-HEART-STATES-DIAGRAM.svg)
+
+*بصری معاونت: Heart States Diagram۔*
+
+![Diagram: Private Heart Journal](visuals/CHAPTER-02-PRIVATE-HEART-JOURNAL.svg)
+
+*بصری معاونت: Private Heart Journal۔*
+
 ## استعمال شدہ اور زیرِ تحقیق مراجع
 
 اس ابتدائی مسودے میں کوئی عربی آیت، ترجمہ، حدیث، دعا، حدیث نمبر، درجہ، راوی، عالم کا لفظی قول یا صفحہ نمبر نقل نہیں کیا گیا۔ تمام قرآنی اور حدیثی حوالے تحقیقی مقامات ہیں۔ تفصیل الگ **Chapter 02 Preliminary Source Register** میں درج ہے۔

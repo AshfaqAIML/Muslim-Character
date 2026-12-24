@@ -220,6 +220,18 @@
 - متعلقہ شرح اور حدیثی ماہر کی وضاحت؛
 - روایت سے کون سا دعویٰ ثابت ہوتا ہے اور کون سا دعویٰ اس سے ثابت نہیں ہوتا۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Intention Lens Diagram](visuals/CHAPTER-03-INTENTION-LENS-DIAGRAM.svg)
+
+*بصری معاونت: Intention Lens Diagram۔*
+
+![Diagram: Motive Audit Sheet](visuals/CHAPTER-03-MOTIVE-AUDIT-SHEET.svg)
+
+*بصری معاونت: Motive Audit Sheet۔*
+
 ## استعمال شدہ اور زیرِ تحقیق مراجع
 
 اس ابتدائی مسودے میں کوئی عربی آیت، ترجمہ، حدیث، دعا، حدیث نمبر، درجہ، راوی، عالم کا لفظی قول یا صفحہ نمبر نقل نہیں کیا گیا۔ تمام قرآنی اور حدیثی حوالے تحقیقی مقامات ہیں۔ تفصیل الگ **Chapter 03 Preliminary Source Register** میں درج ہے۔

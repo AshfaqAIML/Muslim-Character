@@ -184,6 +184,18 @@
 
 اس باب میں دیے گئے کسی ایک قرآنی حوالہ کو منتخب کریں۔ منتخب مطبوعہ مصحف، کنزالایمان اور معتبر تفسیر میں اس کا متن، ترجمہ، سیاق اور دعوے سے تعلق کیسے جانچا جائے گا؟ طالب علم سے غیر مصدقہ عربی متن یاد کرنے کا مطالبہ نہ کیا جائے۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: States Of The Nafs Diagram](visuals/CHAPTER-01-STATES-OF-THE-NAFS-DIAGRAM.svg)
+
+*بصری معاونت: States Of The Nafs Diagram۔*
+
+![Diagram: Tazkiyah Learning Journey](visuals/CHAPTER-01-TAZKIYAH-LEARNING-JOURNEY.svg)
+
+*بصری معاونت: Tazkiyah Learning Journey۔*
+
 ## استعمال شدہ اور زیرِ تحقیق مراجع
 
 اس ابتدائی مسودے میں کوئی عربی آیت، ترجمہ، حدیث، حدیث نمبر، درجہ، عالم کا لفظی قول یا صفحہ نمبر نقل نہیں کیا گیا۔ قرآنی حوالہ جات صرف تحقیقی locators ہیں۔ تفصیلی فہرست اور verification status الگ **Chapter 01 Preliminary Source Register** میں درج ہے۔
