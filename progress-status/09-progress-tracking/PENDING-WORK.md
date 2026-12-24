@@ -1,3 +1,11 @@
+# E04 — Chapter 04 initial working book package — 24 December 2026
+
+The Urdu-first package on *Libraries and Centres of Learning* contains three Parts and twelve lessons on the historical library as an institution; the evidence for Bayt al-Hikma; Córdoba and al-Hakam II; Fatimid Cairo and Dar al-Ilm; waqf and private collections; mosque libraries, madrasas and learning circles; hospitals; observatories and instrument workshops; papermaking; urban learning clusters; and the madrasa/European university and ijazah/degree comparisons. It treats collection-size figures as claims requiring source review, distinguishes institutions by time and place, and avoids assuming direct institutional equivalence or transfer. Two SVG source assets are committed; render checks remain pending. All 24 source-register entries are UNVERIFIED.
+
+**E04 progress after Chapter 04:** 4/18 learner working manuscripts; 4/18 instructor guides/answer keys; 4/18 preliminary source registers; 8 SVG source assets; **0 approved manuscripts**. Chapters 05–18 remain outline-only. No DOCX/PDF or LMS integration is claimed.
+
+---
+
 # E04 — Chapter 03 initial working book package — 24 December 2026
 
 The Urdu-first package on *The Translation Movement* contains three Parts and twelve lessons covering the multilingual background, Abbasid patrons and Bayt al-Hikma debate, translator communities, Hunayn's method, the Bukhtishu family, the economics and quality control of translation, Arabic scientific language and a modern knowledge-transfer programme. It avoids presenting Bayt al-Hikma as the sole translation centre and distinguishes the Bukhtishu family's medical and patronage roles from the translator role. Two SVG source assets are committed; render checks remain pending. All 20 source-register entries are UNVERIFIED.
