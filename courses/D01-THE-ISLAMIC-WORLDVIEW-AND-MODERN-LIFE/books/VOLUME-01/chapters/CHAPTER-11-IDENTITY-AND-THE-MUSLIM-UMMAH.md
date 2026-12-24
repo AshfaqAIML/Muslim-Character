@@ -495,3 +495,13 @@ diaspora یا بیرونِ وطن برادری کا تجربہ ہر جگہ ای�
 یہ ایک expanded first editorial draft ہے۔ آن لائن صفحات سے بعض تحقیقی مقامات دریافت اور ان کی بنیادی شناخت جانچی گئی ہے، مگر یہ منتخب مطبوعہ نسخوں کی collation، مکمل حدیثی تحقیق، اہلِ علم کی منظوری یا ادارتی clearance نہیں۔ تمام مذہبی حوالہ جات UNVERIFIED ہیں۔ خطبۂ حجۃ الوداع سے متعلق مشہور عبارت کو لفظ بہ لفظ حدیث کے طور پر نقل نہیں کیا گیا۔
 
 اہلِ سنت حنفی/Ahl-e-Sunnat/Barelvi اہلِ علم کی علمی نظرثانی، منتخب مصحف و اردو ترجمہ و تفسیر کی جانچ، حدیثی تخریج، شہریت و قانونی دائرے کی مقامی ماہر سے جانچ، قومیت و diaspora کے سماجی مطالعے کی academic review، اردو و عربی proofreading، تعلیمی، safeguarding، accessibility، تصویری اور ادارتی جانچ باقی ہیں۔ کوئی scholarly approval، فتویٰ، قانونی مشورہ یا publication clearance مراد نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Identity Layers Diagram](visuals/CHAPTER-11-IDENTITY-LAYERS-DIAGRAM.svg)
+
+*بصری معاونت: Identity Layers Diagram۔*
+
+![Diagram: Ummah Contribution Planner](visuals/CHAPTER-11-UMMAH-CONTRIBUTION-PLANNER.svg)
+
+*بصری معاونت: Ummah Contribution Planner۔*

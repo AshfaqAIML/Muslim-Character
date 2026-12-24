@@ -672,3 +672,13 @@ These sources support media-literacy and synthetic-content discussion, not a rel
 AI/media کے لیے UNESCO، NIST، C2PA، NeurIPS اور Stanford کے آن لائن صفحات کی ابتدائی جانچ کی گئی ہے۔ یہ technical review یا مکمل literature review نہیں۔ C2PA provenance کسی مواد کی فائل-تاریخ کے بارے میں مدد دے سکتی ہے، مگر بذاتِ خود دکھائے گئے واقعے کی سچائی ثابت نہیں کرتی۔ AI detector کے نتائج بھی قطعی authentication کا متبادل نہیں۔ کسی عملی technical claim کے لیے تازہ version، مخصوص tool، test context اور expert review کی ضرورت ہے۔
 
 تمام دینی ماخذ UNVERIFIED ہیں۔ اہلِ سنت حنفی/Ahl-e-Sunnat/Barelvi علمی نظرثانی، مطبوعہ مصادر کی تصدیق، Hadith verification، AI و میڈیا خواندگی کی تکنیکی جانچ، اردو/عربی proofreading، تعلیمی، ادارتی، safeguarding، accessibility اور final production review باقی ہیں۔ یہ مسودہ فتویٰ، تکنیکی فارنزک رپورٹ، نفسیاتی تشخیص، منظور شدہ نصاب یا اشاعت کی منظوری نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Contemporary Decision Worksheet](visuals/CHAPTER-12-CONTEMPORARY-DECISION-WORKSHEET.svg)
+
+*بصری معاونت: Contemporary Decision Worksheet۔*
+
+![Diagram: Six Part Worldview Framework](visuals/CHAPTER-12-SIX-PART-WORLDVIEW-FRAMEWORK.svg)
+
+*بصری معاونت: Six Part Worldview Framework۔*
