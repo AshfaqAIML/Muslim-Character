@@ -12,9 +12,9 @@
 | کام | تعداد | حیثیت |
 |---|---:|---|
 | منصوبہ بند ابواب | 13 | مقررہ TOC کے مطابق |
-| تفصیلی learner manuscripts | 1 / 13 | باب 01 کا پہلا مسودہ موجود |
-| الگ teacher answer keys | 1 / 13 | باب 01 کی پہلی کلید موجود |
-| باب وار source registers | 1 / 13 | باب 01 کا ابتدائی رجسٹر موجود |
+| تفصیلی learner manuscripts | 2 / 13 | باب 01 اور 02 کے پہلے مسودے موجود |
+| الگ teacher answer keys | 2 / 13 | باب 01 اور 02 کی الگ کلیدیں موجود |
+| باب وار source registers | 2 / 13 | باب 01 اور 02 کے ابتدائی رجسٹر موجود |
 | منتخب مطبوعہ مصحف سے تطبیق | 0 / 13 | ایڈیشن لاک باقی |
 | کنز الایمان کی طباعتی تطبیق | 0 / 13 | مخصوص ایڈیشن درج ہونا باقی |
 | تخصصی علمی جائزہ | 0 / 13 | نامزد reviewer اور تحریری فیصلہ درکار |
@@ -22,7 +22,7 @@
 | زبان و پروف ریڈنگ | 0 / 13 | مکمل نظرِ ثانی باقی |
 | اشاعت کے لیے منظور شدہ | 0 / 13 | کوئی باب منظور نہیں |
 
-## تیار شدہ باب
+## تیار شدہ ابواب
 
 ### باب 01 — قرآنِ کریم کیا ہے؟
 
@@ -32,13 +32,20 @@
 - [Chapter index](books/VOLUME-01/chapters/README.md)
 - [Planning-stage visual](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-01-REVELATION-AND-QURAN-HADITH-DISTINCTION.svg)
 
+### باب 02 — آغازِ وحی: غارِ حرا میں پہلی پکار
+
+- [Learner manuscript](books/VOLUME-01/chapters/CHAPTER-02-THE-BEGINNING-OF-REVELATION.md)
+- [Separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Source register](books/VOLUME-01/reviews/CHAPTER-02-SOURCE-REGISTER_v1.0.md)
+- [Planning-stage visual](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-02-FIRST-REVELATION-TIMELINE.svg)
+
 ## اگلا باب
 
-**باب 02 — The Beginning of Revelation / آغازِ وحی**
+**باب 03 — Prophet Muhammad ﷺ and the Revelation / رسول اللہ ﷺ اور نزولِ وحی**
 
-مقررہ outline: [CHAPTER-02-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-02-OUTLINE.md)
+مقررہ outline: [CHAPTER-03-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-03-OUTLINE.md)
 
-باب 02 لکھتے وقت باب 01 کی وحی، قرآن اور حدیث کی بنیادی اصطلاحات دوبارہ تفصیل سے نہ دہرائی جائیں؛ صرف ضرورت کے مطابق مختصر یاد دہانی دی جائے۔ اصل توجہ غارِ حرا، پہلی وحی کے واقعے، ابتدائی آیات، حضرت خدیجۃ الکبریٰ رضی اللہ عنہا کی تسلی اور ابتدائی تعلیمات پر ہو۔ واقعے کے ہر جزو کے لیے روایت اور ماخذ کی تحقیق لازمی ہے۔
+باب 03 میں باب 02 کے غارِ حرا کے واقعے کو دوبارہ تفصیل سے بیان نہ کیا جائے؛ صرف مختصر یاد دہانی دے کر توجہ رسول اللہ ﷺ کی تعلیم، وحی کے ابلاغ، قرآن کی تدریجی تعلیم اور نبوی ذمہ داریوں پر رکھی جائے۔
 
 ## کھلے کام
 
@@ -48,7 +55,7 @@
 - [ ] حدیثِ قدسی کی اصطلاحی وضاحت اہلِ تخصص سے چیک کرائیں۔
 - [ ] باب 01 کے کلاسیکی مصادر کی طبعات اور متعلقہ صفحات درج کریں۔
 - [ ] تعلیمی پائلٹ، اردو پروف ریڈنگ اور علمی جائزہ مکمل کریں۔
-- [ ] باب 02 کا مکمل مسودہ، الگ جوابی کلید اور source register تیار کریں۔
+- [ ] باب 02 کے مطبوعہ ماخذ، حدیثی نمبرنگ، وقفۂ وحی کی زمانی تطبیق اور متعلقہ علمی دعووں کی جانچ مکمل کریں۔
 
 ## حیثیت کے قواعد
 
