@@ -2,7 +2,7 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A04
 
-This workspace began as a planning-only course architecture. **The first five learner manuscripts are now drafted:** Volume I, Chapters 01–05, each with a separate answer key and chapter source register. The remaining eight chapters are still outline-only. The new chapter is an editorial draft, not scholarly approval or publication-ready material.
+This workspace began as a planning-only course architecture. **The first six learner manuscripts are now drafted:** Volume I, Chapters 01–06, each with a separate answer key and chapter source register. The remaining seven chapters are still outline-only. The new chapter is an editorial draft, not scholarly approval or publication-ready material.
 
 ## Documents
 
@@ -18,7 +18,7 @@ This workspace began as a planning-only course architecture. **The first five le
 - Core textbook: *The Qur'an: Its Revelation, Preservation, Structure and Sciences*
 - Planned volumes: 1 · Planned chapters: 13
 - Target age: 10–18 · Prerequisites: Ability to read or receive guided support in Arabic
-- Status: **First manuscript draft started — 5 / 13 chapters drafted; review gates open**
+- Status: **First manuscript draft started — 6 / 13 chapters drafted; review gates open**
 
 ## Current manuscript
 
@@ -37,6 +37,9 @@ This workspace began as a planning-only course architecture. **The first five le
 - [Chapter 05 — The Organisation of the Qur'an](books/VOLUME-01/chapters/CHAPTER-05-THE-ORGANISATION-OF-THE-QURAN.md)
 - [Chapter 05 separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
 - [Chapter 05 source register](books/VOLUME-01/reviews/CHAPTER-05-SOURCE-REGISTER_v1.0.md)
+- [Chapter 06 — Surahs, Ayahs and Major Themes](books/VOLUME-01/chapters/CHAPTER-06-SURAHS-AYAHS-AND-MAJOR-THEMES.md)
+- [Chapter 06 separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Chapter 06 source register](books/VOLUME-01/reviews/CHAPTER-06-SOURCE-REGISTER_v1.0.md)
 
 **Status:** First editorial draft. Printed-source collation, specialist scholarly review, educational review, proofreading and publication approval remain pending.
 
