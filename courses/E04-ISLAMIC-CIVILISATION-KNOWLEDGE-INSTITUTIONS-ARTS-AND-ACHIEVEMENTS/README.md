@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E04
 
-This is the E04 course architecture and manuscript workspace. **Chapters 01–10 now have initial Urdu-first working packages**; Chapters 11–18 remain at outline stage. The package is a working draft only: it has not been source-verified, reviewed or approved for publication.
+This is the E04 course architecture and manuscript workspace. **Chapters 01–13 now have initial Urdu-first working packages**; Chapters 14–18 remain at outline stage. The package is a working draft only: it has not been source-verified, reviewed or approved for publication.
 
 ## Documents
 
@@ -11,7 +11,7 @@ This is the E04 course architecture and manuscript workspace. **Chapters 01–10
 
 - [Volume I — Science, Mathematics and Medicine](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (7 chapter outlines)
 - [Volume II — Engineering, Technology and Institutions](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (5 chapter outlines)
-- [Volume III — Arts, Architecture, Literature and Global Knowledge Exchange](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (6 chapter outlines)
+- [Volume III — Arts, Architecture, Literature and Global Knowledge Exchange](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (6 chapter outlines) · [Volume III chapter index](books/VOLUME-03/chapters/README.md)
 
 ## Chapter 01 — Understanding Civilisation
 
@@ -198,7 +198,7 @@ This chapter covers the historical development of mathematics and algebra, al-Kh
 - Core textbook: *The Islamic Civilisation: Knowledge, Discoveries, Institutions and Human Contributions*
 - Planned volumes: 3 · Planned chapters: 18
 - Target age: 13–25 · Prerequisites: D02 and E01
-- Status: **Initial working packages for Chapters 01–10; Chapters 11–18 remain at outline stage**
+- Status: **Initial working packages for Chapters 01–13; Chapters 14–18 remain at outline stage**
 
 ## How to write a chapter here
 
@@ -234,3 +234,17 @@ This chapter covers the historical development of mathematics and algebra, al-Kh
 - [Monument analysis guide](books/VOLUME-02/chapters/CHAPTER-12-ARCHITECTURE-AND-URBAN-DEVELOPMENT/VISUAL-MONUMENT-ANALYSIS-GUIDE.svg)
 
 **Status:** Initial three-part, twelve-lesson Urdu-first working package; all source leads UNVERIFIED; specialist, educational, editorial, Urdu/Arabic, SVG rendering/accessibility and publication gates remain OPEN. No DOCX/PDF or LMS integration is claimed.
+
+
+
+## Chapter 13 — Calligraphy and Islamic Art
+
+- [Standalone chapter package](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/README.md)
+- [Expanded Urdu-first reading edition](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Book plan and detailed contents](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/BOOK-PLAN-AND-TOC.md)
+- [Instructor guide and answer key](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/SOURCE-REGISTER.md) — 32 entries, all UNVERIFIED
+- [Pending-work checklist](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/PENDING-WORK.md)
+- [Scripts timeline](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/VISUAL-SCRIPTS-TIMELINE.svg)
+- [Arts gallery analysis grid](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/VISUAL-ARTS-GALLERY-ANALYSIS-GRID.svg)
+

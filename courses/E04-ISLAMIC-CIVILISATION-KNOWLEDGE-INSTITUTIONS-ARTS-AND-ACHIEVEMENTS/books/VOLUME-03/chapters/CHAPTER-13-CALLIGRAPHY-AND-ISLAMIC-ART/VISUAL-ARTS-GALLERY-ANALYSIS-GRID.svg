@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">اسلامی فنون کے تقابلی مطالعے کا خاکہ</title>
+<desc id="desc">چار تعلیمی خانوں میں خطاطی، ہندسی آرائش، نباتاتی عربیسک اور تصویری فن کی غیر مقدس خلاصہ نما علامات دکھائی گئی ہیں۔ نچلی پٹی طالب علم کو مادّہ، مقصد، سرپرست، ناظر، مقام اور ماخذ کے سوالات پوچھنے کی دعوت دیتی ہے۔ یہ اصل فن پاروں کی نقل نہیں۔</desc>
+<defs>
+<style>
+.bg{fill:#fbfaf7}.card{fill:#fff;stroke:#687784;stroke-width:2}.head{font-family:serif;font-size:25px;font-weight:bold;fill:#1f2933}.txt{font-family:serif;font-size:19px;fill:#334155}.small{font-family:serif;font-size:16px;fill:#475569}.tile{fill:#f4efe5;stroke:#b5a58b;stroke-width:2}.line{stroke:#455a64;stroke-width:4;fill:none}.gold{stroke:#9a7b50;stroke-width:4;fill:none}.leaf{stroke:#4f705c;stroke-width:3;fill:#e6efe4}
+</style>
+</defs>
+<rect class="bg" width="1200" height="850"/>
+<text class="head" x="600" y="52" text-anchor="middle" style="font-size:32px">فنون کی بصری زبانیں: ایک تقابلی گیلری</text>
+<text class="txt" x="600" y="84" text-anchor="middle">Non-depictive study guide • ہر خانہ ایک الگ فنکارانہ زبان کی طرف اشارہ کرتا ہے</text>
+<rect class="card" x="50" y="115" width="535" height="285" rx="20"/>
+<text class="head" x="315" y="155" text-anchor="middle">خطاطی — تحریر کی بصری ترتیب</text>
+<path class="gold" d="M105 230 C170 170 230 290 295 220 S420 170 520 235"/>
+<path class="line" d="M115 270 C175 220 220 330 300 268 S430 218 515 278"/>
+<path class="gold" d="M125 315 H515 M125 330 H445"/>
+<text class="small" x="315" y="370" text-anchor="middle">حرف، سطر، تناسب، نقطہ، قلم اور متن</text>
+
+<rect class="card" x="615" y="115" width="535" height="285" rx="20"/>
+<text class="head" x="882" y="155" text-anchor="middle">ہندسی نقش — تناسب اور تکرار</text>
+<g transform="translate(765 195)">
+<polygon class="tile" points="110,0 150,40 110,80 70,40"/>
+<polygon class="tile" points="30,80 70,120 30,160 -10,120"/>
+<polygon class="tile" points="190,80 230,120 190,160 150,120"/>
+<polygon class="tile" points="110,160 150,200 110,240 70,200"/>
+<circle class="gold" cx="110" cy="120" r="56"/>
+<path class="line" d="M110 40 L150 120 L110 200 L70 120 Z M30 80 L110 120 L190 80 M30 160 L110 120 L190 160"/>
+</g>
+<text class="small" x="882" y="370" text-anchor="middle">اکائی، symmetry، جالی، نسبت اور سطح</text>
+
+<rect class="card" x="50" y="425" width="535" height="285" rx="20"/>
+<text class="head" x="315" y="465" text-anchor="middle">نباتاتی آرائش — عربیسک</text>
+<g transform="translate(130 515)">
+<path class="leaf" d="M0 115 C65 45 105 45 160 115 S255 185 330 105"/>
+<path class="leaf" d="M65 75 C30 5 95 0 115 62 C100 88 83 94 65 75 Z"/>
+<path class="leaf" d="M170 115 C140 45 205 38 220 98 C205 128 185 132 170 115 Z"/>
+<path class="leaf" d="M260 130 C240 65 310 58 315 110 C300 140 277 146 260 130 Z"/>
+<path class="gold" d="M20 145 C70 80 110 80 155 145 S240 200 330 145"/>
+</g>
+<text class="small" x="315" y="680" text-anchor="middle">تجرید، بیل، پتے، گھومتی شاخیں اور rhythm</text>
+
+<rect class="card" x="615" y="425" width="535" height="285" rx="20"/>
+<text class="head" x="882" y="465" text-anchor="middle">تصویری فن — سیاق اور بیانیہ</text>
+<rect class="tile" x="720" y="505" width="325" height="145" rx="8"/>
+<path class="line" d="M750 620 Q780 535 820 620 Q860 535 900 620 Q940 535 980 620"/>
+<circle cx="820" cy="545" r="22" fill="#e9e1d2" stroke="#687784" stroke-width="2"/>
+<circle cx="910" cy="545" r="22" fill="#e9e1d2" stroke="#687784" stroke-width="2"/>
+<path class="gold" d="M760 580 H1010 M760 590 H1010"/>
+<text class="small" x="882" y="680" text-anchor="middle">انسان/حیوانی صورتیں؛ مذہبی و غیر مذہبی فرق</text>
+
+<rect x="50" y="735" width="1100" height="85" rx="16" fill="#eee8dc" stroke="#9a7b50" stroke-width="2"/>
+<text class="head" x="600" y="770" text-anchor="middle">ہر فن پارے سے پوچھیں</text>
+<text class="txt" x="600" y="800" text-anchor="middle">مادّہ • مقصد • سرپرست • بنانے والا • ناظر • مقام • زمانہ • ماخذ • غیر یقینی پہلو</text>
+</svg>

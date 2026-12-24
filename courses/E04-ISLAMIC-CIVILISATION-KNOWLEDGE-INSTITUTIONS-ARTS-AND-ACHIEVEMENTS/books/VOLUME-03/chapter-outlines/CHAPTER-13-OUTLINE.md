@@ -9,9 +9,9 @@
 - **Volume:** III
 - **Chapter Number:** 13
 - **Target Learner:** 13–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first working package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial 20-file Urdu-first working package committed.** The learner manuscript contains three Parts and twelve lessons plus an expanded reading edition. The instructor guide, preliminary 32-entry source register, pending-work checklist and two original SVGs are also committed. Nothing on this page or in the package has been reviewed or approved by qualified scholars; all source-register entries remain UNVERIFIED and all review/publication gates remain open.
 
 ## Chapter Purpose
 
@@ -70,12 +70,12 @@ Chapter-specific reports must carry collection, book/chapter, number, wording an
 
 Course-level scholars and reading from the Master Curriculum Catalogue: Al-Khwarizmi, Ibn al-Haytham, Al-Biruni, Al-Razi, Ibn Sina, Al-Jazari, Al-Tusi, Al-Idrisi, Fatima al-Fihri (with historically careful treatment of her biography) and other documented contributors.; .
 
-The manuscript writer must verify editions and page numbers against printed sources before citation. Internet quotations alone do not qualify.
+Chapter-specific art-history research leads include Sheila S. Blair, Annemarie Schimmel, Yasin Hamid Safadi, Oleg Grabar, Jonathan Bloom, Elaine Wright, François Déroche, and relevant Library of Congress, V&A, Metropolitan Museum, Smithsonian, Aga Khan Museum and Cambridge catalogues or publications. These are preliminary leads only; exact editions, object records, dates, passages and pages require verification. The manuscript writer must verify editions and page numbers against printed sources before citation. Internet quotations alone do not qualify.
 
 ## Visual Resources
 
-- Scripts timeline
-- Arts gallery
+- Scripts timeline — original SVG committed; browser/print/RTL/accessibility QA pending.
+- Arts gallery — original SVG committed; browser/print/RTL/accessibility QA pending.
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
@@ -87,14 +87,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
-## Future Chapter Development
+## Initial Package and Review Status
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Twelve Urdu-first lesson Markdown files and expanded reading edition: committed.
+- Instructor guide and answer key: committed.
+- Preliminary source register: committed; all 32 entries UNVERIFIED.
+- Two original non-depictive SVGs: committed; browser/print/RTL/assistive QA pending.
+- Source collation, scholarly review, educational review, Urdu/editorial review, safeguarding, accessibility, DOCX/PDF, LMS/CMS integration and publication: OPEN / not completed.
+- D-03 (volume allocation) and D-04 (parts grouping): remain proposals awaiting curriculum-owner decision.
 
 ## Editorial Notes
 

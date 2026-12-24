@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: One initial Urdu-first working package (Chapter 13) committed; Chapters 14–18 remain at outline stage.** No chapter in this volume has been reviewed or approved by qualified scholars. Chapter 13's 32 source-register entries remain UNVERIFIED; review and publication gates remain open. The proposed volume allocation is still subject to decision D-03.
 
 ## Book Identity
 
@@ -31,6 +31,10 @@ The volume's teaching boundaries are set by the course architecture's parts and 
 ## Learning Outcomes
 
 Identify significant Muslim intellectual contributions; explain major institutions; distinguish documented achievements from exaggerated claims; understand how scholars and institutions interacted across regions.
+
+## Volume III Chapter Index
+
+See the [Volume III chapter index](chapters/README.md) for package links and the live chapter-by-chapter draft status.
 
 ## Proposed Table of Contents
 

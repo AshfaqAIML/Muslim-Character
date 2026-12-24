@@ -1,3 +1,13 @@
+# E04 — Chapter 13 initial working book package — 24 December 2026
+
+**Calligraphy and Islamic Art (خطاطی اور اسلامی فنون)** now has an initial 20-file Urdu-first package under Volume III, committed to `main`: twelve substantial lessons across three Parts, a 71,800-character expanded reading edition, detailed book plan/TOC, separate instructor guide and answer key, preliminary 32-entry source register, chapter README, pending-work checklist and two original SVG source assets.
+
+The manuscript treats calligraphy as a highly prominent tradition without declaring it the only major Islamic art or universally dominant in every region and century. It presents script families as overlapping and regionally differentiated rather than a single linear evolution; distinguishes aniconism in some religious contexts from figural art in secular/manuscript contexts; and treats book production as collaborative work involving writers, scribes, illuminators, binders, patrons and material specialists. It preserves boundaries with Chapter 12 (architecture and inscriptions) and Chapter 14 (literature, poetry and philosophy).
+
+**E04 progress after Chapter 13:** 13/18 learner working manuscripts; 13/18 instructor guides/answer keys; 13/18 preliminary source registers; 26 SVG source assets; **0 approved manuscripts**. Volume I: 7/7 initial working packages. Volume II: 5/5. Volume III: 1/6. Chapters 14–18 remain outline-only. D-03 (volume allocation) and D-04 (parts grouping) remain unapproved. All Chapter 13 source leads remain UNVERIFIED; historical, calligraphic, manuscript, art-historical, educational, Urdu/Arabic, safeguarding, SVG browser/print/assistive accessibility and publication reviews remain OPEN. No DOCX/PDF or LMS/CMS integration is claimed. **Next E04 chapter:** Chapter 14 — Literature, Poetry and Philosophy.
+
+---
+
 # E04 — Chapter 12 initial working book package — 24 December 2026
 
 The Urdu-first package on *Architecture and Urban Development* contains three Parts and twelve lessons: early hypostyle mosques and local inheritance; Ottoman central-dome architecture and the Selimiye complex; muqarnas and decorative grammar; Mughal garden-tombs and regional craft synthesis; the mosque–bazaar–madrasa–hammam urban heuristic; courtyard houses and climate/privacy; waqf and institutional urban development; neighbourhoods and street morphology; Fez and Shahjahanabad as urban texts; architectural inscriptions; lessons for contemporary Muslim cities; and a monument-plan capstone. It avoids treating these forms as a single linear evolution or the “Islamic city” as one fixed universal blueprint. Two original SVG source assets are committed; rendering and accessibility QA remain pending. All 32 source-register leads remain UNVERIFIED.

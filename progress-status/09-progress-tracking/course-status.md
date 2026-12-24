@@ -1,3 +1,14 @@
+### E04 — Chapter 13 initial Urdu-first working package — 24 December 2026
+
+**Calligraphy and Islamic Art (خطاطی اور اسلامی فنون)** now has an initial twenty-file Urdu-first package committed to `main`: twelve lessons in three Parts, expanded reading edition, book plan/TOC, separate instructor guide and answer key, preliminary 32-entry source register, README, pending-work checklist and two original SVGs.
+
+The package presents calligraphy as a highly prominent art tradition without claiming that it was the only important art in every Muslim society. It treats scripts as overlapping regional traditions, aniconism and figural representation through differing religious/secular contexts, and manuscript-making as a collaborative process. All 32 source leads remain UNVERIFIED; exact editions, object records, dates, provenance, technical analyses and scholarly interpretation require human verification.
+
+Two original SVGs are committed; browser rendering, Urdu shaping/RTL, print and assistive/accessibility QA remain pending. Calligraphy, manuscript, Islamic art history, figural art/aniconism, material culture, educational, Urdu/Arabic, editorial, safeguarding and publication gates remain OPEN. No DOCX/PDF or LMS/CMS integration is claimed.
+
+**E04 progress after Chapter 13:** 13/18 learner manuscripts, 13/18 instructor guides, 13/18 preliminary source registers and 26 SVG source assets; **0 approved manuscripts**. Volume I: 7/7, Volume II: 5/5, Volume III: 1/6. Chapters 14–18 remain outline-only. D-03 and D-04 remain open. **Next:** Chapter 14 — *Literature, Poetry and Philosophy*.
+
+---
 ### E04 — Chapter 12 initial Urdu-first working package — 24 December 2026
 
 **Architecture and Urban Development (فنِ تعمیر اور شہری ترقی)** now has an initial twenty-file Urdu-first package committed to `main`: twelve lessons, expanded reading edition, book plan/TOC, separate instructor guide and answer key, preliminary 32-entry source register, chapter README, pending-work checklist and two original SVG visuals. The manuscript treats regional mosque styles as interacting traditions rather than a single progression; the “urban quartet” as an analytical model rather than a universal blueprint; courtyard climate effects as context-dependent; and waqf as an institution with both benefits and management limits.

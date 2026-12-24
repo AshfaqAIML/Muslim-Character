@@ -60,7 +60,7 @@
 | Prerequisites | D02 and E01 |
 | Primary discipline | History of Islamic civilisation |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Chapters 01–10 have initial working packages; 0 approved manuscripts |
+| Current production state | Chapters 01–13 have initial working packages; 0 approved manuscripts |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -1231,7 +1231,7 @@ Why it belongs here: the chapter carries its part's purpose — optics, chemistr
 - Volume assignment: Volume III — Arts, Architecture, Literature and Global Knowledge Exchange (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — Arts, Architecture, Literature and Global Knowledge Exchange (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 13–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working package committed — review pending.
 
 **Educational purpose**
 
@@ -1299,11 +1299,23 @@ Why it belongs here: the chapter carries its part's purpose — calligraphy, lit
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals committed: scripts timeline and arts-gallery analysis grid; browser, print, RTL and assistive QA pending.
 - Cross-references to preserve: D02 (Science in Muslim civilisation).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: 12 Urdu-first lessons and expanded reading edition — committed; instructor guide and answer key — committed; preliminary 32-entry source register — committed (all UNVERIFIED); two SVG source assets — committed; source collation, scholarly review, educational review, Urdu/editorial review, safeguarding, accessibility, DOCX/PDF, LMS/CMS integration and publication — OPEN / not completed.
 
 ---
+
+
+**Initial working package (committed to main):**
+
+- [Chapter package README](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/README.md)
+- [Expanded Urdu-first reading edition](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Book plan and detailed contents](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/BOOK-PLAN-AND-TOC.md)
+- [Instructor guide and answer key](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/SOURCE-REGISTER.md) — all entries UNVERIFIED
+- [Pending-work checklist](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/PENDING-WORK.md)
+- [Scripts timeline SVG](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/VISUAL-SCRIPTS-TIMELINE.svg)
+- [Arts gallery analysis grid SVG](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/VISUAL-ARTS-GALLERY-ANALYSIS-GRID.svg)
 
 ### Chapter 14 — Literature, Poetry and Philosophy
 
@@ -1895,7 +1907,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The recommended Oxford Encyclopedia, Cambridge History of Science and Sezgin references are not yet procured. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Chapters 01–10 have initial Urdu-first working packages; Chapters 11–18 remain outline-only; 0 approved manuscripts. Architecture and volume/part allocation proposals D-03 and D-04 remain open; scholarly, educational, editorial, source-verification and publication approval are not implied.
+Current production state of this course: Chapters 01–13 have initial Urdu-first working packages; Chapters 14–18 remain outline-only; 0 approved manuscripts. Architecture and volume/part allocation proposals D-03 and D-04 remain open; scholarly, educational, editorial, source-verification and publication approval are not implied.
 
 ---
 
