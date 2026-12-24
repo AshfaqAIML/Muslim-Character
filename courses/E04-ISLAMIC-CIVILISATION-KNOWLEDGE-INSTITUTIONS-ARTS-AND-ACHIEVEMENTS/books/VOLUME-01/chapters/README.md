@@ -3,7 +3,7 @@
 
 **Course:** E04 — Islamic Civilisation: Knowledge, Institutions, Arts and Achievements  
 **Volume:** I of 3 — proposed allocation (D-03 remains open)  
-**Status:** Chapter 01 has an initial Urdu-first working package; Chapters 02–07 remain at outline stage; 0 approved manuscripts.
+**Status:** Chapters 01–02 have initial Urdu-first working packages; Chapters 03–07 remain at outline stage; 0 approved manuscripts.
 
 ## Chapter 01 — Understanding Civilisation
 
@@ -35,9 +35,38 @@ This is the opening chapter and provides the conceptual framework for the three-
 
 **Status:** All twelve lessons, reading edition, instructor key, preliminary register, pending checklist and two SVG source assets are committed. All source entries remain UNVERIFIED; scholarly, educational, Urdu, accessibility and publication gates remain open. No DOCX/PDF or LMS integration is claimed.
 
+## Chapter 02 — The Foundations of Islamic Civilisation
+
+This chapter examines the formative religious resources, inherited societies, synthesis methods and gradual institutional development that shaped Islamic civilisation.
+
+- [Standalone book README](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/README.md)
+- [Book plan and detailed table of contents](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition — three Parts, twelve lessons](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Source and verification register](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/SOURCE-REGISTER.md) — all 23 entries UNVERIFIED
+- [Instructor guide and answer key](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Pending-work checklist](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/PENDING-WORK.md)
+- [Foundations stack diagram](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/VISUAL-FOUNDATIONS-STACK-DIAGRAM.svg)
+- [Synthesis method card](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/VISUAL-SYNTHESIS-METHOD-CARD.svg)
+
+### Individual lessons
+
+1. [The Qur'an: Foundation of Thought, Ethics and Community](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/LESSON-01-QURAN-AS-FOUNDATIONAL-GUIDANCE.md)
+2. [The Sunnah: Practical Guidance and Early Muslim Tradition](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/LESSON-02-SUNNAH-AS-LIVED-PROPHETIC-MODEL.md)
+3. [Medina: A New Community, Responsibility and Social Order](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/LESSON-03-MEDINA-FOUNDING-COMMUNITY.md)
+4. [The World Before Islam: Inherited Knowledge and Society](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/LESSON-04-PRE-ISLAMIC-INHERITED-WORLDS.md)
+5. [Continuity and Change after the Conquests](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/LESSON-05-CONQUEST-AND-ADMINISTRATIVE-CONTINUITY.md)
+6. [Inherited Knowledge: Evaluation, Selection and Intellectual Honesty](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/LESSON-06-INHERITED-KNOWLEDGE-AND-CRITICAL-EVALUATION.md)
+7. [Assess, Adopt and Improve](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/LESSON-07-ASSESS-ADOPT-IMPROVE-SYNTHESIS-METHOD.md)
+8. [Juristic Guidance: Lawful, Unlawful and Ethical Evaluation](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/LESSON-08-JURISTS-ETHICAL-AND-LAWFUL-EVALUATION.md)
+9. [Unity of Purpose across Crafts and Disciplines](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/LESSON-09-UNITY-OF-PURPOSE-ACROSS-CRAFTS.md)
+10. [From Medina to the Early Caliphates](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/LESSON-10-FROM-MEDINA-TO-EARLY-CALIPHATES.md)
+11. [The Layered Growth of Institutions](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/LESSON-11-LAYERED-GROWTH-OF-INSTITUTIONS.md)
+12. [Renewal and the Foundations Synthesis Study](CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/LESSON-12-RENEWAL-MOMENTS-AND-FOUNDATIONS-SYNTHESIS-STUDY.md)
+
+**Status:** Twelve lesson readings, continuous edition, instructor key, preliminary source register, pending checklist and two SVG source assets are committed. All source leads remain UNVERIFIED; scholarly, educational, Urdu, accessibility and publication gates remain open. No DOCX/PDF or LMS integration is claimed.
+
 ## Remaining Chapter Outlines
 
-- [Chapter 02 — The Foundations of Islamic Civilisation](../chapter-outlines/CHAPTER-02-OUTLINE.md) — outline only
 - [Chapter 03 — The Translation Movement](../chapter-outlines/CHAPTER-03-OUTLINE.md) — outline only
 - [Chapter 04 — Libraries and Centres of Learning](../chapter-outlines/CHAPTER-04-OUTLINE.md) — outline only
 - [Chapter 05 — Mathematics and Algebra](../chapter-outlines/CHAPTER-05-OUTLINE.md) — outline only
