@@ -21,18 +21,18 @@
   <text x="600" y="146" class="sub" text-anchor="middle" direction="rtl">مصدقہ حوالہ یاد رکھیں؛ غیرمصدقہ الفاظ یا مقررہ تعداد نہ بنائیں</text>
 
   <rect x="100" y="184" width="1000" height="142" rx="20" fill="#f5f8f6" stroke="#c9d9d1" stroke-width="2"/>
-  <text x="1035" y="225" class="ttl" text-anchor="end" direction="rtl">حضرت یونس علیہ السلام</text>
-  <text x="1035" y="264" class="tx" text-anchor="end" direction="rtl">توحید، اللہ تعالیٰ کی پاکی اور اپنی محتاجی کا اعتراف</text>
+  <text x="1035" y="225" class="ttl" text-anchor="start" direction="rtl">حضرت یونس علیہ السلام</text>
+  <text x="1035" y="264" class="tx" text-anchor="start" direction="rtl">توحید، اللہ تعالیٰ کی پاکی اور اپنی محتاجی کا اعتراف</text>
   <text x="150" y="298" class="ref">Qur'an 21:87–88</text>
 
   <rect x="100" y="352" width="1000" height="142" rx="20" fill="#f5f8f6" stroke="#c9d9d1" stroke-width="2"/>
-  <text x="1035" y="393" class="ttl" text-anchor="end" direction="rtl">حضرت ایوب علیہ السلام</text>
-  <text x="1035" y="432" class="tx" text-anchor="end" direction="rtl">تکلیف کا اعتراف اور اللہ تعالیٰ کی رحمت سے امید</text>
+  <text x="1035" y="393" class="ttl" text-anchor="start" direction="rtl">حضرت ایوب علیہ السلام</text>
+  <text x="1035" y="432" class="tx" text-anchor="start" direction="rtl">تکلیف کا اعتراف اور اللہ تعالیٰ کی رحمت سے امید</text>
   <text x="150" y="466" class="ref">Qur'an 21:83–84</text>
 
   <rect x="100" y="520" width="1000" height="142" rx="20" fill="#f5f8f6" stroke="#c9d9d1" stroke-width="2"/>
-  <text x="1035" y="561" class="ttl" text-anchor="end" direction="rtl">رسول اللہ ﷺ کی دعا</text>
-  <text x="1035" y="600" class="tx" text-anchor="end" direction="rtl">پریشانی کے وقت اللہ تعالیٰ کی وحدانیت اور ربوبیت کو یاد کرنا</text>
+  <text x="1035" y="561" class="ttl" text-anchor="start" direction="rtl">رسول اللہ ﷺ کی دعا</text>
+  <text x="1035" y="600" class="tx" text-anchor="start" direction="rtl">پریشانی کے وقت اللہ تعالیٰ کی وحدانیت اور ربوبیت کو یاد کرنا</text>
   <text x="150" y="634" class="ref">Sahih al-Bukhari 6346</text>
 
   <rect x="100" y="690" width="1000" height="124" rx="18" fill="#183b36"/>
