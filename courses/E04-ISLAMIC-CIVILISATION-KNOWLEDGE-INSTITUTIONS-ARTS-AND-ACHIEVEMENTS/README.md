@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E04
 
-This is the E04 course architecture and manuscript workspace. **Chapter 01 now has an initial Urdu-first working package**; Chapters 02–18 remain at outline stage. The package is a working draft only: it has not been source-verified, reviewed or approved for publication.
+This is the E04 course architecture and manuscript workspace. **Chapters 01–02 now have initial Urdu-first working packages**; Chapters 03–18 remain at outline stage. The package is a working draft only: it has not been source-verified, reviewed or approved for publication.
 
 ## Documents
 
@@ -24,12 +24,23 @@ This is the E04 course architecture and manuscript workspace. **Chapter 01 now h
 
 **Progress:** 1/18 learner working manuscripts, 1/18 instructor answer keys, 1/18 preliminary source registers, 2 SVG source assets; 0 approved manuscripts. Source collation, specialist and educational review, Urdu proofing, SVG inspection, DOCX/PDF, LMS and publication gates remain open.
 
+## Chapter 02 — The Foundations of Islamic Civilisation
+
+- [Standalone book package](books/VOLUME-01/chapters/CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/README.md)
+- [Expanded Urdu-first reading edition](books/VOLUME-01/chapters/CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Instructor guide and answer key](books/VOLUME-01/chapters/CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/chapters/CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/SOURCE-REGISTER.md) — all entries UNVERIFIED
+- [Pending-work checklist](books/VOLUME-01/chapters/CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/PENDING-WORK.md)
+- [Volume I chapter index](books/VOLUME-01/chapters/README.md)
+
+**Progress:** 2/18 learner working manuscripts, 2/18 instructor answer keys, 2/18 preliminary source registers, 4 SVG source assets; 0 approved manuscripts. All verification, review and publication gates remain open.
+
 ## Quick facts
 
 - Core textbook: *The Islamic Civilisation: Knowledge, Discoveries, Institutions and Human Contributions*
 - Planned volumes: 3 · Planned chapters: 18
 - Target age: 13–25 · Prerequisites: D02 and E01
-- Status: **Planned — architecture and outlines only**
+- Status: **Initial working packages for Chapters 01–02; remaining chapters at outline stage**
 
 ## How to write a chapter here
 
