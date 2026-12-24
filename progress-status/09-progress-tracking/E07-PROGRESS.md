@@ -98,7 +98,7 @@
 ### Chapter 07 — Ethical Technology and Innovation
 
 - **Status:** Initial Urdu-first editorial working package; no scholarly, technical, privacy/legal, educational or publication approval.
-- **Commit:** pending final commit SHA.
+- **Commit:** [4329a46ded85e27f3e7e7f6093fc6951057f33ce](https://github.com/AshfaqAIML/Muslim-Character/commit/4329a46ded85e27f3e7e7f6093fc6951057f33ce).
 - **Learner manuscript:** [Chapter 07](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-07-ETHICAL-TECHNOLOGY-AND-INNOVATION.md)
 - **Package README:** [Chapter 07 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-07-README.md)
 - **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)

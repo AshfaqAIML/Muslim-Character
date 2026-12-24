@@ -33,6 +33,6 @@ This is the E07 course architecture workspace. Initial Urdu-first editorial draf
 - [Chapter 06 — Social Entrepreneurship](books/VOLUME-01/chapters/CHAPTER-06-README.md) — learner manuscript, separate instructor key, preliminary source register, two embedded SVG assets and pending-work checklist. All review gates remain open.
 
 
-## Latest chapter package
+## Chapter 07 package update
 
 - [Chapter 07 — Ethical Technology and Innovation](books/VOLUME-01/chapters/CHAPTER-07-README.md) — Urdu-first manuscript, instructor key, preliminary source register, two embedded SVG assets and review checklist. All review gates remain open.
