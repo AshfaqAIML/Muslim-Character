@@ -8,7 +8,7 @@
 </defs>
 <rect width="1400" height="1700" rx="42" fill="url(#bg)"/>
 <rect x="42" y="42" width="1316" height="220" rx="30" fill="url(#head)"/>
-<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="start" direction="rtl" unicode-bidi="plaintext">
  <text x="1290" y="118" font-size="48" font-weight="700" fill="#FFFFFF">پانچ صحابیات — پانچ علمی و عملی مثالیں</text>
  <text x="1290" y="180" font-size="29" fill="#E5EEE6">ایمان، قربت، حکمت، خدمت اور علم</text>
  <text x="1290" y="220" font-size="20" fill="#D8E5DA">اصل ماخذ کے ساتھ مختصر تعارف — انسانی تصاویر شامل نہیں</text>
@@ -16,30 +16,30 @@
 <g filter="url(#shadow)" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
  <rect x="70" y="310" width="1260" height="220" rx="24" fill="#FFFFFF"/>
  <rect x="70" y="310" width="14" height="220" rx="7" fill="#557A64"/>
- <text x="1275" y="370" font-size="34" font-weight="700" fill="#2C5342" text-anchor="end" direction="rtl" unicode-bidi="plaintext">حضرت خدیجہ رضی اللہ عنہا</text>
- <text x="1275" y="425" font-size="24" fill="#4F6457" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ابتدائی تصدیق، ثابت قدمی اور رسول اللہ ﷺ کی مدد</text>
- <text x="1275" y="480" font-size="21" fill="#6C786F" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ابن ہشام، السيرة النبوية 1/224–228؛ صحیح بخاری 3818، 3820</text>
+ <text x="1275" y="370" font-size="34" font-weight="700" fill="#2C5342" text-anchor="start" direction="rtl" unicode-bidi="plaintext">حضرت خدیجہ رضی اللہ عنہا</text>
+ <text x="1275" y="425" font-size="24" fill="#4F6457" text-anchor="start" direction="rtl" unicode-bidi="plaintext">ابتدائی تصدیق، ثابت قدمی اور رسول اللہ ﷺ کی مدد</text>
+ <text x="1275" y="480" font-size="21" fill="#6C786F" text-anchor="start" direction="rtl" unicode-bidi="plaintext">ابن ہشام، السيرة النبوية 1/224–228؛ صحیح بخاری 3818، 3820</text>
  <rect x="70" y="555" width="1260" height="220" rx="24" fill="#FFFFFF"/>
  <rect x="70" y="555" width="14" height="220" rx="7" fill="#8D7650"/>
- <text x="1275" y="615" font-size="34" font-weight="700" fill="#6C5836" text-anchor="end" direction="rtl" unicode-bidi="plaintext">حضرت فاطمہ رضی اللہ عنہا</text>
- <text x="1275" y="670" font-size="24" fill="#5F594B" text-anchor="end" direction="rtl" unicode-bidi="plaintext">رسول اللہ ﷺ کی صاحبزادی؛ محبت، قربت اور احترام</text>
- <text x="1275" y="725" font-size="21" fill="#7A7160" text-anchor="end" direction="rtl" unicode-bidi="plaintext">صحیح بخاری 3714؛ صحیح مسلم 2450a</text>
+ <text x="1275" y="615" font-size="34" font-weight="700" fill="#6C5836" text-anchor="start" direction="rtl" unicode-bidi="plaintext">حضرت فاطمہ رضی اللہ عنہا</text>
+ <text x="1275" y="670" font-size="24" fill="#5F594B" text-anchor="start" direction="rtl" unicode-bidi="plaintext">رسول اللہ ﷺ کی صاحبزادی؛ محبت، قربت اور احترام</text>
+ <text x="1275" y="725" font-size="21" fill="#7A7160" text-anchor="start" direction="rtl" unicode-bidi="plaintext">صحیح بخاری 3714؛ صحیح مسلم 2450a</text>
  <rect x="70" y="800" width="1260" height="220" rx="24" fill="#FFFFFF"/>
  <rect x="70" y="800" width="14" height="220" rx="7" fill="#68799A"/>
- <text x="1275" y="860" font-size="34" font-weight="700" fill="#4F6081" text-anchor="end" direction="rtl" unicode-bidi="plaintext">حضرت ام سلمہ رضی اللہ عنہا</text>
- <text x="1275" y="915" font-size="24" fill="#59647A" text-anchor="end" direction="rtl" unicode-bidi="plaintext">صلح حدیبیہ کے موقع پر حکمت اور عملی مشورہ</text>
- <text x="1275" y="970" font-size="21" fill="#737E91" text-anchor="end" direction="rtl" unicode-bidi="plaintext">صحیح بخاری 2731–2732</text>
+ <text x="1275" y="860" font-size="34" font-weight="700" fill="#4F6081" text-anchor="start" direction="rtl" unicode-bidi="plaintext">حضرت ام سلمہ رضی اللہ عنہا</text>
+ <text x="1275" y="915" font-size="24" fill="#59647A" text-anchor="start" direction="rtl" unicode-bidi="plaintext">صلح حدیبیہ کے موقع پر حکمت اور عملی مشورہ</text>
+ <text x="1275" y="970" font-size="21" fill="#737E91" text-anchor="start" direction="rtl" unicode-bidi="plaintext">صحیح بخاری 2731–2732</text>
  <rect x="70" y="1045" width="1260" height="220" rx="24" fill="#FFFFFF"/>
  <rect x="70" y="1045" width="14" height="220" rx="7" fill="#A26F61"/>
- <text x="1275" y="1105" font-size="34" font-weight="700" fill="#85584D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">حضرت اسماء بنت ابی بکر رضی اللہ عنہا</text>
- <text x="1275" y="1160" font-size="24" fill="#68554F" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ہجرت کے سفر میں سامان کی تیاری؛ ذات النطاقین</text>
- <text x="1275" y="1215" font-size="21" fill="#806C64" text-anchor="end" direction="rtl" unicode-bidi="plaintext">صحیح بخاری 3907 — نطاق یعنی کمر کا پٹکا</text>
+ <text x="1275" y="1105" font-size="34" font-weight="700" fill="#85584D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">حضرت اسماء بنت ابی بکر رضی اللہ عنہا</text>
+ <text x="1275" y="1160" font-size="24" fill="#68554F" text-anchor="start" direction="rtl" unicode-bidi="plaintext">ہجرت کے سفر میں سامان کی تیاری؛ ذات النطاقین</text>
+ <text x="1275" y="1215" font-size="21" fill="#806C64" text-anchor="start" direction="rtl" unicode-bidi="plaintext">صحیح بخاری 3907 — نطاق یعنی کمر کا پٹکا</text>
  <rect x="70" y="1290" width="1260" height="220" rx="24" fill="#FFFFFF"/>
  <rect x="70" y="1290" width="14" height="220" rx="7" fill="#66816A"/>
- <text x="1275" y="1350" font-size="34" font-weight="700" fill="#466448" text-anchor="end" direction="rtl" unicode-bidi="plaintext">حضرت عائشہ رضی اللہ عنہا</text>
- <text x="1275" y="1405" font-size="24" fill="#52654E" text-anchor="end" direction="rtl" unicode-bidi="plaintext">علم، تدریس، روایت اور علمی سوالات کا جواب</text>
- <text x="1275" y="1460" font-size="21" fill="#73806D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">جامع ترمذی 3883؛ سنن دارمی 2901؛ المحدّثات</text>
+ <text x="1275" y="1350" font-size="34" font-weight="700" fill="#466448" text-anchor="start" direction="rtl" unicode-bidi="plaintext">حضرت عائشہ رضی اللہ عنہا</text>
+ <text x="1275" y="1405" font-size="24" fill="#52654E" text-anchor="start" direction="rtl" unicode-bidi="plaintext">علم، تدریس، روایت اور علمی سوالات کا جواب</text>
+ <text x="1275" y="1460" font-size="21" fill="#73806D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">جامع ترمذی 3883؛ سنن دارمی 2901؛ المحدّثات</text>
 </g>
 <rect x="70" y="1540" width="1260" height="110" rx="22" fill="#F4EFE2" stroke="#B49A62" stroke-width="2"/>
-<text x="1270" y="1605" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22" fill="#72572E" text-anchor="end" direction="rtl" unicode-bidi="plaintext">یہ منتخب تعارف ہیں؛ مکمل سوانح اور ہر روایت کی تحقیق کے لیے اصل مصادر دیکھیں۔</text>
+<text x="1270" y="1605" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="22" fill="#72572E" text-anchor="start" direction="rtl" unicode-bidi="plaintext">یہ منتخب تعارف ہیں؛ مکمل سوانح اور ہر روایت کی تحقیق کے لیے اصل مصادر دیکھیں۔</text>
 </svg>
