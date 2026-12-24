@@ -632,7 +632,7 @@
 
 ![علوم القرآن کی بنیادی شاخوں اور کلاسیکی مراجع کا تعارفی نقشہ](../chapter-outlines/visuals/CHAPTER-12-ULUM-AL-QURAN-FIELD-MAP.svg)
 
-*یہ موجودہ منصوبہ جاتی بصری خاکہ باب کے اندر تدریسی رہنمائی کے طور پر شامل کیا گیا ہے۔ اس کی RTL، فونٹ، پرنٹ، browser fallback اور accessibility کی rendering QA الگ سے باقی ہے؛ اسے حتمی طور پر منظور شدہ بصری اثاثہ نہ سمجھا جائے۔*
+*یہ موجودہ بصری خاکہ Inkscape میں 1600px پر render کرکے inspect کیا گیا؛ اس ابتدائی pass میں اردو عبارتیں اپنے کارڈز کے اندر رہیں اور واضح clipping یا overlap نظر نہیں آیا۔ Browser/font fallback، print اور accessibility QA باقی ہیں؛ اسے حتمی طور پر approved visual نہ سمجھا جائے۔*
 
 ## جائزہ سوالات
 
@@ -731,7 +731,7 @@
 - Mufti Muhammad Taqi Usmani, *An Approach to the Qur'anic Sciences: Uloom-ul-Qur'an* — انگریزی ترجمہ/اشاعت کے لیے؛ منتخب ایڈیشن اور مترجم کی شناخت ناشر کے مطابق درج کی جائے۔
 - Ahmad von Denffer, *Ulum al-Qur'an: An Introduction to the Sciences of the Qur'an* — ابتدائی انگریزی مطالعہ۔
 - Yousef Wahb, “An Introduction to ‘Ulum-al-Qur’an: The Field of Qur’anic Studies,” Yaqeen Institute — ایک جدید تعارفی علمی نقشہ۔
-- Justin Parrott, “Abrogated Rulings in the Qur’an: Discerning their Divine Wisdom,” Yaqeen Institute — نسخ کے اصطلاحی اختلافات کا تعارفی مطالعہ؛ اسے واحد یا آخری علمی موقف نہ سمجھا جائے۔
+- Yaqeen Institute، “Abrogated Rulings in the Qur’an: Discerning their Divine Wisdom” — متعلقہ صفحہ مصنف کے طور پر “Anonymous Guest Author” دکھاتا ہے؛ مضمون نسخ کے اصطلاحی اختلافات کا تعارفی مطالعہ ہے، اسے واحد یا آخری علمی موقف نہ سمجھا جائے۔
 
 **ایڈیشن نوٹ:** کتابوں کے صفحات، جلدیں اور طبعات کی تفصیل اس مسودے میں صرف وہاں درج کی گئی ہے جہاں کتابی شناخت کے قابلِ تصدیق ریکارڈ موجود ہو۔ حتمی حوالہ جاتی فہرست کے لیے منتخب مطبوعہ نسخے، ناشر، محقق/مترجم، سنِ اشاعت اور متعلقہ صفحات کی براہِ راست جانچ باقی ہے۔
 
