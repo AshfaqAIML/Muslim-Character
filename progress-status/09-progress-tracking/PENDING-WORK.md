@@ -1,3 +1,15 @@
+# E03 — Chapter 14 initial working book package — 24 December 2026
+
+**Historical Memory, Identity and Contemporary Debates (تاریخی حافظہ، شناخت اور معاصر مباحث)** now has an initial three-part, twelve-lesson Urdu-first working package committed on `main`: continuous reading edition, twelve individual lesson readings, book plan, instructor guide and answer key, preliminary source register, chapter README, pending-work checklist and two original SVG source visuals.
+
+The package follows the controlling outline: (1) memory sites — shrines, seminaries, monuments and commemorative calendars; (2) identity debates — plurality, representation, transnational influence and youth; and (3) responsible memory — evidence without mythology, grief without grievance politics, source-first historical method linked to E01, and the course-closing dua. It avoids presenting one individual or institution as the voice of all South Asian Muslims, distinguishes historical description from fiqh rulings, and does not require personal or family disclosure from learners.
+
+The preliminary source register contains 20 research leads. **All entries remain UNVERIFIED.** Historical, Islamic-studies, shrine/heritage, sociology, oral-history, Urdu/Arabic, educational, safeguarding and editorial review remain OPEN. Both SVGs are source files only; XML/render/accessibility inspection is pending. No DOCX/PDF production, LMS integration, scholarly approval or publication clearance is claimed.
+
+**E03 progress after Chapter 14:** 14/14 learner working manuscripts; 14/14 instructor guides/answer keys; 14/14 preliminary source registers; 8 SVG working assets for Chapters 11–14; **0 approved manuscripts**. The initial Chapter 01–14 working manuscript sequence is now complete; all verification and publication gates remain open.
+
+---
+
 # E03 — Chapter 13 initial working book package — 24 December 2026
 
 **Muslim Life in Modern South Asia (جدید جنوبی ایشیا میں مسلمانوں کی زندگی)** now has an initial multi-file Urdu-first working package committed on `main`: continuous learner reading edition, twelve individual lesson readings, book plan, instructor guide and answer key, preliminary source register, chapter README, pending-work checklist and two original SVG working visuals.
