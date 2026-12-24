@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E03
 
-This is the E03 course architecture and manuscript workspace. **Chapters 01–06 now have initial Urdu-first editorial packages.** Chapters 01–04 are in Volume I's working allocation; Chapters 05–06 are the first two packages in Volume II's working allocation. No scholarly approval or publication release is implied.
+This is the E03 course architecture and manuscript workspace. **Chapters 01–07 now have initial Urdu-first editorial packages.** Chapters 01–04 are in Volume I's working allocation; Chapters 05–07 are the first three packages in Volume II's working allocation. No scholarly approval or publication release is implied.
 
 ## Documents
 
@@ -11,6 +11,7 @@ This is the E03 course architecture and manuscript workspace. **Chapters 01–06
 - [Volume I — Early Muslim History and the Sultanate/Mughal Periods](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (4 planned chapters)
 - [Volume II — Scholarship, Colonial Transformation and Modern South Asia](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (10 planned chapters)
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
+- [Volume II chapter index](books/VOLUME-02/chapters/README.md)
 
 ## Chapter 01 — Early Muslim Contacts With South Asia
 
@@ -84,12 +85,24 @@ This is the E03 course architecture and manuscript workspace. **Chapters 01–06
 
 **Chapter 06 status:** Initial detailed Urdu-first package committed. All source-register entries remain UNVERIFIED. Historical/Tasawwuf specialist review, source collation, Urdu proofreading, educational/accessibility review and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
 
+## Chapter 07 — The Development of Hanafi Scholarship in South Asia
+
+- [Urdu-first learner manuscript](books/VOLUME-02/chapters/CHAPTER-07-THE-DEVELOPMENT-OF-HANAFI-SCHOLARSHIP-IN-SOUTH-ASIA.md)
+- [Separate instructor answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-02/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md) — all 20 entries UNVERIFIED
+- [Chapter production README](books/VOLUME-02/chapters/CHAPTER-07-README.md)
+- [Pending-work and review checklist](books/VOLUME-02/chapters/pending-work/CHAPTER-07-PENDING-WORK.md)
+- [Fiqh growth timeline](books/VOLUME-02/chapters/visuals/CHAPTER-07-FIQH-GROWTH-TIMELINE.svg)
+- [Fatwa anatomy card](books/VOLUME-02/chapters/visuals/CHAPTER-07-FATWA-ANATOMY-CARD.svg)
+
+**Chapter 07 status:** Initial detailed Urdu-first package committed. All source-register entries remain UNVERIFIED. Historical/Hanafi fiqh specialist review, printed-source collation, Urdu proofreading, educational/accessibility review and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
+
 ## Quick facts
 
 - Core textbook: *Islam in South Asia: Intellectual Heritage, Society and Historical Transformation*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 14–25 · Prerequisites: E01; E02 recommended
-- Course status: **Initial manuscript packages begun; 6/14 chapters have initial working packages; 0 approved manuscripts.**
+- Course status: **Initial manuscript packages begun; 7/14 chapters have initial working packages; 0 approved manuscripts.**
 
 ## Governance and open decisions
 
