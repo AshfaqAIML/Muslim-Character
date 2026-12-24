@@ -190,6 +190,18 @@
 - فیصلہ سازی کی مشق میں کسی ایک پیچیدہ فقہی رائے کو عمومی حکم کے طور پر پیش نہ کریں۔
 - اختلافِ رائے میں احترام، دلیل، اور دوسروں کے حقوق کی پابندی قائم رکھیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Ethical Decision Flowchart](visuals/CHAPTER-13-ETHICAL-DECISION-FLOWCHART.svg)
+
+*بصری معاونت: Ethical Decision Flowchart۔*
+
+![Diagram: Ethical Dilemma Case Cards](visuals/CHAPTER-13-ETHICAL-DILEMMA-CASE-CARDS.svg)
+
+*بصری معاونت: Ethical Dilemma Case Cards۔*
+
 ## ماخذی حیثیت
 
 اس مسودے میں قرآنی و حدیثی اقتباسات نقل نہیں کیے گئے۔ کورس کے مقررہ قرآنی مقامات اور حدیثی مجموعوں کو تحقیقی سمت کے طور پر source register میں درج کیا جائے گا؛ ہر مخصوص آیت، ترجمہ، حدیث، نمبر، درجہ اور کلاسیکی عبارت کی تصدیق منتخب مطبوعہ نسخوں سے باقی ہے۔ اہلِ سنت بریلوی حنفی علمی تناظر میں اہلِ علم کی نظرثانی، اردو و تعلیمی پروف ریڈنگ، اور safeguarding review اشاعت سے پہلے لازم ہیں۔

@@ -166,3 +166,13 @@
 - کلاسیکی اخلاقی مصادر: *ریاض الصالحین*، *احیاء علوم الدین*، *بدایۃ الہدایہ*، *الادب المفرد* اور *تہذیب الاخلاق* کے متعلقہ ابواب؛ کسی عبارت، روایت، عدد یا صفحے کی نسبت اصل مطبوعہ نسخے سے جانچ کے بغیر نہ دی جائے۔
 
 **ادارتی نوٹ:** یہ ابتدائی تدریسی مسودہ ہے۔ عربی آیات یا احادیث کا غیرمصدقہ متن، حدیث نمبر، درجہ، تاریخی واقعہ یا صفحہ شامل نہیں کیا گیا۔ قرآنی مقامات تحقیقی رہنما ہیں، لفظی اقتباس نہیں۔ “ساٹھ عذر” کو حدیث یا ثابت شدہ عدد کے طور پر پیش نہیں کیا گیا۔ علمی، فقہی، لسانی، عمر کے مطابق تعلیمی، accessibility اور safeguarding نظرثانی باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Heart Discipline Checklist](visuals/CHAPTER-11-HEART-DISCIPLINE-CHECKLIST.svg)
+
+*بصری معاونت: Heart Discipline Checklist۔*
+
+![Diagram: Seven Day Tongue Care Tracker](visuals/CHAPTER-11-SEVEN-DAY-TONGUE-CARE-TRACKER.svg)
+
+*بصری معاونت: Seven Day Tongue Care Tracker۔*
