@@ -12,9 +12,9 @@
 | کام | تعداد | حیثیت |
 |---|---:|---|
 | منصوبہ بند ابواب | 13 | مقررہ TOC کے مطابق |
-| تفصیلی learner manuscripts | 3 / 13 | باب 01، 02 اور 03 کے پہلے مسودے موجود |
-| الگ teacher answer keys | 3 / 13 | باب 01، 02 اور 03 کی الگ کلیدیں موجود |
-| باب وار source registers | 3 / 13 | باب 01، 02 اور 03 کے ابتدائی رجسٹر موجود |
+| تفصیلی learner manuscripts | 4 / 13 | باب 01، 02، 03 اور 04 کے پہلے مسودے موجود |
+| الگ teacher answer keys | 4 / 13 | باب 01، 02، 03 اور 04 کی الگ کلیدیں موجود |
+| باب وار source registers | 4 / 13 | باب 01، 02، 03 اور 04 کے ابتدائی رجسٹر موجود |
 | منتخب مطبوعہ مصحف سے تطبیق | 0 / 13 | ایڈیشن لاک باقی |
 | کنز الایمان کی طباعتی تطبیق | 0 / 13 | مخصوص ایڈیشن درج ہونا باقی |
 | تخصصی علمی جائزہ | 0 / 13 | نامزد reviewer اور تحریری فیصلہ درکار |
@@ -46,13 +46,20 @@
 - [Source register](books/VOLUME-01/reviews/CHAPTER-03-SOURCE-REGISTER_v1.0.md)
 - [Planning-stage visual](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-03-REVELATION-AND-TEACHING-FLOW.svg)
 
+### باب 04 — مکی اور مدنی وحی: زمانہ، موضوعات اور تاریخی سیاق
+
+- [Learner manuscript](books/VOLUME-01/chapters/CHAPTER-04-MAKKI-AND-MADANI-REVELATION.md)
+- [Separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Source register](books/VOLUME-01/reviews/CHAPTER-04-SOURCE-REGISTER_v1.0.md)
+- [Planning-stage visual](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-04-MAKKI-MADANI-CLASSIFICATION.svg)
+
 ## اگلا باب
 
-**باب 04 — Makki and Madani Revelation / مکی اور مدنی وحی**
+**باب 05 — The Organisation of the Qur'an / قرآن کی ترتیب و ساخت**
 
-مقررہ outline: [CHAPTER-04-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-04-OUTLINE.md)
+مقررہ outline: [CHAPTER-05-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-05-OUTLINE.md)
 
-باب 04 میں وحی کے وصول اور سنت کی وضاحت کے مباحث دوبارہ نہ دہرائے جائیں؛ توجہ مکی و مدنی کی اصطلاح، معیار، اہم خصوصیات، مثالوں اور علوم القرآن میں اس تقسیم کے فائدے پر رکھی جائے۔
+باب 05 میں مکی و مدنی کی درجہ بندی کی تفصیل دوبارہ نہ دہرائی جائے؛ توجہ قرآن کی موجودہ ترتیب، سورت اور آیت کی ساخت، مصحف کی ترتیب اور متعلقہ بنیادی اصطلاحات پر رکھی جائے۔
 
 ## کھلے کام
 
@@ -64,6 +71,7 @@
 - [ ] تعلیمی پائلٹ، اردو پروف ریڈنگ اور علمی جائزہ مکمل کریں۔
 - [ ] باب 02 کے مطبوعہ ماخذ، حدیثی نمبرنگ، وقفۂ وحی کی زمانی تطبیق اور متعلقہ علمی دعووں کی جانچ مکمل کریں۔
 - [ ] باب 03 کے قرآنی و حدیثی حوالہ جات، بخاری/مسلم نمبرنگ، مسند احمد 23482 کی سند و grading اور سنت کی اصولی وضاحت کی جانچ مکمل کریں۔
+- [ ] باب 04 کی مکی/مدنی تعریف، چھ منتخب سورتوں کی درجہ بندی، آیت وار استثناؤں، سورۃ المدثر 74:31 کے متعلقہ اقوال اور تدریجی نزول کے حوالوں کی مطبوعہ مصادر سے جانچ مکمل کریں۔
 
 ## حیثیت کے قواعد
 
@@ -74,4 +82,4 @@
 - **EDUCATIONAL REVIEW:** عمر، فہم، سرگرمیوں اور تدریسی نتائج کی جانچ مکمل ہوئی ہے۔
 - **APPROVED FOR PUBLICATION:** تمام مقررہ اشاعتی gates مکمل اور منظوری ریکارڈ کی گئی ہے۔
 
-ابھی ابواب 01–03 صرف **FIRST DRAFT** ہیں؛ باقی تمام gates کھلے ہیں۔
+ابھی ابواب 01–04 صرف **FIRST DRAFT** ہیں؛ باقی تمام gates کھلے ہیں۔
