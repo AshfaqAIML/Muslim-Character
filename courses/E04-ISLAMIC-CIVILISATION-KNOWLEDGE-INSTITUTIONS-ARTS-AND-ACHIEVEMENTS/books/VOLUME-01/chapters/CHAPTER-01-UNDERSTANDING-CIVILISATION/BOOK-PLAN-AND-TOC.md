@@ -95,6 +95,13 @@ Each lesson should move through definition, context, evidence, competing interpr
 
 Learners design a six-layer civilisation framework. It must show links among belief and ethics; language and knowledge; institutions and governance; material life and environment; arts and expression; and contact, exchange and change. The learner then explains one historical example through at least four layers and identifies one unresolved evidence question.
 
+## Visual resources
+
+The chapter's two original, accessible SVG diagrams are retained as standalone source files in `assets/` and embedded in their supporting lesson and the expanded reading edition:
+
+- Lesson 06 — [Shared connections and regional diversity](assets/VISUAL-UNITING-FEATURES-AND-REGIONAL-NETWORKS.svg)
+- Lesson 12 — [Whole-civilisation framework](assets/VISUAL-WHOLE-CIVILISATION-FRAMEWORK.svg)
+
 ## Assessment
 
 Knowledge and terms, 20%; explanation and comparison, 30%; source and framework application, 30%; reflective synthesis, 20%. These are suggested classroom proportions only; final weightings must follow the Master Curriculum Catalogue Part XII and the approved assessment framework.

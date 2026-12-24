@@ -45,8 +45,8 @@ The chapter also avoids treating Arabic, Persian, Hajj, law or *adab* as forces 
 
 ## Visual resources
 
-- [Whole-civilisation framework diagram](VISUAL-WHOLE-CIVILISATION-FRAMEWORK.svg)
-- [Unifying features and regional networks schematic](VISUAL-UNITING-FEATURES-AND-REGIONAL-NETWORKS.svg)
+- [Whole-civilisation framework diagram](assets/VISUAL-WHOLE-CIVILISATION-FRAMEWORK.svg)
+- [Unifying features and regional networks schematic](assets/VISUAL-UNITING-FEATURES-AND-REGIONAL-NETWORKS.svg)
 
 ## Course boundaries
 
