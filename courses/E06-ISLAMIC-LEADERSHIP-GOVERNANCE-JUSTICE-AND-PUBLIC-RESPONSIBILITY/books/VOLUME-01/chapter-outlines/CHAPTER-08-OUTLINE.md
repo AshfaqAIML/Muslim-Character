@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 8
 - **Target Learner:** 17+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first working draft
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-first working draft committed.** The learner manuscript, separate instructor answer key, preliminary source register, two original non-depictive SVG working assets, chapter README and pending-work checklist are present in the master repository. All source entries remain UNVERIFIED. Printed-source collation, qualified scholarly, educational, Urdu-language, safeguarding, accessibility and publication review remain open; no approval is implied.
 
 ## Chapter Purpose
 
@@ -87,14 +87,20 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
-## Future Chapter Development
+## Current Development and Review State
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full Urdu-first learner manuscript: Initial working draft committed.
+- Separate instructor answer key: Initial working draft committed.
+- Preliminary source register: Committed; all entries UNVERIFIED.
+- Visuals: Two original SVG working assets committed and embedded in the learner manuscript with relative paths, descriptive alt text and captions.
+- Source collation: Not complete; selected printed Mushaf, Urdu translation, tafsir, classical Arabic texts, institutional history, papyri/epigraphic sources and historical reports remain to be checked.
+- Scholarly review: Not started.
+- Educational review: Not started.
+- Urdu-language and editorial review: Not started.
+- Safeguarding and privacy review: Not started.
+- SVG browser/RTL/mobile/print/accessibility review: Not started.
+- DOCX/PDF production and website/CMS integration: Not performed.
+- Publication: Not approved or performed.
 
 ## Editorial Notes
 

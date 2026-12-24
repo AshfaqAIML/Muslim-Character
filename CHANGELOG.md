@@ -1,3 +1,16 @@
+## 25 December 2026 — E06 Chapter 08 initial Urdu-first working package
+
+- Added **Administration and Public Institutions (انتظامیہ اور عوامی ادارے)** as an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working assets: **Classical Institutions Map** and **Appointment Charter Template**. Both SVGs are stored under `visuals/` and embedded in the learner manuscript with relative paths, descriptive alt text and captions.
+- Followed the controlling outline: dīwān registers/provincial responsibilities; barīd official communication and reporting; ḥisba market supervision; Umar-era appointment standards as historical leads; Persian-origin administrators and the separate history of non-Muslim secretaries/viziers; dismissal/transfer precedents; professionalisation and the salary/integrity balance.
+- Kept dīwān, barīd and ḥisba as changing institutions, not static systems present in identical form across all periods. Distinguished early ṣāḥib al-sūq / market-supervisor references from the later muḥtasib office. Described barīd as a developing communications network, not a one-date invention or unchanged modern intelligence service.
+- Treated Persian ancestry and non-Muslim identity as distinct categories. The al-Mughirah/Basra transfer example remains a secondary historical lead; the accusation is not described as proven guilt. No alleged Umar-era appointment letter is quoted.
+- Used Qur'anic locators 4:58, 4:135 and 16:90 without reproducing unverified Arabic or translated text. No new Hadith wording is introduced; Chapter 05 remains the cross-reference for public-official gifts and accountability. All source-register entries remain **UNVERIFIED**.
+- Updated the Chapter 08 outline, Volume I chapter index, E06 README and architecture, book specification, consolidated chapters outline, root courses directory, central course-status dashboard, architecture tracker, pending-work ledger, master architecture and changelog.
+- **E06 repository first-draft count after Chapter 08:** 7/16 learner manuscripts, 7/16 instructor keys, 7/16 preliminary source registers and 14 SVG working assets; approved manuscripts: **0**. Chapter 01 remains unintegrated and excluded from the count.
+- Qualified Sunni Hanafi/Ahl-e-Sunnat Qur'an/tafsir, early Islamic institutional history, Abbasid administration, barīd/ḥisba, Hadith where later added, classical governance, educational, Urdu proofreading, safeguarding/privacy, SVG browser RTL/mobile/print/accessibility, editorial and publication reviews remain OPEN. No DOCX/PDF or website/CMS integration is claimed. This is an initial working draft, not scholarly approval.
+
+---
+
 ## 25 December 2026 — E06 Chapter 07 initial Urdu-first working package
 
 - Added **Leadership of the Rashidun Caliphs (خلفائے راشدین کی قیادت)** as an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working assets: **Four Leadership Gifts Diagram** and **Four Caliphs Leadership Matrix**. Both SVGs are stored under `visuals/` and embedded in the learner manuscript with relative paths, descriptive alt text and captions.

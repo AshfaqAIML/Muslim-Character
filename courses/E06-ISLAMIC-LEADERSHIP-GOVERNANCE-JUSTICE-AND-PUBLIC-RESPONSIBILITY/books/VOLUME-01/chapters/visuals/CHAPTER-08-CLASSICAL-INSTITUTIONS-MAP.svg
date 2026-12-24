@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">کلاسیکی انتظامی اداروں کا تقابلی نقشہ</title>
+  <desc id="desc">دیوان، برید اور حسبہ کے تاریخی افعال اور حدود کا تقابل؛ ہر ادارے کی شکل مختلف علاقوں اور ادوار میں بدلتی رہی۔</desc>
+  <rect x="18" y="18" width="1164" height="884" rx="28" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <text x="600" y="76" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="36" font-weight="700" fill="#172554">تین تاریخی ادارے — مختلف انتظامی ضرورتیں</text>
+  <text x="600" y="118" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="21" fill="#475569">دیوان • برید • حسبہ — ہر دور میں ایک ہی شکل نہیں</text>
+  
+  <rect x="70" y="166" width="1060" height="194" rx="22" fill="#e0f2fe" stroke="#0369a1" stroke-width="3"/>
+  <text x="600" y="214" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="32" font-weight="700" fill="#0c4a6e">دیوان — ریکارڈ اور انتظامی رجسٹر</text>
+  <text x="600" y="262" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="22" fill="#075985">وظائف • مالی اندراجات • ذمہ داریوں کا ریکارڈ</text>
+  <text x="600" y="306" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="20" fill="#075985">تاریخی صورت اور دائرہ مختلف ادوار میں بدلا</text>
+  
+  <rect x="70" y="390" width="1060" height="194" rx="22" fill="#ede9fe" stroke="#6d28d9" stroke-width="3"/>
+  <text x="600" y="438" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="32" font-weight="700" fill="#4c1d95">برید — سرکاری پیغام رسانی</text>
+  <text x="600" y="486" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="22" fill="#5b21b6">مرکز ↔ صوبے • احکامات • اطلاعات • خطوط</text>
+  <text x="600" y="530" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="20" fill="#5b21b6">ابتدائی courier نظام سے منظم نیٹ ورک تک ارتقا</text>
+  
+  <rect x="70" y="614" width="1060" height="194" rx="22" fill="#ecfccb" stroke="#4d7c0f" stroke-width="3"/>
+  <text x="600" y="662" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="32" font-weight="700" fill="#365314">حسبہ — بازار اور عوامی معاملات کی نگرانی</text>
+  <text x="600" y="710" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="22" fill="#3f6212">وزن و پیمائش • معیار • دھوکے سے تحفظ</text>
+  <text x="600" y="754" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="20" fill="#3f6212">محتسب کا عنوان اور اختیارات تاریخی طور پر بدلے</text>
+  
+  <rect x="100" y="832" width="1000" height="42" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+  <text x="600" y="860" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="18" fill="#7c2d12">یہ تقابلی تعلیمی خاکہ ہے، ہر زمانے کا یکساں سرکاری دستور نہیں۔</text>
+</svg>

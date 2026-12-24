@@ -16,7 +16,7 @@
 | 05 | Accountability and Public Trust | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-05-ACCOUNTABILITY-AND-PUBLIC-TRUST.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) |
 | 06 | The Prophetic Model of Leadership | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-06-THE-PROPHETIC-MODEL-OF-LEADERSHIP.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) |
 | 07 | Leadership of the Rashidun Caliphs | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-07-LEADERSHIP-OF-THE-RASHIDUN-CALIPHS.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) |
-| 08 | Administration and Public Institutions | Outline only | — | — |
+| 08 | Administration and Public Institutions | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-08-ADMINISTRATION-AND-PUBLIC-INSTITUTIONS.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) |
 | 09 | Justice and Legal Responsibilities | Outline only | — | — |
 | 10 | Financial Accountability and Public Resources | Outline only | — | — |
 | 11 | Rights, Protection and Human Dignity | Outline only | — | — |
@@ -179,3 +179,32 @@ Qur'anic references 42:38, 4:58 and 4:135 are locators only. Bukhari 1399–1400
 - DOCX/PDF and website/CMS integration: not performed.
 
 **E06 repository first-draft count after Chapter 07:** 6/16 learner manuscripts; 6/16 instructor keys; 6/16 preliminary source registers; 12 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until its earlier handoff package is integrated and read back from main.
+
+
+## Chapter 08 deliverables
+
+- Learner manuscript: CHAPTER-08-ADMINISTRATION-AND-PUBLIC-INSTITUTIONS.md
+- Instructor answer key: answer-keys/CHAPTER-08-ANSWER-KEY.md
+- Preliminary source register: source-registers/CHAPTER-08-SOURCE-REGISTER.md
+- Visuals: visuals/CHAPTER-08-CLASSICAL-INSTITUTIONS-MAP.svg and visuals/CHAPTER-08-APPOINTMENT-CHARTER-TEMPLATE.svg
+- Package README: CHAPTER-08-README.md
+- Pending-work checklist: pending-work/CHAPTER-08-PENDING-WORK.md
+
+## Chapter 08 scope controls
+
+Chapter 08 follows the outline: dīwān registers/provincial responsibilities, barīd official communication, ḥisba market supervision, appointment letters and standards attributed to Umar-era practice, non-Arab officials and viziers, dismissal/transfer precedents, professionalisation and the salary/integrity balance.
+
+The manuscript treats dīwān, barīd and ḥisba as institutions with changing names, functions and administrative forms across time. The early market supervisor / ṣāḥib al-sūq is distinguished from the later muḥtasib title. Barīd is described as a developing communications network, not an unchanged postal-intelligence agency present in identical form from the beginning. Persian ancestry and non-Muslim identity are kept as separate categories. The al-Mughirah/Basra removal example is a secondary historical lead; the accusation is not described as proven misconduct.
+
+Qur'anic references 4:58, 4:135 and 16:90 are locators only. No unverified Arabic or translated religious quotation is reproduced. No new Hadith wording is included; Chapter 05 remains the cross-reference for officials' gifts and accountability. All source-register entries remain UNVERIFIED.
+
+## Chapter 08 production state
+
+- Learner manuscript: initial Urdu-first working draft committed.
+- Instructor key: initial draft committed.
+- Preliminary source register: committed; all entries UNVERIFIED.
+- Original SVG working visuals: 2; both embedded in the learner manuscript.
+- Approved manuscripts: 0.
+- DOCX/PDF and website/CMS integration: not performed.
+
+**E06 repository first-draft count after Chapter 08:** 7/16 learner manuscripts; 7/16 instructor keys; 7/16 preliminary source registers; 14 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until its earlier handoff package is integrated and read back from main.

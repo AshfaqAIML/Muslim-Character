@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E06
 
-This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–07 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
+This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–08 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
 
 ## Documents
 
@@ -18,15 +18,16 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 17+ · Prerequisites: A03, B01, D01 and E01
 - Language: Urdu-first; Arabic source text only after verification; limited English support
-- Current first-draft repository count: 6/16 learner manuscripts; 0 approved manuscripts
+- Current first-draft repository count: 7/16 learner manuscripts; 0 approved manuscripts
 - Chapter 02 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 03 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 04 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
 - Chapter 05 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
 - Chapter 06 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
 - Chapter 07 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
+- Chapter 08 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
 - Chapter 01: previously reported as prepared in the conversation handoff, but no committed package was found in the master-branch read-back; it is not included in repository counts until integrated and verified.
-- Status: **In progress — initial Chapter 02–05 working packages; all source and review gates remain open**
+- Status: **In progress — initial Chapter 02–08 working packages; all source and review gates remain open**
 
 ## Writing and review rules
 
@@ -96,4 +97,18 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - All source-register entries remain UNVERIFIED. Selected Mushaf, translation, tafsir, printed Hadith, early historical and academic source collation remain open.
 - Qualified Qur'an/tafsir, Hadith/takhrij, early Islamic history, manuscript studies and Islamic governance review remain open.
 - Educational, Urdu proofreading, safeguarding/classroom discussion, SVG browser RTL/mobile/print/accessibility and publication review remain open.
+- DOCX/PDF and website/CMS integration have not been performed.
+
+
+## Chapter 08 review state
+
+- Dīwān, barīd and ḥisba are treated as changing historical institutions; their names and functions are not projected unchanged across all periods.
+- Barīd's communication and reporting functions are kept in historical context; no single uncontested founding date is asserted.
+- Early ṣāḥib al-sūq / market-supervisor references are distinguished from the later muḥtasib office and its varied jurisdiction.
+- Appointment reports attributed to Umar-era practice remain historical leads; no unverified appointment letter is quoted.
+- Persian-origin Barmakid officials and Abbasid Jewish/Christian secretaries or viziers are treated as distinct historical topics.
+- The al-Mughirah/Basra dismissal or transfer report remains a secondary-source lead; the accusation is not treated as proof of guilt.
+- All source-register entries remain UNVERIFIED. Primary Arabic historical sources, printed classical editions, papyri/epigraphy and full academic studies require collation.
+- Qualified Qur'an/tafsir, early Islamic institutional history, Abbasid administration, classical governance and Hanafi/Ahl-e-Sunnat review remain open.
+- Educational, Urdu proofreading, safeguarding/privacy, SVG browser RTL/mobile/print/accessibility and publication review remain open.
 - DOCX/PDF and website/CMS integration have not been performed.

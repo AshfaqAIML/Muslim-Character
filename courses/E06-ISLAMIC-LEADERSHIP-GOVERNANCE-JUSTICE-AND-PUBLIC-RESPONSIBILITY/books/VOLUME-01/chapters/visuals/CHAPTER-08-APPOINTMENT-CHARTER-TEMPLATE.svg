@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980" role="img" aria-labelledby="title desc">
+  <title id="title">کمیونٹی ادارے کا تقرری چارٹر</title>
+  <desc id="desc">ایک قابلِ تکمیل غیر تصویری چارٹر جس میں منصب، اہلیت، انتخاب، ذمہ داری، اختیار، معاوضہ، مفادات کا ٹکراؤ، نگرانی اور منصفانہ برطرفی کے حصے ہیں۔</desc>
+  <rect x="18" y="18" width="1164" height="944" rx="28" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <text x="600" y="76" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="36" font-weight="700" fill="#172554">ادارے کا تقرری چارٹر — نمونہ</text>
+  <text x="600" y="120" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="21" fill="#475569">منصب، اہلیت، اختیار، معاوضہ اور جواب دہی کو تحریری بنائیں</text>
+  
+  <g fill="#ffffff" stroke="#64748b" stroke-width="2">
+    <rect x="66" y="164" width="510" height="114" rx="16"/>
+    <rect x="624" y="164" width="510" height="114" rx="16"/>
+    <rect x="66" y="302" width="510" height="114" rx="16"/>
+    <rect x="624" y="302" width="510" height="114" rx="16"/>
+    <rect x="66" y="440" width="510" height="114" rx="16"/>
+    <rect x="624" y="440" width="510" height="114" rx="16"/>
+    <rect x="66" y="578" width="510" height="114" rx="16"/>
+    <rect x="624" y="578" width="510" height="114" rx="16"/>
+    <rect x="66" y="716" width="510" height="114" rx="16"/>
+    <rect x="624" y="716" width="510" height="114" rx="16"/>
+  </g>
+  <g font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" direction="rtl" unicode-bidi="plaintext">
+    <g fill="#1e3a8a" font-size="27" font-weight="700" text-anchor="middle">
+      <text x="321" y="210">منصب اور مقصد</text>
+      <text x="879" y="210">اہلیت اور تجربہ</text>
+      <text x="321" y="348">انتخاب کا معیار</text>
+      <text x="879" y="348">ذمہ داری اور اختیار</text>
+      <text x="321" y="486">وسائل اور معاوضہ</text>
+      <text x="879" y="486">مفادات کا ٹکراؤ</text>
+      <text x="321" y="624">نگرانی اور جائزہ</text>
+      <text x="879" y="624">شکایت اور جواب</text>
+      <text x="321" y="762">معطلی، برطرفی اور اپیل</text>
+      <text x="879" y="762">ہینڈ اوور اور ریکارڈ</text>
+    </g>
+    <g fill="#475569" font-size="18" text-anchor="middle">
+      <text x="321" y="248">عہدہ، مدت، مقصد</text>
+      <text x="879" y="248">علم، مہارت، لازمی شرطیں</text>
+      <text x="321" y="386">انٹرویو، شفاف اسکور، وجہ</text>
+      <text x="879" y="386">فیصلے کی حد اور رپورٹنگ</text>
+      <text x="321" y="524">تنخواہ، اخراجات، سہولت</text>
+      <text x="879" y="524">تحائف، رشتہ داری، ذاتی فائدہ</text>
+      <text x="321" y="662">supervisor، مالی audit، کارکردگی</text>
+      <text x="879" y="662">محفوظ چینل، ثبوت، جواب</text>
+      <text x="321" y="800">وجہ، سماعت، فیصلہ، appeal</text>
+      <text x="879" y="800">اثاثے، رسائی، زیرِ التوا کام</text>
+    </g>
+  </g>
+  <rect x="100" y="866" width="1000" height="58" rx="14" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+  <text x="600" y="902" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="19" fill="#7c2d12">مقامی قانون، ادارے کے دستور اور اہل ماہرین کے جائزے کے مطابق ڈھالیں۔</text>
+</svg>
