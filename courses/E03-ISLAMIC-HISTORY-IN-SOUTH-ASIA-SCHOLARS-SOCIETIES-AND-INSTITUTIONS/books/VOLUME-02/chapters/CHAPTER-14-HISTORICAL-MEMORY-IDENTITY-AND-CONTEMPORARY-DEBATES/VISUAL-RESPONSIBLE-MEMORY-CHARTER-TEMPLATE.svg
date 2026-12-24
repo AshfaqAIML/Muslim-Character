@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">ذمہ دار حافظے کا منشور — تعلیمی ٹیمپلیٹ</title>
+<desc id="desc">بارہ اصولوں پر مشتمل چار حصوں کی ورک شیٹ: تحقیق، ماخذ، تحریر، اور اصلاح۔ طلبہ اپنے الفاظ اور عملی مثالیں درج کر سکتے ہیں۔</desc>
+<defs><style>
+.bg{fill:#f7f4ee}.card{fill:#fff;stroke:#9b9488;stroke-width:2}.title{font:700 31px sans-serif;fill:#25364a}.part{font:700 21px sans-serif;fill:#17324d}.rule{font:17px sans-serif;fill:#232a32}.small{font:15px sans-serif;fill:#5c6570}.line{stroke:#a8a29a;stroke-width:1.5;stroke-dasharray:4 4}
+</style></defs>
+<rect class="bg" width="1200" height="900"/>
+<text x="60" y="62" class="title">ذمہ دار حافظے کا منشور | Responsible-Memory Charter</text>
+<text x="60" y="95" class="small">Learner worksheet · اپنے الفاظ میں لکھیں، مثال دیں، اور ماخذ کا حوالہ درج کریں۔</text>
+<rect x="60" y="125" width="1080" height="150" rx="18" class="card"/>
+<text x="90" y="165" class="part">منشور تیار کرنے والے / گروپ</text>
+<line x1="90" y1="218" x2="1080" y2="218" class="line"/>
+<text x="90" y="250" class="small">موضوع یا memory site: ____________________________________________    تاریخ: __________________</text>
+<g>
+<rect x="60" y="300" width="520" height="235" rx="18" class="card"/>
+<text x="90" y="340" class="part">حصہ اول — تحقیق سے پہلے</text>
+<text x="90" y="380" class="rule">1. سوال محدود اور واضح رکھیں۔</text>
+<text x="90" y="410" class="rule">2. ہر دعوے کے لیے مناسب ماخذ منتخب کریں۔</text>
+<text x="90" y="440" class="rule">3. یقین اور غیر یقینی کی حد بتائیں۔</text>
+<text x="90" y="485" class="small">ہم کیا جاننا چاہتے ہیں؟</text><line x1="90" y1="515" x2="540" y2="515" class="line"/>
+<rect x="620" y="300" width="520" height="235" rx="18" class="card"/>
+<text x="650" y="340" class="part">حصہ دوم — تحقیق کے دوران</text>
+<text x="650" y="380" class="rule">4. جنوبی ایشیا کے تنوع کا احترام کریں۔</text>
+<text x="650" y="410" class="rule">5. نمائندگی اور مہارت کو الگ رکھیں۔</text>
+<text x="650" y="440" class="rule">6. اختلاف میں ادب اور انصاف قائم رکھیں۔</text>
+<text x="650" y="485" class="small">ہم کن آوازوں کو شامل کریں گے؟</text><line x1="650" y1="515" x2="1100" y2="515" class="line"/>
+<rect x="60" y="560" width="520" height="235" rx="18" class="card"/>
+<text x="90" y="600" class="part">حصہ سوم — تحریر اور تدریس</text>
+<text x="90" y="640" class="rule">7. غم اور انسانی وقار کی حفاظت کریں۔</text>
+<text x="90" y="670" class="rule">8. اجتماعی الزام اور نفرت سے بچیں۔</text>
+<text x="90" y="700" class="rule">9. کم دستاویزی آوازوں کے شواہد تلاش کریں۔</text>
+<text x="90" y="750" class="small">کون سا حساس پہلو محفوظ رکھنا ہے؟</text><line x1="90" y1="775" x2="540" y2="775" class="line"/>
+<rect x="620" y="560" width="520" height="235" rx="18" class="card"/>
+<text x="650" y="600" class="part">حصہ چہارم — اشاعت اور اصلاح</text>
+<text x="650" y="640" class="rule">10. مقامات اور ورثے کی حفاظت کریں۔</text>
+<text x="650" y="670" class="rule">11. رضامندی اور رازداری کا احترام کریں۔</text>
+<text x="650" y="700" class="rule">12. غلطی سامنے آئے تو تصحیح کریں۔</text>
+<text x="650" y="750" class="small">ہم اپنی تحریر کی جانچ کب کریں گے؟</text><line x1="650" y1="775" x2="1100" y2="775" class="line"/>
+</g>
+<text x="60" y="845" class="small">Use public or fictional examples. No learner is required to disclose family history, religion, sect, migration or personal trauma.</text>
+</svg>
