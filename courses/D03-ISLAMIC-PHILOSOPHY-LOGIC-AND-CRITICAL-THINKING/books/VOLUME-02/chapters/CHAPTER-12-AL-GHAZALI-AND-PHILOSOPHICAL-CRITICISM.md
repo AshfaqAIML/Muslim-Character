@@ -410,3 +410,13 @@
 یہ ابتدائی تعلیمی مسودہ ہے۔ بنیادی کلاسیکی متون کے مطبوعہ ایڈیشن، عربی عبارت، ترجمے اور صفحات کی باقاعدہ مقابَلہ کاری نہیں ہوئی۔ تمام ماخذی اندراجات ابتدائی اور UNVERIFIED ہیں۔ کوئی قرآنی یا حدیثی عبارت نقل نہیں کی گئی۔ علیت، جسمانی حشر، تین مخصوص اعتقادی فیصلوں اور پروگرام کی فقہی و اعتقادی تعبیر پر متعلقہ ماہرین کی نظرِ ثانی لازم ہے۔ اردو/عربی، تعلیمی، ادارتی، حفاظتی اور رسائی (accessibility) کی جانچ بھی باقی ہے۔
 
 **اشاعت کی اجازت نہیں۔ یہ صرف ابتدائی اردو اوّل مسودہ ہے۔**
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Incoherence Debate Map](visuals/CHAPTER-12-INCOHERENCE-DEBATE-MAP.svg)
+
+*بصری معاونت: Incoherence Debate Map۔*
+
+![Diagram: Legacy Assessment Sheet](visuals/CHAPTER-12-LEGACY-ASSESSMENT-SHEET.svg)
+
+*بصری معاونت: Legacy Assessment Sheet۔*

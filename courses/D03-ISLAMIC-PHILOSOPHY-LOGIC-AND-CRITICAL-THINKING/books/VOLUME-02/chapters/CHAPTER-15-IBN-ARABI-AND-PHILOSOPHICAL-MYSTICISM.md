@@ -385,3 +385,13 @@
 **حیثیت:** ابتدائی اردو اوّل ورکنگ ڈرافٹ؛ غیر منظور شدہ۔  
 **کھلے مراحل:** اصل مطبوعہ متون کی تعیین و تصدیق، علمی و کلامی نظرِ ثانی، اردو/عربی اصطلاحی جانچ، تعلیمی و اداراتی جائزہ، حفاظتی اور رسائی کی جانچ، اور اشاعتی منظوری۔  
 **حجمِ دائرہ:** صرف تین سرکاری موضوعات؛ اگلے باب میں شاہ ولی اللہ اور بعد کی جنوبی ایشیائی فکری روایت کا تفصیلی مطالعہ ہوگا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Reading Caution Card](visuals/CHAPTER-15-READING-CAUTION-CARD.svg)
+
+*بصری معاونت: Reading Caution Card۔*
+
+![Diagram: Scholarly Reception Spectrum](visuals/CHAPTER-15-SCHOLARLY-RECEPTION-SPECTRUM.svg)
+
+*بصری معاونت: Scholarly Reception Spectrum۔*

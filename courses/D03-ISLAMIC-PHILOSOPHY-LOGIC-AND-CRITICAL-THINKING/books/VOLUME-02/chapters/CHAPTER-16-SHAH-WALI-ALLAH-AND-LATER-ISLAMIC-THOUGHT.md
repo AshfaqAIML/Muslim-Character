@@ -385,3 +385,13 @@
 **حیثیت:** ابتدائی اردو اوّل ورکنگ ڈرافٹ؛ غیر منظور شدہ۔  
 **کھلے مراحل:** اصل عربی/فارسی نسخوں کی تعیین و تصدیق، فقہی و صوفیانہ تعبیرات کی specialist review، تاریخی و معاشی دعووں کی جانچ، اردو/عربی اصطلاحی proofreading، تعلیمی و اداراتی جائزہ، safeguarding، accessibility/RTL اور اشاعتی منظوری۔  
 **دائرۂ کار:** تین سرکاری موضوعات؛ اگلا باب جدید فلسفہ اور معاصر مسلم مفکرین کا مطالعہ کرے گا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Delhi Scholarly Network](visuals/CHAPTER-16-DELHI-SCHOLARLY-NETWORK.svg)
+
+*بصری معاونت: Delhi Scholarly Network۔*
+
+![Diagram: Four Dimension Synthesis](visuals/CHAPTER-16-FOUR-DIMENSION-SYNTHESIS.svg)
+
+*بصری معاونت: Four Dimension Synthesis۔*

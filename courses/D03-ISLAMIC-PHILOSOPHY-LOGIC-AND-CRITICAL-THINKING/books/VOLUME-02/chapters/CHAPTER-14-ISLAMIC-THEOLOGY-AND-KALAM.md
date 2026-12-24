@@ -276,3 +276,13 @@
 - D-03 حجم کی تقسیم، D-04 حصوں کی ترتیب اور D-06 ماہرین کی نظرِ ثانی بدستور کھلے ہیں۔
 
 **مسودے کی حیثیت:** ابتدائی ورکنگ ڈرافٹ؛ غیر منظور شدہ؛ اشاعت کے لیے تیار نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Kalam Schools Diagram](visuals/CHAPTER-14-KALAM-SCHOOLS-DIAGRAM.svg)
+
+*بصری معاونت: Kalam Schools Diagram۔*
+
+![Diagram: Topics And Boundaries](visuals/CHAPTER-14-TOPICS-AND-BOUNDARIES.svg)
+
+*بصری معاونت: Topics And Boundaries۔*
