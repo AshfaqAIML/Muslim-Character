@@ -13,7 +13,7 @@
  <text x="1490" y="174" font-size="28" fill="#E3ECE6">منتخب علمی ادوار اور تین شخصیات — مکمل فہرست نہیں</text>
 </g>
 <line x1="210" y1="380" x2="1390" y2="380" stroke="#789282" stroke-width="9" stroke-linecap="round"/>
-<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl" unicode-bidi="plaintext" filter="url(#shadow)">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl" unicode-bidi="plaintext">
  <circle cx="300" cy="380" r="25" fill="#B68C55" stroke="#FFFFFF" stroke-width="7"/>
  <rect x="95" y="280" width="410" height="340" rx="24" fill="#FFFFFF"/>
  <text x="475" y="337" text-anchor="start" font-size="28" font-weight="700" fill="#795B30">ابتدائی ادوار</text>
@@ -38,7 +38,7 @@
  <text x="1480" y="478" text-anchor="start" font-size="20" fill="#6F7888">مختلف شکلوں میں فعال</text>
  <text x="1480" y="555" text-anchor="start" font-size="17" fill="#8B93A0">علاقائی فرق محفوظ رکھیں</text>
 </g>
-<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl" unicode-bidi="plaintext" filter="url(#shadow)">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl" unicode-bidi="plaintext">
  <rect x="95" y="690" width="450" height="340" rx="25" fill="#FFFFFF"/>
  <rect x="95" y="690" width="450" height="18" rx="9" fill="#71899A"/>
  <text x="510" y="770" text-anchor="start" font-size="33" font-weight="700" fill="#486679">زینب بنت الکمال</text>
