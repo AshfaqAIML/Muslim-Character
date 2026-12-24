@@ -131,3 +131,13 @@
 اس مسودے کے بنیادی حدیثی مقامات اور ابتدائی آن لائن تحقیق Chapter 16 کے الگ Source Register میں درج ہیں۔ ویب پر دستیاب حوالہ جات تحقیق کے ابتدائی locators ہیں، منتخب مطبوعہ نسخوں کا بدل نہیں۔ کسی عربی عبارت یا Kanz-ul-Iman ترجمے کو مطبوعہ نسخے سے مقابلہ کیے بغیر حتمی متن نہ سمجھا جائے۔ اہلِ سنت حنفی علمی روایت کے مطابق عقیدہ، فقہ، حدیثی درجہ بندی اور تعبیر کے مقامات پر اہلِ علم کی نظرثانی ضروری ہے۔
 
 **حتمی حیثیت:** پہلا اردو اداری مسودہ؛ حدیثی تخریج، مطبوعہ نسخوں کی مقابَلہ کاری، علمی و تعلیمی نظرثانی، اردو پروف ریڈنگ اور اشاعت کی منظوری باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: One Month Character Tracker](visuals/CHAPTER-16-ONE-MONTH-CHARACTER-TRACKER.svg)
+
+*بصری معاونت: One Month Character Tracker۔*
+
+![Diagram: Shamail Traits Gallery](visuals/CHAPTER-16-SHAMAIL-TRAITS-GALLERY.svg)
+
+*بصری معاونت: Shamail Traits Gallery۔*
