@@ -1,11 +1,43 @@
 # Lesson 06 — Legal Method and the Hanafi Tradition
+# سبق 06 — حنفی فقہی روایت اور استدلال کا طریقہ
 
-Ahmad Raza worked within the Hanafi legal tradition. Learners must distinguish foundational religious evidence from the juristic methods through which scholars interpret and apply it. The Qur'an and authentic Sunnah are foundational; Hanafi legal scholarship also discusses consensus, analogy, legal principles and inherited doctrine.
+**E03 · Chapter 11 · Part II · expanded Urdu-first lesson**
 
-Taqlid, tarjih, takhrij and rasm al-ifta are technical terms, not interchangeable labels. Taqlid concerns following a recognised legal school or qualified juristic authority. Tarjih concerns preferring one position among competing views according to recognised principles. Takhrij can refer to deriving or extending a ruling through established methods. Rasm al-ifta concerns the principles and practice of issuing fatwas. Exact meaning depends on context.
+### اصول اور فقہی روایت
 
-Ahmad Raza's works engage classical Hanafi authorities. Identify which authority is cited, what the passage says, whether it is direct quotation or paraphrase, and how it is used. Merely listing famous jurists does not demonstrate a legal method.
+احمد رضا خان حنفی فقہی روایت سے وابستہ تھے۔ حنفی فقہ ایک تاریخی اور علمی روایت ہے جس میں قرآن و سنت کی بنیادی حیثیت کے ساتھ اجماع، قیاس، اصولِ فقہ، فقہی ذخیرہ، علما کی تعبیرات اور عملی افتا کے طریقے زیرِ بحث آتے ہیں۔ کسی فقہی نتیجے کو سمجھنے کے لیے صرف آخری حکم پڑھنا کافی نہیں؛ یہ بھی جاننا ضروری ہے کہ حکم کس اصول، کس صورت اور کن شرائط کے تحت اخذ کیا گیا۔
 
-Hadith citations require special care. Separate the original report, later commentary, juristic inference and author's conclusion. Numbering differs across editions; never invent a number or grading.
+### اہم اصطلاحات
 
-**Method exercise:** Select a fatwa from a verified printed edition; record question and answer; identify sources; separate quotation from paraphrase; trace the Hanafi authority; ask a qualified reviewer to assess the interpretation; log unresolved issues.
+**تقلید:** کسی معتبر فقہی مکتب یا اہلِ علم کی علمی رہنمائی اختیار کرنا۔ اس اصطلاح کو سیاق سے الگ کر کے محض نعرہ نہ بنایا جائے۔
+
+**ترجیح:** متعدد فقہی اقوال میں اصولی بنیاد پر کسی ایک قول کو راجح قرار دینا۔ ترجیح کے لیے اصول اور دلیل درکار ہیں۔
+
+**تخریج:** قائم شدہ فقہی اصول یا سابقہ فقہی نظائر کی بنیاد پر کسی نئے یا جزوی مسئلے کا حکم متعین کرنے کا عمل۔ مختلف علمی متون میں اس کے استعمال کی تفصیل بدل سکتی ہے۔
+
+**رسمِ افتا:** فتویٰ دینے کے علمی ضوابط، سوال سمجھنے، ماخذ دیکھنے، جواب لکھنے اور جواب کی حدود واضح کرنے کے طریقے۔
+
+ان اصطلاحات کو ایک دوسرے کا بدل نہ سمجھیں۔ کسی مخصوص متن میں ان کے معنی اسی متن کے سیاق سے متعین کیے جائیں۔
+
+### فقہی حوالہ کیسے استعمال ہوتا ہے؟
+
+جب کسی فتویٰ میں کسی قدیم حنفی فقیہ یا کتاب کا حوالہ آئے تو محقق کو اصل عبارت تلاش کرنی چاہیے۔ یہ معلوم کریں کہ مصنف نے لفظ بہ لفظ نقل کیا ہے یا مفہوم بیان کیا ہے؛ حوالہ دلیل کے طور پر آیا ہے، مثال کے طور پر یا کسی سابقہ اختلاف کی وضاحت کے لیے؛ اور کیا اس کے بعد مصنف نے کوئی نئی تطبیق کی ہے۔
+
+حدیث کے حوالے میں اصل روایت، شارح کی توضیح، فقہی استنباط اور مصنف کے نتیجے کو الگ رکھیں۔ مختلف مطبوعات میں حدیث نمبروں کا فرق ہو سکتا ہے۔ نمبر یا درجہ خود سے درج کرنا علمی غلطی ہے۔ حدیث کی صحت کے بارے میں دعویٰ اسی وقت کیا جائے جب متعلقہ روایت، ماخذ اور معتبر حکم کی جانچ ہو۔
+
+### فقہی مطالعے میں عام غلطیاں
+
+- ایک جملہ لے کر پورے فتویٰ کا نتیجہ نکال لینا۔
+- سوال کے حالات حذف کر دینا۔
+- فقہی قول اور مصنف کے اپنے استنباط کو ایک سمجھ لینا۔
+- ایک ایڈیشن کا صفحہ دوسرے ایڈیشن پر لاگو کرنا۔
+- مخالف قول کا صرف خلاصہ پڑھنا، اصل عبارت نہ دیکھنا۔
+- کسی پیچیدہ مسئلے پر غیر اہل شخص سے قطعی حکم لینا۔
+
+### اس سبق کا خلاصہ
+
+فقہی روایت اصول، نصوص، سابقہ فقہا، استدلال اور تطبیق کا مربوط نظام ہے۔ احمد رضا خان کے طریقۂ استدلال کا مطالعہ ان کے اصل فتاویٰ اور مراجع کے ساتھ کیا جانا چاہیے، نہ کہ صرف بعد کے تعارف یا دعوے سے۔ [P01، S01، S05]
+
+**تحقیقی سرگرمی:** ایک فتویٰ کے اندر موجود ایک فقہی اصطلاح منتخب کریں۔ اس کا معنی کسی مستند حنفی اصولی متن سے معلوم کریں، پھر بتائیں کہ فتویٰ میں وہ کس مفہوم میں استعمال ہوئی ہے۔
+
+---
