@@ -1,7 +1,7 @@
 # Course B — Chapter Outlines
 
 **Course scope:** birth to six years.  
-**Outline revision:** B-OUTLINE v1.0 · **State:** OUTLINE-DRAFT, not approved.
+**Outline revision:** B-OUTLINE v1.0 · **State:** OUTLINE-DRAFT — HOLD FOR OVERLAP REWORK; not approved.
 
 ## Subject map
 

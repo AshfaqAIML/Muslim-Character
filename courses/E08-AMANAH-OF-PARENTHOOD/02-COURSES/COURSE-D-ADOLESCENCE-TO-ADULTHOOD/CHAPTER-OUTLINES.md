@@ -1,7 +1,7 @@
 # Course D — Chapter Outlines
 
 **Course scope:** adolescence through adult transition. Age ranges are approximate and do not determine legal status by themselves.  
-**Outline revision:** D-OUTLINE v1.0 · **State:** OUTLINE-DRAFT, not approved.
+**Outline revision:** D-OUTLINE v1.0 · **State:** OUTLINE-DRAFT — HOLD FOR OVERLAP REWORK; not approved.
 
 ## Subject map
 

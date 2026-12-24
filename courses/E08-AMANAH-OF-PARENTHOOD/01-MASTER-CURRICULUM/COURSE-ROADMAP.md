@@ -6,9 +6,19 @@ No full manuscript production begins until course identity and duplication bound
 
 - Confirm whether E08 is a new permanent parent-course ID, a cross-school specialist certificate or an approved supplement.
 - Confirm School placement. School C is the natural content home because existing School C courses own family and parenting topics. The requested E08 path may be retained as an editorial workspace while this is pending.
-- Compare every proposed E08 chapter against C03, C04 and C05 outlines.
-- Identify unique E08 learning outcomes and remove duplicate chapter scopes.
+- [Completed as a desk audit] Compare all 42 proposed E08 chapter entries against live C03, C04 and C05 outlines; see [OVERLAP-AUDIT.md](../09-PROGRESS-TRACKING/OVERLAP-AUDIT.md).
+- Reframe each outline as an advanced specialist extension; identify exact owner chapter references, non-repeat boundaries and unique E08 outcomes.
+- Obtain curriculum-owner approval of the revised boundaries before manuscript production.
 - Confirm title, award language, duration and prerequisites.
+
+## Phase 0B — Required outline rework and owner approval
+
+- Revise every Course A–D chapter so its E08 contribution is evidence literacy, specialist application or case-based parent support rather than repeated introductory teaching.
+- Preserve Course E's distinctive Jewish primary-source and community-context study; use D08 comparative-method standards.
+- Add to each chapter: prerequisite owner references, explicit exclusions, E08-only outcomes, new source domains, reviewers and a distinct applied assessment.
+- Secure owner decisions on course identity, School placement and status as parent course/certificate/supplement.
+
+**Exit test:** no chapter remains a duplicate of C03/C04/C05; all five revised outlines have recorded owner decisions. Manuscript production remains blocked until this exit test is met.
 
 ## Phase 1 — Academic architecture
 

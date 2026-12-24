@@ -1,7 +1,7 @@
 # Course A — Chapter Outlines
 
 **Course scope:** preconception readiness through pregnancy, birth preparation and early postpartum transition.  
-**Outline revision:** A-OUTLINE v1.0 · **State:** OUTLINE-DRAFT, not approved.
+**Outline revision:** A-OUTLINE v1.0 · **State:** OUTLINE-DRAFT — HOLD FOR OVERLAP REWORK; not approved.
 
 ## Subject map
 

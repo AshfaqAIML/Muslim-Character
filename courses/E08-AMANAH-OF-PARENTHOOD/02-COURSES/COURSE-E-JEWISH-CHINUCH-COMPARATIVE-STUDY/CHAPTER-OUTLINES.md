@@ -1,7 +1,7 @@
 # Course E — Chapter Outlines
 
 **Course scope:** selected Jewish child-education and family traditions compared with Islamic tarbiyah. No single Jewish community is treated as representative of all Jews.  
-**Outline revision:** E-OUTLINE v1.0 · **State:** OUTLINE-DRAFT, not approved.
+**Outline revision:** E-OUTLINE v1.0 · **State:** OUTLINE-DRAFT — HOLD FOR OVERLAP REWORK; not approved.
 
 ## Subject map
 

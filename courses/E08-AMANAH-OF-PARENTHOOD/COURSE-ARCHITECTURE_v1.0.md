@@ -1,6 +1,7 @@
 # E08 Course Architecture — v1.0
 
-**Status:** proposed interdisciplinary and comparative architecture; catalogue registration and specialist review pending.
+**Status:** proposed interdisciplinary and comparative architecture; catalogue registration and specialist review pending.  
+**Cross-course audit:** desk audit complete; major overlap with C03/C04/C05 confirmed. All chapter outlines are on hold for rework before manuscript production. See [OVERLAP-AUDIT](09-PROGRESS-TRACKING/OVERLAP-AUDIT.md).
 
 ## Identity
 

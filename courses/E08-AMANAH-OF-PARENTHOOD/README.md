@@ -28,6 +28,7 @@ This workspace is the controlling academic and editorial plan for the proposed A
 - [Academic progression](01-MASTER-CURRICULUM/ACADEMIC-PROGRESSION.md)
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md)
 - [Current progress tracker](09-PROGRESS-TRACKING/E08-PROGRESS.md)
+- [C03/C04/C05 cross-course overlap audit](09-PROGRESS-TRACKING/OVERLAP-AUDIT.md) — chapter-by-chapter duplication assessment and required E08 boundaries
 - [Catalogue and overlap decisions](09-PROGRESS-TRACKING/CATALOGUE-AND-OVERLAP-DECISIONS.md)
 
 ## Programme mission

@@ -21,7 +21,7 @@
 | Visual standards | 1 | 1 | Draft; no chapter visuals |
 | Instructor resource framework | 1 | 1 | Draft; no chapter keys |
 | Scholarly review framework | 2 | 2 | Draft; no completed reviews |
-| Progress and decision records | 3 | 3 | Initial state |
+| Progress and decision records / audit | 4 | 4 | Initial records plus completed desk audit |
 
 ## Chapter-outline frontier
 

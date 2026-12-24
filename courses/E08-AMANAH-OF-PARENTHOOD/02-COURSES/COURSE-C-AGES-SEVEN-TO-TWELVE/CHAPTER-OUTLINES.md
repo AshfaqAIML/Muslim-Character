@@ -1,7 +1,7 @@
 # Course C — Chapter Outlines
 
 **Course scope:** ages seven to twelve; ages are indicative, not rigid developmental thresholds.  
-**Outline revision:** C-OUTLINE v1.0 · **State:** OUTLINE-DRAFT, not approved.
+**Outline revision:** C-OUTLINE v1.0 · **State:** OUTLINE-DRAFT — HOLD FOR OVERLAP REWORK; not approved.
 
 ## Subject map
 
