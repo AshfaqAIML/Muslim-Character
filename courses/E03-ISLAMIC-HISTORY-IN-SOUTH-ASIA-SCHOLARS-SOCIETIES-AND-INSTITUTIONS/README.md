@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E03
 
-This is the E03 course architecture and manuscript workspace. **Chapters 01–10 now have initial Urdu-first editorial packages.** Chapters 01–04 are in Volume I's working allocation; Chapters 05–10 are the first six packages in Volume II's working allocation. No scholarly approval or publication release is implied.
+This is the E03 course architecture and manuscript workspace. **Chapters 01–11 now have initial Urdu-first editorial packages.** Chapters 01–04 are in Volume I's working allocation; Chapters 05–10 are the first six packages in Volume II's working allocation. No scholarly approval or publication release is implied.
 
 ## Documents
 
@@ -136,12 +136,28 @@ This is the E03 course architecture and manuscript workspace. **Chapters 01–10
 
 **Chapter 10 status:** Initial detailed Urdu-first package committed. All 35 source-register entries remain UNVERIFIED. Historical, Hanafi and theological specialist review, exact source collation, Urdu proofreading, educational/accessibility review and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
 
+
+## Chapter 11 — Imam Ahmad Raza Khan and His Intellectual Heritage
+
+Chapter 11 is developed as a standalone five-part Urdu-first book with twelve lessons.
+
+- [Book README](books/VOLUME-02/chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/README.md)
+- [Book plan and detailed contents](books/VOLUME-02/chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/BOOK-PLAN-AND-TOC.md)
+- [Complete learner manuscript](books/VOLUME-02/chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/BOOK-MANUSCRIPT.md)
+- [Source register](books/VOLUME-02/chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/SOURCE-REGISTER.md)
+- [Instructor guide](books/VOLUME-02/chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Pending work](books/VOLUME-02/chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/PENDING-WORK.md)
+- [Corpus map](books/VOLUME-02/chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/VISUAL-CORPUS-MAP.svg)
+- [Legacy ecosystem](books/VOLUME-02/chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/VISUAL-LEGACY-ECOSYSTEM.svg)
+
+**Status:** Initial five-part, twelve-lesson book committed. Source verification and scholarly, educational, language, production and publication gates remain open.
+
 ## Quick facts
 
 - Core textbook: *Islam in South Asia: Intellectual Heritage, Society and Historical Transformation*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 14–25 · Prerequisites: E01; E02 recommended
-- Course status: **Initial manuscript packages begun; 10/14 chapters have initial working packages; 0 approved manuscripts.**
+- Course status: **Initial manuscript packages begun; 11/14 chapters have initial working packages; 0 approved manuscripts.**
 
 ## Governance and open decisions
 
