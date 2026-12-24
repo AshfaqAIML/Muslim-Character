@@ -515,3 +515,13 @@
 - امام غزالی کی *احیاء علوم الدین* میں کتاب العلم اور آدابِ تعلم کے متعلقہ مباحث، منتخب مطبوعہ ایڈیشن کے مطابق — صرف مکمل عبارت، جلد، صفحہ، ناشر اور سیاق کی تصدیق کے بعد۔
 
 **ماخذی احتیاط:** اس ابتدائی مسودے میں کوئی مخصوص حدیث، عربی دعا، آیت کا متن یا ترجمہ، یا کلاسیکی عالم کا لفظی اقتباس نقل نہیں کیا گیا۔ تمام حوالہ جاتی اندراجات UNVERIFIED ہیں اور انہیں مکمل ماخذی جانچ اور متعلقہ ماہرین کے جائزے سے گزرنا ہوگا۔ یہ ابتدائی تعلیمی مسودہ ہے، فتویٰ یا منظور شدہ مطبوعہ متن نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Course Reflection Template](visuals/CHAPTER-16-COURSE-REFLECTION-TEMPLATE.svg)
+
+*بصری معاونت: Course Reflection Template۔*
+
+![Diagram: Intellectual Humility Practices Card](visuals/CHAPTER-16-INTELLECTUAL-HUMILITY-PRACTICES-CARD.svg)
+
+*بصری معاونت: Intellectual Humility Practices Card۔*
