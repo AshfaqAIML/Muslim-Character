@@ -253,3 +253,13 @@
 - تمام دینی حوالہ جاتی اندراجات UNVERIFIED ہیں اور منتخب مطبوعہ نسخوں، ترجمہ و تفسیر، حدیثی تحقیق اور اہلِ سنت حنفی/اہلِ سنت بریلوی اہلِ علم کی نظرثانی کے محتاج ہیں۔
 - جدید تحقیقی اور مالی تعلیم کے وسائل صرف تعلیمی پس منظر ہیں؛ انہیں دینی دلیل، ہر معاشرے پر لاگو ہونے والا ضابطہ یا انفرادی مالی/طبی/قانونی مشورہ نہ سمجھا جائے۔
 - اس باب کو اشاعت سے پہلے بچوں اور بالغ نوجوانوں کی نشوونما، خاندانی نفسیات، مالی تعلیم، صحت و معذوری، safeguarding، اردو/عربی، تدوین اور قابلِ رسائی ڈیزائن کے ماہرین سے جانچنا ضروری ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Adult Readiness Milestones](visuals/CHAPTER-17-ADULT-READINESS-MILESTONES.svg)
+
+*بصری معاونت: Adult Readiness Milestones۔*
+
+![Diagram: Life Skills Checklist](visuals/CHAPTER-17-LIFE-SKILLS-CHECKLIST.svg)
+
+*بصری معاونت: Life Skills Checklist۔*

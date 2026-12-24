@@ -298,3 +298,13 @@
 - **اشاعتی منظوری:** نہیں دی گئی۔
 
 یہ ابتدائی مسودہ ہے، ماہرین کی منظوری یا اشاعت کے لیے تیار نسخہ نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Monthly Parenting Meeting Agenda](visuals/CHAPTER-16-MONTHLY-PARENTING-MEETING-AGENDA.svg)
+
+*بصری معاونت: Monthly Parenting Meeting Agenda۔*
+
+![Diagram: Parenting Covenant Template](visuals/CHAPTER-16-PARENTING-COVENANT-TEMPLATE.svg)
+
+*بصری معاونت: Parenting Covenant Template۔*
