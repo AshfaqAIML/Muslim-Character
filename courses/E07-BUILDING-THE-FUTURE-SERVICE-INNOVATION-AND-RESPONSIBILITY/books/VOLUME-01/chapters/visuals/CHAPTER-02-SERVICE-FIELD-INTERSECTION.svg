@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">خدمت کا میدان: ضرورت، صلاحیت اور دلچسپی</title>
+  <desc id="desc">تین الگ خانوں میں حقیقی ضرورت، دستیاب صلاحیت اور پائیدار دلچسپی دکھائی گئی ہے۔ تینوں کو ملانے والا مرکزی خانہ مناسب خدمت کے میدان کو ظاہر کرتا ہے۔</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="900" fill="#F8FAFC"/>
+  <text x="800" y="92" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="48" font-weight="700" fill="#172554" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">اپنا خدمت کا میدان کیسے چنیں؟</text>
+  <text x="800" y="150" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#475569" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">تین پہلوؤں کو ایک ساتھ دیکھیں</text>
+
+  <rect x="120" y="245" width="390" height="210" rx="28" fill="#E0F2FE" stroke="#0369A1" stroke-width="4"/>
+  <text x="315" y="320" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="42" font-weight="700" fill="#0C4A6E" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">حقیقی ضرورت</text>
+  <text x="315" y="375" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#0C4A6E" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">لوگوں کی مصدقہ حاجت</text>
+  <text x="315" y="414" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="22" fill="#0C4A6E" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">کس مسئلے کا جواب درکار ہے؟</text>
+
+  <rect x="1090" y="245" width="390" height="210" rx="28" fill="#DCFCE7" stroke="#15803D" stroke-width="4"/>
+  <text x="1285" y="320" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="42" font-weight="700" fill="#14532D" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">دستیاب صلاحیت</text>
+  <text x="1285" y="375" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#14532D" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">علم، وقت اور مہارت</text>
+  <text x="1285" y="414" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="22" fill="#14532D" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">میں کیا ذمہ داری سے کر سکتا ہوں؟</text>
+
+  <rect x="605" y="245" width="390" height="210" rx="28" fill="#FEF3C7" stroke="#B45309" stroke-width="4"/>
+  <text x="800" y="320" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="42" font-weight="700" fill="#78350F" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">پائیدار دلچسپی</text>
+  <text x="800" y="375" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#78350F" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">دلچسپی اور مستقل مزاجی</text>
+  <text x="800" y="414" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="22" fill="#78350F" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">میں کس کام پر قائم رہ سکتا ہوں؟</text>
+
+  <path d="M315 470 C315 560 560 565 685 640" fill="none" stroke="#475569" stroke-width="5" marker-end="url(#arrow)"/>
+  <path d="M800 470 L800 620" fill="none" stroke="#475569" stroke-width="5" marker-end="url(#arrow)"/>
+  <path d="M1285 470 C1285 560 1040 565 915 640" fill="none" stroke="#475569" stroke-width="5" marker-end="url(#arrow)"/>
+
+  <rect x="430" y="650" width="740" height="155" rx="30" fill="#172554" stroke="#0F172A" stroke-width="3"/>
+  <text x="800" y="715" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="46" font-weight="700" fill="#FFFFFF" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">مناسب خدمت کا میدان</text>
+  <text x="800" y="765" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="25" fill="#E2E8F0" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ضرورت + صلاحیت + دلچسپی + اخلاقی حدود</text>
+</svg>

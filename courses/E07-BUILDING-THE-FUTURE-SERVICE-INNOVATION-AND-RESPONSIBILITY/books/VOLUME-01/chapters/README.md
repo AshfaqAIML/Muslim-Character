@@ -2,7 +2,7 @@
 ## Building the Muslim Future: Service, Innovation, Knowledge and Human Development
 
 **Volume status:** One planned core volume · 16 official chapters · D-03 volume allocation remains an owner decision.  
-**Production status:** Chapter 01 has an initial Urdu-first seven-file working package; 15 chapters remain outline-only. **Approved manuscripts: 0.**
+**Production status:** Chapters 01–02 have initial Urdu-first working packages; Chapters 03–16 remain outline-only. **Approved manuscripts: 0.**
 
 ## Chapter 01 — What Does It Mean to Build the Future?
 
@@ -17,7 +17,20 @@
 
 **Chapter status:** First editorial draft; all source, scholarly, educational, safeguarding, language, accessibility and publication reviews remain open.
 
-## Chapters 02–16 — Outline-only
+## Chapter 02 — The Muslim Responsibility Towards Humanity
+
+- [Chapter package README](CHAPTER-02-README.md)
+- [Learner manuscript](CHAPTER-02-THE-MUSLIM-RESPONSIBILITY-TOWARDS-HUMANITY.md)
+- [Instructor answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Service-field intersection SVG](visuals/CHAPTER-02-SERVICE-FIELD-INTERSECTION.svg)
+- [Service-field discernment worksheet SVG](visuals/CHAPTER-02-SERVICE-FIELD-DISCERNMENT-SHEET.svg)
+- [Pending-work checklist](pending-work/CHAPTER-02-PENDING-WORK.md)
+- [Controlling chapter outline](../chapter-outlines/CHAPTER-02-OUTLINE.md)
+
+**Chapter status:** First Urdu-first editorial draft; all source, scholarly, educational, safeguarding, language, accessibility and publication reviews remain open.
+
+## Chapters 03–16 — Outline-only
 
 | Chapter | Official title | Status |
 |---:|---|---|

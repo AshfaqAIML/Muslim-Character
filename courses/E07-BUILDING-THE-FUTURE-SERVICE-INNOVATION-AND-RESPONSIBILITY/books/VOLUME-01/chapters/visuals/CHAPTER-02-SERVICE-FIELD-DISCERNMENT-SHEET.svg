@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1200" viewBox="0 0 1400 1200" role="img" aria-labelledby="title desc">
+  <title id="title">خدمت کے میدان کی جانچ کی ورک شیٹ</title>
+  <desc id="desc">چھ بڑے خانے: ضرورت، متعلقہ لوگوں کی آواز، دستیاب صلاحیت، خطرات اور اجازت، پہلا چھوٹا قدم، اور جائزے کی تاریخ۔ ہر خانے میں لکھنے کے لیے خالی جگہ موجود ہے۔</desc>
+  <rect x="0" y="0" width="1400" height="1200" fill="#F8FAFC"/>
+  <text x="700" y="78" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="44" font-weight="700" fill="#172554" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">خدمت کے میدان کی جانچ</text>
+  <text x="700" y="128" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#475569" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">پہلے سمجھیں، پھر محدود اور محفوظ قدم اٹھائیں</text>
+
+  <g fill="#FFFFFF" stroke="#94A3B8" stroke-width="3">
+    <rect x="90" y="185" width="580" height="250" rx="20"/>
+    <rect x="730" y="185" width="580" height="250" rx="20"/>
+    <rect x="90" y="475" width="580" height="250" rx="20"/>
+    <rect x="730" y="475" width="580" height="250" rx="20"/>
+    <rect x="90" y="765" width="580" height="250" rx="20"/>
+    <rect x="730" y="765" width="580" height="250" rx="20"/>
+  </g>
+
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-weight="700" font-size="31" fill="#0F172A" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+    <text x="380" y="240">1 — اصل ضرورت</text>
+    <text x="1020" y="240">2 — لوگوں کی آواز</text>
+    <text x="380" y="530">3 — میری صلاحیت</text>
+    <text x="1020" y="530">4 — خطرات اور اجازت</text>
+    <text x="380" y="820">5 — پہلا چھوٹا قدم</text>
+    <text x="1020" y="820">6 — جائزہ اور جواب دہی</text>
+  </g>
+
+  <g font-family="Noto Sans Arabic, Arial, sans-serif" font-size="21" fill="#475569" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+    <text x="380" y="285">کس خاص مشکل کی تصدیق ہوئی ہے؟</text>
+    <text x="1020" y="285">متاثرہ افراد کو کیسے شامل کریں گے؟</text>
+    <text x="380" y="575">میں کیا کر سکتا ہوں؟ کس مدد کی ضرورت ہے؟</text>
+    <text x="1020" y="575">رازداری، حفاظت اور اجازت کیسے ہوگی؟</text>
+    <text x="380" y="865">کیا کام، کس کے ساتھ اور کب؟</text>
+    <text x="1020" y="865">کامیابی کیسے جانچیں گے؟ کب؟</text>
+  </g>
+
+  <g stroke="#CBD5E1" stroke-width="2" fill="none">
+    <path d="M150 340 H610 M150 380 H610"/>
+    <path d="M790 340 H1250 M790 380 H1250"/>
+    <path d="M150 630 H610 M150 670 H610"/>
+    <path d="M790 630 H1250 M790 670 H1250"/>
+    <path d="M150 920 H610 M150 960 H610"/>
+    <path d="M790 920 H1250 M790 960 H1250"/>
+  </g>
+
+  <rect x="90" y="1050" width="1220" height="95" rx="18" fill="#E0E7FF" stroke="#3730A3" stroke-width="3"/>
+  <text x="700" y="1090" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="28" font-weight="700" fill="#312E81" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">یاد رکھیں: اجازت، رضامندی، رازداری اور اپنی مہارت کی حد کا احترام کریں۔</text>
+  <text x="700" y="1125" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="19" fill="#312E81" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">حساس ذاتی معلومات لکھنے کی ضرورت نہیں؛ فرضی مثال بھی استعمال کی جا سکتی ہے۔</text>
+</svg>
