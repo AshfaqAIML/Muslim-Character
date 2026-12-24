@@ -1,11 +1,42 @@
 # Lesson 09 — Prophetic Devotion, Mawlid and Contested Questions
+# سبق 09 — عشقِ رسول ﷺ، میلاد اور علمی مباحث
 
-Prophetic devotion was central to Ahmad Raza's writing and poetry: love, reverence, salawat, naat, study of the Prophetic path and devotional gatherings. These subjects were debated among South Asian scholars, especially where a specific form of gathering or expression was understood differently.
+**E03 · Chapter 11 · Part III · expanded Urdu-first lesson**
 
-Distinguish the broad value of Prophetic love from the legal assessment of a particular practice. A gathering may include recitation, teaching, poetry, charity, standing, a fixed date or local customs. Scholars may agree about some elements and disagree about others.
+### محبتِ رسول ﷺ اور دینی زندگی
 
-Osman Qazi's academic study examines Ahmad Raza's Mawlid fatwas and treatises in their colonial Indian setting. It is a research lead, not a replacement for the original fatwa corpus. Usha Sanyal's research places devotional practice within the formation of Ahl-e Sunnat identity.
+احمد رضا خان کی تحریروں اور شاعری میں حضور نبی کریم ﷺ سے محبت، تعظیم، درود و سلام، سنت کی پیروی اور نعتیہ ادب کو نمایاں اہمیت حاصل ہے۔ اس موضوع کو سمجھنے کے لیے ان کی شاعری، فتاویٰ، کلامی رسائل اور سوانحی مواد کو الگ الگ پڑھنا چاہیے۔ ایک نعتیہ شعر کا ادبی اسلوب کسی فقہی فتویٰ کا متبادل نہیں اور ایک فتویٰ عوامی مذہبی زندگی کی مکمل تصویر نہیں۔
 
-Poetry and devotional prose must be read according to genre. A metaphor in a naat is not automatically a legal proof. A fatwa is not a complete account of popular practice. A critic's summary is not a substitute for the author's text.
+### میلاد کے مختلف اجزا
 
-**Fair comparison:** define the practice; locate Ahmad Raza's text; locate a representative text from scholars who disagreed; verify edition and context; identify shared premises and the exact disagreement; seek specialist review; do not infer every follower's belief from one text.
+میلاد یا ذکرِ ولادتِ نبوی ﷺ سے متعلق اجتماعات میں مختلف عناصر شامل ہو سکتے ہیں: قرآن خوانی، سیرت کا بیان، درود و سلام، نعت، صدقہ، کھانا تقسیم کرنا، اجتماع کا وقت، مخصوص مقامی رسم یا کسی خاص طریقے سے کھڑا ہونا۔ علمی گفتگو میں پہلے یہ معلوم کرنا ضروری ہے کہ زیرِ بحث عمل کون سا ہے۔ مختلف علما ایک مجموعی اجتماع کے بعض اجزا سے اتفاق اور بعض سے اختلاف کر سکتے ہیں۔
+
+اس لیے “میلاد کے مسئلے” کو ایک ہی غیر واضح جملے میں محدود نہیں کرنا چاہیے۔ سوال یہ ہونا چاہیے کہ کس عمل، کس نیت، کس طریقے، کس شرعی دلیل اور کس تاریخی صورت پر گفتگو ہو رہی ہے۔
+
+### تاریخی اور فقہی مطالعہ
+
+احمد رضا خان کے میلاد سے متعلق فتاویٰ اور تحریروں کے مطالعے میں اصل متن، سوال، جواب، حوالہ جات اور تاریخی سیاق ضروری ہیں۔ عثمان قاضی کا 2025ء کا علمی مقالہ برطانوی ہندوستان میں احمد رضا خان کے میلاد سے متعلق فتاویٰ کو تاریخی تناظر میں دیکھتا ہے۔ یہ جدید تحقیق اصل فتاویٰ کی طرف رہنمائی کرتی ہے، لیکن اصل متن کی جگہ نہیں لے سکتی۔ [S04]
+
+### اختلاف میں انصاف
+
+منصفانہ تقابلی مطالعے کے لیے:
+
+- پہلے عمل کی درست تعریف کریں۔
+- احمد رضا خان کی اصل عبارت حاصل کریں۔
+- اختلاف رکھنے والے عالم کی اصل عبارت بھی حاصل کریں۔
+- دونوں کے استعمال کردہ الفاظ اور دلائل کو پورے سیاق میں پڑھیں۔
+- مشترک عقائد اور حقیقی اختلافی نکتے کو الگ کریں۔
+- کسی ایک عالم کی رائے کو پورے گروہ کا واحد موقف نہ کہیں۔
+- پیچیدہ فقہی مسئلے پر مستند اہلِ افتا کی رائے لیں۔
+
+### شاعری اور فقہی استدلال میں فرق
+
+نعتیہ شاعری میں استعارات، تشبیہ، مبالغۂ محبت، صنعتِ بیان، قافیہ اور عروض استعمال ہوتے ہیں۔ کسی شعر کی ادبی تعبیر کے لیے زبان، صنف اور شاعر کے اسلوب کو سمجھنا ضروری ہے۔ اگر کسی شعر سے فقہی یا عقائدی نتیجہ اخذ کیا جا رہا ہو تو اس کے لیے متعلقہ عقیدہ یا فقہی متن الگ سے دیکھنا چاہیے۔
+
+### اس سبق کا خلاصہ
+
+عشقِ رسول ﷺ، نعت اور میلاد کا مطالعہ کرتے وقت عمومی محبت اور کسی خاص اجتماع یا عمل کے فقہی حکم میں فرق رکھا جائے۔ اصل متون، مکمل سیاق اور علمی ادب کے ساتھ اختلاف کو سمجھا جائے۔ [P03، P08، S04، S07]
+
+**تحقیقی سرگرمی:** ایک میلاد اجتماع کے اجزا کی فہرست بنائیں۔ ہر جزو کے سامنے لکھیں کہ اس کے بارے میں تاریخی معلومات، فقہی سوال یا ادبی اظہار میں سے کون سی نوعیت کا مطالعہ درکار ہے۔
+
+---
