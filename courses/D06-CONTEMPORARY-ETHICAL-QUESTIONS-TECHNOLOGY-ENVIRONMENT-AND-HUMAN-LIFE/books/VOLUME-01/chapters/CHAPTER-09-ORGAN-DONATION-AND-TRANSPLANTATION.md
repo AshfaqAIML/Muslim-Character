@@ -280,3 +280,13 @@ NOTTO کی 2021ء کے قومی پروگرام کی رہنما دستاویز ک
 ---
 
 **تحقیقی و اداری نوٹ:** اس مسودے میں قرآن و حدیث کے اصل عربی اقتباسات یا غیر مصدقہ روایات نقل نہیں کی گئیں۔ سورۂ مائدہ 5:32، دیگر قرآنی آیات، احادیثِ حرمتِ میت اور کلاسیکی فقہی حوالوں کو ماخذی رجسٹر میں تحقیقی سراغ کے طور پر رکھا گیا ہے۔ اصل مطبوعہ نسخوں سے عبارت، ترجمہ، سیاق، نمبرنگ اور صفحہ کی تصدیق، اور مستند بریلوی حنفی عالم کی منظوری اشاعت سے پہلے لازم ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Family Donor Wish Record](visuals/CHAPTER-09-FAMILY-DONOR-WISH-RECORD.svg)
+
+*بصری معاونت: Family Donor Wish Record۔*
+
+![Diagram: Organ Donation Ethical Spectrum](visuals/CHAPTER-09-ORGAN-DONATION-ETHICAL-SPECTRUM.svg)
+
+*بصری معاونت: Organ Donation Ethical Spectrum۔*

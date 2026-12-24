@@ -340,3 +340,13 @@ Somatic gene therapy اور heritable germline editing میں بنیادی فر�
 ---
 
 **تحقیقی و اداری نوٹ:** اس مسودے میں قرآن مجید یا حدیث کے اصل عربی اقتباسات اور غیر مصدقہ روایات نقل نہیں کی گئیں۔ قرآن 17:70، 30:41 اور دیگر متعلقہ آیات صرف تحقیقی سراغ ہیں؛ ان کا متن، ترجمہ اور سیاق منتخب مطبوعہ مصحف اور منظور شدہ ترجمے سے تصدیق کے بعد شامل کیا جا سکتا ہے۔ IIFA کی قراردادوں کا استعمال ان کے نام، تاریخ اور دائرے کے ساتھ کیا گیا ہے۔ مخصوص بریلوی حنفی فقہی جائزہ، مطبوعہ ماخذی تحقیق اور تمام طبی و قانونی نظرثانی اشاعت سے پہلے لازم ہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Genetics Ethics Map](visuals/CHAPTER-10-GENETICS-ETHICS-MAP.svg)
+
+*بصری معاونت: Genetics Ethics Map۔*
+
+![Diagram: Position Paper Guide](visuals/CHAPTER-10-POSITION-PAPER-GUIDE.svg)
+
+*بصری معاونت: Position Paper Guide۔*

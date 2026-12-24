@@ -287,3 +287,13 @@ IPCC کے جائزوں کے مطابق تاریخی اسباب میں لوگوں
 اس ابتدائی مسودے میں سائنسی دعووں کے لیے IPCC ششم جائزہ رپورٹ اور WMO کی 2025ء کی عالمی آب و ہوا رپورٹ کو بنیادی رہنما بنایا گیا ہے۔ تازہ اعداد کی تاریخ اور پیمانے واضح کیے گئے ہیں۔ ناسا کا موسمیاتی شواہد کا تعارفی صفحہ وضاحتی مطالعے کے لیے شامل ہے۔
 
 قرآنی، حدیثی اور کلاسیکی فقہی حوالوں کی طباعتی تصدیق اور اہلِ علم کا جائزہ باقی ہے۔ کوئی غیر مصدقہ حدیث یا قرآنی متن بطور لفظی اقتباس استعمال نہیں ہوا۔ اس مسودے کو اشاعت یا فتویٰ کے لیے منظور شدہ مواد نہ سمجھا جائے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Climate Science Summary Card](visuals/CHAPTER-06-CLIMATE-SCIENCE-SUMMARY-CARD.svg)
+
+*بصری معاونت: Climate Science Summary Card۔*
+
+![Diagram: Collective Response Planner](visuals/CHAPTER-06-COLLECTIVE-RESPONSE-PLANNER.svg)
+
+*بصری معاونت: Collective Response Planner۔*

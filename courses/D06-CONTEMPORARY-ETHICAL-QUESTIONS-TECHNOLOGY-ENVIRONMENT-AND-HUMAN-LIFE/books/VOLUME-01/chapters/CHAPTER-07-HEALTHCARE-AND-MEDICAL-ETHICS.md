@@ -382,3 +382,13 @@ WHO کے مطابق تسکینی نگہداشت صرف زندگی کے آخری 
 بھارت میں مریض کے حقوق کے لیے وزارتِ صحت و خاندانی بہبود کا Charter of Patients’ Rights and Responsibilities استعمال کیا گیا ہے؛ اس کی اپ ڈیٹ کی تاریخ 23 اگست 2021ء ہے اور مقامی قانونی نفاذ الگ جانچ طلب ہے۔ زندگی کے آخری مرحلے کے قانونی تناظر کے لیے سپریم کورٹ کا *Harish Rana v. Union of India*، 2026 INSC 222، 11 مارچ 2026ء کا فیصلہ اہم ہے۔ طبی اخلاقیات کے تقابلی اصولوں کے لیے World Medical Association کی 2019ء Declaration، اور تسکینی نگہداشت کے لیے WHO کی 5 اگست 2020ء fact sheet شامل ہیں۔
 
 فقہی مطالعے کے لیے International Islamic Fiqh Academy کی 1986ء کی Resolution 17 (5/3) اور 1992ء کی Resolution 67 (5/7) بنیادی معاصر اجتماعی ماخذی رہنما ہیں۔ AMJA کی 2023ء کی سفارشات اضافی معاصر مطالعے کے طور پر درج ہیں، نہ کہ برصغیر کے حنفی/اہلِ سنت کے لیے حتمی فتویٰ کے طور پر۔ قرآنی، حدیثی اور مخصوص حنفی/Ahl-e-Sunnat فتاویٰ کی طباعتی تصدیق اور اہلِ علم کا جائزہ باقی ہے۔ کوئی غیر مصدقہ دینی اقتباس درج نہیں کیا گیا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: End Of Life Values Guide](visuals/CHAPTER-07-END-OF-LIFE-VALUES-GUIDE.svg)
+
+*بصری معاونت: End Of Life Values Guide۔*
+
+![Diagram: Patient Rights Card](visuals/CHAPTER-07-PATIENT-RIGHTS-CARD.svg)
+
+*بصری معاونت: Patient Rights Card۔*

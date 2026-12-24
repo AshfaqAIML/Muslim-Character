@@ -361,3 +361,13 @@ IUI، IVF، ICSI، PGT، donor gametes اور surrogacy ایک دوسرے سے �
 قانونی مآخذ میں بھارت کا Assisted Reproductive Technology (Regulation) Act, 2021؛ Surrogacy (Regulation) Act, 2021؛ Surrogacy (Regulation) Amendment Rules, 2024، G.S.R. 119(E)، 21 February 2024؛ Assisted Reproductive Technology (Regulation) Amendment Rules, 2026، G.S.R. 491(E)، 17 June 2026؛ اور Surrogacy (Regulation) Amendment Rules, 2026، G.S.R. 492(E)، 17 June 2026 شامل ہیں۔ ہر قانونی تفصیل کو حتمی اشاعت سے پہلے تازہ Gazette اور اہل قانونی ماہر سے دوبارہ چیک کیا جائے۔
 
 قرآنی، حدیثی اور کلاسیکی حنفی حوالوں کی exact printed-edition collation اور qualified scholarly review باقی ہے۔ کوئی غیر مصدقہ قرآنی یا حدیثی اقتباس شامل نہیں کیا گیا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Couple Question List](visuals/CHAPTER-08-COUPLE-QUESTION-LIST.svg)
+
+*بصری معاونت: Couple Question List۔*
+
+![Diagram: Reproductive Technology Spectrum](visuals/CHAPTER-08-REPRODUCTIVE-TECHNOLOGY-SPECTRUM.svg)
+
+*بصری معاونت: Reproductive Technology Spectrum۔*
