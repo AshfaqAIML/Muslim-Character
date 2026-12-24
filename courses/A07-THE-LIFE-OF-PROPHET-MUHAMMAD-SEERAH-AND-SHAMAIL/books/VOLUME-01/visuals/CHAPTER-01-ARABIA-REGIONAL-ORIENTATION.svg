@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Arabian Peninsula — Regional Orientation (Schematic)</title>
+  <desc id="desc">Schematic regional locator map showing northern Arabia, Najd, Hijaz, Yemen and Oman, with the Red Sea, Persian Gulf and Arabian Sea. It marks Makkah, Yathrib or Madinah, and Ta’if, and uses dashed lines only for broad illustrative directions, not exact historical routes.</desc>
 <rect width="1200" height="820" fill="#f7f3e9"/>
 <text x="600" y="58" text-anchor="middle" font-family="Noto Sans,Arial,sans-serif" font-size="30" font-weight="700" fill="#243447">Arabian Peninsula — Regional Orientation (Schematic)</text>
 <text x="600" y="92" text-anchor="middle" font-family="Noto Sans,Arial,sans-serif" font-size="16" fill="#52616b">Educational locator map only; not a survey map or a reconstruction of exact ancient routes</text>
