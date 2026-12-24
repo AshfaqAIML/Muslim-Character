@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the C01-C07 SVG set for human visual QA; never auto-approve artwork."""
+"""Render C01-C07 for human visual QA; rerun after source fixes; never auto-approve artwork."""
 from __future__ import annotations
 
 import json
