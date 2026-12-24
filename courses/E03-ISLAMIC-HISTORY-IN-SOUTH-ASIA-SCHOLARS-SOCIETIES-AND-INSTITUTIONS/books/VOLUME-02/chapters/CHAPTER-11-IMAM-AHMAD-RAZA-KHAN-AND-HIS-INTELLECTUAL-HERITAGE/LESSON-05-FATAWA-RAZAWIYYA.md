@@ -1,13 +1,41 @@
 # Lesson 05 — Fatawa Razawiyya: Architecture, Scope and Subjects
+# سبق 05 — فتاویٰ رضویہ: علمی ذخیرہ، ترتیب اور مطالعے کا طریقہ
 
-Fatawa Razawiyya is central to the study of Ahmad Raza's legal scholarship. It is a large corpus with a publication and editorial history, not a single book produced at one moment. Different editions, volume arrangements, indexes, translations and collected treatises can change how readers encounter it.
+**E03 · Chapter 11 · Part II · expanded Urdu-first lesson**
 
-First establish the edition: full title, editor/compiler, publisher, place, year, edition, volume, page and question number where available. A digital scan is useful for searching, but its title page and pagination must be checked. A reference to “volume 12” without an edition is incomplete.
+### ایک بڑا علمی مجموعہ
 
-The corpus covers worship, purification, prayer, fasting and pilgrimage; commercial dealings; marriage, family and inheritance; public religious life; local customs; scholarly authority; legal method; and contested practices. These are research categories, not a claim that every edition uses the same arrangement.
+فتاویٰ رضویہ احمد رضا خان کے فقہی کام کا بنیادی ذخیرہ ہے۔ اسے ایسی واحد کتاب نہ سمجھا جائے جو ایک ہی وقت میں ایک ہی ترتیب سے تیار ہوئی۔ اس کے مواد کی جمع، ترتیب، اشاعت، جلد بندی، فہرست سازی اور مختلف ایڈیشنوں کی تاریخ الگ الگ تحقیق کے موضوعات ہیں۔ مختلف مطبوعات میں جلدوں کی ترتیب، صفحات، فہرست اور شامل شدہ رسائل میں فرق ہو سکتا ہے۔
 
-Read a fatwa in five stages: (1) question and context; (2) answer and conclusion; (3) evidence cited; (4) reasoning and legal authorities; (5) later publication and reception. This prevents a short quotation from being mistaken for the whole argument.
+کتاب کا نام لکھ دینا مکمل حوالہ نہیں۔ محقق کو مکمل عنوان، مرتب یا محقق، ناشر، مقامِ اشاعت، سال، ایڈیشن، جلد، صفحہ، سوال نمبر اور اگر ممکن ہو تو اصل سوال کی تاریخ درج کرنی چاہیے۔ ڈیجیٹل اسکین تلاش کے لیے مددگار ہے، لیکن اس کے سرورق، مطبوعہ ایڈیشن اور صفحہ بندی کی تصدیق بھی ضروری ہے۔
 
-The work is also a source for everyday social history. Questions can reveal concerns about local practices, trade, technology, family life, travel and religious authority. But the question is not necessarily a statistically representative sample of the whole population.
+### موضوعات کی وسعت
 
-**Questions:** Why do edition and pagination matter? What is the difference between the original question and an editor's heading? How can fatawa be used as historical sources?
+مجموعے کے مطالعے میں طہارت، نماز، روزہ، حج، زکوٰۃ، تجارت، نکاح، خاندان، وراثت، مساجد، عوامی رسوم، مذہبی اجتماعات، عقائد، علمی اختلافات اور جدید معاشرتی سوالات جیسے موضوعات سامنے آ سکتے ہیں۔ یہ ایک تحقیقی درجہ بندی ہے؛ اسے ہر مطبوعہ ایڈیشن کی اصل فہرست کا متبادل نہیں سمجھنا چاہیے۔
+
+### فتویٰ کے اندر علمی ساخت
+
+ایک تفصیلی فتویٰ میں عموماً یہ اجزا تلاش کیے جا سکتے ہیں: سوال کی صورت، جواب کا نتیجہ، نصوص یا فقہی حوالہ، سابقہ فقہا کا قول، استدلال کی ترتیب، مخالف رائے کا ذکر، اور آخر میں عملی رہنمائی۔ ہر فتویٰ میں یہ تمام اجزا لازماً ایک ہی ترتیب سے نہیں ہوتے۔ اسی لیے اقتباس کو اصل جواب سے الگ کر کے پڑھنا نقصان دہ ہو سکتا ہے۔
+
+### فتاویٰ اور روزمرہ زندگی کی تاریخ
+
+فتاویٰ کے سوالات سے بعض معاشرتی امور کا پتا چلتا ہے: بازار اور تجارت، سفر، مواصلات، خاندان، نکاح، خواتین کے سوالات، مذہبی اجتماعات، مقامی رسوم اور نئی اشیا کے استعمال سے متعلق بحثیں۔ محمد سومَان الٰہ کی 2024ء کی تحقیق نے احمد رضا خان اور سید نذیر حسین کے فتاویٰ کو روزمرہ معاشرت، خواتین، صوفیانہ اصلاح اور جدید اشیا کے استعمال کے سوالات کے حوالے سے پڑھا ہے۔ یہ کام فتاویٰ کو محض مناظرانہ متن کے بجائے سماجی تاریخ کے ماخذ کے طور پر سمجھنے میں مدد دیتا ہے؛ تاہم اسے اصل فتاویٰ کے مکمل مطالعے کا بدل نہیں بنایا جا سکتا۔ [S05]
+
+### اشاعت اور تدوین کے مسائل
+
+بعض مطبوعہ مجموعوں میں پرانے رسائل، خطوط یا جواب الگ صورت میں شامل ہو سکتے ہیں۔ کسی متن کا مجموعے میں شامل ہونا اس کے اصل لکھے جانے کے وقت، پہلی اشاعت اور بعد کے مرتب کے کام کو ایک نہیں بنا دیتا۔ محقق کو یہ فرق قائم رکھنا چاہیے:
+
+- اصل تحریر کب لکھی گئی؟
+- کیا وہ ابتدا میں مستقل رسالہ تھی؟
+- کس نے اسے مجموعے میں شامل کیا؟
+- کیا عنوان مصنف کا ہے یا مرتب کا؟
+- کیا متن میں بعد کی تصحیح، حاشیہ یا اضافہ موجود ہے؟
+- کیا مختلف ایڈیشنوں میں عبارت مختلف ہے؟
+
+### اس سبق کا خلاصہ
+
+فتاویٰ رضویہ کو قانونی، تاریخی، ادبی اور اشاعتی ذخیرے کے طور پر پڑھا جا سکتا ہے۔ لیکن اس کے لیے ایڈیشن کنٹرول، اصل سوال، حوالہ جات اور اشاعتی تاریخ کی تفصیل ضروری ہے۔ [P01، S01، S05]
+
+**تحقیقی سرگرمی:** ایک فتویٰ کے دو دستیاب ایڈیشنوں کا موازنہ کریں۔ سرورق، فہرست، جلد، صفحہ، متن اور حاشیہ میں فرق لکھیں۔ کسی ایک کو خاموشی سے درست قرار نہ دیں؛ فرق کی وضاحت کریں۔
+
+---
