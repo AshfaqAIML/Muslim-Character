@@ -484,3 +484,13 @@
 **معیاری و ریگولیٹری ماخذ:** AAOIFI Shariah Standards؛ Islamic Financial Services Board (IFSB) guidance؛ Reserve Bank of India کے متعلقہ قواعد و Financial Stability Report؛ DICGC depositor guide؛ PFRDA/NPS معلومات؛ SEBI Investor education material۔
 
 **علمی احتیاط:** یہاں کسی قرآنی آیت یا حدیث کا مکمل عربی متن یا کسی مخصوص اردو ترجمے کی عبارت نقل نہیں کی گئی۔ تمام فقہی اور شرعی حوالہ جات ابتدائی تحقیق کے لیے ہیں؛ منتخب مطبوعہ نسخوں، مستند اردو تراجم، تفاسیر، حدیث شروح، اصل قراردادوں اور مستند Barelvi Hanafi/Ahl-e-Sunnat اہلِ علم کی نگرانی میں دوبارہ مقابلہ ضروری ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Banking And Money Creation Diagram](visuals/CHAPTER-12-BANKING-AND-MONEY-CREATION-DIAGRAM.svg)
+
+*بصری معاونت: Banking And Money Creation Diagram۔*
+
+![Diagram: Financial Product Screening Checklist](visuals/CHAPTER-12-FINANCIAL-PRODUCT-SCREENING-CHECKLIST.svg)
+
+*بصری معاونت: Financial Product Screening Checklist۔*

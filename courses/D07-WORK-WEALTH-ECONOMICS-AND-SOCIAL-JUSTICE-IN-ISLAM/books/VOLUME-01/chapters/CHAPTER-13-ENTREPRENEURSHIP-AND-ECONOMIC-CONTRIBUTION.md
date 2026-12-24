@@ -473,3 +473,13 @@
 - Startup India — جموں و کشمیر پالیسی: https://www.startupindia.gov.in/content/sih/en/state-startup-policies/Jammu-and-Kashmir-state-policy.html
 
 **تحقیقی حیثیت:** تمام قرآنی و حدیثی حوالہ جات اور کلاسیکی حنفی مباحث طباعتی نسخوں، کنز الایمان، معتبر اہلِ سنت تفاسیر، شروحِ حدیث اور مستند حنفی مصادر سے تصدیق طلب ہیں۔ جدید مالی معاہدوں، ریاستی اسکیموں، قوانین اور کاروباری ضوابط کے لیے متعلقہ ماہرین کی تازہ جانچ ضروری ہے۔ کسی مخصوص فنڈنگ پروڈکٹ یا ادارے کی شرعی حیثیت کا فیصلہ اس باب میں نہیں کیا گیا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Entrepreneurial Journey Map](visuals/CHAPTER-13-ENTREPRENEURIAL-JOURNEY-MAP.svg)
+
+*بصری معاونت: Entrepreneurial Journey Map۔*
+
+![Diagram: Halal Funding Sources Checklist](visuals/CHAPTER-13-HALAL-FUNDING-SOURCES-CHECKLIST.svg)
+
+*بصری معاونت: Halal Funding Sources Checklist۔*

@@ -456,3 +456,13 @@
 - تمام قرآنی، حدیثی اور کلاسیکی حوالے منتخب طباعتی نسخوں، معتبر تفاسیر و شروح اور مستند حنفی مصادر سے جانچنے کے بعد ہی اشاعت کے لیے منظور کیے جائیں۔
 
 **تحقیقی حیثیت:** PRELIMINARY — دینی، فقہی، قانونی، سماجی پالیسی، تعلیمی اور اشاعتی منظوری باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Anti Poverty Toolkit Diagram](visuals/CHAPTER-14-ANTI-POVERTY-TOOLKIT-DIAGRAM.svg)
+
+*بصری معاونت: Anti Poverty Toolkit Diagram۔*
+
+![Diagram: Poverty Causes Map](visuals/CHAPTER-14-POVERTY-CAUSES-MAP.svg)
+
+*بصری معاونت: Poverty Causes Map۔*

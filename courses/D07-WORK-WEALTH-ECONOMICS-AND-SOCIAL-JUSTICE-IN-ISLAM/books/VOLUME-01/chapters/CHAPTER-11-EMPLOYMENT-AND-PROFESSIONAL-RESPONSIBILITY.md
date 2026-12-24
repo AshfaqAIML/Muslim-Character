@@ -412,3 +412,13 @@ ________________________________________________
 **معاصر قانونی مثال:** ہندوستان کا Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 اور Labour Codes کے متعلق سرکاری نوٹیفکیشن و قواعد۔ ان کا اطلاق، ترامیم اور مقامی طریقۂ کار اشاعت سے پہلے دوبارہ جانچے جائیں۔
 
 **علمی احتیاط:** یہاں کسی قرآنی آیت یا حدیث کا مکمل عربی متن یا کسی مخصوص اردو ترجمے کی عبارت نقل نہیں کی گئی۔ تمام حوالہ جات اشاری اور ابتدائی ہیں؛ منتخب مطبوعہ نسخوں، مستند اردو تراجم، تفاسیر، شروح اور اہلِ علم کی نگرانی میں دوبارہ مقابلہ ضروری ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Amanah Pledge Template](visuals/CHAPTER-11-AMANAH-PLEDGE-TEMPLATE.svg)
+
+*بصری معاونت: Amanah Pledge Template۔*
+
+![Diagram: Mutual Duties Table](visuals/CHAPTER-11-MUTUAL-DUTIES-TABLE.svg)
+
+*بصری معاونت: Mutual Duties Table۔*
