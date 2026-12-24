@@ -3,23 +3,23 @@
 
 **Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
-**Current frontier:** Chapter 03 — Knowledge, Research and Innovation  
-**Next chapter in syllabus order:** Chapter 04 — Education and Human Development
+**Current frontier:** Chapter 04 — Education and Human Development  
+**Next chapter in syllabus order:** Chapter 05 — Identifying Community Needs
 
 ## Production status
 
 | Deliverable | Current count | Status |
 |---|---:|---|
 | Official chapter outlines | 16/16 | Preserved; syllabus order unchanged |
-| Initial learner manuscript packages | 3/16 | Chapters 01–03 committed |
-| Separate instructor answer keys | 3/16 | Chapters 01–03 committed |
-| Preliminary source registers | 3/16 | All entries UNVERIFIED |
-| Standalone SVG source assets | 6 | Two per drafted chapter |
+| Initial learner manuscript packages | 4/16 | Chapters 01–04 committed |
+| Separate instructor answer keys | 4/16 | Chapters 01–04 committed |
+| Preliminary source registers | 4/16 | All entries UNVERIFIED |
+| Standalone SVG source assets | 8 | Two per drafted chapter |
 | Approved manuscripts | 0/16 | No approval claimed |
 | DOCX/PDF learner editions | 0 | Not produced |
 | DOCX/PDF instructor editions | 0 | Not produced |
-| Browser/print/assistive visual QA | 0/3 chapters | Pending |
-| Learning-platform integration | 0/3 chapters | Not claimed |
+| Browser/print/assistive visual QA | 0/4 chapters | Pending |
+| Learning-platform integration | 0/4 chapters | Not claimed |
 
 ## Chapter frontier
 
@@ -33,7 +33,7 @@
 ### Chapter 02 — The Muslim Responsibility Towards Humanity
 
 - **Status:** Initial Urdu-first editorial working package; follows the controlling outline's three topics.
-- **Commit:** [e22ca4ff0175a0ff60b907d4def1866f7f47cfa1](https://github.com/AshfaqAIML/Muslim-Character/commit/3cae0c2515e13197f37810fc633d1b9f91b75fe7)
+- **Commit:** [e22ca4ff0175a0ff60b907d4def1866f7f47cfa1](https://github.com/AshfaqAIML/Muslim-Character/commit/e22ca4ff0175a0ff60b907d4def1866f7f47cfa1)
 - **Learner manuscript:** [Chapter 02](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-02-THE-MUSLIM-RESPONSIBILITY-TOWARDS-HUMANITY.md)
 - **Package README:** [Chapter 02 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-02-README.md)
 - **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
@@ -56,7 +56,19 @@
 - **Read-back:** The final learner Markdown and both standalone SVGs were fetched from main. Both SVG elements passed a basic tag-balance check, and both relative Markdown image references were confirmed. This is structural checking, not visual rendering or browser approval.
 - **Review:** Source verification, qualified fiqh/Hadith review, modern research-methods review, educational/safeguarding/Urdu proofing and visual/accessibility QA remain open. No DOCX/PDF or platform integration is claimed.
 
-### Chapters 04–16
+### Chapter 04 — Education and Human Development
+
+- **Status:** Initial Urdu-first editorial working package; follows the controlling outline's three topics.
+- **Commit:** To be recorded after this package commit.
+- **Learner manuscript:** [Chapter 04](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-04-EDUCATION-AND-HUMAN-DEVELOPMENT.md)
+- **Package README:** [Chapter 04 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-04-README.md)
+- **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- **Visuals:** [Renewal engine diagram](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-04-RENEWAL-ENGINE-DIAGRAM.svg) · [Teaching commitment card](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-04-TEACHING-COMMITMENT-CARD.svg)
+- **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-04-PENDING-WORK.md)
+- **Review:** Religious source verification, qualified scholarly review, education research review, educational/safeguarding/Urdu proofing and visual/accessibility QA remain open. No DOCX/PDF or platform integration is claimed.
+
+### Chapters 05–16
 
 Outline-only. Generate one complete chapter package at a time, in syllabus order, after reading its controlling outline and the current course architecture.
 

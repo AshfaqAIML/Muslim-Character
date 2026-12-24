@@ -2,7 +2,7 @@
 ## Building the Muslim Future: Service, Innovation, Knowledge and Human Development
 
 **Volume status:** One planned core volume · 16 official chapters · D-03 volume allocation remains an owner decision.  
-**Production status:** Chapters 01–03 have initial Urdu-first working packages; Chapters 04–16 remain outline-only. **Approved manuscripts: 0.**
+**Production status:** Chapters 01–04 have initial Urdu-first working packages; Chapters 05–16 remain outline-only. **Approved manuscripts: 0.**
 
 ## Chapter 01 — What Does It Mean to Build the Future?
 
@@ -43,11 +43,24 @@
 
 **Chapter status:** Initial Urdu-first editorial draft; source, scholarly, educational, safeguarding, language, visual, accessibility and publication reviews remain open.
 
-## Chapters 04–16 — Outline-only
+## Chapter 04 — Education and Human Development
+
+- [Chapter package README](CHAPTER-04-README.md)
+- [Learner manuscript](CHAPTER-04-EDUCATION-AND-HUMAN-DEVELOPMENT.md)
+- [Instructor answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Renewal engine diagram SVG](visuals/CHAPTER-04-RENEWAL-ENGINE-DIAGRAM.svg)
+- [Teaching commitment card SVG](visuals/CHAPTER-04-TEACHING-COMMITMENT-CARD.svg)
+- [Pending-work checklist](pending-work/CHAPTER-04-PENDING-WORK.md)
+- [Controlling chapter outline](../chapter-outlines/CHAPTER-04-OUTLINE.md)
+
+**Chapter status:** Initial Urdu-first editorial draft; source, scholarly, educational, safeguarding, language, visual, accessibility and publication reviews remain open.
+
+## Chapters 05–16 — Outline-only
 
 | Chapter | Official title | Status |
 |---:|---|---|
-| 04 | Education and Human Development | Outline only |
+| 04 | Education and Human Development | Initial draft package |
 | 05 | Identifying Community Needs | Outline only |
 | 06 | Social Entrepreneurship | Outline only |
 | 07 | Ethical Technology and Innovation | Outline only |

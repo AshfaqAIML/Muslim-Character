@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1250" viewBox="0 0 1500 1250" role="img" aria-labelledby="title desc">
+  <title id="title">تدریسی یا ٹیوشن عہد کا کارڈ</title>
+  <desc id="desc">تدریسی عہد کے آٹھ خانے: مضمون، ضرورت، سیکھنے کا مقصد، اپنی اہلیت، اجازت اور نگرانی، سبق کی سرگرمی، سمجھ کی جانچ، حفاظت و رازداری اور جائزے کا اگلا قدم۔ خانے لکھنے کے لیے خالی ہیں۔</desc>
+  <rect width="1500" height="1250" fill="#F8FAFC"/>
+  <text x="750" y="76" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="48" font-weight="700" fill="#172554" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">میرا تدریسی عہد</text>
+  <text x="750" y="130" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#475569" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ایک مدت کے لیے محدود، محفوظ اور قابلِ جائزہ ذمہ داری</text>
+  <g stroke-width="3" fill="#FFFFFF">
+    <rect x="85" y="185" width="630" height="185" rx="20" stroke="#2563EB"/>
+    <rect x="785" y="185" width="630" height="185" rx="20" stroke="#0F766E"/>
+    <rect x="85" y="405" width="630" height="185" rx="20" stroke="#7C3AED"/>
+    <rect x="785" y="405" width="630" height="185" rx="20" stroke="#B45309"/>
+    <rect x="85" y="625" width="630" height="185" rx="20" stroke="#BE185D"/>
+    <rect x="785" y="625" width="630" height="185" rx="20" stroke="#15803D"/>
+    <rect x="85" y="845" width="630" height="185" rx="20" stroke="#475569"/>
+    <rect x="785" y="845" width="630" height="185" rx="20" stroke="#1D4ED8"/>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="31" font-weight="700" fill="#0F172A" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+    <text x="400" y="245">1 — مضمون یا مہارت</text>
+    <text x="1100" y="245">2 — طالب علم کی ضرورت</text>
+    <text x="400" y="465">3 — سیکھنے کا مقصد</text>
+    <text x="1100" y="465">4 — میری اہلیت اور حد</text>
+    <text x="400" y="685">5 — اجازت اور نگرانی</text>
+    <text x="1100" y="685">6 — سبق اور سرگرمی</text>
+    <text x="400" y="905">7 — سمجھ کی جانچ</text>
+    <text x="1100" y="905">8 — حفاظت اور جائزہ</text>
+  </g>
+  <g font-family="Noto Sans Arabic, Arial, sans-serif" font-size="21" fill="#475569" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+    <text x="400" y="292">کیا پڑھاؤں گا؟</text>
+    <text x="1100" y="292">کس تصور میں مدد درکار ہے؟</text>
+    <text x="400" y="512">سبق کے آخر میں طالب علم کیا کر سکے؟</text>
+    <text x="1100" y="512">کیا جانتا ہوں، کس مدد کی ضرورت ہے؟</text>
+    <text x="400" y="732">کس ادارے یا سرپرست کی اجازت چاہیے؟</text>
+    <text x="1100" y="732">وضاحت، مثال اور مشق کیا ہوگی؟</text>
+    <text x="400" y="952">کون سا کام سمجھنے کا ثبوت ہوگا؟</text>
+    <text x="1100" y="952">رازداری، فیڈبیک اور اگلا قدم؟</text>
+  </g>
+  <g stroke="#CBD5E1" stroke-width="2" fill="none">
+    <path d="M135 320 H665 M135 345 H665 M835 320 H1365 M835 345 H1365"/>
+    <path d="M135 540 H665 M135 565 H665 M835 540 H1365 M835 565 H1365"/>
+    <path d="M135 760 H665 M135 785 H665 M835 760 H1365 M835 785 H1365"/>
+    <path d="M135 980 H665 M135 1005 H665 M835 980 H1365 M835 1005 H1365"/>
+  </g>
+  <rect x="85" y="1065" width="1330" height="115" rx="18" fill="#172554"/>
+  <text x="750" y="1110" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">عزت، رضامندی، نگرانی اور رازداری کا خیال رکھیں۔</text>
+  <text x="750" y="1150" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="21" fill="#E2E8F0" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">بچوں کے ساتھ حقیقی تدریسی کام میں مجاز ادارے کی اجازت اور safeguarding ضروری ہے۔</text>
+</svg>

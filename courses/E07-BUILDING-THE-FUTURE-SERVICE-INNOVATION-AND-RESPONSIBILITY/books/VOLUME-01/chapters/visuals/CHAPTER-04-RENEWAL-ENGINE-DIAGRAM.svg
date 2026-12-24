@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" role="img" aria-labelledby="title desc">
+  <title id="title">تعلیم کا تجدیدی عمل</title>
+  <desc id="desc">تعلیم کے چار معاون عناصر: سیکھنے والا، استاد، علم و نصاب، اور محفوظ و معاون ادارہ جاتی ماحول۔ یہ عناصر مل کر سیکھنے کا تجربہ بناتے ہیں، جس سے علم، مہارت، کردار اور معاشرتی شرکت بڑھ سکتی ہے۔ جائزے کا عمل دوبارہ تدریس اور ادارے کی بہتری تک واپس جاتا ہے۔</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#475569"/></marker>
+  </defs>
+  <rect width="1600" height="1050" fill="#F8FAFC"/>
+  <text x="800" y="76" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="48" font-weight="700" fill="#172554" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">تعلیم: معاشرتی تجدید کا عمل</text>
+  <text x="800" y="130" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#475569" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">چار معاون عناصر، ایک منظم تجربہ، مسلسل جائزہ</text>
+
+  <g stroke-width="3">
+    <rect x="100" y="200" width="600" height="170" rx="24" fill="#DBEAFE" stroke="#1D4ED8"/>
+    <rect x="900" y="200" width="600" height="170" rx="24" fill="#DCFCE7" stroke="#15803D"/>
+    <rect x="100" y="430" width="600" height="170" rx="24" fill="#FEF3C7" stroke="#B45309"/>
+    <rect x="900" y="430" width="600" height="170" rx="24" fill="#FCE7F3" stroke="#BE185D"/>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="37" font-weight="700" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+    <text x="400" y="265" fill="#1E3A8A">سیکھنے والا</text>
+    <text x="1200" y="265" fill="#14532D">استاد</text>
+    <text x="400" y="495" fill="#78350F">علم اور نصاب</text>
+    <text x="1200" y="495" fill="#9D174D">محفوظ ادارہ</text>
+  </g>
+  <g font-family="Noto Sans Arabic, Arial, sans-serif" font-size="23" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+    <text x="400" y="315" fill="#1E3A8A">سابقہ علم، سوال، مشق اور کوشش</text>
+    <text x="1200" y="315" fill="#14532D">وضاحت، رہنمائی، فیڈبیک اور انصاف</text>
+    <text x="400" y="545" fill="#78350F">درست مواد، مثالیں اور قابلِ عمل سرگرمی</text>
+    <text x="1200" y="545" fill="#9D174D">وسائل، حفاظت، شمولیت اور جواب دہی</text>
+  </g>
+
+  <g stroke="#475569" stroke-width="5" fill="none" marker-end="url(#arrow)">
+    <path d="M700 285 C760 285 770 365 800 620"/>
+    <path d="M900 285 C840 285 830 365 800 620"/>
+    <path d="M700 515 C760 515 770 565 800 620"/>
+    <path d="M900 515 C840 515 830 565 800 620"/>
+  </g>
+
+  <rect x="400" y="640" width="800" height="150" rx="28" fill="#172554" stroke="#0F172A" stroke-width="3"/>
+  <text x="800" y="700" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">سیکھنے کا تجربہ</text>
+  <text x="800" y="750" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#E2E8F0" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">مقصد + وضاحت + مشق + جانچ + فیڈبیک</text>
+
+  <path d="M800 795 V845" stroke="#475569" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="250" y="860" width="1100" height="105" rx="22" fill="#E0E7FF" stroke="#4338CA" stroke-width="3"/>
+  <text x="800" y="906" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="35" font-weight="700" fill="#312E81" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">علم، مہارت، کردار اور معاشرتی شرکت</text>
+  <text x="800" y="946" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="20" fill="#312E81" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">جائزہ دوبارہ تدریس، معاونت اور ادارے کی بہتری تک واپس جاتا ہے۔</text>
+</svg>
