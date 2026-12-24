@@ -2,7 +2,7 @@
 # مستقل کتاب: اصلاح، تعلیم اور سماجی تبدیلی
 
 **E03 · Official Chapter 12 · Volume II proposed allocation · Urdu-first · Ages 14–25**  
-**Status:** Expanded five-part? No — three-part, twelve-lesson Urdu-first book package committed; scholarly and publication gates remain open.
+**Status:** Three-part, twelve-lesson Urdu-first book package committed; scholarly and publication gates remain open.
 
 This folder develops the fixed E03 Chapter 12 as a standalone historical learning book. The official title, purpose and three learning objectives remain unchanged. It studies Aligarh and Nadwa, the madrasa–modern school spectrum, Urdu print and publishing, and the history of Muslim women's education. The twelve expanded lesson files are independent classroom readings; the continuous edition joins them into one book.
 
