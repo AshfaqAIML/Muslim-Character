@@ -95,6 +95,13 @@ Each lesson uses: definition; historical context; sources and source limits; com
 
 Learners choose a defined historical case such as water management, medical practice, trade accounting or education. The report must identify: (1) the social or ethical purpose; (2) inherited local knowledge or institutions; (3) the method of evaluating and adopting the knowledge; (4) any documented adaptation or improvement; (5) people and institutions involved; (6) outcomes, limitations and unresolved questions. Each claim must be matched to an appropriate source type. A fictional case may be used if clearly labelled.
 
+## Visual resources
+
+The original diagrams are retained as standalone SVG source files in `assets/` and embedded in the supporting lessons and expanded edition:
+
+- **Lesson 12:** [اسلامی تہذیب کی فکری اور معاشرتی بنیادوں کا تدریجی خاکہ](assets/VISUAL-FOUNDATIONS-STACK-DIAGRAM.svg)
+- **Lesson 07:** [علمی امتزاج کے لیے جانچ، انتخاب اور بہتری کے چار مراحل](assets/VISUAL-SYNTHESIS-METHOD-CARD.svg)
+
 ## Assessment
 
 Knowledge and terms, 20%; explanation and comparison, 30%; source and synthesis application, 30%; reflective synthesis, 20%. These are proposed classroom proportions only; final assessment weighting must follow the Master Curriculum Catalogue Part XII and the approved assessment framework.

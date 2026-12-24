@@ -40,8 +40,8 @@ The book avoids two oversimplifications: that Islamic civilisation emerged from 
 
 ## Visual resources
 
-- [Foundations stack diagram](VISUAL-FOUNDATIONS-STACK-DIAGRAM.svg)
-- [Synthesis method card](VISUAL-SYNTHESIS-METHOD-CARD.svg)
+- [Foundations stack diagram](assets/VISUAL-FOUNDATIONS-STACK-DIAGRAM.svg)
+- [Synthesis method card](assets/VISUAL-SYNTHESIS-METHOD-CARD.svg)
 
 ## Chapter boundaries
 
