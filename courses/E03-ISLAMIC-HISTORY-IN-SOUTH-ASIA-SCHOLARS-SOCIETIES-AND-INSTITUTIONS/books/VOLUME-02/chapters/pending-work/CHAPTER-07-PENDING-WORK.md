@@ -19,16 +19,16 @@
 
 ## Repository verification
 
-- [ ] Read back learner manuscript from GitHub.
-- [ ] Read back instructor answer key from GitHub.
-- [ ] Read back source register from GitHub.
-- [ ] Read back Chapter README from GitHub.
-- [ ] Read back this pending-work checklist from GitHub.
-- [ ] Read back both SVG files from GitHub.
-- [ ] Read back the updated official chapter outline.
-- [ ] Read back the updated Volume II chapter index.
-- [ ] Read back the updated E03 course README.
-- [ ] Confirm all links and relative paths resolve in the repository.
+- [x] Read back learner manuscript from GitHub.
+- [x] Read back instructor answer key from GitHub.
+- [x] Read back source register from GitHub.
+- [x] Read back Chapter README from GitHub.
+- [x] Read back this pending-work checklist from GitHub.
+- [x] Read back both SVG files from GitHub.
+- [x] Read back the updated official chapter outline.
+- [x] Read back the updated Volume II chapter index.
+- [x] Read back the updated E03 course README.
+- [x] Confirm all links and relative paths resolve in the repository.
 
 ## Historical and legal scholarship review
 
@@ -75,7 +75,7 @@
 ## Visual and accessibility review
 
 - [ ] Parse both SVG files as valid XML.
-- [ ] Confirm each SVG has root title, description and labelled accessibility metadata.
+- [x] Confirm each SVG has root `<svg>`, `<title>`, `<desc>` and `aria-labelledby` metadata (text inspection only).
 - [ ] Render both SVGs and inspect layout, text clipping, contrast and arrow/connector clarity.
 - [ ] Confirm visuals are legible at typical classroom/projector scale.
 - [ ] Confirm that visuals are original and contain no depictions of prophets, angels or unseen entities.
@@ -100,4 +100,4 @@
 
 ## Present status
 
-**Initial package drafted; repository write/read-back verification and all scholarly, educational, editorial, production and publication gates remain open.** All source-register entries remain UNVERIFIED. No DOCX/PDF or LMS work is claimed.
+**Initial package committed; all seven package files and three updated repository documents were successfully read back from GitHub. XML parsing/render inspection and all scholarly, educational, editorial, production and publication gates remain open.** All source-register entries remain UNVERIFIED. No DOCX/PDF or LMS work is claimed.
