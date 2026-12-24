@@ -2,7 +2,7 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A04
 
-This workspace began as a planning-only course architecture. **The first ten learner manuscripts are now drafted:** Volume I, Chapters 01–10, each with a separate answer key and chapter source register. The remaining three chapters are still outline-only. The new chapter is an editorial draft, not scholarly approval or publication-ready material.
+This workspace began as a planning-only course architecture. **The first eleven learner manuscripts are now drafted:** Volume I, Chapters 01–11, each with a separate answer key and chapter source register. The remaining two chapters are still outline-only. The new chapter is an editorial draft, not scholarly approval or publication-ready material.
 
 ## Documents
 
@@ -18,7 +18,7 @@ This workspace began as a planning-only course architecture. **The first ten lea
 - Core textbook: *The Qur'an: Its Revelation, Preservation, Structure and Sciences*
 - Planned volumes: 1 · Planned chapters: 13
 - Target age: 10–18 · Prerequisites: Ability to read or receive guided support in Arabic
-- Status: **First manuscript draft started — 10 / 13 chapters drafted; review gates open**
+- Status: **First manuscript draft started — 11 / 13 chapters drafted; review gates open**
 
 ## Current manuscript
 
@@ -55,6 +55,10 @@ This workspace began as a planning-only course architecture. **The first ten lea
 - [Chapter 10 — Translation, Tafsir and Tadabbur](books/VOLUME-01/chapters/CHAPTER-10-TRANSLATION-TAFSIR-AND-TADABBUR.md)
 - [Chapter 10 separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
 - [Chapter 10 source register](books/VOLUME-01/reviews/CHAPTER-10-SOURCE-REGISTER_v1.0.md)
+- [Chapter 11 — Asbab al-Nuzul](books/VOLUME-01/chapters/CHAPTER-11-ASBAB-AL-NUZUL.md)
+- [Chapter 11 separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Chapter 11 source register](books/VOLUME-01/reviews/CHAPTER-11-SOURCE-REGISTER_v1.0.md)
+- [Chapter 11 method visual embedded in learner chapter](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-11-ASBAB-AL-NUZUL-METHOD.svg)
 - [Chapter 10 planning visual embedded in the learner chapter](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-10-TRANSLATION-TAFSIR-TADABBUR.svg)
 
 **Status:** First editorial draft. Printed-source collation, specialist scholarly review, educational review, proofreading and publication approval remain pending.
