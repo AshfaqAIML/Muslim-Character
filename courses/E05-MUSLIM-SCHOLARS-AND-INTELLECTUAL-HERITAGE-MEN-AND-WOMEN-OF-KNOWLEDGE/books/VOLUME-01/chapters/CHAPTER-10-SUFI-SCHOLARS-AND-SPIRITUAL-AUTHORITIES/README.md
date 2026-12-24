@@ -35,5 +35,8 @@ E05 · Volume I · Chapter 10
 ## تحقیق و احتیاط
 باب 07 (Theologians) اور باب 08 (Jurists) کی تفصیلات دہرائی نہیں گئیں؛ یہاں ان کا تعلق تصوف کے تاریخی و علمی ماحول سے دکھایا گیا ہے۔ ابتدائی حلقوں اور بعد کے منظم طریقتی اداروں کا فرق قائم رکھا گیا ہے۔ مناقب اور کرامات کو نہ خودکار تاریخی ثبوت سمجھا گیا ہے، نہ تحقیر کی گئی ہے۔ کوئی قرآنی یا حدیثی عبارت لفظاً نقل نہیں کی گئی۔
 
+## Retrospective QA
+[Static package and editorial audit report](RETROSPECTIVE-QA-REPORT.md) — inventory, measured text counts, lesson-purpose consistency, source-register findings and outstanding render/review gates.
+
 ## Visual QA
 SVG source میں root، title، desc اور accessible role موجود ہیں؛ browser rendering، Urdu RTL fit، contrast اور mobile QA ابھی pending ہیں۔ تفصیل [Pending Work](PENDING-WORK.md) میں ہے۔
