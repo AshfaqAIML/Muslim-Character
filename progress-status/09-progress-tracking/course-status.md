@@ -1,3 +1,14 @@
+### E04 — Chapter 11 initial Urdu-first working package — 24 December 2026
+
+**Agriculture and Engineering (زراعت اور انجینئرنگ)** now has an initial twenty-file Urdu-first working package: twelve lesson Markdown files, expanded reading edition, book plan/TOC, instructor guide and answer key, preliminary 32-entry source register, chapter README, pending-work checklist and two original SVG source assets. It follows the outline's three themes: crop exchange/agronomy/garden water; qanat, dams, canals, bridges and caravanserais; and city amenities including water clocks, fountains, hammams and public lighting.
+
+The manuscript treats the Watson agricultural-revolution thesis as debated, distinguishes crop origin from later adoption, and includes archaeobotanical reassessment. It treats qanats and hammams as technologies with pre-Islamic and cross-cultural histories, and limits lighting claims to documented city/period contexts. It includes maintenance, water rights, finance, labour, waqf and public access rather than describing infrastructure as isolated inventions.
+
+All 32 source leads remain UNVERIFIED; exact editions, manuscripts, pages/folios, archaeological contexts and objects require human verification. Two original SVGs are committed; browser rendering and assistive/accessibility QA remain pending. Scholarly, agricultural-history, agronomy, hydraulic-archaeology, civil-engineering, hammam, urban-history, educational, Urdu/Arabic, editorial and publication gates remain OPEN. No DOCX/PDF or LMS integration is claimed.
+
+**E04 progress after Chapter 11:** 11/18 learner manuscripts, 11/18 instructor guides, 11/18 preliminary source registers and 22 SVG source assets; **0 approved manuscripts**. Volume I is 7/7, Volume II is 4/5, and Volume III is 0/6. Chapters 12–18 remain outline-only. **Next chapter:** Chapter 12 — *Architecture and Urban Development*.
+
+---
 ### E02 — Chapter 13 initial Urdu-first working package — 23 December 2026
 
 **Education and Religious Scholarship (تعلیم اور دینی علمی روایت)** now has an initial expanded seven-file Urdu-first working package committed to `main`: learner manuscript, separate instructor answer key, preliminary source register, chapter README, chapter-specific pending-work checklist and two original SVG working visuals. The manuscript follows all three outline themes: (1) madrasa evolution and curriculum, from early mosque/maktab learning and the Nizamiyya to Ottoman and Mughal systems and the historically changing Dars-i Nizami; (2) the ulama's social role, distinguishing mufti, qadi and teacher, with waqf as partial institutional support; and (3) scholarly continuity across political change through teachers, students, texts, manuscripts, institutions and scholarly networks.

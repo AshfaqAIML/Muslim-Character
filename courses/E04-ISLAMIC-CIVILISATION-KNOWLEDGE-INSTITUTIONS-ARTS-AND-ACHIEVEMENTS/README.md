@@ -22,7 +22,7 @@ This is the E04 course architecture and manuscript workspace. **Chapters 01–10
 - [Pending-work checklist](books/VOLUME-01/chapters/CHAPTER-01-UNDERSTANDING-CIVILISATION/PENDING-WORK.md)
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 
-**Progress:** 10/18 learner working manuscripts, 10/18 instructor answer keys, 10/18 preliminary source registers, 20 SVG source assets; 0 approved manuscripts. Source collation, specialist and educational review, Urdu proofing, SVG inspection, DOCX/PDF, LMS and publication gates remain open.
+**Progress:** 11/18 learner working manuscripts, 11/18 instructor answer keys, 11/18 preliminary source registers, 22 SVG source assets; 0 approved manuscripts. Source collation, specialist and educational review, Urdu proofing, SVG inspection, DOCX/PDF, LMS and publication gates remain open.
 
 ## Chapter 02 — The Foundations of Islamic Civilisation
 
@@ -207,3 +207,16 @@ This chapter covers the historical development of mathematics and algebra, al-Kh
 3. Verify every religious source through the approved register before writing.
 4. Follow the textbook template and editorial style guide.
 5. Submit for educational, editorial and scholarly review — no self-approval.
+
+
+## Chapter 11 — Agriculture and Engineering
+
+- [Standalone chapter package](books/VOLUME-02/chapters/CHAPTER-11-AGRICULTURE-AND-ENGINEERING/README.md)
+- [Expanded Urdu-first reading edition](books/VOLUME-02/chapters/CHAPTER-11-AGRICULTURE-AND-ENGINEERING/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Instructor guide and answer key](books/VOLUME-02/chapters/CHAPTER-11-AGRICULTURE-AND-ENGINEERING/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-02/chapters/CHAPTER-11-AGRICULTURE-AND-ENGINEERING/SOURCE-REGISTER.md) — all 32 entries UNVERIFIED
+- [Pending-work checklist](books/VOLUME-02/chapters/CHAPTER-11-AGRICULTURE-AND-ENGINEERING/PENDING-WORK.md)
+- [Agricultural exchange schematic](books/VOLUME-02/chapters/CHAPTER-11-AGRICULTURE-AND-ENGINEERING/VISUAL-AGRICULTURAL-EXCHANGE-MAP.svg)
+- [Engineering systems diagram](books/VOLUME-02/chapters/CHAPTER-11-AGRICULTURE-AND-ENGINEERING/VISUAL-ENGINEERING-SYSTEMS.svg)
+
+**Status:** Initial three-part, twelve-lesson Urdu-first working package; all source leads UNVERIFIED; specialist, educational, editorial, Urdu/Arabic, SVG rendering/accessibility and publication gates remain OPEN. No DOCX/PDF or LMS integration is claimed.

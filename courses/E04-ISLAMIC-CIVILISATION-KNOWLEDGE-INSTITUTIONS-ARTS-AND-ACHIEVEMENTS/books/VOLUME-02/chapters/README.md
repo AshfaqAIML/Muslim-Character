@@ -3,7 +3,7 @@
 
 **Volume:** II — Engineering, Technology and Institutions  
 **Course:** E04 — Islamic Civilisation: Knowledge, Institutions, Arts and Achievements  
-**Status:** Chapters 08–10 have initial Urdu-first working packages. Chapters 11–12 remain outline-only. The proposed volume allocation (D-03) is not yet approved.
+**Status:** Chapters 08–11 have initial Urdu-first working packages. Chapter 12 remains outline-only. The proposed volume allocation (D-03) is not yet approved.
 
 ## Chapter 08 — Optics and Physics
 
@@ -44,7 +44,20 @@
 
 **Status:** Three-part, twelve-lesson working package committed; all 32 source leads UNVERIFIED; source collation, specialist history-of-geography/maritime review, educational, editorial, Urdu/Arabic, accessibility and publication gates OPEN. No DOCX/PDF or LMS integration is claimed.
 
+## Chapter 11 — Agriculture and Engineering
+
+- [Standalone chapter README](CHAPTER-11-AGRICULTURE-AND-ENGINEERING/README.md)
+- [Book plan and detailed contents](CHAPTER-11-AGRICULTURE-AND-ENGINEERING/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition](CHAPTER-11-AGRICULTURE-AND-ENGINEERING/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Instructor guide and answer key](CHAPTER-11-AGRICULTURE-AND-ENGINEERING/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](CHAPTER-11-AGRICULTURE-AND-ENGINEERING/SOURCE-REGISTER.md) — all 32 entries UNVERIFIED
+- [Pending-work checklist](CHAPTER-11-AGRICULTURE-AND-ENGINEERING/PENDING-WORK.md)
+- [Agricultural exchange schematic](CHAPTER-11-AGRICULTURE-AND-ENGINEERING/VISUAL-AGRICULTURAL-EXCHANGE-MAP.svg)
+- [Engineering systems diagram](CHAPTER-11-AGRICULTURE-AND-ENGINEERING/VISUAL-ENGINEERING-SYSTEMS.svg)
+
+**Status:** Three-part, twelve-lesson working package; all source leads UNVERIFIED; scholarly, educational, editorial, Urdu/Arabic, accessibility and publication gates OPEN. No DOCX/PDF or LMS integration is claimed.
+
 ## Remaining planned chapters
 
-- Chapter 11 — Agriculture and Engineering: outline-only.
+- Chapter 12 — Architecture and Urban Development: outline-only.
 - Chapter 12 — Architecture and Urban Development: outline-only.

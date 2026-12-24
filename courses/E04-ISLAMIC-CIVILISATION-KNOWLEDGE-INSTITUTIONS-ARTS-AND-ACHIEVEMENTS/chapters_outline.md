@@ -4,7 +4,7 @@
 
 **School:** School E — Islamic Civilisation, Leadership and the Future · **Planned core textbook:** *The Islamic Civilisation: Knowledge, Discoveries, Institutions and Human Contributions* (3 planned volumes) · **Planned chapters:** 18 across 3 volume(s)
 
-> **Status:** consolidated planning reference. Chapters 01–10 now have initial Urdu-first working packages; Chapters 11–18 remain outline-only. This file itself is not a manuscript, not scholarly approval, and not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
+> **Status:** consolidated planning reference. Chapters 01–11 now have initial Urdu-first working packages; Chapters 12–18 remain outline-only. This file itself is not a manuscript, not scholarly approval, and not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
 
 ---
 
@@ -17,10 +17,10 @@
 | School | School E — Islamic Civilisation, Leadership and the Future |
 | Planned core textbook | *The Islamic Civilisation: Knowledge, Discoveries, Institutions and Human Contributions* (3 planned volumes) |
 | Document name | `chapters_outline.md` (consolidated chapters outline) |
-| Document version | 1.4 |
+| Document version | 1.5 |
 | Preparation date | 24 December 2026 |
 | Document status | Consolidated planning document. It is not a manuscript, not scholarly approval, and not a publication release. |
-| Repository branch / source state | `main` — Chapter 10 working package committed 24 December 2026 |
+| Repository branch / source state | `main` — Chapter 11 working package committed 24 December 2026 |
 
 **Exact source documents consulted for this consolidation**
 
@@ -1041,7 +1041,7 @@ Why it belongs here: the chapter carries its part's purpose — optics, chemistr
 - Volume assignment: Volume II — Engineering, Technology and Institutions (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Engineering, Technology and Institutions (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 13–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working package committed; review pending.
 
 **Educational purpose**
 
@@ -1114,6 +1114,17 @@ Why it belongs here: the chapter carries its part's purpose — optics, chemistr
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
 ---
+
+
+**Production state after initial package commit (24 December 2026)**
+
+- Learner package: three Parts, twelve Urdu-first lessons and expanded reading edition — committed.
+- Instructor guide/answer key: working draft — committed.
+- Preliminary source register: 32 entries — all UNVERIFIED.
+- Two original SVG source assets — committed; browser rendering and accessibility checks pending.
+- Specialist crop-history, agronomy-manuscript, hydraulic archaeology, civil engineering and urban-history review — OPEN.
+- Urdu/Arabic proofing, educational, safeguarding, editorial, accessibility, DOCX/PDF, LMS and publication gates — OPEN / not completed.
+- Cross-references: Chapter 10 owns route/travel/geography; Chapter 08 owns the detailed al-Jazari machine gallery; Chapter 12 owns architecture styles and urban form.
 
 ### Chapter 12 — Architecture and Urban Development
 

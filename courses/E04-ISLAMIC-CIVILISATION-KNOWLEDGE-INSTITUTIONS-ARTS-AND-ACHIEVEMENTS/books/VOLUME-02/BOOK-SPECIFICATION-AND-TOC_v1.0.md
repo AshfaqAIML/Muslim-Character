@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Volume architecture proposal — not approved (D-03 remains open).** Chapters 08–10 have initial Urdu-first working packages; Chapters 11–12 remain outline-only. No manuscript in this volume has scholarly approval, and no volume publication is authorised. Any religious quotations require independent verification during manuscript development.
+**Status: Volume architecture proposal — not approved (D-03 remains open).** Chapters 08–11 have initial Urdu-first working packages; Chapter 12 remains outline-only. No manuscript in this volume has scholarly approval, and no volume publication is authorised. Any religious quotations require independent verification during manuscript development.
 
 ## Book Identity
 
