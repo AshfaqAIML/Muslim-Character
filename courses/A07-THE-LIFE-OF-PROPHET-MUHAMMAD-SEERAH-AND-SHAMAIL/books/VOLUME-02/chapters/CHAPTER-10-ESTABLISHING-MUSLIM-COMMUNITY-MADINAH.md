@@ -180,6 +180,18 @@
 - مالی معاملات میں دیانت اور دوسروں کے حقوق کی حفاظت کے لیے کون سے عملی قدم اٹھائے جا سکتے ہیں؟
 - اختلاف رکھنے والے افراد کے ساتھ عہد، انصاف اور احترام کا رویہ کیسے برقرار رکھا جا سکتا ہے؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Madinah Community Structure](visuals/CHAPTER-10-MADINAH-COMMUNITY-STRUCTURE.svg)
+
+*بصری معاونت: Madinah Community Structure۔*
+
+![Diagram: Sahifah Themes](visuals/CHAPTER-10-SAHIFAH-THEMES.svg)
+
+*بصری معاونت: Sahifah Themes۔*
+
 ## استاد کے لیے ماخذی رہنمائی
 
 - قرآنِ مجید: النساء 4:29؛ الانفال 8:72، 8:74؛ الحشر 59:9؛ المطففین 83:1–3۔ منتخب مصحف اور کنز الایمان کے نسخے سے آیات و ترجمہ ملانا باقی ہے۔

@@ -183,6 +183,18 @@
 - میں اختلاف رکھنے والے شخص سے احترام کے ساتھ گفتگو کیسے کر سکتا ہوں؟
 - کسی تاریخی تقریر کو یاد کرتے وقت ماخذ کی صحت کیسے واضح کروں گا؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Abyssinia Migration Schematic Map](visuals/CHAPTER-07-ABYSSINIA-MIGRATION-SCHEMATIC-MAP.svg)
+
+*بصری معاونت: Abyssinia Migration Schematic Map۔*
+
+![Diagram: Najashi Court Narrative Diagram](visuals/CHAPTER-07-NAJASHI-COURT-NARRATIVE-DIAGRAM.svg)
+
+*بصری معاونت: Najashi Court Narrative Diagram۔*
+
 ## حوالہ جاتی نوٹ
 
 اس مسودے کے لیے ابتدائی ماخذی رہنمائی الگ **Chapter 07 Source Register** میں درج ہے۔ ابن اسحاق کی روایت، ابن ہشام میں محفوظ متن، حضرت ام سلمہ رضی اللہ عنہا سے منسوب روایت، اور جدید علمی تحقیق کو الگ الگ درج کیا گیا ہے۔ مہاجرین کی تعداد، تقریر کے لفظی متن، دربار کے مکالموں، نجاشی کی شناخت اور قرآنی تلاوت کے جزئیات کی طباعتی و سندی جانچ باقی ہے۔ یہ پہلا اردو ادارتی مسودہ ہے، حتمی یا منظور شدہ دینی نصاب نہیں۔

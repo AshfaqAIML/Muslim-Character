@@ -153,6 +153,18 @@
 - میں اپنے ماحول میں کمزور یا نظر انداز کیے گئے شخص کی مدد کیسے کر سکتا ہوں؟
 - میں کسی تاریخی واقعے کو آگے بیان کرنے سے پہلے اس کے ماخذ کی جانچ کیسے کروں گا؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Patience And Mutual Support](visuals/CHAPTER-06-PATIENCE-AND-MUTUAL-SUPPORT.svg)
+
+*بصری معاونت: Patience And Mutual Support۔*
+
+![Diagram: Persecution And Responses Diagram](visuals/CHAPTER-06-PERSECUTION-AND-RESPONSES-DIAGRAM.svg)
+
+*بصری معاونت: Persecution And Responses Diagram۔*
+
 ## حوالہ جاتی نوٹ
 
 اس مسودے کے لیے ابتدائی ماخذی رہنمائی الگ **Chapter 06 Source Register** میں درج ہے۔ آیات کے عربی متن اور کنز الایمان ترجمے کی لفظی تصدیق، حدیث کے منتخب مطبوعہ نسخوں سے نمبر و متن کی جانچ، ابتدائی سیرت کی طباعت/صفحہ بندی، اور اہلِ علم کی نظرثانی باقی ہے۔ یہ متن پہلا اردو ادارتی مسودہ ہے، حتمی یا منظور شدہ دینی نصاب نہیں۔
