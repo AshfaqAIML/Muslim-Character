@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Chapter 01 has an initial Urdu-first working package committed; Chapters 02–07 remain outline-only.** No chapter has scholarly or publication approval. All source and review gates remain open.
+**Status: Chapters 01–02 have initial Urdu-first working packages committed; Chapters 03–07 remain outline-only.** No chapter has scholarly or publication approval. All source and review gates remain open.
 
 ## Book Identity
 
@@ -60,6 +60,15 @@ This status records working drafts only. It does not imply curriculum-owner appr
 - **Supplementary reading:** 
 
 Every chapter manuscript must verify its own sources through the approved register (Prompt 2) before editorial review.
+
+## Current working-manuscript status
+
+- Chapter 01 — *Understanding Civilisation*: initial three-part, twelve-lesson Urdu-first package committed.
+- Chapter 02 — *The Foundations of Islamic Civilisation*: initial three-part, twelve-lesson Urdu-first package committed.
+- Chapters 03–07: outline-only; no learner manuscript packages committed.
+- Volume I: 2/7 initial working packages; 0 approved manuscripts.
+
+All source collation and review gates remain open. These working drafts do not approve the proposed Volume I allocation (D-03) or Part 1 grouping (D-04).
 
 ## Assessment Structure
 
