@@ -23,5 +23,6 @@
 <g fill="#4b7898"><path d="M338 209 l12 8 -12 8z"/><path d="M618 209 l12 8 -12 8z"/><path d="M898 209 l12 8 -12 8z"/><path d="M901 419 l-12 8 12 8z"/><path d="M621 419 l-12 8 12 8z"/><path d="M341 419 l-12 8 12 8z"/></g>
 <rect x="70" y="555" width="1075" height="120" rx="16" fill="#e8eef5" stroke="#c2cddd"/>
 <text x="95" y="595" font-size="21" fill="#17243a" font-family="sans-serif">کامیابی کا معیار</text>
-<text x="95" y="630" font-size="17" fill="#34445d" font-family="sans-serif">کتابوں کی تعداد کافی نہیں: صحت، اصطلاحی یکسانیت، تدریسی استعمال، رسائی، اصلاح اور نئی تحقیق بھی ناپیں۔</text>
+<text x="95" y="630" font-size="17" fill="#34445d" font-family="sans-serif">کتابوں کی تعداد کافی نہیں: صحت، اصطلاحی یکسانیت، تدریسی استعمال،</text>
+<text x="95" y="654" font-size="17" fill="#34445d" font-family="sans-serif">رسائی، اصلاح اور نئی تحقیق بھی ناپیں۔</text>
 </svg>

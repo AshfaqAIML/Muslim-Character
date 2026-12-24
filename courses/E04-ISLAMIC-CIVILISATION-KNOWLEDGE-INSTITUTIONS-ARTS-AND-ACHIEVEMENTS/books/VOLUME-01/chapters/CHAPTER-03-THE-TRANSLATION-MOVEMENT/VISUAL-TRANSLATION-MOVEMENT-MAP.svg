@@ -19,7 +19,8 @@
 <path d="M300 220 C360 220 330 440 385 440" /><path d="M615 220 C735 220 740 300 825 320"/><path d="M615 440 C730 440 750 390 825 370"/><path d="M300 440 C540 560 700 500 825 390"/><path d="M300 220 C520 115 730 170 825 285"/>
 </g>
 <g fill="#477b9c"><path d="M375 430 l15 10 -15 10z"/><path d="M812 310 l15 10 -15 10z"/><path d="M812 360 l15 10 -15 10z"/><path d="M812 380 l15 10 -15 10z"/><path d="M812 275 l15 10 -15 10z"/></g>
-<rect x="70" y="575" width="1045" height="100" rx="15" fill="#e8eef5" stroke="#c2cddd"/>
+<rect x="70" y="575" width="1045" height="115" rx="15" fill="#e8eef5" stroke="#c2cddd"/>
 <text x="95" y="615" font-size="20" fill="#18243a" font-family="sans-serif">اہم احتیاط</text>
-<text x="95" y="647" font-size="17" fill="#34445d" font-family="sans-serif">سریانی کبھی واسطہ زبان اور کبھی اپنی مستقل علمی روایت تھی؛ ہندوستانی مواد بعض اوقات پہلوی کے ذریعے یا منتخب صورت میں عربی میں آیا۔</text>
+<text x="95" y="642" font-size="17" fill="#34445d" font-family="sans-serif">سریانی کبھی واسطہ زبان اور کبھی اپنی مستقل علمی روایت تھی؛</text>
+<text x="95" y="666" font-size="17" fill="#34445d" font-family="sans-serif">ہندوستانی مواد بعض اوقات پہلوی کے ذریعے یا منتخب صورت میں عربی میں آیا۔</text>
 </svg>
