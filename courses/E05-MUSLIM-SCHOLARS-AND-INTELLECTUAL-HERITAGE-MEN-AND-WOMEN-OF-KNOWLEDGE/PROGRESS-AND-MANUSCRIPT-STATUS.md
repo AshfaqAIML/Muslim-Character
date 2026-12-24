@@ -71,6 +71,8 @@
 ### Chapter 10 — Sufi Scholars and Spiritual Authorities
 - 12 Urdu-first lessons; 40,435-character expanded reading edition (71,084 UTF-8 bytes; counted from the live file); book plan; instructor guide and separate answer key.
 - Preliminary source register: 30 entries; all UNVERIFIED.
+- Expanded reading edition: 40,435 Unicode characters (71,084 UTF-8 bytes), counted from the live file.
+- Retrospective static QA report added; 21-file inventory reconciled; explicit lesson-purpose sections standardised across all 12 standalone lessons. Browser rendering and formal review gates remain open.
 - Pending-work checklist; two original SVGs linked from the expanded reading edition.
 - Historical cautions: early Sufi circles are distinguished from later organised tariqa institutions; law and Sufism are not treated as timeless opposing camps; jurist-Sufi scholars are identified with their distinct legal affiliations; manuals, letters and hagiographies are treated as different textual genres; saint biographies and karamat reports are source-critically discussed; spiritual authority is not made a license for coercion or abuse.
 
