@@ -3,7 +3,7 @@
 
 **Course:** E03 — Islamic History in South Asia: Scholars, Societies and Institutions  
 **Volume:** II (proposed allocation; D-03 remains open)  
-**Status:** 9/10 initial chapter packages committed; 0 approved manuscripts.
+**Status:** 10/10 initial chapter packages committed; 0 approved manuscripts.
 
 ## Chapter 05 — Muslim Educational and Intellectual Institutions
 
@@ -121,9 +121,22 @@
 
 **Status:** Expanded three-part, twelve-lesson Urdu-first working book committed. All source entries remain UNVERIFIED; Partition, modern South Asian, constitutional, migration, diaspora and oral-history review, Urdu proofreading, visual inspection, DOCX/PDF production, LMS integration and publication approval remain open.
 
+## Chapter 14 — Historical Memory, Identity and Contemporary Debates
+
+- [Standalone book README](CHAPTER-14-HISTORICAL-MEMORY-IDENTITY-AND-CONTEMPORARY-DEBATES/README.md)
+- [Book plan and detailed TOC](CHAPTER-14-HISTORICAL-MEMORY-IDENTITY-AND-CONTEMPORARY-DEBATES/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition — three parts, twelve lessons](CHAPTER-14-HISTORICAL-MEMORY-IDENTITY-AND-CONTEMPORARY-DEBATES/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Source and verification register](CHAPTER-14-HISTORICAL-MEMORY-IDENTITY-AND-CONTEMPORARY-DEBATES/SOURCE-REGISTER.md) — all entries UNVERIFIED
+- [Instructor guide and answer key](CHAPTER-14-HISTORICAL-MEMORY-IDENTITY-AND-CONTEMPORARY-DEBATES/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Pending-work checklist](CHAPTER-14-HISTORICAL-MEMORY-IDENTITY-AND-CONTEMPORARY-DEBATES/PENDING-WORK.md)
+- [Memory-sites regional research map — schematic](CHAPTER-14-HISTORICAL-MEMORY-IDENTITY-AND-CONTEMPORARY-DEBATES/VISUAL-MEMORY-SITES-REGIONAL-RESEARCH-MAP.svg)
+- [Responsible-memory charter template](CHAPTER-14-HISTORICAL-MEMORY-IDENTITY-AND-CONTEMPORARY-DEBATES/VISUAL-RESPONSIBLE-MEMORY-CHARTER-TEMPLATE.svg)
+
+**Status:** Initial three-part, twelve-lesson Urdu-first working book package committed. All source leads remain UNVERIFIED; specialist historical, Islamic-studies, heritage, sociology, Urdu/Arabic, educational and safeguarding review, SVG inspection, DOCX/PDF production, LMS integration and publication approval remain open. No scholarly approval is implied.
+
 ## Remaining chapters
 
-Chapter 14 remains at its existing planning/outline stage. Its title and sequence must be taken from the Volume II book specification and individual outline; do not infer or renumber it.
+Chapter 14 now has an initial working package. Its official title and sequence remain controlled by the Volume II book specification and individual outline; do not infer or renumber it.
 
 ## Governance
 
