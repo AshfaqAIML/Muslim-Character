@@ -331,7 +331,7 @@ Why it belongs here: the chapter carries its part's purpose — civilisation, tr
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 2 SVG source assets committed; render/accessibility checks pending).
 - Cross-references to preserve: D02 (Science in Muslim civilisation).
 - Current production state: learner edition and twelve lessons — committed; instructor guide and answer key — committed; preliminary source register — committed (all entries UNVERIFIED); two SVG source assets — committed (XML/render/accessibility checks pending); source collation, scholarly review, educational review, editorial/Urdu review, DOCX/PDF, LMS integration and publication — OPEN / not completed.
 
@@ -488,8 +488,8 @@ Why it belongs here: the chapter carries its part's purpose — civilisation, tr
 
 **Visual resources**
 
-- Visual 1: **Libraries catalogue** — an original, non-depictive educational visual. It should communicate the chapter's core content (The great libraries; The cluster model; The comparison honestly) in an accessible diagrammatic form, with Urdu labels and descriptive alt-text.
-- Visual 2: **Cluster diagram** — an original, non-depictive educational visual. It should communicate the chapter's core content (The great libraries; The cluster model; The comparison honestly) in an accessible diagrammatic form, with Urdu labels and descriptive alt-text.
+- Visual 1: **Libraries catalogue** — a sample catalogue record card showing title, attribution, language, subject, waqf/ownership, access conditions and preservation fields. It is a teaching model, not a copy of a particular historical catalogue.
+- Visual 2: **Cluster diagram** — a generic city-network model showing possible relationships among mosque, madrasa, library, hospital, market, workshops and residential/travel services. It is not a proven street map for every historical city.
 - All visuals must be non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; accessibility-checked (alt-text, contrast, no meaning carried by colour alone).
 
 **Chapter production requirements**
