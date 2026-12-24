@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" role="img" aria-labelledby="title desc">
+<title id="title">Muslim life in three South Asian states: comparative framework</title>
+<desc id="desc">A three-column comparison of Pakistan, Bangladesh and India. It compares state formation, Muslim demographic position, central historical questions, constitutional and social themes, and warns that each country contains internal diversity.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f7fa"/><stop offset="1" stop-color="#e5edf2"/></linearGradient>
+ <style>
+ .h{font:700 37px Arial,sans-serif;fill:#fff}.sub{font:19px Arial,sans-serif;fill:#dce8ef}
+ .head{font:700 25px Arial,sans-serif;fill:#fff}.label{font:700 18px Arial,sans-serif;fill:#173b55}
+ .body{font:17px Arial,sans-serif;fill:#344c5e}.small{font:15px Arial,sans-serif;fill:#596f7d}
+ .foot{font:16px Arial,sans-serif;fill:#dce8ef}
+ </style>
+</defs>
+<rect width="1600" height="1050" fill="url(#bg)"/>
+<rect width="1600" height="140" fill="#173b55"/>
+<text x="70" y="62" class="h">THREE STATES — THREE DISTINCT HISTORICAL TRAJECTORIES</text>
+<text x="72" y="104" class="sub">A comparison framework, not a ranking and not a claim that each country's Muslims are one uniform community.</text>
+<g transform="translate(65 190)">
+ <rect width="465" height="690" rx="20" fill="#fff" stroke="#a9bac5" stroke-width="2"/>
+ <rect width="465" height="100" rx="20" fill="#287c79"/>
+ <rect y="75" width="465" height="25" fill="#287c79"/>
+ <text x="32" y="60" class="head">PAKISTAN</text>
+ <text x="32" y="145" class="label">State formation</text>
+ <text x="32" y="180" class="body">1947 — Muslim-majority state with</text>
+ <text x="32" y="208" class="body">two geographically separate wings.</text>
+ <text x="32" y="255" class="label">Central questions</text>
+ <text x="32" y="290" class="body">• Islamic principles and constitution</text>
+ <text x="32" y="323" class="body">• Federalism and provincial authority</text>
+ <text x="32" y="356" class="body">• Language and regional diversity</text>
+ <text x="32" y="389" class="body">• Democracy, military rule and rights</text>
+ <text x="32" y="442" class="label">Muslim position</text>
+ <text x="32" y="477" class="body">Muslims form the majority; communities</text>
+ <text x="32" y="505" class="body">differ by region, language, sect and class.</text>
+ <text x="32" y="552" class="label">Additional questions</text>
+ <text x="32" y="587" class="body">Religious minorities, constitutional</text>
+ <text x="32" y="615" class="body">rights, education, work and citizenship.</text>
+ <text x="32" y="660" class="small">Read constitutional texts by version and date.</text>
+</g>
+<g transform="translate(568 190)">
+ <rect width="465" height="690" rx="20" fill="#fff" stroke="#a9bac5" stroke-width="2"/>
+ <rect width="465" height="100" rx="20" fill="#9a6a38"/>
+ <rect y="75" width="465" height="25" fill="#9a6a38"/>
+ <text x="32" y="60" class="head">BANGLADESH</text>
+ <text x="32" y="145" class="label">State formation</text>
+ <text x="32" y="180" class="body">1947 — East Bengal / East Pakistan;</text>
+ <text x="32" y="208" class="body">1971 — independent Bangladesh.</text>
+ <text x="32" y="255" class="label">Central questions</text>
+ <text x="32" y="290" class="body">• Bangla language and cultural rights</text>
+ <text x="32" y="323" class="body">• Representation and regional balance</text>
+ <text x="32" y="356" class="body">• Liberation and constitutional debate</text>
+ <text x="32" y="389" class="body">• Religion, secularism and state identity</text>
+ <text x="32" y="442" class="label">Muslim position</text>
+ <text x="32" y="477" class="body">Muslims form the majority; language,</text>
+ <text x="32" y="505" class="body">region, class and local histories vary.</text>
+ <text x="32" y="552" class="label">Additional questions</text>
+ <text x="32" y="587" class="body">Religious minorities, migration, rural</text>
+ <text x="32" y="615" class="body">and urban life, work and public culture.</text>
+ <text x="32" y="660" class="small">Compare the original and amended Constitution.</text>
+</g>
+<g transform="translate(1071 190)">
+ <rect width="465" height="690" rx="20" fill="#fff" stroke="#a9bac5" stroke-width="2"/>
+ <rect width="465" height="100" rx="20" fill="#42658a"/>
+ <rect y="75" width="465" height="25" fill="#42658a"/>
+ <text x="32" y="60" class="head">INDIA</text>
+ <text x="32" y="145" class="label">State formation</text>
+ <text x="32" y="180" class="body">1947 — independent state;</text>
+ <text x="32" y="208" class="body">1950 — Constitution comes into force.</text>
+ <text x="32" y="255" class="label">Central questions</text>
+ <text x="32" y="290" class="body">• Citizenship and constitutional rights</text>
+ <text x="32" y="323" class="body">• Religious freedom and institutions</text>
+ <text x="32" y="356" class="body">• Education and economic opportunity</text>
+ <text x="32" y="389" class="body">• Political participation and pluralism</text>
+ <text x="32" y="442" class="label">Muslim position</text>
+ <text x="32" y="477" class="body">Muslims form a large religious minority;</text>
+ <text x="32" y="505" class="body">regional experiences differ substantially.</text>
+ <text x="32" y="552" class="label">Additional questions</text>
+ <text x="32" y="587" class="body">Language, class, caste, sect, urban/rural</text>
+ <text x="32" y="615" class="body">differences, culture and public service.</text>
+ <text x="32" y="660" class="small">Separate written rights from lived experience.</text>
+</g>
+<rect x="65" y="920" width="1470" height="82" rx="18" fill="#173b55"/>
+<text x="95" y="955" class="head" style="font-size:17px">COMPARE WITH THE SAME QUESTIONS</text>
+<text x="95" y="983" class="foot">State formation  •  Constitution  •  Language  •  Regional diversity  •  Minority rights  •  Education  •  Migration  •  Civic participation</text>
+<text x="70" y="1030" class="small">No column is a complete national portrait. Use dated official documents and independent research for every specific claim.</text>
+</svg>
