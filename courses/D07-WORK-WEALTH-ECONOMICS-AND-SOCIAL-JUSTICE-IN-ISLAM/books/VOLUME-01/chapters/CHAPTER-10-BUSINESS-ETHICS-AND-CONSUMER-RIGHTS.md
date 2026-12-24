@@ -566,3 +566,13 @@
 ## اگلے باب سے ربط
 
 یہ باب بازار میں تاجر، صارف اور نگرانی کے اداروں کی اخلاقی ذمہ داریوں پر مرکوز ہے۔ اگلا باب **Chapter 11 — Employment and Professional Responsibility (ملازمت اور پیشہ ورانہ ذمہ داری)** کام کی جگہ پر آجر اور ملازم کے باہمی حقوق، منصفانہ اجرت، آرام، احترام، حفاظت، پیشہ ورانہ امانت اور شکایات/whistleblowing کے اخلاقی پہلوؤں کا مطالعہ کرے گا۔ کاروبار کے عمومی بازار اخلاق اور ملازمت کے مخصوص تعلق کو الگ رکھا جائے گا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Consumer Rights Card](visuals/CHAPTER-10-CONSUMER-RIGHTS-CARD.svg)
+
+*بصری معاونت: Consumer Rights Card۔*
+
+![Diagram: Market Ethics Poster](visuals/CHAPTER-10-MARKET-ETHICS-POSTER.svg)
+
+*بصری معاونت: Market Ethics Poster۔*

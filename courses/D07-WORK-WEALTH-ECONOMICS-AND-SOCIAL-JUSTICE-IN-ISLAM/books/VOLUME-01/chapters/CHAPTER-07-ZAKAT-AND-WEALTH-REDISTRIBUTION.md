@@ -344,3 +344,13 @@
 - یہ باب کسی فرد کی زکوٰۃ، کسی ادارے کے شرعی مصرف، یا کسی مخصوص مستحق کی اہلیت کا حتمی فیصلہ فراہم نہیں کرتا۔
 
 **نظرثانی کی حیثیت:** اہلِ سنت حنفی فقہی، زکوٰۃ کی جدید صورتوں، تعلیم، اردو/عربی، رازداری، رسائی، تدوین اور اشاعت کی نظرثانی باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Annual Zakat Worksheet](visuals/CHAPTER-07-ANNUAL-ZAKAT-WORKSHEET.svg)
+
+*بصری معاونت: Annual Zakat Worksheet۔*
+
+![Diagram: Zakat Role Diagram](visuals/CHAPTER-07-ZAKAT-ROLE-DIAGRAM.svg)
+
+*بصری معاونت: Zakat Role Diagram۔*

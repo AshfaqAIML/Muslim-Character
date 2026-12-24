@@ -359,3 +359,13 @@
 - یہ باب ذاتی مالی منصوبہ بندی، ٹیکس، سرمایہ کاری یا قانونی مشورے کا متبادل نہیں ہے۔
 
 **نظرثانی کی حیثیت:** اہلِ سنت حنفی فقہ، وقف قانون و انتظام، اسلامی مالیات، حدیثی تحقیق، تاریخی مطالعات، تعلیمی، اردو/عربی، رازداری، رسائی، تدوین اور اشاعت کی نظرثانی باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Giving Portfolio Template](visuals/CHAPTER-08-GIVING-PORTFOLIO-TEMPLATE.svg)
+
+*بصری معاونت: Giving Portfolio Template۔*
+
+![Diagram: Waqf Explainer Diagram](visuals/CHAPTER-08-WAQF-EXPLAINER-DIAGRAM.svg)
+
+*بصری معاونت: Waqf Explainer Diagram۔*

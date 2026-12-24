@@ -314,3 +314,13 @@
 - یہ باب ذاتی قرض کا فیصلہ، دیوالیہ پن کا قانونی مشورہ، کسی بینک کی مصنوعات کی منظوری یا انفرادی شرعی فتویٰ فراہم نہیں کرتا۔
 
 **نظرثانی کی حیثیت:** اہلِ سنت حنفی فقہی، اسلامی مالیات، تعلیمی، اردو/عربی، رازداری، رسائی، تدوین اور اشاعت کی نظرثانی باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Debt Rules Card](visuals/CHAPTER-06-DEBT-RULES-CARD.svg)
+
+*بصری معاونت: Debt Rules Card۔*
+
+![Diagram: Repayment Planner](visuals/CHAPTER-06-REPAYMENT-PLANNER.svg)
+
+*بصری معاونت: Repayment Planner۔*

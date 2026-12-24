@@ -524,3 +524,13 @@
 ## اگلے باب سے ربط
 
 یہ باب دولت کی خاندانی منتقلی اور مقرر وراثتی حقوق کو واضح کرتا ہے۔ اگلا باب **Chapter 10 — Business Ethics and Consumer Rights (کاروباری اخلاق اور صارفین کے حقوق)** بازار میں دیانت، دھوکے سے بچاؤ، معلومات کے حق، صارف کی ذمہ داری اور منصفانہ کاروباری رویے کا مطالعہ کرے گا۔ وراثت کے حصوں اور کاروباری اخلاق کے درمیان فرق برقرار رکھا جائے گا: ایک باب ترکے کے بعد از وفات حقوق، دوسرا بازار کے دوران حقوق و ذمہ داریوں پر مرکوز ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Estate Settlement Sequence](visuals/CHAPTER-09-ESTATE-SETTLEMENT-SEQUENCE.svg)
+
+*بصری معاونت: Estate Settlement Sequence۔*
+
+![Diagram: Inheritance Shares Overview](visuals/CHAPTER-09-INHERITANCE-SHARES-OVERVIEW.svg)
+
+*بصری معاونت: Inheritance Shares Overview۔*
