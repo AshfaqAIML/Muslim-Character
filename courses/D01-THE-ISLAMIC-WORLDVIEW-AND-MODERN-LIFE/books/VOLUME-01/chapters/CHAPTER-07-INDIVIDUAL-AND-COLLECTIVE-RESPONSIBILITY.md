@@ -456,3 +456,13 @@ D01 Chapter 08 میں معاشرتی انصاف، مساوات اور حقوق �
 حدیث کے ہاتھ، زبان اور دل والے درجے کو ہر فرد کے لیے زبردستی کا کھلا اختیار نہ بتائیں۔ فقہی اختلاف، اختیار، استطاعت، ضرر اور قانونی ذمہ داری کے تفصیلی سوالات اہلِ علم اور متعلقہ ماہرین کو منتقل کریں۔ طالب علم کی رائے کو قطعی فتویٰ یا کسی شخص کے ایمان کے فیصلے میں تبدیل نہ ہونے دیں۔
 
 اس مسودے میں قرآن یا حدیث کا عربی متن یا لفظی ترجمہ نقل نہیں کیا گیا۔ آن لائن locators میں Qur'an 6:164، 53:38–39، 3:104، 3:110، 9:71، 16:125، 4:135، 5:8، 49:9–13؛ Sahih al-Bukhari 2493؛ اور Sahih Muslim 49a شامل ہیں۔ ان سب کی منتخب مطبوعہ ایڈیشن، ترجمہ، مکمل سیاق اور شرح سے حتمی تطبیق باقی ہے۔ تمام دینی و علمی مصادر UNVERIFIED ہیں۔ اہلِ سنت حنفی/Ahl-e-Sunnat/Barelvi فقہی و حدیثی review، سماجی علوم کی academic review، اردو/عربی proofreading، safeguarding، educational، editorial اور visual accessibility review باقی ہیں۔ یہ مسودہ فتویٰ یا اشاعت کی منظوری نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Responsibility Circles Map](visuals/CHAPTER-07-RESPONSIBILITY-CIRCLES-MAP.svg)
+
+*بصری معاونت: Responsibility Circles Map۔*
+
+![Diagram: Ship And Shared Responsibility](visuals/CHAPTER-07-SHIP-AND-SHARED-RESPONSIBILITY.svg)
+
+*بصری معاونت: Ship And Shared Responsibility۔*

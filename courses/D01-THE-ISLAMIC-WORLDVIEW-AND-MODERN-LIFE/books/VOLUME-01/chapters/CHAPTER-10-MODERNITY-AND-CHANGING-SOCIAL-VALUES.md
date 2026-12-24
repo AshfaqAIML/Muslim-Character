@@ -504,3 +504,13 @@
 ### تدوینی و ماخذی حیثیت
 
 اس مسودے میں قرآن کا عربی متن یا لفظی ترجمہ اور کوئی مخصوص حدیث نقل نہیں کی گئی۔ قرآنی مقامات تحقیقی اشارے ہیں، تصدیق شدہ اقتباسات نہیں۔ جدید اعداد و شمار کے لیے متعلقہ رپورٹ کی اصل تاریخ اور حدود دیکھی جائیں۔ تمام مذہبی، تاریخی اور علمی اندراجات UNVERIFIED ہیں۔ منتخب مطبوعہ قرآن، ترجمہ، معتبر تفاسیر، حنفی علمی جائزہ، سماجی علوم کی جانچ، اردو/عربی proofreading، تعلیمی، safeguarding، accessibility اور ادارتی منظوری باقی ہے۔ یہ مسودہ فتویٰ، قانونی رائے یا منظور شدہ اشاعت نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Modernity Ledger](visuals/CHAPTER-10-MODERNITY-LEDGER.svg)
+
+*بصری معاونت: Modernity Ledger۔*
+
+![Diagram: Personal Modernity Charter](visuals/CHAPTER-10-PERSONAL-MODERNITY-CHARTER.svg)
+
+*بصری معاونت: Personal Modernity Charter۔*

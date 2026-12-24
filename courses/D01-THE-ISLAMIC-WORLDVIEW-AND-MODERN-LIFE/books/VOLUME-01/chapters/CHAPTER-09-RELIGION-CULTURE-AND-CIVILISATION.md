@@ -502,3 +502,13 @@
 - خطہ، زمانہ، زبان، سیاسی نظام اور ماخذ واضح کیے بغیر تاریخی دعوے حتمی نہ کیے جائیں۔
 
 **حتمی ماخذی حیثیت:** تمام مذہبی اور علمی ماخذ UNVERIFIED ہیں۔ منتخب مطبوعہ قرآن، اردو ترجمہ، اہلِ سنت حنفی تفاسیر، اصل حنفی فقہی متون، جدید عرفی تحقیق، ثقافتی تاریخ کے علمی ماخذ، Urdu/Arabic proofreading اور متعلقہ ماہرین کی جانچ باقی ہے۔ کسی عالم کی توثیق، فتویٰ یا اشاعت کی منظوری ظاہر نہیں کی جارہی۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Culture Audit Worksheet](visuals/CHAPTER-09-CULTURE-AUDIT-WORKSHEET.svg)
+
+*بصری معاونت: Culture Audit Worksheet۔*
+
+![Diagram: Three Levels Diagram](visuals/CHAPTER-09-THREE-LEVELS-DIAGRAM.svg)
+
+*بصری معاونت: Three Levels Diagram۔*
