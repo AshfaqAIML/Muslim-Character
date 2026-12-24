@@ -12,43 +12,43 @@
       <rect x="170" y="210" width="1260" height="112" rx="18" fill="#e8f0f2" stroke="#446577" stroke-width="3"/>
       <circle cx="1320" cy="266" r="34" fill="#446577"/>
       <text x="1320" y="278" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#ffffff">1</text>
-      <text x="1248" y="257" text-anchor="end" font-size="31" font-weight="700" fill="#173447">چھوٹا موضوع منتخب کریں</text>
-      <text x="1248" y="296" text-anchor="end" font-size="22" fill="#324c5a">ایسا موضوع جو گھر کے افراد کی عمر اور سمجھ کے مطابق ہو۔</text>
+      <text x="1248" y="257" text-anchor="start" font-size="31" font-weight="700" fill="#173447">چھوٹا موضوع منتخب کریں</text>
+      <text x="1248" y="296" text-anchor="start" font-size="22" fill="#324c5a">ایسا موضوع جو گھر کے افراد کی عمر اور سمجھ کے مطابق ہو۔</text>
     </g>
     <g>
       <rect x="170" y="345" width="1260" height="112" rx="18" fill="#edf1e8" stroke="#58704f" stroke-width="3"/>
       <circle cx="1320" cy="401" r="34" fill="#58704f"/>
       <text x="1320" y="413" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#ffffff">2</text>
-      <text x="1248" y="392" text-anchor="end" font-size="31" font-weight="700" fill="#243d2a">معتبر مواد چنیں</text>
-      <text x="1248" y="431" text-anchor="end" font-size="22" fill="#40553f">منتخب کتاب، مصحف، منظور شدہ ترجمہ یا قابلِ اعتماد استاد کی مدد۔</text>
+      <text x="1248" y="392" text-anchor="start" font-size="31" font-weight="700" fill="#243d2a">معتبر مواد چنیں</text>
+      <text x="1248" y="431" text-anchor="start" font-size="22" fill="#40553f">منتخب کتاب، مصحف، منظور شدہ ترجمہ یا قابلِ اعتماد استاد کی مدد۔</text>
     </g>
     <g>
       <rect x="170" y="480" width="1260" height="112" rx="18" fill="#f5eee3" stroke="#927044" stroke-width="3"/>
       <circle cx="1320" cy="536" r="34" fill="#927044"/>
       <text x="1320" y="548" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#ffffff">3</text>
-      <text x="1248" y="527" text-anchor="end" font-size="31" font-weight="700" fill="#594321">سب کو جگہ دیں</text>
-      <text x="1248" y="566" text-anchor="end" font-size="22" fill="#66543c">سوال، سننے یا خاموشی سے شریک ہونے کی آزادی۔</text>
+      <text x="1248" y="527" text-anchor="start" font-size="31" font-weight="700" fill="#594321">سب کو جگہ دیں</text>
+      <text x="1248" y="566" text-anchor="start" font-size="22" fill="#66543c">سوال، سننے یا خاموشی سے شریک ہونے کی آزادی۔</text>
     </g>
     <g>
       <rect x="170" y="615" width="1260" height="112" rx="18" fill="#eeeaf4" stroke="#6a5c82" stroke-width="3"/>
       <circle cx="1320" cy="671" r="34" fill="#6a5c82"/>
       <text x="1320" y="683" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#ffffff">4</text>
-      <text x="1248" y="662" text-anchor="end" font-size="31" font-weight="700" fill="#3d3350">بات سمجھیں</text>
-      <text x="1248" y="701" text-anchor="end" font-size="22" fill="#504965">صرف دہرانے کے بجائے مفہوم، سیاق اور سوالات پر غور کریں۔</text>
+      <text x="1248" y="662" text-anchor="start" font-size="31" font-weight="700" fill="#3d3350">بات سمجھیں</text>
+      <text x="1248" y="701" text-anchor="start" font-size="22" fill="#504965">صرف دہرانے کے بجائے مفہوم، سیاق اور سوالات پر غور کریں۔</text>
     </g>
     <g>
       <rect x="170" y="750" width="1260" height="112" rx="18" fill="#e9eef2" stroke="#526b7a" stroke-width="3"/>
       <circle cx="1320" cy="806" r="34" fill="#526b7a"/>
       <text x="1320" y="818" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#ffffff">5</text>
-      <text x="1248" y="797" text-anchor="end" font-size="31" font-weight="700" fill="#203c4b">ایک عملی قدم طے کریں</text>
-      <text x="1248" y="836" text-anchor="end" font-size="22" fill="#3d5360">چھوٹا، محفوظ اور گھر کے حالات میں ممکن قدم چنیں۔</text>
+      <text x="1248" y="797" text-anchor="start" font-size="31" font-weight="700" fill="#203c4b">ایک عملی قدم طے کریں</text>
+      <text x="1248" y="836" text-anchor="start" font-size="22" fill="#3d5360">چھوٹا، محفوظ اور گھر کے حالات میں ممکن قدم چنیں۔</text>
     </g>
     <g>
       <rect x="170" y="885" width="1260" height="112" rx="18" fill="#f3e9e8" stroke="#8a5b55" stroke-width="3"/>
       <circle cx="1320" cy="941" r="34" fill="#8a5b55"/>
       <text x="1320" y="953" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#ffffff">6</text>
-      <text x="1248" y="932" text-anchor="end" font-size="31" font-weight="700" fill="#563a37">اگلی نشست کا جائزہ لیں</text>
-      <text x="1248" y="971" text-anchor="end" font-size="22" fill="#604744">کیا مفید رہا؟ کیا بدلنا یا آسان کرنا ہے؟</text>
+      <text x="1248" y="932" text-anchor="start" font-size="31" font-weight="700" fill="#563a37">اگلی نشست کا جائزہ لیں</text>
+      <text x="1248" y="971" text-anchor="start" font-size="22" fill="#604744">کیا مفید رہا؟ کیا بدلنا یا آسان کرنا ہے؟</text>
     </g>
   </g>
 
