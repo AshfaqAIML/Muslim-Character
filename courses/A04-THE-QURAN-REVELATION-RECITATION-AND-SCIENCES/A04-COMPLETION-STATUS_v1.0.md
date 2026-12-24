@@ -12,9 +12,9 @@
 | کام | تعداد | حیثیت |
 |---|---:|---|
 | منصوبہ بند ابواب | 13 | مقررہ TOC کے مطابق |
-| تفصیلی learner manuscripts | 10 / 13 | باب 01 تا 10 کے پہلے مسودے موجود |
-| الگ teacher answer keys | 10 / 13 | باب 01 تا 10 کی الگ کلیدیں موجود |
-| باب وار source registers | 10 / 13 | باب 01 تا 10 کے ابتدائی رجسٹر موجود |
+| تفصیلی learner manuscripts | 11 / 13 | باب 01 تا 11 کے پہلے مسودے موجود |
+| الگ teacher answer keys | 11 / 13 | باب 01 تا 11 کی الگ کلیدیں موجود |
+| باب وار source registers | 11 / 13 | باب 01 تا 11 کے ابتدائی رجسٹر موجود |
 | منتخب مطبوعہ مصحف سے تطبیق | 0 / 13 | ایڈیشن لاک باقی |
 | کنز الایمان کی طباعتی تطبیق | 0 / 13 | مخصوص ایڈیشن درج ہونا باقی |
 | تخصصی علمی جائزہ | 0 / 13 | نامزد reviewer اور تحریری فیصلہ درکار |
@@ -98,13 +98,21 @@
 - [Planning-stage visual embedded in learner chapter](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-10-TRANSLATION-TAFSIR-TADABBUR.svg)
 - [Updated chapter outline](books/VOLUME-01/chapter-outlines/CHAPTER-10-OUTLINE.md)
 
+### باب 11 — اسباب النزول: آیات کے نزول کے مواقع
+
+- [Learner manuscript](books/VOLUME-01/chapters/CHAPTER-11-ASBAB-AL-NUZUL.md)
+- [Separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/reviews/CHAPTER-11-SOURCE-REGISTER_v1.0.md)
+- [Planning-stage method visual embedded in learner chapter](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-11-ASBAB-AL-NUZUL-METHOD.svg)
+- [Updated chapter outline](books/VOLUME-01/chapter-outlines/CHAPTER-11-OUTLINE.md)
+
 ## اگلا باب
 
-**باب 11 — Asbab al-Nuzul: Reasons for Revelation / اسباب النزول**
+**باب 12 — Introduction to the Sciences of the Qur'an / علوم القرآن کا تعارف**
 
-مقررہ outline: [CHAPTER-11-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-11-OUTLINE.md)
+مقررہ outline: [CHAPTER-12-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-12-OUTLINE.md)
 
-باب 11 میں اسباب النزول کی روایت، ثبوت، سیاق اور ذمہ دارانہ استعمال کا تعارف تیار کیا جائے۔
+باب 12 میں علوم القرآن کے بنیادی مباحث کا منظم تعارف تیار کیا جائے۔
 
 ## کھلے کام
 
@@ -126,6 +134,10 @@
 - [ ] باب 10 کے ترجمہ، تفسیر اور تدبر کے فرق؛ تفسیر بالمأثور/بالرأی کی حدود؛ قرآن و سنت اور سیاق کے ماخذ؛ سورۃ العصر کی تدبر سرگرمی؛ کنز الایمان/خزائن العرفان کے منتخب ایڈیشن؛ اور A05 کے ساتھ نصابی حد بندی کو اہلِ تفسیر سے verify کریں۔
 - [ ] باب 10 کے تمام قرآنی locators کو منتخب مطبوعہ مصحف اور ترجمے سے ملائیں؛ SVG کی browser/font fallback، print اور accessibility QA مکمل کریں۔ ابتدائی 1600px Inkscape render اور بصری معائنہ میں واضح text overflow نہیں ملا۔
 
+- [ ] باب 11 میں صحیح البخاری 399، صحیح مسلم 525a اور امام واحدی کے البقرۃ 2:142 والے اندراج کو منتخب مطبوعہ نسخوں سے ملائیں؛ سند، متن اور روایت کی نسبت کی جانچ مکمل کریں۔
+- [ ] باب 11 میں سبب، سیاق، تاریخی پس منظر اور تطبیق کا فرق؛ متعدد روایات؛ مرسل و متصل روایت؛ اور عمومِ لفظ و خصوصِ سبب کی وضاحت اہلِ حدیث و تفسیر/اصول سے verify کریں۔
+- [ ] باب 11 کے SVG کی rendering، اردو RTL، فونٹ، متن کے overflow، print اور accessibility QA مکمل کریں۔
+
 ## حیثیت کے قواعد
 
 - **OUTLINE ONLY:** صرف منصوبہ بندی اور باب کا خاکہ موجود ہے۔
@@ -135,4 +147,4 @@
 - **EDUCATIONAL REVIEW:** عمر، فہم، سرگرمیوں اور تدریسی نتائج کی جانچ مکمل ہوئی ہے۔
 - **APPROVED FOR PUBLICATION:** تمام مقررہ اشاعتی gates مکمل اور منظوری ریکارڈ کی گئی ہے۔
 
-ابواب 01–10 صرف **FIRST DRAFT** ہیں؛ باقی تمام gates کھلے ہیں۔
+ابواب 01–11 صرف **FIRST DRAFT** ہیں؛ باقی تمام gates کھلے ہیں۔
