@@ -690,3 +690,13 @@ Zein اور El-Wakil کے تحقیقی مقالے میں صفین کے ثالث�
 
 **اگلا باب:** Chapter 12 — The Political and Social Developments of the Early Community  
 **کورس کی حد:** اگلے باب میں ابتدائی اسلامی معاشرے کے تقریباً تیس سالہ سیاسی و سماجی ارتقاء، خلافت کے اداروں، قبائلی ساخت سے امت کی تشکیل، مالی و فلاحی نظم، غیر عرب مسلمانوں کی شمولیت اور حکمرانی کے اصولوں کا جامع و تقابلی مطالعہ ہوگا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Adab And Source Criticism Card](../visuals/CHAPTER-11-ADAB-AND-SOURCE-CRITICISM-CARD.svg)
+
+*بصری معاونت: Adab And Source Criticism Card۔*
+
+![Diagram: Fitnah Sequence Map](../visuals/CHAPTER-11-FITNAH-SEQUENCE-MAP.svg)
+
+*بصری معاونت: Fitnah Sequence Map۔*

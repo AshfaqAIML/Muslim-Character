@@ -543,3 +543,13 @@ Chapter 10 اور Chapter 11 میں حضرت عثمان اور حضرت علی �
 
 **اگلا باب:** Chapter 14 — Historical Sources and the Study of Early Islam  
 **کورس کی حد:** آخری باب میں سیرت، حدیث، مغازی، طبقات، تاریخ، مخطوطات، پاپائرس، سکّوں، کتبوں اور جدید academic historiography کا تفصیلی مطالعہ، اسناد و متون کی جانچ، تاریخ نویسی کے مختلف مکاتب، اور طالب علم کی تحقیقی مشق شامل ہوگی۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Ahl Al Bayt Context Map](../visuals/CHAPTER-13-AHL-AL-BAYT-CONTEXT-MAP.svg)
+
+*بصری معاونت: Ahl Al Bayt Context Map۔*
+
+![Diagram: Balanced Way Framework](../visuals/CHAPTER-13-BALANCED-WAY-FRAMEWORK.svg)
+
+*بصری معاونت: Balanced Way Framework۔*

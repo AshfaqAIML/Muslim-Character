@@ -586,3 +586,13 @@
 
 **اگلا باب:** Chapter 13 — The Ahl al-Bayt and the Sahabah  
 **کورس کی حد:** اگلے باب میں اہلِ بیت کی شناخت و فضائل، ائمہ اہلِ بیت کی علمی خدمات، صحابۂ کرام کے مراتب، عشرہ مبشرہ، اور اہلِ سنت و جماعت کے معتدل اصولِ ادب و احترام کا تفصیلی مطالعہ ہوگا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Institutions And Public Responsibilities](../visuals/CHAPTER-12-INSTITUTIONS-AND-PUBLIC-RESPONSIBILITIES.svg)
+
+*بصری معاونت: Institutions And Public Responsibilities۔*
+
+![Diagram: Thirty Year Political Social Timeline](../visuals/CHAPTER-12-THIRTY-YEAR-POLITICAL-SOCIAL-TIMELINE.svg)
+
+*بصری معاونت: Thirty Year Political Social Timeline۔*

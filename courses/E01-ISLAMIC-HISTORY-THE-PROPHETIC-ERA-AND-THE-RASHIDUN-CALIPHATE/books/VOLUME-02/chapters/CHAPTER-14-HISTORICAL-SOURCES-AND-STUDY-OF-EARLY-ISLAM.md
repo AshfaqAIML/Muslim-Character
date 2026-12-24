@@ -663,3 +663,13 @@ PERF 558 یا کسی دوسرے شائع شدہ ابتدائی پاپائرس ک
 
 **E01 کا اختتام:** Chapter 14 — Historical Sources and the Study of Early Islam  
 **کورس کا مجموعی مقصد:** ابتدائی اسلامی تاریخ کو معتبر مصادر، درست سیاق، متوازن تعبیر اور ماخذی تنقید کے ساتھ سمجھنا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Historiography Source Map](../visuals/CHAPTER-14-HISTORIOGRAPHY-SOURCE-MAP.svg)
+
+*بصری معاونت: Historiography Source Map۔*
+
+![Diagram: Source Criticism Workflow](../visuals/CHAPTER-14-SOURCE-CRITICISM-WORKFLOW.svg)
+
+*بصری معاونت: Source Criticism Workflow۔*
