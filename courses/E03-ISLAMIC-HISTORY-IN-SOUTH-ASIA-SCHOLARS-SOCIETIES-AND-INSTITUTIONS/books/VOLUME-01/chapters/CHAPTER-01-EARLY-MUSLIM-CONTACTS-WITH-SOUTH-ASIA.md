@@ -308,3 +308,13 @@
 
 **اگلا باب:** Chapter 02 — Trade, Travel and Religious Networks.  
 **اداری حیثیت:** پہلے مسودے کی تکمیل؛ ماخذی توثیق، علمی، تاریخی، تعلیمی، لسانی اور اشاعتی منظوری باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Early Contact Regions And Evidence](visuals/CHAPTER-01-EARLY-CONTACT-REGIONS-AND-EVIDENCE.svg)
+
+*بصری معاونت: Early Contact Regions And Evidence۔*
+
+![Diagram: Political Presence And Social Islamisation](visuals/CHAPTER-01-POLITICAL-PRESENCE-AND-SOCIAL-ISLAMISATION.svg)
+
+*بصری معاونت: Political Presence And Social Islamisation۔*

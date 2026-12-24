@@ -310,3 +310,13 @@
 
 **اگلا باب:** Chapter 04 — The Mughal Empire.  
 **اداری حیثیت:** ابتدائی مفصل مسودہ؛ تاریخی ماخذی توثیق، ماہرین کا جائزہ، اردو پروف ریڈنگ، تعلیمی و رسائی جانچ اور اشاعتی منظوری باقی۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Dynastic Timeline](visuals/CHAPTER-03-DYNASTIC-TIMELINE.svg)
+
+*بصری معاونت: Dynastic Timeline۔*
+
+![Diagram: Sultanate Institutions Model](visuals/CHAPTER-03-SULTANATE-INSTITUTIONS-MODEL.svg)
+
+*بصری معاونت: Sultanate Institutions Model۔*

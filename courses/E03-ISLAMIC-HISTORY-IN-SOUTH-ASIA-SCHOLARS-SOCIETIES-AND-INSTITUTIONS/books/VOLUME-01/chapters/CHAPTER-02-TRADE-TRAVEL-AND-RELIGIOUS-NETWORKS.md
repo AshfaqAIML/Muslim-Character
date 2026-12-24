@@ -358,3 +358,13 @@
 
 **اگلا باب:** Chapter 03 — The Delhi Sultanate.  
 **اداری حیثیت:** ابتدائی تفصیلی مسودہ؛ ماخذی توثیق، تاریخی و علمی جائزہ، اردو تدوین، تعلیمی و رسائی جانچ اور اشاعتی منظوری باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Khanqah And Network Model](visuals/CHAPTER-02-KHANQAH-AND-NETWORK-MODEL.svg)
+
+*بصری معاونت: Khanqah And Network Model۔*
+
+![Diagram: Merchant And Pilgrimage Corridors](visuals/CHAPTER-02-MERCHANT-AND-PILGRIMAGE-CORRIDORS.svg)
+
+*بصری معاونت: Merchant And Pilgrimage Corridors۔*

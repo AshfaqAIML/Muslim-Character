@@ -183,3 +183,13 @@
 ## حوالہ جاتی نوٹ
 
 اس ابتدائی مسودے میں ویب پر دستیاب تحقیقی مطالعات کو دریافت اور موضوعی رہنمائی کے لیے دیکھا گیا ہے۔ کسی کتاب کے صفحے، اجازت نامے، اصل نسخے یا مخصوص روایت کی براہِ راست جانچ مکمل نہیں ہوئی۔ اس لیے تمام ماخذی اندراجات UNVERIFIED ہیں۔ اس مسودے کو علمی منظوری یا اشاعت کے لیے تیار متن نہ سمجھا جائے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Knowledge Transmission Network](visuals/CHAPTER-05-KNOWLEDGE-TRANSMISSION-NETWORK.svg)
+
+*بصری معاونت: Knowledge Transmission Network۔*
+
+![Diagram: Madrasa Institutional Ecosystem](visuals/CHAPTER-05-MADRASA-INSTITUTIONAL-ECOSYSTEM.svg)
+
+*بصری معاونت: Madrasa Institutional Ecosystem۔*

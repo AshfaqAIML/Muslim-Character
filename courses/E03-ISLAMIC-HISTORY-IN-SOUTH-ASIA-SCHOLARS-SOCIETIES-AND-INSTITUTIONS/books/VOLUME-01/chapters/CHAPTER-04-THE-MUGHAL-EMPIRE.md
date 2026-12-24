@@ -353,3 +353,13 @@
 
 **اگلا باب:** Volume II کا اگلا باب صرف اس کی سرکاری ترتیب اور باب کے خاکے کی تصدیق کے بعد شروع کیا جائے گا۔  
 **اداری حیثیت:** ابتدائی مفصل مسودہ؛ ماخذی توثیق، ماہرین کا جائزہ، اردو پروف ریڈنگ، تعلیمی و رسائی جانچ اور اشاعتی منظوری باقی۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Institutions And Cultural Exchange](visuals/CHAPTER-04-INSTITUTIONS-AND-CULTURAL-EXCHANGE.svg)
+
+*بصری معاونت: Institutions And Cultural Exchange۔*
+
+![Diagram: Mughal Dynastic Timeline](visuals/CHAPTER-04-MUGHAL-DYNASTIC-TIMELINE.svg)
+
+*بصری معاونت: Mughal Dynastic Timeline۔*
