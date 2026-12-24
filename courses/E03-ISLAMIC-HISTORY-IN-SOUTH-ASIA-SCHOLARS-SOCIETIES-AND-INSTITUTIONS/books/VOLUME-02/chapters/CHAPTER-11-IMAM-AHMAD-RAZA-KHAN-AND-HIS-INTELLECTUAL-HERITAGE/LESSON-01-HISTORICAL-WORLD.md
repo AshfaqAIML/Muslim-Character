@@ -1,13 +1,36 @@
 # Lesson 01 — The North Indian World of the Eighteenth and Nineteenth Centuries
+# سبق 01 — شمالی ہندوستان، روہیل کھنڈ اور بریلی کا تاریخی ماحول
 
-Ahmad Raza Khan was born in a region transformed by the long decline of Mughal central authority, the rise of successor states and the expansion of East India Company power. Rohilkhand and Bareilly had their own political and social histories. A regional biography must not assume that a national event affected every district in the same way.
+**E03 · Chapter 11 · Part I · expanded Urdu-first lesson**
 
-The end of a central imperial court did not mean the disappearance of Islamic learning. Scholars continued to teach in homes, mosques, madrasas and private circles. Some served courts or wealthy patrons; others depended on students, local donations, legal work, publishing and family networks. Religious authority was sustained by several overlapping institutions.
+### سلطنتی تبدیلی سے نوآبادیاتی اقتدار تک
 
-The uprising of 1857 and the transfer of power from the Company to the British Crown transformed administration, law, education and patronage. Muslim responses were diverse: scholars, landholders, merchants, artisans and families experienced these changes differently. Avoid describing “the Muslims” as if they had one political response.
+امام احمد رضا خان کی پیدائش 1856ء میں ہوئی۔ یہ زمانہ شمالی ہندوستان میں سیاسی اور معاشرتی تبدیلیوں کا دور تھا۔ مغلیہ مرکزی اقتدار پہلے ہی کمزور ہو چکا تھا؛ مختلف علاقائی ریاستیں اپنی سیاسی حیثیت رکھتی تھیں؛ ایسٹ انڈیا کمپنی تجارت، فوج، مالیات اور انتظامیہ کے ذریعے اپنا اقتدار بڑھا رہی تھی۔ روہیل کھنڈ اور بریلی کو اس وسیع تبدیلی کے اندر ان کی اپنی علاقائی تاریخ کے ساتھ سمجھنا چاہیے۔ کسی سلطنت کے زوال کا ذکر کر دینا بریلی کے ہر ادارے یا خاندان کی مخصوص تاریخ ثابت نہیں کرتا۔
 
-Bareilly should be studied as a regional city with mosques, teaching circles, Sufi relationships, family scholarship, local patronage and links to other North Indian towns. The historian asks what contemporary documents, biographies, institutional records and printed works can establish.
+1857ء کی بغاوت اور اس کے بعد اقتدار کی منتقلی نے شمالی ہندوستان کے انتظامی اور سماجی حالات پر گہرے اثرات مرتب کیے۔ اس تبدیلی کے اثرات مختلف لوگوں پر مختلف انداز سے پڑے۔ زمینداروں، تاجروں، دستکاروں، علما، ملازمین، طلبہ اور عام خاندانوں کے حالات ایک جیسے نہیں تھے۔ اس لیے “مسلمانوں نے یہ کیا” یا “تمام علما نے وہ فیصلہ کیا” جیسے جملے استعمال کرتے وقت علاقائی، طبقاتی اور انفرادی فرق کو ملحوظ رکھنا ضروری ہے۔
 
-**Research distinction:** A national event does not automatically prove what happened in a particular town, neighbourhood or family. Use local evidence wherever possible.
+### علم کا تسلسل اور اداروں کی صورتیں
 
-**Questions:** What political changes shaped North India? Why did imperial decline not end scholarship? What sources can reconstruct Bareilly's religious life?
+سیاسی اقتدار کی تبدیلی کا مطلب یہ نہیں کہ دینی علم کی تدریس ختم ہو گئی۔ علم مساجد، گھروں، نجی حلقوں، مدارس، خانقاہوں اور استاد شاگرد کے تعلقات کے ذریعے منتقل ہوتا رہا۔ بعض اہلِ علم کو ریاستی یا امیر خاندانوں کی سرپرستی حاصل تھی؛ بعض کے لیے طلبہ، مقامی عطیات، افتا، تصنیف، اشاعت اور خاندانی علمی روابط اہم ذرائع تھے۔ ان سب ذرائع کو ایک ہی ادارہ جاتی نظام سمجھنا درست نہیں۔
+
+ایک عالم کے علمی اثر کو جانچنے کے لیے صرف اس کے نام سے منسوب مدرسہ کافی نہیں۔ یہ بھی دیکھنا ہوتا ہے کہ اس کے شاگرد کہاں پڑھاتے تھے، اس کی تحریریں کن شہروں میں پہنچتی تھیں، سوالات کہاں سے آتے تھے، کتابیں کس ذریعے سے شائع ہوئیں اور بعد کے ادوار میں ان کے کام کو کس طرح پڑھا گیا۔
+
+### بریلی کو ایک علاقائی شہر کے طور پر سمجھنا
+
+بریلی کا مطالعہ صرف کسی بعد کی مذہبی شناخت کے نام سے نہیں ہونا چاہیے۔ یہ ایک شہر تھا جس میں مقامی آبادی، بازار، مساجد، تعلیمی حلقے، صوفی روابط، خاندانی علما اور دوسرے شمالی ہندوستانی مراکز سے تعلقات موجود تھے۔ ان روابط کی تفصیل معلوم کرنے کے لیے مقامی تاریخ، ضلع کی دستاویزات، معاصر اخبارات، مطبوعات، خطوط اور معتبر سوانح کی ضرورت ہے۔
+
+### مؤرخ کے لیے بنیادی سوالات
+
+- کون سا سیاسی واقعہ کس تاریخ میں پیش آیا؟
+- اس واقعے کا بریلی یا روہیل کھنڈ پر مخصوص اثر کس ماخذ سے معلوم ہوتا ہے؟
+- کسی مدرسے یا خانقاہ کا ذکر معاصر دستاویز میں ہے یا صرف بعد کی سوانح میں؟
+- کیا ایک ہی واقعے کے بارے میں مختلف ماخذ مختلف بات کہتے ہیں؟
+- کیا کسی مؤرخ نے مقامی دستاویزات کا استعمال کیا ہے یا صرف عمومی سیاسی تاریخ بیان کی ہے؟
+
+### اس سبق کا خلاصہ
+
+امام احمد رضا خان کی علمی زندگی کو سمجھنے کے لیے ان کے عہد کی سیاسی تبدیلی، بریلی کے علاقائی ماحول، شمالی ہندوستان کے علمی روابط اور دینی اداروں کی مختلف صورتوں کو سمجھنا ضروری ہے۔ قومی تاریخ مقامی تاریخ کا پس منظر دیتی ہے، لیکن مقامی دعوے کے لیے مقامی ثبوت درکار ہوتا ہے۔ [S01، S02]
+
+**تحقیقی سرگرمی:** 1856ء، 1857ء اور 1921ء کو ایک زمانی خط میں رکھیں۔ ہر تاریخ کے ساتھ الگ لکھیں کہ اس زمانے کے بارے میں کون سی بات ثابت ہے، کون سی عمومی تاریخی تشریح ہے اور کس بات کے لیے بریلی کے مقامی ماخذ درکار ہیں۔
+
+---
