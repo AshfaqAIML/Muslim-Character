@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">کاغذ، سرامکس اور فولاد کی مادی ٹیکنالوجیز کا پھیلاؤ</title>
+<desc id="desc">تین الگ schematic flows دکھائے گئے ہیں: چینی کاغذ سازی کا وسطی ایشیا اور اسلامی دنیا سے مغربی یورپ تک پھیلاؤ؛ اسلامی glazed ceramics اور lustre technologies کے مختلف علاقائی مراکز اور مغربی یورپ تک تکنیکی اثر؛ جنوبی ایشیائی wootz crucible steel کا مغربی ایشیا اور دمشق سے وابستہ blade-making مراکز تک سفر۔ یہ نقشہ پیمانے پر نہیں اور مکمل تاریخی تجارتی راستوں کی تصدیق نہیں کرتا۔</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f7f5"/><stop offset="1" stop-color="#e8edf1"/></linearGradient>
+ <marker id="a" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4e7180"/></marker>
+</defs>
+<rect width="1200" height="780" rx="28" fill="url(#bg)"/>
+<text x="600" y="56" font-family="Noto Naskh Arabic, Noto Sans Arabic, DejaVu Sans, sans-serif" font-size="34" font-weight="700" fill="#213d4b" text-anchor="middle">مادی ٹیکنالوجیز: ترسیل، موافقت اور استعمال</text>
+<text x="600" y="92" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#647985" text-anchor="middle">Schematic routes · not to scale · regional evidence varies</text>
+<!-- Paper row -->
+<rect x="40" y="130" width="1120" height="170" rx="18" fill="#fff" stroke="#a8b9c2" stroke-width="1.5"/>
+<text x="1100" y="166" text-anchor="end" font-family="Noto Naskh Arabic, Noto Sans Arabic, DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#2b5668">کاغذ سازی</text>
+<g fill="#edf4f5" stroke="#73909d" stroke-width="1.5">
+ <rect x="55" y="190" width="175" height="72" rx="12"/><rect x="275" y="190" width="175" height="72" rx="12"/><rect x="495" y="190" width="175" height="72" rx="12"/><rect x="715" y="190" width="175" height="72" rx="12"/><rect x="935" y="190" width="175" height="72" rx="12"/>
+</g>
+<g fill="#29495a" font-family="Noto Naskh Arabic, Noto Sans Arabic, DejaVu Sans, sans-serif" font-size="17" text-anchor="middle">
+ <text x="142" y="220">چین</text><text x="142" y="244" font-size="13">ابتدائی ٹیکنالوجی</text>
+ <text x="362" y="220">وسطی ایشیا</text><text x="362" y="244" font-size="13">سمرقند اور صنعت</text>
+ <text x="582" y="220">اسلامی علاقے</text><text x="582" y="244" font-size="13">مقامی پیداوار</text>
+ <text x="802" y="220">اندلس / بحیرہ روم</text><text x="802" y="244" font-size="13">تکنیکی روابط</text>
+ <text x="1022" y="220">یورپی مراکز</text><text x="1022" y="244" font-size="13">مقامی mill innovations</text>
+</g>
+<g stroke="#4e7180" stroke-width="3" fill="none" marker-end="url(#a)"><path d="M231 226 H267"/><path d="M451 226 H487"/><path d="M671 226 H707"/><path d="M891 226 H927"/></g>
+<!-- Ceramics row -->
+<rect x="40" y="325" width="1120" height="170" rx="18" fill="#fff" stroke="#a8b9c2" stroke-width="1.5"/>
+<text x="1100" y="361" text-anchor="end" font-family="Noto Naskh Arabic, Noto Sans Arabic, DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#2b5668">سرامکس، گلیز اور لسٹر ویئر</text>
+<g fill="#f6f0e5" stroke="#9a8061" stroke-width="1.5">
+ <rect x="80" y="385" width="220" height="72" rx="12"/><rect x="365" y="385" width="220" height="72" rx="12"/><rect x="650" y="385" width="220" height="72" rx="12"/><rect x="935" y="385" width="175" height="72" rx="12"/>
+</g>
+<g fill="#564532" font-family="Noto Naskh Arabic, Noto Sans Arabic, DejaVu Sans, sans-serif" font-size="17" text-anchor="middle">
+ <text x="190" y="414">مصر / شام</text><text x="190" y="439" font-size="13">ابتدائی شواہد و روایتیں</text>
+ <text x="475" y="414">عراق / ایران</text><text x="475" y="439" font-size="13">علاقائی گلیز اور جسم</text>
+ <text x="760" y="414">مغربی اسلامی دنیا</text><text x="760" y="439" font-size="13">مقامی پیداوار اور موافقت</text>
+ <text x="1022" y="414">مغربی یورپ</text><text x="1022" y="439" font-size="13">بعض تکنیکوں کا اثر</text>
+</g>
+<g stroke="#8b765c" stroke-width="3" fill="none" marker-end="url(#a)"><path d="M301 421 H357"/><path d="M586 421 H642"/><path d="M871 421 H927"/></g>
+<!-- Wootz row -->
+<rect x="40" y="520" width="1120" height="170" rx="18" fill="#fff" stroke="#a8b9c2" stroke-width="1.5"/>
+<text x="1100" y="556" text-anchor="end" font-family="Noto Naskh Arabic, Noto Sans Arabic, DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#2b5668">وُوٹز فولاد</text>
+<g fill="#edf0f4" stroke="#6f7f91" stroke-width="1.5">
+ <rect x="95" y="580" width="250" height="72" rx="12"/><rect x="475" y="580" width="250" height="72" rx="12"/><rect x="855" y="580" width="250" height="72" rx="12"/>
+</g>
+<g fill="#34485d" font-family="Noto Naskh Arabic, Noto Sans Arabic, DejaVu Sans, sans-serif" font-size="17" text-anchor="middle">
+ <text x="220" y="610">جنوبِ ہندوستان</text><text x="220" y="635" font-size="13">crucible steel ingots</text>
+ <text x="600" y="610">ایران / وسطی ایشیا</text><text x="600" y="635" font-size="13">تجارت اور کاریگری</text>
+ <text x="980" y="610">دمشق اور دوسرے مراکز</text><text x="980" y="635" font-size="13">blade-making / markets</text>
+</g>
+<g stroke="#4e7180" stroke-width="3" fill="none" marker-end="url(#a)"><path d="M346 616 H467"/><path d="M726 616 H847"/></g>
+<rect x="72" y="710" width="1056" height="48" rx="12" fill="#fff" stroke="#b4c1c8"/>
+<text x="600" y="740" font-family="Noto Naskh Arabic, Noto Sans Arabic, DejaVu Sans, sans-serif" font-size="17" fill="#415a69" text-anchor="middle">ہر تیر ایک عمومی رابطہ دکھاتا ہے؛ قطعی راستہ، مکمل adoption یا واحد origin ثابت نہیں کرتا۔ Talas کی 751ء روایت متنازع ہے۔</text>
+</svg>
