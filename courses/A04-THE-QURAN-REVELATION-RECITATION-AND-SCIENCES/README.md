@@ -18,13 +18,16 @@ This workspace began as a planning-only course architecture. **The first learner
 - Core textbook: *The Qur'an: Its Revelation, Preservation, Structure and Sciences*
 - Planned volumes: 1 · Planned chapters: 13
 - Target age: 10–18 · Prerequisites: Ability to read or receive guided support in Arabic
-- Status: **First manuscript draft started — 1 / 13 chapters drafted; review gates open**
+- Status: **First manuscript draft started — 2 / 13 chapters drafted; review gates open**
 
 ## Current manuscript
 
 - [Chapter 01 — What Is the Qur'an?](books/VOLUME-01/chapters/CHAPTER-01-WHAT-IS-THE-QURAN.md)
 - [Separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
 - [Chapter 01 source register](books/VOLUME-01/reviews/CHAPTER-01-SOURCE-REGISTER_v1.0.md)
+- [Chapter 02 — The Beginning of Revelation](books/VOLUME-01/chapters/CHAPTER-02-THE-BEGINNING-OF-REVELATION.md)
+- [Chapter 02 separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Chapter 02 source register](books/VOLUME-01/reviews/CHAPTER-02-SOURCE-REGISTER_v1.0.md)
 
 **Status:** First editorial draft. Printed-source collation, specialist scholarly review, educational review, proofreading and publication approval remain pending.
 
