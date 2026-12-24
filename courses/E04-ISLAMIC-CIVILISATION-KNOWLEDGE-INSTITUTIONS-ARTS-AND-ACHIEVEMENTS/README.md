@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E04
 
-This is the E04 course architecture and manuscript workspace. **Chapters 01–13 now have initial Urdu-first working packages**; Chapters 14–18 remain at outline stage. The package is a working draft only: it has not been source-verified, reviewed or approved for publication.
+This is the E04 course architecture and manuscript workspace. **Chapters 01–14 now have initial Urdu-first working packages**; Chapters 15–18 remain at outline stage. The package is a working draft only: it has not been source-verified, reviewed or approved for publication.
 
 ## Documents
 
@@ -247,4 +247,19 @@ This chapter covers the historical development of mathematics and algebra, al-Kh
 - [Pending-work checklist](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/PENDING-WORK.md)
 - [Scripts timeline](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/VISUAL-SCRIPTS-TIMELINE.svg)
 - [Arts gallery analysis grid](books/VOLUME-03/chapters/CHAPTER-13-CALLIGRAPHY-AND-ISLAMIC-ART/VISUAL-ARTS-GALLERY-ANALYSIS-GRID.svg)
+
+## Chapter 14 — Literature, Poetry and Philosophy
+
+**ادب، شاعری اور فلسفہ**
+
+- [Standalone chapter package](books/VOLUME-03/chapters/CHAPTER-14-LITERATURE-POETRY-AND-PHILOSOPHY/README.md)
+- [Expanded Urdu-first reading edition](books/VOLUME-03/chapters/CHAPTER-14-LITERATURE-POETRY-AND-PHILOSOPHY/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Book plan and detailed contents](books/VOLUME-03/chapters/CHAPTER-14-LITERATURE-POETRY-AND-PHILOSOPHY/BOOK-PLAN-AND-TOC.md)
+- [Instructor guide and answer key](books/VOLUME-03/chapters/CHAPTER-14-LITERATURE-POETRY-AND-PHILOSOPHY/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-03/chapters/CHAPTER-14-LITERATURE-POETRY-AND-PHILOSOPHY/SOURCE-REGISTER.md) — 36 entries, all UNVERIFIED
+- [Pending-work checklist](books/VOLUME-03/chapters/CHAPTER-14-LITERATURE-POETRY-AND-PHILOSOPHY/PENDING-WORK.md)
+- [Literary and language traditions map](books/VOLUME-03/chapters/CHAPTER-14-LITERATURE-POETRY-AND-PHILOSOPHY/VISUAL-LITERARY-AND-LANGUAGE-MAP.svg)
+- [Classical poem study worksheet](books/VOLUME-03/chapters/CHAPTER-14-LITERATURE-POETRY-AND-PHILOSOPHY/VISUAL-POEM-STUDY-WORKSHEET.svg)
+
+**Package:** Twelve individual Urdu-first lessons in three Parts, an expanded reading edition, separate instructor guide and answer key, preliminary 36-entry source register, pending-work checklist and two original SVG source visuals. All source entries remain UNVERIFIED; browser/print/RTL/accessibility QA and all scholarly and publication gates remain open. No DOCX/PDF or LMS/CMS integration is claimed.
 

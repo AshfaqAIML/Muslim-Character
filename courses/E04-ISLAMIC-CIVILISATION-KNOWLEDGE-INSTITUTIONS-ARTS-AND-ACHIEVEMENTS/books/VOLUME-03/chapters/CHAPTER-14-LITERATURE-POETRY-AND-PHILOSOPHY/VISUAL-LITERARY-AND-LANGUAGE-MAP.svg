@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">ادبی زبانوں اور روایتوں کے باہمی روابط</title>
+  <desc id="desc">عربی، فارسی، اردو اور ترکی ادبی روایتوں کے تاریخی روابط کا schematic خاکہ؛ تیر اثر، ترجمہ، سفر اور متوازی ادبی سرپرستی کے عمومی روابط دکھاتے ہیں، نہ کہ ایک قطعی ارتقائی سلسلہ۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5f7fb"/><stop offset="1" stop-color="#e7eef4"/></linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#627a8a"/></marker>
+    <style>
+      .rtl{font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu","Arial",sans-serif;direction:rtl;unicode-bidi:plaintext}
+      .title{font-size:42px;font-weight:700;fill:#18364b}
+      .sub{font-size:22px;fill:#425f70}
+      .head{font-size:30px;font-weight:700;fill:#fff}
+      .body{font-size:21px;fill:#213b4d}
+      .small{font-size:18px;fill:#425c6c}
+      .card{stroke-width:3}
+      .line{stroke:#627a8a;stroke-width:5;fill:none;marker-end:url(#arrow)}
+      .dash{stroke:#627a8a;stroke-width:4;stroke-dasharray:11 10;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <text x="800" y="76" text-anchor="middle" class="rtl title">ادبی زبانوں اور روایتوں کے باہمی روابط</text>
+  <text x="800" y="116" text-anchor="middle" class="rtl sub">تاریخی اثر، ترجمہ، سرپرستی اور علاقائی تخلیق — ایک schematic خاکہ</text>
+
+  <rect x="85" y="180" width="650" height="245" rx="28" fill="#25566c" class="card" stroke="#183f53"/>
+  <text x="410" y="232" text-anchor="middle" class="rtl head">عربی ادبی روایت</text>
+  <text x="410" y="284" text-anchor="middle" class="rtl body">قصیدہ · معلّقات · عباسی شاعری</text>
+  <text x="410" y="325" text-anchor="middle" class="rtl body">ادب · نثر · مقامہ · فلسفیانہ مباحث</text>
+  <text x="410" y="375" text-anchor="middle" class="rtl small">شعری نقد، لغت، علمی نثر اور مختلف سامعین</text>
+
+  <rect x="865" y="180" width="650" height="245" rx="28" fill="#7b5435" class="card" stroke="#5c3d26"/>
+  <text x="1190" y="232" text-anchor="middle" class="rtl head">فارسی ادبی روایت</text>
+  <text x="1190" y="284" text-anchor="middle" class="rtl body">شاہنامہ · قصیدہ · غزل · مثنوی</text>
+  <text x="1190" y="325" text-anchor="middle" class="rtl body">نظامی · رومی · سعدی · حافظ</text>
+  <text x="1190" y="375" text-anchor="middle" class="rtl small">رزمیہ، عشقیہ، اخلاقی اور صوفیانہ صورتیں</text>
+
+  <rect x="85" y="570" width="650" height="245" rx="28" fill="#2f6b56" class="card" stroke="#214f40"/>
+  <text x="410" y="622" text-anchor="middle" class="rtl head">اردو ادبی روایت</text>
+  <text x="410" y="674" text-anchor="middle" class="rtl body">دکنی · ریختہ · دہلی · لکھنؤ</text>
+  <text x="410" y="715" text-anchor="middle" class="rtl body">غزل · مرثیہ · مثنوی · جدید نظم</text>
+  <text x="410" y="765" text-anchor="middle" class="rtl small">جنوبی ایشیائی زبانوں اور فارسیاتی دنیا کے روابط</text>
+
+  <rect x="865" y="570" width="650" height="245" rx="28" fill="#65528a" class="card" stroke="#493967"/>
+  <text x="1190" y="622" text-anchor="middle" class="rtl head">ترکی ادبی روایتیں</text>
+  <text x="1190" y="674" text-anchor="middle" class="rtl body">عثمانی دیوان · عوامی شاعری · صوفی کلام</text>
+  <text x="1190" y="715" text-anchor="middle" class="rtl body">یونس ایمرے · فوزولی · باقی · ندیم</text>
+  <text x="1190" y="765" text-anchor="middle" class="rtl small">ترکی زبان میں مقامی تخلیق اور فارسی/عربی روابط</text>
+
+  <path d="M735 295 C790 260 810 260 865 295" class="line"/>
+  <path d="M410 425 C410 485 410 510 410 570" class="dash"/>
+  <path d="M1190 425 C1190 485 1190 510 1190 570" class="dash"/>
+  <path d="M735 690 C790 650 810 650 865 690" class="line"/>
+  <path d="M735 390 C820 470 780 535 865 610" class="dash"/>
+  <path d="M735 610 C820 530 780 465 865 390" class="dash"/>
+
+  <rect x="520" y="860" width="560" height="88" rx="18" fill="#fff" stroke="#9fb1bc" stroke-width="2"/>
+  <text x="800" y="897" text-anchor="middle" class="rtl body">روابط کا مطلب یکسانیت نہیں</text>
+  <text x="800" y="928" text-anchor="middle" class="rtl small">ہر روایت کے اپنے خطے، زمانے، اصناف، قارئین اور تخلیقی فیصلے ہیں</text>
+</svg>

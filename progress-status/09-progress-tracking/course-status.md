@@ -1,3 +1,15 @@
+### E04 — Chapter 14 initial Urdu-first working package — 24 December 2026
+
+**Literature, Poetry and Philosophy (ادب، شاعری اور فلسفہ)** now has an initial twenty-file Urdu-first working package committed to `main`: twelve individual lessons in three Parts, expanded reading edition, book plan/TOC, separate instructor guide and answer key, preliminary 36-entry source register, README, pending-work checklist and two original SVG source visuals.
+
+The chapter follows the controlling outline: Arabic and Persian classical canons; Urdu and Ottoman Turkish literary developments; and *adab* as ethical, social and intellectual cultivation. It treats the *Muʿallaqāt* hanging story as a tradition requiring historical caution, does not attribute Urdu to one poet or city, distinguishes Ottoman courtly, popular and Sufi traditions, and separates falsafa, kalām, Sufi poetry and literary allegory. The chapter uses no direct Qur'anic or Hadith quotations. All 36 source leads remain UNVERIFIED; exact editions, translations, historical claims and scholarly interpretations require collation and qualified human review.
+
+Two original non-depictive SVGs are committed and embedded in the expanded reading edition. Browser rendering, Urdu shaping/RTL, mobile, print and assistive/accessibility QA remain pending. Arabic, Persian, Urdu and Turkish literary history, philosophy/kalām, education, editorial, safeguarding and publication gates remain OPEN. No DOCX/PDF generation or LMS/CMS integration is claimed.
+
+**E04 progress after Chapter 14:** 14/18 learner manuscripts, 14/18 instructor guides, 14/18 preliminary source registers and 28 SVG source assets; **0 approved manuscripts**. Volume I: 7/7, Volume II: 5/5, Volume III: 2/6. Chapters 15–18 remain outline-only. D-03 and D-04 remain open. **Next:** Chapter 15 — *Commerce and International Trade*.
+
+---
+
 ### E04 — Chapter 13 initial Urdu-first working package — 24 December 2026
 
 **Calligraphy and Islamic Art (خطاطی اور اسلامی فنون)** now has an initial twenty-file Urdu-first package committed to `main`: twelve lessons in three Parts, expanded reading edition, book plan/TOC, separate instructor guide and answer key, preliminary 32-entry source register, README, pending-work checklist and two original SVGs.
