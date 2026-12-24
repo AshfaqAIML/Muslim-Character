@@ -139,3 +139,13 @@
 - اخلاقی تربیت اور تزکیۂ نفس کی معتبر کلاسیکی کتب؛ کسی مخصوص عبارت یا نسبت کو اصل مطبوعہ ماخذ سے جانچے بغیر نقل نہ کیا جائے۔
 
 **ادارتی نوٹ:** یہ ابتدائی تدریسی مسودہ ہے۔ کوئی غیرمصدقہ حدیث، حدیث نمبر، درجہ، عربی اقتباس یا غیرمتعین مطبوعہ صفحہ بطور قطعی حوالہ شامل نہیں کیا گیا۔ علمی، فقہی، لسانی، تعلیمی اور safeguarding نظرثانی باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Anger Pause Plan](visuals/CHAPTER-09-ANGER-PAUSE-PLAN.svg)
+
+*بصری معاونت: Anger Pause Plan۔*
+
+![Diagram: Forgiveness Reconciliation Trust](visuals/CHAPTER-09-FORGIVENESS-RECONCILIATION-TRUST.svg)
+
+*بصری معاونت: Forgiveness Reconciliation Trust۔*

@@ -144,3 +144,13 @@
 - حدیثی مصادر میں عدل، حقوق، ذمہ داری اور اہل و عیال کے ساتھ منصفانہ برتاؤ سے متعلق ابواب؛ ہر روایت کی الگ تخریج اور مطبوعہ نسخے سے جانچ ضروری ہے۔
 
 **ادارتی نوٹ:** یہ ابتدائی تدریسی مسودہ ہے۔ اس میں کوئی غیرمصدقہ حدیث، حدیث نمبر، درجہ، عربی اقتباس یا غیرمتعین مطبوعہ صفحہ بطور قطعی حوالہ شامل نہیں کیا گیا۔ علمی، فقہی، لسانی، تعلیمی اور حفاظتی نظرثانی باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Fairness Scenarios](visuals/CHAPTER-08-FAIRNESS-SCENARIOS.svg)
+
+*بصری معاونت: Fairness Scenarios۔*
+
+![Diagram: Justice Decision Process](visuals/CHAPTER-08-JUSTICE-DECISION-PROCESS.svg)
+
+*بصری معاونت: Justice Decision Process۔*

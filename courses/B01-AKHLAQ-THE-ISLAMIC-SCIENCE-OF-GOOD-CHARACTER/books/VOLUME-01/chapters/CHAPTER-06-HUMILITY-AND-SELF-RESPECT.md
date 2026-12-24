@@ -150,3 +150,13 @@
 ## اختیاری غور و فکر
 
 کیا آپ کسی ایسے موقع کی مثال دے سکتے ہیں جب آپ نے کسی دوسرے سے سیکھا اور اپنی رائے پر نظرثانی کی؟ اگر ذاتی مثال دینا مناسب نہ ہو تو ایک فرضی صورتِ حال پر غور کریں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Humility Confidence Balance](visuals/CHAPTER-06-HUMILITY-CONFIDENCE-BALANCE.svg)
+
+*بصری معاونت: Humility Confidence Balance۔*
+
+![Diagram: Seven Day Service And Dignity Log](visuals/CHAPTER-06-SEVEN-DAY-SERVICE-AND-DIGNITY-LOG.svg)
+
+*بصری معاونت: Seven Day Service And Dignity Log۔*

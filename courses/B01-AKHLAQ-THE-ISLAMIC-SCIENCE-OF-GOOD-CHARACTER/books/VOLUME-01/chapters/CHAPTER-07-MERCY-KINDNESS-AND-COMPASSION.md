@@ -141,3 +141,13 @@
 ## اختیاری غور و فکر
 
 اپنے ماحول میں ایک ایسی ضرورت کی نشاندہی کریں جسے چھوٹے اور محفوظ عمل سے کم کیا جا سکتا ہو۔ ذاتی واقعہ بیان کرنا ضروری نہیں؛ فرضی مثال بھی لکھی جا سکتی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Acts Of Mercy Tracker](visuals/CHAPTER-07-ACTS-OF-MERCY-TRACKER.svg)
+
+*بصری معاونت: Acts Of Mercy Tracker۔*
+
+![Diagram: Mercy Circles](visuals/CHAPTER-07-MERCY-CIRCLES.svg)
+
+*بصری معاونت: Mercy Circles۔*
