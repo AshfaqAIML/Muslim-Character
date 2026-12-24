@@ -65,7 +65,7 @@ Expanded edition میں دونوں SVGs کو Markdown image کے طور پر emb
 
 - DOCX/PDF generate نہیں ہوئے۔
 - LMS/CMS integration نہیں ہوا۔
-- Browser, print, RTL and screen-reader QA باقی۔
+- دونوں SVGs کو Inkscape میں 1600px چوڑائی پر render کر کے پہلی بصری جانچ کی گئی؛ map contrast اور worksheet RTL anchors درست کر کے دوبارہ render کیے گئے۔ حقیقی browser، responsive/mobile، print، fallback fonts اور screen-reader QA باقی۔
 - E04 کے D-03 (volume allocation) اور D-04 (Parts grouping) curriculum-owner فیصلے باقی۔
 - کوئی scholarly, religious, educational یا publication approval implied نہیں۔
 
