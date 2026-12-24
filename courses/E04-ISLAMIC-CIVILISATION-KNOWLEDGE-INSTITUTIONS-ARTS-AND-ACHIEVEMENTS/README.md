@@ -2,14 +2,14 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E04
 
-This is the E04 course architecture and manuscript workspace. **Chapters 01–17 now have initial Urdu-first working packages**; Chapter 18 remains at outline stage. These are working drafts only: their source registers remain unverified, and no manuscript has been approved for publication.
+This is the E04 course architecture and manuscript workspace. **Chapters 01–18 now have initial Urdu-first working packages**; all 18 chapter folders contain a learner package and instructor resource. These are first drafts, not approved manuscripts. These are working drafts only: their source registers remain unverified, and no manuscript has been approved for publication.
 
 ## Current course-wide production status
 
-- Learner working manuscripts: 16/18.
-- Instructor guides and answer keys: 16/18.
-- Preliminary source registers: 16/18; all entries remain UNVERIFIED pending bibliographic and claim-level checks.
-- Original SVG source assets: 34.
+- Learner working manuscripts: 18/18.
+- Instructor guides and answer keys: 18/18.
+- Preliminary source registers: 18/18; all entries remain UNVERIFIED pending bibliographic and claim-level checks.
+- Original SVG source assets: 36.
 - Approved manuscripts: 0/18.
 - Scholarly, educational, editorial, Urdu/Arabic proofing, SVG rendering/accessibility, DOCX/PDF, LMS/CMS and publication gates remain open.
 

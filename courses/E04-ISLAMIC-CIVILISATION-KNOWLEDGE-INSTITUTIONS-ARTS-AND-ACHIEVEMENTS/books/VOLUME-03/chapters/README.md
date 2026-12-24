@@ -4,7 +4,7 @@
 **Course:** E04 — Islamic Civilisation: Knowledge, Institutions, Arts and Achievements  
 **Volume:** III of III — proposed allocation, decision D-03 pending  
 **Part:** 3 — proposed grouping, decision D-04 pending  
-**Status:** Chapters 13–16 have initial Urdu-first working packages; Chapters 17–18 remain outline-only. No chapter in this volume has scholarly or publication approval.
+**Status:** Chapters 13–18 have initial Urdu-first working packages. No chapter in this volume has scholarly or publication approval.
 
 ## Chapter 13 — Calligraphy and Islamic Art
 **خطاطی اور اسلامی فنون**
@@ -84,15 +84,27 @@
 **Package:** Twelve individual Urdu-first lessons in three Parts, expanded reading edition with both SVGs embedded, separate instructor guide and answer key, preliminary 36-entry source register and pending-work checklist. All source entries remain UNVERIFIED; browser/print/RTL/accessibility QA and all scholarly/publication gates remain open. No DOCX/PDF or LMS/CMS integration is claimed.
 
 ## Chapter 18 — The Legacy of Islamic Civilisation
-[Official outline](../chapter-outlines/CHAPTER-18-OUTLINE.md) · Outline only.
+
+**اسلامی تہذیب کا ورثہ**
+
+- [Standalone chapter package](CHAPTER-18-THE-LEGACY-OF-ISLAMIC-CIVILISATION/README.md)
+- [Expanded Urdu-first reading edition](CHAPTER-18-THE-LEGACY-OF-ISLAMIC-CIVILISATION/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Book plan and detailed contents](CHAPTER-18-THE-LEGACY-OF-ISLAMIC-CIVILISATION/BOOK-PLAN-AND-TOC.md)
+- [Instructor guide and answer key](CHAPTER-18-THE-LEGACY-OF-ISLAMIC-CIVILISATION/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](CHAPTER-18-THE-LEGACY-OF-ISLAMIC-CIVILISATION/SOURCE-REGISTER.md) — 36 entries, all UNVERIFIED
+- [Pending-work checklist](CHAPTER-18-THE-LEGACY-OF-ISLAMIC-CIVILISATION/PENDING-WORK.md)
+- [Living inheritances map SVG](CHAPTER-18-THE-LEGACY-OF-ISLAMIC-CIVILISATION/VISUAL-LIVING-INHERITANCES-MAP.svg)
+- [Renewal pledge framework SVG](CHAPTER-18-THE-LEGACY-OF-ISLAMIC-CIVILISATION/VISUAL-RENEWAL-PLEDGE-FRAMEWORK.svg)
+
+**Package:** Twelve Urdu-first lessons in three Parts, full reading edition with both SVGs embedded, separate instructor guide and answer key, preliminary 36-entry source register and pending-work checklist. All sources remain UNVERIFIED; scholarly, Urdu, educational, rendering/accessibility and publication gates remain open. No DOCX/PDF or LMS/CMS integration is claimed.
 
 ## Volume III status
 
-- Initial packages: 5/6 (Chapters 13–17).
-- Learner manuscripts: 5/6.
-- Instructor guides: 5/6.
-- Preliminary source registers: 5/6; Chapter 13 (32), Chapter 14 (36), Chapter 15 (36), Chapter 16 (36) and Chapter 17 (36) entries all UNVERIFIED.
-- Original SVG source assets: 10.
+- Initial packages: 6/6 (Chapters 13–18).
+- Learner manuscripts: 6/6.
+- Instructor guides: 6/6.
+- Preliminary source registers: 6/6; Chapter 13 (32), Chapter 14 (36), Chapter 15 (36), Chapter 16 (36), Chapter 17 (36) and Chapter 18 (36) entries all UNVERIFIED.
+- Original SVG source assets: 12.
 - Approved manuscripts: 0/6.
 - D-03 volume allocation and D-04 Parts grouping remain proposals pending curriculum-owner decisions.
 - Specialist scholarly review, Urdu/Arabic, educational, editorial, safeguarding, SVG browser/print/accessibility, DOCX/PDF, LMS/CMS and publication gates remain OPEN.

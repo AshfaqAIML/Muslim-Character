@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13–25
 - **Prerequisites:** D02 and E01
 - **Primary discipline:** History of Islamic civilisation
-- **Course status:** Chapters 01–17 initial Urdu-first working packages committed; Chapter 18 remains at outline stage; 0 approved manuscripts
+- **Course status:** Chapters 01–18 initial Urdu-first working packages committed; all 18 learner packages and instructor resources are present; 0 approved manuscripts
 
 ## Course Description
 

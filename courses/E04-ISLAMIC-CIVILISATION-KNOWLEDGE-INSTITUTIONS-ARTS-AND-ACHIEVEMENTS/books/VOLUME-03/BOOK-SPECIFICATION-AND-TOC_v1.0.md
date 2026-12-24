@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Five initial Urdu-first working packages (Chapters 13–17) committed; Chapter 18 remains at outline stage.** No chapter in this volume has been reviewed or approved by qualified scholars. Chapters 13–17 have preliminary source registers (32, 36, 36, 36 and 36 entries respectively); all entries remain UNVERIFIED. Review and publication gates remain open. The proposed volume allocation is still subject to decision D-03.
+**Status: Six initial Urdu-first working packages (Chapters 13–18) committed.** No chapter in this volume has been reviewed or approved by qualified scholars. Chapters 13–18 have preliminary source registers (32, 36, 36, 36, 36 and 36 entries respectively); all entries remain UNVERIFIED. Review and publication gates remain open. The proposed volume allocation is still subject to decision D-03.
 
 ## Book Identity
 
@@ -34,7 +34,7 @@ Identify significant Muslim intellectual contributions; explain major institutio
 
 ## Volume III Chapter Index
 
-See the [Volume III chapter index](chapters/README.md) for package links and the live chapter-by-chapter draft status. Chapters 13–15 have initial working packages; Chapters 16–18 remain outline-only.
+See the [Volume III chapter index](chapters/README.md) for package links and the live chapter-by-chapter draft status. Chapters 13–18 have initial Urdu-first working packages; all remain unreviewed first drafts.
 
 ## Proposed Table of Contents
 
