@@ -17,10 +17,10 @@
 | School | School E — Islamic Civilisation, Leadership and the Future |
 | Planned core textbook | *Islam in South Asia: Intellectual Heritage, Society and Historical Transformation* (2 planned volumes) |
 | Document name | `chapters_outline.md` (consolidated chapters outline) |
-| Document version | 1.0 |
-| Preparation date | 19 December 2026 |
+| Document version | 1.1 |
+| Preparation date | 24 December 2026 |
 | Document status | Consolidated planning document. It is not a manuscript, not scholarly approval, and not a publication release. |
-| Repository branch / source state | `main` — updated after Chapter 12 working package commit; see GitHub commit history for current HEAD |
+| Repository branch / source state | `main` — working package and status reconciliation updated 24 December 2026 |
 
 **Exact source documents consulted for this consolidation**
 
@@ -154,7 +154,7 @@ This section consolidates all 14 planned chapters in their official order. Chapt
 - Volume assignment: Volume I — Early Muslim History and the Sultanate/Mughal Periods (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Early Muslim History and the Sultanate/Mughal Periods (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 14–25.
-- Current chapter status: Expanded Urdu-first working book package committed — review pending.
+- Current chapter status: Planned — Outline Only.
 
 **Educational purpose**
 
@@ -987,7 +987,7 @@ Why it belongs here: the chapter carries its part's purpose — institutions, su
 - Volume assignment: Volume II — Scholarship, Colonial Transformation and Modern South Asia (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Scholarship, Colonial Transformation and Modern South Asia (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Expanded Urdu-first working book package committed — review pending.
 
 **Educational purpose**
 
@@ -1055,7 +1055,7 @@ Why it belongs here: the chapter carries its part's purpose — institutions, su
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original SVG source files are committed; XML validation and browser/print visual inspection remain pending.
 - Cross-references to preserve: E05 (South Asian scholarship).
 - Current production state: expanded five-part, twelve-lesson Urdu-first reading edition and individual lessons committed; source entries UNVERIFIED; scholarly, educational, Urdu, accessibility and publication review pending.
 
@@ -1070,7 +1070,7 @@ Why it belongs here: the chapter carries its part's purpose — institutions, su
 - Volume assignment: Volume II — Scholarship, Colonial Transformation and Modern South Asia (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Scholarship, Colonial Transformation and Modern South Asia (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Expanded Urdu-first working book package committed — review pending.
 
 **Educational purpose**
 
@@ -1138,7 +1138,7 @@ Why it belongs here: the chapter carries its part's purpose — institutions, su
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original SVG source files are committed; XML validation and browser/print visual inspection remain pending.
 - Cross-references to preserve: E05 (South Asian scholarship).
 - Current production state: expanded three-part, twelve-lesson Urdu-first reading edition and individual lessons committed; source entries UNVERIFIED; specialist history-of-education, print and gender-history, educational, Urdu, accessibility and publication review pending.
 
@@ -1490,4 +1490,4 @@ Current production state of this course: initial working manuscript packages exi
 
 ---
 
-**End of E03 Consolidated Chapters Outline — Version 1.0 (19 December 2026).**
+**End of E03 Consolidated Chapters Outline — Version 1.1 (24 December 2026).**
