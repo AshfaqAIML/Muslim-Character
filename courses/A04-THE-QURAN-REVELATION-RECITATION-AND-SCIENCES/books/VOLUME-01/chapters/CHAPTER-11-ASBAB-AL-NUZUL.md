@@ -469,7 +469,7 @@
 
 ![اسباب النزول کی روایت، سند، آیت کے سیاق اور روایت کی صحت جانچنے کا طریقہ](../chapter-outlines/visuals/CHAPTER-11-ASBAB-AL-NUZUL-METHOD.svg)
 
-*یہ منصوبہ جاتی SVG باب میں تدریسی رہنمائی کے طور پر شامل ہے۔ اس کی rendering، اردو RTL، فونٹ، متن کے overflow، پرنٹ اور accessibility کی QA الگ سے باقی ہے؛ اسے حتمی طور پر منظور شدہ بصری اثاثہ نہ سمجھا جائے۔*
+*یہ SVG باب میں تدریسی رہنمائی کے طور پر شامل ہے۔ اسے Inkscape میں 1600px پر render کرکے بصری طور پر inspect کیا گیا؛ اس ابتدائی pass میں اردو متن اپنے کارڈز کے اندر رہا اور واضح overlap یا clipping نظر نہیں آئی۔ Browser/font fallback، print اور accessibility QA باقی ہیں؛ اسے حتمی طور پر approved visual نہ سمجھا جائے۔*
 
 ## جائزہ سوالات
 
