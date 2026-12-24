@@ -39,13 +39,20 @@
 - [Source register](books/VOLUME-01/reviews/CHAPTER-02-SOURCE-REGISTER_v1.0.md)
 - [Planning-stage visual](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-02-FIRST-REVELATION-TIMELINE.svg)
 
+### باب 03 — رسول اللہ ﷺ اور نزولِ وحی: ابلاغ، تعلیم اور عملی نمونہ
+
+- [Learner manuscript](books/VOLUME-01/chapters/CHAPTER-03-PROPHET-MUHAMMAD-AND-THE-REVELATION.md)
+- [Separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Source register](books/VOLUME-01/reviews/CHAPTER-03-SOURCE-REGISTER_v1.0.md)
+- [Planning-stage visual](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-03-REVELATION-AND-TEACHING-FLOW.svg)
+
 ## اگلا باب
 
-**باب 03 — Prophet Muhammad ﷺ and the Revelation / رسول اللہ ﷺ اور نزولِ وحی**
+**باب 04 — Makki and Madani Revelation / مکی اور مدنی وحی**
 
-مقررہ outline: [CHAPTER-03-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-03-OUTLINE.md)
+مقررہ outline: [CHAPTER-04-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-04-OUTLINE.md)
 
-باب 03 میں باب 02 کے غارِ حرا کے واقعے کو دوبارہ تفصیل سے بیان نہ کیا جائے؛ صرف مختصر یاد دہانی دے کر توجہ رسول اللہ ﷺ کی تعلیم، وحی کے ابلاغ، قرآن کی تدریجی تعلیم اور نبوی ذمہ داریوں پر رکھی جائے۔
+باب 04 میں وحی کے وصول اور سنت کی وضاحت کے مباحث دوبارہ نہ دہرائے جائیں؛ توجہ مکی و مدنی کی اصطلاح، معیار، اہم خصوصیات، مثالوں اور علوم القرآن میں اس تقسیم کے فائدے پر رکھی جائے۔
 
 ## کھلے کام
 
@@ -67,4 +74,4 @@
 - **EDUCATIONAL REVIEW:** عمر، فہم، سرگرمیوں اور تدریسی نتائج کی جانچ مکمل ہوئی ہے۔
 - **APPROVED FOR PUBLICATION:** تمام مقررہ اشاعتی gates مکمل اور منظوری ریکارڈ کی گئی ہے۔
 
-ابھی باب 01 صرف **FIRST DRAFT** ہے؛ باقی تمام gates کھلے ہیں۔
+ابھی ابواب 01–03 صرف **FIRST DRAFT** ہیں؛ باقی تمام gates کھلے ہیں۔
