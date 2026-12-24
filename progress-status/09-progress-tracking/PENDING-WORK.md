@@ -1,3 +1,15 @@
+# E04 — Chapter 01 initial working book package — 24 December 2026
+
+**Understanding Civilisation (تہذیب کو سمجھنا)** now has an initial three-part, twelve-lesson Urdu-first working package committed on `main`: continuous reading edition, twelve individual lesson readings, detailed book plan, instructor guide and answer key, preliminary source register, chapter README, pending-work checklist and two original SVG source visuals.
+
+The package establishes a whole-civilisation lens across material, intellectual, spiritual, social, institutional, artistic and network dimensions. It distinguishes Islamic, Muslim and Islamicate; treats Arabic, Persian and regional languages without reducing Muslim societies to two languages; and presents Hajj, law and adab as integrating frameworks without erasing social or legal plurality. It keeps Chapter 02 (foundations), Chapter 03 (translation movement) and Chapter 04 (libraries and centres of learning) within their own detailed boundaries.
+
+The preliminary source register contains 16 research leads. **All entries remain UNVERIFIED.** Historical, Islamic-studies, educational, Urdu, editorial and safeguarding review remain OPEN. Both SVGs are source files only; XML/render/accessibility inspection is pending. No DOCX/PDF production, LMS integration, scholarly approval or publication clearance is claimed.
+
+**E04 progress after Chapter 01:** 1/18 learner working manuscripts; 1/18 instructor guides/answer keys; 1/18 preliminary source registers; 2 SVG working assets; **0 approved manuscripts**. Chapters 02–18 remain outline-only. All verification and publication gates remain open.
+
+---
+
 # E03 — Chapter 14 initial working book package — 24 December 2026
 
 **Historical Memory, Identity and Contemporary Debates (تاریخی حافظہ، شناخت اور معاصر مباحث)** now has an initial three-part, twelve-lesson Urdu-first working package committed on `main`: continuous reading edition, twelve individual lesson readings, book plan, instructor guide and answer key, preliminary source register, chapter README, pending-work checklist and two original SVG source visuals.
