@@ -22,7 +22,7 @@ This is the E04 course architecture and manuscript workspace. **Chapters 01–02
 - [Pending-work checklist](books/VOLUME-01/chapters/CHAPTER-01-UNDERSTANDING-CIVILISATION/PENDING-WORK.md)
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 
-**Progress:** 4/18 learner working manuscripts, 4/18 instructor answer keys, 4/18 preliminary source registers, 8 SVG source assets; 0 approved manuscripts. Source collation, specialist and educational review, Urdu proofing, SVG inspection, DOCX/PDF, LMS and publication gates remain open.
+**Progress:** 5/18 learner working manuscripts, 5/18 instructor answer keys, 5/18 preliminary source registers, 10 SVG source assets; 0 approved manuscripts. Source collation, specialist and educational review, Urdu proofing, SVG inspection, DOCX/PDF, LMS and publication gates remain open.
 
 ## Chapter 02 — The Foundations of Islamic Civilisation
 
@@ -33,7 +33,7 @@ This is the E04 course architecture and manuscript workspace. **Chapters 01–02
 - [Pending-work checklist](books/VOLUME-01/chapters/CHAPTER-02-THE-FOUNDATIONS-OF-ISLAMIC-CIVILISATION/PENDING-WORK.md)
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 
-**Progress:** 4/18 learner working manuscripts, 4/18 instructor answer keys, 4/18 preliminary source registers, 8 SVG source assets; 0 approved manuscripts. All verification, review and publication gates remain open.
+**Progress:** 5/18 learner working manuscripts, 5/18 instructor answer keys, 5/18 preliminary source registers, 10 SVG source assets; 0 approved manuscripts. All verification, review and publication gates remain open.
 
 
 ## Chapter 03 — The Translation Movement
@@ -96,6 +96,37 @@ This chapter examines historical Muslim libraries, endowed and private collectio
 12. [Ijazah, Degrees and Later Contact](CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/LESSON-12-IJAZAH-DEGREES-INDEPENDENT-ORIGINS-AND-LATER-CONTACT.md)
 
 **Status:** Twelve lesson readings, continuous Urdu-first edition, instructor guide, 24-entry preliminary source register, pending checklist and two SVG source files committed. All source entries remain UNVERIFIED; specialist historical/legal, educational, Urdu, accessibility and publication gates remain open. No DOCX/PDF or LMS integration is claimed.
+
+
+## Chapter 05 — Mathematics and Algebra
+
+This chapter covers the historical development of mathematics and algebra, al-Khwarizmi's systematic algebraic work, rhetorical algebra, quadratic methods, Hindu-Arabic numerals and zero, algorithms, decimal fractions, trigonometry, mathematical applications in worship-related calculation, and faraid arithmetic.
+
+- [Standalone chapter README](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/README.md)
+- [Book plan and detailed contents](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition — three Parts, twelve lessons](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Preliminary source and verification register](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/SOURCE-REGISTER.md) — all 26 entries UNVERIFIED
+- [Instructor guide and answer key](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Pending-work checklist](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/PENDING-WORK.md)
+- [Mathematics timeline visual](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/VISUAL-MATHEMATICS-TIMELINE.svg)
+- [Inheritance problem worksheet](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/VISUAL-INHERITANCE-PROBLEM-WORKSHEET.svg)
+
+### Individual lessons
+
+1. [Mathematics Across Societies](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/LESSON-01-MATHEMATICS-ACROSS-SOCIETIES-AND-NEEDS.md)
+2. [Al-Khwarizmi and the Algebra Book](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/LESSON-02-AL-KHWARIZMI-LIFE-WORK-AND-ALGEBRA-BOOK.md)
+3. [Al-Jabr, al-Muqabala and Rhetorical Algebra](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/LESSON-03-AL-JABR-AL-MUQABALA-AND-RHETORICAL-ALGEBRA.md)
+4. [Completing the Square](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/LESSON-04-COMPLETING-THE-SQUARE-AND-QUADRATIC-METHOD.md)
+5. [Algebra in Inheritance, Commerce and Surveying](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/LESSON-05-ALGEBRA-IN-INHERITANCE-COMMERCE-AND-SURVEYING.md)
+6. [Hindu-Arabic Numerals, Place Value and Zero](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/LESSON-06-HINDU-ARABIC-NUMERALS-PLACE-VALUE-AND-ZERO.md)
+7. [Algorithms and Latin Transmission](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/LESSON-07-ALGORITHMS-CALCULATION-AND-LATIN-TRANSMISSION.md)
+8. [Al-Kashi and Decimal Fractions](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/LESSON-08-AL-KASHI-DECIMAL-FRACTIONS-AND-PRECISION.md)
+9. [Trigonometry and Mathematical Tables](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/LESSON-09-TRIGONOMETRY-TABLES-AND-MATHEMATICAL-TOOLS.md)
+10. [Mathematics for Prayer Times, Qibla and Calendars](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/LESSON-10-MATHEMATICS-PRAYER-TIMES-QIBLA-AND-CALENDAR.md)
+11. [Faraid and Inheritance Mathematics](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/LESSON-11-FARAID-INHERITANCE-MATHEMATICS-WORKED-EXAMPLE.md)
+12. [Mathematics, Faith and Intellectual Humility](CHAPTER-05-MATHEMATICS-AND-ALGEBRA/LESSON-12-MATHEMATICS-FAITH-ETHICS-AND-INTELLECTUAL-HUMILITY.md)
+
+**Status:** Twelve lesson readings, continuous Urdu-first edition, instructor guide, 26-entry preliminary source register, pending checklist and two SVG source files committed. All source entries remain UNVERIFIED; mathematics, history-of-science, Hanafi faraid, educational, Urdu, accessibility and publication reviews remain open. No DOCX/PDF or LMS integration is claimed.
 
 ## Quick facts
 
