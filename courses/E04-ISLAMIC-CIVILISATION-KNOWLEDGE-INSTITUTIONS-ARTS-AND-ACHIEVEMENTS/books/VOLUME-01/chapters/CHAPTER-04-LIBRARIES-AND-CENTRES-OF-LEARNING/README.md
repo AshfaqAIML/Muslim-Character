@@ -11,8 +11,8 @@
 - [اساتذہ کی رہنمائی اور جوابی کلید](INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
 - [ابتدائی ماخذ و تصدیق رجسٹر](SOURCE-REGISTER.md) — تمام اندراجات UNVERIFIED
 - [زیرِ تکمیل کام](PENDING-WORK.md)
-- [کتب خانے کا نمونہ کیٹلاگ](VISUAL-LIBRARIES-CATALOGUE.svg)
-- [علمی شہر کا ادارہ جاتی خاکہ](VISUAL-LEARNING-CITY-CLUSTER.svg)
+- [کتب خانے کا نمونہ کیٹلاگ](assets/VISUAL-LIBRARIES-CATALOGUE.svg)
+- [علمی شہر کا ادارہ جاتی خاکہ](assets/VISUAL-LEARNING-CITY-CLUSTER.svg)
 
 ## بارہ اسباق
 
