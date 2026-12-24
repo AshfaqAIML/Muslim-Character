@@ -150,6 +150,45 @@ The per-file source fixes are committed individually to main. Relevant represent
 
 **Review boundary:** Contact-sheet review is not a full-size expert inspection of every SVG. Browser rendering, mobile/responsive sizes, print legibility, contrast testing with dedicated accessibility tools, screen-reader output, fallback-font behaviour and factual/source accuracy remain separate pending gates.
 
+
+## Batch 003 — B01–B06 first render, contact-sheet review and corrections — 24 December 2026
+
+**Scope:** 154 SVG assets across B01 (28), B02 (26), B03 (28), B04 (24), B05 (24) and B06 (24).
+
+### First-pass technical result
+
+- Inkscape rendered **153 of 154** files at 1200-pixel width.
+- One file failed XML parsing: B02 Volume I Chapter 05, `CHAPTER-05-TEACHER-INTERVIEW-SHEET.svg`. The report identified a mismatched closing tag at line 22.
+- The first-pass manifest recorded 1 invalid XML file, 1 missing viewBox, 1 missing title and 1 missing description; these all refer to that single malformed source.
+- **39 contact sheets** were produced and visually reviewed.
+
+### Confirmed source defects and corrections
+
+- **B02 Chapter 05 — Teacher Interview Sheet:** added the missing closing tag for its nested SVG group.
+- **B04 Chapter 01 — Practice Audit Sheet:** corrected RTL anchoring and removed the drop-shadow filters that caused the dark table header to disappear in Inkscape.
+- **B04 Chapter 01 — Worship Tree Diagram:** removed group and object drop-shadow filters that caused the label panels to disappear.
+- **B04 Chapter 03 — Khushu Training Ladder:** separated the sixth step from the page heading by extending the canvas and repositioning the ladder and footer.
+- **B04:** corrected right-edge RTL anchors in Chapter 06 Station Wordings Card; Chapter 07 Quran Devotion Planner and Reflective Recitation Guide; Chapter 08 Night Prayer Guide and Sleep Worship Schedule; Chapter 09 Gratitude Increase Journal; Chapter 10 Distress Prayers Card and Trial Journal Template; and Chapter 11 Weekly Schedule Template.
+- **B05 Chapter 12 — Covenant Template and Readiness Rubric:** corrected right-edge Urdu text anchoring so long labels remain inside their panels.
+- **B06:** corrected right-edge Urdu anchoring in Chapter 01 Body Signals Map and Emotion Triangle Diagram; Chapter 02 Heart–Mind–Body Diagram and Pause Practice Card; and Chapter 06 Boundary Ladder Diagram and Boundary Scripts Card.
+
+These are corrections to source SVGs, not screenshot annotations. Representative commits:
+- [B02 Teacher Interview Sheet XML repair](https://github.com/AshfaqAIML/Muslim-Character/commit/50ea5b13b46555cf80a89a8fc948112383a5be3b)
+- [B04 Practice Audit Sheet](https://github.com/AshfaqAIML/Muslim-Character/commit/6c40ca0c609db742be3d32edc082bcd929233b2c)
+- [B04 Worship Tree Diagram](https://github.com/AshfaqAIML/Muslim-Character/commit/f021626df38785b375194c38d07cded97fc01512)
+- [B04 Khushu Training Ladder](https://github.com/AshfaqAIML/Muslim-Character/commit/ac84dee94c484f09c373b22912605e5736059206)
+- [B04 Quran Devotion Planner](https://github.com/AshfaqAIML/Muslim-Character/commit/6dbcc65b15fc81dba582f7ce48f977052475dbeb)
+- [B05 Covenant Template](https://github.com/AshfaqAIML/Muslim-Character/commit/8f768a078d732db195969409b6dca21a78563ebf)
+- [B05 Readiness Rubric](https://github.com/AshfaqAIML/Muslim-Character/commit/ddfe766759a3cec8ea175c701fdd0245e69a34ac)
+- [B06 Body Signals Map](https://github.com/AshfaqAIML/Muslim-Character/commit/317528918bac4e1295ec754f92b651ce5083e2e5)
+- [B06 Emotion Triangle Diagram](https://github.com/AshfaqAIML/Muslim-Character/commit/95d1b16d69fa9a59ef18fe3a863276910ae7d9a4)
+- [B06 Pause Practice Card](https://github.com/AshfaqAIML/Muslim-Character/commit/0346c52b98195ba32e3118d29ad27c1d5b6f26f8)
+- [B06 Boundary Ladder Diagram](https://github.com/AshfaqAIML/Muslim-Character/commit/116c694e18da77bc73e2db8d6a11a4db1c08c248)
+
+**Retest status:** The corrected sources have been committed. The final 154-file post-fix run is now running as [GitHub Actions run 51620294874](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51620294874). Do not mark Batch 003 rendering complete until its final manifest, all contact sheets and full-size targeted renders have been checked.
+
+**Review boundary:** Contact-sheet review and Inkscape rendering do not constitute full-size expert inspection of every SVG, browser or responsive/mobile validation, print testing, dedicated contrast-tool or screen-reader testing, fallback-font validation, or factual, scholarly and pedagogical approval. Those remain separate quality gates.
+
 ## Technical and editorial status
 
 - New Markdown links use relative paths to the existing SVG files.
