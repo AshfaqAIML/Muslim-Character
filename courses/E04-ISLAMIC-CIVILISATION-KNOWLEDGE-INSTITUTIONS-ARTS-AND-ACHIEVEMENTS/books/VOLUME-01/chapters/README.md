@@ -3,7 +3,7 @@
 
 **Course:** E04 — Islamic Civilisation: Knowledge, Institutions, Arts and Achievements  
 **Volume:** I of 3 — proposed allocation (D-03 remains open)  
-**Status:** Chapters 01–03 have initial Urdu-first working packages; Chapters 04–07 remain at outline stage; 0 approved manuscripts.
+**Status:** Chapters 01–04 have initial Urdu-first working packages; Chapters 05–07 remain at outline stage; 0 approved manuscripts.
 
 ## Chapter 01 — Understanding Civilisation
 
@@ -96,9 +96,39 @@ This chapter studies the Abbasid-era translation movement as a multilingual know
 
 **Status:** Twelve lesson readings, continuous edition, instructor guide, preliminary source register, pending checklist and two SVG source assets committed. Source entries remain UNVERIFIED; historical, linguistic, educational, Urdu, accessibility and publication gates remain open. No DOCX/PDF or LMS integration is claimed.
 
+
+## Chapter 04 — Libraries and Centres of Learning
+
+This chapter examines historical Muslim libraries, endowed and private collections, mosques, madrasas, hospitals, observatories, paper production and the urban networks that supported learning. Its institutional comparisons distinguish madrasa, ijazah and European university structures without assuming direct equivalence.
+
+- [Standalone chapter README](CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/README.md)
+- [Book plan and detailed table of contents](CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition — three Parts, twelve lessons](CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Preliminary source and verification register](CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/SOURCE-REGISTER.md) — all 24 entries UNVERIFIED
+- [Instructor guide and answer key](CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Pending-work checklist](CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/PENDING-WORK.md)
+- [Libraries catalogue visual]( CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/VISUAL-LIBRARIES-CATALOGUE.svg)
+- [Learning-city cluster diagram](CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/VISUAL-LEARNING-CITY-CLUSTER.svg)
+
+### Individual lessons
+
+1. [What Makes a Library?]( CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/LESSON-01-WHAT-MAKES-A-LIBRARY.md)
+2. [Bayt al-Hikma: The Historical Record]( CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/LESSON-02-BAYT-AL-HIKMA-RECORD-ASSESSED.md)
+3. [Córdoba and the Library of al-Hakam II]( CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/LESSON-03-CORDOBA-LIBRARY-AND-AL-HAKAM-II.md)
+4. [Cairo’s Fatimid Libraries and Dar al-Ilm]( CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/LESSON-04-CAIRO-FATIMID-LIBRARIES-AND-DAR-AL-ILM.md)
+5. [Waqf and Private Libraries]( CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/LESSON-05-WAQF-PRIVATE-LIBRARIES-AND-BOOK-COLLECTIONS.md)
+6. [Mosque Libraries, Madrasas and Learning Circles]( CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/LESSON-06-MOSQUE-MADRASA-LIBRARIES-AND-LEARNING-CIRCLES.md)
+7. [Hospitals and Urban Institutions]( CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/LESSON-07-HOSPITALS-CARE-TEACHING-AND-URBAN-INSTITUTIONS.md)
+8. [Observatories and Instrument Workshops]( CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/LESSON-08-OBSERVATORIES-INSTRUMENT-WORKSHOPS-AND-INSTITUTIONAL-SCIENCE.md)
+9. [Paper Production and Book Infrastructure]( CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/LESSON-09-PAPER-PRODUCTION-AND-BOOK-INFRASTRUCTURE.md)
+10. [The Learning City and Urban Cluster]( CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/LESSON-10-THE-LEARNING-CITY-URBAN-CLUSTER-CASE.md)
+11. [Madrasa and European University Comparison]( CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/LESSON-11-MADRASA-AND-EUROPEAN-UNIVERSITY-COMPARISON.md)
+12. [Ijazah, Degrees and Later Contact]( CHAPTER-04-LIBRARIES-AND-CENTRES-OF-LEARNING/LESSON-12-IJAZAH-DEGREES-INDEPENDENT-ORIGINS-AND-LATER-CONTACT.md)
+
+**Status:** Twelve lesson readings, continuous Urdu-first edition, instructor guide, 24-entry preliminary source register, pending checklist and two SVG source files committed. All source entries remain UNVERIFIED; specialist historical/legal, educational, Urdu, accessibility and publication gates remain open. No DOCX/PDF or LMS integration is claimed.
+
 ## Remaining Chapter Outlines
 
-- [Chapter 04 — Libraries and Centres of Learning](../chapter-outlines/CHAPTER-04-OUTLINE.md) — outline only
 - [Chapter 05 — Mathematics and Algebra](../chapter-outlines/CHAPTER-05-OUTLINE.md) — outline only
 - [Chapter 06 — Astronomy and Observatories](../chapter-outlines/CHAPTER-06-OUTLINE.md) — outline only
 - [Chapter 07 — Medicine and Hospitals](../chapter-outlines/CHAPTER-07-OUTLINE.md) — outline only
