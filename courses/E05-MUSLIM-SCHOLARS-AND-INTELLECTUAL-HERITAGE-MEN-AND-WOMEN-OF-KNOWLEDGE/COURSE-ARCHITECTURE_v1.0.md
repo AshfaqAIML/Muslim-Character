@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13–25
 - **Prerequisites:** A06, E01 and E02
 - **Primary discipline:** Islamic intellectual history and biographies
-- **Course status:** Planned — no manuscript
+- **Course status:** First working manuscript package generated for Chapter 01; scholarly, educational, language and publication reviews remain pending
 
 ## Course Description
 
@@ -81,6 +81,12 @@ None documented.
 | E03 | E05 | South Asian scholarship | E03 narrates the history; E05 profiles the scholars | E05 vol. III owns the biographies; E03 owns the social history; mutual links |
 
 Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md](../../progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md)
+
+## Manuscript production status
+
+- Chapter 01 — The Concept of Islamic Scholarship: first working package generated (12 lessons, expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
+- Chapters 02–19: planning outlines only; not generated.
+- No chapter is approved or publication-ready. See [PROGRESS-AND-MANUSCRIPT-STATUS.md](PROGRESS-AND-MANUSCRIPT-STATUS.md).
 
 ## Review Requirements Before Any Manuscript
 

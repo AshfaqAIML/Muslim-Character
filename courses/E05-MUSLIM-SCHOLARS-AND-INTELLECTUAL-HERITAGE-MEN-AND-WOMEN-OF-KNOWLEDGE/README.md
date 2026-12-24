@@ -2,12 +2,11 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E05
 
-This is the E05 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the E05 course workspace. A first working manuscript package exists for Chapter 01; the remaining 18 chapters remain at the outline stage. No chapter has been approved or published as final teaching material.
 
 ## Documents
+
+- [Manuscript production progress](PROGRESS-AND-MANUSCRIPT-STATUS.md)
 
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
 - Volume specifications and chapter outlines:
@@ -21,7 +20,11 @@ teaching material.
 - Core textbook: *The Builders of Muslim Knowledge: Scholars, Educators, Thinkers and Spiritual Authorities*
 - Planned volumes: 3 · Planned chapters: 19
 - Target age: 13–25 · Prerequisites: A06, E01 and E02
-- Status: **Planned — architecture and outlines only**
+- Status: **Initial manuscript package generated — Chapter 01 of 19; review gates open**
+
+## First generated chapter
+
+- [Chapter 01 — The Concept of Islamic Scholarship](books/VOLUME-01/chapters/CHAPTER-01-THE-CONCEPT-OF-ISLAMIC-SCHOLARSHIP/README.md) — 12 Urdu-first lessons and a complete working package; review and publication gates remain open.
 
 ## How to write a chapter here
 
