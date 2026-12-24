@@ -52,6 +52,7 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 - Chapter 11: expanded Urdu-first standalone book, twelve lessons, source review pending.
 - Chapter 12: expanded Urdu-first standalone book, twelve lessons, source review pending.
 - Chapter 13: expanded Urdu-first standalone book, twelve lessons, source review pending.
+- Chapter 14: three-part expanded Urdu-first standalone book, twelve lessons, preliminary source register and instructor key committed; all source and review gates pending.
 - Other chapter package status is recorded in the [Volume II chapter index](chapters/README.md).
 - The proposed volume boundary remains subject to curriculum-owner decision D-03.
 
