@@ -8,35 +8,35 @@
 </defs>
 <rect width="1200" height="1700" rx="40" fill="url(#bg)"/>
 <rect x="36" y="36" width="1128" height="190" rx="30" fill="url(#hd)"/>
-<text x="1090" y="108" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="46" font-weight="700" fill="#FFFFFF" text-anchor="end" direction="rtl" unicode-bidi="plaintext">بالغ زندگی کی مہارتیں</text>
-<text x="1090" y="164" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="27" fill="#E2EFE4" text-anchor="end" direction="rtl" unicode-bidi="plaintext">اپنی ضرورت اور اگلے سیکھنے کے قدم کے مطابق ذاتی چیک لسٹ</text>
-<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" filter="url(#sh)">
+<text x="1090" y="108" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="46" font-weight="700" fill="#FFFFFF" text-anchor="start" direction="rtl" unicode-bidi="plaintext">بالغ زندگی کی مہارتیں</text>
+<text x="1090" y="164" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="27" fill="#E2EFE4" text-anchor="start" direction="rtl" unicode-bidi="plaintext">اپنی ضرورت اور اگلے سیکھنے کے قدم کے مطابق ذاتی چیک لسٹ</text>
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
  <rect x="65" y="270" width="1070" height="190" rx="22" fill="#FFFFFF"/>
- <text x="1065" y="314" font-size="30" font-weight="700" fill="#264B3D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مالی نظم</text>
+ <text x="1065" y="314" font-size="30" font-weight="700" fill="#264B3D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">مالی نظم</text>
  <g fill="none" stroke="#658274" stroke-width="3"><rect x="1025" y="338" width="24" height="24" rx="4"/><rect x="1025" y="379" width="24" height="24" rx="4"/><rect x="1025" y="420" width="24" height="24" rx="4"/></g>
- <g fill="#465B50" font-size="22" text-anchor="end" direction="rtl" unicode-bidi="plaintext"><text x="990" y="359">بجٹ اور اخراجات کا ریکارڈ</text><text x="990" y="400">بچت، ادھار اور بل کی سمجھ</text><text x="990" y="441">محفوظ بینکنگ اور OTP/PIN کی حفاظت</text></g>
+ <g fill="#465B50" font-size="22" text-anchor="start" direction="rtl" unicode-bidi="plaintext"><text x="990" y="359">بجٹ اور اخراجات کا ریکارڈ</text><text x="990" y="400">بچت، ادھار اور بل کی سمجھ</text><text x="990" y="441">محفوظ بینکنگ اور OTP/PIN کی حفاظت</text></g>
  <rect x="65" y="480" width="1070" height="190" rx="22" fill="#FFFFFF"/>
- <text x="1065" y="524" font-size="30" font-weight="700" fill="#264B3D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">گھر اور خوراک</text>
+ <text x="1065" y="524" font-size="30" font-weight="700" fill="#264B3D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">گھر اور خوراک</text>
  <g fill="none" stroke="#658274" stroke-width="3"><rect x="1025" y="548" width="24" height="24" rx="4"/><rect x="1025" y="589" width="24" height="24" rx="4"/><rect x="1025" y="630" width="24" height="24" rx="4"/></g>
- <g fill="#465B50" font-size="22" text-anchor="end" direction="rtl" unicode-bidi="plaintext"><text x="990" y="569">چند بنیادی کھانے بنانا</text><text x="990" y="610">باورچی خانے کی صفائی اور خوراک کی حفاظت</text><text x="990" y="651">کپڑے دھونا اور ذاتی سامان سنبھالنا</text></g>
+ <g fill="#465B50" font-size="22" text-anchor="start" direction="rtl" unicode-bidi="plaintext"><text x="990" y="569">چند بنیادی کھانے بنانا</text><text x="990" y="610">باورچی خانے کی صفائی اور خوراک کی حفاظت</text><text x="990" y="651">کپڑے دھونا اور ذاتی سامان سنبھالنا</text></g>
  <rect x="65" y="690" width="1070" height="190" rx="22" fill="#FFFFFF"/>
- <text x="1065" y="734" font-size="30" font-weight="700" fill="#264B3D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">انتظامی امور</text>
+ <text x="1065" y="734" font-size="30" font-weight="700" fill="#264B3D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">انتظامی امور</text>
  <g fill="none" stroke="#658274" stroke-width="3"><rect x="1025" y="758" width="24" height="24" rx="4"/><rect x="1025" y="799" width="24" height="24" rx="4"/><rect x="1025" y="840" width="24" height="24" rx="4"/></g>
- <g fill="#465B50" font-size="22" text-anchor="end" direction="rtl" unicode-bidi="plaintext"><text x="990" y="779">دستاویزات کی فہرست اور حفاظت</text><text x="990" y="820">فارم، تاریخیں اور تقرریاں</text><text x="990" y="861">رسیدیں اور سرکاری رابطے</text></g>
+ <g fill="#465B50" font-size="22" text-anchor="start" direction="rtl" unicode-bidi="plaintext"><text x="990" y="779">دستاویزات کی فہرست اور حفاظت</text><text x="990" y="820">فارم، تاریخیں اور تقرریاں</text><text x="990" y="861">رسیدیں اور سرکاری رابطے</text></g>
  <rect x="65" y="900" width="1070" height="190" rx="22" fill="#FFFFFF"/>
- <text x="1065" y="944" font-size="30" font-weight="700" fill="#264B3D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">صحت اور حفاظت</text>
+ <text x="1065" y="944" font-size="30" font-weight="700" fill="#264B3D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">صحت اور حفاظت</text>
  <g fill="none" stroke="#658274" stroke-width="3"><rect x="1025" y="968" width="24" height="24" rx="4"/><rect x="1025" y="1009" width="24" height="24" rx="4"/><rect x="1025" y="1050" width="24" height="24" rx="4"/></g>
- <g fill="#465B50" font-size="22" text-anchor="end" direction="rtl" unicode-bidi="plaintext"><text x="990" y="989">بنیادی طبی معلومات اور الرجی</text><text x="990" y="1030">تقرری اور دوا کے بارے میں سوال</text><text x="990" y="1071">ایمرجنسی مدد اور محفوظ مرمت کی حد</text></g>
+ <g fill="#465B50" font-size="22" text-anchor="start" direction="rtl" unicode-bidi="plaintext"><text x="990" y="989">بنیادی طبی معلومات اور الرجی</text><text x="990" y="1030">تقرری اور دوا کے بارے میں سوال</text><text x="990" y="1071">ایمرجنسی مدد اور محفوظ مرمت کی حد</text></g>
  <rect x="65" y="1110" width="1070" height="190" rx="22" fill="#FFFFFF"/>
- <text x="1065" y="1154" font-size="30" font-weight="700" fill="#264B3D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ذاتی منصوبہ بندی</text>
+ <text x="1065" y="1154" font-size="30" font-weight="700" fill="#264B3D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">ذاتی منصوبہ بندی</text>
  <g fill="none" stroke="#658274" stroke-width="3"><rect x="1025" y="1178" width="24" height="24" rx="4"/><rect x="1025" y="1219" width="24" height="24" rx="4"/><rect x="1025" y="1260" width="24" height="24" rx="4"/></g>
- <g fill="#465B50" font-size="22" text-anchor="end" direction="rtl" unicode-bidi="plaintext"><text x="990" y="1199">معلومات کے ساتھ فیصلے کرنا</text><text x="990" y="1240">ضرورت پر معتبر مشورہ لینا</text><text x="990" y="1281">گھر کے کام اور اخراجات منصفانہ بانٹنا</text></g>
+ <g fill="#465B50" font-size="22" text-anchor="start" direction="rtl" unicode-bidi="plaintext"><text x="990" y="1199">معلومات کے ساتھ فیصلے کرنا</text><text x="990" y="1240">ضرورت پر معتبر مشورہ لینا</text><text x="990" y="1281">گھر کے کام اور اخراجات منصفانہ بانٹنا</text></g>
  <rect x="65" y="1320" width="1070" height="190" rx="22" fill="#FFFFFF"/>
- <text x="1065" y="1364" font-size="30" font-weight="700" fill="#264B3D" text-anchor="end" direction="rtl" unicode-bidi="plaintext">دینی سیکھنے کی ذمہ داری</text>
+ <text x="1065" y="1364" font-size="30" font-weight="700" fill="#264B3D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">دینی سیکھنے کی ذمہ داری</text>
  <g fill="none" stroke="#658274" stroke-width="3"><rect x="1025" y="1388" width="24" height="24" rx="4"/><rect x="1025" y="1429" width="24" height="24" rx="4"/><rect x="1025" y="1470" width="24" height="24" rx="4"/></g>
- <g fill="#465B50" font-size="22" text-anchor="end" direction="rtl" unicode-bidi="plaintext"><text x="990" y="1409">مستند دینی علم اور سوال کا راستہ</text><text x="990" y="1450">عبادت اور اخلاق کی سمجھ</text><text x="990" y="1491">ذاتی ذمہ داری اور مسلسل سیکھنا</text></g>
+ <g fill="#465B50" font-size="22" text-anchor="start" direction="rtl" unicode-bidi="plaintext"><text x="990" y="1409">مستند دینی علم اور سوال کا راستہ</text><text x="990" y="1450">عبادت اور اخلاق کی سمجھ</text><text x="990" y="1491">ذاتی ذمہ داری اور مسلسل سیکھنا</text></g>
 </g>
 <rect x="65" y="1540" width="1070" height="118" rx="22" fill="#FFF3D8" stroke="#B28A43" stroke-width="3"/>
-<text x="1080" y="1583" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="25" font-weight="700" fill="#674C20" text-anchor="end" direction="rtl" unicode-bidi="plaintext">یہ پاس/فیل ٹیسٹ نہیں</text>
-<text x="1080" y="1625" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="21" fill="#604D2F" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ہر فرد کی صلاحیت، صحت اور حالات کے مطابق فہرست بدلیں؛ مدد مانگنا بھی ایک مہارت ہے۔</text>
+<text x="1080" y="1583" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="25" font-weight="700" fill="#674C20" text-anchor="start" direction="rtl" unicode-bidi="plaintext">یہ پاس/فیل ٹیسٹ نہیں</text>
+<text x="1080" y="1625" font-family="Noto Naskh Arabic, Arial, sans-serif" font-size="21" fill="#604D2F" text-anchor="start" direction="rtl" unicode-bidi="plaintext">ہر فرد کی صلاحیت، صحت اور حالات کے مطابق فہرست بدلیں؛ مدد مانگنا بھی ایک مہارت ہے۔</text>
 </svg>
