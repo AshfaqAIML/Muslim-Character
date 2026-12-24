@@ -21,7 +21,7 @@ No entry in this register is currently VERIFIED.
 
 | ID | Bibliographic record | Intended use | Status |
 |---|---|---|---|
-| S01 | Faiz Ahmed, “Mughals, Ottomans, and the Question of ‘Codes’ in Islamic Legal History: The Case of the Fatāwā-yi ʿĀlamgīrī (al-Fatāwā al-Hindiyya) from Early Modern Roots to Modern Legacies,” *UCLA Journal of Islamic and Near Eastern Law* 22, no. 1 (2025), DOI: https://doi.org/10.5070/N422165331. | Early modern fatwa-collection genre; pre-modern Indian/Central Asian precedents; Transoxianan and Khurasani scholarly networks; distinction between a compendium and a modern law code. Relevant PDF pages include the discussion around journal page 39; verify pagination in the final edition. | UNVERIFIED |
+| S01 | Nurit Tsafrir, *The History of an Islamic School of Law: The Early Spread of Hanafism* (Cambridge, MA: Islamic Legal Studies Program, Harvard Law School, 2004), Harvard Series in Islamic Law 3. | Early formation and first centuries of Hanafi school development. **Scope caution:** this work concentrates on early Hanafism and does not by itself establish the later Transoxianan/Khurasani routes into South Asia; pair with S02 and S04 for that later history. | UNVERIFIED |
 | S02 | Alan M. Guenther, “Hanafi Fiqh in Mughal India: The Fatāwā-i ʿĀlamgīrī,” in Richard M. Eaton, ed., *India’s Islamic Traditions, 711–1750* (New Delhi: Oxford University Press of India, 2003), 207–230. | Hanafi legal learning in Mughal India; relations between jurists and rulers; structure of the Ālamgīrī compilation; relation to *al-Hidāya*. | UNVERIFIED |
 | S03 | Muhammad Zubair Abbasi, “Al-Fatāwā al-ʿĀlamgīriyyah: Ḥanafī Legal Code of the Mughal Empire,” *Islamic Studies* 59, no. 4 (2020): 451–475. DOI: https://doi.org/10.52541/isiri.v59i4.918. | Scholarly argument that the compilation performed functions similar to a legal code in its historical context, while not being the Mughal administration’s exclusive source of legal norms. | UNVERIFIED |
 | S04 | Ahmed Faiz, “Mughals, Ottomans, and the Question of ‘Codes’ in Islamic Legal History,” *UCLA Journal of Islamic and Near Eastern Law* 22, no. 1 (2025). DOI: https://doi.org/10.5070/N422165331. | Re-examination of the genealogy, compilation, structure and later uses of the *Fatāwā-yi ʿĀlamgīrī*. Note: S01 and S04 refer to the same article; S04 is retained as the focused record for the code/compendium distinction. | UNVERIFIED |
@@ -52,14 +52,14 @@ No entry in this register is currently VERIFIED.
 | Claim group in learner manuscript | Candidate sources | Verification still required |
 |---|---|---|
 | Formation of the Hanafi school and the role of the early disciples | P08; S01; S02; broader specialist histories of early Hanafism | Check foundational biographies, dates, text transmission and the distinction between later school identity and early practice. |
-| Central Asian and Khurasani scholarly networks and their links to northern India | S01; S02; specialist histories of Ghaznavids, Ghurids and Transoxania | Confirm the relevant pages and distinguish political patronage, scholarly migration and popular practice. |
-| Sultanate-era compendia and local legal questions | P02; S01; S05; S12 | Verify manuscript/edition history, author attribution, chronology and selected case examples. |
+| Central Asian and Khurasani scholarly networks and their links to northern India | S02; S04; specialist histories of Ghaznavids, Ghurids and Transoxania | Confirm the relevant pages and distinguish political patronage, scholarly migration and popular practice. |
+| Sultanate-era compendia and local legal questions | P02; S04; S05; S12 | Verify manuscript/edition history, author attribution, chronology and selected case examples. |
 | *Al-Fatāwā al-ʿĀlamgīriyya* project, structure and status | P03; S02; S03; S04 | Compare primary text and scholarly interpretations; avoid claiming it was the exclusive source of Mughal law. |
 | Later South Asian fatwa traditions | P04–P06; S08–S10 | Confirm specific compilations, publication history, authorship/editorial layers and institutional affiliations. |
 | ʿAbd al-Ḥayy al-Laknawī and Hanafi biographical history | P07; S07 | Check original preface, selected entries and secondary interpretation. |
 | Colonial legal transformations | S05; S06; S08; S09 | Confirm regional limits, chronology and differences between colonial judicial institutions and scholars’ own educational/iftāʾ institutions. |
 | Fatwa and qadi distinction | S11; relevant classical fiqh/uṣūl sources; P01/P03 | Seek a specialist-reviewed Hanafi account and check whether terminology and institutional effects vary by historical setting. |
-| Role of fatwa collections as historical sources | P02–P06; S01; S04–S06 | Compare with court records, administrative documents, biographies and local histories. |
+| Role of fatwa collections as historical sources | P02–P06; S03–S06 | Compare with court records, administrative documents, biographies and local histories. |
 
 ## Required verification record for each quotation or legal claim
 
