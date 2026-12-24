@@ -11,7 +11,7 @@
 <text x="600" y="122" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="23" fill="#48665d" font-family="Noto Naskh Arabic, serif">بندگی کی بنیاد، زندگی کی شاخیں، کردار کے ثمرات</text>
 
 <!-- Canopy -->
-<g filter="url(#shadow)">
+<g>
   <ellipse cx="600" cy="260" rx="330" ry="138" fill="#d7e9d9"/>
   <ellipse cx="390" cy="290" rx="155" ry="90" fill="#c4dfcd"/>
   <ellipse cx="810" cy="290" rx="155" ry="90" fill="#c4dfcd"/>
@@ -27,7 +27,7 @@
 </g>
 
 <!-- Branch labels -->
-<g filter="url(#shadow)" font-family="Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
  <rect x="92" y="315" width="305" height="95" rx="22" fill="#fffdf8" stroke="#b8d1bf" stroke-width="2"/>
  <text x="244" y="356" fill="#214b42" font-size="27" font-weight="700">نماز اور دیگر عبادات</text>
  <text x="244" y="388" fill="#557066" font-size="19">فرض اور مسنون اعمال</text>
@@ -47,11 +47,11 @@
 
 <!-- Trunk -->
 <path d="M545 485 C552 570 530 630 510 680 L690 680 C670 625 648 570 655 485 Z" fill="url(#trunk)" stroke="#6f472f" stroke-width="3"/>
-<rect x="435" y="500" width="330" height="86" rx="22" fill="#fffaf0" stroke="#b78b5e" stroke-width="2" filter="url(#shadow)"/>
+<rect x="435" y="500" width="330" height="86" rx="22" fill="#fffaf0" stroke="#b78b5e" stroke-width="2"/>
 <text x="600" y="553" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-size="32" font-weight="700" fill="#583820" font-family="Noto Naskh Arabic, serif">بندگی اور اطاعت</text>
 
 <!-- Fruit nodes -->
-<g filter="url(#shadow)" font-family="Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
  <rect x="95" y="600" width="200" height="74" rx="25" fill="#f7e7b9" stroke="#d6b86e" stroke-width="2"/>
  <text x="195" y="647" fill="#60491d" font-size="28" font-weight="700">سچائی</text>
  <rect x="320" y="600" width="200" height="74" rx="25" fill="#f7e7b9" stroke="#d6b86e" stroke-width="2"/>
@@ -63,7 +63,7 @@
 </g>
 
 <!-- Roots and caution -->
-<g filter="url(#shadow)" font-family="Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
  <rect x="120" y="720" width="960" height="90" rx="24" fill="#e0e9e7" stroke="#a9c0bb" stroke-width="2"/>
  <text x="600" y="758" fill="#234c45" font-size="26" font-weight="700">جڑیں: درست نیت • علم • جائز عمل • درست طریقہ</text>
  <text x="600" y="790" fill="#47645d" font-size="18">اچھی نیت ناجائز عمل کو جائز نہیں بناتی؛ ہر عمل کی اپنی شرعی اور اخلاقی حدود ہیں۔</text>
