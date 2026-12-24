@@ -502,3 +502,13 @@ Convivencia کو سمجھنے کے لیے تین سوالات الگ رکھیں:
 ان سوالات کے جواب کے لیے عربی تواریخ، مسیحی لاطینی و رومانوی ماخذ، فقہی متون، یہودی علمی تحریروں، سکے، کتبے، عمارتیں، معاہدے اور جدید علمی مطالعات کو ایک دوسرے کے ساتھ پڑھنا ہوگا۔ کوئی ایک ماخذ تمام سوالات کا جواب نہیں دیتا۔ تمام تفصیلی حوالہ جات الگ ماخذ رجسٹر میں درج ہیں اور اصل متون و منتخب ایڈیشنز کی انسانی جانچ تک UNVERIFIED رہیں گے۔
 
 **باب کا اختتام — Chapter 05 complete as a working manuscript; not scholarly-approved or publication-ready.**
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Al Andalus Timeline](../visuals/CHAPTER-05-AL-ANDALUS-TIMELINE.svg)
+
+*بصری معاونت: Al Andalus Timeline۔*
+
+![Diagram: Convivencia Record And Tensions](../visuals/CHAPTER-05-CONVIVENCIA-RECORD-AND-TENSIONS.svg)
+
+*بصری معاونت: Convivencia Record And Tensions۔*

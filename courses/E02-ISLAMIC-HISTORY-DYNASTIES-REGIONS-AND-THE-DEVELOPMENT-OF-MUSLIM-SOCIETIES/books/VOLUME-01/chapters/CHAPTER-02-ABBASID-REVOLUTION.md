@@ -405,3 +405,13 @@
 اگلے باب، 'عباسی بغداد اور علمی ادارے'، میں بغداد کے علمی، شہری، تجارتی اور ادارہ جاتی پہلوؤں کا تفصیلی مطالعہ ہوگا۔ یہاں ان موضوعات کا ذکر صرف اتنا کیا گیا ہے جتنا انقلاب اور ابتدائی حکومت کو سمجھنے کے لیے ضروری ہے۔
 
 **باب کا اختتام — Chapter 02 complete as a working manuscript; not scholarly-approved or publication-ready.**
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Abbasid Revolution Regions And Sequence](../visuals/CHAPTER-02-ABBASID-REVOLUTION-REGIONS-AND-SEQUENCE.svg)
+
+*بصری معاونت: Abbasid Revolution Regions And Sequence۔*
+
+![Diagram: Baghdad Round City Schematic](../visuals/CHAPTER-02-BAGHDAD-ROUND-CITY-SCHEMATIC.svg)
+
+*بصری معاونت: Baghdad Round City Schematic۔*

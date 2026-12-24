@@ -414,3 +414,13 @@
 اگلے کورس حصے میں علاقائی مسلم تہذیبوں کا مطالعہ آئے گا۔ اس باب کے اسباق یہ دکھاتے ہیں کہ بغداد کی علمی سرگرمیوں کو اسلامی دنیا کے دوسرے شہروں اور علمی نیٹ ورک سے الگ نہیں سمجھنا چاہیے؛ مختلف علاقوں نے علمی متون اور مہارتوں کی تیاری، منتقلی اور نئی تشکیل میں حصہ لیا۔
 
 **باب کا اختتام — Chapter 03 complete as a working manuscript; not scholarly-approved or publication-ready.**
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Baghdad Institutions And Knowledge Network](../visuals/CHAPTER-03-BAGHDAD-INSTITUTIONS-AND-KNOWLEDGE-NETWORK.svg)
+
+*بصری معاونت: Baghdad Institutions And Knowledge Network۔*
+
+![Diagram: Openness Identity And Golden Age Formula](../visuals/CHAPTER-03-OPENNESS-IDENTITY-AND-GOLDEN-AGE-FORMULA.svg)
+
+*بصری معاونت: Openness Identity And Golden Age Formula۔*

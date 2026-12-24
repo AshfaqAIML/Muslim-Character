@@ -533,3 +533,13 @@ E01 میں خلافتِ راشدہ، حضرت علی رضی اللہ عنہ کے
 
 **اگلا باب:** Chapter 02 — The Abbasid Revolution  
 **کورس کی حد:** اگلے باب میں عباسی دعوت کے نیٹ ورکس، خراسانی فوجی قوت، اموی سلطنت کے خاتمے، عباسی اقتدار کی تشکیل، بغداد کے قیام، ایرانی دفتری روایتوں اور انقلاب کے طویل مدتی معنی کا مطالعہ ہوگا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Umayyad Balance Sheet Template](../visuals/CHAPTER-01-UMAYYAD-BALANCE-SHEET-TEMPLATE.svg)
+
+*بصری معاونت: Umayyad Balance Sheet Template۔*
+
+![Diagram: Umayyad Regions And Expansion](../visuals/CHAPTER-01-UMAYYAD-REGIONS-AND-EXPANSION.svg)
+
+*بصری معاونت: Umayyad Regions And Expansion۔*

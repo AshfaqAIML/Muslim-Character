@@ -488,3 +488,13 @@
 اگلا باب 05 — *Muslim Spain and Al-Andalus* — اندلس کی اموی حکومت اور معاشرے کی تفصیلی تاریخ کا احاطہ کرے گا۔ اس لیے موجودہ باب میں اندلس کا ذکر صرف دسویں صدی کے وسیع سیاسی نقشے اور علاقائی روابط کے پس منظر تک محدود رکھا گیا ہے۔
 
 **باب کا اختتام — Chapter 04 complete as a working manuscript; not scholarly-approved or publication-ready.**
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Tenth Century Regional Dynasties Map](../visuals/CHAPTER-04-TENTH-CENTURY-REGIONAL-DYNASTIES-MAP.svg)
+
+*بصری معاونت: Tenth Century Regional Dynasties Map۔*
+
+![Diagram: Unity In Plurality Connective Network](../visuals/CHAPTER-04-UNITY-IN-PLURALITY-CONNECTIVE-NETWORK.svg)
+
+*بصری معاونت: Unity In Plurality Connective Network۔*
