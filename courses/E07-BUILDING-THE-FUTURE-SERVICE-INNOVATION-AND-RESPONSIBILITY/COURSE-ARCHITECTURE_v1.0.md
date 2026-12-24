@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 16–30
 - **Prerequisites:** School A foundations, B01, D01, D02 and E06
 - **Primary discipline:** Leadership, social development and applied ethics
-- **Course status:** Initial Urdu-first editorial draft packages for Chapters 01–04; all review gates open; 12 outlines remain
+- **Course status:** Initial Urdu-first editorial draft packages for Chapters 01–05; all review gates open; 11 outlines remain
 
 ## Course Description
 

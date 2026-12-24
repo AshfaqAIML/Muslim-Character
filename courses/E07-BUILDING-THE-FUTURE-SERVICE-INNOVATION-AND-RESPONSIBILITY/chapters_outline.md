@@ -56,7 +56,7 @@
 | Prerequisites | School A foundations, B01, D01, D02 and E06 |
 | Primary discipline | Leadership, social development and applied ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Initial Urdu-first draft packages for Chapters 01–04; Chapters 05–16 outline-only; 0 approved manuscripts |
+| Current production state | Initial Urdu-first draft packages for Chapters 01–05; Chapters 06–16 outline-only; 0 approved manuscripts |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -488,7 +488,7 @@ Why it belongs here: the chapter carries its part's purpose — why the future m
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Tools for Building (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 16–30.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first editorial draft package; all review gates open.
 
 **Educational purpose**
 
@@ -556,9 +556,9 @@ Why it belongs here: the chapter carries its part's purpose — knowledge, innov
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals committed: [Needs assessment toolkit](books/VOLUME-01/chapters/visuals/CHAPTER-05-NEEDS-ASSESSMENT-TOOLKIT.svg) and [Priority matrix](books/VOLUME-01/chapters/visuals/CHAPTER-05-NEEDS-PRIORITY-MATRIX.svg). Browser/print/accessibility review remains pending.
 - Cross-references to preserve: E06 (Leadership and the future).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial Urdu-first editorial package committed; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
 ---
 
@@ -1651,7 +1651,7 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The contemporary development-studies and ethical-entrepreneurship reading named in the catalogue is not yet assembled. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: initial Urdu-first editorial draft packages exist for Chapters 01–04; Chapters 05–16 remain outline-only. There are 0 approved manuscripts. The existence of a draft package does not establish source verification, scholarly approval, educational approval or publication status.
+Current production state of this course: initial Urdu-first editorial draft packages exist for Chapters 01–05; Chapters 06–16 remain outline-only. There are 0 approved manuscripts. The existence of a draft package does not establish source verification, scholarly approval, educational approval or publication status.
 
 ---
 

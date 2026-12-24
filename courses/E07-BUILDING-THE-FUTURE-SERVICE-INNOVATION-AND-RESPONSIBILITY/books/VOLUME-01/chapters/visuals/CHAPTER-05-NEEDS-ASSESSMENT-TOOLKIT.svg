@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1150" viewBox="0 0 1600 1150" role="img" aria-labelledby="title desc">
+  <title id="title">کمیونٹی کی ضرورت کا جائزہ: چار بنیادی اوزار</title>
+  <desc id="desc">چار اوزار: سروے، انٹرویو، مشاہدہ اور دستاویزات کا جائزہ۔ ہر اوزار کے ساتھ یہ بتایا گیا ہے کہ اس سے کس قسم کی معلومات مل سکتی ہیں اور بنیادی احتیاط کیا ہے۔ آخر میں متعدد ذرائع کے تقابل کا مرحلہ ہے۔</desc>
+  <rect width="1600" height="1150" fill="#F8FAFC"/>
+  <text x="800" y="82" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="48" font-weight="700" fill="#172554" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ضرورت کا جائزہ: چار بنیادی اوزار</text>
+  <text x="800" y="135" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#475569" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ہر طریقے کا مقصد، فائدہ اور احتیاط الگ ہے</text>
+  <g stroke-width="3" fill="#FFFFFF">
+    <rect x="100" y="190" width="650" height="290" rx="24" stroke="#2563EB"/>
+    <rect x="850" y="190" width="650" height="290" rx="24" stroke="#0F766E"/>
+    <rect x="100" y="520" width="650" height="290" rx="24" stroke="#B45309"/>
+    <rect x="850" y="520" width="650" height="290" rx="24" stroke="#7C3AED"/>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="38" font-weight="700" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+    <text x="425" y="260" fill="#1E3A8A">سروے</text>
+    <text x="1175" y="260" fill="#115E59">انٹرویو</text>
+    <text x="425" y="590" fill="#78350F">مشاہدہ</text>
+    <text x="1175" y="590" fill="#5B21B6">دستاویزات کا جائزہ</text>
+  </g>
+  <g font-family="Noto Sans Arabic, Arial, sans-serif" font-size="23" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+    <text x="425" y="315" fill="#1E3A8A">ایک جیسے سوالات سے متعدد جوابات</text>
+    <text x="425" y="360" fill="#334155">سوال مختصر، غیر جانب دار اور واضح رکھیں۔</text>
+    <text x="425" y="407" fill="#334155">نمونے اور عدم جواب کی حد لکھیں۔</text>
+    <text x="1175" y="315" fill="#115E59">کسی تجربے کو تفصیل سے سمجھنا</text>
+    <text x="1175" y="360" fill="#334155">کھلے سوال کریں، جواب مکمل سنیں۔</text>
+    <text x="1175" y="407" fill="#334155">رضامندی اور رازداری کا خیال رکھیں۔</text>
+    <text x="425" y="645" fill="#78350F">مقام یا عمل کو اجازت سے دیکھنا</text>
+    <text x="425" y="690" fill="#334155">صرف دیکھی گئی بات درج کریں۔</text>
+    <text x="425" y="737" fill="#334155">ارادے یا احساسات کا قیاس نہ کریں۔</text>
+    <text x="1175" y="645" fill="#5B21B6">موجودہ ریکارڈ اور رپورٹ دیکھنا</text>
+    <text x="1175" y="690" fill="#334155">تاریخ، مقصد اور دائرہ جانچیں۔</text>
+    <text x="1175" y="737" fill="#334155">پرانے یا نامکمل ڈیٹا کی حد بتائیں۔</text>
+  </g>
+  <path d="M425 480 V850 H800" stroke="#475569" stroke-width="4" fill="none"/>
+  <path d="M1175 480 V850 H800" stroke="#475569" stroke-width="4" fill="none"/>
+  <path d="M425 810 V850" stroke="#475569" stroke-width="4" fill="none"/>
+  <path d="M1175 810 V850" stroke="#475569" stroke-width="4" fill="none"/>
+  <rect x="300" y="875" width="1000" height="150" rx="26" fill="#172554"/>
+  <text x="800" y="935" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">متعدد ذرائع سے تقابل</text>
+  <text x="800" y="985" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="24" fill="#E2E8F0" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">معلومات کا موازنہ کریں، ہر ماخذ کی بنیاد اور حد بھی جانچیں۔</text>
+  <text x="800" y="1090" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="24" fill="#475569" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">رضامندی، رازداری، اجازت اور عدمِ ضرر ہر طریقے میں لازم ہیں۔</text>
+</svg>

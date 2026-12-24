@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1250" viewBox="0 0 1600 1250" role="img" aria-labelledby="title desc">
+  <title id="title">کمیونٹی کی ضرورتوں کی ترجیحی جدول</title>
+  <desc id="desc">دو محوروں کا میٹرکس: عمودی محور ضرورت کی شدت اور افقی محور عملی امکان۔ چار خانے فوری توجہ اور شراکت، منصوبہ بندی، مزید تحقیق، اور ماہر یا ادارے کو حوالہ دینے کے لیے ہیں۔ ساتھ میں کمیونٹی کی اپنی ترجیح، اثر، موجودہ اثاثے اور خطرے کو بھی دیکھنے کی ہدایت ہے۔</desc>
+  <rect width="1600" height="1250" fill="#F8FAFC"/>
+  <text x="800" y="82" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="48" font-weight="700" fill="#172554" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ضرورتوں کی ترجیحی جانچ</text>
+  <text x="800" y="135" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#475569" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">شدت اور امکان کو ساتھ دیکھیں؛ فیصلہ کمیونٹی کے ساتھ جانچیں</text>
+
+  <g stroke="#64748B" stroke-width="3">
+    <rect x="290" y="210" width="570" height="350" fill="#DBEAFE"/>
+    <rect x="860" y="210" width="570" height="350" fill="#DCFCE7"/>
+    <rect x="290" y="560" width="570" height="350" fill="#FEF3C7"/>
+    <rect x="860" y="560" width="570" height="350" fill="#FCE7F3"/>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="36" font-weight="700" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+    <text x="575" y="295" fill="#1E3A8A">مزید تحقیق اور شراکت</text>
+    <text x="1145" y="295" fill="#14532D">فوری توجہ اور منظم قدم</text>
+    <text x="575" y="645" fill="#78350F">معلومات کی کمی دور کریں</text>
+    <text x="1145" y="645" fill="#9D174D">منصوبہ بندی اور وسائل</text>
+  </g>
+  <g font-family="Noto Sans Arabic, Arial, sans-serif" font-size="22" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">
+    <text x="575" y="350" fill="#1E3A8A">شدت زیادہ، فوری حل مشکل</text>
+    <text x="575" y="397" fill="#334155">متاثرہ افراد اور ماہرین کے ساتھ</text>
+    <text x="575" y="437" fill="#334155">مزید ثبوت اور شراکت تلاش کریں۔</text>
+    <text x="1145" y="350" fill="#14532D">شدت زیادہ، قدم ممکن</text>
+    <text x="1145" y="397" fill="#334155">محفوظ اور مجاز فوری اقدام طے کریں۔</text>
+    <text x="1145" y="437" fill="#334155">متعلقہ ادارے اور کمیونٹی شامل کریں۔</text>
+    <text x="575" y="700" fill="#78350F">شدت اور امکان دونوں غیر واضح</text>
+    <text x="575" y="747" fill="#334155">پہلے معلومات کی کمی اور غیر یقینی</text>
+    <text x="575" y="787" fill="#334155">کو واضح کریں؛ دعویٰ نہ بڑھائیں۔</text>
+    <text x="1145" y="700" fill="#9D174D">شدت کم یا درمیانی، قدم ممکن</text>
+    <text x="1145" y="747" fill="#334155">وسائل، وقت اور ذمہ داری کے ساتھ</text>
+    <text x="1145" y="787" fill="#334155">مرحلہ وار منصوبہ بنائیں۔</text>
+  </g>
+  <path d="M260 210 V920" stroke="#334155" stroke-width="5"/>
+  <path d="M260 920 H1450" stroke="#334155" stroke-width="5"/>
+  <text x="165" y="555" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="30" font-weight="700" fill="#172554" text-anchor="middle" transform="rotate(-90 165 555)" direction="rtl" unicode-bidi="plaintext">ضرورت کی شدت</text>
+  <text x="860" y="965" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="30" font-weight="700" fill="#172554" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">عملی امکان — کم سے زیادہ</text>
+  <rect x="130" y="1010" width="1340" height="165" rx="22" fill="#172554"/>
+  <text x="800" y="1060" font-family="Noto Nastaliq Urdu, Noto Sans Arabic, Arial, sans-serif" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">فیصلے سے پہلے یہ پہلو بھی دیکھیں</text>
+  <text x="800" y="1110" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="23" fill="#E2E8F0" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">کمیونٹی کی ترجیح • متاثرہ افراد • موجودہ اثاثے • رسائی • ممکنہ نقصان</text>
+  <text x="800" y="1150" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="20" fill="#E2E8F0" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">یہ گفتگو منظم کرنے کا آلہ ہے، خودکار یا حتمی فیصلہ نہیں۔</text>
+</svg>

@@ -3,23 +3,23 @@
 
 **Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
-**Current frontier:** Chapter 04 — Education and Human Development  
-**Next chapter in syllabus order:** Chapter 05 — Identifying Community Needs
+**Current frontier:** Chapter 05 — Identifying Community Needs  
+**Next chapter in syllabus order:** Chapter 06 — Social Entrepreneurship
 
 ## Production status
 
 | Deliverable | Current count | Status |
 |---|---:|---|
 | Official chapter outlines | 16/16 | Preserved; syllabus order unchanged |
-| Initial learner manuscript packages | 4/16 | Chapters 01–04 committed |
-| Separate instructor answer keys | 4/16 | Chapters 01–04 committed |
-| Preliminary source registers | 4/16 | All entries UNVERIFIED |
-| Standalone SVG source assets | 8 | Two per drafted chapter |
+| Initial learner manuscript packages | 5/16 | Chapters 01–05 committed |
+| Separate instructor answer keys | 5/16 | Chapters 01–05 committed |
+| Preliminary source registers | 5/16 | All entries UNVERIFIED |
+| Standalone SVG source assets | 10 | Two per drafted chapter |
 | Approved manuscripts | 0/16 | No approval claimed |
 | DOCX/PDF learner editions | 0 | Not produced |
 | DOCX/PDF instructor editions | 0 | Not produced |
-| Browser/print/assistive visual QA | 0/4 chapters | Pending |
-| Learning-platform integration | 0/4 chapters | Not claimed |
+| Browser/print/assistive visual QA | 0/5 chapters | Pending |
+| Learning-platform integration | 0/5 chapters | Not claimed |
 
 ## Chapter frontier
 
@@ -69,7 +69,19 @@
 - **Read-back:** Learner manuscript and both SVG assets were fetched from main. Both SVG tag structures passed a basic balance check and both Markdown image references were confirmed. This is structural checking, not visual rendering or browser approval.
 - **Review:** Religious source verification, qualified scholarly review, education research review, educational/safeguarding/Urdu proofing and visual/accessibility QA remain open. No DOCX/PDF or platform integration is claimed.
 
-### Chapters 05–16
+### Chapter 05 — Identifying Community Needs
+
+- **Status:** Initial Urdu-first editorial working package; follows the controlling outline's three topics.
+- **Commit:** To be recorded after this package commit.
+- **Learner manuscript:** [Chapter 05](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-05-IDENTIFYING-COMMUNITY-NEEDS.md)
+- **Package README:** [Chapter 05 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-05-README.md)
+- **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- **Visuals:** [Needs assessment toolkit](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-05-NEEDS-ASSESSMENT-TOOLKIT.svg) · [Priority matrix](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-05-NEEDS-PRIORITY-MATRIX.svg)
+- **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-05-PENDING-WORK.md)
+- **Review:** Source collation, qualified scholarly review, ABCD/needs-assessment research review, educational/safeguarding/Urdu proofing and visual/accessibility QA remain open. No DOCX/PDF or platform integration is claimed.
+
+### Chapters 06–16
 
 Outline-only. Generate one complete chapter package at a time, in syllabus order, after reading its controlling outline and the current course architecture.
 

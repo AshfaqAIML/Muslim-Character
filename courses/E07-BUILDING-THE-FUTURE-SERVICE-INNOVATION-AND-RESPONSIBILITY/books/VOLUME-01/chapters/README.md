@@ -2,7 +2,7 @@
 ## Building the Muslim Future: Service, Innovation, Knowledge and Human Development
 
 **Volume status:** One planned core volume · 16 official chapters · D-03 volume allocation remains an owner decision.  
-**Production status:** Chapters 01–04 have initial Urdu-first working packages; Chapters 05–16 remain outline-only. **Approved manuscripts: 0.**
+**Production status:** Chapters 01–05 have initial Urdu-first working packages; Chapters 06–16 remain outline-only. **Approved manuscripts: 0.**
 
 ## Chapter 01 — What Does It Mean to Build the Future?
 
@@ -56,12 +56,25 @@
 
 **Chapter status:** Initial Urdu-first editorial draft; source, scholarly, educational, safeguarding, language, visual, accessibility and publication reviews remain open.
 
-## Chapters 05–16 — Outline-only
+## Chapter 05 — Identifying Community Needs
+
+- [Chapter package README](CHAPTER-05-README.md)
+- [Learner manuscript](CHAPTER-05-IDENTIFYING-COMMUNITY-NEEDS.md)
+- [Instructor answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Needs assessment toolkit SVG](visuals/CHAPTER-05-NEEDS-ASSESSMENT-TOOLKIT.svg)
+- [Priority matrix SVG](visuals/CHAPTER-05-NEEDS-PRIORITY-MATRIX.svg)
+- [Pending-work checklist](pending-work/CHAPTER-05-PENDING-WORK.md)
+- [Controlling chapter outline](../chapter-outlines/CHAPTER-05-OUTLINE.md)
+
+**Chapter status:** Initial Urdu-first editorial draft; source, scholarly, education/development research, safeguarding, language, visual, accessibility and publication reviews remain open.
+
+## Chapters 06–16 — Outline-only
 
 | Chapter | Official title | Status |
 |---:|---|---|
 | 04 | Education and Human Development | Initial draft package |
-| 05 | Identifying Community Needs | Outline only |
+| 05 | Identifying Community Needs | Initial draft package |
 | 06 | Social Entrepreneurship | Outline only |
 | 07 | Ethical Technology and Innovation | Outline only |
 | 08 | Poverty Reduction and Social Welfare | Outline only |

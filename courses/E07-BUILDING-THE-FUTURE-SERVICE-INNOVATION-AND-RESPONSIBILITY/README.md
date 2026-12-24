@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E07
 
-This is the E07 course architecture workspace. Initial Urdu-first editorial draft packages now exist for Chapters 01–04; Chapters 05–16 remain outline-only. These drafts are not scholarly, educational or publication-approved teaching material.
+This is the E07 course architecture workspace. Initial Urdu-first editorial draft packages now exist for Chapters 01–05; Chapters 06–16 remain outline-only. These drafts are not scholarly, educational or publication-approved teaching material.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the E07 course architecture workspace. Initial Urdu-first editorial draf
 - Core textbook: *Building the Muslim Future: Service, Innovation, Knowledge and Human Development*
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 16–30 · Prerequisites: School A foundations, B01, D01, D02 and E06
-- Status: **Chapters 01–04 drafted for review; 12 outlines remain; no approved manuscripts**
+- Status: **Chapters 01–05 drafted for review; 11 outlines remain; no approved manuscripts**
 
 ## How to write a chapter here
 
