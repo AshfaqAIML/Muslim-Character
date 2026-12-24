@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E03
 
-This is the E03 course architecture and manuscript workspace. **Chapters 01–08 now have initial Urdu-first editorial packages.** Chapters 01–04 are in Volume I's working allocation; Chapters 05–08 are the first four packages in Volume II's working allocation. No scholarly approval or publication release is implied.
+This is the E03 course architecture and manuscript workspace. **Chapters 01–09 now have initial Urdu-first editorial packages.** Chapters 01–04 are in Volume I's working allocation; Chapters 05–08 are the first four packages in Volume II's working allocation. No scholarly approval or publication release is implied.
 
 ## Documents
 
@@ -110,12 +110,25 @@ This is the E03 course architecture and manuscript workspace. **Chapters 01–08
 **Chapter 08 status:** Initial detailed Urdu-first package committed. All source-register entries remain UNVERIFIED. Historical, Hanafi, Hadith, Sufi and translation-history specialist review, primary-source collation, Urdu proofreading, educational/accessibility review and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
 
 
+
+## Chapter 09 — The Colonial Period and Changing Institutions
+
+- [Urdu-first learner manuscript](books/VOLUME-02/chapters/CHAPTER-09-THE-COLONIAL-PERIOD-AND-CHANGING-INSTITUTIONS.md)
+- [Separate instructor answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-02/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md) — all 30 entries UNVERIFIED
+- [Chapter production README](books/VOLUME-02/chapters/CHAPTER-09-README.md)
+- [Pending-work and review checklist](books/VOLUME-02/chapters/pending-work/CHAPTER-09-PENDING-WORK.md)
+- [Colonial transformation map](books/VOLUME-02/chapters/visuals/CHAPTER-09-COLONIAL-TRANSFORMATION-MAP.svg)
+- [Institutional change matrix](books/VOLUME-02/chapters/visuals/CHAPTER-09-INSTITUTIONAL-CHANGE-MATRIX.svg)
+
+**Chapter 09 status:** Initial detailed Urdu-first package committed. All 30 source-register entries remain UNVERIFIED. Historical and colonial legal-history specialist review, source collation, Urdu proofreading, educational/accessibility review and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
+
 ## Quick facts
 
 - Core textbook: *Islam in South Asia: Intellectual Heritage, Society and Historical Transformation*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 14–25 · Prerequisites: E01; E02 recommended
-- Course status: **Initial manuscript packages begun; 8/14 chapters have initial working packages; 0 approved manuscripts.**
+- Course status: **Initial manuscript packages begun; 9/14 chapters have initial working packages; 0 approved manuscripts.**
 
 ## Governance and open decisions
 
