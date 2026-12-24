@@ -388,9 +388,9 @@ Why it belongs here: the chapter carries its part's purpose — why the future m
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals committed: [Innovation ethics gate](books/VOLUME-01/chapters/visuals/CHAPTER-03-INNOVATION-ETHICS-GATE.svg) and [Small-study design canvas](books/VOLUME-01/chapters/visuals/CHAPTER-03-SMALL-STUDY-DESIGN-CANVAS.svg). Browser/print/accessibility review remains pending.
 - Cross-references to preserve: E06 (Leadership and the future).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial Urdu-first editorial package committed; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
 **Current production status:** Initial Urdu-first editorial package committed (learner manuscript, instructor key, preliminary source register, two SVGs and pending-work checklist); all reviews and publication gates remain open.
 

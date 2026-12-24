@@ -46,7 +46,7 @@
 ### Chapter 03 — Knowledge, Research and Innovation
 
 - **Status:** Initial Urdu-first editorial working package; follows the controlling outline's three topics.
-- **Commit:** To be recorded after this package commit.
+- **Commit:** [f2d9f7edf765c5c4a8b2514af1ea3f59982c0df3](https://github.com/AshfaqAIML/Muslim-Character/commit/f2d9f7edf765c5c4a8b2514af1ea3f59982c0df3)
 - **Learner manuscript:** [Chapter 03](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-03-KNOWLEDGE-RESEARCH-AND-INNOVATION.md)
 - **Package README:** [Chapter 03 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-03-README.md)
 - **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)

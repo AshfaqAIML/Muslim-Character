@@ -47,8 +47,6 @@
 
 | Chapter | Official title | Status |
 |---:|---|---|
-| 02 | The Muslim Responsibility Towards Humanity | Initial draft package |
-| 03 | Knowledge, Research and Innovation | Initial draft package |
 | 04 | Education and Human Development | Outline only |
 | 05 | Identifying Community Needs | Outline only |
 | 06 | Social Entrepreneurship | Outline only |
