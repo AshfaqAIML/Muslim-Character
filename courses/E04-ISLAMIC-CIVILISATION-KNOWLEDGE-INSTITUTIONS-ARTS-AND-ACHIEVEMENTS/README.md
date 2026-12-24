@@ -2,7 +2,18 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E04
 
-This is the E04 course architecture and manuscript workspace. **Chapters 01–14 now have initial Urdu-first working packages**; Chapters 15–18 remain at outline stage. The package is a working draft only: it has not been source-verified, reviewed or approved for publication.
+This is the E04 course architecture and manuscript workspace. **Chapters 01–16 now have initial Urdu-first working packages**; Chapters 17–18 remain at outline stage. These are working drafts only: their source registers remain unverified, and no manuscript has been approved for publication.
+
+## Current course-wide production status
+
+- Learner working manuscripts: 16/18.
+- Instructor guides and answer keys: 16/18.
+- Preliminary source registers: 16/18; all entries remain UNVERIFIED pending bibliographic and claim-level checks.
+- Original SVG source assets: 32.
+- Approved manuscripts: 0/18.
+- Scholarly, educational, editorial, Urdu/Arabic proofing, SVG rendering/accessibility, DOCX/PDF, LMS/CMS and publication gates remain open.
+
+This is a first-draft production count, not a verification or approval statement.
 
 ## Documents
 
@@ -11,7 +22,7 @@ This is the E04 course architecture and manuscript workspace. **Chapters 01–14
 
 - [Volume I — Science, Mathematics and Medicine](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (7 chapter outlines)
 - [Volume II — Engineering, Technology and Institutions](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (5 chapter outlines)
-- [Volume III — Arts, Architecture, Literature and Global Knowledge Exchange](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (6 chapter outlines) · [Volume III chapter index](books/VOLUME-03/chapters/README.md)
+- [Volume III — Arts, Architecture, Literature and Global Knowledge Exchange](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (6 chapter outlines) · [Volume III chapter index](books/VOLUME-03/chapters/README.md) · [Chapter 16 package](books/VOLUME-03/chapters/CHAPTER-16-EDUCATIONAL-INSTITUTIONS-AND-SCHOLARSHIP/README.md)
 
 ## Chapter 01 — Understanding Civilisation
 

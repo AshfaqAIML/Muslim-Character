@@ -9,9 +9,9 @@
 - **Volume:** III
 - **Chapter Number:** 16
 - **Target Learner:** 13–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first working package created; source verification, specialist review and publication approval pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial working manuscript package created.** The package is a first draft only; the chapter has not been reviewed or approved by qualified scholars. Source verification, educational review, Urdu proofing, SVG rendering/accessibility checks and publication gates remain open.
 
 ## Chapter Purpose
 
@@ -89,12 +89,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Initial Urdu-first manuscript package: Created
+- Claim-level source collation: Pending; all 36 preliminary source-register entries remain UNVERIFIED
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
-- Publication: Not started
+- SVG rendering/accessibility QA: Not started
+- DOCX/PDF production and platform integration: Not started
+- Publication: Not approved
 
 ## Editorial Notes
 

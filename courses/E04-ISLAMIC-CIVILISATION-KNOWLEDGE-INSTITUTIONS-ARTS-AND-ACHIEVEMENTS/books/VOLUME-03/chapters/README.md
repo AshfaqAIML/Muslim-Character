@@ -4,7 +4,7 @@
 **Course:** E04 — Islamic Civilisation: Knowledge, Institutions, Arts and Achievements  
 **Volume:** III of III — proposed allocation, decision D-03 pending  
 **Part:** 3 — proposed grouping, decision D-04 pending  
-**Status:** Chapters 13–15 have initial 20-file Urdu-first working packages; Chapters 16–18 remain outline-only. No chapter in this volume has scholarly or publication approval.
+**Status:** Chapters 13–16 have initial Urdu-first working packages; Chapters 17–18 remain outline-only. No chapter in this volume has scholarly or publication approval.
 
 ## Chapter 13 — Calligraphy and Islamic Art
 **خطاطی اور اسلامی فنون**
@@ -54,7 +54,19 @@
 
 
 ## Chapter 16 — Educational Institutions and Scholarship
-[Official outline](../chapter-outlines/CHAPTER-16-OUTLINE.md) · Outline only.
+
+**تعلیمی ادارے اور علمی روایت**
+
+- [Standalone chapter package](CHAPTER-16-EDUCATIONAL-INSTITUTIONS-AND-SCHOLARSHIP/README.md)
+- [Expanded Urdu-first reading edition](CHAPTER-16-EDUCATIONAL-INSTITUTIONS-AND-SCHOLARSHIP/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Book plan and detailed contents](CHAPTER-16-EDUCATIONAL-INSTITUTIONS-AND-SCHOLARSHIP/BOOK-PLAN-AND-TOC.md)
+- [Instructor guide and answer key](CHAPTER-16-EDUCATIONAL-INSTITUTIONS-AND-SCHOLARSHIP/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](CHAPTER-16-EDUCATIONAL-INSTITUTIONS-AND-SCHOLARSHIP/SOURCE-REGISTER.md) — 36 entries, all UNVERIFIED
+- [Pending-work checklist](CHAPTER-16-EDUCATIONAL-INSTITUTIONS-AND-SCHOLARSHIP/PENDING-WORK.md)
+- [Education pathways and learning spaces SVG](CHAPTER-16-EDUCATIONAL-INSTITUTIONS-AND-SCHOLARSHIP/VISUAL-EDUCATION-LADDER-AND-LEARNING-SPACES.svg)
+- [Scholar career and society feedback loop SVG](CHAPTER-16-EDUCATIONAL-INSTITUTIONS-AND-SCHOLARSHIP/VISUAL-SCHOLAR-CAREER-AND-SOCIETY-FEEDBACK.svg)
+
+**Package:** Twelve individual Urdu-first lessons in three Parts, expanded reading edition with both SVGs embedded, separate instructor guide and answer key, preliminary 36-entry source register and pending-work checklist. All source entries remain UNVERIFIED; browser/print/RTL/accessibility QA and all scholarly/publication gates remain open. No DOCX/PDF or LMS/CMS integration is claimed.
 
 ## Chapter 17 — Knowledge Exchange With Other Civilisations
 [Official outline](../chapter-outlines/CHAPTER-17-OUTLINE.md) · Outline only.
@@ -64,11 +76,11 @@
 
 ## Volume III status
 
-- Initial packages: 3/6 (Chapters 13–15).
-- Learner manuscripts: 3/6.
-- Instructor guides: 3/6.
-- Preliminary source registers: 3/6; Chapter 13 (32), Chapter 14 (36) and Chapter 15 (36) entries all UNVERIFIED.
-- Original SVG assets: 6.
+- Initial packages: 4/6 (Chapters 13–16).
+- Learner manuscripts: 4/6.
+- Instructor guides: 4/6.
+- Preliminary source registers: 4/6; Chapter 13 (32), Chapter 14 (36), Chapter 15 (36) and Chapter 16 (36) entries all UNVERIFIED.
+- Original SVG source assets: 8.
 - Approved manuscripts: 0/6.
 - D-03 volume allocation and D-04 Parts grouping remain proposals pending curriculum-owner decisions.
 - Specialist scholarly review, Urdu/Arabic, educational, editorial, safeguarding, SVG browser/print/accessibility, DOCX/PDF, LMS/CMS and publication gates remain OPEN.

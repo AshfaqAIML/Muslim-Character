@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Three initial Urdu-first working packages (Chapters 13–15) committed; Chapters 16–18 remain at outline stage.** No chapter in this volume has been reviewed or approved by qualified scholars. Chapters 13–15 have preliminary source registers (32, 36 and 36 entries respectively); all entries remain UNVERIFIED. Review and publication gates remain open. The proposed volume allocation is still subject to decision D-03.
+**Status: Four initial Urdu-first working packages (Chapters 13–16) committed; Chapters 17–18 remain at outline stage.** No chapter in this volume has been reviewed or approved by qualified scholars. Chapters 13–16 have preliminary source registers (32, 36, 36 and 36 entries respectively); all entries remain UNVERIFIED. Review and publication gates remain open. The proposed volume allocation is still subject to decision D-03.
 
 ## Book Identity
 
