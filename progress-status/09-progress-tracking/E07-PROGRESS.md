@@ -33,7 +33,7 @@
 ### Chapter 02 — The Muslim Responsibility Towards Humanity
 
 - **Status:** Initial Urdu-first editorial working package; follows the controlling outline's three topics.
-- **Commit:** [3cae0c2515e13197f37810fc633d1b9f91b75fe7](https://github.com/AshfaqAIML/Muslim-Character/commit/3cae0c2515e13197f37810fc633d1b9f91b75fe7)
+- **Commit:** [e22ca4ff0175a0ff60b907d4def1866f7f47cfa1](https://github.com/AshfaqAIML/Muslim-Character/commit/3cae0c2515e13197f37810fc633d1b9f91b75fe7)
 - **Learner manuscript:** [Chapter 02](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-02-THE-MUSLIM-RESPONSIBILITY-TOWARDS-HUMANITY.md)
 - **Package README:** [Chapter 02 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-02-README.md)
 - **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
@@ -46,13 +46,14 @@
 ### Chapter 03 — Knowledge, Research and Innovation
 
 - **Status:** Initial Urdu-first editorial working package; follows the controlling outline's three topics.
-- **Commit:** [f2d9f7edf765c5c4a8b2514af1ea3f59982c0df3](https://github.com/AshfaqAIML/Muslim-Character/commit/f2d9f7edf765c5c4a8b2514af1ea3f59982c0df3)
+- **Commit:** [ee4c9244fc20654c95d608db8a91e8dc1e32bf6c](https://github.com/AshfaqAIML/Muslim-Character/commit/f2d9f7edf765c5c4a8b2514af1ea3f59982c0df3)
 - **Learner manuscript:** [Chapter 03](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-03-KNOWLEDGE-RESEARCH-AND-INNOVATION.md)
 - **Package README:** [Chapter 03 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-03-README.md)
 - **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
 - **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
 - **Visuals:** [Innovation ethics gate](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-03-INNOVATION-ETHICS-GATE.svg) · [Small-study design canvas](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-03-SMALL-STUDY-DESIGN-CANVAS.svg)
 - **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-03-PENDING-WORK.md)
+- **Read-back:** The final learner Markdown and both standalone SVGs were fetched from main. Both SVG elements passed a basic tag-balance check, and both relative Markdown image references were confirmed. This is structural checking, not visual rendering or browser approval.
 - **Review:** Source verification, qualified fiqh/Hadith review, modern research-methods review, educational/safeguarding/Urdu proofing and visual/accessibility QA remain open. No DOCX/PDF or platform integration is claimed.
 
 ### Chapters 04–16
