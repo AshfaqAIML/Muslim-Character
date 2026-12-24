@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E04
 
-This is the E04 course architecture and manuscript workspace. **Chapters 01–07 now have initial Urdu-first working packages**; Chapters 08–18 remain at outline stage. The package is a working draft only: it has not been source-verified, reviewed or approved for publication.
+This is the E04 course architecture and manuscript workspace. **Chapters 01–08 now have initial Urdu-first working packages**; Chapters 09–18 remain at outline stage. The package is a working draft only: it has not been source-verified, reviewed or approved for publication.
 
 ## Documents
 
@@ -22,7 +22,7 @@ This is the E04 course architecture and manuscript workspace. **Chapters 01–07
 - [Pending-work checklist](books/VOLUME-01/chapters/CHAPTER-01-UNDERSTANDING-CIVILISATION/PENDING-WORK.md)
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 
-**Progress:** 7/18 learner working manuscripts, 7/18 instructor answer keys, 7/18 preliminary source registers, 14 SVG source assets; 0 approved manuscripts. Source collation, specialist and educational review, Urdu proofing, SVG inspection, DOCX/PDF, LMS and publication gates remain open.
+**Progress:** 8/18 learner working manuscripts, 8/18 instructor answer keys, 8/18 preliminary source registers, 16 SVG source assets; 0 approved manuscripts. Source collation, specialist and educational review, Urdu proofing, SVG inspection, DOCX/PDF, LMS and publication gates remain open.
 
 ## Chapter 02 — The Foundations of Islamic Civilisation
 
@@ -154,12 +154,25 @@ This chapter covers the historical development of mathematics and algebra, al-Kh
 
 **Status:** Three-part, twelve-lesson initial Urdu-first working package committed. All 32 source leads remain UNVERIFIED; history-of-medicine, hospital, manuscript, pharmacology, technical, educational, Urdu, accessibility and publication reviews remain open. No DOCX/PDF or LMS integration is claimed.
 
+## Chapter 08 — Optics and Physics
+
+- [Standalone chapter README](books/VOLUME-02/chapters/CHAPTER-08-OPTICS-AND-PHYSICS/README.md)
+- [Book plan and detailed contents](books/VOLUME-02/chapters/CHAPTER-08-OPTICS-AND-PHYSICS/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition — three Parts, twelve lessons](books/VOLUME-02/chapters/CHAPTER-08-OPTICS-AND-PHYSICS/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Instructor guide and answer key](books/VOLUME-02/chapters/CHAPTER-08-OPTICS-AND-PHYSICS/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source and verification register](books/VOLUME-02/chapters/CHAPTER-08-OPTICS-AND-PHYSICS/SOURCE-REGISTER.md) — all 32 entries UNVERIFIED
+- [Pending-work checklist](books/VOLUME-02/chapters/CHAPTER-08-OPTICS-AND-PHYSICS/PENDING-WORK.md)
+- [Optics transmission map](books/VOLUME-02/chapters/CHAPTER-08-OPTICS-AND-PHYSICS/VISUAL-OPTICS-TRANSMISSION-MAP.svg)
+- [Al-Jazari machine gallery schematic](books/VOLUME-02/chapters/CHAPTER-08-OPTICS-AND-PHYSICS/VISUAL-AL-JAZARI-MACHINE-GALLERY.svg)
+
+**Status:** Three-part, twelve-lesson Urdu-first initial working package committed. All 32 source leads remain UNVERIFIED; history-of-optics, medieval mechanics, Latin manuscript transmission, specialist, Urdu, educational, accessibility and publication reviews remain OPEN. SVG render/accessibility checks are pending. No DOCX/PDF or LMS integration is claimed.
+
 ## Quick facts
 
 - Core textbook: *The Islamic Civilisation: Knowledge, Discoveries, Institutions and Human Contributions*
 - Planned volumes: 3 · Planned chapters: 18
 - Target age: 13–25 · Prerequisites: D02 and E01
-- Status: **Initial working packages for Chapters 01–07; Chapters 08–18 remain at outline stage**
+- Status: **Initial working packages for Chapters 01–08; Chapters 09–18 remain at outline stage**
 
 ## How to write a chapter here
 
