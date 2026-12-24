@@ -8,46 +8,46 @@
 </defs>
 <rect width="1600" height="1250" rx="40" fill="url(#bg)"/>
 <rect x="45" y="40" width="1510" height="180" rx="30" fill="url(#head)"/>
-<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="start" direction="rtl" unicode-bidi="plaintext">
  <text x="1490" y="115" font-size="47" font-weight="700" fill="#FFFFFF">خواتین علماء کی تحقیق — ماخذی رہنما</text>
  <text x="1490" y="170" font-size="26" fill="#E4EAF0">اصل ماخذ، جدید تحقیق اور حوالہ جاتی احتیاط</text>
 </g>
 <g filter="url(#shadow)" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl" unicode-bidi="plaintext">
  <rect x="90" y="275" width="680" height="250" rx="24" fill="#FFFFFF"/>
  <rect x="90" y="275" width="16" height="250" rx="8" fill="#708B78"/>
- <text x="730" y="335" text-anchor="end" font-size="30" font-weight="700" fill="#46654D">اصل سوانحی مصادر</text>
- <text x="730" y="390" text-anchor="end" font-size="22" fill="#5D6E60">الذہبی — معجم الشيوخ الكبير</text>
- <text x="730" y="433" text-anchor="end" font-size="22" fill="#5D6E60">ابن حجر — الدرر الكامنة</text>
- <text x="730" y="485" text-anchor="end" font-size="18" fill="#78867B">استعمال: نام، اساتذہ، شاگرد، وفات اور سماع</text>
+ <text x="730" y="335" text-anchor="start" font-size="30" font-weight="700" fill="#46654D">اصل سوانحی مصادر</text>
+ <text x="730" y="390" text-anchor="start" font-size="22" fill="#5D6E60">الذہبی — معجم الشيوخ الكبير</text>
+ <text x="730" y="433" text-anchor="start" font-size="22" fill="#5D6E60">ابن حجر — الدرر الكامنة</text>
+ <text x="730" y="485" text-anchor="start" font-size="18" fill="#78867B">استعمال: نام، اساتذہ، شاگرد، وفات اور سماع</text>
 
  <rect x="830" y="275" width="680" height="250" rx="24" fill="#FFFFFF"/>
  <rect x="830" y="275" width="16" height="250" rx="8" fill="#A27B51"/>
- <text x="1470" y="335" text-anchor="end" font-size="30" font-weight="700" fill="#785C36">فقہی طبقات اور قانونی ریکارڈ</text>
- <text x="1470" y="390" text-anchor="end" font-size="22" fill="#6F624F">القرشی — الجواهر المضية</text>
- <text x="1470" y="433" text-anchor="end" font-size="22" fill="#6F624F">طبقات الحنفية — فاطمہ السمرقندی</text>
- <text x="1470" y="485" text-anchor="end" font-size="18" fill="#897A68">استعمال: فقہی تعلیم، فتویٰ اور علمی نسبت</text>
+ <text x="1470" y="335" text-anchor="start" font-size="30" font-weight="700" fill="#785C36">فقہی طبقات اور قانونی ریکارڈ</text>
+ <text x="1470" y="390" text-anchor="start" font-size="22" fill="#6F624F">القرشی — الجواهر المضية</text>
+ <text x="1470" y="433" text-anchor="start" font-size="22" fill="#6F624F">طبقات الحنفية — فاطمہ السمرقندی</text>
+ <text x="1470" y="485" text-anchor="start" font-size="18" fill="#897A68">استعمال: فقہی تعلیم، فتویٰ اور علمی نسبت</text>
 
  <rect x="90" y="565" width="680" height="250" rx="24" fill="#FFFFFF"/>
  <rect x="90" y="565" width="16" height="250" rx="8" fill="#7189A0"/>
- <text x="730" y="625" text-anchor="end" font-size="30" font-weight="700" fill="#4E6983">اجازت، سماع اور تدریس</text>
- <text x="730" y="680" text-anchor="end" font-size="22" fill="#607284">سماع اور اجازت کے اندراجات</text>
- <text x="730" y="723" text-anchor="end" font-size="22" fill="#607284">اساتذہ، شاگرد اور مجالس کی فہرستیں</text>
- <text x="730" y="775" text-anchor="end" font-size="18" fill="#7A8A99">استعمال: علم کی منتقلی کے روابط</text>
+ <text x="730" y="625" text-anchor="start" font-size="30" font-weight="700" fill="#4E6983">اجازت، سماع اور تدریس</text>
+ <text x="730" y="680" text-anchor="start" font-size="22" fill="#607284">سماع اور اجازت کے اندراجات</text>
+ <text x="730" y="723" text-anchor="start" font-size="22" fill="#607284">اساتذہ، شاگرد اور مجالس کی فہرستیں</text>
+ <text x="730" y="775" text-anchor="start" font-size="18" fill="#7A8A99">استعمال: علم کی منتقلی کے روابط</text>
 
  <rect x="830" y="565" width="680" height="250" rx="24" fill="#FFFFFF"/>
  <rect x="830" y="565" width="16" height="250" rx="8" fill="#8876A0"/>
- <text x="1470" y="625" text-anchor="end" font-size="30" font-weight="700" fill="#66577F">خواتین کی اپنی تصانیف</text>
- <text x="1470" y="680" text-anchor="end" font-size="22" fill="#6D6680">عائشہ الباعونیہ — الفتح المبين</text>
- <text x="1470" y="723" text-anchor="end" font-size="22" fill="#6D6680">نثر، شاعری اور روحانی تحریریں</text>
- <text x="1470" y="775" text-anchor="end" font-size="18" fill="#888097">استعمال: اصل متن، مخطوطہ اور اسلوب</text>
+ <text x="1470" y="625" text-anchor="start" font-size="30" font-weight="700" fill="#66577F">خواتین کی اپنی تصانیف</text>
+ <text x="1470" y="680" text-anchor="start" font-size="22" fill="#6D6680">عائشہ الباعونیہ — الفتح المبين</text>
+ <text x="1470" y="723" text-anchor="start" font-size="22" fill="#6D6680">نثر، شاعری اور روحانی تحریریں</text>
+ <text x="1470" y="775" text-anchor="start" font-size="18" fill="#888097">استعمال: اصل متن، مخطوطہ اور اسلوب</text>
 </g>
 <rect x="90" y="855" width="1420" height="235" rx="25" fill="#FFFFFF" stroke="#84949A" stroke-width="2" filter="url(#shadow)"/>
-<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="start" direction="rtl" unicode-bidi="plaintext">
  <text x="1460" y="915" font-size="30" font-weight="700" fill="#405862">جدید علمی مطالعے</text>
  <text x="1460" y="968" font-size="22" fill="#53666F">Asma Sayeed — خواتین کی حدیثی روایت اور تاریخی تبدیلیاں</text>
  <text x="1460" y="1012" font-size="22" fill="#53666F">Th. Emil Homerin — عائشہ الباعونیہ کی سوانح اور تصانیف</text>
  <text x="1460" y="1056" font-size="22" fill="#53666F">Wilferd Madelung — علاء الدین السمرقندی اور فاطمہ کی فقہی نسبت</text>
 </g>
 <rect x="90" y="1125" width="1420" height="85" rx="18" fill="#F4EFE2" stroke="#B49B66" stroke-width="2"/>
-<text x="1460" y="1178" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-size="21" fill="#705A32">اصول: ہر دعوے کے لیے اصل ماخذ، درست سیاق، مطبوعہ ایڈیشن اور واضح حدِ ثبوت درج کریں۔</text>
+<text x="1460" y="1178" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-size="21" fill="#705A32">اصول: ہر دعوے کے لیے اصل ماخذ، درست سیاق، مطبوعہ ایڈیشن اور واضح حدِ ثبوت درج کریں۔</text>
 </svg>
