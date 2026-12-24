@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 9
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial editorial package committed.** A seven-file Urdu-first working package is available in the Volume II chapter workspace. This is not scholarly approval or publication release. All 30 source-register entries remain UNVERIFIED; exact-edition collation, historical/legal specialist review, Urdu proofreading and educational review remain pending.
 
 ## Chapter Purpose
 
@@ -79,6 +79,17 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
+
+## Current Package Links
+
+- [Urdu-first learner manuscript](../chapters/CHAPTER-09-THE-COLONIAL-PERIOD-AND-CHANGING-INSTITUTIONS.md)
+- [Separate instructor answer key](../chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source and verification register](../chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md) — all 30 entries UNVERIFIED
+- [Chapter production README](../chapters/CHAPTER-09-README.md)
+- [Pending-work checklist](../chapters/pending-work/CHAPTER-09-PENDING-WORK.md)
+- [Colonial transformation map](../chapters/visuals/CHAPTER-09-COLONIAL-TRANSFORMATION-MAP.svg)
+- [Institutional change matrix](../chapters/visuals/CHAPTER-09-INSTITUTIONAL-CHANGE-MATRIX.svg)
+
 ## Assessment Plan
 
 - **Knowledge questions:** based on the chapter's key terms and facts.
@@ -89,12 +100,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Full manuscript: Initial Urdu-first draft committed; specialist/source review pending
+- Source collation: 10 primary/contemporary candidates and 20 secondary/research leads registered; all UNVERIFIED
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
 - Publication: Not started
+
+## Current Package Status
+
+Initial Urdu-first package committed. Historical and legal source collation, specialist review, Urdu proofreading, educational review, SVG parser/render checks, DOCX/PDF production, LMS integration and publication approval remain pending. No scholarly approval is implied.
 
 ## Editorial Notes
 
