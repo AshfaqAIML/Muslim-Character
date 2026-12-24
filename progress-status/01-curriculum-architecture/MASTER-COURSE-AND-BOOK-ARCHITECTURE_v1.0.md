@@ -8,10 +8,7 @@ Generated: 18 December 2026 · Sources: Master Curriculum Catalogue v1.0, Books 
 Manpuscript Catalogue v1.0, Age-Based Pathways v1.0, plus the architecture proposals
 recorded in the inspection report (decisions D-01…D-06).
 
-> **Honesty rule.** Everything below is architecture and outlines. A planned book is not
-> a manuscript; an outline is not a chapter; no religious content below has been verified
-> or approved by qualified scholars. Chapter titles are quoted verbatim from the Master
-> Curriculum Catalogue and are not changed by this architecture.
+> **Honesty rule.** This file is the curriculum architecture and outline index. Some courses may also have separately identified initial working manuscript packages; a draft is not an approved chapter. No religious content is treated as verified or approved by qualified scholars unless a separate review record explicitly establishes that status. Chapter titles are quoted verbatim from the Master Curriculum Catalogue and are not changed by this architecture.
 
 ## Programme totals
 
@@ -80,7 +77,7 @@ recorded in the inspection report (decisions D-01…D-06).
 | E04 | Islamic Civilisation: Knowledge, Institutions, Arts and Achievements | 3 | 18 | 18 outline files | Chapters 01–13 initial Urdu-first working packages; 13/18, 0 approved | [courses/E04-ISLAMIC-CIVILISATION-KNOWLEDGE-INSTITUTIONS-ARTS-AND-ACHIEVEMENTS](../../courses/E04-ISLAMIC-CIVILISATION-KNOWLEDGE-INSTITUTIONS-ARTS-AND-ACHIEVEMENTS/COURSE-ARCHITECTURE_v1.0.md) | [Vol I](../../courses/E04-ISLAMIC-CIVILISATION-KNOWLEDGE-INSTITUTIONS-ARTS-AND-ACHIEVEMENTS/books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md), [Vol II](../../courses/E04-ISLAMIC-CIVILISATION-KNOWLEDGE-INSTITUTIONS-ARTS-AND-ACHIEVEMENTS/books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md), [Vol III](../../courses/E04-ISLAMIC-CIVILISATION-KNOWLEDGE-INSTITUTIONS-ARTS-AND-ACHIEVEMENTS/books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
 | E05 | Muslim Scholars and Intellectual Heritage: Men and Women of Knowledge | 3 | 19 | 19 outline files | None — planned | [courses/E05-MUSLIM-SCHOLARS-AND-INTELLECTUAL-HERITAGE-MEN-AND-WOMEN-OF-KNOWLEDGE](../../courses/E05-MUSLIM-SCHOLARS-AND-INTELLECTUAL-HERITAGE-MEN-AND-WOMEN-OF-KNOWLEDGE/COURSE-ARCHITECTURE_v1.0.md) | [Vol I](../../courses/E05-MUSLIM-SCHOLARS-AND-INTELLECTUAL-HERITAGE-MEN-AND-WOMEN-OF-KNOWLEDGE/books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md), [Vol II](../../courses/E05-MUSLIM-SCHOLARS-AND-INTELLECTUAL-HERITAGE-MEN-AND-WOMEN-OF-KNOWLEDGE/books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md), [Vol III](../../courses/E05-MUSLIM-SCHOLARS-AND-INTELLECTUAL-HERITAGE-MEN-AND-WOMEN-OF-KNOWLEDGE/books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
 | E06 | Islamic Leadership, Governance, Justice and Public Responsibility | 1 | 16 | 16 outline files | None — planned | [courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/COURSE-ARCHITECTURE_v1.0.md) | [Vol I](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
-| E07 | Building the Future: Service, Innovation and Responsibility | 1 | 16 | 16 outline files | None — planned | [courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/COURSE-ARCHITECTURE_v1.0.md) | [Vol I](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
+| E07 | Building the Future: Service, Innovation and Responsibility | 1 | 16 | 16 outline files | 2 initial chapter draft packages; 14 outline-only; 0 approved | [courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/COURSE-ARCHITECTURE_v1.0.md) | [Vol I](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
 
 ## Pathway Editions
 

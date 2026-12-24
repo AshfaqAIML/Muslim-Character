@@ -1,0 +1,63 @@
+# E07 — Course Progress Tracker
+## Building the Future: Service, Innovation and Responsibility
+
+**Last updated:** 24 December 2026  
+**Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
+**Current frontier:** Chapter 02 — The Muslim Responsibility Towards Humanity  
+**Next chapter in syllabus order:** Chapter 03 — Knowledge, Research and Innovation
+
+## Production status
+
+| Deliverable | Current count | Status |
+|---|---:|---|
+| Official chapter outlines | 16/16 | Preserved; syllabus order unchanged |
+| Initial learner manuscript packages | 2/16 | Chapters 01–02 committed |
+| Separate instructor answer keys | 2/16 | Chapters 01–02 committed |
+| Preliminary source registers | 2/16 | All entries UNVERIFIED |
+| Standalone SVG source assets | 4 | Two per drafted chapter |
+| Approved manuscripts | 0/16 | No approval claimed |
+| DOCX/PDF learner editions | 0 | Not produced |
+| DOCX/PDF instructor editions | 0 | Not produced |
+| Browser/print/assistive visual QA | 0/2 chapters | Pending |
+| Learning-platform integration | 0/2 chapters | Not claimed |
+
+## Chapter frontier
+
+### Chapter 01 — What Does It Mean to Build the Future?
+
+- **Status:** Initial Urdu-first editorial working package.
+- **Commit:** [7b2be64227348cb636074f96bf6a3836832c33f0](https://github.com/AshfaqAIML/Muslim-Character/commit/7b2be64227348cb636074f96bf6a3836832c33f0)
+- **Package:** [Chapter 01 README](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-01-README.md)
+- **Review:** All source, scholarly, educational, safeguarding, language, accessibility and publication gates remain open.
+
+### Chapter 02 — The Muslim Responsibility Towards Humanity
+
+- **Status:** Initial Urdu-first editorial working package; follows the controlling outline's three topics.
+- **Commit:** [3cae0c2515e13197f37810fc633d1b9f91b75fe7](https://github.com/AshfaqAIML/Muslim-Character/commit/3cae0c2515e13197f37810fc633d1b9f91b75fe7)
+- **Learner manuscript:** [Chapter 02](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-02-THE-MUSLIM-RESPONSIBILITY-TOWARDS-HUMANITY.md)
+- **Package README:** [Chapter 02 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-02-README.md)
+- **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- **Visuals:** [Service-field intersection](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-02-SERVICE-FIELD-INTERSECTION.svg) · [Discernment worksheet](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-02-SERVICE-FIELD-DISCERNMENT-SHEET.svg)
+- **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-02-PENDING-WORK.md)
+- **Read-back:** All 10 chapter/package/index/outline files were fetched from main after the commit. Both SVG tag structures were checked for balanced elements. The learner Markdown contains both relative image references. This was not a visual render or browser approval.
+- **Review:** All religious source entries remain UNVERIFIED. Historical claims are framed as research categories, not verified case studies. DOCX/PDF and platform integration are not claimed.
+
+### Chapters 03–16
+
+Outline-only. Generate one complete chapter package at a time, in syllabus order, after reading its controlling outline and the current course architecture.
+
+## Open course-level decisions
+
+- **D-03 — Chapter-to-volume allocation:** OPEN; do not claim Volume I allocation is curriculum-owner approved.
+- **D-04 — Three-Part grouping:** OPEN; do not claim the grouping is approved.
+- Selected printed Mushaf, Urdu translation and tafsir editions: not locked.
+- Hadith printed editions and numbering systems: not locked.
+- Named scholarly reviewers: not assigned in this tracker.
+- Development-studies and ethical-entrepreneurship reading list: requires assembly and review.
+
+## Required gates before publication
+
+Source collation; qualified religious/Hadith review; historical and technical evidence review; educational review; safeguarding/privacy review; Urdu/Arabic proofreading; SVG/XML rendering in browser and print; accessibility review; separate learner and instructor DOCX/PDF production; learning-platform integration; independent editorial and publication approval.
+
+**No item is marked approved by this progress tracker. A coding agent cannot self-approve religious content.**
