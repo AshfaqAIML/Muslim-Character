@@ -1,0 +1,34 @@
+name: SVG Visual QA — Batch 002 (A05–A08)
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/svg-visual-qa-batch-002.yml"
+      - "scripts/qa/render_svg_batch_002.py"
+      - "courses/A05-*/**/*.svg"
+      - "courses/A06-*/**/*.svg"
+      - "courses/A07-*/**/*.svg"
+      - "courses/A08-*/**/*.svg"
+permissions:
+  contents: read
+jobs:
+  render-and-package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Install Inkscape and Arabic fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y inkscape fonts-noto-core fonts-noto-extra python3-pil
+          fc-cache -f
+      - name: Render SVG batch and create contact sheets
+        run: python3 scripts/qa/render_svg_batch_002.py
+      - name: Upload full renders, contact sheets and manifest
+        uses: actions/upload-artifact@v4
+        with:
+          name: svg-visual-qa-batch-002
+          path: qa-output/svg-batch-002/
+          if-no-files-found: error
+          retention-days: 14
