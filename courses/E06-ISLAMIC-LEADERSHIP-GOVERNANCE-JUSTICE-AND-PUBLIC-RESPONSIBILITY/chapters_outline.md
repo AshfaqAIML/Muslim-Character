@@ -403,7 +403,7 @@ Why it belongs here: the chapter carries its part's purpose — leadership in qu
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Foundations of Islamic Governance (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working draft committed; all review gates remain OPEN.
 
 **Educational purpose**
 
@@ -473,7 +473,7 @@ Why it belongs here: the chapter carries its part's purpose — leadership in qu
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: E07 (Leadership and the future).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: learner manuscript, instructor key, preliminary source register and two SVG working assets committed; all source entries UNVERIFIED; scholarly review — OPEN; educational review — OPEN; editorial review — OPEN; SVG rendering/accessibility — OPEN; publication — OPEN.
 
 ---
 

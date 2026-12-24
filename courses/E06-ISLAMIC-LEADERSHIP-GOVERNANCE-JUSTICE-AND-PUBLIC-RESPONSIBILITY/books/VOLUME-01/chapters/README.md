@@ -12,7 +12,7 @@
 | 01 | What Is Leadership? | Prior handoff reports a prepared local package; not found in current master-branch read-back | Not yet integrated | Not yet integrated |
 | 02 | Leadership as Amanah | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-02-LEADERSHIP-AS-AMANAH.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) |
 | 03 | Justice and Fairness | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-03-JUSTICE-AND-FAIRNESS.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) |
-| 04 | Shura and Consultation | Outline only | — | — |
+| 04 | Shura and Consultation | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-04-SHURA-AND-CONSULTATION.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) |
 | 05 | Accountability and Public Trust | Outline only | — | — |
 | 06 | The Prophetic Model of Leadership | Outline only | — | — |
 | 07 | Leadership of the Rashidun Caliphs | Outline only | — | — |
@@ -71,5 +71,30 @@ The letter attributed to Umar ibn al-Khattab to Abu Musa al-Ash'ari is recorded 
 - Instructor key: initial draft committed.
 - Preliminary source register: committed; all entries UNVERIFIED.
 - Original SVG working visuals: 2.
+- Approved manuscripts: 0.
+- DOCX/PDF and website/CMS integration: not performed.
+
+
+## Chapter 04 deliverables
+
+- Learner manuscript: CHAPTER-04-SHURA-AND-CONSULTATION.md
+- Instructor answer key: answer-keys/CHAPTER-04-ANSWER-KEY.md
+- Preliminary source register: source-registers/CHAPTER-04-SOURCE-REGISTER.md
+- Visuals: visuals/CHAPTER-04-SHURA-CONSULTATION-CIRCLE.svg and visuals/CHAPTER-04-SHURA-SESSION-AGENDA.svg
+- Package README: CHAPTER-04-README.md
+- Pending-work checklist: pending-work/CHAPTER-04-PENDING-WORK.md
+
+## Chapter 04 scope controls
+
+Chapter 04 introduces shura as an ethical and practical consultation method. It develops Qur'anic source leads 42:38, 3:159 and the narrowly scoped family example 2:233. The Badr consultation report in Musnad Ahmad is kept distinct from Sahih al-Bukhari 3952, a separate report concerning al-Miqdad's statement of support. The Uhud consultation narrative is treated as a sīrah/historical source lead, not assigned a hadith grade.
+
+The chapter does not equate shura with mandatory majority voting in every matter, nor claim that one modern constitutional structure is prescribed by the chapter's Qur'anic references. Family-law detail remains with C04. All sources remain UNVERIFIED pending print collation and specialist review.
+
+## Chapter 04 production state
+
+- Learner manuscript: initial Urdu-first working draft committed.
+- Instructor key: initial draft committed.
+- Preliminary source register: committed; all entries UNVERIFIED.
+- Original SVG working visuals: 2; both embedded in the learner manuscript.
 - Approved manuscripts: 0.
 - DOCX/PDF and website/CMS integration: not performed.

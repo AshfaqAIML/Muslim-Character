@@ -3815,3 +3815,23 @@ Initial Urdu-first working package committed on 25 December 2026.
 **Scope and source cautions:** The manuscript develops justice through Qur'an 57:25, 4:135, 5:8, 16:90 and 49:9, plus Hadith locator leads for the just ruler, just decision-makers, oppression and a specific child-gift case. All sources remain UNVERIFIED pending printed-source collation. No Arabic or translated religious quotation is reproduced. The letter attributed to Umar ibn al-Khattab to Abu Musa al-Ash'ari is a historical source lead only; no direct quote is included. The outline phrase “dawn prayer's imagery of the just ruler's gathering” remains unresolved and is not presented as a Hadith. Sahih Muslim 1827 is a separate, traceable locator and is not conflated with that phrase. The child-gift report is not treated as a complete ruling on inheritance, maintenance or all family financial questions.
 
 **Current gate state:** Qur'an/Hadith printed-source collation, tafsir/Hadith/history of Islamic judiciary specialist review, relevant Hanafi fiqh review of family applications, educational review, Urdu/Arabic proofreading, safeguarding review, SVG browser/mobile/print/accessibility checks and publication review remain OPEN. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed. Approved manuscripts: 0.
+
+
+### E06 — Chapter 04 initial Urdu-first working package — 25 December 2026
+
+**Shura and Consultation — شوریٰ اور مشاورت** has an initial learner manuscript, separate instructor answer key, preliminary source register, two original SVGs, package README and pending-work checklist committed on main.
+
+**Package files**
+- [Learner manuscript](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-04-SHURA-AND-CONSULTATION.md)
+- [Instructor answer key](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Preliminary source register](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
+- [Shura circle SVG](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-04-SHURA-CONSULTATION-CIRCLE.svg)
+- [Session agenda SVG](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-04-SHURA-SESSION-AGENDA.svg)
+- [Package README](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-04-README.md)
+- [Pending-work checklist](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-04-PENDING-WORK.md)
+
+**Scope and source cautions:** Qur'an 42:38, 3:159 and 2:233 are used as source leads only; print collation and tafsir review remain open. The Badr consultation report locator in Musnad Ahmad is kept distinct from Sahih al-Bukhari 3952, a separate report on al-Miqdad's support statement. The Uhud consultation account is labelled as a sīrah/historical report from the Ibn Ishaq/Ibn Hisham tradition, not as a graded hadith. Family consultation is limited to the particular 2:233 weaning context and C04 boundary. Shura is not equated with mandatory majority voting in all cases or a specific modern constitutional system. All sources remain UNVERIFIED.
+
+**Current gates:** Qur'an and Hadith print collation, Hadith takhrij, sīrah recension/history review, tafsir/classical fiqh review, specialist governance review, educational review, Urdu proofreading, safeguarding/privacy review, SVG browser RTL/mobile/print/accessibility inspection, DOCX/PDF generation, website/CMS integration and publication review remain OPEN. The two SVG files are embedded inline in the learner manuscript; visual approval has not been claimed.
+
+**E06 repository baseline after Chapter 04:** 3/16 learner manuscripts; 3/16 instructor keys; 3/16 preliminary source registers; 6 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until its earlier handoff package is integrated and read back. D-03 and D-04 curriculum-owner decisions remain open.

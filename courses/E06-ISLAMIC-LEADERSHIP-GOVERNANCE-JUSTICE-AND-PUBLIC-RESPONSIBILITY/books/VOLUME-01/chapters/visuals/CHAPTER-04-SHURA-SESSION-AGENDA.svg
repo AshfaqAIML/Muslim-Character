@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1320" viewBox="0 0 1000 1320" role="img" aria-labelledby="title desc">
+  <title id="title">مشاورتی نشست کی ایجنڈا ورک شیٹ</title>
+  <desc id="desc" lang="ur">قابلِ طباعت ورک شیٹ جس میں نشست کا مقصد، شرکاء، معلومات، متبادل، اختلافی نکات، فیصلہ، ذمہ دار افراد اور جائزہ تاریخ درج کی جا سکتی ہے۔</desc>
+  <defs><style>
+    .h{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:36px;font-weight:700;fill:#17364b}
+    .sub{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:18px;fill:#526a7b}
+    .lab{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:23px;font-weight:700;fill:#17364b}
+    .hint{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:16px;fill:#718493}
+    .num{font-family:Arial,sans-serif;font-size:17px;font-weight:700;fill:#fff}
+    .card{fill:#fff;stroke:#c5d2dc;stroke-width:2}.rule{stroke:#d7e0e7;stroke-width:2}
+    .rtl{direction:rtl;unicode-bidi:plaintext;text-anchor:end}
+  </style></defs>
+  <rect width="1000" height="1320" rx="26" fill="#f4f7fa"/>
+  <text x="500" y="72" class="h" direction="rtl" unicode-bidi="plaintext" text-anchor="middle">مشاورتی نشست — ایجنڈا ورک شیٹ</text>
+  <text x="500" y="108" class="sub" direction="rtl" unicode-bidi="plaintext" text-anchor="middle">ہر نشست سے پہلے مقصد، معلومات اور فیصلہ کا اختیار واضح کریں</text>
+  <rect x="55" y="145" width="890" height="95" rx="16" class="card"/>
+  <text x="900" y="181" class="lab rtl">تاریخ اور نشست کا وقت</text><line x1="85" y1="212" x2="900" y2="212" class="rule"/>
+  <rect x="55" y="260" width="890" height="145" rx="16" class="card"/>
+  <circle cx="90" cy="295" r="20" fill="#245d70"/><text x="90" y="301" class="num" text-anchor="middle">1</text>
+  <text x="900" y="305" class="lab rtl">مقصد اور مطلوبہ فیصلہ</text><text x="900" y="338" class="hint rtl">ہم آج کس سوال کا جواب تلاش کر رہے ہیں؟</text><line x1="85" y1="370" x2="900" y2="370" class="rule"/>
+  <rect x="55" y="425" width="890" height="125" rx="16" class="card"/>
+  <circle cx="90" cy="460" r="20" fill="#245d70"/><text x="90" y="466" class="num" text-anchor="middle">2</text>
+  <text x="900" y="470" class="lab rtl">شرکاء اور ان کا متعلقہ کردار</text><text x="900" y="505" class="hint rtl">متاثرہ افراد، ماہرین، عمل درآمد کرنے والے</text><line x1="85" y1="528" x2="900" y2="528" class="rule"/>
+  <rect x="55" y="570" width="890" height="125" rx="16" class="card"/>
+  <circle cx="90" cy="605" r="20" fill="#245d70"/><text x="90" y="611" class="num" text-anchor="middle">3</text>
+  <text x="900" y="615" class="lab rtl">معلومات، شواہد اور نامعلوم پہلو</text><text x="900" y="650" class="hint rtl">کون سی معلومات موجود ہیں؟ کیا مزید جاننا ہے؟</text><line x1="85" y1="673" x2="900" y2="673" class="rule"/>
+  <rect x="55" y="715" width="890" height="125" rx="16" class="card"/>
+  <circle cx="90" cy="750" r="20" fill="#b36b37"/><text x="90" y="756" class="num" text-anchor="middle">4</text>
+  <text x="900" y="760" class="lab rtl">متبادل اور ممکنہ نتائج</text><text x="900" y="795" class="hint rtl">کم از کم دو یا تین قابلِ عمل راستے</text><line x1="85" y1="818" x2="900" y2="818" class="rule"/>
+  <rect x="55" y="860" width="890" height="125" rx="16" class="card"/>
+  <circle cx="90" cy="895" r="20" fill="#b36b37"/><text x="90" y="901" class="num" text-anchor="middle">5</text>
+  <text x="900" y="905" class="lab rtl">اعتراضات، اختلاف اور خطرات</text><text x="900" y="940" class="hint rtl">کس اہم زاویے یا نقصان پر مزید غور ضروری ہے؟</text><line x1="85" y1="963" x2="900" y2="963" class="rule"/>
+  <rect x="55" y="1005" width="890" height="125" rx="16" class="card"/>
+  <circle cx="90" cy="1040" r="20" fill="#2f765d"/><text x="90" y="1046" class="num" text-anchor="middle">6</text>
+  <text x="900" y="1050" class="lab rtl">فیصلہ، وجہ اور مجاز ذمہ دار</text><text x="900" y="1085" class="hint rtl">کون فیصلہ کرے گا؟ اس کی وضاحت کیا ہے؟</text><line x1="85" y1="1108" x2="900" y2="1108" class="rule"/>
+  <rect x="55" y="1150" width="890" height="125" rx="16" class="card"/>
+  <circle cx="90" cy="1185" r="20" fill="#2f765d"/><text x="90" y="1191" class="num" text-anchor="middle">7</text>
+  <text x="900" y="1195" class="lab rtl">اقدام، ذمہ دار فرد اور جائزہ تاریخ</text><text x="900" y="1230" class="hint rtl">اگلا قدم کب اور کس کے ذریعے مکمل ہوگا؟</text><line x1="85" y1="1253" x2="900" y2="1253" class="rule"/>
+</svg>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">شوریٰ کا مشاورتی دائرہ</title>
+  <desc id="desc" lang="ur">یہ تعلیمی خاکہ شوریٰ کے چھ مربوط حصے دکھاتا ہے: مقصد واضح کرنا، متعلقہ افراد کی شناخت، معلومات جمع کرنا، اختلاف سننا، فیصلہ و وضاحت، پھر عمل اور جائزہ۔</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f8fb"/><stop offset="1" stop-color="#e9eef5"/></linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#183b56"/><stop offset="1" stop-color="#245d70"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#668096"/></marker>
+    <style>
+      .h{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:38px;font-weight:700;fill:#183448}
+      .sub{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:19px;fill:#526a7b}
+      .label{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:24px;font-weight:700;fill:#183448}
+      .small{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:17px;fill:#40596b}
+      .core{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;font-size:42px;font-weight:700;fill:#ffffff}
+      .num{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#ffffff}
+      .rtl{direction:rtl;unicode-bidi:plaintext;text-anchor:middle}
+      .card{fill:#ffffff;stroke:#bfd0dc;stroke-width:2}
+      .line{fill:none;stroke:#668096;stroke-width:4;stroke-linecap:round;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="900" rx="28" fill="url(#bg)"/>
+  <text x="600" y="76" class="h rtl">شوریٰ کا مشاورتی دائرہ</text>
+  <text x="600" y="116" class="sub rtl">رائے جمع کرنا، دلیل سننا، ذمہ دارانہ فیصلہ</text>
+  <rect x="75" y="165" width="310" height="155" rx="22" class="card"/>
+  <circle cx="108" cy="198" r="19" fill="#245d70"/><text x="108" y="205" class="num" text-anchor="middle">1</text>
+  <text x="230" y="236" class="label rtl">مقصد واضح کریں</text><text x="230" y="274" class="small rtl">اصل فیصلہ اور حد متعین کریں</text>
+  <rect x="445" y="165" width="310" height="155" rx="22" class="card"/>
+  <circle cx="478" cy="198" r="19" fill="#245d70"/><text x="478" y="205" class="num" text-anchor="middle">2</text>
+  <text x="600" y="236" class="label rtl">متعلقہ افراد</text><text x="600" y="274" class="small rtl">متاثرین اور اہلِ اختصاص</text>
+  <rect x="815" y="165" width="310" height="155" rx="22" class="card"/>
+  <circle cx="848" cy="198" r="19" fill="#245d70"/><text x="848" y="205" class="num" text-anchor="middle">3</text>
+  <text x="970" y="236" class="label rtl">معلومات و دلیل</text><text x="970" y="274" class="small rtl">حقائق، پابندیاں اور خطرات</text>
+  <path d="M230 320 L230 372 L455 372" class="line"/><path d="M600 320 L600 372" class="line"/><path d="M970 320 L970 372 L745 372" class="line"/>
+  <rect x="390" y="400" width="420" height="155" rx="34" fill="url(#core)"/>
+  <text x="600" y="468" class="core rtl">شوریٰ</text><text x="600" y="510" class="small rtl" style="fill:#e8f1f5">سننا • غور کرنا • دلیل کا جائزہ</text>
+  <path d="M600 555 L600 610" class="line"/><path d="M600 610 L230 610 L230 668" class="line"/><path d="M600 610 L600 668" class="line"/><path d="M600 610 L970 610 L970 668" class="line"/>
+  <rect x="75" y="685" width="310" height="145" rx="22" class="card"/>
+  <circle cx="108" cy="718" r="19" fill="#b36b37"/><text x="108" y="725" class="num" text-anchor="middle">4</text>
+  <text x="230" y="756" class="label rtl">اختلاف سنیں</text><text x="230" y="794" class="small rtl">اعتراض اور متبادل درج کریں</text>
+  <rect x="445" y="685" width="310" height="145" rx="22" class="card"/>
+  <circle cx="478" cy="718" r="19" fill="#b36b37"/><text x="478" y="725" class="num" text-anchor="middle">5</text>
+  <text x="600" y="756" class="label rtl">فیصلہ و وضاحت</text><text x="600" y="794" class="small rtl">مجاز ذمہ دار وجہ بتائے</text>
+  <rect x="815" y="685" width="310" height="145" rx="22" class="card"/>
+  <circle cx="848" cy="718" r="19" fill="#b36b37"/><text x="848" y="725" class="num" text-anchor="middle">6</text>
+  <text x="970" y="756" class="label rtl">عمل اور جائزہ</text><text x="970" y="794" class="small rtl">ذمہ دار، تاریخ، نتیجہ</text>
+</svg>

@@ -1,3 +1,15 @@
+## 25 December 2026 — E06 Chapter 04 initial Urdu-first working package
+
+- Added **Shura and Consultation (شوریٰ اور مشاورت)** as a learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working visuals: **Shura Consultation Circle** and **Session Agenda Worksheet**. Both SVGs are stored under `visuals/` and embedded inline at the relevant points in the learner manuscript.
+- Followed the controlling outline: Qur'anic foundations (42:38; 3:159), documented consultation leads from Badr and Uhud, humility and wisdom in consultation, family consultation within the narrow 2:233 weaning context (with C04 boundary), organisational boards, public consultation mechanisms, consultation calendars, ask-before-decide practice and receiving unwelcome counsel.
+- Kept the Musnad Ahmad Badr consultation locator separate from Sahih al-Bukhari 3952, a distinct report concerning al-Miqdad's statement of support. Treated the Uhud account as a sīrah/historical lead through the Ibn Ishaq/Ibn Hisham tradition, not as a hadith with an assigned grade. No unverified Arabic or translated religious quotation is reproduced.
+- The chapter does not equate shura with mandatory majority voting in every matter or claim one modern constitutional system as its complete prescribed form. The source register records all entries as **UNVERIFIED** pending printed-source collation and qualified human review.
+- Updated the Chapter 04 outline status, Volume I chapter index, E06 README and architecture, book specification, consolidated outline, central courses directory, master architecture, architecture tracker, course-status dashboard, central pending-work ledger and changelog.
+- **E06 repository first-draft count after this package:** 3/16 learner manuscripts, 3/16 instructor keys, 3/16 preliminary source registers and 6 SVG working visuals; approved manuscripts: **0**. Chapter 01 remains unintegrated from the earlier handoff and is excluded from the count.
+- Qualified Hanafi/Ahl-e-Sunnat Qur'an/tafsir and fiqh, Hadith/takhrij, sīrah/history, Islamic governance, educational, Urdu/Arabic, safeguarding/privacy, SVG browser RTL/mobile/print/accessibility and publication reviews remain OPEN. No DOCX/PDF or website/CMS integration is claimed. This is an initial working draft, not scholarly approval.
+
+---
+
 ## 23 December 2026 — D08 Chapter 14 initial Urdu-first package and first-draft sequence completion
 
 - Added **Responding to Misrepresentations of Islam (اسلام کے بارے میں غلط بیانیوں کا باوقار جواب)** as an Urdu-first learner manuscript, separate instructor answer key, preliminary source register, chapter README, pending-work checklist and two original non-depictive SVG working visuals: **Misrepresentation Response Cards** and **Witness Checklist**.
