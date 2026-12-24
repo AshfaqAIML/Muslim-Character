@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">عباسی ترجمہ تحریک کے لسانی راستے</title>
+<desc id="desc">ایک عمومی تدریسی نقشہ جو یونانی، سریانی، فارسی پہلوی اور ہندوستانی علمی روایتوں سے عربی علمی ماحول تک منتقلی کے ممکنہ راستے دکھاتا ہے۔ تیر کسی مخصوص کتاب کے قطعی سفر کی نمائندگی نہیں کرتے۔</desc>
+<rect width="1200" height="760" fill="#f7f8fb"/>
+<text x="600" y="58" font-size="32" text-anchor="middle" fill="#18243a" font-family="sans-serif">عباسی ترجمہ تحریک: عمومی لسانی راستے</text>
+<text x="600" y="92" font-size="17" text-anchor="middle" fill="#53627a" font-family="sans-serif">مختلف متون کے راستے مختلف تھے؛ یہ خاکہ ایک عمومی تعلیمی نقشہ ہے۔</text>
+<g fill="#ffffff" stroke="#7184a3" stroke-width="2">
+<rect x="70" y="170" width="230" height="105" rx="18"/><rect x="385" y="170" width="230" height="105" rx="18"/><rect x="70" y="385" width="230" height="105" rx="18"/><rect x="385" y="385" width="230" height="105" rx="18"/>
+<rect x="825" y="270" width="290" height="150" rx="22" stroke="#2b6487" stroke-width="3"/>
+</g>
+<g font-family="sans-serif" text-anchor="middle" fill="#18243a">
+<text x="185" y="212" font-size="25">یونانی</text><text x="185" y="244" font-size="16">طب، منطق، ریاضی، فلسفہ</text>
+<text x="500" y="212" font-size="25">سریانی</text><text x="500" y="244" font-size="16">مترجمین اور علمی متون</text>
+<text x="185" y="427" font-size="25">فارسی / پہلوی</text><text x="185" y="459" font-size="16">درباری، ادبی، علمی مواد</text>
+<text x="500" y="427" font-size="25">سنسکرت / ہندوستانی</text><text x="500" y="459" font-size="16">حساب، فلکیات اور منتخب علوم</text>
+<text x="970" y="325" font-size="29">عربی علمی ماحول</text><text x="970" y="360" font-size="17">ترجمہ، شرح، تصحیح،</text><text x="970" y="386" font-size="17">تدریس اور نئی تصنیف</text>
+</g>
+<g stroke="#477b9c" stroke-width="4" fill="none" stroke-linecap="round">
+<path d="M300 220 C360 220 330 440 385 440" /><path d="M615 220 C735 220 740 300 825 320"/><path d="M615 440 C730 440 750 390 825 370"/><path d="M300 440 C540 560 700 500 825 390"/><path d="M300 220 C520 115 730 170 825 285"/>
+</g>
+<g fill="#477b9c"><path d="M375 430 l15 10 -15 10z"/><path d="M812 310 l15 10 -15 10z"/><path d="M812 360 l15 10 -15 10z"/><path d="M812 380 l15 10 -15 10z"/><path d="M812 275 l15 10 -15 10z"/></g>
+<rect x="70" y="575" width="1045" height="100" rx="15" fill="#e8eef5" stroke="#c2cddd"/>
+<text x="95" y="615" font-size="20" fill="#18243a" font-family="sans-serif">اہم احتیاط</text>
+<text x="95" y="647" font-size="17" fill="#34445d" font-family="sans-serif">سریانی کبھی واسطہ زبان اور کبھی اپنی مستقل علمی روایت تھی؛ ہندوستانی مواد بعض اوقات پہلوی کے ذریعے یا منتخب صورت میں عربی میں آیا۔</text>
+</svg>
