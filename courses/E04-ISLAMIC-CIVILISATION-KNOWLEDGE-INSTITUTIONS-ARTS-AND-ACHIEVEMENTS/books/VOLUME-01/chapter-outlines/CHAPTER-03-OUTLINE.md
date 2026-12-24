@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 3
 - **Target Learner:** 13–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first working package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-first working package committed — review pending.** A three-part, twelve-lesson Urdu-first package, continuous reading edition, instructor guide, preliminary source register, pending checklist and two SVG source assets are committed. The chapter has not been source-verified, scholarly reviewed or approved for publication.
 
 ## Chapter Purpose
 
@@ -89,12 +89,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Initial working manuscript package: Committed; review pending
+- Source collation: Preliminary register committed; entries UNVERIFIED
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
@@ -102,3 +102,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Working-Package Record — 24 December 2026
+
+The working package contains 12 individual lesson files, a continuous Urdu-first reading edition, a detailed book plan, instructor guide/answer key, 20-entry preliminary source register, pending-work checklist, and two original SVG source files. The register remains UNVERIFIED. SVG XML/rendering, contrast, accessibility and print checks remain pending. No DOCX/PDF, LMS integration or approval is claimed.
