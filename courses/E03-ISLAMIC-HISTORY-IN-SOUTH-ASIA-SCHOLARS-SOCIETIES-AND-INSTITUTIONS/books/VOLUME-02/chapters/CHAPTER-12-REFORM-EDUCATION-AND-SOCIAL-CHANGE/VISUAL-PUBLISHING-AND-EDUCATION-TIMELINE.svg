@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">Timeline of education, publishing and women's learning in South Asia</title>
+<desc id="desc">A two-column chronological timeline from 1822 to 1920 covering early Urdu newspapers, publishing presses, the Scientific Society, Aligarh, press regulation, Nadwa and Muslim women's education initiatives. Dates with historiographical variation are marked for verification.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f7f8"/><stop offset="1" stop-color="#e6eef2"/></linearGradient>
+ <style>
+ .title{font:700 37px Arial,sans-serif;fill:#fff}.subtitle{font:19px Arial,sans-serif;fill:#dbe8ee}
+ .year{font:700 22px Arial,sans-serif;fill:#16425a}.event{font:18px Arial,sans-serif;fill:#34495e}
+ .note{font:15px Arial,sans-serif;fill:#5c6f7c}.tag{font:700 14px Arial,sans-serif;fill:#fff}
+ </style>
+</defs>
+<rect width="1600" height="1100" fill="url(#bg)"/>
+<rect width="1600" height="145" fill="#173d56"/>
+<text x="70" y="66" class="title">EDUCATION, PRINT AND WOMEN'S LEARNING</text>
+<text x="72" y="108" class="subtitle">Selected milestones in colonial South Asia — chronology is a research tool, not a complete national timeline.</text>
+<path d="M790 190 V970" stroke="#97adba" stroke-width="4" stroke-dasharray="8 10"/>
+<text x="90" y="190" class="year">PRINT AND EDUCATIONAL MOVEMENTS</text>
+<text x="850" y="190" class="year">WOMEN'S EDUCATION AND INSTITUTIONS</text>
+<g>
+ <circle cx="140" cy="245" r="10" fill="#287b80"/><text x="170" y="252" class="year">1822</text><text x="260" y="252" class="event">Jam-e-Jahan Numa begins publication in Calcutta</text>
+ <circle cx="140" cy="315" r="10" fill="#287b80"/><text x="170" y="322" class="year">1858</text><text x="260" y="322" class="event">Nawal Kishore Press established in Lucknow</text>
+ <circle cx="140" cy="385" r="10" fill="#287b80"/><text x="170" y="392" class="year">1864</text><text x="260" y="392" class="event">Scientific Society founded at Ghazipur</text>
+ <circle cx="140" cy="455" r="10" fill="#287b80"/><text x="170" y="462" class="year">1866</text><text x="260" y="462" class="event">Aligarh Institute Gazette enters its early period</text>
+ <circle cx="140" cy="525" r="10" fill="#287b80"/><text x="170" y="532" class="year">1870</text><text x="260" y="532" class="event">Tahzib al-Akhlaq launched by Sir Syed</text>
+ <circle cx="140" cy="595" r="10" fill="#287b80"/><text x="170" y="602" class="year">1875–77</text><text x="290" y="602" class="event">Madrasatul Uloom / MAO College milestones</text>
+ <circle cx="140" cy="665" r="10" fill="#b17b37"/><text x="170" y="672" class="year">1878</text><text x="260" y="672" class="event">Vernacular Press Act; repealed in 1882</text>
+ <circle cx="140" cy="735" r="10" fill="#287b80"/><text x="170" y="742" class="year">1893/94</text><text x="285" y="742" class="event">Nadwa movement's organisational formation</text>
+ <circle cx="140" cy="805" r="10" fill="#287b80"/><text x="170" y="812" class="year">1898</text><text x="260" y="812" class="event">Darul Uloom Nadwatul Ulama founded in Lucknow</text>
+ <circle cx="140" cy="875" r="10" fill="#287b80"/><text x="170" y="882" class="year">1920</text><text x="260" y="882" class="event">Aligarh Muslim University established</text>
+</g>
+<g>
+ <circle cx="900" cy="245" r="10" fill="#8a6387"/><text x="930" y="252" class="year">1898</text><text x="1030" y="252" class="event">Tahzib-un-Niswan launched in Lahore</text>
+ <circle cx="900" cy="315" r="10" fill="#8a6387"/><text x="930" y="322" class="year">1904</text><text x="1030" y="322" class="event">Khatun launched in Aligarh</text>
+ <circle cx="900" cy="385" r="10" fill="#8a6387"/><text x="930" y="392" class="year">1906</text><text x="1030" y="392" class="event">Aligarh girls' school begins</text>
+ <circle cx="900" cy="455" r="10" fill="#8a6387"/><text x="930" y="462" class="year">1908</text><text x="1030" y="462" class="event">Ismat launched in Delhi</text>
+ <circle cx="900" cy="525" r="10" fill="#8a6387"/><text x="930" y="532" class="year">1911</text><text x="1030" y="532" class="event">Sakhawat Memorial Girls' School, Calcutta</text>
+ <circle cx="900" cy="595" r="10" fill="#8a6387"/><text x="930" y="602" class="year">1912</text><text x="1030" y="602" class="event">Karamat Husain girls' school in Lucknow</text>
+ <circle cx="900" cy="665" r="10" fill="#8a6387"/><text x="930" y="672" class="year">1921–37</text><text x="1050" y="672" class="event">Aligarh women's institution develops through stages</text>
+ <circle cx="900" cy="735" r="10" fill="#8a6387"/><text x="930" y="742" class="year">After 1947</text><text x="1050" y="742" class="event">New national education systems and debates</text>
+</g>
+<rect x="65" y="955" width="1470" height="88" rx="18" fill="#173d56"/>
+<text x="95" y="991" class="tag">DATE CAUTIONS</text>
+<text x="95" y="1022" class="subtitle">Nadwa is variously dated 1893/1894 as an organisation; its Lucknow Darul Uloom dates to 1898. Verify each Aligarh Women's College stage against original records.</text>
+<text x="70" y="1075" class="note">Sources: institutional histories, surviving serials and modern scholarship listed in Chapter 12 SOURCE-REGISTER.md. All entries remain UNVERIFIED pending collation.</text>
+</svg>
