@@ -12,9 +12,9 @@
 | کام | تعداد | حیثیت |
 |---|---:|---|
 | منصوبہ بند ابواب | 13 | مقررہ TOC کے مطابق |
-| تفصیلی learner manuscripts | 9 / 13 | باب 01 تا 09 کے پہلے مسودے موجود |
-| الگ teacher answer keys | 9 / 13 | باب 01 تا 09 کی الگ کلیدیں موجود |
-| باب وار source registers | 9 / 13 | باب 01 تا 09 کے ابتدائی رجسٹر موجود |
+| تفصیلی learner manuscripts | 10 / 13 | باب 01 تا 10 کے پہلے مسودے موجود |
+| الگ teacher answer keys | 10 / 13 | باب 01 تا 10 کی الگ کلیدیں موجود |
+| باب وار source registers | 10 / 13 | باب 01 تا 10 کے ابتدائی رجسٹر موجود |
 | منتخب مطبوعہ مصحف سے تطبیق | 0 / 13 | ایڈیشن لاک باقی |
 | کنز الایمان کی طباعتی تطبیق | 0 / 13 | مخصوص ایڈیشن درج ہونا باقی |
 | تخصصی علمی جائزہ | 0 / 13 | نامزد reviewer اور تحریری فیصلہ درکار |
@@ -90,13 +90,21 @@
 - [Source register](books/VOLUME-01/reviews/CHAPTER-09-SOURCE-REGISTER_v1.0.md)
 - [Planning-stage visual](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-09-TAJWID-MAKHARIJ-REFERENCE.svg)
 
+### باب 10 — ترجمہ، تفسیر اور تدبر
+
+- [Learner manuscript](books/VOLUME-01/chapters/CHAPTER-10-TRANSLATION-TAFSIR-AND-TADABBUR.md)
+- [Separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/reviews/CHAPTER-10-SOURCE-REGISTER_v1.0.md)
+- [Planning-stage visual embedded in learner chapter](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-10-TRANSLATION-TAFSIR-TADABBUR.svg)
+- [Updated chapter outline](books/VOLUME-01/chapter-outlines/CHAPTER-10-OUTLINE.md)
+
 ## اگلا باب
 
-**باب 10 — Translation, Tafsir and Tadabbur / ترجمہ، تفسیر اور تدبر**
+**باب 11 — Asbab al-Nuzul: Reasons for Revelation / اسباب النزول**
 
-مقررہ outline: [CHAPTER-10-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-10-OUTLINE.md)
+مقررہ outline: [CHAPTER-11-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-11-OUTLINE.md)
 
-باب 10 میں ترجمہ، تفسیر اور تدبر کے فرق، ماخذی اصول، سیاق اور ذمہ دارانہ مطالعے کو واضح کیا جائے۔
+باب 11 میں اسباب النزول کی روایت، ثبوت، سیاق اور ذمہ دارانہ استعمال کا تعارف تیار کیا جائے۔
 
 ## کھلے کام
 
@@ -115,6 +123,9 @@
 - [ ] باب 08 میں قراءاتِ سبع و عشرہ، تمام ائمہ و راویوں کی نسبت، احرف و قراءات کے فرق، ابن الجزری کے اصول، سند و تواتر کی بحث، شاذ قراءت اور حفص/ورش/قالون/دُوری کے علاقائی تعارف کو منتخب مطبوعہ قرائی متون اور ماہرِ قراءات سے verify کریں۔
 - [ ] باب 09 کے پانچ عمومی و سترہ تفصیلی مخارج، صفاتِ حروف، نون/میم ساکن کے احکام، مد، غنہ، قلقلہ، وقف و ابتدا، منتخب روایت و طریق اور عملی مثالوں کو مطبوعہ تجویدی متون اور کم از کم دو اہلِ تجوید سے verify کریں۔
 
+- [ ] باب 10 کے ترجمہ، تفسیر اور تدبر کے فرق؛ تفسیر بالمأثور/بالرأی کی حدود؛ قرآن و سنت اور سیاق کے ماخذ؛ سورۃ العصر کی تدبر سرگرمی؛ کنز الایمان/خزائن العرفان کے منتخب ایڈیشن؛ اور A05 کے ساتھ نصابی حد بندی کو اہلِ تفسیر سے verify کریں۔
+- [ ] باب 10 کے تمام قرآنی locators کو منتخب مطبوعہ مصحف اور ترجمے سے ملائیں؛ SVG کی RTL، overflow، print اور accessibility QA مکمل کریں۔
+
 ## حیثیت کے قواعد
 
 - **OUTLINE ONLY:** صرف منصوبہ بندی اور باب کا خاکہ موجود ہے۔
@@ -124,4 +135,4 @@
 - **EDUCATIONAL REVIEW:** عمر، فہم، سرگرمیوں اور تدریسی نتائج کی جانچ مکمل ہوئی ہے۔
 - **APPROVED FOR PUBLICATION:** تمام مقررہ اشاعتی gates مکمل اور منظوری ریکارڈ کی گئی ہے۔
 
-ابھی ابواب 01–09 صرف **FIRST DRAFT** ہیں؛ باقی تمام gates کھلے ہیں۔
+ابواب 01–10 صرف **FIRST DRAFT** ہیں؛ باقی تمام gates کھلے ہیں۔
