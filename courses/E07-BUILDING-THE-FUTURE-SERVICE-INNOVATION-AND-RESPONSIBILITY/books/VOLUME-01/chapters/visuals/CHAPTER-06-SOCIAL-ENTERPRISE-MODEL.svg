@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">سماجی کاروبار کا مقصد اور جواب دہی</title>
+  <desc id="desc">ایک غیر تمثیلی تعلیمی خاکہ جس میں سماجی مقصد، خدمت اور آمدنی ایک دوسرے سے جڑتے ہیں، جبکہ نگرانی اور اثرات کی پیمائش پورے نظام کو جواب دہ بناتی ہے۔</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L9,3 L0,6 Z" fill="#334155"/>
+    </marker>
+    <style>
+      .heading{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:30px;font-weight:700;fill:#0f172a}
+      .sub{font-family:"Noto Sans",sans-serif;font-size:16px;fill:#475569}
+      .urdu{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:23px;fill:#0f172a}
+      .small{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:17px;fill:#334155}
+      .box{fill:#f8fafc;stroke:#475569;stroke-width:2.2;rx:20}
+      .core{fill:#ecfeff;stroke:#0f766e;stroke-width:3;rx:24}
+      .line{stroke:#334155;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <text x="600" y="58" text-anchor="middle" class="heading" direction="rtl">سماجی کاروبار: مقصد، خدمت اور جواب دہی</text>
+  <text x="600" y="90" text-anchor="middle" class="sub">Purpose-led service with a transparent and sustainable operating model</text>
+
+  <rect x="430" y="135" width="340" height="108" class="core"/>
+  <text x="600" y="178" text-anchor="middle" class="urdu" direction="rtl">واضح سماجی مقصد</text>
+  <text x="600" y="211" text-anchor="middle" class="sub">A defined, evidenced mission</text>
+
+  <path d="M600 245 L600 285" class="line"/>
+  <rect x="80" y="305" width="300" height="128" class="box"/>
+  <text x="230" y="350" text-anchor="middle" class="urdu" direction="rtl">قابلِ اعتماد خدمت</text>
+  <text x="230" y="384" text-anchor="middle" class="small" direction="rtl">معیار، رسائی اور عزت</text>
+  <text x="230" y="410" text-anchor="middle" class="sub">Quality · Access · Dignity</text>
+
+  <rect x="450" y="305" width="300" height="128" class="box"/>
+  <text x="600" y="350" text-anchor="middle" class="urdu" direction="rtl">آمدنی کا ذمہ دار نظام</text>
+  <text x="600" y="384" text-anchor="middle" class="small" direction="rtl">فیس، گرانٹ یا عطیہ</text>
+  <text x="600" y="410" text-anchor="middle" class="sub">Earned income and support</text>
+
+  <rect x="820" y="305" width="300" height="128" class="box"/>
+  <text x="970" y="350" text-anchor="middle" class="urdu" direction="rtl">لوگوں کی آواز</text>
+  <text x="970" y="384" text-anchor="middle" class="small" direction="rtl">مشاورت اور شکایت</text>
+  <text x="970" y="410" text-anchor="middle" class="sub">Participation and feedback</text>
+
+  <path d="M490 243 L230 299" class="line"/>
+  <path d="M600 243 L600 299" class="line"/>
+  <path d="M710 243 L970 299" class="line"/>
+
+  <path d="M230 435 L230 480 L600 480" class="line"/>
+  <path d="M600 435 L600 480" class="line"/>
+  <path d="M970 435 L970 480 L600 480" class="line"/>
+
+  <rect x="300" y="510" width="600" height="120" class="core"/>
+  <text x="600" y="552" text-anchor="middle" class="urdu" direction="rtl">نگرانی، شفافیت اور اثرات کی پیمائش</text>
+  <text x="600" y="588" text-anchor="middle" class="small" direction="rtl">مالی حساب · خدمت کا معیار · نتائج · خطرات</text>
+  <text x="600" y="613" text-anchor="middle" class="sub">Governance · Accountability · Impact</text>
+
+  <text x="600" y="680" text-anchor="middle" class="sub">تعلیمی ماڈل — کسی مخصوص قانونی یا شرعی ساخت کی منظوری نہیں</text>
+</svg>

@@ -2,7 +2,7 @@
 ## Building the Muslim Future: Service, Innovation, Knowledge and Human Development
 
 **Volume status:** One planned core volume · 16 official chapters · D-03 volume allocation remains an owner decision.  
-**Production status:** Chapters 01–05 have initial Urdu-first working packages; Chapters 06–16 remain outline-only. **Approved manuscripts: 0.**
+**Production status:** Chapters 01–06 have initial Urdu-first working packages; Chapters 07–16 remain outline-only. **Approved manuscripts: 0.**
 
 ## Chapter 01 — What Does It Mean to Build the Future?
 
@@ -69,7 +69,7 @@
 
 **Chapter status:** Initial Urdu-first editorial draft; source, scholarly, education/development research, safeguarding, language, visual, accessibility and publication reviews remain open.
 
-## Chapters 06–16 — Outline-only
+## Chapter 06 — Social Entrepreneurship\n\n- [Chapter package README](CHAPTER-06-README.md)\n- [Learner manuscript](CHAPTER-06-SOCIAL-ENTREPRENEURSHIP.md)\n- [Instructor answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md)\n- [Preliminary source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md)\n- [Social enterprise model SVG](visuals/CHAPTER-06-SOCIAL-ENTERPRISE-MODEL.svg)\n- [One-page venture plan SVG](visuals/CHAPTER-06-ONE-PAGE-VENTURE-PLAN.svg)\n- [Pending-work checklist](pending-work/CHAPTER-06-PENDING-WORK.md)\n- [Controlling chapter outline](../chapter-outlines/CHAPTER-06-OUTLINE.md)\n\n**Chapter status:** Initial Urdu-first editorial draft; source, scholarly, legal/financial, educational, safeguarding, language, visual, accessibility and publication reviews remain open.\n\n## Chapters 07–16 — Outline-only
 
 | Chapter | Official title | Status |
 |---:|---|---|

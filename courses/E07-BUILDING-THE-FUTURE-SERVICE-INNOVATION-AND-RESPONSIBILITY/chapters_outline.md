@@ -56,7 +56,7 @@
 | Prerequisites | School A foundations, B01, D01, D02 and E06 |
 | Primary discipline | Leadership, social development and applied ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Initial Urdu-first draft packages for Chapters 01–05; Chapters 06–16 outline-only; 0 approved manuscripts |
+| Current production state | Initial Urdu-first draft packages for Chapters 01–06; Chapters 07–16 outline-only; 0 approved manuscripts |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -1656,3 +1656,8 @@ Current production state of this course: initial Urdu-first editorial draft pack
 ---
 
 **End of E07 Consolidated Chapters Outline — Version 1.0 (19 December 2026).**
+
+
+### E07 Chapter 06 — Social Entrepreneurship (25 December 2026)
+
+Chapter 06 now has an initial Urdu-first editorial working package in the canonical repository. It follows the controlling three-topic outline: (1) the social-enterprise model, including waqf and cooperative institutions as distinct comparative reference points, mission protection and specialist Shariah review; (2) earned revenue, built-in impact measurement and a fair balance between funders and people served; and (3) a written Theory of Change, one-page venture canvas and mentor/specialist review. The learner manuscript links directly to two standalone SVGs. Separate instructor key, preliminary source register, chapter README and pending-work checklist are included. Chapter 05 remains the needs-assessment chapter; Chapter 06 begins with the design of a response to an evidenced need. All research leads remain UNVERIFIED; no legal, financial or religious ruling is issued. Scholarly, educational, legal/financial, safeguarding, Urdu, SVG RTL/browser/print/accessibility, DOCX/PDF and LMS/CMS gates remain open. E07 now has 6/16 initial packages, 12 SVG source assets and 0 approved manuscripts; Chapter 07 — Ethical Technology and Innovation — is next. D-03 and D-04 remain open.

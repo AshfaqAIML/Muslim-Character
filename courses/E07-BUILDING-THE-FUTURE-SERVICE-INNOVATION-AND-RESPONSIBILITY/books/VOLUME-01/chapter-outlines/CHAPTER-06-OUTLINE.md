@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 6
 - **Target Learner:** 16–30
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial working package — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-first editorial package committed 25 December 2026.** This remains an unapproved working draft. No religious, historical, institutional or modern research source has been verified; all human review and publication gates remain open.
 
 ## Chapter Purpose
 

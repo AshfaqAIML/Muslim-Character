@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">ایک صفحے کا سماجی منصوبہ</title>
+  <desc id="desc">دس خانوں پر مشتمل منصوبہ سازی کا خالی خاکہ جس میں مقصد، ضرورت کے شواہد، خدمت، افراد، تبدیلی کا نظریہ، انتظام، آمدنی، لاگت، اثر اور خطرات شامل ہیں۔</desc>
+  <defs>
+    <style>
+      .heading{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:30px;font-weight:700;fill:#0f172a}
+      .sub{font-family:"Noto Sans",sans-serif;font-size:16px;fill:#475569}
+      .label{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:20px;font-weight:700;fill:#0f172a}
+      .small{font-family:"Noto Nastaliq Urdu","Noto Sans Arabic",sans-serif;font-size:16px;fill:#334155}
+      .card{fill:#f8fafc;stroke:#64748b;stroke-width:1.8;rx:16}
+      .num{fill:#0f766e}
+      .ntext{font-family:"Noto Sans",sans-serif;font-size:18px;font-weight:700;fill:#ffffff}
+    </style>
+  </defs>
+  <rect width="1200" height="820" fill="#ffffff"/>
+  <text x="600" y="55" text-anchor="middle" class="heading" direction="rtl">ایک صفحے کا سماجی منصوبہ</text>
+  <text x="600" y="86" text-anchor="middle" class="sub">Planning canvas · complete with community partners and specialist mentors</text>
+
+  <g>
+    <rect x="40" y="125" width="350" height="135" class="card"/>
+    <circle cx="72" cy="158" r="19" class="num"/><text x="72" y="164" text-anchor="middle" class="ntext">1</text>
+    <text x="355" y="165" text-anchor="end" class="label" direction="rtl">سماجی مقصد</text>
+    <text x="65" y="205" class="small" direction="rtl">کون سی تبدیلی مطلوب ہے؟</text>
+    <text x="65" y="233" class="sub">Mission and intended outcome</text>
+
+    <rect x="425" y="125" width="350" height="135" class="card"/>
+    <circle cx="457" cy="158" r="19" class="num"/><text x="457" y="164" text-anchor="middle" class="ntext">2</text>
+    <text x="740" y="165" text-anchor="end" class="label" direction="rtl">ضرورت کے شواہد</text>
+    <text x="450" y="205" class="small" direction="rtl">باب 05 کے شواہد اور حدود</text>
+    <text x="450" y="233" class="sub">Evidence, assets and gaps</text>
+
+    <rect x="810" y="125" width="350" height="135" class="card"/>
+    <circle cx="842" cy="158" r="19" class="num"/><text x="842" y="164" text-anchor="middle" class="ntext">3</text>
+    <text x="1125" y="165" text-anchor="end" class="label" direction="rtl">خدمت یا مصنوعات</text>
+    <text x="835" y="205" class="small" direction="rtl">ہم حقیقتاً کیا فراہم کریں گے؟</text>
+    <text x="835" y="233" class="sub">Offer and delivery</text>
+  </g>
+
+  <g>
+    <rect x="40" y="290" width="350" height="135" class="card"/>
+    <circle cx="72" cy="323" r="19" class="num"/><text x="72" y="329" text-anchor="middle" class="ntext">4</text>
+    <text x="355" y="330" text-anchor="end" class="label" direction="rtl">مستفید افراد اور صارفین</text>
+    <text x="65" y="370" class="small" direction="rtl">فائدہ کون لے گا؟ ادائیگی کون کرے گا؟</text>
+    <text x="65" y="398" class="sub">People served and paying users</text>
+
+    <rect x="425" y="290" width="350" height="135" class="card"/>
+    <circle cx="457" cy="323" r="19" class="num"/><text x="457" y="329" text-anchor="middle" class="ntext">5</text>
+    <text x="740" y="330" text-anchor="end" class="label" direction="rtl">تبدیلی کا نظریہ</text>
+    <text x="450" y="370" class="small" direction="rtl">وسائل سے نتیجے تک راستہ</text>
+    <text x="450" y="398" class="sub">Inputs · activities · outcomes</text>
+
+    <rect x="810" y="290" width="350" height="135" class="card"/>
+    <circle cx="842" cy="323" r="19" class="num"/><text x="842" y="329" text-anchor="middle" class="ntext">6</text>
+    <text x="1125" y="330" text-anchor="end" class="label" direction="rtl">شراکت اور انتظام</text>
+    <text x="835" y="370" class="small" direction="rtl">ذمہ داریاں اور فیصلہ سازی</text>
+    <text x="835" y="398" class="sub">Partners and governance</text>
+  </g>
+
+  <g>
+    <rect x="40" y="455" width="350" height="135" class="card"/>
+    <circle cx="72" cy="488" r="19" class="num"/><text x="72" y="494" text-anchor="middle" class="ntext">7</text>
+    <text x="355" y="495" text-anchor="end" class="label" direction="rtl">آمدنی کا نظام</text>
+    <text x="65" y="535" class="small" direction="rtl">فیس، گرانٹ، عطیہ یا دیگر ذریعہ</text>
+    <text x="65" y="563" class="sub">Revenue sources and restrictions</text>
+
+    <rect x="425" y="455" width="350" height="135" class="card"/>
+    <circle cx="457" cy="488" r="19" class="num"/><text x="457" y="494" text-anchor="middle" class="ntext">8</text>
+    <text x="740" y="495" text-anchor="end" class="label" direction="rtl">لاگت اور مالی خلا</text>
+    <text x="450" y="535" class="small" direction="rtl">فی خدمت لاگت اور مستقل اخراجات</text>
+    <text x="450" y="563" class="sub">Costs, assumptions and gap</text>
+
+    <rect x="810" y="455" width="350" height="135" class="card"/>
+    <circle cx="842" cy="488" r="19" class="num"/><text x="842" y="494" text-anchor="middle" class="ntext">9</text>
+    <text x="1125" y="495" text-anchor="end" class="label" direction="rtl">اثر اور جواب دہی</text>
+    <text x="835" y="535" class="small" direction="rtl">اشارے، رائے، رازداری اور رپورٹ</text>
+    <text x="835" y="563" class="sub">Indicators and accountability</text>
+  </g>
+
+  <rect x="250" y="625" width="700" height="120" class="card"/>
+  <circle cx="292" cy="658" r="19" class="num"/><text x="292" y="664" text-anchor="middle" class="ntext">10</text>
+  <text x="920" y="665" text-anchor="end" class="label" direction="rtl">خطرات اور رہنما کا جائزہ</text>
+  <text x="280" y="704" class="small" direction="rtl">قانونی، مالی، شرعی، عملی اور حفاظتی سوالات</text>
+  <text x="280" y="729" class="sub">Risks, unresolved questions and specialist review</text>
+
+  <text x="600" y="790" text-anchor="middle" class="sub">تعلیمی خاکہ — مکمل کاروباری منصوبہ یا منظوری نہیں</text>
+</svg>

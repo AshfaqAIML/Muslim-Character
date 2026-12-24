@@ -3,23 +3,23 @@
 
 **Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
-**Current frontier:** Chapter 05 — Identifying Community Needs  
-**Next chapter in syllabus order:** Chapter 06 — Social Entrepreneurship
+**Current frontier:** Chapter 06 — Social Entrepreneurship  
+**Next chapter in syllabus order:** Chapter 07 — Ethical Technology and Innovation
 
 ## Production status
 
 | Deliverable | Current count | Status |
 |---|---:|---|
 | Official chapter outlines | 16/16 | Preserved; syllabus order unchanged |
-| Initial learner manuscript packages | 5/16 | Chapters 01–05 committed |
-| Separate instructor answer keys | 5/16 | Chapters 01–05 committed |
-| Preliminary source registers | 5/16 | All entries UNVERIFIED |
-| Standalone SVG source assets | 10 | Two per drafted chapter |
+| Initial learner manuscript packages | 6/16 | Chapters 01–06 committed |
+| Separate instructor answer keys | 6/16 | Chapters 01–06 committed |
+| Preliminary source registers | 6/16 | All entries UNVERIFIED |
+| Standalone SVG source assets | 12 | Two per drafted chapter |
 | Approved manuscripts | 0/16 | No approval claimed |
 | DOCX/PDF learner editions | 0 | Not produced |
 | DOCX/PDF instructor editions | 0 | Not produced |
-| Browser/print/assistive visual QA | 0/5 chapters | Pending |
-| Learning-platform integration | 0/5 chapters | Not claimed |
+| Browser/print/assistive visual QA | 0/6 chapters | Pending |
+| Learning-platform integration | 0/6 chapters | Not claimed |
 
 ## Chapter frontier
 

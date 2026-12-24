@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 16–30
 - **Prerequisites:** School A foundations, B01, D01, D02 and E06
 - **Primary discipline:** Leadership, social development and applied ethics
-- **Course status:** Initial Urdu-first editorial draft packages for Chapters 01–05; all review gates open; 11 outlines remain
+- **Course status:** Initial Urdu-first editorial draft packages for Chapters 01–06; all review gates open; 10 outlines remain
 
 ## Course Description
 
@@ -87,3 +87,8 @@ Educational, editorial and safeguarding review required; specialist scholarly re
 
 Publication gates: Books & Manuscript Catalogue §8 (nine gates). A coding agent may
 never declare religious content approved.
+
+
+## Chapter 06 production note — 25 December 2026
+
+An initial Urdu-first editorial package for Social Entrepreneurship is committed. It follows the chapter outline's three topics and nine subtopics. The package distinguishes waqf, cooperative, charity, grants and earned revenue; avoids transaction-specific rulings; cross-refers detailed commercial fiqh to D07; and includes a Theory of Change and one-page venture plan. All source leads remain UNVERIFIED. This is not legal, investment, financial or fatwa advice, and it is not scholarly or publication approval. Review and production gates remain open.
