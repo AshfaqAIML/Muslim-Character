@@ -446,3 +446,13 @@ FIU-IND کی رجسٹریشن AML/CFT رپورٹنگ اور تعمیل سے مت
 اس ابتدائی مسودے میں کسی قرآنی آیت کا عربی متن/ترجمہ، حدیث کا متن/نمبر/درجہ یا کلاسیکی عالم کا غیرمحقق اقتباس شامل نہیں۔ متعلقہ دینی حوالوں کو صرف تحقیقی سراغ کے طور پر درج کیا گیا ہے۔ BNPL، ربا، کرپٹو، غرر اور میسر کے مسائل کے لیے اصل معاہدہ، منتخب فقہی مصادر اور اہلِ علم کی نظرِ ثانی ضروری ہے۔ بھارت کے موجودہ RBI، NPCI، FIU-IND، صارف تحفظ اور سائبر رپورٹنگ ذرائع [ابتدائی ماخذ رجسٹر](source-registers/CHAPTER-14-SOURCE-REGISTER.md) میں درج ہیں۔
 
 **حتمی اشاعت سے پہلے:** قانونی متن کی تازہ ترین شکل، متعلقہ مالیاتی مصنوعات کی شرائط، شرعی مصادر، رابطہ نمبرز، عمر کے لحاظ سے سرگرمیوں اور Urdu/RTL visuals کی دوبارہ جانچ کی جائے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Digital Finance Caution List](visuals/CHAPTER-14-DIGITAL-FINANCE-CAUTION-LIST.svg)
+
+*بصری معاونت: Digital Finance Caution List۔*
+
+![Diagram: Ecommerce Ethics Card](visuals/CHAPTER-14-ECOMMERCE-ETHICS-CARD.svg)
+
+*بصری معاونت: Ecommerce Ethics Card۔*

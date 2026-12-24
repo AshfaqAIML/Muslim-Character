@@ -415,3 +415,13 @@ Google Lens یا کسی دوسرے reverse-image search آلے سے ملتی ج�
 اس ابتدائی مسودے میں کسی قرآنی آیت کا عربی متن/ترجمہ، حدیث کا متن/نمبر/درجہ یا کلاسیکی عالم کا غیرمحقق اقتباس شامل نہیں۔ سورۃ الحجرات 49:6 اور دیگر متعلقہ مقامات صرف تحقیقی سراغ ہیں۔ MeitY کی 2026 FAQ کو قانونی متن کا متبادل نہیں سمجھا گیا؛ اصل گزٹ اور موجودہ قواعد کی تصدیق اشاعت سے پہلے ضروری ہے۔ تمام تفصیلی سراغ [ابتدائی ماخذ رجسٹر](source-registers/CHAPTER-13-SOURCE-REGISTER.md) میں درج ہیں۔
 
 **حتمی اشاعت سے پہلے:** تمام سرکاری قواعد، رپورٹنگ راستوں، SIFT/verification وسائل، مذہبی مآخذ، عمر کے لحاظ سے سرگرمیوں اور Urdu/RTL visuals کی دوبارہ جانچ کی جائے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Responsible Forwarding Protocol](visuals/CHAPTER-13-RESPONSIBLE-FORWARDING-PROTOCOL.svg)
+
+*بصری معاونت: Responsible Forwarding Protocol۔*
+
+![Diagram: Sift Method Card](visuals/CHAPTER-13-SIFT-METHOD-CARD.svg)
+
+*بصری معاونت: Sift Method Card۔*

@@ -423,3 +423,13 @@
 خاندانی میڈیا معاہدے کے تعلیمی ڈھانچے کے لیے AAP/HealthyChildren، eSafety Commissioner اور UNICEF India کی رہنمائی کو غیر فقہی، غیر قانونی تعلیمی مثالوں کے طور پر درج کیا گیا ہے۔ مزید تفصیل [ابتدائی ماخذ رجسٹر](source-registers/CHAPTER-15-SOURCE-REGISTER.md) میں ہے۔
 
 **حتمی اشاعت سے پہلے:** دینی مآخذ، خاندانی معاہدے کی safeguarding، عمر کے لحاظ سے اطلاق، C05 سے حدود، Urdu/RTL visual rendering، accessibility اور تمام ادارہ جاتی جائزوں کی تصدیق کی جائے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Digital Covenant Template](visuals/CHAPTER-15-DIGITAL-COVENANT-TEMPLATE.svg)
+
+*بصری معاونت: Digital Covenant Template۔*
+
+![Diagram: Seven Domains Poster](visuals/CHAPTER-15-SEVEN-DOMAINS-POSTER.svg)
+
+*بصری معاونت: Seven Domains Poster۔*

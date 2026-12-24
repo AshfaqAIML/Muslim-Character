@@ -324,3 +324,13 @@ AI کے جواب کو اپنی آنکھوں سے دیکھے ہوئے واقعے�
 ---
 
 **نظرِ ثانی کی حالت:** کوئی قرآنی آیت، حدیث، ترجمہ یا کلاسیکی عبارت بطور براہِ راست اقتباس شامل نہیں۔ متعلقہ دینی اصول عمومی تعلیمی سطح پر بیان کیے گئے ہیں؛ فقہی اطلاق، ادارہ جاتی پالیسی، detection research، safeguarding، Urdu/RTL، accessibility اور publication review باقی ہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Ai Disclosure Policy Template](visuals/CHAPTER-11-AI-DISCLOSURE-POLICY-TEMPLATE.svg)
+
+*بصری معاونت: Ai Disclosure Policy Template۔*
+
+![Diagram: Verification Habit Card](visuals/CHAPTER-11-VERIFICATION-HABIT-CARD.svg)
+
+*بصری معاونت: Verification Habit Card۔*
