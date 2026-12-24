@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">امانت کے تین تقاضے — اہلیت، دیانت اور جواب دہی</title>
+  <desc id="svgDesc">ایک غیر تصویری تعلیمی خاکہ۔ اوپر امانت کا مرکزی تصور ہے اور نیچے تین برابر ستون دکھائے گئے ہیں: اہلیت، دیانت اور جواب دہی۔ ہر ستون کے نیچے عملی سوالات درج ہیں۔ یہ تینوں مل کر قابلِ اعتماد ذمہ داری کی بنیاد بنتے ہیں۔</desc>
+  <rect x="0" y="0" width="1600" height="900" fill="#f7f5f0"/>
+  <rect x="54" y="44" width="1492" height="812" rx="28" fill="#fffefa" stroke="#d5d0c5" stroke-width="3"/>
+  <text x="800" y="112" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="54" font-weight="700" fill="#1d2e35" direction="rtl" unicode-bidi="plaintext">امانت کے تین بنیادی تقاضے</text>
+  <text x="800" y="158" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#53636a">Amanah requires competence, integrity and accountability</text>
+  <rect x="515" y="198" width="570" height="118" rx="22" fill="#203d48"/>
+  <text x="800" y="253" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="48" font-weight="700" fill="#ffffff" direction="rtl" unicode-bidi="plaintext">امانت</text>
+  <text x="800" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#e8efed">A entrusted responsibility, right or authority</text>
+  <path d="M800 317 V353 M285 353 H1315 M285 353 V390 M800 353 V390 M1315 353 V390" fill="none" stroke="#87989a" stroke-width="5" stroke-linecap="round"/>
+  <rect x="105" y="390" width="360" height="360" rx="22" fill="#e7f0ed" stroke="#9cb8ad" stroke-width="3"/>
+  <rect x="620" y="390" width="360" height="360" rx="22" fill="#f4ecda" stroke="#c7ae78" stroke-width="3"/>
+  <rect x="1135" y="390" width="360" height="360" rx="22" fill="#e9edf5" stroke="#aab6d0" stroke-width="3"/>
+  <circle cx="285" cy="455" r="35" fill="#34695d"/>
+  <text x="285" y="468" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">1</text>
+  <circle cx="800" cy="455" r="35" fill="#8c692e"/>
+  <text x="800" y="468" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">2</text>
+  <circle cx="1315" cy="455" r="35" fill="#4e628d"/>
+  <text x="1315" y="468" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">3</text>
+  <text x="285" y="533" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="43" font-weight="700" fill="#21463e" direction="rtl" unicode-bidi="plaintext">اہلیت</text>
+  <text x="285" y="568" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#405951">COMPETENCE</text>
+  <text x="285" y="627" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="24" fill="#253d37" direction="rtl" unicode-bidi="plaintext">کیا میں کام سمجھتا ہوں؟</text>
+  <text x="285" y="665" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="22" fill="#253d37" direction="rtl" unicode-bidi="plaintext">کیا میرے پاس ضروری مہارت ہے؟</text>
+  <text x="285" y="704" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="22" fill="#253d37" direction="rtl" unicode-bidi="plaintext">کیا میں اپنی حد پہچانتا ہوں؟</text>
+  <text x="800" y="533" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="43" font-weight="700" fill="#70511f" direction="rtl" unicode-bidi="plaintext">دیانت</text>
+  <text x="800" y="568" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#6a5736">INTEGRITY</text>
+  <text x="800" y="627" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="24" fill="#4b3d25" direction="rtl" unicode-bidi="plaintext">کیا میں سچ بولتا ہوں؟</text>
+  <text x="800" y="665" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="22" fill="#4b3d25" direction="rtl" unicode-bidi="plaintext">کیا میں حق اور وسائل بچاتا ہوں؟</text>
+  <text x="800" y="704" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="22" fill="#4b3d25" direction="rtl" unicode-bidi="plaintext">کیا مفاداتی ٹکراؤ ظاہر کرتا ہوں؟</text>
+  <text x="1315" y="533" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="43" font-weight="700" fill="#35486e" direction="rtl" unicode-bidi="plaintext">جواب دہی</text>
+  <text x="1315" y="568" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#53617f">ACCOUNTABILITY</text>
+  <text x="1315" y="627" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="24" fill="#2e3d5c" direction="rtl" unicode-bidi="plaintext">کیا مناسب ریکارڈ رکھتا ہوں؟</text>
+  <text x="1315" y="665" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="22" fill="#2e3d5c" direction="rtl" unicode-bidi="plaintext">کیا فیصلے کی وضاحت کر سکتا ہوں؟</text>
+  <text x="1315" y="704" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="22" fill="#2e3d5c" direction="rtl" unicode-bidi="plaintext">کیا غلطی درست کرتا ہوں؟</text>
+  <rect x="230" y="780" width="1140" height="48" rx="16" fill="#203d48"/>
+  <text x="800" y="813" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="25" font-weight="700" fill="#ffffff" direction="rtl" unicode-bidi="plaintext">تینوں تقاضے مل کر ذمہ داری کو قابلِ اعتماد بناتے ہیں</text>
+</svg>

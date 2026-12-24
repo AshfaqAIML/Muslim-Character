@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180" role="img" aria-labelledby="sheetTitle sheetDesc">
+  <title id="sheetTitle">ذاتی امانت آڈٹ — قابلِ طباعت ورک شیٹ</title>
+  <desc id="sheetDesc">ایک خالی ورک شیٹ جس میں وقت، علم و صلاحیت، مال و وسائل، تعلقات اور معلومات کی ذمہ داریوں کا جائزہ لیا جا سکتا ہے۔ ہر قطار میں موجودہ ذمہ داری، اپنا جائزہ اور ایک اگلا قدم لکھنے کے لیے جگہ دی گئی ہے۔ ذاتی یا حساس معلومات درج کرنا ضروری نہیں۔</desc>
+  <rect width="1600" height="1180" fill="#faf8f2"/>
+  <rect x="48" y="40" width="1504" height="1096" rx="24" fill="#fffefa" stroke="#d7d1c5" stroke-width="3"/>
+  <text x="800" y="112" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="52" font-weight="700" fill="#1d3037" direction="rtl" unicode-bidi="plaintext">ذاتی امانت آڈٹ</text>
+  <text x="800" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#5a686d">A private reflection worksheet — use a non-sensitive example</text>
+  <text x="1450" y="214" text-anchor="end" font-family="Noto Naskh Arabic, serif" font-size="24" fill="#31454b" direction="rtl" unicode-bidi="plaintext">ذمہ داری / کام: __________________________________________</text>
+  <text x="520" y="214" text-anchor="end" font-family="Noto Naskh Arabic, serif" font-size="24" fill="#31454b" direction="rtl" unicode-bidi="plaintext">تاریخ: __________________</text>
+  <rect x="90" y="260" width="1420" height="76" rx="12" fill="#203d48"/>
+  <text x="1350" y="309" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="25" font-weight="700" fill="#ffffff" direction="rtl" unicode-bidi="plaintext">ذمہ داری کی قسم</text>
+  <text x="980" y="309" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="25" font-weight="700" fill="#ffffff" direction="rtl" unicode-bidi="plaintext">میری موجودہ ذمہ داری</text>
+  <text x="590" y="309" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="25" font-weight="700" fill="#ffffff" direction="rtl" unicode-bidi="plaintext">کون سا پہلو بہتر ہو سکتا ہے؟</text>
+  <text x="245" y="309" text-anchor="middle" font-family="Noto Naskh Arabic, serif" font-size="25" font-weight="700" fill="#ffffff" direction="rtl" unicode-bidi="plaintext">اگلا قدم</text>
+  <g stroke="#c7c4bb" stroke-width="2" fill="none">
+    <rect x="90" y="336" width="1420" height="132" fill="#f5f4ee"/>
+    <rect x="90" y="468" width="1420" height="132" fill="#ffffff"/>
+    <rect x="90" y="600" width="1420" height="132" fill="#f5f4ee"/>
+    <rect x="90" y="732" width="1420" height="132" fill="#ffffff"/>
+    <rect x="90" y="864" width="1420" height="132" fill="#f5f4ee"/>
+    <path d="M700 336 V996 M440 336 V996 M1130 336 V996"/>
+  </g>
+  <g font-family="Noto Naskh Arabic, serif" fill="#273b41" font-size="27" direction="rtl" unicode-bidi="plaintext">
+    <text x="1350" y="414" text-anchor="middle">وقت</text>
+    <text x="1350" y="546" text-anchor="middle">علم و صلاحیت</text>
+    <text x="1350" y="678" text-anchor="middle">مال اور وسائل</text>
+    <text x="1350" y="810" text-anchor="middle">لوگ اور تعلقات</text>
+    <text x="1350" y="942" text-anchor="middle">معلومات اور رازداری</text>
+  </g>
+  <g stroke="#d1cec4" stroke-width="2" stroke-dasharray="6 6">
+    <path d="M720 410 H1110 M720 445 H1110 M460 410 H680 M460 445 H680 M1150 410 H1490 M1150 445 H1490"/>
+    <path d="M720 542 H1110 M720 577 H1110 M460 542 H680 M460 577 H680 M1150 542 H1490 M1150 577 H1490"/>
+    <path d="M720 674 H1110 M720 709 H1110 M460 674 H680 M460 709 H680 M1150 674 H1490 M1150 709 H1490"/>
+    <path d="M720 806 H1110 M720 841 H1110 M460 806 H680 M460 841 H680 M1150 806 H1490 M1150 841 H1490"/>
+    <path d="M720 938 H1110 M720 973 H1110 M460 938 H680 M460 973 H680 M1150 938 H1490 M1150 973 H1490"/>
+  </g>
+  <rect x="90" y="1024" width="1420" height="76" rx="14" fill="#e9eee9" stroke="#b8c8bd" stroke-width="2"/>
+  <text x="1450" y="1071" text-anchor="end" font-family="Noto Naskh Arabic, serif" font-size="24" fill="#253c32" direction="rtl" unicode-bidi="plaintext">یاد رکھیں: صرف ایک قابلِ عمل اصلاح منتخب کریں۔ ذاتی راز یا حساس معلومات لکھنا ضروری نہیں۔</text>
+</svg>

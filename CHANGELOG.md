@@ -1280,3 +1280,16 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Updated the Chapter 05 outline, consolidated E01 outline, Volume I index and specification, E01 README and course architecture, central course directory, architecture tracker, course-status dashboard, pending-work ledger and changelog.
 - All Qur'an/Hadith, Seerah, Sahifah philology, legal history, Ahl al-Suffah/education, market supervision, specialist, educational, Urdu/Arabic, safeguarding, accessibility, production and publication review gates remain open. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
 - E01 progress: 5/14 learner manuscripts, 5/14 instructor keys, 5/14 preliminary source registers, 10 SVG working visuals, 0 approved manuscripts. Next: Chapter 06 — *Major Events During the Prophetic Period*.
+
+
+## 24 December 2026 — E06 Chapter 02 initial Urdu-first working package
+
+- Added **Leadership as Amanah — قیادت بطور امانت** as an initial learner manuscript in the E06 master course workspace.
+- Added the separate instructor answer key, preliminary source register, two original SVG working assets, chapter README and chapter-specific pending-work checklist.
+- Developed the chapter around amanah as entrusted responsibility and the instructional framework of competence, integrity and accountability. It distinguishes personal responsibility, delegated authority, privacy, conflict of interest and appropriate answerability.
+- Used Qur'anic locators for al-Ahzab 33:72, al-Nisa 4:58, al-Anfal 8:27, al-Qasas 28:26 and Yusuf 12:55, without quoting unverified Arabic or translated wording.
+- Recorded Sahih al-Bukhari 59 and 660 and Sahih Muslim 1031a as online locator leads; all source entries remain UNVERIFIED pending printed-source collation and qualified review.
+- Did not present “Faithful in little before much” as a Hadith because no exact Hadith source was identified. Did not attribute the “ruler's sleepless servant” imagery to a historical figure because no exact source was supplied or established. Cross-referenced the shepherd narration to Chapter 01.
+- Updated the E06 Chapter 02 outline status, Volume I chapter index, E06 course README and architecture, book specification, course directory, progress dashboard, course-status ledger, central pending-work ledger and changelog.
+- E06 first-draft repository progress: **1/16 learner manuscripts, 1/16 instructor keys, 1/16 preliminary source registers and 2 SVG working assets; 0 approved manuscripts.** Chapter 01 handoff materials are not counted because they were not found committed in the master repository.
+- Printed-source collation, Hadith/tafsir/Islamic governance specialist review, education, Urdu/Arabic, safeguarding, SVG rendering/accessibility, editorial and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.

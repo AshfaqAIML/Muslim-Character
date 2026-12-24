@@ -3779,3 +3779,22 @@ Initial seven-file Urdu-first working package committed on `main`. The chapter c
 
 **Progress after Chapter 05:** 5/14 learner manuscripts, 5/14 instructor keys, 5/14 preliminary source registers, 10 SVG working visuals, 0 approved manuscripts. Volume I is 5/7. D-03 and D-04 remain open.
 **Next:** E01 Chapter 06 — *Major Events During the Prophetic Period*.
+
+
+---
+
+## E06 — Chapter 02: Leadership as Amanah
+
+Initial Urdu-first working package committed on 24 December 2026. Package files are recorded under the E06 Volume I chapter directory.
+
+- Learner manuscript: CHAPTER-02-LEADERSHIP-AS-AMANAH.md
+- Separate instructor answer key: answer-keys/CHAPTER-02-ANSWER-KEY.md
+- Preliminary source register: source-registers/CHAPTER-02-SOURCE-REGISTER.md
+- Original SVG working assets: AMANAH-THREE-CONDITIONS and TRUST-AUDIT-WORKSHEET
+- Chapter README and chapter-specific pending-work checklist
+
+**Scope and source cautions:** The chapter treats amanah broadly and uses competence, integrity and accountability as an instructional framework, not as a claim of an exhaustive or unanimously fixed legal taxonomy. Qur'an 28:26 remains in its hiring context; Qur'an 12:55 remains in the particular Yusuf narrative. The outline's “Faithful in little before much” has no identified Hadith locator and is not taught as a Hadith. The “ruler's sleepless servant” image lacks an exact traceable source and is not attributed to a historical figure. The shepherd narration is cross-referenced to Chapter 01 rather than retaught in full.
+
+**Current gate state:** All Qur'an/Hadith and classical-source entries remain UNVERIFIED. Printed Mushaf, translation, tafsir, Hadith edition, numbering, wording and grading checks remain open. Qualified Islamic governance/Hadith/tafsir review, educational review, Urdu/Arabic proofreading, safeguarding review, SVG browser/mobile/print/accessibility checks and publication review remain open. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed. Approved manuscripts: 0.
+
+**Repository reconciliation:** The previous handoff reports that Chapter 01 was prepared, but no Chapter 01 manuscript package was found in the current master-branch read-back. It is not included in E06's repository draft count until its files are integrated and verified.

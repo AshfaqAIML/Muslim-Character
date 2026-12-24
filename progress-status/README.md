@@ -1,6 +1,6 @@
 # Progress and Status Dashboard
 
-**Last reconciled:** 23 December 2026
+**Last reconciled:** 24 December 2026
 **Overall status:** The website roadmap records Phases 1–8 of 15 as complete. Curriculum and manuscript work remains in draft/review stages; no book publication or qualified scholarly approval is recorded.
 
 This dashboard is the current navigation and status index. A listed title, outline,
@@ -53,7 +53,7 @@ are recorded in the [reconciliation note](./00-project-foundation/STATUS-RECONCI
 | B | Character, Spirituality and Personal Development | **In progress** | B01 14/14, B02 13/13, B03 14/14, B04 12/12 and B05 12/12 initial first-draft packages are complete; B06 has Chapters 01–05 at 5/12; YE-05 remains a separate pathway edition at 5/12. Source collation and all review gates remain open. |
 | C | Muslim Family and Relationships | **In progress** | C07 has 13/13 initial five-file Urdu-first packages and 26/26 SVG visuals; source collation and scholarly, educational, safeguarding, language, editorial and accessibility reviews remain pending. Other School C titles remain at their separately recorded planning stages. |
 | D | Islam and the Modern World | **In progress** | D01 and D02 have initial chapter-draft sets; D03 has its architecture, 17 chapter outlines and Chapters 01–02 working drafts. Chapter 02 also has its instructor key, preliminary source register and two SVG visuals. All 17 D03 chapters are authorised for sequential working-draft production. Specialist review and all approval/publication gates remain open. D07 now has Chapters 01–12 initial Urdu-first packages (12/14), with 24 SVG working visuals and no approved manuscripts; Chapters 13–14 remain outline-only. Other D-course statuses remain as listed in the [course directory](../courses/README.md). |
-| E | Islamic Civilisation, Leadership and the Future | **In progress** | E02 has initial seven-file working packages for Chapters 01–11 (11/15); Chapters 12–15 remain outline-stage. Volume I is 3/3, Volume II 6/6 and Volume III 2/6. All sources are UNVERIFIED and no E02 manuscript is approved. Other School E courses remain planned. |
+| E | Islamic Civilisation, Leadership and the Future | **In progress** | E02 has initial seven-file working packages for Chapters 01–11 (11/15); Chapters 12–15 remain outline-stage. Volume I is 3/3, Volume II 6/6 and Volume III 2/6. E06 now has one initial Urdu-first working package (Chapter 02; 1/16) with a separate key, preliminary source register and two SVG assets; Chapter 01 handoff materials are not yet integrated in the master repository. E06 sources remain UNVERIFIED and no E06 manuscript is approved. Other School E courses remain planned. |
 
 See the [master curriculum catalogue](./01-curriculum-architecture/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md)
 and [course directory](../courses/README.md) for course

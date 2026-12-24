@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 17+
 - **Prerequisites:** A03, B01, D01 and E01
 - **Primary discipline:** Islamic political ethics and governance
-- **Course status:** Planned — no manuscript
+- **Course status:** In progress — Chapter 02 has an initial Urdu-first working package; all source and review gates remain open
 
 ## Course Description
 

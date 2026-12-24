@@ -2,29 +2,41 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E06
 
-This is the E06 course architecture workspace. **No manuscript exists yet** — this
-workspace holds planning documents only (course architecture, volume specifications and
-chapter outlines). It is honest by design: nothing here is drafted, reviewed or approved
-teaching material.
+This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapter 02 now has an initial Urdu-first working package**; the rest of the chapters remain at their documented planning stages. No manuscript has been approved or published.
 
 ## Documents
 
-- [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways, overlaps
-- Volume specifications and chapter outlines:
-
-- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (16 chapter outlines)
+- [Course architecture](COURSE-ARCHITECTURE_v1.0.md) — identity, structure, sources, pathways and overlaps
+- [Consolidated chapters outline](chapters_outline.md) — controlling course-level plan
+- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) — proposed allocation; D-03 remains open
+- [Volume I chapter index](books/VOLUME-01/chapters/README.md) — current chapter-package status
+- Chapter-specific outlines: books/VOLUME-01/chapter-outlines/
 
 ## Quick facts
 
 - Core textbook: *Leadership in Islam: Justice, Shura, Accountability and Public Service*
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 17+ · Prerequisites: A03, B01, D01 and E01
-- Status: **Planned — architecture and outlines only**
+- Language: Urdu-first; Arabic source text only after verification; limited English support
+- Current first-draft repository count: 1/16 learner manuscripts; 0 approved manuscripts
+- Chapter 02 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
+- Chapter 01: previously reported as prepared in the conversation handoff, but no committed package was found in the master-branch read-back; it is not included in repository counts until integrated and verified.
+- Status: **In progress — initial Chapter 02 working package; all source and review gates remain open**
 
-## How to write a chapter here
+## Writing and review rules
 
-1. Read the course architecture for boundaries and the overlap register.
-2. Open the chapter's outline file for purpose, objectives, topics and sources.
-3. Verify every religious source through the approved register before writing.
-4. Follow the textbook template and editorial style guide.
-5. Submit for educational, editorial and scholarly review — no self-approval.
+1. Consult the course architecture and consolidated outline for boundaries and overlaps.
+2. Consult the exact individual chapter outline before drafting.
+3. Verify every religious source through the approved register; online locators do not replace printed-source collation.
+4. Follow the textbook template and Urdu-first editorial style guide.
+5. Submit to qualified scholarly, educational, language, safeguarding and production review. No author or coding agent may self-approve religious material.
+6. Do not mark a chapter approved or published until the required human decisions and production evidence are recorded.
+
+## Current Chapter 02 review state
+
+- All source-register entries remain UNVERIFIED.
+- Hadith and Qur'an printed-source collation remains open.
+- Islamic governance specialist review remains open.
+- Educational, Urdu/Arabic, safeguarding, SVG accessibility and production review remain open.
+- D-03 volume allocation and D-04 parts grouping remain curriculum-owner decisions.
+- DOCX/PDF and website/CMS integration have not been performed.
