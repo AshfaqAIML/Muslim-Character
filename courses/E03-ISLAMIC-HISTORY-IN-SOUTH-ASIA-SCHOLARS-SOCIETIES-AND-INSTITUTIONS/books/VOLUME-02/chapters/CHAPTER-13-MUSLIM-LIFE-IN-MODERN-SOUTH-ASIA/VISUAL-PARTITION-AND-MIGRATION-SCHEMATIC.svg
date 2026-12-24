@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" role="img" aria-labelledby="title desc">
+<title id="title">Partition and migration: a schematic regional map</title>
+<desc id="desc">A schematic, non-geographic diagram showing the 1947 creation of India and Pakistan, the western and eastern wings of Pakistan, migration in both directions, and the distinct Punjab and Bengal patterns. It explicitly does not depict the exact boundary line.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f7fa"/><stop offset="1" stop-color="#e8eef3"/></linearGradient>
+ <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#173b55"/><stop offset="1" stop-color="#28677a"/></linearGradient>
+ <marker id="arrA" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#8d5a36"/></marker>
+ <marker id="arrB" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2d7a79"/></marker>
+ <style>
+ .h{font:700 38px Arial,sans-serif;fill:#fff}.sub{font:20px Arial,sans-serif;fill:#dbe8ef}
+ .label{font:700 24px Arial,sans-serif;fill:#18364f}.body{font:18px Arial,sans-serif;fill:#344c5e}
+ .small{font:16px Arial,sans-serif;fill:#526a7a}.chip{font:700 16px Arial,sans-serif;fill:#fff}
+ .foot{font:16px Arial,sans-serif;fill:#dbe8ef}
+ </style>
+</defs>
+<rect width="1600" height="1050" fill="url(#bg)"/>
+<rect width="1600" height="145" fill="url(#head)"/>
+<text x="70" y="65" class="h">PARTITION AND MIGRATION — REGIONAL SCHEMATIC</text>
+<text x="72" y="108" class="sub">1947 created two Dominions; Punjab and Bengal experienced different, two-way patterns of movement.</text>
+<rect x="65" y="180" width="1470" height="110" rx="18" fill="#fff" stroke="#c2d0db" stroke-width="2"/>
+<text x="95" y="222" class="label">Before August 1947</text>
+<text x="95" y="260" class="body">British India contained multiple provinces, princely states, languages, religions and local political systems.</text>
+<path d="M800 290 V350" stroke="#6b8190" stroke-width="4"/>
+<path d="M790 340 L800 355 L810 340" fill="none" stroke="#6b8190" stroke-width="4"/>
+<rect x="65" y="365" width="1470" height="130" rx="18" fill="#e0e9ef" stroke="#a8bbc8" stroke-width="2"/>
+<text x="95" y="410" class="label">August 1947 — political division</text>
+<rect x="95" y="430" width="650" height="45" rx="10" fill="#315c78"/>
+<text x="125" y="460" class="chip">INDIA</text>
+<rect x="855" y="430" width="650" height="45" rx="10" fill="#287d78"/>
+<text x="885" y="460" class="chip">PAKISTAN — WESTERN AND EASTERN WINGS</text>
+<text x="800" y="460" text-anchor="middle" class="small">Boundary decisions</text>
+<text x="800" y="482" text-anchor="middle" class="small">and local implementation</text>
+<text x="800" y="525" text-anchor="middle" class="small">The schematic does not show a precise border or territorial map.</text>
+<g>
+ <rect x="65" y="560" width="700" height="310" rx="20" fill="#fff" stroke="#9eb3c2" stroke-width="2"/>
+ <text x="95" y="605" class="label">Punjab — rapid upheaval and large-scale movement</text>
+ <rect x="95" y="635" width="240" height="75" rx="13" fill="#315c78"/>
+ <text x="215" y="680" text-anchor="middle" class="chip">India side</text>
+ <rect x="495" y="635" width="240" height="75" rx="13" fill="#287d78"/>
+ <text x="615" y="680" text-anchor="middle" class="chip">Pakistan side</text>
+ <path d="M350 654 C395 615 435 615 480 654" fill="none" stroke="#8d5a36" stroke-width="6" marker-end="url(#arrA)"/>
+ <path d="M480 692 C435 735 395 735 350 692" fill="none" stroke="#2d7a79" stroke-width="6" marker-end="url(#arrB)"/>
+ <text x="395" y="635" text-anchor="middle" class="small">movement</text>
+ <text x="395" y="758" text-anchor="middle" class="body">Both directions</text>
+ <text x="95" y="805" class="small">Local outcomes varied by district, family, class and time.</text>
+ <text x="95" y="837" class="small">Do not treat every village or journey as identical.</text>
+</g>
+<g>
+ <rect x="835" y="560" width="700" height="310" rx="20" fill="#fff" stroke="#9eb3c2" stroke-width="2"/>
+ <text x="865" y="605" class="label">Bengal — a longer, multi-stage borderland history</text>
+ <rect x="865" y="635" width="240" height="75" rx="13" fill="#315c78"/>
+ <text x="985" y="680" text-anchor="middle" class="chip">West Bengal / India</text>
+ <rect x="1265" y="635" width="240" height="75" rx="13" fill="#287d78"/>
+ <text x="1385" y="680" text-anchor="middle" class="chip">East Bengal / Pakistan</text>
+ <path d="M1120 654 C1165 615 1205 615 1250 654" fill="none" stroke="#8d5a36" stroke-width="6" marker-end="url(#arrA)"/>
+ <path d="M1250 692 C1205 735 1165 735 1120 692" fill="none" stroke="#2d7a79" stroke-width="6" marker-end="url(#arrB)"/>
+ <text x="1165" y="635" text-anchor="middle" class="small">movement</text>
+ <text x="1165" y="758" text-anchor="middle" class="body">Both directions</text>
+ <text x="865" y="805" class="small">Movement continued in phases over later years.</text>
+ <text x="865" y="837" class="small">East Pakistan became Bangladesh in 1971.</text>
+</g>
+<rect x="65" y="905" width="1470" height="85" rx="18" fill="#173b55"/>
+<text x="95" y="942" class="chip">READING RULE</text>
+<text x="95" y="972" class="foot">A schematic model, not an exact historical boundary map. Verify local movements with regional records and oral histories.</text>
+</svg>
