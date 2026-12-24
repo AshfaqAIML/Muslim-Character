@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 13
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Expanded Urdu-first manuscript and twelve-lesson package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Expanded Urdu-first manuscript and twelve-lesson package committed.** The official title, purpose and learning objectives are retained. This remains a working draft; no scholarly approval or publication release is implied.
 
 ## Chapter Purpose
 
@@ -79,6 +79,32 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
+## Current Package Links
+
+- [Standalone book README](../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/README.md)
+- [Book plan and detailed table of contents](../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition — twelve detailed lessons](../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Source and verification register](../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/SOURCE-REGISTER.md)
+- [Instructor guide and answer key](../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Pending-work checklist](../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/PENDING-WORK.md)
+- [Partition and migration schematic](../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/VISUAL-PARTITION-AND-MIGRATION-SCHEMATIC.svg)
+- [Three-states comparison](../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/VISUAL-THREE-STATES-COMPARISON.svg)
+
+## Individual Expanded Lessons
+
+- [Lesson 01] (../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/LESSON-01-PARTITION-POLITICAL-CHRONOLOGY.md)
+- [Lesson 02] (../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/LESSON-02-PARTITION-VIOLENCE-AND-HUMAN-COST.md)
+- [Lesson 03] (../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/LESSON-03-TWO-WAY-MIGRATION-AND-RESETTLEMENT.md)
+- [Lesson 04] (../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/LESSON-04-PAKISTAN-ISLAMIC-PROJECT-AND-CONSTITUTION.md)
+- [Lesson 05] (../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/LESSON-05-EAST-PAKISTAN-TO-BANGLADESH.md)
+- [Lesson 06] (../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/LESSON-06-INDIAN-MUSLIMS-CITIZENSHIP-AND-CONTRIBUTION.md)
+- [Lesson 07] (../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/LESSON-07-DIASPORA-MIGRATION-WAVES.md)
+- [Lesson 08] (../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/LESSON-08-GULF-MIGRATION-AND-LABOUR.md)
+- [Lesson 09] (../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/LESSON-09-BRITAIN-EUROPE-AND-BEYOND.md)
+- [Lesson 10] (../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/LESSON-10-TRANSNATIONAL-FAMILIES-AND-INSTITUTIONS.md)
+- [Lesson 11] (../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/LESSON-11-YOUTH-LANGUAGE-AND-IDENTITY.md)
+- [Lesson 12] (../chapters/CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/LESSON-12-RESPONSIBLE-PARTITION-STUDY.md)
+
 ## Assessment Plan
 
 - **Knowledge questions:** based on the chapter's key terms and facts.
@@ -89,12 +115,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: Expanded Urdu-first reading edition and twelve individual lessons committed; review pending
+- Source collation: Preliminary source register created; all entries UNVERIFIED
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
 - Publication: Not started
+
+## Current Package Status
+
+Expanded three-part, twelve-lesson Urdu-first working book committed. Source collation, Partition and regional history, constitutional/legal, migration/diaspora, gender/trauma, Urdu proofreading, education, SVG validation, accessibility and publication gates remain pending. No source is VERIFIED and no scholarly approval is claimed.
 
 ## Editorial Notes
 
