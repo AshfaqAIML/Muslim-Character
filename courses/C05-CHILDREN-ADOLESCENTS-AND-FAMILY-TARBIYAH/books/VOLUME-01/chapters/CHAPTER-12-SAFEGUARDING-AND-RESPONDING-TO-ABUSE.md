@@ -355,3 +355,13 @@ POCSO کی “child” تعریف اٹھارہ سال سے کم عمر کے لی
 - POCSO کا قانونی اطلاق خاص طور پر اٹھارہ سال سے کم عمر بچوں کے لیے ہے؛ بالغ learners کے مسائل متعلقہ بالغ قانون اور خدمات کے تحت دیکھے جائیں۔
 - India/J&K قانونی، institutional safeguarding، clinical/trauma-informed، educational، scholarly، Urdu/Arabic، editorial اور accessibility review لازمی ہیں۔
 - کوئی قانونی، طبی، فقہی یا اشاعتی منظوری اس ابتدائی مسودے سے مراد نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Response Protocol Card](visuals/CHAPTER-12-RESPONSE-PROTOCOL-CARD.svg)
+
+*بصری معاونت: Response Protocol Card۔*
+
+![Diagram: Signs Poster Parent](visuals/CHAPTER-12-SIGNS-POSTER-PARENT.svg)
+
+*بصری معاونت: Signs Poster Parent۔*

@@ -361,3 +361,13 @@
 - یہ باب سرمایہ کاری، قرض، زکوٰۃ، نفقہ، وراثت، قانونی بالغ ہونے کی تاریخ، طبی تشخیص یا کسی مخصوص خاندانی تنازع کا فیصلہ نہیں کرتا۔
 - مالی، developmental/educational، health, food-safety, disability/accessibility, legal, safeguarding, Urdu/Arabic, scholarly, editorial اور SVG accessibility reviews باقی ہیں۔
 - کوئی شرعی، طبی، مالی، قانونی یا اشاعتی منظوری اس مسودے سے مراد نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Handover Timeline](visuals/CHAPTER-11-HANDOVER-TIMELINE.svg)
+
+*بصری معاونت: Handover Timeline۔*
+
+![Diagram: Life Skills Checklist](visuals/CHAPTER-11-LIFE-SKILLS-CHECKLIST.svg)
+
+*بصری معاونت: Life Skills Checklist۔*
