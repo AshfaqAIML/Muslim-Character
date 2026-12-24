@@ -9,7 +9,7 @@
 <text x="600" y="214" text-anchor="middle" direction="rtl" font-family="sans-serif" font-size="27" fill="#ffffff">ایک بنیادی پیغام: اللہ تعالیٰ کی بندگی اور حق کی دعوت</text>
 <g font-family="sans-serif">
 <rect x="90" y="294" width="1020" height="230" rx="22" fill="#e6eef0" stroke="#9ab1bb" stroke-width="2"/>
-<text x="1050" y="345" text-anchor="end" direction="rtl" font-size="29" fill="#254452">ابتدائی انبیاء اور قدیم اقوام</text>
+<text x="1050" y="345" text-anchor="start" direction="rtl" font-size="29" fill="#254452">ابتدائی انبیاء اور قدیم اقوام</text>
 <text x="150" y="345" font-size="18" fill="#536d76">گروہ ۱</text>
 <g fill="#31596c">
 <rect x="135" y="382" width="280" height="54" rx="14"/><rect x="460" y="382" width="280" height="54" rx="14"/><rect x="785" y="382" width="280" height="54" rx="14"/>
@@ -20,7 +20,7 @@
 </g>
 
 <rect x="90" y="552" width="1020" height="286" rx="22" fill="#eef0e5" stroke="#abb69a" stroke-width="2"/>
-<text x="1050" y="603" text-anchor="end" direction="rtl" font-size="29" fill="#35452d">حضرت ابراہیم علیہ السلام کا خاندان اور متعلقہ انبیاء</text>
+<text x="1050" y="603" text-anchor="start" direction="rtl" font-size="29" fill="#35452d">حضرت ابراہیم علیہ السلام کا خاندان اور متعلقہ انبیاء</text>
 <text x="150" y="603" font-size="18" fill="#5b6b4d">گروہ ۲</text>
 <g fill="#58694b">
 <rect x="135" y="643" width="280" height="54" rx="14"/><rect x="460" y="643" width="280" height="54" rx="14"/><rect x="785" y="643" width="280" height="54" rx="14"/>
@@ -32,7 +32,7 @@
 </g>
 
 <rect x="90" y="866" width="1020" height="430" rx="22" fill="#f1eadd" stroke="#c9b899" stroke-width="2"/>
-<text x="1050" y="917" text-anchor="end" direction="rtl" font-size="29" fill="#59462d">دوسری اقوام اور بنی اسرائیل کے انبیاء</text>
+<text x="1050" y="917" text-anchor="start" direction="rtl" font-size="29" fill="#59462d">دوسری اقوام اور بنی اسرائیل کے انبیاء</text>
 <text x="150" y="917" font-size="18" fill="#7a6548">گروہ ۳</text>
 <g fill="#8a6841">
 <rect x="135" y="956" width="280" height="54" rx="14"/><rect x="460" y="956" width="280" height="54" rx="14"/><rect x="785" y="956" width="280" height="54" rx="14"/>
@@ -46,7 +46,7 @@
 <text x="600" y="1220" fill="#6e5337">یونس — 37:139–148</text>
 </g>
 <rect x="90" y="1324" width="1020" height="178" rx="22" fill="#e7edf3" stroke="#a5b7c8" stroke-width="2"/>
-<text x="1050" y="1375" text-anchor="end" direction="rtl" font-size="29" fill="#2e4359">بعد کے انبیاء اور آخری رسول</text>
+<text x="1050" y="1375" text-anchor="start" direction="rtl" font-size="29" fill="#2e4359">بعد کے انبیاء اور آخری رسول</text>
 <text x="150" y="1375" font-size="18" fill="#536d80">گروہ ۴</text>
 <g fill="#3b5c7a">
 <rect x="135" y="1416" width="280" height="54" rx="14"/><rect x="460" y="1416" width="280" height="54" rx="14"/><rect x="785" y="1416" width="280" height="54" rx="14"/><rect x="460" y="1480" width="280" height="0" rx="0"/>
