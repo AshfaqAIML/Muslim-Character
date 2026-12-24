@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render D01-D08 SVGs for technical and human visual QA; never auto-approve."""
+"""Render D01-D08 SVGs after XML and RTL alignment corrections; never auto-approve."""
 from __future__ import annotations
 
 import json
