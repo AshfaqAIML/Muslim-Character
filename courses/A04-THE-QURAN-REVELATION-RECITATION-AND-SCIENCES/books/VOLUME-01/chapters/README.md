@@ -4,7 +4,7 @@
 **کورس:** A04 — The Qur'an: Revelation, Recitation and Sciences  
 **جلد:** I of 1 · منصوبہ بند ابواب: 13  
 **زبان:** اردو اول؛ اصل قرآنی عربی؛ معاون انگریزی  
-**حیثیت:** ابواب 01–09 کے learner manuscripts، الگ جوابی کلیدیں اور source registers کے پہلے drafts موجود؛ review gates کھلے ہیں۔
+**حیثیت:** ابواب 01–10 کے learner manuscripts، الگ جوابی کلیدیں اور source registers کے پہلے drafts موجود؛ review gates کھلے ہیں۔
 
 ## باب وار فہرست
 
@@ -19,12 +19,12 @@
 | 07 | قرآن کی تدوین اور حفاظت | [مسودہ](CHAPTER-07-COMPILATION-AND-PRESERVATION-OF-THE-QURAN.md) | [جوابی کلید](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [ماخذی رجسٹر](../reviews/CHAPTER-07-SOURCE-REGISTER_v1.0.md) | پہلا اداریاتی مسودہ؛ جائزے باقی |
 | 08 | قراءات کا تعارف | [مسودہ](CHAPTER-08-INTRODUCTION-TO-QIRAAT.md) | [جوابی کلید](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [ماخذی رجسٹر](../reviews/CHAPTER-08-SOURCE-REGISTER_v1.0.md) | پہلا اداریاتی مسودہ؛ جائزے باقی |
 | 09 | تجوید اور درست تلاوت | [مسودہ](CHAPTER-09-TAJWID-AND-CORRECT-RECITATION.md) | [جوابی کلید](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [ماخذی رجسٹر](../reviews/CHAPTER-09-SOURCE-REGISTER_v1.0.md) | پہلا اداریاتی مسودہ؛ جائزے باقی |
-| 10 | [ترجمہ، تفسیر اور تدبر](../chapter-outlines/CHAPTER-10-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
+| 10 | ترجمہ، تفسیر اور تدبر | [مسودہ](CHAPTER-10-TRANSLATION-TAFSIR-AND-TADABBUR.md) | [جوابی کلید](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [ماخذی رجسٹر](../reviews/CHAPTER-10-SOURCE-REGISTER_v1.0.md) | پہلا اداریاتی مسودہ؛ جائزے باقی |
 | 11 | [اسباب النزول](../chapter-outlines/CHAPTER-11-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
 | 12 | [علوم القرآن کا تعارف](../chapter-outlines/CHAPTER-12-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
 | 13 | [قرآن کا ادب اور روزمرہ تعلق](../chapter-outlines/CHAPTER-13-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
 
-## ابواب 01–09 کے وسائل
+## ابواب 01–10 کے وسائل
 
 ### باب 01 — قرآنِ کریم کیا ہے؟
 - [Learner manuscript](CHAPTER-01-WHAT-IS-THE-QURAN.md)
@@ -80,11 +80,17 @@
 - [ماخذی رجسٹر](../reviews/CHAPTER-09-SOURCE-REGISTER_v1.0.md)
 - [Planning-stage visual](../chapter-outlines/visuals/CHAPTER-09-TAJWID-MAKHARIJ-REFERENCE.svg)
 
+### باب 10 — ترجمہ، تفسیر اور تدبر
+- [Learner manuscript](CHAPTER-10-TRANSLATION-TAFSIR-AND-TADABBUR.md)
+- [جوابی کلید](answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [ماخذی رجسٹر](../reviews/CHAPTER-10-SOURCE-REGISTER_v1.0.md)
+- [Planning-stage visual embedded in learner chapter](../chapter-outlines/visuals/CHAPTER-10-TRANSLATION-TAFSIR-TADABBUR.svg)
+
 ## ترقی کی موجودہ حالت
 
-- learner manuscripts: 9 / 13
-- الگ جوابی کلیدیں: 9 / 13
-- ماخذی رجسٹر: 9 / 13
+- learner manuscripts: 10 / 13
+- الگ جوابی کلیدیں: 10 / 13
+- ماخذی رجسٹر: 10 / 13
 - مطبوعہ ماخذ سے مکمل تطبیق: 0 / 13
 - تخصصی علمی جائزہ: 0 / 13
 - تعلیمی پائلٹ اور جائزہ: 0 / 13
