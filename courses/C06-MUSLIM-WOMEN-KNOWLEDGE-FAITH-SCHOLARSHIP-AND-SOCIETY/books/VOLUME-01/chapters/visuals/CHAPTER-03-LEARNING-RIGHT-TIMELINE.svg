@@ -14,7 +14,7 @@
  <text x="1290" y="225" font-size="21" fill="#D8E6D9">تاریخی مثالیں — ہر دور میں مواقع یکساں نہیں تھے</text>
 </g>
 <path d="M1250 360 V1260" stroke="#AAB9AC" stroke-width="8" stroke-linecap="round"/>
-<g filter="url(#shadow)" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
  <circle cx="1250" cy="405" r="23" fill="#4E775F"/>
  <rect x="90" y="320" width="1080" height="205" rx="24" fill="#FFFFFF"/>
  <text x="1100" y="380" font-size="30" font-weight="700" fill="#28513F" text-anchor="start" direction="rtl" unicode-bidi="plaintext">رسول اللہ ﷺ کا زمانہ</text>
