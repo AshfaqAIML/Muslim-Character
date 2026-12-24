@@ -20,32 +20,32 @@
     <rect x="90" y="145" width="1020" height="100" rx="18" class="panel"/>
     <circle cx="1040" cy="195" r="25" fill="#2563eb"/>
     <text x="1040" y="204" text-anchor="middle" font-size="23" fill="#fff">1</text>
-    <text x="980" y="184" class="title" text-anchor="end" direction="rtl">کام کی نوعیت</text>
-    <text x="980" y="217" class="body" text-anchor="end" direction="rtl">اصل فرائض، معاہدہ اور آمدنی کے طریقے کو سمجھیں۔</text>
+    <text x="980" y="184" class="title" text-anchor="start" direction="rtl">کام کی نوعیت</text>
+    <text x="980" y="217" class="body" text-anchor="start" direction="rtl">اصل فرائض، معاہدہ اور آمدنی کے طریقے کو سمجھیں۔</text>
 
     <rect x="90" y="265" width="1020" height="100" rx="18" class="panel"/>
     <circle cx="1040" cy="315" r="25" fill="#0f766e"/>
     <text x="1040" y="324" text-anchor="middle" font-size="23" fill="#fff">2</text>
-    <text x="980" y="304" class="title" text-anchor="end" direction="rtl">وقار اور شرعی حدود</text>
-    <text x="980" y="337" class="body" text-anchor="end" direction="rtl">لباس، پردہ، خلوت اور موجودہ ماحول کا مستند جائزہ لیں۔</text>
+    <text x="980" y="304" class="title" text-anchor="start" direction="rtl">وقار اور شرعی حدود</text>
+    <text x="980" y="337" class="body" text-anchor="start" direction="rtl">لباس، پردہ، خلوت اور موجودہ ماحول کا مستند جائزہ لیں۔</text>
 
     <rect x="90" y="385" width="1020" height="100" rx="18" class="panel"/>
     <circle cx="1040" cy="435" r="25" fill="#7c3aed"/>
     <text x="1040" y="444" text-anchor="middle" font-size="23" fill="#fff">3</text>
-    <text x="980" y="424" class="title" text-anchor="end" direction="rtl">سفر اور محرم</text>
-    <text x="980" y="457" class="body" text-anchor="end" direction="rtl">روزمرہ آمدورفت اور فقہی سفر کے سوال الگ رکھیں۔</text>
+    <text x="980" y="424" class="title" text-anchor="start" direction="rtl">سفر اور محرم</text>
+    <text x="980" y="457" class="body" text-anchor="start" direction="rtl">روزمرہ آمدورفت اور فقہی سفر کے سوال الگ رکھیں۔</text>
 
     <rect x="90" y="505" width="1020" height="100" rx="18" class="panel"/>
     <circle cx="1040" cy="555" r="25" fill="#be123c"/>
     <text x="1040" y="564" text-anchor="middle" font-size="23" fill="#fff">4</text>
-    <text x="980" y="544" class="title" text-anchor="end" direction="rtl">تحفظ اور شکایت</text>
-    <text x="980" y="577" class="body" text-anchor="end" direction="rtl">ہراسانی، دھمکی یا بدلے کی کارروائی کو معمول نہ سمجھیں۔</text>
+    <text x="980" y="544" class="title" text-anchor="start" direction="rtl">تحفظ اور شکایت</text>
+    <text x="980" y="577" class="body" text-anchor="start" direction="rtl">ہراسانی، دھمکی یا بدلے کی کارروائی کو معمول نہ سمجھیں۔</text>
 
     <rect x="90" y="625" width="1020" height="100" rx="18" class="panel"/>
     <circle cx="1040" cy="675" r="25" fill="#b45309"/>
     <text x="1040" y="684" text-anchor="middle" font-size="23" fill="#fff">5</text>
-    <text x="980" y="664" class="title" text-anchor="end" direction="rtl">مستند رہنمائی</text>
-    <text x="980" y="697" class="body" text-anchor="end" direction="rtl">فقہی سوال: مفتیہ/مفتی  •  قانونی سوال: مقامی ماہر</text>
+    <text x="980" y="664" class="title" text-anchor="start" direction="rtl">مستند رہنمائی</text>
+    <text x="980" y="697" class="body" text-anchor="start" direction="rtl">فقہی سوال: مفتیہ/مفتی  •  قانونی سوال: مقامی ماہر</text>
   </g>
   <text x="600" y="780" class="small" text-anchor="middle" direction="rtl">یہ عمومی تعلیمی خاکہ ہے؛ ذاتی فتویٰ یا قانونی مشورہ نہیں۔</text>
 </svg>
