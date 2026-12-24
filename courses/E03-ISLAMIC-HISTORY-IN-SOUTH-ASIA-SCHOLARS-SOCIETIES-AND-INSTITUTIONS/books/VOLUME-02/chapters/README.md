@@ -3,7 +3,7 @@
 
 **Course:** E03 — Islamic History in South Asia: Scholars, Societies and Institutions  
 **Volume:** II (proposed allocation; D-03 remains open)  
-**Status:** 8/10 initial chapter packages committed; 0 approved manuscripts.
+**Status:** 9/10 initial chapter packages committed; 0 approved manuscripts.
 
 ## Chapter 05 — Muslim Educational and Intellectual Institutions
 
@@ -108,9 +108,22 @@
 
 **Status:** Expanded three-part, twelve-lesson Urdu-first working book committed. All source entries remain UNVERIFIED; historical, education, print and gender-history review, Urdu proofreading, accessibility/visual inspection, DOCX/PDF production, LMS integration and publication approval remain open.
 
+## Chapter 13 — Muslim Life in Modern South Asia
+
+- [Standalone book README](CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/README.md)
+- [Book plan and detailed TOC](CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition — twelve detailed lessons](CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Source and verification register](CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/SOURCE-REGISTER.md)
+- [Instructor guide and answer key](CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Pending-work checklist](CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/PENDING-WORK.md)
+- [Partition and migration schematic](CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/VISUAL-PARTITION-AND-MIGRATION-SCHEMATIC.svg)
+- [Three-states comparison](CHAPTER-13-MUSLIM-LIFE-IN-MODERN-SOUTH-ASIA/VISUAL-THREE-STATES-COMPARISON.svg)
+
+**Status:** Expanded three-part, twelve-lesson Urdu-first working book committed. All source entries remain UNVERIFIED; Partition, modern South Asian, constitutional, migration, diaspora and oral-history review, Urdu proofreading, visual inspection, DOCX/PDF production, LMS integration and publication approval remain open.
+
 ## Remaining chapters
 
-Chapters 13–14 remain at their existing planning/outline stage. Their titles and sequence must be taken from the Volume II book specification and individual outlines; do not infer or renumber them.
+Chapter 14 remains at its existing planning/outline stage. Its title and sequence must be taken from the Volume II book specification and individual outline; do not infer or renumber it.
 
 ## Governance
 
