@@ -10,44 +10,44 @@
     <rect x="130" y="210" width="1180" height="100" rx="16" fill="#e8f0f2" stroke="#446577" stroke-width="2.5"/>
     <circle cx="1245" cy="260" r="28" fill="#446577"/>
     <text x="1245" y="270" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#ffffff">1</text>
-    <text x="1175" y="257" text-anchor="end" font-size="29" font-weight="700" fill="#173447">اثاثے کی فہرست</text>
-    <text x="1175" y="292" text-anchor="end" font-size="19" fill="#324c5a">جائیداد، کاروبار، اکاؤنٹس اور دیگر اثاثے</text>
+    <text x="1175" y="257" text-anchor="start" font-size="29" font-weight="700" fill="#173447">اثاثے کی فہرست</text>
+    <text x="1175" y="292" text-anchor="start" font-size="19" fill="#324c5a">جائیداد، کاروبار، اکاؤنٹس اور دیگر اثاثے</text>
 
     <rect x="130" y="330" width="1180" height="100" rx="16" fill="#edf1e8" stroke="#58704f" stroke-width="2.5"/>
     <circle cx="1245" cy="380" r="28" fill="#58704f"/>
     <text x="1245" y="390" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#ffffff">2</text>
-    <text x="1175" y="377" text-anchor="end" font-size="29" font-weight="700" fill="#243d2a">ملکیت کی وضاحت</text>
-    <text x="1175" y="412" text-anchor="end" font-size="19" fill="#40553f">ذاتی یا مشترکہ ملکیت اور دستاویزی ثبوت</text>
+    <text x="1175" y="377" text-anchor="start" font-size="29" font-weight="700" fill="#243d2a">ملکیت کی وضاحت</text>
+    <text x="1175" y="412" text-anchor="start" font-size="19" fill="#40553f">ذاتی یا مشترکہ ملکیت اور دستاویزی ثبوت</text>
 
     <rect x="130" y="450" width="1180" height="100" rx="16" fill="#f5eee3" stroke="#927044" stroke-width="2.5"/>
     <circle cx="1245" cy="500" r="28" fill="#927044"/>
     <text x="1245" y="510" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#ffffff">3</text>
-    <text x="1175" y="497" text-anchor="end" font-size="29" font-weight="700" fill="#594321">قرض اور واجبات</text>
-    <text x="1175" y="532" text-anchor="end" font-size="19" fill="#66543c">قرض، ضمانت، بقایا اور ادائیگیوں کی تاریخ</text>
+    <text x="1175" y="497" text-anchor="start" font-size="29" font-weight="700" fill="#594321">قرض اور واجبات</text>
+    <text x="1175" y="532" text-anchor="start" font-size="19" fill="#66543c">قرض، ضمانت، بقایا اور ادائیگیوں کی تاریخ</text>
 
     <rect x="130" y="570" width="1180" height="100" rx="16" fill="#eeeaf4" stroke="#6a5c82" stroke-width="2.5"/>
     <circle cx="1245" cy="620" r="28" fill="#6a5c82"/>
     <text x="1245" y="630" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#ffffff">4</text>
-    <text x="1175" y="617" text-anchor="end" font-size="29" font-weight="700" fill="#3d3350">پالیسی اور نامزدگی</text>
-    <text x="1175" y="652" text-anchor="end" font-size="19" fill="#504965">بیمہ، پنشن اور متعلقہ دستاویزات</text>
+    <text x="1175" y="617" text-anchor="start" font-size="29" font-weight="700" fill="#3d3350">پالیسی اور نامزدگی</text>
+    <text x="1175" y="652" text-anchor="start" font-size="19" fill="#504965">بیمہ، پنشن اور متعلقہ دستاویزات</text>
 
     <rect x="130" y="690" width="1180" height="100" rx="16" fill="#e9eef2" stroke="#526b7a" stroke-width="2.5"/>
     <circle cx="1245" cy="740" r="28" fill="#526b7a"/>
     <text x="1245" y="750" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#ffffff">5</text>
-    <text x="1175" y="737" text-anchor="end" font-size="29" font-weight="700" fill="#203c4b">اصل کاغذات کا محفوظ مقام</text>
-    <text x="1175" y="772" text-anchor="end" font-size="19" fill="#3d5360">محفوظ ذخیرہ اور مجاز رسائی</text>
+    <text x="1175" y="737" text-anchor="start" font-size="29" font-weight="700" fill="#203c4b">اصل کاغذات کا محفوظ مقام</text>
+    <text x="1175" y="772" text-anchor="start" font-size="19" fill="#3d5360">محفوظ ذخیرہ اور مجاز رسائی</text>
 
     <rect x="130" y="810" width="1180" height="100" rx="16" fill="#f3e9e8" stroke="#8a5b55" stroke-width="2.5"/>
     <circle cx="1245" cy="860" r="28" fill="#8a5b55"/>
     <text x="1245" y="870" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#ffffff">6</text>
-    <text x="1175" y="857" text-anchor="end" font-size="29" font-weight="700" fill="#563a37">قابلِ اعتماد رابطے</text>
-    <text x="1175" y="892" text-anchor="end" font-size="19" fill="#604744">خاندان، وصی/منتظم اور ماہرین کے رابطے</text>
+    <text x="1175" y="857" text-anchor="start" font-size="29" font-weight="700" fill="#563a37">قابلِ اعتماد رابطے</text>
+    <text x="1175" y="892" text-anchor="start" font-size="19" fill="#604744">خاندان، وصی/منتظم اور ماہرین کے رابطے</text>
 
     <rect x="130" y="930" width="1180" height="100" rx="16" fill="#f2eee5" stroke="#8d7848" stroke-width="2.5"/>
     <circle cx="1245" cy="980" r="28" fill="#8d7848"/>
     <text x="1245" y="990" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#ffffff">7</text>
-    <text x="1175" y="977" text-anchor="end" font-size="29" font-weight="700" fill="#594b29">مقامی قانونی و حنفی مشورہ</text>
-    <text x="1175" y="1012" text-anchor="end" font-size="19" fill="#685b3c">دستاویز پر دستخط سے پہلے ماہر سے تصدیق</text>
+    <text x="1175" y="977" text-anchor="start" font-size="29" font-weight="700" fill="#594b29">مقامی قانونی و حنفی مشورہ</text>
+    <text x="1175" y="1012" text-anchor="start" font-size="19" fill="#685b3c">دستاویز پر دستخط سے پہلے ماہر سے تصدیق</text>
   </g>
   <rect x="130" y="1050" width="1180" height="46" rx="13" fill="#173447"/>
   <text x="720" y="1081" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="19" font-weight="700" fill="#ffffff">یہ وصیت نامہ، وارثوں کی تقسیم یا قانونی مشورہ نہیں ہے۔</text>
