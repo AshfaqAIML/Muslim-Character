@@ -198,3 +198,13 @@
 ## ماخذ اور نظرثانی کی حیثیت
 
 اس مسودے میں قرآنی حوالوں کو تحقیقی رہنما کے طور پر درج کیا گیا ہے؛ عربی متن یا لفظی ترجمہ نقل نہیں کیا گیا۔ تمام دینی، کلاسیکی اور جدید تحقیقی ماخذ ابتدائی leads ہیں، تصدیق شدہ حوالہ جات نہیں۔ مطبوعہ نسخے، صفحہ/باب، ترجمہ، تفسیر/شرح اور سیاق کی جانچ، اہلِ سنت حنفی اہلِ علم کی مناسب نظرثانی، نفسیاتی/تعلیمی، اردو/عربی، اداری، رسائی اور safeguarding جائزہ باقی ہے۔ یہ ابتدائی تعلیمی مسودہ ہے، فتویٰ، تشخیص، علاج یا اشاعت کی منظوری نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Community Support Network Map](visuals/CHAPTER-12-COMMUNITY-SUPPORT-NETWORK-MAP.svg)
+
+*بصری معاونت: Community Support Network Map۔*
+
+![Diagram: Inclusive Community Action Plan](visuals/CHAPTER-12-INCLUSIVE-COMMUNITY-ACTION-PLAN.svg)
+
+*بصری معاونت: Inclusive Community Action Plan۔*

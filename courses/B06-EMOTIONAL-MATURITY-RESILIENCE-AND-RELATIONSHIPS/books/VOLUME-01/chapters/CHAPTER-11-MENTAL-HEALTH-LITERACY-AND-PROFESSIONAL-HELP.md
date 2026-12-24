@@ -178,3 +178,13 @@
 حدیث، کلاسیکی مسلم اخلاقی/طبی تاریخ اور معاصر ذہنی صحت کی رہنمائی کے لیے الگ ماخذ رجسٹر تیار کیا گیا ہے۔ تمام اندراجات UNVERIFIED ہیں۔ اس مسودے میں تشخیص، علاج کی ہدایت، مخصوص دوا یا ہیلپ لائن نمبر تجویز نہیں کیا گیا۔ مقامی رابطوں اور قانونی/safeguarding تقاضوں کی اشاعت سے پہلے سرکاری ذرائع سے تصدیق ضروری ہے۔
 
 **نظرثانی کی ضرورت:** اہلِ سنت حنفی/اہلِ سنت scholarly review جہاں دینی تعبیر شامل ہو؛ لائسنس یافتہ/اہل ذہنی صحت کے ماہر؛ بچوں اور نوجوانوں کے safeguarding specialist؛ تعلیمی ماہر؛ اردو/عربی proofreader؛ editor؛ accessibility reviewer۔ یہ مسودہ ان جائزوں سے پہلے منظور شدہ یا اشاعت کے لیے تیار نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Mental Health Literacy Card](visuals/CHAPTER-11-MENTAL-HEALTH-LITERACY-CARD.svg)
+
+*بصری معاونت: Mental Health Literacy Card۔*
+
+![Diagram: Personal Help Resources Template](visuals/CHAPTER-11-PERSONAL-HELP-RESOURCES-TEMPLATE.svg)
+
+*بصری معاونت: Personal Help Resources Template۔*
