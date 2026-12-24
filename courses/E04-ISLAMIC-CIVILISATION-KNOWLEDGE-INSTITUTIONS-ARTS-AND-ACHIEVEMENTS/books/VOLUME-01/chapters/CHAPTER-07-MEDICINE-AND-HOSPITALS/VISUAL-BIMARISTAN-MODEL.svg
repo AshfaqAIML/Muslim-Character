@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+<title id="title">بیمارستان کا عمومی تعلیمی ماڈل</title>
+<desc id="desc">ایک عمومی اسکیمیٹک خاکہ جس میں مریض کی نگہداشت، طبیب و معاون عملہ، ادویہ، تدریس، غذا و پانی، وقف اور انتظام کو مرکزی صحن کے گرد دکھایا گیا ہے۔ یہ کسی مخصوص تاریخی بیمارستان کا نقشہ نہیں اور تمام اداروں میں یہ اجزا یکساں موجود نہیں تھے۔</desc>
+<rect width="1400" height="1000" fill="#f7f4ec"/>
+<text x="700" y="58" text-anchor="middle" font-size="36" fill="#20304a">بیمارستان — عمومی ادارہ جاتی ماڈل</text>
+<text x="700" y="94" text-anchor="middle" font-size="19" fill="#465">تاریخی خاکہ، کسی مخصوص عمارت کا مستند نقشہ نہیں</text>
+<rect x="430" y="335" width="540" height="320" rx="28" fill="#e8dfcf" stroke="#7c6a4d" stroke-width="4"/>
+<text x="700" y="405" text-anchor="middle" font-size="30" fill="#20304a">مرکزی صحن / رابطہ</text>
+<text x="700" y="455" text-anchor="middle" font-size="20" fill="#465">مریض • اہلِ خدمت • انتظام</text>
+<g stroke="#536b8a" stroke-width="4" fill="none">
+<path d="M430 430 L300 260 L250 260"/>
+<path d="M970 430 L1100 260 L1150 260"/>
+<path d="M430 560 L300 760 L250 760"/>
+<path d="M970 560 L1100 760 L1150 760"/>
+<path d="M700 335 L700 190"/>
+<path d="M700 655 L700 830"/>
+</g>
+<g>
+<rect x="75" y="180" width="290" height="160" rx="18" fill="#fff" stroke="#8b9b83" stroke-width="3"/>
+<text x="220" y="228" text-anchor="middle" font-size="26" fill="#20304a">مریض کی نگہداشت</text>
+<text x="220" y="270" text-anchor="middle" font-size="18" fill="#465">داخل و بیرونی علاج</text>
+<text x="220" y="302" text-anchor="middle" font-size="18" fill="#465">علامات، آرام، نگرانی</text>
+<rect x="1035" y="180" width="290" height="160" rx="18" fill="#fff" stroke="#8b9b83" stroke-width="3"/>
+<text x="1180" y="228" text-anchor="middle" font-size="26" fill="#20304a">طبیب اور عملہ</text>
+<text x="1180" y="270" text-anchor="middle" font-size="18" fill="#465">تشخیص، علاج، معاونت</text>
+<text x="1180" y="302" text-anchor="middle" font-size="18" fill="#465">انتظام و صفائی</text>
+<rect x="75" y="680" width="290" height="160" rx="18" fill="#fff" stroke="#8b9b83" stroke-width="3"/>
+<text x="220" y="728" text-anchor="middle" font-size="26" fill="#20304a">ادویہ اور صیدلہ</text>
+<text x="220" y="770" text-anchor="middle" font-size="18" fill="#465">سادہ/مرکب دوا</text>
+<text x="220" y="802" text-anchor="middle" font-size="18" fill="#465">ذخیرہ و تیاری</text>
+<rect x="1035" y="680" width="290" height="160" rx="18" fill="#fff" stroke="#8b9b83" stroke-width="3"/>
+<text x="1180" y="728" text-anchor="middle" font-size="26" fill="#20304a">غذا، پانی، صفائی</text>
+<text x="1180" y="770" text-anchor="middle" font-size="18" fill="#465">مریض کی غذا</text>
+<text x="1180" y="802" text-anchor="middle" font-size="18" fill="#465">عمارت اور سہولت</text>
+<rect x="535" y="125" width="330" height="100" rx="18" fill="#fff" stroke="#8b9b83" stroke-width="3"/>
+<text x="700" y="165" text-anchor="middle" font-size="25" fill="#20304a">تعلیم و مطالعہ</text>
+<text x="700" y="198" text-anchor="middle" font-size="18" fill="#465">کتب، استاد، مشاہدہ</text>
+<rect x="535" y="830" width="330" height="100" rx="18" fill="#fff" stroke="#8b9b83" stroke-width="3"/>
+<text x="700" y="870" text-anchor="middle" font-size="25" fill="#20304a">وقف اور انتظام</text>
+<text x="700" y="903" text-anchor="middle" font-size="18" fill="#465">آمدنی، ناظر، اخراجات</text>
+<rect x="120" y="915" width="1160" height="55" rx="10" fill="#fff" stroke="#b7aa90"/>
+<text x="700" y="950" text-anchor="middle" font-size="17" fill="#455">تاریخی بیمارستانوں میں یہ اجزا، نام، ترتیب اور خدمات مختلف تھیں؛ خاکہ عمومی تعلیمی مثال ہے۔</text>
+</g></svg>
