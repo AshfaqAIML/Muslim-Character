@@ -72,13 +72,14 @@
 ### Chapter 05 — Identifying Community Needs
 
 - **Status:** Initial Urdu-first editorial working package; follows the controlling outline's three topics.
-- **Commit:** To be recorded after this package commit.
+- **Commit:** [053fc4647ddffc50a39a679a0a9582e297e92130](https://github.com/AshfaqAIML/Muslim-Character/commit/053fc4647ddffc50a39a679a0a9582e297e92130)
 - **Learner manuscript:** [Chapter 05](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-05-IDENTIFYING-COMMUNITY-NEEDS.md)
 - **Package README:** [Chapter 05 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-05-README.md)
 - **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
 - **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
 - **Visuals:** [Needs assessment toolkit](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-05-NEEDS-ASSESSMENT-TOOLKIT.svg) · [Priority matrix](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-05-NEEDS-PRIORITY-MATRIX.svg)
 - **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-05-PENDING-WORK.md)
+- **Read-back:** The learner Markdown and both SVG assets were fetched from main. Both SVG tag structures passed a basic balance check, and both relative Markdown image references were confirmed. This is structural checking, not visual rendering or browser approval.
 - **Review:** Source collation, qualified scholarly review, ABCD/needs-assessment research review, educational/safeguarding/Urdu proofing and visual/accessibility QA remain open. No DOCX/PDF or platform integration is claimed.
 
 ### Chapters 06–16

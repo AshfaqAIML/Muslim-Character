@@ -73,8 +73,6 @@
 
 | Chapter | Official title | Status |
 |---:|---|---|
-| 04 | Education and Human Development | Initial draft package |
-| 05 | Identifying Community Needs | Initial draft package |
 | 06 | Social Entrepreneurship | Outline only |
 | 07 | Ethical Technology and Innovation | Outline only |
 | 08 | Poverty Reduction and Social Welfare | Outline only |
