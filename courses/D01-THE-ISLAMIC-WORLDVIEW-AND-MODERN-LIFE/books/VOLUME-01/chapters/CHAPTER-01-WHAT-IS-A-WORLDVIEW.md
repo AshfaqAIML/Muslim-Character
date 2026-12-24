@@ -444,6 +444,18 @@ D01 میں اسلامی عالمی تصور اور جدید دنیا کے مخت
 - **تسلسل (Consistency):** خیالات، اصولوں اور عمل کے درمیان مناسب ہم آہنگی۔
 - **علمی دیانت (Intellectual Honesty):** ثبوت کی قوت کے مطابق بات کرنا، حدود تسلیم کرنا اور غلطی سامنے آنے پر اصلاح کرنا۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Worldview Lens Diagram](visuals/CHAPTER-01-WORLDVIEW-LENS-DIAGRAM.svg)
+
+*بصری معاونت: Worldview Lens Diagram۔*
+
+![Diagram: Worldview Self Diagnosis Worksheet](visuals/CHAPTER-01-WORLDVIEW-SELF-DIAGNOSIS-WORKSHEET.svg)
+
+*بصری معاونت: Worldview Self Diagnosis Worksheet۔*
+
 ## حوالہ جاتی حیثیت اور اگلے مراحل
 
 یہ ایک تفصیلی تعلیمی مسودہ ہے، تصدیق شدہ دینی حوالوں یا منظور شدہ اشاعتی متن کا متبادل نہیں۔ اس ورژن میں قرآن مجید یا حدیث کا کوئی لفظی اقتباس شامل نہیں کیا گیا۔ قرآن کے عمومی مقامات، احادیث کے ممکنہ موضوعات اور کلاسیکی کتب صرف ابتدائی تحقیقی سراغ ہیں۔ جدید علمی مضامین کے bibliographic locators درج ہونے سے بھی ان کی کتابی، علمی یا دینی جانچ مکمل نہیں ہو جاتی۔

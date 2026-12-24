@@ -432,3 +432,13 @@
 ## استاد کے لیے آخری یاد دہانی
 
 اس باب کا مقصد طلبہ کے ایمان، اخلاص، عبادت، روحانی مقام یا نفسیاتی حالت کی درجہ بندی کرنا نہیں۔ کسی طالب علم سے ذاتی تجربہ، بیماری، معذوری، خاندانی صورتِ حال، عبادت یا مالی حالت ظاہر کرنے پر اصرار نہ کیا جائے۔ نصوص کی تفسیر، نفس و روح کے علمی مباحث، شرعی ذمہ داری اور قانونی حقوق کے تفصیلی سوالات کو متعلقہ اہلِ اختصاص کی طرف منتقل کیا جائے۔ تمام حوالہ جات اس مرحلے پر UNVERIFIED ہیں اور باب کو اشاعت سے پہلے مطبوعہ مصادر، اہلِ علم اور متعلقہ ماہرین کی نظرثانی درکار ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Dignity Implications Checklist](visuals/CHAPTER-04-DIGNITY-IMPLICATIONS-CHECKLIST.svg)
+
+*بصری معاونت: Dignity Implications Checklist۔*
+
+![Diagram: Human Dimensions Diagram](visuals/CHAPTER-04-HUMAN-DIMENSIONS-DIAGRAM.svg)
+
+*بصری معاونت: Human Dimensions Diagram۔*

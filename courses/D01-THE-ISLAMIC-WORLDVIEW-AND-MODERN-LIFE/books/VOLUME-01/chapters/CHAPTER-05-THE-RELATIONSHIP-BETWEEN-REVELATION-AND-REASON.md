@@ -447,3 +447,13 @@ Chapter 06 — Knowledge, Truth and Moral Responsibility میں علم کے ذر
 کسی طالب علم کو سوال کرنے پر تحقیر یا مذہبی شناخت کے بارے میں منفی لیبل نہ دیا جائے۔ ذاتی شک، گھر کے اختلاف یا نجی مذہبی تجربے کا اظہار لازم نہ ہو۔ اگر سوال تخصصی ہو تو اسے اہلِ علم یا متعلقہ ماہر کے لیے نوٹ کیا جائے، نہ کہ فوری طور پر غیر محقق جواب دیا جائے۔ مسلمانوں یا یورپی/مسیحی مفکرین کے بارے میں یک طرفہ تاریخی فیصلے نہ سکھائے جائیں۔ سائنسی دعووں کو ان کے اصل شعبے اور شواہد کے مطابق بیان کیا جائے۔
 
 اس ابتدائی مسودے میں قرآن یا حدیث کا عربی متن یا لفظی ترجمہ نقل نہیں کیا گیا۔ تمام قرآنی، حدیثی، کلاسیکی اور علمی ماخذ UNVERIFIED ہیں۔ منتخب مصحف، اردو ترجمہ، مکمل سیاق، معتبر تفاسیر، مطبوعہ کلاسیکی ایڈیشن، اہلِ سنت حنفی/Ahl-e-Sunnat/Barelvi علمی و کلامی نظر، اردو/عربی proofreading، تعلیمی، ادارتی، safeguarding اور accessibility review باقی ہیں۔ یہ مسودہ فتویٰ یا اشاعت کی منظوری نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Reason And Revelation Response Map](visuals/CHAPTER-05-REASON-AND-REVELATION-RESPONSE-MAP.svg)
+
+*بصری معاونت: Reason And Revelation Response Map۔*
+
+![Diagram: Two Gifts One Giver](visuals/CHAPTER-05-TWO-GIFTS-ONE-GIVER.svg)
+
+*بصری معاونت: Two Gifts One Giver۔*
