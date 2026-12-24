@@ -3,7 +3,7 @@
 
 **Course:** E04 — Islamic Civilisation: Knowledge, Institutions, Arts and Achievements  
 **Volume:** I of 3 — proposed allocation (D-03 remains open)  
-**Status:** Chapters 01–02 have initial Urdu-first working packages; Chapters 03–07 remain at outline stage; 0 approved manuscripts.
+**Status:** Chapters 01–03 have initial Urdu-first working packages; Chapters 04–07 remain at outline stage; 0 approved manuscripts.
 
 ## Chapter 01 — Understanding Civilisation
 
@@ -65,9 +65,39 @@ This chapter examines the formative religious resources, inherited societies, sy
 
 **Status:** Twelve lesson readings, continuous edition, instructor key, preliminary source register, pending checklist and two SVG source assets are committed. All source leads remain UNVERIFIED; scholarly, educational, Urdu, accessibility and publication gates remain open. No DOCX/PDF or LMS integration is claimed.
 
+
+## Chapter 03 — The Translation Movement
+
+This chapter studies the Abbasid-era translation movement as a multilingual knowledge-transfer network: its patrons and courtly context, Syriac and other scholarly communities, the Hunayn and Bukhtishu networks, manuscript comparison, translation economics, Arabic scientific terminology, and a modern knowledge-transfer programme.
+
+- [Standalone chapter README](CHAPTER-03-THE-TRANSLATION-MOVEMENT/README.md)
+- [Book plan and detailed table of contents](CHAPTER-03-THE-TRANSLATION-MOVEMENT/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition — three Parts, twelve lessons](CHAPTER-03-THE-TRANSLATION-MOVEMENT/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Preliminary source and verification register](CHAPTER-03-THE-TRANSLATION-MOVEMENT/SOURCE-REGISTER.md) — all 20 entries UNVERIFIED
+- [Instructor guide and answer key](CHAPTER-03-THE-TRANSLATION-MOVEMENT/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Pending-work checklist](CHAPTER-03-THE-TRANSLATION-MOVEMENT/PENDING-WORK.md)
+- [Translation movement linguistic map](CHAPTER-03-THE-TRANSLATION-MOVEMENT/VISUAL-TRANSLATION-MOVEMENT-MAP.svg)
+- [Translation strategy card](CHAPTER-03-THE-TRANSLATION-MOVEMENT/VISUAL-TRANSLATION-STRATEGY-CARD.svg)
+
+### Individual lessons
+
+1. [Translation as Civilisational Strategy](CHAPTER-03-THE-TRANSLATION-MOVEMENT/LESSON-01-TRANSLATION-AS-CIVILISATIONAL-STRATEGY.md)
+2. [Before Baghdad: Linguistic Inheritance](CHAPTER-03-THE-TRANSLATION-MOVEMENT/LESSON-02-BEFORE-BAGHDAD-LINGUISTIC-INHERITANCE.md)
+3. [Abbasid Patrons, Court and Bayt al-Hikma](CHAPTER-03-THE-TRANSLATION-MOVEMENT/LESSON-03-ABBASID-PATRONS-COURT-AND-BAYT-AL-HIKMA.md)
+4. [Translator Communities and Families](CHAPTER-03-THE-TRANSLATION-MOVEMENT/LESSON-04-TRANSLATOR-COMMUNITIES-AND-FAMILIES.md)
+5. [Hunayn and the Method of Translation](CHAPTER-03-THE-TRANSLATION-MOVEMENT/LESSON-05-HUNAYN-AND-THE-METHOD-OF-TRANSLATION.md)
+6. [The Bukhtishu Family](CHAPTER-03-THE-TRANSLATION-MOVEMENT/LESSON-06-BUKHTISHU-FAMILY-MEDICINE-AND-PATRONAGE.md)
+7. [Four Linguistic Streams](CHAPTER-03-THE-TRANSLATION-MOVEMENT/LESSON-07-FOUR-LANGUAGE-STREAMS-AND-KNOWLEDGE-TRANSFER.md)
+8. [The Economics of Patronage](CHAPTER-03-THE-TRANSLATION-MOVEMENT/LESSON-08-ECONOMICS-OF-PATRONAGE-BOOK-MARKETS-AND-LABOUR.md)
+9. [Fidelity, Commentary and Retranslation](CHAPTER-03-THE-TRANSLATION-MOVEMENT/LESSON-09-FIDELITY-COMMENTARY-AND-RETRANSLATION.md)
+10. [Arabic Scientific Language and New Authorship](CHAPTER-03-THE-TRANSLATION-MOVEMENT/LESSON-10-ARABIC-SCIENTIFIC-REGISTER-AND-NEW-AUTHORSHIP.md)
+11. [Achievements, Limits and Critical History](CHAPTER-03-THE-TRANSLATION-MOVEMENT/LESSON-11-ACHIEVEMENTS-LIMITS-AND-CRITICAL-HISTORY.md)
+12. [A Modern Knowledge-Transfer Programme](CHAPTER-03-THE-TRANSLATION-MOVEMENT/LESSON-12-MODERN-KNOWLEDGE-TRANSFER-PROGRAMME.md)
+
+**Status:** Twelve lesson readings, continuous edition, instructor guide, preliminary source register, pending checklist and two SVG source assets committed. Source entries remain UNVERIFIED; historical, linguistic, educational, Urdu, accessibility and publication gates remain open. No DOCX/PDF or LMS integration is claimed.
+
 ## Remaining Chapter Outlines
 
-- [Chapter 03 — The Translation Movement](../chapter-outlines/CHAPTER-03-OUTLINE.md) — outline only
 - [Chapter 04 — Libraries and Centres of Learning](../chapter-outlines/CHAPTER-04-OUTLINE.md) — outline only
 - [Chapter 05 — Mathematics and Algebra](../chapter-outlines/CHAPTER-05-OUTLINE.md) — outline only
 - [Chapter 06 — Astronomy and Observatories](../chapter-outlines/CHAPTER-06-OUTLINE.md) — outline only
