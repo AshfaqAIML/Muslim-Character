@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 11
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Expanded standalone book manuscript committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Expanded standalone book manuscript committed.** The fixed Chapter 11 title and objectives are retained; the internal structure expands the three official topics into five parts and twelve lessons. This remains an initial draft, not scholarly approval or publication release.
 
 ## Chapter Purpose
 
@@ -79,6 +79,18 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
+
+## Standalone Book Package
+
+- [Book README](../chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/README.md)
+- [Book plan and detailed table of contents](../chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/BOOK-PLAN-AND-TOC.md)
+- [Complete five-part, twelve-lesson learner manuscript](../chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/BOOK-MANUSCRIPT.md)
+- [Source and verification register](../chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/SOURCE-REGISTER.md)
+- [Instructor guide and answer key](../chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Pending work](../chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/PENDING-WORK.md)
+- [Corpus map](../chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/VISUAL-CORPUS-MAP.svg)
+- [Legacy ecosystem](../chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/VISUAL-LEGACY-ECOSYSTEM.svg)
+
 ## Assessment Plan
 
 - **Knowledge questions:** based on the chapter's key terms and facts.
@@ -89,12 +101,16 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Full manuscript: Initial expanded five-part, twelve-lesson book manuscript committed; review pending
+- Source collation: Preliminary register created; all entries UNVERIFIED
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
 - Publication: Not started
+
+## Current Status
+
+Initial standalone book package committed. Primary-source collation, historical/Hanafi and Ahl-e Sunnat theological review, Urdu proofreading, educational moderation, RTL production, DOCX/PDF, LMS integration and publication approval remain pending.
 
 ## Editorial Notes
 
