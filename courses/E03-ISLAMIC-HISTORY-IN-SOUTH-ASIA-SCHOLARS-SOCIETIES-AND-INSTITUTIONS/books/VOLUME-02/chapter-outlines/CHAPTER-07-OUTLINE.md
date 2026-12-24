@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 7
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial editorial package committed.** The seven-file Urdu-first working package is available in the Volume II chapter workspace. This is not scholarly approval or publication release. All source-register entries remain UNVERIFIED; exact editions and pages, specialist review, Urdu proofreading and educational review remain pending.
 
 ## Chapter Purpose
 
@@ -79,6 +79,16 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
+## Current Package Links
+
+- [Urdu-first learner manuscript](../chapters/CHAPTER-07-THE-DEVELOPMENT-OF-HANAFI-SCHOLARSHIP-IN-SOUTH-ASIA.md)
+- [Separate instructor answer key](../chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source and verification register](../chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md) — all entries UNVERIFIED
+- [Chapter production README](../chapters/CHAPTER-07-README.md)
+- [Pending-work checklist](../chapters/pending-work/CHAPTER-07-PENDING-WORK.md)
+- [Fiqh growth timeline](../chapters/visuals/CHAPTER-07-FIQH-GROWTH-TIMELINE.svg)
+- [Fatwa anatomy card](../chapters/visuals/CHAPTER-07-FATWA-ANATOMY-CARD.svg)
+
 ## Assessment Plan
 
 - **Knowledge questions:** based on the chapter's key terms and facts.
@@ -89,11 +99,11 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Full manuscript: Initial Urdu-first draft committed; specialist/source review pending
+- Source collation: 12 secondary leads and 8 primary/classical text candidates registered; all UNVERIFIED
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
 - Publication: Not started
 
 ## Editorial Notes
