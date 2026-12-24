@@ -62,3 +62,40 @@ A strong submission marks unknown dates/pages as unknown, distinguishes separate
 
 ## Moderation
 Check whether learners identify author, date, edition and genre; whether they distinguish evidence from inference; whether they avoid unverified miracle narratives and accusations; and whether they use respectful language. Mark source honesty more highly than confident but unsupported detail.
+
+
+## Teaching the expanded Urdu-first reading edition
+
+Use the continuous expanded edition as the main classroom reading text and the twelve individual lesson files for assigned reading. Each lesson contains an explanatory narrative, source-critical distinctions and a practical task. Do not treat the existence of a detailed narrative as evidence that every historical claim has already been independently verified.
+
+### Suggested delivery sequence
+
+| Lesson | Teaching emphasis | Evidence skill to assess |
+|---|---|---|
+| 01 | North Indian and Rohilkhand context | Distinguish national background from local evidence |
+| 02 | Family and biography | Separate contemporary evidence from later devotional memory |
+| 03 | Education and scholarly formation | Reconstruct a curriculum without projecting later syllabi backwards |
+| 04 | Mufti and jurist | Read a fatwa with its question and circumstances |
+| 05 | Fatawa Razawiyya | Identify edition, volume, page and publication history |
+| 06 | Hanafi legal method | Distinguish text, juristic authority, inference and conclusion |
+| 07 | Aqida and kalam | Attribute controversial statements and avoid issuing verdicts |
+| 08 | Tasawwuf and Qadiri affiliation | Distinguish bay'a, ijazat, khilafat and institutional office |
+| 09 | Prophetic devotion and Mawlid | Separate the elements of a practice and compare sources fairly |
+| 10 | Institutions and networks | Map relationships without assuming central administration |
+| 11 | Social service and famine | Require contemporary evidence for specific relief claims |
+| 12 | Kanz al-Iman and poetry | Distinguish translation, tafsir, literary metaphor and legal proof |
+
+### Extended assessment — research portfolio (40 marks)
+
+| Criterion | Marks |
+|---|---:|
+| Correctly frames the historical question and period | 5 |
+| Identifies primary, biographical, institutional and academic sources | 8 |
+| Records complete edition and locator metadata where available | 7 |
+| Separates quotation, paraphrase, inference and uncertain claims | 8 |
+| Explains the relevant historical or scholarly context | 5 |
+| Uses respectful, precise Urdu and transparent uncertainty labels | 4 |
+| Presents a clear chronology, map or corpus table | 3 |
+| **Total** | **40** |
+
+A learner must not lose marks for honestly recording that a date, attribution or page number is unknown. Unsupported certainty should score lower than a well-explained limitation. Do not ask learners to decide whether a person or group is Muslim, issue a fatwa, or repeat a polemical accusation as their own conclusion.
