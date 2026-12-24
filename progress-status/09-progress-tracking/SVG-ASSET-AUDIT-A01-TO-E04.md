@@ -10,10 +10,10 @@
 
 The existing SVG artwork was retained in its course, volume, or chapter asset folders. The source SVG files were not pasted into Markdown as XML, moved, or duplicated. Where an existing SVG was not displayed by its learner-facing chapter manuscript, a relative Markdown image reference, descriptive alt text, and a short Urdu caption were added. Where a manuscript already displayed its matching SVG, it was left unchanged.
 
-The repository inventory now contains **859 SVG files** in the 33 parent-course folders in this scope. This is 32 more than the prior 827-file inventory: one new A01 diagram, twelve A02 chapter maps, six D03 chapter maps, and thirteen A04 outline-stage diagrams. Two D02 files are course-wide diagrams without chapter numbers; A04's new assets are explicitly planning-stage visuals embedded in chapter outlines, while the other inventory entries are chapter-associated assets. The course table distinguishes learner-manuscript coverage from outline-stage planning coverage.
+The repository inventory now contains **861 SVG files** in the 33 parent-course folders in this scope. This is 34 more than the prior 827-file inventory: one new A01 diagram, twelve A02 chapter maps, six D03 chapter maps, thirteen A04 outline-stage diagrams, and two E04 Chapter 14 visuals (a literary/language map and a poem-study worksheet). Two D02 files are course-wide diagrams without chapter numbers; A04's new assets are explicitly planning-stage visuals embedded in chapter outlines, while the other inventory entries are chapter-associated assets. The course table distinguishes learner-manuscript coverage from outline-stage planning coverage.
 
 
-**Scope reconciliation — 24 December 2026:** The recursive Git tree contains 958 SVG files repository-wide. Exactly 859 are in the 33 parent-course folders covered by this A01–E04 audit; the other 99 are outside this audit's defined course scope and must not be added to the 859 course-scoped total.
+**Scope reconciliation — 24 December 2026:** The recursive Git tree contains 960 SVG files repository-wide. Exactly 861 are in the 33 parent-course folders covered by this A01–E04 audit; the other 99 are outside this audit's defined course scope and must not be added to the 861 course-scoped total.
 
 | Course | SVG files | Chapter coverage / audit result |
 |---|---:|---|
@@ -49,7 +49,7 @@ The repository inventory now contains **859 SVG files** in the 33 parent-course 
 | E01 | 28 | 14 chapters covered. |
 | E02 | 31 | 15 chapters covered; all chapter-associated artwork linked, including the chapter with an additional visual. |
 | E03 | 28 | 14 chapters covered; nested Chapter 11 and Chapters 12–14 manuscripts targeted directly. |
-| E04 | 26 | 13 chapters covered; includes Chapter 06 — Astronomy and Observatories. |
+| E04 | 28 | 14 chapters covered; includes Chapter 06 — Astronomy and Observatories and two visuals for Chapter 14 — Literature, Poetry and Philosophy. |
 
 ## Course-level assets
 
@@ -77,7 +77,7 @@ The remaining A04 item is manuscript production and review, not missing visual p
 - The D03 sample exposed an overlong line in the Causality map. All six newly created D03 diagrams now use wrapped detail text, 16-pixel detail type, and reflowed row spacing.
 - GitHub read-back checks passed on all 13 A04 diagrams and all six new D03 diagrams. A04 detail lines are limited to 62 Unicode code points per line; D03 detail lines are limited to 35. A01/A02/D03/A04 files checked in this pass contain SVG title/description metadata and no scripts, embedded images, or foreign objects.
 
-**Scope limit:** This is representative raster QA plus static checks, not a complete render inspection of all 859 SVGs. A full browser, responsive-size and print review—including contrast, accessibility tooling, fallback-font behaviour and every diagram's legibility—remains outstanding.
+**Scope limit:** This is representative raster QA plus static checks, not a complete render inspection of all 861 SVGs. A full browser, responsive-size and print review—including contrast, accessibility tooling, fallback-font behaviour and every diagram's legibility—remains outstanding.
 
 
 ## Batch 001 — A01–A04 full rendering and visual review — 24 December 2026
@@ -155,7 +155,7 @@ The per-file source fixes are committed individually to main. Relevant represent
 - New Markdown links use relative paths to the existing SVG files.
 - Alt text and Urdu captions identify the diagram's subject.
 - Chapter content, answer keys, source registers, and package READMEs were not rewritten merely to add an image.
-- The current 859-file inventory reflects 32 newly created SVG assets across A01, A02, A04 and D03, in addition to the earlier artwork.
+- The current 861-file inventory reflects 34 additions over the prior 827-file count: one A01 diagram, twelve A02 chapter maps, six D03 chapter maps, thirteen A04 outline diagrams and two E04 Chapter 14 visuals.
 - Each of the 13 A04 chapter outlines was fetched again from GitHub; every outline contains the expected relative image reference and planning-stage label, and all 13 SVG asset paths exist in the repository tree.
 - The six D03 learner Markdown files and their SVG assets passed relative-link and asset read-back checks.
 - A01 Chapter 01 and all 12 A02 chapters were committed with image references; A02's 12 relative links and asset paths passed read-back verification.
