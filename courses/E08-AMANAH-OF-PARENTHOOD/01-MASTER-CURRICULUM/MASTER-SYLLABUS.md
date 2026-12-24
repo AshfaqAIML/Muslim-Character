@@ -1,0 +1,85 @@
+# Master Syllabus — E08 Amanah of Parenthood
+
+**Status:** proposed curriculum v1.0; identity, chapter sequence and catalogue placement await owner approval and overlap review.
+
+## Programme design
+
+- Proposed duration: nine months.
+- Guided learning: approximately 120 hours.
+- Independent reading, reflection and project work: approximately 60 hours.
+- Primary language: Urdu; Arabic source text with Urdu translation; English support.
+- Recommended prerequisites: C03, C04 and C05 or equivalent adult-learning foundation.
+- Programme outcome: a research-informed, ethically grounded family-learning portfolio and capstone.
+
+## Course map
+
+| Sequence | Course | Subjects | Chapters | Guided hours |
+|---|---|---|---:|---:|
+| 1 | A — Preconception and Pregnancy | Readiness; reproductive-health literacy; pregnancy; maternal wellbeing; father support; birth and transition | 8 | 22 |
+| 2 | B — Birth to Six Years | Newborn transition; maternal recovery; feeding; responsive care; sleep and regulation; play and language; spiritual environment; safety | 8 | 24 |
+| 3 | C — Ages Seven to Twelve | Development; faith and character; learning; discipline; peers; health; digital safety; responsibility | 8 | 20 |
+| 4 | D — Adolescence to Adulthood | Puberty; fiqh boundaries; reproductive health; mental wellbeing; identity; relationships; careers; digital citizenship; autonomy; adulthood | 10 | 28 |
+| 5 | E — Jewish Chinuch: Comparative Study | Method; Jewish diversity; pregnancy/birth customs; early childhood; chinuch; parental roles; comparative synthesis; research ethics | 8 | 18 |
+| — | Integrative practicum | Family learning plan, evidence appraisal and capstone presentation | — | 8 |
+| **Total** |  |  | **42** | **120** |
+
+Hours are planning assumptions, not approved credit values.
+
+## Course A — Preconception and Pregnancy
+
+Subject areas: readiness and family systems; reproductive-health literacy; pregnancy and antenatal care; nutrition and evidence literacy; mental, emotional and spiritual support; father involvement; childbirth and postpartum planning.
+
+Controlling outline: [Course A chapter outlines](../02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/CHAPTER-OUTLINES.md)
+
+## Course B — Birth to Six Years
+
+Subject areas: newborn and infant transition; maternal recovery; feeding and nutrition; responsive caregiving; attachment and regulation; language, play and early learning; spiritual nurture; safeguarding and preventive health.
+
+Controlling outline: [Course B chapter outlines](../02-COURSES/COURSE-B-BIRTH-TO-SIX/CHAPTER-OUTLINES.md)
+
+## Course C — Ages Seven to Twelve
+
+Subject areas: middle-childhood development; faith and moral learning; intellectual curiosity; habits and guidance; peer relationships; physical wellbeing; digital literacy; responsibility and independence.
+
+Controlling outline: [Course C chapter outlines](../02-COURSES/COURSE-C-AGES-SEVEN-TO-TWELVE/CHAPTER-OUTLINES.md)
+
+## Course D — Adolescence to Adulthood
+
+Subject areas: puberty and developmental change; distinction between biological puberty and fiqh bulugh; reproductive health and privacy; mental wellbeing; identity and belonging; relationships and safeguarding; education and work; digital citizenship; autonomy; adult transition.
+
+Controlling outline: [Course D chapter outlines](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/CHAPTER-OUTLINES.md)
+
+## Course E — Jewish Chinuch: Comparative Study
+
+Subject areas: comparative method; Jewish texts and community diversity; pregnancy and birth customs; home-based education; chinuch and age-sensitive mitzvah learning; parental roles; comparative analysis with Islamic tarbiyah; evidence appraisal and ethical dialogue.
+
+Controlling outline: [Course E chapter outlines](../02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/CHAPTER-OUTLINES.md)
+
+## Course-wide developmental strands
+
+Every outline and manuscript should identify relevant strands:
+1. spiritual and religious understanding;
+2. emotional wellbeing and relationships;
+3. intellectual development and learning;
+4. physical health, nutrition and safety;
+5. social participation and belonging;
+6. moral character, responsibility and agency.
+
+Not every chapter addresses all six equally. The author must identify the strands actually covered.
+
+## Required course-level evidence
+
+Each course must maintain subject maps, controlling chapter outlines, outcome-to-assessment mapping, source leads mapped to chapter numbers, explicit overlap links, and review/pending-work records.
+
+## Chapter status vocabulary
+
+- OUTLINE-DRAFT — outline authored but not approved.
+- OUTLINE-APPROVED — curriculum owner has approved its scope and outcomes.
+- SOURCE-COLLATION — exact references are being checked.
+- MANUSCRIPT-NOT-STARTED — no learner manuscript exists.
+- MANUSCRIPT-DRAFT — initial learner text exists.
+- IN-REVIEW — named reviewers are actively reviewing it.
+- APPROVED-FOR-PUBLICATION — all required review decisions are recorded.
+- PUBLISHED — approved release is integrated and verified.
+
+An outline count must never be reported as a manuscript count.

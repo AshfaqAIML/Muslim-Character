@@ -87,3 +87,9 @@ A course can have all chapter drafts and still be incomplete as a textbook. Scho
 5. Check the live dashboard and course-specific completion status before describing a course as complete.
 
 **Current content-production workstream:** D08 — *Comparative Religion and Respectful Dialogue*. The first-draft sequence is complete: **14/14 chapters** have initial Urdu-first seven-file packages (14 learner drafts, 14 instructor keys, 14 preliminary source registers, 28 SVG working assets; 0 approved). All fourteen chapters have been drafted; no outline-only chapter remains and there is no next chapter. The package remains an initial editorial draft; source collation, qualified Islamic scholarly and comparative-religion review, educational, safeguarding, Urdu/Arabic, accessibility, editorial, website integration, testing and publication reviews remain open. D-03 (volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions. D07's initial drafting sequence is complete at 14/14, with its review gates still open.
+
+## Proposed workspaces awaiting catalogue approval
+
+The following workspace is an academic proposal and is **not counted as an approved permanent parent-course ID** until the Master Curriculum Catalogue owner confirms its identity, school placement and scope.
+
+- **E08 — Amanah of Parenthood** — proposed advanced interdisciplinary programme on Islamic parenting, maternal wellbeing, shared father/co-parent responsibility, child development from pregnancy to adulthood, and a carefully sourced Jewish *chinuch* comparative study. It contains five proposed courses and 42 draft chapter outlines. The workspace explicitly cross-references existing C03 Parenting, C04 Mothers and Fathers, and C05 Childhood and Adolescent Tarbiyah to prevent duplication. [Open E08 workspace](E08-AMANAH-OF-PARENTHOOD/README.md).
