@@ -1,6 +1,11 @@
 # Chapter 11 — Pending Work and Verification Checklist
 
-## Completed in this execution
+## Completed in this expansion
+- [x] Added a substantial Urdu-first continuous reading edition covering all twelve lessons, five parts, chronology, glossary, research activities and capstone guidance.
+- [x] Expanded the twelve separate lesson files into individual Urdu-first reading units.
+- [x] Added a further specialist research lead on the history and framing of polemical fatwas to the source register; it remains UNVERIFIED.
+
+## Previously completed
 - [x] Official Chapter 11 title, purpose, objectives, topics and practical task inspected.
 - [x] Chapter 10 boundary and Chapter 12 boundary checked.
 - [x] E03 course architecture and Volume II specification consulted.
@@ -45,4 +50,4 @@
 - [ ] Educational, Urdu language, safeguarding and production review.
 - [ ] Complete all nine publication gates before release.
 
-**Current state:** Expanded architecture and initial lesson manuscripts only. No scholarly approval, source verification, DOCX/PDF, LMS integration or publication release is claimed.
+**Current state:** Expanded five-part architecture, continuous Urdu-first reading edition and twelve individual expanded lessons are committed. They remain draft teaching texts. No source entry has been promoted to VERIFIED; no scholarly approval, Urdu proofreading, DOCX/PDF production, LMS integration or publication release is claimed.
