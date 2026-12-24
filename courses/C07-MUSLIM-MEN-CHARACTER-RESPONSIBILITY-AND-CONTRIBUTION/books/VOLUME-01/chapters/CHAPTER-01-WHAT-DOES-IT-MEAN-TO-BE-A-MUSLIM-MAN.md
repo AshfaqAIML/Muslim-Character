@@ -233,6 +233,18 @@
 
 اپنا ایک صفحے کا ذاتی ذمہ داری چارٹر تیار کریں۔ اس میں کم از کم پانچ قابلِ عمل وعدے، ہر وعدے کے ساتھ ایک چھوٹا عمل، اور ایک ہفتے بعد جائزے کی تاریخ درج کریں۔ اسے کسی قابلِ اعتماد شخص سے مشورے کے لیے شیئر کرنا اختیاری ہے۔ کسی کو بھی ذاتی یا حساس معلومات ظاہر کرنے کی ضرورت نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Manhood Definitions Table](visuals/CHAPTER-01-MANHOOD-DEFINITIONS-TABLE.svg)
+
+*بصری معاونت: Manhood Definitions Table۔*
+
+![Diagram: Personal Responsibility Charter](visuals/CHAPTER-01-PERSONAL-RESPONSIBILITY-CHARTER.svg)
+
+*بصری معاونت: Personal Responsibility Charter۔*
+
 ## ماخذی رہنمائی
 
 - قرآن مجید: سورۃ الاحزاب 33:35؛ سورۃ المؤمنون 23:8؛ سورۃ النساء 4:135؛ سورۃ القصص 28:26۔
