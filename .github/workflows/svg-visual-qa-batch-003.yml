@@ -1,16 +1,10 @@
 name: SVG Visual QA — Batch 003 (B01–B06)
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - ".github/workflows/svg-visual-qa-batch-003.yml"
       - "scripts/qa/render_svg_batch_003.py"
-      - "courses/B01-*/**/*.svg"
-      - "courses/B02-*/**/*.svg"
-      - "courses/B03-*/**/*.svg"
-      - "courses/B04-*/**/*.svg"
-      - "courses/B05-*/**/*.svg"
-      - "courses/B06-*/**/*.svg"
 permissions:
   contents: read
 jobs:
