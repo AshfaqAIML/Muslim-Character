@@ -9,59 +9,59 @@
   <text x="750" y="165" font-size="25" fill="#59665F">ایک دوسرے کو سنیں، بچے کی ضرورت دیکھیں، اگلا قدم طے کریں</text>
  </g>
  <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl">
-  <text x="1360" y="235" font-size="24" font-weight="700" fill="#203B35" text-anchor="end">ملاقات کی تاریخ:</text>
+  <text x="1360" y="235" font-size="24" font-weight="700" fill="#203B35" text-anchor="start">ملاقات کی تاریخ:</text>
   <line x1="890" y1="245" x2="1240" y2="245" stroke="#AEB8B1" stroke-width="2"/>
-  <text x="1360" y="290" font-size="24" font-weight="700" fill="#203B35" text-anchor="end">جائزے کا دورانیہ:</text>
+  <text x="1360" y="290" font-size="24" font-weight="700" fill="#203B35" text-anchor="start">جائزے کا دورانیہ:</text>
   <line x1="890" y1="300" x2="1240" y2="300" stroke="#AEB8B1" stroke-width="2"/>
  </g>
  <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl">
   <rect x="100" y="345" width="1300" height="145" rx="22" fill="#EAF1ED" stroke="#66877A" stroke-width="2.5"/>
   <circle cx="1320" cy="390" r="26" fill="#315B4F"/><text x="1320" y="400" font-size="23" fill="#FFFFFF" font-weight="700" text-anchor="middle">۱</text>
-  <text x="1260" y="400" font-size="28" font-weight="700" fill="#203B35" text-anchor="end">بچے کی موجودہ ضرورت</text>
-  <text x="1260" y="445" font-size="21" fill="#40554C" text-anchor="end">صحت، تعلیم، جذبات، دلچسپیاں اور بچے کی اپنی رائے</text>
+  <text x="1260" y="400" font-size="28" font-weight="700" fill="#203B35" text-anchor="start">بچے کی موجودہ ضرورت</text>
+  <text x="1260" y="445" font-size="21" fill="#40554C" text-anchor="start">صحت، تعلیم، جذبات، دلچسپیاں اور بچے کی اپنی رائے</text>
   <line x1="160" y1="470" x2="1150" y2="470" stroke="#AEB8B1" stroke-width="2"/>
 
   <rect x="100" y="515" width="1300" height="145" rx="22" fill="#F5EFE5" stroke="#B28B56" stroke-width="2.5"/>
   <circle cx="1320" cy="560" r="26" fill="#856239"/><text x="1320" y="570" font-size="23" fill="#FFFFFF" font-weight="700" text-anchor="middle">۲</text>
-  <text x="1260" y="570" font-size="28" font-weight="700" fill="#57452F" text-anchor="end">کیا اچھا رہا؟</text>
-  <text x="1260" y="615" font-size="21" fill="#5C4D3D" text-anchor="end">کون سا اصول، معمول یا تعاون مددگار ثابت ہوا؟</text>
+  <text x="1260" y="570" font-size="28" font-weight="700" fill="#57452F" text-anchor="start">کیا اچھا رہا؟</text>
+  <text x="1260" y="615" font-size="21" fill="#5C4D3D" text-anchor="start">کون سا اصول، معمول یا تعاون مددگار ثابت ہوا؟</text>
   <line x1="160" y1="640" x2="1150" y2="640" stroke="#BBAE9B" stroke-width="2"/>
 
   <rect x="100" y="685" width="1300" height="145" rx="22" fill="#EEF0F7" stroke="#7A82A8" stroke-width="2.5"/>
   <circle cx="1320" cy="730" r="26" fill="#4C5682"/><text x="1320" y="740" font-size="23" fill="#FFFFFF" font-weight="700" text-anchor="middle">۳</text>
-  <text x="1260" y="740" font-size="28" font-weight="700" fill="#303956" text-anchor="end">کہاں اختلاف ہوا؟</text>
-  <text x="1260" y="785" font-size="21" fill="#414A67" text-anchor="end">اصل مسئلہ اور ہر والدین کی تشویش الگ الگ سنیں۔</text>
+  <text x="1260" y="740" font-size="28" font-weight="700" fill="#303956" text-anchor="start">کہاں اختلاف ہوا؟</text>
+  <text x="1260" y="785" font-size="21" fill="#414A67" text-anchor="start">اصل مسئلہ اور ہر والدین کی تشویش الگ الگ سنیں۔</text>
   <line x1="160" y1="810" x2="1150" y2="810" stroke="#AEB3C8" stroke-width="2"/>
 
   <rect x="100" y="855" width="1300" height="145" rx="22" fill="#F3EBF0" stroke="#A47B92" stroke-width="2.5"/>
   <circle cx="1320" cy="900" r="26" fill="#775168"/><text x="1320" y="910" font-size="23" fill="#FFFFFF" font-weight="700" text-anchor="middle">۴</text>
-  <text x="1260" y="910" font-size="28" font-weight="700" fill="#563E4E" text-anchor="end">کیا بدلنا ہے؟</text>
-  <text x="1260" y="955" font-size="21" fill="#624D5A" text-anchor="end">کون سا اصول واضح، نرم یا مناسب طور پر تبدیل ہونا چاہیے؟</text>
+  <text x="1260" y="910" font-size="28" font-weight="700" fill="#563E4E" text-anchor="start">کیا بدلنا ہے؟</text>
+  <text x="1260" y="955" font-size="21" fill="#624D5A" text-anchor="start">کون سا اصول واضح، نرم یا مناسب طور پر تبدیل ہونا چاہیے؟</text>
   <line x1="160" y1="980" x2="1150" y2="980" stroke="#BCA7B3" stroke-width="2"/>
 
   <rect x="100" y="1025" width="1300" height="145" rx="22" fill="#F0F1EA" stroke="#89936F" stroke-width="2.5"/>
   <circle cx="1320" cy="1070" r="26" fill="#596541"/><text x="1320" y="1080" font-size="23" fill="#FFFFFF" font-weight="700" text-anchor="middle">۵</text>
-  <text x="1260" y="1080" font-size="28" font-weight="700" fill="#465033" text-anchor="end">خاندان کے ساتھ حدود</text>
-  <text x="1260" y="1125" font-size="21" fill="#566047" text-anchor="end">بزرگوں/رشتہ داروں سے کون سی بات احترام سے واضح کرنی ہے؟</text>
+  <text x="1260" y="1080" font-size="28" font-weight="700" fill="#465033" text-anchor="start">خاندان کے ساتھ حدود</text>
+  <text x="1260" y="1125" font-size="21" fill="#566047" text-anchor="start">بزرگوں/رشتہ داروں سے کون سی بات احترام سے واضح کرنی ہے؟</text>
   <line x1="160" y1="1150" x2="1150" y2="1150" stroke="#B3B9A2" stroke-width="2"/>
 
   <rect x="100" y="1195" width="1300" height="145" rx="22" fill="#EAF0F2" stroke="#6F929B" stroke-width="2.5"/>
   <circle cx="1320" cy="1240" r="26" fill="#2D5059"/><text x="1320" y="1250" font-size="23" fill="#FFFFFF" font-weight="700" text-anchor="middle">۶</text>
-  <text x="1260" y="1250" font-size="28" font-weight="700" fill="#2D5059" text-anchor="end">ذمہ داری اور اگلا قدم</text>
-  <text x="1260" y="1295" font-size="21" fill="#405C63" text-anchor="end">کون سا کام کون کرے گا؟ کب تک؟</text>
+  <text x="1260" y="1250" font-size="28" font-weight="700" fill="#2D5059" text-anchor="start">ذمہ داری اور اگلا قدم</text>
+  <text x="1260" y="1295" font-size="21" fill="#405C63" text-anchor="start">کون سا کام کون کرے گا؟ کب تک؟</text>
   <line x1="160" y1="1320" x2="1150" y2="1320" stroke="#A9B8BC" stroke-width="2"/>
 
   <rect x="100" y="1365" width="1300" height="145" rx="22" fill="#EAF1ED" stroke="#66877A" stroke-width="2.5"/>
   <circle cx="1320" cy="1410" r="26" fill="#315B4F"/><text x="1320" y="1420" font-size="23" fill="#FFFFFF" font-weight="700" text-anchor="middle">۷</text>
-  <text x="1260" y="1420" font-size="28" font-weight="700" fill="#203B35" text-anchor="end">اگلی جائزے کی تاریخ</text>
-  <text x="1260" y="1465" font-size="21" fill="#40554C" text-anchor="end">کب دیکھیں گے کہ فیصلہ مددگار رہا یا نہیں؟</text>
+  <text x="1260" y="1420" font-size="28" font-weight="700" fill="#203B35" text-anchor="start">اگلی جائزے کی تاریخ</text>
+  <text x="1260" y="1465" font-size="21" fill="#40554C" text-anchor="start">کب دیکھیں گے کہ فیصلہ مددگار رہا یا نہیں؟</text>
   <line x1="160" y1="1490" x2="1150" y2="1490" stroke="#AEB8B1" stroke-width="2"/>
  </g>
  <rect x="100" y="1540" width="1300" height="155" rx="22" fill="#203B35"/>
  <g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" direction="rtl">
-  <text x="1340" y="1585" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="end">حفاظتی یاد دہانی</text>
-  <text x="1340" y="1630" font-size="21" fill="#EAF1ED" text-anchor="end">بچے کو ثالث یا پیغام رساں نہ بنائیں۔ خوف، جبر یا بدسلوکی میں پہلے حفاظت اور مناسب مدد ضروری ہے۔</text>
-  <text x="1340" y="1672" font-size="20" fill="#EAF1ED" text-anchor="end">غیرمحفوظ تعلق میں مشترکہ ملاقات یا mediation لازم نہیں۔</text>
+  <text x="1340" y="1585" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="start">حفاظتی یاد دہانی</text>
+  <text x="1340" y="1630" font-size="21" fill="#EAF1ED" text-anchor="start">بچے کو ثالث یا پیغام رساں نہ بنائیں۔ خوف، جبر یا بدسلوکی میں پہلے حفاظت اور مناسب مدد ضروری ہے۔</text>
+  <text x="1340" y="1672" font-size="20" fill="#EAF1ED" text-anchor="start">غیرمحفوظ تعلق میں مشترکہ ملاقات یا mediation لازم نہیں۔</text>
  </g>
  <text x="750" y="1735" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" font-size="18" fill="#68736D" text-anchor="middle" direction="rtl">C03 — Chapter 16 | رضاکارانہ تربیتی ایجنڈا، قانونی دستاویز نہیں</text>
 </svg>
