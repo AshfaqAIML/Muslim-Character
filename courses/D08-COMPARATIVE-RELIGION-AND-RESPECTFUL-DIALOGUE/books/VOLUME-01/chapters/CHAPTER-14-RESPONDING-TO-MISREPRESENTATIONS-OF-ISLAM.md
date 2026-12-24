@@ -351,3 +351,13 @@
 - کلاسیکی مصادر: امام طبری، امام قرطبی، امام غزالی، ابن حزم اور شاہ ولی اللہ کے متعلقہ مباحث؛ اس مسودے میں ان کی طرف کوئی غیر متحقق قول منسوب نہیں کیا گیا۔
 
 **حتمی یاد دہانی:** یہ D08 کا آخری باب ہے، لیکن کورس مکمل ہونے کا مطلب علمی منظوری نہیں۔ تمام source-register اندراجات اور review gates بند ہونے کے بعد ہی اسے منظور شدہ یا شائع شدہ قرار دیا جا سکتا ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Misrepresentation Response Cards](../visuals/CHAPTER-14-MISREPRESENTATION-RESPONSE-CARDS.svg)
+
+*بصری معاونت: Misrepresentation Response Cards۔*
+
+![Diagram: Witness Checklist](../visuals/CHAPTER-14-WITNESS-CHECKLIST.svg)
+
+*بصری معاونت: Witness Checklist۔*

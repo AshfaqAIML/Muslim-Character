@@ -324,3 +324,13 @@
 - کلاسیکی مصادر: امام غزالی، ابن حزم، امام طبری، امام قرطبی اور شاہ ولی اللہ سے متعلق عمومی مطالعاتی رہنما؛ اس مسودے میں ان کی طرف کوئی غیر متحقق قول منسوب نہیں کیا گیا۔
 
 **حتمی یاد دہانی:** اس باب کو منظور شدہ قرار دینے سے پہلے source register اور pending-work checklist کے تمام متعلقہ کام مکمل کیے جائیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Dialogue Etiquette Card](../visuals/CHAPTER-12-DIALOGUE-ETIQUETTE-CARD.svg)
+
+*بصری معاونت: Dialogue Etiquette Card۔*
+
+![Diagram: Panel Preparation Sheet](../visuals/CHAPTER-12-PANEL-PREPARATION-SHEET.svg)
+
+*بصری معاونت: Panel Preparation Sheet۔*

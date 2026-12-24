@@ -335,3 +335,13 @@
 - کلاسیکی مصادر: امام طبری، امام قرطبی، امام غزالی، ابن حزم اور شاہ ولی اللہ کے متعلقہ مباحث؛ اس مسودے میں ان کی طرف کوئی غیر متحقق قول منسوب نہیں کیا گیا۔
 
 **حتمی یاد دہانی:** اس باب کو منظور شدہ قرار دینے سے پہلے source register، specialist review اور pending-work checklist کے متعلقہ کام مکمل کیے جائیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Cooperation Map](../visuals/CHAPTER-13-COOPERATION-MAP.svg)
+
+*بصری معاونت: Cooperation Map۔*
+
+![Diagram: Limits Charter](../visuals/CHAPTER-13-LIMITS-CHARTER.svg)
+
+*بصری معاونت: Limits Charter۔*
