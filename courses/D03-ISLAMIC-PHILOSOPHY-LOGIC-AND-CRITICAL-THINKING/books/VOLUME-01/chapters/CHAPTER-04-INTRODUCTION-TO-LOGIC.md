@@ -418,3 +418,13 @@
 - کلاسیکی مصادر اور online academic references کو ابتدائی source register میں درج کیا گیا ہے؛ مکمل مطبوعہ collation، terminology review اور specialist approval باقی ہیں۔
 - D-03 اور D-04 کے ساختی فیصلے اور D-06 specialist review الگ اور کھلے مراحل ہیں۔
 - یہ مسودہ scholarly، educational، doctrinal یا publication approval نہیں رکھتا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Argument Journal Template](visuals/CHAPTER-04-ARGUMENT-JOURNAL-TEMPLATE.svg)
+
+*بصری معاونت: Argument Journal Template۔*
+
+![Diagram: Syllogism Structure](visuals/CHAPTER-04-SYLLOGISM-STRUCTURE.svg)
+
+*بصری معاونت: Syllogism Structure۔*

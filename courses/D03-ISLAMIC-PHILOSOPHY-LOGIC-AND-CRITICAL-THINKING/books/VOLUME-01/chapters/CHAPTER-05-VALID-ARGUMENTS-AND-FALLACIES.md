@@ -549,3 +549,13 @@ eg Q
 - academic online sources کو research aids کے طور پر دیکھا گیا ہے؛ مکمل bibliography، printed-source collation، اردو اصطلاحات اور specialist review باقی ہیں۔
 - D-03 اور D-04 کے ساختی فیصلے اور D-06 specialist review الگ اور کھلے مراحل ہیں۔
 - یہ مسودہ scholarly، educational، doctrinal یا publication approval نہیں رکھتا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Fallacy Field Guide](visuals/CHAPTER-05-FALLACY-FIELD-GUIDE.svg)
+
+*بصری معاونت: Fallacy Field Guide۔*
+
+![Diagram: Media Fallacy Log](visuals/CHAPTER-05-MEDIA-FALLACY-LOG.svg)
+
+*بصری معاونت: Media Fallacy Log۔*

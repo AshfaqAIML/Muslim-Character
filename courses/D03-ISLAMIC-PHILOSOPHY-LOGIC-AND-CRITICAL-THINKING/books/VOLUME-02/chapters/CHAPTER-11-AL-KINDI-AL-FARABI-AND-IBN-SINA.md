@@ -410,3 +410,13 @@
 ---
 
 **مسودے کی حیثیت:** ابتدائی اردو اوّل تعلیمی مسودہ۔ تمام کلاسیکی متون اور ثانوی حوالہ جات کی مطبوعہ ایڈیشن، صفحہ/باب، ترجمہ اور سیاق کے ساتھ انسانی تصدیق باقی ہے۔ فلسفہ، منطق، کلام، تاریخِ طب، اردو/عربی، تعلیمی، ادارتی، safeguarding اور accessibility نظرِ ثانی مکمل ہونے تک اسے منظور شدہ نصاب یا اشاعت کے لیے تیار مواد نہ سمجھا جائے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Falsafa Timeline](visuals/CHAPTER-11-FALSAFA-TIMELINE.svg)
+
+*بصری معاونت: Falsafa Timeline۔*
+
+![Diagram: Philosopher Profile Cards](visuals/CHAPTER-11-PHILOSOPHER-PROFILE-CARDS.svg)
+
+*بصری معاونت: Philosopher Profile Cards۔*

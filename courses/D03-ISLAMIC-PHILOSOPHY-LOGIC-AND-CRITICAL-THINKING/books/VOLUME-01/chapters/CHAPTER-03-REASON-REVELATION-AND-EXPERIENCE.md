@@ -349,3 +349,13 @@
 - معجزہ، کرامت اور سحر کی اصطلاحی تفصیلات اہلِ علم کی نظرثانی کے لیے کھلی ہیں۔
 - D-03 اور D-04 کی نصابی/ساختی منظوری اور D-06 کی specialist review الگ اور کھلے مراحل ہیں۔
 - اس مسودے کو scholarly، educational، doctrinal یا publication approval حاصل نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Conflict Resolution Flowchart](visuals/CHAPTER-03-CONFLICT-RESOLUTION-FLOWCHART.svg)
+
+*بصری معاونت: Conflict Resolution Flowchart۔*
+
+![Diagram: Three Witnesses](visuals/CHAPTER-03-THREE-WITNESSES.svg)
+
+*بصری معاونت: Three Witnesses۔*

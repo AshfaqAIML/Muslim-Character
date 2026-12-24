@@ -583,3 +583,13 @@
 - یہ مسودہ فتویٰ، کسی اختلافی کلامی مسئلے کا حتمی فیصلہ، یا کسی مکتبِ فکر کی مکمل نمائندگی نہیں کرتا۔
 
 **حیثیت:** Chapter 02 learner working draft تیار؛ source register اور instructor answer key الگ فراہم کیے گئے ہیں؛ دو تعلیمی visuals شامل ہیں۔ تمام علمی، ماخذی، تعلیمی، لسانی، accessibility اور اشاعتی منظوری کے مراحل زیرِ التوا ہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Claim To Source Worksheet](visuals/CHAPTER-02-CLAIM-TO-SOURCE-WORKSHEET.svg)
+
+*بصری معاونت: Claim To Source Worksheet۔*
+
+![Diagram: Epistemology Map](visuals/CHAPTER-02-EPISTEMOLOGY-MAP.svg)
+
+*بصری معاونت: Epistemology Map۔*
