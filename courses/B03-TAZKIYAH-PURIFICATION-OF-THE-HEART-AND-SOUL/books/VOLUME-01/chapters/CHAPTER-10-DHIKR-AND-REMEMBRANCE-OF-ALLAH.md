@@ -165,3 +165,13 @@
 
 ---
 **Review status:** Initial editorial draft. No unverified dhikr wording, Qur'anic Arabic text, translation, Hadith wording, narrator, number, grading, prescribed count, printed edition, page number or scholar quotation is asserted. Source collation and qualified Sunni-Hanafi/Barelvi Tazkiyah, Hadith, tafsir, fiqh, educational, Urdu/Arabic, accessibility and safeguarding reviews remain pending.
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Dhikr Day Wheel](visuals/CHAPTER-10-DHIKR-DAY-WHEEL.svg)
+
+*بصری معاونت: Dhikr Day Wheel۔*
+
+![Diagram: Verified Remembrance Booklet Template](visuals/CHAPTER-10-VERIFIED-REMEMBRANCE-BOOKLET-TEMPLATE.svg)
+
+*بصری معاونت: Verified Remembrance Booklet Template۔*

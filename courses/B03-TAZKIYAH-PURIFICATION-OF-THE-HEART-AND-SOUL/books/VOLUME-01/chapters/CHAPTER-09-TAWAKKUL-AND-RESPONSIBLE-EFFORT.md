@@ -143,3 +143,13 @@
 
 ---
 **Review status:** Initial editorial draft. No unverified Hadith wording, narrator, number, grading, Qur'anic Arabic text, translation, printed edition, page number or scholar quotation is asserted. Source collation and qualified Sunni-Hanafi/Barelvi Tazkiyah, Hadith, tafsir, fiqh, educational, Urdu/Arabic, accessibility and safeguarding reviews remain pending.
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Tawakkul Action Compass](visuals/CHAPTER-09-TAWAKKUL-ACTION-COMPASS.svg)
+
+*بصری معاونت: Tawakkul Action Compass۔*
+
+![Diagram: Worry To Trust Worksheet](visuals/CHAPTER-09-WORRY-TO-TRUST-WORKSHEET.svg)
+
+*بصری معاونت: Worry To Trust Worksheet۔*

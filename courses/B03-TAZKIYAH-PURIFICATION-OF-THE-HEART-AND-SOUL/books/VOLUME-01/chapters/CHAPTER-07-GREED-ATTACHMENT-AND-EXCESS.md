@@ -141,3 +141,13 @@
 
 ---
 **Review status:** Initial editorial draft. Qur'anic text/translation and Hadith wording are not quoted. Source collation, qualified Sunni-Hanafi/Barelvi Tazkiyah review, Urdu proofreading, educational/accessibility and safeguarding review remain pending.
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Attachment Thermometer](visuals/CHAPTER-07-ATTACHMENT-THERMOMETER.svg)
+
+*بصری معاونت: Attachment Thermometer۔*
+
+![Diagram: Simplicity Practices Card](visuals/CHAPTER-07-SIMPLICITY-PRACTICES-CARD.svg)
+
+*بصری معاونت: Simplicity Practices Card۔*

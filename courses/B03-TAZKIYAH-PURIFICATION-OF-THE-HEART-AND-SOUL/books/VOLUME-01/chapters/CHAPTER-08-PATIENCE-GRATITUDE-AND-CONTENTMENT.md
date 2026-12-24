@@ -177,3 +177,13 @@
 
 ---
 **Review status:** Initial editorial draft. Qur'anic Arabic/translation and Hadith wording are not quoted. Source collation, qualified Sunni-Hanafi/Barelvi Tazkiyah review, Urdu/Arabic proofreading, educational/accessibility and safeguarding review remain pending.
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Remembrance Routine Card](visuals/CHAPTER-08-REMEMBRANCE-ROUTINE-CARD.svg)
+
+*بصری معاونت: Remembrance Routine Card۔*
+
+![Diagram: Three Virtues Stabilisers](visuals/CHAPTER-08-THREE-VIRTUES-STABILISERS.svg)
+
+*بصری معاونت: Three Virtues Stabilisers۔*
