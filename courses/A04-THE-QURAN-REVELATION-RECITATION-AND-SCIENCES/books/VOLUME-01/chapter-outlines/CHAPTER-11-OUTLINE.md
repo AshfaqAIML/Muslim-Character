@@ -83,7 +83,7 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 *یہ بصری خاکہ learner manuscript میں بھی شامل کیا گیا ہے؛ rendering اور accessibility QA الگ سے باقی ہے۔*
 
-> **نظرِ ثانی کی حیثیت:** یہی SVG learner manuscript میں relative Markdown image link کے ذریعے شامل ہے۔ اس کی اصل rendering، اردو RTL، متن کے overflow، print اور accessibility کی جانچ باقی ہے؛ اسے approved visual نہ سمجھا جائے۔
+> **نظرِ ثانی کی حیثیت:** یہی SVG learner manuscript میں relative Markdown image link کے ذریعے شامل ہے۔ اسے Inkscape میں 1600px پر render اور بصری طور پر inspect کیا گیا؛ اس ابتدائی pass میں اردو متن کارڈز کے اندر رہا اور واضح overlap یا clipping نظر نہیں آئی۔ Browser/font fallback، print اور accessibility QA باقی ہیں؛ اسے مکمل طور پر approved visual نہ سمجھا جائے۔
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
