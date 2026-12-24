@@ -201,3 +201,13 @@
 ## علمی اور اشاعتی حیثیت
 
 یہ ایک ابتدائی تدریسی مسودہ ہے۔ قرآنی حوالوں، منتخب اردو تراجم، تفاسیر، حدیث کی مطبوعہ روایت و نمبرنگ، فقہی اطلاق، جدید مالی معاملات، تعلیمی موزونیت، زبان، حفاظت اور SVG رسائی کی انسانی جانچ باقی ہے۔ تمام حوالہ جات کے موجودہ رجسٹر میں حیثیت **UNVERIFIED** ہے۔ اس مسودے کو کسی عالم، دارالافتاء، ادارے یا اشاعتی کمیٹی کی منظوری حاصل ہونے کا دعویٰ نہیں کیا جا رہا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Generosity Commitment Card](visuals/CHAPTER-07-GENEROSITY-COMMITMENT-CARD.svg)
+
+*بصری معاونت: Generosity Commitment Card۔*
+
+![Diagram: Halal Career Compass](visuals/CHAPTER-07-HALAL-CAREER-COMPASS.svg)
+
+*بصری معاونت: Halal Career Compass۔*

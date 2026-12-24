@@ -269,3 +269,13 @@
 ## علمی اور اشاعتی حیثیت
 
 یہ ایک ابتدائی تدریسی مسودہ ہے۔ قرآنی حوالوں، منتخب اردو تراجم، تفاسیر، احادیث کی مطبوعہ روایت و نمبرنگ، سیاق، تعلیمی موزونیت، جذباتی صحت سے متعلق زبان، safeguarding، زبان، RTL ترتیب اور SVG رسائی کی انسانی جانچ باقی ہے۔ تمام حوالہ جات کے موجودہ رجسٹر میں حیثیت **UNVERIFIED** ہے۔ اس مسودے کو کسی عالم، دارالافتاء، ادارے، ماہرِ نفسیات یا اشاعتی کمیٹی کی منظوری حاصل ہونے کا دعویٰ نہیں کیا جا رہا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Emotion Vocabulary Card](visuals/CHAPTER-08-EMOTION-VOCABULARY-CARD.svg)
+
+*بصری معاونت: Emotion Vocabulary Card۔*
+
+![Diagram: Listening Drills Sheet](visuals/CHAPTER-08-LISTENING-DRILLS-SHEET.svg)
+
+*بصری معاونت: Listening Drills Sheet۔*

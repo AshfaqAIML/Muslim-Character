@@ -252,3 +252,13 @@ RAINN کا CARE طریقہ چار ممکنہ اقدامات یاد دلاتا ہ
 ## علمی اور اشاعتی حیثیت
 
 یہ ایک ابتدائی تدریسی مسودہ ہے۔ قرآنی حوالوں، منتخب مطبوعہ مصحف، منظور شدہ اردو ترجمے، تفسیر، حدیث کے متن و نمبرنگ، فقہی اطلاق، POSH Act اور POCSO کی موجودہ قانونی تشریح، ادارہ جاتی safeguarding، bystander intervention، تعلیمی موزونیت، اردو زبان، RTL ترتیب اور SVG رسائی کی انسانی جانچ باقی ہے۔ تمام دینی اور قانونی/پیشہ ورانہ اندراجات موجودہ رجسٹر میں **UNVERIFIED** ہیں۔ اس مسودے کو کسی عالم، دارالافتاء، وکیل، safeguarding ماہر، ادارے یا اشاعتی کمیٹی کی منظوری حاصل ہونے کا دعویٰ نہیں کیا جا رہا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Bystander Intervention Scripts](visuals/CHAPTER-10-BYSTANDER-INTERVENTION-SCRIPTS.svg)
+
+*بصری معاونت: Bystander Intervention Scripts۔*
+
+![Diagram: Respect Code Card](visuals/CHAPTER-10-RESPECT-CODE-CARD.svg)
+
+*بصری معاونت: Respect Code Card۔*

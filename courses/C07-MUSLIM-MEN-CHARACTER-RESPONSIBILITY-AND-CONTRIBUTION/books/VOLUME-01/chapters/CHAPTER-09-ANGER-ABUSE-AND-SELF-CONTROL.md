@@ -249,3 +249,13 @@
 ## علمی اور اشاعتی حیثیت
 
 یہ ایک ابتدائی تدریسی مسودہ ہے۔ قرآنی حوالوں، منتخب اردو تراجم، تفاسیر، حدیث کی مطبوعہ روایت و نمبرنگ، حدیثی درجات، فقہی اطلاق، perpetrator-intervention evidence، safeguarding، بھارت/جموں و کشمیر کے رابطہ نمبروں، تعلیمی موزونیت، اردو زبان، RTL ترتیب اور SVG رسائی کی انسانی جانچ باقی ہے۔ تمام دینی ماخذ کے اندراجات موجودہ رجسٹر میں **UNVERIFIED** ہیں۔ اس مسودے کو کسی عالم، دارالافتاء، ماہرِ نفسیات، قانونی ادارے یا اشاعتی کمیٹی کی منظوری حاصل ہونے کا دعویٰ نہیں کیا جا رہا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Anger Map Template](visuals/CHAPTER-09-ANGER-MAP-TEMPLATE.svg)
+
+*بصری معاونت: Anger Map Template۔*
+
+![Diagram: Change Path Checklist](visuals/CHAPTER-09-CHANGE-PATH-CHECKLIST.svg)
+
+*بصری معاونت: Change Path Checklist۔*

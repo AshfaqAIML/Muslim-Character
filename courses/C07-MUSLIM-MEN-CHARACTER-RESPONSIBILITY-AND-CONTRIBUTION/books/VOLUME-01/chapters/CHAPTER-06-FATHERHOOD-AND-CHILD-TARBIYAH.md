@@ -277,3 +277,13 @@
 - حدیث: صحیح البخاری 893؛ صحیح البخاری 5997؛ صحیح البخاری 2587؛ صحیح مسلم 2316؛ صحیح مسلم 1631۔
 - متعلقہ نصوص کی ابتدائی شناخت Source Register میں درج ہے۔ مطبوعہ نسخوں، تراجم، سیاق، نمبرنگ، تفسیر، حدیثی شرح اور اہلِ علم سے تصدیق باقی ہے۔
 - مزید مطالعاتی روابط: [C03 — Parenting in Islam: Raising Children With Knowledge and Mercy](../../../../C03-PARENTING-IN-ISLAM-RAISING-CHILDREN-WITH-KNOWLEDGE-AND-MERCY/README.md) اور [C04 — Mothers, Fathers and Their Responsibilities](../../../../C04-MOTHERS-FATHERS-AND-THEIR-RESPONSIBILITIES/README.md)۔ C03 بچوں کی نشوونما اور تربیت کا الگ نصاب ہے؛ C04 بالغ سیکھنے والوں (18+) کے لیے والدین کی مشترکہ ذمہ داریوں کا تفصیلی نصاب ہے۔ یہ دونوں C07 کے اس 13+ تعلیمی باب کا متبادل نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Blessing Script Card](visuals/CHAPTER-06-BLESSING-SCRIPT-CARD.svg)
+
+*بصری معاونت: Blessing Script Card۔*
+
+![Diagram: Father Connection Guide](visuals/CHAPTER-06-FATHER-CONNECTION-GUIDE.svg)
+
+*بصری معاونت: Father Connection Guide۔*
