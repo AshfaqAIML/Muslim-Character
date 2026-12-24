@@ -22,16 +22,16 @@
 
 ## Repository verification
 
-- [ ] Read back learner manuscript from GitHub.
-- [ ] Read back instructor answer key.
-- [ ] Read back source register.
-- [ ] Read back Chapter README.
-- [ ] Read back this checklist.
-- [ ] Read back both SVGs.
-- [ ] Read back updated official Chapter 10 outline.
-- [ ] Read back updated Volume II chapter index.
-- [ ] Read back updated E03 course README.
-- [ ] Confirm all relative links and paths resolve.
+- [x] Read back learner manuscript from GitHub.
+- [x] Read back instructor answer key.
+- [x] Read back source register.
+- [x] Read back Chapter README.
+- [x] Read back this checklist.
+- [x] Read back both SVGs.
+- [x] Read back updated official Chapter 10 outline.
+- [x] Read back updated Volume II chapter index.
+- [x] Read back updated E03 course README.
+- [x] Confirm repository paths and the D08 Chapter 12 relative cross-reference; all ten affected files fetch successfully.
 
 ## Deoband history and institution
 
@@ -104,8 +104,8 @@
 
 ## Visual and accessibility review
 
-- [ ] Parse both SVG files as valid XML.
-- [ ] Render both SVGs and inspect layout, contrast, connector direction and text clipping.
+- [x] Parse both SVG files as valid XML with Python ElementTree.
+- [x] Render both SVGs with CairoSVG and inspect layout, contrast, connector direction and text clipping; both rendered successfully and were visually inspected.
 - [ ] Confirm the traditions map distinguishes an institution, a scholarly network, a maslak identity and the later Tablighi movement.
 - [ ] Confirm shared foundations are visually visible before areas of disagreement.
 - [ ] Confirm the fair-presentation guide avoids taking sides or portraying a group as uniform.
@@ -132,4 +132,4 @@
 
 ## Present status
 
-Initial package drafted. Seven package files and three updated repository documents require GitHub read-back. All 35 source-register entries remain UNVERIFIED. XML validation and SVG rendering are pending. Historical, Hanafi, theological, Urdu, educational, accessibility, production, LMS and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
+Initial package committed. All seven package files and all three updated repository documents were fetched back from GitHub successfully (10/10). The source register contains 35 entries and all 35 remain UNVERIFIED. Both SVGs passed XML parsing and PNG rendering and were visually inspected. Historical, Hanafi, theological, Urdu, educational, accessibility, production, LMS and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
