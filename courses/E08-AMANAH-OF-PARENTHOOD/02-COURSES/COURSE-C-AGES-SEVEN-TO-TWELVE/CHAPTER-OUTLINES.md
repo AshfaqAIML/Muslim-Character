@@ -3,6 +3,8 @@
 **Course scope:** ages seven to twelve; ages are indicative, not rigid developmental thresholds.  
 **Outline revision:** C-OUTLINE v1.0 · **State:** OUTLINE-DRAFT — HOLD FOR OVERLAP REWORK; not approved.
 
+> **Scope-control gate — HOLD:** Before revising or drafting any chapter, consult the [E08 C03/C04/C05 overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDIT.md). This outline is an editorial draft only. Every chapter must identify existing owner chapters, what it will not repeat, its E08-only advanced contribution, new source domains, required reviewers and a distinct applied assessment. Do not create learner manuscripts from this outline until the curriculum owner approves the revised scope.
+
 ## Subject map
 
 - C1 — Development, faith and learning: Chapters 01–03.

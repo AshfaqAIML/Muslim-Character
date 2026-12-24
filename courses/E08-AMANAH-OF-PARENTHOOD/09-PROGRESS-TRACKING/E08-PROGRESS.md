@@ -1,8 +1,8 @@
 # E08 Progress Dashboard
 
-**Last updated:** 25 December 2026  
+**Last updated:** 25 December 2026
 **Branch:** main  
-**State:** initial architecture and outline pipeline  
+**State:** architecture created; C03/C04/C05 desk audit complete; all outlines held for rework before manuscript production
 **Permanent catalogue status:** pending owner approval
 
 ## Architecture inventory
@@ -12,7 +12,7 @@
 | Course charter files | 4 | 4 | Draft; owner review pending |
 | Master curriculum files | 4 | 4 | Draft; owner review pending |
 | Course overviews | 5 | 5 | Draft; overlap review pending |
-| Course chapter-outline documents | 5 | 5 | Draft; 42 outline entries |
+| Course chapter-outline documents | 5 | 5 | Draft; 42 entries; HOLD for overlap rework |
 | Mothers' pathway | 1 | 1 | Draft |
 | Fathers' pathway | 1 | 1 | Draft |
 | Co-parenting pathway | 1 | 1 | Draft |
@@ -41,7 +41,7 @@ These counts describe this E08 workspace only; they do not alter or replace exis
 | Review gate | State |
 |---|---|
 | Catalogue identity / permanent ID / school placement | OPEN |
-| C03-C05 overlap audit | OPEN |
+| C03-C05 overlap audit | DESK AUDIT COMPLETE; OWNER APPROVAL OPEN |
 | Curriculum-owner approval of five-course plan | OPEN |
 | Qur'an and tafsir collation | OPEN |
 | Hadith text, numbering and grading collation | OPEN |
@@ -57,14 +57,26 @@ These counts describe this E08 workspace only; they do not alter or replace exis
 | Website/CMS integration | NOT STARTED |
 | Publication | NOT STARTED |
 
+## Cross-course audit outcome — 25 December 2026
+
+- [OVERLAP-AUDIT.md](OVERLAP-AUDIT.md) now maps all 42 E08 outline entries to existing C03/C04/C05 chapter owners.
+- Major overlap is confirmed across Courses A–D. Course E is the most distinctive strand but must follow D08 comparative-method safeguards.
+- The five outline documents are drafts and are **on hold for rework**. No learner manuscripts are authorised yet.
+- This is a desk audit, not formal curriculum-owner approval or scholarly review.
+
 ## Next authorised work
 
-1. Owner decision on permanent catalogue placement and whether E08 is a parent course, specialist certificate or cross-school programme.
-2. Detailed overlap audit against current C03, C04 and C05 chapter outlines.
-3. Academic review of the 42 outline entries.
-4. Source collation and reviewer assignment.
-5. Only after these decisions: create the first full learner chapter package in syllabus order.
+1. Rework all 42 outline entries against OVERLAP-AUDIT.md; narrow Courses A–D to advanced specialist application.
+2. Obtain owner decision on permanent catalogue placement, school assignment and parent-course versus certificate/supplement status.
+3. Approve revised chapter boundaries and learning outcomes.
+4. Assign named religious, clinical/developmental, Jewish-studies, safeguarding, educational and language reviewers; begin source collation.
+5. Only after revised outlines are approved: create the first learner chapter package in syllabus order.
 
 ## Changelog
 
 - 25 December 2026 — initial E08 architecture and outline workspace created: charter, master curriculum, five course overview/outline pairs, three specialist pathways, seven source-register categories and supporting assessment/review/progress infrastructure. No learner manuscripts or chapter visuals are claimed.
+
+
+## Changelog — 25 December 2026
+
+- Completed C03/C04/C05 desk audit; mapped all 42 E08 proposed chapter entries; placed manuscript production on hold pending outline rework and owner decisions.
