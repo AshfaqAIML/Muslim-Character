@@ -1,3 +1,15 @@
+## 25 December 2026 — E06 Chapter 06 initial Urdu-first working package
+
+- Added **The Prophetic Model of Leadership (نبوی طرزِ قیادت)** as an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working assets: **Prophetic Leadership Principles Map** and **Crisis Decision Review Card**. Both SVGs are stored under `visuals/` and embedded in the learner manuscript with relative paths, descriptive alt text and captions.
+- Followed the controlling outline: Badr consultation; delegation to Abu Musa and Muadh in Yemen; shared hardship at the Trench; crisis and treaty decision-making at Hudaybiyyah; and the Conquest of Makkah safe-conduct reports and historical mercy narrative.
+- Kept Badr's well-position consultation as a historical sīrah lead with variant early transmissions, not as an authenticated Hadith. Recorded Bukhari 4341–4342, Bukhari 4101, Bukhari 2731–2732 and Muslim 1780a/1780c as distinct preliminary report locators. The famous wording commonly paraphrased as "you are free" is not labelled as the literal text of Sahih Muslim 1780.
+- Used Qur'anic locators 3:159, 21:107, 33:21 and 48:1–3 without reproducing unverified Arabic or translated text. All source-register entries remain **UNVERIFIED** pending selected printed Mushaf/translation/tafsir, Hadith edition and numbering, sīrah recension collation and qualified human review.
+- Updated the individual Chapter 06 outline, Volume I chapter index, E06 README and architecture, book specification, consolidated chapters outline, root courses directory, central course-status dashboard, architecture tracker, pending-work ledger and changelog.
+- **E06 repository first-draft count after Chapter 06:** 5/16 learner manuscripts, 5/16 instructor keys, 5/16 preliminary source registers and 10 SVG working assets; approved manuscripts: **0**. Chapter 01 remains unintegrated and excluded from the count.
+- Qualified Sunni Hanafi/Ahl-e-Sunnat Qur'an/tafsir, Hadith/takhrij, sīrah/history and Islamic governance specialist review, educational review, Urdu proofreading, safeguarding/privacy, SVG browser RTL/mobile/print/accessibility review, editorial and publication gates remain OPEN. No DOCX/PDF or website/CMS integration is claimed. This is an initial working draft, not scholarly approval.
+
+---
+
 ## 25 December 2026 — E06 Chapter 05 initial Urdu-first working package
 
 - Added **Accountability and Public Trust (جواب دہی اور عوامی اعتماد)** as a learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working visuals: **Accountability Chain** and **Organisational Accountability Charter Worksheet**. Both SVGs are stored under `visuals/` and embedded inline at relevant teaching points in the learner manuscript.

@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E06
 
-This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–05 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
+This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–06 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
 
 ## Documents
 
@@ -18,11 +18,12 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 17+ · Prerequisites: A03, B01, D01 and E01
 - Language: Urdu-first; Arabic source text only after verification; limited English support
-- Current first-draft repository count: 4/16 learner manuscripts; 0 approved manuscripts
+- Current first-draft repository count: 5/16 learner manuscripts; 0 approved manuscripts
 - Chapter 02 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 03 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 04 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
 - Chapter 05 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
+- Chapter 06 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
 - Chapter 01: previously reported as prepared in the conversation handoff, but no committed package was found in the master-branch read-back; it is not included in repository counts until integrated and verified.
 - Status: **In progress — initial Chapter 02–05 working packages; all source and review gates remain open**
 
@@ -70,4 +71,15 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - Print-source collation, Hadith numbering/takhrij, tafsir, Umar-era administrative history and qadi/mazalim/hisba historiography review remain open.
 - Contemporary whistleblowing, employment, audit and privacy-law applications require jurisdiction-specific review.
 - Educational, Urdu proofreading, safeguarding/privacy, SVG browser RTL/mobile/print/accessibility and production review remain open.
+- DOCX/PDF and website/CMS integration have not been performed.
+
+
+## Chapter 06 review state
+
+- Badr well-position advice is treated as a historical sīrah lead with variant early transmissions, not as an authenticated Hadith.
+- Yemen delegation (Bukhari 4341–4342), Trench shared hardship (Bukhari 4101), Hudaybiyyah (Bukhari 2731–2732) and the Conquest safe-conduct reports (Muslim 1780a/1780c) are separately registered as preliminary locators.
+- The popular Conquest wording sometimes paraphrased as "you are free" is not attributed to Sahih Muslim 1780; its distinct sīrah source remains open for verification.
+- Qur'anic locators 3:159, 21:107, 33:21 and 48:1–3 are not quoted; selected printed Mushaf, Urdu translation and tafsir collation remain open.
+- All source-register entries remain UNVERIFIED. Hadith/takhrij, sīrah, Qur'an/tafsir and Islamic governance specialist review remain open.
+- Educational, Urdu proofreading, safeguarding/privacy, SVG browser RTL/mobile/print/accessibility and publication review remain open.
 - DOCX/PDF and website/CMS integration have not been performed.

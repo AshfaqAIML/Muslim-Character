@@ -14,7 +14,7 @@
 | 03 | Justice and Fairness | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-03-JUSTICE-AND-FAIRNESS.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) |
 | 04 | Shura and Consultation | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-04-SHURA-AND-CONSULTATION.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) |
 | 05 | Accountability and Public Trust | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-05-ACCOUNTABILITY-AND-PUBLIC-TRUST.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) |
-| 06 | The Prophetic Model of Leadership | Outline only | — | — |
+| 06 | The Prophetic Model of Leadership | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-06-THE-PROPHETIC-MODEL-OF-LEADERSHIP.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) |
 | 07 | Leadership of the Rashidun Caliphs | Outline only | — | — |
 | 08 | Administration and Public Institutions | Outline only | — | — |
 | 09 | Justice and Legal Responsibilities | Outline only | — | — |
@@ -123,3 +123,30 @@ Historical discussion distinguishes Bayt al-mal/diwan, qadi courts, mazalim and 
 - Original SVG working visuals: 2; both embedded in the learner manuscript.
 - Approved manuscripts: 0.
 - DOCX/PDF and website/CMS integration: not performed.
+
+
+## Chapter 06 deliverables
+
+- Learner manuscript: CHAPTER-06-THE-PROPHETIC-MODEL-OF-LEADERSHIP.md
+- Instructor answer key: answer-keys/CHAPTER-06-ANSWER-KEY.md
+- Preliminary source register: source-registers/CHAPTER-06-SOURCE-REGISTER.md
+- Visuals: visuals/CHAPTER-06-PROPHETIC-LEADERSHIP-PRINCIPLES-MAP.svg and visuals/CHAPTER-06-CRISIS-DECISION-REVIEW-CARD.svg
+- Package README: CHAPTER-06-README.md
+- Pending-work checklist: pending-work/CHAPTER-06-PENDING-WORK.md
+
+## Chapter 06 scope controls
+
+Chapter 06 follows the controlling outline: Badr consultation, delegation to Abu Musa and Muadh in Yemen, shared hardship at the Trench, the Hudaybiyyah treaty and the Conquest of Makkah. The Badr well-position advice remains a sīrah/historical source lead with differing early transmissions; it is not presented as a graded Hadith. Sahih al-Bukhari locators for Yemen, the Trench and Hudaybiyyah are kept distinct from each other. Sahih Muslim's specific safe-conduct report from the Conquest is not conflated with the famous sīrah wording sometimes paraphrased as "you are free"; that separate report requires its own source and edition verification.
+
+Qur'anic references 3:159, 21:107, 33:21 and 48:1–3 are locators only. No unverified Arabic or translated religious quotation has been reproduced. All entries in the preliminary source register remain UNVERIFIED pending printed-source collation and qualified review.
+
+## Chapter 06 production state
+
+- Learner manuscript: initial Urdu-first working draft committed.
+- Instructor key: initial draft committed.
+- Preliminary source register: committed; all entries UNVERIFIED.
+- Original SVG working visuals: 2; both embedded in the learner manuscript.
+- Approved manuscripts: 0.
+- DOCX/PDF and website/CMS integration: not performed.
+
+**E06 repository first-draft count after Chapter 06:** 5/16 learner manuscripts; 5/16 instructor keys; 5/16 preliminary source registers; 10 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until its earlier handoff package is integrated and read back from main.

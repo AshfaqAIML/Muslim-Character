@@ -3855,3 +3855,21 @@ Initial Urdu-first working package committed on 25 December 2026.
 **Current gates:** Qur'an/Hadith printed-source collation, Umar-era primary-source research, qadi/mazalim/hisba historiography, Hanafi/Ahl-e-Sunnat and governance review, contemporary whistleblowing/privacy/employment/audit-law review, educational and Urdu review, safeguarding, SVG browser RTL/mobile/print/accessibility inspection, DOCX/PDF generation, website/CMS integration and publication review remain OPEN. Both SVGs are embedded inline in the learner manuscript; visual approval has not been claimed.
 
 **E06 repository baseline after Chapter 05:** 4/16 learner manuscripts; 4/16 instructor keys; 4/16 preliminary source registers; 8 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until its earlier handoff package is integrated and read back. D-03 and D-04 curriculum-owner decisions remain open.
+
+## E06 — Chapter 06: The Prophetic Model of Leadership
+
+Initial Urdu-first seven-file working package committed on 25 December 2026.
+
+**Package files**
+- Learner manuscript: [The Prophetic Model of Leadership](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-06-THE-PROPHETIC-MODEL-OF-LEADERSHIP.md)
+- Instructor answer key: [Chapter 06 answer key](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- Preliminary source register: [Chapter 06 source register](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- SVG working assets: [Prophetic leadership principles map](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-06-PROPHETIC-LEADERSHIP-PRINCIPLES-MAP.svg) and [crisis decision review card](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-06-CRISIS-DECISION-REVIEW-CARD.svg).
+- Package README: [Chapter 06 README](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-06-README.md)
+- Chapter pending-work checklist: [Chapter 06 pending work](../../courses/E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-06-PENDING-WORK.md)
+
+**Content and evidence cautions:** Badr's well-position consultation remains a sīrah/historical lead with differences among early transmissions; it is not assigned a Hadith grade. Bukhari 4341–4342 (Yemen delegation), Bukhari 4101 (Trench), Bukhari 2731–2732 (Hudaybiyyah), and Muslim 1780a/1780c (specific safe-conduct reports at the Conquest) are kept as separate preliminary locators. The famous sīrah wording often paraphrased as "you are free" is not represented as the literal wording of Sahih Muslim 1780. Qur'anic locators 3:159, 21:107, 33:21 and 48:1–3 are not quoted in the manuscript. All source-register entries remain UNVERIFIED.
+
+**Review and production gates still open:** Selected printed Mushaf, translator and tafsir collation; printed Hadith editions, numbering and commentary; Badr and Conquest sīrah recension/source collation; qualified Sunni Hanafi/Ahl-e-Sunnat, Hadith, sīrah and Islamic governance review; educational review; Urdu proofreading; safeguarding/privacy; SVG browser RTL/mobile/print/accessibility checks; editorial review and publication approval. No DOCX/PDF or website/CMS integration has been performed.
+
+**E06 repository baseline after Chapter 06:** 5/16 learner manuscripts; 5/16 instructor keys; 5/16 preliminary source registers; 10 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until its previously reported handoff package is integrated and read back from main. D-03 and D-04 remain curriculum-owner decisions.

@@ -51,7 +51,7 @@ Legend: ✅ complete · 🔶 partial · — not applicable
 | E03 | ✅ | ✅ (2) | ✅ (14) | 14/14 initial working drafts | 28 SVG source assets (chapter embedding audit completed; render checks pending) | OPEN | OPEN | OPEN | OPEN |
 | E04 | ✅ | ✅ (3) | ✅ (18) | 13/18 initial working drafts | 26 SVG source assets (render checks pending) | OPEN | OPEN | OPEN | OPEN |
 | E05 | ✅ | ✅ (3) | ✅ (19) | — | None | OPEN | OPEN | OPEN | OPEN |
-| E06 | ✅ | ✅ (1) | ✅ (16) | 4/16 initial Urdu-first working drafts; reviews pending | None | OPEN | OPEN | OPEN | OPEN |
+| E06 | ✅ | ✅ (1) | ✅ (16) | 5/16 initial Urdu-first working drafts; reviews pending | 10 SVG working assets; browser/render/accessibility QA pending | OPEN | OPEN | OPEN | OPEN |
 | E07 | ✅ | ✅ (1) | ✅ (16) | — | None | OPEN | OPEN | OPEN | OPEN |
 
 **Chapter blueprints:** 493 outline files across 35 planned courses (A02's twelve

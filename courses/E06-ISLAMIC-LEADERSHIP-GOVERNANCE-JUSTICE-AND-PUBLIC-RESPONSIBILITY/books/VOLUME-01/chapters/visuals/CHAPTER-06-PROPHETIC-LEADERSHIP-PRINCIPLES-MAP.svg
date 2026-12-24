@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">نبوی نمونۂ قیادت کے اصول</title>
+  <desc id="desc">ایک غیر تصویری تعلیمی خاکہ جس میں قیادت کے اصول، مشاورت، فیصلہ، تفویض، مشترک عمل اور جائزہ دکھائے گئے ہیں۔</desc>
+  <rect x="18" y="18" width="1164" height="884" rx="28" fill="#f7f7f4" stroke="#334155" stroke-width="3"/>
+  <text x="600" y="78" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="36" font-weight="700" fill="#172554">نبوی نمونۂ قیادت: اصول سے عمل تک</text>
+  <text x="600" y="122" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="22" fill="#475569">اخلاق، مشاورت، ذمہ داری اور احتساب کا تعلیمی خاکہ</text>
+
+  <rect x="365" y="160" width="470" height="104" rx="18" fill="#e0e7ff" stroke="#3730a3" stroke-width="3"/>
+  <text x="600" y="203" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="28" font-weight="700" fill="#1e1b4b">اصول اور نیت</text>
+  <text x="600" y="238" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="21" fill="#312e81">امانت • عدل • رحمت</text>
+
+  <path d="M600 264 V306" stroke="#334155" stroke-width="4" fill="none"/>
+  <path d="M588 292 L600 307 L612 292" stroke="#334155" stroke-width="4" fill="none"/>
+
+  <rect x="365" y="314" width="470" height="104" rx="18" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="600" y="357" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="28" font-weight="700" fill="#1e3a8a">مشاورت</text>
+  <text x="600" y="392" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="21" fill="#1e40af">اہلِ رائے کو سننا • اختلاف کو سمجھنا</text>
+
+  <path d="M600 418 V460" stroke="#334155" stroke-width="4" fill="none"/>
+  <path d="M588 446 L600 461 L612 446" stroke="#334155" stroke-width="4" fill="none"/>
+
+  <rect x="365" y="468" width="470" height="104" rx="18" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+  <text x="600" y="511" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="28" font-weight="700" fill="#14532d">ذمہ دار فیصلہ</text>
+  <text x="600" y="546" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="21" fill="#166534">شواہد • نتائج • حقوق</text>
+
+  <path d="M600 572 V614" stroke="#334155" stroke-width="4" fill="none"/>
+  <path d="M588 600 L600 615 L612 600" stroke="#334155" stroke-width="4" fill="none"/>
+
+  <rect x="365" y="622" width="470" height="104" rx="18" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+  <text x="600" y="665" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="28" font-weight="700" fill="#78350f">تفویض اور مشترک عمل</text>
+  <text x="600" y="700" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="21" fill="#92400e">اہلیت • اختیار • مدد</text>
+
+  <path d="M600 726 V768" stroke="#334155" stroke-width="4" fill="none"/>
+  <path d="M588 754 L600 769 L612 754" stroke="#334155" stroke-width="4" fill="none"/>
+
+  <rect x="365" y="776" width="470" height="82" rx="18" fill="#fce7f3" stroke="#be185d" stroke-width="3"/>
+  <text x="600" y="810" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="26" font-weight="700" fill="#831843">جائزہ اور اصلاح</text>
+  <text x="600" y="840" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="19" fill="#9d174d">نتائج • شکایات • سیکھنا</text>
+
+  <text x="1140" y="888" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="14" fill="#475569">تعلیمی خاکہ — شرعی حکم یا تاریخی زمانی ترتیب نہیں</text>
+</svg>

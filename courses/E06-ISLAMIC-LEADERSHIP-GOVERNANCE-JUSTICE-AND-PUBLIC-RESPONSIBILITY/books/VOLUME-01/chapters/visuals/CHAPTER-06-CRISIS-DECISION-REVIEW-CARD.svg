@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+  <title id="title">بحران میں فیصلہ کرنے کی جانچ فہرست</title>
+  <desc id="desc">چھ سوالات پر مشتمل ایک غیر تصویری کارڈ: حقائق، متاثرین، مشاورت، متبادل، فیصلے کی وضاحت، اور عمل کے بعد جائزہ۔</desc>
+  <rect x="18" y="18" width="1164" height="824" rx="28" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <text x="600" y="78" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="36" font-weight="700" fill="#172554">بحران میں فیصلہ: خود سے چھ سوال</text>
+  <text x="600" y="122" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="22" fill="#475569">فوری دباؤ میں بھی تحقیق، مشاورت اور جواب دہی قائم رکھیں</text>
+
+  <g>
+    <rect x="72" y="166" width="500" height="154" rx="18" fill="#e0f2fe" stroke="#0369a1" stroke-width="3"/>
+    <circle cx="112" cy="204" r="25" fill="#075985"/>
+    <text x="112" y="213" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">1</text>
+    <text x="330" y="215" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="28" font-weight="700" fill="#0c4a6e">حقائق کیا ہیں؟</text>
+    <text x="330" y="260" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="21" fill="#075985">کیا معلومات قابلِ اعتماد اور مکمل ہیں؟</text>
+    <text x="330" y="291" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="19" fill="#075985">کون سی بات ابھی غیر یقینی ہے؟</text>
+  </g>
+
+  <g>
+    <rect x="628" y="166" width="500" height="154" rx="18" fill="#ecfccb" stroke="#4d7c0f" stroke-width="3"/>
+    <circle cx="668" cy="204" r="25" fill="#3f6212"/>
+    <text x="668" y="213" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">2</text>
+    <text x="886" y="215" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="28" font-weight="700" fill="#365314">کون متاثر ہوگا؟</text>
+    <text x="886" y="260" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="21" fill="#3f6212">کمزور اور کم آواز رکھنے والے افراد؟</text>
+    <text x="886" y="291" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="19" fill="#3f6212">حقوق اور حفاظت کیسے محفوظ ہوں گے؟</text>
+  </g>
+
+  <g>
+    <rect x="72" y="354" width="500" height="154" rx="18" fill="#ede9fe" stroke="#6d28d9" stroke-width="3"/>
+    <circle cx="112" cy="392" r="25" fill="#5b21b6"/>
+    <text x="112" y="401" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">3</text>
+    <text x="330" y="403" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="28" font-weight="700" fill="#4c1d95">کس سے مشورہ لیا؟</text>
+    <text x="330" y="448" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="21" fill="#5b21b6">کیا متعلقہ ماہرین اور متاثرین سنے گئے؟</text>
+    <text x="330" y="479" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="19" fill="#5b21b6">کیا اختلاف کے لیے جگہ تھی؟</text>
+  </g>
+
+  <g>
+    <rect x="628" y="354" width="500" height="154" rx="18" fill="#ffedd5" stroke="#c2410c" stroke-width="3"/>
+    <circle cx="668" cy="392" r="25" fill="#9a3412"/>
+    <text x="668" y="401" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">4</text>
+    <text x="886" y="403" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="28" font-weight="700" fill="#7c2d12">کون سے متبادل ہیں؟</text>
+    <text x="886" y="448" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="21" fill="#9a3412">فائدے، نقصانات اور خطرات کا موازنہ</text>
+    <text x="886" y="479" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="19" fill="#9a3412">قانونی اور اخلاقی حدود کیا ہیں؟</text>
+  </g>
+
+  <g>
+    <rect x="72" y="542" width="500" height="154" rx="18" fill="#fce7f3" stroke="#be185d" stroke-width="3"/>
+    <circle cx="112" cy="580" r="25" fill="#9d174d"/>
+    <text x="112" y="589" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">5</text>
+    <text x="330" y="591" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="28" font-weight="700" fill="#831843">فیصلہ کیسے واضح ہوگا؟</text>
+    <text x="330" y="636" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="21" fill="#9d174d">ذمہ دار، اختیار اور وجہ درج کریں</text>
+    <text x="330" y="667" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="19" fill="#9d174d">اطلاع باوقار اور واضح انداز میں دیں</text>
+  </g>
+
+  <g>
+    <rect x="628" y="542" width="500" height="154" rx="18" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+    <circle cx="668" cy="580" r="25" fill="#166534"/>
+    <text x="668" y="589" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">6</text>
+    <text x="886" y="591" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="28" font-weight="700" fill="#14532d">بعد میں کیا سیکھا؟</text>
+    <text x="886" y="636" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="21" fill="#166534">نتائج، شکایات اور غلطیوں کا جائزہ</text>
+    <text x="886" y="667" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="19" fill="#166534">اصلاح اور جواب دہی کا راستہ کھلا رکھیں</text>
+  </g>
+
+  <text x="600" y="765" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="21" fill="#334155">فیصلہ سازی میں امانت، عدل، مشاورت اور انسانی وقار کو ساتھ رکھیں۔</text>
+  <text x="1140" y="816" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="14" fill="#475569">تعلیمی جانچ فہرست — قانونی یا شرعی حکم نہیں</text>
+</svg>
