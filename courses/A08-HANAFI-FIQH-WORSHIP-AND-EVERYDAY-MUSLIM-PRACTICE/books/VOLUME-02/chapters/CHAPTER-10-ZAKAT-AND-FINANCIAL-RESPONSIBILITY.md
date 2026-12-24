@@ -275,3 +275,13 @@
 8. مستحق رشتہ دار، نفقہ کی ذمہ داری، تملیک اور جدید رفاہی اداروں کے مسائل۔
 9. حدیثی نصوص کی تخریج، اصل عبارت، درجہ اور مطبوعہ locator۔
 10. منتخب مطبوعہ ایڈیشنز، صفحات، اردو اصطلاحات اور ماہرِ فقہِ حنفی کی تحریری منظوری۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Eight Categories Chart](visuals/CHAPTER-10-EIGHT-CATEGORIES-CHART.svg)
+
+*بصری معاونت: Eight Categories Chart۔*
+
+![Diagram: Zakat Calculation Worksheet](visuals/CHAPTER-10-ZAKAT-CALCULATION-WORKSHEET.svg)
+
+*بصری معاونت: Zakat Calculation Worksheet۔*

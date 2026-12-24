@@ -247,3 +247,13 @@
 6. فدیہ کے مستحقین، مقدار، ادائیگی اور مقامی اطلاق۔
 7. اعتکاف کی بنیادی شرائط اور آخری عشرے سے متعلق فقہی تفصیلات۔
 8. تمام عربی اقتباسات، حدیث نمبر، صفحات اور مطبوعہ ایڈیشن کی تصدیق۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Fasting Rules Decision Map](visuals/CHAPTER-09-FASTING-RULES-DECISION-MAP.svg)
+
+*بصری معاونت: Fasting Rules Decision Map۔*
+
+![Diagram: Ramadan Plan Template](visuals/CHAPTER-09-RAMADAN-PLAN-TEMPLATE.svg)
+
+*بصری معاونت: Ramadan Plan Template۔*
