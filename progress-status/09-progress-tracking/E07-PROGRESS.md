@@ -3,23 +3,23 @@
 
 **Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
-**Current frontier:** Chapter 08 — Poverty Reduction and Social Welfare  
-**Next chapter in syllabus order:** Chapter 09 — Environmental Responsibility
+**Current frontier:** Chapter 09 — Environmental Responsibility  
+**Next chapter in syllabus order:** Chapter 10 — Community Institutions and Voluntary Service
 
 ## Production status
 
 | Deliverable | Current count | Status |
 |---|---:|---|
 | Official chapter outlines | 16/16 | Preserved; syllabus order unchanged |
-| Initial learner manuscript packages | 8/16 | Chapters 01–08 committed |
-| Separate instructor answer keys | 8/16 | Chapters 01–08 committed |
-| Preliminary source registers | 8/16 | All entries UNVERIFIED |
-| Standalone SVG source assets | 16 | Two per drafted chapter |
+| Initial learner manuscript packages | 9/16 | Chapters 01–09 committed |
+| Separate instructor answer keys | 9/16 | Chapters 01–09 committed |
+| Preliminary source registers | 9/16 | All entries UNVERIFIED |
+| Standalone SVG source assets | 18 | Two per drafted chapter |
 | Approved manuscripts | 0/16 | No approval claimed |
 | DOCX/PDF learner editions | 0 | Not produced |
 | DOCX/PDF instructor editions | 0 | Not produced |
-| Browser/print/assistive visual QA | 0/8 chapters | Pending |
-| Learning-platform integration | 0/8 chapters | Not claimed |
+| Browser/print/assistive visual QA | 0/9 chapters | Pending |
+| Learning-platform integration | 0/9 chapters | Not claimed |
 
 ## Chapter frontier
 
@@ -119,9 +119,24 @@
 - **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-08-PENDING-WORK.md)
 - **Review:** All source-register entries UNVERIFIED. No zakat/waqf fund use, financial contract, microfinance product or programme outcome is approved. Scholarly, financial/fiqh, legal, development, humanitarian, educational, safeguarding, Urdu, visual/accessibility, DOCX/PDF and LMS/CMS gates remain open.
 
-### Chapters 09–16
 
-Outline-only. Generate one complete chapter package at a time, in syllabus order, after reading its controlling outline and the current course architecture.
+### Chapter 09 — Environmental Responsibility
+
+- **Status:** Initial Urdu-first editorial working package; no religious, scientific, technical, legal, educational or publication approval.
+- **Commit:** PENDING-COMMIT-SHA
+- **Learner manuscript:** [Chapter 09](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-09-ENVIRONMENTAL-RESPONSIBILITY.md)
+- **Package README:** [Chapter 09 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-09-README.md)
+- **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- **Visuals:** [Environmental screen](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-09-ENVIRONMENTAL-SCREEN.svg) · [Community green team cycle](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-09-COMMUNITY-GREEN-TEAM-CYCLE.svg)
+- **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-09-PENDING-WORK.md)
+- **Read-back:** To be recorded after publication; repository read-back and structural SVG checks do not constitute visual rendering or browser approval.
+- **Review:** All source-register entries remain UNVERIFIED. No environmental impact assessment, legal compliance, ecological survey, energy/water saving, religious ruling or project approval is claimed. DOCX/PDF, browser/print visual QA, accessibility conformance and LMS/CMS integration remain open.
+
+### Chapters 10–16
+
+Outline-only. Generate one complete chapter package at a time, in syllabus order, after reading its controlling outline and current course architecture.
+
 
 ## Open course-level decisions
 
@@ -137,3 +152,8 @@ Outline-only. Generate one complete chapter package at a time, in syllabus order
 Source collation; qualified religious/Hadith review; historical and technical evidence review; educational review; safeguarding/privacy review; Urdu/Arabic proofreading; SVG/XML rendering in browser and print; accessibility review; separate learner and instructor DOCX/PDF production; learning-platform integration; independent editorial and publication approval.
 
 **No item is marked approved by this progress tracker. A coding agent cannot self-approve religious content.**
+
+
+## Updated course-level position — 25 December 2026
+
+E07 now has 9/16 initial Urdu-first learner packages, 9/16 separate instructor answer keys, 9/16 preliminary source registers and 18 standalone SVG source assets. All source-register entries remain UNVERIFIED; approved manuscripts remain 0/16. Learner/instructor DOCX/PDF editions have not been produced. Browser/print/assistive QA and learning-platform integration remain 0/9 chapters. Chapter 10 is next. D-03 and D-04 remain OPEN.

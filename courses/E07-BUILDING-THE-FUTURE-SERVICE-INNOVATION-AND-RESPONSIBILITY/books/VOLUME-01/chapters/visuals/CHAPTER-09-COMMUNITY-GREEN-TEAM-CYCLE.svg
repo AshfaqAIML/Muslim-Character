@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">کمیونٹی گرین ٹیم کا عملی چکر</title>
+<desc id="desc">چھ مرحلوں کا مسلسل عمل: لوگوں کو سننا، جگہ کا جائزہ لینا، منصوبہ بنانا، محفوظ عمل کرنا، نتیجہ دیکھنا، اور سیکھ کر بہتری جاری رکھنا۔ نیچے ٹیم کی بنیادی ذمہ داریاں درج ہیں۔</desc>
+<rect x="12" y="12" width="1176" height="876" rx="26" fill="#F8F8F3" stroke="#526B5B" stroke-width="3"/>
+<text x="600" y="64" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="31" fill="#1E3529" direction="rtl">کمیونٹی گرین ٹیم کا عملی چکر</text>
+<text x="600" y="101" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="17" fill="#51665B">COMMUNITY GREEN TEAM · مشاورت، حفاظت، عمل اور جواب دہی</text>
+<g stroke="#78917B" stroke-width="4" fill="none">
+<path d="M600 170 C770 145 900 195 947 310"/>
+<path d="M982 405 C1025 525 920 620 810 644"/>
+<path d="M710 693 C610 755 480 755 380 693"/>
+<path d="M290 644 C175 610 108 510 158 400"/>
+<path d="M205 310 C255 196 390 145 520 170"/>
+</g>
+<g fill="#78917B">
+<path d="M940 296 L950 318 L958 293 Z"/>
+<path d="M801 636 L824 646 L811 660 Z"/>
+<path d="M390 690 L370 706 L396 714 Z"/>
+<path d="M156 411 L145 389 L134 414 Z"/>
+<path d="M510 165 L532 159 L516 181 Z"/>
+</g>
+<g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" text-anchor="middle" direction="rtl">
+<rect x="430" y="132" width="340" height="104" rx="20" fill="#E3EEE5" stroke="#70917A" stroke-width="2"/>
+<text x="600" y="173" font-size="25" fill="#203C2B">1 — لوگوں کو سنیں</text>
+<text x="600" y="207" font-size="18" fill="#385342">ضرورت، رائے، رسائی</text>
+<rect x="835" y="280" width="300" height="122" rx="20" fill="#E5F0F4" stroke="#6A91A2" stroke-width="2"/>
+<text x="985" y="326" font-size="24" fill="#1F3D4C">2 — جائزہ لیں</text>
+<text x="985" y="360" font-size="18" fill="#314D5A">شواہد اور خطرات</text>
+<text x="985" y="385" font-size="16" fill="#526A74">نامعلوم بات درج کریں</text>
+<rect x="760" y="580" width="340" height="122" rx="20" fill="#F4EEDC" stroke="#A68B4B" stroke-width="2"/>
+<text x="930" y="626" font-size="24" fill="#594824">3 — منصوبہ بنائیں</text>
+<text x="930" y="660" font-size="18" fill="#6A5631">مقصد، بجٹ، ذمہ داری</text>
+<text x="930" y="685" font-size="16" fill="#76643C">اجازت اور متبادل</text>
+<rect x="100" y="580" width="340" height="122" rx="20" fill="#F4E8E1" stroke="#A67A65" stroke-width="2"/>
+<text x="270" y="626" font-size="24" fill="#533528">4 — محفوظ عمل کریں</text>
+<text x="270" y="660" font-size="18" fill="#684737">تربیت، اجازت، نگہداشت</text>
+<text x="270" y="685" font-size="16" fill="#806050">خطرناک کام ماہر کو دیں</text>
+<rect x="65" y="280" width="300" height="122" rx="20" fill="#ECE9F5" stroke="#8A7AA9" stroke-width="2"/>
+<text x="215" y="326" font-size="24" fill="#40365D">5 — نتیجہ دیکھیں</text>
+<text x="215" y="360" font-size="18" fill="#51466F">خرچ، اثر، شکایت</text>
+<text x="215" y="385" font-size="16" fill="#6B6084">ثبوت سے تقابل کریں</text>
+<rect x="450" y="310" width="300" height="190" rx="26" fill="#294737" stroke="#203C2B" stroke-width="3"/>
+<text x="600" y="370" font-size="29" fill="#FFFFFF">6 — سیکھیں</text>
+<text x="600" y="414" font-size="21" fill="#FFFFFF">غلطی درست کریں</text>
+<text x="600" y="450" font-size="20" fill="#FFFFFF">اگلا قدم طے کریں</text>
+<text x="600" y="477" font-size="15" fill="#E2EEE4">یہ عمل مسلسل ہے</text>
+</g>
+<rect x="60" y="750" width="1080" height="104" rx="18" fill="#E8ECE5" stroke="#7A897C" stroke-width="2"/>
+<text x="600" y="786" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="22" fill="#25382A" direction="rtl">ٹیم کی ذمہ داریاں</text>
+<text x="600" y="823" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="17" fill="#34483A" direction="rtl">رابطہ کار · عمارت و سہولت · خریداری و کچرا · کمیونٹی رابطہ · ریکارڈ و جائزہ</text>
+</svg>

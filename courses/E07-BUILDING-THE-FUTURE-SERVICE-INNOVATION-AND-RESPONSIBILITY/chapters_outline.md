@@ -56,7 +56,7 @@
 | Prerequisites | School A foundations, B01, D01, D02 and E06 |
 | Primary discipline | Leadership, social development and applied ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Initial Urdu-first draft packages for Chapters 01–08; Chapters 09–16 outline-only; 0 approved manuscripts |
+| Current production state | Initial Urdu-first draft packages for Chapters 01–09; Chapters 10–16 outline-only; 0 approved manuscripts |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -1671,3 +1671,8 @@ Chapter 07 now has an initial Urdu-first editorial working package. It follows t
 ### E07 Chapter 08 — Poverty Reduction and Social Welfare (25 December 2026)
 
 Chapter 08 now has an initial Urdu-first editorial working package following the outline's three topics: modernising the poverty-response toolkit (professional zakat institutions, cash/development waqf research and carefully bounded Islamic microfinance); empowerment through livelihoods and skills, educational continuity, and a flexible emergency-relief-to-resilience pathway; and service excellence through dignity, participant voice and ihsan. The manuscript distinguishes zakat, waqf, donations, grants and commercial income; detailed Hanafi zakat fiqh and Islamic finance cross-refer to A08 Chapter 10 and D07 respectively. It includes a practical programme-study assignment and two standalone SVGs embedded directly in Markdown. The separate instructor key, preliminary source register, README and pending-work checklist are included. Modern research locators include the World Bank's State of Social Protection Report 2025, Sphere humanitarian standards, CGAP's Graduation Approach guide and a 2021 academic chapter on zakat, waqf and social infrastructure; all are UNVERIFIED pending full source collation and human review. No financial product, fund use or programme is approved. Scholarly, financial/fiqh, legal, development, humanitarian, educational, safeguarding, Urdu, RTL/visual/accessibility, DOCX/PDF and LMS/CMS gates remain open. E07 now has 8/16 initial packages, 16 SVG source assets and 0 approved manuscripts; Chapter 09 — Environmental Responsibility — is next. D-03/D-04 remain open.
+
+
+### E07 Chapter 09 — Environmental Responsibility (25 December 2026)
+
+Initial Urdu-first editorial package committed in the E07 workspace. It follows the official trusteeship, community action and practical greening strands: khilafah/amanah/mizan as bounded ethical research concepts; mosque operations, community gardens, cleanup and tree campaigns; project environmental screening, household footprint reduction and green-team organisation. The learner manuscript embeds two original SVGs; a separate instructor key, preliminary source register, package README and pending-work checklist are included. All religious, scientific and institutional references remain UNVERIFIED. No local environmental assessment, legal compliance, ecological survey, religious ruling or project approval is claimed. Browser/print/assistive visual QA, DOCX/PDF production and LMS/CMS integration remain open. E07 is now 9/16 initial packages, 7 outline-only, 18 SVG assets and 0 approved manuscripts; Chapter 10 — Community Institutions and Voluntary Service — is next. D-03/D-04 remain open.

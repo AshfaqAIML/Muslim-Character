@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 16–30
 - **Prerequisites:** School A foundations, B01, D01, D02 and E06
 - **Primary discipline:** Leadership, social development and applied ethics
-- **Course status:** Initial Urdu-first editorial draft packages for Chapters 01–08; all review gates open; 8 outlines remain
+- **Course status:** Initial Urdu-first editorial draft packages for Chapters 01–09; all review gates open; 7 outlines remain
 
 ## Course Description
 
@@ -102,3 +102,8 @@ An initial Urdu-first package for Ethical Technology and Innovation is committed
 ## Chapter 08 production note — 25 December 2026
 
 An initial Urdu-first package for Poverty Reduction and Social Welfare is committed. It follows the three-topic outline: zakat institution governance, cash/development waqf and carefully bounded microfinance; livelihoods, skills, education and a flexible relief-to-resilience pathway; and dignity, participant voice and ihsan in delivery. The manuscript does not issue zakat, waqf or financial-product rulings. Detailed personal Hanafi zakat fiqh is cross-referenced to A08 Chapter 10; detailed commercial fiqh to D07. Modern institutional and academic sources remain UNVERIFIED until full review. All scholarly, financial/fiqh, legal, development, humanitarian, educational, safeguarding, language and publication gates remain open.
+
+
+## Chapter 09 production note — 25 December 2026
+
+An initial Urdu-first package for Environmental Responsibility is committed. It follows the official trusteeship, community action and greening topics, including an environmental screen for the learner's build project. Religious concepts are presented as bounded ethical research questions, not a fatwa or exclusive tafsir. Climate science, local ecology, legal requirements and project engineering are kept distinct. Two original SVGs are embedded in the learner manuscript. All sources remain UNVERIFIED; no local site assessment, legal compliance or project approval is claimed. Scholarly, scientific, technical, educational, safeguarding, language, visual/accessibility, DOCX/PDF and LMS/CMS gates remain open.

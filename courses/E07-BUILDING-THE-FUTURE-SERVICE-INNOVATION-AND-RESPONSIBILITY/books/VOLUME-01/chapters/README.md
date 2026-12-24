@@ -2,7 +2,7 @@
 ## Building the Muslim Future: Service, Innovation, Knowledge and Human Development
 
 **Volume status:** One planned core volume · 16 official chapters · D-03 volume allocation remains an owner decision.  
-**Production status:** Chapters 01–08 have initial Urdu-first working packages; Chapters 09–16 remain outline-only. **Approved manuscripts: 0.**
+**Production status:** Chapters 01–09 have initial Urdu-first working packages; Chapters 10–16 remain outline-only. **Approved manuscripts: 0.**
 
 ## Chapter 01 — What Does It Mean to Build the Future?
 
@@ -108,11 +108,24 @@
 
 **Chapter status:** Initial Urdu-first editorial draft; scholarly, financial/fiqh, legal, development, educational, safeguarding, language, visual and publication reviews remain open.
 
+## Chapter 09 — Environmental Responsibility
+
+- [Chapter package README](CHAPTER-09-README.md)
+- [Learner manuscript](CHAPTER-09-ENVIRONMENTAL-RESPONSIBILITY.md)
+- [Instructor answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- [Environmental screen SVG](visuals/CHAPTER-09-ENVIRONMENTAL-SCREEN.svg)
+- [Community green team cycle SVG](visuals/CHAPTER-09-COMMUNITY-GREEN-TEAM-CYCLE.svg)
+- [Pending-work checklist](pending-work/CHAPTER-09-PENDING-WORK.md)
+- [Controlling chapter outline](../chapter-outlines/CHAPTER-09-OUTLINE.md)
+
+**Chapter status:** Initial Urdu-first editorial draft; religious, scientific, local ecology, technical, educational, safeguarding, language, visual, accessibility and publication reviews remain open.
+
 ## Chapters 09–16 — Outline-only
 
 | Chapter | Official title | Status |
 |---:|---|---|
-| 09 | Environmental Responsibility | Outline only |
+
 | 10 | Community Institutions and Voluntary Service | Outline only |
 | 11 | Research and Evidence-Based Decision-Making | Outline only |
 | 12 | Youth Leadership and Mentorship | Outline only |

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="940" viewBox="0 0 1200 940" role="img" aria-labelledby="title desc">
+<title id="title">منصوبے کی ماحولیاتی اسکرین</title>
+<desc id="desc">ایک تعلیمی خاکہ جو منصوبے کی ابتدائی جانچ میں زمین، پانی، توانائی، مواد، آلودگی، صحت، رسائی اور دیکھ بھال کے سوالات یاد دلاتا ہے۔</desc>
+<rect x="12" y="12" width="1176" height="916" rx="26" fill="#F7F8F4" stroke="#526B5B" stroke-width="3"/>
+<text x="600" y="66" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="31" fill="#1E3529" direction="rtl">منصوبے کی ماحولیاتی اسکرین</text>
+<text x="600" y="103" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="17" fill="#51665B">PROJECT ENVIRONMENTAL SCREEN · ابتدائی جانچ، مکمل قانونی یا فنی منظوری نہیں</text>
+<rect x="55" y="132" width="1090" height="104" rx="18" fill="#E3EEE5" stroke="#70917A" stroke-width="2"/>
+<text x="600" y="169" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="24" fill="#203C2B" direction="rtl">پہلے منصوبہ سمجھیں</text>
+<text x="600" y="202" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="18" fill="#294737" direction="rtl">مقام · مقصد · صارفین · وسائل · مدت · متاثرہ افراد</text>
+<path d="M600 237 V263" stroke="#526B5B" stroke-width="3" fill="none"/>
+<path d="M590 255 L600 267 L610 255" stroke="#526B5B" stroke-width="3" fill="none"/>
+<g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" text-anchor="middle" direction="rtl">
+<rect x="55" y="282" width="340" height="150" rx="16" fill="#EAF1E8" stroke="#6C8D71" stroke-width="2"/>
+<text x="225" y="320" font-size="24" fill="#203C2B">زمین اور فطرت</text>
+<text x="225" y="357" font-size="18" fill="#32483A">درخت، مسکن، مٹی</text>
+<text x="225" y="387" font-size="18" fill="#32483A">بارش کا راستہ؟</text>
+<text x="225" y="414" font-size="16" fill="#52665A">مقام اور متبادل دیکھیں</text>
+<rect x="430" y="282" width="340" height="150" rx="16" fill="#E5F0F4" stroke="#6A91A2" stroke-width="2"/>
+<text x="600" y="320" font-size="24" fill="#1F3D4C">پانی</text>
+<text x="600" y="357" font-size="18" fill="#314D5A">ذریعہ، مقدار، معیار</text>
+<text x="600" y="387" font-size="18" fill="#314D5A">گندے پانی کا بندوبست؟</text>
+<text x="600" y="414" font-size="16" fill="#526A74">پانی کی حفاظت کریں</text>
+<rect x="805" y="282" width="340" height="150" rx="16" fill="#F4EEDC" stroke="#A68B4B" stroke-width="2"/>
+<text x="975" y="320" font-size="24" fill="#594824">توانائی اور خطرہ</text>
+<text x="975" y="357" font-size="18" fill="#6A5631">بجلی، حرارت، نقل و حمل</text>
+<text x="975" y="387" font-size="18" fill="#6A5631">مقامی موسمی خطرات؟</text>
+<text x="975" y="414" font-size="16" fill="#76643C">ضرورت اور موافقت</text>
+<rect x="55" y="458" width="340" height="150" rx="16" fill="#F4E8E1" stroke="#A67A65" stroke-width="2"/>
+<text x="225" y="496" font-size="24" fill="#533528">مواد اور کچرا</text>
+<text x="225" y="533" font-size="18" fill="#684737">عمر، مرمت، دوبارہ استعمال</text>
+<text x="225" y="563" font-size="18" fill="#684737">محفوظ منتقلی کہاں؟</text>
+<text x="225" y="590" font-size="16" fill="#806050">فضلہ کم کریں</text>
+<rect x="430" y="458" width="340" height="150" rx="16" fill="#F2E8EA" stroke="#A87D87" stroke-width="2"/>
+<text x="600" y="496" font-size="24" fill="#56313A">آلودگی اور صحت</text>
+<text x="600" y="533" font-size="18" fill="#6C4850">گرد، شور، دھواں، کیمیکل</text>
+<text x="600" y="563" font-size="18" fill="#6C4850">کارکن اور پڑوسی محفوظ؟</text>
+<text x="600" y="590" font-size="16" fill="#865F68">خطرہ ماہر سے جانچیں</text>
+<rect x="805" y="458" width="340" height="150" rx="16" fill="#ECE9F5" stroke="#8A7AA9" stroke-width="2"/>
+<text x="975" y="496" font-size="24" fill="#40365D">لوگ اور رسائی</text>
+<text x="975" y="533" font-size="18" fill="#51466F">راستہ، انصاف، مشاورت</text>
+<text x="975" y="563" font-size="18" fill="#51466F">کون متاثر ہو گا؟</text>
+<text x="975" y="590" font-size="16" fill="#6B6084">آواز اور حفاظت شامل کریں</text>
+</g>
+<rect x="55" y="636" width="1090" height="112" rx="18" fill="#E6E9E4" stroke="#7A897C" stroke-width="2"/>
+<text x="600" y="674" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="23" fill="#25382A" direction="rtl">فیصلے سے پہلے</text>
+<text x="600" y="710" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="19" fill="#34483A" direction="rtl">ثبوت کیا ہے؟ کیا نامعلوم ہے؟ کم نقصان والا متبادل کون سا ہے؟ ذمہ دار کون ہے؟</text>
+<path d="M600 749 V773" stroke="#526B5B" stroke-width="3"/>
+<g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" text-anchor="middle" direction="rtl">
+<rect x="55" y="790" width="247" height="94" rx="15" fill="#DDEBDD" stroke="#62836C" stroke-width="2"/>
+<text x="178" y="829" font-size="22" fill="#203C2B">بچاؤ</text>
+<text x="178" y="860" font-size="16" fill="#395543">نقصان سے گریز</text>
+<rect x="334" y="790" width="247" height="94" rx="15" fill="#E5EFEA" stroke="#6C9283" stroke-width="2"/>
+<text x="457" y="829" font-size="22" fill="#203C2B">کمی</text>
+<text x="457" y="860" font-size="16" fill="#395543">اثر گھٹائیں</text>
+<rect x="613" y="790" width="247" height="94" rx="15" fill="#E9EFE4" stroke="#87966D" stroke-width="2"/>
+<text x="736" y="829" font-size="22" fill="#203C2B">بحالی</text>
+<text x="736" y="860" font-size="16" fill="#395543">متاثرہ جگہ بہتر کریں</text>
+<rect x="892" y="790" width="253" height="94" rx="15" fill="#F1ECDC" stroke="#A18A5C" stroke-width="2"/>
+<text x="1018" y="829" font-size="22" fill="#594824">نگرانی</text>
+<text x="1018" y="860" font-size="16" fill="#76643C">ذمہ داری جاری رکھیں</text>
+</g>
+</svg>
