@@ -17,17 +17,6 @@
 
 **Status:** Initial editorial package committed. Source collation, scholarly review, Urdu proofreading, educational/accessibility review and publication approval remain open.
 
-## Remaining chapters
-
-Chapters 08–14 remain at their existing planning/outline stage. Their titles and sequence must be taken from the Volume II book specification and individual outlines; do not infer or renumber them.
-
-## Governance
-
-- D-03: proposed chapter-to-volume allocation remains a curriculum-owner decision.
-- D-04: parts grouping remains open.
-- D-06: specialist scholarly review remains mandatory.
-- This index records manuscript workflow only; it does not approve the volume or any manuscript.
-
 ## Chapter 06 — Sufi Traditions and Their Regional Development
 
 - [Learner manuscript](CHAPTER-06-SUFI-TRADITIONS-AND-REGIONAL-DEVELOPMENT.md)
@@ -55,7 +44,7 @@ Chapters 08–14 remain at their existing planning/outline stage. Their titles a
 
 ## Remaining chapters
 
-Chapters 07–14 remain at their existing planning/outline stage. Their titles and sequence must be taken from the Volume II book specification and individual outlines; do not infer or renumber them.
+Chapters 08–14 remain at their existing planning/outline stage. Their titles and sequence must be taken from the Volume II book specification and individual outlines; do not infer or renumber them.
 
 ## Governance
 
