@@ -12,9 +12,9 @@
 | کام | تعداد | حیثیت |
 |---|---:|---|
 | منصوبہ بند ابواب | 13 | مقررہ TOC کے مطابق |
-| تفصیلی learner manuscripts | 11 / 13 | باب 01 تا 11 کے پہلے مسودے موجود |
-| الگ teacher answer keys | 11 / 13 | باب 01 تا 11 کی الگ کلیدیں موجود |
-| باب وار source registers | 11 / 13 | باب 01 تا 11 کے ابتدائی رجسٹر موجود |
+| تفصیلی learner manuscripts | 12 / 13 | باب 01 تا 12 کے پہلے مسودے موجود |
+| الگ teacher answer keys | 12 / 13 | باب 01 تا 12 کی الگ کلیدیں موجود |
+| باب وار source registers | 12 / 13 | باب 01 تا 12 کے ابتدائی رجسٹر موجود |
 | منتخب مطبوعہ مصحف سے تطبیق | 0 / 13 | ایڈیشن لاک باقی |
 | کنز الایمان کی طباعتی تطبیق | 0 / 13 | مخصوص ایڈیشن درج ہونا باقی |
 | تخصصی علمی جائزہ | 0 / 13 | نامزد reviewer اور تحریری فیصلہ درکار |
@@ -106,13 +106,21 @@
 - [Planning-stage method visual embedded in learner chapter](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-11-ASBAB-AL-NUZUL-METHOD.svg)
 - [Updated chapter outline](books/VOLUME-01/chapter-outlines/CHAPTER-11-OUTLINE.md)
 
+### باب 12 — علوم القرآن کا تعارف
+
+- [Learner manuscript](books/VOLUME-01/chapters/CHAPTER-12-INTRODUCTION-TO-ULUM-AL-QURAN.md)
+- [Separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/reviews/CHAPTER-12-SOURCE-REGISTER_v1.0.md)
+- [Planning-stage field map embedded in learner chapter](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-12-ULUM-AL-QURAN-FIELD-MAP.svg)
+- [Updated chapter outline](books/VOLUME-01/chapter-outlines/CHAPTER-12-OUTLINE.md)
+
 ## اگلا باب
 
-**باب 12 — Introduction to the Sciences of the Qur'an / علوم القرآن کا تعارف**
+**باب 13 — Respect, Adab and Everyday Relationship With the Qur'an / قرآن کا ادب اور روزمرہ تعلق**
 
-مقررہ outline: [CHAPTER-12-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-12-OUTLINE.md)
+مقررہ outline: [CHAPTER-13-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-13-OUTLINE.md)
 
-باب 12 میں علوم القرآن کے بنیادی مباحث کا منظم تعارف تیار کیا جائے۔
+باب 13 میں قرآن کے احترام، آداب اور روزمرہ تعلق کے لیے ذمہ دارانہ عملی رہنمائی تیار کی جائے۔
 
 ## کھلے کام
 
@@ -138,6 +146,10 @@
 - [ ] باب 11 میں سبب، سیاق، تاریخی پس منظر اور تطبیق کا فرق؛ متعدد روایات؛ مرسل و متصل روایت؛ اور عمومِ لفظ و خصوصِ سبب کی وضاحت اہلِ حدیث و تفسیر/اصول سے verify کریں۔
 - [ ] باب 11 کے SVG کی browser/font fallback، print اور accessibility QA مکمل کریں۔ ابتدائی 1600px Inkscape render اور بصری معائنے میں واضح overlap یا clipping نہیں ملی۔
 
+- [ ] باب 12 کے محکم و متشابہ اور ناسخ و منسوخ کے مباحث کو منتخب مطبوعہ تفاسیر اور اصولی مصادر سے ملائیں؛ تخصیص، تقیید، بیان اور حقیقی نسخ کے فرق کی اہلِ اصول سے تحریری جانچ لیں۔
+- [ ] باب 12 کے *البرہان*، *الاتقان*، *مناہل العرفان* اور تقی عثمانی کی کتاب کے منتخب ایڈیشنز، مترجمین، ناشرین اور صفحات کی bibliographic تصدیق کریں۔
+- [ ] باب 12 کے رسم/ضبط، قراءات، تجوید، مکی/مدنی اور اسباب النزول کے خلاصوں کو متعلقہ سابقہ ابواب سے cross-check کریں؛ SVG کی rendering، RTL، print اور accessibility QA مکمل کریں۔
+
 ## حیثیت کے قواعد
 
 - **OUTLINE ONLY:** صرف منصوبہ بندی اور باب کا خاکہ موجود ہے۔
@@ -147,4 +159,4 @@
 - **EDUCATIONAL REVIEW:** عمر، فہم، سرگرمیوں اور تدریسی نتائج کی جانچ مکمل ہوئی ہے۔
 - **APPROVED FOR PUBLICATION:** تمام مقررہ اشاعتی gates مکمل اور منظوری ریکارڈ کی گئی ہے۔
 
-ابواب 01–11 صرف **FIRST DRAFT** ہیں؛ باقی تمام gates کھلے ہیں۔
+ابواب 01–12 صرف **FIRST DRAFT** ہیں؛ باقی تمام gates کھلے ہیں۔
