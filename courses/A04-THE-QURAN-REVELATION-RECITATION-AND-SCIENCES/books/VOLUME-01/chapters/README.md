@@ -4,7 +4,7 @@
 **کورس:** A04 — The Qur'an: Revelation, Recitation and Sciences  
 **جلد:** I of 1 · منصوبہ بند ابواب: 13  
 **زبان:** اردو اول؛ اصل قرآنی عربی؛ معاون انگریزی  
-**حیثیت:** ابواب 01–05 کے learner manuscripts، الگ جوابی کلیدیں اور source registers کے پہلے drafts موجود؛ review gates کھلے ہیں۔
+**حیثیت:** ابواب 01–06 کے learner manuscripts، الگ جوابی کلیدیں اور source registers کے پہلے drafts موجود؛ review gates کھلے ہیں۔
 
 ## باب وار فہرست
 
@@ -15,7 +15,7 @@
 | 03 | رسول اللہ ﷺ اور نزولِ وحی | [مسودہ](CHAPTER-03-PROPHET-MUHAMMAD-AND-THE-REVELATION.md) | [جوابی کلید](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [ماخذی رجسٹر](../reviews/CHAPTER-03-SOURCE-REGISTER_v1.0.md) | پہلا اداریاتی مسودہ؛ جائزے باقی |
 | 04 | مکی اور مدنی وحی | [مسودہ](CHAPTER-04-MAKKI-AND-MADANI-REVELATION.md) | [جوابی کلید](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [ماخذی رجسٹر](../reviews/CHAPTER-04-SOURCE-REGISTER_v1.0.md) | پہلا اداریاتی مسودہ؛ جائزے باقی |
 | 05 | قرآن کی ترتیب و ساخت | [مسودہ](CHAPTER-05-THE-ORGANISATION-OF-THE-QURAN.md) | [جوابی کلید](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [ماخذی رجسٹر](../reviews/CHAPTER-05-SOURCE-REGISTER_v1.0.md) | پہلا اداریاتی مسودہ؛ جائزے باقی |
-| 06 | [سورتیں، آیات اور بڑے موضوعات](../chapter-outlines/CHAPTER-06-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
+| 06 | سورتیں، آیات اور بڑے موضوعات | [مسودہ](CHAPTER-06-SURAHS-AYAHS-AND-MAJOR-THEMES.md) | [جوابی کلید](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [ماخذی رجسٹر](../reviews/CHAPTER-06-SOURCE-REGISTER_v1.0.md) | پہلا اداریاتی مسودہ؛ جائزے باقی |
 | 07 | [قرآن کی تدوین اور حفاظت](../chapter-outlines/CHAPTER-07-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
 | 08 | [قراءات کا تعارف](../chapter-outlines/CHAPTER-08-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
 | 09 | [تجوید اور درست تلاوت](../chapter-outlines/CHAPTER-09-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
@@ -24,7 +24,7 @@
 | 12 | [علوم القرآن کا تعارف](../chapter-outlines/CHAPTER-12-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
 | 13 | [قرآن کا ادب اور روزمرہ تعلق](../chapter-outlines/CHAPTER-13-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
 
-## ابواب 01–05 کے وسائل
+## ابواب 01–06 کے وسائل
 
 ### باب 01 — قرآنِ کریم کیا ہے؟
 - [Learner manuscript](CHAPTER-01-WHAT-IS-THE-QURAN.md)
@@ -56,11 +56,17 @@
 - [ماخذی رجسٹر](../reviews/CHAPTER-05-SOURCE-REGISTER_v1.0.md)
 - [Planning-stage visual](../chapter-outlines/visuals/CHAPTER-05-MUSHAF-STRUCTURE-REFERENCE.svg)
 
+### باب 06 — سورتیں، آیات اور بڑے موضوعات
+- [Learner manuscript](CHAPTER-06-SURAHS-AYAHS-AND-MAJOR-THEMES.md)
+- [جوابی کلید](answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [ماخذی رجسٹر](../reviews/CHAPTER-06-SOURCE-REGISTER_v1.0.md)
+- [Planning-stage visual](../chapter-outlines/visuals/CHAPTER-06-SURAH-AYAH-THEMES-MAP.svg)
+
 ## ترقی کی موجودہ حالت
 
-- learner manuscripts: 5 / 13
-- الگ جوابی کلیدیں: 5 / 13
-- ماخذی رجسٹر: 5 / 13
+- learner manuscripts: 6 / 13
+- الگ جوابی کلیدیں: 6 / 13
+- ماخذی رجسٹر: 6 / 13
 - مطبوعہ ماخذ سے مکمل تطبیق: 0 / 13
 - تخصصی علمی جائزہ: 0 / 13
 - تعلیمی پائلٹ اور جائزہ: 0 / 13
