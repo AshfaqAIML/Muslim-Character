@@ -2,7 +2,7 @@
 
 **School A — Foundations of Islam and Muslim Identity** · Permanent course ID A04
 
-This workspace began as a planning-only course architecture. **The first three learner manuscripts are now drafted:** Volume I, Chapters 01–03, each with a separate answer key and chapter source register. The remaining ten chapters are still outline-only. The new chapter is an editorial draft, not scholarly approval or publication-ready material.
+This workspace began as a planning-only course architecture. **The first four learner manuscripts are now drafted:** Volume I, Chapters 01–04, each with a separate answer key and chapter source register. The remaining nine chapters are still outline-only. The new chapter is an editorial draft, not scholarly approval or publication-ready material.
 
 ## Documents
 
@@ -18,7 +18,7 @@ This workspace began as a planning-only course architecture. **The first three l
 - Core textbook: *The Qur'an: Its Revelation, Preservation, Structure and Sciences*
 - Planned volumes: 1 · Planned chapters: 13
 - Target age: 10–18 · Prerequisites: Ability to read or receive guided support in Arabic
-- Status: **First manuscript draft started — 3 / 13 chapters drafted; review gates open**
+- Status: **First manuscript draft started — 4 / 13 chapters drafted; review gates open**
 
 ## Current manuscript
 
@@ -31,6 +31,9 @@ This workspace began as a planning-only course architecture. **The first three l
 - [Chapter 03 — Prophet Muhammad ﷺ and the Revelation](books/VOLUME-01/chapters/CHAPTER-03-PROPHET-MUHAMMAD-AND-THE-REVELATION.md)
 - [Chapter 03 separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
 - [Chapter 03 source register](books/VOLUME-01/reviews/CHAPTER-03-SOURCE-REGISTER_v1.0.md)
+- [Chapter 04 — Makki and Madani Revelation](books/VOLUME-01/chapters/CHAPTER-04-MAKKI-AND-MADANI-REVELATION.md)
+- [Chapter 04 separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
+- [Chapter 04 source register](books/VOLUME-01/reviews/CHAPTER-04-SOURCE-REGISTER_v1.0.md)
 
 **Status:** First editorial draft. Printed-source collation, specialist scholarly review, educational review, proofreading and publication approval remain pending.
 
