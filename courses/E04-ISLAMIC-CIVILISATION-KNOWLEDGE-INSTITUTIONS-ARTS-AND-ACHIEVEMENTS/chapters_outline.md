@@ -4,7 +4,7 @@
 
 **School:** School E — Islamic Civilisation, Leadership and the Future · **Planned core textbook:** *The Islamic Civilisation: Knowledge, Discoveries, Institutions and Human Contributions* (3 planned volumes) · **Planned chapters:** 18 across 3 volume(s)
 
-> **Status:** consolidated planning reference. Chapters 01–07 now have initial Urdu-first working packages; Chapters 08–18 remain outline-only. This file itself is not a manuscript, not scholarly approval, and not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
+> **Status:** consolidated planning reference. Chapters 01–08 now have initial Urdu-first working packages; Chapters 09–18 remain outline-only. This file itself is not a manuscript, not scholarly approval, and not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
 
 ---
 
@@ -17,10 +17,10 @@
 | School | School E — Islamic Civilisation, Leadership and the Future |
 | Planned core textbook | *The Islamic Civilisation: Knowledge, Discoveries, Institutions and Human Contributions* (3 planned volumes) |
 | Document name | `chapters_outline.md` (consolidated chapters outline) |
-| Document version | 1.1 |
+| Document version | 1.2 |
 | Preparation date | 24 December 2026 |
 | Document status | Consolidated planning document. It is not a manuscript, not scholarly approval, and not a publication release. |
-| Repository branch / source state | `main` — Chapter 06 working package committed 24 December 2026 |
+| Repository branch / source state | `main` — Chapter 08 working package committed 24 December 2026 |
 
 **Exact source documents consulted for this consolidation**
 
@@ -60,7 +60,7 @@
 | Prerequisites | D02 and E01 |
 | Primary discipline | History of Islamic civilisation |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Chapters 01–06 have initial working packages; 0 approved manuscripts |
+| Current production state | Chapters 01–08 have initial working packages; 0 approved manuscripts |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -427,7 +427,7 @@ Why it belongs here: the chapter carries its part's purpose — civilisation, tr
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (both SVG source assets committed; render/accessibility checks pending).
 - Cross-references to preserve: D02 (Science in Muslim civilisation).
 - Current production state: initial manuscript package committed; source collation — OPEN; scholarly review — OPEN; educational review — OPEN; editorial review — OPEN; publication — OPEN.
 
@@ -753,7 +753,7 @@ Why it belongs here: the chapter carries its part's purpose — civilisation, tr
 - Volume assignment: Volume II — Engineering, Technology and Institutions (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Engineering, Technology and Institutions (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 13–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial three-part, twelve-lesson Urdu-first working package committed; source collation and review remain OPEN.
 
 **Educational purpose**
 
@@ -823,7 +823,20 @@ Why it belongs here: the chapter carries its part's purpose — optics, chemistr
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: D02 (Science in Muslim civilisation).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial learner edition and twelve lessons — committed; instructor guide and answer key — committed; preliminary 32-entry source register — committed (all entries UNVERIFIED); two SVG source assets — committed (render/accessibility checks pending); source collation, scholarly review, educational review, editorial/Urdu review, DOCX/PDF, LMS integration and publication — OPEN / not completed.
+
+**Chapter 08 working package (committed to main)**
+
+- [Chapter package README](books/VOLUME-02/chapters/CHAPTER-08-OPTICS-AND-PHYSICS/README.md)
+- [Book plan and detailed contents](books/VOLUME-02/chapters/CHAPTER-08-OPTICS-AND-PHYSICS/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition — three Parts, twelve lessons](books/VOLUME-02/chapters/CHAPTER-08-OPTICS-AND-PHYSICS/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Instructor guide and answer key](books/VOLUME-02/chapters/CHAPTER-08-OPTICS-AND-PHYSICS/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-02/chapters/CHAPTER-08-OPTICS-AND-PHYSICS/SOURCE-REGISTER.md) — all 32 leads UNVERIFIED
+- [Pending-work checklist](books/VOLUME-02/chapters/CHAPTER-08-OPTICS-AND-PHYSICS/PENDING-WORK.md)
+- [Optics transmission map SVG](books/VOLUME-02/chapters/CHAPTER-08-OPTICS-AND-PHYSICS/VISUAL-OPTICS-TRANSMISSION-MAP.svg)
+- [Al-Jazari machine gallery SVG](books/VOLUME-02/chapters/CHAPTER-08-OPTICS-AND-PHYSICS/VISUAL-AL-JAZARI-MACHINE-GALLERY.svg)
+
+**Editorial clarification:** The outline's phrase "statics of the karaji school" remains unresolved. This working package separates the balance/statics texts associated with Thābit ibn Qurra and al-Khāzinī from al-Karaji's groundwater surveying and hydraulic engineering. A curriculum-owner/specialist decision is required before treating "Karaji school of statics" as an established attribution.
 
 ---
 
@@ -1834,8 +1847,8 @@ The following remain open. None of them is settled by the existence of this plan
 | Assigned scholarly reviewers | Not assigned | Confirm the approved scholarly orientation and named reviewers for this course. |
 | The recommended Oxford Encyclopedia, Cambridge History of Science and Sezgin references are not yet procured. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: Planned — no manuscript. Architecture and outlines are planning only; no scholarly approval or publication status may be claimed for any part of this course from the existence of the documents alone.
+Current production state of this course: Chapters 01–08 have initial Urdu-first working packages; Chapters 09–18 remain outline-only; 0 approved manuscripts. Architecture and volume/part allocation proposals D-03 and D-04 remain open; scholarly, educational, editorial, source-verification and publication approval are not implied.
 
 ---
 
-**End of E04 Consolidated Chapters Outline — Version 1.0 (19 December 2026).**
+**End of E04 Consolidated Chapters Outline — Version 1.2 (24 December 2026).**
