@@ -2,12 +2,13 @@
 # مستقل کتاب: امام احمد رضا خان اور ان کا علمی ورثہ
 
 **E03 · Official Chapter 11 · Volume II proposed allocation · Urdu-first · Ages 14–25**  
-**Status:** Expanded five-part book architecture and initial lesson manuscripts. Scholarly and publication gates remain open.
+**Status:** Five-part book architecture with an expanded Urdu-first reading edition and twelve expanded individual lessons committed. Scholarly and publication gates remain open.
 
-This folder develops the fixed E03 Chapter 11 as a standalone academic learning book. The official title, purpose and objectives remain unchanged. The book expands the three official topics into five parts and twelve lessons, with a corpus project, glossary, chronology, instructor guide and source apparatus.
+This folder develops the fixed E03 Chapter 11 as a standalone academic learning book. The official title, purpose and objectives remain unchanged. The book expands the three official topics into five parts and twelve lessons. The extended Urdu-first reading edition supplies the long-form learner text; the twelve individual lesson files are also expanded for direct lesson-level use. A corpus project, glossary, chronology, instructor guide and source apparatus support the text.
 
 ## Contents
 - [Detailed book plan and table of contents](BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition — all twelve detailed lessons, timeline, glossary and research activities](EXPANDED-URDU-FIRST-READING-EDITION.md)
 - [Part I — Life and formation](PART-I-LIFE-AND-FORMATION.md)
 - [Part II — Scholarship and legal method](PART-II-SCHOLARSHIP-AND-METHOD.md)
 - [Part III — Theology and spiritual heritage](PART-III-THEOLOGY-AND-SPIRITUAL-HERITAGE.md)
@@ -19,7 +20,10 @@ This folder develops the fixed E03 Chapter 11 as a standalone academic learning 
 - [Corpus map](VISUAL-CORPUS-MAP.svg)
 - [Legacy ecosystem](VISUAL-LEGACY-ECOSYSTEM.svg)
 
-## Individual lessons
+## Individual expanded lessons
+
+The following twelve lesson files are separate reading units. The expanded Urdu-first reading edition is the complete continuous book version.
+
 1. [The North Indian world of the eighteenth and nineteenth centuries](LESSON-01-HISTORICAL-WORLD.md)
 2. [Family, childhood and early intellectual formation](LESSON-02-FAMILY-AND-EARLY-FORMATION.md)
 3. [Teachers, curriculum and scholarly formation](LESSON-03-EDUCATION-AND-TEACHERS.md)
