@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E04
 
-This is the E04 course architecture and manuscript workspace. **Chapters 01–09 now have initial Urdu-first working packages**; Chapters 10–18 remain at outline stage. The package is a working draft only: it has not been source-verified, reviewed or approved for publication.
+This is the E04 course architecture and manuscript workspace. **Chapters 01–10 now have initial Urdu-first working packages**; Chapters 11–18 remain at outline stage. The package is a working draft only: it has not been source-verified, reviewed or approved for publication.
 
 ## Documents
 
@@ -22,7 +22,7 @@ This is the E04 course architecture and manuscript workspace. **Chapters 01–09
 - [Pending-work checklist](books/VOLUME-01/chapters/CHAPTER-01-UNDERSTANDING-CIVILISATION/PENDING-WORK.md)
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
 
-**Progress:** 9/18 learner working manuscripts, 9/18 instructor answer keys, 9/18 preliminary source registers, 18 SVG source assets; 0 approved manuscripts. Source collation, specialist and educational review, Urdu proofing, SVG inspection, DOCX/PDF, LMS and publication gates remain open.
+**Progress:** 10/18 learner working manuscripts, 10/18 instructor answer keys, 10/18 preliminary source registers, 20 SVG source assets; 0 approved manuscripts. Source collation, specialist and educational review, Urdu proofing, SVG inspection, DOCX/PDF, LMS and publication gates remain open.
 
 ## Chapter 02 — The Foundations of Islamic Civilisation
 
@@ -180,12 +180,25 @@ This chapter covers the historical development of mathematics and algebra, al-Kh
 
 **Status:** Three-part, twelve-lesson Urdu-first initial working package committed. All 32 source leads remain UNVERIFIED; history-of-alchemy, Jabirian corpus attribution, paper, ceramic/glaze, metallurgical, technical, Urdu, educational, accessibility and publication reviews remain OPEN. SVG render/accessibility checks are pending. No DOCX/PDF or LMS integration is claimed.
 
+## Chapter 10 — Geography, Cartography and Exploration
+
+- [Standalone chapter README](books/VOLUME-02/chapters/CHAPTER-10-GEOGRAPHY-CARTOGRAPHY-AND-EXPLORATION/README.md)
+- [Book plan and detailed contents](books/VOLUME-02/chapters/CHAPTER-10-GEOGRAPHY-CARTOGRAPHY-AND-EXPLORATION/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition — three Parts, twelve lessons](books/VOLUME-02/chapters/CHAPTER-10-GEOGRAPHY-CARTOGRAPHY-AND-EXPLORATION/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Instructor guide and answer key](books/VOLUME-02/chapters/CHAPTER-10-GEOGRAPHY-CARTOGRAPHY-AND-EXPLORATION/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-02/chapters/CHAPTER-10-GEOGRAPHY-CARTOGRAPHY-AND-EXPLORATION/SOURCE-REGISTER.md) — all 32 leads UNVERIFIED
+- [Pending-work checklist](books/VOLUME-02/chapters/CHAPTER-10-GEOGRAPHY-CARTOGRAPHY-AND-EXPLORATION/PENDING-WORK.md)
+- [Maps gallery SVG](books/VOLUME-02/chapters/CHAPTER-10-GEOGRAPHY-CARTOGRAPHY-AND-EXPLORATION/VISUAL-MAPS-GALLERY.svg)
+- [Navigation toolkit SVG](books/VOLUME-02/chapters/CHAPTER-10-GEOGRAPHY-CARTOGRAPHY-AND-EXPLORATION/VISUAL-NAVIGATION-TOOLKIT.svg)
+
+**Status:** Three-part, twelve-lesson Urdu-first initial working package committed. All 32 source leads remain UNVERIFIED; history-of-geography, cartography, travel literature, pilgrimage routes, portolan charts, maritime history, Urdu, educational, accessibility and publication reviews remain OPEN. SVG render/accessibility checks are pending. No DOCX/PDF or LMS integration is claimed.
+
 ## Quick facts
 
 - Core textbook: *The Islamic Civilisation: Knowledge, Discoveries, Institutions and Human Contributions*
 - Planned volumes: 3 · Planned chapters: 18
 - Target age: 13–25 · Prerequisites: D02 and E01
-- Status: **Initial working packages for Chapters 01–09; Chapters 10–18 remain at outline stage**
+- Status: **Initial working packages for Chapters 01–10; Chapters 11–18 remain at outline stage**
 
 ## How to write a chapter here
 
