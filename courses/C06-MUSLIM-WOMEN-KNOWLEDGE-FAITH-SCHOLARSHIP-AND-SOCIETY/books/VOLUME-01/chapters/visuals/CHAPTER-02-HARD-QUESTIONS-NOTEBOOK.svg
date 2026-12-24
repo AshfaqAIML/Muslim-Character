@@ -13,7 +13,7 @@
  <text x="1290" y="180" font-size="29" fill="#E2EBEF">سوشل میڈیا کے مختصر جواب کے بجائے معتبر تحقیق</text>
  <text x="1290" y="222" font-size="20" fill="#D5E2E7">سوال • نص • سیاق • تفسیر • فقہ • اہلِ علم</text>
 </g>
-<g filter="url(#shadow)" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
  <rect x="80" y="315" width="1240" height="155" rx="22" fill="#FFFFFF"/>
  <circle cx="1230" cy="392" r="36" fill="#DDE9EE"/><text x="1230" y="405" font-size="32" font-weight="700" text-anchor="middle" fill="#31566A">۱</text>
  <text x="1150" y="375" font-size="30" font-weight="700" fill="#2B4B5D" text-anchor="start" direction="rtl" unicode-bidi="plaintext">سوال کی نوعیت پہچانیں</text>
