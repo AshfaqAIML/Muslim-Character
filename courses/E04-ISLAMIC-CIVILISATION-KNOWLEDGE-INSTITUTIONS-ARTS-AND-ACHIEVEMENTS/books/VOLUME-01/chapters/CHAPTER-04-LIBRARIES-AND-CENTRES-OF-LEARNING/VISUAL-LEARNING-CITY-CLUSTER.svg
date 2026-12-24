@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">علمی شہر کا ادارہ جاتی کلسٹر</title>
+<desc id="desc">مسجد، مدرسہ، کتب خانہ، شفاخانہ، بازار، کتابی و آلاتی ورکشاپ اور رہائش کے ممکنہ روابط کا خاکہ۔ یہ عمومی تدریسی ماڈل ہے، کسی ایک شہر کا ثابت شدہ نقشہ نہیں۔</desc>
+<rect width="1200" height="800" fill="#f8fafc"/>
+<text x="600" y="55" text-anchor="middle" font-family="sans-serif" font-size="32" fill="#17253b">علمی شہر: اداروں اور خدمات کا کلسٹر</text>
+<text x="600" y="90" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#5b687e">عمومی ماڈل — اصل نقشہ ہر شہر اور تاریخی دور کے شواہد سے بنائیں۔</text>
+<g fill="#ffffff" stroke="#7086a5" stroke-width="2">
+<rect x="75" y="170" width="230" height="110" rx="18"/><rect x="485" y="145" width="230" height="110" rx="18"/><rect x="895" y="170" width="230" height="110" rx="18"/>
+<rect x="75" y="440" width="230" height="110" rx="18"/><rect x="485" y="465" width="230" height="110" rx="18"/><rect x="895" y="440" width="230" height="110" rx="18"/>
+<rect x="485" y="635" width="230" height="90" rx="18"/>
+</g>
+<g font-family="sans-serif" text-anchor="middle" fill="#17253b">
+<text x="190" y="215" font-size="26">مسجد</text><text x="190" y="247" font-size="16">عبادت، درس، حلقے</text>
+<text x="600" y="190" font-size="26">مدرسہ</text><text x="600" y="222" font-size="16">استاد، طالب علم، وقف</text>
+<text x="1010" y="215" font-size="26">کتب خانہ</text><text x="1010" y="247" font-size="16">مطالعہ، فہرست، نقل</text>
+<text x="190" y="485" font-size="26">بازار</text><text x="190" y="517" font-size="16">کتاب فروش، تجارت، خدمت</text>
+<text x="600" y="510" font-size="26">شفاخانہ</text><text x="600" y="542" font-size="16">علاج، خیرات، تربیت</text>
+<text x="1010" y="485" font-size="26">ورکشاپ</text><text x="1010" y="517" font-size="16">کاتب، کاغذ، آلات</text>
+<text x="600" y="670" font-size="25">رہائش و سفر</text><text x="600" y="699" font-size="15">طلبہ، اساتذہ، مسافر</text>
+</g>
+<g stroke="#547f9d" stroke-width="4" fill="none" stroke-linecap="round">
+<path d="M305 225 H480"/><path d="M715 200 H890"/><path d="M190 285 V435"/><path d="M600 255 V460"/><path d="M1010 285 V435"/><path d="M305 495 H480"/><path d="M715 520 H890"/><path d="M600 580 V630"/>
+</g>
+<g fill="#547f9d"><path d="M470 216 l12 9 -12 9z"/><path d="M880 191 l12 9 -12 9z"/><path d="M181 425 l9 12 9 -12z"/><path d="M591 450 l9 12 9 -12z"/><path d="M1001 425 l9 12 9 -12z"/><path d="M470 486 l12 9 -12 9z"/><path d="M880 511 l12 9 -12 9z"/><path d="M591 620 l9 12 9 -12z"/></g>
+<text x="600" y="765" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#65748a">قربت، تعاون اور مالی تعلقات کو ہر تاریخی شہر کے ماخذ سے الگ الگ ثابت کریں۔</text>
+</svg>
