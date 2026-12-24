@@ -12,28 +12,28 @@
 <text x="800" y="132" class="ink sub muted" text-anchor="middle">Girls' education — learning as personal development and social contribution</text>
 <rect x="90" y="190" width="680" height="275" rx="26" class="card"/>
 <circle cx="165" cy="265" r="34" class="warm"/><text x="165" y="276" class="ink head" text-anchor="middle">1</text>
-<text x="695" y="275" class="ink head" text-anchor="end" direction="rtl">علم کی قدر</text>
-<text x="695" y="335" class="ink body" text-anchor="end" direction="rtl">دینی سمجھ، مطالعہ، سوال اور فہم</text>
-<text x="695" y="378" class="ink body" text-anchor="end" direction="rtl">زندگی کے فیصلوں میں بہتر رہنمائی</text>
-<text x="695" y="423" class="ink small muted" text-anchor="end" direction="rtl">قرآنی حوالہ جات: 96:1–5، 20:114، 58:11 — سیاق کے ساتھ تحقیق کریں</text>
+<text x="695" y="275" class="ink head" text-anchor="start" direction="rtl">علم کی قدر</text>
+<text x="695" y="335" class="ink body" text-anchor="start" direction="rtl">دینی سمجھ، مطالعہ، سوال اور فہم</text>
+<text x="695" y="378" class="ink body" text-anchor="start" direction="rtl">زندگی کے فیصلوں میں بہتر رہنمائی</text>
+<text x="695" y="423" class="ink small muted" text-anchor="start" direction="rtl">قرآنی حوالہ جات: 96:1–5، 20:114، 58:11 — سیاق کے ساتھ تحقیق کریں</text>
 <rect x="830" y="190" width="680" height="275" rx="26" class="card"/>
 <circle cx="905" cy="265" r="34" class="warm"/><text x="905" y="276" class="ink head" text-anchor="middle">2</text>
-<text x="1435" y="275" class="ink head" text-anchor="end" direction="rtl">طالبہ کی اپنی نشوونما</text>
-<text x="1435" y="335" class="ink body" text-anchor="end" direction="rtl">اعتماد، صلاحیت، تحقیق اور خود فہمی</text>
-<text x="1435" y="378" class="ink body" text-anchor="end" direction="rtl">مفید علوم اور پیشہ ورانہ مہارت</text>
-<text x="1435" y="423" class="ink small muted" text-anchor="end" direction="rtl">تعلیم کی قدر صرف مستقبل کی مادری حیثیت سے نہیں</text>
+<text x="1435" y="275" class="ink head" text-anchor="start" direction="rtl">طالبہ کی اپنی نشوونما</text>
+<text x="1435" y="335" class="ink body" text-anchor="start" direction="rtl">اعتماد، صلاحیت، تحقیق اور خود فہمی</text>
+<text x="1435" y="378" class="ink body" text-anchor="start" direction="rtl">مفید علوم اور پیشہ ورانہ مہارت</text>
+<text x="1435" y="423" class="ink small muted" text-anchor="start" direction="rtl">تعلیم کی قدر صرف مستقبل کی مادری حیثیت سے نہیں</text>
 <rect x="90" y="510" width="680" height="275" rx="26" class="card"/>
 <circle cx="165" cy="585" r="34" class="soft"/><text x="165" y="596" class="ink head" text-anchor="middle">3</text>
-<text x="695" y="595" class="ink head" text-anchor="end" direction="rtl">معاشرے کی ضرورت</text>
-<text x="695" y="655" class="ink body" text-anchor="end" direction="rtl">تعلیم، صحت، سائنس، ٹیکنالوجی، قانون</text>
-<text x="695" y="698" class="ink body" text-anchor="end" direction="rtl">مختلف شعبوں میں اہل خواتین کی شرکت</text>
-<text x="695" y="743" class="ink small muted" text-anchor="end" direction="rtl">میدان کا انتخاب استعداد، دلچسپی اور ضرورت کے مطابق</text>
+<text x="695" y="595" class="ink head" text-anchor="start" direction="rtl">معاشرے کی ضرورت</text>
+<text x="695" y="655" class="ink body" text-anchor="start" direction="rtl">تعلیم، صحت، سائنس، ٹیکنالوجی، قانون</text>
+<text x="695" y="698" class="ink body" text-anchor="start" direction="rtl">مختلف شعبوں میں اہل خواتین کی شرکت</text>
+<text x="695" y="743" class="ink small muted" text-anchor="start" direction="rtl">میدان کا انتخاب استعداد، دلچسپی اور ضرورت کے مطابق</text>
 <rect x="830" y="510" width="680" height="275" rx="26" class="card"/>
 <circle cx="905" cy="585" r="34" class="soft"/><text x="905" y="596" class="ink head" text-anchor="middle">4</text>
-<text x="1435" y="595" class="ink head" text-anchor="end" direction="rtl">علمی دیانت اور رہنمائی</text>
-<text x="1435" y="655" class="ink body" text-anchor="end" direction="rtl">معتبر ماخذ، درست تحقیق اور حدود کا اعتراف</text>
-<text x="1435" y="698" class="ink body" text-anchor="end" direction="rtl">اساتذہ، مشیر اور Mentor کی مدد</text>
-<text x="1435" y="743" class="ink small muted" text-anchor="end" direction="rtl">فیصلہ طالبہ کی رضامندی اور عزت کے ساتھ</text>
+<text x="1435" y="595" class="ink head" text-anchor="start" direction="rtl">علمی دیانت اور رہنمائی</text>
+<text x="1435" y="655" class="ink body" text-anchor="start" direction="rtl">معتبر ماخذ، درست تحقیق اور حدود کا اعتراف</text>
+<text x="1435" y="698" class="ink body" text-anchor="start" direction="rtl">اساتذہ، مشیر اور Mentor کی مدد</text>
+<text x="1435" y="743" class="ink small muted" text-anchor="start" direction="rtl">فیصلہ طالبہ کی رضامندی اور عزت کے ساتھ</text>
 <rect x="90" y="830" width="1420" height="92" rx="20" class="warm"/>
 <text x="800" y="870" class="ink head" text-anchor="middle" direction="rtl">یاد رکھیں</text>
 <text x="800" y="906" class="ink body" text-anchor="middle" direction="rtl">دینی حوالہ، فقہی حکم اور جدید تعلیمی پالیسی الگ چیزیں ہیں؛ ہر ایک کو اپنے معتبر ماخذ سے جانچیں۔</text>
