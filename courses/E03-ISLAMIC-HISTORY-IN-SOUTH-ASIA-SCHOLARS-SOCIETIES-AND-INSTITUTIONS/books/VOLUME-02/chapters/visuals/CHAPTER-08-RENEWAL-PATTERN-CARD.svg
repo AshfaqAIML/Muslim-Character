@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">A Responsible Pattern of Islamic Renewal Inspired by the Chapter</title>
+<desc id="desc">A bilingual teaching card presents a responsible learning pattern for tajdid: return to sources, study carefully, understand differences, integrate knowledge and character, teach accessibly, and respond to real social questions. A separate note introduces Sunan Abi Dawud's report about renewal at the head of each century and cautions that the report does not by itself identify one universally agreed mujaddid. The pattern is an editorial learning aid, not a quotation from Shah Waliullah.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11223a"/><stop offset="1" stop-color="#203d58"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c18a38"/><stop offset="1" stop-color="#f1d89d"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#000" flood-opacity=".2"/></filter>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#e1b86e"/></marker>
+</defs>
+<rect width="1600" height="1120" rx="30" fill="url(#bg)"/>
+<circle cx="1410" cy="110" r="220" fill="#527792" opacity=".14"/>
+<text x="82" y="82" fill="#f8e8c8" font-family="Noto Naskh Arabic, Georgia, serif" font-size="42" font-weight="700">علمی تجدید کا ذمہ دارانہ طریق</text>
+<text x="85" y="130" fill="#c9d7e1" font-family="Arial, sans-serif" font-size="21" letter-spacing="2">A RESPONSIBLE LEARNING PATTERN · NOT A VERBATIM HISTORICAL FORMULA</text>
+<rect x="85" y="180" width="1430" height="112" rx="20" fill="#203c58" stroke="#6d899f" stroke-width="2"/>
+<text x="125" y="224" fill="#f2d89f" font-family="Arial, sans-serif" font-size="22" font-weight="700">TAJDID · تجدید</text>
+<text x="125" y="265" fill="#edf3f7" font-family="Noto Naskh Arabic, Georgia, serif" font-size="25">اصل دینی رہنمائی کی طرف منظم رجوع، علم کی اصلاح، تعلیم اور ذمہ دارانہ عمل</text>
+<g filter="url(#shadow)">
+ <rect x="90" y="355" width="420" height="205" rx="23" fill="#f7f1e6"/>
+ <rect x="590" y="355" width="420" height="205" rx="23" fill="#f7f1e6"/>
+ <rect x="1090" y="355" width="420" height="205" rx="23" fill="#f7f1e6"/>
+ <rect x="90" y="625" width="420" height="205" rx="23" fill="#f7f1e6"/>
+ <rect x="590" y="625" width="420" height="205" rx="23" fill="#f7f1e6"/>
+ <rect x="1090" y="625" width="420" height="205" rx="23" fill="#f7f1e6"/>
+</g>
+<g font-family="Arial, Noto Naskh Arabic, sans-serif" text-anchor="middle">
+ <text x="300" y="405" fill="#a16f28" font-size="21" font-weight="700">01 · RETURN TO SOURCES</text>
+ <text x="300" y="455" fill="#18364e" font-family="Noto Naskh Arabic, Georgia, serif" font-size="28">مآخذ کی طرف رجوع</text>
+ <text x="300" y="500" fill="#4b5e70" font-size="19">Qur'an · Hadith · reliable transmission</text>
+ <text x="800" y="405" fill="#a16f28" font-size="21" font-weight="700">02 · STUDY CAREFULLY</text>
+ <text x="800" y="455" fill="#18364e" font-family="Noto Naskh Arabic, Georgia, serif" font-size="28">علمی مطالعہ</text>
+ <text x="800" y="500" fill="#4b5e70" font-size="19">Language · context · method · evidence</text>
+ <text x="1300" y="405" fill="#a16f28" font-size="21" font-weight="700">03 · UNDERSTAND DIFFERENCE</text>
+ <text x="1300" y="455" fill="#18364e" font-family="Noto Naskh Arabic, Georgia, serif" font-size="28">اختلاف کی تفہیم</text>
+ <text x="1300" y="500" fill="#4b5e70" font-size="19">Recognise method and valid disagreement</text>
+ <text x="300" y="675" fill="#a16f28" font-size="21" font-weight="700">04 · INTEGRATE KNOWLEDGE &amp; ETHICS</text>
+ <text x="300" y="725" fill="#18364e" font-family="Noto Naskh Arabic, Georgia, serif" font-size="28">علم اور اخلاق</text>
+ <text x="300" y="770" fill="#4b5e70" font-size="19">Fiqh · Hadith · tasawwuf · character</text>
+ <text x="800" y="675" fill="#a16f28" font-size="21" font-weight="700">05 · TEACH ACCESSIBLY</text>
+ <text x="800" y="725" fill="#18364e" font-family="Noto Naskh Arabic, Georgia, serif" font-size="28">تعلیم اور رسائی</text>
+ <text x="800" y="770" fill="#4b5e70" font-size="19">Teachers · institutions · language · learning</text>
+ <text x="1300" y="675" fill="#a16f28" font-size="21" font-weight="700">06 · ADDRESS REAL NEEDS</text>
+ <text x="1300" y="725" fill="#18364e" font-family="Noto Naskh Arabic, Georgia, serif" font-size="28">معاشرتی ذمہ داری</text>
+ <text x="1300" y="770" fill="#4b5e70" font-size="19">Evidence-based and ethical response</text>
+</g>
+<g fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow)">
+ <path d="M515 455 H570"/><path d="M1015 455 H1070"/>
+ <path d="M1300 570 V600 H300 V615"/>
+ <path d="M515 725 H570"/><path d="M1015 725 H1070"/>
+</g>
+<rect x="85" y="885" width="1430" height="155" rx="22" fill="#1b3651" stroke="#718ba0" stroke-width="2"/>
+<text x="125" y="930" fill="#f1d79d" font-family="Arial, sans-serif" font-size="22" font-weight="700">THE HADITH OF RENEWAL · حدیثِ تجدید</text>
+<text x="125" y="974" fill="#eef4f7" font-family="Noto Naskh Arabic, Georgia, serif" font-size="23">سنن ابی داؤد میں ہر صدی کے آغاز پر دین کی تجدید کرنے والے کے بھیجے جانے کی روایت ہے۔</text>
+<text x="125" y="1013" fill="#cbd8e2" font-family="Arial, sans-serif" font-size="17">Reference: Sunan Abi Dawud 4291 (Book 39, Hadith 1 in the cited online index); verify edition and grading independently.</text>
+<text x="1500" y="1085" text-anchor="end" fill="#a4b7c5" font-family="Arial, sans-serif" font-size="16">Learning aid only · does not identify one universally agreed mujaddid · E03 Chapter 08</text>
+</svg>
