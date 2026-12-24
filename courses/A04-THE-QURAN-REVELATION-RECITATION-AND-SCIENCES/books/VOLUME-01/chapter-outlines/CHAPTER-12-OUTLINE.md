@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 12
 - **Target Learner:** 10–18
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** First Draft — Learner manuscript, teacher key and source register prepared; review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: FIRST DRAFT.** Chapter 12 now has a learner manuscript, separate teacher answer key and preliminary source register. Printed-source collation, specialist tafsir/usul review, educational review, language review and publication approval remain pending. No part of this chapter is represented as scholar-approved.
 
 ## Chapter Purpose
 
@@ -77,13 +77,13 @@ The manuscript writer must verify editions and page numbers against printed sour
 - Ulum al-Qur'an tree diagram
 - Classical works reference list
 
-### Planning-stage visual preview
+### Visual resource preview and learner integration
 
 ![علوم القرآن کی بنیادی شاخوں اور کلاسیکی مراجع کا تعارفی نقشہ](visuals/CHAPTER-12-ULUM-AL-QURAN-FIELD-MAP.svg)
 
-*منصوبہ جاتی بصری خاکہ: علومِ قرآن کی شاخیں اور منتخب کلاسیکی مراجع؛ تفصیلی مباحث اپنے اہلِ فن سے پڑھیں۔*
+*یہ بصری خاکہ learner manuscript میں بھی شامل کیا گیا ہے؛ rendering اور accessibility QA الگ سے باقی ہے۔*
 
-> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+> **نظرِ ثانی کی حیثیت:** یہی SVG learner manuscript میں relative Markdown image link کے ذریعے شامل ہے۔ اس کی اصل rendering، اردو RTL، متن کے overflow، print اور accessibility کی جانچ باقی ہے؛ اسے approved visual نہ سمجھا جائے۔
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
@@ -95,14 +95,20 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
+## Chapter 12 package
+
+- [Learner manuscript](../chapters/CHAPTER-12-INTRODUCTION-TO-ULUM-AL-QURAN.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- [Preliminary source register](../reviews/CHAPTER-12-SOURCE-REGISTER_v1.0.md)
+
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: First learner draft prepared
+- Source collation: Preliminary register prepared; printed-source collation pending
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
