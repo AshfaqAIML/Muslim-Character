@@ -281,3 +281,13 @@
 
 **اگلا باب:** Chapter 04 — *The Hijrah and the Madinah Community*  
 **کورس کی حد:** پہلی وحی اور مکی سیرت کے تفصیلی واقعات A07 میں ہیں؛ E01 یہاں ان واقعات کو جماعتی تشکیل، وحی کے موضوعات اور ابتدائی اسلامی تاریخ کے تناظر میں مربوط کرتا ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Makkan Period Timeline](../visuals/CHAPTER-03-MAKKAN-PERIOD-TIMELINE.svg)
+
+*بصری معاونت: Makkan Period Timeline۔*
+
+![Diagram: Makkan Revelation Themes Chart](../visuals/CHAPTER-03-MAKKAN-REVELATION-THEMES-CHART.svg)
+
+*بصری معاونت: Makkan Revelation Themes Chart۔*

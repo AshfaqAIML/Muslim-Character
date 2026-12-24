@@ -246,3 +246,13 @@
 
 **اگلا باب:** Chapter 05 — *The Constitution and Social Organisation of Madinah*  
 **کورس کی حد:** E01 کے اگلے باب میں صحیفۂ مدینہ کے معاہداتی متن اور مدینہ کے سماجی نظم کا مزید گہرا مطالعہ ہوگا۔ اس باب میں صرف ابتدائی ادارہ جاتی تعارف اور اجتماعی تشکیل کا خلاصہ پیش کیا گیا ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Madinah Community Foundations](../visuals/CHAPTER-04-MADINAH-COMMUNITY-FOUNDATIONS.svg)
+
+*بصری معاونت: Madinah Community Foundations۔*
+
+![Diagram: Sahifah Covenant Themes](../visuals/CHAPTER-04-SAHIFAH-COVENANT-THEMES.svg)
+
+*بصری معاونت: Sahifah Covenant Themes۔*

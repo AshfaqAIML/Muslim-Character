@@ -282,3 +282,13 @@
 
 **اگلا باب:** Chapter 03 — *The Makkah Period*  
 **کورس کی حد:** پہلی وحی کی تفصیلی روایت A07 کے باب 04 میں، اور مکی دور کے وسیع واقعات A07/E01 کے متعلقہ ابواب میں ہیں۔ E01 اس باب میں پہلی جماعت کی تشکیل، سماجی تنوع اور دعوت کے ابتدائی طریقوں پر مرکوز ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Early Invitation Methods](../visuals/CHAPTER-02-EARLY-INVITATION-METHODS.svg)
+
+*بصری معاونت: Early Invitation Methods۔*
+
+![Diagram: First Community Roster Card](../visuals/CHAPTER-02-FIRST-COMMUNITY-ROSTER-CARD.svg)
+
+*بصری معاونت: First Community Roster Card۔*

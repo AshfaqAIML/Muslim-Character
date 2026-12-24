@@ -274,3 +274,13 @@
 
 **اگلا باب:** Chapter 02 — *The Prophetic Mission and the First Muslims*  
 **کورس کی حد:** رسول اللہ ﷺ کی سیرت کے تفصیلی واقعات اور مکی دور کی مکمل زمانی ترتیب کے لیے A07 سے رجوع کیا جائے گا؛ E01 میں توجہ ابتدائی مسلم جماعت کی تشکیل اور تاریخی تناظر پر رہے گی۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Arabian Society Infographic](../visuals/CHAPTER-01-ARABIAN-SOCIETY-INFOGRAPHIC.svg)
+
+*بصری معاونت: Arabian Society Infographic۔*
+
+![Diagram: Sixth Century Arabia Context Map](../visuals/CHAPTER-01-SIXTH-CENTURY-ARABIA-CONTEXT-MAP.svg)
+
+*بصری معاونت: Sixth Century Arabia Context Map۔*

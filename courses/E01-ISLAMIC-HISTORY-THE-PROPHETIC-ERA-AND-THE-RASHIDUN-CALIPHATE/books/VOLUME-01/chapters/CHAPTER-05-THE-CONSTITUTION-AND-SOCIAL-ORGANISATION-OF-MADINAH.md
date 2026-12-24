@@ -302,3 +302,13 @@ Michael Lecker کی تحقیق کے مطابق مدینہ کے بڑے یہودی
 
 **اگلا باب:** Chapter 06 — *Major Events During the Prophetic Period*  
 **کورس کی حد:** Chapter 06 میں بدر، اُحد، خندق، حدیبیہ اور مدنی دور کے بڑے واقعات کی زمانی ترتیب پر توجہ ہوگی۔ Chapter 05 یہاں اداروں، معاہدات اور معاشرتی تنظیم کو مرکزی موضوع بناتا ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Historical Balance Reading Guide](../visuals/CHAPTER-05-HISTORICAL-BALANCE-READING-GUIDE.svg)
+
+*بصری معاونت: Historical Balance Reading Guide۔*
+
+![Diagram: Madinah Institutions Map](../visuals/CHAPTER-05-MADINAH-INSTITUTIONS-MAP.svg)
+
+*بصری معاونت: Madinah Institutions Map۔*
