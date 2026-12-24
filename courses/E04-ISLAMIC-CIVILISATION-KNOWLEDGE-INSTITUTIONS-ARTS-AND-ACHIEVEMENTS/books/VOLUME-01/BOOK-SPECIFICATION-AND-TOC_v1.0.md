@@ -69,7 +69,7 @@ Every chapter manuscript must verify its own sources through the approved regist
 - Chapter 04 — *Libraries and Centres of Learning*: initial three-part, twelve-lesson Urdu-first package committed; source and review gates pending.
 - Chapter 05 — *Mathematics and Algebra*: initial three-part, twelve-lesson Urdu-first package committed; source and review gates pending.
 - Chapters 06–07: outline-only; no learner manuscript packages committed.
-- Volume I: 4/7 initial working packages; 0 approved manuscripts.
+- Volume I: 5/7 initial working packages; 0 approved manuscripts.
 
 All source collation and review gates remain open. These working drafts do not approve the proposed Volume I allocation (D-03) or Part 1 grouping (D-04).
 
