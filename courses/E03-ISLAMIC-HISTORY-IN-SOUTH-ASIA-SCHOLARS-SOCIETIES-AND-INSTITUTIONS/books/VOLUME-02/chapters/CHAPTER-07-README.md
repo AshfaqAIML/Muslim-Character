@@ -50,9 +50,9 @@ The learner manuscript contains knowledge and discussion questions, a historical
 
 ## Current verification state
 
-- GitHub content creation/read-back: pending until all package and index updates are complete.
-- SVG structural checks: pending.
-- SVG visual rendering/inspection: not yet performed.
+- GitHub content creation/read-back: completed for all seven package files and three updated repository documents.
+- SVG metadata check: both files contain root `<svg>`, `<title>`, `<desc>` and `aria-labelledby` attributes (text inspection only).
+- XML parser validation and SVG visual rendering/inspection: not yet performed.
 - Urdu/Arabic rendering in DOCX/PDF: not performed.
 - Scholarly verification: pending.
 - Specialist review: pending.
